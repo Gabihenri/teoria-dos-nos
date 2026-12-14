@@ -55,6 +55,8 @@ Para cada 2-simplexo, a alteração do enlace é local. Kawauchi afirma que, ap�
 
 Isso prova (3) \(\Rightarrow\) (4). A implicação (4) \(\Rightarrow\) (5) é obtida realizando cada movimento de Reidemeister por uma isotopia local no espaço, com suporte em uma pequena bola. A implicação (5) \(\Rightarrow\) (1) é imediata, e as demais decorrem do Teorema A.3.
 
+**Precisão posterior:** o quadro acima é um roteiro geral para filmes de diagramas e não deve ser confundido com a classificação do movimento triangular elementar. Na reconstrução PL por triângulos (Seção 11), os quatro tipos interiores produzem \(\Omega_3\), \(\Omega_2\) ou isotopia planar. O movimento \(\Omega_1\) pode surgir antes, ao eliminar uma aresta adjacente que entra no triângulo. Portanto, o nascimento/desaparecimento de alça não foi identificado como um quinto tipo interior na classificação de Prasolov–Sossinsky.
+
 ## 5.1. Quadro de análise local: eventos que precisam ser controlados
 
 Uma forma de reconstruir a verificação omitida é estudar a projeção como um filme de diagramas durante a substituição de um arco por outro sobre um 2-simplexo. Depois de uma perturbação genérica, os diagramas intermediários devem permanecer regulares exceto em parâmetros isolados. Os eventos singulares esperados são:

@@ -19,3 +19,5 @@ A prova suave e a prova PL são apresentadas como abordagens distintas. Nenhuma 
 - [Fundamentos XI — Ação de tranças esféricas sobre tangles racionais](11-acao-trancas-esfericas-tangles-racionais.md): exemplo com quatro extremidades em que um laço puro leva (Q_0) a (Q_2).
 
 - [Fundamentos XII — Estabilizador do tangle racional trivial](12-estabilizador-tangle-racional.md): cálculo do estabilizador de inclinação zero, cíclico infinito na ação efetiva por inclinações.
+
+- [Fundamentos XIII — Estabilizadores de inclinações racionais](13-estabilizadores-inclinacoes-racionais.md): fórmula explícita para (p/q), incluindo o núcleo central no grupo de tranças puras esféricas.

@@ -69,3 +69,5 @@ A prova suave e a prova PL são apresentadas como abordagens distintas. Nenhuma 
 - [Fundamentos XXXVI — Twist da curva teste vertical](36-twist-curva-teste-vertical.md): calcula a inclinação da imagem e a graduação relativa de Floer entre a reta vertical e sua imagem.
 
 - [Fundamentos XXXVII — Comparação racional/especial sob o twist](37-comparacao-racional-especial-twist-estabilizador.md): registra a invariância publicada das curvas racionais e delimita a pergunta ainda aberta para as especiais.
+
+- [Fundamentos XXXVIII — Identificação matricial do twist horizontal](38-identificacao-matricial-twist-horizontal.md): identifica (D=M_2) na parametrização da Definição 2.4 e separa o sinal do gerador da questão de invariância.

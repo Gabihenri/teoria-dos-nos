@@ -2602,3 +2602,86 @@ A gramática agora está decodificada, mas a correspondência geométrica dos qu
 Estado: gramática documentada e códigos transcritos; identificação pontuada e matriz geométrica permanecem em aberto.
 
 Fontes: documentação kht++, Input e main.cpp; Kotelskiy–Watson–Zibrowius, §7.8.
+
+
+## 51. Reconstrução combinatória de cortes e componentes de fronteira de T41 e Tb
+
+### 51.1. Auditoria direta da implementação
+
+A leitura do código-fonte upstream cbz20/khtpp, arquivo sources/modules/Tangles.cpp, no construtor Tangle::Tangle(std::string, std::vector<bool>, bool), permite fixar sem ambiguidade as transições dos vetores de orientação entre cortes horizontais:
+
+- x_i e y_i: trocam as entradas nas posições i e i+1;
+- l_i: inserem o par (0,1) na posição i do corte inferior;
+- r_i: inserem o par (1,0) na posição i do corte inferior;
+- u_i: exigem orientações opostas nas posições i,i+1 do corte superior e removem esse par.
+
+A documentação oficial também estabelece que as fatias são lidas de cima para baixo e que o vetor depois da vírgula dá as orientações dos extremos superiores, da esquerda para a direita. A implementação oferece uma correção automática se uma fatia u encontra orientações incompatíveis; nenhuma correção foi necessária nas duas entradas aqui auditadas.
+
+Fontes:
+- https://github.com/cbz20/khtpp/blob/a8be0afe9d8e80396449eeb891930b62f47a0cf8/sources/modules/Tangles.cpp
+- https://cbz20.raspberryip.com/code/khtpp/docs/Input.html
+
+### 51.2. Rastreamento exato dos cortes
+
+Para T41, palavra
+\[
+r_1.y_0.y_2.l_4.y_3.y_3.y_2.y_2.y_2.u_1.y_1.y_1.u_0
+\]
+e corte superior (1,0), a sequência de larguras dos cortes é
+\[
+(2,4,4,4,6,6,6,6,6,6,4,4,4,2),
+\]
+e o corte inferior termina em (0,1).
+
+Para Tb, palavra
+\[
+l_1.r_3.y_2.x_0.y_2.y_1.y_1.y_1.y_2.y_2.x_0.u_1.l_2.x_1.y_3.y_3.y_2.y_2.y_2.x_1.y_3.y_3.u_4.u_2
+\]
+e corte superior (1,1), a sequência de larguras é
+\[
+(2,4,6,6,6,6,6,6,6,6,6,6,4,6,6,6,6,6,6,6,6,6,6,4,2),
+\]
+e o corte inferior termina em (1,1).
+
+Essas sequências foram calculadas pela aplicação literal das transições acima. Todos os índices são válidos; as duas fatias u de T41 e as duas de Tb removem pares de orientações opostas.
+
+### 51.3. Componentes de fronteira
+
+Foi construído um grafo de conectividade dos fios, ignorando apenas a informação de cruzamento alto/baixo quando se calcula a conectividade dos extremos. Em cada cruzamento, as duas posições adjacentes são permutadas; l/r cria um arco no corte inferior; u une um par no corte superior.
+
+O resultado da conectividade de fronteira é:
+
+\[
+\begin{array}{c|c}
+T_{4_1}&\{\{\mathrm{top}_0,\mathrm{top}_1\},
+\{\mathrm{bottom}_0,\mathrm{bottom}_1\}\}\\[2pt]
+T_b&\{\{\mathrm{top}_0,\mathrm{bottom}_0\},
+\{\mathrm{top}_1,\mathrm{bottom}_1\}\}
+\end{array}
+\]
+
+Portanto, nas apresentações fornecidas, T41 tem os dois extremos superiores pareados entre si e os dois inferiores pareados entre si; Tb tem dois fios que conectam cada extremo superior ao inferior correspondente. Esse dado é uma consequência combinatória das palavras e das regras locais do código, não uma identificação da rotação ou do puncture especial.
+
+### 51.4. Código reprodutível e testes
+
+Foi acrescentado o módulo independente codigo/khtpp_morse/trace_morse.py, com:
+- parser de palavras Morse;
+- validação dos índices;
+- transição de orientações em cada fatia;
+- rastreamento da conectividade dos quatro extremos;
+- testes específicos para T41 e Tb e testes de entradas inválidas.
+
+O módulo não calcula invariantes de Khovanov, isotopias, arcos parametrizantes ou a classe de mapping class. Em particular, não prova que a soma de tangles induz x ↦ 4 − 1/x.
+
+Arquivos:
+- codigo/khtpp_morse/trace_morse.py
+- codigo/khtpp_morse/test_trace_morse.py
+- codigo/khtpp_morse/README.md
+
+A workflow de Python foi ampliada para executar também esses testes. A execução CI foi iniciada no push do commit 576349f277af623f7d3312140651461b88d61990; seu resultado deve ser registrado após a conclusão.
+
+### 51.5. Consequência matemática e próxima tarefa
+
+A diferença entre os pareamentos de fronteira de T41 e Tb é um dado novo que deve ser explicado pela construção de soma e pela rotação, não ocultado. O próximo passo é comparar a rotação geométrica do diagrama de T41 com a palavra Morse de Tb, permitindo isotopias de apresentação e a identificação correta dos extremos. Precisamos determinar a bijeção de fronteira que transforma os dois arcos de cada apresentação nos arcos parametrizantes comuns. Somente então se pode calcular a ação em slopes e testar a matriz efetiva.
+
+Estado: cortes e pareamentos de fronteira reconstruídos combinatoriamente; identificação geométrica da soma, puncture especial e ação projetiva ainda em aberto.

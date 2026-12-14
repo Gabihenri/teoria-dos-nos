@@ -99,3 +99,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Refinamento do alvo geométrico: regular homotopy e a Figura 5 — 14/12/2026](refinamento-regular-homotopy-figura5-2026-12-14.md)
 
 - [Obstrução dos invariantes abelianos no teste do twist horizontal — 14/12/2026](obstrucao-abeliana-twist-horizontal-s2-2026-12-14.md)
+
+- [Correção de escopo: vetor de inclinação não é abelianização de π1 — 14/12/2026](correcao-vetor-inclinacao-abelianizacao-pi1-2026-12-14.md)

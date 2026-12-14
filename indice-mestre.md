@@ -103,3 +103,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
   - [Fundamentos XXXIX — Ação módulo 2 do twist](fundamentos/39-acao-mod2-e-punctures-especiais.md)
 
   - [Fundamentos XL — Leitura combinatória da Figura 5(d)](fundamentos/40-leitura-combinatoria-figura5d-curva-especial.md)
+
+  - [Fundamentos XLI — Bigraduação nos arcos parametrizadores](fundamentos/41-bigraduacao-como-funcao-nos-arcos-parametrizadores.md)

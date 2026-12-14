@@ -63,3 +63,8 @@ A hipótese \(J\) não é promovida a resultado. A incompatibilidade de permuta�
 Recuperar a imagem do diagrama de entrada de \(T_{4_1}\) e de \(T_b\) e comparar a posição do eixo de rotação de §7.8 com o retângulo de apresentação kht++. Se a rotação espacial não for a rotação planar rígida assumida aqui, a restrição a duas permutações não se aplica. Se for, o puncture especial é transportado e será necessário compor com uma reidentificação apontada antes de calcular slopes.
 
 Nenhuma alegação de novidade.
+
+
+## Errata — Etapa 90
+
+A hipótese “rotação planar rígida do retângulo” não foi demonstrada a partir da codificação kht++. Os pontos \(T_0,T_1,B_0,B_1\) são endpoints nas bordas superior/inferior da apresentação, não necessariamente os vértices de um quadrado. Logo, a afirmação de que a rotação concreta reduz as oito permutações a dois 4-ciclos não pode ser aplicada a \(T_b\) sem uma identificação geométrica adicional. As duas permutações calculadas acima são apenas o resultado de um modelo hipotético de quatro pontos colocados ciclicamente nos cantos de um quadrado; não constituem uma conclusão sobre a rotação de §7.8. Ver Etapa 90.

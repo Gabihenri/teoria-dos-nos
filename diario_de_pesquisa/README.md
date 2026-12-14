@@ -20,3 +20,4 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Lema de filme relativo à fronteira — Tipo III — 14/12/2026](lema-filme-relativo-fronteira-tipo-III-2026-12-14.md)
 - [Ponte entre cruzamentos poligonais e nós — 14/12/2026](ponte-cruzamentos-nos-2026-12-14.md)
 - [Dinâmica topológica de fios e emaranhamentos — 14/12/2026](dinamica-topologica-fios-2026-12-14.md)
+- [Formalização de arcos relativos e tangles — 14/12/2026](arcos-relativos-tangles-2026-12-14.md)

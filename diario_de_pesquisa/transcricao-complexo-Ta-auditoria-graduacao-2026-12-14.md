@@ -112,3 +112,20 @@ A inspeção ampliada da página 270 mostra seis símbolos (ullet) e três sím
 A questão remanescente é a identificação dos símbolos `⬮`/`⬯` com (ullet)/(circ). A documentação do programa confirma que são os dois idempotentes, mas a página de saída consultada não explicita a correspondência nominal com a convenção gráfica do artigo. O Exemplo 5.3 atribui três encontros ao arco esquerdo ((ullet)) e seis ao arco superior ((circ)). Não concluir que há erro no artigo nem trocar os rótulos por inferência visual.
 
 **Correção do estado:** a discrepância numérica 5+4 versus 3+6 foi causada pela nossa transcrição anterior. O que resta verificar é a correspondência entre as duas notações de tipos.
+
+
+## 8. Correção definitiva da contagem e da correspondência de símbolos
+
+**Esta seção substitui as conclusões das seções 6 e 7 acima.** A inspeção direta do PDF oficial, página 270, confirma a cadeia:
+\[
+\circ,\ \circ,\ \bullet,\ \bullet,\ \bullet,\
+\circ,\ \circ,\ \bullet,\ \bullet.
+\]
+São cinco objetos (ullet) e quatro (circ). A saída do atlas é:
+\[
+\text{⬯},\text{⬮},\text{⬮},\text{⬮},\text{⬮},
+\text{⬯},\text{⬯},\text{⬮},\text{⬮},
+\]
+logo a correspondência posição a posição é (	ext{⬯}leftrightarrowcirc) e (	ext{⬮}leftrightarrowullet). A cadeia computacional e o complexo impresso no Exemplo 5.1 concordam exatamente.
+
+A pendência agora está entre o complexo da página 270 (5 objetos (ullet), 4 objetos (circ)) e a descrição geométrica do Exemplo 5.3 na página 271 (3 interseções no arco esquerdo, portanto 3 objetos (ullet), e 6 no arco superior, portanto 6 objetos (circ)). Reconstruir a curva azul e a parametrização antes de concluir se há erro de leitura, diferença de representante ou inconsistência editorial. Não manter a conclusão anterior 6+3.

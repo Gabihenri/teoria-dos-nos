@@ -58,3 +58,12 @@ Isso demonstra a vizinhança produto para o núcleo afastado das extremidades, e
 Foi verificado que, se o ramo espacial completo \(\gamma:[0,1]\to\mathbb R^3\) é disjunto do disco triangular fechado \(D\subset\{z=0\}\), então sua altura \(h(s)\) nunca se anula. Como o intervalo é conexo e compacto, \(h\) tem sinal constante e \(|h|\) possui mínimo positivo em todo o arco, inclusive nos extremos cuja projeção está na fronteira do triângulo. Assim, a separação tubular não precisa ficar restrita a um núcleo afastado das extremidades.
 
 O lema foi registrado na seção 21 do capítulo com hipóteses explícitas: projeção simples, extremos projetados na fronteira transversalmente e disjunção espacial do disco fechado. A conclusão é condicional: ainda é preciso provar que cada peça Tipo III da construção satisfaz essas hipóteses, que os colares permanecem fixos e que as faixas não interferem com outros ramos. A compatibilidade global entre peças permanece em aberto.
+
+
+## Aplicação efetiva às peças de Tipo III
+
+A auditoria da prova original de Prasolov–Sossinsky (§1.7, pp. 11–12) permite avançar além da formulação condicional. No movimento elementar, o disco triangular espacial \(\Delta\) tem interior disjunto do enlace. Uma aresta do enlace distinta das arestas que formam \(\partial\Delta\) também não pode encontrar essa fronteira, pois o enlace é espacialmente embutido.
+
+Fixado o plano \(P\) de \(\Delta\), tome uma coordenada normal assinada \(h\). Para qualquer trecho conexo de ramo cuja projeção esteja contida no triângulo fechado, a disjunção espacial implica \(h\ne0\) em todo o trecho. Pela conexidade, o sinal é constante; em trechos compactos, há separação positiva uniforme. Em uma peça de Tipo III da subdivisão, o trecho projetado é precisamente um arco simples sem vértice nem cruzamento. Portanto a coerência de sobre/baixo nessa peça decorre da geometria do movimento, e não precisa ser postulada separadamente.
+
+O capítulo recebeu a seção 22 com essa aplicação. Resultado: a lacuna específica de altura do Tipo III está fechada peça a peça, sob a descrição combinatória da subdivisão. Não está fechada a concatenação global dos movimentos relativos às fronteiras compartilhadas; tampouco estão concluídas as normalizações relativas à fronteira dos Tipos I e II.

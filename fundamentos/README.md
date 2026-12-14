@@ -29,3 +29,5 @@ A prova suave e a prova PL são apresentadas como abordagens distintas. Nenhuma 
 - [Fundamentos XVI — Critério de rigidez por multicurvas](16-criterio-rigidez-estabilizadores-multicurvas.md): duas inclinações distintas em componentes individualmente distinguíveis forçam estabilizador trivial; variantes para pares e conjuntos finitos.
 
 - [Fundamentos XVII — Simetrias de ordem dois](17-simetrias-ordem-dois-estabilizadores.md): o caso de estabilizador ℤ/2 exige involução modular, compatibilidade das decorações e realização geométrica.
+
+- [Fundamentos XVIII — Estabilizadores parabólicos de multicurvas](18-estabilizadores-parabolicos-multicurvas.md): componentes racionais admitem estabilizador parabólico; distingue estabilizador de componente, multicurva e tangle.

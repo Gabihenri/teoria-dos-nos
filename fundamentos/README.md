@@ -65,3 +65,5 @@ A prova suave e a prova PL são apresentadas como abordagens distintas. Nenhuma 
 - [Fundamentos XXXIV — Normalização absoluta da graduação na inclinação zero](34-normalizacao-absoluta-inclinacao-zero.md): identifica a decoração \(g=\delta_{|}-1/2\) e reduz o efeito do twist a um deslocamento ainda não calculado.
 
 - [Fundamentos XXXV — Lei de comparação transversal para o twist parabólico](35-lei-de-comparacao-transversal-e-twist.md): aplica o Lema 6.7 na convenção de Khovanov e obtém uma identidade entre deslocamentos absolutos.
+
+- [Fundamentos XXXVI — Twist da curva teste vertical](36-twist-curva-teste-vertical.md): calcula a inclinação da imagem e a graduação relativa de Floer entre a reta vertical e sua imagem.

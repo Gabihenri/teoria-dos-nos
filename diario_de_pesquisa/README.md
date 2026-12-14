@@ -51,6 +51,7 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa 86 — Distinção entre equivariância geral e coordenadas de slope — 14/12/2026](etapa-86-distincao-entre-equivariancia-geral-e-coordenadas-de-slope-2026-12-14.md)
 - [Etapa 87 — Auditoria visual da Figura 13 e limites da marcação de T4_1 — 14/12/2026](etapa-87-auditoria-visual-da-figura-13-e-limites-da-marcacao-de-t4_1-2026-12-14.md)
 - [Etapa 88 — Recuperação do atlas KWZ21a e dados orientados de T₄₁ e T_b — 14/12/2026](etapa-88-recuperacao-do-atlas-kwz21a-e-dados-orientados-de-t4_1-e-tb-2026-12-14.md)
+- [Etapa 89 — Restrição da permutação de endpoints pela rotação do retângulo — 14/12/2026](etapa-89-restricao-da-permutacao-de-endpoints-pela-rotacao-do-retangulo-2026-12-14.md)
 - [Estabilidade local C1 de arcos próprios — 14/12/2026](estabilidade-C1-arcos-2026-12-14.md)
 - [Raio geométrico explícito de estabilidade — 14/12/2026](raio-geometrico-estabilidade-2026-12-14.md)
 - [Auditoria: reach, thickness e estabilidade de arcos — 14/12/2026](auditoria-reach-thickness-arcos-2026-12-14.md)

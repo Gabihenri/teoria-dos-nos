@@ -75,3 +75,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
   - [Fundamentos XXV — Graduação das curvas especiais de inclinação zero](fundamentos/25-graduacao-especial-inclinacao-zero.md)
 
   - [Fundamentos XXVI — Correção: graduação de curvas especiais e alcance do Lema 6.6](fundamentos/26-correcao-graduacao-curvas-especiais.md)
+
+  - [Fundamentos XXVII — Fórmula local de graduação para segmentos de curvas especiais](fundamentos/27-formula-local-graduacao-segmentos-especiais.md)

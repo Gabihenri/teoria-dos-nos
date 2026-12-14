@@ -14,3 +14,4 @@ A prova suave e a prova PL são apresentadas como abordagens distintas. Nenhuma 
 - [Fundamentos VI — Raio geométrico explícito de estabilidade](06-raio-geometrico-estabilidade-arcos.md): cota suficiente em função da curvatura máxima e da separação de trechos afastados.
 - [Fundamentos VII — Reach de arcos e extremidades](07-reach-arcos-e-extremidades.md): fórmula por raios de círculos tangentes e cones normais, incluindo a correção nos extremos.
 - [Fundamentos VIII — Estabilidade quantitativa de tangles finitos](08-estabilidade-quantitativa-tangles-finitos.md): cotas individuais e separação entre componentes para preservar a classe por isotopia ambiente relativa.
+- [Fundamentos IX — Estabilidade de tangles mistos: arcos e círculos](09-estabilidade-tangles-mistos-arcos-circulos.md): extensão das cotas individuais a componentes abertas e fechadas, com separação global positiva.

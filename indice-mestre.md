@@ -19,6 +19,7 @@
 - [Bibliografia](bibliografia/README.md)
 - [Diário de pesquisa](diario_de_pesquisa/README.md)
   - [Modelo coordenado e recobrimento da Figura 12(b)](diario_de_pesquisa/modelo-coordenado-esfera-puncturada-recobrimento-figura12b-2026-12-14.md) — punctures, identificação com tangle e convenção de levantamento.
+  - [Base meridiana coordenada: caminhos, ordem cíclica e relação](diario_de_pesquisa/base-meridiana-coordenada-ordem-ciclica-relacao-2026-12-14.md) — construção explícita de (F_3), sem identificar os arcos cinzentos com laços.
   - [Auditoria geométrica da Figura 12(b): meridianos e quiver](diario_de_pesquisa/auditoria-geometrica-figura12b-meridianos-e-quiver-2026-12-14.md) — separa grupo fundamental e álgebra do quiver.
   - [Figura 12(b): base meridiana e palavras](diario_de_pesquisa/reconstrucao-figura12b-base-meridiana-2026-12-14.md) — auditoria da parametrização de Lewark–Zibrowius e convenções pendentes.
 - [Problemas abertos](problemas_abertos/README.md)

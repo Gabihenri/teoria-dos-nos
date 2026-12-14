@@ -1491,3 +1491,60 @@ pode ser usada para transportar a curva-modelo de inclinação zero; qualquer tr
 **Classificação:** linearidade por isotopia no recobrimento — publicada (seção 5.3, antes do Teorema 5.13); dicotomia racional/especial — publicada (Teorema 5.13); inclinação \(3/5\) para \(Q_{3/5}\) — publicada (Exemplo 5.12); posição transversal explícita, interseções e diferenciais — cálculo ainda pendente.
 
 Fonte primária: Kotelskiy–Watson–Zibrowius, *Thin Links and Conway Spheres*, seção 5.3, pp. 1500–1501, Teorema 5.13 e Exemplo 5.12; DOI 10.1112/S0010437X24007152.
+
+
+## 33. Cálculo certificado de interseção de Floer para inclinação \(3/5\)
+
+Uma fonte complementar fornece uma fórmula explícita que permite obter um primeiro número exato sem reconstruir coordenadas da figure-eight: Kotelskiy–Lidman–Moore–Watson–Zibrowius, *Cosmetic Operations and Khovanov Multicurves*, Lemma 2.10.
+
+### 33.1. Fórmula publicada
+
+Para duas inclinações racionais \(p/q\) e \(p'/q'\), define-se
+\[
+\Delta(p/q,p'/q')=
+\left|\det\begin{pmatrix}q&q'\\p&p'\end{pmatrix}\right|
+=|qp'-pq'|.
+\]
+Se \(a_s=\widetilde{\operatorname{BN}}(Q_s)\) e \(\gamma\) é uma curva racional ou especial de comprimento \(\ell\) e inclinação \(r\ne s\), então
+\[
+\dim \operatorname{HF}(a_s,\gamma)=\ell\,\Delta(s,r).
+\]
+A demonstração reduz por uma transformação de \(SL(2,\mathbb Z)\) ao caso de inclinação zero e conta as interseções no recobrimento \(\mathbb R^2\setminus\mathbb Z^2\).
+
+### 33.2. Aplicação ao caso \(Q_{3/5}\)
+
+Escolhemos \(s=0/1\) e \(r=3/5\). Como
+\[
+\Delta(0,3/5)
+=\left|\det\begin{pmatrix}1&5\\0&3\end{pmatrix}\right|
+=3,
+\]
+e \(r_1(3/5)\) tem comprimento \(\ell=1\), obtemos
+\[
+\boxed{\dim\operatorname{HF}\bigl(\widetilde{\operatorname{BN}}(Q_0),
+r_1(3/5)\bigr)=3.}
+\]
+
+Esse é um resultado exato, não uma estimativa numérica. Pela fórmula de colagem (Teorema 2.3 do mesmo artigo), essa dimensão calcula o Khovanov reduzido da colagem correspondente dos dois tangles, com as convenções de orientação e identificação de fronteira especificadas naquele teorema.
+
+### 33.3. O que esse número significa — e o que não significa
+
+O número \(3\) é a dimensão do Floer entre a curva de Bar–Natan do tangle racional \(Q_0\) e a curva de Khovanov \(r_1(3/5)\). Como o Floer é calculado por representantes em posição mínima, ele também fornece o número de pontos de interseção mínimos entre essas duas curvas, desde que não sejam homotópicas, como é o caso das inclinações distintas.
+
+**Não** é a quantidade de geradores do complexo \(\mathcal D_1(Q_{3/5})\) obtida ao intersectar \(r_1(3/5)\) com os dois arcos parametrizadores. Esses são dois problemas geométricos diferentes:
+- interseções curva–arcos parametrizadores: geradores do complexo do tangle;
+- interseções curva–curva de dois tangles colados: geradores do Floer que calcula o invariante do link fechado.
+
+O resultado de dimensão 3 funciona como teste independente da inclinação e do comprimento atribuídos à curva racional.
+
+### 33.4. Verificação aritmética
+
+Para uma curva racional de comprimento geral \(\ell\) e inclinação \(3/5\), a mesma fórmula dá
+\[
+\dim\operatorname{HF}(a_0,\gamma)=3\ell.
+\]
+Para \(r_1(3/5)\), \(\ell=1\), portanto o valor é exatamente 3. A matriz \(M=\left[\begin{smallmatrix}5&3\\3&2\end{smallmatrix}\right]\) tem primeira coluna \((5,3)^T\), e a distância de inclinações é o determinante absoluto entre os vetores primitivos \((1,0)\) e \((5,3)\), também igual a 3.
+
+**Classificação:** fórmula de dimensão — publicada (Lemma 2.10); aplicação \(\Delta(0,3/5)=3\) — cálculo próprio elementar; dimensão Floer igual a 3 — consequência rigorosa; geradores e diferenciais internos de \(\mathcal D_1(Q_{3/5})\) — continuam pendentes.
+
+Fonte primária: A. Kotelskiy, T. Lidman, A. H. Moore, L. Watson e C. Zibrowius, *Cosmetic Operations and Khovanov Multicurves*, Lemma 2.10, Definition 2.9 e Theorem 2.3, pp. 6–9 do preprint/publicação. https://doi.org/10.1007/s00208-023-02697-5.

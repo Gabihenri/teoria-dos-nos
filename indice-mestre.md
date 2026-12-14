@@ -63,3 +63,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
   - [Fundamentos XIX — Órbita de Dehn twists e limite do invariante](fundamentos/19-orbita-dehn-twists-limite-invariante.md)
 
   - [Fundamentos XX — Ação do Dehn twist sobre componentes especiais](fundamentos/20-acao-dehn-twist-componentes-especiais.md)
+
+  - [Fundamentos XXI — Componentes especiais e fechamentos racionais](fundamentos/21-componentes-especiais-e-fechamentos-racionais.md)

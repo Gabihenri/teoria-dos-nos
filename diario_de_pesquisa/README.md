@@ -37,3 +37,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Restrição homológica para estabilizadores de tangles — 14/12/2026](restricao-homologica-estabilizadores-2026-12-14.md)
 
 - [Estabilizador de (P_{2,-3}) — 14/12/2026](estabilizador-pretzel-2-menos-3-2026-12-14.md)
+
+- [Critério geral de rigidez dos estabilizadores — 14/12/2026](criterio-rigidez-estabilizadores-2026-12-14.md)

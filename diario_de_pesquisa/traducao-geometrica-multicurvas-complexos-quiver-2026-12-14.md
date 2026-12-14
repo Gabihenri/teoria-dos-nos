@@ -2756,3 +2756,86 @@ A descrição anterior como “rotação euclidiana do diagrama” era imprecisa
 **Conclusão:** \(M_{\mathrm{ef}}\) é unicamente determinada pelos dois pares de slopes sob a hipótese de ação por \(SL(2,\mathbb Z)\), mas sua identificação com a classe geométrica específica da colagem continua não provada. Nenhuma alteração é feita nas conclusões sobre \(\Theta_{\mathrm{Kh}}(T_b)=\varnothing\), que vêm diretamente da Tabela 2 e do cálculo já testado.
 
 Fontes: Kotelskiy–Watson–Zibrowius, *Thin Links and Conway Spheres*, Figura 1, §7.8 e Tabela 2.
+
+
+## 53. Parametrização de \(S^2_4\), convenção de slopes e teste da rotação-padrão
+
+### 53.1. O que a parametrização realmente fixa
+
+A Seção 3.1 do artigo fixa uma parametrização auxiliar da esfera quatro-puncturada por quatro arcos embutidos que conectam as extremidades do tangle. A construção do invariante depende dessa parametrização; as curvas são consideradas em posição mínima em relação aos arcos. O artigo afirma ainda que adicionar twists às extremidades corresponde à ação natural de \(\operatorname{Mod}(S^2_4)\) sobre as curvas.
+
+Na Seção 5.1, a convenção é refinada para \(S^2_{4,*}\), com um puncture especial marcado. O artigo identifica
+\[
+\operatorname{Mod}(S^2_{4,*})\cong PSL(2,\mathbb Z)
+\]
+e, para \(p/q\), escolhe uma matriz
+\[
+A=\begin{pmatrix}q&r\\p&s\end{pmatrix},
+\qquad qs-pr=1,
+\]
+que leva a curva de slope zero à curva de slope \(p/q\). Portanto, para uma coluna de direção \((q_0,p_0)^T\), a ação induzida é
+\[
+(q_0,p_0)^T\longmapsto
+(q q_0+r p_0,\;p q_0+s p_0)^T,
+\]
+e, na coordenada \(x=p_0/q_0\),
+\[
+x\longmapsto\frac{p+s x}{q+r x}.
+\]
+Essa fórmula coincide com a convenção matricial já adotada no nosso diário, desde que se identifique \(a=q,b=r,c=p,d=s\).
+
+Fontes: Kotelskiy–Watson–Zibrowius, §§3.1 e 5.1, especialmente a definição de curvas de slope \(p/q\) e a matriz em torno das linhas 1334–1337 da versão HTML.
+
+### 53.2. O teste de uma rotação de quarto de volta na cobertura
+
+Na cobertura dupla ramificada \(T^2\to S^2_{4,*}\), uma rotação orientada de quarto de volta do modelo quadrado, quando realizada na base marcada e com a convenção usual de eixos, é representada por
+\[
+S=\begin{pmatrix}0&-1\\1&0\end{pmatrix}
+\quad\text{em }PSL(2,\mathbb Z).
+\]
+Sua ação na coordenada \(x=p/q\) é
+\[
+x\longmapsto-\frac1x,
+\]
+com \(\infty\mapsto0\), \(0\mapsto\infty\), \(4\mapsto-1/4\). A escolha do sentido horário ou anti-horário não altera a classe em \(PSL(2,\mathbb Z)\), pois \(S^{-1}=-S\).
+
+**Condição importante:** essa identificação é válida para a rotação-padrão do quadrado da cobertura, preservando a estrutura marcada que permite usar \(PSL(2,\mathbb Z)\). Ainda precisamos provar que a rotação espacial usada na Figura 1 do artigo, aplicada ao tangle específico e à sua parametrização, induz exatamente essa classe. Não se deve confundir uma rotação física do tangle no espaço com uma mudança arbitrária de coordenadas na esfera.
+
+### 53.3. Comparação com a transformação efetiva inferida dos slopes
+
+A matriz candidata obtida anteriormente é
+\[
+M_{\rm ef}=\begin{pmatrix}0&1\\-1&4\end{pmatrix}.
+\]
+Ela admite a fatoração
+\[
+M_{\rm ef}=S\,T^{-4}\quad\text{em }PSL(2,\mathbb Z),
+\qquad
+T=\begin{pmatrix}1&1\\0&1\end{pmatrix}.
+\]
+De fato,
+\[
+S T^{-4}
+=\begin{pmatrix}0&-1\\1&-4\end{pmatrix}
+=-\begin{pmatrix}0&1\\-1&4\end{pmatrix}.
+\]
+Assim, **se** a rotação geométrica de referência for \(S\), a transformação efetiva dos slopes difere dela por uma torção de Dehn de potência \(-4\), na convenção adotada. Isso não prova que quatro twists estejam fisicamente presentes: o fator pode resultar da escolha de parametrização, da identificação de fronteira ou da hipótese usada para comparar as duas cópias.
+
+O contraste é explícito:
+\[
+S:\ \infty\mapsto0,\quad 4\mapsto-\tfrac14;
+\qquad
+M_{\rm ef}:\ \infty\mapsto4,\quad4\mapsto\tfrac{15}{4}.
+\]
+Logo, \(M_{\rm ef}\) não pode ser chamado simplesmente de “a rotação de \(\pi/2\)” na parametrização padrão sem uma mudança adicional de base ou uma torção demonstrada.
+
+### 53.4. Distinção entre as duas estruturas de marcação no artigo
+
+O artigo usa \(\operatorname{Mod}(S^2_4)\) na discussão geral de HFT e usa explicitamente \(\operatorname{Mod}(S^2_{4,*})\cong PSL(2,\mathbb Z)\) no modelo de curvas de Khovanov, com um puncture especial fixado. A matriz \(2\times2\) só pode ser aplicada diretamente depois de verificar que a transformação de fronteira preserva o puncture especial e a marcação pertinente. Se a rotação espacial o permuta com outro puncture, será necessário primeiro descrever a permutação e transportar a parametrização; não se pode inserir automaticamente uma matriz de \(PSL(2,\mathbb Z)\).
+
+**Estado lógico:** (i) convenção de slope/matriz do artigo — estabelecida; (ii) ação \(S:x\mapsto-1/x\) da rotação-padrão da cobertura quadrada — cálculo condicionado à marcação padrão; (iii) identificação da rotação da Figura 1 com \(S\), ou com \(ST^{-4}\) — em aberto; (iv) interpretação geométrica do fator \(T^{-4}\) — em aberto.
+
+Fontes primárias:
+- Kotelskiy–Watson–Zibrowius, *Thin Links and Conway Spheres*, §§3.1–3.3 e §§5.1–5.2: https://www.cambridge.org/core/journals/compositio-mathematica/article/thin-links-and-conway-spheres/7E6B29AF00C22F45123EED9AE7F1EEA8
+- Figura 1 e convenção de colagem: mesma fonte, linhas 593–606.
+- Exemplo \(T_b\) e rotação de \(\pi/2\): §7.8, linhas 1740–1750.

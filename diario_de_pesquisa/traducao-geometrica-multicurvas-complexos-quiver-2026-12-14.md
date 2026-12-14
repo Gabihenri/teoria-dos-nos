@@ -1791,3 +1791,68 @@ O procedimento é finito e exato uma vez conhecidos os dados \((s,\varepsilon,\d
 **Classificação:** construção de \(\Phi\), fórmula piso, teste de finura e classificação dos espaços \(\Theta_G\) — consequências diretas das Definitions 2.1–2.3, Remark 2.1, Theorems 2.9 e 6.16 do artigo; algoritmo em etapas — formalização computacional própria dessas definições; exemplo \(0\) versus \(3/5\) — cálculo elementar. Não se reivindica novo teorema.
 
 Fonte primária: Kotelskiy, Watson e Zibrowius, *Thin Links and Conway Spheres*, Compositio Mathematica 160 (2024), §§2.1–2.2 e §6.3, especialmente Remark 2.1, Definition 2.3, Theorem 2.9 e Theorem 6.16. https://doi.org/10.1112/S0010437X24007152.
+
+
+## 38. Implementação exata e testes unitários da finura
+
+Foi criado o módulo Python em codigo/finura_multicurvas/thin_multicurves.py, acompanhado de sete testes unitários e README de execução. A implementação usa apenas a biblioteca padrão do Python.
+
+### 38.1. Normalização geométrica e ordem cíclica
+
+A inclinação é representada por uma fração reduzida \(p/q\), com \(q>0\), ou por inf para \(1/0\). A ordem cíclica em \(\mathbb RP^1\), iniciando em \(0\), é calculada exatamente:
+- inclinações finitas não negativas, em ordem crescente;
+- inclinação vertical \(1/0\);
+- inclinações negativas, em ordem crescente.
+
+Isso corresponde à escolha do levantamento angular \(\eta\) com \(\eta(0,0,0)=0\), sem avaliar funções trigonométricas numericamente.
+
+Para linhas \(c=(s_c,g_c,\varepsilon_c)\) e \(d=(s_d,g_d,\varepsilon_d)\), a função é implementada por
+\[
+g(c,d)=g_d-g_c-
+\mathbf 1_{\{s_d<_{\rm cíc} s_c\}},
+\]
+quando \(G=\mathbb Z\), e reduzida módulo 2 quando \(G=\mathbb Z/2\). A fórmula é a função piso da Remark 2.1, escrita usando apenas a ordem cíclica. Em particular:
+\[
+g(c,d)+g(d,c)=-1
+\]
+para inclinações distintas, e \(g(c,d)+g(d,c)=0\) para inclinações iguais.
+
+### 38.2. Funções implementadas
+
+O módulo contém:
+- slope_key: ordem cíclica exata;
+- normalize: normalização das graduações e remoção de duplicatas após a projeção para \(\mathbb Z/2\);
+- g: função de graduação;
+- is_thin: teste da Definition 2.3 para dois line sets;
+- theta_contains: teste de pertinência de uma inclinação a \(\Theta_G(C)\);
+- theta_on_candidates: testes sobre uma lista finita fornecida pelo usuário.
+
+### 38.3. Testes
+
+Sete testes foram executados e passaram:
+1. cálculo de \(g\) entre inclinações 0 e \(3/5\);
+2. identidade de simetria para inclinações distintas;
+3. condição de tipos opostos para inclinações iguais;
+4. finura de dois conjuntos unitários com inclinações distintas;
+5. pertinência a \(\Theta_G(C)\) no exemplo \(C=\{(0,0,0),(3/5,0,1)\}\);
+6. ordem cíclica atravessando a inclinação vertical;
+7. remoção de duplicatas em \(\mathbb Z/2\), preservando-as em \(\mathbb Z\).
+
+Resultado local: **7/7 testes aprovados**. Os testes verificam a implementação das fórmulas e dos casos escolhidos; não constituem, por si só, uma prova independente do Teorema 2.9.
+
+### 38.4. Limites explicitados
+
+A função theta_on_candidates testa apenas as inclinações fornecidas; não enumera todos os racionais de \(\Theta_G(C)\). Para obter o espaço completo, é necessário combinar a função de pertinência com os Lemas 2.6–2.8 e o Teorema 2.9, tratando separadamente suporte unitário, dois slopes e conjuntos excepcionais.
+
+A implementação trabalha com line sets normalizados. Ela não preserva multiplicidades de multicurvas geométricas, não extrai inclinações ou graduações de diagramas e não calcula sistemas locais. Essas extensões não foram presumidas.
+
+**Classificação:** módulo e testes — implementação computacional própria; fórmulas matemáticas — Definitions 2.1–2.3 e Remark 2.1 publicadas; sete testes — verificação computacional local. Não há alegação de novo teorema.
+
+Arquivos:
+- codigo/finura_multicurvas/thin_multicurves.py
+- codigo/finura_multicurvas/test_thin_multicurves.py
+- codigo/finura_multicurvas/README.md
+
+Execução documentada: python -m unittest discover -s codigo/finura_multicurvas -v.
+
+Fonte: Kotelskiy, Watson e Zibrowius, *Thin Links and Conway Spheres*, §§2.1–2.2, especialmente Remark 2.1, Definitions 2.2–2.3 e Theorems 2.9 e 2.14. https://doi.org/10.1112/S0010437X24007152.

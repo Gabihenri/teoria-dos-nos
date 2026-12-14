@@ -27,3 +27,5 @@ A prova suave e a prova PL são apresentadas como abordagens distintas. Nenhuma 
 - [Fundamentos XV — Estabilizador trivial de (P(2,-3))](15-estabilizador-trivial-pretzel-2-menos-3.md): usa duas componentes de tipos distintos no invariante de multicurvas para provar trivialidade do estabilizador.
 
 - [Fundamentos XVI — Critério de rigidez por multicurvas](16-criterio-rigidez-estabilizadores-multicurvas.md): duas inclinações distintas em componentes individualmente distinguíveis forçam estabilizador trivial; variantes para pares e conjuntos finitos.
+
+- [Fundamentos XVII — Simetrias de ordem dois](17-simetrias-ordem-dois-estabilizadores.md): o caso de estabilizador ℤ/2 exige involução modular, compatibilidade das decorações e realização geométrica.

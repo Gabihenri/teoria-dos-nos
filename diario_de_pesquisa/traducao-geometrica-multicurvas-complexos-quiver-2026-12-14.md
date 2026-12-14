@@ -636,7 +636,7 @@ Como \(\gcd(q,p)=1\), o algoritmo de Euclides reduz \((q,p)\) a um dos vetores \
 
 Cada operação preserva o máximo divisor comum e reduz estritamente o valor absoluto da coordenada maior, salvo a convenção de empate que pode ser fixada pelo resto euclidiano usual. O processo termina porque os valores absolutos são inteiros não negativos e o algoritmo de Euclides termina.
 
-Se o resultado for \((0,\pm1)\), uma aplicação de \(U\) ou \(U^{-1}\), seguida de \(L\) ou \(L^{-1}\) conforme o sinal, permite continuar até um vetor horizontal unitário; equivalentemente, pode-se iniciar a redução alternando as coordenadas. A troca de sinal global não altera a curva não orientada. Para uma palavra em \(SL(2,\mathbb Z)\) exata, e não apenas em \(PSL(2,\mathbb Z)\), usa-se \(-I=(ULU)^2\) quando necessário.
+Se o resultado for \((0,1)\), aplique \(U\) e depois \(L\): \((0,1)\mapsto(1,1)\mapsto(1,0)\). Se for \((0,-1)\), aplique \(U^{-1}\) e depois \(L^{-1}\): \((0,-1)\mapsto(1,-1)\mapsto(1,0)\). Se o resultado for \((-1,0)\), a curva não orientada já coincide com a classe de \((1,0)\); para uma igualdade vetorial exata, aplique \(-I=(ULU)^2\). A troca de sinal global não altera a curva não orientada. Para uma palavra em \(SL(2,\mathbb Z)\) exata, e não apenas em \(PSL(2,\mathbb Z)\), usa-se \(-I=(ULU)^2\) quando necessário.
 
 Invertendo a sequência de operações obtém-se uma palavra que leva \(e_x\) ao vetor original. A escolha do resto e a regra de empate tornam o algoritmo determinístico.
 
@@ -663,7 +663,7 @@ Portanto, com composição de mapas da direita para a esquerda, uma palavra que 
 A matriz total é
 \[
 M(\rho)=U L^{-1}U L^{-1}
-=\begin{pmatrix}5&-2\\3&-1\end{pmatrix},
+=\begin{pmatrix}5&3\\3&2\end{pmatrix},
 \]
 e, de fato,
 \[

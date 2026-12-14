@@ -2,7 +2,7 @@
 
 **Autor:** Leandro Sabino dos Santos  
 **Data:** 14/12/2026  
-**Estado:** proposição quantitativa para a preservação de embeddings e isotopia de arcos; a extensão ambiente relativa à fronteira permanece condicionada à auditoria específica indicada ao final.
+**Estado:** proposição quantitativa para a preservação de embeddings; o Corolário da Seção 9 estabelece a extensão ambiente relativa à fronteira quando os colares são fixos.
 
 ## 1. Parametrização e hipóteses
 
@@ -150,7 +150,7 @@ Também não se obtém:
 
 ## 6. Próxima etapa
 
-1. Verificar uma formulação publicada do teorema de extensão de isotopia para arcos próprios com fronteira e colar fixos.
+1. A extensão ambiente para colares fixos foi fechada na Seção 9; investigar agora extremidades móveis e condições relativas mais fracas.
 2. Comparar \(\sigma(\ell_0)\) com estimativas via alcance tubular e espessura.
 3. Construir exemplos em que a cota se degrada quando a curva aproxima dois trechos não adjacentes.
 4. Formular a versão PL com distância entre arestas e ângulos de vértices.

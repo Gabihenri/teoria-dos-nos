@@ -2392,3 +2392,66 @@ A Figura 1 do artigo descreve a convenção geral de colagem: \(T_2\) é girado 
 - **Não deduzido:** shifts de \(\delta\), sistemas locais, multiplicidades e a operação completa de soma de multicurvas.
 
 Fonte primária: Kotelskiy–Watson–Zibrowius, *Thin Links and Conway Spheres*, Figura 1 e §7.8, DOI: https://doi.org/10.1112/S0010437X24007152.
+
+
+## 47. Parametrização apontada e correção da ação intermediária
+
+### 47.1. A estrutura pontuada é essencial
+
+A seção 5.1 define o objeto de Khovanov como um *pointed Conway tangle*: além dos quatro extremos, escolhe-se um extremo distinguido \(\ast\). A classificação geométrica usa \(S^2_{4,\ast}\), com esse puncture especial. Diferentemente de \(\operatorname{HFT}\), a parametrização de \(\widetilde{\operatorname{Kh}}\) utiliza dois arcos pontilhados, não quatro; as curvas não compactas podem terminar apenas nos três punctures não especiais. No recobrimento \(\mathbb R^2\setminus\mathbb Z^2\), o puncture especial é representado por quadrados marcados e os outros três por pontos marcados.
+
+A seção 5.3 identifica explicitamente
+\[
+\operatorname{Mod}(S^2_{4,\ast})\cong\operatorname{PSL}(2,\mathbb Z)
+\]
+como o grupo das classes que fixam o puncture especial. Essa é a ação matricial que parametriza slopes e curvas racionais/especiais. O artigo enuncia o Teorema 5.2 com a notação \(\operatorname{Mod}(S^2_4)\), mas, para a descrição por slopes em §5.3, a versão pontuada e o estabilizador de \(\ast\) são os dados inequívocos.
+
+Consequência para \(T_b\): antes de atribuir a matriz \(M_{\rm ef}\) à rotação de uma cópia de \(T_{41}\), é necessário identificar qual extremo é \(\ast\) em cada cópia e verificar se a rotação/colagem transporta esse extremo ao extremo distinguido da parametrização final. Se não o fizer, não temos uma ação direta do estabilizador pontuado na mesma coordenada; será preciso compor a rotação com uma reidentificação que restaure o apontamento.
+
+### 47.2. Correção de uma ação intermediária na seção 46
+
+Há uma correção algébrica necessária na explicação verbal da seção 46. Mantendo a convenção
+\[
+M=\begin{pmatrix}a&b\\c&d\end{pmatrix},
+\qquad x\longmapsto\frac{c+dx}{a+bx},
+\]
+e os geradores
+\[
+S=\begin{pmatrix}0&-1\\1&0\end{pmatrix},
+\qquad
+T=\begin{pmatrix}1&1\\0&1\end{pmatrix},
+\]
+as ações individuais são
+\[
+S(x)=-\frac1x,\qquad T(x)=\frac{x}{1+x},
+\qquad T^{-4}(x)=\frac{x}{1-4x}.
+\]
+Portanto não é correto dizer que \(T^{-4}\) age por \(x\mapsto x-4\) nesta convenção. A composição correta, com produto matricial da direita para a esquerda, é
+\[
+S(T^{-4}(x))
+=-\frac{1-4x}{x}
+=4-\frac1x.
+\]
+E, de fato,
+\[
+ST^{-4}
+=\begin{pmatrix}0&-1\\1&-4\end{pmatrix}
+=-\begin{pmatrix}0&1\\-1&4\end{pmatrix}
+=-M_{\rm ef}.
+\]
+Assim, a fatoração em \(\operatorname{PSL}(2,\mathbb Z)\) continua correta; corrige-se apenas a descrição da ação intermediária de \(T^{-4}\). O sinal global não altera a classe projetiva.
+
+### 47.3. O que a fonte permite concluir sobre a rotação
+
+A Figura 1 e a definição de colagem mostram \(T_2\) girado em torno do eixo vertical para formar a decomposição do link. Já §7.8 afirma que \(T_b\) é a soma de duas cópias de \(T_{4_1}\), após girar uma delas por \(\pi/2\). A fonte não fornece, nessa passagem, a identificação do extremo distinguido antes/depois da rotação nem a palavra de Dehn twists da parametrização pontuada.
+
+Logo, os dados publicados sustentam a existência da operação geométrica de rotação e da soma, mas não identificam por si só a rotação com \(ST^{-4}\). A matriz da etapa 45 permanece uma transformação efetiva inferida dos slopes, não uma reconstrução topológica da rotação.
+
+### 47.4. Estado e tarefas verificáveis
+
+- **Fonte textual confirmada:** §5.1–5.3 descreve o pointed Conway tangle, o puncture especial, os dois arcos parametrizantes e \(\operatorname{Mod}(S^2_{4,\ast})\cong\operatorname{PSL}(2,\mathbb Z)\).
+- **Correção matemática:** \(T^{-4}(x)=x/(1-4x)\), e \(S\circ T^{-4}(x)=4-1/x\).
+- **Ainda em aberto:** identificar o extremo especial no diagrama de \(T_{4_1}\), seguir sua imagem na rotação de \(\pi/2\), e obter a identificação pontuada induzida pela soma.
+- **Não autorizado pelos dados atuais:** concluir que a rotação geométrica isolada seja \(ST^{-4}\), ou inferir shifts absolutos e multiplicidades a partir da ação nos slopes.
+
+Fonte primária: Kotelskiy–Watson–Zibrowius, *Thin Links and Conway Spheres*, §§5.1–5.3 e 7.8, DOI: https://doi.org/10.1112/S0010437X24007152.

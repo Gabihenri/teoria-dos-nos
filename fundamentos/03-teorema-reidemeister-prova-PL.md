@@ -446,7 +446,7 @@ No plano, tome o ramo fixo
 \[
 a=\{(x,0):-2\leq x\leq 2\}.
 \]
-Para cada \(t\in[-1,1]\), defina o ramo móvel \(b_t\) como a cadeia poligonal com vértices, nesta ordem,
+Para cada \(t\in[-\tfrac12,\tfrac12]\), defina o ramo móvel \(b_t\) como a cadeia poligonal com vértices, nesta ordem,
 \[
 p_-=(-2,1),\quad r_-=(-1,1),\quad
 v_t=(0,-t),\quad r_+=(1,1),\quad p_+=(2,1).

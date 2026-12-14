@@ -12,7 +12,8 @@
 
 - [Fundamentos](fundamentos/README.md)
   - [Fundamentos I — Nós, enlaces e equivalência](fundamentos/01-nos-enlaces-equivalencia.md)
-  - [Fundamentos II — Demonstração do teorema de Reidemeister (caso suave)](fundamentos/02-teorema-reidemeister-prova-suave.md)
+  - [Fundamentos II — Prova do teorema de Reidemeister, caso suave](fundamentos/02-teorema-reidemeister-prova-suave.md)
+  - [Fundamentos III — Prova do teorema de Reidemeister, categoria PL](fundamentos/03-teorema-reidemeister-prova-PL.md)
 - [Bibliografia](bibliografia/README.md)
 - [Diário de pesquisa](diario_de_pesquisa/README.md)
 - [Problemas abertos](problemas_abertos/README.md)

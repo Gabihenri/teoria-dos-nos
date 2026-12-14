@@ -90,6 +90,20 @@ A abordagem de Cattabriga–Francaviglia utiliza subdivisões e \(\Delta\)-moves
 
 As duas abordagens são compatíveis em espírito — ambas reduzem uma alteração espacial a operações PL locais —, mas não são idênticas na formulação. A demonstração aqui adotada segue diretamente o Teorema A.4 de Kawauchi e não depende do lema de equivalência por \(\Delta\)-moves do Teorema 2.2.9 de Cattabriga–Francaviglia.
 
+## 8. Comparação com a prova suave por transversalidade
+
+Queffelec apresenta uma prova de Reidemeister por transversalidade multijatos para famílias suaves \(f_t:S^1\hookrightarrow\mathbb R^3\). O argumento organiza as falhas de regularidade da projeção em três tipos:
+
+- falha de imersão da projeção em um ponto simples, que produz localmente uma cúspide e, ao atravessar o parâmetro excepcional, o movimento I;
+- ponto triplo da projeção, isolado no parâmetro, que produz o movimento III após controlar as alturas das três ramas;
+- tangência de dois ramos em um ponto duplo, que produz o movimento II.
+
+Fora desses parâmetros excepcionais, a projeção permanece um diagrama regular e varia por isotopia planar. O texto também verifica que não há outros tipos genéricos de evento: pontos duplos transversais apenas se transportam; pontos simples sem falha de imersão também; multiplicidades maiores são excluídas por codimensão.
+
+**Limite da comparação:** Queffelec trabalha com mapas suaves e usa transversalidade de multijatos. Não se pode aplicar diretamente esse teorema a uma família PL sem justificar uma suavização ou uma aproximação relativa aos extremos que preserve a classe de isotopia e controle a projeção. Portanto, esta fonte fortalece a compreensão dos modelos locais e oferece um roteiro de prova, mas não fecha a reconstrução PL de Kawauchi.
+
+Referência completa: H. Queffelec, “Reidemeister’s theorem using transversality”, *Bulletin of the Australian Mathematical Society* 111 (2025), no. 2, 356–367, DOI 10.1017/S0004972724000844; preprint arXiv:2406.18203.
+
 ## 7. Referências
 
 - A. Kawauchi, *A Survey of Knot Theory*, Birkhäuser Verlag, Basel, Boston, Berlin, 1996, Appendix A, “The equivalence of several notions of ‘link equivalence’”, pp. 221–223, especialmente Theorems A.3 e A.4. DOI: [10.1007/978-3-0348-9227-8](https://doi.org/10.1007/978-3-0348-9227-8).

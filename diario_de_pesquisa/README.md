@@ -142,3 +142,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Escala do recobrimento e critério de rede para os arcos Khovanov — 14/12/2026](escala-do-recobrimento-e-criterio-lattice-arcos-2026-12-14.md)
 
 - [Auditoria das fontes da parametrização por dois arcos — KWZ19 — 14/12/2026](auditoria-fontes-parametrizacao-arcos-KWZ19-2026-12-14.md)
+
+- [Resultado publicado sobre o twist dos dois punctures inferiores e distinção entre r_n e s_{2n} — 14/12/2026](resultado-publicado-twist-lower-punctures-rn-sn-2026-12-14.md)

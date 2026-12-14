@@ -7,4 +7,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Desenvolvimento: teorema de Reidemeister, caso suave — 14/12/2026](desenvolvimento-reidemeister-2026-12-14.md)
 - [Desenvolvimento: teorema de Reidemeister, categoria PL — 14/12/2026](desenvolvimento-reidemeister-PL-2026-12-14.md)
 - [Auditoria do Apêndice A de Kawauchi — 14/12/2026](auditoria-kawauchi-appendix-A-2026-12-14.md)
+- [Auditoria local do teorema de Reidemeister PL — 14/12/2026](auditoria-local-reidemeister-PL-2026-12-14.md)
 - [Ponte entre cruzamentos poligonais e nós — 14/12/2026](ponte-cruzamentos-nos-2026-12-14.md)

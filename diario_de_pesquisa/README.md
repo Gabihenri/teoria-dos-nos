@@ -105,3 +105,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Segunda auditoria da família especial: Figura 14 e equivariância — 14/12/2026](segunda-auditoria-figura14-equivariancia-2026-12-14.md)
 
 - [Ação algébrica do twist sobre o grupo livre — 14/12/2026](acao-twist-grupo-livre-abelianizacao-2026-12-14.md)
+
+- [Teste explícito de não trivialidade do twist em classes livres — 14/12/2026](testemunha-nao-trivialidade-twist-classes-livres-2026-12-14.md)

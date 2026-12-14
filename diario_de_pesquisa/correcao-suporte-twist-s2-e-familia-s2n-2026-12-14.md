@@ -53,3 +53,8 @@ https://arxiv.org/abs/1909.04267
 - **Em aberto:** ação nos arcos Khovanov e equivalência bigraduada de grau zero.
 
 Esta nota substitui explicitamente o argumento de suporte disjunto usado no registro anterior.
+
+
+## Errata posterior — 14/12/2026
+
+A afirmação desta nota de que não se pode escolher o suporte do twist disjunto de uma curva paralela ao núcleo está incorreta. Uma curva paralela pode ser posicionada fora de um anel de suporte suficientemente estreito e, assim, ser fixada ponto a ponto pelo representante do Dehn twist. A prova para (s_4(0)), usando a posição superior mostrada na Figura 5(b), está registrada em [Fixação geométrica de s₄(0) pelo twist D₀](fixacao-geometrica-s4-zero-twist-D0-2026-12-14.md). Esta errata corrige o argumento, não afirma equivalência bigraduada.

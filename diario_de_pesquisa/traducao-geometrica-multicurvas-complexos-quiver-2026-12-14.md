@@ -304,71 +304,76 @@ O passo 2 continua sendo o núcleo geométrico delicado. A figura publicada fixa
 **Estado:** as regras de graduação e a função da retração estão identificadas; ainda não foi derivada uma fórmula fechada que leve diretamente de \((p,q)\) aos rótulos \(D,S\) e às direções de todas as setas. O próximo teste controlado deve usar uma curva racional simples e reconstruir explicitamente cada subarco no quiver, cotejando com o complexo conhecido.
 
 
-## 12. Calibração explícita: tangles racionais de \(n\) torções
+## 12. Calibração explícita: tangles racionais de \(n\) torções — transcrição corrigida
 
-A página impressa 56 de Kotelskiy–Watson–Zibrowius, Exemplo 6.2, fornece uma família explícita de complexos para os tangles racionais \(T_n\) e \(T_{-n}\). A leitura deve ser feita diretamente na fórmula tipográfica da página, não apenas no OCR.
+A fonte primária foi conferida diretamente no PDF de Kotelskiy–Watson–Zibrowius, *Immersed Curves in Khovanov Homology*, página impressa 56, Exemplo 6.2 (PDF arXiv v2, página 55, Figura/fórmulas imediatamente antes da Figura 28). A transcrição abaixo substitui a tentativa anterior e deve prevalecer sobre qualquer OCR.
 
-Para \(n>0\), a cadeia de \(T_n\) começa com
+O artigo afirma que o invariante de arco do tangle trivial é um único arco da Figura 2a. Os invariantes dos tangles de \(n\) torções são obtidos aplicando a esse arco as torções de Dehn correspondentes. A cadeia algébrica é apresentada explicitamente:
+
+Para \(n>0\), os termos exibidos seguem o padrão
 \[
-{}_0^{\,n}\circ
+n_0\,\circ
 \xrightarrow{S}
-{}_1^{\,n+1}\bullet
+(n+1)_1\,\bullet
 \xrightarrow{D}
-{}_2^{\,n+3}\bullet
+(n+3)_2\,\bullet
 \xrightarrow{S^2}
-{}_3^{\,n+5}\bullet
+(n+5)_3\,\bullet
 \xrightarrow{D}\cdots
-\xrightarrow{\phantom{D}}
-{}_n^{\,3n-1}\bullet .
+\xrightarrow{}
+(3n-1)_n\,\bullet .
 \]
-A notação usa o índice inferior para a graduação homológica \(h\) e o superior para a graduação quântica \(q\). A fórmula publicada é uma cadeia linear; os termos intermediários e o padrão final devem ser lidos com a restrição de índices da figura, sem extrapolar um último rótulo quando \(n\) é pequeno.
+Aqui o número superior é a graduação quântica \(q\), o inferior é a graduação homológica \(h\); os rótulos das setas são os que aparecem sobre as setas na fórmula impressa. O padrão visível é \(S,D,S^2,D,\ldots\); a fórmula tipográfica completa deve ser consultada para instâncias pequenas, nas quais a sequência truncada não deve ser completada artificialmente.
 
-Para a família negativa, a fórmula impressa é apresentada da esquerda para a direita como
+Para \(T_{-n}\), a fórmula impressa é orientada da esquerda para a direita e começa em
 \[
-{}_{-n}^{\,-3n+1}\circ
-\xrightarrow{\ \cdots\ }
-{}_{-3}^{\,-n-5}\circ
-\xrightarrow{S^2}
-{}_{-2}^{\,-n-3}\bullet
+(-3n+1)_{-n}\,\bullet
+\longrightarrow\cdots
 \xrightarrow{D}
-{}_{-1}^{\,-n-1}\bullet
+(-n-5)_{-3}\,\circ
+\xrightarrow{S^2}
+(-n-3)_{-2}\,\bullet
+\xrightarrow{D}
+(-n-1)_{-1}\,\bullet
 \xrightarrow{S}
-{}_{0}^{\,-n}\circ .
+(-n)_0\,\circ .
 \]
-O primeiro trecho, indicado por reticências na fonte, não deve ser completado por simetria sem consulta à expressão integral. A fórmula é registrada aqui como referência de comparação, mas não será usada para inferir uma regra geral de inclinação antes de verificar os índices e os tipos em cada caso particular.
+O trecho omitido não será reconstruído por simetria: a fonte mostra reticências. Em particular, a transcrição anterior que começava com \((-n)_0\circ\) e terminava em \((-3n+1)_{-n}\circ\) estava invertida quanto aos extremos e incorreta quanto ao tipo do primeiro gerador. Esta versão corrigida é a referência documental.
 
-### 12.1. O que este exemplo realmente demonstra
+### 12.1. Verificação das graduações
 
-- A correspondência segmento \(\mapsto\) caminho no quiver \(\mapsto\) potência de \(S\) ou \(D\) é explicitamente afirmada em KWZ, seção 1.2.
-- A família racional \(T_n\) tem uma descrição algébrica explícita; geometricamente, sua curva é obtida da curva do tangle trivial por torções de Dehn.
-- Assim, \(T_n\) fornece uma família de calibração independente para qualquer algoritmo que reconstrua rótulos a partir do levantamento geométrico.
-- Não é correto identificar *arrow pushing* com a leitura de um subarco da curva. Em KWZ, *arrow pushing* é parte do procedimento de simplificação de precurvas/estruturas algébricas para obter a curva; a leitura da curva de volta para o complexo usa a retração por deformação ao quiver.
-
-### 12.2. Testes de graduação na família positiva
-
-A sequência inicial permite verificar as regras de graduação sem ambiguidade:
-\[
-q(S)=-1,\quad q(D)=-2,\quad q(S^2)=-2.
-\]
-Para cada seta \(x\xrightarrow a y\), verificar:
+Para cada seta \(x\xrightarrow a y\), as convenções são
 \[
 h(y)-h(x)=1,\qquad q(y)-q(x)=-q(a).
 \]
-No padrão impresso:
+Como \(q(S)=-1\), \(q(D)=-2\) e \(q(S^2)=-2\):
 - \(S\) aumenta \(q\) em 1;
 - \(D\) aumenta \(q\) em 2;
 - \(S^2\) aumenta \(q\) em 2.
 
-A graduação não distingue \(D\) de \(S^2\); o caminho no quiver é que o faz. Esta família fornece, portanto, um teste concreto para a distinção geométrica entre os dois caminhos.
+A graduação não distingue \(D\) de \(S^2\). A distinção é geométrica: os caminhos no quiver embutido são diferentes, embora tenham o mesmo grau quântico e preservem o tipo de vértice.
 
-### 12.3. Plano de verificação computacional
+### 12.2. O que o Exemplo 6.2 fornece — e o que não fornece
 
-Para cada \(n=1,2,3,4\):
-1. Obter a curva \(BN(\widetilde T_n)\) pela curva trivial e pela torção de Dehn correspondente.
-2. Colocá-la em posição transversal em relação aos dois arcos parametrizadores.
-3. Enumerar os geradores e seus tipos.
-4. Para cada subarco entre geradores consecutivos, retrair explicitamente ao quiver e registrar a palavra.
-5. Comparar as palavras com a cadeia publicada no Exemplo 6.2.
-6. Aplicar os testes de graduação e as relações \(DS=SD=0\) (na notação da álgebra do artigo).
+O resultado explícito é mais forte do que uma simples lista de complexos: para os tangles de \(n\) torções, o invariante de arco é obtido aplicando torções de Dehn à curva do tangle trivial. O artigo afirma ainda que, sobre \(\mathbb F_2\), o invariante de arco de qualquer tangle racional é obtido empurrando o componente do tangle que não contém o ponto de redução para a fronteira da bola. Os autores dizem esperar a mesma afirmação sobre um corpo geral, mas não a demonstram nesse exemplo.
 
-**Limite atual:** a fórmula publicada é um benchmark para os complexos de tangles racionais de torção; ainda não foi demonstrado que a palavra de cruzamentos obtida do segmento de inclinação \(p/q\), por si só, reproduz a cadeia. A reconstrução do caminho retraído continua necessária.
+Portanto:
+- para a família de \(n\)-twist tangles, temos uma construção geométrica por torções de Dehn;
+- para tangles racionais gerais, o texto fornece a afirmação sobre \(\mathbb F_2\);
+- não se deve afirmar que a fórmula linear acima, sozinha, descreve todos os tangles racionais;
+- também não se deve confundir a construção por torção de Dehn com uma fórmula universal que extraia \(D,S\) de \((p,q)\) sem registrar a palavra de torções e a parametrização.
+
+### 12.3. Novo caminho de investigação
+
+A família \(T_n\) permite testar a tradução em um caso controlado. O procedimento correto é:
+1. partir do arco trivial da Figura 2a;
+2. aplicar a torção de Dehn indicada para obter a curva de \(T_n\);
+3. colocar a curva em posição transversal aos arcos parametrizadores;
+4. identificar os geradores como interseções;
+5. retrair cada subarco ao quiver embutido e ler o caminho;
+6. comparar os rótulos obtidos com o padrão \(S,D,S^2,D,\ldots\) da cadeia publicada;
+7. conferir as graduações e as relações \(DS=SD=0\).
+
+**Estado:** a cadeia do Exemplo 6.2 foi agora transcrita diretamente da fonte visual e corrigida. Ainda não construímos a retração de cada subarco da curva torcida; essa continua sendo a etapa necessária para demonstrar, geometricamente, por que os rótulos alternam entre \(D\) e \(S^2\) após o primeiro \(S\).
+
+Fonte: Kotelskiy–Watson–Zibrowius, *Immersed Curves in Khovanov Homology*, Exemplo 6.2, p. 56, https://arxiv.org/abs/1910.14584.

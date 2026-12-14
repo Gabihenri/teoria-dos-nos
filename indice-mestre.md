@@ -115,3 +115,6 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
   - [Fundamentos XLII — Estabilizador horizontal e ambiguidade da parametrização](fundamentos/42-estabilizador-horizontal-e-ambiguidade-parametrizacao.md)
 
   - [Fundamentos XLIII — Estabilização especial horizontal em HFT](fundamentos/43-estabilizacao-especial-horizontal-resultado-hft.md)
+
+
+- [Auditoria da fonte computacional kht++ para o complexo de T_a — 14/12/2026](auditoria-fonte-computacional-khtpp-Ta-2026-12-14.md)

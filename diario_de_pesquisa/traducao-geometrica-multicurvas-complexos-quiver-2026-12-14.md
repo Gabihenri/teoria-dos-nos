@@ -814,3 +814,45 @@ Até que isso seja feito, qualquer sequência proposta de rótulos seria conject
 **Classificação:** decomposição em seis interseções e sete subarcos — cálculo geométrico exato; identificação dos caminhos no quiver — pendente; rótulos dos diferenciais — não atribuídos.
 
 Fonte primária: Kotelskiy–Watson–Zibrowius, *Immersed Curves in Khovanov Homology*, Figuras 1–2 e explicação subsequente, pp. 2–3. https://arxiv.org/pdf/1910.14584.
+
+
+## 19. Estrutura do recobrimento: classes de paridade e limite da Figura 1
+
+A leitura direta das Figuras 1 e 2 de Kotelskiy–Watson–Zibrowius esclarece a estrutura que precisa ser levantada. A Figura 1 mostra simultaneamente o puncture especial, os dois arcos cinzentos de parametrização e o quiver embutido; o texto afirma que a superfície se retrai por deformação nesse quiver. A Figura 2 mostra como uma curva atravessa a parametrização e como seus segmentos são interpretados após essa retração.
+
+No modelo \(T^2=\mathbb R^2/(2\mathbb Z)^2\) usado para registrar os quatro pontos de ramificação por classes de paridade, a projeção
+\[
+\mathbb R^2\longrightarrow T^2\longrightarrow S^2_{4,*}
+\]
+leva os pontos da rede \(\mathbb Z^2\) aos quatro punctures. As classes são determinadas por
+\[
+(x,y)\pmod 2\in\{(0,0),(1,0),(0,1),(1,1)\}.
+\]
+A involução hiperlíptica identifica \((x,y)\) com \((-x,-y)\); em particular, os quatro pontos de ramificação correspondem às quatro classes de paridade.
+
+Para a curva do caso \(3/5\),
+\[
+\lambda(t)=(5t,3t),
+\]
+os extremos são
+\[
+(0,0)\equiv(0,0)\pmod2,\qquad
+(5,3)\equiv(1,1)\pmod2.
+\]
+Logo, os extremos projetam em dois punctures distintos. Como \(\gcd(5,3)=1\), o segmento não contém ponto inteiro em seu interior: se \((5t,3t)\in\mathbb Z^2\), então \(5t,3t\in\mathbb Z\), e a coprimalidade força \(t\in\mathbb Z\); no intervalo aberto não há tal valor. Isso confirma que não há puncture intermediário sobre o segmento.
+
+Os seis encontros com as retas inteiras verticais e horizontais são, portanto, encontros com os arcos levantados da parametrização em pontos que não são punctures. A palavra de tipos \(\bullet\circ\bullet\bullet\circ\bullet\) permanece consistente com essa descrição.
+
+### 19.1. O dado que a figura não fornece
+
+A Figura 1 fixa topologicamente o embedding do quiver e a retração, mas não fornece uma parametrização coordenada do grafo no recobrimento \(\mathbb R^2\), nem uma lista de suas cópias por transformações de deck. Não é legítimo, portanto, desenhar uma malha periódica para o quiver a partir apenas da posição esquemática dos elementos na figura e usá-la para declarar os caminhos dos sete subarcos.
+
+A construção correta precisa de uma das seguintes entradas equivalentes:
+- um modelo explícito do embedding celular do quiver na esfera, com os dois arcos de parametrização e a identificação dos punctures;
+- ou uma descrição combinatória do grafo e das regiões complementares, suficiente para reconstruir seu levantamento e a retração.
+
+Com essa entrada, cada segmento \(\alpha_i\) poderá ser comparado com os caminhos do grafo levantado, mantendo os extremos fixos e a classe de homotopia relativa à parametrização. Só então os rótulos \(D,S,S^2\) e as direções das setas estarão determinados.
+
+**Classificação:** classes de paridade dos extremos e ausência de punctures interiores — verificação aritmética exata; embedding topológico do quiver — publicado na Figura 1; levantamento coordenado do quiver e retração dos sete subarcos — ainda não construídos.
+
+Fontes: Kotelskiy–Watson–Zibrowius, *Immersed Curves in Khovanov Homology*, Figura 1 e texto associado, p. 2; Figura 2 e explicação da retração, pp. 3–4. https://arxiv.org/pdf/1910.14584.

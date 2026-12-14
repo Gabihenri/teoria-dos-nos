@@ -18,7 +18,7 @@ Na seção 4, p. 238–239, de *Khovanov homology and strong inversions*, os aut
 \[
 \chi(4_1^1)=h^{2.5}\delta^{5.5}V_x\oplus h^{6.5}\delta^{4.5}V_x.
 \]
-A figura da tabela mostra separadamente os painéis \(4_1^1\) e \(4_1^2\), com os números absolutos indicados no canto inferior esquerdo: para \(4_1^1\), \((\delta,h)=(4,2)\); para \(4_1^2\), \((\delta,h)=(-6,-7)\), conforme a convenção de leitura descrita no texto. O texto alerta que, na comparação com a referência [10] daquele artigo, a graduação \(\delta\) tem sinal oposto e a graduação quântica é duas vezes maior.
+A figura da tabela mostra separadamente os painéis de 4_1^1 e 4_1^2, com dois números de referência no canto inferior esquerdo de cada painel. O texto explica que o número superior indica a coordenada delta e o inferior a coordenada homológica do canto inferior-esquerdo da grade; eles são uma origem de referência para ler os pontos da grade, não uma lista de todos os bigradings dos geradores. O texto alerta que, na comparação com a referência [10] daquele artigo, a graduação \(\delta\) tem sinal oposto e a graduação quântica é duas vezes maior.
 
 ## 3. Por que a identificação ainda não está fechada
 

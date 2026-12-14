@@ -113,6 +113,27 @@ class ThinMulticurveTests(unittest.TestCase):
         self.assertTrue(certificate["cross_check"])
 
 
+
+    def test_shared_boundary_requires_one_rational_fiber(self):
+        C = [Line("-1", 0, 1), Line("1/2", 1, 1), Line("1", 1, 1)]
+        D = [Line("inf", -1, 0), Line("1", -1, 1)]
+        certificate = __import__("thin_multicurves").thin_gluing_certificate(C, D)
+        self.assertTrue(certificate["theta_union_covers"])
+        self.assertEqual(certificate["common_boundary"], ["1"])
+        self.assertFalse(certificate["boundary_checks"]["1"])
+        self.assertFalse(certificate["thin"])
+        self.assertTrue(certificate["cross_check"])
+
+    def test_shared_boundary_passes_if_one_fiber_is_rational(self):
+        C = [Line("-1", 0, 1), Line("1/2", 1, 1), Line("1", 1, 1)]
+        D = [Line("inf", -1, 0), Line("1", -1, 0)]
+        certificate = __import__("thin_multicurves").thin_gluing_certificate(C, D)
+        self.assertTrue(certificate["theta_union_covers"])
+        self.assertEqual(certificate["common_boundary"], ["1"])
+        self.assertTrue(certificate["boundary_checks"]["1"])
+        self.assertTrue(certificate["thin"])
+        self.assertTrue(certificate["cross_check"])
+
     def test_deterministic_gluing_crosscheck_sample(self):
         rng = random.Random(20261214)
         slopes = ["-1", "0", "1/2", "1", "inf"]

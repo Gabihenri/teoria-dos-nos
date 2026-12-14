@@ -55,3 +55,5 @@ A prova suave e a prova PL são apresentadas como abordagens distintas. Nenhuma 
 - [Fundamentos XXIX — Limites do Teorema 6.16 para o problema do estabilizador](29-limites-teorema-6-16-estabilizador.md): delimita o que os line sets preservam e impede inferir igualdade graduada sem injetividade.
 
 - [Fundamentos XXX — Correção: linearidade de todas as componentes de Khovanov](30-linearidade-componentes-khovanov-correcao.md): registra que o Teorema 5.13 inclui componentes especiais na classe técnica de curvas lineares.
+
+- [Fundamentos XXXI — Parametrização dos geradores e escopo correto da linearidade](31-parametrizacao-geradores-e-escopo-linearidade.md): explicita a correspondência arcos–geradores–diferenciais e corrige o alcance do Teorema 5.13.

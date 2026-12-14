@@ -140,3 +140,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Ação explícita do twist horizontal em homologia relativa do toro — 14/12/2026](acao-explicita-twist-homologia-relativa-toro-2026-12-14.md)
 
 - [Escala do recobrimento e critério de rede para os arcos Khovanov — 14/12/2026](escala-do-recobrimento-e-criterio-lattice-arcos-2026-12-14.md)
+
+- [Auditoria das fontes da parametrização por dois arcos — KWZ19 — 14/12/2026](auditoria-fontes-parametrizacao-arcos-KWZ19-2026-12-14.md)

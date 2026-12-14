@@ -103,6 +103,14 @@ class ThinMulticurveTests(unittest.TestCase):
         self.assertTrue(certificate["cross_check"])
         self.assertEqual(certificate["thin"], certificate["theorem_prediction"])
 
+    def test_same_single_support_union_checks_complement(self):
+        C = [Line("0", 0, 0)]
+        D = [Line("0", 1, 0)]
+        certificate = __import__("thin_multicurves").thin_gluing_certificate(C, D)
+        self.assertTrue(certificate["theorem_applicable"])
+        self.assertFalse(certificate["theta_union_covers"])
+        self.assertTrue(certificate["cross_check"])
+
     def test_both_exceptional_falls_back_to_definition(self):
         C = [Line("0", 0, 0), Line("1", 2, 0)]
         D = [Line("1/2", 0, 0), Line("inf", 2, 0)]

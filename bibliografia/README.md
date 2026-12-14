@@ -15,6 +15,8 @@ Priorizar textos de referência, artigos originais dos invariantes e fontes que 
 
 - A. Kawauchi, *A Survey of Knot Theory*, Birkhäuser Verlag, Basel, Boston, Berlin, 1996, xxi + 423 p., ISBN 978-3-7643-5124-3 (hardcover), DOI: [10.1007/978-3-0348-9227-8](https://doi.org/10.1007/978-3-0348-9227-8). É a obra indicada como referência [10] nas notas de Cattabriga–Francaviglia; ali o sobrenome aparece grafado incorretamente como “Kavanuchi”. O Apêndice A, pp. 221–223, foi consultado; contém os Teoremas A.3 e A.4 usados na versão atual do capítulo PL.
 
+- H. Queffelec, “Reidemeister’s theorem using transversality”, *Bulletin of the Australian Mathematical Society* **111** (2025), no. 2, 356–367. DOI: [10.1017/S0004972724000844](https://doi.org/10.1017/S0004972724000844); preprint [arXiv:2406.18203](https://arxiv.org/abs/2406.18203), 2024. Prova suave por transversalidade multijatos; útil para analisar os eventos locais, mas não constitui por si só uma demonstração na categoria PL.
+
 ## Observações de auditoria
 
 A auditoria localizou e consultou a referência [10]: A. Kawauchi, *A Survey of Knot Theory*, Appendix A, pp. 221–223. O capítulo PL foi atualizado para seguir diretamente os Teoremas A.3 e A.4 de Kawauchi. A exposição autônoma dos subcasos locais da passagem de disk moves triangulados a movimentos de Reidemeister ainda requer figuras e verificação detalhada.

@@ -27,6 +27,7 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa 62 — auditoria das entradas kht++ e das orientações de fronteira — 14/12/2026](etapa-62-auditoria-entradas-khtpp-e-orientacoes-de-fronteira-2026-12-14.md)
 - [Etapa 63 — limite da orientação superior e reconstrução Morse — 14/12/2026](etapa-63-limite-da-orientacao-superior-e-reconstrucao-morse-2026-12-14.md)
 - [Etapa 64 — auditoria da seção 7.8 e limites da colagem de T_b — 14/12/2026](etapa-64-auditoria-secao-78-e-limites-da-colagem-de-tb-2026-12-14.md)
+- [Etapa 65 — fonte KWZ21a, duas inversões do figure-eight e dados kht++ — 14/12/2026](etapa-65-fonte-kwz21a-duas-inversoes-de-figura-oito-e-dados-khtpp-2026-12-14.md)
 - [Estabilidade local C1 de arcos próprios — 14/12/2026](estabilidade-C1-arcos-2026-12-14.md)
 - [Raio geométrico explícito de estabilidade — 14/12/2026](raio-geometrico-estabilidade-2026-12-14.md)
 - [Auditoria: reach, thickness e estabilidade de arcos — 14/12/2026](auditoria-reach-thickness-arcos-2026-12-14.md)

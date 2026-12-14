@@ -105,3 +105,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
   - [Fundamentos XL — Leitura combinatória da Figura 5(d)](fundamentos/40-leitura-combinatoria-figura5d-curva-especial.md)
 
   - [Fundamentos XLI — Bigraduação nos arcos parametrizadores](fundamentos/41-bigraduacao-como-funcao-nos-arcos-parametrizadores.md)
+
+  - [Fundamentos XLII — Estabilizador horizontal e ambiguidade da parametrização](fundamentos/42-estabilizador-horizontal-e-ambiguidade-parametrizacao.md)

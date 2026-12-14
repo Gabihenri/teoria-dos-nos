@@ -16,3 +16,10 @@ Isso resolve a análise do filme para qualquer faixa que satisfaça as hipótese
 ## Precisão PL do evento RII
 
 A forma quadrática u²-(t-t0) é a forma normal suave, não uma parametrização literalmente PL. Para a categoria PL, use o ramo fixo a={(x,0): |x|≤1} e o ramo móvel formado pelos segmentos de v_t=(0,-t) a p_-=(-1,1) e p_+=(1,1). Para t>0 há dois cruzamentos; em t=0 o vértice está sobre a; para t<0 não há cruzamentos. Com alturas constantes distintas, os levantamentos permanecem disjuntos e a mudança é o movimento RII PL.
+
+
+## Correção do modelo com colares fixos
+
+O exemplo anterior, com dois segmentos ligando o vértice móvel diretamente aos extremos, não era constante em colares dos extremos. O capítulo agora inclui o modelo corrigido: ramo fixo a={(x,0): -2≤x≤2}; ramo móvel com vértices p-=(-2,1), r-=(-1,1), v_t=(0,-t), r+=(1,1), p+=(2,1). Os segmentos extremos são fixos. Para t<0 não há cruzamentos; para t>0 há dois; em t=0 ocorre a passagem PL do vértice pela aresta. Levantamentos em z=1 e z=0 garantem disjunção espacial e sobre/baixo constante.
+
+O modelo satisfaz a condição de colares fixos, mas ainda não demonstra que toda faixa de Tipo III oriunda do movimento triangular seja PL-equivalente a ele relativamente à fronteira e às peças adjacentes.

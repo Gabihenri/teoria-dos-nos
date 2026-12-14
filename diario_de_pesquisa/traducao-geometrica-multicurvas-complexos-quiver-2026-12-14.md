@@ -894,3 +894,35 @@ Não se deve substituir a Etapa B pela matriz \(SL(2,\mathbb Z)\): a matriz regi
 **Classificação:** embedding topológico e regra de retração — dados publicados e confirmados na Figura 1 e no texto de KWZ; transcrição combinatória completa da figura — pendente; identificação entre o pillowcase da inclinação \(3/5\) e a parametrização de KWZ — pendente; caminhos e rótulos dos sete subarcos — ainda não calculados.
 
 Fonte primária: Kotelskiy–Watson–Zibrowius, *Immersed Curves in Khovanov Homology*, p. 2, Figura 1 e texto associado; pp. 3–4, explicação da retração e leitura do diferencial. https://arxiv.org/pdf/1910.14584.
+
+
+## 21. Correção do modelo de recobrimento: puncture especial como quadrados marcados
+
+Uma fonte posterior dos próprios autores fornece uma descrição mais precisa do modelo de recobrimento para a parametrização de \(\widetilde{\mathrm{Kh}}\) e \(\widetilde{\mathrm{BN}}\): Kotelskiy–Watson–Zibrowius, *Thin Links and Conway Spheres*, seção 5.3 e seção 6.1, especialmente p. 30 (versão arXiv:2105.06308v3) e Figura 13d.
+
+O texto afirma explicitamente que o espaço de cobertura é \(\mathbb R^2\setminus\mathbb Z^2\), mas que, nessa representação:
+- os punctures não especiais são representados por pontos marcados;
+- o puncture especial é representado por quadrados marcados;
+- os dois arcos de parametrização terminam nos vértices desses quadrados (Figura 13d).
+
+Essa descrição corrige uma identificação usada nas seções 18–20 do diário: não se deve identificar o puncture especial com uma classe de paridade de pontos da rede inteira. A rede de pontos marcados representa os levantamentos dos punctures não especiais; o especial é codificado pela marcação de quadrados. Assim, a atribuição anterior “classe (0,0) = puncture especial” fica suspensa e deve ser retirada de qualquer cálculo futuro que dependa da identificação geométrica dos punctures.
+
+### 21.1. O que permanece válido no representante de inclinação \(3/5\)
+
+A curva afim escolhida
+\[
+\lambda(t)=(1+5t,3t),\qquad 0\le t\le1,
+\]
+tem extremos nos pontos inteiros \((1,0)\) e \((6,3)\), distintos. Na convenção da seção 6.1 de *Thin Links and Conway Spheres*, pontos inteiros são os marcadores dos punctures não especiais. Portanto, a escolha dos extremos é compatível com a exigência de ligar dois punctures não especiais.
+
+Além disso, a prova aritmética de que não há ponto inteiro no interior continua válida: se \(1+5t\) e \(3t\) são inteiros, então \(5t\) e \(3t\) são inteiros; como \(\gcd(5,3)=1\), segue que \(t\in\mathbb Z\), impossível para \(0<t<1\). A sequência de cruzamentos com as linhas inteiras e a palavra de tipos \(\bullet\circ\bullet\bullet\circ\bullet\) também não muda.
+
+O que não permanece certificado é a interpretação anterior dos quatro tipos de puncture por paridade, nem a afirmação de que o especial corresponde ao ponto inteiro de classe \((0,0)\). A tradução entre o toro duplo usado nas seções anteriores e a convenção de quadrados marcados de KWZ precisa ser refeita com um mapa explícito.
+
+### 21.2. Consequência metodológica
+
+A Figura 13d de *Thin Links and Conway Spheres* deve agora ser usada como referência principal para levantar os arcos parametrizadores e distinguir punctures especiais e não especiais no plano. A Figura 1 de *Immersed Curves in Khovanov Homology* continua sendo a referência para o quiver e a retração. São diagramas com funções distintas; não se deve fundi-los sem construir a identificação entre suas parametrizações.
+
+**Classificação:** distinção pontos marcados/quadrados marcados — afirmada explicitamente pelos autores; validade dos extremos inteiros de \(\lambda\) como não especiais — compatível com essa convenção; correspondência exata entre as coordenadas duplicadas anteriores e os quadrados marcados — pendente; caminhos de retração e rótulos dos sete diferenciais — pendentes.
+
+Fonte: A. Kotelskiy, L. Watson e C. Zibrowius, *Thin Links and Conway Spheres*, arXiv:2105.06308v3, seção 5.3, linhas relativas à cobertura \(\mathbb R^2\setminus\mathbb Z^2\), e seção 6.1, p. 30, especialmente a descrição da Figura 13d. https://arxiv.org/abs/2105.06308.

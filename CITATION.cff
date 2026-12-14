@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "Se este repositório for utilizado, cite-o como indicado abaixo."
+title: "Teoria dos Nós"
+authors:
+  - family-names: "dos Santos"
+    given-names: "Leandro Sabino"
+type: software

@@ -1,0 +1,5 @@
+# Diário de pesquisa
+
+Registro cronológico de decisões, leituras, definições, experimentos, conjecturas e resultados. Cada entrada deve ser datada e distinguir claramente o que foi demonstrado do que permanece como hipótese ou evidência computacional.
+
+- [Abertura do estudo — 13/12/2026](abertura-2026-12-13.md)

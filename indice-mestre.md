@@ -67,3 +67,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
   - [Fundamentos XXI — Componentes especiais e fechamentos racionais](fundamentos/21-componentes-especiais-e-fechamentos-racionais.md)
 
   - [Fundamentos XXII — Equivariância dos fechamentos e obstrução a simetria parabólica](fundamentos/22-equivariancia-fechamentos-twist-parabolico.md)
+
+  - [Fundamentos XXIII — Convenções matriciais para a ação nas inclinações](fundamentos/23-convencoes-matriciais-acao-inclinacoes.md)

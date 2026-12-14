@@ -67,3 +67,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Limites do Teorema 6.16 para o estabilizador — 14/12/2026](limites-teorema-6-16-estabilizador-2026-12-14.md)
 
 - [Correção sobre a linearidade das componentes Khovanov — 14/12/2026](linearidade-componentes-khovanov-correcao-2026-12-14.md)
+
+- [Parametrização dos geradores e escopo correto da linearidade — 14/12/2026](parametrizacao-geradores-escopo-linearidade-2026-12-14.md)

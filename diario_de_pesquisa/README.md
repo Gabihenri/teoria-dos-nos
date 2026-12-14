@@ -152,3 +152,4 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Auditoria corretiva do modelo tipo D: s₄(∞) versus s₂(∞) — 14/12/2026](auditoria-corretiva-modelo-tipo-D-s4-s2-2026-12-14.md)
 - [Realização computacional de s₂(0): registro KWZ21a/3_1 — 14/12/2026](realizacao-computacional-s2-zero-KWZ21a-3_1-2026-12-14.md)
 - [Ação de D₀ nos vértices dos arcos parametrizadores — 14/12/2026](acao-D0-nos-vertices-dos-arcos-parametrizadores-2026-12-14.md)
+- [Ação de D₀ na parametrização levantada: classes de vértices e imagens de linhas — 14/12/2026](acao-D0-figura13d-classes-vertices-e-arcos-2026-12-14.md)

@@ -61,3 +61,5 @@ A prova suave e a prova PL são apresentadas como abordagens distintas. Nenhuma 
 - [Fundamentos XXXII — Ação do twist sobre a família parametrizadora](32-acao-twist-familia-parametrizadora.md): calcula que \(D\) preserva horizontais e envia verticais a linhas de inclinação \(1/2\), explicando a dificuldade graduada.
 
 - [Fundamentos XXXIII — Cálculo local da graduação de interseção em Khovanov](33-calculo-local-graduacao-intersecao-kh.md): corrige a convenção de sinal e deriva \(\delta(\bullet)=\delta(y)-\delta(x)-i/2\) para os domínios básicos.
+
+- [Fundamentos XXXIV — Normalização absoluta da graduação na inclinação zero](34-normalizacao-absoluta-inclinacao-zero.md): identifica a decoração \(g=\delta_{|}-1/2\) e reduz o efeito do twist a um deslocamento ainda não calculado.

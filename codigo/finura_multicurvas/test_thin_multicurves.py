@@ -33,13 +33,18 @@ class ThinMulticurveTests(unittest.TestCase):
     def test_projective_order_and_negative_slopes(self):
         self.assertLess(slope_key("inf"), slope_key("-2"))
         self.assertLess(slope_key("-2"), slope_key("-1"))
-        self.assertLess(slope_key("-1"), slope_key("0"))
+        # The cyclic order starts at 0; negative slopes occur after infinity.
+        self.assertLess(slope_key("0"), slope_key("inf"))
+        self.assertLess(slope_key("inf"), slope_key("-2"))
+        self.assertLess(slope_key("-2"), slope_key("-1"))
+        self.assertGreater(slope_key("-1"), slope_key("0"))
         self.assertEqual(g(Line("inf", 0, 0), Line("-1", 0, 0)), 0)
         self.assertEqual(g(Line("-1", 0, 0), Line("inf", 0, 0)), -1)
 
     def test_canonical_rational_slopes(self):
         self.assertEqual(Line("2/4", 0, 0).slope, "1/2")
         self.assertEqual(Line("-2/-4", 0, 0).slope, "1/2")
+        self.assertEqual(Line("2/-4", 0, 0).slope, "-1/2")
 
     def test_mod_two_normalization_removes_duplicates(self):
         lines = [Line("3/5", 0, 0), Line("3/5", 2, 0)]

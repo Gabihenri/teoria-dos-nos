@@ -55,3 +55,6 @@ GitHub Actions runs the standard-library unittest suite on pushes and pull reque
 Table 1 of Kotelskiy–Watson–Zibrowius gives the Khovanov line data
 `{(inf,3,special), (inf,4,special), (4,3,rational)}`.
 For both coefficient groups Z and Z/2, `Theta(T41)={inf}`; the line set is not exceptional because its infinity fiber is not grading-consistent. The rational infinity filling is thin, while the rational zero filling is not. A regression test checks the complete support-point/gap profile and these two fillings.
+
+
+The T41 regression test was added in commit `5e5c58fcc2675ff42be61fbc104c850da7998120`; GitHub Actions run 7 passed all 24 tests on Python 3.12.

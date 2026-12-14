@@ -1,0 +1,55 @@
+# Auditoria da fonte computacional kht++ para o complexo de T_a — 14/12/2026
+
+## Objetivo
+
+Verificar se a base computacional citada por Lewark–Zibrowius [24] permite conferir a tipagem dos nove geradores do complexo associado a (T_a), cuja leitura visual da fórmula do Exemplo 5.1 parece conflitar com a contagem textual do Exemplo 5.3.
+
+## Fontes primárias e distinções
+
+1. O artigo de Lewark e Zibrowius identifica em sua referência [24] uma base de dados de invariantes de tangles de Khovanov calculados com `kht++`, hospedada em:
+   https://cbz20.raspberryip.com/code/khtpp/examples/RasmussenSOfSatellites.html
+2. O programa `kht++` tem repositório público:
+   https://github.com/cbz20/khtpp
+   A descrição do projeto informa que calcula invariantes de Khovanov para links e tangles. A documentação diz que foi desenvolvido especialmente para invariantes de tangles, inclusive multicurvas imersas e tangles de quatro extremidades.
+3. A base [24] e o repositório do programa são recursos distintos. O repositório público consultado contém diretórios de documentação, fontes e testes de exemplo; os testes visíveis são `3_1.kht` e `PT2m3.kht`. Não foi localizada ali uma cópia identificável da base [24] nem um arquivo de entrada que possa ser associado com segurança a (T_a).
+4. Foi localizado também o suplemento:
+   https://github.com/LLewark/theta
+   https://llewark.github.io/theta/
+   Esse suplemento publica dados de invariantes (artheta_c) de nós, com metadados de cálculos feitos por `kht++` e `khoca`. Não é, pelo conteúdo consultado, a base de dados de invariantes de tangles [24] e não fornece por si só a cadeia de nove geradores de (T_a). Não usar seus dados como confirmação da tipagem dos objetos de (T_a).
+
+## Resultado da auditoria
+
+**Resultado negativo, mas informativo:** a fonte computacional indicada pelos autores foi identificada e sua natureza foi confirmada, mas o endpoint da base [24] não pôde ser acessado nesta sessão. O repositório do software não contém, nos exemplos públicos examinados, os dados específicos necessários. Portanto, não há confirmação computacional independente da sequência (ullet/circ) dos nove geradores.
+
+A discrepância permanece aberta:
+- a leitura visual provisória dos glifos na fórmula do Exemplo 5.1 parece produzir cinco (ullet) e quatro (circ);
+- o Exemplo 5.3 declara três interseções com o arco esquerdo e seis com o arco superior;
+- a regra da Figura 12(b) associa arco esquerdo a (ullet) e arco superior a (circ), implicando três (ullet) e seis (circ).
+
+Não concluir que o artigo contém erro. A leitura dos glifos pode estar equivocada ou depender de uma convenção de apresentação ainda não compreendida.
+
+## Estado dos resultados
+
+**Confirmados pela fonte impressa:**
+- nove geradores e oito diferenciais no Exemplo 5.1;
+- graduações quânticas (q(D)=-2) e (q(S)=-1);
+- rótulos espaciais (S,D,S^2,D,S,D,S,D);
+- orientação do grafo compatível com as graduações, conforme transcrição registrada em [transcricao-complexo-Ta-auditoria-graduacao-2026-12-14.md](transcricao-complexo-Ta-auditoria-graduacao-2026-12-14.md).
+
+**Não confirmado:**
+- tipo individual (ullet/circ) de cada um dos nove geradores;
+- associação ponto a ponto entre os oito subarcos da curva azul e os caminhos rotulados no quiver;
+- qualquer identificação de (D,S) com meridianos ou palavras do grupo fundamental. Essa identificação não é autorizada pela fonte.
+
+## Próximos passos técnicos
+
+1. Tentar obter a base [24] por acesso alternativo ao host, cache, arquivo histórico ou contato/repositório indicado pelo autor.
+2. Consultar o código e a documentação de entrada/saída do `kht++` para entender o formato dos dados; não executar uma reconstrução sem o diagrama de entrada exato de (T_a).
+3. Reexaminar a Figura 12(c) e os glifos da fórmula com ampliação suficiente, mantendo separadas a leitura gráfica e a interpretação textual.
+4. Se a base continuar indisponível, registrar a limitação e buscar uma derivação independente diretamente da curva e da parametrização.
+
+## Referências
+
+- L. Lewark e C. Zibrowius, “Rasmussen invariants of Whitehead doubles and other satellites”, *J. reine angew. Math.* 816 (2024), 241–296, DOI: 10.1515/crelle-2024-0061, em particular Exemplo 5.1, Exemplo 5.3, Figura 12 e referência [24].
+- C. Zibrowius, `kht++`, https://github.com/cbz20/khtpp e documentação https://cbz20.raspberryip.com/code/khtpp/docs/.
+- L. Lewark e C. Zibrowius, suplemento `theta`, https://github.com/LLewark/theta.

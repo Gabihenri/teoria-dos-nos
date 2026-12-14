@@ -151,3 +151,17 @@ A página 271 (Figura 12 e Exemplo 5.3) confirma a regra geométrica: interseç�
 Próxima verificação: reconstruir a curva azul da Figura 12(a) e seu posicionamento mínimo com relação à parametrização da Figura 12(b), para decidir se a diferença vem da leitura dos arcos/representante ou de uma inconsistência editorial no artigo. Não declarar erro dos autores antes dessa reconstrução.
 
 Fontes primárias: PDF oficial, pp. 270–271; página específica do atlas kht++ de (T_a); documentação de saída do programa.
+
+
+## 12. Diagnóstico da inconsistência interna: Exemplo 5.3 versus Exemplo 5.1/Figura 12(c)
+
+A comparação direta das páginas 270 e 271 do PDF oficial permite localizar a divergência dentro do próprio artigo:
+
+- Exemplo 5.1, p. 270: cadeia com nove geradores, sequência (circ,circ,ullet,ullet,ullet,circ,circ,ullet,ullet), portanto (5ullet+4circ).
+- Atlas kht++ para o tangle específico (T_a): sequência de idempotentes ⬯,⬮,⬮,⬮,⬮,⬯,⬯,⬮,⬮, que coincide posição a posição sob ⬯↔○ e ⬮↔●.
+- Figura 12(c), p. 271: representação intermediária dos complexos, visualmente compatível com a cadeia de nove geradores do Exemplo 5.1.
+- Exemplo 5.3, p. 271: a frase declara três interseções no arco esquerdo e seis no arco superior; pela regra imediatamente anterior, isso implicaria (3ullet+6circ), em desacordo com o complexo.
+
+**Diagnóstico:** a evidência disponível aponta para uma inconsistência textual/editorial na contagem de interseções do Exemplo 5.3. A hipótese mais econômica é que a frase “three times”/“six times” contém uma contagem trocada ou incorreta. Não se pode, com os dados atuais, afirmar qual dos números foi digitado incorretamente nem propor errata formal. A cadeia do Exemplo 5.1 e o cálculo computacional do atlas coincidem integralmente.
+
+A reconstrução geométrica detalhada da curva azul ainda é útil para documentar independentemente as interseções mínimas, mas a discrepância não é mais uma questão de identificação dos idempotentes: essa identificação está resolvida. Referências: PDF oficial, pp. 270–271 (especialmente a Figura 12 e Exemplos 5.1–5.3), e página de saída kht++ para (T_a).

@@ -1548,3 +1548,57 @@ Para \(r_1(3/5)\), \(\ell=1\), portanto o valor é exatamente 3. A matriz \(M=\l
 **Classificação:** fórmula de dimensão — publicada (Lemma 2.10); aplicação \(\Delta(0,3/5)=3\) — cálculo próprio elementar; dimensão Floer igual a 3 — consequência rigorosa; geradores e diferenciais internos de \(\mathcal D_1(Q_{3/5})\) — continuam pendentes.
 
 Fonte primária: A. Kotelskiy, T. Lidman, A. H. Moore, L. Watson e C. Zibrowius, *Cosmetic Operations and Khovanov Multicurves*, Lemma 2.10, Definition 2.9 e Theorem 2.3, pp. 6–9 do preprint/publicação. https://doi.org/10.1007/s00208-023-02697-5.
+
+
+## 34. Matriz de interseções por determinantes: testes em cinco inclinações
+
+A fórmula do Lema 2.10 permite montar uma matriz de dimensões de Floer. Para uma curva \(\gamma\) de inclinação \(p/q\) e comprimento \(\ell\), e para o arco de Bar–Natan de inclinação \(a/b\), com inclinações distintas:
+\[
+\dim HF(\mathbf a_{a/b},\gamma)
+=\ell\,|bp-aq|.
+\]
+A expressão é o valor absoluto do determinante dos vetores primitivos \((b,a)\) e \((q,p)\). Como matrizes de \(SL(2,\mathbb Z)\) preservam determinantes, a fórmula é compatível com a ação do grupo de classes de mapeamento.
+
+### 34.1. Tabela de distâncias básicas
+
+Para as inclinações de referência \(0/1\), \(1/1\) e \(1/2\), os fatores de interseção são:
+
+| Inclinação de \(\gamma\) | \(\Delta(0,p/q)\) | \(\Delta(1,p/q)\) | \(\Delta(1/2,p/q)\) |
+|---|---:|---:|---:|
+| \(1/2\) | 1 | 1 | 0 |
+| \(2/3\) | 2 | 1 | 1 |
+| \(3/5\) | 3 | 2 | 1 |
+| \(2/5\) | 2 | 3 | 1 |
+| \(5/8\) | 5 | 3 | 2 |
+
+A coluna \(\Delta(1/2,p/q)=0\) para \(1/2\) não é uma dimensão zero prevista pelo Lema 2.10: nesse caso as inclinações coincidem, e a hipótese de inclinações distintas falha. A tabela registra apenas o determinante aritmético; a interpretação Floer exige inclinações distintas.
+
+### 34.2. Comprimento e tipo
+
+Pela classificação de multicurvas racionais e especiais, as curvas \(r_n(p/q)\) têm comprimento \(n\), enquanto \(s_{2n}(p/q)\) têm comprimento \(2n\). Assim, para inclinações distintas:
+\[
+\dim HF(\mathbf a_{a/b},r_n(p/q))
+=n\,|bp-aq|,
+\]
+\[
+\dim HF(\mathbf a_{a/b},s_{2n}(p/q))
+=2n\,|bp-aq|.
+\]
+Em particular, para uma curva de inclinação \(3/5\):
+- \(r_1(3/5)\): dimensões \(3,2,1\) contra inclinações \(0,1,1/2\), respectivamente;
+- \(r_2(3/5)\): dimensões \(6,4,2\);
+- \(s_2(3/5)\): dimensões \(6,4,2\).
+
+O último exemplo mostra que a dimensão Floer distingue o comprimento, mas não distingue por si só o tipo racional do especial quando comprimento e inclinação coincidem. A classificação completa exige também o tipo da curva e os dados de graduação/local system pertinentes.
+
+### 34.3. Consequências e limites
+
+1. A dimensão Floer cresce linearmente com o comprimento para inclinações fixas e distintas.
+2. Para inclinações primitivas distintas, o fator determinantal é um inteiro positivo.
+3. A ação de \(SL(2,\mathbb Z)\) preserva o fator determinantal se aplicada simultaneamente às duas inclinações.
+4. A dimensão não recupera, isoladamente, os bigradings dos geradores, os diferenciais internos ou o tipo racional/especial.
+5. A fórmula não pode ser usada no caso de inclinações iguais; aí é necessário analisar separadamente a posição relativa, os deslocamentos, os sistemas locais e os dados de graduação.
+
+**Classificação:** fórmula geral — resultado publicado (Lemma 2.10); classificação \(r_n,s_{2n}\) por tipo, inclinação e comprimento — resultado publicado (Theorem 2.5 na exposição de *Cosmetic Operations and Khovanov Multicurves*, que remete ao Theorem 6.5 da classificação original); tabela — cálculo aritmético próprio; interpretação de igualdade de comprimento — consequência direta, sem alegação de que dimensão classifique curvas.
+
+Fontes: https://pmc.ncbi.nlm.nih.gov/articles/PMC11139753/ (Definitions 2.9, Observation 2.11, Lemma 2.10 e Theorem 2.5); https://doi.org/10.1007/s00208-023-02697-5.

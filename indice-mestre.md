@@ -47,3 +47,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
   - [Fundamentos XI — Ação de tranças esféricas sobre tangles racionais](fundamentos/11-acao-trancas-esfericas-tangles-racionais.md)
 
   - [Fundamentos XII — Estabilizador do tangle racional trivial](fundamentos/12-estabilizador-tangle-racional.md)
+
+  - [Fundamentos XIII — Estabilizadores de inclinações racionais](fundamentos/13-estabilizadores-inclinacoes-racionais.md)

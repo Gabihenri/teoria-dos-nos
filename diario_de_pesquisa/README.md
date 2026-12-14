@@ -63,3 +63,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Fórmula local de graduação para segmentos especiais — 14/12/2026](formula-local-graduacao-segmentos-especiais-2026-12-14.md)
 
 - [Redução do estabilizador aos dados graduados — 14/12/2026](reducao-estabilizador-dados-graduados-2026-12-14.md)
+
+- [Limites do Teorema 6.16 para o estabilizador — 14/12/2026](limites-teorema-6-16-estabilizador-2026-12-14.md)

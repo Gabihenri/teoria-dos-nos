@@ -2000,3 +2000,51 @@ Fonte primária: Kotelskiy, Watson e Zibrowius, *Thin Links and Conway Spheres*,
 Foi incluído um teste que reproduz a estrutura do Exemplo 2.17 com \(\Delta_C=\Delta_D=1\) e com \(\Delta_C=1,\Delta_D=2\). Em ambos os casos os dois line sets são excepcionais, portanto o certificado declara o Teorema 2.14 inaplicável e usa a Definition 2.3 diretamente. O primeiro par é thin; o segundo não é. Isso verifica precisamente que a implementação não tenta decidir a patologia excepcional apenas pela cobertura de \(\Theta\).
 
 O teste está versionado, mas a suíte completa ainda precisa ser executada no ambiente do repositório.
+
+
+## 41. Exemplo publicado: multicurva de Khovanov do pretzel \(P_{2,-3}\)
+
+O exemplo da seção 7.3 e a Tabela 1 do artigo fornecem dados suficientes para uma primeira entrada concreta no nosso algoritmo. A multicurva \(\widetilde{\mathrm{Kh}}(P_{2,-3})\) tem:
+- uma componente especial de inclinação \(\infty\), com \(\delta_-=-1\);
+- uma componente racional de inclinação \(-2\), com \(\delta_-=-1\).
+
+Como ambas as inclinações são diferentes de zero, a construção de \(\Phi\) no Teorema 6.16 usa \(g=\delta_-\). Assim,
+\[
+C_{P_{2,-3}}=\{(\infty,-1,1),(-2,-1,0)\}.
+\]
+O símbolo \(1\) marca componente especial e \(0\), racional. A notação \(s_4\) usada na tabela descreve a curva geométrica; no conjunto de linhas, cada componente contribui com uma linha, não quatro linhas por causa do índice.
+
+### 41.1. Cálculo exato de \(\Theta\)
+
+Aplicando a função de graduação do Remark 2.1 e a Definition 2.3:
+- a inclinação \(-2\) não pertence a \(\Theta\), pois há uma componente racional de inclinação \(-2\);
+- a inclinação \(\infty\) pertence, pois a linha de teste racional e a linha especial têm tipos opostos;
+- no arco aberto de \(-2\) a \(\infty\), a amostra racional \(-1\) satisfaz a condição de graduação comum;
+- no arco complementar, de \(\infty\) a \(-2\), a amostra \(-3\) não satisfaz essa condição.
+
+Portanto,
+\[
+\Theta_{\mathbb Z}(C_{P_{2,-3}})
+=\Theta_{\mathbb Z/2}(C_{P_{2,-3}})
+=(-2,\infty].
+\]
+A fronteira é \(\{-2,\infty\}\). O conjunto não é excepcional: para o par de linhas de slopes distintos, um dos dois valores direcionais de \(g\) é zero. A igualdade dos dois espaços \(\Theta\) também concorda com a Proposition 2.11, pois o espaço é um intervalo.
+
+### 41.2. Teste do preenchimento racional de slope zero
+
+O artigo identifica \(P_{2,-3}(0)\) como soma conexa do trevo com o elo de Hopf e afirma que esse preenchimento é thin e A-link. Nosso teste usa a linha racional de preenchimento \(r(0)\), representada por \((0,0,0)\). O cálculo dá:
+\[
+g((0,0,0),(\infty,-1,1))=-1,\qquad
+g((0,0,0),(-2,-1,0))=-1.
+\]
+Logo, o par é \(G\)-thin para \(G=\mathbb Z\) e para \(G=\mathbb Z/2\). Equivalentemente, \(\Theta(r(0))=\mathbb QP^1\setminus\{0\}\), e sua união com \((-2,\infty]\) cobre \(\mathbb QP^1\). As fronteiras são disjuntas, então a condição de racionalidade na fronteira comum é vazia.
+
+O teste versionado compara o certificado do Teorema 2.14 com a Definition 2.3, nos dois grupos de coeficientes.
+
+### 41.3. O que foi e o que não foi reconstruído
+
+**Reconstruído a partir de dados explícitos da publicação:** slopes, tipos, graduações \(\delta_-\), line set \(\Phi\), espaço \(\Theta\), fronteira e finura do preenchimento de slope zero.
+
+**Não reconstruído:** o diagrama imerso integral, parametrizações, sistemas locais em toda a multicurva, cadeia de Floer e os geradores individuais. O resultado computacional valida a tradução combinatória dos dados tabelados, não substitui a construção geométrica original.
+
+Referência: Kotelskiy, Watson e Zibrowius, *Thin Links and Conway Spheres*, Compositio Mathematica 160 (2024), §7.3 e Tabela 1, pp. 1510–1512; Teorema 6.16, p. 1505. DOI: https://doi.org/10.1112/S0010437X24007152.

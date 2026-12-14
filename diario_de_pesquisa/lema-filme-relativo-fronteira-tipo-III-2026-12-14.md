@@ -44,3 +44,10 @@ Aplicação é condicional: exige que a faixa regular do movimento triangular se
 Foi formalizado um critério local: se o trecho espacial do ramo simples estiver contido numa vizinhança produto U×[-ε,ε] de uma subfaixa U do disco, não tocar o disco e permanecer numa única componente U×(0,ε) ou U×(-ε,0), então seu lado em relação ao disco é constante. Se a aresta móvel permanece no disco, os cruzamentos projetados têm sobre/baixo coerente; os eventos de nascimento/aniquilação de pares são RII.
 
 A mera disjunção global do ramo com o disco não basta sem confinamento na vizinhança produto. Ainda falta provar, para cada peça Tipo III da triangulação, que a subfaixa, a vizinhança produto e os colares fixos podem ser escolhidos simultaneamente e de modo compatível com peças adjacentes.
+
+
+## Lema da faixa tubular no núcleo compacto
+
+Para um ramo PL cujo traço projetado é simples e cujo núcleo projetado está contido no interior do disco, se a coordenada de altura h(s) nunca se anula nesse núcleo compacto, então |h| atinge mínimo positivo δ. A projeção também tem distância positiva à fronteira do disco. Portanto existe uma faixa PL estreita U no interior e uma vizinhança produto U×(-δ/2,δ/2) que não encontra o ramo espacial. O sinal de h é constante.
+
+Isso demonstra a vizinhança produto para o núcleo afastado das extremidades, em vez de apenas postulá-la. Não resolve os colares de entrada/saída, onde a altura pode tender a zero ou o ramo pode encontrar a borda do disco, nem exclui outros ramos projetados. A prova completa ainda exige tratar essas fronteiras e a compatibilidade entre peças.

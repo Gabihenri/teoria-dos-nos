@@ -1,0 +1,5 @@
+# Estabilização horizontal de curvas especiais — resultado HFT — 14/12/2026
+
+Achado principal: Zibrowius, “On symmetries of peculiar modules...” JEMS 25 (2023), Def. 1.3, Ex. 1.4, Def. 7.7 e Lemma 7.8. O Lema 7.8 afirma que meia-torção preserva a diferença δ entre duas curvas de mesma inclinação e conclui que curvas de inclinação horizontal não são afetadas pela torção, salvo shift global de graduação. As curvas especiais s_n(0;4,1) e s_n(0;2,3) são explicitamente construídas no Ex. 1.4, portanto a conclusão geométrica alcança curvas especiais HFT.
+
+D=[[1,2],[0,1]] é a torção parabólica horizontal de duas unidades; a identificação com τ² ou τ^{-2} depende da convenção de orientação. Aplicar o lema repetidamente preserva a curva horizontal no modelo HFT, permitindo no máximo shift global δ. Isso não determina o shift e não transfere automaticamente a graduação δ de HFT para bigraduação Khovanov. Ainda é preciso identificar formalmente os modelos s_n de HFT e s_{2n} de Khovanov, com comprimento e punctures, e então calcular o shift Khovanov nos arcos parametrizadores. Fonte: https://doi.org/10.4171/JEMS/1201.

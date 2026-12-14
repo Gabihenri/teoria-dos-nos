@@ -169,7 +169,7 @@ def theta_profile(C: Iterable[Line], group: Group = "Z") -> dict:
         elif point_count == 1:
             kind = "single_point"
         elif point_count == 2:
-            kind = "two_points"
+            kind = "two_points" if group == "Z" else "disconnected"
         else:
             kind = "disconnected"
     else:

@@ -173,3 +173,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Bigraduação completa da cadeia de s₄(0) no exemplo kht++ — 14/12/2026](bigraduacao-completa-cadeia-s4-zero-khtpp-2026-12-14.md)
 
 - [Reconstrução da parametrização da Figura 12(b): base meridiana e palavras — 14/12/2026](reconstrucao-figura12b-base-meridiana-2026-12-14.md)
+
+- [Auditoria geométrica da Figura 12(b): meridianos e quiver — 14/12/2026](auditoria-geometrica-figura12b-meridianos-e-quiver-2026-12-14.md)

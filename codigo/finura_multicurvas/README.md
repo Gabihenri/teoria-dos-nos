@@ -43,3 +43,8 @@ The theorem is applied only to non-trivial line sets when they are not both exce
 ## Published example: the Khovanov multicurve of P(2,-3)
 
 Table 1 of Kotelskiy–Watson–Zibrowius gives one special component of slope infinity and one rational component of slope -2, both with delta_- = -1. The exact line set is therefore `{Line("inf", -1, 1), Line("-2", -1, 0)}`. Its thin filling space is `(-2, inf]` for both Z and Z/2. The unit rational filling at slope 0 is thin; the certificate checks the Theta cover and the direct Definition 2.3 test.
+
+
+## Continuous integration
+
+GitHub Actions runs the standard-library unittest suite on pushes and pull requests that change this directory. The 23 tests passed on Python 3.12 in run 5, commit `0b1b925bf3fcdd7c85cfb99874cccf5f907fc189`.

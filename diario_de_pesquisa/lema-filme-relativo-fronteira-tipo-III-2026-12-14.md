@@ -11,3 +11,8 @@ Em intervalos sem tangência, interseções transversais persistem e a configura
 ## Aplicação e limite
 
 Isso resolve a análise do filme para qualquer faixa que satisfaça as hipóteses. Ainda não prova que toda peça triangular de Tipo III induza uma família com extremos fixos, sem encontros de fronteira, e genérica. Essa é a ponte geométrica pendente.
+
+
+## Precisão PL do evento RII
+
+A forma quadrática u²-(t-t0) é a forma normal suave, não uma parametrização literalmente PL. Para a categoria PL, use o ramo fixo a={(x,0): |x|≤1} e o ramo móvel formado pelos segmentos de v_t=(0,-t) a p_-=(-1,1) e p_+=(1,1). Para t>0 há dois cruzamentos; em t=0 o vértice está sobre a; para t<0 não há cruzamentos. Com alturas constantes distintas, os levantamentos permanecem disjuntos e a mudança é o movimento RII PL.

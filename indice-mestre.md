@@ -53,3 +53,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
   - [Fundamentos XIV — Restrição homológica dos estabilizadores](fundamentos/14-restricao-homologica-estabilizadores-tangles.md)
 
   - [Fundamentos XV — Estabilizador trivial de (P(2,-3))](fundamentos/15-estabilizador-trivial-pretzel-2-menos-3.md)
+
+  - [Fundamentos XVI — Critério de rigidez por multicurvas](fundamentos/16-criterio-rigidez-estabilizadores-multicurvas.md)

@@ -15,3 +15,4 @@ A prova suave e a prova PL são apresentadas como abordagens distintas. Nenhuma 
 - [Fundamentos VII — Reach de arcos e extremidades](07-reach-arcos-e-extremidades.md): fórmula por raios de círculos tangentes e cones normais, incluindo a correção nos extremos.
 - [Fundamentos VIII — Estabilidade quantitativa de tangles finitos](08-estabilidade-quantitativa-tangles-finitos.md): cotas individuais e separação entre componentes para preservar a classe por isotopia ambiente relativa.
 - [Fundamentos IX — Estabilidade de tangles mistos: arcos e círculos](09-estabilidade-tangles-mistos-arcos-circulos.md): extensão das cotas individuais a componentes abertas e fechadas, com separação global positiva.
+- [Fundamentos X — Extremidades móveis e isotopia de tangles](10-extremidades-moveis-isotopia-tangles.md): espaço de configurações, normalização por isotopia ambiente e ação potencial das tranças esféricas.

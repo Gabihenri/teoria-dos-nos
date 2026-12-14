@@ -67,7 +67,7 @@ Se \(q(0)=q(1)\), a trajetória das extremidades é um laço em \(F_k(S^2)\). Cl
 
 A ação depende do tangle e da classe do laço; não se afirma que seja fiel, livre ou não trivial em todos os casos. Também não se afirma que todo movimento de extremidades altere a classe relativa: trajetórias contráteis podem ser removidas por isotopia da fronteira, e certos laços podem agir trivialmente sobre classes específicas.
 
-**Observação importante para o modelo de um único arco:** com exatamente dois extremos rotulados na esfera \(S^2\), o espaço \(F_2(S^2)\) é simplesmente conexo. Portanto, não há laços de configuração não triviais de dois pontos rotulados que produzam uma trança esférica pura não trivial. Isso não substitui a análise da classe do arco nem cobre modelos com mais pontos de fronteira, extremidades não rotuladas ou restrições adicionais sobre o movimento.
+**Observação importante para o modelo de um único arco:** com exatamente dois extremos rotulados na esfera \(S^2\), o espaço \(F_2(S^2)\) é simplesmente conexo. De fato, a projeção \(F_2(S^2)\to S^2\), \((x,y)\mapsto x\), é um fibrado cuja fibra sobre \(x\) é \(S^2\setminus\{x\}\cong\mathbb R^2\), contrátil. Pela sequência de homotopia do fibrado, a projeção induz isomorfismo em \(\pi_1\); como \(\pi_1(S^2)=0\), segue \(\pi_1(F_2(S^2))=0\). Não se afirma um produto global \(F_2(S^2)\cong S^2\times\mathbb R^2\). Portanto, não há laços de configuração não triviais de dois pontos rotulados que produzam uma trança esférica pura não trivial. Isso não substitui a análise da classe do arco nem cobre modelos com mais pontos de fronteira, extremidades não rotuladas ou restrições adicionais sobre o movimento.
 
 ## 5. Três relações de equivalência que não devem ser confundidas
 

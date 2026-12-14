@@ -1930,3 +1930,8 @@ Fonte primária: Kotelskiy, Watson e Zibrowius, *Thin Links and Conway Spheres*,
 ### 39.6. Refinamento da classificação de saída
 
 O perfil distingue agora explicitamente single_point e two_points quando nenhum arco aberto é aceito. Se algum arco é aceito, a conectividade cíclica dos pontos e arcos decide entre interval e o diagnóstico disconnected. Isso evita classificar erroneamente um ponto isolado como intervalo apenas porque ocupa uma única célula da decomposição.
+
+
+### 39.7. Restrição de coeficientes no diagnóstico
+
+O classificador só devolve two_points quando \(G=\mathbb Z\). Para \(G=\mathbb Z/2\), dois pontos isolados são marcados como diagnóstico incompatível (disconnected), em conformidade com a segunda afirmação do Teorema 2.9. Esse rótulo não é uma nova possibilidade para \(\Theta_{\mathbb Z/2}(C)\); sinaliza dados ou cálculo que precisam ser revistos.

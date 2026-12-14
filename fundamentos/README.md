@@ -10,3 +10,4 @@ Esta pasta reúne definições e resultados básicos sobre nós, enlaces, arcos 
 - [Fundamentos IV — Arcos relativos e tangles](04-arcos-relativos-e-tangles.md): modelo para fios abertos, extremos marcados, isotopia relativa à fronteira e limitações de fechamentos auxiliares.
 
 A prova suave e a prova PL são apresentadas como abordagens distintas. Nenhuma delas é estendida a embeddings selvagens.
+- [Fundamentos V — Estabilidade local (C^1) de arcos próprios](05-estabilidade-C1-arcos-proprios.md): proposição local sob perturbações que fixam colares das extremidades; prova por controle local/global da injetividade e extensão de isotopia relativa.

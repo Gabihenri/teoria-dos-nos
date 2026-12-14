@@ -127,3 +127,46 @@ Para as curvas racionais \(a_{p/q}\), o levantamento de um representante \(\vare
 **Próximo problema técnico:** construir, para uma curva geral em forma normal, uma codificação finita dos subarcos elementares no recobrimento e provar que a codificação determina o caminho correspondente no quiver embutido. Só depois disso teremos uma implementação algorítmica fiel à construção matemática.
 
 Fonte: Lewark–Zibrowius, §6.3, pp. 280–282, Definitions 6.3–6.5; PDF oficial, DOI 10.1515/crelle-2024-0061.
+
+
+## 9. Lema combinatório para curvas racionais: palavra de cruzamentos
+
+Esta é uma dedução elementar a partir da forma normal da Definição 6.5, não uma fórmula enunciada literalmente pelos autores.
+
+Considere uma curva racional de inclinação \(p/q\), com \(p,q\in\mathbb Z\), \(\gcd(|p|,|q|)=1\) e \(pq\ne0\). Escolha um levantamento por transformação de deck de modo que o segmento tenha extremos \((0,0)\) e \((q,p)\):
+\[
+\lambda(t)=(qt,pt),\qquad 0\le t\le1.
+\]
+Pela convenção da p. 281, as retas verticais inteiras \(x=k\) correspondem ao arco esquerdo e a objetos \(\bullet\); as retas horizontais inteiras \(y=\ell\) correspondem ao arco superior e a objetos \(\circ\).
+
+**Lema.** O segmento encontra exatamente \(|q|-1\) retas verticais inteiras interiores e \(|p|-1\) retas horizontais inteiras interiores. Todos os encontros são distintos. Logo
+\[
+\boxed{N(p,q)=|p|+|q|-2.}
+\]
+A palavra ordenada de tipos é obtida ordenando os tempos
+\[
+V:\ t=k/q,\quad k\in\mathbb Z,\quad 0<k/q<1,
+\qquad
+H:\ t=\ell/p,\quad \ell\in\mathbb Z,\quad 0<\ell/p<1,
+\]
+e substituindo \(V\mapsto\bullet\), \(H\mapsto\circ\).
+
+**Prova.** A coordenada \(x(t)=qt\) atravessa \(|q|-1\) valores inteiros estritamente interiores; \(y(t)=pt\) atravessa \(|p|-1\). Se um encontro vertical e um horizontal coincidissem em \(t\in(0,1)\), então \(qt,pt\in\mathbb Z\). Como \(\gcd(p,q)=1\), isso implicaria \(t\in\mathbb Z\), impossível. Portanto, os encontros são distintos e a contagem soma. Uma transformação de deck inteira translada o segmento e as famílias de retas simultaneamente; os tempos relativos e a palavra não mudam.
+
+**Exemplos:**
+
+| Inclinação \(p/q\) | Palavra de tipos | \(N(p,q)\) |
+|---|---|---:|
+| \(1/2\) | \(\bullet\) | 1 |
+| \(2/3\) | \(\bullet\,\circ\,\bullet\) | 3 |
+| \(3/5\) | \(\bullet\,\circ\,\bullet\,\circ\,\bullet\,\circ\) | 6 |
+| \(2/5\) | \(\bullet\,\bullet\,\circ\,\bullet\,\bullet\) | 5 |
+| \(-2/3\) | \(\bullet\,\circ\,\bullet\) | 3 |
+
+A palavra depende da orientação escolhida para percorrer o segmento; inverter a orientação inverte a palavra, mas não a contagem.
+
+**Limites.** (i) O lema vale apenas para as curvas racionais da Definição 6.5 cujo levantamento é um segmento reto. (ii) As inclinações \(0\) e \(\infty\) foram excluídas porque o segmento coincide com uma família de retas da parametrização e exige as convenções especiais dos autores. (iii) A palavra \(V/H\) determina a sequência de tipos dos geradores, mas **não determina por si só os rótulos \(D,S\), suas potências nem as direções das setas**; para isso é necessário reconstruir os subarcos e seus caminhos no quiver embutido. (iv) Para curvas gerais, a forma peg-board é piecewise linear e a fórmula não se aplica sem decomposição e análise adicionais.
+
+**Resultado desta etapa:** para a subclasse racional não axial, obtivemos uma codificação finita e explícita da sequência de geradores, invariante por transformação de deck. A determinação dos diferenciais continua sendo um problema separado.
+
+Fonte: Lewark–Zibrowius, §6.3, Definition 6.5, p. 281. A fórmula de contagem e a palavra \(V/H\) são deduções próprias a partir da definição e da identificação das retas de levantamento.

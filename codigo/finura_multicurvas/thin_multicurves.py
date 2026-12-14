@@ -251,13 +251,20 @@ def _theta_union_covers(C: tuple[Line, ...], D: tuple[Line, ...],
         cells.append({"kind": "point", "slope": slope,
                       "in_C": in_c, "in_D": in_d,
                       "covered": in_c or in_d})
-    for i, start in enumerate(support):
-        end = support[(i + 1) % len(support)]
-        sample = _gap_sample(start, end)
+    if len(support) == 1:
+        sample = "1" if support[0] == "0" else "0"
         in_c, in_d = theta_contains(C, sample, group), theta_contains(D, sample, group)
-        cells.append({"kind": "open_gap", "start": start, "end": end,
+        cells.append({"kind": "complement_of_point", "excluded": support[0],
                       "sample": sample, "in_C": in_c, "in_D": in_d,
                       "covered": in_c or in_d})
+    else:
+        for i, start in enumerate(support):
+            end = support[(i + 1) % len(support)]
+            sample = _gap_sample(start, end)
+            in_c, in_d = theta_contains(C, sample, group), theta_contains(D, sample, group)
+            cells.append({"kind": "open_gap", "start": start, "end": end,
+                          "sample": sample, "in_C": in_c, "in_D": in_d,
+                          "covered": in_c or in_d})
     return all(cell["covered"] for cell in cells), cells
 
 

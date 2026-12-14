@@ -152,3 +152,19 @@ Portanto:
 - frase de atribuição de geradores na p. 272: 6 (ullet)+3 (circ), contradizendo a regra da p. 271.
 
 Não há base suficiente para corrigir o artigo por conjectura. A causa da discrepância 5+4 versus 3+6 permanece em aberto até a reconstrução geométrica independente da curva azul e da parametrização. O erro de atribuição na frase do Exemplo 5.3, por outro lado, é uma contradição textual direta com a regra imediatamente anterior.
+
+
+## 11. Correção final após inspeção em alta resolução da p. 270
+
+**Esta seção substitui as sequências de tipos registradas nas seções anteriores.** A segunda posição da cadeia havia sido lida incorretamente: o símbolo é (ullet), não (circ). A cadeia correta do Exemplo 5.1 é:
+[
+circ,ullet,ullet,ullet,ullet,circ,circ,ullet,ullet.
+]
+Logo, são três objetos (circ) e seis (ullet). Isso coincide exatamente, posição por posição, com a saída kht++:
+[
+	ext{⬯},	ext{⬮},	ext{⬮},	ext{⬮},	ext{⬮},
+	ext{⬯},	ext{⬯},	ext{⬮},	ext{⬮},
+]
+usando (	ext{⬯}leftrightarrowcirc) e (	ext{⬮}leftrightarrowullet).
+
+A contagem de interseções no Exemplo 5.3 (três no arco esquerdo e seis no superior) é compatível com as multiplicidades do complexo pela regra da p. 271: arco esquerdo (mapstoullet), arco superior (mapstocirc). A frase que atribui três geradores (circ) e seis (ullet) parece inverter os símbolos; verificar o glifo na imagem da p. 272 antes de chamar isso de errata. Não há discrepância 5+4 versus 3+6: ela foi inteiramente causada pela transcrição errada da segunda posição.

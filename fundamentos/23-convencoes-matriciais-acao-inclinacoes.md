@@ -2,73 +2,58 @@
 
 **Autor:** Leandro Sabino dos Santos  
 **Data:** 14/12/2026  
-**Estado:** auditoria de convenções; compatibilização necessária para os cálculos de Dehn twist.
+**Estado:** convenção corrigida a partir da definição 2.4 da fonte primária.
 
-## 1. Convenção da fonte primária
+## 1. A matriz da fonte já é a matriz linear no recobrimento
 
-Na Definição 2.4 de Kotelskiy–Lidman–Moore–Watson–Zibrowius, a matriz é escrita
+Kotelskiy–Lidman–Moore–Watson–Zibrowius escrevem
 \[
-A_{\rm KWZ}=\begin{pmatrix}q&r\\p&s\end{pmatrix},
-\qquad qs-pr=1,
+A=\begin{pmatrix}q&r\\p&s\end{pmatrix},
+\qquad qs-pr=1.
 \]
-e envia a inclinação zero para \(p/q\).
+A matriz atua nos vetores coluna do plano:
+\[
+\binom{x'}{y'}=A\binom{x}{y}.
+\]
+Para a inclinação \(u=y/x\), isso induz
+\[
+u'=\frac{y'}{x'}=\frac{p+su}{q+ru}.
+\]
+Em particular, a imagem da direção horizontal \((1,0)\) tem inclinação \(p/q\), como afirma a fonte.
 
-Se a inclinação \(x\) é representada pelo vetor \((1,x)^T\), a ação induzida é
-\[
-x\longmapsto \frac{p+s x}{q+r x}.
-\]
+**Correção explícita:** a matriz Möbius/linear usual é a própria matriz \(A\). A conversão anterior \(M=\left(\begin{smallmatrix}s&p\\r&q\end{smallmatrix}\right)\) estava errada e fica revogada.
 
-## 2. Conversão para a convenção Möbius usual
+## 2. O Dehn twist que fixa a inclinação zero
 
-Na convenção usual
+O elemento que fixa a direção horizontal e produz a transformação
 \[
-M=\begin{pmatrix}a&b\\c&d\end{pmatrix},
-\qquad
-M\cdot x=\frac{ax+b}{cx+d},
+u\longmapsto\frac{u}{1+2u}
 \]
-a matriz correspondente é
+é
 \[
-M_{\rm std}=
-\begin{pmatrix}s&p\\r&q\end{pmatrix}.
+A=\begin{pmatrix}1&2\\0&1\end{pmatrix},
+\qquad (x,y)\longmapsto(x+2y,y).
 \]
-Ela tem determinante \(sq-pr=1\), e produz exatamente
-\[
-M_{\rm std}\cdot x=\frac{s x+p}{r x+q}.
-\]
-
-Assim, a matriz de fonte e a matriz Möbius usual não devem ser identificadas entrada a entrada. A conversão segura é a fórmula explícita \(M_{\rm std}=\begin{pmatrix}s&p\\r&q\end{pmatrix}\), que reproduz a ação \(x\mapsto(p+sx)/(q+rx)\).
-
-## 3. Gerador que fixa a inclinação zero
-
-Na notação da fonte, tome
-\[
-A_{\rm KWZ}=
-\begin{pmatrix}1&2\\0&1\end{pmatrix}.
-\]
-A ação correspondente é
-\[
-x\longmapsto\frac{x}{1+2x}.
-\]
-Na convenção Möbius usual, o mesmo elemento é representado por
-\[
-M_{\rm std}=
-\begin{pmatrix}1&0\\2&1\end{pmatrix}.
-\]
-Portanto
+Logo
 \[
 \frac1{2n}\longmapsto
 \frac{1/(2n)}{1+1/n}
 =\frac1{2(n+1)}.
 \]
+A ação linear no plano é uma cisalha horizontal. Ela preserva cada reta horizontal como conjunto, mas pode deslocar curvas que não estejam contidas numa reta horizontal.
 
-Isso confirma a fórmula usada no Fundamento XXII, mas explicita a mudança de convenção entre a notação matricial do artigo e a notação Möbius usual.
+## 3. O que isso permite — e o que não permite — concluir sobre a curva especial
 
-## 4. Consequência metodológica para a curva especial
+A definição 2.4 define \(\mathbf{s}_{2n}(0)\) por um levantamento específico \(\widetilde{\mathbf{s}}_{2n}(0)\) na Figura 5(d). A transformação linear acima fornece a ação no recobrimento para o representante matricial escolhido.
 
-A definição da fonte estabelece \(\mathbf s_{2n}(p/q)\) como imagem de \(\mathbf s_{2n}(0)\) por uma matriz que envia a inclinação zero a \(p/q\). Para calcular o estabilizador de \(\mathbf s_{2n}(0)\), é necessário usar a ação efetiva dessa mesma convenção sobre a curva levantada, não aplicar a matriz Möbius usual diretamente aos rótulos da figura.
+Para concluir que a curva especial é ou não estabilizada, ainda é necessário:
+1. interpretar precisamente o desenho do levantamento como uma curva imersa parametrizada ou como classe de homotopia regular;
+2. aplicar a cisalha ao levantamento completo;
+3. comparar a curva resultante com todos os levantamentos equivalentes por transformações de deck;
+4. verificar orientação e dados de bigraduação no quociente.
 
-O estabilizador da inclinação zero é parabólico, mas isso não determina o estabilizador da curva imersa especial. A curva pode ser movida dentro da classe de mesma inclinação; o comprimento e a bigraduação também precisam ser preservados.
+O fato de a cisalha preservar as retas horizontais não prova que preserve uma curva imersa que percorra diferentes alturas. Tampouco a omissão da curva especial na observação da Figura 5 prova não-invariância.
 
-## 5. Fonte
+## 4. Fonte primária
 
 Kotelskiy, Lidman, Moore, Watson e Zibrowius, “Cosmetic operations and Khovanov multicurves”, Definição 2.4 e Figura 5. https://doi.org/10.1007/s00208-023-02697-5.

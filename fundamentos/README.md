@@ -43,3 +43,5 @@ A prova suave e a prova PL são apresentadas como abordagens distintas. Nenhuma 
 - [Fundamentos XXIII — Convenções matriciais para a ação nas inclinações](23-convencoes-matriciais-acao-inclinacoes.md): converte a notação de matrizes da fonte primária para a ação Möbius usual e fixa o gerador parabólico sem ambiguidade.
 
 - [Fundamentos XXIV — Classificação das curvas especiais e ação do Dehn twist](24-classificacao-curvas-especiais-sob-twist.md): usa a classificação publicada por tipo, inclinação, comprimento e bigraduação; identifica a classe geométrica após o twist e isola a pendência do deslocamento de graduação.
+
+- [Fundamentos XXV — Graduação das curvas especiais de inclinação zero](25-graduacao-especial-inclinacao-zero.md): registra a exceção do Lema 6.6 e por que ela não resolve o deslocamento sob o Dehn twist.

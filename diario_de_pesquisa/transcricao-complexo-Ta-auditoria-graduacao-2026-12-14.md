@@ -90,3 +90,16 @@ A Figura 12(c) é descrita como tradução **a meio caminho** das curvas em comp
 ## Referência
 
 L. Lewark e C. Zibrowius, “Rasmussen invariants of Whitehead doubles and other satellites”, *Journal für die reine und angewandte Mathematik* 816 (2024), 241–296, DOI 10.1515/crelle-2024-0061, pp. 270–271, (5.1), Exemplos 5.1 e 5.3, Figura 12.
+
+
+## 6. Confronto posterior com a base específica kht++ de T_a
+
+A base pública foi localizada em https://cbz20.raspberryip.com/code/khtpp/examples/RasmussenSOfSatellites/patterns/T_a.html. Ela identifica (T_a) como padrão de winding number zero e fornece a entrada `l1.r1.y2.x0.y2.x0.y2.u1,1`. A saída Bar–Natan tem nove idempotentes:
+[
+	ext{⬯},	ext{⬮},	ext{⬮},	ext{⬮},	ext{⬮},	ext{⬯},	ext{⬯},	ext{⬮},	ext{⬮},
+]
+cinco do tipo `⬮` e quatro do tipo `⬯`. Os rótulos são (S,D,S,D,S,D,S,D), com os rótulos (D) omitidos na saída textual segundo a convenção documentada.
+
+A documentação do programa confirma que `⬮` e `⬯` são os dois idempotentes da álgebra do quiver. Ainda falta identificar nominalmente qual corresponde a (ullet) e qual a (circ) no artigo. Essa identificação, qualquer que seja a ordem, não elimina a diferença entre multiplicidades 5+4 e 3+6.
+
+**Estado atualizado:** a fonte computacional específica já está localizada; a discrepância não está resolvida. Não afirmar erro dos autores antes de cotejar a imagem de entrada, a Figura 12(c), as convenções de normalização e a curva efetivamente contada no Exemplo 5.3.

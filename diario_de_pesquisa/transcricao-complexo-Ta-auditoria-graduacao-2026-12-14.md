@@ -168,3 +168,16 @@ Logo, são três objetos (circ) e seis (ullet). Isso coincide exatamente, posi�
 usando (	ext{⬯}leftrightarrowcirc) e (	ext{⬮}leftrightarrowullet).
 
 A contagem de interseções no Exemplo 5.3 (três no arco esquerdo e seis no superior) é compatível com as multiplicidades do complexo pela regra da p. 271: arco esquerdo (mapstoullet), arco superior (mapstocirc). A frase que atribui três geradores (circ) e seis (ullet) parece inverter os símbolos; verificar o glifo na imagem da p. 272 antes de chamar isso de errata. Não há discrepância 5+4 versus 3+6: ela foi inteiramente causada pela transcrição errada da segunda posição.
+
+
+## 12. Precisão final: cadeia confirmada; atribuição geométrica ainda pendente
+
+A imagem ampliada da p. 270 confirma:
+[
+circ,ullet,ullet,ullet,ullet,circ,circ,ullet,ullet,
+]
+ou seja, 3 objetos (circ) e 6 objetos (ullet). A saída kht++ específica de (T_a) coincide posição por posição, sob ⬯↔(circ), ⬮↔(ullet). Os rótulos das oito setas também coincidem: (S,D,S^2,D,S,D,S,D).
+
+A contradição que resta é entre a regra geométrica da p. 271 (arco superior (mapstocirc), arco esquerdo (mapstoullet)) e a contagem da p. 272 (três encontros no arco esquerdo, seis no superior), pois essa combinação daria (3ullet+6circ), enquanto a cadeia e a frase seguinte do Exemplo 5.3 dão (3circ+6ullet).
+
+Portanto, o complexo algébrico e a saída computacional estão conciliados. Falta verificar geometricamente qual arco realmente tem três e qual tem seis interseções, ou se a identificação dos arcos com os vértices foi trocada na explicação. Não atribuir ainda o erro a uma frase específica.

@@ -2839,3 +2839,28 @@ Fontes primárias:
 - Kotelskiy–Watson–Zibrowius, *Thin Links and Conway Spheres*, §§3.1–3.3 e §§5.1–5.2: https://www.cambridge.org/core/journals/compositio-mathematica/article/thin-links-and-conway-spheres/7E6B29AF00C22F45123EED9AE7F1EEA8
 - Figura 1 e convenção de colagem: mesma fonte, linhas 593–606.
 - Exemplo \(T_b\) e rotação de \(\pi/2\): §7.8, linhas 1740–1750.
+
+
+## 54. Auditoria crítica: a correspondência de slopes que gerou \(M_{\rm ef}\) ainda não está demonstrada
+
+A revisão das etapas 45, 52 e 53 exige restringir o estatuto lógico de \(M_{\rm ef}\). A matriz
+\[
+\begin{pmatrix}0&1\\-1&4\end{pmatrix}
+\]
+é a única matriz de \(SL(2,\mathbb Z)\), até sinal, que satisfaz simultaneamente
+\[
+\infty\mapsto4,\qquad 4\mapsto15/4.
+\]
+A unicidade algébrica está correta **condicionada a esses dois pares de imagens**.
+
+O que não foi demonstrado é que esses pares sejam a correspondência geométrica correta entre uma cópia de \(T_{4_1}\) e as componentes de \(\widetilde{\mathrm{Kh}}(T_b)\). A Tabela 1 dá para \(T_{4_1}\) duas componentes especiais em slope \(\infty\) e uma componente racional em slope \(4\). A Tabela 2 dá para \(T_b\) componentes especiais nos slopes \(\infty\) e \(4\), além de uma racional em \(15/4\). Portanto, a identificação informal “uma cópia permanece e a outra é transformada” não pode ser tratada como união de suportes: a gluing theorem calcula Floer homology entre o invariante do tangle espelhado e o do segundo tangle, não a união dos dois conjuntos de slopes.
+
+Consequência metodológica:
+1. \(M_{\rm ef}\) permanece como **hipótese condicional de correspondência**, não como matriz já extraída da rotação física.
+2. A fatoração \(M_{\rm ef}=ST^{-4}\) é uma identidade matricial correta, mas não prova a presença geométrica de quatro twists.
+3. O próximo teste correto é determinar a homeomorfia marcada da fronteira na Figura 1 e aplicar sua ação ao invariante de uma cópia de \(T_{4_1}\), incluindo o espelhamento prescrito no teorema de colagem. Só depois se comparam os resultados com a Tabela 2.
+4. A classificação dos componentes (especial/racional), as multiplicidades e os shifts de \(\delta\) devem ser acompanhados; igualdade de conjuntos de slopes isoladamente é insuficiente.
+
+**Status corrigido:** unicidade algébrica sob hipótese — provada; correspondência geométrica que alimenta a hipótese — não estabelecida; identificação da rotação com \(S\) ou \(ST^{-4}\) — em aberto. Esta correção prevalece sobre qualquer frase anterior que tenha sugerido que \(M_{\rm ef}\) já foi identificada como a ação efetiva da rotação.
+
+Fonte primária: Kotelskiy–Watson–Zibrowius, Tabela 1, Tabela 2, Figura 1, Teoremas 3.5 e 5.8 e §7.8.

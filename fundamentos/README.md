@@ -47,3 +47,5 @@ A prova suave e a prova PL são apresentadas como abordagens distintas. Nenhuma 
 - [Fundamentos XXV — Graduação das curvas especiais de inclinação zero](25-graduacao-especial-inclinacao-zero.md): registra a exceção do Lema 6.6 e por que ela não resolve o deslocamento sob o Dehn twist.
 
 - [Fundamentos XXVI — Correção: graduação de curvas especiais e alcance do Lema 6.6](26-correcao-graduacao-curvas-especiais.md): delimita o lema às curvas lineares e corrige inferências anteriores sobre a graduação de \(\mathbf s_{2n}(0)\).
+
+- [Fundamentos XXVII — Fórmula local de graduação para segmentos de curvas especiais](27-formula-local-graduacao-segmentos-especiais.md): calcula os incrementos \(\Delta\delta=-2e(\varphi_i)=-1+i/2\) nos segmentos básicos da Seção 6.

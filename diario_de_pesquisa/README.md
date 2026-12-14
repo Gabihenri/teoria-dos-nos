@@ -132,3 +132,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Auditoria: isotopia dos arcos parametrizadores sob o twist horizontal — 14/12/2026](obstrucao-isotopia-arcos-twist-horizontal-2026-12-14.md)
 
 - [Critério homológico para a ação do twist nos arcos parametrizadores — 14/12/2026](criterio-homologico-arcos-twist-horizontal-2026-12-14.md)
+
+- [Ação relativa no recobrimento toroidal para o twist horizontal — 14/12/2026](acao-relativa-no-recobrimento-torus-twist-horizontal-2026-12-14.md)

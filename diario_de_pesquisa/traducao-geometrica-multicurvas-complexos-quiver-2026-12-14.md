@@ -106,3 +106,24 @@ Esses pontos exigem consulta detalhada a Kotelskiy–Watson–Zibrowius [16] e a
 
 - Lewark, L.; Zibrowius, C. *Rasmussen invariants of Whitehead doubles and other satellites*. J. reine angew. Math. 816 (2024), 241–296. DOI: [10.1515/crelle-2024-0061](https://doi.org/10.1515/crelle-2024-0061). Especialmente §5.1, pp. 270–272.
 - Kotelskiy, A.; Watson, L.; Zibrowius, C. *Immersed curves in Khovanov homology*. Preprint (2019), arXiv:1910.14584. É a referência [16] de Lewark–Zibrowius; os resultados citados no contexto são Theorems 1.1 e 1.5 e Proposition 6.15. Versão disponível em [arXiv:1910.14584](https://arxiv.org/abs/1910.14584).
+
+
+## 8. Levantamento ao recobrimento duplo e forma normal (*peg-board*)
+
+A seção 6.3 do mesmo artigo fornece uma ferramenta geométrica para tornar a análise de curvas menos dependente de desenhos planos. A esfera \(S^2_{4,*}\) é vista como quociente do toro duplamente ramificado nos quatro punctures; o recobrimento universal do toro é
+\[
+\mathbb R^2\setminus\mathbb Z^2.
+\]
+A escolha de recobrimento adotada pelos autores faz o arco esquerdo da parametrização levantar em retas verticais e o arco superior em retas horizontais.
+
+Para uma curva não compacta, os autores definem um representante \(\varepsilon\)-peg-board: representante de comprimento mínimo na classe de homotopia, sujeito a permanecer à distância \(\varepsilon\) dos quatro punctures (fora das extremidades), com \(0<\varepsilon<1/2\). Ao levantar esses representantes e fazer \(\varepsilon\to0\), obtém-se o representante singular peg-board, único a menos de transformação de deck. A inclinação próxima a uma extremidade define a inclinação da curva nesse puncture.
+
+Para as curvas racionais \(a_{p/q}\), o levantamento de um representante \(\varepsilon\)-peg-board suficientemente pequeno é um segmento reto de inclinação \(p/q\) que conecta dois punctures não especiais. Isso fornece uma descrição linear exata para essa subclasse de curvas.
+
+**O que isso acrescenta ao procedimento anterior:** as interseções com os dois arcos podem ser estudadas no levantamento como encontros com as famílias de retas horizontais e verticais. A escolha de um levantamento fixa a ambiguidade por transformações de deck; trocar o levantamento desloca a figura por uma transformação inteira, sem alterar a classe geométrica projetada.
+
+**Limite:** a forma normal não transforma automaticamente toda curva em um segmento reto. A afirmação de segmento reto é específica às curvas racionais \(a_{p/q}\); para curvas gerais, o representante singular pode ser piecewise linear e deve ser reconstruído a partir da classe de homotopia. Também não basta contar cruzamentos na cobertura para obter os rótulos do quiver: ainda é necessário identificar, para cada subarco elementar, o caminho homotópico no embedding do quiver.
+
+**Próximo problema técnico:** construir, para uma curva geral em forma normal, uma codificação finita dos subarcos elementares no recobrimento e provar que a codificação determina o caminho correspondente no quiver embutido. Só depois disso teremos uma implementação algorítmica fiel à construção matemática.
+
+Fonte: Lewark–Zibrowius, §6.3, pp. 280–282, Definitions 6.3–6.5; PDF oficial, DOI 10.1515/crelle-2024-0061.

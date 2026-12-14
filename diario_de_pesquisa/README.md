@@ -60,6 +60,7 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa 95 — Estabilizador do suporte tipado de slopes de T_b — 14/12/2026](etapa-95-estabilizador-do-suporte-tipado-de-slopes-de-tb-2026-12-14.md)
 - [Etapa 96 — Estrutura algébrica da soma vertical no kht++ — 14/12/2026](etapa-96-estrutura-algebrica-da-soma-vertical-no-khtpp-2026-12-14.md)
 - [Etapa 97 — Rastreamento dos dados fatoriais de T_b no atlas KWZ21a — 14/12/2026](etapa-97-rastreamento-dos-dados-fatoriais-de-tb-no-atlas-kwz21a-2026-12-14.md)
+- [Etapa 98 — Auditoria visual dos diagramas T_{4_1} e T_b — 14/12/2026](etapa-98-auditoria-visual-dos-diagramas-t4_1-e-tb-2026-12-14.md)
 - [Estabilidade local C1 de arcos próprios — 14/12/2026](estabilidade-C1-arcos-2026-12-14.md)
 - [Raio geométrico explícito de estabilidade — 14/12/2026](raio-geometrico-estabilidade-2026-12-14.md)
 - [Auditoria: reach, thickness e estabilidade de arcos — 14/12/2026](auditoria-reach-thickness-arcos-2026-12-14.md)

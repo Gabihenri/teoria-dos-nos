@@ -160,3 +160,4 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Reconstrução dos arcos parametrizadores: limites da Figura 13 — 14/12/2026](reconstrucao-arcos-parametrizadores-figura13c-limites-2026-12-14.md)
 - [Grupo de deck pillowcase e ação de D₀ — 14/12/2026](grupo-de-deck-pillowcase-acao-D0-2026-12-14.md)
 - [Correção: suporte do twist e fixação geométrica de s₂(0) — 14/12/2026](correcao-suporte-twist-s2-e-familia-s2n-2026-12-14.md)
+- [Estabilizador do slope zero e ação de D₀ na família especial — 14/12/2026](estabilizador-slope-zero-acao-D0-familia-especial-2026-12-14.md)

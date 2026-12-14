@@ -73,3 +73,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
   - [Fundamentos XXIV — Classificação das curvas especiais e ação do Dehn twist](fundamentos/24-classificacao-curvas-especiais-sob-twist.md)
 
   - [Fundamentos XXV — Graduação das curvas especiais de inclinação zero](fundamentos/25-graduacao-especial-inclinacao-zero.md)
+
+  - [Fundamentos XXVI — Correção: graduação de curvas especiais e alcance do Lema 6.6](fundamentos/26-correcao-graduacao-curvas-especiais.md)

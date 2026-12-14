@@ -62,3 +62,8 @@ exige a identificação dos geradores correspondentes e dos domínios de conexã
 **Ainda em aberto:** a palavra/caminho combinatório exato do lift, a classe de homotopia de sua imagem por (D_0), a regular homotopia e qualquer equivalência bigraduada. A preservação do eixo horizontal, do conjunto de punctures e do slope zero não resolve esses pontos.
 
 Este registro substitui inferências baseadas apenas no slope por um teste explícito centrado no representante (s_4(0)) da Figura 14.
+
+
+## Atualização posterior — 14/12/2026
+
+A conclusão desta nota de que a comparação geométrica de (D_0(s_4(0))) permanecia em aberto foi superada por uma prova de suporte disjunto, baseada na Figura 5(b) de *Cosmetic operations and Khovanov multicurves*. Ver [Fixação geométrica de s₄(0) pelo twist D₀](fixacao-geometrica-s4-zero-twist-D0-2026-12-14.md). A parte graduada continua em aberto.

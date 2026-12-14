@@ -2176,3 +2176,8 @@ A soma de tangles não deve ser tratada como união disjunta de line sets dos do
 **Classificação:** resultado publicado e reconstruído combinatoriamente; cálculo exato reproduzido pelo módulo; reconstrução geométrica da soma e da rotação permanece pendente.
 
 Fonte: Kotelskiy, Watson e Zibrowius, *Thin Links and Conway Spheres*, Compositio Mathematica 160 (2024), Tabela 2 e §7.8, pp. 1511–1517, DOI: https://doi.org/10.1112/S0010437X24007152.
+
+
+### 43.5. Integração contínua
+
+O teste de \(T_b\) foi executado no workflow 10 do GitHub Actions, commit \`0c15496887af104010cf46dfbc641c751f845621\`: **25 testes aprovados, 0 falhas e 0 erros**, em Python 3.12. A execução confirmou o perfil vazio para \(G=\mathbb Z\) e \(G=\mathbb Z/2\). Isso valida a implementação sobre a tradução finita codificada; não é uma prova independente da construção geométrica nem dos resultados gerais do artigo.

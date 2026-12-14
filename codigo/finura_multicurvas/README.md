@@ -31,3 +31,10 @@ A implementação trata line sets (conjuntos após normalização), não multico
 ## Complete Theta profile
 
 The theta_profile function determines Theta_G(C) as a finite cyclic profile: membership at every support slope and at one exact rational sample in every open gap. For singleton support it applies Lemma 2.6. Equivalent rational slopes are canonicalized, and no floating-point arithmetic is used.
+
+
+## Thin gluing certificate (KWZ Theorem 2.14)
+
+The module also provides is_s_rational(C, s), is_trivial(C), is_exceptional(C), theta_boundary(C), and thin_gluing_certificate(C, D). The certificate checks Theta coverage and the shared-boundary rationality condition, then cross-checks the prediction against the direct Definition 2.3 test.
+
+The theorem is applied only to non-trivial line sets when they are not both exceptional. If either input is trivial or both are exceptional, the certificate falls back to the direct pairwise definition rather than claiming that Theorem 2.14 applies. The exceptional predicate follows Definition 2.12 literally. There are no exceptional line sets over Z/2.

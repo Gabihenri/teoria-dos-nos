@@ -17,13 +17,22 @@
 - [Bibliografia](bibliografia/README.md)
 - [Diário de pesquisa](diario_de_pesquisa/README.md)
 - [Problemas abertos](problemas_abertos/README.md)
-  - [Ponte entre cruzamentos poligonais e diagramas de nós](problemas_abertos/ponte-cruzamentos-diagramas-nodais.md)
+  - [Ponte entre cruzamentos poligonais e diagramas de nós](problemas_abertos/ponte-cruzamentos-diagramas-nodais.md) — otimização geométrica de diagramas, linha independente.
+  - [Estabilidade topológica e geométrica de emaranhamentos](problemas_abertos/estabilidade-dinamica-emaranhamentos.md) — fios, isotopias, perturbações e objetos abertos.
 - [Simulações](simulacoes/README.md)
 - [Verificadores](verificadores/README.md)
 
-## Linha complementar: conexões com a Física
+## Linhas de pesquisa e conexões
 
-A possível aplicação a linhas de vorticidade e campos magnéticos será desenvolvida somente após a definição matemática dos diagramas poligonais, da informação de sobre/baixo e das condições de preservação topológica. Ver a seção de ponte de pesquisa em [Problemas abertos](problemas_abertos/ponte-cruzamentos-diagramas-nodais.md).
+### Geometria de diagramas
+
+A linha de otimização da transversalidade angular de diagramas poligonais para um tipo de nó fixado está registrada em [Ponte entre cruzamentos poligonais e diagramas de nós](problemas_abertos/ponte-cruzamentos-diagramas-nodais.md). Suas grandezas são geométricas e não devem ser tratadas como invariantes topológicos.
+
+### Dinâmica topológica de fios e emaranhamentos
+
+A linha sobre fios flexíveis investiga estabilidade da classe topológica sob perturbações, distinção entre nós fechados e fios abertos (arcos relativos ou tangles), e a diferença entre cruzamentos projetados e interseções espaciais. Ver [Estabilidade topológica e geométrica de emaranhamentos](problemas_abertos/estabilidade-dinamica-emaranhamentos.md) e o [registro de pesquisa de 14/12/2026](diario_de_pesquisa/dinamica-topologica-fios-2026-12-14.md).
+
+A possível aplicação a linhas de vorticidade e campos magnéticos será desenvolvida somente após a definição matemática dos objetos e das condições de preservação topológica.
 
 ## Convenções de rigor
 

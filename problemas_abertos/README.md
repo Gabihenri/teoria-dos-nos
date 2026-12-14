@@ -4,6 +4,7 @@ Esta pasta reúne perguntas candidatas, conjecturas e problemas encontrados na l
 
 Não classificar uma questão como inédita ou aberta sem uma revisão bibliográfica específica.
 
-## Questão em formulação
+## Questões em formulação
 
-- [Ponte entre cruzamentos poligonais e diagramas de nós](ponte-cruzamentos-diagramas-nodais.md) — proposta de estudar a otimização da menor transversalidade angular entre cruzamentos de diagramas poligonais que representam um tipo de nó fixado. A definição é preliminar; a auditoria bibliográfica e a verificação de viabilidade ainda estão pendentes.
+- [Ponte entre cruzamentos poligonais e diagramas de nós](ponte-cruzamentos-diagramas-nodais.md) — otimização da menor transversalidade angular em diagramas poligonais que representam um tipo de nó fixado. Definição preliminar; auditoria bibliográfica e viabilidade pendentes.
+- [Estabilidade topológica e geométrica de emaranhamentos sob perturbações](estabilidade-dinamica-emaranhamentos.md) — preservação da classe topológica, fios abertos versus fechados, arcos relativos/tangles e estabilidade de diagramas. Formulação inicial; não há resultado novo demonstrado nem alegação de originalidade.

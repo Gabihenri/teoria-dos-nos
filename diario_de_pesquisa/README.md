@@ -146,3 +146,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Resultado publicado sobre o twist dos dois punctures inferiores e distinção entre r_n e s_{2n} — 14/12/2026](resultado-publicado-twist-lower-punctures-rn-sn-2026-12-14.md)
 
 - [Auditoria da Figura 5 e da ação de inclinações — 14/12/2026](auditoria-figura5-twist-e-modelo-de-inclinacoes-2026-12-14.md)
+
+- [Prova geométrica por suporte disjunto para s_{2n}(0) — 14/12/2026](prova-suporte-disjunto-twist-s2n-2026-12-14.md)

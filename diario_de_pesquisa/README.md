@@ -169,3 +169,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 
 - [Arcos parametrizadores como laços baseados e ação de D₀ — 14/12/2026](arcos-baseados-acao-fundamental-D0-2026-12-14.md)
 - [Decodificação algébrica de s₄(0): número de geradores e regras de graduação — 14/12/2026](decodificacao-algebrica-s4-zero-e-regras-de-graduacao-2026-12-14.md)
+
+- [Bigraduação completa da cadeia de s₄(0) no exemplo kht++ — 14/12/2026](bigraduacao-completa-cadeia-s4-zero-khtpp-2026-12-14.md)

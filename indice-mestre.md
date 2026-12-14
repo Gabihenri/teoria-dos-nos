@@ -89,3 +89,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
   - [Fundamentos XXXII — Ação do twist sobre a família parametrizadora](fundamentos/32-acao-twist-familia-parametrizadora.md)
 
   - [Fundamentos XXXIII — Cálculo local da graduação de interseção em Khovanov](fundamentos/33-calculo-local-graduacao-intersecao-kh.md)
+
+  - [Fundamentos XXXIV — Normalização absoluta da graduação na inclinação zero](fundamentos/34-normalizacao-absoluta-inclinacao-zero.md)

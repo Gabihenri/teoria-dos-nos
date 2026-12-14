@@ -190,3 +190,12 @@ A inspeção dos screenshots do PDF oficial confirma que a cadeia do Exemplo 5.1
 Na p. 271, a regra textual é: arco superior (mapstocirc), arco esquerdo (mapstoullet). Na p. 272, o Exemplo 5.3 afirma três interseções no arco esquerdo e seis no outro arco, mas conclui três geradores (circ) e seis (ullet), exatamente como o complexo algébrico. Aplicada literalmente, a regra da p. 271 produziria a atribuição oposta.
 
 A pendência, portanto, está estritamente na correspondência arco↔tipo ou na identificação do arco contado três/seis; não está no número de geradores, na sequência algébrica ou na saída computacional. Não afirmar qual frase está errada sem reconstrução geométrica independente.
+
+
+## 14. Resolução da inversão geométrica pela Figura 12(c)
+
+A inspeção visual da Figura 12(c), em conjunto com a cadeia algébrica da p. 270, resolve a contradição local. Os pontos marcados sobre o arco esquerdo são seis e correspondem aos seis vértices preenchidos (ullet); os pontos sobre o arco superior são três e correspondem aos três vértices vazios (circ). Isso confirma a regra da p. 271 (arco superior (mapstocirc), arco esquerdo (mapstoullet)).
+
+Consequentemente, a frase do Exemplo 5.3 na p. 272 que atribui três interseções ao arco esquerdo e seis ao outro arco contém a inversão. A contagem compatível com a figura, com a regra e com o complexo é: **seis interseções no arco esquerdo e três no arco superior**. A frase seguinte, que conclui três geradores (circ) e seis geradores (ullet), está correta.
+
+Esta é uma resolução visual fortemente sustentada, mas não equivale a uma errata formal dos autores. Não há mais contradição matemática entre a tradução geométrica e o complexo de (T_a); resta apenas registrar a provável inversão verbal na contagem da p. 272.

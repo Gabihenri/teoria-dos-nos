@@ -1,0 +1,3 @@
+# Bigraduação nos arcos parametrizadores — 14/12/2026
+
+Leitura direta da Seção 2.3, pp. 2910–2911: G(γ) é o conjunto das interseções da multicurva com os dois arcos parametrizadores; a bigraduação é ψ:G(γ)→Z². Para tanglo não orientado, ψ só é definida até translação constante; orientação fixa o shift global. Portanto, a igualdade não graduada D(γ)≃γ e a igualdade bigraduada são perguntas separadas. Para a segunda, precisamos transportar/identificar os geradores nos arcos e comparar (q,h) em cada um. O protocolo foi registrado no Fundamento XLI. Fonte: Kotelskiy et al., Cosmetic operations and Khovanov multicurves, Seção 2.3 e Teorema 2.5.

@@ -2986,3 +2986,58 @@ Ele **não** fornece, por si só, a matriz da rotação de \(\pi/2\). A base lis
 - Cálculo da homologia de Floer da colagem a partir das duas multicurvas completas: ainda não realizado.
 
 Fontes: artigo, Tabelas 1–2 e referência KWZ21a; páginas primárias kht++ acima.
+
+
+## 57. O espelhamento de slopes é uma transformação de determinante negativo
+
+### 57.1. Representação matricial correta
+
+Na coordenada \(x=p/q\), a convenção de ação projetiva adotada no artigo e no diário é
+\[
+\begin{pmatrix}q_0\\p_0\end{pmatrix}
+\longmapsto
+\begin{pmatrix}a&b\\c&d\end{pmatrix}
+\begin{pmatrix}q_0\\p_0\end{pmatrix},
+\qquad
+x\longmapsto\frac{c+dx}{a+bx}.
+\]
+A operação de espelhamento na coordenada de slopes é \(m(x)=-x\). Ela é representada por
+\[
+R=\begin{pmatrix}1&0\\0&-1\end{pmatrix},
+\qquad \det R=-1.
+\]
+Logo, \(R\in GL(2,\mathbb Z)\), mas \(R\notin SL(2,\mathbb Z)\). Em particular, o mapa de espelho não é um elemento do grupo \(PSL(2,\mathbb Z)\) de transformações orientadas usado para a ação de \(\operatorname{Mod}(S^2_{4,*})\).
+
+Isso é compatível com a distinção geométrica: o espelho troca frente e verso, enquanto a ação de mapping classes considerada em \(PSL(2,\mathbb Z)\) é orientada.
+
+### 57.2. Relações algébricas com \(S\) e \(T\)
+
+Para
+\[
+S=\begin{pmatrix}0&-1\\1&0\end{pmatrix},
+\qquad
+T=\begin{pmatrix}1&1\\0&1\end{pmatrix},
+\]
+um cálculo direto dá
+\[
+RSR=-S,\qquad RTR=T^{-1}.
+\]
+No grupo projetivo, \(RSR\) e \(S\) representam a mesma classe, enquanto a reflexão conjuga a torção positiva à torção negativa. Assim, se uma descrição geométrica exigir passar o espelho através de uma palavra de Dehn twists, o sinal das potências de \(T\) será invertido:
+\[
+R T^n R=T^{-n}.
+\]
+Essa relação é uma identidade matricial, não uma afirmação de que o espelhamento seja um mapping class orientado.
+
+### 57.3. Consequência para a composição das operações
+
+A composição relevante para a colagem deve ser escrita como uma composição em \(PGL(2,\mathbb Z)\) ou como operações geométricas separadas, com domínio e contradomínio explicitados. Não é correto somar ou multiplicar informalmente a matriz \(R\) com uma matriz de \(PSL(2,\mathbb Z)\) e depois chamar o resultado de mapping class orientado.
+
+Para o suporte de \(T_{4_1}\), \(R\) leva \(\{\infty,4\}\) a \(\{\infty,-4\}\). Se uma rotação orientada \(A\in SL(2,\mathbb Z)\) for aplicada depois, a transformação de slopes será \(A R\) na convenção de vetores-coluna. Se a ordem geométrica for a oposta, será \(R A\); essas expressões em geral são distintas. A ordem deve ser lida da identificação de fronteira, não escolhida para ajustar a Tabela 2.
+
+### 57.4. Teste algébrico da hipótese anterior
+
+A matriz \(M_{\rm ef}\) da etapa 45 tem determinante \(+1\), portanto representa uma transformação projetiva orientada. Mas o mapa composto que inclui o espelhamento \(R\) tem determinante negativo, seja \(M_{\rm ef}R\) ou \(R M_{\rm ef}\). Portanto, \(M_{\rm ef}\) não pode, isoladamente, representar a operação completa que começa pelo espelhamento e termina na comparação dos slopes.
+
+**Estado:** representação de \(m\) por \(R\) e relações de conjugação — demonstradas por cálculo; identificação da ordem geométrica entre \(R\), rotação e colagem — ainda em aberto. Não há alteração nos invariantes calculados; esta etapa corrige apenas a estrutura algébrica usada para interpretá-los.
+
+Fontes: Kotelskiy–Watson–Zibrowius, Definição 1.11, §§5.1–5.2; cálculos matriciais reproduzíveis acima.

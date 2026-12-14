@@ -377,3 +377,70 @@ A família \(T_n\) permite testar a tradução em um caso controlado. O procedim
 **Estado:** a cadeia do Exemplo 6.2 foi agora transcrita diretamente da fonte visual e corrigida. Ainda não construímos a retração de cada subarco da curva torcida; essa continua sendo a etapa necessária para demonstrar, geometricamente, por que os rótulos alternam entre \(D\) e \(S^2\) após o primeiro \(S\).
 
 Fonte: Kotelskiy–Watson–Zibrowius, *Immersed Curves in Khovanov Homology*, Exemplo 6.2, p. 56, https://arxiv.org/abs/1910.14584.
+
+
+## 13. Ação do grupo de classes de mapeamento: caminho construtivo para tangles racionais
+
+A seção 8.1 de KWZ fornece uma ferramenta construtiva que complementa o Exemplo 6.2. O Teorema 8.1 afirma, em característica 2, que para um tangle apontado \(T\) e uma classe \(\rho\) do grupo de classes de mapeamento da esfera quatro-puncturada que fixa o puncture de redução,
+\[
+\widetilde{\mathrm{BN}}(\rho(T))
+=\rho\bigl(\widetilde{\mathrm{BN}}(T)\bigr),
+\qquad
+L_n(\rho(T))=\rho\bigl(L_n(T)\bigr).
+\]
+O texto declara que a seção trabalha em característica 2; não devemos ampliar a afirmação para um corpo arbitrário sem prova adicional.
+
+Na demonstração, os autores reduzem a verificação a uma meia torção \(\tau\), e depois obtêm o caso geral por composição. Ao final, identificam dois twists de Dehn, em torno dos arcos \(b^\perp\) e \(c^\perp\), que geram o subgrupo do grupo de classes de mapeamento que fixa o puncture de redução.
+
+### 13.1. Consequência para a construção geométrica
+
+Para um tangle racional apresentado por uma palavra de twists
+\[
+\rho=\tau_{i_m}^{\varepsilon_m}\cdots\tau_{i_1}^{\varepsilon_1},
+\qquad
+i_j\in\{b^\perp,c^\perp\},\quad
+\varepsilon_j\in\{+1,-1\},
+\]
+a curva de arco é obtida aplicando essa palavra à curva do tangle trivial:
+\[
+\widetilde{\mathrm{BN}}(T_\rho)
+=\rho(\gamma_0)
+\quad\text{(sobre }\mathbb F_2\text{)}.
+\]
+A ordem de composição deve ser mantida explicitamente: a transformação mais à direita é aplicada primeiro. Esta fórmula é uma consequência direta da naturalidade do Teorema 8.1, desde que a palavra \(\rho\) represente a ação topológica do tangle considerado e preserve o puncture de redução.
+
+### 13.2. Algoritmo em duas camadas
+
+A construção pode agora ser separada em duas tarefas independentes:
+
+**Camada geométrica**
+1. Obter uma apresentação do tangle racional por uma palavra de twists nos dois geradores.
+2. Aplicar sucessivamente os twists à curva inicial \(\gamma_0\), mantendo a classe de homotopia e a parametrização.
+3. Representar a curva resultante no recobrimento toroidal e colocá-la em posição transversal com os arcos parametrizadores.
+
+**Camada algébrica**
+4. Marcar os geradores nos encontros com os arcos parametrizadores.
+5. Para cada subarco, retrair a superfície ao quiver embutido.
+6. Ler o caminho e seu rótulo \(D^r\) ou \(S^r\).
+7. Verificar direção e bigraduação; comparar com o complexo algébrico do tangle.
+
+A primeira camada é sustentada pela naturalidade do Teorema 8.1. A segunda é a regra de leitura de curvas estabelecida em KWZ, seção 1.2, e exige a implementação explícita da retração.
+
+### 13.3. Cuidado com inclinações e coordenadas
+
+Não foi fixada aqui uma matriz \(SL(2,\mathbb Z)\) para cada twist. Para fazê-lo corretamente, precisamos identificar:
+- a base ordenada de \(H_1(T^2;\mathbb Z)\);
+- quais classes levantadas correspondem a \(b^\perp\) e \(c^\perp\);
+- a orientação positiva dos twists;
+- a convenção de composição de mapas.
+
+Sem esses dados, escrever matrizes como \(\left(\begin{smallmatrix}1&1\\0&1\end{smallmatrix}\right)\) ou \(\left(\begin{smallmatrix}1&0\\1&1\end{smallmatrix}\right)\) seria uma escolha não justificada e poderia trocar sinais ou eixos. A palavra de twists é, por enquanto, a representação segura.
+
+### 13.4. Escopo e pendências
+
+- **Comprovado na fonte:** naturalidade sob a ação do grupo de classes de mapeamento que fixa o puncture de redução, na característica 2; geração do subgrupo relevante pelos dois twists indicados.
+- **Construção deduzida:** aplicar a palavra de twists à curva trivial fornece a curva do tangle racional correspondente, sobre \(\mathbb F_2\).
+- **Ainda pendente:** fixar matrizes e convenções de inclinação; implementar a ação geométrica; implementar a retração de cada subarco ao quiver; comparar todos os rótulos e graus com o complexo.
+- **Não afirmado:** que a fórmula de contagem \(N(p,q)=|p|+|q|-2\) por si só recupere a palavra de twists ou os rótulos do complexo.
+
+Fonte primária: KWZ, seção 8.1, Teorema 8.1 e demonstração, pp. 71–77; https://arxiv.org/abs/1910.14584.

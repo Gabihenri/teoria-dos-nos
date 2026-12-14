@@ -33,3 +33,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Estabilizador do tangle racional trivial — 14/12/2026](estabilizador-tangle-racional-2026-12-14.md)
 
 - [Estabilizadores para inclinação racional geral — 14/12/2026](estabilizadores-inclinacoes-racionais-2026-12-14.md)
+
+- [Restrição homológica para estabilizadores de tangles — 14/12/2026](restricao-homologica-estabilizadores-2026-12-14.md)

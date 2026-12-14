@@ -1,82 +1,91 @@
-# Transcrição auditada do complexo de \(T_a\) — 14/12/2026
+# Transcrição conferida em imagem do complexo de \(T_a\) — 14/12/2026
 
-**Fonte primária inspecionada em alta resolução:** Lewark–Zibrowius, *J. reine angew. Math.* 816 (2024), p. 270, equação (5.1) e Exemplo 5.1; p. 271, Figura 12 e Exemplo 5.3.
+**Fonte primária consultada em imagem de alta resolução:** Lewark–Zibrowius, *J. reine angew. Math.* 816 (2024), p. 270 (PDF, página 29, índice zero); p. 271 (PDF, página 30), Figura 12 e Exemplos 5.1–5.3.
 
-## 1. Graduação da álgebra
+## 1. Graduação da álgebra — leitura da imagem
 
-A página 270 imprime
+A imagem da página 270 mostra claramente
 \[
 q(D_\bullet)=q(D_\circ)=-2,
 \qquad
 q(S_\bullet)=q(S_\circ)=-1.
 \]
-A graduação homológica \(h\) é zero nos elementos de \(\mathcal B\). Para cada seta \(x\xrightarrow{a}y\) no diferencial:
+A extração textual automática da mesma página omite os sinais negativos nesta linha; portanto, para esse dado, prevalece a inspeção visual do PDF. A graduação homológica \(h\) é zero nos elementos da álgebra. Para uma seta \(x\xrightarrow{a}y\):
 \[
-q(y)+q(a)-q(x)=0,
-\qquad h(y)-h(x)=1.
+q(y)+q(a)-q(x)=0,\qquad h(y)-h(x)=1.
 \]
-Os sinais negativos são confirmados visualmente. A afirmação intermediária de que deveriam ser positivos foi equivocada e está retificada.
 
-## 2. Nove geradores do Exemplo 5.1
+## 2. Complexo completo impresso no Exemplo 5.1
 
-Na ordem espacial em que aparecem na expressão impressa, os pares de graduações são:
+A imagem da página 270 permite transcrever sem OCR a cadeia de nove geradores:
 
-| posição | \((q,h)\) |
-|---:|---:|
-| 1 | \((-2,-2)\) |
-| 2 | \((-1,-1)\) |
-| 3 | \((1,0)\) |
-| 4 | \((3,1)\) |
-| 5 | \((5,2)\) |
-| 6 | \((6,3)\) |
-| 7 | \((4,2)\) |
-| 8 | \((3,1)\) |
-| 9 | \((1,0)\) |
+\[
+\begin{aligned}
+\mathcal D(T_a)=\big[
+{}^{-2}\circ_{-2}
+&\xrightarrow{S}
+{}^{-1}\circ_{-1}
+\xrightarrow{D}
+{}^{1}\bullet_{0}
+\xrightarrow{S^2}
+{}^{3}\bullet_{1}
+\xrightarrow{D}
+{}^{5}\bullet_{2}
+\xrightarrow{S}
+{}^{6}\circ_{3}\\
+&\xleftarrow{D}
+{}^{4}\circ_{2}
+\xleftarrow{S}
+{}^{3}\bullet_{1}
+\xleftarrow{D}
+{}^{1}\bullet_{0}
+\big].
+\end{aligned}
+\]
 
-A tabela registra apenas os graus, que são legíveis sem ambiguidade. A atribuição do tipo \(\bullet/\circ\) a cada posição não será fixada nesta etapa: a leitura visual dos glifos na fórmula deve ser conciliada com a contagem explícita do Exemplo 5.3 (três encontros no arco esquerdo e seis no arco superior). Não usar uma contagem inferida dos glifos em baixa resolução.
-
-## 3. Grafo orientado do diferencial
-
-A expressão do Exemplo 5.1 tem oito rótulos, na ordem espacial:
+A cadeia tem oito diferenciais. Os rótulos, na ordem espacial da esquerda para a direita, são
 \[
 S,\ D,\ S^2,\ D,\ S,\ D,\ S,\ D.
 \]
-A direção das setas pode ser conferida sem depender da aparência do glifo: impondo simultaneamente
+As três setas do ramo à direita de \(g_6\) apontam para a esquerda na disposição impressa; equivalentemente, como grafo orientado:
 \[
-q(y)+q(a)-q(x)=0,\qquad h(y)-h(x)=1,
-\]
-obtemos a orientação compatível com os graus:
-
-\[
-g_1\xrightarrow{S}g_2
-\xrightarrow{D}g_3
-\xrightarrow{S^2}g_4
-\xrightarrow{D}g_5
-\xrightarrow{S}g_6,
+g_1\xrightarrow S g_2\xrightarrow D g_3
+\xrightarrow{S^2}g_4\xrightarrow D g_5\xrightarrow S g_6,
 \qquad
-g_9\xrightarrow{D}g_8\xrightarrow{S}g_7\xrightarrow{D}g_6.
+g_9\xrightarrow D g_8\xrightarrow S g_7\xrightarrow D g_6.
 \]
+Cada seta satisfaz as condições de graduação. Por exemplo, \(g_5\to g_6\) tem \(q\)-diferença \(+1\) e rótulo \(S\) de grau \(-1\); \(g_7\to g_6\) tem \(q\)-diferença \(+2\) e rótulo \(D\) de grau \(-2\).
 
-Aqui \(g_i\) é o gerador na posição espacial \(i\) da tabela de pares \((q,h)\). A orientação dos últimos quatro diferenciais forma um ramo dirigido para \(g_6\). A verificação usa \(q(S^2)=-2\) e \(q(D)=-2\).
+**Correção importante:** a transcrição anterior que registrava \(D^4\) e \(S^3\) estava errada. A imagem mostra \(D\) e \(S\), respectivamente. Também confirma que a sequência correta de rótulos é \(S,D,S^2,D,S,D,S,D\).
 
-**Atenção:** a tipagem \(\bullet/\circ\) por posição não está certificada nesta versão; ela deve ser lida na figura original em alta resolução e confrontada com o dado textual \(3+6\) do Exemplo 5.3. Não use a tabela de tipos provisória como fato.
+## 3. Tipos dos geradores e divergência a resolver
 
-## 4. Contagem geométrica e correspondência
+A fórmula impressa, lida visualmente, parece mostrar os tipos
+\[
+\circ,\ \circ,\ \bullet,\ \bullet,\ \bullet,\ \circ,\ \circ,\ \bullet,\ \bullet.
+\]
+Isso totaliza cinco símbolos \(\bullet\) e quatro símbolos \(\circ\).
 
-O Exemplo 5.3 declara explicitamente que a curva azul \(\mathrm{BN}^{a}(T_a)\) intersecta o arco esquerdo da parametrização três vezes e o arco superior seis vezes. Assim, o complexo geométrico tem três objetos do tipo associado ao arco esquerdo e seis do tipo associado ao arco superior, totalizando nove.
+Entretanto, o texto do Exemplo 5.3 diz explicitamente que a curva azul intersecta o arco esquerdo três vezes e o arco superior seis vezes; a própria página 271 define que interseções no arco superior dão objetos \(\circ\), enquanto interseções no arco esquerdo dão objetos \(\bullet\). Assim, o texto implica três objetos \(\bullet\) e seis objetos \(\circ\), em conflito com a leitura dos glifos da cadeia impressa.
 
-A Figura 12(c) representa a curva azul e a curva vermelha durante a tradução geométrica. A imagem mostra interseções marcadas e a cadeia de objetos/setas em construção, mas a ordem exata dos nove tipos ainda precisa ser transcrita com uma ampliação dedicada, sem inferência por OCR.
+**Não resolvemos essa divergência por conjectura.** Ela deve ser auditada contra a Figura 12(c), a fonte computacional citada como [24] no artigo e/ou uma segunda edição de alta resolução. Até lá, os nove pares de graus, os oito rótulos e suas direções estão confirmados pela imagem; a sequência de tipos não.
 
-## 5. Próximo cálculo
+## 4. Regra geométrica, agora verificada na p. 271
 
-A etapa seguinte é fixar uma convenção de orientação para percorrer a curva azul, numerar os nove encontros com os arcos cinzentos, e associar a cada subarco:
-1. ponto inicial e ponto final;
-2. tipo dos objetos extremos;
-3. caminho no quiver embutido;
-4. rótulo \(b_\alpha\);
-5. direção, verificada pelas graduações.
+A página 271 confirma:
+- arco cinzento superior \(\longleftrightarrow\) objeto \(\circ\);
+- arco cinzento esquerdo \(\longleftrightarrow\) objeto \(\bullet\);
+- subcaminhos da curva que encontram a parametrização somente nas duas extremidades \(\longleftrightarrow\) diferenciais;
+- rótulo \(b_\alpha\) e direção determinados pelo caminho único no quiver embutido homotópico ao subcaminho, relativamente à parametrização.
 
-Só depois comparar a reconstrução com o complexo algébrico. Não identificar \(D,S\) com meridianos de \(\pi_1\).
+A Figura 12(c) é descrita como tradução **a meio caminho** das curvas em complexos. Logo, não deve ser tratada como um desenho de todos os diferenciais já completamente processados sem considerar a legenda e o texto.
+
+## 5. Próxima verificação
+
+1. Obter e inspecionar os dados computacionais [24] citados pelos autores.
+2. Confrontar a tipagem dos nove objetos com a Figura 12(c).
+3. Somente depois numerar as interseções da curva azul e associar cada subarco ao caminho do quiver.
+4. Não identificar os rótulos \(D,S\) com meridianos de \(\pi_1(S^2\setminus P)\).
 
 ## Referência
 

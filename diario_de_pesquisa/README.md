@@ -116,3 +116,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Auditoria da graduação absoluta sob o twist horizontal — arcos parametrizadores — 14/12/2026](auditoria-graduacao-twist-arcos-parametrizadores-2026-12-14.md)
 
 - [Graduação relativa e shift absoluto sob o twist horizontal — 14/12/2026](graduacao-relativa-shift-absoluto-twist-horizontal-2026-12-14.md)
+
+- [Revisão: graduação, morfismos e ação do twist — 14/12/2026](revisao-graduacao-e-morfismo-khovanov-twist-2026-12-14.md)

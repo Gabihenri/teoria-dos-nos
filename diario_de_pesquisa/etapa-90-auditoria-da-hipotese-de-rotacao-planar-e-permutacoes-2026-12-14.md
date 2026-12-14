@@ -60,3 +60,12 @@ Não se deve promover uma matriz de slopes enquanto essa identificação não es
 - **Não determinado:** permutação real dos punctures, transporte dos arcos e matriz de slopes efetiva.
 
 Nenhuma alegação de novidade.
+
+
+## 8. Inspeção visual da página original de §7.8
+
+Foi aberto o PDF integral do artigo e inspecionada a página impressa 1518 (PDF, página de índice 52). A seção 7.8 confirma textualmente: \(T_b\) é soma de duas cópias de \(T_{4_1}\), uma girada por \(\pi/2\). A página não inclui, nesse parágrafo, um desenho da operação, eixo de rotação, marcação dos quatro endpoints, nem indicação dos arcos parametrizadores. A página anterior/seguinte não deve ser usada para inferir uma identificação não desenhada.
+
+A inspeção confirma a limitação documental: o artigo dá a construção topológica em palavras, mas a página de §7.8 não resolve a conversão entre a rotação e a apresentação Morse kht++. A tabela 2, indicada no texto, apresenta os dados dos tangles e invariantes, não substitui por si só a especificação de uma parametrização da fronteira.
+
+Referência: PDF de KWZ24, página impressa 1518, §7.8.

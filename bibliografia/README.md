@@ -23,7 +23,7 @@ Priorizar textos de referência, artigos originais dos invariantes e fontes que 
 
 - V. V. Prasolov e A. B. Sossinsky, *Knots, Links, Braids and 3-Manifolds: An Introduction to the New Invariants in Low-Dimensional Topology*, Translations of Mathematical Monographs, vol. 154, American Mathematical Society, 1997, §1.7, pp. 11–12. ISBN 0-8218-0588-6. Prova do Teorema de Reidemeister para enlaces poligonais por movimentos elementares e subdivisão em quatro tipos de triângulos.
 
-- L. H. Kauffman, “Knot diagrammatics”, em W. Menasco e M. Thistlethwaite (eds.), *Handbook of Knot Theory*, Elsevier, 2005, pp. 233–? (paginação final a confirmar no exemplar), seção sobre movimentos triangulares e Fig. 9. A exposição confirma a fatoração de movimentos triangulares e a classificação local por subdivisão.
+- L. H. Kauffman, “Knot diagrammatics”, em W. Menasco e M. Thistlethwaite (eds.), *Handbook of Knot Theory*, Elsevier, 2005, pp. 233–313, especialmente §2.1, pp. 238–241, Figuras 6–9. A exposição descreve a fatoração de movimentos triangulares e a classificação local por subdivisão.
 
 ## Observações de auditoria
 

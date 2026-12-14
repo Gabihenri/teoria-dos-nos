@@ -128,3 +128,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Suporte do twist horizontal e invariância geométrica de s_{2n}(0) — 14/12/2026](prova-suporte-disjunto-s2n-twist-horizontal-2026-12-14.md)
 
 - [Identificação dos geradores sob transporte da parametrização — 14/12/2026](identificacao-geradores-twist-parametrizacao-2026-12-14.md)
+
+- [Auditoria: isotopia dos arcos parametrizadores sob o twist horizontal — 14/12/2026](obstrucao-isotopia-arcos-twist-horizontal-2026-12-14.md)

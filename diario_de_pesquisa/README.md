@@ -144,3 +144,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Auditoria das fontes da parametrização por dois arcos — KWZ19 — 14/12/2026](auditoria-fontes-parametrizacao-arcos-KWZ19-2026-12-14.md)
 
 - [Resultado publicado sobre o twist dos dois punctures inferiores e distinção entre r_n e s_{2n} — 14/12/2026](resultado-publicado-twist-lower-punctures-rn-sn-2026-12-14.md)
+
+- [Auditoria da Figura 5 e da ação de inclinações — 14/12/2026](auditoria-figura5-twist-e-modelo-de-inclinacoes-2026-12-14.md)

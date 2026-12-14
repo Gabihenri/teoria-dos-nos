@@ -104,6 +104,30 @@ Fora desses parâmetros excepcionais, a projeção permanece um diagrama regular
 
 Referência completa: H. Queffelec, “Reidemeister’s theorem using transversality”, *Bulletin of the Australian Mathematical Society* 111 (2025), no. 2, 356–367, DOI 10.1017/S0004972724000844; preprint arXiv:2406.18203.
 
+## 9. Auditoria da possível ponte por suavização relativa
+
+Uma alternativa seria tentar suavizar a família PL inteira e aplicar a prova suave de Queffelec. É necessário separar três afirmações:
+
+1. **Suavizar um enlace poligonal isolado.** Os vértices de um enlace poligonal podem ser arredondados em pequenas vizinhanças disjuntas, desde que essas vizinhanças não encontrem arestas não incidentes. O arredondamento suficientemente pequeno preserva o tipo do enlace.
+2. **Suavizar uma isotopia de enlaces.** Isso exige uma aproximação da família \(F:S^1\times I\to\mathbb R^3\), não apenas dos enlaces em \(t=0\) e \(t=1\). A aproximação deve manter cada fatia um embedding e controlar a condição de extremos.
+3. **Preservar os diagramas regulares dos extremos.** Mesmo que a família espacial seja suavizada, é preciso assegurar que os diagramas dos extremos permaneçam os diagramas originais, ou ao menos sejam ligados a eles por isotopias planares explicitamente controladas.
+
+A primeira afirmação é uma construção local padrão. Ela não implica automaticamente a segunda ou a terceira. Em particular, não usamos a expressão “suavização relativa” como se fosse um teorema já provado para a família específica de disk moves.
+
+### Lema que seria suficiente
+
+Seria suficiente estabelecer um lema com as seguintes hipóteses e conclusão:
+
+Se \(F:S^1\times I\to\mathbb R^3\times I\) é uma concordância PL level-preserving entre dois enlaces poligonais tame \(L_0,L_1\), então existe uma família suave de embeddings \(G_t:S^1\to\mathbb R^3\), constante nos extremos após parametrizações adequadas, cujos extremos são suavizações locais de \(L_0,L_1\), e tal que cada \(G_t\) representa a mesma isotopia de enlaces.
+
+**Estado:** esse lema não foi demonstrado nesta pesquisa, e ainda não foi localizada uma referência consultada que o enuncie exatamente com essas condições. Não o utilizamos como resultado.
+
+### Decisão metodológica
+
+Não forçaremos a ponte suave-PL. Para fechar a exposição PL, a rota mais segura é reconstruir diretamente o argumento de Kawauchi para cada disk move triangulado: definir uma família PL explícita no entorno de cada 2-simplexo, estudar sua projeção em posição geral por subdivisão e perturbação PL, e verificar os eventos e os dados de sobre/baixo. A prova suave de Queffelec ficará como comparação independente.
+
+Uma fonte introdutória consultada, Manturov, *Knot Theory*, 2ª ed. (2018), §2.1, descreve a aproximação de nós suaves por linhas poligonais e ressalta que a aproximação precisa ser suficientemente boa para que um pequeno arredondamento preserve a classe de isotopia. Isso sustenta apenas a cautela sobre suavização de um objeto, não o lema relativo de famílias acima.
+
 ## 7. Referências
 
 - A. Kawauchi, *A Survey of Knot Theory*, Birkhäuser Verlag, Basel, Boston, Berlin, 1996, Appendix A, “The equivalence of several notions of ‘link equivalence’”, pp. 221–223, especialmente Theorems A.3 e A.4. DOI: [10.1007/978-3-0348-9227-8](https://doi.org/10.1007/978-3-0348-9227-8).

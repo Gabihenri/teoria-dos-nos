@@ -27,3 +27,7 @@ O código implementa a função g, a condição de G-finura e testes de pertinê
 A função theta_on_candidates testa uma lista finita fornecida pelo usuário; ela não enumera todos os racionais de Theta_G(C). A classificação global do espaço de preenchimento deve ser feita com os Lemas 2.6–2.8 e o Teorema 2.9, incluindo os casos especiais de suporte unitário e de dois slopes.
 
 A implementação trata line sets (conjuntos após normalização), não multiconjuntos geométricos com multiplicidades. A extensão a multiconjuntos exige preservar as multiplicidades quando se passa da geometria das curvas para os dados algébricos.
+
+## Complete Theta profile
+
+The theta_profile function determines Theta_G(C) as a finite cyclic profile: membership at every support slope and at one exact rational sample in every open gap. For singleton support it applies Lemma 2.6. Equivalent rational slopes are canonicalized, and no floating-point arithmetic is used.

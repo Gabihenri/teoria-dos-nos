@@ -79,3 +79,5 @@ A prova suave e a prova PL são apresentadas como abordagens distintas. Nenhuma 
 - [Fundamentos XLI — Bigraduação nos arcos parametrizadores](41-bigraduacao-como-funcao-nos-arcos-parametrizadores.md): separa a isotopia não graduada da igualdade bigraduada e fixa o papel da orientação.
 
 - [Fundamentos XLII — Estabilizador horizontal e ambiguidade da parametrização](42-estabilizador-horizontal-e-ambiguidade-parametrizacao.md): mostra que matrizes com a mesma inclinação diferem por (T_k) e delimita a condição de independência da escolha.
+
+- [Fundamentos XLIII — Estabilização especial horizontal em HFT](43-estabilizacao-especial-horizontal-resultado-hft.md): usa o Lema 7.8 de Zibrowius para estabelecer preservação geométrica das curvas especiais horizontais, até shift global de (delta).

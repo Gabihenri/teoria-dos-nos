@@ -49,3 +49,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
   - [Fundamentos XII — Estabilizador do tangle racional trivial](fundamentos/12-estabilizador-tangle-racional.md)
 
   - [Fundamentos XIII — Estabilizadores de inclinações racionais](fundamentos/13-estabilizadores-inclinacoes-racionais.md)
+
+  - [Fundamentos XIV — Restrição homológica dos estabilizadores](fundamentos/14-restricao-homologica-estabilizadores-tangles.md)

@@ -18,6 +18,7 @@
   - [Fundamentos V — Estabilidade local C1 de arcos próprios](fundamentos/05-estabilidade-C1-arcos-proprios.md)
 - [Bibliografia](bibliografia/README.md)
 - [Diário de pesquisa](diario_de_pesquisa/README.md)
+  - [Figura 12(b): base meridiana e palavras](diario_de_pesquisa/reconstrucao-figura12b-base-meridiana-2026-12-14.md) — auditoria da parametrização de Lewark–Zibrowius e convenções pendentes.
 - [Problemas abertos](problemas_abertos/README.md)
   - [Ponte entre cruzamentos poligonais e diagramas de nós](problemas_abertos/ponte-cruzamentos-diagramas-nodais.md) — otimização geométrica de diagramas, linha independente.
   - [Estabilidade topológica e geométrica de emaranhamentos](problemas_abertos/estabilidade-dinamica-emaranhamentos.md) — fios, isotopias, perturbações e objetos abertos.

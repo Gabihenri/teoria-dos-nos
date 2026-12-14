@@ -1652,3 +1652,61 @@ A primeira afirmação não determina a dimensão total; a segunda e a terceira 
 **Classificação:** resultado publicado — Lemma 6.10 de *Thin Links and Conway Spheres*; comparação com \(\Delta=0\) — consequência aritmética; ausência de fórmula universal de dimensão no enunciado — limite explícito do resultado citado. Nenhuma conjectura nova é reivindicada.
 
 Fonte primária: A. Kotelskiy, L. Watson e C. Zibrowius, *Thin Links and Conway Spheres*, Compositio Mathematica 160 (2024), 1467–1524, Lemma 6.10, p. 1503. https://doi.org/10.1112/S0010437X24007152.
+
+
+## 36. Graduação absoluta, sistemas locais e distinção entre HFT e Khovanov
+
+A auditoria direta do PDF de *Thin Links and Conway Spheres* permite precisar a etapa anterior e extrair uma consequência para a curva de inclinação \(3/5\).
+
+### 36.1. Dois lemas próximos, mas não intercambiáveis
+
+Há dois resultados paralelos no artigo:
+- **Lema 4.20, seção 4 (HFT):** para curvas com a mesma inclinação, o Floer é zero ou está suportado em \(\delta(\gamma,\gamma')\) e \(\delta(\gamma,\gamma')+1\). Para curvas racionais com sistemas locais triviais, o Floer não é nulo; o artigo também dá uma condição de não anulação para curvas especiais com os mesmos extremos compatíveis.
+- **Lema 6.10, seção 6 (Khovanov):** para curvas lineares em \(S^2_{4,*}\) com a mesma inclinação, o Floer é zero no caso racional–especial; nos demais casos é não nulo e suportado em \(\delta(\gamma,\gamma')\) e \(\delta(\gamma,\gamma')-1\).
+
+Portanto, a seção 35 citou corretamente o Lema 6.10 e o sinal \(-1\) para o contexto Khovanov. O Lema 4.20, com \(+1\), pertence ao contexto HFT e não deve ser usado para corrigir o enunciado Khovanov. A semelhança dos resultados não elimina a diferença de convenções de graduação.
+
+### 36.2. Fórmula para a graduação relativa na inclinação \(3/5\)
+
+Para curvas lineares de inclinação \(s\neq0\), a definição 4.16 no setor HFT e a definição 6.6–6.7 no setor Khovanov identificam a graduação relativa de duas curvas de mesma inclinação por meio das graduações de seus encontros com as linhas horizontais de parametrização:
+\[
+\delta(\gamma,\gamma')=\delta_-(\gamma')-\delta_-(\gamma).
+\]
+Como \(3/5>0\), a relação entre os encontros horizontais e verticais no setor Khovanov é
+\[
+\delta_{|}(\gamma)=\delta_-(\gamma)-\frac12.
+\]
+O Teorema 6.16 ainda permite escolher levantamentos absolutos para os invariantes Khovanov de modo que
+\[
+\delta_-(\gamma)\in\mathbb Z,\qquad
+\delta_+(\gamma)\in\mathbb Z+\frac12.
+\]
+
+Assim, se \(\gamma=r_1(3/5)\) e \(\gamma'\) é outra curva racional de inclinação \(3/5\), a graduação relativa central é o inteiro
+\[
+d=\delta_-(\gamma')-\delta_-(r_1(3/5)),
+\]
+e o Lema 6.10 localiza o Floer nas posições
+\[
+\boxed{d\quad\text{e}\quad d-1.}
+\]
+Se \(\gamma'\) for especial, o Floer é zero.
+
+### 36.3. Limite quantitativo
+
+A graduação absoluta de \(r_1(3/5)\) não foi determinada pelos dados geométricos de inclinação e comprimento registrados até aqui. O Teorema 6.16 garante uma normalização coerente para as componentes de um invariante de tangle, mas não atribui, sem o tangle e o deslocamento bigradado correspondentes, um valor numérico universal a \(\delta_-(r_1(3/5))\).
+
+Além disso, o Lema 6.10 determina o suporte em duas graduações, não as dimensões dos grupos em cada uma. Para obter essas dimensões, é necessário conhecer os sistemas locais e os dados concretos das curvas que se comparam. Não se deve concluir dimensão total 2.
+
+### 36.4. Consequência estrutural do Teorema 6.16
+
+O Teorema 6.16 constrói uma tradução combinatória \(\Phi\) das multicurvas Khovanov em conjuntos finitos de linhas com dados:
+- inclinação \(s\);
+- tipo \(\varepsilon\), distinguindo racional e especial;
+- graduação relativa \(g\).
+
+Essa tradução preserva o conjunto de inclinações, o espaço de preenchimentos finos, a propriedade de ser racional em uma inclinação e a condição de finura do Floer entre multicurvas. Em particular, o problema de finura pode ser reduzido a dados discretos de inclinação, tipo e graduação, sem afirmar que a tradução recupere a curva imersa completa ou seus diferenciais internos.
+
+**Classificação:** Lemas 4.20 e 6.10 e Teorema 6.16 — resultados publicados; fórmulas para \(3/5\) — especialização direta; valor absoluto de \(\delta_-(r_1(3/5))\) e dimensões em cada graduação — não determinados; equivalência combinatória para finura — consequência do Teorema 6.16, não reconstrução do complexo.
+
+Fonte primária: Kotelskiy, Watson e Zibrowius, *Thin Links and Conway Spheres*, Compositio Mathematica 160 (2024), pp. 1490 e 1503–1505, Lemas 4.20 e 6.10 e Teorema 6.16. https://doi.org/10.1112/S0010437X24007152.

@@ -323,20 +323,19 @@ Para \(n>0\), a cadeia de \(T_n\) começa com
 \]
 A notação usa o índice inferior para a graduação homológica \(h\) e o superior para a graduação quântica \(q\). A fórmula publicada é uma cadeia linear; os termos intermediários e o padrão final devem ser lidos com a restrição de índices da figura, sem extrapolar um último rótulo quando \(n\) é pequeno.
 
-Para a família negativa, a fórmula impressa dá a cadeia na orientação oposta, com rótulos e graus correspondentes:
+Para a família negativa, a fórmula impressa é apresentada da esquerda para a direita como
 \[
-{}_{-n}^{\,0}\circ
-\xrightarrow{S}
-{}_{-1}^{\,-n-1}\bullet
-\xrightarrow{D}
-{}_{-2}^{\,-n-3}\bullet
-\xrightarrow{S^2}
+{}_{-n}^{\,-3n+1}\circ
+\xrightarrow{\ \cdots\ }
 {}_{-3}^{\,-n-5}\circ
-\xrightarrow{D}\cdots
-\xrightarrow{}
-{}_{-n}^{\,-3n+1}\circ,
+\xrightarrow{S^2}
+{}_{-2}^{\,-n-3}\bullet
+\xrightarrow{D}
+{}_{-1}^{\,-n-1}\bullet
+\xrightarrow{S}
+{}_{0}^{\,-n}\circ .
 \]
-com a leitura exata da cadeia completa determinada pela expressão da página 56. A fórmula é registrada aqui como referência de comparação, mas não será usada para inferir uma regra geral de inclinação antes de verificar os índices e os tipos em cada caso particular.
+O primeiro trecho, indicado por reticências na fonte, não deve ser completado por simetria sem consulta à expressão integral. A fórmula é registrada aqui como referência de comparação, mas não será usada para inferir uma regra geral de inclinação antes de verificar os índices e os tipos em cada caso particular.
 
 ### 12.1. O que este exemplo realmente demonstra
 

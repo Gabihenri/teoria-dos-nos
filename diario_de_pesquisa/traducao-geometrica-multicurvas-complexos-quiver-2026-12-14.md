@@ -501,7 +501,7 @@ correspondendo ao twist inverso.
 
 A matriz acima está rigorosamente associada ao twist \(\tau_{12}\) na identificação do pillowcase da seção 8.2. Não se deve, sem uma identificação explícita de arcos e orientação, chamá-la automaticamente de matriz do twist em torno de \(b^\perp\) ou \(c^\perp\) na parametrização da seção 8.1. KWZ afirma que os twists em torno de \(b^\perp,c^\perp\) geram o subgrupo que fixa o puncture especial; a seção 8.2 descreve a ação de \(\tau_{12}\) e diz que o mesmo argumento vale para \(\tau_{23}\). A correspondência exata entre esses nomes e a base usada no nosso modelo precisa ser conferida nas figuras antes de atribuir a segunda matriz.
 
-Também não identificamos ainda a matriz de \(\tau_{23}\) na nossa convenção. Não a inferimos por simetria sem verificar qual troca de coordenadas e qual orientação de twist são usadas.
+A matriz de \(\tau_{23}\) foi derivada na seção 15 por conjugação orientada, usando a rotação de 90 graus no toro e a mesma convenção de positividade de \(\tau_{12}\).
 
 ### 14.3. Consequência para o programa de tangles racionais
 
@@ -515,9 +515,9 @@ M_{12}^k=
 \qquad
 (q,p)\longmapsto(q+kp,p).
 \]
-Para palavras que envolvam também \(\tau_{23}^{\pm1}\), ainda falta fixar a segunda matriz com a mesma convenção. Assim, ainda não há base para afirmar uma fórmula matricial completa para qualquer tangle racional.
+Para palavras que envolvam também \(\tau_{23}^{\pm1}\), a matriz total é obtida multiplicando as matrizes dos dois geradores na ordem da palavra, conforme a seção 15. Isso descreve a ação matricial, mas não fornece por si só uma palavra canônica para cada tangle racional.
 
-**Classificação do resultado:** a matriz de \(\tau_{12}\), sua inversa e a transformação da inclinação \(p/q\mapsto p/(q+p)\) estão demonstradas a partir da identificação explícita de KWZ. A matriz do segundo twist e a tradução dos vetores transformados para os rótulos \(D,S\) permanecem em aberto.
+**Classificação do resultado:** a matriz de \(\tau_{12}\) é explícita em KWZ; a matriz de \(\tau_{23}\) é deduzida na seção 15 por conjugação orientada. As ações matriciais dos dois geradores estão estabelecidas. A tradução dos vetores transformados para os rótulos \(D,S\) permanece em aberto.
 
 Fonte primária: KWZ, seção 8.2, Proposição 8.3 e demonstração, pp. 77–78; especialmente a ação de \(\tau_{12}\) e a matriz no recobrimento toroidal. https://arxiv.org/abs/1910.14584.
 

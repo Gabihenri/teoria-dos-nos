@@ -181,3 +181,12 @@ ou seja, 3 objetos (circ) e 6 objetos (ullet). A saída kht++ específica de (T
 A contradição que resta é entre a regra geométrica da p. 271 (arco superior (mapstocirc), arco esquerdo (mapstoullet)) e a contagem da p. 272 (três encontros no arco esquerdo, seis no superior), pois essa combinação daria (3ullet+6circ), enquanto a cadeia e a frase seguinte do Exemplo 5.3 dão (3circ+6ullet).
 
 Portanto, o complexo algébrico e a saída computacional estão conciliados. Falta verificar geometricamente qual arco realmente tem três e qual tem seis interseções, ou se a identificação dos arcos com os vértices foi trocada na explicação. Não atribuir ainda o erro a uma frase específica.
+
+
+## 13. Cotejo direto final das páginas 270–272
+
+A inspeção dos screenshots do PDF oficial confirma que a cadeia do Exemplo 5.1 tem sequência (circ,ullet,ullet,ullet,ullet,circ,circ,ullet,ullet): três objetos (circ), seis (ullet). A saída específica do kht++ coincide posição por posição, com ⬯↔(circ) e ⬮↔(ullet).
+
+Na p. 271, a regra textual é: arco superior (mapstocirc), arco esquerdo (mapstoullet). Na p. 272, o Exemplo 5.3 afirma três interseções no arco esquerdo e seis no outro arco, mas conclui três geradores (circ) e seis (ullet), exatamente como o complexo algébrico. Aplicada literalmente, a regra da p. 271 produziria a atribuição oposta.
+
+A pendência, portanto, está estritamente na correspondência arco↔tipo ou na identificação do arco contado três/seis; não está no número de geradores, na sequência algébrica ou na saída computacional. Não afirmar qual frase está errada sem reconstrução geométrica independente.

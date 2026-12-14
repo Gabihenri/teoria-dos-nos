@@ -133,10 +133,11 @@ Fonte: Lewark–Zibrowius, §6.3, pp. 280–282, Definitions 6.3–6.5; PDF ofic
 
 Esta é uma dedução elementar a partir da forma normal da Definição 6.5, não uma fórmula enunciada literalmente pelos autores.
 
-Considere uma curva racional de inclinação \(p/q\), com \(p,q\in\mathbb Z\), \(\gcd(|p|,|q|)=1\) e \(pq\ne0\). Escolha um levantamento por transformação de deck de modo que o segmento tenha extremos \((0,0)\) e \((q,p)\):
+Considere uma curva racional de inclinação \(p/q\), com \(p,q\in\mathbb Z\), \(\gcd(|p|,|q|)=1\) e \(pq\ne0\). Em coordenadas duplicadas do recobrimento, escolha um representante afim
 \[
-\lambda(t)=(qt,pt),\qquad 0\le t\le1.
+\lambda(t)=(a+qt,b+pt),\qquad 0\le t\le1,
 \]
+com a classe de paridade de \((a,b)\) escolhida de modo que ambos os extremos sejam punctures não especiais. Na convenção usada neste diário, o puncture especial tem classe \((0,0)\pmod2\). Como \((q,p)\not\equiv(0,0)\pmod2\) para um vetor primitivo não nulo, há classes iniciais não especiais para as quais também o extremo final é não especial. A translação afim não altera os tempos dos encontros com as famílias de retas inteiras.
 Pela convenção da p. 281, as retas verticais inteiras \(x=k\) correspondem ao arco esquerdo e a objetos \(\bullet\); as retas horizontais inteiras \(y=\ell\) correspondem ao arco superior e a objetos \(\circ\).
 
 **Lema.** O segmento encontra exatamente \(|q|-1\) retas verticais inteiras interiores e \(|p|-1\) retas horizontais inteiras interiores. Todos os encontros são distintos. Logo
@@ -749,13 +750,15 @@ A distinção é essencial: a primeira coluna da matriz fixa a classe de homolog
 
 ## 18. Decomposição geométrica explícita do caso \(3/5\)
 
-Fixamos a curva racional levantada
-\[
-\lambda(t)=(5t,3t),\qquad 0\le t\le1.
-\]
-Seus extremos são \((0,0)\) e \((5,3)\). As interseções com retas verticais inteiras interiores, do tipo \(\bullet\), ocorrem em \(t=k/5\), \(k=1,2,3,4\). As interseções com retas horizontais inteiras interiores, do tipo \(\circ\), ocorrem em \(t=\ell/3\), \(\ell=1,2\).
+**Correção de coordenadas:** a versão inicial desta seção usou o segmento de \((0,0)\) a \((5,3)\). Na convenção de paridade adotada neste diário, \((0,0)\) é o puncture especial. Esse segmento, portanto, não representa a curva não compacta com os dois extremos não especiais exigida pela Definition 6.5. A contagem de interseções e a palavra de tipos estavam corretas, mas o representante afim precisava ser transladado para outra classe de paridade.
 
-A ordem dos seis eventos é
+Escolhemos agora
+\[
+\lambda(t)=(1+5t,3t),\qquad 0\le t\le1.
+\]
+Os extremos são \((1,0)\) e \((6,3)\), com classes de paridade \((1,0)\) e \((0,1)\), ambas não especiais. O vetor diretor continua sendo \((5,3)\), logo a inclinação é \(3/5\).
+
+As interseções com retas verticais inteiras interiores, do tipo \(\bullet\), ocorrem em \(t=k/5\), \(k=1,2,3,4\). As interseções com retas horizontais inteiras interiores, do tipo \(\circ\), ocorrem em \(t=\ell/3\), \(\ell=1,2\). A ordem dos seis eventos permanece
 \[
 \frac15<\frac13<\frac25<\frac35<\frac23<\frac45,
 \]
@@ -763,18 +766,18 @@ e a sequência dos geradores é
 \[
 \bullet,\circ,\bullet,\bullet,\circ,\bullet.
 \]
-As posições no recobrimento são:
+As posições corrigidas no recobrimento são:
 \[
 \begin{array}{c|c|c}
 t&\lambda(t)&\text{tipo}\\\hline
-0&(0,0)&\text{extremo}\\
-1/5&(1,3/5)&\bullet\\
-1/3&(5/3,1)&\circ\\
-2/5&(2,6/5)&\bullet\\
-3/5&(3,9/5)&\bullet\\
-2/3&(10/3,2)&\circ\\
-4/5&(4,12/5)&\bullet\\
-1&(5,3)&\text{extremo}
+0&(1,0)&\text{extremo não especial}\\
+1/5&(2,3/5)&\bullet\\
+1/3&(8/3,1)&\circ\\
+2/5&(3,6/5)&\bullet\\
+3/5&(4,9/5)&\bullet\\
+2/3&(13/3,2)&\circ\\
+4/5&(5,12/5)&\bullet\\
+1&(6,3)&\text{extremo não especial}
 \end{array}
 \]
 
@@ -793,7 +796,7 @@ Os seis geradores dividem a curva em sete subarcos consecutivos:
 \alpha_6 &[4/5,1]&\bullet_6&P_7
 \end{array}
 \]
-Aqui \(P_0,P_7\) são os extremos da curva. Cada subarco é um trecho reto e não encontra as retas da parametrização no seu interior.
+Aqui \(P_0=(1,0)\) e \(P_7=(6,3)\). Cada subarco é um trecho reto e não encontra as retas da parametrização no seu interior.
 
 ### 18.2. Limite da leitura combinatória
 
@@ -811,41 +814,33 @@ Para avançar dos subarcos aos diferenciais, precisamos construir um modelo comb
 
 Até que isso seja feito, qualquer sequência proposta de rótulos seria conjectural. As Figuras 1 e 2 de KWZ, pp. 2–3, fornecem a retração abstrata e exemplos locais, mas não uma tabela de coordenadas do quiver levantado para esta curva.
 
-**Classificação:** decomposição em seis interseções e sete subarcos — cálculo geométrico exato; identificação dos caminhos no quiver — pendente; rótulos dos diferenciais — não atribuídos.
+**Classificação:** representante com extremos não especiais — corrigido; decomposição em seis interseções e sete subarcos — cálculo geométrico exato; identificação dos caminhos no quiver — pendente; rótulos dos diferenciais — não atribuídos.
 
-Fonte primária: Kotelskiy–Watson–Zibrowius, *Immersed Curves in Khovanov Homology*, Figuras 1–2 e explicação subsequente, pp. 2–3. https://arxiv.org/pdf/1910.14584.
+Fonte primária: Kotelskiy–Watson–Zibrowius, *Immersed Curves in Khovanov Homology*, Definition 1.4, Figuras 1–2 e explicação subsequente, pp. 2–3. https://arxiv.org/pdf/1910.14584.
 
 
 ## 19. Estrutura do recobrimento: classes de paridade e limite da Figura 1
 
-A leitura direta das Figuras 1 e 2 de Kotelskiy–Watson–Zibrowius esclarece a estrutura que precisa ser levantada. A Figura 1 mostra simultaneamente o puncture especial, os dois arcos cinzentos de parametrização e o quiver embutido; o texto afirma que a superfície se retrai por deformação nesse quiver. A Figura 2 mostra como uma curva atravessa a parametrização e como seus segmentos são interpretados após essa retração.
+Na convenção coordenada deste diário, o toro original é \(\mathbb R^2/\mathbb Z^2\), e os quatro pontos de ramificação são os quatro pontos de 2-torção. Para representar esses pontos por uma rede inteira, usamos coordenadas duplicadas \(X=2x,\ Y=2y\). Nessa escala, o toro é \(\mathbb R^2/(2\mathbb Z)^2\), a pré-imagem dos pontos de ramificação é \(\mathbb Z^2\), e as quatro classes de punctures são determinadas por
+\[
+(X,Y)\pmod2\in\{(0,0),(1,0),(0,1),(1,1)\}.
+\]
+A classe \((0,0)\) é o puncture especial na convenção adotada. A involução hiperlíptica é \((X,Y)\mapsto(-X,-Y)\).
 
-No modelo \(T^2=\mathbb R^2/(2\mathbb Z)^2\) usado para registrar os quatro pontos de ramificação por classes de paridade, a projeção
+Para o representante corrigido do caso \(3/5\), os extremos são
 \[
-\mathbb R^2\longrightarrow T^2\longrightarrow S^2_{4,*}
+(1,0)\equiv(1,0)\pmod2,\qquad
+(6,3)\equiv(0,1)\pmod2.
 \]
-leva os pontos da rede \(\mathbb Z^2\) aos quatro punctures. As classes são determinadas por
-\[
-(x,y)\pmod 2\in\{(0,0),(1,0),(0,1),(1,1)\}.
-\]
-A involução hiperlíptica identifica \((x,y)\) com \((-x,-y)\); em particular, os quatro pontos de ramificação correspondem às quatro classes de paridade.
+Ambos são não especiais e distintos. Como \(\gcd(5,3)=1\), o segmento não contém ponto inteiro em seu interior: se \((1+5t,3t)\in\mathbb Z^2\), então \(5t,3t\in\mathbb Z\), e a coprimalidade força \(t\in\mathbb Z\); não há tal valor em \(0<t<1\). Portanto, não há puncture intermediário sobre o segmento.
 
-Para a curva do caso \(3/5\),
-\[
-\lambda(t)=(5t,3t),
-\]
-os extremos são
-\[
-(0,0)\equiv(0,0)\pmod2,\qquad
-(5,3)\equiv(1,1)\pmod2.
-\]
-Logo, os extremos projetam em dois punctures distintos. Como \(\gcd(5,3)=1\), o segmento não contém ponto inteiro em seu interior: se \((5t,3t)\in\mathbb Z^2\), então \(5t,3t\in\mathbb Z\), e a coprimalidade força \(t\in\mathbb Z\); no intervalo aberto não há tal valor. Isso confirma que não há puncture intermediário sobre o segmento.
-
-Os seis encontros com as retas inteiras verticais e horizontais são, portanto, encontros com os arcos levantados da parametrização em pontos que não são punctures. A palavra de tipos \(\bullet\circ\bullet\bullet\circ\bullet\) permanece consistente com essa descrição.
+Os seis encontros com retas inteiras verticais e horizontais são encontros com os arcos levantados da parametrização em pontos que não são punctures. A palavra de tipos \(\bullet\circ\bullet\bullet\circ\bullet\) permanece consistente.
 
 ### 19.1. O dado que a figura não fornece
 
-A Figura 1 fixa topologicamente o embedding do quiver e a retração, mas não fornece uma parametrização coordenada do grafo no recobrimento \(\mathbb R^2\), nem uma lista de suas cópias por transformações de deck. Não é legítimo, portanto, desenhar uma malha periódica para o quiver a partir apenas da posição esquemática dos elementos na figura e usá-la para declarar os caminhos dos sete subarcos.
+A Figura 1 de KWZ mostra simultaneamente o puncture especial, os dois arcos cinzentos de parametrização e o quiver embutido. O texto afirma que a superfície se retrai por deformação nesse quiver. A Figura 2 mostra como uma curva atravessa a parametrização e como seus segmentos são interpretados após a retração.
+
+A Figura 1 fixa topologicamente o embedding do quiver e a retração, mas não fornece uma parametrização coordenada do grafo no recobrimento \(\mathbb R^2\), nem uma lista de suas cópias por transformações de deck. Não é legítimo desenhar uma malha periódica para o quiver a partir apenas da posição esquemática dos elementos na figura e usá-la para declarar os caminhos dos sete subarcos.
 
 A construção correta precisa de uma das seguintes entradas equivalentes:
 - um modelo explícito do embedding celular do quiver na esfera, com os dois arcos de parametrização e a identificação dos punctures;
@@ -853,6 +848,6 @@ A construção correta precisa de uma das seguintes entradas equivalentes:
 
 Com essa entrada, cada segmento \(\alpha_i\) poderá ser comparado com os caminhos do grafo levantado, mantendo os extremos fixos e a classe de homotopia relativa à parametrização. Só então os rótulos \(D,S,S^2\) e as direções das setas estarão determinados.
 
-**Classificação:** classes de paridade dos extremos e ausência de punctures interiores — verificação aritmética exata; embedding topológico do quiver — publicado na Figura 1; levantamento coordenado do quiver e retração dos sete subarcos — ainda não construídos.
+**Classificação:** classes de paridade dos extremos corrigidos e ausência de punctures interiores — verificação aritmética exata; embedding topológico do quiver — publicado na Figura 1; levantamento coordenado do quiver e retração dos sete subarcos — ainda não construídos.
 
-Fontes: Kotelskiy–Watson–Zibrowius, *Immersed Curves in Khovanov Homology*, Figura 1 e texto associado, p. 2; Figura 2 e explicação da retração, pp. 3–4. https://arxiv.org/pdf/1910.14584.
+Fontes: Kotelskiy–Watson–Zibrowius, *Immersed Curves in Khovanov Homology*, Definition 1.4, Figura 1 e texto associado, p. 2; Figura 2 e explicação da retração, pp. 3–4. https://arxiv.org/pdf/1910.14584.

@@ -65,3 +65,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
   - [Fundamentos XX — Ação do Dehn twist sobre componentes especiais](fundamentos/20-acao-dehn-twist-componentes-especiais.md)
 
   - [Fundamentos XXI — Componentes especiais e fechamentos racionais](fundamentos/21-componentes-especiais-e-fechamentos-racionais.md)
+
+  - [Fundamentos XXII — Equivariância dos fechamentos e obstrução a simetria parabólica](fundamentos/22-equivariancia-fechamentos-twist-parabolico.md)

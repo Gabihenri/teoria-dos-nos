@@ -11,4 +11,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Prova suave por transversalidade — Queffelec, 14/12/2026](transversalidade-queffelec-2026-12-14.md)
 - [Auditoria da suavização relativa PL — 14/12/2026](auditoria-suavizacao-relativa-PL-2026-12-14.md)
 - [Movimentos triangulares na prova PL — 14/12/2026](movimentos-triangulares-PL-2026-12-14.md)
+- [Classificação dos quatro tipos de triângulos — 14/12/2026](classificacao-quatro-triangulos-PL-2026-12-14.md)
 - [Ponte entre cruzamentos poligonais e nós — 14/12/2026](ponte-cruzamentos-nos-2026-12-14.md)

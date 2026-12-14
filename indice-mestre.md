@@ -87,3 +87,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
   - [Fundamentos XXXI — Parametrização dos geradores e escopo correto da linearidade](fundamentos/31-parametrizacao-geradores-e-escopo-linearidade.md)
 
   - [Fundamentos XXXII — Ação do twist sobre a família parametrizadora](fundamentos/32-acao-twist-familia-parametrizadora.md)
+
+  - [Fundamentos XXXIII — Cálculo local da graduação de interseção em Khovanov](fundamentos/33-calculo-local-graduacao-intersecao-kh.md)

@@ -136,3 +136,19 @@ A pendência agora está entre o complexo da página 270 (5 objetos (ullet), 4 
 O cotejo das páginas 270–271 confirma que a sequência do Exemplo 5.1 e a saída kht++ coincidem: (5ullet+4circ), com ⬯↔○ e ⬮↔●. A Figura 12(c) também é visualmente compatível com a cadeia do Exemplo 5.1.
 
 A frase do Exemplo 5.3, contudo, declara três interseções no arco esquerdo e seis no arco superior. Pela regra de tradução descrita pelos próprios autores, isso produziria (3ullet+6circ), contradizendo o complexo e a figura da página anterior. O diagnóstico mais provável é uma contagem textual incorreta no Exemplo 5.3. Ainda não se afirma errata formal nem qual número deveria ser alterado; a reconstrução geométrica independente da curva azul permanece como verificação final.
+
+
+## 10. Cotejo visual das páginas 270–272: estado corrigido da discrepância
+
+A inspeção direta das imagens das páginas 270, 271 e 272 revela duas incompatibilidades distintas no Exemplo 5.3.
+
+Na p. 271, a regra é explícita: arco superior cinzento (mapstocirc), arco esquerdo (mapstoullet). Na p. 272, o Exemplo 5.3 declara três interseções com o arco esquerdo e seis com o outro arco. Pela regra, isso dá (3ullet+6circ). Contudo, a frase seguinte do exemplo atribui três geradores (circ) e seis (ullet), invertendo os tipos.
+
+Além disso, o complexo impresso na p. 270 contém a sequência (circ,circ,ullet,ullet,ullet,circ,circ,ullet,ullet), isto é, cinco (ullet) e quatro (circ). Essa cadeia coincide posição por posição com a saída computacional do atlas para (T_a), usando ⬯↔(circ) e ⬮↔(ullet).
+
+Portanto:
+- atlas e complexo da p. 270: concordância exata, 5 (ullet)+4 (circ);
+- contagem de interseções descrita na p. 272, aplicada à regra da p. 271: 3 (ullet)+6 (circ);
+- frase de atribuição de geradores na p. 272: 6 (ullet)+3 (circ), contradizendo a regra da p. 271.
+
+Não há base suficiente para corrigir o artigo por conjectura. A causa da discrepância 5+4 versus 3+6 permanece em aberto até a reconstrução geométrica independente da curva azul e da parametrização. O erro de atribuição na frase do Exemplo 5.3, por outro lado, é uma contradição textual direta com a regra imediatamente anterior.

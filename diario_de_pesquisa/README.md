@@ -158,3 +158,4 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Prova geométrica: D₀ fixa s₂ₙ(0) como curva não graduada — 14/12/2026](prova-geometrica-D0-fixa-s2n-zero-2026-12-14.md)
 - [Ação homológica de D₀ no recobrimento e limite do cálculo dos arcos — 14/12/2026](acao-homologica-D0-recobrimento-parametrizacao-Khovanov-2026-12-14.md)
 - [Reconstrução dos arcos parametrizadores: limites da Figura 13 — 14/12/2026](reconstrucao-arcos-parametrizadores-figura13c-limites-2026-12-14.md)
+- [Grupo de deck pillowcase e ação de D₀ — 14/12/2026](grupo-de-deck-pillowcase-acao-D0-2026-12-14.md)

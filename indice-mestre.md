@@ -93,3 +93,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
   - [Fundamentos XXXIV — Normalização absoluta da graduação na inclinação zero](fundamentos/34-normalizacao-absoluta-inclinacao-zero.md)
 
   - [Fundamentos XXXV — Lei de comparação transversal para o twist parabólico](fundamentos/35-lei-de-comparacao-transversal-e-twist.md)
+
+  - [Fundamentos XXXVI — Twist da curva teste vertical](fundamentos/36-twist-curva-teste-vertical.md)

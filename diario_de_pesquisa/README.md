@@ -46,6 +46,7 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa 81 — Auditoria da equivariância e do teorema de colagem — 14/12/2026](etapa-81-auditoria-da-equivariancia-e-do-teorema-de-colagem-2026-12-14.md)
 - [Etapa 82 — Semântica exata do --sum no kht++ — 14/12/2026](etapa-82-semantica-exata-do-sum-no-khtpp-2026-12-14.md)
 - [Etapa 83 — Auditoria de Arcs::rotate no kht++ — 14/12/2026](etapa-83-auditoria-do-rotate-no-khtpp-e-nao-equivalencia-com-pi-2-2026-12-14.md)
+- [Etapa 84 — Parametrização apontada e critério para a ação da rotação — 14/12/2026](etapa-84-parametrizacao-apontada-e-criterio-para-acao-da-rotacao-2026-12-14.md)
 - [Estabilidade local C1 de arcos próprios — 14/12/2026](estabilidade-C1-arcos-2026-12-14.md)
 - [Raio geométrico explícito de estabilidade — 14/12/2026](raio-geometrico-estabilidade-2026-12-14.md)
 - [Auditoria: reach, thickness e estabilidade de arcos — 14/12/2026](auditoria-reach-thickness-arcos-2026-12-14.md)

@@ -31,6 +31,7 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa 66 — inversões fortes, enquadramento preferido e equivalência de tangles — 14/12/2026](etapa-66-inversoes-fortes-enquadramento-preferido-e-equivalencia-de-tangles-2026-12-14.md)
 - [Etapa 67 — comparação das graduações e limite da identificação da inversão — 14/12/2026](etapa-67-comparacao-das-graduacoes-e-limite-da-identificacao-da-inversao-2026-12-14.md)
 - [Etapa 68 — Watson, KWZ22 e comparação do tangle figure-eight — 14/12/2026](etapa-68-watson-kwz22-e-comparacao-do-tangle-figure-eight-2026-12-14.md)
+- [Etapa 69 — Auditoria do slope e do enquadramento preferido de T4_1 — 14/12/2026](etapa-69-auditoria-slope-preferred-framing-t4-1-2026-12-14.md)
 - [Estabilidade local C1 de arcos próprios — 14/12/2026](estabilidade-C1-arcos-2026-12-14.md)
 - [Raio geométrico explícito de estabilidade — 14/12/2026](raio-geometrico-estabilidade-2026-12-14.md)
 - [Auditoria: reach, thickness e estabilidade de arcos — 14/12/2026](auditoria-reach-thickness-arcos-2026-12-14.md)

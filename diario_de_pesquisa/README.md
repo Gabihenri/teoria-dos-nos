@@ -155,3 +155,4 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Ação de D₀ na parametrização levantada: classes de vértices e imagens de linhas — 14/12/2026](acao-D0-figura13d-classes-vertices-e-arcos-2026-12-14.md)
 - [Ação de D₀ sobre as duas famílias de arcos da parametrização — 14/12/2026](acao-D0-figura13-parametrizacao-horizontal-vertical-2026-12-14.md)
 - [Correção da Figura 13(d) e naturalidade da ação de D₀ — 14/12/2026](correcao-figura13d-e-acao-mapping-class-D0-2026-12-14.md)
+- [Prova geométrica: D₀ fixa s₂ₙ(0) como curva não graduada — 14/12/2026](prova-geometrica-D0-fixa-s2n-zero-2026-12-14.md)

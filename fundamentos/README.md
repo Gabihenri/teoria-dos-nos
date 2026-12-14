@@ -57,3 +57,5 @@ A prova suave e a prova PL são apresentadas como abordagens distintas. Nenhuma 
 - [Fundamentos XXX — Correção: linearidade de todas as componentes de Khovanov](30-linearidade-componentes-khovanov-correcao.md): registra que o Teorema 5.13 inclui componentes especiais na classe técnica de curvas lineares.
 
 - [Fundamentos XXXI — Parametrização dos geradores e escopo correto da linearidade](31-parametrizacao-geradores-e-escopo-linearidade.md): explicita a correspondência arcos–geradores–diferenciais e corrige o alcance do Teorema 5.13.
+
+- [Fundamentos XXXII — Ação do twist sobre a família parametrizadora](32-acao-twist-familia-parametrizadora.md): calcula que \(D\) preserva horizontais e envia verticais a linhas de inclinação \(1/2\), explicando a dificuldade graduada.

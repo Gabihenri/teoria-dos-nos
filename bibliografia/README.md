@@ -13,7 +13,7 @@ Priorizar textos de referência, artigos originais dos invariantes e fontes que 
 - A. Cattabriga e S. Francaviglia, *Knot Theory and Applications: Lecture Notes*, versão datada de 21 jun. 2022, §§2.2 e 2.4, especialmente Teoremas 2.2.9 e 2.4.1. Fonte para a abordagem PL por subdivisões, movimentos triangulares e análise dos seis casos locais. [PDF das notas](https://poisson.phc.dm.unipi.it/~camponovo/libri/knot.pdf).
 - T. Ciurca, K. Lau, A. Cahill e D. Leung, *Knot for Knovices*, Imperial College London, 17 jun. 2019, §§1.3 e 2.1. Fonte complementar para isotopias elementares poligonais e redução diagramática por subdivisão. [PDF](https://www.ma.imperial.ac.uk/~tc4117/assets/Knot_theory.pdf).
 
-- A. Kawauchi, *A Survey of Knot Theory*, Birkhäuser Verlag, Basel, Boston, Berlin, 1996, xxi + 420 p., ISBN 3-7643-5124-1, DOI: [10.1007/978-3-0348-9227-8](https://doi.org/10.1007/978-3-0348-9227-8). É a obra indicada como referência [10] nas notas de Cattabriga–Francaviglia; ali o sobrenome aparece grafado incorretamente como “Kavanuchi”. O Apêndice A, pp. 221–223, foi consultado; contém os Teoremas A.3 e A.4 usados na versão atual do capítulo PL.
+- A. Kawauchi, *A Survey of Knot Theory*, Birkhäuser Verlag, Basel, Boston, Berlin, 1996, xxi + 423 p., ISBN 978-3-7643-5124-3 (hardcover), DOI: [10.1007/978-3-0348-9227-8](https://doi.org/10.1007/978-3-0348-9227-8). É a obra indicada como referência [10] nas notas de Cattabriga–Francaviglia; ali o sobrenome aparece grafado incorretamente como “Kavanuchi”. O Apêndice A, pp. 221–223, foi consultado; contém os Teoremas A.3 e A.4 usados na versão atual do capítulo PL.
 
 ## Observações de auditoria
 

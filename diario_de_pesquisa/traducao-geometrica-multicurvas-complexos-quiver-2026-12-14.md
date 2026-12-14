@@ -520,3 +520,93 @@ Para palavras que envolvam também \(\tau_{23}^{\pm1}\), ainda falta fixar a seg
 **Classificação do resultado:** a matriz de \(\tau_{12}\), sua inversa e a transformação da inclinação \(p/q\mapsto p/(q+p)\) estão demonstradas a partir da identificação explícita de KWZ. A matriz do segundo twist e a tradução dos vetores transformados para os rótulos \(D,S\) permanecem em aberto.
 
 Fonte primária: KWZ, seção 8.2, Proposição 8.3 e demonstração, pp. 77–78; especialmente a ação de \(\tau_{12}\) e a matriz no recobrimento toroidal. https://arxiv.org/abs/1910.14584.
+
+
+## 15. Segundo twist e representação matricial dos geradores
+
+A Figura 49 da fonte fixa os pontos ramificados no quadrado fundamental \([-1,1]^2\) (com a identificação hiperlíptica): \(p_1=(0,1)\), \(p_2=(1,1)\) e \(p_3=(1,0)\). O arco que une \(p_1\) a \(p_2\) é horizontal; o que une \(p_2\) a \(p_3\) é vertical. A demonstração da Proposição 8.3 identifica \(\tau_{12}\) com
+\[
+M_{12}=\begin{pmatrix}1&1\\0&1\end{pmatrix}
+\]
+e declara que o mesmo argumento vale para \(\tau_{23}\) (KWZ, pp. 77–78).
+
+### 15.1. Derivação de \(M_{23}\) por conjugação orientada
+
+Considere a rotação positiva de \(90^\circ\) do toro,
+\[
+R=\begin{pmatrix}0&-1\\1&0\end{pmatrix}.
+\]
+Ela preserva a orientação, leva a direção horizontal à vertical e leva o par de pontos \((p_1,p_2)\) ao par \((p_3,p_2)\), considerando as identificações do quadrado fundamental. Um twist de Dehn positivo é transportado por um homeomorfismo orientado para o twist positivo em torno da curva imagem. Portanto, com a mesma convenção de positividade adotada para \(M_{12}\), o twist no eixo vertical é conjugado por \(R\):
+\[
+M_{23}=R M_{12}R^{-1}
+=\begin{pmatrix}1&0\\-1&1\end{pmatrix}.
+\]
+Em coordenadas:
+\[
+(x,y)\longmapsto(x,y-x).
+\]
+Para o vetor coluna \((q,p)^T\), isso dá
+\[
+(q,p)\longmapsto(q,p-q).
+\]
+Quando \(q\ne0\), a inclinação \(r=p/q\) transforma-se em
+\[
+r\longmapsto r'=r-1.
+\]
+A matriz inversa é
+\[
+M_{23}^{-1}=\begin{pmatrix}1&0\\1&1\end{pmatrix},
+\qquad(q,p)\longmapsto(q,p+q).
+\]
+
+**Nota de convenção:** o sinal negativo não foi escolhido por analogia visual informal. Ele resulta da conjugação por uma rotação que preserva a orientação, mantendo a mesma convenção de twist positivo usada na matriz publicada de \(\tau_{12}\). Se invertermos a orientação do twist, ambas as matrizes devem ser invertidas de forma consistente.
+
+### 15.2. Verificações algébricas
+
+As duas matrizes pertencem a \(SL(2,\mathbb Z)\):
+\[
+\det M_{12}=\det M_{23}=1.
+\]
+Ambas preservam vetores primitivos. Por exemplo:
+\[
+(2,3)\xrightarrow{M_{12}}(5,3),
+\qquad
+(2,3)\xrightarrow{M_{23}}(2,1).
+\]
+As inclinações \(3/2\) passam, respectivamente, a \(3/5\) e \(1/2\), em acordo com as fórmulas \(r/(1+r)\) e \(r-1\).
+
+As matrizes não comutam:
+\[
+M_{12}M_{23}=
+\begin{pmatrix}0&1\\-1&1\end{pmatrix},
+\qquad
+M_{23}M_{12}=
+\begin{pmatrix}1&1\\-1&0\end{pmatrix}.
+\]
+Assim, a ordem da palavra de twists é essencial.
+
+### 15.3. Consequência: ação de palavras
+
+Para uma palavra
+\[
+\rho=\tau_{i_m}^{\epsilon_m}\cdots\tau_{i_1}^{\epsilon_1},
+\qquad i_j\in\{12,23\},\quad \epsilon_j\in\{\pm1\},
+\]
+a matriz correspondente, com vetores-coluna e composição da direita para a esquerda, é
+\[
+M(\rho)=M_{i_m}^{\epsilon_m}\cdots M_{i_1}^{\epsilon_1}.
+\]
+A ação sobre uma inclinação racional pode ser lida do vetor primitivo transformado. Essa é uma representação matricial explícita dos dois geradores usados na Proposição 8.3.
+
+### 15.4. Limite da conclusão
+
+O cálculo estabelece a ação linear dos dois twists no recobrimento toroidal, sob a convenção de orientação declarada. Não estabelece ainda:
+- uma palavra canônica de twists para cada racional \(p/q\);
+- uma correspondência automática entre cada palavra matricial e um diagrama específico de tangle;
+- a reconstrução dos rótulos \(D,S,S^2\), das direções e das graduações do complexo.
+
+A fonte sustenta que \(\tau_{12}\) e \(\tau_{23}\) geram o grupo de classes de mapeamento do quatro-punctured sphere que fixa o puncture especial (p. 78). As matrizes acima fornecem a ação desses geradores no recobrimento, mas a tradução algébrica completa para o quiver continua sendo uma etapa separada.
+
+**Classificação:** \(M_{12}\) é explícita na fonte; \(M_{23}\) é uma dedução geométrica por conjugação orientada, compatível com a afirmação da fonte de que o mesmo argumento se aplica a \(\tau_{23}\). As fórmulas de inclinação e os produtos matriciais são consequências algébricas verificáveis. A obtenção de palavras canônicas e dos complexos quiver permanece em aberto.
+
+Fonte primária: Kotelskiy–Watson–Zibrowius, *Immersed Curves in Khovanov Homology*, seção 8.2, Proposição 8.3 e prova, especialmente Figura 49 e pp. 77–78. https://arxiv.org/pdf/1910.14584.

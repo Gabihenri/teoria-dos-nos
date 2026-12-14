@@ -71,3 +71,5 @@ A prova suave e a prova PL são apresentadas como abordagens distintas. Nenhuma 
 - [Fundamentos XXXVII — Comparação racional/especial sob o twist](37-comparacao-racional-especial-twist-estabilizador.md): registra a invariância publicada das curvas racionais e delimita a pergunta ainda aberta para as especiais.
 
 - [Fundamentos XXXVIII — Identificação matricial do twist horizontal](38-identificacao-matricial-twist-horizontal.md): identifica (D=M_2) na parametrização da Definição 2.4 e separa o sinal do gerador da questão de invariância.
+
+- [Fundamentos XXXIX — Ação módulo 2 do twist](39-acao-mod2-e-punctures-especiais.md): prova que (Dequiv Ipmod 2), preservando as classes de paridade dos punctures na cobertura.

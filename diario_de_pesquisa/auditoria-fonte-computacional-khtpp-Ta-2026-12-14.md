@@ -206,3 +206,21 @@ A contagem do Exemplo 5.3 (três interseções com o arco esquerdo e seis com o 
 
 **Conclusão corrigida:** o complexo do Exemplo 5.1 e a saída computacional kht++ concordam exatamente, inclusive na sequência dos tipos. A suposta divergência 5+4 versus 3+6 foi causada por erro de transcrição nosso na segunda posição. A única questão editorial residual é verificar a atribuição dos símbolos na frase do Exemplo 5.3, sem confundir isso com uma divergência do complexo.
 Fontes: PDF oficial, pp. 270–272; página específica kht++ de (T_a) e documentação de saída.
+
+
+## 15. Precisão final: o que concorda e onde permanece a contradição geométrica
+
+A cadeia da p. 270, lida na imagem ampliada, é:
+[
+circ,ullet,ullet,ullet,ullet,circ,circ,ullet,ullet,
+]
+isto é, **3 círculos vazios e 6 pontos preenchidos**. A cadeia do atlas tem a mesma sequência de tipos, com (	ext{⬯}leftrightarrowcirc) e (	ext{⬮}leftrightarrowullet). A saída kht++ documenta que os dois glifos são os idempotentes e que setas onduladas representam potências de (S), enquanto setas retas representam potências de (D); para (T_a), a sequência de rótulos alterna (S,D,S,D,S,D,S,D), coincidindo com a cadeia do artigo.
+
+Resta uma contradição **geométrica de atribuição**, não uma discrepância do complexo:
+- Regra da p. 271: arco superior (mapstocirc); arco esquerdo (mapstoullet).
+- Contagem textual da p. 272: arco esquerdo três vezes; arco superior (o outro arco) seis vezes. Aplicada à regra, isso daria (3ullet+6circ).
+- A própria frase seguinte da p. 272 atribui ao complexo (3circ+6ullet), que é exatamente a sequência do Exemplo 5.1 e do atlas.
+
+Logo, pelo menos uma das duas afirmações geométricas da p. 272 (qual arco tem três/seis encontros) ou a regra de identificação de arcos e vértices da p. 271 está invertida em relação às outras. A evidência textual e algébrica não permite escolher qual sem contar diretamente as interseções na Figura 12(a,b) ou consultar os dados suplementares [24]. Não afirmar que o erro está necessariamente na frase de atribuição dos geradores.
+
+**Conclusão:** complexo do Exemplo 5.1 = saída kht++ = 3 (circ)+6 (ullet); a pendência é somente a correspondência entre os arcos da parametrização e esses dois tipos na explicação geométrica.

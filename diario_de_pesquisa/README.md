@@ -27,3 +27,4 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Reach de arcos: fórmula com extremidades e comparação com sigma — 14/12/2026](reach-arcos-extremidades-2026-12-14.md)
 - [Estabilidade quantitativa de tangles finitos — 14/12/2026](estabilidade-quantitativa-tangles-2026-12-14.md)
 - [Estabilidade quantitativa de tangles mistos — 14/12/2026](estabilidade-tangles-mistos-2026-12-14.md)
+- [Extremidades móveis: espaço de configurações e normalização — 14/12/2026](extremidades-moveis-2026-12-14.md)

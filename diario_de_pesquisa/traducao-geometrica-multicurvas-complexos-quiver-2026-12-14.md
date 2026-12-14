@@ -2048,3 +2048,12 @@ O teste versionado compara o certificado do Teorema 2.14 com a Definition 2.3, n
 **Não reconstruído:** o diagrama imerso integral, parametrizações, sistemas locais em toda a multicurva, cadeia de Floer e os geradores individuais. O resultado computacional valida a tradução combinatória dos dados tabelados, não substitui a construção geométrica original.
 
 Referência: Kotelskiy, Watson e Zibrowius, *Thin Links and Conway Spheres*, Compositio Mathematica 160 (2024), §7.3 e Tabela 1, pp. 1510–1512; Teorema 6.16, p. 1505. DOI: https://doi.org/10.1112/S0010437X24007152.
+
+
+### 41.4. Correções encontradas pela integração contínua
+
+A primeira execução do CI revelou duas falhas nos testes de normalização, não no exemplo \(P_{2,-3}\): a expectativa de ordem cíclica para a inclinação \(-1\) estava incorreta, e a função de normalização não aceitava denominadores negativos. Corrigimos a expectativa para a ordem cíclica iniciada em \(0\), e a canonicalização passou a converter frações com denominador negativo para a forma reduzida com denominador positivo.
+
+A execução seguinte, no commit de testes \`0b1b925bf3fcdd7c85cfb99874cccf5f907fc189\`, foi concluída com sucesso: **23 testes aprovados, 0 falhas, 0 erros**, em Python 3.12. O teste concreto de \(P_{2,-3}\) passou tanto em \(\mathbb Z\) quanto em \(\mathbb Z/2\), assim como o teste de colagem direta e o teste de regressão do Exemplo 2.17.
+
+Workflow: \`.github/workflows/python-tests.yml\`. Esta é a primeira execução aprovada da suíte completa versionada; ela valida a implementação testada, não constitui prova independente dos teoremas matemáticos.

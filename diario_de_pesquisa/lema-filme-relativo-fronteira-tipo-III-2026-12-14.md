@@ -51,3 +51,10 @@ A mera disjunção global do ramo com o disco não basta sem confinamento na viz
 Para um ramo PL cujo traço projetado é simples e cujo núcleo projetado está contido no interior do disco, se a coordenada de altura h(s) nunca se anula nesse núcleo compacto, então |h| atinge mínimo positivo δ. A projeção também tem distância positiva à fronteira do disco. Portanto existe uma faixa PL estreita U no interior e uma vizinhança produto U×(-δ/2,δ/2) que não encontra o ramo espacial. O sinal de h é constante.
 
 Isso demonstra a vizinhança produto para o núcleo afastado das extremidades, em vez de apenas postulá-la. Não resolve os colares de entrada/saída, onde a altura pode tender a zero ou o ramo pode encontrar a borda do disco, nem exclui outros ramos projetados. A prova completa ainda exige tratar essas fronteiras e a compatibilidade entre peças.
+
+
+## Extensão às extremidades: correção da hipótese de separação
+
+Foi verificado que, se o ramo espacial completo \(\gamma:[0,1]\to\mathbb R^3\) é disjunto do disco triangular fechado \(D\subset\{z=0\}\), então sua altura \(h(s)\) nunca se anula. Como o intervalo é conexo e compacto, \(h\) tem sinal constante e \(|h|\) possui mínimo positivo em todo o arco, inclusive nos extremos cuja projeção está na fronteira do triângulo. Assim, a separação tubular não precisa ficar restrita a um núcleo afastado das extremidades.
+
+O lema foi registrado na seção 21 do capítulo com hipóteses explícitas: projeção simples, extremos projetados na fronteira transversalmente e disjunção espacial do disco fechado. A conclusão é condicional: ainda é preciso provar que cada peça Tipo III da construção satisfaz essas hipóteses, que os colares permanecem fixos e que as faixas não interferem com outros ramos. A compatibilidade global entre peças permanece em aberto.

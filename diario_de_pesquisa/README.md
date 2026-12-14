@@ -136,3 +136,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Ação relativa no recobrimento toroidal para o twist horizontal — 14/12/2026](acao-relativa-no-recobrimento-torus-twist-horizontal-2026-12-14.md)
 
 - [Auditoria da fórmula relativa no recobrimento — twist horizontal — 14/12/2026](auditoria-formula-relativa-lift-twist-horizontal-2026-12-14.md)
+
+- [Ação explícita do twist horizontal em homologia relativa do toro — 14/12/2026](acao-explicita-twist-homologia-relativa-toro-2026-12-14.md)

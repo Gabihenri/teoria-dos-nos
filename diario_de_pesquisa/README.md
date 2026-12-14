@@ -97,3 +97,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Auditoria do resultado de Claudius Zibrowius e limite para o teste horizontal — 14/12/2026](auditoria-zibrowius-estabilizador-horizontal-2026-12-14.md)
 
 - [Refinamento do alvo geométrico: regular homotopy e a Figura 5 — 14/12/2026](refinamento-regular-homotopy-figura5-2026-12-14.md)
+
+- [Obstrução dos invariantes abelianos no teste do twist horizontal — 14/12/2026](obstrucao-abeliana-twist-horizontal-s2-2026-12-14.md)

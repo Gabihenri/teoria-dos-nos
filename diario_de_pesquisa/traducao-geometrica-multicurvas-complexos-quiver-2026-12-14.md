@@ -1110,3 +1110,56 @@ O próximo passo correto é localizar \(\lambda_0\) no diagrama de parametrizaç
 **Classificação:** ação de \(SL(2,\mathbb Z)\) e transporte de inclinações — publicados em KWZ; identidade afim para a matriz escolhida — cálculo próprio verificado; identificação da curva-base com representante canônico e leitura das faces — pendentes.
 
 Fonte primária: Kotelskiy–Watson–Zibrowius, *Thin Links and Conway Spheres*, seção 5.3, especialmente a definição das curvas racionais e a ação de \(PSL(2,\mathbb Z)\), pp. 29–30. https://arxiv.org/abs/2105.06308.
+
+
+## 25. Auditoria da Figura 14: correção da identificação da curva-base \(r_1(0)\)
+
+A inspeção em alta resolução da Figura 14 (p. 1501) de *Thin Links and Conway Spheres* exige uma correção importante da seção 24.
+
+A matriz
+\[
+M=\begin{pmatrix}5&3\\3&2\end{pmatrix}
+\]
+está corretamente associada à ação de uma classe de mapeamento que leva a direção horizontal à inclinação \(3/5\), pois \(\det M=1\) e \(M(1,0)^T=(5,3)^T\). Porém, a identidade afim calculada na seção 24,
+\[
+M(t,1)^T-(2,2)^T=(1+5t,3t)^T,
+\]
+é apenas uma identidade entre segmentos parametrizados no recobrimento. Ela não demonstra que o segmento \(\lambda_0(t)=(t,1)\) seja a curva-base \(r_1(0)\) definida pelos autores.
+
+A Figura 14 distingue claramente:
+- \(r_n(0)\), desenhada na fileira inferior das figuras (a)–(c);
+- \(s_{2n}(0)\), desenhada na fileira superior;
+- os respectivos levantamentos \(\widetilde r_n(0)\) e \(\widetilde s_{2n}(0)\), na figura (d).
+
+Em particular, \(r_1(0)\) é uma curva fechada imersa na esfera, e seu levantamento é uma componente periódica no recobrimento. Não é o segmento finito que termina em dois punctures. A definição da seção 5.3 transporta a curva \(r_n(0)\) inteira pela ação da matriz, não um segmento arbitrário que apenas tenha a direção correta.
+
+Há ainda uma distinção conceitual: a frase dos autores de que uma componente de \(\widetilde{\mathrm{Kh}}(T)\) pode ser isotopada para uma vizinhança arbitrariamente pequena de uma reta racional passando por punctures descreve a posição assintótica/linear da curva levantada. A curva propriamente dita evita os punctures e não é igual à reta nem ao segmento que a aproxima.
+
+### 25.1. Consequências para o cálculo \(3/5\)
+
+Permanecem válidos:
+- a matriz \(M\), sua determinante e a ação sobre a direção \((1,0)\);
+- a inclinação \(3/5\) da imagem;
+- a identidade afim entre os dois segmentos parametrizados, como cálculo em coordenadas;
+- a contagem de encontros da reta auxiliar com as linhas inteiras, desde que apresentada como cálculo auxiliar de uma reta, não como a cadeia de geradores de \(r_1(3/5)\).
+
+Ficam suspensas:
+- a identificação de \(\lambda_0\) com \(r_1(0)\);
+- a identificação de \(\lambda\) com a curva racional canônica \(r_1(3/5)\);
+- a interpretação dos seis encontros da reta auxiliar como geradores do complexo;
+- a lista de sete subarcos como segmentos consecutivos da curva racional \(r_1(3/5)\).
+
+A construção correta precisa começar com o levantamento periódico \(\widetilde r_1(0)\) mostrado na Figura 14(d), incluindo sua posição relativa aos punctures e às duas faixas parametrizadoras. Depois se aplica \(M\) ao levantamento inteiro e se isotopa a imagem, se necessário, para a forma linear da definição. Só então se identificam os cruzamentos efetivos com os arcos parametrizadores e se lê o diferencial.
+
+### 25.2. Protocolo revisado
+
+1. Transcrever a geometria periódica de \(\widetilde r_1(0)\) da Figura 14(d), sem substituir a curva por um segmento.
+2. Fixar uma origem e uma base do recobrimento que identifiquem explicitamente a classe especial (quadrados) e as três classes não especiais (pontos).
+3. Registrar as duas faixas parametrizadoras levantadas e suas fronteiras.
+4. Aplicar \(M\) ao desenho periódico completo, não somente ao vetor diretor.
+5. Calcular os cruzamentos da curva transformada com as linhas/arcos parametrizadores.
+6. Para cada trecho entre geradores consecutivos, identificar a face e aplicar a regra local da Figura 16 para obter o rótulo.
+
+**Classificação:** ação matricial sobre inclinações — publicada e verificada; identidade entre segmentos — cálculo auxiliar correto; identificação do segmento horizontal com \(r_1(0)\) — incorreta e retirada; cruzamentos e diferenciais da curva racional canônica — ainda não calculados.
+
+Fonte primária: Kotelskiy–Watson–Zibrowius, *Thin Links and Conway Spheres*, seção 5.3, pp. 1500–1501, Figura 14 e definição de \(r_n(p/q)\). https://doi.org/10.1112/S0010437X24007152.

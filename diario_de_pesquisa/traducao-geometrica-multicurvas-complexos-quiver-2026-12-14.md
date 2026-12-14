@@ -2325,3 +2325,70 @@ A condição de unicidade deve ser lida com cuidado: os dois pares de slopes, ju
 que envia os slopes da cópia \(\{\infty,4\}\) para \(\{4,15/4\}\). A identificação com a rotação geométrica permanece como questão aberta, sem confundir compatibilidade numérica com prova topológica.
 
 Fontes: Kotelskiy–Watson–Zibrowius, *Thin Links and Conway Spheres*, Tabela 1, Tabela 2 e §7.8, DOI: https://doi.org/10.1112/S0010437X24007152.
+
+
+## 46. Fatoração elementar do transporte projetivo efetivo
+
+### 46.1. Convenção e fatoração
+
+Mantemos vetores-coluna \((q,p)^T\), inclinação \(p/q\), e a ação
+\[
+\begin{pmatrix}a&b\\c&d\end{pmatrix}(q,p)^T
+=(aq+bp,cq+dp)^T.
+\]
+A matriz recuperada na etapa 45 é
+\[
+M_{\mathrm{ef}}=\begin{pmatrix}0&1\\-1&4\end{pmatrix}.
+\]
+Com os geradores
+\[
+S=\begin{pmatrix}0&-1\\1&0\end{pmatrix},
+\qquad
+T=\begin{pmatrix}1&1\\0&1\end{pmatrix},
+\]
+temos
+\[
+T^{-4}=\begin{pmatrix}1&-4\\0&1\end{pmatrix},
+\qquad
+ST^{-4}=\begin{pmatrix}0&1\\1&-4\end{pmatrix}
+=-M_{\mathrm{ef}}.
+\]
+Como \(M\) e \(-M\) definem a mesma classe em \(\mathrm{PSL}(2,\mathbb Z)\),
+\[
+\boxed{[M_{\mathrm{ef}}]=[ST^{-4}].}
+\]
+A ordem é importante: a convenção é produto matricial da direita para a esquerda, logo \(T^{-4}\) atua primeiro e \(S\) depois.
+
+### 46.2. Ação em inclinações
+
+A transformação induzida é
+\[
+f(x)=4-\frac1x.
+\]
+Alguns valores de controle:
+\[
+\begin{array}{c|cccccc}
+x&0&\infty&4&1&-1&1/2\\ \hline
+f(x)&\infty&4&15/4&3&5&2
+\end{array}
+\]
+Em particular,
+\[
+\infty\mapsto4,\qquad4\mapsto15/4,
+\]
+como requerido pela correspondência projetiva inferida dos suportes das Tabelas 1 e 2. O fato de \(0\mapsto\infty\) fornece uma previsão adicional que pode ser confrontada com uma identificação geométrica explícita, caso se obtenha a parametrização da fronteira.
+
+### 46.3. Relação com a rotação de \(\pi/2\)
+
+O gerador \(S\) tem ação \(x\mapsto-1/x\), enquanto \(T^{-4}\) tem ação \(x\mapsto x-4\). Portanto \(ST^{-4}\) não é simplesmente a rotação \(S\): inclui quatro twists antes da troca de direções. Isso é compatível com a possibilidade de que a identificação de fronteira da soma incorpore uma mudança de parametrização adicional, mas não demonstra que ela o faça.
+
+A Figura 1 do artigo descreve a convenção geral de colagem: \(T_2\) é girado em torno do eixo vertical para obter a decomposição do mesmo link. A frase de §7.8 sobre \(T_b\), porém, não fornece uma matriz, uma palavra em geradores nem uma identificação pontuada explícita. Assim, não podemos identificar automaticamente a rotação geométrica com \(S\), nem afirmar que \(T^{-4}\) seja parte da rotação física. A fatoração acima é da transformação projetiva efetiva inferida, não da rotação isolada.
+
+### 46.4. Estado lógico
+
+- **Provado por cálculo:** \(M_{\mathrm{ef}}\in\mathrm{SL}(2,\mathbb Z)\), \([M_{\mathrm{ef}}]=[ST^{-4}]\), e as imagens de \(0,\infty,4,1,-1,1/2\) listadas acima.
+- **Compatível com os dados:** o transporte de \(\{\infty,4\}\) para \(\{4,15/4\}\).
+- **Em aberto:** identificar os quatro punctures, a base de arcos e o caminho de twists no diagrama de \(T_b\); verificar a ação em todas as componentes, não apenas nos slopes.
+- **Não deduzido:** shifts de \(\delta\), sistemas locais, multiplicidades e a operação completa de soma de multicurvas.
+
+Fonte primária: Kotelskiy–Watson–Zibrowius, *Thin Links and Conway Spheres*, Figura 1 e §7.8, DOI: https://doi.org/10.1112/S0010437X24007152.

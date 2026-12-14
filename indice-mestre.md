@@ -19,6 +19,7 @@
 - [Bibliografia](bibliografia/README.md)
 - [Diário de pesquisa](diario_de_pesquisa/README.md)
   - [Modelo coordenado e recobrimento da Figura 12(b)](diario_de_pesquisa/modelo-coordenado-esfera-puncturada-recobrimento-figura12b-2026-12-14.md) — punctures, identificação com tangle e convenção de levantamento.
+  - [Transcrição do complexo de T_a e auditoria da graduação](diario_de_pesquisa/transcricao-complexo-Ta-auditoria-graduacao-2026-12-14.md) — cadeia de nove geradores do Exemplo 5.1 e correção explícita da leitura dos sinais.
   - [Álgebra do quiver e regra de tradução da Figura 12](diario_de_pesquisa/algebra-quiver-regra-traducao-figura12-2026-12-14.md) — relações, graduações e correspondência entre subarcos e diferenciais.
   - [Base meridiana coordenada: caminhos, ordem cíclica e relação](diario_de_pesquisa/base-meridiana-coordenada-ordem-ciclica-relacao-2026-12-14.md) — construção explícita de (F_3), sem identificar os arcos cinzentos com laços.
   - [Auditoria geométrica da Figura 12(b): meridianos e quiver](diario_de_pesquisa/auditoria-geometrica-figura12b-meridianos-e-quiver-2026-12-14.md) — separa grupo fundamental e álgebra do quiver.

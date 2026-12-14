@@ -463,6 +463,39 @@ O modelo prova diretamente que existe uma realização PL do evento RII com cola
 
 Não prova, por si só, que a faixa obtida ao mover uma peça triangular de Tipo III possa ser identificada com este modelo por uma equivalência PL que preserve toda a fronteira da peça e as peças adjacentes. Essa identificação relativa continua sendo a obrigação geométrica pendente.
 
+## 18. Lema de isotopia de arcos no disco, relativo à fronteira
+
+A construção da seção 17 é um exemplo. Podemos formular um resultado mais geral para a faixa regular, sem exigir que a família dada originalmente já esteja em posição genérica.
+
+### 18.1. Enunciado
+
+Sejam \(Q\) um disco PL, \(a\subset Q\) um arco PL propriamente embutido e \(b_0,b_1\subset Q\) dois arcos PL propriamente embutidos, com os mesmos extremos \(q_-,q_+\in\partial Q\), distintos dos extremos de \(a\). Suponha que os arcos estejam em posição geral: interseções interiores finitas, transversais, sem vértices incidentes a \(a\), sem sobreposições e sem interseções na fronteira.
+
+Então:
+
+1. \(b_0\) e \(b_1\) são isotópicos em \(Q\) relativamente à fronteira;
+2. a isotopia pode ser substituída por uma isotopia PL genérica relativa a uma vizinhança dos extremos;
+3. durante essa isotopia genérica, a configuração de \(a\cap b_t\) só muda em um número finito de eventos locais de vértice-aresta ou aresta-aresta;
+4. após uma perturbação local dos eventos PL, cada mudança de número de cruzamentos é um nascimento ou aniquilação de um par, isto é, um movimento \(\Omega_2\). Entre eventos, há isotopia planar.
+
+### 18.2. Justificativa topológica do primeiro item
+
+Um arco propriamente embutido divide o disco em duas regiões que são discos. Para dois arcos com os mesmos extremos, escolhe-se um homeomorfismo de cada uma das duas regiões complementares do primeiro arco para as regiões correspondentes do segundo, compatível nas fronteiras comuns. Colando os homeomorfismos obtém-se um homeomorfismo do disco que fixa \(\partial Q\) ponto a ponto e leva \(b_0\) em \(b_1\).
+
+Pelo teorema de Alexander para o disco, um homeomorfismo do disco que fixa a fronteira ponto a ponto é isotópico à identidade relativamente à fronteira. Logo os arcos são isotópicos relativamente à fronteira. No contexto PL, as decomposições podem ser trianguladas e os mapas escolhidos PL após subdivisões finitas.
+
+### 18.3. Generalidade da isotopia e eventos
+
+A isotopia PL pode ser posta em posição geral relativamente ao arco fixo \(a\): subdividem-se os arcos e o parâmetro, preservam-se os colares dos extremos e perturbam-se os vértices interiores para evitar coincidências múltiplas, sobreposições e encontros com os vértices de \(a\). Como o complexo parâmetro-espaço é finito, há apenas um número finito de incidências críticas.
+
+Em um evento elementar, um vértice de \(b_t\) passa transversalmente por uma aresta de \(a\), ou uma aresta de \(b_t\) passa por uma aresta de \(a\). Uma pequena alteração da parametrização local converte a descrição vértice-aresta em uma tangência PL padrão, sem modificar a configuração regular antes e depois do evento. Em ambos os lados, a diferença é a criação ou eliminação de dois pontos de interseção. Como os arcos são levantados em níveis distintos e a ordem de altura é mantida, o evento no diagrama é \(\Omega_2\). A ausência de eventos na fronteira decorre da fixação dos colares.
+
+### 18.4. Limite de aplicação ao argumento triangular
+
+O lema é aplicável quando a região regular do movimento triangular pode ser isolada como um disco \(Q\), com um arco fixo \(a\), um arco móvel \(b_t\), extremos comuns fixos e sem outras partes do diagrama entrando no interior. Ele fornece então a redução relativa à fronteira para essa faixa regular.
+
+Não se conclui ainda que toda peça de Tipo III, com a sua configuração de altura e as peças adjacentes, satisfaz automaticamente essa hipótese de isolamento. Essa identificação deve ser feita na geometria tridimensional do movimento triangular, e não apenas no desenho plano.
+
 ## 7. Referências
 
 - A. Kawauchi, *A Survey of Knot Theory*, Birkhäuser Verlag, Basel, Boston, Berlin, 1996, Appendix A, “The equivalence of several notions of ‘link equivalence’”, pp. 221–223, especialmente Theorems A.3 e A.4. DOI: [10.1007/978-3-0348-9227-8](https://doi.org/10.1007/978-3-0348-9227-8).

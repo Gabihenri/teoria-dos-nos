@@ -49,3 +49,5 @@ A prova suave e a prova PL são apresentadas como abordagens distintas. Nenhuma 
 - [Fundamentos XXVI — Correção: graduação de curvas especiais e alcance do Lema 6.6](26-correcao-graduacao-curvas-especiais.md): delimita o lema às curvas lineares e corrige inferências anteriores sobre a graduação de \(\mathbf s_{2n}(0)\).
 
 - [Fundamentos XXVII — Fórmula local de graduação para segmentos de curvas especiais](27-formula-local-graduacao-segmentos-especiais.md): calcula os incrementos \(\Delta\delta=-2e(\varphi_i)=-1+i/2\) nos segmentos básicos da Seção 6.
+
+- [Fundamentos XXVIII — Redução do estabilizador aos dados graduados](28-reducao-estabilizador-dados-graduados.md): mostra que o twist fixa inclinação, tipo e comprimento; a obstrução restante é o deslocamento absoluto de bigraduação.

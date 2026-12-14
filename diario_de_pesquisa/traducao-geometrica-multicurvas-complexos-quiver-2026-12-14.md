@@ -1203,3 +1203,52 @@ A figura fixa o padrão topológico do levantamento de \(r_1(0)\), mas não most
 **Classificação:** padrão de levantamento de \(r_n(0)\) — publicado e visualmente transcrito; descrição de \(r_1(0)\) como curva imersa com cruzamento próprio — publicada na Figura 14(a); ação de \(M\) sobre o padrão completo — consequência da definição 5.3; contagem de interseções com a parametrização — pendente.
 
 Fonte primária: Kotelskiy–Watson–Zibrowius, *Thin Links and Conway Spheres*, Figura 14(a)–(d), p. 1501; texto da seção 5.3, pp. 1500–1501. https://doi.org/10.1112/S0010437X24007152.
+
+
+## 27. Separação definitiva entre as Figuras 13 e 14; identificação canônica do caso \(3/5\)
+
+A leitura conjunta do texto integral da seção 5.3 e das legendas das figuras exige explicitar uma distinção que não pode ser apagada na reconstrução:
+
+- **Figura 13(c)–(d):** mostra a parametrização de \(S^2_{4,*}\) pelos dois arcos pontilhados e seu levantamento ao plano perfurado. A Figura 13(d) também apresenta as regiões sombreadas e os levantamentos das componentes dos invariantes de \(P_{2,-3}\).
+- **Figura 14(a)–(d):** mostra as curvas-modelo \(r_n(0)\), \(s_{2n}(0)\) e seus levantamentos ao plano perfurado. Não é, por si só, o diagrama da parametrização pelos dois arcos.
+
+Portanto, a sobreposição necessária para calcular geradores deve ser feita entre objetos de figuras diferentes, mas com uma identificação comum do recobrimento: o levantamento da curva \(r_1(0)\), vindo da Figura 14(d), deve ser colocado no mesmo modelo de cobertura em que os arcos parametrizadores da Figura 13(d) foram levantados. A origem, os eixos, a classe especial e a ação de deck precisam coincidir antes de contar interseções.
+
+### 27.1. Identificação canônica do tangle racional
+
+O Exemplo 5.12 do artigo afirma:
+\[
+\widetilde{\operatorname{Kh}}(Q_{p/q})=\mathbf r_1(p/q)
+\]
+para toda inclinação \(p/q\in\mathbb QP^1\).
+
+Em particular:
+\[
+\widetilde{\operatorname{Kh}}(Q_{3/5})=\mathbf r_1(3/5).
+\]
+
+Isso identifica o objeto-alvo do nosso estudo sem depender da reta auxiliar construída anteriormente. O cálculo da matriz
+\[
+M=\begin{pmatrix}5&3\\3&2\end{pmatrix}
+\]
+continua sendo um representante de \(SL(2,\mathbb Z)\) com primeira coluna \((5,3)^T\), compatível com a inclinação \(3/5\). A matriz transporta a curva-modelo \(r_1(0)\) para \(r_1(3/5)\), conforme a construção da seção 5.3; não transforma uma reta auxiliar em curva canônica.
+
+### 27.2. Plano de cálculo revisado
+
+O cálculo de \(\widetilde{\operatorname{Kh}}(Q_{3/5})\) deve agora seguir esta ordem:
+
+1. Fixar uma única identificação do recobrimento \(\mathbb R^2\setminus\mathbb Z^2\), incluindo a rede de punctures e a classe especial.
+2. Transcrever o levantamento periódico de \(r_1(0)\) da Figura 14(d).
+3. Transcrever, na mesma normalização, os dois arcos parametrizadores levantados da Figura 13(d), distinguindo-os das curvas de \(P_{2,-3}\) desenhadas nessa figura.
+4. Aplicar \(M\) à curva-modelo completa e, de modo compatível, transportar a parametrização ou manter a parametrização fixa e transformar a curva por isotopia equivalente.
+5. Reduzir a posição por isotopia para obter interseções mínimas com os arcos parametrizadores.
+6. Listar cada interseção como gerador, com tipo \(\bullet/\circ\) determinado pelo arco.
+7. Entre geradores consecutivos, identificar a face e o caminho no quiver; só então aplicar a regra local da Figura 16 para obter \(S^i\) ou \(D^{i/2}\).
+
+### 27.3. Correção de escopo da seção 26
+
+A descrição dos blocos de punctures na seção 26 deve ser entendida estritamente como leitura do levantamento das curvas-modelo na Figura 14(d). Ela não identifica os arcos parametrizadores e não fornece, sozinha, uma contagem de geradores. A expressão “abaixo de um bloco e acima do seguinte” é uma descrição visual do padrão do levantamento, não uma parametrização analítica nem uma lista de cruzamentos com os arcos.
+
+**Classificação:** distinção entre as Figuras 13 e 14 — confirmada pelo texto e legendas do artigo; identidade \(\widetilde{\operatorname{Kh}}(Q_{3/5})=\mathbf r_1(3/5)\) — resultado publicado (Exemplo 5.12); matriz para a inclinação \(3/5\) — cálculo matricial verificado; cadeia de geradores e diferenciais de \(Q_{3/5}\) — ainda pendente.
+
+Fonte primária: Kotelskiy, Watson e Zibrowius, *Thin Links and Conway Spheres*, seção 5.3, Figuras 13–14 e Exemplo 5.12, Compositio Mathematica 160 (2024), 1467–1524, DOI: 10.1112/S0010437X24007152.

@@ -2057,3 +2057,53 @@ A primeira execução do CI revelou duas falhas nos testes de normalização, n�
 A execução seguinte, no commit de testes \`0b1b925bf3fcdd7c85cfb99874cccf5f907fc189\`, foi concluída com sucesso: **23 testes aprovados, 0 falhas, 0 erros**, em Python 3.12. O teste concreto de \(P_{2,-3}\) passou tanto em \(\mathbb Z\) quanto em \(\mathbb Z/2\), assim como o teste de colagem direta e o teste de regressão do Exemplo 2.17.
 
 Workflow: \`.github/workflows/python-tests.yml\`. Esta é a primeira execução aprovada da suíte completa versionada; ela valida a implementação testada, não constitui prova independente dos teoremas matemáticos.
+
+
+## 42. Tangle do nó figura-oito: \(T_{41}\)
+
+**Correção de notação:** o artigo escreve \(T_{41}\), sem vírgula. Não se trata de um tangle com índices \(4,1\) separados; \(T_{41}\) é o tangle associado à involução forte do nó figura-oito.
+
+### 42.1. Dados publicados e tradução \(\Phi\)
+
+Na Tabela 1 de Kotelskiy–Watson–Zibrowius, a multicurva reduzida de Khovanov de \(T_{41}\) é:
+\[
+s_4(\infty):\delta_-^3+\delta_-^4,\qquad
+r_1(4):\delta_-^3.
+\]
+Isto significa duas componentes especiais de slope \(\infty\), em graduações adjacentes 3 e 4, e uma componente racional de slope 4, na graduação 3. Como os slopes são não nulos, a regra do Teorema 6.16 não exige o deslocamento de meio grau usado para slope zero. O line set é
+\[
+C_{T_{41}}=\{(\infty,3,1),(\infty,4,1),(4,3,0)\}.
+\]
+A notação \(s_4\) codifica uma curva especial com a multiplicidade/conjugação geométrica descrita pelos autores; na tradução de line sets, o par especial é representado pelas duas linhas com as duas graduações listadas. Não inferimos multiplicidades adicionais.
+
+### 42.2. Cálculo de \(\Theta\)
+
+As duas linhas especiais na fibra \(\infty\) não são \(\infty\)-consistentes:
+\[
+g((\infty,3,1),(\infty,4,1))=1,\qquad
+g((\infty,4,1),(\infty,3,1))=-1.
+\]
+Consequentemente, qualquer slope de teste diferente de \(\infty\) precisa comparar as duas linhas especiais de graduações distintas, o que impede a igualdade exigida na Definition 2.3. O slope \(4\) também é excluído porque há uma linha racional de mesmo slope que a linha de teste. Já em \(\infty\), a linha de teste racional tem tipo oposto às duas linhas especiais; a única comparação entre slopes distintos é com a linha racional de slope 4, e ela satisfaz a condição de graduação comum.
+
+Logo,
+\[
+\Theta_{\mathbb Z}(C_{T_{41}})
+=\Theta_{\mathbb Z/2}(C_{T_{41}})
+=\{\infty\}.
+\]
+O line set não é excepcional, pois sua fibra de slope \(\infty\) falha na consistência exigida pela Definition 2.12. O mesmo cálculo funciona módulo 2: as graduações 3 e 4 continuam distintas após redução.
+
+### 42.3. Verificação topológica e computacional
+
+A Tabela 1 confirma \(\Theta(T_{41})=\{\infty\}\). A seção 7.6 explica que o preenchimento \(\infty\) é o nó trivial e que esse é o único preenchimento A-link. Como todo preenchimento thin é A-link, o espaço de thin fillings deve estar contido nesse singleton; a tabela confirma que contém \(\infty\), logo coincide com ele.
+
+Foi acrescentado teste de regressão para ambos os grupos \(G=\mathbb Z,\mathbb Z/2\), verificando:
+- o perfil completo por pontos de suporte e arcos abertos;
+- a fronteira \(\partial\Theta=\{\infty\}\);
+- a não excepcionalidade;
+- a finura do preenchimento racional de slope \(\infty\);
+- a não finura do preenchimento racional de slope zero.
+
+**Limite:** o teste confirma a tradução combinatória dos dados publicados. Não reconstrói a geometria imersa, os sistemas locais nem o complexo de Khovanov completo.
+
+Fonte: Kotelskiy, Watson e Zibrowius, *Thin Links and Conway Spheres*, Compositio Mathematica 160 (2024), Tabela 1 e §7.6, pp. 1511–1517, DOI: https://doi.org/10.1112/S0010437X24007152.

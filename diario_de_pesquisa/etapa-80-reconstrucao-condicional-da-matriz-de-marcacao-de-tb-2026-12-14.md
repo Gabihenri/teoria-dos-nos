@@ -75,14 +75,16 @@ Seja
 \[
 S=\begin{pmatrix}0&1\\-1&0\end{pmatrix},
 \qquad
-T=\begin{pmatrix}1&1\\0&1\end{pmatrix}.
+U=\begin{pmatrix}1&0\\1&1\end{pmatrix}.
 \]
 Então:
 \[
-A=S T^4
+A=U^4S
+=\begin{pmatrix}1&0\\4&1\end{pmatrix}
+\begin{pmatrix}0&1\\-1&0\end{pmatrix}
 =\begin{pmatrix}0&1\\-1&4\end{pmatrix}.
 \]
-Na convenção adotada, T age por s↦s+1 e S por s↦−1/s; assim ST^4 age por s↦4−1/s.
+Na convenção adotada, U age por s↦s+1 e S por s↦−1/s; assim U^4S age por s↦4−1/s.
 
 Portanto a transformação efetiva candidata não é a rotação linear pura J, mas uma rotação acompanhada de uma torção de quatro unidades da marcação. Isso é compatível com a possibilidade de que o quarto de volta espacial, quando expresso na parametrização de slopes usada nas tabelas, venha acompanhado de uma mudança de framing.
 

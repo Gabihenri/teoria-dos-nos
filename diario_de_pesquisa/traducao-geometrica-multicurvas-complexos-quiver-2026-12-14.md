@@ -2107,3 +2107,8 @@ Foi acrescentado teste de regressão para ambos os grupos \(G=\mathbb Z,\mathbb 
 **Limite:** o teste confirma a tradução combinatória dos dados publicados. Não reconstrói a geometria imersa, os sistemas locais nem o complexo de Khovanov completo.
 
 Fonte: Kotelskiy, Watson e Zibrowius, *Thin Links and Conway Spheres*, Compositio Mathematica 160 (2024), Tabela 1 e §7.6, pp. 1511–1517, DOI: https://doi.org/10.1112/S0010437X24007152.
+
+
+### 42.4. Integração contínua
+
+A execução 7 do workflow \`Python finite multicurve tests\`, disparada pelo commit \`5e5c58fcc2675ff42be61fbc104c850da7998120\`, foi concluída com sucesso em Python 3.12: **24 testes aprovados, 0 falhas, 0 erros**. O novo teste de \(T_{41}\) passou. Isso confirma que a implementação reproduz a classificação tabulada para os dados codificados, sem substituir a demonstração publicada nem a reconstrução geométrica das curvas.

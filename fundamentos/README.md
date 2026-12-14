@@ -35,3 +35,5 @@ A prova suave e a prova PL são apresentadas como abordagens distintas. Nenhuma 
 - [Fundamentos XIX — Órbita de Dehn twists e limite do invariante](19-orbita-dehn-twists-limite-invariante.md): a simetria da multicurva completa implica indistinguibilidade por ḼKh, mas não decide isotopia do tangle.
 
 - [Fundamentos XX — Ação do Dehn twist sobre componentes especiais](20-acao-dehn-twist-componentes-especiais.md): separa a invariância publicada de r_n(0) da questão ainda não calculada para s_{2n}(0).
+
+- [Fundamentos XXI — Componentes especiais e fechamentos racionais](21-componentes-especiais-e-fechamentos-racionais.md): Lema 5.4 distingue fechamentos racionais de tangles com componentes especiais de inclinação única; não é, isoladamente, um teorema de estabilizador.

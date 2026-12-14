@@ -1303,3 +1303,54 @@ Isso identifica a curva que devemos sobrepor à parametrização, mas não forne
 **Classificação:** conteúdos das Figuras 13 e 14 — verificados diretamente; identidade para \(Q_{3/5}\) — teorema/exemplo publicado; contagem de geradores para \(Q_{3/5}\) — pendente; qualquer contagem baseada diretamente nas curvas azuis da Figura 13(e) — inadequada para este tangle.
 
 Fontes primárias: Kotelskiy–Watson–Zibrowius, *Thin Links and Conway Spheres*, Figura 13, p. 1498; seção 5.3 e Figura 14, pp. 1500–1501; DOI 10.1112/S0010437X24007152.
+
+
+## 29. Identificação visual da parametrização na Figura 13(c) e seu levantamento
+
+A inspeção direta da página impressa 1498 (Figura 13) permite fixar a localização precisa da parametrização usada para \(\widetilde{\operatorname{Kh}}\):
+
+- A Figura 13(a) mostra o tangle \(P_{2,-3}\) e a parametrização de \(\partial B^3\setminus\partial T\).
+- A Figura 13(b) mostra \(\widetilde{\operatorname{BN}}(P_{2,-3})\).
+- A Figura 13(c) mostra \(\widetilde{\operatorname{Kh}}(P_{2,-3})\) e os **dois arcos pontilhados** que parametrizam \(S^2_{4,*}\).
+- A Figura 13(d) é o levantamento ao plano da parametrização e das curvas de \(\widetilde{\operatorname{BN}}(P_{2,-3})\).
+- A Figura 13(e) é o levantamento de \(\widetilde{\operatorname{Kh}}(P_{2,-3})\).
+
+O texto do Exemplo 5.4 confirma que a identificação de \(S^2_{4,*}\) com a fronteira perfurada é dada por dois arcos pontilhados como nas Figuras 13(b) e 13(c); a seção 5.2 especifica que, para a construção de \(\widetilde{\operatorname{Kh}}\), a parametrização é dada pelos dois arcos da Figura 13(c). Assim, para o nosso problema, a referência primária é a Figura 13(c), não as curvas azuis do pretzel.
+
+### 29.1. Leitura do levantamento
+
+Na Figura 13(d), as preimagens da parametrização aparecem no arranjo periódico horizontal/vertical do plano. Os quadrados com asterisco marcam o puncture especial; os círculos marcam os três tipos de punctures não especiais. O texto da seção 6.1 esclarece que os arcos terminam nos vértices dos quadrados que representam o puncture especial.
+
+A figura combina três tipos de informação que devem ser separados na transcrição:
+1. a rede de punctures (quadrados especiais e pontos não especiais);
+2. as preimagens dos dois arcos parametrizadores (linhas pontilhadas associadas às faixas horizontais e verticais);
+3. as duas faces não adjacentes sombreadas e suas preimagens.
+
+Não se deve tomar a faixa cinzenta inteira como arco parametrizador: a faixa representa uma face sombreada; a parametrização é o conjunto de arcos pontilhados que a figura e o texto identificam. O levantamento é periódico e deve ser tratado como duas famílias de arcos, não como um único caminho finito.
+
+### 29.2. Consequência para a reconstrução de \(r_1(3/5)\)
+
+O cálculo deve agora usar, no mesmo plano:
+- a curva periódica \(\widetilde r_1(0)\) da Figura 14(d);
+- as duas famílias de arcos parametrizadores levantadas na Figura 13(d), identificadas pela convenção de término nos vértices dos quadrados;
+- a ação da matriz \(M=\left[\begin{smallmatrix}5&3\\3&2\end{smallmatrix}\right]\) sobre a curva-modelo completa.
+
+A Figura 13(d) contém também o levantamento de \(\widetilde{\operatorname{BN}}(P_{2,-3})\), que não é a curva-alvo. A Figura 13(e) contém \(\widetilde{\operatorname{Kh}}(P_{2,-3})\), também não sendo a curva-alvo \(r_1(3/5)\). Esses desenhos servem para conferir a parametrização e a rede, não para substituir \(r_1(3/5)\).
+
+### 29.3. Limite atual e tarefa geométrica concreta
+
+A imagem permite identificar topologicamente as duas famílias de arcos e a posição dos seus extremos nos vértices dos quadrados. Ainda não temos, a partir da figura impressa, uma lista numérica completa de coordenadas de cada arco nem a isotopia mínima da curva transformada em relação a essas famílias.
+
+A tarefa seguinte é definir um modelo combinatório da rede:
+- quadrados especiais centrados nos pontos da classe especial;
+- pontos circulares nas demais classes;
+- vértices de quadrados como extremos dos arcos;
+- duas famílias periódicas de arcos, uma horizontal e outra vertical, com incidências determinadas pela Figura 13(d).
+
+Depois, deve-se transcrever a passagem da curva de \(\widetilde r_1(0)\) pelos blocos da Figura 14(d), aplicar \(M\), e calcular as interseções com essas duas famílias. Só então os geradores poderão ser listados.
+
+**Correção editorial da seção 28:** onde se lê que os arcos parametrizadores devem ser tomados genericamente das Figuras 13(b)–(d), leia-se que os arcos são mostrados em 13(c), e suas preimagens aparecem em 13(d). A Figura 13(e) é apenas a liftagem do invariante de Khovanov do pretzel.
+
+**Classificação:** localização dos arcos na Figura 13(c) — confirmada; interpretação dos extremos nos vértices dos quadrados — confirmada pelo texto da seção 6.1; incidência combinatória completa e interseções com \(r_1(3/5)\) — pendentes.
+
+Fontes primárias: Kotelskiy–Watson–Zibrowius, *Thin Links and Conway Spheres*, Exemplo 5.4 e Figura 13, p. 1498; seção 5.2, linhas sobre a parametrização de \(\widetilde{\operatorname{Kh}}\); seção 6.1, p. 1501; DOI 10.1112/S0010437X24007152.

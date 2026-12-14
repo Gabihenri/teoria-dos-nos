@@ -149,6 +149,22 @@ class ThinMulticurveTests(unittest.TestCase):
                     self.assertTrue(certificate["cross_check"],
                                     msg=(group, C, D, certificate))
 
+
+    def test_published_example_217_exceptional_fallback(self):
+        # The two sets are exceptional; direct Definition 2.3 decides them.
+        C = [Line("0", 0, 0), Line("inf", 1, 1)]
+        D_equal = [Line("inf", 0, 0), Line("0", 2, 1)]
+        D_unequal = [Line("inf", 0, 0), Line("0", 3, 1)]
+        module = __import__("thin_multicurves")
+        self.assertTrue(module.is_exceptional(C))
+        self.assertTrue(module.is_exceptional(D_equal))
+        equal = module.thin_gluing_certificate(C, D_equal)
+        unequal = module.thin_gluing_certificate(C, D_unequal)
+        self.assertFalse(equal["theorem_applicable"])
+        self.assertEqual(equal["method"], "direct_definition")
+        self.assertTrue(equal["thin"])
+        self.assertFalse(unequal["thin"])
+
     def test_both_exceptional_falls_back_to_definition(self):
         C = [Line("0", 0, 0), Line("1", 2, 0)]
         D = [Line("1/2", 0, 0), Line("inf", 2, 0)]

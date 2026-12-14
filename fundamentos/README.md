@@ -41,3 +41,5 @@ A prova suave e a prova PL são apresentadas como abordagens distintas. Nenhuma 
 - [Fundamentos XXII — Equivariância dos fechamentos e obstrução a simetria parabólica](22-equivariancia-fechamentos-twist-parabolico.md): o Lema 5.4 impede que tangles com componente especial e todas as inclinações zero sejam fixados pelo twist parabólico, na categoria relativa apontada.
 
 - [Fundamentos XXIII — Convenções matriciais para a ação nas inclinações](23-convencoes-matriciais-acao-inclinacoes.md): converte a notação de matrizes da fonte primária para a ação Möbius usual e fixa o gerador parabólico sem ambiguidade.
+
+- [Fundamentos XXIV — Classificação das curvas especiais e ação do Dehn twist](24-classificacao-curvas-especiais-sob-twist.md): usa a classificação publicada por tipo, inclinação, comprimento e bigraduação; identifica a classe geométrica após o twist e isola a pendência do deslocamento de graduação.

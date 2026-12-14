@@ -47,3 +47,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Órbita de Dehn twists e limite de detecção — 14/12/2026](orbita-dehn-twists-limite-invariante-2026-12-14.md)
 
 - [Ação do Dehn twist sobre componentes especiais — 14/12/2026](acao-dehn-twist-componentes-especiais-2026-12-14.md)
+
+- [Componentes especiais e fechamentos racionais — 14/12/2026](componentes-especiais-fechamentos-racionais-2026-12-14.md)

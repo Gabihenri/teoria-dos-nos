@@ -107,3 +107,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
   - [Fundamentos XLI — Bigraduação nos arcos parametrizadores](fundamentos/41-bigraduacao-como-funcao-nos-arcos-parametrizadores.md)
 
   - [Fundamentos XLII — Estabilizador horizontal e ambiguidade da parametrização](fundamentos/42-estabilizador-horizontal-e-ambiguidade-parametrizacao.md)
+
+  - [Fundamentos XLIII — Estabilização especial horizontal em HFT](fundamentos/43-estabilizacao-especial-horizontal-resultado-hft.md)

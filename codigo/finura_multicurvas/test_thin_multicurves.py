@@ -1,24 +1,23 @@
 import unittest
-from thin_multicurves import Line, g, is_thin, normalize, theta_contains
+from thin_multicurves import (
+    Line, g, is_thin, normalize, slope_key, theta_contains, theta_profile,
+)
 
 
 class ThinMulticurveTests(unittest.TestCase):
     def test_reference_0_vs_three_fifths(self):
-        a = Line("0", 0, 0)
-        b = Line("3/5", 0, 1)
+        a, b = Line("0", 0, 0), Line("3/5", 0, 1)
         self.assertEqual(g(a, b), 0)
         self.assertEqual(g(b, a), -1)
 
     def test_symmetry_distinct_slopes(self):
-        a = Line("2/3", 4, 0)
-        b = Line("3/5", -2, 1)
+        a, b = Line("2/3", 4, 0), Line("3/5", -2, 1)
         self.assertEqual(g(a, b) + g(b, a), -1)
 
     def test_same_slope_requires_mixed_types(self):
-        rational = Line("3/5", 0, 0)
-        special = Line("3/5", 0, 1)
-        self.assertTrue(is_thin([rational], [special])[0])
-        self.assertFalse(is_thin([rational], [rational])[0])
+        a, b = Line("3/5", 0, 0), Line("3/5", 0, 1)
+        self.assertTrue(is_thin([a], [b])[0])
+        self.assertFalse(is_thin([a], [a])[0])
 
     def test_distinct_singletons_are_thin(self):
         self.assertTrue(is_thin([Line("0", 0, 0)],
@@ -30,14 +29,43 @@ class ThinMulticurveTests(unittest.TestCase):
         self.assertFalse(theta_contains(C, "1/2"))
         self.assertFalse(theta_contains(C, "0"))
 
-    def test_projective_order_across_infinity(self):
+    def test_projective_order_and_negative_slopes(self):
+        self.assertLess(slope_key("inf"), slope_key("-2"))
+        self.assertLess(slope_key("-2"), slope_key("-1"))
+        self.assertLess(slope_key("-1"), slope_key("0"))
         self.assertEqual(g(Line("inf", 0, 0), Line("-1", 0, 0)), 0)
         self.assertEqual(g(Line("-1", 0, 0), Line("inf", 0, 0)), -1)
+
+    def test_canonical_rational_slopes(self):
+        self.assertEqual(Line("2/4", 0, 0).slope, "1/2")
+        self.assertEqual(Line("-2/-4", 0, 0).slope, "1/2")
 
     def test_mod_two_normalization_removes_duplicates(self):
         lines = [Line("3/5", 0, 0), Line("3/5", 2, 0)]
         self.assertEqual(len(normalize(lines, "Z/2")), 1)
         self.assertEqual(len(normalize(lines, "Z")), 2)
+
+    def test_single_support_all_four_lemma_26_cases(self):
+        self.assertEqual(theta_profile([Line("2/3", 0, 1)])["kind"], "all")
+        self.assertEqual(theta_profile([Line("2/3", 0, 0)])["kind"], "punctured_circle")
+        self.assertEqual(theta_profile([Line("2/3", 0, 0),
+                                        Line("2/3", 1, 0)])["kind"], "empty")
+        self.assertEqual(theta_profile([Line("2/3", 0, 1),
+                                        Line("2/3", 1, 1)])["kind"], "single_point")
+
+    def test_two_support_profile(self):
+        C = [Line("0", 0, 0), Line("3/5", 0, 1)]
+        profile = theta_profile(C)
+        self.assertEqual(profile["kind"], "interval")
+        self.assertEqual(profile["point_membership"], {"0": False, "3/5": True})
+        self.assertEqual(profile["gaps"][0]["included"], False)
+        self.assertEqual(profile["gaps"][1]["included"], True)
+
+    def test_exact_gap_sample(self):
+        C = [Line("1/2", 0, 0), Line("2/3", 0, 1)]
+        profile = theta_profile(C)
+        for gap in profile["gaps"]:
+            self.assertNotIn(gap["sample"], profile["support"])
 
 
 if __name__ == "__main__":

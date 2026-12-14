@@ -2455,3 +2455,42 @@ Logo, os dados publicados sustentam a existência da operação geométrica de r
 - **Não autorizado pelos dados atuais:** concluir que a rotação geométrica isolada seja \(ST^{-4}\), ou inferir shifts absolutos e multiplicidades a partir da ação nos slopes.
 
 Fonte primária: Kotelskiy–Watson–Zibrowius, *Thin Links and Conway Spheres*, §§5.1–5.3 e 7.8, DOI: https://doi.org/10.1112/S0010437X24007152.
+
+
+## 48. Limites documentais da reconstrução do apontamento em \(T_b\)
+
+### 48.1. O que as figuras do artigo mostram — e o que não mostram
+
+A auditoria direta de §§5.1–5.3, §7.8 e das figuras relevantes estabelece:
+
+1. §5.1 define um Conway tangle apontado como um tangle com um extremo distinguido \(\ast\).
+2. A parametrização de \(\widetilde{\mathrm{Kh}}\) é dada por dois arcos pontilhados na esfera de quatro punctures; o puncture especial é tratado de modo diferente dos outros três no recobrimento.
+3. A Figura 13 ilustra essa parametrização e os invariantes do tangle \(P_{2,-3}\), não de \(T_{4_1}\).
+4. A Tabela 1 lista os dados de \(\widetilde{\mathrm{Kh}}(T_{4_1})\), mas não fornece, junto a essa entrada, um diagrama do tangle com o extremo \(\ast\) e os dois arcos parametrizantes identificados.
+5. §7.8 diz que \(T_b\) é a soma de duas cópias de \(T_{4_1}\), após girar uma delas por \(\pi/2\), mas não especifica nessa passagem a bijeção dos quatro extremos, o transporte do extremo distinguido ou a palavra de mapping class da parametrização.
+
+Portanto, não é legítimo tomar a Figura 13 como desenho de \(T_{4_1}\), nem atribuir ao puncture especial uma posição visual que a fonte não dá para esse tangle. Para reconstruir a ação pontuada, será necessário obter o diagrama original usado no cálculo de \(T_{4_1}\), ou uma descrição independente e inequívoca da forte inversão e da identificação da fronteira.
+
+### 48.2. Cuidado com a notação do grupo de mapping classes
+
+O Teorema 5.2 escreve literalmente \(\operatorname{Mod}(S^2_4)\), enquanto a construção da multicurva é descrita na superfície \(S^2_{4,\ast}\) e a parametrização distingue um puncture. A Remark 5.3 acrescenta que, sobre \(\mathbb F_2\), o extremo distinguido só intervém na segunda etapa da construção; fora da característica 2, também afeta a primeira etapa por meio das escolhas de isomorfismo e sinais.
+
+Assim, a formulação segura é: o teorema afirma naturalidade sob a ação indicada pelos autores como \(\operatorname{Mod}(S^2_4)\); a construção de Khovanov continua dependente do apontamento em sua parametrização/identificação. Não substituímos a notação publicada por um estabilizador pontuado sem explicitar a convenção de grupo adotada.
+
+### 48.3. Separação entre três operações
+
+É necessário distinguir:
+
+- **Rotação física usada para formar \(T_b\):** a operação de \(\pi/2\) mencionada em §7.8.
+- **Identificação da fronteira:** a correspondência entre os quatro extremos e a parametrização padrão da esfera, incluindo os dois arcos e a escolha do extremo especial.
+- **Ação projetiva efetiva inferida:** a classe de matriz \(M_{\rm ef}\), que envia \(\infty\mapsto4\) e \(4\mapsto15/4\) no suporte observado.
+
+A igualdade entre a terceira operação e a composição das duas primeiras ainda não foi provada. A soma de tangles tampouco autoriza unir diretamente os line sets: o teorema de colagem de Khovanov usa o espelho do primeiro tangle, com orientações invertidas, e Floer Lagrangiano das multicurvas.
+
+### 48.4. Próximo dado necessário
+
+A próxima busca documental deve se concentrar na referência primária dos cálculos de \(T_{4_1}\) citada pelos autores para a Tabela 1 (KWZ21a) e nos dados brutos/orientações ali indicados. O objetivo é recuperar: (i) o diagrama de tangle escolhido pela forte inversão; (ii) o extremo distinguido; (iii) a orientação das duas componentes; (iv) a parametrização dos quatro extremos. Sem esses dados, a reconstrução geométrica de \(ST^{-4}\) permanece indeterminada.
+
+**Estado:** limite documental demonstrado a partir do artigo de 2024; nenhuma nova identificação topológica foi alegada.
+
+Fonte: Kotelskiy–Watson–Zibrowius, *Thin Links and Conway Spheres*, §§5.1–5.3, §7.8, Tabela 1 e Figuras 13; DOI https://doi.org/10.1112/S0010437X24007152.

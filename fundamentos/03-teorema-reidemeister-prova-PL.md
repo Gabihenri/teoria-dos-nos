@@ -436,6 +436,33 @@ O lema também explica o caso sem tangência: se não houver parâmetro excepcio
 
 Não demonstramos ainda que a família geométrica induzida por **todo** movimento triangular de Tipo III satisfaz as hipóteses do lema. Em especial, falta construir a parametrização da passagem do triângulo que fixa os colares de fronteira e provar que uma perturbação genérica pode ser feita sem alterar as peças adjacentes. O lema não deve ser citado como se essa verificação já estivesse concluída.
 
+## 17. Modelo PL de Tipo III com colares fixos
+
+A parametrização anterior do evento RII foi útil para visualizar o nascimento de dois cruzamentos, mas seus segmentos junto aos extremos variavam com \(t\). Portanto, ela não satisfazia literalmente a hipótese de colares estacionários do lema da seção 16. Corrigimos isso aqui.
+
+### 17.1. Construção explícita
+
+No plano, tome o ramo fixo
+\[
+a=\{(x,0):-2\leq x\leq 2\}.
+\]
+Para cada \(t\in[-1,1]\), defina o ramo móvel \(b_t\) como a cadeia poligonal com vértices, nesta ordem,
+\[
+p_-=(-2,1),\quad r_-=(-1,1),\quad
+v_t=(0,-t),\quad r_+=(1,1),\quad p_+=(2,1).
+\]
+Os segmentos \([p_-,r_-]\) e \([r_+,p_+]\) são independentes de \(t\). Assim, a família é literalmente constante em colares dos dois extremos. Além disso, \(b_t\) não encontra a fronteira do retângulo \(Q=[-2,2]\times[-1,1]\) em pontos adicionais, se os colares forem tomados em torno dos segmentos extremos e a faixa de movimento for considerada no interior apropriado de \(Q\).
+
+Para \(t<0\), \(v_t\) está acima de \(a\), e \(b_t\) não cruza \(a\). Para \(t>0\), cada um dos segmentos \([r_-,v_t]\) e \([v_t,r_+]\) cruza \(a\) uma vez. Em \(t=0\), o vértice \(v_0\) está sobre \(a\). Portanto, ao atravessar \(t=0\), um par de cruzamentos aparece ou desaparece por uma passagem PL de vértice por aresta. Esse é o evento elementar PL correspondente a \(\Omega_2\).
+
+Levantemos \(a\) ao plano espacial \(z=1\) e \(b_t\) ao plano \(z=0\). Como as alturas são distintas, os ramos espaciais são disjuntos para todo \(t\); nos dois cruzamentos, quando existem, \(a\) passa sempre por cima de \(b_t\). A informação de sobre/baixo é, assim, coerente.
+
+### 17.2. O que o modelo prova — e o que não prova
+
+O modelo prova diretamente que existe uma realização PL do evento RII com colares estacionários e alturas controladas. Ele elimina a lacuna específica do exemplo anterior quanto à fixação dos extremos.
+
+Não prova, por si só, que a faixa obtida ao mover uma peça triangular de Tipo III possa ser identificada com este modelo por uma equivalência PL que preserve toda a fronteira da peça e as peças adjacentes. Essa identificação relativa continua sendo a obrigação geométrica pendente.
+
 ## 7. Referências
 
 - A. Kawauchi, *A Survey of Knot Theory*, Birkhäuser Verlag, Basel, Boston, Berlin, 1996, Appendix A, “The equivalence of several notions of ‘link equivalence’”, pp. 221–223, especialmente Theorems A.3 e A.4. DOI: [10.1007/978-3-0348-9227-8](https://doi.org/10.1007/978-3-0348-9227-8).

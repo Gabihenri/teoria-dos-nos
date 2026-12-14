@@ -109,3 +109,6 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Teste explícito de não trivialidade do twist em classes livres — 14/12/2026](testemunha-nao-trivialidade-twist-classes-livres-2026-12-14.md)
 
 - [Lema condicional de estabilização livre das curvas especiais — 14/12/2026](lema-condicional-estabilizacao-livre-curvas-especiais-2026-12-14.md)
+
+- [Estabilização geométrica de s_{2n}(0) pelo suporte do twist horizontal — 14/12/2026](estabilizacao-geometrica-s2n-twist-horizontal-2026-12-14.md)
+- [Correção do lema condicional de estabilização livre — 14/12/2026](lema-condicional-estabilizacao-livre-curvas-especiais-2026-12-14.md)

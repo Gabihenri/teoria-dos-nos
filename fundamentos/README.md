@@ -45,3 +45,5 @@ A prova suave e a prova PL são apresentadas como abordagens distintas. Nenhuma 
 - [Fundamentos XXIV — Classificação das curvas especiais e ação do Dehn twist](24-classificacao-curvas-especiais-sob-twist.md): usa a classificação publicada por tipo, inclinação, comprimento e bigraduação; identifica a classe geométrica após o twist e isola a pendência do deslocamento de graduação.
 
 - [Fundamentos XXV — Graduação das curvas especiais de inclinação zero](25-graduacao-especial-inclinacao-zero.md): registra a exceção do Lema 6.6 e por que ela não resolve o deslocamento sob o Dehn twist.
+
+- [Fundamentos XXVI — Correção: graduação de curvas especiais e alcance do Lema 6.6](26-correcao-graduacao-curvas-especiais.md): delimita o lema às curvas lineares e corrige inferências anteriores sobre a graduação de \(\mathbf s_{2n}(0)\).

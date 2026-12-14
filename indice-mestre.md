@@ -57,3 +57,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
   - [Fundamentos XVI — Critério de rigidez por multicurvas](fundamentos/16-criterio-rigidez-estabilizadores-multicurvas.md)
 
   - [Fundamentos XVII — Simetrias de ordem dois](fundamentos/17-simetrias-ordem-dois-estabilizadores.md)
+
+  - [Fundamentos XVIII — Estabilizadores parabólicos de multicurvas](fundamentos/18-estabilizadores-parabolicos-multicurvas.md)

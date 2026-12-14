@@ -178,3 +178,42 @@ Para arcos, há uma referência especialmente relevante: Cantarella, Fu, Kusner 
 - J. Cantarella, J. H. G. Fu, R. B. Kusner e J. M. Sullivan, “Ropelength criticality”, *Geometry & Topology* 18 (2014), 1973–2043. DOI: [10.2140/gt.2014.18.1973](https://doi.org/10.2140/gt.2014.18.1973). A seção 2 define reach para curvas com componentes arco e apresenta a caracterização por cones normais e raios de círculos tangentes.
 - J. Cantarella, X. F. Faber e C. A. Mullikin, “Upper bounds for ropelength as a function of crossing number”. A seção 2 expõe a fórmula de thickness em termos de curvatura e distância autocrítica, e sua relação com reach.
 - F. Federer, “Curvature measures”, *Transactions of the American Mathematical Society* 93 (1959), 418–491. DOI: [10.1090/S0002-9947-1959-011_FEATURE](https://doi.org/10.1090/S0002-9947-1959-0110078-1). Referência fundadora para conjuntos de alcance positivo; os dados bibliográficos/DOI devem ser conferidos antes da versão final.
+
+
+## 9. Corolário — extensão ambiente quando os colares são fixos
+
+A ressalva da Seção 5 pode ser resolvida sob as hipóteses já adotadas na proposição: a perturbação coincide com o arco original em colares dos dois extremos.
+
+**Corolário.** Nas hipóteses da Proposição da Seção 2, suponha que \(a\) e \(b\) coincidam em vizinhanças dos extremos (os colares fixos). Então existe uma isotopia ambiente
+\[
+H_t:B^3\longrightarrow B^3,\qquad H_0=\operatorname{id}_{B^3},
+\]
+tal que
+\[
+H_t|_{\partial B^3}=\operatorname{id}_{\partial B^3}
+\quad\text{e}\quad
+H_1(a([0,L]))=b([0,L]).
+\]
+A isotopia pode ser escolhida com suporte afastado dos colares fixos.
+
+**Demonstração.** A Seção 3 já construiu a isotopia de embeddings próprias
+\[
+a_t(s)=(1-t)a(s)+tb(s).
+\]
+Como \(a=b\) nos colares dos extremos, \(a_t=a\) nessas vizinhanças para todo \(t\).
+
+Escolha \(\delta>0\) de modo que \(a_t\) seja estacionária em \([0,\delta]\cup[L-\delta,L]\). Considere o subarco compacto central
+\[
+V=a([\delta/2,L-\delta/2]).
+\]
+Ele está contido no interior de \(B^3\), e a restrição de \(a_t\) a esse subarco é uma isotopia suave de embeddings cujo traço permanece em \(\operatorname{int}(B^3)\).
+
+Pelo teorema de extensão de isotopia de Hirsch (*Differential Topology*, Capítulo 8, §1, Teorema 1.3), uma isotopia de um subvariedade compacta cujo traço permanece no interior estende-se a uma isotopia ambiente com suporte compacto. Na construção do teorema, o campo vetorial ambiente estende o campo de velocidade ao longo do subarco. Como a velocidade é nula em vizinhanças das extremidades de \(V\), a extensão pode ser escolhida nula nessas vizinhanças; seu suporte fica no interior e afastado dos colares fixos.
+
+A isotopia ambiente resultante é a identidade perto de \(\partial B^3\), leva o trecho central inicial ao trecho central final e deixa os colares comuns fixos. Portanto leva o arco inteiro \(a([0,L])\) a \(b([0,L])\) e fixa pontualmente toda a fronteira de \(B^3\). \(\square\)
+
+**Precisão da conclusão.** O corolário não afirma que qualquer isotopia de arcos com extremos na fronteira admite extensão relativa. A extensão foi obtida porque a isotopia é estacionária em colares, permitindo reduzi-la a um subarco compacto inteiramente interior. Se os colares se moverem, ou se apenas os dois pontos extremos forem fixos sem controle local, será necessário outro enunciado relativo e uma nova verificação.
+
+### Referência para a extensão
+
+M. W. Hirsch, *Differential Topology*, Graduate Texts in Mathematics 33, Springer-Verlag, 1976, Capítulo 8, §1, Teorema 1.3, p. 180. O teorema afirma que uma isotopia de um subvariedade compacta que permanece no interior de uma variedade ambiente estende-se a uma difeotopia de suporte compacto. Texto consultado: [cópia digital do livro](https://virtualmath1.stanford.edu/~ralph/math215b/Hirsch.pdf), linhas correspondentes ao Teorema 1.3.

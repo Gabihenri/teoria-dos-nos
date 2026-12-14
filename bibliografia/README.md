@@ -9,6 +9,12 @@ Priorizar textos de referência, artigos originais dos invariantes e fontes que 
 - Adams, *The Knot Book* (AMS, edição/reimpressão de 2004) — introdução geométrica e diagramática.
 - Rolfsen, *Knots and Links* (1976) — referência clássica de teoria dos nós.
 - Lickorish, *An Introduction to Knot Theory* (Springer, 1997) — desenvolvimento sistemático.
-- P. S. Ozsváth, A. I. Stipsicz e Z. Szabó, *Grid Homology for Knots and Links*, Mathematical Surveys and Monographs, vol. 208, American Mathematical Society, Providence, 2015, 410 p. Appendix B, §B.1, “The Reidemeister Theorem”, pp. 367–370. ISBN 978-1-4704-1737-6. Fonte consultada para a demonstração suave via teoria de singularidades. [Página bibliográfica da AMS/Princeton](https://web.math.princeton.edu/~petero/GridHomologyBook.pdf).
+- P. S. Ozsváth, A. I. Stipsicz e Z. Szabó, *Grid Homology for Knots and Links*, Mathematical Surveys and Monographs, vol. 208, American Mathematical Society, Providence, 2015, 410 p. Appendix B, §B.1, “The Reidemeister Theorem”, pp. 367–370. ISBN 978-1-4704-1737-6. Fonte para a prova suave via teoria de singularidades. [Versão preliminar autorizada pelos autores](https://web.math.princeton.edu/~petero/GridHomologyBook.pdf).
+- A. Cattabriga e S. Francaviglia, *Knot Theory and Applications: Lecture Notes*, versão datada de 21 jun. 2022, §§2.2 e 2.4, especialmente Teoremas 2.2.9 e 2.4.1. Fonte para a abordagem PL por subdivisões, movimentos triangulares e análise dos seis casos locais. [PDF das notas](https://poisson.phc.dm.unipi.it/~camponovo/libri/knot.pdf).
+- T. Ciurca, K. Lau, A. Cahill e D. Leung, *Knot for Knovices*, Imperial College London, 17 jun. 2019, §§1.3 e 2.1. Fonte complementar para isotopias elementares poligonais e redução diagramática por subdivisão. [PDF](https://www.ma.imperial.ac.uk/~tc4117/assets/Knot_theory.pdf).
 
-As três primeiras entradas ainda exigem conferência bibliográfica detalhada antes de citações específicas. A referência de Ozsváth–Stipsicz–Szabó teve título, autores, série, volume, editora, ano e paginação conferidos; a prova foi lida na versão preliminar disponibilizada pelos autores.
+## Observações de auditoria
+
+A prova PL deste repositório usa Cattabriga–Francaviglia para a classificação dos seis casos da projeção de um movimento triangular. A equivalência entre ambient-isotopia PL e movimentos triangulares é enunciada nessa fonte como Teorema 2.2.9, mas sua prova é remetida a outra referência (Appendix A de [10]); portanto, essa dependência permanece explicitamente aberta neste estudo.
+
+As três primeiras entradas ainda exigem conferência bibliográfica detalhada antes de citações específicas. Não se afirma que a lista seja exaustiva.

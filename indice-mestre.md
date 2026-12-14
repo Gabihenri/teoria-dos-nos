@@ -69,3 +69,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
   - [Fundamentos XXII — Equivariância dos fechamentos e obstrução a simetria parabólica](fundamentos/22-equivariancia-fechamentos-twist-parabolico.md)
 
   - [Fundamentos XXIII — Convenções matriciais para a ação nas inclinações](fundamentos/23-convencoes-matriciais-acao-inclinacoes.md)
+
+  - [Fundamentos XXIV — Classificação das curvas especiais e ação do Dehn twist](fundamentos/24-classificacao-curvas-especiais-sob-twist.md)

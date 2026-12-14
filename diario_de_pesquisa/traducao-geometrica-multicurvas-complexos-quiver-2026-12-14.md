@@ -2494,3 +2494,58 @@ A próxima busca documental deve se concentrar na referência primária dos cál
 **Estado:** limite documental demonstrado a partir do artigo de 2024; nenhuma nova identificação topológica foi alegada.
 
 Fonte: Kotelskiy–Watson–Zibrowius, *Thin Links and Conway Spheres*, §§5.1–5.3, §7.8, Tabela 1 e Figuras 13; DOI https://doi.org/10.1112/S0010437X24007152.
+
+
+## 49. Recuperação efetiva de KWZ21a: diagramas, códigos de entrada e orientações
+
+### 49.1. Fonte primária localizada
+
+A referência [KWZ21a] da bibliografia de *Thin Links and Conway Spheres* aponta para a base pública kht++/examples/ThinLinksAndConwaySpheres, que contém páginas específicas para T_4_1 e T_b. As páginas exibem o diagrama SVG, a palavra/código de entrada do tangle, os dados de orientação e as saídas de multicurvas calculadas pelo kht++.
+
+- Índice: https://cbz20.raspberryip.com/code/khtpp/examples/ThinLinksAndConwaySpheres.html
+- T_4_1: https://cbz20.raspberryip.com/code/khtpp/examples/ThinLinksAndConwaySpheres/T_4_1.html
+- T_b: https://cbz20.raspberryip.com/code/khtpp/examples/ThinLinksAndConwaySpheres/T_b.html
+
+Isso corrige o limite documental enunciado na seção 48: não é verdade que a base não tenha diagrama para T_4_1. A página de T_4_1 inclui uma imagem SVG e a entrada
+\[
+\texttt{r1.y0.y2.l4.y3.y3.y2.y2.y2.u1.y1.y1.u0}
+\]
+seguida pelos dados \(\texttt{,1,0}\). A página de T_b inclui sua própria imagem SVG e
+\[
+\texttt{l1.r3.y2.x0.y2.y1.y1.y1.y2.y2.x0.u1.l2.x1.y3.y3.y2.y2.y2.x1.y3.y3.u4.u2}
+\]
+seguida por \(\texttt{,1,1}\).
+
+### 49.2. O que os campos de orientação significam
+
+A documentação do kht++ para a opção de orientação superior explica que o vetor de orientação é aplicado aos extremos superiores do tangle. A opção de exemplo r1 com orientação 1,1 adiciona uma cup no topo e produz dois extremos superiores orientados para cima. Portanto, os campos após a vírgula são dados de orientação dos extremos superiores, não rótulos de slopes nem uma descrição direta do puncture especial.
+
+Aplicação aos registros:
+- T_4_1: ,1,0;
+- T_b: ,1,1.
+
+A diferença é observável e deve ser preservada em qualquer reprodução. Não é possível, apenas com esses dois bits, identificar qual dos quatro extremos é o especial \(\ast\), nem deduzir a identificação dos arcos pontilhados.
+
+### 49.3. Saídas independentes do kht++
+
+Na página T_4_1, a saída \(\widetilde{\mathrm{Kh}}\) apresenta três componentes:
+\[
+r(4)\text{ em }\delta_{\mid}=5/2,\quad
+s_4(\infty)\text{ em }\delta_-=3,\quad
+s_4(\infty)\text{ em }\delta_-=4,
+\]
+com polinômios de Poincaré associados \(q^{84/5}\), \(q^{18}\) e \(q^{12}\), respectivamente. Isso confirma diretamente o suporte usado na Tabela 1.
+
+Na página T_b, a saída \(\widetilde{\mathrm{Kh}}\) enumera as componentes e seus dados de graduação. Os registros de c0 incluem componentes especiais em slope infinito, e componentes adicionais em slopes 15/4 e 4; os dados coincidem com a estrutura resumida na Tabela 2. As opções c0, c2, c3, c5, c7, c11 são variantes de apresentação/otimização do cálculo, não tangles diferentes. Não se deve somar suas listas como se fossem saídas independentes.
+
+### 49.4. Consequência para a reconstrução
+
+Agora dispomos dos diagramas de entrada e dos códigos de tangle efetivamente usados pelo cálculo. O próximo trabalho concreto é decodificar a convenção dos símbolos r_i,l_i,x_i,y_i,u_i na documentação do kht++, extrair a ordem dos quatro extremos e cruzamentos, e comparar os dois diagramas após a rotação física de \(\pi/2\). Só então será possível acompanhar o extremo especial e testar a identificação de fronteira.
+
+A matriz projetiva M_ef continua uma inferência de suporte. Os códigos de entrada, por si sós, ainda não demonstram ST^{-4} como a classe geométrica induzida pela rotação/colagem.
+
+### 49.5. Correção do registro anterior
+
+A seção 48 dizia que a fonte não fornecia um diagrama de T_4_1. A formulação correta é: o artigo de 2024 não o reproduz junto à entrada da Tabela 1, mas a base de dados [KWZ21a] contém uma página de T_4_1 com SVG e código de entrada. A seção 48 deve ser lida com esta correção documental.
+
+Fontes: KWZ21a, base kht++; documentação da opção de orientação do kht++; Kotelskiy–Watson–Zibrowius, *Thin Links and Conway Spheres*, Tabela 1 e §7.8.

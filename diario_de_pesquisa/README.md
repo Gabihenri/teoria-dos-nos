@@ -120,3 +120,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Revisão: graduação, morfismos e ação do twist — 14/12/2026](revisao-graduacao-e-morfismo-khovanov-twist-2026-12-14.md)
 
 - [Modelo algébrico explícito para s₂ e graduação simétrica — 14/12/2026](modelo-algebrico-s2-e-graduacao-simetrica-2026-12-14.md)
+
+- [Estabilizador geométrico de s₂ₙ e redução aos arcos — 14/12/2026](estabilizador-geometrico-s2-conjugacao-e-arcos-2026-12-14.md)

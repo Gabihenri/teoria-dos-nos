@@ -11,6 +11,7 @@
 ## Seções do repositório
 
 - [Fundamentos](fundamentos/README.md)
+  - [Fundamentos I — Nós, enlaces e equivalência](fundamentos/01-nos-enlaces-equivalencia.md)
 - [Bibliografia](bibliografia/README.md)
 - [Diário de pesquisa](diario_de_pesquisa/README.md)
 - [Problemas abertos](problemas_abertos/README.md)

@@ -25,6 +25,7 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa 60 — auditoria dos diagramas de T_{4_1} e T_b — 14/12/2026](etapa-60-auditoria-figuras-t4-1-tb-e-pontos-de-fronteira-2026-12-14.md)
 - [Etapa 61 — parametrização padrão e ação projetiva condicional — 14/12/2026](etapa-61-parametrizacao-padrao-e-acao-condicional-do-quarto-de-volta-2026-12-14.md)
 - [Etapa 62 — auditoria das entradas kht++ e das orientações de fronteira — 14/12/2026](etapa-62-auditoria-entradas-khtpp-e-orientacoes-de-fronteira-2026-12-14.md)
+- [Etapa 63 — limite da orientação superior e reconstrução Morse — 14/12/2026](etapa-63-limite-da-orientacao-superior-e-reconstrucao-morse-2026-12-14.md)
 - [Estabilidade local C1 de arcos próprios — 14/12/2026](estabilidade-C1-arcos-2026-12-14.md)
 - [Raio geométrico explícito de estabilidade — 14/12/2026](raio-geometrico-estabilidade-2026-12-14.md)
 - [Auditoria: reach, thickness e estabilidade de arcos — 14/12/2026](auditoria-reach-thickness-arcos-2026-12-14.md)

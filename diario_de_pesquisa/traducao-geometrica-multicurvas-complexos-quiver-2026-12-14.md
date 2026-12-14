@@ -1710,3 +1710,84 @@ Essa tradução preserva o conjunto de inclinações, o espaço de preenchimento
 **Classificação:** Lemas 4.20 e 6.10 e Teorema 6.16 — resultados publicados; fórmulas para \(3/5\) — especialização direta; valor absoluto de \(\delta_-(r_1(3/5))\) e dimensões em cada graduação — não determinados; equivalência combinatória para finura — consequência do Teorema 6.16, não reconstrução do complexo.
 
 Fonte primária: Kotelskiy, Watson e Zibrowius, *Thin Links and Conway Spheres*, Compositio Mathematica 160 (2024), pp. 1490 e 1503–1505, Lemas 4.20 e 6.10 e Teorema 6.16. https://doi.org/10.1112/S0010437X24007152.
+
+
+## 37. Algoritmo finito para a tradução \(\Phi\) e o teste de finura
+
+A prova do Teorema 6.16 fornece uma construção efetiva de \(\Phi\), não apenas uma afirmação abstrata de existência. Cada componente linear \(\gamma\) de uma multicurva Khovanov é substituída por uma linha
+\[
+c(\gamma)=(s,g,\varepsilon),
+\]
+onde \(s=s(\gamma)\), \(\varepsilon=0\) para componente racional e \(\varepsilon=1\) para especial, e
+\[
+g=
+\begin{cases}
+\delta_-(\gamma),&s\ne0,\\[1mm]
+\delta_-(\gamma)-\frac12,&s=0.
+\end{cases}
+\]
+A coleção finita dessas linhas é \(\Phi(\Gamma)\), com a convenção de multiconjunto/remoção de duplicatas especificada na passagem de \(\mathbb Z\) para \(\mathbb Z/2\).
+
+### 37.1. Cálculo da função de graduação entre linhas
+
+Fixamos a coordenada angular da inclinação \(s=p/q\), representada pelo vetor primitivo \((q,p)\):
+\[
+x(s)=\frac{1}{\pi}\arg(q+ip)\pmod 1,\qquad 0\le x(s)<1.
+\]
+Para uma linha \(c=(s,g,\varepsilon)\), escolhemos o levantamento
+\[
+\eta(c)=x(s)+g\in\mathbb R.
+\]
+A função combinatória do artigo pode então ser calculada por
+\[
+\kappa(c,d)=\lfloor\eta(d)-\eta(c)\rfloor.
+\]
+A coordenada \(\varepsilon\) não entra nessa fórmula; ela é usada separadamente para distinguir linhas racionais e especiais. A expressão é a realização pela função piso descrita no Remark 2.1, com a extensão pelo fator \(\{0,1\}\).
+
+A escolha de um representante angular diferente apenas desloca todos os levantamentos por uma constante inteira comum e não altera \(\kappa\).
+
+### 37.2. Teste de finura de dois conjuntos finitos
+
+Sejam \(C,D\) os conjuntos finitos de linhas associados a duas multicurvas. O teste reproduz a Definition 2.3:
+
+1. Para cada par \((c,d)\in C\times D\) com \(s(c)=s(d)\), exigir
+\[
+(\varepsilon(c),\varepsilon(d))\in\{(0,1),(1,0)\}.
+\]
+2. Para cada par com inclinações distintas, calcular \(\kappa(c,d)\).
+3. Exigir que todos esses valores sejam iguais a uma única constante \(n\in G\).
+
+Se as duas condições forem satisfeitas, o par é \(G\)-thin; caso contrário, não é. Para \(G=\mathbb Z/2\), os valores inteiros são reduzidos módulo 2 e devem ser tratadas as duplicatas conforme a convenção do artigo.
+
+### 37.3. Exemplo mínimo de verificação
+
+Considere uma linha racional de inclinação \(0\) e uma linha racional de inclinação \(3/5\), ambas com coordenada de graduação \(g=0\). Temos
+\[
+x(0)=0,\qquad x(3/5)=\frac{\arctan(3/5)}{\pi}\in(0,1/2).
+\]
+Logo,
+\[
+\kappa(c_0,c_{3/5})=0,\qquad
+\kappa(c_{3/5},c_0)=-1.
+\]
+A assimetria é exatamente a relação de simetria do artigo para inclinações distintas:
+\[
+\kappa(c,d)+\kappa(d,c)=-1.
+\]
+Para conjuntos unitários com inclinações distintas, o teste de finura é automaticamente satisfeito, pois há apenas um valor de \(\kappa\). Se as inclinações coincidirem, o teste depende dos tipos: racional–especial passa a condição de tipo; racional–racional e especial–especial não passam.
+
+### 37.4. Cálculo dos espaços de preenchimento
+
+Para um conjunto de linhas \(C\), o espaço \(\Theta_G(C)\) é calculado testando a linha racional padrão \((s,0,0)\) contra todas as linhas de \(C\), conforme a Definition 2.3. Como a função de graduação só muda ao atravessar uma inclinação de suporte, basta:
+- testar as inclinações de \(S_C\);
+- testar um representante racional em cada intervalo entre inclinações consecutivas de \(S_C\), na ordem cíclica de \(\mathbb QP^1\).
+
+O Teorema 2.9 garante que o resultado será vazio, um ponto, dois pontos ou um intervalo; no caso \(G=\mathbb Z/2\), dois pontos distintos não ocorrem. Esse teorema é uma validação estrutural do algoritmo.
+
+### 37.5. Limites e requisitos de entrada
+
+O procedimento é finito e exato uma vez conhecidos os dados \((s,\varepsilon,\delta_-)\) de cada componente. Ele **não** extrai esses dados diretamente de um diagrama arbitrário, nem reconstrói a curva imersa, seus sistemas locais ou o complexo diferencial. A etapa geométrica de identificação das componentes e das graduações absolutas continua necessária.
+
+**Classificação:** construção de \(\Phi\), fórmula piso, teste de finura e classificação dos espaços \(\Theta_G\) — consequências diretas das Definitions 2.1–2.3, Remark 2.1, Theorems 2.9 e 6.16 do artigo; algoritmo em etapas — formalização computacional própria dessas definições; exemplo \(0\) versus \(3/5\) — cálculo elementar. Não se reivindica novo teorema.
+
+Fonte primária: Kotelskiy, Watson e Zibrowius, *Thin Links and Conway Spheres*, Compositio Mathematica 160 (2024), §§2.1–2.2 e §6.3, especialmente Remark 2.1, Definition 2.3, Theorem 2.9 e Theorem 6.16. https://doi.org/10.1112/S0010437X24007152.

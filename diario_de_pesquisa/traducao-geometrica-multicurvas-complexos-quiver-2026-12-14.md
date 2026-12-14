@@ -1935,3 +1935,61 @@ O perfil distingue agora explicitamente single_point e two_points quando nenhum 
 ### 39.7. Restrição de coeficientes no diagnóstico
 
 O classificador só devolve two_points quando \(G=\mathbb Z\). Para \(G=\mathbb Z/2\), dois pontos isolados são marcados como diagnóstico incompatível (disconnected), em conformidade com a segunda afirmação do Teorema 2.9. Esse rótulo não é uma nova possibilidade para \(\Theta_{\mathbb Z/2}(C)\); sinaliza dados ou cálculo que precisam ser revistos.
+
+
+## 40. Teorema 2.14: certificado de colagem fina
+
+A consulta à versão publicada de *Thin Links and Conway Spheres*, §2.2, corrigiu e completou o critério de colagem que deve ser implementado. A formulação exata exige duas condições, não apenas cobertura por \(\Theta\).
+
+Se \(C,D\) são line sets não triviais e não são ambos excepcionais, então:
+\[
+(C,D)\text{ é }G\text{-thin}\iff
+\begin{cases}
+\Theta_G(C)\cup\Theta_G(D)=\mathbb QP^1,\\
+\text{para todo }s\in\partial\Theta_G(C)\cap\partial\Theta_G(D),\\
+\qquad C\text{ ou }D\text{ é }s\text{-racional}.
+\end{cases}
+\]
+Aqui, \(C\) é \(s\)-racional se todas as linhas de \(C\) com inclinação \(s\) são racionais (\(\varepsilon=0\)). Sob a hipótese de cobertura, o Lema 2.15 identifica
+\[
+S_C\cap S_D=\partial\Theta(C)\cap\partial\Theta(D).
+\]
+Logo, a verificação de fronteira só envolve inclinações que aparecem nos dois suportes.
+
+### 40.1. Excepcionalidade
+
+Pela Definition 2.12, \(C\) é excepcional exatamente quando:
+1. \(S_C\) contém exatamente dois slopes distintos \(s,s'\);
+2. \(C\) é \(s\)-consistente e \(s'\)-consistente;
+3. existem \(c,c'\in C\), um em cada fibra, tais que \(g(c,c')\ne0\) e \(g(c',c)\ne0\).
+
+Para \(G=\mathbb Z/2\), não existem conjuntos excepcionais. A implementação testa a definição literalmente; não infere excepcionalidade apenas pelo formato de \(\Theta(C)\).
+
+### 40.2. Algoritmo de certificação
+
+O módulo thin_multicurves.py agora contém:
+- is_s_rational(C, s);
+- is_trivial(C, group);
+- is_exceptional(C, group);
+- theta_boundary(C, group);
+- thin_gluing_certificate(C, D, group).
+
+A cobertura é decidida por uma decomposição celular finita da reta projetiva: união dos suportes de \(C,D\), teste em cada ponto de suporte e uma amostra racional exata em cada arco aberto complementar. Para suporte unido unitário, o algoritmo verifica também o complemento do único ponto, em vez de tratar o ponto como se delimitasse um arco degenerado.
+
+A fronteira é calculada comparando, em cada slope de suporte, a pertinência do próprio ponto com a pertinência dos dois arcos adjacentes. No suporte unitário, os casos \(\{s\}\) e \(\mathbb QP^1\setminus\{s\}\) têm fronteira \(\{s\}\), enquanto o conjunto vazio e a reta projetiva inteira têm fronteira vazia.
+
+O certificado aplica o Teorema 2.14 somente quando ambos os line sets são não triviais e não são simultaneamente excepcionais. Fora dessas hipóteses, usa o teste direto da Definition 2.3 e marca explicitamente que o teorema não foi aplicado. Nos casos em que o teorema se aplica, o resultado é comparado ao teste direto, fornecendo um controle interno da implementação.
+
+### 40.3. Verificação exploratória
+
+Foi feita uma verificação independente da lógica do certificado, reproduzindo as operações combinatórias em Python e comparando a previsão do Teorema 2.14 com a Definition 2.3 em 40.000 pares aleatórios de line sets finitos, distribuídos igualmente entre \(G=\mathbb Z\) e \(G=\mathbb Z/2\). Não apareceu discrepância nos casos em que o teorema era aplicável.
+
+Essa experiência é um teste de consistência computacional, não uma prova do Teorema 2.14 nem substitui a execução da suíte versionada do repositório. Os testes unitários específicos foram adicionados ao arquivo de testes, mas ainda não foram executados pelo GitHub Actions.
+
+### 40.4. Limite essencial
+
+O Exemplo 2.17 do artigo mostra por que a hipótese “não ambos excepcionais” não pode ser simplesmente apagada. Para dois line sets excepcionais, a cobertura dos espaços \(\Theta\) pode não decidir a finura; o artigo fornece um exemplo em que a finura depende da igualdade de dois parâmetros de graduação. Por isso, o nosso certificado recua para a Definition 2.3 quando ambos são excepcionais, em vez de extrapolar o teorema.
+
+**Classificação:** Teorema 2.14, Definition 2.12, Lema 2.15 e Exemplo 2.17 — resultados publicados; funções de certificação — implementação derivada das definições; varredura aleatória — evidência computacional exploratória, sem força de prova.
+
+Fonte primária: Kotelskiy, Watson e Zibrowius, *Thin Links and Conway Spheres*, Compositio Mathematica 160 (2024), §2.2, pp. 1476–1479, DOI: https://doi.org/10.1112/S0010437X24007152.

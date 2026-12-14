@@ -170,3 +170,73 @@ A palavra depende da orientação escolhida para percorrer o segmento; inverter 
 **Resultado desta etapa:** para a subclasse racional não axial, obtivemos uma codificação finita e explícita da sequência de geradores, invariante por transformação de deck. A determinação dos diferenciais continua sendo um problema separado.
 
 Fonte: Lewark–Zibrowius, §6.3, Definition 6.5, p. 281. A fórmula de contagem e a palavra \(V/H\) são deduções próprias a partir da definição e da identificação das retas de levantamento.
+
+
+## 9. Lema de contagem e palavra de tipos para uma curva racional
+
+Fixe a normalização do recobrimento em que o segmento levantado liga dois pontos da rede cuja diferença é o vetor primitivo \((q,p)\), com \(\gcd(|p|,|q|)=1\). Parametrize-o por
+\[
+\lambda(t)=(qt,pt),\qquad 0\le t\le1.
+\]
+As retas verticais inteiras representam o arco esquerdo (tipo \(\bullet\)); as horizontais inteiras representam o arco superior (tipo \(\circ\)). Os extremos são punctures e não são contados como interseções interiores.
+
+Defina
+\[
+V(q)=
+\begin{cases}|q|-1,&q\ne0,\\0,&q=0,\end{cases}
+\qquad
+H(p)=
+\begin{cases}|p|-1,&p\ne0,\\0,&p=0.\end{cases}
+\]
+
+**Lema.** O número de interseções interiores com a família vertical é \(V(q)\), e com a família horizontal é \(H(p)\). Como \(\gcd(|p|,|q|)=1\), não há interseção interior simultânea com uma vertical e uma horizontal. Logo
+\[
+N(p,q)=V(q)+H(p).
+\]
+Em particular, se \(pq\ne0\),
+\[
+N(p,q)=|p|+|q|-2.
+\]
+Nos casos axiais primitivos \((p,q)=(0,\pm1)\) ou \((\pm1,0)\), \(N=0\).
+
+**Demonstração.** Uma interseção vertical interior satisfaz \(qt=j\), com \(j\) inteiro estritamente entre \(0\) e \(q\), ou entre \(q\) e \(0\) se \(q<0\). Há \(|q|-1\) tais inteiros quando \(q\ne0\). Analogamente, as interseções horizontais satisfazem \(pt=k\), e há \(|p|-1\) quando \(p\ne0\). Se um encontro fosse simultaneamente vertical e horizontal, teríamos \(t=j/q=k/p\), isto é, \(pj=qk\). Como \(p,q\) são coprimos, um encontro interior implicaria que \(q\mid j\) e \(p\mid k\), impossível para \(0<|j|<|q|\), \(0<|k|<|p|\). Portanto, os conjuntos são disjuntos e as contagens somam. \(\square\)
+
+### Palavra ordenada de tipos
+
+Para \(p,q\ne0\), os tempos de encontro são:
+\[
+t_j^{(V)}=\frac{j}{|q|},\quad j=1,\ldots,|q|-1
+\qquad(\text{tipo }\bullet),
+\]
+\[
+t_k^{(H)}=\frac{k}{|p|},\quad k=1,\ldots,|p|-1
+\qquad(\text{tipo }\circ).
+\]
+Ordenando a união desses tempos, obtemos a palavra de tipos ao longo do segmento. A coprimalidade garante que não há empates. Para segmentos orientados no sentido contrário, a palavra é lida na ordem inversa.
+
+Exemplos:
+- \((p,q)=(2,3)\): tempos \(1/3,1/2,2/3\), palavra \(\bullet\circ\bullet\);
+- \((p,q)=(3,5)\): tempos \(1/5,1/3,2/5,3/5,2/3,4/5\), palavra \(\bullet\circ\bullet\bullet\circ\bullet\);
+- \((p,q)=(-2,3)\): a mesma palavra de tipos para a orientação parametrizada \(\lambda(t)=(3t,-2t)\), embora a inclinação assinada seja diferente.
+
+**Observação importante.** A palavra de tipos e a contagem dependem de \((|p|,|q|)\), não dos sinais de \(p,q\). Portanto, não podem, sozinhas, determinar todos os rótulos e direções dos diferenciais: a inclinação assinada, a orientação do segmento, o posicionamento do quiver e a classe de homotopia relativa continuam necessários. Isso impede inferir \(D\), \(S\), \(S^2\) ou a orientação das setas apenas da palavra \(\circ/\bullet\).
+
+### Algoritmo exato para a palavra
+
+1. Gere os pares \((j/|q|,\bullet)\), \(j=1,\ldots,|q|-1\), quando \(q\ne0\).
+2. Gere os pares \((k/|p|,\circ)\), \(k=1,\ldots,|p|-1\), quando \(p\ne0\).
+3. Ordene por primeiro componente crescente.
+4. Leia o segundo componente nessa ordem; inverta a lista se a orientação do segmento for invertida.
+
+O algoritmo é finito, determinístico e exato (comparação de racionais). Ele calcula somente o conjunto de geradores tipados; ainda não calcula os diferenciais do complexo.
+
+## 10. O que falta para obter os rótulos das setas
+
+Entre dois encontros consecutivos, o segmento levantado atravessa uma região do plano sem cruzar as linhas inteiras verticais ou horizontais. A sequência de regiões atravessadas registra informação geométrica adicional, mas ainda não é, por si só, um caminho no quiver: é preciso explicitar o embedding do quiver na superfície e a regra que associa ao subarco o caminho homotópico único referido pelos autores.
+
+Em particular, não se deve identificar automaticamente:
+- cruzamento vertical com uma letra \(D\) ou \(S\);
+- cruzamento horizontal com uma letra \(D\) ou \(S\);
+- inclinação positiva/negativa com orientação direta/inversa de uma seta.
+
+A tradução precisa depende do caminho no quiver embutido, não apenas da palavra de tipos. O próximo trabalho será reconstruir o embedding e calcular essa associação em exemplos racionais pequenos, confrontando cada resultado com o atlas kht++ ou com os complexos explicitamente publicados.

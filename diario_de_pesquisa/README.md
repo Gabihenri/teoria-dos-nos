@@ -48,6 +48,7 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa 83 — Auditoria de Arcs::rotate no kht++ — 14/12/2026](etapa-83-auditoria-do-rotate-no-khtpp-e-nao-equivalencia-com-pi-2-2026-12-14.md)
 - [Etapa 84 — Parametrização apontada e critério para a ação da rotação — 14/12/2026](etapa-84-parametrizacao-apontada-e-criterio-para-acao-da-rotacao-2026-12-14.md)
 - [Etapa 85 — Identificação do puncture especial e permutação condicional — 14/12/2026](etapa-85-identificacao-do-puncture-especial-e-permutacao-condicional-2026-12-14.md)
+- [Etapa 86 — Distinção entre equivariância geral e coordenadas de slope — 14/12/2026](etapa-86-distincao-entre-equivariancia-geral-e-coordenadas-de-slope-2026-12-14.md)
 - [Estabilidade local C1 de arcos próprios — 14/12/2026](estabilidade-C1-arcos-2026-12-14.md)
 - [Raio geométrico explícito de estabilidade — 14/12/2026](raio-geometrico-estabilidade-2026-12-14.md)
 - [Auditoria: reach, thickness e estabilidade de arcos — 14/12/2026](auditoria-reach-thickness-arcos-2026-12-14.md)

@@ -150,6 +150,32 @@ class ThinMulticurveTests(unittest.TestCase):
                                     msg=(group, C, D, certificate))
 
 
+
+    def test_pretzel_2_minus3_published_khovanov_multicurve(self):
+        module = __import__("thin_multicurves")
+        # Table 1, Thin Links and Conway Spheres:
+        # special slope infinity and rational slope -2, both delta_- = -1.
+        pretzel = [Line("inf", -1, 1), Line("-2", -1, 0)]
+        profile = theta_profile(pretzel)
+        self.assertEqual(profile["kind"], "interval")
+        self.assertEqual(profile["point_membership"], {"-2": False, "inf": True})
+        self.assertEqual(
+            [(gap["start"], gap["end"], gap["included"])
+             for gap in profile["gaps"]],
+            [("inf", "-2", False), ("-2", "inf", True)],
+        )
+        self.assertEqual(module.theta_boundary(pretzel), {"-2", "inf"})
+        self.assertFalse(module.is_exceptional(pretzel))
+
+        # The rational 0-filling is in the published interval (-2, infinity].
+        rational_zero = [Line("0", 0, 0)]
+        self.assertTrue(theta_contains(pretzel, "0"))
+        certificate = module.thin_gluing_certificate(rational_zero, pretzel)
+        self.assertTrue(certificate["theorem_applicable"])
+        self.assertTrue(certificate["theta_union_covers"])
+        self.assertTrue(certificate["thin"])
+        self.assertTrue(certificate["cross_check"])
+
     def test_published_example_217_exceptional_fallback(self):
         # The two sets are exceptional; direct Definition 2.3 decides them.
         C = [Line("0", 0, 0), Line("inf", 1, 1)]

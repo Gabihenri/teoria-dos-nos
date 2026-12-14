@@ -2549,3 +2549,56 @@ A matriz projetiva M_ef continua uma inferência de suporte. Os códigos de entr
 A seção 48 dizia que a fonte não fornecia um diagrama de T_4_1. A formulação correta é: o artigo de 2024 não o reproduz junto à entrada da Tabela 1, mas a base de dados [KWZ21a] contém uma página de T_4_1 com SVG e código de entrada. A seção 48 deve ser lida com esta correção documental.
 
 Fontes: KWZ21a, base kht++; documentação da opção de orientação do kht++; Kotelskiy–Watson–Zibrowius, *Thin Links and Conway Spheres*, Tabela 1 e §7.8.
+
+
+## 50. Gramática dos códigos kht++ e distinção entre soma computacional e soma de §7.8
+
+### 50.1. Gramática documentada
+
+A documentação oficial de entrada do kht++ define a apresentação Morse do tangle como uma sequência de fatias elementares, em ordem de cima para baixo. Cada fatia é codificada por uma letra e um índice:
+- x_i: cruzamento, com o ramo superior vindo do canto superior esquerdo;
+- y_i: cruzamento, com o ramo superior vindo do canto superior direito;
+- l_i: cap orientado à esquerda;
+- r_i: cap orientado à direita;
+- u_i: cup.
+
+O índice i é o índice da haste à esquerda na fatia, contado da esquerda e começando em zero. Os códigos são separados por pontos. A linha após a vírgula registra as orientações dos extremos superiores, da esquerda para a direita, com 1 para cima e 0 para baixo.
+
+Fonte documental: https://cbz20.raspberryip.com/code/khtpp/docs/Input.html
+
+### 50.2. Aplicação aos códigos de T41 e Tb
+
+A entrada de T41 é
+\[
+r_1\,y_0\,y_2\,l_4\,y_3\,y_3\,y_2\,y_2\,y_2\,u_1\,y_1\,y_1\,u_0,
+\]
+com vetor de orientação superior (1,0).
+
+A entrada de Tb é
+\[
+l_1\,r_3\,y_2\,x_0\,y_2\,y_1\,y_1\,y_1\,y_2\,y_2\,x_0\,u_1\,l_2\,x_1\,y_3\,y_3\,y_2\,y_2\,y_2\,x_1\,y_3\,y_3\,u_4\,u_2,
+\]
+com vetor de orientação superior (1,1).
+
+A leitura das palavras mostra que são apresentações Morse distintas; não é lícito identificar a segunda como uma simples rotação textual da primeira. Para estabelecer equivalência geométrica ou a identificação de fronteira, ainda precisamos reconstruir as curvas e os extremos da apresentação, respeitando a convenção de fatias.
+
+### 50.3. Cuidado com o comando --sum
+
+A documentação da opção --sum <s1>:<s2> diz explicitamente que ela calcula a soma de dois Conway tangles obtida empilhando o primeiro sobre o segundo. A opção recebe arquivos de curvas previamente calculadas e aplica a operação de colagem correspondente a esse empilhamento.
+
+Isso não é, sem uma identificação adicional, a operação específica de §7.8 que descreve Tb como soma de duas cópias de T41, com uma delas girada por π/2. Logo, não podemos usar a semântica de --sum para afirmar que o programa aplicou exatamente a rotação descrita no artigo. Tampouco podemos inferir a matriz ST^{-4} apenas do nome da operação.
+
+Fonte documental: https://cbz20.raspberryip.com/code/khtpp/docs/main_8cpp.html
+
+### 50.4. Consequência metodológica
+
+A gramática agora está decodificada, mas a correspondência geométrica dos quatro extremos ainda não. O próximo cálculo deve:
+1. reconstruir os diagramas de T41 e Tb a partir das fatias;
+2. identificar a ordem dos extremos nas duas apresentações;
+3. determinar a bijeção de fronteira compatível com a rotação de π/2;
+4. acompanhar o extremo especial e os dois arcos parametrizantes;
+5. só então calcular a ação em slopes e compará-la com x ↦ 4 − 1/x.
+
+Estado: gramática documentada e códigos transcritos; identificação pontuada e matriz geométrica permanecem em aberto.
+
+Fontes: documentação kht++, Input e main.cpp; Kotelskiy–Watson–Zibrowius, §7.8.

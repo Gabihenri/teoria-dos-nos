@@ -926,3 +926,69 @@ A Figura 13d de *Thin Links and Conway Spheres* deve agora ser usada como refer�
 **Classificação:** distinção pontos marcados/quadrados marcados — afirmada explicitamente pelos autores; validade dos extremos inteiros de \(\lambda\) como não especiais — compatível com essa convenção; correspondência exata entre as coordenadas duplicadas anteriores e os quadrados marcados — pendente; caminhos de retração e rótulos dos sete diferenciais — pendentes.
 
 Fonte: A. Kotelskiy, L. Watson e C. Zibrowius, *Thin Links and Conway Spheres*, arXiv:2105.06308v3, seção 5.3, linhas relativas à cobertura \(\mathbb R^2\setminus\mathbb Z^2\), e seção 6.1, p. 30, especialmente a descrição da Figura 13d. https://arxiv.org/abs/2105.06308.
+
+
+## 22. Regra local de retração e rótulo dos diferenciais: leitura da Figura 16
+
+A seção 6.1 de *Thin Links and Conway Spheres* fornece uma regra operacional explícita para ler componentes do diferencial a partir de segmentos de curvas no recobrimento. A Figura 16(a) mostra segmentos básicos \(\widetilde\psi_i\) contidos em uma única face do tipo \(S\); para faces do tipo \(D\), somente os segmentos com índice \(i\) par são relevantes.
+
+Se
+\[
+\partial\widetilde\psi_i=\widetilde x'_i-\widetilde x_i,
+\]
+há um domínio de conexão único \(\varphi_i\) de \(\widetilde x_i\) a \(\widetilde x'_i\) que evita o puncture da face. O número de cantos convexos desse domínio é \(i+2\), portanto sua medida de Euler é
+\[
+e(\varphi_i)=\frac12-\frac i4.
+\]
+A componente do diferencial correspondente ao segmento é rotulada por
+\[
+a_i=
+\begin{cases}
+S^i,&\text{se a face é do tipo }S,\\
+D^{i/2},&\text{se a face é do tipo }D.
+\end{cases}
+\]
+Assim, \(\delta(a_i)=-i/2\), e a convenção de graduação usada nessa seção dá
+\[
+\delta(x'_i)-\delta(x_i)
+=-1-\delta(a_i)
+=-1+\frac i2
+=-2e(\varphi_i).
+\]
+
+A Figura 16(b) fornece a regra para pareamentos de duas curvas: o diferencial associado a um ponto de interseção é lido escolhendo os geradores nas duas curvas conectados por um caminho que vira à direita no ponto de interseção. A retração desse caminho à fronteira da face determina o rótulo \(S^i\) ou \(D^{i/2}\), sendo \(i\) o número de cantos. O domínio correspondente tem \(i+3\) cantos convexos e multiplicidade \(+1\), logo
+\[
+e(\varphi)=\frac{1-i}{4}.
+\]
+
+### 22.1. Convenção de orientação
+
+A seção 6.1 fixa o campo normal das superfícies pela regra da mão direita apontando para fora da página. A fronteira de uma região de multiplicidade \(1\) no plano é, portanto, orientada no sentido anti-horário. Os autores observam que isso é oposto à convenção usada na seção 4 do mesmo artigo e produz sinais diferentes. Não se deve transportar fórmulas de orientação da seção 4 para a seção 6 sem converter a convenção.
+
+### 22.2. O que a Figura 16 permite e o que ainda não permite
+
+A Figura 16 e sua prova fornecem:
+- unicidade do domínio de conexão que evita o puncture da face para os segmentos básicos;
+- contagem de cantos convexos;
+- fórmula da medida de Euler;
+- correspondência entre tipo de face e potência de \(S\) ou \(D\);
+- regra de escolha do caminho que vira à direita para ler um diferencial.
+
+Ainda não fornecem, por si sós, a lista dos sete caminhos da curva \(3/5\). Para isso, precisamos localizar cada subarco na decomposição em faces do modelo da Figura 13(d), respeitando a parametrização e a posição dos punctures quadrados. A contagem de cruzamentos da seção 18 não basta para essa localização.
+
+### 22.3. Aplicação planejada à curva \(3/5\)
+
+Para cada subarco \(\alpha_j\) da seção 18, o cálculo futuro deverá registrar, nesta ordem:
+1. face atravessada e tipo \(S\) ou \(D\);
+2. levantamento e extremidades dos geradores;
+3. caminho que vira à direita no encontro relevante;
+4. retração do caminho à fronteira da face;
+5. número \(i\) de cantos;
+6. rótulo \(S^i\) ou \(D^{i/2}\);
+7. verificação da graduação e das relações da álgebra \(\mathcal B\).
+
+Nenhum rótulo foi atribuído aos sete subarcos nesta seção, pois a identificação geométrica entre a curva afim previamente escolhida e a decomposição em faces ainda não foi construída.
+
+**Classificação:** regra local e fórmulas — publicadas e transcritas da demonstração de KWZ; aplicação à curva \(3/5\) — pendente; atribuição de rótulos individuais — não realizada.
+
+Fonte primária: Kotelskiy–Watson–Zibrowius, *Thin Links and Conway Spheres*, Compositio Math. 160 (2024), pp. 1501–1502, Figura 16 e prova dos resultados 6.1–6.4. https://doi.org/10.1112/S0010437X24007152.

@@ -71,3 +71,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
   - [Fundamentos XXIII — Convenções matriciais para a ação nas inclinações](fundamentos/23-convencoes-matriciais-acao-inclinacoes.md)
 
   - [Fundamentos XXIV — Classificação das curvas especiais e ação do Dehn twist](fundamentos/24-classificacao-curvas-especiais-sob-twist.md)
+
+  - [Fundamentos XXV — Graduação das curvas especiais de inclinação zero](fundamentos/25-graduacao-especial-inclinacao-zero.md)

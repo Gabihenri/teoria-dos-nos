@@ -110,3 +110,14 @@ Ainda não é legítimo concluir que o artigo está errado: precisamos verificar
 2. Confrontar a cadeia exata do atlas com a fórmula do Exemplo 5.1 e com a Figura 12(c), sem atribuir ainda (ullet/circ) a `⬮/`⬯.
 3. Verificar se o texto do Exemplo 5.3 conta interseções da curva azul após alguma isotopia ou simplificação que altere a parametrização; isotopia não pode alterar o número mínimo geométrico de interseções sem que se esclareça qual curva/representante está sendo contado.
 4. Só depois determinar se a divergência é erro de leitura, diferença de representantes, normalização, ou inconsistência tipográfica publicada.
+
+
+## 10. Recontagem final dos tipos: corrigir a discrepância 5+4
+
+A inspeção ampliada da página 270 (PDF, página 29) mostra que a sequência de objetos na fórmula do Exemplo 5.1 tem **seis símbolos de um tipo e três do outro**, não cinco e quatro. A contagem que havia sido registrada anteriormente como 5+4 estava errada.
+
+A saída do atlas de (kht++), linha 19 da página específica de (T_a), também contém nove idempotentes: seis ocorrências de `⬮` e três de `⬯`. Portanto, a multiplicidade não ordenada coincide: 6+3 em ambas as fontes. A alegada discrepância numérica 5+4 versus 3+6 está encerrada como erro de transcrição/leitura nossa.
+
+Resta uma questão mais estreita: qual glifo do atlas corresponde ao vértice (ullet) e qual corresponde ao vértice (circ) da figura do artigo? A documentação de saída explica que `⬮` e `⬯` são os dois idempotentes e como (D) e (S) atuam entre eles, mas não estabelece explicitamente, nessa página, a identificação nominal com os símbolos tipográficos do artigo. O texto do Exemplo 5.3 associa três encontros ao arco esquerdo ((ullet)) e seis ao arco superior ((circ)); a cadeia impressa parece ter seis (ullet) e três (circ). Não atribuir equivalência entre glifos sem cotejo das convenções de desenho.
+
+**Estado corrigido:** não há divergência no número total de geradores nem nas multiplicidades não ordenadas 6+3. A pendência é a correspondência tipológica entre as duas notações e a leitura precisa da cadeia/figura, não uma discrepância 5+4 versus 3+6.

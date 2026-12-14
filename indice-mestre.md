@@ -95,3 +95,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
   - [Fundamentos XXXV — Lei de comparação transversal para o twist parabólico](fundamentos/35-lei-de-comparacao-transversal-e-twist.md)
 
   - [Fundamentos XXXVI — Twist da curva teste vertical](fundamentos/36-twist-curva-teste-vertical.md)
+
+  - [Fundamentos XXXVII — Comparação racional/especial sob o twist](fundamentos/37-comparacao-racional-especial-twist-estabilizador.md)

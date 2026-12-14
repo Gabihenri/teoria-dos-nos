@@ -1602,3 +1602,53 @@ O último exemplo mostra que a dimensão Floer distingue o comprimento, mas não
 **Classificação:** fórmula geral — resultado publicado (Lemma 2.10); classificação \(r_n,s_{2n}\) por tipo, inclinação e comprimento — resultado publicado (Theorem 2.5 na exposição de *Cosmetic Operations and Khovanov Multicurves*, que remete ao Theorem 6.5 da classificação original); tabela — cálculo aritmético próprio; interpretação de igualdade de comprimento — consequência direta, sem alegação de que dimensão classifique curvas.
 
 Fontes: https://pmc.ncbi.nlm.nih.gov/articles/PMC11139753/ (Definitions 2.9, Observation 2.11, Lemma 2.10 e Theorem 2.5); https://doi.org/10.1007/s00208-023-02697-5.
+
+
+## 35. Caso de inclinações iguais: classificação publicada por tipo e suporte em \(\delta\)
+
+A lacuna deixada pelo determinante nulo tem uma resposta estrutural explícita em Kotelskiy–Watson–Zibrowius, *Thin Links and Conway Spheres*, Lemma 6.10 (Compositio Mathematica 160 (2024), p. 1503).
+
+### 35.1. Enunciado
+
+Sejam \(\gamma,\gamma'\) duas curvas lineares em \(S^2_{4,*}\), ambas com sistemas locais, e com a mesma inclinação \(s\in\mathbb QP^1\). Então:
+
+1. Se uma é racional e a outra especial, \(\operatorname{HF}(\gamma,\gamma')=0\).
+2. Se ambas são racionais ou ambas especiais, \(\operatorname{HF}(\gamma,\gamma')\neq0\).
+3. No segundo caso, o Floer é suportado em exatamente duas graduações \(\delta\) consecutivas:
+\[
+\delta(\gamma,\gamma'),\qquad
+\delta(\gamma,\gamma')-1.
+\]
+
+O artigo afirma que curvas da mesma inclinação e do mesmo tipo intersectam não trivialmente; a prova do suporte em duas graduações é reduzida à prova do Lema 4.20 para duas curvas especiais.
+
+### 35.2. Consequência para o determinante
+
+Quando as inclinações coincidem,
+\[
+\Delta(s,s)=0.
+\]
+Isso não significa que o Floer seja zero. A fórmula do Lema 2.10 de *Cosmetic Operations and Khovanov Multicurves* foi enunciada apenas para inclinações distintas. No caso coincidente, a classificação correta é a do Lema 6.10 acima:
+- tipo misto (racional/especial): Floer nulo;
+- mesmo tipo: Floer não nulo, com suporte em duas graduações consecutivas.
+
+Logo, o determinante mede a interseção transversal no regime de inclinações distintas, mas não é um invariante completo para o regime de inclinações iguais.
+
+### 35.3. O que permanece indeterminado
+
+O Lema 6.10 não fornece, por si só, uma fórmula numérica universal para a dimensão total de \(\operatorname{HF}(\gamma,\gamma')\), nem permite ignorar os sistemas locais e as graduações absolutas. Portanto, não afirmamos que o Floer seja sempre bidimensional: “suportado em duas graduações” significa que os grupos não nulos aparecem nessas duas posições, sem fixar suas dimensões.
+
+Também não substituímos a hipótese geométrica por uma simples distância entre representantes paralelos. A classificação é feita para curvas lineares com sistemas locais no modelo da esfera quatro-puncturada, não por um parâmetro euclidiano de deslocamento arbitrário.
+
+### 35.4. Teste conceitual
+
+Para inclinação \(3/5\):
+- \(r_1(3/5)\) contra outra curva racional linear de inclinação \(3/5\): Floer não nulo, suportado em duas graduações consecutivas;
+- \(r_1(3/5)\) contra uma curva especial linear de inclinação \(3/5\): Floer nulo;
+- \(r_1(3/5)\) contra curva de inclinação \(0\): o Lema 2.10 continua aplicável e dá dimensão 3.
+
+A primeira afirmação não determina a dimensão total; a segunda e a terceira são afirmações distintas e não devem ser confundidas.
+
+**Classificação:** resultado publicado — Lemma 6.10 de *Thin Links and Conway Spheres*; comparação com \(\Delta=0\) — consequência aritmética; ausência de fórmula universal de dimensão no enunciado — limite explícito do resultado citado. Nenhuma conjectura nova é reivindicada.
+
+Fonte primária: A. Kotelskiy, L. Watson e C. Zibrowius, *Thin Links and Conway Spheres*, Compositio Mathematica 160 (2024), 1467–1524, Lemma 6.10, p. 1503. https://doi.org/10.1112/S0010437X24007152.

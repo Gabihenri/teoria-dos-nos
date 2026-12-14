@@ -73,3 +73,5 @@ A prova suave e a prova PL são apresentadas como abordagens distintas. Nenhuma 
 - [Fundamentos XXXVIII — Identificação matricial do twist horizontal](38-identificacao-matricial-twist-horizontal.md): identifica (D=M_2) na parametrização da Definição 2.4 e separa o sinal do gerador da questão de invariância.
 
 - [Fundamentos XXXIX — Ação módulo 2 do twist](39-acao-mod2-e-punctures-especiais.md): prova que (Dequiv Ipmod 2), preservando as classes de paridade dos punctures na cobertura.
+
+- [Fundamentos XL — Leitura combinatória da Figura 5(d)](40-leitura-combinatoria-figura5d-curva-especial.md): registra a estrutura em blocos da curva especial e o diagnóstico da ação linear de (D).

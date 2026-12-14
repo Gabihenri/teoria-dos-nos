@@ -3,5 +3,5 @@
 Registro cronológico de decisões, leituras, definições, experimentos, conjecturas e resultados. Cada entrada deve ser datada e distinguir claramente o que foi demonstrado do que permanece como hipótese ou evidência computacional.
 
 - [Abertura do estudo — 13/12/2026](abertura-2026-12-13.md)
-
 - [Primeiro desenvolvimento conceitual — 13/12/2026](desenvolvimento-2026-12-13.md)
+- [Desenvolvimento: teorema de Reidemeister, caso suave — 14/12/2026](desenvolvimento-reidemeister-2026-12-14.md)

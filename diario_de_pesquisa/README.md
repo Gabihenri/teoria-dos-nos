@@ -49,3 +49,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Ação do Dehn twist sobre componentes especiais — 14/12/2026](acao-dehn-twist-componentes-especiais-2026-12-14.md)
 
 - [Componentes especiais e fechamentos racionais — 14/12/2026](componentes-especiais-fechamentos-racionais-2026-12-14.md)
+
+- [Equivariância dos fechamentos e twist parabólico — 14/12/2026](equivariancia-fechamentos-twist-parabolico-2026-12-14.md)

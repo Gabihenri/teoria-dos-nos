@@ -1399,3 +1399,51 @@ Não há base suficiente, apenas pelas imagens esquemáticas, para declarar uma 
 **Classificação:** incidência dos arcos nos vértices dos quadrados — publicada e confirmada; padrão de blocos de \(\widetilde r_n(0)\) — publicado e confirmado; grafo periódico \(G_{\mathrm{par}}\) — formalização nossa, ainda sem coordenatização certificada; interseções, ordem dos geradores e rótulos do diferencial para \(Q_{3/5}\) — pendentes.
 
 Fontes: Kotelskiy–Watson–Zibrowius, *Thin Links and Conway Spheres*, Figura 13 e texto da seção 6.1, p. 1498 e p. 1501; Figura 14(d), p. 1501; DOI 10.1112/S0010437X24007152.
+
+
+## 31. Correção de leitura: \(r_1(p/q)\) é uma curva figure-eight; natureza da parametrização de Khovanov
+
+A consulta linha a linha ao texto integral da seção 5.2–6.1 e à Figura 14 exige corrigir duas formulações anteriores.
+
+### 31.1. Geometria de \(r_1(0)\) e seu levantamento
+
+O artigo não descreve o levantamento de \(\widetilde r_n(0)\) como uma curva que alternadamente passa “abaixo de um bloco e acima do seguinte”. Essa frase, usada na seção 26, é uma interpretação visual excessivamente específica e fica retirada.
+
+O dado publicado que podemos afirmar é:
+- Figura 14(a): \(r_1(0)\) é a curva inferior, figure-eight, envolvendo dois punctures não especiais;
+- Figura 14(d): seu levantamento é a curva azul inferior \(\widetilde r_n(0)\), horizontal com uma pequena curvatura, com blocos de \(n\) punctures não especiais indicados por chaves;
+- para \(n=1\), cada bloco indicado contém um puncture;
+- a figura não fornece coordenadas analíticas da curva nem uma sequência explícita de interseções com os arcos parametrizadores.
+
+Assim, o padrão visual deve ser registrado como uma curva levantada próxima de uma linha horizontal que passa pelos punctures, mas evita os punctures. Não há fundamento no texto para impor uma alternância “abaixo/acima” como dado topológico independente.
+
+### 31.2. Natureza do invariante racional de Khovanov
+
+O Exemplo 5.5 afirma que, para um tangle racional \(Q_s\), \(\widetilde{\operatorname{BN}}(Q_s)\) é um único arco obtido empurrando para a esfera a corda do tangle que não termina no extremo distinguido. Já \(\widetilde{\operatorname{Kh}}(Q_s)\) é uma curva figure-eight em uma pequena vizinhança desse arco, envolvendo os dois extremos do tangle em cada lado. O artigo ressalta que essa curva não é embutida (Proposição 5.6).
+
+O Exemplo 5.12 identifica essa curva com \(r_1(p/q)\):
+\[
+\widetilde{\operatorname{Kh}}(Q_{p/q})=r_1(p/q).
+\]
+Logo, para o caso de estudo:
+\[
+\widetilde{\operatorname{Kh}}(Q_{3/5})=r_1(3/5),
+\]
+onde \(r_1(3/5)\) é a imagem da curva figure-eight \(r_1(0)\) pela classe de mapeamento correspondente à inclinação \(3/5\). O sistema local é trivial na convenção sobre \(\mathbb F_2\) adotada na definição das curvas-modelo.
+
+### 31.3. Consequência para a contagem de geradores
+
+A curva figure-eight deve ser colocada em posição mínima em relação aos dois arcos parametrizadores da construção de Khovanov, que são distintos dos quatro arcos usados na parametrização de HFT. A interseção com esses dois arcos, e não com uma grade horizontal/vertical presumida, determina o conjunto de geradores.
+
+A Figura 14(d) não permite, isoladamente, contar tais interseções. A Figura 13(d) mostra o levantamento da parametrização e as faces sombreadas, mas também inclui curvas de \(\widetilde{\operatorname{BN}}(P_{2,-3})\). Não se deve usar essas curvas como substitutas da curva-alvo \(r_1(3/5)\).
+
+### 31.4. Correções explícitas às seções anteriores
+
+- Seção 26: retirar a afirmação de passagem alternada “abaixo de um bloco e acima do seguinte”; substituí-la pela descrição da curva levantada horizontal, levemente curvada, próxima da linha de punctures e evitando-os.
+- Seção 30: \(G_{\mathrm{par}}\) é apenas uma formalização auxiliar da incidência dos arcos; não há ainda evidência para afirmar que as arestas são segmentos retos horizontais/verticais ou que formam uma grade cartesiana.
+- Seções 18–25: as contagens de encontros da reta auxiliar permanecem cálculos aritméticos auxiliares, sem equivalência demonstrada com os geradores da curva figure-eight.
+- O resultado \(\widetilde{\operatorname{Kh}}(Q_{3/5})=r_1(3/5)\) é publicado; uma cadeia explícita de geradores e diferenciais ainda não foi calculada neste estudo.
+
+**Classificação:** identificação de \(r_1(0)\) como figure-eight — publicada (Figura 14(a), Exemplo 5.5); forma do levantamento — publicada esquematicamente (Figura 14(d)); identidade para \(Q_{3/5}\) — publicada (Exemplo 5.12); coordenadas e número de geradores na parametrização de Khovanov — pendentes; descrição alternada abaixo/acima — retirada por falta de suporte.
+
+Fontes primárias: Kotelskiy–Watson–Zibrowius, *Thin Links and Conway Spheres*, Exemplo 5.5, Proposição 5.6, Figuras 13–14, Exemplo 5.12, pp. 1498–1501, DOI 10.1112/S0010437X24007152.

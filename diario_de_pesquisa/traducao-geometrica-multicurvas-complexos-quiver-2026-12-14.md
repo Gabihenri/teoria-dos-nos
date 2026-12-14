@@ -610,3 +610,82 @@ A fonte sustenta que \(\tau_{12}\) e \(\tau_{23}\) geram o grupo de classes de m
 **Classificação:** \(M_{12}\) é explícita na fonte; \(M_{23}\) é uma dedução geométrica por conjugação orientada, compatível com a afirmação da fonte de que o mesmo argumento se aplica a \(\tau_{23}\). As fórmulas de inclinação e os produtos matriciais são consequências algébricas verificáveis. A obtenção de palavras canônicas e dos complexos quiver permanece em aberto.
 
 Fonte primária: Kotelskiy–Watson–Zibrowius, *Immersed Curves in Khovanov Homology*, seção 8.2, Proposição 8.3 e prova, especialmente Figura 49 e pp. 77–78. https://arxiv.org/pdf/1910.14584.
+
+
+## 16. Algoritmo euclidiano para obter uma palavra de twists a partir de uma inclinação
+
+Com as matrizes da seção 15, podemos resolver uma parte precisa do problema inverso: dado um vetor primitivo \((q,p)\in\mathbb Z^2\), construir uma palavra nos geradores \(\tau_{12}^{\pm1},\tau_{23}^{\pm1}\) cuja ação leve o vetor horizontal \(e_x=(1,0)\) a \((q,p)\).
+
+Usaremos
+\[
+U=M_{12}=\begin{pmatrix}1&1\\0&1\end{pmatrix},
+\qquad
+L=M_{23}=\begin{pmatrix}1&0\\-1&1\end{pmatrix}.
+\]
+Suas potências atuam por
+\[
+U^k(q,p)=(q+kp,p),\qquad
+L^k(q,p)=(q,p-kq).
+\]
+
+### 16.1. Redução euclidiana
+
+Como \(\gcd(q,p)=1\), o algoritmo de Euclides reduz \((q,p)\) a um dos vetores \((\pm1,0)\) ou \((0,\pm1)\). Em cada etapa:
+- se \(|q|\ge |p|>0\), escolha o inteiro \(k\) que deixa \(q+kp\) com menor valor absoluto (com uma regra fixa para empates) e aplique \(U^k\);
+- se \(|p|>|q|>0\), escolha \(k\) que deixa \(p-kq\) com menor valor absoluto e aplique \(L^k\).
+
+Cada operação preserva o máximo divisor comum e reduz estritamente o valor absoluto da coordenada maior, salvo a convenção de empate que pode ser fixada pelo resto euclidiano usual. O processo termina porque os valores absolutos são inteiros não negativos e o algoritmo de Euclides termina.
+
+Se o resultado for \((0,\pm1)\), uma aplicação de \(U\) ou \(U^{-1}\), seguida de \(L\) ou \(L^{-1}\) conforme o sinal, permite continuar até um vetor horizontal unitário; equivalentemente, pode-se iniciar a redução alternando as coordenadas. A troca de sinal global não altera a curva não orientada. Para uma palavra em \(SL(2,\mathbb Z)\) exata, e não apenas em \(PSL(2,\mathbb Z)\), usa-se \(-I=(ULU)^2\) quando necessário.
+
+Invertendo a sequência de operações obtém-se uma palavra que leva \(e_x\) ao vetor original. A escolha do resto e a regra de empate tornam o algoritmo determinístico.
+
+### 16.2. Exemplo completo: inclinação \(3/5\)
+
+O vetor primitivo correspondente à inclinação \(p/q=3/5\) é \((5,3)\). A redução é:
+\[
+(5,3)\xrightarrow{U^{-1}}(2,3)
+\xrightarrow{L}(2,1)
+\xrightarrow{U^{-1}}(1,1)
+\xrightarrow{L}(1,0).
+\]
+Invertendo as operações, obtemos
+\[
+(1,0)\xrightarrow{L^{-1}}(1,1)
+\xrightarrow{U}(2,1)
+\xrightarrow{L^{-1}}(2,3)
+\xrightarrow{U}(5,3).
+\]
+Portanto, com composição de mapas da direita para a esquerda, uma palavra que produz a inclinação \(3/5\) a partir da direção horizontal é
+\[
+\boxed{\rho=\tau_{12}\tau_{23}^{-1}\tau_{12}\tau_{23}^{-1}}.
+\]
+A matriz total é
+\[
+M(\rho)=U L^{-1}U L^{-1}
+=\begin{pmatrix}5&-2\\3&-1\end{pmatrix},
+\]
+e, de fato,
+\[
+M(\rho)\binom10=\binom53.
+\]
+A segunda coluna depende da escolha do elemento que completa a primeira coluna a uma matriz unimodular; a inclinação só determina a primeira coluna até sinal e não determina a matriz inteira.
+
+### 16.3. Não unicidade e estabilizador
+
+Uma inclinação racional determina uma classe de vetores primitivos \(\pm(q,p)\), não uma matriz única de \(SL(2,\mathbb Z)\). Se \(A e_x=(q,p)\), então \(A U^n e_x=Ae_x\) para todo \(n\in\mathbb Z\), pois \(U^n e_x=e_x\). Logo, infinitas matrizes e palavras podem produzir a mesma curva não orientada. O algoritmo acima escolhe um representante por convenção; não prova unicidade topológica da palavra.
+
+### 16.4. Limite topológico e algébrico
+
+O resultado dá um procedimento efetivo para produzir uma palavra de twists que leva a curva horizontal de referência a uma curva de inclinação \(p/q\) no toro, dentro da ação matricial estabelecida. Para interpretar essa palavra como um tangle específico, ainda é necessário:
+1. fixar a identificação entre a curva de referência e o tangle trivial escolhido;
+2. conferir a convenção de empurrar a curva para a fronteira e a orientação dos twists;
+3. aplicar geometricamente cada twist ao arco no pillowcase, mantendo a posição transversal;
+4. intersectar a curva resultante com os dois arcos de parametrização;
+5. retrair os subarcos ao quiver e calcular rótulos, direções e graduações.
+
+Assim, o algoritmo euclidiano não substitui a construção geométrica dos complexos. Ele resolve a etapa aritmética de encontrar uma palavra matricial, não a etapa de retração ao quiver.
+
+**Classificação:** algoritmo de redução e reconstrução de uma palavra matricial — dedução própria elementar a partir das matrizes \(U,L\); exemplo \(3/5\) — cálculo verificado; unicidade da palavra — falsa sem normalização, devido ao estabilizador; correspondência completa palavra–tangle–complexo — pendente.
+
+Fonte de contexto para a ação dos geradores: KWZ, seção 8.2, pp. 77–78, em particular a identificação da ação de \(\tau_{12}\) com a matriz \(U\) e a afirmação de que o mesmo argumento vale para \(\tau_{23}\): https://arxiv.org/pdf/1910.14584.

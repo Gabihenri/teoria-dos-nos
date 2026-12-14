@@ -51,3 +51,5 @@ A prova suave e a prova PL são apresentadas como abordagens distintas. Nenhuma 
 - [Fundamentos XXVII — Fórmula local de graduação para segmentos de curvas especiais](27-formula-local-graduacao-segmentos-especiais.md): calcula os incrementos \(\Delta\delta=-2e(\varphi_i)=-1+i/2\) nos segmentos básicos da Seção 6.
 
 - [Fundamentos XXVIII — Redução do estabilizador aos dados graduados](28-reducao-estabilizador-dados-graduados.md): mostra que o twist fixa inclinação, tipo e comprimento; a obstrução restante é o deslocamento absoluto de bigraduação.
+
+- [Fundamentos XXIX — Limites do Teorema 6.16 para o problema do estabilizador](29-limites-teorema-6-16-estabilizador.md): delimita o que os line sets preservam e impede inferir igualdade graduada sem injetividade.

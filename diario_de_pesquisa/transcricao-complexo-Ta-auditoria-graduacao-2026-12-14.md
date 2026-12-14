@@ -129,3 +129,10 @@ São cinco objetos (ullet) e quatro (circ). A saída do atlas é:
 logo a correspondência posição a posição é (	ext{⬯}leftrightarrowcirc) e (	ext{⬮}leftrightarrowullet). A cadeia computacional e o complexo impresso no Exemplo 5.1 concordam exatamente.
 
 A pendência agora está entre o complexo da página 270 (5 objetos (ullet), 4 objetos (circ)) e a descrição geométrica do Exemplo 5.3 na página 271 (3 interseções no arco esquerdo, portanto 3 objetos (ullet), e 6 no arco superior, portanto 6 objetos (circ)). Reconstruir a curva azul e a parametrização antes de concluir se há erro de leitura, diferença de representante ou inconsistência editorial. Não manter a conclusão anterior 6+3.
+
+
+## 9. Diagnóstico localizado após cotejo visual do PDF
+
+O cotejo das páginas 270–271 confirma que a sequência do Exemplo 5.1 e a saída kht++ coincidem: (5ullet+4circ), com ⬯↔○ e ⬮↔●. A Figura 12(c) também é visualmente compatível com a cadeia do Exemplo 5.1.
+
+A frase do Exemplo 5.3, contudo, declara três interseções no arco esquerdo e seis no arco superior. Pela regra de tradução descrita pelos próprios autores, isso produziria (3ullet+6circ), contradizendo o complexo e a figura da página anterior. O diagnóstico mais provável é uma contagem textual incorreta no Exemplo 5.3. Ainda não se afirma errata formal nem qual número deveria ser alterado; a reconstrução geométrica independente da curva azul permanece como verificação final.

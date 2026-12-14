@@ -532,6 +532,49 @@ Em cada evento de nascimento/aniquilação, os dois cruzamentos devem ter a mesm
 
 A condição tridimensional suficiente foi identificada e demonstrada localmente. Ainda não provamos que toda peça de Tipo III da construção de Prasolov–Sossinsky admite a subfaixa \(U\), a vizinhança produto e os colares fixos simultaneamente, nem que essas escolhas são compatíveis entre peças adjacentes. Portanto, a classificação de Tipo III segue **condicional** até a verificação dessas condições na geometria da triangulação específica.
 
+## 20. Faixa tubular sobre um ramo simples: separação quantitativa
+
+A hipótese abstrata de vizinhança produto da seção 19 pode ser obtida automaticamente no **núcleo compacto** de uma peça regular, desde que a projeção do ramo seja um arco simples e o levantamento não toque o disco. O cuidado com as extremidades é essencial.
+
+### 20.1. Lema do núcleo afastado
+
+Seja \(D\subset\mathbb R^3\) um disco PL contido no plano \(z=0\). Seja
+\[
+\gamma:[0,1]\longrightarrow\mathbb R^3,\qquad
+\gamma(s)=(x(s),y(s),h(s)),
+\]
+um arco PL tal que:
+
+1. a projeção \(p\circ\gamma(s)=(x(s),y(s))\) é um arco PL simples;
+2. existe \(0<\eta<1/2\) tal que \(p\circ\gamma([\eta,1-\eta])\subset\operatorname{int}(D)\);
+3. \(h(s)\ne0\) para todo \(s\in[\eta,1-\eta]\).
+
+Então existe \(\delta>0\) tal que
+\[
+|h(s)|\geq\delta\qquad(\eta\leq s\leq1-\eta).
+\]
+Além disso, existe uma faixa PL estreita \(U\) em torno do arco projetado \(p\circ\gamma([\eta,1-\eta])\), contida em \(\operatorname{int}(D)\), e uma vizinhança produto \(U\times(-\delta/2,\delta/2)\) do plano \(z=0\) que não encontra o trecho espacial correspondente de \(\gamma\).
+
+**Demonstração.** O intervalo \([\eta,1-\eta]\) é compacto e \(h\) é contínua e nunca nula nele. Logo \(|h|\) atinge um mínimo positivo \(\delta\). Como a projeção do trecho é um arco simples compacto contido no interior de \(D\), sua distância à fronteira de \(D\) é positiva. Escolhe-se uma faixa PL \(U\) suficientemente estreita, ainda contida no interior do disco. O trecho espacial tem coordenada vertical de módulo pelo menos \(\delta\), logo não encontra \(U\times(-\delta/2,\delta/2)\). O sinal de \(h\) é constante no intervalo conexo, portanto o ramo permanece de um único lado do disco. \(\square\)
+
+### 20.2. Consequência para a peça regular
+
+O lema fornece, sem hipótese adicional de confinamento, a vizinhança produto para o núcleo de qualquer ramo simples cuja projeção esteja propriamente no interior da peça e cujo levantamento seja disjunto do disco. A condição de lado constante decorre também diretamente do fato de que \(h\) é contínua e não se anula no intervalo conexo.
+
+Assim, no núcleo afastado das extremidades, a aresta móvel pode ser estudada em uma faixa planar estreita e o ramo fixo conserva a mesma informação de sobre/baixo. Se o movimento da aresta móvel for uma isotopia PL relativa às extremidades dessa faixa, a análise de eventos da seção 18 produz apenas isotopias planares e movimentos \(\Omega_2\).
+
+### 20.3. Limite nas extremidades
+
+O lema não trata os intervalos \([0,\eta]\) e \([1-\eta,1]\). Neles, a projeção pode alcançar a fronteira do triângulo e a separação vertical pode tender a zero se o ramo espacial encontrar a borda do disco nos pontos de entrada e saída. Não se pode estender o \(\delta\) positivo ao arco completo sem uma hipótese adicional.
+
+Para fechar a peça triangular, é necessário construir colares nas extremidades em que o movimento seja estacionário, ou provar que os encontros com a fronteira são exatamente os pontos permitidos pela definição da peça e que não geram cruzamentos adicionais. Também é necessário verificar que a faixa escolhida não encontra outros ramos projetados. Essas condições de fronteira e de compatibilidade não são provadas pelo lema do núcleo.
+
+### 20.4. Resultado parcial auditado
+
+Fica demonstrada a existência de uma faixa tubular separadora para todo núcleo compacto de ramo simples que satisfaça as três hipóteses do lema. Isso elimina a necessidade de postular uma vizinhança produto no interior da peça.
+
+A classificação completa do Tipo III continua pendente apenas depois desse núcleo: colares de entrada e saída, incidências na fronteira do triângulo e compatibilidade com as peças adjacentes. Não se afirma ainda que o lema, sozinho, feche a redução de toda peça.
+
 ## 7. Referências
 
 - A. Kawauchi, *A Survey of Knot Theory*, Birkhäuser Verlag, Basel, Boston, Berlin, 1996, Appendix A, “The equivalence of several notions of ‘link equivalence’”, pp. 221–223, especialmente Theorems A.3 e A.4. DOI: [10.1007/978-3-0348-9227-8](https://doi.org/10.1007/978-3-0348-9227-8).

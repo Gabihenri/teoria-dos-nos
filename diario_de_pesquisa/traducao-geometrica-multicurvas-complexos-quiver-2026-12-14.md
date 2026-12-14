@@ -1993,3 +1993,10 @@ O Exemplo 2.17 do artigo mostra por que a hipótese “não ambos excepcionais�
 **Classificação:** Teorema 2.14, Definition 2.12, Lema 2.15 e Exemplo 2.17 — resultados publicados; funções de certificação — implementação derivada das definições; varredura aleatória — evidência computacional exploratória, sem força de prova.
 
 Fonte primária: Kotelskiy, Watson e Zibrowius, *Thin Links and Conway Spheres*, Compositio Mathematica 160 (2024), §2.2, pp. 1476–1479, DOI: https://doi.org/10.1112/S0010437X24007152.
+
+
+### 40.5. Teste de regressão para o Exemplo 2.17
+
+Foi incluído um teste que reproduz a estrutura do Exemplo 2.17 com \(\Delta_C=\Delta_D=1\) e com \(\Delta_C=1,\Delta_D=2\). Em ambos os casos os dois line sets são excepcionais, portanto o certificado declara o Teorema 2.14 inaplicável e usa a Definition 2.3 diretamente. O primeiro par é thin; o segundo não é. Isso verifica precisamente que a implementação não tenta decidir a patologia excepcional apenas pela cobertura de \(\Theta\).
+
+O teste está versionado, mas a suíte completa ainda precisa ser executada no ambiente do repositório.

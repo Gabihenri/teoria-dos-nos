@@ -62,3 +62,7 @@ Próximos testes: localizar a entrada exata de cada cópia de T_{4_1} e o diagra
 - Correção da Etapa 80: a matriz deve permanecer classificada apenas como solução condicional de duas equações, não como identificação apoiada de forma independente pelos invariantes de T_b.
 
 Nenhuma alegação de novidade.
+
+## Refinamento posterior — Etapa 82
+
+A inspeção de `sources/headers/Complex.h` do kht++ confirmou a semântica exata de `operator+`: produto tensorial dos complexos associado à soma vertical de dois tangles 2-2, sendo `cx2` o tangle inferior. `sources/headers/tanglesums.h` lê os dois arquivos de curvas, converte-os em complexos, aplica `cx1+cx2`, cancela e limpa o resultado. A rotina não realiza a rotação de pi/2; o summand girado deve ser fornecido já com sua marcação e orientação corretas. Ver Etapa 82.

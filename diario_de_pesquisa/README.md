@@ -16,4 +16,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Modelo explícito do filme local RIII — 14/12/2026](modelo-filme-local-RIII-2026-12-14.md)
 - [Modelos locais dos Tipos I e II — 14/12/2026](modelos-locais-tipo-I-II-2026-12-14.md)
 - [Auditoria do Tipo III — ramo simples — 14/12/2026](auditoria-tipo-III-ramo-simples-2026-12-14.md)
+- [Lema de subdivisão relativa à fronteira — 14/12/2026](lema-subdivisao-relativa-fronteira-2026-12-14.md)
 - [Ponte entre cruzamentos poligonais e nós — 14/12/2026](ponte-cruzamentos-nos-2026-12-14.md)

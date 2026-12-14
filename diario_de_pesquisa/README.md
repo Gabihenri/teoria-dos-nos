@@ -87,3 +87,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Ação módulo 2 do twist — 14/12/2026](acao-mod2-twist-punctures-2026-12-14.md)
 
 - [Leitura combinatória da Figura 5(d) — 14/12/2026](leitura-combinatoria-figura5d-2026-12-14.md)
+
+- [Bigraduação nos arcos parametrizadores — 14/12/2026](bigraduacao-arcos-parametrizadores-2026-12-14.md)

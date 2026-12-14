@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - "codigo/finura_multicurvas/**"
+      - "codigo/khtpp_morse/**"
       - ".github/workflows/python-tests.yml"
   pull_request:
     paths:
@@ -25,4 +26,6 @@ jobs:
         with:
           python-version: "3.12"
       - name: Run unit tests
-        run: python -m unittest discover -s codigo/finura_multicurvas -v
+        run: |
+          python -m unittest discover -s codigo/finura_multicurvas -v
+          python -m unittest discover -s codigo/khtpp_morse -v

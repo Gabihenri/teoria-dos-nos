@@ -2112,3 +2112,67 @@ Fonte: Kotelskiy, Watson e Zibrowius, *Thin Links and Conway Spheres*, Compositi
 ### 42.4. Integração contínua
 
 A execução 7 do workflow \`Python finite multicurve tests\`, disparada pelo commit \`5e5c58fcc2675ff42be61fbc104c850da7998120\`, foi concluída com sucesso em Python 3.12: **24 testes aprovados, 0 falhas, 0 erros**. O novo teste de \(T_{41}\) passou. Isso confirma que a implementação reproduz a classificação tabulada para os dados codificados, sem substituir a demonstração publicada nem a reconstrução geométrica das curvas.
+
+
+## 43. O tangle exótico \(T_b\): reconstrução da Tabela 2
+
+### 43.1. Dados publicados
+
+O artigo define \(T_b\) como a soma de duas cópias de \(T_{41}\), após rotacionar uma delas por \(\pi/2\). A Tabela 2 fornece diretamente a multicurva de Khovanov:
+\[
+\begin{aligned}
+\mathbf s_4(\infty)&:
+4\,\delta_-^{11/2}+12\,\delta_-^{9/2}+8\,\delta_-^{7/2},\\
+\mathbf s_4(4)&:\delta_{\mid}^{3}+\delta_{\mid}^{4},\\
+\mathbf r_1(15/4)&:\delta_{\mid}^{3}.
+\end{aligned}
+\]
+A tabela também declara \(\Theta_{\mathrm{Kh}}(T_b)=\varnothing\). O texto da seção 7.8 explica que não há preenchimento A-link porque aparecem componentes especiais em graduações adjacentes em duas inclinações distintas; portanto, também não há preenchimento thin.
+
+### 43.2. Tradução das graduações para line sets
+
+É necessário não misturar \(\delta_-\) e \(\delta_{\mid}\). Para inclinação positiva, a convenção estabelecida no artigo é
+\[
+\delta_{\mid}=\delta_- -\frac12,
+\qquad\text{logo}\qquad
+\delta_-=\delta_{\mid}+\frac12.
+\]
+Assim, as componentes especiais de slope \(4\) têm graduações absolutas \(\delta_-=7/2,9/2\), e a componente racional de slope \(15/4\) tem \(\delta_-=7/2\). As componentes especiais de slope \(\infty\) já estão expressas em \(\delta_-\): \(11/2,9/2,7/2\).
+
+A função \(g\) no módulo trabalha com graduações inteiras. Podemos subtrair \(1/2\) de todas as graduações: a definição de thinness depende apenas de diferenças de graduação, portanto uma translação global comum não altera \(\Theta\). Após essa normalização:
+\[
+\begin{aligned}
+C_{T_b}=\{&
+(\infty,5,1),(\infty,4,1),(\infty,3,1),\\
+&(4,3,1),(4,4,1),\\
+&(15/4,3,0)\}.
+\end{aligned}
+\]
+O Poincaré-polynomial da Tabela 2 registra multiplicidades \(4,12,8\) para os três níveis especiais de slope \(\infty\). O line set \(\Phi\) guarda os dados decorados distintos, não a multiplicidade de componentes geométricas coincidentes. Essa projeção é suficiente para o cálculo de \(\Theta\), mas não é uma reconstrução do multiconjunto geométrico completo.
+
+### 43.3. Por que o espaço é vazio
+
+Há componentes especiais em duas fibras diferentes, \(\infty\) e \(4\), e em cada uma delas aparecem graduações adjacentes. A fibra de \(\infty\) contém as graduações normalizadas \(3,4,5\); a fibra de \(4\), as graduações \(3,4\). A linha racional de slope \(15/4\) também está presente.
+
+A avaliação direta da Definition 2.3 mostra:
+- slope de teste igual a \(\infty\): falha nas comparações com a fibra especial de slope \(4\);
+- slope de teste igual a \(4\): falha nas comparações com a fibra especial de slope \(\infty\);
+- slope de teste \(15/4\): falha já na comparação de mesmo slope, pois a linha de teste e a linha existente são ambas racionais;
+- qualquer outro slope: as diferenças de graduação impostas pelas fibras especiais adjacentes são incompatíveis, não podendo produzir um único valor comum de \(g\).
+
+O perfil cíclico exato verifica todos os pontos do suporte e um racional em cada arco aberto. O resultado é
+\[
+\boxed{\Theta_{\mathbb Z}(C_{T_b})
+=\Theta_{\mathbb Z/2}(C_{T_b})=\varnothing.}
+\]
+A redução módulo 2 não elimina a obstrução: graduações adjacentes continuam distintas em \(\mathbb Z/2\). O teste de regressão confirma o perfil vazio nos dois grupos.
+
+### 43.4. Limites da reconstrução e auditoria da rotação
+
+Não reconstruímos a transformação de slope da rotação isoladamente nem o processo geométrico de soma de tangles a partir dos diagramas. A identificação dos slopes \(\infty\), \(4\) e \(15/4\), assim como as graduações, vem diretamente da Tabela 2 publicada. Isso evita atribuir à rotação uma matriz de \(\mathrm{PSL}(2,\mathbb Z)\) sem ter fixado explicitamente os quatro punctures, a parametrização e a convenção de orientação.
+
+A soma de tangles não deve ser tratada como união disjunta de line sets dos dois \(T_{41}\): a multicurva final possui os dados próprios da Tabela 2, incluindo o slope racional \(15/4\) e as graduações fracionárias. Portanto, a reconstrução acima é uma tradução dos dados finais publicados, não uma derivação independente por operação de soma.
+
+**Classificação:** resultado publicado e reconstruído combinatoriamente; cálculo exato reproduzido pelo módulo; reconstrução geométrica da soma e da rotação permanece pendente.
+
+Fonte: Kotelskiy, Watson e Zibrowius, *Thin Links and Conway Spheres*, Compositio Mathematica 160 (2024), Tabela 2 e §7.8, pp. 1511–1517, DOI: https://doi.org/10.1112/S0010437X24007152.

@@ -1163,3 +1163,43 @@ A construção correta precisa começar com o levantamento periódico \(\widetil
 **Classificação:** ação matricial sobre inclinações — publicada e verificada; identidade entre segmentos — cálculo auxiliar correto; identificação do segmento horizontal com \(r_1(0)\) — incorreta e retirada; cruzamentos e diferenciais da curva racional canônica — ainda não calculados.
 
 Fonte primária: Kotelskiy–Watson–Zibrowius, *Thin Links and Conway Spheres*, seção 5.3, pp. 1500–1501, Figura 14 e definição de \(r_n(p/q)\). https://doi.org/10.1112/S0010437X24007152.
+
+
+## 26. Transcrição direta da Figura 14(d): levantamento correto de \(r_1(0)\)
+
+A inspeção da página impressa 1501, em alta resolução, permite avançar além da descrição textual anterior. A Figura 14(d) mostra explicitamente dois padrões distintos:
+- acima, \(\widetilde s_{2n}(0)\), com grupos de \(2n\) punctures alternando quadrados (especiais) e pontos (não especiais);
+- abaixo, \(\widetilde r_n(0)\), com grupos de \(n\) punctures formados exclusivamente por pontos circulares (não especiais).
+
+Para \(n=1\), a curva \(r_1(0)\) na esfera é desenhada na Figura 14(a) como uma curva imersa com um cruzamento próprio, envolvendo os dois punctures circulares. Seu levantamento não é um segmento horizontal arbitrário: é o padrão inferior da Figura 14(d), isto é, uma curva no recobrimento que passa em relação prescrita aos grupos de punctures não especiais. A figura representa o levantamento completo por um trecho fundamental entre grupos consecutivos; as cópias restantes são obtidas pelas transformações de deck.
+
+A forma inferior da figura é particularmente importante: a curva levantada passa abaixo do primeiro grupo de \(n\) punctures e acima do grupo seguinte, conectando os dois blocos por um trecho quase horizontal. Para \(n=1\), isso determina o padrão de passagem relativo aos punctures, embora a figura não forneça coordenadas métricas nem uma parametrização analítica do traço.
+
+### 26.1. Dados topológicos que podem ser transcritos com segurança
+
+Para \(r_1(0)\):
+1. A curva-base na esfera é compacta e imersa, com um cruzamento próprio (Figura 14(a)).
+2. Ela envolve dois punctures não especiais, representados por círculos.
+3. O levantamento ilustrado em 14(d) é organizado em blocos de punctures circulares; para \(n=1\), cada bloco fundamental contém um puncture.
+4. O traço levantado evita os punctures e tem passagem relativa alternada aos blocos consecutivos: abaixo de um bloco e acima do seguinte.
+5. O desenho superior de \(\widetilde s_{2n}(0)\), que contém punctures especiais e não especiais alternados, não deve ser usado para reconstruir \(r_1(0)\).
+
+A Figura 14(d) não fornece, por si só, o comprimento exato dos trechos, coordenadas dos pontos de tangência, nem a identificação dos dois arcos parametrizadores como subconjuntos orientados do plano. Esses dados não serão inventados.
+
+### 26.2. Consequência para o transporte por \(M\)
+
+A ação
+\[
+M=\begin{pmatrix}5&3\\3&2\end{pmatrix}
+\]
+deve ser aplicada ao padrão inferior completo de \(\widetilde r_1(0)\), incluindo a relação do traço com os punctures e com as suas cópias por deck, e não a uma reta horizontal isolada. A imagem será uma curva periódica de direção assintótica \((5,3)\), isotópica à curva racional \(r_1(3/5)\).
+
+Como \(M\in SL(2,\mathbb Z)\), preserva a rede \(\mathbb Z^2\) e induz uma bijeção das classes de punctures no quociente. A curva transportada continua evitando todos os punctures. A ação fixa o puncture especial como classe de mapeamento, conforme a seção 5.3.
+
+### 26.3. O que ainda falta para contar geradores
+
+A figura fixa o padrão topológico do levantamento de \(r_1(0)\), mas não mostra explicitamente, no mesmo painel, os dois arcos pontilhados da parametrização de \(\widetilde{\operatorname{Kh}}\). Para contar os geradores de \(r_1(3/5)\), é necessário sobrepor a parametrização da Figura 13(d) ao padrão inferior da Figura 14(d), com a mesma origem, orientação e convenção de quadrados. Sem essa sobreposição, não é legítimo converter a quantidade \(n=1\) de punctures por bloco em quantidade de interseções com os arcos.
+
+**Classificação:** padrão de levantamento de \(r_n(0)\) — publicado e visualmente transcrito; descrição de \(r_1(0)\) como curva imersa com cruzamento próprio — publicada na Figura 14(a); ação de \(M\) sobre o padrão completo — consequência da definição 5.3; contagem de interseções com a parametrização — pendente.
+
+Fonte primária: Kotelskiy–Watson–Zibrowius, *Thin Links and Conway Spheres*, Figura 14(a)–(d), p. 1501; texto da seção 5.3, pp. 1500–1501. https://doi.org/10.1112/S0010437X24007152.

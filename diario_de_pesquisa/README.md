@@ -57,3 +57,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Classificação das curvas especiais sob o twist — 14/12/2026](classificacao-curvas-especiais-sob-twist-2026-12-14.md)
 
 - [Graduação especial na inclinação zero — 14/12/2026](graduacao-especial-inclinacao-zero-2026-12-14.md)
+
+- [Correção do escopo do Lema 6.6 — 14/12/2026](correcao-graduacao-curvas-especiais-2026-12-14.md)

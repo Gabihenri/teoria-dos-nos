@@ -21,6 +21,10 @@ Priorizar textos de referência, artigos originais dos invariantes e fontes que 
 
 - D. N. Yetter, *Functorial Knot Theory: Categories of Tangles, Coherence, Categorical Deformations, and Topological Invariants*, Series on Knots and Everything, vol. 26, World Scientific, 2001, ISBN 981-02-4443-6, cap. 2. A cópia digital consultada foi localizada em plataforma de terceiros; confirmar paginação e cotejar com exemplar editorial antes de citações textuais precisas.
 
+- V. V. Prasolov e A. B. Sossinsky, *Knots, Links, Braids and 3-Manifolds: An Introduction to the New Invariants in Low-Dimensional Topology*, Translations of Mathematical Monographs, vol. 154, American Mathematical Society, 1997, §1.7, pp. 11–12. ISBN 0-8218-0588-6. Prova do Teorema de Reidemeister para enlaces poligonais por movimentos elementares e subdivisão em quatro tipos de triângulos.
+
+- L. H. Kauffman, “Knot diagrammatics”, em W. Menasco e M. Thistlethwaite (eds.), *Handbook of Knot Theory*, Elsevier, 2005, pp. 233–? (paginação final a confirmar no exemplar), seção sobre movimentos triangulares e Fig. 9. A exposição confirma a fatoração de movimentos triangulares e a classificação local por subdivisão.
+
 ## Observações de auditoria
 
 A auditoria localizou e consultou a referência [10]: A. Kawauchi, *A Survey of Knot Theory*, Appendix A, pp. 221–223. O capítulo PL foi atualizado para seguir diretamente os Teoremas A.3 e A.4 de Kawauchi. A exposição autônoma dos subcasos locais da passagem de disk moves triangulados a movimentos de Reidemeister ainda requer figuras e verificação detalhada.

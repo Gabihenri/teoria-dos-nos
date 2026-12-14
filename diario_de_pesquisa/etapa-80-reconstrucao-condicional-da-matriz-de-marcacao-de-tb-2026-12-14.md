@@ -121,3 +121,8 @@ Assim, [[0,1],[-1,4]] é uma reconstrução condicional fortemente apoiada pelos
 - **Hipótese geométrica:** a rotação de pi/2, na marcação adotada pelo artigo, induz [ST^4].
 - **Não provado:** a naturalidade individual dos componentes sob a soma e a identificação da matriz com o mapa geométrico real.
 - **Sem alegação de novidade:** a dedução é uma reconstrução a partir dos dados publicados, e precisa de auditoria geométrica adicional.
+
+
+## Nota de auditoria posterior — Etapa 81
+
+A auditoria do Teorema 5.2 e do Teorema 5.8 de KWZ24 mostrou que a matriz acima não pode ser inferida como transformação geométrica apenas dos slopes da Tabela 2. O Teorema 5.2 dá equivariância sob uma classe de mapeamento já conhecida; o Teorema 5.8 dá um pareamento de Floer para o fechamento em link, não uma regra de união componente a componente para o tangle-sum. Portanto, a matriz permanece somente a solução algébrica condicional das correspondências f(∞)=4 e f(4)=15/4. Ver Etapa 81 para a auditoria completa.

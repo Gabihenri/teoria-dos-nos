@@ -416,11 +416,15 @@ Então os diagramas nos extremos \(t=0\) e \(t=1\) diferem por uma isotopia plan
 
 **Demonstração.** Nos intervalos de parâmetros sem tangências, a projeção é uma família de imersões com interseções transversais persistentes. Pela estabilidade local de interseções transversais, cada cruzamento se prolonga continuamente; como não há encontros com a fronteira, vértices ou tangências, a configuração combinatória não muda. A família fornece uma isotopia planar relativa aos colares fixos.
 
-Perto de um parâmetro excepcional \(t_0\), escolhem-se coordenadas locais no plano e um parâmetro \(u\) ao longo dos arcos. A transversalidade genérica de uma tangência isolada permite, após mudanças locais de coordenadas e reparametrização do parâmetro, escrever a diferença normal entre os arcos na forma
+No modelo suave, uma tangência quadrática isolada pode ser escrita, após mudanças locais de coordenadas e reparametrização do parâmetro, como
 \[
 y_1(u)=0,\qquad y_2(u;t)=u^2-(t-t_0),
 \]
-ou na forma equivalente com sinal invertido. Para um lado de \(t_0\) há dois cruzamentos transversais; no parâmetro crítico há tangência; no outro lado não há cruzamentos. Como a ordem de altura dos levantamentos é constante, os dois cruzamentos têm informação de sobre/baixo coerente. Essa é precisamente a passagem por \(\Omega_2\). As vizinhanças críticas podem ser escolhidas disjuntas, pois os parâmetros excepcionais são finitos e isolados. Concatenando as isotopias regulares e os movimentos \(\Omega_2\), obtemos a sequência afirmada. \(\square\)
+ou com sinal invertido. Para um lado de \(t_0\) há dois cruzamentos transversais; no parâmetro crítico há tangência; no outro lado não há cruzamentos.
+
+Para a categoria PL, a mesma mudança combinatória pode ser representada sem afirmar que a família é literalmente quadrática. Tome o ramo fixo \(a=\{(x,0):|x|\leq 1\}\) e um ramo móvel formado pelos dois segmentos que ligam o vértice \(v_t=(0,-t)\) aos pontos fixos \(p_-=(-1,1)\) e \(p_+=(1,1)\). Para \(t>0\), cada segmento cruza \(a\) uma vez; para \(t=0\), o vértice está sobre \(a\); para \(t<0\), o ramo móvel fica acima de \(a\) e não há cruzamentos. É o modelo PL de nascimento/aniquilação de um par. Elevando os dois ramos a alturas constantes distintas, por exemplo \(z=1\) para \(a\) e \(z=0\) para o ramo móvel, eles permanecem disjuntos no espaço e os dois cruzamentos têm a mesma informação de sobre/baixo.
+
+Assim, no caso suave usa-se a forma quadrática; no caso PL usa-se a passagem de um vértice por uma aresta. Em ambos os casos, o evento diagramático é \(\Omega_2\). Como a ordem de altura dos levantamentos é constante, a informação de sobre/baixo é coerente. As vizinhanças críticas podem ser escolhidas disjuntas, pois os parâmetros excepcionais são finitos e isolados. Concatenando as isotopias regulares e os movimentos \(\Omega_2\), obtemos a sequência afirmada. \(\square\)
 
 ### 16.2. Aplicação possível à peça de Tipo III
 

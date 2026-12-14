@@ -28,3 +28,12 @@ O modelo satisfaz a condição de colares fixos, mas ainda não demonstra que to
 ## Auditoria de fronteira do modelo explícito
 
 A faixa do parâmetro deve ser t∈[-1/2,1/2], e não [-1,1]. Assim o vértice v_t=(0,-t) fica estritamente no interior do retângulo Q=[-2,2]×[-1,1]. A cadeia móvel encontra a fronteira somente nos extremos fixos p_- e p_+. O instante t=0 é uma configuração PL não genérica de vértice incidente a aresta, e não uma tangência quadrática suave; representa o mesmo salto combinatório de dois cruzamentos que caracteriza RII. O capítulo foi corrigido para explicitar essas distinções.
+
+
+## Lema geral de isotopia de arcos PL no disco
+
+Foi acrescentado ao capítulo um resultado mais geral: dois arcos PL propriamente embutidos em um disco, com os mesmos extremos na fronteira, são isotópicos relativamente à fronteira. A justificativa usa a decomposição do disco em duas regiões por cada arco, a colagem de homeomorfismos das regiões complementares e o teorema de Alexander para o disco.
+
+Pondo a isotopia em posição geral relativamente a um arco fixo a, e mantendo colares dos extremos, as mudanças de a∩b_t ocorrem em número finito de eventos PL elementares. Depois de perturbação local, cada evento altera o número de interseções em dois, correspondendo a RII; entre eventos há isotopia planar.
+
+Aplicação é condicional: exige que a faixa regular do movimento triangular seja isolável como disco com apenas esses dois arcos e sem outras partes do diagrama no interior. Ainda falta verificar esse isolamento e a compatibilidade das alturas no movimento triangular tridimensional.

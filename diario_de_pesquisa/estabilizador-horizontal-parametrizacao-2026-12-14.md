@@ -1,0 +1,3 @@
+# Estabilizador horizontal e ambiguidade da parametrização — 14/12/2026
+
+Dedução: para M,M' em SL(2,Z) com a mesma primeira coluna (q,p), M^{-1}M' tem primeira coluna (1,0) e determinante 1, logo M^{-1}M'=[[1,k],[0,1]]=T_k. Portanto, matrizes que levam horizontal à mesma inclinação diferem pelo estabilizador horizontal. A definição de uma curva imagem independente da escolha exige invariância da curva-base sob esse estabilizador. A legenda da Figura 5 declara invariância para r_n(0), mas não para s_{2n}(0); não se pode presumir invariância especial nem concluir sua falha. Nossa D=T_2 é um teste direto dessa ambiguidade. Fontes: Def. 2.4 e Fig. 5 do artigo.

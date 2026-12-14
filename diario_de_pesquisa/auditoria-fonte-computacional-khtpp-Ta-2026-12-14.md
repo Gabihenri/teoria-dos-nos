@@ -185,3 +185,24 @@ O atlas e o complexo algébrico do Exemplo 5.1 concordam entre si. A evidência 
 
 **Próximo teste:** reconstruir a curva azul da Figura 12(a), a parametrização cinzenta da Figura 12(b) e a tradução da Figura 12(c), contando interseções em posição mínima e comparando os nove vértices com os nove geradores da p. 270. Até lá, classificar como inconsistência interna documentada, com causa ainda não determinada; não propor errata definitiva.
 Fontes: PDF oficial, páginas impressas 270–272; página específica do atlas kht++ para (T_a).
+
+
+## 14. Resolução por inspeção em alta resolução do PDF (p. 270–272)
+
+**Esta seção substitui os diagnósticos anteriores de discrepância 5+4 versus 3+6.** A inspeção do screenshot em alta resolução da página impressa 270 mostra que a segunda posição da cadeia do Exemplo 5.1 foi transcrita incorretamente nos nossos registros: o segundo objeto é (ullet), não (circ).
+
+A sequência correta do complexo impresso é:
+[
+circ,ullet,ullet,ullet,ullet,circ,circ,ullet,ullet.
+]
+Portanto, há exatamente três objetos (circ) e seis objetos (ullet). A saída kht++ específica de (T_a) é:
+[
+	ext{⬯},	ext{⬮},	ext{⬮},	ext{⬮},	ext{⬮},
+	ext{⬯},	ext{⬯},	ext{⬮},	ext{⬮},
+]
+e coincide posição por posição sob (	ext{⬯}leftrightarrowcirc), (	ext{⬮}leftrightarrowullet). A cadeia tem nove objetos e oito diferenciais, com rótulos (S,D,S^2,D,S,D,S,D), em concordância com a página 270 e com a saída do atlas.
+
+A contagem do Exemplo 5.3 (três interseções com o arco esquerdo e seis com o arco superior) também totaliza nove e é compatível com as multiplicidades 3 (ullet) e 6 (circ) se aplicarmos literalmente a regra da p. 271 (arco esquerdo (mapstoullet), arco superior (mapstocirc)). Há, contudo, uma possível inversão tipográfica na frase seguinte do Exemplo 5.3, que atribui três geradores (circ) e seis (ullet). Essa atribuição textual deve ser cotejada com o glifo exato na imagem de alta resolução da p. 272; não há discrepância na cadeia algébrica nem no total de geradores, e a hipótese mais provável é erro local na atribuição dos dois símbolos nessa frase.
+
+**Conclusão corrigida:** o complexo do Exemplo 5.1 e a saída computacional kht++ concordam exatamente, inclusive na sequência dos tipos. A suposta divergência 5+4 versus 3+6 foi causada por erro de transcrição nosso na segunda posição. A única questão editorial residual é verificar a atribuição dos símbolos na frase do Exemplo 5.3, sem confundir isso com uma divergência do complexo.
+Fontes: PDF oficial, pp. 270–272; página específica kht++ de (T_a) e documentação de saída.

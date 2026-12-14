@@ -1,0 +1,28 @@
+name: Python finite multicurve tests
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "codigo/finura_multicurvas/**"
+      - ".github/workflows/python-tests.yml"
+  pull_request:
+    paths:
+      - "codigo/finura_multicurvas/**"
+      - ".github/workflows/python-tests.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  unittest:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run unit tests
+        run: python -m unittest discover -s codigo/finura_multicurvas -v

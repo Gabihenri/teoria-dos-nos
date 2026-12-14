@@ -19,6 +19,7 @@
 - [Bibliografia](bibliografia/README.md)
 - [Diário de pesquisa](diario_de_pesquisa/README.md)
   - [Etapa 59 — distinguir as rotações da colagem e de T_b](diario_de_pesquisa/etapa-59-distincao-rotacao-colagem-e-tangle-Tb-2026-12-14.md) — auditoria da Figura 1, da Definição 1.11 e da seção 7.8; ação matricial marcada permanece em aberto.
+  - [Etapa 60 — auditoria dos diagramas de T_{4_1} e T_b](diario_de_pesquisa/etapa-60-auditoria-figuras-t4-1-tb-e-pontos-de-fronteira-2026-12-14.md) — figuras primárias localizadas; permutação dos punctures e ação em slopes continuam em aberto.
   - [Modelo coordenado e recobrimento da Figura 12(b)](diario_de_pesquisa/modelo-coordenado-esfera-puncturada-recobrimento-figura12b-2026-12-14.md) — punctures, identificação com tangle e convenção de levantamento.
   - [Transcrição do complexo de T_a e auditoria da graduação](diario_de_pesquisa/transcricao-complexo-Ta-auditoria-graduacao-2026-12-14.md) — cadeia de nove geradores do Exemplo 5.1 e correção explícita da leitura dos sinais.
   - [Álgebra do quiver e regra de tradução da Figura 12](diario_de_pesquisa/algebra-quiver-regra-traducao-figura12-2026-12-14.md) — relações, graduações e correspondência entre subarcos e diferenciais.

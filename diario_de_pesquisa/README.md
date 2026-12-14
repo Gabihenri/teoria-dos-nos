@@ -154,3 +154,4 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Ação de D₀ nos vértices dos arcos parametrizadores — 14/12/2026](acao-D0-nos-vertices-dos-arcos-parametrizadores-2026-12-14.md)
 - [Ação de D₀ na parametrização levantada: classes de vértices e imagens de linhas — 14/12/2026](acao-D0-figura13d-classes-vertices-e-arcos-2026-12-14.md)
 - [Ação de D₀ sobre as duas famílias de arcos da parametrização — 14/12/2026](acao-D0-figura13-parametrizacao-horizontal-vertical-2026-12-14.md)
+- [Correção da Figura 13(d) e naturalidade da ação de D₀ — 14/12/2026](correcao-figura13d-e-acao-mapping-class-D0-2026-12-14.md)

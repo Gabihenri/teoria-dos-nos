@@ -256,3 +256,12 @@ Isso coincide com a regra da p. 271: arco superior (mapstocirc), arco esquerdo (
 A frase do Exemplo 5.3 na p. 272 diz, porém, que a curva intersecta o arco esquerdo três vezes e o outro arco seis vezes. Essa contagem está invertida em relação à Figura 12(c) e aos demais dados. A correção editorial mais bem sustentada é, portanto, trocar a contagem verbal para: **arco esquerdo seis vezes; arco superior três vezes**. Com essa troca, a conclusão imediatamente seguinte — três geradores (circ) e seis geradores (ullet) — permanece correta.
 
 **Status epistemológico:** resolução por cotejo visual interno da própria Figura 12(c), não por fonte externa ou errata dos autores. É uma identificação altamente provável do erro local de contagem na frase da p. 272; não se deve dizer que os autores publicaram uma errata. O complexo, a regra geométrica e a computação kht++ são mutuamente consistentes.
+
+
+## 18. Confirmação visual da contagem na Figura 12(c)
+
+O screenshot em alta resolução da página impressa 271 do PDF oficial permite contar diretamente os pontos azuis da tradução parcial: **seis sobre o arco esquerdo e três sobre o arco superior**. A regra no texto imediatamente abaixo da figura associa arco esquerdo a \(\bullet\) e arco superior a \(\circ\). Portanto, a contagem geométrica é seis \(\bullet\) e três \(\circ\), em concordância com o complexo da p. 270 e com a saída kht++.
+
+A frase do Exemplo 5.3 na p. 272 — três interseções no arco esquerdo e seis no outro — inverte a contagem dos arcos. A conclusão seguinte, três geradores \(\circ\) e seis \(\bullet\), permanece correta. Esta conclusão decorre da leitura visual da Figura 12(c) cotejada com a regra explícita da p. 271; não é uma errata formal dos autores.
+
+Fonte visual: PDF oficial, página impressa 271, Figura 12(c), screenshot da página PDF index 30.

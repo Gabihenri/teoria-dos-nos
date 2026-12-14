@@ -28,19 +28,19 @@ Se \(\ell_0<L\), defina a separação global
 \[
 \sigma(\ell_0)=
 \min_{\substack{s,u\in[0,L]\\|s-u|\geq\ell_0}}
-\|a(s)-a(u)\|.
+\|a(s)-a(u)\|>0.
 \]
-Como \(a\) é injetiva e o conjunto de pares é compacto, \(\sigma(\ell_0)>0\). Se \(\ell_0=L\), não há pares afastados a controlar e adotamos \(\sigma=+\infty\).
+A positividade decorre da injetividade de \(a\) e da compacidade do conjunto de pares. Se \(\ell_0=L\), todos os pares distintos são tratados pelo argumento local e não é necessário um parâmetro global; nesse caso, escrevemos \(\sigma=+\infty\).
 
 ## 2. Proposição — cota explícita suficiente
 
-**Proposição.** Seja \(b:[0,L]\to B^3\) uma curva suave que respeita os colares e a condição de interioridade acima. Se
+**Proposição.** Seja \(b:[0,L]\to B^3\) uma curva suave que respeita os colares e a condição de interioridade acima. Se as duas desigualdades dimensionais separadas
 \[
-\|b-a\|_{C^1}<\varepsilon_*,
+\sup_s\|b(s)-a(s)\|<\frac{\sigma(\ell_0)}4,
 \qquad
-\varepsilon_*:=\min\left\{\frac14,\frac{\sigma(\ell_0)}4\right\},
+\sup_s\|b'(s)-a'(s)\|<\frac14
 \]
-com a convenção \(\min\{1/4,+\infty\}=1/4\), então a interpolação
+forem satisfeitas, com a primeira omitida quando \(\sigma=+\infty\), então a interpolação
 \[
 a_t=(1-t)a+tb,\qquad 0\leq t\leq1,
 \]
@@ -156,3 +156,22 @@ Também não se obtém:
 ## 7. Referência de base para a extensão de isotopia
 
 M. W. Hirsch, *Differential Topology*, Graduate Texts in Mathematics 33, Springer, 1976, Chapter 8, §1, especialmente o teorema de extensão de isotopia. A formulação específica para subvariedades próprias com fronteira fixa/colar deve ser identificada e conferida diretamente; a citação geral não substitui essa verificação.
+
+
+## 8. Auditoria conceitual: reach e thickness
+
+Para uma curva fechada suave, a espessura (*thickness*) é o raio do maior tubo normal embutido. A literatura a relaciona ao menor entre o raio mínimo de curvatura e metade da menor distância autocrítica (*doubly-critical self-distance*). Equivalentemente, a espessura coincide com o alcance (*reach*) da curva como subconjunto do espaço euclidiano. Essa formulação não autoriza substituir automaticamente a separação \(\sigma(\ell_0)\) por \(2\,\mathrm{reach}\): \(\sigma\) é um mínimo sobre pares definidos por distância no parâmetro, enquanto o alcance é caracterizado por unicidade da projeção métrica e inclui condições de extremidade para arcos.
+
+Para arcos, há uma referência especialmente relevante: Cantarella, Fu, Kusner e Sullivan tratam curvas compactas \(C^1\) que podem ter componentes em arco, definem cones tangentes/normais nos extremos e obtêm uma caracterização do alcance por raios de círculos tangentes, incluindo um termo especial de extremidade. Portanto, a teoria existente contempla arcos, mas a geometria dos extremos não pode ser ignorada.
+
+**Consequência para este projeto:** a hipótese de colares fixos é uma condição de contorno mais rígida do que a simples existência de um arco. Antes de identificar o nosso raio de estabilidade com o reach/thickness, será necessário comparar:
+1. o conjunto de pares usados em \(\sigma(\ell_0)\);
+2. os pares críticos do alcance;
+3. o termo de extremidade associado aos cones normais;
+4. a classe de perturbações que preserva os colares.
+
+### Referências
+
+- J. Cantarella, J. H. G. Fu, R. B. Kusner e J. M. Sullivan, “Ropelength criticality”, *Geometry & Topology* 18 (2014), 1973–2043. DOI: [10.2140/gt.2014.18.1973](https://doi.org/10.2140/gt.2014.18.1973). A seção 2 define reach para curvas com componentes arco e apresenta a caracterização por cones normais e raios de círculos tangentes.
+- J. Cantarella, X. F. Faber e C. A. Mullikin, “Upper bounds for ropelength as a function of crossing number”. A seção 2 expõe a fórmula de thickness em termos de curvatura e distância autocrítica, e sua relação com reach.
+- F. Federer, “Curvature measures”, *Transactions of the American Mathematical Society* 93 (1959), 418–491. DOI: [10.1090/S0002-9947-1959-011_FEATURE](https://doi.org/10.1090/S0002-9947-1959-011_FEATURE). Referência fundadora para conjuntos de alcance positivo; os dados bibliográficos/DOI devem ser conferidos antes da versão final.

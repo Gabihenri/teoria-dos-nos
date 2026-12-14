@@ -63,3 +63,5 @@ A prova suave e a prova PL são apresentadas como abordagens distintas. Nenhuma 
 - [Fundamentos XXXIII — Cálculo local da graduação de interseção em Khovanov](33-calculo-local-graduacao-intersecao-kh.md): corrige a convenção de sinal e deriva \(\delta(\bullet)=\delta(y)-\delta(x)-i/2\) para os domínios básicos.
 
 - [Fundamentos XXXIV — Normalização absoluta da graduação na inclinação zero](34-normalizacao-absoluta-inclinacao-zero.md): identifica a decoração \(g=\delta_{|}-1/2\) e reduz o efeito do twist a um deslocamento ainda não calculado.
+
+- [Fundamentos XXXV — Lei de comparação transversal para o twist parabólico](35-lei-de-comparacao-transversal-e-twist.md): aplica o Lema 6.7 na convenção de Khovanov e obtém uma identidade entre deslocamentos absolutos.

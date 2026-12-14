@@ -85,3 +85,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Identificação matricial do twist horizontal — 14/12/2026](identificacao-matricial-twist-horizontal-2026-12-14.md)
 
 - [Ação módulo 2 do twist — 14/12/2026](acao-mod2-twist-punctures-2026-12-14.md)
+
+- [Leitura combinatória da Figura 5(d) — 14/12/2026](leitura-combinatoria-figura5d-2026-12-14.md)

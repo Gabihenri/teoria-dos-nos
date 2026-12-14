@@ -255,6 +255,40 @@ Ela não substitui a verificação completa da parametrização do movimento tri
 
 **Resultado local registrado:** no Tipo I, o cruzamento dos dois ramos fornece o par cuja ordem de altura já está fixada; o arco móvel pode estar abaixo, entre ou acima deles. Cada uma dessas possibilidades é um dos três posicionamentos do terceiro ramo no movimento \(\Omega_3\). A conclusão é uma verificação local do dado de altura, não ainda uma prova global completa do lema triangular.
 
+### 12.4. Modelo explícito de filme para o evento \(\Omega_3\)
+
+Podemos tornar o evento projetado explícito, sem depender apenas de um desenho. No espaço \(\mathbb R^3\), considere três ramos locais parametrizados por
+
+\[
+\begin{aligned}
+\gamma_1(s)&=(s,0,a),\\
+\gamma_2(s)&=(0,s,b),\\
+\gamma_3(s;t)&=(s,s-t,0),
+\end{aligned}
+\qquad a,b\in\mathbb R\setminus\{0\},\quad a\ne b.
+\]
+
+A projeção é \(\pi(x,y,z)=(x,y)\). Os ramos \(\gamma_1\) e \(\gamma_2\) têm um cruzamento projetado fixo na origem. Para \(t\ne0\), o ramo \(\gamma_3(\,\cdot\,;t)\) cruza a projeção de \(\gamma_1\) no ponto \((t,0)\) e a de \(\gamma_2\) no ponto \((0,-t)\). Em \(t=0\), os três cruzamentos projetados coincidem na origem: é o único instante singular do filme local.
+
+No espaço, os três ramos permanecem disjuntos: \(\gamma_1\) tem altura \(a\), \(\gamma_2\) tem altura \(b\), e \(\gamma_3\) tem altura zero. Como \(a,b\) são não nulos e distintos, não há colisão espacial nem mudança de sobre/baixo durante o filme. Quando \(t\) muda de sinal, a ordem dos dois cruzamentos de \(\gamma_3\) com os ramos fixos se inverte ao longo de \(\gamma_3\); o cruzamento entre \(\gamma_1\) e \(\gamma_2\) permanece. Essa troca é exatamente a configuração local do movimento \(\Omega_3\).
+
+Para manter o modelo dentro de uma peça triangular finita, basta restringir os parâmetros a intervalos compactos suficientemente grandes e escolher \(|t|\) pequeno, de modo que os três cruzamentos permaneçam no interior da peça. A construção é local; as extremidades dos ramos são mantidas fora da vizinhança crítica e ligadas ao restante do diagrama sem alteração.
+
+### 12.5. As seis ordens de altura
+
+O modelo não exige escolher previamente qual dos dois ramos fixos está acima. Há seis ordens possíveis para as alturas distintas \(0,a,b\):
+
+\[
+a<b<0,\quad a<0<b,\quad b<a<0,\quad
+0<a<b,\quad 0<b<a,\quad b<0<a.
+\]
+
+Em cada caso, a informação de sobre/baixo é a ordem total das três alturas. A família parametrizada acima continua válida, pois só exige \(a\ne0\), \(b\ne0\) e \(a\ne b\). Assim, ela cobre as seis permutações, não apenas as três posições do ramo móvel em relação ao par fixo.
+
+A distinção é útil: há três posições possíveis para o ramo móvel relativamente ao par (abaixo, entre, acima), mas, se também distinguirmos qual ramo fixo está acima do outro, obtemos seis ordens totais.
+
+**Conclusão local:** o modelo fornece um filme explícito com um único instante de triplo ponto projetado, sem interseção espacial, e mostra a troca da ordem dos dois cruzamentos ao longo do terceiro ramo. Ele verifica o mecanismo geométrico do movimento RIII em todas as ordens estritas de altura. Não demonstra, por si só, que toda peça de Tipo I pode ser colocada nessa forma por isotopia planar relativa à fronteira; essa normalização é parte do lema de redução ainda pendente.
+
 ## 7. Referências
 
 - A. Kawauchi, *A Survey of Knot Theory*, Birkhäuser Verlag, Basel, Boston, Berlin, 1996, Appendix A, “The equivalence of several notions of ‘link equivalence’”, pp. 221–223, especialmente Theorems A.3 e A.4. DOI: [10.1007/978-3-0348-9227-8](https://doi.org/10.1007/978-3-0348-9227-8).

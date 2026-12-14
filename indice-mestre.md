@@ -43,3 +43,4 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 - [Fundamentos VII — Reach de arcos e extremidades](fundamentos/07-reach-arcos-e-extremidades.md)
   - [Fundamentos VIII — Estabilidade quantitativa de tangles finitos](fundamentos/08-estabilidade-quantitativa-tangles-finitos.md)
   - [Fundamentos IX — Estabilidade de tangles mistos: arcos e círculos](fundamentos/09-estabilidade-tangles-mistos-arcos-circulos.md)
+  - [Fundamentos X — Extremidades móveis e isotopia de tangles](fundamentos/10-extremidades-moveis-isotopia-tangles.md)

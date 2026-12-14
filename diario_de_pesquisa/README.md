@@ -31,3 +31,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Ação não trivial de trança esférica sobre tangle racional — 14/12/2026](acao-trancas-esfericas-tangles-racionais-2026-12-14.md)
 
 - [Estabilizador do tangle racional trivial — 14/12/2026](estabilizador-tangle-racional-2026-12-14.md)
+
+- [Estabilizadores para inclinação racional geral — 14/12/2026](estabilizadores-inclinacoes-racionais-2026-12-14.md)

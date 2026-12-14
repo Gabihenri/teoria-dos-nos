@@ -91,3 +91,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Bigraduação nos arcos parametrizadores — 14/12/2026](bigraduacao-arcos-parametrizadores-2026-12-14.md)
 
 - [Estabilizador horizontal e ambiguidade da parametrização — 14/12/2026](estabilizador-horizontal-parametrizacao-2026-12-14.md)
+
+- [Estabilização especial horizontal em HFT — 14/12/2026](estabilizacao-especial-horizontal-hft-2026-12-14.md)

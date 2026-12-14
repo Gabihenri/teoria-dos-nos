@@ -496,6 +496,42 @@ O lema é aplicável quando a região regular do movimento triangular pode ser i
 
 Não se conclui ainda que toda peça de Tipo III, com a sua configuração de altura e as peças adjacentes, satisfaz automaticamente essa hipótese de isolamento. Essa identificação deve ser feita na geometria tridimensional do movimento triangular, e não apenas no desenho plano.
 
+## 19. Critério tridimensional de isolamento para a peça regular
+
+A análise plana das seções 16–18 só representa um movimento de Reidemeister se a informação de altura nos cruzamentos for compatível. Esta seção explicita a condição tridimensional suficiente e separa o que decorre da disjunção do disco do que ainda precisa ser provado na decomposição global.
+
+### 19.1. Lema local de lado constante
+
+Seja \(D\) um disco PL propriamente embutido em uma bola \(B\), e seja \(\gamma\) um arco PL que não encontra \(D\). Suponha que uma subfaixa \(U\subset D\) tenha uma vizinhança produto \(N(U)\cong U\times[-\varepsilon,\varepsilon]\), com \(D\cap N(U)=U\times\{0\}\), e que a porção de \(\gamma\) relevante para a projeção esteja contida em \(N(U)\setminus D\), sem sair dessa vizinhança.
+
+Como a porção considerada é conexa e não intersecta \(D\), ela está inteiramente em um dos dois lados:
+\[
+U\times(0,\varepsilon)\quad\text{ou}\quad U\times(-\varepsilon,0).
+\]
+Logo, ao longo de toda a porção, o sinal da coordenada normal ao disco é constante. Em qualquer projeção local que identifica \(U\) com o plano do disco, se a aresta móvel está em \(D\), o ramo fixo é sempre sobre ou sempre sob essa aresta. Se a família de arestas móveis é uma isotopia em \(D\) relativa aos colares e satisfaz o isolamento planar da seção 18, cada nascimento/aniquilação de um par de cruzamentos tem a informação de sobre/baixo coerente e é um movimento \(\Omega_2\).
+
+**Observação.** A hipótese de confinamento em uma única vizinhança produto é essencial. A mera disjunção global \(\gamma\cap D=\varnothing\), sem controlar a porção relevante e a projeção, não autoriza concluir que toda a curva está num mesmo lado global do disco.
+
+### 19.2. Aplicação condicional à peça de Tipo III
+
+Para uma peça regular de Tipo III, o argumento desejado é:
+
+1. escolher uma subfaixa \(U\) do disco triangular que contenha a região da projeção do ramo simples;
+2. provar que o trecho espacial do ramo está contido numa vizinhança produto de \(U\), sem tocar o disco;
+3. concluir pelo lema que o trecho permanece em um único lado do disco;
+4. isolar a passagem da aresta móvel como isotopia de arcos no disco, fixa nos colares;
+5. aplicar as seções 16 e 18 para obter apenas isotopias planares e movimentos \(\Omega_2\).
+
+Os passos 2 e 4 são hipóteses geométricas a verificar para cada peça efetivamente produzida pela triangulação. Não são consequências automáticas do desenho projetado.
+
+### 19.3. Condição de altura para o movimento \(\Omega_2\)
+
+Em cada evento de nascimento/aniquilação, os dois cruzamentos devem ter a mesma relação de sobre/baixo. O lema 19.1 garante isso quando o ramo fixo permanece em um único lado da faixa do disco e o ramo móvel está contido no disco. Se o ramo fixo sair da vizinhança produto, atravessar o disco ou mudar de lado, o argumento não se aplica; tal situação exige subdivisão adicional ou análise de outro tipo.
+
+### 19.4. Estado da prova
+
+A condição tridimensional suficiente foi identificada e demonstrada localmente. Ainda não provamos que toda peça de Tipo III da construção de Prasolov–Sossinsky admite a subfaixa \(U\), a vizinhança produto e os colares fixos simultaneamente, nem que essas escolhas são compatíveis entre peças adjacentes. Portanto, a classificação de Tipo III segue **condicional** até a verificação dessas condições na geometria da triangulação específica.
+
 ## 7. Referências
 
 - A. Kawauchi, *A Survey of Knot Theory*, Birkhäuser Verlag, Basel, Boston, Berlin, 1996, Appendix A, “The equivalence of several notions of ‘link equivalence’”, pp. 221–223, especialmente Theorems A.3 e A.4. DOI: [10.1007/978-3-0348-9227-8](https://doi.org/10.1007/978-3-0348-9227-8).

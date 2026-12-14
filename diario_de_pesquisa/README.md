@@ -150,3 +150,4 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Prova geométrica por suporte disjunto para s_{2n}(0) — 14/12/2026](prova-suporte-disjunto-twist-s2n-2026-12-14.md)
 - [Correção de escopo: graduação relativa e suporte disjunto — 14/12/2026](correcao-escopo-graduacao-relativa-suporte-disjunto-2026-12-14.md)
 - [Auditoria corretiva do modelo tipo D: s₄(∞) versus s₂(∞) — 14/12/2026](auditoria-corretiva-modelo-tipo-D-s4-s2-2026-12-14.md)
+- [Realização computacional de s₂(0): registro KWZ21a/3_1 — 14/12/2026](realizacao-computacional-s2-zero-KWZ21a-3_1-2026-12-14.md)

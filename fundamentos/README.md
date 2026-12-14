@@ -21,3 +21,5 @@ A prova suave e a prova PL são apresentadas como abordagens distintas. Nenhuma 
 - [Fundamentos XII — Estabilizador do tangle racional trivial](12-estabilizador-tangle-racional.md): cálculo do estabilizador de inclinação zero, cíclico infinito na ação efetiva por inclinações.
 
 - [Fundamentos XIII — Estabilizadores de inclinações racionais](13-estabilizadores-inclinacoes-racionais.md): fórmula explícita para (p/q), incluindo o núcleo central no grupo de tranças puras esféricas.
+
+- [Fundamentos XIV — Restrição homológica dos estabilizadores](14-restricao-homologica-estabilizadores-tangles.md): para tangles de Conway, o estabilizador efetivo está contido no estabilizador cíclico da inclinação homológica.

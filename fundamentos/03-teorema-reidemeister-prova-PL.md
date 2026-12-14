@@ -170,6 +170,54 @@ Para cada movimento triangular admissível \(\Delta\), precisamos demonstrar:
 
 A rota PL direta está melhor delimitada e apoiada por fontes independentes. Não fechamos o lema local nem a prova completa. A próxima tarefa é formalizar a posição relativa dos segmentos projetados em relação ao triângulo e produzir uma classificação finita verificável, com diagramas e dados de altura.
 
+## 11. Reconstrução explícita dos quatro tipos de triângulos
+
+Foi localizada uma exposição mais detalhada em V. V. Prasolov e A. B. Sossinsky, *Knots, Links, Braids and 3-Manifolds*, §1.7, pp. 11–12. Ela fornece precisamente a classificação que faltava no nosso texto. A formulação abaixo reconstrói o argumento com notação uniforme; não substitui as figuras da fonte.
+
+### 11.1. Preparação nos extremos do triângulo
+
+Considere o movimento elementar
+\[
+[AB]\longmapsto[AC]\cup[CB],
+\]
+com o interior do triângulo espacial \(\Delta=[ABC]\) disjunto do enlace. Sejam \(DA\) e \(BE\) as arestas adjacentes que chegam a \(A\) e partem de \(B\).
+
+Podemos supor que as projeções de \(DA\) e \(BE\) não entram no interior do triângulo projetado. Se uma delas entra, escolhe-se um ponto \(A'\) (ou \(B'\)) suficientemente próximo sobre a aresta adjacente e aplica-se um movimento \(\Omega_1\) local, como na construção da fonte. Isso substitui o triângulo por um menor sem a aresta incidente entrando nele. A redução é importante: os quatro tipos abaixo classificam o interior do triângulo após essa preparação, e não dispensam o possível movimento I usado na preparação.
+
+### 11.2. Ramos projetados e informação de altura
+
+Projete o enlace no plano de \(\Delta\), em posição geral, e denote por \(L_0\) a projeção. Como \(\operatorname{int}\Delta\cap L=\varnothing\) no espaço, cada componente de \(L_0\cap\operatorname{int}\Delta\) corresponde a um ramo espacial que está inteiramente acima ou inteiramente abaixo do plano de \(\Delta\) enquanto sua projeção atravessa a região. Chamaremos esses ramos de **superiores** e **inferiores**.
+
+A subdivisão do triângulo projetado é escolhida de modo que os lados dos pequenos triângulos não contenham vértices de \(L_0\) no interior da região. Cada peça pequena pode ser classificada por sua interseção com \(L_0\):
+
+- **Tipo I — cruzamento:** a peça contém um único cruzamento transversal de \(L_0\); os dois ramos do cruzamento atravessam a peça e encontram apenas dois lados da peça.
+- **Tipo II — vértice:** a peça contém exatamente um vértice de \(L_0\) e porções das duas arestas incidentes a esse vértice.
+- **Tipo III — ramo simples:** a peça contém parte de uma única aresta de \(L_0\), sem vértices nem cruzamentos.
+- **Tipo IV — vazio:** o interior da peça não encontra \(L_0\).
+
+A existência de uma subdivisão finita desse tipo decorre de haver apenas finitos vértices e cruzamentos no diagrama poligonal: isolam-se primeiro, em interiores disjuntos, pequenas peças em torno de cada cruzamento e de cada vértice; triangula-se depois a região restante, que contém apenas arcos simples ou regiões vazias. A escolha deve ser genérica para evitar vértices sobre lados e coincidências de fronteira.
+
+### 11.3. Efeito de cada tipo
+
+Executamos o movimento através das peças pequenas, uma de cada vez. Em cada peça, a posição espacial do triângulo móvel relativamente aos ramos projetados determina se ele passa por cima ou por baixo. Essa escolha fixa os dados de sobre/baixo no diagrama resultante.
+
+| Tipo | Conteúdo da peça | Efeito diagramático |
+|---|---|---|
+| I | Um cruzamento de dois ramos | Movimento \(\Omega_3\) |
+| II | Um vértice de um ramo | Movimento \(\Omega_2\) ou isotopia planar |
+| III | Um ramo sem vértice | Movimento \(\Omega_2\) ou isotopia planar |
+| IV | Nenhum ramo | Isotopia planar |
+
+A correspondência é a classificação explícita de Prasolov–Sossinsky, §1.7. A descrição em palavras não determina sozinha a orientação do movimento nem todas as variantes de sobre/baixo: estas são determinadas pelo fato de o triângulo móvel passar abaixo de todos os ramos superiores e acima de todos os inferiores. As figuras da fonte ilustram as variantes.
+
+**Observação importante:** nessa decomposição, o movimento \(\Omega_1\) não é um quinto tipo de peça interior. Ele pode ser necessário na preparação para retirar uma aresta incidente que entra no triângulo. Os quatro tipos interiores produzem \(\Omega_3\), \(\Omega_2\) ou isotopia planar.
+
+### 11.4. Controle de exaustividade e limites da reconstrução
+
+A classificação é exaustiva sob as hipóteses de posição geral e da preparação dos extremos: uma peça pequena contém ou um cruzamento, ou um vértice, ou um trecho simples de aresta, ou nenhum trecho do diagrama. A finitude decorre da finitude combinatória do diagrama e da triangulação finita da região.
+
+Ainda devemos conferir, em desenhos próprios, todas as variantes de altura e orientação dos tipos I–III e explicitar o refinamento quando a fronteira de uma peça encontra a fronteira do triângulo maior. A tabela resume o resultado publicado, mas não é apresentada como uma enumeração independente de todos os desenhos possíveis.
+
 ## 7. Referências
 
 - A. Kawauchi, *A Survey of Knot Theory*, Birkhäuser Verlag, Basel, Boston, Berlin, 1996, Appendix A, “The equivalence of several notions of ‘link equivalence’”, pp. 221–223, especialmente Theorems A.3 e A.4. DOI: [10.1007/978-3-0348-9227-8](https://doi.org/10.1007/978-3-0348-9227-8).

@@ -12,3 +12,4 @@ Esta pasta reúne definições e resultados básicos sobre nós, enlaces, arcos 
 A prova suave e a prova PL são apresentadas como abordagens distintas. Nenhuma delas é estendida a embeddings selvagens.
 - [Fundamentos V — Estabilidade local (C^1) de arcos próprios](05-estabilidade-C1-arcos-proprios.md): proposição local sob perturbações que fixam colares das extremidades; prova por controle local/global da injetividade e extensão de isotopia relativa.
 - [Fundamentos VI — Raio geométrico explícito de estabilidade](06-raio-geometrico-estabilidade-arcos.md): cota suficiente em função da curvatura máxima e da separação de trechos afastados.
+- [Fundamentos VII — Reach de arcos e extremidades](07-reach-arcos-e-extremidades.md): fórmula por raios de círculos tangentes e cones normais, incluindo a correção nos extremos.

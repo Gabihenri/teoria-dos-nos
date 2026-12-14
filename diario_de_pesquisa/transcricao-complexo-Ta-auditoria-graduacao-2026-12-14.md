@@ -199,3 +199,10 @@ A inspeção visual da Figura 12(c), em conjunto com a cadeia algébrica da p. 2
 Consequentemente, a frase do Exemplo 5.3 na p. 272 que atribui três interseções ao arco esquerdo e seis ao outro arco contém a inversão. A contagem compatível com a figura, com a regra e com o complexo é: **seis interseções no arco esquerdo e três no arco superior**. A frase seguinte, que conclui três geradores (circ) e seis geradores (ullet), está correta.
 
 Esta é uma resolução visual fortemente sustentada, mas não equivale a uma errata formal dos autores. Não há mais contradição matemática entre a tradução geométrica e o complexo de (T_a); resta apenas registrar a provável inversão verbal na contagem da p. 272.
+
+
+## 15. Confirmação visual final da Figura 12(c)
+
+O screenshot direto da página impressa 271 mostra seis pontos azuis de interseção sobre o arco esquerdo e três sobre o arco superior. Como a regra da mesma página atribui \(\bullet\) ao arco esquerdo e \(\circ\) ao superior, obtêm-se seis \(\bullet\) e três \(\circ\). Isso coincide com a sequência do Exemplo 5.1 e com a saída kht++.
+
+A frase do Exemplo 5.3, na página 272, que atribui três encontros ao arco esquerdo e seis ao outro arco, contém a inversão verbal da contagem. A frase que conclui três geradores \(\circ\) e seis \(\bullet\) está correta. Trata-se de diagnóstico por leitura visual interna, não de errata formal publicada.

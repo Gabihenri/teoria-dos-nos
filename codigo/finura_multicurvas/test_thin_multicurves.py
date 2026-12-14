@@ -74,5 +74,42 @@ class ThinMulticurveTests(unittest.TestCase):
             self.assertNotIn(gap["sample"], profile["support"])
 
 
+
+
+    def test_s_rational_is_fiberwise(self):
+        C = [Line("1/2", 0, 0), Line("1/2", 1, 0),
+             Line("2/3", 0, 1)]
+        self.assertTrue(__import__("thin_multicurves").is_s_rational(C, "1/2"))
+        self.assertFalse(__import__("thin_multicurves").is_s_rational(C, "2/3"))
+
+    def test_exceptional_definition_and_z2_absence(self):
+        # Each one-slope fiber is consistent; cross-fiber gradings avoid 0
+        # in both directions for this Z-valued example.
+        C = [Line("0", 0, 0), Line("1", 2, 0)]
+        self.assertTrue(__import__("thin_multicurves").is_exceptional(C, "Z"))
+        self.assertFalse(__import__("thin_multicurves").is_exceptional(C, "Z/2"))
+
+    def test_trivial_line_set(self):
+        self.assertTrue(__import__("thin_multicurves").is_trivial(
+            [Line("1/2", 0, 1), Line("1/2", 1, 1)]))
+        self.assertFalse(__import__("thin_multicurves").is_trivial(
+            [Line("1/2", 0, 0)]))
+
+    def test_gluing_theorem_certificate_matches_definition(self):
+        C = [Line("0", 0, 0)]
+        D = [Line("1/2", 0, 0)]
+        certificate = __import__("thin_multicurves").thin_gluing_certificate(C, D)
+        self.assertTrue(certificate["theorem_applicable"])
+        self.assertTrue(certificate["cross_check"])
+        self.assertEqual(certificate["thin"], certificate["theorem_prediction"])
+
+    def test_both_exceptional_falls_back_to_definition(self):
+        C = [Line("0", 0, 0), Line("1", 2, 0)]
+        D = [Line("1/2", 0, 0), Line("inf", 2, 0)]
+        certificate = __import__("thin_multicurves").thin_gluing_certificate(C, D)
+        self.assertFalse(certificate["theorem_applicable"])
+        self.assertEqual(certificate["method"], "direct_definition")
+
+
 if __name__ == "__main__":
     unittest.main()

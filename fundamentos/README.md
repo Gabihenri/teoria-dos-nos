@@ -31,3 +31,5 @@ A prova suave e a prova PL são apresentadas como abordagens distintas. Nenhuma 
 - [Fundamentos XVII — Simetrias de ordem dois](17-simetrias-ordem-dois-estabilizadores.md): o caso de estabilizador ℤ/2 exige involução modular, compatibilidade das decorações e realização geométrica.
 
 - [Fundamentos XVIII — Estabilizadores parabólicos de multicurvas](18-estabilizadores-parabolicos-multicurvas.md): componentes racionais admitem estabilizador parabólico; distingue estabilizador de componente, multicurva e tangle.
+
+- [Fundamentos XIX — Órbita de Dehn twists e limite do invariante](19-orbita-dehn-twists-limite-invariante.md): a simetria da multicurva completa implica indistinguibilidade por ḼKh, mas não decide isotopia do tangle.

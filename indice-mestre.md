@@ -85,3 +85,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
   - [Fundamentos XXX — Correção: linearidade de todas as componentes de Khovanov](fundamentos/30-linearidade-componentes-khovanov-correcao.md)
 
   - [Fundamentos XXXI — Parametrização dos geradores e escopo correto da linearidade](fundamentos/31-parametrizacao-geradores-e-escopo-linearidade.md)
+
+  - [Fundamentos XXXII — Ação do twist sobre a família parametrizadora](fundamentos/32-acao-twist-familia-parametrizadora.md)

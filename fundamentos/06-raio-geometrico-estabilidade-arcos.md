@@ -46,12 +46,15 @@ a_t=(1-t)a+tb,\qquad 0\leq t\leq1,
 \]
 é uma família de embeddings próprios. Portanto, \(a\) e \(b\) são isotópicos como arcos, estacionariamente nos colares.
 
-Aqui,
+As duas cotas são mantidas separadas porque têm unidades distintas: a primeira é um comprimento e a segunda é adimensional na parametrização por comprimento de arco. Se for desejada uma única condição, pode-se definir a norma normalizada
 \[
-\|b-a\|_{C^1}
-=\sup_s\|b(s)-a(s)\|+\sup_s\|b'(s)-a'(s)\|.
+\|b-a\|_{*,a}:=
+\max\left\{
+\frac{4\sup_s\|b(s)-a(s)\|}{\sigma(\ell_0)},
+4\sup_s\|b'(s)-a'(s)\|
+\right\}
 \]
-A constante é suficiente, não ótima.
+quando \(\sigma<\infty\); para \(\sigma=+\infty\), conserva-se apenas o segundo termo. A exigência \(\|b-a\|_{*,a}<1\) equivale às cotas anteriores. As constantes são suficientes, não ótimas.
 
 ## 3. Demonstração
 

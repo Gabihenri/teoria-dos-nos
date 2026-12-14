@@ -22,7 +22,7 @@ Se a configuração retorna ao ponto inicial, o laço representa elemento do gru
 
 ## Verificação de caso-limite
 
-Para exatamente dois pontos rotulados em \(S^2\), \(F_2(S^2)\cong S^2\times(S^2\setminus\{p\})\), que é simplesmente conexo. Portanto, a teoria de tranças esféricas puras não produz laços não triviais nesse caso. A afirmação evita atribuir uma trança não trivial ao modelo mínimo de um único arco com dois extremos.
+Para exatamente dois pontos rotulados, a projeção \(F_2(S^2)\to S^2\) no primeiro ponto é um fibrado com fibra \(S^2\setminus\{p\}\cong\mathbb R^2\), contrátil. A sequência de homotopia dá \(\pi_1(F_2(S^2))\cong\pi_1(S^2)=0\). Não se deve inferir daí uma decomposição global em produto. Portanto, não há laços não triviais de configurações ordenadas nesse caso.
 
 ## Literatura consultada
 

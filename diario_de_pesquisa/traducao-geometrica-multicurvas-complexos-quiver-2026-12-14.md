@@ -302,3 +302,74 @@ O passo 2 continua sendo o núcleo geométrico delicado. A figura publicada fixa
 - A referência [8] citada por Lewark–Zibrowius para *arrow pushing* é Hanselman, Rasmussen e Watson, *Bordered Floer homology for manifolds with torus boundary via immersed curves*, JAMS 37 (2024), 391–498. Ela não deve ser confundida com KWZ, referência [16] no artigo de Lewark–Zibrowius, que estabelece a álgebra e a classificação de multicurvas para Khovanov/Bar–Natan.
 
 **Estado:** as regras de graduação e a função da retração estão identificadas; ainda não foi derivada uma fórmula fechada que leve diretamente de \((p,q)\) aos rótulos \(D,S\) e às direções de todas as setas. O próximo teste controlado deve usar uma curva racional simples e reconstruir explicitamente cada subarco no quiver, cotejando com o complexo conhecido.
+
+
+## 12. Calibração explícita: tangles racionais de \(n\) torções
+
+A página impressa 56 de Kotelskiy–Watson–Zibrowius, Exemplo 6.2, fornece uma família explícita de complexos para os tangles racionais \(T_n\) e \(T_{-n}\). A leitura deve ser feita diretamente na fórmula tipográfica da página, não apenas no OCR.
+
+Para \(n>0\), a cadeia de \(T_n\) começa com
+\[
+{}_0^{\,n}\circ
+\xrightarrow{S}
+{}_1^{\,n+1}\bullet
+\xrightarrow{D}
+{}_2^{\,n+3}\bullet
+\xrightarrow{S^2}
+{}_3^{\,n+5}\bullet
+\xrightarrow{D}\cdots
+\xrightarrow{\phantom{D}}
+{}_n^{\,3n-1}\bullet .
+\]
+A notação usa o índice inferior para a graduação homológica \(h\) e o superior para a graduação quântica \(q\). A fórmula publicada é uma cadeia linear; os termos intermediários e o padrão final devem ser lidos com a restrição de índices da figura, sem extrapolar um último rótulo quando \(n\) é pequeno.
+
+Para a família negativa, a fórmula impressa dá a cadeia na orientação oposta, com rótulos e graus correspondentes:
+\[
+{}_{-n}^{\,0}\circ
+\xrightarrow{S}
+{}_{-1}^{\,-n-1}\bullet
+\xrightarrow{D}
+{}_{-2}^{\,-n-3}\bullet
+\xrightarrow{S^2}
+{}_{-3}^{\,-n-5}\circ
+\xrightarrow{D}\cdots
+\xrightarrow{}
+{}_{-n}^{\,-3n+1}\circ,
+\]
+com a leitura exata da cadeia completa determinada pela expressão da página 56. A fórmula é registrada aqui como referência de comparação, mas não será usada para inferir uma regra geral de inclinação antes de verificar os índices e os tipos em cada caso particular.
+
+### 12.1. O que este exemplo realmente demonstra
+
+- A correspondência segmento \(\mapsto\) caminho no quiver \(\mapsto\) potência de \(S\) ou \(D\) é explicitamente afirmada em KWZ, seção 1.2.
+- A família racional \(T_n\) tem uma descrição algébrica explícita; geometricamente, sua curva é obtida da curva do tangle trivial por torções de Dehn.
+- Assim, \(T_n\) fornece uma família de calibração independente para qualquer algoritmo que reconstrua rótulos a partir do levantamento geométrico.
+- Não é correto identificar *arrow pushing* com a leitura de um subarco da curva. Em KWZ, *arrow pushing* é parte do procedimento de simplificação de precurvas/estruturas algébricas para obter a curva; a leitura da curva de volta para o complexo usa a retração por deformação ao quiver.
+
+### 12.2. Testes de graduação na família positiva
+
+A sequência inicial permite verificar as regras de graduação sem ambiguidade:
+\[
+q(S)=-1,\quad q(D)=-2,\quad q(S^2)=-2.
+\]
+Para cada seta \(x\xrightarrow a y\), verificar:
+\[
+h(y)-h(x)=1,\qquad q(y)-q(x)=-q(a).
+\]
+No padrão impresso:
+- \(S\) aumenta \(q\) em 1;
+- \(D\) aumenta \(q\) em 2;
+- \(S^2\) aumenta \(q\) em 2.
+
+A graduação não distingue \(D\) de \(S^2\); o caminho no quiver é que o faz. Esta família fornece, portanto, um teste concreto para a distinção geométrica entre os dois caminhos.
+
+### 12.3. Plano de verificação computacional
+
+Para cada \(n=1,2,3,4\):
+1. Obter a curva \(BN(\widetilde T_n)\) pela curva trivial e pela torção de Dehn correspondente.
+2. Colocá-la em posição transversal em relação aos dois arcos parametrizadores.
+3. Enumerar os geradores e seus tipos.
+4. Para cada subarco entre geradores consecutivos, retrair explicitamente ao quiver e registrar a palavra.
+5. Comparar as palavras com a cadeia publicada no Exemplo 6.2.
+6. Aplicar os testes de graduação e as relações \(DS=SD=0\) (na notação da álgebra do artigo).
+
+**Limite atual:** a fórmula publicada é um benchmark para os complexos de tangles racionais de torção; ainda não foi demonstrado que a palavra de cruzamentos obtida do segmento de inclinação \(p/q\), por si só, reproduz a cadeia. A reconstrução do caminho retraído continua necessária.

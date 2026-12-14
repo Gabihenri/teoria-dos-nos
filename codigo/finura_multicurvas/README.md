@@ -38,3 +38,8 @@ The theta_profile function determines Theta_G(C) as a finite cyclic profile: mem
 The module also provides is_s_rational(C, s), is_trivial(C), is_exceptional(C), theta_boundary(C), and thin_gluing_certificate(C, D). The certificate checks Theta coverage and the shared-boundary rationality condition, then cross-checks the prediction against the direct Definition 2.3 test.
 
 The theorem is applied only to non-trivial line sets when they are not both exceptional. If either input is trivial or both are exceptional, the certificate falls back to the direct pairwise definition rather than claiming that Theorem 2.14 applies. The exceptional predicate follows Definition 2.12 literally. There are no exceptional line sets over Z/2.
+
+
+## Published example: the Khovanov multicurve of P(2,-3)
+
+Table 1 of Kotelskiy–Watson–Zibrowius gives one special component of slope infinity and one rational component of slope -2, both with delta_- = -1. The exact line set is therefore `{Line("inf", -1, 1), Line("-2", -1, 0)}`. Its thin filling space is `(-2, inf]` for both Z and Z/2. The unit rational filling at slope 0 is thin; the certificate checks the Theta cover and the direct Definition 2.3 test.

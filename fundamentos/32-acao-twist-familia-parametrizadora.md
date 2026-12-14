@@ -41,7 +41,7 @@ A observação geométrica não prova que a graduação muda. A ação de mapeam
 \]
 e, para interseções,
 \[
-\delta(\bullet)=\delta(y)-\delta(x)+\frac12+2e(\varphi)
+\delta(\bullet)=\delta(y)-\delta(x)-\frac12+2e(\varphi)
 \]
 na convenção da Seção 6.1.
 

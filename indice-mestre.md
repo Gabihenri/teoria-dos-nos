@@ -118,3 +118,6 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 
 
 - [Auditoria da fonte computacional kht++ para o complexo de T_a — 14/12/2026](auditoria-fonte-computacional-khtpp-Ta-2026-12-14.md)
+
+
+- [Tradução geométrica de multicurvas em complexos sobre a álgebra do quiver — 14/12/2026](diario_de_pesquisa/traducao-geometrica-multicurvas-complexos-quiver-2026-12-14.md)

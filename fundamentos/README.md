@@ -33,3 +33,5 @@ A prova suave e a prova PL são apresentadas como abordagens distintas. Nenhuma 
 - [Fundamentos XVIII — Estabilizadores parabólicos de multicurvas](18-estabilizadores-parabolicos-multicurvas.md): componentes racionais admitem estabilizador parabólico; distingue estabilizador de componente, multicurva e tangle.
 
 - [Fundamentos XIX — Órbita de Dehn twists e limite do invariante](19-orbita-dehn-twists-limite-invariante.md): a simetria da multicurva completa implica indistinguibilidade por ḼKh, mas não decide isotopia do tangle.
+
+- [Fundamentos XX — Ação do Dehn twist sobre componentes especiais](20-acao-dehn-twist-componentes-especiais.md): separa a invariância publicada de r_n(0) da questão ainda não calculada para s_{2n}(0).

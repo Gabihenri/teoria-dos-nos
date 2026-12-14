@@ -2181,3 +2181,65 @@ Fonte: Kotelskiy, Watson e Zibrowius, *Thin Links and Conway Spheres*, Compositi
 ### 43.5. Integração contínua
 
 O teste de \(T_b\) foi executado no workflow 10 do GitHub Actions, commit \`0c15496887af104010cf46dfbc641c751f845621\`: **25 testes aprovados, 0 falhas e 0 erros**, em Python 3.12. A execução confirmou o perfil vazio para \(G=\mathbb Z\) e \(G=\mathbb Z/2\). Isso valida a implementação sobre a tradução finita codificada; não é uma prova independente da construção geométrica nem dos resultados gerais do artigo.
+
+
+## 44. Ação do grupo de mapeamento versus colagem Floer: distinção essencial
+
+### 44.1. Ação de uma rotação sobre o invariante
+
+O Teorema 5.2 de Kotelskiy–Watson–Zibrowius afirma que, para toda classe
+\(\tau\in\operatorname{Mod}(S^2_4)\),
+\[
+\widetilde{\operatorname{Kh}}(\tau(T))
+=\tau\bigl(\widetilde{\operatorname{Kh}}(T)\bigr),
+\]
+e a mesma naturalidade vale para \(\widetilde{\operatorname{BN}}\). A ação é, portanto, geométrica sobre as curvas na esfera quatro-pontuada, não uma operação de união de line sets.
+
+Na parametrização pontuada usada para Khovanov, o artigo identifica
+\[
+\operatorname{Mod}(S^2_{4,*})\cong\operatorname{PSL}(2,\mathbb Z).
+\]
+A curva racional/especial de slope \(p/q\) é obtida da curva de slope zero pela matriz
+\[
+A=\begin{pmatrix}q&r\\p&s\end{pmatrix},
+\qquad qs-pr=1.
+\]
+Logo, se uma transformação \(\tau\) estiver representada por
+\(M=\begin{pmatrix}a&b\\c&d\end{pmatrix}\), sua ação na inclinação projetiva é
+\[
+\frac pq\longmapsto\frac{cp+dq}{ap+bq}
+\]
+quando se usa a convenção de vetores-coluna \((q,p)^T\) e \(M(q,p)^T\). Essa expressão é apenas a regra matricial geral; ainda não identifica qual \(M\) representa a rotação do diagrama \(T_{41}\) usada na construção de \(T_b\).
+
+### 44.2. A operação de espelho no teorema de colagem é outra
+
+Não confundir a rotação da construção de \(T_b\) com o mapa \(\mathfrak m\) que aparece no teorema de colagem. No Teorema 5.8 e no Lema 5.9, o primeiro tangle é substituído por seu espelho com orientação de todas as componentes invertida. O mapa \(\mathfrak m\) é a involução da esfera quatro-pontuada que fixa os quatro punctures ponto a ponto, preserva os arcos parametrizantes como conjuntos e troca frente e verso. O artigo afirma
+\[
+\widetilde{\operatorname{Kh}}(T_1^*)=
+\mathfrak m\bigl(\widetilde{\operatorname{Kh}}(T_1)\bigr)
+\]
+a menos de deslocamento bigradado apropriado. A operação induz, na convenção de inclinações do artigo, o espelhamento \(s\mapsto -s\).
+
+Para a colagem que produz um link \(L=T_1\cup T_2\), o Teorema 5.8 fornece
+\[
+\widetilde{\operatorname{Kh}}(L)\otimes V
+\cong
+\operatorname{HF}\!\left(
+\mathfrak m(\widetilde{\operatorname{Kh}}(T_1)),
+\widetilde{\operatorname{Kh}}(T_2)
+\right),
+\]
+com \(V\) bidimensional e suportado em \(\delta=1/2\). Isso é um emparelhamento Floer entre duas multicurvas, não uma fórmula para a multicurva de um tangle obtido por soma.
+
+### 44.3. Consequência metodológica para \(T_b\)
+
+Há, portanto, três operações que precisam permanecer separadas:
+1. **Ação de mapping class** sobre um tangle: transforma a multicurva pelo Teorema 5.2.
+2. **Espelho/orientação reversa**: aparece na colagem de tangles para formar um link, por meio de \(\mathfrak m\).
+3. **Soma de tangles que produz \(T_b\)**: exige especificar a operação topológica e sua identificação de fronteira antes de transportar a multicurva.
+
+A afirmação de §7.8 e o diagrama de \(T_b\) identificam sua construção por soma e rotação, mas não autorizam substituir essa construção por \(\mathfrak m\), nem permitem somar os line sets. A Tabela 2 permanece a fonte direta dos dados finais de \(\widetilde{\operatorname{Kh}}(T_b)\).
+
+**Resultado desta etapa:** a naturalidade sob mapping classes e a fórmula de gluing foram identificadas com precisão; a matriz da rotação concreta e a derivação da multicurva de \(T_b\) a partir de duas cópias de \(T_{41}\) continuam em aberto. Não se registra uma matriz como fato até fixar a identificação dos punctures, os arcos parametrizantes e a orientação do diagrama.
+
+Referências primárias: Kotelskiy–Watson–Zibrowius, *Thin Links and Conway Spheres*, Teorema 5.2, Teorema 5.8, Lema 5.9, Definição 1.11 e §7.8, DOI: https://doi.org/10.1112/S0010437X24007152.

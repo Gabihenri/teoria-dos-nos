@@ -1856,3 +1856,72 @@ Arquivos:
 Execução documentada: python -m unittest discover -s codigo/finura_multicurvas -v.
 
 Fonte: Kotelskiy, Watson e Zibrowius, *Thin Links and Conway Spheres*, §§2.1–2.2, especialmente Remark 2.1, Definitions 2.2–2.3 e Theorems 2.9 e 2.14. https://doi.org/10.1112/S0010437X24007152.
+
+
+## 39. Perfil completo de \(\Theta_G(C)\): classificação finita e correção de coordenadas
+
+A leitura direta das Definitions 2.1–2.3 e dos Lemas 2.4–2.8 permite substituir a busca por uma lista arbitrária de candidatos por um cálculo finito exato.
+
+### 39.1. Caso de suporte unitário
+
+Se \(S_C=\{s\}\), aplicamos diretamente o Lema 2.6. O perfil depende de duas propriedades:
+- \(s\)-consistência: \(g(c,c')=0\) para todos os pares de linhas de \(C\) com inclinação \(s\);
+- \(s\)-especialidade: todas as linhas de \(C\) são especiais.
+
+As quatro possibilidades são:
+\[
+\Theta_G(C)=
+\begin{cases}
+\{s\},&\text{inconsistente e especial},\\
+\mathbb QP^1,&\text{consistente e especial},\\
+\varnothing,&\text{inconsistente e não especial},\\
+\mathbb QP^1\setminus\{s\},&\text{consistente e não especial}.
+\end{cases}
+\]
+Isto também explicita por que um suporte unitário não deve ser tratado como um intervalo genérico.
+
+### 39.2. Suporte com pelo menos duas inclinações
+
+Ordene os slopes distintos do suporte ciclicamente:
+\[
+S_C=\{s_1,\ldots,s_m\},\qquad m\ge2.
+\]
+A função \(s\mapsto ((s,0,0),C)\) só pode mudar de valor ao atravessar um slope de \(S_C\), pois a função \(g\) é constante em cada arco aberto que não contém slope de suporte. Portanto, para determinar \(\Theta_G(C)\), basta:
+1. testar cada ponto \(s_i\) diretamente pela Definition 2.3;
+2. escolher um único slope racional \(r_i\in(s_i,s_{i+1})\) em cada arco cíclico;
+3. testar \(r_i\) diretamente;
+4. representar \(\Theta_G(C)\) como união dos pontos de suporte aceitos e dos arcos abertos aceitos.
+
+A amostra de cada arco pode ser calculada sem trigonometria. Para \(s=p/q\), escolha o vetor primitivo orientado \(v_s=(q,p)\) se \(p\ge0\), e \(v_s=(-q,-p)\) se \(p<0\); para \(s=\infty\), use \(v_s=(0,1)\). Se o arco atravessa a classe angular \(0\), troque \(v_{s_{i+1}}\) por \(-v_{s_{i+1}}\). A soma dos dois vetores aponta estritamente para dentro do arco e fornece uma inclinação racional exata pela razão entre suas coordenadas. Isso fornece uma amostra sem aproximações.
+
+### 39.3. Relação com os resultados publicados
+
+O procedimento é finito porque a pertinência é constante em cada componente de \(\mathbb QP^1\setminus S_C\). Os Lemas 2.7 e 2.8 e o Teorema 2.9 dão um controle adicional:
+- se algum ponto fora do suporte pertence a \(\Theta_G(C)\), então \(\Theta_G(C)\) é um intervalo;
+- se \(\Theta_G(C)\subseteq S_C\) e \(|S_C|>2\), então contém no máximo um slope;
+- para \(G=\mathbb Z/2\), exatamente dois pontos distintos não podem ocorrer.
+
+No caso \(G=\mathbb Z\), o caso de dois pontos pode ocorrer somente no regime excepcional com exatamente dois slopes de suporte; a Proposição 2.13 descreve como a redução módulo 2 transforma esse caso em intervalo.
+
+### 39.4. Normalização exata de slopes
+
+A implementação foi reforçada para canonicalizar frações equivalentes: as expressões \(2/4\) e \(1/2\) passam a representar o mesmo slope. A ordem cíclica usa a convenção \(p/q\mapsto(q,p)\), com os vetores negativos orientados para o semiplano angular \([0,\pi)\). Nenhum cálculo usa ponto flutuante.
+
+### 39.5. Implementação
+
+O módulo agora inclui a função theta_profile(C, group), que retorna:
+- a classificação do caso de suporte unitário;
+- a pertinência de cada slope de suporte;
+- uma amostra racional exata e a pertinência de cada arco aberto;
+- um diagnóstico de forma (empty, single_point, punctured_circle, all, interval ou disconnected).
+
+O rótulo disconnected é um alarme de auditoria: para um line set válido, contradiz a classificação do Teorema 2.9 e deve levar à revisão da implementação ou das hipóteses, não a uma nova classe matemática.
+
+**Classificação:** Lema 2.6, Lemas 2.7–2.8, Teorema 2.9 e Proposição 2.13 — resultados publicados; amostragem racional por soma de vetores e perfil finito — implementação algorítmica derivada das definições; não há alegação de novo teorema.
+
+Arquivos atualizados:
+- codigo/finura_multicurvas/thin_multicurves.py
+- codigo/finura_multicurvas/test_thin_multicurves.py
+- codigo/finura_multicurvas/README.md
+
+Fonte primária: Kotelskiy, Watson e Zibrowius, *Thin Links and Conway Spheres*, §§2.1–2.2, Lemas 2.4–2.8, Teorema 2.9 e Proposição 2.13. https://doi.org/10.1112/S0010437X24007152.

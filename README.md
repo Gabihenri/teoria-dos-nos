@@ -5,9 +5,15 @@
 
 ## Objetivo
 
-Construir um estudo matemático rigoroso de teoria dos nós, começando pela linguagem geométrica e topológica, avançando para invariantes clássicos e, somente após consolidar os fundamentos e examinar a literatura, selecionar um problema de pesquisa.
+Construir um estudo matemático rigoroso de teoria dos nós, começando pela linguagem geométrica e topológica, avançando para invariantes clássicos e, somente após consolidar os fundamentos e examinar a literatura, selecionar e desenvolver problemas de pesquisa.
 
 Este repositório documenta definições, resultados, demonstrações, experimentos computacionais e questões em aberto. Não há, nesta etapa, alegação de originalidade, prioridade ou resultado inédito. A bibliografia é preliminar e será ampliada e auditada ao longo do estudo.
+
+## Linhas de pesquisa
+
+- **Fundamentos e invariantes:** nós, enlaces, isotopia ambiente, diagramas regulares e movimentos de Reidemeister.
+- **Geometria de diagramas:** otimização da transversalidade angular em diagramas poligonais que representam um tipo de nó fixado. É uma linha geométrica complementar, não um invariante topológico.
+- **Dinâmica topológica de fios e emaranhamentos:** estabilidade topológica e geométrica sob perturbações; distinção entre fios fechados, arcos abertos e tangles; relação entre diagramas projetados e configurações espaciais. A Teoria dos Nós é o núcleo matemático; modelos físicos são motivação e fonte de exemplos.
 
 ## Mapa de navegação
 
@@ -26,6 +32,7 @@ Este repositório documenta definições, resultados, demonstrações, experimen
 3. Registrar fontes e verificar a literatura antes de qualquer alegação de novidade.
 4. Preservar exemplos, contraexemplos, código e resultados reproduzíveis.
 5. Não apresentar simulação como prova.
+6. Manter separados os registros desta pesquisa e o repositório independente de trajetórias poligonais; referências cruzadas não transferem resultados nem autorizam alterações naquele projeto.
 
 ## Licenciamento
 

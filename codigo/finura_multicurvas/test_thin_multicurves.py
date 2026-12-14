@@ -1,4 +1,5 @@
 import unittest
+import random
 from thin_multicurves import (
     Line, g, is_thin, normalize, slope_key, theta_contains, theta_profile,
 )
@@ -110,6 +111,22 @@ class ThinMulticurveTests(unittest.TestCase):
         self.assertTrue(certificate["theorem_applicable"])
         self.assertFalse(certificate["theta_union_covers"])
         self.assertTrue(certificate["cross_check"])
+
+
+    def test_deterministic_gluing_crosscheck_sample(self):
+        rng = random.Random(20261214)
+        slopes = ["-1", "0", "1/2", "1", "inf"]
+        universe = [Line(s, grade, eps) for s in slopes
+                    for grade in (-1, 0, 1) for eps in (0, 1)]
+        for group in ("Z", "Z/2"):
+            for _ in range(250):
+                C = rng.sample(universe, rng.randint(1, 4))
+                D = rng.sample(universe, rng.randint(1, 4))
+                certificate = __import__("thin_multicurves").thin_gluing_certificate(
+                    C, D, group)
+                if certificate["theorem_applicable"]:
+                    self.assertTrue(certificate["cross_check"],
+                                    msg=(group, C, D, certificate))
 
     def test_both_exceptional_falls_back_to_definition(self):
         C = [Line("0", 0, 0), Line("1", 2, 0)]

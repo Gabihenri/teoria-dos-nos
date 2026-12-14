@@ -16,7 +16,7 @@ Fixe \(0<\delta<1/2\). Consideraremos apenas perturbações \(b\) que coincidam 
 \[
 b(s)=a(s)\quad\text{para }s\in[0,\delta]\cup[1-\delta,1].
 \]
-Essa condição evita ambiguidades de contato com a fronteira e garante que a isotopia seja estacionária perto dos extremos.
+Essa condição evita ambiguidades de contato com a fronteira e garante que a isotopia seja estacionária perto dos extremos. Também exigimos que a perturbação não toque a fronteira em pontos interiores do parâmetro.
 
 A norma \(C^1\) usada é
 \[
@@ -27,7 +27,7 @@ A norma \(C^1\) usada é
 
 ## 2. Proposição — estabilidade \(C^1\)
 
-**Proposição.** Existe \(\varepsilon>0\), dependente do arco \(a\) e dos colares fixados, tal que, para toda aplicação suave \(b:[0,1]\to B^3\) que coincida com \(a\) nos colares e satisfaça
+**Proposição.** Existe \(\varepsilon>0\), dependente do arco \(a\) e dos colares fixados, tal que, para toda aplicação suave \(b:[0,1]\to B^3\) que coincida com \(a\) nos colares, satisfaça \(b((0,1))\subset\operatorname{int}(B^3)\) e
 \[
 \|b-a\|_{C^1}<\varepsilon,
 \]

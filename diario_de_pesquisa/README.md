@@ -53,3 +53,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Equivariância dos fechamentos e twist parabólico — 14/12/2026](equivariancia-fechamentos-twist-parabolico-2026-12-14.md)
 
 - [Auditoria das convenções matriciais — 14/12/2026](convencoes-matriciais-acao-inclinacoes-2026-12-14.md)
+
+- [Classificação das curvas especiais sob o twist — 14/12/2026](classificacao-curvas-especiais-sob-twist-2026-12-14.md)

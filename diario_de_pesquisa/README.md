@@ -39,3 +39,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Estabilizador de (P_{2,-3}) — 14/12/2026](estabilizador-pretzel-2-menos-3-2026-12-14.md)
 
 - [Critério geral de rigidez dos estabilizadores — 14/12/2026](criterio-rigidez-estabilizadores-2026-12-14.md)
+
+- [Simetrias de ordem dois em estabilizadores — 14/12/2026](simetrias-ordem-dois-estabilizadores-2026-12-14.md)

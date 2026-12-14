@@ -55,3 +55,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Auditoria das convenções matriciais — 14/12/2026](convencoes-matriciais-acao-inclinacoes-2026-12-14.md)
 
 - [Classificação das curvas especiais sob o twist — 14/12/2026](classificacao-curvas-especiais-sob-twist-2026-12-14.md)
+
+- [Graduação especial na inclinação zero — 14/12/2026](graduacao-especial-inclinacao-zero-2026-12-14.md)

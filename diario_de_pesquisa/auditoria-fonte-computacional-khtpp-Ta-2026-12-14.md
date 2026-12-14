@@ -69,3 +69,44 @@ Referências técnicas:
 - https://github.com/cbz20/khtpp/blob/main/docs/Installation.md
 - https://github.com/cbz20/khtpp/blob/main/sources/Help.md
 - https://github.com/cbz20/khtpp/tree/main/examples/tests
+
+
+## 7. Descoberta decisiva: a entrada e a saída específicas de T_a foram localizadas
+
+A página do atlas oficial de `kht++` para `patterns/T_a` está acessível:
+https://cbz20.raspberryip.com/code/khtpp/examples/RasmussenSOfSatellites/patterns/T_a.html
+
+Ela identifica expressamente o padrão de winding number zero (T_a) como um tangle pretzel ((2,-3)) e fornece a entrada:
+```
+l1.r1.y2.x0.y2.x0.y2.u1
+,1
+```
+A página apresenta a saída Bar–Natan (widetilde{BN}(T)), gerada por `kht++ v0.1-50-g37c69fa`, com uma única cadeia:
+```
+1) h^-2 q^-2 δ^1
+⬯~~S~>⬮—>⬮~>⬮—>⬮~>⬯<—⬯<~⬮<—⬮
+```
+A cadeia contém nove idempotentes, em sequência de tipos de símbolos
+[
+	ext{⬯},	ext{⬮},	ext{⬮},	ext{⬮},	ext{⬮},	ext{⬯},	ext{⬯},	ext{⬮},	ext{⬮},
+]
+isto é, cinco ocorrências de `⬮` e quatro de `⬯`. Os oito morfismos são, na leitura da saída, (S,D,S,D,S,D,S,D), com a primeira seta (S) explicitada e as setas iguais a (D) omitidas conforme a convenção da documentação. Isso confirma independentemente a estrutura de nove vértices e o padrão de rótulos da cadeia, mas **não** confirma a sequência 3+6 enunciada no Exemplo 5.3.
+
+A documentação oficial de saída explica que `⬮` e `⬯` são os dois idempotentes da álgebra de quiver; potências de (D) preservam o tipo, potências pares de (S) preservam o tipo e potências ímpares de (S) trocam o tipo. A notação é, portanto, a codificação algébrica dos dois tipos de objetos. A saída de (T_a) não fornece, na página consultada, a correspondência nominal explícita entre cada glifo e os símbolos (ullet,circ) da figura do artigo. Mesmo sem fixar essa correspondência, as multiplicidades 5+4 não podem ser transformadas em 3+6 por mera troca dos nomes dos dois tipos.
+
+## 8. Consequência lógica e correção do estado anterior
+
+A afirmação anterior de que a base computacional específica não havia sido localizada está superada. A base foi encontrada e a página pública contém tanto a entrada quanto a saída computacional específica de (T_a).
+
+Há agora uma discrepância documental real entre:
+- saída computacional do atlas: multiplicidades de idempotentes 5 e 4;
+- texto do Exemplo 5.3: multiplicidades geométricas 3 e 6, associadas aos dois arcos da parametrização.
+
+Ainda não é legítimo concluir que o artigo está errado: precisamos verificar se a curva representada na página do atlas e a curva azul do Exemplo 5.3 são exatamente o mesmo objeto normalizado, e se a cadeia exibida é a mesma versão do complexo usada na Figura 12(c). O atlas diz que (T_a) é o padrão de winding number zero e a saída é (widetilde{BN}(T)), o que torna a comparação muito forte, mas a identificação final exige cotejo de convenções e normalizações.
+
+## 9. Próximas verificações, reformuladas
+
+1. Comparar a imagem do tangle na página do atlas com o diagrama (T_a) do artigo, verificando orientação, winding number e convenção de fechamento.
+2. Confrontar a cadeia exata do atlas com a fórmula do Exemplo 5.1 e com a Figura 12(c), sem atribuir ainda (ullet/circ) a `⬮/`⬯.
+3. Verificar se o texto do Exemplo 5.3 conta interseções da curva azul após alguma isotopia ou simplificação que altere a parametrização; isotopia não pode alterar o número mínimo geométrico de interseções sem que se esclareça qual curva/representante está sendo contado.
+4. Só depois determinar se a divergência é erro de leitura, diferença de representantes, normalização, ou inconsistência tipográfica publicada.

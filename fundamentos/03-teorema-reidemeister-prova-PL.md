@@ -575,6 +575,48 @@ Fica demonstrada a existência de uma faixa tubular separadora para todo núcleo
 
 A classificação completa do Tipo III continua pendente apenas depois desse núcleo: colares de entrada e saída, incidências na fronteira do triângulo e compatibilidade com as peças adjacentes. Não se afirma ainda que o lema, sozinho, feche a redução de toda peça.
 
+## 21. Extensão da separação às extremidades da peça regular
+
+A seção 20 isolou deliberadamente um núcleo compacto. Para a peça triangular efetiva, é possível fortalecer o resultado quando o ramo espacial completo que atravessa a peça é disjunto do disco, inclusive nos pontos cuja projeção pertence à fronteira do triângulo.
+
+### 21.1. Lema com extremidades transversais
+
+Seja \(D\subset\{z=0\}\) um triângulo fechado e seja
+\[
+\gamma:[0,1]\to\mathbb R^3,\qquad
+\gamma(s)=(x(s),y(s),h(s))
+\]
+um arco PL. Suponha que:
+
+1. \(p\circ\gamma\) seja um arco PL simples;
+2. \(p\circ\gamma((0,1))\subset\operatorname{int}(D)\), e os extremos projetados pertençam a \(\partial D\), transversalmente;
+3. \(\gamma([0,1])\cap D=\varnothing\).
+
+Então \(h(s)\ne0\) para todo \(s\in[0,1]\). Pela continuidade e conexidade do intervalo, \(h\) tem sinal constante; pela compacidade, existe \(\delta>0\) tal que
+\[
+|h(s)|\geq\delta\quad\text{para todo }s\in[0,1].
+\]
+Em particular, a separação vertical vale até os extremos projetados. Pode-se escolher uma faixa PL \(U\subset D\) contendo toda a projeção do arco e uma vizinhança \(U\times(-\delta/2,\delta/2)\) que não encontra \(\gamma\).
+
+**Demonstração.** Como \(\gamma(s)\notin D\subset\{z=0\}\), não pode ocorrer \(h(s)=0\): se isso ocorresse, a projeção estaria em \(D\) e o ponto espacial pertenceria ao próprio disco. Portanto \(h\) é uma função contínua não nula no intervalo conexo compacto. Seu sinal é constante e seu módulo tem mínimo estritamente positivo. A escolha de \(U\) decorre da simplicidade e compacidade da projeção, com uma faixa PL suficientemente estreita no triângulo. \(\square\)
+
+### 21.2. O que o lema realmente resolve
+
+Sob essas hipóteses, a preocupação da seção 20 com uma possível perda de separação vertical nas extremidades desaparece: ela só ocorreria se o ramo espacial tocasse o disco, situação excluída pela hipótese 3. A transversalidade dos extremos projetados permite fixar colares de entrada e saída na fronteira do triângulo, desde que o movimento considerado mantenha esses colares estacionários.
+
+O lema, contudo, não garante por si só que toda peça classificada como Tipo III satisfaz as hipóteses 1–3. Em particular, a classificação combinatória da projeção deve assegurar que o trecho é um único arco simples, e a construção tridimensional deve assegurar que o arco espacial não toca o disco nem em seus extremos.
+
+### 21.3. Compatibilidade e fronteira lógica
+
+Mesmo quando o lema se aplica a uma peça isolada, ainda é necessário verificar que:
+
+- as escolhas dos colares coincidem com as escolhas nas peças adjacentes;
+- nenhum outro ramo projetado entra na faixa escolhida;
+- a isotopia da aresta móvel é fixa nesses colares;
+- a sequência de isotopias locais pode ser concatenada sem alterar as configurações já tratadas.
+
+Portanto, a separação tridimensional da peça regular fica resolvida **condicionalmente às hipóteses geométricas explícitas**. A passagem de todas as peças da triangulação para uma sequência global de movimentos de Reidemeister continua sendo uma etapa independente.
+
 ## 7. Referências
 
 - A. Kawauchi, *A Survey of Knot Theory*, Birkhäuser Verlag, Basel, Boston, Berlin, 1996, Appendix A, “The equivalence of several notions of ‘link equivalence’”, pp. 221–223, especialmente Theorems A.3 e A.4. DOI: [10.1007/978-3-0348-9227-8](https://doi.org/10.1007/978-3-0348-9227-8).

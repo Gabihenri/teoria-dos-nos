@@ -168,3 +168,4 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Fixação geométrica de s₄(0) pelo twist D₀ — 14/12/2026](fixacao-geometrica-s4-zero-twist-D0-2026-12-14.md)
 
 - [Arcos parametrizadores como laços baseados e ação de D₀ — 14/12/2026](arcos-baseados-acao-fundamental-D0-2026-12-14.md)
+- [Decodificação algébrica de s₄(0): número de geradores e regras de graduação — 14/12/2026](decodificacao-algebrica-s4-zero-e-regras-de-graduacao-2026-12-14.md)

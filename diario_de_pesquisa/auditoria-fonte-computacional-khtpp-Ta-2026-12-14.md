@@ -224,3 +224,20 @@ Resta uma contradição **geométrica de atribuição**, não uma discrepância 
 Logo, pelo menos uma das duas afirmações geométricas da p. 272 (qual arco tem três/seis encontros) ou a regra de identificação de arcos e vértices da p. 271 está invertida em relação às outras. A evidência textual e algébrica não permite escolher qual sem contar diretamente as interseções na Figura 12(a,b) ou consultar os dados suplementares [24]. Não afirmar que o erro está necessariamente na frase de atribuição dos geradores.
 
 **Conclusão:** complexo do Exemplo 5.1 = saída kht++ = 3 (circ)+6 (ullet); a pendência é somente a correspondência entre os arcos da parametrização e esses dois tipos na explicação geométrica.
+
+
+## 16. Cotejo final das páginas impressas 270–272 (screenshots do PDF oficial)
+
+Nova inspeção direta dos screenshots das páginas impressas 270, 271 e 272, sem depender do OCR, fixa o estado:
+
+**P. 270 — cadeia algébrica.** A sequência de tipos na cadeia é (circ,ullet,ullet,ullet,ullet,circ,circ,ullet,ullet), isto é, três objetos (circ) e seis (ullet). Os nove idempotentes da página específica kht++ para (T_a) coincidem posição por posição sob ⬯↔(circ) e ⬮↔(ullet). O complexo e o cálculo computacional concordam.
+
+**P. 271 — regra geométrica.** O parágrafo que explica a parametrização diz que uma interseção no arco cinzento superior produz um objeto (circ), enquanto uma interseção no arco esquerdo produz um objeto (ullet). A Figura 12(b) mostra a mesma tipagem no quiver embutido: vértice superior aberto e vértice esquerdo preenchido.
+
+**P. 272 — descrição de interseções.** O Exemplo 5.3 afirma que a curva azul intersecta o arco esquerdo três vezes e o outro arco seis vezes; logo depois, afirma que o complexo correspondente tem três geradores (circ) e seis geradores (ullet), e que coincide com o complexo do Exemplo 5.1.
+
+**Contradição localizada.** Se a regra da p. 271 for aplicada literalmente à contagem da p. 272, três interseções no arco esquerdo dariam três (ullet), e seis no arco superior dariam seis (circ). Mas o complexo da p. 270, a saída kht++ e a frase final do Exemplo 5.3 dão três (circ) e seis (ullet). Assim, a inconsistência está na correspondência arco↔tipo ou na identificação de qual arco foi contado três/seis vezes. Não é uma discrepância do complexo nem da saída computacional.
+
+A afirmação dos autores de que o complexo geométrico coincide com (mathcal D(T_a)) reforça que a tradução global foi pretendida como consistente; ainda assim, os enunciados locais citados não podem ser simultaneamente verdadeiros sob a mesma convenção. A reconstrução independente da curva/parametrização ou os dados originais [24] devem decidir qual descrição local foi invertida. Não propor errata específica ainda.
+
+Fontes primárias: screenshots do PDF oficial, páginas impressas 270–272; saída kht++ para (T_a) e documentação dos idempotentes.

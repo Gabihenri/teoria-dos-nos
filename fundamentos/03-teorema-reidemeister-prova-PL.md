@@ -355,6 +355,49 @@ Portanto, a alternativa “\(\Omega_2\) ou isotopia planar” tem uma leitura lo
 
 O modelo identifica os dois mecanismos possíveis, mas não prova ainda que a passagem de qualquer peça do Tipo III possa ser perturbada, relativamente à fronteira, para uma dessas duas situações sem introduzir outros eventos. Para fechar essa etapa será necessário explicitar a função de altura do arco móvel sobre a peça, controlar os pontos em que ele encontra a fronteira e demonstrar que a perturbação pode ser feita sem alterar os movimentos triangulares vizinhos.
 
+## 15. Lema de subdivisão relativa à fronteira: separação das peças
+
+A pendência comum aos Tipos I–III não é apenas desenhar os modelos locais: é garantir que a região triangular admite uma subdivisão finita que isole cruzamentos, vértices e ramos simples, sem perder o controle da fronteira externa. Nesta seção provamos essa parte combinatória da redução.
+
+### 15.1. Hipóteses
+
+Seja \(T\subset\mathbb R^2\) um triângulo compacto e seja \(G\subset T\) um grafo PL finito, obtido pela interseção do diagrama projetado com \(T\), depois de uma perturbação em posição geral. Supomos:
+
+1. nenhum vértice de \(G\) está em \(\partial T\);
+2. os cruzamentos interiores são duplos e transversais;
+3. não há sobreposição de arestas nem coincidência de trechos;
+4. \(G\cap\partial T\) é finito e transversal, e esses pontos são tratados como vértices da subdivisão da fronteira.
+
+Os vértices de \(G\) incluem os vértices originais do diagrama, os cruzamentos projetados e os pontos de encontro com \(\partial T\).
+
+### 15.2. Lema de isolamento
+
+**Lema.** Sob as hipóteses acima, existe uma subdivisão PL finita de \(T\), relativa à sua fronteira, cujas peças triangulares têm interiores de um dos seguintes tipos:
+
+- contêm exatamente um cruzamento de \(G\), com os dois ramos atravessando a peça;
+- contêm exatamente um vértice ordinário de \(G\) e os dois trechos incidentes;
+- encontram um único trecho aberto de uma aresta de \(G\), sem vértice ou cruzamento;
+- não encontram \(G\).
+
+**Demonstração.** Como \(G\) é um grafo PL finito, seu conjunto \(V\) de vértices e cruzamentos é finito. Escolhem-se em torno de cada ponto interior de \(V\) pequenos discos PL fechados, dois a dois disjuntos e contidos no interior de \(T\). Os discos em torno dos cruzamentos são escolhidos de modo que contenham somente os dois ramos incidentes; os discos em torno dos vértices ordinários contêm somente as arestas incidentes a esse vértice. Os raios podem ser escolhidos menores que a distância positiva entre os pontos distintos de \(V\), e menores que a distância dos vértices interiores à fronteira.
+
+Após remover os interiores desses discos, os trechos restantes de \(G\) são uma união finita de arcos PL compactos, dois a dois disjuntos. De fato, quaisquer interseções entre ramos teriam de ser vértices ou cruzamentos, já removidos; a ausência de sobreposição exclui interseções ao longo de segmentos. Para cada arco restante escolhe-se uma vizinhança PL estreita, em forma de faixa, de modo que as faixas sejam duas a duas disjuntas e não encontrem os discos já escolhidos. Isso é possível porque há um número finito de arcos compactos disjuntos, logo a distância entre cada par é positiva.
+
+Triangulam-se os discos e as faixas de modo que cada triângulo interior de uma faixa encontre somente o arco central correspondente, e cada triângulo dos discos contenha apenas a configuração singular isolada. O fecho da região restante é um conjunto PL compacto sem pontos de \(G\) no interior; triangula-se essa região sem acrescentar pontos de \(G\). Refinamentos nas arestas comuns fazem coincidir as triangulações adjacentes. Na fronteira externa, incluem-se como vértices todos os pontos de \(G\cap\partial T\) e preserva-se a subdivisão induzida. Como todas as operações são finitas, obtém-se uma triangulação finita de \(T\) relativa à fronteira, com os quatro tipos descritos. \(\square\)
+
+### 15.3. Alcance exato do lema
+
+O lema demonstra a existência da subdivisão geométrica que separa os cruzamentos, os vértices e os ramos simples. Ele torna rigorosa a parte de exaustividade combinatória da construção dos quatro tipos, sob as hipóteses de posição geral.
+
+Ele **não** demonstra que mover o triângulo através de cada peça produz, relativamente à sua fronteira, apenas a sequência local indicada na tabela de Prasolov–Sossinsky. Em particular, continuam pendentes:
+
+1. a extensão de cada modelo local às bordas da peça, com os pontos de entrada e saída fixados;
+2. a verificação de que a altura do triângulo móvel em relação aos ramos superiores e inferiores permanece compatível durante cada submovimento;
+3. a compatibilidade temporal entre movimentos em peças adjacentes, sobretudo ao atravessar arestas comuns da triangulação;
+4. o tratamento dos pontos \(G\cap\partial T\) e das arestas adjacentes ao triângulo maior, incluindo a preparação por \(\Omega_1\) quando necessária.
+
+Portanto, a subdivisão finita e a cobertura pelos quatro tipos estão demonstradas; a passagem de cada peça a uma sequência de movimentos de Reidemeister ainda requer o lema local relativo à fronteira.
+
 ## 7. Referências
 
 - A. Kawauchi, *A Survey of Knot Theory*, Birkhäuser Verlag, Basel, Boston, Berlin, 1996, Appendix A, “The equivalence of several notions of ‘link equivalence’”, pp. 221–223, especialmente Theorems A.3 e A.4. DOI: [10.1007/978-3-0348-9227-8](https://doi.org/10.1007/978-3-0348-9227-8).

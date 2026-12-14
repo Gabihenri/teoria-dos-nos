@@ -48,3 +48,10 @@ Table 1 of Kotelskiy–Watson–Zibrowius gives one special component of slope i
 ## Continuous integration
 
 GitHub Actions runs the standard-library unittest suite on pushes and pull requests that change this directory. The 23 tests passed on Python 3.12 in run 5, commit `0b1b925bf3fcdd7c85cfb99874cccf5f907fc189`.
+
+
+## Published example: the figure-eight tangle T41
+
+Table 1 of Kotelskiy–Watson–Zibrowius gives the Khovanov line data
+`{(inf,3,special), (inf,4,special), (4,3,rational)}`.
+For both coefficient groups Z and Z/2, `Theta(T41)={inf}`; the line set is not exceptional because its infinity fiber is not grading-consistent. The rational infinity filling is thin, while the rational zero filling is not. A regression test checks the complete support-point/gap profile and these two fillings.

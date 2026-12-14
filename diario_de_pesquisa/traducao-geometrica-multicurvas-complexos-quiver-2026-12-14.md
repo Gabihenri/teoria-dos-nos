@@ -3041,3 +3041,58 @@ A matriz \(M_{\rm ef}\) da etapa 45 tem determinante \(+1\), portanto representa
 **Estado:** representação de \(m\) por \(R\) e relações de conjugação — demonstradas por cálculo; identificação da ordem geométrica entre \(R\), rotação e colagem — ainda em aberto. Não há alteração nos invariantes calculados; esta etapa corrige apenas a estrutura algébrica usada para interpretá-los.
 
 Fontes: Kotelskiy–Watson–Zibrowius, Definição 1.11, §§5.1–5.2; cálculos matriciais reproduzíveis acima.
+
+
+## 58. Não comutatividade: dois ordenamentos possíveis produzem slopes diferentes
+
+Para tornar explícito por que a ordem das operações não pode ser omitida, tomamos apenas como teste algébrico a matriz condicional
+\[
+M=\begin{pmatrix}0&1\\-1&4\end{pmatrix}
+\]
+e a reflexão de slopes
+\[
+R=\begin{pmatrix}1&0\\0&-1\end{pmatrix}.
+\]
+Não afirmamos que \(M\) seja a rotação geométrica; usamos a matriz somente para comparar as duas ordens possíveis.
+
+### 58.1. Espelho primeiro, transformação orientada depois
+
+\[
+MR=\begin{pmatrix}0&-1\\-1&-4\end{pmatrix},
+\qquad \det(MR)=-1.
+\]
+A ação na coordenada \(x=p/q\) é
+\[
+x\longmapsto \frac{-1-4x}{-x}=4+\frac1x.
+\]
+Assim,
+\[
+\infty\mapsto4,\qquad4\mapsto\frac{17}{4}.
+\]
+
+### 58.2. Transformação orientada primeiro, espelho depois
+
+\[
+RM=\begin{pmatrix}0&1\\1&-4\end{pmatrix},
+\qquad \det(RM)=-1.
+\]
+A ação é
+\[
+x\longmapsto\frac{1-4x}{x}=\frac1x-4,
+\]
+e portanto
+\[
+\infty\mapsto-4,\qquad4\mapsto-\frac{15}{4}.
+\]
+
+### 58.3. Conclusão do teste
+
+As duas composições não coincidem:
+\[
+MR\ne RM.
+\]
+Elas produzem imagens distintas até mesmo para o slope \(4\), \(17/4\) contra \(-15/4\). Portanto, não é legítimo usar a transformação efetiva inferida em etapas anteriores sem primeiro fixar o diagrama de composição das operações geométricas.
+
+Este cálculo também mostra que não basta observar que \(T_b\) contém slopes \(4\) e \(15/4\): o espelhamento muda sinais, e a ordem da rotação/identificação pode alterar os valores. O teste decisivo continua sendo a homeomorfia marcada da fronteira seguida do cálculo Floer da colagem.
+
+**Classificação:** identidades algébricas demonstradas; associação de \(M\) à rotação física e escolha entre \(MR\) e \(RM\) não estabelecidas. Nenhuma conclusão topológica nova é extraída deste teste.

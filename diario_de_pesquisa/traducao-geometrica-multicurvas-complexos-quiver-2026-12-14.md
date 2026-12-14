@@ -2928,3 +2928,61 @@ não incorporava explicitamente a etapa \(T_1\mapsto T_1^*\) do teorema de colag
 **Conclusão corrigida:** a operação de espelho do teorema de colagem está identificada e atua em slopes por \(s\mapsto-s\). A ação marcada da rotação que produz \(T_b\), e sua composição com a identificação da Figura 1, permanece em aberto. A matriz \(M_{\rm ef}\) continua apenas uma hipótese condicional de correspondência, não a matriz do gluing theorem.
 
 Fontes primárias: Kotelskiy–Watson–Zibrowius, Definição 1.11, Figura 1, Teorema 5.8, Lema 5.9, §7.8 e Tabelas 1–2.
+
+
+## 56. Auditoria da base KWZ21a: confronto entre as saídas originais de kht++ e as Tabelas 1–2
+
+### 56.1. Recuperação da fonte de dados citada pelos autores
+
+A bibliografia do artigo identifica explicitamente KWZ21a como a base de dados dos invariantes de tangles calculados com kht++, incluindo os dados brutos e as orientações usados para fixar o \(\delta\)-grading absoluto. O índice público da base contém entradas separadas para \(T_{4_1}\) e \(T_b\):
+https://cbz20.raspberryip.com/code/khtpp/examples/ThinLinksAndConwaySpheres.html
+
+Páginas de dados:
+- \(T_{4_1}\): https://cbz20.raspberryip.com/code/khtpp/examples/ThinLinksAndConwaySpheres/T_4_1.html
+- \(T_b\): https://cbz20.raspberryip.com/code/khtpp/examples/ThinLinksAndConwaySpheres/T_b.html
+
+### 56.2. Saída bruta de \(T_{4_1}\)
+
+A entrada \(T_{4_1}\) registra o input Morse
+\[
+\texttt{r1.y0.y2.l4.y3.y3.y2.y2.y2.u1.y1.y1.u0},\quad (1,0).
+\]
+Na seção Khovanov multicurve, a saída apresenta:
+- uma componente racional \(r(4)\), com \(\delta_{|}=5/2\);
+- uma componente especial \(s_4(\infty)\), com \(\delta_-=3\);
+- uma componente especial \(s_4(\infty)\), com \(\delta_-=4\).
+
+Isso confirma diretamente o suporte e os dois níveis especiais usados na Tabela 1. A notação da página bruta inclui também as graduações \(h,q\); não se deve descartá-las quando se estudar shifts absolutos.
+
+### 56.3. Saída bruta de \(T_b\)
+
+A entrada \(T_b\) registra o input Morse
+\[
+\texttt{l1.r3.y2.x0.y2.y1.y1.y1.y2.y2.x0.u1.l2.x1.y3.y3.y2.y2.y2.x1.y3.y3.u4.u2},\quad (1,1).
+\]
+A página bruta de \(\widetilde{\mathrm{Kh}}(T_b)\) exibe 27 geradores/componentes listados. Agrupando as linhas pelo tipo, slope e \(\delta\)-grading, obtemos:
+- \(s_4(\infty)\): 4 ocorrências em \(\delta_-=11/2\), 12 ocorrências em \(\delta_-=9/2\), 8 ocorrências em \(\delta_-=7/2\);
+- \(s_4(4)\): uma ocorrência em \(\delta_{|}=3\) e uma em \(\delta_{|}=4\);
+- \(r_1(15/4)\): uma ocorrência em \(\delta_{|}=3\).
+
+A soma \(4+12+8+2+1=27\) confere com a quantidade de linhas da saída Khovanov bruta. Os dados reproduzem a Tabela 2 do artigo. A página contém variantes de apresentação para diferentes opções de cálculo; a agregação acima é feita sobre a saída Khovanov, não sobre as saídas Bar–Natan.
+
+### 56.4. O que esse confronto prova — e o que não prova
+
+O confronto independente entre o artigo e a base original confirma:
+1. os dois inputs Morse usados nas etapas 51 e 55;
+2. o suporte de slopes de \(T_{4_1}\) e \(T_b\);
+3. as multiplicidades e os \(\delta\)-gradings absolutos tabulados;
+4. que a discrepância de multiplicidade não é erro de transcrição da Tabela 2.
+
+Ele **não** fornece, por si só, a matriz da rotação de \(\pi/2\). A base lista o tangle e seu invariante calculado, mas a página de dados não fornece uma decomposição computacional de \(T_b\) em duas cópias de \(T_{4_1}\) com a identificação marcada da fronteira. A matriz deve vir da homeomorfia de fronteira, e o invariante da soma deve ser obtido pelo teorema de colagem, não por união das listas.
+
+### 56.5. Estado da investigação
+
+- Dados brutos e graduações de \(T_{4_1}\): conferidos.
+- Dados brutos e graduações de \(T_b\): conferidos.
+- Correspondência de slopes para a primeira cópia espelhada: \(\{\infty,4\}\mapsto\{\infty,-4\}\) no nível do suporte, conforme a convenção de espelho do artigo.
+- Homeomorfia marcada que realiza a rotação de \(\pi/2\) na segunda cópia: ainda não reconstruída.
+- Cálculo da homologia de Floer da colagem a partir das duas multicurvas completas: ainda não realizado.
+
+Fontes: artigo, Tabelas 1–2 e referência KWZ21a; páginas primárias kht++ acima.

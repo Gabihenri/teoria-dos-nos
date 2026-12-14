@@ -289,6 +289,44 @@ A distinção é útil: há três posições possíveis para o ramo móvel relat
 
 **Conclusão local:** o modelo fornece um filme explícito com um único instante de triplo ponto projetado, sem interseção espacial, e mostra a troca da ordem dos dois cruzamentos ao longo do terceiro ramo. Ele verifica o mecanismo geométrico do movimento RIII em todas as ordens estritas de altura. Não demonstra, por si só, que toda peça de Tipo I pode ser colocada nessa forma por isotopia planar relativa à fronteira; essa normalização é parte do lema de redução ainda pendente.
 
+## 13. Normalização local do Tipo I e primeiro modelo do Tipo II
+
+### 13.1. Normalização planar do cruzamento (Tipo I)
+
+Seja \(p\) um cruzamento transversal isolado no interior de uma peça triangular. Em uma vizinhança suficientemente pequena de \(p\), o diagrama é a união de dois arcos suaves (ou segmentos poligonais após subdivisão) cujas tangentes são linearmente independentes.
+
+No caso suave, o teorema da função inversa permite escolher coordenadas locais \((u,v)\) nas quais os dois arcos são os eixos \(u=0\) e \(v=0\). No caso PL, subdividem-se os dois arcos no ponto de cruzamento; como os segmentos são não paralelos, uma transformação linear invertível leva suas direções às direções coordenadas. Portanto, a configuração projetada de um cruzamento transversal isolado é localmente equivalente, por homeomorfismo (linear no caso PL), ao modelo de cruzamento de eixos usado na seção 12.
+
+A informação de sobre/baixo não é alterada por essa mudança de coordenadas: ela é um dado independente, determinado pelas alturas espaciais dos dois ramos. A normalização planar, portanto, reduz a geometria projetada do Tipo I ao modelo local, preservando a informação de cruzamento.
+
+**Limite:** essa normalização vale numa vizinhança do cruzamento. Para usá-la na peça triangular inteira, é necessário compatibilizar a vizinhança com os quatro pontos em que os ramos encontram a fronteira da peça. Não afirmamos ainda essa extensão relativa à fronteira.
+
+### 13.2. Tipo II: modelo de tangência que gera dois cruzamentos
+
+O modelo planar padrão para o nascimento ou desaparecimento de um par de cruzamentos é
+
+\[
+C_0(s)=(s,0,1),\qquad
+C_1(s;t)=(s,s^2-t,0).
+\]
+
+A projeção \((x,y,z)\mapsto(x,y)\) produz a reta \(y=0\) e a parábola \(y=s^2-t\). Para \(t>0\), há dois cruzamentos, em \(s=\pm\sqrt t\); para \(t<0\), não há cruzamentos; em \(t=0\), ocorre uma tangência quadrática na origem.
+
+No espaço, as duas curvas permanecem disjuntas porque suas alturas são respectivamente \(1\) e \(0\). Logo, a família descreve uma criação/aniquilação de dois cruzamentos sem colisão espacial: o evento é Reidemeister II. As duas interseções têm dados de sobre/baixo coerentes, pois o ramo \(C_0\) está acima do ramo \(C_1\) durante toda a família.
+
+Esse modelo explica o mecanismo diagramático que pode aparecer numa peça do Tipo II quando a passagem do vértice e dos dois segmentos incidentes produz uma tangência entre dois ramos projetados. A alternativa de isotopia planar corresponde ao caso em que a passagem não cria nem elimina um par de interseções.
+
+**Limite:** a parametrização é um modelo local genérico de tangência, não uma identificação automática de toda peça Tipo II com essa forma. Para concluir a classificação geométrica da peça, ainda é necessário relacionar os dois braços incidentes ao vértice e a trajetória do triângulo móvel, com a fronteira fixada. A fonte Prasolov–Sossinsky afirma \(\Omega_2\) ou isotopia planar; a redução detalhada da peça a esta parametrização permanece a demonstrar.
+
+### 13.3. Distinção entre os tipos II e III
+
+A diferença combinatória está no conteúdo da peça antes do movimento:
+
+- Tipo II contém um vértice do diagrama e os dois trechos incidentes; a passagem pode alterar a maneira como esses dois trechos se encontram com o ramo que delimita a peça.
+- Tipo III contém apenas um trecho interior de uma aresta, sem vértice; a passagem é ao longo de um ramo simples.
+
+Ambos podem produzir um par de cruzamentos (RII) ou apenas uma deformação planar. A classificação da fonte não autoriza concluir que sempre ocorre RII: a escolha de altura e o modo como o arco móvel atravessa a peça distinguem os casos.
+
 ## 7. Referências
 
 - A. Kawauchi, *A Survey of Knot Theory*, Birkhäuser Verlag, Basel, Boston, Berlin, 1996, Appendix A, “The equivalence of several notions of ‘link equivalence’”, pp. 221–223, especialmente Theorems A.3 e A.4. DOI: [10.1007/978-3-0348-9227-8](https://doi.org/10.1007/978-3-0348-9227-8).

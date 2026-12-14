@@ -19,6 +19,8 @@ Priorizar textos de referência, artigos originais dos invariantes e fontes que 
 
 - V. Manturov, *Knot Theory*, 2nd ed., CRC Press, 2018, §2.1. ISBN 978-1-1385-6124-3. Consultado para a discussão de enlaces poligonais e arredondamento local; não citado como prova de suavização relativa de famílias.
 
+- D. N. Yetter, *Functorial Knot Theory: Categories of Tangles, Coherence, Categorical Deformations, and Topological Invariants*, Series on Knots and Everything, vol. 26, World Scientific, 2001, ISBN 981-02-4443-6, cap. 2. A cópia digital consultada foi localizada em plataforma de terceiros; confirmar paginação e cotejar com exemplar editorial antes de citações textuais precisas.
+
 ## Observações de auditoria
 
 A auditoria localizou e consultou a referência [10]: A. Kawauchi, *A Survey of Knot Theory*, Appendix A, pp. 221–223. O capítulo PL foi atualizado para seguir diretamente os Teoremas A.3 e A.4 de Kawauchi. A exposição autônoma dos subcasos locais da passagem de disk moves triangulados a movimentos de Reidemeister ainda requer figuras e verificação detalhada.

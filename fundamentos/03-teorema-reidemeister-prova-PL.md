@@ -128,6 +128,48 @@ Não forçaremos a ponte suave-PL. Para fechar a exposição PL, a rota mais seg
 
 Uma fonte introdutória consultada, Manturov, *Knot Theory*, 2ª ed. (2018), §2.1, descreve a aproximação de nós suaves por linhas poligonais e ressalta que a aproximação precisa ser suficientemente boa para que um pequeno arredondamento preserve a classe de isotopia. Isso sustenta apenas a cautela sobre suavização de um objeto, não o lema relativo de famílias acima.
 
+## 10. Rota direta por movimentos triangulares elementares
+
+A auditoria encontrou uma alternativa à suavização relativa: decompor a isotopia PL em movimentos triangulares e estudar diretamente a projeção de cada movimento.
+
+### 10.1. Movimento elementar
+
+A operação básica substitui uma aresta \([A,B]\) de um enlace poligonal por duas arestas \([A,C]\cup[C,B]\), onde o triângulo \(\Delta=[A,B,C]\) satisfaz a condição de não encontrar as demais arestas do enlace (exceto nas incidências previstas na fronteira). A operação inversa remove o vértice \(C\).
+
+A condição de disjunção é essencial: sem ela, a substituição pode não definir um movimento elementar admissível. Uma isotopia PL pode ser decomposta em um número finito de operações desse tipo, após subdivisões apropriadas; essa é a estrutura usada em exposições PL do teorema.
+
+### 10.2. Projeção do triângulo
+
+Fixe uma direção de projeção genérica para o enlace e para o triângulo do movimento. Há duas situações geométricas iniciais:
+
+- a projeção do triângulo tem dimensão 2: sua imagem é um triângulo plano não degenerado;
+- a projeção do triângulo tem dimensão menor: a imagem é um segmento ou ponto, caso degenerado que deve ser evitado por escolha genérica da direção, ou tratado por uma perturbação da direção.
+
+No caso não degenerado, outras arestas do enlace podem projetar-se sobre o interior do triângulo, embora no espaço sejam disjuntas do triângulo. A ordem de altura determina quais ramos passam por cima e por baixo. A análise diagramática precisa subdividir o triângulo projetado de modo que cada região contenha apenas uma configuração simples de ramos projetados.
+
+### 10.3. O que as fontes efetivamente dão
+
+Yetter, *Functorial Knot Theory* (World Scientific, 2001), capítulo 2, discute a prova PL e a necessidade de subdividir movimentos triangulares para evitar projeções intermediárias não regulares; também descreve como escolher subdivisões próximas ao novo arco. A exposição consultada está em uma cópia digital do livro e deve ser conferida contra uma edição editorial antes de fixar paginação bibliográfica.
+
+Ciurca et al., *Knot for Knovices* (2019), §2.1, apresenta uma prova para enlaces poligonais: reduz a isotopia a uma substituição de aresta por dois lados de triângulo e subdivide a região projetada em quatro tipos de peças; a fonte deixa os desenhos detalhados como exercício. Portanto, confirma a estratégia, mas não fornece uma classificação autônoma pronta para ser copiada.
+
+Uma exposição de Manturov, *Knot Theory* (CRC Press, 2004), descreve o movimento elementar \([A,B]\mapsto[A,C]\cup[C,B]\) sob a condição de que o triângulo não intercepte outras arestas. A referência serve como confirmação da definição do movimento, não como prova completa da classificação diagramática.
+
+### 10.4. Lema local que falta
+
+Para cada movimento triangular admissível \(\Delta\), precisamos demonstrar:
+
+1. existe uma subdivisão finita de \(\Delta\) e uma escolha genérica da direção de projeção para que os diagramas nos extremos de cada submovimento sejam regulares;
+2. em cada submovimento, a mudança do diagrama é uma isotopia planar ou uma sequência finita de movimentos RI, RII e RIII;
+3. as informações de sobre/baixo são determinadas pela posição espacial dos segmentos e não são perdidas na projeção;
+4. as subdivisões escolhidas para movimentos triangulares consecutivos são compatíveis, ou podem ser refinadas a uma subdivisão comum.
+
+**Cuidado lógico:** dizer que a projeção do triângulo tem quatro tipos de peças não é suficiente sem definir precisamente os tipos, mostrar que cobrem todas as configurações e desenhar as sequências de movimentos correspondentes. A enumeração ainda não foi feita nesta pesquisa.
+
+### 10.5. Estado
+
+A rota PL direta está melhor delimitada e apoiada por fontes independentes. Não fechamos o lema local nem a prova completa. A próxima tarefa é formalizar a posição relativa dos segmentos projetados em relação ao triângulo e produzir uma classificação finita verificável, com diagramas e dados de altura.
+
 ## 7. Referências
 
 - A. Kawauchi, *A Survey of Knot Theory*, Birkhäuser Verlag, Basel, Boston, Berlin, 1996, Appendix A, “The equivalence of several notions of ‘link equivalence’”, pp. 221–223, especialmente Theorems A.3 e A.4. DOI: [10.1007/978-3-0348-9227-8](https://doi.org/10.1007/978-3-0348-9227-8).

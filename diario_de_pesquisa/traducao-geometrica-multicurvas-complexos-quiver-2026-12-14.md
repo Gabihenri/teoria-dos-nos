@@ -2207,7 +2207,7 @@ A=\begin{pmatrix}q&r\\p&s\end{pmatrix},
 Logo, se uma transformação \(\tau\) estiver representada por
 \(M=\begin{pmatrix}a&b\\c&d\end{pmatrix}\), sua ação na inclinação projetiva é
 \[
-\frac pq\longmapsto\frac{cp+dq}{ap+bq}
+\frac pq\longmapsto\frac{cq+dp}{aq+bp}
 \]
 quando se usa a convenção de vetores-coluna \((q,p)^T\) e \(M(q,p)^T\). Essa expressão é apenas a regra matricial geral; ainda não identifica qual \(M\) representa a rotação do diagrama \(T_{41}\) usada na construção de \(T_b\).
 

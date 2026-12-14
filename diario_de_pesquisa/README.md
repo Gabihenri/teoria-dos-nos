@@ -148,3 +148,4 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Auditoria da Figura 5 e da ação de inclinações — 14/12/2026](auditoria-figura5-twist-e-modelo-de-inclinacoes-2026-12-14.md)
 
 - [Prova geométrica por suporte disjunto para s_{2n}(0) — 14/12/2026](prova-suporte-disjunto-twist-s2n-2026-12-14.md)
+- [Correção de escopo: graduação relativa e suporte disjunto — 14/12/2026](correcao-escopo-graduacao-relativa-suporte-disjunto-2026-12-14.md)

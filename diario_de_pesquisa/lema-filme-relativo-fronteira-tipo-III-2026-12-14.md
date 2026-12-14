@@ -37,3 +37,10 @@ Foi acrescentado ao capítulo um resultado mais geral: dois arcos PL propriament
 Pondo a isotopia em posição geral relativamente a um arco fixo a, e mantendo colares dos extremos, as mudanças de a∩b_t ocorrem em número finito de eventos PL elementares. Depois de perturbação local, cada evento altera o número de interseções em dois, correspondendo a RII; entre eventos há isotopia planar.
 
 Aplicação é condicional: exige que a faixa regular do movimento triangular seja isolável como disco com apenas esses dois arcos e sem outras partes do diagrama no interior. Ainda falta verificar esse isolamento e a compatibilidade das alturas no movimento triangular tridimensional.
+
+
+## Critério tridimensional de lado constante
+
+Foi formalizado um critério local: se o trecho espacial do ramo simples estiver contido numa vizinhança produto U×[-ε,ε] de uma subfaixa U do disco, não tocar o disco e permanecer numa única componente U×(0,ε) ou U×(-ε,0), então seu lado em relação ao disco é constante. Se a aresta móvel permanece no disco, os cruzamentos projetados têm sobre/baixo coerente; os eventos de nascimento/aniquilação de pares são RII.
+
+A mera disjunção global do ramo com o disco não basta sem confinamento na vizinhança produto. Ainda falta provar, para cada peça Tipo III da triangulação, que a subfaixa, a vizinhança produto e os colares fixos podem ser escolhidos simultaneamente e de modo compatível com peças adjacentes.

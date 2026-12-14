@@ -992,3 +992,48 @@ Nenhum rótulo foi atribuído aos sete subarcos nesta seção, pois a identifica
 **Classificação:** regra local e fórmulas — publicadas e transcritas da demonstração de KWZ; aplicação à curva \(3/5\) — pendente; atribuição de rótulos individuais — não realizada.
 
 Fonte primária: Kotelskiy–Watson–Zibrowius, *Thin Links and Conway Spheres*, Compositio Math. 160 (2024), pp. 1501–1502, Figura 16 e prova dos resultados 6.1–6.4. https://doi.org/10.1112/S0010437X24007152.
+
+
+## 23. Auditoria visual da Figura 13(d): padrão de punctures e faces no recobrimento
+
+A inspeção direta da Figura 13(d) da versão publicada de *Thin Links and Conway Spheres* (p. 1498) permite refinar a correção da seção 21. O desenho mostra o recobrimento \(\mathbb R^2\setminus\mathbb Z^2\) com dois tipos distintos de marcação da rede: pontos circulares para punctures não especiais e quadrados para levantamentos do puncture especial. As marcações alternam-se na rede; portanto, não é correto afirmar que todos os pontos de \(\mathbb Z^2\) representam punctures não especiais.
+
+### 23.1. Padrão de paridade
+
+Escolhendo a origem e os eixos de modo que a fileira inferior/esquerda da malha comece em um ponto circular e os quadrados apareçam nas interseções alternadas, a Figura 13(d) é compatível com:
+- punctures especiais (quadrados): uma classe de paridade da rede, representável por \((1,1)\pmod 2\);
+- punctures não especiais (pontos circulares): as outras três classes de paridade.
+
+A identificação da classe especial depende da escolha da origem e da orientação dos eixos; o dado geométrico invariável é que os quadrados ocupam uma das quatro classes módulo \(2\), enquanto as outras três classes são pontos circulares. A convenção \((1,1)\) é uma normalização visual possível, não uma afirmação de que os autores fixaram coordenadas cartesianas absolutas na figura.
+
+Isso corrige explicitamente a seção 21.1: a afirmação de que “pontos inteiros são os marcadores dos punctures não especiais” era forte demais. O correto é que os pontos inteiros da rede contêm os levantamentos dos quatro punctures, com uma classe marcada por quadrados e as outras três por pontos.
+
+### 23.2. Verificação dos extremos da curva \(3/5\)
+
+Na normalização acima, os extremos da curva
+\[
+\lambda(t)=(1+5t,3t)
+\]
+são \((1,0)\) e \((6,3)\). Suas classes são
+\[
+(1,0)\pmod2,\qquad(0,1)\pmod2,
+\]
+ambas classes circulares, portanto não especiais. A escolha dos extremos continua compatível com a definição de curva racional que liga punctures não especiais.
+
+A prova de que não há puncture no interior permanece válida, agora de forma ainda mais forte: não há nenhum ponto da rede \(\mathbb Z^2\) no interior do segmento, independentemente de sua marcação como ponto ou quadrado. Com efeito, se \(1+5t\) e \(3t\) são inteiros, então \(5t,3t\in\mathbb Z\); como \(\gcd(5,3)=1\), \(t\in\mathbb Z\), impossível para \(0<t<1\).
+
+A contagem dos cruzamentos com as linhas inteiras e a palavra de tipos \(\bullet\circ\bullet\bullet\circ\bullet\) não são alteradas por essa correção. Ainda assim, a identificação precisa de quais faixas cinzentas são faces \(S\) ou \(D\) e de como cada subarco passa entre elas não está determinada apenas pela paridade dos extremos.
+
+### 23.3. Faces e parametrização
+
+A Figura 13(d) sombreia duas faces não adjacentes e suas preimagens no recobrimento; as linhas pontilhadas representam a parametrização levantada. O artigo identifica essa figura como o levantamento de \(\widetilde{\operatorname{BN}}(P_{2,-3})\), não como um diagrama universal do quiver. Portanto:
+- a malha e a alternância ponto/quadrado fornecem a localização dos punctures;
+- as regiões cinzentas mostram as preimagens das duas faces não adjacentes da parametrização;
+- as curvas azuis desenhadas são componentes do invariante daquele tangle específico;
+- não se deve interpretar automaticamente a curva azul da figura como a curva \(3/5\) em estudo.
+
+O próximo cálculo exige sobrepor a curva \(\lambda\) à parametrização levantada, identificando a face atravessada em cada intervalo e o tipo dessa face. Só depois será legítimo aplicar a regra da seção 22 para obter \(S^i\) ou \(D^{i/2}\).
+
+**Classificação:** distinção ponto/quadrado e alternância da marcação — confirmadas visualmente na Figura 13(d) e pelo texto da p. 1501; normalização da classe especial como \((1,1)\pmod2\) — escolha de coordenadas para a leitura da figura; compatibilidade dos extremos de \(\lambda\) — verificada nessa normalização; sequência de faces e rótulos dos diferenciais — pendentes.
+
+Fonte primária: Kotelskiy–Watson–Zibrowius, *Thin Links and Conway Spheres*, Compositio Math. 160 (2024), Figura 13(d), p. 1498; texto da seção 6.1, p. 1501. https://doi.org/10.1112/S0010437X24007152.

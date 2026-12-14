@@ -2,7 +2,7 @@
 
 ## Percurso recomendado
 
-1. **Fundamentos geométricos e topológicos**: definir nó, enlace, equivalência por isotopia ambiente, diagramas regulares e movimentos de Reidemeister.
+1. **Fundamentos geométricos e topológicos**: definir nós, enlaces, arcos, tangles, equivalência por isotopia ambiente, diagramas regulares e movimentos de Reidemeister.
 2. **Invariantes clássicos**: número mínimo de cruzamentos, polinômio de Alexander e polinômio de Jones. Estudar definições, normalizações, propriedades e limites de classificação.
 3. **Auditoria bibliográfica**: localizar textos originais e fontes didáticas confiáveis; registrar convenções e resultados conhecidos.
 4. **Escolha de problema**: formular uma questão precisa, verificar antecedentes e delimitar hipóteses.
@@ -14,6 +14,7 @@
   - [Fundamentos I — Nós, enlaces e equivalência](fundamentos/01-nos-enlaces-equivalencia.md)
   - [Fundamentos II — Prova do teorema de Reidemeister, caso suave](fundamentos/02-teorema-reidemeister-prova-suave.md)
   - [Fundamentos III — Prova do teorema de Reidemeister, categoria PL](fundamentos/03-teorema-reidemeister-prova-PL.md)
+  - [Fundamentos IV — Arcos relativos e tangles](fundamentos/04-arcos-relativos-e-tangles.md)
 - [Bibliografia](bibliografia/README.md)
 - [Diário de pesquisa](diario_de_pesquisa/README.md)
 - [Problemas abertos](problemas_abertos/README.md)
@@ -30,9 +31,9 @@ A linha de otimização da transversalidade angular de diagramas poligonais para
 
 ### Dinâmica topológica de fios e emaranhamentos
 
-A linha sobre fios flexíveis investiga estabilidade da classe topológica sob perturbações, distinção entre nós fechados e fios abertos (arcos relativos ou tangles), e a diferença entre cruzamentos projetados e interseções espaciais. Ver [Estabilidade topológica e geométrica de emaranhamentos](problemas_abertos/estabilidade-dinamica-emaranhamentos.md) e o [registro de pesquisa de 14/12/2026](diario_de_pesquisa/dinamica-topologica-fios-2026-12-14.md).
+A linha sobre fios flexíveis investiga estabilidade da classe topológica sob perturbações, distinção entre nós fechados e fios abertos. O modelo-base adotado é um arco próprio em (B^3), com extremos marcados e isotopia ambiente relativa à fronteira; tangles são a extensão para múltiplos componentes. Ver [Fundamentos IV — Arcos relativos e tangles](fundamentos/04-arcos-relativos-e-tangles.md), [Estabilidade topológica e geométrica de emaranhamentos](problemas_abertos/estabilidade-dinamica-emaranhamentos.md) e o [registro de formalização de 14/12/2026](diario_de_pesquisa/arcos-relativos-tangles-2026-12-14.md).
 
-A possível aplicação a linhas de vorticidade e campos magnéticos será desenvolvida somente após a definição matemática dos objetos e das condições de preservação topológica.
+A possível aplicação a fios físicos com pontas livres exige uma convenção de equivalência ou fechamento explicitamente declarada. Cruzamentos projetados não devem ser confundidos com interseções espaciais.
 
 ## Convenções de rigor
 

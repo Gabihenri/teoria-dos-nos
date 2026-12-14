@@ -121,3 +121,33 @@ A saída do atlas de (kht++), linha 19 da página específica de (T_a), também 
 Resta uma questão mais estreita: qual glifo do atlas corresponde ao vértice (ullet) e qual corresponde ao vértice (circ) da figura do artigo? A documentação de saída explica que `⬮` e `⬯` são os dois idempotentes e como (D) e (S) atuam entre eles, mas não estabelece explicitamente, nessa página, a identificação nominal com os símbolos tipográficos do artigo. O texto do Exemplo 5.3 associa três encontros ao arco esquerdo ((ullet)) e seis ao arco superior ((circ)); a cadeia impressa parece ter seis (ullet) e três (circ). Não atribuir equivalência entre glifos sem cotejo das convenções de desenho.
 
 **Estado corrigido:** não há divergência no número total de geradores nem nas multiplicidades não ordenadas 6+3. A pendência é a correspondência tipológica entre as duas notações e a leitura precisa da cadeia/figura, não uma discrepância 5+4 versus 3+6.
+
+
+## 11. Correção definitiva da contagem e identificação dos idempotentes (PDF p. 270–271)
+
+**Esta seção substitui integralmente a seção 10 acima.** A reabertura do PDF oficial e a inspeção da imagem da página 270 corrigem a conclusão equivocada da seção 10.
+
+A fórmula do Exemplo 5.1, lida diretamente na página 270, tem a sequência:
+\[
+\circ,\ \circ,\ \bullet,\ \bullet,\ \bullet,\
+\circ,\ \circ,\ \bullet,\ \bullet.
+\]
+Logo, são **cinco geradores do tipo \(\bullet\)** e **quatro do tipo \(\circ\)**. A página 270 também confirma os graus e rótulos já registrados: (S,D,S^2,D,S,D,S,D), com dois ramos orientados convergindo ao gerador central de grau ((6,3)).
+
+A cadeia do atlas específico de (T_a), na linha 19 da página kht++, é:
+\[
+\text{⬯},\text{⬮},\text{⬮},\text{⬮},\text{⬮},
+\text{⬯},\text{⬯},\text{⬮},\text{⬮}.
+\]
+A sequência tem quatro ocorrências de ⬯ e cinco de ⬮. Comparando posição por posição com a cadeia impressa, obtemos:
+\[
+\boxed{\text{⬯}\leftrightarrow\circ,\qquad
+\text{⬮}\leftrightarrow\bullet.}
+\]
+Assim, não há divergência de contagem ou de ordem dos tipos entre o atlas e o complexo do Exemplo 5.1: as nove posições coincidem exatamente.
+
+A página 271 (Figura 12 e Exemplo 5.3) confirma a regra geométrica: interseções com o arco superior produzem objetos (circ), e com o arco esquerdo produzem objetos (ullet). O texto informa três interseções com o arco esquerdo e seis com o superior; portanto, três objetos (ullet) e seis (circ) para a curva azul nessa parametrização mínima. Isso não coincide com a cadeia do complexo da página 270, que tem cinco (ullet) e quatro (circ). A discrepância agora está precisamente localizada entre a descrição geométrica do Exemplo 5.3 e o complexo do Exemplo 5.1, não entre o atlas e o complexo.
+
+Próxima verificação: reconstruir a curva azul da Figura 12(a) e seu posicionamento mínimo com relação à parametrização da Figura 12(b), para decidir se a diferença vem da leitura dos arcos/representante ou de uma inconsistência editorial no artigo. Não declarar erro dos autores antes dessa reconstrução.
+
+Fontes primárias: PDF oficial, pp. 270–271; página específica do atlas kht++ de (T_a); documentação de saída do programa.

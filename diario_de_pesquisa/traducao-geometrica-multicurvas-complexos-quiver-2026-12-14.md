@@ -851,3 +851,46 @@ Com essa entrada, cada segmento \(\alpha_i\) poderá ser comparado com os caminh
 **Classificação:** classes de paridade dos extremos corrigidos e ausência de punctures interiores — verificação aritmética exata; embedding topológico do quiver — publicado na Figura 1; levantamento coordenado do quiver e retração dos sete subarcos — ainda não construídos.
 
 Fontes: Kotelskiy–Watson–Zibrowius, *Immersed Curves in Khovanov Homology*, Definition 1.4, Figura 1 e texto associado, p. 2; Figura 2 e explicação da retração, pp. 3–4. https://arxiv.org/pdf/1910.14584.
+
+
+## 20. Leitura topológica da Figura 1 de KWZ e reformulação do próximo passo
+
+A inspeção visual da página impressa 2 do artigo KWZ (PDF, página de índice 1) permite precisar uma afirmação da seção 19. A Figura 1 não é apenas uma indicação abstrata de que existe um embedding: ela desenha a esfera \(S^2_{4,*}\), o puncture especial, os três punctures restantes, os dois arcos cinzentos de parametrização e o quiver embutido, com os rótulos \(S\) e \(D\). O texto imediatamente associado afirma que a superfície se retrai por deformação sobre esse quiver e que os acordes de fronteira no puncture especial são rotulados conforme essa retração.
+
+A descrição textual é explícita: os dois arcos cinzentos separam os três punctures não especiais; o quiver é o da álgebra do Teorema 1.1; os acordes no puncture especial recebem rótulos \(S\) e \(D\) de acordo com a retração. Mais adiante, os autores afirmam que cada segmento da curva, sob a retração, é enviado a um caminho no quiver, e esse caminho determina uma potência de \(S\) ou \(D\) que define a componente correspondente do diferencial.
+
+### 20.1. O que a Figura 1 efetivamente fixa
+
+A figura e o texto fixam topologicamente:
+- a superfície de trabalho \(S^2_{4,*}\) e a distinção do puncture especial;
+- a posição relativa dos três punctures não especiais;
+- os dois arcos de parametrização que os separam;
+- o embedding do quiver na superfície;
+- a retração por deformação que converte segmentos de curvas em caminhos no quiver;
+- a convenção de rótulos \(S,D\) para os acordes no puncture especial.
+
+Portanto, seria impreciso dizer que os autores não fornecem o embedding topológico ou a regra de retração. Eles fornecem ambos por meio da figura e da descrição textual.
+
+### 20.2. O que ainda precisa ser construído para o caso \(3/5\)
+
+A figura é esquemática e não fornece uma parametrização coordenada do embedding no toro duplo ou no plano. Para aplicar a retração à curva racional escolhida, ainda precisamos de uma identificação explícita entre:
+1. o modelo do pillowcase em que a curva de inclinação \(3/5\) foi representada;
+2. a esfera desenhada na Figura 1, preservando o puncture especial e os três punctures restantes;
+3. os dois arcos de parametrização e o embedding do quiver;
+4. a retração, ou uma descrição combinatória equivalente por palavras de arestas e regiões.
+
+O problema não é mais a inexistência de um embedding na fonte: é construir uma equivalência concreta entre o modelo geométrico da curva e o modelo topológico da Figura 1. Uma vez escolhida essa equivalência, os sete subarcos da seção 18 podem ser retraídos e seus caminhos comparados com os geradores do quiver.
+
+### 20.3. Estratégia de reconstrução revisada
+
+O próximo cálculo deve ser feito em duas etapas, sem misturar dados geométricos e convenções algébricas:
+
+**Etapa A — modelo topológico.** Transcrever a Figura 1 como um grafo embutido com vértices, arestas orientadas, rótulos e regiões complementares; registrar também os dois arcos de parametrização e os punctures. A transcrição deve ser conferida visualmente com a figura original.
+
+**Etapa B — transporte da curva.** Construir uma homeomorfia (ou isotopia explicitada) entre o pillowcase escolhido e a esfera da Figura 1, levando punctures e arcos de parametrização aos correspondentes. Só então calcular, para cada subarco \(\alpha_i\), o caminho no grafo e a palavra em \(D,S\).
+
+Não se deve substituir a Etapa B pela matriz \(SL(2,\mathbb Z)\): a matriz registra a ação na homologia do toro, mas não codifica sozinha a posição isotópica da curva em relação ao quiver embutido.
+
+**Classificação:** embedding topológico e regra de retração — dados publicados e confirmados na Figura 1 e no texto de KWZ; transcrição combinatória completa da figura — pendente; identificação entre o pillowcase da inclinação \(3/5\) e a parametrização de KWZ — pendente; caminhos e rótulos dos sete subarcos — ainda não calculados.
+
+Fonte primária: Kotelskiy–Watson–Zibrowius, *Immersed Curves in Khovanov Homology*, p. 2, Figura 1 e texto associado; pp. 3–4, explicação da retração e leitura do diferencial. https://arxiv.org/pdf/1910.14584.

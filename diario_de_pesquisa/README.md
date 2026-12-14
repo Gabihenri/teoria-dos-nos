@@ -75,3 +75,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Cálculo local da graduação de interseção em Khovanov — 14/12/2026](calculo-local-graduacao-intersecao-kh-2026-12-14.md)
 
 - [Normalização absoluta da inclinação zero — 14/12/2026](normalizacao-absoluta-inclinacao-zero-2026-12-14.md)
+
+- [Lei de comparação transversal para o twist — 14/12/2026](lei-comparacao-transversal-twist-2026-12-14.md)

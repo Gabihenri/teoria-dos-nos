@@ -15,6 +15,12 @@ Group = Literal["Z", "Z/2"]
 def _canonical_slope(slope: str) -> str:
     if slope == "inf":
         return slope
+    if "/" in slope:
+        numerator, denominator = slope.split("/", 1)
+        denominator_value = int(denominator)
+        if denominator_value == 0:
+            raise ValueError("finite slope denominator must be non-zero")
+        return str(Fraction(int(numerator), denominator_value))
     return str(Fraction(slope))
 
 

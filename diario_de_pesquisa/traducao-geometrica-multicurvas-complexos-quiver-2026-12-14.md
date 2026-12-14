@@ -105,4 +105,4 @@ Esses pontos exigem consulta detalhada a Kotelskiy–Watson–Zibrowius [16] e a
 ## Referências
 
 - Lewark, L.; Zibrowius, C. *Rasmussen invariants of Whitehead doubles and other satellites*. J. reine angew. Math. 816 (2024), 241–296. DOI: [10.1515/crelle-2024-0061](https://doi.org/10.1515/crelle-2024-0061). Especialmente §5.1, pp. 270–272.
-- Kotelskiy, V.; Watson, L.; Zibrowius, C. Referência [16] do artigo de Lewark–Zibrowius, em particular Theorems 1.1 e 1.5 e Proposition 6.15. A identificação bibliográfica completa deve ser copiada da bibliografia do artigo antes de ampliar a discussão.
+- Kotelskiy, A.; Watson, L.; Zibrowius, C. *Immersed curves in Khovanov homology*. Preprint (2019), arXiv:1910.14584. É a referência [16] de Lewark–Zibrowius; os resultados citados no contexto são Theorems 1.1 e 1.5 e Proposition 6.15. Versão disponível em [arXiv:1910.14584](https://arxiv.org/abs/1910.14584).

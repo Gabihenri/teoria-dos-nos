@@ -6,6 +6,7 @@ Sequência inicial: (i) curvas fechadas em 3-espaço e equivalência por isotopi
 
 Nenhuma classificação será assumida sem indicar hipóteses e fonte.
 
-## Primeiro texto de estudo
+## Textos de estudo
 
 - [Fundamentos I — Nós, enlaces e equivalência](01-nos-enlaces-equivalencia.md): definições, isotopia ambiente, diagramas regulares, número de cruzamentos e enunciado de Reidemeister.
+- [Fundamentos II — Demonstração do teorema de Reidemeister (caso suave)](02-teorema-reidemeister-prova-suave.md): prova via posição geral e singularidades de Whitney, com hipóteses e limites explicitados.

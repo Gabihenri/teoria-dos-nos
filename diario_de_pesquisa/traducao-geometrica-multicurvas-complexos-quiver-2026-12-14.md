@@ -444,3 +444,79 @@ Sem esses dados, escrever matrizes como \(\left(\begin{smallmatrix}1&1\\0&1\end{
 - **Não afirmado:** que a fórmula de contagem \(N(p,q)=|p|+|q|-2\) por si só recupere a palavra de twists ou os rótulos do complexo.
 
 Fonte primária: KWZ, seção 8.1, Teorema 8.1 e demonstração, pp. 71–77; https://arxiv.org/abs/1910.14584.
+
+
+## 14. Primeira matriz de monodromia no pillowcase: cálculo sem ambiguidade
+
+A seção 8.2 de KWZ fixa coordenadas explícitas para o pillowcase \(P=T^2/\iota\), com \(T^2=\mathbb R^2/\mathbb Z^2\). No recobrimento, os quatro pontos ramificados são
+\[
+p_0=(0,0),\quad p_1=(0,1),\quad p_2=(1,1),\quad p_3=(1,0),
+\]
+e \(p_0\) corresponde ao puncture especial. As coordenadas \((x,y)\) são as coordenadas do quadrado fundamental da fonte, não as coordenadas complexas usadas anteriormente na representação radial dos quatro punctures.
+
+Os autores identificam o twist de Dehn \(\tau_{12}\), que troca os punctures 1 e 2, com a transformação linear no toro
+\[
+(x,y)\longmapsto(x+y,y).
+\]
+Na base ordenada \((e_x,e_y)\) de \(H_1(T^2;\mathbb Z)\), com vetores escritos em coluna, sua matriz é
+\[
+M_{12}=
+\begin{pmatrix}
+1&1\\
+0&1
+\end{pmatrix},
+\qquad
+\binom{x'}{y'}=M_{12}\binom{x}{y}.
+\]
+Logo, para um vetor primitivo de levantamento \(v=(q,p)^T\), a ação é
+\[
+(q,p)\longmapsto(q+p,p).
+\]
+Se a inclinação é definida por \(r=p/q\), então, quando \(q+p\ne0\),
+\[
+r\longmapsto r'=\frac{p}{q+p}=\frac{r}{1+r}.
+\]
+A fórmula vale para a ação linear no recobrimento e para a convenção de inclinação \(y/x\) explicitamente adotada aqui. Se outro texto usar inclinação \(x/y\), ou escrever vetores como linhas, a fórmula fracionária muda; a matriz e a convenção devem sempre ser declaradas juntas.
+
+### 14.1. Testes elementares
+
+- Vetor horizontal \((1,0)\) permanece \((1,0)\).
+- Vetor vertical \((0,1)\) vai para \((1,1)\).
+- Vetor diagonal \((1,1)\) vai para \((2,1)\).
+- O determinante é \(1\), portanto a transformação preserva a orientação e a primitividade dos vetores inteiros.
+
+A matriz inversa é
+\[
+M_{12}^{-1}=
+\begin{pmatrix}
+1&-1\\
+0&1
+\end{pmatrix},
+\qquad
+(q,p)\longmapsto(q-p,p),
+\]
+correspondendo ao twist inverso.
+
+### 14.2. O que ainda não podemos identificar
+
+A matriz acima está rigorosamente associada ao twist \(\tau_{12}\) na identificação do pillowcase da seção 8.2. Não se deve, sem uma identificação explícita de arcos e orientação, chamá-la automaticamente de matriz do twist em torno de \(b^\perp\) ou \(c^\perp\) na parametrização da seção 8.1. KWZ afirma que os twists em torno de \(b^\perp,c^\perp\) geram o subgrupo que fixa o puncture especial; a seção 8.2 descreve a ação de \(\tau_{12}\) e diz que o mesmo argumento vale para \(\tau_{23}\). A correspondência exata entre esses nomes e a base usada no nosso modelo precisa ser conferida nas figuras antes de atribuir a segunda matriz.
+
+Também não identificamos ainda a matriz de \(\tau_{23}\) na nossa convenção. Não a inferimos por simetria sem verificar qual troca de coordenadas e qual orientação de twist são usadas.
+
+### 14.3. Consequência para o programa de tangles racionais
+
+Temos agora um gerador explicitamente calculado da ação no toro. Para uma palavra que use apenas \(\tau_{12}^{\pm1}\), a matriz total é uma potência \(M_{12}^k\), e a ação sobre vetores primitivos é exata:
+\[
+M_{12}^k=
+\begin{pmatrix}
+1&k\\
+0&1
+\end{pmatrix},
+\qquad
+(q,p)\longmapsto(q+kp,p).
+\]
+Para palavras que envolvam também \(\tau_{23}^{\pm1}\), ainda falta fixar a segunda matriz com a mesma convenção. Assim, ainda não há base para afirmar uma fórmula matricial completa para qualquer tangle racional.
+
+**Classificação do resultado:** a matriz de \(\tau_{12}\), sua inversa e a transformação da inclinação \(p/q\mapsto p/(q+p)\) estão demonstradas a partir da identificação explícita de KWZ. A matriz do segundo twist e a tradução dos vetores transformados para os rótulos \(D,S\) permanecem em aberto.
+
+Fonte primária: KWZ, seção 8.2, Proposição 8.3 e demonstração, pp. 77–78; especialmente a ação de \(\tau_{12}\) e a matriz no recobrimento toroidal. https://arxiv.org/abs/1910.14584.

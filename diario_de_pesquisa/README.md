@@ -112,3 +112,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 
 - [Estabilização geométrica de s_{2n}(0) pelo suporte do twist horizontal — 14/12/2026](estabilizacao-geometrica-s2n-twist-horizontal-2026-12-14.md)
 - [Correção do lema condicional de estabilização livre — 14/12/2026](lema-condicional-estabilizacao-livre-curvas-especiais-2026-12-14.md)
+
+- [Auditoria da graduação absoluta sob o twist horizontal — arcos parametrizadores — 14/12/2026](auditoria-graduacao-twist-arcos-parametrizadores-2026-12-14.md)

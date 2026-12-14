@@ -2685,3 +2685,15 @@ A workflow de Python foi ampliada para executar também esses testes. A execuç�
 A diferença entre os pareamentos de fronteira de T41 e Tb é um dado novo que deve ser explicado pela construção de soma e pela rotação, não ocultado. O próximo passo é comparar a rotação geométrica do diagrama de T41 com a palavra Morse de Tb, permitindo isotopias de apresentação e a identificação correta dos extremos. Precisamos determinar a bijeção de fronteira que transforma os dois arcos de cada apresentação nos arcos parametrizantes comuns. Somente então se pode calcular a ação em slopes e testar a matriz efetiva.
 
 Estado: cortes e pareamentos de fronteira reconstruídos combinatoriamente; identificação geométrica da soma, puncture especial e ação projetiva ainda em aberto.
+
+
+### 51.6. CI: resultado confirmado
+
+A execução GitHub Actions do push que atualizou a workflow concluiu com sucesso:
+- Run: 49415184387
+- URL: https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49415184387
+- Suíte de finura de multicurvas: 25 testes aprovados.
+- Suíte Morse kht++: 4 testes aprovados.
+- Total: 29 testes, zero falhas e zero erros.
+
+Os logs foram consultados diretamente; ambos os comandos unittest terminaram com OK. A advertência de depreciação de Node 20 refere-se às actions de checkout/setup-python e não afetou a execução.

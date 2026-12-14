@@ -165,3 +165,23 @@ A comparação direta das páginas 270 e 271 do PDF oficial permite localizar a 
 **Diagnóstico:** a evidência disponível aponta para uma inconsistência textual/editorial na contagem de interseções do Exemplo 5.3. A hipótese mais econômica é que a frase “three times”/“six times” contém uma contagem trocada ou incorreta. Não se pode, com os dados atuais, afirmar qual dos números foi digitado incorretamente nem propor errata formal. A cadeia do Exemplo 5.1 e o cálculo computacional do atlas coincidem integralmente.
 
 A reconstrução geométrica detalhada da curva azul ainda é útil para documentar independentemente as interseções mínimas, mas a discrepância não é mais uma questão de identificação dos idempotentes: essa identificação está resolvida. Referências: PDF oficial, pp. 270–271 (especialmente a Figura 12 e Exemplos 5.1–5.3), e página de saída kht++ para (T_a).
+
+
+## 13. Cotejo visual definitivo das páginas 270–272: duas inconsistências no Exemplo 5.3
+
+A leitura das imagens rasterizadas das páginas 270, 271 e 272 do PDF oficial permite corrigir e refinar o diagnóstico anterior.
+
+**Regra explícita da p. 271.** O texto que acompanha a Figura 12(b) diz que cada interseção com o arco cinzento superior corresponde a um objeto (circ), enquanto cada interseção com o arco esquerdo corresponde a um objeto (ullet).
+
+**Contagem e atribuição na p. 272.** O Exemplo 5.3 afirma que a curva (widetilde{mathrm{BN}}_a(T_a)) intersecta o arco esquerdo três vezes e o outro arco seis vezes. Aplicando a regra da p. 271, isso deveria produzir três objetos (ullet) e seis objetos (circ). Entretanto, a frase seguinte do próprio Exemplo 5.3 afirma que o complexo contém três geradores (circ) e seis geradores (ullet). Essa atribuição de tipos está invertida em relação à regra da p. 271.
+
+**Complexo da p. 270 e atlas.** A expressão impressa para (mathcal D(T_a)) contém nove objetos, na sequência (circ,circ,ullet,ullet,ullet,circ,circ,ullet,ullet): cinco (ullet) e quatro (circ). A saída específica do atlas kht++ contém nove idempotentes, na sequência ⬯,⬮,⬮,⬮,⬮,⬯,⬯,⬮,⬮, que coincide posição a posição com a expressão do artigo sob ⬯↔(circ), ⬮↔(ullet).
+
+**Diagnóstico rigoroso.** Há duas incompatibilidades distintas:
+1. A contagem 3+6 declarada no Exemplo 5.3 não coincide com a multiplicidade 5+4 do complexo do Exemplo 5.1 nem com a cadeia computacional específica do atlas.
+2. A atribuição dos tipos na segunda frase do Exemplo 5.3 contradiz a regra de tradução da p. 271, mesmo se aceitarmos a contagem 3+6.
+
+O atlas e o complexo algébrico do Exemplo 5.1 concordam entre si. A evidência visual não permite decidir, sem reconstrução geométrica independente da curva e da parametrização, se a contagem 3+6 está errada, se a figura representa outro representante intermediário ou se existe uma convenção não explicitada. Também não é correto reduzir toda a questão a uma simples troca de símbolos: isso resolveria apenas a atribuição dos tipos na frase, não a diferença 5+4 versus 3+6.
+
+**Próximo teste:** reconstruir a curva azul da Figura 12(a), a parametrização cinzenta da Figura 12(b) e a tradução da Figura 12(c), contando interseções em posição mínima e comparando os nove vértices com os nove geradores da p. 270. Até lá, classificar como inconsistência interna documentada, com causa ainda não determinada; não propor errata definitiva.
+Fontes: PDF oficial, páginas impressas 270–272; página específica do atlas kht++ para (T_a).

@@ -617,6 +617,36 @@ Mesmo quando o lema se aplica a uma peça isolada, ainda é necessário verifica
 
 Portanto, a separação tridimensional da peça regular fica resolvida **condicionalmente às hipóteses geométricas explícitas**. A passagem de todas as peças da triangulação para uma sequência global de movimentos de Reidemeister continua sendo uma etapa independente.
 
+## 22. Aplicação do lema de separação às peças da subdivisão
+
+A seção 21 foi formulada como um lema condicional. A descrição geométrica do movimento elementar em Prasolov–Sossinsky permite verificar suas hipóteses para cada peça regular, desde que se mantenha a subdivisão descrita na seção 15.
+
+### 22.1. Plano do disco e coordenada normal
+
+Seja \(\Delta=[ABC]\subset\mathbb R^3\) o disco triangular do movimento elementar, e seja \(P\) seu plano afim. Escolha uma coordenada normal assinada \(h:\mathbb R^3\to\mathbb R\), com \(P=h^{-1}(0)\). A projeção ortogonal sobre \(P\) será denotada por \(p\).
+
+Por definição do movimento elementar, o interior de \(\Delta\) não contém pontos do enlace. Além disso, uma aresta do enlace distinta das arestas que compõem \(\partial\Delta\) não pode encontrar \(\partial\Delta\), pois o enlace é uma união de arcos espacialmente embutidos. Portanto, para qualquer trecho de ramo do enlace distinto da fronteira móvel, cuja projeção esteja em \(\Delta\), o levantamento espacial é disjunto de \(\Delta\).
+
+Se \(\gamma:J\to\mathbb R^3\) é um trecho conexo desse ramo e \(p(\gamma(J))\subset\Delta\), segue que \(h(\gamma(s))\ne0\) para todo \(s\in J\). Como \(J\) é conexo, o sinal é constante. Se \(J\) é compacto, existe ainda uma separação positiva uniforme.
+
+### 22.2. Verificação para as peças de Tipo III
+
+Na subdivisão da seção 15, uma peça de Tipo III contém apenas um trecho de uma aresta do diagrama projetado, sem vértice e sem cruzamento. Esse trecho é um arco simples. Restringindo o ramo espacial correspondente ao intervalo que projeta nessa peça, obtemos um arco conexo cuja projeção está contida no triângulo fechado da peça.
+
+Pelo argumento de 22.1, o ramo espacial não toca o disco triangular e permanece inteiramente de um lado do plano do disco. Quando a peça é percorrida pelo movimento, a aresta móvel está no próprio disco; logo sua relação de sobre/baixo com o ramo simples é constante em toda a peça. As extremidades podem ser mantidas fixas nos colares da subdivisão.
+
+Assim, para uma peça de Tipo III efetivamente isolada pela subdivisão, a condição tridimensional de lado constante não é uma hipótese extra: decorre da disjunção espacial do disco e da conexidade do trecho. Aplicam-se então o modelo de nascimento/aniquilação de pares e o lema de filme relativo, obtendo-se \(\Omega_2\) ou isotopia planar.
+
+### 22.3. O que não está incluído nessa conclusão
+
+A conclusão anterior é local a cada peça regular. Ela não demonstra, por si só, que a sequência de movimentos de todas as peças é uma isotopia global relativa às fronteiras compartilhadas. Também não resolve as peças de Tipo I e II, nas quais há cruzamento ou vértice e a análise local exige, respectivamente, \(\Omega_3\) e \(\Omega_2\)/isotopia planar.
+
+A aplicação depende ainda de que a subdivisão preserve as peças singulares e de que o movimento através de cada peça seja realizado com as arestas adjacentes preparadas como na seção 11.1. Não se deve substituir essas condições por uma afirmação genérica de que qualquer triangulação serve.
+
+### 22.4. Estado atualizado
+
+A lacuna específica da altura no Tipo III está fechada para cada peça regular que satisfaz a descrição combinatória da subdivisão: a separação e a coerência de sobre/baixo seguem da disjunção do disco e da conexidade do arco. Permanece aberta a auditoria da concatenação global e a verificação detalhada dos Tipos I e II relativamente às fronteiras compartilhadas.
+
 ## 7. Referências
 
 - A. Kawauchi, *A Survey of Knot Theory*, Birkhäuser Verlag, Basel, Boston, Berlin, 1996, Appendix A, “The equivalence of several notions of ‘link equivalence’”, pp. 221–223, especialmente Theorems A.3 e A.4. DOI: [10.1007/978-3-0348-9227-8](https://doi.org/10.1007/978-3-0348-9227-8).

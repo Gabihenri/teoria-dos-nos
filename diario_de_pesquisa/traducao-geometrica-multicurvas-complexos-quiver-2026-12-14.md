@@ -1252,3 +1252,54 @@ A descrição dos blocos de punctures na seção 26 deve ser entendida estritame
 **Classificação:** distinção entre as Figuras 13 e 14 — confirmada pelo texto e legendas do artigo; identidade \(\widetilde{\operatorname{Kh}}(Q_{3/5})=\mathbf r_1(3/5)\) — resultado publicado (Exemplo 5.12); matriz para a inclinação \(3/5\) — cálculo matricial verificado; cadeia de geradores e diferenciais de \(Q_{3/5}\) — ainda pendente.
 
 Fonte primária: Kotelskiy, Watson e Zibrowius, *Thin Links and Conway Spheres*, seção 5.3, Figuras 13–14 e Exemplo 5.12, Compositio Mathematica 160 (2024), 1467–1524, DOI: 10.1112/S0010437X24007152.
+
+
+## 28. Auditoria visual conjunta das Figuras 13(d)–(e) e 14(d)
+
+A inspeção direta das páginas 1498–1501 permite fixar com mais precisão o que cada painel contém.
+
+### 28.1. Figura 13: parametrização e invariantes do pretzel
+
+A Figura 13(d) é o levantamento de \(\widetilde{\operatorname{BN}}(P_{2,-3})\), enquanto a Figura 13(e) é o levantamento de \(\widetilde{\operatorname{Kh}}(P_{2,-3})\). Em ambos, o plano perfurado contém a rede de punctures e os quadrados marcados que representam o puncture especial. As faixas cinzentas indicam as duas faces não adjacentes e suas preimagens, não são, elas próprias, os arcos parametrizadores.
+
+O texto da seção 5.3 diz expressamente que a parametrização de \(S^2_{4,*}\) foi levantada ao plano e que as duas faces não adjacentes e suas preimagens estão sombreadas. A Figura 13(d) e a Figura 13(e) incluem ainda as curvas dos invariantes do pretzel. Portanto, para reconstruir apenas os arcos parametrizadores, não se pode tomar os contornos das faixas cinzentas nem as curvas azuis do pretzel como se fossem os arcos.
+
+### 28.2. Figura 14: curva-modelo
+
+A Figura 14(d) fornece o levantamento das curvas-modelo \(r_n(0)\) e \(s_{2n}(0)\). A legenda e o texto da seção 5.3 fixam:
+- \(r_n(0)\): comprimento \(n\), levantamento inferior, com blocos de \(n\) punctures não especiais;
+- \(s_{2n}(0)\): comprimento \(2n\), levantamento superior, com punctures especiais e não especiais;
+- \(r_n(p/q)\) e \(s_{2n}(p/q)\): imagens dessas curvas pela classe de mapeamento representada por
+\[
+\begin{pmatrix}q&r\\p&s\end{pmatrix},
+\qquad qs-pr=1.
+\]
+
+Para \(n=1\), a Figura 14(a) mostra \(r_1(0)\) envolvendo dois punctures não especiais; a Figura 14(d) é o padrão periódico do levantamento correspondente. A figura esquemática inferior desenha grupos de punctures e a passagem alternada do traço, mas não fornece coordenadas de cruzamentos com os arcos parametrizadores.
+
+### 28.3. Identidade canônica e o que não se pode inferir
+
+O Exemplo 5.12 estabelece, para todo \(p/q\in\mathbb QP^1\),
+\[
+\widetilde{\operatorname{Kh}}(Q_{p/q})=r_1(p/q).
+\]
+Logo, para o caso em estudo:
+\[
+\widetilde{\operatorname{Kh}}(Q_{3/5})=r_1(3/5).
+\]
+
+Isso identifica a curva que devemos sobrepor à parametrização, mas não fornece a cadeia de interseções. A Figura 13(e) é relativa a \(P_{2,-3}\), não a \(Q_{3/5}\), e não pode ser usada como se já exibisse a curva \(r_1(3/5)\).
+
+### 28.4. Procedimento geométrico corrigido
+
+1. Tomar a parametrização dos dois arcos na esfera conforme Figuras 13(b)–(c).
+2. Levantá-los ao recobrimento, usando a rede de punctures, os quadrados especiais e as faixas sombreadas apenas como referência de posição.
+3. Construir o levantamento de \(r_1(0)\) pela Figura 14(d), mantendo a periodicidade.
+4. Aplicar a matriz \(\begin{pmatrix}5&3\\3&2\end{pmatrix}\) ao levantamento inteiro.
+5. Contar as interseções efetivas da curva transformada com os levantamentos dos dois arcos.
+6. Verificar que a isotopia usada para reduzir interseções não atravessa punctures e preserva a classe da curva.
+7. Para cada trecho entre geradores, identificar face e domínio antes de atribuir rótulo algébrico.
+
+**Classificação:** conteúdos das Figuras 13 e 14 — verificados diretamente; identidade para \(Q_{3/5}\) — teorema/exemplo publicado; contagem de geradores para \(Q_{3/5}\) — pendente; qualquer contagem baseada diretamente nas curvas azuis da Figura 13(e) — inadequada para este tangle.
+
+Fontes primárias: Kotelskiy–Watson–Zibrowius, *Thin Links and Conway Spheres*, Figura 13, p. 1498; seção 5.3 e Figura 14, pp. 1500–1501; DOI 10.1112/S0010437X24007152.

@@ -166,3 +166,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Realização explícita de s₄(0) na base kht++ e preparação do teste de D₀ — 14/12/2026](realizacao-explicita-s4-zero-khtpp-e-teste-D0-2026-12-14.md)
 
 - [Fixação geométrica de s₄(0) pelo twist D₀ — 14/12/2026](fixacao-geometrica-s4-zero-twist-D0-2026-12-14.md)
+
+- [Arcos parametrizadores como laços baseados e ação de D₀ — 14/12/2026](arcos-baseados-acao-fundamental-D0-2026-12-14.md)

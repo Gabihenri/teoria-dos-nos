@@ -79,3 +79,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Lei de comparação transversal para o twist — 14/12/2026](lei-comparacao-transversal-twist-2026-12-14.md)
 
 - [Twist da curva teste vertical — 14/12/2026](twist-curva-teste-vertical-2026-12-14.md)
+
+- [Comparação racional/especial sob twist — 14/12/2026](comparacao-racional-especial-twist-2026-12-14.md)

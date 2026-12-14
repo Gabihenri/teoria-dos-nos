@@ -15,6 +15,7 @@
   - [Fundamentos II — Prova do teorema de Reidemeister, caso suave](fundamentos/02-teorema-reidemeister-prova-suave.md)
   - [Fundamentos III — Prova do teorema de Reidemeister, categoria PL](fundamentos/03-teorema-reidemeister-prova-PL.md)
   - [Fundamentos IV — Arcos relativos e tangles](fundamentos/04-arcos-relativos-e-tangles.md)
+  - [Fundamentos V — Estabilidade local C1 de arcos próprios](fundamentos/05-estabilidade-C1-arcos-proprios.md)
 - [Bibliografia](bibliografia/README.md)
 - [Diário de pesquisa](diario_de_pesquisa/README.md)
 - [Problemas abertos](problemas_abertos/README.md)

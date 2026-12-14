@@ -159,7 +159,7 @@ e substituindo \(V\mapsto\bullet\), \(H\mapsto\circ\).
 |---|---|---:|
 | \(1/2\) | \(\bullet\) | 1 |
 | \(2/3\) | \(\bullet\,\circ\,\bullet\) | 3 |
-| \(3/5\) | \(\bullet\,\circ\,\bullet\,\circ\,\bullet\,\circ\) | 6 |
+| \(3/5\) | \(\bullet\,\circ\,\bullet\,\bullet\,\circ\,\bullet\) | 6 |
 | \(2/5\) | \(\bullet\,\bullet\,\circ\,\bullet\,\bullet\) | 5 |
 | \(-2/3\) | \(\bullet\,\circ\,\bullet\) | 3 |
 

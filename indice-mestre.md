@@ -51,3 +51,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
   - [Fundamentos XIII — Estabilizadores de inclinações racionais](fundamentos/13-estabilizadores-inclinacoes-racionais.md)
 
   - [Fundamentos XIV — Restrição homológica dos estabilizadores](fundamentos/14-restricao-homologica-estabilizadores-tangles.md)
+
+  - [Fundamentos XV — Estabilizador trivial de (P(2,-3))](fundamentos/15-estabilizador-trivial-pretzel-2-menos-3.md)

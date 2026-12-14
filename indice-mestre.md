@@ -99,3 +99,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
   - [Fundamentos XXXVII — Comparação racional/especial sob o twist](fundamentos/37-comparacao-racional-especial-twist-estabilizador.md)
 
   - [Fundamentos XXXVIII — Identificação matricial do twist horizontal](fundamentos/38-identificacao-matricial-twist-horizontal.md)
+
+  - [Fundamentos XXXIX — Ação módulo 2 do twist](fundamentos/39-acao-mod2-e-punctures-especiais.md)

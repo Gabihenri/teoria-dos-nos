@@ -39,6 +39,7 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa 74 — Permutações de fronteira e limite da marcação — 14/12/2026](etapa-74-permutacoes-de-fronteira-e-limite-da-marcacao-2026-12-14.md)
 - [Etapa 75 — Correção da orientação cíclica e auditoria da ação modular — 14/12/2026](etapa-75-correcao-da-orientacao-ciclica-e-acao-modular-2026-12-14.md)
 - [Etapa 76 — Convenções originais de Zibrowius e limite da ação PSL(2,Z) — 14/12/2026](etapa-76-convencoes-originais-zibrowius-e-limite-da-acao-psl2z-2026-12-14.md)
+- [Etapa 77 — Auditoria da base KWZ21a e dados de T_b — 14/12/2026](etapa-77-auditoria-da-base-kwz21a-e-dados-de-tb-2026-12-14.md)
 - [Estabilidade local C1 de arcos próprios — 14/12/2026](estabilidade-C1-arcos-2026-12-14.md)
 - [Raio geométrico explícito de estabilidade — 14/12/2026](raio-geometrico-estabilidade-2026-12-14.md)
 - [Auditoria: reach, thickness e estabilidade de arcos — 14/12/2026](auditoria-reach-thickness-arcos-2026-12-14.md)

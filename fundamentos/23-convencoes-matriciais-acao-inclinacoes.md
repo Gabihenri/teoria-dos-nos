@@ -36,14 +36,7 @@ Ela tem determinante \(sq-pr=1\), e produz exatamente
 M_{\rm std}\cdot x=\frac{s x+p}{r x+q}.
 \]
 
-Assim, a matriz de fonte e a matriz Möbius usual não devem ser identificadas entrada a entrada: estão relacionadas por
-\[
-M_{\rm std}=
-\begin{pmatrix}0&1\\1&0\end{pmatrix}
-A_{\rm KWZ}^{\,T}
-\begin{pmatrix}0&1\\1&0\end{pmatrix}
-\]
-ou, de modo mais simples e sem ambiguidade, pela fórmula explícita acima.
+Assim, a matriz de fonte e a matriz Möbius usual não devem ser identificadas entrada a entrada. A conversão segura é a fórmula explícita \(M_{\rm std}=\begin{pmatrix}s&p\\r&q\end{pmatrix}\), que reproduz a ação \(x\mapsto(p+sx)/(q+rx)\).
 
 ## 3. Gerador que fixa a inclinação zero
 

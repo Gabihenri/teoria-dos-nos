@@ -697,13 +697,13 @@ Aplicamos a redução euclidiana da seção 16 a cinco vetores primitivos. Para 
 
 Na tabela, a palavra \(\rho\) é escrita com a convenção de composição da direita para a esquerda: o fator mais à direita atua primeiro. \(U=\tau_{12}\) e \(L=\tau_{23}\).
 
-| Inclinação \(p/q\) | Vetor alvo \((q,p)\) | Palavra produzida \(\rho\) | \(N=|p|+|q|-2\) |
+| Inclinação \(p/q\) | Vetor alvo \((q,p)\) | Palavra produzida \(\rho\) | Palavra de tipos | \(N=|p|+|q|-2\) |
 |---|---:|---|---:|
-| \(1/2\) | \((2,1)\) | \(U L^{-1}\) | 1 |
-| \(2/3\) | \((3,2)\) | \(U L^{-2}\) | 3 |
-| \(3/5\) | \((5,3)\) | \(U L^{-1} U L^{-1}\) | 6 |
-| \(2/5\) | \((5,2)\) | \(U^2 L^{-2}\) | 5 |
-| \(5/8\) | \((8,5)\) | \(U L^{-1} U L^{-2}\) | 11 |
+| \(1/2\) | \((2,1)\) | \(U L^{-1}\) | \(\bullet\) | 1 |
+| \(2/3\) | \((3,2)\) | \(U L^{-2}\) | \(\bullet\circ\bullet\) | 3 |
+| \(3/5\) | \((5,3)\) | \(U L^{-1} U L^{-1}\) | \(\bullet\circ\bullet\bullet\circ\bullet\) | 6 |
+| \(2/5\) | \((5,2)\) | \(U^2 L^{-2}\) | \(\bullet\bullet\circ\bullet\bullet\) | 5 |
+| \(5/8\) | \((8,5)\) | \(U L^{-1} U L^{-2}\) | \(\bullet\circ\bullet\bullet\circ\bullet\circ\bullet\bullet\circ\bullet\) | 11 |
 
 As matrizes totais e suas primeiras colunas são:
 \[

@@ -24,3 +24,4 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Estabilidade local C1 de arcos próprios — 14/12/2026](estabilidade-C1-arcos-2026-12-14.md)
 - [Raio geométrico explícito de estabilidade — 14/12/2026](raio-geometrico-estabilidade-2026-12-14.md)
 - [Auditoria: reach, thickness e estabilidade de arcos — 14/12/2026](auditoria-reach-thickness-arcos-2026-12-14.md)
+- [Reach de arcos: fórmula com extremidades e comparação com sigma — 14/12/2026](reach-arcos-extremidades-2026-12-14.md)

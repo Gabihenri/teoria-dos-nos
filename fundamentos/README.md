@@ -37,3 +37,5 @@ A prova suave e a prova PL são apresentadas como abordagens distintas. Nenhuma 
 - [Fundamentos XX — Ação do Dehn twist sobre componentes especiais](20-acao-dehn-twist-componentes-especiais.md): separa a invariância publicada de r_n(0) da questão ainda não calculada para s_{2n}(0).
 
 - [Fundamentos XXI — Componentes especiais e fechamentos racionais](21-componentes-especiais-e-fechamentos-racionais.md): Lema 5.4 distingue fechamentos racionais de tangles com componentes especiais de inclinação única; não é, isoladamente, um teorema de estabilizador.
+
+- [Fundamentos XXII — Equivariância dos fechamentos e obstrução a simetria parabólica](22-equivariancia-fechamentos-twist-parabolico.md): o Lema 5.4 impede que tangles com componente especial e todas as inclinações zero sejam fixados pelo twist parabólico, na categoria relativa apontada.

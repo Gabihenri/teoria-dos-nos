@@ -41,3 +41,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Critério geral de rigidez dos estabilizadores — 14/12/2026](criterio-rigidez-estabilizadores-2026-12-14.md)
 
 - [Simetrias de ordem dois em estabilizadores — 14/12/2026](simetrias-ordem-dois-estabilizadores-2026-12-14.md)
+
+- [Estabilizadores parabólicos de componentes — 14/12/2026](estabilizadores-parabolicos-multicurvas-2026-12-14.md)

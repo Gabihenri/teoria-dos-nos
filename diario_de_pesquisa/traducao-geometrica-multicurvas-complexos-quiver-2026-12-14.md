@@ -1925,3 +1925,8 @@ Arquivos atualizados:
 - codigo/finura_multicurvas/README.md
 
 Fonte primária: Kotelskiy, Watson e Zibrowius, *Thin Links and Conway Spheres*, §§2.1–2.2, Lemas 2.4–2.8, Teorema 2.9 e Proposição 2.13. https://doi.org/10.1112/S0010437X24007152.
+
+
+### 39.6. Refinamento da classificação de saída
+
+O perfil distingue agora explicitamente single_point e two_points quando nenhum arco aberto é aceito. Se algum arco é aceito, a conectividade cíclica dos pontos e arcos decide entre interval e o diagnóstico disconnected. Isso evita classificar erroneamente um ponto isolado como intervalo apenas porque ocupa uma única célula da decomposição.

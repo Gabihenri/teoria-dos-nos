@@ -181,6 +181,31 @@ class ThinMulticurveTests(unittest.TestCase):
             self.assertTrue(certificate["thin"])
             self.assertTrue(certificate["cross_check"])
 
+
+    def test_figure_eight_tangle_T41_khovanov_multicurve(self):
+        module = __import__("thin_multicurves")
+        # Table 1: two special infinity components in adjacent delta_- grades,
+        # and one rational slope-4 component in delta_-=3.
+        t41 = [
+            Line("inf", 3, 1),
+            Line("inf", 4, 1),
+            Line("4", 3, 0),
+        ]
+        for group in ("Z", "Z/2"):
+            profile = theta_profile(t41, group)
+            self.assertEqual(profile["kind"], "single_point")
+            self.assertEqual(profile["point_membership"],
+                             {"4": False, "inf": True})
+            self.assertEqual(
+                [(gap["start"], gap["end"], gap["included"])
+                 for gap in profile["gaps"]],
+                [("4", "inf", False), ("inf", "4", False)],
+            )
+            self.assertEqual(module.theta_boundary(t41, group), {"inf"})
+            self.assertFalse(module.is_exceptional(t41, group))
+            self.assertTrue(is_thin([Line("inf", 0, 0)], t41, group)[0])
+            self.assertFalse(is_thin([Line("0", 0, 0)], t41, group)[0])
+
     def test_published_example_217_exceptional_fallback(self):
         # The two sets are exceptional; direct Definition 2.3 decides them.
         C = [Line("0", 0, 0), Line("inf", 1, 1)]

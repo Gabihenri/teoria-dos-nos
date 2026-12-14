@@ -40,3 +40,4 @@ A possível aplicação a fios físicos com pontas livres exige uma convenção 
 
 Cada resultado será classificado como definição, exemplo, conjectura, evidência computacional, lema, proposição ou teorema. Toda afirmação não elementar deverá ter fonte ou demonstração. A equivalência considerada (isotopia ambiente, equivalência de diagramas ou outra) será explicitada.
 - [Fundamentos VI — Raio geométrico explícito de estabilidade](fundamentos/06-raio-geometrico-estabilidade-arcos.md)
+- [Fundamentos VII — Reach de arcos e extremidades](fundamentos/07-reach-arcos-e-extremidades.md)

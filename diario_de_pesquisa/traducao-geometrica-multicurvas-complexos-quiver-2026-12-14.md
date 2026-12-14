@@ -2697,3 +2697,62 @@ A execução GitHub Actions do push que atualizou a workflow concluiu com sucess
 - Total: 29 testes, zero falhas e zero erros.
 
 Os logs foram consultados diretamente; ambos os comandos unittest terminaram com OK. A advertência de depreciação de Node 20 refere-se às actions de checkout/setup-python e não afetou a execução.
+
+
+## 52. Rotação de §7.8 e fatoração projetiva: separação entre o que a fonte diz e o que os slopes determinam
+
+### 52.1. Precisão na descrição geométrica
+
+A leitura direta de §7.8 do artigo estabelece literalmente que \(T_b\) é obtido pela soma de duas cópias de \(T_{4_1}\), depois de girar uma delas por \(\pi/2\). A convenção geral de colagem de tangles é ilustrada na Figura 1: a decomposição é realizada identificando as fronteiras após uma rotação de um dos tangles em torno do eixo vertical. Isso é uma operação de colagem tridimensional de Conway tangles, não uma simples rotação textual da palavra Morse.
+
+Referências:
+- §7.8, linhas 1740–1743 da versão HTML: https://www.cambridge.org/core/journals/compositio-mathematica/article/thin-links-and-conway-spheres/7E6B29AF00C22F45123EED9AE7F1EEA8
+- Figura 1 e convenção de colagem, linhas 593–606 da mesma fonte.
+
+A rotação euclidiana do desenho projetado e a identificação da esfera de fronteira devem ser mantidas conceitualmente separadas. A figura do artigo fornece a convenção de colagem; não fornece, por si só, a identificação marcada dos quatro punctures necessária para escrever uma matriz em uma base escolhida.
+
+### 52.2. O que a ação projetiva candidata faz
+
+Mantendo a convenção de vetores-coluna \((q,p)^T\), slope \(x=p/q\) e ação
+\[
+f_M(x)=\frac{c+dx}{a+bx},
+\]
+a matriz candidata da seção 45 é
+\[
+M_{\mathrm{ef}}=\begin{pmatrix}0&1\\-1&4\end{pmatrix},
+\qquad \det M_{\mathrm{ef}}=1,
+\]
+e portanto
+\[
+f_{\mathrm{ef}}(x)=4-\frac1x.
+\]
+Ela satisfaz
+\[
+f_{\mathrm{ef}}(\infty)=4,\qquad
+f_{\mathrm{ef}}(4)=\frac{15}{4}.
+\]
+Entre matrizes inteiras de determinante \(+1\), essas duas condições fixam \(M_{\mathrm{ef}}\) até sinal global: escrevendo \(d=4b\) e \(a=4k\), a condição da segunda imagem reduz o determinante a \(b(k+b)=1\), o que força \(b=1,k=0\), ou a matriz oposta.
+
+### 52.3. Fatoração e interpretação limitada
+
+Com
+\[
+S=\begin{pmatrix}0&-1\\1&0\end{pmatrix},
+\qquad
+T=\begin{pmatrix}1&1\\0&1\end{pmatrix},
+\]
+temos
+\[
+M_{\mathrm{ef}}=-ST^{-4}.
+\]
+O sinal é irrelevante em \(PSL(2,\mathbb Z)\). Essa fatoração separa algebricamente uma transformação do tipo \(S\), associada à troca dos dois slopes coordenados, e quatro potências negativas da transformação elementar \(T\).
+
+Mas esta é, por enquanto, uma fatoração algébrica da matriz inferida. Não demonstramos que a rotação física de \(\pi/2\) represente \(S\) na parametrização concreta da Figura 1, nem que o termo \(T^{-4}\) seja uma torção efetivamente presente na identificação da fronteira. Para fazer essa afirmação, ainda precisamos fixar os arcos parametrizantes, a orientação da esfera e a correspondência puncture a puncture.
+
+### 52.4. Correção de linguagem e estado
+
+A descrição anterior como “rotação euclidiana do diagrama” era imprecisa. A formulação segura é: o artigo prescreve uma rotação de um Conway tangle por \(\pi/2\) no contexto de uma soma/colagem de tangles; a Figura 1 ilustra a identificação de fronteira por rotação em torno do eixo vertical. A realização da ação marcada em \(S^2_4\) ainda deve ser reconstruída.
+
+**Conclusão:** \(M_{\mathrm{ef}}\) é unicamente determinada pelos dois pares de slopes sob a hipótese de ação por \(SL(2,\mathbb Z)\), mas sua identificação com a classe geométrica específica da colagem continua não provada. Nenhuma alteração é feita nas conclusões sobre \(\Theta_{\mathrm{Kh}}(T_b)=\varnothing\), que vêm diretamente da Tabela 2 e do cálculo já testado.
+
+Fontes: Kotelskiy–Watson–Zibrowius, *Thin Links and Conway Spheres*, Figura 1, §7.8 e Tabela 2.

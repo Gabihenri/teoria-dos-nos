@@ -2243,3 +2243,85 @@ A afirmação de §7.8 e o diagrama de \(T_b\) identificam sua construção por 
 **Resultado desta etapa:** a naturalidade sob mapping classes e a fórmula de gluing foram identificadas com precisão; a matriz da rotação concreta e a derivação da multicurva de \(T_b\) a partir de duas cópias de \(T_{41}\) continuam em aberto. Não se registra uma matriz como fato até fixar a identificação dos punctures, os arcos parametrizantes e a orientação do diagrama.
 
 Referências primárias: Kotelskiy–Watson–Zibrowius, *Thin Links and Conway Spheres*, Teorema 5.2, Teorema 5.8, Lema 5.9, Definição 1.11 e §7.8, DOI: https://doi.org/10.1112/S0010437X24007152.
+
+
+## 45. Recuperação da transformação projetiva efetiva a partir de \(T_{41}\) e \(T_b\)
+
+### 45.1. Dados observados
+
+A Tabela 1 fornece para \(T_{41}\) o suporte de slopes
+\[
+S(T_{41})=\{\infty,4\},
+\]
+com componente especial em \(\infty\) e componente racional em \(4\). A Tabela 2 fornece para \(T_b\)
+\[
+S(T_b)=\left\{\infty,4,\frac{15}{4}\right\}.
+\]
+A construção textual de §7.8 diz que \(T_b\) é a soma de duas cópias de \(T_{41}\), após uma rotação de \(\pi/2\) de uma delas.
+
+Uma leitura estrutural compatível com os suportes é que a cópia não transformada contribua com \(\{\infty,4\}\), enquanto a outra cópia, depois da identificação de fronteira relevante à soma, transporte os slopes
+\[
+\infty\mapsto4,\qquad 4\mapsto\frac{15}{4}.
+\]
+A sobreposição no slope \(4\) explica por que o suporte final tem três, e não quatro, inclinações distintas. Essa leitura é uma inferência a partir dos suportes; a atribuição de cada componente à cópia de origem ainda requer o diagrama detalhado e a convenção de colagem.
+
+### 45.2. Cálculo da única transformação em \(\mathrm{PSL}(2,\mathbb Z)\) compatível com esses dois dados
+
+Escreva a ação de uma matriz
+\[
+M=\begin{pmatrix}a&b\\c&d\end{pmatrix},
+\qquad ad-bc=1,
+\]
+sobre o vetor-coluna primitivo \((q,p)^T\), cuja inclinação é \(p/q\). A transformação é
+\[
+f_M(x)=\frac{c+dx}{a+bx}.
+\]
+As condições inferidas dos slopes são
+\[
+f_M(\infty)=\frac db=4,\qquad
+f_M(4)=\frac{c+4d}{a+4b}=\frac{15}{4}.
+\]
+Uma solução inteira com determinante \(1\) é
+\[
+\boxed{M_{\mathrm{ef}}=
+\begin{pmatrix}0&1\\-1&4\end{pmatrix}},
+\qquad \det M_{\mathrm{ef}}=1.
+\]
+De fato,
+\[
+f_{M_{\mathrm{ef}}}(x)=4-\frac1x,
+\quad
+f_{M_{\mathrm{ef}}}(\infty)=4,
+\quad
+f_{M_{\mathrm{ef}}}(4)=\frac{15}{4}.
+\]
+As imagens vetoriais também conferem:
+\[
+(0,1)^T\mapsto(1,4)^T,\qquad
+(1,4)^T\mapsto(4,15)^T.
+\]
+Os vetores de cada par são primitivos e a matriz preserva o determinante, como deve ocorrer para uma ação de \(\mathrm{PSL}(2,\mathbb Z)\).
+
+Na convenção usual \(S=\begin{psmallmatrix}0&-1\\1&0\end{psmallmatrix}\), \(T=\begin{psmallmatrix}1&1\\0&1\end{psmallmatrix}\), temos
+\[
+M_{\mathrm{ef}}=-ST^{-4},
+\]
+e o sinal global é irrelevante em \(\mathrm{PSL}(2,\mathbb Z)\). Portanto, o transporte efetivo pode ser escrito como a composição de uma inversão de slope com quatro twists, segundo essa convenção.
+
+### 45.3. O que foi e o que não foi demonstrado
+
+**Demonstrado algebricamente:** a matriz \(M_{\mathrm{ef}}\) tem determinante \(1\) e realiza exatamente as duas correspondências projetivas inferidas. A fórmula de ação é compatível com a convenção de vetores-coluna previamente fixada.
+
+**Inferência geométrica plausível:** \(M_{\mathrm{ef}}\) é a identificação projetiva efetiva que leva os slopes da segunda cópia aos slopes observados em \(T_b\).
+
+**Ainda não demonstrado:** que \(M_{\mathrm{ef}}\) seja a rotação plana de \(\pi/2\) isoladamente. Uma rotação euclidiana simples do plano de cobertura teria matriz de rotação e ação de slope diferente. O mapa recuperado pode incluir a reparametrização da fronteira usada na soma de tangles. Tampouco a matriz, por si só, determina os shifts absolutos de \(\delta\), os sistemas locais ou as multiplicidades dos componentes.
+
+A condição de unicidade deve ser lida com cuidado: os dois pares de slopes, junto com a exigência de uma matriz inteira de determinante \(1\), produzem a matriz acima na convenção adotada; não provam que essa seja a identificação topológica escolhida pelos autores. Para fechar essa identificação é necessário acompanhar os quatro endpoints e os arcos parametrizantes no diagrama de soma.
+
+**Conclusão da etapa:** recuperamos um candidato exato e verificável para o transporte projetivo efetivo,
+\[
+\boxed{x\longmapsto4-\frac1x},
+\]
+que envia os slopes da cópia \(\{\infty,4\}\) para \(\{4,15/4\}\). A identificação com a rotação geométrica permanece como questão aberta, sem confundir compatibilidade numérica com prova topológica.
+
+Fontes: Kotelskiy–Watson–Zibrowius, *Thin Links and Conway Spheres*, Tabela 1, Tabela 2 e §7.8, DOI: https://doi.org/10.1112/S0010437X24007152.

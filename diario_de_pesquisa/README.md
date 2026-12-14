@@ -59,3 +59,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Graduação especial na inclinação zero — 14/12/2026](graduacao-especial-inclinacao-zero-2026-12-14.md)
 
 - [Correção do escopo do Lema 6.6 — 14/12/2026](correcao-graduacao-curvas-especiais-2026-12-14.md)
+
+- [Fórmula local de graduação para segmentos especiais — 14/12/2026](formula-local-graduacao-segmentos-especiais-2026-12-14.md)

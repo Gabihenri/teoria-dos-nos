@@ -77,3 +77,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Normalização absoluta da inclinação zero — 14/12/2026](normalizacao-absoluta-inclinacao-zero-2026-12-14.md)
 
 - [Lei de comparação transversal para o twist — 14/12/2026](lei-comparacao-transversal-twist-2026-12-14.md)
+
+- [Twist da curva teste vertical — 14/12/2026](twist-curva-teste-vertical-2026-12-14.md)

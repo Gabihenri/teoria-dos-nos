@@ -103,3 +103,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Correção de escopo: vetor de inclinação não é abelianização de π1 — 14/12/2026](correcao-vetor-inclinacao-abelianizacao-pi1-2026-12-14.md)
 
 - [Segunda auditoria da família especial: Figura 14 e equivariância — 14/12/2026](segunda-auditoria-figura14-equivariancia-2026-12-14.md)
+
+- [Ação algébrica do twist sobre o grupo livre — 14/12/2026](acao-twist-grupo-livre-abelianizacao-2026-12-14.md)

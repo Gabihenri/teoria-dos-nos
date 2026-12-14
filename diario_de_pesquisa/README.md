@@ -22,3 +22,4 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Dinâmica topológica de fios e emaranhamentos — 14/12/2026](dinamica-topologica-fios-2026-12-14.md)
 - [Formalização de arcos relativos e tangles — 14/12/2026](arcos-relativos-tangles-2026-12-14.md)
 - [Estabilidade local C1 de arcos próprios — 14/12/2026](estabilidade-C1-arcos-2026-12-14.md)
+- [Raio geométrico explícito de estabilidade — 14/12/2026](raio-geometrico-estabilidade-2026-12-14.md)

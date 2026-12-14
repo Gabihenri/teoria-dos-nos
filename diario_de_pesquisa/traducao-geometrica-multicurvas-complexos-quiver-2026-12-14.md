@@ -1037,3 +1037,76 @@ O próximo cálculo exige sobrepor a curva \(\lambda\) à parametrização levan
 **Classificação:** distinção ponto/quadrado e alternância da marcação — confirmadas visualmente na Figura 13(d) e pelo texto da p. 1501; normalização da classe especial como \((1,1)\pmod2\) — escolha de coordenadas para a leitura da figura; compatibilidade dos extremos de \(\lambda\) — verificada nessa normalização; sequência de faces e rótulos dos diferenciais — pendentes.
 
 Fonte primária: Kotelskiy–Watson–Zibrowius, *Thin Links and Conway Spheres*, Compositio Math. 160 (2024), Figura 13(d), p. 1498; texto da seção 6.1, p. 1501. https://doi.org/10.1112/S0010437X24007152.
+
+
+## 24. Transporte afim explícito da curva \(3/5\) por uma classe de mapeamento
+
+A seção 5.3 de *Thin Links and Conway Spheres* afirma que, para \(p/q\in\mathbb QP^1\), a curva racional de inclinação \(p/q\) é obtida da curva de inclinação zero pela ação de uma matriz
+\[
+M=\begin{pmatrix}q&r\\p&s\end{pmatrix},
+\qquad qs-pr=1,
+\]
+vista como classe em \(\operatorname{Mod}(S^2_{4,*})\cong PSL(2,\mathbb Z)\). A transformação fixa o puncture especial e envia retas horizontais a retas de inclinação \(p/q\).
+
+Para \(p/q=3/5\), a matriz escolhida anteriormente,
+\[
+M=\begin{pmatrix}5&3\\3&2\end{pmatrix},
+\]
+satisfaz \(\det M=10-9=1\) e
+\[
+M\binom10=\binom53.
+\]
+Logo, ela transporta a direção horizontal para a direção de nossa curva.
+
+Há também uma identidade afim exata, útil para a parametrização adotada na seção 18. Considere o segmento horizontal de referência
+\[
+\lambda_0(t)=(t,1),\qquad 0\le t\le1.
+\]
+Então
+\[
+M\lambda_0(t)
+=\begin{pmatrix}5&3\\3&2\end{pmatrix}
+\binom{t}{1}
+=\binom{5t+3}{3t+2},
+\]
+e, portanto,
+\[
+M\lambda_0(t)-\binom22
+=\binom{1+5t}{3t}
+=\lambda(t).
+\]
+A translação por \((-2,-2)\) é um elemento da rede de períodos \(2\mathbb Z^2\) no modelo de coordenadas duplicadas do toro. Assim, a curva da seção 18 é a imagem da curva horizontal de referência pela classe \(M\), seguida de uma escolha de levantamento equivalente por translação de período.
+
+### 24.1. Extremos e puncture especial
+
+Fixamos nesta comparação a origem no puncture especial. As classes de punctures no recobrimento são lidas módulo \(2\), e a classe especial é \((0,0)\). Os extremos da curva de referência são
+\[
+(0,1),\quad(1,1),
+\]
+ambos não nulos módulo \(2\). Suas imagens por \(M\) são
+\[
+(3,2)\equiv(1,0),\qquad
+(8,5)\equiv(0,1)\pmod2,
+\]
+também não especiais. A translação por \((-2,-2)\) não altera essas classes. Isso confirma, nesta convenção explicitamente centrada no puncture especial, que os extremos de \(\lambda\) são não especiais.
+
+A identidade acima é uma verificação geométrica e algébrica do transporte da reta; não demonstra, por si só, que o segmento de referência escolhido é o representante canônico de \(r_1(0)\) nem determina a classe relativa exata sem comparar sua posição com os arcos parametrizadores.
+
+### 24.2. O que a transformação resolve
+
+A transformação fornece:
+- uma matriz de determinante \(1\) que fixa o puncture especial;
+- um transporte explícito da direção horizontal para a inclinação \(3/5\);
+- uma identidade parametrizada exata entre o segmento de referência e \(\lambda\), a menos de período;
+- preservação da distinção especial/não especial quando as classes são comparadas na mesma convenção.
+
+Ela ainda não fornece:
+- a identificação do segmento de referência com a curva racional canônica da definição usada pelos autores;
+- a sequência de faces \(S\) e \(D\) que o segmento de referência atravessa;
+- os caminhos retraídos no quiver e os sete rótulos diferenciais.
+
+O próximo passo correto é localizar \(\lambda_0\) no diagrama de parametrização da esfera e verificar sua classe relativa aos três punctures não especiais. Depois, a ação de \(M\) transportará essa informação para \(\lambda\). Não se deve inferir os tipos das faces apenas a partir da inclinação ou da matriz.
+
+**Classificação:** ação de \(SL(2,\mathbb Z)\) e transporte de inclinações — publicados em KWZ; identidade afim para a matriz escolhida — cálculo próprio verificado; identificação da curva-base com representante canônico e leitura das faces — pendentes.
+
+Fonte primária: Kotelskiy–Watson–Zibrowius, *Thin Links and Conway Spheres*, seção 5.3, especialmente a definição das curvas racionais e a ação de \(PSL(2,\mathbb Z)\), pp. 29–30. https://arxiv.org/abs/2105.06308.

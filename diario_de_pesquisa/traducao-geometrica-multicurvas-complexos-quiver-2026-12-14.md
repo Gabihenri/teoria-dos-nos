@@ -745,3 +745,72 @@ A contagem, porém, não determina sozinha a ordem dos tipos. Para isso é neces
 A distinção é essencial: a primeira coluna da matriz fixa a classe de homologia da curva levantada, mas não registra, por si só, toda a posição da curva no pillowcase nem os dados algébricos do complexo.
 
 **Classificação:** bateria aritmética e matricial verificada; correspondência geométrica completa e reconstrução do quiver ainda abertas.
+
+
+## 18. Decomposição geométrica explícita do caso \(3/5\)
+
+Fixamos a curva racional levantada
+\[
+\lambda(t)=(5t,3t),\qquad 0\le t\le1.
+\]
+Seus extremos são \((0,0)\) e \((5,3)\). As interseções com retas verticais inteiras interiores, do tipo \(\bullet\), ocorrem em \(t=k/5\), \(k=1,2,3,4\). As interseções com retas horizontais inteiras interiores, do tipo \(\circ\), ocorrem em \(t=\ell/3\), \(\ell=1,2\).
+
+A ordem dos seis eventos é
+\[
+\frac15<\frac13<\frac25<\frac35<\frac23<\frac45,
+\]
+e a sequência dos geradores é
+\[
+\bullet,\circ,\bullet,\bullet,\circ,\bullet.
+\]
+As posições no recobrimento são:
+\[
+\begin{array}{c|c|c}
+t&\lambda(t)&\text{tipo}\\\hline
+0&(0,0)&\text{extremo}\\
+1/5&(1,3/5)&\bullet\\
+1/3&(5/3,1)&\circ\\
+2/5&(2,6/5)&\bullet\\
+3/5&(3,9/5)&\bullet\\
+2/3&(10/3,2)&\circ\\
+4/5&(4,12/5)&\bullet\\
+1&(5,3)&\text{extremo}
+\end{array}
+\]
+
+### 18.1. Os sete subarcos
+
+Os seis geradores dividem a curva em sete subarcos consecutivos:
+\[
+\begin{array}{c|c|c|c}
+\text{subarco}&\text{intervalo de }t&\text{inicial}&\text{final}\\\hline
+\alpha_0 &[0,1/5]&P_0&\bullet_1\\
+\alpha_1 &[1/5,1/3]&\bullet_1&\circ_2\\
+\alpha_2 &[1/3,2/5]&\circ_2&\bullet_3\\
+\alpha_3 &[2/5,3/5]&\bullet_3&\bullet_4\\
+\alpha_4 &[3/5,2/3]&\bullet_4&\circ_5\\
+\alpha_5 &[2/3,4/5]&\circ_5&\bullet_6\\
+\alpha_6 &[4/5,1]&\bullet_6&P_7
+\end{array}
+\]
+Aqui \(P_0,P_7\) são os extremos da curva. Cada subarco é um trecho reto e não encontra as retas da parametrização no seu interior.
+
+### 18.2. Limite da leitura combinatória
+
+A tabela determina seis geradores, sua ordem, os tipos e os sete subarcos orientados. Ela **não** determina, sem a identificação explícita do quiver embutido no mesmo modelo de recobrimento, qual caminho no quiver é homotópico a cada \(\alpha_i\). Portanto, não atribuímos ainda rótulos \(D,S,S^2\) nem direções algébricas às sete setas.
+
+Os autores explicam que os pontos de interseção fornecem os geradores e que cada segmento da curva é retraído ao quiver; o caminho resultante determina a potência de \(S\) ou \(D\) que compõe o diferencial. A Figura 2(b) ilustra esse mecanismo em outro exemplo, com quatro geradores e três setas rotuladas \(S,D,S^2\). Não a usamos como se fosse a figura do caso \(3/5\).
+
+### 18.3. Próximo obstáculo técnico
+
+Para avançar dos subarcos aos diferenciais, precisamos construir um modelo combinatório comum para:
+1. o recobrimento \(\mathbb R^2\to T^2\to S^2_{4,*}\);
+2. as cópias levantadas do quiver embutido e dos dois arcos de parametrização;
+3. a ação da involução hiperlíptica;
+4. os caminhos no quiver homotópicos aos segmentos \(\alpha_i\), com extremos fixos.
+
+Até que isso seja feito, qualquer sequência proposta de rótulos seria conjectural. As Figuras 1 e 2 de KWZ, pp. 2–3, fornecem a retração abstrata e exemplos locais, mas não uma tabela de coordenadas do quiver levantado para esta curva.
+
+**Classificação:** decomposição em seis interseções e sete subarcos — cálculo geométrico exato; identificação dos caminhos no quiver — pendente; rótulos dos diferenciais — não atribuídos.
+
+Fonte primária: Kotelskiy–Watson–Zibrowius, *Immersed Curves in Khovanov Homology*, Figuras 1–2 e explicação subsequente, pp. 2–3. https://arxiv.org/pdf/1910.14584.

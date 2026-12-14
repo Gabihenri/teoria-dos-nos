@@ -88,3 +88,31 @@ A lacuna é concreta e verificável: encontrar um tangle com estabilizador do in
 ## Referência
 
 A. Kotelskiy, T. Lidman, A. H. Moore, L. Watson e C. Zibrowius, “Cosmetic operations and Khovanov multicurves”, *Mathematische Annalen* 389 (2024), 2903–2930. DOI: https://doi.org/10.1007/s00208-023-02697-5. Seção 2.2 (naturalidade), seção 2.4 e Figura 5 (invariância de \(\mathbf r_n(0)\) sob o Dehn twist).
+
+
+## 7. Restrição para uma simetria parabólica
+
+Em \(G=\operatorname{PSL}(2,\mathbb Z)\), um elemento parabólico não trivial é conjugado a \(z\mapsto z+k\), \(k\ne0\). Ele tem exatamente um ponto fixo em \(\mathbb Q\mathbb P^1\). Todo outro ponto racional tem órbita infinita.
+
+Como \(\widetilde{\mathrm{Kh}}(T)\) tem um número finito de componentes e cada componente tem uma inclinação racional, segue:
+
+**Lema.** Se um elemento parabólico estabiliza a multicurva completa \(\widetilde{\mathrm{Kh}}(T)\), então todas as inclinações das componentes são iguais ao único ponto fixo racional do elemento.
+
+**Demonstração.** A ação preserva o conjunto finito de inclinações. A órbita de cada inclinação contida nesse conjunto é finita. Um elemento parabólico não trivial de \(\operatorname{PSL}(2,\mathbb Z)\) não tem órbitas racionais finitas fora de seu ponto fixo. Logo todas as inclinações são o ponto fixo. \(\square\)
+
+**Consequência parcial.** Se, além disso, todas as componentes forem de tipo racional, o Teorema 3.1 de Kotelskiy–Lidman–Moore–Watson–Zibrowius implica que \(T\) é split: após conjugação da inclinação fixa para 0, todas as componentes devem ser \(\mathbf r_1(0)\), com os deslocamentos de graduação permitidos pelo teorema. Isso elimina a construção de um contraexemplo nessa subclasse.
+
+A hipótese “todas as componentes são de tipo racional” é essencial. O teorema de splitness não diz que uma multicurva contendo componentes especiais \(\mathbf s_{2n}\), mesmo todas na mesma inclinação, representa um tangle split.
+
+## 8. Auditoria de exemplos publicados
+
+A Tabela 1 de Kotelskiy–Watson–Zibrowius, “Thin links and Conway spheres” (Compositio Math. 160 (2024), 1467–1524), lista:
+- \(P_{2,-3}\): \(\mathbf s_4(\infty)\) e \(\mathbf r_1(-2)\);
+- \(P_{2,-2}\): \(\mathbf r_1(2)\) e \(\mathbf r_1(-2)\);
+- \(T_{4_1}\): \(\mathbf s_4(\infty)\) e \(\mathbf r_1(4)\).
+
+Nenhum desses exemplos tem conjunto de inclinações unitário; portanto, nenhum fornece a simetria parabólica buscada.
+
+A Tabela 2 apresenta \(T_a\), com componentes especiais nas inclinações \(2,1,0\) e componente racional na inclinação \(1/2\); e \(T_b\), com componentes especiais em \(\infty,4\) e racional em \(15/4\). Também não são exemplos: suas inclinações não formam um conjunto fixo por um elemento parabólico.
+
+**Lacuna refinada.** Procurar um tangle não split cujo invariante completo tenha todas as componentes na mesma inclinação fixa e inclua pelo menos uma componente especial. A existência de tal multicurva como invariante de um tangle, sua simetria completa (incluindo graduações) e a não equivalência do tangle torcido ainda precisam ser demonstradas.

@@ -103,3 +103,12 @@ cinco do tipo `⬮` e quatro do tipo `⬯`. Os rótulos são (S,D,S,D,S,D,S,D), 
 A documentação do programa confirma que `⬮` e `⬯` são os dois idempotentes da álgebra do quiver. Ainda falta identificar nominalmente qual corresponde a (ullet) e qual a (circ) no artigo. Essa identificação, qualquer que seja a ordem, não elimina a diferença entre multiplicidades 5+4 e 3+6.
 
 **Estado atualizado:** a fonte computacional específica já está localizada; a discrepância não está resolvida. Não afirmar erro dos autores antes de cotejar a imagem de entrada, a Figura 12(c), as convenções de normalização e a curva efetivamente contada no Exemplo 5.3.
+
+
+## 7. Correção da contagem de tipos
+
+A inspeção ampliada da página 270 mostra seis símbolos (ullet) e três símbolos (circ) na fórmula impressa (não cinco e quatro, como constava na transcrição anterior). A saída de (kht++) tem igualmente seis `⬮` e três `⬯`. Assim, as multiplicidades não ordenadas coincidem em 6+3.
+
+A questão remanescente é a identificação dos símbolos `⬮`/`⬯` com (ullet)/(circ). A documentação do programa confirma que são os dois idempotentes, mas a página de saída consultada não explicita a correspondência nominal com a convenção gráfica do artigo. O Exemplo 5.3 atribui três encontros ao arco esquerdo ((ullet)) e seis ao arco superior ((circ)). Não concluir que há erro no artigo nem trocar os rótulos por inferência visual.
+
+**Correção do estado:** a discrepância numérica 5+4 versus 3+6 foi causada pela nossa transcrição anterior. O que resta verificar é a correspondência entre as duas notações de tipos.

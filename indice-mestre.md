@@ -44,3 +44,4 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
   - [Fundamentos VIII — Estabilidade quantitativa de tangles finitos](fundamentos/08-estabilidade-quantitativa-tangles-finitos.md)
   - [Fundamentos IX — Estabilidade de tangles mistos: arcos e círculos](fundamentos/09-estabilidade-tangles-mistos-arcos-circulos.md)
   - [Fundamentos X — Extremidades móveis e isotopia de tangles](fundamentos/10-extremidades-moveis-isotopia-tangles.md)
+  - [Fundamentos XI — Ação de tranças esféricas sobre tangles racionais](fundamentos/11-acao-trancas-esfericas-tangles-racionais.md)

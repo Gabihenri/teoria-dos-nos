@@ -126,3 +126,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Auditoria corretiva: figuras de s₂, s₄ e invariância pelo twist — 14/12/2026](auditoria-corretiva-figuras-s2-s4-e-twist-2026-12-14.md)
 
 - [Suporte do twist horizontal e invariância geométrica de s_{2n}(0) — 14/12/2026](prova-suporte-disjunto-s2n-twist-horizontal-2026-12-14.md)
+
+- [Identificação dos geradores sob transporte da parametrização — 14/12/2026](identificacao-geradores-twist-parametrizacao-2026-12-14.md)

@@ -71,3 +71,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Parametrização dos geradores e escopo correto da linearidade — 14/12/2026](parametrizacao-geradores-escopo-linearidade-2026-12-14.md)
 
 - [Ação do twist sobre a família parametrizadora — 14/12/2026](acao-twist-familia-parametrizadora-2026-12-14.md)
+
+- [Cálculo local da graduação de interseção em Khovanov — 14/12/2026](calculo-local-graduacao-intersecao-kh-2026-12-14.md)

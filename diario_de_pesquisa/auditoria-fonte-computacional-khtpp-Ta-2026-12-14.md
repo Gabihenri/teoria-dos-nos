@@ -241,3 +241,18 @@ Nova inspeção direta dos screenshots das páginas impressas 270, 271 e 272, se
 A afirmação dos autores de que o complexo geométrico coincide com (mathcal D(T_a)) reforça que a tradução global foi pretendida como consistente; ainda assim, os enunciados locais citados não podem ser simultaneamente verdadeiros sob a mesma convenção. A reconstrução independente da curva/parametrização ou os dados originais [24] devem decidir qual descrição local foi invertida. Não propor errata específica ainda.
 
 Fontes primárias: screenshots do PDF oficial, páginas impressas 270–272; saída kht++ para (T_a) e documentação dos idempotentes.
+
+
+## 17. Resolução provável da inversão: a contagem verbal da p. 272 está trocada
+
+A leitura conjunta da Figura 12(c), da regra de tradução na p. 271 e da cadeia da p. 270 permite agora localizar a inconsistência com maior precisão.
+
+Na Figura 12(c), a curva azul aparece já traduzida para o complexo. Contando os pontos de interseção marcados sobre os dois arcos cinzentos:
+- **arco esquerdo:** seis pontos, correspondentes aos seis vértices preenchidos (ullet);
+- **arco superior:** três pontos, correspondentes aos três vértices vazios (circ).
+
+Isso coincide com a regra da p. 271: arco superior (mapstocirc), arco esquerdo (mapstoullet), e com o complexo da p. 270 e a saída kht++.
+
+A frase do Exemplo 5.3 na p. 272 diz, porém, que a curva intersecta o arco esquerdo três vezes e o outro arco seis vezes. Essa contagem está invertida em relação à Figura 12(c) e aos demais dados. A correção editorial mais bem sustentada é, portanto, trocar a contagem verbal para: **arco esquerdo seis vezes; arco superior três vezes**. Com essa troca, a conclusão imediatamente seguinte — três geradores (circ) e seis geradores (ullet) — permanece correta.
+
+**Status epistemológico:** resolução por cotejo visual interno da própria Figura 12(c), não por fonte externa ou errata dos autores. É uma identificação altamente provável do erro local de contagem na frase da p. 272; não se deve dizer que os autores publicaram uma errata. O complexo, a regra geométrica e a computação kht++ são mutuamente consistentes.

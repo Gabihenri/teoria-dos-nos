@@ -19,21 +19,21 @@ Os sinais negativos são confirmados visualmente. A afirmação intermediária d
 
 ## 2. Nove geradores do Exemplo 5.1
 
-Na ordem espacial em que aparecem na expressão impressa:
+Na ordem espacial em que aparecem na expressão impressa, os pares de graduações são:
 
-| posição | \((q,h)\) | tipo |
-|---:|---:|:---:|
-| 1 | \((-2,-2)\) | \(\circ\) |
-| 2 | \((-1,-1)\) | \(\circ\) |
-| 3 | \((1,0)\) | \(\bullet\) |
-| 4 | \((3,1)\) | \(\bullet\) |
-| 5 | \((5,2)\) | \(\bullet\) |
-| 6 | \((6,3)\) | \(\circ\) |
-| 7 | \((4,2)\) | \(\circ\) |
-| 8 | \((3,1)\) | \(\bullet\) |
-| 9 | \((1,0)\) | \(\bullet\) |
+| posição | \((q,h)\) |
+|---:|---:|
+| 1 | \((-2,-2)\) |
+| 2 | \((-1,-1)\) |
+| 3 | \((1,0)\) |
+| 4 | \((3,1)\) |
+| 5 | \((5,2)\) |
+| 6 | \((6,3)\) |
+| 7 | \((4,2)\) |
+| 8 | \((3,1)\) |
+| 9 | \((1,0)\) |
 
-A contagem é, portanto, cinco geradores \(\bullet\) e quatro geradores \(\circ\) **na transcrição da fórmula?** Não: esta contagem não coincide com o Exemplo 5.3, que afirma três interseções no arco esquerdo e seis no arco superior. A inspeção da imagem mostra que os símbolos dos geradores na fórmula devem ser lidos com a figura do quiver e com o texto do Exemplo 5.3; a presente tabela de tipos não é adotada como dado confirmado até conciliação tipográfica. Os nove pares de graduações, contudo, são legíveis.
+A tabela registra apenas os graus, que são legíveis sem ambiguidade. A atribuição do tipo \(\bullet/\circ\) a cada posição não será fixada nesta etapa: a leitura visual dos glifos na fórmula deve ser conciliada com a contagem explícita do Exemplo 5.3 (três encontros no arco esquerdo e seis no arco superior). Não usar uma contagem inferida dos glifos em baixa resolução.
 
 ## 3. Grafo orientado do diferencial
 

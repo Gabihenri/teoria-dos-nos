@@ -101,3 +101,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Obstrução dos invariantes abelianos no teste do twist horizontal — 14/12/2026](obstrucao-abeliana-twist-horizontal-s2-2026-12-14.md)
 
 - [Correção de escopo: vetor de inclinação não é abelianização de π1 — 14/12/2026](correcao-vetor-inclinacao-abelianizacao-pi1-2026-12-14.md)
+
+- [Segunda auditoria da família especial: Figura 14 e equivariância — 14/12/2026](segunda-auditoria-figura14-equivariancia-2026-12-14.md)

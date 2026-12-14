@@ -23,3 +23,8 @@ A forma quadrática u²-(t-t0) é a forma normal suave, não uma parametrizaçã
 O exemplo anterior, com dois segmentos ligando o vértice móvel diretamente aos extremos, não era constante em colares dos extremos. O capítulo agora inclui o modelo corrigido: ramo fixo a={(x,0): -2≤x≤2}; ramo móvel com vértices p-=(-2,1), r-=(-1,1), v_t=(0,-t), r+=(1,1), p+=(2,1). Os segmentos extremos são fixos. Para t<0 não há cruzamentos; para t>0 há dois; em t=0 ocorre a passagem PL do vértice pela aresta. Levantamentos em z=1 e z=0 garantem disjunção espacial e sobre/baixo constante.
 
 O modelo satisfaz a condição de colares fixos, mas ainda não demonstra que toda faixa de Tipo III oriunda do movimento triangular seja PL-equivalente a ele relativamente à fronteira e às peças adjacentes.
+
+
+## Auditoria de fronteira do modelo explícito
+
+A faixa do parâmetro deve ser t∈[-1/2,1/2], e não [-1,1]. Assim o vértice v_t=(0,-t) fica estritamente no interior do retângulo Q=[-2,2]×[-1,1]. A cadeia móvel encontra a fronteira somente nos extremos fixos p_- e p_+. O instante t=0 é uma configuração PL não genérica de vértice incidente a aresta, e não uma tangência quadrática suave; representa o mesmo salto combinatório de dois cruzamentos que caracteriza RII. O capítulo foi corrigido para explicitar essas distinções.

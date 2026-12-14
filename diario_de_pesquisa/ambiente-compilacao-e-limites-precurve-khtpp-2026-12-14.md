@@ -80,3 +80,10 @@ O próximo teste deve ser dividido em camadas, sem confundir seus alcances:
 ## Conclusão
 
 A principal incerteza operacional foi reduzida: já sabemos como o projeto deve ser compilado e qual corpo finito explicitamente suportado pode ser usado como candidato inicial. O risco matemático e computacional permanece na conversão propriamente dita e na insuficiência de `Precurve::check()` como certificado. O próximo passo correto é preparar e executar um teste isolado, sem tocar no repositório original.
+
+
+## 6. Tentativa de preparar cópia local nesta sessão
+
+Foi tentado clonar `https://github.com/cbz20/khtpp.git` para `/tmp/khtpp-research`, em diretório local isolado. A operação falhou antes de baixar qualquer arquivo, com erro de resolução DNS para `github.com` (`Could not resolve host: github.com`). Logo, não foi possível verificar nesta sessão a disponibilidade local de compilador/Eigen nem executar `make`.
+
+Esta falha é uma limitação de conectividade do ambiente de execução, não um erro de compilação do kht++. O upstream permaneceu intacto. A compilação continua pendente e não deve ser descrita como testada.

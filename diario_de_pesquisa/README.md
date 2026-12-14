@@ -122,3 +122,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Modelo algébrico explícito para s₂ e graduação simétrica — 14/12/2026](modelo-algebrico-s2-e-graduacao-simetrica-2026-12-14.md)
 
 - [Estabilizador geométrico de s₂ₙ e redução aos arcos — 14/12/2026](estabilizador-geometrico-s2-conjugacao-e-arcos-2026-12-14.md)
+
+- [Auditoria corretiva: figuras de s₂, s₄ e invariância pelo twist — 14/12/2026](auditoria-corretiva-figuras-s2-s4-e-twist-2026-12-14.md)

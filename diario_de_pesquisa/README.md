@@ -73,3 +73,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Ação do twist sobre a família parametrizadora — 14/12/2026](acao-twist-familia-parametrizadora-2026-12-14.md)
 
 - [Cálculo local da graduação de interseção em Khovanov — 14/12/2026](calculo-local-graduacao-intersecao-kh-2026-12-14.md)
+
+- [Normalização absoluta da inclinação zero — 14/12/2026](normalizacao-absoluta-inclinacao-zero-2026-12-14.md)

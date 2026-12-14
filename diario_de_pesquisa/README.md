@@ -138,3 +138,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Auditoria da fórmula relativa no recobrimento — twist horizontal — 14/12/2026](auditoria-formula-relativa-lift-twist-horizontal-2026-12-14.md)
 
 - [Ação explícita do twist horizontal em homologia relativa do toro — 14/12/2026](acao-explicita-twist-homologia-relativa-toro-2026-12-14.md)
+
+- [Escala do recobrimento e critério de rede para os arcos Khovanov — 14/12/2026](escala-do-recobrimento-e-criterio-lattice-arcos-2026-12-14.md)

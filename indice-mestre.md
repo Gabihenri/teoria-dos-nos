@@ -59,3 +59,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
   - [Fundamentos XVII — Simetrias de ordem dois](fundamentos/17-simetrias-ordem-dois-estabilizadores.md)
 
   - [Fundamentos XVIII — Estabilizadores parabólicos de multicurvas](fundamentos/18-estabilizadores-parabolicos-multicurvas.md)
+
+  - [Fundamentos XIX — Órbita de Dehn twists e limite do invariante](fundamentos/19-orbita-dehn-twists-limite-invariante.md)

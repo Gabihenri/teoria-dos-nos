@@ -67,3 +67,5 @@ A prova suave e a prova PL são apresentadas como abordagens distintas. Nenhuma 
 - [Fundamentos XXXV — Lei de comparação transversal para o twist parabólico](35-lei-de-comparacao-transversal-e-twist.md): aplica o Lema 6.7 na convenção de Khovanov e obtém uma identidade entre deslocamentos absolutos.
 
 - [Fundamentos XXXVI — Twist da curva teste vertical](36-twist-curva-teste-vertical.md): calcula a inclinação da imagem e a graduação relativa de Floer entre a reta vertical e sua imagem.
+
+- [Fundamentos XXXVII — Comparação racional/especial sob o twist](37-comparacao-racional-especial-twist-estabilizador.md): registra a invariância publicada das curvas racionais e delimita a pergunta ainda aberta para as especiais.

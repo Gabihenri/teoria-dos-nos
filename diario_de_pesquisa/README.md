@@ -179,3 +179,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Modelo coordenado da esfera puncturada e levantamento duplo — 14/12/2026](modelo-coordenado-esfera-puncturada-recobrimento-figura12b-2026-12-14.md)
 
 - [Base meridiana coordenada: caminhos, ordem cíclica e relação — 14/12/2026](base-meridiana-coordenada-ordem-ciclica-relacao-2026-12-14.md)
+
+- [Álgebra do quiver e regra de tradução da Figura 12 — 14/12/2026](algebra-quiver-regra-traducao-figura12-2026-12-14.md)

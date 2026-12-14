@@ -1447,3 +1447,47 @@ A Figura 14(d) não permite, isoladamente, contar tais interseções. A Figura 1
 **Classificação:** identificação de \(r_1(0)\) como figure-eight — publicada (Figura 14(a), Exemplo 5.5); forma do levantamento — publicada esquematicamente (Figura 14(d)); identidade para \(Q_{3/5}\) — publicada (Exemplo 5.12); coordenadas e número de geradores na parametrização de Khovanov — pendentes; descrição alternada abaixo/acima — retirada por falta de suporte.
 
 Fontes primárias: Kotelskiy–Watson–Zibrowius, *Thin Links and Conway Spheres*, Exemplo 5.5, Proposição 5.6, Figuras 13–14, Exemplo 5.12, pp. 1498–1501, DOI 10.1112/S0010437X24007152.
+
+
+## 32. Teorema 5.13: linearidade no recobrimento e limite da reconstrução da figure-eight
+
+A leitura do texto integral da seção 5.3 acrescenta uma ferramenta estrutural decisiva.
+
+### 32.1. Resultado publicado
+
+O artigo afirma que, para qualquer tangle de Conway \(T\), cada componente de \(\widetilde{\operatorname{Kh}}(T)\) é racional ou especial (Teorema 5.13). Antes disso, os autores observam que, no recobrimento planar \(\mathbb R^2\setminus\mathbb Z^2\), cada componente de \(\widetilde{\operatorname{Kh}}(T)\) pode ser isotopada para uma vizinhança arbitrariamente pequena de uma reta de inclinação racional que passa por punctures.
+
+Para o tangle racional \(Q_{3/5}\), o Exemplo 5.12 dá:
+\[
+\widetilde{\operatorname{Kh}}(Q_{3/5})=r_1(3/5).
+\]
+Assim, a componente é racional de inclinação \(3/5\), e seu levantamento pode ser representado por uma curva em uma vizinhança arbitrariamente pequena de uma reta de inclinação \(3/5\) que passa pela rede de punctures. A curva efetiva evita os punctures; a reta é apenas o modelo linear de referência.
+
+### 32.2. Consequência e correção de linguagem
+
+A descrição anterior de \(\widetilde r_1(0)\) como “horizontal com uma pequena curvatura” é apenas uma leitura esquemática da Figura 14(d). A formulação matematicamente segura é: seu levantamento admite isotopia para uma vizinhança arbitrariamente pequena da reta de inclinação zero que passa por punctures. Depois da ação da matriz de inclinação, a reta de referência passa a ter inclinação \(3/5\).
+
+Não devemos tratar a curva figure-eight na esfera como uma reta, nem afirmar que seu levantamento coincide com a reta. A curva é uma representante evitante de punctures, e a reta fornece apenas sua classe de direção racional e uma posição-limite.
+
+### 32.3. O que o teorema não fornece
+
+A linearidade não resolve automaticamente a contagem dos geradores. Para isso ainda precisamos:
+- escolher um representante concreto da curva na vizinhança da reta racional;
+- posicioná-lo relativamente aos dois arcos parametrizadores específicos de \(\widetilde{\operatorname{Kh}}\);
+- determinar as interseções transversais e sua ordem;
+- identificar os domínios entre interseções e suas faces;
+- calcular os rótulos \(S^i\) ou \(D^{i/2}\) pela regra local da seção 6.1.
+
+O tamanho da vizinhança pode ser escolhido arbitrariamente pequeno, mas a isotopia não pode atravessar punctures nem alterar a classe de homotopia relativa à parametrização. A ordem e a multiplicidade dos cruzamentos devem ser demonstradas, não lidas da inclinação isoladamente.
+
+### 32.4. Formulação consolidada do problema
+
+O problema geométrico concreto fica agora formulado assim: dado o padrão de parametrização \(\mathcal A=\alpha\cup\beta\) no recobrimento e a classe racional de inclinação \(3/5\), construir um representante evitante de punctures de \(r_1(3/5)\) em posição transversal a \(\mathcal A\), minimizar/interpretrar suas interseções por isotopia admissível e extrair os domínios diferenciais. A matriz
+\[
+M=\begin{pmatrix}5&3\\3&2\end{pmatrix}
+\]
+pode ser usada para transportar a curva-modelo de inclinação zero; qualquer transcrição coordenada ainda deve ser verificada contra a rede e a parametrização.
+
+**Classificação:** linearidade por isotopia no recobrimento — publicada (seção 5.3, antes do Teorema 5.13); dicotomia racional/especial — publicada (Teorema 5.13); inclinação \(3/5\) para \(Q_{3/5}\) — publicada (Exemplo 5.12); posição transversal explícita, interseções e diferenciais — cálculo ainda pendente.
+
+Fonte primária: Kotelskiy–Watson–Zibrowius, *Thin Links and Conway Spheres*, seção 5.3, pp. 1500–1501, Teorema 5.13 e Exemplo 5.12; DOI 10.1112/S0010437X24007152.

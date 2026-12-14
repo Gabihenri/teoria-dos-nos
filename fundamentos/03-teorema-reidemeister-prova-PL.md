@@ -13,7 +13,7 @@ A versão de Kawauchi é um pouco mais abrangente: o Teorema A.4 do Apêndice A 
 
 ## 2. Vocabulário auxiliar: movimentos em discos
 
-Seja \(M=S^3\) ou \(\mathbb R^3\). Considere um enlace \(L\) e um disco embutido \(D\subset M\) tal que \(L\cap D=L\cap\partial D\) seja um arco. O *disk move* substitui esse arco de \(L\) pelo outro arco da fronteira de \(D\), mantendo o restante do enlace. A orientação é transportada de modo compatível na parte que não é alterada.
+Seja \(M=S^3\) ou \(\mathbb R^3\). Considere um enlace \(L\) e um disco embutido \(D\subset M\) tal que \(L\cap D=L\cap\partial D\) seja um arco. O *disk move* é definido por Kawauchi da seguinte forma: se \(L\cap D=L\cap\partial D\) é um arco, substitui-se esse arco pelo arco complementar de \(\partial D\), obtendo \(L'=\operatorname{cl}(L-(L\cap D))\cup(\partial D-(L\cap D))\). A orientação em \(L'\) é escolhida para coincidir com a orientação de \(L\) fora de \(D\). Em particular, o interior de \(D\) não encontra o enlace.
 
 Dois enlaces têm o mesmo *tipo combinatório* quando podem ser ligados por uma sequência finita de disk moves.
 
@@ -45,15 +45,32 @@ Kawauchi considera enlaces poligonais em posição regular relativamente ao plan
 O argumento da implicação central (3) \(\Rightarrow\) (4) é o seguinte:
 
 **Passo 1 — Triangulação dos discos.**  
-Suponha que \(L\) seja transformado em \(L'\) por uma sequência finita de disk moves. Triangulamos cada disco usado na sequência. Assim, cada disk move pode ser decomposto em movimentos sobre os 2-símplices dessa triangulação.
+Suponha que \(L\) seja transformado em \(L'\) por uma sequência finita de disk moves. Triangulamos cada disco usado na sequência. Kawauchi afirma então que o movimento pode ser decomposto em uma sequência finita de disk moves sobre os 2-símplices da triangulação. Essa decomposição pressupõe uma triangulação compatível com a estrutura PL do disco e com o arco de fronteira usado no movimento.
 
 **Passo 2 — Ajuste da projeção.**  
 Inclina-se ligeiramente o plano de projeção. Essa pequena alteração mantém os diagramas regulares inicial e final iguais aos diagramas originais, até isotopia planar, e permite que o enlace obtido após cada movimento sobre um 2-simplexo também tenha projeção regular.
 
-**Passo 3 — Análise local.**  
-Para cada 2-simplexo, a alteração do enlace é local. A inspeção da projeção regular antes e depois mostra que os diagramas são relacionados por movimentos de Reidemeister. Como há um número finito de discos e cada triangulação tem um número finito de 2-símplices, a sequência total de movimentos diagramáticos é finita.
+**Passo 3 — Análise local e o que ainda precisa ser demonstrado.**  
+Para cada 2-simplexo, a alteração do enlace é local. Kawauchi afirma que, após a inclinação do plano, é fácil verificar que os diagramas regulares inicial e final são R-isotópicos. O livro não enumera nem desenha nesse ponto todas as configurações locais. Logo, não podemos atribuir à fonte uma classificação exaustiva de seis casos, nem afirmar que já reconstruímos todos os subcasos. A finitude da sequência global decorre do número finito de disk moves e do número finito de 2-símplices em cada triangulação.
 
 Isso prova (3) \(\Rightarrow\) (4). A implicação (4) \(\Rightarrow\) (5) é obtida realizando cada movimento de Reidemeister por uma isotopia local no espaço, com suporte em uma pequena bola. A implicação (5) \(\Rightarrow\) (1) é imediata, e as demais decorrem do Teorema A.3.
+
+## 5.1. Quadro de análise local: eventos que precisam ser controlados
+
+Uma forma de reconstruir a verificação omitida é estudar a projeção como um filme de diagramas durante a substituição de um arco por outro sobre um 2-simplexo. Depois de uma perturbação genérica, os diagramas intermediários devem permanecer regulares exceto em parâmetros isolados. Os eventos singulares esperados são:
+
+1. **Nascimento ou desaparecimento de uma pequena alça projetada:** candidato ao movimento I.
+2. **Tangência transversal entre dois ramos projetados:** candidato ao movimento II.
+3. **Passagem de um ramo projetado por um cruzamento de outros dois:** candidato ao movimento III.
+4. **Mudança sem singularidade do diagrama:** isotopia planar.
+
+Esse quadro é uma ferramenta de auditoria, não uma prova pronta. Para transformá-lo em demonstração, é necessário provar que a família PL associada a cada movimento sobre 2-simplexo admite perturbação genérica relativa aos extremos, que não há outros eventos degenerados e que a informação de sobre/baixo em cada evento produz exatamente os movimentos I–III. Também é necessário tratar os casos em que o arco substituído encontra vértices da triangulação e garantir compatibilidade nas fronteiras entre 2-símplices.
+
+Não contamos ainda quantas configurações combinatórias distintas existem: isso depende da posição relativa do 2-simplexo e das arestas do enlace, e não foi estabelecido pela fonte nem por uma enumeração independente neste estudo.
+
+## 5.2. Separação entre duas abordagens
+
+A classificação em seis configurações apresentada por Cattabriga–Francaviglia pertence à análise de projeções de \(\Delta\)-moves. Ela não é, sem uma correspondência demonstrada, uma classificação dos disk moves triangulados de Kawauchi. As duas provas podem ser comparadas, mas seus casos não devem ser identificados por semelhança verbal.
 
 ## 5. Auditoria lógica da prova
 
@@ -61,7 +78,7 @@ Isso prova (3) \(\Rightarrow\) (4). A implicação (4) \(\Rightarrow\) (5) é ob
 
 - A equivalência entre tipo topológico, tipo combinatório e isotopia ambiente está demonstrada no Teorema A.3, com dependências em aproximação PL e vizinhanças regulares.
 - A passagem de disk moves para movimentos sobre 2-símplices está explicitada no início da prova do Teorema A.4.
-- A passagem de cada 2-simplexo a uma sequência de movimentos de Reidemeister é descrita por Kawauchi como uma verificação local (“easy to check”), sem decompor no texto todas as configurações possíveis em desenhos.
+- A passagem de cada 2-simplexo a uma sequência de movimentos de Reidemeister é descrita por Kawauchi como uma verificação local (“easy to check”), sem decompor no texto todas as configurações possíveis em desenhos. O quadro de eventos da Seção 5.1 organiza as obrigações para uma reconstrução, mas ainda não as prova.
 - A finitude decorre da sequência finita de disk moves e da triangulação finita de cada disco.
 - A prova cobre enlaces poligonais tame em posição regular; não se estende a embeddings selvagens.
 

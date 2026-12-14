@@ -14,13 +14,13 @@ A pergunta será estudada primeiro para nós fechados e, separadamente, para fio
 
 ### 2.1 Nó fechado
 
-Um nó é um embedding (K:S^1\hookrightarrow S^3) (ou, equivalentemente para muitos propósitos, em (mathbb R^3) com a compactificação apropriada), considerado até isotopia ambiente.
+Um nó é um embedding \(K:S^1\hookrightarrow S^3\) (ou, equivalentemente para muitos propósitos, em \(\mathbb R^3\) com a compactificação apropriada), considerado até isotopia ambiente.
 
 Uma família de embeddings que realiza uma isotopia não muda o tipo de nó. Logo, a dinâmica de um fio fechado sem autointerseções não pode alterar sua classe de nó.
 
 ### 2.2 Fio aberto
 
-Uma primeira opção é um arco embutido (a:[0,1]\hookrightarrow B^3), com extremos em pontos especificados de \(\partial B^3\). A equivalência deve fixar a fronteira ou, ao menos, os pontos marcados, conforme a categoria escolhida.
+Uma primeira opção é um arco embutido \(a:[0,1]\hookrightarrow B^3\), com extremos em pontos especificados de \(\partial B^3\). A equivalência deve fixar a fronteira ou, ao menos, os pontos marcados, conforme a categoria escolhida.
 
 Se as extremidades forem livres, movimentos das pontas podem desfazer ou criar emaranhamentos relativos. Para evitar convenções ambíguas, pode ser mais adequado usar tangles com pontos de fronteira marcados.
 
@@ -39,7 +39,7 @@ Assim, cruzamento projetado não deve ser interpretado automaticamente como cont
 
 ## 4. Estabilidade geométrica: formulação a desenvolver
 
-Para uma curva espacial regular e um vetor de projeção (v), uma projeção genérica produz um diagrama com cruzamentos duplos transversais e informação de sobre/baixo. Pode-se investigar a persistência desses cruzamentos sob perturbações em normas adequadas.
+Para uma curva espacial regular e um vetor de projeção \(v\), uma projeção genérica produz um diagrama com cruzamentos duplos transversais e informação de sobre/baixo. Pode-se investigar a persistência desses cruzamentos sob perturbações em normas adequadas.
 
 Um enunciado de estabilidade exigirá, no mínimo, hipóteses precisas sobre:
 - regularidade da curva e da perturbação;
@@ -52,14 +52,14 @@ Ainda não há lema demonstrado neste projeto para essa afirmação. A formulaç
 
 ## 5. Grandezas geométricas candidatas
 
-Para um cruzamento projetado (x) de um diagrama poligonal (D), com direções não nulas (u_x,v_x), considere
-[
+Para um cruzamento projetado \(x\) de um diagrama poligonal \(D\), com direções não nulas \(u_x,v_x\), considere
+\[
 q(x;D)=\frac{|\det(u_x,v_x)|}{\|u_x\|\,\|v_x\|}.
-]
+\]
 Em diagramas com ao menos um cruzamento, pode-se considerar
-[
+\[
 \alpha(D)=\min_{x\in X(D)}q(x;D).
-]
+\]
 
 Essas grandezas medem transversalidade angular da representação. Dependem da projeção e do diagrama; não são invariantes topológicos. A otimização angular de diagramas para um tipo de nó fixado é uma linha complementar já registrada em outro documento, não um resultado transferível para este problema.
 

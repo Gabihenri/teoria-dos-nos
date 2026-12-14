@@ -631,8 +631,8 @@ L^k(q,p)=(q,p-kq).
 ### 16.1. Redução euclidiana
 
 Como \(\gcd(q,p)=1\), o algoritmo de Euclides reduz \((q,p)\) a um dos vetores \((\pm1,0)\) ou \((0,\pm1)\). Em cada etapa:
-- se \(|q|\ge |p|>0\), escolha o inteiro \(k\) que deixa \(q+kp\) com menor valor absoluto (com uma regra fixa para empates) e aplique \(U^k\);
-- se \(|p|>|q|>0\), escolha \(k\) que deixa \(p-kq\) com menor valor absoluto e aplique \(L^k\).
+- se \(|q|\ge |p|>0\), escolha \(k=-\operatorname{trunc}(q/p)\), onde \(\operatorname{trunc}\) é o quociente inteiro truncado em direção a zero, e aplique \(U^k\);
+- se \(|p|>|q|>0\), escolha \(k=\operatorname{trunc}(p/q)\) e aplique \(L^k\).
 
 Cada operação preserva o máximo divisor comum e reduz estritamente o valor absoluto da coordenada maior, salvo a convenção de empate que pode ser fixada pelo resto euclidiano usual. O processo termina porque os valores absolutos são inteiros não negativos e o algoritmo de Euclides termina.
 
@@ -689,3 +689,59 @@ Assim, o algoritmo euclidiano não substitui a construção geométrica dos comp
 **Classificação:** algoritmo de redução e reconstrução de uma palavra matricial — dedução própria elementar a partir das matrizes \(U,L\); exemplo \(3/5\) — cálculo verificado; unicidade da palavra — falsa sem normalização, devido ao estabilizador; correspondência completa palavra–tangle–complexo — pendente.
 
 Fonte de contexto para a ação dos geradores: KWZ, seção 8.2, pp. 77–78, em particular a identificação da ação de \(\tau_{12}\) com a matriz \(U\) e a afirmação de que o mesmo argumento vale para \(\tau_{23}\): https://arxiv.org/pdf/1910.14584.
+
+
+## 17. Bateria de testes: inclinações racionais e palavras de twists
+
+Aplicamos a redução euclidiana da seção 16 a cinco vetores primitivos. Para tornar o procedimento reprodutível, usamos sempre o quociente truncado em direção a zero: quando \(|q|\ge|p|>0\), aplicar \(U^{-\operatorname{trunc}(q/p)}\); quando \(|p|>|q|>0\), aplicar \(L^{\operatorname{trunc}(p/q)}\). A sequência é encerrada no vetor horizontal unitário; se aparecer o vetor vertical unitário, usa-se a conversão explicitada na seção 16.
+
+Na tabela, a palavra \(\rho\) é escrita com a convenção de composição da direita para a esquerda: o fator mais à direita atua primeiro. \(U=\tau_{12}\) e \(L=\tau_{23}\).
+
+| Inclinação \(p/q\) | Vetor alvo \((q,p)\) | Palavra produzida \(\rho\) | \(N=|p|+|q|-2\) |
+|---|---:|---|---:|
+| \(1/2\) | \((2,1)\) | \(U L^{-1}\) | 1 |
+| \(2/3\) | \((3,2)\) | \(U L^{-2}\) | 3 |
+| \(3/5\) | \((5,3)\) | \(U L^{-1} U L^{-1}\) | 6 |
+| \(2/5\) | \((5,2)\) | \(U^2 L^{-2}\) | 5 |
+| \(5/8\) | \((8,5)\) | \(U L^{-1} U L^{-2}\) | 11 |
+
+As matrizes totais e suas primeiras colunas são:
+\[
+\begin{array}{c|c}
+p/q & M(\rho)\\ \hline
+1/2 & \begin{pmatrix}2&1\\1&1\end{pmatrix}\\[2mm]
+2/3 & \begin{pmatrix}3&1\\2&1\end{pmatrix}\\[2mm]
+3/5 & \begin{pmatrix}5&3\\3&2\end{pmatrix}\\[2mm]
+2/5 & \begin{pmatrix}5&2\\2&1\end{pmatrix}\\[2mm]
+5/8 & \begin{pmatrix}8&3\\5&2\end{pmatrix}
+\end{array}
+\]
+Em cada linha, \(M(\rho)(1,0)^T=(q,p)^T\), e cada matriz tem determinante 1. Isso verifica aritmeticamente a palavra produzida e a inclinação pretendida.
+
+### 17.1. Comparação com a contagem geométrica
+
+A fórmula já deduzida a partir da Definition 6.5,
+\[
+N(p,q)=|p|+|q|-2 \quad (pq\ne0),
+\]
+fornece, respectivamente, \(1,3,6,5,11\) interseções interiores. A bateria confirma a consistência entre os vetores primitivos gerados pelas palavras e a contagem aritmética esperada.
+
+A contagem, porém, não determina sozinha a ordem dos tipos. Para isso é necessário ordenar os parâmetros de cruzamento com as retas verticais e horizontais inteiras, como na seção 9. Por exemplo, para \(p/q=3/5\), a palavra de tipos é \(\bullet\circ\bullet\bullet\circ\bullet\), com seis símbolos.
+
+### 17.2. O que a bateria efetivamente testa
+
+**Verificado por cálculo exato:**
+- os cinco vetores são primitivos;
+- as palavras apresentadas produzem exatamente os vetores-alvo;
+- as matrizes têm determinante 1;
+- os valores de \(N(p,q)\) coincidem com a contagem de interseções interiores da curva racional no recobrimento.
+
+**Ainda não testado por esta bateria:**
+- se a palavra de twists escolhida reproduz o mesmo representante geométrico da curva \(a_{p/q}\) da Definition 6.5, e não apenas sua classe de inclinação;
+- se a ação no pillowcase preserva a convenção de puncture especial e de parametrização usada na construção do complexo;
+- os rótulos \(D,S,S^2\), as direções das setas e as graduações do complexo;
+- equivalência entre o complexo reconstruído e os exemplos publicados.
+
+A distinção é essencial: a primeira coluna da matriz fixa a classe de homologia da curva levantada, mas não registra, por si só, toda a posição da curva no pillowcase nem os dados algébricos do complexo.
+
+**Classificação:** bateria aritmética e matricial verificada; correspondência geométrica completa e reconstrução do quiver ainda abertas.

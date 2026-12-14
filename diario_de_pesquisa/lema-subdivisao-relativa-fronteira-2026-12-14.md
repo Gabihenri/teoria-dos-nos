@@ -27,3 +27,8 @@ O lema fecha a existência da subdivisão geométrica e a exaustividade dos quat
 ## Próximo problema
 
 Provar o lema de redução local relativo à fronteira, começando pela faixa de um ramo simples (Tipo III), onde não há vértice nem cruzamento interior.
+
+
+## Precisão da construção das peças singulares
+
+As vizinhanças de cruzamentos e vértices são mantidas como peças triangulares singulares, não trianguladas em células menores. A fronteira de cada peça de cruzamento é escolhida para que os dois ramos a atravessem, com quatro pontos de entrada/saída; a peça de vértice contém somente o vértice e os dois trechos incidentes. As faixas em torno dos arcos regulares, ao contrário, são subdivididas em triângulos pequenos com um único trecho simples. Essa distinção evita que a triangulação destrua a configuração singular que deve ser isolada.

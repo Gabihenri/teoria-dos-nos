@@ -185,3 +185,125 @@ def theta_on_candidates(C: Iterable[Line], candidates: Iterable[str],
     """Exact membership tests on a finite caller-supplied candidate list."""
     lines = normalize(C, group)
     return {s: theta_contains(lines, s, group) for s in candidates}
+
+
+def is_s_rational(C: Iterable[Line], slope: str) -> bool:
+    """A line set is s-rational when every line over s is rational."""
+    target = _canonical_slope(slope)
+    return all(line.epsilon == 0 for line in C if line.slope == target)
+
+
+def is_trivial(C: Iterable[Line], group: Group = "Z") -> bool:
+    """KWZ triviality: all lines special and supported at one slope."""
+    lines = normalize(C, group)
+    if not lines:
+        raise ValueError("line set must be non-empty")
+    support = {line.slope for line in lines}
+    return len(support) == 1 and all(line.epsilon == 1 for line in lines)
+
+
+def is_exceptional(C: Iterable[Line], group: Group = "Z") -> bool:
+    """Definition 2.12; no exceptional line sets exist over Z/2."""
+    lines = normalize(C, group)
+    if not lines:
+        raise ValueError("line set must be non-empty")
+    if group == "Z/2":
+        return False
+    support = sorted({line.slope for line in lines}, key=slope_key)
+    if len(support) != 2:
+        return False
+    first = [line for line in lines if line.slope == support[0]]
+    second = [line for line in lines if line.slope == support[1]]
+    for fiber in (first, second):
+        if any(g(x, y, group) != 0 for x in fiber for y in fiber):
+            return False
+    return any(g(x, y, group) != 0 and g(y, x, group) != 0
+               for x in first for y in second)
+
+
+def theta_boundary(C: Iterable[Line], group: Group = "Z") -> set[str]:
+    """Topological boundary of Theta_G(C) in RP^1."""
+    profile = theta_profile(C, group)
+    if len(profile["support"]) == 1:
+        if profile["kind"] in ("single_point", "punctured_circle"):
+            return set(profile["support"])
+        return set()
+    boundary = set()
+    points = profile["point_membership"]
+    gaps = profile["gaps"]
+    for i, slope in enumerate(profile["support"]):
+        left_gap = gaps[i - 1]["included"]
+        right_gap = gaps[i]["included"]
+        point = points[slope]
+        if point != left_gap or point != right_gap:
+            boundary.add(slope)
+    return boundary
+
+
+def _theta_union_covers(C: tuple[Line, ...], D: tuple[Line, ...],
+                        group: Group) -> tuple[bool, list[dict]]:
+    """Exact finite cover test on the common support cell decomposition."""
+    support = sorted({line.slope for line in C} | {line.slope for line in D},
+                     key=slope_key)
+    cells = []
+    for slope in support:
+        in_c, in_d = theta_contains(C, slope, group), theta_contains(D, slope, group)
+        cells.append({"kind": "point", "slope": slope,
+                      "in_C": in_c, "in_D": in_d,
+                      "covered": in_c or in_d})
+    for i, start in enumerate(support):
+        end = support[(i + 1) % len(support)]
+        sample = _gap_sample(start, end)
+        in_c, in_d = theta_contains(C, sample, group), theta_contains(D, sample, group)
+        cells.append({"kind": "open_gap", "start": start, "end": end,
+                      "sample": sample, "in_C": in_c, "in_D": in_d,
+                      "covered": in_c or in_d})
+    return all(cell["covered"] for cell in cells), cells
+
+
+def thin_gluing_certificate(C: Iterable[Line], D: Iterable[Line],
+                            group: Group = "Z") -> dict:
+    """Audit thinness using Theorem 2.14 and cross-check Definition 2.3.
+
+    If the theorem's hypotheses fail (trivial input or both exceptional),
+    the direct pairwise definition remains the decision procedure.
+    """
+    left, right = normalize(C, group), normalize(D, group)
+    if not left or not right:
+        raise ValueError("line sets must be non-empty")
+    direct_thin, direct_grade = is_thin(left, right, group)
+    exceptional_left = is_exceptional(left, group)
+    exceptional_right = is_exceptional(right, group)
+    nontrivial = not is_trivial(left, group) and not is_trivial(right, group)
+    theorem_applicable = nontrivial and not (exceptional_left and exceptional_right)
+
+    result = {
+        "thin": direct_thin,
+        "direct_common_grading": direct_grade,
+        "theorem_applicable": theorem_applicable,
+        "exceptional": {"C": exceptional_left, "D": exceptional_right},
+        "trivial": {"C": is_trivial(left, group), "D": is_trivial(right, group)},
+    }
+    if not theorem_applicable:
+        result["method"] = "direct_definition"
+        result["theorem_prediction"] = None
+        return result
+
+    covered, cells = _theta_union_covers(left, right, group)
+    common_boundary = sorted(theta_boundary(left, group) &
+                             theta_boundary(right, group), key=slope_key)
+    boundary_checks = {
+        slope: (is_s_rational(left, slope) or is_s_rational(right, slope))
+        for slope in common_boundary
+    }
+    prediction = covered and all(boundary_checks.values())
+    result.update({
+        "method": "theorem_2_14",
+        "theta_union_covers": covered,
+        "coverage_cells": cells,
+        "common_boundary": common_boundary,
+        "boundary_checks": boundary_checks,
+        "theorem_prediction": prediction,
+        "cross_check": prediction == direct_thin,
+    })
+    return result

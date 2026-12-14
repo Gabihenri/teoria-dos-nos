@@ -83,3 +83,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
   - [Fundamentos XXIX — Limites do Teorema 6.16 para o problema do estabilizador](fundamentos/29-limites-teorema-6-16-estabilizador.md)
 
   - [Fundamentos XXX — Correção: linearidade de todas as componentes de Khovanov](fundamentos/30-linearidade-componentes-khovanov-correcao.md)
+
+  - [Fundamentos XXXI — Parametrização dos geradores e escopo correto da linearidade](fundamentos/31-parametrizacao-geradores-e-escopo-linearidade.md)

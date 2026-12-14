@@ -30,7 +30,7 @@ atua por
 A\cdot r=\frac{ar+b}{cr+d}.
 \]
 
-Para a esfera com quatro pontos marcados, a representação projetiva do grupo de mapeamento orientado identifica a ação nas inclinações com \(PSL(2,\mathbb Z)\). Sob a identificação padrão do grupo puro, sua imagem é o subgrupo principal de congruência
+Para a esfera com quatro pontos marcados, a representação projetiva do grupo de mapeamento orientado identifica a ação nas inclinações com \(PSL(2,\mathbb Z)\). Sob a representação do grupo de tranças puras esféricas, o grupo de mapeamento puro é identificado com o subgrupo principal de congruência
 \[
 \Gamma(2)=
 \left\{
@@ -74,7 +74,7 @@ Portanto, **na representação projetiva padrão e para o tangle racional \(Q_0\
 \boxed{\operatorname{Stab}_{\Gamma(2)}(0)\cong\mathbb Z.}
 \]
 
-Como a ação considerada é a representação projetiva do grupo puro, o estabilizador de \(Q_0\) é a pré-imagem desse subgrupo sob a representação do grupo de tranças puras. Sob a identificação \(P_4(S^2)\cong\Gamma(2)\) adotada para a ação efetiva nas inclinações, o resultado é o mesmo grupo cíclico.
+É necessário distinguir o grupo de tranças puras esféricas do grupo de mapeamento puro. A aplicação natural tem sequência exata central \(1\to\mathbb Z/2\to P_4(S^2)\to\operatorname{PMod}(S^2,4)\to1\). O núcleo é gerado pela trança esférica central de ordem dois e atua trivialmente nas inclinações. A pré-imagem do estabilizador cíclico é, portanto, uma extensão central de \(\mathbb Z\) por \(\mathbb Z/2\). Como qualquer levantamento do gerador tem imagem de ordem infinita, essa pré-imagem é \(\mathbb Z\times\mathbb Z/2\), não \(\mathbb Z\).
 
 ## 4. Interpretação geométrica
 
@@ -96,7 +96,7 @@ Esse último é representado por uma matriz triangular superior, não pertence a
 2. Determinante um e congruência módulo dois foram usados para obter \(a=d=1\) em \(PSL\) e \(c=2n\).
 3. O subgrupo obtido é infinito cíclico, pois as matrizes para \(n\in\mathbb Z\) são distintas em \(PSL(2,\mathbb Z)\).
 4. O cálculo classifica o estabilizador da inclinação \(0\) dentro da ação efetiva nas inclinações. Não classifica automaticamente o estabilizador de um tangle arbitrário, nem a ação em tangles não racionais.
-5. A identificação entre o grupo puro e \(\Gamma(2)\) depende da convenção usual de esfera com quatro pontos marcados e da representação efetiva em inclinações; ao trocar a identificação de pontos ou a base de inclinações, o subgrupo aparece conjugado.
+5. O grupo de mapeamento puro, e não o grupo de tranças puras esféricas, é identificado com \(\Gamma(2)\). O grupo de tranças puras possui o núcleo central \(\mathbb Z/2\). Ao trocar a base de inclinações, o estabilizador efetivo aparece conjugado.
 
 ## 6. Próximo problema
 
@@ -111,4 +111,5 @@ Depois, comparar estabilizadores de tangles racionais e não racionais.
 - P. R. Cromwell, *Knots and Links*, Cambridge University Press, 2004, capítulo 8, “Rational Tangles”, DOI: https://doi.org/10.1017/CBO9780511809767.010.
 - “Thin links and Conway spheres”, *Compositio Mathematica* (2024), definição 3.3 e discussão da ação de \(PSL(2,\mathbb Z)\) nas inclinações de tangles racionais: https://www.cambridge.org/core/journals/compositio-mathematica/article/thin-links-and-conway-spheres/7E6B29AF00C22F45123EED9AE7F1EEA8.
 - “Tangles, Relative Character Varieties, and Perturbed Flat Moduli Spaces”, *The Open Book Series* 5 (2022), discussão da esfera com quatro pontos marcados e ação de \(PSL(2,\mathbb Z)\): https://msp.org/obs/2022/5-1/obs-v5-n1-s.pdf.
+- L. Chen e N. Salter, “Section problems for configurations of points on the Riemann sphere”, especialmente seção 2.6: sequência central entre tranças esféricas e grupos de mapeamento. https://nsalter.science.nd.edu/research/sphericalbraid.pdf.
 - I. Romaidis e I. Runkel, “CFT Correlators and Mapping Class Group Averages”, *Communications in Mathematical Physics* (2024), seção 4.2.6: geradores de Dehn twists para a esfera com quatro pontos marcados. https://doi.org/10.1007/s00220-024-05111-6.

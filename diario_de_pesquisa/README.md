@@ -55,6 +55,7 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa 90 — Auditoria da hipótese de rotação planar e permutações — 14/12/2026](etapa-90-auditoria-da-hipotese-de-rotacao-planar-e-permutacoes-2026-12-14.md)
 - [Etapa 91 — Inspeção do diagrama publicado de T_b — 14/12/2026](etapa-91-inspecao-do-diagrama-publicado-de-tb-2026-12-14.md)
 - [Etapa 92 — Conferência direta do atlas KWZ21a — 14/12/2026](etapa-92-conferencia-direta-do-atlas-kwz21a-2026-12-14.md)
+- [Etapa 93 — Significado dos parâmetros de coeficientes do kht++ — 14/12/2026](etapa-93-significado-dos-parametros-de-coeficientes-khtpp-2026-12-14.md)
 - [Estabilidade local C1 de arcos próprios — 14/12/2026](estabilidade-C1-arcos-2026-12-14.md)
 - [Raio geométrico explícito de estabilidade — 14/12/2026](raio-geometrico-estabilidade-2026-12-14.md)
 - [Auditoria: reach, thickness e estabilidade de arcos — 14/12/2026](auditoria-reach-thickness-arcos-2026-12-14.md)

@@ -97,3 +97,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
   - [Fundamentos XXXVI — Twist da curva teste vertical](fundamentos/36-twist-curva-teste-vertical.md)
 
   - [Fundamentos XXXVII — Comparação racional/especial sob o twist](fundamentos/37-comparacao-racional-especial-twist-estabilizador.md)
+
+  - [Fundamentos XXXVIII — Identificação matricial do twist horizontal](fundamentos/38-identificacao-matricial-twist-horizontal.md)

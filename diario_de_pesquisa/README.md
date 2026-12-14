@@ -14,4 +14,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Classificação dos quatro tipos de triângulos — 14/12/2026](classificacao-quatro-triangulos-PL-2026-12-14.md)
 - [Auditoria do Tipo I e Reidemeister III — 14/12/2026](auditoria-tipo-I-reidemeister-III-2026-12-14.md)
 - [Modelo explícito do filme local RIII — 14/12/2026](modelo-filme-local-RIII-2026-12-14.md)
+- [Modelos locais dos Tipos I e II — 14/12/2026](modelos-locais-tipo-I-II-2026-12-14.md)
 - [Ponte entre cruzamentos poligonais e nós — 14/12/2026](ponte-cruzamentos-nos-2026-12-14.md)

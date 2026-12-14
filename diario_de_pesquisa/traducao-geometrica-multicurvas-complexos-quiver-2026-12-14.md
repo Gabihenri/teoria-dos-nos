@@ -2864,3 +2864,67 @@ Consequência metodológica:
 **Status corrigido:** unicidade algébrica sob hipótese — provada; correspondência geométrica que alimenta a hipótese — não estabelecida; identificação da rotação com \(S\) ou \(ST^{-4}\) — em aberto. Esta correção prevalece sobre qualquer frase anterior que tenha sugerido que \(M_{\rm ef}\) já foi identificada como a ação efetiva da rotação.
 
 Fonte primária: Kotelskiy–Watson–Zibrowius, Tabela 1, Tabela 2, Figura 1, Teoremas 3.5 e 5.8 e §7.8.
+
+
+## 55. Espelhamento \(m\), gluing theorem e rotação de \(\pi/2\): operações distintas
+
+### 55.1. Dado explícito do artigo
+
+O Teorema 5.8 não calcula a colagem diretamente entre \(\widetilde{\mathrm{Kh}}(T_1)\) e \(\widetilde{\mathrm{Kh}}(T_2)\). Ele usa
+\[
+\widetilde{\mathrm{Kh}}(L)\otimes V
+\cong
+\operatorname{HF}\bigl(\widetilde{\mathrm{Kh}}(T_1^*),
+\widetilde{\mathrm{Kh}}(T_2)\bigr),
+\]
+quando as orientações combinam na colagem indicada pela Figura 1. O Lema 5.9 diz que
+\[
+\widetilde{\mathrm{Kh}}(T^*)=m(\widetilde{\mathrm{Kh}}(T))
+\]
+a menos de um shift de bigraduação. O texto define \(m\) como involução da esfera quatro-puncturada que fixa os punctures individualmente, fixa os arcos parametrizantes como conjuntos e troca frente e verso (§5.2, linhas 1315–1323).
+
+Separadamente, a Definição 1.11 define o espelho de um conjunto de slopes por
+\[
+X^{\mathrm m}=\{-s\mid s\in X\}.
+\]
+A correspondência de slope é, portanto, \(s\mapsto-s\), e não a transformação \(s\mapsto-1/s\) da rotação-padrão de quarto de volta.
+
+Fontes:
+- Teorema 5.8 e Lema 5.9: https://www.cambridge.org/core/journals/compositio-mathematica/article/thin-links-and-conway-spheres/7E6B29AF00C22F45123EED9AE7F1EEA8 (linhas 1315–1323).
+- Definição 1.11: mesma fonte (linhas 605–607).
+
+### 55.2. Aplicação ao suporte de \(T_{4_1}\)
+
+A Tabela 1 registra para \(T_{4_1}\) as componentes:
+\[
+C_{T_{4_1}}=\{(\infty,3,1),(\infty,4,1),(4,3,0)\}.
+\]
+No nível apenas do suporte de slopes, o espelhamento definido em 1.11 produz
+\[
+\{\infty,4\}\xrightarrow{m}\{\infty,-4\}.
+\]
+O slope infinito permanece infinito, pois \(-\infty=\infty\) em \(\mathbb QP^1\). O slope racional \(4\) muda para \(-4\).
+
+A operação \(m\) também afeta a geometria das curvas e deve ser aplicada aos objetos completos, não somente aos números de slope. A tabela de suporte não carrega, sozinha, todos os dados de parametrização, orientação, local system e shifts.
+
+### 55.3. Não confundir três mapas
+
+Temos agora três operações que precisam ser mantidas separadas:
+
+1. **Espelhamento do tangle \(m\):** fixa os punctures e os arcos parametrizantes como conjuntos, troca frente e verso; no suporte de slopes, \(s\mapsto-s\).
+2. **Rotação-padrão de quarto de volta no modelo quadrado da cobertura:** sob a marcação padrão, sua ação é representada por \(S\), \(x\mapsto-1/x\).
+3. **Rotação de \(\pi/2\) usada para formar \(T_b\):** é a operação geométrica citada no §7.8; a sua expressão na parametrização marcada da fronteira ainda precisa ser calculada.
+
+A rotação descrita na Figura 1 para a convenção de colagem é ainda outra descrição geométrica: a figura mostra decomposições isotópicas do mesmo link após girar um dos tangles em torno do eixo vertical. O texto não autoriza identificar automaticamente essa operação com \(m\) ou com \(S\).
+
+### 55.4. Consequência para a hipótese \(M_{\rm ef}\)
+
+A comparação anterior que levou a
+\[
+M_{\rm ef}=\begin{pmatrix}0&1\\-1&4\end{pmatrix}
+\]
+não incorporava explicitamente a etapa \(T_1\mapsto T_1^*\) do teorema de colagem. Portanto, essa matriz não pode ser interpretada como a transformação completa da colagem. O suporte espelhado da primeira cópia é \(\{\infty,-4\}\); a rotação da segunda cópia e a identificação da fronteira ainda precisam ser aplicadas na ordem correta.
+
+**Conclusão corrigida:** a operação de espelho do teorema de colagem está identificada e atua em slopes por \(s\mapsto-s\). A ação marcada da rotação que produz \(T_b\), e sua composição com a identificação da Figura 1, permanece em aberto. A matriz \(M_{\rm ef}\) continua apenas uma hipótese condicional de correspondência, não a matriz do gluing theorem.
+
+Fontes primárias: Kotelskiy–Watson–Zibrowius, Definição 1.11, Figura 1, Teorema 5.8, Lema 5.9, §7.8 e Tabelas 1–2.

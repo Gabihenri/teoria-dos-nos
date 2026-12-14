@@ -42,6 +42,7 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa 77 — Auditoria da base KWZ21a e dados de T_b — 14/12/2026](etapa-77-auditoria-da-base-kwz21a-e-dados-de-tb-2026-12-14.md)
 - [Etapa 78 — Mudança do puncture distinguido: conjugação por 2-torção — 14/12/2026](etapa-78-acao-afim-mudanca-puncture-destacado-2026-12-14.md)
 - [Etapa 79 — Rotação afim de quarto de volta e ação em slopes — 14/12/2026](etapa-79-rotacao-afim-quarto-de-volta-e-acao-em-slopes-2026-12-14.md)
+- [Etapa 80 — Reconstrução condicional da matriz de marcação de T_b — 14/12/2026](etapa-80-reconstrucao-condicional-da-matriz-de-marcacao-de-tb-2026-12-14.md)
 - [Estabilidade local C1 de arcos próprios — 14/12/2026](estabilidade-C1-arcos-2026-12-14.md)
 - [Raio geométrico explícito de estabilidade — 14/12/2026](raio-geometrico-estabilidade-2026-12-14.md)
 - [Auditoria: reach, thickness e estabilidade de arcos — 14/12/2026](auditoria-reach-thickness-arcos-2026-12-14.md)

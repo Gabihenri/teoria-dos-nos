@@ -220,6 +220,41 @@ A classificação é exaustiva sob as hipóteses de posição geral e da prepara
 
 Ainda devemos conferir, em desenhos próprios, todas as variantes de altura e orientação dos tipos I–III e explicitar o refinamento quando a fronteira de uma peça encontra a fronteira do triângulo maior. A tabela resume o resultado publicado, mas não é apresentada como uma enumeração independente de todos os desenhos possíveis.
 
+## 12. Auditoria local do Tipo I: o cruzamento e as três ordens de altura
+
+Esta seção detalha o caso mais delicado da classificação triangular. O objetivo é explicitar por que uma peça que contém um cruzamento produz um movimento \(\Omega_3\), e quais são as possibilidades de altura.
+
+### 12.1. Modelo coordenado
+
+Escolha coordenadas afins no espaço de modo que o plano do triângulo seja \(z=0\), e que a projeção local seja a projeção \((x,y,z)\mapsto(x,y)\). Em uma vizinhança pequena do cruzamento projetado, os dois ramos podem ser escritos, após uma mudança de coordenadas no plano, como
+
+\[
+\gamma_1(s)=(s,0,h_1(s)),\qquad
+\gamma_2(t)=(0,t,h_2(t)),
+\]
+
+com \(h_1(0)\ne h_2(0)\). A desigualdade é precisamente o dado de sobre/baixo no cruzamento. Como nenhum dos ramos encontra o disco triangular, os trechos que atravessam a peça permanecem de um lado ou do outro do plano \(z=0\). Assim, localmente, os sinais de \(h_1\) e \(h_2\) relativamente a zero são constantes.
+
+O movimento elementar faz o arco móvel passar através da vizinhança do cruzamento. No filme projetado, o arco móvel e os dois ramos formam o evento de três ramos cuja projeção coincide num ponto. Esse é o modelo de Reidemeister III.
+
+### 12.2. As três posições possíveis do arco móvel
+
+Como \(h_1(0)\ne h_2(0)\), e ambos são não nulos, a altura do arco móvel \(z=0\) ocupa uma das três posições relativas à ordem vertical dos dois ramos:
+
+1. **Arco móvel abaixo dos dois ramos:** \(0<h_1(0)<h_2(0)\), ou a desigualdade análoga após inverter a orientação vertical.
+2. **Arco móvel entre os dois ramos:** \(h_1(0)<0<h_2(0)\), ou a ordem inversa.
+3. **Arco móvel acima dos dois ramos:** \(h_1(0)<h_2(0)<0\), ou a desigualdade análoga com a orientação vertical invertida.
+
+Em cada situação há uma ordem total das três alturas. O movimento de Reidemeister III admite exatamente essas três posições do terceiro ramo em relação ao par que já se cruza: ele pode ser o ramo inferior, intermediário ou superior. A ordem total é preservada durante a isotopia espacial; o que muda é a apresentação projetada antes e depois do evento.
+
+### 12.3. O que esta verificação prova — e o que não prova
+
+A análise mostra que não há uma quarta posição vertical qualitativamente distinta para o ramo móvel: como as três alturas são distintas, sua ordem é uma das seis permutações, equivalentes às três posições do ramo móvel após fixar qual dos dois ramos do cruzamento está acima. Isso controla o dado de sobre/baixo do evento RIII.
+
+Ela não substitui a verificação completa da parametrização do movimento triangular: ainda é preciso escolher a direção do deslocamento do arco móvel, conferir a vizinhança na qual ocorre o evento e mostrar que fora dela o diagrama varia por isotopia planar. Tampouco classifica por si só as orientações dos três ramos; as orientações podem ser revertidas independentemente e não alteram o tipo não orientado do movimento, mas devem ser desenhadas se o material didático exigir todos os diagramas orientados.
+
+**Resultado local registrado:** no Tipo I, o cruzamento dos dois ramos fornece o par cuja ordem de altura já está fixada; o arco móvel pode estar abaixo, entre ou acima deles. Cada uma dessas possibilidades é um dos três posicionamentos do terceiro ramo no movimento \(\Omega_3\). A conclusão é uma verificação local do dado de altura, não ainda uma prova global completa do lema triangular.
+
 ## 7. Referências
 
 - A. Kawauchi, *A Survey of Knot Theory*, Birkhäuser Verlag, Basel, Boston, Berlin, 1996, Appendix A, “The equivalence of several notions of ‘link equivalence’”, pp. 221–223, especialmente Theorems A.3 e A.4. DOI: [10.1007/978-3-0348-9227-8](https://doi.org/10.1007/978-3-0348-9227-8).

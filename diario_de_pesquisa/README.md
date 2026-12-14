@@ -51,3 +51,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Componentes especiais e fechamentos racionais — 14/12/2026](componentes-especiais-fechamentos-racionais-2026-12-14.md)
 
 - [Equivariância dos fechamentos e twist parabólico — 14/12/2026](equivariancia-fechamentos-twist-parabolico-2026-12-14.md)
+
+- [Auditoria das convenções matriciais — 14/12/2026](convencoes-matriciais-acao-inclinacoes-2026-12-14.md)

@@ -37,6 +37,7 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa 72 — Reconstrução exata dos cortes Morse de T4_1 e T_b — 14/12/2026](etapa-72-reconstrucao-exata-dos-cortes-morse-t4-1-e-tb-2026-12-14.md)
 - [Etapa 73 — Emparelhamento dos endpoints de T4_1 e T_b — 14/12/2026](etapa-73-emparelhamento-dos-endpoints-de-t4-1-e-tb-2026-12-14.md)
 - [Etapa 74 — Permutações de fronteira e limite da marcação — 14/12/2026](etapa-74-permutacoes-de-fronteira-e-limite-da-marcacao-2026-12-14.md)
+- [Etapa 75 — Correção da orientação cíclica e auditoria da ação modular — 14/12/2026](etapa-75-correcao-da-orientacao-ciclica-e-acao-modular-2026-12-14.md)
 - [Estabilidade local C1 de arcos próprios — 14/12/2026](estabilidade-C1-arcos-2026-12-14.md)
 - [Raio geométrico explícito de estabilidade — 14/12/2026](raio-geometrico-estabilidade-2026-12-14.md)
 - [Auditoria: reach, thickness e estabilidade de arcos — 14/12/2026](auditoria-reach-thickness-arcos-2026-12-14.md)

@@ -61,6 +61,12 @@ class ThinMulticurveTests(unittest.TestCase):
         self.assertEqual(profile["gaps"][0]["included"], False)
         self.assertEqual(profile["gaps"][1]["included"], True)
 
+    def test_profile_has_point_and_gap_cells(self):
+        C = [Line("0", 0, 1), Line("1/2", 0, 0)]
+        profile = theta_profile(C)
+        self.assertIn(profile["kind"], {"interval", "single_point", "two_points", "empty"})
+        self.assertEqual(len(profile["gaps"]), 2)
+
     def test_exact_gap_sample(self):
         C = [Line("1/2", 0, 0), Line("2/3", 0, 1)]
         profile = theta_profile(C)

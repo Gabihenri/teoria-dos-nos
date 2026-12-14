@@ -16,3 +16,4 @@ A prova suave e a prova PL são apresentadas como abordagens distintas. Nenhuma 
 - [Fundamentos VIII — Estabilidade quantitativa de tangles finitos](08-estabilidade-quantitativa-tangles-finitos.md): cotas individuais e separação entre componentes para preservar a classe por isotopia ambiente relativa.
 - [Fundamentos IX — Estabilidade de tangles mistos: arcos e círculos](09-estabilidade-tangles-mistos-arcos-circulos.md): extensão das cotas individuais a componentes abertas e fechadas, com separação global positiva.
 - [Fundamentos X — Extremidades móveis e isotopia de tangles](10-extremidades-moveis-isotopia-tangles.md): espaço de configurações, normalização por isotopia ambiente e ação potencial das tranças esféricas.
+- [Fundamentos XI — Ação de tranças esféricas sobre tangles racionais](11-acao-trancas-esfericas-tangles-racionais.md): exemplo com quatro extremidades em que um laço puro leva (Q_0) a (Q_2).

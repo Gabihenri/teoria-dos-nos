@@ -53,3 +53,19 @@ Não concluir que o artigo contém erro. A leitura dos glifos pode estar equivoc
 - L. Lewark e C. Zibrowius, “Rasmussen invariants of Whitehead doubles and other satellites”, *J. reine angew. Math.* 816 (2024), 241–296, DOI: 10.1515/crelle-2024-0061, em particular Exemplo 5.1, Exemplo 5.3, Figura 12 e referência [24].
 - C. Zibrowius, `kht++`, https://github.com/cbz20/khtpp e documentação https://cbz20.raspberryip.com/code/khtpp/docs/.
 - L. Lewark e C. Zibrowius, suplemento `theta`, https://github.com/LLewark/theta.
+
+
+## 6. Inspeção adicional da documentação de entrada/saída
+
+A documentação oficial de instalação contém um exemplo executável de tangle, (PT_{2,-3}), no arquivo `examples/tests/PT2m3.kht`. A saída ilustrativa informa:
+- complexo inicial com nove geradores;
+- limpeza do complexo em iterações;
+- notação explícita com tipos de objetos e setas rotuladas por (D) e (S);
+- saídas para componentes não compactas, incluindo (r(1/2)) e (s_4(0)).
+
+Esse exemplo é útil para entender como o programa imprime uma cadeia e como os tipos e os morfismos aparecem na saída. **Não é o tangle (T_a)** e não pode ser usado para inferir a tipagem da cadeia de (T_a). A documentação também confirma que o programa aceita arquivos `.kht` de entrada e produz arquivos de curvas em formato próprio; uma reprodução fiel exige o arquivo de entrada exato ou a descrição diagramática exata do tangle.
+
+Referências técnicas:
+- https://github.com/cbz20/khtpp/blob/main/docs/Installation.md
+- https://github.com/cbz20/khtpp/blob/main/sources/Help.md
+- https://github.com/cbz20/khtpp/tree/main/examples/tests

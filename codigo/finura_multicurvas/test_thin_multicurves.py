@@ -206,6 +206,30 @@ class ThinMulticurveTests(unittest.TestCase):
             self.assertTrue(is_thin([Line("inf", 0, 0)], t41, group)[0])
             self.assertFalse(is_thin([Line("0", 0, 0)], t41, group)[0])
 
+
+    def test_Tb_table2_has_no_thin_fillings(self):
+        module = __import__("thin_multicurves")
+        # Table 2, after converting delta_| to delta_- on positive slopes:
+        # delta_- = delta_| + 1/2. A global shift by -1/2 makes all
+        # gradings integral and does not affect thinness.
+        tb = [
+            Line("inf", 5, 1), Line("inf", 4, 1), Line("inf", 3, 1),
+            Line("4", 3, 1), Line("4", 4, 1),
+            Line("15/4", 3, 0),
+        ]
+        for group in ("Z", "Z/2"):
+            profile = theta_profile(tb, group)
+            self.assertEqual(profile["kind"], "empty")
+            self.assertTrue(profile["point_membership"])
+            self.assertFalse(any(profile["point_membership"].values()))
+            self.assertTrue(profile["gaps"])
+            self.assertFalse(any(gap["included"] for gap in profile["gaps"]))
+            self.assertFalse(module.is_exceptional(tb, group))
+            self.assertFalse(theta_contains(tb, "0", group))
+            self.assertFalse(theta_contains(tb, "inf", group))
+            self.assertFalse(theta_contains(tb, "4", group))
+            self.assertFalse(theta_contains(tb, "15/4", group))
+
     def test_published_example_217_exceptional_fallback(self):
         # The two sets are exceptional; direct Definition 2.3 decides them.
         C = [Line("0", 0, 0), Line("inf", 1, 1)]

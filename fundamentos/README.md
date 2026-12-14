@@ -77,3 +77,5 @@ A prova suave e a prova PL são apresentadas como abordagens distintas. Nenhuma 
 - [Fundamentos XL — Leitura combinatória da Figura 5(d)](40-leitura-combinatoria-figura5d-curva-especial.md): registra a estrutura em blocos da curva especial e o diagnóstico da ação linear de (D).
 
 - [Fundamentos XLI — Bigraduação nos arcos parametrizadores](41-bigraduacao-como-funcao-nos-arcos-parametrizadores.md): separa a isotopia não graduada da igualdade bigraduada e fixa o papel da orientação.
+
+- [Fundamentos XLII — Estabilizador horizontal e ambiguidade da parametrização](42-estabilizador-horizontal-e-ambiguidade-parametrizacao.md): mostra que matrizes com a mesma inclinação diferem por (T_k) e delimita a condição de independência da escolha.

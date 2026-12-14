@@ -45,3 +45,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Estabilizadores parabólicos de componentes — 14/12/2026](estabilizadores-parabolicos-multicurvas-2026-12-14.md)
 
 - [Órbita de Dehn twists e limite de detecção — 14/12/2026](orbita-dehn-twists-limite-invariante-2026-12-14.md)
+
+- [Ação do Dehn twist sobre componentes especiais — 14/12/2026](acao-dehn-twist-componentes-especiais-2026-12-14.md)

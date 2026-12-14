@@ -1,0 +1,3 @@
+# Identificação matricial do twist horizontal — 14/12/2026
+
+A Definição 2.4 de *Cosmetic operations and Khovanov multicurves* parametriza inclinações pela matriz [[q,r],[p,s]], qs-pr=1. Para nossa D=[[1,2],[0,1]], p=0,q=1,r=2,s=1: D=M_2 e fixa a inclinação zero. D^{-1}=M_{-2}. A legenda da Figura 5 afirma invariância de r_n(0) sob o twist dos dois punctures inferiores. A ação na cobertura é compatível com a torção horizontal, embora a legenda isolada não fixe o sinal do gerador. Isso não decide a invariância de s_{2n}(0), nem seu deslocamento absoluto de bigraduação. A figura 5d é esquemática; não fornece coordenadas exatas para uma prova por isotopia.

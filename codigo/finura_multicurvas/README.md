@@ -58,3 +58,8 @@ For both coefficient groups Z and Z/2, `Theta(T41)={inf}`; the line set is not e
 
 
 The T41 regression test was added in commit `5e5c58fcc2675ff42be61fbc104c850da7998120`; GitHub Actions run 7 passed all 24 tests on Python 3.12.
+
+
+## Published example: the exotic tangle Tb (Table 2)
+
+The Khovanov data in Table 2 are `s4(inf): 4 delta_-^(11/2) + 12 delta_-^(9/2) + 8 delta_-^(7/2)`, `s4(4): delta_|^3 + delta_|^4`, and `r1(15/4): delta_|^3`. For positive slope 4 and 15/4, convert by `delta_| = delta_- - 1/2`. After the harmless global shift `delta -> delta - 1/2`, the finite line set has special fibers `inf:{3,4,5}`, `4:{3,4}`, and rational line `15/4:3`. The exact cyclic profile is empty over both Z and Z/2. Multiplicities in the Poincare polynomials are recorded in the diary; the line-set implementation projects repeated identical decorations to one line.

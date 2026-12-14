@@ -29,6 +29,7 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa 64 — auditoria da seção 7.8 e limites da colagem de T_b — 14/12/2026](etapa-64-auditoria-secao-78-e-limites-da-colagem-de-tb-2026-12-14.md)
 - [Etapa 65 — fonte KWZ21a, duas inversões do figure-eight e dados kht++ — 14/12/2026](etapa-65-fonte-kwz21a-duas-inversoes-de-figura-oito-e-dados-khtpp-2026-12-14.md)
 - [Etapa 66 — inversões fortes, enquadramento preferido e equivalência de tangles — 14/12/2026](etapa-66-inversoes-fortes-enquadramento-preferido-e-equivalencia-de-tangles-2026-12-14.md)
+- [Etapa 67 — comparação das graduações e limite da identificação da inversão — 14/12/2026](etapa-67-comparacao-das-graduacoes-e-limite-da-identificacao-da-inversao-2026-12-14.md)
 - [Estabilidade local C1 de arcos próprios — 14/12/2026](estabilidade-C1-arcos-2026-12-14.md)
 - [Raio geométrico explícito de estabilidade — 14/12/2026](raio-geometrico-estabilidade-2026-12-14.md)
 - [Auditoria: reach, thickness e estabilidade de arcos — 14/12/2026](auditoria-reach-thickness-arcos-2026-12-14.md)

@@ -240,3 +240,65 @@ Em particular, não se deve identificar automaticamente:
 - inclinação positiva/negativa com orientação direta/inversa de uma seta.
 
 A tradução precisa depende do caminho no quiver embutido, não apenas da palavra de tipos. O próximo trabalho será reconstruir o embedding e calcular essa associação em exemplos racionais pequenos, confrontando cada resultado com o atlas kht++ ou com os complexos explicitamente publicados.
+
+
+## 11. Auditoria do quiver embutido e teste de graduação das setas
+
+A leitura conjunta da Figura 1 e da Figura 2 de Kotelskiy–Watson–Zibrowius (KWZ) torna explícita a estrutura que a descrição resumida de Lewark–Zibrowius pressupõe:
+
+1. A esfera \(S^2_{4,*}\), com o puncture especial, os dois arcos parametrizadores e o quiver embutido, é um espaço parametrizado cuja retração por deformação recupera o quiver.
+2. Os rótulos \(D\) e \(S\) também aparecem nos cordões de bordo do puncture especial; esses cordões registram como a superfície se retrai no quiver.
+3. Um segmento da curva, após retração, fornece um caminho no quiver. Esse caminho determina a palavra algébrica em \(D,S\), enquanto os pontos de interseção com os arcos parametrizadores são os geradores.
+
+A Figura 2 de KWZ fornece exemplos explícitos:
+\[
+[\circ\xrightarrow{S}\bullet\xrightarrow{D}\bullet
+\xrightarrow{S^2}\bullet]
+\]
+e um exemplo de laço/segmento com expressão \(D-S^2\). Esses exemplos são referências de calibração para qualquer reconstrução computacional.
+
+### 11.1. Regra de graduação como teste independente
+
+Para uma seta rotulada por \(a\), de \(x\) para \(y\), as convenções de graduação do artigo implicam
+\[
+q(y)+q(a)-q(x)=0,\qquad h(y)-h(x)=1.
+\]
+Como
+\[
+q(D)=-2,\quad q(S)=-1,\quad q(S^n)=-n,
+\]
+uma seta \(x\xrightarrow{S^n}y\) deve satisfazer
+\[
+h(y)=h(x)+1,\qquad q(y)-q(x)=n.
+\]
+Para \(D^n\), a condição correspondente é
+\[
+h(y)=h(x)+1,\qquad q(y)-q(x)=2n.
+\]
+Em particular:
+- \(S^{2r+1}\) troca o tipo de vértice;
+- \(S^{2r}\) preserva o tipo;
+- \(D^r\) preserva o tipo.
+
+Essas condições restringem os rótulos possíveis, mas não identificam sempre o rótulo de forma única. Por exemplo, \(D\) e \(S^2\) têm ambos grau quântico \(-2\) e preservam o tipo de vértice. A distinção entre eles precisa vir do caminho no quiver embutido, não da bigraduação isolada.
+
+### 11.2. Consequência operacional para uma curva parametrizada
+
+Dado um subarco \(\alpha\) entre dois encontros consecutivos com a parametrização:
+
+1. Identificar os geradores \(x,y\) nos extremos e seus tipos \(\circ,\bullet\).
+2. Determinar o caminho de \(\alpha\) no quiver pela retração da superfície, relativamente aos arcos parametrizadores.
+3. Ler a palavra \(b_\alpha\) no caminho; ela fornece o rótulo algébrico.
+4. Orientar a seta do extremo com menor \(h\) para o extremo com maior \(h\), exigindo diferença homológica \(+1\).
+5. Conferir a diferença quântica com o grau do rótulo.
+6. Rejeitar qualquer interpretação que viole tipo de vértice, relações da álgebra ou graduação.
+
+O passo 2 continua sendo o núcleo geométrico delicado. A figura publicada fixa o embedding, mas uma implementação rigorosa precisa codificar a retração por deformação (ou uma apresentação combinatória equivalente da superfície cortada), e não inferir a palavra apenas da posição visual ou do cruzamento horizontal/vertical.
+
+### 11.3. Fontes primárias e distinção entre os dois algoritmos
+
+- Kotelskiy, Watson e Zibrowius, *Immersed curves in Khovanov homology*, arXiv:1910.14584, especialmente Teoremas 1.1 e 1.5, Figuras 1 e 2 e a discussão da retração da superfície no quiver: https://arxiv.org/abs/1910.14584.
+- Lewark e Zibrowius, *Rasmussen invariants of Whitehead doubles and other satellites*, seção 5.1, especialmente a tradução de subarcos em setas e a observação sobre o algoritmo de *arrow pushing*: https://doi.org/10.1515/crelle-2024-0061.
+- A referência [8] citada por Lewark–Zibrowius para *arrow pushing* é Hanselman, Rasmussen e Watson, *Bordered Floer homology for manifolds with torus boundary via immersed curves*, JAMS 37 (2024), 391–498. Ela não deve ser confundida com KWZ, referência [16] no artigo de Lewark–Zibrowius, que estabelece a álgebra e a classificação de multicurvas para Khovanov/Bar–Natan.
+
+**Estado:** as regras de graduação e a função da retração estão identificadas; ainda não foi derivada uma fórmula fechada que leve diretamente de \((p,q)\) aos rótulos \(D,S\) e às direções de todas as setas. O próximo teste controlado deve usar uma curva racional simples e reconstruir explicitamente cada subarco no quiver, cotejando com o complexo conhecido.

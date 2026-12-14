@@ -163,3 +163,4 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Estabilizador do slope zero e ação de D₀ na família especial — 14/12/2026](estabilizador-slope-zero-acao-D0-familia-especial-2026-12-14.md)
 
 - [Caso s₄(0): Figura 14 e teste de D₀ — 14/12/2026](caso-s4-zero-figura14-e-teste-D0-2026-12-14.md)
+- [Realização explícita de s₄(0) na base kht++ e preparação do teste de D₀ — 14/12/2026](realizacao-explicita-s4-zero-khtpp-e-teste-D0-2026-12-14.md)

@@ -1,109 +1,80 @@
 # Fundamentos III — Teorema de Reidemeister na categoria PL
 
-**Estado:** demonstração por movimentos triangulares, com redução local documentada e pontos que exigem figuras explicitados.  
-**Autor:** Leandro Sabino dos Santos.
+**Estado:** exposição da prova PL de Akio Kawauchi, com hipóteses, equivalências e dependências explicitadas.  
+**Autor desta exposição:** Leandro Sabino dos Santos.
 
-## 1. Objetivo e hipóteses
+## 1. Enunciado preciso
 
-Provaremos a versão PL (linear por partes) do teorema para enlaces tame em \(S^3\). Um enlace PL é uma união finita de polígonos simples, disjuntos entre si. Um diagrama regular é uma projeção na qual os únicos pontos múltiplos são cruzamentos duplos transversais, sem vértices projetados em cruzamentos.
+Trabalhamos com enlaces poligonais tame em \(\mathbb R^3\), considerados também em \(S^3=\mathbb R^3\cup\{\infty\}\). Um diagrama regular é a projeção de um enlace em posição regular: não há tangências, cruzamentos múltiplos ou vértices projetados em cruzamentos; em cada cruzamento registra-se qual ramo passa por cima.
 
-O resultado a demonstrar é:
+**Teorema de Reidemeister — versão PL.** Sejam \(L,L'\) enlaces poligonais em posição regular relativamente ao plano de projeção. Então seus diagramas regulares são relacionados por uma sequência finita de movimentos de Reidemeister I, II e III e isotopias planares se, e somente se, os enlaces são ambient-isotópicos (com suporte compacto em \(\mathbb R^3\)).
 
-**Teorema.** Dois diagramas regulares de enlaces PL ambient-isotópicos podem ser relacionados por uma sequência finita de isotopias planares e movimentos de Reidemeister I, II e III. Reciprocamente, cada movimento de Reidemeister e cada isotopia planar preserva o tipo PL do enlace.
+A versão de Kawauchi é um pouco mais abrangente: o Teorema A.4 do Apêndice A mostra a equivalência de cinco condições, incluindo tipo topológico, tipo combinatório, R-isotopia dos diagramas e isotopia ambiente com suporte compacto.
 
-A prova será construída em duas reduções:
-1. substituir a isotopia ambiente PL por uma sequência finita de subdivisões e movimentos triangulares;
-2. mostrar que a projeção de cada movimento triangular se decompõe em movimentos de Reidemeister e isotopias planares.
+## 2. Vocabulário auxiliar: movimentos em discos
 
-## 2. Movimentos triangulares
+Seja \(M=S^3\) ou \(\mathbb R^3\). Considere um enlace \(L\) e um disco embutido \(D\subset M\) tal que \(L\cap D=L\cap\partial D\) seja um arco. O *disk move* substitui esse arco de \(L\) pelo outro arco da fronteira de \(D\), mantendo o restante do enlace. A orientação é transportada de modo compatível na parte que não é alterada.
 
-Sejam \(a,b,c\) três pontos e \(T=[a,b,c]\) o triângulo PL preenchido por eles. Suponha que o interior de \(T\) não encontre o enlace e que \(T\) encontre o enlace exatamente no lado \([a,b]\). O movimento triangular substitui o lado \([a,b]\) pelos lados \([a,c]\cup[c,b]\), ou realiza a operação inversa.
+Dois enlaces têm o mesmo *tipo combinatório* quando podem ser ligados por uma sequência finita de disk moves.
 
-Também permitimos subdivisão: inserir um vértice no interior de uma aresta ou remover um vértice entre duas arestas colineares.
+O uso desses movimentos é importante: eles permitem transformar uma equivalência global entre enlaces em uma sequência finita de operações locais em discos. No caso PL, cada disco utilizado pode ser triangulado em um número finito de 2-símplices.
 
-A redução clássica da categoria PL afirma que dois enlaces PL ambient-isotópicos podem ser relacionados por uma sequência finita desses movimentos e subdivisões. Esta etapa é uma equivalência combinatória fundamental, não uma consequência imediata da definição de isotopia. A fonte consultada a enuncia como Teorema 2.2.9 e remete a uma prova externa (Cattabriga–Francaviglia, §2.2, com referência a [10, Appendix A]). Portanto, adotamos essa equivalência como lema auxiliar clássico e registramos a dependência, em vez de ocultar a etapa.
+## 3. Teorema A.3 de Kawauchi: equivalências espaciais
 
-**Lema auxiliar (equivalência por movimentos triangulares).** Para enlaces PL tame em \(S^3\), ambient-isotopia equivale a equivalência gerada por subdivisões e movimentos triangulares admissíveis.
+Para enlaces \(L,L'\subset S^3\), Kawauchi demonstra que são equivalentes as condições:
 
-## 3. Redução a um movimento triangular
+1. existe um homeomorfismo preservador de orientação de \(S^3\) que leva \(L\) a \(L'\), respeitando as orientações das componentes;
+2. os enlaces têm o mesmo tipo (na convenção topológica adotada no livro);
+3. existe uma sequência finita de disk moves entre eles;
+4. existe uma isotopia ambiente entre eles.
 
-Pelo lema auxiliar, basta estudar um único movimento triangular. Seja \(T\) o triângulo associado. Por subdivisão finita, podemos decompor \(T\) em triângulos menores de modo que cada peça seja suficientemente pequena para que a projeção de seu interior encontre o diagrama em uma configuração local simples.
+A prova usa aproximação PL de homeomorfismos e vizinhanças regulares dos enlaces para passar do tipo topológico ao PL. Para obter a equivalência combinatória, considera-se uma isotopia radial/por níveis dentro de uma região entre duas esferas concêntricas. A família é dividida em um número finito de intervalos nos quais a imagem do enlace forma uma superfície PL; em cada intervalo a alteração é realizada por um número finito de disk moves.
 
-Escolhemos a direção de projeção em posição geral, e ajustamos ligeiramente os vértices se necessário, sem alterar o tipo PL. Assim:
-- a projeção de \(T\) é um triângulo não degenerado;
-- antes e depois do movimento, as projeções são regulares;
-- nenhum vértice relevante do enlace coincide com um cruzamento da projeção;
-- as interseções do diagrama com a fronteira projetada de cada peça são transversais.
+**Dependência técnica.** A passagem de homeomorfismo topológico a PL usa resultados de aproximação PL atribuídos a Bing (1954) e Moise (1952), além de fatos sobre vizinhanças regulares e toros. A prova não é elementar e não deve ser apresentada como se decorresse apenas da definição de isotopia.
 
-Como o triângulo espacial \(T\) não é atravessado pelo enlace, todo ramo do enlace que aparece projetado sobre o interior de \(T\) está, no espaço, de um mesmo lado de \(T\) ao longo de cada trecho pertinente. Essa informação determina a convenção sobre/baixo dos cruzamentos que surgem na fronteira da região.
+## 4. Teorema A.4: passagem dos disk moves aos diagramas
 
-Após subdividir, a análise local reduz-se aos seis tipos de configuração listados abaixo. A lista é a classificação combinatória usada na prova de Cattabriga–Francaviglia, Teorema 2.4.1.
+Kawauchi considera enlaces poligonais em posição regular relativamente ao plano \(\mathbb R^2\) e prova que são equivalentes as condições:
 
-## 4. Análise dos casos locais
+1. mesmo tipo topológico;
+2. mesmo tipo;
+3. mesmo tipo combinatório, isto é, ligados por uma sequência finita de disk moves;
+4. as projeções regulares são R-isotópicas, isto é, relacionadas por uma sequência finita de movimentos I, II e III;
+5. isotopia ambiente com suporte compacto em \(\mathbb R^3\).
 
-Considere o diagrama projetado da peça triangular e os ramos que atravessam sua região.
+O argumento da implicação central (3) \(\Rightarrow\) (4) é o seguinte:
 
-| Caso | Configuração no interior da região triangular | Alteração diagramática |
-|---|---|---|
-| 1 | Interior sem interseção com o diagrama | Isotopia planar |
-| 2 | Um único segmento atravessa a região, sem cruzar vértices da fronteira | Isotopia planar ou movimento II |
-| 3 | Um segmento atravessa a região e cruza um vértice da fronteira | Movimento I |
-| 4 | Um vértice do enlace está no interior da região | Isotopia planar ou movimento II |
-| 5 | Um cruzamento está no interior e seus dois ramos alcançam os três lados da região | Movimento III, ou composição de II e III |
-| 6 | Um cruzamento está no interior e seus ramos alcançam apenas dois lados da região | Movimento III, ou composição de dois II e um III |
+**Passo 1 — Triangulação dos discos.**  
+Suponha que \(L\) seja transformado em \(L'\) por uma sequência finita de disk moves. Triangulamos cada disco usado na sequência. Assim, cada disk move pode ser decomposto em movimentos sobre os 2-símplices dessa triangulação.
 
-A razão estrutural para a lista ser finita é a subdivisão: cada peça pode ser escolhida para conter no máximo um vértice ou um cruzamento relevante. Configurações com mais interseções são separadas em peças menores e tratadas sucessivamente.
+**Passo 2 — Ajuste da projeção.**  
+Inclina-se ligeiramente o plano de projeção. Essa pequena alteração mantém os diagramas regulares inicial e final iguais aos diagramas originais, até isotopia planar, e permite que o enlace obtido após cada movimento sobre um 2-simplexo também tenha projeção regular.
 
-Em cada caso, a substituição de um lado do triângulo pelos outros dois lados altera somente a porção do diagrama contida na região projetada. A informação de sobre/baixo, determinada pela posição espacial do enlace em relação ao triângulo não atravessado, garante que a alteração é uma das operações listadas, e não uma troca arbitrária de cruzamentos.
+**Passo 3 — Análise local.**  
+Para cada 2-simplexo, a alteração do enlace é local. A inspeção da projeção regular antes e depois mostra que os diagramas são relacionados por movimentos de Reidemeister. Como há um número finito de discos e cada triangulação tem um número finito de 2-símplices, a sequência total de movimentos diagramáticos é finita.
 
-**Limite de apresentação desta versão.** A tabela registra a classificação e o resultado local de cada caso, mas não substitui as figuras de todas as variantes de sobre/baixo. Para uma exposição didática totalmente autônoma, serão acrescentados diagramas antes/depois para os seis casos e suas subdivisões. A prova aqui é uma redução PL baseada na classificação publicada, com essa dependência visual declarada.
+Isso prova (3) \(\Rightarrow\) (4). A implicação (4) \(\Rightarrow\) (5) é obtida realizando cada movimento de Reidemeister por uma isotopia local no espaço, com suporte em uma pequena bola. A implicação (5) \(\Rightarrow\) (1) é imediata, e as demais decorrem do Teorema A.3.
 
-Conclui-se que a projeção de um movimento triangular corresponde a uma sequência finita de isotopias planares e movimentos I, II e III.
+## 5. Auditoria lógica da prova
 
-## 5. Conclusão da direção difícil
+É importante distinguir o que a fonte demonstra de forma explícita e o que deixa em forma de inspeção local.
 
-Uma isotopia PL entre os enlaces é, pelo lema auxiliar, uma sequência finita de subdivisões e movimentos triangulares. Subdivisões não alteram o diagrama como curva planar, salvo a inserção ou remoção de um vértice sem cruzamento, que é uma isotopia planar. Cada movimento triangular, pela análise da Seção 4, induz uma sequência finita de movimentos de Reidemeister e isotopias planares.
+- A equivalência entre tipo topológico, tipo combinatório e isotopia ambiente está demonstrada no Teorema A.3, com dependências em aproximação PL e vizinhanças regulares.
+- A passagem de disk moves para movimentos sobre 2-símplices está explicitada no início da prova do Teorema A.4.
+- A passagem de cada 2-simplexo a uma sequência de movimentos de Reidemeister é descrita por Kawauchi como uma verificação local (“easy to check”), sem decompor no texto todas as configurações possíveis em desenhos.
+- A finitude decorre da sequência finita de disk moves e da triangulação finita de cada disco.
+- A prova cobre enlaces poligonais tame em posição regular; não se estende a embeddings selvagens.
 
-Como a sequência espacial tem comprimento finito e cada movimento triangular gera uma sequência diagramática finita, a concatenação também é finita. Logo, os diagramas inicial e final se relacionam por movimentos de Reidemeister I, II e III e isotopias planares.
+**Conclusão de rigor:** a prova publicada está identificada e seu encadeamento lógico foi reconstituído. Nossa exposição ainda não é uma prova visual autônoma de todos os casos locais: para isso, será necessário produzir figuras próprias e verificar explicitamente as variantes de sobre/baixo de cada 2-simplexo. Não esconderemos essa dependência sob a expressão “é fácil ver”.
 
-## 6. Direção recíproca
+## 6. Relação com a abordagem por movimentos triangulares
 
-Cada movimento de Reidemeister pode ser realizado dentro de uma pequena bola em \(S^3\), mantendo o enlace fixo fora dela. Em categoria PL, as deformações locais podem ser trianguladas e decompostas em movimentos triangulares admissíveis. A isotopia planar levanta-se a uma isotopia do enlace espacial preservando a informação de sobre/baixo.
+A abordagem de Cattabriga–Francaviglia utiliza subdivisões e \(\Delta\)-moves para formular a equivalência PL e depois classifica seis configurações da projeção de um \(\Delta\)-move. Kawauchi utiliza disk moves e, em seguida, triangula os discos em 2-símplices.
 
-Assim, uma sequência finita de movimentos diagramáticos corresponde a uma equivalência PL do enlace. Com isso, conclui-se o teorema na categoria PL, sob o lema auxiliar da Seção 2.
+As duas abordagens são compatíveis em espírito — ambas reduzem uma alteração espacial a operações PL locais —, mas não são idênticas na formulação. A demonstração aqui adotada segue diretamente o Teorema A.4 de Kawauchi e não depende do lema de equivalência por \(\Delta\)-moves do Teorema 2.2.9 de Cattabriga–Francaviglia.
 
-## 7. Comparação entre as provas suave e PL
+## 7. Referências
 
-| Aspecto | Prova suave | Prova PL |
-|---|---|---|
-| Objeto intermediário | Família suave de projeções | Sequência finita de movimentos triangulares |
-| Ferramenta central | Transversalidade e singularidades de Whitney | Subdivisão e análise combinatória local |
-| Eventos | Singularidade de Whitney, tangência dupla, ponto triplo | Seis configurações locais após subdivisão |
-| Finitude | Genericidade e compacidade | Sequência finita do lema auxiliar e subdivisão finita |
-| Principal dependência | Teoremas de singularidades | Equivalência PL por movimentos triangulares |
-| Vantagem | Classificação conceitual dos eventos | Argumento construtivo e combinatório |
-| Cuidado | Não é prova elementar | Não omitir a prova do lema auxiliar nem os diagramas dos casos |
+- A. Kawauchi, *A Survey of Knot Theory*, Birkhäuser Verlag, Basel, Boston, Berlin, 1996, Appendix A, “The equivalence of several notions of ‘link equivalence’”, pp. 221–223, especialmente Theorems A.3 e A.4. DOI: [10.1007/978-3-0348-9227-8](https://doi.org/10.1007/978-3-0348-9227-8).
+- A. Cattabriga e S. Francaviglia, *Knot Theory and Applications: Lecture Notes*, 21 jun. 2022, §§2.2 e 2.4. O Teorema 2.2.9 remete ao Apêndice A de Kawauchi; o Teorema 2.4.1 desenvolve a abordagem via \(\Delta\)-moves.
 
-## 8. Auditoria: o que foi e o que não foi provado aqui
-
-**Demonstrado/reduzido neste texto**
-- a prova do teorema PL reduz-se à equivalência por movimentos triangulares;
-- a projeção de um movimento triangular admite a classificação local de seis casos publicada;
-- cada caso produz isotopia planar e/ou movimentos I, II e III;
-- a concatenação finita produz a sequência diagramática requerida.
-
-**Dependências externas**
-- lema de equivalência entre ambient-isotopia PL e sequência de subdivisões/movimentos triangulares;
-- classificação local dos seis casos, cuja verificação completa depende das figuras e variantes de sobre/baixo da fonte.
-
-**Não afirmado**
-- prova independente do lema auxiliar;
-- prova de todos os subcasos sem apoio das figuras da fonte;
-- extensão a enlaces selvagens;
-- algoritmo eficiente para decidir equivalência de enlaces.
-
-## 9. Referência principal
-
-A. Cattabriga e S. Francaviglia, *Knot Theory and Applications: Lecture Notes*, versão datada de 21 de junho de 2022, §§2.2 e 2.4, especialmente Teoremas 2.2.9 e 2.4.1. A Seção 2.4 apresenta a prova PL por movimentos triangulares e a classificação dos seis casos. A Seção 2.2 enuncia a equivalência entre ambient-isotopia PL e movimentos triangulares, remetendo a uma prova anterior; essa dependência foi mantida explícita neste texto.
-
-Referência de apoio: T. Ciurca, K. Lau, A. Cahill e D. Leung, *Knot for Knovices*, Imperial College London, 17 jun. 2019, §§1.3 e 2.1. Apresenta a isotopia elementar poligonal e uma redução diagramática por subdivisão, mas deixa os casos locais como exercício; por isso, não foi usada como única fonte da classificação.

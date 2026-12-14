@@ -17,6 +17,8 @@ Priorizar textos de referência, artigos originais dos invariantes e fontes que 
 
 - H. Queffelec, “Reidemeister’s theorem using transversality”, *Bulletin of the Australian Mathematical Society* **111** (2025), no. 2, 356–367. DOI: [10.1017/S0004972724000844](https://doi.org/10.1017/S0004972724000844); preprint [arXiv:2406.18203](https://arxiv.org/abs/2406.18203), 2024. Prova suave por transversalidade multijatos; útil para analisar os eventos locais, mas não constitui por si só uma demonstração na categoria PL.
 
+- V. Manturov, *Knot Theory*, 2nd ed., CRC Press, 2018, §2.1. ISBN 978-1-1385-6124-3. Consultado para a discussão de enlaces poligonais e arredondamento local; não citado como prova de suavização relativa de famílias.
+
 ## Observações de auditoria
 
 A auditoria localizou e consultou a referência [10]: A. Kawauchi, *A Survey of Knot Theory*, Appendix A, pp. 221–223. O capítulo PL foi atualizado para seguir diretamente os Teoremas A.3 e A.4 de Kawauchi. A exposição autônoma dos subcasos locais da passagem de disk moves triangulados a movimentos de Reidemeister ainda requer figuras e verificação detalhada.

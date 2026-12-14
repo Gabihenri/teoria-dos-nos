@@ -327,6 +327,34 @@ A diferença combinatória está no conteúdo da peça antes do movimento:
 
 Ambos podem produzir um par de cruzamentos (RII) ou apenas uma deformação planar. A classificação da fonte não autoriza concluir que sempre ocorre RII: a escolha de altura e o modo como o arco móvel atravessa a peça distinguem os casos.
 
+## 14. Tipo III: ramo simples e possibilidade de \(\Omega_2\)
+
+### 14.1. Modelo local
+
+Numa peça do Tipo III há um trecho de uma única aresta do diagrama projetado, sem vértice nem cruzamento. Escolhendo coordenadas no plano, podemos tomar esse trecho como o eixo \(y=0\). A passagem do arco do enlace que está sendo movido pode, em uma situação genérica, ser representada localmente pela família
+
+\[
+\eta_0(s)=(s,0,1),\qquad
+\eta_1(s;t)=(s,s^2-t,0).
+\]
+
+A primeira curva representa o ramo simples já presente; a segunda, o ramo do enlace que atravessa a região durante o movimento. As alturas distintas garantem que os ramos espaciais não se encontrem. Na projeção, para \(t>0\) há dois cruzamentos transversais, para \(t=0\) há uma tangência quadrática e para \(t<0\) não há cruzamentos. A passagem pelo instante \(t=0\) é um movimento \(\Omega_2\).
+
+A forma algébrica é a mesma do modelo da seção 13.2, mas a interpretação combinatória é diferente: no Tipo II, a peça contém um vértice do diagrama fixo; no Tipo III, contém apenas um trecho regular de uma aresta. O mesmo evento genérico de tangência pode aparecer em contextos distintos da subdivisão.
+
+### 14.2. Quando ocorre apenas isotopia planar
+
+Se, durante a passagem, o arco móvel não fica tangente à projeção do ramo simples, e as interseções projetadas não nascem nem desaparecem, a família de diagramas permanece regular nesse intervalo. Uma família contínua de curvas imersas com cruzamentos transversais persistentes e sem coincidência tripla fornece uma isotopia planar do diagrama; as informações de sobre/baixo permanecem constantes porque não há colisão espacial.
+
+Portanto, a alternativa “\(\Omega_2\) ou isotopia planar” tem uma leitura local precisa:
+
+- tangência quadrática entre dois ramos projetados, com nascimento/aniquilação de um par de cruzamentos: \(\Omega_2\);
+- ausência de evento singular do mapa de projeção: isotopia planar.
+
+### 14.3. Limite da redução
+
+O modelo identifica os dois mecanismos possíveis, mas não prova ainda que a passagem de qualquer peça do Tipo III possa ser perturbada, relativamente à fronteira, para uma dessas duas situações sem introduzir outros eventos. Para fechar essa etapa será necessário explicitar a função de altura do arco móvel sobre a peça, controlar os pontos em que ele encontra a fronteira e demonstrar que a perturbação pode ser feita sem alterar os movimentos triangulares vizinhos.
+
 ## 7. Referências
 
 - A. Kawauchi, *A Survey of Knot Theory*, Birkhäuser Verlag, Basel, Boston, Berlin, 1996, Appendix A, “The equivalence of several notions of ‘link equivalence’”, pp. 221–223, especialmente Theorems A.3 e A.4. DOI: [10.1007/978-3-0348-9227-8](https://doi.org/10.1007/978-3-0348-9227-8).

@@ -77,3 +77,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
   - [Fundamentos XXVI — Correção: graduação de curvas especiais e alcance do Lema 6.6](fundamentos/26-correcao-graduacao-curvas-especiais.md)
 
   - [Fundamentos XXVII — Fórmula local de graduação para segmentos de curvas especiais](fundamentos/27-formula-local-graduacao-segmentos-especiais.md)
+
+  - [Fundamentos XXVIII — Redução do estabilizador aos dados graduados](fundamentos/28-reducao-estabilizador-dados-graduados.md)

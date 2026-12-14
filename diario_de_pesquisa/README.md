@@ -69,3 +69,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Correção sobre a linearidade das componentes Khovanov — 14/12/2026](linearidade-componentes-khovanov-correcao-2026-12-14.md)
 
 - [Parametrização dos geradores e escopo correto da linearidade — 14/12/2026](parametrizacao-geradores-escopo-linearidade-2026-12-14.md)
+
+- [Ação do twist sobre a família parametrizadora — 14/12/2026](acao-twist-familia-parametrizadora-2026-12-14.md)

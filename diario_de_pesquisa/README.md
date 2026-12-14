@@ -33,6 +33,7 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa 68 — Watson, KWZ22 e comparação do tangle figure-eight — 14/12/2026](etapa-68-watson-kwz22-e-comparacao-do-tangle-figure-eight-2026-12-14.md)
 - [Etapa 69 — Auditoria do slope e do enquadramento preferido de T4_1 — 14/12/2026](etapa-69-auditoria-slope-preferred-framing-t4-1-2026-12-14.md)
 - [Etapa 70 — Significado do slope racional e questão aberta em KWZ22 — 14/12/2026](etapa-70-significado-do-slope-racional-e-questao-aberta-kwz22-2026-12-14.md)
+- [Etapa 71 — Recuperação da entrada original kht++ de T4_1 — 14/12/2026](etapa-71-recuperacao-entrada-original-khtpp-t4-1-2026-12-14.md)
 - [Estabilidade local C1 de arcos próprios — 14/12/2026](estabilidade-C1-arcos-2026-12-14.md)
 - [Raio geométrico explícito de estabilidade — 14/12/2026](raio-geometrico-estabilidade-2026-12-14.md)
 - [Auditoria: reach, thickness e estabilidade de arcos — 14/12/2026](auditoria-reach-thickness-arcos-2026-12-14.md)

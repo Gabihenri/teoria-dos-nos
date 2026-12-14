@@ -398,6 +398,40 @@ Ele **não** demonstra que mover o triângulo através de cada peça produz, rel
 
 Portanto, a subdivisão finita e a cobertura pelos quatro tipos estão demonstradas; a passagem de cada peça a uma sequência de movimentos de Reidemeister ainda requer o lema local relativo à fronteira.
 
+## 16. Tipo III: lema de filme relativo à fronteira
+
+A seção estabelece uma redução **condicional**, formulada com as hipóteses que precisam ser verificadas quando a faixa de Tipo III é produzida pelo movimento triangular. A vantagem é separar a análise local do controle global das peças vizinhas.
+
+### 16.1. Lema do filme regular de uma faixa
+
+Seja \(Q\) um disco PL (uma faixa retangular é suficiente) e sejam \(a\subset Q\) um arco PL fixo e \(b_t\subset Q\), \(t\in[0,1]\), uma família de arcos PL móveis. Supomos:
+
+1. os extremos de \(b_t\) são fixos em dois pequenos intervalos de \(\partial Q\), e a família é constante em colares desses extremos;
+2. \(b_t\) não encontra \(\partial Q\) em outros pontos;
+3. os levantamentos espaciais de \(a\) e \(b_t\) são disjuntos para todo \(t\), e a ordem de altura entre eles é constante;
+4. para todo \(t\), exceto um conjunto finito de parâmetros, \(a\) e \(b_t\) são transversais nos cruzamentos projetados;
+5. em cada parâmetro excepcional há exatamente uma tangência quadrática entre um trecho de \(a\) e um trecho de \(b_t\), sem vértices ou outros ramos na vizinhança crítica; não há tangências simultâneas.
+
+Então os diagramas nos extremos \(t=0\) e \(t=1\) diferem por uma isotopia planar relativa aos colares da fronteira e por uma sequência finita de movimentos \(\Omega_2\). A sequência é finita porque há apenas um número finito de parâmetros excepcionais.
+
+**Demonstração.** Nos intervalos de parâmetros sem tangências, a projeção é uma família de imersões com interseções transversais persistentes. Pela estabilidade local de interseções transversais, cada cruzamento se prolonga continuamente; como não há encontros com a fronteira, vértices ou tangências, a configuração combinatória não muda. A família fornece uma isotopia planar relativa aos colares fixos.
+
+Perto de um parâmetro excepcional \(t_0\), escolhem-se coordenadas locais no plano e um parâmetro \(u\) ao longo dos arcos. A transversalidade genérica de uma tangência isolada permite, após mudanças locais de coordenadas e reparametrização do parâmetro, escrever a diferença normal entre os arcos na forma
+\[
+y_1(u)=0,\qquad y_2(u;t)=u^2-(t-t_0),
+\]
+ou na forma equivalente com sinal invertido. Para um lado de \(t_0\) há dois cruzamentos transversais; no parâmetro crítico há tangência; no outro lado não há cruzamentos. Como a ordem de altura dos levantamentos é constante, os dois cruzamentos têm informação de sobre/baixo coerente. Essa é precisamente a passagem por \(\Omega_2\). As vizinhanças críticas podem ser escolhidas disjuntas, pois os parâmetros excepcionais são finitos e isolados. Concatenando as isotopias regulares e os movimentos \(\Omega_2\), obtemos a sequência afirmada. \(\square\)
+
+### 16.2. Aplicação possível à peça de Tipo III
+
+Uma peça de Tipo III contém apenas um trecho regular do diagrama projetado. Se a passagem do triângulo pela peça puder ser expressa como uma família \(b_t\) que satisfaça todas as hipóteses do lema — em particular, fixação dos colares de fronteira, ausência de encontros adicionais com a fronteira e genericidade das tangências —, então a alteração do diagrama nessa faixa é uma sequência finita de isotopias planares e movimentos \(\Omega_2\).
+
+O lema também explica o caso sem tangência: se não houver parâmetro excepcional, resta somente isotopia planar.
+
+### 16.3. O que não foi deduzido
+
+Não demonstramos ainda que a família geométrica induzida por **todo** movimento triangular de Tipo III satisfaz as hipóteses do lema. Em especial, falta construir a parametrização da passagem do triângulo que fixa os colares de fronteira e provar que uma perturbação genérica pode ser feita sem alterar as peças adjacentes. O lema não deve ser citado como se essa verificação já estivesse concluída.
+
 ## 7. Referências
 
 - A. Kawauchi, *A Survey of Knot Theory*, Birkhäuser Verlag, Basel, Boston, Berlin, 1996, Appendix A, “The equivalence of several notions of ‘link equivalence’”, pp. 221–223, especialmente Theorems A.3 e A.4. DOI: [10.1007/978-3-0348-9227-8](https://doi.org/10.1007/978-3-0348-9227-8).

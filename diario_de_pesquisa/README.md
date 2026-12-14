@@ -93,3 +93,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Estabilizador horizontal e ambiguidade da parametrização — 14/12/2026](estabilizador-horizontal-parametrizacao-2026-12-14.md)
 
 - [Estabilização especial horizontal em HFT — 14/12/2026](estabilizacao-especial-horizontal-hft-2026-12-14.md)
+
+- [Auditoria do resultado de Claudius Zibrowius e limite para o teste horizontal — 14/12/2026](auditoria-zibrowius-estabilizador-horizontal-2026-12-14.md)

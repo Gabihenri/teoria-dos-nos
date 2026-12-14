@@ -1354,3 +1354,48 @@ Depois, deve-se transcrever a passagem da curva de \(\widetilde r_1(0)\) pelos b
 **Classificação:** localização dos arcos na Figura 13(c) — confirmada; interpretação dos extremos nos vértices dos quadrados — confirmada pelo texto da seção 6.1; incidência combinatória completa e interseções com \(r_1(3/5)\) — pendentes.
 
 Fontes primárias: Kotelskiy–Watson–Zibrowius, *Thin Links and Conway Spheres*, Exemplo 5.4 e Figura 13, p. 1498; seção 5.2, linhas sobre a parametrização de \(\widetilde{\operatorname{Kh}}\); seção 6.1, p. 1501; DOI 10.1112/S0010437X24007152.
+
+
+## 30. Leitura combinatória direta das Figuras 13(d) e 14(d)
+
+A inspeção em página inteira das imagens oficiais (p. 1498 e p. 1501) permite refinar a transcrição sem introduzir coordenadas que o artigo não fornece.
+
+### 30.1. O que a Figura 13(d) realmente codifica
+
+A Figura 13(d) contém simultaneamente:
+- a rede periódica de punctures: quadrados marcados para o puncture especial e pontos circulares para os outros três;
+- as preimagens dos dois arcos parametrizadores, desenhadas como traços pontilhados que terminam nos vértices dos quadrados;
+- as duas faces não adjacentes e suas preimagens, sombreadas em cinza;
+- a curva sólida de \(\widetilde{\operatorname{BN}}(P_{2,-3})\).
+
+A Figura 13(e), por sua vez, contém a curva tracejada de \(\widetilde{\operatorname{Kh}}(P_{2,-3})\). Logo, não se deve confundir a curva sólida de Bar–Natan, a curva tracejada de Khovanov, os arcos pontilhados da parametrização e as faixas cinzentas das faces.
+
+O texto da seção 6.1 fornece uma incidência inequívoca: os arcos parametrizadores terminam nos vértices dos quadrados. A figura mostra as suas preimagens em padrão periódico. Isso permite construir um grafo de incidência com vértices nos cantos dos quadrados e arestas correspondentes aos trechos dos arcos entre vértices consecutivos. Entretanto, a figura não fornece uma tabela de coordenadas ou uma parametrização algébrica dessas arestas; qualquer atribuição de coordenadas inteiras específicas seria uma escolha de modelo, não uma transcrição literal.
+
+### 30.2. O que a Figura 14(d) acrescenta
+
+A Figura 14(d) mostra explicitamente os levantamentos \(\widetilde s_{2n}(0)\) (fileira superior) e \(\widetilde r_n(0)\) (fileira inferior). Os colchetes indicam blocos de punctures:
+- na fileira superior, blocos de \(2n\) punctures;
+- na fileira inferior, blocos de \(n\) punctures.
+
+O traço azul da fileira inferior passa por baixo de um bloco e por cima do bloco seguinte. Para \(n=1\), trata-se do padrão periódico de uma curva racional de comprimento 1. A figura é suficiente para fixar a classe topológica do levantamento, mas não as coordenadas métricas de suas curvas de transição.
+
+### 30.3. Modelo combinatório mínimo que podemos afirmar
+
+Podemos representar os dados por um grafo periódico \(G_{\mathrm{par}}\):
+- vértices: os vértices dos quadrados especiais;
+- arestas: os trechos dos dois arcos parametrizadores entre vértices consecutivos;
+- marcas: pontos não especiais, que são evitados pelos arcos;
+- regiões: as duas classes de faces não adjacentes, distinguidas pelas sombras da Figura 13(d).
+
+A curva \(\widetilde r_1(0)\) é então uma curva periódica no mesmo plano perfurado, com posição relativa aos blocos de punctures indicada na Figura 14(d). A ação de \(M\) transporta essa curva, enquanto o grafo parametrizador pode ser mantido fixo para contar interseções, ou transportado simultaneamente se a mudança de coordenadas for aplicada a todo o diagrama.
+
+Essa última escolha é apenas uma equivalência de cálculo: transformar a curva e manter o grafo fixo é equivalente a manter a curva e transformar o grafo pela inversa, desde que se use a mesma isotopia e a mesma identificação do recobrimento.
+
+### 30.4. Limite e correção de método
+
+Não há base suficiente, apenas pelas imagens esquemáticas, para declarar uma sequência numérica de cruzamentos de \(r_1(3/5)\) com os arcos, nem para fixar a ordem dos geradores. O próximo cálculo deve primeiro formalizar \(G_{\mathrm{par}}\) com uma coordenatização explicitamente escolhida e demonstrar que ela reproduz as incidências do desenho. Em seguida, uma representação combinatória da curva \(\widetilde r_1(0)\) deve ser transportada por \(M\), com verificação de que evita a rede de punctures e preserva o padrão de passagem.
+
+**Classificação:** incidência dos arcos nos vértices dos quadrados — publicada e confirmada; padrão de blocos de \(\widetilde r_n(0)\) — publicado e confirmado; grafo periódico \(G_{\mathrm{par}}\) — formalização nossa, ainda sem coordenatização certificada; interseções, ordem dos geradores e rótulos do diferencial para \(Q_{3/5}\) — pendentes.
+
+Fontes: Kotelskiy–Watson–Zibrowius, *Thin Links and Conway Spheres*, Figura 13 e texto da seção 6.1, p. 1498 e p. 1501; Figura 14(d), p. 1501; DOI 10.1112/S0010437X24007152.

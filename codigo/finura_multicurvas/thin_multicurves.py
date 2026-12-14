@@ -159,14 +159,23 @@ def theta_profile(C: Iterable[Line], group: Group = "Z") -> dict:
     for i, start in enumerate(support):
         included.append(points[start])
         included.append(gaps[i]["included"])
+    gap_values = [gap["included"] for gap in gaps]
+    point_count = sum(points.values())
     if all(included):
         kind = "all"
-    elif any(included):
+    elif not any(gap_values):
+        if point_count == 0:
+            kind = "empty"
+        elif point_count == 1:
+            kind = "single_point"
+        elif point_count == 2:
+            kind = "two_points"
+        else:
+            kind = "disconnected"
+    else:
         transitions = sum(included[i] and not included[(i + 1) % cell_count]
                           for i in range(cell_count))
         kind = "interval" if transitions <= 1 else "disconnected"
-    else:
-        kind = "empty"
     return {"kind": kind, "support": support,
             "point_membership": points, "gaps": gaps}
 

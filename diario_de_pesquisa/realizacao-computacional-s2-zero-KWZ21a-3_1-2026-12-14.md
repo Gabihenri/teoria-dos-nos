@@ -60,3 +60,28 @@ Não se atribui aqui qualquer shift ao twist.
 - Construir a equivalência de tipo D induzida e calcular seu grau em um gerador; conferir os demais geradores e os rótulos (S,D).
 
 **Conclusão:** o caso (s_2(0)) tem agora uma realização computacional identificada em fonte primária. A lacuna não é mais a inexistência de um modelo de referência, mas a decodificação e a ação graduada de (D_0) nesse modelo.
+
+## 6. Auditoria da semântica da saída kht++ (correção de interpretação)
+
+A documentação oficial do kht++ foi consultada diretamente no repositório público `cbz20/khtpp`, arquivo `docs/Output.md`.
+
+Ela estabelece:
+
+- Para um tangle de quatro pontas, cada somando de `cxKhr` é uma cadeia cíclica de idempotentes `⬮` e `⬯`, com setas alternadas rotuladas por potências de \(S\) e \(D\).
+- Setas \(D^n\) ligam idempotentes do mesmo tipo.
+- Setas \(S^{2n}\) ligam idempotentes do mesmo tipo; potências ímpares de \(S\) ligam idempotentes opostos.
+- A cadeia deve ser lida ciclicamente: a última seta fecha no primeiro gerador.
+- A tripla \(h,q,\delta\) que antecede a cadeia é a graduação do primeiro gerador.
+- Quando a componente é reconhecida como \(s_n(p/q)\) ou \(r_n(p/q)\), o \(q\) que aparece após a cadeia é a média das graduações quânticas dos geradores da componente; \(\delta_{|}\) é a graduação vertical da componente. Não são a lista dos graus individuais dos geradores.
+
+Portanto, os pares \((q,\delta_{|})\) transcritos na seção 2 deste arquivo devem ser entendidos como **metadados de componente** (média quântica e graduação vertical), não como bigraduação de cada gerador. A cadeia tipo D, junto da graduação do primeiro gerador, é que permite recuperar as graduações dos demais usando os graus das setas.
+
+### Distinção entre dois arquivos chamados `3_1`
+
+O repositório do programa kht++ contém `examples/tests/3_1.kht`, que codifica o trefoil como teste do software. Esse arquivo **não é** o registro da base KWZ21a `examples/ThinLinksAndConwaySpheres/3_1.html` citado no Example 7.15 de *Thin links and Conway spheres*. Não se deve usar a entrada de teste do trefoil como se fosse a entrada do tangle do artigo.
+
+### O que ainda falta para a ação do twist
+
+O repositório do programa documenta e implementa o cálculo das invariantes, mas a inspeção dos arquivos públicos não revelou, até aqui, uma implementação de uma ação de mapping class no modelo tipo D. O programa é uma ferramenta para calcular o invariante do tangle, não uma prova automática de equivariância sob \(D_0\).
+
+Para prosseguir sem inferências indevidas, precisamos da cadeia textual exata da cópia escolhida de \(s_2(0)\) na página KWZ21a, ou do arquivo `cxKhr` correspondente. A cadeia, com o primeiro grau \((h,q,\delta)\), permitirá reconstruir a graduação de cada vértice; ainda será necessário construir geometricamente o mapa induzido pelo twist.

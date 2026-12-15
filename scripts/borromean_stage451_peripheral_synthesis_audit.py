@@ -55,7 +55,7 @@ def main():
  # Every based longitude uses the inverse preferred longitude, coherently across all tori.
  assert all(doc["normalization"].get("based_longitude_equals_q_lambda2_inverse_q_inverse",False) if i==1 else
             doc["normalization"].get("longitude_equals_preferred_inverse_modulo_R3",False) if i==2 else
-            doc["normalization"].get("based_longitude_is_q_lambda3_inverse_q_inverse",False)
+            doc["normalization"].get("based_longitude_equals_q_lambda3_inverse_q_inverse",False)
             for i,doc in norm.items())
  payload={
   "stage":451,

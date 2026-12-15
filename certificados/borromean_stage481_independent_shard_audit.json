@@ -1,0 +1,75 @@
+{
+  "stage": 481,
+  "status": "original_eight_shard_run_completed_successfully_and_certificates_audited",
+  "source_run": 49562390704,
+  "source_run_url": "https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49562390704",
+  "independent_reference": {
+    "strands_2": {
+      "raw_words": 31,
+      "distinct_braid_elements": 9,
+      "shard_cardinalities": [
+        3,
+        2,
+        2,
+        2
+      ],
+      "hashes": [
+        "29b6a1c912ac6118793436ef6f9e55a1a8f467493bfd56dd68367a06ae70040a",
+        "d6c39d42c1755a7ed3dbe7479a6dca62cd04144475255c6c6f6da3227b2cfdf6",
+        "85e96637d12da1b27b63cbb22eaace5c6809c7eed65aec8362eca9c818f8bdf5",
+        "507d09f0e80768ea5377e5ea0a11e7fa605afb87cf29de00dbdd88869393f236"
+      ]
+    },
+    "strands_3": {
+      "raw_words": 341,
+      "distinct_braid_elements": 115,
+      "shard_cardinalities": [
+        29,
+        29,
+        29,
+        28
+      ],
+      "hashes": [
+        "5ddf104ffb44423f44db060218bc3e24013a768a49a5936f100577ebe354291a",
+        "c228f1df861a614122076bad3eebc54a34e65c31ac1e5eb5c283b0f506274b28",
+        "653c0565850c8c6413cc7d76762af93b453a66e91f9c0e82f24d0d1614b2b274",
+        "523b4a536b63ee87762351cd26de576e110cfa2df82ab201017ecb5073016f44"
+      ]
+    }
+  },
+  "observed": {
+    "strands_2": {
+      "shards": 4,
+      "representatives": 9,
+      "nontrivial_words_summed_per_root": 192,
+      "rewrite_paths": 290,
+      "candidate_cuts": 8588,
+      "profile_evaluations": 8920,
+      "improved_roots": 0
+    },
+    "strands_3": {
+      "shards": 4,
+      "representatives": 115,
+      "nontrivial_words_summed_per_root": 21356,
+      "rewrite_paths": 35582,
+      "candidate_cuts": 830240,
+      "profile_evaluations": 833784,
+      "improved_roots": 0
+    }
+  },
+  "checks": {
+    "all_eight_certificates_present": true,
+    "all_shard_cardinalities_match_independent_enumeration": true,
+    "all_eight_sha256_hashes_match_independent_enumeration": true,
+    "all_endpoints_exactly_equal_by_artin_action": true,
+    "all_closure_brackets_exactly_preserved": true,
+    "no_improvements_in_any_shard": true
+  },
+  "interpretation": "Depth-two local rewrite experiment over all 9 two-strand and 115 three-strand shortlex braid representatives in the length-four word ball. Per-root neighborhood word counts are summed across roots and are not globally deduplicated. Zero improvements is a bounded experimental result, not a global optimality theorem.",
+  "limitations": [
+    "Only two successive applications of Stage 480 rewrite families.",
+    "Only far commutation, pure-sign positive/negative Yang-Baxter triples, and adjacent inverse-pair insertion.",
+    "No mixed-sign Yang-Baxter generation, full equivalence-class closure, braid conjugacy solver, or Markov moves.",
+    "No global optimality claim."
+  ]
+}

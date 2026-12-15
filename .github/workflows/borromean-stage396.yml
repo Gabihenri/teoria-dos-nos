@@ -1,0 +1,31 @@
+name: Borromean Stage 396 Cyclic Relator Conjugators
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage396_cyclic_relator_conjugators.py"
+      - "certificados/borromean_stage396_cyclic_relator_conjugators.json"
+      - "certificados/borromean_stage329_explicit_wirtinger_isomorphism.json"
+      - "certificados/borromean_stage373_braid_axis_peripheral_group.json"
+      - "certificados/borromean_stage395_c3_discrepancy_transport.json"
+      - ".github/workflows/borromean-stage396.yml"
+permissions:
+  contents: write
+jobs:
+  verify-stage396:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python scripts/borromean_stage396_cyclic_relator_conjugators.py
+      - name: Commit generated certificate
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add certificados/borromean_stage396_cyclic_relator_conjugators.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Add Stage 396 cyclic relator conjugacy certificate"
+            git push
+          fi

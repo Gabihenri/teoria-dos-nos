@@ -40,6 +40,7 @@ A Etapa 417 permanece válida: não foi encontrada, nesta faixa adicional, uma a
 - Script: `scripts/borromean_stage418_radius_three_single_conjugator_search.py`.
 - Certificado: `certificados/borromean_stage418_radius_three_single_conjugator_search.json`.
 - Workflow: `.github/workflows/borromean-stage418.yml`.
-- A aprovação de CI e o SHA do certificado serão registrados após a execução do workflow.
+- CI: [49523865587](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49523865587), `success` (job `verify-stage418`; busca e publicação aprovadas).
+- Certificado publicado pelo workflow: commit [`a7aab50e8dd0b0538191ac8cb8e62a7cf69b2846`](https://github.com/Gabihenri/teoria-dos-nos/commit/a7aab50e8dd0b0538191ac8cb8e62a7cf69b2846).
 
 **Classificação:** busca exaustiva exata no espaço finito declarado; 26.928 candidatos, 126 descrições aceitas, seis aplicações distintas e nenhuma imagem meridiana genuinamente conjugada. Resultado limitado, não classificação geral.

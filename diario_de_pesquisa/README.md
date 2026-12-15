@@ -313,3 +313,6 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 
 
 - [Etapa 174 — Orientação, sinais de cruzamento e writhe — 14/12/2026](etapa-174-orientacao-sinais-writhe-2026-12-14.md) — define sinais de cruzamento pela orientação do plano e estuda writhe e isotopia regular.
+
+
+- [Etapa 175 — Número de enlace e enlace de Hopf — 14/12/2026](etapa-175-numero-de-enlace-hopf-2026-12-14.md) — demonstra a fórmula diagramática e sua invariância, com exemplos de Hopf e Whitehead.

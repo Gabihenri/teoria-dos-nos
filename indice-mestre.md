@@ -265,3 +265,6 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 
 
 - [Etapa 174 — Orientação, sinais de cruzamento e writhe](diario_de_pesquisa/etapa-174-orientacao-sinais-writhe-2026-12-14.md) — fixa a convenção determinantal dos sinais, define writhe e analisa sua variação sob RI–RIII.
+
+
+- [Etapa 175 — Número de enlace e enlace de Hopf](diario_de_pesquisa/etapa-175-numero-de-enlace-hopf-2026-12-14.md) — define lk pela soma dos cruzamentos mistos, prova integridade e invariância, e aplica ao Hopf e Whitehead.

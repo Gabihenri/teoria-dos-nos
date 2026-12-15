@@ -48,8 +48,8 @@ def finalize():
  rows=[]
  for line in lines[1:]:
   m=pat.fullmatch(line);assert m,line
-  g=list(map(int,m.groups()))
-  order,k,idx,surv,auto,l1,l2,l3=g[:8];mask=m.group(9);tested=g[8];missing=g[9];p5=g[10];p6=g[11]
+  order,k,idx,surv,auto,l1,l2,l3=map(int,m.groups()[:8])
+  mask=m.group(9);tested=int(m.group(10));missing=int(m.group(11));p5=int(m.group(12));p6=int(m.group(13))
   rows.append({"order":order,"pattern_index":k,"candidate_index_in_stage582":idx,"s5_survivor":bool(surv),
     "free_group_automorphism":bool(auto),"mapped_relator_lengths":[l1,l2,l3],"mask_through_four_cells":mask,
     "third_relator_tested":bool(tested),"missing_relator_index":missing if tested else None,

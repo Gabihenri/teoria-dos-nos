@@ -96,3 +96,8 @@ Não reivindicamos novidade para a triangulação ou para a topologia do exterio
 ## 8. Próxima etapa
 
 Etapa 231 — construir uma subdivisão simplicial global e explícita da decomposição celular truncada. A implementação deverá trabalhar com flags de incidências, não apenas com rótulos de células já quocientadas, para evitar colapsos indevidos. Verificaremos os simplexos, as matrizes de fronteira e ∂²=0, bem como a triangulação induzida nas três componentes toroidais da fronteira. Só então passaremos ao complexo de cochains e ao produto de Alexander–Whitney.
+
+
+## Nota corretiva incorporada após a Etapa 231
+
+A contagem acima deve ser interpretada como contagem de órbitas de células locais. A auditoria posterior detectou oito ocorrências de arestas com extremos identificados e oito hexágonos com incidências repetidas. Portanto, não se deve inferir desta contagem que o quociente já seja uma CW-complex regular. Ver Etapa 231 e o script borromean_flag_degeneracy_audit.py. A característica de Euler calculada é, nesta fase, uma soma alternada de órbitas; a estrutura celular regular e o complexo de cadeias ainda precisam ser construídos.

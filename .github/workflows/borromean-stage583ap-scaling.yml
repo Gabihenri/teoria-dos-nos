@@ -1,0 +1,33 @@
+name: Borromean Stage 583-AP Correct Prefix Index Scaling
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage583ap_scaling.cpp"
+      - "scripts/borromean_stage583ap_finalize.py"
+      - ".github/workflows/borromean-stage583ap-scaling.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  scaling:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Compile scaling benchmark
+        run: g++ -O3 -std=c++17 -Wall -Wextra -pedantic scripts/borromean_stage583ap_scaling.cpp -o /tmp/stage583ap
+      - name: Measure isolated scales
+        run: |
+          : > stage583ap_scaling.txt
+          for n in 5000 10000 25000 50000; do /tmp/stage583ap $n >> stage583ap_scaling.txt; done
+      - name: Validate scaling certificate
+        run: python scripts/borromean_stage583ap_finalize.py
+      - name: Upload certificate
+        uses: actions/upload-artifact@v4
+        with:
+          name: borromean-stage583ap-correct-index-scaling
+          path: certificados/borromean_stage583ap_scaling.json
+          if-no-files-found: error

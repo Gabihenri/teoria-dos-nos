@@ -438,3 +438,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 - [Etapa 242 — Leitura geométrica da Figura 2.3(b) e distinção entre direções e ciclos — 15/12/2026](diario_de_pesquisa/etapa-242-leitura-geometrica-figura-23b-direcoes-ciclos-2026-12-15.md) — confirma rótulos triangulares, vértices geométricos e direções μ,λ; esclarece que as setas não são edge-paths, que seguem pendentes.
 
 - [Etapa 243 — Candidatos periféricos pela borda do retângulo fundamental — 15/12/2026](diario_de_pesquisa/etapa-243-candidatos-perifericos-borda-retangulo-fundamental-2026-12-15.md) — identifica candidatos para μ e λ nos lados vertical esquerdo e horizontal inferior; a interseção |μ·λ|=1 é condicional às identificações usuais, ainda não verificadas no quociente semissimplicial.
+
+- [Etapa 244 — Inventário de incidências visíveis na Figura 2.3(b) — 15/12/2026](diario_de_pesquisa/etapa-244-inventario-incidencias-figura-23b-2026-12-15.md) — registra a organização e os rótulos visíveis, mas conclui que a figura não fornece os pareamentos orientados nem a correspondência completa dos triângulos a (t,v); os edge-paths μ,λ permanecem não construídos.

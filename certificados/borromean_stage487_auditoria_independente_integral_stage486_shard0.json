@@ -32,6 +32,7 @@
     "exact_closure_polynomial_matches": 116864,
     "base_polynomial_reference_evaluations_outside_cache": 1,
     "total_profile_calculations_including_reference": 116865,
+    "candidate_cut_comparisons": 116864,
     "roots_with_strict_improvement": 0,
     "endpoints_with_strict_improvement": 0
   },
@@ -67,7 +68,9 @@
         5,
         14
       ],
-      "improved": false
+      "canonical_shift": 11,
+      "bounded_best_shift": 11,
+      "strict_improvement": false
     },
     {
       "root_index": 1,
@@ -84,7 +87,9 @@
         5,
         14
       ],
-      "improved": false
+      "canonical_shift": 14,
+      "bounded_best_shift": 14,
+      "strict_improvement": false
     },
     {
       "root_index": 2,
@@ -101,7 +106,9 @@
         5,
         14
       ],
-      "improved": false
+      "canonical_shift": 14,
+      "bounded_best_shift": 14,
+      "strict_improvement": false
     },
     {
       "root_index": 3,
@@ -118,7 +125,9 @@
         5,
         14
       ],
-      "improved": false
+      "canonical_shift": 15,
+      "bounded_best_shift": 15,
+      "strict_improvement": false
     },
     {
       "root_index": 4,
@@ -135,7 +144,9 @@
         5,
         14
       ],
-      "improved": false
+      "canonical_shift": 15,
+      "bounded_best_shift": 15,
+      "strict_improvement": false
     },
     {
       "root_index": 5,
@@ -152,7 +163,9 @@
         5,
         14
       ],
-      "improved": false
+      "canonical_shift": 15,
+      "bounded_best_shift": 15,
+      "strict_improvement": false
     },
     {
       "root_index": 6,
@@ -169,7 +182,9 @@
         5,
         14
       ],
-      "improved": false
+      "canonical_shift": 15,
+      "bounded_best_shift": 15,
+      "strict_improvement": false
     },
     {
       "root_index": 7,
@@ -186,7 +201,9 @@
         5,
         14
       ],
-      "improved": false
+      "canonical_shift": 15,
+      "bounded_best_shift": 15,
+      "strict_improvement": false
     }
   ],
   "limitations": [
@@ -197,5 +214,24 @@
   "independent_verifier_commit": "ffb876a94639a9607523b614338d026989d24473",
   "workflow": "https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49582020030",
   "workflow_previous_attempt": "https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49581502779",
-  "validation_note": "The verifier compares strict improvements using the four-component objective profile only; lexical word/shift data are deterministic tie-breakers and do not count as objective improvements."
+  "validation_note": "The verifier compares strict improvements using the four-component objective profile only; lexical word/shift data are deterministic tie-breakers and do not count as objective improvements.",
+  "automated_verification": {
+    "workflow_run_id": 49582020030,
+    "workflow_url": "https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49582020030",
+    "job_id": 152676639386,
+    "verifier_commit": "ffb876a94639a9607523b614338d026989d24473",
+    "conclusion": "success",
+    "artifact_id": 16902335304,
+    "artifact_name": "stage487-independent-stage486-shard0",
+    "artifact_zip_sha256": "057a4f556f8fe1381289dc75ffbd0e4c3909ba8a2259a757211813c4ee319b99",
+    "elapsed_seconds": 147.282,
+    "corrected_comparator": "strict improvement compares only the four-component objective profile; lexical word, conjugator, and cyclic shift are tie-breakers only"
+  },
+  "base_profile_without_rotation": [
+    93,
+    10,
+    6,
+    14
+  ],
+  "elapsed_seconds": 147.282
 }

@@ -1,0 +1,697 @@
+{
+  "all_pairwise_commutators_vanish_through_degree5": true,
+  "all_pairwise_products_additive_through_degree5": true,
+  "conjugate_instances": 12,
+  "degree6_commutator_formula_checked": true,
+  "filtration_fact": "All relators have Magnus logarithm with no terms below degree three. Therefore commutators of any two conjugates have no terms below degree six.",
+  "interpretation": "Products of distinct conjugates introduce no new non-additive interaction in degrees at most five: their logarithms are sums through degree five. The first possible cross-interaction is degree six and is the bracket of their degree-three initial terms.",
+  "limitations": "This is a finite exact check for the selected conjugators (identity and each single generator), combined with the general lower-central filtration argument. It does not compute the complete degree-five initial ideal of the normal closure, classify arbitrary syzygy coefficients, or prove equality/inequality of normal closures or groups.",
+  "method": "exact truncated associative Magnus algebra over Q through degree six; products and commutators of explicit conjugates",
+  "pairwise_commutator_examples": [
+    {
+      "degree6_matches_leading_bracket": true,
+      "degree_profile": {
+        "6": 24
+      },
+      "first_nonzero_degree": 6,
+      "left": "R1|identity",
+      "right": "R2|identity"
+    },
+    {
+      "degree6_matches_leading_bracket": true,
+      "degree_profile": {
+        "6": 24
+      },
+      "first_nonzero_degree": 6,
+      "left": "R1|identity",
+      "right": "R2|x1"
+    },
+    {
+      "degree6_matches_leading_bracket": true,
+      "degree_profile": {
+        "6": 24
+      },
+      "first_nonzero_degree": 6,
+      "left": "R1|identity",
+      "right": "R2|x2"
+    },
+    {
+      "degree6_matches_leading_bracket": true,
+      "degree_profile": {
+        "6": 24
+      },
+      "first_nonzero_degree": 6,
+      "left": "R1|identity",
+      "right": "R2|x3"
+    },
+    {
+      "degree6_matches_leading_bracket": true,
+      "degree_profile": {
+        "6": 24
+      },
+      "first_nonzero_degree": 6,
+      "left": "R1|identity",
+      "right": "R3|identity"
+    },
+    {
+      "degree6_matches_leading_bracket": true,
+      "degree_profile": {
+        "6": 24
+      },
+      "first_nonzero_degree": 6,
+      "left": "R1|identity",
+      "right": "R3|x1"
+    },
+    {
+      "degree6_matches_leading_bracket": true,
+      "degree_profile": {
+        "6": 24
+      },
+      "first_nonzero_degree": 6,
+      "left": "R1|identity",
+      "right": "R3|x2"
+    },
+    {
+      "degree6_matches_leading_bracket": true,
+      "degree_profile": {
+        "6": 24
+      },
+      "first_nonzero_degree": 6,
+      "left": "R1|identity",
+      "right": "R3|x3"
+    },
+    {
+      "degree6_matches_leading_bracket": true,
+      "degree_profile": {
+        "6": 24
+      },
+      "first_nonzero_degree": 6,
+      "left": "R1|x1",
+      "right": "R2|identity"
+    },
+    {
+      "degree6_matches_leading_bracket": true,
+      "degree_profile": {
+        "6": 24
+      },
+      "first_nonzero_degree": 6,
+      "left": "R1|x1",
+      "right": "R2|x1"
+    },
+    {
+      "degree6_matches_leading_bracket": true,
+      "degree_profile": {
+        "6": 24
+      },
+      "first_nonzero_degree": 6,
+      "left": "R1|x1",
+      "right": "R2|x2"
+    },
+    {
+      "degree6_matches_leading_bracket": true,
+      "degree_profile": {
+        "6": 24
+      },
+      "first_nonzero_degree": 6,
+      "left": "R1|x1",
+      "right": "R2|x3"
+    },
+    {
+      "degree6_matches_leading_bracket": true,
+      "degree_profile": {
+        "6": 24
+      },
+      "first_nonzero_degree": 6,
+      "left": "R1|x1",
+      "right": "R3|identity"
+    },
+    {
+      "degree6_matches_leading_bracket": true,
+      "degree_profile": {
+        "6": 24
+      },
+      "first_nonzero_degree": 6,
+      "left": "R1|x1",
+      "right": "R3|x1"
+    },
+    {
+      "degree6_matches_leading_bracket": true,
+      "degree_profile": {
+        "6": 24
+      },
+      "first_nonzero_degree": 6,
+      "left": "R1|x1",
+      "right": "R3|x2"
+    },
+    {
+      "degree6_matches_leading_bracket": true,
+      "degree_profile": {
+        "6": 24
+      },
+      "first_nonzero_degree": 6,
+      "left": "R1|x1",
+      "right": "R3|x3"
+    },
+    {
+      "degree6_matches_leading_bracket": true,
+      "degree_profile": {
+        "6": 24
+      },
+      "first_nonzero_degree": 6,
+      "left": "R1|x2",
+      "right": "R2|identity"
+    },
+    {
+      "degree6_matches_leading_bracket": true,
+      "degree_profile": {
+        "6": 24
+      },
+      "first_nonzero_degree": 6,
+      "left": "R1|x2",
+      "right": "R2|x1"
+    },
+    {
+      "degree6_matches_leading_bracket": true,
+      "degree_profile": {
+        "6": 24
+      },
+      "first_nonzero_degree": 6,
+      "left": "R1|x2",
+      "right": "R2|x2"
+    },
+    {
+      "degree6_matches_leading_bracket": true,
+      "degree_profile": {
+        "6": 24
+      },
+      "first_nonzero_degree": 6,
+      "left": "R1|x2",
+      "right": "R2|x3"
+    },
+    {
+      "degree6_matches_leading_bracket": true,
+      "degree_profile": {
+        "6": 24
+      },
+      "first_nonzero_degree": 6,
+      "left": "R1|x2",
+      "right": "R3|identity"
+    },
+    {
+      "degree6_matches_leading_bracket": true,
+      "degree_profile": {
+        "6": 24
+      },
+      "first_nonzero_degree": 6,
+      "left": "R1|x2",
+      "right": "R3|x1"
+    },
+    {
+      "degree6_matches_leading_bracket": true,
+      "degree_profile": {
+        "6": 24
+      },
+      "first_nonzero_degree": 6,
+      "left": "R1|x2",
+      "right": "R3|x2"
+    },
+    {
+      "degree6_matches_leading_bracket": true,
+      "degree_profile": {
+        "6": 24
+      },
+      "first_nonzero_degree": 6,
+      "left": "R1|x2",
+      "right": "R3|x3"
+    },
+    {
+      "degree6_matches_leading_bracket": true,
+      "degree_profile": {
+        "6": 24
+      },
+      "first_nonzero_degree": 6,
+      "left": "R1|x3",
+      "right": "R2|identity"
+    },
+    {
+      "degree6_matches_leading_bracket": true,
+      "degree_profile": {
+        "6": 24
+      },
+      "first_nonzero_degree": 6,
+      "left": "R1|x3",
+      "right": "R2|x1"
+    },
+    {
+      "degree6_matches_leading_bracket": true,
+      "degree_profile": {
+        "6": 24
+      },
+      "first_nonzero_degree": 6,
+      "left": "R1|x3",
+      "right": "R2|x2"
+    },
+    {
+      "degree6_matches_leading_bracket": true,
+      "degree_profile": {
+        "6": 24
+      },
+      "first_nonzero_degree": 6,
+      "left": "R1|x3",
+      "right": "R2|x3"
+    },
+    {
+      "degree6_matches_leading_bracket": true,
+      "degree_profile": {
+        "6": 24
+      },
+      "first_nonzero_degree": 6,
+      "left": "R1|x3",
+      "right": "R3|identity"
+    },
+    {
+      "degree6_matches_leading_bracket": true,
+      "degree_profile": {
+        "6": 24
+      },
+      "first_nonzero_degree": 6,
+      "left": "R1|x3",
+      "right": "R3|x1"
+    },
+    {
+      "degree6_matches_leading_bracket": true,
+      "degree_profile": {
+        "6": 24
+      },
+      "first_nonzero_degree": 6,
+      "left": "R1|x3",
+      "right": "R3|x2"
+    },
+    {
+      "degree6_matches_leading_bracket": true,
+      "degree_profile": {
+        "6": 24
+      },
+      "first_nonzero_degree": 6,
+      "left": "R1|x3",
+      "right": "R3|x3"
+    },
+    {
+      "degree6_matches_leading_bracket": true,
+      "degree_profile": {
+        "6": 24
+      },
+      "first_nonzero_degree": 6,
+      "left": "R2|identity",
+      "right": "R3|identity"
+    },
+    {
+      "degree6_matches_leading_bracket": true,
+      "degree_profile": {
+        "6": 24
+      },
+      "first_nonzero_degree": 6,
+      "left": "R2|identity",
+      "right": "R3|x1"
+    },
+    {
+      "degree6_matches_leading_bracket": true,
+      "degree_profile": {
+        "6": 24
+      },
+      "first_nonzero_degree": 6,
+      "left": "R2|identity",
+      "right": "R3|x2"
+    },
+    {
+      "degree6_matches_leading_bracket": true,
+      "degree_profile": {
+        "6": 24
+      },
+      "first_nonzero_degree": 6,
+      "left": "R2|identity",
+      "right": "R3|x3"
+    },
+    {
+      "degree6_matches_leading_bracket": true,
+      "degree_profile": {
+        "6": 24
+      },
+      "first_nonzero_degree": 6,
+      "left": "R2|x1",
+      "right": "R3|identity"
+    },
+    {
+      "degree6_matches_leading_bracket": true,
+      "degree_profile": {
+        "6": 24
+      },
+      "first_nonzero_degree": 6,
+      "left": "R2|x1",
+      "right": "R3|x1"
+    },
+    {
+      "degree6_matches_leading_bracket": true,
+      "degree_profile": {
+        "6": 24
+      },
+      "first_nonzero_degree": 6,
+      "left": "R2|x1",
+      "right": "R3|x2"
+    },
+    {
+      "degree6_matches_leading_bracket": true,
+      "degree_profile": {
+        "6": 24
+      },
+      "first_nonzero_degree": 6,
+      "left": "R2|x1",
+      "right": "R3|x3"
+    },
+    {
+      "degree6_matches_leading_bracket": true,
+      "degree_profile": {
+        "6": 24
+      },
+      "first_nonzero_degree": 6,
+      "left": "R2|x2",
+      "right": "R3|identity"
+    },
+    {
+      "degree6_matches_leading_bracket": true,
+      "degree_profile": {
+        "6": 24
+      },
+      "first_nonzero_degree": 6,
+      "left": "R2|x2",
+      "right": "R3|x1"
+    },
+    {
+      "degree6_matches_leading_bracket": true,
+      "degree_profile": {
+        "6": 24
+      },
+      "first_nonzero_degree": 6,
+      "left": "R2|x2",
+      "right": "R3|x2"
+    },
+    {
+      "degree6_matches_leading_bracket": true,
+      "degree_profile": {
+        "6": 24
+      },
+      "first_nonzero_degree": 6,
+      "left": "R2|x2",
+      "right": "R3|x3"
+    },
+    {
+      "degree6_matches_leading_bracket": true,
+      "degree_profile": {
+        "6": 24
+      },
+      "first_nonzero_degree": 6,
+      "left": "R2|x3",
+      "right": "R3|identity"
+    },
+    {
+      "degree6_matches_leading_bracket": true,
+      "degree_profile": {
+        "6": 24
+      },
+      "first_nonzero_degree": 6,
+      "left": "R2|x3",
+      "right": "R3|x1"
+    },
+    {
+      "degree6_matches_leading_bracket": true,
+      "degree_profile": {
+        "6": 24
+      },
+      "first_nonzero_degree": 6,
+      "left": "R2|x3",
+      "right": "R3|x2"
+    },
+    {
+      "degree6_matches_leading_bracket": true,
+      "degree_profile": {
+        "6": 24
+      },
+      "first_nonzero_degree": 6,
+      "left": "R2|x3",
+      "right": "R3|x3"
+    }
+  ],
+  "pairwise_distinct_relator_conjugate_commutators_checked": 48,
+  "pairwise_product_examples": [
+    {
+      "left": "R1|identity",
+      "log_product_equals_sum_through_degree5": true,
+      "right": "R2|identity"
+    },
+    {
+      "left": "R1|identity",
+      "log_product_equals_sum_through_degree5": true,
+      "right": "R2|x1"
+    },
+    {
+      "left": "R1|identity",
+      "log_product_equals_sum_through_degree5": true,
+      "right": "R2|x2"
+    },
+    {
+      "left": "R1|identity",
+      "log_product_equals_sum_through_degree5": true,
+      "right": "R2|x3"
+    },
+    {
+      "left": "R1|identity",
+      "log_product_equals_sum_through_degree5": true,
+      "right": "R3|identity"
+    },
+    {
+      "left": "R1|identity",
+      "log_product_equals_sum_through_degree5": true,
+      "right": "R3|x1"
+    },
+    {
+      "left": "R1|identity",
+      "log_product_equals_sum_through_degree5": true,
+      "right": "R3|x2"
+    },
+    {
+      "left": "R1|identity",
+      "log_product_equals_sum_through_degree5": true,
+      "right": "R3|x3"
+    },
+    {
+      "left": "R1|x1",
+      "log_product_equals_sum_through_degree5": true,
+      "right": "R2|identity"
+    },
+    {
+      "left": "R1|x1",
+      "log_product_equals_sum_through_degree5": true,
+      "right": "R2|x1"
+    },
+    {
+      "left": "R1|x1",
+      "log_product_equals_sum_through_degree5": true,
+      "right": "R2|x2"
+    },
+    {
+      "left": "R1|x1",
+      "log_product_equals_sum_through_degree5": true,
+      "right": "R2|x3"
+    },
+    {
+      "left": "R1|x1",
+      "log_product_equals_sum_through_degree5": true,
+      "right": "R3|identity"
+    },
+    {
+      "left": "R1|x1",
+      "log_product_equals_sum_through_degree5": true,
+      "right": "R3|x1"
+    },
+    {
+      "left": "R1|x1",
+      "log_product_equals_sum_through_degree5": true,
+      "right": "R3|x2"
+    },
+    {
+      "left": "R1|x1",
+      "log_product_equals_sum_through_degree5": true,
+      "right": "R3|x3"
+    },
+    {
+      "left": "R1|x2",
+      "log_product_equals_sum_through_degree5": true,
+      "right": "R2|identity"
+    },
+    {
+      "left": "R1|x2",
+      "log_product_equals_sum_through_degree5": true,
+      "right": "R2|x1"
+    },
+    {
+      "left": "R1|x2",
+      "log_product_equals_sum_through_degree5": true,
+      "right": "R2|x2"
+    },
+    {
+      "left": "R1|x2",
+      "log_product_equals_sum_through_degree5": true,
+      "right": "R2|x3"
+    },
+    {
+      "left": "R1|x2",
+      "log_product_equals_sum_through_degree5": true,
+      "right": "R3|identity"
+    },
+    {
+      "left": "R1|x2",
+      "log_product_equals_sum_through_degree5": true,
+      "right": "R3|x1"
+    },
+    {
+      "left": "R1|x2",
+      "log_product_equals_sum_through_degree5": true,
+      "right": "R3|x2"
+    },
+    {
+      "left": "R1|x2",
+      "log_product_equals_sum_through_degree5": true,
+      "right": "R3|x3"
+    },
+    {
+      "left": "R1|x3",
+      "log_product_equals_sum_through_degree5": true,
+      "right": "R2|identity"
+    },
+    {
+      "left": "R1|x3",
+      "log_product_equals_sum_through_degree5": true,
+      "right": "R2|x1"
+    },
+    {
+      "left": "R1|x3",
+      "log_product_equals_sum_through_degree5": true,
+      "right": "R2|x2"
+    },
+    {
+      "left": "R1|x3",
+      "log_product_equals_sum_through_degree5": true,
+      "right": "R2|x3"
+    },
+    {
+      "left": "R1|x3",
+      "log_product_equals_sum_through_degree5": true,
+      "right": "R3|identity"
+    },
+    {
+      "left": "R1|x3",
+      "log_product_equals_sum_through_degree5": true,
+      "right": "R3|x1"
+    },
+    {
+      "left": "R1|x3",
+      "log_product_equals_sum_through_degree5": true,
+      "right": "R3|x2"
+    },
+    {
+      "left": "R1|x3",
+      "log_product_equals_sum_through_degree5": true,
+      "right": "R3|x3"
+    },
+    {
+      "left": "R2|identity",
+      "log_product_equals_sum_through_degree5": true,
+      "right": "R3|identity"
+    },
+    {
+      "left": "R2|identity",
+      "log_product_equals_sum_through_degree5": true,
+      "right": "R3|x1"
+    },
+    {
+      "left": "R2|identity",
+      "log_product_equals_sum_through_degree5": true,
+      "right": "R3|x2"
+    },
+    {
+      "left": "R2|identity",
+      "log_product_equals_sum_through_degree5": true,
+      "right": "R3|x3"
+    },
+    {
+      "left": "R2|x1",
+      "log_product_equals_sum_through_degree5": true,
+      "right": "R3|identity"
+    },
+    {
+      "left": "R2|x1",
+      "log_product_equals_sum_through_degree5": true,
+      "right": "R3|x1"
+    },
+    {
+      "left": "R2|x1",
+      "log_product_equals_sum_through_degree5": true,
+      "right": "R3|x2"
+    },
+    {
+      "left": "R2|x1",
+      "log_product_equals_sum_through_degree5": true,
+      "right": "R3|x3"
+    },
+    {
+      "left": "R2|x2",
+      "log_product_equals_sum_through_degree5": true,
+      "right": "R3|identity"
+    },
+    {
+      "left": "R2|x2",
+      "log_product_equals_sum_through_degree5": true,
+      "right": "R3|x1"
+    },
+    {
+      "left": "R2|x2",
+      "log_product_equals_sum_through_degree5": true,
+      "right": "R3|x2"
+    },
+    {
+      "left": "R2|x2",
+      "log_product_equals_sum_through_degree5": true,
+      "right": "R3|x3"
+    },
+    {
+      "left": "R2|x3",
+      "log_product_equals_sum_through_degree5": true,
+      "right": "R3|identity"
+    },
+    {
+      "left": "R2|x3",
+      "log_product_equals_sum_through_degree5": true,
+      "right": "R3|x1"
+    },
+    {
+      "left": "R2|x3",
+      "log_product_equals_sum_through_degree5": true,
+      "right": "R3|x2"
+    },
+    {
+      "left": "R2|x3",
+      "log_product_equals_sum_through_degree5": true,
+      "right": "R3|x3"
+    }
+  ],
+  "pairwise_products_checked": 48,
+  "relator_names": [
+    "R1",
+    "R2",
+    "R3",
+    "r1",
+    "r2",
+    "r3"
+  ],
+  "stage": 390
+}

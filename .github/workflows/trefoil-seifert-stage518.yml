@@ -1,0 +1,23 @@
+name: Trefoil Seifert Fibration Stage 518
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/trefoil_seifert_stage518.py"
+      - ".github/workflows/trefoil-seifert-stage518.yml"
+      - "diario_de_pesquisa/etapa-518-fibragem-seifert-trevo-2026-12-15.md"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify Seifert model
+        run: python scripts/trefoil_seifert_stage518.py

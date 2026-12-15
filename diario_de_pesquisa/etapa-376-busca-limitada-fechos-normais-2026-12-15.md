@@ -35,3 +35,17 @@ A ausência de conjugação cíclica direta na Etapa 375 permanece correta. A et
 ## Próxima etapa
 
 Se a busca limitada não fechar as duas inclusões, ampliar sistematicamente a procura por transformações de Nielsen/Andrews–Curtis e identidades de Van Kampen. Só após obter uma isomorfia marcada será legítimo transportar C3 e comparar classes externas, meridianos e longitude.
+
+## Resultado computado e identidade positiva parcial
+
+A CI executou a busca nas duas direções. Foram considerados 42 conjugados elementares e 1.764 produtos ordenados de dois fatores por direção.
+
+Foi encontrado um testemunho positivo: o relator de Wirtinger R3 é conjugado ciclicamente ao produto
+
+(m3 r2 m3^-1)(m2^-1 r1 m2),
+
+onde r1,r2 são relatores da apresentação de fecho da trança. Logo, R3 pertence ao fecho normal dos relatores candidatos. O certificado registra os conjugadores e os sinais de cada fator.
+
+Não foram encontrados, dentro do mesmo limite, testemunhos para R1,R2 nem para qualquer dos três relatores candidatos como produto de até dois conjugados de relatores de Wirtinger. Assim, obtivemos uma inclusão parcial em apenas uma direção, não a igualdade dos fechos normais. Tampouco provamos que sejam diferentes.
+
+Certificado: certificados/borromean_stage376_bounded_normal_closure_search.json.

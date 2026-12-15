@@ -319,3 +319,6 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 
 
 - [Etapa 192 — O quociente G₄/G₅ dos borromeanos](diario_de_pesquisa/etapa-192-quociente-g4-g5-borromeanos-2026-12-14.md) — calcula as seis relações de peso quatro, certifica a rede primitiva e obtém G₄/G₅ ≅ Z¹²; a ação dos meridianos sobre G₃/G₄ é sobrejetiva.
+
+
+- [Etapa 193 — Preparação e auditoria combinatória do grau cinco](diario_de_pesquisa/etapa-193-preparacao-grau-cinco-borromeanos-2026-12-14.md) — confirma rank L₅(3)=48 por Witt e enumeração Lyndon; deixa explicitamente em aberto o quociente G₅/G₆ até a auditoria das syzygies.

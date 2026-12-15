@@ -367,3 +367,6 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 
 
 - [Etapa 192 — O quociente G₄/G₅ dos borromeanos — 14/12/2026](etapa-192-quociente-g4-g5-borromeanos-2026-12-14.md) — registra a base de Lyndon de grau quatro, a auditoria da syzygy de Jacobi e a ação graduada dos meridianos.
+
+
+- [Etapa 193 — Preparação e auditoria combinatória do grau cinco — 14/12/2026](etapa-193-preparacao-grau-cinco-borromeanos-2026-12-14.md) — registra as 48 palavras de Lyndon e delimita as relações ainda necessárias para determinar G₅/G₆.

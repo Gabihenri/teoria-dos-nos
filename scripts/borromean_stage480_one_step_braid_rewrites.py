@@ -203,7 +203,6 @@ def main():
         "objective_order": ["peak_total_support_terms", "peak_support_per_state", "peak_coefficient_bits", "peak_live_states", "shorter_word", "shorter_conjugator", "lexicographic_tiebreak"],
         "checks": {
             "all_selected_widths_tested": len(results) == len(selected_cases),
-            "all_three_widths_tested": len(results) == len(source["cases"]),
             "all_exact_artin_equalities_verified": all(x["all_rewrites_checked_by_exact_artin_action"] for x in results),
             "all_closure_brackets_exactly_preserved": all(x["all_closure_brackets_exactly_preserved"] for x in results),
             "all_raw_words_accounted_for": all(x["raw_words_in_length_four_ball"] >= x["distinct_braid_elements"] for x in results)

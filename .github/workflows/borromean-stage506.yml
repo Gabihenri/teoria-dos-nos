@@ -1,0 +1,37 @@
+name: Borromean Stage 506 Three Meridian Cup Products
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage506_three_meridian_aw_products.py"
+      - ".github/workflows/borromean-stage506.yml"
+      - "certificados/borromean_stage433_boundary_torus_meridian_matching.json"
+      - "scripts/borromean_stage431_integral_boundary_h1_maps.py"
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: stage506-three-meridian-cup
+  cancel-in-progress: false
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install exact algebra dependency
+        run: python -m pip install sympy
+      - name: Compute three meridian cocycles and cup products
+        run: python scripts/borromean_stage506_three_meridian_aw_products.py
+      - name: Preserve cochain certificate
+        uses: actions/upload-artifact@v4
+        with:
+          name: borromean-stage506-three-meridian-cup-products
+          path: certificados/borromean_stage506_three_meridian_aw_products.json
+          if-no-files-found: error
+          retention-days: 90

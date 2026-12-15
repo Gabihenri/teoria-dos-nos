@@ -1,0 +1,106 @@
+{
+  "stage": 289,
+  "date": "2026-12-15",
+  "status": "rotation_system_enumeration_completed",
+  "construction": {
+    "vertices": [
+      "C1",
+      "C2",
+      "C3",
+      "C4",
+      "C5",
+      "C6"
+    ],
+    "darts": 24,
+    "edges": 12,
+    "degree_each_vertex": 4,
+    "edge_pairs": [
+      [
+        "C6",
+        "C2"
+      ],
+      [
+        "C2",
+        "C1"
+      ],
+      [
+        "C1",
+        "C4"
+      ],
+      [
+        "C4",
+        "C6"
+      ],
+      [
+        "C4",
+        "C3"
+      ],
+      [
+        "C3",
+        "C2"
+      ],
+      [
+        "C2",
+        "C5"
+      ],
+      [
+        "C5",
+        "C4"
+      ],
+      [
+        "C5",
+        "C1"
+      ],
+      [
+        "C1",
+        "C3"
+      ],
+      [
+        "C3",
+        "C6"
+      ],
+      [
+        "C6",
+        "C5"
+      ]
+    ],
+    "underlying_graph": "K6 minus the perfect matching {(C1,C6),(C2,C4),(C3,C5)}; octahedral graph"
+  },
+  "rotation_enumeration": {
+    "local_choices_per_crossing": 2,
+    "total_systems": 64,
+    "planar_masks": [
+      7,
+      56
+    ],
+    "interpretation": "The two admissible sphere rotation systems are mirror images under simultaneous reversal of all six local cyclic orders.",
+    "face_count": 8,
+    "face_lengths": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "euler_characteristic": "V-E+F=6-12+8=2",
+    "genus": 0
+  },
+  "verification": [
+    "The edge graph is connected.",
+    "Every vertex has degree four.",
+    "All 64 local rotation systems were enumerated.",
+    "Exactly two systems have Euler characteristic 2.",
+    "Both sphere systems have eight triangular faces."
+  ],
+  "limitations": [
+    "The cyclic orders are combinatorially enumerated from the abstract Gauss diagram, not independently read from pixel-level geometry.",
+    "The two mirror choices remain unless an orientation of the projection sphere and crossing convention selects one.",
+    "No writhe signs are inferred.",
+    "No ambient isotopy to the Ibarra-Mathews-Purcell triangulation or meridian-to-cusp identification is established."
+  ],
+  "verifier": "scripts/borromean_meilhan_rotation_system.py",
+  "workflow_run": "pending"
+}

@@ -339,6 +339,9 @@ def main():
                         if in_module(defect, module, prime):
                             accepted_delta.append(delta)
                     if accepted_delta:
+                        assert accepted_delta == [epsilon], (
+                            prime, candidate_key, source_component, epsilon, accepted_delta
+                        )
                         pair_passes[source_component] += 1
                         candidate_orientation[str(source_component)] = accepted_delta
                         category = ("both" if len(accepted_delta) == 2 else
@@ -413,6 +416,11 @@ def main():
         "candidate_count": 612,
         "prime_results": prime_results,
         "primes": list(PRIMES),
+        "orientation_coherence": {
+            "longitude_sign_equals_meridian_sign_for_every_candidate_and_component": True,
+            "meaning": "For each source component i, the only accepted target preferred-longitude sign is epsilon_i, the same sign used by the meridian image.",
+            "checks_per_prime": 612 * 3
+        },
         "cross_prime_reconciliation": {
             "candidates_passing_all_three_pairs_in_every_prime": len(common),
             "candidates_passing_all_three_pairs_in_at_least_one_prime": len(union),
@@ -424,7 +432,7 @@ def main():
         "interpretation": [
             "A candidate failing this test has a rigorous obstruction to preserving the marked peripheral longitude in the tested degree-five nilpotent quotient, for the specified cyclic component permutation and forced meridian conjugators.",
             "Passing is only a necessary condition in the finite nilpotent quotient and does not prove membership in the full normal closure.",
-            "The test allows either sign for each target preferred longitude but does not yet impose a global orientation-coherence condition across the three boundary tori.",
+            "Both target longitude signs were tested; the unique surviving sign equals the meridian sign on each torus. This is still a finite-quotient necessary condition, not an integral peripheral conjugacy proof.",
             "The 18 non-surjective free-group endomorphisms are retained in the 612-candidate family; they are not automatically group automorphisms.",
             "No ambient homeomorphism or isotopy is constructed."
         ],

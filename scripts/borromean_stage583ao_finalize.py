@@ -7,7 +7,7 @@ pat=re.compile(r"TARGET (\d+) brute_pairs=(\d+) brute_candidates=(\d+) indexed_c
 rows=[]
 for line in lines[1:4]:
  x=pat.fullmatch(line);assert x,line
- t,pairs,b,i,eq=x.groups();t,pairs,b,i=map(int,(t,pairs,b,i));sec=float(x.group(6))
+ t,pairs,b,i,eq=x.groups()[:5];t,pairs,b,i=map(int,(t,pairs,b,i));sec=float(x.group(6))
  assert t==len(rows) and pairs==n*np and b==i and eq=="yes" and sec>0
  rows.append({"target":t,"brute_pairs":pairs,"brute_candidates":b,"indexed_candidates":i,"exact_set_equality":True,"elapsed_seconds":sec})
 m=re.fullmatch(r"POSITIVE_CONTROL target_length=(\d+) expected_r_id=(\d+) expected_q_id=(\d+) recovered=(yes|no) brute_candidates=(\d+) indexed_candidates=(\d+) exact_match=(yes|no)",lines[4]);assert m,lines[4]

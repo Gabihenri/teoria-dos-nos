@@ -125,4 +125,4 @@ Etapa 554: auditoria cruzada do núcleo didático do repositório — movimentos
 
 ## Homologação
 
-Pendente de CI da Etapa 553.
+CI aprovada: execução `49622020056`, job `verify` concluído com `success`.

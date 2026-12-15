@@ -1,0 +1,39 @@
+name: Crossing-Free Link Components Stage 564
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/link_components_stage564.py"
+      - "scripts/hopf_combinatorial_map_stage563.py"
+      - "certificados/link_components_stage564.json"
+      - ".github/workflows/link-components-stage564.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify crossing-free and crossing-bearing examples
+        working-directory: scripts
+        run: python link_components_stage564.py
+      - name: Check certificate
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          c = json.loads(Path("certificados/link_components_stage564.json").read_text())
+          assert len(c["examples"]["unknot"]["components"]) == 1
+          assert len(c["examples"]["unlink_2"]["components"]) == 2
+          assert c["examples"]["unknot"]["crossings"] == 0
+          assert c["examples"]["unlink_2"]["crossings"] == 0
+          assert c["examples"]["positive_hopf"]["linking_matrix"] == [[0, 1], [1, 0]]
+          assert c["examples"]["empty_link_control"]["components"] == []
+          print("Stage 564 JSON certificate: PASS")
+          PY

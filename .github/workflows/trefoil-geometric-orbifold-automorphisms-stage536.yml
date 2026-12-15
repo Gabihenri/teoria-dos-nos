@@ -1,0 +1,23 @@
+name: Trefoil Geometric Orbifold Automorphisms Stage 536
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/trefoil_geometric_orbifold_automorphisms_stage536.py"
+      - ".github/workflows/trefoil-geometric-orbifold-automorphisms-stage536.yml"
+      - "diario_de_pesquisa/etapa-536-automorfismos-geometricos-orbifold-2026-12-15.md"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify geometric residue orbits
+        run: python scripts/trefoil_geometric_orbifold_automorphisms_stage536.py

@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Stage 345: bounded twisted-coboundary comparison for certified cocycles.
 
+CI publication hardening revision: 2026-12-15.
+
 For every Stage 344 cocycle with a positive norm certificate, search h of
 Schreier length <=2 and test g = h^-1 sigma(h) in the presented kernel.
 Equality is accepted only by literal free reduction or an explicit product

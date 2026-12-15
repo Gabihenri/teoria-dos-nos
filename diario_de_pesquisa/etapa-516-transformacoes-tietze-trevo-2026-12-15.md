@@ -72,3 +72,7 @@ Bibliografia preliminar; conferir edição e paginação antes de citação form
 ## Homologação
 
 Aguardar CI.
+
+## Homologação
+
+CI `49608194088` concluída com **success**; job `verify` aprovado. O verificador confirmou as substituições inversas, a transformação do relator de trança e a redução da relação na direção inversa por reescritas locais. A busca de reescrita foi finita e específica à palavra testada, conforme os limites descritos acima.

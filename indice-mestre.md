@@ -10,6 +10,7 @@
 
 ## Seções do repositório
 
+- [Etapa 471 — conjugação cíclica e sensibilidade do perfil de fronteira](diario_de_pesquisa/etapa-471-conjugacao-ciclica-perfis-fronteira-2026-12-16.md) — testa invariância do colchete e dependência do custo em relação ao ponto de corte da palavra.
 - [Etapa 470 — busca por mutação de palavras adversariais](diario_de_pesquisa/etapa-470-busca-adversarial-laurent-2026-12-16.md) — busca gulosa por palavras com suporte Laurent e coeficientes elevados.
 - [Etapa 469 — estresse reprodutível com palavras aleatórias](diario_de_pesquisa/etapa-469-estresse-aleatorio-laurent-2026-12-15.md) — busca de crescimento e cancelamentos em palavras pseudoaleatórias com semente fixa.
 - [Etapa 468 — perfil de crescimento Laurent](diario_de_pesquisa/etapa-468-perfil-crescimento-laurent-2026-12-15.md) — suporte, tamanho dos coeficientes e cancelamentos por camada.

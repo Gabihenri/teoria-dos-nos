@@ -1,0 +1,9 @@
+{
+  "stage": 434,
+  "status": "verifier_published_execution_pending",
+  "verifier": "scripts/borromean_stage434_integral_peripheral_bases.py",
+  "claims_pending_execution": [
+    "The meridian lift and primitive kernel class form an integral basis on each boundary torus.",
+    "The corresponding algebraic intersection is ±1 after choosing either orientation."
+  ]
+}

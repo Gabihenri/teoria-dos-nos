@@ -1,4 +1,4 @@
-- [Etapa 514 — grupos fundamentais: Hopf e unlink — 15/12/2026](etapa-514-grupo-fundamental-hopf-2026-12-15.md) — comparação entre o grupo abeliano do Hopf e o grupo livre não abeliano do unlink; CI aguardando.
+- [Etapa 514 — grupos fundamentais: Hopf e unlink — 15/12/2026](etapa-514-grupo-fundamental-hopf-2026-12-15.md) — comparação entre o grupo abeliano do Hopf e o grupo livre não abeliano do unlink; CI aprovada (run 49607089478).
 - [Etapa 513 — enlace de Hopf — 15/12/2026](etapa-513-enlace-hopf-2026-12-15.md) — cálculo do linking, módulo de Alexander e Jones para o fecho positivo de σ₁²; CI aprovada (run 49606837485).
 - [Etapa 512 — o nó trivial — 15/12/2026](etapa-512-no-trivial-2026-12-15.md) — simplificação por RI e avaliação dos casos-base dos invariantes de Alexander e Jones; CI aprovada (run 49606427621).
 - [Etapa 511 — movimentos de Reidemeister — 15/12/2026](etapa-511-movimentos-reidemeister-2026-12-15.md) — esquemas dos tipos I, II e III e verificador de identidades no grupo livre; CI aprovada (run 49606188989).

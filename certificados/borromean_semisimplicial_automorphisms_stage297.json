@@ -1,0 +1,84 @@
+{
+  "stage": 297,
+  "date": "2026-12-15",
+  "status": "all_semisimplicial_pairing_automorphisms_exhaustively_enumerated",
+  "method": {
+    "seed": "Choose image of tetrahedron 0 (8 possibilities) and its vertex permutation (24 possibilities).",
+    "seed_cases": 192,
+    "propagation": "Propagate the tetrahedron and vertex maps across each paired face; require exact commutation with the source and target face-pairing maps.",
+    "exhaustiveness": "The tetrahedron dual graph is connected; therefore the image of tetrahedron 0 and its four vertex images determine any automorphism uniquely.",
+    "verification": "Every propagated map is checked against all face-pairing constraints and must induce a permutation of all eight tetrahedra."
+  },
+  "counts": {
+    "compatible_automorphisms": 8,
+    "knot_strand_cusp_stabilizer": 8,
+    "crossing_circle_cusp_swap_automorphisms": 4
+  },
+  "cusp_action": {
+    "cusp_sizes": [
+      4,
+      24,
+      4
+    ],
+    "ordering": "The cusp classes are ordered lexicographically by their least (tetrahedron,ideal-vertex) occurrence; sizes therefore appear as [4,24,4].",
+    "distinct_permutations": [
+      [
+        0,
+        1,
+        2
+      ],
+      [
+        2,
+        1,
+        0
+      ]
+    ],
+    "knot_strand_cusp_fixed_by_all": true,
+    "crossing_circle_cusps_swapped_by_some": true
+  },
+  "peripheral_h1_action": {
+    "ordered_basis": [
+      "mu_s",
+      "lambda_s"
+    ],
+    "method": "Map the 36 cusp-link edge orbits and 12 endpoint-incidence vertices; push forward the integral cycles and evaluate them against the certified dual cocycles.",
+    "distinct_matrices": [
+      [
+        [
+          -1,
+          0
+        ],
+        [
+          0,
+          -1
+        ]
+      ],
+      [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    ],
+    "no_meridian_longitude_shear": true,
+    "determinant_of_each_matrix": 1
+  },
+  "conclusions": [
+    "The full combinatorial automorphism group of the specified eight-tetrahedron face-pairing complex has order 8.",
+    "Every such automorphism preserves the distinguished 24-triangle knot-strand cusp.",
+    "Some automorphisms interchange the two 4-triangle crossing-circle cusps.",
+    "On H1 of the knot-strand cusp, every induced action is either the identity or simultaneous sign reversal of (mu_s,lambda_s); no shear or mixing occurs.",
+    "These automorphisms do not identify the knot-strand cusp with any of the diagrammatic labels m1,m2,m3."
+  ],
+  "limits": [
+    "This is a classification of combinatorial automorphisms of the specified face-pairing complex, not of all homeomorphisms of the underlying manifold.",
+    "No ambient symmetry of the embedded Borromean diagram is inferred solely from a combinatorial automorphism.",
+    "No marked path to Meilhan's Wirtinger basepoint or identification of m1,m2,m3 is constructed."
+  ],
+  "verifier": "scripts/borromean_semisimplicial_automorphisms.py",
+  "workflow_run": "https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49472438700"
+}

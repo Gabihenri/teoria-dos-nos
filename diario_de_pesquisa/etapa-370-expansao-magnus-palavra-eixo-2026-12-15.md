@@ -83,3 +83,7 @@ O próximo passo correto é construir uma apresentação de (\pi_1(\widetilde X)
 - Workflow: `.github/workflows/borromean-stage370.yml`
 
 **Classificação:** expansão formal exata até grau quatro da imagem da palavra no grupo após preenchimento; nenhum invariante do enlace de quatro componentes é reivindicado.
+
+## Verificação CI
+
+A execução [49502931291](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49502931291) terminou com `success`. O workflow recalculou a expansão até grau quatro e comparou o JSON gerado com o certificado versionado, sem diferenças.

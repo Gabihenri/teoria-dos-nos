@@ -708,3 +708,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa 370 — Expansão de Magnus da palavra do eixo após preenchimento — 15/12/2026](etapa-370-expansao-magnus-palavra-eixo-2026-12-15.md)
 
 - [Etapa 371 — Órbitas de cruzamentos mistos sob a simetria cíclica — 15/12/2026](etapa-371-orbitas-cruzamentos-mistos-equivariantes-2026-12-15.md)
+
+- [Etapa 372 — Modelo candidato pelo eixo de uma trança fechada — 15/12/2026](etapa-372-modelo-eixo-tranca-fechada-2026-12-15.md)

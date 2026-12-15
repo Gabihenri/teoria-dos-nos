@@ -1,4 +1,4 @@
-- [Etapa 549 — realização de automorfismos do orbifold e expoentes locais](diario_de_pesquisa/etapa-549-realizacao-automorfismos-orbifold-2026-12-15.md) — Kolbe–Evans, número de rotação e ação local ±1; CI pendente.
+- [Etapa 549 — realização de automorfismos do orbifold e expoentes locais](diario_de_pesquisa/etapa-549-realizacao-automorfismos-orbifold-2026-12-15.md) — Kolbe–Evans, número de rotação e ação local ±1; CI aprovada.
 - [Etapa 548 — isomorfismos abstratos e equivalência de extensões](diario_de_pesquisa/etapa-548-isomorfismos-e-equivalencia-extensoes-2026-12-15.md) — obstrução necessária por órbitas de sinal; CI aprovada.
 - [Etapa 547 — órbitas aritméticas das cirurgias primitivas](diario_de_pesquisa/etapa-547-orbitas-aritmeticas-cirurgias-primitivas-2026-12-15.md) — critério exato de sinais primitivos e órbitas conjuntas; CI aprovada.
 - [Etapa 546 — coordenadas uniformes da torção](diario_de_pesquisa/etapa-546-coordenadas-uniformes-torcao-2026-12-15.md) — cokernel \\(\\mathbb Z\\oplus C_{\\gcd(6,\\Delta)}\\), torsão cirúrgica constante e órbitas conjuntas por sinal; CI aprovada.

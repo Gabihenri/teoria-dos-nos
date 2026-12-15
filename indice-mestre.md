@@ -606,3 +606,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 - [Etapa 346 — Certificados explícitos da ação nos relatores de Schreier](diario_de_pesquisa/etapa-346-certificados-acao-relatores-schreier-2026-12-15.md) — transporta as identidades de fecho normal da Etapa 340 para os oito relatores do núcleo `K` e verifica as expansões no grupo livre ambiente.
 
 - [Etapa 347 — Cohomologia integral da abelianização de K](diario_de_pesquisa/etapa-347-cohomologia-integral-abelianizacao-k-2026-12-15.md) — cálculo de Smith exato de `H^1(C3,K_ab)` e redução dos cociclos a representantes em `[K,K]`.
+
+- [Etapa 348 — Obstrução nilpotente e cohomologia unipotente](diario_de_pesquisa/etapa-348-obstrucao-nilpotente-cohomologia-unipotente-2026-12-15.md) — lema de anulação em grupos nilpotentes uniquely divisible e limites para detectar classes discretas.

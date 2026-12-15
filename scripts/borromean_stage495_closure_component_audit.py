@@ -46,6 +46,38 @@ def closure_components(strands, word):
     return permutation, cycles
 
 
+def pairwise_linking_numbers(strands, word):
+    permutation = list(range(strands))
+    crossings = []
+    for generator, sign in word:
+        left, right = permutation[generator], permutation[generator + 1]
+        crossings.append((left, right, sign))
+        permutation[generator], permutation[generator + 1] = right, left
+    inverse = [None] * strands
+    for position, initial_strand in enumerate(permutation):
+        inverse[initial_strand] = position
+    seen, cycles = set(), []
+    for start in range(strands):
+        if start in seen:
+            continue
+        cycle, current = [], start
+        while current not in seen:
+            seen.add(current)
+            cycle.append(current)
+            current = inverse[current]
+        cycles.append(cycle)
+    component_of = {strand: component for component, cycle in enumerate(cycles)
+                    for strand in cycle}
+    signed_sums = {}
+    for left, right, sign in crossings:
+        a, b = component_of[left], component_of[right]
+        if a != b:
+            key = tuple(sorted((a, b)))
+            signed_sums[key] = signed_sums.get(key, 0) + sign
+    return {f"{a}-{b}": total // 2
+            for (a, b), total in sorted(signed_sums.items())}
+
+
 def main():
     results = {}
     for name, (strands, word) in WITNESSES.items():
@@ -56,13 +88,15 @@ def main():
             "permutation_zero_based": permutation,
             "closure_component_cycles_zero_based": cycles,
             "closure_component_count": len(cycles),
-            "writhe": sum(sign for _generator, sign in word)
+            "writhe": sum(sign for _generator, sign in word),
+            "pairwise_linking_numbers": pairwise_linking_numbers(strands, word)
         }
 
     assert results["stage470_n2"]["closure_component_count"] == 2
     assert results["stage470_n3"]["closure_component_count"] == 1
     assert results["stage470_n4"]["closure_component_count"] == 2
     assert results["three_strand_reference_candidate"]["closure_component_count"] == 3
+    assert set(results["three_strand_reference_candidate"]["pairwise_linking_numbers"].values()) == {0}
 
     payload = {
         "stage": 495,
@@ -78,7 +112,7 @@ def main():
         ],
         "scope_limitations": [
             "This audit determines component counts only, not the full link type of each closure.",
-            "The 3-strand word (sigma_1 sigma_2^{-1})^3 is included only as a 3-component comparison candidate; this certificate does not by itself prove it is the Borromean rings.",
+            "The 3-strand word (sigma_1 sigma_2^{-1})^3 is a 3-component comparison candidate with all three pairwise linking numbers zero; this certificate does not by itself prove it is the Borromean rings.",
             "Earlier bracket-width and Markov calculations remain valid for their actual braid closures, but must not be attributed to the Borromean rings without a corrected starting witness."
         ],
         "verifier": "scripts/borromean_stage495_closure_component_audit.py"

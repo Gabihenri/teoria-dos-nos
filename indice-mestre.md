@@ -692,3 +692,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 - [Etapa 389 — conjugação não linear BCH em grau cinco](diario_de_pesquisa/etapa-389-conjugacao-nao-linear-bch-grau-cinco-2026-12-15.md) — 27 direções BCH, posto 24; dimensão residual 3 persiste no modelo de conjugação de relator fixo.
 
 - [Etapa 390 — produtos de conjugados e interação em grau seis](diario_de_pesquisa/etapa-390-produtos-de-conjugados-grau-seis-2026-12-15.md) — 48 pares de conjugados distintos; produtos aditivos até grau 5; primeira interação no grau 6.
+
+- [Etapa 391 — ideal bilateral de Magnus e syzygies com coeficientes variáveis](diario_de_pesquisa/etapa-391-ideal-bilateral-magnus-syzygies-grau-cinco-2026-12-15.md) — ideal bilateral truncado até grau 5; posto 68; obstruções de pertinência em ambas as direções.

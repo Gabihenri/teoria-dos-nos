@@ -1,0 +1,64 @@
+{
+  "stage": 563,
+  "date": "2026-12-15",
+  "status": "hopf_diagram_combinatorial_map_verified",
+  "conventions": {
+    "darts": "Eight darts, four at each 4-valent crossing vertex",
+    "alpha": "Fixed-point-free involution pairing darts along graph edges",
+    "sigma": "Local cyclic rotation at each vertex",
+    "tau": "Fixed-point-free involution pairing opposite darts along each strand",
+    "over_under": "One tau-pair at each crossing is marked over; the other is under",
+    "face_permutation": "phi = sigma o alpha",
+    "strand_permutation": "rho = tau o alpha",
+    "surface_orientation": "The cyclic orders are read with a fixed orientation of the projection sphere"
+  },
+  "vertices": {
+    "X": ["a", "b", "c", "d"],
+    "Y": ["A", "D", "C", "B"]
+  },
+  "edge_pairing_alpha": {
+    "a": "A", "A": "a",
+    "b": "B", "B": "b",
+    "c": "C", "C": "c",
+    "d": "D", "D": "d"
+  },
+  "rotation_sigma": {
+    "a": "b", "b": "c", "c": "d", "d": "a",
+    "A": "D", "D": "C", "C": "B", "B": "A"
+  },
+  "strand_pairing_tau": {
+    "a": "c", "c": "a", "b": "d", "d": "b",
+    "A": "C", "C": "A", "B": "D", "D": "B"
+  },
+  "over_pairs": {
+    "X": ["a", "c"],
+    "Y": ["B", "D"]
+  },
+  "oriented_component_representatives": [
+    ["a", "C"],
+    ["b", "D"]
+  ],
+  "derived": {
+    "crossing_vertices": 2,
+    "darts": 8,
+    "graph_edges": 4,
+    "directed_strand_cycles": 4,
+    "unoriented_link_components": 2,
+    "face_count": 4,
+    "face_lengths": [2, 2, 2, 2],
+    "euler_characteristic": 2,
+    "genus": 0
+  },
+  "interpretation": {
+    "diagram": "The closure of the positive two-strand braid sigma_1^2 (Hopf link)",
+    "components": "Each component passes through both crossing vertices and is over at one crossing and under at the other",
+    "linking_number": "The positive braid convention gives two positive mixed crossings, hence lk=+1; this is cross-checked against Stage 513, not inferred from Euler characteristic"
+  },
+  "limitations": [
+    "This is a combinatorial encoding of the declared Hopf diagram, not an image parser.",
+    "The genus-zero rotation system certifies that the encoded 4-valent graph embeds on the sphere; over/under data are additional and do not follow from planarity.",
+    "The crossing sign and linking number require orientation and sign conventions beyond the unoriented rotation system.",
+    "The zero-crossing unknot is represented separately as a crossing-free circle; it has no 4-valent crossing vertices and is not forced into this nonempty rotation-system schema."
+  ],
+  "verifier": "scripts/hopf_combinatorial_map_stage563.py"
+}

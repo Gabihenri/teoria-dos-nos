@@ -1,0 +1,42 @@
+{
+  "stage": 302,
+  "date": "2026-12-15",
+  "status": "full_oriented_chain_complex_equivariance_verified",
+  "chain_groups": {
+    "C0_rank": 12,
+    "C1_rank": 36,
+    "C2_rank": 24,
+    "euler_characteristic": 0
+  },
+  "boundary_operators": {
+    "d1": "C1 -> C0, canonical edge orientation from lower to higher global vertex",
+    "d2": "C2 -> C1, coherent face orientation face_sign times the ordered triple V[tv]",
+    "d1_d2_zero": true
+  },
+  "group": {
+    "type": "D8",
+    "order": 8,
+    "all_automorphisms_checked": true
+  },
+  "verification": {
+    "all_8_C0_maps_are_permutations": true,
+    "all_8_C1_maps_are_signed_permutations": true,
+    "all_8_C2_maps_are_signed_permutations": true,
+    "d1_F1_equals_F0_d1_on_all_36_edges_for_all_8_automorphisms": true,
+    "d2_F2_equals_F1_d2_on_all_24_triangles_for_all_8_automorphisms": true,
+    "boundary_squares_commute": true
+  },
+  "correction_audit": {
+    "first_attempt_failed": true,
+    "cause": "Parallel edges in the triangulation may share the same endpoint pair; the initial boundary construction selected an edge by endpoints only.",
+    "correction": "The edge in each face boundary is now identified by its actual side occurrence (triangle, opposite local corner), preserving distinct parallel edges.",
+    "rerun_passed": true
+  },
+  "limits": [
+    "This is the oriented simplicial chain complex of the triangulated strand-cusp surface.",
+    "No identification with named Meilhan meridians is added.",
+    "No hyperbolic-isometry realization or marked ambient isotopy is asserted."
+  ],
+  "verifier": "scripts/borromean_semisimplicial_full_chain_complex.py",
+  "workflow_run": "https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49473835958"
+}

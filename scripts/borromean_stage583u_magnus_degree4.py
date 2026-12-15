@@ -92,7 +92,8 @@ def echelon_basis(rows, prime):
     basis = {}
     for row in rows:
         vector = [x % prime for x in row]
-        for column, value in enumerate(vector):
+        for column in range(len(vector)):
+            value = vector[column]
             if not value:
                 continue
             if column in basis:
@@ -107,7 +108,8 @@ def echelon_basis(rows, prime):
 
 def in_span(basis, row, prime):
     vector = [x % prime for x in row]
-    for column, value in enumerate(vector):
+    for column in range(len(vector)):
+        value = vector[column]
         if not value:
             continue
         if column not in basis:

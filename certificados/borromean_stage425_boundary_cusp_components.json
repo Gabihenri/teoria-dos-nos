@@ -1,33 +1,46 @@
 {
   "stage": 425,
-  "status": "verifier_published_execution_pending",
+  "status": "superseded_by_stage426_verified",
   "source": "scripts/borromean_semisimplicial_core.py",
   "verifier": "scripts/borromean_stage425_boundary_cusp_components.py",
-  "expected_boundary_cells": {
+  "total_boundary_cells": {
     "vertices": 96,
     "edges": 288,
     "faces": 192
   },
-  "expected_components": 3,
-  "expected_each_component": {
-    "vertices": 32,
-    "edges": 96,
-    "faces": 64,
-    "euler_characteristic": 0
-  },
-  "checks_encoded": [
-    "boundary subcomplex counts match core",
-    "exactly three connected components",
-    "each boundary edge has endpoints in one component",
-    "each boundary face has vertices in one component",
-    "each component Euler characteristic zero"
+  "components": [
+    {
+      "boundary_component": 1,
+      "cells": {
+        "vertices": 12,
+        "edges": 36,
+        "faces": 24
+      },
+      "euler_characteristic": 0
+    },
+    {
+      "boundary_component": 2,
+      "cells": {
+        "vertices": 72,
+        "edges": 216,
+        "faces": 144
+      },
+      "euler_characteristic": 0
+    },
+    {
+      "boundary_component": 3,
+      "cells": {
+        "vertices": 12,
+        "edges": 36,
+        "faces": 24
+      },
+      "euler_characteristic": 0
+    }
   ],
-  "interpretation": "The script tests whether the semisimplicial boundary splits into three connected components of the expected cell counts. This is not yet an observed result.",
-  "limitations": [
-    "Workflow execution not observed by GitHub Actions API at publication time.",
-    "Local execution could not be performed because GitHub host DNS resolution failed in the execution environment.",
-    "No explicit simplicial chain map from cusp-link triangulations to the boundary subdivision is recorded.",
-    "No induced H1 inclusion matrix or peripheral marking is computed."
-  ],
-  "workflow_run": "not_observed"
+  "correction": "The former expected equal distribution (32,96,64) per component was incorrect. Stage 426 observed the component sizes listed here and verified the torus field homology of each.",
+  "workflow_run": "not_observed_for_stage425",
+  "superseding_workflow_run": {
+    "id": 49526619038,
+    "conclusion": "success"
+  }
 }

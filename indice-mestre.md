@@ -10,6 +10,8 @@
 
 ## Seções do repositório
 
+- [Etapa 466 — aritmética Laurent esparsa](diario_de_pesquisa/etapa-466-aritmetica-laurent-esparsa-2026-12-15.md) — coeficientes inteiros esparsos na programação dinâmica por conectividade.
+
 - [Etapa 465 — escalabilidade em largura e comprimento](diario_de_pesquisa/etapa-465-escalabilidade-largura-comprimento-2026-12-15.md) — limites de Bell e benchmarks exatos da programação dinâmica.
 
 - [Etapa 464 — programação dinâmica por conectividade](diario_de_pesquisa/etapa-464-programacao-dinamica-conectividade-2026-12-15.md) — estados canônicos de fronteira para a soma de estados do Jones.

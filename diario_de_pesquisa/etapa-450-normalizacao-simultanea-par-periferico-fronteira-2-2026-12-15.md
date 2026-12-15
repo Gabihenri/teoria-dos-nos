@@ -47,12 +47,16 @@ qR_3q^{-1}.
 ]
 Assim, o comutador baseado tem um certificado explícito de clausura normal com três células: duas ocorrências de (R_3^{\pm1}) e uma de (R_1^{-1}).
 
-## Verificação
-Aguardando CI. O verificador reconstrói as palavras Stage329/443/445, confere a diferença como conjugado de um relator e verifica o produto de conjugados para o comutador, sem redutor de Dehn.
+## Verificação e resultados
+- CI aprovada: [run 49536661688](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49536661688), job `verify-stage450` (ID `152514646560`).
+- A diferença `longitude_based * lambda_1` é exatamente (qR_3^{-1}q^{-1}) como palavra livre reduzida.
+- Logo, no grupo apresentado, `longitude_based = lambda_1^{-1}`; o meridiano baseado já é exatamente (m_1).
+- O comutador baseado tem testemunha explícita de três células: duas ocorrências de (R_3^{\pm1}) e uma de (R_1^{-1}).
+- Todas as sete verificações do certificado passaram; não foi usado redutor de Dehn.
 
 ## Limites
 - A identificação é algébrica sob a marcação global fixa; não constrói homeomorfismo ambiente nem isotopia com o diagrama.
 - A longitude aparece com sinal inverso à longitude preferencial de Wirtinger, conforme a convenção de orientação atual.
 - Não é construída nova trajetória geométrica entre os pontos-base diagramático e semissimplicial.
 
-**Status:** aguardando CI.
+**Status:** verificado.

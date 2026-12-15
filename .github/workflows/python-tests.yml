@@ -72,3 +72,4 @@ jobs:
           python scripts/borromean_semisimplicial_whisker_conjugation.py
           python scripts/borromean_semisimplicial_dual_core_access_paths.py
           python scripts/borromean_semisimplicial_dual_path_groupoid.py
+          python scripts/borromean_semisimplicial_dual_path_homology.py

@@ -1,0 +1,47 @@
+{
+  "stage": 291,
+  "date": "2026-12-15",
+  "status": "conditional_orientation_match_audited",
+  "source": {
+    "author": "Jean-Baptiste Meilhan",
+    "title": "Linking number and Milnor invariants",
+    "identifier": "arXiv:1812.03319",
+    "location": "Example 3.6, printed page 4, diagram and footnote 2",
+    "url": "https://arxiv.org/pdf/1812.03319"
+  },
+  "source_observations": {
+    "diagram_shows_oriented_Borromean_components": true,
+    "footnote_positive_meridian_convention": "small arrow underpassing an arc represents a loop based at the reader's eye, descending straight to the projection plane, positively encircling the arc and returning",
+    "citation": "PDF page index 3; printed page 4"
+  },
+  "algebraic_data": {
+    "conjugation_epsilon_by_crossing": {
+      "C1": 1,
+      "C2": 1,
+      "C3": 1,
+      "C4": -1,
+      "C5": -1,
+      "C6": -1
+    },
+    "meaning": "+1 means under_out = over * under_in * over^-1; -1 means under_out = over^-1 * under_in * over",
+    "not_writhe": true
+  },
+  "rotation_comparison": {
+    "convention": "bit 1 denotes local order (U_in,O_out,U_out,O_in); bit 0 denotes its reverse",
+    "calibration": "conjugation_epsilon +1 -> local rotation bit 1",
+    "selected_mask": 7,
+    "mirror_mask": 56,
+    "result": "The exponent pattern (+,+,+,-,-,-) matches mask 7 under the declared calibration; mask 56 is the global mirror under the opposite calibration."
+  },
+  "conclusion": {
+    "established": "A convention-dependent algebraic matching selects one member of the mirror pair, namely mask 7 under the stated calibration.",
+    "not_established": "This is not an independent extraction of all six oriented tangent determinants from the rasterized diagram, and does not certify crossing writhe signs. The opposite global convention exchanges masks 7 and 56.",
+    "implication": "The source's positive-meridian convention is explicit, but a fully geometric calibration from the oriented projection plane to the local rotation bit still needs a local tangent/handedness derivation."
+  },
+  "erratum": {
+    "prior_certificate": "certificados/borromean_meilhan_crossing_incidence.json",
+    "correction": "The old field 'sign' was renamed 'conjugation_epsilon'; it never represented writhe."
+  },
+  "verifier": "scripts/borromean_meilhan_orientation_match.py",
+  "workflow_run": "pending"
+}

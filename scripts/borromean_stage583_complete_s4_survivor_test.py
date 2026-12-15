@@ -54,6 +54,7 @@ def conjugate(c,w):
 def main():
     base=json.loads((CERT/"borromean_stage329_explicit_wirtinger_isomorphism.json").read_text())
     stage581=json.loads((CERT/"borromean_stage581_s4_finite_quotient_obstruction.json").read_text())
+    stage582_full=json.loads((ROOT/"stage582_artifact/borromean_stage582_s4_conjugated_candidate_filter_full.json").read_text())
     rels=[parse(base["target_presentation"]["relators"][f"R{i}"]) for i in (1,2,3)]
     conjugators=words_ball(2)
     assert len(conjugators)==37
@@ -101,6 +102,9 @@ def main():
             if all(eval_word(r,images)==ID for r in rels):
                 initial.append(ws)
         assert len(initial)==stage581_count(stage581,k)
+        reproduced=[[list(w) for w in ws] for ws in initial]
+        archived=stage582_full["per_sign_pattern"][k]["survivor_generator_conjugators"]
+        assert reproduced==archived, f"Stage 582 survivor list mismatch for sign pattern {k}"
         total_initial+=len(initial)
 
         survivors=[]
@@ -165,11 +169,14 @@ def main():
         "generator_conjugator_radius":2,
         "reduced_conjugators_per_generator":len(conjugators),
         "initial_candidates_from_stage582":total_initial,
-        "representations_tested_per_candidate":len(valid),
+        "stage582_survivor_lists_match_archived_full_output":True,
+        "additional_representations_available_per_candidate":len(valid)-1,
+          "total_s4_representations_covered_including_stage582_witness":len(valid),
         "selected_stage582_witness_skipped_after_initial_filter":True
       },
       "summary":{
         "stage582_survivors_retested":total_initial,
+        "additional_s4_representations_available_per_candidate":len(valid)-1,
         "additional_representation_tests_performed":total_representation_tests,
         "candidates_separated_by_additional_S4_representations":total_rejected,
         "candidates_surviving_every_homomorphism_to_S4":total_survivors,

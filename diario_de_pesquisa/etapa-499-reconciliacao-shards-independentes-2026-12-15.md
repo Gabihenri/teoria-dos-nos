@@ -35,3 +35,6 @@ Os scripts independentes 487 e 488 foram preservados na main. O verificador Stag
 Cobertura independente: 2/64 shards. Ambos os experimentos permanecem limitados a quatro fios, profundidade BFS 2 e teto de palavra intermediária 8. Não resolvem conjugação geral, movimentos de Markov nem otimalidade global.
 
 Nenhuma alegação de originalidade, prioridade ou novidade. Bibliografia preliminar. Estudo em andamento.
+
+## Correção de compatibilidade do verificador — 15/12/2026
+A primeira reexecução integral da Stage499 terminou com falha somente na comparação estrutural do dicionário de contagens da Stage487. A saída independente reproduz todos os contadores operacionais, mas não emite o campo derivado legado endpoints_with_strict_improvement, que permanece no certificado histórico com valor zero. O verificador agora remove apenas esse alias redundante antes da comparação e exige explicitamente que, quando presente, ele seja zero. Nenhuma contagem operacional foi relaxada: todos os demais campos, hashes, perfis por raiz e resultados continuam comparados exatamente. A reexecução confirmou que os cálculos 487 e 488 completam e que a divergência era de esquema do certificado, não dos resultados.

@@ -43,16 +43,19 @@ def main():
         residual = A * Matrix(integer_solution) - b
         assert all(value == 0 for value in residual)
         print("Integral solution: PASS")
+        result = {
+            "coefficient_ring": "Z",
+            "boundary_values_fixed": True,
+            "boundary_edge_values": system["boundary_edge_values"],
+            "free_edge_roots": system["free_edge_roots"],
+            "free_edge_values": integer_solution,
+            "equation_count": m,
+            "unknown_count": n,
+            "verified_residual_max": 0,
+        }
         with open("borromean_global_extension_solution.json", "w", encoding="utf-8") as stream:
-            json.dump({
-                "coefficient_ring": "Z",
-                "boundary_values_fixed": True,
-                "free_edge_roots": system["free_edge_roots"],
-                "free_edge_values": integer_solution,
-                "equation_count": m,
-                "unknown_count": n,
-                "verified_residual_max": 0,
-            }, stream, indent=2)
+            json.dump(result, stream, indent=2)
+        print("INTEGER_SOLUTION_JSON=" + json.dumps(result, separators=(",", ":")))
         print("Exported: borromean_global_extension_solution.json")
     else:
         print("Chosen rational solution is not integral.")

@@ -25,3 +25,5 @@ jobs:
 # Verification script includes exact rank computation and the committed certificate.
 
 # Re-run to inspect exact generated Magnus matrices.
+
+# Revalidate corrected degree-two expansion and certificate.

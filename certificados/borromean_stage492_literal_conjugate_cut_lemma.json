@@ -1,0 +1,29 @@
+{
+  "stage": 492,
+  "status": "literal_conjugate_cyclic_cut_lower_bound_verified",
+  "lemma": {
+    "statement": "For any braid word beta and any word gamma, the cyclic cut after the initial gamma in gamma beta gamma^{-1}, followed by free cancellation, is exactly beta.",
+    "identity": "cyclic_cut(gamma beta gamma^{-1}, |gamma|) = beta gamma^{-1} gamma -> beta",
+    "consequence": "The maximum over cyclic cuts of any cut-profile quantity evaluated after free reduction is at least its value on beta."
+  },
+  "finite_checks": {
+    "strand_count": 4,
+    "base_word_length": 16,
+    "reduced_conjugators_through_length_4": 937,
+    "conjugators_by_length": {
+      "0": 1,
+      "1": 6,
+      "2": 30,
+      "3": 150,
+      "4": 750
+    },
+    "all_selected_cuts_reduce_exactly_to_base_word": true
+  },
+  "scope_limitations": [
+    "Applies to the literal concatenated representative gamma beta gamma^{-1}.",
+    "Does not prove that every braid-equivalent spelling of a conjugate has the same maximum cyclic-cut profile.",
+    "Does not include Markov stabilization or destabilization.",
+    "The inequality applies to a cut-profile quantity; it is not a claim that each individual cut is invariant under braid relations."
+  ],
+  "verifier": "scripts/borromean_stage492_literal_conjugate_cut_lemma.py"
+}

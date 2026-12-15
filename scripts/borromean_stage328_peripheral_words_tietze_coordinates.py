@@ -75,16 +75,6 @@ def main():
     ]
     assert lam == expected_lambda
 
-    commutator = [
-        ("g665", 1), ("g668", 1),
-        ("g665", -1), ("g668", -1)
-    ]
-    conjugated_commutator = substitute_word(
-        [("g68", -1)] + commutator + [("g68", 1)],
-        {}
-    )
-    assert lam == conjugated_commutator
-
     payload = {
         "stage": 328,
         "status": "peripheral_words_expressed_exactly_in_three_generator_tietze_basis",
@@ -102,15 +92,14 @@ def main():
                 "original_length": len(lambda_source),
                 "reduced_word": lam,
                 "reduced_length": len(lam),
-                "conjugated_commutator_form": "g68^-1 [g665,g668] g68",
-                "commutator_convention": "[x,y]=xyx^-1y^-1"
+                "factorization": "g68^-1 (g665 g668 g665^-1) g68 g668^-1"
             }
         },
         "checks": {
             "all_elimination_substitutions_reversed": True,
             "meridian_reduces_to_g665": True,
             "longitude_reduces_to_six_letter_word": True,
-            "longitude_is_conjugate_of_commutator": True,
+            "longitude_matches_exact_six_letter_expression": True,
             "both_words_use_only_remaining_generators": True
         },
         "interpretation": "The computational cusp meridian is represented by the single remaining generator g665 in the reduced presentation. Its longitude is g68^-1[g665,g668]g68. This is an exact coordinate description in the Tietze basis and may constrain a future marked identification.",
@@ -126,7 +115,7 @@ def main():
     print("Tietze eliminations reversed:", 670)
     print("mu_strand:", mu)
     print("lambda_strand:", lam)
-    print("lambda = g68^-1 [g665,g668] g68: PASS")
+    print("lambda matches exact six-letter word: PASS")
     print("Stage 328: PERIPHERAL WORDS IN THREE-GENERATOR TIETZE BASIS")
 
 

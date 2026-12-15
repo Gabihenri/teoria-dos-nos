@@ -76,6 +76,7 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa 111 — Rastreador dos cortes nas palavras do atlas — 14/12/2026](etapa-111-rastreador-cortes-palavras-atlas-2026-12-14.md) — rastreamento passo a passo das palavras kht++ de T4_1 e Tb, sem inferir indevidamente a marcação da Conway sphere.
 - [Etapa 112 — Auditoria e correção do rastreador de T_b — 14/12/2026](etapa-112-auditoria-correcoes-rastreador-tb-2026-12-14.md) — reexecução independente das palavras de Morse e correção da tabela intermediária de T_b.
 - [Etapa 113 — Estrutura Arcs: pareamentos e limite topológico — 14/12/2026](etapa-113-estrutura-arcs-pareamentos-e-limite-topologico-2026-12-14.md) — auditoria da estrutura de pareamentos e das operações cap/cup no kht++.
+- [Etapa 114 — CobComplex: resoluções dos cruzamentos e ordenação dos extremos — 14/12/2026](etapa-114-cobcomplex-resolucoes-cruzamentos-extremos-2026-12-14.md) — auditoria da construção do complexo de Bar-Natan e dos pareamentos de suas resoluções.
 - [Estabilidade local C1 de arcos próprios — 14/12/2026](estabilidade-C1-arcos-2026-12-14.md)
 - [Raio geométrico explícito de estabilidade — 14/12/2026](raio-geometrico-estabilidade-2026-12-14.md)
 - [Auditoria: reach, thickness e estabilidade de arcos — 14/12/2026](auditoria-reach-thickness-arcos-2026-12-14.md)

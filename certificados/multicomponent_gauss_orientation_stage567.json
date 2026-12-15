@@ -1,1 +1,675 @@
-{"stage":567,"status":"pending_generation_by_verifier","verifier":"scripts/multicomponent_gauss_orientation_stage567.py"}
+{
+  "stage": 567,
+  "status": "multicomponent_orientation_and_mirror_actions_verified",
+  "sources": {
+    "four_component_linking_matrix": "certificados/borromean_stage366_equivariant_linking_matrix.json",
+    "three_component_signed_gauss_code": "certificados/borromean_stage368_signed_gauss_code.json"
+  },
+  "component_order": [
+    "L1",
+    "L2",
+    "L3",
+    "A"
+  ],
+  "base_linking_matrix": [
+    [
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      0
+    ]
+  ],
+  "borromean_three_component_pairwise_linking": {
+    "L1L2": 0,
+    "L1L3": 0,
+    "L2L3": 0
+  },
+  "orientation_action": {
+    "formula": "L' = D L D, D=diag(e_1,...,e_n), e_i in {+1,-1}",
+    "all_independent_orientation_choices_checked": 16,
+    "cases": [
+      {
+        "component_orientation_signs": [
+          -1,
+          -1,
+          -1,
+          -1
+        ],
+        "linking_matrix": [
+          [
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            0
+          ]
+        ]
+      },
+      {
+        "component_orientation_signs": [
+          -1,
+          -1,
+          -1,
+          1
+        ],
+        "linking_matrix": [
+          [
+            0,
+            0,
+            0,
+            -1
+          ],
+          [
+            0,
+            0,
+            0,
+            -1
+          ],
+          [
+            0,
+            0,
+            0,
+            -1
+          ],
+          [
+            -1,
+            -1,
+            -1,
+            0
+          ]
+        ]
+      },
+      {
+        "component_orientation_signs": [
+          -1,
+          -1,
+          1,
+          -1
+        ],
+        "linking_matrix": [
+          [
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            -1
+          ],
+          [
+            1,
+            1,
+            -1,
+            0
+          ]
+        ]
+      },
+      {
+        "component_orientation_signs": [
+          -1,
+          -1,
+          1,
+          1
+        ],
+        "linking_matrix": [
+          [
+            0,
+            0,
+            0,
+            -1
+          ],
+          [
+            0,
+            0,
+            0,
+            -1
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            -1,
+            -1,
+            1,
+            0
+          ]
+        ]
+      },
+      {
+        "component_orientation_signs": [
+          -1,
+          1,
+          -1,
+          -1
+        ],
+        "linking_matrix": [
+          [
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            -1
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            -1,
+            1,
+            0
+          ]
+        ]
+      },
+      {
+        "component_orientation_signs": [
+          -1,
+          1,
+          -1,
+          1
+        ],
+        "linking_matrix": [
+          [
+            0,
+            0,
+            0,
+            -1
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            -1
+          ],
+          [
+            -1,
+            1,
+            -1,
+            0
+          ]
+        ]
+      },
+      {
+        "component_orientation_signs": [
+          -1,
+          1,
+          1,
+          -1
+        ],
+        "linking_matrix": [
+          [
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            -1
+          ],
+          [
+            0,
+            0,
+            0,
+            -1
+          ],
+          [
+            1,
+            -1,
+            -1,
+            0
+          ]
+        ]
+      },
+      {
+        "component_orientation_signs": [
+          -1,
+          1,
+          1,
+          1
+        ],
+        "linking_matrix": [
+          [
+            0,
+            0,
+            0,
+            -1
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            -1,
+            1,
+            1,
+            0
+          ]
+        ]
+      },
+      {
+        "component_orientation_signs": [
+          1,
+          -1,
+          -1,
+          -1
+        ],
+        "linking_matrix": [
+          [
+            0,
+            0,
+            0,
+            -1
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            -1,
+            1,
+            1,
+            0
+          ]
+        ]
+      },
+      {
+        "component_orientation_signs": [
+          1,
+          -1,
+          -1,
+          1
+        ],
+        "linking_matrix": [
+          [
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            -1
+          ],
+          [
+            0,
+            0,
+            0,
+            -1
+          ],
+          [
+            1,
+            -1,
+            -1,
+            0
+          ]
+        ]
+      },
+      {
+        "component_orientation_signs": [
+          1,
+          -1,
+          1,
+          -1
+        ],
+        "linking_matrix": [
+          [
+            0,
+            0,
+            0,
+            -1
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            -1
+          ],
+          [
+            -1,
+            1,
+            -1,
+            0
+          ]
+        ]
+      },
+      {
+        "component_orientation_signs": [
+          1,
+          -1,
+          1,
+          1
+        ],
+        "linking_matrix": [
+          [
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            -1
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            -1,
+            1,
+            0
+          ]
+        ]
+      },
+      {
+        "component_orientation_signs": [
+          1,
+          1,
+          -1,
+          -1
+        ],
+        "linking_matrix": [
+          [
+            0,
+            0,
+            0,
+            -1
+          ],
+          [
+            0,
+            0,
+            0,
+            -1
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            -1,
+            -1,
+            1,
+            0
+          ]
+        ]
+      },
+      {
+        "component_orientation_signs": [
+          1,
+          1,
+          -1,
+          1
+        ],
+        "linking_matrix": [
+          [
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            -1
+          ],
+          [
+            1,
+            1,
+            -1,
+            0
+          ]
+        ]
+      },
+      {
+        "component_orientation_signs": [
+          1,
+          1,
+          1,
+          -1
+        ],
+        "linking_matrix": [
+          [
+            0,
+            0,
+            0,
+            -1
+          ],
+          [
+            0,
+            0,
+            0,
+            -1
+          ],
+          [
+            0,
+            0,
+            0,
+            -1
+          ],
+          [
+            -1,
+            -1,
+            -1,
+            0
+          ]
+        ]
+      },
+      {
+        "component_orientation_signs": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "linking_matrix": [
+          [
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            0,
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            1,
+            1,
+            0
+          ]
+        ]
+      }
+    ],
+    "conclusion": "lk(K_i,K_j) is multiplied by e_i*e_j"
+  },
+  "mirror_action": {
+    "formula": "L_mirror = -L",
+    "linking_matrix": [
+      [
+        0,
+        0,
+        0,
+        -1
+      ],
+      [
+        0,
+        0,
+        0,
+        -1
+      ],
+      [
+        0,
+        0,
+        0,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        -1,
+        0
+      ]
+    ],
+    "all_entries_negated": true
+  },
+  "borromean_subblock": {
+    "matrix": [
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    "all_eight_partial_orientation_choices_preserve_zero_block": true,
+    "mirror_preserves_zero_block": true
+  },
+  "self_crossing_control": {
+    "branch_incidence": {
+      "S1": [
+        "K",
+        "K"
+      ]
+    },
+    "sign_before": 1,
+    "sign_after_reversing_K": 1,
+    "sign_after_mirror": -1,
+    "reversal_preserves_self_crossing_sign": true,
+    "mirror_flips_self_crossing_sign": true
+  },
+  "checks": {
+    "linking_matrix_symmetric_with_zero_diagonal": true,
+    "all_16_four_component_orientation_choices_checked": true,
+    "matrix_conjugation_law_verified": true,
+    "global_mirror_negates_matrix": true,
+    "borromean_pairwise_linking_numbers_zero": true,
+    "self_crossing_reversal_even_branch_rule_verified": true
+  },
+  "limitations": [
+    "The four-component matrix is inherited from Stage 366; the Stage 368 Gauss code describes only the three Borromean components, not axis A.",
+    "The self-crossing test is a local synthetic control, not a reconstruction of a self-crossing in the Borromean diagram.",
+    "The linking matrix and signed Gauss data do not classify links up to ambient isotopy.",
+    "No general Gauss-code parser or Reidemeister-equivalence engine is implemented."
+  ],
+  "verifier": "scripts/multicomponent_gauss_orientation_stage567.py"
+}

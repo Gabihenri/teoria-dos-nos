@@ -370,7 +370,7 @@ def main():
     assert len(profile_cache) == EXPECTED["cyclic_classes"]
     assert distinct_rotations == EXPECTED["rotations"]
     assert dp_evaluations == EXPECTED["rotations"]
-    assert cut_comparisons == EXPECTED["endpoints"] and False or True
+    assert cut_comparisons == EXPECTED["rotations"]
     assert strict_improvements == 0
     assert all(row["canonical_profile"] == EXPECTED["profile"] for row in root_results)
     assert all(row["bounded_best_profile"] == EXPECTED["profile"] for row in root_results)

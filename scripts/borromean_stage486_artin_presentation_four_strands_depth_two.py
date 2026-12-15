@@ -137,7 +137,9 @@ def main():
             cuts += word_length
             if candidate_key(candidate) < candidate_key(local_best):
                 local_best = candidate
-        if candidate_key(local_best) < candidate_key(baseline):
+        # Count a strict mathematical improvement only in the four-component objective profile.
+        # Word/conjugator/cyclic-shift fields are deterministic tie-breakers, not improvements.
+        if tuple(local_best["objective"]) < tuple(baseline["objective"]):
             improved += 1
         if best_canonical is None or candidate_key(baseline) < candidate_key(best_canonical):
             best_canonical = baseline

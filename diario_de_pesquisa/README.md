@@ -516,3 +516,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa 257 — Esqueleto de incidências da Figura 2.3(b) — 15/12/2026](etapa-257-esqueleto-incidencias-figura-23b-2026-12-15.md) — coordenadas (v_{i,j}), 15 posições e 22 segmentos ortogonais; não confunde o esqueleto com a triangulação completa.
 
 - [Etapa 258 — Auditoria das diagonais e do estatuto dos pontos da Figura 2.3(b) — 15/12/2026](etapa-258-auditoria-diagonais-estatuto-vertices-figura-23b-2026-12-15.md) — corrige o uso da grade auxiliar e separa pontos gráficos de vértices combinatórios.
+
+- [Etapa 259 — Vértices do link por incidências de extremidades — 15/12/2026](etapa-259-vertices-link-incidencias-extremidades-cuspide-strand-2026-12-15.md) — registra a correção de oito arestas 3D versus doze vértices do link e a auditoria da superfície toroidal.

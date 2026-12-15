@@ -1,41 +1,26 @@
-# Etapa 381 — Expansão de Magnus de grau 2 e quociente nilpotente de classe 2 — 15/12/2026
+# Etapa 381 — Auditoria da expansão de Magnus de grau 2 — 15/12/2026
 
-## Pergunta
+## Correção importante
 
-As apresentações candidatas e de Wirtinger podem ser distinguidas já no quociente nilpotente de classe 2? Para responder, calculamos a imagem de cada relator em \(\gamma_2(F_3)/\gamma_3(F_3)\), usando a parte antissimétrica da expansão de Magnus truncada no grau 2.
+A primeira versão do cálculo adicionava indevidamente o termo \(X_i^2\) também ao fator positivo \(m_i\mapsto 1+X_i\). Esse termo pertence apenas ao inverso \(m_i^{-1}\mapsto 1-X_i+X_i^2\). A verificação automatizada detectou a inconsistência entre a matriz calculada e o certificado. As matrizes preliminares divulgadas na primeira versão desta etapa estavam incorretas e ficam expressamente substituídas pelo resultado abaixo.
 
-## Convenção
+## Convenção correta
 
-Usamos \(m_i\mapsto 1+X_i\) e \(m_i^{-1}\mapsto 1-X_i+X_i^2\), descartando termos de grau maior que 2. Como os relatores têm soma de expoentes zero, a parte de grau 1 desaparece. As coordenadas comutadoras são os coeficientes antissimétricos nas posições \((1,2),(1,3),(2,3)\), na base \([m_1,m_2],[m_1,m_3],[m_2,m_3]\).
-
-## Cálculo
-
-Wirtinger:
+Calculamos a expansão truncada até grau 2 em \(\mathbb Z\langle X_1,X_2,X_3\rangle\), com
 \[
-\begin{pmatrix}
-1&1&0\\
--1&0&1\\
-0&-1&-1
-\end{pmatrix}.
+m_i\mapsto 1+X_i,\qquad
+m_i^{-1}\mapsto 1-X_i+X_i^2.
 \]
+A parte antissimétrica do termo quadrático dá as coordenadas em \(\gamma_2(F_3)/\gamma_3(F_3)\).
 
-Apresentação candidata:
-\[
-\begin{pmatrix}
--2&-2&0\\
--1&0&1\\
--4&-1&3
-\end{pmatrix}.
-\]
+## Resultado corrigido
 
-Em ambas as matrizes, o posto racional é 2, o máximo divisor comum dos menores 2×2 é 1 e todas as linhas pertencem ao plano inteiro
-\[
-a-b+c=0.
-\]
-Como esse plano é um subgrupo saturado de posto 2 e cada rede gerada pelas linhas também é primitiva (gcd dos menores máximos igual a 1), as duas redes coincidem com esse mesmo núcleo.
+Para os três relatores de Wirtinger e os três relatores da apresentação candidata, o termo linear e todo o termo quadrático são nulos. Portanto, todos os seis relatores pertencem a \(\gamma_3(F_3)\), e suas imagens em \(\gamma_2(F_3)/\gamma_3(F_3)\) são zero.
 
-## Conclusão
+As duas apresentações coincidem nesse invariante de grau 2 de forma trivial: nenhuma das duas fornece uma relação não nula no primeiro quociente comutador.
 
-O quociente nilpotente de classe 2 não distingue as apresentações: os relatores geram a mesma rede primitiva em \(\gamma_2(F_3)/\gamma_3(F_3)\). Isso é um resultado positivo de compatibilidade de baixo grau, mas não implica igualdade dos fechos normais, isomorfismo dos grupos originais ou equivalência periférica.
+## Interpretação
 
-O script reproduz as expansões, matrizes, menores e verificações a partir dos certificados de entrada. O certificado versionado é conferido pela CI.
+Não há obstrução de classe 2. Isso não implica igualdade dos fechos normais nem isomorfismo dos grupos. A próxima comparação natural é a expansão de Magnus de grau 3, isto é, as imagens dos relatores em \(\gamma_3(F_3)/\gamma_4(F_3)\).
+
+O script e o certificado foram corrigidos para usar a expansão de Magnus adequada, distinguindo os fatores positivos e inversos.

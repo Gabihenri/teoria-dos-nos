@@ -35,3 +35,7 @@ Cada inclusão (H_1(T_i;\mathbb Z)\to H_1(M;\mathbb Z)) tem imagem cíclica infi
 - Workflow: `.github/workflows/borromean-stage431.yml`.
 
 **Classificação:** aplicações integrais induzidas calculadas em apresentações completas; identificação periférica geométrica permanece aberta.
+
+## Errata de transcrição do certificado
+
+Na auditoria subsequente da Etapa 432, detectou-se que a lista de multiplicadores do componente combinatório 2 no JSON arquivado tinha 147 entradas, embora a apresentação da fonte tivesse 145 geradores. A lista foi substituída pela saída exata de 145 entradas recuperada do log da execução aprovada 49528293731 (job 152485535107). O verificador original da Etapa 431 e seu resultado CI não foram alterados; corrigiu-se somente a transcrição manual do certificado. Agora os comprimentos das três listas coincidem com 25, 145 e 25 geradores.

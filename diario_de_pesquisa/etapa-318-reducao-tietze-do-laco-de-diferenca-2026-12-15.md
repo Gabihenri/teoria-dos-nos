@@ -35,7 +35,7 @@ Ela é conjugada de uma palavra comutadora. O algoritmo de eliminações, isolad
 
 Foi acrescentada ao verificador uma segunda camada de substituições de Dehn: uma subpalavra de um relator é substituída pelo inverso do complemento cíclico somente quando a substituição diminui estritamente o comprimento. Cada substituição será registrada para auditoria. Essa regra preserva a igualdade no grupo apresentado.
 
-A versão ampliada está em nova execução de CI; até sua conclusão, não há resultado homologado para a camada de Dehn. O JSON da primeira execução foi preservado como artefato da CI, junto com o certificado da Etapa 317.
+O certificado JSON ampliado foi preservado como artefato e incorporado ao repositório. Como o teste de Dehn não decidiu a palavra, foi iniciada a Etapa 319: um candidato de homomorfismo para S₃ é usado para tentar detectar a palavra residual. O novo verificador reconstrói as imagens dos 673 geradores originais, invertendo a sequência de Tietze, e testa diretamente os 1.248 relatores da apresentação original. A CI [49480966842](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49480966842) está verificando esse certificado; ainda não se assume sucesso.
 
 ## Interpretação e limites
 

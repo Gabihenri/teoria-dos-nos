@@ -490,3 +490,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa 244 — Inventário de incidências visíveis na Figura 2.3(b) — 15/12/2026](etapa-244-inventario-incidencias-figura-23b-2026-12-15.md) — inventário visual dos rótulos e direções; a fonte não explicita os pareamentos orientados nem a correspondência completa a (t,v), portanto não autoriza edge-paths periféricos.
 
 - [Etapa 245 — Correspondência dos rótulos Δᵢʲ com os tetraedros — 15/12/2026](etapa-245-correspondencia-rotulos-triangulos-tetraedros-2026-12-15.md) — cada rótulo Δᵢʲ identifica inequivocamente o tetraedro t; falta distinguir as três ocorrências locais v=1,2,3.
+
+- [Etapa 246 — Restrições geométricas para as classes de vértices do toro da strand — 15/12/2026](etapa-246-restricoes-geometricas-classes-vertices-strand-2026-12-15.md) — perfil de graus usado como filtro; correspondência geométrica requer isomorfismo marcado que preserve incidências e orientações.

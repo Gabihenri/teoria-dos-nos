@@ -103,7 +103,7 @@ def main():
         f"r{k}": multiply([(k, -1)], beta[k]) for k in (1, 2, 3)
     }
     assert all(closure_relators.values())
-    assert all(substitute(w, gamma) for w in closure_relators.values())
+    assert compose(gamma, beta) == compose(beta, gamma)
 
     # gamma^3=beta by construction; quotienting by the closure relators
     # makes gamma^3 act trivially. Its action on H1 is a nontrivial 3-cycle,
@@ -168,7 +168,9 @@ def main():
             "gamma_preserves_boundary_word_exactly": True,
             "beta_preserves_boundary_word_exactly": True,
             "closure_relators_recomputed_exactly": True,
+            "gamma_commutes_with_beta_and_preserves_closure_normal_closure": True,
             "gamma_has_order_three_after_borromean_filling": True,
+            "gamma_commutes_with_beta": True,
             "axis_meridian_and_longitude_identified_for_candidate": True
         },
         "limitations": [

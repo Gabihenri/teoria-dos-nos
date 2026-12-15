@@ -1,5 +1,7 @@
 {
   "stage": 456,
-  "status": "pending_workflow_execution",
-  "verifier": "scripts/borromean_stage456_alexander_invariance.py"
+  "status": "verified_exact_symbolic_checks_and_ci_success",
+  "verifier": "scripts/borromean_stage456_alexander_invariance.py",
+  "ci_run": 49539255155,
+  "note": "The earlier certificate-push race was fixed in the workflow; this subsequent run completed successfully."
 }

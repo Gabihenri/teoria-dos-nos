@@ -1,0 +1,22 @@
+name: Borromean Stage 425 Boundary Cusp Components
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage425_boundary_cusp_components.py"
+      - "scripts/borromean_semisimplicial_core.py"
+      - ".github/workflows/borromean-stage425.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify-stage425:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify boundary cusp components
+        run: python scripts/borromean_stage425_boundary_cusp_components.py

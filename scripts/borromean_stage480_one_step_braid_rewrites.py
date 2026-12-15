@@ -24,7 +24,10 @@ def candidate_key(candidate):
 
 
 def representative_digest(words):
-    """Hash the canonical ordered representative list using stable JSON."""
+    """Hash the canonical ordered representative list using stable JSON.
+
+    The digest binds each shard certificate to the exact representatives it processed.
+    """
     encoded = json.dumps(
         [[list(letter) for letter in word] for word in words],
         separators=(",", ":"), ensure_ascii=True

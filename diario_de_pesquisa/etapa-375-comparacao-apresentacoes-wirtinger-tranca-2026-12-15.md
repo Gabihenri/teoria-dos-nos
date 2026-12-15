@@ -28,3 +28,11 @@ Se todos os relatores candidatos coincidissem dessa maneira com relatores de Wir
 - Workflow: `.github/workflows/borromean-stage375.yml`
 
 **Classificação:** teste exato da identificação direta entre geradores; não equivale a prova de isomorfismo ou não isomorfismo dos grupos.
+
+## Resultado computado
+
+Sob a identificação direta \(x_i\mapsto m_i\), nenhum dos três relatores candidatos é conjugado livremente a um dos relatores \(R_1,R_2,R_3\) ou à sua inversa. Os comprimentos cíclicos reduzidos são:
+- candidato: \(16,10,26\);
+- Wirtinger: \(10,10,10\).
+
+Portanto, a correspondência relator-a-relator simples falha. Isso não implica que os fechos normais sejam diferentes: um sistema de relatores pode ser substituído por produtos conjugados de outros sem alterar o grupo apresentado. O resultado apenas elimina a identificação direta mais rígida.

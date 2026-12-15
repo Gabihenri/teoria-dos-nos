@@ -165,7 +165,6 @@ def main():
             for ee,sgn in reversed(path_to_root(a)):out[ee]=out.get(ee,0)-sgn
             return [out.get(k,0) for k in range(len(edge_orbits))]
         cycles={e:fundamental_cycle(e) for e in chords}
-        assert all(sum(ends[e][0]==ends[e][1] for e in [c])==0 or True for c in chords)
         # Boundary matrix columns: one oriented triangle boundary per 2-cell.
         d2=[[0 for _ in tris] for _ in edge_orbits]
         for j,(t,v) in enumerate(sorted(tris)):
@@ -175,9 +174,10 @@ def main():
                 d2[e][j]+=signs[(t,v)]*side_coeff[(t,v,w)]
         # Fundamental-cycle coordinates are exactly the chord-edge coordinates.
         rel=[[d2[e][j] for j in range(len(tris))] for e in chords]
-        assert all(all(sum(cycles[ch][e]*d2[e][j] for e in range(len(edge_orbits)))==rel[k][j]
-                          for e in range(len(edge_orbits)))
-                       for k,ch in enumerate(chords) for j in range(len(tris)))
+        for j in range(len(tris)):
+            for e in range(len(edge_orbits)):
+                reconstructed=sum(cycles[ch][e]*rel[k][j] for k,ch in enumerate(chords))
+                assert reconstructed==d2[e][j],(cid,j,e,reconstructed,d2[e][j])
         r=rank_q(rel); assert r==3,(cid,r,rel)
         chosen=None
         for rows in combinations(range(len(chords)),r):

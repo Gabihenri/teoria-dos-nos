@@ -1,5 +1,7 @@
 # Diário de pesquisa
 
+- [Etapa 287 — Codificação das incidências dos seis cruzamentos de Meilhan — 15/12/2026](etapa-287-incidencias-cruzamentos-meilhan-2026-12-15.md)
+
 - [Etapa 286 — Transcrição da marcação local do diagrama de Meilhan — 15/12/2026](etapa-286-transcricao-marcacao-diagrama-meilhan-2026-12-15.md)
 
 - [Etapa 285 — Auditoria da simetria dos rótulos de Wirtinger — 15/12/2026](etapa-285-simetria-rotulos-wirtinger-2026-12-15.md)

@@ -32,13 +32,17 @@ def boundary_2():
     for tv in sorted(cusp.V):
         v0, v1, v2 = cusp.V[tv]
         chain = {}
-        for start, finish, coefficient in (
+        local_labels = cusp.labels(tv)
+        for opposite_index, (start, finish, coefficient) in enumerate((
             (v1, v2, 1), (v0, v2, -1), (v0, v1, 1)
-        ):
-            edge = tuple(sorted((start, finish)))
-            name = cusp.eid[next(side for side in cusp.eid if cusp.ends(side) == edge)]
-            # The side-to-edge lookup above is independent of side orientation.
-            sign = 1 if (start, finish) == edge else -1
+        )):
+            # Parallel edges can share endpoints. Identify the edge by the
+            # actual side occurrence (triangle, opposite local corner), not
+            # by its endpoint pair.
+            side_label = local_labels[opposite_index]
+            name = cusp.eid[(tv, side_label)]
+            canonical = tuple(sorted((start, finish)))
+            sign = 1 if (start, finish) == canonical else -1
             add(chain, name, cusp.face_sign[tv] * coefficient * sign)
         result[tv] = chain
     return result

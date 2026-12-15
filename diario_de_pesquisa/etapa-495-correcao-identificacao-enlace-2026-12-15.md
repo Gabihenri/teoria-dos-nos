@@ -35,4 +35,4 @@ A verificação da Etapa 494 sobre o colchete e as estabilizações de Markov pe
 
 O verificador audita estaticamente o escopo da Etapa 470 e calcula o número de componentes do fecho da palavra-base da Etapa 494 pela decomposição em ciclos da permutação de fios.
 
-**Status:** verificador local aprovado; CI da branch `main` pendente de confirmação.
+**Status:** verificador e comparação do certificado aprovados na CI da branch `main` (run 49593730196).

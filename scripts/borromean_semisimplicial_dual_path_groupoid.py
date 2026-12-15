@@ -162,6 +162,10 @@ def main():
                 raise AssertionError(("edge orientation mismatch",a,b,source,target,endpoints))
         return reduce_word(word),[repr(v) for v in quotient_vertices],len(local_steps)
 
+    for edge in direct_faces+alt_faces:
+        source_hex=(edge["source_tetrahedron"],"H",edge["source_hexagon"])
+        target_hex=(edge["target_tetrahedron"],"H",edge["target_hexagon"])
+        assert root_of[(source_hex,)]==root_of[(target_hex,)], ("paired face barycenters not identified",edge)
     direct_word,direct_vertices,direct_edge_count=lifted_path_word(direct_tets,direct_faces)
     alternate_word,alternate_vertices,alternate_edge_count=lifted_path_word(alt_tets,alt_faces)
     difference=reduce_word(direct_word+inverse_word(alternate_word))
@@ -222,6 +226,8 @@ def main():
     print("Alternate dual path:",alt_tets)
     print("Both terminate at boundary triangle:",TARGET_TRIANGLE)
     print("Barycentric path edge counts:",direct_edge_count,alternate_edge_count)
+    print("Direct collapsed word:",direct_word)
+    print("Alternate collapsed word:",alternate_word)
     print("Direct collapsed word length:",len(direct_word))
     print("Alternate collapsed word length:",len(alternate_word))
     print("Difference loop reduced word:",difference)

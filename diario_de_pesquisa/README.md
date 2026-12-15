@@ -1,3 +1,4 @@
+- [Etapa 502 — cálculo exato do polinômio de Jones do enlace de Borromeu](etapa-502-polinomio-jones-borromeano-2026-12-15.md) — auditoria por soma de estados e comparação exata.
 - [Etapa 501 — lote piloto dos shards 2–5](etapa-501-lote-piloto-shards-2-5-2026-12-15.md) — reexecução limitada com identidade dos shards pré-fixada e artefatos por job.
 - [Etapa 500 — planejamento de capacidade dos 64 shards](etapa-500-plano-capacidade-shards-2026-12-15.md) — partição determinística, hashes por shard e estimativa de recursos; lote piloto proposto: shards 2–5.
 - [Etapa 499 — reconciliação das auditorias independentes dos shards 0 e 1](etapa-499-reconciliacao-shards-independentes-2026-12-15.md) — recupera e versiona os artefatos originais, corrige o campo duplicado da Stage 487 para 116.864 e adiciona reexecução independente; CI em andamento.

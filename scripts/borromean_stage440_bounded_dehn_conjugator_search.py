@@ -88,7 +88,7 @@ def main():
       "conjugator_search_maximum_reduced_length":maxlen,
       "results":results,
       "method":"For each candidate q, test q target q^-1 candidate^-1. Reduce only by exact substitutions of a relator subword of length at least 6 in a cyclic relator of length 10 by the inverse complementary arc. Every successful trace is a proof of equality in the presented group.",
-      "limitations":["The relators need not form a Dehn presentation; failure to reduce to the empty word is not proof of nonconjugacy.","The conjugator search is bounded to reduced words of length at most 6 in the six-letter alphabet.","A successful equality certificate proves the tested based equality/conjugacy in the Wirtinger group; it does not by itself construct an ambient isotopy."]
+      "limitations":["The relators need not form a Dehn presentation; failure to reduce to the empty word is not proof of nonconjugacy.","The conjugator search is bounded to reduced words of length at most 4 in the six-letter alphabet.","A successful equality certificate proves the tested based equality/conjugacy in the Wirtinger group; it does not by itself construct an ambient isotopy."]
     }
     (R/"certificados/borromean_stage440_bounded_dehn_conjugator_search.json").write_text(json.dumps(payload,indent=2,sort_keys=True)+"\n")
     print("Stage 440: PASS")

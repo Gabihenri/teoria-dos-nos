@@ -84,6 +84,7 @@ def main():
     identity_norms = 0
     best_any = None
     best_zero = None
+    zero_candidates = []
 
     for length in range(5):
         found = 0
@@ -108,6 +109,7 @@ def main():
                 best_any = candidate
             if zero:
                 zero_exponent_norms += 1
+                zero_candidates.append(candidate)
                 if best_zero is None or len(norm) < best_zero["norm_length"]:
                     best_zero = candidate
             if not norm:
@@ -160,6 +162,7 @@ def main():
         },
         "best_norm_among_all_preimages": encode(best_any),
         "best_norm_among_zero_exponent_preimages": encode(best_zero),
+        "all_zero_exponent_norm_candidates": [encode(x) for x in zero_candidates],
         "checks": {
             "all_words_reduced_and_enumerated_through_length_four": True,
             "norms_map_to_identity_in_A5": True,

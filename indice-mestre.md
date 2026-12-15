@@ -337,3 +337,6 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 
 
 - [Etapa 198 — Levantamentos filtrados das syzygies de Jacobi](diario_de_pesquisa/etapa-198-levantamentos-filtrados-syzygies-borromeanos-2026-12-14.md) — seis levantamentos exatos têm ordem inicial seis; não produzem relações novas em peso cinco. A completude geral permanece aberta.
+
+
+- [Etapa 199 — Completamento associativo filtrado em peso cinco — 14/12/2026](diario_de_pesquisa/etapa-199-completamento-associativo-filtrado-peso-cinco-borromeanos-2026-12-14.md) — inclui todos os 102 multiplicadores bilaterais até peso cinco; a interseção com a álgebra de Lie tem dimensão 18 e coincide com o módulo candidato.

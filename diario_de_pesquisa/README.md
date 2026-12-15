@@ -385,3 +385,6 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 
 
 - [Etapa 198 — Levantamentos filtrados das syzygies de Jacobi — 14/12/2026](etapa-198-levantamentos-filtrados-syzygies-borromeanos-2026-12-14.md) — Magnus até grau seis para os seis levantamentos das identidades de Jacobi.
+
+
+- [Etapa 199 — Completamento associativo filtrado em peso cinco — 14/12/2026](etapa-199-completamento-associativo-filtrado-peso-cinco-borromeanos-2026-12-14.md) — completamento linear exato do ideal bilateral de Magnus até grau cinco.

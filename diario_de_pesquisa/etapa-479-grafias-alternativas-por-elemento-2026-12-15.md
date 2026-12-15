@@ -16,12 +16,22 @@ Para cada largura:
 
 Esta etapa testa explicitamente o limite conceitual da redução da Etapa 478: equivalência de elementos não implica igualdade de custo para grafias distintas.
 
-## Critério de sucesso
+## Resultados homologados
 
-A CI deve contabilizar todas as palavras e cortes, confirmar igualdade exata do colchete, quantificar elementos cujo melhor custo ocorre em grafia não canônica e reproduzir o ótimo global das etapas anteriores.
+CI aprovada: [workflow 49548049206](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49548049206), job 152554489282.
+
+| Fios | Palavras | Elementos distintos | Cortes avaliados | Elementos melhorados por grafia alternativa |
+|---:|---:|---:|---:|---:|
+| 2 | 31 | 9 | 1.188 | 0 |
+| 3 | 341 | 115 | 10.688 | 0 |
+| 4 | 1.555 | 469 | 36.700 | 0 |
+
+Os ótimos globais por largura foram, respectivamente, [11,10,1,2], [59,17,9,5] e [66,7,5,14], idênticos aos das Etapas 476 e 478. Todos os colchetes foram preservados exatamente. O certificado reproduzível está em `certificados/borromean_stage479_alternate_spelling_comparison.json`.
+
+**Conclusão delimitada:** dentro da bola finita de palavras de comprimento até quatro, nenhuma grafia alternativa melhorou o perfil DP de seu elemento em relação à grafia shortlex. Isso não prova otimalidade shortlex em todo o grupo de tranças.
 
 ## Limitações
 
 A comparação é exaustiva apenas entre grafias no conjunto finito de palavras de comprimento até quatro. Não explora todas as palavras que representam cada elemento, não resolve conjugação e não inclui movimentos de Markov.
 
-**Status:** aguardando CI.
+**Status:** concluída e homologada; CI aprovada.

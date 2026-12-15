@@ -82,13 +82,14 @@ jobs:
           python scripts/borromean_stage321_wirtinger_S3_peripheral_compatibility.py
           python scripts/borromean_stage322_longitude_commutator_audit.py
           python scripts/borromean_stage323_preferred_longitude_orientation.py
+          python scripts/borromean_stage324_peripheral_automorphism_orientation_obstruction.py
 
       - name: Commit Stage 317 integral filling certificate
         if: success()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add certificados/borromean_stage317_explicit_filling_chain.json certificados/borromean_stage318_tietze_loop_reduction.json certificados/borromean_stage319_S3_nontriviality_witness.json certificados/borromean_stage320_peripheral_S3_images.json certificados/borromean_stage321_wirtinger_S3_compatibility.json certificados/borromean_stage322_longitude_commutator_audit.json certificados/borromean_stage323_preferred_longitude_orientation.json
+          git add certificados/borromean_stage317_explicit_filling_chain.json certificados/borromean_stage318_tietze_loop_reduction.json certificados/borromean_stage319_S3_nontriviality_witness.json certificados/borromean_stage320_peripheral_S3_images.json certificados/borromean_stage321_wirtinger_S3_compatibility.json certificados/borromean_stage322_longitude_commutator_audit.json certificados/borromean_stage323_preferred_longitude_orientation.json certificados/borromean_stage324_peripheral_automorphism_orientation.json
           if git diff --cached --quiet; then
             echo "Certificate unchanged; no commit required."
           else
@@ -110,5 +111,6 @@ jobs:
             certificados/borromean_stage321_wirtinger_S3_compatibility.json
             certificados/borromean_stage322_longitude_commutator_audit.json
             certificados/borromean_stage323_preferred_longitude_orientation.json
+            certificados/borromean_stage324_peripheral_automorphism_orientation.json
           if-no-files-found: warn
           retention-days: 30

@@ -1,0 +1,65 @@
+{
+  "stage": 344,
+  "status": "bounded_van_kampen_norm_certificate_search",
+  "search_domain": {
+    "cocycle_candidates_word_lengths": [
+      1,
+      2
+    ],
+    "normal_closure_conjugator_word_length_max": 1,
+    "normal_closure_factors_max": 2,
+    "reduced_candidate_words_tested": 324,
+    "relator_count": 8
+  },
+  "results": {
+    "norm_one_candidates_certified": 2,
+    "certified_candidates": [
+      {
+        "g": [
+          [
+            "s6",
+            1
+          ],
+          [
+            "s3",
+            1
+          ]
+        ],
+        "norm": [],
+        "certificate": {
+          "type": "free_reduction",
+          "factors": []
+        }
+      },
+      {
+        "g": [
+          [
+            "s6",
+            -1
+          ],
+          [
+            "s3",
+            -1
+          ]
+        ],
+        "norm": [],
+        "certificate": {
+          "type": "free_reduction",
+          "factors": []
+        }
+      }
+    ]
+  },
+  "certificate_semantics": {
+    "identity": "N_sigma(g) = product_j u_j R_{i_j}^{epsilon_j} u_j^-1",
+    "verification": "literal free reduction of N_sigma(g) times inverse of the displayed product",
+    "validity": "Each certificate proves N_sigma(g)=1 in the presented kernel K."
+  },
+  "limits": [
+    "Only candidate words of length one or two are examined.",
+    "Only products of at most two conjugates with conjugators of length at most one are searched.",
+    "A failed search is inconclusive and does not imply a nontrivial norm.",
+    "This stage does not classify H^1(C3,K) or H^1(C3,G)."
+  ],
+  "verifier": "scripts/borromean_stage344_bounded_van_kampen_norms.py"
+}

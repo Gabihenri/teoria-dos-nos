@@ -1,0 +1,73 @@
+{
+  "stage": 345,
+  "status": "bounded_twisted_coboundary_comparison",
+  "search_domain": {
+    "input": "Stage 344 candidates with positive norm certificates",
+    "twisted_conjugator_word_length_max": 2,
+    "normal_closure_conjugator_word_length_max": 1,
+    "normal_closure_factors_max": 2,
+    "h_words_tested": 325,
+    "distinct_bounded_coboundaries": 325
+  },
+  "results": {
+    "input_certified_cocycles": 2,
+    "matched_as_bounded_coboundaries": 2,
+    "without_bounded_witness": 0,
+    "comparisons": [
+      {
+        "g": [
+          [
+            "s6",
+            1
+          ],
+          [
+            "s3",
+            1
+          ]
+        ],
+        "is_bounded_twisted_coboundary": true,
+        "witness": {
+          "h": [
+            [
+              "s6",
+              -1
+            ]
+          ],
+          "equality": "free_reduction",
+          "relator_factors": []
+        }
+      },
+      {
+        "g": [
+          [
+            "s6",
+            -1
+          ],
+          [
+            "s3",
+            -1
+          ]
+        ],
+        "is_bounded_twisted_coboundary": true,
+        "witness": {
+          "h": [
+            [
+              "s6",
+              1
+            ]
+          ],
+          "equality": "free_reduction",
+          "relator_factors": []
+        }
+      }
+    ]
+  },
+  "limits": [
+    "Only the Stage 344 finite list of positively certified cocycles is compared.",
+    "Twisted conjugators have length at most two.",
+    "Equality modulo the kernel relators is searched using at most two conjugates with conjugators of length at most one.",
+    "No unmatched candidate is thereby proved nontrivial in H^1.",
+    "The output is not a classification of H^1(C3,K) or H^1(C3,G)."
+  ],
+  "verifier": "scripts/borromean_stage345_bounded_twisted_coboundary_comparison.py"
+}

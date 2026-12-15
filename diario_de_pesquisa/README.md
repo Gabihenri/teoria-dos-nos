@@ -1,5 +1,7 @@
 # Diário de pesquisa
 
+- [Etapa 306 — Ação em flags baricêntricas e conjugação de r e r⁻¹ — 15/12/2026](etapa-306-acao-flags-baricentricas-conjugacao-r-inverso-2026-12-15.md)
+
 - [Etapa 305 — Perfis celulares assinados do núcleo D8 — 15/12/2026](etapa-305-perfis-celulares-assinados-nucleo-d8-2026-12-15.md)
 
 - [Etapa 304 — Ação de D8 na homologia integral — 15/12/2026](etapa-304-acao-d8-homologia-integral-2026-12-15.md)

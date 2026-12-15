@@ -1,5 +1,56 @@
 {
   "stage": 440,
-  "status": "execution_pending",
+  "status": "bounded_dehn_conjugator_search_completed",
+  "relators_source": "certificados/borromean_stage329_explicit_wirtinger_isomorphism.json",
+  "relator_lengths": [
+    10,
+    10,
+    10
+  ],
+  "dehn_rule_count": 300,
+  "dehn_replacement_minimum_length": 6,
+  "conjugator_search_maximum_reduced_length": 4,
+  "results": [
+    {
+      "boundary_component": 1,
+      "wirtinger_component": 2,
+      "tests": {
+        "meridian": null,
+        "longitude_to_preferred": null,
+        "longitude_to_inverse_preferred": null
+      }
+    },
+    {
+      "boundary_component": 2,
+      "wirtinger_component": 1,
+      "tests": {
+        "meridian": {
+          "conjugator": [],
+          "identity_word_before_reduction": [],
+          "dehn_trace": []
+        },
+        "longitude_to_preferred": null,
+        "longitude_to_inverse_preferred": null
+      }
+    },
+    {
+      "boundary_component": 3,
+      "wirtinger_component": 3,
+      "tests": {
+        "meridian": null,
+        "longitude_to_preferred": null,
+        "longitude_to_inverse_preferred": null
+      }
+    }
+  ],
+  "method": "For each candidate q, test q target q^-1 candidate^-1. Reduce only by exact substitutions of a relator subword of length at least 6 in a cyclic relator of length 10 by the inverse complementary arc. Every successful trace is a proof of equality in the presented group.",
+  "limitations": [
+    "The relators need not form a Dehn presentation; failure to reduce to the empty word is not proof of nonconjugacy.",
+    "The conjugator search is bounded to reduced words of length at most 4 in the six-letter alphabet.",
+    "A successful equality certificate proves the tested based equality/conjugacy in the Wirtinger group; it does not by itself construct an ambient isotopy."
+  ],
+  "workflow_run": 49532336082,
+  "job_id": 152499615514,
+  "workflow_url": "https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49532336082",
   "verifier": "scripts/borromean_stage440_bounded_dehn_conjugator_search.py"
 }

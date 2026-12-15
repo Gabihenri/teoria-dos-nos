@@ -1,0 +1,23 @@
+name: Trefoil Nielsen Realization Stage 538
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/trefoil_nielsen_realization_stage538.py"
+      - ".github/workflows/trefoil-nielsen-realization-stage538.yml"
+      - "diario_de_pesquisa/etapa-538-realizacao-nielsen-fuchsianos-2026-12-15.md"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify automorphism image arithmetic
+        run: python scripts/trefoil_nielsen_realization_stage538.py

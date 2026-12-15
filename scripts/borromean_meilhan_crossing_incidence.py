@@ -12,17 +12,17 @@ from collections import Counter
 # outgoing = over^{-1} * incoming * over has sign -1.
 CROSSINGS = (
     {"id": "C1", "component": 1, "under_in": "m1", "under_out": "n1",
-     "over": "m3", "sign": +1},
+     "over": "m3", "conjugation_epsilon": +1},
     {"id": "C2", "component": 2, "under_in": "m2", "under_out": "n2",
-     "over": "m1", "sign": +1},
+     "over": "m1", "conjugation_epsilon": +1},
     {"id": "C3", "component": 3, "under_in": "m3", "under_out": "n3",
-     "over": "m2", "sign": +1},
+     "over": "m2", "conjugation_epsilon": +1},
     {"id": "C4", "component": 2, "under_in": "n2", "under_out": "m2",
-     "over": "n1", "sign": -1},
+     "over": "n1", "conjugation_epsilon": -1},
     {"id": "C5", "component": 3, "under_in": "n3", "under_out": "m3",
-     "over": "n2", "sign": -1},
+     "over": "n2", "conjugation_epsilon": -1},
     {"id": "C6", "component": 1, "under_in": "n1", "under_out": "m1",
-     "over": "n3", "sign": -1},
+     "over": "n3", "conjugation_epsilon": -1},
 )
 
 COMPONENT_ARCS = {
@@ -39,7 +39,7 @@ EXPECTED_TRANSITIONS = {
 def main():
     assert len(CROSSINGS) == 6
     assert len({c["id"] for c in CROSSINGS}) == 6
-    assert {c["sign"] for c in CROSSINGS} == {-1, +1}
+    assert {c["conjugation_epsilon"] for c in CROSSINGS} == {-1, +1}
 
     transitions = {i: [] for i in COMPONENT_ARCS}
     under_in = Counter()
@@ -69,7 +69,7 @@ def main():
         c["id"]: (
             f'{c["under_out"]} = '
             + (f'{c["over"]} {c["under_in"]} {c["over"]}^-1'
-               if c["sign"] == 1 else
+               if c["conjugation_epsilon"] == 1 else
                f'{c["over"]}^-1 {c["under_in"]} {c["over"]}')
         )
         for c in CROSSINGS
@@ -87,7 +87,7 @@ def main():
     print("Six crossing incidences reconstructed from the six Wirtinger relations: PASS")
     print("Three directed component cycles (m_i -> n_i -> m_i): PASS")
     print("Each of six arc labels occurs once as under-in, under-out, and over-arc: PASS")
-    print("Conjugation signs (+,+,+,-,-,-) agree with the recorded equations: PASS")
+    print("Conjugation exponents (+,+,+,-,-,-) agree with the recorded equations: PASS")
     print("Scope: incidence-level Wirtinger encoding; no planar Gauss code or cross-diagram isotopy claimed.")
 
 if __name__ == "__main__":

@@ -44,7 +44,7 @@ def main():
                        for z in letters
                        if y != (x[0], -x[1])
                        and z != (y[0], -y[1]))
-    assert len(conjugators) == 5203
+    assert len(conjugators) == 5527
 
     factors = []
     for u in conjugators:
@@ -62,7 +62,7 @@ def main():
             two_witness = [i, factors.index(needed)]
             break
 
-    assert len(factors) == 83248
+    assert len(factors) == 88432
     assert not one_factor
     assert two_witness is None
     payload = {

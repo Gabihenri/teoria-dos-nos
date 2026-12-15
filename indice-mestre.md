@@ -803,4 +803,4 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 
 - [Etapa 446 — comutatividade periférica derivada da topologia dos toros](diario_de_pesquisa/etapa-446-comutatividade-periferica-topologia-toros-2026-12-15.md) — deduz que os três pares meridiano/longitude primitiva comutam no grupo do núcleo e sob a marcação global única; CI aprovada (run 49534830597, job verify-stage446); demonstração topológica da comutatividade dos três pares periféricos sob uma única marcação global.
 
-- [Etapa 447 — cisalhamento das elevações meridianas homológicas](diario_de_pesquisa/etapa-447-cisalhamento-elevações-meridianas-homologicas-2026-12-15.md) — demonstra a ambiguidade de cisalhamento longitudinal das elevações de Bezout; CI pendente.
+- [Etapa 447 — cisalhamento das elevações meridianas homológicas](diario_de_pesquisa/etapa-447-cisalhamento-elevações-meridianas-homologicas-2026-12-15.md) — demonstra a ambiguidade de cisalhamento longitudinal das elevações de Bezout; CI aprovada (run 49535270824, job verify-stage447); identidades explícitas mostram cisalhamento longitudinal nas elevações homológicas das fronteiras 1 e 3.

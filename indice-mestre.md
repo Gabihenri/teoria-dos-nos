@@ -688,3 +688,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 - [Etapa 387 — Levantamento da sinergia entre relatores em grau quatro](diario_de_pesquisa/etapa-387-sinergia-relatores-syzygy-grau-quatro-2026-12-15.md) — a syzygy (1,1,1) levanta sem defeito adicional no quociente de grau 4.
 
 - [Etapa 388 — Magnus exponencial em grau cinco](diario_de_pesquisa/etapa-388-magnus-exponencial-grau-cinco-2026-12-15.md) — 48 coordenadas de Lyndon; espaço tangente linearizado de posto 15; as três discrepâncias geram dimensão 3 no quociente.
+
+- [Etapa 389 — conjugação não linear BCH em grau cinco](diario_de_pesquisa/etapa-389-conjugacao-nao-linear-bch-grau-cinco-2026-12-15.md) — 27 direções BCH, posto 24; dimensão residual 3 persiste no modelo de conjugação de relator fixo.

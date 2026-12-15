@@ -1,0 +1,122 @@
+name: Borromean Stage 583-J S6 Candidate Obstruction Test
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage583j_prepare_candidates.py"
+      - "scripts/borromean_stage583j_s6_candidate_test.cpp"
+      - ".github/workflows/borromean-stage583j-s6-candidate-test.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Download Stage 582 candidate archive
+        uses: actions/download-artifact@v4
+        with:
+          name: borromean-stage582-s4-conjugated-filter
+          run-id: 49638601743
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: stage582_artifact
+      - name: Download Stage 583-F survivor certificate
+        uses: actions/download-artifact@v4
+        with:
+          name: borromean-stage583f-s5-finite-quotient-obstruction
+          run-id: 49646800907
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: stage583f_artifact
+      - name: Download Stage 583-I orbit certificate
+        uses: actions/download-artifact@v4
+        with:
+          name: borromean-stage583i-s6-conjugacy-orbits
+          run-id: 49648801343
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: stage583i_artifact
+      - name: Prepare candidate words and orbit representatives
+        run: python scripts/borromean_stage583j_prepare_candidates.py
+      - name: Compile S6 candidate tester
+        run: g++ -O3 -std=c++17 scripts/borromean_stage583j_s6_candidate_test.cpp -o /tmp/borromean-stage583j
+      - name: Test all 612 candidates against all required orbit representatives
+        run: |
+          mkdir -p certificados
+          /tmp/borromean-stage583j certificados/borromean_stage583j_s6_candidate_obstructions.json < stage583j_inputs.txt
+      - name: Independently validate candidate partition and witnesses
+        run: |
+          python - <<'PY'
+          import itertools, json
+          from pathlib import Path
+          c=json.loads(Path("certificados/borromean_stage583j_s6_candidate_obstructions.json").read_text())
+          inp=Path("stage583j_inputs.txt").read_text().split()
+          it=iter(inp)
+          nr=int(next(it))
+          reps=[tuple(int(next(it)) for _ in range(3)) for _ in range(nr)]
+          nc=int(next(it))
+          candidates={}
+          for _ in range(nc):
+              k=int(next(it));idx=int(next(it));words=[]
+              for _j in range(3):
+                  n=int(next(it));words.append(tuple(int(next(it)) for _ in range(n)))
+              candidates[(k,idx)]=words
+          assert c["stage"]=="583-J"
+          assert c["status"]=="complete_S6_simultaneous_conjugacy_orbit_test_of_612_candidates"
+          assert nr==5698 and nc==612
+          assert c["search"]["S6_homomorphisms"]==2697840
+          assert c["search"]["simultaneous_conjugacy_orbits"]==nr
+          witnesses={(w["pattern_index"],w["candidate_index_in_stage582"]):w
+                     for w in c["separation_witnesses"]}
+          survivors={(p["pattern_index"],idx) for p in c["per_sign_pattern"] for idx in p["survivors"]}
+          assert len(witnesses)==len(c["separation_witnesses"])
+          assert set(witnesses).isdisjoint(survivors)
+          assert set(witnesses)|survivors==set(candidates)
+          assert [sum(1 for k,_ in witnesses if k==i) for i in range(3)]==[
+              p["separated"] for p in c["per_sign_pattern"]]
+          perms=list(itertools.permutations(range(6)))
+          pid={p:i for i,p in enumerate(perms)}
+          comp=[[pid[tuple(a[b[k]] for k in range(6))] for b in perms] for a in perms]
+          inv=[pid[tuple(p.index(k) for k in range(6))] for p in perms]
+          rels=[
+            [2,-3,-2,3,1,-3,2,3,-2,-1],
+            [3,-1,-3,1,2,-1,3,1,-3,-2],
+            [1,-2,-1,2,3,-2,1,2,-1,-3]
+          ]
+          def ev(word,ass):
+              v=0
+              for x in word:
+                  g=ass[abs(x)-1]
+                  v=comp[v][g if x>0 else inv[g]]
+              return v
+          for key,w in witnesses.items():
+              oi=w["orbit_representative_index"]
+              ass=reps[oi]
+              assert list(ass)==w["assignment_indices"]
+              assert all(ev(r,ass)==0 for r in rels)
+              ri=int(w["relator"][1:])-1
+              image=ev(candidates[key][ri],ass)
+              assert image!=0
+              assert list(perms[image])==w["nonidentity_image"]
+          for key in survivors:
+              for ass in reps:
+                  assert all(ev(word,ass)==0 for word in candidates[key])
+          expected_pairs=sum(w["orbit_representative_index"]+1 for w in witnesses.values())+len(survivors)*nr
+          assert c["search"]["candidate_orbit_pairs_tested"]==expected_pairs
+          assert c["summary"]["separated_by_S6"]==len(witnesses)
+          assert c["summary"]["not_separated_by_any_S6_homomorphism"]==len(survivors)
+          print("Stage 583-J: PASS — witnesses and all surviving candidates independently checked.")
+          print(json.dumps(c["summary"],indent=2))
+          PY
+      - name: Upload Stage 583-J certificate
+        uses: actions/upload-artifact@v4
+        with:
+          name: borromean-stage583j-s6-candidate-obstructions
+          path: certificados/borromean_stage583j_s6_candidate_obstructions.json
+          if-no-files-found: error

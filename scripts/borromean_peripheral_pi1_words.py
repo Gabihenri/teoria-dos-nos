@@ -213,6 +213,8 @@ def main():
     print("Peripheral cycles close at the chosen basepoint: PASS")
     print("mu_strand word length after free reduction:", len(mu_word))
     print("lambda_strand word length after free reduction:", len(lambda_word))
+    print("mu_strand word:", mu_word)
+    print("lambda_strand word:", lambda_word)
     print("Certificate:", output)
     print("Wirtinger component index: OPEN (not inferred)")
 

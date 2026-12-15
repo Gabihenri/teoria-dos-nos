@@ -86,7 +86,7 @@ def main():
             row=[]
             for j,target in enumerate(COMPONENTS):
                 p=1 if NEXT[target]==component else 0
-                row.append(signs[i]*p*signs[j])
+                row.append(signs[COMPONENTS[i]]*p*signs[COMPONENTS[j]])
             q.append(row)
         q2=[[sum(q[i][k]*q[k][j] for k in range(4)) for j in range(4)] for i in range(4)]
         q3=[[sum(q2[i][k]*q[k][j] for k in range(4)) for j in range(4)] for i in range(4)]

@@ -23,4 +23,6 @@ Isto é um certificado explícito de clausura normal (equivalentemente, um certi
 
 Não inferir que a busca periférica está resolvida. O próximo passo deve tentar obter fatorizações semelhantes para palavras de diferença concretas, ou documentar que a busca limitada não encontrou certificado.
 
-**Status:** aguardando CI.
+**Status:** verificado — GitHub Actions run [49533021465](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49533021465), job `verify-stage442`, success.
+
+O verificador confirmou a reconstrução de P, a identidade compacta e a expansão em dois conjugados; a palavra produto reduz livremente exatamente a R1. O certificado inclui os dois reladores-célula e seus conjugadores.

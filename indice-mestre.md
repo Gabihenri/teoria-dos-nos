@@ -268,3 +268,6 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 
 
 - [Etapa 175 — Número de enlace e enlace de Hopf](diario_de_pesquisa/etapa-175-numero-de-enlace-hopf-2026-12-14.md) — define lk pela soma dos cruzamentos mistos, prova integridade e invariância, e aplica ao Hopf e Whitehead.
+
+
+- [Etapa 176 — Matriz de enlace e limites do número de enlace](diario_de_pesquisa/etapa-176-matriz-de-enlace-limites-2026-12-14.md) — organiza os números de enlace par a par e mostra, com os anéis borromeanos, que a matriz não é completa.

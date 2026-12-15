@@ -316,3 +316,6 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 
 
 - [Etapa 175 — Número de enlace e enlace de Hopf — 14/12/2026](etapa-175-numero-de-enlace-hopf-2026-12-14.md) — demonstra a fórmula diagramática e sua invariância, com exemplos de Hopf e Whitehead.
+
+
+- [Etapa 176 — Matriz de enlace e limites do número de enlace — 14/12/2026](etapa-176-matriz-de-enlace-limites-2026-12-14.md) — registra transformações por orientação/ordenação e a limitação da matriz diante dos anéis borromeanos.

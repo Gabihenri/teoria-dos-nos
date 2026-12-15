@@ -22,3 +22,5 @@ jobs:
       - run: python scripts/borromean_stage392_two_sided_syzygies.py
 
 # Re-run after correcting the combined column rank.
+
+# Verify the refined cross-syzygy quotient calculation.

@@ -12,8 +12,10 @@ import re
 from collections import Counter, defaultdict
 
 FACES = ("012", "013", "023", "123")
-# Figure 2.3(B) labels each cusp triangle by Δ_i^j.
-# Table 2.2 gives the exact bijection to tetrahedron indices t=0,...,7.
+# Figure 2.3(B) labels each cusp triangle by Δ_i^j. The final row of
+# Table 2.2 repeats Δ^1_4 for tetrahedron 7; Figure 2.3(B) shows Δ^2_4.
+# Thus (2,4)->7 is a cross-figure correction of an apparent typographical
+# duplication, not a literal bijection printed in Table 2.2.
 FIGURE_LABEL_TO_TETRAHEDRON = {
     (1, 1): 0, (1, 2): 1, (1, 3): 2, (1, 4): 3,
     (2, 1): 4, (2, 2): 5, (2, 3): 6, (2, 4): 7,

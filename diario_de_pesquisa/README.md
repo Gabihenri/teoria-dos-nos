@@ -1,3 +1,4 @@
+- [Etapa 525 — grupos fundamentais das cirurgias no trevo — 15/12/2026](etapa-525-grupos-fundamentais-cirurgia-trevo-2026-12-15.md) — relação de preenchimento e grupos triangulares da base orbifold; CI pendente.
 - [Etapa 524 — geometrias de Thurston das cirurgias no trevo — 15/12/2026](etapa-524-geometria-cirurgias-trevo-2026-12-15.md) — classificação da geometria total a partir dos invariantes de Seifert; CI pendente.
 - [Etapa 523 — homologia e invariante de Euler após cirurgia no trevo — 15/12/2026](etapa-523-invariante-euler-cirurgia-trevo-2026-12-15.md) — relação entre H₁, inclinação e número racional de Euler; CI pendente.
 - [Etapa 522 — base orbifold após preenchimento do exterior do trevo — 15/12/2026](etapa-522-base-orbifold-preenchimento-trevo-2026-12-15.md) — classificação pela característica orbifold; CI aprovada.

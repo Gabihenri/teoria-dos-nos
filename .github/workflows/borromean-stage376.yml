@@ -6,6 +6,7 @@ on:
       - "scripts/borromean_stage376_bounded_normal_closure_search.py"
       - "certificados/borromean_stage329_explicit_wirtinger_isomorphism.json"
       - "certificados/borromean_stage373_braid_axis_peripheral_group.json"
+      - "certificados/borromean_stage376_bounded_normal_closure_search.json"
       - ".github/workflows/borromean-stage376.yml"
 permissions:
   contents: read

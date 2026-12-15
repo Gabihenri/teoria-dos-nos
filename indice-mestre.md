@@ -558,3 +558,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 - [Etapa 307 — Estabilizadores de flags distinguidos](diario_de_pesquisa/etapa-307-estabilizadores-flags-distinguidos-2026-12-15.md) — os 144 flags formam 18 órbitas livres de tamanho 8; todo estabilizador é trivial, logo qualquer flag distinguido elimina os conjugadores de r para r⁻¹ na estrutura combinatória apontada.
 
 - [Etapa 308 — Estabilizadores do ponto-base periférico](diario_de_pesquisa/etapa-308-estabilizadores-ponto-base-cusp-2026-12-15.md) — os 12 vértices formam três órbitas de tamanho 4; o vértice-base 0 tem estabilizador {0,3}, preservando um conjugador de r para r⁻¹.
+
+- [Etapa 309 — Enriquecimento local do ponto-base periférico](diario_de_pesquisa/etapa-309-enriquecimento-local-ponto-base-2026-12-15.md) — qualquer aresta incidente distinguida, junto ao vértice-base 0, reduz o estabilizador a identidade.

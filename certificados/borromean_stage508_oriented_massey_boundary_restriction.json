@@ -1,0 +1,85 @@
+{
+  "stage": 508,
+  "status": "verified_fully_oriented_massey_boundary_restriction",
+  "ci_run": 49604102135,
+  "ci_artifact_id": 16911321129,
+  "ci_artifact_name": "borromean-stage508-oriented-massey-boundary-restriction",
+  "ci_artifact_zip_sha256": "a5114ce2b55b566cf362fdc91dc7269f5da283623a8147021f4d66c5c3f7a65d",
+  "ci_artifact_json_sha256": "041ebdc86ba3e4a8f6d2e4ba8af4f8dc339bc408b50813bcb8b80ecd674f8ac2",
+  "source_stages": {
+    "435": 49530461368,
+    "437": null,
+    "507": 49602915353
+  },
+  "ambient_orientation_convention": "Orient tetrahedron 0 with sign +1 and propagate across paired faces; orient each boundary by outward-normal-first.",
+  "massey_convention": {
+    "dP12": "u1 cup u2",
+    "dP23": "u2 cup u3",
+    "representative": "u1 cup P23 + P12 cup u3"
+  },
+  "boundary_order": [
+    "boundary 1 (m2)",
+    "boundary 2 (m1)",
+    "boundary 3 (m3)"
+  ],
+  "internal_stage507_evaluation_vector": [
+    0,
+    1,
+    1
+  ],
+  "ambient_induced_boundary_evaluation_vector": [
+    0,
+    1,
+    -1
+  ],
+  "wirtinger_meridian_order": [
+    "m1",
+    "m2",
+    "m3"
+  ],
+  "fully_oriented_meridian_evaluation_vector": [
+    1,
+    0,
+    -1
+  ],
+  "components": [
+    {
+      "boundary_component": 1,
+      "matched_meridian": "m2",
+      "stage507_evaluation_internal_orientation": 0,
+      "stage435_to_ambient_orientation_ratio": -1,
+      "ambient_induced_evaluation": 0,
+      "ambient_cycle_sha256": "998a9f6258e4c13dc6ed91e8be819fc85e4c484838a6f49dbacb0668c2dd5bcd"
+    },
+    {
+      "boundary_component": 2,
+      "matched_meridian": "m1",
+      "stage507_evaluation_internal_orientation": 1,
+      "stage435_to_ambient_orientation_ratio": 1,
+      "ambient_induced_evaluation": 1,
+      "ambient_cycle_sha256": "c168c4f4b7446d7068af63a9f149bc2d3dc7c1ef7bb3db5ffeb384c8eb9c827a"
+    },
+    {
+      "boundary_component": 3,
+      "matched_meridian": "m3",
+      "stage507_evaluation_internal_orientation": 1,
+      "stage435_to_ambient_orientation_ratio": -1,
+      "ambient_induced_evaluation": -1,
+      "ambient_cycle_sha256": "998a9f6258e4c13dc6ed91e8be819fc85e4c484838a6f49dbacb0668c2dd5bcd"
+    }
+  ],
+  "checks": {
+    "stage507_cycles_match_stage435_by_hash": true,
+    "stage437_ambient_orientation_transport_verified": true,
+    "all_three_ambient_cycle_signs_match_stage437": true,
+    "ambient_boundary_vector_exactly_0_1_minus1": true,
+    "wirtinger_order_vector_exactly_1_0_minus1": true
+  },
+  "interpretation": "For the fixed cochain convention and ambient orientation, the Massey representative evaluates as (1,0,-1) in the ordered meridian basis (m1,m2,m3). Reversing the global orientation reverses all entries.",
+  "limitations": [
+    "This is an exact cochain-level and homological orientation comparison on the certified semisimplicial compact core.",
+    "It does not construct an ambient isotopy from this triangulation to a separately drawn link diagram.",
+    "No new topological novelty or priority claim is made."
+  ],
+  "verifier": "scripts/borromean_stage508_oriented_massey_boundary_restriction.py"
+}

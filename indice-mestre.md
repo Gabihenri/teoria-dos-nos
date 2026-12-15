@@ -12,6 +12,8 @@
 
 - [Etapa 486 — quatro fios, piloto de profundidade dois](diario_de_pesquisa/etapa-486-quatro-fios-piloto-profundidade-dois-2026-12-15.md) — piloto restrito ao shard 0/64 para medir expansão e custo antes de escalar a busca.
 
+- [Auditoria integral independente do Stage486 — shard 0](diario_de_pesquisa/auditoria-independente-stage486-shard0-2026-12-15.md) e [certificado Stage487](certificados/borromean_stage487_auditoria_independente_integral_stage486_shard0.json) — reprodução independente de 3.745 endpoints, 6.540 transições e 116.864 rotações; polinômios do fecho preservados exatamente e zero melhorias em oito raízes.
+
 - [Etapa 485 — quatro fios, profundidade um e teto oito](diario_de_pesquisa/etapa-485-quatro-fios-profundidade-um-teto-oito-2026-12-15.md) — concluída: 64/64 shards; 469 representantes, 326.000 avaliações DP, zero melhorias na vizinhança de um passo; hashes e transições reproduzidos independentemente. Sem alegação de otimalidade global.
 
 - [Etapa 484 — profundidade três com teto de comprimento oito](diario_de_pesquisa/etapa-484-profundidade-tres-teto-oito-2026-12-15.md) — 20/20 jobs aprovados; 115 representantes de três fios auditados, 1.561.064 avaliações DP, zero melhorias estritas na busca limitada; não implica otimalidade global. [Workflow](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49571057616).

@@ -668,3 +668,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 - [Etapa 377 — Busca ampliada por identidades de fecho normal](diario_de_pesquisa/etapa-377-busca-ampliada-fechos-normais-2026-12-15.md) — até três conjugados e conjugadores de comprimento ≤2; busca exata meet-in-the-middle, resultado certificado pela CI.
 
 - [Etapa 378 — Busca limitada na órbita de Nielsen](diario_de_pesquisa/etapa-378-busca-limitada-orbita-nielsen-2026-12-15.md) — enumera mudanças elementares de base em F₃ até profundidade 2 e testa correspondência cíclica dos sistemas de relatores.
+
+- [Etapa 379 — Busca limitada de Andrews–Curtis](diario_de_pesquisa/etapa-379-busca-limitada-andrews-curtis-2026-12-15.md) — busca bidirecional em profundidade 2 para cada apresentação, módulo permutação, inversão e conjugação individual dos relatores.

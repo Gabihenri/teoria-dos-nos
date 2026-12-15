@@ -1,5 +1,7 @@
 # Diário de pesquisa
 
+- [Etapa 290 — Fronteiras faciais explícitas e ambiguidade especular — 15/12/2026](etapa-290-fronteiras-faciais-espelhamento-meilhan-2026-12-15.md)
+
 - [Etapa 289 — Sistema de rotação e planaridade do grafo de cruzamentos — 15/12/2026](etapa-289-sistema-rotacao-planaridade-meilhan-2026-12-15.md)
 
 - [Etapa 288 — Palavras de Gauss over/under do diagrama de Meilhan — 15/12/2026](etapa-288-palavras-gauss-meilhan-2026-12-15.md)

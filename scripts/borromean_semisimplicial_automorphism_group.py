@@ -120,6 +120,14 @@ def main():
             if m==((1,0),(0,1))]
     image=sorted(set(matrices))
     kernel_orders=sorted(orders[i] for i in kernel)
+    kernel_generator=next(i for i in kernel if orders[i]==4)
+    kernel_generator_inverse=multiplication[multiplication[multiplication[kernel_generator][kernel_generator]][kernel_generator]][identity_index]
+    reflection=next(
+        s for s in range(8)
+        if s not in kernel and orders[s]==2
+        and multiplication[multiplication[s][kernel_generator]][s]
+            == kernel_generator_inverse
+    )
     kernel_abelian=all(multiplication[i][j]==multiplication[j][i]
                        for i in kernel for j in kernel)
     kernel_order2=sum(o==2 for o in kernel_orders)
@@ -182,6 +190,9 @@ def main():
     print("Peripheral action image:",image)
     print("Kernel order:",len(kernel),"type:",kernel_type,
           "element orders:",kernel_orders)
+    print("Peripheral-kernel indices:",kernel)
+    print("Dihedral generators (rotation, reflection):",kernel_generator,reflection)
+    print("Presentation: r^4=1, s^2=1, srs=r^-1")
     print("Crossing-cusp swap elements:",sum(swaps))
     print("Peripheral action is a group homomorphism: PASS")
 

@@ -88,7 +88,7 @@ def component_data(groups,root_of,bnd):
     dsu=DSU(vertices);ends={}
     for e in edges:
         flag=groups[e][0]
-        v0=root_of[flag[:1]][0] if False else root_of[flag[:1]]
+        v0=root_of[flag[:1]]
         v1=root_of[flag[1:]]
         ends[e]=(v0,v1);dsu.union(v0,v1)
     comps=defaultdict(set)

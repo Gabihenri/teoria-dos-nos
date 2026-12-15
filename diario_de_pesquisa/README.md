@@ -343,3 +343,6 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 
 
 - [Etapa 184 — Auditoria das três longitudes e dos sinais cíclicos — 14/12/2026](etapa-184-auditoria-tres-longitudes-borromeanos-2026-12-14.md) — registra a antissimetria de Milnor, os sinais cíclicos e os limites da derivação de palavras exatas.
+
+
+- [Etapa 185 — As três longitudes explícitas dos borromeanos — 14/12/2026](etapa-185-tres-longitudes-explicitas-borromeanos-2026-12-14.md) — registra as três palavras no mesmo sistema diagramático e as verificações algébricas exatas.

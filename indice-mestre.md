@@ -295,3 +295,6 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 
 
 - [Etapa 184 — Auditoria das três longitudes e dos sinais cíclicos](diario_de_pesquisa/etapa-184-auditoria-tres-longitudes-borromeanos-2026-12-14.md) — distingue longitudes de clasp-words, justifica os coeficientes cíclicos pelo invariante de Milnor e corrige a fundamentação das relações de peso três.
+
+
+- [Etapa 185 — As três longitudes explícitas dos borromeanos](diario_de_pesquisa/etapa-185-tres-longitudes-explicitas-borromeanos-2026-12-14.md) — extrai as três palavras por permutação cíclica explicitamente indicada no Exemplo 3.6 de Meilhan e verifica suas expansões de Magnus.

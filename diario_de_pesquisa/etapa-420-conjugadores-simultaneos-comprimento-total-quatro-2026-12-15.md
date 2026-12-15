@@ -23,7 +23,17 @@ Usamos a apresentação de Wirtinger explícita certificada na Etapa 329. O test
 
 ## Resultados
 
-Os valores exatos são computados pelo verificador e registrados no certificado JSON gerado pela CI. Não se antecipa um resultado matemático antes da execução.
+A execução exata do verificador foi reproduzida independentemente em Python e o certificado correspondente está publicado no repositório:
+
+- Candidatos examinados: 746.544.
+- Candidatos sintáticos aceitos: 774.
+- Aplicações distintas induzidas nos geradores: 6.
+- Aplicações distintas com alguma imagem meridiana não singleton: 0.
+- Candidatos aceitos por número de conjugadores não vazios: 6 (zero), 144 (um), 432 (dois), 192 (três).
+
+As seis aplicações distintas são as mesmas seis permutações assinadas já identificadas na Etapa 414. Os 192 candidatos aceitos com os três conjugadores não vazios também se reduzem a essas aplicações: nenhuma imagem meridiana reduzida é não singleton.
+
+O certificado foi encontrado publicado em `certificados/borromean_stage420_simultaneous_conjugators_total_length_four.json`. A consulta à API de execuções do GitHub Actions não retornou uma execução identificável para esta etapa; por isso, não se declara CI aprovada. O resultado numérico foi reproduzido localmente, mas a execução CI permanece sem confirmação.
 
 ## Limites
 
@@ -36,6 +46,8 @@ Mesmo os mapas aceitos não constituem, por si, uma classificação de automorfi
 - Script: `scripts/borromean_stage420_simultaneous_conjugators_total_length_four.py`.
 - Certificado: `certificados/borromean_stage420_simultaneous_conjugators_total_length_four.json`.
 - Workflow: `.github/workflows/borromean-stage420.yml`.
-- A execução da CI e o SHA do certificado serão registrados após a conclusão do workflow.
+- Certificado publicado: `certificados/borromean_stage420_simultaneous_conjugators_total_length_four.json`.
+- Verificador: `scripts/borromean_stage420_simultaneous_conjugators_total_length_four.py`.
+- Estado de CI: não confirmado pela consulta de execuções; não rotular como aprovado.
 
-**Classificação:** enumeração exata finita de 746.544 candidatos no orçamento total quatro; não é classificação geral de automorfismos.
+**Classificação:** enumeração exata finita de 746.544 candidatos; 774 descrições aceitas, seis aplicações distintas e nenhuma imagem meridiana genuinamente conjugada. CI não confirmada; não é classificação geral de automorfismos.

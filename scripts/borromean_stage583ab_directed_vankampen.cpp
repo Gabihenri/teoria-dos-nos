@@ -17,7 +17,7 @@ bool member3(const Word&w,const vector<Word>&C,const unordered_set<string>&S,Wor
  }return false;
 }
 void emit(const Word&w){cout<<" "<<w.size();for(int x:w)cout<<" "<<x;}
-int main(){auto C=cells();if(C.size()!=1123){cerr<<"unexpected C size "<<C.size()<<"\\n";return 2;}unordered_set<string>S;for(auto&w:C)S.insert(key(w));if(S.size()!=C.size())return 3;
- int n;if(!(cin>>n))return 4;cout<<"META cells="<<C.size()<<" max_cell_length=16\\n";
- for(int i=0;i<n;i++){int p,idx,r,L;cin>>p>>idx>>r>>L;Word w(L);for(int&x:w)cin>>x;Word a,b,c;bool yes=member3(w,C,S,a,b,c);cout<<"TARGET "<<i<<" pattern="<<p<<" candidate="<<idx<<" missing_relator="<<r<<" result="<<(yes?1:0);if(yes){emit(a);emit(b);emit(c);if(red(red(a,b),c)!=w)return 5;}cout<<"\\n";}
+int main(){auto C=cells();if(C.size()!=1123){cerr<<"unexpected C size "<<C.size()<<"\n";return 2;}unordered_set<string>S;for(auto&w:C)S.insert(key(w));if(S.size()!=C.size())return 3;
+ int n;if(!(cin>>n))return 4;cout<<"META cells="<<C.size()<<" max_cell_length=16\n";
+ for(int i=0;i<n;i++){int p,idx,r,L;cin>>p>>idx>>r>>L;Word w(L);for(int&x:w)cin>>x;Word a,b,c;bool yes=member3(w,C,S,a,b,c);cout<<"TARGET "<<i<<" pattern="<<p<<" candidate="<<idx<<" missing_relator="<<r<<" result="<<(yes?1:0);if(yes){emit(a);emit(b);emit(c);if(red(red(a,b),c)!=w)return 5;}cout<<"\n";}
 }

@@ -143,7 +143,7 @@ def main():
         })
     assert all(x["homology_matches_expected_labels"] for x in results),[(x["boundary_component"],x["meridian_abelianization"],x["longitude_abelianization"]) for x in results]
     payload={
-      "stage":445,"status":"verified_single_global_marking_audit",
+      "stage":445,"status":"verified_single_global_marking_audit_with_positive_longitude_conjugacy",
       "fixed_marking":"component_markings['1']",
       "reason":"All three boundary tori belong to one compact core and must be compared under one fixed isomorphism to the Wirtinger presentation. Stage 439's per-component cyclic markings are retained as comparison data, not treated as one simultaneous marking.",
       "relator_lengths":[len(x) for x in rels],"dehn_rule_count":sum(map(len,rules.values())),

@@ -662,3 +662,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 - [Etapa 374 — Comparação das ações marcadas](diario_de_pesquisa/etapa-374-comparacao-acoes-marcadas-2026-12-15.md) — ação original em coordenadas de Wirtinger é o ciclo dos meridianos; a ação de Artin coincide em H1, mas não é a mesma nem conjugada internamente no grupo livre sob a identificação direta. Comparação no quociente permanece aberta.
 
 - [Etapa 375 — Comparação direta das apresentações de Wirtinger e de trança](diario_de_pesquisa/etapa-375-comparacao-apresentacoes-wirtinger-tranca-2026-12-15.md) — teste de conjugação cíclica dos relatores sob a identificação direta dos meridianos.
+
+- [Etapa 376 — Busca limitada de igualdade dos fechos normais](diario_de_pesquisa/etapa-376-busca-limitada-fechos-normais-2026-12-15.md) — teste exato bidirecional por até dois conjugados, com conjugadores de comprimento ≤1; resultados negativos não decidem igualdade.

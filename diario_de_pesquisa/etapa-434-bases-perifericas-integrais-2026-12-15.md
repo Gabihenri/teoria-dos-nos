@@ -32,3 +32,15 @@ Aguardando execução do verificador Stage 434. Nenhuma afirmação de igualdade
 - Workflow: `.github/workflows/borromean-stage434.yml`.
 
 **Classificação inicial:** prova algébrica da base meridiano–núcleo longitudinal, com sinal de interseção pendente.
+
+
+## Execução verificada
+
+- GitHub Actions run: [49530222372](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49530222372).
+- Job `verify-stage434`: **success**.
+- O primeiro run falhou por incompatibilidade de schema no acesso ao certificado da Etapa 431 (`map_checks` não existe nesse certificado). O verificador foi corrigido para ler `generator_image_multipliers` na estrutura efetivamente publicada e a execução seguinte passou.
+- Para os três componentes, a linha da aplicação tem gcd 1; o levantamento de Bézout mapeia ao gerador da imagem e o gerador Stage 432 mapeia a zero. Ambos são ciclos fechados no grafo de fronteira.
+- A matriz de relações da fonte tem apenas fatores de Smith não nulos iguais a 1, com posto (n_i-2); em conjunto com o gerador primitivo do núcleo, isso certifica (H_1(T_i;\mathbb Z)\cong\mathbb Z^2) e a base meridiano–núcleo longitudinal.
+- Correspondência: componente 1 ↔ (m_2) (sinal −1 relativamente à imagem escolhida); componente 2 ↔ (m_1) (sinal −1); componente 3 ↔ (m_3) (sinal +1).
+
+**Conclusão verificada:** em cada um dos três toros, o levantamento meridiano e a classe primitiva do núcleo formam uma base integral de (H_1(T_i;\mathbb Z)). O sinal da interseção algébrica ainda depende da orientação de superfície, não fixada nesta etapa. Isso é uma conclusão homológica; não estabelece igualdade de palavras periféricas não abelianas nem a normalização geométrica da longitude preferencial.

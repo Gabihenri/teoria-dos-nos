@@ -1,0 +1,33 @@
+name: Borromean Stage 371 equivariant crossing orbits
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage371_equivariant_mixed_crossing_orbits.py"
+      - "certificados/borromean_stage369_axis_crossing_lower_bound.json"
+      - "certificados/borromean_stage371_equivariant_mixed_crossing_orbits.json"
+      - ".github/workflows/borromean-stage371.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  verify-stage371:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Recompute orbit constraints
+        run: |
+          python scripts/borromean_stage371_equivariant_mixed_crossing_orbits.py
+          git diff --exit-code -- certificados/borromean_stage371_equivariant_mixed_crossing_orbits.json
+      - name: Preserve certificate
+        uses: actions/upload-artifact@v4
+        with:
+          name: borromean-stage371-certificate
+          path: certificados/borromean_stage371_equivariant_mixed_crossing_orbits.json
+          if-no-files-found: error

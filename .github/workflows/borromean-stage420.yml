@@ -1,4 +1,5 @@
 name: Borromean Stage 420 Simultaneous Conjugators Total Length Four
+# Exact bounded enumeration; certificate committed only after successful verification.
 concurrency:
   group: borromean-stage420-${{ github.ref }}
   cancel-in-progress: false

@@ -409,3 +409,6 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 
 
 - [Etapa 206 — Peso nove: auditoria combinatória e preparação do completamento — 14/12/2026](etapa-206-peso-nove-auditoria-combinatoria-preparacao-2026-12-14.md) — enumeração Lyndon e parâmetros exatos do completamento em peso nove.
+
+
+- [Etapa 207 — Peso nove: completamento modular exploratório e rede explícita — 14/12/2026](etapa-207-peso-nove-completamento-exploratorio-2026-12-14.md) — resultados exploratórios, limites e próximos certificados necessários.

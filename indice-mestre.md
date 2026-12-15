@@ -361,3 +361,6 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 
 
 - [Etapa 206 — Peso nove: auditoria combinatória e preparação do completamento](diario_de_pesquisa/etapa-206-peso-nove-auditoria-combinatoria-preparacao-2026-12-14.md) — Witt: dim L₉(3)=2184; 21324 multiplicadores bilaterais; 9841 coordenadas inferiores.
+
+
+- [Etapa 207 — Peso nove: completamento modular exploratório e rede explícita](diario_de_pesquisa/etapa-207-peso-nove-completamento-exploratorio-2026-12-14.md) — postos modulares e posto racional exato 1244 dos levantamentos explícitos; completude ainda em aberto.

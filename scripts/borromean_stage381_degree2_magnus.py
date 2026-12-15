@@ -17,7 +17,6 @@ def degree2(word,gens):
         old=linear[:]
         if e==1:
             for a in range(3): q[a][i]+=old[a]
-            q[i][i]+=1
             linear[i]+=1
         elif e==-1:
             for a in range(3): q[a][i]-=old[a]

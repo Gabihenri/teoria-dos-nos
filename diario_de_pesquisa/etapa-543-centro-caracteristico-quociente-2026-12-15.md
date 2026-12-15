@@ -140,4 +140,4 @@ Aplicar a redução ao centro para estudar a ação completa de automorfismos no
 
 ## Homologação
 
-Aguardar CI.
+CI aprovada na execução final `49617168508` (job `verify`, `success`). As primeiras execuções revelaram um erro de sintaxe no verificador e uma correção necessária na ordem do quociente trivial para \(\Delta=1\); ambos foram corrigidos antes da homologação final.

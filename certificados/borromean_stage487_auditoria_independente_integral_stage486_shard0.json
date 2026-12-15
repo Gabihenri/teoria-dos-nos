@@ -216,15 +216,15 @@
     "peak_live_states"
   ],
   "reconciliation": {
-    "authoritative_candidate_cut_comparisons": 116864,
     "corrected_from_independent_actions_artifact": true,
-    "disposition": "The two redundant top-level fields were erroneous metadata. The independent artifact and counts.candidate_cut_comparisons agree at 116864; the verifier source independently asserts candidate comparisons equal distinct cyclic rotations. The old 116684 and 180 fields are removed from this corrected certificate.",
-    "extracted_json_sha256": "e66834387ee980a2a1dfd63c11a537ce39807ee57e13b75bc98b7656fb58a44b",
     "independent_artifact_id": 16902335304,
-    "independent_artifact_zip_sha256": "057a4f556f8fe1381289dc75ffbd0e4c3909ba8a2259a757211813c4ee319b99",
     "independent_workflow_run_id": 49582020030,
-    "prior_baseline_root_cut_comparisons": 180,
-    "prior_redundant_top_level_value": 116684
+    "independent_artifact_zip_sha256": "057a4f556f8fe1381289dc75ffbd0e4c3909ba8a2259a757211813c4ee319b99",
+    "extracted_json_sha256": "e66834387ee980a2a1dfd63c11a537ce39807ee57e13b75bc98b7656fb58a44b",
+    "authoritative_total_comparisons": 116864,
+    "endpoint_candidate_cut_comparisons": 116684,
+    "baseline_root_cut_comparisons": 180,
+    "disposition": "Correction to the Stage 499 interpretation: the two top-level fields are a valid disjoint decomposition inherited from Stage486 instrumentation. Their sum is 116864, matching the independent verifier's combined counts.candidate_cut_comparisons and distinct_cyclic_rotations_profiled. The prior Stage499 statement that they were erroneous metadata was incorrect; the fields are restored and their semantics clarified."
   },
   "representative_sha256": "53286ccebfba80859ba4b4b3a65e9fddd5e8d1627c10708394c1ff68438d53e1",
   "source": {
@@ -242,5 +242,15 @@
   "status": "independent_full_reproduction_of_stage486_shard0_passed",
   "validation_note": "The verifier compares strict improvements using the four-component objective profile only; lexical word/shift data are deterministic tie-breakers and do not count as objective improvements.",
   "workflow": "https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49582020030",
-  "workflow_previous_attempt": "https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49581502779"
+  "workflow_previous_attempt": "https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49581502779",
+  "endpoint_candidate_cut_comparisons": 116684,
+  "baseline_root_cut_comparisons": 180,
+  "candidate_cut_comparisons": 116684,
+  "comparison_accounting": {
+    "endpoint_candidate_cut_comparisons": 116684,
+    "baseline_root_cut_comparisons": 180,
+    "total_comparisons_in_independent_reproduction": 116864,
+    "relation": "116684 + 180 = 116864",
+    "semantics": "The legacy top-level candidate_cut_comparisons field counts endpoint-candidate cyclic-cut comparisons only. baseline_root_cut_comparisons counts the eight root baselines. The independent verifier combines both counters in counts.candidate_cut_comparisons. These are disjoint contributions, not erroneous duplicate metadata."
+  }
 }

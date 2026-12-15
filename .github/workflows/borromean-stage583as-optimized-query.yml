@@ -1,0 +1,32 @@
+name: Borromean Stage 583-AS Optimized Full Index Query
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage583as_optimized_query.cpp"
+      - "scripts/borromean_stage583as_finalize.py"
+      - ".github/workflows/borromean-stage583as-optimized-query.yml"
+      - "stage583ae_targets.txt"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  query:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Compile optimized query
+        run: g++ -O3 -std=c++17 -Wall -Wextra -pedantic scripts/borromean_stage583as_optimized_query.cpp -o /tmp/stage583as
+      - name: Build full index and benchmark
+        run: /tmp/stage583as < stage583ae_targets.txt > stage583as_results.txt
+      - name: Validate certificate
+        run: python scripts/borromean_stage583as_finalize.py
+      - name: Upload optimized query certificate
+        uses: actions/upload-artifact@v4
+        with:
+          name: borromean-stage583as-optimized-full-index-query
+          path: certificados/borromean_stage583as_optimized_query.json
+          if-no-files-found: error

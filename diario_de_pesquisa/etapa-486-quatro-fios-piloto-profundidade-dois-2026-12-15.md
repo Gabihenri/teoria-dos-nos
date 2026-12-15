@@ -92,3 +92,18 @@ A leitura do script também estabelece limites adicionais para a interpretação
 4. O `exact_profile_dp_evaluations` conta chamadas `run_profile` não atendidas pelo cache, incluindo perfis-base; deve ser reconciliado com a contagem independente de classes cíclicas únicas e não deve ser confundido com cortes percorridos.
 
 Decisão operacional mantida: não cancelar, não duplicar e não ampliar para os 63 shards restantes. Após a conclusão, auditar o JSON, a saída do job quando disponível, o hash/partição das raízes, a BFS e as verificações algébricas; se logs continuarem indisponíveis, declarar explicitamente essa limitação. Branch `main` preservada.
+
+
+## Verificação matemática da lista de relatores — 15/12/2026
+
+Foi conferido o conjunto de movimentos implementado em `presentation_neighbors` contra a apresentação padrão de Artin de B_4:
+
+- cancelamento/inserção de `sigma_i^eps sigma_i^(-eps)` cobre as relações de inverso;
+- comutação de geradores adjacentes na palavra quando `|i-j|>1`, com sinais arbitrários, cobre as relações de comutação distante e suas inversas;
+- a substituição de triplas `sigma_i^eps sigma_(i+1)^eps sigma_i^eps` pela tripla alternada, para `eps=+1` e `eps=-1`, cobre a relação de Yang–Baxter e sua inversa (a relação negativa é a inversa da palavra relatora positiva).
+
+Assim, a função enumera as aplicações de um único relator/inverso da apresentação padrão, mais cancelamentos/inserções livres, em todos os contextos de palavra. A filtragem pela ação fiel de Artin remove candidatos que não representam o mesmo elemento. Isso sustenta a descrição de “vizinhança de profundidade finita na apresentação”, mas não significa que a BFS de profundidade 2 percorra a classe completa: sequências maiores que dois movimentos continuam fora do escopo.
+
+A consulta operacional mais recente ainda mostra run #49575343193 em `in_progress`, etapa de busca ativa, upload pendente e sem artefato. `updated_at` continua em 15:24:11Z; os logs do job seguem indisponíveis (`BlobNotFound`). Não foi obtida evidência nova de conclusão, falha ou travamento. Nenhum workflow adicional foi iniciado e `main` continua preservada.
+
+Esta verificação é uma revisão matemática do conjunto de relatores e do escopo de busca, não uma auditoria dos resultados numéricos do piloto.

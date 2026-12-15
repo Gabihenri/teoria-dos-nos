@@ -23,5 +23,7 @@ jobs:
           python-version: "3.12"
       - name: Recompute branch audit
         run: python scripts/borromean_stage496_experimental_branch_audit.py
+      - name: Require committed certificate
+        run: test -f certificados/borromean_stage496_experimental_branch_audit.json
       - name: Compare generated certificate
         run: git diff --exit-code -- certificados/borromean_stage496_experimental_branch_audit.json

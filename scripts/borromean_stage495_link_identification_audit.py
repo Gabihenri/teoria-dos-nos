@@ -109,3 +109,5 @@ if __name__ == "__main__":
     main()
 
 # CI rerun marker: verifier remains read-only and regenerates the committed certificate.
+
+# Trigger a clean CI comparison after canonical JSON serialization.

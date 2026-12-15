@@ -1,21 +1,120 @@
 {
-  "stage": 433,
-  "status": "verifier_published_execution_pending",
-  "verifier": "scripts/borromean_stage433_boundary_torus_meridian_matching.py",
+  "boundary_component_matches": [
+    {
+      "boundary_component": 1,
+      "image_generator_in_stage431_basis": [
+        -1,
+        1,
+        0
+      ],
+      "image_generator_in_wirtinger_meridian_basis": [
+        0,
+        -1,
+        0
+      ],
+      "matched_meridian": "m2",
+      "matching_is_exact_unit_multiple": true,
+      "orientation_sign": -1
+    },
+    {
+      "boundary_component": 2,
+      "image_generator_in_stage431_basis": [
+        1,
+        0,
+        0
+      ],
+      "image_generator_in_wirtinger_meridian_basis": [
+        -1,
+        0,
+        0
+      ],
+      "matched_meridian": "m1",
+      "matching_is_exact_unit_multiple": true,
+      "orientation_sign": -1
+    },
+    {
+      "boundary_component": 3,
+      "image_generator_in_stage431_basis": [
+        0,
+        0,
+        1
+      ],
+      "image_generator_in_wirtinger_meridian_basis": [
+        0,
+        0,
+        1
+      ],
+      "matched_meridian": "m3",
+      "matching_is_exact_unit_multiple": true,
+      "orientation_sign": 1
+    }
+  ],
+  "checks": {
+    "bijection_between_three_boundary_tori_and_three_meridians": true,
+    "each_boundary_image_is_exactly_one_meridian_line": true,
+    "meridian_basis_is_unimodular": true,
+    "three_based_loops_reconstructed": true
+  },
+  "interpretation": "The three combinatorial boundary tori are now matched algebraically to the three named Wirtinger meridian directions by an exact unimodular change of H1 coordinates. This identifies which boundary inclusion image line corresponds to each meridian.",
+  "limitations": [
+    "This is a chain-level/algebraic homology matching, not an ambient homeomorphism or isotopy.",
+    "The primitive kernel cycles from Stage 432 are therefore associated to the corresponding meridian lines, but a fully geometric based peripheral marking and an explicit diagram-to-triangulation isotopy remain unconstructed.",
+    "No claim beyond the marked Wirtinger presentation is made about geometric paths between basepoints."
+  ],
+  "meridian_basis_determinant": 1,
+  "semisimplicial_generator_h1_coordinates": {
+    "g665": [
+      -1,
+      0,
+      0
+    ],
+    "g668": [
+      0,
+      0,
+      -1
+    ],
+    "g68": [
+      -2,
+      1,
+      0
+    ]
+  },
   "source_certificates": [
     "certificados/borromean_semisimplicial_pi1_presentation.json",
     "certificados/borromean_stage329_explicit_wirtinger_isomorphism.json",
     "certificados/borromean_stage431_integral_boundary_h1_maps.json"
   ],
-  "method": "Reconstruct based loops g68, g665, g668 from the pi1 spanning tree, compute their exact H1(M;Z) coordinates in the Stage 431 basis, transport to m1,m2,m3 using the Stage 329 Nielsen isomorphism, and compare boundary image generators with meridian directions.",
-  "claims_pending_execution": [
-    "The meridian coordinate matrix is unimodular.",
-    "Each of the three boundary image lines equals exactly one of the three Wirtinger meridian lines up to sign.",
-    "The matching is bijective."
+  "stage": 433,
+  "status": "verified_boundary_tori_matched_to_wirtinger_meridian_lines",
+  "wirtinger_meridian_columns_in_stage431_basis": {
+    "m1": [
+      -1,
+      0,
+      0
+    ],
+    "m2": [
+      1,
+      -1,
+      0
+    ],
+    "m3": [
+      0,
+      0,
+      1
+    ]
+  },
+  "workflow_run": 49529664209,
+  "job_id": 152490357428,
+  "workflow_url": "https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49529664209",
+  "conclusions": [
+    "The three semisimplicial generators were reconstructed as based loops and mapped exactly into H1(core;Z).",
+    "The Wirtinger meridian coordinate matrix has determinant +1, so it is an integral basis of H1(core;Z).",
+    "Boundary component 1 has image -[m2]; boundary component 2 has image -[m1]; boundary component 3 has image +[m3].",
+    "This gives a bijective homological matching between all three combinatorial boundary tori and the three named Wirtinger meridian directions."
   ],
-  "limitations": [
-    "This is a homological marking and does not construct an ambient homeomorphism or isotopy.",
-    "A geometric based peripheral transport remains a separate question."
-  ],
-  "workflow_run": "not_observed"
+  "limits": [
+    "The sign of each kernel generator relative to a positively oriented preferred longitude is not determined by this H1 matching; that requires a compatible orientation/intersection convention on each boundary torus.",
+    "The matching is homological and based on the certified algebraic Nielsen isomorphism; it does not construct an ambient homeomorphism or isotopy.",
+    "The full nonabelian based peripheral conjugacy for components 2 and 3 remains unverified."
+  ]
 }

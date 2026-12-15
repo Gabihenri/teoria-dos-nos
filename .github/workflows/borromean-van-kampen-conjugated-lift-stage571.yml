@@ -1,0 +1,42 @@
+name: Borromean Bounded Van Kampen Lift Stage 571
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_van_kampen_conjugated_lift_stage571.py"
+      - ".github/workflows/borromean-van-kampen-conjugated-lift-stage571.yml"
+      - "certificados/borromean_van_kampen_conjugated_lift_stage571.json"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run bounded van Kampen search
+        run: python scripts/borromean_van_kampen_conjugated_lift_stage571.py
+      - name: Validate generated certificate
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          c=json.loads(Path("certificados/borromean_van_kampen_conjugated_lift_stage571.json").read_text())
+          s=c["summary"]
+          q=c["search"]
+          assert c["stage"]==571
+          assert q["maximum_generator_conjugator_length"]==2
+          assert q["normal_closure_factorization_maximum_cells"]==2
+          assert q["normal_closure_cell_conjugator_maximum_length"]==2
+          assert q["total_candidate_maps_tested"]==3*37**3
+          assert s["candidate_maps_tested"]==3*37**3
+          assert 0 <= s["candidates_passing_forward_and_inverse_bounded_van_kampen_test"]
+          assert s["h1_action_independent_of_generator_conjugators"] is True
+          print("Stage 571 bounded van Kampen certificate: PASS")
+          PY
+          git diff --exit-code -- certificados/borromean_van_kampen_conjugated_lift_stage571.json

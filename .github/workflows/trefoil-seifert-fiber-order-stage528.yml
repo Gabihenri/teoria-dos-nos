@@ -1,0 +1,23 @@
+name: Trefoil Seifert Fiber Order Stage 528
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/trefoil_seifert_fiber_order_stage528.py"
+      - ".github/workflows/trefoil-seifert-fiber-order-stage528.yml"
+      - "diario_de_pesquisa/etapa-528-extensao-central-seifert-2026-12-15.md"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify Seifert and central extension orders
+        run: python scripts/trefoil_seifert_fiber_order_stage528.py

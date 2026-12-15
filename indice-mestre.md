@@ -947,3 +947,6 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 
 
 - [Etapa 570 — busca limitada de levantamentos não-monomiais conjugados](diario_de_pesquisa/etapa-570-busca-limitada-levantamentos-nao-monomiais-2026-12-15.md) — 151.959 mapas conjugados testados com conjugadores reduzidos de comprimento até 2; nenhum passou o teste estrito dos três relatores e da aplicação inversa. Resultado limitado, sem alegação de obstrução geral; CI corrigida aprovada (run 49631662674).
+
+
+- [Etapa 571 — busca de fecho normal por certificados limitados de van Kampen](diario_de_pesquisa/etapa-571-busca-fecho-normal-van-kampen-2026-12-15.md) — substitui o teste estrito por produtos exatos de até dois conjugados de relatores; 49.279 palavras de fecho normal pré-computadas e 151.959 mapas testados, sem candidato que passe também no inverso. Resultado limitado, não é obstrução geral; CI aprovada (run 49632216201).

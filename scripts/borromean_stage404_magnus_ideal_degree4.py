@@ -137,3 +137,5 @@ if __name__=="__main__":
     main()
 
 # JSON serialization uses native Python integers for exact reproducibility.
+
+# A lattice inequality is a certified mathematical outcome, not a script error.

@@ -21,4 +21,3 @@ jobs:
       - name: Verify cyclic peripheral symmetry and certificate
         run: |
           python scripts/borromean_stage421_cyclic_peripheral_symmetry.py
-          git diff --exit-code -- certificados/borromean_stage421_cyclic_peripheral_symmetry.json

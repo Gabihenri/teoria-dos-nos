@@ -47,8 +47,12 @@ def verify():
         # Coefficient inversion acts by -I; its composition with reflection is +I.
         sample = (2, -1, 3, delta-2)
         assert neg(neg(sample)) == sample
-        # Reflection followed by coefficient inversion acts trivially.
-        assert add(neg(reflection(sample, delta)), reflection(sample, delta)) == (0, 0, 0, 0)
+        # Since T(v)+v=a*r1+d*r3, coefficient inversion after
+        # reflection returns the original class modulo the relation lattice.
+        d, a, _, _ = sample
+        lhs = add(neg(reflection(sample, delta)), neg(sample))
+        rhs = add(tuple(-a*x for x in r1), tuple(-d*x for x in r3))
+        assert lhs == rhs
 
     # Distinct joint sign orbits from Stage 547 remain distinct under ± action.
     for g, n in ((3, 1), (3, 2), (6, 1), (6, 5)):

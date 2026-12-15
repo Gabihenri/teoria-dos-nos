@@ -104,3 +104,7 @@ A homologia não determina o grupo fundamental nem o tipo isotópico do enlace. 
 - CI: .github/workflows/borromean-stage365.yml
 
 **Classificação:** sequência de cinco termos e índice três calculados exatamente; consistência homológica do número de ligação confirmada; tipo completo do enlace permanece em aberto.
+
+## Verificação CI
+
+A CI dedicada concluiu com `success`: [execução 49501143935](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49501143935). O certificado confirma a sequência exata, a matriz de inclusão \(\mathrm{diag}(1,3)\), fatores invariantes de Smith \([1,3]\) e índice três.

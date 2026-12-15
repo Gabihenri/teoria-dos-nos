@@ -21,3 +21,5 @@ jobs:
       - run: python scripts/borromean_stage391_two_sided_magnus_ideal.py
 
 # Final run verifies the checked-in certificate against exact recomputation.
+
+# Confirm final main HEAD after all stage artifacts and indexes.

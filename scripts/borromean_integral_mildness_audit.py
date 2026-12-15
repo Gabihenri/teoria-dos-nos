@@ -12,6 +12,12 @@ This script does not pretend to test infinitely many primes computationally.
 from fractions import Fraction
 from itertools import product
 
+ORDER = {"z": 0, "y": 1, "x": 2}
+
+
+def lex_key(word):
+    return tuple(ORDER[c] for c in word)
+
 
 def mobius(n):
     x, prime_count, d = n, 0, 2
@@ -43,9 +49,9 @@ def verify_anick_certificate():
     for name, poly in expansions.items():
         assert len(poly) == 4
         assert all(c in (-1, 1) for c in poly.values())
-        assert leaders[name] in poly
-        assert abs(poly[leaders[name]]) == 1
-        assert all(w <= leaders[name] for w in poly)
+        leader = leaders[name]
+        assert abs(poly[leader]) == 1
+        assert all(lex_key(w) <= lex_key(leader) for w in poly)
     words = tuple(leaders.values())
     assert len(set(words)) == 2
     for a, b in product(words, repeat=2):
@@ -54,7 +60,7 @@ def verify_anick_certificate():
         for j, b in enumerate(words):
             if i != j:
                 assert a not in b and b not in a
-    return expansions, leaders
+    return leaders
 
 
 def hilbert_pbw(max_degree=9):
@@ -80,7 +86,7 @@ def hilbert_pbw(max_degree=9):
 
 
 def main():
-    expansions, leaders = verify_anick_certificate()
+    leaders = verify_anick_certificate()
     h, c, phi = hilbert_pbw(9)
     expected = {1: 3, 2: 3, 3: 6, 4: 12, 5: 30,
                 6: 65, 7: 162, 8: 381, 9: 940}

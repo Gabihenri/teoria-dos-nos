@@ -102,7 +102,7 @@ def main():
         ],
         "verifier": "scripts/borromean_stage349_mod3_H1_kernel_abelianization.py"
     }
-    OUT.write_text(json.dumps(payload, indent=2) + "\\n", encoding="utf-8")
+    OUT.write_text(json.dumps(payload, indent=2) + "\n", encoding="utf-8")
     print("dim_F3(K_ab/3K_ab) =", n)
     print("rank(F-I) =", rank_D, "; rank(norm) =", rank_N)
     print("dim H^1(C3, K_ab/3K_ab) =", h1_dimension)

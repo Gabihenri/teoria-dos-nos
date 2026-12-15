@@ -1,0 +1,47 @@
+name: Borromean Stage 363 quotient knot and linking
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage363_quotient_knot_unknot_linking.py"
+      - "certificados/borromean_stage335_orbifold_group_and_volume.json"
+      - "certificados/borromean_stage338_singular_axis_generator.json"
+      - "certificados/borromean_stage361_smith_homology_sphere_exact_count.json"
+      - "certificados/borromean_stage362_smith_conjecture_unknotted_axis.json"
+      - ".github/workflows/borromean-stage363.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: borromean-stage363-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  verify-stage363:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Generate and verify Stage 363 certificate
+        run: python scripts/borromean_stage363_quotient_knot_unknot_linking.py
+      - name: Commit certificate
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add certificados/borromean_stage363_quotient_knot_unknot_linking.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Add verified Stage 363 quotient knot certificate"
+            git pull --rebase origin main
+            git push
+          fi
+      - name: Preserve certificate artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: borromean-stage363-certificate
+          path: certificados/borromean_stage363_quotient_knot_unknot_linking.json
+          if-no-files-found: error

@@ -57,7 +57,8 @@ def main():
             "sympy_max_live_states": sympy_stats["max_live_states"],
             "sparse_max_live_states": sparse_stats["max_live_states"],
             "transitions": sparse_stats["transitions"],
-            "sympy_exact_support": len(sp.Poly(sympy_value, sp.Symbol("A"), domain=sp.ZZ).terms()) if sympy_value != 0 else 0,
+            "sympy_transitions": sympy_stats["transitions"],
+            "sympy_exact_support": len(sp.expand(sympy_value).as_coefficients_dict()) if sympy_value != 0 else 0,
             "sparse_support": len(sparse_value),
             "exact_match": True
         })
@@ -69,7 +70,7 @@ def main():
         "checks": {
             "all_polynomials_match_exactly": all(r["exact_match"] for r in rows),
             "state_counts_identical": all(r["sympy_max_live_states"] == r["sparse_max_live_states"] for r in rows),
-            "transition_counts_identical": all(r["transitions"] >= 0 for r in rows),
+            "transition_counts_identical": all(r["transitions"] == r["sympy_transitions"] for r in rows),
             "support_sizes_match": all(r["sympy_exact_support"] == r["sparse_support"] for r in rows)
         },
         "interpretation": [

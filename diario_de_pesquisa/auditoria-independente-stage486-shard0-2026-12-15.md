@@ -505,3 +505,35 @@ Este teste usa apenas o componente combinatório (L), não recalcula (T,S,B), e 
 ### Consequência de pesquisa
 
 A tentativa mais imediata de reduzir (L) — conjugação muito curta seguida de corte cíclico otimizado — não funciona para esta testemunha. O próximo experimento útil deve explorar reescritas internas por comutação distante e Yang–Baxter, ou conjugadores mais longos, mas com poda e certificação de equivalência para evitar explosão combinatória.
+
+
+## 22. Stage489 — busca local de reescritas internas, profundidade 2
+
+Foi ampliada a busca de estados para além das rotações e conjugadores curtos. A partir da palavra testemunha de quatro fios com 16 letras, foi executada BFS pelas relações da apresentação de Artin em contextos arbitrários:
+- cancelamento livre de pares inversos adjacentes;
+- inserção livre de pares inversos em qualquer lacuna, quando respeitado o teto de comprimento 18;
+- comutação de geradores distantes, com sinais arbitrários;
+- relação de Yang–Baxter positiva e sua inversa.
+
+A busca foi limitada a profundidade 2. Resultado:
+- 90 palavras novas na camada 1;
+- 363 palavras novas na camada 2;
+- 454 palavras distintas incluindo a raiz;
+- 896 arestas dirigidas geradas;
+- histograma de comprimentos: 4 palavras de comprimento 14, 82 de comprimento 16 e 368 de comprimento 18.
+
+Para cada uma das 454 palavras, foram avaliados todos os cortes cíclicos. Total: 7992 cortes. A propagação independente dos conjuntos de estados encontrou pico 14 em **todos os cortes de todas as palavras**. Não houve sequer um corte com pico 13.
+
+A equivalência foi verificada calculando a ação de Artin em (F_4): todas as 454 palavras produziram exatamente a mesma automorfia que a palavra-base. Assim, o resultado não depende apenas da confiança informal nas regras de reescrita.
+
+### Conclusão autorizada
+
+Na vizinhança de apresentação de profundidade 2, com teto intermediário de 18 letras, centrada nesta testemunha de 16 letras, a minimização sobre cortes cíclicos não reduz (L): o máximo de estados vivos permanece 14 em todos os 7992 cortes avaliados.
+
+Esse resultado é mais forte que o teste isolado de conjugadores curtos, mas permanece finito. Não cobre profundidade maior, teto de comprimento maior, todos os conjugados ou movimentos de Markov. Também avalia somente (L), não os três componentes algébricos (T,S,B).
+
+### Reprodutibilidade
+
+- Script: `scripts/borromean_stage489_local_rewrite_state_peak.py`
+- Certificado: `certificados/borromean_stage489_local_rewrite_state_peak.json`
+- O script implementa a propagação de conectividade e a ação fiel de Artin sem importar os módulos anteriores de DP/Artin.

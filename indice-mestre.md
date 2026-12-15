@@ -274,3 +274,6 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 
 
 - [Etapa 177 — Enlaces Brunnianos e invariante triplo de Milnor](diario_de_pesquisa/etapa-177-brunnianos-invariante-triplo-milnor-2026-12-14.md) — introduz a ligação coletiva dos borromeanos e a interpretação geométrica de \(\bar\mu(123)\) por interseções triplas.
+
+
+- [Etapa 178 — Definição algébrica dos invariantes de Milnor e expansão de Magnus](diario_de_pesquisa/etapa-178-definicao-algebrica-milnor-magnus-2026-12-14.md) — define grupo, meridianos, longitudes, série central inferior e expansão de Magnus; calcula o termo de grau dois dos borromeanos.

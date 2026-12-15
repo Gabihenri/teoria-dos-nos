@@ -322,3 +322,6 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 
 
 - [Etapa 177 — Enlaces Brunnianos e invariante triplo de Milnor — 14/12/2026](etapa-177-brunnianos-invariante-triplo-milnor-2026-12-14.md) — estuda os borromeanos, o invariante triplo e a diferença entre isotopia ambiente e homotopia de enlace.
+
+
+- [Etapa 178 — Definição algébrica dos invariantes de Milnor e expansão de Magnus — 14/12/2026](etapa-178-definicao-algebrica-milnor-magnus-2026-12-14.md) — constrói a definição algébrica e registra o cálculo do comutador no grau dois, com as ressalvas de basamento e convenção.

@@ -1,0 +1,47 @@
+name: Borromean Stage 360 Smith bound
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage360_smith_bound_singular_components.py"
+      - "certificados/borromean_stage333_equivariant_triangulation_existence.json"
+      - "certificados/borromean_stage334_fixed_geodesic_locus.json"
+      - "certificados/borromean_stage336_orbifold_homology_and_singular_meridians.json"
+      - "certificados/borromean_stage338_singular_axis_generator.json"
+      - ".github/workflows/borromean-stage360.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: borromean-stage360-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  verify-stage360:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Generate and verify Stage 360 certificate
+        run: python scripts/borromean_stage360_smith_bound_singular_components.py
+      - name: Commit certificate
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add certificados/borromean_stage360_smith_bound_singular_components.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Add verified Stage 360 Smith bound certificate"
+            git pull --rebase origin main
+            git push
+          fi
+      - name: Preserve certificate artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: borromean-stage360-certificate
+          path: certificados/borromean_stage360_smith_bound_singular_components.json
+          if-no-files-found: error

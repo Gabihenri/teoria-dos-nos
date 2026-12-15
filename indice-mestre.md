@@ -448,3 +448,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 - [Etapa 247 — Auditoria visual das ocorrências Δᵢʲ na cúspide da strand — 15/12/2026](diario_de_pesquisa/etapa-247-auditoria-visual-ocorrencias-triangulos-strand-2026-12-15.md) — inspeciona a Figura 2.3(b) em página completa; confirma a necessidade de transcrever posição, cantos, lados e orientação antes de identificar v=1,2,3.
 
 - [Etapa 248 — Errata na rotulagem da última linha da Tabela 2.2 — 15/12/2026](diario_de_pesquisa/etapa-248-errata-rotulagem-tabela-22-2026-12-15.md) — identifica duplicação impressa de Δ₄¹ na linha t=7; normaliza como Δ₄² apenas pelo confronto com a Figura 2.3(b), corrigindo a justificativa da Etapa 245.
+
+- [Etapa 249 — Contagem espacial dos rótulos triangulares na Figura 2.3(b) — 15/12/2026](diario_de_pesquisa/etapa-249-contagem-espacial-rotulos-triangulares-figura-23b-2026-12-15.md) — confirma 24 regiões e três ocorrências por rótulo de tetraedro; ainda falta identificar cada ocorrência com v=1,2,3.

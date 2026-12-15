@@ -1,0 +1,15 @@
+{
+  "stage":504,
+  "status":"cross_certificate_synthesis_passed",
+  "inputs":{"multivariable_alexander":455,"milnor_indeterminacy":367,"borromean_identification_and_mu123":497,"classical_jones_comparison":503},
+  "borromean_signature":{"components":3,"pairwise_linking_numbers":[0,0,0],"absolute_mu123":1,"mu123_indeterminacy_gcd":0,"multivariable_alexander_up_to_laurent_unit":"(x-1)(y-1)(z-1)","jones_q":"-q**3 + 3*q**2 - 2*q + 4 - 2/q + 3/q**2 - 1/q**3"},
+  "three_component_unlink_signature":{"components":3,"pairwise_linking_numbers":[0,0,0],"jones_q":"q + 2 + 1/q"},
+  "conclusions":["Pairwise linking numbers do not distinguish the Borromean rings from the three-component unlink.","The integer-valued triple Milnor invariant distinguishes the Borromean sublink from the unlink when the recorded orientation and meridian convention are fixed.","The Jones polynomial also distinguishes these two examples.","The multivariable Alexander calculation supplies an additional algebraic signature, with its Laurent-unit normalization caveat retained.","The classical closed-link Milnor invariant involving the axis has indeterminacy one in the audited triples; no integer lift is inferred."],
+  "checks":{"alexander_certificate_is_exact":true,"axis_triples_have_unit_indeterminacy":true,"borromean_and_unlink3_have_same_pairwise_linkings":true,"borromean_and_unlink3_jones_differ":true,"borromean_has_three_components":true,"borromean_jones_matches_stage502":true,"borromean_multivariable_alexander_matches_certified_gcd":true,"borromean_pairwise_linkings_vanish":true,"jones_not_claimed_complete":true,"milnor_mu123_is_unit":true,"mu123_has_zero_classical_indeterminacy":true},
+  "limitations":["This is a consistency synthesis of prior certificates, not a new computation of Alexander, Jones, or Milnor invariants.","The Alexander polynomial is stated only up to Laurent monomial units under the convention in Stage 455.","The sign of mu123 follows the orientations and basing convention recorded in Stage 497.","No integer-valued Milnor invariant involving the auxiliary axis is claimed.","No invariant listed is asserted to be complete."],
+  "verifier":"scripts/borromean_stage504_cross_invariant_synthesis.py",
+  "ci_run":49600162678,
+  "ci_artifact_id":16909195877,
+  "ci_artifact_zip_sha256":"f21d04b802bd4d0c6d5aa56c41b720a591e595c8206abc398e5fbb48e9563cb3",
+  "ci_certificate_json_sha256":"e9467816c81043316ae180ad277cc626754df1ab26306c00c2bb13ee929bbc3"
+}

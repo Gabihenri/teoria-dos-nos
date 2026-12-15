@@ -1,0 +1,186 @@
+{
+  "stage": 309,
+  "date": "2026-12-15",
+  "status": "basepoint_local_enrichment_stabilizers_computed",
+  "group": {
+    "type": "D8",
+    "order": 8,
+    "conjugators_r_to_r_inverse": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ]
+  },
+  "basepoint": 0,
+  "incident_cells": {
+    "incident_edges": [
+      "e02",
+      "e03",
+      "e05",
+      "e06",
+      "e20",
+      "e21"
+    ],
+    "incident_sectors": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        1
+      ],
+      [
+        3,
+        3
+      ]
+    ],
+    "complete_flags_count": 12
+  },
+  "stabilizers": {
+    "point": [
+      0,
+      3
+    ],
+    "point_plus_each_incident_edge": [
+      {
+        "edge": "e02",
+        "stabilizer": [
+          0
+        ]
+      },
+      {
+        "edge": "e03",
+        "stabilizer": [
+          0
+        ]
+      },
+      {
+        "edge": "e05",
+        "stabilizer": [
+          0
+        ]
+      },
+      {
+        "edge": "e06",
+        "stabilizer": [
+          0
+        ]
+      },
+      {
+        "edge": "e20",
+        "stabilizer": [
+          0
+        ]
+      },
+      {
+        "edge": "e21",
+        "stabilizer": [
+          0
+        ]
+      }
+    ],
+    "point_plus_each_incident_sector": [
+      {
+        "triangle": [
+          0,
+          1
+        ],
+        "stabilizer": [
+          0
+        ]
+      },
+      {
+        "triangle": [
+          0,
+          2
+        ],
+        "stabilizer": [
+          0
+        ]
+      },
+      {
+        "triangle": [
+          1,
+          1
+        ],
+        "stabilizer": [
+          0
+        ]
+      },
+      {
+        "triangle": [
+          2,
+          3
+        ],
+        "stabilizer": [
+          0
+        ]
+      },
+      {
+        "triangle": [
+          3,
+          1
+        ],
+        "stabilizer": [
+          0
+        ]
+      },
+      {
+        "triangle": [
+          3,
+          3
+        ],
+        "stabilizer": [
+          0
+        ]
+      }
+    ],
+    "all_12_point_edge_triangle_flags_have_trivial_stabilizer": true
+  },
+  "peripheral_homology_action": {
+    "ordered_basis_fixed_indices": [
+      0,
+      1,
+      6,
+      7
+    ],
+    "point_stabilizer_intersect_ordered_basis_fixed": [
+      0
+    ],
+    "remaining_conjugators_after_point_and_ordered_basis": [],
+    "note": "The intersection result is a computation within the D8 action on the triangulated cusp; the ordered basis remains the combinatorially certified (mu_s,lambda_s)."
+  },
+  "conclusions": {
+    "point_alone_leaves_conjugator_3": true,
+    "adjoining_any_one_incident_edge_eliminates_all_nonidentity_stabilizers": true,
+    "adjoining_any_one_incident_sector_eliminates_all_nonidentity_stabilizers": true,
+    "complete_flag_eliminates_all_nonidentity_stabilizers": true,
+    "point_plus_ordered_peripheral_basis_eliminates_conjugators": true,
+    "this_does_not_supply_marked_path_to_wirtinger_basepoint": true,
+    "no_meridian_name_identification_is_inferred": true
+  },
+  "limits": [
+    "All stabilizers refer only to the finite simplicial D8 action on the triangulated strand-cusp surface.",
+    "An incident edge or sector is combinatorial local data, not a path in the link complement.",
+    "The ordered cycles (mu_s,lambda_s) are the previously certified combinatorial peripheral basis; no identification with named Wirtinger meridians is made.",
+    "No marked ambient isotopy or hyperbolic-isometry realization is asserted."
+  ],
+  "verifier": "scripts/borromean_semisimplicial_basepoint_local_enrichment.py",
+  "workflow_run": "https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49476766235"
+}

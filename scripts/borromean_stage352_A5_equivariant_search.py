@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Stage 352: exhaustive A5 search with inner order-three equivariance.
 
+Final deterministic CI regeneration includes the twisted H1 certificate.
+
 Enumerates all maps from the three ambient generators to A5, tests the
 presentation relators, and tests equivariance for every order-three tau in
 A5. For every accepted pair, computes the image of K from the nine

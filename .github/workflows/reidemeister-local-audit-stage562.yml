@@ -1,0 +1,27 @@
+name: Reidemeister Local Certificate Audit Stage 562
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/reidemeister_stage511.py"
+      - "scripts/reidemeister_local_audit_stage562.py"
+      - ".github/workflows/reidemeister-local-audit-stage562.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Independent audit
+        working-directory: scripts
+        run: python reidemeister_local_audit_stage562.py
+      - name: Corrected Stage 511 verifier
+        working-directory: scripts
+        run: python reidemeister_stage511.py

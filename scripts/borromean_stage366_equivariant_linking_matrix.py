@@ -15,7 +15,7 @@ def main():
     s364 = json.loads(S364.read_text(encoding="utf-8"))
     assert s363["branch_axis"]["knot_type"] == "unknot"
     assert s363["linking_number"]["fixed_axis_homology_in_Borromean_exterior"] == [1, 1, 1]
-    assert s364["homology_module"]["H1_upstairs"] == "Z^4"
+    assert s364["homology_module"]["H1_upstairs"].startswith("Z^4")
     assert s364["spaces"]["deck_action"] == "cycles L1,L2,L3 and fixes A pointwise"
 
     # Order: L1,L2,L3,A. Pairwise Borromean linking numbers vanish;

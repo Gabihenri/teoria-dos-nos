@@ -170,11 +170,11 @@ def main():
         },
         "paths": {"direct_tetrahedra": direct_tets, "alternate_tetrahedra": alt_tets},
         "filling_2_chain": [
-            {"simplex": [list(cell) for cell in face], "coefficient": coefficient}
+            {"simplex": [list(cell) for cell in groups[face][0]], "coefficient": coefficient}
             for face, coefficient in sorted(filling.items(), key=lambda item: repr(item[0]))
         ],
         "difference_1_chain": [
-            {"simplex": [list(cell) for cell in edge], "coefficient": coefficient}
+            {"simplex": [list(cell) for cell in groups[edge][0]], "coefficient": coefficient}
             for edge, coefficient in sorted(difference.items(), key=lambda item: repr(item[0]))
         ],
         "interpretation": "An explicit integral 2-chain in the finite semisimplicial chain complex has the path-difference cycle as its boundary. This certifies null-homology in the model, not null-homotopy in pi1.",

@@ -94,11 +94,15 @@ def main():
         d1=[]
         for e in es:
             flag=groups[e][0]
-            d1.append({vindex[root_of[flag[:i]+flag[i+1:]]]:((-1)**i) for i in range(2)})
+            col=defaultdict(int)
+            for i in range(2):col[vindex[root_of[flag[:i]+flag[i+1:]]]]+=(-1)**i
+            d1.append({k:v for k,v in col.items() if v})
         d2=[]
         for f in fs:
             flag=groups[f][0]
-            d2.append({eindex[root_of[flag[:i]+flag[i+1:]]]:((-1)**i) for i in range(3)})
+            col=defaultdict(int)
+            for i in range(3):col[eindex[root_of[flag[:i]+flag[i+1:]]]]+=(-1)**i
+            d2.append({k:v for k,v in col.items() if v})
         ranks={}
         betti={}
         for p in (2,3,1000003):

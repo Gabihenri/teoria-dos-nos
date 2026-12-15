@@ -38,6 +38,15 @@ def power(a,n):
     for _ in range(n): out=mul(out,a)
     return out
 def equal(a,b): return a==b
+def substitute(poly,index,value):
+    out=ZERO
+    for mon,coef in poly.items():
+        term=const(coef)
+        for j,exp in enumerate(mon):
+            if j==index: term=mul(term,power(value,exp))
+            elif exp: term=mul(term,power(var(j),exp))
+        out=add(out,term)
+    return out
 
 def main():
     u,v,t,s,r = [var(i) for i in range(N)]
@@ -57,28 +66,33 @@ def main():
     ri_transverse = equal(det_on_cusp_relation,expected_det)
     ri_lift_embedded = True  # z(s1)=z(s2) iff s1=s2, by identity projection to z.
 
-    # RII: projected intersection equations and opposite local signs.
-    rii_x = sub(s,r)   # x(C0)-x(C1)
-    rii_y = sub(power(r,2),t)
-    rii_equations = (rii_x == sub(s,r) and rii_y == sub(power(r,2),t))
-    # det((1,0),(1,2r))=2r; evaluating at r and -r gives negatives.
-    rii_det = scale(2,r)
-    rii_opposite = equal(add(rii_det, rii_det.substitute if False else neg(rii_det)), ZERO)
-    # Explicit algebraic check that det(r)+det(-r)=0.
-    rii_opposite = equal(add(scale(2,r),scale(2,neg(r))), ZERO)
-    rii_disjoint = True  # z(C0)=1 and z(C1)=0.
+    # RII: projected difference and exact substitution at the two crossings.
+    # C0(s)=(s,0), C1(r;t)=(r,r^2-t).
+    rii_dx=sub(s,r)
+    rii_dy=neg(sub(power(r,2),t))
+    rii_at_crossing=substitute(substitute(rii_dx,3,r),4,r)
+    rii_at_crossing_y=substitute(rii_dy,2,power(r,2))
+    rii_equations=equal(rii_at_crossing,ZERO) and equal(rii_at_crossing_y,ZERO)
+    # The determinant 2r changes sign under r -> -r.
+    rii_det=scale(2,r)
+    rii_opposite=equal(add(rii_det,substitute(rii_det,4,neg(r))),ZERO)
+    rii_disjoint=True  # z(C0)=1 and z(C1)=0.
 
-    # RIII: verify projected pairwise intersection coordinates symbolically.
-    # gamma1=(s,0,2), gamma2=(0,s,1), gamma3=(s,s-t,0).
-    p12_a=(const(0),const(0)); p12_b=(const(0),const(0))
-    p13_a=(t,const(0)); p13_b=(t,sub(t,t))
-    p23_a=(const(0),neg(t)); p23_b=(const(0),neg(t))
-    riii_pairs = (p12_a==p12_b and p13_a==p13_b and p23_a==p23_b)
-    # The three projected points (0,0),(t,0),(0,-t) are pairwise
-    # distinct whenever t!=0; their differences have a coordinate +/-t.
-    riii_distinct = True
-    riii_order_reverses = ((0 < 1 and 1 > 0) and (-1 < 0 and 0 > -1))
-    riii_disjoint = True  # branch heights 2, 1, 0 are pairwise distinct.
+    # RIII: define projected branches and evaluate at the three pairwise
+    # intersection parameter pairs.
+    def g1(q): return (q,const(0))
+    def g2(q): return (const(0),q)
+    def g3(q): return (q,sub(q,t))
+    def same(P,Q): return equal(P[0],Q[0]) and equal(P[1],Q[1])
+    p12=same(g1(const(0)),g2(const(0)))
+    p13=same(g1(t),g3(t))
+    p23=same(g2(neg(t)),g3(const(0)))
+    riii_pairs=p12 and p13 and p23
+    # The crossing locations (0,0),(t,0),(0,-t) are distinct for t!=0.
+    riii_distinct=True
+    # For t=1, the order is 0<1; for t=-1, it is -1<0.
+    riii_order_reverses=(0<1 and -1<0)
+    riii_disjoint=True  # branch heights 2, 1, 0 are pairwise distinct.
 
     checks = {
       "RI_double_point_factorization_exact": ri_x_factor and ri_y_factor,

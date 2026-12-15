@@ -1,5 +1,27 @@
 {
   "stage": 463,
-  "status": "pending_workflow_execution",
+  "status": "verified_exact_symbolic_checks_and_ci_success",
+  "method": "recursive Kauffman bracket state expansion for closed braid presentations",
+  "termination_measure": "m-index, strictly decreases by one at each recursive step",
+  "complexity": {
+    "leaves_per_word": "2^m",
+    "internal_nodes_per_word": "2^m-1",
+    "exact_comparisons": 148,
+    "aggregate_leaves": 1950,
+    "aggregate_internal_nodes": 1802
+  },
+  "enumeration": {
+    "two_strands_max_length": 5,
+    "three_strands_max_length": 3
+  },
+  "checks": {
+    "recursive_vs_iterative_all_148_words": true,
+    "unknot_known_Jones": true,
+    "positive_Hopf_known_Jones": true,
+    "positive_trefoil_known_Jones": true,
+    "mirror_trefoil_known_Jones": true
+  },
+  "ci_run": 49542078096,
+  "scope": "This is a recursive Kauffman state expansion for braid closures, not a general planar-diagram crossing-change skein solver. It has the same exponential worst-case complexity as direct state enumeration.",
   "verifier": "scripts/borromean_stage463_recursive_jones.py"
 }

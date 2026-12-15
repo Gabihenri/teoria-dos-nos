@@ -1,0 +1,28 @@
+name: Borromean Stage 453 Diagrammatic Examples
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage453_diagrammatic_examples.py"
+      - ".github/workflows/borromean-stage453.yml"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  verify-stage453:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify diagrammatic examples
+        run: python scripts/borromean_stage453_diagrammatic_examples.py
+      - name: Commit generated certificate
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add certificados/borromean_stage453_diagrammatic_examples.json
+          git diff --cached --quiet || git commit -m "Add Stage 453 diagrammatic example certificate"
+          git push

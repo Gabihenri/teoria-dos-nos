@@ -623,4 +623,4 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 
 - [Etapa 355 — Busca de Van Kampen com raio de conjugação 3](diario_de_pesquisa/etapa-355-busca-van-kampen-raio-3-2026-12-15.md) — enumeração de 5.527 conjugadores e 88.432 conjugados assinados; teste exaustivo até dois fatores.
 
-- [Etapa 356 — Busca exaustiva de preimagens curtas do cociclo de A5](diario_de_pesquisa/etapa-356-busca-preimagens-curtas-A5-2026-12-15.md) — 94.0? palavras até comprimento 4; 1.545 preimagens e análise das normas.
+- [Etapa 356 — Busca exaustiva de preimagens curtas do cociclo de A5](diario_de_pesquisa/etapa-356-busca-preimagens-curtas-A5-2026-12-15.md) — 93.961 palavras até comprimento 4; 1.545 preimagens e análise das normas.

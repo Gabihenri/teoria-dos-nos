@@ -54,12 +54,29 @@ Isso é uma conjugação simultânea do par periférico, não duas buscas indepe
 ## Resultado
 A elevação meridiana da fronteira 1 continha exatamente o cisalhamento (+\lambda_2). Multiplicar pela longitude baseada remove esse termo e recupera o meridiano padrão (m_2), com um certificado de clausura normal que usa apenas uma célula correspondente a (R_2).
 
-## Verificação
-Aguardando CI. O script verifica as igualdades livres, reconstrói (R_2) a partir da apresentação Stage329 e confere as duas identidades simultâneas com o mesmo (q).
+## Verificação e resultados
+- CI aprovada: [run 49535798532](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49535798532), job `verify-stage448` (ID `152511632748`).
+- O mesmo conjugador (q=\lambda_2^{-1}m_2^{-1}=\mu_b^{-1}) alinha simultaneamente o meridiano normalizado e a longitude:
+  [
+  \mu_{\mathrm{norm}}=q m_2 q^{-1},\qquad
+  \lambda_b=q\lambda_2^{-1}q^{-1}.
+  ]
+- A relação (R_2=\lambda_2^{-1}m_2\lambda_2m_2^{-1}) fornece o certificado de uma célula:
+  [
+  \mu_{\mathrm{norm}}=R_2m_2,\qquad
+  qm_2q^{-1}m_2^{-1}=R_2.
+  ]
+- O comutador baseado não é reduzido livremente a vazio; o script verifica a identidade exata
+  [
+  [\mu_b,\lambda_b]
+  =(\lambda_2^{-1}m_2^{-1})R_2^{-1}
+  (\lambda_2^{-1}m_2^{-1})^{-1}.
+  ]
+  Portanto ele é trivial no grupo apresentado por um certificado explícito de uma célula, sem usar o redutor de Dehn.
 
 ## Limites
 - A normalização simultânea foi concluída apenas para a fronteira 1.
 - A identificação é algébrica na apresentação de Wirtinger; não constrói homeomorfismo ambiente nem isotopia com o diagrama.
 - As fronteiras 2 e 3 ainda exigem normalizações e certificados simultâneos equivalentes.
 
-**Status:** aguardando CI.
+**Status:** verificado.

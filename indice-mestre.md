@@ -1,4 +1,4 @@
-- [Etapa 514 — grupos fundamentais: Hopf e unlink](diario_de_pesquisa/etapa-514-grupo-fundamental-hopf-2026-12-15.md) — π₁(Hopf)=ℤ² e π₁(unlink₂)=F₂; CI aguardando.
+- [Etapa 514 — grupos fundamentais: Hopf e unlink](diario_de_pesquisa/etapa-514-grupo-fundamental-hopf-2026-12-15.md) — π₁(Hopf)=ℤ² e π₁(unlink₂)=F₂; CI aprovada (run 49607089478).
 - [Etapa 513 — enlace de Hopf](diario_de_pesquisa/etapa-513-enlace-hopf-2026-12-15.md) — fecho de σ₁², linking +1, Alexander multivariável 1 e Jones −q¹ᐟ²−q⁵ᐟ²; CI aprovada (run 49606837485).
 - [Etapa 512 — o nó trivial (unknot)](diario_de_pesquisa/etapa-512-no-trivial-2026-12-15.md) — diagrama mínimo e torção removível por RI; casos-base de Alexander e Jones verificados; CI aprovada (run 49606427621).
 - [Etapa 511 — movimentos de Reidemeister I, II e III](diario_de_pesquisa/etapa-511-movimentos-reidemeister-2026-12-15.md) — diagramas vetoriais e verificação exata das identidades locais de Wirtinger/Artin; CI aprovada (run 49606188989).

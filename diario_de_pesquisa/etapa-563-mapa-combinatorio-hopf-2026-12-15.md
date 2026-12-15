@@ -102,4 +102,4 @@ Etapa 564: generalizar o esquema para diagramas com componentes sem cruzamentos 
 
 ## Homologação
 
-Pendente da CI da Etapa 563.
+CI aprovada: execução `49628076493`, job `verify` concluído com `success`. O log confirmou os oito darts, quatro arestas, quatro faces, característica de Euler 2, gênero zero e duas componentes orientadas em pares reversos.

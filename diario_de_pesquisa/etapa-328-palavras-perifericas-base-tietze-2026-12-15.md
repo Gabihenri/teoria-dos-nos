@@ -31,7 +31,14 @@ g_{68}^{-1}g_{665}g_{668}g_{665}^{-1}g_{68}g_{668}^{-1}.
 }
 ]
 
-O comprimento livre é 6. A expressão foi verificada exatamente após a expansão de todas as 670 substituições. Não se afirma que essa palavra seja um comutador simples; a fatoração registrada no certificado apenas agrupa os fatores sem alterar a palavra.
+O comprimento livre é 6. A expressão foi verificada exatamente após a expansão de todas as 670 substituições. Ela admite a fatoração exata como comutador:
+
+\[
+\lambda_s=[g_{68}^{-1}g_{665},g_{668}],
+\qquad [a,b]=aba^{-1}b^{-1}.
+\]
+
+A identidade é livre: tomando \(a=g_{68}^{-1}g_{665}\) e \(b=g_{668}\), a expansão reproduz exatamente as seis letras.
 
 A CI [49484488754](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49484488754) concluiu com sucesso.
 

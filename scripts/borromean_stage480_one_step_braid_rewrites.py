@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Stage 480: one-step rewrites with exact cyclic-profile memoization."""
 from __future__ import annotations
+import argparse
 import itertools
 import json
 from pathlib import Path
@@ -110,10 +111,19 @@ def canonical_conjugators(strands, maximum=4):
 
 
 def main():
+    parser = argparse.ArgumentParser(description="Run Stage 480 for all widths or one selected strand count.")
+    parser.add_argument("--strands", type=int, choices=(2, 3, 4),
+                        help="run only this strand count; omit for the complete three-width search")
+    args = parser.parse_args()
     source = json.loads(SOURCE.read_text())
+    selected_cases = [w for w in source["cases"]
+                      if args.strands is None or int(w["strands"]) == args.strands]
+    if not selected_cases:
+        raise SystemExit(f"No source case found for strands={args.strands}")
     results = []
-    for witness in source["cases"]:
+    for witness in selected_cases:
         strands = int(witness["strands"])
+        print(f"START strands={strands}", flush=True)
         base = tuple((int(g), int(s)) for g, s in witness["best_word"])
         raw, representatives = canonical_conjugators(strands, 4)
         elements_improved = 0
@@ -127,7 +137,10 @@ def main():
         cyclic_cache = {}
         cache_hits = 0
         cache_misses = 0
-        for canonical in representatives:
+        for index, canonical in enumerate(representatives, start=1):
+            if index == 1 or index % 25 == 0 or index == len(representatives):
+                print(f"PROGRESS strands={strands} representatives={index}/{len(representatives)} "
+                      f"rewrites={total_rewrites} profile_evaluations={profile_evaluations}", flush=True)
             before = len(cyclic_cache)
             canonical_best, _, evaluations = profile_best(strands, base, canonical, base_polynomial, cyclic_cache)
             cache_misses += len(cyclic_cache) - before
@@ -178,6 +191,7 @@ def main():
         })
     payload = {
         "stage": 480,
+        "selected_strands": args.strands,
         "status": "one_step_braid_relation_rewrite_comparison_passed",
         "method": "For each shortlex representative of a braid element in the length-four ball, generate all one-step far-commutation and positive/negative Yang-Baxter rewrites, plus one adjacent inverse-pair insertion at any gap. Retain only exact same-element rewrites under the faithful Artin action; compare all cyclic cuts and verify the closure bracket exactly. Cache complete cut-profile sets by the lexicographically canonical cyclic rotation, so cyclically equivalent words reuse exact DP results.",
         "rewrite_families": [
@@ -188,6 +202,7 @@ def main():
         ],
         "objective_order": ["peak_total_support_terms", "peak_support_per_state", "peak_coefficient_bits", "peak_live_states", "shorter_word", "shorter_conjugator", "lexicographic_tiebreak"],
         "checks": {
+            "all_selected_widths_tested": len(results) == len(selected_cases),
             "all_three_widths_tested": len(results) == len(source["cases"]),
             "all_exact_artin_equalities_verified": all(x["all_rewrites_checked_by_exact_artin_action"] for x in results),
             "all_closure_brackets_exactly_preserved": all(x["all_closure_brackets_exactly_preserved"] for x in results),
@@ -209,11 +224,12 @@ def main():
         "verifier": "scripts/borromean_stage480_one_step_braid_rewrites.py"
     }
     assert all(payload["checks"].values()), payload["checks"]
-    out = ROOT / "certificados/borromean_stage480_one_step_braid_rewrites.json"
+    suffix = f"_n{args.strands}" if args.strands is not None else ""
+    out = ROOT / f"certificados/borromean_stage480_one_step_braid_rewrites{suffix}.json"
     out.write_text(json.dumps(payload, indent=2, ensure_ascii=False, sort_keys=True) + "\n")
     for item in results:
         print(f"n={item['strands']} elements={item['distinct_braid_elements']} rewrites={item['one_step_equivalent_rewrites_generated']} rewrite_cuts={item['one_step_rewrite_cuts_tested']} improved={item['elements_improved_by_one_step_rewrite']} canonical={item['global_best_over_canonical_representatives']['objective']} one_step={item['global_best_after_one_step_rewrites']['objective']}")
-    print("Stage 480: PASS")
+    print(f"Stage 480: PASS ({len(results)} width(s)); certificate={out.name}", flush=True)
 
 
 if __name__ == "__main__":

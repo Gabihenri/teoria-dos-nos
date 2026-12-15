@@ -194,6 +194,8 @@
     "This does not close full braid-word equivalence classes, solve braid conjugacy, include Markov moves, or prove global optimality."
   ],
   "independent_verifier_source": "scripts/borromean_stage487_independent_stage486_shard0_audit.py",
-  "independent_verifier_commit": "b59802297104c519860e5ec57c9fea073acbd2f6",
-  "workflow": "https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49581502779"
+  "independent_verifier_commit": "ffb876a94639a9607523b614338d026989d24473",
+  "workflow": "https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49582020030",
+  "workflow_previous_attempt": "https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49581502779",
+  "validation_note": "The verifier compares strict improvements using the four-component objective profile only; lexical word/shift data are deterministic tie-breakers and do not count as objective improvements."
 }

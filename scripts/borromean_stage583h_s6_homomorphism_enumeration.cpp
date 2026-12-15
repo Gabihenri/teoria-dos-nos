@@ -13,11 +13,11 @@ int main(int argc,char**argv){
     vector<unsigned short> iv(N);
     for(int i=0;i<N;i++){
         Perm q{};
-        for(int k=0;k<N;k++)q[p[i][k]]=k;
+        for(int k=0;k<6;k++)q[p[i][k]]=k;
         iv[i]=id[q];
         for(int j=0;j<N;j++){
             Perm r{};
-            for(int k=0;k<N;k++)r[k]=p[i][p[j][k]];
+            for(int k=0;k<6;k++)r[k]=p[i][p[j][k]];
             mul[i][j]=id[r];
         }
     }

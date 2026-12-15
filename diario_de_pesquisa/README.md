@@ -1,4 +1,4 @@
-- [Etapa 503 — comparação de invariantes clássicos em exemplos-padrão](etapa-503-comparacao-invariantes-classicos-2026-12-15.md) — comparação exata de Jones, componentes e números de ligação em seis exemplos clássicos.
+- [Etapa 503 — comparação de invariantes clássicos em exemplos-padrão](etapa-503-comparacao-invariantes-classicos-2026-12-15.md) — comparação exata de Jones, componentes e números de ligação em seis exemplos clássicos; CI aprovada (run 49599543376).
 - [Etapa 502 — cálculo exato do polinômio de Jones do enlace de Borromeu](etapa-502-polinomio-jones-borromeano-2026-12-15.md) — auditoria por soma de estados e comparação exata.
 - [Etapa 501 — lote piloto dos shards 2–5](etapa-501-lote-piloto-shards-2-5-2026-12-15.md) — reexecução limitada com identidade dos shards pré-fixada e artefatos por job.
 - [Etapa 500 — planejamento de capacidade dos 64 shards](etapa-500-plano-capacidade-shards-2026-12-15.md) — partição determinística, hashes por shard e estimativa de recursos; lote piloto proposto: shards 2–5.

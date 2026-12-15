@@ -96,13 +96,14 @@ jobs:
           python scripts/borromean_stage331_mostow_prasad_realization.py
           python scripts/borromean_stage332_order_three_geometric_symmetry.py
           python scripts/borromean_stage333_equivariant_triangulation_existence.py
+          python scripts/borromean_stage334_fixed_geodesic_locus.py
 
       - name: Commit Stage 317 integral filling certificate
         if: success()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add certificados/borromean_stage317_explicit_filling_chain.json certificados/borromean_stage318_tietze_loop_reduction.json certificados/borromean_stage319_S3_nontriviality_witness.json certificados/borromean_stage320_peripheral_S3_images.json certificados/borromean_stage321_wirtinger_S3_compatibility.json certificados/borromean_stage322_longitude_commutator_audit.json certificados/borromean_stage323_preferred_longitude_orientation.json certificados/borromean_stage324_peripheral_automorphism_orientation.json certificados/borromean_stage325_peripheral_cup_pairing.json certificados/borromean_stage326_ambient_to_cusp_orientation.json certificados/borromean_stage327_boundary_orientation_longitude_sign.json certificados/borromean_stage328_peripheral_words_tietze_coordinates.json certificados/borromean_stage329_explicit_wirtinger_isomorphism.json certificados/borromean_stage330_cyclic_peripheral_markings.json certificados/borromean_stage331_mostow_prasad_realization.json certificados/borromean_stage332_order_three_geometric_symmetry.json certificados/borromean_stage333_equivariant_triangulation_existence.json
+          git add certificados/borromean_stage317_explicit_filling_chain.json certificados/borromean_stage318_tietze_loop_reduction.json certificados/borromean_stage319_S3_nontriviality_witness.json certificados/borromean_stage320_peripheral_S3_images.json certificados/borromean_stage321_wirtinger_S3_compatibility.json certificados/borromean_stage322_longitude_commutator_audit.json certificados/borromean_stage323_preferred_longitude_orientation.json certificados/borromean_stage324_peripheral_automorphism_orientation.json certificados/borromean_stage325_peripheral_cup_pairing.json certificados/borromean_stage326_ambient_to_cusp_orientation.json certificados/borromean_stage327_boundary_orientation_longitude_sign.json certificados/borromean_stage328_peripheral_words_tietze_coordinates.json certificados/borromean_stage329_explicit_wirtinger_isomorphism.json certificados/borromean_stage330_cyclic_peripheral_markings.json certificados/borromean_stage331_mostow_prasad_realization.json certificados/borromean_stage332_order_three_geometric_symmetry.json certificados/borromean_stage333_equivariant_triangulation_existence.json certificados/borromean_stage334_fixed_geodesic_locus.json
           if git diff --cached --quiet; then
             echo "Certificate unchanged; no commit required."
           else

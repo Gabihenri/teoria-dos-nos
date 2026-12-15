@@ -1,3 +1,4 @@
+// Stage 583-AX: expanded deterministic coverage over D2 for every first cell.
 #include <algorithm>
 #include <array>
 #include <chrono>

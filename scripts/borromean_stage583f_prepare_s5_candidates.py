@@ -61,3 +61,5 @@ def main():
     print(f"Prepared {total} candidates; three relator images per candidate.")
 
 if __name__=="__main__": main()
+
+# Trigger the Stage 583-F finite-quotient workflow on main.

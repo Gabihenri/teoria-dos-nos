@@ -40,3 +40,20 @@ A busca desta etapa é uma heurística de otimização de apresentações, não 
 ## Consequência para a próxima etapa
 
 Após homologar a CI, a continuação mais informativa não é aumentar cegamente o limite de comprimento. A próxima investigação deve comparar a busca bruta com uma representação normal de tranças (por exemplo, Garside/Birman–Ko–Lee), deduplicar conjugadores como elementos do grupo e medir quantas avaliações distintas realmente permanecem. Uma eventual extensão Markov deve ser tratada separadamente, incluindo os efeitos da mudança do número de fios.
+
+
+## Resultado homologado
+
+**CI:** PASS — [workflow 49546602900](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49546602900), job 152549591590.
+
+| Fios | Palavras conjugadoras | Apresentações/cortes avaliados | Melhor objetivo | Conjugador | Corte |
+|---:|---:|---:|---|---|---:|
+| 2 | 31 | 1.188 | [11, 10, 1, 2] | identidade | 5 |
+| 3 | 341 | 10.688 | [59, 17, 9, 5] | identidade | 13 |
+| 4 | 1.555 | 36.700 | [66, 7, 5, 14] | identidade | 11 |
+
+Em todos os casos, a igualdade exata do colchete do fecho foi verificada para cada conjugador. O melhor resultado permanece o conjugador identidade, com os mesmos cortes e vetores de custo da Etapa 475. Portanto, nenhum conjugador de comprimento até quatro melhorou o melhor corte cíclico da palavra original nos três testemunhos.
+
+Certificado: [borromean_stage476_length_four_conjugation_optimizer.json](../certificados/borromean_stage476_length_four_conjugation_optimizer.json).
+
+**Conclusão delimitada:** resultado exaustivo apenas no conjunto finito de palavras conjugadoras de comprimento até quatro nos geradores padrão. Não é mínimo global na classe de conjugação nem na classe de Markov.

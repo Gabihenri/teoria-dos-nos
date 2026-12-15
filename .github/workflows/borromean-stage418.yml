@@ -1,0 +1,36 @@
+name: Borromean Stage 418 Radius Three Single Conjugator Search
+concurrency:
+  group: borromean-stage418-${{ github.ref }}
+  cancel-in-progress: false
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage418_radius_three_single_conjugator_search.py"
+      - "certificados/borromean_stage329_explicit_wirtinger_isomorphism.json"
+      - ".github/workflows/borromean-stage418.yml"
+permissions:
+  contents: write
+jobs:
+  verify-stage418:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run exact bounded search
+        run: python scripts/borromean_stage418_radius_three_single_conjugator_search.py
+      - name: Publish certificate
+        run: |
+          git reset --hard HEAD
+          git pull --rebase origin main
+          python scripts/borromean_stage418_radius_three_single_conjugator_search.py
+          git add certificados/borromean_stage418_radius_three_single_conjugator_search.json
+          if ! git diff --cached --quiet; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Add Stage 418 radius-three conjugator certificate"
+            git push
+          fi

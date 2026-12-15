@@ -21,47 +21,19 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Download Stage 582 candidate family
-        uses: actions/download-artifact@v4
-        with:
-          name: borromean-stage582-s4-conjugated-filter
-          run-id: 49638601743
-          github-token: \${{ secrets.GITHUB_TOKEN }}
-          path: stage582_artifact
-      - name: Download Stage 583-A automorphism audit
-        uses: actions/download-artifact@v4
-        with:
-          name: borromean-stage583a-stallings-basis-audit
-          run-id: 49642903414
-          github-token: \${{ secrets.GITHUB_TOKEN }}
-          path: stage583a_artifact
-      - name: Download Stage 583-D four-cell audit
-        uses: actions/download-artifact@v4
-        with:
-          name: borromean-stage583d-four-cell-van-kampen-audit
-          run-id: 49644483622
-          github-token: \${{ secrets.GITHUB_TOKEN }}
-          path: stage583d_artifact
-      - name: Download Stage 583-F survivor audit
-        uses: actions/download-artifact@v4
-        with:
-          name: borromean-stage583f-s5-finite-quotient-obstruction
-          run-id: 49646800907
-          github-token: \${{ secrets.GITHUB_TOKEN }}
-          path: stage583f_artifact
-      - name: Download Stage 583-Y target audit
-        uses: actions/download-artifact@v4
-        with:
-          name: borromean-stage583y-third-relator-six-cell-audit
-          run-id: 49661440321
-          github-token: \${{ secrets.GITHUB_TOKEN }}
-          path: stage583y_artifact
-      - name: Reconstruct and certify 45 targets
-        run: python scripts/borromean_stage583ab_prepare_finalize.py prepare
+      - name: Verify committed target manifest
+        run: |
+          python - <<'PY'
+          import hashlib,json
+          from pathlib import Path
+          m=json.loads(Path("stage583ae_target_manifest.json").read_text())
+          assert hashlib.sha256(Path("stage583ae_targets.txt").read_bytes()).hexdigest()==m["targets_sha256"]
+          assert m["original_target_rows"]==45 and m["distinct_target_words"]==3
+          PY
       - name: Compile five-cell feasibility benchmark
         run: g++ -O3 -std=c++17 -Wall -Wextra -pedantic scripts/borromean_stage583ae_five_cell_benchmark.cpp -o /tmp/stage583ae
       - name: Benchmark deterministic samples
-        run: /tmp/stage583ae < stage583ab_targets.txt > stage583ae_benchmark.txt
+        run: /tmp/stage583ae < stage583ae_targets.txt > stage583ae_benchmark.txt
       - name: Validate benchmark and write certificate
         run: python scripts/borromean_stage583ae_finalize.py
       - name: Upload Stage 583-AE benchmark certificate

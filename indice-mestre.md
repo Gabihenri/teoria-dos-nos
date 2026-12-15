@@ -10,6 +10,8 @@
 
 ## Seções do repositório
 
+- [Etapa 454 — sinais orientados nos movimentos de Reidemeister](diario_de_pesquisa/etapa-454-sinais-orientados-reidemeister-2026-12-15.md) — convenção ε=sgn det(v_sup,v_inf); determinantes exatos para RI, RII e RIII; oposição dos sinais em RII e preservação em RIII; verificador e certificado.
+
 - [Etapa 453 — exemplos diagramáticos: nó trivial e enlace de Hopf](diario_de_pesquisa/etapa-453-exemplos-diagramaticos-unknot-hopf-2026-12-15.md) — sequência explícita RI⁻¹ para o diagrama com uma volta; fecho de σ₁² com código orientado de dois cruzamentos positivos; lk=1 distingue Hopf do unlink. Verificador e certificado próprios.
 
 - [Etapa 452 — modelos paramétricos locais dos movimentos de Reidemeister](diario_de_pesquisa/etapa-452-modelos-parametricos-locais-reidemeister-2026-12-15.md) — unifica modelos explícitos para RI, RII e RIII; auditoria por identidades polinomiais exatas aprovada (run 49537823111; nove checagens passaram).

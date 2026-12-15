@@ -1,0 +1,24 @@
+name: Hopf Fundamental Group Stage 514
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/hopf_group_stage514.py"
+      - "diagramas/hopf-group-comparison.svg"
+      - ".github/workflows/hopf-group-stage514.yml"
+      - "diario_de_pesquisa/etapa-514-grupo-fundamental-hopf-2026-12-15.md"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify presentations and witnesses
+        run: python scripts/hopf_group_stage514.py

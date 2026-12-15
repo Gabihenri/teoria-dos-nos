@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="470" viewBox="0 0 1100 470" role="img" aria-labelledby="title desc">
+<title id="title">Enlace de Hopf positivo</title>
+<desc id="desc">Diagrama esquemático del fecho da trança positiva de dois fios sigma um ao quadrado, formando duas componentes com número de ligação mais um.</desc>
+<style>
+.panel{fill:#f8fafc;stroke:#cbd5e1;stroke-width:2}.line{fill:none;stroke:#172033;stroke-width:6;stroke-linecap:round;stroke-linejoin:round}.gap{fill:none;stroke:white;stroke-width:13;stroke-linecap:round}.head{font:bold 24px sans-serif;fill:#172033}.label{font:18px sans-serif;fill:#475467}
+</style>
+<rect width="1100" height="470" fill="white"/>
+<text x="550" y="42" text-anchor="middle" class="head">Enlace de Hopf positivo — fecho de σ₁²</text>
+<rect x="35" y="70" width="1030" height="345" rx="18" class="panel"/>
+<!-- two closed components represented by interlaced lobes -->
+<path class="line" d="M250 235 C250 120 410 105 520 185 C590 235 590 305 520 345 C420 405 250 350 250 235"/>
+<path class="line" d="M850 235 C850 350 690 365 580 285 C510 235 510 165 580 125 C680 65 850 120 850 235"/>
+<!-- over-under gaps at the two crossings -->
+<path class="gap" d="M520 185 C545 205 555 225 555 245"/>
+<path class="line" d="M520 185 C545 205 555 225 555 245"/>
+<path class="gap" d="M580 285 C555 265 545 245 545 225"/>
+<path class="line" d="M580 285 C555 265 545 245 545 225"/>
+<text x="550" y="448" text-anchor="middle" class="label">Duas componentes • dois cruzamentos positivos • lk(K₁,K₂)=+1</text>
+</svg>

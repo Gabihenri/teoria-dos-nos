@@ -24,3 +24,14 @@ A amostra é finita e depende da semente e do protocolo. Ela serve para encontra
 Examinar os casos extremos, ampliar prefixos de validação e tentar construir palavras adversariais que maximizem suporte ou crescimento dos coeficientes sob largura fixa.
 
 **Status:** aguardando CI.
+
+
+## Resultados homologados — CI 49544182179
+
+A amostra fixa completou 24 palavras e todas as verificações de prefixo coincidiram exatamente com a DP SymPy.
+
+- Maior suporte por estado: 15 termos, em uma palavra de 3 fios e 24 cruzamentos.
+- Maior coeficiente absoluto: 122 (7 bits), no mesmo caso.
+- Maior número de estados vivos: 14, em uma palavra de 4 fios e 12 cruzamentos.
+
+A amostra aleatória encontrou crescimento de suporte e de coeficientes maior que o das famílias determinísticas da Etapa 468. Isso demonstra que os padrões anteriores não podem ser generalizados sem hipóteses adicionais. Ainda não é uma cota de pior caso.

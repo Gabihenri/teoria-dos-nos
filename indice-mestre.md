@@ -434,3 +434,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 - [Etapa 240 — Valências do link e restrição das identificações geométricas — 15/12/2026](diario_de_pesquisa/etapa-240-valencias-link-restricoes-identificacoes-geometricas-2026-12-15.md) — perfil de valências (12,12,12,12,16,16,32,32); restringe candidatos sem atribuir rótulos ainda.
 
 - [Etapa 241 — Auditoria dos rótulos triangulares da cúspide da strand — 15/12/2026](diario_de_pesquisa/etapa-241-auditoria-rotulos-triangulares-cuspide-strand-2026-12-15.md) — confirma que a Figura 2.3(b) colore os 24 triângulos por tetraedro, mas não distingue os três índices locais de cada tetraedro; edge-paths μ,λ permanecem pendentes.
+
+- [Etapa 242 — Leitura geométrica da Figura 2.3(b) e distinção entre direções e ciclos — 15/12/2026](diario_de_pesquisa/etapa-242-leitura-geometrica-figura-23b-direcoes-ciclos-2026-12-15.md) — confirma rótulos triangulares, vértices geométricos e direções μ,λ; esclarece que as setas não são edge-paths, que seguem pendentes.

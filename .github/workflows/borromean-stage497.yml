@@ -1,0 +1,27 @@
+name: Borromean Stage 497 Braid Identification
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage497_borromean_braid_identification.py"
+      - "certificados/borromean_stage497_borromean_braid_identification.json"
+      - ".github/workflows/borromean-stage497.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: stage497-borromean-braid-identification
+  cancel-in-progress: true
+jobs:
+  verify-stage497:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Recompute braid closure and Magnus checks
+        run: python scripts/borromean_stage497_borromean_braid_identification.py
+      - name: Compare generated certificate
+        run: git diff --exit-code -- certificados/borromean_stage497_borromean_braid_identification.json

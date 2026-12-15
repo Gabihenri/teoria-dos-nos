@@ -1,0 +1,25 @@
+name: Borromean Stage 449 Simultaneous Peripheral Normalization Boundary 3
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage449_simultaneous_peripheral_normalization_boundary3.py"
+      - "certificados/borromean_stage329_explicit_wirtinger_isomorphism.json"
+      - "certificados/borromean_stage443_peripheral_commutator_identities.json"
+      - "certificados/borromean_stage445_common_marking_peripheral_audit.json"
+      - "certificados/borromean_stage447_homological_meridian_shear_audit.json"
+      - ".github/workflows/borromean-stage449.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify-stage449:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify boundary 3 simultaneous peripheral normalization
+        run: python scripts/borromean_stage449_simultaneous_peripheral_normalization_boundary3.py

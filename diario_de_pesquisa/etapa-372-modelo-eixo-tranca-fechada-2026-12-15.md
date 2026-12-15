@@ -91,3 +91,7 @@ com a extensão geométrica não preenchida que precisamos recuperar. A identifi
 - Workflow: `.github/workflows/borromean-stage372.yml`
 
 **Classificação:** modelo candidato rigoroso para o eixo com dados homológicos corretos, sustentado pela identificação publicada do fecho Borromeano; identificação com o eixo fixo geométrico original ainda não demonstrada.
+
+## Verificação CI
+
+A execução [49503871960](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49503871960) terminou com `success`. O script rastreou a permutação das cordas, os seis cruzamentos assinados, os três números de ligação nulos e a simetria cíclica combinatória; o certificado JSON foi reproduzido sem diferenças.

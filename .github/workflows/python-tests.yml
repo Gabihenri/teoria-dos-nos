@@ -42,6 +42,7 @@ jobs:
           python scripts/borromean_component_label_symmetry.py
           python scripts/borromean_meilhan_crossing_incidence.py
           python scripts/borromean_meilhan_gauss_word.py
+          python scripts/borromean_meilhan_rotation_system.py
           python scripts/borromean_strand_cusp_edge_orbits.py
           python scripts/borromean_strand_cusp_subdivision_map.py
           python scripts/borromean_global_extension_system.py

@@ -31,6 +31,10 @@ def gcd_list(vals):
     g=0
     for x in vals:g=math.gcd(g,abs(x))
     return g
+def det3(A):
+    return (A[0][0]*(A[1][1]*A[2][2]-A[1][2]*A[2][1])
+            -A[0][1]*(A[1][0]*A[2][2]-A[1][2]*A[2][0])
+            +A[0][2]*(A[1][0]*A[2][1]-A[1][1]*A[2][0]))
 def analyze(relators,gens):
     details={}; rows=[]
     for name,word in relators.items():
@@ -45,7 +49,7 @@ def analyze(relators,gens):
                     minors.append(det2(rows[i],rows[j],a,b))
     normal=[1,-1,1]
     orthogonal=all(sum(x*y for x,y in zip(row,normal))==0 for row in rows)
-    return {"details":details,"matrix":rows,"rank_over_Q":2 if gcd_list(minors)!=0 else 0,
+    return {"details":details,"matrix":rows,"rank_over_Q":3 if len(rows)==3 and det3(rows)!=0 else (2 if gcd_list(minors)!=0 else 1 if any(any(row) for row in rows) else 0),
       "gcd_of_all_2x2_minors":gcd_list(minors),"primitive_rank_two_lattice":gcd_list(minors)==1,
       "common_primitive_normal_vector":normal,"all_rows_orthogonal_to_normal":orthogonal}
 def main():

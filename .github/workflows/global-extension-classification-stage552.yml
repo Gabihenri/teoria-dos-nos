@@ -7,6 +7,7 @@ on:
       - ".github/workflows/global-extension-classification-stage552.yml"
       - "diario_de_pesquisa/etapa-552-sintese-classificacao-extensoes-centrais-2026-12-15.md"
   workflow_dispatch:
+# Stage 552 arithmetic verifier; rerun on corrected script revision.
 permissions:
   contents: read
 jobs:

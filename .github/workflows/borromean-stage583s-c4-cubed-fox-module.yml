@@ -1,0 +1,49 @@
+name: Borromean Stage 583-S C4 Cubed Fox Module Test
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage583s_c4_cubed_fox_module.py"
+      - ".github/workflows/borromean-stage583s-c4-cubed-fox-module.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Download Stage 582 candidate archive
+        uses: actions/download-artifact@v4
+        with:
+          name: borromean-stage582-s4-conjugated-filter
+          run-id: 49638601743
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: stage582_artifact
+      - name: Download Stage 583-F survivor certificate
+        uses: actions/download-artifact@v4
+        with:
+          name: borromean-stage583f-s5-finite-quotient-obstruction
+          run-id: 49646800907
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: stage583f_artifact
+      - name: Reconstruct the exact candidate input
+        run: |
+          cp scripts/borromean_stage583q_prepare_candidates.py /tmp/prepare.py
+          sed 's/stage583q_inputs.txt/stage583s_inputs.txt/' /tmp/prepare.py > scripts/borromean_stage583s_prepare_candidates.py
+          python scripts/borromean_stage583s_prepare_candidates.py
+      - name: Test C4 cubed Fox module with independent elimination
+        run: python scripts/borromean_stage583s_c4_cubed_fox_module.py
+      - name: Upload Stage 583-S certificate
+        uses: actions/upload-artifact@v4
+        with:
+          name: borromean-stage583s-c4-cubed-fox-module
+          path: certificados/borromean_stage583s_c4_cubed_fox_module.json
+          if-no-files-found: error

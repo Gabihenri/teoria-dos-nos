@@ -1,0 +1,139 @@
+{
+  "stage": 354,
+  "status": "no_van_kampen_certificate_within_expanded_bounds",
+  "target_norm_word": [
+    [
+      "s5",
+      1
+    ],
+    [
+      "s3",
+      1
+    ],
+    [
+      "s5",
+      -1
+    ],
+    [
+      "s3",
+      -1
+    ],
+    [
+      "s3",
+      -1
+    ],
+    [
+      "s7",
+      -1
+    ],
+    [
+      "s8",
+      1
+    ],
+    [
+      "s5",
+      1
+    ],
+    [
+      "s2",
+      -1
+    ],
+    [
+      "s3",
+      1
+    ],
+    [
+      "s4",
+      -1
+    ],
+    [
+      "s8",
+      -1
+    ],
+    [
+      "s7",
+      1
+    ],
+    [
+      "s2",
+      1
+    ],
+    [
+      "s5",
+      -1
+    ],
+    [
+      "s4",
+      1
+    ],
+    [
+      "s3",
+      -1
+    ],
+    [
+      "s2",
+      1
+    ],
+    [
+      "s7",
+      -1
+    ],
+    [
+      "s8",
+      1
+    ],
+    [
+      "s6",
+      -1
+    ],
+    [
+      "s8",
+      -1
+    ],
+    [
+      "s7",
+      1
+    ],
+    [
+      "s2",
+      -1
+    ],
+    [
+      "s3",
+      1
+    ],
+    [
+      "s6",
+      1
+    ]
+  ],
+  "search": {
+    "Schreier_relators": 8,
+    "reduced_conjugator_length_bound": 2,
+    "conjugators": 325,
+    "signed_conjugates": 5200,
+    "unique_signed_conjugates": 5200,
+    "maximum_factor_length": 14,
+    "products_of_factors_bound": 3,
+    "ordered_pair_combinations_exhausted": 27040000,
+    "ordered_pair_combinations_expected": 27040000,
+    "one_factor_certificate_found": false,
+    "two_factor_certificate_found": false,
+    "three_factor_certificate_found": false,
+    "three_factor_witness": null
+  },
+  "checks": {
+    "target_is_stage353_commutator_norm": true,
+    "all_reduced_conjugators_through_length_two_enumerated": true,
+    "all_eight_relators_and_both_signs_used": true,
+    "all_ordered_factor_pairs_exhausted": true,
+    "no_certificate_up_to_three_factors_within_bounds": true
+  },
+  "interpretation": [
+    "The search is exhaustive only for the stated finite bounds.",
+    "Failure to find a certificate does not prove the target nontrivial in K.",
+    "The target has zero exponent vector, so K_ab does not decide it.",
+    "The lifting question for the A5 cocycle remains open."
+  ],
+  "verifier": "scripts/borromean_stage354_extended_van_kampen_search.py"
+}

@@ -1,0 +1,103 @@
+{
+  "basis": [
+    "g665",
+    "g68",
+    "g668"
+  ],
+  "candidate_generators_after_tietze_and_marking": {
+    "C1": [
+      -2,
+      3,
+      2,
+      -1,
+      -3,
+      1,
+      3,
+      1,
+      -2,
+      -3,
+      2,
+      -1
+    ],
+    "C2": [
+      -1,
+      2,
+      -3,
+      -1,
+      3,
+      1,
+      -2,
+      -3,
+      1,
+      3
+    ],
+    "redundant_third_relator_removed": true
+  },
+  "conclusion": "The two normal closures in the same free group F3 are equal. Therefore the Tietze-reduced semisimplicial presentation and the two-relator closed-braid candidate presentation define the same marked quotient group under the stated generator identification.",
+  "conjugators": {
+    "c_g665_inverse_g68": [
+      -1,
+      2
+    ],
+    "u_g68_inverse_g665_g668": [
+      -2,
+      1,
+      3
+    ],
+    "u_times_c": [
+      -2,
+      1,
+      3,
+      -1,
+      2
+    ]
+  },
+  "exact_free_group_identities": {
+    "A_equals_u_C2_u_inverse_times_C1": true,
+    "B_equals_c_inverse_C2_inverse_c": true,
+    "C1_equals_uc_B_uc_inverse_times_A": true,
+    "C2_equals_c_B_inverse_c_inverse": true
+  },
+  "limitations": [
+    "This establishes equality of the presented groups under the explicit marking, not an ambient isotopy of the corresponding link pairs.",
+    "The geometric identification of the candidate braid axis with the original geometric axis/peripheral system remains a separate topological problem.",
+    "Peripheral conjugacy and orientation conventions must still be checked before asserting equivalence of marked peripheral pairs."
+  ],
+  "normal_closure_inclusions": {
+    "candidate_relators_in_semisimplicial_normal_closure": true,
+    "normal_closures_equal": true,
+    "semisimplicial_relators_in_candidate_normal_closure": true
+  },
+  "proof_structure": {
+    "candidate_to_semisimplicial": "C2 is conjugate to B^-1; C1=(u*c)B(u*c)^-1*A.",
+    "redundancy": "Stage 408 proves the third closed-braid relator is redundant.",
+    "semisimplicial_to_candidate": "B=c^-1*C2^-1*c; A=u*C2*u^-1*C1."
+  },
+  "semisimplicial_relators": {
+    "A": [
+      -2,
+      1,
+      3,
+      -1,
+      2,
+      1,
+      -2,
+      -3,
+      2,
+      -1
+    ],
+    "B": [
+      -2,
+      1,
+      -3,
+      -1,
+      3,
+      2,
+      -1,
+      -3,
+      1,
+      3
+    ]
+  },
+  "stage": 410
+}\n

@@ -1,0 +1,37 @@
+name: Borromean Conjugated Meridian Lift Stage 570
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_conjugated_meridian_lift_stage570.py"
+      - ".github/workflows/borromean-conjugated-meridian-lift-stage570.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run bounded non-monomial search
+        run: python scripts/borromean_conjugated_meridian_lift_stage570.py
+      - name: Validate search certificate
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          c=json.loads(Path("certificados/borromean_conjugated_meridian_lift_stage570.json").read_text())
+          s=c["summary"]
+          assert c["stage"]==570
+          assert c["search"]["maximum_reduced_conjugator_length"]==2
+          assert c["search"]["orientation_corrections_tested"]==[[1,-1,-1],[-1,1,-1],[-1,-1,1]]
+          assert s["candidate_maps_tested"]==3*37**3
+          assert s["h1_action_independent_of_conjugators"] is True
+          print("Stage 570 bounded-search certificate: PASS")
+          PY
+          git diff --exit-code -- certificados/borromean_conjugated_meridian_lift_stage570.json

@@ -36,6 +36,12 @@ A soma de expoentes de cada meridiano é, respectivamente, (e_1,e_2,e_3). A soma
 
 Cada classe meridiana é primitiva na rede (mathbb Z^3), e cada longitude candidata é nula em (H_1).
 
+## Verificação computacional e CI
+
+A aritmética inteira foi reproduzida independentemente: as três linhas da matriz de expoentes são `[0,0,0]`; as imagens dos meridianos são `[1,0,0]`, `[0,1,0]), `[0,0,1]`; e as três imagens de longitude são `[0,0,0]`. O script dedicado está publicado.
+
+**CI:** não foi localizada uma execução GitHub Actions associada aos commits desta etapa até o fechamento do registro. Portanto, a etapa não é rotulada como CI aprovada. A verificação aritmética independente acima não substitui a execução do workflow.
+
 ## Interpretação e limite
 
 O resultado coincide com o comportamento homológico esperado para meridianos e longitudes preferenciais de um enlace de três componentes algébrica e par-a-parmente split: meridianos geram os três fatores de (H_1), e longitudes preferenciais são nulas.

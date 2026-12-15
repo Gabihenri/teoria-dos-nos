@@ -1,0 +1,45 @@
+{
+  "stage": 339,
+  "status": "exact_free_relator_orbit_computed_normal_closure_certificates_open",
+  "presentation": {
+    "generators": [
+      "a=g68",
+      "b=g665",
+      "c=g668"
+    ],
+    "A": "a^-1 b c b^-1 a b a^-1 c^-1 a b^-1",
+    "B": "a^-1 b c^-1 b^-1 c a b^-1 c^-1 b c"
+  },
+  "sigma": {
+    "a": "a^-1 b c",
+    "b": "a^-1 b",
+    "c": "b^-1"
+  },
+  "free_group_orbit": {
+    "sigma_A": "c^-1 b^-1 c a^-1 b c^-1 b^-1 a b a^-1 b c b^-1 a",
+    "sigma_B": "c^-1 a b^-1 a^-1 b c b^-1 a b a^-1",
+    "sigma2_A": "a b^-1 c^-1 b c a^-1 b c^-1 b^-1 c",
+    "sigma2_B": "b a^-1 b c b^-1 a c^-1 b^-1 c a^-1 b c^-1 b^-1 a",
+    "sigma3_A_equals_A": true,
+    "sigma3_B_equals_B": true,
+    "sigma3_on_generators": {
+      "a": true,
+      "b": true,
+      "c": true
+    }
+  },
+  "literal_matching": {
+    "sigma_A_is_A_or_inverse": false,
+    "sigma_A_is_B_or_inverse": false,
+    "sigma_B_is_A_or_inverse": false,
+    "sigma_B_is_B_or_inverse": false
+  },
+  "proof_scope": [
+    "All substitutions and reductions are exact in F(a,b,c).",
+    "The order-three identity sigma^3=id is verified on generators and on A,B.",
+    "Neither sigma(A) nor sigma(B) is literally A^±1 or B^±1 as a freely reduced word.",
+    "This does not contradict invariance of the normal closure; it shows that literal relator matching is insufficient.",
+    "No quotient cocycle classification or H^1(C3,G) computation is claimed."
+  ],
+  "next_obligation": "Produce explicit normal-closure certificates for sigma(A), sigma(B), or derive them from the checked Nielsen-Wirtinger relator permutation."
+}

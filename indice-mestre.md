@@ -10,6 +10,8 @@
 
 ## Seções do repositório
 
+- [Etapa 457 — matriz de Seifert e cálculo de Fox para o trevo](diario_de_pesquisa/etapa-457-matriz-seifert-trevo-fox-2026-12-15.md) — construção por superfície de Seifert, Δ(t)=t²−t+1 e comparação independente com derivadas de Fox.
+
 - [Etapa 456 — invariância do ideal de Alexander por Fox e Tietze](diario_de_pesquisa/etapa-456-invariancia-ideal-alexander-tietze-2026-12-15.md) — demonstração da invariância dos ideais elementares sob operações de Tietze e consequência para movimentos de Reidemeister.
 
 - [Etapa 455 — polinômio multivariável de Alexander dos Borromeanos](diario_de_pesquisa/etapa-455-polinomio-alexander-borromeanos-2026-12-15.md) — matriz de Fox abelianizada, três menores máximos e máximo divisor comum (x−1)(y−1)(z−1), até unidade de Laurent; especialização diagonal e caso do nó trivial verificados.

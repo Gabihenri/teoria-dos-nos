@@ -94,10 +94,15 @@ def main():
     assert not forward["all_targets_found"]
     assert reverse["hits"]["R1"] is None and reverse["hits"]["R2"] is None
     assert reverse["hits"]["R3"] is not None
-    assert reverse["hits"]["R3"]["factors"] == [
-        {"relator":"r2","sign":1,"conjugator":[["m2",1],["m3",1]]},
-        {"relator":"r1","sign":1,"conjugator":[]}
-    ]
+    # Validate the independently stored certificate by exact free reduction.
+    witness=cert["wirtinger_relators_in_candidate_normal_closure"]["R3"]
+    product=()
+    for factor in witness["factors"]:
+        base=br[factor["relator"]]
+        if factor["sign"]==-1: base=inv(base)
+        conjugator=tuple((g,int(e)) for g,e in factor["conjugator"])
+        product=mul(product,conj(conjugator,base))
+    assert product in rotations(wr["R3"])
     assert cert["logical_conclusion"]["equality_of_normal_closures_proved"] is False
     result={"stage":377,
       "method":"meet-in-the-middle exact free-group search",

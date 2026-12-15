@@ -795,4 +795,4 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 
 - [Etapa 442 — certificado explícito de van Kampen para a redundância de R1](diario_de_pesquisa/etapa-442-certificado-van-kampen-redundancia-r1-2026-12-15.md) — expansão de R1 como produto de dois conjugados de R3⁻¹ e R2⁻¹; CI aprovada: workflow 49533021465, job verify-stage442 success; R1 verificado como produto de dois conjugados de R3⁻¹ e R2⁻¹.
 
-- [Etapa 443 — identidades de comutação dos pares periféricos de Wirtinger](diario_de_pesquisa/etapa-443-identidades-comutacao-pares-perifericos-2026-12-15.md) — os três relatores são comutadores explícitos; as longitudes preferenciais candidatas comutam com os meridianos correspondentes; CI pendente.
+- [Etapa 443 — identidades de comutação dos pares periféricos de Wirtinger](diario_de_pesquisa/etapa-443-identidades-comutacao-pares-perifericos-2026-12-15.md) — os três relatores são comutadores explícitos; as longitudes preferenciais candidatas comutam com os meridianos correspondentes; CI aprovada: workflow 49533339319, job verify-stage443 success; três identidades de comutação certificadas por conjugados de relatores.

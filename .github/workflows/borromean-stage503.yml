@@ -1,4 +1,5 @@
 name: Borromean Stage 503 Classical Invariant Comparison
+# Re-run after closure-component attribution correction.
 on:
   push:
     branches: [main]

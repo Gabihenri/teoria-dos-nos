@@ -1,0 +1,24 @@
+name: Knot Bibliography Formal Audit Stage 556
+on:
+  push:
+    branches: [main]
+    paths:
+      - "bibliografia/README.md"
+      - "diario_de_pesquisa/etapa-556-auditoria-bibliografica-formal-2026-12-15.md"
+      - "scripts/knot_bibliography_audit_stage556.py"
+      - ".github/workflows/knot-bibliography-audit-stage556.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check bibliographic identifiers and scope notes
+        run: python scripts/knot_bibliography_audit_stage556.py

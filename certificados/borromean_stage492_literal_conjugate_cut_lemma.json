@@ -2,9 +2,9 @@
   "stage": 492,
   "status": "literal_conjugate_cyclic_cut_lower_bound_verified",
   "lemma": {
-    "statement": "For any braid word beta and any word gamma, the cyclic cut after the initial gamma in gamma beta gamma^{-1}, followed by free cancellation, is exactly beta.",
-    "identity": "cyclic_cut(gamma beta gamma^{-1}, |gamma|) = beta gamma^{-1} gamma -> beta",
-    "consequence": "The maximum over cyclic cuts of any cut-profile quantity evaluated after free reduction is at least its value on beta."
+    "statement": "For any braid word beta and any word gamma, the cyclic cut after the initial gamma in gamma beta gamma^{-1}, followed by free reduction, is exactly the freely reduced representative of beta.",
+    "identity": "cyclic_cut(gamma beta gamma^{-1}, |gamma|) = beta gamma^{-1} gamma -> free_reduce(beta)",
+    "consequence": "The maximum over cyclic cuts of any cut-profile quantity evaluated after free reduction is at least its value on free_reduce(beta)."
   },
   "finite_checks": {
     "strand_count": 4,
@@ -17,7 +17,8 @@
       "3": 150,
       "4": 750
     },
-    "all_selected_cuts_reduce_exactly_to_base_word": true
+    "all_selected_cuts_reduce_exactly_to_base_word": true,
+    "freely_reduced_base_word_length": 14
   },
   "scope_limitations": [
     "Applies to the literal concatenated representative gamma beta gamma^{-1}.",

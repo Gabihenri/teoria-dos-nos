@@ -22,10 +22,12 @@ jobs:
       - run: python scripts/borromean_stage394_origin_degree6_separations.py
       - name: Commit generated certificate
         run: |
-          if ! git diff --quiet -- certificados/borromean_stage394_origin_degree6_separations.json; then
+          if test -f certificados/borromean_stage394_origin_degree6_separations.json; then
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git add certificados/borromean_stage394_origin_degree6_separations.json
-            git commit -m "Add Stage 394 degree-six discrepancy certificate"
-            git push
+            if ! git diff --cached --quiet; then
+              git commit -m "Add Stage 394 degree-six discrepancy certificate"
+              git push
+            fi
           fi

@@ -1,5 +1,113 @@
 {
   "stage": 473,
-  "status": "pending_workflow_execution",
+  "status": "short_braid_conjugation_search_exactness_passed",
+  "search": "All conjugators of length 0, 1, or 2 in standard generators sigma_i^{±1}; candidates x beta x^{-1}.",
+  "objective_order": [
+    "peak_total_support_terms",
+    "peak_support_per_state",
+    "peak_coefficient_bits",
+    "peak_live_states",
+    "shorter_word",
+    "lexicographic_conjugator"
+  ],
+  "cases": [
+    {
+      "strands": 2,
+      "base_crossings": 32,
+      "conjugators_tested": 7,
+      "base_objective": [
+        16,
+        15,
+        1,
+        2
+      ],
+      "best_candidate": {
+        "conjugator": [
+          [
+            0,
+            -1
+          ],
+          [
+            0,
+            -1
+          ]
+        ],
+        "objective": [
+          14,
+          13,
+          1,
+          2
+        ],
+        "word_length": 36
+      },
+      "all_candidates_preserve_exact_closure_bracket": true
+    },
+    {
+      "strands": 3,
+      "base_crossings": 24,
+      "conjugators_tested": 21,
+      "base_objective": [
+        65,
+        17,
+        9,
+        5
+      ],
+      "best_candidate": {
+        "conjugator": [],
+        "objective": [
+          65,
+          17,
+          9,
+          5
+        ],
+        "word_length": 24
+      },
+      "all_candidates_preserve_exact_closure_bracket": true
+    },
+    {
+      "strands": 4,
+      "base_crossings": 16,
+      "conjugators_tested": 43,
+      "base_objective": [
+        93,
+        10,
+        6,
+        14
+      ],
+      "best_candidate": {
+        "conjugator": [
+          [
+            1,
+            -1
+          ],
+          [
+            0,
+            -1
+          ]
+        ],
+        "objective": [
+          74,
+          8,
+          5,
+          14
+        ],
+        "word_length": 20
+      },
+      "all_candidates_preserve_exact_closure_bracket": true
+    }
+  ],
+  "checks": {
+    "all_three_witnesses_tested": true,
+    "all_candidate_brackets_equal_base": true,
+    "candidate_counts_correct": true
+  },
+  "interpretation": [
+    "For 2 strands, the best tested conjugator reduced the objective from [16,15,1,2] to [14,13,1,2].",
+    "For 3 strands, none of the 20 nontrivial short conjugators improved the base objective [65,17,9,5].",
+    "For 4 strands, the best tested conjugator reduced the objective from [93,10,6,14] to [74,8,5,14], including support per state from 10 to 8 and coefficient size from 6 to 5 bits.",
+    "Every tested conjugate produced the exact same closure bracket as the base braid.",
+    "The search is exhaustive only for conjugators of length at most two, not all Markov-equivalent representatives."
+  ],
+  "workflow_run": "https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49545210523",
   "verifier": "scripts/borromean_stage473_short_conjugation_search.py"
 }

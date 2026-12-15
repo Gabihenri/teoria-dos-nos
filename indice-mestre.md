@@ -418,3 +418,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 - [Etapa 232 — Subdivisão baricêntrica por flags e complexo semissimplicial — 15/12/2026](diario_de_pesquisa/etapa-232-subdivisao-flags-complexo-semissimplicial-2026-12-15.md) — constrói o conjunto semissimplicial do núcleo compacto; verifica identidades de face, ∂²=0, fronteira (96,288,192) e números de Betti (1,3,2,0) sobre F₂, F₃ e F₁₀₀₀₀₀₃. Homologia integral e produtos cup/Massey permanecem pendentes.
 
 - [Etapa 233 — Diagonal de Alexander–Whitney no modelo semissimplicial — 15/12/2026](diario_de_pesquisa/etapa-233-diagonal-alexander-whitney-semissimplicial-2026-12-15.md) — define a diagonal AW nas flags e implementa testes de mapa de cadeias e Leibniz; execução do script ainda pendente. Classes meridianas e produtos cup específicos não calculados.
+
+- [Etapa 234 — Restrição à fronteira e marcação periférica — 15/12/2026](diario_de_pesquisa/etapa-234-restricao-fronteira-marcacao-periferica-2026-12-15.md) — formaliza o pullback em cochains e registra a necessidade de ciclos meridianos/longitudinais orientados antes dos produtos cup específicos.

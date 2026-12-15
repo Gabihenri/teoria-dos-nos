@@ -1,5 +1,83 @@
 {
+  "checks": {
+    "all_boundary_inclusion_maps_have_rank_one": true,
+    "all_boundary_integral_H1_are_Z2_without_torsion": true,
+    "all_three_ambient_intersection_pairings_equal_plus_one": true,
+    "all_three_based_word_pairs_use_same_global_marking": true,
+    "all_three_cusp_links_are_tori": true,
+    "all_three_integral_peripheral_bases_verified": true,
+    "all_three_simultaneous_peripheral_normalizations_verified": true,
+    "core_integral_H1_is_Z3_without_torsion": true,
+    "longitude_orientation_convention_is_consistent": true,
+    "three_tori_match_bijectively_to_named_meridian_lines": true
+  },
+  "global_topology": {
+    "boundary_H1_each": "Z^2",
+    "boundary_tori": 3,
+    "core_H1": "Z^3",
+    "each_is_connected_closed_orientable_genus_one": true
+  },
+  "limitations": [
+    "This is a cross-certificate consistency audit, not an independent recomputation of the full chain complexes, Smith normal forms, or Tietze/Nielsen transformations.",
+    "The algebraic peripheral identifications are in the fixed Wirtinger presentation and do not construct an ambient homeomorphism or isotopy from the semisimplicial compact core to the diagrammatic link exterior.",
+    "The longitude is inverse to the preferred Wirtinger longitude under the current outward-normal-first boundary orientation convention; reversing the global ambient orientation reverses all intersection signs coherently.",
+    "No Jones or Alexander polynomial has been computed in this stage."
+  ],
+  "matching": {
+    "bijection": true,
+    "boundary_1": "Wirtinger m2",
+    "boundary_2": "Wirtinger m1",
+    "boundary_3": "Wirtinger m3"
+  },
+  "normalizations": {
+    "boundary_1": {
+      "relator_cells": 1,
+      "simultaneous_conjugacy": true,
+      "target_pair": "(m2,lambda2^-1)"
+    },
+    "boundary_2": {
+      "relator_cells": 3,
+      "simultaneous_identification_in_presented_group": true,
+      "target_pair": "(m1,lambda1^-1)"
+    },
+    "boundary_3": {
+      "relator_cells": 1,
+      "simultaneous_conjugacy": true,
+      "target_pair": "(m3,lambda3^-1)"
+    }
+  },
+  "peripheral_conventions": {
+    "ambient_intersection_matrix": [
+      [
+        0,
+        1
+      ],
+      [
+        -1,
+        0
+      ]
+    ],
+    "based_longitudes": "inverse of preferred Wirtinger longitudes on all three tori",
+    "common_marking": "component_markings['1']",
+    "meridian_longitude_intersection": 1
+  },
+  "scope": "Cross-certificate consistency audit only; all detailed computations remain certified by their source-stage verifiers.",
+  "source_certificates": {
+    "stage422": "certificados/borromean_stage422_all_cusp_tori.json",
+    "stage430": "certificados/borromean_stage430_integral_core_h1_smith.json",
+    "stage431": "certificados/borromean_stage431_integral_boundary_h1_maps.json",
+    "stage433": "certificados/borromean_stage433_boundary_torus_meridian_matching.json",
+    "stage434": "certificados/borromean_stage434_integral_peripheral_bases.json",
+    "stage437": "certificados/borromean_stage437_ambient_induced_boundary_orientations.json",
+    "stage438": "certificados/borromean_stage438_based_peripheral_words_all_tori.json",
+    "stage448": "certificados/borromean_stage448_simultaneous_peripheral_normalization.json",
+    "stage449": "certificados/borromean_stage449_simultaneous_peripheral_normalization_boundary3.json",
+    "stage450": "certificados/borromean_stage450_simultaneous_peripheral_normalization_boundary2.json"
+  },
   "stage": 451,
-  "status": "execution_pending",
-  "verifier": "scripts/borromean_stage451_peripheral_synthesis_audit.py"
+  "status": "verified_cross_certificate_synthesis_all_three_peripheral_tori",
+  "verifier": "scripts/borromean_stage451_peripheral_synthesis_audit.py",
+  "workflow_run": 49537146412,
+  "job_id": 152516330509,
+  "workflow_url": "https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49537146412"
 }

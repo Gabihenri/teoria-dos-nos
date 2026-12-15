@@ -50,9 +50,9 @@ def main():
         "g668": [("g665", -1)]
     }
     # The remaining a= sigma(a) relation is automatic after a=1,c=b^-1.
-    assert conj["t_g68_tinv"] == [["g68", -1], ["g665", 1]]
+    assert conj["t_g68_tinv"] == [["g68", -1], ["g665", 1], ["g668", 1]]
     a_image = [(n, int(s)) for n, s in conj["t_g68_tinv"]]
-    assert substitute_single_generator(a_image, substitution) == [("g665", 1)]
+    assert substitute_single_generator(a_image, substitution) == []
 
     relator_results = {}
     for label in ("A", "B"):

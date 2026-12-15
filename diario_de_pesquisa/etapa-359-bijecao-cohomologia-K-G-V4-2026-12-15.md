@@ -122,3 +122,9 @@ H^1(C_3,K)\cong H^1(C_3,G).
 - CI dedicada: .github/workflows/borromean-stage359.yml
 
 **Classificação:** teorema algébrico provado, com verificação exaustiva do módulo \(V_4\); aplicação geométrica depende das hipóteses explicitadas na Etapa 358.
+
+## Verificação computacional
+
+A CI dedicada concluiu com `success`: [execução 49498734395](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49498734395). O certificado confirma os quatro cociclos de V4, a bijetividade do mapa de cobordos, a ausência de vetores fixos não nulos, a interseção trivial dos centralizadores com V4 e exatamente uma folha fixa em cada uma das quatro ações afins testadas.
+
+Certificado: certificados/borromean_stage359_cohomology_bijection_V4.json.

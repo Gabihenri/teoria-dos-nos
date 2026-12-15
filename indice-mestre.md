@@ -700,3 +700,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 - [Etapa 393 — quocientes residuais e extensão ao grau seis](diario_de_pesquisa/etapa-393-quocientes-residuais-grau-seis-2026-12-15.md) — os quocientes residuais crescem de dimensão 7 para 34 em cada direção no truncamento até grau 6.
 
 - [Etapa 394 — origem das 27 separações em grau seis](diario_de_pesquisa/etapa-394-origem-separacoes-grau-seis-2026-12-15.md) — as 27 diferenças das colunas bilaterais com multiplicadores quadráticos têm posto zero até grau 5 e posto 27 no grau 6, em cada par correspondente; simetria dimensional C₃ compatível, equivariância marcada com conjugação ainda em aberto.
+
+- [Etapa 395 — transporte C₃ dos espaços de discrepância em grau seis](diario_de_pesquisa/etapa-395-transporte-c3-discrepancias-grau-seis-2026-12-15.md) — sob a permutação literal dos geradores, os espaços de dimensão 27 têm interseção zero em cada transporte cíclico; as 81 colunas dos três pares são conjuntamente independentes. Isso não prova quebra da simetria geométrica; os conjugadores e a redução no quociente ainda precisam ser incorporados.

@@ -74,3 +74,8 @@ Etapa 556: auditoria bibliográfica e formal dos resultados clássicos usados no
 ## Homologação
 
 Pendente da CI da Etapa 555.
+
+
+## Nota de auditoria da CI
+
+A primeira execução (`49622865115`) detectou uma limitação da simplificação simbólica do SymPy ao substituir diretamente a variável por sua inversa em potências fracionárias. Os valores polinomiais calculados já coincidiam com as expressões esperadas; o teste de espelhamento do Hopf foi reescrito usando a substituição auxiliar `q=u^2`, que elimina potências fracionárias antes da inversão. A CI será reexecutada com essa correção.

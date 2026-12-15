@@ -2,7 +2,7 @@
 
 ## Resultado
 
-A verificação matemática da CI [49488387815](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49488203003) passou. O certificado está em:
+A verificação matemática da CI [49488387815](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49488676887) passou. O certificado está em:
 
 `certificados/borromean_stage336_orbifold_homology_and_singular_meridians.json`.
 

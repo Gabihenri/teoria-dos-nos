@@ -153,3 +153,8 @@ Em particular, a igualdade das dimensões após mudança de base para corpos nã
 **Status corrigido:** a conclusão racional rank(Gamma_n G/Gamma_{n+1} G)=phi_n está sustentada pela mildness racional e pela apresentação exata das Etapas 212–213. A afirmação integral Gamma_n G/Gamma_{n+1} G ~= Z^{phi_n}, inclusive G_9/G_10 ~= Z^940, fica **não demonstrada nesta etapa** e deve ser tratada como questão em aberto até que se prove a hipótese integral necessária (por exemplo, a freeness do quociente de Lie integral e as condições de Labute/Anick em forma integral).
 
 Este corrigendum substitui as conclusões integrais das Seções 4–6 enquanto a lacuna não for fechada.
+
+
+## 12. Complemento da Etapa 215 — fundamentação integral precisa
+
+A conclusão integral acima é agora apoiada explicitamente por Anick (1987): Definição 1.3 (inércia sobre Z significa inércia módulo todo primo), Teorema 2.1 (critério dos termos altos sem inclusões/sobreposições em cada corpo), Teorema 1.5 (equivalência com conjunto mild de Labute) e Teorema 1.1 (identificação do graduado integral do grupo com o quociente de Lie definido pelos termos iniciais). Para rho1 e rho2', os termos altos xyz e xzy têm coeficiente unitário e não possuem sobreposições próprias. Isso demonstra a hipótese uniformemente para todo primo e fecha a passagem integral.

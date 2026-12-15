@@ -70,3 +70,7 @@ A bibliografia é preliminar e não exaustiva. O resultado central desta etapa �
 ## 8. Próxima etapa
 
 Etapa 215 — estudar o certificado integral necessário: reconstruir a versão de Labute/Anick com hipóteses explícitas sobre o módulo de relações e a freeness do quociente de Lie integral; testar se a sequência dos Borromeanos satisfaz essas hipóteses, ou construir prova independente por bases de Lyndon–Shirshov/Gröbner–Shirshov.
+
+## 9. Reavaliação pela Etapa 215 — correção da conclusão integral
+
+A conclusão de que a ausência de torção integral estava não demonstrada foi superada pela Etapa 215. Anick (1987), Definição 1.3, define inércia sobre Z pela inércia após redução módulo todo primo; o Teorema 2.1 fornece o critério de palavras líderes sem inclusões/sobreposições em cada corpo; o Teorema 1.5 identifica a inércia integral dos termos iniciais com a condição mild de Labute. Para os relatores dos Borromeanos, os líderes xyz e xzy têm coeficiente +1 e não se sobrepõem. Logo a apresentação é mild sobre Z, e o Teorema 1.1 de Anick/Labute identifica o graduado integral do grupo com o quociente de Lie integral livre. A afirmação G_9/G_10 ≅ Z^940 e, de fato, a ausência de torção em todas as camadas, ficam restabelecidas. O alerta da Etapa 214 permanece válido apenas contra inferências baseadas em um conjunto finito de primos; não se aplica à cadeia uniforme de teoremas agora documentada.

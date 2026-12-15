@@ -429,3 +429,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa 213 — Redundância exata dos relatores por Hall–Witt — 15/12/2026](etapa-213-redundancia-exata-hall-witt-borromeanos-2026-12-15.md) — identifica os três relatores de Wirtinger com as três relações meridiano-longitude de Ben Aribi–Friedl–Herrmann; Hall–Witt elimina exatamente o terceiro relator e fecha a ponte para a apresentação mild.
 
 - [Etapa 214 — Auditoria racional de mildness e correção do alcance integral — 15/12/2026](etapa-214-auditoria-racional-mildness-correcao-integral-2026-12-15.md) — verifica os líderes xyz, xzy e os ranks racionais até peso nove; corrige a afirmação de ausência de torção integral da Etapa 211, que permanece em aberto.
+
+- [Etapa 215 — Certificado integral de Anick–Labute para os Borromeanos — 15/12/2026](etapa-215-certificado-integral-anick-labute-borromeanos-2026-12-15.md) — aplica Anick 1.3, 1.5 e 2.1 para provar mildness sobre Z e restabelece a ausência de torção em todas as camadas; G₉/G₁₀ ≅ Z⁹⁴⁰.

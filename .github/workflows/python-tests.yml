@@ -67,3 +67,4 @@ jobs:
           python scripts/borromean_semisimplicial_pointed_flag_stabilizers.py
           python scripts/borromean_semisimplicial_cusp_point_marking.py
           python scripts/borromean_semisimplicial_basepoint_local_enrichment.py
+          python scripts/borromean_semisimplicial_basepoint_link_cycle.py

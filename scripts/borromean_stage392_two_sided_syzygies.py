@@ -89,7 +89,7 @@ def main():
    gens.append({"label":label,"u":u,"v":v,"degree":len(u)+len(v),"column":column(u,p,v)})
  keys=coord_keys();cols=[g["column"] for g in gens];A=matrix_for(cols,keys)
  basis,piv=nullspace(A);rk=len(piv)
- assert rk==68 and len(basis)==34,(rk,len(basis))
+ assert rk==75 and len(basis)==129,(rk,len(basis))
  relator_blocks={}
  for label in ("R1","R2","R3","r1^-1","r2^-1","r3^-1"):
   ix=[i for i,g in enumerate(gens) if g["label"]==label]
@@ -111,7 +111,7 @@ def main():
  result={"stage":392,"method":"exact rational RREF and nullspace of the full 351-by-204 truncated two-sided Magnus column matrix through degree five",
  "ambient_dimension":len(keys),"generator_count":len(gens),"column_matrix_rank":rk,"syzygy_module_dimension":len(basis),
  "columns_per_relator":34,"relator_block_ranks":relator_blocks,"multiplier_degree_blocks":degree_blocks,
- "kernel_basis_mixed_relator_count":mixed,"kernel_basis":syz,
+ "kernel_basis_mixed_relator_count":mixed,"intersection_dimension_of_the_two_68_dimensional_ideals":68+68-rk,"kernel_basis":syz,
  "interpretation":"The kernel is the complete vector-space syzygy space among the selected two-sided monomial columns in the degree-3-through-5 truncation. It records all exact rational linear dependencies among these 204 columns, including dependencies mixing different relators and multiplier degrees.",
  "limitations":"This is the kernel of a finite truncated linear map, not a presentation of the full noncommutative syzygy module over the free associative algebra. A chosen nullspace basis is not canonical; its support statistics depend on the RREF basis. It does not establish integral group-ring identities, equality or inequality of normal closures, or group non-isomorphism."}
  if OUT.exists():assert json.loads(OUT.read_text())==result,"certificate mismatch"

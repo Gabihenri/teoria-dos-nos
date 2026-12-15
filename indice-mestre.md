@@ -229,3 +229,6 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 
 
 - [Etapa 162 — Auditoria da apresentação 2-bridge do figure-eight e dos modelos I₁](diario_de_pesquisa/etapa-162-auditoria-apresentacao-2-bridge-figure-eight-I1-2-1-2026-12-14.md) — origem 2-bridge confirmada; correspondência individual (H/G) e projeção (	heta) continuam em aberto.
+
+
+- [Etapa 163 — Quociente do tangle racional 2/5 pela meia-volta vertical](diario_de_pesquisa/etapa-163-quociente-tangle-racional-2-5-eixo-vertical-2026-12-14.md) — resultado explícito de tangle quociente (1/5), com ressalva sobre a equivalência marcada ao modelo I₁.

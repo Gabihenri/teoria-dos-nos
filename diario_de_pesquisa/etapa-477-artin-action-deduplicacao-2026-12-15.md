@@ -33,4 +33,23 @@ Birman, Ko e Lee (1998) tratam os problemas da palavra e da conjugação por for
 
 O limite de comprimento quatro é finito. A etapa não calcula classes de conjugação, não minimiza sobre toda a classe de conjugação e não inclui movimentos de Markov. As palavras-imagem no grupo livre podem crescer rapidamente com o comprimento das tranças.
 
-**Status:** aguardando CI; nenhum número de elementos distintos é antecipado antes da execução.
+**Status:** homologada; resultados certificados abaixo.
+
+
+## Resultado homologado
+
+**CI:** PASS — [workflow 49547299788](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49547299788), job 152551837787.
+
+A ação de Artin foi verificada por cancelamento de geradores inversos, comutação de geradores distantes e relação de Yang–Baxter. As imagens no grupo livre são reduzidas exatamente; pela fidelidade da representação de Artin, assinaturas iguais identificam o mesmo elemento de trança.
+
+| Fios | Palavras brutas | Elementos distintos | Representações duplicadas | Fração duplicada |
+|---:|---:|---:|---:|---:|
+| 2 | 31 | 9 | 22 | 70,97% |
+| 3 | 341 | 115 | 226 | 66,28% |
+| 4 | 1.555 | 469 | 1.086 | 69,84% |
+
+O dado mais importante é que a enumeração bruta de conjugadores até comprimento quatro superestima em cerca de dois terços o número de elementos de trança efetivamente distintos. Assim, uma futura otimização deve deduplicar antes de executar avaliações caras do colchete e do perfil DP.
+
+Certificado: [borromean_stage477_artin_action_deduplication.json](../certificados/borromean_stage477_artin_action_deduplication.json).
+
+**Limitação:** a etapa deduplica elementos de trança, não classes de conjugação. Não resolve o problema de conjugação e não inclui estabilização/desestabilização de Markov.

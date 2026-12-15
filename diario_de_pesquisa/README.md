@@ -722,3 +722,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa 377 — Busca ampliada por identidades de fecho normal — 15/12/2026](etapa-377-busca-ampliada-fechos-normais-2026-12-15.md) — amplia a busca bidirecional de fechos normais, com testemunhos explícitos quando encontrados e limites lógicos documentados.
 
 - [Etapa 378 — Busca limitada na órbita de Nielsen — 15/12/2026](etapa-378-busca-limitada-orbita-nielsen-2026-12-15.md) — busca BFS de automorfismos de Nielsen de profundidade 2; resultado e limites registrados no certificado.
+
+- [Etapa 379 — Busca limitada de Andrews–Curtis — 15/12/2026](etapa-379-busca-limitada-andrews-curtis-2026-12-15.md) — enumeração bidirecional das órbitas limitadas de triplas de relatores, com certificado e limites lógicos.

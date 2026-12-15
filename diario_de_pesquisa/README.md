@@ -1,5 +1,7 @@
 # Diário de pesquisa
 
+- [Etapa 312 — Mudança de ponto-base e conjugação pelo whisker — 15/12/2026](etapa-312-mudanca-ponto-base-conjugacao-whisker-2026-12-15.md)
+
 - [Etapa 311 — Caminhos periféricos baseados — 15/12/2026](etapa-311-caminhos-perifericos-baseados-2026-12-15.md)
 
 - [Etapa 310 — Ação no link local do ponto-base — 15/12/2026](etapa-310-acao-link-local-ponto-base-2026-12-15.md)

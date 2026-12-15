@@ -160,3 +160,5 @@ int main(int argc,char**argv) {
         <<survivors_by_pattern[0]+survivors_by_pattern[1]+survivors_by_pattern[2]
         <<", scans="<<scans<<"\n";
 }
+
+// Trigger the strengthened S5 witness-validation workflow.

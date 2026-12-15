@@ -1,0 +1,91 @@
+{
+  "stage": 307,
+  "date": "2026-12-15",
+  "status": "pointed_barycentric_flag_stabilizers_computed",
+  "action_set": "144 complete flags (v,e,T) on the knot-strand cusp triangulation",
+  "group": {
+    "type": "D8",
+    "order": 8,
+    "r_index": 6,
+    "s_index": 2,
+    "r_inverse_index": 7,
+    "all_conjugators_taking_r_to_r_inverse": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ]
+  },
+  "flag_orbits": {
+    "number": 18,
+    "sizes": [
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8,
+      8
+    ],
+    "size_distribution": {
+      "8": 18
+    }
+  },
+  "stabilizers": {
+    "all_144_stabilizers_are_trivial": true,
+    "stabilizer_order_distribution": {
+      "1": 144
+    },
+    "each_stabilizer_indices": [
+      0
+    ]
+  },
+  "example_pointed_flag": {
+    "flag": [
+      0,
+      "e02",
+      [
+        0,
+        1
+      ]
+    ],
+    "stabilizer_indices": [
+      0
+    ],
+    "stabilizer_order": 1,
+    "contains_conjugator_r_to_r_inverse": false,
+    "conjugators_in_stabilizer": []
+  },
+  "count_flags_whose_stabilizer_excludes_all_conjugators": 144,
+  "conclusion": {
+    "a_distinguished_flag_breaks_internal_conjugacy_as_a_pointed_combinatorial_structure": true,
+    "automorphism_group_of_each_pointed_flag_structure_is_trivial": true,
+    "this_is_not_a_peripheral_meridian_longitude_marking": true,
+    "no_identification_with_named_point_or_arc_in_original_link_complement": true
+  },
+  "verification": {
+    "all_144_flags_partitioned_into_18_orbits_of_size_8": true,
+    "stabilizers_computed_for_every_flag": true,
+    "conjugator_test_exact_permutation_equality": true
+  },
+  "limits": [
+    "A distinguished barycentric flag is only a combinatorial marking on the triangulated strand-cusp torus.",
+    "No geometric realization of the chosen flag in the original link complement is asserted.",
+    "No identification with Meilhan meridians, peripheral slopes, ambient isotopy classes, or hyperbolic isometries is inferred."
+  ],
+  "verifier": "scripts/borromean_semisimplicial_pointed_flag_stabilizers.py",
+  "workflow_run": "https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49476121913"
+}

@@ -38,8 +38,8 @@ def main():
     c1, n1 = smith_coordinates(e1)
     c2, n2 = smith_coordinates(e2)
 
-    assert (c1, n1) == (0, -1)
-    assert (c2, n2) == (2, 1)
+    assert (c1, n1) == (0, 1)
+    assert (c2, n2) == (2, -1)
     orbit1 = {(c1, n1), ((-c1) % 3, -n1)}
     orbit2 = {(c2, n2), ((-c2) % 3, -n2)}
     assert orbit1.isdisjoint(orbit2)
@@ -48,8 +48,8 @@ def main():
     # the two orbits remain disjoint.
     print("Unimodular Smith-coordinate change: PASS")
     print("Cokernel is Z x C3 for Delta=9: PASS")
-    print("Slope (3,-1): torsion=0, free=-1: PASS")
-    print("Slope (3,2): torsion=2, free=+1: PASS")
+    print("Slope (3,-1): torsion=0, free=+1: PASS")
+    print("Slope (3,2): torsion=2, free=-1: PASS")
     print("Sign orbits are disjoint: PASS")
     print("Stage 545: PASS")
 

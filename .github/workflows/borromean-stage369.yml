@@ -1,0 +1,34 @@
+name: Borromean Stage 369 axis crossing lower bound
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage369_axis_crossing_lower_bound.py"
+      - "certificados/borromean_stage366_equivariant_linking_matrix.json"
+      - "certificados/borromean_stage368_signed_gauss_code.json"
+      - "certificados/borromean_stage369_axis_crossing_lower_bound.json"
+      - ".github/workflows/borromean-stage369.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  verify-stage369:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify equivariance and crossing lower bound
+        run: |
+          python scripts/borromean_stage369_axis_crossing_lower_bound.py
+          git diff --exit-code -- certificados/borromean_stage369_axis_crossing_lower_bound.json
+      - name: Preserve certificate artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: borromean-stage369-certificate
+          path: certificados/borromean_stage369_axis_crossing_lower_bound.json
+          if-no-files-found: error

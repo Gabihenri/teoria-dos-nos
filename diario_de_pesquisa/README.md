@@ -352,3 +352,6 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 
 
 - [Etapa 187 — Comutação entre meridianos e longitudes dos borromeanos — 14/12/2026](etapa-187-comutacao-meridianos-longitudes-borromeanos-2026-12-14.md) — registra a prova da comutação periférica para as três componentes.
+
+
+- [Etapa 188 — Abelianização e informação periférica dos borromeanos — 14/12/2026](etapa-188-abelianizacao-informacao-periferica-borromeanos-2026-12-14.md) — registra a base meridiana de H1 e a distinção entre longitude preferida e paralelo enquadrado.

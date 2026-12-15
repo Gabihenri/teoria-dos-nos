@@ -304,3 +304,6 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 
 
 - [Etapa 187 — Comutação entre meridianos e longitudes dos borromeanos](diario_de_pesquisa/etapa-187-comutacao-meridianos-longitudes-borromeanos-2026-12-14.md) — demonstra que cada comutador meridiano-longitude é conjugado do relator correspondente e verifica as três identidades por palavras livres.
+
+
+- [Etapa 188 — Abelianização e informação periférica dos borromeanos](diario_de_pesquisa/etapa-188-abelianizacao-informacao-periferica-borromeanos-2026-12-14.md) — calcula as imagens homológicas das longitudes preferidas, esclarece a mudança por enquadramento e localiza a informação no quociente comutador.

@@ -1,5 +1,57 @@
 {
   "stage": 458,
-  "status": "pending_workflow_execution",
+  "status": "verified_exact_symbolic_checks_and_ci_success",
+  "generic_2x2_matrix": [
+    [
+      "a",
+      "b"
+    ],
+    [
+      "c",
+      "d"
+    ]
+  ],
+  "base_determinant": "a*d*t**2 - 2*a*d*t + a*d + b**2*t - b*c*t**2 - b*c + c**2*t",
+  "first_enlargement_determinant": "t*(a*d*t**2 - 2*a*d*t + a*d + b**2*t - b*c*t**2 - b*c + c**2*t)",
+  "second_enlargement_determinant": "t*(a*d*t**2 - 2*a*d*t + a*d + b**2*t - b*c*t**2 - b*c + c**2*t)",
+  "basis_change_examples": {
+    "shear_matrix": [
+      [
+        1,
+        "k"
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "swap_matrix": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        0
+      ]
+    ]
+  },
+  "trefoil_polynomial": "t**2 - t + 1",
+  "trefoil_enlarged_polynomial": "t*(t**2 - t + 1)",
+  "checks": {
+    "first_elementary_enlargement_multiplies_by_t": true,
+    "second_elementary_enlargement_multiplies_by_t": true,
+    "unimodular_shear_congruence_preserves_determinant": true,
+    "basis_swap_congruence_preserves_determinant": true,
+    "trefoil_stage457_polynomial_reproduced": true,
+    "trefoil_stabilization_changes_only_by_unit_t": true
+  },
+  "ci_run": 49539651382,
+  "limitations": [
+    "The script verifies symbolic determinant identities for a generic 2x2 block and representative unimodular basis changes.",
+    "The general congruence identity follows from det(P^T C P)=det(P)^2 det(C) and det(P)=±1.",
+    "The geometric theorem that Seifert surfaces are related by isotopy and arc surgeries is cited, not reproved computationally.",
+    "The calculation establishes invariance of the Alexander determinant under S-equivalence; it does not classify knots."
+  ],
   "verifier": "scripts/borromean_stage458_seifert_s_equivalence.py"
 }

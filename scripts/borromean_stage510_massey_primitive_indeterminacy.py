@@ -18,6 +18,7 @@ ROOT=Path(__file__).resolve().parents[1]
 C433=ROOT/"certificados/borromean_stage433_boundary_torus_meridian_matching.json"
 C437=ROOT/"certificados/borromean_stage437_ambient_induced_boundary_orientations.json"
 C508=ROOT/"certificados/borromean_stage508_oriented_massey_boundary_restriction.json"
+C506=ROOT/"certificados/borromean_stage506_three_meridian_aw_products.json"
 OUT=ROOT/"certificados/borromean_stage510_massey_primitive_indeterminacy.json"
 
 def sha_obj(obj):
@@ -135,29 +136,18 @@ def main():
             values[face]=int(left[front])*int(right[back])
         return values
 
-    # Full integral cup-product table on the meridian H^1 basis.
-    # If all nine products are integral coboundaries, the classical
-    # indeterminacy [u1] cup H^1 + H^1 cup [u3] vanishes in H^2.
-    cup_basis_certificates={}
-    for i in (1,2,3):
-        for j in (1,2,3):
-            cup=aw(transformed[f"u{i}"],transformed[f"u{j}"])
-            rhs=Matrix([cup[f] for f in faces])
-            sol,params=delta1.gauss_jordan_solve(rhs)
-            if params.rows:
-                sol=sol.subs({p:0 for p in params})
-            den=1
-            for x in sol:
-                den=sp.ilcm(den,int(x.q))
-            assert den==1,(i,j,den)
-            assert delta1*sol==rhs,(i,j,"cup product not exact")
-            witness={e:int(sol[edge_index[e]]) for e in edges}
-            cup_basis_certificates[f"u{i}_cup_u{j}"]={
-                "integral_coboundary":True,
-                "nonzero_triangle_coefficients":sum(v!=0 for v in cup.values()),
-                "primitive_nonzero_edges":sum(v!=0 for v in witness.values()),
-                "primitive_sha256":hashlib.sha256("\\n".join(str(witness[e]) for e in edges).encode()).hexdigest()
-            }
+    # Reuse the independently approved Stage 506 certificate for all nine
+    # ordered basis cup products; recomputing the nine large linear systems
+    # here would duplicate that exact computation without adding evidence.
+    c506=json.loads(C506.read_text(encoding="utf-8"))
+    assert c506["stage"]==506
+    assert c506["checks"]["meridian_basis_unimodular"]
+    assert c506["checks"]["period_matrix_identity"]
+    assert c506["checks"]["nine_coboundary_equations_solved_exactly"]
+    assert c506["checks"]["all_nine_primitives_integral"]
+    assert len(c506["ordered_cup_products"])==9
+    assert all(v["primitive_denominator"]==1 for v in c506["ordered_cup_products"].values())
+    cup_basis_certificates=c506["ordered_cup_products"]
 
     primitives={}
     products={}

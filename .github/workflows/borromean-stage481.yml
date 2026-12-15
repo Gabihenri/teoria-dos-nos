@@ -1,0 +1,43 @@
+name: Borromean Stage 481 Two-Step Local Rewrite Closure
+on:
+  push:
+    branches: [stage481-two-step-rewrite-closure]
+    paths:
+      - "scripts/borromean_stage481_two_step_rewrite_closure.py"
+      - ".github/workflows/borromean-stage481.yml"
+      - "scripts/borromean_stage480_one_step_braid_rewrites.py"
+      - "scripts/borromean_stage476_length_four_conjugation_optimizer.py"
+      - "scripts/borromean_stage477_artin_action_deduplication.py"
+      - "scripts/borromean_stage468_laurent_growth_profile.py"
+      - "scripts/borromean_stage466_sparse_laurent_dp.py"
+      - "certificados/borromean_stage470_adversarial_laurent_search.json"
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: stage481-two-step-local-rewrites
+  cancel-in-progress: true
+jobs:
+  verify-small:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        strands: [2, 3]
+        shard: [0, 1, 2, 3]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install exact algebra dependency
+        run: python -m pip install sympy==1.14.0
+      - name: Run bounded two-step local rewrite search
+        run: python scripts/borromean_stage481_two_step_rewrite_closure.py --strands ${{ matrix.strands }} --shard-index ${{ matrix.shard }} --shard-count 4
+      - name: Upload bounded-neighborhood certificate
+        uses: actions/upload-artifact@v4
+        with:
+          name: stage481-n${{ matrix.strands }}-shard-${{ matrix.shard }}
+          path: certificados/borromean_stage481_two_step_rewrite_n${{ matrix.strands }}_shard${{ matrix.shard }}of4.json
+          if-no-files-found: error

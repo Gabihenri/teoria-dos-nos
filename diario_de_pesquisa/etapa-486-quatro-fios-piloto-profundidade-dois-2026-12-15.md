@@ -107,3 +107,18 @@ Assim, a função enumera as aplicações de um único relator/inverso da aprese
 A consulta operacional mais recente ainda mostra run #49575343193 em `in_progress`, etapa de busca ativa, upload pendente e sem artefato. `updated_at` continua em 15:24:11Z; os logs do job seguem indisponíveis (`BlobNotFound`). Não foi obtida evidência nova de conclusão, falha ou travamento. Nenhum workflow adicional foi iniciado e `main` continua preservada.
 
 Esta verificação é uma revisão matemática do conjunto de relatores e do escopo de busca, não uma auditoria dos resultados numéricos do piloto.
+
+
+## Análise estática adicional do custo de perfilamento — 15/12/2026
+
+A inspeção de `profile_best` e do certificado-fonte Stage470 esclarece o principal custo potencial do piloto:
+
+- A palavra-base de quatro fios tem 16 cruzamentos.
+- Para um representante-raiz de comprimento até 4 e um endpoint de vizinhança com comprimento intermediário até 8, a palavra conjugada `u · base · u⁻¹` tem comprimento máximo `2·8 + 16 = 32`.
+- `profile_best` constrói o conjunto de rotações cíclicas distintas e executa `run_profile` uma vez por rotação ainda não presente no cache. Portanto, cada candidato pode exigir no máximo 32 avaliações DP novas, mas o total real depende fortemente das colisões no cache global do shard.
+- Com 3.745 endpoints somados por raiz na reprodução BFS preliminar do shard 0, o limite bruto grosseiro seria 119.840 perfis para endpoints, antes de considerar cache e avaliações de baseline. Isso é um teto combinatório conservador, não uma previsão de tempo nem uma contagem observada.
+- O campo `candidate_cyclic_cuts_profiled` não mede essas avaliações: o código soma `word_length` para cada candidato, mesmo quando o cache evita DP. O campo `exact_profile_dp_evaluations` conta efetivamente as avaliações DP reportadas por `profile_best`, incluindo baselines.
+
+A consequência operacional é manter o piloto único e não lançar os outros 63 shards antes de conhecer `exact_profile_dp_evaluations`, o tamanho do cache e o tempo real. Se o piloto terminar com custo alto, a próxima otimização deve preservar o cálculo exato e reduzir redundância de rotações/classes cíclicas, não reduzir silenciosamente a cobertura da busca.
+
+Esta é uma estimativa estática derivada do código e dos limites do protocolo. Nenhuma métrica de tempo ou memória do job foi observada até agora.

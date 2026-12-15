@@ -18,7 +18,7 @@ C,D2,rawpairs,stride,sampled,centers,reps=map(int,m.groups())
 assert (C,D2,rawpairs,stride,sampled,centers,reps)==(1123,1258837,1123**2,100,12589,1123,3)
 pat=re.compile(r"SAMPLE target=(\d+) examined=(\d+) q_length_le32=(\d+) exact_D2_hits=(\d+) seconds=([0-9.eE+-]+) estimated_full_seconds=([0-9.eE+-]+)")
 rows=[]
-for line in lines[1:]:
+for line in [z for z in lines if z.startswith("SAMPLE ")]:
  x=pat.fullmatch(line);assert x,line
  t,n,q,h,sec,est=x.groups();t,n,q,h=int(t),int(n),int(q),int(h);sec,est=float(sec),float(est)
  assert n==sampled*centers and q<=n and h<=q and sec>0 and est>0

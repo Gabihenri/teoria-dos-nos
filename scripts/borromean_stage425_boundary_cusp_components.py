@@ -58,6 +58,13 @@ def main():
     ordered=sorted(comps.values(),key=lambda s:min(s))
     assert len(ordered)==3, [len(c) for c in ordered]
     vertex_component={v:i+1 for i,c in enumerate(ordered) for v in c}
+    edge_component={}
+    for e in boundary_edges:
+        flag=groups[e][0]
+        ends=[root_of[flag[:i]+flag[i+1:]] for i in range(2)]
+        labels={vertex_component[x] for x in ends}
+        assert len(labels)==1
+        edge_component[e]=next(iter(labels))
     records=[]
     for cid,verts in enumerate(ordered,1):
         counts={0:len(verts),1:0,2:0}
@@ -66,11 +73,11 @@ def main():
             ends=[root_of[flag[:i]+flag[i+1:]] for i in range(2)]
             labels={vertex_component[x] for x in ends}
             assert len(labels)==1
-            if next(iter(labels))==cid:counts[1]+=1
+            if edge_component[e]==cid:counts[1]+=1
         for f in boundary_faces:
             flag=groups[f][0]
             vfaces=[root_of[flag[:i]+flag[i+1:]] for i in range(3)]
-            labels={vertex_component[x] for x in vfaces}
+            labels={edge_component[x] for x in vfaces}
             assert len(labels)==1
             if next(iter(labels))==cid:counts[2]+=1
         chi=counts[0]-counts[1]+counts[2]
@@ -84,7 +91,7 @@ def main():
       "total_boundary_cells":{"vertices":96,"edges":288,"faces":192},
       "components":records,
       "checks":{"boundary_subcomplex_counts_match_core":True,"exactly_three_components":True,"every_boundary_edge_has_endpoints_in_one_component":True,"every_boundary_face_has_vertices_in_one_component":True,"each_component_euler_zero":True},
-      "interpretation":"The compact-core model has exactly three connected boundary components; each has Euler characteristic zero. Combined with the orientability and torus-link certificates from Stage 422, this identifies the three boundary components topologically as the three cusp tori at the level of connected components.",
+      "interpretation":"The compact-core model has exactly three connected boundary components; their cell counts need not be equal. Each has Euler characteristic zero. Stage 426 additionally verifies Betti numbers (1,2,1) over three finite fields for each component.",
       "limitations":["This stage does not identify which boundary component corresponds to cusp-link labels 1, 2, and 3 in the separate link reconstruction.","No explicit simplicial chain map from a chosen triangulation of each cusp link to this boundary subcomplex is recorded.","No induced H1 inclusion matrix, kernel, meridian, longitude, or based peripheral path is computed.","Euler characteristic zero alone does not prove each component is a torus; the separate Stage 422 orientable genus-one link certificates supply that classification."],
       "verifier":"scripts/borromean_stage425_boundary_cusp_components.py"
     }

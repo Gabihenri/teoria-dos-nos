@@ -1,0 +1,234 @@
+name: Borromean Stage 485 — Four-strand Artin neighborhood
+on:
+  push:
+    branches: [stage485-four-strand-depth-one-length-eight]
+    paths:
+      - "scripts/borromean_stage485_artin_presentation_four_strands.py"
+      - ".github/workflows/borromean-stage485-four-strand.yml"
+      - "scripts/borromean_stage480_one_step_braid_rewrites.py"
+      - "scripts/borromean_stage477_artin_action_deduplication.py"
+      - "scripts/borromean_stage476_length_four_conjugation_optimizer.py"
+      - "scripts/borromean_stage468_laurent_growth_profile.py"
+      - "scripts/borromean_stage466_sparse_laurent_dp.py"
+      - "certificados/borromean_stage470_adversarial_laurent_search.json"
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: stage485-four-strand-length-eight
+  cancel-in-progress: false
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - strands: 4
+            shard: 0
+            shards: 64
+          - strands: 4
+            shard: 1
+            shards: 64
+          - strands: 4
+            shard: 2
+            shards: 64
+          - strands: 4
+            shard: 3
+            shards: 64
+          - strands: 4
+            shard: 4
+            shards: 64
+          - strands: 4
+            shard: 5
+            shards: 64
+          - strands: 4
+            shard: 6
+            shards: 64
+          - strands: 4
+            shard: 7
+            shards: 64
+          - strands: 4
+            shard: 8
+            shards: 64
+          - strands: 4
+            shard: 9
+            shards: 64
+          - strands: 4
+            shard: 10
+            shards: 64
+          - strands: 4
+            shard: 11
+            shards: 64
+          - strands: 4
+            shard: 12
+            shards: 64
+          - strands: 4
+            shard: 13
+            shards: 64
+          - strands: 4
+            shard: 14
+            shards: 64
+          - strands: 4
+            shard: 15
+            shards: 64
+          - strands: 4
+            shard: 16
+            shards: 64
+          - strands: 4
+            shard: 17
+            shards: 64
+          - strands: 4
+            shard: 18
+            shards: 64
+          - strands: 4
+            shard: 19
+            shards: 64
+          - strands: 4
+            shard: 20
+            shards: 64
+          - strands: 4
+            shard: 21
+            shards: 64
+          - strands: 4
+            shard: 22
+            shards: 64
+          - strands: 4
+            shard: 23
+            shards: 64
+          - strands: 4
+            shard: 24
+            shards: 64
+          - strands: 4
+            shard: 25
+            shards: 64
+          - strands: 4
+            shard: 26
+            shards: 64
+          - strands: 4
+            shard: 27
+            shards: 64
+          - strands: 4
+            shard: 28
+            shards: 64
+          - strands: 4
+            shard: 29
+            shards: 64
+          - strands: 4
+            shard: 30
+            shards: 64
+          - strands: 4
+            shard: 31
+            shards: 64
+          - strands: 4
+            shard: 32
+            shards: 64
+          - strands: 4
+            shard: 33
+            shards: 64
+          - strands: 4
+            shard: 34
+            shards: 64
+          - strands: 4
+            shard: 35
+            shards: 64
+          - strands: 4
+            shard: 36
+            shards: 64
+          - strands: 4
+            shard: 37
+            shards: 64
+          - strands: 4
+            shard: 38
+            shards: 64
+          - strands: 4
+            shard: 39
+            shards: 64
+          - strands: 4
+            shard: 40
+            shards: 64
+          - strands: 4
+            shard: 41
+            shards: 64
+          - strands: 4
+            shard: 42
+            shards: 64
+          - strands: 4
+            shard: 43
+            shards: 64
+          - strands: 4
+            shard: 44
+            shards: 64
+          - strands: 4
+            shard: 45
+            shards: 64
+          - strands: 4
+            shard: 46
+            shards: 64
+          - strands: 4
+            shard: 47
+            shards: 64
+          - strands: 4
+            shard: 48
+            shards: 64
+          - strands: 4
+            shard: 49
+            shards: 64
+          - strands: 4
+            shard: 50
+            shards: 64
+          - strands: 4
+            shard: 51
+            shards: 64
+          - strands: 4
+            shard: 52
+            shards: 64
+          - strands: 4
+            shard: 53
+            shards: 64
+          - strands: 4
+            shard: 54
+            shards: 64
+          - strands: 4
+            shard: 55
+            shards: 64
+          - strands: 4
+            shard: 56
+            shards: 64
+          - strands: 4
+            shard: 57
+            shards: 64
+          - strands: 4
+            shard: 58
+            shards: 64
+          - strands: 4
+            shard: 59
+            shards: 64
+          - strands: 4
+            shard: 60
+            shards: 64
+          - strands: 4
+            shard: 61
+            shards: 64
+          - strands: 4
+            shard: 62
+            shards: 64
+          - strands: 4
+            shard: 63
+            shards: 64
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install exact algebra dependency
+        run: python -m pip install sympy==1.14.0
+      - name: Run depth-one four-strand Artin search with length-eight ceiling
+        run: python scripts/borromean_stage485_artin_presentation_four_strands.py --strands 4 --shard-index ${{ matrix.shard }} --shard-count ${{ matrix.shards }} --depth 1 --max-word-length 8
+      - name: Upload Stage 485 certificate
+        uses: actions/upload-artifact@v4
+        with:
+          name: stage485-n4-shard-${{ matrix.shard }}
+          path: certificados/borromean_stage485_artin_presentation_n4_shard${{ matrix.shard }}of64.json
+          if-no-files-found: error

@@ -1,0 +1,180 @@
+{
+  "stage": 349,
+  "status": "H1_C3_of_Kab_mod_3_is_trivial",
+  "module": "K_ab/3K_ab ~= (F_3)^6",
+  "prime": 3,
+  "action_matrix": [
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      2,
+      1,
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      1,
+      0,
+      2,
+      2
+    ],
+    [
+      0,
+      2,
+      2,
+      2,
+      0,
+      0
+    ],
+    [
+      2,
+      0,
+      1,
+      2,
+      2,
+      2
+    ],
+    [
+      0,
+      1,
+      2,
+      0,
+      1,
+      0
+    ]
+  ],
+  "coboundary_matrix_F_minus_I": [
+    [
+      2,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      2,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      0,
+      2,
+      2
+    ],
+    [
+      0,
+      2,
+      2,
+      1,
+      0,
+      0
+    ],
+    [
+      2,
+      0,
+      1,
+      2,
+      1,
+      2
+    ],
+    [
+      0,
+      1,
+      2,
+      0,
+      1,
+      2
+    ]
+  ],
+  "norm_matrix_I_plus_F_plus_F2": [
+    [
+      1,
+      1,
+      2,
+      0,
+      1,
+      1
+    ],
+    [
+      1,
+      2,
+      2,
+      1,
+      0,
+      2
+    ],
+    [
+      0,
+      2,
+      0,
+      2,
+      1,
+      2
+    ],
+    [
+      1,
+      1,
+      2,
+      0,
+      1,
+      1
+    ],
+    [
+      0,
+      1,
+      0,
+      1,
+      2,
+      1
+    ],
+    [
+      1,
+      1,
+      2,
+      0,
+      1,
+      1
+    ]
+  ],
+  "characteristic_three_identity": "I+F+F^2=(F-I)^2",
+  "ranks_over_F3": {
+    "rank_coboundary": 4,
+    "rank_norm": 2,
+    "dimension_module": 6,
+    "dimension_H1": 0
+  },
+  "checks": {
+    "norm_times_coboundary_zero": true,
+    "norm_equals_coboundary_squared_in_characteristic_three": true,
+    "image_coboundary_equals_kernel_norm_by_dimension": true,
+    "finite_field_gaussian_elimination_exact": true
+  },
+  "interpretation": [
+    "The first abelian finite quotient K_ab/3K_ab detects no nontrivial C3-cocycle classes.",
+    "Together with Stage 347, the abelianization provides no obstruction in integral or mod-three coefficients.",
+    "This does not imply H1(C3,K)=1 and says nothing about nonabelian finite quotients."
+  ],
+  "scope_limits": [
+    "Only the six-dimensional F3-module K_ab/3K_ab is considered.",
+    "No nonabelian quotient of K is classified.",
+    "No conclusion about H1(C3,K) or singular link components is established."
+  ],
+  "verifier": "scripts/borromean_stage349_mod3_H1_kernel_abelianization.py"
+}

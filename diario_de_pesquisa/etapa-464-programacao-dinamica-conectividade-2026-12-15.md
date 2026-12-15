@@ -66,4 +66,4 @@ Medir sistematicamente a fronteira entre largura e comprimento:
 - Certificado: \`certificados/borromean_stage464_frontier_dp.json\`
 - Workflow: \`.github/workflows/borromean-stage464.yml\`
 
-**Status:** aguardando CI.
+**Status:** homologada após correção da identificação inicial das fronteiras. CI run 49542451418 confirmou 148 comparações exatas; run 49542553062 confirmou novamente os testes e preservou os três benchmarks individualmente. O primeiro run falhou por inicialização incorreta, documentada e corrigida.

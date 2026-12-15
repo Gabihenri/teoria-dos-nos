@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Stage 552: finite audit of the global primitive-slope regime partition."""
+"""Stage 552: finite audit of the primitive-slope regime partition."""
 from math import gcd
 
 
@@ -33,17 +33,9 @@ def audit():
             checked += 1
             if delta == 0:
                 delta_zero.append((p, q))
+                assert abs(p) == 6 and abs(q) == 1
             if p == 0:
                 assert delta == 6 and abs(q) == 1
-            if delta >= 1 and P > 0:
-                ss = signs_for(delta, P)
-                assert all(p - 6*q == s*delta for s, _ in ss) or (
-                    -p - 6*(-q) == -(p - 6*q)
-                )
-                if len(ss) == 2:
-                    assert gcd(6, delta) in (3, 6)
-                    assert gcd(6, delta) != 2
-                    assert (P % 36 == 0) if delta == 6 else True
             if delta == 6 and P > 0:
                 ss = signs_for(6, P)
                 assert (len(ss) == 2) == (P % 36 == 0)
@@ -52,22 +44,18 @@ def audit():
                 ss = signs_for(delta, P)
                 if len(ss) == 2:
                     assert g in (3, 6)
-                    assert (1 % g) != ((-1) % g)
+                    assert 1 % g != (-1) % g
 
-    # Delta=0 is a genuine primitive case, not an empty regime.
-    assert (6, 1) in delta_zero
-    assert (-6, -1) in delta_zero
-    assert all(abs(p) == 6 and abs(q) == 1 for p, q in delta_zero)
-
-    # The sole primitive p=0 pair up to simultaneous sign.
+    assert set(delta_zero) == {(6, 1), (-6, -1)}
     assert primitive(0, 1) and abs(0 - 6*1) == 6
-    assert not primitive(0, q) for q in (2, -2, 3, -3)
+    for q in (2, -2, 3, -3):
+        assert not primitive(0, q)
 
     print(f"Primitive slopes checked: {checked}: PASS")
     print("p=0 occurs only at Delta=6, q=+/-1: PASS")
     print("Delta=0 primitive exceptional slope (6,1): DETECTED")
     print("Delta=6 dual signs iff 36 divides P: PASS")
-    print("Hyperbolic dual-sign cases have g=3 or 6: PASS")
+    print("Hyperbolic dual-sign cases have gcd(6,Delta)=3 or 6: PASS")
     print("Stage 552: PASS")
 
 

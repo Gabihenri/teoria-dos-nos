@@ -1,0 +1,283 @@
+{
+  "stage": 343,
+  "status": "bounded_free_word_cocycle_search",
+  "search_domain": {
+    "group": "free group on nine Schreier generators mapping onto K",
+    "cocycle_word_length_max": 3,
+    "twisted_conjugator_word_length_max": 2,
+    "reduced_words_tested": 5526,
+    "alphabet_size": 18
+  },
+  "induced_action": {
+    "sigma_cubed_identity_in_free_schreier_group": true,
+    "generator_images": {
+      "s1": [
+        [
+          "s4",
+          -1
+        ],
+        [
+          "s5",
+          1
+        ],
+        [
+          "s9",
+          1
+        ],
+        [
+          "s3",
+          1
+        ]
+      ],
+      "s2": [
+        [
+          "s4",
+          -1
+        ],
+        [
+          "s5",
+          1
+        ],
+        [
+          "s2",
+          -1
+        ],
+        [
+          "s3",
+          1
+        ],
+        [
+          "s4",
+          1
+        ]
+      ],
+      "s3": [
+        [
+          "s4",
+          -1
+        ],
+        [
+          "s5",
+          1
+        ],
+        [
+          "s2",
+          -1
+        ],
+        [
+          "s3",
+          1
+        ]
+      ],
+      "s4": [
+        [
+          "s3",
+          -1
+        ],
+        [
+          "s7",
+          -1
+        ],
+        [
+          "s8",
+          1
+        ],
+        [
+          "s6",
+          1
+        ]
+      ],
+      "s5": [
+        [
+          "s3",
+          -1
+        ],
+        [
+          "s7",
+          -1
+        ],
+        [
+          "s8",
+          1
+        ],
+        [
+          "s4",
+          1
+        ]
+      ],
+      "s6": [
+        [
+          "s3",
+          -1
+        ]
+      ],
+      "s7": [
+        [
+          "s4",
+          -1
+        ],
+        [
+          "s1",
+          -1
+        ],
+        [
+          "s5",
+          -1
+        ],
+        [
+          "s4",
+          1
+        ]
+      ],
+      "s8": [
+        [
+          "s4",
+          -1
+        ],
+        [
+          "s1",
+          -1
+        ],
+        [
+          "s3",
+          1
+        ]
+      ],
+      "s9": [
+        [
+          "s4",
+          -1
+        ],
+        [
+          "s8",
+          -1
+        ],
+        [
+          "s5",
+          -1
+        ],
+        [
+          "s4",
+          1
+        ]
+      ]
+    }
+  },
+  "results": {
+    "free_norm_one_candidates": 5,
+    "candidates": [
+      [
+        [
+          "s6",
+          1
+        ],
+        [
+          "s3",
+          1
+        ]
+      ],
+      [
+        [
+          "s6",
+          -1
+        ],
+        [
+          "s3",
+          -1
+        ]
+      ],
+      [
+        [
+          "s2",
+          1
+        ],
+        [
+          "s5",
+          -1
+        ],
+        [
+          "s4",
+          1
+        ]
+      ],
+      [
+        [
+          "s2",
+          -1
+        ],
+        [
+          "s3",
+          1
+        ],
+        [
+          "s4",
+          1
+        ]
+      ],
+      [
+        [
+          "s3",
+          -1
+        ],
+        [
+          "s2",
+          1
+        ],
+        [
+          "s4",
+          -1
+        ]
+      ]
+    ],
+    "coboundary_witnesses_found": 5,
+    "witnesses": {
+      "[[\"s6\",1],[\"s3\",1]]": [
+        [
+          "s6",
+          -1
+        ]
+      ],
+      "[[\"s6\",-1],[\"s3\",-1]]": [
+        [
+          "s6",
+          1
+        ]
+      ],
+      "[[\"s2\",1],[\"s5\",-1],[\"s4\",1]]": [
+        [
+          "s3",
+          -1
+        ]
+      ],
+      "[[\"s2\",-1],[\"s3\",1],[\"s4\",1]]": [
+        [
+          "s3",
+          -1
+        ],
+        [
+          "s2",
+          1
+        ]
+      ],
+      "[[\"s3\",-1],[\"s2\",1],[\"s4\",-1]]": [
+        [
+          "s2",
+          -1
+        ],
+        [
+          "s3",
+          1
+        ]
+      ]
+    },
+    "candidates_without_bounded_witness": []
+  },
+  "interpretation": [
+    "Every listed candidate has norm exactly one by free reduction, hence defines a cocycle in K.",
+    "Every listed witness proves the corresponding candidate is a twisted coboundary.",
+    "Absence of a witness up to length two is not evidence of nontriviality.",
+    "The search does not detect cocycles whose norm is a nontrivial product of conjugates of the Schreier relators.",
+    "This finite search does not classify H^1(C3,K) or H^1(C3,G)."
+  ],
+  "verifier": "scripts/borromean_stage343_bounded_kernel_cocycle_search.py"
+}

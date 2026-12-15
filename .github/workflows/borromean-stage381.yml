@@ -23,3 +23,5 @@ jobs:
 # Re-run after the complete Stage 381 certificate was committed.
 
 # Verification script includes exact rank computation and the committed certificate.
+
+# Re-run to inspect exact generated Magnus matrices.

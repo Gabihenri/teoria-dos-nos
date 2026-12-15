@@ -390,8 +390,6 @@
         0,
         0,
         0,
-        0,
-        0,
         1,
         1,
         1,
@@ -518,5 +516,11 @@
     "The one-dimensional kernels have not yet been given primitive generators in geometric edge-cycle coordinates.",
     "No meridian/longitude identification or matching of combinatorial boundary components with cusp labels is made.",
     "The target Z^3 basis is algorithmic, not the Wirtinger meridian basis."
-  ]
+  ],
+  "audit_correction": {
+    "reason": "The manually transcribed component-2 generator multiplier vector had 147 entries, while its source presentation has 145 generators. Replaced it with the exact 145-entry vector emitted by the successful Stage 431 CI run.",
+    "source_workflow_run": 49528293731,
+    "source_job_id": 152485535107,
+    "all_multiplier_lengths_match_generator_counts": true
+  }
 }

@@ -51,7 +51,7 @@ def main():
   assert doc["matched_wirtinger_component"]==int(expected[i][1])
   assert all(doc["checks"].values())
   assert doc["fixed_global_marking"]=="component_markings['1']"
-  assert doc["normalization"]["both_pair_entries_simultaneously_conjugated_by_q"] if i in (1,3) else doc["normalization"]["peripheral_pair_identification_verified"]
+  assert doc["normalization"]["both_pair_entries_simultaneously_conjugated_by_q"] if i in (1,3) else doc["checks"]["peripheral_pair_identification_verified"]
  # Every based longitude uses the inverse preferred longitude, coherently across all tori.
  assert all(doc["normalization"].get("based_longitude_equals_q_lambda2_inverse_q_inverse",False) if i==1 else
             doc["normalization"].get("longitude_equals_preferred_inverse_modulo_R3",False) if i==2 else

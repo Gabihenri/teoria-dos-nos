@@ -52,8 +52,10 @@ jobs:
           assert c["search"]["total_s4_representations_covered_including_stage582_witness"]==3168
           assert c["search"]["stage582_survivor_lists_match_archived_full_output"] is True
           assert c["summary"]["stage582_survivors_retested"]==expected
+          assert c["summary"]["additional_representation_tests_performed"]==expected*3167
           assert len(c["per_sign_pattern"])==1
           assert c["per_sign_pattern"][0]["initial_stage582_survivors"]==expected
+          assert c["per_sign_pattern"][0]["tested_against_all_other_s4_representations"]==expected*3167
           print(f"Stage 583 sign shard {i}: PASS")
           PY
       - name: Upload sign-pattern certificate
@@ -92,6 +94,7 @@ jobs:
           rejected=sum(s["summary"]["candidates_separated_by_additional_S4_representations"] for s in shards)
           survivors=sum(s["summary"]["candidates_surviving_every_homomorphism_to_S4"] for s in shards)
           assert initial==19160
+          assert tests==19160*3167
           assert sum(x["initial_stage582_survivors"] for x in per_sign)==19160
           assert all(s["search"]["stage582_survivor_lists_match_archived_full_output"] is True for s in shards)
           c={

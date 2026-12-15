@@ -1,1 +1,1088 @@
-{"stage":568,"status":"pending_generation_by_verifier","verifier":"scripts/borromean_c3_orientation_compatibility_stage568.py"}
+{
+  "stage": 568,
+  "status": "c3_orientation_compatibility_verified",
+  "inputs": {
+    "linking_matrix": "certificados/borromean_stage366_equivariant_linking_matrix.json",
+    "signed_gauss_code": "certificados/borromean_stage368_signed_gauss_code.json",
+    "orientation_action": "certificados/multicomponent_gauss_orientation_stage567.json"
+  },
+  "component_order": [
+    "L1",
+    "L2",
+    "L3",
+    "A"
+  ],
+  "deck_permutation": {
+    "L1": "L2",
+    "L2": "L3",
+    "L3": "L1",
+    "A": "A"
+  },
+  "crossing_deck_permutation": {
+    "C2": "C3",
+    "C3": "C1",
+    "C1": "C2",
+    "C4": "C5",
+    "C5": "C6",
+    "C6": "C4"
+  },
+  "crossing_orbits": [
+    [
+      "C1",
+      "C2",
+      "C3"
+    ],
+    [
+      "C4",
+      "C5",
+      "C6"
+    ]
+  ],
+  "base_signed_gauss_is_C3_equivariant": true,
+  "orientation_cases": [
+    {
+      "orientation_signs": {
+        "L1": -1,
+        "L2": -1,
+        "L3": -1,
+        "A": -1
+      },
+      "linking_matrix": [
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          0
+        ]
+      ],
+      "linking_matrix_C3_invariant": true,
+      "signed_gauss_C3_equivariant": true,
+      "signed_deck_matrix": [
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "signed_deck_action_has_order_three": true,
+      "oriented_C3_compatible": true
+    },
+    {
+      "orientation_signs": {
+        "L1": -1,
+        "L2": -1,
+        "L3": -1,
+        "A": 1
+      },
+      "linking_matrix": [
+        [
+          0,
+          0,
+          0,
+          -1
+        ],
+        [
+          0,
+          0,
+          0,
+          -1
+        ],
+        [
+          0,
+          0,
+          0,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          0
+        ]
+      ],
+      "linking_matrix_C3_invariant": true,
+      "signed_gauss_C3_equivariant": true,
+      "signed_deck_matrix": [
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "signed_deck_action_has_order_three": true,
+      "oriented_C3_compatible": true
+    },
+    {
+      "orientation_signs": {
+        "L1": -1,
+        "L2": -1,
+        "L3": 1,
+        "A": -1
+      },
+      "linking_matrix": [
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          -1
+        ],
+        [
+          1,
+          1,
+          -1,
+          0
+        ]
+      ],
+      "linking_matrix_C3_invariant": false,
+      "signed_gauss_C3_equivariant": false,
+      "signed_deck_matrix": [
+        [
+          0,
+          0,
+          -1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "signed_deck_action_has_order_three": true,
+      "oriented_C3_compatible": false
+    },
+    {
+      "orientation_signs": {
+        "L1": -1,
+        "L2": -1,
+        "L3": 1,
+        "A": 1
+      },
+      "linking_matrix": [
+        [
+          0,
+          0,
+          0,
+          -1
+        ],
+        [
+          0,
+          0,
+          0,
+          -1
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          -1,
+          -1,
+          1,
+          0
+        ]
+      ],
+      "linking_matrix_C3_invariant": false,
+      "signed_gauss_C3_equivariant": false,
+      "signed_deck_matrix": [
+        [
+          0,
+          0,
+          -1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "signed_deck_action_has_order_three": true,
+      "oriented_C3_compatible": false
+    },
+    {
+      "orientation_signs": {
+        "L1": -1,
+        "L2": 1,
+        "L3": -1,
+        "A": -1
+      },
+      "linking_matrix": [
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          -1
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          -1,
+          1,
+          0
+        ]
+      ],
+      "linking_matrix_C3_invariant": false,
+      "signed_gauss_C3_equivariant": false,
+      "signed_deck_matrix": [
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          -1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "signed_deck_action_has_order_three": true,
+      "oriented_C3_compatible": false
+    },
+    {
+      "orientation_signs": {
+        "L1": -1,
+        "L2": 1,
+        "L3": -1,
+        "A": 1
+      },
+      "linking_matrix": [
+        [
+          0,
+          0,
+          0,
+          -1
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          -1
+        ],
+        [
+          -1,
+          1,
+          -1,
+          0
+        ]
+      ],
+      "linking_matrix_C3_invariant": false,
+      "signed_gauss_C3_equivariant": false,
+      "signed_deck_matrix": [
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          -1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "signed_deck_action_has_order_three": true,
+      "oriented_C3_compatible": false
+    },
+    {
+      "orientation_signs": {
+        "L1": -1,
+        "L2": 1,
+        "L3": 1,
+        "A": -1
+      },
+      "linking_matrix": [
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          -1
+        ],
+        [
+          0,
+          0,
+          0,
+          -1
+        ],
+        [
+          1,
+          -1,
+          -1,
+          0
+        ]
+      ],
+      "linking_matrix_C3_invariant": false,
+      "signed_gauss_C3_equivariant": false,
+      "signed_deck_matrix": [
+        [
+          0,
+          0,
+          -1,
+          0
+        ],
+        [
+          -1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "signed_deck_action_has_order_three": true,
+      "oriented_C3_compatible": false
+    },
+    {
+      "orientation_signs": {
+        "L1": -1,
+        "L2": 1,
+        "L3": 1,
+        "A": 1
+      },
+      "linking_matrix": [
+        [
+          0,
+          0,
+          0,
+          -1
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          -1,
+          1,
+          1,
+          0
+        ]
+      ],
+      "linking_matrix_C3_invariant": false,
+      "signed_gauss_C3_equivariant": false,
+      "signed_deck_matrix": [
+        [
+          0,
+          0,
+          -1,
+          0
+        ],
+        [
+          -1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "signed_deck_action_has_order_three": true,
+      "oriented_C3_compatible": false
+    },
+    {
+      "orientation_signs": {
+        "L1": 1,
+        "L2": -1,
+        "L3": -1,
+        "A": -1
+      },
+      "linking_matrix": [
+        [
+          0,
+          0,
+          0,
+          -1
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          -1,
+          1,
+          1,
+          0
+        ]
+      ],
+      "linking_matrix_C3_invariant": false,
+      "signed_gauss_C3_equivariant": false,
+      "signed_deck_matrix": [
+        [
+          0,
+          0,
+          -1,
+          0
+        ],
+        [
+          -1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "signed_deck_action_has_order_three": true,
+      "oriented_C3_compatible": false
+    },
+    {
+      "orientation_signs": {
+        "L1": 1,
+        "L2": -1,
+        "L3": -1,
+        "A": 1
+      },
+      "linking_matrix": [
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          -1
+        ],
+        [
+          0,
+          0,
+          0,
+          -1
+        ],
+        [
+          1,
+          -1,
+          -1,
+          0
+        ]
+      ],
+      "linking_matrix_C3_invariant": false,
+      "signed_gauss_C3_equivariant": false,
+      "signed_deck_matrix": [
+        [
+          0,
+          0,
+          -1,
+          0
+        ],
+        [
+          -1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "signed_deck_action_has_order_three": true,
+      "oriented_C3_compatible": false
+    },
+    {
+      "orientation_signs": {
+        "L1": 1,
+        "L2": -1,
+        "L3": 1,
+        "A": -1
+      },
+      "linking_matrix": [
+        [
+          0,
+          0,
+          0,
+          -1
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          -1
+        ],
+        [
+          -1,
+          1,
+          -1,
+          0
+        ]
+      ],
+      "linking_matrix_C3_invariant": false,
+      "signed_gauss_C3_equivariant": false,
+      "signed_deck_matrix": [
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          -1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "signed_deck_action_has_order_three": true,
+      "oriented_C3_compatible": false
+    },
+    {
+      "orientation_signs": {
+        "L1": 1,
+        "L2": -1,
+        "L3": 1,
+        "A": 1
+      },
+      "linking_matrix": [
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          -1
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          -1,
+          1,
+          0
+        ]
+      ],
+      "linking_matrix_C3_invariant": false,
+      "signed_gauss_C3_equivariant": false,
+      "signed_deck_matrix": [
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          -1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "signed_deck_action_has_order_three": true,
+      "oriented_C3_compatible": false
+    },
+    {
+      "orientation_signs": {
+        "L1": 1,
+        "L2": 1,
+        "L3": -1,
+        "A": -1
+      },
+      "linking_matrix": [
+        [
+          0,
+          0,
+          0,
+          -1
+        ],
+        [
+          0,
+          0,
+          0,
+          -1
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          -1,
+          -1,
+          1,
+          0
+        ]
+      ],
+      "linking_matrix_C3_invariant": false,
+      "signed_gauss_C3_equivariant": false,
+      "signed_deck_matrix": [
+        [
+          0,
+          0,
+          -1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "signed_deck_action_has_order_three": true,
+      "oriented_C3_compatible": false
+    },
+    {
+      "orientation_signs": {
+        "L1": 1,
+        "L2": 1,
+        "L3": -1,
+        "A": 1
+      },
+      "linking_matrix": [
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          -1
+        ],
+        [
+          1,
+          1,
+          -1,
+          0
+        ]
+      ],
+      "linking_matrix_C3_invariant": false,
+      "signed_gauss_C3_equivariant": false,
+      "signed_deck_matrix": [
+        [
+          0,
+          0,
+          -1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "signed_deck_action_has_order_three": true,
+      "oriented_C3_compatible": false
+    },
+    {
+      "orientation_signs": {
+        "L1": 1,
+        "L2": 1,
+        "L3": 1,
+        "A": -1
+      },
+      "linking_matrix": [
+        [
+          0,
+          0,
+          0,
+          -1
+        ],
+        [
+          0,
+          0,
+          0,
+          -1
+        ],
+        [
+          0,
+          0,
+          0,
+          -1
+        ],
+        [
+          -1,
+          -1,
+          -1,
+          0
+        ]
+      ],
+      "linking_matrix_C3_invariant": true,
+      "signed_gauss_C3_equivariant": true,
+      "signed_deck_matrix": [
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "signed_deck_action_has_order_three": true,
+      "oriented_C3_compatible": true
+    },
+    {
+      "orientation_signs": {
+        "L1": 1,
+        "L2": 1,
+        "L3": 1,
+        "A": 1
+      },
+      "linking_matrix": [
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          1,
+          1,
+          0
+        ]
+      ],
+      "linking_matrix_C3_invariant": true,
+      "signed_gauss_C3_equivariant": true,
+      "signed_deck_matrix": [
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "signed_deck_action_has_order_three": true,
+      "oriented_C3_compatible": true
+    }
+  ],
+  "summary": {
+    "all_four_component_orientation_choices_checked": 16,
+    "choices_preserving_oriented_C3": 4,
+    "choices_breaking_oriented_C3": 12,
+    "preserving_condition": "e_L1=e_L2=e_L3; e_A is independent",
+    "matrix_and_signed_gauss_agree_on_compatibility": true,
+    "signed_deck_action_has_order_three_for_all_choices": true
+  },
+  "mathematical_interpretation": [
+    "The unoriented deck permutation remains C3 for all orientation-coordinate choices.",
+    "In the reoriented basis the action is conjugated by D and still has order three.",
+    "The oriented link marking is C3-compatible exactly when the three Borromean component orientations agree; the axis orientation is independent because the deck action fixes A.",
+    "The same condition is detected by invariance of the full linking matrix and equivariance of the signed Gauss code."
+  ],
+  "limitations": [
+    "The Gauss certificate covers the three Borromean components only; the axis A is represented in the four-component linking matrix but not in the Gauss diagram.",
+    "This verifies combinatorial and H1-level compatibility, not an equivariant ambient isotopy or a lift to the full nonabelian peripheral group.",
+    "The crossing-label permutation is checked against the fixed Stage 368 signed diagram; no general diagram automorphism solver is implemented."
+  ],
+  "verifier": "scripts/borromean_c3_orientation_compatibility_stage568.py"
+}

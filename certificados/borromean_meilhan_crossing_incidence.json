@@ -119,5 +119,6 @@
     "No meridian m_i has been identified with the knot-strand cusp."
   ],
   "verifier": "scripts/borromean_meilhan_crossing_incidence.py",
-  "workflow_run": "pending"
+  "workflow_run": "https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49470100874",
+  "workflow_conclusion": "success"
 }

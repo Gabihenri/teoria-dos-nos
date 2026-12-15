@@ -52,5 +52,10 @@
     "The knot-strand cusp is still not identified with m1, m2, or m3."
   ],
   "verifier": "scripts/borromean_meilhan_geometry_data_audit.py",
-  "ci_workflow": ".github/workflows/python-tests.yml"
+  "ci_workflow": ".github/workflows/python-tests.yml",
+  "subsequent_resolution": {
+    "stage": 294,
+    "summary": "A ambiguidade dos dados de incidência isolados foi resolvida ao acrescentar a relação local 3D entre meridianos positivos e conjugação de Wirtinger. Sob a convenção de projeção voltada ao leitor, o vetor de expoentes seleciona a máscara 56; a máscara 7 é o espelho oposto.",
+    "certificate": "certificados/borromean_local_3d_wirtinger_stage294.json"
+  }
 }

@@ -93,7 +93,7 @@ def main():
         ],
         "next_obligation": "Produce explicit products of conjugates of A^±1 and B^±1 for sigma(A) and sigma(B), or derive them mechanically from the Wirtinger relator permutation with a checked Nielsen substitution."
     }
-    OUT.write_text(json.dumps(payload, indent=2) + "\\n", encoding="utf-8")
+    OUT.write_text(json.dumps(payload, indent=2) + "\n", encoding="utf-8")
     print("sigma^3 on generators: PASS")
     print("sigma^3 on A,B: PASS")
     print("Relator orbit computed by exact free reduction: PASS")

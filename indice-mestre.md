@@ -676,3 +676,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 - [Etapa 381 — Expansão de Magnus de grau 2 e quociente nilpotente de classe 2](diario_de_pesquisa/etapa-381-magnus-grau-dois-quotiente-classe-dois-2026-12-15.md) — as duas apresentações geram a mesma rede primitiva no grau comutador 2; esse invariante não as distingue.
 
 - [Etapa 382 — Expansão de Magnus até grau 3](diario_de_pesquisa/etapa-382-magnus-grau-tres-2026-12-15.md) — os termos lineares e quadráticos desaparecem; os termos cúbicos dos relatores correspondentes são opostos.
+
+- [Etapa 383 — Base de Lyndon–Hall em grau 3](diario_de_pesquisa/etapa-383-base-lyndon-hall-grau-tres-2026-12-15.md) — coordenadas exatas e igualdade das redes primitivas de classes iniciais.

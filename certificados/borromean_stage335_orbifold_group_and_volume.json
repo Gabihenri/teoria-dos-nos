@@ -1,0 +1,181 @@
+{
+  "stage": 335,
+  "status": "orbifold_group_and_exact_volume_recorded",
+  "orbifold_group": {
+    "presentation": {
+      "generators": [
+        "g68",
+        "g665",
+        "g668",
+        "t"
+      ],
+      "relators": {
+        "A": [
+          [
+            "g68",
+            -1
+          ],
+          [
+            "g665",
+            1
+          ],
+          [
+            "g668",
+            1
+          ],
+          [
+            "g665",
+            -1
+          ],
+          [
+            "g68",
+            1
+          ],
+          [
+            "g665",
+            1
+          ],
+          [
+            "g68",
+            -1
+          ],
+          [
+            "g668",
+            -1
+          ],
+          [
+            "g68",
+            1
+          ],
+          [
+            "g665",
+            -1
+          ]
+        ],
+        "B": [
+          [
+            "g68",
+            -1
+          ],
+          [
+            "g665",
+            1
+          ],
+          [
+            "g668",
+            -1
+          ],
+          [
+            "g665",
+            -1
+          ],
+          [
+            "g668",
+            1
+          ],
+          [
+            "g68",
+            1
+          ],
+          [
+            "g665",
+            -1
+          ],
+          [
+            "g668",
+            -1
+          ],
+          [
+            "g665",
+            1
+          ],
+          [
+            "g668",
+            1
+          ]
+        ],
+        "t_order": "t^3 = 1",
+        "conjugation": {
+          "t_g68_tinv": [
+            [
+              "g68",
+              -1
+            ],
+            [
+              "g665",
+              1
+            ],
+            [
+              "g668",
+              1
+            ]
+          ],
+          "t_g665_tinv": [
+            [
+              "g68",
+              -1
+            ],
+            [
+              "g665",
+              1
+            ]
+          ],
+          "t_g668_tinv": [
+            [
+              "g665",
+              -1
+            ]
+          ]
+        }
+      },
+      "notation": "Pi = G semidirect_sigma C3, with t g t^-1 = sigma(g)"
+    },
+    "torsion": {
+      "element": "t",
+      "order": 3,
+      "geometric_role": "local isotropy generator along the singular geodesic locus"
+    },
+    "centralizer_structure": {
+      "C_Pi_t": "C3 x Z",
+      "C_G_t": "Fix_G(sigma) is infinite cyclic",
+      "generator": "h (not yet expressed as a word in g68,g665,g668)",
+      "geometric_role": "translation subgroup along a fixed geodesic axis"
+    }
+  },
+  "quotient_cusp": {
+    "count": 1,
+    "stabilizer_in_C3": "trivial, since C3 cyclically permutes the three cusp ends",
+    "peripheral_group": "Z^2",
+    "meridian_longitude_marking": "(m1, lambda1^-1), with the other two component markings conjugate under t",
+    "boundary_type": "torus"
+  },
+  "singular_locus": {
+    "local_isotropy": "C3",
+    "components": "one or more closed geodesics; exact number remains undetermined",
+    "axis_stabilizer": "C3 x Z"
+  },
+  "volume": {
+    "original_manifold": "2 v_8",
+    "quotient_orbifold": "2 v_8 / 3",
+    "v_8": "volume of a regular ideal hyperbolic octahedron",
+    "reason": "The Borromean complement decomposes into two regular ideal octahedra; the orbifold quotient has degree three, so hyperbolic volume scales by 1/3."
+  },
+  "checks": {
+    "two_distinct_relators_in_G": true,
+    "sigma_conjugation_relations_recorded": true,
+    "sigma_has_order_three": true,
+    "orbifold_extension_is_split": true,
+    "one_torus_cusp": true,
+    "quotient_peripheral_group_is_Z2": true,
+    "singular_axis_stabilizer_has_C3_times_Z_structure": true,
+    "volume_ratio_is_one_third": true
+  },
+  "interpretation": "The quotient orbifold has group G semidirect_sigma C3, one torus cusp with peripheral group Z^2, and singular geodesic components whose stabilizer is C3 x Z. Its exact volume is 2v8/3.",
+  "limitations": [
+    "The primitive generator h of Fix_G(sigma) is not yet found as a word in the Tietze generators.",
+    "The number of singular geodesic components is not determined.",
+    "No geodesic lengths, complex lengths, or cusp shape of the quotient are computed.",
+    "The exact volume uses the standard two-regular-ideal-octahedron decomposition of the Borromean complement."
+  ],
+  "verifier": "scripts/borromean_stage335_orbifold_group_and_volume.py"
+}

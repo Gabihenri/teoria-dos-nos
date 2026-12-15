@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430" role="img" aria-labelledby="title desc">
+<title id="title">Os três movimentos de Reidemeister</title>
+<desc id="desc">Diagramas esquemáticos dos movimentos locais tipo I, II e III, com os arcos superiores contínuos e lacunas nos arcos inferiores nos cruzamentos.</desc>
+<rect width="1200" height="430" fill="white"/>
+<style>
+.title{font: bold 25px sans-serif;fill:#172033}.sub{font:16px sans-serif;fill:#344054}.curve{fill:none;stroke:#172033;stroke-width:5;stroke-linecap:round;stroke-linejoin:round}.under{fill:none;stroke:white;stroke-width:12;stroke-linecap:round}.panel{fill:#f8fafc;stroke:#cbd5e1;stroke-width:2}.label{font:bold 20px sans-serif;fill:#172033}.arrow{font:30px sans-serif;fill:#475467}
+</style>
+<text x="600" y="38" text-anchor="middle" class="title">Movimentos de Reidemeister — equivalências locais</text>
+<rect x="20" y="65" width="365" height="340" rx="14" class="panel"/>
+<rect x="418" y="65" width="365" height="340" rx="14" class="panel"/>
+<rect x="816" y="65" width="365" height="340" rx="14" class="panel"/>
+<text x="202" y="100" text-anchor="middle" class="label">Tipo I</text>
+<text x="600" y="100" text-anchor="middle" class="label">Tipo II</text>
+<text x="998" y="100" text-anchor="middle" class="label">Tipo III</text>
+<!-- RI: kink versus straight arc -->
+<path class="curve" d="M70 250 C120 250 130 250 160 250 C190 250 190 205 230 205 C270 205 270 295 230 295 C205 295 205 250 245 250 L335 250"/>
+<path class="curve" d="M70 340 L335 340"/>
+<text x="202" y="380" text-anchor="middle" class="sub">torção local ↔ arco simples</text>
+<!-- RII: two opposite crossings -->
+<path class="curve" d="M455 175 C520 175 520 325 600 325 C680 325 680 175 745 175"/>
+<path class="curve" d="M455 325 C520 325 520 175 600 175 C680 175 680 325 745 325"/>
+<path class="under" d="M574 225 C590 250 610 250 626 225"/>
+<path class="curve" d="M574 225 C590 250 610 250 626 225"/>
+<text x="600" y="380" text-anchor="middle" class="sub">par de cruzamentos opostos ↔ nenhum</text>
+<!-- RIII: three strands sliding past a crossing -->
+<path class="curve" d="M850 160 C920 160 930 270 1000 270 C1070 270 1080 160 1145 160"/>
+<path class="curve" d="M850 235 C920 235 930 345 1000 345 C1070 345 1080 235 1145 235"/>
+<path class="curve" d="M850 345 C920 345 930 235 1000 235 C1070 235 1080 345 1145 345"/>
+<path class="under" d="M970 252 C985 238 1015 238 1030 252"/>
+<path class="curve" d="M970 252 C985 238 1015 238 1030 252"/>
+<text x="998" y="390" text-anchor="middle" class="sub">um arco desliza sobre um cruzamento</text>
+</svg>

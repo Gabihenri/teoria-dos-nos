@@ -792,3 +792,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 - [Etapa 440 — busca limitada de conjugadores por reduções de Dehn](diario_de_pesquisa/etapa-440-busca-conjugadores-dehn-2026-12-15.md) — teste de conjugação no grupo de Wirtinger com substituições exatas de subpalavras dos relatores; execução verificada: workflow 49532336082, job verify-stage440 success; apenas a meridiana da fronteira 2 foi certificada como exatamente m1, demais testes inconclusivos.
 
 - [Etapa 441 — auditoria de pequena-cancelatividade da apresentação de Wirtinger](diario_de_pesquisa/etapa-441-auditoria-pequena-cancelatividade-2026-12-15.md) — maior piece de comprimento 5 em relatores de comprimento 10; C'(1/6) não se aplica; execução verificada: workflow 49532693462, job verify-stage441 success; 60 palavras simetrizadas, maior piece 5/10, C'(1/6) falha.
+
+- [Etapa 442 — certificado explícito de van Kampen para a redundância de R1](diario_de_pesquisa/etapa-442-certificado-van-kampen-redundancia-r1-2026-12-15.md) — expansão de R1 como produto de dois conjugados de R3⁻¹ e R2⁻¹; CI pendente.

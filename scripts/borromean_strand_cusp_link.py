@@ -12,6 +12,14 @@ import re
 from collections import Counter, defaultdict
 
 FACES = ("012", "013", "023", "123")
+# Figure 2.3(B) labels each cusp triangle by Δ_i^j.
+# Table 2.2 gives the exact bijection to tetrahedron indices t=0,...,7.
+FIGURE_LABEL_TO_TETRAHEDRON = {
+    (1, 1): 0, (1, 2): 1, (1, 3): 2, (1, 4): 3,
+    (2, 1): 4, (2, 2): 5, (2, 3): 6, (2, 4): 7,
+}
+assert sorted(FIGURE_LABEL_TO_TETRAHEDRON.values()) == list(range(8))
+
 ROWS = (
     ("3(013)", "1(012)", "1(013)", "5(132)"),
     ("0(013)", "0(023)", "2(021)", "4(132)"),

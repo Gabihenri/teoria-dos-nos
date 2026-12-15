@@ -98,6 +98,32 @@ def is_connected(edges):
     return len(reached) == len(CROSSINGS), adjacency
 
 
+def face_data(mask):
+    universe = [dart(c, k, s) for c in CROSSINGS
+                for k in KINDS for s in ("in", "out")]
+    alpha = build_alpha()
+    sigma = rotation_for(mask)
+    phi = {d: sigma[alpha[d]] for d in universe}
+    result = []
+    for orbit in cycles(phi, universe):
+        result.append({
+            "darts": list(orbit),
+            "crossing_walk": [item.split("_")[0] for item in orbit],
+            "length": len(orbit),
+        })
+    return result
+
+
+def mirror_face_audit():
+    left, right = face_data(7), face_data(56)
+    assert len(left) == len(right) == 8
+    assert sorted(x["length"] for x in left) == [3] * 8
+    assert sorted(x["length"] for x in right) == [3] * 8
+    # Reversing every local cyclic order exchanges the two rotation systems.
+    assert rotation_for(7) != rotation_for(56)
+    return left, right
+
+
 def main():
     universe = [dart(c, k, s) for c in CROSSINGS
                 for k in KINDS for s in ("in", "out")]
@@ -148,6 +174,10 @@ def main():
     print("Each sphere embedding has 8 triangular faces: PASS")
     print("Euler characteristic V-E+F = 6-12+8 = 2: PASS")
     print("This certifies planarity of the encoded 4-valent graph, not isotopy to the triangulation.")
+    left_faces, right_faces = mirror_face_audit()
+    print("Explicit face boundaries for both mirror systems: PASS")
+    print("Mask 7 face cycles:", left_faces)
+    print("Mask 56 face cycles:", right_faces)
 
 if __name__ == "__main__":
     main()

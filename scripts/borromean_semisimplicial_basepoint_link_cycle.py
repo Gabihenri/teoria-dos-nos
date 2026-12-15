@@ -70,14 +70,14 @@ def main():
         actions.append({"v":vm,"e":em,"t":tm,"ts":ts})
     records=[]
     for i,a in enumerate(actions):
-        assert a["v"][V0]==V0 or i not in [0]
-        perm=[cycle.index(a["e"][e]) for e in cycle]
+        fixes=a["v"][V0]==V0
+        perm=[cycle.index(a["e"][e]) for e in cycle] if fixes else None
         # A simplicial automorphism of the link cycle is a dihedral permutation.
-        shifts=[k for k in range(6) if perm==[(j+k)%6 for j in range(6)]]
-        reversals=[k for k in range(6) if perm==[(k-j)%6 for j in range(6)]]
+        shifts=[k for k in range(6) if perm==[(j+k)%6 for j in range(6)]] if fixes else []
+        reversals=[k for k in range(6) if perm==[(k-j)%6 for j in range(6)]] if fixes else []
         records.append({
           "group_index":i,
-          "fixes_basepoint":a["v"][V0]==V0,
+          "fixes_basepoint":fixes,
           "link_edge_permutation_indices":perm,
           "cyclic_shift":shifts[0] if shifts else None,
           "is_link_reflection":bool(reversals),

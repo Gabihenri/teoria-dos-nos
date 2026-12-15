@@ -1,0 +1,50 @@
+name: Borromean S4 Finite Quotient Obstruction Stage 581
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage581_s4_finite_quotient_obstruction.py"
+      - ".github/workflows/borromean-stage581-s4-finite-quotient-obstruction.yml"
+      - "certificados/borromean_stage581_s4_finite_quotient_obstruction.json"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Enumerate S4 representations and test maps
+        run: python scripts/borromean_stage581_s4_finite_quotient_obstruction.py
+      - name: Validate certificate
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          c=json.loads(Path("certificados/borromean_stage581_s4_finite_quotient_obstruction.json").read_text())
+          assert c["stage"]==581
+          assert c["search"]["assignments_examined"]==13824
+          assert c["search"]["homomorphisms_satisfying_all_three_relators"]==3168
+          assert c["search"]["nonabelian_homomorphisms"]==2664
+          assert len(c["results"])==3
+          for r in c["results"]:
+              assert len(r["tests"])==2
+              assert all(t["representations_separating_map"]==144 for t in r["tests"])
+              assert all(t["nonabelian_representations_separating_map"]==144 for t in r["tests"])
+              assert all(not t["map_descends_to_presented_group"] for t in r["tests"])
+              assert all(t["witness"] is not None for t in r["tests"])
+          assert c["summary"]["pure_maps_descending_to_group"]==0
+          print("Stage 581 exhaustive S4 quotient obstruction: PASS")
+          PY
+          git diff --exit-code -- certificados/borromean_stage581_s4_finite_quotient_obstruction.json
+      - name: Upload Stage 581 certificate
+        uses: actions/upload-artifact@v4
+        with:
+          name: borromean-stage581-s4-certificate
+          path: certificados/borromean_stage581_s4_finite_quotient_obstruction.json
+          if-no-files-found: error

@@ -458,3 +458,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa 228 — Triangulação ideal explícita do exterior Borromeano — 15/12/2026](etapa-228-triangulacao-ideal-borromeanos-2026-12-15.md) — registra a triangulação de oito tetraedros e auditoria exata dos emparelhamentos; prepara a construção do núcleo compacto.
 
 - [Etapa 229 — Truncamento ideal e as três superfícies de cúspide — 15/12/2026](etapa-229-truncamento-cuspides-toros-borromeanos-2026-12-15.md) — constrói e audita as três superfícies de fronteira toroidais da triangulação ideal.
+
+- [Etapa 230 — Núcleo compacto: truncamento tridimensional da triangulação ideal — 15/12/2026](etapa-230-nucleo-compacto-truncamento-tridimensional-2026-12-15.md) — descreve o truncamento dos oito tetraedros ideais e audita a decomposição celular do núcleo compacto.

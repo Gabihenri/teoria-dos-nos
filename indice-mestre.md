@@ -1,3 +1,4 @@
+- [Etapa 547 — órbitas aritméticas das cirurgias primitivas](diario_de_pesquisa/etapa-547-orbitas-aritmeticas-cirurgias-primitivas-2026-12-15.md) — critério exato de sinais primitivos e órbitas conjuntas; CI pendente.
 - [Etapa 546 — coordenadas uniformes da torção](diario_de_pesquisa/etapa-546-coordenadas-uniformes-torcao-2026-12-15.md) — cokernel \\(\\mathbb Z\\oplus C_{\\gcd(6,\\Delta)}\\), torsão cirúrgica constante e órbitas conjuntas por sinal; CI aprovada.
 - [Etapa 545 — torção em coordenadas de Smith: caso Δ=9](diario_de_pesquisa/etapa-545-torcao-coordenadas-smith-delta9-2026-12-15.md) — cokernel \\(\\mathbb Z\\oplus C_3\\), classes primitivas com mesmo \\((\\Delta,|p|)\\) e órbitas torsionais distintas; CI aprovada.
 - [Etapa 544 — coordenada livre das extensões Seifert](diario_de_pesquisa/etapa-544-coordenada-livre-extensoes-seifert-2026-12-15.md) — funcional primitivo no cokernel e fórmula \(-s\,\mathrm{lcm}(6,\Delta)p/(6\Delta)\); CI aprovada.

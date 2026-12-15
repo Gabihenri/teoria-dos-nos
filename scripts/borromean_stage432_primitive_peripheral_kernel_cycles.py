@@ -94,7 +94,7 @@ def main():
         R=stage431.sparse_matrix_from_columns(len(chords),rel)
         # Reconstruct the integral map row from the Stage 431 certificate.
         source=next(x for x in cert["components"] if x["boundary_component"]==comp["id"])
-        image=source["map_checks"]["generator_image_multipliers"]
+        image=source["generator_image_multipliers"]
         assert len(image)==len(chords)
         assert gcd(*[abs(int(x)) for x in image])==1
         U,g=gcd_row_unimodular(image)

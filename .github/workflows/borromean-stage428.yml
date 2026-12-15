@@ -1,0 +1,22 @@
+name: Borromean Stage 428 Induced H1 Maps
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage428_induced_h1_maps_finite_fields.py"
+      - "scripts/borromean_semisimplicial_core.py"
+      - ".github/workflows/borromean-stage428.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify-stage428:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Compute induced H1 maps over finite fields
+        run: python scripts/borromean_stage428_induced_h1_maps_finite_fields.py

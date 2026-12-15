@@ -49,7 +49,10 @@ def main():
  assert cat(q,m2,inv(q),inv(m2))==r2
  # Check the advertised based commutation identity as a consistency check.
  based_comm=cat(mu,lam_b,inv(mu),inv(lam_b))
- assert based_comm==[]
+ # The based commutator is not expected to vanish freely. It is one conjugate
+ # of R2^-1, with conjugator lambda_2^-1 * m2^-1.
+ commutator_conjugator=cat(inv(lam),inv(m2))
+ assert based_comm==cat(commutator_conjugator,inv(r2),inv(commutator_conjugator))
  payload={
   "stage":448,
   "status":"verified_simultaneous_peripheral_pair_normalization_boundary_1",
@@ -74,6 +77,8 @@ def main():
    "exact_identity":"R2 = lambda_2^-1 * m2 * lambda_2 * m2^-1",
    "normalized_meridian_identity":"mu_based * lambda_based = R2 * m2",
    "conjugator_meridian_defect":"q * m2 * q^-1 * m2^-1 = R2",
+   "based_commutator_witness_conjugator":"lambda_2^-1 * m2^-1",
+   "based_commutator_identity":"[mu_based,lambda_based] = (lambda_2^-1*m2^-1) * R2^-1 * (lambda_2^-1*m2^-1)^-1",
    "number_of_defining_relator_cells":1
   },
   "checks":{
@@ -85,7 +90,7 @@ def main():
    "normalized_meridian_matches_conjugate_of_m2_modulo_R2":True,
    "longitude_matches_conjugate_of_inverse_preferred_longitude":True,
    "simultaneous_pair_conjugacy_verified":True,
-   "based_pair_commutator_reduces_freely_to_empty":True
+   "based_pair_commutator_is_one_conjugate_of_R2_inverse":True
   },
   "interpretation":"For boundary torus 1 (homologically matched to Wirtinger component 2), the Bezout meridian lift is sheared by +lambda_2. The based longitude is a conjugate of lambda_2^{-1}. Multiplying the based meridian lift by the based longitude removes this shear. The resulting based pair is simultaneously conjugate, in the Wirtinger group, to (m2, lambda_2^{-1}); the only non-free equality needed is certified by the single defining relator R2.",
   "limitations":[
@@ -107,6 +112,7 @@ def main():
  print("Boundary 1 based longitude = q * lambda2^-1 * q^-1 — PASS")
  print("Longitude shear correction gives normalized meridian — PASS")
  print("Both normalized peripheral generators are simultaneously conjugated by q — PASS")
+ print("Based commutator is explicitly one conjugate of R2 inverse — PASS")
  print("One-cell normal-closure witness R2 verifies the meridian correction — PASS")
  print("Stage 448: PASS")
  print("CERTIFICATE_JSON_BEGIN");print(json.dumps(payload,indent=2,sort_keys=True));print("CERTIFICATE_JSON_END")

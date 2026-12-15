@@ -227,3 +227,20 @@ A execução #49585695186 não foi um disparo sem filtro: a inspeção do workfl
 A execução #49585695186 está sendo usada como teste da correção no shard 0; ela não substitui nem cancela a execução primária do shard 1. Ambas permanecem isoladas por grupos de concorrência distintos. Na consulta mais recente, a execução #49585695186 ainda estava em andamento, sem artefato. A execução #49583019066 do shard 1 também permanecia em andamento, sem atualização de estado desde 15:58:43 UTC, e a duplicata #49583096362 permanecia pendente.
 
 Assim, o disparo do shard 0 é comportamento previsto pela configuração existente, não evidência de defeito no filtro. Não foi alterada a configuração dos workflows.
+
+
+## 14. Nova checagem operacional — 16:13 UTC
+
+Consulta às execuções e aos jobs confirmou que não houve mudança de estado desde a rodada anterior:
+
+- Stage488 shard 1 primário, run `49583019066`, job `152679357302`: `in_progress`, sem atualização do run desde `15:58:43Z`, etapa de cálculo ainda marcada em execução, nenhum artefato.
+- Duplicata do shard 1, run `49583096362`: `pending`, sem job reportado.
+- Stage486 shard 0 com comparador corrigido, run `49585695186`, job `152688915288`: `in_progress`, cálculo em andamento, nenhum artefato e sem atualização desde `16:10:38Z`.
+- Tentativas de leitura dos logs dos dois jobs retornaram HTTP 404 `BlobNotFound`; isso impede observar progresso interno, mas não prova que os processos tenham falhado ou terminado.
+- Auditoria independente Stage488 shard 1, run `49583713227`: continua `completed/success`.
+
+A API de leitura disponível não oferece ação de cancelamento de execução. Não foi feito cancelamento nem novo disparo. A duplicata permanece bloqueada pela política de concorrência `cancel-in-progress: false`.
+
+**Decisão:** manter o congelamento de novos shards. Os dados independentes de shard 0 e shard 1 já mostram o mesmo melhor perfil limitado `(66, 7, 5, 14)` e zero melhoria estrita nas 16 raízes auditadas; isso representa apenas 16 das 469 raízes (aproximadamente 3,41%), não permite extrapolação para as demais nem prova ótimo global. A próxima ação científica é obter e comparar os certificados primários, e a próxima ação operacional é resolver a falta de logs/execuções sem estado atualizado antes de submeter mais carga.
+
+A branch `main` permanece em `e2aa89dafa53bcb55e5d94ffefb1287ce5b5b1ea`.

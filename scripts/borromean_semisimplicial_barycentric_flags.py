@@ -108,7 +108,7 @@ def main():
         bary_edges.update({(("v",v),("e",e)),(("v",v),("t",t)),(("e",e),("t",t))})
     assert len(bary_vertices)==12+36+24==72
     assert len(bary_edges)==72+72+72==216
-    assert len(flags)==72
+    assert len(flags)==144
 
     payload={
       "stage":306,

@@ -24,3 +24,19 @@ A melhor apresentação poderá continuar sendo a trança original com o corte �
 Busca finita exaustiva apenas até comprimento quatro nos geradores padrão. Não minimiza sobre toda a classe de conjugação, nem sobre todos os representantes Markov-equivalentes.
 
 **Status:** aguardando CI.
+
+
+## Auditoria bibliográfica e delimitação conceitual
+
+A busca desta etapa é uma heurística de otimização de apresentações, não um algoritmo para resolver o problema geral de conjugação nem o problema de equivalência de fechos.
+
+- Birman, Ko e Lee (1998), *A New Approach to the Word and Conjugacy Problems in the Braid Groups*, desenvolvem formas normais e um método para o problema de conjugação. O artigo também distingue o problema da palavra mais curta e registra sua dificuldade combinatória; portanto, enumerar palavras curtas nos geradores de Artin não equivale a percorrer toda a classe de conjugação. DOI: 10.1006/aima.1998.1761. Texto: https://www.math.columbia.edu/~jb/bkl-newpres.pdf.
+- Franco e González-Meneses (2003), *Conjugacy problem for braid groups and Garside groups*, apresentam algoritmo para conjugação em grupos de tranças e grupos de Garside, aprimorando a abordagem anterior. DOI: 10.1016/j.jalgebra.2003.02.001.
+- O teorema de Markov caracteriza fechos isotópicos por sequências de conjugação e estabilização/desestabilização. Logo, a busca apenas por conjugação dentro de um número fixo de fios não percorre todos os representantes Markov-equivalentes. Uma exposição contemporânea do enunciado aparece em *Positive braids and concordance*: https://proceedings.centre-mersenne.org/item/10.5802/wbln.43.pdf.
+- Birman e Menasco (2006), *Stabilization in the braid groups I: MTWS*, estudam uma redução de complexidade sem aumento do índice de trança, usando templates adicionais além de estabilização, desestabilização, exchange moves e flypes. Isso reforça que uma exploração Markov mais ampla exige modelagem própria, e não apenas acrescentar conjugadores curtos. DOI: 10.2140/gt.2006.10.413.
+
+**Cuidado de contagem:** o enumerador percorre palavras de conjugador com comprimento de 0 a 4, não classes distintas de elementos de (B_n). Relações de Artin e cancelamentos podem fazer palavras diferentes representarem o mesmo elemento. Os totais devem ser interpretados como palavras testadas, salvo deduplicação por forma normal.
+
+## Consequência para a próxima etapa
+
+Após homologar a CI, a continuação mais informativa não é aumentar cegamente o limite de comprimento. A próxima investigação deve comparar a busca bruta com uma representação normal de tranças (por exemplo, Garside/Birman–Ko–Lee), deduplicar conjugadores como elementos do grupo e medir quantas avaliações distintas realmente permanecem. Uma eventual extensão Markov deve ser tratada separadamente, incluindo os efeitos da mudança do número de fios.

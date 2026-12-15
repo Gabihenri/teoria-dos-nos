@@ -49,7 +49,6 @@
         ]
       ],
       "reduced_length": 6,
-      "factorization": "g68^-1 (g665 g668 g665^-1) g68 g668^-1",
       "commutator_form": "[g68^-1 g665, g668]",
       "commutator_convention": "[a,b]=aba^-1b^-1"
     }
@@ -59,10 +58,10 @@
     "meridian_reduces_to_g665": true,
     "longitude_reduces_to_six_letter_word": true,
     "longitude_matches_exact_six_letter_expression": true,
-    "both_words_use_only_remaining_generators": true,
-    "longitude_is_commutator_of_g68_inverse_g665_and_g668": true
+    "longitude_is_commutator_of_g68_inverse_g665_and_g668": true,
+    "both_words_use_only_remaining_generators": true
   },
-  "interpretation": "The computational cusp meridian is represented by the single remaining generator g665 in the reduced presentation. Its longitude is [g68^-1 g665, g668], with commutator convention [a,b]=aba^-1b^-1. This is an exact coordinate description in the Tietze basis and may constrain a future marked identification.",
+  "interpretation": "The computational cusp meridian is represented by the single remaining generator g665 in the reduced presentation. Its longitude is g68^-1 g665 g668 g665^-1 g68 g668^-1. This is an exact coordinate description in the Tietze basis and may constrain a future marked identification.",
   "limitations": [
     "The generators g68, g665, g668 are not identified with m1, m2, m3.",
     "The expression of the peripheral words in a three-generator presentation is not a map to the Wirtinger presentation.",

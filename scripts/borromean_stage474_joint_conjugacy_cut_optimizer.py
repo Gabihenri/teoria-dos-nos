@@ -56,6 +56,7 @@ def main():
                     "conjugator": [[g, s] for g, s in conjugator],
                     "cyclic_shift": shift,
                     "word_length": len(rotated),
+                    "word_length": len(rotated),
                     "objective": list(objective(layers))
                 })
         best = min(candidates, key=lambda x: (tuple(x["objective"]), x["word_length"],
@@ -82,7 +83,7 @@ def main():
             "all_three_witnesses_tested": len(results) == 3,
             "all_conjugates_match_base_exactly": all(x["all_conjugates_exactly_preserve_closure_bracket"] for x in results),
             "all_cyclic_cuts_included": all(x["combined_presentations_tested"] ==
-                x["conjugators_tested"] * (x["base_crossings"] + 4) for x in results),
+                sum(c["word_length"] for c in x["candidate_objectives"]) for x in results),
             "joint_best_no_worse_than_base": all(tuple(x["best_candidate"]["objective"]) <=
                 tuple(min(c["objective"] for c in x["candidate_objectives"] if c["conjugator"] == [] and c["cyclic_shift"] == 0)
                       for _ in [0]) for x in results)

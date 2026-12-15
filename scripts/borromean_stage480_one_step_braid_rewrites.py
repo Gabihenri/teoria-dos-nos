@@ -56,24 +56,28 @@ def one_step_rewrites(strands, word):
                   key=lambda w: (len(w), w))
 
 
-def profile_best(strands, base, conjugator):
+def profile_best(strands, base, conjugator, base_polynomial):
+    """Profile every cyclic cut, reusing the shared base polynomial and cut zero."""
     conjugate = tuple(conjugator) + base + inverse(tuple(conjugator))
-    polynomial, _ = run_profile(strands, conjugate)
-    return_poly, _ = run_profile(strands, base)
-    assert sp.expand(sparse_to_sympy(polynomial) - sparse_to_sympy(return_poly)) == 0
+    polynomial, first_layers = run_profile(strands, conjugate)
+    assert sp.expand(sparse_to_sympy(polynomial) - sparse_to_sympy(base_polynomial)) == 0
     best = None
     for shift in range(len(conjugate)):
-        rotated = conjugate[shift:] + conjugate[:shift]
-        _, layers = run_profile(strands, rotated)
+        if shift == 0:
+            layers = first_layers
+        else:
+            rotated = conjugate[shift:] + conjugate[:shift]
+            _, layers = run_profile(strands, rotated)
         candidate = {
             "conjugator": [[g, s] for g, s in conjugator],
             "cyclic_shift": shift,
-            "word_length": len(rotated),
+            "word_length": len(conjugate),
             "objective": list(objective(layers))
         }
         if best is None or candidate_key(candidate) < candidate_key(best):
             best = candidate
-    return best, len(conjugate)
+    # Exactly one profile is computed per cyclic cut; the base polynomial is shared.
+    return best, len(conjugate), len(conjugate)
 
 
 def canonical_conjugators(strands, maximum=4):
@@ -99,16 +103,19 @@ def main():
         best_global = None
         canonical_global = None
         examples = []
+        base_polynomial, _ = run_profile(strands, base)
+        profile_evaluations = 1
         for canonical in representatives:
-            canonical_best, _ = profile_best(strands, base, canonical)
-            total_cuts_canonical = len(canonical) * 2 + len(base)
+            canonical_best, _, evaluations = profile_best(strands, base, canonical, base_polynomial)
+            profile_evaluations += evaluations
             if canonical_global is None or candidate_key(canonical_best) < candidate_key(canonical_global):
                 canonical_global = canonical_best
             element_best = canonical_best
             rewrites = one_step_rewrites(strands, canonical)
             total_rewrites += len(rewrites)
             for alternate in rewrites:
-                alt_best, word_length = profile_best(strands, base, alternate)
+                alt_best, word_length, evaluations = profile_best(strands, base, alternate, base_polynomial)
+                profile_evaluations += evaluations
                 total_rewrite_cuts += word_length
                 if candidate_key(alt_best) < candidate_key(element_best):
                     element_best = alt_best
@@ -129,6 +136,7 @@ def main():
             "canonical_profiles_and_cuts_tested": sum(2 * len(w) + len(base) for w in representatives),
             "one_step_equivalent_rewrites_generated": total_rewrites,
             "one_step_rewrite_cuts_tested": total_rewrite_cuts,
+            "run_profile_evaluations_including_one_shared_base": profile_evaluations,
             "elements_improved_by_one_step_rewrite": elements_improved,
             "fraction_of_elements_improved": elements_improved / len(representatives),
             "examples_of_improvements": examples,

@@ -14,6 +14,7 @@ ROOT=Path(__file__).resolve().parents[1]
 W=ROOT/"certificados/borromean_stage329_explicit_wirtinger_isomorphism.json"
 B=ROOT/"certificados/borromean_stage373_braid_axis_peripheral_group.json"
 PREV=ROOT/"certificados/borromean_stage376_bounded_normal_closure_search.json"
+CERT=ROOT/"certificados/borromean_stage377_expanded_normal_closure_search.json"
 
 def red(w):
     out=[]
@@ -90,6 +91,14 @@ def main():
     assert forward["conjugator_word_count"]==37
     assert reverse["conjugator_word_count"]==37
     assert prev["stage"]==376
+    assert not forward["all_targets_found"]
+    assert reverse["hits"]["R1"] is None and reverse["hits"]["R2"] is None
+    assert reverse["hits"]["R3"] is not None
+    assert reverse["hits"]["R3"]["factors"] == [
+        {"relator":"r2","sign":1,"conjugator":[["m2",1],["m3",1]]},
+        {"relator":"r1","sign":1,"conjugator":[]}
+    ]
+    assert cert["logical_conclusion"]["equality_of_normal_closures_proved"] is False
     result={"stage":377,
       "method":"meet-in-the-middle exact free-group search",
       "candidate_relators_in_wirtinger_normal_closure":forward,

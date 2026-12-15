@@ -564,3 +564,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 - [Etapa 310 — Ação no link local do ponto-base](diario_de_pesquisa/etapa-310-acao-link-local-ponto-base-2026-12-15.md) — o estabilizador residual atua por meia-volta em C6, preservando a ordem cíclica e sem fixar germes de aresta.
 
 - [Etapa 311 — Caminhos periféricos baseados](diario_de_pesquisa/etapa-311-caminhos-perifericos-baseados-2026-12-15.md) — reconstrói representantes de laços μ_s e λ_s baseados no vértice 0; o whisker até o ponto-base externo ainda falta.
+
+- [Etapa 312 — Mudança de ponto-base e conjugação pelo whisker](diario_de_pesquisa/etapa-312-mudanca-ponto-base-conjugacao-whisker-2026-12-15.md) — distingue a mudança interna no toro, trivial por abelianidade, da conjugação externa pelo whisker.

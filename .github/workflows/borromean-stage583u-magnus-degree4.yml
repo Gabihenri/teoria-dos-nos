@@ -1,0 +1,51 @@
+name: Borromean Stage 583-U Degree Four Magnus Obstruction
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage583u_magnus_degree4.py"
+      - ".github/workflows/borromean-stage583u-magnus-degree4.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Download Stage 582 candidate archive
+        uses: actions/download-artifact@v4
+        with:
+          name: borromean-stage582-s4-conjugated-filter
+          run-id: 49638601743
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: stage582_artifact
+      - name: Download Stage 583-A Stallings certificate
+        uses: actions/download-artifact@v4
+        with:
+          name: borromean-stage583a-stallings-basis-audit
+          run-id: 49642903414
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: stage583a_artifact
+      - name: Download Stage 583-F S5 survivor certificate
+        uses: actions/download-artifact@v4
+        with:
+          name: borromean-stage583f-s5-finite-quotient-obstruction
+          run-id: 49646800907
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: stage583f_artifact
+      - name: Verify degree-four Magnus obstruction and reconcile survivor sets
+        run: python scripts/borromean_stage583u_magnus_degree4.py
+      - name: Upload Stage 583-U certificate
+        uses: actions/upload-artifact@v4
+        with:
+          name: borromean-stage583u-magnus-degree4-obstruction
+          path: certificados/borromean_stage583u_magnus_degree4_obstruction.json
+          if-no-files-found: error

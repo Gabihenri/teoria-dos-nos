@@ -1,7 +1,7 @@
 name: Borromean Stage 480 One-Step Braid Relation Rewrites
 on:
   push:
-    branches: [main]
+    branches: [main, stage480-cyclic-cache-review]
     paths:
       - "scripts/borromean_stage480_one_step_braid_rewrites.py"
       - "scripts/test_stage480_cyclic_cache.py"

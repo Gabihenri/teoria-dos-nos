@@ -1,0 +1,30 @@
+name: Borromean Stage 456 Alexander Invariance
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage456_alexander_invariance.py"
+      - ".github/workflows/borromean-stage456.yml"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  verify-stage456:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install exact algebra dependency
+        run: python -m pip install sympy==1.14.0
+      - name: Verify Tietze invariance identities
+        run: python scripts/borromean_stage456_alexander_invariance.py
+      - name: Commit generated certificate
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add certificados/borromean_stage456_alexander_invariance.json
+          git diff --cached --quiet || git commit -m "Add Stage 456 Alexander invariance certificate"
+          git push

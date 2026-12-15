@@ -1,0 +1,22 @@
+name: Borromean Stage 426 Boundary Component Homology
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage426_boundary_component_homology.py"
+      - "scripts/borromean_semisimplicial_core.py"
+      - ".github/workflows/borromean-stage426.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify-stage426:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify componentwise boundary homology
+        run: python scripts/borromean_stage426_boundary_component_homology.py

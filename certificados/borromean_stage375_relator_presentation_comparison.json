@@ -1,12 +1,28 @@
 {
-  "stage": 375,
-  "status": "pending_verification",
-  "identification_tested": "candidate x_i -> Stage 329 meridian m_i",
-  "candidate_relator_cyclic_matches": {},
-  "candidate_cyclically_reduced_lengths": {},
-  "wirtinger_cyclically_reduced_lengths": {},
+  "candidate_cyclically_reduced_lengths": {
+    "r1": 16,
+    "r2": 10,
+    "r3": 26
+  },
+  "candidate_relator_cyclic_matches": {
+    "r1": [],
+    "r2": [],
+    "r3": []
+  },
   "direct_relator_system_match": false,
-  "interpretation": "Awaiting exact verifier.",
-  "limitations": [],
-  "verifier": "scripts/borromean_stage375_relator_presentation_comparison.py"
+  "identification_tested": "candidate x_i mapped directly to Stage 329 Wirtinger meridians m_i",
+  "interpretation": "A match means each candidate closure relator is conjugate in the free group to one of the displayed Wirtinger relators or its inverse. Failure of this narrow test does not rule out equality of normal closures, a different Nielsen marking, or a general isomorphism.",
+  "limitations": [
+    "Cyclic-conjugacy matching is only a sufficient test for relator correspondence, not a decision procedure for equality of normal closures.",
+    "No general Nielsen equivalence search is claimed.",
+    "No peripheral longitude comparison is made by this test."
+  ],
+  "stage": 375,
+  "status": "direct_marked_relator_match_not_found",
+  "verifier": "scripts/borromean_stage375_relator_presentation_comparison.py",
+  "wirtinger_cyclically_reduced_lengths": {
+    "R1": 10,
+    "R2": 10,
+    "R3": 10
+  }
 }

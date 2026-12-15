@@ -34,20 +34,28 @@ def conjugators(names):
     L=letters(names)
     return [()] + [(x,) for x in L]
 def family(relators,names):
-    out=set()
-    for r in relators.values():
-        for q in (r,inv(r)):
-            for c in conjugators(names): out.add(conj(c,q))
-    return sorted(out)
+    out={}
+    for key,r in relators.items():
+        for sign,q in ((1,r),(-1,inv(r))):
+            for c in conjugators(names):
+                word=conj(c,q)
+                out.setdefault(word,{"relator":key,"sign":sign,
+                                     "conjugator":[list(x) for x in c]})
+    return out
 def search(targets, source_relators, source_names):
     atoms=family(source_relators,source_names)
-    products=set(atoms)
-    products.update(mul(a,b) for a in atoms for b in atoms)
+    products={a:[w] for a,w in atoms.items()}
+    for a,wa in atoms.items():
+        for b,wb in atoms.items():
+            products.setdefault(mul(a,b),[wa,wb])
     hits={}
     for name,target in targets.items():
         cyc=rotations(target)
-        found=next((p for p in products if p in cyc),None)
-        hits[name]=None if found is None else [list(x) for x in found]
+        found=next(((p,ws) for p,ws in products.items() if p in cyc),None)
+        hits[name]=None if found is None else {
+            "product":[list(x) for x in found[0]],
+            "factors":found[1],
+            "cyclic_rotation_of_target":True}
     return {"atom_count":len(atoms),"ordered_two_factor_products":len(atoms)**2,
             "targets":{k:len(v) for k,v in targets.items()},
             "hits":hits,"all_targets_found":all(v is not None for v in hits.values())}

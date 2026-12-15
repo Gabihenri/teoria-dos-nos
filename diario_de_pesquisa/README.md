@@ -1,5 +1,7 @@
 # Diário de pesquisa
 
+- [Etapa 462 — relação de skein do Jones — 15/12/2026](etapa-462-relacao-skein-jones-2026-12-15.md) — dedução algébrica e verificação simbólica.
+
 - [Etapa 461 — invariância do Jones sob movimentos de Markov — 15/12/2026](etapa-461-invariancia-markov-jones-2026-12-15.md) — demonstração algébrica e verificações exatas.
 
 - [Etapa 460 — soma de estados do colchete para fechos de tranças — 15/12/2026](etapa-460-soma-estados-jones-fechos-trancas-2026-12-15.md) — algoritmo por estados e verificação exata.

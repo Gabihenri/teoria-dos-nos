@@ -415,3 +415,6 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 
 
 - [Etapa 208 — Auditoria lógica dos limites modulares e da completude em peso nove — 14/12/2026](etapa-208-auditoria-logica-completude-peso-nove-2026-12-14.md) — separa limites inferiores modulares, posto racional dos levantamentos explícitos e o certificado superior ainda necessário.
+
+
+- [Etapa 209 — Auditoria independente da rede explícita em peso nove — 14/12/2026](etapa-209-auditoria-independente-rede-peso-nove-2026-12-14.md) — cálculo exato com Fraction confirma rank 1244 para a família explícita; limite superior permanece em aberto.

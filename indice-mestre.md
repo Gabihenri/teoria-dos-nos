@@ -367,3 +367,6 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 
 
 - [Etapa 208 — Auditoria lógica dos limites modulares e da completude em peso nove](diario_de_pesquisa/etapa-208-auditoria-logica-completude-peso-nove-2026-12-14.md) — corrige a interpretação dos postos modulares e fixa a cota inferior racional de 1244 relações explícitas; a completude e a torção seguem em aberto.
+
+
+- [Etapa 209 — Auditoria independente da rede explícita em peso nove](diario_de_pesquisa/etapa-209-auditoria-independente-rede-peso-nove-2026-12-14.md) — posto racional reproduzido: 1244 para os 1944 levantamentos; não certifica completude da interseção.

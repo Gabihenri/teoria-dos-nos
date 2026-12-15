@@ -64,4 +64,4 @@ Etapa 569: investigar se a compatibilidade C3 identificada em H1 e nos códigos 
 
 ## Homologação
 
-Pendente da CI da Etapa 568.
+CI aprovada: execução `49630601150`, job `verify` concluído com `success`; o verificador e a checagem independente do certificado passaram. A primeira execução encontrou um erro de indexação na construção da matriz assinada de deck; a indexação foi corrigida e a execução final confirmou os resultados.

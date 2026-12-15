@@ -1,0 +1,79 @@
+name: Borromean Stage 583-H Exhaustive S6 Homomorphism Enumeration
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage583h_s6_homomorphism_enumeration.cpp"
+      - ".github/workflows/borromean-stage583h-s6-homomorphism-enumeration.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Compile S6 centralizer enumerator
+        run: g++ -O3 -std=c++17 scripts/borromean_stage583h_s6_homomorphism_enumeration.cpp -o /tmp/borromean-stage583h
+      - name: Enumerate every valid S6 homomorphism
+        run: |
+          mkdir -p certificados
+          /tmp/borromean-stage583h certificados/borromean_stage583h_s6_homomorphism_enumeration.json
+      - name: Independently validate all enumerated homomorphisms
+        run: |
+          python - <<'PY'
+          import itertools, json
+          from pathlib import Path
+          c=json.loads(Path("certificados/borromean_stage583h_s6_homomorphism_enumeration.json").read_text())
+          assert c["stage"]=="583-H"
+          assert c["status"]=="complete_exhaustive_S6_homomorphism_enumeration_by_centralizers"
+          assert c["search"]["permutations"]==720
+          assert c["search"]["all_ordered_m2_m3_pairs_examined"]==720**2
+          hs=c["homomorphisms"]
+          assert len(hs)==c["search"]["valid_homomorphisms"]
+          assert len(set(map(tuple,hs)))==len(hs)
+          assert len(c["homomorphism_assignment_indices"])==len(hs)
+          assert len(c["nonabelian_flags"])==len(hs)
+          perms=list(itertools.permutations(range(6)))
+          def comp(a,b): return tuple(a[b[i]] for i in range(6))
+          def inv(a): return tuple(a.index(i) for i in range(6))
+          def ev(word,assignment):
+              value=tuple(range(6))
+              for x in word:
+                  g=assignment[abs(x)-1]
+                  value=comp(value,g if x>0 else inv(g))
+              return value
+          rels=[
+            [2,-3,-2,3,1,-3,2,3,-2,-1],
+            [3,-1,-3,1,2,-1,3,1,-3,-2],
+            [1,-2,-1,2,3,-2,1,2,-1,-3]
+          ]
+          nab_count=0
+          for i,ids in enumerate(hs):
+              assert all(0<=v<720 for v in ids)
+              ass=tuple(perms[v] for v in ids)
+              assert all(ev(r,ass)==tuple(range(6)) for r in rels)
+              nab=any(comp(ass[a],ass[b])!=comp(ass[b],ass[a])
+                      for a in range(3) for b in range(a+1,3))
+              assert nab==c["nonabelian_flags"][i]
+              nab_count+=int(nab)
+              idx=ids[0]*720*720+ids[1]*720+ids[2]
+              assert idx==c["homomorphism_assignment_indices"][i]
+          assert nab_count==c["search"]["nonabelian_homomorphisms"]
+          assert len(hs)-nab_count==c["search"]["abelian_homomorphisms"]
+          assert c["search"]["triples_satisfying_R1_centralizer_condition"]>=len(hs)
+          print("Stage 583-H: PASS — every listed S6 homomorphism satisfies all three relators.")
+          print(json.dumps(c["search"],indent=2))
+          PY
+      - name: Upload Stage 583-H certificate
+        uses: actions/upload-artifact@v4
+        with:
+          name: borromean-stage583h-s6-homomorphism-enumeration
+          path: certificados/borromean_stage583h_s6_homomorphism_enumeration.json
+          if-no-files-found: error

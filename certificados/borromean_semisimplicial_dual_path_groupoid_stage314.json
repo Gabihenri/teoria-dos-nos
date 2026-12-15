@@ -1,0 +1,158 @@
+{
+  "stage": 314,
+  "date": "2026-12-15",
+  "status": "two_dual_access_paths_lifted_to_based_pi1_words",
+  "basepoint": {
+    "description": "Semisimplicial pi1 presentation basepoint: cusp-link vertex 0 in truncation triangle (3,1); paths are compared after collapse of the presentation spanning tree.",
+    "target_boundary_triangle": [
+      3,
+      1
+    ],
+    "interior_path_endpoint": "barycenter of truncated tetrahedron 0"
+  },
+  "dual_paths": {
+    "direct": {
+      "tetrahedra": [
+        0,
+        3
+      ],
+      "crossed_hexagons": [
+        [
+          0,
+          "012",
+          3,
+          "013"
+        ]
+      ],
+      "barycentric_edge_count": 3,
+      "collapsed_spanning_tree_word": [
+        [
+          "g181",
+          -1
+        ],
+        [
+          "g141",
+          1
+        ],
+        [
+          "g137",
+          -1
+        ]
+      ]
+    },
+    "alternate": {
+      "tetrahedra": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "crossed_hexagons": [
+        [
+          0,
+          "013",
+          1,
+          "013"
+        ],
+        [
+          1,
+          "021",
+          2,
+          "023"
+        ],
+        [
+          2,
+          "032",
+          3,
+          "023"
+        ]
+      ],
+      "barycentric_edge_count": 7,
+      "collapsed_spanning_tree_word": [
+        [
+          "g185",
+          -1
+        ],
+        [
+          "g581",
+          1
+        ],
+        [
+          "g51",
+          1
+        ],
+        [
+          "g52",
+          -1
+        ],
+        [
+          "g142",
+          1
+        ],
+        [
+          "g137",
+          -1
+        ]
+      ]
+    }
+  },
+  "difference_loop": {
+    "word_convention": "direct access path followed by inverse of alternate access path",
+    "reduced_word": [
+      [
+        "g181",
+        -1
+      ],
+      [
+        "g141",
+        1
+      ],
+      [
+        "g142",
+        -1
+      ],
+      [
+        "g52",
+        1
+      ],
+      [
+        "g51",
+        -1
+      ],
+      [
+        "g581",
+        -1
+      ],
+      [
+        "g185",
+        1
+      ]
+    ],
+    "length": 7,
+    "nontriviality_status": "NOT_DECIDED_BY_FREE_REDUCTION",
+    "explanation": "The word is freely reduced and nonempty, but may still be trivial after imposing the 2-simplex relators."
+  },
+  "pi1_presentation": {
+    "basepoint": "cusp-link vertex 0 in triangle (3,1)",
+    "spanning_tree_generators": 673,
+    "relators": 1248,
+    "generator_labels_are_unmarked": true
+  },
+  "conclusions": {
+    "two_distinct_cellular_access_paths_constructed": true,
+    "both_paths_end_at_same_boundary_triangle": true,
+    "paths_lifted_through_actual_barycentric_face_occurrences": true,
+    "difference_loop_word_computed": true,
+    "difference_loop_nontriviality_in_pi1_proved": false,
+    "meilhan_diagram_basepoint_identified": false,
+    "wirtinger_meridian_identification_certified": false
+  },
+  "limitations": [
+    "The dual paths are combinatorial paths in the truncated core, not geometrically marked paths in a diagram projection.",
+    "The spanning-tree word is a presentation word; free reduction alone does not decide equality in the presented group.",
+    "No generator g_i is identified with a named Wirtinger meridian.",
+    "The comparison does not prove that the two paths are not homotopic in the core."
+  ],
+  "verifier": "scripts/borromean_semisimplicial_dual_path_groupoid.py",
+  "workflow_run": "https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49478680096"
+}

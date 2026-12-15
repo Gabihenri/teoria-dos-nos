@@ -226,3 +226,6 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 
 
 - [Etapa 161 — Auditoria do eixo, dos vértices e dos limites da Figura 2.5(a)](diario_de_pesquisa/etapa-161-auditoria-eixo-vertices-e-limites-da-figura-2-5-I1-2-1-2026-12-14.md) — delimita a informação diagramática disponível e mantém em aberto a reconstrução marcada do quociente.
+
+
+- [Etapa 162 — Auditoria da apresentação 2-bridge do figure-eight e dos modelos I₁](diario_de_pesquisa/etapa-162-auditoria-apresentacao-2-bridge-figure-eight-I1-2-1-2026-12-14.md) — origem 2-bridge confirmada; correspondência individual (H/G) e projeção (	heta) continuam em aberto.

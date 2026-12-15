@@ -1,0 +1,21 @@
+{
+  "stage": 433,
+  "status": "verifier_published_execution_pending",
+  "verifier": "scripts/borromean_stage433_boundary_torus_meridian_matching.py",
+  "source_certificates": [
+    "certificados/borromean_semisimplicial_pi1_presentation.json",
+    "certificados/borromean_stage329_explicit_wirtinger_isomorphism.json",
+    "certificados/borromean_stage431_integral_boundary_h1_maps.json"
+  ],
+  "method": "Reconstruct based loops g68, g665, g668 from the pi1 spanning tree, compute their exact H1(M;Z) coordinates in the Stage 431 basis, transport to m1,m2,m3 using the Stage 329 Nielsen isomorphism, and compare boundary image generators with meridian directions.",
+  "claims_pending_execution": [
+    "The meridian coordinate matrix is unimodular.",
+    "Each of the three boundary image lines equals exactly one of the three Wirtinger meridian lines up to sign.",
+    "The matching is bijective."
+  ],
+  "limitations": [
+    "This is a homological marking and does not construct an ambient homeomorphism or isotopy.",
+    "A geometric based peripheral transport remains a separate question."
+  ],
+  "workflow_run": "not_observed"
+}

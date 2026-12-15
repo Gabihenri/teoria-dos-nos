@@ -26,7 +26,11 @@ Esta etapa não substitui os verificadores especializados anteriores. Seu script
 Os certificados individuais preservam os conjugadores, as palavras e as identidades exatas de relator.
 
 ## Resultado da Etapa 451
-O verificador cruza os estados, as correspondências, as bases, os sinais de interseção, a marcação global e os indicadores de verificação dos certificados-fonte. A execução CI será registrada após observação do resultado.
+- Auditoria cruzada aprovada: [GitHub Actions run 49537146412](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49537146412), job `verify-stage451` (ID `152516330509`).
+- Os três links de cúspide, os grupos de homologia, as correspondências de meridianos, as bases integrais e os sinais de interseção são consistentes entre os certificados-fonte.
+- Os três pares periféricos foram verificados sob a mesma marcação global; a convenção de longitude inversa é coerente nos três componentes.
+- Todas as dez verificações do certificado agregado passaram.
+- O script é deliberadamente uma auditoria cruzada: não substitui os verificadores especializados das etapas anteriores.
 
 ## Limites matemáticos
 - A etapa é uma auditoria cruzada de certificados, não uma nova recomputação independente de todos os complexos de cadeias, formas de Smith ou transformações Tietze/Nielsen.
@@ -34,4 +38,4 @@ O verificador cruza os estados, as correspondências, as bases, os sinais de int
 - O sinal inverso das longitudes é coerente com a convenção de orientação de fronteira atual. Reverter a orientação ambiente global reverte os sinais de interseção simultaneamente.
 - Não foram calculados nesta etapa os polinômios de Alexander ou Jones.
 
-**Status:** aguardando CI.
+**Status:** verificado.

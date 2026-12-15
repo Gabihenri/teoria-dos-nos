@@ -35,9 +35,11 @@ jobs:
           git add certificados/borromean_stage357_short_norm_van_kampen_tests.json
           if ! git diff --cached --quiet; then
             git commit -m "Add verified Stage 357 Van Kampen certificates"
+            git pull --rebase origin main
             git push
           fi
       - name: Preserve certificate artifact
+        if: always()
         uses: actions/upload-artifact@v4
         with:
           name: borromean-stage357-certificate

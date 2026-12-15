@@ -1,5 +1,590 @@
 {
+  "common_basepoint": "883",
+  "components": [
+    {
+      "ambient_intersection_meridian_longitude": 1,
+      "boundary_component": 1,
+      "boundary_graph_basepoint": "2",
+      "checks": {
+        "based_loops_use_common_global_pi1_tree": true,
+        "both_chains_closed": true,
+        "both_chains_reconstructed_exactly": true
+      },
+      "common_core_basepoint": "883",
+      "matched_wirtinger_meridian_line": "m2",
+      "peripheral_words": {
+        "longitude_kernel": {
+          "based_word_in_common_core_pi1_generators": [
+            [
+              "g487",
+              1
+            ],
+            [
+              "g484",
+              -1
+            ],
+            [
+              "g88",
+              1
+            ],
+            [
+              "g89",
+              -1
+            ],
+            [
+              "g487",
+              1
+            ],
+            [
+              "g484",
+              -1
+            ],
+            [
+              "g88",
+              1
+            ],
+            [
+              "g90",
+              -1
+            ],
+            [
+              "g484",
+              1
+            ],
+            [
+              "g487",
+              -1
+            ],
+            [
+              "g89",
+              1
+            ],
+            [
+              "g109",
+              -1
+            ],
+            [
+              "g610",
+              -1
+            ]
+          ],
+          "boundary_fundamental_cycle_coefficients": [
+            [
+              1386,
+              2
+            ],
+            [
+              1392,
+              -1
+            ],
+            [
+              1434,
+              -1
+            ]
+          ],
+          "boundary_graph_basepoint": "2",
+          "cycle_closed": true,
+          "edge_cycle_support": 6,
+          "exact_fundamental_cycle_reconstruction": true,
+          "word_length": 13
+        },
+        "meridian_lift": {
+          "based_word_in_common_core_pi1_generators": [
+            [
+              "g89",
+              1
+            ],
+            [
+              "g88",
+              -1
+            ],
+            [
+              "g484",
+              1
+            ],
+            [
+              "g487",
+              -1
+            ],
+            [
+              "g609",
+              1
+            ],
+            [
+              "g111",
+              1
+            ],
+            [
+              "g89",
+              -1
+            ]
+          ],
+          "boundary_fundamental_cycle_coefficients": [
+            [
+              1386,
+              -1
+            ],
+            [
+              1438,
+              1
+            ]
+          ],
+          "boundary_graph_basepoint": "2",
+          "cycle_closed": true,
+          "edge_cycle_support": 5,
+          "exact_fundamental_cycle_reconstruction": true,
+          "word_length": 7
+        }
+      }
+    },
+    {
+      "ambient_intersection_meridian_longitude": 1,
+      "boundary_component": 2,
+      "boundary_graph_basepoint": "5",
+      "checks": {
+        "based_loops_use_common_global_pi1_tree": true,
+        "both_chains_closed": true,
+        "both_chains_reconstructed_exactly": true
+      },
+      "common_core_basepoint": "883",
+      "matched_wirtinger_meridian_line": "m1",
+      "peripheral_words": {
+        "longitude_kernel": {
+          "based_word_in_common_core_pi1_generators": [
+            [
+              "g547",
+              1
+            ],
+            [
+              "g511",
+              -1
+            ],
+            [
+              "g568",
+              1
+            ],
+            [
+              "g511",
+              1
+            ],
+            [
+              "g547",
+              -1
+            ],
+            [
+              "g583",
+              -1
+            ],
+            [
+              "g199",
+              -1
+            ],
+            [
+              "g531",
+              1
+            ],
+            [
+              "g509",
+              -1
+            ],
+            [
+              "g526",
+              1
+            ],
+            [
+              "g554",
+              -1
+            ],
+            [
+              "g587",
+              -1
+            ],
+            [
+              "g499",
+              1
+            ],
+            [
+              "g501",
+              -1
+            ],
+            [
+              "g203",
+              -1
+            ],
+            [
+              "g592",
+              1
+            ],
+            [
+              "g554",
+              1
+            ],
+            [
+              "g526",
+              -1
+            ],
+            [
+              "g501",
+              1
+            ],
+            [
+              "g499",
+              -1
+            ],
+            [
+              "g494",
+              1
+            ],
+            [
+              "g496",
+              -1
+            ],
+            [
+              "g178",
+              -1
+            ],
+            [
+              "g443",
+              1
+            ],
+            [
+              "g463",
+              -1
+            ],
+            [
+              "g83",
+              -1
+            ],
+            [
+              "g203",
+              1
+            ],
+            [
+              "g509",
+              1
+            ],
+            [
+              "g531",
+              -1
+            ],
+            [
+              "g199",
+              1
+            ],
+            [
+              "g227",
+              -1
+            ],
+            [
+              "g177",
+              -1
+            ],
+            [
+              "g178",
+              1
+            ],
+            [
+              "g199",
+              1
+            ],
+            [
+              "g227",
+              1
+            ],
+            [
+              "g199",
+              -1
+            ]
+          ],
+          "boundary_fundamental_cycle_coefficients": [
+            [
+              58,
+              1
+            ],
+            [
+              60,
+              1
+            ],
+            [
+              63,
+              -1
+            ],
+            [
+              67,
+              -1
+            ],
+            [
+              72,
+              1
+            ],
+            [
+              495,
+              1
+            ],
+            [
+              1372,
+              -1
+            ],
+            [
+              1796,
+              -1
+            ],
+            [
+              1799,
+              1
+            ]
+          ],
+          "boundary_graph_basepoint": "5",
+          "cycle_closed": true,
+          "edge_cycle_support": 13,
+          "exact_fundamental_cycle_reconstruction": true,
+          "word_length": 36
+        },
+        "meridian_lift": {
+          "based_word_in_common_core_pi1_generators": [
+            [
+              "g208",
+              -1
+            ],
+            [
+              "g589",
+              1
+            ],
+            [
+              "g586",
+              -1
+            ],
+            [
+              "g494",
+              1
+            ],
+            [
+              "g496",
+              -1
+            ],
+            [
+              "g86",
+              1
+            ],
+            [
+              "g199",
+              1
+            ],
+            [
+              "g278",
+              -1
+            ],
+            [
+              "g182",
+              1
+            ],
+            [
+              "g208",
+              1
+            ],
+            [
+              "g440",
+              -1
+            ],
+            [
+              "g278",
+              1
+            ],
+            [
+              "g199",
+              -1
+            ]
+          ],
+          "boundary_fundamental_cycle_coefficients": [
+            [
+              69,
+              1
+            ],
+            [
+              495,
+              1
+            ],
+            [
+              1381,
+              1
+            ],
+            [
+              1817,
+              -1
+            ],
+            [
+              3152,
+              -1
+            ]
+          ],
+          "boundary_graph_basepoint": "5",
+          "cycle_closed": true,
+          "edge_cycle_support": 9,
+          "exact_fundamental_cycle_reconstruction": true,
+          "word_length": 13
+        }
+      }
+    },
+    {
+      "ambient_intersection_meridian_longitude": 1,
+      "boundary_component": 3,
+      "boundary_graph_basepoint": "1750",
+      "checks": {
+        "based_loops_use_common_global_pi1_tree": true,
+        "both_chains_closed": true,
+        "both_chains_reconstructed_exactly": true
+      },
+      "common_core_basepoint": "883",
+      "matched_wirtinger_meridian_line": "m3",
+      "peripheral_words": {
+        "longitude_kernel": {
+          "based_word_in_common_core_pi1_generators": [
+            [
+              "g174",
+              1
+            ],
+            [
+              "g170",
+              -1
+            ],
+            [
+              "g435",
+              1
+            ],
+            [
+              "g436",
+              -1
+            ],
+            [
+              "g174",
+              1
+            ],
+            [
+              "g170",
+              -1
+            ],
+            [
+              "g435",
+              1
+            ],
+            [
+              "g437",
+              -1
+            ],
+            [
+              "g170",
+              1
+            ],
+            [
+              "g174",
+              -1
+            ],
+            [
+              "g436",
+              1
+            ],
+            [
+              "g454",
+              -1
+            ],
+            [
+              "g347",
+              -1
+            ]
+          ],
+          "boundary_fundamental_cycle_coefficients": [
+            [
+              3134,
+              2
+            ],
+            [
+              3140,
+              -1
+            ],
+            [
+              3182,
+              -1
+            ]
+          ],
+          "boundary_graph_basepoint": "1750",
+          "cycle_closed": true,
+          "edge_cycle_support": 6,
+          "exact_fundamental_cycle_reconstruction": true,
+          "word_length": 13
+        },
+        "meridian_lift": {
+          "based_word_in_common_core_pi1_generators": [
+            [
+              "g436",
+              1
+            ],
+            [
+              "g435",
+              -1
+            ],
+            [
+              "g170",
+              1
+            ],
+            [
+              "g174",
+              -1
+            ],
+            [
+              "g346",
+              1
+            ],
+            [
+              "g456",
+              1
+            ],
+            [
+              "g436",
+              -1
+            ]
+          ],
+          "boundary_fundamental_cycle_coefficients": [
+            [
+              3134,
+              -1
+            ],
+            [
+              3186,
+              1
+            ]
+          ],
+          "boundary_graph_basepoint": "1750",
+          "cycle_closed": true,
+          "edge_cycle_support": 5,
+          "exact_fundamental_cycle_reconstruction": true,
+          "word_length": 7
+        }
+      }
+    }
+  ],
+  "global_pi1_presentation_basis": {
+    "edges": 800,
+    "generator_order": "same deterministic repr-sorted edge order and BFS as scripts/borromean_semisimplicial_pi1.py",
+    "non_tree_generators": 673,
+    "tree_edges": 127,
+    "vertices": 128
+  },
+  "limitations": [
+    "Words are expressed in the 673-generator common semisimplicial pi1 presentation, not yet reduced to the three-generator Wirtinger presentation.",
+    "Changing the path from the common basepoint to a boundary torus conjugates its peripheral subgroup; the chosen paths are the deterministic global spanning-tree paths.",
+    "The meridian and longitude are the Stage 434 homology basis classes, now lifted to pi1(T) using the torus identification; preferred-longitude word comparison still requires applying the Tietze/Nielsen map and checking the exact component marking.",
+    "This is a based algebraic transport in the triangulated compact core, not a constructed ambient isotopy to the external diagram."
+  ],
+  "method": "For each torus, decompose each certified integral peripheral 1-cycle exactly in the fundamental graph-cycle basis. Convert each based fundamental cycle to a loop in the global 1-skeleton, then express every oriented edge loop in the common compact-core spanning-tree presentation. Since each boundary component is a certified torus, its pi1 is abelian and the H1 class determines the corresponding based peripheral element after the chosen path-to-basepoint conjugation.",
+  "source_certificates": {
+    "stage434": "certificados/borromean_stage434_integral_peripheral_bases.json",
+    "stage435": "certificados/borromean_stage435_oriented_boundary_fundamental_cycles.json",
+    "stage437": "certificados/borromean_stage437_ambient_induced_boundary_orientations.json"
+  },
   "stage": 438,
-  "status": "verifier_published_execution_pending",
-  "verifier": "scripts/borromean_stage438_based_peripheral_words_all_tori.py"
+  "status": "verified_based_peripheral_words_for_all_three_boundary_tori",
+  "verifier": "scripts/borromean_stage438_based_peripheral_words_all_tori.py",
+  "workflow_run": 49531419957,
+  "job_id": 152496418895,
+  "workflow_url": "https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49531419957"
 }

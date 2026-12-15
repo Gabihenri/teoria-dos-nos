@@ -1,0 +1,25 @@
+name: Borromean Stage 477 Artin Action Deduplication
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage477_artin_action_deduplication.py"
+      - "certificados/borromean_stage470_adversarial_laurent_search.json"
+      - ".github/workflows/borromean-stage477.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: stage477-artin-action-deduplication
+  cancel-in-progress: true
+jobs:
+  verify-stage477:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify faithful Artin action and deduplicate short braid words
+        run: python scripts/borromean_stage477_artin_action_deduplication.py

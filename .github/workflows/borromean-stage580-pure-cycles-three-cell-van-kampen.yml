@@ -1,0 +1,38 @@
+name: Borromean Pure Cycles Three-Cell Van Kampen Stage 580
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage580_pure_cycles_three_cell_van_kampen.py"
+      - ".github/workflows/borromean-stage580-pure-cycles-three-cell-van-kampen.yml"
+      - "certificados/borromean_stage580_pure_cycles_three_cell_van_kampen.json"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Compute exact three-cell van Kampen witnesses
+        run: python scripts/borromean_stage580_pure_cycles_three_cell_van_kampen.py
+      - name: Validate and compare certificate
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          c=json.loads(Path("certificados/borromean_stage580_pure_cycles_three_cell_van_kampen.json").read_text())
+          assert c["stage"]==580
+          assert c["summary"]["pure_maps_tested"]==3
+          assert c["search"]["maximum_cells_per_word"]==3
+          assert c["search"]["cell_conjugator_radius"]==2
+          assert len(c["results"])==3
+          assert not c["summary"]["full_normal_closure_decided"]
+          print("Stage 580 three-cell van Kampen certificate: PASS")
+          PY
+          git diff --exit-code -- certificados/borromean_stage580_pure_cycles_three_cell_van_kampen.json

@@ -26,7 +26,7 @@ def free_reduce(word):
 
 
 def inverse(word):
-    return tuple((-i, sign) for i, sign in reversed(word))
+    return tuple((i, -sign) for i, sign in reversed(word))
 
 
 def conjugate_word(gamma, beta):

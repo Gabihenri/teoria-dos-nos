@@ -277,3 +277,6 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 
 
 - [Etapa 178 — Definição algébrica dos invariantes de Milnor e expansão de Magnus](diario_de_pesquisa/etapa-178-definicao-algebrica-milnor-magnus-2026-12-14.md) — define grupo, meridianos, longitudes, série central inferior e expansão de Magnus; calcula o termo de grau dois dos borromeanos.
+
+
+- [Etapa 179 — Cálculo diagramático dos borromeanos por Wirtinger](diario_de_pesquisa/etapa-179-calculo-diagramatico-borromeanos-wirtinger-2026-12-14.md) — deriva a longitude por relações de Wirtinger e calcula a expansão de Magnus, distinguindo palavra exata e igualdade módulo \(F_3\).

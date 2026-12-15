@@ -325,3 +325,6 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 
 
 - [Etapa 178 — Definição algébrica dos invariantes de Milnor e expansão de Magnus — 14/12/2026](etapa-178-definicao-algebrica-milnor-magnus-2026-12-14.md) — constrói a definição algébrica e registra o cálculo do comutador no grau dois, com as ressalvas de basamento e convenção.
+
+
+- [Etapa 179 — Cálculo diagramático dos borromeanos por Wirtinger — 14/12/2026](etapa-179-calculo-diagramatico-borromeanos-wirtinger-2026-12-14.md) — registra a apresentação diagramática, a longitude da terceira componente e o coeficiente \(\bar\mu(123)=1\), com ressalvas de convenção.

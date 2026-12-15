@@ -91,6 +91,7 @@ def main():
     sign_cases=[[1,-1,-1],[-1,1,-1],[-1,-1,1]]
     tested=0
     passing=[]
+    passing_count=0
     for signs in sign_cases:
         for ws in itertools.product(ball,repeat=3):
             tested+=1
@@ -100,7 +101,10 @@ def main():
                 continue
             inverse_images=inverse_map(signs,ws,images)
             inverse_ok,backward=normal_closure_test(inverse_images,rels,fillings)
-            if inverse_ok and len(passing)<10:
+            if inverse_ok:
+                passing_count+=1
+                if len(passing)>=10:
+                    continue
                 passing.append({
                     "signs":signs,
                     "generator_conjugators":[list(w) for w in ws],
@@ -135,7 +139,7 @@ def main():
       },
       "summary":{
         "candidate_maps_tested":tested,
-        "candidates_passing_forward_and_inverse_bounded_van_kampen_test":len(passing),
+        "candidates_passing_forward_and_inverse_bounded_van_kampen_test":passing_count,
         "h1_action_independent_of_generator_conjugators":True,
         "h1_actions_for_three_corrections":h1_actions
       },

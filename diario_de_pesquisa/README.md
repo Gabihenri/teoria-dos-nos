@@ -541,4 +541,4 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 
 - [Etapa 270 — Auditoria da identificação geométrica da cúspide strand — 15/12/2026](etapa-270-auditoria-identificacao-geometrica-cuspide-strand-2026-12-15.md) — identifica documentalmente a cúspide como *knot strand* e mantém aberta, por falta de mapa marcado entre os diagramas, a permutação para os rótulos m₁,m₂,m₃.
 
-- [Etapa 271 — Órbitas orientadas de arestas e cadeias periféricas — 15/12/2026](etapa-271-orbitas-arestas-cadeias-perifericas-cuspide-strand-2026-12-15.md) — constrói os IDs e orientações das 36 arestas do toro da *knot strand* e dá representantes integrais explícitos para os ciclos meridiano e longitude; a correspondência com m₁,m₂,m₃ continua aberta.
+- [Etapa 271 — Órbitas orientadas de arestas e cadeias periféricas — 15/12/2026](etapa-271-orbitas-arestas-cadeias-perifericas-cuspide-strand-2026-12-15.md) — constrói os IDs e orientações das 36 arestas do toro da *knot strand* e dá representantes integrais explícitos para os ciclos meridiano e longitude; a correspondência com m₁,m₂,m₃ continua aberta. Script: `scripts/borromean_strand_cusp_edge_orbits.py`.

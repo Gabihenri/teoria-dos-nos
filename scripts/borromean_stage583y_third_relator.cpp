@@ -182,7 +182,7 @@ int main() {
         array<Word,3> mapped;
         string mask4;
         for(int i=0;i<3;++i){mapped[i]=substitute(relators[i],images);mask4+=member4(mapped[i],by_length2,set2)?'1':'0';}
-        int ones=count(mask4.begin(),mask4.end(),'1');
+        int ones=std::count(mask4.begin(),mask4.end(),'1');
         int missing=-1; bool p5=false,p6=false;
         if(survivor && autoflag && ones==2){
             for(int i=0;i<3;++i) if(mask4[i]=='0') missing=i;

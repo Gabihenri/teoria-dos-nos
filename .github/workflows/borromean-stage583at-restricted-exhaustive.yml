@@ -1,0 +1,32 @@
+name: Borromean Stage 583-AT Exhaustive Restricted Index Validation
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage583at_restricted_exhaustive.cpp"
+      - "scripts/borromean_stage583at_finalize.py"
+      - ".github/workflows/borromean-stage583at-restricted-exhaustive.yml"
+      - "stage583ae_targets.txt"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Compile restricted exhaustive verifier
+        run: g++ -O3 -std=c++17 -Wall -Wextra -pedantic scripts/borromean_stage583at_restricted_exhaustive.cpp -o /tmp/stage583at
+      - name: Exhaust all p and r in restricted D2
+        run: /tmp/stage583at < stage583ae_targets.txt > stage583at_results.txt
+      - name: Validate certificate
+        run: python scripts/borromean_stage583at_finalize.py
+      - name: Upload certificate
+        uses: actions/upload-artifact@v4
+        with:
+          name: borromean-stage583at-restricted-exhaustive-index
+          path: certificados/borromean_stage583at_restricted_exhaustive.json
+          if-no-files-found: error

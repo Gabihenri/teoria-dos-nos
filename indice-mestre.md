@@ -440,3 +440,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 - [Etapa 243 — Candidatos periféricos pela borda do retângulo fundamental — 15/12/2026](diario_de_pesquisa/etapa-243-candidatos-perifericos-borda-retangulo-fundamental-2026-12-15.md) — identifica candidatos para μ e λ nos lados vertical esquerdo e horizontal inferior; a interseção |μ·λ|=1 é condicional às identificações usuais, ainda não verificadas no quociente semissimplicial.
 
 - [Etapa 244 — Inventário de incidências visíveis na Figura 2.3(b) — 15/12/2026](diario_de_pesquisa/etapa-244-inventario-incidencias-figura-23b-2026-12-15.md) — registra a organização e os rótulos visíveis, mas conclui que a figura não fornece os pareamentos orientados nem a correspondência completa dos triângulos a (t,v); os edge-paths μ,λ permanecem não construídos.
+
+- [Etapa 245 — Correspondência dos rótulos Δᵢʲ com os tetraedros — 15/12/2026](diario_de_pesquisa/etapa-245-correspondencia-rotulos-triangulos-tetraedros-2026-12-15.md) — fixa a bijeção Δ₁¹,…,Δ₄² ↔ t=0,…,7 pela Tabela 2.2; a identificação do índice local v=1,2,3 para cada canto geométrico continua pendente.

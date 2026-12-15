@@ -1,0 +1,32 @@
+name: Borromean Stage 583-AN Corrected Six-Cell Sample
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage583an_corrected_six_cell.cpp"
+      - "scripts/borromean_stage583an_finalize.py"
+      - ".github/workflows/borromean-stage583an-corrected-six-cell.yml"
+      - "stage583ae_targets.txt"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  sample:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Compile exact complement sample
+        run: g++ -O3 -std=c++17 -Wall -Wextra -pedantic scripts/borromean_stage583an_corrected_six_cell.cpp -o /tmp/stage583an
+      - name: Run corrected six-cell sample
+        run: /tmp/stage583an < stage583ae_targets.txt > stage583an_cpp_results.txt
+      - name: Validate certificate
+        run: python scripts/borromean_stage583an_finalize.py
+      - name: Upload certificate
+        uses: actions/upload-artifact@v4
+        with:
+          name: borromean-stage583an-corrected-six-cell-sample
+          path: certificados/borromean_stage583an_corrected_six_cell_sampling.json
+          if-no-files-found: error

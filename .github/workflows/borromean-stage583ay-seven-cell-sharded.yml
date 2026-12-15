@@ -1,0 +1,59 @@
+name: Borromean Stage 583-AY Sharded Exact Seven-Cell Search
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage583ay_shard.cpp"
+      - "scripts/borromean_stage583ay_finalize.py"
+      - "scripts/borromean_stage583ay_aggregate.py"
+      - ".github/workflows/borromean-stage583ay-seven-cell-sharded.yml"
+      - "stage583ae_targets.txt"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  search:
+    strategy:
+      fail-fast: false
+      matrix:
+        target: [0, 1, 2]
+        shard: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Compile exact C7 shard
+        run: g++ -O3 -std=c++17 -Wall -Wextra -pedantic scripts/borromean_stage583ay_shard.cpp -o /tmp/stage583ay
+      - name: Search all c for assigned p interval
+        run: /tmp/stage583ay ${{ matrix.target }} ${{ matrix.shard }} 16 < stage583ae_targets.txt > stage583ay_output.txt
+      - name: Validate shard and witness
+        run: python scripts/borromean_stage583ay_finalize.py ${{ matrix.target }} ${{ matrix.shard }}
+      - name: Upload shard certificate
+        uses: actions/upload-artifact@v4
+        with:
+          name: borromean-stage583ay-shard-${{ matrix.target }}-${{ matrix.shard }}
+          path: certificados/stage583ay_shard.json
+          if-no-files-found: error
+  aggregate:
+    needs: search
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Download all shard certificates
+        uses: actions/download-artifact@v4
+        with:
+          pattern: borromean-stage583ay-shard-*
+          path: shards
+          merge-multiple: false
+      - name: Aggregate exhaustive coverage
+        run: python scripts/borromean_stage583ay_aggregate.py
+      - name: Upload aggregate certificate
+        uses: actions/upload-artifact@v4
+        with:
+          name: borromean-stage583ay-full-c7-search
+          path: certificados/borromean_stage583ay_full_c7_search.json
+          if-no-files-found: error

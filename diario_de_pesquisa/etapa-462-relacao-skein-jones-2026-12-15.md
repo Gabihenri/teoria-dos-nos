@@ -69,7 +69,7 @@ A relação também é satisfeita exatamente.
 
 ### Trevo espelhado
 
-A inversão dos sinais fornece:
+A inversão dos sinais troca também os papéis de \(L_+\) e \(L_-\): o espelho do antigo \(L_-\) passa a ser o novo \(L_+\), e vice-versa. A suavização orientada é espelhada. Assim, a tripla correta para testar a mesma convenção da relação é \((\overline{L_-},\overline{L_+},\overline{L_0})\). A inversão dos sinais fornece:
 \[
 V_{\bar{3}_1}=q^{-1}+q^{-3}-q^{-4}.
 \]

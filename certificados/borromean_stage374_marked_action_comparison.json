@@ -1,0 +1,129 @@
+{
+  "abelianization": {
+    "candidate_gamma": {
+      "m1": [
+        0,
+        1,
+        0
+      ],
+      "m2": [
+        0,
+        0,
+        1
+      ],
+      "m3": [
+        1,
+        0,
+        0
+      ]
+    },
+    "original_sigma": {
+      "m1": [
+        0,
+        1,
+        0
+      ],
+      "m2": [
+        0,
+        0,
+        1
+      ],
+      "m3": [
+        1,
+        0,
+        0
+      ]
+    },
+    "same_permutation_matrix": true
+  },
+  "candidate_braid_action": {
+    "gamma": {
+      "m1": [
+        [
+          "m1",
+          1
+        ],
+        [
+          "m2",
+          1
+        ],
+        [
+          "m1",
+          -1
+        ]
+      ],
+      "m2": [
+        [
+          "m3",
+          1
+        ]
+      ],
+      "m3": [
+        [
+          "m3",
+          -1
+        ],
+        [
+          "m1",
+          1
+        ],
+        [
+          "m3",
+          1
+        ]
+      ]
+    },
+    "under_naive_identification": "x_i=m_i"
+  },
+  "checks": {
+    "abelianization_actions_agree": true,
+    "candidate_gamma_transcribed_from_stage373": true,
+    "free_group_actions_not_equal": true,
+    "free_group_common_inner_conjugacy_ruled_out": true,
+    "original_sigma_translated_to_wirtinger_basis": true,
+    "quotient_level_comparison_not_claimed": true
+  },
+  "free_group_comparison": {
+    "common_inner_conjugacy_possible": false,
+    "equal_as_automorphisms": false,
+    "reason": "Both actions send m2 to m3. If gamma=Inn(q) o sigma, q must centralize m3; in F3 its centralizer is <m3>. Such a conjugation cannot change sigma(m1)=m2 into gamma(m1)=m1*m2*m1^-1."
+  },
+  "next_mathematical_task": "Construct and certify an explicit isomorphism between the candidate closed-braid presentation and the Stage 329 Wirtinger presentation, then compare induced outer automorphisms and peripheral conjugacy classes under that isomorphism.",
+  "original_action_in_wirtinger_marking": {
+    "derivation": "Substitute the Stage 329 Nielsen marking into sigma(a)=a^-1*b*c, sigma(b)=a^-1*b, sigma(c)=b^-1.",
+    "marking": "g68=m1*m2^-1; g665=m1; g668=m3^-1",
+    "sigma": {
+      "m1": [
+        [
+          "m2",
+          1
+        ]
+      ],
+      "m2": [
+        [
+          "m3",
+          1
+        ]
+      ],
+      "m3": [
+        [
+          "m1",
+          1
+        ]
+      ]
+    }
+  },
+  "quotient_level_question": {
+    "question": "Do the two automorphisms become conjugate as outer automorphisms after quotienting by the Borromean relator normal closure, possibly under a nontrivial Nielsen change of marking?",
+    "status": "not_decided",
+    "why_not_decided": "The free-group obstruction does not imply an obstruction in the quotient group; the relators may identify words that are distinct in F3."
+  },
+  "source_certificates": [
+    "certificados/borromean_stage329_explicit_wirtinger_isomorphism.json",
+    "certificados/borromean_stage338_singular_axis_generator.json",
+    "certificados/borromean_stage373_braid_axis_peripheral_group.json"
+  ],
+  "stage": 374,
+  "status": "free_group_marked_action_comparison_completed_quotient_comparison_open",
+  "verifier": "scripts/borromean_stage374_marked_action_comparison.py"
+}

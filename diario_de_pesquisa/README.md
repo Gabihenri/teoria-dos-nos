@@ -1,4 +1,4 @@
-- [Etapa 541 — ação dos automorfismos nas classes de extensão — 15/12/2026](etapa-541-acao-automorfismos-cohomologia-2026-12-15.md) — controla a ação de sinal nas restrições; registra lacunas na ação integral e nos grupos totais; CI pendente.
+- [Etapa 541 — ação dos automorfismos nas classes de extensão — 15/12/2026](etapa-541-acao-automorfismos-cohomologia-2026-12-15.md) — controla a ação de sinal nas restrições; registra lacunas na ação integral e nos grupos totais; CI aprovada.
 - [Etapa 540 — restrição da cohomologia aos subgrupos cônicos — 15/12/2026](etapa-540-restricao-cohomologia-triangular-2026-12-15.md) — sequência exata de restrição e vetor local da extensão de cirurgia; CI aprovada.
 - [Etapa 539 — cohomologia do grupo triangular — 15/12/2026](etapa-539-cohomologia-grupo-triangular-2026-12-15.md) — (H^2(\Gamma;\mathbb Z)=\mathbb Z\oplus\mathbb Z_{\gcd(6,\Delta)}); cálculo da restrição local pendente; CI aprovada.
 - [Etapa 538 — realização de Nielsen para o grupo triangular — 15/12/2026](etapa-538-realizacao-nielsen-fuchsianos-2026-12-15.md) — aplica o teorema de Nielsen ao orbifold fechado (0;2,3,Δ); ação ±1; CI aprovada.

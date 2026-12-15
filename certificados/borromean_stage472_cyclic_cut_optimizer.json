@@ -1,5 +1,100 @@
 {
   "stage": 472,
-  "status": "pending_workflow_execution",
+  "status": "cyclic_cut_optimizer_exactness_passed",
+  "objective_order": [
+    "peak_total_support_terms",
+    "peak_support_per_state",
+    "peak_coefficient_bits",
+    "peak_live_states",
+    "smallest_shift_tiebreak"
+  ],
+  "cases": [
+    {
+      "strands": 2,
+      "crossings": 32,
+      "cuts_evaluated": 32,
+      "original_cut": {
+        "shift": 0,
+        "objective": [
+          16,
+          15,
+          1,
+          2
+        ]
+      },
+      "optimized_cut": {
+        "shift": 5,
+        "objective": [
+          11,
+          10,
+          1,
+          2
+        ]
+      },
+      "all_cuts_same_exact_closure_bracket": true
+    },
+    {
+      "strands": 3,
+      "crossings": 24,
+      "cuts_evaluated": 24,
+      "original_cut": {
+        "shift": 0,
+        "objective": [
+          65,
+          17,
+          9,
+          5
+        ]
+      },
+      "optimized_cut": {
+        "shift": 13,
+        "objective": [
+          59,
+          17,
+          9,
+          5
+        ]
+      },
+      "all_cuts_same_exact_closure_bracket": true
+    },
+    {
+      "strands": 4,
+      "crossings": 16,
+      "cuts_evaluated": 16,
+      "original_cut": {
+        "shift": 0,
+        "objective": [
+          93,
+          10,
+          6,
+          14
+        ]
+      },
+      "optimized_cut": {
+        "shift": 11,
+        "objective": [
+          66,
+          7,
+          5,
+          14
+        ]
+      },
+      "all_cuts_same_exact_closure_bracket": true
+    }
+  ],
+  "checks": {
+    "all_three_witnesses_optimized": true,
+    "all_72_cuts_evaluated": true,
+    "all_rotated_polynomials_equal_original": true,
+    "optimized_objective_no_worse_than_original": true
+  },
+  "interpretation": [
+    "The optimizer selected a cyclic cut reducing peak total support in all three examples.",
+    "For 2 strands, peak total support fell from 16 to 11 and per-state support from 15 to 10.",
+    "For 3 strands, peak total support fell from 65 to 59; per-state support remained 17.",
+    "For 4 strands, peak total support fell from 93 to 66, per-state support from 10 to 7, and coefficient bit length from 6 to 5.",
+    "All rotations preserve the exact closure bracket; this optimizes only the linear presentation among cyclic cuts."
+  ],
+  "workflow_run": "https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49544927925",
   "verifier": "scripts/borromean_stage472_cyclic_cut_optimizer.py"
 }

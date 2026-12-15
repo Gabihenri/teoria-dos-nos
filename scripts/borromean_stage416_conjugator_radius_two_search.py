@@ -54,10 +54,9 @@ def main():
        ]
        for a in image_options[0]:
         for b in image_options[1]:
-         # Early prune: relator R1 must match exactly one target.
-          for c in image_options[2]:
+         for cc in image_options[2]:
           tested+=1
-          images={1:a,2:b,3:c}
+          images={1:a,2:b,3:cc}
           ims=[sub(r,images) for r in R]
           matches=[[j for j,t in enumerate(R) if cyc(im,t) or cyc(im,inv(t))] for im in ims]
           if all(len(row)==1 for row in matches) and len({row[0] for row in matches})==3:

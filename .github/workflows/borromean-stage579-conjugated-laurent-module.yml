@@ -1,0 +1,44 @@
+name: Borromean Conjugated Laurent Module Stage 579
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage579_conjugated_laurent_module.py"
+      - ".github/workflows/borromean-stage579-conjugated-laurent-module.yml"
+      - "certificados/borromean_stage579_conjugated_laurent_module.json"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install exact algebra dependency
+        run: pip install sympy
+      - name: Exhaustive bounded Laurent-module filter
+        run: python scripts/borromean_stage579_conjugated_laurent_module.py
+      - name: Validate certificate
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          c=json.loads(Path("certificados/borromean_stage579_conjugated_laurent_module.json").read_text())
+          assert c["stage"]==579
+          assert c["search"]["generator_conjugator_radius"]==2
+          assert c["search"]["reduced_words_per_generator"]==37
+          assert c["summary"]["maps_tested"]==151959
+          assert c["summary"]["maps_passing_both_independent_relator_tests"]+c["summary"]["maps_rejected_by_laurent_module_obstruction"]==151959
+          assert sum(x["maps_tested"] for x in c["per_sign_pattern"])==151959
+          assert all(x["maps_tested"]==50653 for x in c["per_sign_pattern"])
+          assert not c["summary"]["full_normal_closure_decided"]
+          assert not c["summary"]["automorphism_group_classified"]
+          print("Stage 579 exhaustive Laurent module filter: PASS")
+          PY
+          git diff --exit-code -- certificados/borromean_stage579_conjugated_laurent_module.json

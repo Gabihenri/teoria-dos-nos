@@ -21,3 +21,5 @@ jobs:
       - run: python scripts/borromean_stage390_products_of_conjugates.py
 
 # Re-run with bounded explicit conjugator sample.
+
+# Final verification: recompute and compare the checked-in certificate.

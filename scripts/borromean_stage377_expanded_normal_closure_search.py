@@ -81,7 +81,7 @@ def search(targets,source_relators,names):
             "targets":{k:len(v) for k,v in targets.items()},
             "hits":hits,"all_targets_found":all(v is not None for v in hits.values())}
 def main():
-    w=json.loads(W.read_text()); b=json.loads(B.read_text()); prev=json.loads(PREV.read_text())
+    w=json.loads(W.read_text()); b=json.loads(B.read_text()); prev=json.loads(PREV.read_text()); cert=json.loads(CERT.read_text())
     wr={k:tuple((g,int(e)) for g,e in v) for k,v in w["target_presentation"]["relators"].items()}
     br={k:tuple((g.replace("x","m"),int(e)) for g,e in v)
         for k,v in b["borromean_filling"]["closure_relators"].items()}

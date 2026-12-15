@@ -730,3 +730,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa 381 — Expansão de Magnus de grau 2 — 15/12/2026](etapa-381-magnus-grau-dois-quotiente-classe-dois-2026-12-15.md) — comparação exata das redes em gamma_2/gamma_3, com gcd dos menores 2×2 igual a 1 em ambas.
 
 - [Etapa 382 — Magnus até grau 3 — 15/12/2026](etapa-382-magnus-grau-tres-2026-12-15.md) — comparação não comutativa exata dos termos cúbicos dos relatores.
+
+- [Etapa 383 — Base de Lyndon–Hall — 15/12/2026](etapa-383-base-lyndon-hall-grau-tres-2026-12-15.md) — as duas triplas geram a mesma rede de posto 2 em grau 3.

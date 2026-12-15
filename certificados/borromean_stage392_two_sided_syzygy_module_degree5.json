@@ -1,0 +1,2090 @@
+{
+  "ambient_dimension": 351,
+  "columns_per_presentation": 102,
+  "cross_syzygy_basis": [
+    [
+      {
+        "coefficient": "-1",
+        "column": 7,
+        "left": "",
+        "multiplier_degree": 2,
+        "relator": "R1",
+        "right": "00"
+      },
+      {
+        "coefficient": "1",
+        "column": 109,
+        "left": "",
+        "multiplier_degree": 2,
+        "relator": "r1^-1",
+        "right": "00"
+      }
+    ],
+    [
+      {
+        "coefficient": "-1",
+        "column": 8,
+        "left": "",
+        "multiplier_degree": 2,
+        "relator": "R1",
+        "right": "01"
+      },
+      {
+        "coefficient": "1",
+        "column": 110,
+        "left": "",
+        "multiplier_degree": 2,
+        "relator": "r1^-1",
+        "right": "01"
+      }
+    ],
+    [
+      {
+        "coefficient": "-1",
+        "column": 9,
+        "left": "",
+        "multiplier_degree": 2,
+        "relator": "R1",
+        "right": "02"
+      },
+      {
+        "coefficient": "1",
+        "column": 111,
+        "left": "",
+        "multiplier_degree": 2,
+        "relator": "r1^-1",
+        "right": "02"
+      }
+    ],
+    [
+      {
+        "coefficient": "-1",
+        "column": 10,
+        "left": "",
+        "multiplier_degree": 2,
+        "relator": "R1",
+        "right": "10"
+      },
+      {
+        "coefficient": "1",
+        "column": 112,
+        "left": "",
+        "multiplier_degree": 2,
+        "relator": "r1^-1",
+        "right": "10"
+      }
+    ],
+    [
+      {
+        "coefficient": "-1",
+        "column": 11,
+        "left": "",
+        "multiplier_degree": 2,
+        "relator": "R1",
+        "right": "11"
+      },
+      {
+        "coefficient": "1",
+        "column": 113,
+        "left": "",
+        "multiplier_degree": 2,
+        "relator": "r1^-1",
+        "right": "11"
+      }
+    ],
+    [
+      {
+        "coefficient": "-1",
+        "column": 12,
+        "left": "",
+        "multiplier_degree": 2,
+        "relator": "R1",
+        "right": "12"
+      },
+      {
+        "coefficient": "1",
+        "column": 114,
+        "left": "",
+        "multiplier_degree": 2,
+        "relator": "r1^-1",
+        "right": "12"
+      }
+    ],
+    [
+      {
+        "coefficient": "-1",
+        "column": 13,
+        "left": "",
+        "multiplier_degree": 2,
+        "relator": "R1",
+        "right": "20"
+      },
+      {
+        "coefficient": "1",
+        "column": 115,
+        "left": "",
+        "multiplier_degree": 2,
+        "relator": "r1^-1",
+        "right": "20"
+      }
+    ],
+    [
+      {
+        "coefficient": "-1",
+        "column": 14,
+        "left": "",
+        "multiplier_degree": 2,
+        "relator": "R1",
+        "right": "21"
+      },
+      {
+        "coefficient": "1",
+        "column": 116,
+        "left": "",
+        "multiplier_degree": 2,
+        "relator": "r1^-1",
+        "right": "21"
+      }
+    ],
+    [
+      {
+        "coefficient": "-1",
+        "column": 15,
+        "left": "",
+        "multiplier_degree": 2,
+        "relator": "R1",
+        "right": "22"
+      },
+      {
+        "coefficient": "1",
+        "column": 117,
+        "left": "",
+        "multiplier_degree": 2,
+        "relator": "r1^-1",
+        "right": "22"
+      }
+    ],
+    [
+      {
+        "coefficient": "-1",
+        "column": 16,
+        "left": "0",
+        "multiplier_degree": 2,
+        "relator": "R1",
+        "right": "0"
+      },
+      {
+        "coefficient": "1",
+        "column": 118,
+        "left": "0",
+        "multiplier_degree": 2,
+        "relator": "r1^-1",
+        "right": "0"
+      }
+    ],
+    [
+      {
+        "coefficient": "-1",
+        "column": 17,
+        "left": "0",
+        "multiplier_degree": 2,
+        "relator": "R1",
+        "right": "1"
+      },
+      {
+        "coefficient": "1",
+        "column": 119,
+        "left": "0",
+        "multiplier_degree": 2,
+        "relator": "r1^-1",
+        "right": "1"
+      }
+    ],
+    [
+      {
+        "coefficient": "-1",
+        "column": 18,
+        "left": "0",
+        "multiplier_degree": 2,
+        "relator": "R1",
+        "right": "2"
+      },
+      {
+        "coefficient": "1",
+        "column": 120,
+        "left": "0",
+        "multiplier_degree": 2,
+        "relator": "r1^-1",
+        "right": "2"
+      }
+    ],
+    [
+      {
+        "coefficient": "-1",
+        "column": 19,
+        "left": "1",
+        "multiplier_degree": 2,
+        "relator": "R1",
+        "right": "0"
+      },
+      {
+        "coefficient": "1",
+        "column": 121,
+        "left": "1",
+        "multiplier_degree": 2,
+        "relator": "r1^-1",
+        "right": "0"
+      }
+    ],
+    [
+      {
+        "coefficient": "-1",
+        "column": 20,
+        "left": "1",
+        "multiplier_degree": 2,
+        "relator": "R1",
+        "right": "1"
+      },
+      {
+        "coefficient": "1",
+        "column": 122,
+        "left": "1",
+        "multiplier_degree": 2,
+        "relator": "r1^-1",
+        "right": "1"
+      }
+    ],
+    [
+      {
+        "coefficient": "-1",
+        "column": 21,
+        "left": "1",
+        "multiplier_degree": 2,
+        "relator": "R1",
+        "right": "2"
+      },
+      {
+        "coefficient": "1",
+        "column": 123,
+        "left": "1",
+        "multiplier_degree": 2,
+        "relator": "r1^-1",
+        "right": "2"
+      }
+    ],
+    [
+      {
+        "coefficient": "-1",
+        "column": 22,
+        "left": "2",
+        "multiplier_degree": 2,
+        "relator": "R1",
+        "right": "0"
+      },
+      {
+        "coefficient": "1",
+        "column": 124,
+        "left": "2",
+        "multiplier_degree": 2,
+        "relator": "r1^-1",
+        "right": "0"
+      }
+    ],
+    [
+      {
+        "coefficient": "-1",
+        "column": 23,
+        "left": "2",
+        "multiplier_degree": 2,
+        "relator": "R1",
+        "right": "1"
+      },
+      {
+        "coefficient": "1",
+        "column": 125,
+        "left": "2",
+        "multiplier_degree": 2,
+        "relator": "r1^-1",
+        "right": "1"
+      }
+    ],
+    [
+      {
+        "coefficient": "-1",
+        "column": 24,
+        "left": "2",
+        "multiplier_degree": 2,
+        "relator": "R1",
+        "right": "2"
+      },
+      {
+        "coefficient": "1",
+        "column": 126,
+        "left": "2",
+        "multiplier_degree": 2,
+        "relator": "r1^-1",
+        "right": "2"
+      }
+    ],
+    [
+      {
+        "coefficient": "-1",
+        "column": 25,
+        "left": "00",
+        "multiplier_degree": 2,
+        "relator": "R1",
+        "right": ""
+      },
+      {
+        "coefficient": "1",
+        "column": 127,
+        "left": "00",
+        "multiplier_degree": 2,
+        "relator": "r1^-1",
+        "right": ""
+      }
+    ],
+    [
+      {
+        "coefficient": "-1",
+        "column": 26,
+        "left": "01",
+        "multiplier_degree": 2,
+        "relator": "R1",
+        "right": ""
+      },
+      {
+        "coefficient": "1",
+        "column": 128,
+        "left": "01",
+        "multiplier_degree": 2,
+        "relator": "r1^-1",
+        "right": ""
+      }
+    ],
+    [
+      {
+        "coefficient": "-1",
+        "column": 27,
+        "left": "02",
+        "multiplier_degree": 2,
+        "relator": "R1",
+        "right": ""
+      },
+      {
+        "coefficient": "1",
+        "column": 129,
+        "left": "02",
+        "multiplier_degree": 2,
+        "relator": "r1^-1",
+        "right": ""
+      }
+    ],
+    [
+      {
+        "coefficient": "-1",
+        "column": 28,
+        "left": "10",
+        "multiplier_degree": 2,
+        "relator": "R1",
+        "right": ""
+      },
+      {
+        "coefficient": "1",
+        "column": 130,
+        "left": "10",
+        "multiplier_degree": 2,
+        "relator": "r1^-1",
+        "right": ""
+      }
+    ],
+    [
+      {
+        "coefficient": "-1",
+        "column": 29,
+        "left": "11",
+        "multiplier_degree": 2,
+        "relator": "R1",
+        "right": ""
+      },
+      {
+        "coefficient": "1",
+        "column": 131,
+        "left": "11",
+        "multiplier_degree": 2,
+        "relator": "r1^-1",
+        "right": ""
+      }
+    ],
+    [
+      {
+        "coefficient": "-1",
+        "column": 30,
+        "left": "12",
+        "multiplier_degree": 2,
+        "relator": "R1",
+        "right": ""
+      },
+      {
+        "coefficient": "1",
+        "column": 132,
+        "left": "12",
+        "multiplier_degree": 2,
+        "relator": "r1^-1",
+        "right": ""
+      }
+    ],
+    [
+      {
+        "coefficient": "-1",
+        "column": 31,
+        "left": "20",
+        "multiplier_degree": 2,
+        "relator": "R1",
+        "right": ""
+      },
+      {
+        "coefficient": "1",
+        "column": 133,
+        "left": "20",
+        "multiplier_degree": 2,
+        "relator": "r1^-1",
+        "right": ""
+      }
+    ],
+    [
+      {
+        "coefficient": "-1",
+        "column": 32,
+        "left": "21",
+        "multiplier_degree": 2,
+        "relator": "R1",
+        "right": ""
+      },
+      {
+        "coefficient": "1",
+        "column": 134,
+        "left": "21",
+        "multiplier_degree": 2,
+        "relator": "r1^-1",
+        "right": ""
+      }
+    ],
+    [
+      {
+        "coefficient": "-1",
+        "column": 33,
+        "left": "22",
+        "multiplier_degree": 2,
+        "relator": "R1",
+        "right": ""
+      },
+      {
+        "coefficient": "1",
+        "column": 135,
+        "left": "22",
+        "multiplier_degree": 2,
+        "relator": "r1^-1",
+        "right": ""
+      }
+    ],
+    [
+      {
+        "coefficient": "-1",
+        "column": 0,
+        "left": "",
+        "multiplier_degree": 0,
+        "relator": "R1",
+        "right": ""
+      },
+      {
+        "coefficient": "-1",
+        "column": 2,
+        "left": "",
+        "multiplier_degree": 1,
+        "relator": "R1",
+        "right": "1"
+      },
+      {
+        "coefficient": "1",
+        "column": 5,
+        "left": "1",
+        "multiplier_degree": 1,
+        "relator": "R1",
+        "right": ""
+      },
+      {
+        "coefficient": "1",
+        "column": 12,
+        "left": "",
+        "multiplier_degree": 2,
+        "relator": "R1",
+        "right": "12"
+      },
+      {
+        "coefficient": "1/2",
+        "column": 15,
+        "left": "",
+        "multiplier_degree": 2,
+        "relator": "R1",
+        "right": "22"
+      },
+      {
+        "coefficient": "-1",
+        "column": 21,
+        "left": "1",
+        "multiplier_degree": 2,
+        "relator": "R1",
+        "right": "2"
+      },
+      {
+        "coefficient": "-1",
+        "column": 23,
+        "left": "2",
+        "multiplier_degree": 2,
+        "relator": "R1",
+        "right": "1"
+      },
+      {
+        "coefficient": "-1",
+        "column": 24,
+        "left": "2",
+        "multiplier_degree": 2,
+        "relator": "R1",
+        "right": "2"
+      },
+      {
+        "coefficient": "1",
+        "column": 32,
+        "left": "21",
+        "multiplier_degree": 2,
+        "relator": "R1",
+        "right": ""
+      },
+      {
+        "coefficient": "1/2",
+        "column": 33,
+        "left": "22",
+        "multiplier_degree": 2,
+        "relator": "R1",
+        "right": ""
+      },
+      {
+        "coefficient": "-1",
+        "column": 34,
+        "left": "",
+        "multiplier_degree": 0,
+        "relator": "R2",
+        "right": ""
+      },
+      {
+        "coefficient": "1",
+        "column": 35,
+        "left": "",
+        "multiplier_degree": 1,
+        "relator": "R2",
+        "right": "0"
+      },
+      {
+        "coefficient": "-1",
+        "column": 36,
+        "left": "",
+        "multiplier_degree": 1,
+        "relator": "R2",
+        "right": "1"
+      },
+      {
+        "coefficient": "-1",
+        "column": 37,
+        "left": "",
+        "multiplier_degree": 1,
+        "relator": "R2",
+        "right": "2"
+      },
+      {
+        "coefficient": "-1",
+        "column": 38,
+        "left": "0",
+        "multiplier_degree": 1,
+        "relator": "R2",
+        "right": ""
+      },
+      {
+        "coefficient": "1",
+        "column": 39,
+        "left": "1",
+        "multiplier_degree": 1,
+        "relator": "R2",
+        "right": ""
+      },
+      {
+        "coefficient": "1",
+        "column": 40,
+        "left": "2",
+        "multiplier_degree": 1,
+        "relator": "R2",
+        "right": ""
+      },
+      {
+        "coefficient": "-1/2",
+        "column": 41,
+        "left": "",
+        "multiplier_degree": 2,
+        "relator": "R2",
+        "right": "00"
+      },
+      {
+        "coefficient": "1",
+        "column": 42,
+        "left": "",
+        "multiplier_degree": 2,
+        "relator": "R2",
+        "right": "01"
+      },
+      {
+        "coefficient": "-1/2",
+        "column": 45,
+        "left": "",
+        "multiplier_degree": 2,
+        "relator": "R2",
+        "right": "11"
+      },
+      {
+        "coefficient": "-1",
+        "column": 46,
+        "left": "",
+        "multiplier_degree": 2,
+        "relator": "R2",
+        "right": "12"
+      },
+      {
+        "coefficient": "1",
+        "column": 47,
+        "left": "",
+        "multiplier_degree": 2,
+        "relator": "R2",
+        "right": "20"
+      },
+      {
+        "coefficient": "-1/2",
+        "column": 49,
+        "left": "",
+        "multiplier_degree": 2,
+        "relator": "R2",
+        "right": "22"
+      },
+      {
+        "coefficient": "1",
+        "column": 50,
+        "left": "0",
+        "multiplier_degree": 2,
+        "relator": "R2",
+        "right": "0"
+      },
+      {
+        "coefficient": "-1",
+        "column": 51,
+        "left": "0",
+        "multiplier_degree": 2,
+        "relator": "R2",
+        "right": "1"
+      },
+      {
+        "coefficient": "-1",
+        "column": 52,
+        "left": "0",
+        "multiplier_degree": 2,
+        "relator": "R2",
+        "right": "2"
+      },
+      {
+        "coefficient": "-1",
+        "column": 53,
+        "left": "1",
+        "multiplier_degree": 2,
+        "relator": "R2",
+        "right": "0"
+      },
+      {
+        "coefficient": "1",
+        "column": 54,
+        "left": "1",
+        "multiplier_degree": 2,
+        "relator": "R2",
+        "right": "1"
+      },
+      {
+        "coefficient": "1",
+        "column": 55,
+        "left": "1",
+        "multiplier_degree": 2,
+        "relator": "R2",
+        "right": "2"
+      },
+      {
+        "coefficient": "-1",
+        "column": 56,
+        "left": "2",
+        "multiplier_degree": 2,
+        "relator": "R2",
+        "right": "0"
+      },
+      {
+        "coefficient": "1",
+        "column": 57,
+        "left": "2",
+        "multiplier_degree": 2,
+        "relator": "R2",
+        "right": "1"
+      },
+      {
+        "coefficient": "1",
+        "column": 58,
+        "left": "2",
+        "multiplier_degree": 2,
+        "relator": "R2",
+        "right": "2"
+      },
+      {
+        "coefficient": "-1/2",
+        "column": 59,
+        "left": "00",
+        "multiplier_degree": 2,
+        "relator": "R2",
+        "right": ""
+      },
+      {
+        "coefficient": "1",
+        "column": 61,
+        "left": "02",
+        "multiplier_degree": 2,
+        "relator": "R2",
+        "right": ""
+      },
+      {
+        "coefficient": "1",
+        "column": 62,
+        "left": "10",
+        "multiplier_degree": 2,
+        "relator": "R2",
+        "right": ""
+      },
+      {
+        "coefficient": "-1/2",
+        "column": 63,
+        "left": "11",
+        "multiplier_degree": 2,
+        "relator": "R2",
+        "right": ""
+      },
+      {
+        "coefficient": "-1",
+        "column": 66,
+        "left": "21",
+        "multiplier_degree": 2,
+        "relator": "R2",
+        "right": ""
+      },
+      {
+        "coefficient": "-1/2",
+        "column": 67,
+        "left": "22",
+        "multiplier_degree": 2,
+        "relator": "R2",
+        "right": ""
+      },
+      {
+        "coefficient": "1",
+        "column": 102,
+        "left": "",
+        "multiplier_degree": 0,
+        "relator": "r1^-1",
+        "right": ""
+      },
+      {
+        "coefficient": "1",
+        "column": 104,
+        "left": "",
+        "multiplier_degree": 1,
+        "relator": "r1^-1",
+        "right": "1"
+      },
+      {
+        "coefficient": "1",
+        "column": 105,
+        "left": "",
+        "multiplier_degree": 1,
+        "relator": "r1^-1",
+        "right": "2"
+      },
+      {
+        "coefficient": "-1",
+        "column": 107,
+        "left": "1",
+        "multiplier_degree": 1,
+        "relator": "r1^-1",
+        "right": ""
+      },
+      {
+        "coefficient": "-1",
+        "column": 108,
+        "left": "2",
+        "multiplier_degree": 1,
+        "relator": "r1^-1",
+        "right": ""
+      },
+      {
+        "coefficient": "1",
+        "column": 136,
+        "left": "",
+        "multiplier_degree": 0,
+        "relator": "r2^-1",
+        "right": ""
+      }
+    ],
+    [
+      {
+        "coefficient": "-1",
+        "column": 1,
+        "left": "",
+        "multiplier_degree": 1,
+        "relator": "R1",
+        "right": "0"
+      },
+      {
+        "coefficient": "1",
+        "column": 13,
+        "left": "",
+        "multiplier_degree": 2,
+        "relator": "R1",
+        "right": "20"
+      },
+      {
+        "coefficient": "-1",
+        "column": 22,
+        "left": "2",
+        "multiplier_degree": 2,
+        "relator": "R1",
+        "right": "0"
+      },
+      {
+        "coefficient": "-1",
+        "column": 35,
+        "left": "",
+        "multiplier_degree": 1,
+        "relator": "R2",
+        "right": "0"
+      },
+      {
+        "coefficient": "1",
+        "column": 41,
+        "left": "",
+        "multiplier_degree": 2,
+        "relator": "R2",
+        "right": "00"
+      },
+      {
+        "coefficient": "-1",
+        "column": 44,
+        "left": "",
+        "multiplier_degree": 2,
+        "relator": "R2",
+        "right": "10"
+      },
+      {
+        "coefficient": "-1",
+        "column": 47,
+        "left": "",
+        "multiplier_degree": 2,
+        "relator": "R2",
+        "right": "20"
+      },
+      {
+        "coefficient": "-1",
+        "column": 50,
+        "left": "0",
+        "multiplier_degree": 2,
+        "relator": "R2",
+        "right": "0"
+      },
+      {
+        "coefficient": "1",
+        "column": 53,
+        "left": "1",
+        "multiplier_degree": 2,
+        "relator": "R2",
+        "right": "0"
+      },
+      {
+        "coefficient": "1",
+        "column": 56,
+        "left": "2",
+        "multiplier_degree": 2,
+        "relator": "R2",
+        "right": "0"
+      },
+      {
+        "coefficient": "1",
+        "column": 103,
+        "left": "",
+        "multiplier_degree": 1,
+        "relator": "r1^-1",
+        "right": "0"
+      },
+      {
+        "coefficient": "1",
+        "column": 137,
+        "left": "",
+        "multiplier_degree": 1,
+        "relator": "r2^-1",
+        "right": "0"
+      }
+    ],
+    [
+      {
+        "coefficient": "-1",
+        "column": 2,
+        "left": "",
+        "multiplier_degree": 1,
+        "relator": "R1",
+        "right": "1"
+      },
+      {
+        "coefficient": "1",
+        "column": 14,
+        "left": "",
+        "multiplier_degree": 2,
+        "relator": "R1",
+        "right": "21"
+      },
+      {
+        "coefficient": "-1",
+        "column": 23,
+        "left": "2",
+        "multiplier_degree": 2,
+        "relator": "R1",
+        "right": "1"
+      },
+      {
+        "coefficient": "-1",
+        "column": 36,
+        "left": "",
+        "multiplier_degree": 1,
+        "relator": "R2",
+        "right": "1"
+      },
+      {
+        "coefficient": "1",
+        "column": 42,
+        "left": "",
+        "multiplier_degree": 2,
+        "relator": "R2",
+        "right": "01"
+      },
+      {
+        "coefficient": "-1",
+        "column": 45,
+        "left": "",
+        "multiplier_degree": 2,
+        "relator": "R2",
+        "right": "11"
+      },
+      {
+        "coefficient": "-1",
+        "column": 48,
+        "left": "",
+        "multiplier_degree": 2,
+        "relator": "R2",
+        "right": "21"
+      },
+      {
+        "coefficient": "-1",
+        "column": 51,
+        "left": "0",
+        "multiplier_degree": 2,
+        "relator": "R2",
+        "right": "1"
+      },
+      {
+        "coefficient": "1",
+        "column": 54,
+        "left": "1",
+        "multiplier_degree": 2,
+        "relator": "R2",
+        "right": "1"
+      },
+      {
+        "coefficient": "1",
+        "column": 57,
+        "left": "2",
+        "multiplier_degree": 2,
+        "relator": "R2",
+        "right": "1"
+      },
+      {
+        "coefficient": "1",
+        "column": 104,
+        "left": "",
+        "multiplier_degree": 1,
+        "relator": "r1^-1",
+        "right": "1"
+      },
+      {
+        "coefficient": "1",
+        "column": 138,
+        "left": "",
+        "multiplier_degree": 1,
+        "relator": "r2^-1",
+        "right": "1"
+      }
+    ],
+    [
+      {
+        "coefficient": "-1",
+        "column": 3,
+        "left": "",
+        "multiplier_degree": 1,
+        "relator": "R1",
+        "right": "2"
+      },
+      {
+        "coefficient": "1",
+        "column": 15,
+        "left": "",
+        "multiplier_degree": 2,
+        "relator": "R1",
+        "right": "22"
+      },
+      {
+        "coefficient": "-1",
+        "column": 24,
+        "left": "2",
+        "multiplier_degree": 2,
+        "relator": "R1",
+        "right": "2"
+      },
+      {
+        "coefficient": "-1",
+        "column": 37,
+        "left": "",
+        "multiplier_degree": 1,
+        "relator": "R2",
+        "right": "2"
+      },
+      {
+        "coefficient": "1",
+        "column": 43,
+        "left": "",
+        "multiplier_degree": 2,
+        "relator": "R2",
+        "right": "02"
+      },
+      {
+        "coefficient": "-1",
+        "column": 46,
+        "left": "",
+        "multiplier_degree": 2,
+        "relator": "R2",
+        "right": "12"
+      },
+      {
+        "coefficient": "-1",
+        "column": 49,
+        "left": "",
+        "multiplier_degree": 2,
+        "relator": "R2",
+        "right": "22"
+      },
+      {
+        "coefficient": "-1",
+        "column": 52,
+        "left": "0",
+        "multiplier_degree": 2,
+        "relator": "R2",
+        "right": "2"
+      },
+      {
+        "coefficient": "1",
+        "column": 55,
+        "left": "1",
+        "multiplier_degree": 2,
+        "relator": "R2",
+        "right": "2"
+      },
+      {
+        "coefficient": "1",
+        "column": 58,
+        "left": "2",
+        "multiplier_degree": 2,
+        "relator": "R2",
+        "right": "2"
+      },
+      {
+        "coefficient": "1",
+        "column": 105,
+        "left": "",
+        "multiplier_degree": 1,
+        "relator": "r1^-1",
+        "right": "2"
+      },
+      {
+        "coefficient": "1",
+        "column": 139,
+        "left": "",
+        "multiplier_degree": 1,
+        "relator": "r2^-1",
+        "right": "2"
+      }
+    ],
+    [
+      {
+        "coefficient": "-1",
+        "column": 4,
+        "left": "0",
+        "multiplier_degree": 1,
+        "relator": "R1",
+        "right": ""
+      },
+      {
+        "coefficient": "1",
+        "column": 18,
+        "left": "0",
+        "multiplier_degree": 2,
+        "relator": "R1",
+        "right": "2"
+      },
+      {
+        "coefficient": "-1",
+        "column": 27,
+        "left": "02",
+        "multiplier_degree": 2,
+        "relator": "R1",
+        "right": ""
+      },
+      {
+        "coefficient": "-1",
+        "column": 38,
+        "left": "0",
+        "multiplier_degree": 1,
+        "relator": "R2",
+        "right": ""
+      },
+      {
+        "coefficient": "1",
+        "column": 50,
+        "left": "0",
+        "multiplier_degree": 2,
+        "relator": "R2",
+        "right": "0"
+      },
+      {
+        "coefficient": "-1",
+        "column": 51,
+        "left": "0",
+        "multiplier_degree": 2,
+        "relator": "R2",
+        "right": "1"
+      },
+      {
+        "coefficient": "-1",
+        "column": 52,
+        "left": "0",
+        "multiplier_degree": 2,
+        "relator": "R2",
+        "right": "2"
+      },
+      {
+        "coefficient": "-1",
+        "column": 59,
+        "left": "00",
+        "multiplier_degree": 2,
+        "relator": "R2",
+        "right": ""
+      },
+      {
+        "coefficient": "1",
+        "column": 60,
+        "left": "01",
+        "multiplier_degree": 2,
+        "relator": "R2",
+        "right": ""
+      },
+      {
+        "coefficient": "1",
+        "column": 61,
+        "left": "02",
+        "multiplier_degree": 2,
+        "relator": "R2",
+        "right": ""
+      },
+      {
+        "coefficient": "1",
+        "column": 106,
+        "left": "0",
+        "multiplier_degree": 1,
+        "relator": "r1^-1",
+        "right": ""
+      },
+      {
+        "coefficient": "1",
+        "column": 140,
+        "left": "0",
+        "multiplier_degree": 1,
+        "relator": "r2^-1",
+        "right": ""
+      }
+    ],
+    [
+      {
+        "coefficient": "-1",
+        "column": 5,
+        "left": "1",
+        "multiplier_degree": 1,
+        "relator": "R1",
+        "right": ""
+      },
+      {
+        "coefficient": "1",
+        "column": 21,
+        "left": "1",
+        "multiplier_degree": 2,
+        "relator": "R1",
+        "right": "2"
+      },
+      {
+        "coefficient": "-1",
+        "column": 30,
+        "left": "12",
+        "multiplier_degree": 2,
+        "relator": "R1",
+        "right": ""
+      },
+      {
+        "coefficient": "-1",
+        "column": 39,
+        "left": "1",
+        "multiplier_degree": 1,
+        "relator": "R2",
+        "right": ""
+      },
+      {
+        "coefficient": "1",
+        "column": 53,
+        "left": "1",
+        "multiplier_degree": 2,
+        "relator": "R2",
+        "right": "0"
+      },
+      {
+        "coefficient": "-1",
+        "column": 54,
+        "left": "1",
+        "multiplier_degree": 2,
+        "relator": "R2",
+        "right": "1"
+      },
+      {
+        "coefficient": "-1",
+        "column": 55,
+        "left": "1",
+        "multiplier_degree": 2,
+        "relator": "R2",
+        "right": "2"
+      },
+      {
+        "coefficient": "-1",
+        "column": 62,
+        "left": "10",
+        "multiplier_degree": 2,
+        "relator": "R2",
+        "right": ""
+      },
+      {
+        "coefficient": "1",
+        "column": 63,
+        "left": "11",
+        "multiplier_degree": 2,
+        "relator": "R2",
+        "right": ""
+      },
+      {
+        "coefficient": "1",
+        "column": 64,
+        "left": "12",
+        "multiplier_degree": 2,
+        "relator": "R2",
+        "right": ""
+      },
+      {
+        "coefficient": "1",
+        "column": 107,
+        "left": "1",
+        "multiplier_degree": 1,
+        "relator": "r1^-1",
+        "right": ""
+      },
+      {
+        "coefficient": "1",
+        "column": 141,
+        "left": "1",
+        "multiplier_degree": 1,
+        "relator": "r2^-1",
+        "right": ""
+      }
+    ],
+    [
+      {
+        "coefficient": "-1",
+        "column": 6,
+        "left": "2",
+        "multiplier_degree": 1,
+        "relator": "R1",
+        "right": ""
+      },
+      {
+        "coefficient": "1",
+        "column": 24,
+        "left": "2",
+        "multiplier_degree": 2,
+        "relator": "R1",
+        "right": "2"
+      },
+      {
+        "coefficient": "-1",
+        "column": 33,
+        "left": "22",
+        "multiplier_degree": 2,
+        "relator": "R1",
+        "right": ""
+      },
+      {
+        "coefficient": "-1",
+        "column": 40,
+        "left": "2",
+        "multiplier_degree": 1,
+        "relator": "R2",
+        "right": ""
+      },
+      {
+        "coefficient": "1",
+        "column": 56,
+        "left": "2",
+        "multiplier_degree": 2,
+        "relator": "R2",
+        "right": "0"
+      },
+      {
+        "coefficient": "-1",
+        "column": 57,
+        "left": "2",
+        "multiplier_degree": 2,
+        "relator": "R2",
+        "right": "1"
+      },
+      {
+        "coefficient": "-1",
+        "column": 58,
+        "left": "2",
+        "multiplier_degree": 2,
+        "relator": "R2",
+        "right": "2"
+      },
+      {
+        "coefficient": "-1",
+        "column": 65,
+        "left": "20",
+        "multiplier_degree": 2,
+        "relator": "R2",
+        "right": ""
+      },
+      {
+        "coefficient": "1",
+        "column": 66,
+        "left": "21",
+        "multiplier_degree": 2,
+        "relator": "R2",
+        "right": ""
+      },
+      {
+        "coefficient": "1",
+        "column": 67,
+        "left": "22",
+        "multiplier_degree": 2,
+        "relator": "R2",
+        "right": ""
+      },
+      {
+        "coefficient": "1",
+        "column": 108,
+        "left": "2",
+        "multiplier_degree": 1,
+        "relator": "r1^-1",
+        "right": ""
+      },
+      {
+        "coefficient": "1",
+        "column": 142,
+        "left": "2",
+        "multiplier_degree": 1,
+        "relator": "r2^-1",
+        "right": ""
+      }
+    ],
+    [
+      {
+        "coefficient": "-1",
+        "column": 41,
+        "left": "",
+        "multiplier_degree": 2,
+        "relator": "R2",
+        "right": "00"
+      },
+      {
+        "coefficient": "1",
+        "column": 143,
+        "left": "",
+        "multiplier_degree": 2,
+        "relator": "r2^-1",
+        "right": "00"
+      }
+    ],
+    [
+      {
+        "coefficient": "-1",
+        "column": 42,
+        "left": "",
+        "multiplier_degree": 2,
+        "relator": "R2",
+        "right": "01"
+      },
+      {
+        "coefficient": "1",
+        "column": 144,
+        "left": "",
+        "multiplier_degree": 2,
+        "relator": "r2^-1",
+        "right": "01"
+      }
+    ],
+    [
+      {
+        "coefficient": "-1",
+        "column": 43,
+        "left": "",
+        "multiplier_degree": 2,
+        "relator": "R2",
+        "right": "02"
+      },
+      {
+        "coefficient": "1",
+        "column": 145,
+        "left": "",
+        "multiplier_degree": 2,
+        "relator": "r2^-1",
+        "right": "02"
+      }
+    ],
+    [
+      {
+        "coefficient": "-1",
+        "column": 44,
+        "left": "",
+        "multiplier_degree": 2,
+        "relator": "R2",
+        "right": "10"
+      },
+      {
+        "coefficient": "1",
+        "column": 146,
+        "left": "",
+        "multiplier_degree": 2,
+        "relator": "r2^-1",
+        "right": "10"
+      }
+    ],
+    [
+      {
+        "coefficient": "-1",
+        "column": 45,
+        "left": "",
+        "multiplier_degree": 2,
+        "relator": "R2",
+        "right": "11"
+      },
+      {
+        "coefficient": "1",
+        "column": 147,
+        "left": "",
+        "multiplier_degree": 2,
+        "relator": "r2^-1",
+        "right": "11"
+      }
+    ],
+    [
+      {
+        "coefficient": "-1",
+        "column": 46,
+        "left": "",
+        "multiplier_degree": 2,
+        "relator": "R2",
+        "right": "12"
+      },
+      {
+        "coefficient": "1",
+        "column": 148,
+        "left": "",
+        "multiplier_degree": 2,
+        "relator": "r2^-1",
+        "right": "12"
+      }
+    ],
+    [
+      {
+        "coefficient": "-1",
+        "column": 47,
+        "left": "",
+        "multiplier_degree": 2,
+        "relator": "R2",
+        "right": "20"
+      },
+      {
+        "coefficient": "1",
+        "column": 149,
+        "left": "",
+        "multiplier_degree": 2,
+        "relator": "r2^-1",
+        "right": "20"
+      }
+    ],
+    [
+      {
+        "coefficient": "-1",
+        "column": 48,
+        "left": "",
+        "multiplier_degree": 2,
+        "relator": "R2",
+        "right": "21"
+      },
+      {
+        "coefficient": "1",
+        "column": 150,
+        "left": "",
+        "multiplier_degree": 2,
+        "relator": "r2^-1",
+        "right": "21"
+      }
+    ],
+    [
+      {
+        "coefficient": "-1",
+        "column": 49,
+        "left": "",
+        "multiplier_degree": 2,
+        "relator": "R2",
+        "right": "22"
+      },
+      {
+        "coefficient": "1",
+        "column": 151,
+        "left": "",
+        "multiplier_degree": 2,
+        "relator": "r2^-1",
+        "right": "22"
+      }
+    ],
+    [
+      {
+        "coefficient": "-1",
+        "column": 50,
+        "left": "0",
+        "multiplier_degree": 2,
+        "relator": "R2",
+        "right": "0"
+      },
+      {
+        "coefficient": "1",
+        "column": 152,
+        "left": "0",
+        "multiplier_degree": 2,
+        "relator": "r2^-1",
+        "right": "0"
+      }
+    ],
+    [
+      {
+        "coefficient": "-1",
+        "column": 51,
+        "left": "0",
+        "multiplier_degree": 2,
+        "relator": "R2",
+        "right": "1"
+      },
+      {
+        "coefficient": "1",
+        "column": 153,
+        "left": "0",
+        "multiplier_degree": 2,
+        "relator": "r2^-1",
+        "right": "1"
+      }
+    ],
+    [
+      {
+        "coefficient": "-1",
+        "column": 52,
+        "left": "0",
+        "multiplier_degree": 2,
+        "relator": "R2",
+        "right": "2"
+      },
+      {
+        "coefficient": "1",
+        "column": 154,
+        "left": "0",
+        "multiplier_degree": 2,
+        "relator": "r2^-1",
+        "right": "2"
+      }
+    ],
+    [
+      {
+        "coefficient": "-1",
+        "column": 53,
+        "left": "1",
+        "multiplier_degree": 2,
+        "relator": "R2",
+        "right": "0"
+      },
+      {
+        "coefficient": "1",
+        "column": 155,
+        "left": "1",
+        "multiplier_degree": 2,
+        "relator": "r2^-1",
+        "right": "0"
+      }
+    ],
+    [
+      {
+        "coefficient": "-1",
+        "column": 54,
+        "left": "1",
+        "multiplier_degree": 2,
+        "relator": "R2",
+        "right": "1"
+      },
+      {
+        "coefficient": "1",
+        "column": 156,
+        "left": "1",
+        "multiplier_degree": 2,
+        "relator": "r2^-1",
+        "right": "1"
+      }
+    ],
+    [
+      {
+        "coefficient": "-1",
+        "column": 55,
+        "left": "1",
+        "multiplier_degree": 2,
+        "relator": "R2",
+        "right": "2"
+      },
+      {
+        "coefficient": "1",
+        "column": 157,
+        "left": "1",
+        "multiplier_degree": 2,
+        "relator": "r2^-1",
+        "right": "2"
+      }
+    ],
+    [
+      {
+        "coefficient": "-1",
+        "column": 56,
+        "left": "2",
+        "multiplier_degree": 2,
+        "relator": "R2",
+        "right": "0"
+      },
+      {
+        "coefficient": "1",
+        "column": 158,
+        "left": "2",
+        "multiplier_degree": 2,
+        "relator": "r2^-1",
+        "right": "0"
+      }
+    ],
+    [
+      {
+        "coefficient": "-1",
+        "column": 57,
+        "left": "2",
+        "multiplier_degree": 2,
+        "relator": "R2",
+        "right": "1"
+      },
+      {
+        "coefficient": "1",
+        "column": 159,
+        "left": "2",
+        "multiplier_degree": 2,
+        "relator": "r2^-1",
+        "right": "1"
+      }
+    ],
+    [
+      {
+        "coefficient": "-1",
+        "column": 58,
+        "left": "2",
+        "multiplier_degree": 2,
+        "relator": "R2",
+        "right": "2"
+      },
+      {
+        "coefficient": "1",
+        "column": 160,
+        "left": "2",
+        "multiplier_degree": 2,
+        "relator": "r2^-1",
+        "right": "2"
+      }
+    ],
+    [
+      {
+        "coefficient": "-1",
+        "column": 59,
+        "left": "00",
+        "multiplier_degree": 2,
+        "relator": "R2",
+        "right": ""
+      },
+      {
+        "coefficient": "1",
+        "column": 161,
+        "left": "00",
+        "multiplier_degree": 2,
+        "relator": "r2^-1",
+        "right": ""
+      }
+    ],
+    [
+      {
+        "coefficient": "-1",
+        "column": 60,
+        "left": "01",
+        "multiplier_degree": 2,
+        "relator": "R2",
+        "right": ""
+      },
+      {
+        "coefficient": "1",
+        "column": 162,
+        "left": "01",
+        "multiplier_degree": 2,
+        "relator": "r2^-1",
+        "right": ""
+      }
+    ],
+    [
+      {
+        "coefficient": "-1",
+        "column": 61,
+        "left": "02",
+        "multiplier_degree": 2,
+        "relator": "R2",
+        "right": ""
+      },
+      {
+        "coefficient": "1",
+        "column": 163,
+        "left": "02",
+        "multiplier_degree": 2,
+        "relator": "r2^-1",
+        "right": ""
+      }
+    ],
+    [
+      {
+        "coefficient": "-1",
+        "column": 62,
+        "left": "10",
+        "multiplier_degree": 2,
+        "relator": "R2",
+        "right": ""
+      },
+      {
+        "coefficient": "1",
+        "column": 164,
+        "left": "10",
+        "multiplier_degree": 2,
+        "relator": "r2^-1",
+        "right": ""
+      }
+    ],
+    [
+      {
+        "coefficient": "-1",
+        "column": 63,
+        "left": "11",
+        "multiplier_degree": 2,
+        "relator": "R2",
+        "right": ""
+      },
+      {
+        "coefficient": "1",
+        "column": 165,
+        "left": "11",
+        "multiplier_degree": 2,
+        "relator": "r2^-1",
+        "right": ""
+      }
+    ],
+    [
+      {
+        "coefficient": "-1",
+        "column": 64,
+        "left": "12",
+        "multiplier_degree": 2,
+        "relator": "R2",
+        "right": ""
+      },
+      {
+        "coefficient": "1",
+        "column": 166,
+        "left": "12",
+        "multiplier_degree": 2,
+        "relator": "r2^-1",
+        "right": ""
+      }
+    ],
+    [
+      {
+        "coefficient": "-1",
+        "column": 65,
+        "left": "20",
+        "multiplier_degree": 2,
+        "relator": "R2",
+        "right": ""
+      },
+      {
+        "coefficient": "1",
+        "column": 167,
+        "left": "20",
+        "multiplier_degree": 2,
+        "relator": "r2^-1",
+        "right": ""
+      }
+    ],
+    [
+      {
+        "coefficient": "-1",
+        "column": 66,
+        "left": "21",
+        "multiplier_degree": 2,
+        "relator": "R2",
+        "right": ""
+      },
+      {
+        "coefficient": "1",
+        "column": 168,
+        "left": "21",
+        "multiplier_degree": 2,
+        "relator": "r2^-1",
+        "right": ""
+      }
+    ],
+    [
+      {
+        "coefficient": "-1",
+        "column": 67,
+        "left": "22",
+        "multiplier_degree": 2,
+        "relator": "R2",
+        "right": ""
+      },
+      {
+        "coefficient": "1",
+        "column": 169,
+        "left": "22",
+        "multiplier_degree": 2,
+        "relator": "r2^-1",
+        "right": ""
+      }
+    ]
+  ],
+  "cross_syzygy_quotient_dimension": 61,
+  "full_kernel_dimension": 129,
+  "generator_count": 204,
+  "internal_kernel_dimensions": {
+    "Wirtinger": 34,
+    "candidate_inverses": 34
+  },
+  "interpretation": "The two truncated two-sided ideals each have dimension 68 and their intersection has dimension 61 inside the 351-dimensional ambient space. The combined 204-column map has rank 75 and kernel dimension 129: 34 internal dependencies from each presentation plus 61 independent cross-presentation syzygies. The stored cross basis is obtained by mapping the full kernel to the common image and selecting independent representatives, so it describes a basis of the intersection modulo internal kernel relations.",
+  "intersection_dimension": 61,
+  "label_by_degree_blocks": {
+    "R1": {
+      "0": {
+        "columns": 1,
+        "nullity": 0,
+        "rank": 1
+      },
+      "1": {
+        "columns": 6,
+        "nullity": 0,
+        "rank": 6
+      },
+      "2": {
+        "columns": 27,
+        "nullity": 0,
+        "rank": 27
+      }
+    },
+    "R2": {
+      "0": {
+        "columns": 1,
+        "nullity": 0,
+        "rank": 1
+      },
+      "1": {
+        "columns": 6,
+        "nullity": 0,
+        "rank": 6
+      },
+      "2": {
+        "columns": 27,
+        "nullity": 0,
+        "rank": 27
+      }
+    },
+    "R3": {
+      "0": {
+        "columns": 1,
+        "nullity": 0,
+        "rank": 1
+      },
+      "1": {
+        "columns": 6,
+        "nullity": 0,
+        "rank": 6
+      },
+      "2": {
+        "columns": 27,
+        "nullity": 0,
+        "rank": 27
+      }
+    },
+    "r1^-1": {
+      "0": {
+        "columns": 1,
+        "nullity": 0,
+        "rank": 1
+      },
+      "1": {
+        "columns": 6,
+        "nullity": 0,
+        "rank": 6
+      },
+      "2": {
+        "columns": 27,
+        "nullity": 0,
+        "rank": 27
+      }
+    },
+    "r2^-1": {
+      "0": {
+        "columns": 1,
+        "nullity": 0,
+        "rank": 1
+      },
+      "1": {
+        "columns": 6,
+        "nullity": 0,
+        "rank": 6
+      },
+      "2": {
+        "columns": 27,
+        "nullity": 0,
+        "rank": 27
+      }
+    },
+    "r3^-1": {
+      "0": {
+        "columns": 1,
+        "nullity": 0,
+        "rank": 1
+      },
+      "1": {
+        "columns": 6,
+        "nullity": 0,
+        "rank": 6
+      },
+      "2": {
+        "columns": 27,
+        "nullity": 0,
+        "rank": 27
+      }
+    }
+  },
+  "limitations": "This is a finite vector-space syzygy calculation in the degree-3-through-5 truncation over Q, not a presentation of the full noncommutative syzygy module over the free associative algebra. It does not establish integral group-ring identities, equality or inequality of normal closures, or group non-isomorphism.",
+  "method": "exact rational RREF and nullspace of the combined 351-by-204 two-sided Magnus column map through degree five",
+  "multiplier_degree_blocks": {
+    "0": {
+      "columns": 6,
+      "nullity": 0,
+      "rank": 6
+    },
+    "1": {
+      "columns": 36,
+      "nullity": 0,
+      "rank": 36
+    },
+    "2": {
+      "columns": 162,
+      "nullity": 108,
+      "rank": 54
+    }
+  },
+  "presentation_ranks": {
+    "Wirtinger": 68,
+    "candidate_inverses": 68,
+    "combined": 75
+  },
+  "relator_block_ranks": {
+    "R1": {
+      "columns": 34,
+      "nullity": 0,
+      "rank": 34
+    },
+    "R2": {
+      "columns": 34,
+      "nullity": 0,
+      "rank": 34
+    },
+    "R3": {
+      "columns": 34,
+      "nullity": 0,
+      "rank": 34
+    },
+    "r1^-1": {
+      "columns": 34,
+      "nullity": 0,
+      "rank": 34
+    },
+    "r2^-1": {
+      "columns": 34,
+      "nullity": 0,
+      "rank": 34
+    },
+    "r3^-1": {
+      "columns": 34,
+      "nullity": 0,
+      "rank": 34
+    }
+  },
+  "stage": 392
+}

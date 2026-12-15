@@ -14,6 +14,28 @@
     "order_3_nonabelian_false": 40,
     "order_60_nonabelian_true": 240
   },
+  "quotient_nonabelian_cohomology": {
+    "target": "A5",
+    "action": "conjugation by tau, tau of order 3",
+    "computed_for_all_20_tau": {
+      "cocycle_count": 21,
+      "twisted_conjugacy_orbit_sizes": [
+        1,
+        20
+      ],
+      "H1_class_count": 2,
+      "nontrivial_class_representative": [
+        3,
+        1,
+        2,
+        4,
+        0
+      ]
+    },
+    "result": "H1(C3,A5) has exactly two twisted-conjugacy classes",
+    "nontrivial_cocycle": "g=tau^-1; then g*alpha(g)*alpha^2(g)=1",
+    "nontriviality_reason": "For a coboundary g=h^-1*alpha(h), g*tau=h^-1*tau*h has order 3; for g=tau^-1, g*tau=1, so it cannot be a coboundary."
+  },
   "nonabelian_examples": [
     {
       "rho": {
@@ -7943,11 +7965,15 @@
     "equivariance_checked_on_generating_set": true,
     "all_nine_Schreier_generators_used": true,
     "subgroup_closure_exact": true,
-    "commutativity_test_exhaustive_inside_each_image": true
+    "commutativity_test_exhaustive_inside_each_image": true,
+    "twisted_cocycle_and_orbit_enumeration_exact": true,
+    "all_20_order_three_actions_have_two_H1_classes": true
   },
   "interpretation": [
     "The search is exhaustive for homomorphisms G -> A5 and inner actions induced by conjugation by an order-three element.",
     "Every reported K-image is computed from the nine Schreier generators, not inferred from the ambient image.",
+    "The quotient A5 has a nontrivial H1 class for each order-three inner action.",
+    "This quotient class is not automatically known to lift to a cocycle in K.",
     "If no nonabelian image occurs, this is only a negative result for this target and this action type.",
     "It does not prove H1(C3,K)=1 or determine singular link components."
   ],

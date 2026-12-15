@@ -1,0 +1,23 @@
+name: Trefoil Non-Spherical Group Invariants Stage 534
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/trefoil_non_spherical_group_invariants_stage534.py"
+      - ".github/workflows/trefoil-non-spherical-group-invariants-stage534.yml"
+      - "diario_de_pesquisa/etapa-534-invariantes-grupos-nao-esfericos-2026-12-15.md"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify non-spherical invariant formulas
+        run: python scripts/trefoil_non_spherical_group_invariants_stage534.py

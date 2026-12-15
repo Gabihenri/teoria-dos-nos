@@ -1,0 +1,21 @@
+name: Borromean Stage 383 Lyndon-Hall degree three
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage383_lyndon_hall.py"
+      - "certificados/borromean_stage329_explicit_wirtinger_isomorphism.json"
+      - "certificados/borromean_stage373_braid_axis_peripheral_group.json"
+      - "certificados/borromean_stage383_lyndon_hall_degree3.json"
+      - ".github/workflows/borromean-stage383.yml"
+permissions:
+  contents: read
+jobs:
+  verify-stage383:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python scripts/borromean_stage383_lyndon_hall.py

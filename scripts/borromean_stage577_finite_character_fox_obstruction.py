@@ -171,7 +171,7 @@ def main():
                        "augmentation_boundary":x["augmentation_boundary"],
                        "row_space_equals_augmentation_kernel":x["row_space_equals_augmentation_kernel"]}
                       for x in chars],
-        "vacuity_diagnosis":"Every presentation relator has zero exponent-sum vector, and conjugating a signed generator image does not change its abelianization. Thus every substituted relator also has zero exponent-sum vector. Fox's fundamental identity places its specialized derivative row in the kernel of the augmentation boundary (rho(m1)-1,rho(m2)-1,rho(m3)-1). At each selected character the presentation Fox row space has dimension two and equals this same kernel. Therefore this finite-character row-space test is forced to pass for every candidate in the searched class; it cannot prune them."
+        "vacuity_diagnosis":"Every presentation relator has zero exponent-sum vector, and conjugating a signed generator image does not change its abelianization. Thus every substituted relator also has zero exponent-sum vector. Fox's fundamental identity places its specialized derivative row in the kernel of the augmentation boundary (rho(m1)-1,rho(m2)-1,rho(m3)-1). At each selected character the presentation Fox row space has dimension two and equals this same kernel. Therefore this finite-character row-space test is forced to pass for every candidate in the searched class; it cannot prune them.",
         "character_count":len(chars),
         "candidate_form":"m_i -> w_i*m_(i+1)^epsilon_i*w_i^-1",
         "generator_conjugator_radius":2,

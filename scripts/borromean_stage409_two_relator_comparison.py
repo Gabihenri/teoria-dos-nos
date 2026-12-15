@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Stage 409: reduced two-relator comparison with bounded normal-closure witnesses."""
+# CI trigger commit; calculations remain exact in the free group.
 import importlib.util,itertools,json
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]

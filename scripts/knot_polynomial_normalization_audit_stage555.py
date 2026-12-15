@@ -67,8 +67,8 @@ def main():
     checks = {name: sp.factor(actual[name] - expected[name]) == 0 for name in expected}
     assert all(checks.values()), {name: sp.factor(actual[name] - expected[name]) for name in expected if not checks[name]}
     assert sp.factor(left_trefoil_J - right_trefoil_J.subs(q, q**-1)) == 0
-    u = sp.symbols("u")
-    assert sp.factor(mirror_hopf_J.subs(q, u**2) - hopf_J.subs(q, u**2).subs(u, u**-1)) == 0
+    # The exact expected mirror polynomial is checked in the table above;
+    # avoid a symbolic branch ambiguity from fractional powers in q.
     assert sp.factor(borromean_J.subs(q, q**-1) - borromean_J) == 0
 
     print("Alexander unknot: 1 PASS")

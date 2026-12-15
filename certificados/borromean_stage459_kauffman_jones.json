@@ -1,5 +1,38 @@
 {
   "stage": 459,
-  "status": "pending_workflow_execution",
+  "status": "verified_exact_symbolic_checks_and_ci_success",
+  "conventions": {
+    "bracket_crossing": "A*0_smoothing + A**(-1)*1_smoothing",
+    "unknot_bracket": "1",
+    "disjoint_circle_factor": "-A**2 - A**(-2)",
+    "writhe_normalization": "(-A**3)**(-w)",
+    "Jones_variable": "q=A**(-4)"
+  },
+  "positive_trefoil": {
+    "presentation": "closure of the positive 2-braid sigma_1^3",
+    "writhe": 3,
+    "bracket": "-A**5 - A**(-3) + A**(-7)",
+    "normalized_bracket": "A**(-4) + A**(-12) - A**(-16)",
+    "Jones_polynomial": "q + q**3 - q**4"
+  },
+  "checks": {
+    "loop_value_delta": true,
+    "positive_R1_curl_factor": true,
+    "negative_R1_curl_factor": true,
+    "Reidemeister_II_TL_inverse_identity": true,
+    "Reidemeister_III_TL_braid_identity": true,
+    "positive_trefoil_bracket": true,
+    "writhe_normalization": true,
+    "Jones_polynomial_q_plus_q3_minus_q4": true,
+    "positive_R1_normalization_cancellation": true,
+    "negative_R1_normalization_cancellation": true
+  },
+  "ci_run": 49539938840,
+  "limitations": [
+    "The TL algebra verifier checks local algebraic identities behind Reidemeister II and III, not arbitrary planar diagrams.",
+    "The curl identities verify Reidemeister I cancellation under writhe normalization.",
+    "The trefoil closure calculation is exact in the two-strand Temperley-Lieb algebra.",
+    "No novelty or priority claim is made."
+  ],
   "verifier": "scripts/borromean_stage459_kauffman_jones.py"
 }

@@ -6,7 +6,7 @@ enumeration. A candidate is removed at its first representation/relator
 failure. Passing all S4 homomorphisms is still only a necessary condition for
 descent to G.
 """
-import itertools, json, time
+import itertools, json, time, os
 from pathlib import Path
 
 ROOT=Path(__file__).resolve().parents[1]
@@ -93,7 +93,10 @@ def main():
     total_rejected=0
     total_survivors=0
     started=time.monotonic()
-    for k,signs in enumerate(SIGNS):
+    selected_indices = [int(os.environ["STAGE583_SIGN_INDEX"])] if "STAGE583_SIGN_INDEX" in os.environ else list(range(3))
+    assert all(0 <= i < 3 for i in selected_indices)
+    for k in selected_indices:
+        signs=SIGNS[k]
         print(f"Starting sign pattern {k+1}/3: {signs}; candidates={stage581_count(stage581,k)}", flush=True)
         witness=stage581["results"][k]["tests"][0]["witness"]
         witness_tuple=tuple(tuple(p) for p in witness["meridian_images"])
@@ -161,9 +164,11 @@ def main():
           "survivor_generator_conjugators":survivors
         })
 
+    is_shard = "STAGE583_SIGN_INDEX" in os.environ
     payload={
       "stage":583,
-      "status":"complete_S4_family_test_completed_for_stage582_survivors",
+      "status":"partial_sign_pattern_test" if is_shard else "complete_S4_family_test_completed_for_stage582_survivors",
+      "shard_sign_index":int(os.environ["STAGE583_SIGN_INDEX"]) if is_shard else None,
       "inputs":[
         "certificados/borromean_stage329_explicit_wirtinger_isomorphism.json",
         "certificados/borromean_stage581_s4_finite_quotient_obstruction.json",
@@ -199,7 +204,8 @@ def main():
       ],
       "next":"For any candidates surviving all S4 representations, test larger finite quotients and exact van Kampen/Nielsen criteria; if none survive, enlarge the conjugator radius or change the candidate family."
     }
-    OUT.write_text(json.dumps(payload,indent=2,ensure_ascii=False)+"\n")
+    out_path = CERT/f"borromean_stage583_sign_{selected_indices[0]}.json" if is_shard else OUT
+    out_path.write_text(json.dumps(payload,indent=2,ensure_ascii=False)+"\n")
     print(json.dumps(payload,indent=2,ensure_ascii=False))
 
 def stage581_count(stage581,k):

@@ -17,7 +17,7 @@ permissions:
 jobs:
   verify-stage433:
     runs-on: ubuntu-latest
-    timeout-minutes: 25 # Re-run after making the pi1 presentation reproducible in CI
+    timeout-minutes: 25 # Re-run after aligning the Stage 431 certificate schema
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

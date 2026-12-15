@@ -58,7 +58,6 @@ def main():
                     "conjugator": [[g, s] for g, s in conjugator],
                     "cyclic_shift": shift,
                     "word_length": len(rotated),
-                    "word_length": len(rotated),
                     "objective": list(objective(layers))
                 })
         best = min(candidates, key=lambda x: (tuple(x["objective"]), x["word_length"],
@@ -76,7 +75,7 @@ def main():
     payload = {
         "stage": 476,
         "status": "length_four_joint_conjugation_cyclic_cut_optimization_passed",
-        "search": "All conjugators of length 0, 1, or 2; for each, every cyclic cut of x beta x^{-1}.",
+        "search": "All conjugators of length 0, 1, 2, 3, or 4; for each, every cyclic cut of x beta x^{-1}.",
         "objective_order": ["peak_total_support_terms", "peak_support_per_state",
                             "peak_coefficient_bits", "peak_live_states",
                             "shorter_word", "shorter_conjugator", "lexicographic_tiebreak"],
@@ -90,17 +89,18 @@ def main():
                 tuple(next(c["objective"] for c in x["candidate_objectives"] if c["conjugator"] == [] and c["cyclic_shift"] == 0)) for x in results)
         },
         "interpretation": [
-            "This finite search combines short braid conjugation with all cyclic cuts of each conjugate.",
-            "The exact closure bracket is checked for each conjugator before its cyclic cuts are profiled; cyclic cuts are conjugate by the Markov conjugation move.",
-            "The best objective is optimal within the finite candidate set only.",
-            "This is a preprocessing heuristic, not a solution to the general equivalence problem for braid closures."
+            "This finite search exhausts conjugators of length at most four in the standard generators and combines each with all cyclic cuts.",
+            "The exact closure bracket is checked for each conjugator before its cyclic cuts are profiled; cyclic cuts preserve the closure bracket by conjugation.",
+            "The best objective is optimal within this finite candidate set only.",
+            "This is a preprocessing heuristic, not a solution to the general equivalence problem for braid closures.",
+            "The search is exhaustive only through conjugator length four in the chosen Artin generators; it is not global over the braid group."
         ],
         "conjugator_lengths_tested": [0, 1, 2, 3, 4],
         "source_certificate": "certificados/borromean_stage470_adversarial_laurent_search.json",
         "verifier": "scripts/borromean_stage476_length_four_conjugation_optimizer.py"
     }
     assert all(payload["checks"].values()), payload["checks"]
-    (ROOT / "certificados/borromean_stage474_joint_conjugacy_cut_optimizer.json").write_text(
+    (ROOT / "certificados/borromean_stage476_length_four_conjugation_optimizer.json").write_text(
         json.dumps(payload, indent=2, ensure_ascii=False, sort_keys=True) + "\n"
     )
     for item in results:

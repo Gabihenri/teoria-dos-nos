@@ -48,6 +48,7 @@ jobs:
           python scripts/borromean_semisimplicial_cusp_chain_action.py
           python scripts/borromean_semisimplicial_d8_cell_relations.py
           python scripts/borromean_semisimplicial_full_chain_complex.py
+          python scripts/borromean_semisimplicial_integral_homology.py
           python scripts/borromean_meilhan_crossing_incidence.py
           python scripts/borromean_meilhan_gauss_word.py
           python scripts/borromean_meilhan_rotation_system.py

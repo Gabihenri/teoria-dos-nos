@@ -1,0 +1,36 @@
+name: Borromean Stage 502 Exact Jones Audit
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage502_borromean_jones_audit.py"
+      - ".github/workflows/borromean-stage502.yml"
+      - "diario_de_pesquisa/etapa-502-polinomio-jones-borromeano-2026-12-15.md"
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: stage502-borromean-jones
+  cancel-in-progress: false
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install exact algebra dependency
+        run: python -m pip install sympy
+      - name: Run Borromean Jones audit
+        run: python scripts/borromean_stage502_borromean_jones_audit.py
+      - name: Preserve certificate
+        uses: actions/upload-artifact@v4
+        with:
+          name: borromean-stage502-jones-certificate
+          path: certificados/borromean_stage502_borromean_jones.json
+          if-no-files-found: error
+          retention-days: 90

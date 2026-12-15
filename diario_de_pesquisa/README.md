@@ -1,5 +1,7 @@
 # Diário de pesquisa
 
+- [Etapa 307 — Estabilizadores de flags distinguidos — 15/12/2026](etapa-307-estabilizadores-flags-distinguidos-2026-12-15.md)
+
 - [Etapa 306 — Ação em flags baricêntricas e conjugação de r e r⁻¹ — 15/12/2026](etapa-306-acao-flags-baricentricas-conjugacao-r-inverso-2026-12-15.md)
 
 - [Etapa 305 — Perfis celulares assinados do núcleo D8 — 15/12/2026](etapa-305-perfis-celulares-assinados-nucleo-d8-2026-12-15.md)

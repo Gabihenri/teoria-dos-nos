@@ -612,3 +612,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 - [Etapa 349 — Cohomologia em característica 3 da abelianização](diario_de_pesquisa/etapa-349-cohomologia-modulo-3-abelianizacao-2026-12-15.md) — cálculo exato de `H^1(C3,K_ab/3K_ab)=0`.
 
 - [Etapa 350 — Anulação em todas as reduções abelianas finitas](diario_de_pesquisa/etapa-350-anulacao-reducoes-abelianas-finitas-2026-12-15.md) — prova uniforme de `H^1(C3,K_ab/mK_ab)=0` para todo `m≥1`.
+
+- [Etapa 351 — Busca exaustiva de quocientes equivariantes em S4](diario_de_pesquisa/etapa-351-busca-equivariantes-S4-2026-12-15.md) — nenhum quociente não abeliano de K nas representações S4 com ação interna de ordem 3.

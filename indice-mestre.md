@@ -562,3 +562,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 - [Etapa 309 — Enriquecimento local do ponto-base periférico](diario_de_pesquisa/etapa-309-enriquecimento-local-ponto-base-2026-12-15.md) — qualquer aresta incidente distinguida, junto ao vértice-base 0, reduz o estabilizador a identidade.
 
 - [Etapa 310 — Ação no link local do ponto-base](diario_de_pesquisa/etapa-310-acao-link-local-ponto-base-2026-12-15.md) — o estabilizador residual atua por meia-volta em C6, preservando a ordem cíclica e sem fixar germes de aresta.
+
+- [Etapa 311 — Caminhos periféricos baseados](diario_de_pesquisa/etapa-311-caminhos-perifericos-baseados-2026-12-15.md) — reconstrói representantes de laços μ_s e λ_s baseados no vértice 0; o whisker até o ponto-base externo ainda falta.

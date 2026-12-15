@@ -18,7 +18,7 @@ def main():
     assert intersection((1,0),(0,1))==1
     assert intersection((6,1),FIBER)==0
 
-    # Meridian filling recovers S^3; its slope intersects a regular fiber six times.
+    # Meridian filling recovers S^3; its slope intersects a regular fiber once.
     assert filling_fiber_multiplicity(1,0)==1
 
     # Examples of primitive slopes and their intersection with the regular fiber.

@@ -514,3 +514,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa 256 — Inventário de ocorrências gráficas da cúspide da strand — 15/12/2026](etapa-256-inventario-ocorrencias-graficas-cuspide-strand-2026-12-15.md) — coordenadas visuais provisórias e limites da transcrição da Figura 2.3(b).
 
 - [Etapa 257 — Esqueleto de incidências da Figura 2.3(b) — 15/12/2026](etapa-257-esqueleto-incidencias-figura-23b-2026-12-15.md) — coordenadas (v_{i,j}), 15 posições e 22 segmentos ortogonais; não confunde o esqueleto com a triangulação completa.
+
+- [Etapa 258 — Auditoria das diagonais e do estatuto dos pontos da Figura 2.3(b) — 15/12/2026](etapa-258-auditoria-diagonais-estatuto-vertices-figura-23b-2026-12-15.md) — corrige o uso da grade auxiliar e separa pontos gráficos de vértices combinatórios.

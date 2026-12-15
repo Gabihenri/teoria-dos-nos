@@ -1,0 +1,22 @@
+name: Borromean Stage 427 Chain Inclusion
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage427_chain_inclusion.py"
+      - "scripts/borromean_semisimplicial_core.py"
+      - ".github/workflows/borromean-stage427.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify-stage427:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify boundary chain inclusion
+        run: python scripts/borromean_stage427_chain_inclusion.py

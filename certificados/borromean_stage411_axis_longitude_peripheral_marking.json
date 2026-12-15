@@ -1,0 +1,144 @@
+{
+  "candidate_axis_longitude": {
+    "source_word": "x1*x2*x3",
+    "word_in_tietze_basis": [
+      1,
+      -2,
+      1,
+      3
+    ]
+  },
+  "checks": {
+    "candidate_longitude_has_one_negative_homology_coordinate_in_all_three_cyclic_markings": true,
+    "candidate_longitude_matches_inverse_original_axis_translation_homology": false,
+    "candidate_longitude_matches_original_axis_translation_homology": false,
+    "candidate_longitude_reconstructed_exactly": true,
+    "original_axis_translation_homology_is_1_1_1": true,
+    "stage410_group_isomorphism_certificate_present": true
+  },
+  "conclusion": "Under each of the three certified cyclic peripheral markings, the Stage 410 image of the candidate axis longitude has homology vector with one negative and two positive coordinates, whereas the original axis translation h has vector (1,1,1). Thus these particular marked isomorphisms do not identify the oriented candidate longitude with h, even up to inversion or conjugacy.",
+  "cyclic_component_markings": {
+    "1": {
+      "abelianization": [
+        1,
+        1,
+        -1
+      ],
+      "candidate_longitude_word_in_m_basis": [
+        1,
+        2,
+        -3
+      ],
+      "candidate_strand_meridian_images": {
+        "1": [
+          1
+        ],
+        "2": [
+          2
+        ],
+        "3": [
+          -3
+        ]
+      },
+      "third_strand_is_inverse_meridian": true
+    },
+    "2": {
+      "abelianization": [
+        -1,
+        1,
+        1
+      ],
+      "candidate_longitude_word_in_m_basis": [
+        2,
+        3,
+        -1
+      ],
+      "candidate_strand_meridian_images": {
+        "1": [
+          2
+        ],
+        "2": [
+          3
+        ],
+        "3": [
+          -1
+        ]
+      },
+      "third_strand_is_inverse_meridian": true
+    },
+    "3": {
+      "abelianization": [
+        1,
+        -1,
+        1
+      ],
+      "candidate_longitude_word_in_m_basis": [
+        3,
+        1,
+        -2
+      ],
+      "candidate_strand_meridian_images": {
+        "1": [
+          3
+        ],
+        "2": [
+          1
+        ],
+        "3": [
+          -2
+        ]
+      },
+      "third_strand_is_inverse_meridian": true
+    }
+  },
+  "inputs": {
+    "candidate_axis_peripheral_system": {
+      "linking_vector_with_braid_components": [
+        1,
+        1,
+        1
+      ],
+      "longitude": "lambda_A = x1*x2*x3, up to the simultaneous orientation/basepoint convention",
+      "longitude_is_fixed_by_beta": true,
+      "longitude_is_fixed_by_gamma": true,
+      "meridian": "mu_A = t"
+    },
+    "group_isomorphism_certificate": "certificados/borromean_stage410_exact_normal_closure_equality.json",
+    "original_axis_translation_word": "phi(h) = m1*m2*m1^-1*m3*m1"
+  },
+  "limitations": [
+    "This is an obstruction for the three explicit cyclic markings combined with the Stage 410 isomorphism, not for every possible abstract isomorphism of the Borromean group.",
+    "Reversing the orientation convention on one closed-braid component, or finding a different group isomorphism, may change this peripheral comparison.",
+    "The candidate axis meridian t is the mapping-torus generator in the unfilled four-component exterior group; it is killed by the filling used to obtain the Borromean group and cannot be compared inside that filled group.",
+    "No ambient isotopy or equivalence of the full four-component peripheral systems is established."
+  ],
+  "original_axis_translation": {
+    "abelianization": [
+      1,
+      1,
+      1
+    ],
+    "word_in_wirtinger_basis": [
+      1,
+      2,
+      -1,
+      3,
+      1
+    ]
+  },
+  "stage": 411,
+  "stage410_candidate_generator_map_to_tietze_basis": {
+    "note": "The third candidate meridian is inverted in the Stage 410 marking.",
+    "x1": [
+      1
+    ],
+    "x2": [
+      -2,
+      1
+    ],
+    "x3": [
+      3
+    ]
+  },
+  "status": "exact_axis_longitude_orientation_audit_under_certified_markings"
+}

@@ -193,6 +193,80 @@ def main():
         expected = {vertex_map[high_global]: 1, vertex_map[low_global]: -1}
         assert clean(boundary) == clean(expected), (edge, clean(boundary), clean(expected))
 
+    # Pull back peripheral cocycles by the last-vertex map sd(T_s) -> T_s.
+    # A barycenter of an old cell is sent to its largest global vertex.
+    old_edge_by_endpoints = {
+        cusp.ends(orbit[0]): f"e{i:02}"
+        for i, orbit in enumerate(cusp.orbits, 1)
+    }
+
+    def global_vertices_of_cell(cell):
+        tet, kind = cell[0], cell[1]
+        ideal_vertex = cell[2]
+        local_labels = cusp.labels((tet, ideal_vertex))
+        if kind == "v":
+            return (cusp.V[(tet, ideal_vertex)][local_labels.index(cell[3])],)
+        if kind == "s":
+            return tuple(sorted(
+                cusp.V[(tet, ideal_vertex)][local_labels.index(label)]
+                for label in cell[3:5]
+            ))
+        if kind == "T":
+            return tuple(sorted(cusp.V[(tet, ideal_vertex)]))
+        raise ValueError(f"Unexpected cell in strand boundary: {cell}")
+
+    def last_vertex(cell):
+        return max(global_vertices_of_cell(cell))
+
+    def old_cochain_value(cochain, start, finish):
+        if start == finish:
+            return 0
+        endpoints = tuple(sorted((start, finish)))
+        edge = old_edge_by_endpoints[endpoints]
+        value = cochain[int(edge[1:]) - 1]
+        return value if (start, finish) == endpoints else -value
+
+    def pullback_by_last_vertex(cochain):
+        values = {}
+        for root, group in groups.items():
+            if len(group[0]) != 2:
+                continue
+            oriented_images = {
+                (last_vertex(occurrence[0]), last_vertex(occurrence[1]))
+                for occurrence in group
+            }
+            assert len(oriented_images) == 1, (root, oriented_images)
+            start, finish = next(iter(oriented_images))
+            values[root] = old_cochain_value(cochain, start, finish)
+        return values
+
+    U_mu = pullback_by_last_vertex(cusp.u_mu)
+    U_lambda = pullback_by_last_vertex(cusp.u_lambda)
+
+    # Exact cocycle equations on all 144 subdivided triangles.
+    for root in subdivision_2:
+        total_mu = sum(
+            coefficient * U_mu[edge_root]
+            for edge_root, coefficient in boundary_2(root).items()
+        )
+        total_lambda = sum(
+            coefficient * U_lambda[edge_root]
+            for edge_root, coefficient in boundary_2(root).items()
+        )
+        assert total_mu == 0, ("delta U_mu != 0", root, total_mu)
+        assert total_lambda == 0, ("delta U_lambda != 0", root, total_lambda)
+
+    # Exact agreement with the old cochains after applying S_1.
+    for i, (edge, (low_flag, high_flag)) in enumerate(edge_map.items()):
+        assert U_mu[low_flag] - U_mu[high_flag] == cusp.u_mu[i], edge
+        assert U_lambda[low_flag] - U_lambda[high_flag] == cusp.u_lambda[i], edge
+
+    print("Last-vertex pullback well-defined on quotient edge flags: PASS")
+    print("U_mu and U_lambda are cocycles on all 144 faces: PASS")
+    print("Exact pullback on all 36 old edges: PASS")
+    print("U_mu nonzero subdivided edges:", sorted((r, v) for r, v in U_mu.items() if v))
+    print("U_lambda nonzero subdivided edges:", sorted((r, v) for r, v in U_lambda.items() if v))
+
     print("Strand boundary subdivision counts (0,1,2):", dict(sorted(counts.items())))
     print("Old peripheral edges:", len(edge_map))
     print("Distinct vertex-edge flags in S_1:", len({x for pair in edge_map.values() for x in pair}))

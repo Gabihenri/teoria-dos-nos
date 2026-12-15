@@ -1,5 +1,61 @@
 {
   "stage": 466,
-  "status": "pending_workflow_execution",
+  "status": "sparse_laurent_frontier_dp_exact_checks_passed",
+  "representation": "dict[int,int] mapping Laurent exponent to exact integer coefficient; zero coefficients removed eagerly",
+  "cases": [
+    {
+      "strands": 2,
+      "crossings": 10,
+      "sparse_support": 10,
+      "sparse_seconds": 0.001588,
+      "sympy_bruteforce_seconds": 0.4816,
+      "exact_match": true
+    },
+    {
+      "strands": 2,
+      "crossings": 12,
+      "sparse_support": 2,
+      "sparse_seconds": 0.001341,
+      "sympy_bruteforce_seconds": 3.989934,
+      "exact_match": true
+    },
+    {
+      "strands": 3,
+      "crossings": 8,
+      "sparse_support": 5,
+      "sparse_seconds": 0.00241,
+      "sympy_bruteforce_seconds": 0.108173,
+      "exact_match": true
+    },
+    {
+      "strands": 3,
+      "crossings": 9,
+      "sparse_support": 10,
+      "sparse_seconds": 0.003103,
+      "sympy_bruteforce_seconds": 0.236711,
+      "exact_match": true
+    },
+    {
+      "strands": 4,
+      "crossings": 8,
+      "sparse_support": 2,
+      "sparse_seconds": 0.00556,
+      "sympy_bruteforce_seconds": 0.116784,
+      "exact_match": true
+    }
+  ],
+  "checks": {
+    "all_sparse_outputs_match_exact_sympy_state_sum": true,
+    "all_coefficients_are_integers": true,
+    "all_zero_terms_removed": true,
+    "negative_laurent_exponents_supported": true
+  },
+  "interpretation": [
+    "All five sparse frontier outputs agree exactly with the independent brute-force SymPy state sum.",
+    "The sparse representation supports negative Laurent exponents and exact integer coefficients.",
+    "The brute-force reference is much slower on these selected cases, but it is a different algorithm; Stage 467 provides the controlled same-connectivity comparison.",
+    "No universal performance claim is made."
+  ],
+  "workflow_run": "https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49543763997",
   "verifier": "scripts/borromean_stage466_sparse_laurent_dp.py"
 }

@@ -504,3 +504,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa 251 — Tabela combinatória explícita dos 24 triângulos da cúspide da strand — 15/12/2026](etapa-251-tabela-combinatoria-24-triangulos-strand-2026-12-15.md) — fornece tabela (t,v) com os três cantos em classes C₀,…,C₇; correspondência com rótulos geométricos e edge-paths ainda pendentes.
 
 - [Etapa 252 — Formulação do isomorfismo marcado com a Figura 2.3(b) — 15/12/2026](etapa-252-formulacao-isomorfismo-marcado-figura-23b-2026-12-15.md) — define critérios de compatibilidade entre a figura e o link semissimplicial; 6⁸ atribuições locais antes dos filtros, sem alegação de solução.
+
+- [Etapa 253 — Auditoria geométrica direta da Figura 2.3(b) — 15/12/2026](etapa-253-auditoria-geometrica-figura-23b-2026-12-15.md) — inventaria os rótulos geométricos e as direções periféricas visíveis, sem inferir identificações ou edge-paths não especificados.

@@ -349,3 +349,6 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 
 
 - [Etapa 202 — Peso seis: completamento de Magnus e classificação de G₆/G₇](diario_de_pesquisa/etapa-202-peso-seis-completamento-magnus-classificacao-g6-g7-borromeanos-2026-12-14.md) — interseção de Lie de dimensão 51, levantamentos integrais e conclusão G₆/G₇ ≅ Z⁶⁵.
+
+
+- [Etapa 203 — Peso sete: completamento de Magnus e classificação de G₇/G₈](diario_de_pesquisa/etapa-203-peso-sete-completamento-magnus-classificacao-g7-g8-borromeanos-2026-12-14.md) — 1641 multiplicadores, 150 relações de Lie e forma de Smith com fatores invariantes unitários; G₇/G₈ ≅ Z¹⁶².

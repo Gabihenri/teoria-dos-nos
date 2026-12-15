@@ -397,3 +397,6 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 
 
 - [Etapa 202 — Peso seis: completamento de Magnus e classificação de G₆/G₇ — 14/12/2026](etapa-202-peso-seis-completamento-magnus-classificacao-g6-g7-borromeanos-2026-12-14.md) — cálculo completo em peso seis e certificado integral de ausência de torção.
+
+
+- [Etapa 203 — Peso sete: completamento de Magnus e classificação de G₇/G₈ — 14/12/2026](etapa-203-peso-sete-completamento-magnus-classificacao-g7-g8-borromeanos-2026-12-14.md) — completamento bilateral exato, 216 levantamentos e certificado integral de Smith.

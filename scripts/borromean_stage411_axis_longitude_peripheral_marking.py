@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Stage 411: audit the braid-axis longitude under the certified marked isomorphism."""
-# CI trigger and final cleanup of the peripheral marking certificate.
+# Re-run after serialized publication cleanup; calculations remain exact.
 import json
 from pathlib import Path
 

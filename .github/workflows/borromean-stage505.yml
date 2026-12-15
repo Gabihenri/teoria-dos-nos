@@ -1,0 +1,36 @@
+name: Borromean Stage 505 Alexander Whitney Cup Square
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage505_aw_cup_square.py"
+      - ".github/workflows/borromean-stage505.yml"
+      - "certificados/borromean_global_extension_solution.json"
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: stage505-aw-cup-square
+  cancel-in-progress: false
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install exact algebra dependency
+        run: python -m pip install sympy
+      - name: Compute AW cup square and exact primitive
+        run: python scripts/borromean_stage505_aw_cup_square.py
+      - name: Preserve cochain certificate
+        uses: actions/upload-artifact@v4
+        with:
+          name: borromean-stage505-aw-cup-square
+          path: certificados/borromean_stage505_aw_cup_square.json
+          if-no-files-found: error
+          retention-days: 90

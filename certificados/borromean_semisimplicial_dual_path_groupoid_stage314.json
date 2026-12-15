@@ -16,14 +16,6 @@
         0,
         3
       ],
-      "crossed_hexagons": [
-        [
-          0,
-          "012",
-          3,
-          "013"
-        ]
-      ],
       "barycentric_edge_count": 3,
       "collapsed_spanning_tree_word": [
         [
@@ -46,26 +38,6 @@
         1,
         2,
         3
-      ],
-      "crossed_hexagons": [
-        [
-          0,
-          "013",
-          1,
-          "013"
-        ],
-        [
-          1,
-          "021",
-          2,
-          "023"
-        ],
-        [
-          2,
-          "032",
-          3,
-          "023"
-        ]
       ],
       "barycentric_edge_count": 7,
       "collapsed_spanning_tree_word": [

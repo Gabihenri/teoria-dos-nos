@@ -1,0 +1,40 @@
+name: Borromean Peripheral Homology Extension Stage 572
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage572_peripheral_homology_extension.py"
+      - ".github/workflows/borromean-stage572-peripheral-homology-extension.yml"
+      - "certificados/borromean_stage572_peripheral_homology_extension.json"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Recompute peripheral homology extensions
+        run: python scripts/borromean_stage572_peripheral_homology_extension.py
+      - name: Validate certificate
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          p=Path("certificados/borromean_stage572_peripheral_homology_extension.json")
+          c=json.loads(p.read_text())
+          assert c["stage"]==572
+          s=c["summary"]
+          assert s["candidate_markings_checked"]==3
+          assert s["peripheral_extensions_preserving_intersection_form"]==3
+          assert s["six_dimensional_determinants_all_plus_one"]
+          assert s["stage571_meridian_actions_reproduced"]
+          assert not s["peripheral_homology_obstruction_found"]
+          print("Stage 572 peripheral homology extension: PASS")
+          PY
+          git diff --exit-code -- certificados/borromean_stage572_peripheral_homology_extension.json

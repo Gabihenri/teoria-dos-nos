@@ -209,3 +209,5 @@ def main():
 
 if __name__=="__main__":
     main()
+
+# Reproducibility: exact integer arithmetic only; no external Python packages.

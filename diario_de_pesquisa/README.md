@@ -1,5 +1,7 @@
 # Diário de pesquisa
 
+- [Etapa 461 — invariância do Jones sob movimentos de Markov — 15/12/2026](etapa-461-invariancia-markov-jones-2026-12-15.md) — demonstração algébrica e verificações exatas.
+
 - [Etapa 460 — soma de estados do colchete para fechos de tranças — 15/12/2026](etapa-460-soma-estados-jones-fechos-trancas-2026-12-15.md) — algoritmo por estados e verificação exata.
 
 - [Etapa 459 — colchete de Kauffman e polinômio de Jones — 15/12/2026](etapa-459-colchete-kauffman-jones-2026-12-15.md) — prova local de invariância e cálculo do trevo.

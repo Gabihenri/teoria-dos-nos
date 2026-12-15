@@ -44,6 +44,13 @@ def main():
         for sign in (1,-1):
             for q in Q:
                 conjugated[(target,sign,q)]=red(q+(sign*target,)+inv(q))
+    cyclic_targets=[]
+    for r in R:
+        target_set=set()
+        for base in (r,inv(r)):
+            for k in range(len(base)):
+                target_set.add(base[k:]+base[:k])
+        cyclic_targets.append(target_set)
     perms=list(itertools.permutations((1,2,3)))
     tested=0; accepted=0; distinct={}
     pattern_set=set()
@@ -58,7 +65,7 @@ def main():
           tested+=1
           images={1:a,2:b,3:cc}
           ims=[sub(r,images) for r in R]
-          matches=[[j for j,t in enumerate(R) if cyc(im,t) or cyc(im,inv(t))] for im in ims]
+          matches=[[j for j,target_set in enumerate(cyclic_targets) if im in target_set] for im in ims]
           if all(len(row)==1 for row in matches) and len({row[0] for row in matches})==3:
             accepted+=1
             key=tuple(images[i] for i in (1,2,3))

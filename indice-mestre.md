@@ -712,3 +712,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 - [Etapa 399 — transporte dos relatores pela marcação de Nielsen](diario_de_pesquisa/etapa-399-transporte-relatores-marcacao-nielsen-2026-12-15.md) — após transportar r₁,r₂,r₃ para a base livre semissimplicial pela aplicação inversa de Nielsen da Etapa 329, nenhum é conjugado individualmente a A, B ou seus inversos. A igualdade dos fechos normais continua em aberto.
 
 - [Etapa 400 — busca limitada de pertença aos fechos normais](diario_de_pesquisa/etapa-400-busca-limitada-fechos-normais-2026-12-15.md) — busca exaustiva de produtos de até dois conjugados, com conjugadores de comprimento até 1, nas duas direções; nenhuma testemunha encontrada. Resultado inconclusivo, sem prova de não pertença.
+
+- [Etapa 401 — abelianização das apresentações](diario_de_pesquisa/etapa-401-abelianizacao-apresentacoes-2026-12-15.md) — ambas as apresentações têm abelianização \(\mathbb Z^3\); o invariante não as distingue e não prova equivalência.

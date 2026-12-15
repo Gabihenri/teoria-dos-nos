@@ -1,0 +1,25 @@
+name: Seifert Torsion Smith Coordinates Stage 545
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/seifert_torsion_smith_stage545.py"
+      - ".github/workflows/seifert-torsion-smith-stage545.yml"
+      - "diario_de_pesquisa/etapa-545-torcao-coordenadas-smith-delta9-2026-12-15.md"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install exact algebra dependency
+        run: python -m pip install sympy
+      - name: Verify Smith coordinates and orbit separation
+        run: python scripts/seifert_torsion_smith_stage545.py

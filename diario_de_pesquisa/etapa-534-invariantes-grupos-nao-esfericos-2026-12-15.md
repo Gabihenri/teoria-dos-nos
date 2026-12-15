@@ -95,4 +95,4 @@ As convenções periféricas e de orientação permanecem as fixadas na etapa 52
 
 ## Homologação
 
-Aguardar CI.
+CI aprovada nas execuções `49613810634` e `49613801998`; job `verify` concluído com `success`.

@@ -262,3 +262,6 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 
 
 - [Etapa 173 — Aplicações dos movimentos de Reidemeister](diario_de_pesquisa/etapa-173-aplicacoes-reidemeister-simplificacao-2026-12-14.md) — simplificação, unknot e trevo; distingue redução local de prova de trivialidade e registra a necessidade de cotas inferiores.
+
+
+- [Etapa 174 — Orientação, sinais de cruzamento e writhe](diario_de_pesquisa/etapa-174-orientacao-sinais-writhe-2026-12-14.md) — fixa a convenção determinantal dos sinais, define writhe e analisa sua variação sob RI–RIII.

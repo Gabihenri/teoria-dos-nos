@@ -310,3 +310,6 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 
 
 - [Etapa 173 — Aplicações dos movimentos de Reidemeister — 14/12/2026](etapa-173-aplicacoes-reidemeister-simplificacao-2026-12-14.md) — aplicações à simplificação de diagramas, com ressalvas sobre trevo, não trivialidade e número mínimo de cruzamentos.
+
+
+- [Etapa 174 — Orientação, sinais de cruzamento e writhe — 14/12/2026](etapa-174-orientacao-sinais-writhe-2026-12-14.md) — define sinais de cruzamento pela orientação do plano e estuda writhe e isotopia regular.

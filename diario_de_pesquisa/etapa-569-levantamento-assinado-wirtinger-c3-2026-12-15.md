@@ -49,4 +49,4 @@ Etapa 570: ampliar a busca para automorfismos de Wirtinger com imagens conjugada
 
 ## Homologação
 
-Pendente da CI da Etapa 569.
+CI aprovada: execução `49631133658`, job `verify` concluído com `success`; o teste de oito mapas assinados e a checagem independente do certificado passaram.

@@ -10,8 +10,13 @@ Certificar que, para cada uma das três componentes da fronteira do núcleo comp
 4. A Etapa 438 transporta ambos os laços por um mesmo caminho de base até o ponto-base global do núcleo. Conjugação simultânea preserva a comutatividade.
 5. A inclusão (T_i\hookrightarrow M) e a marcação global única da Etapa 445 preservam a identidade de comutador.
 
-## Resultados
-Aguardando execução da CI. A etapa verificará que as palavras de comutador do certificado Stage445 são exatamente reconstruídas a partir dos pares sob a marcação global fixa, e registrará a dedução topológica componente a componente.
+## Resultados verificados
+- CI aprovada: [run 49534830597](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49534830597), job `verify-stage446` (ID `152508307950`).
+- Os três comutadores foram reconstruídos exatamente a partir das palavras meridiano/longitude da Etapa 445 sob a mesma marcação global.
+- Comprimentos das palavras de comutador: fronteira 1 = 18; fronteira 2 = 30; fronteira 3 = 22.
+- Em cada toro, os ciclos formam uma base integral de H1(T_i;Z). Como T_i é homeomorfo a T², seu grupo fundamental é Z² e os dois elementos comutam.
+- O transporte dos dois laços usa o mesmo caminho de base para o ponto global 883. A inclusão no núcleo compacto e a isomorfia da marcação global preservam a identidade.
+- Conclusão: os três comutadores são triviais no grupo do núcleo compacto e no grupo de Wirtinger sob a marcação global fixa. O resultado não depende da falha do redutor de Dehn em reduzir as palavras.
 
 ## O que esta etapa não afirma
 - Não fornece ainda uma fatorização explícita dos comutadores como produto de conjugados dos relatores de Wirtinger.
@@ -19,4 +24,4 @@ Aguardando execução da CI. A etapa verificará que as palavras de comutador do
 - Não identifica as longitudes das fronteiras 2 e 3 com as palavras preferenciais escolhidas.
 - Não constrói isotopia ambiente entre o modelo semissimplicial e o diagrama.
 
-**Status:** aguardando CI.
+**Status:** verificado.

@@ -74,3 +74,4 @@ jobs:
           python scripts/borromean_semisimplicial_dual_path_groupoid.py
           python scripts/borromean_semisimplicial_dual_path_homology.py
           python scripts/borromean_semisimplicial_dual_path_integral_homology.py
+          python scripts/borromean_semisimplicial_dual_path_filling.py

@@ -1,4 +1,5 @@
 name: Borromean Stage 409 Two Relator Comparison
+# Stage 409 verifier; JSON output is parsed after CI publication.
 on:
   push:
     branches: [main]

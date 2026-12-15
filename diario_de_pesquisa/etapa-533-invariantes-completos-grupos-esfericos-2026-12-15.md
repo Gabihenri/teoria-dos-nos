@@ -91,4 +91,4 @@ O script percorre inclinações primitivas \(p=6q\pm\Delta\) numa faixa simétri
 
 ## Homologação
 
-Aguardar CI.
+CI aprovada nas execuções `49613461028` e `49613456368`; job `verify` concluído com `success`.

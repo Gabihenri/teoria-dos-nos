@@ -448,3 +448,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa 223 — Quociente diédrico D₈, classes não abelianas e módulos de dimensão dois — 15/12/2026](etapa-223-quociente-dihedral-d8-modulos-dimensao-dois-2026-12-15.md) — compara módulos 2D irredutível e redutível e conta as classes de epimorfismos para D₈ na fatia c=1.
 
 - [Etapa 224 — O grupo dos quatérnios Q₈ e limites dos invariantes cohomológicos — 15/12/2026](etapa-224-quaternionios-q8-limites-invariantes-2026-12-15.md) — compara enumeração de H¹ na fatia c=1 e módulos irredutíveis bidimensionais de Q₈, D₈ e S₃, destacando limites dos invariantes dimensionais.
+
+- [Etapa 225 — Produto cup com coeficientes triviais: cálculo topológico e limite dos sistemas locais — 15/12/2026](etapa-225-produto-cup-coeficientes-triviais-2026-12-15.md) — estabelece o anulamento do produto cup de grau um com coeficientes triviais via números de ligação; mantém produtos locais pendentes até a construção de uma diagonal equivariante.

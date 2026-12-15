@@ -25,7 +25,7 @@ jobs:
         with:
           name: borromean-stage583f-s5-finite-quotient-obstruction
           run-id: 49646800907
-          github-token: \${{ secrets.GITHUB_TOKEN }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
           path: stage583f_artifact
       - name: Revalidate the three-representation obstruction basis
         run: python scripts/borromean_stage583g_minimal_s5_obstruction_basis.py

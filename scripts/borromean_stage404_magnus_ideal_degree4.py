@@ -121,8 +121,8 @@ def main():
       "degree3_leading_lattice_rank":{"semisimplicial":h3s.cols,"candidate":h3c.cols},
       "same_integral_two_sided_ideal_through_degree4":same,
       "canonical_hnf_equal":same,
-      "semisimplicial_hnf":hs.tolist(),
-      "candidate_hnf":hc.tolist(),
+      "semisimplicial_hnf":[[int(x) for x in row] for row in hs.tolist()],
+      "candidate_hnf":[[int(x) for x in row] for row in hc.tolist()],
       "interpretation":"Equality means the two presentations define the same quotient of the truncated integral Magnus algebra through degree 4 under this common marking. This is a rigorous group-ring filtration invariant, but it is not asserted to be equivalent to equality of the class-four nilpotent group quotients.",
       "limitations":[
         "The braid-closure marking remains provisional.",

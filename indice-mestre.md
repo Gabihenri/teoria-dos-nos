@@ -420,3 +420,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 - [Etapa 233 — Diagonal de Alexander–Whitney no modelo semissimplicial — 15/12/2026](diario_de_pesquisa/etapa-233-diagonal-alexander-whitney-semissimplicial-2026-12-15.md) — define a diagonal AW nas flags e implementa testes de mapa de cadeias e Leibniz; execução do script ainda pendente. Classes meridianas e produtos cup específicos não calculados.
 
 - [Etapa 234 — Restrição à fronteira e marcação periférica — 15/12/2026](diario_de_pesquisa/etapa-234-restricao-fronteira-marcacao-periferica-2026-12-15.md) — formaliza o pullback em cochains e registra a necessidade de ciclos meridianos/longitudinais orientados antes dos produtos cup específicos.
+
+- [Etapa 235 — Reconciliação das marcações meridianas algébricas e geométricas — 15/12/2026](diario_de_pesquisa/etapa-235-reconciliacao-marcacoes-perifericas-2026-12-15.md) — corrige o escopo da Etapa 234: classes meridianas em Fox e longitudes diagramáticas já estão identificadas; falta transportá-las para edge-paths nos toros cuspídeos e no modelo semissimplicial.

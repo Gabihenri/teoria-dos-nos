@@ -3,6 +3,7 @@
 import json
 from pathlib import Path
 import sympy as sp
+from sympy.matrices.normalforms import invariant_factors
 
 ROOT = Path(__file__).resolve().parents[1]
 S364 = ROOT / "certificados/borromean_stage364_unbranched_cover_peripheral_gap.json"
@@ -24,7 +25,7 @@ def main():
     # a meridian of the lifted branch axis maps with degree 3.
     inclusion = sp.diag(1, 3)
     determinant = abs(int(inclusion.det()))
-    smith = [int(x) for x in sp.matrices.normalforms.invariant_factors(inclusion)]
+    smith = [int(x) for x in invariant_factors(inclusion)]
     assert determinant == 3
     assert smith == [1, 3]
 

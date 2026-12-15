@@ -310,3 +310,6 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 
 
 - [Etapa 189 — O quociente G₂/G₃ e as classes comutadoras dos borromeanos](diario_de_pesquisa/etapa-189-quociente-g2-g3-classes-comutadoras-borromeanos-2026-12-14.md) — prova que G₂/G₃ é Z³, fixa a base de comutadores e calcula as coordenadas das três longitudes.
+
+
+- [Etapa 190 — Auditoria de G₃/G₄ para os borromeanos](diario_de_pesquisa/etapa-190-auditoria-g3-g4-borromeanos-2026-12-14.md) — confirma as duas relações independentes de grau três, a primitividade da rede de relações e G₃/G₄ ≅ Z⁶.

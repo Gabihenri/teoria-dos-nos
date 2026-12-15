@@ -358,3 +358,6 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 
 
 - [Etapa 189 — O quociente G₂/G₃ e as classes comutadoras dos borromeanos — 14/12/2026](etapa-189-quociente-g2-g3-classes-comutadoras-borromeanos-2026-12-14.md) — registra a identificação do módulo de grau dois e as verificações de Magnus.
+
+
+- [Etapa 190 — Auditoria de G₃/G₄ para os borromeanos — 14/12/2026](etapa-190-auditoria-g3-g4-borromeanos-2026-12-14.md) — registra a expansão de Magnus, a base de Lyndon e a verificação de ausência de torção.

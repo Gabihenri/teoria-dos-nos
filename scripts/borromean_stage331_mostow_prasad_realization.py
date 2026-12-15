@@ -39,11 +39,8 @@ def main():
         assert item["checks"]["phi_psi_are_inverse_free_automorphisms"]
         assert item["checks"]["both_semisimplicial_relators_match_wirtinger_relators"]
         assert item["checks"]["remaining_wirtinger_relator_is_redundant"]
-        assert item["peripheral_images"]["mu"] == [(f"m{component}", 1)]
-        assert item["peripheral_images"]["lambda"] == [
-            (name, sign)
-            for name, sign in item["peripheral_images"]["lambda"]
-        ]
+        assert item["peripheral_images"]["mu"] == [[f"m{component}", 1]]
+        assert item["peripheral_images"]["lambda_is_inverse_preferred"]
         assert item["peripheral_images"]["lambda_is_inverse_preferred"]
 
         markings[str(component)] = {

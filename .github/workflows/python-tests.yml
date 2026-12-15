@@ -88,6 +88,7 @@ jobs:
             echo "Certificate unchanged; no commit required."
           else
             git commit -m "Certifica preenchimento integral das Etapas 317–318"
+            git stash push --include-untracked -m "CI generated files outside certificate outputs"
             git pull --rebase origin main
             git push
           fi

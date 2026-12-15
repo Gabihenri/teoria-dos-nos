@@ -484,3 +484,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 - [Etapa 265 — Esqueleto da subdivisão plana da Figura 2.3(B) — 15/12/2026](diario_de_pesquisa/etapa-265-esqueleto-subdivisao-plana-figura-23b-2026-12-15.md) — conta 19 vértices, 42 arestas e 24 triângulos no desenvolvimento retangular; separa esses dados das 12, 36 e 24 células do toro quociente.
 
 - [Etapa 266 — Lista local das 24 faces do desenvolvimento da Figura 2.3(B) — 15/12/2026](diario_de_pesquisa/etapa-266-lista-local-24-faces-figura-23b-2026-12-15.md) — explicita os três vértices de cada triângulo no desenvolvimento e audita 19 vértices, 42 arestas, 12 de fronteira e 30 interiores.
+
+- [Etapa 267 — Colagens das 12 arestas de fronteira e identificação com o link da cúspide — 15/12/2026](diario_de_pesquisa/etapa-267-colagens-fronteira-link-cuspide-2026-12-15.md) — identifica os seis pares de colagem, as 12 classes de vértices e uma bijeção das 24 faces com os triângulos do link.

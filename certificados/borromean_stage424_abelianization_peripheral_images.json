@@ -1,0 +1,140 @@
+{
+  "stage": 424,
+  "status": "abelianization_and_candidate_peripheral_homology_images_certified",
+  "presentation_source": "certificados/borromean_stage329_explicit_wirtinger_isomorphism.json",
+  "peripheral_candidate_source": "certificados/borromean_stage421_cyclic_peripheral_symmetry.json",
+  "generators": [
+    "m1",
+    "m2",
+    "m3"
+  ],
+  "relator_exponent_sum_matrix": [
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0
+    ]
+  ],
+  "relator_matrix_rank": 0,
+  "abelianization": "Z^3",
+  "basis_classes": {
+    "m1": [
+      1,
+      0,
+      0
+    ],
+    "m2": [
+      0,
+      1,
+      0
+    ],
+    "m3": [
+      0,
+      0,
+      1
+    ]
+  },
+  "candidate_pair_homology_images": [
+    {
+      "component_label": "1",
+      "pair_status_from_stage421": "source_marked_pair",
+      "meridian_word": [
+        1
+      ],
+      "meridian_h1_coordinates": [
+        1,
+        0,
+        0
+      ],
+      "longitude_word": [
+        -3,
+        2,
+        3,
+        -2
+      ],
+      "longitude_h1_coordinates": [
+        0,
+        0,
+        0
+      ],
+      "meridian_is_primitive_in_H1": true,
+      "longitude_is_zero_in_H1": true
+    },
+    {
+      "component_label": "2",
+      "pair_status_from_stage421": "cyclic_algebraic_candidate",
+      "meridian_word": [
+        2
+      ],
+      "meridian_h1_coordinates": [
+        0,
+        1,
+        0
+      ],
+      "longitude_word": [
+        -1,
+        3,
+        1,
+        -3
+      ],
+      "longitude_h1_coordinates": [
+        0,
+        0,
+        0
+      ],
+      "meridian_is_primitive_in_H1": true,
+      "longitude_is_zero_in_H1": true
+    },
+    {
+      "component_label": "3",
+      "pair_status_from_stage421": "cyclic_algebraic_candidate",
+      "meridian_word": [
+        3
+      ],
+      "meridian_h1_coordinates": [
+        0,
+        0,
+        1
+      ],
+      "longitude_word": [
+        -2,
+        1,
+        2,
+        -1
+      ],
+      "longitude_h1_coordinates": [
+        0,
+        0,
+        0
+      ],
+      "meridian_is_primitive_in_H1": true,
+      "longitude_is_zero_in_H1": true
+    }
+  ],
+  "checks": {
+    "three_relator_exponent_vectors_zero": true,
+    "abelianization_free_rank_three": true,
+    "three_meridian_classes_form_standard_basis": true,
+    "all_candidate_longitudes_have_zero_exponent_vector": true,
+    "all_candidate_meridians_are_primitive": true
+  },
+  "interpretation": "At the presentation level, the three candidate meridians map to the standard basis of H1=Z^3 and all three candidate longitude words map to zero. This agrees with the expected homological behavior of preferred longitudes in a three-component algebraically split link, but does not identify the geometric cusp inclusions or prove the zero-linking normalization independently.",
+  "limitations": [
+    "No cellular chain map from each cusp link into the compact core is computed in this stage.",
+    "The meridian and longitude candidates for components 2 and 3 remain algebraically transported, not independently geometrically marked.",
+    "Vanishing in H1 alone does not distinguish a preferred longitude from other null-homologous peripheral slopes.",
+    "No ambient path to the diagrammatic Wirtinger basepoint is constructed."
+  ],
+  "verifier": "scripts/borromean_stage424_abelianization_peripheral_images.py",
+  "workflow_run": "not_observed"
+}

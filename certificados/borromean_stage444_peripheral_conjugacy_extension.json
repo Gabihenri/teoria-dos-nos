@@ -1,0 +1,5 @@
+{
+  "stage": 444,
+  "status": "execution_pending",
+  "verifier": "scripts/borromean_stage444_peripheral_conjugacy_extension.py"
+}

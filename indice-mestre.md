@@ -346,3 +346,6 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 
 
 - [Etapa 201 — Auditoria dos levantamentos e base explícita de G₅/G₆](diario_de_pesquisa/etapa-201-auditoria-levantamentos-base-explicita-g5-g6-borromeanos-2026-12-14.md) — verifica 24 palavras do fecho normal e apresenta uma base integral de 30 classes Lyndon.
+
+
+- [Etapa 202 — Peso seis: completamento de Magnus e classificação de G₆/G₇](diario_de_pesquisa/etapa-202-peso-seis-completamento-magnus-classificacao-g6-g7-borromeanos-2026-12-14.md) — interseção de Lie de dimensão 51, levantamentos integrais e conclusão G₆/G₇ ≅ Z⁶⁵.

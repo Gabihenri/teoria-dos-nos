@@ -394,3 +394,6 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 
 
 - [Etapa 201 — Auditoria dos levantamentos e base explícita de G₅/G₆ — 14/12/2026](etapa-201-auditoria-levantamentos-base-explicita-g5-g6-borromeanos-2026-12-14.md) — 24 levantamentos verificados, menor unimodular e 30 geradores livres explícitos.
+
+
+- [Etapa 202 — Peso seis: completamento de Magnus e classificação de G₆/G₇ — 14/12/2026](etapa-202-peso-seis-completamento-magnus-classificacao-g6-g7-borromeanos-2026-12-14.md) — cálculo completo em peso seis e certificado integral de ausência de torção.

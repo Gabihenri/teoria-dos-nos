@@ -1,5 +1,7 @@
 # Diário de pesquisa
 
+- [Etapa 456 — invariância do ideal de Alexander por cálculo de Fox e Tietze — 15/12/2026](etapa-456-invariancia-ideal-alexander-tietze-2026-12-15.md) — prova de invariância dos ideais elementares sob transformações de Tietze e aplicação a Reidemeister.
+
 - [Etapa 455 — polinômio multivariável de Alexander dos Borromeanos — 15/12/2026](etapa-455-polinomio-alexander-borromeanos-2026-12-15.md) — matriz de Fox abelianizada, menores máximos, gcd e especialização diagonal.
 
 - [Etapa 454 — sinais orientados nos movimentos de Reidemeister — 15/12/2026](etapa-454-sinais-orientados-reidemeister-2026-12-15.md) — convenção de sinais por determinantes orientados; auditoria exata dos modelos locais RI, RII e RIII.

@@ -7,6 +7,7 @@ on:
       - "certificados/borromean_stage439_wirtinger_peripheral_reduction.json"
       - "certificados/borromean_stage329_explicit_wirtinger_isomorphism.json"
       - "certificados/borromean_stage330_cyclic_peripheral_markings.json"
+      - "diario_de_pesquisa/etapa-440-busca-conjugadores-dehn-2026-12-15.md"
       - ".github/workflows/borromean-stage440.yml"
   workflow_dispatch:
 permissions:

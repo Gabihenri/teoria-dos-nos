@@ -328,3 +328,6 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 
 
 - [Etapa 179 — Cálculo diagramático dos borromeanos por Wirtinger — 14/12/2026](etapa-179-calculo-diagramatico-borromeanos-wirtinger-2026-12-14.md) — registra a apresentação diagramática, a longitude da terceira componente e o coeficiente \(\bar\mu(123)=1\), com ressalvas de convenção.
+
+
+- [Etapa 180 — Verificação computacional da expansão de Magnus — 14/12/2026](etapa-180-verificacao-computacional-magnus-2026-12-14.md) — registra a expansão até grau quatro e os testes reproduzíveis em Python.

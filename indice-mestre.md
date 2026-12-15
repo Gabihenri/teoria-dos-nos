@@ -280,3 +280,6 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 
 
 - [Etapa 179 — Cálculo diagramático dos borromeanos por Wirtinger](diario_de_pesquisa/etapa-179-calculo-diagramatico-borromeanos-wirtinger-2026-12-14.md) — deriva a longitude por relações de Wirtinger e calcula a expansão de Magnus, distinguindo palavra exata e igualdade módulo \(F_3\).
+
+
+- [Etapa 180 — Verificação computacional da expansão de Magnus](diario_de_pesquisa/etapa-180-verificacao-computacional-magnus-2026-12-14.md) — implementa séries não comutativas truncadas com inteiros exatos e testa o coeficiente triplo e transformações de orientação.

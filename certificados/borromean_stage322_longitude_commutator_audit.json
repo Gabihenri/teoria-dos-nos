@@ -1,0 +1,161 @@
+{
+  "stage": 322,
+  "status": "LONGITUDE_CANDIDATES_REWRITTEN_AS_MERIDIAN_COMMUTATORS",
+  "candidate_longitudes": {
+    "1": {
+      "meridian_word": [
+        [
+          "m1",
+          1
+        ]
+      ],
+      "longitude_candidate_word": [
+        [
+          "m2",
+          1
+        ],
+        [
+          "m3",
+          -1
+        ],
+        [
+          "m2",
+          -1
+        ],
+        [
+          "m3",
+          1
+        ]
+      ],
+      "commutator_form": [
+        [
+          "m2",
+          1
+        ],
+        [
+          "m3",
+          -1
+        ],
+        [
+          "m2",
+          -1
+        ],
+        [
+          "m3",
+          1
+        ]
+      ],
+      "abelianization_exponent_sum": {},
+      "centralizer_relation": "m1 = n3^-1*n1*n3",
+      "centralizer_identity_follows_by_substitution": true
+    },
+    "2": {
+      "meridian_word": [
+        [
+          "m2",
+          1
+        ]
+      ],
+      "longitude_candidate_word": [
+        [
+          "m3",
+          1
+        ],
+        [
+          "m1",
+          -1
+        ],
+        [
+          "m3",
+          -1
+        ],
+        [
+          "m1",
+          1
+        ]
+      ],
+      "commutator_form": [
+        [
+          "m3",
+          1
+        ],
+        [
+          "m1",
+          -1
+        ],
+        [
+          "m3",
+          -1
+        ],
+        [
+          "m1",
+          1
+        ]
+      ],
+      "abelianization_exponent_sum": {},
+      "centralizer_relation": "m2 = n1^-1*n2*n1",
+      "centralizer_identity_follows_by_substitution": true
+    },
+    "3": {
+      "meridian_word": [
+        [
+          "m3",
+          1
+        ]
+      ],
+      "longitude_candidate_word": [
+        [
+          "m1",
+          1
+        ],
+        [
+          "m2",
+          -1
+        ],
+        [
+          "m1",
+          -1
+        ],
+        [
+          "m2",
+          1
+        ]
+      ],
+      "commutator_form": [
+        [
+          "m1",
+          1
+        ],
+        [
+          "m2",
+          -1
+        ],
+        [
+          "m1",
+          -1
+        ],
+        [
+          "m2",
+          1
+        ]
+      ],
+      "abelianization_exponent_sum": {},
+      "centralizer_relation": "m3 = n2^-1*n3*n2",
+      "centralizer_identity_follows_by_substitution": true
+    }
+  },
+  "checks": {
+    "three_longitude_words_derived": true,
+    "all_three_equal_commutators_after_free_reduction": true,
+    "all_three_have_zero_abelianization": true,
+    "centralizer_relations_supplied_by_remaining_wirtinger_relations": true,
+    "stage321_peripheral_compatibility_precondition": true
+  },
+  "interpretation": "The three diagrammatic candidate longitude words reduce exactly to commutators of the other two meridians, and each centralizes its own meridian by the corresponding remaining Wirtinger relation. This is the expected algebraic pattern for Borromean longitudes and is consistent with zero framing.",
+  "limitations": [
+    "A complete proof that these are the preferred longitudes still requires auditing the diagram's framing and orientation convention, including any meridian-power correction.",
+    "The cyclic component label of the semisimplicial knot-strand cusp remains unresolved.",
+    "No marked ambient basepoint path or isomorphism of the full semisimplicial and Wirtinger presentations has been constructed."
+  ],
+  "verifier": "scripts/borromean_stage322_longitude_commutator_audit.py"
+}

@@ -43,3 +43,22 @@ Totais parciais para dois fios:
 - 0 raízes com melhoria estrita.
 
 O número de extremos é uma soma por raiz, não uma união global deduplicada. A comparação com a etapa 482 mostra mais extremos e transições com o teto ampliado, embora o número de cortes candidatos seja o mesmo neste subconjunto. O resultado de três fios ainda está em execução; nenhuma conclusão agregada da etapa foi emitida.
+
+
+## Auditoria parcial ampliada — quatro shards de três fios
+
+Na atualização seguinte, os shards 4, 8, 10 e 15 de três fios também concluíram com sucesso. Seus certificados foram baixados e inspecionados. Os cinco controles booleanos de cada certificado estão verdadeiros: contabilização das palavras, verificação das arestas pela ação fiel de Artin, igualdade dos extremos à raiz, preservação exata do bracket de fecho e teste da largura selecionada.
+
+A enumeração independente local reproduziu os hashes de todos os quatro shards de três fios concluídos, além dos quatro hashes de dois fios. Para três fios, esses quatro shards cobrem 28 das 115 raízes; portanto, esta auditoria continua parcial.
+
+Totais parciais dos quatro shards de três fios:
+
+- 28 representantes/raízes;
+- 5.256 extremos não triviais somados por raiz;
+- 9.163 transições dirigidas;
+- 0 inserções livres podadas pelo teto oito;
+- 204.458 cortes cíclicos perfilados;
+- 205.322 avaliações DP exatas;
+- 0 raízes com melhoria estrita.
+
+Os totais não devem ser interpretados como valores globais dos 115 representantes. A busca continua com 12 shards de três fios pendentes. Os resultados parciais de dois fios permanecem inalterados.

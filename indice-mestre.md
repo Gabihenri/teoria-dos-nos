@@ -950,3 +950,6 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 
 
 - [Etapa 571 — busca de fecho normal por certificados limitados de van Kampen](diario_de_pesquisa/etapa-571-busca-fecho-normal-van-kampen-2026-12-15.md) — substitui o teste estrito por produtos exatos de até dois conjugados de relatores; 49.279 palavras de fecho normal pré-computadas e 151.959 mapas testados, sem candidato que passe também no inverso. Resultado limitado, não é obstrução geral; CI aprovada (run 49632216201).
+
+
+- [Etapa 572 — extensão homológica periférica das três correções](diario_de_pesquisa/etapa-572-extensao-homologica-periferica-2026-12-15.md) — as três ações assinadas admitem extensão formal A=diag(F,F) que preserva a forma de interseção dos toros; nenhuma obstrução homológica periférica detectada. Resultado necessário, não um levantamento em pi1; CI corrigida aprovada (run 49632657520).

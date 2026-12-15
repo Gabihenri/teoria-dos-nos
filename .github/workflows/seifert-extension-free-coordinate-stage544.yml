@@ -1,0 +1,23 @@
+name: Seifert Extension Free Coordinate Stage 544
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/seifert_extension_free_coordinate_stage544.py"
+      - ".github/workflows/seifert-extension-free-coordinate-stage544.yml"
+      - "diario_de_pesquisa/etapa-544-coordenada-livre-extensoes-seifert-2026-12-15.md"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify integral free coordinate
+        run: python scripts/seifert_extension_free_coordinate_stage544.py

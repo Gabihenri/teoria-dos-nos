@@ -1,0 +1,128 @@
+{
+  "stage": 290,
+  "date": "2026-12-15",
+  "status": "face_boundaries_explicitly_enumerated",
+  "convention": "Face cycles are orbits of phi = sigma o alpha; dart notation Ck_(U|O)_(in|out).",
+  "rotation_masks": {
+    "mask_7": {
+      "bit_choices": "C1,C2,C3 normal; C4,C5,C6 reversed",
+      "faces": [
+        [
+          "C1_O_in",
+          "C5_O_out",
+          "C4_O_in"
+        ],
+        [
+          "C1_O_out",
+          "C3_O_out",
+          "C2_O_out"
+        ],
+        [
+          "C1_U_in",
+          "C2_U_out",
+          "C5_U_out"
+        ],
+        [
+          "C1_U_out",
+          "C4_U_out",
+          "C3_U_in"
+        ],
+        [
+          "C2_O_in",
+          "C6_O_out",
+          "C5_O_in"
+        ],
+        [
+          "C2_U_in",
+          "C3_U_out",
+          "C6_U_out"
+        ],
+        [
+          "C3_O_in",
+          "C4_O_out",
+          "C6_O_in"
+        ],
+        [
+          "C4_U_in",
+          "C5_U_in",
+          "C6_U_in"
+        ]
+      ]
+    },
+    "mask_56": {
+      "bit_choices": "C1,C2,C3 reversed; C4,C5,C6 normal",
+      "faces": [
+        [
+          "C1_O_in",
+          "C5_O_in",
+          "C2_O_out"
+        ],
+        [
+          "C1_O_out",
+          "C3_O_in",
+          "C4_O_in"
+        ],
+        [
+          "C1_U_in",
+          "C2_U_in",
+          "C3_U_in"
+        ],
+        [
+          "C1_U_out",
+          "C4_U_in",
+          "C5_U_out"
+        ],
+        [
+          "C2_O_in",
+          "C6_O_in",
+          "C3_O_out"
+        ],
+        [
+          "C2_U_out",
+          "C5_U_in",
+          "C6_U_out"
+        ],
+        [
+          "C3_U_out",
+          "C6_U_in",
+          "C4_U_out"
+        ],
+        [
+          "C4_O_out",
+          "C6_O_out",
+          "C5_O_out"
+        ]
+      ]
+    }
+  },
+  "checks": {
+    "faces_per_embedding": 8,
+    "face_length_multiset": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "total_face_boundary_dart_occurrences_per_embedding": 24,
+    "euler_characteristic": "6 - 12 + 8 = 2",
+    "mirror_relation": "The two local rotation systems are related by reversing all local cyclic orders; they represent opposite orientations of the same sphere embedding.",
+    "face_cycles_are_oriented_boundary_walks": true
+  },
+  "interpretation": [
+    "Both embeddings are explicit cellular sphere maps with eight triangular face boundary walks.",
+    "The eight 3-cycles are face-boundary walks in the combinatorial map; they are not asserted to be eight distinct 3-cliques as abstract vertex sets.",
+    "The Gauss words and over/under pairings alone do not select between the global mirror pair."
+  ],
+  "not_established": [
+    "No independent extraction of all local cyclic orders from the rasterized source figure was performed.",
+    "No writhe signs are assigned.",
+    "No isotopy of marked link diagrams to the Ibarra-Mathews-Purcell triangulation is established.",
+    "No meridian-to-cusp identification is established."
+  ],
+  "verifier": "scripts/borromean_meilhan_rotation_system.py",
+  "workflow_run": "pending"
+}

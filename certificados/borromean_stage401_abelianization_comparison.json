@@ -1,0 +1,71 @@
+{
+  "basis": [
+    "g665",
+    "g68",
+    "g668"
+  ],
+  "braid_closure_candidate": {
+    "abelianization": {
+      "exponent_sum_matrix": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "free_rank": 3,
+      "gcd_determinantal_divisors": [
+        1
+      ],
+      "nontrivial_smith_invariants": [],
+      "rank_over_Q": 0
+    },
+    "generators": 3,
+    "relators": 3
+  },
+  "comparison": {
+    "abelianizations_equal": false,
+    "both_free_rank_zero": false
+  },
+  "interpretation": "Abelianization is a necessary isomorphism invariant. A mismatch would obstruct group isomorphism; a match does not prove isomorphism or equality of normal closures.",
+  "limitations": [
+    "The candidate generator marking remains provisional.",
+    "No nilpotent quotient, Alexander module, or full group isomorphism is established in this stage."
+  ],
+  "marking": "same provisional transport as Stages 399-400",
+  "semisimplicial_presentation": {
+    "abelianization": {
+      "exponent_sum_matrix": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "free_rank": 3,
+      "gcd_determinantal_divisors": [
+        1
+      ],
+      "nontrivial_smith_invariants": [],
+      "rank_over_Q": 0
+    },
+    "generators": 3,
+    "relators": 2
+  },
+  "stage": 401
+}

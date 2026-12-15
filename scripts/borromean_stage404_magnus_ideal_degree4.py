@@ -137,3 +137,5 @@ def main():
 
 if __name__=="__main__":
     main()
+
+# JSON serialization uses native Python integers for exact reproducibility.

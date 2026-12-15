@@ -648,3 +648,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 - [Etapa 367 — Auditoria das indeterminações dos invariantes de Milnor](diario_de_pesquisa/etapa-367-auditoria-indeterminacoes-milnor-2026-12-15.md) — invariantes do subenlace Borromeano e perda de informação modular nos índices que envolvem o eixo.
 
 - [Etapa 368 — Código de Gauss orientado com sinais](diario_de_pesquisa/etapa-368-codigo-gauss-assinado-2026-12-15.md) — calibração local 3D seleciona a estrutura de rotação e determina os sinais dos seis cruzamentos; ligações par a par verificadas.
+
+- [Etapa 369 — Simetria e limite inferior para cruzamentos com o eixo](diario_de_pesquisa/etapa-369-limite-inferior-cruzamentos-eixo-2026-12-15.md) — prova de pelo menos seis cruzamentos mistos entre o eixo e os três componentes Borromeanos.

@@ -650,3 +650,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa 341 — Redução da cohomologia abeliana e do quociente A4 — 15/12/2026](etapa-341-reducao-cohomologia-abeliana-a4-2026-12-15.md) — anula as obstruções em Z³ e V₄ e reduz cada classe a cociclo no núcleo de índice quatro; não conclui trivialidade de H¹(C₃,G).
 
 - [Etapa 342 — Apresentação de Reidemeister–Schreier do núcleo — 15/12/2026](etapa-342-reidemeister-schreier-kernel-2026-12-15.md) — apresenta K=ker(G→V₄) com nove geradores, oito relatores e imagens de σ reescritas; não resolve H¹.
+
+- [Etapa 343 — Busca limitada de cociclos no núcleo de Schreier — 15/12/2026](etapa-343-busca-limitada-cociclos-kernel-2026-12-15.md) — busca exploratória em palavras de comprimento ≤3; sem alegação de completude.

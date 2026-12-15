@@ -107,4 +107,4 @@ Construir as matrizes integrais induzidas pelos representantes da identidade e d
 
 ## Homologação
 
-Aguardar CI.
+CI aprovada nas execuções `49616334214` e `49616328075`; job `verify` concluído com `success` em ambas.

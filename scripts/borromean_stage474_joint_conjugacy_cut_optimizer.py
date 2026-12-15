@@ -85,8 +85,7 @@ def main():
             "all_cyclic_cuts_included": all(x["combined_presentations_tested"] ==
                 sum(c["word_length"] for c in x["candidate_objectives"]) for x in results),
             "joint_best_no_worse_than_base": all(tuple(x["best_candidate"]["objective"]) <=
-                tuple(min(c["objective"] for c in x["candidate_objectives"] if c["conjugator"] == [] and c["cyclic_shift"] == 0)
-                      for _ in [0]) for x in results)
+                tuple(next(c["objective"] for c in x["candidate_objectives"] if c["conjugator"] == [] and c["cyclic_shift"] == 0)) for x in results)
         },
         "interpretation": [
             "This finite search combines short braid conjugation with all cyclic cuts of each conjugate.",

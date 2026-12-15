@@ -75,6 +75,6 @@ def main():
     }
     if not payload["normal_closure_inclusions"]["normal_closures_equal"]:
         raise SystemExit("Exact mutual normal-closure verification failed")
-    OUT.write_text(json.dumps(payload,indent=2,sort_keys=True)+"\\n")
+    OUT.write_text(json.dumps(payload,indent=2,sort_keys=True)+"\n")
     print(json.dumps(payload,indent=2))
 if __name__=="__main__": main()

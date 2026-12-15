@@ -1,0 +1,30 @@
+name: Borromean Stage 399 Nielsen Transported Relators
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage399_nielsen_transported_relators.py"
+      - "certificados/borromean_stage399_nielsen_transported_relators.json"
+      - "certificados/borromean_stage329_explicit_wirtinger_isomorphism.json"
+      - "certificados/borromean_stage373_braid_axis_peripheral_group.json"
+      - ".github/workflows/borromean-stage399.yml"
+permissions:
+  contents: write
+jobs:
+  verify-stage399:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python scripts/borromean_stage399_nielsen_transported_relators.py
+      - name: Commit generated certificate
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add certificados/borromean_stage399_nielsen_transported_relators.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Add Stage 399 Nielsen transported relator certificate"
+            git push
+          fi

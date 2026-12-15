@@ -66,6 +66,55 @@ def solve_for(relator, generator, sign):
     return freely_reduce(suffix + prefix)
 
 
+def dehn_reduce(word, relators):
+    """Apply only strictly length-decreasing consequences of relators."""
+    word = cyclic_reduce(word)
+    steps = []
+    while word:
+        changed = False
+        for ri, relator in enumerate(relators):
+            if len(relator) < 2:
+                continue
+            variants = []
+            for inverse_flag, base in ((False, relator), (True, inverse(relator))):
+                for rotation in range(len(base)):
+                    rotated = base[rotation:] + base[:rotation]
+                    variants.append((inverse_flag, rotation, rotated))
+            for inverse_flag, rotation, relation in variants:
+                length = len(relation)
+                for split in range(length - 1, (length // 2), -1):
+                    prefix, suffix = relation[:split], relation[split:]
+                    replacement = inverse(suffix)
+                    for start in range(0, len(word) - split + 1):
+                        if word[start:start+split] != prefix:
+                            continue
+                        candidate = cyclic_reduce(
+                            word[:start] + replacement + word[start+split:]
+                        )
+                        if len(candidate) < len(word):
+                            steps.append({
+                                "relator_index": ri,
+                                "inverse_variant": inverse_flag,
+                                "cyclic_rotation": rotation,
+                                "matched_prefix": prefix,
+                                "replacement": replacement,
+                                "length_before": len(word),
+                                "length_after": len(candidate)
+                            })
+                            word = candidate
+                            changed = True
+                            break
+                    if changed:
+                        break
+                if changed:
+                    break
+            if changed:
+                break
+        if not changed:
+            break
+    return word, steps
+
+
 def load_presentation():
     if not PRESENTATION.exists():
         spec = importlib.util.spec_from_file_location("semisimplicial_pi1", SCRIPT)
@@ -138,13 +187,19 @@ def main():
         if not target:
             break
 
-    status = "TARGET_TRIVIAL_BY_CERTIFIED_TIETZE_ELIMINATIONS" if not target else "REDUCTION_INCONCLUSIVE"
+    target_after_tietze = target[:]
+    target, dehn_steps = dehn_reduce(target, relators)
+    status = (
+        "TARGET_TRIVIAL_BY_CERTIFIED_TIETZE_AND_DEHN_REDUCTIONS"
+        if not target else "REDUCTION_INCONCLUSIVE"
+    )
     payload = {
         "stage": 318,
         "status": status,
         "presentation_source": "certificados/borromean_semisimplicial_pi1_presentation.json",
         "target_source": "Etapa 314, W_d W_a^{-1}",
         "target_initial": TARGET_INITIAL,
+        "target_after_tietze": target_after_tietze,
         "target_residual": target,
         "checks": {
             "initial_generators_present": True,
@@ -152,11 +207,14 @@ def main():
             "eliminations_performed": len(eliminations),
             "remaining_generators": len(generators),
             "remaining_relators": len(relators),
-            "remaining_target_length": len(target)
+            "remaining_target_length": len(target),
+            "dehn_reductions": len(dehn_steps)
         },
         "eliminations": eliminations,
+        "dehn_reductions": dehn_steps,
+        "remaining_relators": relators,
         "interpretation": (
-            "The Stage 314 loop word is trivial in the presented group, as witnessed by the recorded sequence of elementary Tietze eliminations."
+            "The Stage 314 loop word is trivial in the presented group, as witnessed by the recorded elementary Tietze eliminations and strictly length-decreasing relator substitutions."
             if not target else
             "The chosen elementary Tietze elimination strategy did not reduce the target to the empty word. This is inconclusive and does not prove nontriviality."
         ),

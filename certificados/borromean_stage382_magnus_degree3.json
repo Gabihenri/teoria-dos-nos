@@ -1,0 +1,134 @@
+{
+  "stage": 382,
+  "method": "noncommutative Magnus expansion over Z, truncated after total degree 3",
+  "substitution": {
+    "positive": "m_i -> 1+X_i",
+    "negative": "m_i^-1 -> 1-X_i+X_i^2-X_i^3"
+  },
+  "generator_order": [
+    "m1",
+    "m2",
+    "m3"
+  ],
+  "relator_correspondence": {
+    "R1": "r1",
+    "R2": "r2",
+    "R3": "r3"
+  },
+  "wirtinger": {
+    "R1": {
+      "linear": {},
+      "quadratic": {},
+      "cubic": {
+        "120": -1,
+        "210": 1,
+        "012": 1,
+        "021": -1
+      }
+    },
+    "R2": {
+      "linear": {},
+      "quadratic": {},
+      "cubic": {
+        "102": -1,
+        "120": 1,
+        "201": -1,
+        "021": 1
+      }
+    },
+    "R3": {
+      "linear": {},
+      "quadratic": {},
+      "cubic": {
+        "102": 1,
+        "201": 1,
+        "210": -1,
+        "012": -1
+      }
+    }
+  },
+  "candidate": {
+    "r1": {
+      "linear": {},
+      "quadratic": {},
+      "cubic": {
+        "120": 1,
+        "210": -1,
+        "012": -1,
+        "021": 1
+      }
+    },
+    "r2": {
+      "linear": {},
+      "quadratic": {},
+      "cubic": {
+        "102": 1,
+        "120": -1,
+        "201": 1,
+        "021": -1
+      }
+    },
+    "r3": {
+      "linear": {},
+      "quadratic": {},
+      "cubic": {
+        "102": -1,
+        "201": -1,
+        "210": 1,
+        "012": 1
+      }
+    }
+  },
+  "comparison": {
+    "R1=r1": {
+      "lower_degrees_vanish_for_both": true,
+      "candidate_cubic_is_negative_wirtinger_cubic": true,
+      "wirtinger_cubic": {
+        "120": -1,
+        "210": 1,
+        "012": 1,
+        "021": -1
+      },
+      "candidate_cubic": {
+        "120": 1,
+        "210": -1,
+        "012": -1,
+        "021": 1
+      }
+    },
+    "R2=r2": {
+      "lower_degrees_vanish_for_both": true,
+      "candidate_cubic_is_negative_wirtinger_cubic": true,
+      "wirtinger_cubic": {
+        "102": -1,
+        "120": 1,
+        "201": -1,
+        "021": 1
+      },
+      "candidate_cubic": {
+        "102": 1,
+        "120": -1,
+        "201": 1,
+        "021": -1
+      }
+    },
+    "R3=r3": {
+      "lower_degrees_vanish_for_both": true,
+      "candidate_cubic_is_negative_wirtinger_cubic": true,
+      "wirtinger_cubic": {
+        "102": 1,
+        "201": 1,
+        "210": -1,
+        "012": -1
+      },
+      "candidate_cubic": {
+        "102": -1,
+        "201": -1,
+        "210": 1,
+        "012": 1
+      }
+    }
+  },
+  "conclusion": "Every relator has zero degree-one and degree-two terms; corresponding relators have opposite degree-three homogeneous Magnus terms. Thus their initial classes in gamma_3(F_3)/gamma_4(F_3) agree up to sign, and this degree-three comparison gives no obstruction.",
+  "limitations": "This is a comparison of leading Magnus classes for the displayed relators, not a proof that the normal closures, presented groups, or peripheral structures are equivalent."
+}

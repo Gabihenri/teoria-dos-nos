@@ -48,6 +48,13 @@ def main():
             "equality_condition": "exactly two mixed crossings, both positive"
         }
 
+    # Verify that the cyclic action carries each signed Gauss word to the next.
+    words = S368["signed_gauss_words"]
+    comp_action = {"component_1":"component_2", "component_2":"component_3", "component_3":"component_1"}
+    for comp, target in comp_action.items():
+        mapped = [{"crossing": crossing_perm[e["crossing"]], "encounter": e["encounter"], "sign": e["sign"]} for e in words[comp]]
+        assert mapped == words[target]
+
     # Symmetry forces equal crossing counts in the three component pairs.
     assert len({v["minimum_mixed_crossings"] for v in per_pair.values()}) == 1
     assert lower_total == 6
@@ -71,6 +78,7 @@ def main():
             "three_link_components_transitive":True,
             "crossing_orbits":[["C1","C2","C3"],["C4","C5","C6"]],
             "signed_crossing_code_preserved":True,
+            "signed_gauss_words_equivariant":True,
             "axis_mixed_crossings_not_yet_encoded":True
         },
         "limitations":[
@@ -90,6 +98,7 @@ def main():
     OUT.write_text(json.dumps(result, indent=2) + "\n", encoding="utf-8")
     print("C3 component action has order three and fixes A: PASS")
     print("Signed Borromean crossing action preserves all six signs: PASS")
+    print("Cyclic action preserves the signed Gauss words: PASS")
     print("Each lk(A,Li)=1 forces at least two mixed crossings: PASS")
     print("Total lower bound is six mixed A-L crossings: PASS")
     print("No attainment or isotopy type is claimed: PASS")

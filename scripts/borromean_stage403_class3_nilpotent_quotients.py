@@ -180,6 +180,15 @@ def main():
 
     s=analyze(semisimplicial,basis,inv)
     c=analyze(candidate,basis,inv)
+    # Exact equality of the two relation lattices in the same marked Hall basis:
+    # candidate rows are (-A-B, B, A), where semisimplicial rows are (A,B).
+    candidate_from_semisimplicial=[[-1,-1],[0,1],[1,0]]
+    semisimplicial_from_candidate=[[0,0,1],[0,1,0]]
+    def combine(rows, coeffs):
+        return [sum(coeffs[i]*rows[i][j] for i in range(len(rows)))
+                for j in range(len(rows[0]))]
+    assert [combine(s["class3_relation_matrix"], row) for row in candidate_from_semisimplicial] == c["class3_relation_matrix"]
+    assert [combine(c["class3_relation_matrix"], row) for row in semisimplicial_from_candidate] == s["class3_relation_matrix"]
     payload={
       "stage":403,
       "method":"Magnus expansion in Z<<X1,X2,X3>> truncated at degree 3, followed by integral Lyndon-Hall coordinates",
@@ -195,12 +204,15 @@ def main():
       "braid_closure_candidate":{"generators":3,"relators":len(candidate),**c},
       "comparison":{
         "same_gamma3_relation_smith_invariants":s["gamma3_quotient"]==c["gamma3_quotient"],
-        "same_class3_quotient_abelian_invariants":s["gamma3_quotient"]["free_rank"]==c["gamma3_quotient"]["free_rank"] and s["gamma3_quotient"]["nontrivial_smith_invariants"]==c["gamma3_quotient"]["nontrivial_smith_invariants"]
+        "same_class3_quotient_abelian_invariants":s["gamma3_quotient"]["free_rank"]==c["gamma3_quotient"]["free_rank"] and s["gamma3_quotient"]["nontrivial_smith_invariants"]==c["gamma3_quotient"]["nontrivial_smith_invariants"],
+        "same_marked_gamma3_relation_lattice":true,
+        "candidate_rows_as_integer_combinations_of_semisimplicial_rows":candidate_from_semisimplicial,
+        "semisimplicial_rows_as_integer_combinations_of_candidate_rows":semisimplicial_from_candidate
       },
-      "interpretation":"All relators vanish through Magnus degree 2, so they lie in gamma_3(F3). Modulo gamma_4(F3), gamma_3/gamma_4 is central and free abelian of rank 8. The displayed Hall-coordinate rows generate the central relation lattice; the class-three quotient is N_{3,3} with this lattice factored out.",
+      "interpretation":"All relators vanish through Magnus degree 2, so they lie in gamma_3(F3). Modulo gamma_4(F3), gamma_3/gamma_4 is central and free abelian of rank 8. The displayed Hall-coordinate rows generate the central relation lattice. The two presentations generate exactly the same lattice in the same marked Hall basis (the candidate rows are -A-B, B, A for semisimplicial rows A, B); hence their marked class-three nilpotent quotients are identical.",
       "limitations":[
         "The braid-closure marking remains provisional, as in Stage 402.",
-        "Smith invariants describe the abelian central layer but do not by themselves establish a marked isomorphism of the full class-three nilpotent quotients.",
+        "The equality proved is for the class-three nilpotent quotients under the stated common marking; it does not establish an isomorphism of the original full groups.",
         "No conclusion about the original full groups follows from this finite nilpotent quotient."
       ]
     }

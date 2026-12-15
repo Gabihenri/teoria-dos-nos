@@ -853,3 +853,14 @@ Antes de retomar a otimização do enlace-alvo:
 - Certificado: `certificados/borromean_stage495_closure_component_audit.json`
 
 Esta auditoria é deliberadamente conservadora: estabelece o número de componentes, não identifica por si só o tipo completo dos fechos.
+
+
+### Refinamento: números de enlace da candidata de três componentes
+
+Para a palavra de comparação ( (\sigma_1\sigma_2^{-1})^3 ), foi também rastreada a identidade dos fios em cada cruzamento e somados os sinais dos cruzamentos entre cada par de componentes. Os três números de enlace calculados são:
+[
+\operatorname{lk}(L_1,L_2)=
+\operatorname{lk}(L_1,L_3)=
+\operatorname{lk}(L_2,L_3)=0.
+]
+Assim, a candidata passa pelos dois testes elementares necessários: três componentes e números de enlace par a par nulos. Isso ainda não caracteriza os anéis de Borromeu: existem outros enlaces de três componentes com todos os números de enlace par a par nulos. É necessário um teste adicional, por exemplo o grupo do enlace/periferias ou um invariante de ordem superior apropriado.

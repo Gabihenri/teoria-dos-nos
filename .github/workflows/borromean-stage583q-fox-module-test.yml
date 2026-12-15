@@ -1,0 +1,146 @@
+name: Borromean Stage 583-Q Finite Abelian-Cover Fox Module Test
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage583q_prepare_candidates.py"
+      - "scripts/borromean_stage583q_fox_module_test.cpp"
+      - ".github/workflows/borromean-stage583q-fox-module-test.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Download Stage 582 candidate archive
+        uses: actions/download-artifact@v4
+        with:
+          name: borromean-stage582-s4-conjugated-filter
+          run-id: 49638601743
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: stage582_artifact
+      - name: Download Stage 583-F survivor certificate
+        uses: actions/download-artifact@v4
+        with:
+          name: borromean-stage583f-s5-finite-quotient-obstruction
+          run-id: 49646800907
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: stage583f_artifact
+      - name: Prepare candidate relator images
+        run: python scripts/borromean_stage583q_prepare_candidates.py
+      - name: Compile finite abelian-cover Fox module verifier
+        run: g++ -O3 -std=c++17 scripts/borromean_stage583q_fox_module_test.cpp -o /tmp/borromean-stage583q
+      - name: Test all candidates in Fp[(Cp)^3] for p=2,3,5
+        run: |
+          mkdir -p certificados
+          /tmp/borromean-stage583q certificados/borromean_stage583q_fox_module_obstructions.json < stage583q_inputs.txt
+      - name: Independently validate witnesses and survivor partition
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          c=json.loads(Path("certificados/borromean_stage583q_fox_module_obstructions.json").read_text())
+          it=iter(Path("stage583q_inputs.txt").read_text().split())
+          nc=int(next(it));candidates={}
+          for _ in range(nc):
+              k=int(next(it));idx=int(next(it));words=[]
+              for _j in range(3):
+                  n=int(next(it));words.append(tuple(int(next(it)) for _ in range(n)))
+              candidates[(k,idx)]=words
+          assert c["stage"]=="583-Q"
+          assert c["status"]=="complete_finite_abelian_cover_Fox_module_obstruction_test"
+          assert c["primes"]==[2,3,5] and nc==612
+          def fox(w,p):
+              n=p**3;v=[0]*(3*n);pref=[0,0,0]
+              def ix(e):return (e[0]*p+e[1])*p+e[2]
+              for x in w:
+                  j=abs(x)-1
+                  if x>0:
+                      k=j*n+ix(pref);v[k]=(v[k]+1)%p
+                  else:
+                      e=pref.copy();e[j]=(e[j]-1)%p
+                      k=j*n+ix(e);v[k]=(v[k]-1)%p
+                  pref[j]=(pref[j]+(1 if x>0 else -1))%p
+              return v
+          def basis(rows,p,D):
+              B={}
+              for row in rows:
+                  v=row.copy()
+                  for col in range(D):
+                      if col in B and v[col]:
+                          q=v[col]
+                          v=[(v[j]-q*B[col][j])%p for j in range(D)]
+                  pivot=next((j for j in range(D) if v[j]),None)
+                  if pivot is not None:
+                      q=pow(v[pivot],-1,p)
+                      B[pivot]=[(x*q)%p for x in v]
+              return B
+          def in_span(B,v,p,D):
+              v=v.copy()
+              for col in range(D):
+                  if col in B and v[col]:
+                      q=v[col]
+                      v=[(v[j]-q*B[col][j])%p for j in range(D)]
+              return not any(v)
+          rels=[
+            [2,-3,-2,3,1,-3,2,3,-2,-1],
+            [3,-1,-3,1,2,-1,3,1,-3,-2],
+            [1,-2,-1,2,3,-2,1,2,-1,-3]
+          ]
+          modules={}
+          for p in [2,3,5]:
+              n=p**3;D=3*n;rows=[]
+              for r in rels:
+                  base=fox(r,p)
+                  for a in range(p):
+                    for b in range(p):
+                      for d in range(p):
+                        shift=(a,b,d);v=[0]*D
+                        for block in range(3):
+                          for x in range(p):
+                            for y in range(p):
+                              for z in range(p):
+                                src=block*n+(x*p+y)*p+z
+                                dst=block*n+((x+a)%p*p+(y+b)%p)*p+(z+d)%p
+                                v[dst]=(v[dst]+base[src])%p
+                        rows.append(v)
+              B=basis(rows,p,D)
+              modules[p]=(B,D)
+          assert c["module_dimensions"]==[24,81,375]
+          assert c["row_ranks"]==[len(modules[p][0]) for p in [2,3,5]]
+          witnesses={(w["pattern_index"],w["candidate_index_in_stage582"]):w
+                     for w in c["separation_witnesses"]}
+          survivors={(p["pattern_index"],idx) for p in c["per_sign_pattern"] for idx in p["survivors"]}
+          assert len(witnesses)==len(c["separation_witnesses"])
+          assert set(witnesses).isdisjoint(survivors)
+          assert set(witnesses)|survivors==set(candidates)
+          for key,w in witnesses.items():
+              p=w["prime"];ri=int(w["relator"][1:])-1
+              B,D=modules[p];v=fox(candidates[key][ri],p)
+              assert v==w["fox_vector"]
+              assert len(B)==w["row_rank"]
+              assert not in_span(B,v,p,D)
+          for key in survivors:
+              for p in [2,3,5]:
+                  B,D=modules[p]
+                  assert all(in_span(B,fox(word,p),p,D) for word in candidates[key])
+          assert c["summary"]["separated_by_Fox_module"]==len(witnesses)
+          assert c["summary"]["not_separated_by_tested_modules"]==len(survivors)
+          print("Stage 583-Q: PASS — finite abelian-cover Fox module results independently validated.")
+          print(json.dumps(c["summary"],indent=2))
+          PY
+      - name: Upload Stage 583-Q certificate
+        uses: actions/upload-artifact@v4
+        with:
+          name: borromean-stage583q-fox-module-obstructions
+          path: certificados/borromean_stage583q_fox_module_obstructions.json
+          if-no-files-found: error

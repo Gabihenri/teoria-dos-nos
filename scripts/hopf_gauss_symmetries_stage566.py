@@ -141,8 +141,11 @@ def main():
     assert [e["crossing"] for e in reverse_k1["K1"]] != [
         e["crossing"] for e in mirror["K1"]
     ]
-    assert [e["crossing"] for e in reverse_k1["K2"]] != [
+    assert [e["crossing"] for e in reverse_k1["K2"]] == [
         e["crossing"] for e in mirror["K2"]
+    ]
+    assert [e["sign"] for e in reverse_k1["K2"]] == [
+        e["sign"] for e in mirror["K2"]
     ]
 
     payload = {

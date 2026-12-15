@@ -89,16 +89,19 @@ def main():
           "based_pair_commutator_dehn_remainder":[list(x) for x in comm_rem],
           "based_pair_commutator_dehn_trace":comm_trace,
           "based_pair_commutator_certified_trivial_by_dehn_reduction":not comm_rem,
+          "reconfirmed_previous_exact_meridian_match":(c["boundary_component"]==2 and tests["meridian_to_named"]["conjugator"]==[]),
           "conjugacy_tests":tests
         })
         print("Boundary",c["boundary_component"],"component",j,
               "commutator_remainder",len(comm_rem),
               "conjugators",{k:(None if v["conjugator"] is None else len(v["conjugator"])) for k,v in tests.items()})
     payload={
-      "stage":444,"status":"verified_positive_certificates_found" if any(
+      "stage":444,"status":"bounded_search_inconclusive_no_new_peripheral_certificates" if not any(
         x["based_pair_commutator_certified_trivial_by_dehn_reduction"] or
-        any(v["conjugator"] is not None for v in x["conjugacy_tests"].values()) for x in results
-      ) else "bounded_search_inconclusive",
+        (any(v["conjugator"] is not None for v in x["conjugacy_tests"].values()) and
+         not x["reconfirmed_previous_exact_meridian_match"]) for x in results
+      ) else "new_positive_peripheral_certificate_found",
+      "known_positive_reconfirmed":"Boundary component 2 meridian equals m1 with empty conjugator; this was already established in Stages 439–440 and is not a new Stage 444 result.",
       "sources":["certificados/borromean_stage439_wirtinger_peripheral_reduction.json",
                  "certificados/borromean_stage330_cyclic_peripheral_markings.json",
                  "certificados/borromean_stage329_explicit_wirtinger_isomorphism.json"],

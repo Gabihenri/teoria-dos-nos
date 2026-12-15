@@ -317,7 +317,8 @@ def main():
                             inv(target["q"]))
 
                     mapped_meridian = substitute(source["meridian"], images)
-                    target_meridian = mul(z, (target_component * epsilon,), inv(z))
+                    target_meridian_word = target["meridian"] if epsilon == 1 else inv(target["meridian"])
+                    target_meridian = mul(z, target_meridian_word, inv(z))
                     assert mapped_meridian == target_meridian, (
                         prime, candidate_key, source_component, mapped_meridian, target_meridian
                     )
@@ -325,7 +326,7 @@ def main():
                     mapped_longitude = substitute(source["longitude"], images)
                     accepted_delta = []
                     for delta in (1, -1):
-                        target_longitude = target["target_longitude"]
+                        target_longitude = target["longitude"]
                         if delta == -1:
                             target_longitude = inv(target_longitude)
                         defect = mul(mapped_longitude,

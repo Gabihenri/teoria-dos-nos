@@ -20,7 +20,7 @@ Também se calcula o vetor de expoentes da norma. Esse vetor nulo é condição 
 | 3 | 5.202 | 89 |
 | 4 | 88.434 | 1.451 |
 
-Total: 94.0? words? Sum = 93,961. Total preimages = 1,545. Entre as preimagens, 14 têm norma com vetor de expoentes nulo. Nenhuma tem norma livremente trivial.
+Total: 93.961 palavras reduzidas examinadas. Total preimages = 1,545. Entre as preimagens, 14 têm norma com vetor de expoentes nulo. Nenhuma tem norma livremente trivial.
 
 A menor norma encontrada entre todas as preimagens tem comprimento 8, mas seu vetor de expoentes não é nulo. Entre as 14 preimagens com norma de vetor de expoentes nulo, a menor norma tem comprimento 24. A norma do comutador da Etapa 353 tem comprimento 26, portanto a busca encontra uma candidata ligeiramente mais curta, mas ainda não a identidade.
 

@@ -1,0 +1,23 @@
+name: Borromean Stage 378 bounded Nielsen orbit
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage378_bounded_nielsen_orbit.py"
+      - "certificados/borromean_stage329_explicit_wirtinger_isomorphism.json"
+      - "certificados/borromean_stage373_braid_axis_peripheral_group.json"
+      - "certificados/borromean_stage377_expanded_normal_closure_search.json"
+      - ".github/workflows/borromean-stage378.yml"
+permissions:
+  contents: read
+jobs:
+  verify-stage378:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run bounded Nielsen orbit comparison
+        run: python scripts/borromean_stage378_bounded_nielsen_orbit.py

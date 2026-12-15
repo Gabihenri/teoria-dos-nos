@@ -81,3 +81,8 @@ Completar a estrutura planar: transcrever a ordem cíclica de incidências ao lo
 - **Resultado:** tabela de incidências dos seis cruzamentos, derivada das relações de Wirtinger e verificada por código.
 - **Não demonstrado:** código de Gauss planar completo, isotopia marcada entre as duas fontes ou atribuição de (m_i) à cúspide strand.
 - **Originalidade/prioridade:** nenhuma reivindicação; trata-se da formalização verificável de uma apresentação publicada.
+
+
+## Errata terminológica — Etapa 288
+
+Os valores (+1) e (-1) na tabela da Etapa 287 são expoentes de conjugação na forma das relações de Wirtinger, não sinais orientados de cruzamento (writhe). O script e o certificado foram corrigidos para nomeá-los `conjugation_epsilon`. Não há atribuição de writhe nesta etapa.

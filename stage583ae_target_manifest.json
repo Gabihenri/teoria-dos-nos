@@ -1,0 +1,26 @@
+{
+  "source_artifact_id": 16936283853,
+  "source_stage": "583-AC",
+  "source_sha256": {
+    "stage582": "b125779eaaebf758881974df87160bf6ad3e8e1f6dee945f04b9119afc9675a8",
+    "stage583a": "d43f053f049c1c13554db003b3984fb18b2e79523a3f9136938594ed97d00f54",
+    "stage583d": "021b3567f86104d6e8ed8e587ea35dd8ad5902a9d6f8a27cee1874653bd82009",
+    "stage583f": "4871eae81021a0d7562d7c4e9cadfa784a5587e427f9515532a17b6fa2c6fa79",
+    "stage583y": "2554e28d46241ea1c30e9986272ee1c38867f4c573f21962fdefa523b7d35caf"
+  },
+  "source_summary": {
+    "targets_tested": 45,
+    "positive_C4_fillings": 0,
+    "negative_C4_searches": 45,
+    "full_normal_closure_membership_decided": false
+  },
+  "original_target_rows": 45,
+  "distinct_target_words": 3,
+  "rows_per_pattern": [15, 15, 15],
+  "distinct_representatives": [
+    {"pattern_index": 0, "candidate_index_in_stage582": 13, "missing_relator_index": 2, "target_word": [-1,3,-1,-3,1,-2,-1,3,1,-3,1,2,-1,-3,1,-2,-1,3,-1,-3,1,2,-1,3,1,1]},
+    {"pattern_index": 1, "candidate_index_in_stage582": 3779, "missing_relator_index": 3, "target_word": [-2,1,-2,-1,2,-3,-2,1,2,-1,2,3,-2,-1,2,-3,-2,1,-2,-1,2,3,-2,1,2,2]},
+    {"pattern_index": 2, "candidate_index_in_stage582": 1168, "missing_relator_index": 1, "target_word": [-3,2,-3,-2,3,-1,-3,2,3,-2,3,1,-3,-2,3,-1,-3,2,-3,-2,3,1,-3,2,3,3]}
+  ],
+  "targets_sha256": "e054fd8d0246c6c8800f99c559860f6a2b8eedfab3e9c97f6600196c1b088df7"
+}

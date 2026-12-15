@@ -1,0 +1,111 @@
+{
+  "stage": 385,
+  "method": "exact rational linear-algebra test in the degree-four Lyndon basis",
+  "conjugation_formula": "log(g w g^-1)=exp(ad(log(g)))(log(w)); when log(w) starts in degree 3, the degree-four change is [a_1,L_3], with a_1 the degree-one part of log(g)",
+  "basis_lyndon_words_degree4": [
+    "0001",
+    "0002",
+    "0011",
+    "0012",
+    "0021",
+    "0022",
+    "0102",
+    "0111",
+    "0112",
+    "0121",
+    "0122",
+    "0211",
+    "0212",
+    "0221",
+    "0222",
+    "1112",
+    "1122",
+    "1222"
+  ],
+  "relator_correspondence": {
+    "R1": "r1",
+    "R2": "r2",
+    "R3": "r3"
+  },
+  "individual_relator_tests": {
+    "R1 vs r1^-1": {
+      "degree3_leading_class": {
+        "012": 1
+      },
+      "degree4_discrepancy": {
+        "0021": -1,
+        "0122": 1
+      },
+      "conjugation_shift_basis_columns": {
+        "conjugator_X1": {
+          "0012": 1
+        },
+        "conjugator_X2": {
+          "0121": -1
+        },
+        "conjugator_X3": {
+          "0122": -1,
+          "0212": -1
+        }
+      },
+      "rank_of_conjugation_shift_space": 3,
+      "rank_after_adding_discrepancy": 4,
+      "discrepancy_in_conjugation_shift_space": false
+    },
+    "R2 vs r2^-1": {
+      "degree3_leading_class": {
+        "021": 1
+      },
+      "degree4_discrepancy": {
+        "0211": -1,
+        "0221": -1
+      },
+      "conjugation_shift_basis_columns": {
+        "conjugator_X1": {
+          "0021": 1
+        },
+        "conjugator_X2": {
+          "0211": -1
+        },
+        "conjugator_X3": {
+          "0212": -1,
+          "0221": -1
+        }
+      },
+      "rank_of_conjugation_shift_space": 3,
+      "rank_after_adding_discrepancy": 4,
+      "discrepancy_in_conjugation_shift_space": false
+    },
+    "R3 vs r3^-1": {
+      "degree3_leading_class": {
+        "012": -1,
+        "021": -1
+      },
+      "degree4_discrepancy": {
+        "0122": 1,
+        "0212": 3,
+        "0221": 2
+      },
+      "conjugation_shift_basis_columns": {
+        "conjugator_X1": {
+          "0012": -1,
+          "0021": -1
+        },
+        "conjugator_X2": {
+          "0121": 1,
+          "0211": 1
+        },
+        "conjugator_X3": {
+          "0122": 1,
+          "0212": 2,
+          "0221": 1
+        }
+      },
+      "rank_of_conjugation_shift_space": 3,
+      "rank_after_adding_discrepancy": 4,
+      "discrepancy_in_conjugation_shift_space": false
+    }
+  },
+  "conclusion": "For each corresponding pair, the degree-four discrepancy is outside the three-dimensional space of possible degree-four shifts produced by conjugating that relator, with the generator marking held fixed. Thus none of the three discrepancies can be removed by conjugating that individual relator alone.",
+  "limitations": "This excludes only individual conjugation of each fixed relator under the fixed generator identification. It does not exclude multiplying relators by conjugates of other relators, changing the generating set, Nielsen or Andrews-Curtis moves, or other transformations of a normal generating set. It does not prove that the normal closures or presented groups differ."
+}

@@ -1,0 +1,138 @@
+{
+  "stage": 300,
+  "date": "2026-12-15",
+  "status": "chain_level_generator_action_verified",
+  "group": {
+    "type": "D8",
+    "order": 8,
+    "generators": {
+      "r": {
+        "canonical_index": 6,
+        "order": 4
+      },
+      "s": {
+        "canonical_index": 2,
+        "order": 2
+      }
+    },
+    "relations": [
+      "r^4=1",
+      "s^2=1",
+      "srs=r^-1"
+    ]
+  },
+  "cusp_surface": {
+    "vertices": 12,
+    "edges": 36,
+    "triangles": 24
+  },
+  "generators": [
+    {
+      "name": "r",
+      "index": 6,
+      "triangle_permutation_count": 24,
+      "oriented_edge_permutation_count": 36,
+      "mu_chain_image": [
+        {
+          "edge": "e29",
+          "coefficient": -1
+        },
+        {
+          "edge": "e34",
+          "coefficient": 1
+        }
+      ],
+      "lambda_chain_image": [
+        {
+          "edge": "e26",
+          "coefficient": 1
+        },
+        {
+          "edge": "e28",
+          "coefficient": -1
+        },
+        {
+          "edge": "e31",
+          "coefficient": 1
+        },
+        {
+          "edge": "e32",
+          "coefficient": -1
+        }
+      ],
+      "h1_matrix": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "s",
+      "index": 2,
+      "triangle_permutation_count": 24,
+      "oriented_edge_permutation_count": 36,
+      "mu_chain_image": [
+        {
+          "edge": "e08",
+          "coefficient": 1
+        },
+        {
+          "edge": "e18",
+          "coefficient": -1
+        }
+      ],
+      "lambda_chain_image": [
+        {
+          "edge": "e03",
+          "coefficient": -1
+        },
+        {
+          "edge": "e06",
+          "coefficient": 1
+        },
+        {
+          "edge": "e12",
+          "coefficient": 1
+        },
+        {
+          "edge": "e14",
+          "coefficient": -1
+        }
+      ],
+      "h1_matrix": [
+        [
+          -1,
+          0
+        ],
+        [
+          0,
+          -1
+        ]
+      ]
+    }
+  ],
+  "verifications": {
+    "edge_maps_bijective": true,
+    "triangle_maps_bijective": true,
+    "generators_preserve_surface_orientation": true,
+    "images_of_mu_and_lambda_are_integral_cycles": true,
+    "homology_matrices_verified_by_dual_cocycles": true
+  },
+  "interpretation": [
+    "The generator r acts trivially on H1 but moves the chosen chain representatives.",
+    "The generator s acts by -I on H1, reversing both homology classes simultaneously.",
+    "The displayed image chains are not asserted to equal plus or minus the original chains term-by-term; the homology action is established by evaluation against the integral dual cocycles."
+  ],
+  "limits": [
+    "The result is the induced simplicial action on the triangulated strand-cusp surface.",
+    "No ambient isotopy or hyperbolic-isometry realization is asserted.",
+    "The cycles mu_s and lambda_s remain combinatorial peripheral cycles and are not identified with named Wirtinger meridians."
+  ],
+  "verifier": "scripts/borromean_semisimplicial_cusp_chain_action.py",
+  "workflow_run": "https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49473234296"
+}

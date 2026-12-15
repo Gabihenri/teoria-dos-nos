@@ -456,3 +456,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa 227 — Cociclos meridianos na resolução de Fox e auditoria da construção de Massey — 15/12/2026](etapa-227-cociclos-meridianos-auditoria-massey-fox-2026-12-15.md) — explicita os cociclos meridianos e documenta a necessidade de uma diagonal celular antes de calcular produtos em cochains.
 
 - [Etapa 228 — Triangulação ideal explícita do exterior Borromeano — 15/12/2026](etapa-228-triangulacao-ideal-borromeanos-2026-12-15.md) — registra a triangulação de oito tetraedros e auditoria exata dos emparelhamentos; prepara a construção do núcleo compacto.
+
+- [Etapa 229 — Truncamento ideal e as três superfícies de cúspide — 15/12/2026](etapa-229-truncamento-cuspides-toros-borromeanos-2026-12-15.md) — constrói e audita as três superfícies de fronteira toroidais da triangulação ideal.

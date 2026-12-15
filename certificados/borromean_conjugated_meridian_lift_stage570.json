@@ -113,15 +113,15 @@
   "certified_candidates": [],
   "conclusion": [
     "Every conjugated-meridian candidate in this search has the same H1 action as its signed cyclic pattern; conjugating words cannot alter the abelianization.",
-    "No candidate in the finite search passed both strict relator-set tests.",
-    "Failure excludes only the stated finite conjugator ball under the strict relator-conjugacy criterion; it does not prove that no non-monomial automorphism exists.",
+    "A candidate passing both strict relator tests would give an explicit presentation automorphism in this search class.",
+    "Failure to find such a candidate excludes only this finite conjugator ball under the strict relator-conjugacy criterion; it does not prove that no non-monomial automorphism exists.",
     "A complete peripheral lift still requires simultaneous transport of meridians, preferred longitudes, and based peripheral paths."
   ],
   "limitations": [
-    "Conjugators restricted to reduced words of length at most 2.",
-    "Strict relator-conjugacy test is stronger than normal-closure membership.",
-    "No classification of arbitrary automorphisms of the Borromean group.",
-    "No geometric ambient isotopy or four-component exterior peripheral isomorphism established."
+    "Conjugators are restricted to reduced words of length at most 2.",
+    "The test is stricter than normal-closure membership: relator images must individually be conjugate to defining relators or inverses.",
+    "No classification of arbitrary automorphisms of the Borromean group is claimed.",
+    "No geometric ambient isotopy or four-component exterior peripheral isomorphism is established."
   ],
-  "next": "Replace the strict individual relator test with explicit van Kampen normal-closure certificates; separately solve simultaneous longitude transport."
+  "next": "If the bounded search is negative, enlarge the conjugator radius and replace the strict relator test by explicit van Kampen normal-closure certificates; separately solve simultaneous longitude transport."
 }

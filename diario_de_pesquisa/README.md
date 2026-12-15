@@ -83,6 +83,7 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa 118 — Naturalidade, parametrização e puncture especial em KWZ19 — 14/12/2026](etapa-118-naturality-parametrizacao-puncture-especial-kwz19-2026-12-14.md) — distingue puncture especial, parametrização por arcos, coordenadas de slope e gradings absolutos.
 - [Etapa 119 — Auditoria da marcação do extremo distinguido no kht++ — 14/12/2026](etapa-119-auditoria-marcacao-extremo-distinguido-khtpp-2026-12-14.md) — demonstra o limite dos dados codificados e separa inversão forte de puncture especial.
 - [Etapa 120 — As duas inversões fortes do figure-eight e a ambiguidade por mirror — 14/12/2026](etapa-120-duas-inversoes-fortes-figure-eight-e-ambiguidade-mirror-2026-12-14.md) — documenta a ambiguidade das inversões e seu efeito (s\mapsto -s), sem confundi-la com a rotação de §7.8.
+- [Etapa 121 — KWZ21b: duas inversões do figure-eight, gradings e extremo distinguido — 14/12/2026](etapa-121-kwz21b-duas-inversoes-figure-eight-gradings-e-extremo-distinguido-2026-12-14.md) — confronta tabela não graduada, invariantes absolutos e escolha independente do extremo distinguido.
 - [Estabilidade local C1 de arcos próprios — 14/12/2026](estabilidade-C1-arcos-2026-12-14.md)
 - [Raio geométrico explícito de estabilidade — 14/12/2026](raio-geometrico-estabilidade-2026-12-14.md)
 - [Auditoria: reach, thickness e estabilidade de arcos — 14/12/2026](auditoria-reach-thickness-arcos-2026-12-14.md)

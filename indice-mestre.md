@@ -414,3 +414,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 - [Etapa 230 — Núcleo compacto: truncamento tridimensional da triangulação ideal — 15/12/2026](diario_de_pesquisa/etapa-230-nucleo-compacto-truncamento-tridimensional-2026-12-15.md) — conta as órbitas combinatórias das células truncadas; a regularidade das incidências foi corrigida e delimitada na Etapa 231.
 
 - [Etapa 231 — Auditoria das incidências e obstrução à subdivisão simplicial ingênua — 15/12/2026](diario_de_pesquisa/etapa-231-auditoria-incidencias-obstrucao-subdivisao-2026-12-15.md) — detecta oito ocorrências de arestas com extremos identificados e oito hexágonos com incidências repetidas; impede tratar o quociente como CW regular sem subdivisão adicional.
+
+- [Etapa 232 — Subdivisão baricêntrica por flags e complexo semissimplicial — 15/12/2026](diario_de_pesquisa/etapa-232-subdivisao-flags-complexo-semissimplicial-2026-12-15.md) — constrói o conjunto semissimplicial do núcleo compacto; verifica identidades de face, ∂²=0, fronteira (96,288,192) e números de Betti (1,3,2,0) sobre F₂, F₃ e F₁₀₀₀₀₀₃. Homologia integral e produtos cup/Massey permanecem pendentes.

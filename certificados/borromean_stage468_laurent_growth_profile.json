@@ -1,5 +1,76 @@
 {
   "stage": 468,
-  "status": "pending_workflow_execution",
+  "status": "layerwise_sparse_laurent_profiles_and_prefix_checks_passed",
+  "definition": {
+    "support": "number of nonzero Laurent coefficients",
+    "coefficient_size": "bit_length of exact integer coefficient",
+    "state_merge": "a transition contributes to a connectivity key already reached in the same layer",
+    "exact_term_cancellation": "an incoming coefficient exactly cancels an existing coefficient at the same Laurent exponent"
+  },
+  "cases": [
+    {
+      "strands": 2,
+      "crossings": 40,
+      "pattern": "positive",
+      "max_live_states": 2,
+      "max_support_per_state": 40,
+      "final_max_coefficient_bits": 1,
+      "total_state_merges": 78,
+      "total_exact_term_cancellations": 0
+    },
+    {
+      "strands": 2,
+      "crossings": 40,
+      "pattern": "alternating",
+      "max_live_states": 2,
+      "max_support_per_state": 1,
+      "final_max_coefficient_bits": 1,
+      "total_state_merges": 40,
+      "total_exact_term_cancellations": 40
+    },
+    {
+      "strands": 3,
+      "crossings": 32,
+      "pattern": "positive",
+      "max_live_states": 5,
+      "max_support_per_state": 11,
+      "final_max_coefficient_bits": 1,
+      "total_state_merges": 148,
+      "total_exact_term_cancellations": 235
+    },
+    {
+      "strands": 3,
+      "crossings": 32,
+      "pattern": "block3",
+      "max_live_states": 5,
+      "max_support_per_state": 1,
+      "final_max_coefficient_bits": 1,
+      "total_state_merges": 70,
+      "total_exact_term_cancellations": 55
+    },
+    {
+      "strands": 4,
+      "crossings": 20,
+      "pattern": "alternating",
+      "max_live_states": 14,
+      "max_support_per_state": 7,
+      "final_max_coefficient_bits": 2,
+      "total_state_merges": 202,
+      "total_exact_term_cancellations": 148
+    }
+  ],
+  "checks": {
+    "five_profiles_completed": true,
+    "all_short_prefixes_match_sympy_frontier_dp": true,
+    "all_coefficients_are_exact_integers": true
+  },
+  "interpretation": [
+    "Connectivity state count and Laurent support are distinct complexity dimensions.",
+    "Alternating-sign cases show strong support collapse and exact cancellations in these selected families.",
+    "Positive 2-strand words retain wider Laurent support than the tested alternating-sign 2-strand words.",
+    "These deterministic examples do not establish worst-case growth bounds."
+  ],
+  "initial_workflow_run": "https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49543851542",
+  "detailed_layer_profile_export": "pending rerun",
   "verifier": "scripts/borromean_stage468_laurent_growth_profile.py"
 }

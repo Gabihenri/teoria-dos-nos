@@ -22,7 +22,9 @@ Em cada caso, substituímos as imagens nos três relatores de Wirtinger e compar
 
 ## Resultado
 
-As três ações preservam bijetivamente o conjunto dos três relatores, até conjugação cíclica e inversão. Portanto, são automorfismos explícitos da apresentação de Wirtinger.
+As três ações preservam bijetivamente o conjunto dos três relatores, até conjugação cíclica e inversão. Portanto, são automorfismos explícitos da apresentação de Wirtinger. A CI executou o verificador e o passo matemático terminou com sucesso: 3/3 ações preservam os relatores e 3/3 inversas foram verificadas.
+
+A primeira execução falhou somente no passo adicional de publicação automática do certificado, porque o mesmo certificado já havia sido publicado diretamente e o push concorrente foi rejeitado como non-fast-forward. O workflow foi corrigido para ser estritamente de verificação, sem tentar escrever no repositório. A nova execução ainda não foi retornada pela API no momento do registro.
 
 A longitude preferencial registrada para o primeiro rótulo é transportada para as palavras:
 \[

@@ -1,5 +1,6 @@
-- [Etapa 521 — cirurgia de Dehn e inclinação da fibra do trevo](diario_de_pesquisa/etapa-521-cirurgia-dehn-trevo-2026-12-15.md) — inclinação da fibra (6,1) e multiplicidade |p−6q|; CI pendente.
-- [Etapa 520 — injetividade do subgrupo periférico do trevo](diario_de_pesquisa/etapa-520-injetividade-fronteira-trevo-2026-12-15.md) — demonstração por formas normais em C₂*C₃; CI ainda não confirmada.
+- [Etapa 522 — base orbifold após preenchimento do exterior do trevo](diario_de_pesquisa/etapa-522-base-orbifold-preenchimento-trevo-2026-12-15.md) — classificação esférica, euclidiana ou hiperbólica conforme Δ; CI pendente.
+- [Etapa 521 — cirurgia de Dehn e inclinação da fibra do trevo](diario_de_pesquisa/etapa-521-cirurgia-dehn-trevo-2026-12-15.md) — inclinação (6,1), multiplicidade |p−6q|; CI pendente.
+- [Etapa 520 — injetividade do subgrupo periférico do trevo](diario_de_pesquisa/etapa-520-injetividade-fronteira-trevo-2026-12-15.md) — demonstração por formas normais em C₂*C₃; CI pendente.
 - [Etapa 519 — meridiano e longitude do nó trevo](diario_de_pesquisa/etapa-519-meridiano-longitude-trevo-2026-12-15.md) — CI aprovada (run 49609128001).
 - [Etapa 518 — fibragem de Seifert do complemento do trevo](diario_de_pesquisa/etapa-518-fibragem-seifert-trevo-2026-12-15.md) — ação ponderada de S¹, fibra regular h e base orbifold D²(2,3); CI aprovada (run 49608966115).
 - [Etapa 517 — centro do grupo do trevo](diario_de_pesquisa/etapa-517-centro-grupo-trevo-2026-12-15.md) — demonstração de Z(G)=⟨z⟩ e quociente C₂*C₃; CI aprovada (run 49608467120).

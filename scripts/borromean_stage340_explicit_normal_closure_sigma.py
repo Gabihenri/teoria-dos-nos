@@ -114,7 +114,6 @@ def main():
     z = sub(inv(C), psi)
     sigma_B_cert = mul(z, A, inv(z))
 
-    actual_sigma_A = sub(sub(A, sigma), {}) if False else None
     # Compute sigma on A,B in the semisimplicial free group.
     actual_sigma_A = sub(A, sigma)
     actual_sigma_B = sub(B, sigma)

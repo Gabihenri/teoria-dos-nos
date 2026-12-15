@@ -56,28 +56,42 @@ def one_step_rewrites(strands, word):
                   key=lambda w: (len(w), w))
 
 
-def profile_best(strands, base, conjugator, base_polynomial):
-    """Profile every cyclic cut, reusing the shared base polynomial and cut zero."""
+def cyclic_key(word):
+    """Canonical representative of a cyclic word, used only as an exact cache key."""
+    word = tuple(word)
+    return min(word[i:] + word[:i] for i in range(len(word)))
+
+
+def profile_best(strands, base, conjugator, base_polynomial, cyclic_cache):
+    """Reuse the complete cut-profile set for words in the same cyclic class."""
     conjugate = tuple(conjugator) + base + inverse(tuple(conjugator))
-    polynomial, first_layers = run_profile(strands, conjugate)
-    assert sp.expand(sparse_to_sympy(polynomial) - sparse_to_sympy(base_polynomial)) == 0
+    key = (strands, cyclic_key(conjugate))
+    evaluations = 0
+    if key not in cyclic_cache:
+        profile_by_rotation = {}
+        canonical = key[1]
+        for shift in range(len(canonical)):
+            rotated = canonical[shift:] + canonical[:shift]
+            polynomial, layers = run_profile(strands, rotated)
+            if shift == 0:
+                assert sp.expand(sparse_to_sympy(polynomial) - sparse_to_sympy(base_polynomial)) == 0
+            profile_by_rotation[rotated] = list(objective(layers))
+            evaluations += 1
+        cyclic_cache[key] = profile_by_rotation
+    profile_by_rotation = cyclic_cache[key]
     best = None
     for shift in range(len(conjugate)):
-        if shift == 0:
-            layers = first_layers
-        else:
-            rotated = conjugate[shift:] + conjugate[:shift]
-            _, layers = run_profile(strands, rotated)
+        rotated = conjugate[shift:] + conjugate[:shift]
         candidate = {
             "conjugator": [[g, s] for g, s in conjugator],
             "cyclic_shift": shift,
             "word_length": len(conjugate),
-            "objective": list(objective(layers))
+            "objective": profile_by_rotation[rotated]
         }
         if best is None or candidate_key(candidate) < candidate_key(best):
             best = candidate
-    # Exactly one profile is computed per cyclic cut; the base polynomial is shared.
-    return best, len(conjugate), len(conjugate)
+    # The candidate's cuts are still all compared; only exact duplicate cyclic classes skip DP.
+    return best, len(conjugate), evaluations
 
 
 def canonical_conjugators(strands, maximum=4):
@@ -105,8 +119,14 @@ def main():
         examples = []
         base_polynomial, _ = run_profile(strands, base)
         profile_evaluations = 1
+        cyclic_cache = {}
+        cache_hits = 0
+        cache_misses = 0
         for canonical in representatives:
-            canonical_best, _, evaluations = profile_best(strands, base, canonical, base_polynomial)
+            before = len(cyclic_cache)
+            canonical_best, _, evaluations = profile_best(strands, base, canonical, base_polynomial, cyclic_cache)
+            cache_misses += len(cyclic_cache) - before
+            cache_hits += int(len(cyclic_cache) == before)
             profile_evaluations += evaluations
             if canonical_global is None or candidate_key(canonical_best) < candidate_key(canonical_global):
                 canonical_global = canonical_best
@@ -114,7 +134,10 @@ def main():
             rewrites = one_step_rewrites(strands, canonical)
             total_rewrites += len(rewrites)
             for alternate in rewrites:
-                alt_best, word_length, evaluations = profile_best(strands, base, alternate, base_polynomial)
+                before = len(cyclic_cache)
+                alt_best, word_length, evaluations = profile_best(strands, base, alternate, base_polynomial, cyclic_cache)
+                cache_misses += len(cyclic_cache) - before
+                cache_hits += int(len(cyclic_cache) == before)
                 profile_evaluations += evaluations
                 total_rewrite_cuts += word_length
                 if candidate_key(alt_best) < candidate_key(element_best):
@@ -137,6 +160,9 @@ def main():
             "one_step_equivalent_rewrites_generated": total_rewrites,
             "one_step_rewrite_cuts_tested": total_rewrite_cuts,
             "run_profile_evaluations_including_one_shared_base": profile_evaluations,
+            "cyclic_profile_cache_entries": len(cyclic_cache),
+            "cyclic_profile_cache_hits": cache_hits,
+            "cyclic_profile_cache_misses": cache_misses,
             "elements_improved_by_one_step_rewrite": elements_improved,
             "fraction_of_elements_improved": elements_improved / len(representatives),
             "examples_of_improvements": examples,
@@ -148,7 +174,7 @@ def main():
     payload = {
         "stage": 480,
         "status": "one_step_braid_relation_rewrite_comparison_passed",
-        "method": "For each shortlex representative of a braid element in the length-four ball, generate all one-step far-commutation and positive/negative Yang-Baxter rewrites, plus one adjacent inverse-pair insertion at any gap. Retain only exact same-element rewrites under the faithful Artin action; compare all cyclic cuts and verify the closure bracket exactly.",
+        "method": "For each shortlex representative of a braid element in the length-four ball, generate all one-step far-commutation and positive/negative Yang-Baxter rewrites, plus one adjacent inverse-pair insertion at any gap. Retain only exact same-element rewrites under the faithful Artin action; compare all cyclic cuts and verify the closure bracket exactly. Cache complete cut-profile sets by the lexicographically canonical cyclic rotation, so cyclically equivalent words reuse exact DP results.",
         "rewrite_families": [
             "far commutation of adjacent generators whose indices differ by more than one, with arbitrary signs",
             "positive Yang-Baxter relation sigma_i sigma_(i+1) sigma_i = sigma_(i+1) sigma_i sigma_(i+1)",
@@ -167,7 +193,8 @@ def main():
             "This is a one-step local rewrite neighborhood of the chosen shortlex representatives, not the full set of words representing a braid element.",
             "Only far commutations, pure-sign Yang-Baxter triples, and one adjacent inverse-pair insertion are included.",
             "No iterated rewrite closure, braid conjugacy search, or Markov stabilization/destabilization is performed.",
-            "A failure to find an improvement in this finite neighborhood does not prove global optimality of the canonical spelling."
+            "A failure to find an improvement in this finite neighborhood does not prove global optimality of the canonical spelling.",
+            "The cache is exact and keyed by the complete cyclic word; it does not identify non-cyclically-equivalent braids or alter the finite search neighborhood."
         ],
         "source_certificates": [
             "certificados/borromean_stage477_artin_action_deduplication.json",

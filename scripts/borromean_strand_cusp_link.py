@@ -9,7 +9,7 @@ It deliberately does not assign the geometric labels r, r', p, x, y from
 Figures 2.1(c) and 2.3(b), nor does it claim to identify peripheral cycles.
 """
 import re
-from collections import defaultdict
+from collections import Counter, defaultdict
 
 FACES = ("012", "013", "023", "123")
 ROWS = (
@@ -114,10 +114,26 @@ def main():
 
     assert len(side_pairings) == 72
 
+    link_edges = Counter()
+    for corners in triangles.values():
+        values = list(corners.values())
+        for i in range(3):
+            edge = tuple(sorted((values[(i + 1) % 3], values[(i + 2) % 3])))
+            link_edges[edge] += 1
+    vertex_valence = Counter()
+    for (left, right), multiplicity in link_edges.items():
+        vertex_valence[left] += multiplicity
+        vertex_valence[right] += multiplicity
+    assert vertex_valence == Counter({0: 12, 1: 12, 2: 32, 3: 16, 4: 32, 5: 16, 6: 12, 7: 12})
+    valence_profile = sorted(vertex_valence.values())
+    assert valence_profile == [12, 12, 12, 12, 16, 16, 32, 32]
+
     print("Strand-cusp link triangles: 24 — PASS")
     print("Ideal edge classes: 8 — PASS")
     print("Directed triangle sides: 72; paired link edges: 36")
     print("All side pairings reciprocal: PASS")
+    print("Link-vertex valences by edge class:", dict(sorted(vertex_valence.items())))
+    print("Valence profile:", valence_profile, "— PASS")
     print("Triangle table (t,v): opposite local vertex -> ideal edge class")
     for key in sorted(triangles):
         print(key, triangles[key])

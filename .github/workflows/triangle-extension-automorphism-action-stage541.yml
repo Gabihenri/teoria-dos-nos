@@ -1,0 +1,23 @@
+name: Triangle Extension Automorphism Action Stage 541
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/triangle_extension_automorphism_action_stage541.py"
+      - ".github/workflows/triangle-extension-automorphism-action-stage541.yml"
+      - "diario_de_pesquisa/etapa-541-acao-automorfismos-cohomologia-2026-12-15.md"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify extension class arithmetic
+        run: python scripts/triangle_extension_automorphism_action_stage541.py

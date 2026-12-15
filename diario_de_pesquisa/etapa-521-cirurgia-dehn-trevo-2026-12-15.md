@@ -85,3 +85,12 @@ Referências preliminares; edição, páginas e convenções devem ser conferida
 ## Homologação
 
 Aguardar CI.
+
+
+## Nota de convenção acrescentada pela Etapa 557
+
+A fórmula \(\Delta=|p-6q|\) usa a convenção do projeto \(p\mu+q\lambda\). Na notação de Moser, o meridiano é \(M\), a longitude é \(L\), e a inclinação de preenchimento é \(p_M L-q_M M\). Portanto, \(p_M=q\), \(q_M=-p\), e o parâmetro de Moser \(|6p_M+q_M|\) coincide com \(|p-6q|\). O trevo é denotado \(K(3,2)\) no artigo de Moser, que exige \(r>s>0\); a notação \(T(2,3)\) usada no restante do estudo tem o mesmo produto \(rs=6\).
+
+A inclinação meridional \((p,q)=(1,0)\) corresponde a \(p_M=0\), fora da hipótese de cirurgia elementar \(p_M\ne0\) usada por Moser. Esse preenchimento deve ser tratado diretamente como o preenchimento que recompõe \(S^3\), não como aplicação literal do teorema de cirurgia não meridional. Além disso, o meridiano cruza a fibra \((6,1)\) uma vez, pois \(|\det((1,0),(6,1))|=1\); foi corrigido um comentário contraditório no script da Etapa 521.
+
+Para \(\Delta>0\), a relação entre a ordem finita da homologia e o número racional de Euler é \(|H_1|=6\Delta|e|\), quando \(H_1\) é finito. No caso longitudinal \((0,1)\), \(H_1\cong\mathbb Z\) e \(e=0\); a fórmula de ordem finita não deve ser usada como se \(|H_1|\) fosse um inteiro positivo. A tabela de geometrias da Etapa 524 é compatível com Ni–Zhang: o tipo geométrico exige conjuntamente \(\chi_{orb}\) e \(e\), não apenas a geometria da base.

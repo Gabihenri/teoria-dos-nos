@@ -1,4 +1,4 @@
-- [Etapa 545 — torção em coordenadas de Smith: caso Δ=9 — 15/12/2026](etapa-545-torcao-coordenadas-smith-delta9-2026-12-15.md) — cálculo exato da componente torsional e separação de órbitas por sinal; CI pendente.
+- [Etapa 545 — torção em coordenadas de Smith: caso Δ=9 — 15/12/2026](etapa-545-torcao-coordenadas-smith-delta9-2026-12-15.md) — cálculo exato da componente torsional e separação de órbitas por sinal; CI aprovada.
 - [Etapa 544 — coordenada livre das extensões Seifert — 15/12/2026](etapa-544-coordenada-livre-extensoes-seifert-2026-12-15.md) — extrai a componente livre da classe cirúrgica; CI aprovada.
 - [Etapa 543 — centro característico e recuperação do quociente — 15/12/2026](etapa-543-centro-caracteristico-quociente-2026-12-15.md) — centro total é a fibra central; quociente recupera a assinatura triangular; CI aprovada.
 - [Etapa 542 — matriz integral da reflexão no cokernel — 15/12/2026](etapa-542-reflexao-cokernel-extensoes-2026-12-15.md) — ação explícita da reflexão, incluindo componente livre e torsional; CI aprovada.

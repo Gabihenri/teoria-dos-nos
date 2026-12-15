@@ -31,11 +31,11 @@ R=\begin{pmatrix}
 \end{pmatrix}.
 \]
 
-O menor formado pelas linhas 1, 2, 3 e pelas três primeiras colunas tem determinante (+1). Para a cúspide 1, as faces são ((0,0),(1,0),(2,0)); para a cúspide 3, ((4,0),(5,0),(6,0)). As duas cordas livres são 4 e 5.
+O menor formado pelas linhas 1, 2, 3 e pelas três primeiras colunas tem determinante +1. Para a cúspide 1, as três faces pivotais são 0:0, 1:0 e 2:0; para a cúspide 3, 4:0, 5:0 e 6:0. As duas cordas livres são 4 e 5.
 
-Seja (C_e) o ciclo fundamental integral associado à corda (e), orientado pela convenção canônica do verificador. As bases explícitas são:
-- (h_1=C_4), com coeficientes de aresta ([(0,+1),(4,+1)]);
-- (h_2=C_5), com coeficientes de aresta ([(0,+1),(5,+1)]).
+Seja `C_e` o ciclo fundamental integral associado à corda `e`, orientado pela convenção canônica do verificador. As bases explícitas são:
+- `h_1 = C_4`, com coeficientes de aresta `[(0,+1),(4,+1)]`;
+- `h_2 = C_5`, com coeficientes de aresta `[(0,+1),(5,+1)]`.
 
 A tabela completa das órbitas de arestas, lados representantes e pareados e incidências de extremidade está no certificado JSON. O mesmo padrão de matriz e ciclos ocorre nas cúspides 1 e 3, mas com tetraedros diferentes.
 

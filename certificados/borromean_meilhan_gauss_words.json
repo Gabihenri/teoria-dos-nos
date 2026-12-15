@@ -1,0 +1,130 @@
+{
+  "stage": 288,
+  "date": "2026-12-15",
+  "status": "oriented_over_under_gauss_words_reconstructed",
+  "source": {
+    "author": "Jean-Baptiste Meilhan",
+    "title": "Linking number and Milnor invariants",
+    "identifier": "arXiv:1812.03319",
+    "location": "Example 3.6, printed page 4, diagram and Wirtinger presentation",
+    "url": "https://arxiv.org/pdf/1812.03319"
+  },
+  "convention": {
+    "traversal": "For each component, follow the directed under-arc transitions m_i -> n_i -> m_i.",
+    "event_types": {
+      "U": "encounter as underpassing strand",
+      "O": "encounter as overpassing strand"
+    },
+    "warning": "Conjugation exponents in Wirtinger relations are not oriented crossing writhe signs."
+  },
+  "gauss_words": {
+    "component_1": [
+      [
+        "C6",
+        "U"
+      ],
+      [
+        "C2",
+        "O"
+      ],
+      [
+        "C1",
+        "U"
+      ],
+      [
+        "C4",
+        "O"
+      ]
+    ],
+    "component_2": [
+      [
+        "C4",
+        "U"
+      ],
+      [
+        "C3",
+        "O"
+      ],
+      [
+        "C2",
+        "U"
+      ],
+      [
+        "C5",
+        "O"
+      ]
+    ],
+    "component_3": [
+      [
+        "C5",
+        "U"
+      ],
+      [
+        "C1",
+        "O"
+      ],
+      [
+        "C3",
+        "U"
+      ],
+      [
+        "C6",
+        "O"
+      ]
+    ]
+  },
+  "crossing_incidences": {
+    "C1": {
+      "under_component": 1,
+      "under_arc_transition": "m1 -> n1",
+      "over_component": 3,
+      "over_arc": "m3"
+    },
+    "C2": {
+      "under_component": 2,
+      "under_arc_transition": "m2 -> n2",
+      "over_component": 1,
+      "over_arc": "m1"
+    },
+    "C3": {
+      "under_component": 3,
+      "under_arc_transition": "m3 -> n3",
+      "over_component": 2,
+      "over_arc": "m2"
+    },
+    "C4": {
+      "under_component": 2,
+      "under_arc_transition": "n2 -> m2",
+      "over_component": 1,
+      "over_arc": "n1"
+    },
+    "C5": {
+      "under_component": 3,
+      "under_arc_transition": "n3 -> m3",
+      "over_component": 2,
+      "over_arc": "n2"
+    },
+    "C6": {
+      "under_component": 1,
+      "under_arc_transition": "n1 -> m1",
+      "over_component": 3,
+      "over_arc": "n3"
+    }
+  },
+  "checks": {
+    "crossing_count": 6,
+    "component_count": 3,
+    "total_encounters": 12,
+    "each_crossing_occurs_twice": true,
+    "each_crossing_once_under_once_over": true,
+    "four_encounters_per_component": true
+  },
+  "limitations": [
+    "The Gauss words encode cyclic order and over/under data derived from the labeled Wirtinger arcs.",
+    "No oriented writhe sign is assigned to any crossing.",
+    "No independent planar rotation system or ambient isotopy to the Ibarra-Mathews-Purcell diagram is certified.",
+    "The correspondence between m_i and the knot-strand cusp remains unresolved."
+  ],
+  "verifier": "scripts/borromean_meilhan_gauss_word.py",
+  "workflow_run": "pending"
+}

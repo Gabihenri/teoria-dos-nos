@@ -14,7 +14,7 @@
     "Only one certified global meridian cocycle (the strand-cusp class) is used.",
     "This computes its self cup product, not mixed products of three independently identified meridian classes.",
     "The calculation does not construct the defining system or the triple Massey representative.",
-    "The correspondence of the strand cusp to a named component m1, m2, or m3 remains unresolved.",
+    "At Stage 505 the named component was unresolved; Stage 433 later identifies the strand cusp boundary as the homology line -m1, while its fully oriented based peripheral marking remains open.",
     "A rational primitive, if the canonical free-parameter choice is nonintegral, is not by itself an integral defining cochain."
   ],
   "model": {

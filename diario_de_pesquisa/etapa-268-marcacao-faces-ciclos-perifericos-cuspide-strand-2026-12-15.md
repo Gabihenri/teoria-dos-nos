@@ -6,7 +6,7 @@ Foi reaberta a versão integral do artigo de Ibarra, Mathews e Purcell, *On Geom
 
 Fonte: https://www.danielmathews.info/wp-content/uploads/2026/01/DoubleTwistTriang.pdf
 
-A Tabela 2.2 relaciona os tetraedros `t=0,…,7` aos rótulos `Δ_i^j`; a Figura 2.3(B) mostra as 24 regiões triangulares, com três ocorrências de cada rótulo, e indica `μ` verticalmente para cima e `λ` horizontalmente para a direita. A última linha da Tabela 2.2 imprime novamente (Delta_4^1) para (t=7), mas a figura identifica essa região como (Delta_4^2), conforme a correção cruzada já documentada na Etapa 248.
+A Tabela 2.2 relaciona os tetraedros `t=0,…,7` aos rótulos `Δ_i^j`; a Figura 2.3(B) mostra as 24 regiões triangulares, com três ocorrências de cada rótulo, e indica `μ` verticalmente para cima e `λ` horizontalmente para a direita. A última linha da Tabela 2.2 imprime novamente `Δ₄¹` para `t=7`, mas a figura identifica essa região como `Δ₄²`, conforme a correção cruzada já documentada na Etapa 248.
 
 ## 2. Verificação da correspondência da Etapa 267
 
@@ -59,9 +59,7 @@ Cada um dos oito rótulos `Δ_i^j` aparece exatamente três vezes, conforme a fi
 ## 4. Caminho meridiano `μ`
 
 A seta `μ` percorre a lateral esquerda do retângulo de baixo para cima. Com a identificação dos vértices da Etapa 267:
-[
-P_{2,0}=V_0,qquad P_{1,0}=V_4,qquad P_{0,0}=V_0.
-]
+`P₂,₀ = V₀`, `P₁,₀ = V₄`, `P₀,₀ = V₀`.
 
 Portanto, o caminho orientado é:
 [
@@ -77,10 +75,7 @@ Na tabela da Etapa 261, esses lados são pareados, respectivamente, com os lados
 ## 5. Caminho longitudinal `λ`
 
 A seta `λ` percorre a base do retângulo da esquerda para a direita. As classes dos pontos inferiores são:
-[
-(P_{2,0},P_{2,1},P_{2,2},P_{2,3},P_{2,4})
-=(V_0,V_1,V_5,V_3,V_0).
-]
+`(P₂,₀, P₂,₁, P₂,₂, P₂,₃, P₂,₄) = (V₀, V₁, V₅, V₃, V₀)`.
 
 Assim:
 [
@@ -100,9 +95,7 @@ Os vizinhos correspondentes, segundo a Etapa 261, são (T_{0,1}), (T_{1,3}), (T_
 No desenvolvimento retangular, os representantes de `μ` e `λ` encontram-se apenas no canto inferior esquerdo. Depois da colagem, esse canto é (V_0). O retângulo é um domínio fundamental do toro, e os dois lados adjacentes representam as direções primitivas vertical e horizontal.
 
 Consequentemente, os ciclos têm número de interseção algébrico de valor absoluto um:
-[
-|\langle\mu,\lambda\rangle|=1.
-]
+`|⟨μ, λ⟩| = 1`.
 O sinal depende da convenção de orientação escolhida para a superfície da cúspide. Com a orientação planar usual (horizontal para a direita, vertical para cima), a ordem ((\lambda,\mu)) tem sinal positivo e a ordem ((\mu,\lambda)), negativo.
 
 Isso confirma que os caminhos representam uma base integral de (H_1(T^2;\mathbb Z)), com a convenção de orientação indicada. A etapa ainda não identifica automaticamente esses ciclos com cociclos de Fox; para isso é necessário aplicar a restrição cochain (i^\#) ao modelo semissimplicial e comparar as avaliações.

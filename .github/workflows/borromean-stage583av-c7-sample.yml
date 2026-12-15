@@ -1,0 +1,32 @@
+name: Borromean Stage 583-AV Seven-Cell Feasibility Sample
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage583av_c7_sample.cpp"
+      - "scripts/borromean_stage583av_finalize.py"
+      - ".github/workflows/borromean-stage583av-c7-sample.yml"
+      - "stage583ae_targets.txt"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  sample:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Compile C7 feasibility sample
+        run: g++ -O3 -std=c++17 -Wall -Wextra -pedantic scripts/borromean_stage583av_c7_sample.cpp -o /tmp/stage583av
+      - name: Build full D2 index and sample C7
+        run: /tmp/stage583av < stage583ae_targets.txt > stage583av_results.txt
+      - name: Validate sample and positive control
+        run: python scripts/borromean_stage583av_finalize.py
+      - name: Upload sample certificate
+        uses: actions/upload-artifact@v4
+        with:
+          name: borromean-stage583av-c7-feasibility
+          path: certificados/borromean_stage583av_c7_sample.json
+          if-no-files-found: error

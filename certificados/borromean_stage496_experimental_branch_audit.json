@@ -1,0 +1,114 @@
+{
+  "checks": {
+    "candidate_has_all_pairwise_linking_numbers_zero": true,
+    "candidate_has_three_components": true,
+    "dp_width_not_called_topological_invariant": true,
+    "shard_coverage_not_overstated": true
+  },
+  "finite_presentation_results": {
+    "scope": "bounded neighborhoods of one four-strand base word; not a global lower bound over all Markov-equivalent presentations",
+    "stage489": {
+      "bfs_depth": 2,
+      "max_intermediate_length": 18,
+      "peak_live_states": 14,
+      "words_including_root": 454
+    },
+    "stage490": {
+      "all_peaks": 14,
+      "bfs_depth": 4,
+      "cyclic_cuts": 301612,
+      "max_intermediate_length": 18,
+      "words_including_root": 16827
+    }
+  },
+  "independent_shard_coverage": {
+    "coverage": "2 of 64 shards have independent audit artifacts; not a complete 64-shard audit",
+    "stage487": {
+      "ci_run": 49582020030,
+      "conclusion": "success",
+      "shard_count": 64,
+      "shard_index": 0
+    },
+    "stage488": {
+      "ci_run": 49583713227,
+      "conclusion": "success",
+      "shard_count": 64,
+      "shard_index": 1
+    }
+  },
+  "limitations": [
+    "Two independently audited shards do not certify all 64 shards.",
+    "Bounded Artin-rewrite searches do not establish global minimality.",
+    "Catalan state-space saturation concerns the chosen frontier algorithm.",
+    "Three components and vanishing pairwise linking numbers do not alone identify the Borromean rings.",
+    "No originality, priority, or novelty claim is made; bibliography remains preliminary."
+  ],
+  "recovered_branch": {
+    "head": "5cca827a034c9411b5e95ae67c4787e4c66a79de",
+    "history_contains_stages": [
+      487,
+      488,
+      489,
+      490,
+      491,
+      492,
+      493,
+      494,
+      495
+    ],
+    "main_was_not_advanced_by_this_branch": true,
+    "name": "stage486-four-strand-depth-two-pilot"
+  },
+  "stage": 496,
+  "stage494": {
+    "base_closure_components": 2,
+    "base_word_strands": 4,
+    "cyclic_cut_peak": 42,
+    "positive_and_negative_markov_factors_verified": true,
+    "scope": "exact bracket identities and DP width for this two-component closure only"
+  },
+  "status": "experimental_branch_recovered_and_scope_audited",
+  "temperley_lieb_results": {
+    "scope": "connectivity-state reachability; not a claim that all Laurent coefficients are nonzero or that 14/42 is a topological invariant",
+    "stage491": {
+      "Catalan_states": 14,
+      "claim": "all 14 connectivity states are necessary for the full four-strand planar bracket frontier",
+      "strands": 4
+    },
+    "stage493": {
+      "Catalan_states": 42,
+      "first_depth_reaching_all_states": 10,
+      "minimal_generator_index_patterns": 768,
+      "strands": 5
+    }
+  },
+  "three_strand_candidate": {
+    "component_count": 3,
+    "component_cycles": [
+      [
+        0
+      ],
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ],
+    "crossings": 6,
+    "pairwise_linking_numbers": {
+      "0-1": 0,
+      "0-2": 0,
+      "1-2": 0
+    },
+    "permutation": [
+      0,
+      1,
+      2
+    ],
+    "status": "candidate_consistent_with_basic_Borromean_obstructions; full link-type identification still requires diagram/isotopy or a nonzero triple Milnor invariant",
+    "strands": 3,
+    "word": "(sigma_1 sigma_2^-1)^3"
+  },
+  "verifier": "scripts/borromean_stage496_experimental_branch_audit.py"
+}

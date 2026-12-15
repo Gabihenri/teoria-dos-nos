@@ -8,7 +8,7 @@ Stage 329 Nielsen map, and compare each boundary inclusion image line with
 the three meridian lines. No geometric isotopy is inferred.
 """
 from collections import defaultdict
-from math import lcm
+import importlib.util
 import json
 from pathlib import Path
 import sympy as sp
@@ -63,6 +63,12 @@ def based_generator_chain(name,pi1,edge_by_repr,parent):
     return {e:c for e,c in chain.items() if c}
 
 def main():
+    if not PI1.exists():
+        pi1_script=ROOT/"scripts/borromean_semisimplicial_pi1.py"
+        spec=importlib.util.spec_from_file_location("semisimplicial_pi1",pi1_script)
+        module=importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(module)
+        module.main()
     pi1=json.loads(PI1.read_text())
     wcert=json.loads(STAGE329.read_text())
     c431=json.loads(STAGE431.read_text())

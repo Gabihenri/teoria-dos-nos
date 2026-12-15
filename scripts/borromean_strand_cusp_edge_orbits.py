@@ -107,3 +107,65 @@ print("mu_s =", mu, "; boundary =", boundary(mu))
 print("lambda_s =", lam, "; boundary =", boundary(lam))
 for i, orbit in enumerate(orbits,1):
     print(f"e{i:02d}: {orbit}; endpoints={ends(orbit[0])}")
+
+# ---- Integral 1-cocycles dual to the peripheral cycles -----------------
+# Face orientation signs are propagated so adjacent oriented triangles
+# induce opposite orientations on their common edge.
+def face_edge_dir(tv, w):
+    local = labels(tv)
+    k = local.index(w)
+    ordered = list(V[tv])
+    remaining = [ordered[i] for i in range(3) if i != k]
+    direction = 1 if remaining[0] < remaining[1] else -1
+    return ((-1) ** k) * direction
+
+face_sign = {}
+for root in sorted(V):
+    if root in face_sign:
+        continue
+    face_sign[root] = 1
+    stack = [root]
+    while stack:
+        face = stack.pop()
+        for w, neighbor, nw in A[face]:
+            relation = -face_edge_dir(face, w) * face_edge_dir(neighbor, nw)
+            required = face_sign[face] * relation
+            if neighbor in face_sign:
+                assert face_sign[neighbor] == required
+            else:
+                face_sign[neighbor] = required
+                stack.append(neighbor)
+
+# Values are listed in edge order e01,...,e36, evaluated on the
+# canonical orientation from the lower to the higher global vertex.
+u_mu = [0] * 36
+for i in (1,2,4,5,8,9,11,13,27,29):
+    u_mu[i-1] = -1
+u_lambda = [0] * 36
+for i, value in {2:1,3:1,10:-1,22:-1,26:1}.items():
+    u_lambda[i-1] = value
+
+# Verify the cocycle equation on every oriented triangle:
+# sum of cochain values on its oriented boundary is zero.
+def face_coboundary(tv, cochain):
+    total = 0
+    for w in labels(tv):
+        side = (tv, w)
+        total += face_sign[tv] * face_edge_dir(tv, w) * cochain[eid[side]]
+    return total
+
+assert all(face_coboundary(tv, u_mu) == 0 for tv in V)
+assert all(face_coboundary(tv, u_lambda) == 0 for tv in V)
+
+def evaluate(cochain, chain):
+    return sum(cochain[int(edge[1:])-1] * coeff
+               for edge, coeff in chain.items())
+
+assert evaluate(u_mu, mu) == 1
+assert evaluate(u_mu, lam) == 0
+assert evaluate(u_lambda, mu) == 0
+assert evaluate(u_lambda, lam) == 1
+
+print("u_mu nonzero:", [(f"e{i+1:02}",x) for i,x in enumerate(u_mu) if x])
+print("u_lambda nonzero:", [(f"e{i+1:02}",x) for i,x in enumerate(u_lambda) if x])
+print("period matrix on (mu_s, lambda_s): [[1,0],[0,1]]")

@@ -1,0 +1,40 @@
+name: Borromean Simultaneous Based Peripheral Lift Stage 575
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage575_simultaneous_based_peripheral_lift.py"
+      - ".github/workflows/borromean-stage575-simultaneous-based-peripheral-lift.yml"
+      - "certificados/borromean_stage575_simultaneous_based_peripheral_lift.json"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Recompute radius-two simultaneous peripheral lift
+        run: python scripts/borromean_stage575_simultaneous_based_peripheral_lift.py
+      - name: Validate certificate
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          c=json.loads(Path("certificados/borromean_stage575_simultaneous_based_peripheral_lift.json").read_text())
+          assert c["stage"]==575
+          s=c["summary"]
+          assert s["candidate_maps_tested"]==151959
+          assert s["maps_passing_all_three_simultaneous_based_peripheral_pairs"] <= s["maps_passing_forward_and_inverse_relator_tests"]
+          assert s["certified_isomorphism_and_peripheral_lifts"]==len(c["certified_candidates"])
+          assert not s["full_normal_closure_decided"]
+          assert sum(x["maps_tested"] for x in c["per_sign_pattern"])==151959
+          assert c["search"]["generator_conjugator_radius"]==2
+          print("Stage 575 radius-two simultaneous based peripheral lift: PASS")
+          PY
+          git diff --exit-code -- certificados/borromean_stage575_simultaneous_based_peripheral_lift.json

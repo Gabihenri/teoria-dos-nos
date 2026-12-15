@@ -1,5 +1,6 @@
 # Diário de pesquisa
 
+- [Etapa 472 — otimizador do ponto de corte cíclico](diario_de_pesquisa/etapa-472-otimizador-ponto-corte-ciclico-2026-12-16.md) — minimiza o pico de suporte Laurent entre rotações da palavra sem alterar o colchete do fecho.
 - [Etapa 471 — conjugação cíclica e sensibilidade do perfil de fronteira](diario_de_pesquisa/etapa-471-conjugacao-ciclica-perfis-fronteira-2026-12-16.md) — testa invariância do colchete e dependência do custo em relação ao ponto de corte da palavra.
 - [Etapa 470 — busca por mutação de palavras adversariais](diario_de_pesquisa/etapa-470-busca-adversarial-laurent-2026-12-16.md) — busca gulosa por palavras com suporte Laurent e coeficientes elevados.
 - [Etapa 469 — estresse reprodutível com palavras aleatórias](diario_de_pesquisa/etapa-469-estresse-aleatorio-laurent-2026-12-15.md) — busca de crescimento e cancelamentos em palavras pseudoaleatórias com semente fixa.

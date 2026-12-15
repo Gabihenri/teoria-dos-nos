@@ -663,4 +663,4 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 
 - [Etapa 375 — Comparação direta das apresentações de Wirtinger e de trança](diario_de_pesquisa/etapa-375-comparacao-apresentacoes-wirtinger-tranca-2026-12-15.md) — teste de conjugação cíclica dos relatores sob a identificação direta dos meridianos.
 
-- [Etapa 376 — Busca limitada de igualdade dos fechos normais](diario_de_pesquisa/etapa-376-busca-limitada-fechos-normais-2026-12-15.md) — teste exato bidirecional por até dois conjugados, com conjugadores de comprimento ≤1; resultados negativos não decidem igualdade.
+- [Etapa 376 — Busca limitada de igualdade dos fechos normais](diario_de_pesquisa/etapa-376-busca-limitada-fechos-normais-2026-12-15.md) — encontra R3 como produto de dois conjugados de r1,r2; as demais inclusões não se fecham no limite testado, sem concluir igualdade ou desigualdade dos fechos normais.

@@ -53,7 +53,7 @@ O certificado contém testemunhas explícitas: as imagens dos três meridianos e
 - Certificado: `certificados/borromean_stage581_s4_finite_quotient_obstruction.json`.
 - Workflow: `.github/workflows/borromean-stage581-s4-finite-quotient-obstruction.yml`.
 - CI run 49638152538, job `verify`, success.
-- Artefato CI: `borromean-stage581-s4-certificate`, SHA-256 `4a771847999e4d21a626272b80c7b52d18baa0a51` (ZIP digest recorded by GitHub: `4a771847999e4d21c6bb5446b6b1c37a6414bba7a65fb08b635cbe870196be14`).
+- Artefato CI: `borromean-stage581-s4-certificate`, SHA-256 do ZIP registrado pelo GitHub: `4a771847999e4d21c6bb5446b6b1c37a6414bba7a65fb08b635cbe870196be14`.
 
 ## Próxima etapa
 

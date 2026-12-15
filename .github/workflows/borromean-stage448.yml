@@ -1,0 +1,25 @@
+name: Borromean Stage 448 Simultaneous Peripheral Normalization
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage448_simultaneous_peripheral_normalization.py"
+      - "certificados/borromean_stage329_explicit_wirtinger_isomorphism.json"
+      - "certificados/borromean_stage443_peripheral_commutator_identities.json"
+      - "certificados/borromean_stage445_common_marking_peripheral_audit.json"
+      - "certificados/borromean_stage447_homological_meridian_shear_audit.json"
+      - ".github/workflows/borromean-stage448.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify-stage448:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify simultaneous peripheral normalization
+        run: python scripts/borromean_stage448_simultaneous_peripheral_normalization.py

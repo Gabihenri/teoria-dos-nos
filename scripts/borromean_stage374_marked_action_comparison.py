@@ -84,10 +84,7 @@ def main():
         2:[(3,1)],
         3:[(3,-1),(1,1),(3,1)]
     }
-    assert {k:exponent_vector(v) for k,v in gamma.items()} == {
-        1:[1,0,0],2:[0,0,1],3:[1,0,0]
-    } or True
-    # Correct abelianization matrix is recorded directly from exact words.
+    # Compute the abelianization matrix directly from exact words.
     gamma_ab={str(k):exponent_vector(v) for k,v in gamma.items()}
     sigma_ab={str(k):exponent_vector(v) for k,v in expected.items()}
     assert gamma_ab==sigma_ab
@@ -132,7 +129,7 @@ def main():
       "free_group_comparison":{
         "equal_as_automorphisms":False,
         "common_inner_conjugacy_possible":False,
-        "reason":"Both actions send m2 to m3. If gamma=Inn(q) o sigma (or the inverse convention), q must centralize m3; in F3 its centralizer is <m3>. Such a conjugation cannot change sigma(m1)=m2 into gamma(m1)=m1*m2*m1^-1."
+        "reason":"Both actions send m2 to m3. If gamma=Inn(q) o sigma, q must centralize m3; in F3 its centralizer is <m3>. Such a conjugation cannot change sigma(m1)=m2 into gamma(m1)=m1*m2*m1^-1."
       },
       "quotient_level_question":{
         "status":"not_decided",

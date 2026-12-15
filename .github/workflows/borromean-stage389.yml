@@ -22,4 +22,4 @@ jobs:
           python-version: "3.12"
       - run: python scripts/borromean_stage389_nonlinear_bch_degree5.py
 
-# Re-run after final Stage 389 certificate implementation.
+# Stage 389 exact certificate regeneration and BCH verification.

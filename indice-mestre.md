@@ -10,6 +10,9 @@
 
 ## Seções do repositório
 
+- [Etapa 496 — recuperação e auditoria da trilha experimental](diario_de_pesquisa/etapa-496-auditoria-trilha-experimental-2026-12-15.md) — audita as etapas 487–495; distingue saturação de estados de conectividade de invariantes topológicos e registra a candidata `(σ₁σ₂⁻¹)³` sem presumir identificação apenas por componentes e linkings.
+
+
 - [Etapa 495 — correção da identificação do enlace](diario_de_pesquisa/etapa-495-correcao-identificacao-enlace-2026-12-15.md) — corrige a classificação topológica: a Etapa 470 é um estresse genérico sem certificação de tipo; a palavra-base da Etapa 494 tem duas componentes e não é o enlace de Borromeu. CI aprovada (run 49593730196).
 
 - [Etapa 480 — vizinhança de reescritas locais de tranças](diario_de_pesquisa/etapa-480-reescritas-locais-trancas-2026-12-15.md) — testa reescritas locais equivalentes e mede seu efeito no perfil DP; CI em fila.

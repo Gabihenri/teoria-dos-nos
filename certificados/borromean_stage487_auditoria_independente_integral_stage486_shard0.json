@@ -1,0 +1,197 @@
+{
+  "stage": 487,
+  "status": "independent_full_reproduction_of_stage486_shard0_passed",
+  "date": "2026-12-15",
+  "source": {
+    "repository": "Gabihenri/teoria-dos-nos",
+    "branch": "stage486-four-strand-depth-two-pilot",
+    "workflow_run_id": 49575343193,
+    "job_id": 152651724556,
+    "executed_commit": "4d720cb6e6f8679c2198e672103020691151af7f",
+    "artifact_id": 16899576933,
+    "artifact_name": "stage486-n4-depth2-shard-0of64",
+    "artifact_zip_sha256": "fd464bf56c6c536bee451ee936be560e529ffdc0490a53a040ec2bee58e11ea0",
+    "source_script_sha256_blob": "4ad3f400d571545eec91a7268d22476e5c230638"
+  },
+  "independent_method": {
+    "artin_action": "Direct free-group substitution and free reduction in F4; no repository module imported",
+    "bfs": "Independent generation of inverse-pair insertion/deletion, distant commutation, and positive/negative Yang-Baxter relators; every edge checked by the independent Artin action",
+    "laurent_dp": "Independent union-find frontier connectivity DP, canonical set partitions, exact sparse integer Laurent dictionaries, independent closure calculation",
+    "validation": "Every distinct cyclic rotation was profiled and its exact Laurent polynomial compared coefficientwise with the independently computed base polynomial"
+  },
+  "counts": {
+    "raw_words_length_at_most_4": 1555,
+    "distinct_braid_elements": 469,
+    "shard_roots": 8,
+    "layer_1_new_states_summed_per_root": 179,
+    "layer_2_new_states_summed_per_root": 3566,
+    "endpoints_summed_per_root": 3745,
+    "directed_edges": 6540,
+    "cyclic_conjugate_classes": 3753,
+    "distinct_cyclic_rotations_profiled": 116864,
+    "exact_closure_polynomial_matches": 116864,
+    "base_polynomial_reference_evaluations_outside_cache": 1,
+    "total_profile_calculations_including_reference": 116865,
+    "roots_with_strict_improvement": 0,
+    "endpoints_with_strict_improvement": 0
+  },
+  "representative_sha256": "53286ccebfba80859ba4b4b3a65e9fddd5e8d1627c10708394c1ff68438d53e1",
+  "candidate_cut_comparisons": 116684,
+  "baseline_root_cut_comparisons": 180,
+  "profile_objective_order": [
+    "peak_total_support_terms",
+    "peak_support_per_state",
+    "peak_coefficient_bits",
+    "peak_live_states"
+  ],
+  "best_profile": [
+    66,
+    7,
+    5,
+    14
+  ],
+  "best_cyclic_shift": 11,
+  "per_root": [
+    {
+      "root_index": 0,
+      "endpoints": 72,
+      "canonical_profile": [
+        66,
+        7,
+        5,
+        14
+      ],
+      "bounded_best_profile": [
+        66,
+        7,
+        5,
+        14
+      ],
+      "improved": false
+    },
+    {
+      "root_index": 1,
+      "endpoints": 408,
+      "canonical_profile": [
+        66,
+        7,
+        5,
+        14
+      ],
+      "bounded_best_profile": [
+        66,
+        7,
+        5,
+        14
+      ],
+      "improved": false
+    },
+    {
+      "root_index": 2,
+      "endpoints": 406,
+      "canonical_profile": [
+        66,
+        7,
+        5,
+        14
+      ],
+      "bounded_best_profile": [
+        66,
+        7,
+        5,
+        14
+      ],
+      "improved": false
+    },
+    {
+      "root_index": 3,
+      "endpoints": 595,
+      "canonical_profile": [
+        66,
+        7,
+        5,
+        14
+      ],
+      "bounded_best_profile": [
+        66,
+        7,
+        5,
+        14
+      ],
+      "improved": false
+    },
+    {
+      "root_index": 4,
+      "endpoints": 566,
+      "canonical_profile": [
+        66,
+        7,
+        5,
+        14
+      ],
+      "bounded_best_profile": [
+        66,
+        7,
+        5,
+        14
+      ],
+      "improved": false
+    },
+    {
+      "root_index": 5,
+      "endpoints": 566,
+      "canonical_profile": [
+        66,
+        7,
+        5,
+        14
+      ],
+      "bounded_best_profile": [
+        66,
+        7,
+        5,
+        14
+      ],
+      "improved": false
+    },
+    {
+      "root_index": 6,
+      "endpoints": 566,
+      "canonical_profile": [
+        66,
+        7,
+        5,
+        14
+      ],
+      "bounded_best_profile": [
+        66,
+        7,
+        5,
+        14
+      ],
+      "improved": false
+    },
+    {
+      "root_index": 7,
+      "endpoints": 566,
+      "canonical_profile": [
+        66,
+        7,
+        5,
+        14
+      ],
+      "bounded_best_profile": [
+        66,
+        7,
+        5,
+        14
+      ],
+      "improved": false
+    }
+  ],
+  "limitations": [
+    "The result is restricted to the eight roots assigned to shard 0 of 64, four strands, BFS depth 2, intermediate word length at most 8, and the stated Artin presentation moves.",
+    "This does not close full braid-word equivalence classes, solve braid conjugacy, include Markov moves, or prove global optimality.",
+    "The independent implementation used for this audit has not yet been committed as a standalone verifier script; this certificate records its results and method."
+  ]
+}

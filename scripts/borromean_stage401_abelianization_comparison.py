@@ -55,7 +55,7 @@ def main():
  "marking":"same provisional transport as Stages 399-400",
  "semisimplicial_presentation":{"generators":3,"relators":2,"abelianization":abelianization(Msem)},
  "braid_closure_candidate":{"generators":3,"relators":3,"abelianization":abelianization(Mcand)},
- "comparison":{"abelianizations_equal":abelianization(Msem)==abelianization(Mcand),"both_free_rank_zero":abelianization(Msem)["free_rank"]==0 and abelianization(Mcand)["free_rank"]==0},
+ "comparison":{"abelianizations_equal":(abelianization(Msem)["free_rank"],abelianization(Msem)["nontrivial_smith_invariants"])==(abelianization(Mcand)["free_rank"],abelianization(Mcand)["nontrivial_smith_invariants"]),"both_free_rank_zero":abelianization(Msem)["free_rank"]==0 and abelianization(Mcand)["free_rank"]==0},
  "interpretation":"Abelianization is a necessary isomorphism invariant. A mismatch would obstruct group isomorphism; a match does not prove isomorphism or equality of normal closures.",
  "limitations":["The candidate generator marking remains provisional.","No nilpotent quotient, Alexander module, or full group isomorphism is established in this stage."]
  }

@@ -1,4 +1,4 @@
-- [Etapa 539 — cohomologia do grupo triangular — 15/12/2026](etapa-539-cohomologia-grupo-triangular-2026-12-15.md) — (H^2(\Gamma;\mathbb Z)=\mathbb Z\oplus\mathbb Z_{\gcd(6,\Delta)}); cálculo da restrição local pendente; CI pendente.
+- [Etapa 539 — cohomologia do grupo triangular — 15/12/2026](etapa-539-cohomologia-grupo-triangular-2026-12-15.md) — (H^2(\Gamma;\mathbb Z)=\mathbb Z\oplus\mathbb Z_{\gcd(6,\Delta)}); cálculo da restrição local pendente; CI aprovada.
 - [Etapa 538 — realização de Nielsen para o grupo triangular — 15/12/2026](etapa-538-realizacao-nielsen-fuchsianos-2026-12-15.md) — aplica o teorema de Nielsen ao orbifold fechado (0;2,3,Δ); ação ±1; CI aprovada.
 
 - [Etapa 537 — restrições algébricas aos automorfismos abstratos — 15/12/2026](etapa-537-automorfismos-abstratos-triangulares-2026-12-15.md) — restringe subgrupos cônicos preservados, mas não determina ação no gerador; CI aprovada.

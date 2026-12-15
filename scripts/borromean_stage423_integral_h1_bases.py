@@ -212,6 +212,17 @@ def main():
           "graph_cycle_rank":len(chords),"face_relation_rank_over_Q":r,
           "unimodular_minor":{"chord_rows":[chords[i] for i in rows],"face_columns":[list(sorted(tris)[j] for j in cols)][0],"determinant":det(minor)},
           "free_chord_edges":[chords[i] for i in free],
+          "edge_dictionary":[
+            {"edge_id":e,"representative_side":list(edge_orbits[e][0]),
+             "paired_side":list(edge_orbits[e][1]),
+             "oriented_endpoint_classes":[list(ends[e][0]),list(ends[e][1])]}
+            for e in range(len(edge_orbits))
+          ],
+          "integral_graph_cycle_relation_matrix":{
+            "rows_are_chord_edges":[chords[i] for i in range(len(chords))],
+            "columns_are_triangle_occurrences":[list(x) for x in sorted(tris)],
+            "entries":rel
+          },
           "integral_h1_basis":basis,
           "checks":{
             "spanning_tree_connected":True,
@@ -240,6 +251,9 @@ def main():
     OUT.write_text(json.dumps(payload,indent=2)+"\n",encoding="utf-8")
     for x in outputs:
         print(f"Cusp {x['cusp_id']}: cycle rank={x['graph_cycle_rank']}, relation rank={x['face_relation_rank_over_Q']}, minor det={x['unimodular_minor']['determinant']}, H1=Z^2 — PASS")
+        print("Unimodular minor:",x["unimodular_minor"])
+        print("Edge dictionary:",x["edge_dictionary"])
+        print("Relation matrix:",x["integral_graph_cycle_relation_matrix"])
         for b in x["integral_h1_basis"]:print(b["name"],b["cycle_edge_coefficients"])
     print("Stage 423: PASS")
 

@@ -1,0 +1,32 @@
+{
+  "basis": [
+    "g665",
+    "g68",
+    "g668"
+  ],
+  "conclusion": "Any non-null entry is an exact product-of-conjugates certificate proving that target's normal-closure membership. Null means only that no witness was found within the stated finite bounds; it is not a non-membership proof.",
+  "forward_all_found": false,
+  "forward_membership_witnesses": {
+    "r1": null,
+    "r2": null,
+    "r3": null
+  },
+  "limitations": [
+    "Search is bounded to conjugators of length <=1 and products of <=2 conjugates.",
+    "No conclusion of equality of normal closures unless all six directional memberships are certified.",
+    "No isomorphism is inferred from partial witnesses."
+  ],
+  "reverse_all_found": false,
+  "reverse_membership_witnesses": {
+    "A": null,
+    "B": null
+  },
+  "search_bounds": {
+    "conjugator_word_length_at_most": 1,
+    "exact_free_reduction": true,
+    "number_of_conjugate_factors_at_most": 2,
+    "relator_choices": "each relator and inverse"
+  },
+  "stage": 400,
+  "transport": "x_i -> m_i -> (g665, g68^-1*g665, g668^-1)"
+}

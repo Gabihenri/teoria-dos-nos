@@ -142,8 +142,7 @@ def main():
             "statement": "Every nonabelian cocycle class in H^1(C3,G) has a representative in K=ker(G -> V4), where G -> V4 is the restriction of the certified equivariant A4 quotient.",
             "reason": [
                 "The abelianization cocycle can first be killed by a twisted conjugation, so a representative may be chosen in [G,G].",
-                "The induced V4-valued cocycle is a V4 coboundary because H^1(C3,V4)=0.",
-                "The quotient G -> V4 is surjective, so a lift of the V4 conjugator moves the representative into K."
+                "The map G -> V4 factors through the abelianization, so a representative in [G,G] already maps to the identity in V4."
             ],
             "index_of_K_in_G": 4,
             "K_is_sigma_invariant": True,

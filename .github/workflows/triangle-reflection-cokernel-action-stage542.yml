@@ -1,0 +1,23 @@
+name: Triangle Reflection Cokernel Action Stage 542
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/triangle_reflection_cokernel_action_stage542.py"
+      - ".github/workflows/triangle-reflection-cokernel-action-stage542.yml"
+      - "diario_de_pesquisa/etapa-542-reflexao-cokernel-extensoes-2026-12-15.md"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify reflection action
+        run: python scripts/triangle_reflection_cokernel_action_stage542.py

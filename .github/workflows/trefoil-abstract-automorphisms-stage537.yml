@@ -1,0 +1,23 @@
+name: Trefoil Abstract Automorphisms Stage 537
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/trefoil_abstract_automorphisms_stage537.py"
+      - ".github/workflows/trefoil-abstract-automorphisms-stage537.yml"
+      - "diario_de_pesquisa/etapa-537-automorfismos-abstratos-triangulares-2026-12-15.md"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify algebraic finite-subgroup constraints
+        run: python scripts/trefoil_abstract_automorphisms_stage537.py

@@ -1,0 +1,22 @@
+name: Borromean Stage 441 Small Cancellation Audit
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage441_small_cancellation_audit.py"
+      - "certificados/borromean_stage329_explicit_wirtinger_isomorphism.json"
+      - ".github/workflows/borromean-stage441.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify-stage441:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Audit symmetrized relator pieces
+        run: python scripts/borromean_stage441_small_cancellation_audit.py

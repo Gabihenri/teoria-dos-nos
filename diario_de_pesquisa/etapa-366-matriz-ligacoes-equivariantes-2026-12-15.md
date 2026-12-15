@@ -59,3 +59,7 @@ Não inferimos nenhum tipo de enlace toroidal ou outro tipo específico a partir
 - Workflow: `.github/workflows/borromean-stage366.yml`
 
 **Classificação:** matriz de ligações integral e equivariância verificadas por cálculo exato; grupo periférico e tipo isotópico permanecem em aberto.
+
+## Verificação CI
+
+A execução dedicada [49501616087](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49501616087) terminou com `success`. O certificado gerado e relido do branch `main` confirma a matriz integral, o posto 2, o polinômio característico `x^2(x^2-3)`, assinatura zero e invariância sob a permutação de ordem três.

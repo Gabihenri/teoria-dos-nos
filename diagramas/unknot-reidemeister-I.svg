@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="420" viewBox="0 0 1100 420" role="img" aria-labelledby="t d">
+<title id="t">Nó trivial e remoção de uma torção por Reidemeister I</title>
+<desc id="d">À esquerda, um círculo sem cruzamentos. À direita, um diagrama com uma torção local que pode ser removida pelo movimento Reidemeister tipo I.</desc>
+<style>
+.panel{fill:#f8fafc;stroke:#cbd5e1;stroke-width:2}.curve{fill:none;stroke:#172033;stroke-width:6;stroke-linecap:round;stroke-linejoin:round}.gap{fill:none;stroke:white;stroke-width:13;stroke-linecap:round}.heading{font:bold 23px sans-serif;fill:#172033}.note{font:17px sans-serif;fill:#475467}.arrow{font:38px sans-serif;fill:#475467}
+</style>
+<rect width="1100" height="420" fill="white"/>
+<text x="550" y="42" text-anchor="middle" class="heading">O nó trivial (unknot)</text>
+<rect x="30" y="75" width="420" height="300" rx="16" class="panel"/>
+<rect x="650" y="75" width="420" height="300" rx="16" class="panel"/>
+<text x="240" y="115" text-anchor="middle" class="heading">Diagrama mínimo</text>
+<circle cx="240" cy="235" r="83" class="curve"/>
+<text x="240" y="350" text-anchor="middle" class="note">um componente, zero cruzamentos</text>
+<text x="550" y="245" text-anchor="middle" class="arrow">↔</text>
+<text x="860" y="115" text-anchor="middle" class="heading">Mesmo nó com uma torção</text>
+<path class="curve" d="M770 235 C770 180 810 150 860 165 C920 183 950 240 915 285 C880 330 805 320 775 270 C750 228 770 185 815 177 C850 171 876 196 860 218 C844 241 818 227 824 207 C830 190 852 192 858 207"/>
+<path class="gap" d="M850 203 C865 213 872 226 866 240"/>
+<path class="curve" d="M850 203 C865 213 872 226 866 240"/>
+<text x="860" y="350" text-anchor="middle" class="note">uma torção removível por RI</text>
+</svg>

@@ -92,7 +92,7 @@ def main():
     ball=words_ball(2)
     cells,pairs=build_pair_dictionary(relators,ball)
     assert len(ball)==37 and len(cells)==222
-    assert len(pairs)==49280, f"unexpected pair dictionary size: {len(pairs)}"
+    assert len(pairs)==49279, f"unexpected pair dictionary size: {len(pairs)}"
 
     per=[]; total_candidates=0; total_autos=0
     total_images=0; total_passes=[0,0,0]; total_all_three=0

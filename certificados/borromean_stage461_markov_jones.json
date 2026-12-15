@@ -1,5 +1,39 @@
 {
   "stage": 461,
-  "status": "pending_workflow_execution",
+  "status": "verified_exact_symbolic_checks_and_ci_success",
+  "conventions": {
+    "delta": "-A^2-A^(-2)",
+    "positive_stabilization_bracket_factor": "-A^3",
+    "negative_stabilization_bracket_factor": "-A^(-3)",
+    "normalization": "(-A^3)^(-writhe) * bracket",
+    "Jones_variable": "q=A^(-4)"
+  },
+  "checks": {
+    "yang_baxter_B3_bracket": true,
+    "distant_generators_B4_bracket": true,
+    "conjugation_bracket": true,
+    "conjugation_writhe": true,
+    "conjugation_normalized_Jones": true,
+    "positive_stabilization_bracket_factor": true,
+    "positive_stabilization_writhe": true,
+    "positive_stabilization_normalized_invariance": true,
+    "negative_stabilization_bracket_factor": true,
+    "negative_stabilization_writhe": true,
+    "negative_stabilization_normalized_invariance": true,
+    "positive_stabilization_Jones_output": true,
+    "negative_stabilization_Jones_output": true
+  },
+  "ci_run": 49540617671,
+  "mathematical_scope": [
+    "Braid relations are tested on explicit words; general validity follows from Temperley-Lieb representation relations.",
+    "Conjugation is tested on an explicit braid; general closure invariance follows from cyclicity of the Markov trace.",
+    "Both Markov stabilization signs are checked exactly, including cancellation by writhe normalization.",
+    "The full Markov theorem is invoked as a classical theorem, not reproved by this finite test suite."
+  ],
+  "limitations": [
+    "Finite examples are regression tests, not a proof for all braid words.",
+    "General invariance depends on the braid-group representation, Markov trace identities, and the classical Markov theorem.",
+    "No novelty or priority claim is made."
+  ],
   "verifier": "scripts/borromean_stage461_markov_jones.py"
 }

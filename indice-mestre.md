@@ -698,3 +698,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 - [Etapa 392 — módulo de syzygies bilaterais e interseção dos ideais truncados](diario_de_pesquisa/etapa-392-modulo-syzygies-bilaterais-grau-cinco-2026-12-15.md) — interseção de dimensão 61; 61 syzygies cruzadas independentes no truncamento até grau 5.
 
 - [Etapa 393 — quocientes residuais e extensão ao grau seis](diario_de_pesquisa/etapa-393-quocientes-residuais-grau-seis-2026-12-15.md) — os quocientes residuais crescem de dimensão 7 para 34 em cada direção no truncamento até grau 6.
+
+- [Etapa 394 — origem das 27 separações em grau seis](diario_de_pesquisa/etapa-394-origem-separacoes-grau-seis-2026-12-15.md) — as 27 diferenças das colunas bilaterais com multiplicadores quadráticos têm posto zero até grau 5 e posto 27 no grau 6, em cada par correspondente; simetria dimensional C₃ compatível, equivariância marcada com conjugação ainda em aberto.

@@ -19,3 +19,5 @@ jobs:
         with:
           python-version: "3.12"
       - run: python scripts/borromean_stage390_products_of_conjugates.py
+
+# Re-run with bounded explicit conjugator sample.

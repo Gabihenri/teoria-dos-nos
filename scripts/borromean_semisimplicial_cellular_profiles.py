@@ -176,7 +176,8 @@ def main():
               "fixed(C0,C1,C2)",(r["C0"]["fixed_cells"],r["C1"]["fixed_cells"],r["C2"]["fixed_cells"]),
               "traces",(r["C0"]["signed_trace"],r["C1"]["signed_trace"],r["C2"]["signed_trace"]),
               "L=",r["lefschetz_number"])
-    print("Kernel signed cycle profiles:",json.dumps(signed_profiles,sort_keys=True))\n    print("Kernel C4 indices:",[r["index"] for r in kernel])
+    print("Kernel signed cycle profiles:",json.dumps(signed_profiles,sort_keys=True))
+    print("Kernel C4 indices:",[r["index"] for r in kernel])
     print("Kernel cycle profiles distinguish elements: PASS")
     print("Lefschetz numbers agree with H0-H1+H2: PASS")
     print("Stage 305 signed cellular profiles: PASS")

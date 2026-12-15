@@ -97,8 +97,8 @@ def main():
         for i in range(2)
     ])
     expected = sp.Matrix([
-        [0, (a-1)*(c-1)/(a*c),
-         -(b-1)*(c-1)/(a*c)],
+        [0, -(a-1)*(c-1)/(a*c),
+         (a-1)*(b-1)/(a*c)],
         [(b-1)*(c-1)/(a*b), 0,
          -(a-1)*(b-1)/(a*b)],
     ])

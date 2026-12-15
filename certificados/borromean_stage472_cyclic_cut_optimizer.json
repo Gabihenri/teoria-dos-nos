@@ -1,0 +1,5 @@
+{
+  "stage": 472,
+  "status": "pending_workflow_execution",
+  "verifier": "scripts/borromean_stage472_cyclic_cut_optimizer.py"
+}

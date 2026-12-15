@@ -22,3 +22,5 @@ jobs:
         run: python scripts/borromean_stage423_integral_h1_bases.py
 
 # Trigger Stage 423 verification after the integral cycle-coordinate assertion fix.
+
+# Include edge-orbit and relation-matrix details in the reproducibility output.

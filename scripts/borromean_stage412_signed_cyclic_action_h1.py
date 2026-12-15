@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Stage 412: signed H1 action and orientation correction for the order-three symmetry."""
+# Re-run exact audit after installing the dedicated CI workflow.
 import json
 from pathlib import Path
 

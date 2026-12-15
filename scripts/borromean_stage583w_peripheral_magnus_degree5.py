@@ -24,8 +24,8 @@ STAGE448 = CERT / "borromean_stage448_simultaneous_peripheral_normalization.json
 STAGE449 = CERT / "borromean_stage449_simultaneous_peripheral_normalization_boundary3.json"
 STAGE450 = CERT / "borromean_stage450_simultaneous_peripheral_normalization_boundary2.json"
 STAGE451 = CERT / "borromean_stage451_peripheral_synthesis_audit.json"
-STAGE582_ZIP = Path("stage582_artifact/stage582.zip")
-STAGE583F_ZIP = Path("stage583f_artifact/stage583f.zip")
+STAGE582_JSON = Path("stage582_artifact/borromean_stage582_s4_conjugated_candidate_filter.json")
+STAGE583F_JSON = Path("stage583f_artifact/borromean_stage583f_s5_finite_quotient_obstruction.json")
 
 MAX_DEGREE = 5
 PRIMES = (5, 7, 11, 101)
@@ -207,11 +207,8 @@ def candidate_images(signs, conjugators):
     }
 
 
-def load_zip_json(path):
-    with zipfile.ZipFile(path) as archive:
-        names = [name for name in archive.namelist() if name.endswith(".json")]
-        assert len(names) == 1, (path, names)
-        return json.loads(archive.read(names[0]))
+def load_json(path):
+    return json.loads(path.read_text())
 
 
 def main():
@@ -220,8 +217,8 @@ def main():
     stage449 = json.loads(STAGE449.read_text())
     stage450 = json.loads(STAGE450.read_text())
     stage451 = json.loads(STAGE451.read_text())
-    stage582 = load_zip_json(STAGE582_ZIP)
-    stage583f = load_zip_json(STAGE583F_ZIP)
+    stage582 = load_json(STAGE582_JSON)
+    stage583f = load_json(STAGE583F_JSON)
 
     assert stage329["stage"] == 329
     assert stage448["stage"] == 448

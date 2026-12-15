@@ -1,3 +1,4 @@
+- [Etapa 518 — fibragem de Seifert do complemento do trevo — 15/12/2026](etapa-518-fibragem-seifert-trevo-2026-12-15.md) — apresentação com fibra regular e característica orbifold −1/6; CI pendente de confirmação.
 - [Etapa 517 — centro do grupo do trevo — 15/12/2026](etapa-517-centro-grupo-trevo-2026-12-15.md) — prova de Z(G)=⟨z⟩ e quociente C₂*C₃; CI aprovada (run 49608467120).
 - [Etapa 516 — transformações de Tietze e grupo do trevo — 15/12/2026](etapa-516-transformacoes-tietze-trevo-2026-12-15.md) — mudança explícita de geradores e equivalência de apresentações; CI aprovada (run 49608194088).
 - [Etapa 515 — apresentações de Wirtinger — 15/12/2026](etapa-515-apresentacoes-wirtinger-2026-12-15.md) — grupos fundamentais do Hopf e do trevo; CI aprovada (run 49607892742).

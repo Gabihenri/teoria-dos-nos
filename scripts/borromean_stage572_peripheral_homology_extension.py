@@ -59,7 +59,7 @@ def main():
     for key,mark in h1["candidate_markings"].items():
         D=mark["single_component_orientation_matrix_D"]
         gamma=mark["transported_candidate_gamma_on_H1"]
-        F=mt(gamma)  # Stage 412 stores images as rows; convert to column convention.
+        F=gamma  # Stage 412 matrices use columns as images of basis vectors.
         signs=[F[1][0],F[2][1],F[0][2]]
         assert signs in expected
         assert all(F[i][j]==0 for i in range(3) for j in range(3)
@@ -77,7 +77,7 @@ def main():
         # Compare the induced meridian action with Stage 571's row-image record.
         st=next(x for x in st571["summary"]["h1_actions_for_three_corrections"]
                 if x["signs"]==signs)
-        assert st["images_on_H1"]==gamma
+        assert st["images_on_H1"]==mt(gamma)
         found.append({
             "candidate_marking":key,
             "signs":signs,

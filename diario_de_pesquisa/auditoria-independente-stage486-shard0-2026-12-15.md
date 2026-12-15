@@ -166,6 +166,15 @@ Na revisão do script autônomo versionado, foi identificado um detalhe semânti
 
 Correção aplicada no commit `ffb876a94639a9607523b614338d026989d24473`: melhoria estrita agora compara exclusivamente o vetor de quatro componentes do perfil. Comprimento, conjugador e deslocamento são usados somente para desempate determinístico quando os perfis coincidem.
 
-Uma execução inicial da CI, run [49581502779](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49581502779), iniciou antes dessa correção e ainda aparecia em execução na última consulta. Uma nova execução foi criada para o commit corrigido, run [49582020030](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49582020030), mas está **pending** devido à concorrência configurada com `cancel-in-progress: false`. Portanto, a CI do verificador corrigido ainda não foi aprovada.
+Uma execução inicial da CI, run [49581502779](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49581502779), iniciou antes dessa correção e concluiu com sucesso, mas usou o comparador antigo e não é tomada como aprovação da versão corrigida. A execução corrigida, run [49582020030](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49582020030), executou o commit `ffb876a94639a9607523b614338d026989d24473` e concluiu com **success**. O job `152676639386` terminou todas as etapas, incluindo upload do artefato `stage487-independent-stage486-shard0` (ID `16902335304`).
 
-A conclusão matemática registrada nas seções anteriores deriva da execução independente já realizada durante a auditoria. A execução CI é a reprodução automatizada e versionada desse procedimento; ela permanece pendente e não deve ser reportada como concluída até seu término.
+O certificado automatizado confirmou: 1.555 palavras brutas, 469 elementos distintos, 8 raízes, 179 estados novos na camada 1, 3.566 na camada 2, 3.745 endpoints, 6.540 arestas, 3.753 classes cíclicas, 116.864 rotações avaliadas e 116.864 igualdades exatas de polinômios. O comparador corrigido registrou zero melhorias estritas. O tempo da auditoria foi 147,282 segundos. O SHA-256 do ZIP do artefato corrigido é `057a4f556f8fe1381289dc75ffbd0e4c3909ba8a2259a757211813c4ee319b99`.
+
+A conclusão matemática das seções anteriores agora tem também reprodução automatizada versionada com o comparador corrigido. O escopo permanece finito e limitado ao shard 0/64; não implica fechamento completo de equivalência nem otimalidade global.
+
+
+## 10. Liberação do piloto seguinte
+
+Com a execução corrigida do Stage487 aprovada e o artefato independente inspecionado, o shard 0/64 está fechado como auditoria computacional. A liberação não autoriza a execução em lote dos 63 shards restantes. O próximo passo controlado é somente o shard 1/64, mantendo quatro fios, profundidade 2 e teto intermediário 8. A nova execução registrará também tempo e memória de pico para estimar custo antes de qualquer expansão adicional.
+
+A branch `main` permanece intocada. A auditoria do shard 1 será independente e terá seu próprio certificado; não será extrapolada a partir dos resultados do shard 0.

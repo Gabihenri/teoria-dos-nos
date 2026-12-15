@@ -682,3 +682,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa 357 — Testes de Van Kampen para todas as normas curtas — 15/12/2026](etapa-357-testes-van-kampen-normas-curtas-2026-12-15.md)
 
 - [Etapa 358 — Cohomologia não abeliana e componentes do locus fixo — 15/12/2026](etapa-358-bijecao-cohomologia-locus-fixo-2026-12-15.md)
+
+- [Etapa 359 — Bijeção H¹(C₃,K) → H¹(C₃,G) via V₄ — 15/12/2026](etapa-359-bijecao-cohomologia-K-G-V4-2026-12-15.md)

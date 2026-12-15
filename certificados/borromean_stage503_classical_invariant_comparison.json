@@ -1,0 +1,42 @@
+{
+  "stage": 503,
+  "status": "exact_classical_invariant_comparison_passed",
+  "variable": "q=A^(-4)",
+  "normalization": "V_L(q)=(-A^3)^(-writhe) <D>, with q=A^(-4)",
+  "examples": {
+    "unknot": {"strands":1,"braid_word":[],"closure_components":1,"pairwise_linking_numbers":{},"writhe":0,"bracket":"1","jones_q":"1","mirror_jones_q":"1","mirror_substitution_verified":true},
+    "two_component_unlink": {"strands":2,"braid_word":[],"closure_components":2,"pairwise_linking_numbers":{"1-2":0},"writhe":0,"bracket":"-(A**4 + 1)/A**2","jones_q":"-sqrt(q) - 1/sqrt(q)","mirror_jones_q":"-sqrt(q) - 1/sqrt(q)","mirror_substitution_verified":true},
+    "three_component_unlink": {"strands":3,"braid_word":[],"closure_components":3,"pairwise_linking_numbers":{"1-2":0,"1-3":0,"2-3":0},"writhe":0,"bracket":"(A**4 + 1)**2/A**4","jones_q":"q + 2 + 1/q","mirror_jones_q":"q + 2 + 1/q","mirror_substitution_verified":true},
+    "positive_Hopf": {"strands":2,"braid_word":[[0,1],[0,1]],"closure_components":2,"pairwise_linking_numbers":{"1-2":1},"writhe":2,"bracket":"-(A**8 + 1)/A**4","jones_q":"-q**(5/2) - sqrt(q)","mirror_jones_q":"-1/sqrt(q) - 1/q**(5/2)","mirror_substitution_verified":true},
+    "positive_trefoil": {"strands":2,"braid_word":[[0,1],[0,1],[0,1]],"closure_components":1,"pairwise_linking_numbers":{},"writhe":3,"bracket":"-(A**12 + A**4 - 1)/A**7","jones_q":"-q**4 + q**3 + q","mirror_jones_q":"1/q + q**(-3) - 1/q**4","mirror_substitution_verified":true},
+    "Borromean": {"strands":3,"braid_word":[[0,1],[1,-1],[0,1],[1,-1],[0,1],[1,-1]],"closure_components":3,"pairwise_linking_numbers":{"1-2":0,"1-3":0,"2-3":0},"writhe":0,"bracket":"-(A**24 - 3*A**20 + 2*A**16 - 4*A**12 + 2*A**8 - 3*A**4 + 1)/A**12","jones_q":"-q**3 + 3*q**2 - 2*q + 4 - 2/q + 3/q**2 - 1/q**3","mirror_jones_q":"-q**3 + 3*q**2 - 2*q + 4 - 2/q + 3/q**2 - 1/q**3","mirror_substitution_verified":true}
+  },
+  "checks": {
+    "unknot_Jones_is_one":true,
+    "Hopf_and_two_component_unlink_are_distinguished_by_Jones":true,
+    "Borromean_and_three_component_unlink_are_distinguished_by_Jones":true,
+    "Hopf_linking_number_is_one":true,
+    "Borromean_pairwise_linkings_are_zero":true,
+    "Borromean_has_three_components":true,
+    "trefoil_has_one_component":true,
+    "all_mirror_substitutions_verified":true
+  },
+  "interpretation": [
+    "The positive Hopf link and the two-component unlink are distinguished by both linking number and Jones polynomial.",
+    "The Borromean link and the three-component unlink have identical pairwise linking numbers (all zero) but different Jones polynomials.",
+    "Pairwise linking numbers alone do not capture all linking phenomena.",
+    "Jones is not a complete invariant; these finite examples do not establish a classification theorem.",
+    "Jones values use the Stage 460 closed-braid state-sum engine; this is a synthesis stage, not an independent Jones implementation."
+  ],
+  "limitations": [
+    "Only the listed braid presentations are evaluated.",
+    "The verifier does not recognize arbitrary links from diagrams.",
+    "Pairwise linking numbers are computed from braid strand labels assigned to closure components.",
+    "No novelty or priority claim is made."
+  ],
+  "ci_run":49599543376,
+  "ci_artifact_id":16909026597,
+  "ci_artifact_zip_sha256":"145c3343bc95e46eaa61d2675efe80df1ada042a16ea1d15e0f79b95f4991e94",
+  "ci_certificate_json_sha256":"038c60762f9480a47b18e344b769d260e8e1f881b6261aab94840979af8684f1",
+  "verifier":"scripts/borromean_stage503_classical_invariant_comparison.py"
+}

@@ -4,7 +4,7 @@ from pathlib import Path
 s=Path("stage583ad_domain_audit.txt").read_text().splitlines()
 m=re.fullmatch(r"META C2=(\d+) C3=(\d+) C2_nonidentity=(\d+) C3_nonidentity=(\d+) C2_subset_C3=(\d+) max_C2=(\d+) max_C3=(\d+)",s[0]);assert m,s[0]
 c2,c3,n2,n3,subset,m2,m3=map(int,m.groups())
-assert (c2,c3,n2,n3,subset,m3)==(223,1123,222,1122,1,16)
+assert (c2,c3,n2,n3,subset,m2,m3)==(223,1123,222,1122,1,14,16)
 h=re.fullmatch(r"WITNESS cells=6 reduced_length=(\d+) words=(\d+)",s[1]);assert h,s[1]
 length,count=map(int,h.groups());assert count==6 and length>64
 words=[]

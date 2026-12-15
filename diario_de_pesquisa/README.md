@@ -530,3 +530,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa 264 — Auditoria dos pontos destacados e dos encontros da grade na Figura 2.3(B) — 15/12/2026](etapa-264-auditoria-pontos-grade-figura-23b-2026-12-15.md) — separa marcadores coloridos de encontros geométricos sem marcador.
 
 - [Etapa 265 — Esqueleto da subdivisão plana da Figura 2.3(B) — 15/12/2026](etapa-265-esqueleto-subdivisao-plana-figura-23b-2026-12-15.md) — formaliza Pᵢⱼ e os quatro centros de diagonais cruzadas; verifica a contagem de Euler do desenvolvimento.
+
+- [Etapa 266 — Lista local das 24 faces do desenvolvimento da Figura 2.3(B) — 15/12/2026](etapa-266-lista-local-24-faces-figura-23b-2026-12-15.md) — registra as 24 faces por cantos locais e separa a incidência do desenvolvimento das colagens do toro.

@@ -1,0 +1,23 @@
+name: Global Central Extension Classification Audit Stage 552
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/global_extension_classification_stage552.py"
+      - ".github/workflows/global-extension-classification-stage552.yml"
+      - "diario_de_pesquisa/etapa-552-sintese-classificacao-extensoes-centrais-2026-12-15.md"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Audit primitive slope regimes and exceptional boundaries
+        run: python scripts/global_extension_classification_stage552.py

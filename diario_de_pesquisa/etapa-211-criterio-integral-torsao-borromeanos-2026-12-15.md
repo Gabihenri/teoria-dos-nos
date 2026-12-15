@@ -143,3 +143,13 @@ O script `scripts/borromean_integral_mildness_audit.py` verifica exatamente as e
 ## 10. Próxima etapa
 
 Etapa 212 — reconstruir explicitamente, por transformações de Tietze e/ou eliminação de meridianos auxiliares, a equivalência entre a apresentação de Wirtinger usada nas expansões de Magnus anteriores e a apresentação mild de dois relatores. O objetivo é deixar a ponte entre os cálculos concretos das etapas 179–209 e a classificação estrutural completamente auditável.
+
+## 11. Corrigendum da Etapa 214 — alcance do argumento integral
+
+A auditoria da Etapa 214 identificou uma lacuna na Seção 4 desta etapa. O critério combinatório de Anick, tal como invocado por Suciu–Wang, estabelece mildness **sobre Q**. A verificação de que as palavras líderes são monômios distintos, sem sobreposições, com coeficientes unitários, é correta e é compatível com reduções sobre outros corpos; contudo, isso, isoladamente, não prova que cada componente do quociente de Lie integral Q_Z seja livre de torção.
+
+Em particular, a igualdade das dimensões após mudança de base para corpos não pode ser usada sem um teorema adicional que identifique corretamente a redução do quociente integral de Lie e controle a eventual torção. Tampouco a isomorfia após tensorizar com Q elimina um núcleo integral de torção se ainda não foi provado que o domínio integral é livre de torção.
+
+**Status corrigido:** a conclusão racional rank(Gamma_n G/Gamma_{n+1} G)=phi_n está sustentada pela mildness racional e pela apresentação exata das Etapas 212–213. A afirmação integral Gamma_n G/Gamma_{n+1} G ~= Z^{phi_n}, inclusive G_9/G_10 ~= Z^940, fica **não demonstrada nesta etapa** e deve ser tratada como questão em aberto até que se prove a hipótese integral necessária (por exemplo, a freeness do quociente de Lie integral e as condições de Labute/Anick em forma integral).
+
+Este corrigendum substitui as conclusões integrais das Seções 4–6 enquanto a lacuna não for fechada.

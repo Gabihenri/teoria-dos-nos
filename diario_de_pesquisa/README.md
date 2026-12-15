@@ -427,3 +427,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa 212 — Fatoração dos relatores de Wirtinger e comparação no graduado — 15/12/2026](etapa-212-fatoracao-wirtinger-comparacao-graduado-2026-12-15.md) — fatorações exatas dos três relatores e igualdade do ideal inicial integral de Lie com o dos dois relatores de Suciu–Wang; equivalência exata por Tietze ainda em aberto.
 
 - [Etapa 213 — Redundância exata dos relatores por Hall–Witt — 15/12/2026](etapa-213-redundancia-exata-hall-witt-borromeanos-2026-12-15.md) — identifica os três relatores de Wirtinger com as três relações meridiano-longitude de Ben Aribi–Friedl–Herrmann; Hall–Witt elimina exatamente o terceiro relator e fecha a ponte para a apresentação mild.
+
+- [Etapa 214 — Auditoria racional de mildness e correção do alcance integral — 15/12/2026](etapa-214-auditoria-racional-mildness-correcao-integral-2026-12-15.md) — verifica os líderes xyz, xzy e os ranks racionais até peso nove; corrige a afirmação de ausência de torção integral da Etapa 211, que permanece em aberto.

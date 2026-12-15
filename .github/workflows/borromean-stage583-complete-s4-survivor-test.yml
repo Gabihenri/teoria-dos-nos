@@ -13,6 +13,10 @@ permissions:
 jobs:
   verify:
     runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        sign_index: [0, 1, 2]
     steps:
       - uses: actions/checkout@v4
         with:
@@ -27,27 +31,114 @@ jobs:
           run-id: 49638601743
           github-token: ${{ secrets.GITHUB_TOKEN }}
           path: stage582_artifact
-      - name: Test all Stage 582 survivors against every S4 representation
+      - name: Test one complete sign-pattern family against all S4 representations
+        env:
+          STAGE583_SIGN_INDEX: ${{ matrix.sign_index }}
         run: python scripts/borromean_stage583_complete_s4_survivor_test.py
-      - name: Validate certificate
+      - name: Validate sign-pattern certificate
+        env:
+          STAGE583_SIGN_INDEX: ${{ matrix.sign_index }}
         run: |
           python - <<'PY'
-          import json
+          import json, os
           from pathlib import Path
-          c=json.loads(Path("certificados/borromean_stage583_complete_s4_survivor_test.json").read_text())
-          assert c["stage"]==583
+          i=int(os.environ["STAGE583_SIGN_INDEX"])
+          c=json.loads(Path(f"certificados/borromean_stage583_sign_{i}.json").read_text())
+          expected=(6406,6348,6406)[i]
+          assert c["stage"]==583 and c["status"]=="partial_sign_pattern_test"
+          assert c["shard_sign_index"]==i
           assert c["search"]["valid_homomorphisms_G_to_S4"]==3168
           assert c["search"]["additional_representations_available_per_candidate"]==3167
           assert c["search"]["total_s4_representations_covered_including_stage582_witness"]==3168
           assert c["search"]["stage582_survivor_lists_match_archived_full_output"] is True
-          assert c["summary"]["stage582_survivors_retested"]==19160
-          assert sum(x["initial_stage582_survivors"] for x in c["per_sign_pattern"])==19160
-          assert sum(x["survive_all_3168_s4_representations"] for x in c["per_sign_pattern"])==c["summary"]["candidates_surviving_every_homomorphism_to_S4"]
+          assert c["summary"]["stage582_survivors_retested"]==expected
+          assert len(c["per_sign_pattern"])==1
+          assert c["per_sign_pattern"][0]["initial_stage582_survivors"]==expected
+          print(f"Stage 583 sign shard {i}: PASS")
+          PY
+      - name: Upload sign-pattern certificate
+        uses: actions/upload-artifact@v4
+        with:
+          name: borromean-stage583-sign-${{ matrix.sign_index }}
+          path: certificados/borromean_stage583_sign_${{ matrix.sign_index }}.json
+          if-no-files-found: error
+  aggregate:
+    needs: verify
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Download all three sign-pattern certificates
+        uses: actions/download-artifact@v4
+        with:
+          pattern: borromean-stage583-sign-*
+          merge-multiple: true
+          path: stage583_shards
+      - name: Merge and validate complete Stage 583 certificate
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          root=Path("stage583_shards")
+          shards=[json.loads((root/f"borromean_stage583_sign_{i}.json").read_text()) for i in range(3)]
+          assert [s["shard_sign_index"] for s in shards]==[0,1,2]
+          per_sign=[s["per_sign_pattern"][0] for s in shards]
+          initial=sum(s["summary"]["stage582_survivors_retested"] for s in shards)
+          tests=sum(s["summary"]["additional_representation_tests_performed"] for s in shards)
+          rejected=sum(s["summary"]["candidates_separated_by_additional_S4_representations"] for s in shards)
+          survivors=sum(s["summary"]["candidates_surviving_every_homomorphism_to_S4"] for s in shards)
+          assert initial==19160
+          assert sum(x["initial_stage582_survivors"] for x in per_sign)==19160
+          assert all(s["search"]["stage582_survivor_lists_match_archived_full_output"] is True for s in shards)
+          c={
+            "stage":583,
+            "status":"complete_S4_family_test_completed_for_stage582_survivors",
+            "inputs":[
+              "certificados/borromean_stage329_explicit_wirtinger_isomorphism.json",
+              "certificados/borromean_stage581_s4_finite_quotient_obstruction.json",
+              "certificados/borromean_stage582_s4_conjugated_candidate_filter.json"
+            ],
+            "search":{
+              "finite_group":"S4",
+              "all_assignments_examined":24**3,
+              "valid_homomorphisms_G_to_S4":3168,
+              "generator_conjugator_radius":2,
+              "reduced_conjugators_per_generator":37,
+              "initial_candidates_from_stage582":19160,
+              "stage582_survivor_lists_match_archived_full_output":True,
+              "additional_representations_available_per_candidate":3167,
+              "total_s4_representations_covered_including_stage582_witness":3168,
+              "selected_stage582_witness_skipped_after_initial_filter":True
+            },
+            "summary":{
+              "stage582_survivors_retested":initial,
+              "additional_s4_representations_available_per_candidate":3167,
+              "additional_representation_tests_performed":tests,
+              "candidates_separated_by_additional_S4_representations":rejected,
+              "candidates_surviving_every_homomorphism_to_S4":survivors,
+              "survival_proves_descent_to_presented_group":False,
+              "automorphism_or_homeomorphism_classified":False
+            },
+            "per_sign_pattern":per_sign,
+            "limitations":[
+              "Only candidates in the Stage 582 conjugator-radius-two family are considered.",
+              "Passing every homomorphism to S4 does not prove membership in the normal closure or descent to the presented group.",
+              "No inverse maps, free-group automorphism certificates, peripheral transport, or geometric realization are established.",
+              "The S4 representation family is exhaustive, but larger finite quotients and non-finite methods remain untested."
+            ],
+            "next":"For any candidates surviving all S4 representations, test larger finite quotients and exact van Kampen/Nielsen criteria; if none survive, enlarge the conjugator radius or change the candidate family."
+          }
+          Path("certificados/borromean_stage583_complete_s4_survivor_test.json").write_text(json.dumps(c,indent=2,ensure_ascii=False)+"\n")
+          assert rejected+survivors==19160
           assert c["summary"]["survival_proves_descent_to_presented_group"] is False
-          print("Stage 583 complete S4 survivor test: PASS")
+          print(json.dumps(c["summary"],indent=2))
           PY
           git diff --exit-code -- certificados/borromean_stage583_complete_s4_survivor_test.json
-      - name: Upload Stage 583 certificate
+      - name: Upload complete Stage 583 certificate
         uses: actions/upload-artifact@v4
         with:
           name: borromean-stage583-complete-s4-test

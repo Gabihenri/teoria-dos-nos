@@ -9,6 +9,7 @@ on:
   workflow_dispatch:
 permissions:
   contents: read
+  actions: read
 jobs:
   verify:
     runs-on: ubuntu-latest
@@ -19,6 +20,13 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Download archived Stage 582 full survivor list
+        uses: actions/download-artifact@v4
+        with:
+          name: borromean-stage582-s4-conjugated-filter
+          run-id: 49638601743
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: stage582_artifact
       - name: Test all Stage 582 survivors against every S4 representation
         run: python scripts/borromean_stage583_complete_s4_survivor_test.py
       - name: Validate certificate
@@ -29,6 +37,9 @@ jobs:
           c=json.loads(Path("certificados/borromean_stage583_complete_s4_survivor_test.json").read_text())
           assert c["stage"]==583
           assert c["search"]["valid_homomorphisms_G_to_S4"]==3168
+          assert c["search"]["additional_representations_available_per_candidate"]==3167
+          assert c["search"]["total_s4_representations_covered_including_stage582_witness"]==3168
+          assert c["search"]["stage582_survivor_lists_match_archived_full_output"] is True
           assert c["summary"]["stage582_survivors_retested"]==19160
           assert sum(x["initial_stage582_survivors"] for x in c["per_sign_pattern"])==19160
           assert sum(x["survive_all_3168_s4_representations"] for x in c["per_sign_pattern"])==c["summary"]["candidates_surviving_every_homomorphism_to_S4"]

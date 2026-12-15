@@ -28,7 +28,7 @@
     "maximum_reduced_conjugator_length": 2,
     "independent_conjugator_triples_per_sign_pattern": 50653,
     "total_candidate_maps_tested": 151959,
-    "relator_test": "Images of R1,R2,R3 must match the defining relator set bijectively up to cyclic conjugacy or inversion; inverse map tested as well.",
+    "relator_test": "images of R1,R2,R3 must match the defining relator set bijectively up to cyclic conjugacy or inversion; inverse map tested as well",
     "full_normal_closure_membership_tested": false
   },
   "summary": {

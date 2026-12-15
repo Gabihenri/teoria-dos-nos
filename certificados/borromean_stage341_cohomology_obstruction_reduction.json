@@ -1,0 +1,141 @@
+{
+  "stage": 341,
+  "status": "abelian_and_A4_quotient_H1_obstructions_vanish",
+  "integral_abelianization": {
+    "module": "H_1(G;Z)=Z^3 with basis [m1],[m2],[m3]",
+    "sigma_matrix": [
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0
+      ]
+    ],
+    "norm_matrix": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "one_minus_sigma": [
+      [
+        1,
+        0,
+        -1
+      ],
+      [
+        -1,
+        1,
+        0
+      ],
+      [
+        0,
+        -1,
+        1
+      ]
+    ],
+    "kernel_norm": "{(a,b,c) in Z^3 : a+b+c=0}",
+    "image_one_minus_sigma": "{(a,b,c) in Z^3 : a+b+c=0}",
+    "explicit_killing_vector": "for v=(a,b,c), a+b+c=0, take [h]=(0,-b,a); then v+(I-sigma)[h]=0",
+    "integral_index_certificate": {
+      "unimodular_minor": [
+        [
+          1,
+          0
+        ],
+        [
+          -1,
+          1
+        ]
+      ],
+      "absolute_determinant": 1
+    },
+    "H1_C3_H1G": "ker(N)/im(1-sigma)=0",
+    "verified": true
+  },
+  "equivariant_A4_quotient": {
+    "image_of_G": "V4 = {1,m1,m2,m3}",
+    "symmetry_Q": [
+      2,
+      0,
+      1,
+      3
+    ],
+    "action": "conjugation by Q cyclically permutes m1,m2,m3",
+    "F2_module_basis": [
+      "m1",
+      "m2"
+    ],
+    "sigma_matrix": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "norm_matrix_mod2": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "one_minus_sigma_mod2": [
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "determinant_mod2": 1,
+    "H1_C3_V4": "ker(N)/im(1-sigma)=0",
+    "verified": true
+  },
+  "nonabelian_reduction": {
+    "statement": "Every nonabelian cocycle class in H^1(C3,G) has a representative in K=ker(G -> V4), where G -> V4 is the restriction of the certified equivariant A4 quotient.",
+    "reason": [
+      "The abelianization cocycle can first be killed by a twisted conjugation, so a representative may be chosen in [G,G].",
+      "The induced V4-valued cocycle is a V4 coboundary because H^1(C3,V4)=0.",
+      "The quotient G -> V4 is surjective, so a lift of the V4 conjugator moves the representative into K."
+    ],
+    "index_of_K_in_G": 4,
+    "K_is_sigma_invariant": true,
+    "full_H1_computed": false
+  },
+  "scope_limits": [
+    "This does not prove H^1(C3,G) is trivial.",
+    "It does not classify cocycles inside K.",
+    "It does not determine the number of singular geodesic components.",
+    "The next algebraic task is a Reidemeister-Schreier presentation for K and an induced action of sigma."
+  ],
+  "verifier": "scripts/borromean_stage341_cohomology_obstruction_reduction.py"
+}

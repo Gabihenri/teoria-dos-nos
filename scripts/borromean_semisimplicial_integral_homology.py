@@ -122,8 +122,21 @@ def main():
 
     # Induced action on H1 is inherited from the already certified peripheral
     # basis; this stage's complete matrices prove it is a chain action.
+    def sparse_matrix(m):
+        return [
+            {"row":i,"column":j,"value":int(m[i,j])}
+            for i in range(m.rows) for j in range(m.cols) if m[i,j] != 0
+        ]
     payload={
       "stage":303,"status":"integral_chain_matrices_and_homology_verified",
+      "generator_chain_matrices":{
+        "r":{"index":6,"C0_nonzero_entries":sparse_matrix(R[0]),
+             "C1_nonzero_entries":sparse_matrix(R[1]),
+             "C2_nonzero_entries":sparse_matrix(R[2])},
+        "s":{"index":2,"C0_nonzero_entries":sparse_matrix(S[0]),
+             "C1_nonzero_entries":sparse_matrix(S[1]),
+             "C2_nonzero_entries":sparse_matrix(S[2])}
+      },
       "chain_basis":{"C0":vertices,"C1":edges,"C2":[list(t) for t in triangles]},
       "boundary_matrices":{
         "d1_shape":list(d1.shape),"d1_rank":rank_d1,

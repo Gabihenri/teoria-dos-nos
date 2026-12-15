@@ -328,3 +328,6 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 
 
 - [Etapa 195 — Cancelamento explícito da relação de peso quatro](diario_de_pesquisa/etapa-195-cancelamento-jacobi-peso-cinco-borromeanos-2026-12-14.md) — constrói uma palavra no fecho normal com termos de Magnus até grau quatro cancelados e identifica sua relação inicial não nula de peso cinco na base de Lyndon.
+
+
+- [Etapa 196 — Módulo candidato de relações de peso cinco](diario_de_pesquisa/etapa-196-modulo-candidato-relacoes-peso-cinco-borromeanos-2026-12-14.md) — constrói 24 geradores candidatos, calcula posto 18, verifica um menor unimodular e mostra que a relação da Etapa 195 é redundante nessa família; a completude do ideal inicial permanece aberta.

@@ -376,3 +376,6 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 
 
 - [Etapa 195 — Cancelamento explícito da relação de peso quatro — 14/12/2026](etapa-195-cancelamento-jacobi-peso-cinco-borromeanos-2026-12-14.md) — eleva a dependência de Jacobi por conjugados exatos e registra uma relação inicial explícita em peso cinco.
+
+
+- [Etapa 196 — Módulo candidato de relações de peso cinco — 14/12/2026](etapa-196-modulo-candidato-relacoes-peso-cinco-borromeanos-2026-12-14.md) — auditoria integral das famílias [L₂,rᵢ] e [Xₖ,sⱼ,ᵢ] em grau cinco.

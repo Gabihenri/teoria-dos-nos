@@ -1,0 +1,112 @@
+{
+  "stage": 509,
+  "status": "verified_alternate_spanning_tree_gauge_massey_invariance",
+  "ci_run": 49604652811,
+  "ci_artifact_id": 16910227428,
+  "ci_artifact_name": "borromean-stage509-alternate-tree-gauge-massey",
+  "ci_artifact_zip_sha256": "be8b532c83f4c5dcd9b020b040cdc09028d1b6c3f84c50eaabdb267e386bfbfc",
+  "ci_artifact_json_sha256": "a03586cce84fda3c7e3ab381818796c511de4ed48e8045f4203d1cae574f178b",
+  "gauge": {
+    "method": "reverse-order Kruskal spanning tree on the same globally oriented edge set",
+    "canonical_tree_edges": 127,
+    "alternate_tree_edges": 127,
+    "trees_are_distinct": true,
+    "canonical_tree_sha256": "20e5fea0370dc31b1c7e82708121ce7f3b3a859841d8693a51a5e9d3247d34bf",
+    "alternate_tree_sha256": "dc58b92bb906e94a6b4ffcbb9b14ebc5310f642a7424e78ef9cb4f6466bef030",
+    "cochain_relation": "u_i_alt = u_i_canonical - delta(f_i)",
+    "integral_vertex_potentials_sha256": {
+      "f1": "3a4130db082856dfa9baca187e138da7fa51be707ad294ad5acdfc0fc6408c7d",
+      "f2": "ae68fbc086cf56d47774e2a2d37d998cdf600af68f35f75d5eac5ad0febe8dc6",
+      "f3": "2219875ce84fa522b6ff494614c7db86caf6ed03f3e3b43f77bb7cad53a9fb21"
+    }
+  },
+  "model": {
+    "vertices": 128,
+    "edges": 800,
+    "triangles": 1248,
+    "tetrahedra": 576
+  },
+  "cocycles": {
+    "u1": {
+      "nonzero_edges": 99,
+      "vanishes_on_alternate_tree": true
+    },
+    "u2": {
+      "nonzero_edges": 109,
+      "vanishes_on_alternate_tree": true
+    },
+    "u3": {
+      "nonzero_edges": 333,
+      "vanishes_on_alternate_tree": true
+    }
+  },
+  "products_and_primitives": {
+    "P12": {
+      "nonzero_triangle_coefficients": 14,
+      "primitive_denominator": 1,
+      "primitive_sha256": "cd2302fdd4eb2b7a38e01c6ecc7f3caef81b62691a5626a37b4205d084fe139e",
+      "cup_sparse_sha256": "a62a01d9763f5ea45bff86c1f705035f6b0adb3f7d227b73757d2a4e1cc59570"
+    },
+    "P23": {
+      "nonzero_triangle_coefficients": 42,
+      "primitive_denominator": 1,
+      "primitive_sha256": "1eeb6419a6fb03ee399344c241b3dc411b28d8c98eaa2a252e92e88afd93fc5c",
+      "cup_sparse_sha256": "03e5853f5f15656be712999bdcee55148be49d59d5512aac7685c2b7198e6a6a"
+    }
+  },
+  "massey": {
+    "convention": "u1 cup P23 + P12 cup u3",
+    "nonzero_triangle_coefficients": 14,
+    "sparse_coefficients_sha256": "8ab929011250ad3aa3b0095031abf3f2a936b6df4f4d6f1048fd78f4a85979a7",
+    "closed_on_all_576_tetrahedra": true
+  },
+  "ambient_boundary_order": [
+    "boundary 1 (m2)",
+    "boundary 2 (m1)",
+    "boundary 3 (m3)"
+  ],
+  "ambient_boundary_evaluation_vector": [
+    0,
+    1,
+    -1
+  ],
+  "wirtinger_meridian_order": [
+    "m1",
+    "m2",
+    "m3"
+  ],
+  "fully_oriented_meridian_evaluation_vector": [
+    1,
+    0,
+    -1
+  ],
+  "comparison_with_stage508": {
+    "stage508_vector": [
+      1,
+      0,
+      -1
+    ],
+    "alternate_gauge_vector": [
+      1,
+      0,
+      -1
+    ],
+    "vectors_identical": true
+  },
+  "checks": {
+    "alternate_tree_is_distinct": true,
+    "all_three_gauge_changes_are_integral_coboundaries": true,
+    "all_three_new_cocycles_are_closed": true,
+    "new_cocycles_vanish_on_alternate_tree": true,
+    "P12_and_P23_integral_exact_primitives": true,
+    "massey_representative_closed": true,
+    "ambient_boundary_vector_exactly_0_1_minus1": true,
+    "meridian_vector_exactly_1_0_minus1": true
+  },
+  "limitations": [
+    "This is a second spanning-tree gauge on the same semisimplicial compact core, not an independent triangulation.",
+    "The exact cochain representative and primitive hashes are gauge-dependent; only the evaluated cohomology class is compared.",
+    "No ambient isotopy to a separately drawn link diagram is constructed."
+  ],
+  "verifier": "scripts/borromean_stage509_alternate_tree_gauge_massey.py"
+}

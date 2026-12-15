@@ -1,0 +1,47 @@
+name: Borromean Stage 583-R Fox Source and Identity Audit
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage583r_fox_source_identity_audit.py"
+      - ".github/workflows/borromean-stage583r-fox-source-identity-audit.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Download Stage 582 candidate archive
+        uses: actions/download-artifact@v4
+        with:
+          name: borromean-stage582-s4-conjugated-filter
+          run-id: 49638601743
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: stage582_artifact
+      - name: Download Stage 583-F survivor certificate
+        uses: actions/download-artifact@v4
+        with:
+          name: borromean-stage583f-s5-finite-quotient-obstruction
+          run-id: 49646800907
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: stage583f_artifact
+      - name: Download Stage 583-Q module certificate
+        uses: actions/download-artifact@v4
+        with:
+          name: borromean-stage583q-fox-module-obstructions
+          run-id: 49651866606
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: stage583q_artifact
+      - name: Reconstruct the exact Stage 583-Q input
+        run: python scripts/borromean_stage583q_prepare_candidates.py
+      - name: Audit source relators and exact Fox identities
+        run: python scripts/borromean_stage583r_fox_source_identity_audit.py

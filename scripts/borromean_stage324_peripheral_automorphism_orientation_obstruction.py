@@ -25,9 +25,13 @@ def main():
     orientation = json.loads(ORIENTATION.read_text(encoding="utf-8"))
 
     assert auto["group"]["order"] == 8
+    group_type = auto["group"].get("abstract_type", auto["group"].get("identified_group", ""))
+    assert "D8" in group_type
+    action = auto["peripheral_action"]
+    raw_matrices = action.get("target_matrices", action.get("image_matrices"))
     matrices = {
         tuple(tuple(row) for row in matrix)
-        for matrix in auto["peripheral_action"]["target_matrices"]
+        for matrix in raw_matrices
     }
     assert matrices == {I, NEG_I}
     assert orientation["status"] == "PREFERRED_LONGITUDE_ORIENTATION_REVERSED_RELATION_CERTIFIED"

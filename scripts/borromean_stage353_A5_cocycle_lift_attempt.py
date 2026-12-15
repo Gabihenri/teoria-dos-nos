@@ -97,7 +97,7 @@ def main():
     K_images = {name: evaluate(word, rho) for name, word in schreier.items()}
     assert evaluate([("s1", -1), ("s4", -1)], K_images) == target
 
-    # A shortest preimage found by breadth-first search in the Cayley graph.
+    # A length-two preimage found in the Cayley graph.
     k0 = [("s1", -1), ("s4", -1)]
     norm0 = multiply_words(k0, apply_sigma(k0, action),
                            apply_sigma(apply_sigma(k0, action), action))

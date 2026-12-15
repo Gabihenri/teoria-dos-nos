@@ -1,4 +1,5 @@
-- [Etapa 531 — cohomologia das extensões centrais](diario_de_pesquisa/etapa-531-cohomologia-extensoes-centrais-2026-12-15.md) — cálculo de H²(BΔ; C_|p|) e identificação das classes das extensões; CI pendente.
+- [Etapa 531 — cohomologia das extensões centrais](diario_de_pesquisa/etapa-531-cohomologia-extensoes-centrais-2026-12-15.md) — cálculo de H²(BΔ; C_|p|) e identificação das classes das extensões; CI aprovada.
+
 - [Etapa 530 — extensão central completa e teste de cisão](diario_de_pesquisa/etapa-530-extensao-central-completa-2026-12-15.md) — forma de Smith, não cisão para Δ=2,3,4 e cisão para Δ=5; CI aprovada.
 
 - [Etapa 529 — classificação da extensão binária](diario_de_pesquisa/etapa-529-classificacao-extensao-binaria-2026-12-15.md) — normalização de paridade da apresentação e identificação de \(G/\langle h^2\rangle\) com os quatro grupos binários poliédricos; CI pendente.

@@ -86,6 +86,25 @@ A bijeção mostra que esses conjuntos de componentes têm a mesma cardinalidade
 
 Essa última interpretação decorre da ação afim de \(C_3\) nas quatro folhas: a parte linear é \(T\), sem vetores fixos não nulos, e o mapa \(I-T\) é invertível. Não se afirma que a preimagem total de cada componente tenha apenas uma folha: são quatro folhas, mas somente uma é individualmente invariante.
 
+
+
+## 4.1. Levantamento geométrico: monodromia e folha fixa única
+
+O quociente orbifold é \(A_4=V_4\rtimes C_3\). A imagem de qualquer isotropia local de ordem três tem a forma \(x=(v,q)\), com \(v\in V_4\). Se \(u\in V_4\) centraliza \(x\), a igualdade
+\[
+(u,1)(v,q)=(v,q)(u,1)
+\]
+na notação semidireta reduz-se a \(u=q(u)\). Como \(V_4^{C_3}=0\), segue
+\[
+C_{A_4}(x)\cap V_4=\{1\}.
+\]
+
+O grupo fundamental de uma componente geodésica singular é o subgrupo cíclico de translações que centraliza seu elemento elíptico. Sua imagem em \(V_4\) é, portanto, trivial. Consequentemente, a preimagem dessa componente no recobrimento regular de grau quatro \(M_K\to M\) consiste em quatro componentes, cada uma mapeando com grau um.
+
+A ação levantada de \(C_3\) permuta essas quatro componentes de modo afim, com parte linear \(q\). Para qualquer termo de translação \(v\), a transformação das folhas tem forma \(x\mapsto v+q(x)\). Como \(I-q\) é invertível em \(V_4\), essa transformação tem exatamente um ponto fixo. Portanto, exatamente uma das quatro componentes levantadas é preservada individualmente por \(C_3\); as outras três são permutadas ciclicamente.
+
+O verificador da Etapa 359 testa exaustivamente os quatro valores de \(v\), os quatro possíveis elementos \(u\in V_4\) e as quatro ações afins nas folhas.
+
 ## 5. O que foi e não foi resolvido
 
 **Provado:** a classificação não abeliana pode ser feita em \(K\) sem perda nem duplicação de classes:

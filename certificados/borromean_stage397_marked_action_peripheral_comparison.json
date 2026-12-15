@@ -1,0 +1,76 @@
+{
+  "actions": {
+    "gamma": "Artin action from Stage 373",
+    "sigma": "m1->m2, m2->m3, m3->m1"
+  },
+  "comparison_marking": "provisional label identification x_i <-> m_i; not asserted to be a group isomorphism",
+  "conclusion": "Under the provisional label identification, gamma and sigma induce the same cyclic permutation on the three meridian conjugacy classes: each gamma(x_i) is conjugate in the free group to sigma(x_i). They do not agree as free-group automorphisms on the generators. The candidate longitude x1*x2*x3 is fixed exactly by gamma and is sent by sigma to its conjugate x1^-1*(x1*x2*x3)*x1. These facts establish peripheral conjugacy-class compatibility for this provisional marking only.",
+  "limitations": [
+    "The identity label map x_i->m_i has not been certified to extend to an isomorphism between the two presented groups.",
+    "Individual conjugators differ, so this does not prove that gamma and sigma differ by one common inner automorphism.",
+    "No equality of normal closures under the proposed marking is established.",
+    "No equivariant ambient isotopy or geometric basepoint-path identification is established."
+  ],
+  "meridian_conjugacy_class_comparison": {
+    "x1": {
+      "abelianization_gamma": [
+        0,
+        1,
+        0
+      ],
+      "abelianization_sigma": [
+        0,
+        1,
+        0
+      ],
+      "conjugator_q_where_gamma_image_qinv_sigma_q": "x1^-1",
+      "free_word_equal": false,
+      "gamma_image": "x1 x2 x1^-1",
+      "same_conjugacy_class": true,
+      "sigma_image_under_identity_marking": "x2"
+    },
+    "x2": {
+      "abelianization_gamma": [
+        0,
+        0,
+        1
+      ],
+      "abelianization_sigma": [
+        0,
+        0,
+        1
+      ],
+      "conjugator_q_where_gamma_image_qinv_sigma_q": "1",
+      "free_word_equal": true,
+      "gamma_image": "x3",
+      "same_conjugacy_class": true,
+      "sigma_image_under_identity_marking": "x3"
+    },
+    "x3": {
+      "abelianization_gamma": [
+        1,
+        0,
+        0
+      ],
+      "abelianization_sigma": [
+        1,
+        0,
+        0
+      ],
+      "conjugator_q_where_gamma_image_qinv_sigma_q": "x3",
+      "free_word_equal": false,
+      "gamma_image": "x3^-1 x1 x3",
+      "same_conjugacy_class": true,
+      "sigma_image_under_identity_marking": "x1"
+    }
+  },
+  "peripheral_longitude_comparison": {
+    "gamma_fixes_longitude_exactly": true,
+    "gamma_image": "x1 x2 x3",
+    "same_conjugacy_class_under_sigma": true,
+    "sigma_image": "x2 x3 x1",
+    "sigma_image_is_x1_inverse_longitude_x1": true,
+    "word": "x1*x2*x3"
+  },
+  "stage": 397
+}

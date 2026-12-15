@@ -355,3 +355,6 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 
 
 - [Etapa 188 — Abelianização e informação periférica dos borromeanos — 14/12/2026](etapa-188-abelianizacao-informacao-periferica-borromeanos-2026-12-14.md) — registra a base meridiana de H1 e a distinção entre longitude preferida e paralelo enquadrado.
+
+
+- [Etapa 189 — O quociente G₂/G₃ e as classes comutadoras dos borromeanos — 14/12/2026](etapa-189-quociente-g2-g3-classes-comutadoras-borromeanos-2026-12-14.md) — registra a identificação do módulo de grau dois e as verificações de Magnus.

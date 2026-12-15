@@ -1,4 +1,5 @@
-- [Etapa 532 — órbitas de automorfismos e isomorfismo das extensões — 15/12/2026](etapa-532-orbitas-automorfismos-extensoes-2026-12-15.md) — transitividade nas classes geradoras e classificação por (Δ, |p|); CI pendente.
+- [Etapa 532 — órbitas de automorfismos e isomorfismo das extensões — 15/12/2026](etapa-532-orbitas-automorfismos-extensoes-2026-12-15.md) — transitividade nas classes geradoras e classificação por (Δ, |p|); CI aprovada.
+
 - [Etapa 531 — cohomologia das extensões centrais — 15/12/2026](etapa-531-cohomologia-extensoes-centrais-2026-12-15.md) — multiplicadores de Schur, grupos Ext e classe da extensão; CI aprovada.
 
 - [Etapa 530 — extensão central completa e teste de cisão — 15/12/2026](etapa-530-extensao-central-completa-2026-12-15.md) — obstruções à cisão e decomposição do caso icosaédrico; CI aprovada.

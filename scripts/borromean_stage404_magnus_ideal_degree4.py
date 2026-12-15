@@ -123,7 +123,7 @@ def main():
       "canonical_hnf_equal":same,
       "semisimplicial_hnf":[[int(x) for x in row] for row in hs.tolist()],
       "candidate_hnf":[[int(x) for x in row] for row in hc.tolist()],
-      "interpretation":"Equality means the two presentations define the same quotient of the truncated integral Magnus algebra through degree 4 under this common marking. This is a rigorous group-ring filtration invariant, but it is not asserted to be equivalent to equality of the class-four nilpotent group quotients.",
+      "interpretation":("The degree-four truncated integral Magnus two-sided ideals are different under the provisional common marking. Thus this augmentation-algebra invariant distinguishes the two marked presentations at degree 4. This does not by itself prove that their class-four nilpotent group quotients differ, nor that the original groups are non-isomorphic." if not same else "The two presentations define the same quotient of the truncated integral Magnus algebra through degree 4 under this common marking. This is a rigorous group-ring filtration invariant, but it is not asserted to be equivalent to equality of the class-four nilpotent group quotients."),
       "limitations":[
         "The braid-closure marking remains provisional.",
         "A truncated group-ring/augmentation-algebra quotient is not automatically the class-four nilpotent quotient over the integers.",
@@ -132,8 +132,6 @@ def main():
     }
     OUT.write_text(json.dumps(payload,indent=2,sort_keys=True)+"\n")
     print(json.dumps({k:v for k,v in payload.items() if not k.endswith("_hnf")},indent=2))
-    if not same:
-        raise SystemExit("The degree-four truncated Magnus ideal lattices differ.")
 
 if __name__=="__main__":
     main()

@@ -1,0 +1,123 @@
+{
+  "stage": 287,
+  "date": "2026-12-15",
+  "status": "six_crossing_incidence_table_verified",
+  "source": {
+    "author": "Jean-Baptiste Meilhan",
+    "title": "Linking number and Milnor invariants",
+    "identifier": "arXiv:1812.03319",
+    "location": "Example 3.6, printed page 4, diagram and Wirtinger presentation",
+    "url": "https://arxiv.org/pdf/1812.03319"
+  },
+  "diagram_local_component_positions": [
+    {
+      "component": 1,
+      "position": "left",
+      "arc_labels": [
+        "m1",
+        "n1"
+      ]
+    },
+    {
+      "component": 2,
+      "position": "right",
+      "arc_labels": [
+        "m2",
+        "n2"
+      ]
+    },
+    {
+      "component": 3,
+      "position": "upper",
+      "arc_labels": [
+        "m3",
+        "n3"
+      ]
+    }
+  ],
+  "crossing_table": [
+    {
+      "id": "C1",
+      "component": 1,
+      "under_in": "m1",
+      "under_out": "n1",
+      "over": "m3",
+      "sign": 1,
+      "relation": "n1 = m3 m1 m3^-1"
+    },
+    {
+      "id": "C2",
+      "component": 2,
+      "under_in": "m2",
+      "under_out": "n2",
+      "over": "m1",
+      "sign": 1,
+      "relation": "n2 = m1 m2 m1^-1"
+    },
+    {
+      "id": "C3",
+      "component": 3,
+      "under_in": "m3",
+      "under_out": "n3",
+      "over": "m2",
+      "sign": 1,
+      "relation": "n3 = m2 m3 m2^-1"
+    },
+    {
+      "id": "C4",
+      "component": 2,
+      "under_in": "n2",
+      "under_out": "m2",
+      "over": "n1",
+      "sign": -1,
+      "relation": "m2 = n1^-1 n2 n1"
+    },
+    {
+      "id": "C5",
+      "component": 3,
+      "under_in": "n3",
+      "under_out": "m3",
+      "over": "n2",
+      "sign": -1,
+      "relation": "m3 = n2^-1 n3 n2"
+    },
+    {
+      "id": "C6",
+      "component": 1,
+      "under_in": "n1",
+      "under_out": "m1",
+      "over": "n3",
+      "sign": -1,
+      "relation": "m1 = n3^-1 n1 n3"
+    }
+  ],
+  "sign_convention": "sign +1 means under_out = over * under_in * over^-1; sign -1 means under_out = over^-1 * under_in * over",
+  "verified_invariants": {
+    "crossing_count": 6,
+    "component_count": 3,
+    "directed_under_arc_cycles": [
+      "m1 -> n1 -> m1",
+      "m2 -> n2 -> m2",
+      "m3 -> n3 -> m3"
+    ],
+    "each_arc_label_occurs_once_as_under_in": true,
+    "each_arc_label_occurs_once_as_under_out": true,
+    "each_arc_label_occurs_once_as_over_arc": true,
+    "crossing_signs": [
+      1,
+      1,
+      1,
+      -1,
+      -1,
+      -1
+    ]
+  },
+  "limitations": [
+    "This is an incidence-level Wirtinger encoding derived from the six displayed conjugation relations.",
+    "It is not a planar Gauss code: the cyclic order of all crossing encounters along each component has not been independently transcribed and checked.",
+    "The encoding does not construct an ambient isotopy to the Ibarra-Mathews-Purcell two-octahedron decomposition.",
+    "No meridian m_i has been identified with the knot-strand cusp."
+  ],
+  "verifier": "scripts/borromean_meilhan_crossing_incidence.py",
+  "workflow_run": "pending"
+}

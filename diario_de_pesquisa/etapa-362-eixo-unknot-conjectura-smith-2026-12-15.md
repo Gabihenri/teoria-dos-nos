@@ -23,7 +23,7 @@ A Etapa 361 já mostrou que o conjunto fixo é uma única circunferência.
 
 ## 2. Conjectura de Smith
 
-A conjectura de Smith, demonstrada para difeomorfismos de \(S^3\), afirma que o conjunto fixo de um difeomorfismo periódico, orientador e não trivial de \(S^3\), se não vazio, é um círculo não trivialmente entrelaçado? Não: é um círculo **não knotted**, isto é, um unknot. Mais precisamente, a ação é conjugada a uma rotação linear padrão.
+A conjectura de Smith, demonstrada para difeomorfismos de \(S^3\), afirma que o conjunto fixo de um difeomorfismo periódico, orientador e não trivial de \(S^3\), se não vazio, é um círculo **não enodado** (um unknot). Mais precisamente, a ação é conjugada a uma rotação linear padrão.
 
 Aplicando o teorema à extensão \(F:S^3\to S^3\):
 \[

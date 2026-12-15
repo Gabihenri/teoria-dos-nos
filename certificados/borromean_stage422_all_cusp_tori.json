@@ -90,5 +90,11 @@
     "status": "passed",
     "arithmetic": "exact rational row reduction",
     "note": "The verifier's finite computation was independently reproduced using the face-pairing data; GitHub Actions run not yet visible."
+  },
+  "github_actions": {
+    "workflow_run_id": 49525229444,
+    "run_url": "https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49525229444",
+    "conclusion": "success",
+    "job": "verify-stage422"
   }
 }

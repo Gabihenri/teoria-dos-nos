@@ -1,0 +1,131 @@
+name: Borromean Stage 583-K GL(3,2) Quotient Test
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage583k_prepare_candidates.py"
+      - "scripts/borromean_stage583k_gl32_candidate_test.cpp"
+      - ".github/workflows/borromean-stage583k-gl32-candidate-test.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Download Stage 582 candidate archive
+        uses: actions/download-artifact@v4
+        with:
+          name: borromean-stage582-s4-conjugated-filter
+          run-id: 49638601743
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: stage582_artifact
+      - name: Download Stage 583-F survivor certificate
+        uses: actions/download-artifact@v4
+        with:
+          name: borromean-stage583f-s5-finite-quotient-obstruction
+          run-id: 49646800907
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: stage583f_artifact
+      - name: Prepare candidate words
+        run: python scripts/borromean_stage583k_prepare_candidates.py
+      - name: Compile GL(3,2) quotient tester
+        run: g++ -O3 -std=c++17 scripts/borromean_stage583k_gl32_candidate_test.cpp -o /tmp/borromean-stage583k
+      - name: Enumerate GL(3,2) homomorphisms and test candidates
+        run: |
+          mkdir -p certificados
+          /tmp/borromean-stage583k certificados/borromean_stage583k_gl32_candidate_obstructions.json < stage583k_inputs.txt
+      - name: Independently validate all orbit representatives and candidate results
+        run: |
+          python - <<'PY'
+          import itertools, json
+          from pathlib import Path
+          c=json.loads(Path("certificados/borromean_stage583k_gl32_candidate_obstructions.json").read_text())
+          it=iter(Path("stage583k_inputs.txt").read_text().split())
+          nc=int(next(it)); candidates={}
+          for _ in range(nc):
+              k=int(next(it));idx=int(next(it));words=[]
+              for _j in range(3):
+                  n=int(next(it));words.append(tuple(int(next(it)) for _ in range(n)))
+              candidates[(k,idx)]=words
+          assert c["stage"]=="583-K"
+          assert c["status"]=="complete_GL32_homomorphism_orbit_test_of_612_candidates"
+          assert c["group"]=="GL(3,2)" and c["isomorphic_to"]=="PSL(2,7)"
+          assert c["order"]==c["search"]["ordered_m2_m3_pairs_examined"]**0+168
+          assert c["faithful_degree"]==7 and nc==612
+          reps=c["orbit_representatives"];sizes=c["orbit_sizes"]
+          assert len(reps)==len(sizes)==c["search"]["simultaneous_conjugacy_orbits"]
+          assert sum(sizes)==c["search"]["valid_homomorphisms"]
+          assert c["search"]["orbit_coverage"]==c["search"]["valid_homomorphisms"]
+          assert all(1<=s<=168 and 168%s==0 for s in sizes)
+          elems=[]
+          for a in range(8):
+            for b in range(8):
+              for d in range(8):
+                m=(a,b,d)
+                if all(any(((row&x).bit_count()&1) for row in m) for x in range(1,8)):
+                  # Reject singular matrices by checking injectivity on all nonzero vectors.
+                  images=[sum((((row&x).bit_count()&1)<<i) for i,row in enumerate(m)) for x in range(1,8)]
+                  if len(set(images))==7 and 0 not in images: elems.append(m)
+          elems=sorted(elems)
+          assert len(elems)==168
+          eid={m:i for i,m in enumerate(elems)}
+          def prod(a,b):
+              return tuple(__import__("functools").reduce(int.__xor__,
+                  [b[j] for j in range(3) if (a[i]>>j)&1],0) for i in range(3))
+          mult=[[eid[prod(a,b)] for b in elems] for a in elems]
+          identity=eid[(1,2,4)]
+          inv=[]
+          for i in range(168):
+              inv.append(next(j for j in range(168) if mult[i][j]==identity and mult[j][i]==identity))
+          rels=[
+            [2,-3,-2,3,1,-3,2,3,-2,-1],
+            [3,-1,-3,1,2,-1,3,1,-3,-2],
+            [1,-2,-1,2,3,-2,1,2,-1,-3]
+          ]
+          def ev(w,ass):
+              v=identity
+              for x in w:
+                  g=ass[abs(x)-1]
+                  v=mult[v][g if x>0 else inv[g]]
+              return v
+          for ass in reps:
+              assert all(ev(r,ass)==identity for r in rels)
+          witnesses={(w["pattern_index"],w["candidate_index_in_stage582"]):w
+                     for w in c["separation_witnesses"]}
+          survivors={(p["pattern_index"],idx) for p in c["per_sign_pattern"] for idx in p["survivors"]}
+          assert len(witnesses)==len(c["separation_witnesses"])
+          assert set(witnesses).isdisjoint(survivors)
+          assert set(witnesses)|survivors==set(candidates)
+          for key,w in witnesses.items():
+              ass=w["assignment_indices"]
+              assert list(ass)==list(reps[w["orbit_representative_index"]])
+              assert all(ev(r,ass)==identity for r in rels)
+              ri=int(w["relator"][1:])-1
+              image=ev(candidates[key][ri],ass)
+              assert image!=identity
+              assert list(elems[image])==w["nonidentity_matrix_rows"]
+          for key in survivors:
+              for ass in reps:
+                  assert all(ev(word,ass)==identity for word in candidates[key])
+          expected=sum(w["orbit_representative_index"]+1 for w in witnesses.values())+len(survivors)*len(reps)
+          assert c["search"]["candidate_orbit_pairs_tested"]==expected
+          assert c["summary"]["separated_by_GL32"]==len(witnesses)
+          assert c["summary"]["not_separated_by_any_GL32_homomorphism"]==len(survivors)
+          print("Stage 583-K: PASS — GL(3,2) homomorphism orbits and all candidate results validated.")
+          print(json.dumps(c["summary"],indent=2))
+          PY
+      - name: Upload Stage 583-K certificate
+        uses: actions/upload-artifact@v4
+        with:
+          name: borromean-stage583k-gl32-candidate-obstructions
+          path: certificados/borromean_stage583k_gl32_candidate_obstructions.json
+          if-no-files-found: error

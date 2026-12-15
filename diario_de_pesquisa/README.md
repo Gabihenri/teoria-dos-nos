@@ -1,3 +1,4 @@
+- [Etapa 516 — transformações de Tietze e grupo do trevo — 15/12/2026](etapa-516-transformacoes-tietze-trevo-2026-12-15.md) — mudança explícita de geradores e equivalência de apresentações; CI aprovada (run 49608194088).
 - [Etapa 515 — apresentações de Wirtinger — 15/12/2026](etapa-515-apresentacoes-wirtinger-2026-12-15.md) — grupos fundamentais do Hopf e do trevo; CI aprovada (run 49607892742).
 - [Etapa 514 — grupos fundamentais: Hopf e unlink — 15/12/2026](etapa-514-grupo-fundamental-hopf-2026-12-15.md) — comparação entre o grupo abeliano do Hopf e o grupo livre não abeliano do unlink; CI aprovada (run 49607089478).
 - [Etapa 513 — enlace de Hopf — 15/12/2026](etapa-513-enlace-hopf-2026-12-15.md) — cálculo do linking, módulo de Alexander e Jones para o fecho positivo de σ₁²; CI aprovada (run 49606837485).

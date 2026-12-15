@@ -265,14 +265,6 @@
     "closure_relators": {
       "r1": [
         [
-          "x1",
-          -1
-        ],
-        [
-          "x1",
-          1
-        ],
-        [
           "x2",
           1
         ],
@@ -495,6 +487,7 @@
     "beta_is_gamma_cubed": true,
     "beta_preserves_boundary_word_exactly": true,
     "closure_relators_recomputed_exactly": true,
+    "gamma_commutes_with_beta": true,
     "gamma_commutes_with_beta_and_preserves_closure_normal_closure": true,
     "gamma_has_order_three_after_borromean_filling": true,
     "gamma_is_free_group_automorphism_from_artin_generators": true,

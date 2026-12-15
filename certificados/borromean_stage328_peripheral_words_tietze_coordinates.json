@@ -59,7 +59,7 @@
     "longitude_matches_exact_six_letter_expression": true,
     "both_words_use_only_remaining_generators": true
   },
-  "interpretation": "The computational cusp meridian is represented by the single remaining generator g665 in the reduced presentation. Its longitude is g68^-1[g665,g668]g68. This is an exact coordinate description in the Tietze basis and may constrain a future marked identification.",
+  "interpretation": "The computational cusp meridian is represented by the single remaining generator g665 in the reduced presentation. Its longitude is the exact six-letter word g68^-1 g665 g668 g665^-1 g68 g668^-1. This coordinate expression may constrain a future marked identification; no commutator simplification is asserted.",
   "limitations": [
     "The generators g68, g665, g668 are not identified with m1, m2, m3.",
     "The expression of the peripheral words in a three-generator presentation is not a map to the Wirtinger presentation.",

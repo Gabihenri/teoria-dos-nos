@@ -393,3 +393,4 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 - [Etapa 219 — Assfericidade da apresentação dos Borromeanos e resolução sobre ZG](diario_de_pesquisa/etapa-219-assfericidade-apresentacao-resolucao-zg-2026-12-15.md) — prova que o complexo de dois relatores é uma espinha assférica e identifica sua filtragem com a resolução de Anick.
 
 - [Etapa 220 — Derivadas de Fox completas, homologia trivial e espectral de Tor](diario_de_pesquisa/etapa-220-fox-completo-homologia-espectral-tor-2026-12-15.md) — calcula o diferencial celular integral completo e prepara cálculos com coeficientes locais sem presumir convergência não provada.
+- [Etapa 221 — Caracteres abelianos e cohomologia com sistemas locais](diario_de_pesquisa/etapa-221-caracteres-abelianos-cohomologia-sistemas-locais-2026-12-15.md) — calcula a cohomologia de todos os caracteres de posto um; os postos do diferencial de Fox dependem apenas de quantos entre α, β, γ são diferentes de 1.

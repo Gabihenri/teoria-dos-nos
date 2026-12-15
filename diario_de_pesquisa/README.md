@@ -452,3 +452,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa 225 — Produto cup com coeficientes triviais: cálculo topológico e limite dos sistemas locais — 15/12/2026](etapa-225-produto-cup-coeficientes-triviais-2026-12-15.md) — estabelece o anulamento do produto cup de grau um com coeficientes triviais via números de ligação; mantém produtos locais pendentes até a construção de uma diagonal equivariante.
 
 - [Etapa 226 — Produto de Massey triplo dos Borromeanos e o invariante de Milnor — 15/12/2026](etapa-226-massey-triplo-milnor-borromeanos-2026-12-15.md) — registra o produto triplo meridiano não nulo, sem indeterminação, e sua coordenada de fronteira primitiva ±(1,0,−1), com base no teorema clássico de Massey.
+
+- [Etapa 227 — Cociclos meridianos na resolução de Fox e auditoria da construção de Massey — 15/12/2026](etapa-227-cociclos-meridianos-auditoria-massey-fox-2026-12-15.md) — explicita os cociclos meridianos e documenta a necessidade de uma diagonal celular antes de calcular produtos em cochains.

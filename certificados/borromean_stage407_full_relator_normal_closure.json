@@ -1,0 +1,85 @@
+{
+  "basis": {
+    "g665": 1,
+    "g668": 3,
+    "g68": 2
+  },
+  "bounded_search_complete_for_stated_bounds": true,
+  "candidate_generator_change": {
+    "x1": "x1",
+    "x2": "x2",
+    "x3": "x3^-1"
+  },
+  "candidate_membership_count": 1,
+  "candidate_relator_lengths_after_change": [
+    12,
+    10,
+    22
+  ],
+  "candidate_relators_in_semisimplicial_normal_closure": [
+    null,
+    {
+      "factors": [
+        {
+          "conjugator": [
+            -1,
+            2
+          ],
+          "relator_index": 1,
+          "sign": -1
+        }
+      ],
+      "number_of_conjugate_factors": 1
+    },
+    null
+  ],
+  "conjugator_count": 43,
+  "conjugators_searched": "all reduced words in three generators of length at most 2",
+  "direct_cyclic_conjugacy_matrix": [
+    [
+      null,
+      null
+    ],
+    [
+      null,
+      {
+        "cyclic_shift": 8,
+        "sign": -1
+      }
+    ],
+    [
+      null,
+      null
+    ]
+  ],
+  "interpretation": "A positive witness proves the stated normal-closure membership exactly. A missing witness means only that this bounded search did not find one; it does not prove non-membership. Equality of the full normal closures, and hence an isomorphism of the presented groups under this marking, follows only if both inclusion lists are completely certified.",
+  "limitations": [
+    "This is a finite search, not a decision procedure for normal-closure membership.",
+    "Only products of at most two conjugates are searched.",
+    "Conjugators have reduced length at most two.",
+    "The braid-axis candidate's geometric identification with the original link pair remains a separate issue."
+  ],
+  "normal_closure_search": "each target tested against products of one or two conjugates of source relators or their inverses",
+  "semisimplicial_membership_count": 1,
+  "semisimplicial_relator_lengths": [
+    10,
+    10
+  ],
+  "semisimplicial_relators_in_candidate_normal_closure": [
+    null,
+    {
+      "factors": [
+        {
+          "conjugator": [
+            -2,
+            1
+          ],
+          "relator_index": 1,
+          "sign": -1
+        }
+      ],
+      "number_of_conjugate_factors": 1
+    }
+  ],
+  "stage": 407
+}\n

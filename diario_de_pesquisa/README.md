@@ -646,3 +646,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa 338 — Busca limitada de cociclos no grupo livre — 15/12/2026](etapa-338-busca-limitada-cociclos-livres-2026-12-15.md) — 39 cociclos livres de comprimento até 5 têm testemunhas de coboundário de comprimento até 6; o resultado não classifica os cociclos do quociente G.
 - [Etapa 339 — Órbita dos relatores sob a simetria — 15/12/2026](etapa-339-orbita-relatores-sob-simetria-2026-12-15.md) — calcula exatamente σ(A), σ(B) e as segundas imagens; confirma σ³=1, mas ainda exige certificados explícitos no fecho normal.
 - [Etapa 340 — Certificados explícitos no fecho normal — 15/12/2026](etapa-340-certificados-fecho-normal-sigma-2026-12-15.md) — usa Nielsen + simetria cíclica de Wirtinger para obter σ(A)=B⁻¹ yA⁻¹y⁻¹ e σ(B)=zAz⁻¹ por redução livre; fecha a invariância do relator normal, mas não classifica H¹(C₃,G).
+
+- [Etapa 341 — Redução da cohomologia abeliana e do quociente A4 — 15/12/2026](etapa-341-reducao-cohomologia-abeliana-a4-2026-12-15.md) — anula as obstruções em Z³ e V₄ e reduz cada classe a cociclo no núcleo de índice quatro; não conclui trivialidade de H¹(C₃,G).

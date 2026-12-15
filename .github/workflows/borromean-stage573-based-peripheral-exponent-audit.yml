@@ -1,0 +1,42 @@
+name: Borromean Based Peripheral Exponent Audit Stage 573
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage573_based_peripheral_exponent_audit.py"
+      - ".github/workflows/borromean-stage573-based-peripheral-exponent-audit.yml"
+      - "certificados/borromean_stage573_based_peripheral_exponent_audit.json"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Recompute based peripheral exponent audit
+        run: python scripts/borromean_stage573_based_peripheral_exponent_audit.py
+      - name: Validate certificate
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          c=json.loads(Path("certificados/borromean_stage573_based_peripheral_exponent_audit.json").read_text())
+          assert c["stage"]==573
+          s=c["summary"]
+          assert s["based_peripheral_pairs_checked"]==3
+          assert s["candidate_markings_checked"]==3
+          assert s["candidate_pair_actions_checked"]==9
+          assert s["all_based_meridians_have_expected_unit_exponent_sum"]
+          assert s["all_based_longitudes_have_zero_ambient_H1_class"]
+          assert s["all_signed_actions_transport_meridian_lines_to_signed_unit_vectors"]
+          assert s["all_signed_actions_preserve_zero_longitude_exponent_sums"]
+          assert not s["nonabelian_peripheral_transport_established"]
+          print("Stage 573 based peripheral exponent audit: PASS")
+          PY
+          git diff --exit-code -- certificados/borromean_stage573_based_peripheral_exponent_audit.json

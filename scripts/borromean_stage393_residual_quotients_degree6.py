@@ -53,19 +53,16 @@ def coord_keys(maxdeg=N):
  return ["".join(x) for n in range(3,maxdeg+1) for x in product(ALPH,repeat=n)]
 def matrix(cols,keys):
  return [[col.get(k,Q(0)) for col in cols] for k in keys]
+def domain_matrix(A):
+ return DomainMatrix.from_list([[SYMPY_QQ(int(x.numerator),int(x.denominator)) for x in row] for row in A],SYMPY_QQ)
 def rank_exact(A):
  if not A or not A[0]:return 0
- # SymPy DomainMatrix uses exact rational arithmetic and fraction-free algorithms.
- dm=DomainMatrix.from_list([[SYMPY_QQ(int(x.numerator),int(x.denominator)) for x in row] for row in A],SYMPY_QQ)
- return dm.rank()
+ return domain_matrix(A).rank()
 def independent_columns(A):
- # Exact greedy basis; rank checks are over Q.
- chosen=[];r=0
- for j in range(len(A[0])):
-  trial=chosen+[j]
-  rr=rank_exact([[row[k] for k in trial] for row in A])
-  if rr>r:chosen.append(j);r=rr
- return chosen
+ # Pivot columns of exact RREF give a basis without repeated rank computations.
+ if not A or not A[0]:return []
+ _,pivots=domain_matrix(A).rref()
+ return list(pivots)
 def sparse_vec(v,keys):
  return [{"word":k,"coefficient":str(x)} for k,x in zip(keys,v) if x]
 def main():
@@ -86,12 +83,13 @@ def main():
  intersection=ranks["Wirtinger"]+ranks["candidate_inverses"]-ranks["combined"]
  # Find explicit complements: independent W columns, then C columns extending their span, and vice versa.
  wbase=independent_columns(WA); cbase=independent_columns(CA)
- wplusc=independent_columns([[row[j] for j in wbase+Cidx] for row in A])
- cplusw=independent_columns([[row[j] for j in cbase+Widx] for row in A])
- wset=set(wbase); cset=set(cbase)
- # The new indices in each extension are representatives modulo the other ideal.
- c_res=[j for j in wplusc if j not in wset]
- w_res=[j for j in cplusw if j not in cset]
+ wplusc_positions=independent_columns([[row[j] for j in wbase+Cidx] for row in A])
+ cplusw_positions=independent_columns([[row[j] for j in cbase+Widx] for row in A])
+ wplusc_actual=[(wbase+Cidx)[p] for p in wplusc_positions]
+ cplusw_actual=[(cbase+Widx)[p] for p in cplusw_positions]
+ # The new actual columns in each extension represent bases modulo the other ideal.
+ c_res=[j for j in wplusc_actual if j in Cidx]
+ w_res=[j for j in cplusw_actual if j in Widx]
  assert len(c_res)==ranks["combined"]-ranks["Wirtinger"]
  assert len(w_res)==ranks["combined"]-ranks["candidate_inverses"]
  # Prefix-degree ranks expose the associated filtration growth.

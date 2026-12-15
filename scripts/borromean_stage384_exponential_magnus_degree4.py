@@ -82,7 +82,7 @@ def main():
   bv=[Fraction(expansions[b]["degree4"].get(x,0)) for x in LYNDON4]
   diff=[x+y for x,y in zip(av,bv)];rows.append(diff);assert any(diff)
   comparisons[a+" vs "+b+"^-1"]={"degree3_classes_match_after_inversion":True,"wirtinger_degree4":sparse(av,LYNDON4),"candidate_degree4":sparse(bv,LYNDON4),"degree4_difference_R_minus_log_inverse_candidate":sparse(diff,LYNDON4),"difference_nonzero":True}
- expected=[{"0021":"-1","0122":"1"},{"0211":"-1","0221":"-1"},{"0122":"1","0212":"3","0221":"2"}]
+ expected=[{"0021":-1,"0122":1},{"0211":-1,"0221":-1},{"0122":1,"0212":3,"0221":2}]
  actual=[sparse(r,LYNDON4) for r in rows];assert actual==expected
  assert all(x.denominator==1 for r in rows for x in r)
  minors=[abs(det3(*[[r[j] for j in cols] for r in rows])) for cols in combinations(range(18),3)]

@@ -540,3 +540,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa 269 — Avaliação das classes meridianas nos ciclos periféricos — 15/12/2026](etapa-269-avaliacao-classes-meridianas-ciclos-perifericos-2026-12-15.md) — calcula a restrição cohomológica periférica usando números de ligação nulos dos Borromeanos e separa esse resultado dos valores de cochains em arestas, ainda pendentes.
 
 - [Etapa 270 — Auditoria da identificação geométrica da cúspide strand — 15/12/2026](etapa-270-auditoria-identificacao-geometrica-cuspide-strand-2026-12-15.md) — identifica documentalmente a cúspide como *knot strand* e mantém aberta, por falta de mapa marcado entre os diagramas, a permutação para os rótulos m₁,m₂,m₃.
+
+- [Etapa 271 — Órbitas orientadas de arestas e cadeias periféricas — 15/12/2026](etapa-271-orbitas-arestas-cadeias-perifericas-cuspide-strand-2026-12-15.md) — constrói os IDs e orientações das 36 arestas do toro da *knot strand* e dá representantes integrais explícitos para os ciclos meridiano e longitude; a correspondência com m₁,m₂,m₃ continua aberta.

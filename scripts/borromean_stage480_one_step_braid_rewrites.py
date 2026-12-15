@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Stage 480: one-step braid-relation rewrites and inverse-pair insertions."""
+"""Stage 480: one-step rewrites with exact cyclic-profile memoization."""
 from __future__ import annotations
 import itertools
 import json

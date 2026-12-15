@@ -1,21 +1,146 @@
 {
   "stage": 426,
-  "status": "verifier_published_execution_pending",
+  "status": "verified_github_actions_success",
   "source": "scripts/borromean_semisimplicial_core.py",
   "verifier": "scripts/borromean_stage426_boundary_component_homology.py",
-  "method": "Restrict boundary chain matrices d1 and d2 to connected components; exact modular Gaussian elimination over F2, F3 and F1000003. Repeated degenerate faces are accumulated with integer coefficients before reduction.",
-  "checks_encoded": [
-    "three connected boundary components",
-    "each component has Betti numbers (1,2,1) over F2",
-    "same over F3",
-    "same over F1000003",
-    "Euler characteristic zero per component"
+  "method": "Restrict boundary chain matrices d1 and d2 to each connected component; exact modular Gaussian elimination over F2, F3 and F1000003. Repeated degenerate faces are accumulated as integer coefficients.",
+  "total_boundary_cells": {
+    "vertices": 96,
+    "edges": 288,
+    "faces": 192
+  },
+  "components": [
+    {
+      "boundary_component": 1,
+      "cells": {
+        "vertices": 12,
+        "edges": 36,
+        "faces": 24
+      },
+      "euler_characteristic": 0,
+      "field_homology": {
+        "2": {
+          "rank_d1": 11,
+          "rank_d2": 23,
+          "betti": [
+            1,
+            2,
+            1
+          ]
+        },
+        "3": {
+          "rank_d1": 11,
+          "rank_d2": 23,
+          "betti": [
+            1,
+            2,
+            1
+          ]
+        },
+        "1000003": {
+          "rank_d1": 11,
+          "rank_d2": 23,
+          "betti": [
+            1,
+            2,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "boundary_component": 2,
+      "cells": {
+        "vertices": 72,
+        "edges": 216,
+        "faces": 144
+      },
+      "euler_characteristic": 0,
+      "field_homology": {
+        "2": {
+          "rank_d1": 71,
+          "rank_d2": 143,
+          "betti": [
+            1,
+            2,
+            1
+          ]
+        },
+        "3": {
+          "rank_d1": 71,
+          "rank_d2": 143,
+          "betti": [
+            1,
+            2,
+            1
+          ]
+        },
+        "1000003": {
+          "rank_d1": 71,
+          "rank_d2": 143,
+          "betti": [
+            1,
+            2,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "boundary_component": 3,
+      "cells": {
+        "vertices": 12,
+        "edges": 36,
+        "faces": 24
+      },
+      "euler_characteristic": 0,
+      "field_homology": {
+        "2": {
+          "rank_d1": 11,
+          "rank_d2": 23,
+          "betti": [
+            1,
+            2,
+            1
+          ]
+        },
+        "3": {
+          "rank_d1": 11,
+          "rank_d2": 23,
+          "betti": [
+            1,
+            2,
+            1
+          ]
+        },
+        "1000003": {
+          "rank_d1": 11,
+          "rank_d2": 23,
+          "betti": [
+            1,
+            2,
+            1
+          ]
+        }
+      }
+    }
   ],
+  "checks": {
+    "three_connected_components": true,
+    "each_component_betti_1_2_1_over_F2_F3_F1000003": true,
+    "each_component_euler_zero": true
+  },
+  "workflow_run": {
+    "id": 49526619038,
+    "url": "https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49526619038",
+    "job": "verify-stage426",
+    "conclusion": "success"
+  },
   "limitations": [
-    "No observed GitHub Actions run at publication time.",
-    "No integral Smith normal form; modular ranks do not exclude all possible torsion.",
+    "No integral Smith normal form; modular ranks do not exclude torsion at all primes.",
     "No induced H1 inclusion map into compact core.",
+    "The combinatorial component labels are not matched to the separately reconstructed cusp-link labels.",
     "No meridian, preferred longitude, or based peripheral path identified."
   ],
-  "workflow_run": "not_observed"
+  "observation": "The component cell counts are (12,36,24), (72,216,144), and (12,36,24), not the equal (32,96,64) distribution previously encoded as an expectation in Stage 425. All three components have the same tested field homology as a torus."
 }

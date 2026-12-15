@@ -56,6 +56,7 @@
         ],
         "dual_path_tetrahedra": [
           0,
+          1,
           4
         ],
         "endpoint_type": "unlabelled crossing-circle cusp"

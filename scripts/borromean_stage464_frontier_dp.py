@@ -99,7 +99,7 @@ def frontier_dp(strands, word):
         if not 0 <= i < strands - 1 or sign not in (-1, 1):
             raise ValueError("invalid braid generator/sign")
     # Top and frontier endpoints are initially all distinct.
-    initial = tuple(range(2 * strands))
+    initial = tuple(range(strands)) + tuple(range(strands))
     states = {initial: sp.Integer(1)}
     layer_sizes = [1]
     transitions = 0

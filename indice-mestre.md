@@ -618,3 +618,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 - [Etapa 352 — Quocientes equivariantes em A5 e cohomologia torcida](diario_de_pesquisa/etapa-352-quocientes-A5-e-cohomologia-torcida-2026-12-15.md) — 240 representações com imagem K=A5 e duas classes em H1(C3,A5).
 
 - [Etapa 353 — Tentativa explícita de levantamento do cociclo de A5](diario_de_pesquisa/etapa-353-tentativa-levantamento-cociclo-A5-2026-12-15.md) — preimagem por comutador com norma abelianizada nula; identidade em K ainda não decidida.
+
+- [Etapa 354 — Busca ampliada de Van Kampen para a norma do levantamento de A5](diario_de_pesquisa/etapa-354-busca-ampliada-van-kampen-norma-A5-2026-12-15.md) — 5.200 conjugados assinados e 27.040.000 pares testados; busca negativa dentro dos limites.

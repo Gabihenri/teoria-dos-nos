@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Stage 432: primitive integral generators of the three peripheral-map kernels.
 
-Audit note: quotient representatives are not required to be orthogonal to face relations.
+Audit note: quotient representatives are not required to be orthogonal to face relations. Source multiplier lengths are checked against the Stage 431 generator counts.
 
 Starting from the exact Stage 431 presentation maps, use a unimodular column
 change that sends the primitive map row k to (1,0,...,0). The remaining

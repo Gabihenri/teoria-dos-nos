@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Stage 315: detect the homology class of the Stage 314 path-difference loop.
 
+This verifier is included in the main Python workflow.
+
 A global integral 1-cocycle is reconstructed from the Stage 279 certificate.
 Its value on the closed edge chain p_direct - p_alternate is a homotopy
 invariant. A nonzero value proves the loop nontrivial in H_1 and hence in pi_1.

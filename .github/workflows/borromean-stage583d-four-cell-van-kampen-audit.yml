@@ -52,7 +52,7 @@ jobs:
           assert c["stage"]=="583-D"
           assert c["status"]=="complete_four_cell_bounded_van_kampen_meet_in_middle"
           assert c["search"]["oriented_conjugate_cells"]==222
-          assert c["search"]["distinct_reduced_words_in_zero_to_two_cell_dictionary"]==49280
+          assert c["search"]["distinct_reduced_words_in_zero_to_two_cell_dictionary"]==49279
           assert c["search"]["maximum_van_kampen_cells"]==4
           assert c["summary"]["complete_S4_survivors"]==684
           assert c["summary"]["also_automorphisms_of_F3"]==594

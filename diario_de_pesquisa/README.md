@@ -480,3 +480,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa 239 — Reconstrução combinatória do toro da cúspide da strand — 15/12/2026](etapa-239-reconstrucao-combinatoria-toro-cuspide-strand-2026-12-15.md) — tabela combinatória dos triângulos (t,v) e verificação de reciprocidade dos 72 lados orientados.
 
 - [Etapa 240 — Valências do link e restrição das identificações geométricas — 15/12/2026](etapa-240-valencias-link-restricoes-identificacoes-geometricas-2026-12-15.md) — perfil combinatório dos oito vértices; a identificação geométrica segue em aberto.
+
+- [Etapa 241 — Auditoria dos rótulos triangulares da cúspide da strand — 15/12/2026](etapa-241-auditoria-rotulos-triangulares-cuspide-strand-2026-12-15.md) — a Figura 2.3(b) identifica o tetraedro de origem de cada triângulo, mas falta associar cada ocorrência a v=1,2,3 e transcrever as incidências completas.

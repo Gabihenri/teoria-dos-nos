@@ -544,3 +544,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 - [Etapa 300 — Ação em cadeias dos geradores diedrais](diario_de_pesquisa/etapa-300-acao-cadeias-geradores-diedrais-2026-12-15.md) — calcula as imagens celulares de mu_s e lambda_s por r e s; r age trivialmente em H₁, s age por −I₂.
 
 - [Etapa 301 — Relações diedrais no nível celular](diario_de_pesquisa/etapa-301-relacoes-diedrais-nivel-celular-2026-12-15.md) — verifica r⁴=1, s²=1 e srs=r⁻¹ nos mapas de vértices, arestas, triângulos e ciclos periféricos integrais.
+
+- [Etapa 302 — Equivariância do complexo de cadeias completo](diario_de_pesquisa/etapa-302-equivariancia-complexo-cadeias-2026-12-15.md) — verifica ∂₁F₁=F₀∂₁ e ∂₂F₂=F₁∂₂ em todos os oito automorfismos, nas 36 arestas e 24 faces.

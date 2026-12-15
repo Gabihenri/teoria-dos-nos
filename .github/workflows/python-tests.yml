@@ -40,3 +40,4 @@ jobs:
           python scripts/borromean_strand_cusp_subdivision_map.py
           python scripts/borromean_global_extension_system.py
           python scripts/borromean_solve_global_extension.py
+          python scripts/borromean_audit_global_extension.py

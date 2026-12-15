@@ -63,6 +63,7 @@ def main():
 
     # Match each old peripheral edge orbit to its two vertex-edge flags.
     edge_map = {}
+    edge_global_endpoints = {}
     vertex_map = {}
     for edge_number, orbit in enumerate(cusp.orbits, 1):
         occurrence_maps = []
@@ -81,6 +82,10 @@ def main():
             endpoint_roots = {}
             for label, global_vertex in zip(endpoint_labels, endpoint_globals):
                 vertex_cell = (triangle[0], "v", triangle[1], label)
+                vertex_root = root_of[(vertex_cell,)]
+                if global_vertex in vertex_map:
+                    assert vertex_map[global_vertex] == vertex_root
+                vertex_map[global_vertex] = vertex_root
                 flag = (vertex_cell, edge_cell)
                 assert flag in root_of, (triangle, opposite_corner, flag)
                 endpoint_roots[global_vertex] = root_of[flag]
@@ -96,10 +101,7 @@ def main():
         assert roots[low] != roots[high]
         assert roots[low] in strand_roots and roots[high] in strand_roots
         edge_map[f"e{edge_number:02}"] = (roots[low], roots[high])
-        for global_vertex, root in roots.items():
-            if global_vertex in vertex_map:
-                assert vertex_map[global_vertex] == root
-            vertex_map[global_vertex] = root
+        edge_global_endpoints[f"e{edge_number:02}"] = (low, high)
 
     assert len(edge_map) == 36
     assert len({root for pair in edge_map.values() for root in pair}) == 72
@@ -179,17 +181,17 @@ def main():
             clean(lhs), clean(rhs)
         )
 
-    # Also certify ∂S_1 = S_0∂ on all 36 old edges.
+    # Also certify boundary(S_1) = S_0(boundary) on all 36 old edges,
+    # using the actual boundaries of the two vertex-edge flags.
     for edge, (low_flag, high_flag) in edge_map.items():
-        low_vertex = groups[low_flag][0][0]
-        high_vertex = groups[high_flag][0][0]
         boundary = defaultdict(int)
-        boundary[root_of[(groups[low_flag][0][0],)]] -= 1
-        boundary[root_of[(groups[high_flag][0][0],)]] += 1
-        assert clean(boundary) == {
-            root_of[groups[high_flag][0][0]]: 1,
-            root_of[groups[low_flag][0][0]]: -1,
-        }
+        for flag_root, coefficient in ((low_flag, 1), (high_flag, -1)):
+            vertex_cell, edge_cell = groups[flag_root][0]
+            boundary[root_of[(edge_cell,)]] += coefficient
+            boundary[root_of[(vertex_cell,)]] -= coefficient
+        low_global, high_global = edge_global_endpoints[edge]
+        expected = {vertex_map[high_global]: 1, vertex_map[low_global]: -1}
+        assert clean(boundary) == clean(expected), (edge, clean(boundary), clean(expected))
 
     print("Strand boundary subdivision counts (0,1,2):", dict(sorted(counts.items())))
     print("Old peripheral edges:", len(edge_map))

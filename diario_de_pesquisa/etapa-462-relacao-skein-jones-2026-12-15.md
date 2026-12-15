@@ -117,4 +117,4 @@ Construir um procedimento recursivo de cálculo do Jones por skein:
 - Certificado: \`certificados/borromean_stage462_jones_skein.json\`
 - Workflow: \`.github/workflows/borromean-stage462.yml\`
 
-**Status:** aguardando CI.
+**Status:** homologada; 12 verificações simbólicas exatas aprovadas e CI concluído com sucesso (run 49541366614).

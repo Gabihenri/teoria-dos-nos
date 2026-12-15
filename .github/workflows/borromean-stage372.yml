@@ -1,0 +1,32 @@
+name: Borromean Stage 372 closed-braid axis candidate
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage372_closed_braid_axis_candidate.py"
+      - "certificados/borromean_stage372_closed_braid_axis_candidate.json"
+      - ".github/workflows/borromean-stage372.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  verify-stage372:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Recompute braid and axis candidate data
+        run: |
+          python scripts/borromean_stage372_closed_braid_axis_candidate.py
+          git diff --exit-code -- certificados/borromean_stage372_closed_braid_axis_candidate.json
+      - name: Preserve certificate
+        uses: actions/upload-artifact@v4
+        with:
+          name: borromean-stage372-certificate
+          path: certificados/borromean_stage372_closed_braid_axis_candidate.json
+          if-no-files-found: error

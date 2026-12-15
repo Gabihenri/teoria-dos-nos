@@ -486,3 +486,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 - [Etapa 266 — Lista local das 24 faces do desenvolvimento da Figura 2.3(B) — 15/12/2026](diario_de_pesquisa/etapa-266-lista-local-24-faces-figura-23b-2026-12-15.md) — explicita os três vértices de cada triângulo no desenvolvimento e audita 19 vértices, 42 arestas, 12 de fronteira e 30 interiores.
 
 - [Etapa 267 — Colagens das 12 arestas de fronteira e identificação com o link da cúspide — 15/12/2026](diario_de_pesquisa/etapa-267-colagens-fronteira-link-cuspide-2026-12-15.md) — identifica os seis pares de colagem, as 12 classes de vértices e uma bijeção das 24 faces com os triângulos do link.
+
+- [Etapa 268 — Marcação das 24 faces e ciclos periféricos da cúspide strand — 15/12/2026](diario_de_pesquisa/etapa-268-marcacao-faces-ciclos-perifericos-cuspide-strand-2026-12-15.md) — certifica a correspondência das faces e determina os caminhos orientados μ = V₀→V₄→V₀ e λ = V₀→V₁→V₅→V₃→V₀, com interseção de valor absoluto um.

@@ -512,3 +512,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 - [Etapa 284 — Separação das cúspides e identificação da knot strand — 15/12/2026](diario_de_pesquisa/etapa-284-identificacao-cuspide-knot-strand-2026-12-15.md) — confirma três classes de cúspides (4,24,4), e que μs e λs pertencem à classe de 24 triângulos, identificada documentalmente como knot strand; a correspondência com m₁, m₂ ou m₃ segue não certificada.
 
 - [Etapa 285 — Auditoria da simetria dos rótulos de Wirtinger — 15/12/2026](diario_de_pesquisa/etapa-285-simetria-rotulos-wirtinger-2026-12-15.md) — verifica exatamente a ação cíclica (m_1\mapsto m_2\mapsto m_3\mapsto m_1) na apresentação de Meilhan. A simetria é transitiva; nenhum índice é privilegiado sem uma identificação marcada adicional.
+
+- [Etapa 286 — Transcrição da marcação local do diagrama de Meilhan — 15/12/2026](diario_de_pesquisa/etapa-286-transcricao-marcacao-diagrama-meilhan-2026-12-15.md) — fixa a correspondência local componente 1/2/3 ↔ meridianos m1/m2/m3 e a convenção de meridiano positivo; não identifica ainda a cúspide strand.

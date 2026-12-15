@@ -87,7 +87,8 @@ jobs:
           if git diff --cached --quiet; then
             echo "Certificate unchanged; no commit required."
           else
-            git commit -m "Certifica preenchimento integral da Etapa 317"
+            git commit -m "Certifica preenchimento integral das Etapas 317–318"
+            git pull --rebase origin main
             git push
           fi
       - name: Preserve Stage 317 integral filling certificate

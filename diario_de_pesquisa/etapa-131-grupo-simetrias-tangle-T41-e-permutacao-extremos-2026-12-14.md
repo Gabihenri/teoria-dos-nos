@@ -56,23 +56,23 @@ Seja \(E= S^3\setminus\operatorname{int}\nu(4_1)\) o exterior do figure-eight, e
 
 Uma auto-equivalência do par \((B^3,T_{4_1})\) preserva o conjunto de ramificação e, portanto, levanta ao recobrimento duplo ramificado \(E\). Como o grupo de deck é \(\langle h\rangle\cong\mathbb Z_2\), o levantamento normaliza esse grupo. Como ele tem ordem dois, normalizar \(\langle h\rangle\) equivale a centralizar \(h\).
 
-Consequentemente, a aplicação de levantamento fornece a restrição:
-\[
-\operatorname{MCG}(B^3,T_{4_1})
-\longrightarrow C_{\operatorname{Sym}(4_1)}(h)/\langle h\rangle.
-\]
-O quociente por \(\langle h\rangle\) aparece porque os dois levantamentos diferem pela transformação de deck, que desce à identidade no quociente.
+Consequentemente, o levantamento identifica as auto-equivalências do par com as classes de mapeamento do orbifold quociente. O quociente por \(\langle h\rangle\) aparece porque os dois levantamentos diferem pela transformação de deck, que desce à identidade.
 
-Usando o cálculo da seção anterior:
+A estrutura hiperbólica completa do exterior é preservada por \(h\), pois, pelo teorema de rigidez, a classe de mapeamento de \(h\) é representada por uma isometria. Logo o quociente é um orbifold hiperbólico de volume finito. A rigidez de Mostow–Prasad para orbifolds implica que suas classes de mapeamento são representadas por isometrias. O grupo de isometrias do quociente é, portanto,
+\[
+N_{\operatorname{Isom}(E)}(\langle h\rangle)/\langle h\rangle
+=C_{\operatorname{Isom}(E)}(h)/\langle h\rangle.
+\]
+A igualdade entre normalizador e centralizador vale porque \(\langle h\rangle\) tem ordem dois.
+
+Usando \(\operatorname{Isom}(E)\cong D_4\) e o cálculo da seção anterior:
 \[
 C_{D_4}(h)/\langle h\rangle
 =\{[1],[r^2]\}
 \cong\mathbb Z_2.
 \]
 
-A classe \(r^2\) efetivamente centraliza \(h\), preserva o conjunto de ramificação e desce ao quociente. Ela não se torna isotópica à identidade no tangle: se isso ocorresse, um levantamento seria isotópico a \(1\) ou a \(h\) no exterior, contradizendo que \(r^2\) é uma classe distinta de ambas em \(D_4\).
-
-Portanto, no grupo de classes de mapeamento do tangle não apontado, obtemos:
+A classe \(r^2\) efetivamente centraliza \(h\), preserva o conjunto de ramificação e desce ao quociente. Ela fornece a classe não trivial do grupo de isometrias do orbifold. Assim, a igualdade não é apenas uma cota superior: o grupo de classes de mapeamento do tangle não apontado é exatamente:
 \[
 \boxed{\operatorname{MCG}(B^3,T_{4_1})\cong\mathbb Z_2.}
 \]
@@ -87,7 +87,7 @@ A simetria \(r^2\) é a simetria periódica de ordem dois do figure-eight. Seu c
 
 A involução forte \(h\) age no toro periférico como a involução hipelíptica; seu conjunto fixo consiste nos quatro pontos que descem aos quatro extremos do tangle. Como \(r^2\) comuta com \(h\), preserva esse conjunto de quatro pontos.
 
-Uma involução orientável e sem pontos fixos no toro é, no modelo plano do toro, uma translação não trivial de ordem dois. Logo, sua ação nos quatro pontos fixos de \(h\), que formam o grupo de 2-torção do toro, é a translação por um elemento não nulo de ordem dois. Essa ação não fixa nenhum dos quatro pontos e os divide em dois pares.
+Uma involução orientável e sem pontos fixos no toro, quando realizada por uma isometria da métrica plana da cúspide, é uma translação não trivial de ordem dois. Os quatro pontos fixos de \(h\) formam um torsor para o subgrupo de 2-torção do toro: no modelo afim, a involução hipelíptica tem parte linear \(-I\), e seu conjunto de pontos fixos é uma classe lateral de \(T^2[2]\). A translação por um elemento não nulo de \(T^2[2]\) não fixa nenhum desses quatro pontos e os divide em dois pares.
 
 Assim, a permutação induzida nos quatro extremos tem tipo:
 \[
@@ -137,5 +137,6 @@ A Etapa 132 deve construir uma rotulagem explícita dos quatro pontos no toro pe
 
 - M. Snape, *Homological Invariants of Strongly Invertible Knots*, PhD thesis, University of Glasgow, 2018, §1.1.3, Examples 1.1.40 e 1.1.46. https://theses.gla.ac.uk/39015/1/2018SnapePhD.pdf
 - A. Kotelskiy, L. Watson e C. Zibrowius, “Thin Links and Conway Spheres”, *Compositio Mathematica* 160 (2024), §7.6. https://doi.org/10.1112/S0010437X24007152
+- J. Purcell, *Hyperbolic Knot Theory*, §6.1, Teoremas 6.1–6.2, para a forma de Mostow–Prasad usada na passagem de classes de homeomorfismos a isometrias. https://www.math.unl.edu/~mbrittenham2/classwk/990s19/public/purcell.-.hyperbolic.knot.theory.pdf
 - A. Lobb e L. Watson, “A refinement of Khovanov homology”, arXiv:1908.00082, Figura 8 e discussão das duas inversões fortes do figure-eight. https://arxiv.org/abs/1908.00082
 - Diário de pesquisa, Etapas 60, 119–130.

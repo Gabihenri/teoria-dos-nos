@@ -1,5 +1,88 @@
 {
   "stage": 475,
-  "status": "pending_workflow_execution",
+  "status": "length_three_joint_conjugation_cyclic_cut_optimization_passed",
+  "search": "All conjugators of length 0, 1, 2, or 3 in standard generators sigma_i^{±1}; for each, all cyclic cuts of x beta x^{-1}.",
+  "conjugator_lengths_tested": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "objective_order": [
+    "peak_total_support_terms",
+    "peak_support_per_state",
+    "peak_coefficient_bits",
+    "peak_live_states",
+    "shorter_word",
+    "shorter_conjugator",
+    "lexicographic_tiebreak"
+  ],
+  "cases": [
+    {
+      "strands": 2,
+      "base_crossings": 32,
+      "conjugators_tested": 15,
+      "combined_presentations_tested": 548,
+      "best_candidate": {
+        "conjugator": [],
+        "cyclic_shift": 5,
+        "objective": [
+          11,
+          10,
+          1,
+          2
+        ]
+      },
+      "all_conjugates_exactly_preserve_closure_bracket": true
+    },
+    {
+      "strands": 3,
+      "base_crossings": 24,
+      "conjugators_tested": 85,
+      "combined_presentations_tested": 2496,
+      "best_candidate": {
+        "conjugator": [],
+        "cyclic_shift": 13,
+        "objective": [
+          59,
+          17,
+          9,
+          5
+        ]
+      },
+      "all_conjugates_exactly_preserve_closure_bracket": true
+    },
+    {
+      "strands": 4,
+      "base_crossings": 16,
+      "conjugators_tested": 259,
+      "combined_presentations_tested": 5596,
+      "best_candidate": {
+        "conjugator": [],
+        "cyclic_shift": 11,
+        "objective": [
+          66,
+          7,
+          5,
+          14
+        ]
+      },
+      "all_conjugates_exactly_preserve_closure_bracket": true
+    }
+  ],
+  "checks": {
+    "all_three_witnesses_tested": true,
+    "all_conjugates_match_base_exactly": true,
+    "all_cyclic_cuts_included": true,
+    "joint_best_no_worse_than_base": true
+  },
+  "interpretation": [
+    "The search tested 15, 85 and 259 conjugators, and 548, 2496 and 5596 combined conjugate/cyclic presentations, for 2, 3 and 4 strands respectively.",
+    "Every conjugate preserved the exact closure bracket.",
+    "No conjugator of length at most three improved on the original braid with its optimal cyclic cut.",
+    "The best objectives remain [11,10,1,2], [59,17,9,5] and [66,7,5,14], matching Stage 472.",
+    "This is a finite exhaustive result for the stated generating set and length bound, not a global minimum over braid conjugacy or Markov equivalence."
+  ],
+  "workflow_run": "https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49545937101",
   "verifier": "scripts/borromean_stage475_length_three_conjugation_optimizer.py"
 }

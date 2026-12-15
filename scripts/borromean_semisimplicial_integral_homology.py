@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Stage 303: integral chain matrices, D8 relations, and homology of the cusp surface."""
+"""Stage 303: integral chain matrices, D8 relations, and homology of the cusp surface (CI)."""
 import json
 from pathlib import Path
 from sympy import Matrix, ZZ

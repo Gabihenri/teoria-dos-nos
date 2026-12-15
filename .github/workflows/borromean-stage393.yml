@@ -26,3 +26,5 @@ jobs:
 # Trigger final optimized exact degree-six run.
 
 # Verify corrected quotient basis index mapping.
+
+# Final verification includes the archived degree-six certificate and both indexes.

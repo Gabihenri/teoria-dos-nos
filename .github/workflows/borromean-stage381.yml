@@ -27,3 +27,5 @@ jobs:
 # Re-run to inspect exact generated Magnus matrices.
 
 # Revalidate corrected degree-two expansion and certificate.
+
+# Final verification of corrected degree-two comparison.

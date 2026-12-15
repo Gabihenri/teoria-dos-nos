@@ -28,7 +28,7 @@ Para \(v=(d,a,b,c)\), defina
 \tau_\Delta(v)=3a+2b\pmod g,
 \]
 \[
-\nu_\Delta(v)=Ld-\frac L2a-\frac L3b-\frac L\Delta c.
+\nu_\Delta(v)=-Ld+\frac L2a+\frac L3b+\frac L\Delta c.
 \]
 Ambas anulam as três colunas de \(A_\Delta\). A coordenada \(\nu\) é primitiva, pois
 \[
@@ -57,7 +57,7 @@ obtemos:
 \]
 e
 \[
-\boxed{\nu_\Delta(e_{p/q})=-s\frac{L}{6\Delta}p.}
+\boxed{\nu_\Delta(e_{p/q})=s\frac{L}{6\Delta}p.}
 \]
 A projeção torsional, isoladamente, é constante nesta família. Entretanto, a classificação por órbitas deve considerar o par completo e a ação simultânea de sinal:
 \[

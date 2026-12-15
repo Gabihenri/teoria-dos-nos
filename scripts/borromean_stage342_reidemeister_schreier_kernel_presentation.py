@@ -93,8 +93,11 @@ def main():
     s340 = json.loads(STAGE340.read_text(encoding="utf-8"))
 
     assert s329["status"] == "explicit_nielsen_isomorphism_to_wirtinger_presentation_certified"
-    assert s337["status"] == "S3_PERIPHERAL_COMPATIBILITY_CONFIRMED_NOT_MARKED_IDENTIFICATION" or s337.get("status")
+    assert s337["status"] == "equivariant_A4_finite_quotient_certified"
+    assert s337["checks"]["generated_image_group_is_A4"]
+    assert s337["checks"]["sigma_cycles_the_three_V4_meridians"]
     assert s340["status"] == "explicit_normal_closure_certificates_for_sigma_relators_verified"
+    assert s329["checks"]["R1_is_in_normal_closure_of_R2_R3"]
 
     R = {
         name: [(g, int(e)) for g, e in word]

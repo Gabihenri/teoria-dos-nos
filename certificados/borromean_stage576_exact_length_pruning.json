@@ -1,0 +1,119 @@
+{
+  "stage": 576,
+  "status": "bounded_simultaneous_based_peripheral_lift_search_completed",
+  "inputs": [
+    "certificados/borromean_stage329_explicit_wirtinger_isomorphism.json",
+    "certificados/borromean_stage412_signed_cyclic_action_h1.json",
+    "certificados/borromean_stage448_simultaneous_peripheral_normalization.json",
+    "certificados/borromean_stage449_simultaneous_peripheral_normalization_boundary3.json",
+    "certificados/borromean_stage450_simultaneous_peripheral_normalization_boundary2.json",
+    "certificados/borromean_van_kampen_conjugated_lift_stage571.json"
+  ],
+  "search": {
+    "candidate_form": "m_i -> w_i*m_(i+1)^epsilon_i*w_i^-1",
+    "sign_patterns": [
+      [
+        1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        1
+      ]
+    ],
+    "generator_conjugator_radius": 2,
+    "generator_conjugators_per_generator": 37,
+    "candidate_maps_tested": 151959,
+    "base_path_conjugator_radius": 2,
+    "base_path_conjugators_per_pair": 37,
+    "van_kampen_cell_conjugator_radius": 2,
+    "maximum_cells_per_word": 2,
+    "distinct_normal_closure_words": 49279,
+    "maximum_dictionary_word_length": 28,
+    "safe_pruning_rule": "Skip lookup only when a reduced defect exceeds the maximum length of every finite-dictionary key.",
+    "pair_test": "For each source boundary, one common base-path conjugator must carry its based meridian and based longitude to the signed target pair, with both defects in the bounded normal-closure dictionary.",
+    "map_test": "All three relators and all three inverse-map relators must lie in the same bounded normal-closure dictionary."
+  },
+  "summary": {
+    "candidate_maps_tested": 151959,
+    "forward_candidates_pruned_by_length": 129291,
+    "forward_dictionary_lookups": 68004,
+    "inverse_candidates_pruned_by_length": 0,
+    "inverse_dictionary_lookups": 0,
+    "maps_passing_forward_relator_test": 0,
+    "maps_passing_forward_and_inverse_relator_tests": 0,
+    "maps_passing_all_three_simultaneous_based_peripheral_pairs": 0,
+    "certified_isomorphism_and_peripheral_lifts": 0,
+    "full_normal_closure_decided": false
+  },
+  "per_sign_pattern": [
+    {
+      "signs": [
+        1,
+        -1,
+        -1
+      ],
+      "maps_tested": 50653,
+      "forward_length_pruned": 43097,
+      "forward_dictionary_rejected": 7556,
+      "forward_relator_pass": 0,
+      "inverse_length_pruned": 0,
+      "inverse_dictionary_rejected": 0,
+      "two_sided_relator_pass": 0,
+      "all_three_peripheral_pairs_pass": 0
+    },
+    {
+      "signs": [
+        -1,
+        1,
+        -1
+      ],
+      "maps_tested": 50653,
+      "forward_length_pruned": 43097,
+      "forward_dictionary_rejected": 7556,
+      "forward_relator_pass": 0,
+      "inverse_length_pruned": 0,
+      "inverse_dictionary_rejected": 0,
+      "two_sided_relator_pass": 0,
+      "all_three_peripheral_pairs_pass": 0
+    },
+    {
+      "signs": [
+        -1,
+        -1,
+        1
+      ],
+      "maps_tested": 50653,
+      "forward_length_pruned": 43097,
+      "forward_dictionary_rejected": 7556,
+      "forward_relator_pass": 0,
+      "inverse_length_pruned": 0,
+      "inverse_dictionary_rejected": 0,
+      "two_sided_relator_pass": 0,
+      "all_three_peripheral_pairs_pass": 0
+    }
+  ],
+  "certified_candidates": [],
+  "interpretation": [
+    "Length pruning is exact relative to the finite dictionary and cannot remove a candidate that could pass its membership test.",
+    "Every accepted candidate would carry explicit bounded van Kampen witnesses for the relators, inverse relators, and both entries of each based peripheral pair.",
+    "A common conjugator is required for meridian and longitude on each boundary torus, rather than separate conjugators for the two entries.",
+    "The search uses the actual based words from Stages 448-450 and the common boundary-to-Wirtinger marking from Stage 451.",
+    "Failure excludes only this finite map, base-path, and filling budget; it is not a theorem that no peripheral-preserving automorphism exists."
+  ],
+  "limitations": [
+    "Generator conjugators have length at most 2.",
+    "Base-path conjugators and van Kampen cell conjugators have length at most 2.",
+    "Only products of at most two conjugates of defining relators are admitted.",
+    "The full normal closure and arbitrary automorphisms of the group are not classified.",
+    "No ambient homeomorphism or isotopy is constructed."
+  ],
+  "next": "Stage 577 should seek stronger necessary conditions from the Alexander module or Fox calculus; retain exact length pruning as a verified baseline."
+}

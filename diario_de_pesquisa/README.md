@@ -450,3 +450,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa 224 — O grupo dos quatérnios Q₈ e limites dos invariantes cohomológicos — 15/12/2026](etapa-224-quaternionios-q8-limites-invariantes-2026-12-15.md) — compara enumeração de H¹ na fatia c=1 e módulos irredutíveis bidimensionais de Q₈, D₈ e S₃, destacando limites dos invariantes dimensionais.
 
 - [Etapa 225 — Produto cup com coeficientes triviais: cálculo topológico e limite dos sistemas locais — 15/12/2026](etapa-225-produto-cup-coeficientes-triviais-2026-12-15.md) — estabelece o anulamento do produto cup de grau um com coeficientes triviais via números de ligação; mantém produtos locais pendentes até a construção de uma diagonal equivariante.
+
+- [Etapa 226 — Produto de Massey triplo dos Borromeanos e o invariante de Milnor — 15/12/2026](etapa-226-massey-triplo-milnor-borromeanos-2026-12-15.md) — registra o produto triplo meridiano não nulo, sem indeterminação, e sua coordenada de fronteira primitiva ±(1,0,−1), com base no teorema clássico de Massey.

@@ -1,0 +1,75 @@
+name: Borromean Stage 583-F Exhaustive S5 Quotient Test
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage583f_prepare_s5_candidates.py"
+      - "scripts/borromean_stage583f_s5_finite_quotient.cpp"
+      - ".github/workflows/borromean-stage583f-s5-finite-quotient-test.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Download Stage 582 candidate archive
+        uses: actions/download-artifact@v4
+        with:
+          name: borromean-stage582-s4-conjugated-filter
+          run-id: 49638601743
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: stage582_artifact
+      - name: Download complete Stage 583 S4 certificate
+        uses: actions/download-artifact@v4
+        with:
+          name: borromean-stage583-complete-s4-test
+          run-id: 49641941291
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: stage583_artifact
+      - name: Prepare the 684 S4 survivors
+        run: python scripts/borromean_stage583f_prepare_s5_candidates.py
+      - name: Compile exhaustive S5 verifier
+        run: g++ -O3 -std=c++17 scripts/borromean_stage583f_s5_finite_quotient.cpp -o /tmp/borromean-stage583f
+      - name: Enumerate all S5 homomorphisms and test candidates
+        run: |
+          mkdir -p certificados
+          /tmp/borromean-stage583f certificados/borromean_stage583f_s5_finite_quotient_obstruction.json < stage583f_candidates.txt
+      - name: Validate S5 certificate and every separating witness
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          c=json.loads(Path("certificados/borromean_stage583f_s5_finite_quotient_obstruction.json").read_text())
+          assert c["stage"]=="583-F"
+          assert c["status"]=="complete_exhaustive_S5_finite_quotient_test_of_stage583_survivors"
+          assert c["search"]["permutations"]==120
+          assert c["search"]["assignments_examined"]==120**3
+          assert c["search"]["valid_homomorphisms"]==68880
+          assert c["search"]["nonabelian_homomorphisms"]==64200
+          assert c["search"]["abelian_homomorphisms"]==4680
+          assert c["summary"]["stage583_S4_survivors_tested"]==684
+          assert c["summary"]["separated_by_S5"]==72
+          assert c["summary"]["not_separated_by_any_S5_homomorphism"]==612
+          assert [p["separated"] for p in c["per_sign_pattern"]]==[24,24,24]
+          assert [p["survivors"] for p in c["per_sign_pattern"]]==[204,204,204]
+          assert len(c["separation_witnesses"])==72
+          assert all(w["nonabelian"] for w in c["separation_witnesses"])
+          assert len({(w["sign_pattern_index"],w["candidate_index_in_stage582"]) for w in c["separation_witnesses"]})==72
+          print("Stage 583-F: PASS")
+          print(json.dumps(c["summary"],indent=2))
+          PY
+      - name: Upload Stage 583-F certificate
+        uses: actions/upload-artifact@v4
+        with:
+          name: borromean-stage583f-s5-finite-quotient-obstruction
+          path: certificados/borromean_stage583f_s5_finite_quotient_obstruction.json
+          if-no-files-found: error

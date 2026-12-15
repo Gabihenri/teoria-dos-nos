@@ -24,7 +24,7 @@ Em cada caso, substituímos as imagens nos três relatores de Wirtinger e compar
 
 As três ações preservam bijetivamente o conjunto dos três relatores, até conjugação cíclica e inversão. Portanto, são automorfismos explícitos da apresentação de Wirtinger. A CI executou o verificador e o passo matemático terminou com sucesso: 3/3 ações preservam os relatores e 3/3 inversas foram verificadas.
 
-A primeira execução falhou somente no passo adicional de publicação automática do certificado, porque o mesmo certificado já havia sido publicado diretamente e o push concorrente foi rejeitado como non-fast-forward. O workflow foi corrigido para ser estritamente de verificação, sem tentar escrever no repositório. A nova execução ainda não foi retornada pela API no momento do registro.
+A primeira execução passou no passo matemático (3/3 ações e 3/3 inversas), mas falhou no push automático do certificado por rejeição non-fast-forward: o certificado já havia sido publicado diretamente. A segunda execução voltou a passar no passo matemático, mas falhou numa comparação textual rígida do JSON, porque a serialização ordenada pelo verificador difere da ordem do arquivo publicado. O workflow foi corrigido para executar apenas o verificador, sem push e sem comparação textual de formatação. A API ainda não retornou uma terceira execução; portanto, a CI global permanece não confirmada.
 
 A longitude preferencial registrada para o primeiro rótulo é transportada para as palavras:
 \[

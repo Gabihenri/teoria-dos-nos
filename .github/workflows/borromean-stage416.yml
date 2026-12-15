@@ -1,0 +1,34 @@
+name: Borromean Stage 416 Conjugator Radius Two Search
+concurrency:
+  group: borromean-stage416-${{ github.ref }}
+  cancel-in-progress: false
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage416_conjugator_radius_two_search.py"
+      - "certificados/borromean_stage329_explicit_wirtinger_isomorphism.json"
+      - ".github/workflows/borromean-stage416.yml"
+permissions:
+  contents: write
+jobs:
+  verify-stage416:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run exhaustive radius-two search
+        run: python scripts/borromean_stage416_conjugator_radius_two_search.py
+      - name: Publish certificate
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git pull --rebase origin main
+          git add certificados/borromean_stage416_conjugator_radius_two_search.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Add Stage 416 radius-two search certificate"
+            git push
+          fi

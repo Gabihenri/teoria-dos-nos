@@ -1,0 +1,22 @@
+name: Borromean Stage 443 Peripheral Commutator Identities
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage443_peripheral_commutator_identities.py"
+      - "certificados/borromean_stage329_explicit_wirtinger_isomorphism.json"
+      - ".github/workflows/borromean-stage443.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify-stage443:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify peripheral commutator identities
+        run: python scripts/borromean_stage443_peripheral_commutator_identities.py

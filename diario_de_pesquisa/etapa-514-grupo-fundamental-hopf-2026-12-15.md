@@ -58,3 +58,8 @@ Aguardar CI. A Etapa 513 foi homologada em execução posterior, registrada sepa
 A primeira execução (`49607021265`) falhou porque o script importava SymPy, mas o workflow não instalava essa dependência. A auditoria do log identificou o problema de ambiente, não uma falha matemática. O verificador foi simplificado para Python padrão, sem dependência externa.
 
 A execução seguinte, `49607089478`, terminou com **success**; job `verify` (`152765899387`) aprovado. Foram confirmadas a relação comutadora do grupo do Hopf, as fronteiras celulares nulas do toro e a testemunha não comutativa em (S_3) para (F_2). Etapa 514 homologada no escopo documentado.
+
+
+## Correção da auditoria cruzada — Etapa 554
+
+A revisão detectou que a versão anterior do verificador atribuía incorretamente \(\chi(T^2)=1\). O script foi corrigido para calcular \(1-2+1=0\), e para confirmar os postos de homologia \(H_0=1\), \(H_1=2\), \(H_2=1\). A CI da correção, execução `49622307028`, job `verify`, concluiu com sucesso. O grupo fundamental \(\mathbb Z^2\) e a identificação do exterior do Hopf como \(T^2\times I\) permanecem inalterados.

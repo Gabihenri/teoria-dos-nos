@@ -100,3 +100,7 @@ O que não foi provado:
 - CI: .github/workflows/borromean-stage363.yml.
 
 **Classificação:** grupo do nó quociente calculado exatamente como \(\mathbb Z\); tipo de nó trivial provado pelo teorema do laço; número de ligação absoluto três deduzido da cobertura cíclica e da classe homológica do eixo. O tipo completo do enlace de dois componentes no quociente continua em aberto.
+
+## Verificação CI
+
+A CI dedicada concluiu com `success`: [execução 49500245346](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49500245346). O certificado `certificados/borromean_stage363_quotient_knot_unknot_linking.json` confirma que, após impor (t=1), as relações dão (g_{68}=1), (g_{668}=g_{665}^{-1}), e os dois relatores se reduzem à identidade. A apresentação restante é \(\langle b\mid\ \rangle\cong\mathbb Z\).

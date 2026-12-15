@@ -33,3 +33,24 @@ A orientação de cada ciclo fundamental é normalizada combinatoriamente, não 
 - Workflow: \`.github/workflows/borromean-stage507.yml\`
 
 Status inicial: aguardando CI.
+
+## Resultado e homologação
+A execução final GitHub Actions `49602915353` terminou com **success**. A primeira execução (`49602585613`) identificou um erro de construção de matriz densa com dados esparsos no verificador; a matriz de fronteira foi corrigida para `SparseMatrix`, e a reexecução passou.
+
+A cochain
+[
+mathcal M=u_1smile P_{23}+P_{12}smile u_3
+]
+tem 27 coeficientes triangulares não nulos e foi verificada como cociclo em todos os 576 tetraedros.
+
+As avaliações nos ciclos fundamentais primitivos, na ordem de fronteira (m2,m1,m3), foram:
+[
+(0,1,1).
+]
+Logo, a restrição é não nula e primitiva: o coeficiente absoluto é um nas componentes correspondentes a m1 e m3 e zero na componente correspondente a m2. A etapa não fixa o sinal relativo desses dois coeficientes porque os ciclos fundamentais foram orientados por uma normalização combinatória independente em cada toro.
+
+Esse padrão absoluto coincide com a classe clássica de Massey dos Borromeanos, escrita como (pm(mu_1-mu_3)) na ordem (m1,m2,m3), depois de alinhar as orientações de fronteira. O alinhamento orientado completo ainda não foi certificado; portanto, não afirmamos igualdade de sinais nesta etapa.
+
+Artefato: `borromean-stage507-triple-massey-boundary-evaluation`, ID `16910751168`. SHA-256 do ZIP: `797283d95c321232e01f0cafb789c17d6010de489ad37608eecc782df9a6fb6c`. SHA-256 do JSON: `1e778b0f7c71b39960827ecbde8741af554eb750a1a8b626933a1febf98ebacc`.
+
+Certificado-resumo versionado: `certificados/borromean_stage507_triple_massey_boundary_evaluation.json`.

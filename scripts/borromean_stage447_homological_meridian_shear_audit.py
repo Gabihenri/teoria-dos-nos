@@ -38,7 +38,7 @@ def main():
  }
  for i in (1,2,3):
   w=next(x for x in c445["results"] if int(x["boundary_component"])==i)
-  b=next(x for x in c434["components"] if int(x["boundary"])==i)
+  b=next(x for x in c434["components"] if int(x["boundary_component"])==i)
   mu=[(g,int(s)) for g,s in w["meridian_word_common_marking"]]
   assert mu==expected[i],(i,mu,expected[i])
   assert b["checks"]["meridian_and_kernel_classes_form_integral_basis"]

@@ -2,9 +2,9 @@
 
 ## Objetivo
 
-Generalizar o cálculo de Smith da etapa 545 para todo \(\Delta\), identificando explicitamente a componente torsional do cokernel da matriz de mudanças de levantamentos. O resultado deve cobrir os três regimes \(g=\gcd(6,\Delta)\in\{2,3,6\}\), além dos casos \(g=1\).
+Obter coordenadas uniformes e separadas para o cokernel da matriz de mudanças de levantamentos, corrigindo uma mistura entre coordenada livre e torsional detectada na etapa 545.
 
-## 1. Cokernel e invariantes
+## 1. Forma de Smith
 
 Considere
 \[
@@ -13,115 +13,109 @@ A_\Delta=\begin{pmatrix}
 2&0&0\\
 0&3&0\\
 0&0&\Delta
-\end{pmatrix},\qquad
-L=\operatorname{lcm}(6,\Delta),\qquad g=\gcd(6,\Delta).
+\end{pmatrix},\quad
+L=\operatorname{lcm}(6,\Delta),\quad g=\gcd(6,\Delta).
 \]
-Defina, para \(v=(d,a,b,c)\in\mathbb Z^4\),
-\[
-\tau_\Delta(v)=-6d+3a+2b+c\pmod g,
-\]
-\[
-\nu_\Delta(v)=Ld-\frac L2a-\frac L3b-\frac L\Delta c.
-\]
-Ambas as expressões são inteiras.
-
-Para as colunas
-\[
-r_1=(1,2,0,0),\quad r_2=(1,0,3,0),\quad
-r_3=(1,0,0,\Delta),
-\]
-temos:
-\[
-\tau(r_1)=\tau(r_2)=\tau(r_3)=0\pmod g,
-\]
-pois \(g\mid6\) e \(g\mid\Delta\); e \(\nu(r_i)=0\) para cada \(i\). Portanto o mapa
-\[
-\Phi_\Delta:\mathbb Z^4\to\mathbb Z/g\oplus\mathbb Z,
-\quad v\mapsto(\tau_\Delta(v),\nu_\Delta(v))
-\]
-desce ao cokernel.
-
-A forma normal de Smith de \(A_\Delta\) tem fatores invariantes \(1,1,g\): o primeiro fator é 1 porque há entrada 1; o segundo é 1 porque o menor \(2\times2\) formado pelas duas primeiras linhas e duas primeiras colunas tem determinante \(-2\), e outro menor \(2\times2\) tem determinante 3, cujo máximo divisor comum com 2 é 1; o máximo divisor comum de todos os menores \(3\times3\) é \(\gcd(6,\Delta)=g\). Assim:
+O máximo divisor comum dos menores de ordem 1 é 1. O máximo divisor comum dos menores de ordem 2 é 1 (há menores 2 e 3). O máximo divisor comum dos menores de ordem 3 é \(\gcd(6,\Delta)=g\). Logo os fatores invariantes são \(1,1,g\) e
 \[
 \operatorname{coker}(A_\Delta)\cong\mathbb Z\oplus\mathbb Z/g.
 \]
 
-O funcional \(\nu_\Delta\) é primitivo, pois
+## 2. Coordenadas separadas
+
+Para \(v=(d,a,b,c)\), defina
+\[
+\tau_\Delta(v)=3a+2b\pmod g,
+\]
+\[
+\nu_\Delta(v)=Ld-\frac L2a-\frac L3b-\frac L\Delta c.
+\]
+Ambas anulam as três colunas de \(A_\Delta\). A coordenada \(\nu\) é primitiva, pois
 \[
 \gcd(L,L/2,L/3,L/\Delta)=1.
 \]
-A aplicação \(\tau_\Delta\) é sobrejetiva em \(\mathbb Z/g\), pois o coeficiente de \(c\) é 1. Em conjunto, as duas coordenadas dão um isomorfismo do cokernel com \(\mathbb Z/g\oplus\mathbb Z\): o mapa é sobrejetivo (a primitividade da coordenada livre permite escolher um vetor com coordenada livre 1; somando múltiplos do vetor \(e_c\), cuja coordenada livre pode ser compensada por combinações de relações, obtém-se o gerador torsional) e ambos os grupos têm o mesmo tipo de Smith. A verificação matricial exata correspondente é feita pelo script.
+A coordenada \(\tau\) é sobrejetiva em \(\mathbb Z/g\), pois \(\gcd(3,2,g)=1\).
 
-## 2. Classes cirúrgicas
+Para justificar que juntas dão o produto direto, considere a matriz de duas linhas com linhas \(\nu\) e \(\tau\). O máximo divisor comum de seus menores \(2\times2\) é
+\[
+\gcd(3L,2L,3L/\Delta,2L/\Delta)=L/\Delta=6/g.
+\]
+Como \(g\mid6\), temos \(\gcd(g,6/g)=1\). Assim, a imagem dessa matriz, reduzindo a segunda coordenada módulo \(g\), é todo \(\mathbb Z\oplus\mathbb Z/g\). Como o cokernel de \(A_\Delta\) já tem exatamente esse tipo de Smith, o mapa induzido é um isomorfismo:
+\[
+\boxed{\operatorname{coker}(A_\Delta)\xrightarrow{\sim}
+\mathbb Z/g\oplus\mathbb Z,\quad[v]\mapsto(\tau_\Delta(v),\nu_\Delta(v)).}
+\]
+Esta é uma escolha de splitting explícita e uniforme.
+
+## 3. Classe cirúrgica
 
 Para
 \[
 e_{p/q}=(0,1,-1,sq),\qquad p-6q=s\Delta,
 \]
-as coordenadas são:
+obtemos:
 \[
-\boxed{\tau_\Delta(e_{p/q})=1+sq\pmod g,}
+\boxed{\tau_\Delta(e_{p/q})=3-2=1\pmod g,}
 \]
+e
 \[
-\boxed{\nu_\Delta(e_{p/q})
-=-s\frac{L}{6\Delta}p.}
+\boxed{\nu_\Delta(e_{p/q})=-s\frac{L}{6\Delta}p.}
 \]
-A coordenada livre tem módulo proporcional a \(|p|\), enquanto a coordenada torsional depende do resíduo de \(1+sq\) módulo \(g\).
+Portanto, em coordenadas separadas, a componente torsional de toda classe cirúrgica desta família é a mesma: \(1\in\mathbb Z/g\). A componente livre registra \(|p|\), com o sinal convencional.
 
-Sob a ação simultânea de sinal discutida nas etapas 542 e 545:
+Os regimes são:
+- \(g=2\): componente torsional \(1\in C_2\);
+- \(g=3\): componente torsional \(1\in C_3\);
+- \(g=6\): componente torsional \(1\in C_6\);
+- \(g=1\): componente torsional trivial.
+
+Sob inversão simultânea de fibra e classe, a torsão \(1\) pode passar a \(-1\), de modo que a órbita torsional é \(\{1,-1\}\) (com as identificações usuais quando coincidem).
+
+## 4. Correção da interpretação da etapa 545
+
+A etapa 545 usou, para \(\Delta=9\), a linha torsional
 \[
-(\tau,\nu)\longmapsto(-\tau,-\nu).
+\tau'=-6d+3a+2b+c\pmod3
 \]
-Assim, um invariante de órbita necessário é o par
-\[
-\{(\tau,\nu),(-\tau,-\nu)\}.
-\]
+junto com a coordenada livre \(\nu=-18d+9a+6b+2c\). Essa linha é uma coordenada válida dentro de uma transformação unimodular específica, mas não é independente da escolha de splitting: ela difere da coordenada torsional separada \(3a+2b\) por uma função da coordenada livre módulo 3.
 
-## 3. Os três regimes
+Consequentemente, comparar apenas os pares \((\tau',\nu)\) sob a transformação simultânea de sinal, sem incluir as mudanças de splitting permitidas, produziu uma falsa separação de órbitas. Para os exemplos \((p,q,s)=(3,-1,+1)\) e \((3,2,-1)\), a coordenada separada é \(1\in C_3\) em ambos. A etapa 545 não demonstra que esses grupos sejam não isomorfos, nem que as classes sejam distintas sob todas as equivalências admissíveis. Sua alegação de separação deve ser considerada substituída por esta correção.
 
-- \(g=2\): \(\tau\in\mathbb Z/2\), e a inversão não altera o resíduo torsional.
-- \(g=3\): \(\tau\in\mathbb Z/3\), com órbitas torsionais \(\{0\}\) e \(\{1,2\}\).
-- \(g=6\): \(\tau\in\mathbb Z/6\), com órbitas \(\{0\}\), \(\{1,5\}\), \(\{2,4\}\), \(\{3\}\).
+## 5. Verificação computacional
 
-Se \(g=1\), não há componente torsional.
+O script verifica para \(1\le\Delta\le300\):
+- anulação das colunas de relações;
+- primitividade da coordenada livre;
+- máximo divisor comum dos menores da matriz de coordenadas;
+- coprimalidade de \(g\) com \(6/g\);
+- fórmula uniforme \(\tau(e_{p/q})=1\pmod g\);
+- fórmula da coordenada livre.
 
-Para \(\Delta=9\), \(g=3\), e a fórmula reproduz a etapa 545: \(q=-1,s=1\) dá \(\tau=0\); \(q=2,s=-1\) dá \(\tau=2\).
-
-## 4. Limites da conclusão
-
-A fórmula é uniforme para o cokernel das extensões com as identificações escolhidas. A classificação dos grupos totais ainda exige provar que todo isomorfismo abstrato preserva a estrutura central relevante e induz apenas as ações já classificadas no quociente e na fibra. A etapa 543 provou que o centro é característico na família não esférica; ainda resta fechar o controle completo da ação induzida sobre as classes de extensão, sobretudo para \(\Delta=6\).
-
-Não se conclui nesta etapa que o par de coordenadas seja um invariante completo de isomorfismo dos grupos totais.
-
-## 5. Verificação
-
-O script verifica exatamente, para \(1\le\Delta\le300\):
-- que as coordenadas anulam as colunas de \(A_\Delta\);
-- que os fatores de torção possíveis pertencem a \(1,2,3,6\);
-- que o funcional livre é primitivo;
-- que a coordenada torsional cirúrgica é \(1+sq\pmod g\);
-- que a coordenada livre satisfaz a identidade da etapa 544.
-
-Os cálculos simbólicos e a forma de Smith fornecem a demonstração geral; a faixa computacional é uma auditoria de implementação, não substitui a prova matricial.
+A demonstração geral está nas seções 1–3; a faixa computacional é uma auditoria de implementação.
 
 ## Conclusão
 
-O cálculo uniforme produz a componente torsional:
+O cokernel admite coordenadas separadas uniformes:
 \[
-\boxed{\tau_\Delta(e_{p/q})=1+sq\pmod{\gcd(6,\Delta)}.}
+\boxed{\operatorname{coker}(A_\Delta)\cong
+\mathbb Z\oplus C_{\gcd(6,\Delta)}}
 \]
-Portanto, a classe de extensão contém uma informação aritmética adicional, dependente de \(q\), que pode distinguir cirurgias com o mesmo \(\Delta\) e \(|p|\).
+com
+\[
+\boxed{\tau(e_{p/q})=1\pmod{\gcd(6,\Delta)}.}
+\]
+Assim, a componente torsional não distingue as cirurgias primitivas desta família quando se usa o splitting explícito e uniforme. A informação que varia na classe cirúrgica está na componente livre, proporcional a \(p\).
 
 ## Próxima etapa
 
-Determinar, para cada \(g\in\{2,3,6\}\), quais resíduos \(1+sq\) são possíveis sob a condição de primitividade \(\gcd(p,q)=1\) e sob as restrições \(p-6q=s\Delta\), e caracterizar exatamente as órbitas realizadas.
+Investigar as equivalências de extensões sob automorfismos e mudanças de splitting, estabelecendo se a componente livre, com as ações de sinal admissíveis, é suficiente para a órbita das classes cirúrgicas nesta família.
 
 ## Referências internas
 
-- Etapa 540 — \(H^2\) e restrição aos estabilizadores.
+- Etapa 540 — \(H^2\) e matriz de relações.
 - Etapa 542 — ação da reflexão no cokernel.
 - Etapa 544 — componente livre.
-- Etapa 545 — coordenadas de Smith para \(\Delta=9\).
+- Etapa 545 — cálculo específico de Smith, com a interpretação de órbitas corrigida nesta etapa.
 
 ## Homologação
 

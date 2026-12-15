@@ -120,6 +120,7 @@ jobs:
           python scripts/borromean_stage354_extended_van_kampen_search.py
           python scripts/borromean_stage355_radius3_van_kampen_search.py
           python scripts/borromean_stage356_short_A5_preimage_norm_search.py
+          python scripts/borromean_stage357_short_norm_van_kampen_tests.py
 
       - name: Commit Stage 317 integral filling certificate
         if: success()
@@ -177,5 +178,6 @@ jobs:
             certificados/borromean_stage354_extended_van_kampen_search.json
             certificados/borromean_stage355_radius3_van_kampen_search.json
             certificados/borromean_stage356_short_A5_preimage_norm_search.json
+            certificados/borromean_stage357_short_norm_van_kampen_tests.json
           if-no-files-found: warn
           retention-days: 30

@@ -546,3 +546,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 - [Etapa 301 — Relações diedrais no nível celular](diario_de_pesquisa/etapa-301-relacoes-diedrais-nivel-celular-2026-12-15.md) — verifica r⁴=1, s²=1 e srs=r⁻¹ nos mapas de vértices, arestas, triângulos e ciclos periféricos integrais.
 
 - [Etapa 302 — Equivariância do complexo de cadeias completo](diario_de_pesquisa/etapa-302-equivariancia-complexo-cadeias-2026-12-15.md) — verifica ∂₁F₁=F₀∂₁ e ∂₂F₂=F₁∂₂ em todos os oito automorfismos, nas 36 arestas e 24 faces.
+
+- [Etapa 303 — Matrizes integrais, relações de D8 e homologia](diario_de_pesquisa/etapa-303-matrizes-integrais-homologia-2026-12-15.md) — matrizes esparsas explícitas de r,s em C0,C1,C2; relações matriciais; SNF e H0=Z, H1=Z², H2=Z.

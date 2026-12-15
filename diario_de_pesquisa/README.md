@@ -666,3 +666,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa 349 — Cohomologia em característica 3 da abelianização — 15/12/2026](etapa-349-cohomologia-modulo-3-abelianizacao-2026-12-15.md) — cálculo de cohomologia em F3.
 
 - [Etapa 350 — Anulação em todas as reduções abelianas finitas — 15/12/2026](etapa-350-anulacao-reducoes-abelianas-finitas-2026-12-15.md) — cisão integral e cohomologia em todos os módulos cíclicos finitos.
+
+- [Etapa 351 — Busca exaustiva de quocientes equivariantes em S4 — 15/12/2026](etapa-351-busca-equivariantes-S4-2026-12-15.md) — enumeração completa das representações equivariantes para o alvo S4.

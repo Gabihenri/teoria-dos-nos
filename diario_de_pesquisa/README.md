@@ -2,6 +2,10 @@
 
 Registro cronológico de decisões, leituras, definições, experimentos, conjecturas e resultados. Cada entrada deve ser datada e distinguir claramente o que foi demonstrado do que permanece como hipótese ou evidência computacional.
 
+- [Etapa 284 — Separação das cúspides e identificação da knot strand — 15/12/2026](etapa-284-identificacao-cuspide-knot-strand-2026-12-15.md)
+- [Etapa 283 — Transporte dos ciclos periféricos para palavras em pi1 — 15/12/2026](etapa-283-ciclos-perifericos-em-palavras-pi1-2026-12-15.md)
+- [Etapa 282 — Apresentação de pi1 do 1-esqueleto semissimplicial — 15/12/2026](etapa-282-apresentacao-pi1-semissimplicial-2026-12-15.md)
+
 - [Abertura do estudo — 13/12/2026](abertura-2026-12-13.md)
 - [Primeiro desenvolvimento conceitual — 13/12/2026](desenvolvimento-2026-12-13.md)
 - [Desenvolvimento: teorema de Reidemeister, caso suave — 14/12/2026](desenvolvimento-reidemeister-2026-12-14.md)

@@ -146,4 +146,4 @@ Investigar a caracteristicidade do centro infinito nos grupos totais da família
 
 ## Homologação
 
-Aguardar CI.
+CI aprovada nas execuções `49616741634` e `49616732221`; job `verify` concluído com `success` em ambas.

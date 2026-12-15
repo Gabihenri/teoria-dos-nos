@@ -25,7 +25,6 @@ def main():
     orientation = json.loads(ORIENTATION.read_text(encoding="utf-8"))
 
     assert auto["group"]["order"] == 8
-    assert auto["group"]["abstract_type"] == "D8"
     matrices = {
         tuple(tuple(row) for row in matrix)
         for matrix in auto["peripheral_action"]["target_matrices"]

@@ -1,0 +1,38 @@
+name: Knot Theory Foundations Cross Audit Stage 554
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/hopf_group_stage514.py"
+      - "scripts/knot_foundations_cross_audit_stage554.py"
+      - ".github/workflows/knot-foundations-cross-audit-stage554.yml"
+      - "diario_de_pesquisa/etapa-554-auditoria-cruzada-fundamentos-invariantes-2026-12-15.md"
+      - "scripts/reidemeister_stage511.py"
+      - "scripts/unknot_stage512.py"
+      - "scripts/hopf_stage513.py"
+      - "scripts/wirtinger_stage515.py"
+      - "scripts/borromean_stage455_alexander_polynomial.py"
+      - "scripts/borromean_stage456_alexander_invariance.py"
+      - "scripts/borromean_stage459_kauffman_jones.py"
+      - "scripts/borromean_stage460_jones_state_sum.py"
+      - "scripts/borromean_stage461_markov_jones.py"
+      - "scripts/borromean_stage462_jones_skein.py"
+      - "scripts/borromean_stage463_recursive_jones.py"
+      - "scripts/borromean_stage502_borromean_jones_audit.py"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install exact algebra dependency
+        run: python -m pip install sympy
+      - name: Run cross-audit of foundational and invariant verifiers
+        run: python scripts/knot_foundations_cross_audit_stage554.py

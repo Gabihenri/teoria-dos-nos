@@ -33,7 +33,7 @@ A decisão de pertinência é determinada pela consistência do sistema linear r
 
 ## Interpretação
 
-As duas primeiras discrepâncias continuam fora do ideal bilateral truncado, mesmo permitindo todos os multiplicadores monomiais à esquerda e à direita de grau total até 2. A terceira discrepância pertence ao espaço testado.
+As duas primeiras discrepâncias continuam fora do ideal bilateral truncado, mesmo permitindo todos os multiplicadores monomiais à esquerda e à direita de grau total até 2. Nenhuma das três classes candidatas \(r_i^{-1}\) pertence ao ideal de Wirtinger truncado até grau 5. Na direção inversa, apenas \(R_3\) pertence ao ideal candidato truncado. A assimetria é real neste teste.
 
 O resultado amplia o teste de conjugação individual das etapas 385–389 e a análise de uma syzygy particular da etapa 387: agora são permitidas combinações bilaterais variáveis completas dentro do corte de grau 5.
 

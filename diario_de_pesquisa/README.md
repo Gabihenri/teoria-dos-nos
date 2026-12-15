@@ -1,5 +1,7 @@
 # Diário de pesquisa
 
+- [Etapa 460 — soma de estados do colchete para fechos de tranças — 15/12/2026](etapa-460-soma-estados-jones-fechos-trancas-2026-12-15.md) — algoritmo por estados e verificação exata.
+
 - [Etapa 459 — colchete de Kauffman e polinômio de Jones — 15/12/2026](etapa-459-colchete-kauffman-jones-2026-12-15.md) — prova local de invariância e cálculo do trevo.
 
 - [Etapa 458 — S-equivalência e independência da matriz de Seifert — 15/12/2026](etapa-458-s-equivalencia-matriz-seifert-2026-12-15.md) — prova determinantal por ampliações e congruências.

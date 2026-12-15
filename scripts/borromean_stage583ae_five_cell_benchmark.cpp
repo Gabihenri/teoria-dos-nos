@@ -13,11 +13,11 @@ vector<Word> conjugators(int radius){vector<Word>o(1);const int A[]={1,-1,2,-2,3
 vector<Word> cells(){const vector<Word>R={{2,-3,-2,3,1,-3,2,3,-2,-1},{3,-1,-3,1,2,-1,3,1,-3,-2},{1,-2,-1,2,3,-2,1,2,-1,-3}};auto cs=conjugators(3);unordered_set<string>seen;vector<Word>C(1);seen.insert("");for(auto&r:R)for(auto&c:cs)for(int e:{1,-1}){Word b=e>0?r:inv(r);Word w=red(red(c,b),inv(c));if(seen.insert(key(w)).second)C.push_back(move(w));}return C;}
 int main(){auto C=cells();unordered_set<string>set;set.reserve(C.size()*C.size()*1.3);for(auto&a:C)for(auto&b:C)set.insert(key(red(a,b)));
  vector<string>D(set.begin(),set.end());sort(D.begin(),D.end());if(C.size()!=1123||D.size()!=1258837){cerr<<"unexpected domain sizes "<<C.size()<<" "<<D.size()<<"\n";return 2;}
- vector<Word> targets;int n;if(!(cin>>n)||n!=45)return 3;for(int i=0;i<n;i++){int p,idx,r,L;cin>>p>>idx>>r>>L;Word w(L);for(int&x:w)cin>>x;if(L!=26)return 4;if(p==0)targets.push_back(w);}
- if(targets.size()!=15)return 5;
+ vector<Word> targets;int n;if(!(cin>>n)||n!=3)return 3;for(int i=0;i<n;i++){int p,idx,r,L;cin>>p>>idx>>r>>L;Word w(L);for(int&x:w)cin>>x;if(L!=26)return 4;targets.push_back(w);}
+ if(targets.size()!=3)return 5;
  const size_t stride=100;size_t sampled=(D.size()+stride-1)/stride;long double checks=0;
  cout<<"META C="<<C.size()<<" D2="<<D.size()<<" D2_raw="<<C.size()*C.size()<<" sample_stride="<<stride<<" sampled_D2="<<sampled<<" centers="<<C.size()<<" representatives="<<targets.size()<<"\n";
- for(size_t t=0;t<targets.size();t+=7){const Word&w=targets[t];size_t examined=0,qlte32=0,hits=0;auto start=chrono::steady_clock::now();
+ for(size_t t=0;t<targets.size();++t){const Word&w=targets[t];size_t examined=0,qlte32=0,hits=0;auto start=chrono::steady_clock::now();
   for(size_t j=0;j<D.size();j+=stride){Word p=decode(D[j]);for(const auto&c:C){++examined;Word pc=red(p,c);Word q=red(inv(pc),w);if(q.size()<=32){++qlte32;if(set.find(key(q))!=set.end())++hits;}}}
   double sec=chrono::duration<double>(chrono::steady_clock::now()-start).count();checks+=examined;
   long double full=(long double)D.size()*C.size();long double estimated=sec*full/examined;

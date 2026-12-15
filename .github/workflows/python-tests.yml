@@ -36,6 +36,7 @@ jobs:
       - name: Verify Borromean semisimplicial model and global extension system
         run: |
           python scripts/borromean_semisimplicial_core.py
+          python scripts/borromean_semisimplicial_pi1.py
           python scripts/borromean_strand_cusp_edge_orbits.py
           python scripts/borromean_strand_cusp_subdivision_map.py
           python scripts/borromean_global_extension_system.py

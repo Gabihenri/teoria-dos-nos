@@ -626,3 +626,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 - [Etapa 356 — Busca exaustiva de preimagens curtas do cociclo de A5](diario_de_pesquisa/etapa-356-busca-preimagens-curtas-A5-2026-12-15.md) — 93.961 palavras até comprimento 4; 1.545 preimagens e análise das normas.
 
 - [Etapa 357 — Testes de Van Kampen para todas as normas curtas](diario_de_pesquisa/etapa-357-testes-van-kampen-normas-curtas-2026-12-15.md) — verifica as 14 normas candidatas da Etapa 356.
+
+- [Etapa 358 — Cohomologia não abeliana e componentes do locus fixo](diario_de_pesquisa/etapa-358-bijecao-cohomologia-locus-fixo-2026-12-15.md) — bijeção sob hipóteses geométricas explícitas.

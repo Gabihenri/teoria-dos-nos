@@ -566,3 +566,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 - [Etapa 311 — Caminhos periféricos baseados](diario_de_pesquisa/etapa-311-caminhos-perifericos-baseados-2026-12-15.md) — reconstrói representantes de laços μ_s e λ_s baseados no vértice 0; o whisker até o ponto-base externo ainda falta.
 
 - [Etapa 312 — Mudança de ponto-base e conjugação pelo whisker](diario_de_pesquisa/etapa-312-mudanca-ponto-base-conjugacao-whisker-2026-12-15.md) — distingue a mudança interna no toro, trivial por abelianidade, da conjugação externa pelo whisker.
+
+- [Etapa 313 — Caminhos de acesso no núcleo compacto](diario_de_pesquisa/etapa-313-caminhos-acesso-nucleo-compacto-2026-12-15.md) — constrói caminhos não marcados pelo grafo dual até as três cúspides; ponto-base de Meilhan continua não identificado.

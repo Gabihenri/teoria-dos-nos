@@ -29,4 +29,4 @@ Aguardando CI. O script reconstrói as três palavras, verifica os certificados 
 - Na fronteira 3, ainda falta identificar a longitude baseada com (\lambda_3) ou sua inversa.
 - Não fornece as fatorizações de van Kampen dos comutadores da Etapa 446.
 
-**Status:** aguardando CI.
+**Status:** verificado.

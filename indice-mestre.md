@@ -1,3 +1,4 @@
+- [Etapa 538 — realização de Nielsen para o grupo triangular](diario_de_pesquisa/etapa-538-realizacao-nielsen-fuchsianos-2026-12-15.md) — ação abstrata no gerador elíptico reduzida a ±1 para Δ≥7; classe cohomológica da extensão total ainda pendente; CI pendente.
 - [Etapa 537 — restrições algébricas aos automorfismos abstratos](diario_de_pesquisa/etapa-537-automorfismos-abstratos-triangulares-2026-12-15.md) — preservação da classe do subgrupo cônico de ordem Δ; potência unitária ainda não determinada; CI aprovada.
 
 - [Etapa 536 — automorfismos geométricos do orbifold triangular](diario_de_pesquisa/etapa-536-automorfismos-geometricos-orbifold-2026-12-15.md) — ação geométrica (c\mapsto\pm c); automorfismos abstratos ainda não classificados; CI aprovada.

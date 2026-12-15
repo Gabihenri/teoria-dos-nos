@@ -714,3 +714,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa 373 — Grupo periférico do eixo no modelo de trança fechada — 15/12/2026](etapa-373-grupo-periferico-eixo-tranca-2026-12-15.md)
 
 - [Etapa 374 — Comparação das ações marcadas: obstrução no grupo livre — 15/12/2026](etapa-374-comparacao-acoes-marcadas-2026-12-15.md)
+
+- [Etapa 375 — Comparação direta das apresentações de Wirtinger e de trança — 15/12/2026](etapa-375-comparacao-apresentacoes-wirtinger-tranca-2026-12-15.md)

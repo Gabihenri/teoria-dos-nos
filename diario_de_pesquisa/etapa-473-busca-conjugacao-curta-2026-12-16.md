@@ -19,3 +19,16 @@ Minimizar lexicograficamente o pico de suporte total por camada, pico de suporte
 A busca é exaustiva apenas para conjugadores de comprimento até dois nos geradores escolhidos. Não cobre todas as apresentações Markov-equivalentes e não certifica mínimo global.
 
 **Status:** aguardando CI.
+
+
+## Resultados homologados — CI 49545210523
+
+Foram avaliados 7, 21 e 43 conjugadores nas famílias de 2, 3 e 4 fios. Todos preservaram exatamente o colchete do fecho.
+
+| Fios | Objetivo-base | Melhor conjugador | Objetivo obtido |
+|---:|---:|---|---:|
+| 2 | [16, 15, 1, 2] | \(\sigma_1^{-2}\) | [14, 13, 1, 2] |
+| 3 | [65, 17, 9, 5] | identidade | [65, 17, 9, 5] |
+| 4 | [93, 10, 6, 14] | \(\sigma_2^{-1}\sigma_1^{-1}\) | [74, 8, 5, 14] |
+
+A conjugação curta melhorou os casos de 2 e 4 fios, mas não o de 3 fios. No caso de 4 fios, além do pico de suporte total, o suporte por estado caiu de 10 para 8 e o tamanho dos coeficientes de 6 para 5 bits. A busca cobre somente conjugadores de comprimento até dois nos geradores padrão; não há alegação de mínimo global.

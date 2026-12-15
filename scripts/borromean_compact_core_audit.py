@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Combinatorial truncation audit for the Borromean 8-tetrahedron ideal triangulation."""
+"""Orbit-count audit for the truncated Borromean ideal triangulation; not a regularity certificate."""
 from collections import defaultdict
 from itertools import combinations
 import re
@@ -148,10 +148,11 @@ def main():
     print("Boundary edge classes:", len(boundary_edges), "(all paired twice)")
     print("Interior edge classes:", len(interior_edges))
     print("Interior edge valences:", interior_valences)
-    print("Compact-core cells (V,E,F,C):", (V, E, F, C))
+    print("Compact-core cell-orbit counts (V,E,F,C):", (V, E, F, C))
     print("Compact-core Euler characteristic:", chi)
     print("Boundary cells (V,E,F):", (16, 48, 32))
     print("Boundary Euler characteristic:", 0)
+    print("Regularity of quotient incidences: NOT CERTIFIED (see Stage 231)")
     print("Barycentric subdivision and cup/Massey products: NOT COMPUTED")
 
 

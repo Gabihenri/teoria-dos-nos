@@ -1,0 +1,24 @@
+{
+  "stage": 431,
+  "status": "verifier_published_execution_pending",
+  "verifier": "scripts/borromean_stage431_integral_boundary_h1_maps.py",
+  "source_stage430_run": 49527573312,
+  "method": "Exact rational left kernel of the integral core relation matrix; clear denominators and use column Hermite normal form to identify H1(core;Z) with Z^3. Represent each boundary inclusion on its full integral graph-cycle presentation and verify every source face relation maps to zero.",
+  "expected_core_relation_matrix": [
+    673,
+    1248
+  ],
+  "expected_boundary_components": 3,
+  "claims_pending_execution": [
+    "Each source H1 has rank 2.",
+    "Each integral inclusion map has image rank 1.",
+    "All source triangle-boundary relations map to zero integrally."
+  ],
+  "limitations": [
+    "No 3x2 matrices in chosen integral bases of H1(T_i;Z) yet.",
+    "No primitive kernel generators in geometric cycle coordinates yet.",
+    "No meridian/longitude marking or cusp-label matching.",
+    "Target Z^3 basis is algorithmic, not the Wirtinger meridian basis."
+  ],
+  "workflow_run": "not_observed"
+}

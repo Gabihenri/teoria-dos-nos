@@ -1,0 +1,83 @@
+{
+  "stage": 320,
+  "status": "selected_strand_cusp_peripheral_images_computed_in_S3",
+  "inputs": {
+    "presentation": "certificados/borromean_semisimplicial_pi1_presentation.json",
+    "peripheral_words": "certificados/borromean_peripheral_pi1_words.json",
+    "finite_quotient": "certificados/borromean_stage319_S3_nontriviality_witness.json"
+  },
+  "checks": {
+    "presentation_generator_count": 673,
+    "peripheral_generator_dictionary_count": 673,
+    "generator_edge_dictionaries_match_exactly": true,
+    "meridian_word_length": 2,
+    "longitude_word_length": 6,
+    "peripheral_images_commute": true
+  },
+  "peripheral_images": {
+    "mu_strand": {
+      "word": [
+        [
+          "g628",
+          -1
+        ],
+        [
+          "g583",
+          1
+        ]
+      ],
+      "S3_image": [
+        1,
+        2,
+        0
+      ],
+      "order": 3
+    },
+    "lambda_strand": {
+      "word": [
+        [
+          "g502",
+          -1
+        ],
+        [
+          "g501",
+          1
+        ],
+        [
+          "g499",
+          -1
+        ],
+        [
+          "g494",
+          1
+        ],
+        [
+          "g496",
+          -1
+        ],
+        [
+          "g568",
+          1
+        ]
+      ],
+      "S3_image": [
+        2,
+        0,
+        1
+      ],
+      "order": 3
+    },
+    "commutator_image": [
+      0,
+      1,
+      2
+    ]
+  },
+  "interpretation": "The already certified S3 representation is evaluated on the explicitly transported meridian and longitude of the selected strand cusp. Their images commute, as required by the peripheral torus.",
+  "limitations": [
+    "This identifies the image of the selected computational cusp subgroup only.",
+    "It does not identify the selected cusp with a named Borromean component or a named Wirtinger meridian.",
+    "The longitude is the peripheral cycle supplied by the current cusp triangulation; its preferred-longitude normalization must be audited separately."
+  ],
+  "verifier": "scripts/borromean_stage320_peripheral_s3_images.py"
+}

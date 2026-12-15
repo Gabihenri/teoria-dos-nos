@@ -1,0 +1,24 @@
+name: Borromean Stage 380 exact Andrews-Curtis depth 3
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage380_exact_andrews_curtis.py"
+      - "certificados/borromean_stage329_explicit_wirtinger_isomorphism.json"
+      - "certificados/borromean_stage373_braid_axis_peripheral_group.json"
+      - "certificados/borromean_stage379_bounded_andrews_curtis.json"
+      - "certificados/borromean_stage380_exact_andrews_curtis_depth3.json"
+      - ".github/workflows/borromean-stage380.yml"
+permissions:
+  contents: read
+jobs:
+  verify-stage380:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run exact-state bounded Andrews-Curtis search and verify certificate
+        run: python scripts/borromean_stage380_exact_andrews_curtis.py

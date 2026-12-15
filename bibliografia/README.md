@@ -71,3 +71,15 @@ As entradas abaixo tiveram metadados editoriais conferidos em páginas de perió
 6. Permanecem sem auditoria bibliográfica suficiente os resultados mais avançados das Etapas 531–551: cohomologia de grupos triangulares, automorfismos de orbifolds, classes de extensões centrais e critérios de isomorfismo abstrato. Os verificadores computacionais não suprem essa falta de fontes e demonstrações publicadas.
 
 A lista não é exaustiva. Nenhuma afirmação de originalidade, prioridade ou completude da literatura é feita.
+
+
+## Fibragens de Seifert e cirurgias de Dehn — fontes cotejadas na Etapa 557
+
+- L. E. Moser, “Elementary Surgery along a Torus Knot”, *Pacific Journal of Mathematics* **38** (1971), no. 3, 737–745. DOI: [10.2140/pjm.1971.38.737](https://doi.org/10.2140/pjm.1971.38.737). Fonte primária para a convenção de cirurgia (p_M L-q_M M), a multiplicidade (|rsp_M+q_M|), a fibragem dos preenchimentos e o caso zero (L(r,s)\#L(s,r)). O artigo define (r>s>0), de modo que o trevo aparece como (K(3,2)) nessa notação.
+- J. Hanselman, J. Rasmussen e L. Watson, “Heegaard Floer homology for manifolds with torus boundary: properties and examples”, *Proceedings of the London Mathematical Society* (3) **125** (2022), no. 4, 879–967. DOI: [10.1112/plms.12473](https://doi.org/10.1112/plms.12473). Exemplo do exterior do trevo destro: base (D^2(2,3)), característica orbifold (-1/6) e inclinação da fibra (lambda+6mu) na base meridiano-longitude preferida.
+- Y. Ni e X. Zhang, “Dehn Surgery on Knots in (S^3) Producing Nil Seifert Fibered Spaces”, em *What’s Next? The Mathematical Legacy of William P. Thurston*, Annals of Mathematics Studies, vol. 205, Princeton University Press, 2020, pp. 244–258. [Registro editorial e capítulo](https://doi.org/10.2307/j.ctvthhdvv.14); preprint [arXiv:1407.0648](https://arxiv.org/abs/1407.0648). A introdução explicita a tabela que relaciona o sinal de (e) e de \(\chi_{orb}\) às seis geometrias de Seifert; discute o preenchimento zero do trevo como caso euclidiano.
+
+A leitura de Moser deve sempre ser feita respeitando a sua própria base periférica: o meridiano é (M), a longitude é (L), e o disco meridional do toro anexado é colado ao vetor (p_M L-q_M M). Para a convenção do projeto, (alpha=P\mu+Q\lambda), a conversão é (p_M=Q), (q_M=-P). Assim, para o trevo (rs=6), a multiplicidade é
+\[
+|rs p_M+q_M|=|6Q-P|=|P-6Q|.
+\]

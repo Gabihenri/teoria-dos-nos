@@ -65,6 +65,7 @@ def main():
         "normal_vector":[1,-1,1]},
       "interpretation":"The relator images generate the same primitive rank-two sublattice in gamma_2(F3)/gamma_3(F3), namely the kernel of (a,b,c) -> a-b+c. Thus this class-two nilpotent quotient comparison yields no obstruction distinguishing the presentations.",
       "limitations":"Agreement in the class-two nilpotent quotient does not imply equality or isomorphism of the original groups, equality of normal closures, or peripheral equivalence."}
+    print(json.dumps(result,indent=2,sort_keys=True))
     cert=json.loads(CERT.read_text())
     assert cert["stage"]==381
     assert cert["wirtinger"]["matrix"]==Wres["matrix"]

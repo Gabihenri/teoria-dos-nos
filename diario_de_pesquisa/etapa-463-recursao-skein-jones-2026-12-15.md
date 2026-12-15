@@ -91,4 +91,4 @@ Investigar uma representação canônica compacta dos estados suavizados e intro
 - Certificado: \`certificados/borromean_stage463_recursive_jones.json\`
 - Workflow: \`.github/workflows/borromean-stage463.yml\`
 
-**Status:** aguardando CI.
+**Status:** homologada; 148 comparações exatas recursivo/iterativo, 4 exemplos conhecidos e CI concluído com sucesso (run 49542078096).

@@ -1,0 +1,86 @@
+{
+  "conclusion": "The candidate closure relators are not individually conjugate to the listed Wirtinger relators or their inverses under the identity marking. This does not decide normal-closure membership. Stage 329 supplies a separate explicit Nielsen marking from the Tietze-reduced semisimplicial presentation to the Wirtinger group, but a bridge from the braid-closure presentation to that two-relator presentation remains necessary.",
+  "individual_relator_conjugacy_tests": {
+    "r1_vs_R": {
+      "candidate_length": 16,
+      "r1_conjugate_Rj": {
+        "1": false,
+        "2": false,
+        "3": false
+      },
+      "r1_conjugate_Rj_inverse": {
+        "1": false,
+        "2": false,
+        "3": false
+      },
+      "r1_equals_Rj": {
+        "1": false,
+        "2": false,
+        "3": false
+      },
+      "wirtinger_lengths": {
+        "1": 10,
+        "2": 10,
+        "3": 10
+      }
+    },
+    "r2_vs_R": {
+      "candidate_length": 10,
+      "r2_conjugate_Rj": {
+        "1": false,
+        "2": false,
+        "3": false
+      },
+      "r2_conjugate_Rj_inverse": {
+        "1": false,
+        "2": false,
+        "3": false
+      },
+      "r2_equals_Rj": {
+        "1": false,
+        "2": false,
+        "3": false
+      },
+      "wirtinger_lengths": {
+        "1": 10,
+        "2": 10,
+        "3": 10
+      }
+    },
+    "r3_vs_R": {
+      "candidate_length": 26,
+      "r3_conjugate_Rj": {
+        "1": false,
+        "2": false,
+        "3": false
+      },
+      "r3_conjugate_Rj_inverse": {
+        "1": false,
+        "2": false,
+        "3": false
+      },
+      "r3_equals_Rj": {
+        "1": false,
+        "2": false,
+        "3": false
+      },
+      "wirtinger_lengths": {
+        "1": 10,
+        "2": 10,
+        "3": 10
+      }
+    }
+  },
+  "known_exact_wirtinger_redundancy": {
+    "R1_identity_from_stage329": "R1 = U P^-1 U^-1",
+    "R1_in_normal_closure_R2_R3": true
+  },
+  "limitations": [
+    "No normal-closure inclusion is claimed from individual conjugacy tests.",
+    "No isomorphism between the candidate and Wirtinger presentations is proved in this stage.",
+    "The identity generator marking is provisional."
+  ],
+  "next_required_bridge": "derive and certify a Nielsen/Tietze transformation from <x1,x2,x3 | x_i^-1 beta(x_i)> to the Stage 329 two-relator presentation, or give explicit products of conjugates in both directions.",
+  "provisional_marking": "x1->m1, x2->m2, x3->m3",
+  "stage": 398
+}

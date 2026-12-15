@@ -71,3 +71,12 @@ Usar os dados desta etapa para separar o custo combinatório do custo algébrico
 - Workflow: \`.github/workflows/borromean-stage465.yml\`
 
 **Status:** aguardando CI.
+
+
+## Resultados homologados — CI 49542821126
+
+A execução concluiu em sucesso. Foram medidos 40 casos e aprovadas 18 comparações exatas com força bruta. Máximos observados de estados simultâneos: 2 (largura 2), 5 (largura 3) e 14 (largura 4), diante dos limites de Bell 15, 203 e 4140, respectivamente.
+
+Os estados alcançados ficaram muito abaixo dos limites teóricos nas famílias determinísticas testadas. A família de geradores cíclicos de largura 4 foi a mais exigente em estados (14); ainda assim, não se aproximou do limite de 4140. A família alternada de largura 2 manteve apenas 2 estados e baixo consumo de memória nos comprimentos até 32.
+
+O certificado JSON foi preenchido com as 40 linhas de benchmark extraídas dos logs oficiais da execução. Tempos e memória são específicos do runner do GitHub Actions. Esta evidência não permite generalizar o comportamento para palavras arbitrárias.

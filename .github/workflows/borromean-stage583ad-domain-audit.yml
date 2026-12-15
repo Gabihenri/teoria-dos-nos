@@ -1,0 +1,30 @@
+name: Borromean Stage 583-AD Bounded Search Domain Audit
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage583ad_domain_audit.cpp"
+      - "scripts/borromean_stage583ad_finalize.py"
+      - ".github/workflows/borromean-stage583ad-domain-audit.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Compile exact domain comparison
+        run: g++ -O3 -std=c++17 -Wall -Wextra -pedantic scripts/borromean_stage583ad_domain_audit.cpp -o /tmp/stage583ad
+      - name: Enumerate radius-two and radius-three cell sets
+        run: /tmp/stage583ad > stage583ad_domain_audit.txt
+      - name: Validate explicit non-containment witness
+        run: python scripts/borromean_stage583ad_finalize.py
+      - name: Upload domain audit certificate
+        uses: actions/upload-artifact@v4
+        with:
+          name: borromean-stage583ad-domain-comparison
+          path: certificados/borromean_stage583ad_domain_comparison.json
+          if-no-files-found: error

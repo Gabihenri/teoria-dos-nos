@@ -20,3 +20,5 @@ jobs:
           python-version: "3.12"
       - name: Construct primitive integral H1 bases
         run: python scripts/borromean_stage423_integral_h1_bases.py
+
+# Trigger Stage 423 verification after the integral cycle-coordinate assertion fix.

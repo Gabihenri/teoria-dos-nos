@@ -1,3 +1,4 @@
+- [Etapa 533 — invariantes completos dos grupos esféricos](diario_de_pesquisa/etapa-533-invariantes-completos-grupos-esfericos-2026-12-15.md) — razão |G|/|Z(G)| recupera Δ; centro recupera |p|; CI pendente.
 - [Etapa 532 — órbitas de automorfismos e isomorfismo das extensões](diario_de_pesquisa/etapa-532-orbitas-automorfismos-extensoes-2026-12-15.md) — classificação das extensões para Δ e |p| fixos via ação de Aut(C_|p|); CI aprovada.
 
 - [Etapa 531 — cohomologia das extensões centrais](diario_de_pesquisa/etapa-531-cohomologia-extensoes-centrais-2026-12-15.md) — cálculo de H²(BΔ; C_|p|) e identificação das classes das extensões; CI aprovada.

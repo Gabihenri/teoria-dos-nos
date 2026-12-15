@@ -1,4 +1,5 @@
-- [Etapa 535 — resíduo local da extensão central — 15/12/2026](etapa-535-residuo-local-extensao-central-2026-12-15.md) — exemplo com mesmos (Δ,|p|) e resíduos distintos; não prova não-isomorfismo; CI pendente.
+- [Etapa 535 — resíduo local da extensão central — 15/12/2026](etapa-535-residuo-local-extensao-central-2026-12-15.md) — exemplo com mesmos (Δ,|p|) e resíduos distintos; não prova não-isomorfismo; CI aprovada.
+
 - [Etapa 534 — invariantes dos grupos não esféricos — 15/12/2026](etapa-534-invariantes-grupos-nao-esfericos-2026-12-15.md) — invariantes necessários para Δ≥6; classificação das extensões infinitas em aberto; CI aprovada.
 
 - [Etapa 533 — invariantes completos dos grupos esféricos — 15/12/2026](etapa-533-invariantes-completos-grupos-esfericos-2026-12-15.md) — classificação por isomorfismo na faixa esférica Δ=1,…,5; CI aprovada.

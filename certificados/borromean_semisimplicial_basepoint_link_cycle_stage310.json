@@ -1,0 +1,136 @@
+{
+  "stage": 310,
+  "date": "2026-12-15",
+  "status": "cusp_vertex_link_cycle_action_certified",
+  "basepoint": 0,
+  "link": {
+    "type": "C6",
+    "cyclic_order": [
+      "e02",
+      "e03",
+      "e20",
+      "e21",
+      "e06",
+      "e05"
+    ],
+    "vertices_are_incident_edge_germs": true,
+    "edges_are_incident_cusp_triangles": [
+      {
+        "triangle": [
+          0,
+          1
+        ],
+        "link_edge": [
+          "e02",
+          "e03"
+        ]
+      },
+      {
+        "triangle": [
+          0,
+          2
+        ],
+        "link_edge": [
+          "e02",
+          "e05"
+        ]
+      },
+      {
+        "triangle": [
+          1,
+          1
+        ],
+        "link_edge": [
+          "e03",
+          "e20"
+        ]
+      },
+      {
+        "triangle": [
+          2,
+          3
+        ],
+        "link_edge": [
+          "e20",
+          "e21"
+        ]
+      },
+      {
+        "triangle": [
+          3,
+          1
+        ],
+        "link_edge": [
+          "e21",
+          "e06"
+        ]
+      },
+      {
+        "triangle": [
+          3,
+          3
+        ],
+        "link_edge": [
+          "e06",
+          "e05"
+        ]
+      }
+    ],
+    "vertex_degree": 2,
+    "cycle_length": 6
+  },
+  "basepoint_stabilizer_indices": [
+    0,
+    3
+  ],
+  "residual_element": {
+    "group_index": 3,
+    "link_edge_permutation_indices": [
+      3,
+      4,
+      5,
+      0,
+      1,
+      2
+    ],
+    "action": "half-turn (shift by 3 on C6)",
+    "preserves_cyclic_order": true,
+    "reverses_link_order": false,
+    "surface_orientation_degree": 1,
+    "fixed_link_vertices": [],
+    "directed_edge_germ_stabilizers": {
+      "e02": [
+        0
+      ],
+      "e03": [
+        0
+      ],
+      "e20": [
+        0
+      ],
+      "e21": [
+        0
+      ],
+      "e06": [
+        0
+      ],
+      "e05": [
+        0
+      ]
+    }
+  },
+  "conclusions": {
+    "residual_point_stabilizer_acts_as_order_two_rotation_on_link": true,
+    "one_distinguished_incident_edge_germ_breaks_residual_symmetry": true,
+    "no_local_reflection_obstruction": true,
+    "local_germ_is_not_a_complement_path_or_wirtinger_marking": true
+  },
+  "limits": [
+    "The link cycle is computed from the triangulated cusp surface and its simplicial face incidences.",
+    "The residual symmetry is an element of the finite combinatorial D8 action; no ambient or hyperbolic realization is asserted.",
+    "A directed edge germ in the cusp is not by itself a path in the link complement.",
+    "No identification of the cusp or its cycles with m1, m2, or m3 is inferred."
+  ],
+  "verifier": "scripts/borromean_semisimplicial_basepoint_link_cycle.py",
+  "workflow_run": "https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49477050441"
+}

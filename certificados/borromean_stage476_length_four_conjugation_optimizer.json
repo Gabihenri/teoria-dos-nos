@@ -1,5 +1,74 @@
 {
   "stage": 476,
-  "status": "pending_workflow_execution",
-  "verifier": "scripts/borromean_stage476_length_four_conjugation_optimizer.py"
+  "status": "passed",
+  "workflow_run": 49546602900,
+  "job_id": 152549591590,
+  "verifier": "scripts/borromean_stage476_length_four_conjugation_optimizer.py",
+  "source": "certificados/borromean_stage470_adversarial_laurent_search.json",
+  "search": "All Artin-generator conjugator words of lengths 0 through 4, with every cyclic cut of x beta x^-1.",
+  "objective_order": [
+    "peak_total_support_terms",
+    "peak_support_per_state",
+    "peak_coefficient_bits",
+    "peak_live_states",
+    "shorter_word",
+    "shorter_conjugator",
+    "lexicographic_tiebreak"
+  ],
+  "cases": [
+    {
+      "strands": 2,
+      "conjugator_words_tested": 31,
+      "conjugated_presentations_and_cuts_tested": 1188,
+      "best_objective": [
+        11,
+        10,
+        1,
+        2
+      ],
+      "best_conjugator": [],
+      "best_cyclic_shift": 5,
+      "exact_closure_bracket_preservation": true
+    },
+    {
+      "strands": 3,
+      "conjugator_words_tested": 341,
+      "conjugated_presentations_and_cuts_tested": 10688,
+      "best_objective": [
+        59,
+        17,
+        9,
+        5
+      ],
+      "best_conjugator": [],
+      "best_cyclic_shift": 13,
+      "exact_closure_bracket_preservation": true
+    },
+    {
+      "strands": 4,
+      "conjugator_words_tested": 1555,
+      "conjugated_presentations_and_cuts_tested": 36700,
+      "best_objective": [
+        66,
+        7,
+        5,
+        14
+      ],
+      "best_conjugator": [],
+      "best_cyclic_shift": 11,
+      "exact_closure_bracket_preservation": true
+    }
+  ],
+  "checks": {
+    "all_three_witnesses_tested": true,
+    "all_conjugates_match_base_exactly": true,
+    "all_cyclic_cuts_included": true,
+    "joint_best_no_worse_than_base": true
+  },
+  "conclusion": "No conjugator of word length at most four improves the best cyclic-cut objective from the original braid word in these three tested witnesses. The optimum remains the identity conjugator with the same shifts and objective vectors as Stage 475.",
+  "limitations": [
+    "Finite search only through conjugator word length four in standard Artin generators.",
+    "Counts are words tested, not distinct braid elements; Stage 477 performs exact deduplication.",
+    "Not global over all conjugates and not over all Markov-equivalent braid representatives."
+  ]
 }

@@ -366,3 +366,40 @@ Uma primeira hipótese de trabalho — ainda não teorema — é que L(w) e part
 ### 17.5 Estado operacional
 
 Na consulta mais recente, os dois cálculos primários continuavam marcados como `in_progress`, sem artefatos, e a execução duplicada do shard 1 continuava `pending`. Os horários de atualização dos registros permaneciam em 15:58:43Z e 16:10:38Z, respectivamente. Isso não prova travamento. A decisão de não iniciar novos shards permanece válida.
+
+
+## 18. Limite combinatório exato para o número de estados vivos
+
+A inspeção de `transition` no Stage464 permite obter um limite estrutural mais forte do que o limite genérico pelo número de Bell.
+
+### Proposição
+
+Para a DP de colchete implementada, com n fios e suavizações planares de um diagrama de trança, todo estado alcançável é uma conexão planar não cruzada dos 2n terminais da fronteira (n terminais superiores e n terminais da fronteira corrente). Em particular, cada bloco da partição canônica contém exatamente dois terminais. Logo, o número de estados alcançáveis em qualquer camada é no máximo o número de emparelhamentos não cruzados de 2n pontos:
+`C_n = (1/(n+1)) binomial(2n,n)`.
+
+### Justificativa
+
+No diagrama parcial formado pelos primeiros cruzamentos já processados, cada vértice interno de uma suavização tem grau 2 e cada terminal da fronteira tem grau 1. Portanto, cada componente que ainda toca a fronteira é um caminho com exatamente dois terminais de fronteira; componentes sem terminais são círculos já fechados e são contabilizados separadamente pelo algoritmo. Como todas as conexões são realizadas dentro de uma faixa planar, dois caminhos de fronteira não podem se cruzar. A partição projetada sobre os terminais superiores e a fronteira corrente é, assim, um emparelhamento não cruzado.
+
+O número desses emparelhamentos satisfaz a recorrência de Catalan: escolhendo o parceiro do primeiro ponto, os pontos internos e externos formam dois problemas independentes menores. Com C_0=1, obtém-se C_n = soma_{k=0}^{n-1} C_k C_{n-1-k} = binomial(2n,n)/(n+1).
+
+### Consequência para quatro fios
+
+Para n=4:
+`C_4 = binomial(8,4)/5 = 14`.
+
+O valor observado `peak_live_states=14` atinge, portanto, o teto combinatório exato da representação de fronteira. Isso significa que pelo menos uma camada da palavra testemunho visita todos os 14 emparelhamentos não cruzados possíveis.
+
+Esse fato é estruturalmente mais informativo do que dizer apenas que a busca observou 14 estados: a DP atingiu o espaço inteiro de estados que a planaridade permite para quatro fios.
+
+### Limites da conclusão
+
+1. O resultado é um **limite superior** para L(w), não um limite inferior para o perfil ótimo. Outra palavra equivalente pode evitar alguns estados e ter L(w)<14.
+2. A conclusão depende da planaridade e do fato de cada suavização produzir conexões do tipo caminho/círculo. Não se aplica automaticamente a uma DP genérica sobre partições ou a diagramas não planares.
+3. O limite não restringe diretamente T(w), S(w) ou B(w), pois esses componentes dependem dos polinômios associados aos estados e de suas somas/cancelamentos.
+
+### Consequência experimental imediata
+
+A dimensão L do perfil deve ser interpretada como **ocupação do espaço de estados planar**, com teto conhecido C_n. Para quatro fios, a palavra atual satura essa dimensão. Em estudos futuros, convém registrar não apenas o máximo de estados vivos, mas também quais emparelhamentos aparecem em cada camada e a primeira camada em que todos os 14 coexistem. Isso permitirá investigar se a saturação é inevitável para a classe de fecho considerada ou apenas característica dos representantes amostrados.
+
+A proposição é uma consequência combinatória da geometria da DP; ainda não estabelece um limite inferior para a largura total nem para os outros três componentes do perfil.

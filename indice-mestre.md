@@ -516,3 +516,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 - [Etapa 286 — Transcrição da marcação local do diagrama de Meilhan — 15/12/2026](diario_de_pesquisa/etapa-286-transcricao-marcacao-diagrama-meilhan-2026-12-15.md) — fixa a correspondência local componente 1/2/3 ↔ meridianos m1/m2/m3 e a convenção de meridiano positivo; não identifica ainda a cúspide strand.
 
 - [Etapa 287 — Codificação das incidências dos seis cruzamentos de Meilhan — 15/12/2026](diario_de_pesquisa/etapa-287-incidencias-cruzamentos-meilhan-2026-12-15.md) — codifica os seis cruzamentos como relações de Wirtinger, ciclos de arcos e sinais algébricos; ainda não é um código de Gauss planar nem uma isotopia marcada.
+
+- [Etapa 288 — Palavras de Gauss over/under do diagrama de Meilhan — 15/12/2026](diario_de_pesquisa/etapa-288-palavras-gauss-meilhan-2026-12-15.md) — reconstrói as três palavras cíclicas de encontros U/O; corrige a nomenclatura dos expoentes de conjugação da Etapa 287, sem atribuir sinais de writhe.

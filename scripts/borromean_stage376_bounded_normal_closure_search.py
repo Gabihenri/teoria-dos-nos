@@ -35,7 +35,7 @@ def conjugators(names):
     return [()] + [(x,) for x in L]
 def family(relators,names):
     out=set()
-    for r in relators:
+    for r in relators.values():
         for q in (r,inv(r)):
             for c in conjugators(names): out.add(conj(c,q))
     return sorted(out)

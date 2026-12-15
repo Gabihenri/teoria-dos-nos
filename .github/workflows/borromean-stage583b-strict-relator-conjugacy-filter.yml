@@ -1,0 +1,60 @@
+name: Borromean Stage 583-B Strict Relator Conjugacy Filter
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage583b_strict_relator_conjugacy_filter.py"
+      - ".github/workflows/borromean-stage583b-strict-relator-conjugacy-filter.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Download Stage 582 candidate archive
+        uses: actions/download-artifact@v4
+        with:
+          name: borromean-stage582-s4-conjugated-filter
+          run-id: 49638601743
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: stage582_artifact
+      - name: Download Stage 583-A Stallings certificate
+        uses: actions/download-artifact@v4
+        with:
+          name: borromean-stage583a-stallings-basis-audit
+          run-id: 49642903414
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: stage583a_artifact
+      - name: Run strict relator-conjugacy filter
+        run: python scripts/borromean_stage583b_strict_relator_conjugacy_filter.py
+      - name: Validate complete Stage 583-B certificate
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          c=json.loads(Path("certificados/borromean_stage583b_strict_relator_conjugacy_filter.json").read_text())
+          assert c["stage"]=="583-B"
+          assert c["status"]=="complete_strict_relator_conjugacy_filter_no_candidate"
+          assert c["summary"]["stage582_candidates"]==19160
+          assert c["summary"]["free_group_automorphisms_tested"]==3626
+          assert c["summary"]["strict_relator_conjugacy_lifts_found"]==0
+          assert [x["free_group_automorphisms_tested"] for x in c["per_sign_pattern"]]==[1184,1258,1184]
+          assert all(x["strict_relator_conjugacy_lifts"]==0 for x in c["per_sign_pattern"])
+          assert c["summary"]["arbitrary_normal_closure_membership_proved"] is False
+          print("Stage 583-B: PASS")
+          print(json.dumps(c["summary"],indent=2))
+          PY
+      - name: Upload Stage 583-B certificate
+        uses: actions/upload-artifact@v4
+        with:
+          name: borromean-stage583b-strict-relator-conjugacy-filter
+          path: certificados/borromean_stage583b_strict_relator_conjugacy_filter.json
+          if-no-files-found: error

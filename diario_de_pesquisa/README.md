@@ -496,3 +496,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa 247 — Auditoria visual das ocorrências Δᵢʲ na cúspide da strand — 15/12/2026](etapa-247-auditoria-visual-ocorrencias-triangulos-strand-2026-12-15.md) — distingue rótulos de tetraedro da identificação dos índices locais; a enumeração exige incidências completas dos 24 triângulos.
 
 - [Etapa 248 — Errata na rotulagem da última linha da Tabela 2.2 — 15/12/2026](etapa-248-errata-rotulagem-tabela-22-2026-12-15.md) — documenta a duplicação de Δ₄¹ na linha do tetraedro 7 e a correção cruzada para Δ₄² pela Figura 2.3(b).
+
+- [Etapa 249 — Contagem espacial dos rótulos triangulares na Figura 2.3(b) — 15/12/2026](etapa-249-contagem-espacial-rotulos-triangulares-figura-23b-2026-12-15.md) — 24 triângulos, três ocorrências de cada rótulo Δᵢʲ; identificação dos índices locais e ciclos periféricos segue pendente.

@@ -65,3 +65,4 @@ jobs:
           python scripts/borromean_semisimplicial_cellular_profiles.py
           python scripts/borromean_semisimplicial_barycentric_flags.py
           python scripts/borromean_semisimplicial_pointed_flag_stabilizers.py
+          python scripts/borromean_semisimplicial_cusp_point_marking.py

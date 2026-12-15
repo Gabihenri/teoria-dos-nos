@@ -61,3 +61,8 @@ A Etapa 295 já demonstrou que a simetria cíclica dos dados diagramáticos deix
 ## Próxima etapa
 
 Etapa 324: combinar a inversão periférica da Etapa 323 com a ação do grupo de automorfismos semissimpliciais sobre \(H_1\) do toro da cúspide. O objetivo é determinar exatamente o que pode ser corrigido por uma simetria geométrica no nível homológico, sem inferir uma igualdade de palavras baseadas a partir de uma ação apenas em homologia.
+
+## Esclarecimento posterior — Etapa 327
+
+A inversão exata não representa uma incompatibilidade de orientação. Com a convenção de meridiano positivo da Etapa 294 e a longitude orientada ao longo da componente, a base (meridiano positivo, longitude preferida) é negativa relativamente à orientação de fronteira do exterior. A base da cúspide tem sinal positivo. Assim, manter o meridiano e inverter a longitude produz uma aplicação periférica de grau +1. Ver Etapa 327 e seu certificado.
+

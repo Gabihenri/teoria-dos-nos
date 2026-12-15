@@ -1,0 +1,74 @@
+name: Borromean Stage 583-AC Directed Van Kampen Four-Cell Search
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage583ac_directed_vankampen.cpp"
+      - "scripts/borromean_stage583ac_finalize.py"
+      - ".github/workflows/borromean-stage583ac-directed-vankampen.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Download original Stage 582 candidate family
+        uses: actions/download-artifact@v4
+        with:
+          name: borromean-stage582-s4-conjugated-filter
+          run-id: 49638601743
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: stage582_artifact
+      - name: Download Stage 583-A automorphism audit
+        uses: actions/download-artifact@v4
+        with:
+          name: borromean-stage583a-stallings-basis-audit
+          run-id: 49642903414
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: stage583a_artifact
+      - name: Download Stage 583-D four-cell audit
+        uses: actions/download-artifact@v4
+        with:
+          name: borromean-stage583d-four-cell-van-kampen-audit
+          run-id: 49644483622
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: stage583d_artifact
+      - name: Download Stage 583-F survivor audit
+        uses: actions/download-artifact@v4
+        with:
+          name: borromean-stage583f-s5-finite-quotient-obstruction
+          run-id: 49646800907
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: stage583f_artifact
+      - name: Download Stage 583-Y exact 45-target selection
+        uses: actions/download-artifact@v4
+        with:
+          name: borromean-stage583y-third-relator-six-cell-audit
+          run-id: 49661440321
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: stage583y_artifact
+      - name: Reconstruct source-certified 45 targets
+        run: |
+          python scripts/borromean_stage583ab_prepare_finalize.py prepare
+          cp stage583ab_targets.txt stage583ac_targets.txt
+      - name: Compile four-cell exact membership search
+        run: g++ -O3 -std=c++17 -Wall -Wextra -pedantic scripts/borromean_stage583ac_directed_vankampen.cpp -o /tmp/stage583ac
+      - name: Build D2 and search the 45 targets in D2 times D2
+        run: /tmp/stage583ac < stage583ac_targets.txt > stage583ac_cpp_results.txt
+      - name: Validate witnesses and write certificate
+        run: python scripts/borromean_stage583ac_finalize.py
+      - name: Upload Stage 583-AC certificate
+        uses: actions/upload-artifact@v4
+        with:
+          name: borromean-stage583ac-directed-vankampen-four-cells
+          path: certificados/borromean_stage583ac_directed_vankampen_four_cells.json
+          if-no-files-found: error

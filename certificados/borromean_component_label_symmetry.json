@@ -1,0 +1,41 @@
+{
+  "stage": 285,
+  "date": "2026-12-15",
+  "status": "cyclic_wirtinger_label_symmetry_verified",
+  "source": "J.-B. Meilhan, Linking number and Milnor invariants, Example 3.6, arXiv:1812.03319, p. 4",
+  "automorphism": {
+    "meridians": {
+      "m1": "m2",
+      "m2": "m3",
+      "m3": "m1"
+    },
+    "auxiliary_generators": {
+      "n1": "n2",
+      "n2": "n3",
+      "n3": "n1"
+    },
+    "order": 3,
+    "transitive_on_meridian_labels": true
+  },
+  "checks": {
+    "six_wirtinger_relators_preserved": true,
+    "preferred_longitudes_permuted_cyclically": true,
+    "exact_order_three": true
+  },
+  "conclusion": {
+    "unique_component_index_selected_by_unmarked_link": "NO",
+    "candidates": [
+      "m1",
+      "m2",
+      "m3"
+    ],
+    "reason": "The cyclic symmetry acts transitively on the three meridian labels. A specific index can be assigned only after choosing and certifying a marked identification between the triangulation and the Meilhan diagram."
+  },
+  "not_claimed": [
+    "No explicit ambient isotopy between the two marked diagrams has been constructed.",
+    "No semisimplicial edge-path has been identified with m1, m2, or m3.",
+    "No meridian index has been assigned to the strand cusp."
+  ],
+  "verifier": "scripts/borromean_component_label_symmetry.py",
+  "workflow_run": "https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49469811395"
+}

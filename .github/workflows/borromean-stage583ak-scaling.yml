@@ -1,0 +1,31 @@
+name: Borromean Stage 583-AK Index Scaling
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage583ak_scaling.cpp"
+      - "scripts/borromean_stage583ak_finalize.py"
+      - ".github/workflows/borromean-stage583ak-scaling.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  scaling:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Compile scaling benchmark
+        run: g++ -O3 -std=c++17 -Wall -Wextra -pedantic scripts/borromean_stage583ak_scaling.cpp -o /tmp/stage583ak
+      - name: Measure 5k to 50k indexed words
+        run: /tmp/stage583ak > stage583ak_scaling.txt
+      - name: Validate scaling certificate
+        run: python scripts/borromean_stage583ak_finalize.py
+      - name: Upload Stage 583-AK certificate
+        uses: actions/upload-artifact@v4
+        with:
+          name: borromean-stage583ak-index-scaling
+          path: certificados/borromean_stage583ak_scaling.json
+          if-no-files-found: error

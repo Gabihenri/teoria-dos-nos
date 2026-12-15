@@ -1,5 +1,558 @@
 {
+  "components": [
+    {
+      "boundary_component": 1,
+      "checks": {
+        "basis_normalization_identity": true,
+        "both_dual_cocycles_closed": true,
+        "graded_anticommutativity_on_fundamental_class": true,
+        "unimodular_alternating_pairing": true
+      },
+      "cup_evaluation_longitude_cup_meridian": 1,
+      "cup_evaluation_meridian_cup_longitude": -1,
+      "dual_cocycles_integral": true,
+      "intersection_matrix_in_order_meridian_longitude": [
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "longitude_cocycle_edge_values": [
+        [
+          39,
+          1
+        ],
+        [
+          40,
+          1
+        ],
+        [
+          43,
+          1
+        ],
+        [
+          46,
+          1
+        ],
+        [
+          75,
+          2
+        ],
+        [
+          78,
+          1
+        ],
+        [
+          81,
+          1
+        ],
+        [
+          123,
+          1
+        ],
+        [
+          125,
+          1
+        ],
+        [
+          483,
+          1
+        ],
+        [
+          512,
+          1
+        ],
+        [
+          518,
+          1
+        ],
+        [
+          920,
+          1
+        ],
+        [
+          949,
+          1
+        ],
+        [
+          955,
+          1
+        ],
+        [
+          999,
+          1
+        ],
+        [
+          1386,
+          1
+        ]
+      ],
+      "matched_wirtinger_meridian": "m2",
+      "meridian_cocycle_edge_values": [
+        [
+          39,
+          1
+        ],
+        [
+          40,
+          2
+        ],
+        [
+          43,
+          2
+        ],
+        [
+          46,
+          1
+        ],
+        [
+          75,
+          3
+        ],
+        [
+          78,
+          2
+        ],
+        [
+          81,
+          1
+        ],
+        [
+          123,
+          2
+        ],
+        [
+          125,
+          1
+        ],
+        [
+          483,
+          1
+        ],
+        [
+          512,
+          2
+        ],
+        [
+          518,
+          1
+        ],
+        [
+          920,
+          1
+        ],
+        [
+          949,
+          1
+        ],
+        [
+          955,
+          1
+        ],
+        [
+          999,
+          1
+        ],
+        [
+          1386,
+          1
+        ]
+      ],
+      "oriented_fundamental_cycle_terms": 24
+    },
+    {
+      "boundary_component": 2,
+      "checks": {
+        "basis_normalization_identity": true,
+        "both_dual_cocycles_closed": true,
+        "graded_anticommutativity_on_fundamental_class": true,
+        "unimodular_alternating_pairing": true
+      },
+      "cup_evaluation_longitude_cup_meridian": -1,
+      "cup_evaluation_meridian_cup_longitude": 1,
+      "dual_cocycles_integral": true,
+      "intersection_matrix_in_order_meridian_longitude": [
+        [
+          0,
+          1
+        ],
+        [
+          -1,
+          0
+        ]
+      ],
+      "longitude_cocycle_edge_values": [
+        [
+          48,
+          1
+        ],
+        [
+          49,
+          1
+        ],
+        [
+          58,
+          1
+        ],
+        [
+          64,
+          -1
+        ],
+        [
+          84,
+          1
+        ],
+        [
+          99,
+          -1
+        ],
+        [
+          137,
+          -1
+        ],
+        [
+          521,
+          1
+        ],
+        [
+          941,
+          1
+        ],
+        [
+          947,
+          -1
+        ],
+        [
+          982,
+          -1
+        ],
+        [
+          1017,
+          -1
+        ],
+        [
+          1395,
+          1
+        ],
+        [
+          2257,
+          -1
+        ],
+        [
+          2293,
+          -1
+        ],
+        [
+          2709,
+          -1
+        ]
+      ],
+      "matched_wirtinger_meridian": "m1",
+      "meridian_cocycle_edge_values": [
+        [
+          61,
+          -1
+        ],
+        [
+          63,
+          1
+        ],
+        [
+          66,
+          -1
+        ],
+        [
+          72,
+          1
+        ],
+        [
+          93,
+          -1
+        ],
+        [
+          96,
+          -1
+        ],
+        [
+          102,
+          -1
+        ],
+        [
+          135,
+          -1
+        ],
+        [
+          137,
+          -1
+        ],
+        [
+          143,
+          -1
+        ],
+        [
+          492,
+          1
+        ],
+        [
+          501,
+          -1
+        ],
+        [
+          507,
+          1
+        ],
+        [
+          527,
+          1
+        ],
+        [
+          530,
+          -1
+        ],
+        [
+          536,
+          -1
+        ],
+        [
+          542,
+          1
+        ],
+        [
+          574,
+          -1
+        ],
+        [
+          1797,
+          1
+        ],
+        [
+          1806,
+          1
+        ],
+        [
+          1820,
+          -1
+        ],
+        [
+          1832,
+          1
+        ],
+        [
+          1835,
+          1
+        ],
+        [
+          1841,
+          1
+        ],
+        [
+          1844,
+          1
+        ],
+        [
+          1856,
+          -1
+        ],
+        [
+          1877,
+          1
+        ],
+        [
+          1883,
+          1
+        ],
+        [
+          2269,
+          1
+        ],
+        [
+          2290,
+          -1
+        ]
+      ],
+      "oriented_fundamental_cycle_terms": 144
+    },
+    {
+      "boundary_component": 3,
+      "checks": {
+        "basis_normalization_identity": true,
+        "both_dual_cocycles_closed": true,
+        "graded_anticommutativity_on_fundamental_class": true,
+        "unimodular_alternating_pairing": true
+      },
+      "cup_evaluation_longitude_cup_meridian": 1,
+      "cup_evaluation_meridian_cup_longitude": -1,
+      "dual_cocycles_integral": true,
+      "intersection_matrix_in_order_meridian_longitude": [
+        [
+          0,
+          -1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "longitude_cocycle_edge_values": [
+        [
+          1787,
+          1
+        ],
+        [
+          1788,
+          1
+        ],
+        [
+          1791,
+          1
+        ],
+        [
+          1794,
+          1
+        ],
+        [
+          1823,
+          2
+        ],
+        [
+          1826,
+          1
+        ],
+        [
+          1829,
+          1
+        ],
+        [
+          1871,
+          1
+        ],
+        [
+          1873,
+          1
+        ],
+        [
+          2231,
+          1
+        ],
+        [
+          2260,
+          1
+        ],
+        [
+          2266,
+          1
+        ],
+        [
+          2668,
+          1
+        ],
+        [
+          2697,
+          1
+        ],
+        [
+          2703,
+          1
+        ],
+        [
+          2747,
+          1
+        ],
+        [
+          3134,
+          1
+        ]
+      ],
+      "matched_wirtinger_meridian": "m3",
+      "meridian_cocycle_edge_values": [
+        [
+          1787,
+          1
+        ],
+        [
+          1788,
+          2
+        ],
+        [
+          1791,
+          2
+        ],
+        [
+          1794,
+          1
+        ],
+        [
+          1823,
+          3
+        ],
+        [
+          1826,
+          2
+        ],
+        [
+          1829,
+          1
+        ],
+        [
+          1871,
+          2
+        ],
+        [
+          1873,
+          1
+        ],
+        [
+          2231,
+          1
+        ],
+        [
+          2260,
+          2
+        ],
+        [
+          2266,
+          1
+        ],
+        [
+          2668,
+          1
+        ],
+        [
+          2697,
+          1
+        ],
+        [
+          2703,
+          1
+        ],
+        [
+          2747,
+          1
+        ],
+        [
+          3134,
+          1
+        ]
+      ],
+      "oriented_fundamental_cycle_terms": 24
+    }
+  ],
+  "limitations": [
+    "The orientation on each torus is the deterministic internal orientation of Stage 435, not yet compared with the ambient 3-manifold orientation or an independently oriented link diagram.",
+    "The sign of the pairing therefore depends on this explicit combinatorial orientation convention.",
+    "This is a homological pairing; it does not identify the based nonabelian peripheral words."
+  ],
+  "method": "Construct normalized integral 1-cocycles alpha,beta satisfying delta=0 and evaluations (1,0),(0,1) on the meridian/longitude basis. Evaluate the Alexander-Whitney cup product on the oriented fundamental 2-cycle. The resulting skew pairing is the algebraic intersection form under the chosen Poincare-duality convention.",
+  "source_stage434_workflow_run": 49530222372,
+  "source_stage435_workflow_run": 49530461368,
   "stage": 436,
-  "status": "verifier_published_execution_pending",
-  "verifier": "scripts/borromean_stage436_torus_intersection_pairings.py"
+  "status": "verified_integral_torus_intersection_pairings",
+  "verifier": "scripts/borromean_stage436_torus_intersection_pairings.py",
+  "workflow_run": 49530700704,
+  "job_id": 152493930984,
+  "workflow_url": "https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49530700704"
 }

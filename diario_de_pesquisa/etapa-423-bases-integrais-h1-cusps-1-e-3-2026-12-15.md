@@ -19,7 +19,31 @@ O menor unimodular prova que o quociente da rede de ciclos pelas fronteiras é l
 
 ## Resultado
 
-Os ciclos e os determinantes exatos estão no certificado JSON. Cada base contém dois ciclos descritos por listas ([\text{índice da aresta},\text{coeficiente}]), usando a orientação canônica de aresta do verificador.
+Nas duas cúspides, a árvore geradora usa a aresta 0; as arestas de corda são 1, 2, 3, 4 e 5. A matriz inteira de relações, com linhas para as cordas 1 a 5 e colunas para as quatro faces, é
+
+\[
+R=\begin{pmatrix}
+-1&1&0&0\\
+1&0&0&-1\\
+0&1&-1&0\\
+0&0&1&-1\\
+0&0&-1&1
+\end{pmatrix}.
+\]
+
+O menor formado pelas linhas 1, 2, 3 e pelas três primeiras colunas tem determinante (+1). Para a cúspide 1, as faces são ((0,0),(1,0),(2,0)); para a cúspide 3, ((4,0),(5,0),(6,0)). As duas cordas livres são 4 e 5.
+
+Seja (C_e) o ciclo fundamental integral associado à corda (e), orientado pela convenção canônica do verificador. As bases explícitas são:
+- (h_1=C_4), com coeficientes de aresta ([(0,+1),(4,+1)]);
+- (h_2=C_5), com coeficientes de aresta ([(0,+1),(5,+1)]).
+
+A tabela completa das órbitas de arestas, lados representantes e pareados e incidências de extremidade está no certificado JSON. O mesmo padrão de matriz e ciclos ocorre nas cúspides 1 e 3, mas com tetraedros diferentes.
+
+O menor unimodular garante que as relações selecionadas eliminam integralmente três geradores e que as demais relações são combinações inteiras dessas três. Logo não há torção:
+\[
+H_1(T_1;\mathbb Z)\cong H_1(T_3;\mathbb Z)\cong\mathbb Z^2,
+\]
+com as bases acima.
 
 ## Execução e CI
 

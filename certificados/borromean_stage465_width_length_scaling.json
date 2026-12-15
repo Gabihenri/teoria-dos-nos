@@ -1,5 +1,437 @@
 {
   "stage": 465,
-  "status": "pending_workflow_execution",
+  "status": "width_length_scaling_experiments_completed",
+  "method": "Deterministic braid families; exact frontier DP; brute-force exact cross-check for capped lengths; wall time and tracemalloc peak memory from GitHub Actions runner.",
+  "bell_numbers_B_2n": {
+    "2": 15,
+    "3": 203,
+    "4": 4140
+  },
+  "saturation_summary": {
+    "2": {
+      "bell_bound": 15,
+      "largest_observed_live_state_count": 2,
+      "largest_observed_fraction_of_bell_bound": 0.13333333,
+      "tested_crossing_lengths": [
+        4,
+        8,
+        12,
+        16,
+        24,
+        32
+      ]
+    },
+    "3": {
+      "bell_bound": 203,
+      "largest_observed_live_state_count": 5,
+      "largest_observed_fraction_of_bell_bound": 0.02463054,
+      "tested_crossing_lengths": [
+        4,
+        8,
+        12,
+        16,
+        20,
+        24,
+        32
+      ]
+    },
+    "4": {
+      "bell_bound": 4140,
+      "largest_observed_live_state_count": 14,
+      "largest_observed_fraction_of_bell_bound": 0.00338164,
+      "tested_crossing_lengths": [
+        4,
+        8,
+        12,
+        16,
+        24,
+        32
+      ]
+    }
+  },
+  "benchmark_rows": [
+    {
+      "strands": 2,
+      "family": "single_generator_positive",
+      "crossings": 4,
+      "max_live_states": 2,
+      "transitions": 14,
+      "dp_seconds": 0.029668,
+      "dp_peak_bytes": 99786
+    },
+    {
+      "strands": 2,
+      "family": "single_generator_positive",
+      "crossings": 8,
+      "max_live_states": 2,
+      "transitions": 30,
+      "dp_seconds": 0.085571,
+      "dp_peak_bytes": 145728
+    },
+    {
+      "strands": 2,
+      "family": "single_generator_positive",
+      "crossings": 12,
+      "max_live_states": 2,
+      "transitions": 46,
+      "dp_seconds": 0.178551,
+      "dp_peak_bytes": 229114
+    },
+    {
+      "strands": 2,
+      "family": "single_generator_positive",
+      "crossings": 16,
+      "max_live_states": 2,
+      "transitions": 62,
+      "dp_seconds": 0.297738,
+      "dp_peak_bytes": 140487
+    },
+    {
+      "strands": 2,
+      "family": "single_generator_positive",
+      "crossings": 24,
+      "max_live_states": 2,
+      "transitions": 94,
+      "dp_seconds": 1.139591,
+      "dp_peak_bytes": 494838
+    },
+    {
+      "strands": 2,
+      "family": "single_generator_positive",
+      "crossings": 32,
+      "max_live_states": 2,
+      "transitions": 126,
+      "dp_seconds": 1.460336,
+      "dp_peak_bytes": 1020383
+    },
+    {
+      "strands": 2,
+      "family": "single_generator_alternating_sign",
+      "crossings": 4,
+      "max_live_states": 2,
+      "transitions": 12,
+      "dp_seconds": 0.003253,
+      "dp_peak_bytes": 9334
+    },
+    {
+      "strands": 2,
+      "family": "single_generator_alternating_sign",
+      "crossings": 8,
+      "max_live_states": 2,
+      "transitions": 24,
+      "dp_seconds": 0.002455,
+      "dp_peak_bytes": 7600
+    },
+    {
+      "strands": 2,
+      "family": "single_generator_alternating_sign",
+      "crossings": 12,
+      "max_live_states": 2,
+      "transitions": 36,
+      "dp_seconds": 0.002815,
+      "dp_peak_bytes": 7664
+    },
+    {
+      "strands": 2,
+      "family": "single_generator_alternating_sign",
+      "crossings": 16,
+      "max_live_states": 2,
+      "transitions": 48,
+      "dp_seconds": 0.004716,
+      "dp_peak_bytes": 8236
+    },
+    {
+      "strands": 2,
+      "family": "single_generator_alternating_sign",
+      "crossings": 24,
+      "max_live_states": 2,
+      "transitions": 72,
+      "dp_seconds": 0.006025,
+      "dp_peak_bytes": 8300
+    },
+    {
+      "strands": 2,
+      "family": "single_generator_alternating_sign",
+      "crossings": 32,
+      "max_live_states": 2,
+      "transitions": 96,
+      "dp_seconds": 0.005558,
+      "dp_peak_bytes": 7792
+    },
+    {
+      "strands": 3,
+      "family": "single_generator_positive",
+      "crossings": 4,
+      "max_live_states": 2,
+      "transitions": 14,
+      "dp_seconds": 0.018631,
+      "dp_peak_bytes": 89310
+    },
+    {
+      "strands": 3,
+      "family": "single_generator_positive",
+      "crossings": 8,
+      "max_live_states": 2,
+      "transitions": 30,
+      "dp_seconds": 0.064751,
+      "dp_peak_bytes": 32086
+    },
+    {
+      "strands": 3,
+      "family": "single_generator_positive",
+      "crossings": 12,
+      "max_live_states": 2,
+      "transitions": 46,
+      "dp_seconds": 0.173941,
+      "dp_peak_bytes": 93014
+    },
+    {
+      "strands": 3,
+      "family": "single_generator_positive",
+      "crossings": 16,
+      "max_live_states": 2,
+      "transitions": 62,
+      "dp_seconds": 0.27447,
+      "dp_peak_bytes": 67206
+    },
+    {
+      "strands": 3,
+      "family": "single_generator_positive",
+      "crossings": 24,
+      "max_live_states": 2,
+      "transitions": 94,
+      "dp_seconds": 0.681149,
+      "dp_peak_bytes": 303658
+    },
+    {
+      "strands": 3,
+      "family": "single_generator_positive",
+      "crossings": 32,
+      "max_live_states": 2,
+      "transitions": 126,
+      "dp_seconds": 1.406018,
+      "dp_peak_bytes": 832654
+    },
+    {
+      "strands": 3,
+      "family": "cyclic_generators_positive",
+      "crossings": 4,
+      "max_live_states": 5,
+      "transitions": 24,
+      "dp_seconds": 0.02104,
+      "dp_peak_bytes": 22620
+    },
+    {
+      "strands": 3,
+      "family": "cyclic_generators_positive",
+      "crossings": 8,
+      "max_live_states": 5,
+      "transitions": 64,
+      "dp_seconds": 0.054621,
+      "dp_peak_bytes": 47997
+    },
+    {
+      "strands": 3,
+      "family": "cyclic_generators_positive",
+      "crossings": 12,
+      "max_live_states": 5,
+      "transitions": 104,
+      "dp_seconds": 0.078517,
+      "dp_peak_bytes": 51844
+    },
+    {
+      "strands": 3,
+      "family": "cyclic_generators_positive",
+      "crossings": 16,
+      "max_live_states": 5,
+      "transitions": 144,
+      "dp_seconds": 0.159254,
+      "dp_peak_bytes": 87563
+    },
+    {
+      "strands": 3,
+      "family": "cyclic_generators_positive",
+      "crossings": 20,
+      "max_live_states": 5,
+      "transitions": 184,
+      "dp_seconds": 0.180236,
+      "dp_peak_bytes": 153866
+    },
+    {
+      "strands": 3,
+      "family": "cyclic_generators_positive",
+      "crossings": 24,
+      "max_live_states": 5,
+      "transitions": 224,
+      "dp_seconds": 0.295,
+      "dp_peak_bytes": 167874
+    },
+    {
+      "strands": 3,
+      "family": "cyclic_generators_alternating_sign",
+      "crossings": 4,
+      "max_live_states": 5,
+      "transitions": 24,
+      "dp_seconds": 0.038579,
+      "dp_peak_bytes": 29786
+    },
+    {
+      "strands": 3,
+      "family": "cyclic_generators_alternating_sign",
+      "crossings": 8,
+      "max_live_states": 5,
+      "transitions": 64,
+      "dp_seconds": 0.668664,
+      "dp_peak_bytes": 98343
+    },
+    {
+      "strands": 3,
+      "family": "cyclic_generators_alternating_sign",
+      "crossings": 12,
+      "max_live_states": 5,
+      "transitions": 104,
+      "dp_seconds": 0.344364,
+      "dp_peak_bytes": 272733
+    },
+    {
+      "strands": 3,
+      "family": "cyclic_generators_alternating_sign",
+      "crossings": 16,
+      "max_live_states": 5,
+      "transitions": 144,
+      "dp_seconds": 1.533134,
+      "dp_peak_bytes": 408216
+    },
+    {
+      "strands": 3,
+      "family": "cyclic_generators_alternating_sign",
+      "crossings": 20,
+      "max_live_states": 5,
+      "transitions": 184,
+      "dp_seconds": 0.822986,
+      "dp_peak_bytes": 417562
+    },
+    {
+      "strands": 3,
+      "family": "cyclic_generators_alternating_sign",
+      "crossings": 24,
+      "max_live_states": 5,
+      "transitions": 224,
+      "dp_seconds": 1.783629,
+      "dp_peak_bytes": 612904
+    },
+    {
+      "strands": 4,
+      "family": "single_generator_positive",
+      "crossings": 4,
+      "max_live_states": 2,
+      "transitions": 14,
+      "dp_seconds": 0.022157,
+      "dp_peak_bytes": 17914
+    },
+    {
+      "strands": 4,
+      "family": "single_generator_positive",
+      "crossings": 8,
+      "max_live_states": 2,
+      "transitions": 30,
+      "dp_seconds": 0.060172,
+      "dp_peak_bytes": 30378
+    },
+    {
+      "strands": 4,
+      "family": "single_generator_positive",
+      "crossings": 12,
+      "max_live_states": 2,
+      "transitions": 46,
+      "dp_seconds": 0.142007,
+      "dp_peak_bytes": 91386
+    },
+    {
+      "strands": 4,
+      "family": "single_generator_positive",
+      "crossings": 16,
+      "max_live_states": 2,
+      "transitions": 62,
+      "dp_seconds": 0.201457,
+      "dp_peak_bytes": 64222
+    },
+    {
+      "strands": 4,
+      "family": "single_generator_positive",
+      "crossings": 24,
+      "max_live_states": 2,
+      "transitions": 94,
+      "dp_seconds": 1.095782,
+      "dp_peak_bytes": 297322
+    },
+    {
+      "strands": 4,
+      "family": "single_generator_positive",
+      "crossings": 32,
+      "max_live_states": 2,
+      "transitions": 126,
+      "dp_seconds": 1.423477,
+      "dp_peak_bytes": 826698
+    },
+    {
+      "strands": 4,
+      "family": "cyclic_generators_positive",
+      "crossings": 4,
+      "max_live_states": 10,
+      "transitions": 30,
+      "dp_seconds": 0.012545,
+      "dp_peak_bytes": 16676
+    },
+    {
+      "strands": 4,
+      "family": "cyclic_generators_positive",
+      "crossings": 8,
+      "max_live_states": 14,
+      "transitions": 130,
+      "dp_seconds": 0.069627,
+      "dp_peak_bytes": 54329
+    },
+    {
+      "strands": 4,
+      "family": "cyclic_generators_positive",
+      "crossings": 12,
+      "max_live_states": 14,
+      "transitions": 242,
+      "dp_seconds": 0.133747,
+      "dp_peak_bytes": 110704
+    },
+    {
+      "strands": 4,
+      "family": "cyclic_generators_positive",
+      "crossings": 16,
+      "max_live_states": 14,
+      "transitions": 354,
+      "dp_seconds": 0.228778,
+      "dp_peak_bytes": 217687
+    }
+  ],
+  "brute_force_cross_checks": {
+    "count": 18,
+    "all_exact": true,
+    "length_caps_by_width": {
+      "2": 16,
+      "3": 10,
+      "4": 8
+    }
+  },
+  "checks": {
+    "all_bounded_bruteforce_comparisons_exact": true,
+    "all_dp_outputs_nonzero": true,
+    "state_counts_within_bell_bound": true
+  },
+  "interpretation": [
+    "Bell numbers are rigorous upper bounds on canonical partitions, not predictions of reachable states.",
+    "Observed state counts depend on braid width, generator pattern, crossing signs, and cancellations in symbolic coefficients.",
+    "For fixed width the finite connectivity state space permits state-count saturation as length grows; coefficient arithmetic may still become more expensive.",
+    "Time and peak-memory measurements are specific to this CI run.",
+    "No universal speedup or novelty claim is made."
+  ],
+  "workflow_run": "https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49542821126",
   "verifier": "scripts/borromean_stage465_width_length_scaling.py"
 }

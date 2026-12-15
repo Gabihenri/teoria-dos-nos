@@ -8,6 +8,7 @@ on:
       - "certificados/borromean_meilhan_gauss_words.json"
       - "certificados/borromean_local_3d_wirtinger_stage294.json"
       - "certificados/borromean_meilhan_rotation_system.json"
+      - "certificados/borromean_stage368_signed_gauss_code.json"
       - ".github/workflows/borromean-stage368.yml"
 
 permissions:

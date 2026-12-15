@@ -102,7 +102,7 @@ def main():
       "verifier":"scripts/borromean_stage417_axis_longitude_s3_transport.py"
     }
     assert all(payload["checks"].values())
-    OUT.write_text(json.dumps(payload,indent=2,sort_keys=True)+"\\n")
+    OUT.write_text(json.dumps(payload,indent=2,sort_keys=True)+"\n")
     print("Automorphisms tested: 6")
     print("Cyclic markings tested: 3")
     print("Exact longitude transports: 18")

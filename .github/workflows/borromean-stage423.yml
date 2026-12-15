@@ -1,0 +1,22 @@
+name: Borromean Stage 423 Integral H1 Bases
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage423_integral_h1_bases.py"
+      - "scripts/borromean_strand_cusp_link.py"
+      - ".github/workflows/borromean-stage423.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify-stage423:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Construct primitive integral H1 bases
+        run: python scripts/borromean_stage423_integral_h1_bases.py

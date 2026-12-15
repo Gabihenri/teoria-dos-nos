@@ -20,3 +20,15 @@ A busca é exaustiva para as 14 normas listadas, conjugadores de comprimento at�
 - Execução integrada ao workflow Python após a Etapa 356.
 
 **Classificação:** teste exaustivo limitado para um conjunto finito de candidatos; a questão do levantamento cohomológico continua aberta até que uma norma-cociclo seja certificada.
+
+## Resultado verificado
+
+A execução independente foi concluída com sucesso. Para as 14 normas, foram testados 304 conjugados assinados (19 conjugadores × 8 relatores × 2 sinais), 92.416 produtos ordenados de pares e, para cada alvo, todas as possibilidades de terceiro fator. Não foi encontrado certificado de uma, duas ou três conjugadas para nenhuma das 14 normas.
+
+O certificado registra 92.113 produtos distintos de pares. A busca negativa é conclusiva apenas dentro do universo declarado; não prova que qualquer uma das normas seja não trivial em K.
+
+- Certificado: `certificados/borromean_stage357_short_norm_van_kampen_tests.json`
+- CI: https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49498082618 — `success`.
+- SHA do certificado: `0943cd88ccff5a8d52bb67e0f8aa00ebb3677785`.
+
+A Etapa 356 também foi executada com sucesso: https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49497920858. A busca de 93.961 palavras encontrou 1.545 preimagens, 14 normas com vetor de expoentes nulo e nenhuma norma livremente trivial.

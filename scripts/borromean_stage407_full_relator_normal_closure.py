@@ -96,6 +96,6 @@ def main():
         "The braid-axis candidate's geometric identification with the original link pair remains a separate issue."
       ]
     }
-    OUT.write_text(json.dumps(payload,indent=2,sort_keys=True)+"\\n")
+    OUT.write_text(json.dumps(payload,indent=2,sort_keys=True)+"\n")
     print(json.dumps(payload,indent=2))
 if __name__=="__main__": main()

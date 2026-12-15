@@ -65,7 +65,7 @@ H_1(\widetilde X;\mathbb Z)_{C_3}
 \mathbb Z\langle[\mu_A]\rangle
 \cong\mathbb Z^2.
 \]
-Isso concorda com a primeira homologia de um exterior de enlace de dois componentes no quociente. É uma verificação independente da contagem de componentes e da ação periférica, mas não distingue tipos de enlace.
+Pela sequência de cinco termos, esses coinvariantes se injetam em H1(X;Z) como uma sub-rede de índice três, com cokernel Z/3; não são iguais a H1(X;Z). A Etapa 365 calcula a inclusão integral exata e corrige explicitamente a formulação informal desta etapa.
 
 ## 4. O que sabemos e o que falta
 

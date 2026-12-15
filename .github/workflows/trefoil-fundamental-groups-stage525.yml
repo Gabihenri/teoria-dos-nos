@@ -1,4 +1,4 @@
-name: Trefoil Fundamental Groups Stage 525
+name: Trefoil Fundamental Groups Stage 525 — exact arithmetic check
 on:
   push:
     branches: [main]

@@ -1,0 +1,23 @@
+name: Trefoil Extension Isomorphism Stage 532
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/trefoil_extension_isomorphism_stage532.py"
+      - ".github/workflows/trefoil-extension-isomorphism-stage532.yml"
+      - "diario_de_pesquisa/etapa-532-orbitas-automorfismos-extensoes-2026-12-15.md"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify coefficient automorphism orbits
+        run: python scripts/trefoil_extension_isomorphism_stage532.py

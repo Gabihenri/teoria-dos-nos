@@ -1,3 +1,4 @@
+- [Etapa 529 — classificação da extensão binária — 15/12/2026](etapa-529-classificacao-extensao-binaria-2026-12-15.md) — apresenta a normalização dos levantamentos e classifica os quocientes binários nos casos esféricos; CI pendente.
 - [Etapa 528 — extensão central e ordem exata da fibra via Seifert — 15/12/2026](etapa-528-extensao-central-seifert-2026-12-15.md) — cálculo exato da ordem da fibra nos casos esféricos \(2\le\Delta\le5\); CI pendente.
 - [Etapa 527 — ordem exata da fibra nos preenchimentos esféricos — 15/12/2026](etapa-527-ordem-exata-fibra-esferica-2026-12-15.md) — prova para Δ=1 e cotas para os casos esféricos restantes; CI pendente.
 - [Etapa 526 — ordem da fibra regular e centro dos grupos — 15/12/2026](etapa-526-centro-fibra-cirurgias-trevo-2026-12-15.md) — classificação do subgrupo central da fibra e restrições homológicas; CI pendente.

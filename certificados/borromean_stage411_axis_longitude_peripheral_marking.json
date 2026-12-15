@@ -39,8 +39,7 @@
         "3": [
           -3
         ]
-      },
-      "third_strand_is_inverse_meridian": true
+      }
     },
     "2": {
       "abelianization": [
@@ -63,8 +62,7 @@
         "3": [
           -1
         ]
-      },
-      "third_strand_is_inverse_meridian": true
+      }
     },
     "3": {
       "abelianization": [
@@ -87,8 +85,7 @@
         "3": [
           -2
         ]
-      },
-      "third_strand_is_inverse_meridian": true
+      }
     }
   },
   "inputs": {

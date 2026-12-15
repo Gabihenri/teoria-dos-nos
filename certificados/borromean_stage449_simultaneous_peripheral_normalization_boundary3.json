@@ -1,5 +1,316 @@
 {
+  "based_longitude": [
+    [
+      "m2",
+      1
+    ],
+    [
+      "m3",
+      -1
+    ],
+    [
+      "m1",
+      1
+    ],
+    [
+      "m2",
+      -1
+    ],
+    [
+      "m1",
+      -1
+    ],
+    [
+      "m2",
+      1
+    ],
+    [
+      "m3",
+      -1
+    ],
+    [
+      "m1",
+      1
+    ],
+    [
+      "m2",
+      -1
+    ],
+    [
+      "m1",
+      -1
+    ],
+    [
+      "m2",
+      1
+    ],
+    [
+      "m3",
+      1
+    ],
+    [
+      "m2",
+      -1
+    ],
+    [
+      "m1",
+      1
+    ],
+    [
+      "m2",
+      1
+    ],
+    [
+      "m1",
+      -1
+    ],
+    [
+      "m3",
+      1
+    ],
+    [
+      "m2",
+      -1
+    ]
+  ],
+  "based_meridian_lift": [
+    [
+      "m1",
+      1
+    ],
+    [
+      "m2",
+      1
+    ],
+    [
+      "m1",
+      -1
+    ],
+    [
+      "m3",
+      1
+    ],
+    [
+      "m2",
+      -1
+    ]
+  ],
+  "boundary_component": 3,
+  "checks": {
+    "based_commutator_is_conjugate_of_R3_inverse": true,
+    "based_longitude_is_q_lambda3_inverse_q_inverse_in_free_group": true,
+    "longitude_shear_correction_verified_in_free_group": true,
+    "normalized_meridian_is_q_m3_q_inverse_in_free_group": true,
+    "r3_reconstructed_exactly": true,
+    "simultaneous_pair_conjugacy_verified": true
+  },
+  "fixed_global_marking": "component_markings['1']",
+  "interpretation": "For boundary torus 3 (homologically matched to Wirtinger component 3), the based longitude is q*lambda_3^-1*q^-1. Multiplying the Stage 447 homological meridian lift by the based longitude removes the +longitude shear, yielding q*m3*q^-1. Thus the complete based peripheral pair is simultaneously conjugate to (m3,lambda_3^-1). Its commutator is exactly q*R3^-1*q^-1, a one-cell normal-closure certificate.",
+  "limitations": [
+    "The simultaneous normalization for boundary component 2 remains unresolved.",
+    "The result is an algebraic peripheral identification in the presented group; it does not construct an ambient isotopy or a homeomorphism from the triangulated exterior to the diagrammatic exterior.",
+    "The longitude orientation is the inverse of the preferred Wirtinger longitude under the current boundary orientation convention."
+  ],
+  "matched_wirtinger_component": 3,
+  "normal_closure_certificate": {
+    "based_commutator_identity": "[mu_based,lambda_based] = q * R3^-1 * q^-1",
+    "based_commutator_witness_conjugator": "q",
+    "defining_relator": "R3",
+    "exact_identity": "R3 = lambda_3^-1 * m3 * lambda_3 * m3^-1",
+    "number_of_defining_relator_cells": 1
+  },
+  "normalization": {
+    "based_longitude_equals_q_lambda3_inverse_q_inverse": true,
+    "both_pair_entries_simultaneously_conjugated_by_q": true,
+    "formula": "mu_normalized = mu_based * lambda_based",
+    "normalized_longitude_word": [
+      [
+        "m2",
+        1
+      ],
+      [
+        "m3",
+        -1
+      ],
+      [
+        "m1",
+        1
+      ],
+      [
+        "m2",
+        -1
+      ],
+      [
+        "m1",
+        -1
+      ],
+      [
+        "m2",
+        1
+      ],
+      [
+        "m3",
+        -1
+      ],
+      [
+        "m1",
+        1
+      ],
+      [
+        "m2",
+        -1
+      ],
+      [
+        "m1",
+        -1
+      ],
+      [
+        "m2",
+        1
+      ],
+      [
+        "m3",
+        1
+      ],
+      [
+        "m2",
+        -1
+      ],
+      [
+        "m1",
+        1
+      ],
+      [
+        "m2",
+        1
+      ],
+      [
+        "m1",
+        -1
+      ],
+      [
+        "m3",
+        1
+      ],
+      [
+        "m2",
+        -1
+      ]
+    ],
+    "normalized_meridian_equals_q_m3_q_inverse": true,
+    "normalized_meridian_word": [
+      [
+        "m2",
+        1
+      ],
+      [
+        "m3",
+        -1
+      ],
+      [
+        "m1",
+        1
+      ],
+      [
+        "m2",
+        -1
+      ],
+      [
+        "m1",
+        -1
+      ],
+      [
+        "m2",
+        1
+      ],
+      [
+        "m3",
+        1
+      ],
+      [
+        "m2",
+        -1
+      ],
+      [
+        "m1",
+        1
+      ],
+      [
+        "m2",
+        1
+      ],
+      [
+        "m1",
+        -1
+      ],
+      [
+        "m3",
+        1
+      ],
+      [
+        "m2",
+        -1
+      ]
+    ]
+  },
+  "preferred_longitude_target": [
+    [
+      "m2",
+      -1
+    ],
+    [
+      "m1",
+      1
+    ],
+    [
+      "m2",
+      1
+    ],
+    [
+      "m1",
+      -1
+    ]
+  ],
+  "simultaneous_conjugator_q": [
+    [
+      "m2",
+      1
+    ],
+    [
+      "m3",
+      -1
+    ],
+    [
+      "m1",
+      1
+    ],
+    [
+      "m2",
+      -1
+    ],
+    [
+      "m1",
+      -1
+    ],
+    [
+      "m2",
+      1
+    ],
+    [
+      "m3",
+      -1
+    ]
+  ],
+  "source_certificates": {
+    "stage329": "certificados/borromean_stage329_explicit_wirtinger_isomorphism.json",
+    "stage443": "certificados/borromean_stage443_peripheral_commutator_identities.json",
+    "stage445": "certificados/borromean_stage445_common_marking_peripheral_audit.json",
+    "stage447": "certificados/borromean_stage447_homological_meridian_shear_audit.json"
+  },
   "stage": 449,
-  "status": "execution_pending",
-  "verifier": "scripts/borromean_stage449_simultaneous_peripheral_normalization_boundary3.py"
+  "status": "verified_simultaneous_peripheral_pair_normalization_boundary_3",
+  "verifier": "scripts/borromean_stage449_simultaneous_peripheral_normalization_boundary3.py",
+  "workflow_run": 49536145701,
+  "job_id": 152512817310,
+  "workflow_url": "https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49536145701"
 }

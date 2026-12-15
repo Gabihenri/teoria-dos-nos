@@ -36,16 +36,27 @@ def factors(relators,conjugators):
 
 def membership_witness(target,source_relators,conjugators):
     fs=factors(source_relators,conjugators)
-    lookup={}
+    one={}
     for w,desc in fs:
-        lookup.setdefault(w,desc)
-    if target in lookup:
-        return {"number_of_conjugate_factors":1,"factors":[lookup[target]]}
-    # Product order is left-to-right in the written free word.
+        one.setdefault(w,desc)
+    if target in one:
+        return {"number_of_conjugate_factors":1,"factors":[one[target]]}
+    pairs={}
     for a,da in fs:
         for b,db in fs:
-            if m.reduce_word(a+b)==target:
-                return {"number_of_conjugate_factors":2,"factors":[da,db]}
+            pairs.setdefault(m.reduce_word(a+b),[da,db])
+    if target in pairs:
+        return {"number_of_conjugate_factors":2,"factors":pairs[target]}
+    # target = a * (b*c); solve b*c = a^-1 * target.
+    for a,da in fs:
+        needed=m.reduce_word(m.inverse_word(a)+target)
+        if needed in pairs:
+            return {"number_of_conjugate_factors":3,"factors":[da,*pairs[needed]]}
+    # target = (a*b) * (c*d); solve c*d = (a*b)^-1 * target.
+    for ab,dab in pairs.items():
+        needed=m.reduce_word(m.inverse_word(ab)+target)
+        if needed in pairs:
+            return {"number_of_conjugate_factors":4,"factors":[*dab,*pairs[needed]]}
     return None
 
 def main():
@@ -70,16 +81,17 @@ def main():
       "direct_cyclic_conjugacy_matrix":direct,
       "conjugators_searched":"all reduced words in three generators of length at most 2",
       "conjugator_count":len(conjugators),
-      "normal_closure_search":"each target tested against products of one or two conjugates of source relators or their inverses",
+      "normal_closure_search":"each target tested against products of one, two, three, or four conjugates of source relators or their inverses",
       "candidate_relators_in_semisimplicial_normal_closure":candidate_in_semi,
       "semisimplicial_relators_in_candidate_normal_closure":semi_in_candidate,
       "candidate_membership_count":sum(x is not None for x in candidate_in_semi),
       "semisimplicial_membership_count":sum(x is not None for x in semi_in_candidate),
+      "maximum_conjugate_factors_searched":4,
       "bounded_search_complete_for_stated_bounds":True,
       "interpretation":"A positive witness proves the stated normal-closure membership exactly. A missing witness means only that this bounded search did not find one; it does not prove non-membership. Equality of the full normal closures, and hence an isomorphism of the presented groups under this marking, follows only if both inclusion lists are completely certified.",
       "limitations":[
         "This is a finite search, not a decision procedure for normal-closure membership.",
-        "Only products of at most two conjugates are searched.",
+        "Only products of at most four conjugates are searched.",
         "Conjugators have reduced length at most two.",
         "The braid-axis candidate's geometric identification with the original link pair remains a separate issue."
       ]

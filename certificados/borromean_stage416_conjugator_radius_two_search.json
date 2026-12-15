@@ -1,0 +1,99 @@
+{
+  "checks": {
+    "all_accepted_maps_are_invertible_signed_permutation_maps": true,
+    "all_candidates_examined": true,
+    "candidate_count_matches_formula": true,
+    "no_unexpected_claim_of_unbounded_completeness": true
+  },
+  "interpretation": "Exact exhaustive result for the stated radius-two search and relator-matching criterion only. It is not a classification of all automorphisms or all normal-closure-preserving maps.",
+  "limitations": [
+    "Conjugators are restricted to reduced free words of length at most two.",
+    "Failure of the relator-matching criterion is not a proof that a map fails to preserve the normal closure by arbitrary products of conjugates.",
+    "No full peripheral longitude comparison or extension to a homeomorphism is established.",
+    "No ambient isotopy conclusion for the link pairs follows."
+  ],
+  "results": {
+    "accepted_maps": [
+      {
+        "m1": [
+          -3
+        ],
+        "m2": [
+          -2
+        ],
+        "m3": [
+          -1
+        ]
+      },
+      {
+        "m1": [
+          -2
+        ],
+        "m2": [
+          -1
+        ],
+        "m3": [
+          -3
+        ]
+      },
+      {
+        "m1": [
+          -1
+        ],
+        "m2": [
+          -3
+        ],
+        "m3": [
+          -2
+        ]
+      },
+      {
+        "m1": [
+          1
+        ],
+        "m2": [
+          2
+        ],
+        "m3": [
+          3
+        ]
+      },
+      {
+        "m1": [
+          2
+        ],
+        "m2": [
+          3
+        ],
+        "m3": [
+          1
+        ]
+      },
+      {
+        "m1": [
+          3
+        ],
+        "m2": [
+          1
+        ],
+        "m3": [
+          2
+        ]
+      }
+    ],
+    "accepted_syntactic_candidates": 750,
+    "distinct_induced_generator_maps": 6,
+    "distinct_signed_permutation_patterns": 6
+  },
+  "search_space": {
+    "acceptance_criterion": "each relator image is cyclically conjugate to exactly one defining relator or its inverse, with bijective matching",
+    "conjugator_bound": "all reduced words of length at most two in six signed generators",
+    "conjugators_per_meridian": 37,
+    "signed_permutations": 48,
+    "total_candidates": 2431344
+  },
+  "source_presentation": "certificados/borromean_stage329_explicit_wirtinger_isomorphism.json",
+  "stage": 416,
+  "status": "completed_bounded_radius_two_conjugator_search",
+  "verifier": "scripts/borromean_stage416_conjugator_radius_two_search.py"
+}

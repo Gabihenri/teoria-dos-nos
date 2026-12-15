@@ -1,0 +1,22 @@
+name: Borromean Stage 429 Boundary Inclusion Rank Audit
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage429_boundary_inclusion_rank_audit.py"
+      - "certificados/borromean_stage428_induced_h1_maps_finite_fields.json"
+      - ".github/workflows/borromean-stage429.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify-stage429:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Audit inclusion ranks and kernel dimensions
+        run: python scripts/borromean_stage429_boundary_inclusion_rank_audit.py

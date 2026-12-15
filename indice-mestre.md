@@ -694,3 +694,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 - [Etapa 390 — produtos de conjugados e interação em grau seis](diario_de_pesquisa/etapa-390-produtos-de-conjugados-grau-seis-2026-12-15.md) — 48 pares de conjugados distintos; produtos aditivos até grau 5; primeira interação no grau 6.
 
 - [Etapa 391 — ideal bilateral de Magnus e syzygies com coeficientes variáveis](diario_de_pesquisa/etapa-391-ideal-bilateral-magnus-syzygies-grau-cinco-2026-12-15.md) — ideal bilateral truncado até grau 5; posto 68; obstruções de pertinência em ambas as direções.
+
+- [Etapa 392 — módulo de syzygies bilaterais e interseção dos ideais truncados](diario_de_pesquisa/etapa-392-modulo-syzygies-bilaterais-grau-cinco-2026-12-15.md) — interseção de dimensão 61; 61 syzygies cruzadas independentes no truncamento até grau 5.

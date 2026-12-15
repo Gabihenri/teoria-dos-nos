@@ -718,3 +718,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 - [Etapa 402 — quocientes nilpotentes de classe 2](diario_de_pesquisa/etapa-402-quocientes-nilpotentes-classe-2-2026-12-15.md) — todos os relatores desaparecem em \(F_3/\gamma_3(F_3)\); ambas as apresentações têm quociente de classe 2 \(N_{3,2}\). A primeira diferença nilpotente possível está na classe 3 ou superior.
 
 - [Etapa 403 — quociente nilpotente de classe 3](diario_de_pesquisa/etapa-403-quociente-nilpotente-classe-3-2026-12-15.md) — expansão de Magnus até grau 3 e base integral Hall-Lyndon; os dois conjuntos de relatores geram exatamente o mesmo reticulado marcado: \(C_1=-A-B, C_2=B, C_3=A\). Ambos os quocientes de classe 3 coincidem sob a marcação comum.
+
+- [Etapa 404 — ideal de Magnus truncado no grau 4](diario_de_pesquisa/etapa-404-ideal-magnus-grau-4-2026-12-15.md) — os reticulados dos termos líderes de grau 3 coincidem, mas os ideais bilaterais integrais na álgebra de Magnus truncada até grau 4 são diferentes sob a marcação provisória. Isso distingue os quocientes de álgebra marcados, sem provar diferença dos quocientes nilpotentes de classe 4 ou dos grupos completos.

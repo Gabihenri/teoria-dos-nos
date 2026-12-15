@@ -1,0 +1,149 @@
+#!/usr/bin/env python3
+"""Stage 420: simultaneous conjugators with total free-word length at most four."""
+import itertools, json
+from collections import Counter
+from pathlib import Path
+
+ROOT=Path(__file__).resolve().parents[1]
+SOURCE=ROOT/"certificados/borromean_stage329_explicit_wirtinger_isomorphism.json"
+OUTPUT=ROOT/"certificados/borromean_stage420_simultaneous_conjugators_total_length_four.json"
+ALPHABET=(1,-1,2,-2,3,-3)
+BUDGET=4
+
+def red(word):
+    out=[]
+    for x in word:
+        if out and out[-1]==-x: out.pop()
+        else: out.append(x)
+    return tuple(out)
+
+def inv(word): return tuple(-x for x in reversed(word))
+
+def substitute(word,images):
+    out=[]
+    for x in word:
+        out.extend(images[abs(x)] if x>0 else inv(images[abs(x)]))
+    return red(out)
+
+def cyclic_targets(word):
+    targets=set()
+    for base in (word,inv(word)):
+        for k in range(len(base)):
+            targets.add(base[k:]+base[:k])
+    return targets
+
+def words_by_length(max_length):
+    result={0:[()]}
+    for length in range(1,max_length+1):
+        result[length]=[
+            tuple(xs) for xs in itertools.product(ALPHABET,repeat=length)
+            if all(xs[i]!=-xs[i+1] for i in range(length-1))
+        ]
+    return result
+
+def main():
+    source=json.loads(SOURCE.read_text())
+    labels={"m1":1,"m2":2,"m3":3}
+    relators=[
+        red([labels[g]*e for g,e in source["target_presentation"]["relators"][name]])
+        for name in ("R1","R2","R3")
+    ]
+    by_length=words_by_length(BUDGET)
+    triples=[]
+    for lengths in itertools.product(range(BUDGET+1),repeat=3):
+        if sum(lengths)<=BUDGET:
+            triples.extend(itertools.product(*(by_length[n] for n in lengths)))
+    expected_by_length={0:1,1:6,2:30,3:150,4:750}
+    expected_triples=15553
+    assert {k:len(v) for k,v in by_length.items()}==expected_by_length
+    assert len(triples)==expected_triples
+    targets=[cyclic_targets(r) for r in relators]
+
+    conjugated={}
+    for target in (1,2,3):
+        for sign in (1,-1):
+            for n in range(BUDGET+1):
+                for q in by_length[n]:
+                    conjugated[(target,sign,q)]=red(q+(sign*target,)+inv(q))
+
+    tested=accepted=0
+    distinct=set()
+    accepted_patterns=Counter()
+    accepted_with_nonsingleton=0
+    for permutation in itertools.permutations((1,2,3)):
+        for signs in itertools.product((1,-1),repeat=3):
+            for qs in triples:
+                tested+=1
+                images=tuple(
+                    conjugated[(permutation[i],signs[i],qs[i])]
+                    for i in range(3)
+                )
+                image_map={i+1:images[i] for i in range(3)}
+                relator_images=[substitute(r,image_map) for r in relators]
+                matches=[
+                    [j for j,target in enumerate(targets) if image in target]
+                    for image in relator_images
+                ]
+                if all(len(row)==1 for row in matches) and len({row[0] for row in matches})==3:
+                    accepted+=1
+                    distinct.add(images)
+                    accepted_patterns[sum(bool(q) for q in qs)]+=1
+                    if any(len(w)!=1 for w in images):
+                        accepted_with_nonsingleton+=1
+
+    maps=[{"m1":list(k[0]),"m2":list(k[1]),"m3":list(k[2])} for k in sorted(distinct)]
+    signed_only=all(
+        len(k[0])==len(k[1])==len(k[2])==1 and
+        len({abs(k[i][0]) for i in range(3)})==3
+        for k in distinct
+    )
+    payload={
+      "stage":420,
+      "status":"completed_exact_simultaneous_conjugator_search_total_length_four",
+      "source_presentation":"certificados/borromean_stage329_explicit_wirtinger_isomorphism.json",
+      "search_space":{
+        "conjugator_rule":"q1,q2,q3 independently freely reduced; sum of free lengths at most four",
+        "free_word_counts_by_length":{str(k):len(v) for k,v in by_length.items()},
+        "conjugator_triples":len(triples),
+        "signed_permutations":48,
+        "total_candidates":tested,
+        "formula":"48 times 15553",
+        "acceptance_criterion":"each relator image is cyclically conjugate to exactly one defining relator or its inverse, with bijective matching"
+      },
+      "results":{
+        "accepted_syntactic_candidates":accepted,
+        "distinct_induced_generator_maps":len(distinct),
+        "accepted_candidates_by_number_of_nonempty_conjugators":{str(k):accepted_patterns[k] for k in range(4)},
+        "accepted_candidates_with_non_singleton_meridian_image":accepted_with_nonsingleton,
+        "distinct_maps_with_at_least_one_non_singleton_meridian_image":sum(
+            1 for k in distinct if any(len(k[i])!=1 for i in range(3))
+        ),
+        "accepted_maps":maps
+      },
+      "checks":{
+        "all_candidates_examined":tested==48*expected_triples,
+        "candidate_count_matches_formula":tested==746544,
+        "conjugator_triple_count_correct":len(triples)==expected_triples,
+        "free_word_counts_correct":{str(k):len(by_length[k])==v for k,v in expected_by_length.items()},
+        "all_distinct_maps_are_signed_permutations":signed_only,
+        "no_unbounded_completeness_claim":True
+      },
+      "limitations":[
+        "The total conjugator-length budget is four, not an independent radius-four cube.",
+        "The test checks individual relator images against defining relators up to cyclic conjugacy and inversion, with bijective matching.",
+        "Failure of this criterion does not prove failure to preserve the normal closure by arbitrary products of conjugates.",
+        "This is not a classification of all automorphisms of the Borromean group.",
+        "No complete based peripheral-system comparison or extension to a homeomorphism of the exterior is established."
+      ],
+      "verifier":"scripts/borromean_stage420_simultaneous_conjugators_total_length_four.py"
+    }
+    assert all(payload["checks"].values())
+    OUTPUT.write_text(json.dumps(payload,indent=2,sort_keys=True)+"\n")
+    print(f"Conjugator triples: {len(triples)}")
+    print(f"Candidates examined: {tested}")
+    print(f"Accepted syntactic candidates: {accepted}")
+    print(f"Distinct induced maps: {len(distinct)}")
+    print(f"Distinct maps with non-singleton meridian image: {payload['results']['distinct_maps_with_at_least_one_non_singleton_meridian_image']}")
+    print("Stage 420: PASS")
+
+if __name__=="__main__": main()

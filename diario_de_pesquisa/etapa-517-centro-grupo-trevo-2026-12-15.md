@@ -58,4 +58,4 @@ Referências preliminares; edição e paginação devem ser conferidas antes de 
 
 ## Homologação
 
-Aguardar CI.
+CI `49608467120` concluída com sucesso; job `verify` aprovado. O verificador confirmou as relações centrais e os exemplos de formas normais no quociente. A prova geral de trivialidade do centro de `C₂*C₃` permanece o argumento algébrico por palavras reduzidas, explicitado acima.

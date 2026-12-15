@@ -10,6 +10,8 @@
 
 ## Seções do repositório
 
+- [Etapa 484 — profundidade três com teto de comprimento oito](diario_de_pesquisa/etapa-484-profundidade-tres-teto-oito-2026-12-15.md) — 20/20 jobs aprovados; 115 representantes de três fios auditados, 1.561.064 avaliações DP, zero melhorias estritas na busca limitada; não implica otimalidade global. [Workflow](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49571057616).
+
 - [Etapa 480 — vizinhança de reescritas locais de tranças](diario_de_pesquisa/etapa-480-reescritas-locais-trancas-2026-12-15.md) — testa reescritas locais equivalentes e mede seu efeito no perfil DP; CI em fila.
 - [Etapa 479 — comparação de grafias alternativas por elemento de trança](diario_de_pesquisa/etapa-479-grafias-alternativas-por-elemento-2026-12-15.md) — 48.576 cortes avaliados; nenhuma grafia alternativa melhorou o perfil DP sobre shortlex na bola de comprimento quatro; CI aprovada (run 49548049206).\n
 - [Etapa 478 — perfis de representantes canônicos de conjugadores](diario_de_pesquisa/etapa-478-perfis-conjugadores-canonicos-2026-12-15.md) — reduz as avaliações para 10.912 no caso de quatro fios (de 36.700), reproduzindo o mesmo ótimo; CI aprovada (run 49547633632).\n

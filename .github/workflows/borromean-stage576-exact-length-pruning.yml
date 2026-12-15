@@ -1,0 +1,44 @@
+name: Borromean Exact Length Pruning Stage 576
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage576_exact_length_pruning.py"
+      - ".github/workflows/borromean-stage576-exact-length-pruning.yml"
+      - "certificados/borromean_stage576_exact_length_pruning.json"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Recompute exact length-pruned search
+        run: python scripts/borromean_stage576_exact_length_pruning.py
+      - name: Validate certificate
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          c=json.loads(Path("certificados/borromean_stage576_exact_length_pruning.json").read_text())
+          assert c["stage"]==576
+          s=c["summary"]
+          assert s["candidate_maps_tested"]==151959
+          assert s["forward_candidates_pruned_by_length"] <= s["candidate_maps_tested"]
+          assert s["forward_dictionary_lookups"] % 3 == 0
+          assert s["maps_passing_forward_relator_test"] == 0
+          assert s["maps_passing_forward_and_inverse_relator_tests"] == 0
+          assert s["maps_passing_all_three_simultaneous_based_peripheral_pairs"] == 0
+          assert sum(x["maps_tested"] for x in c["per_sign_pattern"])==151959
+          assert sum(x["forward_length_pruned"] for x in c["per_sign_pattern"])==s["forward_candidates_pruned_by_length"]
+          assert c["search"]["maximum_dictionary_word_length"] >= 1
+          assert not s["full_normal_closure_decided"]
+          print("Stage 576 exact length pruning: PASS")
+          PY
+          git diff --exit-code -- certificados/borromean_stage576_exact_length_pruning.json

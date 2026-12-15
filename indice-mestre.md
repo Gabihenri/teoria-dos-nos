@@ -10,7 +10,7 @@
 
 ## Seções do repositório
 
-- [Etapa 452 — modelos paramétricos locais dos movimentos de Reidemeister](diario_de_pesquisa/etapa-452-modelos-parametricos-locais-reidemeister-2026-12-15.md) — unifica modelos explícitos para RI, RII e RIII; auditoria algébrica aprovada (run 49537580560; nove checagens passaram).
+- [Etapa 452 — modelos paramétricos locais dos movimentos de Reidemeister](diario_de_pesquisa/etapa-452-modelos-parametricos-locais-reidemeister-2026-12-15.md) — unifica modelos explícitos para RI, RII e RIII; auditoria por identidades polinomiais exatas aprovada (run 49537823111; nove checagens passaram).
 
 - [Fundamentos](fundamentos/README.md)
   - [Fundamentos I — Nós, enlaces e equivalência](fundamentos/01-nos-enlaces-equivalencia.md)

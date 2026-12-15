@@ -150,3 +150,5 @@ def main():
 
 if __name__=="__main__":
     main()
+
+# Re-run against the committed Stage 569 certificate.

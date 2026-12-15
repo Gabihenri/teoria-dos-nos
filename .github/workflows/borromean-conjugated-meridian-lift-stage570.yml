@@ -4,6 +4,7 @@ on:
     branches: [main]
     paths:
       - "scripts/borromean_conjugated_meridian_lift_stage570.py"
+      - "certificados/borromean_conjugated_meridian_lift_stage570.json"
       - ".github/workflows/borromean-conjugated-meridian-lift-stage570.yml"
   workflow_dispatch:
 permissions:

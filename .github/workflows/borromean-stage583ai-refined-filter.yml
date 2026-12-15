@@ -1,0 +1,31 @@
+name: Borromean Stage 583-AI Refined Safe Filter Benchmark
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage583ai_refined_filter_benchmark.cpp"
+      - "scripts/borromean_stage583ai_finalize.py"
+      - ".github/workflows/borromean-stage583ai-refined-filter.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  benchmark:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Compile refined filter benchmark
+        run: g++ -O3 -std=c++17 -Wall -Wextra -pedantic scripts/borromean_stage583ai_refined_filter_benchmark.cpp -o /tmp/stage583ai
+      - name: Run deterministic sample on all three targets
+        run: /tmp/stage583ai < stage583ae_targets.txt > stage583ai_filter_benchmark.txt
+      - name: Validate counts and zero false negatives
+        run: python scripts/borromean_stage583ai_finalize.py
+      - name: Upload Stage 583-AI certificate
+        uses: actions/upload-artifact@v4
+        with:
+          name: borromean-stage583ai-refined-filter-benchmark
+          path: certificados/borromean_stage583ai_refined_filter_benchmark.json
+          if-no-files-found: error

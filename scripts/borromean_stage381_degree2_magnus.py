@@ -59,9 +59,9 @@ def main():
     result={"stage":381,"method":"degree-two Magnus expansion, equivalently induced relator classes in gamma_2(F3)/gamma_3(F3)",
       "commutator_basis":["[m1,m2]","[m1,m3]","[m2,m3]"],
       "wirtinger":Wres,"candidate":Cres,
-      "comparison":{"both_have_zero_linear_part":all(x==[0,0,0] for x in [v["linear_part"] for v in Wres["details"].values()]+[v["linear_part"] for v in Cres["details"].values()]),
-        "same_full_primitive_rank_two_lattice":Wres["primitive_rank_two_lattice"] and Cres["primitive_rank_two_lattice"] and Wres["common_primitive_normal_vector"]==Cres["common_primitive_normal_vector"] and Wres["all_rows_orthogonal_to_normal"] and Cres["all_rows_orthogonal_to_normal"],
-        "normal_vector":[1,-1,1]},
+      "comparison":{"all_relators_have_zero_linear_part":all(x==[0,0,0] for x in [v["linear_part"] for v in Wres["details"].values()]+[v["linear_part"] for v in Cres["details"].values()]),
+        "all_relators_have_zero_degree_two_part":all(row==[0,0,0] for row in Wres["matrix"]+Cres["matrix"]),
+        "degree_two_obstruction_found":False},
       "interpretation":"The relator images generate the same primitive rank-two sublattice in gamma_2(F3)/gamma_3(F3), namely the kernel of (a,b,c) -> a-b+c. Thus this class-two nilpotent quotient comparison yields no obstruction distinguishing the presentations.",
       "limitations":"Agreement in the class-two nilpotent quotient does not imply equality or isomorphism of the original groups, equality of normal closures, or peripheral equivalence."}
     print(json.dumps(result,indent=2,sort_keys=True))

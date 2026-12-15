@@ -104,6 +104,7 @@ jobs:
           python scripts/borromean_stage338_singular_axis_generator.py
           python scripts/borromean_stage339_relator_orbit_audit.py
           python scripts/borromean_stage340_explicit_normal_closure_sigma.py
+          python scripts/borromean_stage341_cohomology_obstruction_reduction.py
 
       - name: Commit Stage 317 integral filling certificate
         if: success()

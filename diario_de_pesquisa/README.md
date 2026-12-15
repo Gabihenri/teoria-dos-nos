@@ -298,3 +298,6 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 
 
 - [Etapa 169 — Convenção de fechamento e comparação do tangle racional 2/5 com 4_1 — 14/12/2026](etapa-169-convencao-fechamento-2-5-figura-oito-2026-12-14.md) — fixa o fechamento denominador no chart de Purcell, identifica o resultado com o figure-eight e corrige a inferência excessiva sobre a ação de orientação nas permutações dos endpoints.
+
+
+- [Etapa 170 — Fechamento documental da trilha dos tangles racionais — 14/12/2026](etapa-170-fechamento-trilha-tangles-racionais-2026-12-14.md) — síntese de resultados, correções, questões abertas, bibliografia preliminar e transição para diagramas e invariantes.

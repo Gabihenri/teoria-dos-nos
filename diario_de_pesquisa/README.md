@@ -1,4 +1,4 @@
-- [Etapa 505 — quadrado cup de Alexander–Whitney da cochain meridiana global](etapa-505-quadrado-cup-aw-cochain-meridiana-2026-12-15.md) — primeiro cálculo cochain-level sobre a cochain global da Etapa 280.
+- [Etapa 505 — quadrado cup de Alexander–Whitney da cochain meridiana global](etapa-505-quadrado-cup-aw-cochain-meridiana-2026-12-15.md) — primeiro cálculo cochain-level sobre a cochain global da Etapa 280; quadrado cup nulo em nível de cochains e primitiva integral verificada (run 49600955598).
 - [Etapa 504 — síntese cruzada dos invariantes do enlace Borromeano](etapa-504-sintese-invariantes-cruzados-2026-12-15.md) — consistência entre certificados de Alexander, Milnor e Jones; CI aprovada (run 49600162678).
 - [Etapa 503 — comparação de invariantes clássicos em exemplos-padrão](etapa-503-comparacao-invariantes-classicos-2026-12-15.md) — comparação exata de Jones, componentes e números de ligação em seis exemplos clássicos; CI aprovada (run 49599543376).
 - [Etapa 502 — cálculo exato do polinômio de Jones do enlace de Borromeu](etapa-502-polinomio-jones-borromeano-2026-12-15.md) — auditoria por soma de estados e comparação exata.

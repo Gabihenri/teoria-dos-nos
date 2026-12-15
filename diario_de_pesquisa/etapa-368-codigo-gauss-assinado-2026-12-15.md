@@ -74,3 +74,7 @@ Portanto, não calculamos novos invariantes de Milnor envolvendo (A), nem afirma
 - Workflow: `.github/workflows/borromean-stage368.yml`
 
 **Classificação:** sinais dos seis cruzamentos derivados da regra local 3D e verificados algebricamente; reconstrução de quatro componentes permanece em aberto.
+
+## Verificação CI
+
+A execução [49502294397](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49502294397) terminou com `success`. O certificado assinado foi gerado e relido do branch `main`; os três números de ligação calculados são zero, e a estrutura de rotação selecionada é a máscara 56.

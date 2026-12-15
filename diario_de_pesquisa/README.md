@@ -1,5 +1,7 @@
 # Diário de pesquisa
 
+- [Etapa 302 — Equivariância do complexo de cadeias completo — 15/12/2026](etapa-302-equivariancia-complexo-cadeias-2026-12-15.md)
+
 - [Etapa 301 — Relações diedrais no nível celular — 15/12/2026](etapa-301-relacoes-diedrais-nivel-celular-2026-12-15.md)
 
 - [Etapa 300 — Ação em cadeias dos geradores diedrais — 15/12/2026](etapa-300-acao-cadeias-geradores-diedrais-2026-12-15.md)

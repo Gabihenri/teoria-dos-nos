@@ -1,5 +1,245 @@
 {
+  "RI": {
+    "both_branch_orientation_reversal_determinant": 8,
+    "determinant": 8,
+    "interpretation": "positive self-crossing kink in the chosen local model",
+    "over_tangent": [
+      2,
+      2
+    ],
+    "sign": 1,
+    "under_tangent": [
+      -2,
+      2
+    ]
+  },
+  "RII": {
+    "all_orientation_choices": [
+      {
+        "opposite": true,
+        "reverse_over": false,
+        "reverse_under": false,
+        "signs": [
+          1,
+          -1
+        ]
+      },
+      {
+        "opposite": true,
+        "reverse_over": false,
+        "reverse_under": true,
+        "signs": [
+          -1,
+          1
+        ]
+      },
+      {
+        "opposite": true,
+        "reverse_over": true,
+        "reverse_under": false,
+        "signs": [
+          -1,
+          1
+        ]
+      },
+      {
+        "opposite": true,
+        "reverse_over": true,
+        "reverse_under": true,
+        "signs": [
+          1,
+          -1
+        ]
+      }
+    ],
+    "determinants": [
+      2,
+      -2
+    ],
+    "interpretation": "the two crossings have opposite signs for every orientation of the two arcs",
+    "over_tangent": [
+      1,
+      0
+    ],
+    "signs": [
+      1,
+      -1
+    ],
+    "under_tangents": [
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        -2
+      ]
+    ]
+  },
+  "RIII": {
+    "branch_tangents": {
+      "gamma1": [
+        1,
+        0
+      ],
+      "gamma2": [
+        0,
+        1
+      ],
+      "gamma3": [
+        1,
+        1
+      ]
+    },
+    "crossings": [
+      {
+        "determinant": 1,
+        "over": "gamma1",
+        "pair": [
+          "gamma1",
+          "gamma2"
+        ],
+        "sign": 1,
+        "under": "gamma2"
+      },
+      {
+        "determinant": 1,
+        "over": "gamma1",
+        "pair": [
+          "gamma1",
+          "gamma3"
+        ],
+        "sign": 1,
+        "under": "gamma3"
+      },
+      {
+        "determinant": -1,
+        "over": "gamma2",
+        "pair": [
+          "gamma2",
+          "gamma3"
+        ],
+        "sign": -1,
+        "under": "gamma3"
+      }
+    ],
+    "height_order": [
+      "gamma1",
+      "gamma2",
+      "gamma3"
+    ],
+    "interpretation": "crossing signs are preserved through the local type III event",
+    "orientation_reversal_cases": [
+      {
+        "reversed_branches": [],
+        "signs": [
+          1,
+          1,
+          -1
+        ]
+      },
+      {
+        "reversed_branches": [
+          "gamma3"
+        ],
+        "signs": [
+          1,
+          -1,
+          1
+        ]
+      },
+      {
+        "reversed_branches": [
+          "gamma2"
+        ],
+        "signs": [
+          -1,
+          1,
+          1
+        ]
+      },
+      {
+        "reversed_branches": [
+          "gamma2",
+          "gamma3"
+        ],
+        "signs": [
+          -1,
+          -1,
+          -1
+        ]
+      },
+      {
+        "reversed_branches": [
+          "gamma1"
+        ],
+        "signs": [
+          -1,
+          -1,
+          -1
+        ]
+      },
+      {
+        "reversed_branches": [
+          "gamma1",
+          "gamma3"
+        ],
+        "signs": [
+          -1,
+          1,
+          1
+        ]
+      },
+      {
+        "reversed_branches": [
+          "gamma1",
+          "gamma2"
+        ],
+        "signs": [
+          1,
+          -1,
+          1
+        ]
+      },
+      {
+        "reversed_branches": [
+          "gamma1",
+          "gamma2",
+          "gamma3"
+        ],
+        "signs": [
+          1,
+          1,
+          -1
+        ]
+      }
+    ],
+    "signs_after": [
+      1,
+      1,
+      -1
+    ],
+    "signs_before": [
+      1,
+      1,
+      -1
+    ]
+  },
+  "checks": {
+    "RIII_all_eight_branch_orientation_choices_enumerated": true,
+    "RIII_crossing_signs_before_after": true,
+    "RII_opposition_survives_all_orientation_choices": true,
+    "RII_two_crossings_have_opposite_signs": true,
+    "RI_positive_kink_determinant_exact": true
+  },
+  "limitations": [
+    "The script audits exact tangent determinants for the explicit local models from Stage 452.",
+    "It is not a general planar-diagram parser and does not certify arbitrary Reidemeister moves.",
+    "The global theorem and boundary-relative gluing are established or qualified in separate proof files.",
+    "The positive RI sign depends on the selected local model and crossing convention; the opposite kink is obtained by mirror reflection."
+  ],
+  "sign_convention": "sign(det(v_over, v_under)) in the oriented plane",
   "stage": 454,
-  "status": "pending_workflow_execution",
+  "status": "verified_exact_oriented_local_sign_data",
   "verifier": "scripts/borromean_stage454_oriented_reidemeister_signs.py"
 }

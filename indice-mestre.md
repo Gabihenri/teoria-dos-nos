@@ -10,6 +10,8 @@
 
 ## Seções do repositório
 
+- [Etapa 458 — S-equivalência e independência da matriz de Seifert](diario_de_pesquisa/etapa-458-s-equivalencia-matriz-seifert-2026-12-15.md) — congruências unimodulares, ampliações elementares e invariância do determinante de Alexander.
+
 - [Etapa 457 — matriz de Seifert e cálculo de Fox para o trevo](diario_de_pesquisa/etapa-457-matriz-seifert-trevo-fox-2026-12-15.md) — construção por superfície de Seifert, Δ(t)=t²−t+1 e comparação independente com derivadas de Fox.
 
 - [Etapa 456 — invariância do ideal de Alexander por Fox e Tietze](diario_de_pesquisa/etapa-456-invariancia-ideal-alexander-tietze-2026-12-15.md) — demonstração da invariância dos ideais elementares sob operações de Tietze e consequência para movimentos de Reidemeister.

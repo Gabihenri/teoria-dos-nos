@@ -37,3 +37,13 @@ Na execução 49597597344:
 - Ambos os certificados registram zero raízes com melhoria estrita no objetivo, mas apenas no respectivo bairro BFS limitado de profundidade 2 e teto intermediário 8.
 - Métricas observadas: shard 2 — 119.894 cortes cíclicos perfilados, 120.076 avaliações DP exatas; shard 3 — 125.234 cortes cíclicos, 125.418 avaliações DP exatas.
 - Shards 4 e 5 permanecem em execução; a Etapa 501 continua aberta. Não extrapolar os dois resultados para os 64 shards.
+
+## Auditoria posterior da execução 49597597344
+
+Consulta direta aos jobs e artefatos da execução confirmou:
+- shard 2: success; artefato 16909485512 presente;
+- shard 3: success; artefato 16907584087 presente;
+- shard 4: cancelled durante a etapa de cálculo; validação e upload não executados;
+- shard 5: cancelled durante a etapa de cálculo; validação e upload não executados.
+
+Os dois jobs cancelados não produziram certificados. A tentativa de reexecução individual foi recusada pela API porque a execução-pai foi reportada como ainda ativa. Portanto, não se deve descrever os shards 4 e 5 como concluídos nem como resultados negativos. O lote permanece incompleto: 2 de 4 shards homologados. Os dois certificados existentes não fecham a cobertura 2–5, muito menos 64/64.

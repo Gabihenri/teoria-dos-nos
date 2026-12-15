@@ -15,22 +15,12 @@ A multiplicação é feita preservando a ordem dos monômios. Os monômios são 
 
 ## Resultado exato
 
-Os termos de graus 1 e 2 são nulos para os seis relatores. Os termos cúbicos não nulos são:
-
-\[
-\begin{aligned}
-R_1^{(3)}&=X_1X_2X_3-X_1X_3X_2-X_2X_1X_3+X_3X_1X_2,\\
-r_1^{(3)}&=-R_1^{(3)},\\[2mm]
-R_2^{(3)}&=X_1X_3X_2-X_2X_1X_3+X_2X_1X_3? 
-\end{aligned}
-\]
-
-Para evitar qualquer ambiguidade de leitura de monômios, o certificado lista todos os coeficientes esparsos. A comparação verificada é:
-\[
-r_1^{(3)}=-R_1^{(3)},\quad
-r_2^{(3)}=-R_2^{(3)},\quad
+Os termos de graus 1 e 2 são nulos para os seis relatores. Os termos cúbicos não nulos são registrados integralmente no certificado, como coeficientes de monômios não comutativos de grau 3. A correspondência exata verificada é:
+\\[
+r_1^{(3)}=-R_1^{(3)},\\quad
+r_2^{(3)}=-R_2^{(3)},\\quad
 r_3^{(3)}=-R_3^{(3)}.
-\]
+\\]
 
 Assim, os elementos iniciais gerados em \(\gamma_3(F_3)/\gamma_4(F_3)\) coincidem até sinal, para a correspondência indicada dos relatores.
 

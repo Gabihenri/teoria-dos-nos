@@ -1,0 +1,47 @@
+name: Borromean Stage 362 Smith conjecture axis
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage362_smith_conjecture_unknotted_axis.py"
+      - "certificados/borromean_stage331_mostow_prasad_realization.json"
+      - "certificados/borromean_stage332_order_three_geometric_symmetry.json"
+      - "certificados/borromean_stage334_fixed_geodesic_locus.json"
+      - "certificados/borromean_stage361_smith_homology_sphere_exact_count.json"
+      - ".github/workflows/borromean-stage362.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: borromean-stage362-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  verify-stage362:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Generate and verify Stage 362 certificate
+        run: python scripts/borromean_stage362_smith_conjecture_unknotted_axis.py
+      - name: Commit certificate
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add certificados/borromean_stage362_smith_conjecture_unknotted_axis.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Add verified Stage 362 unknotted axis certificate"
+            git pull --rebase origin main
+            git push
+          fi
+      - name: Preserve certificate artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: borromean-stage362-certificate
+          path: certificados/borromean_stage362_smith_conjecture_unknotted_axis.json
+          if-no-files-found: error

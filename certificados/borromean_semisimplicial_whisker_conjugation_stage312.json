@@ -1,0 +1,67 @@
+{
+  "stage": 312,
+  "date": "2026-12-15",
+  "status": "basepoint_change_and_whisker_conjugation_algebra_certified",
+  "convention": "Path concatenation is written left-to-right; w goes from external basepoint x to cusp basepoint p.",
+  "formulas": {
+    "transport_peripheral_loop": "W(alpha)=w alpha w^{-1}",
+    "change_whisker": "w'=gamma w",
+    "ambient_change": "W'(alpha)=gamma W(alpha) gamma^{-1}",
+    "change_path_inside_torus": "w'=w delta; delta alpha delta^{-1}=alpha in pi_1(T^2)"
+  },
+  "verified": {
+    "pi1_torus_is_Z2_and_peripheral_generators_commute": true,
+    "internal_torus_basepoint_path_change_does_not_change_transported_class": true,
+    "external_whisker_change_conjugates_both_peripheral_generators": true,
+    "outer_conjugation_is_not_formally_trivial_in_free_group_test_model": true,
+    "same_whisker_conjugates_meridian_and_longitude_simultaneously": true
+  },
+  "symbolic_test": {
+    "ambient_test_group": "free group on w, gamma, mu, lambda, delta",
+    "transported_mu_word": [
+      [
+        "w",
+        1
+      ],
+      [
+        "mu",
+        1
+      ],
+      [
+        "w",
+        -1
+      ]
+    ],
+    "changed_transport_mu_word": [
+      [
+        "gamma",
+        1
+      ],
+      [
+        "w",
+        1
+      ],
+      [
+        "mu",
+        1
+      ],
+      [
+        "w",
+        -1
+      ],
+      [
+        "gamma",
+        -1
+      ]
+    ],
+    "interpretation": "The free-group model witnesses that outer conjugation need not vanish; it is not asserted to be the Borromean complement group."
+  },
+  "limits": [
+    "No geometric whisker from the diagram basepoint to cusp vertex 0 is constructed.",
+    "No ambient fundamental-group word for gamma is computed.",
+    "No cusp component is identified with a named Wirtinger meridian.",
+    "This is a groupoid/basepoint-change lemma plus a symbolic consistency test, not a new computation of pi_1 of the Borromean complement."
+  ],
+  "verifier": "scripts/borromean_semisimplicial_whisker_conjugation.py",
+  "workflow_run": "pending"
+}

@@ -67,6 +67,7 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa 102 — Detectar o twist puro por arcos relativos — 14/12/2026](etapa-102-detectar-twist-puro-por-arcos-relativos-2026-12-14.md) — fórmula de ação em homologia relativa e critério geométrico para distinguir S de U⁴S.
 - [Etapa 103 — Curva do twist: slope infinito no recobrimento toroidal — 14/12/2026](etapa-103-curva-do-twist-slope-infinito-recobrimento-toroidal-2026-12-14.md) — identifica a curva fixa de U² e relaciona interseções de slopes na esfera e no toro.
 - [Etapa 104 — Auditoria geométrica da parametrização da Figura 13 — 14/12/2026](etapa-104-auditoria-geometrica-parametrizacao-figura13-2026-12-14.md) — confirma os dois arcos, a marcação especial por quadrados e o limite do cálculo de interseção.
+- [Etapa 105 — Construção original dos arcos em KWZ19 — 14/12/2026](etapa-105-construcao-original-dos-arcos-kwz19-2026-12-14.md) — identifica a função dos arcos na classificação e registra o que ainda falta para obter a classe modular da rotação.
 - [Estabilidade local C1 de arcos próprios — 14/12/2026](estabilidade-C1-arcos-2026-12-14.md)
 - [Raio geométrico explícito de estabilidade — 14/12/2026](raio-geometrico-estabilidade-2026-12-14.md)
 - [Auditoria: reach, thickness e estabilidade de arcos — 14/12/2026](auditoria-reach-thickness-arcos-2026-12-14.md)

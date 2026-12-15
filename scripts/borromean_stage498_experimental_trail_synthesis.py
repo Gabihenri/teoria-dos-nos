@@ -217,7 +217,7 @@ def main():
     assert PAYLOAD["coverage"]["independent_shards"]["independently_audited"] == 2
     assert PAYLOAD["coverage"]["independent_shards"]["total"] == 64
     out = ROOT / "certificados/borromean_stage498_sintese_trilha_experimental.json"
-    out.write_text(json.dumps(PAYLOAD, indent=2, ensure_ascii=False, sort_keys=True) + "\\n", encoding="utf-8")
+    out.write_text(json.dumps(PAYLOAD, indent=2, ensure_ascii=False, sort_keys=True) + "\n", encoding="utf-8")
     print("Stage 498: PASS (Stage 487 discrepancy explicitly retained)")
 if __name__ == "__main__":
     main()

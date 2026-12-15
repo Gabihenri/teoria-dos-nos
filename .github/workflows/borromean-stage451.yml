@@ -1,0 +1,31 @@
+name: Borromean Stage 451 Peripheral Synthesis Audit
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage451_peripheral_synthesis_audit.py"
+      - "certificados/borromean_stage422_all_cusp_tori.json"
+      - "certificados/borromean_stage430_integral_core_h1_smith.json"
+      - "certificados/borromean_stage431_integral_boundary_h1_maps.json"
+      - "certificados/borromean_stage433_boundary_torus_meridian_matching.json"
+      - "certificados/borromean_stage434_integral_peripheral_bases.json"
+      - "certificados/borromean_stage437_ambient_induced_boundary_orientations.json"
+      - "certificados/borromean_stage438_based_peripheral_words_all_tori.json"
+      - "certificados/borromean_stage448_simultaneous_peripheral_normalization.json"
+      - "certificados/borromean_stage449_simultaneous_peripheral_normalization_boundary3.json"
+      - "certificados/borromean_stage450_simultaneous_peripheral_normalization_boundary2.json"
+      - ".github/workflows/borromean-stage451.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify-stage451:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify cross-certificate peripheral synthesis
+        run: python scripts/borromean_stage451_peripheral_synthesis_audit.py

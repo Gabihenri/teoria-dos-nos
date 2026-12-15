@@ -57,14 +57,13 @@ def main():
             expression, substitutions
         )
 
-    mu_source = [
-        (name, int(sign))
-        for name, sign in peripheral["peripheral_cycles"]["mu_strand"].get("freely_reduced_word", peripheral["peripheral_cycles"]["mu_strand"]["word"])
-    ]
-    lambda_source = [
-        (name, int(sign))
-        for name, sign in peripheral["peripheral_cycles"]["lambda_strand"].get("freely_reduced_word", peripheral["peripheral_cycles"]["lambda_strand"]["word"])
-    ]
+    mu_entry = peripheral["peripheral_cycles"]["mu_strand"]
+    lambda_entry = peripheral["peripheral_cycles"]["lambda_strand"]
+    mu_raw = mu_entry.get("freely_reduced_word", mu_entry.get("word"))
+    lambda_raw = lambda_entry.get("freely_reduced_word", lambda_entry.get("word"))
+    assert mu_raw is not None and lambda_raw is not None
+    mu_source = [(name, int(sign)) for name, sign in mu_raw]
+    lambda_source = [(name, int(sign)) for name, sign in lambda_raw]
     mu = substitute_word(mu_source, substitutions)
     lam = substitute_word(lambda_source, substitutions)
 

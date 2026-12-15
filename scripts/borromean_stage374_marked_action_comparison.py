@@ -145,7 +145,7 @@ def main():
       },
       "verifier":"scripts/borromean_stage374_marked_action_comparison.py"
     }
-    OUT.write_text(json.dumps(result,indent=2,sort_keys=True)+"\\n",encoding="utf-8")
+    OUT.write_text(json.dumps(result,indent=2,sort_keys=True)+"\n",encoding="utf-8")
     print("Original action translated to Wirtinger basis: PASS")
     print("Candidate and original actions agree on H1: PASS")
     print("Naive free-group marked equality: FAIL (certified obstruction)")

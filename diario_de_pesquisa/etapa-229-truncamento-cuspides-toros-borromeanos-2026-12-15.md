@@ -65,3 +65,8 @@ A triangulação é importada da literatura; a construção de links e as verifi
 ## 7. Próxima etapa
 
 Etapa 230 — construir o núcleo compacto tridimensional por truncamento de cada tetraedro ideal. Gerar explicitamente os poliedros truncados, as identificações de suas faces hexagonais e as triangulações das faces triangulares de fronteira. Em seguida, aplicar uma subdivisão baricêntrica global e verificar a cadeia de fronteira e a característica de Euler. Só então teremos a estrutura simplicial necessária para definir Alexander–Whitney sem ambiguidade.
+
+
+## 8. Nota de auditoria bibliográfica
+
+A fonte primária consultada nesta etapa confirma a versão arXiv:2504.09901, submetida em 14/04/2025, e o conteúdo da seção 2.1, Tabela 2.2 e Figura 2.3. Não localizamos, nesta verificação, evidência primária suficiente para afirmar que o artigo tenha sido publicado online no *Canadian Journal of Mathematics* em 14/12/2026. A afirmação de publicação com essa data, incluída no registro da Etapa 228, deve ser considerada não verificada e não será repetida como fato. Até confirmação editorial independente, citamos apenas a versão arXiv.

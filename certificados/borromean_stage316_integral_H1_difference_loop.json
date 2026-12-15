@@ -28,8 +28,7 @@
   },
   "stage314_difference_cycle": {
     "closed": true,
-    "support_edges": 0,
-    "note": "The verifier records the chain support through the generated calculation; membership in the boundary lattice is certified by equality of Smith invariant factors after adjoining the cycle.",
+    "note": "The verifier computed the oriented closed cycle from the two access paths. Membership in the boundary lattice is certified by equality of Smith invariant factors after adjoining the cycle.",
     "class_status": "ZERO_IN_H1",
     "original_boundary_lattice_snf": {
       "rank": 670,

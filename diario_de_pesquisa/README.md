@@ -72,6 +72,7 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa 107 — Extremo distinguido, marcação da fronteira e strong inversions de T₄₁ — 14/12/2026](etapa-107-marcacao-extremo-distinguido-strong-inversions-T41-2026-12-14.md) — registra o efeito de sinais de (D), a invariância das potências de (S) e a distinção entre mirror e rotação de 90°.
 - [Etapa 108 — Auditoria do atlas kht++: entradas e orientações de T₄₁ e T_b — 14/12/2026](etapa-108-auditoria-atlas-khtpp-orientacoes-T41-Tb-2026-12-14.md) — compara os dados publicados e delimita o que o atlas não informa sobre a decomposição rotacionada.
 - [Etapa 109 — Convenção da soma e permutação dos endpoints — 14/12/2026](etapa-109-convencao-soma-e-permutacao-endpoints-2026-12-14.md) — mostra por que a figura final de T_b não determina os rótulos nem a classe modular da rotação.
+- [Etapa 110 — Semântica da orientação e da rotina rotate no kht++ — 14/12/2026](etapa-110-semantica-orientacao-e-rotate-khtpp-2026-12-14.md) — audita documentação e código-fonte do kht++; não confunde a rotina interna com a rotação espacial de §7.8.
 - [Estabilidade local C1 de arcos próprios — 14/12/2026](estabilidade-C1-arcos-2026-12-14.md)
 - [Raio geométrico explícito de estabilidade — 14/12/2026](raio-geometrico-estabilidade-2026-12-14.md)
 - [Auditoria: reach, thickness e estabilidade de arcos — 14/12/2026](auditoria-reach-thickness-arcos-2026-12-14.md)

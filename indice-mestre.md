@@ -238,3 +238,6 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 
 
 - [Etapa 165 — Permutação dos endpoints pela meia-volta vertical e teste dos emparelhamentos](diario_de_pesquisa/etapa-165-permutacao-endpoints-meia-volta-vertical-e-emparelhamentos-2026-12-14.md) — ação ((NW NE)(SW SE)); reduz os candidatos locais a (P_v,P_d), sem ainda determinar o fechamento marcado (S(5,2)).
+
+
+- [Etapa 166 — Fechamento denominador e seleção de P_v no chart padrão](diario_de_pesquisa/etapa-166-fechamento-denominador-e-candidato-Pv-para-S52-2026-12-14.md) — no chart de Purcell, o tangle 2/5 fecha por P_v e dá o figure-eight; a correspondência marcada com MSY permanece em aberto.

@@ -100,6 +100,7 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa 135 — Auditoria da tabela de arcos e plano para localizar os pontos fixos — 14/12/2026](etapa-135-auditoria-da-tabela-de-arcos-e-plano-para-pontos-fixos-2026-12-14.md) — confirma a composição f² nos 24 tipos de arco e corrige uma ressalva oral equivocada; prepara a reconstrução do link cusp.
 - [Etapa 136 — Esqueleto celular do toro cusp e lacuna das colagens — 14/12/2026](etapa-136-esqueleto-celular-do-toro-cusp-e-lacuna-das-colagens-2026-12-14.md) — determina a contagem (4,12,8) do link e registra que as colagens ordenadas ainda precisam ser recuperadas.
 - [Etapa 137 — Diagrama SnapPy do cusp e correspondência de rótulos — 14/12/2026](etapa-137-diagrama-snapPy-do-cusp-e-correspondencia-de-rotulos-2026-12-14.md) — identifica a triangulação SnapPy padrão e a indexação dos oito triângulos truncados, sem presumir a correspondência dos rótulos com Kang–Rubinstein.
+- [Etapa 138 — Colagens m004 e classes de vértices do link cusp — 14/12/2026](etapa-138-colagens-m004-e-classes-de-vertices-do-link-cusp-2026-12-14.md) — registra quatro colagens de faces, quatro classes de vértices e a verificação (V,E,F)=(4,12,8).
 - [Estabilidade local C1 de arcos próprios — 14/12/2026](estabilidade-C1-arcos-2026-12-14.md)
 - [Raio geométrico explícito de estabilidade — 14/12/2026](raio-geometrico-estabilidade-2026-12-14.md)
 - [Auditoria: reach, thickness e estabilidade de arcos — 14/12/2026](auditoria-reach-thickness-arcos-2026-12-14.md)

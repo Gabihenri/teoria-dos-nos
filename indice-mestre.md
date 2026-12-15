@@ -232,3 +232,6 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 
 
 - [Etapa 163 — Quociente do tangle racional 2/5 pela meia-volta vertical](diario_de_pesquisa/etapa-163-quociente-tangle-racional-2-5-eixo-vertical-2026-12-14.md) — resultado explícito de tangle quociente (1/5), com ressalva sobre a equivalência marcada ao modelo I₁.
+
+
+- [Etapa 164 — Extensão da meia-volta ao fechamento de S(5,2) e curva θ](diario_de_pesquisa/etapa-164-extensao-da-meia-volta-ao-fechamento-S52-e-curva-theta-2026-12-14.md) — construção por colagem equivarianta; identifica os vértices da θ-curve, preservando em aberto o mapa de fronteira marcado.

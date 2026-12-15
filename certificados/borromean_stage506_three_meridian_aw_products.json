@@ -1,0 +1,123 @@
+{
+  "stage": 506,
+  "status": "all_nine_meridian_cup_products_exact_integrally",
+  "ci_run": 49601872914,
+  "ci_artifact_id": 16909571659,
+  "ci_artifact_name": "borromean-stage506-three-meridian-cup-products",
+  "ci_artifact_zip_sha256": "1f81b9ac3c329ed6d6164f030e75f60d6c9701003d888c7c92cfaee82fdb0766",
+  "ci_artifact_json_sha256": "f2ce0217afb13095e516cdeb1fb7ac8307bb77686c836c9459fbb4ecf9d58999",
+  "model": {
+    "vertices": 128,
+    "edges": 800,
+    "triangles": 1248,
+    "tetrahedra": 576,
+    "spanning_tree_edges": 127,
+    "chord_edges": 673
+  },
+  "meridian_cocycles": {
+    "basis": "dual to the certified unimodular H1 basis (m1,m2,m3), in spanning-tree gauge",
+    "period_matrix": [
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        1
+      ]
+    ],
+    "u1": {
+      "edge_coefficients": 800,
+      "nonzero_edge_coefficients": 73,
+      "closed_on_1248_triangles": true
+    },
+    "u2": {
+      "edge_coefficients": 800,
+      "nonzero_edge_coefficients": 204,
+      "closed_on_1248_triangles": true
+    },
+    "u3": {
+      "edge_coefficients": 800,
+      "nonzero_edge_coefficients": 162,
+      "closed_on_1248_triangles": true
+    }
+  },
+  "ordered_cup_products": {
+    "u1_cup_u1": {
+      "nonzero_triangle_coefficients": 18,
+      "primitive_denominator": 1,
+      "product_sha256": "577047dc7788906d3294cbb463d510906716e4d6704223b007314f26970d406a",
+      "primitive_sha256": "00b4232aa4c7bcd0d26e42d528c6e1e7197361b437ddb3c9dc70a241c36b29de"
+    },
+    "u1_cup_u2": {
+      "nonzero_triangle_coefficients": 30,
+      "primitive_denominator": 1,
+      "product_sha256": "7db42f47a6410deda75b1d0de8ec62c21974b17793907f8fa8ff266ab615d9b9",
+      "primitive_sha256": "0d41ebeaf9b51e4a32ddfde42509c75694f6381c965b4d52bd1dac257bc24cdb"
+    },
+    "u1_cup_u3": {
+      "nonzero_triangle_coefficients": 40,
+      "primitive_denominator": 1,
+      "product_sha256": "aa7ce9d5474bc6509006d937c9681dcb396889f6f95a85a28e859d5bb696d94d",
+      "primitive_sha256": "2e123ac659ace6da3df036f8dfb5f354f8f3a943988de78ee9327a10d5bef4b5"
+    },
+    "u2_cup_u1": {
+      "nonzero_triangle_coefficients": 31,
+      "primitive_denominator": 1,
+      "product_sha256": "1dc27c7930458cdd64112998f33cc3d8b724f71b0022c0875419134516533b3f",
+      "primitive_sha256": "9bce17cdb8b9e1443f8aeb60bf65e02becac20c14df8d783314c0dde7fe1ef47"
+    },
+    "u2_cup_u2": {
+      "nonzero_triangle_coefficients": 77,
+      "primitive_denominator": 1,
+      "product_sha256": "02c04e69d79a25a0876b3235e3dcd32e67167e621ae2895f24d0bce0f53bcbba",
+      "primitive_sha256": "1918c69d36e0bb283d22b4e4fba2b12002612db3b7413293d9d94f75e2418055"
+    },
+    "u2_cup_u3": {
+      "nonzero_triangle_coefficients": 71,
+      "primitive_denominator": 1,
+      "product_sha256": "10383ae311a2ae581392a3e070f82d4bf828d659c7058270bf8291d94e6e493e",
+      "primitive_sha256": "2661dbb205a9d0b832bf4ea5f35018e393b53f7ac359b4b0f5b9557e3e39a16a"
+    },
+    "u3_cup_u1": {
+      "nonzero_triangle_coefficients": 11,
+      "primitive_denominator": 1,
+      "product_sha256": "3e24a434d5f40c0fffa3bac1db954734e109b445abba22da46fc6cbde6c8605f",
+      "primitive_sha256": "fb43c6680d1981e843250973149d910eaf9a87bd033c31404e7caff1a1d0dd1e"
+    },
+    "u3_cup_u2": {
+      "nonzero_triangle_coefficients": 27,
+      "primitive_denominator": 1,
+      "product_sha256": "56da029552018ee1c9112d5328b86d78dd6d85f09f01118ff4bced1a69dff12d",
+      "primitive_sha256": "f3f999298709bcf2e9c7e43259c4b440a2fe834327158a3c1eb924f78bef5090"
+    },
+    "u3_cup_u3": {
+      "nonzero_triangle_coefficients": 88,
+      "primitive_denominator": 1,
+      "product_sha256": "48f5cded07d25439e1570c1bf437e498759a2738b1f26610bf2da77163f2179e",
+      "primitive_sha256": "4092b4ef3e7bbb9ac29a21cad8b4c85c1d40abf875769b9c410081cd8580e3c8"
+    }
+  },
+  "checks": {
+    "meridian_basis_unimodular": true,
+    "three_integral_cocycles": true,
+    "period_matrix_identity": true,
+    "cocycles_closed_on_all_1248_triangles": true,
+    "nine_aw_products_closed_on_all_576_tetrahedra": true,
+    "nine_coboundary_equations_solved_exactly": true,
+    "all_nine_primitives_integral": true
+  },
+  "limitations": [
+    "The cochains are algebraic representatives in spanning-tree gauge, not a cochain map induced by a marked ambient isotopy.",
+    "This computes pairwise products only, not the defining system or representative of the triple Massey product.",
+    "The strand-cusp meridian line is identified homologically as -m1 by Stage433; the fully oriented based peripheral marking remains separate."
+  ],
+  "verifier": "scripts/borromean_stage506_three_meridian_aw_products.py"
+}

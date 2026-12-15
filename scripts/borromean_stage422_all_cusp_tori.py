@@ -83,7 +83,8 @@ def main():
         triangle_vertices={}
         for t,v in triangles:
             ordered=[corner_dsu.find((t,v,w)) for w in range(4) if w!=v]
-            assert len(set(ordered))==3,(cid,t,v,ordered)
+            # Corner positions remain distinct in the abstract triangle even
+            # when quotienting identifies vertices (degenerate cusp faces).
             triangle_vertices[(t,v)]=ordered
 
         side_partner={}
@@ -110,11 +111,13 @@ def main():
         for i,orbit in enumerate(edge_orbits):
             t,v,w=orbit[0]
             z=[x for x in range(4) if x not in (v,w)]
-            ends=tuple(sorted(corner_dsu.find((t,v,x)) for x in z))
+            # Preserve endpoint incidences and their order: a quotient edge
+            # may be a loop, so its two endpoints can be the same 0-cell.
+            ends=tuple(corner_dsu.find((t,v,x)) for x in z)
             t2,v2,w2=orbit[1]
             z2=[x for x in range(4) if x not in (v2,w2)]
-            ends2=tuple(sorted(corner_dsu.find((t2,v2,x)) for x in z2))
-            assert ends==ends2 and ends[0]!=ends[1],(cid,orbit,ends,ends2)
+            ends2=tuple(corner_dsu.find((t2,v2,x)) for x in z2)
+            assert set(ends)==set(ends2),(cid,orbit,ends,ends2)
             endpoints[i]=ends
 
         # Check connectedness of the 1-skeleton.
@@ -127,35 +130,51 @@ def main():
                 seen.add(x);stack.extend(adjacency[x]-seen)
         connected=len(seen)==len(vertices)
 
-        # Local orientation on each triangle: corner classes in increasing
-        # omitted local label. Propagate signs so paired edges cancel.
-        local={}
-        for tri,ordered in triangle_vertices.items():
-            local[tri]=ordered
+        # Orient each quotient edge by the ordered endpoint incidences of
+        # the first side occurrence in its orbit. This remains meaningful
+        # when both endpoints are identified to the same quotient vertex.
         side_incidence={}
-        for (t,v),ordered in local.items():
-            labels=[w for w in range(4) if w!=v]
-            for k,w in enumerate(labels):
-                remaining=[ordered[j] for j in range(3) if j!=k]
-                direction=1 if remaining[0]<remaining[1] else -1
-                side_incidence[(t,v,w)]=((-1)**k)*direction
+        for orbit in edge_orbits:
+            side0,side1=orbit
+            t0,v0,w0=side0
+            canonical_pair=[x for x in range(4) if x not in (v0,w0)]
+            for side in orbit:
+                t,v,w=side
+                labels=[x for x in range(4) if x!=v]
+                k=labels.index(w)
+                pair=[x for x in labels if x!=w]
+                if side==side0:
+                    direction=1
+                else:
+                    face="".join(str(x) for x in range(4) if x!=w)
+                    u,_=entries[(t,face)]
+                    mp=maps[(t,face)]
+                    assert u==t0 and mp[v]==v0 and mp[w]==w0
+                    mapped_pair=[mp[x] for x in pair]
+                    direction=1 if mapped_pair==canonical_pair else -1
+                side_incidence[side]=((-1)**k)*direction
+
+        # Propagate triangle orientation signs so paired sides cancel.
         face_sign={}
         orientable=True
-        for root in sorted(local):
+        for root in sorted(triangle_vertices):
             if root in face_sign:continue
-            face_sign[root]=1;stack=[root]
+            face_sign[root]=1
+            stack=[root]
             while stack:
                 tri=stack.pop()
                 t,v=tri
                 for w in range(4):
                     if w==v:continue
-                    side=(t,v,w);partner=side_partner[side]
+                    side=(t,v,w)
+                    partner=side_partner[side]
                     other=(partner[0],partner[1])
                     required=-face_sign[tri]*side_incidence[side]*side_incidence[partner]
                     if other in face_sign:
                         if face_sign[other]!=required:orientable=False
                     else:
-                        face_sign[other]=required;stack.append(other)
+                        face_sign[other]=required
+                        stack.append(other)
         assert len(face_sign)==len(triangles)
 
         # Build d1: C1 -> C0 and d2: C2 -> C1 in canonical edge orientations.
@@ -170,7 +189,7 @@ def main():
             t,v=tri
             ordered=local[tri]
             labels=[w for w in range(4) if w!=v]
-            for k,w in enumerate(labels):
+            for w in labels:
                 side=(t,v,w)
                 e=edge_id[side]
                 coeff=face_sign[tri]*side_incidence[side]

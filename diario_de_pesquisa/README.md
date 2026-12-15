@@ -1,5 +1,7 @@
 # Diário de pesquisa
 
+- [Etapa 298 — Grupo de automorfismos e núcleo da ação periférica — 15/12/2026](etapa-298-grupo-automorfismos-nucleo-periferico-2026-12-15.md)
+
 - [Etapa 297 — Automorfismos do complexo semissimplicial e ação periférica — 15/12/2026](etapa-297-automorfismos-complexo-sem-simplicial-acao-periferica-2026-12-15.md)
 
 - [Etapa 296 — Enumeração das correspondências não marcadas entre cúspides e componentes — 15/12/2026](etapa-296-enumeracao-correspondencias-cuspides-componentes-2026-12-15.md)

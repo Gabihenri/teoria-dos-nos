@@ -1,0 +1,45 @@
+name: Borromean Stage 583-AM Corrected Exact Five-Cell Search
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage583am_five_cell_exact.cpp"
+      - "scripts/borromean_stage583am_finalize.py"
+      - ".github/workflows/borromean-stage583am-five-cell-exact.yml"
+      - "stage583ae_targets.txt"
+      - "stage583ae_target_manifest.json"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify target manifest
+        run: |
+          python - <<'PY'
+          import hashlib,json
+          from pathlib import Path
+          m=json.loads(Path("stage583ae_target_manifest.json").read_text())
+          assert hashlib.sha256(Path("stage583ae_targets.txt").read_bytes()).hexdigest()==m["targets_sha256"]
+          assert m["original_target_rows"]==45 and m["distinct_target_words"]==3
+          PY
+      - name: Compile corrected exact search
+        run: g++ -O3 -std=c++17 -Wall -Wextra -pedantic scripts/borromean_stage583am_five_cell_exact.cpp -o /tmp/stage583am
+      - name: Exhaustively search three distinct targets
+        run: /tmp/stage583am < stage583ae_targets.txt > stage583am_cpp_results.txt
+      - name: Independently validate exact results
+        run: python scripts/borromean_stage583am_finalize.py
+      - name: Upload corrected certificate
+        uses: actions/upload-artifact@v4
+        with:
+          name: borromean-stage583am-corrected-five-cell-search
+          path: certificados/borromean_stage583am_five_cell_exact_search.json
+          if-no-files-found: error

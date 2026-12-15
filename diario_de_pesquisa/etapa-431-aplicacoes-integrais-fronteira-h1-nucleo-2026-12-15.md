@@ -2,7 +2,7 @@
 
 ## Objetivo
 
-Construir as aplicações induzidas (H_1(T_i;\mathbb Z)\to H_1(M;\mathbb Z)) em nível de apresentações integrais, usando o resultado (H_1(M;\mathbb Z)\cong\mathbb Z^3) certificado na Etapa 430.
+Construir as aplicações induzidas (H_1(T_i;\mathbb Z)\to H_1(M;\mathbb Z)) em nível de apresentações integrais, usando (H_1(M;\mathbb Z)\cong\mathbb Z^3) certificado na Etapa 430.
 
 ## Método
 
@@ -10,19 +10,25 @@ A matriz integral de relações do núcleo tem 673 coordenadas de ciclos fundame
 
 Para cada componente da fronteira, o programa constrói uma árvore geradora, os ciclos fundamentais associados às cordas e todas as relações provenientes das faces triangulares. Inclui cada ciclo no complexo do núcleo e aplica as coordenadas integrais globais. Verifica que todas as relações da fonte são anuladas exatamente.
 
-## Resultado a ser certificado
+## Resultado verificado
 
-O certificado será escrito pelo verificador somente se:
-- a homologia da fonte de cada toro tiver posto dois;
-- todas as relações triangulares forem enviadas a zero;
-- a imagem integral de cada aplicação tiver posto um;
-- a forma de Hermite produzir um gerador exato da rede imagem.
+GitHub Actions [run 49528117192](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49528117192), job `verify-stage431`: **success**.
 
-O resultado será uma apresentação integral completa da aplicação, com geradores e relações da fonte, e não ainda uma matriz (3\times2) em uma base periférica escolhida.
+A base integral algorítmica do alvo (H_1(M;\mathbb Z)\cong\mathbb Z^3) obtida pela forma de Hermite coincide com a base coordenada padrão (denominador comum 1). Em cada toro, a fonte tem (H_1\cong\mathbb Z^2), e a aplicação integral tem imagem de posto um:
 
-## Limites
+| Componente combinatório | Células V/E/F | Geradores de ciclos | Posto das relações | Gerador da imagem no alvo |
+|---|---:|---:|---:|---|
+| 1 | 12/36/24 | 25 | 23 | ((-1,1,0)) |
+| 2 | 72/216/144 | 145 | 143 | ((1,0,0)) |
+| 3 | 12/36/24 | 25 | 23 | ((0,0,1)) |
 
-Ainda não são fornecidos geradores primitivos dos núcleos em coordenadas de ciclos geométricos, nem bases meridiano-longitude. A base de (H_1(M;\mathbb Z)) será algorítmica, não identificada com a base de meridianos de Wirtinger. Também não há correspondência geométrica estabelecida entre os três componentes combinatórios da fronteira e os rótulos cuspais.
+Os três geradores de imagem são primitivos em (mathbb Z^3). O certificado conserva, para cada gerador fundamental da fonte, seu multiplicador inteiro em relação ao gerador de imagem. Assim, as aplicações estão especificadas em apresentações integrais completas, e não apenas por posto ou por redução modular. Todas as relações de faces da fonte são enviadas exatamente a zero.
+
+## Interpretação e cautelas
+
+Cada inclusão (H_1(T_i;\mathbb Z)\to H_1(M;\mathbb Z)) tem imagem cíclica infinita e núcleo de posto um. Isso coincide com o padrão esperado para toros periféricos de um exterior de enlace.
+
+**Ainda não identificamos os geradores primitivos dos núcleos com longitudes preferenciais.** Tampouco as três componentes combinatórias foram associadas aos rótulos geométricos dos componentes do enlace. A base do alvo é algorítmica e ainda não foi convertida para a base dos meridianos de Wirtinger.
 
 ## Arquivos
 
@@ -30,4 +36,4 @@ Ainda não são fornecidos geradores primitivos dos núcleos em coordenadas de c
 - Certificado: `certificados/borromean_stage431_integral_boundary_h1_maps.json`.
 - Workflow: `.github/workflows/borromean-stage431.yml`.
 
-**Classificação:** cálculo integral exato das aplicações em nível de apresentações, condicionado à execução do verificador.
+**Classificação:** aplicações integrais induzidas calculadas em apresentações completas; identificação periférica geométrica permanece aberta.

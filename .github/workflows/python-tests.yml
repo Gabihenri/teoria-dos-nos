@@ -78,6 +78,7 @@ jobs:
           python scripts/borromean_semisimplicial_dual_path_filling.py
           python scripts/borromean_stage318_tietze_loop_reduction.py
           python scripts/borromean_stage319_finite_quotient_witness.py
+          python scripts/borromean_stage320_peripheral_s3_images.py
 
       - name: Commit Stage 317 integral filling certificate
         if: success()
@@ -102,5 +103,6 @@ jobs:
             certificados/borromean_stage317_explicit_filling_chain.json
             certificados/borromean_stage318_tietze_loop_reduction.json
             certificados/borromean_stage319_S3_nontriviality_witness.json
+            certificados/borromean_stage320_peripheral_S3_images.json
           if-no-files-found: warn
           retention-days: 30

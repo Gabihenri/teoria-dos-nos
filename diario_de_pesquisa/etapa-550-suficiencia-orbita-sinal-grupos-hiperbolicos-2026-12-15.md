@@ -142,4 +142,4 @@ Tratar separadamente o caso euclidiano \(\Delta=6\): identificar o grupo triangu
 
 ## Homologação
 
-Pendente de execução da CI da Etapa 550.
+CI aprovada: execução `49620894927`, job `verify` concluído com `success`.

@@ -1,0 +1,131 @@
+{
+  "stage": 571,
+  "status": "bounded_van_kampen_normal_closure_search_completed",
+  "inputs": [
+    "certificados/borromean_stage329_explicit_wirtinger_isomorphism.json",
+    "certificados/borromean_stage412_signed_cyclic_action_h1.json"
+  ],
+  "search": {
+    "candidate_form": "m_i -> w_i m_(i+1)^(epsilon_i) w_i^-1, cyclic indices",
+    "orientation_corrections_tested": [
+      [
+        1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        1
+      ]
+    ],
+    "reduced_generator_conjugator_words_per_meridian": 37,
+    "maximum_generator_conjugator_length": 2,
+    "normal_closure_factorization_maximum_cells": 2,
+    "normal_closure_cell_conjugator_maximum_length": 2,
+    "distinct_normal_closure_words_precomputed": 49279,
+    "independent_generator_conjugator_triples_per_sign_pattern": 50653,
+    "total_candidate_maps_tested": 151959,
+    "relator_test": "each image of R1,R2,R3 must equal an exact freely reduced product of one or two conjugates of defining relators or inverses; the same test is applied to the inverse map",
+    "full_normal_closure_membership_tested": false,
+    "bounded_normal_closure_membership_tested": true
+  },
+  "summary": {
+    "candidate_maps_tested": 151959,
+    "candidates_passing_forward_and_inverse_bounded_van_kampen_test": 0,
+    "h1_action_independent_of_generator_conjugators": true,
+    "h1_actions_for_three_corrections": [
+      {
+        "signs": [
+          1,
+          -1,
+          -1
+        ],
+        "images_on_H1": [
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            -1
+          ],
+          [
+            -1,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "signs": [
+          -1,
+          1,
+          -1
+        ],
+        "images_on_H1": [
+          [
+            0,
+            -1,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            -1,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "signs": [
+          -1,
+          -1,
+          1
+        ],
+        "images_on_H1": [
+          [
+            0,
+            -1,
+            0
+          ],
+          [
+            0,
+            0,
+            -1
+          ],
+          [
+            1,
+            0,
+            0
+          ]
+        ]
+      }
+    ]
+  },
+  "certified_candidates": [],
+  "conclusion": [
+    "Conjugating the meridian images does not change the induced action on H1.",
+    "A passing candidate has explicit one- or two-cell van Kampen fillings for every defining relator and every inverse-image relator.",
+    "A negative result excludes only the stated finite generator-conjugator ball and two-cell filling bound; it does not prove that no non-monomial automorphism exists.",
+    "A complete peripheral lift still requires simultaneous transport of meridians, preferred longitudes, and based peripheral paths."
+  ],
+  "limitations": [
+    "Generator conjugators and van Kampen cell conjugators are restricted to reduced words of length at most 2.",
+    "Only products of at most two conjugates of defining relators are enumerated; the full normal closure is not decided.",
+    "No classification of arbitrary automorphisms of the Borromean group is claimed.",
+    "No geometric ambient isotopy or four-component exterior peripheral isomorphism is established."
+  ],
+  "next": "If no candidate passes, increase the number of van Kampen cells and conjugator radius; independently verify simultaneous transport of the three peripheral meridian-longitude pairs."
+}

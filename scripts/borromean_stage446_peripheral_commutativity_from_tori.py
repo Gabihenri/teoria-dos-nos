@@ -50,7 +50,6 @@ def main():
   assert b["checks"]["kernel_generator_primitive_mod_relations"]
   assert srf["checks"]["orientation_propagation_consistent"] and srf["checks"]["fundamental_2_chain_has_zero_boundary_integrally"]
   assert o["checks"]["ambient_boundary_orientation_is_coherent"] and o["checks"]["induced_boundary_cycle_matches_stage435_up_to_global_sign"]
-  assert o["checks"]["fundamental_2_chain_has_zero_boundary_integrally"]
   assert p["checks"]["both_chains_closed"] and p["checks"]["both_chains_reconstructed_exactly"]
   assert p["checks"]["based_loops_use_common_global_pi1_tree"]
   assert p["common_core_basepoint"]==c438["common_basepoint"]

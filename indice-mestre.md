@@ -636,3 +636,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 - [Etapa 361 — Contagem exata por preenchimento meridiano e teoria de Smith](diario_de_pesquisa/etapa-361-contagem-exata-smith-preenchimento-meridiano-2026-12-15.md) — conclui que o enlace geodésico singular tem exatamente uma componente.
 
 - [Etapa 362 — O eixo singular é um nó trivial: conjectura de Smith](diario_de_pesquisa/etapa-362-eixo-unknot-conjectura-smith-2026-12-15.md) — o círculo fixo é um unknot em (S^3).
+
+- [Etapa 363 — Nó quociente trivial e número de ligação três](diario_de_pesquisa/etapa-363-no-quociente-e-ligacao-tres-2026-12-15.md) — o nó projetado é um unknot e liga-se ao eixo com número absoluto 3.

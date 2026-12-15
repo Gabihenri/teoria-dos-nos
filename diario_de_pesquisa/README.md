@@ -500,3 +500,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa 249 — Contagem espacial dos rótulos triangulares na Figura 2.3(b) — 15/12/2026](etapa-249-contagem-espacial-rotulos-triangulares-figura-23b-2026-12-15.md) — 24 triângulos, três ocorrências de cada rótulo Δᵢʲ; identificação dos índices locais e ciclos periféricos segue pendente.
 
 - [Etapa 250 — Auditoria da disposição espacial da Figura 2.3(b) — 15/12/2026](etapa-250-auditoria-disposicao-espacial-figura-23b-2026-12-15.md) — separa dados visuais, mapas de face da Tabela 2.2 e dados ainda não reconstruídos: cantos, lados orientados e índices locais.
+
+- [Etapa 251 — Tabela combinatória explícita dos 24 triângulos da cúspide da strand — 15/12/2026](etapa-251-tabela-combinatoria-24-triangulos-strand-2026-12-15.md) — fornece tabela (t,v) com os três cantos em classes C₀,…,C₇; correspondência com rótulos geométricos e edge-paths ainda pendentes.

@@ -1,5 +1,6 @@
 # Diário de pesquisa
 
+- [Etapa 478 — perfis de representantes canônicos de conjugadores](etapa-478-perfis-conjugadores-canonicos-2026-12-15.md) — compara representantes shortlex por elemento de trança e todos os seus cortes cíclicos; CI em execução.\n
 - [Etapa 477 — deduplicação exata pela ação fiel de Artin](etapa-477-artin-action-deduplicacao-2026-12-15.md) — identifica palavras equivalentes como elementos de trança; 69,84% das palavras testadas para quatro fios são duplicatas; CI aprovada (run 49547299788).\n- [Etapa 476 — conjugação até comprimento quatro e corte cíclico](etapa-476-conjugacao-comprimento-quatro-2026-12-16.md) — 36.700 apresentações/cortes avaliados para quatro fios; o conjugador identidade continua ótimo; CI aprovada (run 49546602900).
 - [Etapa 475 — conjugação até comprimento três e corte cíclico](diario_de_pesquisa/etapa-475-conjugacao-comprimento-tres-2026-12-16.md) — amplia a busca conjunta de conjugadores curtos e rotações da palavra.
 - [Etapa 474 — otimização conjunta por conjugação e corte cíclico](diario_de_pesquisa/etapa-474-otimizacao-conjugacao-corte-ciclico-2026-12-16.md) — busca conjunta em conjugadores curtos e rotações, com verificação exata do colchete.

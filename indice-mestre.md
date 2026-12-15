@@ -706,3 +706,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 - [Etapa 396 — conjugadores dos relatores sob a ação cíclica](diario_de_pesquisa/etapa-396-conjugadores-relatores-acao-ciclica-2026-12-15.md) — a permutação literal σ leva R₁→R₂→R₃→R₁ exatamente na apresentação de Wirtinger; para os relatores candidatos rᵢ, não há conjugação individual correspondente. A ação candidata natural é γ (Artin), não σ.
 
 - [Etapa 397 — comparação marcada das ações e do sistema periférico](diario_de_pesquisa/etapa-397-comparacao-acoes-marcadas-periferia-2026-12-15.md) — sob a identificação provisória xᵢ↔mᵢ, γ e σ induzem a mesma permutação das classes de conjugação dos meridianos; γ fixa x₁x₂x₃ e σ o preserva até conjugação. O isomorfismo marcado entre as apresentações continua por demonstrar.
+
+- [Etapa 398 — ponte entre fecho da trança e Wirtinger](diario_de_pesquisa/etapa-398-ponte-fecho-tranca-wirtinger-2026-12-15.md) — sob xᵢ↦mᵢ, nenhum rᵢ é conjugado individualmente a Rⱼ ou Rⱼ⁻¹; isso não decide pertença aos fechos normais. Falta uma transformação de Nielsen/Tietze entre a apresentação candidata e a apresentação semissimplicial reduzida da Etapa 329.

@@ -139,5 +139,5 @@ def main():
  "limitations":"This is a finite vector-space syzygy calculation in the degree-3-through-5 truncation over Q, not a presentation of the full noncommutative syzygy module over the free associative algebra. It does not establish integral group-ring identities, equality or inequality of normal closures, or group non-isomorphism."}
  if OUT.exists():assert json.loads(OUT.read_text())==result,"certificate mismatch"
  OUT.write_text(json.dumps(result,indent=2,sort_keys=True)+"\n")
- print(json.dumps({k:v for k,v in result.items() if k!="cross_syzygy_basis"},indent=2,sort_keys=True))
+ print(json.dumps(result,indent=2,sort_keys=True))
 if __name__=="__main__":main()

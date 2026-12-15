@@ -806,3 +806,50 @@ Logo, cinco cortes atingem o teto Catalan (C_5=42), e o máximo cíclico é 42 t
 - Certificado: `certificados/borromean_stage494_markov_stabilization_bracket_width.json`
 
 O script é independente dos módulos de DP anteriores e implementa diretamente a propagação de partições, os pesos Laurent, os laços fechados e o fecho Markov.
+
+
+## 29. Stage495 — auditoria crítica: os fechos Stage470 não são os anéis de Borromeu
+
+Antes de continuar a busca por desestabilização, foi feita uma checagem topológica elementar que deveria ter precedido as otimizações: contar os componentes do fecho de cada palavra por meio dos ciclos da permutação de fios.
+
+Para uma trança em (B_n), o número de componentes do fecho padrão é exatamente o número de ciclos da permutação subjacente. O sinal dos geradores não interfere nessa permutação.
+
+### Resultado
+
+| Testemunha Stage470 | Fios | Cruzamentos | Ciclos da permutação | Componentes do fecho |
+|---|---:|---:|---|---:|
+| n=2 | 2 | 32 | (0)(1) | 2 |
+| n=3 | 3 | 24 | (0 1 2) | 1 |
+| n=4 | 4 | 16 | (0 2 3)(1) | 2 |
+
+Os anéis de Borromeu têm três componentes. Portanto, **nenhuma das três palavras Stage470 pode representar os anéis de Borromeu**. Em particular, a palavra de quatro fios usada nos Stages 492–494 fecha em duas componentes; suas estabilizações de Markov continuam fechando em duas componentes.
+
+Como comparação, foi incluída a palavra de três fios
+[
+(\sigma_1\sigma_2^{-1})^3,
+]
+cuja permutação é a identidade e cujo fecho tem três componentes. Isso é somente uma candidata de comparação nesta auditoria; a contagem de componentes, sozinha, não prova que seu tipo de enlace seja Borromeano.
+
+### Correção de escopo
+
+Os resultados algébricos e computacionais anteriores não são descartados:
+- os cálculos exatos de colchete da palavra Stage470 continuam válidos para o fecho de dois componentes que ela realmente define;
+- as relações de Markov e a variação de largura 14 para 42 continuam válidas para essa classe de fecho;
+- os teoremas Catalan/Temperley–Lieb sobre quatro e cinco fios continuam válidos como resultados do DP.
+
+Mas esses resultados **não podem ser apresentados como resultados sobre os anéis de Borromeu**. A atribuição do nome “Borromean” à testemunha Stage470 foi um erro de identificação que esta auditoria detectou e corrige.
+
+### Próximo protocolo obrigatório
+
+Antes de retomar a otimização do enlace-alvo:
+1. fixar uma trança candidata cujo fecho tenha três componentes;
+2. conferir os números de enlace par a par (todos nulos para os anéis de Borromeu);
+3. calcular um invariante capaz de distinguir o enlace de outros enlaces de três componentes com linking numbers nulos;
+4. só então iniciar os perfis de largura e as buscas de Markov.
+
+### Artefatos
+
+- Script: `scripts/borromean_stage495_closure_component_audit.py`
+- Certificado: `certificados/borromean_stage495_closure_component_audit.json`
+
+Esta auditoria é deliberadamente conservadora: estabelece o número de componentes, não identifica por si só o tipo completo dos fechos.

@@ -130,11 +130,12 @@ def main():
         raise AssertionError("MILP candidate is not integral within tolerance.")
     # Exact projected boundary verification using Python integer arithmetic.
     projected = [0] * m
+    A_csc = A.tocsc()
     for j, coefficient in enumerate(rounded):
         if coefficient:
-            start, end = A.indptr[j], A.indptr[j+1]
+            start, end = A_csc.indptr[j], A_csc.indptr[j+1]
             for k in range(start, end):
-                projected[int(A.indices[k])] += int(A.data[k]) * int(coefficient)
+                projected[int(A_csc.indices[k])] += int(A_csc.data[k]) * int(coefficient)
     target = [int(value) for value in c]
     assert projected == target, "Candidate fails exact projected equation A*x=c."
 

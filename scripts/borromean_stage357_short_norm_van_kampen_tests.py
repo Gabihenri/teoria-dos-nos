@@ -1,5 +1,8 @@
 #!/usr/bin/env python3
-"""Stage 357: Van Kampen tests for all short A5 preimage norms."""
+"""Stage 357: Van Kampen tests for all short A5 preimage norms.
+
+The focused workflow validates this stage independently of the full suite.
+"""
 import json
 from pathlib import Path
 

@@ -340,3 +340,6 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 
 
 - [Etapa 199 — Completamento associativo filtrado em peso cinco — 14/12/2026](diario_de_pesquisa/etapa-199-completamento-associativo-filtrado-peso-cinco-borromeanos-2026-12-14.md) — inclui todos os 102 multiplicadores bilaterais até peso cinco; a interseção com a álgebra de Lie tem dimensão 18 e coincide com o módulo candidato.
+
+
+- [Etapa 200 — Ponte de Quillen e classificação integral de G₅/G₆](diario_de_pesquisa/etapa-200-ponte-quillen-classificacao-integral-g5-g6-borromeanos-2026-12-14.md) — identifica o cálculo bilateral de Magnus com o graduado racional e, usando a rede primitiva, conclui G₅/G₆ ≅ Z³⁰.

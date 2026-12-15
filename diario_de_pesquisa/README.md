@@ -388,3 +388,6 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 
 
 - [Etapa 199 — Completamento associativo filtrado em peso cinco — 14/12/2026](etapa-199-completamento-associativo-filtrado-peso-cinco-borromeanos-2026-12-14.md) — completamento linear exato do ideal bilateral de Magnus até grau cinco.
+
+
+- [Etapa 200 — Ponte de Quillen e classificação integral de G₅/G₆ — 14/12/2026](etapa-200-ponte-quillen-classificacao-integral-g5-g6-borromeanos-2026-12-14.md) — prova o posto racional 30 e exclui torção na quinta camada.

@@ -1,0 +1,24 @@
+name: Unknot Stage 512
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/unknot_stage512.py"
+      - "diagramas/unknot-reidemeister-I.svg"
+      - ".github/workflows/unknot-stage512.yml"
+      - "diario_de_pesquisa/etapa-512-no-trivial-2026-12-15.md"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify unknot base cases
+        run: python scripts/unknot_stage512.py

@@ -1,0 +1,24 @@
+name: Borromean Stage 444 Peripheral Conjugacy Extension
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage444_peripheral_conjugacy_extension.py"
+      - "certificados/borromean_stage439_wirtinger_peripheral_reduction.json"
+      - "certificados/borromean_stage330_cyclic_peripheral_markings.json"
+      - "certificados/borromean_stage329_explicit_wirtinger_isomorphism.json"
+      - ".github/workflows/borromean-stage444.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify-stage444:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Extend peripheral conjugacy search
+        run: python scripts/borromean_stage444_peripheral_conjugacy_extension.py

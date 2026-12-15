@@ -472,3 +472,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa 235 — Reconciliação das marcações meridianas algébricas e geométricas — 15/12/2026](etapa-235-reconciliacao-marcacoes-perifericas-2026-12-15.md) — reconcilia as Etapas 185, 191 e 227 com a triangulação de cúspides; registra que o elo pendente é a comparação geométrica/cochain.
 
 - [Etapa 236 — Identificação combinatória das três cúspides — 15/12/2026](etapa-236-identificacao-combinatoria-cuspides-2026-12-15.md) — explicita as três classes de vértices ideais e amplia o script de auditoria; a execução da modificação ainda não foi confirmada.
+
+- [Etapa 237 — Auditoria da marcação periférica na cúspide da strand — 15/12/2026](etapa-237-auditoria-marcacao-periferica-strand-2026-12-15.md) — marcação topológica confirmada, mas caminhos de arestas ainda não listados; próxima tarefa é mapear os rótulos geométricos aos vértices locais.

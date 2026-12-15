@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Stage 301: verify the D8 presentation directly on cusp cells and chains."""
+"""Stage 301: verify the D8 presentation directly on cusp cells and chains (CI-instrumented)."""
 import json
 from pathlib import Path
 

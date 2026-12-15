@@ -460,3 +460,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa 229 — Truncamento ideal e as três superfícies de cúspide — 15/12/2026](etapa-229-truncamento-cuspides-toros-borromeanos-2026-12-15.md) — constrói e audita as três superfícies de fronteira toroidais da triangulação ideal.
 
 - [Etapa 230 — Núcleo compacto: truncamento tridimensional da triangulação ideal — 15/12/2026](etapa-230-nucleo-compacto-truncamento-tridimensional-2026-12-15.md) — descreve o truncamento dos oito tetraedros ideais e audita a decomposição celular do núcleo compacto.
+
+- [Etapa 231 — Auditoria das incidências e obstrução à subdivisão simplicial ingênua — 15/12/2026](etapa-231-auditoria-incidencias-obstrucao-subdivisao-2026-12-15.md) — detecta laços e incidências repetidas no quociente truncado; documenta por que a subdivisão baricêntrica ingênua não pode ser aplicada às órbitas globais.

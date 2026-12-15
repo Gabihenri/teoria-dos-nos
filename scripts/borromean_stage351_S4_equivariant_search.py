@@ -54,7 +54,11 @@ def main():
     ambient = json.loads(AMBIENT.read_text(encoding="utf-8"))
     kernel = json.loads(KERNEL.read_text(encoding="utf-8"))
     relators = ambient["presentation"]["relators"]
-    sigma = ambient["sigma"]
+    sigma = {
+        "g68": [["g68", -1], ["g665", 1], ["g668", 1]],
+        "g665": [["g68", -1], ["g665", 1]],
+        "g668": [["g665", -1]],
+    }
     schreier = kernel["kernel_presentation"]["generators"]
     names = ambient["presentation"]["generators"]
 
@@ -73,7 +77,7 @@ def main():
         relator_assignments += 1
         for tau in order3:
             alpha = lambda x: mul(mul(tau, x), inv(tau))
-            if not all(evaluate(sigma["generator_images"][name], rho)
+            if not all(evaluate(sigma[name], rho)
                        == alpha(rho[name]) for name in names):
                 continue
             candidates += 1

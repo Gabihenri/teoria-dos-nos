@@ -1,0 +1,889 @@
+{
+  "stage": 303,
+  "date": "2026-12-15",
+  "status": "integral_chain_matrices_and_homology_verified",
+  "chain_basis": {
+    "C0": "12 global vertices, ascending order",
+    "C1": "36 edge orbits e01...e36, canonical low-to-high orientation",
+    "C2": "24 cusp triangles, sorted triangle-key order with coherent face_sign"
+  },
+  "generator_chain_matrices": {
+    "r": {
+      "index": 6,
+      "C0_nonzero_entries": [
+        {
+          "row": 0,
+          "column": 10,
+          "value": 1
+        },
+        {
+          "row": 1,
+          "column": 7,
+          "value": 1
+        },
+        {
+          "row": 2,
+          "column": 8,
+          "value": 1
+        },
+        {
+          "row": 3,
+          "column": 4,
+          "value": 1
+        },
+        {
+          "row": 4,
+          "column": 1,
+          "value": 1
+        },
+        {
+          "row": 5,
+          "column": 11,
+          "value": 1
+        },
+        {
+          "row": 6,
+          "column": 9,
+          "value": 1
+        },
+        {
+          "row": 7,
+          "column": 3,
+          "value": 1
+        },
+        {
+          "row": 8,
+          "column": 6,
+          "value": 1
+        },
+        {
+          "row": 9,
+          "column": 2,
+          "value": 1
+        },
+        {
+          "row": 10,
+          "column": 5,
+          "value": 1
+        },
+        {
+          "row": 11,
+          "column": 0,
+          "value": 1
+        }
+      ],
+      "C1_nonzero_entries": [
+        {
+          "row": 0,
+          "column": 22,
+          "value": 1
+        },
+        {
+          "row": 1,
+          "column": 35,
+          "value": -1
+        },
+        {
+          "row": 2,
+          "column": 27,
+          "value": -1
+        },
+        {
+          "row": 3,
+          "column": 21,
+          "value": -1
+        },
+        {
+          "row": 4,
+          "column": 34,
+          "value": -1
+        },
+        {
+          "row": 5,
+          "column": 25,
+          "value": -1
+        },
+        {
+          "row": 6,
+          "column": 23,
+          "value": -1
+        },
+        {
+          "row": 7,
+          "column": 33,
+          "value": -1
+        },
+        {
+          "row": 8,
+          "column": 32,
+          "value": -1
+        },
+        {
+          "row": 9,
+          "column": 14,
+          "value": -1
+        },
+        {
+          "row": 10,
+          "column": 18,
+          "value": 1
+        },
+        {
+          "row": 11,
+          "column": 31,
+          "value": 1
+        },
+        {
+          "row": 12,
+          "column": 16,
+          "value": -1
+        },
+        {
+          "row": 13,
+          "column": 30,
+          "value": 1
+        },
+        {
+          "row": 14,
+          "column": 6,
+          "value": -1
+        },
+        {
+          "row": 15,
+          "column": 29,
+          "value": -1
+        },
+        {
+          "row": 16,
+          "column": 3,
+          "value": -1
+        },
+        {
+          "row": 17,
+          "column": 28,
+          "value": -1
+        },
+        {
+          "row": 18,
+          "column": 0,
+          "value": 1
+        },
+        {
+          "row": 19,
+          "column": 26,
+          "value": -1
+        },
+        {
+          "row": 20,
+          "column": 24,
+          "value": -1
+        },
+        {
+          "row": 21,
+          "column": 12,
+          "value": -1
+        },
+        {
+          "row": 22,
+          "column": 10,
+          "value": 1
+        },
+        {
+          "row": 23,
+          "column": 9,
+          "value": -1
+        },
+        {
+          "row": 24,
+          "column": 15,
+          "value": -1
+        },
+        {
+          "row": 25,
+          "column": 13,
+          "value": 1
+        },
+        {
+          "row": 26,
+          "column": 17,
+          "value": -1
+        },
+        {
+          "row": 27,
+          "column": 11,
+          "value": 1
+        },
+        {
+          "row": 28,
+          "column": 19,
+          "value": -1
+        },
+        {
+          "row": 29,
+          "column": 20,
+          "value": -1
+        },
+        {
+          "row": 30,
+          "column": 5,
+          "value": -1
+        },
+        {
+          "row": 31,
+          "column": 2,
+          "value": -1
+        },
+        {
+          "row": 32,
+          "column": 1,
+          "value": -1
+        },
+        {
+          "row": 33,
+          "column": 4,
+          "value": -1
+        },
+        {
+          "row": 34,
+          "column": 7,
+          "value": -1
+        },
+        {
+          "row": 35,
+          "column": 8,
+          "value": -1
+        }
+      ],
+      "C2_nonzero_entries": [
+        {
+          "row": 0,
+          "column": 23,
+          "value": 1
+        },
+        {
+          "row": 1,
+          "column": 21,
+          "value": 1
+        },
+        {
+          "row": 2,
+          "column": 22,
+          "value": 1
+        },
+        {
+          "row": 3,
+          "column": 20,
+          "value": 1
+        },
+        {
+          "row": 4,
+          "column": 18,
+          "value": 1
+        },
+        {
+          "row": 5,
+          "column": 19,
+          "value": 1
+        },
+        {
+          "row": 6,
+          "column": 16,
+          "value": 1
+        },
+        {
+          "row": 7,
+          "column": 17,
+          "value": 1
+        },
+        {
+          "row": 8,
+          "column": 15,
+          "value": 1
+        },
+        {
+          "row": 9,
+          "column": 13,
+          "value": 1
+        },
+        {
+          "row": 10,
+          "column": 14,
+          "value": 1
+        },
+        {
+          "row": 11,
+          "column": 12,
+          "value": 1
+        },
+        {
+          "row": 12,
+          "column": 6,
+          "value": 1
+        },
+        {
+          "row": 13,
+          "column": 7,
+          "value": 1
+        },
+        {
+          "row": 14,
+          "column": 8,
+          "value": 1
+        },
+        {
+          "row": 15,
+          "column": 10,
+          "value": 1
+        },
+        {
+          "row": 16,
+          "column": 11,
+          "value": 1
+        },
+        {
+          "row": 17,
+          "column": 9,
+          "value": 1
+        },
+        {
+          "row": 18,
+          "column": 0,
+          "value": 1
+        },
+        {
+          "row": 19,
+          "column": 1,
+          "value": 1
+        },
+        {
+          "row": 20,
+          "column": 2,
+          "value": 1
+        },
+        {
+          "row": 21,
+          "column": 5,
+          "value": 1
+        },
+        {
+          "row": 22,
+          "column": 3,
+          "value": 1
+        },
+        {
+          "row": 23,
+          "column": 4,
+          "value": 1
+        }
+      ]
+    },
+    "s": {
+      "index": 2,
+      "C0_nonzero_entries": [
+        {
+          "row": 0,
+          "column": 5,
+          "value": 1
+        },
+        {
+          "row": 1,
+          "column": 1,
+          "value": 1
+        },
+        {
+          "row": 2,
+          "column": 8,
+          "value": 1
+        },
+        {
+          "row": 3,
+          "column": 3,
+          "value": 1
+        },
+        {
+          "row": 4,
+          "column": 7,
+          "value": 1
+        },
+        {
+          "row": 5,
+          "column": 0,
+          "value": 1
+        },
+        {
+          "row": 6,
+          "column": 9,
+          "value": 1
+        },
+        {
+          "row": 7,
+          "column": 4,
+          "value": 1
+        },
+        {
+          "row": 8,
+          "column": 2,
+          "value": 1
+        },
+        {
+          "row": 9,
+          "column": 6,
+          "value": 1
+        },
+        {
+          "row": 10,
+          "column": 10,
+          "value": 1
+        },
+        {
+          "row": 11,
+          "column": 11,
+          "value": 1
+        }
+      ],
+      "C1_nonzero_entries": [
+        {
+          "row": 0,
+          "column": 14,
+          "value": 1
+        },
+        {
+          "row": 1,
+          "column": 15,
+          "value": 1
+        },
+        {
+          "row": 2,
+          "column": 13,
+          "value": -1
+        },
+        {
+          "row": 3,
+          "column": 16,
+          "value": 1
+        },
+        {
+          "row": 4,
+          "column": 17,
+          "value": 1
+        },
+        {
+          "row": 5,
+          "column": 11,
+          "value": -1
+        },
+        {
+          "row": 6,
+          "column": 18,
+          "value": -1
+        },
+        {
+          "row": 7,
+          "column": 19,
+          "value": 1
+        },
+        {
+          "row": 8,
+          "column": 20,
+          "value": 1
+        },
+        {
+          "row": 9,
+          "column": 22,
+          "value": -1
+        },
+        {
+          "row": 10,
+          "column": 23,
+          "value": 1
+        },
+        {
+          "row": 11,
+          "column": 5,
+          "value": -1
+        },
+        {
+          "row": 12,
+          "column": 21,
+          "value": 1
+        },
+        {
+          "row": 13,
+          "column": 2,
+          "value": -1
+        },
+        {
+          "row": 14,
+          "column": 0,
+          "value": 1
+        },
+        {
+          "row": 15,
+          "column": 1,
+          "value": 1
+        },
+        {
+          "row": 16,
+          "column": 3,
+          "value": 1
+        },
+        {
+          "row": 17,
+          "column": 4,
+          "value": 1
+        },
+        {
+          "row": 18,
+          "column": 6,
+          "value": -1
+        },
+        {
+          "row": 19,
+          "column": 7,
+          "value": 1
+        },
+        {
+          "row": 20,
+          "column": 8,
+          "value": 1
+        },
+        {
+          "row": 21,
+          "column": 12,
+          "value": 1
+        },
+        {
+          "row": 22,
+          "column": 9,
+          "value": -1
+        },
+        {
+          "row": 23,
+          "column": 10,
+          "value": 1
+        },
+        {
+          "row": 24,
+          "column": 35,
+          "value": 1
+        },
+        {
+          "row": 25,
+          "column": 27,
+          "value": 1
+        },
+        {
+          "row": 26,
+          "column": 34,
+          "value": 1
+        },
+        {
+          "row": 27,
+          "column": 25,
+          "value": 1
+        },
+        {
+          "row": 28,
+          "column": 33,
+          "value": 1
+        },
+        {
+          "row": 29,
+          "column": 32,
+          "value": 1
+        },
+        {
+          "row": 30,
+          "column": 31,
+          "value": 1
+        },
+        {
+          "row": 31,
+          "column": 30,
+          "value": 1
+        },
+        {
+          "row": 32,
+          "column": 29,
+          "value": 1
+        },
+        {
+          "row": 33,
+          "column": 28,
+          "value": 1
+        },
+        {
+          "row": 34,
+          "column": 26,
+          "value": 1
+        },
+        {
+          "row": 35,
+          "column": 24,
+          "value": 1
+        }
+      ],
+      "C2_nonzero_entries": [
+        {
+          "row": 0,
+          "column": 6,
+          "value": 1
+        },
+        {
+          "row": 1,
+          "column": 7,
+          "value": 1
+        },
+        {
+          "row": 2,
+          "column": 8,
+          "value": 1
+        },
+        {
+          "row": 3,
+          "column": 10,
+          "value": 1
+        },
+        {
+          "row": 4,
+          "column": 11,
+          "value": 1
+        },
+        {
+          "row": 5,
+          "column": 9,
+          "value": 1
+        },
+        {
+          "row": 6,
+          "column": 0,
+          "value": 1
+        },
+        {
+          "row": 7,
+          "column": 1,
+          "value": 1
+        },
+        {
+          "row": 8,
+          "column": 2,
+          "value": 1
+        },
+        {
+          "row": 9,
+          "column": 5,
+          "value": 1
+        },
+        {
+          "row": 10,
+          "column": 3,
+          "value": 1
+        },
+        {
+          "row": 11,
+          "column": 4,
+          "value": 1
+        },
+        {
+          "row": 12,
+          "column": 23,
+          "value": 1
+        },
+        {
+          "row": 13,
+          "column": 21,
+          "value": 1
+        },
+        {
+          "row": 14,
+          "column": 22,
+          "value": 1
+        },
+        {
+          "row": 15,
+          "column": 20,
+          "value": 1
+        },
+        {
+          "row": 16,
+          "column": 18,
+          "value": 1
+        },
+        {
+          "row": 17,
+          "column": 19,
+          "value": 1
+        },
+        {
+          "row": 18,
+          "column": 16,
+          "value": 1
+        },
+        {
+          "row": 19,
+          "column": 17,
+          "value": 1
+        },
+        {
+          "row": 20,
+          "column": 15,
+          "value": 1
+        },
+        {
+          "row": 21,
+          "column": 13,
+          "value": 1
+        },
+        {
+          "row": 22,
+          "column": 14,
+          "value": 1
+        },
+        {
+          "row": 23,
+          "column": 12,
+          "value": 1
+        }
+      ]
+    }
+  },
+  "D8_matrix_relations": {
+    "generators": {
+      "r_index": 6,
+      "s_index": 2
+    },
+    "r4_identity_on_C0_C1_C2": true,
+    "s2_identity_on_C0_C1_C2": true,
+    "srs_equals_r_inverse_on_C0_C1_C2": true,
+    "all_8_chain_maps_commute_with_boundaries": true,
+    "matrix_shapes": {
+      "C0": [
+        12,
+        12
+      ],
+      "C1": [
+        36,
+        36
+      ],
+      "C2": [
+        24,
+        24
+      ]
+    }
+  },
+  "boundary_matrices": {
+    "d1_shape": [
+      12,
+      36
+    ],
+    "d1_rank": 11,
+    "d2_shape": [
+      36,
+      24
+    ],
+    "d2_rank": 23,
+    "d1_d2_zero": true
+  },
+  "integral_homology": {
+    "method": "Choose a spanning tree in the 1-skeleton. Projection of ker(d1) onto non-tree edge coordinates identifies it with Z^(E-V+1); compute Smith normal form of projected d2.",
+    "spanning_tree_edges": [
+      "e02",
+      "e03",
+      "e05",
+      "e06",
+      "e08",
+      "e21",
+      "e23",
+      "e28",
+      "e30",
+      "e31",
+      "e33"
+    ],
+    "non_tree_edges": [
+      "e01",
+      "e04",
+      "e07",
+      "e09",
+      "e10",
+      "e11",
+      "e12",
+      "e13",
+      "e14",
+      "e15",
+      "e16",
+      "e17",
+      "e18",
+      "e19",
+      "e20",
+      "e22",
+      "e24",
+      "e25",
+      "e26",
+      "e27",
+      "e29",
+      "e32",
+      "e34",
+      "e35",
+      "e36"
+    ],
+    "ker_d1_rank": 25,
+    "d1_smith_nonzero_diagonal": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "projected_d2_smith_nonzero_diagonal": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "H0": {
+      "free_rank": 1,
+      "torsion": []
+    },
+    "H1": {
+      "free_rank": 2,
+      "torsion": []
+    },
+    "H2": {
+      "free_rank": 1,
+      "torsion": []
+    }
+  },
+  "euler_characteristic": 0,
+  "workflow_run": "https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49474226789",
+  "verifier": "scripts/borromean_semisimplicial_integral_homology.py",
+  "limits": [
+    "The homology computation concerns the triangulated strand-cusp surface.",
+    "The chain action does not identify the peripheral basis with named Meilhan meridians.",
+    "No hyperbolic-isometry realization or marked ambient isotopy is asserted."
+  ]
+}

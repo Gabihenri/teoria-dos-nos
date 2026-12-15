@@ -40,7 +40,7 @@ def induced_flag_action(mapping):
             for vertex in endpoints:
                 flags.append((vertex,edge,triangle))
     flags=sorted(set(flags))
-    assert len(flags)==72
+    assert len(flags)==144
 
     action={}
     for vertex,edge,triangle in flags:
@@ -81,7 +81,7 @@ def main():
             assert current_flags==flags
         actions.append(action)
 
-    # Verify the group relation on all 72 barycentric 2-simplices (flags).
+    # Verify the group relation on all 144 barycentric 2-simplices (flags).
     srs=compose_maps(actions[s],compose_maps(actions[r],actions[s]))
     assert srs==actions[rinv]
     assert compose_maps(actions[r],actions[rinv])=={x:x for x in flags}
@@ -89,7 +89,7 @@ def main():
 
     profiles={str(i):cycle_lengths(actions[i]) for i in (r,rinv)}
     assert profiles[str(r)]==profiles[str(rinv)]
-    assert len(profiles[str(r)])==18 and set(profiles[str(r)])=={4}
+    assert len(profiles[str(r)])==36 and set(profiles[str(r)])=={4}
 
     # The conjugating reflection itself is explicit on the flag set.
     # Thus r and r^{-1} are conjugate as permutations of the barycentric
@@ -128,9 +128,9 @@ def main():
       "r_and_inverse":{
         "r_flag_cycle_lengths":profiles[str(r)],
         "r_inverse_flag_cycle_lengths":profiles[str(rinv)],
-        "both_have_18_cycles_of_length_4":True,
+        "both_have_36_cycles_of_length_4":True,
         "conjugating_reflection_index":s,
-        "conjugacy_verified_on_all_72_flags":True,
+        "conjugacy_verified_on_all_144_flags":True,
         "permutation_equality_srs_equals_r_inverse":True
       },
       "interpretation":{
@@ -155,11 +155,11 @@ def main():
     Path("certificados").mkdir(exist_ok=True)
     Path("certificados/borromean_semisimplicial_barycentric_flags_stage306.json").write_text(
         json.dumps(payload,indent=2)+"\\n",encoding="utf-8")
-    print("Barycentric subdivision cells: V=72, E=216, F=72")
+    print("Barycentric subdivision cells: V=72, E=216, F=144")
     print("Flag count:",len(flags))
     print("r flag cycle lengths:",profiles[str(r)])
     print("r^-1 flag cycle lengths:",profiles[str(rinv)])
-    print("s r s = r^-1 on all 72 flags: PASS")
+    print("s r s = r^-1 on all 144 flags: PASS")
     print("r and r^-1 are conjugate in D8: PASS")
     print("Stage 306 barycentric flag action: PASS")
 

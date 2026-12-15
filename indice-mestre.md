@@ -10,6 +10,7 @@
 
 ## Seções do repositório
 
+- [Etapa 500 — planejamento de capacidade dos 64 shards](diario_de_pesquisa/etapa-500-plano-capacidade-shards-2026-12-15.md) — partição dos 469 representantes, orçamento estimado e piloto proposto para os shards 2–5.
 - [Etapa 499 — reconciliação das auditorias independentes dos shards 0 e 1](diario_de_pesquisa/etapa-499-reconciliacao-shards-independentes-2026-12-15.md) — corrige a discrepância Stage 487 e preserva certificado integral Stage 488; reexecução CI em andamento.
 
 - [Etapa 498 — síntese da trilha experimental 487–494](diario_de_pesquisa/etapa-498-sintese-trilha-experimental-2026-12-15.md) — consolida evidências e limites da trilha; não declara auditoria 64/64 e mantém pendência de contagem da Stage 487; CI aprovada (run 49595680338).

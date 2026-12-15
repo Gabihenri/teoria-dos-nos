@@ -149,6 +149,20 @@ def main():
         subset = step(subset, generator, table)
         stabilized_counts.append(len(subset))
     assert stabilized_counts[-1] == 28
+    stabilized_cyclic_peaks = []
+    stabilized_cyclic_layer_counts = []
+    for cut in range(len(stabilized_word)):
+        rotated = stabilized_word[cut:] + stabilized_word[:cut]
+        counts = [1]
+        subset = frozenset({initial})
+        for generator in rotated:
+            subset = step(subset, generator, table)
+            counts.append(len(subset))
+        stabilized_cyclic_layer_counts.append(counts)
+        stabilized_cyclic_peaks.append(max(counts))
+    cyclic_peak_histogram = Counter(stabilized_cyclic_peaks)
+    assert cyclic_peak_histogram == Counter({28: 7, 37: 3, 41: 2, 42: 5})
+    assert max(stabilized_cyclic_peaks) == 42
 
     payload = {
         "stage": 493,
@@ -170,15 +184,19 @@ def main():
             "positive_stabilization_appended_generator": N - 1,
             "five_strand_word_length": len(stabilized_word),
             "live_pairing_counts_after_each_crossing": stabilized_counts,
-            "final_live_pairings": stabilized_counts[-1],
+            "final_live_pairings_in_written_representative": stabilized_counts[-1],
+            "written_representative_layer_counts": stabilized_counts,
+            "cyclic_cut_peak_histogram": {str(k): v for k, v in sorted(cyclic_peak_histogram.items())},
+            "cyclic_cut_peak_by_cut_index_0_based": stabilized_cyclic_peaks,
+            "maximum_over_all_17_cyclic_cuts": max(stabilized_cyclic_peaks),
             "five_strand_ceiling": state_count,
-            "interpretation": "This one positive stabilization raises the connectivity peak from 14 to 28, but does not saturate all 42 five-strand states."
+            "interpretation": "The written beta sigma_4 representative ends at 28 live states, but the maximum across its 17 cyclic cuts is 42; five cyclic cuts saturate the full five-strand Catalan state space."
         },
         "conclusion": [
             "The five-strand planar bracket frontier has exactly C_5=42 noncrossing pairing states.",
             "At least 10 generator letters are necessary to reach all 42 connectivity states from the vertical identity state.",
             "The lower bound is sharp: exactly 768 generator-index sequences of length 10 reach all 42 states.",
-            "For the tested positive Markov stabilization of the four-strand witness, the five-strand connectivity peak is 28, not 42."
+            "For the written positive Markov stabilization beta sigma_4, the final layer has 28 live states, while five of its 17 cyclic cuts reach all 42 five-strand states."
         ],
         "scope_limitations": [
             "The minimality theorem concerns connectivity reachability, not nonzero Laurent coefficients for all sign assignments.",

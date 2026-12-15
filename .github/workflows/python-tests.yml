@@ -69,3 +69,4 @@ jobs:
           python scripts/borromean_semisimplicial_basepoint_local_enrichment.py
           python scripts/borromean_semisimplicial_basepoint_link_cycle.py
           python scripts/borromean_semisimplicial_based_peripheral_paths.py
+          python scripts/borromean_semisimplicial_whisker_conjugation.py

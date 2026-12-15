@@ -1,3 +1,4 @@
+- [Etapa 480 — vizinhança de reescritas locais de tranças](etapa-480-reescritas-locais-trancas-2026-12-15.md) — compara representantes shortlex com comutações distantes, relações de Yang–Baxter e inserções de pares inversos; CI em fila.
 # Diário de pesquisa
 
 - [Etapa 479 — comparação de grafias alternativas por elemento de trança](etapa-479-grafias-alternativas-por-elemento-2026-12-15.md) — 48.576 cortes avaliados; nenhuma grafia alternativa melhorou o perfil DP sobre shortlex na bola de comprimento quatro; CI aprovada (run 49548049206).\n

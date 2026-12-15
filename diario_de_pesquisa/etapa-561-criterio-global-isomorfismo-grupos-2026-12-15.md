@@ -178,4 +178,4 @@ Etapa 562: iniciar a trilha visual e combinatória dos diagramas, formalizando d
 
 ## Homologação
 
-Pendente da CI da Etapa 561.
+CI aprovada: execução `49626796366`, job `verify` concluído com `success`. O verificador auditou 320.000 pares de parâmetros, 5.397 casos com dois sinais primitivos e 118.628 inclinações primitivas enumeradas. Foram confirmados o exemplo esférico positivo, os exemplos euclidiano e hiperbólico negativos e as três fronteiras excepcionais. A primeira execução detectou uma hipótese excessiva no próprio verificador (que excluía casos esféricos com dois sinais); a condição foi corrigida para refletir a ação de unidades do núcleo finito, e a execução subsequente passou.

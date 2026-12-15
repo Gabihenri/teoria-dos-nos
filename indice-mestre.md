@@ -10,6 +10,7 @@
 
 ## Seções do repositório
 
+- [Etapa 501 — lote piloto dos shards 2–5](diario_de_pesquisa/etapa-501-lote-piloto-shards-2-5-2026-12-15.md) — expansão piloto da auditoria computacional, com validação de hash e certificado por shard.
 - [Etapa 500 — planejamento de capacidade dos 64 shards](diario_de_pesquisa/etapa-500-plano-capacidade-shards-2026-12-15.md) — partição dos 469 representantes, orçamento estimado e piloto proposto para os shards 2–5.
 - [Etapa 499 — reconciliação das auditorias independentes dos shards 0 e 1](diario_de_pesquisa/etapa-499-reconciliacao-shards-independentes-2026-12-15.md) — corrige a discrepância Stage 487 e preserva certificado integral Stage 488; reexecução CI em andamento.
 

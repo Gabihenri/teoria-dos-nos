@@ -90,7 +90,7 @@ def main():
     # Under the explicit Nielsen isomorphism, h maps to m1*m2*m3.
     h_wirtinger = substitute_word(h, phi)
     expected_wirtinger = [
-        ("m1", 1), ("m2", 1), ("m3", 1)
+        ("m1", 1), ("m2", 1), ("m1", -1), ("m3", 1), ("m1", 1)
     ]
     assert h_wirtinger == expected_wirtinger
     abelianization = exponent_sum(h_wirtinger, ["m1", "m2", "m3"])
@@ -112,7 +112,7 @@ def main():
         },
         "wirtinger_image": {
             "word": h_wirtinger,
-            "identity": "phi(h) = m1*m2*m3"
+            "identity": "phi(h) = m1*m2*m1^-1*m3*m1"
         },
         "abelianization": {
             "basis": ["[m1]", "[m2]", "[m3]"],

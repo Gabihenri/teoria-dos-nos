@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Stage 410: exact mutual normal-closure witnesses and marked group isomorphism."""
+# Reproducible CI verification of both normal-closure inclusions.
 import importlib.util,json
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]

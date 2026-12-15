@@ -23,7 +23,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: main
+          ref: ${{ github.sha }}
       - name: Compile exact C7 shard
         run: g++ -O3 -std=c++17 -Wall -Wextra -pedantic scripts/borromean_stage583ay_shard.cpp -o /tmp/stage583ay
       - name: Search all c for assigned p interval
@@ -42,7 +42,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: main
+          ref: ${{ github.sha }}
       - name: Download all shard certificates
         uses: actions/download-artifact@v4
         with:

@@ -510,3 +510,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa 254 — Confronto visual entre as Figuras 2.1(c) e 2.3(b) — 15/12/2026](etapa-254-confronto-figuras-21c-23b-2026-12-15.md) — separa a representação tridimensional do octaedro truncado da apresentação bidimensional da cúspide e da tabela de emparelhamentos; ainda falta construir o mapa de ocorrências.
 
 - [Etapa 255 — Leitura estrutural das Figuras 2.1(c) e 2.3(b) — 15/12/2026](etapa-255-leitura-estrutural-figuras-21c-23b-2026-12-15.md) — inventaria pontos coloridos, diagonais, malha e rótulos das figuras; não infere identificações não documentadas.
+
+- [Etapa 256 — Inventário de ocorrências gráficas da cúspide da strand — 15/12/2026](etapa-256-inventario-ocorrencias-graficas-cuspide-strand-2026-12-15.md) — coordenadas visuais provisórias e limites da transcrição da Figura 2.3(b).

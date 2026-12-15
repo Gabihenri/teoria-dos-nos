@@ -11,26 +11,44 @@ ROOT = Path(__file__).resolve().parents[1]
 q = sp.symbols("q")
 
 def closure_signature(strands, word):
+    """Return closure components and linking numbers between actual components."""
     labels = list(range(strands))
-    signed = defaultdict(int)
+    crossing_sums = defaultdict(int)
     for generator, sign in word:
-        pair = tuple(sorted((labels[generator], labels[generator + 1])))
-        signed[pair] += sign
-        labels[generator], labels[generator + 1] = labels[generator + 1], labels[generator]
-    seen, components = set(), 0
+        left, right = labels[generator], labels[generator + 1]
+        crossing_sums[tuple(sorted((left, right)))] += sign
+        labels[generator], labels[generator + 1] = right, left
+
+    # The permutation labels[position] gives the top strand meeting each
+    # bottom position. Its cycles are exactly the components of the closure.
+    component_of_strand = {}
+    seen = set()
+    components = 0
     for start in range(strands):
         if start in seen:
             continue
+        component_id = components
         components += 1
         current = start
         while current not in seen:
             seen.add(current)
+            component_of_strand[current] = component_id
             current = labels[current]
+
+    component_crossing_sums = defaultdict(int)
+    for (strand_a, strand_b), signed_count in crossing_sums.items():
+        component_a = component_of_strand[strand_a]
+        component_b = component_of_strand[strand_b]
+        if component_a == component_b:
+            continue
+        pair = tuple(sorted((component_a, component_b)))
+        component_crossing_sums[pair] += signed_count
+
     linking = {}
-    for i in range(strands):
-        for j in range(i + 1, strands):
-            total = signed[(i, j)]
-            assert total % 2 == 0
+    for i in range(components):
+        for j in range(i + 1, components):
+            total = component_crossing_sums[(i, j)]
+            assert total % 2 == 0, (i, j, total, labels)
             linking[f"{i+1}-{j+1}"] = total // 2
     return components, linking
 

@@ -59,3 +59,11 @@ Etapa 572: aumentar o orçamento de certificados de van Kampen (mais células e 
 - Certificado: certificados/borromean_van_kampen_conjugated_lift_stage571.json.
 - Workflow: .github/workflows/borromean-van-kampen-conjugated-lift-stage571.yml.
 - CI: run 49632216201, job verify, success.
+
+## Errata metodológica — auditoria posterior na Etapa 583-C
+
+A revisão posterior identificou que a função histórica `inverse_map` usava `phi(w_i)` no lugar de `phi^{-1}(w_i)`; portanto, o teste das imagens pela aplicação inversa não é confiável e não deve ser citado como evidência.
+
+A conclusão negativa no orçamento de duas células permanece válida pelo sentido direto: a Etapa 583-C reexecutou a busca para os 151.959 mapas e confirmou que nenhum tem as três imagens de relatores no dicionário exato de até duas células. A conclusão deve ser lida como obstrução limitada no sentido direto, não como prova de não-descida ao fecho normal completo.
+
+Ver: [Etapa 583-C](etapa-583c-teste-van-kampen-tres-celulas-2026-12-15.md), CI 49643921397.

@@ -1,7 +1,24 @@
 {
   "candidate_rational_rank_before_transform": 14,
-  "conclusion": "A tested elementary Nielsen transformation aligns the rational ideal spaces; inspect the listed map and then verify integral lattices.",
+  "conclusion": "A tested elementary Nielsen transformation aligns the rational ideal spaces; the integral-lattice comparison is recorded separately.",
   "elementary_right_transvections": 12,
+  "integral_lattice_matches": [
+    {
+      "images": {
+        "1": [
+          1
+        ],
+        "2": [
+          2
+        ],
+        "3": [
+          -3
+        ]
+      },
+      "kind": "signed_permutation"
+    }
+  ],
+  "integral_lattice_matches_found": 1,
   "limitations": [
     "Only 48 signed permutations and 12 single right transvections are tested.",
     "No compositions of Nielsen moves are tested.",
@@ -25,11 +42,11 @@
     }
   ],
   "matches_found": 1,
-  "question": "Does a single signed permutation or elementary right Nielsen transvection carry the candidate truncated Magnus ideal to the semisimplicial ideal, at least at the level of rational column spaces?",
+  "question": "Does a single signed permutation or elementary right Nielsen transvection carry the candidate truncated Magnus ideal to the semisimplicial ideal, over Q and over Z?",
   "rank_mismatches": [],
   "rational_spaces_equal_before_transform": false,
   "signed_permutations": 48,
   "stage": 406,
   "target_rational_rank": 14,
   "tested_transformations": 60
-}\n
+}

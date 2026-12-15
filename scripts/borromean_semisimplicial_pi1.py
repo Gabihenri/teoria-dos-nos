@@ -135,15 +135,38 @@ def main():
         word = reduce_word(word)
         relators.append({"face": key(face), "word": word})
 
-    # Each quotient face occurrence must define the same based relator up to
-    # free reduction; this checks representative-independence of the result.
+    # Every occurrence of a quotient 2-simplex must have the same ordered
+    # vertices, the same three quotient edges, and the same based relator.
+    relator_by_face = {row["face"]: row["word"] for row in relators}
     for face in faces:
         representative = groups[face][0]
+        rep_edges = (
+            root_of[(representative[0], representative[1])],
+            root_of[(representative[0], representative[2])],
+            root_of[(representative[1], representative[2])],
+        )
         for occurrence in groups[face][1:]:
             assert len(occurrence) == 3
             assert all(
                 root_of[(representative[i],)] == root_of[(occurrence[i],)]
                 for i in range(3)
+            )
+            occ_edges = (
+                root_of[(occurrence[0], occurrence[1])],
+                root_of[(occurrence[0], occurrence[2])],
+                root_of[(occurrence[1], occurrence[2])],
+            )
+            assert occ_edges == rep_edges, (face, rep_edges, occ_edges)
+            v0, v1, v2 = (root_of[(cell,)] for cell in occurrence)
+            e01, e02, e12 = occ_edges
+            occurrence_word = reduce_word(
+                based_edge_loop(e01, v0, v1)
+                + based_edge_loop(e12, v1, v2)
+                + based_edge_loop(e02, v2, v0)
+            )
+            assert occurrence_word == relator_by_face[key(face)], (
+                "Face representative changes the based relator",
+                face, occurrence_word, relator_by_face[key(face)]
             )
 
     payload = {

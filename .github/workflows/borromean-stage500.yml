@@ -1,0 +1,30 @@
+name: Borromean Stage 500 Shard Capacity Plan
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage500_shard_capacity_plan.py"
+      - ".github/workflows/borromean-stage500.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: stage500-shard-capacity-plan
+  cancel-in-progress: true
+jobs:
+  deterministic-plan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Build deterministic shard partition and resource plan
+        run: python scripts/borromean_stage500_shard_capacity_plan.py --output /tmp/borromean_stage500_capacity_plan.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: borromean-stage500-capacity-plan
+          path: /tmp/borromean_stage500_capacity_plan.json
+          if-no-files-found: error
+          retention-days: 30

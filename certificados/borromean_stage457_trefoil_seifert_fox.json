@@ -1,5 +1,34 @@
 {
   "stage": 457,
-  "status": "pending_workflow_execution",
-  "verifier": "scripts/borromean_stage457_trefoil_seifert_fox.py"
+  "status": "locally_verified_exact_symbolic_calculation_ci_pending",
+  "knot": "right-handed trefoil",
+  "seifert_matrix": [
+    [
+      1,
+      0
+    ],
+    [
+      -1,
+      1
+    ]
+  ],
+  "seifert_polynomial_det_V_minus_t_VT": "t**2 - t + 1",
+  "wirtinger_presentation": "<a,b | aba=bab>",
+  "relator_word": "abaBAB",
+  "right_fox_derivatives_after_abelianization": {
+    "D_a": "(t**2 - t + 1)/t**3",
+    "D_b": "-(t**2 - t + 1)/t**3"
+  },
+  "fox_gcd_up_to_units": "t**2 - t + 1",
+  "symmetric_normalization": "t - 1 + 1/t",
+  "checks": {
+    "Seifert_determinant_is_t2_minus_t_plus_1": true,
+    "Seifert_skew_part_is_unimodular": true,
+    "Alexander_normalization_at_one_is_one": true,
+    "reciprocity_symmetry": true,
+    "right_Fox_derivatives_match_exactly": true,
+    "Fox_gcd_matches_Seifert_polynomial": true,
+    "symmetric_Laurent_normalization": true
+  },
+  "note": "Algebraic expressions independently evaluated exactly with SymPy in the working session; GitHub Actions execution still pending."
 }

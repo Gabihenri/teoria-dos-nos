@@ -159,3 +159,5 @@ if __name__ == "__main__":
     main()
 
 # Trigger certificate persistence verification after workflow correction.
+
+# Final rerun on current main head to persist the generated certificate.

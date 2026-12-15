@@ -1,0 +1,185 @@
+{
+  "stage": 304,
+  "date": "2026-12-15",
+  "status": "D8_homology_representation_derived_from_integral_chain_action",
+  "basis": {
+    "H1_cycles": [
+      "mu_s",
+      "lambda_s"
+    ],
+    "integral_cocycles": [
+      "u_mu",
+      "u_lambda"
+    ],
+    "period_pairing_matrix": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "basis_justification": "Stage 303 establishes H1 free of rank 2. The integral cocycles pair with mu_s,lambda_s by identity, so these cycles form an integral basis."
+  },
+  "homology_actions": {
+    "H0": {
+      "group": "Z",
+      "matrix_for_all_8_automorphisms": [
+        [
+          1
+        ]
+      ]
+    },
+    "H1": {
+      "group": "Z^2",
+      "basis": [
+        "mu_s",
+        "lambda_s"
+      ],
+      "automorphism_matrices": [
+        [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            -1,
+            0
+          ],
+          [
+            0,
+            -1
+          ]
+        ],
+        [
+          [
+            -1,
+            0
+          ],
+          [
+            0,
+            -1
+          ]
+        ],
+        [
+          [
+            -1,
+            0
+          ],
+          [
+            0,
+            -1
+          ]
+        ],
+        [
+          [
+            -1,
+            0
+          ],
+          [
+            0,
+            -1
+          ]
+        ],
+        [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ],
+        [
+          [
+            1,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      ]
+    },
+    "H2": {
+      "group": "Z",
+      "matrix_for_all_8_automorphisms": [
+        [
+          1
+        ]
+      ],
+      "fundamental_oriented_2_cycle_fixed": true
+    }
+  },
+  "H1_representation": {
+    "image_matrices": [
+      [
+        [
+          -1,
+          0
+        ],
+        [
+          0,
+          -1
+        ]
+      ],
+      [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ]
+    ],
+    "image_is_C2": true,
+    "kernel_indices": [
+      0,
+      1,
+      6,
+      7
+    ],
+    "kernel_order": 4,
+    "kernel_is_C4": true,
+    "kernel_generator_index": 6,
+    "reflection_index": 2,
+    "group_law_verified_for_all_64_pairs": true,
+    "determinant_of_all_H1_matrices": 1
+  },
+  "interpretation": {
+    "all_8_automorphisms_act_trivially_on_H0": true,
+    "all_8_preserve_oriented_fundamental_class_in_H2": true,
+    "four_act_as_identity_on_H1": true,
+    "four_act_as_minus_identity_on_H1": true,
+    "minus_I_reverses_both_basis_cycles_but_preserves_torus_orientation": true
+  },
+  "limits": [
+    "The H1 basis is the combinatorial peripheral basis (mu_s,lambda_s) of the knot-strand cusp.",
+    "No identification of this cusp or basis with Meilhan's named meridians m1,m2,m3 is made.",
+    "The calculation concerns the eight simplicial automorphisms of this face-pairing complex, not all homeomorphisms or hyperbolic isometries."
+  ],
+  "verifier": "scripts/borromean_semisimplicial_homology_action.py",
+  "workflow_run": "https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49474478961"
+}

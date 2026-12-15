@@ -8,8 +8,16 @@
     "max_depth_each_side": 2,
     "candidate_states": 217,
     "wirtinger_states": 256,
-    "candidate_states_by_depth": {"0": 1, "1": 16, "2": 200},
-    "wirtinger_states_by_depth": {"0": 1, "1": 18, "2": 237},
+    "candidate_states_by_depth": {
+      "0": 1,
+      "1": 16,
+      "2": 200
+    },
+    "wirtinger_states_by_depth": {
+      "0": 1,
+      "1": 18,
+      "2": 237
+    },
     "intersection_count": 0
   },
   "bounded_ac_equivalence_found": false,
@@ -20,5 +28,11 @@
     "reason": "The finite bidirectional search reaches depth at most two from each presentation. No intersection within this bound is not a non-equivalence or non-membership proof."
   },
   "previous_stage": 378,
-  "verifier": "scripts/borromean_stage379_bounded_andrews_curtis.py"
+  "verifier": "scripts/borromean_stage379_bounded_andrews_curtis.py",
+  "ci": {
+    "run_id": 49507366014,
+    "url": "https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49507366014",
+    "conclusion": "success",
+    "tested_sha": "c429b019dbeffa064f6f04c729ea00d8351a0ca5"
+  }
 }

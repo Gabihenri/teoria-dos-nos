@@ -963,3 +963,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 - [Etapa 576 — poda exata por comprimento no dicionário de van Kampen](diario_de_pesquisa/etapa-576-poda-exata-comprimento-dicionario-van-kampen-2026-12-15.md) — poda segura pelo comprimento máximo 28; 129.291 de 151.959 mapas eliminados antes das consultas, sem alterar a classe aprovada; nenhum mapa passou os relatores; CI aprovada (run 49633967079).
 
 - [Etapa 577 — auditoria de Fox em caracteres finitos e diagnóstico de vacuidade](diario_de_pesquisa/etapa-577-fox-caracteres-finitos-diagnostico-vacuidade-2026-12-15.md) — 151.959 mapas passaram quatro especializações em F_5; prova que o teste de espaço de linhas é automático neste caso por coincidência com o núcleo de augmentação; CI aprovada (run 49634674587).
+
+- [Etapa 578 — módulo de Alexander sobre o anel de Laurent](diario_de_pesquisa/etapa-578-modulo-alexander-anel-laurent-2026-12-15.md) — teste exato de pertinência ao módulo de linhas para os três mapas puros assinados: 9/9 imagens de relatores passaram; regra de cadeia de Fox verificada 9/9; nenhum dos três foi obstruído; CI inicial aprovada (run 49635053185).

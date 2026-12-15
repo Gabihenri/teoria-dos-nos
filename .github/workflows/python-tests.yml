@@ -85,7 +85,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add certificados/borromean_stage317_explicit_filling_chain.json certificados/borromean_stage318_tietze_loop_reduction.json certificados/borromean_stage319_S3_nontriviality_witness.json
+          git add certificados/borromean_stage317_explicit_filling_chain.json certificados/borromean_stage318_tietze_loop_reduction.json certificados/borromean_stage319_S3_nontriviality_witness.json certificados/borromean_stage320_peripheral_S3_images.json
           if git diff --cached --quiet; then
             echo "Certificate unchanged; no commit required."
           else

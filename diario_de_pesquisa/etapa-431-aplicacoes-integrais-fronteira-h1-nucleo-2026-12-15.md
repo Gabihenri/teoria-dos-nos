@@ -14,7 +14,7 @@ Para cada componente da fronteira, o programa constrói uma árvore geradora, os
 
 GitHub Actions [run 49528117192](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49528117192), job `verify-stage431`: **success**.
 
-A base integral algorítmica do alvo (H_1(M;\mathbb Z)\cong\mathbb Z^3) obtida pela forma de Hermite coincide com a base coordenada padrão (denominador comum 1). Em cada toro, a fonte tem (H_1\cong\mathbb Z^2), e a aplicação integral tem imagem de posto um:
+A base integral algorítmica do alvo (H_1(M;\mathbb Z)\cong\mathbb Z^3) obtida pela forma de Hermite coincide com a base coordenada padrão (denominador comum 1). As formas de Smith integrais das três apresentações de fonte têm, respectivamente, 23, 143 e 23 fatores não nulos, todos iguais a 1. Logo cada componente tem homologia integral livre de posto dois, isto é, H_1(T_i;Z) = Z^2. As aplicações integrais têm imagem de posto um. A frase anterior sobre o posto das fontes foi substituída por esta certificação. (H_1\cong\mathbb Z^2), e a aplicação integral tem imagem de posto um:
 
 | Componente combinatório | Células V/E/F | Geradores de ciclos | Posto das relações | Gerador da imagem no alvo |
 |---|---:|---:|---:|---|

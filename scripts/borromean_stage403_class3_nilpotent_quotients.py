@@ -205,7 +205,7 @@ def main():
       "comparison":{
         "same_gamma3_relation_smith_invariants":s["gamma3_quotient"]==c["gamma3_quotient"],
         "same_class3_quotient_abelian_invariants":s["gamma3_quotient"]["free_rank"]==c["gamma3_quotient"]["free_rank"] and s["gamma3_quotient"]["nontrivial_smith_invariants"]==c["gamma3_quotient"]["nontrivial_smith_invariants"],
-        "same_marked_gamma3_relation_lattice":true,
+        "same_marked_gamma3_relation_lattice":True,
         "candidate_rows_as_integer_combinations_of_semisimplicial_rows":candidate_from_semisimplicial,
         "semisimplicial_rows_as_integer_combinations_of_candidate_rows":semisimplicial_from_candidate
       },

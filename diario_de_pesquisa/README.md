@@ -698,3 +698,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa 365 — Inclusão homológica de índice três no recobrimento cíclico — 15/12/2026](etapa-365-inclusao-homologica-indice-tres-2026-12-15.md)
 
 - [Etapa 366 — Matriz de ligações equivariantes do enlace levantado — 15/12/2026](etapa-366-matriz-ligacoes-equivariantes-2026-12-15.md)
+
+- [Etapa 367 — Auditoria das indeterminações dos invariantes de Milnor — 15/12/2026](etapa-367-auditoria-indeterminacoes-milnor-2026-12-15.md)

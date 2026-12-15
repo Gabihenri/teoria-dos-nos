@@ -1,4 +1,5 @@
-- [Etapa 537 — restrições algébricas aos automorfismos abstratos — 15/12/2026](etapa-537-automorfismos-abstratos-triangulares-2026-12-15.md) — restringe subgrupos cônicos preservados, mas não determina ação no gerador; CI pendente.
+- [Etapa 537 — restrições algébricas aos automorfismos abstratos — 15/12/2026](etapa-537-automorfismos-abstratos-triangulares-2026-12-15.md) — restringe subgrupos cônicos preservados, mas não determina ação no gerador; CI aprovada.
+
 - [Etapa 536 — automorfismos geométricos do orbifold triangular — 15/12/2026](etapa-536-automorfismos-geometricos-orbifold-2026-12-15.md) — distinção de órbitas geométricas para Δ=9; não conclui não-isomorfismo abstrato; CI aprovada.
 
 - [Etapa 535 — resíduo local da extensão central — 15/12/2026](etapa-535-residuo-local-extensao-central-2026-12-15.md) — exemplo com mesmos (Δ,|p|) e resíduos distintos; não prova não-isomorfismo; CI aprovada.

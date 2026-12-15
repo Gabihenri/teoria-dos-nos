@@ -46,9 +46,13 @@ jobs:
       - name: Validate S5 certificate and every separating witness
         run: |
           python - <<'PY'
-          import json
+          import itertools, json
           from pathlib import Path
+
           c=json.loads(Path("certificados/borromean_stage583f_s5_finite_quotient_obstruction.json").read_text())
+          s582=json.loads(Path("stage582_artifact/borromean_stage582_s4_conjugated_candidate_filter.json").read_text())
+          s583=json.loads(Path("stage583_artifact/borromean_stage583_complete_s4_survivor_test.json").read_text())
+          base=json.loads(Path("certificados/borromean_stage329_explicit_wirtinger_isomorphism.json").read_text())
           assert c["stage"]=="583-F"
           assert c["status"]=="complete_exhaustive_S5_finite_quotient_test_of_stage583_survivors"
           assert c["search"]["permutations"]==120
@@ -56,15 +60,75 @@ jobs:
           assert c["search"]["valid_homomorphisms"]==68880
           assert c["search"]["nonabelian_homomorphisms"]==64200
           assert c["search"]["abelian_homomorphisms"]==4680
+          assert c["search"]["candidate_representation_scans_until_first_obstruction_or_exhaustion"]==43202520
           assert c["summary"]["stage583_S4_survivors_tested"]==684
           assert c["summary"]["separated_by_S5"]==72
           assert c["summary"]["not_separated_by_any_S5_homomorphism"]==612
           assert [p["separated"] for p in c["per_sign_pattern"]]==[24,24,24]
           assert [p["survivors"] for p in c["per_sign_pattern"]]==[204,204,204]
           assert len(c["separation_witnesses"])==72
-          assert all(w["nonabelian"] for w in c["separation_witnesses"])
-          assert len({(w["sign_pattern_index"],w["candidate_index_in_stage582"]) for w in c["separation_witnesses"]})==72
-          print("Stage 583-F: PASS")
+
+          def red(w):
+              out=[]
+              for x in w:
+                  if out and out[-1]==-x: out.pop()
+                  else: out.append(x)
+              return tuple(out)
+          def invw(w): return tuple(-x for x in reversed(w))
+          def mul(a,b): return red((*a,*b))
+          def parse(items):
+              labels={"m1":1,"m2":2,"m3":3}
+              return red(labels[g]*int(e) for g,e in items)
+          def sub(w,images):
+              out=[]
+              for x in w: out.extend(images[abs(x)] if x>0 else invw(images[abs(x)]))
+              return red(out)
+          def compose(a,b): return tuple(a[b[i]] for i in range(5))
+          def pinv(p): return tuple(p.index(i) for i in range(5))
+          def evaluate(word,assignment):
+              value=(0,1,2,3,4)
+              for x in word:
+                  g=assignment[abs(x)-1]
+                  value=compose(value,g if x>0 else pinv(g))
+              return value
+
+          rels=[parse(base["target_presentation"]["relators"][f"R{i}"]) for i in (1,2,3)]
+          permutations=list(itertools.permutations(range(5)))
+          permutation_index={p:i for i,p in enumerate(permutations)}
+          seen=set()
+          for witness in c["separation_witnesses"]:
+              k=witness["sign_pattern_index"]
+              candidate_index=witness["candidate_index_in_stage582"]
+              signs=tuple(s583["per_sign_pattern"][k]["signs"])
+              original=s582["per_sign_pattern"][k]["survivor_generator_conjugators"]
+              survivor_lookup={tuple(tuple(w) for w in ws):i for i,ws in enumerate(original)}
+              survivor_ids={survivor_lookup[tuple(tuple(w) for w in ws)]
+                            for ws in s583["per_sign_pattern"][k]["survivor_generator_conjugators"]}
+              assert candidate_index in survivor_ids
+              key=(k,candidate_index)
+              assert key not in seen
+              seen.add(key)
+              conjugators=original[candidate_index]
+              images={i:mul(mul(tuple(conjugators[i-1]),
+                                (signs[i-1]*(i%3+1),)),
+                            invw(tuple(conjugators[i-1]))) for i in (1,2,3)}
+              mapped=[sub(r,images) for r in rels]
+              assignment=tuple(tuple(p) for p in witness["generator_images"])
+              assert all(evaluate(r,assignment)==(0,1,2,3,4) for r in rels)
+              assert any(compose(assignment[i],assignment[j])!=compose(assignment[j],assignment[i])
+                         for i in range(3) for j in range(i+1,3))
+              ri=int(witness["relator"][1:])-1
+              image=evaluate(mapped[ri],assignment)
+              assert image!=(0,1,2,3,4)
+              assert list(image)==witness["nonidentity_relator_image"]
+              assert witness["nonabelian"] is True
+              expected_index=(permutation_index[assignment[0]]*120*120+
+                              permutation_index[assignment[1]]*120+
+                              permutation_index[assignment[2]])
+              assert witness["homomorphism_assignment_index"]==expected_index
+          assert len(seen)==72
+          assert sum(len(p["survivor_candidate_indices_in_stage582"]) for p in c["per_sign_pattern"])==612
+          print("Stage 583-F: PASS — all 72 S5 separating witnesses independently verified.")
           print(json.dumps(c["summary"],indent=2))
           PY
       - name: Upload Stage 583-F certificate

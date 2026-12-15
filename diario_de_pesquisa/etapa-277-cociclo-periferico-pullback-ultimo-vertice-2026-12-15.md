@@ -107,3 +107,8 @@ Se o sistema não tiver solução, a obstrução será registrada como tal; não
 ## 8. Classificação
 
 Construção cohomológica explícita por pullback simplicial, com coeficientes inteiros. A extensão ao núcleo e a identificação com um dos meridianos globais permanecem questões em aberto.
+
+
+## Corrigendum — Etapa 278
+
+A revisão posterior encontrou um erro na associação das arestas antigas para flags do tipo aresta–face: a imagem pelo último vértice pode não coincidir com a célula de aresta inferior do flag. A rotina foi corrigida em `scripts/borromean_strand_cusp_subdivision_map.py`. Até a execução da versão corrigida, as verificações computacionais anunciadas nesta etapa devem ser consideradas pendentes; a construção abstrata por pullback simplicial permanece válida. Ver [Etapa 278](etapa-278-existencia-abstrata-e-sistema-integral-extensao-2026-12-15.md).

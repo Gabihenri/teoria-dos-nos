@@ -1,0 +1,24 @@
+name: Borromean Stage 430 Integral Core H1 Smith Form
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage430_integral_core_h1_smith.py"
+      - "scripts/borromean_semisimplicial_core.py"
+      - ".github/workflows/borromean-stage430.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify-stage430:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install exact algebra dependency
+        run: python -m pip install sympy
+      - name: Compute integral H1 Smith form
+        run: python scripts/borromean_stage430_integral_core_h1_smith.py

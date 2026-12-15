@@ -87,3 +87,7 @@ Portanto, calcular formalmente um inteiro para (mu(ijA)) ou (mu(123A)) sem fixar
 - Workflow: `.github/workflows/borromean-stage367.yml`
 
 **Classificação:** auditoria exata das indeterminações; valor absoluto do invariante Borromeano confirmado por literatura; invariantes inteiros baseados envolvendo o eixo não calculados.
+
+## Verificação CI
+
+A execução [49501856157](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49501856157) terminou com `success`. O certificado foi gerado, commitado e relido do branch `main`; as indeterminações calculadas são 0 para o subenlace Borromeano, 1 para os três índices que envolvem o eixo e 1 para o índice de quatro componentes distintos.

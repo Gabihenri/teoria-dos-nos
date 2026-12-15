@@ -2,12 +2,41 @@
   "candidate": {
     "braid_group": "B3",
     "closure_component_count": 3,
-    "closure_component_cycles_zero_based": [[0], [1], [2]],
+    "closure_component_cycles_zero_based": [
+      [
+        0
+      ],
+      [
+        1
+      ],
+      [
+        2
+      ]
+    ],
     "crossings": 6,
-    "endpoint_permutation_zero_based": [0, 1, 2],
-    "expanded_word": ["sigma_1", "sigma_2^-1", "sigma_1", "sigma_2^-1", "sigma_1", "sigma_2^-1"],
-    "pairwise_linking_numbers": {"0-1": 0, "0-2": 0, "1-2": 0},
-    "pairwise_signed_mixed_crossing_sums": {"0-1": 0, "0-2": 0, "1-2": 0},
+    "endpoint_permutation_zero_based": [
+      0,
+      1,
+      2
+    ],
+    "expanded_word": [
+      "sigma_1",
+      "sigma_2^-1",
+      "sigma_1",
+      "sigma_2^-1",
+      "sigma_1",
+      "sigma_2^-1"
+    ],
+    "pairwise_linking_numbers": {
+      "0-1": 0,
+      "0-2": 0,
+      "1-2": 0
+    },
+    "pairwise_signed_mixed_crossing_sums": {
+      "0-1": 0,
+      "0-2": 0,
+      "1-2": 0
+    },
     "word": "(sigma_1 sigma_2^-1)^3",
     "writhe": 0
   },
@@ -16,7 +45,7 @@
     "all_pairwise_signed_mixed_crossing_sums_zero": true,
     "all_three_magnus_expansions_match_stage185": true,
     "identity_endpoint_permutation": true,
-    "mu_123_nonzero": true,
+    "mu123_nonzero": true,
     "three_closure_components": true,
     "topological_identification_has_published_source": true
   },

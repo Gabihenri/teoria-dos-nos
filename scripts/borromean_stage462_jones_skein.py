@@ -70,7 +70,7 @@ def main():
         "mirror_crossing_changed_is_unknot": zero(unknot_plus_mirror - 1),
         "mirror_trefoil_skein_relation": zero(
             skein_residual(
-                trefoil_minus, unknot_plus_mirror, hopf_smoothing_mirror
+                unknot_plus_mirror, trefoil_minus, hopf_smoothing_mirror
             )
         ),
         "mirror_skein_matches_q_inversion": zero(

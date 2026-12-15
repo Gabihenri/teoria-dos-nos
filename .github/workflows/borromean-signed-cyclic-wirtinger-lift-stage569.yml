@@ -1,0 +1,38 @@
+name: Borromean Signed Cyclic Wirtinger Lift Stage 569
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_signed_cyclic_wirtinger_lift_stage569.py"
+      - "certificados/borromean_signed_cyclic_wirtinger_lift_stage569.json"
+      - ".github/workflows/borromean-signed-cyclic-wirtinger-lift-stage569.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify signed cyclic lifts
+        working-directory: scripts
+        run: python borromean_signed_cyclic_wirtinger_lift_stage569.py
+      - name: Check committed certificate
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          c=json.loads(Path("certificados/borromean_signed_cyclic_wirtinger_lift_stage569.json").read_text())
+          s=c["summary"]
+          assert s["signed_cyclic_maps_tested"]==8
+          assert s["maps_with_order_three"]==4
+          assert s["maps_preserving_relator_set_bijectively"]==1
+          assert s["single_component_basis_reversal_conjugates_tested"]==3
+          assert s["single_component_corrections_lift_as_signed_generator_permutations"]==0
+          print("Stage 569 certificate: PASS")
+          PY

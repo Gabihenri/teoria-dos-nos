@@ -103,3 +103,7 @@ A apresentação periférica completa do candidato agora está explícita; o pro
 - Workflow: `.github/workflows/borromean-stage373.yml`
 
 **Classificação:** apresentação exata do grupo e do sistema periférico do eixo para o modelo candidato de trança fechada; a identificação com o eixo fixo original permanece em aberto.
+
+## Verificação CI
+
+A execução [49504720799](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49504720799) terminou com `success`. O script recalculou as automorfias de Artin \(\gamma\) e \(\beta=\gamma^3\), verificou a preservação da palavra de fronteira \(x_1x_2x_3\), a apresentação de preenchimento e a invariância da relação normal sob \(\gamma\). O certificado versionado foi reproduzido sem diferenças.

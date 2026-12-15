@@ -42,7 +42,7 @@ def main():
         R=stage431.sparse_matrix_from_columns(len(chords),rel)
         source=next(x for x in c431["components"] if x["boundary_component"]==comp["id"])
         kernel=next(x for x in c432["components"] if x["boundary_component"]==comp["id"])
-        k=[int(v) for v in source["map_checks"]["generator_image_multipliers"]]
+        k=[int(v) for v in source["generator_image_multipliers"]]
         x=[int(v) for v in kernel["primitive_kernel_generator_in_source_graph_cycle_coordinates"]]
         assert len(k)==len(chords)==len(x)
         assert gcd(*[abs(v) for v in k])==1

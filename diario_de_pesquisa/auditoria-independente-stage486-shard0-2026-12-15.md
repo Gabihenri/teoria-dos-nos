@@ -481,3 +481,27 @@ A auditoria independente do mesmo shard já havia reproduzido os mesmos números
 **Ressalva de versão:** o cálculo primário foi executado no commit `14dde237...`, anterior à correção do comparador de melhoria estrita. Portanto, o campo `roots_with_strict_objective_improvement` do artefato primário não deve ser usado sozinho como prova de comparação correta. A auditoria independente aplicou explicitamente a comparação apenas aos quatro componentes e confirmou zero melhorias. Os dados de enumeração, contagens, perfil e recurso são reproduzidos entre os dois fluxos.
 
 A execução duplicada `49583096362` passou a executar após a liberação da concorrência; ela não é necessária para validar o shard, que já tem cálculo primário e auditoria independente bem-sucedidos. Não iniciar novos shards até reconciliar os processos ainda ativos.
+
+
+## 21. Busca combinatória curta por conjugação: nenhum corte evita os 14 estados
+
+Para testar se a saturação anterior era apenas consequência da palavra escolhida, foi feita uma busca independente sobre conjugados da testemunha Stage470 de 16 letras.
+
+Foram enumerados todos os conjugadores reduzidos de comprimento até 2 nos três geradores da trança de quatro fios:
+- comprimento 0: 1 conjugador;
+- comprimento 1: 6 conjugadores;
+- comprimento 2: 30 conjugadores sem cancelamento livre imediato;
+- total: 37 conjugadores.
+
+Para cada conjugador (g), foi formada a palavra (geta g^{-1}). Em seguida, cada corte cíclico dessa palavra foi avaliado por propagação de estados de emparelhamento, usando as duas suavizações por cruzamento e deduplicação de partições canônicas. Foram examinados 724 cortes no total:
+[
+16+6cdot18+30cdot20=724.
+]
+
+**Resultado:** todos os 724 cortes atingiram 14 estados vivos em algum ponto. Portanto, nenhum dos 37 conjugadores testados reduz o pico de estados abaixo de 14, mesmo permitindo escolher livremente o corte cíclico depois da conjugação.
+
+Este teste usa apenas o componente combinatório (L), não recalcula (T,S,B), e não demonstra que a saturação seja inevitável. A busca cobre conjugadores de comprimento no máximo 2, não todos os conjugadores nem todas as palavras equivalentes por relações de Artin. Também não inclui estabilizações/destabilizações de Markov.
+
+### Consequência de pesquisa
+
+A tentativa mais imediata de reduzir (L) — conjugação muito curta seguida de corte cíclico otimizado — não funciona para esta testemunha. O próximo experimento útil deve explorar reescritas internas por comutação distante e Yang–Baxter, ou conjugadores mais longos, mas com poda e certificação de equivalência para evitar explosão combinatória.

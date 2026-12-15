@@ -10,7 +10,7 @@
 
 ## Seções do repositório
 
-- [Etapa 485 — quatro fios, profundidade um e teto oito](diario_de_pesquisa/etapa-485-quatro-fios-profundidade-um-teto-oito-2026-12-15.md) — auditoria parcial de 40/64 shards: 293 representantes, 202.644 avaliações DP, zero melhorias; hashes e vizinhanças de um passo reproduzidos independentemente. CI em andamento.
+- [Etapa 485 — quatro fios, profundidade um e teto oito](diario_de_pesquisa/etapa-485-quatro-fios-profundidade-um-teto-oito-2026-12-15.md) — concluída: 64/64 shards; 469 representantes, 326.000 avaliações DP, zero melhorias na vizinhança de um passo; hashes e transições reproduzidos independentemente. Sem alegação de otimalidade global.
 
 - [Etapa 484 — profundidade três com teto de comprimento oito](diario_de_pesquisa/etapa-484-profundidade-tres-teto-oito-2026-12-15.md) — 20/20 jobs aprovados; 115 representantes de três fios auditados, 1.561.064 avaliações DP, zero melhorias estritas na busca limitada; não implica otimalidade global. [Workflow](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49571057616).
 

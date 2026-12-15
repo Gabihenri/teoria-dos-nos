@@ -1,0 +1,12 @@
+{
+  "stage": 375,
+  "status": "pending_verification",
+  "identification_tested": "candidate x_i -> Stage 329 meridian m_i",
+  "candidate_relator_cyclic_matches": {},
+  "candidate_cyclically_reduced_lengths": {},
+  "wirtinger_cyclically_reduced_lengths": {},
+  "direct_relator_system_match": false,
+  "interpretation": "Awaiting exact verifier.",
+  "limitations": [],
+  "verifier": "scripts/borromean_stage375_relator_presentation_comparison.py"
+}

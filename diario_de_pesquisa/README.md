@@ -1,3 +1,4 @@
+- [Etapa 547 — órbitas aritméticas das cirurgias primitivas — 15/12/2026](etapa-547-orbitas-aritmeticas-cirurgias-primitivas-2026-12-15.md) — classificação aritmética de sinais e teste de órbitas conjuntas; CI pendente.
 - [Etapa 546 — coordenadas uniformes da torção — 15/12/2026](etapa-546-coordenadas-uniformes-torcao-2026-12-15.md) — separa projeção torsional e coordenada livre, preservando a análise de órbitas conjuntas; CI aprovada.
 - [Etapa 545 — torção em coordenadas de Smith: caso Δ=9 — 15/12/2026](etapa-545-torcao-coordenadas-smith-delta9-2026-12-15.md) — cálculo exato da componente torsional e separação de órbitas por sinal; CI aprovada.
 - [Etapa 544 — coordenada livre das extensões Seifert — 15/12/2026](etapa-544-coordenada-livre-extensoes-seifert-2026-12-15.md) — extrai a componente livre da classe cirúrgica; CI aprovada.

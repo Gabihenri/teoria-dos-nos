@@ -1,0 +1,106 @@
+{
+  "candidate_form": "m_i -> q_i m_{p(i)}^{epsilon_i} q_i^{-1}",
+  "checks": {
+    "accepted_candidates_collapse_to_six_maps": true,
+    "all_16464_candidates_examined": true,
+    "all_accepted_generator_images_reduce_to_signed_permutation_images": true,
+    "all_accepted_q_i_are_empty_or_signed_target_meridian": true,
+    "exactly_162_syntactic_candidates_accepted": true,
+    "no_nontrivial_conjugator_survives_within_radius_one": true,
+    "six_maps_match_stage414": true
+  },
+  "conjugator_bound": "q_i is empty or one signed letter from {m1,m1^-1,m2,m2^-1,m3,m3^-1}",
+  "interpretation": "Within conjugator length at most one, the only accepted induced maps are the six Stage 414 signed-permutation automorphisms. The 162 accepted syntactic tuples differ only by q_i choices that centralize their target meridian, so they do not produce genuinely conjugated images. No new automorphism with nontrivial conjugated meridian images is found in this bounded search.",
+  "limitations": [
+    "The search is bounded to conjugators of free-word length at most one.",
+    "The relator test is a sufficient certificate when it succeeds, but failure of this test does not prove that a candidate fails to preserve the normal closure by a more complicated product of conjugates.",
+    "This does not classify arbitrary automorphisms of the Borromean group.",
+    "This does not classify peripheral longitude images or prove extension to a homeomorphism of the link exterior.",
+    "No ambient isotopy conclusion for the four-component link pairs follows."
+  ],
+  "results": {
+    "accepted_conjugator_choices_are_centralizing": true,
+    "accepted_maps": [
+      {
+        "m1": [
+          1
+        ],
+        "m2": [
+          2
+        ],
+        "m3": [
+          3
+        ]
+      },
+      {
+        "m1": [
+          -1
+        ],
+        "m2": [
+          -3
+        ],
+        "m3": [
+          -2
+        ]
+      },
+      {
+        "m1": [
+          -2
+        ],
+        "m2": [
+          -1
+        ],
+        "m3": [
+          -3
+        ]
+      },
+      {
+        "m1": [
+          2
+        ],
+        "m2": [
+          3
+        ],
+        "m3": [
+          1
+        ]
+      },
+      {
+        "m1": [
+          3
+        ],
+        "m2": [
+          1
+        ],
+        "m3": [
+          2
+        ]
+      },
+      {
+        "m1": [
+          -3
+        ],
+        "m2": [
+          -2
+        ],
+        "m3": [
+          -1
+        ]
+      }
+    ],
+    "accepted_syntactic_candidates": 162,
+    "distinct_induced_free_group_maps": 6,
+    "distinct_signed_permutation_patterns": 6,
+    "no_nontrivial_conjugated_meridian_images_found": true
+  },
+  "search_space": {
+    "acceptance_criterion": "each of the three relator images is cyclically conjugate to exactly one defining relator or its inverse, and the matching is bijective",
+    "conjugator_choices_per_generator": 7,
+    "signed_permutations": 48,
+    "total_candidates": 16464
+  },
+  "source_presentation": "certificados/borromean_stage329_explicit_wirtinger_isomorphism.json",
+  "stage": 415,
+  "status": "radius_one_conjugator_search_yields_only_the_six_stage414_maps",
+  "verifier": "scripts/borromean_stage415_conjugator_radius_one_search.py"
+}

@@ -1,5 +1,131 @@
 {
   "stage": 565,
-  "status": "pending_generation_by_verifier",
+  "status": "braid_gauss_rotation_map_cross_check_passed",
+  "conventions": {
+    "braid": "For positive sigma_1, the left-position strand passes over the right-position strand.",
+    "gauss": "Each crossing occurs once as O and once as U, with the same crossing sign on both encounters.",
+    "map": "rho=tau o alpha; representatives are (a,C) and (b,D); over-pairs are inherited from Stage 563.",
+    "sign_calibration": "Both Hopf crossings are positive under the Stage 513 positive-braid convention."
+  },
+  "hopf": {
+    "braid_word": [
+      "sigma_1",
+      "sigma_1"
+    ],
+    "endpoint_permutation": [
+      0,
+      1
+    ],
+    "component_cycles_zero_based": [
+      [
+        0
+      ],
+      [
+        1
+      ]
+    ],
+    "crossing_signs": {
+      "C1": 1,
+      "C2": 1
+    },
+    "gauss_words_from_braid": [
+      [
+        {
+          "crossing": "X",
+          "encounter": "O",
+          "sign": 1
+        },
+        {
+          "crossing": "Y",
+          "encounter": "U",
+          "sign": 1
+        }
+      ],
+      [
+        {
+          "crossing": "X",
+          "encounter": "U",
+          "sign": 1
+        },
+        {
+          "crossing": "Y",
+          "encounter": "O",
+          "sign": 1
+        }
+      ]
+    ],
+    "gauss_words_from_map": [
+      [
+        {
+          "crossing": "X",
+          "encounter": "O",
+          "sign": 1
+        },
+        {
+          "crossing": "Y",
+          "encounter": "U",
+          "sign": 1
+        }
+      ],
+      [
+        {
+          "crossing": "X",
+          "encounter": "U",
+          "sign": 1
+        },
+        {
+          "crossing": "Y",
+          "encounter": "O",
+          "sign": 1
+        }
+      ]
+    ],
+    "map_component_representatives": {
+      "K1": [
+        "a",
+        "C"
+      ],
+      "K2": [
+        "b",
+        "D"
+      ]
+    },
+    "cross_check": true,
+    "linking_number": 1
+  },
+  "crossing_free_controls": {
+    "unknot": {
+      "braid_strands": 1,
+      "braid_word": [],
+      "crossings": 0,
+      "components": 1,
+      "gauss_words": [
+        []
+      ]
+    },
+    "unlink_2": {
+      "braid_strands": 2,
+      "braid_word": [],
+      "crossings": 0,
+      "components": 2,
+      "gauss_words": [
+        [],
+        []
+      ]
+    },
+    "empty_link": {
+      "braid_strands": 0,
+      "braid_word": [],
+      "crossings": 0,
+      "components": 0,
+      "gauss_words": []
+    }
+  },
+  "limitations": [
+    "The verifier checks fixed, explicitly specified examples; it is not a general parser for braid words or arbitrary rotation systems.",
+    "The map-to-sign assignment uses the positive-braid calibration inherited from Stage 513; a rotation system alone does not determine crossing signs.",
+    "Equality of these encodings for this fixture is a consistency certificate, not a general theorem that Gauss data classify links.",
+    "No general Reidemeister equivalence or ambient isotopy decision procedure is implemented."
+  ],
   "verifier": "scripts/hopf_three_encoding_stage565.py"
 }

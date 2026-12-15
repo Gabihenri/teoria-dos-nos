@@ -1,22 +1,37 @@
 {
   "stage": 430,
-  "status": "verifier_published_execution_pending",
+  "status": "verified",
+  "workflow_run": 49527573312,
+  "job_id": 152483055525,
+  "workflow_url": "https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49527573312",
   "verifier": "scripts/borromean_stage430_integral_core_h1_smith.py",
-  "method": "Integer fundamental-cycle coordinates from a deterministic spanning tree; exact Smith normal form of the projected 2-cell boundary relation matrix.",
-  "expected_matrix_shape": [
+  "compact_core_chain_counts": {
+    "C0": 128,
+    "C1": 800,
+    "C2": 1248,
+    "C3": 576
+  },
+  "graph_cycle_rank": 673,
+  "cycle_relation_matrix_shape": [
     673,
     1248
   ],
-  "expected_modular_ranks": {
+  "smith_nonzero_diagonal_count": 670,
+  "smith_nonunit_invariant_factors": [],
+  "modular_cross_checks": {
     "2": 670,
     "3": 670,
     "1000003": 670
   },
-  "target_claim": "H1(M;Z) = Z^3 only if Smith rank is 670 and every nonzero invariant factor is 1.",
+  "integral_homology": {
+    "H1_free_rank": 3,
+    "H1_torsion_invariant_factors": [],
+    "conclusion": "H1(M;Z) is free abelian of rank 3."
+  },
+  "method": "Exact Smith normal form of the integer 673x1248 matrix obtained by projecting all 2-cell boundaries to the fundamental-cycle coordinates of a deterministic spanning tree. Every nonzero Smith invariant factor is 1.",
   "limitations": [
-    "No completed Smith-form run observed yet.",
-    "Does not compute integral boundary-torus inclusion maps.",
-    "No peripheral meridian-longitude identification or geometric cusp-label matching."
-  ],
-  "workflow_run": "not_observed"
+    "This computes H1 of the compact core only, not yet the integral inclusion maps from the boundary tori.",
+    "No peripheral meridian-longitude basis or geometric cusp-label matching is identified.",
+    "No higher homology or cup products are computed."
+  ]
 }

@@ -1,6 +1,6 @@
 {
   "stage": 457,
-  "status": "locally_verified_exact_symbolic_calculation_ci_pending",
+  "status": "verified_exact_symbolic_calculation_and_ci_success",
   "knot": "right-handed trefoil",
   "seifert_matrix": [
     [
@@ -30,5 +30,5 @@
     "Fox_gcd_matches_Seifert_polynomial": true,
     "symmetric_Laurent_normalization": true
   },
-  "note": "Algebraic expressions independently evaluated exactly with SymPy in the working session; GitHub Actions execution still pending."
+  "note": "Exact symbolic checks passed locally and in GitHub Actions run 49539344496."
 }

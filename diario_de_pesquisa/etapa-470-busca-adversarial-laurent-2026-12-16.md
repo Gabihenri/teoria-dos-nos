@@ -24,3 +24,10 @@ Os polinômios das palavras finais são comparados exatamente com a DP SymPy. A 
 Estudar as palavras encontradas, procurar padrões estruturais e testar se as maiores pontuações persistem sob aumento do comprimento e mudanças de semente.
 
 **Status:** aguardando CI.
+
+
+## Resultados homologados — CI 49544429532 e exportação 49544580377
+
+As três buscas passaram, e as palavras testemunhas completas foram persistidas no certificado. A testemunha de 3 fios e 24 cruzamentos alcançou suporte máximo 17 por estado, 65 termos no total por camada e coeficiente máximo de 9 bits. A de 2 fios e 32 cruzamentos alcançou suporte 15 por estado, enquanto a de 4 fios e 16 cruzamentos alcançou 14 estados vivos e 93 termos totais. Todas as palavras completas e seus prefixos passaram na comparação exata com a DP SymPy.
+
+A busca é gulosa e os resultados são testemunhas explícitas, não máximos globais. O caso de 3 fios supera o suporte 15 da amostra aleatória da Etapa 469.

@@ -1,0 +1,22 @@
+{
+  "stage": 380,
+  "candidate_states": 0,
+  "wirtinger_states": 0,
+  "candidate_states_by_depth": {
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "3": 0
+  },
+  "wirtinger_states_by_depth": {
+    "0": 0,
+    "1": 0,
+    "2": 0,
+    "3": 0
+  },
+  "intersection_count": 0,
+  "bounded_ac_equivalence_found": false,
+  "explicit_ac_path": null,
+  "previous_stage": 379,
+  "status": "pending_computation"
+}

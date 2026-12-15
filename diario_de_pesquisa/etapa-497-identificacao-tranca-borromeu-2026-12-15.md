@@ -55,4 +55,4 @@ A candidata `(σ₁σ₂⁻¹)³` está identificada como o fecho padrão dos an
 
 Isso fecha a correção de identificação iniciada na Stage 495. Não transforma as buscas de largura da DP das etapas 489–494 em resultados topológicos sobre os Borromeanos: aquelas experiências continuam ligadas às apresentações e fechos específicos que efetivamente examinaram.
 
-Nenhuma alegação de originalidade ou prioridade é feita. A bibliografia permanece preliminar. O estudo segue em andamento.
+A CI da branch `main` aprovou a reprodução exata do certificado (run 49595033745). Nenhuma alegação de originalidade ou prioridade é feita. A bibliografia permanece preliminar. O estudo segue em andamento.

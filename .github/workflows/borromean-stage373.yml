@@ -1,0 +1,33 @@
+name: Borromean Stage 373 braid-axis peripheral group
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage373_braid_axis_peripheral_group.py"
+      - "certificados/borromean_stage372_closed_braid_axis_candidate.json"
+      - "certificados/borromean_stage373_braid_axis_peripheral_group.json"
+      - ".github/workflows/borromean-stage373.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  verify-stage373:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Recompute Artin action and peripheral words
+        run: |
+          python scripts/borromean_stage373_braid_axis_peripheral_group.py
+          git diff --exit-code -- certificados/borromean_stage373_braid_axis_peripheral_group.json
+      - name: Preserve certificate
+        uses: actions/upload-artifact@v4
+        with:
+          name: borromean-stage373-certificate
+          path: certificados/borromean_stage373_braid_axis_peripheral_group.json
+          if-no-files-found: error

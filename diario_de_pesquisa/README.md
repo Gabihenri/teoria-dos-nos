@@ -1,3 +1,4 @@
+- [Etapa 496 — recuperação e auditoria da trilha experimental](etapa-496-auditoria-trilha-experimental-2026-12-15.md) — recupera as Etapas 487–495 da branch experimental; delimita a cobertura independente a 2/64 shards, confirma que a largura da DP é dependente da apresentação e deixa a candidata de três fios sob identificação topológica adicional.
 - [Etapa 495 — correção da identificação do enlace](etapa-495-correcao-identificacao-enlace-2026-12-15.md) — reclassifica as buscas das Etapas 470/494; demonstra que a palavra-base experimental da 494 fecha em duas componentes e não é Borromeu. CI aprovada (run 49593730196).
 - [Etapa 480 — vizinhança de reescritas locais de tranças](etapa-480-reescritas-locais-trancas-2026-12-15.md) — compara representantes shortlex com comutações distantes, relações de Yang–Baxter e inserções de pares inversos; CI em fila.
 # Diário de pesquisa

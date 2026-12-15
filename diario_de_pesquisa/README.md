@@ -494,3 +494,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa 246 — Restrições geométricas para as classes de vértices do toro da strand — 15/12/2026](etapa-246-restricoes-geometricas-classes-vertices-strand-2026-12-15.md) — perfil de graus usado como filtro; correspondência geométrica requer isomorfismo marcado que preserve incidências e orientações.
 
 - [Etapa 247 — Auditoria visual das ocorrências Δᵢʲ na cúspide da strand — 15/12/2026](etapa-247-auditoria-visual-ocorrencias-triangulos-strand-2026-12-15.md) — distingue rótulos de tetraedro da identificação dos índices locais; a enumeração exige incidências completas dos 24 triângulos.
+
+- [Etapa 248 — Errata na rotulagem da última linha da Tabela 2.2 — 15/12/2026](etapa-248-errata-rotulagem-tabela-22-2026-12-15.md) — documenta a duplicação de Δ₄¹ na linha do tetraedro 7 e a correção cruzada para Δ₄² pela Figura 2.3(b).

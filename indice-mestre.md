@@ -1,4 +1,5 @@
-- [Etapa 535 — resíduo local da extensão central](diario_de_pesquisa/etapa-535-residuo-local-extensao-central-2026-12-15.md) — identifica candidato adicional sq mod Δ; ação completa de Aut(Γ) pendente; CI pendente.
+- [Etapa 535 — resíduo local da extensão central](diario_de_pesquisa/etapa-535-residuo-local-extensao-central-2026-12-15.md) — identifica candidato adicional sq mod Δ; ação completa de Aut(Γ) pendente; CI aprovada.
+
 - [Etapa 534 — invariantes dos grupos não esféricos](diario_de_pesquisa/etapa-534-invariantes-grupos-nao-esfericos-2026-12-15.md) — recupera Δ pelo quociente central e |p| por H₁; suficiência da classificação fica em aberto; CI aprovada.
 
 - [Etapa 533 — invariantes completos dos grupos esféricos](diario_de_pesquisa/etapa-533-invariantes-completos-grupos-esfericos-2026-12-15.md) — razão |G|/|Z(G)| recupera Δ; centro recupera |p|; CI aprovada.

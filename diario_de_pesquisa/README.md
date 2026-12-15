@@ -370,3 +370,6 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 
 
 - [Etapa 193 — Preparação e auditoria combinatória do grau cinco — 14/12/2026](etapa-193-preparacao-grau-cinco-borromeanos-2026-12-14.md) — registra as 48 palavras de Lyndon e delimita as relações ainda necessárias para determinar G₅/G₆.
+
+
+- [Etapa 194 — Expansões de Magnus exatas até peso cinco — 14/12/2026](etapa-194-expansoes-magnus-peso-cinco-borromeanos-2026-12-14.md) — registra os termos de graus três, quatro e cinco dos relatores e a auditoria do produto R₁R₂R₃.

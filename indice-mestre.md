@@ -322,3 +322,6 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 
 
 - [Etapa 193 — Preparação e auditoria combinatória do grau cinco](diario_de_pesquisa/etapa-193-preparacao-grau-cinco-borromeanos-2026-12-14.md) — confirma rank L₅(3)=48 por Witt e enumeração Lyndon; deixa explicitamente em aberto o quociente G₅/G₆ até a auditoria das syzygies.
+
+
+- [Etapa 194 — Expansões de Magnus exatas até peso cinco](diario_de_pesquisa/etapa-194-expansoes-magnus-peso-cinco-borromeanos-2026-12-14.md) — calcula exatamente os termos homogêneos dos três relatores até grau cinco, verifica simetria cíclica e o levantamento da relação de Jacobi; G₅/G₆ permanece em aberto.

@@ -512,3 +512,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa 255 — Leitura estrutural das Figuras 2.1(c) e 2.3(b) — 15/12/2026](etapa-255-leitura-estrutural-figuras-21c-23b-2026-12-15.md) — inventaria pontos coloridos, diagonais, malha e rótulos das figuras; não infere identificações não documentadas.
 
 - [Etapa 256 — Inventário de ocorrências gráficas da cúspide da strand — 15/12/2026](etapa-256-inventario-ocorrencias-graficas-cuspide-strand-2026-12-15.md) — coordenadas visuais provisórias e limites da transcrição da Figura 2.3(b).
+
+- [Etapa 257 — Esqueleto de incidências da Figura 2.3(b) — 15/12/2026](etapa-257-esqueleto-incidencias-figura-23b-2026-12-15.md) — coordenadas (v_{i,j}), 15 posições e 22 segmentos ortogonais; não confunde o esqueleto com a triangulação completa.

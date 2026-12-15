@@ -304,3 +304,6 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 
 
 - [Etapa 171 — Fundamentos dos diagramas de nós — 14/12/2026](etapa-171-fundamentos-diagramas-nos-2026-12-14.md) — definições de nós tame, enlaces, projeções regulares, informação sobre/por baixo e número de cruzamentos.
+
+
+- [Etapa 172 — Teorema de Reidemeister — 14/12/2026](etapa-172-teorema-reidemeister-2026-12-14.md) — formaliza os três movimentos, as duas implicações do teorema e as ressalvas sobre framing e orientação.

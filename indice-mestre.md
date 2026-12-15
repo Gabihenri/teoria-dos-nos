@@ -256,3 +256,6 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 
 
 - [Etapa 171 — Fundamentos dos diagramas de nós](diario_de_pesquisa/etapa-171-fundamentos-diagramas-nos-2026-12-14.md) — distingue nó espacial, projeção regular e diagrama; define o número de cruzamentos do diagrama e o mínimo da classe.
+
+
+- [Etapa 172 — Teorema de Reidemeister](diario_de_pesquisa/etapa-172-teorema-reidemeister-2026-12-14.md) — enunciado, preservação por RI–RIII e esboço da suficiência via eventos singulares genéricos.

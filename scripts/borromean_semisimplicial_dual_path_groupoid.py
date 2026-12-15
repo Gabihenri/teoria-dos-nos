@@ -47,13 +47,25 @@ def alternate_dual_path(adjacency,start,target,blocked):
 
 
 def local_cell_path(tetrahedra,face_edges,target_triangle):
-    cells=[(tetrahedra[0],"P")]
+    # Return ordered local occurrences of the barycentric edge path.
+    # Across a paired hexagon, the source and target face occurrences are
+    # distinct locally but represent the same quotient barycenter.
+    steps=[]
+    quotient_vertex_cells=[(tetrahedra[0],"P")]
     for edge in face_edges:
-        cells.append((edge["source_tetrahedron"],"H",edge["source_hexagon"]))
-        cells.append((edge["target_tetrahedron"],"P"))
-    cells.append((target_triangle[0],"T",target_triangle[1]))
-    return cells
-
+        source_poly=(edge["source_tetrahedron"],"P")
+        source_hex=(edge["source_tetrahedron"],"H",edge["source_hexagon"])
+        target_hex=(edge["target_tetrahedron"],"H",edge["target_hexagon"])
+        target_poly=(edge["target_tetrahedron"],"P")
+        steps.append((source_poly,source_hex))
+        quotient_vertex_cells.append(source_hex)
+        quotient_vertex_cells.append(target_poly)
+        steps.append((target_hex,target_poly))
+    last_poly=(tetrahedra[-1],"P")
+    target_face=(target_triangle[0],"T",target_triangle[1])
+    steps.append((last_poly,target_face))
+    quotient_vertex_cells.append(target_face)
+    return steps,quotient_vertex_cells
 
 def cell_dimension(cell):
     return 3 if cell[1]=="P" else 2
@@ -133,24 +145,22 @@ def main():
     generator={edge:f"g{i+1}" for i,edge in enumerate(non_tree)}
 
     def lifted_path_word(tetrahedra,face_edges):
-        local=local_cell_path(tetrahedra,face_edges,TARGET_TRIANGLE)
-        quotient_vertices=[root_of[(cell,)] for cell in local]
+        local_steps,local_vertices=local_cell_path(tetrahedra,face_edges,TARGET_TRIANGLE)
+        quotient_vertices=[root_of[(cell,)] for cell in local_vertices]
         word=[]
-        edge_roots=[]
-        for a,b in zip(local,local[1:]):
+        for i,(a,b) in enumerate(local_steps):
             e=root_of[flag_edge_key(a,b)]
-            edge_roots.append(e)
+            source,target=quotient_vertices[i:i+2]
+            endpoints=edge_data[e]
             if e in tree_edges:
                 continue
-            source,target=quotient_vertices[len(edge_roots)-1:len(edge_roots)+1]
-            endpoints=edge_data[e]
             if (source,target)==endpoints:
                 word.append((generator[e],1))
             elif (source,target)==(endpoints[1],endpoints[0]):
                 word.append((generator[e],-1))
             else:
                 raise AssertionError(("edge orientation mismatch",a,b,source,target,endpoints))
-        return reduce_word(word),[repr(v) for v in quotient_vertices],len(edge_roots)
+        return reduce_word(word),[repr(v) for v in quotient_vertices],len(local_steps)
 
     direct_word,direct_vertices,direct_edge_count=lifted_path_word(direct_tets,direct_faces)
     alternate_word,alternate_vertices,alternate_edge_count=lifted_path_word(alt_tets,alt_faces)

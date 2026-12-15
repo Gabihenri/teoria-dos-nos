@@ -1,0 +1,34 @@
+name: Borromean Stage 411 Axis Longitude Peripheral Marking
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage411_axis_longitude_peripheral_marking.py"
+      - "certificados/borromean_stage373_braid_axis_peripheral_group.json"
+      - "certificados/borromean_stage329_explicit_wirtinger_isomorphism.json"
+      - "certificados/borromean_stage330_cyclic_peripheral_markings.json"
+      - "certificados/borromean_stage338_singular_axis_generator.json"
+      - "certificados/borromean_stage410_exact_normal_closure_equality.json"
+      - ".github/workflows/borromean-stage411.yml"
+permissions:
+  contents: write
+jobs:
+  verify-stage411:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Audit axis longitude under marked isomorphisms
+        run: python scripts/borromean_stage411_axis_longitude_peripheral_marking.py
+      - name: Publish certificate
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add certificados/borromean_stage411_axis_longitude_peripheral_marking.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Add Stage 411 axis longitude peripheral marking certificate"
+            git pull --rebase origin main
+            git push
+          fi

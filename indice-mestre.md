@@ -634,3 +634,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 - [Etapa 360 — Limite de Smith para o número de componentes singulares](diario_de_pesquisa/etapa-360-limite-smith-componentes-singulares-2026-12-15.md) — prova (1\leq r\leq3), sem determinar a contagem exata.
 
 - [Etapa 361 — Contagem exata por preenchimento meridiano e teoria de Smith](diario_de_pesquisa/etapa-361-contagem-exata-smith-preenchimento-meridiano-2026-12-15.md) — conclui que o enlace geodésico singular tem exatamente uma componente.
+
+- [Etapa 362 — O eixo singular é um nó trivial: conjectura de Smith](diario_de_pesquisa/etapa-362-eixo-unknot-conjectura-smith-2026-12-15.md) — o círculo fixo é um unknot em (S^3).

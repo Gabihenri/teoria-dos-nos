@@ -1,0 +1,65 @@
+name: Borromean Stage 583-X Six-Cell Van Kampen Audit
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage583x_prepare_finalize.py"
+      - "scripts/borromean_stage583x_six_cell_van_kampen.cpp"
+      - ".github/workflows/borromean-stage583x-six-cell-van-kampen.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Download Stage 582 candidate archive
+        uses: actions/download-artifact@v4
+        with:
+          name: borromean-stage582-s4-conjugated-filter
+          run-id: 49638601743
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: stage582_artifact
+      - name: Download Stage 583-A Stallings audit
+        uses: actions/download-artifact@v4
+        with:
+          name: borromean-stage583a-stallings-basis-audit
+          run-id: 49642903414
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: stage583a_artifact
+      - name: Download Stage 583-D four-cell certificate
+        uses: actions/download-artifact@v4
+        with:
+          name: borromean-stage583d-four-cell-van-kampen-audit
+          run-id: 49644483622
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: stage583d_artifact
+      - name: Download Stage 583-F S5 survivors
+        uses: actions/download-artifact@v4
+        with:
+          name: borromean-stage583f-s5-finite-quotient-obstruction
+          run-id: 49646800907
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: stage583f_artifact
+      - name: Prepare all 684 S4 survivors and S5 partition
+        run: python scripts/borromean_stage583x_prepare_finalize.py prepare
+      - name: Compile exact packed-word verifier
+        run: g++ -O3 -std=c++17 scripts/borromean_stage583x_six_cell_van_kampen.cpp -o /tmp/borromean-stage583x
+      - name: Run four-, five-, and six-cell bounded searches
+        run: /tmp/borromean-stage583x < stage583x_candidates.txt > stage583x_cpp_results.txt
+      - name: Reconcile certificates and write Stage 583-X JSON
+        run: python scripts/borromean_stage583x_prepare_finalize.py finalize
+      - name: Upload Stage 583-X certificate
+        uses: actions/upload-artifact@v4
+        with:
+          name: borromean-stage583x-six-cell-van-kampen-audit
+          path: certificados/borromean_stage583x_six_cell_van_kampen_audit.json
+          if-no-files-found: error

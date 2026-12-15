@@ -44,7 +44,7 @@ def main():
  psi_num={i:red(tuple(gi[n]*e for n,e in psi[m])) for i,m in enumerate(("m1","m2","m3"),1)}
  # Candidate closure relators are x_i^-1 beta(x_i); replace x_i by m_i,
  # then transport m_i to g words using the certified inverse Nielsen map.
- mi={"m1":1,"m2":2,"m3":3}
+ mi={"x1":1,"x2":2,"x3":3}
  rs={i:from_rows(b["borromean_filling"]["closure_relators"][f"r{i}"],mi) for i in (1,2,3)}
  transported={i:sub(rs[i],psi_num) for i in (1,2,3)}
  ab=t["source_presentation"]["distinct_relators_after_tietze"]

@@ -54,3 +54,10 @@ Isso é uma obstrução homológica relativa a esse grupo de automorfismos. Não
 ## Próxima etapa
 
 Etapa 325: procurar uma marcação externa que determine simultaneamente a componente, o sentido do meridiano positivo e a orientação longitudinal. Priorizar dados geométricos verificáveis do modelo de triangulação e do diagrama publicado; se não houver dados suficientes, registrar formalmente a subdeterminação, sem inferir uma identificação a partir da compatibilidade em \(S_3\).
+
+## Esclarecimento posterior — Etapa 327
+
+A obstrução acima refere-se apenas a automorfismos internos da triangulação, expressos na mesma base ordenada da cúspide. Ela não deve ser interpretada como obstrução a um mapa periférico entre a cúspide e o diagrama de Meilhan.
+
+A Etapa 327 mostrou que a base-alvo (meridiano positivo, longitude preferida orientada ao longo da componente) tem orientação oposta à base de fronteira positiva do exterior. Por isso, a matriz \(\operatorname{diag}(1,-1)\), embora não seja induzida por um automorfismo da triangulação, tem grau orientado +1 quando considerada como mapa para essa base-alvo. A inversão longitudinal da Etapa 323 é, portanto, compatível com um mapa periférico orientado.
+

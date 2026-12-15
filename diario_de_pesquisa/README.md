@@ -748,3 +748,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa 390 — produtos de conjugados e interação em grau seis — 15/12/2026](etapa-390-produtos-de-conjugados-grau-seis-2026-12-15.md) — cálculo truncado exato de produtos e comutadores de conjugados.
 
 - [Etapa 391 — ideal bilateral de Magnus e syzygies com coeficientes variáveis — 15/12/2026](etapa-391-ideal-bilateral-magnus-syzygies-grau-cinco-2026-12-15.md) — teste exato de pertinência bilateral com multiplicadores até grau 2.
+
+- [Etapa 392 — módulo de syzygies bilaterais e interseção dos ideais truncados — 15/12/2026](etapa-392-modulo-syzygies-bilaterais-grau-cinco-2026-12-15.md) — núcleo exato da matriz 351×204 e base cruzada da interseção.

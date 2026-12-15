@@ -71,6 +71,7 @@ def main():
         "equation_count": len(equations),
         "matrix_nonzero_count": nonzeros,
         "free_edge_roots": free_edges,
+        "boundary_edge_values": {str(root): int(U_mu[root]) for root in strand_boundary_edges},
         "equations": [
             {"coefficients": row, "rhs": rhs}
             for row, rhs in equations

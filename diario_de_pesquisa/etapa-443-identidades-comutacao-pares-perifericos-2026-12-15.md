@@ -30,4 +30,6 @@ Temos três pares algébricos ((m_i,\lambda_i)) comutantes na apresentação de 
 
 A etapa não compara ainda os seis laços baseados da Etapa 439 com esses candidatos por conjugação no grupo quociente. Também não prova a normalização geométrica de linking zero para os três componentes, nem constrói homeomorfismo ambiente.
 
-**Status:** aguardando CI.
+**Status:** verificado — GitHub Actions run [49533339319](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49533339319), job `verify-stage443`, success.
+
+A execução confirmou os três relatores termo a termo e verificou que cada comutador `[lambda_i,m_i]` é o conjugado `lambda_i^-1 R_i^-1 lambda_i`. Os três certificados são positivos e explícitos.

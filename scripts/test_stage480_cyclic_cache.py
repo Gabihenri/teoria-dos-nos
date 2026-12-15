@@ -48,6 +48,26 @@ class CyclicProfileCacheTests(unittest.TestCase):
         self.assertEqual(cuts, len(word))
         self.assertIsNotNone(best)
 
+
+    def test_cached_profiles_match_independent_dp_for_every_rotation(self):
+        word = ((0, 1), (0, -1), (0, 1), (0, -1))
+        base_polynomial, _ = stage.run_profile(2, word)
+        cache = {}
+        _, cuts, evaluations = stage.profile_best(
+            2, word, tuple(), base_polynomial, cache
+        )
+        canonical = stage.cyclic_key(word)
+        cached = cache[(2, canonical)]
+        independent = {}
+        for shift in range(len(canonical)):
+            rotated = canonical[shift:] + canonical[:shift]
+            if rotated not in independent:
+                _, layers = stage.run_profile(2, rotated)
+                independent[rotated] = list(stage.objective(layers))
+        self.assertEqual(cached, independent)
+        self.assertEqual(evaluations, len(independent))
+        self.assertEqual(cuts, len(word))
+
     def test_cached_second_lookup_performs_no_new_dp(self):
         word = ((0, 1), (0, -1), (0, 1), (0, -1))
         calls = []

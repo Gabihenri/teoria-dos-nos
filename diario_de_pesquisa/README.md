@@ -694,3 +694,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa 363 — Nó quociente trivial e número de ligação três — 15/12/2026](etapa-363-no-quociente-e-ligacao-tres-2026-12-15.md)
 
 - [Etapa 364 — Cobertura não ramificada e dado periférico ausente — 15/12/2026](etapa-364-cobertura-nao-ramificada-lacuna-periferica-2026-12-15.md)
+
+- [Etapa 365 — Inclusão homológica de índice três no recobrimento cíclico — 15/12/2026](etapa-365-inclusao-homologica-indice-tres-2026-12-15.md)

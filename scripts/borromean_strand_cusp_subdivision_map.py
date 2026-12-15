@@ -195,9 +195,10 @@ def main():
 
     # Pull back peripheral cocycles by the last-vertex map sd(T_s) -> T_s.
     # A barycenter of an old cell is sent to its largest global vertex.
-    old_edge_by_endpoints = {
-        cusp.ends(orbit[0]): f"e{i:02}"
+    side_to_edge_for_pullback = {
+        side: f"e{i:02}"
         for i, orbit in enumerate(cusp.orbits, 1)
+        for side in orbit
     }
 
     def global_vertices_of_cell(cell):
@@ -218,26 +219,43 @@ def main():
     def last_vertex(cell):
         return max(global_vertices_of_cell(cell))
 
-    def old_cochain_value(cochain, start, finish):
+    def old_edge_for_flag(flag):
+        tet, ideal_vertex = flag[0][0], flag[0][2]
+        triangle = (tet, ideal_vertex)
+        labels_here = cusp.labels(triangle)
+        images = {label: cusp.V[triangle][labels_here.index(label)]
+                  for label in labels_here}
+        start_cell, finish_cell = flag
+        start_vertex, finish_vertex = last_vertex(start_cell), last_vertex(finish_cell)
+        local_pair = {
+            label for label, image in images.items()
+            if image in (start_vertex, finish_vertex)
+        }
+        assert len(local_pair) == 2, (flag, images, start_vertex, finish_vertex)
+        opposite = next(label for label in labels_here if label not in local_pair)
+        return side_to_edge_for_pullback[(triangle, opposite)], start_vertex, finish_vertex
+
+    def old_cochain_value(cochain, edge, start, finish):
         if start == finish:
             return 0
-        endpoints = tuple(sorted((start, finish)))
-        edge = old_edge_by_endpoints[endpoints]
+        orbit = cusp.orbits[int(edge[1:]) - 1]
+        endpoints = cusp.ends(orbit[0])
+        assert set((start, finish)) == set(endpoints)
         value = cochain[int(edge[1:]) - 1]
         return value if (start, finish) == endpoints else -value
 
     def pullback_by_last_vertex(cochain):
         values = {}
         for root, group in groups.items():
-            if len(group[0]) != 2:
+            if root not in strand_roots or len(group[0]) != 2:
                 continue
             oriented_images = {
-                (last_vertex(occurrence[0]), last_vertex(occurrence[1]))
+                old_edge_for_flag(occurrence)
                 for occurrence in group
             }
             assert len(oriented_images) == 1, (root, oriented_images)
-            start, finish = next(iter(oriented_images))
-            values[root] = old_cochain_value(cochain, start, finish)
+            edge, start, finish = next(iter(oriented_images))
+            values[root] = old_cochain_value(cochain, edge, start, finish)
         return values
 
     U_mu = pullback_by_last_vertex(cusp.u_mu)

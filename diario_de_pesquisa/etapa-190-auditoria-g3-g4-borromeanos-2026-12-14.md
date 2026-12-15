@@ -38,7 +38,7 @@ r_3&=[X_3,[X_1,X_2]].
 \]
 Aqui o colchete é o da álgebra de Lie associada, isto é, \([A,B]=AB-BA\) na álgebra tensorial.
 
-A expansão de Magnus truncada no grau três verifica diretamente que os termos de graus zero, um e dois dos \(R_i\) desaparecem e que os termos homogêneos de grau três são exatamente \(r_1,r_2,r_3\).
+A expansão de Magnus truncada no grau três verifica diretamente que, após subtrair o termo constante 1, as partes homogêneas de graus um e dois dos \(R_i\) são nulas e que os termos homogêneos de grau três são exatamente \(r_1,r_2,r_3\).
 
 ## 3. Dimensão do espaço livre de grau três
 

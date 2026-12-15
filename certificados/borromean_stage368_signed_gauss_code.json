@@ -35,87 +35,73 @@
   },
   "signed_gauss_words": {
     "component_1": [
-      [
-        "C6",
-        "U",
-        -1
-      ],
-      [
-        "C2",
-        "O",
-        -1
-      ],
-      [
-        "C1",
-        "U",
-        -1
-      ],
-      [
-        "C4",
-        "O",
-        1
-      ]
+      {
+        "crossing": "C6",
+        "encounter": "U",
+        "sign": 1
+      },
+      {
+        "crossing": "C2",
+        "encounter": "O",
+        "sign": -1
+      },
+      {
+        "crossing": "C1",
+        "encounter": "U",
+        "sign": -1
+      },
+      {
+        "crossing": "C4",
+        "encounter": "O",
+        "sign": 1
+      }
     ],
     "component_2": [
-      [
-        "C4",
-        "U",
-        1
-      ],
-      [
-        "C3",
-        "O",
-        -1
-      ],
-      [
-        "C2",
-        "U",
-        -1
-      ],
-      [
-        "C5",
-        "O",
-        1
-      ]
+      {
+        "crossing": "C4",
+        "encounter": "U",
+        "sign": 1
+      },
+      {
+        "crossing": "C3",
+        "encounter": "O",
+        "sign": -1
+      },
+      {
+        "crossing": "C2",
+        "encounter": "U",
+        "sign": -1
+      },
+      {
+        "crossing": "C5",
+        "encounter": "O",
+        "sign": 1
+      }
     ],
     "component_3": [
-      [
-        "C5",
-        "U",
-        1
-      ],
-      [
-        "C1",
-        "O",
-        -1
-      ],
-      [
-        "C3",
-        "U",
-        -1
-      ],
-      [
-        "C6",
-        "O",
-        1
-      ]
+      {
+        "crossing": "C5",
+        "encounter": "U",
+        "sign": 1
+      },
+      {
+        "crossing": "C1",
+        "encounter": "O",
+        "sign": -1
+      },
+      {
+        "crossing": "C3",
+        "encounter": "U",
+        "sign": -1
+      },
+      {
+        "crossing": "C6",
+        "encounter": "O",
+        "sign": 1
+      }
     ]
   },
   "pairwise_checks": {
-    "12": {
-      "crossings": [
-        {
-          "crossing": "C2",
-          "sign": -1
-        },
-        {
-          "crossing": "C4",
-          "sign": 1
-        }
-      ],
-      "signed_sum": 0,
-      "linking_number": 0
-    },
     "13": {
       "crossings": [
         {
@@ -124,6 +110,20 @@
         },
         {
           "crossing": "C6",
+          "sign": 1
+        }
+      ],
+      "signed_sum": 0,
+      "linking_number": 0
+    },
+    "12": {
+      "crossings": [
+        {
+          "crossing": "C2",
+          "sign": -1
+        },
+        {
+          "crossing": "C4",
           "sign": 1
         }
       ],

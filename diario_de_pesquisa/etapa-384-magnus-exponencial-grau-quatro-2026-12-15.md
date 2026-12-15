@@ -28,9 +28,9 @@ Sua dimensão é 18.
 Os termos de grau 3 reproduzem as coordenadas da etapa 383. Alinhando esses termos, substituímos cada candidato \(r_i\) por \(r_i^{-1}\). As diferenças nas coordenadas logarítmicas de grau 4 são:
 \[
 \begin{aligned}
-R_1-\log(r_1^{-1}) &: -e_{0021}+e_{0112},\\
-R_2-\log(r_2^{-1}) &: -e_{0212}-e_{0221},\\
-R_3-\log(r_3^{-1}) &: e_{0112}+3e_{0212}+2e_{0221}.
+R_1-\log(r_1^{-1}) &: -e_{0021}+e_{0122},\\
+R_2-\log(r_2^{-1}) &: -e_{0211}-e_{0221},\\
+R_3-\log(r_3^{-1}) &: e_{0122}+3e_{0212}+2e_{0221}.
 \end{aligned}
 \]
 A notação representa diferenças entre coordenadas de logaritmos, não subtração literal de elementos do grupo.
@@ -44,3 +44,7 @@ As palavras específicas não coincidem até inversão no grau 4 sob a identific
 Isso não é uma obstrução à equivalência das apresentações sob conjugação, transformações de Nielsen ou Andrews–Curtis. Não prova desigualdade dos fechos normais, nem decide isomorfismo dos grupos ou equivalência periférica. A etapa seguinte deve testar se as diferenças podem ser explicadas por conjugação e mudanças de relatores compatíveis com o fecho normal.
 
 O script e o certificado usam aritmética racional exata, reconstrução da base de Lyndon e cálculo dos menores maximais.
+
+## Errata de transcrição
+
+A primeira execução do workflow identificou uma transcrição incorreta dos índices de duas coordenadas no vetor esperado do teste. A base e o cálculo exato não foram alterados; corrigimos os índices para \(0122\) e \(0211\), conforme a ordem publicada da base de Lyndon. A execução final deve validar o certificado corrigido.

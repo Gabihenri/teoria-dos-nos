@@ -1,0 +1,38 @@
+name: Borromean Stage 509 Alternate Tree Gauge Massey Invariance
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage509_alternate_tree_gauge_massey.py"
+      - "certificados/borromean_stage433_boundary_torus_meridian_matching.json"
+      - "certificados/borromean_stage437_ambient_induced_boundary_orientations.json"
+      - "certificados/borromean_stage508_oriented_massey_boundary_restriction.json"
+      - ".github/workflows/borromean-stage509.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: stage509-alternate-tree-gauge
+  cancel-in-progress: false
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install exact algebra dependency
+        run: python -m pip install sympy
+      - name: Recompute Massey representative in alternate tree gauge
+        run: python scripts/borromean_stage509_alternate_tree_gauge_massey.py
+      - name: Preserve Stage 509 certificate
+        uses: actions/upload-artifact@v4
+        with:
+          name: borromean-stage509-alternate-tree-gauge-massey
+          path: certificados/borromean_stage509_alternate_tree_gauge_massey.json
+          if-no-files-found: error
+          retention-days: 90

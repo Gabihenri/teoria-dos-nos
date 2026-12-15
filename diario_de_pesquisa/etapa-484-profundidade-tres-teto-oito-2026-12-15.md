@@ -28,3 +28,23 @@ Mesmo que todos os shards passem, o resultado será limitado à profundidade tr�
 ## Estado inicial
 
 Branch experimental: stage484-artin-depth-three-length-eight. A branch main não será modificada.
+
+
+
+## Auditoria parcial — quatro shards de dois fios
+
+Os quatro shards de dois fios concluíram com sucesso. Os quatro certificados foram baixados, inspecionados e passaram em todos os controles internos. A enumeração independente reproduziu as cardinalidades e os quatro hashes SHA-256 das partições de raízes.
+
+Totais parciais (que neste caso cobrem integralmente as nove raízes de dois fios):
+
+- 9 raízes;
+- 394 extremos não triviais somados por raiz;
+- 996 transições dirigidas;
+- 1.680 inserções livres podadas pelo teto oito;
+- 18.064 cortes cíclicos perfilados;
+- 18.392 avaliações DP exatas;
+- 0 raízes com melhoria estrita.
+
+Distribuição de extremos novos por camada BFS, somada por raiz: camada 1 = 38; camada 2 = 154; camada 3 = 202. A comparação com a etapa 483 mostra que a terceira camada acrescentou 202 extremos neste conjunto, e que a expansão passou a podar inserções livres por causa do teto oito. Não houve melhoria estrita.
+
+Os 16 shards de três fios ainda estão em execução. Portanto, não há conclusão agregada da etapa 484.

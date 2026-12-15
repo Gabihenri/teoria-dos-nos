@@ -358,3 +358,6 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 
 
 - [Etapa 205 — Completamento exato em peso oito e classificação de G₈/G₉](diario_de_pesquisa/etapa-205-completamento-peso-oito-classificacao-g8-g9-borromeanos-2026-12-14.md) — posto racional 429 para as relações de Lie, 648 levantamentos e forma de Smith unitária; G₈/G₉ ≅ Z³⁸¹.
+
+
+- [Etapa 206 — Peso nove: auditoria combinatória e preparação do completamento](diario_de_pesquisa/etapa-206-peso-nove-auditoria-combinatoria-preparacao-2026-12-14.md) — Witt: dim L₉(3)=2184; 21324 multiplicadores bilaterais; 9841 coordenadas inferiores.

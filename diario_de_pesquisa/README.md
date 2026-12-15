@@ -406,3 +406,6 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 
 
 - [Etapa 205 — Completamento exato em peso oito e classificação de G₈/G₉ — 14/12/2026](etapa-205-completamento-peso-oito-classificacao-g8-g9-borromeanos-2026-12-14.md) — completamento bilateral exato e certificado integral de Smith em peso oito.
+
+
+- [Etapa 206 — Peso nove: auditoria combinatória e preparação do completamento — 14/12/2026](etapa-206-peso-nove-auditoria-combinatoria-preparacao-2026-12-14.md) — enumeração Lyndon e parâmetros exatos do completamento em peso nove.

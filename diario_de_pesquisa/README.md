@@ -478,3 +478,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa 238 — Correspondência entre rótulos geométricos e vértices locais — 15/12/2026](etapa-238-correspondencia-rotulos-geometricos-vertices-locais-2026-12-15.md) — confirma o que as figuras e a tabela codificam separadamente; ainda não há bijeção local completa nem edge-paths periféricos.
 
 - [Etapa 239 — Reconstrução combinatória do toro da cúspide da strand — 15/12/2026](etapa-239-reconstrucao-combinatoria-toro-cuspide-strand-2026-12-15.md) — tabela combinatória dos triângulos (t,v) e verificação de reciprocidade dos 72 lados orientados.
+
+- [Etapa 240 — Valências do link e restrição das identificações geométricas — 15/12/2026](etapa-240-valencias-link-restricoes-identificacoes-geometricas-2026-12-15.md) — perfil combinatório dos oito vértices; a identificação geométrica segue em aberto.

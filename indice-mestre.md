@@ -510,3 +510,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 - [Etapa 283 — Transporte dos ciclos periféricos para palavras em pi1 — 15/12/2026](diario_de_pesquisa/etapa-283-ciclos-perifericos-em-palavras-pi1-2026-12-15.md) — expressa μs e λs na mesma base semissimplicial: g628⁻¹g583 e g502⁻¹g501g499⁻¹g494g496⁻¹g568; não identifica ainda o meridiano m_i.
 
 - [Etapa 284 — Separação das cúspides e identificação da knot strand — 15/12/2026](diario_de_pesquisa/etapa-284-identificacao-cuspide-knot-strand-2026-12-15.md) — confirma três classes de cúspides (4,24,4), e que μs e λs pertencem à classe de 24 triângulos, identificada documentalmente como knot strand; a correspondência com m₁, m₂ ou m₃ segue não certificada.
+
+- [Etapa 285 — Auditoria da simetria dos rótulos de Wirtinger — 15/12/2026](diario_de_pesquisa/etapa-285-simetria-rotulos-wirtinger-2026-12-15.md) — verifica exatamente a ação cíclica (m_1\mapsto m_2\mapsto m_3\mapsto m_1) na apresentação de Meilhan. A simetria é transitiva; nenhum índice é privilegiado sem uma identificação marcada adicional.

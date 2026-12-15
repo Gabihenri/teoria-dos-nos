@@ -1,0 +1,2765 @@
+{
+  "stage": 305,
+  "status": "signed_cellular_cycle_profiles_and_lefschetz_numbers_verified",
+  "cell_counts": {
+    "C0": 12,
+    "C1": 36,
+    "C2": 24
+  },
+  "group": {
+    "type": "D8",
+    "order": 8
+  },
+  "method": {
+    "C0": "permutation of 12 link vertices",
+    "C1": "permutation of 36 edge orbits with orientation signs",
+    "C2": "permutation of 24 triangles with induced orientation signs",
+    "lefschetz": "trace(F0)-trace(F1)+trace(F2)",
+    "signed_cycle_profile": "cycle lengths with product of orientation signs around each cycle"
+  },
+  "records": [
+    {
+      "C0": {
+        "cycle_lengths": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "fixed_cells": 12,
+        "signed_cycles": [
+          {
+            "length": 1,
+            "orientation_product": 1
+          },
+          {
+            "length": 1,
+            "orientation_product": 1
+          },
+          {
+            "length": 1,
+            "orientation_product": 1
+          },
+          {
+            "length": 1,
+            "orientation_product": 1
+          },
+          {
+            "length": 1,
+            "orientation_product": 1
+          },
+          {
+            "length": 1,
+            "orientation_product": 1
+          },
+          {
+            "length": 1,
+            "orientation_product": 1
+          },
+          {
+            "length": 1,
+            "orientation_product": 1
+          },
+          {
+            "length": 1,
+            "orientation_product": 1
+          },
+          {
+            "length": 1,
+            "orientation_product": 1
+          },
+          {
+            "length": 1,
+            "orientation_product": 1
+          },
+          {
+            "length": 1,
+            "orientation_product": 1
+          }
+        ],
+        "signed_trace": 12
+      },
+      "C1": {
+        "cycle_lengths": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "fixed_cells": 36,
+        "fixed_edge_orientation_signs": {
+          "e01": 1,
+          "e02": 1,
+          "e03": 1,
+          "e04": 1,
+          "e05": 1,
+          "e06": 1,
+          "e07": 1,
+          "e08": 1,
+          "e09": 1,
+          "e10": 1,
+          "e11": 1,
+          "e12": 1,
+          "e13": 1,
+          "e14": 1,
+          "e15": 1,
+          "e16": 1,
+          "e17": 1,
+          "e18": 1,
+          "e19": 1,
+          "e20": 1,
+          "e21": 1,
+          "e22": 1,
+          "e23": 1,
+          "e24": 1,
+          "e25": 1,
+          "e26": 1,
+          "e27": 1,
+          "e28": 1,
+          "e29": 1,
+          "e30": 1,
+          "e31": 1,
+          "e32": 1,
+          "e33": 1,
+          "e34": 1,
+          "e35": 1,
+          "e36": 1
+        },
+        "signed_cycles": [
+          {
+            "length": 1,
+            "orientation_product": 1
+          },
+          {
+            "length": 1,
+            "orientation_product": 1
+          },
+          {
+            "length": 1,
+            "orientation_product": 1
+          },
+          {
+            "length": 1,
+            "orientation_product": 1
+          },
+          {
+            "length": 1,
+            "orientation_product": 1
+          },
+          {
+            "length": 1,
+            "orientation_product": 1
+          },
+          {
+            "length": 1,
+            "orientation_product": 1
+          },
+          {
+            "length": 1,
+            "orientation_product": 1
+          },
+          {
+            "length": 1,
+            "orientation_product": 1
+          },
+          {
+            "length": 1,
+            "orientation_product": 1
+          },
+          {
+            "length": 1,
+            "orientation_product": 1
+          },
+          {
+            "length": 1,
+            "orientation_product": 1
+          },
+          {
+            "length": 1,
+            "orientation_product": 1
+          },
+          {
+            "length": 1,
+            "orientation_product": 1
+          },
+          {
+            "length": 1,
+            "orientation_product": 1
+          },
+          {
+            "length": 1,
+            "orientation_product": 1
+          },
+          {
+            "length": 1,
+            "orientation_product": 1
+          },
+          {
+            "length": 1,
+            "orientation_product": 1
+          },
+          {
+            "length": 1,
+            "orientation_product": 1
+          },
+          {
+            "length": 1,
+            "orientation_product": 1
+          },
+          {
+            "length": 1,
+            "orientation_product": 1
+          },
+          {
+            "length": 1,
+            "orientation_product": 1
+          },
+          {
+            "length": 1,
+            "orientation_product": 1
+          },
+          {
+            "length": 1,
+            "orientation_product": 1
+          },
+          {
+            "length": 1,
+            "orientation_product": 1
+          },
+          {
+            "length": 1,
+            "orientation_product": 1
+          },
+          {
+            "length": 1,
+            "orientation_product": 1
+          },
+          {
+            "length": 1,
+            "orientation_product": 1
+          },
+          {
+            "length": 1,
+            "orientation_product": 1
+          },
+          {
+            "length": 1,
+            "orientation_product": 1
+          },
+          {
+            "length": 1,
+            "orientation_product": 1
+          },
+          {
+            "length": 1,
+            "orientation_product": 1
+          },
+          {
+            "length": 1,
+            "orientation_product": 1
+          },
+          {
+            "length": 1,
+            "orientation_product": 1
+          },
+          {
+            "length": 1,
+            "orientation_product": 1
+          },
+          {
+            "length": 1,
+            "orientation_product": 1
+          }
+        ],
+        "signed_trace": 36
+      },
+      "C2": {
+        "cycle_lengths": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "fixed_cells": 24,
+        "fixed_triangle_orientation_signs": {
+          "(0, 1)": 1,
+          "(0, 2)": 1,
+          "(0, 3)": 1,
+          "(1, 1)": 1,
+          "(1, 2)": 1,
+          "(1, 3)": 1,
+          "(2, 1)": 1,
+          "(2, 2)": 1,
+          "(2, 3)": 1,
+          "(3, 1)": 1,
+          "(3, 2)": 1,
+          "(3, 3)": 1,
+          "(4, 1)": 1,
+          "(4, 2)": 1,
+          "(4, 3)": 1,
+          "(5, 1)": 1,
+          "(5, 2)": 1,
+          "(5, 3)": 1,
+          "(6, 1)": 1,
+          "(6, 2)": 1,
+          "(6, 3)": 1,
+          "(7, 1)": 1,
+          "(7, 2)": 1,
+          "(7, 3)": 1
+        },
+        "signed_cycles": [
+          {
+            "length": 1,
+            "orientation_product": 1
+          },
+          {
+            "length": 1,
+            "orientation_product": 1
+          },
+          {
+            "length": 1,
+            "orientation_product": 1
+          },
+          {
+            "length": 1,
+            "orientation_product": 1
+          },
+          {
+            "length": 1,
+            "orientation_product": 1
+          },
+          {
+            "length": 1,
+            "orientation_product": 1
+          },
+          {
+            "length": 1,
+            "orientation_product": 1
+          },
+          {
+            "length": 1,
+            "orientation_product": 1
+          },
+          {
+            "length": 1,
+            "orientation_product": 1
+          },
+          {
+            "length": 1,
+            "orientation_product": 1
+          },
+          {
+            "length": 1,
+            "orientation_product": 1
+          },
+          {
+            "length": 1,
+            "orientation_product": 1
+          },
+          {
+            "length": 1,
+            "orientation_product": 1
+          },
+          {
+            "length": 1,
+            "orientation_product": 1
+          },
+          {
+            "length": 1,
+            "orientation_product": 1
+          },
+          {
+            "length": 1,
+            "orientation_product": 1
+          },
+          {
+            "length": 1,
+            "orientation_product": 1
+          },
+          {
+            "length": 1,
+            "orientation_product": 1
+          },
+          {
+            "length": 1,
+            "orientation_product": 1
+          },
+          {
+            "length": 1,
+            "orientation_product": 1
+          },
+          {
+            "length": 1,
+            "orientation_product": 1
+          },
+          {
+            "length": 1,
+            "orientation_product": 1
+          },
+          {
+            "length": 1,
+            "orientation_product": 1
+          },
+          {
+            "length": 1,
+            "orientation_product": 1
+          }
+        ],
+        "signed_trace": 24
+      },
+      "H1_action_scalar": 1,
+      "index": 0,
+      "lefschetz_number": 0,
+      "order": 1
+    },
+    {
+      "C0": {
+        "cycle_lengths": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "fixed_cells": 0,
+        "signed_cycles": [
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          }
+        ],
+        "signed_trace": 0
+      },
+      "C1": {
+        "cycle_lengths": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "fixed_cells": 0,
+        "fixed_edge_orientation_signs": {},
+        "signed_cycles": [
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          }
+        ],
+        "signed_trace": 0
+      },
+      "C2": {
+        "cycle_lengths": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "fixed_cells": 0,
+        "fixed_triangle_orientation_signs": {},
+        "signed_cycles": [
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          }
+        ],
+        "signed_trace": 0
+      },
+      "H1_action_scalar": 1,
+      "index": 1,
+      "lefschetz_number": 0,
+      "order": 2
+    },
+    {
+      "C0": {
+        "cycle_lengths": [
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          2
+        ],
+        "fixed_cells": 4,
+        "signed_cycles": [
+          {
+            "length": 1,
+            "orientation_product": 1
+          },
+          {
+            "length": 1,
+            "orientation_product": 1
+          },
+          {
+            "length": 1,
+            "orientation_product": 1
+          },
+          {
+            "length": 1,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          }
+        ],
+        "signed_trace": 4
+      },
+      "C1": {
+        "cycle_lengths": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "fixed_cells": 0,
+        "fixed_edge_orientation_signs": {},
+        "signed_cycles": [
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          }
+        ],
+        "signed_trace": 0
+      },
+      "C2": {
+        "cycle_lengths": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "fixed_cells": 0,
+        "fixed_triangle_orientation_signs": {},
+        "signed_cycles": [
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          }
+        ],
+        "signed_trace": 0
+      },
+      "H1_action_scalar": -1,
+      "index": 2,
+      "lefschetz_number": 4,
+      "order": 2
+    },
+    {
+      "C0": {
+        "cycle_lengths": [
+          1,
+          1,
+          1,
+          1,
+          2,
+          2,
+          2,
+          2
+        ],
+        "fixed_cells": 4,
+        "signed_cycles": [
+          {
+            "length": 1,
+            "orientation_product": 1
+          },
+          {
+            "length": 1,
+            "orientation_product": 1
+          },
+          {
+            "length": 1,
+            "orientation_product": 1
+          },
+          {
+            "length": 1,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          }
+        ],
+        "signed_trace": 4
+      },
+      "C1": {
+        "cycle_lengths": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "fixed_cells": 0,
+        "fixed_edge_orientation_signs": {},
+        "signed_cycles": [
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          }
+        ],
+        "signed_trace": 0
+      },
+      "C2": {
+        "cycle_lengths": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "fixed_cells": 0,
+        "fixed_triangle_orientation_signs": {},
+        "signed_cycles": [
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          }
+        ],
+        "signed_trace": 0
+      },
+      "H1_action_scalar": -1,
+      "index": 3,
+      "lefschetz_number": 4,
+      "order": 2
+    },
+    {
+      "C0": {
+        "cycle_lengths": [
+          1,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "fixed_cells": 2,
+        "signed_cycles": [
+          {
+            "length": 1,
+            "orientation_product": 1
+          },
+          {
+            "length": 1,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          }
+        ],
+        "signed_trace": 2
+      },
+      "C1": {
+        "cycle_lengths": [
+          1,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "fixed_cells": 2,
+        "fixed_edge_orientation_signs": {
+          "e17": -1,
+          "e22": -1
+        },
+        "signed_cycles": [
+          {
+            "length": 1,
+            "orientation_product": -1
+          },
+          {
+            "length": 1,
+            "orientation_product": -1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          }
+        ],
+        "signed_trace": -2
+      },
+      "C2": {
+        "cycle_lengths": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "fixed_cells": 0,
+        "fixed_triangle_orientation_signs": {},
+        "signed_cycles": [
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          }
+        ],
+        "signed_trace": 0
+      },
+      "H1_action_scalar": -1,
+      "index": 4,
+      "lefschetz_number": 4,
+      "order": 2
+    },
+    {
+      "C0": {
+        "cycle_lengths": [
+          1,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "fixed_cells": 2,
+        "signed_cycles": [
+          {
+            "length": 1,
+            "orientation_product": 1
+          },
+          {
+            "length": 1,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          }
+        ],
+        "signed_trace": 2
+      },
+      "C1": {
+        "cycle_lengths": [
+          1,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "fixed_cells": 2,
+        "fixed_edge_orientation_signs": {
+          "e04": -1,
+          "e13": -1
+        },
+        "signed_cycles": [
+          {
+            "length": 1,
+            "orientation_product": -1
+          },
+          {
+            "length": 1,
+            "orientation_product": -1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          }
+        ],
+        "signed_trace": -2
+      },
+      "C2": {
+        "cycle_lengths": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "fixed_cells": 0,
+        "fixed_triangle_orientation_signs": {},
+        "signed_cycles": [
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          },
+          {
+            "length": 2,
+            "orientation_product": 1
+          }
+        ],
+        "signed_trace": 0
+      },
+      "H1_action_scalar": -1,
+      "index": 5,
+      "lefschetz_number": 4,
+      "order": 2
+    },
+    {
+      "C0": {
+        "cycle_lengths": [
+          4,
+          4,
+          4
+        ],
+        "fixed_cells": 0,
+        "signed_cycles": [
+          {
+            "length": 4,
+            "orientation_product": 1
+          },
+          {
+            "length": 4,
+            "orientation_product": 1
+          },
+          {
+            "length": 4,
+            "orientation_product": 1
+          }
+        ],
+        "signed_trace": 0
+      },
+      "C1": {
+        "cycle_lengths": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        "fixed_cells": 0,
+        "fixed_edge_orientation_signs": {},
+        "signed_cycles": [
+          {
+            "length": 4,
+            "orientation_product": 1
+          },
+          {
+            "length": 4,
+            "orientation_product": 1
+          },
+          {
+            "length": 4,
+            "orientation_product": 1
+          },
+          {
+            "length": 4,
+            "orientation_product": 1
+          },
+          {
+            "length": 4,
+            "orientation_product": 1
+          },
+          {
+            "length": 4,
+            "orientation_product": 1
+          },
+          {
+            "length": 4,
+            "orientation_product": 1
+          },
+          {
+            "length": 4,
+            "orientation_product": 1
+          },
+          {
+            "length": 4,
+            "orientation_product": 1
+          }
+        ],
+        "signed_trace": 0
+      },
+      "C2": {
+        "cycle_lengths": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        "fixed_cells": 0,
+        "fixed_triangle_orientation_signs": {},
+        "signed_cycles": [
+          {
+            "length": 4,
+            "orientation_product": 1
+          },
+          {
+            "length": 4,
+            "orientation_product": 1
+          },
+          {
+            "length": 4,
+            "orientation_product": 1
+          },
+          {
+            "length": 4,
+            "orientation_product": 1
+          },
+          {
+            "length": 4,
+            "orientation_product": 1
+          },
+          {
+            "length": 4,
+            "orientation_product": 1
+          }
+        ],
+        "signed_trace": 0
+      },
+      "H1_action_scalar": 1,
+      "index": 6,
+      "lefschetz_number": 0,
+      "order": 4
+    },
+    {
+      "C0": {
+        "cycle_lengths": [
+          4,
+          4,
+          4
+        ],
+        "fixed_cells": 0,
+        "signed_cycles": [
+          {
+            "length": 4,
+            "orientation_product": 1
+          },
+          {
+            "length": 4,
+            "orientation_product": 1
+          },
+          {
+            "length": 4,
+            "orientation_product": 1
+          }
+        ],
+        "signed_trace": 0
+      },
+      "C1": {
+        "cycle_lengths": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        "fixed_cells": 0,
+        "fixed_edge_orientation_signs": {},
+        "signed_cycles": [
+          {
+            "length": 4,
+            "orientation_product": 1
+          },
+          {
+            "length": 4,
+            "orientation_product": 1
+          },
+          {
+            "length": 4,
+            "orientation_product": 1
+          },
+          {
+            "length": 4,
+            "orientation_product": 1
+          },
+          {
+            "length": 4,
+            "orientation_product": 1
+          },
+          {
+            "length": 4,
+            "orientation_product": 1
+          },
+          {
+            "length": 4,
+            "orientation_product": 1
+          },
+          {
+            "length": 4,
+            "orientation_product": 1
+          },
+          {
+            "length": 4,
+            "orientation_product": 1
+          }
+        ],
+        "signed_trace": 0
+      },
+      "C2": {
+        "cycle_lengths": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        "fixed_cells": 0,
+        "fixed_triangle_orientation_signs": {},
+        "signed_cycles": [
+          {
+            "length": 4,
+            "orientation_product": 1
+          },
+          {
+            "length": 4,
+            "orientation_product": 1
+          },
+          {
+            "length": 4,
+            "orientation_product": 1
+          },
+          {
+            "length": 4,
+            "orientation_product": 1
+          },
+          {
+            "length": 4,
+            "orientation_product": 1
+          },
+          {
+            "length": 4,
+            "orientation_product": 1
+          }
+        ],
+        "signed_trace": 0
+      },
+      "H1_action_scalar": 1,
+      "index": 7,
+      "lefschetz_number": 0,
+      "order": 4
+    }
+  ],
+  "kernel_C4": {
+    "indices": [
+      0,
+      1,
+      6,
+      7
+    ],
+    "element_orders": [
+      1,
+      2,
+      4,
+      4
+    ],
+    "profiles": [
+      {
+        "index": 0,
+        "C0": {
+          "cycle_lengths": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "fixed_cells": 12,
+          "signed_cycles": [
+            {
+              "length": 1,
+              "orientation_product": 1
+            },
+            {
+              "length": 1,
+              "orientation_product": 1
+            },
+            {
+              "length": 1,
+              "orientation_product": 1
+            },
+            {
+              "length": 1,
+              "orientation_product": 1
+            },
+            {
+              "length": 1,
+              "orientation_product": 1
+            },
+            {
+              "length": 1,
+              "orientation_product": 1
+            },
+            {
+              "length": 1,
+              "orientation_product": 1
+            },
+            {
+              "length": 1,
+              "orientation_product": 1
+            },
+            {
+              "length": 1,
+              "orientation_product": 1
+            },
+            {
+              "length": 1,
+              "orientation_product": 1
+            },
+            {
+              "length": 1,
+              "orientation_product": 1
+            },
+            {
+              "length": 1,
+              "orientation_product": 1
+            }
+          ],
+          "signed_trace": 12
+        },
+        "C1": {
+          "cycle_lengths": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "fixed_cells": 36,
+          "fixed_edge_orientation_signs": {
+            "e01": 1,
+            "e02": 1,
+            "e03": 1,
+            "e04": 1,
+            "e05": 1,
+            "e06": 1,
+            "e07": 1,
+            "e08": 1,
+            "e09": 1,
+            "e10": 1,
+            "e11": 1,
+            "e12": 1,
+            "e13": 1,
+            "e14": 1,
+            "e15": 1,
+            "e16": 1,
+            "e17": 1,
+            "e18": 1,
+            "e19": 1,
+            "e20": 1,
+            "e21": 1,
+            "e22": 1,
+            "e23": 1,
+            "e24": 1,
+            "e25": 1,
+            "e26": 1,
+            "e27": 1,
+            "e28": 1,
+            "e29": 1,
+            "e30": 1,
+            "e31": 1,
+            "e32": 1,
+            "e33": 1,
+            "e34": 1,
+            "e35": 1,
+            "e36": 1
+          },
+          "signed_cycles": [
+            {
+              "length": 1,
+              "orientation_product": 1
+            },
+            {
+              "length": 1,
+              "orientation_product": 1
+            },
+            {
+              "length": 1,
+              "orientation_product": 1
+            },
+            {
+              "length": 1,
+              "orientation_product": 1
+            },
+            {
+              "length": 1,
+              "orientation_product": 1
+            },
+            {
+              "length": 1,
+              "orientation_product": 1
+            },
+            {
+              "length": 1,
+              "orientation_product": 1
+            },
+            {
+              "length": 1,
+              "orientation_product": 1
+            },
+            {
+              "length": 1,
+              "orientation_product": 1
+            },
+            {
+              "length": 1,
+              "orientation_product": 1
+            },
+            {
+              "length": 1,
+              "orientation_product": 1
+            },
+            {
+              "length": 1,
+              "orientation_product": 1
+            },
+            {
+              "length": 1,
+              "orientation_product": 1
+            },
+            {
+              "length": 1,
+              "orientation_product": 1
+            },
+            {
+              "length": 1,
+              "orientation_product": 1
+            },
+            {
+              "length": 1,
+              "orientation_product": 1
+            },
+            {
+              "length": 1,
+              "orientation_product": 1
+            },
+            {
+              "length": 1,
+              "orientation_product": 1
+            },
+            {
+              "length": 1,
+              "orientation_product": 1
+            },
+            {
+              "length": 1,
+              "orientation_product": 1
+            },
+            {
+              "length": 1,
+              "orientation_product": 1
+            },
+            {
+              "length": 1,
+              "orientation_product": 1
+            },
+            {
+              "length": 1,
+              "orientation_product": 1
+            },
+            {
+              "length": 1,
+              "orientation_product": 1
+            },
+            {
+              "length": 1,
+              "orientation_product": 1
+            },
+            {
+              "length": 1,
+              "orientation_product": 1
+            },
+            {
+              "length": 1,
+              "orientation_product": 1
+            },
+            {
+              "length": 1,
+              "orientation_product": 1
+            },
+            {
+              "length": 1,
+              "orientation_product": 1
+            },
+            {
+              "length": 1,
+              "orientation_product": 1
+            },
+            {
+              "length": 1,
+              "orientation_product": 1
+            },
+            {
+              "length": 1,
+              "orientation_product": 1
+            },
+            {
+              "length": 1,
+              "orientation_product": 1
+            },
+            {
+              "length": 1,
+              "orientation_product": 1
+            },
+            {
+              "length": 1,
+              "orientation_product": 1
+            },
+            {
+              "length": 1,
+              "orientation_product": 1
+            }
+          ],
+          "signed_trace": 36
+        },
+        "C2": {
+          "cycle_lengths": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "fixed_cells": 24,
+          "fixed_triangle_orientation_signs": {
+            "(0, 1)": 1,
+            "(0, 2)": 1,
+            "(0, 3)": 1,
+            "(1, 1)": 1,
+            "(1, 2)": 1,
+            "(1, 3)": 1,
+            "(2, 1)": 1,
+            "(2, 2)": 1,
+            "(2, 3)": 1,
+            "(3, 1)": 1,
+            "(3, 2)": 1,
+            "(3, 3)": 1,
+            "(4, 1)": 1,
+            "(4, 2)": 1,
+            "(4, 3)": 1,
+            "(5, 1)": 1,
+            "(5, 2)": 1,
+            "(5, 3)": 1,
+            "(6, 1)": 1,
+            "(6, 2)": 1,
+            "(6, 3)": 1,
+            "(7, 1)": 1,
+            "(7, 2)": 1,
+            "(7, 3)": 1
+          },
+          "signed_cycles": [
+            {
+              "length": 1,
+              "orientation_product": 1
+            },
+            {
+              "length": 1,
+              "orientation_product": 1
+            },
+            {
+              "length": 1,
+              "orientation_product": 1
+            },
+            {
+              "length": 1,
+              "orientation_product": 1
+            },
+            {
+              "length": 1,
+              "orientation_product": 1
+            },
+            {
+              "length": 1,
+              "orientation_product": 1
+            },
+            {
+              "length": 1,
+              "orientation_product": 1
+            },
+            {
+              "length": 1,
+              "orientation_product": 1
+            },
+            {
+              "length": 1,
+              "orientation_product": 1
+            },
+            {
+              "length": 1,
+              "orientation_product": 1
+            },
+            {
+              "length": 1,
+              "orientation_product": 1
+            },
+            {
+              "length": 1,
+              "orientation_product": 1
+            },
+            {
+              "length": 1,
+              "orientation_product": 1
+            },
+            {
+              "length": 1,
+              "orientation_product": 1
+            },
+            {
+              "length": 1,
+              "orientation_product": 1
+            },
+            {
+              "length": 1,
+              "orientation_product": 1
+            },
+            {
+              "length": 1,
+              "orientation_product": 1
+            },
+            {
+              "length": 1,
+              "orientation_product": 1
+            },
+            {
+              "length": 1,
+              "orientation_product": 1
+            },
+            {
+              "length": 1,
+              "orientation_product": 1
+            },
+            {
+              "length": 1,
+              "orientation_product": 1
+            },
+            {
+              "length": 1,
+              "orientation_product": 1
+            },
+            {
+              "length": 1,
+              "orientation_product": 1
+            },
+            {
+              "length": 1,
+              "orientation_product": 1
+            }
+          ],
+          "signed_trace": 24
+        }
+      },
+      {
+        "index": 1,
+        "C0": {
+          "cycle_lengths": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "fixed_cells": 0,
+          "signed_cycles": [
+            {
+              "length": 2,
+              "orientation_product": 1
+            },
+            {
+              "length": 2,
+              "orientation_product": 1
+            },
+            {
+              "length": 2,
+              "orientation_product": 1
+            },
+            {
+              "length": 2,
+              "orientation_product": 1
+            },
+            {
+              "length": 2,
+              "orientation_product": 1
+            },
+            {
+              "length": 2,
+              "orientation_product": 1
+            }
+          ],
+          "signed_trace": 0
+        },
+        "C1": {
+          "cycle_lengths": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "fixed_cells": 0,
+          "fixed_edge_orientation_signs": {},
+          "signed_cycles": [
+            {
+              "length": 2,
+              "orientation_product": 1
+            },
+            {
+              "length": 2,
+              "orientation_product": 1
+            },
+            {
+              "length": 2,
+              "orientation_product": 1
+            },
+            {
+              "length": 2,
+              "orientation_product": 1
+            },
+            {
+              "length": 2,
+              "orientation_product": 1
+            },
+            {
+              "length": 2,
+              "orientation_product": 1
+            },
+            {
+              "length": 2,
+              "orientation_product": 1
+            },
+            {
+              "length": 2,
+              "orientation_product": 1
+            },
+            {
+              "length": 2,
+              "orientation_product": 1
+            },
+            {
+              "length": 2,
+              "orientation_product": 1
+            },
+            {
+              "length": 2,
+              "orientation_product": 1
+            },
+            {
+              "length": 2,
+              "orientation_product": 1
+            },
+            {
+              "length": 2,
+              "orientation_product": 1
+            },
+            {
+              "length": 2,
+              "orientation_product": 1
+            },
+            {
+              "length": 2,
+              "orientation_product": 1
+            },
+            {
+              "length": 2,
+              "orientation_product": 1
+            },
+            {
+              "length": 2,
+              "orientation_product": 1
+            },
+            {
+              "length": 2,
+              "orientation_product": 1
+            }
+          ],
+          "signed_trace": 0
+        },
+        "C2": {
+          "cycle_lengths": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "fixed_cells": 0,
+          "fixed_triangle_orientation_signs": {},
+          "signed_cycles": [
+            {
+              "length": 2,
+              "orientation_product": 1
+            },
+            {
+              "length": 2,
+              "orientation_product": 1
+            },
+            {
+              "length": 2,
+              "orientation_product": 1
+            },
+            {
+              "length": 2,
+              "orientation_product": 1
+            },
+            {
+              "length": 2,
+              "orientation_product": 1
+            },
+            {
+              "length": 2,
+              "orientation_product": 1
+            },
+            {
+              "length": 2,
+              "orientation_product": 1
+            },
+            {
+              "length": 2,
+              "orientation_product": 1
+            },
+            {
+              "length": 2,
+              "orientation_product": 1
+            },
+            {
+              "length": 2,
+              "orientation_product": 1
+            },
+            {
+              "length": 2,
+              "orientation_product": 1
+            },
+            {
+              "length": 2,
+              "orientation_product": 1
+            }
+          ],
+          "signed_trace": 0
+        }
+      },
+      {
+        "index": 6,
+        "C0": {
+          "cycle_lengths": [
+            4,
+            4,
+            4
+          ],
+          "fixed_cells": 0,
+          "signed_cycles": [
+            {
+              "length": 4,
+              "orientation_product": 1
+            },
+            {
+              "length": 4,
+              "orientation_product": 1
+            },
+            {
+              "length": 4,
+              "orientation_product": 1
+            }
+          ],
+          "signed_trace": 0
+        },
+        "C1": {
+          "cycle_lengths": [
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          "fixed_cells": 0,
+          "fixed_edge_orientation_signs": {},
+          "signed_cycles": [
+            {
+              "length": 4,
+              "orientation_product": 1
+            },
+            {
+              "length": 4,
+              "orientation_product": 1
+            },
+            {
+              "length": 4,
+              "orientation_product": 1
+            },
+            {
+              "length": 4,
+              "orientation_product": 1
+            },
+            {
+              "length": 4,
+              "orientation_product": 1
+            },
+            {
+              "length": 4,
+              "orientation_product": 1
+            },
+            {
+              "length": 4,
+              "orientation_product": 1
+            },
+            {
+              "length": 4,
+              "orientation_product": 1
+            },
+            {
+              "length": 4,
+              "orientation_product": 1
+            }
+          ],
+          "signed_trace": 0
+        },
+        "C2": {
+          "cycle_lengths": [
+            4,
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          "fixed_cells": 0,
+          "fixed_triangle_orientation_signs": {},
+          "signed_cycles": [
+            {
+              "length": 4,
+              "orientation_product": 1
+            },
+            {
+              "length": 4,
+              "orientation_product": 1
+            },
+            {
+              "length": 4,
+              "orientation_product": 1
+            },
+            {
+              "length": 4,
+              "orientation_product": 1
+            },
+            {
+              "length": 4,
+              "orientation_product": 1
+            },
+            {
+              "length": 4,
+              "orientation_product": 1
+            }
+          ],
+          "signed_trace": 0
+        }
+      },
+      {
+        "index": 7,
+        "C0": {
+          "cycle_lengths": [
+            4,
+            4,
+            4
+          ],
+          "fixed_cells": 0,
+          "signed_cycles": [
+            {
+              "length": 4,
+              "orientation_product": 1
+            },
+            {
+              "length": 4,
+              "orientation_product": 1
+            },
+            {
+              "length": 4,
+              "orientation_product": 1
+            }
+          ],
+          "signed_trace": 0
+        },
+        "C1": {
+          "cycle_lengths": [
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          "fixed_cells": 0,
+          "fixed_edge_orientation_signs": {},
+          "signed_cycles": [
+            {
+              "length": 4,
+              "orientation_product": 1
+            },
+            {
+              "length": 4,
+              "orientation_product": 1
+            },
+            {
+              "length": 4,
+              "orientation_product": 1
+            },
+            {
+              "length": 4,
+              "orientation_product": 1
+            },
+            {
+              "length": 4,
+              "orientation_product": 1
+            },
+            {
+              "length": 4,
+              "orientation_product": 1
+            },
+            {
+              "length": 4,
+              "orientation_product": 1
+            },
+            {
+              "length": 4,
+              "orientation_product": 1
+            },
+            {
+              "length": 4,
+              "orientation_product": 1
+            }
+          ],
+          "signed_trace": 0
+        },
+        "C2": {
+          "cycle_lengths": [
+            4,
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          "fixed_cells": 0,
+          "fixed_triangle_orientation_signs": {},
+          "signed_cycles": [
+            {
+              "length": 4,
+              "orientation_product": 1
+            },
+            {
+              "length": 4,
+              "orientation_product": 1
+            },
+            {
+              "length": 4,
+              "orientation_product": 1
+            },
+            {
+              "length": 4,
+              "orientation_product": 1
+            },
+            {
+              "length": 4,
+              "orientation_product": 1
+            },
+            {
+              "length": 4,
+              "orientation_product": 1
+            }
+          ],
+          "signed_trace": 0
+        }
+      }
+    ],
+    "inverse_order_four_elements_same_signed_cycle_profile": true,
+    "central_involution_and_order_four_elements_different_signed_cycle_profiles": true,
+    "all_lefschetz_zero": true
+  },
+  "complement": {
+    "indices": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "all_H1_action_minus_I": true,
+    "all_lefschetz_four": true
+  },
+  "verification": {
+    "kernel_cycle_profiles_not_all_identical": true,
+    "lefschetz_matches_homology_for_all_8": true,
+    "all_cell_permutations_are_bijective": true
+  },
+  "limits": [
+    "Cellular cycle profiles are combinatorial invariants of these eight simplicial automorphisms.",
+    "Lefschetz numbers are homotopy invariants and cannot distinguish elements with the same homological action.",
+    "No hyperbolic-isometry realization or marked ambient isotopy is inferred."
+  ],
+  "verifier": "scripts/borromean_semisimplicial_cellular_profiles.py",
+  "workflow_run": "https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49475298391"
+}

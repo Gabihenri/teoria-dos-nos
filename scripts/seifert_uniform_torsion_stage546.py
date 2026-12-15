@@ -8,7 +8,7 @@ def invariants(delta, vector):
     g = gcd(6, delta)
     L = lcm(6, delta)
     torsion = (3*a + 2*b) % g
-    free = L*d - (L//2)*a - (L//3)*b - (L//delta)*c
+    free = -L*d + (L//2)*a + (L//3)*b + (L//delta)*c
     return torsion, free
 
 
@@ -20,9 +20,6 @@ def verify(delta):
     for col in columns:
         assert invariants(delta, col) == (0, 0)
 
-    # The image lattice of (nu,tau): Z^4 -> Z^2 has index 6/g.
-    # Since 6/g is 3, 2, or 1 for g=2,3,6, and is coprime to g,
-    # reduction of tau modulo g yields the full Z x C_g.
     minors = (3*L, 2*L, 0, 0, 3*(L//delta), 2*(L//delta))
     m = 0
     for value in minors:
@@ -38,8 +35,8 @@ def verify(delta):
             e = (0, 1, -1, s*q)
             torsion, free = invariants(delta, e)
             assert torsion == 1 % g
-            assert free == -s * L * p // (6*delta)
-            assert 6*delta*free == -s*L*p
+            assert free == s * L * p // (6*delta)
+            assert 6*delta*free == s*L*p
 
 
 def sign_orbit(pair, g):
@@ -51,8 +48,6 @@ def main():
     for delta in range(1, 301):
         verify(delta)
 
-    # Delta=9, p=3: same torsion projection, but opposite signed free
-    # coordinate. Their joint sign orbits remain disjoint.
     e1 = invariants(9, (0, 1, -1, -1))
     e2 = invariants(9, (0, 1, -1, -2))
     assert e1 == (1, 1)

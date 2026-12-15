@@ -23,5 +23,7 @@ jobs:
           python-version: "3.12"
       - name: Recompute braid closure and Magnus checks
         run: python scripts/borromean_stage497_borromean_braid_identification.py
+      - name: Include generated certificate in diff
+        run: git add -N certificados/borromean_stage497_borromean_braid_identification.json
       - name: Compare generated certificate
         run: git diff --exit-code -- certificados/borromean_stage497_borromean_braid_identification.json

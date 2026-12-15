@@ -244,3 +244,6 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 
 
 - [Etapa 167 — Auditoria do mapa de fronteira entre Purcell e MSY](diario_de_pesquisa/etapa-167-auditoria-mapa-fronteira-purcell-msy-2026-12-14.md) — lacuna isolada na mudança de coordenadas marcada da esfera de quatro punctures e na conjugação da involução.
+
+
+- [Etapa 168 — Double cover toroidal, ação da meia-volta e emparelhamento do tangle 2/5](diario_de_pesquisa/etapa-168-double-cover-toroidal-e-emparelhamento-2-5-2026-12-14.md) — classe meridiana, quatro pontos de 2-torsão e argumento (V_4) para preservar os três emparelhamentos sob identificação orientada.

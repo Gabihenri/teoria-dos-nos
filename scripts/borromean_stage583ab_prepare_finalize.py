@@ -36,7 +36,7 @@ def prepare():
   for (k,idx),audit in sorted(rows.items()):
    part=s582["per_sign_pattern"][k]; signs=tuple(part["signs"]); conjugators=part["survivor_generator_conjugators"]
    assert audit["s5_survivor"] and audit["free_group_automorphism"]
-   images=[red(conjugators[idx][i-1],(signs[i-1]*i,),inv(conjugators[idx][i-1])) for i in (1,2,3)]
+   images=[red(conjugators[idx][i-1],(signs[i-1]*(i%3+1),),inv(conjugators[idx][i-1])) for i in (1,2,3)]
    mapped=[]
    for rel in RELATORS:
     word=()

@@ -47,7 +47,7 @@ def find_product(target,atoms,max_factors=2):
  return None
 def main():
  t=json.loads(T.read_text());b=json.loads(BRAID.read_text())
- psi={"m1":(1,),"m2":(-2,1),"m3":(-3,)}
+ psi={1:(1,),2:(-2,1),3:(-3,)}
  rs0={i:rows(b["borromean_filling"]["closure_relators"][f"r{i}"],{"x1":1,"x2":2,"x3":3}) for i in (1,2,3)}
  rs={i:sub(rs0[i],psi) for i in (1,2,3)}
  rels=t["source_presentation"]["distinct_relators_after_tietze"]

@@ -1,0 +1,33 @@
+{
+  "stage": 425,
+  "status": "verifier_published_execution_pending",
+  "source": "scripts/borromean_semisimplicial_core.py",
+  "verifier": "scripts/borromean_stage425_boundary_cusp_components.py",
+  "expected_boundary_cells": {
+    "vertices": 96,
+    "edges": 288,
+    "faces": 192
+  },
+  "expected_components": 3,
+  "expected_each_component": {
+    "vertices": 32,
+    "edges": 96,
+    "faces": 64,
+    "euler_characteristic": 0
+  },
+  "checks_encoded": [
+    "boundary subcomplex counts match core",
+    "exactly three connected components",
+    "each boundary edge has endpoints in one component",
+    "each boundary face has vertices in one component",
+    "each component Euler characteristic zero"
+  ],
+  "interpretation": "The script tests whether the semisimplicial boundary splits into three connected components of the expected cell counts. This is not yet an observed result.",
+  "limitations": [
+    "Workflow execution not observed by GitHub Actions API at publication time.",
+    "Local execution could not be performed because GitHub host DNS resolution failed in the execution environment.",
+    "No explicit simplicial chain map from cusp-link triangulations to the boundary subdivision is recorded.",
+    "No induced H1 inclusion matrix or peripheral marking is computed."
+  ],
+  "workflow_run": "not_observed"
+}

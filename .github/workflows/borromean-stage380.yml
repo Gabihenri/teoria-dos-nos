@@ -22,3 +22,5 @@ jobs:
           python-version: "3.12"
       - name: Run exact-state bounded Andrews-Curtis search and verify certificate
         run: python scripts/borromean_stage380_exact_andrews_curtis.py
+
+# Trigger the verified depth-three pass after certificate and verifier are present.

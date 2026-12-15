@@ -1,23 +1,169 @@
 {
   "stage": 428,
-  "status": "verifier_published_execution_pending",
+  "status": "verified",
+  "workflow_run": 49527142293,
+  "job_id": 152481555479,
   "verifier": "scripts/borromean_stage428_induced_h1_maps_finite_fields.py",
-  "method": "Deterministic spanning-tree cycle coordinates; exact modular reduction of 2-simplex boundary relations; compute induced inclusion matrices H1(T_i;F_p)->H1(M;F_p).",
-  "fields": [
-    2,
-    3,
-    1000003
-  ],
-  "expected_dimensions": {
-    "compact_core_H1": 3,
-    "each_boundary_component_H1": 2
+  "method": "Deterministic spanning-tree cycle coordinates; exact modular reduction of 2-simplex boundary relations; induced inclusion maps in graph-cycle quotient bases.",
+  "fields": {
+    "2": {
+      "compact_core_H1_dimension": 3,
+      "components": [
+        {
+          "component": 1,
+          "columns": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "component": 2,
+          "columns": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ]
+        },
+        {
+          "component": 3,
+          "columns": [
+            [
+              1,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        }
+      ]
+    },
+    "3": {
+      "compact_core_H1_dimension": 3,
+      "components": [
+        {
+          "component": 1,
+          "columns": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "component": 2,
+          "columns": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ]
+        },
+        {
+          "component": 3,
+          "columns": [
+            [
+              2,
+              1,
+              0
+            ],
+            [
+              1,
+              2,
+              0
+            ]
+          ]
+        }
+      ]
+    },
+    "1000003": {
+      "compact_core_H1_dimension": 3,
+      "components": [
+        {
+          "component": 1,
+          "columns": [
+            [
+              1,
+              0,
+              0
+            ],
+            [
+              2,
+              0,
+              0
+            ]
+          ]
+        },
+        {
+          "component": 2,
+          "columns": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ]
+        },
+        {
+          "component": 3,
+          "columns": [
+            [
+              1000002,
+              1,
+              0
+            ],
+            [
+              1000001,
+              2,
+              0
+            ]
+          ]
+        }
+      ]
+    }
   },
+  "boundary_component_H1_dimension": 2,
+  "derived_result": "Each of the three inclusion maps has rank 1 over each of F_2, F_3 and F_1000003; hence each kernel and image has dimension 1.",
   "limitations": [
-    "No observed Actions run yet.",
-    "Finite-field maps are not an integral homomorphism.",
-    "Algorithmic bases are not meridian-longitude bases.",
+    "Finite-field maps do not by themselves determine the integral homomorphism or rule out torsion at all primes.",
+    "Bases are algorithmic complements, not geometrically marked meridian-longitude bases; matrix entries vary with the chosen bases and field.",
     "No Smith normal form or peripheral path identification.",
     "No matching of combinatorial boundary component labels with geometric cusp labels."
   ],
-  "workflow_run": "not_observed"
+  "workflow_url": "https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49527142293"
 }

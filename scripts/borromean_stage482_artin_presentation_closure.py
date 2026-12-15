@@ -22,6 +22,7 @@ def presentation_neighbors(strands, word, max_word_length):
     word = tuple(word)
     out = set()
     n = len(word)
+    cap_pruned_insertions = 0
 
     # Free-group cancellation: delete any adjacent inverse pair.
     for p in range(n - 1):
@@ -35,6 +36,9 @@ def presentation_neighbors(strands, word, max_word_length):
                 for sign in (-1, 1):
                     pair = ((i, sign), (i, -sign))
                     out.add(word[:gap] + pair + word[gap:])
+    else:
+        # Count every elementary insertion suppressed by the explicit length cap.
+        cap_pruned_insertions = (n + 1) * (strands - 1) * 2
 
     # Distant Artin commutation, for arbitrary signs.
     for p in range(n - 1):
@@ -61,7 +65,7 @@ def presentation_neighbors(strands, word, max_word_length):
          if len(candidate) <= max_word_length
          and braid_automorphism(strands, candidate) == signature),
         key=lambda w: (len(w), w)
-    ), sum(1 for candidate in out if len(candidate) > max_word_length)
+    ), cap_pruned_insertions + sum(1 for candidate in out if len(candidate) > max_word_length)
 
 
 def bounded_neighborhood(strands, root, depth, max_word_length):
@@ -156,7 +160,7 @@ def main():
         "maximum_intermediate_word_length": args.max_word_length,
         "distinct_nontrivial_endpoints_summed_per_root": endpoints_total,
         "directed_rewrite_edges_generated": paths,
-        "length_cap_rejections": pruned_total,
+        "free_insertions_pruned_by_length_cap": pruned_total,
         "new_endpoints_by_bfs_layer_summed_per_root": depth_histogram,
         "candidate_cyclic_cuts_profiled": cuts,
         "exact_profile_dp_evaluations": evaluations,

@@ -291,7 +291,22 @@ def main():
         "The exact cochain representative and primitive hashes are gauge-dependent; only the evaluated cohomology class is compared.",
         "No ambient isotopy to a separately drawn link diagram is constructed."
       ],
-      "primitive_perturbations":{\n        "z12":"u1 + 2*u2",\n        "z23":"-u2 + u3",\n        "P12_shifted":"P12 + z12",\n        "P23_shifted":"P23 + z23",\n        "all_nine_basis_cup_products_integral_coboundaries":True,\n        "cup_product_certificates":cup_basis_certificates,\n        "massey_difference_formula":"M_shift - M_base = u1 cup z23 + z12 cup u3",\n        "difference_is_integral_coboundary":True,\n        "difference_primitive_nonzero_edges":sum(v!=0 for v in delta_witness.values()),\n        "difference_primitive_sha256":hashlib.sha256("\\\\n".join(str(delta_witness[e]) for e in edges).encode()).hexdigest(),\n        "difference_primitive_denominator":int(delta_den),\n        "baseline_boundary_vector":base_ambient_evals,\n        "shifted_boundary_vector":ambient_evals\n      },\n      "verifier":"scripts/borromean_stage510_massey_primitive_indeterminacy.py"
+      "primitive_perturbations":{
+        "z12":"u1 + 2*u2",
+        "z23":"-u2 + u3",
+        "P12_shifted":"P12 + z12",
+        "P23_shifted":"P23 + z23",
+        "all_nine_basis_cup_products_integral_coboundaries":True,
+        "cup_product_certificates":cup_basis_certificates,
+        "massey_difference_formula":"M_shift - M_base = u1 cup z23 + z12 cup u3",
+        "difference_is_integral_coboundary":True,
+        "difference_primitive_nonzero_edges":sum(v!=0 for v in delta_witness.values()),
+        "difference_primitive_sha256":hashlib.sha256("\\n".join(str(delta_witness[e]) for e in edges).encode()).hexdigest(),
+        "difference_primitive_denominator":int(delta_den),
+        "baseline_boundary_vector":base_ambient_evals,
+        "shifted_boundary_vector":ambient_evals
+      },
+      "verifier":"scripts/borromean_stage510_massey_primitive_indeterminacy.py"
     }
     OUT.write_text(json.dumps(payload,indent=2,sort_keys=True)+"\\n",encoding="utf-8")
     print("Distinct spanning trees:",len(old_tree),len(new_tree),"PASS")

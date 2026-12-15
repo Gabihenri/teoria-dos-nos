@@ -403,3 +403,54 @@ Esse fato é estruturalmente mais informativo do que dizer apenas que a busca ob
 A dimensão L do perfil deve ser interpretada como **ocupação do espaço de estados planar**, com teto conhecido C_n. Para quatro fios, a palavra atual satura essa dimensão. Em estudos futuros, convém registrar não apenas o máximo de estados vivos, mas também quais emparelhamentos aparecem em cada camada e a primeira camada em que todos os 14 coexistem. Isso permitirá investigar se a saturação é inevitável para a classe de fecho considerada ou apenas característica dos representantes amostrados.
 
 A proposição é uma consequência combinatória da geometria da DP; ainda não estabelece um limite inferior para a largura total nem para os outros três componentes do perfil.
+
+
+## 19. Saturação Catalan verificada no testemunho de 16 cruzamentos e em todos os seus cortes cíclicos
+
+Foi feita uma propagação independente de conjuntos de estados, usando a regra de conectividade de `transition` do Stage464, mas sem pesos de Laurent. A palavra de quatro fios foi lida diretamente do testemunho `best_word` do certificado Stage470 (16 letras). Em cada cruzamento, propagaram-se as duas suavizações I/E e deduplicaram-se as partições canônicas.
+
+### Contagens por camada para a palavra original
+
+Camada (número de cruzamentos processados):
+`0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16`
+
+Estados distintos:
+`1,2,4,8,10,13,13,13,14,14,14,14,14,14,14,14,14`
+
+A primeira saturação ocorre na camada 8. Foram verificados em todas as camadas:
+- cada bloco tem exatamente dois terminais;
+- nenhum par de conexões se entrelaça na ordem cíclica da fronteira;
+- o conjunto final contém exatamente 14 emparelhamentos distintos.
+
+### Teste de todos os 16 cortes cíclicos
+
+A mesma propagação foi repetida para cada uma das 16 rotações da palavra. Todas as 16 rotações atingem os 14 estados. A primeira camada de saturação depende do corte:
+
+| Corte cíclico | Primeira camada com 14 estados |
+|---:|---:|
+| 0 | 8 |
+| 1 | 12 |
+| 2 | 11 |
+| 3 | 10 |
+| 4 | 11 |
+| 5 | 10 |
+| 6 | 9 |
+| 7 | 9 |
+| 8 | 8 |
+| 9 | 7 |
+| 10 | 9 |
+| 11 | 9 |
+| 12 | 8 |
+| 13 | 8 |
+| 14 | 7 |
+| 15 | 9 |
+
+Isso é compatível com a interpretação do perfil: a rotação altera a ordem temporal em que os estados são visitados, mas, neste testemunho, não reduz o máximo de estados vivos. O pico L=14 é, portanto, invariável dentro dos 16 cortes cíclicos desta palavra, embora não haja prova de invariância sob todas as palavras equivalentes.
+
+### Conclusão estritamente autorizada
+
+Para este testemunho de 16 cruzamentos e para todos os seus cortes cíclicos, a DP visita todos os 14 emparelhamentos planares possíveis. Assim, o quarto componente do perfil não pode ser melhorado apenas por uma rotação cíclica dessa palavra.
+
+Isto **não** prova que L=14 seja inevitável para qualquer conjugado, qualquer palavra equivalente na apresentação de Artin ou qualquer apresentação Markov-equivalente do fecho. Para investigar isso, será necessário ampliar a classe de representantes, mantendo a verificação de equivalência.
+
+O teste de conjuntos de estados é combinatório e independente dos coeficientes de Laurent; ele confirma a ocupação dos estados, mas não substitui a auditoria algébrica do polinômio.

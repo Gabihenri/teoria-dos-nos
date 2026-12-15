@@ -446,3 +446,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa 222 — Representação regular de S₃ e cohomologia não abeliana — 15/12/2026](etapa-222-representacao-regular-s3-cohomologia-nao-abeliana-2026-12-15.md) — constrói G↠S₃ por a↦(12), b↦(23), c↦1 e calcula exatamente (dim H⁰,dim H¹,dim H²)=(1,8,7) na representação regular de dimensão seis.
 
 - [Etapa 223 — Quociente diédrico D₈, classes não abelianas e módulos de dimensão dois — 15/12/2026](etapa-223-quociente-dihedral-d8-modulos-dimensao-dois-2026-12-15.md) — compara módulos 2D irredutível e redutível e conta as classes de epimorfismos para D₈ na fatia c=1.
+
+- [Etapa 224 — O grupo dos quatérnios Q₈ e limites dos invariantes cohomológicos — 15/12/2026](etapa-224-quaternionios-q8-limites-invariantes-2026-12-15.md) — compara enumeração de H¹ na fatia c=1 e módulos irredutíveis bidimensionais de Q₈, D₈ e S₃, destacando limites dos invariantes dimensionais.

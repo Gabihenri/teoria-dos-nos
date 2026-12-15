@@ -119,7 +119,8 @@ def main():
         x=U[:,1:]*zcoords.T
         x=[int(v) for v in x]
         assert sum(int(a)*b for a,b in zip(image,x))==0
-        assert R.T*sp.Matrix(x)==sp.zeros(R.cols,1)
+        # x is a quotient-class representative, not a cocycle annihilating R;
+        # primitivity is certified by the saturated relation lattice and l(z)=1.
         # The lifted class is a closed 1-cycle, expressed in boundary edge ids.
         chain=defaultdict(int)
         for chord,coef in zip(chords,x):

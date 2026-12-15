@@ -1,4 +1,5 @@
-- [Etapa 532 — órbitas de automorfismos e isomorfismo das extensões](diario_de_pesquisa/etapa-532-orbitas-automorfismos-extensoes-2026-12-15.md) — classificação das extensões para Δ e |p| fixos via ação de Aut(C_|p|); CI pendente.
+- [Etapa 532 — órbitas de automorfismos e isomorfismo das extensões](diario_de_pesquisa/etapa-532-orbitas-automorfismos-extensoes-2026-12-15.md) — classificação das extensões para Δ e |p| fixos via ação de Aut(C_|p|); CI aprovada.
+
 - [Etapa 531 — cohomologia das extensões centrais](diario_de_pesquisa/etapa-531-cohomologia-extensoes-centrais-2026-12-15.md) — cálculo de H²(BΔ; C_|p|) e identificação das classes das extensões; CI aprovada.
 
 - [Etapa 530 — extensão central completa e teste de cisão](diario_de_pesquisa/etapa-530-extensao-central-completa-2026-12-15.md) — forma de Smith, não cisão para Δ=2,3,4 e cisão para Δ=5; CI aprovada.

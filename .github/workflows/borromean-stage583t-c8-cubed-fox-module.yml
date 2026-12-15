@@ -1,0 +1,47 @@
+name: Borromean Stage 583-T C8 Cubed Fox Module Test
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage583t_c8_cubed_fox_module.py"
+      - "scripts/borromean_stage583t_prepare_candidates.py"
+      - ".github/workflows/borromean-stage583t-c8-cubed-fox-module.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Download Stage 582 candidate archive
+        uses: actions/download-artifact@v4
+        with:
+          name: borromean-stage582-s4-conjugated-filter
+          run-id: 49638601743
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: stage582_artifact
+      - name: Download Stage 583-F survivor certificate
+        uses: actions/download-artifact@v4
+        with:
+          name: borromean-stage583f-s5-finite-quotient-obstruction
+          run-id: 49646800907
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: stage583f_artifact
+      - name: Reconstruct the exact candidate input
+        run: python scripts/borromean_stage583t_prepare_candidates.py
+      - name: Test C8 cubed Fox module with independent pivot orders
+        run: python scripts/borromean_stage583t_c8_cubed_fox_module.py
+      - name: Upload Stage 583-T certificate
+        uses: actions/upload-artifact@v4
+        with:
+          name: borromean-stage583t-c8-cubed-fox-module
+          path: certificados/borromean_stage583t_c8_cubed_fox_module.json
+          if-no-files-found: error

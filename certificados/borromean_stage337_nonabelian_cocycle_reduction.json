@@ -1,0 +1,92 @@
+{
+  "stage": 337,
+  "status": "order_three_torsion_classes_reduced_to_nonabelian_H1",
+  "group_extension": "Gamma = G semidirect_sigma C3",
+  "order_three_elements": {
+    "form": "g*t",
+    "norm_condition": "N_sigma(g)=g sigma(g) sigma^2(g)=1",
+    "twisted_conjugation": "g -> h g sigma(h^-1)",
+    "conjugacy_classes": "nonabelian H^1(C3,G), with inverse-generator classes treated by t^2"
+  },
+  "abelianized_action": {
+    "H1_G": "Z^3 with basis [m1],[m2],[m3]",
+    "sigma_matrix_columns": [
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0
+      ]
+    ],
+    "norm_matrix": [
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ],
+      [
+        1,
+        1,
+        1
+      ]
+    ],
+    "one_minus_sigma_matrix": [
+      [
+        1,
+        0,
+        -1
+      ],
+      [
+        -1,
+        1,
+        0
+      ],
+      [
+        0,
+        -1,
+        1
+      ]
+    ],
+    "kernel_norm": " {(a,b,c) in Z^3 : a+b+c=0} ",
+    "image_one_minus_sigma": " {(a,b,c) in Z^3 : a+b+c=0} ",
+    "H1_C3_H1_G": "ker(N)/im(1-sigma)=0",
+    "smith_invariants_for_image": [
+      1,
+      1
+    ]
+  },
+  "consequence": {
+    "abelianization_of_g_for_any_order_three_gt": " [g] lies in the sum-zero lattice ",
+    "twisted_conjugacy_can_kill_abelianization": true,
+    "every_order_three_class_has_representative_g_in_commutator_subgroup": true,
+    "nonabelian_cohomology_may_still_be_nontrivial": true
+  },
+  "checks": {
+    "norm_matrix_computed_exactly": true,
+    "kernel_norm_is_sum_zero_lattice": true,
+    "image_one_minus_sigma_equals_kernel_norm": true,
+    "H1_nonabelian_cocycle_obstruction_vanishes": true,
+    "singular_component_count_not_determined": true
+  },
+  "interpretation": "The number of singular geodesic components is controlled by nonabelian twisted-conjugacy classes, not by ordinary homology. Abelianization shows that every order-three element g*t can be conjugated so that g lies in the commutator subgroup [G,G], but it does not prove that all such classes are conjugate to t.",
+  "limitations": [
+    "The nonabelian cohomology set H^1(C3,G) has not been computed.",
+    "The number of conjugacy classes of order-three stabilizers remains unknown.",
+    "No primitive generator of Fix_G(sigma) is found."
+  ],
+  "verifier": "scripts/borromean_stage337_nonabelian_cocycle_reduction.py"
+}

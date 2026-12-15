@@ -1,0 +1,32 @@
+name: Borromean Stage 374 marked action comparison
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage374_marked_action_comparison.py"
+      - "certificados/borromean_stage374_marked_action_comparison.json"
+      - ".github/workflows/borromean-stage374.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  verify-stage374:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Recompute marked action comparison
+        run: |
+          python scripts/borromean_stage374_marked_action_comparison.py
+          git diff --exit-code -- certificados/borromean_stage374_marked_action_comparison.json
+      - name: Preserve certificate
+        uses: actions/upload-artifact@v4
+        with:
+          name: borromean-stage374-certificate
+          path: certificados/borromean_stage374_marked_action_comparison.json
+          if-no-files-found: error

@@ -454,3 +454,30 @@ Para este testemunho de 16 cruzamentos e para todos os seus cortes cíclicos, a 
 Isto **não** prova que L=14 seja inevitável para qualquer conjugado, qualquer palavra equivalente na apresentação de Artin ou qualquer apresentação Markov-equivalente do fecho. Para investigar isso, será necessário ampliar a classe de representantes, mantendo a verificação de equivalência.
 
 O teste de conjuntos de estados é combinatório e independente dos coeficientes de Laurent; ele confirma a ocupação dos estados, mas não substitui a auditoria algébrica do polinômio.
+
+
+## 20. Fechamento do cálculo primário do shard 1 (Stage488)
+
+A execução primária do shard 1 terminou com sucesso e publicou o artefato. Isso permite comparar agora o cálculo principal com a auditoria independente já registrada na Seção 17.
+
+- Workflow: `49583019066`
+- Job: `152679357302`
+- Commit executado: `14dde2374e76fea4a83cca33ea9deca22d9e50e3`
+- Artefato: `stage488-n4-depth2-shard-1of64`, ID `16904395583`
+- SHA-256 do ZIP: `d12c30f0e18b68d848ceceb8a19b77bad3789c1a4f9e3035b3be813fa17b13fe`
+- Tempo de parede: 23 min 44,23 s
+- Tempo de CPU: 1423,92 s
+- Pico de RSS: 111960 KiB
+- Exit status: 0
+
+O certificado primário reporta: 8 raízes, 185 endpoints na camada 1, 3667 na camada 2, 3852 endpoints somados, 6722 arestas dirigidas, 3860 classes cíclicas em cache, 119752 avaliações exatas de DP e zero melhorias no perfil registrado.
+
+A auditoria independente do mesmo shard já havia reproduzido os mesmos números combinatórios e o mesmo perfil:
+- base: (93,10,6,14);
+- melhor canônico e melhor na vizinhança limitada: (66,7,5,14);
+- zero melhoria estrita do objetivo de quatro componentes;
+- hash dos representantes: `f0db3c65dd387b7431798d48a57ad6c437688c29af2e01dadd72105d67451dae`.
+
+**Ressalva de versão:** o cálculo primário foi executado no commit `14dde237...`, anterior à correção do comparador de melhoria estrita. Portanto, o campo `roots_with_strict_objective_improvement` do artefato primário não deve ser usado sozinho como prova de comparação correta. A auditoria independente aplicou explicitamente a comparação apenas aos quatro componentes e confirmou zero melhorias. Os dados de enumeração, contagens, perfil e recurso são reproduzidos entre os dois fluxos.
+
+A execução duplicada `49583096362` passou a executar após a liberação da concorrência; ela não é necessária para validar o shard, que já tem cálculo primário e auditoria independente bem-sucedidos. Não iniciar novos shards até reconciliar os processos ainda ativos.

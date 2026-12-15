@@ -1,3 +1,4 @@
+- [Etapa 525 — grupos fundamentais das cirurgias no trevo](diario_de_pesquisa/etapa-525-grupos-fundamentais-cirurgia-trevo-2026-12-15.md) — apresentação periférica e quociente triangular; CI pendente.
 - [Etapa 524 — geometrias de Thurston das cirurgias no trevo](diario_de_pesquisa/etapa-524-geometria-cirurgias-trevo-2026-12-15.md) — classificação por χ_orb e e: S³, Nil, E³ e ~SL₂R; CI pendente.
 - [Etapa 523 — homologia e invariante de Euler após cirurgia no trevo](diario_de_pesquisa/etapa-523-invariante-euler-cirurgia-trevo-2026-12-15.md) — |e|=|p|/(6Δ), Δ>0; CI pendente.
 - [Etapa 522 — base orbifold após preenchimento do exterior do trevo](diario_de_pesquisa/etapa-522-base-orbifold-preenchimento-trevo-2026-12-15.md) — classificação pela característica orbifold; CI aprovada.

@@ -30,3 +30,6 @@ Priorizar textos de referência, artigos originais dos invariantes e fontes que 
 A auditoria localizou e consultou a referência [10]: A. Kawauchi, *A Survey of Knot Theory*, Appendix A, pp. 221–223. O capítulo PL foi atualizado para seguir diretamente os Teoremas A.3 e A.4 de Kawauchi. A exposição autônoma dos subcasos locais da passagem de disk moves triangulados a movimentos de Reidemeister ainda requer figuras e verificação detalhada.
 
 As três primeiras entradas ainda exigem conferência bibliográfica detalhada antes de citações específicas. Não se afirma que a lista seja exaustiva.
+
+- J.-B. Meilhan, “Linking number and Milnor invariants”, arXiv:1812.03319 (2018), Exemplo 3.6, p. 4. Fonte para a apresentação de Wirtinger dos Borromeanos, as palavras das longitudes e a simetria cíclica dos índices. [arXiv](https://arxiv.org/abs/1812.03319).
+- D. Ibarra, D. V. Mathews e J. S. Purcell, “On Geometric Triangulations of Double Twist Knots”, arXiv:2504.09901 (2025), §2.1, Figura 2.1, Tabela 2.2 e Figura 2.3. Fonte para a triangulação de oito tetraedros do exterior dos Borromeanos e a marcação da cúspide *knot strand*. [arXiv](https://arxiv.org/abs/2504.09901).

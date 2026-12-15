@@ -64,7 +64,7 @@ def main():
         }
         assert len(reduced) == 0
 
-    assert s361["conclusion"]["number_of_singular_geodesic_link_components"] == 1
+    assert s361["conclusion"]["number_of_singular_geodesic_link_components_in_orbifold_quotient"] == 1
     assert s362["fixed_axis"]["is_unknotted"]
     assert s362["quotient"]["S3_mod_C3"] == "S^3"
     hvec = s338["abelianization"]["vector"]

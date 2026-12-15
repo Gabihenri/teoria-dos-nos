@@ -30,12 +30,14 @@ def prepare():
  assert s582["stage"]==582 and sa["stage"]=="583-A" and sd["stage"]=="583-D" and sf["stage"]=="583-F" and sy["stage"]=="583-Y"
  rows={(x["pattern_index"],x["candidate_index_in_stage582"]):x for x in sy["candidate_results"]}
  assert len(rows)==45
+ survivor_sets=[set(x["survivor_candidate_indices_in_stage582"]) for x in sf["per_sign_pattern"]]
+ automorphism_sets=[set(x["automorphism_candidate_indices"]) for x in sa["per_sign_pattern"]]
  targets=[]
  with INPUT.open("w") as f:
   f.write(f"{len(rows)}\n")
   for (k,idx),audit in sorted(rows.items()):
    part=s582["per_sign_pattern"][k]; signs=tuple(part["signs"]); conjugators=part["survivor_generator_conjugators"]
-   assert audit["s5_survivor"] and audit["free_group_automorphism"]
+   assert audit["s5_survivor"] and audit["free_group_automorphism"] and idx in survivor_sets[k] and idx in automorphism_sets[k]
    images=[red(conjugators[idx][i-1],(signs[i-1]*(i%3+1),),inv(conjugators[idx][i-1])) for i in (1,2,3)]
    mapped=[]
    for rel in RELATORS:
@@ -57,6 +59,7 @@ def prepare():
   "stage583d":hashlib.sha256(SD.read_bytes()).hexdigest(),
   "stage583f":hashlib.sha256(SF.read_bytes()).hexdigest(),
   "stage583y":hashlib.sha256(SY.read_bytes()).hexdigest()}}
+ payload["targets_input_sha256"]=hashlib.sha256(INPUT.read_bytes()).hexdigest()
  Path("stage583ab_source_manifest.json").write_text(json.dumps(payload,indent=2)+"\n")
  print(json.dumps({"prepared_targets":len(targets),"per_pattern":[15,15,15],
   "target_length_min":min(t["target_length"] for t in targets),
@@ -64,14 +67,16 @@ def prepare():
 def finalize():
  manifest=load(Path("stage583ab_source_manifest.json"))
  lines=RESULTS.read_text().splitlines()
- assert lines and lines[0]=="META cells=1123 max_cell_length=16",lines[:1]
+ assert len(lines)>=2 and lines[0]=="META cells=1123 max_cell_length=16" and lines[1]=="SELFTEST positive_witnesses=31 negative_length_bound=PASS",lines[:2]
+ assert hashlib.sha256(INPUT.read_bytes()).hexdigest()==manifest["targets_input_sha256"]
  pat=re.compile(r"TARGET (\d+) pattern=(\d+) candidate=(\d+) missing_relator=(\d+) result=([01])(.*)")
  results=[]
- for line in lines[1:]:
+ for line in lines[2:]:
   m=pat.fullmatch(line); assert m,line
   order,k,idx,missing,yes=map(int,m.groups()[:5]); tail=m.group(6).split()
   row={"order":order,"pattern_index":k,"candidate_index_in_stage582":idx,
-       "missing_relator_index":missing,"found_in_C3":bool(yes)}
+       "missing_relator_index":missing,"found_in_C3":bool(yes),
+       "target_word":manifest["targets"][order]["target_word"]}
   if yes:
    pos=0; words=[]
    for _ in range(3):
@@ -100,7 +105,7 @@ def finalize():
    "negative_C3_searches":sum(not r["found_in_C3"] for r in results),
    "full_normal_closure_membership_decided":False},
   "per_sign_pattern":by,"candidate_results":results,
-  "source_sha256":manifest["source_sha256"],
+  "source_sha256":manifest["source_sha256"],"targets_input_sha256":manifest["targets_input_sha256"],
   "limitations":[
    "The search tests only products of at most three cells whose conjugators have reduced length at most 3.",
    "A negative result does not prove non-membership in the full normal closure; more cells or larger conjugators may be required.",

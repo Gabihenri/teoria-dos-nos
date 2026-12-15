@@ -1,0 +1,24 @@
+name: Borromean Stage 440 Bounded Dehn Conjugator Search
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage440_bounded_dehn_conjugator_search.py"
+      - "certificados/borromean_stage439_wirtinger_peripheral_reduction.json"
+      - "certificados/borromean_stage329_explicit_wirtinger_isomorphism.json"
+      - "certificados/borromean_stage330_cyclic_peripheral_markings.json"
+      - ".github/workflows/borromean-stage440.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify-stage440:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Search bounded conjugators and verify Dehn certificates
+        run: python scripts/borromean_stage440_bounded_dehn_conjugator_search.py

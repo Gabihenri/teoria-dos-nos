@@ -28,7 +28,7 @@ def main():
     assert auto["group"]["abstract_type"] == "D8"
     matrices = {
         tuple(tuple(row) for row in matrix)
-        for matrix in auto["peripheral_action"]["distinct_matrices"]
+        for matrix in auto["peripheral_action"]["target_matrices"]
     }
     assert matrices == {I, NEG_I}
     assert orientation["status"] == "PREFERRED_LONGITUDE_ORIENTATION_REVERSED_RELATION_CERTIFIED"

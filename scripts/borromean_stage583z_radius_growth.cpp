@@ -41,6 +41,6 @@ int main(){
  cout<<"radius3_conjugators="<<conjugators(3).size()<<" radius3_cells="<<c3.size()<<"\n";
  cout<<"radius3_D1="<<d1.size()<<" radius3_D2_exact="<<d2.size()<<"\n";
  cout<<"D3_raw_pair_upper_bound="<<rawD3<<"\n";
- cout<<"D3_key_payload_lower_estimate_bytes="<<rawD3*16ULL<<"\n";
+ cout<<"D3_if_all_pairs_distinct_payload_bytes="<<rawD3*16ULL<<"\n";
  cout<<"D3_full_materialization=NOT_ATTEMPTED\n";
 }

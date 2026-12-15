@@ -1,0 +1,35 @@
+name: Borromean Stage 409 Two Relator Comparison
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage409_two_relator_comparison.py"
+      - "scripts/borromean_stage404_magnus_ideal_degree4.py"
+      - "certificados/borromean_stage373_braid_axis_peripheral_group.json"
+      - "certificados/borromean_stage329_explicit_wirtinger_isomorphism.json"
+      - "certificados/borromean_stage408_redundant_closure_relator.json"
+      - ".github/workflows/borromean-stage409.yml"
+permissions:
+  contents: write
+jobs:
+  verify-stage409:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install exact arithmetic dependency
+        run: python -m pip install sympy==1.14.0
+      - name: Compare reduced relator pairs
+        run: python scripts/borromean_stage409_two_relator_comparison.py
+      - name: Publish certificate
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add certificados/borromean_stage409_two_relator_comparison.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Add Stage 409 two-relator comparison certificate"
+            git pull --rebase origin main
+            git push
+          fi

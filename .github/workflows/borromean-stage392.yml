@@ -20,3 +20,5 @@ jobs:
         with:
           python-version: "3.12"
       - run: python scripts/borromean_stage392_two_sided_syzygies.py
+
+# Re-run after correcting the combined column rank.

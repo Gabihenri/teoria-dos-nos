@@ -1,5 +1,6 @@
 # Diário de pesquisa
 
+- [Etapa 475 — conjugação até comprimento três e corte cíclico](diario_de_pesquisa/etapa-475-conjugacao-comprimento-tres-2026-12-16.md) — amplia a busca conjunta de conjugadores curtos e rotações da palavra.
 - [Etapa 474 — otimização conjunta por conjugação e corte cíclico](diario_de_pesquisa/etapa-474-otimizacao-conjugacao-corte-ciclico-2026-12-16.md) — busca conjunta em conjugadores curtos e rotações, com verificação exata do colchete.
 - [Etapa 473 — busca por conjugação curta de tranças](diario_de_pesquisa/etapa-473-busca-conjugacao-curta-2026-12-16.md) — testa conjugadores de comprimento até dois e compara os custos da DP com igualdade exata do colchete.
 - [Etapa 472 — otimizador do ponto de corte cíclico](diario_de_pesquisa/etapa-472-otimizador-ponto-corte-ciclico-2026-12-16.md) — minimiza o pico de suporte Laurent entre rotações da palavra sem alterar o colchete do fecho.

@@ -33,3 +33,41 @@ As três primeiras entradas ainda exigem conferência bibliográfica detalhada a
 
 - J.-B. Meilhan, “Linking number and Milnor invariants”, arXiv:1812.03319 (2018), Exemplo 3.6, p. 4. Fonte para a apresentação de Wirtinger dos Borromeanos, as palavras das longitudes e a simetria cíclica dos índices. [arXiv](https://arxiv.org/abs/1812.03319).
 - D. Ibarra, D. V. Mathews e J. S. Purcell, “On Geometric Triangulations of Double Twist Knots”, arXiv:2504.09901 (2025), §2.1, Figura 2.1, Tabela 2.2 e Figura 2.3. Fonte para a triangulação de oito tetraedros do exterior dos Borromeanos e a marcação da cúspide *knot strand*. [arXiv](https://arxiv.org/abs/2504.09901).
+
+
+## Fontes primárias verificadas — invariantes e teoremas clássicos
+
+As entradas abaixo tiveram metadados editoriais conferidos em páginas de periódico, repositório institucional ou catálogo editorial. A conferência dos metadados não equivale à auditoria integral de cada demonstração ou de todas as convenções usadas nos capítulos.
+
+### Diagramas, isotopia e tranças
+
+- K. Reidemeister, *Knotentheorie*, Ergebnisse der Mathematik und ihrer Grenzgebiete, vol. 1, Springer, Berlin, 1932, VI + 74 p. DOI da edição digital: [10.1007/978-3-642-65616-3](https://doi.org/10.1007/978-3-642-65616-3). Fonte histórica primária para a teoria diagramática e os movimentos hoje chamados de Reidemeister.
+- J. W. Alexander e G. B. Briggs, “On Types of Knotted Curves”, *Annals of Mathematics* (2) **28** (1926–1927), no. 1/4, 562–586. DOI: [10.2307/1968399](https://doi.org/10.2307/1968399). Fonte histórica para a classificação combinatória de curvas e a teoria de tranças/diagramas; não confundir com o artigo de Alexander de 1928 que introduz invariantes polinomiais.
+- A. A. Markov, “Über die freie Äquivalenz der geschlossenen Zöpfe”, *Recueil Mathématique de Moscou* **1** (1935), 73–78. Referência histórica do teorema de Markov; para uma prova completa publicada, consultar J. S. Birman, *Braids, Links, and Mapping Class Groups*, Annals of Mathematics Studies, vol. 82, Princeton University Press, 1974.
+- J. W. Alexander, “A Lemma on Systems of Knotted Curves”, *Proceedings of the National Academy of Sciences* **9** (1923), 93–95. Fonte original do teorema de representação de enlaces como fechos de tranças. A formulação e a relação com Markov são também expostas no artigo original de Jones (1985).
+
+### Polinômio de Alexander e cálculo de Fox
+
+- J. W. Alexander, “Topological Invariants of Knots and Links”, *Transactions of the American Mathematical Society* **30** (1928), no. 2, 275–306. DOI: [10.2307/1989123](https://doi.org/10.2307/1989123). Artigo original sobre invariantes topológicos polinomiais de nós e enlaces.
+- R. H. Fox, “Free Differential Calculus. I. Derivation in the Free Group Ring”, *Annals of Mathematics* (2) **57** (1953), no. 3, 547–560. DOI: [10.2307/1969736](https://doi.org/10.2307/1969736). Fonte primária do cálculo diferencial livre usado nas matrizes de Fox.
+- R. H. Fox, “Free Differential Calculus. V. The Alexander Matrices Re-Examined”, *Annals of Mathematics* (2) **71** (1960), no. 3, 408–422. Fonte primária para a revisão das matrizes de Alexander e questões de torsão no quociente comutador.
+
+### Polinômio de Jones e colchete de Kauffman
+
+- V. F. R. Jones, “A Polynomial Invariant for Knots via von Neumann Algebras”, *Bulletin of the American Mathematical Society* (N.S.) **12** (1985), no. 1, 103–111. DOI: [10.1090/S0273-0979-1985-15304-2](https://doi.org/10.1090/S0273-0979-1985-15304-2). Artigo original do invariante de Jones e sua construção via tranças/álgebras.
+- L. H. Kauffman, “State Models and the Jones Polynomial”, *Topology* **26** (1987), no. 3, 395–407. DOI: [10.1016/0040-9383(87)90009-7](https://doi.org/10.1016/0040-9383(87)90009-7). Construção do colchete como modelo de estados e normalização para o polinômio de Jones.
+
+### Cirurgia em nós toroidais
+
+- L. E. Moser, “Elementary Surgery along a Torus Knot”, *Pacific Journal of Mathematics* **38** (1971), no. 3, 737–745. DOI: [10.2140/pjm.1971.38.737](https://doi.org/10.2140/pjm.1971.38.737). Fonte primária para a classificação das cirurgias em nós toroidais, incluindo o caso de parâmetro zero que resulta em soma conexa de espaços lenticulares.
+
+## Escopo da auditoria bibliográfica da Etapa 556
+
+1. Os metadados e a existência das fontes primárias acima foram conferidos. Para Alexander, ficam separados o teorema de tranças (1923), o artigo de invariantes polinomiais (1928) e o cálculo de Fox (1953/1960).
+2. A prova suave do teorema de Reidemeister é sustentada pelas referências modernas já listadas (Ozsváth–Stipsicz–Szabó e Queffelec); a prova PL segue Kawauchi, Apêndice A, Teoremas A.3–A.4. A decomposição de cada disk move triangulado em casos diagramáticos ainda carece de figuras próprias e cotejo detalhado, lacuna já registrada no capítulo PL.
+3. A invariância do Jones por tranças depende conjuntamente do teorema de Alexander, do teorema de Markov e da normalização do colchete. Os testes finitos do repositório não substituem essas provas gerais.
+4. A apresentação de Fox dos Borromeanos e a matriz multivariável devem permanecer vinculadas à apresentação, ordenação de meridianos e convenção de derivadas explicitadas no diário; não transportar fatores ou normalizações sem conversão.
+5. A aplicação do teorema de Moser na Etapa 553 está apoiada na fonte primária. A notação orientada dos fatores lenticulares ainda deve ser cotejada diretamente com as convenções do artigo antes de qualquer publicação que dependa de orientação.
+6. Permanecem sem auditoria bibliográfica suficiente os resultados mais avançados das Etapas 531–551: cohomologia de grupos triangulares, automorfismos de orbifolds, classes de extensões centrais e critérios de isomorfismo abstrato. Os verificadores computacionais não suprem essa falta de fontes e demonstrações publicadas.
+
+A lista não é exaustiva. Nenhuma afirmação de originalidade, prioridade ou completude da literatura é feita.

@@ -1,0 +1,28 @@
+name: Borromean Stage 465 Width Length Scaling
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage465_width_length_scaling.py"
+      - "scripts/borromean_stage464_frontier_dp.py"
+      - "scripts/borromean_stage460_jones_state_sum.py"
+      - ".github/workflows/borromean-stage465.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: stage465-width-length
+  cancel-in-progress: true
+jobs:
+  verify-stage465:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install exact algebra dependency
+        run: python -m pip install sympy==1.14.0
+      - name: Measure width and length scaling
+        run: python scripts/borromean_stage465_width_length_scaling.py

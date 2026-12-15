@@ -686,3 +686,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa 359 — Bijeção H¹(C₃,K) → H¹(C₃,G) via V₄ — 15/12/2026](etapa-359-bijecao-cohomologia-K-G-V4-2026-12-15.md)
 
 - [Etapa 360 — Limite de Smith para o número de componentes singulares — 15/12/2026](etapa-360-limite-smith-componentes-singulares-2026-12-15.md)
+
+- [Etapa 361 — Contagem exata por preenchimento meridiano e teoria de Smith — 15/12/2026](etapa-361-contagem-exata-smith-preenchimento-meridiano-2026-12-15.md)

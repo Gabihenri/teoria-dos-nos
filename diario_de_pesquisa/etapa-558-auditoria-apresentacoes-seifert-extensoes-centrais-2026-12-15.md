@@ -205,4 +205,4 @@ Etapa 559: auditoria das ações de automorfismos nas extensões centrais, inclu
 
 ## Homologação
 
-Pendente da CI da Etapa 558.
+CI aprovada: execução `49625062786`, job `verify` concluído com `success`. A execução verificou novamente o script uniforme da Etapa 546 e o novo verificador de normalização Seifert, forma de Smith, ordem da fibra, cohomologia e sobrejetividade das coordenadas.

@@ -524,3 +524,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa 261 — Grafo de adjacência dos 24 triângulos da cúspide strand — 15/12/2026](etapa-261-grafo-adjacencia-24-triangulos-cuspide-strand-2026-12-15.md) — apresenta os 24 triângulos e os 36 pareamentos de lados com índices de incidência.
 
 - [Etapa 262 — Leitura geométrica ampliada da Figura 2.3(B) — 15/12/2026](etapa-262-leitura-geometrica-figura-23b-rotulos-perifericos-2026-12-15.md) — separa os rótulos e direções periféricas da identificação combinatória ainda em aberto.
+
+- [Etapa 263 — Inventário geométrico por posições na Figura 2.3(B) — 15/12/2026](etapa-263-inventario-posicional-figura-23b-2026-12-15.md) — estabelece Uᵢ, Mᵢ e Bᵢ como nomes de ocorrências gráficas, sem presumir colagens.

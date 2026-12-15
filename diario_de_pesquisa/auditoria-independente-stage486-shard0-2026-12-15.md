@@ -568,3 +568,29 @@ O resultado Stage490 não é um limite inferior global para (L). Ele não cobre 
 - Script: `scripts/borromean_stage490_depth_four_local_rewrite_state_peak.py`
 - Certificado: `certificados/borromean_stage490_depth_four_local_rewrite_state_peak.json`
 - O script usa apenas a biblioteca padrão do Python.
+
+
+## 24. Stage486 shard 0 — execução primária corrigida concluída
+
+A execução corrigida do shard 0 terminou com sucesso, agora com o comparador de melhoria estrita limitado explicitamente aos quatro componentes do objetivo.
+
+- Workflow: `49585695186`
+- Job: `152688915288`
+- Commit executado: `ff1c20523da9c4fdcb4e00d28e48ea0612b566d4`
+- Artefato: `stage486-n4-depth2-shard-0of64`, ID `16904326485`
+- SHA-256 do ZIP: `71ffdfb41b0efa7210e2ebc93d094e230c464f56e6f20a33cb8468f5e8faf88d`
+- Status: sucesso; exit status 0.
+
+O certificado registra:
+- 8 raízes;
+- 179 novos endpoints na camada 1 e 3566 na camada 2;
+- 3745 endpoints somados;
+- 6540 arestas dirigidas;
+- 3753 classes cíclicas em cache;
+- 116864 avaliações exatas de DP;
+- perfil base e melhor perfil da vizinhança: `(66,7,5,14)`;
+- zero raízes com melhoria estrita do objetivo de quatro componentes.
+
+Este é o fechamento primário corrigido do shard 0. Ele concorda com a auditoria independente Stage487, que já havia reproduzido integralmente o shard 0 e aplicado o comparador matemático correto. O ZIP foi baixado e seu SHA-256 e conteúdo JSON foram conferidos localmente.
+
+O shard 1 primário anterior também foi concluído com sucesso e sua auditoria independente concordou; a execução duplicada do shard 1 permanece redundante e ainda aparece em andamento sem atualização recente. Não é necessária para a evidência já obtida.

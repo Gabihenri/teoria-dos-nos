@@ -210,3 +210,5 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+# The committed Stage 566 certificate is checked independently by CI.

@@ -49,3 +49,32 @@ A expansão da segunda camada é cerca de 19,9 vezes o total de estados da prime
 
 **Status epistemológico:** reprodução independente preliminar da expansão combinatória; ainda não é validação do certificado Stage 486, nem auditoria das avaliações DP, da preservação dos brackets em todos os cortes ou do resultado de melhoria do objetivo. Não extrapolar para os outros 63 shards.
 
+
+
+## Revisão estática independente da instrumentação — 15/12/2026
+
+Foi feita leitura direta do script Stage 486 e de suas dependências Stage 480, 477 e 466, sem alterar os arquivos executáveis enquanto o workflow está em andamento.
+
+### Controles confirmados por inspeção
+
+- A vizinhança BFS é construída com cancelamento e inserção de pares inversos, comutação distante e relator de Yang–Baxter positivo/negativo em contextos arbitrários.
+- Cada candidato gerado é filtrado por igualdade da ação de Artin; os endpoints finais são novamente comparados com a assinatura da raiz.
+- profile_best constrói o conjugado u · base · u⁻¹, calcula todas as rotações cíclicas distintas da palavra e verifica, por igualdade simbólica exata, o bracket do fecho contra o polinômio-base.
+- O cache usa a classe de rotação cíclica completa como chave; portanto, o reaproveitamento evita DP repetida apenas para palavras ciclicamente idênticas.
+- exact_profile_dp_evaluations agrega o número efetivo de chamadas run_profile reportadas por profile_best, incluindo as avaliações de referência; esse contador é distinto do número de candidatos e do número de cortes percorridos na comparação.
+
+### Ressalva de instrumentação identificada
+
+O campo candidate_cyclic_cuts_profiled é incrementado por word_length retornado para cada candidato, isto é, pela soma dos comprimentos das palavras conjugadas candidatas. Ele **não** conta literalmente as rotações distintas que acionaram DP: rotações repetidas podem ser eliminadas pelo cache e cada candidato também compara rotações já armazenadas. Além disso, a contagem não adiciona explicitamente os cortes dos perfis de referência. Portanto, o nome do campo superestima/representa de forma ambígua o número de cortes efetivamente calculados e não deve ser interpretado como total de DP ou total de rotações únicas.
+
+A métrica confiável para chamadas efetivas à DP é exact_profile_dp_evaluations, sujeita à auditoria independente do certificado e da execução. O campo candidate_cyclic_cuts_profiled deve ser tratado como soma de comprimentos dos candidatos, não como contagem de cortes efetivamente perfilados. Não modificar o código durante a execução; se o piloto terminar, corrigir a nomenclatura/instrumentação em uma revisão subsequente e manter o certificado original rastreável.
+
+### Estado do workflow na consulta
+
+- Run #49575343193: in_progress.
+- Job #152651724556: etapa de busca em andamento; upload pendente.
+- Nenhum artefato disponível.
+- A API continua sem atualização de updated_at desde 15:24:11Z; endpoint de logs retorna BlobNotFound, o que não determina por si só falha ou travamento.
+- main permanece em e2aa89dafa53bcb55e5d94ffefb1287ce5b5b1ea.
+
+Esta revisão é estática; não equivale à validação do certificado, à reprodução integral do DP ou à conclusão do piloto.

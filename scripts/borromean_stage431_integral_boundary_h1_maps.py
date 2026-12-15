@@ -18,7 +18,8 @@ from math import lcm
 import json
 from pathlib import Path
 import sympy as sp
-from sympy.matrices.normalforms import hermite_normal_form
+from sympy.matrices.normalforms import hermite_normal_form, smith_normal_form
+from sympy.polys.domains import ZZ
 from sympy.polys.matrices import DomainMatrix
 from sympy.polys.domains import QQ
 import borromean_semisimplicial_core as core
@@ -184,6 +185,11 @@ def main():
         R=sparse_matrix_from_columns(len(chords),rel)
         source_rank=rank_q(R)
         assert len(chords)-source_rank==2,(comp["id"],len(chords),source_rank)
+        source_smith=smith_normal_form(R,domain=ZZ)
+        source_factors=[abs(int(source_smith[i,i])) for i in range(min(source_smith.rows,source_smith.cols)) if source_smith[i,i]!=0]
+        assert len(source_factors)==source_rank,(comp["id"],source_factors,source_rank)
+        source_torsion=[d for d in source_factors if d>1]
+        assert not source_torsion,(comp["id"],source_torsion)
         # Push each source fundamental cycle into the global chord coordinates.
         columns=[]
         for chord in chords:
@@ -243,6 +249,7 @@ def main():
     for x in results:
         print("Boundary component",x["boundary_component"],
               "source H1 rank",x["source_presentation"]["H1_rank"],
+              "integral Smith factors",x["source_presentation"]["integral_smith_nonzero_factors"],
               "integral image rank",x["map_checks"]["image_rank"],
               "image generator",x["map_checks"]["image_lattice_basis"])
     print("All boundary relations vanish integrally — PASS")

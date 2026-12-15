@@ -674,3 +674,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 - [Etapa 380 — Andrews–Curtis com estados exatos, profundidade 3](diario_de_pesquisa/etapa-380-andrews-curtis-estados-exatos-profundidade-3-2026-12-15.md) — busca bidirecional em triplas ordenadas sem quociente intermediário; 51.903 e 51.907 estados examinados, sem interseção dentro do limite.
 
 - [Etapa 381 — Expansão de Magnus de grau 2 e quociente nilpotente de classe 2](diario_de_pesquisa/etapa-381-magnus-grau-dois-quotiente-classe-dois-2026-12-15.md) — as duas apresentações geram a mesma rede primitiva no grau comutador 2; esse invariante não as distingue.
+
+- [Etapa 382 — Expansão de Magnus até grau 3](diario_de_pesquisa/etapa-382-magnus-grau-tres-2026-12-15.md) — os termos lineares e quadráticos desaparecem; os termos cúbicos dos relatores correspondentes são opostos.

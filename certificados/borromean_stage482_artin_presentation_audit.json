@@ -1,0 +1,125 @@
+{
+  "stage": 482,
+  "status": "bounded_full_artin_presentation_search_completed_and_independently_audited",
+  "execution": {
+    "run_id": 49568289404,
+    "url": "https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49568289404",
+    "conclusion": "success",
+    "workflow_commit": "6229501b821a88b4e3783d84110814ebdc02a47f",
+    "branch": "stage482-bounded-artin-relator-closure"
+  },
+  "search_parameters": {
+    "roots": "All shortlex representatives of braid elements represented by words of length at most four.",
+    "bfs_depth": 2,
+    "maximum_intermediate_word_length": 6,
+    "moves": [
+      "free inverse-pair insertion",
+      "free adjacent inverse-pair cancellation",
+      "distant commutation with arbitrary signs",
+      "positive and inverse Artin braid relators in arbitrary contexts"
+    ],
+    "exact_edge_guard": "Faithful Artin action on the free group",
+    "objective_check": "All cyclic cuts of x beta x^-1; exact closure bracket equality required"
+  },
+  "independent_partition_audit": {
+    "method": "Recomputed all raw words through length four, deduplicated independently by exact Artin automorphism images, sorted shortlex representatives, repartitioned by index modulo shard count, and recomputed stable JSON SHA-256 digests.",
+    "two_strands": {
+      "raw_words": 31,
+      "distinct_braid_elements": 9,
+      "shards": 4,
+      "shard_cardinalities": [
+        3,
+        2,
+        2,
+        2
+      ],
+      "shard_sha256": [
+        "29b6a1c912ac6118793436ef6f9e55a1a8f467493bfd56dd68367a06ae70040a",
+        "d6c39d42c1755a7ed3dbe7479a6dca62cd04144475255c6c6f6da3227b2cfdf6",
+        "85e96637d12da1b27b63cbb22eaace5c6809c7eed65aec8362eca9c818f8bdf5",
+        "507d09f0e80768ea5377e5ea0a11e7fa605afb87cf29de00dbdd88869393f236"
+      ],
+      "all_cardinalities_and_hashes_match": true
+    },
+    "three_strands": {
+      "raw_words": 341,
+      "distinct_braid_elements": 115,
+      "shards": 16,
+      "shard_cardinalities": [
+        8,
+        8,
+        8,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7,
+        7
+      ],
+      "shard_sha256": [
+        "72fffa4f2c722e566dac1067ae2c6de7bfcff0d995cb1d852299ebf31fcb2da6",
+        "828ed9523543d91695f410947b857d40d93b769212c60e7883e6a56394be1ae0",
+        "89e74df33e49c569ec8d6645785a8f231fe0302b6c90575bd421c38b589d7471",
+        "f6b249c84a18399114a40f7bf7d320a4fe168dce59936c82f3c22d85dc98f3d0",
+        "61c6330345c68939fce1961b6e8e23c9ffffbdd68449a6cb1d726905e29f3156",
+        "c375fbe47b8607aff9fff0ec84bf1c8b97feaaf66607ba08aebbc254a4778396",
+        "718db040f6bb8d959397e47434c520117a65196ad9ac83042d94dd6c69fc720f",
+        "d2f589781b5df0816608f5f5de95a3503bc14763027ea882bb1b0ff2f4c69b73",
+        "0ca288fc9bead4dd190fcb03a6445767cc3b10168487b00e8495a607cdc6b8ed",
+        "80c9190a774a19d37b8defa7718fc0c4e174ceeaeebbb2b3565f100d1a99cca1",
+        "8d6eb1cf5af5f4d5dbfeb307569bb9c94f9b2bc43f2fd0e4e3f1c6f2a39f618c",
+        "17428f139bf4ab38bc8f4e56807d67c4f1e25101985a8b3d672706e7a5613115",
+        "6689fe1ed7c11c0059713297fabaf6ead5e84ea0364731e18974da895abdb28a",
+        "2277bcc4270c6f34baeb3a3e5c8b3ab9adbe97d73d8d66c1721804fb9fafdee5",
+        "3781caa52988e027ae62c7563a5dfbd2bb552a2295b8e3d2f7bbf5b58688b216",
+        "742a4a8780be38f1d5dfc527d74be7220e122d5cc3ff475c0ea7dcc02291dbae"
+      ],
+      "all_cardinalities_and_hashes_match": true
+    }
+  },
+  "aggregated_results": {
+    "two_strands": {
+      "roots": 9,
+      "distinct_nontrivial_endpoints_summed_per_root": 94,
+      "directed_rewrite_edges_generated": 162,
+      "free_insertions_pruned_by_length_cap": 288,
+      "candidate_cyclic_cuts_profiled": 3968,
+      "exact_profile_dp_evaluations": 4296,
+      "roots_with_strict_objective_improvement": 0
+    },
+    "three_strands": {
+      "roots": 115,
+      "distinct_nontrivial_endpoints_summed_per_root": 3270,
+      "directed_rewrite_edges_generated": 5866,
+      "free_insertions_pruned_by_length_cap": 39824,
+      "candidate_cyclic_cuts_profiled": 115500,
+      "exact_profile_dp_evaluations": 119040,
+      "roots_with_strict_objective_improvement": 0
+    }
+  },
+  "checks": {
+    "all_20_jobs_completed_successfully": true,
+    "all_20_certificates_present": true,
+    "all_20_shard_hashes_and_cardinalities_match_independent_enumeration": true,
+    "all_20_certificates_report_exact_artin_edge_checks": true,
+    "all_20_certificates_report_exact_endpoint_checks": true,
+    "all_20_certificates_report_exact_closure_bracket_preservation": true,
+    "all_20_certificates_report_zero_improved_roots": true
+  },
+  "interpretation": "No strict objective improvement was found in the bounded presentation neighborhoods examined. Endpoint totals are sums per root and are not globally deduplicated across roots. The insertion-pruning metric counts elementary free-pair insertions suppressed by the length ceiling.",
+  "limitations": [
+    "This is a bounded BFS, not the complete equivalence closure of the Artin presentation.",
+    "Depth is limited to two and intermediate conjugator word length to six.",
+    "Only two and three strands and roots from the length-four word ball are included.",
+    "No braid conjugacy algorithm or Markov stabilization/destabilization is included.",
+    "Zero improvements is not a proof of global optimality."
+  ],
+  "main_branch_unchanged_sha": "e2aa89dafa53bcb55e5d94ffefb1287ce5b5b1ea"
+}

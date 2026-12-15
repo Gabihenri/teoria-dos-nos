@@ -24,3 +24,18 @@ Cada \(x\beta x^{-1}\) é conjugada a \(\beta\), e toda rotação cíclica de um
 A otimização é exaustiva somente no conjunto finito especificado. Não busca todos os representantes Markov-equivalentes, não minimiza número de cruzamentos e não prova mínimo global.
 
 **Status:** aguardando CI.
+
+
+## Resultados homologados — CI 49545709598
+
+Foram avaliadas 244, 576 e 844 apresentações conjugadas/ciclicamente cortadas para 2, 3 e 4 fios, respectivamente. Todos os conjugadores curtos preservaram exatamente o colchete do fecho.
+
+| Fios | Apresentações avaliadas | Melhor conjugador | Corte cíclico | Objetivo mínimo |
+|---:|---:|---|---:|---:|
+| 2 | 244 | identidade | 5 | [11, 10, 1, 2] |
+| 3 | 576 | identidade | 13 | [59, 17, 9, 5] |
+| 4 | 844 | identidade | 11 | [66, 7, 5, 14] |
+
+**Resultado importante:** a conjugação curta havia melhorado as palavras sem rotação na Etapa 473, mas, quando permitimos também todos os cortes cíclicos, nenhum conjugador não trivial superou o melhor corte da palavra original. O ótimo conjunto testado coincide, portanto, com os resultados da Etapa 472.
+
+A conclusão é restrita ao conjunto finito de conjugadores de comprimento até dois. Não é um mínimo global sobre representantes Markov-equivalentes.

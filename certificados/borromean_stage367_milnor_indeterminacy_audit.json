@@ -1,0 +1,102 @@
+{
+  "stage": 367,
+  "status": "milnor_indeterminacy_audit_certified",
+  "component_order": [
+    "L1",
+    "L2",
+    "L3",
+    "A"
+  ],
+  "input_linking_matrix": [
+    [
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      0
+    ]
+  ],
+  "triple_invariant": {
+    "indices": "123",
+    "pairwise_linkings": [
+      0,
+      0,
+      0
+    ],
+    "indeterminacy_gcd": 0,
+    "coefficient_domain": "Z",
+    "known_sublink_value": "mu(123)=+/-1 (orientation/order convention); sign not fixed by the current unsigned Gauss data",
+    "source": "Meilhan, Linking number and Milnor invariants, arXiv:1812.03319, Example 3.6"
+  },
+  "triples_involving_axis": {
+    "L1L2A": {
+      "pairwise_linkings": [
+        0,
+        1,
+        1
+      ],
+      "indeterminacy_gcd": 1,
+      "quotient_group": "Z/1=0"
+    },
+    "L1L3A": {
+      "pairwise_linkings": [
+        0,
+        1,
+        1
+      ],
+      "indeterminacy_gcd": 1,
+      "quotient_group": "Z/1=0"
+    },
+    "L2L3A": {
+      "pairwise_linkings": [
+        0,
+        1,
+        1
+      ],
+      "indeterminacy_gcd": 1,
+      "quotient_group": "Z/1=0"
+    }
+  },
+  "length_four_distinct_indices": {
+    "indices": "123A",
+    "pairwise_linkings_include": [
+      1,
+      1,
+      1
+    ],
+    "indeterminacy_gcd": 1,
+    "quotient_group": "Z/1=0",
+    "interpretation": "The classical length-four Milnor residue involving all four distinct components is forced to be trivial as a residue modulo its indeterminacy; this does not assert that a based string-link coefficient is zero."
+  },
+  "limitations": [
+    "No based four-component string-link presentation has been reconstructed.",
+    "No Magnus expansion for the axis longitude is available.",
+    "The vanishing residue modulo 1 is absence of a link invariant at this indeterminacy, not a computation of an integer lift.",
+    "Repeated-index length-four invariants require separate convention and indeterminacy analysis."
+  ],
+  "conclusion": {
+    "borromean_triple_invariant_integer_defined": true,
+    "axis_triple_milnor_residues_trivial_mod_indeterminacy": true,
+    "four_distinct_length_four_residue_trivial_mod_indeterminacy": true,
+    "axis_milnor_integer_lift_computed": false,
+    "four_component_link_type_computed": false
+  },
+  "verifier": "scripts/borromean_stage367_milnor_indeterminacy_audit.py"
+}

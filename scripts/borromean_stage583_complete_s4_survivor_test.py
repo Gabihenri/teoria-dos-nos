@@ -94,7 +94,7 @@ def main():
     total_survivors=0
     started=time.monotonic()
     for k,signs in enumerate(SIGNS):
-      print(f\"Starting sign pattern {k+1}/3: {signs}; candidates={stage581_count(stage581,k)}\", flush=True)
+        print(f"Starting sign pattern {k+1}/3: {signs}; candidates={stage581_count(stage581,k)}", flush=True)
         witness=stage581["results"][k]["tests"][0]["witness"]
         witness_tuple=tuple(tuple(p) for p in witness["meridian_images"])
         witness_index=valid.index(witness_tuple)
@@ -118,7 +118,7 @@ def main():
         for candidate_index,ws in enumerate(initial,1):
             if candidate_index==1 or candidate_index%100==0 or candidate_index==len(initial):
                 elapsed=time.monotonic()-started
-                print(f\"Stage 583 progress: sign={k+1}/3 candidate={candidate_index}/{len(initial)} total_candidates={total_initial+candidate_index-len(initial)} elapsed_seconds={elapsed:.1f}\", flush=True)
+                print(f"Stage 583 progress: sign={k+1}/3 candidate={candidate_index}/{len(initial)} total_candidates={total_initial+candidate_index-len(initial)} elapsed_seconds={elapsed:.1f}", flush=True)
             separated=False
             for ri,(assignment_tuple,table) in enumerate(zip(valid,caches)):
                 if ri==witness_index:

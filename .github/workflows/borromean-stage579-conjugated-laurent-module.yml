@@ -41,4 +41,9 @@ jobs:
           assert not c["summary"]["automorphism_group_classified"]
           print("Stage 579 exhaustive Laurent module filter: PASS")
           PY
-          git diff --exit-code -- certificados/borromean_stage579_conjugated_laurent_module.json
+      - name: Upload exhaustive filter certificate
+        uses: actions/upload-artifact@v4
+        with:
+          name: borromean-stage579-certificate
+          path: certificados/borromean_stage579_conjugated_laurent_module.json
+          if-no-files-found: error

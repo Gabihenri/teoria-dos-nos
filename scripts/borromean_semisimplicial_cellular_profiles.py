@@ -27,6 +27,24 @@ def cycle_lengths(mapping):
     return sorted(lengths)
 
 
+def signed_cycle_profile(mapping, signs):
+    unseen=set(mapping)
+    profile=[]
+    while unseen:
+        start=min(unseen)
+        current=start
+        length=0
+        product=1
+        while current in unseen:
+            unseen.remove(current)
+            product*=signs[current]
+            current=mapping[current]
+            length+=1
+        assert current==start
+        profile.append({"length":length,"orientation_product":product})
+    return sorted(profile,key=lambda x:(x["length"],x["orientation_product"]))
+
+
 def order_of(index, multiplication, identity):
     x=identity
     for n in range(1,33):
@@ -77,10 +95,10 @@ def main():
         records.append({
           "index":i,"order":orders[i],
           "H1_action_scalar":1 if i in (0,1,6,7) else -1,
-          "C0":{"cycle_lengths":c0_cycles,"fixed_cells":fixed0,"signed_trace":tr0},
-          "C1":{"cycle_lengths":c1_cycles,"fixed_cells":fixed1,"signed_trace":tr1,
+          "C0":{"cycle_lengths":c0_cycles,"signed_cycles":signed_cycle_profile(vmap,{v:1 for v in vertices}),"fixed_cells":fixed0,"signed_trace":tr0},
+          "C1":{"cycle_lengths":c1_cycles,"signed_cycles":signed_cycle_profile(emap,esigns),"fixed_cells":fixed1,"signed_trace":tr1,
                 "fixed_edge_orientation_signs":{e:es for e,es in esigns.items() if emap[e]==e}},
-          "C2":{"cycle_lengths":c2_cycles,"fixed_cells":fixed2,"signed_trace":tr2,
+          "C2":{"cycle_lengths":c2_cycles,"signed_cycles":signed_cycle_profile(tmap,tsigns),"fixed_cells":fixed2,"signed_trace":tr2,
                 "fixed_triangle_orientation_signs":{str(t):ts for t,ts in tsigns.items() if tmap[t]==t}},
           "lefschetz_number":lef
         })
@@ -89,6 +107,9 @@ def main():
     nonkernel=[r for r in records if r["H1_action_scalar"]==-1]
     assert len(kernel)==4 and sorted(r["order"] for r in kernel)==[1,2,4,4]
     assert len({(tuple(r["C0"]["cycle_lengths"]),tuple(r["C1"]["cycle_lengths"]),tuple(r["C2"]["cycle_lengths"])) for r in kernel})>1
+    signed_profiles={r["index"]:(r["C0"]["signed_cycles"],r["C1"]["signed_cycles"],r["C2"]["signed_cycles"]) for r in kernel}
+    assert signed_profiles[6]==signed_profiles[7]
+    assert signed_profiles[1]!=signed_profiles[6]
     assert all(r["lefschetz_number"]==0 for r in kernel)
     assert all(r["lefschetz_number"]==4 for r in nonkernel)
 
@@ -131,7 +152,7 @@ def main():
         "all_lefschetz_four":True
       },
       "verification":{
-        "kernel_cycle_profiles_not_all_identical":True,
+        "kernel_cycle_profiles_not_all_identical":True,\n        "inverse_order_four_elements_have_same_signed_cycle_profile":True,\n        "central_involution_and_order_four_elements_have_different_signed_cycle_profiles":True,
         "lefschetz_matches_homology_for_all_8":True,
         "all_cell_permutations_are_bijective":True
       },
@@ -153,7 +174,7 @@ def main():
               "fixed(C0,C1,C2)",(r["C0"]["fixed_cells"],r["C1"]["fixed_cells"],r["C2"]["fixed_cells"]),
               "traces",(r["C0"]["signed_trace"],r["C1"]["signed_trace"],r["C2"]["signed_trace"]),
               "L=",r["lefschetz_number"])
-    print("Kernel C4 indices:",[r["index"] for r in kernel])
+    print("Kernel signed cycle profiles:",json.dumps(signed_profiles,sort_keys=True))\n    print("Kernel C4 indices:",[r["index"] for r in kernel])
     print("Kernel cycle profiles distinguish elements: PASS")
     print("Lefschetz numbers agree with H0-H1+H2: PASS")
     print("Stage 305 signed cellular profiles: PASS")

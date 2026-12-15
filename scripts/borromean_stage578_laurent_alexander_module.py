@@ -61,7 +61,7 @@ def is_laurent_polynomial(expr):
     except sp.PolynomialError:
         return False
     # A Laurent denominator is a nonzero scalar times a single monomial.
-    return len(p.terms())==1
+    return len(p.terms())==1 and abs(p.terms()[0][1])==1
 
 def exact_row_module_membership(v, r, s):
     """Exact membership in R^3 row span of r,s over Z[x^±,y^±,z^±]."""
@@ -128,10 +128,10 @@ def main():
             substituted_row=[]
             for entry in original:
                 substituted_row.append(sp.cancel(entry.subs({
-                    x: VARS[images[1][0]//abs(images[1][0])-1]**(1 if images[1][0]>0 else -1),
-                    y: VARS[images[2][0]//abs(images[2][0])-1]**(1 if images[2][0]>0 else -1),
-                    z: VARS[images[3][0]//abs(images[3][0])-1]**(1 if images[3][0]>0 else -1)
-                })))
+                    x: VARS[abs(images[1][0])-1]**(1 if images[1][0]>0 else -1),
+                    y: VARS[abs(images[2][0])-1]**(1 if images[2][0]>0 else -1),
+                    z: VARS[abs(images[3][0])-1]**(1 if images[3][0]>0 else -1)
+                }, simultaneous=True)))
             via_chain=[sp.cancel(sum(substituted_row[k]*J[k,j] for k in range(3)))
                        for j in range(3)]
             direct=fox_laurent(substitute(rels[name],images))

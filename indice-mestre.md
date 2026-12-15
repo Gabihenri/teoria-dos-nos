@@ -488,3 +488,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 - [Etapa 267 — Colagens das 12 arestas de fronteira e identificação com o link da cúspide — 15/12/2026](diario_de_pesquisa/etapa-267-colagens-fronteira-link-cuspide-2026-12-15.md) — identifica os seis pares de colagem, as 12 classes de vértices e uma bijeção das 24 faces com os triângulos do link.
 
 - [Etapa 268 — Marcação das 24 faces e ciclos periféricos da cúspide strand — 15/12/2026](diario_de_pesquisa/etapa-268-marcacao-faces-ciclos-perifericos-cuspide-strand-2026-12-15.md) — certifica a correspondência das faces e determina os caminhos orientados μ = V₀→V₄→V₀ e λ = V₀→V₁→V₅→V₃→V₀, com interseção de valor absoluto um.
+
+- [Etapa 269 — Avaliação das classes meridianas nos ciclos periféricos — 15/12/2026](diario_de_pesquisa/etapa-269-avaliacao-classes-meridianas-ciclos-perifericos-2026-12-15.md) — determina a matriz de avaliação das classes meridianas em cada par meridiano–longitude; mantém explícita a identificação ainda pendente da cúspide strand com o índice geométrico e não inventa valores de cochains por aresta.

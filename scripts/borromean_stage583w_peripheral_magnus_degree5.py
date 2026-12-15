@@ -193,7 +193,8 @@ def normal_module(relators, prime):
 def in_module(word, basis, prime):
     expansion = magnus(word, prime)
     assert expansion.get((), 0) == 1
-    assert not any(len(item) in (1, 2) for item in expansion)
+    if any(len(item) in (1, 2) for item in expansion):
+        return False
     _, pivot = reduce_vector(vectorize(expansion, prime), basis, prime)
     return pivot is None
 

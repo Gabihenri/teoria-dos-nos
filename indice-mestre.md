@@ -658,3 +658,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 - [Etapa 372 — Modelo candidato pelo eixo de uma trança fechada](diario_de_pesquisa/etapa-372-modelo-eixo-tranca-fechada-2026-12-15.md) — fecho de (σ₁σ₂⁻¹)³ e eixo de trança com vetor de ligações (1,1,1); identificação com o eixo fixo geométrico permanece aberta.
 
 - [Etapa 373 — Grupo periférico do eixo no modelo de trança fechada](diario_de_pesquisa/etapa-373-grupo-periferico-eixo-tranca-2026-12-15.md) — apresentação exata (F_3\rtimes_\beta\mathbb Z), meridiano (t), longitude (x_1x_2x_3); identificação com o eixo geométrico original permanece em aberto.
+
+- [Etapa 374 — Comparação das ações marcadas](diario_de_pesquisa/etapa-374-comparacao-acoes-marcadas-2026-12-15.md) — ação original em coordenadas de Wirtinger é o ciclo dos meridianos; a ação de Artin coincide em H1, mas não é a mesma nem conjugada internamente no grupo livre sob a identificação direta. Comparação no quociente permanece aberta.

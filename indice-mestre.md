@@ -610,3 +610,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 - [Etapa 348 — Obstrução nilpotente e cohomologia unipotente](diario_de_pesquisa/etapa-348-obstrucao-nilpotente-cohomologia-unipotente-2026-12-15.md) — lema de anulação em grupos nilpotentes uniquely divisible e limites para detectar classes discretas.
 
 - [Etapa 349 — Cohomologia em característica 3 da abelianização](diario_de_pesquisa/etapa-349-cohomologia-modulo-3-abelianizacao-2026-12-15.md) — cálculo exato de `H^1(C3,K_ab/3K_ab)=0`.
+
+- [Etapa 350 — Anulação em todas as reduções abelianas finitas](diario_de_pesquisa/etapa-350-anulacao-reducoes-abelianas-finitas-2026-12-15.md) — prova uniforme de `H^1(C3,K_ab/mK_ab)=0` para todo `m≥1`.

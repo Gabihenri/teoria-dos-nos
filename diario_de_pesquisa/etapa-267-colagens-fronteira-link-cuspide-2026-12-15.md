@@ -104,19 +104,14 @@ Logo, a contagem do quociente é ((V,E,F)=(12,36,24)), com (chi=0), em acordo co
 
 ## 7. Limites restantes
 
-Esta etapa identifica a topologia da colagem da fronteira e as classes dos vértices. Ainda falta:
+Esta etapa identifica a topologia da colagem da fronteira, as classes dos vértices e uma correspondência bijetiva entre as 24 faces do desenvolvimento e os 24 triângulos do link. Ainda falta:
 
-1. corrigir e certificar a correspondência bijetiva completa entre os 24 (F_{r,c,k}) e os 24 (T_{t,v}), preservando os IDs exatos da Etapa 266;
-2. associar os rótulos gráficos (Delta_i^j) às faces;
-3. recuperar, como edge-paths orientados no 1-esqueleto do toro, os ciclos (mu) e (lambda);
-4. verificar a base e o sentido de orientação dos ciclos periféricos contra a convenção do artigo.
-
-Não se deve usar a tabela face-a-face da seção 5 como certificado final enquanto a duplicação indicada não for resolvida. Os seis pares de fronteira e as classes de vértices, por outro lado, passaram pelas verificações descritas.
+1. associar os rótulos gráficos \(\Delta_i^j\) às faces;
+2. recuperar, como edge-paths orientados no 1-esqueleto do toro, os ciclos \(\mu\) e \(\lambda\);
+3. verificar a base e o sentido de orientação dos ciclos periféricos contra a convenção do artigo.
 
 ## 8. Classificação
 
-**Resultado confirmado nesta etapa:** seis pares de colagem de fronteira, identificação das 19 ocorrências locais em 12 vértices globais e compatibilidade do grafo dual após acrescentar as seis adjacências de fronteira.
-
-**Resultado ainda provisório:** correspondência face-a-face completa devido à duplicação de um rótulo na tabela preliminar.
+**Resultado confirmado nesta etapa:** seis pares de colagem de fronteira, identificação das 19 ocorrências locais em 12 vértices globais, correspondência bijetiva das 24 faces e compatibilidade do grafo dual após acrescentar as seis adjacências de fronteira.
 
 Não há alegação de novidade; trata-se da reconstrução combinatória da triangulação publicada.

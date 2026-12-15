@@ -1,4 +1,5 @@
-- [Etapa 534 — invariantes dos grupos não esféricos](diario_de_pesquisa/etapa-534-invariantes-grupos-nao-esfericos-2026-12-15.md) — recupera Δ pelo quociente central e |p| por H₁; suficiência da classificação fica em aberto; CI pendente.
+- [Etapa 534 — invariantes dos grupos não esféricos](diario_de_pesquisa/etapa-534-invariantes-grupos-nao-esfericos-2026-12-15.md) — recupera Δ pelo quociente central e |p| por H₁; suficiência da classificação fica em aberto; CI aprovada.
+
 - [Etapa 533 — invariantes completos dos grupos esféricos](diario_de_pesquisa/etapa-533-invariantes-completos-grupos-esfericos-2026-12-15.md) — razão |G|/|Z(G)| recupera Δ; centro recupera |p|; CI aprovada.
 
 - [Etapa 532 — órbitas de automorfismos e isomorfismo das extensões](diario_de_pesquisa/etapa-532-orbitas-automorfismos-extensoes-2026-12-15.md) — classificação das extensões para Δ e |p| fixos via ação de Aut(C_|p|); CI aprovada.

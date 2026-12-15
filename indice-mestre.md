@@ -464,3 +464,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 - [Etapa 255 — Leitura estrutural das Figuras 2.1(c) e 2.3(b) — 15/12/2026](diario_de_pesquisa/etapa-255-leitura-estrutural-figuras-21c-23b-2026-12-15.md) — registra pontos coloridos, diagonais e a malha da cúspide; ressalta que a imagem não determina sozinha identificações nem edge-paths periféricos.
 
 - [Etapa 256 — Inventário de ocorrências gráficas da cúspide da strand — 15/12/2026](diario_de_pesquisa/etapa-256-inventario-ocorrencias-graficas-cuspide-strand-2026-12-15.md) — fixa coordenadas visuais provisórias para os rótulos da Figura 2.3(b), sem confundi-las com classes do quociente.
+
+- [Etapa 257 — Esqueleto de incidências da Figura 2.3(b) — 15/12/2026](diario_de_pesquisa/etapa-257-esqueleto-incidencias-figura-23b-2026-12-15.md) — define 15 ocorrências posicionais e 22 segmentos ortogonais de base; diagonais e identificações seguem pendentes.

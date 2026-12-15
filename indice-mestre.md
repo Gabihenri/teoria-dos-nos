@@ -289,3 +289,6 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 
 
 - [Etapa 182 — O grupo dos borromeanos e a série central inferior](diario_de_pesquisa/etapa-182-grupo-borromeanos-serie-central-inferior-2026-12-14.md) — analisa (G/G_2), (G_2/G_3), (G/G_3) e a informação periférica das longitudes.
+
+
+- [Etapa 183 — O quociente nilpotente G/G₄ dos borromeanos](diario_de_pesquisa/etapa-183-quociente-nilpotente-g-g4-borromeanos-2026-12-14.md) — deriva as relações de peso três, usa Jacobi e verifica o posto seis da camada graduada.

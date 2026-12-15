@@ -337,3 +337,6 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 
 
 - [Etapa 182 — O grupo dos borromeanos e a série central inferior — 14/12/2026](etapa-182-grupo-borromeanos-serie-central-inferior-2026-12-14.md) — registra por que o quociente abstrato de classe dois coincide com o do unlink, enquanto as longitudes guardam o invariante triplo.
+
+
+- [Etapa 183 — O quociente nilpotente G/G₄ dos borromeanos — 14/12/2026](etapa-183-quociente-nilpotente-g-g4-borromeanos-2026-12-14.md) — registra as duas relações independentes de peso três e os limites da conclusão.

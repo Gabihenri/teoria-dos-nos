@@ -95,9 +95,15 @@ def main():
     # Trace identity is the alternating chain trace and equals the
     # alternating trace on homology; check against the already certified
     # homology representation (H0=+1, H1=scalar, H2=+1).
+    mismatches=[]
     for r in records:
         expected=1-r["H1_action_scalar"]+1
-        assert r["lefschetz_number"]==expected
+        if r["lefschetz_number"]!=expected:
+            mismatches.append({"index":r["index"],"order":r["order"],
+              "traces":[r["C0"]["signed_trace"],r["C1"]["signed_trace"],r["C2"]["signed_trace"]],
+              "L_cellular":r["lefschetz_number"],"L_homology":expected})
+    print("LEFSCHETZ_DIAGNOSTIC",json.dumps(mismatches,sort_keys=True))
+    assert not mismatches
 
     payload={
       "stage":305,

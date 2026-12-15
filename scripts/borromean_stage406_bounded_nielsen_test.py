@@ -52,18 +52,21 @@ def main():
                 tests.append(("right_transvection",images))
 
     matches=[]
+    integral_matches=[]
     rank_mismatches=[]
     for kind,images in tests:
         transformed=[apply_auto(w,images) for w in candidate]
         H=lattice(transformed)
         if same_rational_space(H,target):
             matches.append({"kind":kind,"images":{str(k):list(v) for k,v in images.items()}})
+            if H==target:
+                integral_matches.append({"kind":kind,"images":{str(k):list(v) for k,v in images.items()}})
         if H.rank()!=target.rank():
             rank_mismatches.append({"kind":kind,"images":{str(k):list(v) for k,v in images.items()},"rank":H.rank()})
 
     payload={
       "stage":406,
-      "question":"Does a single signed permutation or elementary right Nielsen transvection carry the candidate truncated Magnus ideal to the semisimplicial ideal, at least at the level of rational column spaces?",
+      "question":"Does a single signed permutation or elementary right Nielsen transvection carry the candidate truncated Magnus ideal to the semisimplicial ideal, over Q and over Z?",
       "tested_transformations":len(tests),
       "signed_permutations":48,
       "elementary_right_transvections":12,
@@ -72,8 +75,10 @@ def main():
       "rational_spaces_equal_before_transform":same_rational_space(baseline,target),
       "matches":matches,
       "matches_found":len(matches),
+      "integral_lattice_matches":integral_matches,
+      "integral_lattice_matches_found":len(integral_matches),
       "rank_mismatches":rank_mismatches,
-      "conclusion":("A tested elementary Nielsen transformation aligns the rational ideal spaces; inspect the listed map and then verify integral lattices." if matches else "No transformation in this finite one-step family aligns the rational ideal spaces. This is only a bounded negative result, not an obstruction to arbitrary Aut(F3), especially IA automorphisms or compositions."),
+      "conclusion":("A tested elementary Nielsen transformation aligns the rational ideal spaces; the integral-lattice comparison is recorded separately." if matches else "No transformation in this finite one-step family aligns the rational ideal spaces. This is only a bounded negative result, not an obstruction to arbitrary Aut(F3), especially IA automorphisms or compositions."),
       "limitations":[
         "Only 48 signed permutations and 12 single right transvections are tested.",
         "No compositions of Nielsen moves are tested.",
@@ -81,6 +86,6 @@ def main():
         "Equality of truncated Magnus ideal spaces is not identified with isomorphism of the original groups or their class-four nilpotent quotients."
       ]
     }
-    OUT.write_text(json.dumps(payload,indent=2,sort_keys=True)+"\\n")
+    OUT.write_text(json.dumps(payload,indent=2,sort_keys=True)+"\n")
     print(json.dumps(payload,indent=2))
 if __name__=="__main__": main()

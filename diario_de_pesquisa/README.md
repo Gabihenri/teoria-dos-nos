@@ -716,3 +716,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa 374 — Comparação das ações marcadas: obstrução no grupo livre — 15/12/2026](etapa-374-comparacao-acoes-marcadas-2026-12-15.md)
 
 - [Etapa 375 — Comparação direta das apresentações de Wirtinger e de trança — 15/12/2026](etapa-375-comparacao-apresentacoes-wirtinger-tranca-2026-12-15.md)
+
+- [Etapa 376 — Busca limitada de igualdade dos fechos normais — 15/12/2026](etapa-376-busca-limitada-fechos-normais-2026-12-15.md) — teste bidirecional de produtos de até dois conjugados com conjugadores de comprimento ≤1; busca finita, sem pretensão de decidir o problema geral.

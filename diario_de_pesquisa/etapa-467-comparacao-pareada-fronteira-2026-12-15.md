@@ -26,3 +26,18 @@ Os resultados podem sustentar uma comparação empírica local, não uma afirma�
 Investigar o crescimento do suporte e dos coeficientes ao longo das camadas, identificar cancelamentos e comparar famílias com padrões de cruzamentos diferentes.
 
 **Status:** aguardando CI.
+
+
+## Resultados homologados — CI 49543529133
+
+Os cinco casos passaram na igualdade polinomial exata, com a mesma conectividade, contagem de estados e transições nas duas implementações. No runner desta execução, a versão esparsa foi mais rápida e usou menos memória rastreada em todos os casos medidos.
+
+| Caso | Cruzamentos | SymPy (s) | Esparso (s) | Memória SymPy | Esparsa |
+|---|---:|---:|---:|---:|---:|
+| 2 fios, positivo | 20 | 0,654269 | 0,004115 | 675.330 B | 7.464 B |
+| 2 fios, alternado | 24 | 0,006483 | 0,003078 | 9.702 B | 3.464 B |
+| 3 fios, misto | 18 | 0,237655 | 0,008454 | 183.359 B | 7.608 B |
+| 3 fios, cíclico | 20 | 0,402089 | 0,009200 | 310.297 B | 7.776 B |
+| 4 fios, cíclico | 12 | 0,441620 | 0,013206 | 342.266 B | 15.512 B |
+
+A comparação isola a representação algébrica porque a função de transição de conectividade é compartilhada. O resultado indica uma vantagem empírica clara da representação esparsa nestes cinco casos, mas não prova superioridade universal nem altera o limite combinatório da DP.

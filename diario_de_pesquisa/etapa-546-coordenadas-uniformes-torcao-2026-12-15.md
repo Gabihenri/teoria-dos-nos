@@ -130,4 +130,4 @@ Determinar, para cada \(g\in\{2,3,6\}\), as órbitas conjuntas efetivamente real
 
 ## Homologação
 
-Aguardar CI.
+CI aprovada nas execuções `49619096769` e `49619013883`; job `verify` concluído com `success`. As execuções intermediárias `49618867074` e `49618878663` falharam durante o ajuste da convenção de sinal e das órbitas conjuntas; os cálculos foram corrigidos e a versão final passou.

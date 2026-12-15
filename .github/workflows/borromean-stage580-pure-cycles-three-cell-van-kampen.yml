@@ -32,7 +32,17 @@ jobs:
           assert c["search"]["maximum_cells_per_word"]==3
           assert c["search"]["cell_conjugator_radius"]==2
           assert len(c["results"])==3
+          assert c["summary"]["maps_passing_all_forward_relators"]==0
+          assert c["summary"]["maps_passing_all_inverse_relators"]==0
+          assert c["summary"]["maps_passing_two_sided_bounded_presentation_test"]==0
+          assert all(not r["two_sided_bounded_presentation_test"] for r in c["results"])
           assert not c["summary"]["full_normal_closure_decided"]
           print("Stage 580 three-cell van Kampen certificate: PASS")
           PY
           git diff --exit-code -- certificados/borromean_stage580_pure_cycles_three_cell_van_kampen.json
+      - name: Upload Stage 580 certificate
+        uses: actions/upload-artifact@v4
+        with:
+          name: borromean-stage580-three-cell-certificate
+          path: certificados/borromean_stage580_pure_cycles_three_cell_van_kampen.json
+          if-no-files-found: error

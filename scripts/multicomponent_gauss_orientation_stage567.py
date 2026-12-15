@@ -78,3 +78,5 @@ def main():
     print("Self-crossing sign flips under planar mirror: PASS")
     print("Stage 567: PASS")
 if __name__=="__main__": main()
+
+# Stage 567 committed certificate is independently checked by CI.

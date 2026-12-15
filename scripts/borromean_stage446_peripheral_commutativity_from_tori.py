@@ -27,28 +27,26 @@ def cat(*ws):return red([x for w in ws for x in w])
 def fmt(w):return " ".join(g if s==1 else g+"^-1" for g,s in w) or "1"
 def main():
  c422=load("borromean_stage422_all_cusp_tori.json")
- c426=load("borromean_stage426_boundary_component_homology.json")
  c434=load("borromean_stage434_integral_peripheral_bases.json")
  c437=load("borromean_stage437_ambient_induced_boundary_orientations.json")
  c438=load("borromean_stage438_based_peripheral_words_all_tori.json")
  c445=load("borromean_stage445_common_marking_peripheral_audit.json")
- assert c422["status"]=="verified_all_three_boundary_links_are_tori"
+ assert c422["status"]=="all_three_ideal_cusp_links_certified_as_tori"
  assert c434["status"]=="verified_integral_meridian_longitude_basis_pairs_up_to_surface_orientation"
  assert c438["status"]=="verified_based_peripheral_words_for_all_three_boundary_tori"
  assert c445["status"]=="verified_single_global_marking_audit_with_positive_longitude_conjugacy"
- assert c438["common_basepoint"]==c445["results"][0]["common_marking"]*""+c438["common_basepoint"]
  assert c445["fixed_marking"]=="component_markings['1']"
  out=[]
  for i in (1,2,3):
-  t=next(x for x in c422["components"] if int(x["boundary_component"])==i)
+  t=next(x for x in c422["cusp_records"] if int(x["cusp_id"])==i)
   b=next(x for x in c434["components"] if int(x["boundary_component"])==i)
   o=next(x for x in c437["components"] if int(x["boundary_component"])==i)
   p=next(x for x in c438["components"] if int(x["boundary_component"])==i)
   w=next(x for x in c445["results"] if int(x["boundary_component"])==i)
-  assert t["checks"]["connected"] and t["checks"]["orientable"] and t["checks"]["euler_characteristic_zero"]
+  assert t["connected"] and t["orientable"] and t["euler_characteristic"]==0 and t["classification"]=="closed_connected_orientable_surface_of_genus_one"
   assert b["checks"]["meridian_and_kernel_classes_form_integral_basis"]
   assert b["checks"]["kernel_generator_primitive_mod_relations"]
-  assert o["checks"]["orientation_propagation_consistent"]
+  assert o["checks"]["ambient_boundary_orientation_is_coherent"] and o["checks"]["induced_boundary_cycle_matches_stage435_up_to_global_sign"]
   assert o["checks"]["fundamental_2_chain_has_zero_boundary_integrally"]
   assert p["checks"]["both_chains_closed"] and p["checks"]["both_chains_reconstructed_exactly"]
   assert p["checks"]["based_loops_use_common_global_pi1_tree"]
@@ -81,7 +79,6 @@ def main():
   "fixed_global_marking":"component_markings['1']",
   "source_certificates":{
    "stage422":"certificados/borromean_stage422_all_cusp_tori.json",
-   "stage426":"certificados/borromean_stage426_boundary_component_homology.json",
    "stage434":"certificados/borromean_stage434_integral_peripheral_bases.json",
    "stage437":"certificados/borromean_stage437_ambient_induced_boundary_orientations.json",
    "stage438":"certificados/borromean_stage438_based_peripheral_words_all_tori.json",

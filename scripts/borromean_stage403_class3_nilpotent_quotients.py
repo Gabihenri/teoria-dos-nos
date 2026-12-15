@@ -127,7 +127,7 @@ def determinant(m):
     n=len(m)
     if n==0: return 1
     if n==1: return m[0][0]
-    return sum((-1)**j*m[0][j]*det([row[:j]+row[j+1:] for row in m[1:]]) for j in range(n))
+    return sum((-1)**j*m[0][j]*determinant([row[:j]+row[j+1:] for row in m[1:]]) for j in range(n))
 
 def gcd_minors(matrix, k):
     vals=[]

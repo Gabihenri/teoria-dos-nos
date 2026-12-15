@@ -1,0 +1,7 @@
+Command being timed: "python scripts/borromean_stage488_independent_stage486_shard1_audit.py"
+User time (seconds): 123.51
+System time (seconds): 0.08
+Percent of CPU this job got: 99%
+Elapsed (wall clock) time (h:mm:ss or m:ss): 2:03.64
+Maximum resident set size (kbytes): 72796
+Exit status: 0

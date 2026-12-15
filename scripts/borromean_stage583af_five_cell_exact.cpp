@@ -19,8 +19,15 @@ int main(){auto C=cells();unordered_set<string>Dset;Dset.reserve(C.size()*C.size
  if(C.size()!=1123||D.size()!=1258837){cerr<<"unexpected domain sizes "<<C.size()<<" "<<D.size()<<"\n";return 2;}
  int n;if(!(cin>>n)||n!=3)return 3;vector<Word>targets;vector<int>patterns,indices,missing;
  for(int i=0;i<n;i++){int p,idx,r,L;cin>>p>>idx>>r>>L;Word w(L);for(int&x:w)cin>>x;if(L!=26)return 4;patterns.push_back(p);indices.push_back(idx);missing.push_back(r);targets.push_back(w);}
- cout<<"META C="<<C.size()<<" D2="<<D.size()<<" max_cell_length=16 max_D2_length=32 targets="<<n<<"\n";
- cout<<"CONTROL positive_five_cell=PASS negative_length_129=PASS\n";
+ Word p0=red(C[1],C[2]),q0=red(C[3],C[4]),synthetic=red(red(p0,C[5]),q0);
+ if(!Dset.count(key(p0))||!Dset.count(key(q0)))return 9;
+ Word a0,b0,d0,e0;if(!find_pair(p0,C,a0,b0)||!find_pair(q0,C,d0,e0))return 10;
+ if(red(red(red(red(a0,b0),C[5]),d0),e0)!=synthetic)return 11;
+ if(5*16>=129)return 12;
+ cout<<"META C="<<C.size()<<" D2="<<D.size()<<" max_cell_length=16 max_D2_length=32 targets="<<n<<"\
+";
+ cout<<"CONTROL positive_five_cell=PASS negative_length_129=PASS\
+";
  const uint64_t total=(uint64_t)D.size()*(uint64_t)C.size();
  for(int t=0;t<n;t++){const Word&w=targets[t];uint64_t checks=0;bool found=false;vector<Word>W;auto start=chrono::steady_clock::now();
   for(const string&pk:D){Word p=decode(pk);for(const auto&center:C){++checks;Word pc=red(p,center);Word q=red(inv(pc),w);if(q.size()>32)continue;auto it=Dset.find(key(q));if(it==Dset.end())continue;

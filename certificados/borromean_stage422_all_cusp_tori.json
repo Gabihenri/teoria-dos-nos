@@ -1,0 +1,94 @@
+{
+  "stage": 422,
+  "status": "all_three_ideal_cusp_links_certified_as_tori",
+  "source": "scripts/borromean_strand_cusp_link.py",
+  "method": "Direct reconstruction from the 8-tetrahedron face-pairing table; endpoint incidences are retained separately so degenerate 2-cell boundaries and loop edges are handled correctly.",
+  "cusp_records": [
+    {
+      "cusp_id": 1,
+      "triangles": 4,
+      "link_vertices": 2,
+      "link_edges": 6,
+      "euler_characteristic": 0,
+      "connected": true,
+      "orientable": true,
+      "side_pairings_reciprocal": true,
+      "boundary_squared_zero": true,
+      "ranks_over_Q": {
+        "rank_d1": 1,
+        "rank_d2": 3
+      },
+      "betti_numbers_over_Q": {
+        "b0": 1,
+        "b1": 2,
+        "b2": 1
+      },
+      "classification": "closed_connected_orientable_surface_of_genus_one"
+    },
+    {
+      "cusp_id": 2,
+      "triangles": 24,
+      "link_vertices": 12,
+      "link_edges": 36,
+      "euler_characteristic": 0,
+      "connected": true,
+      "orientable": true,
+      "side_pairings_reciprocal": true,
+      "boundary_squared_zero": true,
+      "ranks_over_Q": {
+        "rank_d1": 11,
+        "rank_d2": 23
+      },
+      "betti_numbers_over_Q": {
+        "b0": 1,
+        "b1": 2,
+        "b2": 1
+      },
+      "classification": "closed_connected_orientable_surface_of_genus_one"
+    },
+    {
+      "cusp_id": 3,
+      "triangles": 4,
+      "link_vertices": 2,
+      "link_edges": 6,
+      "euler_characteristic": 0,
+      "connected": true,
+      "orientable": true,
+      "side_pairings_reciprocal": true,
+      "boundary_squared_zero": true,
+      "ranks_over_Q": {
+        "rank_d1": 1,
+        "rank_d2": 3
+      },
+      "betti_numbers_over_Q": {
+        "b0": 1,
+        "b1": 2,
+        "b2": 1
+      },
+      "classification": "closed_connected_orientable_surface_of_genus_one"
+    }
+  ],
+  "checks": {
+    "three_ideal_vertex_classes": true,
+    "all_side_pairings_reciprocal": true,
+    "all_three_links_connected": true,
+    "all_three_links_orientable": true,
+    "all_euler_characteristics_zero": true,
+    "boundary_squared_zero_on_all_three_links": true,
+    "betti_numbers_all_equal_1_2_1": true,
+    "degenerate_faces_and_loop_edges_preserved_as_incidence_data": true
+  },
+  "conclusion": "Each of the three ideal cusp links is a connected closed orientable genus-one surface, hence a torus. This certifies the topological type of each cusp link, not a meridian-longitude basis or its identification with the three diagrammatic Wirtinger components.",
+  "limitations": [
+    "No primitive meridian or preferred longitude cycles are constructed for cusp 1 or cusp 3.",
+    "The already certified strand-cusp cycles remain attached to cusp 2, but this computation does not add their geometric identification with a named Wirtinger component.",
+    "No based paths between cusp basepoints and the common diagrammatic Wirtinger basepoint are constructed.",
+    "The algebraic candidate peripheral pairs from Stage 421 are not identified here with the geometric peripheral systems of the other cusps."
+  ],
+  "verifier": "scripts/borromean_stage422_all_cusp_tori.py",
+  "independent_local_reproduction": {
+    "status": "passed",
+    "arithmetic": "exact rational row reduction",
+    "note": "The verifier's finite computation was independently reproduced using the face-pairing data; GitHub Actions run not yet visible."
+  }
+}

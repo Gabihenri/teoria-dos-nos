@@ -42,7 +42,7 @@ A ação linear
 \[
 (q,p)\longmapsto(q,p+2q)
 \]
-fixa essa classe e faz duas unidades de cisalhamento nas classes transversais. Esse é o comportamento esperado de um twist de Dehn quadrado em torno de uma curva paralela a \((0,1)\).
+fixa essa classe e faz duas unidades de cisalhamento nas classes transversais. O fator 2 aparece porque o twist da esfera levanta ao produto de twists nas duas componentes paralelas da pré-imagem. Portanto, (U^2) representa um twist de Dehn na esfera quatro-puncturada, embora sua ação linear no toro tenha cisalhamento 2.
 
 A descrição é algébrica e independe de escolher qual das duas componentes paralelas da pré-imagem representa a orientação positiva. As componentes projetam na mesma curva \(c_\infty\) da esfera.
 
@@ -56,15 +56,11 @@ Portanto, o número geométrico de interseção é
 \[
 i(d_{p/q},c_\infty)=|q|.
 \]
-Isso é coerente com a ação \(s\mapsto s+2\): a curva transversal de slope \(p/q\) sofre duas unidades de twist, e a distância entre os slopes \(p/q\) e \((p+2q)/q\), medida pelo determinante, é
-\[
-\left|q(p+2q)-q p\right|=2q^2
-\]
-na representação não reduzida? **Correção de normalização:** a fórmula de distância entre slopes \(p/q\) e \(p'/q'\) é \(|pq'-p'q|\). Para \(p'=p+2q\), \(q'=q\), resulta
+Isso é coerente com a ação (s\mapsto s+2), que representa um twist de Dehn na esfera quatro-puncturada. A distância determinantial entre os slopes (p/q) e ((p+2q)/q) é
 \[
 |p q-(p+2q)q|=2q^2.
 \]
-A interseção entre a curva e sua imagem por um twist quadrado é, portanto, compatível com duas voltas de Dehn multiplicadas pelo número de interseções inicial ao quadrado. O cálculo de interseção com \(c_\infty\) permanece \(|q|\).
+Na convenção de slopes para a esfera quatro-puncturada, o número geométrico de interseção é o dobro desse determinante, portanto (4q^2). Isso coincide com a fórmula de interseção para um twist: (i(d,T_c(d))=i(d,c)^2=(2|q|)^2=4q^2). O cálculo de interseção inicial com (c_\infty) é (2|q|) na esfera.
 
 ## 5. Consequência para o teste dos arcos
 
@@ -92,7 +88,7 @@ A publicação não fornece explicitamente todos esses dados na descrição text
 
 - **Demonstrado no chart adotado:** \(U^2\) atua por \(s\mapsto s+2\) e fixa o slope \(\infty\).
 - **Identificado:** a curva do twist correspondente é \(c_\infty\), de classe primitiva \((0,1)\) no recobrimento toroidal.
-- **Demonstrado:** uma curva fechada de slope \(p/q\) intersecta \(c_\infty\) geometricamente em \(|q|\) pontos.
+- **Demonstrado:** uma componente levantada de slope \(p/q\) intersecta uma componente levantada de (c_\infty) em \(|q|\) pontos; na esfera quatro-puncturada, a interseção geométrica é (2|q|).
 - **Não calculado:** as interseções relativas dos dois arcos parametrizadores com \(c_\infty\).
 - **Não determinado:** se a rotação efetiva em §7.8 difere da rotação padrão por \(T_{c_\infty}^2\).
 - **Sem alegação de novidade.**

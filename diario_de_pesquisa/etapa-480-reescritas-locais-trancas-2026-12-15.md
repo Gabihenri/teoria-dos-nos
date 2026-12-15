@@ -89,3 +89,15 @@ Foi preparada uma correção adicional: cada worker passará a registrar SHA-256
 **Conclusão matemática provisória:** na bola de comprimento até quatro e na vizinhança de uma etapa definida acima, nenhuma das 593 classes teve melhoria segundo o perfil lexicográfico. Isto não demonstra otimalidade fora dessa vizinhança.
 
 **Status:** cálculos e verificações algébricas executados com sucesso; homologação final da partição aguarda CI com comparação de hashes de representantes. Etapa 481 ainda bloqueada.
+
+
+### Protocolo de identidade dos shards implementado
+
+A correção foi incorporada à branch experimental nos commits `d09017e21b83f7ac766d7397c732efc780d9074b` e `6354846a690ef74ae32fc048470b8cb792518026`:
+- cada worker calcula SHA-256 da serialização JSON canônica e ordenada da lista de representantes que processou;
+- o agregador reenumera independentemente as classes, constrói os dez buckets esperados e compara os dez hashes, além das cardinalidades;
+- a condição `all_469_representatives_partitioned_exactly_once` agora só pode ser verdadeira quando os hashes dos dez certificados coincidem com as listas independentes.
+
+A execução intermediária `49560241450` foi cancelada pela política de concorrência ao chegar o commit seguinte. A execução atual da versão com hashes é **49560298313**, no HEAD `6354846a690ef74ae32fc048470b8cb792518026`; está em andamento, com os 12 trabalhos da matriz iniciados. O agregador será executado depois que as dependências terminarem.
+
+A branch `main` continua em `e2aa89dafa53bcb55e5d94ffefb1287ce5b5b1ea`. **Não homologar ainda e não iniciar a Etapa 481** até a execução 49560298313 terminar com sucesso e o certificado agregado apresentar os dez hashes coincidentes.

@@ -433,3 +433,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa 215 — Certificado integral de Anick–Labute para os Borromeanos — 15/12/2026](etapa-215-certificado-integral-anick-labute-borromeanos-2026-12-15.md) — aplica Anick 1.3, 1.5 e 2.1 para provar mildness sobre Z e restabelece a ausência de torção em todas as camadas; G₉/G₁₀ ≅ Z⁹⁴⁰.
 
 - [Etapa 216 — Resolução graduada e homologia da álgebra envelopante — 15/12/2026](etapa-216-resolucao-graduada-homologia-algebra-envelopante-2026-12-15.md) — apresenta resolução livre explícita do módulo trivial sobre gr(ZG), calcula Tor graduado e distingue dimensão cohomológica graduada da dimensão ordinária do grupo.
+
+- [Etapa 217 — Dimensão cohomológica e geométrica do grupo dos Borromeanos — 15/12/2026](etapa-217-dimensao-cohomologica-geometrica-borromeanos-2026-12-15.md) — prova topológica independente que cd(G)=gd(G)=2, usando o exterior hiperbólico como K(G,1), subgrupos periféricos Z² e espinha bidimensional.

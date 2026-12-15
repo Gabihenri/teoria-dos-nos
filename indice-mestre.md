@@ -385,3 +385,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 - [Etapa 215 — Certificado integral de Anick–Labute para os Borromeanos — 15/12/2026](diario_de_pesquisa/etapa-215-certificado-integral-anick-labute-borromeanos-2026-12-15.md) — prova integral uniforme em todos os primos e classificação livre de torção das camadas da série central inferior.
 
 - [Etapa 216 — Resolução graduada e homologia da álgebra envelopante](diario_de_pesquisa/etapa-216-resolucao-graduada-homologia-algebra-envelopante-2026-12-15.md) — constrói a resolução livre graduada, calcula Tor e delimita o alcance homológico da mildness.
+
+- [Etapa 217 — Dimensão cohomológica e geométrica do grupo dos Borromeanos](diario_de_pesquisa/etapa-217-dimensao-cohomologica-geometrica-borromeanos-2026-12-15.md) — demonstra cd(G)=gd(G)=2 por uma via topológica independente da mildness.

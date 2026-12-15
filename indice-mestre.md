@@ -334,3 +334,6 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 
 
 - [Etapa 197 — Núcleo de syzygies da família candidata](diario_de_pesquisa/etapa-197-nucleo-syzygies-peso-cinco-borromeanos-2026-12-14.md) — determina as seis dependências da matriz de peso cinco como identidades de Jacobi; não confunde o núcleo homogêneo com syzygies filtradas dos relatores exatos.
+
+
+- [Etapa 198 — Levantamentos filtrados das syzygies de Jacobi](diario_de_pesquisa/etapa-198-levantamentos-filtrados-syzygies-borromeanos-2026-12-14.md) — seis levantamentos exatos têm ordem inicial seis; não produzem relações novas em peso cinco. A completude geral permanece aberta.

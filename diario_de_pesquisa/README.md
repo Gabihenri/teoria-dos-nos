@@ -382,3 +382,6 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 
 
 - [Etapa 197 — Núcleo de syzygies da família candidata — 14/12/2026](etapa-197-nucleo-syzygies-peso-cinco-borromeanos-2026-12-14.md) — núcleo da matriz candidata de grau cinco, gerado pelas seis identidades de Jacobi.
+
+
+- [Etapa 198 — Levantamentos filtrados das syzygies de Jacobi — 14/12/2026](etapa-198-levantamentos-filtrados-syzygies-borromeanos-2026-12-14.md) — Magnus até grau seis para os seis levantamentos das identidades de Jacobi.

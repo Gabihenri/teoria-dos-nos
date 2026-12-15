@@ -16,7 +16,7 @@ def spherical_triangle_order(delta):
     # |Delta+(2,3,delta)| = 12*delta/(6-delta), 1<=delta<=5
     if not 1 <= delta <= 5:
         raise ValueError("spherical range only")
-    return 12 * delta // (6 - delta)
+    if delta == 1:\n        return 1\n    return 12 * delta // (6 - delta)
 
 
 def signature_type(delta):

@@ -694,3 +694,50 @@ O lema vale para representantes escritos literalmente como (\gamma\beta\gamma^{-
 
 - Script: `scripts/borromean_stage492_literal_conjugate_cut_lemma.py`
 - Certificado: `certificados/borromean_stage492_literal_conjugate_cut_lemma.json`
+
+
+## 27. Stage493 — extensão a cinco fios e primeira prova combinatória para a estabilização
+
+A análise foi estendida ao espaço de estados planar de cinco fios. O número de emparelhamentos não cruzados de dez terminais é
+[
+C_5=\frac{1}{6}\binom{10}{5}=42.
+]
+As quatro operações locais (e_1,e_2,e_3,e_4) foram construídas sobre os 42 estados e as relações de Temperley–Lieb foram verificadas em todos eles, incluindo a contagem de laços fechados.
+
+### Limiar exato de saturação em cinco fios
+
+A enumeração exata do autômato de subconjuntos partindo do emparelhamento vertical produziu:
+[
+1,4,13,28,48,70,90,105,114,118,119
+]
+subconjuntos distintos nas profundidades exatas 0 a 10. O maior número de emparelhamentos vivos em cada profundidade foi:
+[
+1,2,4,8,16,24,33,36,40,41,42.
+]
+
+O conjunto completo dos 42 estados não aparece em nenhuma profundidade menor que 10 e aparece na profundidade 10. A enumeração das (4^{10}) sequências de índices identifica exatamente 768 sequências mínimas que o atingem.
+
+**Teorema finito (cinco fios).** No DP planar de colchete com cinco fios, são necessários pelo menos dez cruzamentos para que o conjunto de estados de conectividade alcance os 42 emparelhamentos não cruzados. O limite é ótimo e há exatamente 768 padrões mínimos de índices de geradores.
+
+Este teorema é sobre conectividade alcançável. Diferentemente do Stage491 para quatro fios, ainda não foi feita a verificação Laurent exata para todas as atribuições de sinais dos 768 padrões. Portanto, não se afirma que os 42 coeficientes finais sejam todos não nulos em todos esses casos.
+
+### Teste de uma estabilização de Markov da testemunha de quatro fios
+
+Foi embutida a palavra-base de quatro fios no grupo de cinco fios e anexado o gerador positivo de estabilização (\sigma_4). O comprimento passa a 17. A sequência de números de estados vivos termina em 28:
+[
+1,2,4,8,10,13,13,13,14,14,14,14,14,14,14,14,14,28.
+]
+
+Assim, nesta estabilização específica, o pico de conectividade sobe de 14 para 28, mas não satura o teto de 42. Isso demonstra que a representação em cinco fios pode ter um perfil de largura diferente da representação em quatro fios; não se pode comparar diretamente os números 14 e 42 como se fossem o mesmo espaço de estados.
+
+### Alcance e próximos testes
+
+O resultado não minimiza sobre todas as posições possíveis da estabilização, sobre a estabilização negativa, nem sobre todas as conjugações e movimentos de Markov. A próxima etapa é comparar as duas estabilizações (\beta\sigma_4^{\pm1}), seus cortes cíclicos e as posições equivalentes de inserção, mantendo separados:
+1. pico de estados de conectividade;
+2. número de estados com coeficiente Laurent não nulo;
+3. perfil completo ((T,S,B,L)).
+
+### Artefatos
+
+- Script: `scripts/borromean_stage493_five_strand_catalan_saturation.py`
+- Certificado: `certificados/borromean_stage493_five_strand_catalan_saturation.json`

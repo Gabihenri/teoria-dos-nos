@@ -1,0 +1,44 @@
+name: Borromean Complete S4 Survivor Test Stage 583
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage583_complete_s4_survivor_test.py"
+      - ".github/workflows/borromean-stage583-complete-s4-survivor-test.yml"
+      - "certificados/borromean_stage583_complete_s4_survivor_test.json"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Test all Stage 582 survivors against every S4 representation
+        run: python scripts/borromean_stage583_complete_s4_survivor_test.py
+      - name: Validate certificate
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          c=json.loads(Path("certificados/borromean_stage583_complete_s4_survivor_test.json").read_text())
+          assert c["stage"]==583
+          assert c["search"]["valid_homomorphisms_G_to_S4"]==3168
+          assert c["summary"]["stage582_survivors_retested"]==19160
+          assert sum(x["initial_stage582_survivors"] for x in c["per_sign_pattern"])==19160
+          assert sum(x["survive_all_3168_s4_representations"] for x in c["per_sign_pattern"])==c["summary"]["candidates_surviving_every_homomorphism_to_S4"]
+          assert c["summary"]["survival_proves_descent_to_presented_group"] is False
+          print("Stage 583 complete S4 survivor test: PASS")
+          PY
+          git diff --exit-code -- certificados/borromean_stage583_complete_s4_survivor_test.json
+      - name: Upload Stage 583 certificate
+        uses: actions/upload-artifact@v4
+        with:
+          name: borromean-stage583-complete-s4-test
+          path: certificados/borromean_stage583_complete_s4_survivor_test.json
+          if-no-files-found: error

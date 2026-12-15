@@ -1,0 +1,36 @@
+name: Borromean Stage 508 Oriented Massey Boundary Restriction
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage508_oriented_massey_boundary_restriction.py"
+      - "certificados/borromean_stage507_triple_massey_boundary_evaluation.json"
+      - "certificados/borromean_stage435_oriented_boundary_fundamental_cycles.json"
+      - "certificados/borromean_stage437_ambient_induced_boundary_orientations.json"
+      - ".github/workflows/borromean-stage508.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: stage508-oriented-massey
+  cancel-in-progress: false
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify ambient orientation transport and signed Massey restriction
+        run: python scripts/borromean_stage508_oriented_massey_boundary_restriction.py
+      - name: Preserve oriented Massey certificate
+        uses: actions/upload-artifact@v4
+        with:
+          name: borromean-stage508-oriented-massey-boundary-restriction
+          path: certificados/borromean_stage508_oriented_massey_boundary_restriction.json
+          if-no-files-found: error
+          retention-days: 90

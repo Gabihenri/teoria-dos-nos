@@ -1,0 +1,23 @@
+name: Orbifold Automorphism Realization Stage 549
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/orbifold_automorphism_realization_stage549.py"
+      - ".github/workflows/orbifold-automorphism-realization-stage549.yml"
+      - "diario_de_pesquisa/etapa-549-realizacao-automorfismos-orbifold-2026-12-15.md"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify local rotation-number restrictions
+        run: python scripts/orbifold_automorphism_realization_stage549.py

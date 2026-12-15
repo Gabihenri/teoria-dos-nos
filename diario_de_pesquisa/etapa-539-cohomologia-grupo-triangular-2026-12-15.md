@@ -109,4 +109,4 @@ Hughes, Sam. “Cohomology of Fuchsian groups and non-Euclidean crystallographic
 
 ## Homologação
 
-Aguardar CI.
+CI aprovada na execução `49615540910`; job `verify` concluído com `success`. A execução inicial identificou um valor esperado incorreto no caso de teste Δ=18; a tabela foi corrigida para \(\gcd(6,18)=6\) e a execução posterior passou.

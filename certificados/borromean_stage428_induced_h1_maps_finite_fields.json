@@ -1,0 +1,23 @@
+{
+  "stage": 428,
+  "status": "verifier_published_execution_pending",
+  "verifier": "scripts/borromean_stage428_induced_h1_maps_finite_fields.py",
+  "method": "Deterministic spanning-tree cycle coordinates; exact modular reduction of 2-simplex boundary relations; compute induced inclusion matrices H1(T_i;F_p)->H1(M;F_p).",
+  "fields": [
+    2,
+    3,
+    1000003
+  ],
+  "expected_dimensions": {
+    "compact_core_H1": 3,
+    "each_boundary_component_H1": 2
+  },
+  "limitations": [
+    "No observed Actions run yet.",
+    "Finite-field maps are not an integral homomorphism.",
+    "Algorithmic bases are not meridian-longitude bases.",
+    "No Smith normal form or peripheral path identification.",
+    "No matching of combinatorial boundary component labels with geometric cusp labels."
+  ],
+  "workflow_run": "not_observed"
+}

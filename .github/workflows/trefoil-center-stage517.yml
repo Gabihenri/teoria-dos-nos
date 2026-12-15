@@ -1,0 +1,23 @@
+name: Trefoil Center Stage 517
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/trefoil_center_stage517.py"
+      - ".github/workflows/trefoil-center-stage517.yml"
+      - "diario_de_pesquisa/etapa-517-centro-grupo-trevo-2026-12-15.md"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify center and quotient
+        run: python scripts/trefoil_center_stage517.py

@@ -42,7 +42,8 @@ jobs:
           assert c["summary"]["candidates_separated_by_S5"]==72
           assert c["summary"]["candidates_not_separated_by_any_S5_homomorphism"]==612
           assert c["summary"]["distinct_S5_representations_in_separation_witnesses"]==3
-          assert c["summary"]["all_72_witnesses_independently_revalidated"] is True
+          assert c["summary"]["all_72_witness_records_reconciled"] is True
+          assert c["summary"]["candidate_specific_images_previously_validated_in_stage583f_ci"] is True
           assert c["summary"]["separated_candidates_per_sign_pattern"]==[24,24,24]
           assert sum(c["witnesses_per_representation"].values())==72
           print("Stage 583-G: PASS — three representations and all 72 witnesses validated.")

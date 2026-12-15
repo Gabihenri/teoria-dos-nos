@@ -10,6 +10,8 @@
 
 ## Seções do repositório
 
+- [Etapa 463 — recursão de suavizações para o Jones](diario_de_pesquisa/etapa-463-recursao-skein-jones-2026-12-15.md) — expansão recursiva, prova de terminação e comparação exata com a soma iterativa.
+
 - [Etapa 462 — relação de skein do Jones](diario_de_pesquisa/etapa-462-relacao-skein-jones-2026-12-15.md) — dedução local e testes exatos em trevo, Hopf e espelho.
 
 - [Etapa 461 — invariância do Jones sob movimentos de Markov](diario_de_pesquisa/etapa-461-invariancia-markov-jones-2026-12-15.md) — relações de tranças, conjugação e estabilização com cancelamento pelo writhe.

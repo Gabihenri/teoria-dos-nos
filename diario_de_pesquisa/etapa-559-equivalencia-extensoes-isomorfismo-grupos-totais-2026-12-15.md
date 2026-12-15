@@ -201,4 +201,4 @@ Etapa 560: auditoria independente da reconstrução dos invariantes \(\Delta\) e
 
 ## Homologação
 
-Pendente da CI da Etapa 559.
+CI aprovada: execução `49625661633`, job `verify` concluído com `success`. O verificador conferiu a ação de unidades no núcleo finito, as órbitas primitivas nos regimes euclidiano e hiperbólico e a composição das ações de sinal.

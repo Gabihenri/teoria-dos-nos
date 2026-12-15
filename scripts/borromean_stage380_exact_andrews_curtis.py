@@ -90,5 +90,7 @@ def main():
     assert cert["stage"]==380
     assert cert["candidate_states"]==len(left) and cert["wirtinger_states"]==len(right)
     assert cert["intersection_count"]==len(common)
+    assert cert["candidate_states_by_depth"]==result["candidate_states_by_depth"]
+    assert cert["wirtinger_states_by_depth"]==result["wirtinger_states_by_depth"]
     assert cert["bounded_ac_equivalence_found"]==(witness is not None)
 if __name__=="__main__": main()

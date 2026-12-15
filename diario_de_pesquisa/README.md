@@ -80,6 +80,7 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa 115 — Pareamentos finais das resoluções de T41 e Tb — 14/12/2026](etapa-115-pareamentos-finais-resolucoes-t41-tb-2026-12-14.md) — enumeração combinatória independente dos pareamentos nos quatro extremos.
 - [Etapa 116 — Auditoria das orientações na fronteira de T41 e Tb — 14/12/2026](etapa-116-orientacoes-fronteira-atlas-t41-tb-2026-12-14.md) — propagação verificada das setas nos quatro extremos.
 - [Etapa 117 — Auditoria dos sinais dos cruzamentos nas palavras do atlas — 14/12/2026](etapa-117-auditoria-sinais-cruzamentos-palavras-atlas-2026-12-14.md) — ledger de sinais dos cruzamentos e limites da comparação.
+- [Etapa 118 — Naturalidade, parametrização e puncture especial em KWZ19 — 14/12/2026](etapa-118-naturality-parametrizacao-puncture-especial-kwz19-2026-12-14.md) — distingue puncture especial, parametrização por arcos, coordenadas de slope e gradings absolutos.
 - [Estabilidade local C1 de arcos próprios — 14/12/2026](estabilidade-C1-arcos-2026-12-14.md)
 - [Raio geométrico explícito de estabilidade — 14/12/2026](raio-geometrico-estabilidade-2026-12-14.md)
 - [Auditoria: reach, thickness e estabilidade de arcos — 14/12/2026](auditoria-reach-thickness-arcos-2026-12-14.md)

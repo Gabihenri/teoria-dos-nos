@@ -1,0 +1,27 @@
+name: Borromean Stage 583-Z Radius-Three Growth Audit
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage583z_radius_growth.cpp"
+      - ".github/workflows/borromean-stage583z-radius-growth.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Compile exact radius-growth enumerator
+        run: g++ -O3 -std=c++17 -Wall -Wextra -pedantic scripts/borromean_stage583z_radius_growth.cpp -o /tmp/stage583z
+      - name: Enumerate radius-three cells and exact D2
+        run: /tmp/stage583z | tee stage583z_growth.txt
+      - name: Assert bounded baseline and refuse D3 allocation
+        run: |
+          grep -Fx "radius2_cells=222 radius2_D2=49279" stage583z_growth.txt
+          grep -Fx "radius3_conjugators=187 radius3_cells=1122" stage583z_growth.txt
+          grep -Fx "D3_full_materialization=NOT_ATTEMPTED" stage583z_growth.txt

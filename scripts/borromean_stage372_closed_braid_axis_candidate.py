@@ -92,7 +92,7 @@ def main():
         },
         "verifier": "scripts/borromean_stage372_closed_braid_axis_candidate.py"
     }
-    OUT.write_text(json.dumps(result, indent=2) + "\n", encoding="utf-8")
+    OUT.write_text(json.dumps(result, indent=2, sort_keys=True) + "\n", encoding="utf-8")
     print("Braid permutation is identity: PASS")
     print("All three pairwise linking numbers of closure are zero: PASS")
     print("Cyclic relabelling rotates crossing events by two: PASS")

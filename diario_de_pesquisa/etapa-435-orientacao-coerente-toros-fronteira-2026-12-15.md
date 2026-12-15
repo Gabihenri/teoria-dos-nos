@@ -24,3 +24,14 @@ Em cada aresta da fronteira, exigimos que as contribuições dos dois triângulo
 Uma orientação interna coerente não é automaticamente a orientação induzida pela orientação ambiente do núcleo nem a orientação escolhida no diagrama do enlace. O sinal absoluto continua arbitrário até uma comparação com a orientação ambiente. A etapa não calcula ainda a forma de interseção meridiano–longitude.
 
 **Status:** aguardando execução do verificador.
+
+
+## Execução verificada
+
+- GitHub Actions run [49530461368](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49530461368), job `verify-stage435`: **success**.
+- Componente 1: 24 triângulos, 24 arestas; cada aresta tem exatamente duas incidências.
+- Componente 2: 144 triângulos, 216 arestas; cada aresta tem exatamente duas incidências.
+- Componente 3: 24 triângulos, 24 arestas; cada aresta tem exatamente duas incidências.
+- Nos três casos, a propagação de sinais foi consistente, o grafo dual foi conexo e a soma assinada dos triângulos teve fronteira integral exatamente zero.
+
+**Conclusão verificada:** as três superfícies de fronteira são orientáveis e os certificados contêm ciclos fundamentais integrais explícitos. A escolha de sinal é interna e determinística; ainda não foi comparada à orientação ambiente do núcleo. Portanto, não se atribui ainda sinal absoluto à interseção meridiano–longitude.

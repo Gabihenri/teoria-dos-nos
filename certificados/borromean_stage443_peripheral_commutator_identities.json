@@ -1,5 +1,347 @@
 {
   "stage": 443,
-  "status": "execution_pending",
+  "status": "verified_three_peripheral_commutator_relations",
+  "source": "certificados/borromean_stage329_explicit_wirtinger_isomorphism.json",
+  "results": [
+    {
+      "component": 1,
+      "meridian": "m1",
+      "relator": "R1",
+      "longitude_preferred": [
+        [
+          "m3",
+          -1
+        ],
+        [
+          "m2",
+          1
+        ],
+        [
+          "m3",
+          1
+        ],
+        [
+          "m2",
+          -1
+        ]
+      ],
+      "longitude_inverse": [
+        [
+          "m2",
+          1
+        ],
+        [
+          "m3",
+          -1
+        ],
+        [
+          "m2",
+          -1
+        ],
+        [
+          "m3",
+          1
+        ]
+      ],
+      "relator_equals_commutator_of_inverse_longitude_and_meridian": true,
+      "relator_word": [
+        [
+          "m2",
+          1
+        ],
+        [
+          "m3",
+          -1
+        ],
+        [
+          "m2",
+          -1
+        ],
+        [
+          "m3",
+          1
+        ],
+        [
+          "m1",
+          1
+        ],
+        [
+          "m3",
+          -1
+        ],
+        [
+          "m2",
+          1
+        ],
+        [
+          "m3",
+          1
+        ],
+        [
+          "m2",
+          -1
+        ],
+        [
+          "m1",
+          -1
+        ]
+      ],
+      "normal_closure_witness": [
+        {
+          "relator": "R1",
+          "orientation": -1,
+          "conjugator": [
+            [
+              "m3",
+              -1
+            ],
+            [
+              "m2",
+              1
+            ],
+            [
+              "m3",
+              1
+            ],
+            [
+              "m2",
+              -1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "component": 2,
+      "meridian": "m2",
+      "relator": "R2",
+      "longitude_preferred": [
+        [
+          "m1",
+          -1
+        ],
+        [
+          "m3",
+          1
+        ],
+        [
+          "m1",
+          1
+        ],
+        [
+          "m3",
+          -1
+        ]
+      ],
+      "longitude_inverse": [
+        [
+          "m3",
+          1
+        ],
+        [
+          "m1",
+          -1
+        ],
+        [
+          "m3",
+          -1
+        ],
+        [
+          "m1",
+          1
+        ]
+      ],
+      "relator_equals_commutator_of_inverse_longitude_and_meridian": true,
+      "relator_word": [
+        [
+          "m3",
+          1
+        ],
+        [
+          "m1",
+          -1
+        ],
+        [
+          "m3",
+          -1
+        ],
+        [
+          "m1",
+          1
+        ],
+        [
+          "m2",
+          1
+        ],
+        [
+          "m1",
+          -1
+        ],
+        [
+          "m3",
+          1
+        ],
+        [
+          "m1",
+          1
+        ],
+        [
+          "m3",
+          -1
+        ],
+        [
+          "m2",
+          -1
+        ]
+      ],
+      "normal_closure_witness": [
+        {
+          "relator": "R2",
+          "orientation": -1,
+          "conjugator": [
+            [
+              "m1",
+              -1
+            ],
+            [
+              "m3",
+              1
+            ],
+            [
+              "m1",
+              1
+            ],
+            [
+              "m3",
+              -1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "component": 3,
+      "meridian": "m3",
+      "relator": "R3",
+      "longitude_preferred": [
+        [
+          "m2",
+          -1
+        ],
+        [
+          "m1",
+          1
+        ],
+        [
+          "m2",
+          1
+        ],
+        [
+          "m1",
+          -1
+        ]
+      ],
+      "longitude_inverse": [
+        [
+          "m1",
+          1
+        ],
+        [
+          "m2",
+          -1
+        ],
+        [
+          "m1",
+          -1
+        ],
+        [
+          "m2",
+          1
+        ]
+      ],
+      "relator_equals_commutator_of_inverse_longitude_and_meridian": true,
+      "relator_word": [
+        [
+          "m1",
+          1
+        ],
+        [
+          "m2",
+          -1
+        ],
+        [
+          "m1",
+          -1
+        ],
+        [
+          "m2",
+          1
+        ],
+        [
+          "m3",
+          1
+        ],
+        [
+          "m2",
+          -1
+        ],
+        [
+          "m1",
+          1
+        ],
+        [
+          "m2",
+          1
+        ],
+        [
+          "m1",
+          -1
+        ],
+        [
+          "m3",
+          -1
+        ]
+      ],
+      "normal_closure_witness": [
+        {
+          "relator": "R3",
+          "orientation": -1,
+          "conjugator": [
+            [
+              "m2",
+              -1
+            ],
+            [
+              "m1",
+              1
+            ],
+            [
+              "m2",
+              1
+            ],
+            [
+              "m1",
+              -1
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "checks": {
+    "all_three_relators_exactly_reconstructed_as_commutators": true,
+    "all_three_preferred_longitudes_commute_with_corresponding_meridians": true,
+    "all_three_witnesses_are_defining_relators": true
+  },
+  "interpretation": "Each R_i is [lambda_i^-1,m_i]. Thus [lambda_i,m_i] = lambda_i^-1 R_i^-1 lambda_i, an explicit conjugate of a defining relator inverse, and is trivial in the presented group.",
+  "limitations": [
+    "Does not prove these are the exact based peripheral subgroups of the three semisimplicial boundary tori.",
+    "Does not identify Stage 439 based words with these candidates or provide conjugators.",
+    "Commutation alone does not identify a peripheral subgroup or prove zero-linking geometric normalization.",
+    "No ambient isotopy or diagram-to-triangulation homeomorphism is constructed."
+  ],
+  "workflow_run": 49533339319,
+  "job_id": 152503090148,
+  "workflow_url": "https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49533339319",
   "verifier": "scripts/borromean_stage443_peripheral_commutator_identities.py"
 }

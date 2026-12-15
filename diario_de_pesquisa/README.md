@@ -1,3 +1,4 @@
+- [Etapa 534 — invariantes dos grupos não esféricos — 15/12/2026](etapa-534-invariantes-grupos-nao-esfericos-2026-12-15.md) — invariantes necessários para Δ≥6; classificação das extensões infinitas em aberto; CI pendente.
 - [Etapa 533 — invariantes completos dos grupos esféricos — 15/12/2026](etapa-533-invariantes-completos-grupos-esfericos-2026-12-15.md) — classificação por isomorfismo na faixa esférica Δ=1,…,5; CI aprovada.
 
 - [Etapa 532 — órbitas de automorfismos e isomorfismo das extensões — 15/12/2026](etapa-532-orbitas-automorfismos-extensoes-2026-12-15.md) — transitividade nas classes geradoras e classificação por (Δ, |p|); CI aprovada.

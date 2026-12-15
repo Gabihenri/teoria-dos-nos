@@ -146,7 +146,7 @@ def main():
             path.extend(old_edge_path(edge_name, start, finish))
         return path
 
-    mu_sides = [((3, 1), 0), ((1, 1), 0)]
+    mu_sides = [((3, 1), 3), ((1, 1), 2)]
     mu_directions = [(0, 4), (4, 0)]
     lambda_sides = [((3, 1), 2), ((2, 1), 3), ((2, 2), 3), ((3, 3), 2)]
     lambda_directions = [(0, 1), (1, 5), (5, 3), (3, 0)]

@@ -1,0 +1,29 @@
+name: Borromean Stage 583-AA Directed Van Kampen Search
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage583aa_directed_vankampen.cpp"
+      - ".github/workflows/borromean-stage583aa-directed-vankampen.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Compile exact directed membership verifier
+        run: g++ -O3 -std=c++17 -Wall -Wextra -pedantic scripts/borromean_stage583aa_directed_vankampen.cpp -o /tmp/stage583aa
+      - name: Run exact positive and negative controls
+        run: /tmp/stage583aa | tee stage583aa_audit.txt
+      - name: Assert enumeration and witness controls
+        run: |
+          grep -Fx "conjugators=187" stage583aa_audit.txt
+          grep -Fx "cells_oriented=1122" stage583aa_audit.txt
+          grep -Fx "C_unique_with_identity=1123" stage583aa_audit.txt
+          grep -Fx "positive_witness_tests=31" stage583aa_audit.txt
+          grep -Fx "negative_length_bound_test=PASS" stage583aa_audit.txt

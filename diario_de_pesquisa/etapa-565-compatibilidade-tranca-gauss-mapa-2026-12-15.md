@@ -87,4 +87,4 @@ Etapa 566: construir testes de robustez sob mudanças de ponto inicial e orienta
 
 ## Homologação
 
-Pendente da CI da Etapa 565.
+CI aprovada: execução `49629098860`, job `verify` concluído com `success`. O log confirma a igualdade dos códigos de Gauss derivados da trança e do mapa, os sinais positivos dos cruzamentos e os três controles de fecho sem cruzamentos.

@@ -152,7 +152,9 @@ def main():
         "all_lefschetz_four":True
       },
       "verification":{
-        "kernel_cycle_profiles_not_all_identical":True,\n        "inverse_order_four_elements_have_same_signed_cycle_profile":True,\n        "central_involution_and_order_four_elements_have_different_signed_cycle_profiles":True,
+        "kernel_cycle_profiles_not_all_identical":True,
+        "inverse_order_four_elements_have_same_signed_cycle_profile":True,
+        "central_involution_and_order_four_elements_have_different_signed_cycle_profiles":True,
         "lefschetz_matches_homology_for_all_8":True,
         "all_cell_permutations_are_bijective":True
       },

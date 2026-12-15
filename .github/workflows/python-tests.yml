@@ -76,13 +76,14 @@ jobs:
           python scripts/borromean_semisimplicial_dual_path_homology.py
           python scripts/borromean_semisimplicial_dual_path_integral_homology.py
           python scripts/borromean_semisimplicial_dual_path_filling.py
+          python scripts/borromean_stage318_tietze_loop_reduction.py
 
       - name: Commit Stage 317 integral filling certificate
         if: success()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add certificados/borromean_stage317_explicit_filling_chain.json
+          git add certificados/borromean_stage317_explicit_filling_chain.json certificados/borromean_stage318_tietze_loop_reduction.json
           if git diff --cached --quiet; then
             echo "Certificate unchanged; no commit required."
           else
@@ -94,6 +95,8 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: borromean-stage317-integral-filling
-          path: certificados/borromean_stage317_explicit_filling_chain.json
+          path: |
+            certificados/borromean_stage317_explicit_filling_chain.json
+            certificados/borromean_stage318_tietze_loop_reduction.json
           if-no-files-found: warn
           retention-days: 30

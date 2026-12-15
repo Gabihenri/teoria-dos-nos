@@ -1,0 +1,5 @@
+{
+  "stage": 441,
+  "status": "execution_pending",
+  "verifier": "scripts/borromean_stage441_small_cancellation_audit.py"
+}

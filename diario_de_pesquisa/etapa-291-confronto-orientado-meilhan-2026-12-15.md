@@ -68,3 +68,8 @@ A meta é provar a regra de calibração em vez de apenas declará-la. Só entã
 - **Condicional:** seleção do espelho.
 - **Em aberto:** derivação geométrica local independente e sinais de writhe.
 - **Não reivindicado:** novidade ou prioridade.
+
+
+## Errata posterior — Etapa 294
+
+A calibração provisória desta etapa foi corrigida pela derivação tridimensional da Etapa 294. Com meridianos positivos definidos pela orientação ambiente e caminhos comuns no colar superior, a relação source/target é m_target=m_O^{-1}m_source m_O. Consequentemente, para a convenção de bits da Etapa 289, bit 1 corresponde a epsilon=-1, não a epsilon=+1. O vetor (+1,+1,+1,-1,-1,-1) seleciona agora a máscara 56 (e não 7) para o plano orientado pela normal voltada ao leitor. O certificado desta etapa foi marcado como supersedido. Nenhum sinal de writhe foi inferido.

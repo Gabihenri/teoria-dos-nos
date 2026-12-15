@@ -784,3 +784,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 - [Etapa 436 — forma de interseção integral nos toros periféricos](diario_de_pesquisa/etapa-436-forma-intersecao-toros-perifericos-2026-12-15.md) — cociclos integrais normalizados e avaliação do produto cup de Alexander–Whitney sobre os ciclos fundamentais orientados; execução verificada: workflow 49530700704, job verify-stage436 success.
 
 - [Etapa 437 — orientação ambiente induzida nas fronteiras](diario_de_pesquisa/etapa-437-orientacao-ambiente-fronteiras-2026-12-15.md) — propagação de orientação entre os oito tetraedros truncados e comparação com os ciclos fundamentais dos três toros; execução verificada: workflow 49530920484, job verify-stage437 success.
+
+- [Etapa 438 — palavras periféricas baseadas dos três toros](diario_de_pesquisa/etapa-438-palavras-perifericas-baseadas-tres-toros-2026-12-15.md) — decomposição exata dos ciclos periféricos nas bases de ciclos dos grafos de fronteira e transporte à apresentação comum de 673 geradores de π₁; execução pendente.

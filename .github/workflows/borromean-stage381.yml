@@ -21,3 +21,5 @@ jobs:
       - run: python scripts/borromean_stage381_degree2_magnus.py
 
 # Re-run after the complete Stage 381 certificate was committed.
+
+# Verification script includes exact rank computation and the committed certificate.

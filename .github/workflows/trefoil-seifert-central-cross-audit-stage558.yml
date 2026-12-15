@@ -1,0 +1,29 @@
+name: Trefoil Seifert Central Extension Cross Audit Stage 558
+on:
+  push:
+    branches: [main]
+    paths:
+      - "diario_de_pesquisa/etapa-558-auditoria-apresentacoes-seifert-extensoes-centrais-2026-12-15.md"
+      - "bibliografia/README.md"
+      - "scripts/trefoil_seifert_central_cross_audit_stage558.py"
+      - "scripts/seifert_uniform_torsion_stage546.py"
+      - ".github/workflows/trefoil-seifert-central-cross-audit-stage558.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install exact algebra dependency
+        run: python -m pip install sympy
+      - name: Re-run uniform cokernel-coordinate checks
+        run: python scripts/seifert_uniform_torsion_stage546.py
+      - name: Verify normalized Seifert and central extension data
+        run: python scripts/trefoil_seifert_central_cross_audit_stage558.py

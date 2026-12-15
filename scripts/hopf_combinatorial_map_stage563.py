@@ -1,6 +1,10 @@
 #!/usr/bin/env python3
 """Stage 563: combinatorial map model for an oriented Hopf-link diagram.
 
+Data are deliberately separated; this fixture is the closure of the positive 2-braid sigma_1^2.
+The crossing sign itself is inherited from the oriented braid convention, not
+computed from the rotation system alone.
+
 Data are deliberately separated:
   alpha: fixed-point-free involution pairing edge darts;
   sigma: vertex rotation permutation (one 4-cycle per crossing);

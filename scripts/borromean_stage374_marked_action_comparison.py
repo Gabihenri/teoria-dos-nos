@@ -59,14 +59,12 @@ def main():
         "b":[("a",-1),("b",1)],
         "c":[("b",-1)]
     }
-    # Compute sigma on m-generators through m1=b, m2=a^-1*b, m3=c^-1.
-    sigma_a=sub(sigma_g["a"],sigma_g)
-    sigma_b=sub(sigma_g["b"],sigma_g)
-    sigma_c=sub(sigma_g["c"],sigma_g)
+    # The Nielsen inverse marking is m1=b, m2=a^-1*b, m3=c^-1.
+    # Apply sigma to these words using the already-computed images sigma(a), sigma(b), sigma(c).
     sigma_m={
-        1: sub([("b",1)],sigma_g),
-        2: mul(inv(sigma_a),sigma_b),
-        3: inv(sigma_c)
+        1: sigma_g["b"],
+        2: mul(inv(sigma_g["a"]), sigma_g["b"]),
+        3: inv(sigma_g["c"])
     }
     # Translate g words to m words using Stage 329 phi.
     def g_to_m(w):
@@ -76,7 +74,6 @@ def main():
         return out
     sigma_m={k:g_to_m(v) for k,v in sigma_m.items()}
     expected={1:[(2,1)],2:[(3,1)],3:[(1,1)]}
-    print('DEBUG sigma_m', sigma_m)
     assert sigma_m==expected
 
     # Stage 373 candidate gamma on x_i; compare under the naive marking x_i=m_i.

@@ -712,3 +712,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa 372 — Modelo candidato pelo eixo de uma trança fechada — 15/12/2026](etapa-372-modelo-eixo-tranca-fechada-2026-12-15.md)
 
 - [Etapa 373 — Grupo periférico do eixo no modelo de trança fechada — 15/12/2026](etapa-373-grupo-periferico-eixo-tranca-2026-12-15.md)
+
+- [Etapa 374 — Comparação das ações marcadas: obstrução no grupo livre — 15/12/2026](etapa-374-comparacao-acoes-marcadas-2026-12-15.md)

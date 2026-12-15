@@ -790,3 +790,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 - [Etapa 439 — redução das palavras periféricas à apresentação de Wirtinger](diario_de_pesquisa/etapa-439-reducao-palavras-perifericas-wirtinger-2026-12-15.md) — replay das 670 substituições de Tietze nas seis palavras baseadas e transporte pelas marcações de Nielsen; execução verificada: workflow 49531778200, job verify-stage439 success.
 
 - [Etapa 440 — busca limitada de conjugadores por reduções de Dehn](diario_de_pesquisa/etapa-440-busca-conjugadores-dehn-2026-12-15.md) — teste de conjugação no grupo de Wirtinger com substituições exatas de subpalavras dos relatores; execução verificada: workflow 49532336082, job verify-stage440 success; apenas a meridiana da fronteira 2 foi certificada como exatamente m1, demais testes inconclusivos.
+
+- [Etapa 441 — auditoria de pequena-cancelatividade da apresentação de Wirtinger](diario_de_pesquisa/etapa-441-auditoria-pequena-cancelatividade-2026-12-15.md) — maior piece de comprimento 5 em relatores de comprimento 10; C'(1/6) não se aplica; verificador pendente.

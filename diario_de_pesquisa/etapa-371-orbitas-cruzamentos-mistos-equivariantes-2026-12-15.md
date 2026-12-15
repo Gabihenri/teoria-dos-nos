@@ -70,3 +70,7 @@ O problema geométrico permanece: construir uma projeção/diagrama que realize 
 - Workflow: `.github/workflows/borromean-stage371.yml`
 
 **Classificação:** consequência combinatória rigorosa sob hipótese explícita de equivariância diagramática; existência e atingibilidade não demonstradas.
+
+## Verificação CI
+
+A execução [49503350756](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49503350756) terminou com `success`. O script recalculou a ação cíclica nos três tipos de pares, a estrutura das órbitas e a condição combinatória de igualdade; o certificado versionado foi comparado sem diferenças.

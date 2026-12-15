@@ -83,3 +83,10 @@ A leitura de Moser deve sempre ser feita respeitando a sua própria base perifé
 \[
 |rs p_M+q_M|=|6Q-P|=|P-6Q|.
 \]
+
+
+## Invariantes de Seifert e extensões centrais — fontes cotejadas na Etapa 558
+
+- R. Strebel, “Explicit resolutions for the binary polyhedral groups and for other central extensions of the triangle groups”, *Commentarii Mathematici Helvetici* **58** (1983), 433–452. DOI: [10.5169/seals-44608](https://doi.org/10.5169/seals-44608). Fonte para apresentações de grupos que são extensões centrais de grupos triangulares, quocientes triangulares e casos binários poliédricos.
+- L. I. Nicolaescu, “Seiberg-Witten invariants of lens spaces”, *Canadian Journal of Mathematics* **53** (2001), no. 4, 780–808. DOI: [10.4153/CJM-2001-032-7](https://doi.org/10.4153/CJM-2001-032-7). Explicita a convenção dos invariantes normalizados e o número racional de Euler \(b-\sum_i\beta_i/\alpha_i\), além de advertir que diferentes fontes podem usar a convenção oposta.
+- B. Feng, A. Hanany, Y.-H. He e N. Prezas, “Discrete Torsion, Non-Abelian Orbifolds and the Schur Multiplier”, *Journal of High Energy Physics* **2001** (01), 033. DOI: [10.1088/1126-6708/2001/01/033](https://doi.org/10.1088/1126-6708/2001/01/033). Seção 3.1: demonstração de que os subgrupos finitos discretos de \(SU(2)\) têm multiplicador de Schur trivial.

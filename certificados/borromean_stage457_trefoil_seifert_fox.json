@@ -30,5 +30,5 @@
     "Fox_gcd_matches_Seifert_polynomial": true,
     "symmetric_Laurent_normalization": true
   },
-  "note": "Exact symbolic checks passed locally and in GitHub Actions run 49539344496."
+  "note": "Exact symbolic checks passed in GitHub Actions run 49539344496."
 }

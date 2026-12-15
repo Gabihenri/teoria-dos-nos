@@ -1,0 +1,43 @@
+{
+  "stage": 334,
+  "status": "C3_action_has_nonempty_compact_singular_geodesic_locus",
+  "group_extension_argument": {
+    "kernel": "G = pi_1(Borromean complement)",
+    "quotient": "C3",
+    "automorphism_representative": "sigma from Stage 332, with sigma^3 = id exactly",
+    "center_of_kernel": "trivial, since G is a non-elementary torsion-free finite-volume Kleinian group",
+    "lift_relation": "For a lift t of the C3 generator, conjugation by t on G is sigma. Hence conjugation by t^3 is sigma^3=id, so t^3 lies in Z(G)=1.",
+    "conclusion": "The orbifold extension contains an element t of order 3 and is split."
+  },
+  "fixed_locus": {
+    "action_is_free": false,
+    "nonempty": true,
+    "dimension": 1,
+    "geometry": "a union of closed geodesics, each with local isotropy group C3",
+    "compact": true,
+    "disjoint_from_cusp_ends": true
+  },
+  "quotient_orbifold": {
+    "dimension": 3,
+    "singular_locus": "interior geodesic link with isotropy order 3",
+    "cusp_count": 1,
+    "cusp_type": "torus cusp obtained by quotienting the orbit of the three cusp tori"
+  },
+  "checks": {
+    "sigma_has_exact_order_three": true,
+    "G_is_centerless_non_elementary_hyperbolic_group": true,
+    "orbifold_extension_splits": true,
+    "C3_action_not_free": true,
+    "fixed_set_is_one_dimensional_and_totally_geodesic": true,
+    "fixed_set_avoids_cusp_ends": true,
+    "quotient_has_one_torus_cusp": true
+  },
+  "interpretation": "The order-three isometry has a nonempty fixed set. Because it is orientation-preserving in dimension three, the fixed set is one-dimensional and totally geodesic. Since the isometry cycles the three cusps, the fixed geodesics lie in a compact part of the manifold. The quotient is therefore a hyperbolic orbifold with one torus cusp and an interior singular geodesic link of order three.",
+  "limitations": [
+    "The number of connected components of the singular geodesic link is not determined.",
+    "No geodesic lengths or holonomy parameters are computed.",
+    "No explicit geometric coordinates for the fixed locus are available.",
+    "The splitting argument uses the exact order-three automorphism representative and the trivial center of the non-elementary hyperbolic manifold group."
+  ],
+  "verifier": "scripts/borromean_stage334_fixed_geodesic_locus.py"
+}

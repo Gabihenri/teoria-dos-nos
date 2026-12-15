@@ -482,3 +482,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 - [Etapa 264 — Auditoria dos pontos destacados e dos encontros da grade na Figura 2.3(B) — 15/12/2026](diario_de_pesquisa/etapa-264-auditoria-pontos-grade-figura-23b-2026-12-15.md) — distingue 13 pontos destacados de 15 posições de encontro da grade horizontal/vertical; não identifica ainda vértices no quociente.
 
 - [Etapa 265 — Esqueleto da subdivisão plana da Figura 2.3(B) — 15/12/2026](diario_de_pesquisa/etapa-265-esqueleto-subdivisao-plana-figura-23b-2026-12-15.md) — conta 19 vértices, 42 arestas e 24 triângulos no desenvolvimento retangular; separa esses dados das 12, 36 e 24 células do toro quociente.
+
+- [Etapa 266 — Lista local das 24 faces do desenvolvimento da Figura 2.3(B) — 15/12/2026](diario_de_pesquisa/etapa-266-lista-local-24-faces-figura-23b-2026-12-15.md) — explicita os três vértices de cada triângulo no desenvolvimento e audita 19 vértices, 42 arestas, 12 de fronteira e 30 interiores.

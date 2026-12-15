@@ -1,0 +1,23 @@
+name: Trefoil Orbifold Filling Stage 522
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/trefoil_orbifold_filling_stage522.py"
+      - ".github/workflows/trefoil-orbifold-filling-stage522.yml"
+      - "diario_de_pesquisa/etapa-522-base-orbifold-preenchimento-trevo-2026-12-15.md"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify orbifold classification
+        run: python scripts/trefoil_orbifold_filling_stage522.py

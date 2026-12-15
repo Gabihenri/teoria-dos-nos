@@ -247,3 +247,6 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 
 
 - [Etapa 168 — Double cover toroidal, ação da meia-volta e emparelhamento do tangle 2/5](diario_de_pesquisa/etapa-168-double-cover-toroidal-e-emparelhamento-2-5-2026-12-14.md) — classe meridiana, quatro pontos de 2-torsão e argumento (V_4) para preservar os três emparelhamentos sob identificação orientada.
+
+
+- [Etapa 169 — Convenção de fechamento e comparação do tangle racional 2/5 com 4_1](diario_de_pesquisa/etapa-169-convencao-fechamento-2-5-figura-oito-2026-12-14.md) — fixa o fechamento denominador no chart de Purcell, identifica o resultado com o figure-eight e corrige a inferência excessiva sobre a ação de orientação nas permutações dos endpoints.

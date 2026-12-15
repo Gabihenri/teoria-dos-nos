@@ -1,0 +1,26 @@
+name: Borromean Stage 446 Peripheral Commutativity from Tori
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage446_peripheral_commutativity_from_tori.py"
+      - "certificados/borromean_stage422_all_cusp_tori.json"
+      - "certificados/borromean_stage434_integral_peripheral_bases.json"
+      - "certificados/borromean_stage437_ambient_induced_boundary_orientations.json"
+      - "certificados/borromean_stage438_based_peripheral_words_all_tori.json"
+      - "certificados/borromean_stage445_common_marking_peripheral_audit.json"
+      - ".github/workflows/borromean-stage446.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify-stage446:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify peripheral commutativity from torus topology
+        run: python scripts/borromean_stage446_peripheral_commutativity_from_tori.py

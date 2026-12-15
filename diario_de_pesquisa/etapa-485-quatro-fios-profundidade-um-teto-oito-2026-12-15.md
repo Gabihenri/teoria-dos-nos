@@ -39,3 +39,24 @@ Um resultado sem melhorias será válido somente para a vizinhança de um passo,
 ## Estado inicial
 
 Script e workflow publicados na branch experimental. A execução será homologada somente após 64/64 jobs, inspeção dos certificados e reprodução independente da partição/hash. A branch main não será modificada.
+
+
+## Auditoria parcial — 20 dos 64 shards (15/12/2026)
+
+Os primeiros 20 certificados disponíveis foram baixados e inspecionados. A reprodução independente em Python da ação de Artin em F_4 gerou as 1.555 palavras brutas de comprimento até quatro e recuperou exatamente 469 representantes distintos. Para cada um dos 20 shards auditados, a partição round-robin e o SHA-256 da lista de representantes coincidiram com o certificado. Também regenerei independentemente as vizinhanças de um passo e reproduzi a contagem de extremos/transições.
+
+| Quantidade agregada nos 20 shards | Resultado |
+|---|---:|
+| Representantes processados | 149 |
+| Extremos não triviais somados por raiz | 3.607 |
+| Transições dirigidas | 3.607 |
+| Inserções podadas pelo teto | 0 |
+| Cortes cíclicos perfilados | 98.724 |
+| Avaliações DP exatas | 102.176 |
+| Melhorias estritas | 0 |
+
+Todos os 20 certificados têm os cinco controles internos verdadeiros, hashes de representantes reproduzidos e perfil canônico igual ao perfil na vizinhança limitada: (66, 7, 5, 14). Não houve divergência nos dados auditados.
+
+**Observação sobre o teto:** como as raízes têm comprimento máximo quatro e uma inserção de par inverso aumenta o comprimento em dois, todas as inserções de um passo chegam no máximo a comprimento seis. Portanto, o teto oito não poda nenhuma inserção nesta etapa de profundidade um; isso é confirmado pela contagem zero de podas. A busca de um passo inclui integralmente as operações locais especificadas, mas não fecha equivalências por sequências de dois ou mais passos.
+
+A auditoria permanece parcial: 20/64 shards. Não inferir ainda resultado agregado dos 469 representantes nem otimalidade global.

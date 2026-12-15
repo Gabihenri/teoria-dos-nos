@@ -70,10 +70,15 @@ def profile_best(strands, base, conjugator, base_polynomial, cyclic_cache):
     if key not in cyclic_cache:
         profile_by_rotation = {}
         canonical = key[1]
-        for shift in range(len(canonical)):
-            rotated = canonical[shift:] + canonical[:shift]
+        # A periodic cyclic word may have fewer distinct rotations than its length.
+        # Evaluate each distinct rotated word exactly once, in deterministic order.
+        unique_rotations = sorted({
+            canonical[shift:] + canonical[:shift]
+            for shift in range(len(canonical))
+        })
+        for rotated in unique_rotations:
             polynomial, layers = run_profile(strands, rotated)
-            if shift == 0:
+            if rotated == canonical:
                 assert sp.expand(sparse_to_sympy(polynomial) - sparse_to_sympy(base_polynomial)) == 0
             profile_by_rotation[rotated] = list(objective(layers))
             evaluations += 1

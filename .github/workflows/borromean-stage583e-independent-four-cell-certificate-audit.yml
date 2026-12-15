@@ -60,7 +60,7 @@ jobs:
           assert c["status"]=="independent_stage583d_certificate_and_witness_audit_passed"
           assert c["summary"]["S4_survivors_reconciled"]==684
           assert c["summary"]["automorphisms_of_F3_reconciled"]==594
-          assert c["summary"]["explicit_van_Kampen_witnesses_independently_recomputed"]==6
+          assert c["summary"]["explicit_van_kampen_witnesses_independently_recomputed"]==6
           assert c["summary"]["candidates_passing_all_three"]==0
           print("Stage 583-E: PASS")
           PY

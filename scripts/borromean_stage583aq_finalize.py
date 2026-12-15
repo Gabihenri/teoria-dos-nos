@@ -13,8 +13,8 @@ for line in lines[1:4]:
 m=re.fullmatch(r"POSITIVE_CONTROL target_length=(\d+) expected_r_id=(\d+) expected_q_id=(\d+) recovered=(yes|no) brute_candidates=(\d+) indexed_candidates=(\d+) exact_match=(yes|no)",lines[4]);assert m,lines[4]
 L,rid,q,rec,b,i,eq=m.groups();assert (int(rid),int(q))==(2,3) and rec==eq=="yes" and int(b)==int(i)>0
 time_text=Path("stage583aq_time.txt").read_text()
-peak=re.search(r"Maximum resident set size \\(kbytes\\): (\\d+)",time_text)
-wall=re.search(r"Elapsed \\(wall clock\\) time \\(h:mm:ss or m:ss\\): ([0-9:.]+)",time_text)
+peak=re.search(r"Maximum resident set size \(kbytes\): (\d+)",time_text)
+wall=re.search(r"Elapsed \(wall clock\) time \(h:mm:ss or m:ss\): ([0-9:.]+)",time_text)
 assert peak and wall,time_text
 out={"stage":"583-AQ","status":"full_D2_prefix_index_built_and_sample_validated","memory":{"peak_rss_kib":int(peak.group(1)),"elapsed_wall_clock":wall.group(1)},"domain":{"C_size":c,"D2_full_size":full,"indexed_D2":n,"p_samples_per_target":np,"targets":nt},"index":{"prefix_keys":keys,"postings":posts},"results":rows,"positive_control":{"target_length":int(L),"known_r_id":int(rid),"known_q_id":int(q),"recovered":True,"exact_set_equality":True},"limitations":["Full D2 index construction completed, but query validation used only four p values per target.","No exhaustive D2^2 search or C^6 membership conclusion."]}
 Path("certificados").mkdir(exist_ok=True);Path("certificados/borromean_stage583aq_full_index.json").write_text(json.dumps(out,indent=2)+"\n");print(json.dumps(out,indent=2))

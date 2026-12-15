@@ -1,0 +1,23 @@
+name: Trefoil Peripheral Injectivity Stage 520
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/trefoil_peripheral_injectivity_stage520.py"
+      - ".github/workflows/trefoil-peripheral-injectivity-stage520.yml"
+      - "diario_de_pesquisa/etapa-520-injetividade-fronteira-trevo-2026-12-15.md"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify peripheral subgroup
+        run: python scripts/trefoil_peripheral_injectivity_stage520.py

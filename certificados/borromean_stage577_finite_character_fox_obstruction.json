@@ -1,0 +1,252 @@
+{
+  "stage": 577,
+  "status": "finite_character_fox_obstruction_search_completed",
+  "input": "certificados/borromean_stage329_explicit_wirtinger_isomorphism.json",
+  "presentation": {
+    "generators": [
+      "m1",
+      "m2",
+      "m3"
+    ],
+    "relators": [
+      "R1",
+      "R2",
+      "R3"
+    ]
+  },
+  "method": {
+    "coefficient_field": "F_5",
+    "fox_convention": "D_i(x_j)=delta_ij; D_i(x_j^-1)=-delta_ij*x_j^-1; D_i(uv)=D_i(u)+u*D_i(v)",
+    "necessary_condition": "If phi(R_k) lies in the normal closure of R1,R2,R3, then its evaluated Fox derivative row lies in the row span of the evaluated presentation Fox matrix at every abelian character.",
+    "characters": [
+      {
+        "values": [
+          2,
+          2,
+          2
+        ],
+        "fox_matrix": [
+          [
+            0,
+            2,
+            3
+          ],
+          [
+            3,
+            0,
+            2
+          ],
+          [
+            2,
+            3,
+            0
+          ]
+        ],
+        "row_space_basis": [
+          [
+            1,
+            0,
+            4
+          ],
+          [
+            0,
+            1,
+            4
+          ]
+        ],
+        "pivot_columns": [
+          0,
+          1
+        ]
+      },
+      {
+        "values": [
+          2,
+          2,
+          3
+        ],
+        "fox_matrix": [
+          [
+            0,
+            1,
+            2
+          ],
+          [
+            1,
+            0,
+            2
+          ],
+          [
+            4,
+            1,
+            0
+          ]
+        ],
+        "row_space_basis": [
+          [
+            1,
+            0,
+            2
+          ],
+          [
+            0,
+            1,
+            2
+          ]
+        ],
+        "pivot_columns": [
+          0,
+          1
+        ]
+      },
+      {
+        "values": [
+          2,
+          2,
+          4
+        ],
+        "fox_matrix": [
+          [
+            0,
+            3,
+            4
+          ],
+          [
+            4,
+            0,
+            2
+          ],
+          [
+            1,
+            4,
+            0
+          ]
+        ],
+        "row_space_basis": [
+          [
+            1,
+            0,
+            3
+          ],
+          [
+            0,
+            1,
+            3
+          ]
+        ],
+        "pivot_columns": [
+          0,
+          1
+        ]
+      },
+      {
+        "values": [
+          2,
+          3,
+          2
+        ],
+        "fox_matrix": [
+          [
+            0,
+            2,
+            1
+          ],
+          [
+            1,
+            0,
+            4
+          ],
+          [
+            1,
+            2,
+            0
+          ]
+        ],
+        "row_space_basis": [
+          [
+            1,
+            0,
+            4
+          ],
+          [
+            0,
+            1,
+            3
+          ]
+        ],
+        "pivot_columns": [
+          0,
+          1
+        ]
+      }
+    ],
+    "character_count": 4,
+    "candidate_form": "m_i -> w_i*m_(i+1)^epsilon_i*w_i^-1",
+    "generator_conjugator_radius": 2,
+    "generator_conjugators_per_generator": 37,
+    "sign_patterns": [
+      [
+        1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        1
+      ]
+    ]
+  },
+  "summary": {
+    "candidate_maps_tested": 151959,
+    "maps_rejected_by_at_least_one_Fox_specialization": 0,
+    "maps_passing_all_four_specializations": 151959,
+    "full_normal_closure_decided": false,
+    "automorphism_group_classified": false
+  },
+  "per_sign_pattern": [
+    {
+      "signs": [
+        1,
+        -1,
+        -1
+      ],
+      "maps_tested": 50653,
+      "rejected_by_fox": 0,
+      "passed_all_four_characters": 50653
+    },
+    {
+      "signs": [
+        -1,
+        1,
+        -1
+      ],
+      "maps_tested": 50653,
+      "rejected_by_fox": 0,
+      "passed_all_four_characters": 50653
+    },
+    {
+      "signs": [
+        -1,
+        -1,
+        1
+      ],
+      "maps_tested": 50653,
+      "rejected_by_fox": 0,
+      "passed_all_four_characters": 50653
+    }
+  ],
+  "sample_obstructions": [],
+  "limitations": [
+    "The Fox row-space test at finitely many characters is necessary, not sufficient, for membership in the full normal closure.",
+    "Passing all four specializations does not prove that a candidate descends to the presented group.",
+    "The search covers only the three signed cyclic patterns and generator conjugators of length at most two.",
+    "No claim is made about arbitrary automorphisms or ambient homeomorphisms."
+  ],
+  "next": "Stage 578 should analyze the Alexander module over the full Laurent polynomial ring, using Fox chain-rule matrices for candidates that survive these finite-character obstructions."
+}

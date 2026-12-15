@@ -47,7 +47,7 @@ def main():
         stabilizer=[g for g in range(8) if actions[g][f]==f]
         allowed=[g for g in stabilizer if g in conjugators]
         records.append({
-          "flag":[list(f[0]),f[1],list(f[2])],
+          "flag":[f[0],f[1],list(f[2])],
           "stabilizer_indices":stabilizer,
           "stabilizer_order":len(stabilizer),
           "contains_conjugator_r_to_r_inverse":bool(allowed),
@@ -59,7 +59,7 @@ def main():
     assert marked_without_conjugator
     # Verify a marked flag is fixed by its stabilizer and no allowed conjugator.
     chosen=marked_without_conjugator[0]
-    chosen_flag=(tuple(chosen["flag"][0]),chosen["flag"][1],tuple(chosen["flag"][2]))
+    chosen_flag=(chosen["flag"][0],chosen["flag"][1],tuple(chosen["flag"][2]))
     assert all(actions[g][chosen_flag]==chosen_flag for g in chosen["stabilizer_indices"])
     assert all(g not in conjugators for g in chosen["stabilizer_indices"])
 

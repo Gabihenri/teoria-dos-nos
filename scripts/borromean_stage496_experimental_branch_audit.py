@@ -112,7 +112,7 @@ def main():
     }
     assert all(payload["checks"].values())
     out = ROOT / "certificados/borromean_stage496_experimental_branch_audit.json"
-    out.write_text(json.dumps(payload, indent=2, ensure_ascii=False, sort_keys=True) + "\\n", encoding="utf-8")
+    out.write_text(json.dumps(payload, indent=2, ensure_ascii=False, sort_keys=True) + "\n", encoding="utf-8")
     print(json.dumps(payload, indent=2, ensure_ascii=False, sort_keys=True))
     print("Stage 496: PASS")
 

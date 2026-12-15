@@ -32,7 +32,7 @@ def prepare():
  assert len(rows)==45
  targets=[]
  with INPUT.open("w") as f:
-  f.write(f"{len(rows)}\\n")
+  f.write(f"{len(rows)}\n")
   for (k,idx),audit in sorted(rows.items()):
    part=s582["per_sign_pattern"][k]; signs=tuple(part["signs"]); conjugators=part["survivor_generator_conjugators"]
    assert audit["s5_survivor"] and audit["free_group_automorphism"]
@@ -49,7 +49,7 @@ def prepare():
    targets.append({"pattern_index":k,"candidate_index_in_stage582":idx,
     "missing_relator_index":missing+1,"mask_through_four_cells":mask,
     "target_word":list(target),"target_length":len(target)})
-   f.write(f"{k} {idx} {missing+1} {len(target)} "+" ".join(map(str,target))+"\\n")
+   f.write(f"{k} {idx} {missing+1} {len(target)} "+" ".join(map(str,target))+"\n")
  assert len(targets)==45 and [sum(t["pattern_index"]==k for t in targets) for k in range(3)]==[15,15,15]
  payload={"stage":"583-AB","targets":targets,"source_sha256":{
   "stage582":hashlib.sha256(S582.read_bytes()).hexdigest(),
@@ -57,7 +57,7 @@ def prepare():
   "stage583d":hashlib.sha256(SD.read_bytes()).hexdigest(),
   "stage583f":hashlib.sha256(SF.read_bytes()).hexdigest(),
   "stage583y":hashlib.sha256(SY.read_bytes()).hexdigest()}}
- Path("stage583ab_source_manifest.json").write_text(json.dumps(payload,indent=2)+"\\n")
+ Path("stage583ab_source_manifest.json").write_text(json.dumps(payload,indent=2)+"\n")
  print(json.dumps({"prepared_targets":len(targets),"per_pattern":[15,15,15],
   "target_length_min":min(t["target_length"] for t in targets),
   "target_length_max":max(t["target_length"] for t in targets)}))
@@ -65,7 +65,7 @@ def finalize():
  manifest=load(Path("stage583ab_source_manifest.json"))
  lines=RESULTS.read_text().splitlines()
  assert lines and lines[0]=="META cells=1123 max_cell_length=16",lines[:1]
- pat=re.compile(r"TARGET (\\d+) pattern=(\\d+) candidate=(\\d+) missing_relator=(\\d+) result=([01])(.*)")
+ pat=re.compile(r"TARGET (\d+) pattern=(\d+) candidate=(\d+) missing_relator=(\d+) result=([01])(.*)")
  results=[]
  for line in lines[1:]:
   m=pat.fullmatch(line); assert m,line
@@ -110,7 +110,7 @@ def finalize():
   "reproducibility":{"python":"scripts/borromean_stage583ab_prepare_finalize.py",
    "cpp":"scripts/borromean_stage583ab_directed_vankampen.cpp",
    "workflow":".github/workflows/borromean-stage583ab-directed-vankampen.yml"}}
- OUT.parent.mkdir(parents=True,exist_ok=True);OUT.write_text(json.dumps(payload,indent=2,ensure_ascii=False)+"\\n")
+ OUT.parent.mkdir(parents=True,exist_ok=True);OUT.write_text(json.dumps(payload,indent=2,ensure_ascii=False)+"\n")
  print(json.dumps({"summary":payload["summary"],"per_sign_pattern":by},indent=2))
 if __name__=="__main__":
  import sys

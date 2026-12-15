@@ -1,4 +1,6 @@
-- [Etapa 530 — extensão central completa e teste de cisão — 15/12/2026](etapa-530-extensao-central-completa-2026-12-15.md) — obstruções à cisão e decomposição do caso icosaédrico; CI pendente.
+- [Etapa 531 — cohomologia das extensões centrais — 15/12/2026](etapa-531-cohomologia-extensoes-centrais-2026-12-15.md) — multiplicadores de Schur, grupos Ext e classe da extensão; CI pendente.
+- [Etapa 530 — extensão central completa e teste de cisão — 15/12/2026](etapa-530-extensao-central-completa-2026-12-15.md) — obstruções à cisão e decomposição do caso icosaédrico; CI aprovada.
+
 - [Etapa 529 — classificação da extensão binária — 15/12/2026](etapa-529-classificacao-extensao-binaria-2026-12-15.md) — apresenta a normalização dos levantamentos e classifica os quocientes binários nos casos esféricos; CI pendente.
 - [Etapa 528 — extensão central e ordem exata da fibra via Seifert — 15/12/2026](etapa-528-extensao-central-seifert-2026-12-15.md) — cálculo exato da ordem da fibra nos casos esféricos \(2\le\Delta\le5\); CI pendente.
 - [Etapa 527 — ordem exata da fibra nos preenchimentos esféricos — 15/12/2026](etapa-527-ordem-exata-fibra-esferica-2026-12-15.md) — prova para Δ=1 e cotas para os casos esféricos restantes; CI pendente.

@@ -408,3 +408,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 - [Etapa 227 — Cociclos meridianos na resolução de Fox e auditoria da construção de Massey — 15/12/2026](diario_de_pesquisa/etapa-227-cociclos-meridianos-auditoria-massey-fox-2026-12-15.md) — identifica explicitamente a base meridiana de H¹ e a permutação a↦m₂, b↦m₁, c↦m₃; demonstra por que os diferenciais de Fox, sem diagonal equivariante, não determinam produtos cup nem o representante de Massey.
 
 - [Etapa 228 — Triangulação ideal explícita do exterior Borromeano — 15/12/2026](diario_de_pesquisa/etapa-228-triangulacao-ideal-borromeanos-2026-12-15.md) — transcreve e audita a triangulação ideal de oito tetraedros (16 pares de faces, três cúspides, oito classes de arestas, valências 4/6/8); ainda não calcula o produto cup.
+
+- [Etapa 229 — Truncamento ideal e as três superfícies de cúspide — 15/12/2026](diario_de_pesquisa/etapa-229-truncamento-cuspides-toros-borromeanos-2026-12-15.md) — constrói os links triangulados dos vértices ideais; obtém três toros com contagens (F,E,V)=(4,6,2),(4,6,2),(24,36,12), verifica lados pareados e links circulares dos 16 vértices.

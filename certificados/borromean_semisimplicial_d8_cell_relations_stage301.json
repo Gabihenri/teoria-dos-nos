@@ -1,0 +1,65 @@
+{
+  "stage": 301,
+  "date": "2026-12-15",
+  "status": "D8_relations_verified_on_cusp_cells_and_cycles",
+  "generators": {
+    "r": {
+      "canonical_index": 6,
+      "order": 4
+    },
+    "s": {
+      "canonical_index": 2,
+      "order": 2
+    }
+  },
+  "relations": {
+    "r^4=1": {
+      "automorphism": true,
+      "vertices": true,
+      "edges": true,
+      "triangles": true,
+      "mu_chain": true,
+      "lambda_chain": true
+    },
+    "s^2=1": {
+      "automorphism": true,
+      "vertices": true,
+      "edges": true,
+      "triangles": true,
+      "mu_chain": true,
+      "lambda_chain": true
+    },
+    "srs=r^-1": {
+      "automorphism": true,
+      "vertices": true,
+      "edges": true,
+      "triangles": true,
+      "mu_chain": true,
+      "lambda_chain": true
+    }
+  },
+  "cell_counts": {
+    "cusp_vertices": 12,
+    "cusp_edges": 36,
+    "cusp_triangles": 24
+  },
+  "verification": {
+    "all_edge_maps_are_bijections": true,
+    "edge_maps_compatible_with_vertex_endpoints": true,
+    "oriented_triangle_maps_compatible": true,
+    "chain_compositions_checked_exactly": true,
+    "cellular_boundary_compatibility": true
+  },
+  "interpretation": [
+    "The D8 presentation relations hold for the actual simplicial automorphisms, not merely for their induced H1 matrices.",
+    "The relations were checked on vertex, edge, and triangle maps and on the integral chain representatives mu_s and lambda_s.",
+    "The reflection conjugates the order-four rotation to its inverse."
+  ],
+  "limits": [
+    "This verifies the combinatorial simplicial action on the triangulated strand-cusp surface.",
+    "It does not identify mu_s or lambda_s with named Meilhan meridians.",
+    "It does not establish realization by hyperbolic isometries or marked ambient isotopies."
+  ],
+  "verifier": "scripts/borromean_semisimplicial_d8_cell_relations.py",
+  "workflow_run": "https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49473475486"
+}

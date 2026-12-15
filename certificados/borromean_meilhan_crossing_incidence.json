@@ -42,8 +42,8 @@
       "under_in": "m1",
       "under_out": "n1",
       "over": "m3",
-      "sign": 1,
-      "relation": "n1 = m3 m1 m3^-1"
+      "relation": "n1 = m3 m1 m3^-1",
+      "conjugation_epsilon": 1
     },
     {
       "id": "C2",
@@ -51,8 +51,8 @@
       "under_in": "m2",
       "under_out": "n2",
       "over": "m1",
-      "sign": 1,
-      "relation": "n2 = m1 m2 m1^-1"
+      "relation": "n2 = m1 m2 m1^-1",
+      "conjugation_epsilon": 1
     },
     {
       "id": "C3",
@@ -60,8 +60,8 @@
       "under_in": "m3",
       "under_out": "n3",
       "over": "m2",
-      "sign": 1,
-      "relation": "n3 = m2 m3 m2^-1"
+      "relation": "n3 = m2 m3 m2^-1",
+      "conjugation_epsilon": 1
     },
     {
       "id": "C4",
@@ -69,8 +69,8 @@
       "under_in": "n2",
       "under_out": "m2",
       "over": "n1",
-      "sign": -1,
-      "relation": "m2 = n1^-1 n2 n1"
+      "relation": "m2 = n1^-1 n2 n1",
+      "conjugation_epsilon": -1
     },
     {
       "id": "C5",
@@ -78,8 +78,8 @@
       "under_in": "n3",
       "under_out": "m3",
       "over": "n2",
-      "sign": -1,
-      "relation": "m3 = n2^-1 n3 n2"
+      "relation": "m3 = n2^-1 n3 n2",
+      "conjugation_epsilon": -1
     },
     {
       "id": "C6",
@@ -87,8 +87,8 @@
       "under_in": "n1",
       "under_out": "m1",
       "over": "n3",
-      "sign": -1,
-      "relation": "m1 = n3^-1 n1 n3"
+      "relation": "m1 = n3^-1 n1 n3",
+      "conjugation_epsilon": -1
     }
   ],
   "sign_convention": "conjugation exponent +1 means under_out = over * under_in * over^-1; conjugation exponent -1 means under_out = over^-1 * under_in * over",
@@ -121,5 +121,7 @@
   ],
   "verifier": "scripts/borromean_meilhan_crossing_incidence.py",
   "workflow_run": "https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49470100874",
-  "workflow_conclusion": "success"
+  "workflow_conclusion": "success",
+  "errata": "The field previously named sign was mislabeled. Values +1/-1 are conjugation exponents in the chosen Wirtinger form, not oriented crossing writhe signs.",
+  "crossing_table_interpretation": "conjugation_epsilon records whether under_out = over * under_in * over^-1 (+1) or over^-1 * under_in * over (-1). It is not itself a writhe sign."
 }

@@ -10,6 +10,8 @@
 
 ## Seções do repositório
 
+- [Etapa 485 — quatro fios, profundidade um e teto oito](diario_de_pesquisa/etapa-485-quatro-fios-profundidade-um-teto-oito-2026-12-15.md) — piloto em 64 shards; 469 representantes shortlex, busca de um passo na apresentação de Artin completa; execução em andamento.
+
 - [Etapa 484 — profundidade três com teto de comprimento oito](diario_de_pesquisa/etapa-484-profundidade-tres-teto-oito-2026-12-15.md) — 20/20 jobs aprovados; 115 representantes de três fios auditados, 1.561.064 avaliações DP, zero melhorias estritas na busca limitada; não implica otimalidade global. [Workflow](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49571057616).
 
 - [Etapa 480 — vizinhança de reescritas locais de tranças](diario_de_pesquisa/etapa-480-reescritas-locais-trancas-2026-12-15.md) — testa reescritas locais equivalentes e mede seu efeito no perfil DP; CI em fila.

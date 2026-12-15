@@ -27,7 +27,7 @@ def class2(w,n=3):
  for letter in w:
   k=abs(letter)-1;s=1 if letter>0 else -1
   # Move the appended x_k^s left across all higher-index generator blocks.
-  for i in range(k+1,n):c[(k,i)]+=a[i]*s
+  for i in range(k+1,n):c[(k,i)]-=a[i]*s
   a[k]+=s
  return {"abelian":[*a],"commutators":[c[(0,1)],c[(0,2)],c[(1,2)]]}
 def det(m):

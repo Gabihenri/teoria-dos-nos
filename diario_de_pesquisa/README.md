@@ -1,3 +1,4 @@
+- [Etapa 486 — quatro fios, piloto de profundidade dois](etapa-486-quatro-fios-piloto-profundidade-dois-2026-12-15.md) — piloto no shard 0/64 para estimar custo e expansão antes de escalar.
 - [Etapa 485 — quatro fios, profundidade um e teto oito](etapa-485-quatro-fios-profundidade-um-teto-oito-2026-12-15.md) — concluída e auditada: 64/64 shards, 469 representantes, 326.000 avaliações DP, zero melhorias na vizinhança de um passo.
 - [Etapa 484 — profundidade três com teto de comprimento oito](etapa-484-profundidade-tres-teto-oito-2026-12-15.md) — execução concluída (20/20 jobs); auditoria dos 16 shards de três fios e 4 de dois fios; zero melhorias estritas na vizinhança finita, sem alegação de otimalidade global.
 - [Etapa 480 — vizinhança de reescritas locais de tranças](etapa-480-reescritas-locais-trancas-2026-12-15.md) — compara representantes shortlex com comutações distantes, relações de Yang–Baxter e inserções de pares inversos; CI em fila.

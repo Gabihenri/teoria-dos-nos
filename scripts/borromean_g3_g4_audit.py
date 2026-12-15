@@ -35,7 +35,7 @@ def is_lyndon(w):
 
 def standard_lyndon_bracket(w):
     if len(w) == 1:
-        return {(w,): 1}
+        return {(w[0],): 1}
     for k in range(len(w) - 1, 0, -1):
         u, v = w[:-k], w[-k:]
         if is_lyndon(u) and is_lyndon(v):

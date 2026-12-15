@@ -316,3 +316,6 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 
 
 - [Etapa 191 — Base explícita de G₃/G₄ por comutadores meridiano-longitude](diario_de_pesquisa/etapa-191-base-g3-g4-meridiano-longitude-borromeanos-2026-12-14.md) — identifica os seis comutadores mistos fora da diagonal como uma base integral da camada de grau três.
+
+
+- [Etapa 192 — O quociente G₄/G₅ dos borromeanos](diario_de_pesquisa/etapa-192-quociente-g4-g5-borromeanos-2026-12-14.md) — calcula as seis relações de peso quatro, certifica a rede primitiva e obtém G₄/G₅ ≅ Z¹²; a ação dos meridianos sobre G₃/G₄ é sobrejetiva.

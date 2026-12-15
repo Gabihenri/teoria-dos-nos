@@ -364,3 +364,6 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 
 
 - [Etapa 191 — Base explícita de G₃/G₄ por comutadores meridiano-longitude — 14/12/2026](etapa-191-base-g3-g4-meridiano-longitude-borromeanos-2026-12-14.md) — registra a base de Lyndon sobrevivente e as coordenadas exatas dos seis comutadores mistos.
+
+
+- [Etapa 192 — O quociente G₄/G₅ dos borromeanos — 14/12/2026](etapa-192-quociente-g4-g5-borromeanos-2026-12-14.md) — registra a base de Lyndon de grau quatro, a auditoria da syzygy de Jacobi e a ação graduada dos meridianos.

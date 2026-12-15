@@ -40,7 +40,7 @@
   ],
   "transition_cache": {
     "distinct_cached_transition_inputs": 84,
-    "cache_hits": 139975838
+    "cache_hits": 111029238
   },
   "verifier": "scripts/borromean_stage490_depth_four_local_rewrite_state_peak.py"
 }

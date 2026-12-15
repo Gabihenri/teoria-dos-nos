@@ -85,7 +85,7 @@ def main():
  expected=[{"0021":-1,"0122":1},{"0211":-1,"0221":-1},{"0122":1,"0212":3,"0221":2}]
  actual=[sparse(r,LYNDON4) for r in rows];assert actual==expected
  assert all(x.denominator==1 for r in rows for x in r)
- minors=[abs(det3(*[[r[j] for j in cols] for r in rows])) for cols in combinations(range(18),3)]
+ minors=[abs(int(det3(*[[r[j] for j in cols] for r in rows]))) for cols in combinations(range(18),3)]
  divisor=0
  for x in minors:divisor=gcd(divisor,x)
  assert divisor==1 and any(minors)

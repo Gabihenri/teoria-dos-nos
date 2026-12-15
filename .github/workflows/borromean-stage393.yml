@@ -22,3 +22,5 @@ jobs:
       - run: python scripts/borromean_stage393_residual_quotients_degree6.py
 
 # Run after exact pivot extraction optimization.
+
+# Trigger final optimized exact degree-six run.

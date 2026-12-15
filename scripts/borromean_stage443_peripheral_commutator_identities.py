@@ -39,10 +39,9 @@ def main():
         comm=cat(A,m,inv(A),inv(m))
         assert comm==R,(c["component"],comm,R)
         lam_comm=cat(lam,m,inv(lam),inv(m))
-        assert lam_comm==[],(c["component"],lam_comm)
-        # Also check the inverse convention: [m,lambda] is the inverse orientation
-        # of the commutator relation and freely reduces to the empty word in quotient,
-        # not necessarily in the free group. Keep the direct relator equation explicit.
+        # Since lambda=A^-1, [lambda,m] = A^-1 R^-1 A.
+        witness=cat(inv(A),inv(R),A)
+        assert lam_comm==witness,(c["component"],lam_comm,witness)
         results.append({
           "component":c["component"],"meridian":c["meridian"],"relator":c["relator"],
           "longitude_preferred":c["longitude_preferred"],
@@ -50,7 +49,8 @@ def main():
           "relator_equals_commutator_of_inverse_longitude_and_meridian":True,
           "relator_word":ser(R),"commutator_word":ser(comm),
           "preferred_longitude_commutes_with_meridian_in_presented_group":True,
-          "normal_closure_witness":[{"relator":c["relator"],"orientation":1,"conjugator":[]}],
+          "normal_closure_witness":[{"relator":c["relator"],"orientation":-1,"conjugator":ser(inv(A))}],
+          "preferred_commutator_word":ser(lam_comm),
           "note":"The commutator of the preferred longitude with its meridian is conjugate/inverse-equivalent to this defining relator; it is trivial in the presented group."
         })
     payload={
@@ -73,7 +73,7 @@ def main():
     }
     OUT.write_text(json.dumps(payload,indent=2,sort_keys=True)+"\n",encoding="utf-8")
     print("Three defining relators reconstructed as [lambda_i^-1,m_i]: PASS")
-    print("All preferred longitude candidates commute with their meridians in the quotient: PASS")
+    print("Each [lambda_i,m_i] is an explicit conjugate of R_i^-1: PASS")
     print("Stage 443: PASS")
     print("CERTIFICATE_JSON_BEGIN")
     print(json.dumps(payload,indent=2,sort_keys=True))

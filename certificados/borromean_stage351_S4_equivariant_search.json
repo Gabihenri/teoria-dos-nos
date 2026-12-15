@@ -1,0 +1,39 @@
+{
+  "stage": 351,
+  "status": "no_nonabelian_K_image_in_inner_equivariant_S4_search",
+  "ambient_target": "S4",
+  "enumeration": {
+    "all_assignments": 13824,
+    "nonidentity_order_three_tau": 8,
+    "ambient_relator_satisfying_assignments": 3168,
+    "equivariant_pairs_rho_tau": 48,
+    "equivariance_condition": "rho(sigma(x)) = tau rho(x) tau^-1 for each ambient generator x"
+  },
+  "K_image_distribution": {
+    "order_1_nonabelian_false": 32,
+    "order_3_nonabelian_false": 16
+  },
+  "nonabelian_K_images": [],
+  "checks": {
+    "all_S4_permutations_enumerated": true,
+    "all_order_three_inner_automorphisms_enumerated": true,
+    "both_ambient_relators_checked": true,
+    "equivariance_checked_on_generating_set": true,
+    "Schreier_generators_used_to_compute_K_image": 9,
+    "subgroup_closure_exact": true,
+    "commutativity_test_exhaustive_inside_each_image": true
+  },
+  "interpretation": [
+    "No equivariant representation of this specified form into S4 has a nonabelian image of K.",
+    "Every enumerated K-image is trivial or cyclic of order three.",
+    "This is a complete negative result for inner order-three actions on S4, not for arbitrary finite groups or arbitrary automorphisms.",
+    "It does not prove H1(C3,K)=1."
+  ],
+  "scope_limits": [
+    "Only target S4 is considered.",
+    "The C3-action on S4 is restricted to conjugation by a nonidentity element of order three.",
+    "Outer order-three automorphisms and other finite targets are not covered.",
+    "No conclusion about singular link components is established."
+  ],
+  "verifier": "scripts/borromean_stage351_S4_equivariant_search.py"
+}

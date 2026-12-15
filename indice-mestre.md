@@ -456,3 +456,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 - [Etapa 251 — Tabela combinatória explícita dos 24 triângulos da cúspide da strand — 15/12/2026](diario_de_pesquisa/etapa-251-tabela-combinatoria-24-triangulos-strand-2026-12-15.md) — reconstrói os 24 triângulos (t,v) e associa cada canto à classe global C₀,…,C₇; ainda não identifica essas classes com r,r′,x,y,p.
 
 - [Etapa 252 — Formulação do isomorfismo marcado com a Figura 2.3(b) — 15/12/2026](diario_de_pesquisa/etapa-252-formulacao-isomorfismo-marcado-figura-23b-2026-12-15.md) — formaliza as restrições para comparar os 24 triângulos gráficos com as ocorrências (t,v); o espaço bruto tem 6⁸ atribuições, ainda sem enumeração de soluções.
+
+- [Etapa 253 — Auditoria geométrica direta da Figura 2.3(b) — 15/12/2026](diario_de_pesquisa/etapa-253-auditoria-geometrica-figura-23b-2026-12-15.md) — registra r,x,r′,x,r na borda superior, y,p,y,p,y na linha intermediária e as direções μ,λ; a transcrição orientada dos 24 triângulos e das identificações permanece pendente.

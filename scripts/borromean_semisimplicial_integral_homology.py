@@ -169,6 +169,8 @@ def main():
       "verifier":"scripts/borromean_semisimplicial_integral_homology.py",
       "workflow_run":"pending"
     }
+    print("CHAIN_MATRICES_JSON=" + json.dumps(payload["generator_chain_matrices"], separators=(",",":")))
+    print("HOMOLOGY_JSON=" + json.dumps(payload["integral_homology"], separators=(",",":")))
     Path("certificados").mkdir(exist_ok=True)
     Path("certificados/borromean_semisimplicial_integral_homology_stage303.json").write_text(json.dumps(payload,indent=2)+"\n",encoding="utf-8")
     print("Integral chain matrices: C0=12x12, C1=36x36, C2=24x24")

@@ -27,7 +27,13 @@ O critério de aceitação permanece o mesmo das Etapas 415–418: cada imagem d
 
 ## Resultados
 
-Os números finais — candidatos aceitos, aplicações distintas e imagens meridianas não triviais — são gerados pelo verificador e publicados no certificado JSON. Nenhum resultado é pressuposto no desenho da busca.
+- Candidatos examinados: 94.224.
+- Candidatos sintáticos aceitos: 378.
+- Aplicações distintas induzidas nos geradores: 6.
+- Aplicações distintas com alguma imagem meridiana não singleton: 0.
+- Candidatos aceitos distribuídos pelo número de conjugadores não vazios: 6 com zero; 108 com um; 216 com dois; 48 com três.
+
+As seis aplicações distintas são exatamente as seis permutações assinadas já identificadas na Etapa 414. Embora 48 descrições aceitas tenham os três conjugadores não vazios, nenhuma produz uma imagem meridiana reduzida não singleton. Portanto, dentro do orçamento total três e do critério de relatores declarado, não aparece uma nova aplicação genuinamente conjugada.
 
 ## Limites lógicos
 
@@ -40,6 +46,7 @@ Mesmo uma nova aplicação algébrica exigiria verificar que é automorfismo (in
 - Script: `scripts/borromean_stage419_simultaneous_conjugators_total_length_three.py`.
 - Certificado: `certificados/borromean_stage419_simultaneous_conjugators_total_length_three.json`.
 - Workflow: `.github/workflows/borromean-stage419.yml`.
-- A execução da CI e o SHA do certificado serão registrados após a conclusão do workflow.
+- CI: [49524091323](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49524091323), `success` (job `verify-stage419`; busca exata e publicação aprovadas).
+- Certificado publicado pelo workflow: commit [`ade03a33913f6555f100b34f3ec51a0620f18817`](https://github.com/Gabihenri/teoria-dos-nos/commit/ade03a33913f6555f100b34f3ec51a0620f18817).
 
-**Classificação:** enumeração exata finita de todas as triplas de conjugadores livres reduzidos com comprimento total até três; não é classificação geral de automorfismos.
+**Classificação:** enumeração exata finita de 94.224 candidatos; 378 descrições aceitas, seis aplicações distintas e nenhuma imagem meridiana genuinamente conjugada. Resultado limitado ao orçamento total três e ao critério de relatores; não é classificação geral de automorfismos.

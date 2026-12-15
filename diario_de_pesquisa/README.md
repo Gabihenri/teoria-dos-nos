@@ -403,3 +403,6 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 
 
 - [Etapa 204 — Peso oito: preparação combinatória e auditoria de execução — 14/12/2026](etapa-204-peso-oito-preparacao-combinatoria-auditoria-2026-12-14.md) — parâmetros exatos do completamento de Magnus em peso oito; sem alegação de posto ou classificação integral.
+
+
+- [Etapa 205 — Completamento exato em peso oito e classificação de G₈/G₉ — 14/12/2026](etapa-205-completamento-peso-oito-classificacao-g8-g9-borromeanos-2026-12-14.md) — completamento bilateral exato e certificado integral de Smith em peso oito.

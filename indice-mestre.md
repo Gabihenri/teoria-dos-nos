@@ -355,3 +355,6 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 
 
 - [Etapa 204 — Peso oito: preparação combinatória e auditoria de execução](diario_de_pesquisa/etapa-204-peso-oito-preparacao-combinatoria-auditoria-2026-12-14.md) — dimensão de Lie 810, 6015 multiplicadores e 3280 coordenadas inferiores; classificação ainda em aberto.
+
+
+- [Etapa 205 — Completamento exato em peso oito e classificação de G₈/G₉](diario_de_pesquisa/etapa-205-completamento-peso-oito-classificacao-g8-g9-borromeanos-2026-12-14.md) — posto racional 429 para as relações de Lie, 648 levantamentos e forma de Smith unitária; G₈/G₉ ≅ Z³⁸¹.

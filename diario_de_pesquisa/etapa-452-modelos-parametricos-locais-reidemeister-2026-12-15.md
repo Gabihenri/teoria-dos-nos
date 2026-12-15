@@ -97,8 +97,8 @@ O certificado é uma auditoria algébrica das fórmulas e dos eventos descritos.
 
 ## 5. Resultado da execução
 
-- CI aprovada: [GitHub Actions run 49537580560](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49537580560), job `verify-stage452` (ID `152517865400`).
-- As nove checagens do certificado passaram: três para RI, três para RII e três para RIII.
+- CI aprovada após reforço do verificador: [GitHub Actions run 49537823111](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49537823111), job `verify-stage452` (ID `152518715575`).
+- As nove checagens do certificado passaram: fatorizações e transversalidade de RI; equações de interseção e determinantes opostos de RII; coordenadas de cruzamento e reversão da ordem em RIII. As identidades polinomiais são verificadas com aritmética exata de coeficientes inteiros, sem CAS externo.
 - O certificado registra as fórmulas, localizações dos cruzamentos e limites do alcance lógico.
 
 ## 6. Limites e próxima lacuna

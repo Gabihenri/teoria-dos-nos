@@ -1,5 +1,7 @@
 # Diário de pesquisa
 
+- [Etapa 458 — S-equivalência e independência da matriz de Seifert — 15/12/2026](etapa-458-s-equivalencia-matriz-seifert-2026-12-15.md) — prova determinantal por ampliações e congruências.
+
 - [Etapa 457 — matriz de Seifert e cálculo de Fox para o trevo — 15/12/2026](etapa-457-matriz-seifert-trevo-fox-2026-12-15.md) — determinante de Seifert, forma simétrica e comparação por Fox.
 
 - [Etapa 456 — invariância do ideal de Alexander por cálculo de Fox e Tietze — 15/12/2026](etapa-456-invariancia-ideal-alexander-tietze-2026-12-15.md) — prova de invariância dos ideais elementares sob transformações de Tietze e aplicação a Reidemeister.

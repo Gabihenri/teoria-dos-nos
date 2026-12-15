@@ -299,6 +299,7 @@ def main():
     print("Chain identity boundary(S_2) = S_1(boundary): PASS on 24 faces")
     print("Edge subdivision orientation: low endpoint minus high endpoint")
     print("Cocycle transport and global extension: NOT COMPUTED")
+    return groups, root_of, strand_roots, edge_map, subdivision_2, U_mu, U_lambda
 
 
 if __name__ == "__main__":

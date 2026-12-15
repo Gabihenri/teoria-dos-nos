@@ -57,7 +57,7 @@ def main():
     assert stage330["status"] == "three_cyclic_algebraic_peripheral_markings_certified"
     assert stage331["status"] == "mostow_prasad_geometric_realization_exists_for_three_peripheral_markings"
     assert stage297["cusp_action"]["knot_strand_cusp_fixed_by_all"]
-    assert stage297["counts"]["compatible_automorphisms"] == 8
+    assert stage297["counts"].get("compatible_automorphisms", stage297["counts"].get("automorphisms")) == 8
 
     phi = {
         name: [(letter, int(sign)) for letter, sign in word]

@@ -244,3 +244,35 @@ A API de leitura disponível não oferece ação de cancelamento de execução. 
 **Decisão:** manter o congelamento de novos shards. Os dados independentes de shard 0 e shard 1 já mostram o mesmo melhor perfil limitado `(66, 7, 5, 14)` e zero melhoria estrita nas 16 raízes auditadas; isso representa apenas 16 das 469 raízes (aproximadamente 3,41%), não permite extrapolação para as demais nem prova ótimo global. A próxima ação científica é obter e comparar os certificados primários, e a próxima ação operacional é resolver a falta de logs/execuções sem estado atualizado antes de submeter mais carga.
 
 A branch `main` permanece em `e2aa89dafa53bcb55e5d94ffefb1287ce5b5b1ea`.
+
+
+## 15. Diagnóstico comparativo do custo de execução — 16:20 UTC
+
+Foi feita inspeção estática, lado a lado, do núcleo de perfil do piloto primário e do verificador independente Stage488.
+
+### Diferença concreta encontrada
+
+O piloto primário chama `profile_best` em `scripts/borromean_stage480_one_step_braid_rewrites.py`. Para cada rotação cíclica inédita, ele:
+
+1. calcula o perfil por `run_profile`;
+2. converte o polinômio esparso inteiro para uma expressão SymPy;
+3. executa `sp.expand(sparse_to_sympy(polynomial) - sparse_to_sympy(base_polynomial))`;
+4. compara o resultado simbólico com zero.
+
+O verificador independente Stage488, por sua vez, implementa sua própria DP com dicionários esparsos `dict[int, int]` e compara diretamente `polynomial == base_polynomial`. Essa igualdade é exata no anel de Laurent com coeficientes inteiros, desde que os dicionários estejam normalizados sem coeficientes zero — condição mantida pelas rotinas `add`/acumulação e filtragem de estados.
+
+Portanto, há uma explicação técnica plausível e localizada para a diferença de tempo: o piloto primário realiza conversão e expansão simbólica SymPy em cada uma das mais de cem mil rotações, enquanto o verificador compara representações esparsas canônicas diretamente. **Isso identifica um provável gargalo no código, mas não prova que seja a única causa da demora observada**, pois os logs de execução ainda não estão acessíveis.
+
+### Correção proposta, ainda não aplicada
+
+Substituir a verificação simbólica repetida por igualdade exata dos dicionários esparsos normalizados, preservando a DP original e a condição matemática:
+
+`assert polynomial == base_polynomial`
+
+Antes de substituir no pipeline oficial, a mudança deve passar por teste diferencial: comparar o resultado antigo (SymPy expandido) e o novo (dicionário exato) em uma bateria determinística de palavras, incluindo as palavras-base, todas as rotações do testemunho e amostras com sinais mistos. A comparação deve ser bit a bit no mapa expoente-coeficiente.
+
+### Decisão operacional
+
+Não alterei o script enquanto as duas execuções primárias estão ativas; isso evita introduzir uma terceira variante no meio da medição e disparar execuções concorrentes. Não iniciei novos shards.
+
+A próxima revisão deve aplicar a otimização em commit isolado, com teste diferencial e medição de tempo/memória, depois que as execuções atuais terminarem ou forem formalmente encerradas. A conclusão matemática continua limitada aos shards auditados.

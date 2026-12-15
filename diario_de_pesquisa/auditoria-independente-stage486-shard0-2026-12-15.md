@@ -158,3 +158,14 @@ O resultado zero-melhoria do Stage486 shard 0 está agora **reproduzido integral
 A conclusão permanece limitada a quatro fios, oito raízes selecionadas entre os 469 representantes da bola shortlex de comprimento 4, profundidade BFS 2, teto intermediário 8 e movimentos da apresentação padrão de Artin. Não inclui conjugação geral nem movimentos de Markov.
 
 **Decisão:** aceitar Stage486 shard 0 como reproduzido independentemente. Antes de lançar os outros 63 shards, corrigir os nomes/contadores numa nova revisão e executar um piloto de custo instrumentado com tempo e memória de pico. Não alterar o artefato original nem a branch `main`.
+
+
+## 9. Revisão do verificador executável e CI
+
+Na revisão do script autônomo versionado, foi identificado um detalhe semântico: a primeira versão usava comprimento da palavra e deslocamento cíclico como componentes de desempate dentro da comparação que detectava melhoria. Isso poderia confundir uma troca de representante com melhoria do objetivo matemático.
+
+Correção aplicada no commit `ffb876a94639a9607523b614338d026989d24473`: melhoria estrita agora compara exclusivamente o vetor de quatro componentes do perfil. Comprimento, conjugador e deslocamento são usados somente para desempate determinístico quando os perfis coincidem.
+
+Uma execução inicial da CI, run [49581502779](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49581502779), iniciou antes dessa correção e ainda aparecia em execução na última consulta. Uma nova execução foi criada para o commit corrigido, run [49582020030](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49582020030), mas está **pending** devido à concorrência configurada com `cancel-in-progress: false`. Portanto, a CI do verificador corrigido ainda não foi aprovada.
+
+A conclusão matemática registrada nas seções anteriores deriva da execução independente já realizada durante a auditoria. A execução CI é a reprodução automatizada e versionada desse procedimento; ela permanece pendente e não deve ser reportada como concluída até seu término.

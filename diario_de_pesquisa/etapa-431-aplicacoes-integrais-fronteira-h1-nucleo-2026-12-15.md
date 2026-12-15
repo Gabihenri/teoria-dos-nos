@@ -22,7 +22,7 @@ A base integral algorítmica do alvo (H_1(M;\mathbb Z)\cong\mathbb Z^3) obtida p
 | 2 | 72/216/144 | 145 | 143 | ((1,0,0)) |
 | 3 | 12/36/24 | 25 | 23 | ((0,0,1)) |
 
-Os três geradores de imagem são primitivos em (mathbb Z^3). O certificado conserva, para cada gerador fundamental da fonte, seu multiplicador inteiro em relação ao gerador de imagem. Assim, as aplicações estão especificadas em apresentações integrais completas, e não apenas por posto ou por redução modular. Todas as relações de faces da fonte são enviadas exatamente a zero.
+Os três geradores de imagem são primitivos em (mathbb Z^3). O certificado conserva, para cada gerador fundamental da fonte, seu multiplicador inteiro em relação ao gerador de imagem, além das formas de Smith integrais das fontes. Assim, as aplicações estão especificadas em apresentações integrais completas, e não apenas por posto ou por redução modular. Todas as relações de faces da fonte são enviadas exatamente a zero.
 
 ## Interpretação e cautelas
 

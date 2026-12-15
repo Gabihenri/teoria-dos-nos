@@ -39,22 +39,13 @@ def words_ball(radius=2):
 def conjugated_images(signs, conjugators):
     # m1 -> w1 m2^s1 w1^-1; m2 -> w2 m3^s2 w2^-1; m3 -> w3 m1^s3 w3^-1
     return {i:mul(conjugators[i-1],((i%3+1)*signs[i-1],),inv(conjugators[i-1])) for i in (1,2,3)}
-def inverse_map(images):
+def inverse_map(signs, conjugators, images):
     # If phi(x_i)=w_i x_j^e w_i^-1, then phi^-1(x_j)=phi(w_i)^-1 x_i^e phi(w_i).
     result={}
     for i in (1,2,3):
-        image=images[i]
-        j=abs(image[len(image)//2]) if False else None
-        # Recover the central signed letter by stripping the known conjugator
-        # is unnecessary: search map images are stored in this exact shape.
-        # The unique letter with nonzero exponent sum identifies j and e.
-        sums=[sum(1 if x==k else -1 if x==-k else 0 for x in image) for k in (1,2,3)]
-        j=next(k for k,v in enumerate(sums,1) if v)
-        e=sums[j-1]
-        # image = w x_j^e w^-1; derive w as the prefix before x_j^e
-        pos=next(p for p,x in enumerate(image) if abs(x)==j)
-        w=image[:pos]
-        phi_w=sub(w,images)
+        j=i%3+1
+        e=signs[i-1]
+        phi_w=sub(conjugators[i-1],images)
         result[j]=mul(inv(phi_w),(i*e,),phi_w)
     return result
 def relator_bijection(images, relators):
@@ -84,7 +75,7 @@ def main():
             images=conjugated_images(signs,ws)
             ok,match=relator_bijection(images,rels)
             if ok:
-                inv_images=inverse_map(images)
+                inv_images=inverse_map(signs,ws,images)
                 inv_ok,inv_match=relator_bijection(inv_images,rels)
                 if inv_ok:
                     forward_pass.append({"signs":signs,"conjugators":[list(w) for w in ws],

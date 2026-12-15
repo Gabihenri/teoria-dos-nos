@@ -658,3 +658,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa 345 — Comparação limitada por cobordismos torcidos — 15/12/2026](etapa-345-comparacao-limitada-cobordismos-torcidos-2026-12-15.md) — comparação finita de cociclos certificados com cobordismos torcidos explícitos.
 
 - [Etapa 346 — Certificados explícitos da ação nos relatores de Schreier — 15/12/2026](etapa-346-certificados-acao-relatores-schreier-2026-12-15.md) — certificados de preservação da apresentação de Reidemeister–Schreier.
+
+- [Etapa 347 — Cohomologia integral da abelianização de K — 15/12/2026](etapa-347-cohomologia-integral-abelianizacao-k-2026-12-15.md) — formas de Smith e redução ao subgrupo comutador.

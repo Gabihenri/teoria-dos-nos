@@ -20,6 +20,10 @@ A conectividade é certificada pelo 1-esqueleto; as contagens e a atribuição d
 
 Combinando este resultado com a certificação independente da Etapa 422 de que os três links ideais são toros orientáveis, a fronteira do núcleo compacto decompõe-se topologicamente nos três toros cuspídeos esperados.
 
+## Estado de execução
+
+O verificador e o workflow foram publicados, mas a API de Actions ainda não retornou uma execução associada aos commits desta etapa. A tentativa de executar localmente também não pôde ser concluída porque o ambiente não conseguiu resolver o host GitHub para clonar o repositório. Assim, os números por componente descritos na seção de resultado são **saídas esperadas codificadas como asserções do verificador**, e ainda não resultados computacionais observados. A etapa permanece pendente de execução; não se declara CI aprovada.
+
 ## Limites
 
 Esta etapa ainda não:

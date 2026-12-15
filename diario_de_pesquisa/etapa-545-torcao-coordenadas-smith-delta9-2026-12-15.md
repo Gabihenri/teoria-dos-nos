@@ -69,10 +69,10 @@ e_1=(0,1,-1,-1),\qquad e_2=(0,1,-1,-2).
 \]
 Aplicando as coordenadas de Smith:
 \[
-(\tau(e_1),\nu(e_1))=(0,-1),
+(\tau(e_1),\nu(e_1))=(0,1),
 \]
 \[
-(\tau(e_2),\nu(e_2))=(2,1).
+(\tau(e_2),\nu(e_2))=(2,-1).
 \]
 
 A coordenada livre difere apenas por sinal, como esperado para o mesmo \(|p|\). Contudo, a coordenada torsional é diferente.
@@ -85,10 +85,10 @@ As etapas 538 e 542 identificaram, no regime hiperbólico considerado, a ação 
 \]
 As órbitas dos dois exemplos são:
 \[
-\mathcal O_1=\{(0,-1),(0,1)\},
+\mathcal O_1=\{(0,1),(0,-1)\},
 \]
 \[
-\mathcal O_2=\{(2,1),(1,-1)\}.
+\mathcal O_2=\{(2,-1),(1,1)\}.
 \]
 Elas são disjuntas. Logo, dentro do quadro de equivalência de extensões centrais estabelecido nas etapas anteriores, essas classes não são equivalentes por tais ações.
 
@@ -121,7 +121,7 @@ Para \(\Delta=9\), a componente torsional da classe cirúrgica é:
 \[
 \tau(e_{p/q})=1+sq\pmod3.
 \]
-Os pares primitivos \((3,-1)\) e \((3,2)\) produzem, respectivamente, as coordenadas \((0,-1)\) e \((2,1)\) em \(C_3\oplus\mathbb Z\). Suas órbitas por sinal são disjuntas.
+Os pares primitivos \((3,-1)\) e \((3,2)\) produzem, respectivamente, as coordenadas \((0,1)\) e \((2,-1)\) em \(C_3\oplus\mathbb Z\). Suas órbitas por sinal são disjuntas.
 
 A etapa estabelece uma obstrução cohomológica concreta à equivalência das extensões, e indica que \((\Delta,|p|)\) não contém toda a informação da classe central.
 

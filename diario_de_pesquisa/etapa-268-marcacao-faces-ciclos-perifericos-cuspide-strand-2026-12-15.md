@@ -61,10 +61,7 @@ Cada um dos oito rótulos `Δ_i^j` aparece exatamente três vezes, conforme a fi
 A seta `μ` percorre a lateral esquerda do retângulo de baixo para cima. Com a identificação dos vértices da Etapa 267:
 `P₂,₀ = V₀`, `P₁,₀ = V₄`, `P₀,₀ = V₀`.
 
-Portanto, o caminho orientado é:
-[
-oxed{mu:quad V_0\longrightarrow V_4\longrightarrow V_0.}
-]
+Portanto, o caminho orientado é `μ: V₀ → V₄ → V₀`.
 
 As duas arestas são ocorrências distintas, embora tenham o mesmo par de extremos globais. Em termos de lados dos triângulos do link:
 - o segmento (P_{2,0}P_{1,0}) é o lado 3 de (T_{3,1});
@@ -77,10 +74,7 @@ Na tabela da Etapa 261, esses lados são pareados, respectivamente, com os lados
 A seta `λ` percorre a base do retângulo da esquerda para a direita. As classes dos pontos inferiores são:
 `(P₂,₀, P₂,₁, P₂,₂, P₂,₃, P₂,₄) = (V₀, V₁, V₅, V₃, V₀)`.
 
-Assim:
-[
-oxed{\lambda:quad V_0\longrightarrow V_1\longrightarrow V_5\longrightarrow V_3\longrightarrow V_0.}
-]
+Assim, o caminho orientado é `λ: V₀ → V₁ → V₅ → V₃ → V₀`.
 
 Os quatro segmentos correspondem aos seguintes lados de triângulos:
 - (P_{2,0}P_{2,1}): lado 2 de (T_{3,1});

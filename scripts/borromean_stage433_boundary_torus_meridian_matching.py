@@ -119,7 +119,7 @@ def main():
 
     boundary=[]
     for row in c431["components"]:
-        v=sp.Matrix(row["map_checks"]["image_lattice_basis"])
+        v=sp.Matrix(row["image_generator"])
         coords=inv*v
         assert all(x.q==1 for x in coords)
         coords=[int(x) for x in coords]

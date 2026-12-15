@@ -1,0 +1,68 @@
+{
+  "stage": 582,
+  "status": "bounded_conjugated_maps_filtered_by_explicit_S4_quotients",
+  "inputs": [
+    "certificados/borromean_stage329_explicit_wirtinger_isomorphism.json",
+    "certificados/borromean_stage581_s4_finite_quotient_obstruction.json"
+  ],
+  "candidate_family": "m_i -> w_i*m_(i+1)^epsilon_i*w_i^-1",
+  "search": {
+    "sign_patterns": [[1,-1,-1],[-1,1,-1],[-1,-1,1]],
+    "generator_conjugator_radius": 2,
+    "reduced_conjugators_per_generator": 37,
+    "candidate_maps_per_sign_pattern": 50653,
+    "total_candidate_maps": 151959,
+    "quotient": "S4",
+    "representations_used": 3,
+    "one_valid_nonabelian_representation_per_sign_pattern": true,
+    "criterion": "A candidate is rejected if any defining relator has nonidentity image under the selected representation. Such a candidate cannot descend to the presented group."
+  },
+  "summary": {
+    "candidate_maps_tested": 151959,
+    "candidates_rejected": 132799,
+    "candidates_not_separated_by_selected_representations": 19160,
+    "full_S4_representation_family_tested_for_survivors": false,
+    "descent_proved_for_survivors": false
+  },
+  "per_sign_pattern": [
+    {
+      "signs": [1,-1,-1],
+      "candidate_maps_tested": 50653,
+      "candidates_rejected_by_at_least_one_relator": 44247,
+      "candidates_not_separated_by_selected_representation": 6406,
+      "rejections_by_relator_nonexclusive": {"R1":38113,"R2":25079,"R3":37974},
+      "survivor_count": 6406
+    },
+    {
+      "signs": [-1,1,-1],
+      "candidate_maps_tested": 50653,
+      "candidates_rejected_by_at_least_one_relator": 44305,
+      "candidates_not_separated_by_selected_representation": 6348,
+      "rejections_by_relator_nonexclusive": {"R1":37939,"R2":25369,"R3":37939},
+      "survivor_count": 6348
+    },
+    {
+      "signs": [-1,-1,1],
+      "candidate_maps_tested": 50653,
+      "candidates_rejected_by_at_least_one_relator": 44247,
+      "candidates_not_separated_by_selected_representation": 6406,
+      "rejections_by_relator_nonexclusive": {"R1":37974,"R2":25079,"R3":38113},
+      "survivor_count": 6406
+    }
+  ],
+  "reproducibility": {
+    "verifier": "scripts/borromean_stage582_s4_conjugated_candidate_filter.py",
+    "full_output_artifact": "borromean-stage582-s4-conjugated-filter",
+    "full_output_json_sha256": "b125779eaaebf758881974df87160bf6ad3e8e1f6dee945f04b9119afc9675a8",
+    "artifact_zip_sha256": "275c81a91666b08a268592f469c786d9157e1e470e385393d93bd0ce5aed4ebe",
+    "note": "The verifier deterministically reproduces the complete survivor triples; the CI artifact retains the full 19,160-element list."
+  },
+  "limitations": [
+    "Only one explicit valid S4 representation is used for each sign pattern; survivors may be separated by another S4 representation.",
+    "Survival means only that this necessary finite-quotient test did not reject the candidate.",
+    "No proof of free-group automorphism, endomorphism, or automorphism is inferred for survivors.",
+    "No inverse-map or peripheral-pair transport test is performed.",
+    "Generator conjugators are restricted to reduced length at most two."
+  ],
+  "next": "Apply the remaining valid S4 representations to the survivor set; only candidates surviving the complete S4 family should proceed to stronger quotient and van Kampen tests."
+}

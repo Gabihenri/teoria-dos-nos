@@ -672,3 +672,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa 352 — Quocientes equivariantes em A5 e cohomologia torcida — 15/12/2026](etapa-352-quocientes-A5-e-cohomologia-torcida-2026-12-15.md) — enumeração de representações e cálculo de H1 no quociente A5.
 
 - [Etapa 353 — Tentativa explícita de levantamento do cociclo de A5 — 15/12/2026](etapa-353-tentativa-levantamento-cociclo-A5-2026-12-15.md) — teste de preimagens em K e da norma torcida.
+
+- [Etapa 354 — Busca ampliada de Van Kampen para a norma do levantamento de A5 — 15/12/2026](etapa-354-busca-ampliada-van-kampen-norma-A5-2026-12-15.md) — ampliação do raio de conjugadores e busca até três fatores.

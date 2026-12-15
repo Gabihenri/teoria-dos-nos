@@ -82,7 +82,9 @@ def main():
  assert (len(gens),len(keys))==(852,1080)
  intersection=ranks["Wirtinger"]+ranks["candidate_inverses"]-ranks["combined"]
  # Find explicit complements: independent W columns, then C columns extending their span, and vice versa.
- wbase=independent_columns(WA); cbase=independent_columns(CA)
+ wbase=independent_columns(WA)
+ cbase_positions=independent_columns(CA)
+ cbase=[Cidx[p] for p in cbase_positions]
  wplusc_positions=independent_columns([[row[j] for j in wbase+Cidx] for row in A])
  cplusw_positions=independent_columns([[row[j] for j in cbase+Widx] for row in A])
  wplusc_actual=[(wbase+Cidx)[p] for p in wplusc_positions]

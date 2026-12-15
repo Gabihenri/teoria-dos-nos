@@ -119,6 +119,7 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa 154 — Verificação simbólica de eta para 4₁, 5₂ e 6₁ — 14/12/2026](etapa-154-verificacao-simbolica-eta-4_1-5_2-6_1-2026-12-14.md) — comparação coeficiente a coeficiente: 6₁ coincide, enquanto 4₁ e o primeiro modelo de 5₂ divergem; tese de Framba identificada, PDF ainda não auditado.
 - [Etapa 155 — Auditoria de Framba e limites da confirmação independente — 14/12/2026](etapa-155-auditoria-framba-e-limites-da-confirmacao-independente-2026-12-14.md) — identifica os limites do PDF da dissertação de 2022 e distingue o eta de Sakuma do butterfly polynomial no artigo de 2025.
 - [Etapa 156 — Algoritmo diagramático de Sakuma e limites da reconstrução — 14/12/2026](etapa-156-algoritmo-diagramatico-sakuma-e-limites-da-reconstrucao-2026-12-14.md) — audita os seis passos, reproduz o Exemplo 2.2 e corrige as ocorrências q/p da Figura 3.2 e do apêndice.
+- [Etapa 157 — Reconstrução do quociente de I₁(2;1) e dados diagramáticos — 14/12/2026](etapa-157-reconstrucao-do-quociente-de-I1-2-1-e-dados-diagramaticos-2026-12-14.md) — distingue o diagrama do par da curva θ quociente e identifica os dados ainda necessários para o cálculo direto.
 - [Estabilidade local C1 de arcos próprios — 14/12/2026](estabilidade-C1-arcos-2026-12-14.md)
 - [Raio geométrico explícito de estabilidade — 14/12/2026](raio-geometrico-estabilidade-2026-12-14.md)
 - [Auditoria: reach, thickness e estabilidade de arcos — 14/12/2026](auditoria-reach-thickness-arcos-2026-12-14.md)

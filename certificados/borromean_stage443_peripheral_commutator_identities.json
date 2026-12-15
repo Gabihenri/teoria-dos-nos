@@ -1,0 +1,5 @@
+{
+  "stage": 443,
+  "status": "execution_pending",
+  "verifier": "scripts/borromean_stage443_peripheral_commutator_identities.py"
+}

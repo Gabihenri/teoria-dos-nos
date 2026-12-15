@@ -79,6 +79,7 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa 114 — CobComplex: resoluções dos cruzamentos e ordenação dos extremos — 14/12/2026](etapa-114-cobcomplex-resolucoes-cruzamentos-extremos-2026-12-14.md) — auditoria da construção do complexo de Bar-Natan e dos pareamentos de suas resoluções.
 - [Etapa 115 — Pareamentos finais das resoluções de T41 e Tb — 14/12/2026](etapa-115-pareamentos-finais-resolucoes-t41-tb-2026-12-14.md) — enumeração combinatória independente dos pareamentos nos quatro extremos.
 - [Etapa 116 — Auditoria das orientações na fronteira de T41 e Tb — 14/12/2026](etapa-116-orientacoes-fronteira-atlas-t41-tb-2026-12-14.md) — propagação verificada das setas nos quatro extremos.
+- [Etapa 117 — Auditoria dos sinais dos cruzamentos nas palavras do atlas — 14/12/2026](etapa-117-auditoria-sinais-cruzamentos-palavras-atlas-2026-12-14.md) — ledger de sinais dos cruzamentos e limites da comparação.
 - [Estabilidade local C1 de arcos próprios — 14/12/2026](estabilidade-C1-arcos-2026-12-14.md)
 - [Raio geométrico explícito de estabilidade — 14/12/2026](raio-geometrico-estabilidade-2026-12-14.md)
 - [Auditoria: reach, thickness e estabilidade de arcos — 14/12/2026](auditoria-reach-thickness-arcos-2026-12-14.md)

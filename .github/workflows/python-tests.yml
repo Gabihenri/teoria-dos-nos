@@ -31,9 +31,12 @@ jobs:
         run: |
           python -m unittest discover -s codigo/finura_multicurvas -v
           python -m unittest discover -s codigo/khtpp_morse -v
+      - name: Install exact algebra dependency
+        run: python -m pip install sympy
       - name: Verify Borromean semisimplicial model and global extension system
         run: |
           python scripts/borromean_semisimplicial_core.py
           python scripts/borromean_strand_cusp_edge_orbits.py
           python scripts/borromean_strand_cusp_subdivision_map.py
           python scripts/borromean_global_extension_system.py
+          python scripts/borromean_solve_global_extension.py

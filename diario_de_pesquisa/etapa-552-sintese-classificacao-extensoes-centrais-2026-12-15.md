@@ -136,4 +136,4 @@ Etapa 553: estudar a inclinação primitiva excepcional (Delta=0), determinar a 
 
 ## Homologação
 
-Pendente de execução da CI da Etapa 552.
+CI aprovada: execução `49621656899`, job `verify` concluído com `success`.

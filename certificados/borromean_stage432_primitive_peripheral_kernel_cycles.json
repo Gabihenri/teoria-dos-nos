@@ -1,0 +1,17 @@
+{
+  "stage": 432,
+  "status": "verifier_published_execution_pending",
+  "verifier": "scripts/borromean_stage432_primitive_peripheral_kernel_cycles.py",
+  "source_stage431_workflow_run": 49528293731,
+  "method": "For each primitive map row k on Z^n, construct a unimodular U with kU=(1,0,...,0). Transport the face-relation lattice into the last n-1 coordinates, compute its exact Smith form, and lift a primitive generator of the rank-one quotient kernel to an explicit boundary edge cycle.",
+  "claims_pending_execution": [
+    "All three integer map rows are primitive.",
+    "The relation lattice in each integer kernel is saturated and has corank one.",
+    "The output edge chains are cycles and represent primitive generators of the H1-map kernels."
+  ],
+  "limitations": [
+    "Kernel cycles are not yet identified with preferred longitudes.",
+    "No geometric cusp labeling, meridian marking, or zero-linking normalization is asserted."
+  ],
+  "workflow_run": "not_observed"
+}

@@ -6,7 +6,7 @@ Avançar na comparação entre o link combinatório reconstruído na Etapa 239 e
 
 ## 2. Construção e contagens
 
-A partir dos 24 triângulos (t,v) e dos 36 lados emparelhados, cada lado do link foi registrado como uma aresta entre duas classes de arestas ideais. A contagem de incidências fornece as graus dos oito vértices no grafo 1-esquelético do link:
+A partir dos 24 triângulos (t,v) e dos 36 lados emparelhados, cada lado do link foi registrado como uma aresta entre duas classes de arestas ideais. A contagem de incidências fornece os graus dos oito vértices no grafo 1-esquelético do link:
 
 | Classe | Valência |
 |---:|---:|

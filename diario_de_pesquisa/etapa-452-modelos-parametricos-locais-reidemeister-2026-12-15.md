@@ -95,7 +95,13 @@ O verificador da Etapa 452 registra nove checagens: equações do ponto duplo e 
 
 O certificado é uma auditoria algébrica das fórmulas e dos eventos descritos. Não é um verificador formal de toda a prova topológica.
 
-## 5. Limites e próxima lacuna
+## 5. Resultado da execução
+
+- CI aprovada: [GitHub Actions run 49537580560](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49537580560), job `verify-stage452` (ID `152517865400`).
+- As nove checagens do certificado passaram: três para RI, três para RII e três para RIII.
+- O certificado registra as fórmulas, localizações dos cruzamentos e limites do alcance lógico.
+
+## 6. Limites e próxima lacuna
 
 Os modelos são locais. Para usá-los em um diagrama arbitrário, ainda é necessário estabelecer uma extensão por colar ou função de corte que preserve a fronteira da região de movimento e deixe o restante do diagrama fixo. Em particular, não se deve confundir a existência de um modelo local com a prova de que toda peça PL pode ser normalizada relativamente à fronteira a esse modelo.
 
@@ -107,4 +113,4 @@ A prova suave via genericidade e a prova PL via movimentos triangulares continua
 - Certificado: `certificados/borromean_stage452_local_reidemeister_models.json`
 - Workflow: `.github/workflows/borromean-stage452.yml`
 
-**Status inicial:** aguardando CI.
+**Status:** verificado.

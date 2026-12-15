@@ -1,0 +1,22 @@
+name: Borromean Stage 442 Explicit Van Kampen Certificate
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage442_explicit_van_kampen_normal_closure.py"
+      - "certificados/borromean_stage329_explicit_wirtinger_isomorphism.json"
+      - ".github/workflows/borromean-stage442.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify-stage442:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify explicit two-cell normal-closure factorization
+        run: python scripts/borromean_stage442_explicit_van_kampen_normal_closure.py

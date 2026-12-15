@@ -741,3 +741,18 @@ O resultado não minimiza sobre todas as posições possíveis da estabilizaçã
 
 - Script: `scripts/borromean_stage493_five_strand_catalan_saturation.py`
 - Certificado: `certificados/borromean_stage493_five_strand_catalan_saturation.json`
+
+
+### Correção/expansão do teste de estabilização: cortes cíclicos
+
+O primeiro cálculo olhou apenas a grafia escrita (\beta\sigma_4), cuja camada final contém 28 estados. Isso não basta para avaliar a medida definida como máximo sobre cortes cíclicos. Foram então avaliados os 17 cortes cíclicos da palavra estabilizada.
+
+Os picos por índice de corte (0 a 16) são:
+[
+28,28,28,37,41,42,42,42,42,42,41,37,37,28,28,28,28.
+]
+Histograma: pico 28 em 7 cortes, 37 em 3, 41 em 2 e 42 em 5. Portanto, o máximo sobre os cortes cíclicos da estabilização positiva é **42**, saturando o espaço Catalan de cinco fios.
+
+Essa observação corrige a leitura preliminar: a grafia não rotacionada termina com 28 estados, mas a estatística de máximo cíclico alcança 42. É precisamente por isso que a comparação deve usar o mesmo funcional (máximo sobre cortes), e não somente a camada final de uma grafia escolhida.
+
+O teste ainda é específico à estabilização positiva (\beta\sigma_4); a estabilização negativa e a auditoria Laurent completa dos cinco fios permanecem pendentes.

@@ -71,4 +71,4 @@ para o subgrupo elíptico maximal característico até conjugação. Em seguida,
 
 ## Homologação
 
-Aguardar CI.
+CI aprovada nas execuções `49614782077` e `49614772655`; job `verify` concluído com `success`.

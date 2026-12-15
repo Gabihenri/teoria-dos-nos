@@ -47,6 +47,12 @@ def images_for(signs,ws):
     return {i:conjugate(ws[i-1],((i%3+1)*signs[i-1],))
             for i in (1,2,3)}
 
+def exponent_sums(word):
+    out=[0,0,0]
+    for letter in word:
+        out[abs(letter)-1] += 1 if letter>0 else -1
+    return tuple(out)
+
 def fox_eval(word,character):
     """Return (D_1(w),D_2(w),D_3(w)) evaluated at a F_5 character."""
     prefix=1
@@ -98,12 +104,19 @@ def main():
         rows=[fox_eval(r,character) for r in rels]
         basis,pivots=rref_basis(rows)
         if len(basis)==2:
+            boundary=[(v-1)%P for v in character]
+            assert any(boundary)
+            assert all(sum(rows[i][j]*boundary[j] for j in range(3))%P==0
+                       for i in range(3))
             chars.append({"character":list(character),
                           "fox_matrix": [list(x) for x in rows],
-                          "basis":basis,"pivots":pivots})
+                          "basis":basis,"pivots":pivots,
+                          "augmentation_boundary":boundary,
+                          "row_space_equals_augmentation_kernel":True})
         if len(chars)==4: break
     assert len(chars)==4, "Could not find four rank-two characters over F_5"
 
+    assert all(exponent_sums(r)==(0,0,0) for r in rels)
     gen_ball=words_ball(2)
     sign_cases=((1,-1,-1),(-1,1,-1),(-1,-1,1))
     tested=0
@@ -119,6 +132,7 @@ def main():
             counts["maps_tested"]+=1
             images=images_for(signs,ws)
             substituted=[sub(r,images) for r in rels]
+            assert all(exponent_sums(w)==(0,0,0) for w in substituted)
             failure=None
             for ci,item in enumerate(chars):
                 for ri,w in enumerate(substituted):
@@ -153,8 +167,11 @@ def main():
         "fox_convention":"D_i(x_j)=delta_ij; D_i(x_j^-1)=-delta_ij*x_j^-1; D_i(uv)=D_i(u)+u*D_i(v)",
         "necessary_condition":"If phi(R_k) lies in the normal closure of R1,R2,R3, then its evaluated Fox derivative row lies in the row span of the evaluated presentation Fox matrix at every abelian character.",
         "characters":[{"values":x["character"],"fox_matrix":x["fox_matrix"],
-                       "row_space_basis":x["basis"],"pivot_columns":x["pivots"]}
+                       "row_space_basis":x["basis"],"pivot_columns":x["pivots"],
+                       "augmentation_boundary":x["augmentation_boundary"],
+                       "row_space_equals_augmentation_kernel":x["row_space_equals_augmentation_kernel"]}
                       for x in chars],
+        "vacuity_diagnosis":"Every presentation relator has zero exponent-sum vector, and conjugating a signed generator image does not change its abelianization. Thus every substituted relator also has zero exponent-sum vector. Fox's fundamental identity places its specialized derivative row in the kernel of the augmentation boundary (rho(m1)-1,rho(m2)-1,rho(m3)-1). At each selected character the presentation Fox row space has dimension two and equals this same kernel. Therefore this finite-character row-space test is forced to pass for every candidate in the searched class; it cannot prune them."
         "character_count":len(chars),
         "candidate_form":"m_i -> w_i*m_(i+1)^epsilon_i*w_i^-1",
         "generator_conjugator_radius":2,
@@ -168,13 +185,19 @@ def main():
         "automorphism_group_classified":False},
       "per_sign_pattern":per_sign,
       "sample_obstructions":witnesses,
+      "diagnosis_checks":{
+        "presentation_relators_have_zero_exponent_sums":True,
+        "all_substituted_relators_have_zero_exponent_sums_for_every_tested_map":True,
+        "all_four_character_row_spaces_equal_augmentation_kernels":True,
+        "finite_character_test_is_vacuous_for_this_candidate_class":True
+      },
       "limitations":[
         "The Fox row-space test at finitely many characters is necessary, not sufficient, for membership in the full normal closure.",
         "Passing all four specializations does not prove that a candidate descends to the presented group.",
         "The search covers only the three signed cyclic patterns and generator conjugators of length at most two.",
         "No claim is made about arbitrary automorphisms or ambient homeomorphisms."
       ],
-      "next":"Stage 578 should analyze the Alexander module over the full Laurent polynomial ring, using Fox chain-rule matrices for candidates that survive these finite-character obstructions."
+      "next":"Stage 578 should move to the full Laurent-polynomial Alexander module and identify the additional module relations not captured by the augmentation boundary; finite-character row-space testing is not useful for this candidate class."
     }
     OUT.write_text(json.dumps(payload,indent=2,ensure_ascii=False)+"\n")
     print(json.dumps(payload,indent=2,ensure_ascii=False))

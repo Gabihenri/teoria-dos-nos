@@ -1,0 +1,73 @@
+name: Borromean Stage 583-C Three-Cell Van Kampen Audit
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage583c_three_cell_van_kampen_audit.py"
+      - ".github/workflows/borromean-stage583c-three-cell-van-kampen-audit.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Download Stage 582 full candidate archive
+        uses: actions/download-artifact@v4
+        with:
+          name: borromean-stage582-s4-conjugated-filter
+          run-id: 49638601743
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: stage582_artifact
+      - name: Download complete Stage 583 S4 certificate
+        uses: actions/download-artifact@v4
+        with:
+          name: borromean-stage583-complete-s4-test
+          run-id: 49641941291
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: stage583_artifact
+      - name: Download Stage 583-A Stallings certificate
+        uses: actions/download-artifact@v4
+        with:
+          name: borromean-stage583a-stallings-basis-audit
+          run-id: 49642903414
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: stage583a_artifact
+      - name: Run exact three-cell bounded van Kampen audit
+        run: python scripts/borromean_stage583c_three_cell_van_kampen_audit.py
+      - name: Validate complete Stage 583-C certificate
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          c=json.loads(Path("certificados/borromean_stage583c_three_cell_van_kampen_audit.json").read_text())
+          assert c["stage"]=="583-C"
+          assert c["status"]=="complete_three_cell_bounded_van_kampen_test_no_candidate"
+          s=c["summary"]
+          assert s["complete_S4_survivors"]==684
+          assert s["also_automorphisms_of_F3"]==594
+          assert s["not_automorphisms_of_F3"]==90
+          assert s["relator_images_in_bounded_normal_closure"]=={"R1":213,"R2":213,"R3":213}
+          assert s["candidates_with_all_three_relators_in_bounded_normal_closure"]==0
+          assert c["stage571_methodological_audit"]["forward_candidates_retested"]==151959
+          assert c["stage571_methodological_audit"]["candidates_passing_forward_two_cell_test"]==0
+          assert c["stage571_methodological_audit"]["inverse_map_formula_audit"]["old_formula_is_incorrect"] is True
+          assert [x["complete_S4_survivors"] for x in c["per_sign_pattern"]]==[228,228,228]
+          assert [x["also_automorphisms_of_F3"] for x in c["per_sign_pattern"]]==[198,198,198]
+          assert all(x["candidates_passing_all_three_relator_tests"]==0 for x in c["per_sign_pattern"])
+          print("Stage 583-C: PASS")
+          print(json.dumps(s,indent=2))
+          PY
+      - name: Upload Stage 583-C certificate
+        uses: actions/upload-artifact@v4
+        with:
+          name: borromean-stage583c-three-cell-van-kampen-audit
+          path: certificados/borromean_stage583c_three_cell_van_kampen_audit.json
+          if-no-files-found: error

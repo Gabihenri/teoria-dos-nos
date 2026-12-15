@@ -227,10 +227,16 @@ def main():
                   for label in labels_here}
         start_cell, finish_cell = flag
         start_vertex, finish_vertex = last_vertex(start_cell), last_vertex(finish_cell)
-        local_pair = {
-            label for label, image in images.items()
-            if image in (start_vertex, finish_vertex)
-        }
+        if start_vertex == finish_vertex:
+            return None, start_vertex, finish_vertex
+        edge_cell = next((cell for cell in flag if cell[1] == "s"), None)
+        if edge_cell is not None:
+            local_pair = set(edge_cell[3:5])
+        else:
+            local_pair = {
+                label for label, image in images.items()
+                if image in (start_vertex, finish_vertex)
+            }
         assert len(local_pair) == 2, (flag, images, start_vertex, finish_vertex)
         opposite = next(label for label in labels_here if label not in local_pair)
         return side_to_edge_for_pullback[(triangle, opposite)], start_vertex, finish_vertex

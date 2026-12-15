@@ -4,7 +4,7 @@
   "comparison_design": "Same braid words, same frontier-connectivity transition function, same state counts and transition counts; only coefficient representation differs.",
   "cases": [
     {
-      "case": "25.3963326Z two_strand_positive",
+      "case": "two_strand_positive",
       "crossings": 20,
       "max_live_states": 2,
       "sympy_frontier_seconds": 0.654269,
@@ -14,7 +14,7 @@
       "exact_match": true
     },
     {
-      "case": "25.3964707Z two_strand_alternating",
+      "case": "two_strand_alternating",
       "crossings": 24,
       "max_live_states": 2,
       "sympy_frontier_seconds": 0.006483,
@@ -24,7 +24,7 @@
       "exact_match": true
     },
     {
-      "case": "25.3965411Z three_strand_mixed",
+      "case": "three_strand_mixed",
       "crossings": 18,
       "max_live_states": 5,
       "sympy_frontier_seconds": 0.237655,
@@ -34,7 +34,7 @@
       "exact_match": true
     },
     {
-      "case": "25.3965998Z three_strand_cyclic",
+      "case": "three_strand_cyclic",
       "crossings": 20,
       "max_live_states": 5,
       "sympy_frontier_seconds": 0.402089,
@@ -44,7 +44,7 @@
       "exact_match": true
     },
     {
-      "case": "25.3966715Z four_strand_cyclic",
+      "case": "four_strand_cyclic",
       "crossings": 12,
       "max_live_states": 14,
       "sympy_frontier_seconds": 0.44162,

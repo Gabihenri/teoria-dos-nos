@@ -151,7 +151,7 @@ def face_coboundary(tv, cochain):
     total = 0
     for w in labels(tv):
         side = (tv, w)
-        total += face_sign[tv] * face_edge_dir(tv, w) * cochain[eid[side]]
+        total += face_sign[tv] * face_edge_dir(tv, w) * cochain[int(eid[side][1:]) - 1]
     return total
 
 assert all(face_coboundary(tv, u_mu) == 0 for tv in V)

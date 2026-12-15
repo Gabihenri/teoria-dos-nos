@@ -96,4 +96,4 @@ Determinar a ação de automorfismos do grupo triangular orientado \(\Gamma(2,3,
 
 ## Homologação
 
-Aguardar CI.
+CI aprovada nas execuções `49614146256` e `49614139841`; job `verify` concluído com `success`.

@@ -1,4 +1,4 @@
-name: Borromean Conjugated Meridian Lift Stage 570
+name: Borromean Conjugated Meridian Lift Stage 570 (corrected inverse audit)
 on:
   push:
     branches: [main]

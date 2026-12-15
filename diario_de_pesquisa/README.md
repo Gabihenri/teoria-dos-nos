@@ -488,3 +488,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa 243 — Candidatos periféricos pela borda do retângulo fundamental — 15/12/2026](etapa-243-candidatos-perifericos-borda-retangulo-fundamental-2026-12-15.md) — candidatos para μ e λ nos lados esquerdo e inferior; interseção unitária apenas condicional, pendente a verificação das identificações e o transporte ao modelo semissimplicial.
 
 - [Etapa 244 — Inventário de incidências visíveis na Figura 2.3(b) — 15/12/2026](etapa-244-inventario-incidencias-figura-23b-2026-12-15.md) — inventário visual dos rótulos e direções; a fonte não explicita os pareamentos orientados nem a correspondência completa a (t,v), portanto não autoriza edge-paths periféricos.
+
+- [Etapa 245 — Correspondência dos rótulos Δᵢʲ com os tetraedros — 15/12/2026](etapa-245-correspondencia-rotulos-triangulos-tetraedros-2026-12-15.md) — cada rótulo Δᵢʲ identifica inequivocamente o tetraedro t; falta distinguir as três ocorrências locais v=1,2,3.

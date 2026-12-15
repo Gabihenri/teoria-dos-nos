@@ -331,3 +331,6 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 
 
 - [Etapa 196 — Módulo candidato de relações de peso cinco](diario_de_pesquisa/etapa-196-modulo-candidato-relacoes-peso-cinco-borromeanos-2026-12-14.md) — constrói 24 geradores candidatos, calcula posto 18, verifica um menor unimodular e mostra que a relação da Etapa 195 é redundante nessa família; a completude do ideal inicial permanece aberta.
+
+
+- [Etapa 197 — Núcleo de syzygies da família candidata](diario_de_pesquisa/etapa-197-nucleo-syzygies-peso-cinco-borromeanos-2026-12-14.md) — determina as seis dependências da matriz de peso cinco como identidades de Jacobi; não confunde o núcleo homogêneo com syzygies filtradas dos relatores exatos.

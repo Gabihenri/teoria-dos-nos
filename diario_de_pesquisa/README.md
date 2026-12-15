@@ -379,3 +379,6 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 
 
 - [Etapa 196 — Módulo candidato de relações de peso cinco — 14/12/2026](etapa-196-modulo-candidato-relacoes-peso-cinco-borromeanos-2026-12-14.md) — auditoria integral das famílias [L₂,rᵢ] e [Xₖ,sⱼ,ᵢ] em grau cinco.
+
+
+- [Etapa 197 — Núcleo de syzygies da família candidata — 14/12/2026](etapa-197-nucleo-syzygies-peso-cinco-borromeanos-2026-12-14.md) — núcleo da matriz candidata de grau cinco, gerado pelas seis identidades de Jacobi.

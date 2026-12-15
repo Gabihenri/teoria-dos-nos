@@ -37,7 +37,7 @@ def main():
     Q=[()]
     Q += [(x,) for x in (1,-1,2,-2,3,-3)]
     Q += [(x,y) for x in (1,-1,2,-2,3,-3) for y in (1,-1,2,-2,3,-3) if x!=-y]
-    assert len(Q)==43
+    assert len(Q)==37
     # Cache the reduced image of each signed target meridian under each q.
     conjugated={}
     for target in (1,2,3):
@@ -55,9 +55,7 @@ def main():
        for a in image_options[0]:
         for b in image_options[1]:
          # Early prune: relator R1 must match exactly one target.
-         im1=sub(R[0],{1:a,2:b,3:image_options[2][0]})
-         # R1 may still depend on image of m3; postpone full matching.
-         for c in image_options[2]:
+          for c in image_options[2]:
           tested+=1
           images={1:a,2:b,3:c}
           ims=[sub(r,images) for r in R]
@@ -86,8 +84,8 @@ def main():
        "accepted_maps":[{"m1":list(k[0]),"m2":list(k[1]),"m3":list(k[2])} for k in sorted(distinct)]
       },
       "checks":{
-       "all_candidates_examined":tested==48*43**3,
-       "candidate_count_matches_formula":tested==3812544,
+       "all_candidates_examined":tested==48*37**3,
+       "candidate_count_matches_formula":tested==2431344,
        "all_accepted_maps_are_invertible_signed_permutation_maps":all(
          len(k[0])==len(k[1])==len(k[2])==1 and
          len({abs(k[i][0]) for i in range(3)})==3 for k in distinct

@@ -1,17 +1,26 @@
 {
   "stage": 432,
-  "status": "verifier_published_execution_pending",
+  "status": "corrected_verifier_published_execution_pending",
   "verifier": "scripts/borromean_stage432_primitive_peripheral_kernel_cycles.py",
   "source_stage431_workflow_run": 49528293731,
   "method": "For each primitive map row k on Z^n, construct a unimodular U with kU=(1,0,...,0). Transport the face-relation lattice into the last n-1 coordinates, compute its exact Smith form, and lift a primitive generator of the rank-one quotient kernel to an explicit boundary edge cycle.",
   "claims_pending_execution": [
-    "All three integer map rows are primitive.",
-    "The relation lattice in each integer kernel is saturated and has corank one.",
-    "The output edge chains are cycles and represent primitive generators of the H1-map kernels."
+    "The three kernel quotient relation lattices are saturated of corank one.",
+    "The listed edge chains (when generated) are cycles and primitive kernel generators."
   ],
   "limitations": [
     "Kernel cycles are not yet identified with preferred longitudes.",
     "No geometric cusp labeling, meridian marking, or zero-linking normalization is asserted."
   ],
-  "workflow_run": "not_observed"
+  "workflow_run": "not_observed",
+  "initial_workflow_run": {
+    "id": 49528722089,
+    "url": "https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49528722089",
+    "job_id": 152487029301,
+    "conclusion": "failure",
+    "failure": "An incorrect assertion required a quotient-class representative to be orthogonal to the face-relation columns. That is not the required condition; the representative is instead certified by a primitive quotient covector taking value 1."
+  },
+  "correction_commit": "232581ca747118bab2988f224ed8ed7ace09a155",
+  "latest_verifier_commit": "3d2c06cabdb97c002e5d27e6831ad598c3fe33a0",
+  "successful_rerun_observed": false
 }

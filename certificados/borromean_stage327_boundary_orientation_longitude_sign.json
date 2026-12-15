@@ -1,0 +1,61 @@
+{
+  "stage": 327,
+  "status": "inverse_longitude_sign_is_required_for_orientation_preserving_peripheral_map",
+  "conventions": {
+    "ambient_orientation": "dx wedge dy wedge dz",
+    "positive_meridian": "boundary orientation of normal disk D with (tangent, D) equal to ambient orientation",
+    "longitude": "oriented parallel following the oriented component",
+    "exterior_boundary_orientation": "outward normal first; at the inner boundary of the exterior the outward normal points into the removed tubular neighborhood"
+  },
+  "orientation_signs": {
+    "source_cusp_basis_mu_lambda": 1,
+    "target_basis_positive_meridian_preferred_longitude": -1,
+    "target_basis_positive_meridian_inverse_longitude": 1
+  },
+  "candidate_maps": {
+    "meridian_fixed_longitude_inverted": {
+      "matrix_in_target_coordinates": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          -1
+        ]
+      ],
+      "oriented_surface_degree": 1,
+      "interpretation": "orientation-preserving"
+    },
+    "meridian_fixed_longitude_preserved": {
+      "matrix_in_target_coordinates": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "oriented_surface_degree": -1,
+      "interpretation": "orientation-reversing"
+    }
+  },
+  "checks": {
+    "stage325_cusp_basis_orientation_is_positive": true,
+    "exterior_boundary_basis_mu_lambda_is_negative": true,
+    "inverting_preferred_longitude_restores_positive_basis": true,
+    "inverse_longitude_map_has_degree_plus_one": true,
+    "same_longitude_map_has_degree_minus_one": true,
+    "stage323_inverse_word_relation_used": true
+  },
+  "interpretation": "The inverse-longitude relation found in Stage 323 is exactly the sign needed for an orientation-preserving peripheral map that keeps the positive meridian fixed, under the stated local convention. The earlier Stage 324 obstruction concerned self-automorphisms of the source cusp and does not obstruct a map to a target basis whose (positive meridian, oriented preferred longitude) order has the opposite boundary orientation.",
+  "limitations": [
+    "The longitude direction is assumed to follow the oriented component in the diagram.",
+    "The local sign calculation does not construct an ambient map or a based peripheral isomorphism.",
+    "The knot-strand cusp is still not identified with a named component m1,m2,m3.",
+    "The global orientation of the triangulation was fixed by choosing tetrahedron 0 orientation +1; matching that global choice to the diagram still requires a marked geometric comparison."
+  ],
+  "verifier": "scripts/borromean_stage327_boundary_orientation_longitude_sign.py"
+}

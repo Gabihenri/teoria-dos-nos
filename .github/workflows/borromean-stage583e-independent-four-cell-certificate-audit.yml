@@ -1,0 +1,72 @@
+name: Borromean Stage 583-E Independent Four-Cell Certificate Audit
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage583e_independent_four_cell_certificate_audit.py"
+      - ".github/workflows/borromean-stage583e-independent-four-cell-certificate-audit.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Download Stage 582 candidate archive
+        uses: actions/download-artifact@v4
+        with:
+          name: borromean-stage582-s4-conjugated-filter
+          run-id: 49638601743
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: stage582_artifact
+      - name: Download complete Stage 583 S4 certificate
+        uses: actions/download-artifact@v4
+        with:
+          name: borromean-stage583-complete-s4-test
+          run-id: 49641941291
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: stage583_artifact
+      - name: Download Stage 583-A Stallings certificate
+        uses: actions/download-artifact@v4
+        with:
+          name: borromean-stage583a-stallings-basis-audit
+          run-id: 49642903414
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: stage583a_artifact
+      - name: Download Stage 583-D four-cell certificate
+        uses: actions/download-artifact@v4
+        with:
+          name: borromean-stage583d-four-cell-van-kampen-audit
+          run-id: 49644483622
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: stage583d_artifact
+      - name: Run independent certificate and witness audit
+        run: python scripts/borromean_stage583e_independent_four_cell_certificate_audit.py
+      - name: Validate Stage 583-E certificate
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          c=json.loads(Path("certificados/borromean_stage583e_independent_four_cell_certificate_audit.json").read_text())
+          assert c["stage"]=="583-E"
+          assert c["status"]=="independent_stage583d_certificate_and_witness_audit_passed"
+          assert c["summary"]["S4_survivors_reconciled"]==684
+          assert c["summary"]["automorphisms_of_F3_reconciled"]==594
+          assert c["summary"]["explicit_van_Kampen_witnesses_independently_recomputed"]==6
+          assert c["summary"]["candidates_passing_all_three"]==0
+          print("Stage 583-E: PASS")
+          PY
+      - name: Upload Stage 583-E certificate
+        uses: actions/upload-artifact@v4
+        with:
+          name: borromean-stage583e-independent-four-cell-certificate-audit
+          path: certificados/borromean_stage583e_independent_four_cell_certificate_audit.json
+          if-no-files-found: error

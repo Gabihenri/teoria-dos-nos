@@ -1,0 +1,24 @@
+name: Reidemeister Stage 511
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/reidemeister_stage511.py"
+      - "diagramas/reidemeister-moves.svg"
+      - ".github/workflows/reidemeister-stage511.yml"
+      - "diario_de_pesquisa/etapa-511-movimentos-reidemeister-2026-12-15.md"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify exact free-group identities
+        run: python scripts/reidemeister_stage511.py

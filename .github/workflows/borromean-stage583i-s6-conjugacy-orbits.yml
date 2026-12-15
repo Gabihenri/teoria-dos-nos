@@ -1,0 +1,75 @@
+name: Borromean Stage 583-I S6 Simultaneous-Conjugacy Reduction
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage583i_s6_conjugacy_orbits.cpp"
+      - ".github/workflows/borromean-stage583i-s6-conjugacy-orbits.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Compile S6 orbit reducer
+        run: g++ -O3 -std=c++17 scripts/borromean_stage583i_s6_conjugacy_orbits.cpp -o /tmp/borromean-stage583i
+      - name: Enumerate S6 homomorphisms and reduce by conjugacy
+        run: |
+          mkdir -p certificados
+          /tmp/borromean-stage583i certificados/borromean_stage583i_s6_conjugacy_orbits.json
+      - name: Validate orbit partition and representatives
+        run: |
+          python - <<'PY'
+          import itertools, json
+          from pathlib import Path
+          c=json.loads(Path("certificados/borromean_stage583i_s6_conjugacy_orbits.json").read_text())
+          assert c["stage"]=="583-I"
+          assert c["status"]=="complete_S6_homomorphism_enumeration_modulo_simultaneous_conjugation"
+          s=c["search"]
+          assert s["permutations"]==720
+          assert s["ordered_m2_m3_pairs_examined"]==720**2
+          assert s["valid_homomorphisms"]==2697840
+          assert s["nonabelian_homomorphisms"]==2631600
+          assert s["abelian_homomorphisms"]==66240
+          reps=c["representatives"]
+          sizes=c["orbit_sizes"]
+          assert len(reps)==len(sizes)==s["simultaneous_conjugacy_orbits"]
+          assert len(set(map(tuple,reps)))==len(reps)
+          assert sum(sizes)==s["valid_homomorphisms"]
+          assert s["conjugates_covered_by_orbit_partition"]==s["valid_homomorphisms"]
+          assert all(1<=v<=720 and 720%v==0 for v in sizes)
+          hist={int(k):v for k,v in c["orbit_size_histogram"].items()}
+          assert sum(hist.values())==len(reps)
+          assert sum(k*v for k,v in hist.items())==s["valid_homomorphisms"]
+          perms=list(itertools.permutations(range(6)))
+          comp=[[{p:i for i,p in enumerate(perms)}[tuple(a[b[k]] for k in range(6))]
+                 for b in perms] for a in perms]
+          inv=[{p:i for i,p in enumerate(perms)}[tuple(p.index(k) for k in range(6))]
+               for p in perms]
+          rels=[
+            [2,-3,-2,3,1,-3,2,3,-2,-1],
+            [3,-1,-3,1,2,-1,3,1,-3,-2],
+            [1,-2,-1,2,3,-2,1,2,-1,-3]
+          ]
+          for assignment in reps:
+              assert all(0<=v<720 for v in assignment)
+              for word in rels:
+                  value=0
+                  for letter in word:
+                      g=assignment[abs(letter)-1]
+                      value=comp[value][g if letter>0 else inv[g]]
+                  assert value==0
+          print("Stage 583-I: PASS — complete simultaneous-conjugacy orbit partition.")
+          print(json.dumps(s,indent=2))
+          PY
+      - name: Upload Stage 583-I certificate
+        uses: actions/upload-artifact@v4
+        with:
+          name: borromean-stage583i-s6-conjugacy-orbits
+          path: certificados/borromean_stage583i_s6_conjugacy_orbits.json
+          if-no-files-found: error

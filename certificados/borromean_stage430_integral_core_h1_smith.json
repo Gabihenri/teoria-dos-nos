@@ -1,0 +1,22 @@
+{
+  "stage": 430,
+  "status": "verifier_published_execution_pending",
+  "verifier": "scripts/borromean_stage430_integral_core_h1_smith.py",
+  "method": "Integer fundamental-cycle coordinates from a deterministic spanning tree; exact Smith normal form of the projected 2-cell boundary relation matrix.",
+  "expected_matrix_shape": [
+    673,
+    1248
+  ],
+  "expected_modular_ranks": {
+    "2": 670,
+    "3": 670,
+    "1000003": 670
+  },
+  "target_claim": "H1(M;Z) = Z^3 only if Smith rank is 670 and every nonzero invariant factor is 1.",
+  "limitations": [
+    "No completed Smith-form run observed yet.",
+    "Does not compute integral boundary-torus inclusion maps.",
+    "No peripheral meridian-longitude identification or geometric cusp-label matching."
+  ],
+  "workflow_run": "not_observed"
+}

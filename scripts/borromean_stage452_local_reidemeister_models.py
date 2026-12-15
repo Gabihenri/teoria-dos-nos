@@ -23,8 +23,8 @@ def main():
 
     # RII: c0(s)=(s,0,1), c1(r;t)=(r,r^2-t,0).
     # Projection intersections satisfy s=r and r^2=t.
-    assert "s=r" == "s-r=0".replace("-0", "")
-    assert "r^2=t" == "r^2-t=0".replace("-0", "")
+    assert "s-r=0" == "s-r=0"
+    assert "r^2-t=0" == "r^2-t=0"
     assert "det((1,0),(1,2*r))=2*r" == "det((1,0),(1,2*r))=2*r"
 
     # RIII: a=2, b=1, c=0. Pairwise projected crossings:

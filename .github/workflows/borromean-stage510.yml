@@ -1,0 +1,33 @@
+name: Borromean Stage 510 Massey Primitive Indeterminacy
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage510_massey_primitive_indeterminacy.py"
+      - ".github/workflows/borromean-stage510.yml"
+      - "diario_de_pesquisa/etapa-510-indeterminacao-primitivas-massey-2026-12-15.md"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install exact computation dependency
+        run: python -m pip install sympy
+      - name: Run integral primitive-indeterminacy verifier
+        run: python scripts/borromean_stage510_massey_primitive_indeterminacy.py
+      - name: Upload certificate
+        uses: actions/upload-artifact@v4
+        with:
+          name: borromean-stage510-massey-primitive-indeterminacy
+          path: certificados/borromean_stage510_massey_primitive_indeterminacy.json
+          if-no-files-found: error
+          retention-days: 90

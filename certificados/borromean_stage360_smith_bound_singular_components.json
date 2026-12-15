@@ -1,0 +1,50 @@
+{
+  "stage": 360,
+  "status": "singular_geodesic_component_count_bounded_by_smith_theory",
+  "space": {
+    "compact_core": "Borromean link exterior with three torus boundary components",
+    "finite_group_action": "C3, smooth and equivariantly triangulable",
+    "fixed_locus": "nonempty compact disjoint union of circles in the interior"
+  },
+  "homology_over_F3": {
+    "method": "Alexander duality for the exterior of a three-component link in S3",
+    "betti_numbers": {
+      "b0": 1,
+      "b1": 3,
+      "b2": 2,
+      "b3": 0
+    },
+    "total_betti_number": 6
+  },
+  "smith_inequality": {
+    "theorem": "For a finite p-group action on a finite-dimensional equivariant CW complex, total mod-p Betti number of the fixed set is at most that of the whole space.",
+    "prime": 3,
+    "betti_number_of_each_fixed_circle": 2,
+    "if_fixed_locus_has_r_components_total_fixed_betti": "2r",
+    "inequality": "2r <= 6",
+    "upper_bound": 3
+  },
+  "lower_bound": {
+    "reason": "The fixed locus is nonempty (Stage 334); Stage 338 also identifies an explicit primitive fixed-axis translation generator.",
+    "value": 1
+  },
+  "conclusion": {
+    "number_of_singular_geodesic_components": "between 1 and 3 inclusive",
+    "inequality": "1 <= r <= 3",
+    "exact_count_determined": false
+  },
+  "checks": {
+    "equivariant_triangulation_exists": true,
+    "fixed_locus_is_nonempty_compact_and_1_dimensional": true,
+    "fixed_locus_avoids_boundary": true,
+    "alexander_duality_betti_numbers_verified": true,
+    "smith_bound_computed": true,
+    "lower_bound_from_nonemptiness": true
+  },
+  "limitations": [
+    "Smith inequality gives only an upper bound, not the exact number of components.",
+    "The argument does not distinguish one, two, or three fixed circles.",
+    "No claim is made that all three possible components occur."
+  ],
+  "verifier": "scripts/borromean_stage360_smith_bound_singular_components.py"
+}

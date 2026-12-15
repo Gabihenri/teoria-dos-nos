@@ -97,3 +97,7 @@ O próximo passo é construir uma triangulação \(C_3\)-equivariante explícita
 - CI: .github/workflows/borromean-stage364.yml
 
 **Classificação:** sequência exata de grupos e ação em \(H_1\) determinadas; lacuna periférica explicitada; classificação do enlace completo continua em aberto.
+
+## Verificação CI
+
+A CI dedicada concluiu com `success`: [execução 49500797620](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49500797620). O certificado `certificados/borromean_stage364_unbranched_cover_peripheral_gap.json` confirma a sequência exata do recobrimento não ramificado, a ação cíclica em (H_1(\widetilde X;\mathbb Z)\cong\mathbb Z^4) e os coinvariantes (\mathbb Z^2\). A verificação também registra explicitamente que o grupo do enlace quociente ainda não foi calculado.

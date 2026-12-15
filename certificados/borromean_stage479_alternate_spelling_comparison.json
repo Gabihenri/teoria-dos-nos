@@ -1,0 +1,131 @@
+{
+  "stage": 479,
+  "status": "passed",
+  "workflow_run": 49548049206,
+  "job_id": 152554489282,
+  "workflow_commit": "06d5f1aed9f6e97323fd2c13df9e38c09fed7c1e",
+  "verifier": "scripts/borromean_stage479_alternate_spelling_comparison.py",
+  "method": "For each width, enumerate all Artin-generator conjugator words of length at most four, identify braid elements by their exact faithful Artin action, compare every cyclic cut for every spelling against the shortlex spelling within the same finite word ball, and verify exact closure-bracket preservation.",
+  "canonical_choice": "Shortest word, then lexicographically smallest generator-index/sign sequence within the finite length-four word ball.",
+  "objective_order": [
+    "peak_total_support_terms",
+    "peak_support_per_state",
+    "peak_coefficient_bits",
+    "peak_live_states",
+    "shorter_word",
+    "shorter_conjugator",
+    "lexicographic_tiebreak"
+  ],
+  "cases": [
+    {
+      "strands": 2,
+      "raw_conjugator_words": 31,
+      "distinct_braid_elements": 9,
+      "duplicate_word_representations": 22,
+      "all_word_presentation_cuts_tested": 1188,
+      "elements_with_better_alternate_spelling": 0,
+      "fraction_of_elements_improved": 0,
+      "global_best_over_all_spellings": {
+        "objective": [
+          11,
+          10,
+          1,
+          2
+        ],
+        "conjugator": [],
+        "cyclic_shift": 5
+      },
+      "global_best_over_shortlex_spellings": {
+        "objective": [
+          11,
+          10,
+          1,
+          2
+        ],
+        "conjugator": [],
+        "cyclic_shift": 5
+      },
+      "all_closure_brackets_exactly_preserved": true,
+      "canonical_global_best_matches_stage478": true
+    },
+    {
+      "strands": 3,
+      "raw_conjugator_words": 341,
+      "distinct_braid_elements": 115,
+      "duplicate_word_representations": 226,
+      "all_word_presentation_cuts_tested": 10688,
+      "elements_with_better_alternate_spelling": 0,
+      "fraction_of_elements_improved": 0,
+      "global_best_over_all_spellings": {
+        "objective": [
+          59,
+          17,
+          9,
+          5
+        ],
+        "conjugator": [],
+        "cyclic_shift": 13
+      },
+      "global_best_over_shortlex_spellings": {
+        "objective": [
+          59,
+          17,
+          9,
+          5
+        ],
+        "conjugator": [],
+        "cyclic_shift": 13
+      },
+      "all_closure_brackets_exactly_preserved": true,
+      "canonical_global_best_matches_stage478": true
+    },
+    {
+      "strands": 4,
+      "raw_conjugator_words": 1555,
+      "distinct_braid_elements": 469,
+      "duplicate_word_representations": 1086,
+      "all_word_presentation_cuts_tested": 36700,
+      "elements_with_better_alternate_spelling": 0,
+      "fraction_of_elements_improved": 0,
+      "global_best_over_all_spellings": {
+        "objective": [
+          66,
+          7,
+          5,
+          14
+        ],
+        "conjugator": [],
+        "cyclic_shift": 11
+      },
+      "global_best_over_shortlex_spellings": {
+        "objective": [
+          66,
+          7,
+          5,
+          14
+        ],
+        "conjugator": [],
+        "cyclic_shift": 11
+      },
+      "all_closure_brackets_exactly_preserved": true,
+      "canonical_global_best_matches_stage478": true
+    }
+  ],
+  "checks": {
+    "all_three_widths_tested": true,
+    "all_raw_words_accounted_for": true,
+    "all_closure_brackets_exactly_preserved": true,
+    "canonical_global_optima_match_stage478": true,
+    "no_element_improved_by_alternate_spelling_in_tested_ball": true
+  },
+  "conclusion": "Within the finite ball of Artin-generator words of length at most four, no braid element among the tested conjugators has a better DP profile/cyclic-cut candidate under an alternate spelling than under its shortlex representative. The global optima reproduce Stages 476 and 478 exactly.",
+  "limitations": [
+    "The comparison is exhaustive only among Artin-generator spellings in the finite word ball of length at most four.",
+    "It does not explore all words representing each braid element, so it does not establish global optimality of shortlex over an entire braid element.",
+    "It does not solve braid conjugacy or Markov equivalence."
+  ],
+  "source_certificates": [
+    "certificados/borromean_stage470_adversarial_laurent_search.json",
+    "certificados/borromean_stage478_canonical_conjugator_profiles.json"
+  ]
+}

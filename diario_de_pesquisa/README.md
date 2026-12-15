@@ -1,5 +1,7 @@
 # Diário de pesquisa
 
+- [Etapa 466 — aritmética Laurent esparsa — 15/12/2026](etapa-466-aritmetica-laurent-esparsa-2026-12-15.md) — comparação exata de coeficientes esparsos com soma de estados.
+
 - [Etapa 465 — escalabilidade em largura e comprimento — 15/12/2026](etapa-465-escalabilidade-largura-comprimento-2026-12-15.md) — experimentos de largura, comprimento, tempo e memória.
 
 - [Etapa 464 — programação dinâmica por conectividade — 15/12/2026](etapa-464-programacao-dinamica-conectividade-2026-12-15.md) — agregação exata de estados parciais.

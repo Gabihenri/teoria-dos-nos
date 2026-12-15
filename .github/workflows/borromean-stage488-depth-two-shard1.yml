@@ -1,0 +1,41 @@
+name: Borromean Stage 488 — four-strand depth-two shard 1 pilot
+
+on:
+  push:
+    branches: [stage486-four-strand-depth-two-pilot]
+    paths:
+      - ".github/workflows/borromean-stage488-depth-two-shard1.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: stage488-four-strand-depth-two-shard1
+  cancel-in-progress: false
+
+jobs:
+  pilot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install exact algebra dependency
+        run: python -m pip install sympy==1.14.0
+      - name: Run depth-two pilot on four-strand shard 1 of 64 with resource measurement
+        run: |
+          /usr/bin/time -v -o stage488-resource-usage.txt \
+            python scripts/borromean_stage486_artin_presentation_four_strands_depth_two.py \
+              --strands 4 --shard-index 1 --shard-count 64 --depth 2 --max-word-length 8
+          cat stage488-resource-usage.txt
+      - name: Upload Stage 488 shard 1 certificate and resource report
+        uses: actions/upload-artifact@v4
+        with:
+          name: stage488-n4-depth2-shard-1of64
+          path: |
+            certificados/borromean_stage486_artin_presentation_n4_shard1of64.json
+            stage488-resource-usage.txt
+          if-no-files-found: error

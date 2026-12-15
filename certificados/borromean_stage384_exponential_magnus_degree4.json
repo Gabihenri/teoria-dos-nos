@@ -1,0 +1,185 @@
+{
+  "stage": 384,
+  "method": "exponential Magnus (Malcev) expansion m_i -> exp(X_i), followed by exact coordinates in the standard Lyndon basis of the degree-four free Lie algebra",
+  "truncation_degree": 4,
+  "generator_order": [
+    "m1",
+    "m2",
+    "m3"
+  ],
+  "basis_lyndon_words_degree4": [
+    "0001",
+    "0002",
+    "0011",
+    "0012",
+    "0021",
+    "0022",
+    "0102",
+    "0111",
+    "0112",
+    "0121",
+    "0122",
+    "0211",
+    "0212",
+    "0221",
+    "0222",
+    "1112",
+    "1122",
+    "1222"
+  ],
+  "basis_dimension": 18,
+  "all_six_relators_have_zero_degree_one_and_two_terms": true,
+  "degree_three_coordinates_reproduced_from_stage383": true,
+  "relator_correspondence": {
+    "R1": "r1",
+    "R2": "r2",
+    "R3": "r3"
+  },
+  "degree_four_coordinates": {
+    "R1": {
+      "0012": "1/2",
+      "0112": "1/2",
+      "0122": "1/2"
+    },
+    "R2": {
+      "0021": "-1/2",
+      "0102": "-1/2",
+      "0211": "-1/2",
+      "0221": "-1/2"
+    },
+    "R3": {
+      "0012": "-1/2",
+      "0021": "-1/2",
+      "0102": "1/2",
+      "0112": "-1/2",
+      "0121": -1,
+      "0122": "1/2",
+      "0211": "-1/2",
+      "0212": 1,
+      "0221": "1/2"
+    },
+    "r1": {
+      "0012": "-1/2",
+      "0021": -1,
+      "0112": "-1/2",
+      "0122": "1/2"
+    },
+    "r2": {
+      "0021": "1/2",
+      "0102": "1/2",
+      "0211": "-1/2",
+      "0221": "-1/2"
+    },
+    "r3": {
+      "0012": "1/2",
+      "0021": "1/2",
+      "0102": "-1/2",
+      "0112": "1/2",
+      "0121": 1,
+      "0122": "1/2",
+      "0211": "1/2",
+      "0212": 2,
+      "0221": "3/2"
+    }
+  },
+  "comparisons_after_inverting_candidate_relators": {
+    "R1 vs r1^-1": {
+      "degree3_classes_match_after_inversion": true,
+      "wirtinger_degree4": {
+        "0012": "1/2",
+        "0112": "1/2",
+        "0122": "1/2"
+      },
+      "candidate_degree4": {
+        "0012": "-1/2",
+        "0021": -1,
+        "0112": "-1/2",
+        "0122": "1/2"
+      },
+      "degree4_difference_R_minus_log_inverse_candidate": {
+        "0021": -1,
+        "0112": 1
+      },
+      "difference_nonzero": true
+    },
+    "R2 vs r2^-1": {
+      "degree3_classes_match_after_inversion": true,
+      "wirtinger_degree4": {
+        "0021": "-1/2",
+        "0102": "-1/2",
+        "0211": "-1/2",
+        "0221": "-1/2"
+      },
+      "candidate_degree4": {
+        "0021": "1/2",
+        "0102": "1/2",
+        "0211": "-1/2",
+        "0221": "-1/2"
+      },
+      "degree4_difference_R_minus_log_inverse_candidate": {
+        "0212": -1,
+        "0221": -1
+      },
+      "difference_nonzero": true
+    },
+    "R3 vs r3^-1": {
+      "degree3_classes_match_after_inversion": true,
+      "wirtinger_degree4": {
+        "0012": "-1/2",
+        "0021": "-1/2",
+        "0102": "1/2",
+        "0112": "-1/2",
+        "0121": -1,
+        "0122": "1/2",
+        "0211": "-1/2",
+        "0212": 1,
+        "0221": "1/2"
+      },
+      "candidate_degree4": {
+        "0012": "1/2",
+        "0021": "1/2",
+        "0102": "-1/2",
+        "0112": "1/2",
+        "0121": 1,
+        "0122": "1/2",
+        "0211": "1/2",
+        "0212": 2,
+        "0221": "3/2"
+      },
+      "degree4_difference_R_minus_log_inverse_candidate": {
+        "0112": 1,
+        "0212": 3,
+        "0221": 2
+      },
+      "difference_nonzero": true
+    }
+  },
+  "difference_rows": [
+    {
+      "0021": "-1",
+      "0112": "1"
+    },
+    {
+      "0212": "-1",
+      "0221": "-1"
+    },
+    {
+      "0112": 1,
+      "0212": 3,
+      "0221": 2
+    }
+  ],
+  "difference_lattice": {
+    "rank_over_Q": 3,
+    "integer_coordinates": true,
+    "gcd_of_maximal_minors": 1,
+    "smith_invariant_factors": [
+      1,
+      1,
+      1
+    ],
+    "primitive": true
+  },
+  "conclusion": "After aligning the degree-three classes by replacing each candidate relator r_i with r_i^{-1}, the degree-four logarithmic coordinates differ nontrivially for all three corresponding pairs. The three difference vectors are independent and generate a primitive rank-three sublattice in the degree-four Lyndon lattice.",
+  "limitations": "The degree-four discrepancy concerns these specific words under the fixed exponential Magnus expansion and fixed generator identification. It does not rule out conjugations, Nielsen or Andrews-Curtis transformations, equality of normal closures, isomorphism of the presented groups, or peripheral equivalence."
+}

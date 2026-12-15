@@ -29,12 +29,27 @@ def main():
         value = cochain[edge_index - 1]
         return value if (a, b) == (low, high) else -value
 
+    def permutation_sign_to_sorted(corners):
+        inversions = sum(
+            corners[i] > corners[j]
+            for i in range(len(corners))
+            for j in range(i + 1, len(corners))
+        )
+        return -1 if inversions % 2 else 1
+
     def cup(a, b):
         total = 0
-        for triangle, corners in cusp.V.items():
-            v0, v1, v2 = corners
-            total += (
+        for triangle, local_corners in cusp.V.items():
+            # Use the global vertex ordering on every simplex. This is needed
+            # because the local corner orderings are not globally compatible
+            # across the face identifications of this Delta-complex.
+            v0, v1, v2 = sorted(local_corners)
+            orientation = (
                 cusp.face_sign[triangle]
+                * permutation_sign_to_sorted(local_corners)
+            )
+            total += (
+                orientation
                 * cochain_value_on_triangle_edge(a, triangle, v0, v1)
                 * cochain_value_on_triangle_edge(b, triangle, v1, v2)
             )

@@ -28,12 +28,12 @@ def main():
         a,b,c=stage507[cid],stage435[cid],stage437[cid]
         terms435=[[int(f),int(s)] for f,s in b["fundamental_cycle_triangle_signs"]]
         terms437=[[int(f),int(s)] for f,s in c["induced_boundary_fundamental_cycle_terms"]]
-        faces=[int(f) for f,_ in b["fundamental_cycle_triangle_signs"]]
-        terms507=[[f,int(s)] for f,s in zip(faces,a["fundamental_cycle_coefficients"])]
-        assert terms507==terms435,(cid,"Stage 507 and 435 cycle mismatch")
+        # Stage 507's compact committed certificate stores the canonical
+        # coefficient-vector hash, while Stage 435 stores the signed terms.
+        # Recompute the same hash from Stage 435's complete signed cycle.
+        assert sha_int_list([s for _,s in terms435])==a["fundamental_cycle_sha256"],(cid,"Stage 507/435 cycle hash mismatch")
         ratio=int(c["stage435_to_ambient_boundary_orientation_ratio"])
         assert terms437==[[f,ratio*s] for f,s in terms435],(cid,"ambient cycle mismatch")
-        assert sha_int_list([s for _,s in terms435])==a["fundamental_cycle_sha256"]
         raw=int(a["massey_evaluation"])
         ambient=raw*ratio
         rows.append({

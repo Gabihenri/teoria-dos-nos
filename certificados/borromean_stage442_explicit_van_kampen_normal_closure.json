@@ -1,5 +1,287 @@
 {
   "stage": 442,
-  "status": "execution_pending",
+  "status": "verified_two_cell_normal_closure_certificate",
+  "source": "certificados/borromean_stage329_explicit_wirtinger_isomorphism.json",
+  "target_relator": "R1",
+  "target_boundary_word": [
+    [
+      "m2",
+      1
+    ],
+    [
+      "m3",
+      -1
+    ],
+    [
+      "m2",
+      -1
+    ],
+    [
+      "m3",
+      1
+    ],
+    [
+      "m1",
+      1
+    ],
+    [
+      "m3",
+      -1
+    ],
+    [
+      "m2",
+      1
+    ],
+    [
+      "m3",
+      1
+    ],
+    [
+      "m2",
+      -1
+    ],
+    [
+      "m1",
+      -1
+    ]
+  ],
+  "factorization": {
+    "formula": "R1 = (U V) R3^-1 (U V)^-1 * (U m2^-1) R2^-1 (U m2^-1)^-1",
+    "U": [
+      [
+        "m1",
+        1
+      ],
+      [
+        "m2",
+        1
+      ],
+      [
+        "m3",
+        -1
+      ]
+    ],
+    "V": [
+      [
+        "m3",
+        1
+      ],
+      [
+        "m1",
+        -1
+      ],
+      [
+        "m3",
+        -1
+      ]
+    ],
+    "cells": [
+      {
+        "cell_id": "D3",
+        "relator": "R3",
+        "orientation": -1,
+        "conjugator": [
+          [
+            "m1",
+            1
+          ],
+          [
+            "m2",
+            1
+          ],
+          [
+            "m1",
+            -1
+          ],
+          [
+            "m3",
+            -1
+          ]
+        ],
+        "boundary_word": [
+          [
+            "m2",
+            1
+          ],
+          [
+            "m3",
+            -1
+          ],
+          [
+            "m2",
+            -1
+          ],
+          [
+            "m1",
+            1
+          ],
+          [
+            "m2",
+            1
+          ],
+          [
+            "m1",
+            -1
+          ],
+          [
+            "m3",
+            1
+          ],
+          [
+            "m1",
+            1
+          ],
+          [
+            "m2",
+            -1
+          ],
+          [
+            "m1",
+            -1
+          ]
+        ]
+      },
+      {
+        "cell_id": "D2",
+        "relator": "R2",
+        "orientation": -1,
+        "conjugator": [
+          [
+            "m1",
+            1
+          ],
+          [
+            "m2",
+            1
+          ],
+          [
+            "m3",
+            -1
+          ],
+          [
+            "m2",
+            -1
+          ]
+        ],
+        "boundary_word": [
+          [
+            "m1",
+            1
+          ],
+          [
+            "m2",
+            1
+          ],
+          [
+            "m1",
+            -1
+          ],
+          [
+            "m3",
+            -1
+          ],
+          [
+            "m1",
+            1
+          ],
+          [
+            "m2",
+            -1
+          ],
+          [
+            "m1",
+            -1
+          ],
+          [
+            "m3",
+            1
+          ],
+          [
+            "m1",
+            1
+          ],
+          [
+            "m3",
+            -1
+          ],
+          [
+            "m2",
+            1
+          ],
+          [
+            "m3",
+            1
+          ],
+          [
+            "m2",
+            -1
+          ],
+          [
+            "m1",
+            -1
+          ]
+        ]
+      }
+    ],
+    "number_of_relator_cells": 2,
+    "product_boundary_word": [
+      [
+        "m2",
+        1
+      ],
+      [
+        "m3",
+        -1
+      ],
+      [
+        "m2",
+        -1
+      ],
+      [
+        "m3",
+        1
+      ],
+      [
+        "m1",
+        1
+      ],
+      [
+        "m3",
+        -1
+      ],
+      [
+        "m2",
+        1
+      ],
+      [
+        "m3",
+        1
+      ],
+      [
+        "m2",
+        -1
+      ],
+      [
+        "m1",
+        -1
+      ]
+    ],
+    "freely_reduced_product_equals_R1": true
+  },
+  "checks": {
+    "stored_P_reconstructed_exactly": true,
+    "compact_identity_R1_equals_U_P_inverse_U_inverse": true,
+    "expanded_two_conjugates_equal_R1": true,
+    "all_cell_labels_are_relators_or_inverses": true
+  },
+  "interpretation": "Explicit normal-closure / van Kampen factorization of R1 using exactly two 2-cells, one labelled R3^-1 and one R2^-1, with displayed whisker conjugators. Algebraic filling certificate for the redundant defining relator; not yet a filling of any peripheral meridian or longitude mismatch.",
+  "limitations": [
+    "The certificate concerns the defining relator R1, whose redundancy was already identified in Stage 329; it does not resolve the Stage 439 peripheral word comparisons.",
+    "No ambient isotopy or geometric diagram-to-triangulation map is constructed.",
+    "The two-cell factorization is a word-level van Kampen certificate; a planar cellulation drawing is not supplied."
+  ],
+  "workflow_run": 49533021465,
+  "job_id": 152501995742,
+  "workflow_url": "https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49533021465",
   "verifier": "scripts/borromean_stage442_explicit_van_kampen_normal_closure.py"
 }

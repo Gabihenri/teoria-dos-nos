@@ -1,0 +1,38 @@
+name: Hopf Three Encoding Cross Check Stage 565
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/hopf_three_encoding_stage565.py"
+      - "scripts/hopf_combinatorial_map_stage563.py"
+      - "certificados/hopf_three_encoding_stage565.json"
+      - ".github/workflows/hopf-three-encoding-stage565.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Cross-check braid, Gauss, and map encodings
+        working-directory: scripts
+        run: python hopf_three_encoding_stage565.py
+      - name: Check certificate
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          c = json.loads(Path("certificados/hopf_three_encoding_stage565.json").read_text())
+          assert c["hopf"]["cross_check"] is True
+          assert c["hopf"]["linking_number"] == 1
+          assert c["crossing_free_controls"]["unknot"]["components"] == 1
+          assert c["crossing_free_controls"]["unlink_2"]["components"] == 2
+          assert c["crossing_free_controls"]["empty_link"]["components"] == 0
+          print("Stage 565 JSON certificate: PASS")
+          PY

@@ -198,7 +198,6 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 
   - [Fundamentos XXXIII — Cálculo local da graduação de interseção em Khovanov](fundamentos/33-calculo-local-graduacao-intersecao-kh.md)
   - [Fundamentos XXXIV — Normalização absoluta da graduação na inclinação zero](fundamentos/34-normalizacao-absoluta-inclinacao-zero.md)
-
   - [Fundamentos XXXV — Lei de comparação transversal para o twist parabólico](fundamentos/35-lei-de-comparacao-transversal-e-twist.md)
 
   - [Fundamentos XXXVI — Twist da curva teste vertical](fundamentos/36-twist-curva-teste-vertical.md)
@@ -398,7 +397,6 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 
 - [Etapa 223 — Quociente diédrico D₈, classes não abelianas e módulos de dimensão dois — 15/12/2026](diario_de_pesquisa/etapa-223-quociente-dihedral-d8-modulos-dimensao-dois-2026-12-15.md) — enumera 28 classes na fatia c=1 (seis classes de epimorfismos) e distingue módulos 2D com cohomologias (0,2,2) e (1,5,4).
 - [Etapa 224 — O grupo dos quatérnios Q₈ e limites dos invariantes cohomológicos — 15/12/2026](diario_de_pesquisa/etapa-224-quaternionios-q8-limites-invariantes-2026-12-15.md) — compara Q₈, D₈ e S₃: a fatia c=1 tem a mesma contagem (28 classes, seis classes de epimorfismos) e os módulos fiéis 2D têm dimensões cohomológicas (0,2,2); esses invariantes não distinguem os quocientes.
-
 - [Etapa 225 — Produto cup com coeficientes triviais: cálculo topológico e limite dos sistemas locais — 15/12/2026](diario_de_pesquisa/etapa-225-produto-cup-coeficientes-triviais-2026-12-15.md) — demonstra que H¹(G;Z)×H¹(G;Z)→H²(G;Z) é zero, pois todos os números de ligação par a par dos Borromeanos são zero; distingue esse resultado do produto cup com coeficientes locais, ainda não calculado.
 
 - [Etapa 226 — Produto de Massey triplo dos Borromeanos e o invariante de Milnor — 15/12/2026](diario_de_pesquisa/etapa-226-massey-triplo-milnor-borromeanos-2026-12-15.md) — aplica o teorema clássico de Massey: o produto triplo das classes meridianas tem indeterminação zero e é uma classe primitiva não nula, com restrição à fronteira ±(1,0,−1); identifica o coeficiente absoluto com |μ̄₁₂₃|=1.
@@ -592,3 +590,4 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 - [Etapa 336 — Homologia do orbifold e meridianos singulares](diario_de_pesquisa/etapa-336-homologia-orbifold-meridianos-singulares-2026-12-15.md) — H₁ do orbifold é Z ⊕ Z/3; os meridianos singulares têm classe de torção ±[t], sem determinar o número de componentes.
 - [Etapa 337 — Quociente A₄ e redução de cociclos](diario_de_pesquisa/etapa-337-quociente-finito-equivariantes-A4-2026-12-15.md) — Γ ↠ A₄ é compatível com C₃; H¹(C₃,H₁(G))=0 reduz cada classe de isotropia a representante em [G,G], sem classificar H¹(C₃,G).
 - [Etapa 338 — Busca limitada de cociclos no grupo livre](diario_de_pesquisa/etapa-338-busca-limitada-cociclos-livres-2026-12-15.md) — encontra 39 cociclos livres de comprimento até 5, todos coboundários com testemunhas de comprimento até 6; resultado limitado, sem classificação de H¹(C₃,G).
+- [Etapa 339 — Órbita dos relatores sob a simetria](diario_de_pesquisa/etapa-339-orbita-relatores-sob-simetria-2026-12-15.md) — calcula a órbita livre de A e B sob σ e verifica σ³=1; imagens não coincidem literalmente com relatores, faltando certificados no fecho normal.

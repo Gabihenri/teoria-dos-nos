@@ -17,12 +17,13 @@ def main():
         assert c["counts"]["roots_with_strict_improvement"]==0
     assert c487["counts"]["candidate_cut_comparisons"]==116864
     assert c487["counts"]["candidate_cut_comparisons"]==c487["counts"]["distinct_cyclic_rotations_profiled"]
-    assert "candidate_cut_comparisons" not in c487 and "baseline_root_cut_comparisons" not in c487
-    assert c487["reconciliation"]["prior_redundant_top_level_value"]==116684
-    assert c487["reconciliation"]["prior_baseline_root_cut_comparisons"]==180
+    assert c487["endpoint_candidate_cut_comparisons"]==116684
+    assert c487["baseline_root_cut_comparisons"]==180
+    assert c487["endpoint_candidate_cut_comparisons"]+c487["baseline_root_cut_comparisons"]==c487["counts"]["candidate_cut_comparisons"]
+    assert c487["comparison_accounting"]["total_comparisons_in_independent_reproduction"]==116864
     assert c488["counts"]["candidate_cut_comparisons"]==119752
     assert c488["counts"]["candidate_cut_comparisons"]==c488["counts"]["distinct_cyclic_rotations_profiled"]
     assert c487["counts"]["shard_roots"]==c488["counts"]["shard_roots"]==8
     assert c487["counts"]["distinct_braid_elements"]==c488["counts"]["distinct_braid_elements"]==469
-    print("Stage 499 PASS: Stage 487/488 certificates match independent source reruns.")
+    print("Stage 499 PASS: Stage 487/488 certificates match independent source reruns; Stage 487 cut accounting reconciled.")
 if __name__=="__main__": main()

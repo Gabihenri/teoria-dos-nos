@@ -19,3 +19,5 @@ jobs:
         with:
           python-version: "3.12"
       - run: python scripts/borromean_stage381_degree2_magnus.py
+
+# Re-run after the complete Stage 381 certificate was committed.

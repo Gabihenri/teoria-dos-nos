@@ -1,0 +1,21 @@
+name: Borromean Stage 381 degree-two Magnus comparison
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage381_degree2_magnus.py"
+      - "certificados/borromean_stage329_explicit_wirtinger_isomorphism.json"
+      - "certificados/borromean_stage373_braid_axis_peripheral_group.json"
+      - "certificados/borromean_stage381_degree2_magnus.json"
+      - ".github/workflows/borromean-stage381.yml"
+permissions:
+  contents: read
+jobs:
+  verify-stage381:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python scripts/borromean_stage381_degree2_magnus.py

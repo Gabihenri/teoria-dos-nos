@@ -1,0 +1,77 @@
+{
+  "stage": 295,
+  "date": "2026-12-15",
+  "status": "marked_component_identification_not_determined_symmetry_obstruction_certified",
+  "question": "Which Meilhan meridian m1,m2,m3 corresponds to the knot-strand cusp of the Ibarra–Mathews–Purcell eight-tetrahedron triangulation?",
+  "known_geometric_marking": {
+    "triangulation": "The 24-triangle ideal cusp is the knot-strand cusp; the other two 4-triangle classes are crossing-circle cusps.",
+    "peripheral_cycles": "mu_s and lambda_s lie on the knot-strand cusp and have been transported to the semisimplicial pi1 basis.",
+    "diagram_labels": "Meilhan labels the three diagram components by m1,m2,m3 and fixes positive meridian convention."
+  },
+  "symmetry": {
+    "generator": {
+      "m1": "m2",
+      "m2": "m3",
+      "m3": "m1",
+      "n1": "n2",
+      "n2": "n3",
+      "n3": "n1"
+    },
+    "crossing_permutation": {
+      "C1": "C2",
+      "C2": "C3",
+      "C3": "C1",
+      "C4": "C5",
+      "C5": "C6",
+      "C6": "C4"
+    },
+    "checks": [
+      "All six crossing incidence records are preserved equivariantly.",
+      "The three cyclic over/under Gauss words are preserved equivariantly.",
+      "The six Wirtinger relators and preferred longitudes are cyclically permuted (Stage 285)."
+    ],
+    "orbit": [
+      "m1",
+      "m2",
+      "m3"
+    ],
+    "exact_order": 3,
+    "transitive": true
+  },
+  "conclusion": {
+    "unique_index_selected_by_current_unmarked_data": false,
+    "admissible_candidates": [
+      "m1",
+      "m2",
+      "m3"
+    ],
+    "reason": "The available diagrammatic incidence and Gauss data admit an order-three relabeling acting transitively on the three meridian labels, while preserving all encoded combinatorics and Wirtinger relations. Therefore no one label is distinguished by those data alone.",
+    "logical_scope": "This is an obstruction to inferring a label from the current unmarked data, not a proof that a marked ambient isotopy cannot be constructed."
+  },
+  "missing_bridge": {
+    "required": "An explicit marked map from the triangulated exterior (or its cusp boundary) to Meilhan's diagram, specifying the image of a chosen cusp basepoint, oriented peripheral cycles, and a path to a named Wirtinger arc.",
+    "minimum_certificates": [
+      "component correspondence",
+      "orientation compatibility",
+      "positive-meridian compatibility",
+      "based path conjugacy",
+      "peripheral longitude correspondence"
+    ]
+  },
+  "verifier": "scripts/borromean_strand_component_label_obstruction.py",
+  "references": [
+    {
+      "author": "D. Ibarra, D. V. Mathews, J. S. Purcell",
+      "title": "On Geometric Triangulations of Double Twist Knots",
+      "section": "§2.1, Table 2.2, Figure 2.3(B)",
+      "url": "https://www.danielmathews.info/wp-content/uploads/2026/01/DoubleTwistTriang.pdf"
+    },
+    {
+      "author": "J.-B. Meilhan",
+      "title": "Linking number and Milnor invariants",
+      "section": "Example 3.6, footnote 2",
+      "url": "https://arxiv.org/abs/1812.03319"
+    }
+  ],
+  "workflow_run": "pending"
+}

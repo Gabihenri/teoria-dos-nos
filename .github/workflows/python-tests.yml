@@ -45,6 +45,7 @@ jobs:
           python scripts/borromean_semisimplicial_automorphisms.py
           python scripts/borromean_semisimplicial_automorphism_group.py
           python scripts/borromean_semisimplicial_cusp_orientation.py
+          python scripts/borromean_semisimplicial_cusp_chain_action.py
           python scripts/borromean_meilhan_crossing_incidence.py
           python scripts/borromean_meilhan_gauss_word.py
           python scripts/borromean_meilhan_rotation_system.py

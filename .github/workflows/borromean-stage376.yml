@@ -1,0 +1,22 @@
+name: Borromean Stage 376 bounded normal-closure search
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage376_bounded_normal_closure_search.py"
+      - "certificados/borromean_stage329_explicit_wirtinger_isomorphism.json"
+      - "certificados/borromean_stage373_braid_axis_peripheral_group.json"
+      - ".github/workflows/borromean-stage376.yml"
+permissions:
+  contents: read
+jobs:
+  verify-stage376:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run bounded exact free-group search
+        run: python scripts/borromean_stage376_bounded_normal_closure_search.py

@@ -654,3 +654,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 - [Etapa 370 — Expansão de Magnus da palavra do eixo após preenchimento](diario_de_pesquisa/etapa-370-expansao-magnus-palavra-eixo-2026-12-15.md) — expansão não comutativa até grau quatro da imagem da translação marcada; limitações do preenchimento explicitadas.
 
 - [Etapa 371 — Órbitas de cruzamentos mistos sob simetria cíclica](diario_de_pesquisa/etapa-371-orbitas-cruzamentos-mistos-equivariantes-2026-12-15.md) — divisibilidade por três e classificação combinatória do caso de igualdade, sob hipótese explícita de equivariância diagramática.
+
+- [Etapa 372 — Modelo candidato pelo eixo de uma trança fechada](diario_de_pesquisa/etapa-372-modelo-eixo-tranca-fechada-2026-12-15.md) — fecho de (σ₁σ₂⁻¹)³ e eixo de trança com vetor de ligações (1,1,1); identificação com o eixo fixo geométrico permanece aberta.

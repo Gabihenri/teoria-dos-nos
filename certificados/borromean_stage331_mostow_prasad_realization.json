@@ -1,0 +1,65 @@
+{
+  "stage": 331,
+  "status": "mostow_prasad_geometric_realization_exists_for_three_peripheral_markings",
+  "manifold": "Borromean rings complement in S^3",
+  "hyperbolicity_hypotheses": {
+    "complete": true,
+    "finite_volume": true,
+    "dimension": 3,
+    "geometric_reference": "Hui\u2013Purcell, On the Geometry of Rod Packings in the 3-Torus, Lemma 2.3 and Theorem 2.5: the Borromean complement decomposes into two ideal octahedra and admits a complete hyperbolic structure.",
+    "triangulation_reference": "Ibarra\u2013Mathews\u2013Purcell, On Geometric Triangulations of Double Twist Knots, \u00a72.1, Table 2.2: the eight-tetrahedron ideal triangulation of the Borromean exterior."
+  },
+  "algebraic_input": {
+    "stage329": "explicit Nielsen isomorphism from the semisimplicial presentation to the three-meridian Wirtinger presentation",
+    "stage330": "three cyclic peripheral markings",
+    "stage327": "peripheral boundary degree +1"
+  },
+  "theorem": "Mostow\u2013Prasad rigidity: every isomorphism between fundamental groups of complete finite-volume hyperbolic 3-manifolds is induced, up to basepoint conjugacy, by a unique isometry.",
+  "component_realizations": {
+    "1": {
+      "peripheral_target": "(m1, lambda_1^-1)",
+      "free_group_isomorphism_verified": true,
+      "peripheral_marking_verified": true,
+      "oriented_boundary_degree": 1,
+      "mostow_prasad_isometry_exists": true,
+      "isometry_unique_in_outer_automorphism_class": true
+    },
+    "2": {
+      "peripheral_target": "(m2, lambda_2^-1)",
+      "free_group_isomorphism_verified": true,
+      "peripheral_marking_verified": true,
+      "oriented_boundary_degree": 1,
+      "mostow_prasad_isometry_exists": true,
+      "isometry_unique_in_outer_automorphism_class": true
+    },
+    "3": {
+      "peripheral_target": "(m3, lambda_3^-1)",
+      "free_group_isomorphism_verified": true,
+      "peripheral_marking_verified": true,
+      "oriented_boundary_degree": 1,
+      "mostow_prasad_isometry_exists": true,
+      "isometry_unique_in_outer_automorphism_class": true
+    }
+  },
+  "checks": {
+    "source_and_target_are_same_borromean_complement_topological_type": true,
+    "complete_finite_volume_hyperbolic_structure_available": true,
+    "three_fundamental_group_isomorphisms_certified": true,
+    "three_peripheral_subgroups_mapped_to_named_component_subgroups": true,
+    "all_three_boundary_degrees_are_plus_one": true,
+    "three_unique_isometry_classes_exist": true
+  },
+  "interpretation": "The three algebraic peripheral isomorphisms are not merely formal coincidences: by Mostow\u2013Prasad rigidity, each is realized by a unique orientation-preserving isometry in its outer automorphism class. Thus there exist geometric realizations sending the knot-strand cusp to each of the three Borromean component cusps, with the specified meridian and longitude signs.",
+  "limitations": [
+    "No explicit coordinates or pointwise formula for any of the three isometries are computed.",
+    "The theorem determines the isometry up to the relevant basepoint conjugacy; no explicit geometric whisker between the chosen basepoints is supplied.",
+    "The triangulation does not intrinsically select one of the three component labels; all three realizations are certified.",
+    "The result relies on the published identification of the eight-tetrahedron ideal triangulation with the Borromean complement and on the standard complete finite-volume hyperbolic structure."
+  ],
+  "references": [
+    "Hui\u2013Purcell, On the Geometry of Rod Packings in the 3-Torus, Lemma 2.3 and Theorem 2.5.",
+    "Ibarra\u2013Mathews\u2013Purcell, On Geometric Triangulations of Double Twist Knots, \u00a72.1, Table 2.2.",
+    "Mostow\u2013Prasad\u2013Marden rigidity theorem; see the statement in 3-Manifold Groups, Theorem 1.10."
+  ],
+  "verifier": "scripts/borromean_stage331_mostow_prasad_realization.py"
+}

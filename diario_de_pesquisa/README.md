@@ -482,3 +482,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa 240 — Valências do link e restrição das identificações geométricas — 15/12/2026](etapa-240-valencias-link-restricoes-identificacoes-geometricas-2026-12-15.md) — perfil combinatório dos oito vértices; a identificação geométrica segue em aberto.
 
 - [Etapa 241 — Auditoria dos rótulos triangulares da cúspide da strand — 15/12/2026](etapa-241-auditoria-rotulos-triangulares-cuspide-strand-2026-12-15.md) — a Figura 2.3(b) identifica o tetraedro de origem de cada triângulo, mas falta associar cada ocorrência a v=1,2,3 e transcrever as incidências completas.
+
+- [Etapa 242 — Leitura geométrica da Figura 2.3(b) e distinção entre direções e ciclos — 15/12/2026](etapa-242-leitura-geometrica-figura-23b-direcoes-ciclos-2026-12-15.md) — diferencia as setas de direção μ,λ de representantes celulares como edge-paths; extração de ciclos e correspondência dos 24 triângulos continuam pendentes.

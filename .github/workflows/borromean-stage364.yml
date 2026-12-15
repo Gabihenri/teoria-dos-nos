@@ -1,0 +1,48 @@
+name: Borromean Stage 364 unbranched cover and peripheral audit
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage364_unbranched_cover_peripheral_gap.py"
+      - "certificados/borromean_stage332_order_three_geometric_symmetry.json"
+      - "certificados/borromean_stage335_orbifold_group_and_volume.json"
+      - "certificados/borromean_stage338_singular_axis_generator.json"
+      - "certificados/borromean_stage361_smith_homology_sphere_exact_count.json"
+      - "certificados/borromean_stage363_quotient_knot_unknot_linking.json"
+      - ".github/workflows/borromean-stage364.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: borromean-stage364-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  verify-stage364:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Generate and verify Stage 364 certificate
+        run: python scripts/borromean_stage364_unbranched_cover_peripheral_gap.py
+      - name: Commit certificate
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add certificados/borromean_stage364_unbranched_cover_peripheral_gap.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Add verified Stage 364 peripheral covering certificate"
+            git pull --rebase origin main
+            git push
+          fi
+      - name: Preserve certificate artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: borromean-stage364-certificate
+          path: certificados/borromean_stage364_unbranched_cover_peripheral_gap.json
+          if-no-files-found: error

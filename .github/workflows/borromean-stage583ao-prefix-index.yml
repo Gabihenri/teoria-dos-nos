@@ -1,0 +1,32 @@
+name: Borromean Stage 583-AO Corrected Prefix Trie Index
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage583ao_prefix_index.cpp"
+      - "scripts/borromean_stage583ao_finalize.py"
+      - ".github/workflows/borromean-stage583ao-prefix-index.yml"
+      - "stage583ae_targets.txt"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  index:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Compile corrected prefix index
+        run: g++ -O3 -std=c++17 -Wall -Wextra -pedantic scripts/borromean_stage583ao_prefix_index.cpp -o /tmp/stage583ao
+      - name: Compare index to brute force and positive control
+        run: /tmp/stage583ao < stage583ae_targets.txt > stage583ao_results.txt
+      - name: Validate certificate
+        run: python scripts/borromean_stage583ao_finalize.py
+      - name: Upload certificate
+        uses: actions/upload-artifact@v4
+        with:
+          name: borromean-stage583ao-corrected-prefix-index
+          path: certificados/borromean_stage583ao_prefix_index.json
+          if-no-files-found: error

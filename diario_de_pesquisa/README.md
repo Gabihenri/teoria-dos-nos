@@ -1,3 +1,4 @@
+- [Etapa 527 — ordem exata da fibra nos preenchimentos esféricos — 15/12/2026](etapa-527-ordem-exata-fibra-esferica-2026-12-15.md) — prova para Δ=1 e cotas para os casos esféricos restantes; CI pendente.
 - [Etapa 526 — ordem da fibra regular e centro dos grupos — 15/12/2026](etapa-526-centro-fibra-cirurgias-trevo-2026-12-15.md) — classificação do subgrupo central da fibra e restrições homológicas; CI pendente.
 - [Etapa 525 — grupos fundamentais das cirurgias no trevo — 15/12/2026](etapa-525-grupos-fundamentais-cirurgia-trevo-2026-12-15.md) — relação de preenchimento e grupos triangulares da base orbifold; CI pendente.
 - [Etapa 524 — geometrias de Thurston das cirurgias no trevo — 15/12/2026](etapa-524-geometria-cirurgias-trevo-2026-12-15.md) — classificação da geometria total a partir dos invariantes de Seifert; CI pendente.

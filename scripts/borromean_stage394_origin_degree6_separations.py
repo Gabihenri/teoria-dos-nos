@@ -157,3 +157,5 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+# Trigger certificate persistence verification after workflow correction.

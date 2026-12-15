@@ -1,0 +1,45 @@
+name: Borromean Laurent Alexander Module Stage 578
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage578_laurent_alexander_module.py"
+      - ".github/workflows/borromean-stage578-laurent-alexander-module.yml"
+      - "certificados/borromean_stage578_laurent_alexander_module.json"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install exact algebra dependency
+        run: pip install sympy
+      - name: Recompute Laurent Alexander module tests
+        run: python scripts/borromean_stage578_laurent_alexander_module.py
+      - name: Validate certificate
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          c=json.loads(Path("certificados/borromean_stage578_laurent_alexander_module.json").read_text())
+          assert c["stage"]==578
+          assert c["coefficient_ring"]=="Z[x^±1,y^±1,z^±1]"
+          assert len(c["candidate_results"])==3
+          s=c["summary"]
+          assert s["maps_tested"]==3
+          assert s["fox_chain_rule_checks"]==9
+          assert s["fox_chain_rule_all_pass"]
+          assert s["maps_passing_all_relator_module_tests"]+s["maps_rejected_by_laurent_module_obstruction"]==3
+          assert not s["full_normal_closure_decided"]
+          assert not s["automorphism_group_classified"]
+          assert all(len(r["relator_tests"])==3 for r in c["candidate_results"])
+          print("Stage 578 exact Laurent Alexander module: PASS")
+          PY
+          git diff --exit-code -- certificados/borromean_stage578_laurent_alexander_module.json

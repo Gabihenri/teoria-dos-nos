@@ -23,3 +23,5 @@ jobs:
       - run: pip install sympy
       - name: Verify Hopf-link invariants
         run: python scripts/hopf_stage513.py
+
+# Re-run after correcting the exact symbolic chain-composition assertion.

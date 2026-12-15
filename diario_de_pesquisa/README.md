@@ -1,5 +1,7 @@
 # Diário de pesquisa
 
+- [Etapa 314 — Comparação de caminhos duais no grupoide fundamental — 15/12/2026](etapa-314-comparacao-caminhos-duais-grupoide-2026-12-15.md)
+
 - [Etapa 313 — Caminhos de acesso no núcleo compacto — 15/12/2026](etapa-313-caminhos-acesso-nucleo-compacto-2026-12-15.md)
 
 - [Etapa 312 — Mudança de ponto-base e conjugação pelo whisker — 15/12/2026](etapa-312-mudanca-ponto-base-conjugacao-whisker-2026-12-15.md)

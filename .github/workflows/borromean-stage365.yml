@@ -1,0 +1,47 @@
+name: Borromean Stage 365 homology transfer index three
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage365_homology_transfer_index_three.py"
+      - "certificados/borromean_stage364_unbranched_cover_peripheral_gap.json"
+      - "certificados/borromean_stage363_quotient_knot_unknot_linking.json"
+      - ".github/workflows/borromean-stage365.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: borromean-stage365-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  verify-stage365:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install exact arithmetic dependency
+        run: python -m pip install sympy
+      - name: Generate and verify Stage 365 certificate
+        run: python scripts/borromean_stage365_homology_transfer_index_three.py
+      - name: Commit certificate
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add certificados/borromean_stage365_homology_transfer_index_three.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Add verified Stage 365 homology transfer certificate"
+            git pull --rebase origin main
+            git push
+          fi
+      - name: Preserve certificate artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: borromean-stage365-certificate
+          path: certificados/borromean_stage365_homology_transfer_index_three.json
+          if-no-files-found: error

@@ -11,6 +11,7 @@ from pathlib import Path
 
 import borromean_strand_cusp_link as link
 import borromean_strand_cusp_edge_orbits as peripheral
+import borromean_mark_cusp_components as marked_cusps
 
 
 class DSU:
@@ -154,11 +155,20 @@ def main():
     assert len(lambda_triangle_cusps) == 1, lambda_triangle_cusps
     assert mu_triangle_cusps == lambda_triangle_cusps
     selected = next(iter(mu_triangle_cusps))
+    expected_strand = next(
+        group for group in marked_cusps.cusp_triangle_components()
+        if len(group) == 24
+    )
+    assert tuple(cusps[selected - 1]) == expected_strand
+    assert expected_strand == tuple(
+        (tet, vertex) for tet in range(8) for vertex in (1, 2, 3)
+    )
 
     payload = {
         "status": "three_ideal_cusps_separated_and_audited",
         "cusps": records,
         "selected_peripheral_cusp_id": selected,
+        "selected_peripheral_cusp_type": "knot_strand",
         "mu_lambda_same_cusp": True,
         "mu_chain": peripheral.mu,
         "lambda_chain": peripheral.lam,
@@ -178,6 +188,7 @@ def main():
             f"degenerate_faces={row['degenerate_2_cell_boundaries']}, connected=PASS"
         )
     print("mu_s and lambda_s lie on the same cusp:", selected, "— PASS")
+    print("Selected cusp equals the 24-triangle knot-strand class: PASS")
     print("Diagrammatic Wirtinger component index: OPEN (not inferred)")
     print("Certificate:", output)
 

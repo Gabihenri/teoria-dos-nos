@@ -568,3 +568,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 - [Etapa 312 — Mudança de ponto-base e conjugação pelo whisker](diario_de_pesquisa/etapa-312-mudanca-ponto-base-conjugacao-whisker-2026-12-15.md) — distingue a mudança interna no toro, trivial por abelianidade, da conjugação externa pelo whisker.
 
 - [Etapa 313 — Caminhos de acesso no núcleo compacto](diario_de_pesquisa/etapa-313-caminhos-acesso-nucleo-compacto-2026-12-15.md) — constrói caminhos não marcados pelo grafo dual até as três cúspides; ponto-base de Meilhan continua não identificado.
+
+- [Etapa 314 — Comparação de caminhos duais no grupoide fundamental](diario_de_pesquisa/etapa-314-comparacao-caminhos-duais-grupoide-2026-12-15.md) — levanta dois caminhos até a mesma face periférica e calcula a palavra livremente reduzida do laço de diferença; trivialidade no grupo apresentado permanece em aberto.

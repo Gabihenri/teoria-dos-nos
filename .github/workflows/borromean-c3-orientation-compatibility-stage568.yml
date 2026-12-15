@@ -1,0 +1,38 @@
+name: Borromean C3 Orientation Compatibility Stage 568
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_c3_orientation_compatibility_stage568.py"
+      - "certificados/borromean_c3_orientation_compatibility_stage568.json"
+      - ".github/workflows/borromean-c3-orientation-compatibility-stage568.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify C3 orientation compatibility
+        working-directory: scripts
+        run: python borromean_c3_orientation_compatibility_stage568.py
+      - name: Check committed certificate
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          c=json.loads(Path("certificados/borromean_c3_orientation_compatibility_stage568.json").read_text())
+          s=c["summary"]
+          assert s["all_four_component_orientation_choices_checked"]==16
+          assert s["choices_preserving_oriented_C3"]==4
+          assert s["choices_breaking_oriented_C3"]==12
+          assert s["matrix_and_signed_gauss_agree_on_compatibility"]
+          assert s["signed_deck_action_has_order_three_for_all_choices"]
+          print("Stage 568 certificate: PASS")
+          PY

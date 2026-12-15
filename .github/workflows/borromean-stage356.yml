@@ -1,0 +1,44 @@
+name: Borromean Stage 356 certificate
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage356_short_A5_preimage_norm_search.py"
+      - "certificados/borromean_stage342_reidemeister_schreier_kernel.json"
+      - "certificados/borromean_stage353_A5_cocycle_lift_attempt.json"
+      - ".github/workflows/borromean-stage356.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: borromean-stage356-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  verify-stage356:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Generate and verify Stage 356 certificate
+        run: python scripts/borromean_stage356_short_A5_preimage_norm_search.py
+      - name: Commit certificate
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add certificados/borromean_stage356_short_A5_preimage_norm_search.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Add verified Stage 356 short-preimage certificate"
+            git push
+          fi
+      - name: Preserve certificate artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: borromean-stage356-certificate
+          path: certificados/borromean_stage356_short_A5_preimage_norm_search.json
+          if-no-files-found: error

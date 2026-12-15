@@ -1,0 +1,39 @@
+name: Borromean Stage 488 — independent audit of shard 1
+
+on:
+  push:
+    branches: [stage486-four-strand-depth-two-pilot]
+    paths:
+      - "scripts/borromean_stage488_independent_stage486_shard1_audit.py"
+      - ".github/workflows/borromean-stage488-independent-shard1-audit.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: stage488-independent-shard1-audit
+  cancel-in-progress: false
+
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run independent Artin, BFS, and exact Laurent DP audit
+        run: |
+          /usr/bin/time -v -o stage488-independent-resource-usage.txt \
+            python scripts/borromean_stage488_independent_stage486_shard1_audit.py
+          cat stage488-independent-resource-usage.txt
+      - name: Upload independent Stage 488 certificate
+        uses: actions/upload-artifact@v4
+        with:
+          name: stage488-independent-shard1-audit
+          path: |
+            certificados/borromean_stage488_auditoria_independente_integral_stage486_shard1.json
+            stage488-independent-resource-usage.txt
+          if-no-files-found: error

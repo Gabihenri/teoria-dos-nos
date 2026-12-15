@@ -78,3 +78,17 @@ A métrica confiável para chamadas efetivas à DP é exact_profile_dp_evaluatio
 - main permanece em e2aa89dafa53bcb55e5d94ffefb1287ce5b5b1ea.
 
 Esta revisão é estática; não equivale à validação do certificado, à reprodução integral do DP ou à conclusão do piloto.
+
+
+## Segunda verificação operacional e limites dos indicadores — 15/12/2026
+
+Nova consulta ao GitHub Actions confirmou que o run #49575343193 permanece `in_progress`, com a etapa principal de busca ainda ativa, upload pendente e nenhum artefato publicado. O `updated_at` da execução não avançou desde 15:24:11Z. A tentativa de obter logs do job #152651724556 voltou a responder `BlobNotFound`; não há base para concluir que o processo falhou ou travou. A execução está dentro do timeout configurado de 120 minutos.
+
+A leitura do script também estabelece limites adicionais para a interpretação do futuro JSON:
+
+1. O certificado não registra duração, memória de pico nem tempo por raiz. Essas grandezas não podem ser inferidas do contador de avaliações DP.
+2. Os campos `all_rewrite_edges_checked_by_faithful_artin_action`, `all_endpoints_equal_to_root_by_faithful_artin_action` e `all_closure_brackets_exactly_preserved` são gravados como `True` no objeto de caso. A evidência efetiva reside nos filtros/asserts executados durante a geração e o perfilamento, não no valor booleano isolado.
+3. O controle `all_raw_words_accounted_for` testa apenas `raw >= number_of_distinct_representatives`; ele não substitui a reprodução independente da enumeração nem a comparação do hash do shard.
+4. O `exact_profile_dp_evaluations` conta chamadas `run_profile` não atendidas pelo cache, incluindo perfis-base; deve ser reconciliado com a contagem independente de classes cíclicas únicas e não deve ser confundido com cortes percorridos.
+
+Decisão operacional mantida: não cancelar, não duplicar e não ampliar para os 63 shards restantes. Após a conclusão, auditar o JSON, a saída do job quando disponível, o hash/partição das raízes, a BFS e as verificações algébricas; se logs continuarem indisponíveis, declarar explicitamente essa limitação. Branch `main` preservada.

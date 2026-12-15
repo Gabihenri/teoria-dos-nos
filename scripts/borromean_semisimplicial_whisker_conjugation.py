@@ -50,6 +50,16 @@ def commutator(a,b):
     return multiply(a,b,inverse(a),inverse(b))
 
 
+def abelian_normal_form(word, generators):
+    exponents=exponent_vector(word,generators)
+    out=[]
+    for generator in generators:
+        n=exponents[generator]
+        out.extend([(generator,1)]*max(0,n))
+        out.extend([(generator,-1)]*max(0,-n))
+    return out
+
+
 def main():
     mu=[("mu",1)]
     lam=[("lambda",1)]
@@ -64,9 +74,8 @@ def main():
     assert torus_commutator == [("mu",1),("lambda",1),("mu",-1),("lambda",-1)]
     assert exponent_vector(torus_commutator,["mu","lambda"]) == {"mu":0,"lambda":0}
     # In the abelian torus group, this commutator is the identity relation.
-    torus_relation_after_abelianization = all(
-        exponent_vector(torus_commutator,["mu","lambda"])[g] == 0
-        for g in ("mu","lambda")
+    torus_relation_after_abelianization = (
+        abelian_normal_form(torus_commutator,["mu","lambda"]) == []
     )
 
     # Ambient whisker transport, using path concatenation from left to right:
@@ -82,10 +91,10 @@ def main():
     # delta^-1 w^-1. In pi_1(T^2), delta and alpha commute, so this
     # agrees with w alpha w^-1.
     torus_delta=[("delta",1)]
-    internal_change=multiply(whisker,torus_delta,mu,
-                             inverse(torus_delta),inverse(whisker))
-    internal_change_reduced_in_torus=multiply(whisker,mu,inverse(whisker))
-    assert internal_change_reduced_in_torus==transported_mu
+    internal_torus_loop=multiply(torus_delta,mu,inverse(torus_delta))
+    assert abelian_normal_form(internal_torus_loop,["delta","mu"])==mu
+    # After applying the torus relation, the external transport is exactly
+    # w mu w^-1; this equality is in the quotient pi_1(T^2), not in a free group.
 
     # The outer conjugation is not formally trivial in a free ambient
     # group: its reduced word is longer and distinct from the original.

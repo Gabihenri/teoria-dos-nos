@@ -411,4 +411,6 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 
 - [Etapa 229 — Truncamento ideal e as três superfícies de cúspide — 15/12/2026](diario_de_pesquisa/etapa-229-truncamento-cuspides-toros-borromeanos-2026-12-15.md) — constrói os links triangulados dos vértices ideais; obtém três toros com contagens (F,E,V)=(4,6,2),(4,6,2),(24,36,12), verifica lados pareados e links circulares dos 16 vértices.
 
-- [Etapa 230 — Núcleo compacto: truncamento tridimensional da triangulação ideal — 15/12/2026](diario_de_pesquisa/etapa-230-nucleo-compacto-truncamento-tridimensional-2026-12-15.md) — constrói a decomposição poliedral compacta: 16 vértices, 56 arestas, 48 faces e 8 células tridimensionais; χ=0. A subdivisão simplicial global e Alexander–Whitney permanecem pendentes.
+- [Etapa 230 — Núcleo compacto: truncamento tridimensional da triangulação ideal — 15/12/2026](diario_de_pesquisa/etapa-230-nucleo-compacto-truncamento-tridimensional-2026-12-15.md) — conta as órbitas combinatórias das células truncadas; a regularidade das incidências foi corrigida e delimitada na Etapa 231.
+
+- [Etapa 231 — Auditoria das incidências e obstrução à subdivisão simplicial ingênua — 15/12/2026](diario_de_pesquisa/etapa-231-auditoria-incidencias-obstrucao-subdivisao-2026-12-15.md) — detecta oito ocorrências de arestas com extremos identificados e oito hexágonos com incidências repetidas; impede tratar o quociente como CW regular sem subdivisão adicional.

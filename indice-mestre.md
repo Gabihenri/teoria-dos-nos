@@ -1,3 +1,4 @@
+- [Etapa 550 — suficiência da órbita de sinal para isomorfismo dos grupos totais hiperbólicos](diario_de_pesquisa/etapa-550-suficiencia-orbita-sinal-grupos-hiperbolicos-2026-12-15.md) — classificação cohomológica necessária e suficiente na família primitiva com Δ≥7; CI pendente.
 - [Etapa 549 — realização de automorfismos do orbifold e expoentes locais](diario_de_pesquisa/etapa-549-realizacao-automorfismos-orbifold-2026-12-15.md) — Kolbe–Evans, número de rotação e ação local ±1; CI aprovada.
 - [Etapa 548 — isomorfismos abstratos e equivalência de extensões](diario_de_pesquisa/etapa-548-isomorfismos-e-equivalencia-extensoes-2026-12-15.md) — obstrução necessária por órbitas de sinal; CI aprovada.
 - [Etapa 547 — órbitas aritméticas das cirurgias primitivas](diario_de_pesquisa/etapa-547-orbitas-aritmeticas-cirurgias-primitivas-2026-12-15.md) — critério exato de sinais primitivos e órbitas conjuntas; CI aprovada.

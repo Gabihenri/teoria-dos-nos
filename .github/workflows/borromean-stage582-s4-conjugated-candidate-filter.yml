@@ -1,0 +1,44 @@
+name: Borromean S4 Conjugated Candidate Filter Stage 582
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage582_s4_conjugated_candidate_filter.py"
+      - ".github/workflows/borromean-stage582-s4-conjugated-candidate-filter.yml"
+      - "certificados/borromean_stage582_s4_conjugated_candidate_filter.json"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run exact S4 filter
+        run: python scripts/borromean_stage582_s4_conjugated_candidate_filter.py
+      - name: Validate certificate
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          c=json.loads(Path("certificados/borromean_stage582_s4_conjugated_candidate_filter.json").read_text())
+          assert c["stage"]==582
+          assert c["summary"]["candidate_maps_tested"]==151959
+          assert len(c["per_sign_pattern"])==3
+          assert all(x["candidate_maps_tested"]==50653 for x in c["per_sign_pattern"])
+          assert sum(x["candidates_not_separated_by_selected_representation"] for x in c["per_sign_pattern"])==c["summary"]["candidates_not_separated_by_selected_representations"]
+          assert c["summary"]["descent_proved_for_survivors"] is False
+          print("Stage 582 S4 conjugated candidate filter: PASS")
+          PY
+          git diff --exit-code -- certificados/borromean_stage582_s4_conjugated_candidate_filter.json
+      - name: Upload Stage 582 certificate
+        uses: actions/upload-artifact@v4
+        with:
+          name: borromean-stage582-s4-conjugated-filter
+          path: certificados/borromean_stage582_s4_conjugated_candidate_filter.json
+          if-no-files-found: error

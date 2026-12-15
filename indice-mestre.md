@@ -604,3 +604,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 - [Etapa 345 — Comparação limitada por cobordismos torcidos](diario_de_pesquisa/etapa-345-comparacao-limitada-cobordismos-torcidos-2026-12-15.md) — testa testemunhas explícitas `g = h⁻¹σ(h)` para cociclos certificados na Etapa 344; busca limitada.
 
 - [Etapa 346 — Certificados explícitos da ação nos relatores de Schreier](diario_de_pesquisa/etapa-346-certificados-acao-relatores-schreier-2026-12-15.md) — transporta as identidades de fecho normal da Etapa 340 para os oito relatores do núcleo `K` e verifica as expansões no grupo livre ambiente.
+
+- [Etapa 347 — Cohomologia integral da abelianização de K](diario_de_pesquisa/etapa-347-cohomologia-integral-abelianizacao-k-2026-12-15.md) — cálculo de Smith exato de `H^1(C3,K_ab)` e redução dos cociclos a representantes em `[K,K]`.

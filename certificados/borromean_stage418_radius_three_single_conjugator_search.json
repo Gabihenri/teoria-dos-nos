@@ -1,0 +1,106 @@
+{
+  "checks": {
+    "all_candidates_examined": true,
+    "all_distinct_maps_are_signed_permutations": true,
+    "candidate_count_matches_formula": true,
+    "conjugator_set_has_187_reduced_words": true,
+    "no_genuine_conjugated_meridian_image_survives": true,
+    "no_unbounded_completeness_claim": true,
+    "six_distinct_maps_only": true
+  },
+  "interpretation": "For the exact bounded search in which at most one meridian image is conjugated by a freely reduced word of length at most three, the relator-matching criterion accepts 126 syntactic candidates but induces only the six signed-permutation maps already found in Stage 414. No accepted map has a genuinely conjugated meridian image.",
+  "limitations": [
+    "Only one of the three conjugators may be nonempty in a candidate; simultaneous nontrivial q_i are not searched.",
+    "Each conjugator has free reduced length at most three.",
+    "The criterion requires individual relator images to match relators up to cyclic conjugacy and inversion; failure is not proof that a map fails to preserve the normal closure by arbitrary products of conjugates.",
+    "This is not a classification of all automorphisms of the Borromean group.",
+    "No complete based peripheral-system comparison, extension to a homeomorphism of the exterior, or ambient isotopy conclusion is established."
+  ],
+  "results": {
+    "accepted_candidates_with_genuinely_nontrivial_induced_conjugation": 0,
+    "accepted_maps": [
+      {
+        "m1": [
+          -3
+        ],
+        "m2": [
+          -2
+        ],
+        "m3": [
+          -1
+        ]
+      },
+      {
+        "m1": [
+          -2
+        ],
+        "m2": [
+          -1
+        ],
+        "m3": [
+          -3
+        ]
+      },
+      {
+        "m1": [
+          -1
+        ],
+        "m2": [
+          -3
+        ],
+        "m3": [
+          -2
+        ]
+      },
+      {
+        "m1": [
+          1
+        ],
+        "m2": [
+          2
+        ],
+        "m3": [
+          3
+        ]
+      },
+      {
+        "m1": [
+          2
+        ],
+        "m2": [
+          3
+        ],
+        "m3": [
+          1
+        ]
+      },
+      {
+        "m1": [
+          3
+        ],
+        "m2": [
+          1
+        ],
+        "m3": [
+          2
+        ]
+      }
+    ],
+    "accepted_syntactic_candidates": 126,
+    "distinct_induced_generator_maps": 6
+  },
+  "search_space": {
+    "acceptance_criterion": "each relator image is cyclically conjugate to exactly one defining relator or its inverse, with bijective matching",
+    "conjugator_bound": "all freely reduced words of length at most three",
+    "conjugators_per_slot": 187,
+    "empty_conjugator_cases_are_repeated_once_per_slot": true,
+    "nontrivial_conjugators_per_candidate": "at most one of q1,q2,q3; other two are identity",
+    "signed_permutations": 48,
+    "slots": 3,
+    "total_candidates": 26928
+  },
+  "source_presentation": "certificados/borromean_stage329_explicit_wirtinger_isomorphism.json",
+  "stage": 418,
+  "status": "completed_exact_radius_three_single_conjugator_search",
+  "verifier": "scripts/borromean_stage418_radius_three_single_conjugator_search.py"
+}

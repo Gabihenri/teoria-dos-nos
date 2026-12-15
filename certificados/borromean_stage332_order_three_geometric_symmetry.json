@@ -1,0 +1,267 @@
+{
+  "stage": 332,
+  "status": "order_three_automorphism_and_mostow_isometry_certified",
+  "construction": "sigma = psi o tau o phi, where tau cyclically permutes the three Wirtinger meridians",
+  "sigma_on_tietze_generators": {
+    "g68": [
+      [
+        "g68",
+        -1
+      ],
+      [
+        "g665",
+        1
+      ],
+      [
+        "g668",
+        1
+      ]
+    ],
+    "g665": [
+      [
+        "g68",
+        -1
+      ],
+      [
+        "g665",
+        1
+      ]
+    ],
+    "g668": [
+      [
+        "g665",
+        -1
+      ]
+    ]
+  },
+  "sigma_squared": {
+    "g68": [
+      [
+        "g668",
+        -1
+      ],
+      [
+        "g665",
+        -1
+      ]
+    ],
+    "g665": [
+      [
+        "g668",
+        -1
+      ]
+    ],
+    "g668": [
+      [
+        "g665",
+        -1
+      ],
+      [
+        "g68",
+        1
+      ]
+    ]
+  },
+  "sigma_cubed": {
+    "g68": [
+      [
+        "g68",
+        1
+      ]
+    ],
+    "g665": [
+      [
+        "g665",
+        1
+      ]
+    ],
+    "g668": [
+      [
+        "g668",
+        1
+      ]
+    ]
+  },
+  "peripheral_orbit": {
+    "meridian": [
+      [
+        [
+          "g665",
+          1
+        ]
+      ],
+      [
+        [
+          "g68",
+          -1
+        ],
+        [
+          "g665",
+          1
+        ]
+      ],
+      [
+        [
+          "g668",
+          -1
+        ]
+      ]
+    ],
+    "longitude": [
+      [
+        [
+          "g68",
+          -1
+        ],
+        [
+          "g665",
+          1
+        ],
+        [
+          "g668",
+          1
+        ],
+        [
+          "g665",
+          -1
+        ],
+        [
+          "g68",
+          1
+        ],
+        [
+          "g668",
+          -1
+        ]
+      ],
+      [
+        [
+          "g668",
+          -1
+        ],
+        [
+          "g665",
+          -1
+        ],
+        [
+          "g668",
+          1
+        ],
+        [
+          "g665",
+          1
+        ]
+      ],
+      [
+        [
+          "g68",
+          1
+        ],
+        [
+          "g665",
+          -1
+        ],
+        [
+          "g68",
+          -1
+        ],
+        [
+          "g665",
+          1
+        ]
+      ]
+    ],
+    "target_meridians": [
+      [
+        [
+          "m1",
+          1
+        ]
+      ],
+      [
+        [
+          "m2",
+          1
+        ]
+      ],
+      [
+        [
+          "m3",
+          1
+        ]
+      ]
+    ],
+    "target_longitudes": [
+      [
+        [
+          "m2",
+          1
+        ],
+        [
+          "m3",
+          -1
+        ],
+        [
+          "m2",
+          -1
+        ],
+        [
+          "m3",
+          1
+        ]
+      ],
+      [
+        [
+          "m3",
+          1
+        ],
+        [
+          "m1",
+          -1
+        ],
+        [
+          "m3",
+          -1
+        ],
+        [
+          "m1",
+          1
+        ]
+      ],
+      [
+        [
+          "m1",
+          1
+        ],
+        [
+          "m2",
+          -1
+        ],
+        [
+          "m1",
+          -1
+        ],
+        [
+          "m2",
+          1
+        ]
+      ]
+    ]
+  },
+  "checks": {
+    "sigma_is_conjugate_of_cyclic_wirtinger_permutation": true,
+    "sigma_cubed_is_identity_in_free_group": true,
+    "sigma_cycles_the_three_peripheral_meridians": true,
+    "sigma_cycles_the_three_inverse_preferred_longitudes": true,
+    "mostow_prasad_realizes_sigma_by_an_isometry": true,
+    "current_simplicial_automorphism_group_fixes_knot_strand_cusp": true,
+    "sigma_is_not_simplicial_for_current_eight_tetrahedron_complex": true
+  },
+  "interpretation": "The cyclic component permutation is represented on the semisimplicial Tietze basis by an explicit order-three free-group automorphism. By Stage 331 and Mostow-Prasad rigidity it is induced by an order-three isometry. Since every simplicial automorphism of the current eight-tetrahedron pairing complex fixes the knot-strand cusp, this isometry is not simplicial for the current triangulation.",
+  "limitations": [
+    "No pointwise formula for the order-three isometry is computed.",
+    "No sequence of Pachner moves or common refinement realizing the isometry is constructed.",
+    "The order-three symmetry cycles the three component markings; it does not select a preferred component."
+  ],
+  "verifier": "scripts/borromean_stage332_order_three_geometric_symmetry.py"
+}

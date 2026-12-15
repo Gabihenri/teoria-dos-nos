@@ -552,3 +552,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 - [Etapa 304 — Ação de D8 na homologia integral](diario_de_pesquisa/etapa-304-acao-d8-homologia-integral-2026-12-15.md) — deriva a representação em H0, H1 e H2; imagem em H1 isomorfa a C2, núcleo C4.
 
 - [Etapa 305 — Perfis celulares assinados do núcleo D8](diario_de_pesquisa/etapa-305-perfis-celulares-assinados-nucleo-d8-2026-12-15.md) — perfis de ciclos assinados em C0/C1/C2 e Lefschetz; distingue identidade, involução central e elementos de ordem quatro, sem separar r de r⁻¹.
+
+- [Etapa 306 — Ação em flags baricêntricas e conjugação de r e r⁻¹](diario_de_pesquisa/etapa-306-acao-flags-baricentricas-conjugacao-r-inverso-2026-12-15.md) — subdivisão com 72 vértices, 216 arestas e 144 faces; srs=r⁻¹ em todos os flags.

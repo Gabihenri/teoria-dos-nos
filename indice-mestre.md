@@ -410,3 +410,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 - [Etapa 228 — Triangulação ideal explícita do exterior Borromeano — 15/12/2026](diario_de_pesquisa/etapa-228-triangulacao-ideal-borromeanos-2026-12-15.md) — transcreve e audita a triangulação ideal de oito tetraedros (16 pares de faces, três cúspides, oito classes de arestas, valências 4/6/8); ainda não calcula o produto cup.
 
 - [Etapa 229 — Truncamento ideal e as três superfícies de cúspide — 15/12/2026](diario_de_pesquisa/etapa-229-truncamento-cuspides-toros-borromeanos-2026-12-15.md) — constrói os links triangulados dos vértices ideais; obtém três toros com contagens (F,E,V)=(4,6,2),(4,6,2),(24,36,12), verifica lados pareados e links circulares dos 16 vértices.
+
+- [Etapa 230 — Núcleo compacto: truncamento tridimensional da triangulação ideal — 15/12/2026](diario_de_pesquisa/etapa-230-nucleo-compacto-truncamento-tridimensional-2026-12-15.md) — constrói a decomposição poliedral compacta: 16 vértices, 56 arestas, 48 faces e 8 células tridimensionais; χ=0. A subdivisão simplicial global e Alexander–Whitney permanecem pendentes.

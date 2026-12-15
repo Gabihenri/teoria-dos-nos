@@ -1,0 +1,64 @@
+{
+  "Wirtinger_relators": {
+    "1_to_2": {
+      "conjugate_to_target": true,
+      "conjugate_to_target_inverse": false,
+      "inverse_conjugator_q_where_target_inverse_qinv_sigma_q": null,
+      "sigma_cubed_exactly_identity": true,
+      "sigma_source": "m3 m1^-1 m3^-1 m1 m2 m1^-1 m3 m1 m3^-1 m2^-1",
+      "target": "m3 m1^-1 m3^-1 m1 m2 m1^-1 m3 m1 m3^-1 m2^-1",
+      "target_conjugator_q_where_target_qinv_sigma_q": "1"
+    },
+    "2_to_3": {
+      "conjugate_to_target": true,
+      "conjugate_to_target_inverse": false,
+      "inverse_conjugator_q_where_target_inverse_qinv_sigma_q": null,
+      "sigma_cubed_exactly_identity": true,
+      "sigma_source": "m1 m2^-1 m1^-1 m2 m3 m2^-1 m1 m2 m1^-1 m3^-1",
+      "target": "m1 m2^-1 m1^-1 m2 m3 m2^-1 m1 m2 m1^-1 m3^-1",
+      "target_conjugator_q_where_target_qinv_sigma_q": "1"
+    },
+    "3_to_1": {
+      "conjugate_to_target": true,
+      "conjugate_to_target_inverse": false,
+      "inverse_conjugator_q_where_target_inverse_qinv_sigma_q": null,
+      "sigma_cubed_exactly_identity": true,
+      "sigma_source": "m2 m3^-1 m2^-1 m3 m1 m3^-1 m2 m3 m2^-1 m1^-1",
+      "target": "m2 m3^-1 m2^-1 m3 m1 m3^-1 m2 m3 m2^-1 m1^-1",
+      "target_conjugator_q_where_target_qinv_sigma_q": "1"
+    }
+  },
+  "action": "sigma(m1)=m2, sigma(m2)=m3, sigma(m3)=m1",
+  "candidate_closure_relators": {
+    "1_to_2": {
+      "conjugate_to_target": false,
+      "conjugate_to_target_inverse": false,
+      "inverse_conjugator_q_where_target_inverse_qinv_sigma_q": null,
+      "sigma_cubed_exactly_identity": true,
+      "sigma_source": "m3 m2^-1 m1 m2 m3^-1 m2^-1 m1^-1 m2 m1 m2 m3 m2^-1 m1^-1 m2 m3^-1 m2^-1",
+      "target": "m2^-1 m3^-1 m1^-1 m3 m1 m2 m1^-1 m3^-1 m1 m3",
+      "target_conjugator_q_where_target_qinv_sigma_q": null
+    },
+    "2_to_3": {
+      "conjugate_to_target": false,
+      "conjugate_to_target_inverse": false,
+      "inverse_conjugator_q_where_target_inverse_qinv_sigma_q": null,
+      "sigma_cubed_exactly_identity": true,
+      "sigma_source": "m3^-1 m1^-1 m2^-1 m1 m2 m3 m2^-1 m1^-1 m2 m1",
+      "target": "m3^-1 m3^-1 m1^-1 m3 m1 m2^-1 m1^-1 m3^-1 m1 m3 m1 m2 m1^-1 m3 m1 m2^-1 m1^-1 m3^-1 m1^-1 m3 m1 m2 m1^-1 m3^-1 m1 m3",
+      "target_conjugator_q_where_target_qinv_sigma_q": null
+    },
+    "3_to_1": {
+      "conjugate_to_target": false,
+      "conjugate_to_target_inverse": false,
+      "inverse_conjugator_q_where_target_inverse_qinv_sigma_q": null,
+      "sigma_cubed_exactly_identity": true,
+      "sigma_source": "m1^-1 m1^-1 m2^-1 m1 m2 m3^-1 m2^-1 m1^-1 m2 m1 m2 m3 m2^-1 m1 m2 m3^-1 m2^-1 m1^-1 m2^-1 m1 m2 m3 m2^-1 m1^-1 m2 m1",
+      "target": "m2 m1^-1 m3 m1 m2^-1 m1^-1 m3^-1 m1 m3 m1 m2 m1^-1 m3^-1 m1 m2^-1 m1^-1",
+      "target_conjugator_q_where_target_qinv_sigma_q": null
+    }
+  },
+  "limitations": "These are free-group conjugacy tests for the listed relators under the literal generator permutation. They do not determine equality of normal closures, automorphism conjugacy, the induced action on two-sided ideals, or equivalence of peripheral systems.",
+  "method": "exact free reduction and cyclic reduction in F3; conjugacy witnesses verified by direct substitution",
+  "stage": 396
+}

@@ -1,5 +1,83 @@
 {
   "stage": 474,
-  "status": "pending_workflow_execution",
+  "status": "joint_conjugacy_cyclic_cut_optimization_passed",
+  "search": "All conjugators of length 0, 1, or 2; for each, all cyclic cuts of x beta x^{-1}.",
+  "objective_order": [
+    "peak_total_support_terms",
+    "peak_support_per_state",
+    "peak_coefficient_bits",
+    "peak_live_states",
+    "shorter_word",
+    "shorter_conjugator",
+    "lexicographic_tiebreak"
+  ],
+  "cases": [
+    {
+      "strands": 2,
+      "base_crossings": 32,
+      "conjugators_tested": 7,
+      "combined_presentations_tested": 244,
+      "best_candidate": {
+        "conjugator": [],
+        "cyclic_shift": 5,
+        "objective": [
+          11,
+          10,
+          1,
+          2
+        ]
+      },
+      "all_conjugates_exactly_preserve_closure_bracket": true
+    },
+    {
+      "strands": 3,
+      "base_crossings": 24,
+      "conjugators_tested": 21,
+      "combined_presentations_tested": 576,
+      "best_candidate": {
+        "conjugator": [],
+        "cyclic_shift": 13,
+        "objective": [
+          59,
+          17,
+          9,
+          5
+        ]
+      },
+      "all_conjugates_exactly_preserve_closure_bracket": true
+    },
+    {
+      "strands": 4,
+      "base_crossings": 16,
+      "conjugators_tested": 43,
+      "combined_presentations_tested": 844,
+      "best_candidate": {
+        "conjugator": [],
+        "cyclic_shift": 11,
+        "objective": [
+          66,
+          7,
+          5,
+          14
+        ]
+      },
+      "all_conjugates_exactly_preserve_closure_bracket": true
+    }
+  ],
+  "checks": {
+    "all_three_witnesses_tested": true,
+    "all_conjugates_match_base_exactly": true,
+    "all_cyclic_cuts_included": true,
+    "joint_best_no_worse_than_base": true
+  },
+  "interpretation": [
+    "A total of 244, 576 and 844 conjugate/cyclic presentations were profiled for 2, 3 and 4 strands, respectively.",
+    "In all three cases the joint optimum is the original braid with only the cyclic cut found in Stage 472; no short nontrivial conjugator improved that joint optimum.",
+    "This refines the Stage 473 result: short conjugation can improve the unrotated profile, but after allowing all cyclic cuts of each conjugate, the best representative among this finite set remains the original conjugacy representative.",
+    "The exact closure bracket was checked for every short conjugator; cyclic cuts preserve it by conjugacy.",
+    "No global minimum over all braid representatives is claimed."
+  ],
+  "previous_comparison": "Stage 472 best objective: [11,10,1,2], [59,17,9,5], [66,7,5,14].",
+  "workflow_run": "https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49545709598",
   "verifier": "scripts/borromean_stage474_joint_conjugacy_cut_optimizer.py"
 }

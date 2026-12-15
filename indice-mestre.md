@@ -656,3 +656,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 - [Etapa 371 — Órbitas de cruzamentos mistos sob simetria cíclica](diario_de_pesquisa/etapa-371-orbitas-cruzamentos-mistos-equivariantes-2026-12-15.md) — divisibilidade por três e classificação combinatória do caso de igualdade, sob hipótese explícita de equivariância diagramática.
 
 - [Etapa 372 — Modelo candidato pelo eixo de uma trança fechada](diario_de_pesquisa/etapa-372-modelo-eixo-tranca-fechada-2026-12-15.md) — fecho de (σ₁σ₂⁻¹)³ e eixo de trança com vetor de ligações (1,1,1); identificação com o eixo fixo geométrico permanece aberta.
+
+- [Etapa 373 — Grupo periférico do eixo no modelo de trança fechada](diario_de_pesquisa/etapa-373-grupo-periferico-eixo-tranca-2026-12-15.md) — apresentação exata (F_3\rtimes_\beta\mathbb Z), meridiano (t), longitude (x_1x_2x_3); identificação com o eixo geométrico original permanece em aberto.

@@ -16,7 +16,7 @@ induzida por automorfismos abstratos de
 
 Usamos o teorema de Nielsen para grupos Fuchsianos finitely generated de Zieschang:
 
-H. Zieschang, “On the Homeotopy Groups of Surfaces”, *Mathematische Annalen* 206 (1973), 1–21. DOI: 10.1007/BF013_shape? (referência bibliográfica a conferir; o exemplar consultado identifica Math. Ann. 206, 1–21 (1973)).
+H. Zieschang, “On the Homeotopy Groups of Surfaces”, *Mathematische Annalen* 206 (1973), 1–21. O exemplar consultado identifica *Math. Ann.* 206, 1–21 (1973); DOI não incluído por não ter sido confirmado.
 
 Na formulação do artigo, §8, Teorema (8.1), uma automorfia de um grupo Fuchsiano da apresentação canônica é geométrica se e somente se preserva, até conjugação e potência, os geradores periféricos correspondentes às componentes de borda. Para um orbifold fechado não há geradores de borda/periféricos desse tipo: a condição é vazia. Logo, neste caso, toda automorfia abstrata é geométrica. A discussão do caso geral, incluindo reversões de orientação, é remetida ao §11.
 

@@ -39,7 +39,7 @@ com
 \[
 S^2=I,\qquad SRS^{-1}=R^{-1}.
 \]
-O centralizador é \(\langle R\rangle\cong C_6\); o normalizador tem estrutura diedral \(D_{12}\).
+Identificando Λ com os inteiros de Eisenstein Z[ζ₆], a matriz R é multiplicação por ζ₆. Uma matriz integral que comuta com R é multiplicação por uma unidade de Z[ζ₆]; as unidades são exatamente ±1, ±ζ₆, ±ζ₆², formando C₆. Uma matriz que conjuga R a R⁻¹ é a conjugação complexa seguida da multiplicação por uma dessas unidades. Logo o normalizador inteiro é exatamente ⟨R,S⟩≅D₁₂, e o centralizador é ⟨R⟩≅C₆.
 
 A parte \(\langle R\rangle\) corresponde a conjugação por rotações já pertencentes a \(\Gamma_6\), portanto é interior. Não aparecem classes adicionais vindas de translações fracionárias: \(\det(R-I)=1\), de modo que \((R-I)\Lambda=\Lambda\), e a classe de cociclo de translação é trivial. Pelo segundo teorema de Bieberbach, os automorfismos abstratos são realizados por conjugação afim. Consequentemente,
 \[

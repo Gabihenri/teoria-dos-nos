@@ -74,6 +74,7 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa 109 — Convenção da soma e permutação dos endpoints — 14/12/2026](etapa-109-convencao-soma-e-permutacao-endpoints-2026-12-14.md) — mostra por que a figura final de T_b não determina os rótulos nem a classe modular da rotação.
 - [Etapa 110 — Semântica da orientação e da rotina rotate no kht++ — 14/12/2026](etapa-110-semantica-orientacao-e-rotate-khtpp-2026-12-14.md) — audita documentação e código-fonte do kht++; não confunde a rotina interna com a rotação espacial de §7.8.
 - [Etapa 111 — Rastreador dos cortes nas palavras do atlas — 14/12/2026](etapa-111-rastreador-cortes-palavras-atlas-2026-12-14.md) — rastreamento passo a passo das palavras kht++ de T4_1 e Tb, sem inferir indevidamente a marcação da Conway sphere.
+- [Etapa 112 — Auditoria e correção do rastreador de T_b — 14/12/2026](etapa-112-auditoria-correcoes-rastreador-tb-2026-12-14.md) — reexecução independente das palavras de Morse e correção da tabela intermediária de T_b.
 - [Estabilidade local C1 de arcos próprios — 14/12/2026](estabilidade-C1-arcos-2026-12-14.md)
 - [Raio geométrico explícito de estabilidade — 14/12/2026](raio-geometrico-estabilidade-2026-12-14.md)
 - [Auditoria: reach, thickness e estabilidade de arcos — 14/12/2026](auditoria-reach-thickness-arcos-2026-12-14.md)

@@ -1,0 +1,211 @@
+{
+  "base_profile_without_rotation": [
+    93,
+    10,
+    6,
+    14
+  ],
+  "best_canonical_profile": [
+    66,
+    7,
+    5,
+    14
+  ],
+  "best_profile": [
+    66,
+    7,
+    5,
+    14
+  ],
+  "counts": {
+    "base_polynomial_reference_evaluations_outside_cache": 1,
+    "candidate_cut_comparisons": 119752,
+    "cyclic_conjugate_classes": 3860,
+    "directed_edges": 6722,
+    "distinct_braid_elements": 469,
+    "distinct_cyclic_rotations_profiled": 119752,
+    "endpoints_summed_per_root": 3852,
+    "exact_closure_polynomial_matches": 119752,
+    "layer_1_new_states_summed_per_root": 185,
+    "layer_2_new_states_summed_per_root": 3667,
+    "raw_words_length_at_most_4": 1555,
+    "roots_with_strict_improvement": 0,
+    "shard_roots": 8,
+    "total_profile_calculations_including_reference": 119753
+  },
+  "date": "2026-12-15",
+  "elapsed_seconds": 123.538,
+  "limitations": [
+    "Only shard 1/64, four strands, BFS depth 2, intermediate word length at most 8.",
+    "Does not close full braid-word equivalence classes, solve braid conjugacy, include Markov moves, or prove global optimality."
+  ],
+  "method": "Standalone implementation: direct Artin action on F4, independently generated bounded Artin-presentation BFS, independent union-find frontier DP and exact sparse integer Laurent arithmetic.",
+  "per_root": [
+    {
+      "bounded_best_profile": [
+        66,
+        7,
+        5,
+        14
+      ],
+      "bounded_best_shift": 12,
+      "canonical_profile": [
+        66,
+        7,
+        5,
+        14
+      ],
+      "canonical_shift": 12,
+      "endpoints": 159,
+      "root_index": 0,
+      "strict_improvement": false
+    },
+    {
+      "bounded_best_profile": [
+        66,
+        7,
+        5,
+        14
+      ],
+      "bounded_best_shift": 14,
+      "canonical_profile": [
+        66,
+        7,
+        5,
+        14
+      ],
+      "canonical_shift": 14,
+      "endpoints": 430,
+      "root_index": 1,
+      "strict_improvement": false
+    },
+    {
+      "bounded_best_profile": [
+        66,
+        7,
+        5,
+        14
+      ],
+      "bounded_best_shift": 14,
+      "canonical_profile": [
+        66,
+        7,
+        5,
+        14
+      ],
+      "canonical_shift": 14,
+      "endpoints": 408,
+      "root_index": 2,
+      "strict_improvement": false
+    },
+    {
+      "bounded_best_profile": [
+        66,
+        7,
+        5,
+        14
+      ],
+      "bounded_best_shift": 15,
+      "canonical_profile": [
+        66,
+        7,
+        5,
+        14
+      ],
+      "canonical_shift": 15,
+      "endpoints": 591,
+      "root_index": 3,
+      "strict_improvement": false
+    },
+    {
+      "bounded_best_profile": [
+        66,
+        7,
+        5,
+        14
+      ],
+      "bounded_best_shift": 15,
+      "canonical_profile": [
+        66,
+        7,
+        5,
+        14
+      ],
+      "canonical_shift": 15,
+      "endpoints": 568,
+      "root_index": 4,
+      "strict_improvement": false
+    },
+    {
+      "bounded_best_profile": [
+        66,
+        7,
+        5,
+        14
+      ],
+      "bounded_best_shift": 15,
+      "canonical_profile": [
+        66,
+        7,
+        5,
+        14
+      ],
+      "canonical_shift": 15,
+      "endpoints": 564,
+      "root_index": 5,
+      "strict_improvement": false
+    },
+    {
+      "bounded_best_profile": [
+        66,
+        7,
+        5,
+        14
+      ],
+      "bounded_best_shift": 15,
+      "canonical_profile": [
+        66,
+        7,
+        5,
+        14
+      ],
+      "canonical_shift": 15,
+      "endpoints": 566,
+      "root_index": 6,
+      "strict_improvement": false
+    },
+    {
+      "bounded_best_profile": [
+        66,
+        7,
+        5,
+        14
+      ],
+      "bounded_best_shift": 15,
+      "canonical_profile": [
+        66,
+        7,
+        5,
+        14
+      ],
+      "canonical_shift": 15,
+      "endpoints": 566,
+      "root_index": 7,
+      "strict_improvement": false
+    }
+  ],
+  "representative_sha256": "f0db3c65dd387b7431798d48a57ad6c437688c29af2e01dadd72105d67451dae",
+  "source": {
+    "artifact_id": 16901622300,
+    "artifact_name": "stage488-independent-shard1-audit",
+    "artifact_zip_sha256": "019d4f69d79c28ec382fb9e57529a8592735c9b78d89565a15c170d8c1d3aef8",
+    "branch": "stage486-four-strand-depth-two-pilot",
+    "extracted_json_sha256": "df43282879cc2cd8c58998c30219e015bd34f1632e11280171cb9d321bda83c5",
+    "independent_verifier_script_blob_sha": "c32ccff686f90e1a68cde29e269cd301850a65d5",
+    "repository": "Gabihenri/teoria-dos-nos",
+    "resource_usage_file": "stage488-independent-resource-usage.txt",
+    "workflow_run_id": 49583713227
+  },
+  "stage": 488,
+  "status": "independent_full_reproduction_of_stage486_shard1_passed"
+}

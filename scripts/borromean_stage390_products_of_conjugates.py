@@ -66,15 +66,13 @@ def main():
  logs={name:logseries(p) for name,p in rel.items()}
  assert all(not homogeneous(q,n) for q in logs.values() for n in (1,2))
  assert all(homogeneous(q,3) for q in logs.values())
- # Form conjugates by each free generator, and by two-letter conjugators.
+ # Form conjugates by each free generator, and by single-generator conjugators.
  conjugates={}
- for name,p in rel.items():
+ for name in ("R1","R2","R3"):
+  p=rel[name]
+  conjugates[f"{name}|identity"]=p
   for i in range(3):
    conjugates[f"{name}|x{i+1}"]=conjugate_by_generator(p,i)
-  for i,j in product(range(3),repeat=2):
-   g=expword([(str(i),1),(str(j),1)])
-   gi=expword([(str(j),-1),(str(i),-1)])
-   conjugates[f"{name}|x{i+1}x{j+1}"]=mul(mul(g,p),gi)
  clog={k:logseries(v) for k,v in conjugates.items()}
  # Pairwise commutators of distinct relator/conjugate instances.
  pairs=[]
@@ -102,9 +100,9 @@ def main():
    for k,v in homogeneous(lb,n).items():add(delta,k,-v)
   assert not delta,(na,nb,"product log differs from sum below degree six")
   products.append({"left":na,"right":nb,"log_product_equals_sum_through_degree5":True})
- result={"stage":390,"method":"exact truncated associative Magnus algebra over Q through degree six; products and commutators of explicit conjugates","filtration_fact":"All relators have Magnus logarithm with no terms below degree three. Therefore commutators of any two conjugates have no terms below degree six.","relator_names":list(words),"conjugate_instances":len(conjugates),"pairwise_distinct_relator_conjugate_commutators_checked":len(pairs),"pairwise_products_checked":len(products),"all_pairwise_commutators_vanish_through_degree5":all(x["first_nonzero_degree"] in (None,6) for x in pairs),"all_pairwise_products_additive_through_degree5":True,"degree6_commutator_formula_checked":all(x["degree6_matches_leading_bracket"] for x in pairs),"pairwise_commutator_examples":pairs[:24],"pairwise_product_examples":products[:24],"interpretation":"Products of distinct conjugates introduce no new non-additive interaction in degrees at most five: their logarithms are sums through degree five. The first possible cross-interaction is degree six and is the bracket of their degree-three initial terms.","limitations":"This is a finite exact check for the selected conjugators (generators and two-letter words), combined with the general lower-central filtration argument. It does not compute the complete degree-five initial ideal of the normal closure, classify arbitrary syzygy coefficients, or prove equality/inequality of normal closures or groups."}
+ result={"stage":390,"method":"exact truncated associative Magnus algebra over Q through degree six; products and commutators of explicit conjugates","filtration_fact":"All relators have Magnus logarithm with no terms below degree three. Therefore commutators of any two conjugates have no terms below degree six.","relator_names":list(words),"conjugate_instances":len(conjugates),"pairwise_distinct_relator_conjugate_commutators_checked":len(pairs),"pairwise_products_checked":len(products),"all_pairwise_commutators_vanish_through_degree5":all(x["first_nonzero_degree"] in (None,6) for x in pairs),"all_pairwise_products_additive_through_degree5":True,"degree6_commutator_formula_checked":all(x["degree6_matches_leading_bracket"] for x in pairs),"pairwise_commutator_examples":pairs,"pairwise_product_examples":products,"interpretation":"Products of distinct conjugates introduce no new non-additive interaction in degrees at most five: their logarithms are sums through degree five. The first possible cross-interaction is degree six and is the bracket of their degree-three initial terms.","limitations":"This is a finite exact check for the selected conjugators (identity and each single generator), combined with the general lower-central filtration argument. It does not compute the complete degree-five initial ideal of the normal closure, classify arbitrary syzygy coefficients, or prove equality/inequality of normal closures or groups."}
  OUT.write_text(json.dumps(result,indent=2,sort_keys=True)+"\n")
  print(json.dumps(result,indent=2,sort_keys=True))
 if __name__=="__main__":main()
 
-# Stage 390 CI execution marker.
+

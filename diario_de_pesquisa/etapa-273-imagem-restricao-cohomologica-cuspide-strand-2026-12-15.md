@@ -69,10 +69,8 @@ Na base \((\alpha_1,\alpha_2,\alpha_3)\) do domínio e na base dual \(([u_\mu],[
 \boxed{
 [i_s^*]=
 \begin{pmatrix}
-0&0&0\\
-\vdots&\vdots&\vdots\\
-1&\text{na coluna }s&0\\
-\vdots&\vdots&\vdots
+\delta_{1s}&\delta_{2s}&\delta_{3s}\\
+0&0&0
 \end{pmatrix}
 }
 \]

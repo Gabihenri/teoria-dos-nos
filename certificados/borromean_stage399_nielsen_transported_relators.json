@@ -1,0 +1,332 @@
+{
+  "candidate_relator_transport": {
+    "r1": {
+      "conjugate": {
+        "A": false,
+        "B": false
+      },
+      "conjugate_inverse": {
+        "A": false,
+        "B": false
+      },
+      "cyclically_reduced_length": 12,
+      "equal": {
+        "A": false,
+        "B": false
+      },
+      "length": 12,
+      "word": [
+        [
+          "g68",
+          -1
+        ],
+        [
+          "g668",
+          -1
+        ],
+        [
+          "g68",
+          1
+        ],
+        [
+          "g665",
+          -1
+        ],
+        [
+          "g668",
+          1
+        ],
+        [
+          "g665",
+          1
+        ],
+        [
+          "g668",
+          -1
+        ],
+        [
+          "g665",
+          1
+        ],
+        [
+          "g68",
+          -1
+        ],
+        [
+          "g668",
+          1
+        ],
+        [
+          "g68",
+          1
+        ],
+        [
+          "g665",
+          -1
+        ]
+      ]
+    },
+    "r2": {
+      "conjugate": {
+        "A": false,
+        "B": false
+      },
+      "conjugate_inverse": {
+        "A": false,
+        "B": false
+      },
+      "cyclically_reduced_length": 10,
+      "equal": {
+        "A": false,
+        "B": false
+      },
+      "length": 10,
+      "word": [
+        [
+          "g665",
+          -1
+        ],
+        [
+          "g68",
+          1
+        ],
+        [
+          "g668",
+          1
+        ],
+        [
+          "g665",
+          -1
+        ],
+        [
+          "g668",
+          -1
+        ],
+        [
+          "g665",
+          1
+        ],
+        [
+          "g68",
+          -1
+        ],
+        [
+          "g668",
+          1
+        ],
+        [
+          "g665",
+          1
+        ],
+        [
+          "g668",
+          -1
+        ]
+      ]
+    },
+    "r3": {
+      "conjugate": {
+        "A": false,
+        "B": false
+      },
+      "conjugate_inverse": {
+        "A": false,
+        "B": false
+      },
+      "cyclically_reduced_length": 20,
+      "equal": {
+        "A": false,
+        "B": false
+      },
+      "length": 22,
+      "word": [
+        [
+          "g668",
+          1
+        ],
+        [
+          "g668",
+          1
+        ],
+        [
+          "g665",
+          -1
+        ],
+        [
+          "g668",
+          -1
+        ],
+        [
+          "g68",
+          1
+        ],
+        [
+          "g665",
+          -1
+        ],
+        [
+          "g668",
+          1
+        ],
+        [
+          "g665",
+          1
+        ],
+        [
+          "g668",
+          -1
+        ],
+        [
+          "g665",
+          1
+        ],
+        [
+          "g68",
+          -1
+        ],
+        [
+          "g668",
+          -1
+        ],
+        [
+          "g68",
+          1
+        ],
+        [
+          "g665",
+          -1
+        ],
+        [
+          "g668",
+          1
+        ],
+        [
+          "g665",
+          -1
+        ],
+        [
+          "g668",
+          -1
+        ],
+        [
+          "g665",
+          1
+        ],
+        [
+          "g68",
+          -1
+        ],
+        [
+          "g668",
+          1
+        ],
+        [
+          "g665",
+          1
+        ],
+        [
+          "g668",
+          -1
+        ]
+      ]
+    }
+  },
+  "conclusion": "The candidate closure relators have been transported into the certified Stage 329 free basis. The tests decide only equality or individual conjugacy with the two displayed semisimplicial relators and their inverses. Failure does not decide membership in their normal closure or equality of normal closures.",
+  "limitations": [
+    "No normal-closure membership algorithm or product-of-conjugates certificate is supplied.",
+    "The candidate-to-Wirtinger generator marking remains provisional.",
+    "The Stage 329 algebraic isomorphism applies to the semisimplicial presentation, not automatically to the closed-braid candidate presentation."
+  ],
+  "next": "If direct conjugacy fails, construct explicit products of conjugates of A,B and their inverses for each transported r_i, and conversely express A,B in the normal closure of the transported candidate relators; otherwise investigate a non-identity Nielsen marking.",
+  "psi": "m1->g665; m2->g68^-1*g665; m3->g668^-1",
+  "stage": 399,
+  "stage318_distinct_relators": 2,
+  "stage329_phi_psi_inverse_check": true,
+  "stage329_source_relators": [
+    [
+      [
+        "g68",
+        -1
+      ],
+      [
+        "g665",
+        1
+      ],
+      [
+        "g668",
+        1
+      ],
+      [
+        "g665",
+        -1
+      ],
+      [
+        "g68",
+        1
+      ],
+      [
+        "g665",
+        1
+      ],
+      [
+        "g68",
+        -1
+      ],
+      [
+        "g668",
+        -1
+      ],
+      [
+        "g68",
+        1
+      ],
+      [
+        "g665",
+        -1
+      ]
+    ],
+    [
+      [
+        "g68",
+        -1
+      ],
+      [
+        "g665",
+        1
+      ],
+      [
+        "g668",
+        -1
+      ],
+      [
+        "g665",
+        -1
+      ],
+      [
+        "g668",
+        1
+      ],
+      [
+        "g68",
+        1
+      ],
+      [
+        "g665",
+        -1
+      ],
+      [
+        "g668",
+        -1
+      ],
+      [
+        "g665",
+        1
+      ],
+      [
+        "g668",
+        1
+      ]
+    ]
+  ],
+  "transport": "x_i -> m_i -> psi(m_i) in the Stage 329 Tietze basis (g665,g68,g668)"
+}

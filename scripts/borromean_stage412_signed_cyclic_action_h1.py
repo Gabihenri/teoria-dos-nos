@@ -36,7 +36,6 @@ def main():
     assert s373["stage"]==373 and s397["stage"]==397 and s411["stage"]==411
 
     gamma=s373["automorphisms"]["gamma"]
-    gamma_images=[signed_letter([1 if g=="x1" else 2 if g=="x2" else 3 for g,e in gamma[f"x{i}"] if e==1]) for i in (1,2,3)]
     # Verify the Artin images have the cyclic permutation on H1, even
     # though two of the free words are conjugated/nontrivial.
     gamma_H1=[[0]*3 for _ in range(3)]

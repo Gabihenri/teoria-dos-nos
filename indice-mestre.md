@@ -684,3 +684,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 - [Etapa 385 — Obstrução por conjugação em grau 4](diario_de_pesquisa/etapa-385-obstrucao-conjugacao-grau-quatro-2026-12-15.md) — teste exato de que as discrepâncias não são eliminadas por conjugação individual dos relatores sob marcação fixa.
 
 - [Etapa 386 — Ideal inicial de grau quatro e conjugações cruzadas](diario_de_pesquisa/etapa-386-ideal-inicial-grau-quatro-conjugacoes-cruzadas-2026-12-15.md) — teste do espaço completo gerado por [Xj,Lk] para as duas classes independentes de grau 3.
+
+- [Etapa 387 — Levantamento da sinergia entre relatores em grau quatro](diario_de_pesquisa/etapa-387-sinergia-relatores-syzygy-grau-quatro-2026-12-15.md) — a syzygy (1,1,1) levanta sem defeito adicional no quociente de grau 4.

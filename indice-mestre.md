@@ -10,6 +10,8 @@
 
 ## Seções do repositório
 
+- [Etapa 452 — modelos paramétricos locais dos movimentos de Reidemeister](diario_de_pesquisa/etapa-452-modelos-parametricos-locais-reidemeister-2026-12-15.md) — unifica modelos explícitos para RI, RII e RIII; auditoria algébrica e CI pendente.
+
 - [Fundamentos](fundamentos/README.md)
   - [Fundamentos I — Nós, enlaces e equivalência](fundamentos/01-nos-enlaces-equivalencia.md)
   - [Fundamentos II — Prova do teorema de Reidemeister, caso suave](fundamentos/02-teorema-reidemeister-prova-suave.md)

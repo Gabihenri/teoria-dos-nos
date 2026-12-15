@@ -1,0 +1,70 @@
+{
+  "stage": 328,
+  "status": "peripheral_words_expressed_exactly_in_three_generator_tietze_basis",
+  "source_tietze_certificate": "certificados/borromean_stage318_tietze_loop_reduction.json",
+  "source_peripheral_certificate": "certificados/borromean_peripheral_pi1_words.json",
+  "eliminations_reversed": 670,
+  "remaining_generators": [
+    "g665",
+    "g668",
+    "g68"
+  ],
+  "peripheral_words": {
+    "mu_strand": {
+      "original_length": 2,
+      "reduced_word": [
+        [
+          "g665",
+          1
+        ]
+      ],
+      "reduced_length": 1
+    },
+    "lambda_strand": {
+      "original_length": 6,
+      "reduced_word": [
+        [
+          "g68",
+          -1
+        ],
+        [
+          "g665",
+          1
+        ],
+        [
+          "g668",
+          1
+        ],
+        [
+          "g665",
+          -1
+        ],
+        [
+          "g68",
+          1
+        ],
+        [
+          "g668",
+          -1
+        ]
+      ],
+      "reduced_length": 6,
+      "factorization": "g68^-1 (g665 g668 g665^-1) g68 g668^-1"
+    }
+  },
+  "checks": {
+    "all_elimination_substitutions_reversed": true,
+    "meridian_reduces_to_g665": true,
+    "longitude_reduces_to_six_letter_word": true,
+    "longitude_matches_exact_six_letter_expression": true,
+    "both_words_use_only_remaining_generators": true
+  },
+  "interpretation": "The computational cusp meridian is represented by the single remaining generator g665 in the reduced presentation. Its longitude is g68^-1[g665,g668]g68. This is an exact coordinate description in the Tietze basis and may constrain a future marked identification.",
+  "limitations": [
+    "The generators g68, g665, g668 are not identified with m1, m2, m3.",
+    "The expression of the peripheral words in a three-generator presentation is not a map to the Wirtinger presentation.",
+    "No based path to a named diagram arc is constructed.",
+    "The longitude's preferred normalization and orientation are understood only through the previous peripheral sign comparison."
+  ],
+  "verifier": "scripts/borromean_stage328_peripheral_words_tietze_coordinates.py"
+}

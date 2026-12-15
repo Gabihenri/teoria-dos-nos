@@ -1,0 +1,23 @@
+name: Central Extension Sign-Orbit Sufficiency Stage 550
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/central_extension_sign_orbits_stage550.py"
+      - ".github/workflows/central-extension-sign-orbits-stage550.yml"
+      - "diario_de_pesquisa/etapa-550-suficiencia-orbita-sinal-grupos-hiperbolicos-2026-12-15.md"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify primitive hyperbolic surgery sign orbits
+        run: python scripts/central_extension_sign_orbits_stage550.py

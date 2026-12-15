@@ -1,5 +1,27 @@
 {
   "stage": 462,
-  "status": "pending_workflow_execution",
+  "status": "verified_exact_symbolic_checks_and_ci_success",
+  "convention": {
+    "Jones_variable": "q=A^(-4)",
+    "unknot": "1",
+    "skein_relation": "q^(-1)V(L+) - q V(L-) = (q^(1/2)-q^(-1/2)) V(L0)",
+    "L0": "oriented smoothing"
+  },
+  "checks": {
+    "trefoil_plus_expected": true,
+    "crossing_changed_trefoil_is_unknot": true,
+    "trefoil_smoothing_is_positive_hopf": true,
+    "trefoil_skein_relation": true,
+    "positive_hopf_expected": true,
+    "two_component_unlink_expected": true,
+    "hopf_smoothing_is_unknot": true,
+    "hopf_skein_relation": true,
+    "mirror_trefoil_expected": true,
+    "mirror_crossing_changed_is_unknot": true,
+    "mirror_trefoil_skein_relation": true,
+    "mirror_skein_matches_q_inversion": true
+  },
+  "ci_run": 49541366614,
+  "note": "Initial run exposed incorrect L+/L- roles in the mirrored triple. Corrected by swapping the mirrored crossing roles; second run passed.",
   "verifier": "scripts/borromean_stage462_jones_skein.py"
 }

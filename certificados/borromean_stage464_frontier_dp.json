@@ -1,5 +1,43 @@
 {
   "stage": 464,
-  "status": "pending_workflow_execution",
+  "status": "verified_exact_frontier_dp_and_ci_success",
+  "algorithm": "dynamic programming over canonical set partitions of top terminals and current frontier endpoints",
+  "initialization": "top terminals are identified pairwise with the initial frontier",
+  "state_space_bound": "Bell(2n) canonical partitions for n-strand braid width",
+  "comparisons": {
+    "exhaustive_words": 148,
+    "aggregate_frontier_states": 1212,
+    "bruteforce_leaves": 1950,
+    "all_exactly_equal_to_stage460": true
+  },
+  "benchmarks": {
+    "2_strands_14_crossings_case_1": {
+      "max_live_states": 2,
+      "transitions": 54,
+      "bruteforce_leaves": 16384,
+      "exact_match": true
+    },
+    "3_strands_12_crossings_case_2": {
+      "max_live_states": 5,
+      "transitions": 88,
+      "bruteforce_leaves": 4096,
+      "exact_match": true
+    },
+    "3_strands_12_crossings_case_3": {
+      "max_live_states": 5,
+      "transitions": 100,
+      "bruteforce_leaves": 4096,
+      "exact_match": true
+    }
+  },
+  "checks": {
+    "all_exhaustive_small_words_match_state_sum": true,
+    "all_three_long_benchmarks_match_state_sum": true,
+    "initial_boundary_identification_corrected": true,
+    "canonical_partition_aggregation_exact": true,
+    "closed_components_accounted_at_projection": true
+  },
+  "ci_run": 49542553062,
+  "note": "First CI run exposed incorrect initialization: the initial top terminals and current frontier were not identified. This was corrected; the second run passed. A subsequent bookkeeping correction preserves both distinct 3-strand benchmark records.",
   "verifier": "scripts/borromean_stage464_frontier_dp.py"
 }

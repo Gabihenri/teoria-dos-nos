@@ -425,3 +425,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa 211 — Critério integral e ausência de torção nas camadas dos Borromeanos — 15/12/2026](etapa-211-criterio-integral-torsao-borromeanos-2026-12-15.md) — estende a mildness a todas as características pelo certificado combinatório de Anick e prova que as camadas da série central inferior são livres abelianas; em particular, G₉/G₁₀ ≅ Z⁹⁴⁰.
 
 - [Etapa 212 — Fatoração dos relatores de Wirtinger e comparação no graduado — 15/12/2026](etapa-212-fatoracao-wirtinger-comparacao-graduado-2026-12-15.md) — fatorações exatas dos três relatores e igualdade do ideal inicial integral de Lie com o dos dois relatores de Suciu–Wang; equivalência exata por Tietze ainda em aberto.
+
+- [Etapa 213 — Redundância exata dos relatores por Hall–Witt — 15/12/2026](etapa-213-redundancia-exata-hall-witt-borromeanos-2026-12-15.md) — identifica os três relatores de Wirtinger com as três relações meridiano-longitude de Ben Aribi–Friedl–Herrmann; Hall–Witt elimina exatamente o terceiro relator e fecha a ponte para a apresentação mild.

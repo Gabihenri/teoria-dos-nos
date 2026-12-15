@@ -726,3 +726,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa 379 — Busca limitada de Andrews–Curtis — 15/12/2026](etapa-379-busca-limitada-andrews-curtis-2026-12-15.md) — enumeração bidirecional das órbitas limitadas de triplas de relatores, com certificado e limites lógicos.
 
 - [Etapa 380 — Andrews–Curtis com estados exatos, profundidade 3 — 15/12/2026](etapa-380-andrews-curtis-estados-exatos-profundidade-3-2026-12-15.md) — corrige a representação intermediária e documenta a busca BFS com certificado de 51 mil estados por lado.
+
+- [Etapa 381 — Expansão de Magnus de grau 2 — 15/12/2026](etapa-381-magnus-grau-dois-quotiente-classe-dois-2026-12-15.md) — comparação exata das redes em gamma_2/gamma_3, com gcd dos menores 2×2 igual a 1 em ambas.

@@ -690,3 +690,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 - [Etapa 388 — Magnus exponencial em grau cinco](diario_de_pesquisa/etapa-388-magnus-exponencial-grau-cinco-2026-12-15.md) — 48 coordenadas de Lyndon; espaço tangente linearizado de posto 15; as três discrepâncias geram dimensão 3 no quociente.
 
 - [Etapa 389 — conjugação não linear BCH em grau cinco](diario_de_pesquisa/etapa-389-conjugacao-nao-linear-bch-grau-cinco-2026-12-15.md) — 27 direções BCH, posto 24; dimensão residual 3 persiste no modelo de conjugação de relator fixo.
+
+- [Etapa 390 — produtos de conjugados e interação em grau seis](diario_de_pesquisa/etapa-390-produtos-de-conjugados-grau-seis-2026-12-15.md) — 48 pares de conjugados distintos; produtos aditivos até grau 5; primeira interação no grau 6.

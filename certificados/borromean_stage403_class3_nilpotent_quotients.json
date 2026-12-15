@@ -78,8 +78,35 @@
     "relators": 3
   },
   "comparison": {
+    "candidate_rows_as_integer_combinations_of_semisimplicial_rows": [
+      [
+        -1,
+        -1
+      ],
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        0
+      ]
+    ],
     "same_class3_quotient_abelian_invariants": true,
-    "same_gamma3_relation_smith_invariants": true
+    "same_gamma3_relation_smith_invariants": true,
+    "same_marked_gamma3_relation_lattice": true,
+    "semisimplicial_rows_as_integer_combinations_of_candidate_rows": [
+      [
+        0,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0
+      ]
+    ]
   },
   "hall_basis_bracketings": [
     "[X1,[X1,X2]]",
@@ -102,11 +129,11 @@
     "233"
   ],
   "hall_pivot_minor_determinant": -1,
-  "interpretation": "All relators vanish through Magnus degree 2, so they lie in gamma_3(F3). Modulo gamma_4(F3), gamma_3/gamma_4 is central and free abelian of rank 8. The displayed Hall-coordinate rows generate the central relation lattice; the class-three quotient is N_{3,3} with this lattice factored out.",
+  "interpretation": "All relators vanish through Magnus degree 2, so they lie in gamma_3(F3). Modulo gamma_4(F3), gamma_3/gamma_4 is central and free abelian of rank 8. The displayed Hall-coordinate rows generate the central relation lattice. The two presentations generate exactly the same lattice in the same marked Hall basis (the candidate rows are -A-B, B, A for semisimplicial rows A, B); hence their marked class-three nilpotent quotients are identical.",
   "lie_bracket_convention": "[A,B]=AB-BA",
   "limitations": [
     "The braid-closure marking remains provisional, as in Stage 402.",
-    "Smith invariants describe the abelian central layer but do not by themselves establish a marked isomorphism of the full class-three nilpotent quotients.",
+    "The equality proved is for the class-three nilpotent quotients under the stated common marking; it does not establish an isomorphism of the original full groups.",
     "No conclusion about the original full groups follows from this finite nilpotent quotient."
   ],
   "magnus_convention": "x_i -> 1+X_i; x_i^-1 -> 1-X_i+X_i^2-X_i^3, discard terms of degree >3",

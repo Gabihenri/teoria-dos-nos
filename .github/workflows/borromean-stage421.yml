@@ -1,0 +1,31 @@
+name: Borromean Stage 421 Cyclic Peripheral Symmetry
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage421_cyclic_peripheral_symmetry.py"
+      - "certificados/borromean_stage329_explicit_wirtinger_isomorphism.json"
+      - ".github/workflows/borromean-stage421.yml"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  verify-stage421:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify cyclic peripheral symmetry
+        run: python scripts/borromean_stage421_cyclic_peripheral_symmetry.py
+      - name: Publish certificate
+        run: |
+          git add certificados/borromean_stage421_cyclic_peripheral_symmetry.json
+          if ! git diff --cached --quiet; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Add Stage 421 cyclic peripheral symmetry certificate"
+            git push
+          fi

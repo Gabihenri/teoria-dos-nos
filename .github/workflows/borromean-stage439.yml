@@ -1,0 +1,24 @@
+name: Borromean Stage 439 Wirtinger Peripheral Reduction
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage439_wirtinger_peripheral_reduction.py"
+      - "certificados/borromean_stage438_based_peripheral_words_all_tori.json"
+      - "certificados/borromean_stage318_tietze_loop_reduction.json"
+      - "certificados/borromean_stage330_cyclic_peripheral_markings.json"
+      - ".github/workflows/borromean-stage439.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify-stage439:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify six peripheral words in Wirtinger generators
+        run: python scripts/borromean_stage439_wirtinger_peripheral_reduction.py

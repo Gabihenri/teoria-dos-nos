@@ -653,3 +653,44 @@ Este resultado prova que 14 é o teto exato e dá o comprimento mínimo para sat
 
 - Script: `scripts/borromean_stage491_catalan_temperley_lieb_minimal_saturation.py`
 - Certificado: `certificados/borromean_stage491_catalan_temperley_lieb_minimal_saturation.json`
+
+
+## 26. Stage492 — lema de corte cíclico para conjugados literais
+
+Há uma observação algébrica simples, mas útil para separar o efeito de conjugação do efeito de reescritas internas. Para quaisquer palavras (\gamma,\beta), considere a representação literal do conjugado
+[
+w=\gamma\,\beta\,\gamma^{-1}.
+]
+O corte cíclico imediatamente após o prefixo (\gamma) é
+[
+\beta\,\gamma^{-1}\,\gamma,
+]
+que, após cancelamento livre, reduz exatamente a (\operatorname{red}(\beta)).
+
+Logo, para qualquer quantidade (Q) calculada sobre os cortes cíclicos após redução livre,
+[
+\max_{c\text{ corte de }w} Q(\operatorname{red}(c))
+\;\geq\;
+Q(\operatorname{red}(\beta)).
+]
+Em particular, a maximização sobre cortes cíclicos impede que a simples inserção de um conjugador literal e seu inverso esconda o perfil da palavra-base: pelo menos um corte recupera a palavra-base livremente reduzida.
+
+A testemunha armazenada tem comprimento bruto 16 e comprimento livremente reduzido 14; o lema recupera precisamente a versão reduzida, não a sequência bruta. Esse detalhe foi corrigido explicitamente no script/certificado.
+
+### Verificação finita
+
+Foram enumerados todos os conjugadores livremente reduzidos de comprimento até 4 em (B_4):
+- comprimentos 0, 1, 2, 3, 4: 1, 6, 30, 150, 750;
+- total: 937 conjugadores;
+- os 937 cortes escolhidos reduzem exatamente à palavra-base livremente reduzida.
+
+A verificação finita é apenas um teste do lema geral; a prova é a identidade de palavras acima.
+
+### Limitação crucial
+
+O lema vale para representantes escritos literalmente como (\gamma\beta\gamma^{-1}). Não demonstra que toda grafia equivalente por relações de trança possua um corte que recupere (\beta), nem que o máximo dos perfis seja invariante sob relações de Artin. Também não cobre movimentos de Markov. Portanto, ainda não estabelece um limite inferior global para a classe de conjugação ou para a classe de enlace.
+
+### Artefatos
+
+- Script: `scripts/borromean_stage492_literal_conjugate_cut_lemma.py`
+- Certificado: `certificados/borromean_stage492_literal_conjugate_cut_lemma.json`

@@ -71,4 +71,4 @@ Etapa 565: integrar os registros de componentes com dados de orientação, sinai
 
 ## Homologação
 
-Pendente da CI da Etapa 564.
+CI aprovada: execução `49628509915`, job `verify` concluído com `success`. Foram aprovados os casos de uma componente livre, duas componentes livres, enlace vazio e núcleo do Hopf, além da validação do certificado JSON.

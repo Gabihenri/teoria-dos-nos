@@ -540,3 +540,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 - [Etapa 298 — Grupo de automorfismos e núcleo da ação periférica](diario_de_pesquisa/etapa-298-grupo-automorfismos-nucleo-periferico-2026-12-15.md) — identifica o grupo combinatório como D₈, com apresentação r⁴=s²=1, srs=r⁻¹; a ação em H₁ periférico tem imagem C₂ e núcleo cíclico C₄ gerado por r.
 
 - [Etapa 299 — Orientação da ação na superfície da cúspide](diario_de_pesquisa/etapa-299-orientacao-superficie-cuspide-2026-12-15.md) — os oito automorfismos preservam a orientação do toro periférico; a ação por −I em H₁ inverte ambos os ciclos, mas tem determinante +1.
+
+- [Etapa 300 — Ação em cadeias dos geradores diedrais](diario_de_pesquisa/etapa-300-acao-cadeias-geradores-diedrais-2026-12-15.md) — calcula as imagens celulares de mu_s e lambda_s por r e s; r age trivialmente em H₁, s age por −I₂.

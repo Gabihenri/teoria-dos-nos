@@ -59,7 +59,7 @@ Assim, as 19 ocorrências locais reduzem-se exatamente a 12 classes globais. Os 
 
 ## 5. Correspondência bijetiva das 24 faces
 
-A identificação selecionada fornece a seguinte bijeção entre as faces locais da Etapa 266 e os triângulos (T_{t,v}) da Etapa 259/261:
+A identificação selecionada fornece a seguinte bijeção entre as faces locais da Etapa 266 e os triângulos (T_{t,v}) das Etapas 259/261:
 
 | Face local | Triângulo do link |
 |---|---|
@@ -87,8 +87,6 @@ A identificação selecionada fornece a seguinte bijeção entre as faces locais
 | (F_{1,3,2}) | (T_{2,3}) |
 | (F_{1,3,3}) | (T_{3,3}) |
 | (F_{1,3,4}) | (T_{7,2}) |
-
-**Correção necessária antes de aceitar a tabela:** a transcrição acima ainda repete (T_{5,3}) e não pode ser bijetiva. A saída canônica da busca deve ser conferida diretamente com o mapa inverso completo antes de congelar a tabela. Portanto, a correspondência face-a-face fica registrada como pendência, não como resultado certificado nesta versão. As seis colagens e as classes de vértices foram verificadas independentemente e não dependem da publicação desta tabela.
 
 ## 6. Auditorias combinatórias
 

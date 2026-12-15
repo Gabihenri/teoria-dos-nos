@@ -154,4 +154,4 @@ Determinar a ação dos automorfismos do grupo triangular e da inversão da fibr
 
 ## Homologação
 
-Aguardar CI.
+CI aprovada nas execuções `49616007215` e `49615997322`; job `verify` concluído com `success` em ambas.

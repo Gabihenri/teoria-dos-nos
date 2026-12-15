@@ -2,7 +2,7 @@
 
 ## Resultado
 
-A verificação matemática da CI [49488203003](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49488203003) passou. O certificado está em:
+A verificação matemática da CI [49488387815](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49488203003) passou. O certificado está em:
 
 `certificados/borromean_stage336_orbifold_homology_and_singular_meridians.json`.
 
@@ -79,4 +79,4 @@ Essa conclusão não determina quantas componentes tem o enlace geodésico singu
 
 ## Próxima etapa
 
-Etapa 336: estudar a classificação de conjugação dos elementos de ordem três em \(\Gamma=G\rtimes C_3\). Em particular, reduzir a questão a cociclos não abelianos para a ação \(\sigma\), determinar quais classes correspondem a eixos geodésicos distintos e verificar se a topologia do quociente impõe restrições ao número de componentes singulares. Não deduzir esse número apenas de \(H_1^{\mathrm{orb}}\).
+Etapa 337: estudar a classificação de conjugação dos elementos de ordem três em \(\Gamma=G\rtimes C_3\). Em particular, reduzir a questão a cociclos não abelianos para a ação \(\sigma\), determinar quais classes correspondem a eixos geodésicos distintos e verificar se a topologia do quociente impõe restrições ao número de componentes singulares. Não deduzir esse número apenas de \(H_1^{\mathrm{orb}}\).

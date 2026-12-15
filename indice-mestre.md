@@ -652,3 +652,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 - [Etapa 369 — Simetria e limite inferior para cruzamentos com o eixo](diario_de_pesquisa/etapa-369-limite-inferior-cruzamentos-eixo-2026-12-15.md) — prova de pelo menos seis cruzamentos mistos entre o eixo e os três componentes Borromeanos.
 
 - [Etapa 370 — Expansão de Magnus da palavra do eixo após preenchimento](diario_de_pesquisa/etapa-370-expansao-magnus-palavra-eixo-2026-12-15.md) — expansão não comutativa até grau quatro da imagem da translação marcada; limitações do preenchimento explicitadas.
+
+- [Etapa 371 — Órbitas de cruzamentos mistos sob simetria cíclica](diario_de_pesquisa/etapa-371-orbitas-cruzamentos-mistos-equivariantes-2026-12-15.md) — divisibilidade por três e classificação combinatória do caso de igualdade, sob hipótese explícita de equivariância diagramática.

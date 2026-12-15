@@ -1,5 +1,8 @@
 #!/usr/bin/env python3
-"""Stage 420: simultaneous conjugators with total free-word length at most four."""
+"""Stage 420: simultaneous conjugators with total free-word length at most four.
+
+Deterministic CI verifier; certificate regenerated from the Stage 329 presentation.
+"""
 import itertools, json
 from collections import Counter
 from pathlib import Path

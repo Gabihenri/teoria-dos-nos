@@ -108,4 +108,4 @@ Auditar a classificação das ações induzidas em toda a família hiperbólica 
 
 ## Homologação
 
-Aguardar CI.
+CI aprovada nas execuções `49620426985` e `49620418586`; job `verify` concluído com `success` em ambas.

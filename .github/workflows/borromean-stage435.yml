@@ -1,0 +1,26 @@
+name: Borromean Stage 435 Oriented Boundary Tori
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage435_oriented_boundary_fundamental_cycles.py"
+      - "scripts/borromean_stage431_integral_boundary_h1_maps.py"
+      - "scripts/borromean_semisimplicial_core.py"
+      - "certificados/borromean_stage434_integral_peripheral_bases.json"
+      - ".github/workflows/borromean-stage435.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify-stage435:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install exact algebra dependency
+        run: python -m pip install sympy
+      - name: Verify coherent boundary orientations
+        run: python scripts/borromean_stage435_oriented_boundary_fundamental_cycles.py

@@ -1,0 +1,91 @@
+{
+  "stage": 359,
+  "status": "inclusion_H1_C3_K_to_H1_C3_G_is_bijective",
+  "groups": {
+    "G": "original Borromean complement group",
+    "K": "kernel of the equivariant epimorphism G -> V4",
+    "index_G_over_K": 4,
+    "quotient": "V4 = F2^2"
+  },
+  "action": {
+    "matrix_over_F2": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        1
+      ]
+    ],
+    "orbit_of_nonzero_vectors": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        1
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "fixed_vectors": [
+      [
+        0,
+        0
+      ]
+    ],
+    "norm_values": {
+      "(0, 0)": [
+        0,
+        0
+      ],
+      "(1, 0)": [
+        0,
+        0
+      ],
+      "(0, 1)": [
+        0,
+        0
+      ],
+      "(1, 1)": [
+        0,
+        0
+      ]
+    },
+    "coboundary_values": {
+      "(0, 0)": [
+        0,
+        0
+      ],
+      "(1, 0)": [
+        1,
+        1
+      ],
+      "(0, 1)": [
+        1,
+        0
+      ],
+      "(1, 1)": [
+        0,
+        1
+      ]
+    }
+  },
+  "finite_checks": {
+    "all_four_vectors_are_cocycles": true,
+    "coboundary_map_is_bijective": true,
+    "only_fixed_vector_is_zero": true,
+    "H1_C3_V4_is_trivial": true
+  },
+  "theorem": [
+    "Surjectivity: for any G-cocycle g, its image in V4 is a coboundary. Lift a quotient conjugator h to G; h g sigma(h^-1) then lies in K.",
+    "Injectivity: if two K-cocycles are G-twisted-conjugate by h, their quotient images imply q(hbar)=hbar. Since V4 has no nonzero fixed vector, hbar=0 and h lies in K.",
+    "Therefore inclusion induces a bijection H^1(C3,K) -> H^1(C3,G)."
+  ],
+  "geometric_consequence": "Under the geometric hypotheses of Stage 358, the fixed-locus component count computed in H3/K is exactly the fixed-locus component count in H3/G; no classes are lost or duplicated.",
+  "verifier": "scripts/borromean_stage359_cohomology_bijection_V4.py"
+}

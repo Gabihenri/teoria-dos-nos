@@ -742,3 +742,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa 387 — Sinergia entre relatores e syzygy em grau quatro — 15/12/2026](etapa-387-sinergia-relatores-syzygy-grau-quatro-2026-12-15.md) — verificação exata do levantamento da dependência (1,1,1).
 
 - [Etapa 388 — Magnus exponencial em grau cinco — 15/12/2026](etapa-388-magnus-exponencial-grau-cinco-2026-12-15.md) — comparação exata em grau 5 e teste de primeira ordem das direções de conjugação.
+
+- [Etapa 389 — conjugação não linear BCH em grau cinco — 15/12/2026](etapa-389-conjugacao-nao-linear-bch-grau-cinco-2026-12-15.md) — expansão completa de conjugação de relator fixo até grau cinco, incluindo termo quadrático.

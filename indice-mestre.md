@@ -10,6 +10,8 @@
 
 ## Seções do repositório
 
+- [Etapa 497 — identificação da trança dos anéis de Borromeu](diario_de_pesquisa/etapa-497-identificacao-tranca-borromeu-2026-12-15.md) — identifica o fecho de `(σ₁σ₂⁻¹)³` como Borromeu por Fiedler–Kurlin, Exemplo 6.2; verifica os dados combinatórios e as expansões de Magnus com `μ₁₂₃=+1` na convenção documentada; CI aprovada (run 49595033745).
+
 - [Etapa 496 — recuperação e auditoria da trilha experimental](diario_de_pesquisa/etapa-496-auditoria-trilha-experimental-2026-12-15.md) — audita as etapas 487–495; distingue saturação de estados de conectividade de invariantes topológicos e registra a candidata `(σ₁σ₂⁻¹)³` sem presumir identificação apenas por componentes e linkings; CI aprovada (run 49594386799).
 
 

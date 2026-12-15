@@ -191,7 +191,9 @@
   ],
   "limitations": [
     "The result is restricted to the eight roots assigned to shard 0 of 64, four strands, BFS depth 2, intermediate word length at most 8, and the stated Artin presentation moves.",
-    "This does not close full braid-word equivalence classes, solve braid conjugacy, include Markov moves, or prove global optimality.",
-    "The independent implementation used for this audit has not yet been committed as a standalone verifier script; this certificate records its results and method."
-  ]
+    "This does not close full braid-word equivalence classes, solve braid conjugacy, include Markov moves, or prove global optimality."
+  ],
+  "independent_verifier_source": "scripts/borromean_stage487_independent_stage486_shard0_audit.py",
+  "independent_verifier_commit": "b59802297104c519860e5ec57c9fea073acbd2f6",
+  "workflow": "https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49581502779"
 }

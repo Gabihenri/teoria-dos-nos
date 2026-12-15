@@ -1,22 +1,33 @@
 {
   "stage": 380,
-  "candidate_states": 0,
-  "wirtinger_states": 0,
+  "status": "bounded_andrews_curtis_intersection_not_found",
+  "method": "bidirectional BFS on exact ordered triples in F3",
+  "max_depth_each_side": 3,
+  "intermediate_state_quotient": "none; exact ordered triples retained",
+  "moves": [
+    "invert one relator",
+    "swap two relators",
+    "multiply one relator on left/right by another relator or its inverse",
+    "conjugate one relator by one generator or its inverse"
+  ],
+  "candidate_states": 51903,
+  "wirtinger_states": 51907,
   "candidate_states_by_depth": {
-    "0": 0,
-    "1": 0,
-    "2": 0,
-    "3": 0
+    "0": 1,
+    "1": 48,
+    "2": 1640,
+    "3": 50214
   },
   "wirtinger_states_by_depth": {
-    "0": 0,
-    "1": 0,
-    "2": 0,
-    "3": 0
+    "0": 1,
+    "1": 48,
+    "2": 1640,
+    "3": 50218
   },
   "intersection_count": 0,
   "bounded_ac_equivalence_found": false,
   "explicit_ac_path": null,
+  "logical_conclusion": "No path was found within depth three from each side using the specified elementary moves. This does not disprove Andrews-Curtis equivalence or equality of normal closures.",
   "previous_stage": 379,
-  "status": "pending_computation"
+  "verifier": "scripts/borromean_stage380_exact_andrews_curtis.py"
 }

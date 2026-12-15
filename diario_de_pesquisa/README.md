@@ -1,3 +1,4 @@
+- [Etapa 484 — profundidade três com teto de comprimento oito](etapa-484-profundidade-tres-teto-oito-2026-12-15.md) — execução concluída (20/20 jobs); auditoria dos 16 shards de três fios e 4 de dois fios; zero melhorias estritas na vizinhança finita, sem alegação de otimalidade global.
 - [Etapa 480 — vizinhança de reescritas locais de tranças](etapa-480-reescritas-locais-trancas-2026-12-15.md) — compara representantes shortlex com comutações distantes, relações de Yang–Baxter e inserções de pares inversos; CI em fila.
 # Diário de pesquisa
 

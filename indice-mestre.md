@@ -428,3 +428,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 - [Etapa 237 — Auditoria da marcação periférica na cúspide da strand — 15/12/2026](diario_de_pesquisa/etapa-237-auditoria-marcacao-periferica-strand-2026-12-15.md) — confirma na Figura 2.3(B) as direções μ e λ; identifica a lacuna entre a figura geométrica e a indexação local (t,v), sem inventar edge-paths.
 
 - [Etapa 238 — Correspondência entre rótulos geométricos e vértices locais — 15/12/2026](diario_de_pesquisa/etapa-238-correspondencia-rotulos-geometricos-vertices-locais-2026-12-15.md) — leitura cruzada das Figuras 2.1(c), 2.3(b) e Tabela 2.2; estreita a lacuna à transcrição de incidências entre cantos de link e índices locais 1,2,3.
+
+- [Etapa 239 — Reconstrução combinatória do toro da cúspide da strand — 15/12/2026](diario_de_pesquisa/etapa-239-reconstrucao-combinatoria-toro-cuspide-strand-2026-12-15.md) — reconstrói os 24 triângulos, 8 classes de vértices e 36 arestas do link a partir da Tabela 2.2; ainda falta identificar os rótulos geométricos e os ciclos periféricos.

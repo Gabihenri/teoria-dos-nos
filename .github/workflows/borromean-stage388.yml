@@ -8,6 +8,7 @@ on:
       - "certificados/borromean_stage373_braid_axis_peripheral_group.json"
       - "certificados/borromean_stage383_lyndon_hall_degree3.json"
       - "certificados/borromean_stage384_exponential_magnus_degree4.json"
+      - "certificados/borromean_stage388_magnus_degree5.json"
       - ".github/workflows/borromean-stage388.yml"
 permissions:
   contents: read

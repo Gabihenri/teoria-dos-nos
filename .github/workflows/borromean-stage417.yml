@@ -1,0 +1,35 @@
+name: Borromean Stage 417 Axis Longitude S3 Transport
+concurrency:
+  group: borromean-stage417-${{ github.ref }}
+  cancel-in-progress: false
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage417_axis_longitude_s3_transport.py"
+      - "certificados/borromean_stage411_axis_longitude_peripheral_marking.json"
+      - "certificados/borromean_stage414_signed_permutation_automorphisms.json"
+      - ".github/workflows/borromean-stage417.yml"
+permissions:
+  contents: write
+jobs:
+  verify-stage417:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify all S3 peripheral transports
+        run: python scripts/borromean_stage417_axis_longitude_s3_transport.py
+      - name: Publish certificate
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git pull --rebase origin main
+          python scripts/borromean_stage417_axis_longitude_s3_transport.py
+          git add certificados/borromean_stage417_axis_longitude_s3_transport.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Add Stage 417 axis longitude transport certificate"
+            git push
+          fi

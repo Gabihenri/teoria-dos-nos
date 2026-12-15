@@ -173,7 +173,7 @@ def main():
         "all_closure_brackets_exactly_preserved": True,
     }
     payload = {
-        "stage": 483,
+        "stage": 484,
         "selected_strands": args.strands,
         "status": "bounded_full_artin_presentation_neighborhood_passed",
         "method": (
@@ -213,7 +213,7 @@ def main():
             "Only two and three strands and shortlex roots in the length-four word ball are considered.",
             "No conjugacy solver or Markov moves are included."
         ],
-        "verifier": "scripts/borromean_stage484_artin_presentation_length_eight.py"
+        "verifier": "scripts/borromean_stage484_artin_presentation_depth_three.py"
     }
     assert all(payload["checks"].values())
     out = ROOT / f"certificados/borromean_stage484_artin_presentation_n{args.strands}_shard{args.shard_index}of{args.shard_count}.json"

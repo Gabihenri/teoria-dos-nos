@@ -1,0 +1,21 @@
+{
+  "stage": 426,
+  "status": "verifier_published_execution_pending",
+  "source": "scripts/borromean_semisimplicial_core.py",
+  "verifier": "scripts/borromean_stage426_boundary_component_homology.py",
+  "method": "Restrict boundary chain matrices d1 and d2 to connected components; exact modular Gaussian elimination over F2, F3 and F1000003. Repeated degenerate faces are accumulated with integer coefficients before reduction.",
+  "checks_encoded": [
+    "three connected boundary components",
+    "each component has Betti numbers (1,2,1) over F2",
+    "same over F3",
+    "same over F1000003",
+    "Euler characteristic zero per component"
+  ],
+  "limitations": [
+    "No observed GitHub Actions run at publication time.",
+    "No integral Smith normal form; modular ranks do not exclude all possible torsion.",
+    "No induced H1 inclusion map into compact core.",
+    "No meridian, preferred longitude, or based peripheral path identified."
+  ],
+  "workflow_run": "not_observed"
+}

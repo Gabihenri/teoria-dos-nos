@@ -228,6 +228,8 @@ def main():
             "relation_count":len(comp["faces"]),
             "relation_rank_over_Q":source_rank,
             "H1_rank":2,
+            "integral_smith_nonzero_factors":source_factors,
+            "integral_torsion_invariant_factors":source_torsion,
             "relations":"oriented boundaries of all 2-simplex occurrences, with repeated face coefficients accumulated"
           },
           "induced_map_matrix_columns":columns,

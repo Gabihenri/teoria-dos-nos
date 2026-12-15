@@ -103,7 +103,7 @@ def main():
     checks = {
         "unknot_bracket_one": sp.factor(unknot_bracket - 1) == 0,
         "unknot_jones_one": sp.factor(unknot_jones - 1) == 0,
-        "positive_hopf_bracket": sp.factor(hopf_bracket - (A**4 + A**-4 + 1)) == 0,
+        "positive_hopf_bracket": sp.factor(hopf_bracket - (-A**4 - A**-4)) == 0,
         "positive_trefoil_bracket": sp.factor(trefoil_bracket - (-A**5 - A**-3 + A**-7)) == 0,
         "positive_trefoil_jones": sp.factor(trefoil_jones - (q + q**3 - q**4)) == 0,
         "mirror_trefoil_jones": sp.factor(mirror_jones - (q**-1 + q**-3 - q**-4)) == 0,

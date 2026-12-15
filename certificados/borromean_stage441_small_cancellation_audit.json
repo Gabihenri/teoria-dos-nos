@@ -1,5 +1,146 @@
 {
   "stage": 441,
-  "status": "execution_pending",
+  "status": "small_cancellation_hypothesis_audited",
+  "source": "certificados/borromean_stage329_explicit_wirtinger_isomorphism.json",
+  "relator_lengths": [
+    10,
+    10,
+    10
+  ],
+  "symmetrized_distinct_cyclic_words": 60,
+  "maximum_piece_length": 5,
+  "maximum_piece_fraction_of_relator": 0.5,
+  "examples_of_maximal_pieces": [
+    {
+      "length": 5,
+      "first": {
+        "relator": 1,
+        "sign": 1,
+        "cyclic_shift": 3
+      },
+      "second": {
+        "relator": 2,
+        "sign": -1,
+        "cyclic_shift": 7
+      },
+      "common_prefix": [
+        [
+          "m3",
+          1
+        ],
+        [
+          "m1",
+          1
+        ],
+        [
+          "m3",
+          -1
+        ],
+        [
+          "m2",
+          1
+        ],
+        [
+          "m3",
+          1
+        ]
+      ]
+    },
+    {
+      "length": 5,
+      "first": {
+        "relator": 1,
+        "sign": 1,
+        "cyclic_shift": 8
+      },
+      "second": {
+        "relator": 3,
+        "sign": -1,
+        "cyclic_shift": 2
+      },
+      "common_prefix": [
+        [
+          "m2",
+          -1
+        ],
+        [
+          "m1",
+          -1
+        ],
+        [
+          "m2",
+          1
+        ],
+        [
+          "m3",
+          -1
+        ],
+        [
+          "m2",
+          -1
+        ]
+      ]
+    },
+    {
+      "length": 5,
+      "first": {
+        "relator": 1,
+        "sign": -1,
+        "cyclic_shift": 2
+      },
+      "second": {
+        "relator": 2,
+        "sign": 1,
+        "cyclic_shift": 8
+      },
+      "common_prefix": [
+        [
+          "m3",
+          -1
+        ],
+        [
+          "m2",
+          -1
+        ],
+        [
+          "m3",
+          1
+        ],
+        [
+          "m1",
+          -1
+        ],
+        [
+          "m3",
+          -1
+        ]
+      ]
+    }
+  ],
+  "small_cancellation_checks": {
+    "2": {
+      "strict_C_prime": false
+    },
+    "3": {
+      "strict_C_prime": false
+    },
+    "4": {
+      "strict_C_prime": false
+    },
+    "6": {
+      "strict_C_prime": false
+    }
+  },
+  "checks": {
+    "all_relators_length_10": true,
+    "all_60_symmetrized_words_distinct": true,
+    "maximal_piece_recomputed": true,
+    "C_prime_1_over_6_holds": false
+  },
+  "interpretation": "The symmetrized presentation has pieces of length 5 in relators of length 10. Consequently C'(1/6) fails (and C'(1/2) fails strictly). The bounded replacement procedure used in Stage 440 is sound for each individual replacement but is not a complete Dehn algorithm justified by a small-cancellation theorem. Failure to find a reduction or conjugator remains inconclusive.",
+  "next_method": "Use explicit van Kampen diagrams / normal-closure certificates, or a proven rewriting system for this particular presentation; do not infer nontriviality from failure of the Stage 440 reducer.",
+  "workflow_run": 49532693462,
+  "job_id": 152500846472,
+  "workflow_url": "https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49532693462",
   "verifier": "scripts/borromean_stage441_small_cancellation_audit.py"
 }

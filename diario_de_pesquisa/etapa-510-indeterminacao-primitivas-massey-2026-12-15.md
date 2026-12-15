@@ -45,3 +45,19 @@ A conclusão depende da verificação integral no modelo semissimplicial usado n
 ## Homologação
 
 Status inicial: aguardando CI e inspeção do certificado. Não registrar a invariância como resultado computacional aprovado antes de a execução terminar com sucesso e o artefato ser recuperado.
+
+## Resultado e homologação
+
+A execução GitHub Actions `49605788666` terminou com **success** (job `verify`, ID `152761214509`). O artefato `borromean-stage510-massey-primitive-indeterminacy` (ID `16911437207`) foi baixado e inspecionado; seu SHA-256 é `61ab423ee246529c52f3320d5c2c5a0708b1fff32d95790f39bae1460beefd36`.
+
+Resultados confirmados no certificado:
+- z12 = u1 + 2u2 e z23 = -u2 + u3 são cociclos integrais;
+- P12' e P23' continuam primitivas integrais das mesmas cochains cup;
+- a diferença satisfaz exatamente M' - M = u1 cup z23 + z12 cup u3;
+- a diferença é um cobordo integral, com denominador 1; a primitiva escolhida tem 89 coeficientes de aresta não nulos;
+- as avaliações nos ciclos fundamentais de fronteira orientados são [0,1,-1] antes e depois da perturbação;
+- as nove classes cup ordenadas da base meridiana têm primitivas integrais, conforme certificado independente homologado na Etapa 506.
+
+Conclusão limitada: neste modelo semissimplicial e para a classe H^1 gerada pela base meridiana certificada, a indeterminação clássica da classe tripla é nula em H^2; a classe de Massey não depende da escolha das primitivas P12 e P23. A avaliação orientada na fronteira também permanece [0,1,-1]. Isto não é uma prova geral sobre todos os modelos de enlaces, nem uma identificação por isotopia ambiente com um diagrama externo.
+
+O certificado-resumo versionado está em `certificados/borromean_stage510_massey_primitive_indeterminacy.json`. O artefato CI completo conserva o mesmo resultado e os dados detalhados. **Etapa 510 homologada.**

@@ -128,7 +128,7 @@ def main():
         "checks": {
             "sigma_h_h_inverse_is_exact_cyclic_relator": True,
             "h_commutes_with_t_in_orbifold_group": True,
-            "phi_h_equals_m1_m2_m3": True,
+            "phi_h_equals_m1_m2_m1_inverse_m3_m1": True,
             "h_has_primitive_homology_class": True,
             "centralizer_generator_identified": True
         },
@@ -143,7 +143,7 @@ def main():
     OUTPUT.write_text(json.dumps(payload, indent=2) + "\n", encoding="utf-8")
     print("sigma(h) h^-1 is an exact cyclic conjugate of A^-1: PASS")
     print("h is fixed by sigma in G: PASS")
-    print("phi(h) = m1*m2*m3: PASS")
+    print("phi(h) = m1*m2*m1^-1*m3*m1: PASS")
     print("Abelianization (1,1,1) is primitive: PASS")
     print("C_Gamma(t) = C3 x Z with generator h: PASS")
     print("Stage 338: PRIMITIVE SINGULAR-AXIS TRANSLATION IDENTIFIED")

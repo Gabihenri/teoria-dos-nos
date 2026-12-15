@@ -10,6 +10,8 @@
 
 ## Seções do repositório
 
+- [Etapa 460 — soma de estados do colchete para fechos de tranças](diario_de_pesquisa/etapa-460-soma-estados-jones-fechos-trancas-2026-12-15.md) — implementação exata por union-find e testes do nó trivial, Hopf e trevo.
+
 - [Etapa 459 — colchete de Kauffman e polinômio de Jones](diario_de_pesquisa/etapa-459-colchete-kauffman-jones-2026-12-15.md) — relações locais de Reidemeister, normalização pelo writhe e cálculo do trevo positivo.
 
 - [Etapa 458 — S-equivalência e independência da matriz de Seifert](diario_de_pesquisa/etapa-458-s-equivalencia-matriz-seifert-2026-12-15.md) — congruências unimodulares, ampliações elementares e invariância do determinante de Alexander.

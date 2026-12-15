@@ -1,0 +1,81 @@
+{
+  "stage": 313,
+  "date": "2026-12-15",
+  "status": "dual_core_access_paths_certified_unmarked",
+  "basepoint": {
+    "type": "abstract interior point represented by barycenter of truncated tetrahedron",
+    "tetrahedron": 0,
+    "diagram_basepoint_correspondence": "NOT_CERTIFIED"
+  },
+  "dual_graph": {
+    "vertices": 8,
+    "paired_hexagonal_face_edges": 16,
+    "connected": true,
+    "strand_path": {
+      "tetrahedra": [
+        0,
+        3
+      ],
+      "crossed_hexagons": [
+        {
+          "source_tetrahedron": 0,
+          "source_hexagon": "012",
+          "target_tetrahedron": 3,
+          "target_hexagon": "013"
+        }
+      ]
+    },
+    "pairing_data_source": "scripts/borromean_semisimplicial_core.py"
+  },
+  "cusp_boundary_components": {
+    "triangle_component_sizes": [
+      4,
+      4,
+      24
+    ],
+    "strand_cusp_boundary_triangle": [
+      3,
+      1
+    ],
+    "strand_cusp_component_size": 24,
+    "crossing_circle_access": [
+      {
+        "boundary_triangle": [
+          0,
+          0
+        ],
+        "dual_path_tetrahedra": [
+          0
+        ],
+        "endpoint_type": "unlabelled crossing-circle cusp"
+      },
+      {
+        "boundary_triangle": [
+          4,
+          0
+        ],
+        "dual_path_tetrahedra": [
+          0,
+          4
+        ],
+        "endpoint_type": "unlabelled crossing-circle cusp"
+      }
+    ]
+  },
+  "conclusions": {
+    "compact_core_dual_graph_connected": true,
+    "abstract_interior_basepoint_can_access_strand_cusp": true,
+    "abstract_interior_basepoint_can_access_both_crossing_cusps": true,
+    "path_is_geometrically_marked_to_meilhan_basepoint": false,
+    "named_wirtinger_component_correspondence": false
+  },
+  "limits": [
+    "The dual graph records adjacency across paired hexagonal faces, not a metric embedding or a diagram projection.",
+    "The chosen interior basepoint is an abstract cell barycenter, not the diagrammatic basepoint in Meilhan.",
+    "A dual path to a truncation triangle is an unmarked access path; it does not determine a named component or positive meridian.",
+    "Changing this path changes the transported peripheral subgroup by conjugation in the ambient fundamental group.",
+    "No marked equivalence between the semisimplicial and Wirtinger presentations is claimed."
+  ],
+  "verifier": "scripts/borromean_semisimplicial_dual_core_access_paths.py",
+  "workflow_run": "https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49478076970"
+}

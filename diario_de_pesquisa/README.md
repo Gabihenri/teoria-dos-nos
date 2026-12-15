@@ -435,3 +435,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa 216 — Resolução graduada e homologia da álgebra envelopante — 15/12/2026](etapa-216-resolucao-graduada-homologia-algebra-envelopante-2026-12-15.md) — apresenta resolução livre explícita do módulo trivial sobre gr(ZG), calcula Tor graduado e distingue dimensão cohomológica graduada da dimensão ordinária do grupo.
 
 - [Etapa 217 — Dimensão cohomológica e geométrica do grupo dos Borromeanos — 15/12/2026](etapa-217-dimensao-cohomologica-geometrica-borromeanos-2026-12-15.md) — prova topológica independente que cd(G)=gd(G)=2, usando o exterior hiperbólico como K(G,1), subgrupos periféricos Z² e espinha bidimensional.
+
+- [Etapa 218 — Diferenciais de Fox e recuperação da resolução graduada — 15/12/2026](etapa-218-diferenciais-fox-ponte-resolucao-graduada-2026-12-15.md) — os símbolos iniciais dos diferenciais de Fox reproduzem exatamente a resolução graduada da Etapa 216; a assfericidade do complexo de apresentação permanece como questão explícita.

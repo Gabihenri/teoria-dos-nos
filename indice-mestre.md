@@ -387,3 +387,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 - [Etapa 216 — Resolução graduada e homologia da álgebra envelopante](diario_de_pesquisa/etapa-216-resolucao-graduada-homologia-algebra-envelopante-2026-12-15.md) — constrói a resolução livre graduada, calcula Tor e delimita o alcance homológico da mildness.
 
 - [Etapa 217 — Dimensão cohomológica e geométrica do grupo dos Borromeanos](diario_de_pesquisa/etapa-217-dimensao-cohomologica-geometrica-borromeanos-2026-12-15.md) — demonstra cd(G)=gd(G)=2 por uma via topológica independente da mildness.
+
+- [Etapa 218 — Diferenciais de Fox e recuperação da resolução graduada](diario_de_pesquisa/etapa-218-diferenciais-fox-ponte-resolucao-graduada-2026-12-15.md) — calcula os seis símbolos de Fox e identifica o complexo graduado associado com a resolução de Anick, sem presumir exatidão sobre ZG.

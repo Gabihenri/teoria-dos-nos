@@ -20,10 +20,13 @@ bool fast_complement(const string&p,const string&c,const string&w,string&q){
  char buf[64];int m=0;
  for(unsigned char x:p)buf[m++]=char(x);
  for(unsigned char x:c){if(m&&static_cast<unsigned char>(buf[m-1])==6-x)--m;else buf[m++]=char(x);}
- int k=0,wn=int(w.size());while(k<m&&k<wn&&buf[k]==w[k])++k;
+ // Compare inv(s) with w: inv(s)[i] = inverse(s[m-1-i]).
+ int k=0,wn=int(w.size());
+ while(k<m&&k<wn&&char(6-static_cast<unsigned char>(buf[m-1-k]))==w[k])++k;
  int qlen=m+wn-2*k;if(qlen>32)return false;
  q.clear();q.reserve(qlen);
- for(int i=m-1;i>=k;--i)q.push_back(char(6-static_cast<unsigned char>(buf[i])));
+ // Remaining suffix of inv(s), followed by the uncancelled suffix of w.
+ for(int i=m-1-k;i>=0;--i)q.push_back(char(6-static_cast<unsigned char>(buf[i])));
  for(int i=k;i<wn;++i)q.push_back(w[i]);
  return true;
 }

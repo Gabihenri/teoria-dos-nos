@@ -1,3 +1,4 @@
+- [Etapa 513 — enlace de Hopf — 15/12/2026](etapa-513-enlace-hopf-2026-12-15.md) — cálculo do linking, módulo de Alexander e Jones para o fecho positivo de σ₁²; CI aguardando.
 - [Etapa 512 — o nó trivial — 15/12/2026](etapa-512-no-trivial-2026-12-15.md) — simplificação por RI e avaliação dos casos-base dos invariantes de Alexander e Jones; CI aprovada (run 49606427621).
 - [Etapa 511 — movimentos de Reidemeister — 15/12/2026](etapa-511-movimentos-reidemeister-2026-12-15.md) — esquemas dos tipos I, II e III e verificador de identidades no grupo livre; CI aprovada (run 49606188989).
 - [Etapa 510 — indeterminação das primitivas de Massey — 15/12/2026](etapa-510-indeterminacao-primitivas-massey-2026-12-15.md) — testa mudanças integrais nas primitivas e a indeterminação clássica do produto triplo; homologada por CI; independência em relação às primitivas verificada no modelo.

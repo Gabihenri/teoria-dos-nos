@@ -193,4 +193,4 @@ Etapa 561: auditoria final de consistência do teorema global de isomorfismo de 
 
 ## Homologação
 
-Pendente da CI da Etapa 560.
+CI aprovada: execução `49626180210`, job `verify` concluído com `success`. O verificador auditou 13.000+ inclinações primitivas em faixa simétrica, a recuperação dos parâmetros, a separação dos quocientes até \(\Delta=300\), o ramo \(\Delta=0\) e os exemplos de órbitas duplas.

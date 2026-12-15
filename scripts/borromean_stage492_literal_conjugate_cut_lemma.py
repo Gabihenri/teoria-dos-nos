@@ -54,7 +54,7 @@ def main():
         word = conjugate_word(gamma, BETA)
         cut_index = len(gamma)
         recovered = free_reduce(cyclic_cut(word, cut_index))
-        assert recovered == BETA
+        assert recovered == free_reduce(BETA)
         # The selected cut is exactly the original beta after free cancellation.
         total += 1
         lengths[len(gamma)] = lengths.get(len(gamma), 0) + 1
@@ -64,8 +64,8 @@ def main():
         "status": "literal_conjugate_cyclic_cut_lower_bound_verified",
         "lemma": {
             "statement": "For any braid word beta and any word gamma, the cyclic cut after the initial gamma in gamma beta gamma^{-1}, followed by free cancellation, is exactly beta.",
-            "identity": "cyclic_cut(gamma beta gamma^{-1}, |gamma|) = beta gamma^{-1} gamma -> beta",
-            "consequence": "The maximum over cyclic cuts of any cut-profile quantity that is evaluated after free reduction is at least its value on beta."
+            "identity": "cyclic_cut(gamma beta gamma^{-1}, |gamma|) = beta gamma^{-1} gamma -> free_reduce(beta)",
+            "consequence": "The maximum over cyclic cuts of any cut-profile quantity evaluated after free reduction is at least its value on free_reduce(beta)."
         },
         "finite_checks": {
             "strand_count": N,

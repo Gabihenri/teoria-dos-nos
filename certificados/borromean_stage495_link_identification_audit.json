@@ -1,25 +1,8 @@
 {
-  "stage": 495,
-  "status": "link_identification_scope_corrected",
-  "stage470": {
-    "classification": "generic seeded braid-word stress search; not a Borromean-link experiment",
-    "seed": 20261216,
-    "configurations": [
-      {"strands": 2, "word_length": 32, "mutation_steps": 60},
-      {"strands": 3, "word_length": 24, "mutation_steps": 80},
-      {"strands": 4, "word_length": 16, "mutation_steps": 80}
-    ],
-    "topological_identification_present": false,
-    "reason": "The search scores Laurent support/coefficient and DP state metrics and cross-checks bracket computations; it does not constrain or certify the closure as the Borromean rings.",
-    "scope": "This audit does not claim that no individual generated closure could coincidentally be Borromean; it establishes that Stage 470 did not identify or certify such a link type."
-  },
-  "stage494_experimental_commit": {
-    "commit": "cd373424dd70f6d58026837fd05ba30a05458d75",
-    "base_word_strands": 4,
-    "base_word_length": 16,
-    "closure_component_count": 2,
-    "is_borromean_rings": false,
-    "reason": "The Borromean rings have three components, whereas this closed four-strand braid has two components (cycles of its strand permutation)."
+  "checks": {
+    "stage470_has_no_link_type_test": true,
+    "stage470_source_parsed": true,
+    "stage494_base_closure_has_two_components": true
   },
   "conclusions": [
     "The Stage 470 name/prefix borromean_ must not be read as a link-type certificate.",
@@ -27,10 +10,39 @@
     "The Stage 494 width experiment is about a two-component closure, not the Borromean rings.",
     "Neither Laurent support nor frontier-DP width is a topological invariant; no global optimum follows from these finite searches."
   ],
-  "checks": {
-    "stage470_source_parsed": true,
-    "stage470_has_no_link_type_test": true,
-    "stage494_base_closure_has_two_components": true
+  "stage": 495,
+  "stage470": {
+    "classification": "generic seeded braid-word stress search; not a Borromean-link experiment",
+    "configurations": [
+      {
+        "mutation_steps": 60,
+        "strands": 2,
+        "word_length": 32
+      },
+      {
+        "mutation_steps": 80,
+        "strands": 3,
+        "word_length": 24
+      },
+      {
+        "mutation_steps": 80,
+        "strands": 4,
+        "word_length": 16
+      }
+    ],
+    "reason": "The search scores Laurent support/coefficient and DP state metrics and cross-checks bracket computations; it does not constrain or certify the closure as the Borromean rings.",
+    "scope": "This audit does not claim that no individual generated closure could coincidentally be Borromean; it establishes that Stage 470 did not identify or certify such a link type.",
+    "seed": 20261216,
+    "topological_identification_present": false
   },
+  "stage494_experimental_commit": {
+    "base_word_length": 16,
+    "base_word_strands": 4,
+    "closure_component_count": 2,
+    "commit": "cd373424dd70f6d58026837fd05ba30a05458d75",
+    "is_borromean_rings": false,
+    "reason": "The Borromean rings have three components, whereas this closed four-strand braid has two components (cycles of its strand permutation)."
+  },
+  "status": "link_identification_scope_corrected",
   "verifier": "scripts/borromean_stage495_link_identification_audit.py"
 }

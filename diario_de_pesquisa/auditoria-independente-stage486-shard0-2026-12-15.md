@@ -101,3 +101,60 @@ Esta reprodução valida independentemente a implementação matemática da DP e
 A confiança na rotina algébrica foi elevada por uma implementação independente e por comparações exatas com soma de estados exaustiva em 80 casos. O perfil canônico da palavra-base também foi reproduzido exatamente.
 
 Ainda não há auditoria independente integral da vizinhança Stage486. Antes de expandir os outros 63 shards, a próxima tarefa é reproduzir todos os endpoints e calcular, com a DP independente, todos os perfis candidatos ou ao menos executar uma validação integral por raiz com rastreabilidade de cache. A correção dos contadores deve ocorrer em uma nova versão do script, preservando o artefato original.
+
+
+## 8. Auditoria integral independente da DP — conclusão
+
+**Esta seção substitui a limitação provisória da seção 7.** Foi concluída uma segunda execução integral da vizinhança, com implementação independente da ação de Artin, da BFS, da DP de fronteira e da aritmética Laurent esparsa.
+
+### Método independente
+
+- Ação de Artin em (F_4) implementada diretamente por substituição e redução livre de palavras.
+- Vizinhança BFS reconstruída a partir dos reladores da apresentação, com verificação da igualdade de cada candidato pela ação de Artin.
+- DP própria com união-busca, partições canônicas e polinômios esparsos `dict[int,int]`; não importa nem chama os módulos do projeto.
+- Para cada conjugador, foram calculadas todas as rotações cíclicas distintas. Cada polinômio foi comparado exatamente, coeficiente a coeficiente, com o polinômio-base.
+- O objetivo foi recalculado a partir das camadas da DP independente, respeitando a ordem lexicográfica do certificado.
+
+### Resultado integral
+
+| Verificação | Reprodução independente |
+|---|---:|
+| Raízes do shard | 8 |
+| Endpoints | 3.745 |
+| Transições dirigidas | 6.540 |
+| Classes cíclicas/conjugadores perfilados | 3.753 |
+| Rotações distintas avaliadas pela DP | 116.864 |
+| Polinômios de fecho iguais ao polinômio-base | 116.864/116.864 |
+| Raízes com melhoria estrita | 0/8 |
+| Endpoints com melhoria estrita | 0/3.745 |
+
+A soma das posições de corte dos endpoints é 116.684; os oito perfis-base das raízes acrescentam 180 posições. A soma total é 116.864. Todas as 3.753 classes cíclicas desta execução têm o número completo de rotações distintas igual ao comprimento da palavra.
+
+A implementação também reproduziu o perfil-base sem rotação `[93, 10, 6, 14]` e o melhor perfil `[66, 7, 5, 14]`, no deslocamento 11 para o melhor global. Para cada uma das oito raízes, o perfil canônico e o melhor perfil na vizinhança limitada foram ambos `[66, 7, 5, 14]`.
+
+### Resultado por raiz
+
+| Raiz no shard | Endpoints | Perfil canônico | Melhor na vizinhança | Melhoria |
+|---:|---:|---:|---:|---:|
+| 0 | 72 | [66, 7, 5, 14] | [66, 7, 5, 14] | Não |
+| 1 | 408 | [66, 7, 5, 14] | [66, 7, 5, 14] | Não |
+| 2 | 406 | [66, 7, 5, 14] | [66, 7, 5, 14] | Não |
+| 3 | 595 | [66, 7, 5, 14] | [66, 7, 5, 14] | Não |
+| 4 | 566 | [66, 7, 5, 14] | [66, 7, 5, 14] | Não |
+| 5 | 566 | [66, 7, 5, 14] | [66, 7, 5, 14] | Não |
+| 6 | 566 | [66, 7, 5, 14] | [66, 7, 5, 14] | Não |
+| 7 | 566 | [66, 7, 5, 14] | [66, 7, 5, 14] | Não |
+
+### Reconciliação da instrumentação
+
+O contador `exact_profile_dp_evaluations=116864` do certificado conta as avaliações das rotações novas no cache. Ele não inclui a chamada inicial que calcula o polinômio-base antes de zerar/inicializar o contador. Assim, há 116.864 avaliações de rotações mais uma avaliação de referência: 116.865 chamadas totais à rotina de perfil. A reprodução independente confirma os 116.864 perfis distintos do cache e a avaliação separada do polinômio-base.
+
+O campo `candidate_cyclic_cuts_profiled=116684` representa a soma dos comprimentos conjugados dos 3.745 endpoints — posições de corte comparadas, com repetições entre candidatos — e não o número de chamadas DP. Deve ser renomeado em futura versão para `candidate_cyclic_cut_comparisons`.
+
+### Conclusão e escopo
+
+O resultado zero-melhoria do Stage486 shard 0 está agora **reproduzido integralmente por uma segunda implementação independente**, inclusive a preservação exata do polinômio do fecho em todas as 116.864 rotações avaliadas. Isso fecha a auditoria computacional deste shard, não a equivalência completa de palavras nem a otimalidade global.
+
+A conclusão permanece limitada a quatro fios, oito raízes selecionadas entre os 469 representantes da bola shortlex de comprimento 4, profundidade BFS 2, teto intermediário 8 e movimentos da apresentação padrão de Artin. Não inclui conjugação geral nem movimentos de Markov.
+
+**Decisão:** aceitar Stage486 shard 0 como reproduzido independentemente. Antes de lançar os outros 63 shards, corrigir os nomes/contadores numa nova revisão e executar um piloto de custo instrumentado com tempo e memória de pico. Não alterar o artefato original nem a branch `main`.

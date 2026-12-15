@@ -20,24 +20,31 @@ def add_poly_dict(left, right, scale=1):
 
 
 def reduce_tl_word(word):
-    """Reduce words in TL_3 using e_i^2=delta e_i and e1e2e1=e1, e2e1e2=e2."""
+    """Fully reduce words in TL_3 using the Temperley-Lieb relations."""
     word = tuple(word)
-    changed = True
-    while changed:
-        changed = False
+    factor = sp.Integer(1)
+    while True:
+        reduced = False
         for i in range(len(word) - 1):
             if word[i] == word[i + 1]:
                 word = word[:i] + word[i:i+1] + word[i+2:]
-                return word, delta
+                factor *= delta
+                reduced = True
+                break
+        if reduced:
+            continue
         for i in range(len(word) - 2):
             triple = word[i:i+3]
             if triple == (1, 2, 1):
                 word = word[:i] + (1,) + word[i+3:]
-                return word, sp.Integer(1)
+                reduced = True
+                break
             if triple == (2, 1, 2):
                 word = word[:i] + (2,) + word[i+3:]
-                return word, sp.Integer(1)
-    return word, sp.Integer(1)
+                reduced = True
+                break
+        if not reduced:
+            return word, sp.expand(factor)
 
 
 def multiply_tl(left, right):

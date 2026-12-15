@@ -11,9 +11,7 @@
         "triangles": 4
       },
       "spanning_tree_edge_ids": [
-        1,
-        2,
-        3
+        0
       ],
       "graph_cycle_rank": 5,
       "face_relation_rank_over_Q": 3,
@@ -251,7 +249,6 @@
         "determinant": 1
       },
       "free_chord_edges": [
-        0,
         4,
         5
       ],
@@ -305,9 +302,7 @@
         "triangles": 4
       },
       "spanning_tree_edge_ids": [
-        1,
-        2,
-        3
+        0
       ],
       "graph_cycle_rank": 5,
       "face_relation_rank_over_Q": 3,
@@ -545,7 +540,6 @@
         "determinant": 1
       },
       "free_chord_edges": [
-        0,
         4,
         5
       ],

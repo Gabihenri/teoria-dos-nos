@@ -598,3 +598,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 - [Etapa 342 — Apresentação de Reidemeister–Schreier do núcleo de índice quatro](diario_de_pesquisa/etapa-342-reidemeister-schreier-kernel-2026-12-15.md) — construção de nove geradores, oito relatores e ação induzida de σ para K=ker(G→V₄); certificado de preservação dos relatores reescritos e classificação de cociclos permanecem pendentes.
 
 - [Etapa 343 — Busca limitada de cociclos no núcleo de Schreier](diario_de_pesquisa/etapa-343-busca-limitada-cociclos-kernel-2026-12-15.md) — enumeração de palavras de comprimento ≤3, teste de norma por redução livre e busca de coboundaries até comprimento 2; experimento limitado, não classificação.
+
+- [Etapa 344 — Certificados limitados de Van Kampen para normas](diario_de_pesquisa/etapa-344-certificados-limitados-van-kampen-2026-12-15.md) — busca certificados explícitos de norma como produtos de até dois conjugados dos relatores de Schreier; busca limitada, sem completude.

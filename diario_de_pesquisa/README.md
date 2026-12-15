@@ -466,3 +466,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa 232 — Subdivisão baricêntrica por flags e complexo semissimplicial — 15/12/2026](etapa-232-subdivisao-flags-complexo-semissimplicial-2026-12-15.md) — registra a construção do complexo semissimplicial por flags, a verificação das identidades de face e do complexo de cadeias, e os cálculos de homologia sobre três corpos finitos.
 
 - [Etapa 233 — Diagonal de Alexander–Whitney no modelo semissimplicial — 15/12/2026](etapa-233-diagonal-alexander-whitney-semissimplicial-2026-12-15.md) — define a diagonal AW e o produto cup em cochains; registra os testes implementados e a pendência de execução e identificação das classes meridianas.
+
+- [Etapa 234 — Restrição à fronteira e marcação periférica — 15/12/2026](etapa-234-restricao-fronteira-marcacao-periferica-2026-12-15.md) — formaliza a restrição à fronteira e documenta a obstrução: faltam ciclos periféricos marcados e a correspondência dos toros com os componentes geométricos.

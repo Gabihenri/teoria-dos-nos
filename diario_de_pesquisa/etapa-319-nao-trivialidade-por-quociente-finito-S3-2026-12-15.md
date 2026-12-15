@@ -42,9 +42,9 @@ Portanto, a atribuição define um homomorfismo da apresentação original para 
 
 Certificado: `certificados/borromean_stage319_S3_nontriviality_witness.json`.
 
-## Auditoria adicional em andamento
+## Auditoria independente da palavra
 
-Foi acrescentada uma checagem independente que compara a palavra literal usada pelo certificado com a palavra recomputada pelo script da Etapa 314 a partir dos dois caminhos duais. Essa checagem está em nova execução de CI [49481109110](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49481109110). A prova por quociente já passou na execução anterior; a nova execução reforça a ligação automatizada entre a extração do laço e o testemunho finito.
+A checagem adicional foi concluída com sucesso na CI [49481109110](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49481109110). Ela compara a palavra literal do certificado com a palavra recomputada pelo script da Etapa 314 a partir dos caminhos duais e confirma igualdade exata. A prova por quociente está, assim, ligada à extração efetiva do laço.
 
 ## Limites
 

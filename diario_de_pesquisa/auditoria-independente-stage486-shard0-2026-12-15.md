@@ -218,3 +218,12 @@ O código foi corrigido no commit `ff1c20523da9c4fdcb4e00d28e48ea0612b566d4`: o 
 Na última consulta, a execução primária ainda estava `in_progress`, sem artefato publicado e sem atualização do registro do job desde `2026-12-15T15:58:43Z`; a leitura dos logs retornou BlobNotFound. A execução duplicada #49583096362 continuava pendente na fila de concorrência. Não foi iniciado outro processamento nem realizado cancelamento.
 
 A branch `main` continua no commit `e2aa89dafa53bcb55e5d94ffefb1287ce5b5b1ea`.
+
+
+## 13. Esclarecimento sobre o disparo automático do shard 0
+
+A execução #49585695186 não foi um disparo sem filtro: a inspeção do workflow `.github/workflows/borromean-stage486-depth-two-pilot.yml` confirmou que seu filtro `paths` inclui explicitamente `scripts/borromean_stage486_artin_presentation_four_strands_depth_two.py`. Portanto, o commit corretivo do script acionou de forma prevista uma nova execução do shard 0. O workflow Stage488 do shard 1, por sua vez, filtra apenas alterações no próprio arquivo YAML e não foi reexecutado por esse commit.
+
+A execução #49585695186 está sendo usada como teste da correção no shard 0; ela não substitui nem cancela a execução primária do shard 1. Ambas permanecem isoladas por grupos de concorrência distintos. Na consulta mais recente, a execução #49585695186 ainda estava em andamento, sem artefato. A execução #49583019066 do shard 1 também permanecia em andamento, sem atualização de estado desde 15:58:43 UTC, e a duplicata #49583096362 permanecia pendente.
+
+Assim, o disparo do shard 0 é comportamento previsto pela configuração existente, não evidência de defeito no filtro. Não foi alterada a configuração dos workflows.

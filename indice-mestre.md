@@ -630,3 +630,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 - [Etapa 358 — Cohomologia não abeliana e componentes do locus fixo](diario_de_pesquisa/etapa-358-bijecao-cohomologia-locus-fixo-2026-12-15.md) — bijeção sob hipóteses geométricas explícitas.
 
 - [Etapa 359 — Bijeção H¹(C₃,K) → H¹(C₃,G) via V₄](diario_de_pesquisa/etapa-359-bijecao-cohomologia-K-G-V4-2026-12-15.md) — inclusão induz bijeção, sem perda nem duplicação de classes.
+
+- [Etapa 360 — Limite de Smith para o número de componentes singulares](diario_de_pesquisa/etapa-360-limite-smith-componentes-singulares-2026-12-15.md) — prova (1\leq r\leq3), sem determinar a contagem exata.

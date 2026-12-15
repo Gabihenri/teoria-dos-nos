@@ -75,11 +75,65 @@
       ]
     }
   },
+  "centralizer_intersections": {
+    "(0, 0)": [
+      [
+        0,
+        0
+      ]
+    ],
+    "(1, 0)": [
+      [
+        0,
+        0
+      ]
+    ],
+    "(0, 1)": [
+      [
+        0,
+        0
+      ]
+    ],
+    "(1, 1)": [
+      [
+        0,
+        0
+      ]
+    ]
+  },
+  "affine_fixed_sheets": {
+    "(0, 0)": [
+      [
+        0,
+        0
+      ]
+    ],
+    "(1, 0)": [
+      [
+        0,
+        1
+      ]
+    ],
+    "(0, 1)": [
+      [
+        1,
+        1
+      ]
+    ],
+    "(1, 1)": [
+      [
+        1,
+        0
+      ]
+    ]
+  },
   "finite_checks": {
     "all_four_vectors_are_cocycles": true,
     "coboundary_map_is_bijective": true,
     "only_fixed_vector_is_zero": true,
-    "H1_C3_V4_is_trivial": true
+    "H1_C3_V4_is_trivial": true,
+    "centralizer_of_every_order_three_coset_element_intersects_V4_trivially": true,
+    "each_affine_C3_action_on_four_sheets_has_exactly_one_fixed_sheet": true
   },
   "theorem": [
     "Surjectivity: for any G-cocycle g, its image in V4 is a coboundary. Lift a quotient conjugator h to G; h g sigma(h^-1) then lies in K.",

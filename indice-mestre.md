@@ -660,3 +660,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 - [Etapa 373 — Grupo periférico do eixo no modelo de trança fechada](diario_de_pesquisa/etapa-373-grupo-periferico-eixo-tranca-2026-12-15.md) — apresentação exata (F_3\rtimes_\beta\mathbb Z), meridiano (t), longitude (x_1x_2x_3); identificação com o eixo geométrico original permanece em aberto.
 
 - [Etapa 374 — Comparação das ações marcadas](diario_de_pesquisa/etapa-374-comparacao-acoes-marcadas-2026-12-15.md) — ação original em coordenadas de Wirtinger é o ciclo dos meridianos; a ação de Artin coincide em H1, mas não é a mesma nem conjugada internamente no grupo livre sob a identificação direta. Comparação no quociente permanece aberta.
+
+- [Etapa 375 — Comparação direta das apresentações de Wirtinger e de trança](diario_de_pesquisa/etapa-375-comparacao-apresentacoes-wirtinger-tranca-2026-12-15.md) — teste de conjugação cíclica dos relatores sob a identificação direta dos meridianos.

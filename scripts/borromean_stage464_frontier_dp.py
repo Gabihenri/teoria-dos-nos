@@ -153,11 +153,11 @@ def main():
         (3, ((0, 1), (1, -1), (0, 1), (1, 1)) * 3),
         (3, ((0, 1), (1, 1), (0, -1), (1, -1)) * 3),
     ]
-    for n, word in benchmarks:
+    for benchmark_id, (n, word) in enumerate(benchmarks, start=1):
         value, stats = frontier_dp(n, word)
         brute = bracket_closed_braid(n, word)
         assert sp.factor(value - brute) == 0
-        test_stats[f"{n}_strands_{len(word)}_crossings"] = {
+        test_stats[f"case_{benchmark_id}_{n}_strands_{len(word)}_crossings"] = {
             **stats,
             "bruteforce_leaves": 2 ** len(word),
             "value_matches_bruteforce": True

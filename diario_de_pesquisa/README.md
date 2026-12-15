@@ -690,3 +690,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa 361 — Contagem exata por preenchimento meridiano e teoria de Smith — 15/12/2026](etapa-361-contagem-exata-smith-preenchimento-meridiano-2026-12-15.md)
 
 - [Etapa 362 — O eixo singular é um nó trivial: conjectura de Smith — 15/12/2026](etapa-362-eixo-unknot-conjectura-smith-2026-12-15.md)
+
+- [Etapa 363 — Nó quociente trivial e número de ligação três — 15/12/2026](etapa-363-no-quociente-e-ligacao-tres-2026-12-15.md)

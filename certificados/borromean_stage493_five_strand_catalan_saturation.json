@@ -79,13 +79,60 @@
     ],
     "final_live_pairings": 28,
     "five_strand_ceiling": 42,
-    "interpretation": "This one positive stabilization raises the connectivity peak from 14 to 28, but does not saturate all 42 five-strand states."
+    "interpretation": "The written beta sigma_4 representative ends at 28 live states, but the maximum across its 17 cyclic cuts is 42; five cyclic cuts saturate the full five-strand Catalan state space.",
+    "final_live_pairings_in_written_representative": 28,
+    "written_representative_layer_counts": [
+      1,
+      2,
+      4,
+      8,
+      10,
+      13,
+      13,
+      13,
+      14,
+      14,
+      14,
+      14,
+      14,
+      14,
+      14,
+      14,
+      14,
+      28
+    ],
+    "cyclic_cut_peak_histogram": {
+      "28": 7,
+      "37": 3,
+      "41": 2,
+      "42": 5
+    },
+    "cyclic_cut_peak_by_cut_index_0_based": [
+      28,
+      28,
+      28,
+      37,
+      41,
+      42,
+      42,
+      42,
+      42,
+      42,
+      41,
+      37,
+      37,
+      28,
+      28,
+      28,
+      28
+    ],
+    "maximum_over_all_17_cyclic_cuts": 42
   },
   "conclusion": [
     "The five-strand planar bracket frontier has exactly C_5=42 noncrossing pairing states.",
     "At least 10 generator letters are necessary to reach all 42 connectivity states from the vertical identity state.",
     "The lower bound is sharp: exactly 768 generator-index sequences of length 10 reach all 42 states.",
-    "For the tested positive Markov stabilization of the four-strand witness, the five-strand connectivity peak is 28, not 42."
+    "For the written positive Markov stabilization beta sigma_4, the final layer has 28 live states, while five of its 17 cyclic cuts reach all 42 five-strand states."
   ],
   "scope_limitations": [
     "The minimality theorem concerns connectivity reachability, not nonzero Laurent coefficients for all sign assignments.",

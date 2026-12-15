@@ -149,7 +149,7 @@
   "checks": {
     "sigma_h_h_inverse_is_exact_cyclic_relator": true,
     "h_commutes_with_t_in_orbifold_group": true,
-    "phi_h_equals_m1_m2_m3": true,
+    "phi_h_equals_m1_m2_m1_inverse_m3_m1": true,
     "h_has_primitive_homology_class": true,
     "centralizer_generator_identified": true
   },

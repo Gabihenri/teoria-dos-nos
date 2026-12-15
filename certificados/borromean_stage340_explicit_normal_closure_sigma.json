@@ -97,6 +97,25 @@
   "transport": {
     "phi_psi_mutual_inverse_on_generators": true,
     "phi_sigma_equals_tau_phi_on_generators": true,
+    "sigma_cubed_identity_on_free_generators": true,
+    "abelianization_matrix_columns": [
+      [
+        -1,
+        1,
+        1
+      ],
+      [
+        -1,
+        1,
+        0
+      ],
+      [
+        0,
+        -1,
+        0
+      ]
+    ],
+    "induced_order_exactly_three": true,
     "tau": {
       "m1": "m2",
       "m2": "m3",

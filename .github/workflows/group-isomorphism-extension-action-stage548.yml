@@ -1,0 +1,23 @@
+name: Group Isomorphism Extension Action Stage 548
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/group_isomorphism_extension_action_stage548.py"
+      - ".github/workflows/group-isomorphism-extension-action-stage548.yml"
+      - "diario_de_pesquisa/etapa-548-isomorfismos-e-equivalencia-extensoes-2026-12-15.md"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify induced extension action
+        run: python scripts/group_isomorphism_extension_action_stage548.py

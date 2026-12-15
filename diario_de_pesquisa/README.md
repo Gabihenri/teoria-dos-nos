@@ -1,5 +1,7 @@
 # Diário de pesquisa
 
+- [Etapa 294 — Derivação tridimensional da conjugação de Wirtinger — 15/12/2026](etapa-294-derivacao-3d-wirtinger-2026-12-15.md)
+
 - [Etapa 293 — Auditoria dos dados geométricos disponíveis no diagrama de Meilhan — 15/12/2026](etapa-293-auditoria-dados-geometricos-meilhan-2026-12-15.md)
 
 - [Etapa 292 — Derivação local da rotação e da conjugação de Wirtinger — 15/12/2026](etapa-292-derivacao-local-wirtinger-rotacao-2026-12-15.md)

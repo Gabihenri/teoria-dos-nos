@@ -1,4 +1,4 @@
-- [Etapa 539 — cohomologia do grupo triangular](diario_de_pesquisa/etapa-539-cohomologia-grupo-triangular-2026-12-15.md) — cálculo (H^2(\Gamma;\mathbb Z)\cong\mathbb Z\oplus\mathbb Z_{\gcd(6,\Delta)}); restrição à classe cônica pendente; CI pendente.
+- [Etapa 539 — cohomologia do grupo triangular](diario_de_pesquisa/etapa-539-cohomologia-grupo-triangular-2026-12-15.md) — cálculo (H^2(\Gamma;\mathbb Z)\cong\mathbb Z\oplus\mathbb Z_{\gcd(6,\Delta)}); restrição à classe cônica pendente; CI aprovada.
 - [Etapa 538 — realização de Nielsen para o grupo triangular](diario_de_pesquisa/etapa-538-realizacao-nielsen-fuchsianos-2026-12-15.md) — ação abstrata no gerador elíptico reduzida a ±1 para Δ≥7; classe cohomológica da extensão total ainda pendente; CI aprovada.
 
 - [Etapa 537 — restrições algébricas aos automorfismos abstratos](diario_de_pesquisa/etapa-537-automorfismos-abstratos-triangulares-2026-12-15.md) — preservação da classe do subgrupo cônico de ordem Δ; potência unitária ainda não determinada; CI aprovada.

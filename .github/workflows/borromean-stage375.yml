@@ -1,0 +1,28 @@
+name: Borromean Stage 375 relator presentation comparison
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage375_relator_presentation_comparison.py"
+      - "certificados/borromean_stage329_explicit_wirtinger_isomorphism.json"
+      - "certificados/borromean_stage373_braid_axis_peripheral_group.json"
+      - "certificados/borromean_stage375_relator_presentation_comparison.json"
+      - ".github/workflows/borromean-stage375.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  verify-stage375:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Recompute marked relator comparison
+        run: |
+          python scripts/borromean_stage375_relator_presentation_comparison.py
+          git diff --exit-code -- certificados/borromean_stage375_relator_presentation_comparison.json

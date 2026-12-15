@@ -21,13 +21,16 @@ def compose(a,b):
     return tuple(a[b[i]] for i in range(4))
 def invp(p):
     return tuple(p.index(i) for i in range(4))
-def eval_word(word,images):
+def eval_word(word,images,inverse_images=None):
     value=ID
     for letter in word:
-        g=images[abs(letter)]
-        if letter<0: g=invp(g)
+        g=images[abs(letter)] if letter>0 else inverse_images[abs(letter)]
         value=compose(value,g)
     return value
+def is_nonabelian(assignment):
+    return any(compose(assignment[i],assignment[j]) !=
+               compose(assignment[j],assignment[i])
+               for i in range(3) for j in range(i+1,3))
 def parse(items):
     return tuple((1 if e>0 else -1)*int(g[1:]) for g,e in items)
 def red(word):
@@ -60,6 +63,9 @@ def main():
         if all(eval_word(r,assignment)==ID for r in rels):
             valid.append(assignment_tuple)
     assert len(valid)==3168
+    # Put nonabelian representations first: abelian representations cannot
+    # distinguish these exponent-zero relators and would only waste work.
+    valid.sort(key=lambda a: (not is_nonabelian(a), a))
 
     # For each valid representation, precompute all possible conjugated
     # generator images. This keeps the candidate loop to table lookups.
@@ -106,14 +112,16 @@ def main():
                     continue
                 rep_tests+=1
                 images={i:table[(i,signs[i-1],ws[i-1])] for i in (1,2,3)}
-                failed=[]
-                values=[]
-                for r in rels:
-                    value=eval_word(r,images)
-                    values.append(value)
+                inverse_images={i:invp(images[i]) for i in (1,2,3)}
+                failed_index=None
+                failed_value=None
+                for j,r in enumerate(rels):
+                    value=eval_word(r,images,inverse_images)
                     if value!=ID:
-                        failed.append(len(failed))
-                if failed:
+                        failed_index=j
+                        failed_value=value
+                        break
+                if failed_index is not None:
                     separated=True
                     fail_hist[str(ri)]=fail_hist.get(str(ri),0)+1
                     if first_fail is None:
@@ -121,8 +129,7 @@ def main():
                           "generator_conjugators":[list(w) for w in ws],
                           "representation_meridian_images":[list(p) for p in assignment_tuple],
                           "nontrivial_relator_images":[
-                            {"relator":f"R{j+1}","permutation":list(values[j])}
-                            for j in range(3) if values[j]!=ID
+                            {"relator":f"R{failed_index+1}","permutation":list(failed_value)}
                           ]
                         }
                     break

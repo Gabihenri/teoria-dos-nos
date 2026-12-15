@@ -253,3 +253,6 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 
 
 - [Etapa 170 — Fechamento documental da trilha dos tangles racionais](diario_de_pesquisa/etapa-170-fechamento-trilha-tangles-racionais-2026-12-14.md) — encerra a trilha como frente ativa, consolida resultados e correções e preserva explicitamente as correspondências marcadas ainda abertas.
+
+
+- [Etapa 171 — Fundamentos dos diagramas de nós](diario_de_pesquisa/etapa-171-fundamentos-diagramas-nos-2026-12-14.md) — distingue nó espacial, projeção regular e diagrama; define o número de cruzamentos do diagrama e o mínimo da classe.

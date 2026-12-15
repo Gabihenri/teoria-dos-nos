@@ -301,3 +301,6 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 
 
 - [Etapa 170 — Fechamento documental da trilha dos tangles racionais — 14/12/2026](etapa-170-fechamento-trilha-tangles-racionais-2026-12-14.md) — síntese de resultados, correções, questões abertas, bibliografia preliminar e transição para diagramas e invariantes.
+
+
+- [Etapa 171 — Fundamentos dos diagramas de nós — 14/12/2026](etapa-171-fundamentos-diagramas-nos-2026-12-14.md) — definições de nós tame, enlaces, projeções regulares, informação sobre/por baixo e número de cruzamentos.

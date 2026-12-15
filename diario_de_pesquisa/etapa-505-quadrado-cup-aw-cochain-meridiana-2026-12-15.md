@@ -23,3 +23,14 @@ O cálculo trata apenas do quadrado de uma cochain meridiana global já certific
 - Workflow: \`.github/workflows/borromean-stage505.yml\`
 
 Status inicial: aguardando CI. Nenhuma alegação de construção do produto triplo de Massey é feita nesta etapa.
+
+## Resultado e homologação
+A execução GitHub Actions `49600955598` terminou com `success`. O cálculo verificou:
+- a cochain global (U) é cociclo integral com 800 coeficientes;
+- o quadrado de Alexander–Whitney (U\smile U) tem **todos os 1.248 coeficientes iguais a zero**, não apenas classe cohomológica nula;
+- o cobordo do quadrado foi verificado nos 576 tetraedros;
+- o sistema exato (delta P=U\smile U) admite a solução integral (P=0), com denominador comum 1 e resíduo identicamente zero.
+
+Artefato: `borromean-stage505-aw-cup-square`, ID 16907789454. SHA-256 do ZIP: `f4e206c8300b7c11d528c2d1bc31639eafb2e0029f9ff5fac34278c1eca97dbb`. SHA-256 do JSON extraído: `3178098ac868914ec6f5b02348dcccae16033a5f6ea83c57830f733347d3076b`.
+
+O certificado está preservado em `certificados/borromean_stage505_aw_cup_square.json`. Este resultado é um cálculo de produto próprio de uma única classe meridiana; não fornece os produtos mistos nem o sistema definidor de Massey.

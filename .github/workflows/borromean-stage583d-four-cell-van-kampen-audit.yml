@@ -1,0 +1,71 @@
+name: Borromean Stage 583-D Four-Cell Van Kampen Audit
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage583d_four_cell_van_kampen_audit.py"
+      - ".github/workflows/borromean-stage583d-four-cell-van-kampen-audit.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Download Stage 582 candidate archive
+        uses: actions/download-artifact@v4
+        with:
+          name: borromean-stage582-s4-conjugated-filter
+          run-id: 49638601743
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: stage582_artifact
+      - name: Download complete Stage 583 S4 certificate
+        uses: actions/download-artifact@v4
+        with:
+          name: borromean-stage583-complete-s4-test
+          run-id: 49641941291
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: stage583_artifact
+      - name: Download Stage 583-A Stallings certificate
+        uses: actions/download-artifact@v4
+        with:
+          name: borromean-stage583a-stallings-basis-audit
+          run-id: 49642903414
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: stage583a_artifact
+      - name: Run exact four-cell meet-in-the-middle audit
+        run: python scripts/borromean_stage583d_four_cell_van_kampen_audit.py
+      - name: Validate complete Stage 583-D certificate
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          c=json.loads(Path("certificados/borromean_stage583d_four_cell_van_kampen_audit.json").read_text())
+          assert c["stage"]=="583-D"
+          assert c["status"]=="complete_four_cell_bounded_van_kampen_meet_in_middle"
+          assert c["search"]["oriented_conjugate_cells"]==222
+          assert c["search"]["distinct_reduced_words_in_zero_to_two_cell_dictionary"]==49280
+          assert c["search"]["maximum_van_kampen_cells"]==4
+          assert c["summary"]["complete_S4_survivors"]==684
+          assert c["summary"]["also_automorphisms_of_F3"]==594
+          assert c["search"]["candidate_relator_images_tested"]==2052
+          assert [x["complete_S4_survivors"] for x in c["per_sign_pattern"]]==[228,228,228]
+          assert [x["also_automorphisms_of_F3"] for x in c["per_sign_pattern"]]==[198,198,198]
+          assert c["summary"]["full_normal_closure_membership_decided"] is False
+          print("Stage 583-D: PASS")
+          print(json.dumps(c["summary"],indent=2))
+          PY
+      - name: Upload Stage 583-D certificate
+        uses: actions/upload-artifact@v4
+        with:
+          name: borromean-stage583d-four-cell-van-kampen-audit
+          path: certificados/borromean_stage583d_four_cell_van_kampen_audit.json
+          if-no-files-found: error

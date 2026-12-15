@@ -110,6 +110,7 @@ def main():
     for item in results:
         print(f"n={item['strands']} m={item['crossings']} score={item['best_score']} "
               f"accepted={item['accepted_improvements']} exact={item['full_word_exact_match']}")
+    print("CASES_JSON:" + json.dumps(results, separators=(",", ":"), ensure_ascii=False))
     print("Stage 470: PASS")
 
 

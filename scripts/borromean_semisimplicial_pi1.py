@@ -10,6 +10,7 @@ import json
 from pathlib import Path
 
 import borromean_semisimplicial_core as core
+import borromean_strand_cusp_edge_orbits as cusp
 
 
 def key(x):
@@ -59,7 +60,14 @@ def main():
         adjacency[source].append((target, edge))
         adjacency[target].append((source, edge))
 
-    basepoint = vertices[0]
+    # Use the same geometrically marked strand-cusp basepoint as the
+    # peripheral-cycle transport script, so both outputs share one tree basis.
+    triangle = (3, 1)
+    labels = cusp.labels(triangle)
+    global_vertices = cusp.V[triangle]
+    local_label = labels[global_vertices.index(0)]
+    basepoint = root_of[((triangle[0], "v", triangle[1], local_label),)]
+    assert basepoint in vertices
     parent = {basepoint: None}
     parent_edge = {}
     queue = deque([basepoint])
@@ -139,8 +147,9 @@ def main():
             )
 
     payload = {
-        "status": "computed_unmarked_presentation",
+        "status": "computed_unmarked_presentation_with_strand_cusp_basepoint",
         "basepoint": key(basepoint),
+        "basepoint_description": "local vertex corner corresponding to global cusp-link vertex 0 in triangle (3,1)",
         "counts": {
             "vertices": len(vertices),
             "edges": len(edges),

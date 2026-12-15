@@ -424,3 +424,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 - [Etapa 235 — Reconciliação das marcações meridianas algébricas e geométricas — 15/12/2026](diario_de_pesquisa/etapa-235-reconciliacao-marcacoes-perifericas-2026-12-15.md) — corrige o escopo da Etapa 234: classes meridianas em Fox e longitudes diagramáticas já estão identificadas; falta transportá-las para edge-paths nos toros cuspídeos e no modelo semissimplicial.
 
 - [Etapa 236 — Identificação combinatória das três cúspides — 15/12/2026](diario_de_pesquisa/etapa-236-identificacao-combinatoria-cuspides-2026-12-15.md) — classes explícitas: vértices locais 0 dos tetraedros 0–3 e 4–7 formam os dois crossing-circle cusps; os vértices 1,2,3 de todos os tetraedros formam a cúspide da strand. Edge-paths periféricos ainda pendentes.
+
+- [Etapa 237 — Auditoria da marcação periférica na cúspide da strand — 15/12/2026](diario_de_pesquisa/etapa-237-auditoria-marcacao-periferica-strand-2026-12-15.md) — confirma na Figura 2.3(B) as direções μ e λ; identifica a lacuna entre a figura geométrica e a indexação local (t,v), sem inventar edge-paths.

@@ -1,0 +1,23 @@
+name: Triangle Group Cohomology Stage 539
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/triangle_group_cohomology_stage539.py"
+      - ".github/workflows/triangle-group-cohomology-stage539.yml"
+      - "diario_de_pesquisa/etapa-539-cohomologia-grupo-triangular-2026-12-15.md"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify invariant factors
+        run: python scripts/triangle_group_cohomology_stage539.py

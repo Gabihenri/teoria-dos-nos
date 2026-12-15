@@ -1,0 +1,655 @@
+{
+  "stage": 491,
+  "status": "four_strand_catalan_temperley_lieb_minimal_saturation_proved",
+  "strands": 4,
+  "boundary_order": "top terminals left-to-right, then bottom terminals right-to-left",
+  "state_space": {
+    "objects": "noncrossing pairings of 8 boundary terminals",
+    "catalan_count": 14,
+    "initial_vertical_pairing_state": 14,
+    "pairings_and_transition_table": [
+      {
+        "state": 1,
+        "pairing": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            6,
+            7
+          ]
+        ],
+        "e1": {
+          "target": 1,
+          "closed_loops": 1
+        },
+        "e2": {
+          "target": 2,
+          "closed_loops": 0
+        },
+        "e3": {
+          "target": 1,
+          "closed_loops": 1
+        }
+      },
+      {
+        "state": 2,
+        "pairing": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            4,
+            7
+          ],
+          [
+            5,
+            6
+          ]
+        ],
+        "e1": {
+          "target": 1,
+          "closed_loops": 0
+        },
+        "e2": {
+          "target": 2,
+          "closed_loops": 1
+        },
+        "e3": {
+          "target": 1,
+          "closed_loops": 0
+        }
+      },
+      {
+        "state": 3,
+        "pairing": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            5
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            6,
+            7
+          ]
+        ],
+        "e1": {
+          "target": 3,
+          "closed_loops": 1
+        },
+        "e2": {
+          "target": 4,
+          "closed_loops": 0
+        },
+        "e3": {
+          "target": 1,
+          "closed_loops": 0
+        }
+      },
+      {
+        "state": 4,
+        "pairing": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            7
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            5,
+            6
+          ]
+        ],
+        "e1": {
+          "target": 3,
+          "closed_loops": 0
+        },
+        "e2": {
+          "target": 4,
+          "closed_loops": 1
+        },
+        "e3": {
+          "target": 5,
+          "closed_loops": 0
+        }
+      },
+      {
+        "state": 5,
+        "pairing": [
+          [
+            0,
+            1
+          ],
+          [
+            2,
+            7
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            4,
+            5
+          ]
+        ],
+        "e1": {
+          "target": 1,
+          "closed_loops": 0
+        },
+        "e2": {
+          "target": 4,
+          "closed_loops": 0
+        },
+        "e3": {
+          "target": 5,
+          "closed_loops": 1
+        }
+      },
+      {
+        "state": 6,
+        "pairing": [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            4,
+            5
+          ],
+          [
+            6,
+            7
+          ]
+        ],
+        "e1": {
+          "target": 6,
+          "closed_loops": 1
+        },
+        "e2": {
+          "target": 7,
+          "closed_loops": 0
+        },
+        "e3": {
+          "target": 6,
+          "closed_loops": 1
+        }
+      },
+      {
+        "state": 7,
+        "pairing": [
+          [
+            0,
+            3
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            4,
+            7
+          ],
+          [
+            5,
+            6
+          ]
+        ],
+        "e1": {
+          "target": 6,
+          "closed_loops": 0
+        },
+        "e2": {
+          "target": 7,
+          "closed_loops": 1
+        },
+        "e3": {
+          "target": 6,
+          "closed_loops": 0
+        }
+      },
+      {
+        "state": 8,
+        "pairing": [
+          [
+            0,
+            5
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            6,
+            7
+          ]
+        ],
+        "e1": {
+          "target": 8,
+          "closed_loops": 1
+        },
+        "e2": {
+          "target": 10,
+          "closed_loops": 0
+        },
+        "e3": {
+          "target": 6,
+          "closed_loops": 0
+        }
+      },
+      {
+        "state": 9,
+        "pairing": [
+          [
+            0,
+            5
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            6,
+            7
+          ]
+        ],
+        "e1": {
+          "target": 9,
+          "closed_loops": 1
+        },
+        "e2": {
+          "target": 12,
+          "closed_loops": 0
+        },
+        "e3": {
+          "target": 1,
+          "closed_loops": 0
+        }
+      },
+      {
+        "state": 10,
+        "pairing": [
+          [
+            0,
+            7
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            5,
+            6
+          ]
+        ],
+        "e1": {
+          "target": 8,
+          "closed_loops": 0
+        },
+        "e2": {
+          "target": 10,
+          "closed_loops": 1
+        },
+        "e3": {
+          "target": 11,
+          "closed_loops": 0
+        }
+      },
+      {
+        "state": 11,
+        "pairing": [
+          [
+            0,
+            7
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            6
+          ],
+          [
+            4,
+            5
+          ]
+        ],
+        "e1": {
+          "target": 6,
+          "closed_loops": 0
+        },
+        "e2": {
+          "target": 10,
+          "closed_loops": 0
+        },
+        "e3": {
+          "target": 11,
+          "closed_loops": 1
+        }
+      },
+      {
+        "state": 12,
+        "pairing": [
+          [
+            0,
+            7
+          ],
+          [
+            1,
+            4
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            5,
+            6
+          ]
+        ],
+        "e1": {
+          "target": 9,
+          "closed_loops": 0
+        },
+        "e2": {
+          "target": 12,
+          "closed_loops": 1
+        },
+        "e3": {
+          "target": 13,
+          "closed_loops": 0
+        }
+      },
+      {
+        "state": 13,
+        "pairing": [
+          [
+            0,
+            7
+          ],
+          [
+            1,
+            6
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            4,
+            5
+          ]
+        ],
+        "e1": {
+          "target": 1,
+          "closed_loops": 0
+        },
+        "e2": {
+          "target": 12,
+          "closed_loops": 0
+        },
+        "e3": {
+          "target": 13,
+          "closed_loops": 1
+        }
+      },
+      {
+        "state": 14,
+        "pairing": [
+          [
+            0,
+            7
+          ],
+          [
+            1,
+            6
+          ],
+          [
+            2,
+            5
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "e1": {
+          "target": 3,
+          "closed_loops": 0
+        },
+        "e2": {
+          "target": 10,
+          "closed_loops": 0
+        },
+        "e3": {
+          "target": 13,
+          "closed_loops": 0
+        }
+      }
+    ]
+  },
+  "local_operators": {
+    "I_smoothing": "identity on the 14 pairing states",
+    "E_smoothing_at_generator_i": "Temperley-Lieb cap-cup operator e_(i+1), with closed loops counted separately",
+    "live_connectivity_update": "S_next = S union e_(i+1)(S)"
+  },
+  "temperley_lieb_checks": {
+    "e_i_squared_equals_delta_e_i": true,
+    "e_i_e_i_plus_1_e_i_equals_e_i": true,
+    "distant_generators_commute": true
+  },
+  "reachable_subset_automaton": {
+    "distinct_subset_states_by_exact_depth_0_to_6": [
+      1,
+      3,
+      5,
+      6,
+      5,
+      3,
+      1
+    ],
+    "total_distinct_subset_states": 24,
+    "full_14_state_set_first_reached_at_depth": 6,
+    "full_set_absent_at_all_depths_below_6": true
+  },
+  "minimal_generator_patterns": [
+    [
+      1,
+      2,
+      1,
+      3,
+      2,
+      1
+    ],
+    [
+      1,
+      2,
+      3,
+      1,
+      2,
+      1
+    ],
+    [
+      1,
+      2,
+      3,
+      2,
+      1,
+      2
+    ],
+    [
+      1,
+      3,
+      2,
+      1,
+      3,
+      2
+    ],
+    [
+      1,
+      3,
+      2,
+      3,
+      1,
+      2
+    ],
+    [
+      2,
+      1,
+      2,
+      3,
+      2,
+      1
+    ],
+    [
+      2,
+      1,
+      3,
+      2,
+      1,
+      3
+    ],
+    [
+      2,
+      1,
+      3,
+      2,
+      3,
+      1
+    ],
+    [
+      2,
+      3,
+      1,
+      2,
+      1,
+      3
+    ],
+    [
+      2,
+      3,
+      1,
+      2,
+      3,
+      1
+    ],
+    [
+      2,
+      3,
+      2,
+      1,
+      2,
+      3
+    ],
+    [
+      3,
+      1,
+      2,
+      1,
+      3,
+      2
+    ],
+    [
+      3,
+      1,
+      2,
+      3,
+      1,
+      2
+    ],
+    [
+      3,
+      2,
+      1,
+      2,
+      3,
+      2
+    ],
+    [
+      3,
+      2,
+      1,
+      3,
+      2,
+      3
+    ],
+    [
+      3,
+      2,
+      3,
+      1,
+      2,
+      3
+    ]
+  ],
+  "exact_laurent_validation": {
+    "shortest_generator_patterns": 16,
+    "crossing_sign_assignments_per_pattern": 64,
+    "exact_sparse_laurent_dp_runs": 1024,
+    "final_nonzero_state_histogram": {
+      "14": 1024
+    },
+    "peak_live_state_histogram": {
+      "14": 1024
+    },
+    "delta": "-A^2-A^(-2)",
+    "crossing_weights": "positive: I=A,E=A^(-1); negative: I=A^(-1),E=A",
+    "zero_coefficients_removed_after_each_layer": true
+  },
+  "conclusion": [
+    "Four-strand bracket frontier DP has at most 14 noncrossing pairing states.",
+    "No four-strand braid word of fewer than 6 crossings can reach all 14 connectivity states.",
+    "The minimum is attained: exactly 16 generator-index patterns of length 6 reach all 14 connectivity states.",
+    "For each of those 16 patterns, all 64 crossing-sign assignments were checked by exact sparse Laurent DP; all 1024 runs retained 14 nonzero states at the sixth layer."
+  ],
+  "scope_limitations": [
+    "This is an exact theorem about the four-strand frontier bracket DP and its 14-state saturation threshold.",
+    "It does not prove that a particular knot or link invariant has global profile minimum 14 across all braid presentations.",
+    "It does not cover more than four strands, non-braid diagrams, or other state-sum algorithms."
+  ],
+  "verifier": "scripts/borromean_stage491_catalan_temperley_lieb_minimal_saturation.py"
+}

@@ -1,0 +1,158 @@
+{
+  "stage": 311,
+  "date": "2026-12-15",
+  "status": "based_peripheral_cusp_paths_reconstructed",
+  "surface_model": "triangulated boundary torus of the knot-strand cusp",
+  "basepoint_global_vertex": 0,
+  "cusp_triangle_count": 24,
+  "cusp_edge_orbit_count": 36,
+  "each_cusp_edge_has_two_triangle_side_occurrences": true,
+  "incident_edges_at_basepoint": [
+    "e02",
+    "e03",
+    "e05",
+    "e06",
+    "e20",
+    "e21"
+  ],
+  "based_peripheral_paths": {
+    "mu_s": {
+      "vertices": [
+        0,
+        4,
+        0
+      ],
+      "edges": [
+        {
+          "triangle": [
+            3,
+            1
+          ],
+          "side_opposite_local_corner": 3,
+          "edge": "e20",
+          "start": 0,
+          "finish": 4,
+          "coefficient_in_canonical_orientation": 1
+        },
+        {
+          "triangle": [
+            1,
+            1
+          ],
+          "side_opposite_local_corner": 2,
+          "edge": "e05",
+          "start": 4,
+          "finish": 0,
+          "coefficient_in_canonical_orientation": -1
+        }
+      ],
+      "cycle_chain": {
+        "e05": -1,
+        "e20": 1
+      },
+      "basepointed": true
+    },
+    "lambda_s": {
+      "vertices": [
+        0,
+        1,
+        5,
+        3,
+        0
+      ],
+      "edges": [
+        {
+          "triangle": [
+            3,
+            1
+          ],
+          "side_opposite_local_corner": 2,
+          "edge": "e03",
+          "start": 0,
+          "finish": 1,
+          "coefficient_in_canonical_orientation": 1
+        },
+        {
+          "triangle": [
+            2,
+            1
+          ],
+          "side_opposite_local_corner": 3,
+          "edge": "e14",
+          "start": 1,
+          "finish": 5,
+          "coefficient_in_canonical_orientation": 1
+        },
+        {
+          "triangle": [
+            2,
+            2
+          ],
+          "side_opposite_local_corner": 3,
+          "edge": "e12",
+          "start": 5,
+          "finish": 3,
+          "coefficient_in_canonical_orientation": -1
+        },
+        {
+          "triangle": [
+            3,
+            3
+          ],
+          "side_opposite_local_corner": 2,
+          "edge": "e06",
+          "start": 3,
+          "finish": 0,
+          "coefficient_in_canonical_orientation": -1
+        }
+      ],
+      "cycle_chain": {
+        "e03": 1,
+        "e06": -1,
+        "e12": -1,
+        "e14": 1
+      },
+      "basepointed": true
+    }
+  },
+  "basepoint_germ_membership": {
+    "e02": {
+      "mu_s": false,
+      "lambda_s": false
+    },
+    "e03": {
+      "mu_s": false,
+      "lambda_s": true
+    },
+    "e05": {
+      "mu_s": true,
+      "lambda_s": false
+    },
+    "e06": {
+      "mu_s": false,
+      "lambda_s": true
+    },
+    "e20": {
+      "mu_s": true,
+      "lambda_s": false
+    },
+    "e21": {
+      "mu_s": false,
+      "lambda_s": false
+    }
+  },
+  "conclusions": {
+    "mu_s_is_explicit_based_edge_loop_at_vertex_0": true,
+    "lambda_s_is_explicit_based_edge_loop_at_vertex_0": true,
+    "two_mu_germs_and_two_lambda_germs_distinguished_at_vertex": true,
+    "these_loops_are_on_cusp_boundary_not_paths_to_diagram_basepoint": true
+  },
+  "limits": [
+    "The paths are loops in the triangulated cusp boundary, reconstructed from the face-pairing edge orbits.",
+    "The cusp boundary torus is part of the compact core boundary; the computation does not supply a path from this torus to the external Wirtinger diagram basepoint.",
+    "No ambient collar embedding or chosen transverse path in the link complement is encoded by the cusp surface alone.",
+    "No identification of mu_s or lambda_s with named m1, m2, or m3 is inferred."
+  ],
+  "verifier": "scripts/borromean_semisimplicial_based_peripheral_paths.py",
+  "workflow_run": "https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49477433130"
+}

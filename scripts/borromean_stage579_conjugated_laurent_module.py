@@ -62,28 +62,70 @@ def abelian_substitution(expr,signs):
         target=V[(i+1)%3]
         mapping[old]=target**signs[i]
     return sp.cancel(expr.subs(mapping,simultaneous=True))
+# Sparse exact Laurent polynomials: {(ex,ey,ez): integer coefficient}.
+def to_laurent(expr):
+    out={}
+    for term in sp.expand(expr).as_ordered_terms():
+        powers=term.as_powers_dict()
+        key=tuple(int(powers.get(v,0)) for v in V)
+        coeff=sp.simplify(term/(x**key[0]*y**key[1]*z**key[2]))
+        if not coeff.is_Integer:
+            raise AssertionError(f"non-integral Laurent coefficient: {coeff}")
+        n=int(coeff)
+        if n: out[key]=out.get(key,0)+n
+    return {k:v for k,v in out.items() if v}
+
+def ladd(a,b):
+    out=dict(a)
+    for k,v in b.items():
+        out[k]=out.get(k,0)+v
+        if not out[k]: del out[k]
+    return out
+
+def lscale(a,n):
+    return {k:v*n for k,v in a.items() if v*n} if n else {}
+
+def lmul(a,b):
+    out={}
+    for ka,va in a.items():
+        for kb,vb in b.items():
+            k=tuple(ka[i]+kb[i] for i in range(3))
+            out[k]=out.get(k,0)+va*vb
+    return {k:v for k,v in out.items() if v}
+
+def lsum_products(a,b):
+    out={}
+    for p,q in zip(a,b):
+        out=ladd(out,lmul(p,q))
+    return out
+
+def vanishes_at(poly,axis):
+    grouped={}
+    for key,coef in poly.items():
+        other=key[:axis]+key[axis+1:]
+        grouped[other]=grouped.get(other,0)+coef
+    return all(v==0 for v in grouped.values())
+
 def row_membership(v,r,s):
-    # Fixed nonzero pivot minor columns (0,1), exact Cramer coefficients.
-    det=sp.cancel(r[0]*s[1]-r[1]*s[0])
-    if det==0: raise AssertionError("base Fox minor unexpectedly zero")
-    a=sp.cancel((v[0]*s[1]-v[1]*s[0])/det)
-    b=sp.cancel((r[0]*v[1]-r[1]*v[0])/det)
-    # In Laurent ring, a rational function is Laurent iff denominator is
-    # a signed monomial. Here denominators are normalized by cancel().
-    def laurent(q):
-        den=sp.fraction(sp.cancel(q))[1]
-        try: p=sp.Poly(den,*V)
-        except sp.PolynomialError: return False
-        return len(p.terms())==1 and abs(p.terms()[0][1])==1
-    if not (laurent(a) and laurent(b)):
+    # Base rows are r=(A,0,C), s=(D,E,0), where
+    # C=-(x-1)(y-1)/x and E=(x-1)(z-1)/y.
+    # Cramer coefficients a=v2/C and b=v1/E are Laurent exactly
+    # when v2 vanishes at x=1,y=1 and v1 at x=1,z=1.
+    A,C,D,E=r[0],r[2],s[0],s[1]
+    if not (vanishes_at(v[2],0) and vanishes_at(v[2],1)
+            and vanishes_at(v[1],0) and vanishes_at(v[1],2)):
         return False
-    return all(sp.cancel(v[j]-a*r[j]-b*s[j])==0 for j in range(3))
+    residual=ladd(lmul(lmul(C,E),v[0]),
+                  lscale(lmul(lmul(E,A),v[2]),-1))
+    residual=ladd(residual,lscale(lmul(lmul(C,D),v[1]),-1))
+    return not residual
+
 
 def main():
     data=json.loads((ROOT/PRESENTATION).read_text())
     rels={f"R{i}":parse(data["target_presentation"]["relators"][f"R{i}"])
           for i in (1,2,3)}
-    base_r,base_s=fox(rels["R2"]),fox(rels["R3"])
+    base_r=tuple(to_laurent(q) for q in fox(rels["R2"]))\n    base_s=tuple(to_laurent(q) for q in fox(rels["R3"]))
     original={name:fox(rels[name]) for name in ("R2","R3")}
     ball=words_ball(2)
     # The Jacobian row for m_i depends only on its own conjugator and sign.
@@ -93,9 +135,9 @@ def main():
         for eps in (-1,1):
             for w in ball:
                 image=conjugate(w,((i%3+1)*eps,))
-                jac_cache[(i,eps,w)]=fox(image)
+                jac_cache[(i,eps,w)]=tuple(to_laurent(q) for q in fox(image))
     substituted_cache={(name,signs):
-        tuple(abelian_substitution(q,signs) for q in original[name])
+        tuple(to_laurent(abelian_substitution(q,signs)) for q in original[name])
         for signs in SIGNS for name in ("R2","R3")}
     tested=passed=failed=0
     per_sign=[]
@@ -110,8 +152,7 @@ def main():
             witnesses=[]
             for name in ("R2","R3"):
                 substituted=substituted_cache[(name,signs)]
-                row=tuple(sp.cancel(sum(substituted[k]*J[k][j]
-                                        for k in range(3))) for j in range(3))
+                row=tuple(lsum_products(substituted,[J[k][j] for k in range(3)]) for j in range(3))
                 ok=row_membership(row,base_r,base_s)
                 witnesses.append(ok)
                 if not ok:
@@ -146,9 +187,9 @@ def main():
         "total_maps":tested},
       "method":{
         "fox_convention":"Left Fox D(uv)=D(u)+uD(v)",
-        "jacobian":"J_phi[i,j] = abelianized D_j(phi(m_i)); computed from the actual conjugated words.",
+        "jacobian":"J_phi[i,j] = abelianized D_j(phi(m_i)); computed from actual conjugated words and cached by generator, sign, and conjugator.",
         "chain_rule":"D(phi(R)) = phi(D(R)) * J_phi, with phi on Laurent coefficients induced by the signed cyclic abelianization.",
-        "membership":"Exact Cramer coefficients using pivot columns 0,1; both coefficients must be Laurent polynomials with integer coefficients and the third coordinate residual must vanish exactly.",
+        "membership":"Exact sparse Laurent arithmetic: divisibility by (x-1)(y-1) and (x-1)(z-1), followed by an exact cross-multiplied third-coordinate identity; equivalent to Cramer membership for these base rows.",
         "necessary_not_sufficient":True},
       "summary":{"maps_tested":tested,
         "maps_passing_both_independent_relator_tests":passed,

@@ -96,8 +96,8 @@ def main():
     assert prev["stage"]==378
     cert=json.loads(CERT.read_text())
     assert cert["stage"]==379
-    assert cert["candidate_states"]==len(left) and cert["wirtinger_states"]==len(right)
-    assert cert["intersection_count"]==len(common)
+    assert cert["search"]["candidate_states"]==len(left) and cert["search"]["wirtinger_states"]==len(right)
+    assert cert["search"]["intersection_count"]==len(common)
     assert cert["bounded_ac_equivalence_found"]==(witness is not None)
     print(json.dumps(result,indent=2,sort_keys=True))
 if __name__=="__main__": main()

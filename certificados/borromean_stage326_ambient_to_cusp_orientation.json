@@ -1,0 +1,729 @@
+{
+  "stage": 326,
+  "status": "ambient_tetrahedron_orientation_induces_cusp_orientation",
+  "tetrahedron_orientation_signs": {
+    "0": 1,
+    "1": 1,
+    "2": 1,
+    "3": 1,
+    "4": 1,
+    "5": 1,
+    "6": 1,
+    "7": 1
+  },
+  "global_convention": "Orientation of tetrahedron 0 is set to +1; reversing all eight signs reverses the ambient and induced cusp orientations globally.",
+  "face_pairings_checked": 32,
+  "face_pairing_orientation_data": [
+    {
+      "source_tetrahedron": 0,
+      "source_face": "012",
+      "target_tetrahedron": 3,
+      "target_face": "013",
+      "face_map_image_sequence": "013",
+      "face_map_orientation_sign": 1,
+      "source_opposite_vertex": 3,
+      "target_opposite_vertex": 2,
+      "orientation_transport_factor": 1
+    },
+    {
+      "source_tetrahedron": 0,
+      "source_face": "013",
+      "target_tetrahedron": 1,
+      "target_face": "012",
+      "face_map_image_sequence": "012",
+      "face_map_orientation_sign": 1,
+      "source_opposite_vertex": 2,
+      "target_opposite_vertex": 3,
+      "orientation_transport_factor": 1
+    },
+    {
+      "source_tetrahedron": 0,
+      "source_face": "023",
+      "target_tetrahedron": 1,
+      "target_face": "013",
+      "face_map_image_sequence": "013",
+      "face_map_orientation_sign": 1,
+      "source_opposite_vertex": 1,
+      "target_opposite_vertex": 2,
+      "orientation_transport_factor": 1
+    },
+    {
+      "source_tetrahedron": 0,
+      "source_face": "123",
+      "target_tetrahedron": 5,
+      "target_face": "123",
+      "face_map_image_sequence": "132",
+      "face_map_orientation_sign": -1,
+      "source_opposite_vertex": 0,
+      "target_opposite_vertex": 0,
+      "orientation_transport_factor": 1
+    },
+    {
+      "source_tetrahedron": 1,
+      "source_face": "012",
+      "target_tetrahedron": 0,
+      "target_face": "013",
+      "face_map_image_sequence": "013",
+      "face_map_orientation_sign": 1,
+      "source_opposite_vertex": 3,
+      "target_opposite_vertex": 2,
+      "orientation_transport_factor": 1
+    },
+    {
+      "source_tetrahedron": 1,
+      "source_face": "013",
+      "target_tetrahedron": 0,
+      "target_face": "023",
+      "face_map_image_sequence": "023",
+      "face_map_orientation_sign": 1,
+      "source_opposite_vertex": 2,
+      "target_opposite_vertex": 1,
+      "orientation_transport_factor": 1
+    },
+    {
+      "source_tetrahedron": 1,
+      "source_face": "023",
+      "target_tetrahedron": 2,
+      "target_face": "012",
+      "face_map_image_sequence": "021",
+      "face_map_orientation_sign": -1,
+      "source_opposite_vertex": 1,
+      "target_opposite_vertex": 3,
+      "orientation_transport_factor": 1
+    },
+    {
+      "source_tetrahedron": 1,
+      "source_face": "123",
+      "target_tetrahedron": 4,
+      "target_face": "123",
+      "face_map_image_sequence": "132",
+      "face_map_orientation_sign": -1,
+      "source_opposite_vertex": 0,
+      "target_opposite_vertex": 0,
+      "orientation_transport_factor": 1
+    },
+    {
+      "source_tetrahedron": 2,
+      "source_face": "012",
+      "target_tetrahedron": 1,
+      "target_face": "023",
+      "face_map_image_sequence": "032",
+      "face_map_orientation_sign": -1,
+      "source_opposite_vertex": 3,
+      "target_opposite_vertex": 1,
+      "orientation_transport_factor": 1
+    },
+    {
+      "source_tetrahedron": 2,
+      "source_face": "013",
+      "target_tetrahedron": 3,
+      "target_face": "023",
+      "face_map_image_sequence": "023",
+      "face_map_orientation_sign": 1,
+      "source_opposite_vertex": 2,
+      "target_opposite_vertex": 1,
+      "orientation_transport_factor": 1
+    },
+    {
+      "source_tetrahedron": 2,
+      "source_face": "023",
+      "target_tetrahedron": 3,
+      "target_face": "012",
+      "face_map_image_sequence": "021",
+      "face_map_orientation_sign": -1,
+      "source_opposite_vertex": 1,
+      "target_opposite_vertex": 3,
+      "orientation_transport_factor": 1
+    },
+    {
+      "source_tetrahedron": 2,
+      "source_face": "123",
+      "target_tetrahedron": 6,
+      "target_face": "123",
+      "face_map_image_sequence": "321",
+      "face_map_orientation_sign": -1,
+      "source_opposite_vertex": 0,
+      "target_opposite_vertex": 0,
+      "orientation_transport_factor": 1
+    },
+    {
+      "source_tetrahedron": 3,
+      "source_face": "012",
+      "target_tetrahedron": 2,
+      "target_face": "023",
+      "face_map_image_sequence": "032",
+      "face_map_orientation_sign": -1,
+      "source_opposite_vertex": 3,
+      "target_opposite_vertex": 1,
+      "orientation_transport_factor": 1
+    },
+    {
+      "source_tetrahedron": 3,
+      "source_face": "013",
+      "target_tetrahedron": 0,
+      "target_face": "012",
+      "face_map_image_sequence": "012",
+      "face_map_orientation_sign": 1,
+      "source_opposite_vertex": 2,
+      "target_opposite_vertex": 3,
+      "orientation_transport_factor": 1
+    },
+    {
+      "source_tetrahedron": 3,
+      "source_face": "023",
+      "target_tetrahedron": 2,
+      "target_face": "013",
+      "face_map_image_sequence": "013",
+      "face_map_orientation_sign": 1,
+      "source_opposite_vertex": 1,
+      "target_opposite_vertex": 2,
+      "orientation_transport_factor": 1
+    },
+    {
+      "source_tetrahedron": 3,
+      "source_face": "123",
+      "target_tetrahedron": 7,
+      "target_face": "123",
+      "face_map_image_sequence": "132",
+      "face_map_orientation_sign": -1,
+      "source_opposite_vertex": 0,
+      "target_opposite_vertex": 0,
+      "orientation_transport_factor": 1
+    },
+    {
+      "source_tetrahedron": 4,
+      "source_face": "012",
+      "target_tetrahedron": 7,
+      "target_face": "013",
+      "face_map_image_sequence": "013",
+      "face_map_orientation_sign": 1,
+      "source_opposite_vertex": 3,
+      "target_opposite_vertex": 2,
+      "orientation_transport_factor": 1
+    },
+    {
+      "source_tetrahedron": 4,
+      "source_face": "013",
+      "target_tetrahedron": 5,
+      "target_face": "012",
+      "face_map_image_sequence": "012",
+      "face_map_orientation_sign": 1,
+      "source_opposite_vertex": 2,
+      "target_opposite_vertex": 3,
+      "orientation_transport_factor": 1
+    },
+    {
+      "source_tetrahedron": 4,
+      "source_face": "023",
+      "target_tetrahedron": 5,
+      "target_face": "013",
+      "face_map_image_sequence": "013",
+      "face_map_orientation_sign": 1,
+      "source_opposite_vertex": 1,
+      "target_opposite_vertex": 2,
+      "orientation_transport_factor": 1
+    },
+    {
+      "source_tetrahedron": 4,
+      "source_face": "123",
+      "target_tetrahedron": 1,
+      "target_face": "123",
+      "face_map_image_sequence": "132",
+      "face_map_orientation_sign": -1,
+      "source_opposite_vertex": 0,
+      "target_opposite_vertex": 0,
+      "orientation_transport_factor": 1
+    },
+    {
+      "source_tetrahedron": 5,
+      "source_face": "012",
+      "target_tetrahedron": 4,
+      "target_face": "013",
+      "face_map_image_sequence": "013",
+      "face_map_orientation_sign": 1,
+      "source_opposite_vertex": 3,
+      "target_opposite_vertex": 2,
+      "orientation_transport_factor": 1
+    },
+    {
+      "source_tetrahedron": 5,
+      "source_face": "013",
+      "target_tetrahedron": 4,
+      "target_face": "023",
+      "face_map_image_sequence": "023",
+      "face_map_orientation_sign": 1,
+      "source_opposite_vertex": 2,
+      "target_opposite_vertex": 1,
+      "orientation_transport_factor": 1
+    },
+    {
+      "source_tetrahedron": 5,
+      "source_face": "023",
+      "target_tetrahedron": 6,
+      "target_face": "012",
+      "face_map_image_sequence": "021",
+      "face_map_orientation_sign": -1,
+      "source_opposite_vertex": 1,
+      "target_opposite_vertex": 3,
+      "orientation_transport_factor": 1
+    },
+    {
+      "source_tetrahedron": 5,
+      "source_face": "123",
+      "target_tetrahedron": 0,
+      "target_face": "123",
+      "face_map_image_sequence": "132",
+      "face_map_orientation_sign": -1,
+      "source_opposite_vertex": 0,
+      "target_opposite_vertex": 0,
+      "orientation_transport_factor": 1
+    },
+    {
+      "source_tetrahedron": 6,
+      "source_face": "012",
+      "target_tetrahedron": 5,
+      "target_face": "023",
+      "face_map_image_sequence": "032",
+      "face_map_orientation_sign": -1,
+      "source_opposite_vertex": 3,
+      "target_opposite_vertex": 1,
+      "orientation_transport_factor": 1
+    },
+    {
+      "source_tetrahedron": 6,
+      "source_face": "013",
+      "target_tetrahedron": 7,
+      "target_face": "023",
+      "face_map_image_sequence": "023",
+      "face_map_orientation_sign": 1,
+      "source_opposite_vertex": 2,
+      "target_opposite_vertex": 1,
+      "orientation_transport_factor": 1
+    },
+    {
+      "source_tetrahedron": 6,
+      "source_face": "023",
+      "target_tetrahedron": 7,
+      "target_face": "012",
+      "face_map_image_sequence": "021",
+      "face_map_orientation_sign": -1,
+      "source_opposite_vertex": 1,
+      "target_opposite_vertex": 3,
+      "orientation_transport_factor": 1
+    },
+    {
+      "source_tetrahedron": 6,
+      "source_face": "123",
+      "target_tetrahedron": 2,
+      "target_face": "123",
+      "face_map_image_sequence": "321",
+      "face_map_orientation_sign": -1,
+      "source_opposite_vertex": 0,
+      "target_opposite_vertex": 0,
+      "orientation_transport_factor": 1
+    },
+    {
+      "source_tetrahedron": 7,
+      "source_face": "012",
+      "target_tetrahedron": 6,
+      "target_face": "023",
+      "face_map_image_sequence": "032",
+      "face_map_orientation_sign": -1,
+      "source_opposite_vertex": 3,
+      "target_opposite_vertex": 1,
+      "orientation_transport_factor": 1
+    },
+    {
+      "source_tetrahedron": 7,
+      "source_face": "013",
+      "target_tetrahedron": 4,
+      "target_face": "012",
+      "face_map_image_sequence": "012",
+      "face_map_orientation_sign": 1,
+      "source_opposite_vertex": 2,
+      "target_opposite_vertex": 3,
+      "orientation_transport_factor": 1
+    },
+    {
+      "source_tetrahedron": 7,
+      "source_face": "023",
+      "target_tetrahedron": 6,
+      "target_face": "013",
+      "face_map_image_sequence": "013",
+      "face_map_orientation_sign": 1,
+      "source_opposite_vertex": 1,
+      "target_opposite_vertex": 2,
+      "orientation_transport_factor": 1
+    },
+    {
+      "source_tetrahedron": 7,
+      "source_face": "123",
+      "target_tetrahedron": 3,
+      "target_face": "123",
+      "face_map_image_sequence": "132",
+      "face_map_orientation_sign": -1,
+      "source_opposite_vertex": 0,
+      "target_opposite_vertex": 0,
+      "orientation_transport_factor": 1
+    }
+  ],
+  "cusp_surface": {
+    "triangles": 24,
+    "stage299_coherent_orientation_signs": [
+      {
+        "triangle": [
+          0,
+          1
+        ],
+        "sign": 1
+      },
+      {
+        "triangle": [
+          0,
+          2
+        ],
+        "sign": -1
+      },
+      {
+        "triangle": [
+          0,
+          3
+        ],
+        "sign": 1
+      },
+      {
+        "triangle": [
+          1,
+          1
+        ],
+        "sign": 1
+      },
+      {
+        "triangle": [
+          1,
+          2
+        ],
+        "sign": -1
+      },
+      {
+        "triangle": [
+          1,
+          3
+        ],
+        "sign": 1
+      },
+      {
+        "triangle": [
+          2,
+          1
+        ],
+        "sign": 1
+      },
+      {
+        "triangle": [
+          2,
+          2
+        ],
+        "sign": -1
+      },
+      {
+        "triangle": [
+          2,
+          3
+        ],
+        "sign": 1
+      },
+      {
+        "triangle": [
+          3,
+          1
+        ],
+        "sign": 1
+      },
+      {
+        "triangle": [
+          3,
+          2
+        ],
+        "sign": -1
+      },
+      {
+        "triangle": [
+          3,
+          3
+        ],
+        "sign": 1
+      },
+      {
+        "triangle": [
+          4,
+          1
+        ],
+        "sign": 1
+      },
+      {
+        "triangle": [
+          4,
+          2
+        ],
+        "sign": -1
+      },
+      {
+        "triangle": [
+          4,
+          3
+        ],
+        "sign": 1
+      },
+      {
+        "triangle": [
+          5,
+          1
+        ],
+        "sign": 1
+      },
+      {
+        "triangle": [
+          5,
+          2
+        ],
+        "sign": -1
+      },
+      {
+        "triangle": [
+          5,
+          3
+        ],
+        "sign": 1
+      },
+      {
+        "triangle": [
+          6,
+          1
+        ],
+        "sign": 1
+      },
+      {
+        "triangle": [
+          6,
+          2
+        ],
+        "sign": -1
+      },
+      {
+        "triangle": [
+          6,
+          3
+        ],
+        "sign": 1
+      },
+      {
+        "triangle": [
+          7,
+          1
+        ],
+        "sign": 1
+      },
+      {
+        "triangle": [
+          7,
+          2
+        ],
+        "sign": -1
+      },
+      {
+        "triangle": [
+          7,
+          3
+        ],
+        "sign": 1
+      }
+    ],
+    "ambient_induced_orientation_signs": [
+      {
+        "triangle": [
+          0,
+          1
+        ],
+        "sign": 1
+      },
+      {
+        "triangle": [
+          0,
+          2
+        ],
+        "sign": -1
+      },
+      {
+        "triangle": [
+          0,
+          3
+        ],
+        "sign": 1
+      },
+      {
+        "triangle": [
+          1,
+          1
+        ],
+        "sign": 1
+      },
+      {
+        "triangle": [
+          1,
+          2
+        ],
+        "sign": -1
+      },
+      {
+        "triangle": [
+          1,
+          3
+        ],
+        "sign": 1
+      },
+      {
+        "triangle": [
+          2,
+          1
+        ],
+        "sign": 1
+      },
+      {
+        "triangle": [
+          2,
+          2
+        ],
+        "sign": -1
+      },
+      {
+        "triangle": [
+          2,
+          3
+        ],
+        "sign": 1
+      },
+      {
+        "triangle": [
+          3,
+          1
+        ],
+        "sign": 1
+      },
+      {
+        "triangle": [
+          3,
+          2
+        ],
+        "sign": -1
+      },
+      {
+        "triangle": [
+          3,
+          3
+        ],
+        "sign": 1
+      },
+      {
+        "triangle": [
+          4,
+          1
+        ],
+        "sign": 1
+      },
+      {
+        "triangle": [
+          4,
+          2
+        ],
+        "sign": -1
+      },
+      {
+        "triangle": [
+          4,
+          3
+        ],
+        "sign": 1
+      },
+      {
+        "triangle": [
+          5,
+          1
+        ],
+        "sign": 1
+      },
+      {
+        "triangle": [
+          5,
+          2
+        ],
+        "sign": -1
+      },
+      {
+        "triangle": [
+          5,
+          3
+        ],
+        "sign": 1
+      },
+      {
+        "triangle": [
+          6,
+          1
+        ],
+        "sign": 1
+      },
+      {
+        "triangle": [
+          6,
+          2
+        ],
+        "sign": -1
+      },
+      {
+        "triangle": [
+          6,
+          3
+        ],
+        "sign": 1
+      },
+      {
+        "triangle": [
+          7,
+          1
+        ],
+        "sign": 1
+      },
+      {
+        "triangle": [
+          7,
+          2
+        ],
+        "sign": -1
+      },
+      {
+        "triangle": [
+          7,
+          3
+        ],
+        "sign": 1
+      }
+    ],
+    "constant_alignment_sign": 1,
+    "orientations_agree_up_to_global_sign": true
+  },
+  "checks": {
+    "all_32_face_pairing_relations_consistent": true,
+    "all_8_tetrahedra_oriented": true,
+    "all_24_cusp_triangles_accounted_for": true,
+    "single_global_alignment_between_cusp_orientations": true
+  },
+  "interpretation": "The coherent orientation of the knot-strand cusp from Stage 299 is exactly the boundary orientation induced by the oriented tetrahedra, up to the one global orientation choice of the 3-manifold.",
+  "limitations": [
+    "The initial orientation of tetrahedron 0 is conventional; no independent identification with the ambient orientation convention in Meilhan's diagram is supplied.",
+    "The result does not identify the knot-strand cusp with m1, m2, or m3.",
+    "It does not transport the positive meridian or oriented component direction through a marked ambient map.",
+    "It is an orientation consistency certificate for the triangulation, not an isotopy or homeomorphism certificate."
+  ],
+  "verifier": "scripts/borromean_stage326_ambient_to_cusp_orientation.py"
+}

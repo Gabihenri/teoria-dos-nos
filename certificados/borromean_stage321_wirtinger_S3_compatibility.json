@@ -1,0 +1,755 @@
+{
+  "stage": 321,
+  "status": "S3_PERIPHERAL_COMPATIBILITY_CONFIRMED_NOT_MARKED_IDENTIFICATION",
+  "group": "S3",
+  "permutation_convention": "A permutation is stored as (image(0),image(1),image(2)); p*q applies q first, then p.",
+  "input_peripheral_images": {
+    "mu_strand": [
+      1,
+      2,
+      0
+    ],
+    "lambda_strand": [
+      2,
+      0,
+      1
+    ]
+  },
+  "wirtinger_equations_source": "scripts/borromean_meilhan_crossing_incidence.py",
+  "candidate_longitude_words": {
+    "component_1": "n3^-1*m3",
+    "component_2": "n1^-1*m1",
+    "component_3": "n2^-1*m2"
+  },
+  "checks": {
+    "crossing_equations_match_incidence_source": true,
+    "S3_assignments_examined": 216,
+    "valid_wirtinger_representations": 138,
+    "matching_assignments_per_component": {
+      "1": 6,
+      "2": 6,
+      "3": 6
+    },
+    "all_matching_representations_are_surjective": true,
+    "candidate_longitudes_centralize_own_meridians": true,
+    "all_three_component_labels_are_compatible": true
+  },
+  "matching_assignments": {
+    "1": [
+      {
+        "component": 1,
+        "m1": [
+          1,
+          2,
+          0
+        ],
+        "m2": [
+          0,
+          2,
+          1
+        ],
+        "m3": [
+          1,
+          2,
+          0
+        ],
+        "n1": [
+          1,
+          2,
+          0
+        ],
+        "n2": [
+          2,
+          1,
+          0
+        ],
+        "n3": [
+          2,
+          0,
+          1
+        ],
+        "candidate_longitude": [
+          2,
+          0,
+          1
+        ],
+        "generated_subgroup_order": 6
+      },
+      {
+        "component": 1,
+        "m1": [
+          1,
+          2,
+          0
+        ],
+        "m2": [
+          1,
+          0,
+          2
+        ],
+        "m3": [
+          1,
+          2,
+          0
+        ],
+        "n1": [
+          1,
+          2,
+          0
+        ],
+        "n2": [
+          0,
+          2,
+          1
+        ],
+        "n3": [
+          2,
+          0,
+          1
+        ],
+        "candidate_longitude": [
+          2,
+          0,
+          1
+        ],
+        "generated_subgroup_order": 6
+      },
+      {
+        "component": 1,
+        "m1": [
+          1,
+          2,
+          0
+        ],
+        "m2": [
+          1,
+          2,
+          0
+        ],
+        "m3": [
+          0,
+          2,
+          1
+        ],
+        "n1": [
+          2,
+          0,
+          1
+        ],
+        "n2": [
+          1,
+          2,
+          0
+        ],
+        "n3": [
+          2,
+          1,
+          0
+        ],
+        "candidate_longitude": [
+          2,
+          0,
+          1
+        ],
+        "generated_subgroup_order": 6
+      },
+      {
+        "component": 1,
+        "m1": [
+          1,
+          2,
+          0
+        ],
+        "m2": [
+          1,
+          2,
+          0
+        ],
+        "m3": [
+          1,
+          0,
+          2
+        ],
+        "n1": [
+          2,
+          0,
+          1
+        ],
+        "n2": [
+          1,
+          2,
+          0
+        ],
+        "n3": [
+          0,
+          2,
+          1
+        ],
+        "candidate_longitude": [
+          2,
+          0,
+          1
+        ],
+        "generated_subgroup_order": 6
+      },
+      {
+        "component": 1,
+        "m1": [
+          1,
+          2,
+          0
+        ],
+        "m2": [
+          1,
+          2,
+          0
+        ],
+        "m3": [
+          2,
+          1,
+          0
+        ],
+        "n1": [
+          2,
+          0,
+          1
+        ],
+        "n2": [
+          1,
+          2,
+          0
+        ],
+        "n3": [
+          1,
+          0,
+          2
+        ],
+        "candidate_longitude": [
+          2,
+          0,
+          1
+        ],
+        "generated_subgroup_order": 6
+      },
+      {
+        "component": 1,
+        "m1": [
+          1,
+          2,
+          0
+        ],
+        "m2": [
+          2,
+          1,
+          0
+        ],
+        "m3": [
+          1,
+          2,
+          0
+        ],
+        "n1": [
+          1,
+          2,
+          0
+        ],
+        "n2": [
+          1,
+          0,
+          2
+        ],
+        "n3": [
+          2,
+          0,
+          1
+        ],
+        "candidate_longitude": [
+          2,
+          0,
+          1
+        ],
+        "generated_subgroup_order": 6
+      }
+    ],
+    "2": [
+      {
+        "component": 2,
+        "m1": [
+          0,
+          2,
+          1
+        ],
+        "m2": [
+          1,
+          2,
+          0
+        ],
+        "m3": [
+          1,
+          2,
+          0
+        ],
+        "n1": [
+          2,
+          1,
+          0
+        ],
+        "n2": [
+          2,
+          0,
+          1
+        ],
+        "n3": [
+          1,
+          2,
+          0
+        ],
+        "candidate_longitude": [
+          2,
+          0,
+          1
+        ],
+        "generated_subgroup_order": 6
+      },
+      {
+        "component": 2,
+        "m1": [
+          1,
+          0,
+          2
+        ],
+        "m2": [
+          1,
+          2,
+          0
+        ],
+        "m3": [
+          1,
+          2,
+          0
+        ],
+        "n1": [
+          0,
+          2,
+          1
+        ],
+        "n2": [
+          2,
+          0,
+          1
+        ],
+        "n3": [
+          1,
+          2,
+          0
+        ],
+        "candidate_longitude": [
+          2,
+          0,
+          1
+        ],
+        "generated_subgroup_order": 6
+      },
+      {
+        "component": 2,
+        "m1": [
+          1,
+          2,
+          0
+        ],
+        "m2": [
+          1,
+          2,
+          0
+        ],
+        "m3": [
+          0,
+          2,
+          1
+        ],
+        "n1": [
+          2,
+          0,
+          1
+        ],
+        "n2": [
+          1,
+          2,
+          0
+        ],
+        "n3": [
+          2,
+          1,
+          0
+        ],
+        "candidate_longitude": [
+          2,
+          0,
+          1
+        ],
+        "generated_subgroup_order": 6
+      },
+      {
+        "component": 2,
+        "m1": [
+          1,
+          2,
+          0
+        ],
+        "m2": [
+          1,
+          2,
+          0
+        ],
+        "m3": [
+          1,
+          0,
+          2
+        ],
+        "n1": [
+          2,
+          0,
+          1
+        ],
+        "n2": [
+          1,
+          2,
+          0
+        ],
+        "n3": [
+          0,
+          2,
+          1
+        ],
+        "candidate_longitude": [
+          2,
+          0,
+          1
+        ],
+        "generated_subgroup_order": 6
+      },
+      {
+        "component": 2,
+        "m1": [
+          1,
+          2,
+          0
+        ],
+        "m2": [
+          1,
+          2,
+          0
+        ],
+        "m3": [
+          2,
+          1,
+          0
+        ],
+        "n1": [
+          2,
+          0,
+          1
+        ],
+        "n2": [
+          1,
+          2,
+          0
+        ],
+        "n3": [
+          1,
+          0,
+          2
+        ],
+        "candidate_longitude": [
+          2,
+          0,
+          1
+        ],
+        "generated_subgroup_order": 6
+      },
+      {
+        "component": 2,
+        "m1": [
+          2,
+          1,
+          0
+        ],
+        "m2": [
+          1,
+          2,
+          0
+        ],
+        "m3": [
+          1,
+          2,
+          0
+        ],
+        "n1": [
+          1,
+          0,
+          2
+        ],
+        "n2": [
+          2,
+          0,
+          1
+        ],
+        "n3": [
+          1,
+          2,
+          0
+        ],
+        "candidate_longitude": [
+          2,
+          0,
+          1
+        ],
+        "generated_subgroup_order": 6
+      }
+    ],
+    "3": [
+      {
+        "component": 3,
+        "m1": [
+          0,
+          2,
+          1
+        ],
+        "m2": [
+          1,
+          2,
+          0
+        ],
+        "m3": [
+          1,
+          2,
+          0
+        ],
+        "n1": [
+          2,
+          1,
+          0
+        ],
+        "n2": [
+          2,
+          0,
+          1
+        ],
+        "n3": [
+          1,
+          2,
+          0
+        ],
+        "candidate_longitude": [
+          2,
+          0,
+          1
+        ],
+        "generated_subgroup_order": 6
+      },
+      {
+        "component": 3,
+        "m1": [
+          1,
+          0,
+          2
+        ],
+        "m2": [
+          1,
+          2,
+          0
+        ],
+        "m3": [
+          1,
+          2,
+          0
+        ],
+        "n1": [
+          0,
+          2,
+          1
+        ],
+        "n2": [
+          2,
+          0,
+          1
+        ],
+        "n3": [
+          1,
+          2,
+          0
+        ],
+        "candidate_longitude": [
+          2,
+          0,
+          1
+        ],
+        "generated_subgroup_order": 6
+      },
+      {
+        "component": 3,
+        "m1": [
+          1,
+          2,
+          0
+        ],
+        "m2": [
+          0,
+          2,
+          1
+        ],
+        "m3": [
+          1,
+          2,
+          0
+        ],
+        "n1": [
+          1,
+          2,
+          0
+        ],
+        "n2": [
+          2,
+          1,
+          0
+        ],
+        "n3": [
+          2,
+          0,
+          1
+        ],
+        "candidate_longitude": [
+          2,
+          0,
+          1
+        ],
+        "generated_subgroup_order": 6
+      },
+      {
+        "component": 3,
+        "m1": [
+          1,
+          2,
+          0
+        ],
+        "m2": [
+          1,
+          0,
+          2
+        ],
+        "m3": [
+          1,
+          2,
+          0
+        ],
+        "n1": [
+          1,
+          2,
+          0
+        ],
+        "n2": [
+          0,
+          2,
+          1
+        ],
+        "n3": [
+          2,
+          0,
+          1
+        ],
+        "candidate_longitude": [
+          2,
+          0,
+          1
+        ],
+        "generated_subgroup_order": 6
+      },
+      {
+        "component": 3,
+        "m1": [
+          1,
+          2,
+          0
+        ],
+        "m2": [
+          2,
+          1,
+          0
+        ],
+        "m3": [
+          1,
+          2,
+          0
+        ],
+        "n1": [
+          1,
+          2,
+          0
+        ],
+        "n2": [
+          1,
+          0,
+          2
+        ],
+        "n3": [
+          2,
+          0,
+          1
+        ],
+        "candidate_longitude": [
+          2,
+          0,
+          1
+        ],
+        "generated_subgroup_order": 6
+      },
+      {
+        "component": 3,
+        "m1": [
+          2,
+          1,
+          0
+        ],
+        "m2": [
+          1,
+          2,
+          0
+        ],
+        "m3": [
+          1,
+          2,
+          0
+        ],
+        "n1": [
+          1,
+          0,
+          2
+        ],
+        "n2": [
+          2,
+          0,
+          1
+        ],
+        "n3": [
+          1,
+          2,
+          0
+        ],
+        "candidate_longitude": [
+          2,
+          0,
+          1
+        ],
+        "generated_subgroup_order": 6
+      }
+    ]
+  },
+  "interpretation": "For each of the three possible Wirtinger component labels, there are six surjective S3 representations whose meridian and candidate longitude images agree exactly with the selected semisimplicial cusp images. This establishes finite-quotient compatibility, not a marked isomorphism or a cusp-to-component identification.",
+  "limitations": [
+    "The candidate longitude words are extracted from the two crossing conjugations and require a separate framing/preferred-longitude audit.",
+    "The C3 symmetry of the encoded diagram leaves the component index unresolved.",
+    "Agreement of one finite quotient on a peripheral subgroup does not construct a homomorphism between the full fundamental groups.",
+    "No ambient whisker from the semisimplicial basepoint to a named Wirtinger basepoint is supplied."
+  ],
+  "verifier": "scripts/borromean_stage321_wirtinger_S3_peripheral_compatibility.py"
+}

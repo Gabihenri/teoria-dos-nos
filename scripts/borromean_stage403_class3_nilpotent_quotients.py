@@ -225,3 +225,5 @@ if __name__=="__main__":
 # Reproducibility: exact integer arithmetic only; no external Python packages.
 
 # Stage 403 verification rerun after determinant fix.
+
+# Exact lattice equality assertions are part of the Stage 403 verifier.

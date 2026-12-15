@@ -75,7 +75,7 @@ def main():
 
     assert stage332["checks"]["sigma_cubed_is_identity_in_free_group"]
     assert stage332["checks"]["sigma_cycles_the_three_peripheral_meridians"]
-    assert stage336["status"] == "orbifold_group_abelianization_Z_plus_Z3"
+    assert stage336["status"] == "orbifold_group_abelianization_Z_plus_Z3_certified"
 
     # Invert the Stage 329 marking:
     # g665=m1, g68=m1*m2^-1=m3, g668=m3^-1=m3.

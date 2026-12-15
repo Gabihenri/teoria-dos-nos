@@ -1,0 +1,169 @@
+{
+  "stage": 368,
+  "status": "oriented_signed_gauss_code_derived_from_local_3d_calibration",
+  "source_certificates": {
+    "gauss_words": "certificados/borromean_meilhan_gauss_words.json",
+    "local_3d_rule": "certificados/borromean_local_3d_wirtinger_stage294.json",
+    "rotation_system": "certificados/borromean_meilhan_rotation_system.json"
+  },
+  "conventions": {
+    "projection_normal": "toward reader (p=+1)",
+    "crossing_sign": "sign(det(t_over,t_under)) in the oriented projection plane",
+    "relation": "crossing_sign = -epsilon, from epsilon = -p*sign(det(t_over,t_under))",
+    "note": "This explicitly defined determinant convention is used throughout this certificate; no unlabelled appeal to an external writhe convention is made."
+  },
+  "rotation_system": {
+    "selected_mask": 56,
+    "bits": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      1
+    ],
+    "mirror_mask": 7,
+    "justification": "Stage 294 local 3D positive-meridian/Wirtinger calibration selects mask 56 for the reader-side projection."
+  },
+  "crossing_signs": {
+    "C1": -1,
+    "C2": -1,
+    "C3": -1,
+    "C4": 1,
+    "C5": 1,
+    "C6": 1
+  },
+  "signed_gauss_words": {
+    "component_1": [
+      [
+        "C6",
+        "U",
+        -1
+      ],
+      [
+        "C2",
+        "O",
+        -1
+      ],
+      [
+        "C1",
+        "U",
+        -1
+      ],
+      [
+        "C4",
+        "O",
+        1
+      ]
+    ],
+    "component_2": [
+      [
+        "C4",
+        "U",
+        1
+      ],
+      [
+        "C3",
+        "O",
+        -1
+      ],
+      [
+        "C2",
+        "U",
+        -1
+      ],
+      [
+        "C5",
+        "O",
+        1
+      ]
+    ],
+    "component_3": [
+      [
+        "C5",
+        "U",
+        1
+      ],
+      [
+        "C1",
+        "O",
+        -1
+      ],
+      [
+        "C3",
+        "U",
+        -1
+      ],
+      [
+        "C6",
+        "O",
+        1
+      ]
+    ]
+  },
+  "pairwise_checks": {
+    "12": {
+      "crossings": [
+        {
+          "crossing": "C2",
+          "sign": -1
+        },
+        {
+          "crossing": "C4",
+          "sign": 1
+        }
+      ],
+      "signed_sum": 0,
+      "linking_number": 0
+    },
+    "13": {
+      "crossings": [
+        {
+          "crossing": "C1",
+          "sign": -1
+        },
+        {
+          "crossing": "C6",
+          "sign": 1
+        }
+      ],
+      "signed_sum": 0,
+      "linking_number": 0
+    },
+    "23": {
+      "crossings": [
+        {
+          "crossing": "C3",
+          "sign": -1
+        },
+        {
+          "crossing": "C5",
+          "sign": 1
+        }
+      ],
+      "signed_sum": 0,
+      "linking_number": 0
+    }
+  },
+  "checks": {
+    "six_crossings_signed": true,
+    "each_crossing_occurs_twice": true,
+    "each_component_has_four_encounters": true,
+    "all_three_pairwise_linking_numbers_zero": true,
+    "signs_are_opposite_within_each_component_pair": true,
+    "rotation_mask_matches_local_calibration": true
+  },
+  "limitations": [
+    "The certificate signs the six crossings of the three-component Borromean diagram only; it does not add the fixed axis A to the diagram.",
+    "No marked ambient isotopy from this diagram to the four-component geometric link or to the eight-tetrahedron triangulation is constructed.",
+    "The knot-strand cusp identification remains unresolved.",
+    "Signed Gauss data alone do not provide a based four-component string-link presentation or its Magnus expansion."
+  ],
+  "conclusion": {
+    "oriented_three_component_signed_gauss_code_fixed": true,
+    "pairwise_linking_consistency_verified": true,
+    "four_component_based_link_reconstructed": false,
+    "axis_milnor_integer_lifts_computed": false
+  },
+  "verifier": "scripts/borromean_stage368_signed_gauss_code.py"
+}

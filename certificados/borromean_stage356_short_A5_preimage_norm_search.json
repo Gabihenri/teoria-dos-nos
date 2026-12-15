@@ -1,0 +1,243 @@
+{
+  "stage": 356,
+  "status": "exhaustive_short_preimage_search_no_cocycle_found",
+  "target": "tau^-1 in A5",
+  "maximum_preimage_word_length": 4,
+  "enumeration_by_length": [
+    {
+      "word_length": 0,
+      "reduced_words_examined": 1,
+      "preimages_of_tau_inverse": 0
+    },
+    {
+      "word_length": 1,
+      "reduced_words_examined": 18,
+      "preimages_of_tau_inverse": 0
+    },
+    {
+      "word_length": 2,
+      "reduced_words_examined": 306,
+      "preimages_of_tau_inverse": 5
+    },
+    {
+      "word_length": 3,
+      "reduced_words_examined": 5202,
+      "preimages_of_tau_inverse": 89
+    },
+    {
+      "word_length": 4,
+      "reduced_words_examined": 88434,
+      "preimages_of_tau_inverse": 1451
+    }
+  ],
+  "totals": {
+    "reduced_words_examined": 93961,
+    "preimages_of_tau_inverse": 1545,
+    "preimages_with_zero_exponent_norm": 14,
+    "preimages_with_freely_trivial_norm": 0
+  },
+  "best_norm_among_all_preimages": {
+    "word": [
+      [
+        "s1",
+        -1
+      ],
+      [
+        "s7",
+        1
+      ],
+      [
+        "s3",
+        1
+      ]
+    ],
+    "norm_word": [
+      [
+        "s1",
+        -1
+      ],
+      [
+        "s7",
+        1
+      ],
+      [
+        "s9",
+        -1
+      ],
+      [
+        "s5",
+        -1
+      ],
+      [
+        "s1",
+        -1
+      ],
+      [
+        "s7",
+        1
+      ],
+      [
+        "s9",
+        -1
+      ],
+      [
+        "s5",
+        -1
+      ]
+    ],
+    "norm_length": 8,
+    "norm_exponent_vector": [
+      -2,
+      0,
+      0,
+      0,
+      -2,
+      0,
+      2,
+      0,
+      -2
+    ]
+  },
+  "best_norm_among_zero_exponent_preimages": {
+    "word": [
+      [
+        "s9",
+        -1
+      ],
+      [
+        "s1",
+        1
+      ],
+      [
+        "s3",
+        -1
+      ],
+      [
+        "s2",
+        -1
+      ]
+    ],
+    "norm_word": [
+      [
+        "s9",
+        -1
+      ],
+      [
+        "s1",
+        1
+      ],
+      [
+        "s3",
+        -1
+      ],
+      [
+        "s2",
+        -1
+      ],
+      [
+        "s4",
+        -1
+      ],
+      [
+        "s5",
+        1
+      ],
+      [
+        "s8",
+        1
+      ],
+      [
+        "s5",
+        1
+      ],
+      [
+        "s9",
+        1
+      ],
+      [
+        "s2",
+        1
+      ],
+      [
+        "s5",
+        -1
+      ],
+      [
+        "s3",
+        -1
+      ],
+      [
+        "s2",
+        1
+      ],
+      [
+        "s5",
+        -1
+      ],
+      [
+        "s4",
+        1
+      ],
+      [
+        "s6",
+        -1
+      ],
+      [
+        "s1",
+        -1
+      ],
+      [
+        "s7",
+        -1
+      ],
+      [
+        "s2",
+        -1
+      ],
+      [
+        "s3",
+        1
+      ],
+      [
+        "s8",
+        -1
+      ],
+      [
+        "s7",
+        1
+      ],
+      [
+        "s3",
+        1
+      ],
+      [
+        "s6",
+        1
+      ]
+    ],
+    "norm_length": 24,
+    "norm_exponent_vector": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  "checks": {
+    "all_words_reduced_and_enumerated_through_length_four": true,
+    "norms_map_to_identity_in_A5": true,
+    "no_freely_trivial_norm_found": true
+  },
+  "interpretation": [
+    "The search is exhaustive only for preimages of word length at most four.",
+    "A zero exponent vector is necessary but not sufficient for a norm to be trivial in K.",
+    "No freely trivial norm was found in this finite search.",
+    "This does not decide whether the A5 cocycle lifts to a cocycle in K."
+  ],
+  "verifier": "scripts/borromean_stage356_short_A5_preimage_norm_search.py"
+}

@@ -43,12 +43,16 @@ O comutador baseado satisfaz a identidade exata
 ]
 Portanto sua trivialidade no grupo apresentado tem certificado de clausura normal com uma única célula relatora.
 
-## Verificação
-Aguardando CI. O script reconstrói as palavras da Etapa445, usa a longitude preferencial Stage443 e o relator Stage329, e verifica todas as igualdades como palavras reduzidas, sem redutor de Dehn.
+## Verificação e resultados
+- CI aprovada: [run 49536145701](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49536145701), job `verify-stage449` (ID `152512817310`).
+- A longitude baseada é exatamente (q\lambda_3^{-1}q^{-1}).
+- A correção (mu_{\mathrm{norm}}=\mu_b\lambda_b) produz exatamente (qm_3q^{-1}) como palavra livre reduzida.
+- O comutador baseado é exatamente (qR_3^{-1}q^{-1}), com um único relator conjugado. Não foi usada busca de Dehn.
+- Todas as seis verificações do certificado passaram.
 
 ## Limites
 - A normalização simultânea da fronteira 2 continua pendente.
 - A identificação é algébrica na apresentação de Wirtinger; não constrói homeomorfismo ambiente nem isotopia com o diagrama.
 - A longitude obtida é a inversa da longitude preferencial sob a convenção de orientação atual.
 
-**Status:** aguardando CI.
+**Status:** verificado.

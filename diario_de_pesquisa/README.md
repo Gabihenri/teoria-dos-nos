@@ -532,3 +532,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa 265 — Esqueleto da subdivisão plana da Figura 2.3(B) — 15/12/2026](etapa-265-esqueleto-subdivisao-plana-figura-23b-2026-12-15.md) — formaliza Pᵢⱼ e os quatro centros de diagonais cruzadas; verifica a contagem de Euler do desenvolvimento.
 
 - [Etapa 266 — Lista local das 24 faces do desenvolvimento da Figura 2.3(B) — 15/12/2026](etapa-266-lista-local-24-faces-figura-23b-2026-12-15.md) — registra as 24 faces por cantos locais e separa a incidência do desenvolvimento das colagens do toro.
+
+- [Etapa 267 — Colagens das 12 arestas de fronteira e identificação com o link da cúspide — 15/12/2026](etapa-267-colagens-fronteira-link-cuspide-2026-12-15.md) — reconstrói as colagens retangulares, as classes globais dos vértices e a correspondência face-a-face.

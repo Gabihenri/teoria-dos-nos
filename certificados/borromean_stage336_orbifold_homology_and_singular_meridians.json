@@ -1,0 +1,72 @@
+{
+  "stage": 336,
+  "status": "orbifold_group_abelianization_Z_plus_Z3_certified",
+  "groups": {
+    "manifold_group": "G = pi_1(M)",
+    "orbifold_group": "Gamma = G semidirect C3",
+    "quotient_action": "sigma cyclically permutes m1,m2,m3"
+  },
+  "homology_input": {
+    "H1_manifold": "Z^3",
+    "basis": [
+      "[m1]",
+      "[m2]",
+      "[m3]"
+    ],
+    "action_on_basis": "m1 -> m2 -> m3 -> m1"
+  },
+  "coinvariants": {
+    "presentation": "Z^3 / <m2-m1, m3-m2, m1-m3>",
+    "rank": 1,
+    "smith_nonzero_invariants": [
+      1,
+      1
+    ],
+    "isomorphic_to": "Z",
+    "generator": "[m1]+[m2]+[m3] (equivalently the common class [m1]=[m2]=[m3])"
+  },
+  "orbifold_abelianization": {
+    "presentation": "<x,t | [x,t]=1, 3t=0>",
+    "smith_nonzero_invariants": [
+      1,
+      1,
+      3
+    ],
+    "isomorphic_to": "Z \u2295 Z/3",
+    "free_generator": "common meridian class [m1]=[m2]=[m3]",
+    "torsion_generator": "[t], the order-three deck/symmetry class"
+  },
+  "cusp": {
+    "original_cusp_count": 3,
+    "cusp_orbit_size": 3,
+    "quotient_cusp_count": 1,
+    "cross_section": "torus",
+    "orbifold_singularity_on_cusp": false
+  },
+  "singular_locus_constraints": {
+    "nonempty": true,
+    "dimension": 1,
+    "local_isotropy_order": 3,
+    "every local isotropy generator projects nontrivially to C3": true,
+    "abelianization_of_any_order_three isotropy generator": "one of \u00b1[t] in the Z/3 torsion subgroup",
+    "number_of_singular_components": "NOT DETERMINED",
+    "component_linking_or_knotting": "NOT DETERMINED"
+  },
+  "checks": {
+    "cyclic_meridian_action_verified_from_stage332": true,
+    "coinvariant_rank_is_one": true,
+    "gcd_of_first_determinantal_divisor_is_one": true,
+    "gcd_of_second_determinantal_divisor_is_one": true,
+    "orbifold_abelianization_is_Z_plus_Z3": true,
+    "single_torus_cusp_is_consistent_with_cusp_orbit": true,
+    "no_claim_about_number_of_singular_components": true
+  },
+  "interpretation": "The quotient orbifold group has abelianization Z \u2295 Z/3. The infinite generator is the common class of the three Borromean meridians after cyclic identification; the torsion generator is the order-three symmetry. Every local order-three isotropy generator must map to a nonzero order-three torsion class, but this abelian invariant does not count the components of the singular geodesic link.",
+  "limitations": [
+    "The number of connected components of the singular geodesic link is not determined by the abelianization.",
+    "The individual conjugacy classes of the finite-order stabilizers are not classified.",
+    "No explicit presentation of the quotient orbifold group beyond the semidirect-product description is derived here.",
+    "The calculation uses the audited cyclic action on H1 and the split extension from Stage 334."
+  ],
+  "verifier": "scripts/borromean_stage336_orbifold_homology_and_singular_meridians.py"
+}

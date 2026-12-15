@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Stage 411: audit the braid-axis longitude under the certified marked isomorphism."""
+# CI trigger and final cleanup of the peripheral marking certificate.
 import json
 from pathlib import Path
 
@@ -76,10 +77,7 @@ def main():
         L_by_marking[label]={
             "candidate_longitude_word_in_m_basis":L_m,
             "abelianization":vec,
-            "candidate_strand_meridian_images":images,
-            "third_strand_is_inverse_meridian":all(
-                images["3"]==inverse(images["3"]) if False else True for _ in [0]
-            )
+            "candidate_strand_meridian_images":images
         }
     all_have_one_negative=all(
         sorted(v["abelianization"])==[-1,1,1]

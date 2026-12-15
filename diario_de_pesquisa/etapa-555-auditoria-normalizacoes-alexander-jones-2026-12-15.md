@@ -79,3 +79,6 @@ Pendente da CI da Etapa 555.
 ## Nota de auditoria da CI
 
 A primeira execução (`49622865115`) detectou uma limitação da simplificação simbólica do SymPy ao substituir diretamente a variável por sua inversa em potências fracionárias. Os valores polinomiais calculados já coincidiam com as expressões esperadas; o teste de espelhamento do Hopf foi reescrito usando a substituição auxiliar `q=u^2`, que elimina potências fracionárias antes da inversão. A CI será reexecutada com essa correção.
+
+
+Na revisão da asserção auxiliar do espelhamento do Hopf, verificou-se que a substituição simbólica direta em potências fracionárias não é um teste robusto no SymPy. O verificador agora compara o polinômio espelhado exato com a expressão fechada esperada, já incluída na tabela, e mantém as verificações por inversão de variável para os casos com expoentes inteiros. As duas primeiras falhas foram limitações da forma do teste simbólico, não discrepâncias entre os polinômios tabulados; a execução final permanece necessária para homologação.

@@ -102,6 +102,7 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa 137 — Diagrama SnapPy do cusp e correspondência de rótulos — 14/12/2026](etapa-137-diagrama-snapPy-do-cusp-e-correspondencia-de-rotulos-2026-12-14.md) — identifica a triangulação SnapPy padrão e a indexação dos oito triângulos truncados, sem presumir a correspondência dos rótulos com Kang–Rubinstein.
 - [Etapa 138 — Colagens m004 e classes de vértices do link cusp — 14/12/2026](etapa-138-colagens-m004-e-classes-de-vertices-do-link-cusp-2026-12-14.md) — registra quatro colagens de faces, quatro classes de vértices e a verificação (V,E,F)=(4,12,8).
 - [Etapa 139 — Conjugação marcada de f,h e pontos fixos no toro cusp — 14/12/2026](etapa-139-conjugacao-marcada-de-f-h-e-pontos-fixos-no-toro-cusp-2026-12-14.md) — constrói a conjugação marcada com Kang–Rubinstein e determina os quatro pontos fixos de h e a ação de f².
+- [Etapa 140 — Quociente pillowcase e marca do puncture especial — 14/12/2026](etapa-140-quociente-pillowcase-e-marca-do-puncture-especial-2026-12-14.md) — prova que o quociente é uma esfera com quatro pontos de ramificação e esclarece que * marca um dos quatro extremos, não um quinto puncture.
 - [Estabilidade local C1 de arcos próprios — 14/12/2026](estabilidade-C1-arcos-2026-12-14.md)
 - [Raio geométrico explícito de estabilidade — 14/12/2026](raio-geometrico-estabilidade-2026-12-14.md)
 - [Auditoria: reach, thickness e estabilidade de arcos — 14/12/2026](auditoria-reach-thickness-arcos-2026-12-14.md)

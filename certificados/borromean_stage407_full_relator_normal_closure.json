@@ -55,11 +55,12 @@
   "interpretation": "A positive witness proves the stated normal-closure membership exactly. A missing witness means only that this bounded search did not find one; it does not prove non-membership. Equality of the full normal closures, and hence an isomorphism of the presented groups under this marking, follows only if both inclusion lists are completely certified.",
   "limitations": [
     "This is a finite search, not a decision procedure for normal-closure membership.",
-    "Only products of at most two conjugates are searched.",
+    "Only products of at most four conjugates are searched.",
     "Conjugators have reduced length at most two.",
     "The braid-axis candidate's geometric identification with the original link pair remains a separate issue."
   ],
-  "normal_closure_search": "each target tested against products of one or two conjugates of source relators or their inverses",
+  "maximum_conjugate_factors_searched": 4,
+  "normal_closure_search": "each target tested against products of one, two, three, or four conjugates of source relators or their inverses",
   "semisimplicial_membership_count": 1,
   "semisimplicial_relator_lengths": [
     10,

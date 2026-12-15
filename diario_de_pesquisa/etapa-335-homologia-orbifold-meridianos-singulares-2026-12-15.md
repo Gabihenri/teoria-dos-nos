@@ -19,6 +19,38 @@ A simetria \(C_3\) permuta ciclicamente os três meridianos. Pela Etapa 334, a e
 \Gamma=G\rtimes C_3.
 ]
 
+## 0. Grupo orbifold e volume exato
+
+Na base semissimplicial reduzida, o grupo orbifold é o produto semidireto
+
+[
+\Pi=G\rtimes_\sigma C_3,
+]
+
+com gerador de simetria \(t\), relação \(t^3=1\) e conjugação
+
+[
+\begin{aligned}
+tg_{68}t^{-1}&=g_{68}^{-1}g_{665}g_{668},\\
+tg_{665}t^{-1}&=g_{68}^{-1}g_{665},\\
+tg_{668}t^{-1}&=g_{665}^{-1}.
+\end{aligned}
+]
+
+Os dois relatores de \(G\) são os dois relatores distintos da apresentação reduzida da Etapa 318. O elemento \(t\) é o gerador de isotropia de ordem três.
+
+A única cúspide do quociente tem grupo periférico \(\mathbb Z^2\), sem isotropia na extremidade. O meridiano-longitude marcado pode ser escolhido como \((m_1,\lambda_1^{-1})\); as outras duas marcações são conjugadas ciclicamente por \(t\).
+
+O centralizador de \(t\) tem estrutura \(C_3\times\mathbb Z\): a parte infinita é o grupo cíclico de translações ao longo do eixo singular. Seu gerador primitivo \(h\) ainda não foi expresso como palavra nos geradores \(g_{68},g_{665},g_{668}\).
+
+Como o complemento Borromeano se decompõe em dois octaedros ideais regulares, seu volume é \(2v_8\), onde \(v_8\) é o volume do octaedro ideal regular. O quociente orbifold tem grau três, portanto
+
+[
+\boxed{\operatorname{Vol}(M/C_3)=\frac{2v_8}{3}.}
+]
+
+A verificação correspondente está em certificados/borromean_stage335_orbifold_group_and_volume.json, com script scripts/borromean_stage335_orbifold_group_and_volume.py. A CI completa da Etapa 335 executou os dois verificadores com sucesso.
+
 ## 1. Coinvariantes da ação em homologia
 
 A abelianização do produto semidireto é:

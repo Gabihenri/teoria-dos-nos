@@ -34,7 +34,7 @@ onde
 
 ## 3. Verificação computacional
 
-O script reconstrói o modelo da Etapa 232 e, para cada simplex de dimensões 0 a 3, compara os dois lados da identidade de cadeia, com coeficientes inteiros. A verificação é feita sobre todas as simplexos do modelo, não por amostragem.
+O script reconstrói o modelo da Etapa 232 e, para cada simplex de dimensões 0 a 3, compara os dois lados da identidade de cadeia, com coeficientes inteiros. O script contém a verificação exaustiva sobre todas as simplexos do modelo, não por amostragem. Nesta sessão, porém, não foi possível executar o arquivo Python no ambiente do repositório; portanto, a identidade está demonstrada pela fórmula padrão e codificada para auditoria reproduzível, mas a execução computacional ainda não está certificada.
 
 Também implementa o produto cup induzido:
 \[
@@ -50,7 +50,7 @@ A identidade de Leibniz
 \delta\varphi\smile\psi+
 (-1)^p\varphi\smile\delta\psi
 \]
-foi testada com cochains inteiras determinísticas em todos os pares de graus possíveis até dimensão 3. Isso audita a implementação da fórmula; não significa que as cochains de teste sejam cociclos ou classes meridianas.
+está implementada como teste com cochains inteiras determinísticas em todos os pares de graus possíveis até dimensão 3; a execução desse teste ainda precisa ser realizada. Isso audita a implementação da fórmula; não significa que as cochains de teste sejam cociclos ou classes meridianas.
 
 ## 4. Limite essencial: identificação das classes meridianas
 

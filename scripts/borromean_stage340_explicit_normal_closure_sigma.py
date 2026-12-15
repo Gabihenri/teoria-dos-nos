@@ -74,9 +74,16 @@ def main():
     for g in ("m1", "m2", "m3"):
         assert eq(sub(psi[g], phi), [(g, 1)])
 
-    # Check equivariance phi(sigma(g)) = tau(phi(g)) on generators.
+    # Check equivariance and exact order three on the free generators.
     for g in ("g68", "g665", "g668"):
         assert eq(sub(sigma[g], phi), sub(phi[g], tau))
+        assert eq(sub(sub(sigma[g], sigma), sigma), [(g, 1)])
+    # The induced map is nontrivial already on the free abelianization Z^3.
+    names = ("g68", "g665", "g668")
+    sigma_matrix_columns = [[sum(e for name, e in sigma[g] if name == target)
+                             for target in names] for g in names]
+    identity_columns = [[1 if i == j else 0 for i in range(3)] for j in range(3)]
+    assert sigma_matrix_columns != identity_columns
 
     # Check cyclic relator permutation exactly.
     assert eq(sub(R["R1"], tau), R["R2"])
@@ -132,6 +139,9 @@ def main():
         "transport": {
             "phi_psi_mutual_inverse_on_generators": True,
             "phi_sigma_equals_tau_phi_on_generators": True,
+            "sigma_cubed_identity_on_free_generators": True,
+            "abelianization_matrix_columns": sigma_matrix_columns,
+            "induced_order_exactly_three": True,
             "tau": {"m1": "m2", "m2": "m3", "m3": "m1"},
             "tau_relator_cycle": ["R1 -> R2", "R2 -> R3", "R3 -> R1"]
         },
@@ -158,7 +168,7 @@ def main():
         "conclusion": [
             "sigma(A) and sigma(B) belong to the normal closure of A,B.",
             "Thus sigma induces an endomorphism of G=<g68,g665,g668 | A,B>.",
-            "Since sigma^3 is the identity on the free group, the induced map is an automorphism of order dividing three.",
+            "Since sigma^3 is the identity and the induced action is nontrivial on H1(G;Z)=Z^3, the induced automorphism has exact order three.",
             "The certificate proves invariance of the defining normal subgroup; it does not classify H^1(C3,G)."
         ],
         "scope_limits": [

@@ -1,0 +1,30 @@
+# Etapa 503 — comparação de invariantes clássicos em exemplos-padrão — 15/12/2026
+
+## Objetivo
+Comparar, sob convenções explícitas, número de componentes, números de ligação par a par e polinômio de Jones de seis fechos de tranças: nó trivial, unlink de duas componentes, unlink de três componentes, Hopf positivo, trevo positivo e enlace de Borromeu.
+
+## Convenções
+Usa-se o motor de soma de estados da Etapa 460, com
+\[
+\delta=-A^2-A^{-2},\qquad
+V_L(q)=(-A^3)^{-w(D)}\langle D\rangle,\qquad q=A^{-4}.
+\]
+As apresentações são: identidade em um fio (nó trivial), identidades em dois e três fios (unlinks), fecho de \(\sigma_1^2\) (Hopf), fecho de \(\sigma_1^3\) (trevo) e fecho de \((\sigma_1\sigma_2^{-1})^3\) (Borromeu).
+
+Os números de ligação são calculados seguindo os rótulos dos fios: cada cruzamento contribui com seu sinal ao par de componentes que se encontra naquele cruzamento; divide-se a soma por dois. O número de componentes é o número de ciclos da permutação de fecho.
+
+## Resultados destacados
+1. O Hopf positivo tem número de ligação +1, enquanto o unlink de duas componentes tem 0; seus polinômios de Jones também diferem.
+2. Borromeu e unlink de três componentes têm três componentes e todos os números de ligação par a par iguais a zero. Entretanto, seus polinômios de Jones diferem. Logo, números de ligação par a par não capturam toda a informação de ligação.
+3. O trevo positivo tem polinômio de Jones diferente de 1, o polinômio do nó trivial.
+4. Para cada exemplo, inverter todos os sinais de cruzamento reproduz a substituição \(q\mapsto q^{-1}\).
+
+## Limites metodológicos
+O cálculo do Jones reutiliza o motor da Etapa 460; não é uma implementação independente. A etapa organiza uma comparação reprodutível, não propõe um novo invariante ou algoritmo. O Jones não é um invariante completo: polinômios iguais não garantem equivalência de enlaces. Os testes cobrem somente as apresentações listadas e não implementam reconhecimento geral de diagramas.
+
+## Arquivos
+- Verificador: scripts/borromean_stage503_classical_invariant_comparison.py
+- Certificado: certificados/borromean_stage503_classical_invariant_comparison.json
+- Workflow: .github/workflows/borromean-stage503.yml
+
+**Status inicial:** aguardando CI.

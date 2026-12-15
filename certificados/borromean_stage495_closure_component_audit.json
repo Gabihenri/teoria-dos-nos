@@ -81,7 +81,12 @@
         ]
       ],
       "closure_component_count": 3,
-      "writhe": 0
+      "writhe": 0,
+      "pairwise_linking_numbers": {
+        "0-1": 0,
+        "0-2": 0,
+        "1-2": 0
+      }
     }
   },
   "conclusion": [
@@ -93,7 +98,7 @@
   ],
   "scope_limitations": [
     "This audit determines component counts only, not the full link type of each closure.",
-    "The 3-strand word (sigma_1 sigma_2^{-1})^3 is included only as a 3-component comparison candidate; this certificate does not by itself prove it is the Borromean rings.",
+    "The 3-strand word (sigma_1 sigma_2^{-1})^3 is included as a 3-component comparison candidate with all three pairwise linking numbers zero; this certificate does not by itself prove it is the Borromean rings.",
     "Earlier bracket-width and Markov calculations remain valid for their actual braid closures, but must not be attributed to the Borromean rings without a corrected starting witness."
   ],
   "verifier": "scripts/borromean_stage495_closure_component_audit.py"

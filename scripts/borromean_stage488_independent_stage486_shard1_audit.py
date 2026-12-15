@@ -386,7 +386,8 @@ def main():
         },
         "representative_sha256": digest,
         "base_profile_without_rotation": list(base_objective),
-        "best_profile": EXPECTED["profile"],
+        "best_canonical_profile": min(row["canonical_profile"] for row in root_results),
+        "best_profile": min(row["bounded_best_profile"] for row in root_results),
         "per_root": root_results,
         "elapsed_seconds": round(time.time() - started, 3),
         "limitations": [

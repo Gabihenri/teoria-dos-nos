@@ -1,0 +1,42 @@
+name: Borromean Finite Character Fox Obstruction Stage 577
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage577_finite_character_fox_obstruction.py"
+      - ".github/workflows/borromean-stage577-finite-character-fox-obstruction.yml"
+      - "certificados/borromean_stage577_finite_character_fox_obstruction.json"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Recompute Fox obstructions
+        run: python scripts/borromean_stage577_finite_character_fox_obstruction.py
+      - name: Validate certificate
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          c=json.loads(Path("certificados/borromean_stage577_finite_character_fox_obstruction.json").read_text())
+          assert c["stage"]==577
+          assert c["method"]["coefficient_field"]=="F_5"
+          assert c["method"]["character_count"]==4
+          s=c["summary"]
+          assert s["candidate_maps_tested"]==151959
+          assert s["maps_rejected_by_at_least_one_Fox_specialization"]+s["maps_passing_all_four_specializations"]==151959
+          assert sum(x["maps_tested"] for x in c["per_sign_pattern"])==151959
+          assert sum(x["rejected_by_fox"] for x in c["per_sign_pattern"])==s["maps_rejected_by_at_least_one_Fox_specialization"]
+          assert not s["full_normal_closure_decided"]
+          assert not s["automorphism_group_classified"]
+          print("Stage 577 finite-character Fox obstruction: PASS")
+          PY
+          git diff --exit-code -- certificados/borromean_stage577_finite_character_fox_obstruction.json

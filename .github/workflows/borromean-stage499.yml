@@ -1,0 +1,32 @@
+name: Borromean Stage 499 Independent Shard Reconciliation
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage487_independent_stage486_shard0_audit.py"
+      - "scripts/borromean_stage488_independent_stage486_shard1_audit.py"
+      - "scripts/borromean_stage499_reconcile_independent_shards.py"
+      - "certificados/borromean_stage487_auditoria_independente_integral_stage486_shard0.json"
+      - "certificados/borromean_stage488_auditoria_independente_integral_stage486_shard1.json"
+      - ".github/workflows/borromean-stage499.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: stage499-independent-shard-reconciliation
+  cancel-in-progress: true
+jobs:
+  verify-stage499:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Independently rerun Stage 487 shard 0
+        run: python scripts/borromean_stage487_independent_stage486_shard0_audit.py
+      - name: Independently rerun Stage 488 shard 1
+        run: python scripts/borromean_stage488_independent_stage486_shard1_audit.py
+      - name: Reconcile certificates against reruns
+        run: python scripts/borromean_stage499_reconcile_independent_shards.py

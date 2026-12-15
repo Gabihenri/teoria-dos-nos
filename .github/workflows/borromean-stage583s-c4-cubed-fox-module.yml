@@ -35,10 +35,7 @@ jobs:
           github-token: ${{ secrets.GITHUB_TOKEN }}
           path: stage583f_artifact
       - name: Reconstruct the exact candidate input
-        run: |
-          cp scripts/borromean_stage583q_prepare_candidates.py /tmp/prepare.py
-          sed 's/stage583q_inputs.txt/stage583s_inputs.txt/' /tmp/prepare.py > scripts/borromean_stage583s_prepare_candidates.py
-          python scripts/borromean_stage583s_prepare_candidates.py
+        run: python scripts/borromean_stage583s_prepare_candidates.py
       - name: Test C4 cubed Fox module with independent elimination
         run: python scripts/borromean_stage583s_c4_cubed_fox_module.py
       - name: Upload Stage 583-S certificate

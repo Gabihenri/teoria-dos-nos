@@ -1,0 +1,59 @@
+{
+  "stage": 510,
+  "status": "verified_integral_primitive_indeterminacy_and_massey_class_independence",
+  "ci_run": 49605788666,
+  "ci_job": 152761214509,
+  "ci_artifact_id": 16911437207,
+  "ci_artifact_name": "borromean-stage510-massey-primitive-indeterminacy",
+  "ci_artifact_zip_sha256": "61ab423ee246529c52f3320d5c2c5a0708b1fff32d95790f39bae1460beefd36",
+  "model": {
+    "vertices": 128,
+    "edges": 800,
+    "triangles": 1248,
+    "tetrahedra": 576
+  },
+  "perturbations": {
+    "z12": "u1 + 2*u2",
+    "z23": "-u2 + u3",
+    "P12_shifted": "P12 + z12",
+    "P23_shifted": "P23 + z23"
+  },
+  "checks": {
+    "z12_and_z23_integral_cocycles": true,
+    "P12_and_P23_remain_integral_primitives": true,
+    "all_nine_ordered_meridian_cup_products_have_integral_primitives": true,
+    "difference_formula_exact": "M_shift - M_base = u1 cup z23 + z12 cup u3",
+    "difference_is_integral_coboundary": true,
+    "difference_primitive_denominator": 1,
+    "difference_primitive_nonzero_edges": 89,
+    "difference_primitive_sha256": "0769b4ab448672f038d33efbff35546d8f50838bb24ab78f5cbdf0d5d2f454e3",
+    "baseline_oriented_boundary_evaluations": [
+      0,
+      1,
+      -1
+    ],
+    "shifted_oriented_boundary_evaluations": [
+      0,
+      1,
+      -1
+    ],
+    "boundary_evaluations_unchanged": true
+  },
+  "boundary_order": [
+    "boundary 1 (m2)",
+    "boundary 2 (m1)",
+    "boundary 3 (m3)"
+  ],
+  "meridian_order": [
+    "m1",
+    "m2",
+    "m3"
+  ],
+  "limitations": [
+    "The calculation is within the same semisimplicial compact-core model.",
+    "The cochain representatives and chosen primitives are gauge-dependent.",
+    "No ambient isotopy to a separately drawn link diagram is constructed.",
+    "No claim of novelty, priority, or general classification is made."
+  ],
+  "verifier": "scripts/borromean_stage510_massey_primitive_indeterminacy.py"
+}

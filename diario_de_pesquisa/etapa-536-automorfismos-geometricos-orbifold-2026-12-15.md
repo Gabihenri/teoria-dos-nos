@@ -87,4 +87,4 @@ Investigar um teorema de realização para automorfismos de grupos Fuchsianos tr
 
 ## Homologação
 
-Aguardar CI.
+CI aprovada nas execuções `49614481823` e `49614474523`; job `verify` concluído com `success`.

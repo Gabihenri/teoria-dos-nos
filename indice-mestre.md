@@ -682,3 +682,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 - [Etapa 384 — Magnus exponencial em grau 4](diario_de_pesquisa/etapa-384-magnus-exponencial-grau-quatro-2026-12-15.md) — comparação dos relatores na base de Lyndon de dimensão 18.
 
 - [Etapa 385 — Obstrução por conjugação em grau 4](diario_de_pesquisa/etapa-385-obstrucao-conjugacao-grau-quatro-2026-12-15.md) — teste exato de que as discrepâncias não são eliminadas por conjugação individual dos relatores sob marcação fixa.
+
+- [Etapa 386 — Ideal inicial de grau quatro e conjugações cruzadas](diario_de_pesquisa/etapa-386-ideal-inicial-grau-quatro-conjugacoes-cruzadas-2026-12-15.md) — teste do espaço completo gerado por [Xj,Lk] para as duas classes independentes de grau 3.

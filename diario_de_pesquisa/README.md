@@ -668,3 +668,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa 350 — Anulação em todas as reduções abelianas finitas — 15/12/2026](etapa-350-anulacao-reducoes-abelianas-finitas-2026-12-15.md) — cisão integral e cohomologia em todos os módulos cíclicos finitos.
 
 - [Etapa 351 — Busca exaustiva de quocientes equivariantes em S4 — 15/12/2026](etapa-351-busca-equivariantes-S4-2026-12-15.md) — enumeração completa das representações equivariantes para o alvo S4.
+
+- [Etapa 352 — Quocientes equivariantes em A5 e cohomologia torcida — 15/12/2026](etapa-352-quocientes-A5-e-cohomologia-torcida-2026-12-15.md) — enumeração de representações e cálculo de H1 no quociente A5.

@@ -628,3 +628,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 - [Etapa 357 — Testes de Van Kampen para todas as normas curtas](diario_de_pesquisa/etapa-357-testes-van-kampen-normas-curtas-2026-12-15.md) — verifica as 14 normas candidatas da Etapa 356.
 
 - [Etapa 358 — Cohomologia não abeliana e componentes do locus fixo](diario_de_pesquisa/etapa-358-bijecao-cohomologia-locus-fixo-2026-12-15.md) — bijeção sob hipóteses geométricas explícitas.
+
+- [Etapa 359 — Bijeção H¹(C₃,K) → H¹(C₃,G) via V₄](diario_de_pesquisa/etapa-359-bijecao-cohomologia-K-G-V4-2026-12-15.md) — inclusão induz bijeção, sem perda nem duplicação de classes.

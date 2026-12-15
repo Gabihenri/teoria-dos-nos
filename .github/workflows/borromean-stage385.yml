@@ -1,0 +1,21 @@
+name: Borromean Stage 385 Conjugation Obstruction
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage385_conjugation_obstruction.py"
+      - "certificados/borromean_stage383_lyndon_hall_degree3.json"
+      - "certificados/borromean_stage384_exponential_magnus_degree4.json"
+      - "certificados/borromean_stage385_conjugation_obstruction_degree4.json"
+      - ".github/workflows/borromean-stage385.yml"
+permissions:
+  contents: read
+jobs:
+  verify-stage385:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python scripts/borromean_stage385_conjugation_obstruction.py

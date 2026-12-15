@@ -313,3 +313,6 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 
 
 - [Etapa 190 — Auditoria de G₃/G₄ para os borromeanos](diario_de_pesquisa/etapa-190-auditoria-g3-g4-borromeanos-2026-12-14.md) — confirma as duas relações independentes de grau três, a primitividade da rede de relações e G₃/G₄ ≅ Z⁶.
+
+
+- [Etapa 191 — Base explícita de G₃/G₄ por comutadores meridiano-longitude](diario_de_pesquisa/etapa-191-base-g3-g4-meridiano-longitude-borromeanos-2026-12-14.md) — identifica os seis comutadores mistos fora da diagonal como uma base integral da camada de grau três.

@@ -361,3 +361,6 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 
 
 - [Etapa 190 — Auditoria de G₃/G₄ para os borromeanos — 14/12/2026](etapa-190-auditoria-g3-g4-borromeanos-2026-12-14.md) — registra a expansão de Magnus, a base de Lyndon e a verificação de ausência de torção.
+
+
+- [Etapa 191 — Base explícita de G₃/G₄ por comutadores meridiano-longitude — 14/12/2026](etapa-191-base-g3-g4-meridiano-longitude-borromeanos-2026-12-14.md) — registra a base de Lyndon sobrevivente e as coordenadas exatas dos seis comutadores mistos.

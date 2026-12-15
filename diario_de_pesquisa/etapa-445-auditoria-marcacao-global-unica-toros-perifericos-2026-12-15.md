@@ -16,7 +16,7 @@ A Etapa 439 aplicou a marcação cíclica `component_markings[j]` separadamente 
 A aplicação da mesma `phi) aos seis laços é o controle essencial desta auditoria. Uma redução Dehn a vazio fornece certificado positivo; ausência de redução ou de conjugador limitado permanece inconclusiva.
 
 ## Resultados verificados
-- CI aprovada: run [49534184501](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49534184501), job `verify-stage445`.
+- CI aprovada: run [49534322791](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49534184501), job `verify-stage445` (ID `152506508000`).
 - A marcação única `component_markings['1']) aplicada aos seis laços preserva as abelianizações esperadas: fronteira 1 tem meridiano homológico (m_2), fronteira 2 (m_1), fronteira 3 (m_3); as três longitudes têm classe zero.
 - **Novo certificado positivo:** a longitude baseada da fronteira 1 é conjugada, no grupo apresentado, à inversa da longitude preferencial candidata de (m_2). Um conjugador verificado é
   [

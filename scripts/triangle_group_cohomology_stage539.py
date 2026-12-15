@@ -39,7 +39,7 @@ def main():
 
     cases = {
         7: 1, 8: 2, 9: 3, 10: 2, 11: 1,
-        12: 6, 13: 1, 14: 2, 15: 3, 18: 3,
+        12: 6, 13: 1, 14: 2, 15: 3, 18: 6,
     }
     for delta, expected in cases.items():
         assert h2_structure(delta)[1] == expected

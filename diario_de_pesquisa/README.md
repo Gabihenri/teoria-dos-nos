@@ -1,5 +1,7 @@
 # Diário de pesquisa
 
+- [Etapa 453 — exemplos diagramáticos: nó trivial e enlace de Hopf — 15/12/2026](etapa-453-exemplos-diagramaticos-unknot-hopf-2026-12-15.md) — RI⁻¹ remove a volta do diagrama do nó trivial; fecho de σ₁² codifica o Hopf com dois cruzamentos positivos e número de enlace 1; auditoria computacional específica.
+
 - [Etapa 317 — Preenchimento integral explícito do laço — 15/12/2026](etapa-317-preenchimento-integral-explicito-do-laco-2026-12-15.md)
 
 - [Etapa 319 — Não trivialidade por quociente finito S₃ — 15/12/2026](etapa-319-nao-trivialidade-por-quociente-finito-S3-2026-12-15.md)

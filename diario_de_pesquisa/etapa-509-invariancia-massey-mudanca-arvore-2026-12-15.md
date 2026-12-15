@@ -25,3 +25,22 @@ A etapa só passa se a árvore for realmente distinta, as transformações forem
 
 ## Limites
 A mudança de gauge é uma segunda escolha de árvore sobre o mesmo modelo semissimplicial; não constitui triangulação independente. Os representantes e primitivas podem mudar, mas a avaliação da classe deve permanecer. Status inicial: aguardando CI.
+
+## Resultado e homologação
+A execução `49604652811` terminou com **success**. O artefato `borromean-stage509-alternate-tree-gauge-massey`, ID `16910227428`, foi baixado e inspecionado.
+
+A árvore reversa de Kruskal é distinta da árvore canônica; ambas têm 127 arestas. Para cada classe meridiana foi construída uma função inteira nos 128 vértices, e as três novas cocycles satisfazem exatamente (u_i^{alt}=u_i^{can}-delta f_i). Elas são fechadas e se anulam em todas as arestas da árvore alternativa.
+
+As equações definidoras foram resolvidas novamente:
+- (P_{12}): primitiva integral, denominador 1; produto cup com 14 coeficientes triangulares não nulos.
+- (P_{23}): primitiva integral, denominador 1; produto cup com 42 coeficientes triangulares não nulos.
+
+O novo representante de Massey tem 14 coeficientes triangulares não nulos e é fechado nos 576 tetraedros. As avaliações ambientais são ((0,1,-1)) na ordem ((m_2,m_1,m_3)), isto é:
+[
+oxed{(1,0,-1)}
+]
+na ordem meridiana de Wirtinger ((m_1,m_2,m_3)). O vetor coincide exatamente com a Etapa 508, embora os hashes dos representantes e das primitivas sejam diferentes.
+
+SHA-256 do ZIP: `be8b532c83f4c5dcd9b020b040cdc09028d1b6c3f84c50eaabdb267e386bfbfc`. SHA-256 do JSON: `a03586cce84fda3c7e3ab381818796c511de4ed48e8045f4203d1cae574f178b`.
+
+Certificado-resumo versionado: `certificados/borromean_stage509_alternate_tree_gauge_massey.json`.

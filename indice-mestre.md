@@ -10,6 +10,8 @@
 
 ## Seções do repositório
 
+- [Etapa 455 — polinômio multivariável de Alexander dos Borromeanos](diario_de_pesquisa/etapa-455-polinomio-alexander-borromeanos-2026-12-15.md) — matriz de Fox abelianizada, três menores máximos e máximo divisor comum (x−1)(y−1)(z−1), até unidade de Laurent; especialização diagonal e caso do nó trivial verificados.
+
 - [Etapa 454 — sinais orientados nos movimentos de Reidemeister](diario_de_pesquisa/etapa-454-sinais-orientados-reidemeister-2026-12-15.md) — convenção ε=sgn det(v_sup,v_inf); determinantes exatos para RI, RII e RIII; oposição dos sinais em RII e preservação em RIII; verificador e certificado.
 
 - [Etapa 453 — exemplos diagramáticos: nó trivial e enlace de Hopf](diario_de_pesquisa/etapa-453-exemplos-diagramaticos-unknot-hopf-2026-12-15.md) — sequência explícita RI⁻¹ para o diagrama com uma volta; fecho de σ₁² com código orientado de dois cruzamentos positivos; lk=1 distingue Hopf do unlink. Verificador e certificado próprios.

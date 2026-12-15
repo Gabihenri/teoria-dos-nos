@@ -331,3 +331,6 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 
 
 - [Etapa 180 — Verificação computacional da expansão de Magnus — 14/12/2026](etapa-180-verificacao-computacional-magnus-2026-12-14.md) — registra a expansão até grau quatro e os testes reproduzíveis em Python.
+
+
+- [Etapa 181 — Auditoria independente da longitude e do invariante triplo — 14/12/2026](etapa-181-auditoria-independente-longitude-borromeanos-2026-12-14.md) — confirma geometricamente o valor do invariante triplo, sem afirmar identidade literal entre palavras de longitude de diagramas distintos.

@@ -283,3 +283,6 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 
 
 - [Etapa 180 — Verificação computacional da expansão de Magnus](diario_de_pesquisa/etapa-180-verificacao-computacional-magnus-2026-12-14.md) — implementa séries não comutativas truncadas com inteiros exatos e testa o coeficiente triplo e transformações de orientação.
+
+
+- [Etapa 181 — Auditoria independente da longitude e do invariante triplo](diario_de_pesquisa/etapa-181-auditoria-independente-longitude-borromeanos-2026-12-14.md) — compara a derivação por Wirtinger com o cálculo geométrico de Mellor–Melvin e uma apresentação independente de Miura–Suzuki, registrando limites de equivalência entre palavras.

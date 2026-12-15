@@ -1,0 +1,27 @@
+name: Borromean Stage 436 Torus Intersection Pairings
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage436_torus_intersection_pairings.py"
+      - "scripts/borromean_stage431_integral_boundary_h1_maps.py"
+      - "scripts/borromean_semisimplicial_core.py"
+      - "certificados/borromean_stage434_integral_peripheral_bases.json"
+      - "certificados/borromean_stage435_oriented_boundary_fundamental_cycles.json"
+      - ".github/workflows/borromean-stage436.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify-stage436:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install exact algebra dependency
+        run: python -m pip install sympy
+      - name: Verify integral torus intersection pairings
+        run: python scripts/borromean_stage436_torus_intersection_pairings.py

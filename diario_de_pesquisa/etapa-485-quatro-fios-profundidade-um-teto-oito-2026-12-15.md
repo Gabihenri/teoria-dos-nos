@@ -79,3 +79,33 @@ A execução avançou para 40/64 shards concluídos. Foram baixados e auditados 
 Os 40 certificados passaram em todos os controles; 40/40 hashes de representantes foram reproduzidos independentemente. Todos reportam o mesmo perfil canônico e de vizinhança limitada: (66, 7, 5, 14).
 
 O teto oito continua não vinculante para a vizinhança de um passo: raízes de comprimento até quatro podem receber inserções de comprimento dois, chegando no máximo a seis. O resultado parcial não cobre os 176 representantes ainda não processados e não constitui prova de otimalidade global.
+
+
+## Fechamento da Etapa 485 — 64/64 shards auditados
+
+A execução [GitHub Actions #49574196427](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49574196427) terminou com sucesso: 64/64 jobs concluídos, 64 sucessos e nenhuma falha. Os 64 artefatos foram baixados e inspecionados.
+
+A auditoria independente refez a enumeração das 1.555 palavras brutas da bola de comprimento quatro em B_4, recuperou 469 representantes distintos pela ação fiel de Artin em F_4 e reproduziu os 64 hashes SHA-256 de partição. Além disso, regenerou de forma independente a vizinhança de um passo para cada raiz e reproduziu exatamente os 11.502 extremos/transições certificados.
+
+### Totais finais
+
+| Métrica | Resultado |
+|---|---:|
+| Representantes processados | 469 |
+| Extremos não triviais somados por raiz | 11.502 |
+| Transições dirigidas | 11.502 |
+| Inserções podadas pelo teto | 0 |
+| Cortes cíclicos perfilados | 315.088 |
+| Avaliações DP exatas | 326.000 |
+| Raízes com melhoria estrita | 0 |
+| Shards com certificados válidos e hash reproduzido | 64/64 |
+
+Em todos os 64 certificados, os cinco controles internos passaram; o hash da partição foi reproduzido independentemente; e os perfis canônico e da vizinhança limitada coincidiram em **(66, 7, 5, 14)**.
+
+### Interpretação matemática e limite
+
+O resultado fecha a busca de **um passo** para todos os 469 representantes de quatro fios, considerando cancelamento/inserção de pares inversos, comutação distante e relações de Yang–Baxter positiva e inversa em todos os contextos locais. Nenhuma dessas operações produziu melhoria estrita do perfil.
+
+O teto oito não é ativo nesta profundidade: cada raiz tem comprimento no máximo quatro e uma inserção de par inverso chega no máximo a seis. Assim, nenhuma inserção admissível de um passo foi podada. O resultado é completo para a vizinhança local de um passo definida no protocolo, mas não para sequências de dois ou mais passos, conjugação geral, movimentos de Markov ou otimalidade global.
+
+**Etapa 485 concluída e auditada no escopo declarado.** A branch main permaneceu inalterada; a atualização documental foi feita apenas na branch experimental.

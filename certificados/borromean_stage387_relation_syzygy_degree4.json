@@ -1,0 +1,47 @@
+{
+  "stage": 387,
+  "method": "exact rational linear algebra in the degree-four Lyndon basis",
+  "degree3_relation_syzygy": {
+    "coefficient_vector": [
+      1,
+      1,
+      1
+    ],
+    "identity": "L1+L2+L3=0",
+    "kernel_rank": 1
+  },
+  "degree4_conjugation_ideal": {
+    "generators": [
+      "[X1,L1]",
+      "[X2,L1]",
+      "[X3,L1]",
+      "[X1,L2]",
+      "[X2,L2]",
+      "[X3,L2]"
+    ],
+    "rank": 6
+  },
+  "individual_discrepancy_ranks_after_adjoining_to_ideal": {
+    "R1": 7,
+    "R2": 7,
+    "R3": 6
+  },
+  "rank_after_adjoining_all_three_discrepancies": 7,
+  "lifted_syzygy_discrepancy": {
+    "0021": -1,
+    "0122": 2,
+    "0211": -1,
+    "0212": 3,
+    "0221": 1
+  },
+  "lifted_syzygy_is_in_degree4_conjugation_ideal": true,
+  "integer_decomposition_of_lifted_syzygy": {
+    "[X3,L1]": -2,
+    "[X1,L2]": -1,
+    "[X2,L2]": 1,
+    "[X3,L2]": -1
+  },
+  "quotient_interpretation": "Each individual discrepancy is nonzero modulo the degree-four conjugation ideal except D3, which is zero; the three discrepancy classes span a one-dimensional subspace of the quotient, and D1+D2+D3=0 in that quotient.",
+  "conclusion": "The unique degree-three syzygy among the three relator initials lifts without creating a new degree-four obstruction: its discrepancy is an integer combination of cross-relator conjugation directions, namely -2[X3,L1]-[X1,L2]+[X2,L2]-[X3,L2]. The residual quotient obstruction from the three matched relator discrepancies has dimension one.",
+  "limitations": "This resolves only the first syzygy at the degree-three-to-degree-four level and the associated linearized conjugation ideal. It does not classify all relation-module syzygies at higher degrees, nonlinear products, free-generator changes, Andrews-Curtis moves, normal-closure equality, or isomorphism of the presented groups."
+}

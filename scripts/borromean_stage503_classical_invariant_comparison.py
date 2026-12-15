@@ -60,7 +60,7 @@ def main():
         components, linking = closure_signature(strands, word)
         assert sp.expand(value - expected[name]) == 0, (name, value, expected[name])
         mirror_value = jones_closed_braid(strands, mirror(word))[1]
-        assert sp.expand(mirror_value - value.subs(q, q**-1)) == 0
+        assert sp.simplify(mirror_value - sp.powdenest(value.subs(q, q**-1), force=True)) == 0, (name, value, mirror_value)
         records[name] = {
             "strands": strands,
             "braid_word": [[i, sign] for i, sign in word],

@@ -1,0 +1,23 @@
+name: Seifert Characteristic Center Stage 543
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/seifert_characteristic_center_stage543.py"
+      - ".github/workflows/seifert-characteristic-center-stage543.yml"
+      - "diario_de_pesquisa/etapa-543-centro-caracteristico-quociente-2026-12-15.md"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify quotient signature invariants
+        run: python scripts/seifert_characteristic_center_stage543.py

@@ -1,5 +1,7 @@
 # Diário de pesquisa
 
+- [Etapa 310 — Ação no link local do ponto-base — 15/12/2026](etapa-310-acao-link-local-ponto-base-2026-12-15.md)
+
 - [Etapa 309 — Enriquecimento local do ponto-base periférico — 15/12/2026](etapa-309-enriquecimento-local-ponto-base-2026-12-15.md)
 
 - [Etapa 308 — Estabilizadores do ponto-base periférico — 15/12/2026](etapa-308-estabilizadores-ponto-base-cusp-2026-12-15.md)

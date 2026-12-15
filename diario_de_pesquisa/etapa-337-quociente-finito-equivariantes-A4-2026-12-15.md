@@ -79,7 +79,52 @@ Este quociente é um teste não abeliano e equivariantes da extensão \(G\rtimes
 
 Portanto, o quociente não fornece o número de componentes do enlace geodésico singular. Para avançar nessa questão, precisamos de um quociente mais refinado ou de uma classificação direta das classes de conjugação em \(\Gamma\).
 
-## 5. Limites e próxima etapa
+
+## 5. Redução abeliana da equação de cociclo
+
+A mesma CI também executou o verificador scripts/borromean_stage337_nonabelian_cocycle_reduction.py e preservou o certificado certificados/borromean_stage337_nonabelian_cocycle_reduction.json.
+
+Para um elemento \(g t\) ter ordem três, a condição exata é
+
+\[
+N_\sigma(g)=g\,\sigma(g)\,\sigma^2(g)=1.
+\]
+
+A conjugação torcida por \(h\in G\) transforma \(g\) em
+
+\[
+g' = h g \sigma(h^{-1}).
+\]
+
+Na abelianização \(H_1(G)=\mathbb Z^3\), a ação de \(\sigma\) permuta ciclicamente as três classes meridianas. Portanto,
+
+\[
+N=I+\sigma+\sigma^2
+=\begin{pmatrix}
+1&1&1\\
+1&1&1\\
+1&1&1
+\end{pmatrix}.
+\]
+
+O verificador prova, por cálculo integral de reticulados, que
+
+\[
+\ker N=\{(a,b,c):a+b+c=0\}
+=\operatorname{im}(I-\sigma).
+\]
+
+Logo,
+
+\[
+H^1(C_3,H_1(G))=\ker N/\operatorname{im}(I-\sigma)=0.
+\]
+
+Consequência: toda classe de conjugação torcida de elementos \(g t\) de ordem três admite um representante com \([g]=0\) em \(H_1(G)\), isto é, com \(g\in[G,G]\).
+
+Isso não calcula a cohomologia não abeliana \(H^1(C_3,G)\), nem prova que todas as classes sejam conjugadas à classe de \(t\). A classificação dos eixos singulares continua aberta.
+
+## 6. Limites e próxima etapa
 
 Ainda não encontramos:
 - o gerador primitivo \(h\) de \(\operatorname{Fix}_G(\sigma)\cong\mathbb Z\) como palavra nos geradores de Tietze;

@@ -370,3 +370,6 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 
 
 - [Etapa 209 — Auditoria independente da rede explícita em peso nove](diario_de_pesquisa/etapa-209-auditoria-independente-rede-peso-nove-2026-12-14.md) — posto racional reproduzido: 1244 para os 1944 levantamentos; não certifica completude da interseção.
+
+
+- [Etapa 210 — Mildness dos Borromeanos e classificação racional do peso nove](diario_de_pesquisa/etapa-210-mildness-classificacao-racional-peso-nove-2026-12-14.md) — mildness de Anick/Labute fecha a dimensão racional: rank(G₉/G₁₀)=940; dimensão do ideal em peso nove =1244; torção integral em aberto.

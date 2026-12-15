@@ -418,3 +418,6 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 
 
 - [Etapa 209 — Auditoria independente da rede explícita em peso nove — 14/12/2026](etapa-209-auditoria-independente-rede-peso-nove-2026-12-14.md) — cálculo exato com Fraction confirma rank 1244 para a família explícita; limite superior permanece em aberto.
+
+
+- [Etapa 210 — Mildness dos Borromeanos e classificação racional do peso nove — 14/12/2026](etapa-210-mildness-classificacao-racional-peso-nove-2026-12-14.md) — apresentação mild de 3 geradores/2 relatores, Hilbert–PBW e dimensão racional 940 no grau nove.

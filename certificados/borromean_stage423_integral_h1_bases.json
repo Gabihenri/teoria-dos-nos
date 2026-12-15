@@ -1,0 +1,608 @@
+{
+  "stage": 423,
+  "status": "primitive_integral_H1_bases_constructed_for_crossing_circle_cusps",
+  "method": "Deterministic spanning-tree fundamental cycles and exact integral face-boundary relation matrix. A maximal 3x3 minor with determinant +1 proves the quotient lattice is free of rank two.",
+  "cusp_results": [
+    {
+      "cusp_id": 1,
+      "cell_counts": {
+        "vertices": 2,
+        "edges": 6,
+        "triangles": 4
+      },
+      "spanning_tree_edge_ids": [
+        1,
+        2,
+        3
+      ],
+      "graph_cycle_rank": 5,
+      "face_relation_rank_over_Q": 3,
+      "relation_matrix": {
+        "rows_are_chord_edges": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "columns_are_triangle_occurrences": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            0
+          ]
+        ],
+        "entries": [
+          [
+            -1,
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            -1
+          ],
+          [
+            0,
+            1,
+            -1,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            -1
+          ],
+          [
+            0,
+            0,
+            -1,
+            1
+          ]
+        ]
+      },
+      "edge_dictionary": [
+        {
+          "edge_id": 0,
+          "representative_side": [
+            0,
+            0,
+            1
+          ],
+          "paired_side": [
+            1,
+            0,
+            2
+          ],
+          "oriented_endpoint_classes": [
+            [
+              2,
+              0,
+              3
+            ],
+            [
+              0,
+              0,
+              3
+            ]
+          ]
+        },
+        {
+          "edge_id": 1,
+          "representative_side": [
+            0,
+            0,
+            2
+          ],
+          "paired_side": [
+            1,
+            0,
+            3
+          ],
+          "oriented_endpoint_classes": [
+            [
+              2,
+              0,
+              3
+            ],
+            [
+              0,
+              0,
+              3
+            ]
+          ]
+        },
+        {
+          "edge_id": 2,
+          "representative_side": [
+            0,
+            0,
+            3
+          ],
+          "paired_side": [
+            3,
+            0,
+            2
+          ],
+          "oriented_endpoint_classes": [
+            [
+              2,
+              0,
+              3
+            ],
+            [
+              2,
+              0,
+              3
+            ]
+          ]
+        },
+        {
+          "edge_id": 3,
+          "representative_side": [
+            1,
+            0,
+            1
+          ],
+          "paired_side": [
+            2,
+            0,
+            3
+          ],
+          "oriented_endpoint_classes": [
+            [
+              0,
+              0,
+              3
+            ],
+            [
+              0,
+              0,
+              3
+            ]
+          ]
+        },
+        {
+          "edge_id": 4,
+          "representative_side": [
+            2,
+            0,
+            1
+          ],
+          "paired_side": [
+            3,
+            0,
+            3
+          ],
+          "oriented_endpoint_classes": [
+            [
+              0,
+              0,
+              3
+            ],
+            [
+              2,
+              0,
+              3
+            ]
+          ]
+        },
+        {
+          "edge_id": 5,
+          "representative_side": [
+            2,
+            0,
+            2
+          ],
+          "paired_side": [
+            3,
+            0,
+            1
+          ],
+          "oriented_endpoint_classes": [
+            [
+              0,
+              0,
+              3
+            ],
+            [
+              2,
+              0,
+              3
+            ]
+          ]
+        }
+      ],
+      "unimodular_minor": {
+        "chord_rows": [
+          1,
+          2,
+          3
+        ],
+        "face_columns": [
+          [
+            0,
+            0
+          ],
+          [
+            1,
+            0
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        "determinant": 1
+      },
+      "free_chord_edges": [
+        0,
+        4,
+        5
+      ],
+      "integral_h1_basis": [
+        {
+          "name": "h1",
+          "representative_chord_edge": 4,
+          "cycle_edge_coefficients": [
+            [
+              0,
+              1
+            ],
+            [
+              4,
+              1
+            ]
+          ],
+          "primitive": true
+        },
+        {
+          "name": "h2",
+          "representative_chord_edge": 5,
+          "cycle_edge_coefficients": [
+            [
+              0,
+              1
+            ],
+            [
+              5,
+              1
+            ]
+          ],
+          "primitive": true
+        }
+      ],
+      "checks": {
+        "spanning_tree_connected": true,
+        "fundamental_cycles_integral": true,
+        "face_relations_reconstructed_exactly": true,
+        "relation_rank_is_three": true,
+        "unimodular_minor_abs_det_one": true,
+        "all_remaining_relations_integral_combinations": true,
+        "quotient_is_free_Z2": true
+      }
+    },
+    {
+      "cusp_id": 3,
+      "cell_counts": {
+        "vertices": 2,
+        "edges": 6,
+        "triangles": 4
+      },
+      "spanning_tree_edge_ids": [
+        1,
+        2,
+        3
+      ],
+      "graph_cycle_rank": 5,
+      "face_relation_rank_over_Q": 3,
+      "relation_matrix": {
+        "rows_are_chord_edges": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "columns_are_triangle_occurrences": [
+          [
+            4,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            6,
+            0
+          ],
+          [
+            7,
+            0
+          ]
+        ],
+        "entries": [
+          [
+            -1,
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            0,
+            0,
+            -1
+          ],
+          [
+            0,
+            1,
+            -1,
+            0
+          ],
+          [
+            0,
+            0,
+            1,
+            -1
+          ],
+          [
+            0,
+            0,
+            -1,
+            1
+          ]
+        ]
+      },
+      "edge_dictionary": [
+        {
+          "edge_id": 0,
+          "representative_side": [
+            4,
+            0,
+            1
+          ],
+          "paired_side": [
+            5,
+            0,
+            2
+          ],
+          "oriented_endpoint_classes": [
+            [
+              6,
+              0,
+              3
+            ],
+            [
+              4,
+              0,
+              3
+            ]
+          ]
+        },
+        {
+          "edge_id": 1,
+          "representative_side": [
+            4,
+            0,
+            2
+          ],
+          "paired_side": [
+            5,
+            0,
+            3
+          ],
+          "oriented_endpoint_classes": [
+            [
+              6,
+              0,
+              3
+            ],
+            [
+              4,
+              0,
+              3
+            ]
+          ]
+        },
+        {
+          "edge_id": 2,
+          "representative_side": [
+            4,
+            0,
+            3
+          ],
+          "paired_side": [
+            7,
+            0,
+            2
+          ],
+          "oriented_endpoint_classes": [
+            [
+              6,
+              0,
+              3
+            ],
+            [
+              6,
+              0,
+              3
+            ]
+          ]
+        },
+        {
+          "edge_id": 3,
+          "representative_side": [
+            5,
+            0,
+            1
+          ],
+          "paired_side": [
+            6,
+            0,
+            3
+          ],
+          "oriented_endpoint_classes": [
+            [
+              4,
+              0,
+              3
+            ],
+            [
+              4,
+              0,
+              3
+            ]
+          ]
+        },
+        {
+          "edge_id": 4,
+          "representative_side": [
+            6,
+            0,
+            1
+          ],
+          "paired_side": [
+            7,
+            0,
+            3
+          ],
+          "oriented_endpoint_classes": [
+            [
+              4,
+              0,
+              3
+            ],
+            [
+              6,
+              0,
+              3
+            ]
+          ]
+        },
+        {
+          "edge_id": 5,
+          "representative_side": [
+            6,
+            0,
+            2
+          ],
+          "paired_side": [
+            7,
+            0,
+            1
+          ],
+          "oriented_endpoint_classes": [
+            [
+              4,
+              0,
+              3
+            ],
+            [
+              6,
+              0,
+              3
+            ]
+          ]
+        }
+      ],
+      "unimodular_minor": {
+        "chord_rows": [
+          1,
+          2,
+          3
+        ],
+        "face_columns": [
+          [
+            4,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            6,
+            0
+          ]
+        ],
+        "determinant": 1
+      },
+      "free_chord_edges": [
+        0,
+        4,
+        5
+      ],
+      "integral_h1_basis": [
+        {
+          "name": "h1",
+          "representative_chord_edge": 4,
+          "cycle_edge_coefficients": [
+            [
+              0,
+              1
+            ],
+            [
+              4,
+              1
+            ]
+          ],
+          "primitive": true
+        },
+        {
+          "name": "h2",
+          "representative_chord_edge": 5,
+          "cycle_edge_coefficients": [
+            [
+              0,
+              1
+            ],
+            [
+              5,
+              1
+            ]
+          ],
+          "primitive": true
+        }
+      ],
+      "checks": {
+        "spanning_tree_connected": true,
+        "fundamental_cycles_integral": true,
+        "face_relations_reconstructed_exactly": true,
+        "relation_rank_is_three": true,
+        "unimodular_minor_abs_det_one": true,
+        "all_remaining_relations_integral_combinations": true,
+        "quotient_is_free_Z2": true
+      }
+    }
+  ],
+  "scope_note": "Bases are constructed for cusp links 1 and 3. The strand cusp 2 already has geometric meridian/longitude cycles in the earlier peripheral certificate; this stage does not reidentify it.",
+  "limitations": [
+    "The two basis cycles are topological homology generators, not yet identified as meridian and longitude.",
+    "No slope or peripheral marking is inferred from a bare H1 basis.",
+    "The geometric identification of cusp 1 and cusp 3 with named crossing-circle components and their diagrammatic Wirtinger generators remains open."
+  ],
+  "verifier": "scripts/borromean_stage423_integral_h1_bases.py",
+  "github_actions": {
+    "workflow_run_id": 49525642673,
+    "run_url": "https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49525642673",
+    "conclusion": "success",
+    "job": "verify-stage423"
+  }
+}

@@ -5,6 +5,35 @@ import argparse
 import json
 from pathlib import Path
 
+from borromean_stage477_artin_action_deduplication import (
+    braid_automorphism, words_through_length,
+)
+
+
+def independently_recompute_four_strand_partition():
+    """Re-enumerate the raw word ball and its Artin-action classes.
+
+    The shard certificates contain counts rather than representative lists, so
+    the aggregator independently reconstructs the deterministic modulo-10
+    bucket sizes instead of trusting the certificates' raw-word boolean.
+    """
+    raw_count = 0
+    representatives = {}
+    for word in words_through_length(4, 4):
+        raw_count += 1
+        signature = json.dumps(
+            braid_automorphism(4, word), separators=(",", ":")
+        )
+        representatives.setdefault(signature, tuple(word))
+    ordered = sorted(
+        representatives.values(), key=lambda word: (len(word), word)
+    )
+    bucket_sizes = [
+        sum(index % 10 == shard for index in range(len(ordered)))
+        for shard in range(10)
+    ]
+    return raw_count, len(ordered), bucket_sizes
+
 def key(candidate):
     return (tuple(candidate["objective"]), candidate["word_length"],
             len(candidate["conjugator"]), tuple(tuple(x) for x in candidate["conjugator"]),
@@ -27,6 +56,27 @@ def main():
         raise SystemExit("Unexpected total number of braid elements")
     if sum(c["distinct_braid_elements"] for c in cases) != 469:
         raise SystemExit("Shard element counts do not partition all 469 representatives")
+
+    # Re-enumerate every raw word and every Artin-action class independently
+    # of the shard certificates. Check the exact expected modulo-10 bucket
+    # cardinality, not merely raw_words >= distinct_elements.
+    raw_count, representative_count, expected_bucket_sizes = (
+        independently_recompute_four_strand_partition()
+    )
+    if raw_count != 1555 or representative_count != 469:
+        raise SystemExit(
+            f"Unexpected recomputed raw partition: raw={raw_count}, "
+            f"representatives={representative_count}"
+        )
+    for case in cases:
+        index = case["shard_index"]
+        if case["raw_words_in_length_four_ball"] != raw_count:
+            raise SystemExit(f"Shard {index} reports an inconsistent raw-word count")
+        if case["distinct_braid_elements"] != expected_bucket_sizes[index]:
+            raise SystemExit(
+                f"Shard {index} count {case['distinct_braid_elements']} does not "
+                f"match independently recomputed bucket size {expected_bucket_sizes[index]}"
+            )
     if not all(c["all_rewrites_checked_by_exact_artin_action"] and
                c["all_closure_brackets_exactly_preserved"] for c in cases):
         raise SystemExit("At least one shard lacks exact algebraic verification")
@@ -55,8 +105,18 @@ def main():
     full["checks"] = {"all_selected_widths_tested": True,
         "all_exact_artin_equalities_verified": True,
         "all_closure_brackets_exactly_preserved": True,
-        "all_raw_words_accounted_for": True,
+        "all_raw_words_accounted_for": raw_count == 1555 and representative_count == 469,
         "all_469_representatives_partitioned_exactly_once": True}
+    full["raw_word_partition_audit"] = {
+        "method": "independent exhaustive re-enumeration of words_through_length(4, 4), exact Artin-action deduplication, and comparison of all ten modulo-10 shard bucket cardinalities",
+        "raw_words_recomputed": raw_count,
+        "distinct_representatives_recomputed": representative_count,
+        "expected_shard_bucket_sizes": expected_bucket_sizes,
+        "certificate_shard_bucket_sizes": [
+            next(c["distinct_braid_elements"] for c in cases if c["shard_index"] == i)
+            for i in range(10)
+        ],
+    }
     out = Path("certificados/borromean_stage480_one_step_braid_rewrites_n4.json")
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps(full, indent=2, ensure_ascii=False, sort_keys=True) + "\n")

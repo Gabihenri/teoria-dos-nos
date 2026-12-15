@@ -161,7 +161,7 @@ def main():
             "strands": strands,
             "raw_words_in_length_four_ball": raw,
             "distinct_braid_elements": len(representatives),
-            "canonical_profiles_and_cuts_tested": sum(2 * len(w) + len(base) for w in representatives),
+            "canonical_representative_cuts_tested": sum(2 * len(w) + len(base) for w in representatives),
             "one_step_equivalent_rewrites_generated": total_rewrites,
             "one_step_rewrite_cuts_tested": total_rewrite_cuts,
             "run_profile_evaluations_including_one_shared_base": profile_evaluations,

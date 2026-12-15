@@ -26,3 +26,20 @@ A comparação com a etapa 482 isola o impacto de ampliar o teto de comprimento,
 ## Estado
 
 Script e workflow publicados na branch experimental `stage483-artin-length-eight-closure`. Execução automática iniciada pelo push do workflow. Nenhum resultado foi homologado ainda; `main` permanece intocada.
+
+
+## Parcial de execução — dois fios
+
+Os quatro shards de dois fios concluíram com sucesso. A enumeração independente dos representantes reproduziu as quatro cardinalidades e os quatro hashes da partição já auditada para o mesmo conjunto de raízes.
+
+Totais parciais para dois fios:
+
+- 9 raízes;
+- 192 extremos não triviais somados por raiz;
+- 328 transições dirigidas;
+- 0 inserções livres podadas pelo teto oito;
+- 8.588 cortes cíclicos perfilados;
+- 8.916 avaliações DP exatas;
+- 0 raízes com melhoria estrita.
+
+O número de extremos é uma soma por raiz, não uma união global deduplicada. A comparação com a etapa 482 mostra mais extremos e transições com o teto ampliado, embora o número de cortes candidatos seja o mesmo neste subconjunto. O resultado de três fios ainda está em execução; nenhuma conclusão agregada da etapa foi emitida.

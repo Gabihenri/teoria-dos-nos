@@ -766,3 +766,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 - [Etapa 427 — inclusão da fronteira no núcleo em nível de cadeias](diario_de_pesquisa/etapa-427-inclusao-da-fronteira-em-nivel-de-cadeias-2026-12-15.md) — inclusão injetiva verificada e identidades (d_M i=i d_{\partial M}) aprovadas nos graus 1 e 2; o mapa induzido em (H_1) permanece em aberto.
 
 - [Etapa 428 — mapas induzidos em H1 sobre corpos finitos](diario_de_pesquisa/etapa-428-mapas-induzidos-h1-corpos-finitos-2026-12-15.md) — verificador para calcular (H_1(T_i;\mathbb F_p)\to H_1(M;\mathbb F_p)), (p=2,3,1000003); execução pendente, sem matrizes numéricas certificadas ainda.
+
+- [Etapa 429 — auditoria de posto e núcleo dos mapas de inclusão](diario_de_pesquisa/etapa-429-auditoria-posto-nucleo-inclusao-2026-12-15.md) — recalcula os postos das nove matrizes da Etapa 428 por eliminação modular exata; todas têm posto 1, com núcleo e imagem unidimensionais. Auditoria finita; execução pendente, sem CI aprovada ainda.

@@ -460,3 +460,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 - [Etapa 253 — Auditoria geométrica direta da Figura 2.3(b) — 15/12/2026](diario_de_pesquisa/etapa-253-auditoria-geometrica-figura-23b-2026-12-15.md) — registra r,x,r′,x,r na borda superior, y,p,y,p,y na linha intermediária e as direções μ,λ; a transcrição orientada dos 24 triângulos e das identificações permanece pendente.
 
 - [Etapa 254 — Confronto visual entre as Figuras 2.1(c) e 2.3(b) — 15/12/2026](diario_de_pesquisa/etapa-254-confronto-figuras-21c-23b-2026-12-15.md) — distingue o contexto tridimensional da Figura 2.1(c), a triangulação periférica da Figura 2.3(b) e os mapas de face da Tabela 2.2; a cadeia de correspondência entre rótulos, (t,v) e Cₖ segue por construir.
+
+- [Etapa 255 — Leitura estrutural das Figuras 2.1(c) e 2.3(b) — 15/12/2026](diario_de_pesquisa/etapa-255-leitura-estrutural-figuras-21c-23b-2026-12-15.md) — registra pontos coloridos, diagonais e a malha da cúspide; ressalta que a imagem não determina sozinha identificações nem edge-paths periféricos.

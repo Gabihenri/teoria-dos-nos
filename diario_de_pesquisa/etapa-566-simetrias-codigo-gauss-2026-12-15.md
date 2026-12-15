@@ -84,4 +84,4 @@ Etapa 567: ampliar a auditoria para cruzamentos próprios e enlaces com mais de 
 
 ## Homologação
 
-Pendente da CI da Etapa 566.
+CI aprovada: execução `49629571116`, job `verify` concluído com `success`. O verificador e a checagem independente do certificado JSON passaram. Uma primeira execução revelou uma asserção excessiva sobre a ordem da componente não revertida; a condição foi corrigida e a execução subsequente passou.

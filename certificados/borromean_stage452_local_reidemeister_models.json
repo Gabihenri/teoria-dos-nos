@@ -1,5 +1,60 @@
 {
+  "checks": {
+    "RIII_crossing_order_reverses": true,
+    "RIII_has_exactly_one_triple_projection_event": true,
+    "RIII_spatial_branches_are_pairwise_disjoint": true,
+    "RII_crossings_are_transverse_and_oppositely_signed": true,
+    "RII_pair_is_created_by_one_tangency": true,
+    "RII_spatial_arcs_are_disjoint": true,
+    "RI_crossing_is_transverse_for_t_positive": true,
+    "RI_double_point_equations_reduced_exactly": true,
+    "RI_spatial_lift_is_embedded": true
+  },
+  "limitations": [
+    "The formulas describe local germs or truncated local arcs; a cutoff/ collar argument is needed to glue them to an arbitrary diagram while fixing its boundary.",
+    "The verifier checks the recorded algebraic identities and event structure, not the full genericity theorem or a global ambient isotopy.",
+    "Crossing signs depend on the chosen orientation and sign convention; only the opposite-sign pair in RII is recorded here.",
+    "The PL proof's independent boundary-relative normalization of all triangular pieces remains a separate issue."
+  ],
+  "models": {
+    "RI": {
+      "double_point_parameters": "s=+sqrt(t), s=-sqrt(t)",
+      "event": "semicubical cusp at t=0; one transverse projected double point for t>0; none for t<0",
+      "over_under": "z=s, so +sqrt(t) is over -sqrt(t)",
+      "projection": "p_t(s)=(s^2-t, s^3-st)",
+      "spatial_arc": "K_t(s)=(s^2-t, s(s^2-t), s)",
+      "spatial_embedding_reason": "z=s is injective on the parameter arc",
+      "transversality_determinant": "8*t^(3/2) for the ordered tangents at (+sqrt(t),-sqrt(t))"
+    },
+    "RII": {
+      "crossing_determinants": "+2*sqrt(t), -2*sqrt(t)",
+      "crossing_parameters": "r=s=+sqrt(t), -sqrt(t)",
+      "event": "two transverse projected crossings for t>0; tangency at t=0; none for t<0",
+      "lower_arc": "C1(r;t)=(r,r^2-t,0)",
+      "spatial_disjointness": "the z-coordinates are 1 and 0",
+      "upper_arc": "C0(s)=(s,0,1)"
+    },
+    "RIII": {
+      "branches": [
+        "gamma1(s)=(s,0,2)",
+        "gamma2(s)=(0,s,1)",
+        "gamma3(s;t)=(s,s-t,0)"
+      ],
+      "event": "triple projected point only at t=0; three distinct pairwise crossings for t!=0",
+      "order_reversal": "along gamma3, the crossings with gamma2 and gamma1 occur at parameters 0 and t, whose order reverses",
+      "projected_pair_crossings": {
+        "gamma1_gamma2": "(0,0)",
+        "gamma1_gamma3": "(t,0)",
+        "gamma2_gamma3": "(0,-t)"
+      },
+      "spatial_disjointness": "the three branches lie at distinct heights 2, 1, 0"
+    }
+  },
+  "scope": "Exact algebraic consistency of three local one-parameter movie models; no global boundary-relative extension is claimed.",
   "stage": 452,
-  "status": "execution_pending",
-  "verifier": "scripts/borromean_stage452_local_reidemeister_models.py"
+  "status": "verified_exact_local_movie_formula_audit",
+  "verifier": "scripts/borromean_stage452_local_reidemeister_models.py",
+  "workflow_run": 49537580560,
+  "job_id": 152517865400,
+  "workflow_url": "https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49537580560"
 }

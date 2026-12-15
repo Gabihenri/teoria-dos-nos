@@ -24,13 +24,16 @@ def dehn_rules(relators):
                 for n in range(6,len(cyc)+1):
                     pat=tuple(cyc[:n]);rep=tuple(inv(cyc[n:]))
                     rules.setdefault(pat,(rep,ri,n))
-    return sorted(((p,*v) for p,v in rules.items()),key=lambda x:(-len(x[0]),x[0]))
+    out={}
+    for p,v in rules.items():out.setdefault(p[0],[]).append((p,*v))
+    for k in out:out[k].sort(key=lambda x:(-len(x[0]),x[0]))
+    return out
 def dehn_reduce(word,rules):
     w=red(word);trace=[]
     while True:
         changed=False
         for i in range(len(w)):
-            for pat,rep,ri,n in rules:
+            for pat,rep,ri,n in rules.get(w[i][0],[]):
                 if tuple(w[i:i+len(pat)])==pat:
                     old=w[i:i+len(pat)]
                     w=red(w[:i]+list(rep)+w[i+len(pat):])
@@ -60,7 +63,7 @@ def main():
     for i in (1,2,3):
         rels.append([(g,int(s)) for g,s in ndata["target_presentation"]["relators"][f"R{i}"]])
     rules=dehn_rules(rels)
-    maxlen=6
+    maxlen=4
     results=[]
     for c in wdata["components"]:
         j=c["wirtinger_component"];wd=c["words"]
@@ -80,7 +83,7 @@ def main():
       "status":"bounded_dehn_conjugator_search_completed",
       "relators_source":"certificados/borromean_stage329_explicit_wirtinger_isomorphism.json",
       "relator_lengths":[len(x) for x in rels],
-      "dehn_rule_count":len(rules),
+      "dehn_rule_count":sum(len(v) for v in rules.values()),
       "dehn_replacement_minimum_length":6,
       "conjugator_search_maximum_reduced_length":maxlen,
       "results":results,

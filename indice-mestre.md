@@ -478,3 +478,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 - [Etapa 262 — Leitura geométrica ampliada da Figura 2.3(B) — 15/12/2026](diario_de_pesquisa/etapa-262-leitura-geometrica-figura-23b-rotulos-perifericos-2026-12-15.md) — registra μ, λ, r, r′, x, y, p e a correspondência dos oito rótulos de tetraedros; não presume a identificação dos 24 triângulos.
 
 - [Etapa 263 — Inventário geométrico por posições na Figura 2.3(B) — 15/12/2026](diario_de_pesquisa/etapa-263-inventario-posicional-figura-23b-2026-12-15.md) — nomeia separadamente as 13 ocorrências gráficas e distingue rótulos de tetraedros, triângulos e incidências combinatórias.
+
+- [Etapa 264 — Auditoria dos pontos destacados e dos encontros da grade na Figura 2.3(B) — 15/12/2026](diario_de_pesquisa/etapa-264-auditoria-pontos-grade-figura-23b-2026-12-15.md) — distingue 13 pontos destacados de 15 posições de encontro da grade horizontal/vertical; não identifica ainda vértices no quociente.

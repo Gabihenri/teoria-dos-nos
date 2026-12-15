@@ -38,8 +38,8 @@ def main():
                 counts["fiber"] += 1
                 continue
             counts[triangle_type(d)] += 1
-            s = 1/2 + 1/3 + 1/d
-            assert s > 1 if d < 6 else (s == 1 if d == 6 else s < 1)
+            orbifold_euler_numerator = 6 - d
+            assert orbifold_euler_numerator > 0 if d < 6 else (orbifold_euler_numerator == 0 if d == 6 else orbifold_euler_numerator < 0)
     print("Filling relation mu^(p-6q) h^q: PASS")
     print("Triangle quotient types Delta=1..5: PASS")
     print("Euclidean Delta=6 and hyperbolic Delta>=7: PASS")

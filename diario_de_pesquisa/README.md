@@ -1,5 +1,7 @@
 # Diário de pesquisa
 
+- [Etapa 291 — Confronto orientado com a figura de Meilhan e auditoria da convenção — 15/12/2026](etapa-291-confronto-orientado-meilhan-2026-12-15.md)
+
 - [Etapa 290 — Fronteiras faciais explícitas e ambiguidade especular — 15/12/2026](etapa-290-fronteiras-faciais-espelhamento-meilhan-2026-12-15.md)
 
 - [Etapa 289 — Sistema de rotação e planaridade do grafo de cruzamentos — 15/12/2026](etapa-289-sistema-rotacao-planaridade-meilhan-2026-12-15.md)

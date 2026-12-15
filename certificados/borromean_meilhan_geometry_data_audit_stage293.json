@@ -1,0 +1,56 @@
+{
+  "stage": 293,
+  "date": "2026-12-15",
+  "status": "machine_readable_rotation_ambiguity_audited",
+  "source": {
+    "author": "Jean-Baptiste Meilhan",
+    "title": "Linking number and Milnor invariants",
+    "identifier": "arXiv:1812.03319",
+    "location": "Example 3.6, printed page 4, diagram and footnote 2",
+    "url": "https://arxiv.org/pdf/1812.03319"
+  },
+  "transcribed_data": {
+    "six_crossing_incidence_relations": true,
+    "oriented_over_under_gauss_words": true,
+    "conjugation_epsilon": [
+      1,
+      1,
+      1,
+      -1,
+      -1,
+      -1
+    ],
+    "independent_local_tangent_directions": false,
+    "independent_local_rotation_bits": false
+  },
+  "computation": {
+    "rotation_systems_enumerated": 64,
+    "spherical_rotation_masks": [
+      7,
+      56
+    ],
+    "face_count_each": 8,
+    "face_lengths_each": [
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "euler_characteristic_each": 2,
+    "conditional_mask_under_previous_calibration": 7,
+    "mask_under_opposite_calibration": 56
+  },
+  "conclusion": "The current machine-readable incidence/Gauss transcription does not select a local rotation system. The two sphere embeddings are a mirror pair. Mask 7 is selected only after applying the previously declared epsilon-to-rotation calibration; mask 56 follows the opposite calibration.",
+  "limits": [
+    "This is not a claim that Meilhan's printed figure is visually ambiguous or insufficient.",
+    "No pixel-level tangent extraction was performed; no crossing writhe signs are assigned.",
+    "A rigorous resolution requires an explicit local 3D meridian calculation and a documented transcription of the six local cyclic orders from the oriented diagram.",
+    "The knot-strand cusp is still not identified with m1, m2, or m3."
+  ],
+  "verifier": "scripts/borromean_meilhan_geometry_data_audit.py",
+  "ci_workflow": ".github/workflows/python-tests.yml"
+}

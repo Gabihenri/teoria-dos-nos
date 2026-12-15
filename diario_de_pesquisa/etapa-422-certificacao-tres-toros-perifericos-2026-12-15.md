@@ -28,6 +28,10 @@ As três cúspides têm os seguintes números celulares:
 
 Para cada link, os pareamentos são recíprocos, o 1-esqueleto é conexo, a orientação global é consistente e \(\partial_1\partial_2=0\). Portanto cada link é uma superfície fechada, conexa e orientável de gênero um; isto é, um toro.
 
+## Execução e CI
+
+O workflow dedicado executou o verificador na execução [49525229444](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49525229444), com job `verify-stage422` concluído em sucesso. Os logs mostram os três resultados esperados: V/E/F iguais a 2/6/4, 12/36/24 e 2/6/4; orientabilidade positiva; Betti (1,2,1) em cada cúspide; e `Stage 422: PASS`. As duas execuções anteriores falharam por uma asserção indevida que exigia três vértices distintos em cada face. A correção passou a preservar as incidências ordenadas e admitir arestas laço e faces degeneradas, conforme necessário.
+
 ## Alcance lógico
 
 A classificação topológica dos três links como toros está agora certificada. Isso não fornece automaticamente uma base periférica. Em particular, ainda não construímos ciclos primitivos meridianos e longitudes preferenciais nos links das cúspides 1 e 3, nem caminhos baseados que os comparem com a apresentação de Wirtinger. A Etapa 421 fornece apenas candidatos algébricos para esses pares.
@@ -39,4 +43,4 @@ A classificação topológica dos três links como toros está agora certificada
 - Workflow: `.github/workflows/borromean-stage422.yml`.
 - Fonte da tabela de pareamentos: `scripts/borromean_strand_cusp_link.py`.
 
-**Classificação:** certificação combinatória finita de que os três links de cúspide são toros, com tratamento explícito das células degeneradas e cálculo exato dos grupos de homologia racional. A construção das marcações periféricas geométricas dos três componentes permanece em aberto.
+**Classificação:** certificação combinatória finita de que os três links de cúspide são toros, com tratamento explícito das células degeneradas e cálculo exato dos grupos de homologia racional. CI dedicada aprovada na execução 49525229444. A construção das marcações periféricas geométricas dos três componentes permanece em aberto.

@@ -736,3 +736,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa 384 — Magnus exponencial em grau 4 — 15/12/2026](etapa-384-magnus-exponencial-grau-quatro-2026-12-15.md) — diferenças explícitas após alinhamento dos termos de grau 3.
 
 - [Etapa 385 — Obstrução por conjugação em grau 4 — 15/12/2026](etapa-385-obstrucao-conjugacao-grau-quatro-2026-12-15.md) — posto 3 para deslocamentos por conjugação e posto 4 após incluir cada discrepância.
+
+- [Etapa 386 — Ideal inicial de grau quatro e conjugações cruzadas — 15/12/2026](etapa-386-ideal-inicial-grau-quatro-conjugacoes-cruzadas-2026-12-15.md) — duas discrepâncias fora do ideal e uma absorvida por combinação inteira.

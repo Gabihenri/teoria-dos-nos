@@ -1,0 +1,90 @@
+{
+  "stage": 369,
+  "status": "exact_symmetry_and_crossing_lower_bound_certified",
+  "component_order": [
+    "L1",
+    "L2",
+    "L3",
+    "A"
+  ],
+  "C3_component_action": {
+    "L1": "L2",
+    "L2": "L3",
+    "L3": "L1",
+    "A": "A"
+  },
+  "C3_crossing_action": {
+    "C1": "C2",
+    "C2": "C3",
+    "C3": "C1",
+    "C4": "C5",
+    "C5": "C6",
+    "C6": "C4"
+  },
+  "signed_borromean_crossing_data": {
+    "C1": -1,
+    "C2": -1,
+    "C3": -1,
+    "C4": 1,
+    "C5": 1,
+    "C6": 1
+  },
+  "axis_linking_data": {
+    "L1-A": {
+      "linking_number": 1,
+      "required_signed_sum": 2,
+      "minimum_mixed_crossings": 2,
+      "equality_condition": "exactly two mixed crossings, both positive"
+    },
+    "L2-A": {
+      "linking_number": 1,
+      "required_signed_sum": 2,
+      "minimum_mixed_crossings": 2,
+      "equality_condition": "exactly two mixed crossings, both positive"
+    },
+    "L3-A": {
+      "linking_number": 1,
+      "required_signed_sum": 2,
+      "minimum_mixed_crossings": 2,
+      "equality_condition": "exactly two mixed crossings, both positive"
+    }
+  },
+  "theorem": {
+    "statement": "Every regular oriented diagram of the four-component link with lk(A,Li)=+1 for i=1,2,3 has at least two mixed crossings between A and each Li, hence at least six mixed A-L crossings in total.",
+    "proof": "For each pair, the algebraic sum of mixed crossing signs equals 2 lk(A,Li)=2. Since every crossing contributes either +1 or -1, at least two crossings are necessary. Sum over the three distinct pairs.",
+    "minimum_total_mixed_crossings": 6,
+    "equality_condition": "For each pair (A,Li), exactly two mixed crossings occur and both have positive sign."
+  },
+  "equivariance": {
+    "axis_fixed": true,
+    "three_link_components_transitive": true,
+    "crossing_orbits": [
+      [
+        "C1",
+        "C2",
+        "C3"
+      ],
+      [
+        "C4",
+        "C5",
+        "C6"
+      ]
+    ],
+    "signed_crossing_code_preserved": true,
+    "signed_gauss_words_equivariant": true,
+    "axis_mixed_crossings_not_yet_encoded": true
+  },
+  "limitations": [
+    "The bound is a diagrammatic lower bound, not a construction of a diagram attaining six mixed crossings.",
+    "The six-crossing signed Gauss code from Stage 368 describes only L1 union L2 union L3.",
+    "No positions, over/under data, signs, or Gauss events for A have been reconstructed.",
+    "The linking matrix and symmetry do not determine the isotopy type of the four-component link."
+  ],
+  "conclusion": {
+    "minimum_mixed_axis_link_crossings_proved": 6,
+    "attainment_proved": false,
+    "four_component_signed_gauss_code_constructed": false,
+    "four_component_link_type_determined": false
+  },
+  "verifier": "scripts/borromean_stage369_axis_crossing_lower_bound.py"
+}

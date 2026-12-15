@@ -53,7 +53,7 @@ def main():
             "axis_linking_vector": [1, 1, 1],
             "orientation_convention": "compatible orientations from Stage 363"
         },
-        "linking_matrix": lam.tolist(),
+        "linking_matrix": [[int(v) for v in row] for row in lam.tolist()],
         "linear_algebra": {
             "rank": int(lam.rank()),
             "characteristic_polynomial": str(charpoly),
@@ -64,7 +64,7 @@ def main():
             "nullity": 2
         },
         "deck_action": {
-            "permutation_matrix": perm.tolist(),
+            "permutation_matrix": [[int(v) for v in row] for row in perm.tolist()],
             "order": 3,
             "preserves_linking_matrix": bool(perm.T * lam * perm == lam)
         },

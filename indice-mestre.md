@@ -514,3 +514,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 - [Etapa 285 — Auditoria da simetria dos rótulos de Wirtinger — 15/12/2026](diario_de_pesquisa/etapa-285-simetria-rotulos-wirtinger-2026-12-15.md) — verifica exatamente a ação cíclica (m_1\mapsto m_2\mapsto m_3\mapsto m_1) na apresentação de Meilhan. A simetria é transitiva; nenhum índice é privilegiado sem uma identificação marcada adicional.
 
 - [Etapa 286 — Transcrição da marcação local do diagrama de Meilhan — 15/12/2026](diario_de_pesquisa/etapa-286-transcricao-marcacao-diagrama-meilhan-2026-12-15.md) — fixa a correspondência local componente 1/2/3 ↔ meridianos m1/m2/m3 e a convenção de meridiano positivo; não identifica ainda a cúspide strand.
+
+- [Etapa 287 — Codificação das incidências dos seis cruzamentos de Meilhan — 15/12/2026](diario_de_pesquisa/etapa-287-incidencias-cruzamentos-meilhan-2026-12-15.md) — codifica os seis cruzamentos como relações de Wirtinger, ciclos de arcos e sinais algébricos; ainda não é um código de Gauss planar nem uma isotopia marcada.

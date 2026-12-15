@@ -145,3 +145,5 @@ def main():
     print("Matrix and Gauss criteria agree: PASS")
     print("Stage 568: PASS")
 if __name__=="__main__": main()
+
+# Re-run after the Stage 568 workflow and certificate are present on main.

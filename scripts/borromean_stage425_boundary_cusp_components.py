@@ -94,3 +94,5 @@ def main():
     print("Stage 425: PASS")
 
 if __name__=="__main__":main()
+
+# Deterministic stage marker: boundary components are computed from the quotient flags.

@@ -96,7 +96,7 @@ O caso \(\Delta=0\), preenchimento paralelo à fibra, continua excluído.
 
 ## Relação com grupos binários poliédricos
 
-Para \(\Delta=2,3,4,5\), o quociente triangular é respectivamente diedral \(D_3\), tetraédrico \(A_4\), octaédrico \(S_4\) e icosaédrico \(A_5\). O quociente do grupo total por \(\langle h^2\rangle\) tem núcleo central de ordem 2 e ordem duas vezes a do grupo triangular; sob a classificação das extensões centrais duplas, obtêm-se os grupos binários diedral, tetraédrico, octaédrico e icosaédrico. A identificação como grupo binário usa a classificação dessas extensões; o cálculo da ordem de \(h\) acima não depende dessa identificação.
+Para `Delta=2,3,4,5`, o quociente triangular é respectivamente diedral, tetraédrico, octaédrico e icosaédrico. O quociente do grupo total por `<h^2>` tem ordem duas vezes a do grupo triangular e núcleo central de ordem 2. A identificação precisa desse quociente com a extensão binária correspondente depende da classe da extensão central; ela não é inferida apenas pela ordem. Essa classificação fica como verificação complementar, separada do cálculo já demonstrado da ordem de `h`.
 
 ## Verificação computacional
 

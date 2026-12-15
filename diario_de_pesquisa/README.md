@@ -528,3 +528,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa 263 — Inventário geométrico por posições na Figura 2.3(B) — 15/12/2026](etapa-263-inventario-posicional-figura-23b-2026-12-15.md) — estabelece Uᵢ, Mᵢ e Bᵢ como nomes de ocorrências gráficas, sem presumir colagens.
 
 - [Etapa 264 — Auditoria dos pontos destacados e dos encontros da grade na Figura 2.3(B) — 15/12/2026](etapa-264-auditoria-pontos-grade-figura-23b-2026-12-15.md) — separa marcadores coloridos de encontros geométricos sem marcador.
+
+- [Etapa 265 — Esqueleto da subdivisão plana da Figura 2.3(B) — 15/12/2026](etapa-265-esqueleto-subdivisao-plana-figura-23b-2026-12-15.md) — formaliza Pᵢⱼ e os quatro centros de diagonais cruzadas; verifica a contagem de Euler do desenvolvimento.

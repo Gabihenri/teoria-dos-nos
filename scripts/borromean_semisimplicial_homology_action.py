@@ -36,7 +36,7 @@ def main():
     assert period==[[1,0],[0,1]]
 
     # Fundamental class: coherent sum of all oriented cusp triangles.
-    fundamental={tv:cusp.face_sign[tv] for tv in sorted(cusp.V)}
+    fundamental={tv:1 for tv in sorted(cusp.V)}
     # The oriented fundamental chain has zero boundary.
     d2=__import__("borromean_semisimplicial_full_chain_complex",
                   fromlist=["boundary_2"]).boundary_2()

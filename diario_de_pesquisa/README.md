@@ -1,5 +1,7 @@
 # Diário de pesquisa
 
+- [Etapa 459 — colchete de Kauffman e polinômio de Jones — 15/12/2026](etapa-459-colchete-kauffman-jones-2026-12-15.md) — prova local de invariância e cálculo do trevo.
+
 - [Etapa 458 — S-equivalência e independência da matriz de Seifert — 15/12/2026](etapa-458-s-equivalencia-matriz-seifert-2026-12-15.md) — prova determinantal por ampliações e congruências.
 
 - [Etapa 457 — matriz de Seifert e cálculo de Fox para o trevo — 15/12/2026](etapa-457-matriz-seifert-trevo-fox-2026-12-15.md) — determinante de Seifert, forma simétrica e comparação por Fox.

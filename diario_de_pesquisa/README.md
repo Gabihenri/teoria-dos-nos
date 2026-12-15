@@ -349,3 +349,6 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 
 
 - [Etapa 186 — Auditoria e eliminação das relações de Wirtinger — 14/12/2026](etapa-186-auditoria-eliminacao-wirtinger-borromeanos-2026-12-14.md) — registra a correção da apresentação de Wirtinger e a eliminação exata dos meridianos auxiliares.
+
+
+- [Etapa 187 — Comutação entre meridianos e longitudes dos borromeanos — 14/12/2026](etapa-187-comutacao-meridianos-longitudes-borromeanos-2026-12-14.md) — registra a prova da comutação periférica para as três componentes.

@@ -22,6 +22,8 @@ def compose(a,b):
 def invp(p):
     return tuple(p.index(i) for i in range(4))
 def eval_word(word,images,inverse_images=None):
+    if inverse_images is None:
+        inverse_images={i:invp(images[i]) for i in images}
     value=ID
     for letter in word:
         g=images[abs(letter)] if letter>0 else inverse_images[abs(letter)]

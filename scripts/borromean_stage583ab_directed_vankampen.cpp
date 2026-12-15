@@ -18,6 +18,10 @@ bool member3(const Word&w,const vector<Word>&C,const unordered_set<string>&S,Wor
 }
 void emit(const Word&w){cout<<" "<<w.size();for(int x:w)cout<<" "<<x;}
 int main(){auto C=cells();if(C.size()!=1123){cerr<<"unexpected C size "<<C.size()<<"\n";return 2;}unordered_set<string>S;for(auto&w:C)S.insert(key(w));if(S.size()!=C.size())return 3;
+ size_t selftests=0;
+ for(size_t i=1;i<C.size();i+=37){Word target=red(red(C[i],C[(i*7)%C.size()]),C[(i*13)%C.size()]);Word a,b,c;if(!member3(target,C,S,a,b,c)||red(red(a,b),c)!=target)return 6;++selftests;}
+ Word impossible(49,1);Word ta,tb,tc;if(member3(impossible,C,S,ta,tb,tc))return 7;
  int n;if(!(cin>>n))return 4;cout<<"META cells="<<C.size()<<" max_cell_length=16\n";
+ cout<<"SELFTEST positive_witnesses="<<selftests<<" negative_length_bound=PASS\n";
  for(int i=0;i<n;i++){int p,idx,r,L;cin>>p>>idx>>r>>L;Word w(L);for(int&x:w)cin>>x;Word a,b,c;bool yes=member3(w,C,S,a,b,c);cout<<"TARGET "<<i<<" pattern="<<p<<" candidate="<<idx<<" missing_relator="<<r<<" result="<<(yes?1:0);if(yes){emit(a);emit(b);emit(c);if(red(red(a,b),c)!=w)return 5;}cout<<"\n";}
 }

@@ -128,4 +128,4 @@ Examinar cuidadosamente a hipótese de realização dos automorfismos abstratos 
 
 ## Homologação
 
-Aguardar CI.
+CI aprovada: execução `49619931754`, job `verify` concluído com `success`. Uma execução inicial (`49619811312`) falhou por uma asserção de auditoria excessivamente forte; a verificação foi corrigida e a execução final passou.

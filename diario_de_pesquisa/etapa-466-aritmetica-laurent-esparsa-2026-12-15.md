@@ -47,3 +47,18 @@ Executar uma comparação pareada:
 - Workflow: \`.github/workflows/borromean-stage466.yml\`
 
 **Status:** aguardando CI.
+
+
+## Resultados homologados — CI 49543763997
+
+As cinco verificações passaram. A DP esparsa coincidiu exatamente com a soma de estados SymPy independente em todas as palavras testadas:
+
+| Fios | Cruzamentos | Suporte final | DP esparsa (s) | Referência bruta (s) |
+|---:|---:|---:|---:|---:|
+| 2 | 10 | 10 | 0,001588 | 0,481600 |
+| 2 | 12 | 2 | 0,001341 | 3,989934 |
+| 3 | 8 | 5 | 0,002410 | 0,108173 |
+| 3 | 9 | 10 | 0,003103 | 0,236711 |
+| 4 | 8 | 2 | 0,005560 | 0,116784 |
+
+A comparação com a referência bruta não isola apenas a representação algébrica; por isso, os fatores de tempo não devem ser atribuídos exclusivamente à esparsidade. Essa separação foi feita na Etapa 467.

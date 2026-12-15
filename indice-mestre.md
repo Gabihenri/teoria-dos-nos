@@ -642,3 +642,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 - [Etapa 364 — Cobertura não ramificada e dado periférico ausente](diario_de_pesquisa/etapa-364-cobertura-nao-ramificada-lacuna-periferica-2026-12-15.md) — identifica a extensão fundamental do grupo do enlace e a lacuna do meridiano do eixo.
 
 - [Etapa 365 — Inclusão homológica de índice três no recobrimento cíclico](diario_de_pesquisa/etapa-365-inclusao-homologica-indice-tres-2026-12-15.md) — sequência de cinco termos e fatores de Smith [1,3].
+
+- [Etapa 366 — Matriz de ligações equivariantes do enlace levantado](diario_de_pesquisa/etapa-366-matriz-ligacoes-equivariantes-2026-12-15.md) — matriz integral, posto 2, assinatura zero e invariância por C3.

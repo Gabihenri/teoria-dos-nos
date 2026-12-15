@@ -470,3 +470,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 - [Etapa 258 — Auditoria das diagonais e do estatuto dos pontos da Figura 2.3(b) — 15/12/2026](diario_de_pesquisa/etapa-258-auditoria-diagonais-estatuto-vertices-figura-23b-2026-12-15.md) — corrige a Etapa 257: a grade é auxiliar, não certifica 15 vértices; 24 faces confirmadas por controle tetraédrico.
 
 - [Etapa 259 — Vértices do link por incidências de extremidades — 15/12/2026](diario_de_pesquisa/etapa-259-vertices-link-incidencias-extremidades-cuspide-strand-2026-12-15.md) — corrige a confusão entre arestas ideais 3D e vértices do link; obtém (V,E,F)=(12,36,24), χ=0 e links locais cíclicos.
+
+- [Etapa 260 — Confronto entre ocorrências gráficas e vértices combinatórios — 15/12/2026](diario_de_pesquisa/etapa-260-confronto-ocorrencias-graficas-vertices-combinatorios-2026-12-15.md) — registra 13 pontos marcados na Figura 2.3(B) versus 12 classes combinatórias; não infere as identificações.

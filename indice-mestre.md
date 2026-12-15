@@ -1,3 +1,4 @@
+- [Etapa 502 — cálculo exato do polinômio de Jones do enlace de Borromeu](diario_de_pesquisa/etapa-502-polinomio-jones-borromeano-2026-12-15.md) — 64 estados, dupla contagem independente das componentes e comparação simbólica com a Etapa 460.
 # Índice-mestre
 
 ## Percurso recomendado

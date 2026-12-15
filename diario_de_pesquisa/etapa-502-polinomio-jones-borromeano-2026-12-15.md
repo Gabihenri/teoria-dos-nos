@@ -46,3 +46,10 @@ A verificação de conectividade usa algoritmos diferentes para contar component
 - Workflow: .github/workflows/borromean-stage502.yml
 
 Nenhuma alegação de novidade ou prioridade. O cálculo é uma reprodução exata, auditável e restrita à apresentação indicada.
+
+## Execução reprodutível
+- CI: execução 49598451963, conclusão success.
+- Artefato: borromean-stage502-jones-certificate, ID 16909075495.
+- SHA-256 do ZIP conforme metadado do artefato: a0dcd74af6b06a84578688bbcb40435551e1bde2482b56c820bb690b4902149a.
+- SHA-256 do JSON extraído: b62b2f74e895071f8419ceddc35276a864cf5121d67fa2ce953e483f7c27161c.
+- O certificado foi preservado em certificados/borromean_stage502_borromean_jones.json.

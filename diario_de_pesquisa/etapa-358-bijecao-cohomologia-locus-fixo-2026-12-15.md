@@ -62,3 +62,7 @@ As etapas geométricas anteriores constroem a simetria de ordem 3 e o locus geod
 Esses resultados limitados não determinam \(H^1(C_3,K)\). A Etapa 358 fornece uma rota geométrica para a classificação, desde que as hipóteses da realização sejam fechadas.
 
 **Classificação:** lema estrutural provado sob hipóteses geométricas explícitas; aplicação quantitativa ao grupo \(K\) permanece em aberto.
+
+## Refinamento posterior — Etapa 359
+
+A Etapa 359 provou a bijeção (H^1(C_3,K)\cong H^1(C_3,G)), não apenas a existência de representantes em K. Portanto, sob as hipóteses geométricas desta etapa, a contagem de componentes do locus fixo no recobrimento \(\mathbb H^3/K\) coincide exatamente com a contagem no complemento original \(\mathbb H^3/G\). O argumento e o certificado estão em `diario_de_pesquisa/etapa-359-bijecao-cohomologia-K-G-V4-2026-12-15.md` e `certificados/borromean_stage359_cohomology_bijection_V4.json`.

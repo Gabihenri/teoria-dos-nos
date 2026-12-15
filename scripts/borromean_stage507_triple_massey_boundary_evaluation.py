@@ -153,7 +153,7 @@ def main():
             for edge, coefficient in boundaries[2][face].items():
                 if edge in edge_index:
                     entries[(edge_index[edge], face_index[face])] = int(coefficient)
-        boundary_matrix = Matrix(len(comp_edges), len(comp_faces), entries)
+        boundary_matrix = sp.SparseMatrix(len(comp_edges), len(comp_faces), entries)
         fundamental = primitive_integer_kernel_vector(boundary_matrix)
         assert len(fundamental) == len(comp_faces)
         assert boundary_matrix * Matrix(fundamental) == sp.zeros(len(comp_edges), 1)

@@ -115,18 +115,27 @@ def verify_two_sign_theorem():
             if len(candidates) == 2:
                 dual_sign_cases += 1
                 g = gcd(6, delta)
-                assert delta >= 6
-                assert g in (3, 6)
-                classes = [extension_class(delta, P, s) for s, _ in candidates]
-                assert sign_orbit(classes[0], g).isdisjoint(
-                    sign_orbit(classes[1], g)
-                )
-                if delta == 6:
-                    assert P % 36 == 0
+                if delta <= 5:
+                    # The only spherical dual-sign regime is Delta=3.
+                    # Its two generators in H^2(B_3; C_P) are identified
+                    # by a unit automorphism of the finite kernel.
+                    assert delta == 3
+                    assert classification_key(P, candidates[0][1]) == classification_key(
+                        P, candidates[1][1]
+                    )
+                else:
+                    assert g in (3, 6)
+                    classes = [extension_class(delta, P, s) for s, _ in candidates]
+                    assert sign_orbit(classes[0], g).isdisjoint(
+                        sign_orbit(classes[1], g)
+                    )
+                    if delta == 6:
+                        assert P % 36 == 0
             cases += 1
     print(f"Parameter pairs checked: {cases}: PASS")
     print(f"Dual primitive-sign cases checked: {dual_sign_cases}: PASS")
-    print("No dual-sign spherical case; all non-spherical dual orbits disjoint: PASS")
+    print("Spherical dual signs identified by kernel units: PASS")
+    print("All non-spherical dual sign-orbits disjoint: PASS")
 
 
 def verify_boundary_cases():

@@ -24,3 +24,18 @@ A rotação da palavra original pode continuar sendo o melhor representante dent
 Mesmo a enumeração completa de conjugadores até comprimento três é um subconjunto finito do grupo de tranças. Não é uma busca sobre todos os representantes Markov-equivalentes nem prova de mínimo global.
 
 **Status:** aguardando CI.
+
+
+## Resultados homologados — CI 49545937101
+
+A busca foi concluída com sucesso. Foram testados conjugadores de comprimento até três e todos os cortes cíclicos:
+
+| Fios | Conjugadores | Apresentações conjugadas/cíclicas | Melhor conjugador | Corte | Objetivo mínimo |
+|---:|---:|---:|---|---:|---:|
+| 2 | 15 | 548 | identidade | 5 | [11, 10, 1, 2] |
+| 3 | 85 | 2.496 | identidade | 13 | [59, 17, 9, 5] |
+| 4 | 259 | 5.596 | identidade | 11 | [66, 7, 5, 14] |
+
+Todos os conjugados tiveram igualdade exata do colchete do fecho. Nenhum conjugador de comprimento até três melhorou o melhor corte cíclico da palavra original. Os ótimos finitos coincidem com os da Etapa 472.
+
+**Limite da conclusão:** a enumeração é exaustiva para conjugadores com comprimento no máximo três nos geradores padrão, não para todo o grupo de tranças nem para todos os representantes Markov-equivalentes.

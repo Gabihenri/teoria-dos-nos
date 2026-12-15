@@ -214,3 +214,5 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+# The committed JSON certificate is independently checked by the Stage 565 workflow.

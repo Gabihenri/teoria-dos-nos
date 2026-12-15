@@ -1,0 +1,60 @@
+name: Borromean Stage 583-A Stallings Basis Audit
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage583a_stallings_basis_audit.py"
+      - ".github/workflows/borromean-stage583a-stallings-basis-audit-v2.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Download archived Stage 582 full survivor list
+        uses: actions/download-artifact@v4
+        with:
+          name: borromean-stage582-s4-conjugated-filter
+          run-id: 49638601743
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: stage582_artifact
+      - name: Run complete Stallings-fold audit
+        run: python scripts/borromean_stage583a_stallings_basis_audit.py
+      - name: Validate certificate and candidate partition
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          c=json.loads(Path("certificados/borromean_stage583a_stallings_basis_audit.json").read_text())
+          assert c["stage"]=="583-A"
+          assert c["status"]=="complete_stallings_fold_audit_passed"
+          assert c["summary"]["candidate_maps_tested"]==19160
+          assert c["summary"]["automorphisms_of_F3_certified"]==3626
+          assert c["summary"]["non_surjective_endomorphisms"]==15534
+          assert [x["automorphisms_of_F3_certified"] for x in c["per_sign_pattern"]]==[1184,1258,1184]
+          assert [x["non_surjective_endomorphisms"] for x in c["per_sign_pattern"]]==[5222,5090,5222]
+          for shard in c["per_sign_pattern"]:
+              a=set(shard["automorphism_candidate_indices"])
+              n=set(shard["non_surjective_candidate_indices"])
+              assert len(a)==shard["automorphisms_of_F3_certified"]
+              assert len(n)==shard["non_surjective_endomorphisms"]
+              assert not (a & n)
+              assert a | n == set(range(shard["candidates_tested"]))
+          assert c["summary"]["does_not_certify_descent_to_the_Borromean_presentation"] is True
+          print("Stage 583-A: PASS")
+          print(json.dumps(c["summary"],indent=2))
+          PY
+      - name: Upload Stallings-fold certificate
+        uses: actions/upload-artifact@v4
+        with:
+          name: borromean-stage583a-stallings-basis-audit
+          path: certificados/borromean_stage583a_stallings_basis_audit.json
+          if-no-files-found: error

@@ -1,0 +1,29 @@
+name: Borromean Stage 433 Boundary Torus Meridian Matching
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage433_boundary_torus_meridian_matching.py"
+      - "scripts/borromean_stage431_integral_boundary_h1_maps.py"
+      - "scripts/borromean_semisimplicial_pi1.py"
+      - "scripts/borromean_semisimplicial_core.py"
+      - "certificados/borromean_semisimplicial_pi1_presentation.json"
+      - "certificados/borromean_stage329_explicit_wirtinger_isomorphism.json"
+      - "certificados/borromean_stage431_integral_boundary_h1_maps.json"
+      - ".github/workflows/borromean-stage433.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify-stage433:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install exact algebra dependency
+        run: python -m pip install sympy
+      - name: Reconstruct meridian homology matching
+        run: python scripts/borromean_stage433_boundary_torus_meridian_matching.py

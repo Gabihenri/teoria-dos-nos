@@ -1,4 +1,4 @@
-import json,re,sys,itertools
+import json,re,itertools
 from pathlib import Path
 lines=Path("stage583av_results.txt").read_text().splitlines()
 m=re.fullmatch(r"META C=(\d+) D2=(\d+) prefix_keys=(\d+) postings=(\d+) sample_c=(\d+) sample_p=(\d+) targets=(\d+)",lines[0]);assert m,lines[0]
@@ -18,23 +18,24 @@ for r in R:
   for x in itertools.product((1,-1,2,-2,3,-3),repeat=n):
    if any(x[i]==-x[i-1] for i in range(1,n)):continue
    for b in (r,inv(r)):C.add(tuple(red(red(list(x),b),inv(list(x)))))
+assert len(C)==1123
 pat=re.compile(r"TARGET (\d+) c_samples=(\d+) p_samples_per_c=(\d+) queries=(\d+) candidate_pairs=(\d+) hits=(\d+) seconds=([0-9.eE+-]+)")
-out=[]
-for i,line in enumerate(lines[1:4]):
- m=pat.fullmatch(line);assert m,line
+out=[];pos=1
+for i in range(3):
+ m=pat.fullmatch(lines[pos]);assert m,lines[pos];pos+=1
  t,cs,ps,qs,cand,hits=map(int,m.groups()[:6]);sec=float(m.group(7))
  assert t==i and (cs,ps,qs)==(32,64,2048) and cand>=hits>=0 and sec>0
  witness=None
- if len(lines)>4+i and lines[4+i].startswith("WITNESS "):
-  parts=lines[4+i].split();assert parts[0]=="WITNESS";cid=int(parts[1].split("=")[1]);pos=2;cells=[]
+ if pos<len(lines) and lines[pos].startswith("WITNESS "):
+  parts=lines[pos].split();pos+=1;assert parts[0]=="WITNESS";cid=int(parts[1].split("=")[1]);k=2;cells=[]
   for _ in range(7):
-   L=int(parts[pos]);pos+=1;cell=list(map(int,parts[pos:pos+L]));pos+=L;assert len(cell)==L and L<=16 and tuple(cell) in C;cells.append(cell)
-  assert pos==len(parts);prod=[]
+   L=int(parts[k]);k+=1;cell=list(map(int,parts[k:k+L]));k+=L;assert len(cell)==L and L<=16 and tuple(cell) in C;cells.append(cell)
+  assert k==len(parts);prod=[]
   for cell in cells:prod=red(prod,cell)
   assert prod==targets[i];witness={"c_id":cid,"cells":cells,"product":prod}
  assert (hits>0)==(witness is not None)
  out.append({"target":t,"c_samples":cs,"p_samples_per_c":ps,"queries":qs,"candidate_pairs":cand,"hits":hits,"elapsed_seconds":sec,"witness":witness})
-pos=next((x for x in lines if x.startswith("POSITIVE_CONTROL ")),None);assert pos
-m=re.fullmatch(r"POSITIVE_CONTROL target_length=(\d+) c_id=1 r_id=2 q_id=3 recovered=yes",pos);assert m
+assert pos<len(lines)
+m=re.fullmatch(r"POSITIVE_CONTROL target_length=(\d+) c_id=1 r_id=2 q_id=3 recovered=yes",lines[pos]);assert m
 result={"stage":"583-AV","status":"seven_cell_feasibility_sample","domain":{"C_size":c,"D2_size":d},"results":out,"positive_control":{"target_length":int(m.group(1)),"recovered":True},"limitations":["Only 32 of 1,123 possible first cells c and 64 of 1,258,837 p values per c were sampled.","Zero sample hits do not decide C^7 membership or the full normal closure."]}
 Path("certificados").mkdir(exist_ok=True);Path("certificados/borromean_stage583av_c7_sample.json").write_text(json.dumps(result,indent=2)+"\n");print(json.dumps(result,indent=2))

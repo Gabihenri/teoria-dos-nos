@@ -81,7 +81,7 @@ def main():
     for f in faces:
         flag=groups[f][0]
         sub=[root_of[flag[:i]+flag[i+1:]] for i in range(3)]
-        labs={vcomp[x] for x in sub};assert len(labs)==1
+        labs={ecomp[x] for x in sub};assert len(labs)==1
         fcomp[f]=next(iter(labs))
     records=[]
     for cid,vs in enumerate(ordered):

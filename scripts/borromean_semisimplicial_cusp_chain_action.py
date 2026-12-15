@@ -48,8 +48,7 @@ def main():
         )
         assert set(triangle_signs.values())=={1}
         oriented_edges=[]
-        for edge in cusp.eid:
-            name=cusp.eid[edge]
+        for name in sorted(set(cusp.eid.values())):
             target=edge_map[name]
             sign=edge_orientation_sign(name,edge_map,vertex_map)
             oriented_edges.append({

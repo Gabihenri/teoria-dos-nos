@@ -1,0 +1,316 @@
+{
+  "stage": 573,
+  "status": "verified_based_peripheral_exponent_sums_under_three_signed_cyclic_actions",
+  "inputs": [
+    "certificados/borromean_stage412_signed_cyclic_action_h1.json",
+    "certificados/borromean_stage448_simultaneous_peripheral_normalization.json",
+    "certificados/borromean_stage449_simultaneous_peripheral_normalization_boundary3.json",
+    "certificados/borromean_stage450_simultaneous_peripheral_normalization_boundary2.json",
+    "certificados/borromean_stage451_peripheral_synthesis_audit.json",
+    "certificados/borromean_stage572_peripheral_homology_extension.json"
+  ],
+  "convention": "Exponent-sum column vectors in the ordered Wirtinger meridians (m1,m2,m3); F columns are images of basis vectors.",
+  "based_word_audit": [
+    {
+      "boundary_component": 1,
+      "matched_wirtinger_component": 2,
+      "based_meridian_exponent_vector": [
+        0,
+        1,
+        0
+      ],
+      "based_longitude_exponent_vector": [
+        0,
+        0,
+        0
+      ],
+      "meridian_matches_named_component": true,
+      "longitude_is_zero_in_ambient_H1": true
+    },
+    {
+      "boundary_component": 2,
+      "matched_wirtinger_component": 1,
+      "based_meridian_exponent_vector": [
+        1,
+        0,
+        0
+      ],
+      "based_longitude_exponent_vector": [
+        0,
+        0,
+        0
+      ],
+      "meridian_matches_named_component": true,
+      "longitude_is_zero_in_ambient_H1": true
+    },
+    {
+      "boundary_component": 3,
+      "matched_wirtinger_component": 3,
+      "based_meridian_exponent_vector": [
+        0,
+        0,
+        1
+      ],
+      "based_longitude_exponent_vector": [
+        0,
+        0,
+        0
+      ],
+      "meridian_matches_named_component": true,
+      "longitude_is_zero_in_ambient_H1": true
+    }
+  ],
+  "summary": {
+    "based_peripheral_pairs_checked": 3,
+    "candidate_markings_checked": 3,
+    "candidate_pair_actions_checked": 9,
+    "all_based_meridians_have_expected_unit_exponent_sum": true,
+    "all_based_longitudes_have_zero_ambient_H1_class": true,
+    "all_signed_actions_transport_meridian_lines_to_signed_unit_vectors": true,
+    "all_signed_actions_preserve_zero_longitude_exponent_sums": true,
+    "nonabelian_peripheral_transport_established": false
+  },
+  "candidate_actions": [
+    {
+      "candidate_marking": "1",
+      "matrix": [
+        [
+          0,
+          0,
+          -1
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          -1,
+          0
+        ]
+      ],
+      "peripheral_word_tests": [
+        {
+          "boundary_component": 1,
+          "source_wirtinger_component": 2,
+          "image_wirtinger_component": 3,
+          "meridian_orientation_sign": -1,
+          "transported_meridian_exponent_vector": [
+            0,
+            0,
+            -1
+          ],
+          "transported_longitude_exponent_vector": [
+            0,
+            0,
+            0
+          ],
+          "meridian_line_is_signed_unit": true,
+          "longitude_remains_zero_in_ambient_H1": true
+        },
+        {
+          "boundary_component": 2,
+          "source_wirtinger_component": 1,
+          "image_wirtinger_component": 2,
+          "meridian_orientation_sign": 1,
+          "transported_meridian_exponent_vector": [
+            0,
+            1,
+            0
+          ],
+          "transported_longitude_exponent_vector": [
+            0,
+            0,
+            0
+          ],
+          "meridian_line_is_signed_unit": true,
+          "longitude_remains_zero_in_ambient_H1": true
+        },
+        {
+          "boundary_component": 3,
+          "source_wirtinger_component": 3,
+          "image_wirtinger_component": 1,
+          "meridian_orientation_sign": -1,
+          "transported_meridian_exponent_vector": [
+            -1,
+            0,
+            0
+          ],
+          "transported_longitude_exponent_vector": [
+            0,
+            0,
+            0
+          ],
+          "meridian_line_is_signed_unit": true,
+          "longitude_remains_zero_in_ambient_H1": true
+        }
+      ]
+    },
+    {
+      "candidate_marking": "2",
+      "matrix": [
+        [
+          0,
+          0,
+          -1
+        ],
+        [
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "peripheral_word_tests": [
+        {
+          "boundary_component": 1,
+          "source_wirtinger_component": 2,
+          "image_wirtinger_component": 3,
+          "meridian_orientation_sign": 1,
+          "transported_meridian_exponent_vector": [
+            0,
+            0,
+            1
+          ],
+          "transported_longitude_exponent_vector": [
+            0,
+            0,
+            0
+          ],
+          "meridian_line_is_signed_unit": true,
+          "longitude_remains_zero_in_ambient_H1": true
+        },
+        {
+          "boundary_component": 2,
+          "source_wirtinger_component": 1,
+          "image_wirtinger_component": 2,
+          "meridian_orientation_sign": -1,
+          "transported_meridian_exponent_vector": [
+            0,
+            -1,
+            0
+          ],
+          "transported_longitude_exponent_vector": [
+            0,
+            0,
+            0
+          ],
+          "meridian_line_is_signed_unit": true,
+          "longitude_remains_zero_in_ambient_H1": true
+        },
+        {
+          "boundary_component": 3,
+          "source_wirtinger_component": 3,
+          "image_wirtinger_component": 1,
+          "meridian_orientation_sign": -1,
+          "transported_meridian_exponent_vector": [
+            -1,
+            0,
+            0
+          ],
+          "transported_longitude_exponent_vector": [
+            0,
+            0,
+            0
+          ],
+          "meridian_line_is_signed_unit": true,
+          "longitude_remains_zero_in_ambient_H1": true
+        }
+      ]
+    },
+    {
+      "candidate_marking": "3",
+      "matrix": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          -1,
+          0
+        ]
+      ],
+      "peripheral_word_tests": [
+        {
+          "boundary_component": 1,
+          "source_wirtinger_component": 2,
+          "image_wirtinger_component": 3,
+          "meridian_orientation_sign": -1,
+          "transported_meridian_exponent_vector": [
+            0,
+            0,
+            -1
+          ],
+          "transported_longitude_exponent_vector": [
+            0,
+            0,
+            0
+          ],
+          "meridian_line_is_signed_unit": true,
+          "longitude_remains_zero_in_ambient_H1": true
+        },
+        {
+          "boundary_component": 2,
+          "source_wirtinger_component": 1,
+          "image_wirtinger_component": 2,
+          "meridian_orientation_sign": -1,
+          "transported_meridian_exponent_vector": [
+            0,
+            -1,
+            0
+          ],
+          "transported_longitude_exponent_vector": [
+            0,
+            0,
+            0
+          ],
+          "meridian_line_is_signed_unit": true,
+          "longitude_remains_zero_in_ambient_H1": true
+        },
+        {
+          "boundary_component": 3,
+          "source_wirtinger_component": 3,
+          "image_wirtinger_component": 1,
+          "meridian_orientation_sign": 1,
+          "transported_meridian_exponent_vector": [
+            1,
+            0,
+            0
+          ],
+          "transported_longitude_exponent_vector": [
+            0,
+            0,
+            0
+          ],
+          "meridian_line_is_signed_unit": true,
+          "longitude_remains_zero_in_ambient_H1": true
+        }
+      ]
+    }
+  ],
+  "interpretation": [
+    "The actual based meridian words from all three peripheral normalization certificates abelianize to the named Wirtinger meridian classes m2, m1, and m3 under the common marking.",
+    "All three based longitude words have zero exponent-sum vector, consistent with the pairwise linking numbers of the Borromean components being zero.",
+    "Each of the three signed cyclic corrections sends each meridian class to a signed meridian basis vector and keeps every longitude exponent-sum vector zero.",
+    "This independently checks the based-word data against the H1 matrices and the Stage 451 boundary-to-meridian matching.",
+    "The test cannot detect longitude orientation in ambient H1 because every preferred longitude is null-homologous; it also does not establish equality, conjugacy, or automorphism in the non-abelian group."
+  ],
+  "limitations": [
+    "Only exponent sums are tested; no non-abelian word equality or normal-closure membership is decided.",
+    "The based longitudes being zero in H1 does not make them trivial in the group.",
+    "No based peripheral transport or automorphism of the full Borromean group is constructed."
+  ],
+  "next": "Stage 574 should move beyond abelianization by testing simultaneous based peripheral transport with explicit normal-closure witnesses, while preserving the distinction between bounded search failure and a proved obstruction."
+}

@@ -1,0 +1,77 @@
+{
+  "stage": 294,
+  "date": "2026-12-15",
+  "status": "local_3d_wirtinger_calibration_derived",
+  "conventions": {
+    "ambient_orientation": "dx wedge dy wedge dz",
+    "projection_plane": "normal p*e_z; p=+1 is the viewer-side normal",
+    "positive_meridian": "boundary of a normal disk D oriented so (oriented strand tangent, orientation(D)) is the ambient orientation",
+    "basing": "common upper-collar paths from the reader's side",
+    "over_normal": "n_O chosen so (t_O,n_O) has the chosen projection-plane orientation",
+    "source_target": "source is the under-side from which n_O points; target is the side toward which n_O points"
+  },
+  "local_argument": [
+    "The crossing-ball attaching disk has boundary word m_target^-1 m_O^-1 m_source m_O for the stated positive-meridian and common-upper-collar convention.",
+    "Thus m_target=m_O^-1 m_source m_O.",
+    "If t_U points along n_O, the under-strand runs source to target, so m_out=m_O^-1 m_in m_O and epsilon=-1.",
+    "If t_U points opposite n_O, it runs target to source, so m_out=m_O m_in m_O^-1 and epsilon=+1."
+  ],
+  "formula": "epsilon = -p*sign(det(t_O,t_U))",
+  "rotation_rule": "With bit 1=(U_in,O_out,U_out,O_in) and bit 0=(U_in,O_in,U_out,O_out), bit=1 iff epsilon=-1.",
+  "application": {
+    "crossings": [
+      "C1",
+      "C2",
+      "C3",
+      "C4",
+      "C5",
+      "C6"
+    ],
+    "conjugation_epsilon": [
+      1,
+      1,
+      1,
+      -1,
+      -1,
+      -1
+    ],
+    "rotation_bits": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      1
+    ],
+    "selected_mask": 56,
+    "mirror_mask": 7,
+    "projection_normal": "toward reader"
+  },
+  "tests": {
+    "orientation_cases": 8,
+    "single_reversal_flips_epsilon_and_rotation": true,
+    "double_strand_reversal_preserves_epsilon_and_rotation": true
+  },
+  "limits": [
+    "The local rule is derived for the stated ambient, projection, meridian, and basing conventions; matching these to Meilhan uses the reader-side basepoint and positive-meridian footnote.",
+    "No crossing writhe signs are assigned.",
+    "No ambient isotopy or marked map to the Ibarra-Mathews-Purcell semisimplicial triangulation is constructed.",
+    "The knot-strand cusp is not identified with m1, m2, or m3."
+  ],
+  "references": [
+    {
+      "author": "Jessica S. Purcell",
+      "title": "Hyperbolic Knot Theory",
+      "section": "15.2.1, Figures 15.2–15.3, Theorem 15.16",
+      "url": "https://users.monash.edu/~jpurcell/book/HypKnotTheory.pdf"
+    },
+    {
+      "author": "Jean-Baptiste Meilhan",
+      "title": "Linking number and Milnor invariants",
+      "section": "Example 3.6, footnote 2",
+      "url": "https://arxiv.org/abs/1812.03319"
+    }
+  ],
+  "verifier": "scripts/borromean_local_3d_wirtinger.py",
+  "workflow_run": "pending"
+}

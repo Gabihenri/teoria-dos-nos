@@ -746,3 +746,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa 389 — conjugação não linear BCH em grau cinco — 15/12/2026](etapa-389-conjugacao-nao-linear-bch-grau-cinco-2026-12-15.md) — expansão completa de conjugação de relator fixo até grau cinco, incluindo termo quadrático.
 
 - [Etapa 390 — produtos de conjugados e interação em grau seis — 15/12/2026](etapa-390-produtos-de-conjugados-grau-seis-2026-12-15.md) — cálculo truncado exato de produtos e comutadores de conjugados.
+
+- [Etapa 391 — ideal bilateral de Magnus e syzygies com coeficientes variáveis — 15/12/2026](etapa-391-ideal-bilateral-magnus-syzygies-grau-cinco-2026-12-15.md) — teste exato de pertinência bilateral com multiplicadores até grau 2.

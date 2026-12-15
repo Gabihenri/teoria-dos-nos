@@ -148,7 +148,6 @@ def main():
                             {"relator":f"R{failed_index+1}","permutation":list(failed_value)}
                           ]
                         }
-                    break
             if not separated:
                 survivors.append([list(w) for w in ws])
         total_representation_tests+=rep_tests

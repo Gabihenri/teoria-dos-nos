@@ -660,3 +660,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa 346 — Certificados explícitos da ação nos relatores de Schreier — 15/12/2026](etapa-346-certificados-acao-relatores-schreier-2026-12-15.md) — certificados de preservação da apresentação de Reidemeister–Schreier.
 
 - [Etapa 347 — Cohomologia integral da abelianização de K — 15/12/2026](etapa-347-cohomologia-integral-abelianizacao-k-2026-12-15.md) — formas de Smith e redução ao subgrupo comutador.
+
+- [Etapa 348 — Obstrução nilpotente e cohomologia unipotente — 15/12/2026](etapa-348-obstrucao-nilpotente-cohomologia-unipotente-2026-12-15.md) — lema geral e limites da estratégia nilpotente.

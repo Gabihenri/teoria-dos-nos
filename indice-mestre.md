@@ -431,8 +431,10 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 
 - [Etapa 239 — Reconstrução combinatória do toro da cúspide da strand — 15/12/2026](diario_de_pesquisa/etapa-239-reconstrucao-combinatoria-toro-cuspide-strand-2026-12-15.md) — reconstrói os 24 triângulos, 8 classes de vértices e 36 arestas do link a partir da Tabela 2.2; ainda falta identificar os rótulos geométricos e os ciclos periféricos.
 
-- [Etapa 240 — Valências do link e restrição das identificações geométricas — 15/12/2026](diario_de_pesquisa/etapa-240-valencias-link-restricoes-identificacoes-geometricas-2026-12-15.md) — perfil de valências (12,12,12,12,16,16,32,32); restringe candidatos sem atribuir rótulos ainda.
+- [Etapa 240 — Valências do link e restrição das identificações geométricas — 15/12/2026](diario_de_pesquisa/etapa-240-valencias-link-restricoes-identificacoes-geometricas-2026-12-15.md) — perfil corrigido de valências (6,6,6,6,8,8,16,16); restringe candidatos sem atribuir rótulos ainda.
 
 - [Etapa 241 — Auditoria dos rótulos triangulares da cúspide da strand — 15/12/2026](diario_de_pesquisa/etapa-241-auditoria-rotulos-triangulares-cuspide-strand-2026-12-15.md) — confirma que a Figura 2.3(b) colore os 24 triângulos por tetraedro, mas não distingue os três índices locais de cada tetraedro; edge-paths μ,λ permanecem pendentes.
 
 - [Etapa 242 — Leitura geométrica da Figura 2.3(b) e distinção entre direções e ciclos — 15/12/2026](diario_de_pesquisa/etapa-242-leitura-geometrica-figura-23b-direcoes-ciclos-2026-12-15.md) — confirma rótulos triangulares, vértices geométricos e direções μ,λ; esclarece que as setas não são edge-paths, que seguem pendentes.
+
+- [Etapa 243 — Candidatos periféricos pela borda do retângulo fundamental — 15/12/2026](diario_de_pesquisa/etapa-243-candidatos-perifericos-borda-retangulo-fundamental-2026-12-15.md) — identifica candidatos para μ e λ nos lados vertical esquerdo e horizontal inferior; a interseção |μ·λ|=1 é condicional às identificações usuais, ainda não verificadas no quociente semissimplicial.

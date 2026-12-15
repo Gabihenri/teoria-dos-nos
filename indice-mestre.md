@@ -1,4 +1,4 @@
-- [Etapa 517 — centro do grupo do trevo](diario_de_pesquisa/etapa-517-centro-grupo-trevo-2026-12-15.md) — elemento central z=u²=v³ e quociente C₂*C₃; verificação CI ainda não apareceu.
+- [Etapa 517 — centro do grupo do trevo](diario_de_pesquisa/etapa-517-centro-grupo-trevo-2026-12-15.md) — demonstração de Z(G)=⟨z⟩ e quociente C₂*C₃; CI aprovada (run 49608467120).
 - [Etapa 516 — transformações de Tietze e grupo do trevo](diario_de_pesquisa/etapa-516-transformacoes-tietze-trevo-2026-12-15.md) — equivalência entre ⟨x,y | xyx=yxy⟩ e ⟨u,v | u²=v³⟩; CI aprovada (run 49608194088).
 - [Etapa 515 — apresentações de Wirtinger](diario_de_pesquisa/etapa-515-apresentacoes-wirtinger-2026-12-15.md) — grupos do Hopf e do trevo, abelianizações e testemunha em S₃; CI aprovada (run 49607892742).
 - [Etapa 514 — grupos fundamentais: Hopf e unlink](diario_de_pesquisa/etapa-514-grupo-fundamental-hopf-2026-12-15.md) — π₁(Hopf)=ℤ² e π₁(unlink₂)=F₂; CI aprovada (run 49607089478).

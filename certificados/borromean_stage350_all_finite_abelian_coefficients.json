@@ -1,0 +1,199 @@
+{
+  "stage": 350,
+  "status": "H1_vanishes_for_every_finite_cyclic_reduction_of_Kab",
+  "free_lattice": {
+    "rank": 6,
+    "action_matrix": [
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        -1,
+        1,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        1,
+        0,
+        -1,
+        -1
+      ],
+      [
+        0,
+        -1,
+        -1,
+        -1,
+        0,
+        0
+      ],
+      [
+        -1,
+        3,
+        1,
+        2,
+        -1,
+        -1
+      ],
+      [
+        0,
+        -2,
+        -1,
+        0,
+        1,
+        0
+      ]
+    ],
+    "coboundary_matrix_F_minus_I": [
+      [
+        -1,
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      [
+        -1,
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0,
+        -1,
+        -1
+      ],
+      [
+        0,
+        -1,
+        -1,
+        -2,
+        0,
+        0
+      ],
+      [
+        -1,
+        3,
+        1,
+        2,
+        -2,
+        -1
+      ],
+      [
+        0,
+        -2,
+        -1,
+        0,
+        1,
+        -1
+      ]
+    ],
+    "norm_matrix": [
+      [
+        1,
+        -2,
+        -1,
+        0,
+        1,
+        1
+      ],
+      [
+        -2,
+        2,
+        -1,
+        1,
+        0,
+        -1
+      ],
+      [
+        0,
+        2,
+        3,
+        -1,
+        -2,
+        -1
+      ],
+      [
+        1,
+        -2,
+        -1,
+        0,
+        1,
+        1
+      ],
+      [
+        -3,
+        4,
+        0,
+        1,
+        -1,
+        -2
+      ],
+      [
+        1,
+        -2,
+        -1,
+        0,
+        1,
+        1
+      ]
+    ],
+    "smith_F_minus_I": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "smith_norm": [
+      1,
+      1
+    ],
+    "rank_coboundary": 4,
+    "rank_norm": 2,
+    "integral_kernel_equals_image": true,
+    "proof": [
+      "N D = 0 gives im(D) subset ker(N).",
+      "The Smith invariants of D are all 1, so im(D) is primitive.",
+      "The Smith invariants of N are all 1, so ker(N) is primitive.",
+      "Both lattices have rank 4; hence the inclusion is equality."
+    ]
+  },
+  "all_moduli": {
+    "claim": "H^1(C3, (Z/m)^6)=0 for every integer m>=1",
+    "reason": "The integral exact sequence splits because its image and kernel are free abelian; tensoring with Z/m preserves exactness."
+  },
+  "torsion": {
+    "summand": "Z/2",
+    "claim": "H^1(C3, (Z/2)/m(Z/2))=0 for every m",
+    "reason": "The reduction is either zero or Z/2, and multiplication by 3 is invertible on Z/2."
+  },
+  "conclusion": "H^1(C3, K_ab/m K_ab)=0 for every integer m>=1.",
+  "checks": {
+    "sigma_cubed_identity": true,
+    "norm_times_coboundary_zero": true,
+    "smith_decompositions_verified": true,
+    "both_lattices_primitive": true,
+    "equal_rank_and_inclusion": true
+  },
+  "scope_limits": [
+    "This excludes detection by finite abelian quotients of K only.",
+    "It does not exclude nonabelian finite quotients or prove H1(C3,K)=1.",
+    "It does not determine singular link components."
+  ],
+  "verifier": "scripts/borromean_stage350_all_finite_abelian_coefficients.py"
+}

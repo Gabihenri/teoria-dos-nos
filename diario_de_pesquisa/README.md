@@ -1,5 +1,6 @@
-- [Etapa 520 — injetividade do subgrupo periférico do trevo — 15/12/2026](etapa-520-injetividade-fronteira-trevo-2026-12-15.md) — demonstração de π₁-injetividade da fronteira por formas normais; CI pendente.
-- [Etapa 519 — meridiano e longitude do nó trevo — 15/12/2026](etapa-519-meridiano-longitude-trevo-2026-12-15.md) — abelianização, longitude candidata e comutação periférica; CI aprovada (run 49609128001).
+- [Etapa 521 — cirurgia de Dehn e inclinação da fibra do trevo — 15/12/2026](etapa-521-cirurgia-dehn-trevo-2026-12-15.md) — cálculo da interseção com a fibra e exemplos de preenchimento; CI pendente.
+- [Etapa 520 — injetividade do subgrupo periférico do trevo — 15/12/2026](etapa-520-injetividade-fronteira-trevo-2026-12-15.md) — π₁-injetividade da fronteira por formas normais; CI ainda não confirmada.
+- [Etapa 519 — meridiano e longitude do nó trevo — 15/12/2026](etapa-519-meridiano-longitude-trevo-2026-12-15.md) — CI aprovada (run 49609128001).
 - [Etapa 518 — fibragem de Seifert do complemento do trevo — 15/12/2026](etapa-518-fibragem-seifert-trevo-2026-12-15.md) — apresentação com fibra regular e característica orbifold −1/6; CI aprovada (run 49608966115).
 - [Etapa 517 — centro do grupo do trevo — 15/12/2026](etapa-517-centro-grupo-trevo-2026-12-15.md) — prova de Z(G)=⟨z⟩ e quociente C₂*C₃; CI aprovada (run 49608467120).
 - [Etapa 516 — transformações de Tietze e grupo do trevo — 15/12/2026](etapa-516-transformacoes-tietze-trevo-2026-12-15.md) — mudança explícita de geradores e equivalência de apresentações; CI aprovada (run 49608194088).

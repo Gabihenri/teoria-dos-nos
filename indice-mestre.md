@@ -10,6 +10,7 @@
 
 ## Seções do repositório
 
+- [Etapa 476 — conjugação até comprimento quatro e corte cíclico](diario_de_pesquisa/etapa-476-conjugacao-comprimento-quatro-2026-12-16.md) — amplia a busca conjunta e verifica exatamente a invariância do colchete.
 - [Etapa 475 — conjugação até comprimento três e corte cíclico](diario_de_pesquisa/etapa-475-conjugacao-comprimento-tres-2026-12-16.md) — amplia a busca conjunta de conjugadores curtos e rotações da palavra.
 - [Etapa 474 — otimização conjunta por conjugação e corte cíclico](diario_de_pesquisa/etapa-474-otimizacao-conjugacao-corte-ciclico-2026-12-16.md) — busca conjunta em conjugadores curtos e rotações, com verificação exata do colchete.
 - [Etapa 473 — busca por conjugação curta de tranças](diario_de_pesquisa/etapa-473-busca-conjugacao-curta-2026-12-16.md) — testa conjugadores de comprimento até dois e compara os custos da DP com igualdade exata do colchete.

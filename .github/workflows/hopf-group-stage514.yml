@@ -22,3 +22,5 @@ jobs:
           python-version: "3.12"
       - name: Verify presentations and witnesses
         run: python scripts/hopf_group_stage514.py
+
+# Re-run after removing the unnecessary third-party dependency.

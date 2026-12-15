@@ -140,4 +140,4 @@ Investigar a passagem de isomorfismos abstratos dos grupos totais para equivalê
 
 ## Homologação
 
-Aguardar CI.
+CI aprovada nas execuções `49619473966` e `49619465881`; job `verify` concluído com `success` em ambas.

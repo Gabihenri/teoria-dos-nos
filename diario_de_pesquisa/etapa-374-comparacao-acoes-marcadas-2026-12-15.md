@@ -63,3 +63,7 @@ Construir uma isomorfia explícita entre a apresentação de fecho de trança do
 - Workflow: `.github/workflows/borromean-stage374.yml`
 
 **Classificação:** obstrução exata à identificação ingênua no grupo livre; comparação no quociente e identificação periférica permanecem em aberto.
+
+## Verificação CI
+
+A execução [49505394712](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49505394712) terminou com `success`. O verificador recompõe a ação original a partir das fórmulas de `sigma(a), sigma(b), sigma(c)` e da marcação inversa de Nielsen da Etapa 329; confirma a igualdade das ações em abelianização e certifica que a identificação direta não produz igualdade nem conjugação interna comum no grupo livre. O teste não decide a comparação no quociente Borromeano.

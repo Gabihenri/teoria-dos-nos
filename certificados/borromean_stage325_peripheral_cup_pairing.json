@@ -1,0 +1,53 @@
+{
+  "stage": 325,
+  "status": "integral_peripheral_cup_pairing_computed",
+  "surface": {
+    "triangles": 24,
+    "edges": 36,
+    "vertices": 12,
+    "orientation_source": "Coherent combinatorial face_sign assignment from Stage 299; global sign is the chosen cusp orientation."
+  },
+  "cohomology_basis": [
+    "u_mu",
+    "u_lambda"
+  ],
+  "homology_basis": [
+    "mu_s",
+    "lambda_s"
+  ],
+  "period_pairing_matrix": [
+    [
+      1,
+      0
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "alexander_whitney_cup_product_matrix": [
+    [
+      0,
+      1
+    ],
+    [
+      -1,
+      0
+    ]
+  ],
+  "checks": {
+    "mu_cocycle_cup_itself_zero": true,
+    "lambda_cocycle_cup_itself_zero": true,
+    "cup_pairing_skew_symmetric": true,
+    "absolute_fundamental_pairing_one": true,
+    "period_matrix_is_identity": true
+  },
+  "interpretation": "The two integral peripheral cocycles form a unimodular symplectic basis of H^1 of the cusp torus. The sign of the cup pairing is relative to the chosen coherent combinatorial cusp orientation.",
+  "limitations": [
+    "The global sign of the cusp orientation has not been tied to a marked ambient orientation in the Meilhan diagram.",
+    "This is a cohomological calculation on the cusp torus, not a based pi1 identification.",
+    "The calculation does not identify the knot-strand cusp with m1, m2, or m3.",
+    "No conclusion about the preferred-longitude orientation in the diagram follows without an oriented marked map."
+  ],
+  "verifier": "scripts/borromean_stage325_peripheral_cup_pairing.py"
+}

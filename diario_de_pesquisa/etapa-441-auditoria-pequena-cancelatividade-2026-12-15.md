@@ -17,4 +17,6 @@ Cada substituição da Etapa 440 continua sendo uma identidade válida no grupo 
 ## Próximo método
 Construir diagramas de van Kampen explícitos para as palavras de diferença, ou obter um sistema de reescrita completo demonstrado para esta apresentação. Não usar a falha do redutor como evidência negativa.
 
-**Status:** aguardando execução do verificador.
+**Status:** verificado — GitHub Actions run [49532693462](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49532693462), job `verify-stage441`, success.
+
+A execução confirmou 60 palavras cíclicas simetrizadas distintas e maior piece de comprimento 5. Logo C'(1/6) falha. O certificado registra exemplos explícitos e a conclusão metodológica.

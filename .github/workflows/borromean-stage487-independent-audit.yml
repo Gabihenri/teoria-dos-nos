@@ -1,0 +1,35 @@
+name: Borromean Stage 487 — independent full audit of Stage 486 shard 0
+
+on:
+  push:
+    branches: [stage486-four-strand-depth-two-pilot]
+    paths:
+      - "scripts/borromean_stage487_independent_stage486_shard0_audit.py"
+      - ".github/workflows/borromean-stage487-independent-audit.yml"
+      - "certificados/borromean_stage470_adversarial_laurent_search.json"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: stage487-independent-stage486-shard0-audit
+  cancel-in-progress: false
+
+jobs:
+  independent-audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run standalone independent verifier
+        run: python scripts/borromean_stage487_independent_stage486_shard0_audit.py
+      - name: Upload independent audit certificate
+        uses: actions/upload-artifact@v4
+        with:
+          name: stage487-independent-stage486-shard0
+          path: certificados/borromean_stage487_auditoria_independente_integral_stage486_shard0.json
+          if-no-files-found: error

@@ -787,4 +787,4 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 
 - [Etapa 438 — palavras periféricas baseadas dos três toros](diario_de_pesquisa/etapa-438-palavras-perifericas-baseadas-tres-toros-2026-12-15.md) — decomposição exata dos ciclos periféricos nas bases de ciclos dos grafos de fronteira e transporte à apresentação comum de 673 geradores de π₁; execução verificada: workflow 49531419957, job verify-stage438 success.
 
-- [Etapa 439 — redução das palavras periféricas à apresentação de Wirtinger](diario_de_pesquisa/etapa-439-reducao-palavras-perifericas-wirtinger-2026-12-15.md) — replay das 670 substituições de Tietze nas seis palavras baseadas e transporte pelas marcações de Nielsen; execução pendente.
+- [Etapa 439 — redução das palavras periféricas à apresentação de Wirtinger](diario_de_pesquisa/etapa-439-reducao-palavras-perifericas-wirtinger-2026-12-15.md) — replay das 670 substituições de Tietze nas seis palavras baseadas e transporte pelas marcações de Nielsen; execução verificada: workflow 49531778200, job verify-stage439 success.

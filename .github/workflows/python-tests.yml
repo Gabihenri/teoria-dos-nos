@@ -76,3 +76,12 @@ jobs:
           python scripts/borromean_semisimplicial_dual_path_homology.py
           python scripts/borromean_semisimplicial_dual_path_integral_homology.py
           python scripts/borromean_semisimplicial_dual_path_filling.py
+
+      - name: Preserve Stage 317 integral filling certificate
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: borromean-stage317-integral-filling
+          path: certificados/borromean_stage317_explicit_filling_chain.json
+          if-no-files-found: warn
+          retention-days: 30

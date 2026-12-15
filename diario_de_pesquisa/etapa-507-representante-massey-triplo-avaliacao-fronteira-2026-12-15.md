@@ -54,3 +54,6 @@ Esse padrão absoluto coincide com a classe clássica de Massey dos Borromeanos,
 Artefato: `borromean-stage507-triple-massey-boundary-evaluation`, ID `16910751168`. SHA-256 do ZIP: `797283d95c321232e01f0cafb789c17d6010de489ad37608eecc782df9a6fb6c`. SHA-256 do JSON: `1e778b0f7c71b39960827ecbde8741af554eb750a1a8b626933a1febf98ebacc`.
 
 Certificado-resumo versionado: `certificados/borromean_stage507_triple_massey_boundary_evaluation.json`.
+
+## Atualização pela Etapa 508
+A ressalva sobre os sinais foi resolvida no modelo semissimplicial orientado: usando a orientação ambiente induzida e a base meridiana de Wirtinger, a avaliação assinada é `(1,0,-1)` na ordem `(m1,m2,m3)`. Ver Etapa 508 e seu certificado. A limitação remanescente é a ausência de uma isotopia ambiente explícita entre a triangulação e um diagrama desenhado separadamente.

@@ -1,5 +1,7 @@
 # Diário de pesquisa
 
+- [Etapa 464 — programação dinâmica por conectividade — 15/12/2026](etapa-464-programacao-dinamica-conectividade-2026-12-15.md) — agregação exata de estados parciais.
+
 - [Etapa 463 — recursão de suavizações para o Jones — 15/12/2026](etapa-463-recursao-skein-jones-2026-12-15.md) — algoritmo recursivo e testes exatos.
 
 - [Etapa 462 — relação de skein do Jones — 15/12/2026](etapa-462-relacao-skein-jones-2026-12-15.md) — dedução algébrica e verificação simbólica.

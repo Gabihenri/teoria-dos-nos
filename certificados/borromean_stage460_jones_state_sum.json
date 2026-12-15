@@ -1,5 +1,47 @@
 {
   "stage": 460,
-  "status": "pending_workflow_execution",
+  "status": "verified_exact_state_sum_and_ci_success",
+  "input_model": "closure of an n-strand braid word [(generator_index, crossing_sign), ...]",
+  "algorithm": "enumerate all 2^m smoothing states; union-find counts connected circles after braid closure",
+  "bracket": "sum_state A^(#I-#E) * delta^(circles(state)-1), delta=-A^2-A^(-2)",
+  "normalization": "(-A^3)^(-writhe) * bracket",
+  "Jones_variable": "q=A^(-4)",
+  "examples": {
+    "unknot": {
+      "braid": "identity on one strand",
+      "bracket": "1",
+      "Jones": "1"
+    },
+    "positive_Hopf": {
+      "braid": "sigma_1^2",
+      "bracket": "-A^4-A^(-4)",
+      "Jones": "-q^(1/2)-q^(5/2)"
+    },
+    "positive_trefoil": {
+      "braid": "sigma_1^3",
+      "bracket": "-A^5-A^(-3)+A^(-7)",
+      "Jones": "q+q^3-q^4"
+    },
+    "mirror_trefoil": {
+      "braid": "sigma_1^(-3)",
+      "Jones": "q^(-1)+q^(-3)-q^(-4)"
+    }
+  },
+  "checks": {
+    "unknot_bracket_one": true,
+    "unknot_jones_one": true,
+    "positive_hopf_bracket": true,
+    "positive_trefoil_bracket": true,
+    "positive_trefoil_jones": true,
+    "mirror_trefoil_jones": true,
+    "mirror_substitution": true
+  },
+  "ci_run": 49540350135,
+  "limitations": [
+    "This implementation accepts closed braid presentations, not arbitrary planar knot diagrams.",
+    "The state sum is exponential in the number of crossings.",
+    "The braid input and crossing signs must describe the intended oriented closure.",
+    "No novelty or classification claim is made."
+  ],
   "verifier": "scripts/borromean_stage460_jones_state_sum.py"
 }

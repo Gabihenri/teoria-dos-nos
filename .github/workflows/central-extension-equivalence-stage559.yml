@@ -1,0 +1,22 @@
+name: Central Extension Equivalence and Total Group Isomorphism Stage 559
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/central_extension_equivalence_stage559.py"
+      - ".github/workflows/central-extension-equivalence-stage559.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify extension-equivalence orbit distinctions
+        run: python scripts/central_extension_equivalence_stage559.py

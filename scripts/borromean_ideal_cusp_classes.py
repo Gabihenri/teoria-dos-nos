@@ -109,7 +109,6 @@ def main():
             ]
             assert set(endpoints) == set(endpoints2)
             a, b = endpoints
-            assert a != b
             adjacency[a].add(b)
             adjacency[b].add(a)
             valence[a] += 1

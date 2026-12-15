@@ -291,6 +291,10 @@ def main():
         pair_passes = {component: 0 for component in (1, 2, 3)}
         all_three_pass = 0
         orientation_patterns = {}
+        orientation_option_counts = {
+            component: {"+1_only": 0, "-1_only": 0, "both": 0}
+            for component in (1, 2, 3)
+        }
         failures = []
         prime_candidate_pass = set()
 
@@ -337,6 +341,9 @@ def main():
                     if accepted_delta:
                         pair_passes[source_component] += 1
                         candidate_orientation[str(source_component)] = accepted_delta
+                        category = ("both" if len(accepted_delta) == 2 else
+                                    "+1_only" if accepted_delta[0] == 1 else "-1_only")
+                        orientation_option_counts[source_component][category] += 1
                     else:
                         all_pairs = False
                         if len(failures) < 100:
@@ -358,6 +365,10 @@ def main():
             "degree_3_to_4_projection_rank": len(projected),
             "candidates_tested": tested,
             "peripheral_pairs_passing": pair_passes,
+            "longitude_orientation_option_counts_by_source_component": {
+                str(component): counts
+                for component, counts in orientation_option_counts.items()
+            },
             "candidates_passing_all_three_peripheral_pairs": all_three_pass,
             "candidate_pass_set_size": len(prime_candidate_pass),
             "first_obstruction_witnesses": failures

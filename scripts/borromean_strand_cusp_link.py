@@ -1,21 +1,24 @@
 #!/usr/bin/env python3
-"""Reconstruct the strand-cusp link from Ibarra–Mathews–Purcell Table 2.2.
+"""Audit the strand-cusp link from Ibarra–Mathews–Purcell Table 2.2.
 
-The 24 link triangles are indexed by (tetrahedron, local ideal vertex v=1,2,3).
-Their corners are recorded by global ideal-edge classes. The script verifies
-all 72 directed triangle-side incidences pair reciprocally (36 link edges).
+Important distinction:
+- global ideal 3D edges are unoriented edge classes;
+- vertices of a cusp link are END INCIDENCES of those edges at the chosen ideal
+  vertex class. If a global edge has both endpoints at the strand cusp, its
+  two ends give two link vertices and must not be merged.
 
-It deliberately does not assign the geometric labels r, r', p, x, y from
-Figures 2.1(c) and 2.3(b), nor does it claim to identify peripheral cycles.
+The previous version incorrectly used unoriented global-edge classes as link
+vertices, obtaining 8 instead of 12 and violating the torus Euler equation.
+This version constructs endpoint-incidence classes directly.
 """
 import re
 from collections import Counter, defaultdict
 
 FACES = ("012", "013", "023", "123")
-# Figure 2.3(B) labels each cusp triangle by Δ_i^j. The final row of
-# Table 2.2 repeats Δ^1_4 for tetrahedron 7; Figure 2.3(B) shows Δ^2_4.
-# Thus (2,4)->7 is a cross-figure correction of an apparent typographical
-# duplication, not a literal bijection printed in Table 2.2.
+STRAND_VERTICES = (1, 2, 3)
+
+# Figure 2.3(B) corrects the apparent duplicated label in the last row of
+# Table 2.2: tetrahedron 7 is Δ^2_4, not another Δ^1_4.
 FIGURE_LABEL_TO_TETRAHEDRON = {
     (1, 1): 0, (1, 2): 1, (1, 3): 2, (1, 4): 3,
     (2, 1): 4, (2, 2): 5, (2, 3): 6, (2, 4): 7,
@@ -33,33 +36,25 @@ ROWS = (
     ("6(032)", "4(012)", "6(013)", "3(132)"),
 )
 
+
 def parse(entry):
     match = re.fullmatch(r"(\d+)\(([0-3]{3})\)", entry)
     if not match:
         raise ValueError(entry)
     return int(match.group(1)), match.group(2)
 
+
 def full_map(face, image):
+    source = set(map(int, face))
+    target = set(map(int, image))
     result = {int(a): int(b) for a, b in zip(face, image)}
-    result[next(v for v in range(4) if str(v) not in face)] = \
-        next(v for v in range(4) if str(v) not in image)
+    result[next(v for v in range(4) if v not in source)] = \
+        next(v for v in range(4) if v not in target)
     return result
 
-def main():
-    entries, maps = {}, {}
-    for tetrahedron, row in enumerate(ROWS):
-        for face, entry in zip(FACES, row):
-            entries[(tetrahedron, face)] = parse(entry)
-            maps[(tetrahedron, face)] = full_map(
-                face, entries[(tetrahedron, face)][1]
-            )
 
-    parent = {
-        (t, a, b): (t, a, b)
-        for t in range(8)
-        for a in range(4)
-        for b in range(a + 1, 4)
-    }
+def make_union_find(items):
+    parent = {item: item for item in items}
 
     def find(item):
         while parent[item] != item:
@@ -72,44 +67,97 @@ def main():
         if left != right:
             parent[right] = left
 
+    return parent, find, union
+
+
+def grouped_classes(items, find):
+    groups = defaultdict(list)
+    for item in items:
+        groups[find(item)].append(item)
+    ordered = sorted(groups.values(), key=lambda group: min(group))
+    item_to_class = {
+        item: class_id
+        for class_id, group in enumerate(ordered)
+        for item in group
+    }
+    return ordered, item_to_class
+
+
+def main():
+    entries, maps = {}, {}
+    for tetrahedron, row in enumerate(ROWS):
+        for face, entry in zip(FACES, row):
+            entries[(tetrahedron, face)] = parse(entry)
+            maps[(tetrahedron, face)] = full_map(
+                face, entries[(tetrahedron, face)][1]
+            )
+
+    # First reconstruct unoriented global 3D edge classes. These are not
+    # automatically vertices of a cusp link: endpoint incidences matter.
+    local_edges = [
+        (t, a, b)
+        for t in range(8)
+        for a in range(4)
+        for b in range(a + 1, 4)
+    ]
+    _, edge_find, edge_union = make_union_find(local_edges)
     for (t, face), (u, _) in entries.items():
         mapping = maps[(t, face)]
         for a in range(4):
             for b in range(a + 1, 4):
                 if str(a) in face and str(b) in face:
                     image_edge = tuple(sorted((mapping[a], mapping[b])))
-                    union((t, a, b), (u, *image_edge))
+                    edge_union((t, a, b), (u, *image_edge))
+    ideal_edge_classes, _ = grouped_classes(local_edges, edge_find)
+    assert len(ideal_edge_classes) == 8
 
-    classes = defaultdict(list)
-    for edge in parent:
-        classes[find(edge)].append(edge)
+    # A cusp-link vertex is an endpoint incidence (t,v,w), where v is the
+    # local ideal vertex on the strand cusp and w is the other endpoint.
+    corners = [
+        (t, v, w)
+        for t in range(8)
+        for v in STRAND_VERTICES
+        for w in range(4)
+        if w != v
+    ]
+    _, corner_find, corner_union = make_union_find(corners)
+    for (t, face), (u, _) in entries.items():
+        mapping = maps[(t, face)]
+        for v in STRAND_VERTICES:
+            for w in range(4):
+                if v != w and str(v) in face and str(w) in face:
+                    v_image, w_image = mapping[v], mapping[w]
+                    assert v_image in STRAND_VERTICES
+                    corner_union((t, v, w), (u, v_image, w_image))
 
-    edge_class = {}
-    ordered_classes = sorted(classes.values(), key=lambda group: min(group))
-    for class_id, members in enumerate(ordered_classes):
-        for edge in members:
-            edge_class[edge] = class_id
+    link_vertex_classes, corner_class = grouped_classes(corners, corner_find)
+    assert len(corners) == 72
+    assert len(link_vertex_classes) == 12
 
-    triangles = {}
-    for t in range(8):
-        for v in (1, 2, 3):
-            triangles[(t, v)] = {
-                w: edge_class[(t, *sorted((v, w)))]
-                for w in range(4) if w != v
-            }
-
+    # Every pair (tetrahedron, strand-cusp vertex) gives one link triangle.
+    triangles = {
+        (t, v): {
+            w: corner_class[(t, v, w)]
+            for w in range(4) if w != v
+        }
+        for t in range(8)
+        for v in STRAND_VERTICES
+    }
     assert len(triangles) == 24
-    assert len(ordered_classes) == 8
+    assert all(len(set(corners.values())) == 3 for corners in triangles.values())
 
+    # Each side of a link triangle is paired by the face opposite w in the
+    # original tetrahedron. Verify reciprocity and count side orbits.
     side_pairings = {}
-    for (t, v), _corners in triangles.items():
-        for w in _corners:
+    for (t, v), _ in triangles.items():
+        for w in range(4):
+            if w == v:
+                continue
             face = "".join(str(x) for x in range(4) if x != w)
             u, _image = entries[(t, face)]
             mapping = maps[(t, face)]
-            v_image = mapping[v]
-            w_image = mapping[w]
-            assert v_image in (1, 2, 3)
+            v_image, w_image = mapping[v], mapping[w]
+            assert v_image in STRAND_VERTICES
             side_pairings[(t, v, w)] = (u, v_image, w_image)
 
     for (t, v, w), (u, v_image, w_image) in side_pairings.items():
@@ -123,34 +171,57 @@ def main():
         assert reverse_map[w_image] == w
 
     assert len(side_pairings) == 72
+    side_orbits = set()
+    side_endpoints = {}
+    for side, paired_side in side_pairings.items():
+        orbit = tuple(sorted((side, paired_side)))
+        side_orbits.add(orbit)
+        t, v, w = side
+        endpoints = sorted(
+            corner_class[(t, v, z)]
+            for z in range(4) if z not in (v, w)
+        )
+        side_endpoints[orbit] = endpoints
 
-    link_edges = Counter()
-    for corners in triangles.values():
-        values = list(corners.values())
-        for i in range(3):
-            edge = tuple(sorted((values[(i + 1) % 3], values[(i + 2) % 3])))
-            link_edges[edge] += 1
-    # Each quotient link edge occurs as two triangle-side incidences.
-    assert all(multiplicity % 2 == 0 for multiplicity in link_edges.values())
-    vertex_valence = Counter()
-    for (left, right), multiplicity in link_edges.items():
-        edge_multiplicity = multiplicity // 2
-        vertex_valence[left] += edge_multiplicity
-        vertex_valence[right] += edge_multiplicity
-    assert vertex_valence == Counter({0: 6, 1: 6, 2: 16, 3: 8, 4: 16, 5: 8, 6: 6, 7: 6})
-    valence_profile = sorted(vertex_valence.values())
-    assert valence_profile == [6, 6, 6, 6, 8, 8, 16, 16]
+    assert len(side_orbits) == 36
 
-    print("Strand-cusp link triangles: 24 — PASS")
-    print("Ideal edge classes: 8 — PASS")
-    print("Directed triangle sides: 72; paired link edges: 36")
-    print("All side pairings reciprocal: PASS")
-    print("Link-vertex graph degrees by edge class:", dict(sorted(vertex_valence.items())))
-    print("Link-vertex degree profile:", valence_profile, "— PASS")
-    print("Triangle table (t,v): opposite local vertex -> ideal edge class")
+    # Link 1-skeleton is a multigraph: distinct edges may have the same pair
+    # of endpoint classes, so count edge orbits, not unique endpoint pairs.
+    valence = Counter()
+    adjacency = defaultdict(set)
+    for a, b in side_endpoints.values():
+        valence[a] += 1
+        valence[b] += 1
+        adjacency[a].add(b)
+        adjacency[b].add(a)
+
+    assert sorted(valence.values()) == [4, 4, 4, 4, 6, 6, 6, 6, 8, 8, 8, 8]
+    seen, stack = set(), [0]
+    while stack:
+        vertex = stack.pop()
+        if vertex not in seen:
+            seen.add(vertex)
+            stack.extend(adjacency[vertex] - seen)
+    assert len(seen) == 12
+
+    euler_characteristic = len(link_vertex_classes) - len(side_orbits) + len(triangles)
+    assert euler_characteristic == 0
+
+    print("Unoriented global ideal 3D edges:", len(ideal_edge_classes))
+    print("Strand-cusp endpoint-incidence classes:", len(link_vertex_classes))
+    print("Link triangles:", len(triangles))
+    print("Link edge orbits:", len(side_orbits))
+    print("All 72 triangle-side incidences paired reciprocally: PASS")
+    print("Link 1-skeleton connected: PASS")
+    print("Vertex valences:", sorted(valence.values()))
+    print("Euler characteristic:", euler_characteristic, "— PASS (torus-compatible)")
+    print("Endpoint-incidence classes (local occurrences):")
+    for class_id, group in enumerate(link_vertex_classes):
+        print(class_id, sorted(group))
+    print("Triangle corner classes (t,v):")
     for key in sorted(triangles):
         print(key, triangles[key])
-    print("Geometric labels r,r',p,x,y and peripheral cycles: NOT IDENTIFIED")
+
 
 if __name__ == "__main__":
     main()

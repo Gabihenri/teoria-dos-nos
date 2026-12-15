@@ -1,4 +1,4 @@
-- [Etapa 542 — matriz integral da reflexão no cokernel — 15/12/2026](etapa-542-reflexao-cokernel-extensoes-2026-12-15.md) — ação explícita da reflexão, incluindo componente livre e torsional; CI pendente.
+- [Etapa 542 — matriz integral da reflexão no cokernel — 15/12/2026](etapa-542-reflexao-cokernel-extensoes-2026-12-15.md) — ação explícita da reflexão, incluindo componente livre e torsional; CI aprovada.
 - [Etapa 541 — ação dos automorfismos nas classes de extensão — 15/12/2026](etapa-541-acao-automorfismos-cohomologia-2026-12-15.md) — controla a ação de sinal nas restrições; registra lacunas na ação integral e nos grupos totais; CI aprovada.
 - [Etapa 540 — restrição da cohomologia aos subgrupos cônicos — 15/12/2026](etapa-540-restricao-cohomologia-triangular-2026-12-15.md) — sequência exata de restrição e vetor local da extensão de cirurgia; CI aprovada.
 - [Etapa 539 — cohomologia do grupo triangular — 15/12/2026](etapa-539-cohomologia-grupo-triangular-2026-12-15.md) — (H^2(\Gamma;\mathbb Z)=\mathbb Z\oplus\mathbb Z_{\gcd(6,\Delta)}); cálculo da restrição local pendente; CI aprovada.

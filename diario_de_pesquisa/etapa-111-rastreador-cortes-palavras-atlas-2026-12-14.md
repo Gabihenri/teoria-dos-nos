@@ -112,3 +112,14 @@ Resultado: largura final \(2\), corte final \((C_{0b}:1,C_{2b}:1)\). Os três cu
 - kht++, mesmo commit, \`sources/headers/Tangles.h\`, definição de \`Cut\` e \`Slice\`.
 - kht++, mesmo commit, \`sources/modules/Tangles.cpp\`, construtor \`Tangle\` e atualização de \`cuts\`.
 - Atlas kht++ KWZ21a, entradas \(T_{4_1}\) e \(T_b\).
+
+
+## Errata — Etapa 112 (14/12/2026)
+
+A tabela intermediária publicada nesta etapa continha estados incorretos para \(T_b\) após algumas transposições. A execução foi refeita diretamente segundo o construtor \`Tangle\` de kht++ (\`Tangles.cpp\`), com rótulos transportados junto às orientações.
+
+Os resultados corretos dos cups são:
+- \(T_{4_1}\): \(u_1\) remove \((T_0:1,R_{0b}:0)\); \(u_0\) remove \((R_{0a}:1,T_1:0)\). Estado final: \((L_{1a}:0,L_{1b}:1)\).
+- \(T_b\): \(u_1\) remove \((L_{0a}:0,T_0:1)\); \(u_4\) remove \((R_{1b}:0,T_1:1)\); \(u_2\) remove \((L_{2a}:0,R_{1a}:1)\). Estado final: \((L_{0b}:1,L_{2b}:1)\).
+
+Todos os cups são compatíveis (orientações distintas). A tabela passo a passo anterior de \(T_b\) deve ser considerada substituída pelo rastreamento corrigido da Etapa 112. A conclusão sobre largura final 2 permanece correta. Os rótulos continuam sendo fios da apresentação de Morse, não punctures da Conway sphere.

@@ -80,4 +80,4 @@ Etapa 563: construir um sistema combinatório de diagramas baseado em meias-ares
 
 ## Homologação
 
-Pendente da CI da Etapa 562.
+CI aprovada: execução `49627533998`, job `verify` concluído com `success`. A auditoria independente confirmou as duas convenções de conjugação do kink, o controle negativo com arcos distintos, as duas ordens de composição de RII e a relação de Artin de RIII. O verificador corrigido da Etapa 511 também concluiu com sucesso na mesma execução.

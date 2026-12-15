@@ -117,15 +117,14 @@
       ]
     ],
     "determinant_mod2": 1,
-    "H1_C3_V4": "ker(N)/im(1-sigma)=0",
+    "H1_C3_V4": "ker(N2)/im(1-sigma)=0",
     "verified": true
   },
   "nonabelian_reduction": {
     "statement": "Every nonabelian cocycle class in H^1(C3,G) has a representative in K=ker(G -> V4), where G -> V4 is the restriction of the certified equivariant A4 quotient.",
     "reason": [
-      "The abelianization cocycle can be killed by a twisted conjugation, so a representative may be chosen in [G,G].",
-      "The quotient G -> V4 is abelian and therefore factors through G_ab; every element of [G,G] maps to the identity.",
-      "Hence the same representative already lies in K=ker(G -> V4)."
+      "The abelianization cocycle can first be killed by a twisted conjugation, so a representative may be chosen in [G,G].",
+      "The map G -> V4 factors through the abelianization, so a representative in [G,G] already maps to the identity in V4."
     ],
     "index_of_K_in_G": 4,
     "K_is_sigma_invariant": true,

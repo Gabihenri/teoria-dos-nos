@@ -1,0 +1,29 @@
+name: Borromean Stage 438 Based Peripheral Words
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage438_based_peripheral_words_all_tori.py"
+      - "scripts/borromean_stage431_integral_boundary_h1_maps.py"
+      - "scripts/borromean_semisimplicial_core.py"
+      - "scripts/borromean_strand_cusp_edge_orbits.py"
+      - "certificados/borromean_stage434_integral_peripheral_bases.json"
+      - "certificados/borromean_stage435_oriented_boundary_fundamental_cycles.json"
+      - "certificados/borromean_stage437_ambient_induced_boundary_orientations.json"
+      - ".github/workflows/borromean-stage438.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify-stage438:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install exact algebra dependency
+        run: python -m pip install sympy
+      - name: Verify based peripheral words
+        run: python scripts/borromean_stage438_based_peripheral_words_all_tori.py

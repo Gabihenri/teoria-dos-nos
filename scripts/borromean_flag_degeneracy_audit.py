@@ -17,7 +17,7 @@ ROWS = (
 )
 
 def parse(entry):
-    m = re.fullmatch(r"(\\d+)\\(([0-3]{3})\\)", entry)
+    m = re.fullmatch(r"(\d+)\(([0-3]{3})\)", entry)
     if not m or len(set(m.group(2))) != 3:
         raise ValueError(f"invalid pairing: {entry}")
     return int(m.group(1)), m.group(2)

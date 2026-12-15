@@ -1,0 +1,49 @@
+{
+  "stage": 315,
+  "date": "2026-12-15",
+  "status": "global_cocycle_evaluation_completed",
+  "input_certificate": "certificados/borromean_global_extension_solution.json",
+  "method": "Reconstruct the integral global 1-cocycle U, independently verify delta U=0 on all 1,248 quotient 2-simplices, build the two barycentric path chains and evaluate U on their closed difference.",
+  "paths": {
+    "direct": {
+      "tetrahedra": [
+        0,
+        3
+      ],
+      "barycentric_edges": 3,
+      "cocycle_evaluation": 1
+    },
+    "alternate": {
+      "tetrahedra": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "barycentric_edges": 7,
+      "cocycle_evaluation": 1
+    }
+  },
+  "difference_loop": {
+    "convention": "direct path minus alternate path as an integral 1-chain",
+    "is_closed": true,
+    "cocycle_evaluation": 0
+  },
+  "checks": {
+    "global_edge_values_reconstructed": 800,
+    "cocycle_equations_checked": 1248,
+    "all_cocycle_residuals_zero": true,
+    "same_path_boundary": true,
+    "difference_chain_boundary_zero": true
+  },
+  "conclusion": "HOMOLOGY_TEST_INCONCLUSIVE",
+  "interpretation": "The chosen global cohomology class takes the same value 1 on both access paths. Its evaluation on their difference loop is zero. This rules out detection by this particular class, but does not prove the loop null-homologous or null-homotopic.",
+  "limitations": [
+    "A zero pairing with one cocycle does not establish triviality in H1.",
+    "No complete basis of H1 was evaluated against the difference cycle.",
+    "No nonabelian reduction using all 1,248 relators was performed.",
+    "No marked identification with a Wirtinger meridian was made."
+  ],
+  "verifier": "scripts/borromean_semisimplicial_dual_path_homology.py",
+  "workflow_run": "https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49479285412"
+}

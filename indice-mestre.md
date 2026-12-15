@@ -953,3 +953,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 
 
 - [Etapa 572 — extensão homológica periférica das três correções](diario_de_pesquisa/etapa-572-extensao-homologica-periferica-2026-12-15.md) — as três ações assinadas admitem extensão formal A=diag(F,F) que preserva a forma de interseção dos toros; nenhuma obstrução homológica periférica detectada. Resultado necessário, não um levantamento em pi1; CI corrigida aprovada (run 49632657520).
+
+- [Etapa 573 — auditoria das somas de expoentes das palavras periféricas baseadas](diario_de_pesquisa/etapa-573-auditoria-expoentes-palavras-perifericas-2026-12-15.md) — palavras concretas das três fronteiras conferidas contra a marcação m2/m1/m3; 3 ações assinadas × 3 pares (9 testes) preservam as linhas meridianas e as classes longitudinais nulas em H1; não estabelece transporte não abeliano; CI aprovada (run 49633082088).

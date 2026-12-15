@@ -36,4 +36,4 @@ Essas condições são compatíveis com os anéis de Borromeu, mas não bastam i
 
 A Stage 496 homologa a recuperação dos arquivos e a leitura conservadora dos resultados, mas não promove a pesquisa de largura da DP como resultado sobre Borromeu. A candidata de três fios fica como testemunha a identificar na próxima etapa. A trilha Stage 487–494 permanece experimental até que seus objetos e conclusões sejam incorporados seletivamente, com proveniência e escopo explícitos.
 
-Nenhuma alegação de originalidade ou prioridade é feita. A bibliografia continua preliminar. O estudo permanece em andamento.
+Nenhuma alegação de originalidade ou prioridade é feita. A bibliografia continua preliminar. O verificador e a comparação exata com o certificado versionado foram aprovados pela CI da branch `main` (run 49594386799). O estudo permanece em andamento.

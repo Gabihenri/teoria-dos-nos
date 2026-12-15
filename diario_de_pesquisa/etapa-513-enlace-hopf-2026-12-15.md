@@ -69,3 +69,7 @@ Referências preliminares, com edição/paginação a conferir antes de citaçõ
 ## Homologação
 
 Aguardar CI; a etapa só será marcada como homologada após execução aprovada.
+
+## Auditoria da primeira execução
+
+A primeira execução da CI (`49606672377`) falhou na asserção estrutural da matriz simbólica: SymPy não reduziu automaticamente a expressão de (d_1d_2) à forma canônica zero. A inspeção do log localizou a falha exclusivamente nessa comparação; a expressão matemática é identicamente nula. O verificador foi corrigido para comparar a expansão exata do elemento da matriz. A reexecução da CI após essa correção ainda precisa ser confirmada; portanto, esta etapa permanece **não homologada** até que o novo job conclua com sucesso.

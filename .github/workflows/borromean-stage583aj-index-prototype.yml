@@ -1,0 +1,31 @@
+name: Borromean Stage 583-AJ Exact Prefix-Suffix Index Prototype
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage583aj_index_prototype.cpp"
+      - "scripts/borromean_stage583aj_finalize.py"
+      - ".github/workflows/borromean-stage583aj-index-prototype.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Compile exact index prototype
+        run: g++ -O3 -std=c++17 -Wall -Wextra -pedantic scripts/borromean_stage583aj_index_prototype.cpp -o /tmp/stage583aj
+      - name: Compare indexed candidates with brute force
+        run: /tmp/stage583aj < stage583ae_targets.txt > stage583aj_index_validation.txt
+      - name: Validate exact set equality
+        run: python scripts/borromean_stage583aj_finalize.py
+      - name: Upload Stage 583-AJ certificate
+        uses: actions/upload-artifact@v4
+        with:
+          name: borromean-stage583aj-index-validation
+          path: certificados/borromean_stage583aj_index_validation.json
+          if-no-files-found: error

@@ -30,7 +30,7 @@ Não bastava verificar somente os 14 relatores residuais. O script `scripts/borr
 
 ## Resultado verificado
 
-A execução GitHub Actions [49480966842](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49480966842) terminou com sucesso e registrou:
+As execuções GitHub Actions [49480966842](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49480966842) e a repetição com checagem independente da palavra [49481109110](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49481109110) terminaram com sucesso e registraram:
 
 - 673 imagens de geradores reconstruídas;
 - 1.248 relatores originais avaliados;

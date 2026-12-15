@@ -16,9 +16,9 @@ A apresentação, em forma de relações de conjugação, é:
 n_1&=m_3m_1m_3^{-1},&
 n_2&=m_1m_2m_1^{-1},&
 n_3&=m_2m_3m_2^{-1},\\
-m_2&=n_1n_2n_1^{-1},&
-m_3&=n_2n_3n_2^{-1},&
-m_1&=n_3n_1n_3^{-1}.
+m_2&=n_1^{-1}n_2n_1,&
+m_3&=n_2^{-1}n_3n_2,&
+m_1&=n_3^{-1}n_1n_3.
 \end{aligned}
 \]
 
@@ -119,3 +119,8 @@ Bibliografia preliminar e não exaustiva.
 ## 9. Próxima etapa
 
 Etapa 186 — auditar a apresentação de Wirtinger completa por eliminação de geradores: verificar as seis relações, reduzir a apresentação aos três meridianos principais e conferir a compatibilidade das palavras de longitude com as relações restantes, sem confundir a apresentação do grupo com o sistema periférico.
+
+
+## Errata — relações de Wirtinger
+
+A apresentação exibida no corpo desta etapa foi corrigida após conferência da imagem original do Exemplo 3.6 de Meilhan. As relações corretas são \(m_2=n_1^{-1}n_2n_1\), \(m_3=n_2^{-1}n_3n_2\) e \(m_1=n_3^{-1}n_1n_3\). As três palavras de longitude obtidas por permutação cíclica e a longitude \(\lambda_3=m_2^{-1}n_2\) permanecem inalteradas. Ver Etapa 186 para a eliminação correta e os relatores reduzidos.

@@ -298,3 +298,6 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 
 
 - [Etapa 185 — As três longitudes explícitas dos borromeanos](diario_de_pesquisa/etapa-185-tres-longitudes-explicitas-borromeanos-2026-12-14.md) — extrai as três palavras por permutação cíclica explicitamente indicada no Exemplo 3.6 de Meilhan e verifica suas expansões de Magnus.
+
+
+- [Etapa 186 — Auditoria e eliminação das relações de Wirtinger](diario_de_pesquisa/etapa-186-auditoria-eliminacao-wirtinger-borromeanos-2026-12-14.md) — corrige a orientação das conjugações, elimina os geradores auxiliares por Tietze e registra os três relatores reduzidos.

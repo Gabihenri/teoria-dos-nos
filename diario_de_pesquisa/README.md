@@ -346,3 +346,6 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 
 
 - [Etapa 185 — As três longitudes explícitas dos borromeanos — 14/12/2026](etapa-185-tres-longitudes-explicitas-borromeanos-2026-12-14.md) — registra as três palavras no mesmo sistema diagramático e as verificações algébricas exatas.
+
+
+- [Etapa 186 — Auditoria e eliminação das relações de Wirtinger — 14/12/2026](etapa-186-auditoria-eliminacao-wirtinger-borromeanos-2026-12-14.md) — registra a correção da apresentação de Wirtinger e a eliminação exata dos meridianos auxiliares.

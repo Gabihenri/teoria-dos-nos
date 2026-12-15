@@ -14,9 +14,9 @@ Uma apresentação de Wirtinger compatível com esses rótulos é:
 n_1&=m_3m_1m_3^{-1},&
 n_2&=m_1m_2m_1^{-1},&
 n_3&=m_2m_3m_2^{-1},\\
-m_2&=n_1n_2n_1^{-1},&
-m_3&=n_2n_3n_2^{-1},&
-m_1&=n_3n_1n_3^{-1}.
+m_2&=n_1^{-1}n_2n_1,&
+m_3&=n_2^{-1}n_3n_2,&
+m_1&=n_3^{-1}n_1n_3.
 \end{aligned}
 \]
 Cada relação é uma relação de conjugação no cruzamento correspondente. A apresentação e o esquema de rótulos dependem da escolha de diagrama e orientação; não devem ser transplantados para outro desenho sem relabelar os arcos e conferir os sinais.
@@ -106,3 +106,12 @@ Bibliografia preliminar e não exaustiva.
 ## 9. Próxima etapa
 
 Etapa 180 — Verificação computacional e simbólica da expansão de Magnus e das relações de Wirtinger dos borromeanos, com truncamento por grau e testes de consistência para convenções de comutador, inversão de orientação e permutação dos índices.
+
+
+## Errata — convenção das relações de Wirtinger (Etapa 186)
+
+Na transcrição inicial desta etapa, as três relações da segunda linha foram escritas com a conjugação invertida. A leitura direta do Exemplo 3.6 de Meilhan (PDF, p. 4) confirma a forma correta:
+\[
+ m_2=n_1^{-1}n_2n_1,\quad m_3=n_2^{-1}n_3n_2,\quad m_1=n_3^{-1}n_1n_3.
+\]
+A longitude \(\lambda_3=m_2^{-1}n_2\) e sua palavra após substituir \(n_2\) permanecem corretas. Consulte a Etapa 186 para a eliminação completa dos geradores auxiliares e os relatores reduzidos.

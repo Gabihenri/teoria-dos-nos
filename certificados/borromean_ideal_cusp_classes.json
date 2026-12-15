@@ -1,0 +1,55 @@
+{
+  "status": "three_ideal_cusp_classes_audited",
+  "ideal_cusp_count": 3,
+  "cusp_classes": [
+    {
+      "cusp_id": 1,
+      "triangles": 4,
+      "link_cell_counts": {
+        "vertices": 2,
+        "edges": 6,
+        "faces": 4
+      },
+      "euler_characteristic": 0,
+      "degenerate_2_cell_boundaries": 4,
+      "connected": true,
+      "geometric_type": "crossing_circle_cusp"
+    },
+    {
+      "cusp_id": 2,
+      "triangles": 24,
+      "link_cell_counts": {
+        "vertices": 12,
+        "edges": 36,
+        "faces": 24
+      },
+      "euler_characteristic": 0,
+      "degenerate_2_cell_boundaries": 0,
+      "connected": true,
+      "geometric_type": "knot_strand_cusp"
+    },
+    {
+      "cusp_id": 3,
+      "triangles": 4,
+      "link_cell_counts": {
+        "vertices": 2,
+        "edges": 6,
+        "faces": 4
+      },
+      "euler_characteristic": 0,
+      "degenerate_2_cell_boundaries": 4,
+      "connected": true,
+      "geometric_type": "crossing_circle_cusp"
+    }
+  ],
+  "selected_peripheral_cusp_id": 2,
+  "mu_lambda_same_cusp": true,
+  "mu_lambda_cusp_is_24_triangle_knot_strand_class": true,
+  "wirtinger_component_index": "NOT_CERTIFIED",
+  "source_scripts": [
+    "scripts/borromean_ideal_cusp_classes.py",
+    "scripts/borromean_mark_cusp_components.py"
+  ],
+  "documentary_reference": "Ibarra–Mathews–Purcell, On Geometric Triangulations of Double Twist Knots, §2.1, Table 2.2, Figure 2.3; the 24-triangle cusp is the knot-strand cusp.",
+  "workflow_run": "https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49469418370"
+}

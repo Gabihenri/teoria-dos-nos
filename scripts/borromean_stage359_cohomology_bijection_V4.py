@@ -34,7 +34,7 @@ def main():
     vectors = [(0, 0), (1, 0), (0, 1), (1, 1)]
     q_orbit = [q((1, 0)), q(q((1, 0))), q(q(q((1, 0))))]
     assert q_orbit == [(0, 1), (1, 1), (1, 0)]
-    assert q(q(q(v))) == v for v in vectors
+    assert all(q(q(q(v))) == v for v in vectors)
 
     norms = {str(v): norm(v) for v in vectors}
     coboundaries = {str(v): coboundary(v) for v in vectors}

@@ -59,11 +59,11 @@ def main():
 
     mu_source = [
         (name, int(sign))
-        for name, sign in peripheral["peripheral_cycles"]["mu_strand"]["freely_reduced_word"]
+        for name, sign in peripheral["peripheral_cycles"]["mu_strand"].get("freely_reduced_word", peripheral["peripheral_cycles"]["mu_strand"]["word"])
     ]
     lambda_source = [
         (name, int(sign))
-        for name, sign in peripheral["peripheral_cycles"]["lambda_strand"]["freely_reduced_word"]
+        for name, sign in peripheral["peripheral_cycles"]["lambda_strand"].get("freely_reduced_word", peripheral["peripheral_cycles"]["lambda_strand"]["word"])
     ]
     mu = substitute_word(mu_source, substitutions)
     lam = substitute_word(lambda_source, substitutions)

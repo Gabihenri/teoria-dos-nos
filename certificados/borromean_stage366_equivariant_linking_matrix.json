@@ -1,0 +1,106 @@
+{
+  "stage": 366,
+  "status": "equivariant_four_component_linking_matrix_certified",
+  "component_order": [
+    "L1",
+    "L2",
+    "L3",
+    "A"
+  ],
+  "input_facts": {
+    "pairwise_linking_among_L_components": 0,
+    "axis_linking_vector": [
+      1,
+      1,
+      1
+    ],
+    "orientation_convention": "compatible orientations from Stage 363"
+  },
+  "linking_matrix": [
+    [
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      0
+    ]
+  ],
+  "linear_algebra": {
+    "rank": 2,
+    "characteristic_polynomial": "x**2*(x**2 - 3)",
+    "eigenvalues_with_multiplicity": {
+      "sqrt(3)": 1,
+      "-sqrt(3)": 1,
+      "0": 2
+    },
+    "signature": 0,
+    "nullity": 2
+  },
+  "deck_action": {
+    "permutation_matrix": [
+      [
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ],
+    "order": 3,
+    "preserves_linking_matrix": true
+  },
+  "downstairs_consistency": {
+    "absolute_linking_number": 3,
+    "covering_degree": 3,
+    "axis_links_each_lift_once": true,
+    "compatible_with_stage363": true,
+    "compatible_with_stage365_longitude_class": true
+  },
+  "what_is_not_determined": [
+    "The linking matrix does not determine the isotopy type of a four-component link.",
+    "It does not determine the nonabelian group or peripheral system.",
+    "It does not determine higher Milnor invariants involving A.",
+    "It does not determine the complete two-component quotient link."
+  ],
+  "conclusion": {
+    "integral_linking_matrix_fixed": true,
+    "deck_equivariant": true,
+    "signature_zero": true,
+    "quotient_link_type_computed": false
+  },
+  "verifier": "scripts/borromean_stage366_equivariant_linking_matrix.py"
+}

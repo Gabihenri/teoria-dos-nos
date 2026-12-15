@@ -54,7 +54,9 @@ def conjugate(c,w):
 def main():
     base=json.loads((CERT/"borromean_stage329_explicit_wirtinger_isomorphism.json").read_text())
     stage581=json.loads((CERT/"borromean_stage581_s4_finite_quotient_obstruction.json").read_text())
-    stage582_full=json.loads((ROOT/"stage582_artifact/borromean_stage582_s4_conjugated_candidate_filter_full.json").read_text())
+    archived_paths=list((ROOT/"stage582_artifact").rglob("borromean_stage582_s4_conjugated_candidate_filter_full.json"))
+    assert len(archived_paths)==1, f"Expected exactly one archived Stage 582 full output, found {len(archived_paths)}"
+    stage582_full=json.loads(archived_paths[0].read_text())
     rels=[parse(base["target_presentation"]["relators"][f"R{i}"]) for i in (1,2,3)]
     conjugators=words_ball(2)
     assert len(conjugators)==37

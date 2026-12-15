@@ -1,0 +1,27 @@
+{
+  "stage": 292,
+  "date": "2026-12-15",
+  "subject": "Derivação local da relação entre orientação, rotação cíclica e conjugação de Wirtinger",
+  "conventions": {
+    "plane_orientation": "+1 counterclockwise; -1 reversed",
+    "tangents": "t_O=(s_O,0), t_U=(0,s_U), with s_O,s_U in {+1,-1}",
+    "meridians": "positive meridians fixed by right-hand convention relative to oriented projection normal",
+    "under_traversal": "u_in to u_out",
+    "wirtinger": "epsilon=+1 means u_out=o*u_in*o^-1; epsilon=-1 means u_out=o^-1*u_in*o"
+  },
+  "derived_formula": "epsilon = plane_orientation * sign(det(t_O,t_U))",
+  "rotation_rule": "Starting at U_in and reading with the chosen plane orientation, the order is (U_in,O_out,U_out,O_in) iff epsilon=+1; otherwise (U_in,O_in,U_out,O_out).",
+  "checks": {
+    "orientation_cases": 8,
+    "single_reversal_flips_epsilon_and_rotation": true,
+    "double_strand_reversal_preserves_epsilon_and_rotation": true
+  },
+  "limits": [
+    "Formula is conditional on the explicitly stated Wirtinger/meridian convention; the positive-meridian footnote alone does not encode all local tangent data.",
+    "The algebraic conjugation exponent is not writhe. A writhe sign additionally requires a fixed crossing-sign convention and a fully specified 3D projection convention.",
+    "The six crossings in Meilhan's raster figure have not been independently digitized to extract all tangent directions and determinant signs.",
+    "This stage does not identify the knot-strand cusp with any particular m_i."
+  ],
+  "script": "scripts/borromean_local_wirtinger_rotation.py",
+  "ci_workflow": ".github/workflows/python-tests.yml"
+}

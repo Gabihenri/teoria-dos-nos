@@ -6,7 +6,6 @@ is abelian by its commutator presentation. The torus cellular complex
 checks the complement model T^2 x I.
 """
 from itertools import permutations
-from sympy import Matrix
 
 def compose(p, q):
     # permutations as tuples; p after q
@@ -28,10 +27,10 @@ def main():
     # Hopf complement deformation retracts to T^2.
     # One 0-cell, two 1-cells and one 2-cell; abelianized cellular
     # boundaries vanish because the attaching word is [a,b].
-    d1=Matrix([[0,0]])
-    d2=Matrix([[0],[0]])
-    assert d1*d2==Matrix([[0]])
-    assert d1.rank()==0 and d2.rank()==0
+    d1=((0,0),)
+    d2=((0,), (0,))
+    assert d1[0][0]*d2[0][0] + d1[0][1]*d2[1][0] == 0
+    assert all(value == 0 for row in d1+d2 for value in row)
     assert 2-1==1  # Euler characteristic of the 2-torus cell structure.
     # H_1(T2;Z)=Z^2 and pi_1(T2)=<a,b | aba^-1b^-1>.
     relator=(1,2,-1,-2)

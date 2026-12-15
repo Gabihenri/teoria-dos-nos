@@ -91,4 +91,4 @@ Calcular \(H^2(\Gamma(2,3,\Delta);\mathbb Z)\), identificar precisamente a class
 
 ## Homologação
 
-Aguardar CI.
+CI aprovada nas execuções `49615140822`, `49615111871` e `49615108945`; job `verify` concluído com `success` nas três.

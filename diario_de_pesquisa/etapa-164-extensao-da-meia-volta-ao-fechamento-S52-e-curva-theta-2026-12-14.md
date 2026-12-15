@@ -14,7 +14,7 @@ Morimoto–Sakuma–Yokota (1996), §2, Figuras 2.1(b) e 2.4–2.5 e Lema 2.4:
 
 A Figura 2.1(b) representa o tangle \(2/5\). A construção padrão de um nó 2-bridge fecha um tangle racional por um tangle trivial complementar. O fechamento exato depende do chart de fronteira; por isso, não se deve chamar automaticamente a operação de numerator ou denominator closure sem declarar a convenção adotada.
 
-## 3. Extensão equivarianta ao tangle complementar
+## 3. Teste de extensão ao tangle complementar
 
 Escolhemos a apresentação 2-bridge em duas bolas:
 \[
@@ -22,24 +22,19 @@ Escolhemos a apresentação 2-bridge em duas bolas:
 \]
 onde \((B,t)\) é o tangle racional de inclinação \(2/5\) e \((B',t')\) é o tangle trivial complementar, com colagem de fronteira escolhida para produzir \(S(5,2)\).
 
-A meia-volta vertical \(g\) induz uma involução \(\varphi\) na esfera de quatro furos \(\partial B\). O tangle trivial admite um modelo equivarianto para essa mesma involução de fronteira: representar a bola complementar como uma bola de rotação, prolongar \(\varphi\) pela meia-volta correspondente e posicionar os dois arcos triviais simetricamente, disjuntos do eixo fixo. A extensão \(g'\) preserva \(t'\) e seu eixo fixo encontra \(t'\) em nenhum ponto.
-
-Colando \(g\) e \(g'\) pela mesma ação \(\varphi\), obtemos uma involução \(h\) do par fechado \((S^3,K)\). O conjunto fixo é a união do eixo em \(B\) com o eixo em \(B'\), colados nos dois pontos em que o eixo encontra a esfera de decomposição. Logo é um círculo. Como:
+Seja \(\varphi=g|_{\partial B}\) a involução induzida na esfera de quatro furos. Para estender \(g\) ao fechamento, é necessário um tangle trivial complementar \((B',t')\) e uma involução \(g'\) tal que:
 \[
-\operatorname{Fix}(g)\cap t=\{v_1,v_2\},\qquad
-\operatorname{Fix}(g')\cap t'=\varnothing,
+g'|_{\partial B'}=\varphi\quad\text{(via a colagem)},\qquad g'(t')=t'.
 \]
-temos:
-\[
-\operatorname{Fix}(h)\cap K=\{v_1,v_2\}.
-\]
-Portanto \(h\) é uma strong inversion do fechamento 2-bridge escolhido.
+Além disso, para obter uma strong inversion do nó fechado, o eixo em \(B'\) deve ser colado ao eixo em \(B\) e não pode introduzir novas interseções com \(t'\).
 
-**Status lógico:** esta é uma construção explícita por colagem equivarianta de modelos padrão. Ela prova a existência de uma extensão para o fechamento compatível com \(\varphi\). Para identificar essa extensão com uma das duas classes orientadas de Sakuma, ainda será necessário fixar a colagem marcada e comparar a orientação de \(S^3\) e a direção do eixo.
+A simetria de uma bola e a trivialidade de \(t'\), isoladamente, não provam essas condições: a ação de \(\varphi\) deve preservar o emparelhamento dos quatro endpoints determinado pelo tangle complementar. Ainda não calculamos a permutação de \(\varphi\) nos quatro punctures nem verificamos qual dos três emparelhamentos ela preserva. Também não verificamos que o emparelhamento preservado seja justamente o que fecha o tangle (2/5) no nó (S(5,2)).
 
-## 4. Quociente global e curva θ
+Portanto, a extensão global descrita a seguir é **condicional**. Se existir um tangle trivial complementar (t') com essas propriedades e com a colagem que produz (S(5,2)), então a união das involuções define uma involução (h) do par fechado e o eixo fixo será um círculo. Não registramos ainda essa existência como teorema demonstrado.
 
-O quociente da união equivarianta é a união dos quocientes das duas bolas:
+## 4. Quociente global: descrição condicional
+
+Sob a hipótese de extensão da Seção 3, o quociente da união equivarianta seria a união dos quocientes das duas bolas:
 \[
 S^3/h=(B/g)\cup_{\partial B/\varphi}(B'/g').
 \]
@@ -53,7 +48,7 @@ Como a involução preserva cada fio de \(t\), o quociente de cada fio é um arc
 \[
 p(v_1),\ p(v_2)\in O.
 \]
-Assim, \(O\cup\gamma\) é a curva \(\theta\) associada à strong inversion, no sentido da definição de Morimoto–Sakuma–Yokota.
+Assim, sob essa hipótese, \(O\cup\gamma\) seria a curva \(\theta\) associada à strong inversion, no sentido da definição de Morimoto–Sakuma–Yokota.
 
 A parte da curva \(\gamma\) situada em \(B/g\), junto com a imagem do eixo, está contida no par quociente:
 \[
@@ -65,17 +60,14 @@ que, pelo Lema 2.4, é um tangle racional de inclinação:
 \]
 A parte restante de \(\gamma\) e de \(O\) está no quociente da bola trivial complementar. A colagem dos dois pares fornece a curva \(\theta\) global.
 
-## 5. O que fica efetivamente identificado
+## 5. O que fica identificado e o que depende da extensão
 
-Sob a colagem equivarianta descrita:
-- \(v_1,v_2\) são exatamente as duas interseções do eixo com o nó fechado;
-- \(p(v_1),p(v_2)\) são os dois vértices da curva \(\theta\);
-- \(O\) é o círculo do eixo no quociente;
-- \(\gamma\) é a aresta adicional, imagem do nó;
-- o setor racional proveniente do tangle \(2/5\) tem quociente \(1/5\);
+Está efetivamente identificado no interior da bola \(B\):
+- \(v_1,v_2\) são as duas interseções do eixo vertical com os fios do tangle \(2/5\);
+- o quociente de \((B,t\cup s)\) tem inclinação \(1/5\);
 - a imagem do eixo nesse setor é paralela a um arco de inclinação zero.
 
-Isso supera a formulação provisória da Etapa 163: os pontos \(v_1,v_2\) deixam de ser apenas candidatos a vértices quando a extensão compatível é escolhida.
+Somente **se** a extensão da Seção 3 for construída com a colagem correta, então \(v_1,v_2\) serão as duas interseções do eixo com o nó fechado, e suas imagens serão os vértices da curva \(\theta\). Até lá, não os identificamos como vértices globais.
 
 ## 6. Limites: o que ainda não foi provado
 
@@ -88,9 +80,9 @@ Isso supera a formulação provisória da Etapa 163: os pontos \(v_1,v_2\) deixa
 
 ## 7. Consequência para o plano de pesquisa
 
-A reconstrução da Etapa 164 fecha a lacuna topológica local: existe uma extensão natural da meia-volta vertical do tangle \(2/5\) a um fechamento 2-bridge compatível, e o quociente global é obtido colando o setor racional \(1/5\) ao quociente do tangle trivial complementar.
+A Etapa 164 não fecha ainda a lacuna da extensão global. Ela isola a condição precisa que falta: calcular a permutação de \(\varphi\) nos quatro punctures, verificar os emparelhamentos invariantes e provar que o emparelhamento correspondente produz o fechamento \(S(5,2)\). O quociente (1/5) está demonstrado apenas no setor racional da bola (B).
 
-O próximo trabalho deve ser combinatório e marcado, não outra busca por uma fração: escrever a ação nos quatro endpoints do pillowcase, fixar a colagem e comparar essa ação com a involução \(H\) já calculada em m004. Só depois disso se deve tentar desenhar a projeção de \(\theta\) e calcular seus crossings.
+O próximo trabalho deve ser combinatório e marcado: obter a ação nos quatro endpoints do pillowcase, verificar a extensão ao tangle trivial complementar e comparar a ação com a involução \(H\) já calculada em m004. Só depois disso se deve desenhar a projeção global de \(\theta\) e calcular seus crossings.
 
 ## 8. Referências
 

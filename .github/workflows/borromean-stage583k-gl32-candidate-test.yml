@@ -59,7 +59,7 @@ jobs:
           assert c["stage"]=="583-K"
           assert c["status"]=="complete_GL32_homomorphism_orbit_test_of_612_candidates"
           assert c["group"]=="GL(3,2)" and c["isomorphic_to"]=="PSL(2,7)"
-          assert c["order"]==c["search"]["ordered_m2_m3_pairs_examined"]**0+168
+          assert c["order"]==168
           assert c["faithful_degree"]==7 and nc==612
           reps=c["orbit_representatives"];sizes=c["orbit_sizes"]
           assert len(reps)==len(sizes)==c["search"]["simultaneous_conjugacy_orbits"]

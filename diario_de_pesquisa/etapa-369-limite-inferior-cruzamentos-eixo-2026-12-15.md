@@ -78,3 +78,7 @@ Procurar uma projeção equivariante concreta do eixo fixo, ou recuperar sua pos
 - Workflow: `.github/workflows/borromean-stage369.yml`
 
 **Classificação:** teorema elementar de limite inferior, verificado por script a partir de certificados prévios; existência de diagrama mínimo e tipo isotópico completo permanecem em aberto.
+
+## Verificação CI
+
+As execuções [49502607188](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49502607188) e [49502655030](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49502655030) terminaram com `success`. A segunda execução verificou novamente o certificado já versionado no branch `main`, sem diferenças. O script confirmou a equivariância das três palavras de Gauss assinadas e o limite inferior de seis cruzamentos mistos.

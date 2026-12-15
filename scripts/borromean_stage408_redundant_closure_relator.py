@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Stage 408: exact redundancy identity among closed-braid relators."""
+# Re-run trigger: verify the boundary-word consequence in CI.
 import importlib.util,json
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]

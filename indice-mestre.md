@@ -680,3 +680,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 - [Etapa 383 — Base de Lyndon–Hall em grau 3](diario_de_pesquisa/etapa-383-base-lyndon-hall-grau-tres-2026-12-15.md) — coordenadas exatas e igualdade das redes primitivas de classes iniciais.
 
 - [Etapa 384 — Magnus exponencial em grau 4](diario_de_pesquisa/etapa-384-magnus-exponencial-grau-quatro-2026-12-15.md) — comparação dos relatores na base de Lyndon de dimensão 18.
+
+- [Etapa 385 — Obstrução por conjugação em grau 4](diario_de_pesquisa/etapa-385-obstrucao-conjugacao-grau-quatro-2026-12-15.md) — teste exato de que as discrepâncias não são eliminadas por conjugação individual dos relatores sob marcação fixa.

@@ -1,0 +1,32 @@
+name: Borromean Stage 583-AL Compact Index
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage583al_compact.cpp"
+      - "scripts/borromean_stage583al_finalize.py"
+      - ".github/workflows/borromean-stage583al-compact.yml"
+      - "stage583ae_targets.txt"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  compact:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Compile compact index benchmark
+        run: g++ -O3 -std=c++17 -Wall -Wextra -pedantic scripts/borromean_stage583al_compact.cpp -o /tmp/stage583al
+      - name: Run compact scaling and positive control
+        run: /tmp/stage583al < stage583ae_targets.txt > stage583al_compact.txt
+      - name: Validate certificate
+        run: python scripts/borromean_stage583al_finalize.py
+      - name: Upload certificate
+        uses: actions/upload-artifact@v4
+        with:
+          name: borromean-stage583al-compact-index
+          path: certificados/borromean_stage583al_compact.json
+          if-no-files-found: error

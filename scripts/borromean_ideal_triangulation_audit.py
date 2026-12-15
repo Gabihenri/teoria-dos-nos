@@ -112,6 +112,16 @@ def main():
     assert len(vertex_classes) == 3, len(vertex_classes)
     assert len(edge_classes) == 8, len(edge_classes)
 
+    # Explicit cusp-vertex classes. Tetrahedra 0--3 subdivide the first
+    # ideal octahedron; tetrahedra 4--7 subdivide the second.
+    actual_cusps = sorted(tuple(sorted(cls)) for cls in vertex_classes)
+    expected_cusps = sorted((
+        tuple((tet, 0) for tet in range(4)),
+        tuple((tet, 0) for tet in range(4, 8)),
+        tuple((tet, vertex) for tet in range(8) for vertex in (1, 2, 3)),
+    ))
+    assert actual_cusps == expected_cusps, (actual_cusps, expected_cusps)
+
     edge_valences = sorted(len(cls) for cls in edge_classes)
     assert edge_valences == [4, 4, 6, 6, 6, 6, 8, 8], edge_valences
 
@@ -123,6 +133,7 @@ def main():
     print("Reciprocal face maps: PASS")
     print("All 32 full gluing permutations odd: PASS")
     print("Ideal vertex classes: 3 — PASS")
+    print("Explicit cusp vertex classes: PASS", actual_cusps)
     print("Edge classes: 8 — PASS")
     print(f"Edge valences: {edge_valences} — PASS")
     print(f"Ideal cell Euler characteristic: {euler_characteristic} — PASS")

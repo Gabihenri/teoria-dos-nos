@@ -1,0 +1,51 @@
+{
+  "stage": 324,
+  "status": "NO_CLASSIFIED_COMBINATORIAL_AUTOMORPHISM_FIXES_MERIDIAN_AND_REVERSES_LONGITUDE",
+  "automorphism_group": {
+    "abstract_type": "D8",
+    "order": 8,
+    "source_certificate": "certificados/borromean_semisimplicial_automorphism_group_stage298.json"
+  },
+  "peripheral_basis": [
+    "mu_s",
+    "lambda_s"
+  ],
+  "induced_H1_matrices": [
+    [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    [
+      [
+        -1,
+        0
+      ],
+      [
+        0,
+        -1
+      ]
+    ]
+  ],
+  "stage323_orientation_relation": "lambda_cusp = lambda_Meilhan^{-1} for each cyclic component label",
+  "checks": {
+    "automorphism_group_order_8": true,
+    "peripheral_action_exactly_plus_or_minus_identity": true,
+    "identity_is_only_action_fixing_positive_meridian_class": true,
+    "no_action_matrix_diag_1_minus_1": true,
+    "nontrivial_peripheral_action_reverses_both_mu_and_lambda": true
+  },
+  "conclusion": "Within the classified combinatorial automorphism group, an automorphism cannot preserve the positive meridian class and reverse only the longitude class. The available nontrivial peripheral action reverses both classes simultaneously. Thus the Stage 323 longitude-orientation discrepancy cannot be removed by a combinatorial automorphism while keeping the positive meridian fixed.",
+  "limitations": [
+    "The action is computed on H1 of the cusp torus, not on based peripheral words in pi1.",
+    "This excludes only the eight combinatorial automorphisms of the specified face-pairing complex, not all homeomorphisms or all possible marked maps.",
+    "No component label m1,m2,m3 is selected.",
+    "The result does not show that an orientation-compatible marked map does not exist; it shows that this particular automorphism group cannot supply the required sign change while fixing mu."
+  ],
+  "verifier": "scripts/borromean_stage324_peripheral_automorphism_orientation_obstruction.py"
+}

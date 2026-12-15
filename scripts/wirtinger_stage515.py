@@ -61,10 +61,10 @@ def main():
     trefoil_rank=1
     assert hopf_rank==2 and trefoil_rank==1
 
-    # A nonabelian S3 representation of B3: x=(12), y=(123).
+    # A nonabelian S3 representation of B3: x=(12), y=(23).
     # Check braid relation x y x = y x y.
     x=(1,0,2)
-    y=(1,2,0)
+    y=(0,2,1)
     assert eval_perm(lhs,{1:x,2:y})==eval_perm(rhs,{1:x,2:y})
 
     # A finite nonabelian representation of the free group on Hopf meridians

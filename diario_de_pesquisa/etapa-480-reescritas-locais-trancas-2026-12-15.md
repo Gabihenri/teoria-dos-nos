@@ -101,3 +101,19 @@ A correção foi incorporada à branch experimental nos commits `d09017e21b83f7a
 A execução intermediária `49560241450` foi cancelada pela política de concorrência ao chegar o commit seguinte. A execução atual da versão com hashes é **49560298313**, no HEAD `6354846a690ef74ae32fc048470b8cb792518026`; está em andamento, com os 12 trabalhos da matriz iniciados. O agregador será executado depois que as dependências terminarem.
 
 A branch `main` continua em `e2aa89dafa53bcb55e5d94ffefb1287ce5b5b1ea`. **Não homologar ainda e não iniciar a Etapa 481** até a execução 49560298313 terminar com sucesso e o certificado agregado apresentar os dez hashes coincidentes.
+
+
+## Homologação final — execução 49560298313
+
+A execução GitHub Actions **49560298313** concluiu com sucesso em 15/12/2026, no commit de código `6354846a690ef74ae32fc048470b8cb792518026`. Todos os 13 trabalhos terminaram com `success`, incluindo a matriz de 2 e 3 fios, os dez shards de 4 fios e o agregador.
+
+Os certificados finais foram baixados e inspecionados:
+- 2 fios: 9 elementos, 38 reescritas equivalentes, 1.568 cortes, zero melhorias;
+- 3 fios: 115 elementos, 1.636 reescritas equivalentes, 57.408 cortes, zero melhorias;
+- 4 fios: 469 elementos, 11.502 reescritas equivalentes, 315.088 cortes, zero melhorias.
+
+No certificado agregado de 4 fios, a recomputação independente percorreu 1.555 palavras, recuperou 469 representantes e comparou os dez hashes SHA-256 dos buckets com os hashes dos certificados dos workers. Os dez coincidiram, com cardinalidades `[47,47,47,47,47,47,47,47,47,46]`. As verificações `all_469_representatives_partitioned_exactly_once`, `all_raw_words_accounted_for`, `all_exact_artin_equalities_verified` e `all_closure_brackets_exactly_preserved` estão verdadeiras.
+
+**Decisão:** Etapa 480 **HOMOLOGADA**. A conclusão é restrita à vizinhança de uma aplicação das famílias de reescritas especificadas, às palavras de comprimento até quatro e aos fios testados. Nenhuma melhoria foi encontrada; não se afirma otimalidade global nem exaustão de todas as palavras equivalentes.
+
+A branch `main` permaneceu intocada em `e2aa89dafa53bcb55e5d94ffefb1287ce5b5b1ea`. A execução e os certificados estão disponíveis em https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49560298313.

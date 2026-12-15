@@ -352,3 +352,6 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 
 
 - [Etapa 203 — Peso sete: completamento de Magnus e classificação de G₇/G₈](diario_de_pesquisa/etapa-203-peso-sete-completamento-magnus-classificacao-g7-g8-borromeanos-2026-12-14.md) — 1641 multiplicadores, 150 relações de Lie e forma de Smith com fatores invariantes unitários; G₇/G₈ ≅ Z¹⁶².
+
+
+- [Etapa 204 — Peso oito: preparação combinatória e auditoria de execução](diario_de_pesquisa/etapa-204-peso-oito-preparacao-combinatoria-auditoria-2026-12-14.md) — dimensão de Lie 810, 6015 multiplicadores e 3280 coordenadas inferiores; classificação ainda em aberto.

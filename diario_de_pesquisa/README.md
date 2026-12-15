@@ -400,3 +400,6 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 
 
 - [Etapa 203 — Peso sete: completamento de Magnus e classificação de G₇/G₈ — 14/12/2026](etapa-203-peso-sete-completamento-magnus-classificacao-g7-g8-borromeanos-2026-12-14.md) — completamento bilateral exato, 216 levantamentos e certificado integral de Smith.
+
+
+- [Etapa 204 — Peso oito: preparação combinatória e auditoria de execução — 14/12/2026](etapa-204-peso-oito-preparacao-combinatoria-auditoria-2026-12-14.md) — parâmetros exatos do completamento de Magnus em peso oito; sem alegação de posto ou classificação integral.

@@ -21,6 +21,10 @@ O menor unimodular prova que o quociente da rede de ciclos pelas fronteiras é l
 
 Os ciclos e os determinantes exatos estão no certificado JSON. Cada base contém dois ciclos descritos por listas ([\text{índice da aresta},\text{coeficiente}]), usando a orientação canônica de aresta do verificador.
 
+## Execução e CI
+
+A execução [49525642673](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49525642673) terminou com sucesso. O job `verify-stage423` confirmou, para as duas cúspides, posto de ciclos 5, posto das relações 3, menor unimodular de determinante 1 e a base (H_1=\\mathbb Z^2). O log também registrou as listas de ciclos e as matrizes de relações reproduzidas no certificado.
+
 ## Limites
 
 Essas são bases de (H_1(T_i;\mathbb Z)), não ainda bases periféricas ordenadas ((\mu_i,\lambda_i)). Para decidir qual combinação é o meridiano e qual é a longitude, precisamos de dados de inclusão do toro no complemento e de normalização de linking zero. Também ainda não foi certificado o caminho de base que associa cada cúspide aos geradores de Wirtinger nomeados.
@@ -28,7 +32,7 @@ Essas são bases de (H_1(T_i;\mathbb Z)), não ainda bases periféricas ordenada
 ## Arquivos
 
 - Verificador: `scripts/borromean_stage423_integral_h1_bases.py`.
-- Certificado: `certificados/borromean_stage423_integral_h1_bases.json`.
+- Certificado: `certificados/borromean_stage423_integral_h1_bases.json` (matrizes, órbitas de arestas, menor unimodular, ciclos e resultado CI).
 - Workflow: `.github/workflows/borromean-stage423.yml`.
 
-**Classificação:** construção algébrica integral de bases de homologia para os dois toros de círculos de cruzamento. Identificação meridiano-longitude permanece em aberto.
+**Classificação:** construção algébrica integral de bases primitivas de homologia para os dois toros de círculos de cruzamento, com menor unimodular e certificado reprodutível. CI aprovada na execução 49525642673. Identificação meridiano-longitude permanece em aberto.

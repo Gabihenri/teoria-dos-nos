@@ -41,29 +41,29 @@ jobs:
           assert len(c["homomorphism_assignment_indices"])==len(hs)
           assert len(c["nonabelian_flags"])==len(hs)
           perms=list(itertools.permutations(range(6)))
-          def comp(a,b): return tuple(a[b[i]] for i in range(6))
-          def inv(a): return tuple(a.index(i) for i in range(6))
-          def ev(word,assignment):
-              value=tuple(range(6))
-              for x in word:
-                  g=assignment[abs(x)-1]
-                  value=comp(value,g if x>0 else inv(g))
-              return value
+          ids={p:i for i,p in enumerate(perms)}
+          comp=[[ids[tuple(a[b[k]] for k in range(6))] for b in perms] for a in perms]
+          inv=[ids[tuple(p.index(k) for k in range(6))] for p in perms]
+          identity=ids[tuple(range(6))]
           rels=[
             [2,-3,-2,3,1,-3,2,3,-2,-1],
             [3,-1,-3,1,2,-1,3,1,-3,-2],
             [1,-2,-1,2,3,-2,1,2,-1,-3]
           ]
           nab_count=0
-          for i,ids in enumerate(hs):
-              assert all(0<=v<720 for v in ids)
-              ass=tuple(perms[v] for v in ids)
-              assert all(ev(r,ass)==tuple(range(6)) for r in rels)
-              nab=any(comp(ass[a],ass[b])!=comp(ass[b],ass[a])
+          for i,assignment in enumerate(hs):
+              assert all(0<=v<720 for v in assignment)
+              for word in rels:
+                  value=identity
+                  for letter in word:
+                      g=assignment[abs(letter)-1]
+                      value=comp[value][g if letter>0 else inv[g]]
+                  assert value==identity
+              nab=any(comp[assignment[a]][assignment[b]]!=comp[assignment[b]][assignment[a]]
                       for a in range(3) for b in range(a+1,3))
               assert nab==c["nonabelian_flags"][i]
               nab_count+=int(nab)
-              idx=ids[0]*720*720+ids[1]*720+ids[2]
+              idx=assignment[0]*720*720+assignment[1]*720+assignment[2]
               assert idx==c["homomorphism_assignment_indices"][i]
           assert nab_count==c["search"]["nonabelian_homomorphisms"]
           assert len(hs)-nab_count==c["search"]["abelian_homomorphisms"]

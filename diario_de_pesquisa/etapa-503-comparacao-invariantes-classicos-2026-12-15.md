@@ -28,3 +28,6 @@ O cálculo do Jones reutiliza o motor da Etapa 460; não é uma implementação 
 - Workflow: .github/workflows/borromean-stage503.yml
 
 **Status inicial:** aguardando CI.
+
+## Ajuste de representação simbólica antes da homologação
+A primeira execução do CI parou na comparação com o espelho. A inspeção do ponto de falha mostrou que a substituição direta em potências fracionárias de q produz expressões como (1/q)^(1/2), cuja simplificação automática não coincide sintaticamente com q^(-1/2). O comparador foi ajustado para normalizar potências com expoentes fracionários antes da igualdade simbólica. A condição matemática não foi enfraquecida: a diferença exata deve continuar sendo zero para cada exemplo, e o nome do caso é incluído na mensagem de falha. A execução seguinte decidirá a homologação.

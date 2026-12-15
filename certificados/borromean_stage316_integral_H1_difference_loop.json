@@ -1,0 +1,48 @@
+{
+  "stage": 316,
+  "date": "2026-12-15",
+  "status": "integral_H1_and_difference_class_verified",
+  "model": "compact semisimplicial Borromean core",
+  "chain_groups": {
+    "C0": 128,
+    "C1": 800,
+    "C2": 1248,
+    "C3": 576
+  },
+  "chain_complex_checks": {
+    "d1_after_d2_zero": true,
+    "one_skeleton_connected": true,
+    "spanning_tree_edges": 127,
+    "cycle_lattice_rank": 673
+  },
+  "integral_homology": {
+    "method": "Project ker(d1) isomorphically to non-tree edge coordinates; compute Smith normal form of projected d2 over Z.",
+    "projected_d2_shape": [
+      673,
+      1248
+    ],
+    "rank": 670,
+    "free_rank": 3,
+    "torsion_invariant_factors": [],
+    "conclusion": "H1(M;Z) is isomorphic to Z^3"
+  },
+  "stage314_difference_cycle": {
+    "closed": true,
+    "support_edges": 0,
+    "note": "The verifier records the chain support through the generated calculation; membership in the boundary lattice is certified by equality of Smith invariant factors after adjoining the cycle.",
+    "class_status": "ZERO_IN_H1",
+    "original_boundary_lattice_snf": {
+      "rank": 670,
+      "all_nonzero_invariant_factors_equal_1": true
+    },
+    "augmented_boundary_lattice_snf": {
+      "rank": 670,
+      "all_nonzero_invariant_factors_equal_1": true
+    },
+    "belongs_to_image_of_d2": true
+  },
+  "interpretation": "The Stage 314 path-difference loop is null-homologous in the compact core. This does not imply that it is null-homotopic in pi1; the nonabelian question remains open.",
+  "verifier": "scripts/borromean_semisimplicial_dual_path_integral_homology.py",
+  "workflow_run": "https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49479520483",
+  "ci_conclusion": "success"
+}

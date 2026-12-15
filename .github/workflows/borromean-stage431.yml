@@ -1,0 +1,25 @@
+name: Borromean Stage 431 Integral Boundary H1 Maps
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage431_integral_boundary_h1_maps.py"
+      - "scripts/borromean_semisimplicial_core.py"
+      - "certificados/borromean_stage430_integral_core_h1_smith.json"
+      - ".github/workflows/borromean-stage431.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify-stage431:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install exact algebra dependency
+        run: python -m pip install sympy
+      - name: Compute integral boundary maps
+        run: python scripts/borromean_stage431_integral_boundary_h1_maps.py

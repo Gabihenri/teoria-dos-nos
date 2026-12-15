@@ -223,3 +223,6 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 
 
 - [Tradução geométrica de multicurvas em complexos sobre a álgebra do quiver — 14/12/2026](diario_de_pesquisa/traducao-geometrica-multicurvas-complexos-quiver-2026-12-14.md)
+
+
+- [Etapa 161 — Auditoria do eixo, dos vértices e dos limites da Figura 2.5(a)](diario_de_pesquisa/etapa-161-auditoria-eixo-vertices-e-limites-da-figura-2-5-I1-2-1-2026-12-14.md) — delimita a informação diagramática disponível e mantém em aberto a reconstrução marcada do quociente.

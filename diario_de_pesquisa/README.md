@@ -69,6 +69,7 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa 104 — Auditoria geométrica da parametrização da Figura 13 — 14/12/2026](etapa-104-auditoria-geometrica-parametrizacao-figura13-2026-12-14.md) — confirma os dois arcos, a marcação especial por quadrados e o limite do cálculo de interseção.
 - [Etapa 105 — Construção original dos arcos em KWZ19 — 14/12/2026](etapa-105-construcao-original-dos-arcos-kwz19-2026-12-14.md) — identifica a função dos arcos na classificação e registra o que ainda falta para obter a classe modular da rotação.
 - [Etapa 106 — Retração ao quiver, identificação da fronteira e slope infinito — 14/12/2026](etapa-106-retracao-quiver-identificacao-fronteira-slope-infinito-2026-12-14.md) — distingue a parametrização algébrica da identificação topológica necessária para transportar (c_\infty).
+- [Etapa 107 — Extremo distinguido, marcação da fronteira e strong inversions de T₄₁ — 14/12/2026](etapa-107-marcacao-extremo-distinguido-strong-inversions-T41-2026-12-14.md) — registra o efeito de sinais de (D), a invariância das potências de (S) e a distinção entre mirror e rotação de 90°.
 - [Estabilidade local C1 de arcos próprios — 14/12/2026](estabilidade-C1-arcos-2026-12-14.md)
 - [Raio geométrico explícito de estabilidade — 14/12/2026](raio-geometrico-estabilidade-2026-12-14.md)
 - [Auditoria: reach, thickness e estabilidade de arcos — 14/12/2026](auditoria-reach-thickness-arcos-2026-12-14.md)

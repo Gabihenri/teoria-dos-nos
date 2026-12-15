@@ -537,3 +537,34 @@ Esse resultado é mais forte que o teste isolado de conjugadores curtos, mas per
 - Script: `scripts/borromean_stage489_local_rewrite_state_peak.py`
 - Certificado: `certificados/borromean_stage489_local_rewrite_state_peak.json`
 - O script implementa a propagação de conectividade e a ação fiel de Artin sem importar os módulos anteriores de DP/Artin.
+
+
+## 23. Stage490 — extensão da busca local para profundidade 4
+
+A busca Stage489 foi estendida de profundidade 2 para profundidade 4, mantendo:
+- a mesma palavra-base de 16 cruzamentos;
+- os mesmos movimentos da apresentação de Artin;
+- o mesmo teto de comprimento intermediário 18;
+- avaliação do pico de estados para todos os cortes cíclicos.
+
+A transição combinatória foi memoizada por ((	ext{partição},	ext{gerador},	ext{suavização})). A memoização é exata porque a próxima partição depende somente desses dados, não do histórico da palavra.
+
+Resultados da BFS:
+- novas palavras por camada: 90, 363, 3963, 12410;
+- palavras distintas incluindo a raiz: 16827;
+- arestas dirigidas geradas acumuladas: 52542;
+- histograma de comprimentos: 10 palavras de comprimento 14, 617 de comprimento 16 e 16200 de comprimento 18.
+
+Foram avaliados 301612 cortes cíclicos. Em todos, o pico de estados vivos foi exatamente 14. Assim, nenhuma das 16827 palavras examinadas possui corte cíclico com pico inferior a 14.
+
+### Alcance e ressalvas
+
+A equivalência de cada palavra à raiz decorre por indução sobre a BFS: cada aresta é uma aplicação contextual de uma relação definidora da apresentação de Artin ou de cancelamento/inserção livre. A auditoria Stage489 já comparou explicitamente as ações fiéis de Artin para todas as palavras até profundidade 2; Stage490 estende a enumeração por mais duas camadas usando as mesmas regras de aresta.
+
+O resultado Stage490 não é um limite inferior global para (L). Ele não cobre profundidade maior que 4, comprimentos intermediários acima de 18, outras raízes/conjugados, nem movimentos de Markov. Também não recalcula os componentes (T,S,B).
+
+### Artefatos reprodutíveis
+
+- Script: `scripts/borromean_stage490_depth_four_local_rewrite_state_peak.py`
+- Certificado: `certificados/borromean_stage490_depth_four_local_rewrite_state_peak.json`
+- O script usa apenas a biblioteca padrão do Python.

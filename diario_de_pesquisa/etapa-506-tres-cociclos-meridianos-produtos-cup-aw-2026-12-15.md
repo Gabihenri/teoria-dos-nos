@@ -32,3 +32,21 @@ O resultado esperado é a exatidão dos nove produtos, compatível com os númer
 - Workflow: \`.github/workflows/borromean-stage506.yml\`
 
 Status inicial: aguardando CI.
+
+## Resultado e homologação
+A execução GitHub Actions `49601872914` terminou com **success**. O artefato `borromean-stage506-three-meridian-cup-products` (ID `16909571659`) foi baixado e conferido.
+
+Resultados:
+- três cociclos integrais, cada um com 800 coeficientes de aresta;
+- matriz de períodos exatamente (I_3), isto é, (langle u_i,[m_j]angle=\delta_{ij});
+- as três cochains são cociclos nas 1.248 faces;
+- os nove produtos ordenados de Alexander–Whitney são cociclos nos 576 tetraedros;
+- os nove sistemas (delta P_{ij}=u_i\smile u_j) foram resolvidos exatamente;
+- todas as nove primitivas escolhidas são integrais, com denominador comum 1.
+
+Os produtos de cochains não são todos identicamente nulos: seus suportes têm, respectivamente, 18, 30, 40, 31, 77, 71, 11, 27 e 88 coeficientes não nulos. O resultado correto é que cada um é um cobordo integral explícito. Isso é mais informativo que afirmar apenas que a classe cup se anula.
+
+O certificado-resumo versionado está em `certificados/borromean_stage506_three_meridian_aw_products.json`. O artefato completo conserva os 800 coeficientes de cada cociclo e de cada primitiva. SHA-256 do ZIP: `1f81b9ac3c329ed6d6164f030e75f60d6c9701003d888c7c92cfaee82fdb0766`; SHA-256 do JSON: `f2ce0217afb13095e516cdeb1fb7ac8307bb77686c836c9459fbb4ecf9d58999`.
+
+## Relação com a marcação da cúspide strand
+A Etapa 431 registra que a componente de fronteira 2 tem 72 vértices, 216 arestas e 144 faces — exatamente a componente subdividida que a Etapa 268 identifica como a cúspide strand. A Etapa 433 associa essa componente à reta meridiana de (m_1), com sinal (-1) na base de homologia escolhida. Assim, a ressalva da Etapa 505 pode ser refinada: a classe da cúspide strand corresponde à direção de (m_1), com sinal ainda dependente da marcação periférica orientada. Não se afirma que o mapa baseado e orientado esteja completamente construído.

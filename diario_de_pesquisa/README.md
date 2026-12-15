@@ -536,3 +536,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa 267 — Colagens das 12 arestas de fronteira e identificação com o link da cúspide — 15/12/2026](etapa-267-colagens-fronteira-link-cuspide-2026-12-15.md) — reconstrói as colagens retangulares, as classes globais dos vértices e a correspondência face-a-face.
 
 - [Etapa 268 — Marcação das 24 faces e ciclos periféricos da cúspide strand — 15/12/2026](etapa-268-marcacao-faces-ciclos-perifericos-cuspide-strand-2026-12-15.md) — associa as 24 faces aos rótulos Δᵢʲ e recupera os edge-paths orientados μ e λ no toro da cúspide.
+
+- [Etapa 269 — Avaliação das classes meridianas nos ciclos periféricos — 15/12/2026](etapa-269-avaliacao-classes-meridianas-ciclos-perifericos-2026-12-15.md) — calcula a restrição cohomológica periférica usando números de ligação nulos dos Borromeanos e separa esse resultado dos valores de cochains em arestas, ainda pendentes.

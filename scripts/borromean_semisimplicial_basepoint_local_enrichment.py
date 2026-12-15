@@ -26,7 +26,7 @@ def main():
 
     triangles=sorted(cusp.V)
     edges=sorted(set(cusp.eid.values()))
-    vertices=sorted({v for tri in cusp.V.values() for v in cusp.V[tri]})
+    vertices=sorted({v for triangle_vertices in cusp.V.values() for v in triangle_vertices})
     assert BASEPOINT in vertices
     incident_edges=sorted(e for e in edges if BASEPOINT in cusp.ends(cusp.orbits[int(e[1:])-1][0]))
     incident_triangles=sorted(t for t in triangles if BASEPOINT in cusp.V[t])

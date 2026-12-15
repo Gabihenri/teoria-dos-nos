@@ -35,6 +35,11 @@ jobs:
           assert s["maps_rejected_by_at_least_one_Fox_specialization"]+s["maps_passing_all_four_specializations"]==151959
           assert sum(x["maps_tested"] for x in c["per_sign_pattern"])==151959
           assert sum(x["rejected_by_fox"] for x in c["per_sign_pattern"])==s["maps_rejected_by_at_least_one_Fox_specialization"]
+          assert s["maps_rejected_by_at_least_one_Fox_specialization"]==0
+          assert s["maps_passing_all_four_specializations"]==151959
+          d=c["diagnosis_checks"]
+          assert all(d.values())
+          assert all(x["row_space_equals_augmentation_kernel"] for x in c["method"]["characters"])
           assert not s["full_normal_closure_decided"]
           assert not s["automorphism_group_classified"]
           print("Stage 577 finite-character Fox obstruction: PASS")

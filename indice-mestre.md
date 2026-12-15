@@ -286,3 +286,6 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 
 
 - [Etapa 181 — Auditoria independente da longitude e do invariante triplo](diario_de_pesquisa/etapa-181-auditoria-independente-longitude-borromeanos-2026-12-14.md) — compara a derivação por Wirtinger com o cálculo geométrico de Mellor–Melvin e uma apresentação independente de Miura–Suzuki, registrando limites de equivalência entre palavras.
+
+
+- [Etapa 182 — O grupo dos borromeanos e a série central inferior](diario_de_pesquisa/etapa-182-grupo-borromeanos-serie-central-inferior-2026-12-14.md) — analisa (G/G_2), (G_2/G_3), (G/G_3) e a informação periférica das longitudes.

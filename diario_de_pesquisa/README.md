@@ -334,3 +334,6 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 
 
 - [Etapa 181 — Auditoria independente da longitude e do invariante triplo — 14/12/2026](etapa-181-auditoria-independente-longitude-borromeanos-2026-12-14.md) — confirma geometricamente o valor do invariante triplo, sem afirmar identidade literal entre palavras de longitude de diagramas distintos.
+
+
+- [Etapa 182 — O grupo dos borromeanos e a série central inferior — 14/12/2026](etapa-182-grupo-borromeanos-serie-central-inferior-2026-12-14.md) — registra por que o quociente abstrato de classe dois coincide com o do unlink, enquanto as longitudes guardam o invariante triplo.

@@ -61,7 +61,7 @@ def local_steps(tetrahedra, face_edges):
         quotient_vertices.append(source_hex)
         quotient_vertices.append(target_poly)
         steps.append((target_hex, target_poly))
-    steps.append((tetrahedra[-1], "P"), (TARGET[0], "T", TARGET[1]))
+    steps.append(((tetrahedra[-1], "P"), (TARGET[0], "T", TARGET[1])))
     quotient_vertices.append((TARGET[0], "T", TARGET[1]))
     return steps, quotient_vertices
 

@@ -1,0 +1,21 @@
+name: Borromean Stage 387 Relation Syzygy Degree Four
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage387_relation_syzygy.py"
+      - "certificados/borromean_stage383_lyndon_hall_degree3.json"
+      - "certificados/borromean_stage384_exponential_magnus_degree4.json"
+      - "certificados/borromean_stage387_relation_syzygy_degree4.json"
+      - ".github/workflows/borromean-stage387.yml"
+permissions:
+  contents: read
+jobs:
+  verify-stage387:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python scripts/borromean_stage387_relation_syzygy.py

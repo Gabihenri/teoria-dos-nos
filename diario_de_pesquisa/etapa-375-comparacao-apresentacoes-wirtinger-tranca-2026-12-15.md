@@ -36,3 +36,7 @@ Sob a identificação direta \(x_i\mapsto m_i\), nenhum dos três relatores cand
 - Wirtinger: \(10,10,10\).
 
 Portanto, a correspondência relator-a-relator simples falha. Isso não implica que os fechos normais sejam diferentes: um sistema de relatores pode ser substituído por produtos conjugados de outros sem alterar o grupo apresentado. O resultado apenas elimina a identificação direta mais rígida.
+
+## Verificação CI
+
+A execução [49505727197](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49505727197) terminou com `success`. O script recalculou as classes de conjugação cíclica a partir dos certificados das Etapas 329 e 373 e reproduziu o certificado versionado sem diferenças.

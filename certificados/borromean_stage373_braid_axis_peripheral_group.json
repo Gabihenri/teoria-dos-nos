@@ -1,52 +1,5 @@
 {
-  "stage": 373,
-  "status": "exact_braid_axis_group_and_peripheral_system_certified_for_candidate",
-  "input_certificate": "certificados/borromean_stage372_closed_braid_axis_candidate.json",
-  "conventions": {
-    "free_group": "F3=<x1,x2,x3>",
-    "positive_artin_generator": "sigma_i: x_i -> x_i*x_(i+1)*x_i^-1; x_(i+1) -> x_i",
-    "negative_artin_generator": "sigma_i^-1: x_i -> x_(i+1); x_(i+1) -> x_(i+1)^-1*x_i*x_(i+1)",
-    "composition": "(f o g)(x)=f(g(x))",
-    "gamma": "Artin automorphism of sigma1*sigma2^-1",
-    "beta": "gamma^3, monodromy of (sigma1*sigma2^-1)^3"
-  },
   "automorphisms": {
-    "gamma": {
-      "x1": [
-        [
-          "x1",
-          1
-        ],
-        [
-          "x2",
-          1
-        ],
-        [
-          "x1",
-          -1
-        ]
-      ],
-      "x2": [
-        [
-          "x3",
-          1
-        ]
-      ],
-      "x3": [
-        [
-          "x3",
-          -1
-        ],
-        [
-          "x1",
-          1
-        ],
-        [
-          "x3",
-          1
-        ]
-      ]
-    },
     "beta": {
       "x1": [
         [
@@ -259,27 +212,56 @@
         ]
       ]
     },
+    "gamma": {
+      "x1": [
+        [
+          "x1",
+          1
+        ],
+        [
+          "x2",
+          1
+        ],
+        [
+          "x1",
+          -1
+        ]
+      ],
+      "x2": [
+        [
+          "x3",
+          1
+        ]
+      ],
+      "x3": [
+        [
+          "x3",
+          -1
+        ],
+        [
+          "x1",
+          1
+        ],
+        [
+          "x3",
+          1
+        ]
+      ]
+    },
     "gamma_cubed_equals_beta": true
   },
-  "four_component_candidate_exterior_group": {
-    "presentation": "H = <x1,x2,x3,t | t*x_i*t^-1 = beta(x_i), i=1,2,3>",
-    "structure": "F3 semidirect_beta Z",
-    "interpretation": "Fundamental group of complement of closed braid together with its braid axis; t is the positive meridian of the braid axis under the stated mapping-torus convention."
-  },
   "axis_peripheral_system": {
-    "meridian": "mu_A=t",
-    "longitude": "lambda_A=x1*x2*x3, up to simultaneous orientation/basepoint convention",
-    "longitude_is_fixed_by_gamma": true,
-    "longitude_is_fixed_by_beta": true,
     "linking_vector_with_braid_components": [
       1,
       1,
       1
-    ]
+    ],
+    "longitude": "lambda_A=x1*x2*x3, up to simultaneous orientation/basepoint convention",
+    "longitude_is_fixed_by_beta": true,
+    "longitude_is_fixed_by_gamma": true,
+    "meridian": "mu_A=t"
   },
   "borromean_filling": {
-    "filling_relation": "t=1",
-    "resulting_group": "G_candidate=<x1,x2,x3 | x_i^-1*beta(x_i)=1, i=1,2,3>",
     "closure_relators": {
       "x1": [
         [
@@ -504,11 +486,47 @@
         ]
       ]
     },
-    "interpretation": "Standard closed-braid presentation of the Borromean-link group."
+    "filling_relation": "t=1",
+    "interpretation": "Standard closed-braid presentation of the Borromean-link group.",
+    "resulting_group": "G_candidate=<x1,x2,x3 | x_i^-1*beta(x_i)=1, i=1,2,3>"
+  },
+  "checks": {
+    "axis_meridian_and_longitude_identified_for_candidate": true,
+    "beta_is_gamma_cubed": true,
+    "beta_preserves_boundary_word_exactly": true,
+    "closure_relators_recomputed_exactly": true,
+    "gamma_commutes_with_beta_and_preserves_closure_normal_closure": true,
+    "gamma_has_order_three_after_borromean_filling": true,
+    "gamma_is_free_group_automorphism_from_artin_generators": true,
+    "gamma_preserves_boundary_word_exactly": true
+  },
+  "comparison_with_original_research": {
+    "candidate_axis_longitude_homology": [
+      1,
+      1,
+      1
+    ],
+    "equivariant_pair_isotopy_not_proved": true,
+    "exact_peripheral_conjugacy_to_h_not_proved": true,
+    "homology_matches": true,
+    "known_original_axis_translation_homology": [
+      1,
+      1,
+      1
+    ],
+    "known_original_axis_translation_word": "h=m1*m2*m1^-1*m3*m1"
+  },
+  "conventions": {
+    "beta": "gamma^3, monodromy of (sigma1*sigma2^-1)^3",
+    "composition": "(f o g)(x)=f(g(x))",
+    "free_group": "F3=<x1,x2,x3>",
+    "gamma": "Artin automorphism of sigma1*sigma2^-1",
+    "negative_artin_generator": "sigma_i^-1: x_i -> x_(i+1); x_(i+1) -> x_(i+1)^-1*x_i*x_(i+1)",
+    "positive_artin_generator": "sigma_i: x_i -> x_i*x_(i+1)*x_i^-1; x_(i+1) -> x_i"
   },
   "cyclic_quotient_model": {
     "adjoin_s": "s*x_i*s^-1=gamma(x_i), s^3=1",
-    "reason": "The braid word is gamma^3; the one-third-period rotation acts by gamma. The lifted axis meridian corresponds to s^3, so filling it imposes s^3=1.",
+    "induced_action_exact_order_three": true,
     "induced_action_on_H1": {
       "x1": [
         0,
@@ -526,40 +544,22 @@
         0
       ]
     },
-    "induced_action_exact_order_three": true,
-    "note": "Natural orbifold model for candidate pair; identification with original geometric orbifold action remains a marked isomorphism problem."
+    "note": "Natural orbifold model for candidate pair; identification with original geometric orbifold action remains a marked isomorphism problem.",
+    "reason": "The braid word is gamma^3; the one-third-period rotation acts by gamma. The lifted axis meridian corresponds to s^3, so filling it imposes s^3=1."
   },
-  "comparison_with_original_research": {
-    "known_original_axis_translation_word": "h=m1*m2*m1^-1*m3*m1",
-    "known_original_axis_translation_homology": [
-      1,
-      1,
-      1
-    ],
-    "candidate_axis_longitude_homology": [
-      1,
-      1,
-      1
-    ],
-    "homology_matches": true,
-    "exact_peripheral_conjugacy_to_h_not_proved": true,
-    "equivariant_pair_isotopy_not_proved": true
+  "four_component_candidate_exterior_group": {
+    "interpretation": "Fundamental group of complement of closed braid together with its braid axis; t is the positive meridian of the braid axis under the stated mapping-torus convention.",
+    "presentation": "H = <x1,x2,x3,t | t*x_i*t^-1 = beta(x_i), i=1,2,3>",
+    "structure": "F3 semidirect_beta Z"
   },
-  "checks": {
-    "gamma_is_free_group_automorphism_from_artin_generators": true,
-    "beta_is_gamma_cubed": true,
-    "gamma_preserves_boundary_word_exactly": true,
-    "beta_preserves_boundary_word_exactly": true,
-    "closure_relators_recomputed_exactly": true,
-    "gamma_commutes_with_beta_and_preserves_closure_normal_closure": true,
-    "gamma_has_order_three_after_borromean_filling": true,
-    "axis_meridian_and_longitude_identified_for_candidate": true
-  },
+  "input_certificate": "certificados/borromean_stage372_closed_braid_axis_candidate.json",
   "limitations": [
     "Presentation and peripheral pair describe the closed-braid candidate, not yet the original geometric four-component link.",
     "Longitude formula depends on Artin and orientation conventions; reversing conventions inverts peripheral words.",
     "Equality or conjugacy between candidate longitude x1*x2*x3 and original translation h in the marked Borromean group has not been established.",
     "No equivariant ambient isotopy between candidate pair and geometric pair from hyperbolic construction is claimed."
   ],
+  "stage": 373,
+  "status": "exact_braid_axis_group_and_peripheral_system_certified_for_candidate",
   "verifier": "scripts/borromean_stage373_braid_axis_peripheral_group.py"
 }

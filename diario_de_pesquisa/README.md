@@ -1,5 +1,7 @@
 # Diário de pesquisa
 
+- [Etapa 285 — Auditoria da simetria dos rótulos de Wirtinger — 15/12/2026](etapa-285-simetria-rotulos-wirtinger-2026-12-15.md)
+
 Registro cronológico de decisões, leituras, definições, experimentos, conjecturas e resultados. Cada entrada deve ser datada e distinguir claramente o que foi demonstrado do que permanece como hipótese ou evidência computacional.
 
 - [Etapa 284 — Separação das cúspides e identificação da knot strand — 15/12/2026](etapa-284-identificacao-cuspide-knot-strand-2026-12-15.md)

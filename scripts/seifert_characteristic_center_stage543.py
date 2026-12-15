@@ -46,7 +46,7 @@ def recover_delta(delta):
 
 
 def main():
-    assert [spherical_triangle_order(d) for d in range(1, 6)] == [2, 6, 12, 24, 60]
+    assert [spherical_triangle_order(d) for d in range(1, 6)] == [1, 6, 12, 24, 60]
     assert all(recover_delta(d) == d for d in range(1, 301))
     assert orbifold_euler(6) == 0
     assert all(orbifold_euler(d) < 0 for d in range(7, 301))

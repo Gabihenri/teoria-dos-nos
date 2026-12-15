@@ -959,3 +959,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 - [Etapa 574 — busca limitada de levantamento periférico baseado simultâneo](diario_de_pesquisa/etapa-574-busca-levantamento-periferico-baseado-2026-12-15.md) — 1.029 mapas assinados conjugados examinados; nenhum preservou os relatores no orçamento de fecho normal (até 2 células) e, portanto, nenhum levantou os três pares periféricos baseados; resultado estritamente limitado, CI aprovada (run 49633407783).
 
 - [Etapa 575 — ampliação do raio dos conjugadores dos geradores](diario_de_pesquisa/etapa-575-ampliacao-raio-conjugadores-perifericos-2026-12-15.md) — raio ampliado para 2; 151.959 mapas em três padrões de sinais; nenhum passou a preservação dos relatores com até 2 células; resultado limitado, CI aprovada (run 49633603866).
+
+- [Etapa 576 — poda exata por comprimento no dicionário de van Kampen](diario_de_pesquisa/etapa-576-poda-exata-comprimento-dicionario-van-kampen-2026-12-15.md) — poda segura pelo comprimento máximo 28; 129.291 de 151.959 mapas eliminados antes das consultas, sem alterar a classe aprovada; nenhum mapa passou os relatores; CI aprovada (run 49633967079).

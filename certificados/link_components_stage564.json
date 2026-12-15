@@ -3,29 +3,65 @@
   "date": "2026-12-15",
   "status": "crossing_free_component_model_verified",
   "schema": {
-    "component_kinds": ["free_circle", "crossing_cycle"],
+    "component_kinds": [
+      "free_circle",
+      "crossing_cycle"
+    ],
     "crossing_free_rule": "A component with no crossings is represented by an explicit free_circle record; it is not inferred from an empty dart set.",
     "linking_matrix": "Symmetric integer matrix with zero diagonal; for the declared crossing-free examples every entry is zero."
   },
   "examples": {
     "unknot": {
       "crossings": 0,
-      "components": [{"label": "K1", "kind": "free_circle"}],
-      "linking_matrix": [[0]]
+      "components": [
+        {
+          "label": "K1",
+          "kind": "free_circle"
+        }
+      ],
+      "linking_matrix": [
+        [
+          0
+        ]
+      ]
     },
     "unlink_2": {
       "crossings": 0,
       "components": [
-        {"label": "K1", "kind": "free_circle"},
-        {"label": "K2", "kind": "free_circle"}
+        {
+          "label": "K1",
+          "kind": "free_circle"
+        },
+        {
+          "label": "K2",
+          "kind": "free_circle"
+        }
       ],
-      "linking_matrix": [[0, 0], [0, 0]]
+      "linking_matrix": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
     },
     "positive_hopf": {
       "crossings": 2,
       "components": 2,
       "directed_strand_cycles": 4,
-      "linking_matrix": [[0, 1], [1, 0]]
+      "linking_matrix": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ]
     },
     "empty_link_control": {
       "crossings": 0,

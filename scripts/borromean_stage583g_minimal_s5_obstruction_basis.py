@@ -115,3 +115,5 @@ def main():
     print(json.dumps(payload,indent=2,ensure_ascii=False))
 
 if __name__=="__main__": main()
+
+# Trigger the compact obstruction-basis verification workflow.

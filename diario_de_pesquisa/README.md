@@ -437,3 +437,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa 217 — Dimensão cohomológica e geométrica do grupo dos Borromeanos — 15/12/2026](etapa-217-dimensao-cohomologica-geometrica-borromeanos-2026-12-15.md) — prova topológica independente que cd(G)=gd(G)=2, usando o exterior hiperbólico como K(G,1), subgrupos periféricos Z² e espinha bidimensional.
 
 - [Etapa 218 — Diferenciais de Fox e recuperação da resolução graduada — 15/12/2026](etapa-218-diferenciais-fox-ponte-resolucao-graduada-2026-12-15.md) — os símbolos iniciais dos diferenciais de Fox reproduzem exatamente a resolução graduada da Etapa 216; a assfericidade do complexo de apresentação permanece como questão explícita.
+
+- [Etapa 219 — Assfericidade da apresentação dos Borromeanos e resolução sobre ZG — 15/12/2026](etapa-219-assfericidade-apresentacao-resolucao-zg-2026-12-15.md) — identifica a apresentação de dois relatores com a espinha de Wirtinger, prova assfericidade pelo exterior hiperbólico e conclui que o complexo de Fox é uma resolução livre sobre ZG.

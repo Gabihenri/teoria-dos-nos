@@ -389,3 +389,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 - [Etapa 217 — Dimensão cohomológica e geométrica do grupo dos Borromeanos](diario_de_pesquisa/etapa-217-dimensao-cohomologica-geometrica-borromeanos-2026-12-15.md) — demonstra cd(G)=gd(G)=2 por uma via topológica independente da mildness.
 
 - [Etapa 218 — Diferenciais de Fox e recuperação da resolução graduada](diario_de_pesquisa/etapa-218-diferenciais-fox-ponte-resolucao-graduada-2026-12-15.md) — calcula os seis símbolos de Fox e identifica o complexo graduado associado com a resolução de Anick, sem presumir exatidão sobre ZG.
+
+- [Etapa 219 — Assfericidade da apresentação dos Borromeanos e resolução sobre ZG](diario_de_pesquisa/etapa-219-assfericidade-apresentacao-resolucao-zg-2026-12-15.md) — prova que o complexo de dois relatores é uma espinha assférica e identifica sua filtragem com a resolução de Anick.

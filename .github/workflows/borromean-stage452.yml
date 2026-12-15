@@ -1,0 +1,21 @@
+name: Borromean Stage 452 Local Reidemeister Models
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage452_local_reidemeister_models.py"
+      - ".github/workflows/borromean-stage452.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify-stage452:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify exact local movie formulas
+        run: python scripts/borromean_stage452_local_reidemeister_models.py

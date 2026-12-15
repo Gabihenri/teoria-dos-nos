@@ -28,3 +28,12 @@ Não inferir zero melhoria antes de examinar os quatro certificados. Não genera
 
 ## Limites
 Quatro fios; palavras brutas de comprimento até 4; 469 elementos distintos; BFS de profundidade 2; comprimento intermediário máximo 8. Não cobre conjugação geral, movimentos de Markov, nem otimalidade global. Nenhuma alegação de originalidade, prioridade ou novidade. Bibliografia preliminar. Estudo em andamento.
+
+## Atualização parcial — shards 2 e 3 concluídos
+Na execução 49597597344:
+- job 152731712146 (shard 2): success; artefato 16909485512; SHA-256 do ZIP `820ed6a8ee5bc6c6a6300059c5aee69d4208d0429342b241aaaab083ec462c7f`.
+- job 152731712327 (shard 3): success; artefato 16907584087; SHA-256 do ZIP `5be4961dcf920b67e4c2bfbd1bdd5fac37d0e270801ddf38f52118861f21e0b9`.
+- Os hashes internos dos representantes canônicos conferem com o plano Stage500: shard 2 `32a808b66da4ee1ebbb711f4192559e59991709c6d64d7d945eeb458cbf3ad5b`; shard 3 `84ba833c34d12f5d76ef3d51431f0341dd2130041b5fb9cfa66216534420fa43`.
+- Ambos os certificados registram zero raízes com melhoria estrita no objetivo, mas apenas no respectivo bairro BFS limitado de profundidade 2 e teto intermediário 8.
+- Métricas observadas: shard 2 — 119.894 cortes cíclicos perfilados, 120.076 avaliações DP exatas; shard 3 — 125.234 cortes cíclicos, 125.418 avaliações DP exatas.
+- Shards 4 e 5 permanecem em execução; a Etapa 501 continua aberta. Não extrapolar os dois resultados para os 64 shards.

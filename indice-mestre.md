@@ -542,3 +542,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 - [Etapa 299 — Orientação da ação na superfície da cúspide](diario_de_pesquisa/etapa-299-orientacao-superficie-cuspide-2026-12-15.md) — os oito automorfismos preservam a orientação do toro periférico; a ação por −I em H₁ inverte ambos os ciclos, mas tem determinante +1.
 
 - [Etapa 300 — Ação em cadeias dos geradores diedrais](diario_de_pesquisa/etapa-300-acao-cadeias-geradores-diedrais-2026-12-15.md) — calcula as imagens celulares de mu_s e lambda_s por r e s; r age trivialmente em H₁, s age por −I₂.
+
+- [Etapa 301 — Relações diedrais no nível celular](diario_de_pesquisa/etapa-301-relacoes-diedrais-nivel-celular-2026-12-15.md) — verifica r⁴=1, s²=1 e srs=r⁻¹ nos mapas de vértices, arestas, triângulos e ciclos periféricos integrais.

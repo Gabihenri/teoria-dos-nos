@@ -594,3 +594,62 @@ O certificado registra:
 Este é o fechamento primário corrigido do shard 0. Ele concorda com a auditoria independente Stage487, que já havia reproduzido integralmente o shard 0 e aplicado o comparador matemático correto. O ZIP foi baixado e seu SHA-256 e conteúdo JSON foram conferidos localmente.
 
 O shard 1 primário anterior também foi concluído com sucesso e sua auditoria independente concordou; a execução duplicada do shard 1 permanece redundante e ainda aparece em andamento sem atualização recente. Não é necessária para a evidência já obtida.
+
+
+## 25. Stage491 — autômato de Catalan/Temperley–Lieb e limiar mínimo exato
+
+Esta etapa substitui parte da evidência puramente experimental por um resultado combinatório finito e exato para o DP de colchete em quatro fios.
+
+### Espaço de estados e operadores locais
+
+Na ordem de fronteira “topo da esquerda para a direita, depois base da direita para a esquerda”, cada estado aberto é um emparelhamento não cruzado de oito terminais. Portanto, o número de estados possíveis é o número de Catalan
+[
+C_4=\frac{1}{5}\binom{8}{4}=14.
+]
+
+A tabela de transições foi construída explicitamente para os 14 emparelhamentos. Para cada cruzamento no gerador (\sigma_i^{\pm1}), as duas suavizações atuam como:
+- (I): identidade sobre os emparelhamentos;
+- (E): operador cap-cup (e_i) da álgebra de Temperley–Lieb, com laços fechados contabilizados separadamente.
+
+Assim, ignorando momentaneamente os coeficientes Laurent, o conjunto de estados possíveis obedece a
+[
+S_{k+1}=S_k\cup e_i(S_k).
+]
+O sinal da cruzamento não altera esta atualização de conectividade; altera somente os pesos Laurent das duas suavizações.
+
+A tabela completa dos 14 estados, seus emparelhamentos e as imagens (e_1,e_2,e_3), incluindo o número de laços fechados, está no certificado Stage491.
+
+### Relações verificadas
+
+A tabela satisfaz, em todos os 14 estados, as relações de Temperley–Lieb:
+[
+e_i^2=\delta e_i,\qquad
+e_i e_{i+1}e_i=e_i,\qquad
+e_1e_3=e_3e_1,
+]
+com (\delta=-A^2-A^{-2}). A primeira igualdade inclui exatamente um laço fechado adicional na segunda aplicação; as demais preservam também a contagem de laços.
+
+### Limiar mínimo para atingir os 14 estados
+
+O estado inicial é o emparelhamento vertical (P_{14}). Foi enumerado o autômato finito de subconjuntos alcançáveis sob os três operadores. O número de subconjuntos distintos em cada profundidade exata, de 0 a 6, é:
+[
+1,3,5,6,5,3,1.
+]
+O conjunto completo de 14 estados não aparece em nenhuma profundidade menor que 6. Na profundidade 6, aparece pela primeira vez. Exatamente 16 sequências de índices de geradores de comprimento 6 atingem o conjunto completo.
+
+Para eliminar a possibilidade de que cancelamentos algébricos destruam estados, foi executado DP Laurent esparso exato para cada uma das 16 sequências e para todas as (2^6=64) escolhas de sinais. Total: 1024 execuções exatas. Em todas, depois da sexta cruzamento havia exatamente 14 estados com coeficiente Laurent não nulo.
+
+### Teorema finito obtido
+
+**Teorema (limiar de saturação do DP de colchete em quatro fios).** Para a representação de fronteira planar do colchete de Kauffman em quatro fios, são necessários pelo menos seis cruzamentos para que o DP alcance simultaneamente os 14 estados não cruzados possíveis. Esse limite é ótimo: há exatamente 16 padrões de índices de geradores com seis cruzamentos que atingem os 14 estados; para cada padrão, todas as 64 atribuições de sinais mantêm os 14 coeficientes não nulos na camada final.
+
+A prova é uma enumeração exaustiva de um autômato finito de 14 estados/subconjuntos, acompanhada de verificação Laurent inteira para os casos mínimos. O certificado registra a tabela integral e os 16 padrões.
+
+### O que o teorema não afirma
+
+Este resultado prova que 14 é o teto exato e dá o comprimento mínimo para saturá-lo neste algoritmo de quatro fios. **Não** prova que todo representante de um dado nó ou enlace tenha pico mínimo 14, nem que a testemunha Borromeana seja globalmente ótima sob conjugação, Markov ou outras apresentações. O limite é sobre o DP de colchete em quatro fios, não sobre todos os algoritmos de invariantes.
+
+### Artefatos
+
+- Script: `scripts/borromean_stage491_catalan_temperley_lieb_minimal_saturation.py`
+- Certificado: `certificados/borromean_stage491_catalan_temperley_lieb_minimal_saturation.json`

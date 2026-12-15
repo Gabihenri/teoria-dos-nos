@@ -16,17 +16,18 @@ OUTPUT = ROOT / "certificados/borromean_stage325_peripheral_cup_pairing.json"
 
 
 def main():
-    edge_by_endpoints = {}
-    for i, orbit in enumerate(cusp.orbits, start=1):
-        endpoints = cusp.ends(orbit[0])
-        assert endpoints not in edge_by_endpoints
-        edge_by_endpoints[endpoints] = i
-
-    def cochain_value(cochain, a, b):
-        key = tuple(sorted((a, b)))
-        edge_index = edge_by_endpoints[key]
+    def cochain_value_on_triangle_edge(cochain, triangle, a, b):
+        corners = cusp.V[triangle]
+        opposite_index = next(i for i, vertex in enumerate(corners)
+                              if vertex not in (a, b))
+        side_label = cusp.labels(triangle)[opposite_index]
+        side = (triangle, side_label)
+        edge_name = cusp.eid[side]
+        edge_index = int(edge_name[1:])
+        low, high = cusp.ends(side)
+        assert {a, b} == {low, high}
         value = cochain[edge_index - 1]
-        return value if a < b else -value
+        return value if (a, b) == (low, high) else -value
 
     def cup(a, b):
         total = 0
@@ -34,8 +35,8 @@ def main():
             v0, v1, v2 = corners
             total += (
                 cusp.face_sign[triangle]
-                * cochain_value(a, v0, v1)
-                * cochain_value(b, v1, v2)
+                * cochain_value_on_triangle_edge(a, triangle, v0, v1)
+                * cochain_value_on_triangle_edge(b, triangle, v1, v2)
             )
         return total
 

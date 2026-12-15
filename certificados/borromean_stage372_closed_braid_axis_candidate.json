@@ -1,6 +1,10 @@
 {
-  "stage": 372,
-  "status": "closed_braid_axis_candidate_combinatorics_certified",
+  "braid_axis_data": {
+    "axis_is_unknot": true,
+    "linking_number_with_each_closure_component": 1,
+    "reason": "Each component of the pure 3-braid closure intersects a meridional disk of the solid torus once positively."
+  },
+  "braid_group": "B3",
   "braid_word": [
     [
       "sigma1",
@@ -27,13 +31,14 @@
       -1
     ]
   ],
-  "braid_group": "B3",
-  "induced_permutation": [
-    1,
-    2,
-    3
-  ],
   "closure_components": 3,
+  "conclusion": {
+    "candidate_axis_linking_vector_1_1_1_verified": true,
+    "candidate_borromean_closure_verified_by_literature": true,
+    "candidate_braid_word_is_pure": true,
+    "candidate_identified_with_geometric_fixed_axis": false,
+    "mixed_crossing_minimum_attained": false
+  },
   "crossing_count_inside_braid": 6,
   "crossing_events": [
     {
@@ -103,21 +108,6 @@
       "sign": -1
     }
   ],
-  "pairwise_signed_crossing_sums": {
-    "1-2": 0,
-    "1-3": 0,
-    "2-3": 0
-  },
-  "pairwise_linking_of_closure_components": {
-    "1-2": 0,
-    "1-3": 0,
-    "2-3": 0
-  },
-  "braid_axis_data": {
-    "axis_is_unknot": true,
-    "linking_number_with_each_closure_component": 1,
-    "reason": "Each component of the pure 3-braid closure intersects a meridional disk of the solid torus once positively."
-  },
   "cyclic_combinatorics": {
     "component_relabeling": {
       "1": 2,
@@ -125,26 +115,36 @@
       "3": 1
     },
     "crossing_event_word_rotates_by": 2,
-    "signs_preserved": true,
-    "exact_check_passed": true
+    "exact_check_passed": true,
+    "signs_preserved": true
   },
-  "literature_identification": {
-    "source": "Fiedler and Kurlin, Recognizing Trace Graphs of Closed Braids, Osaka Journal of Mathematics 47 (2010), 885-909, Example 6.2.",
-    "claim_supported": "The closure of (sigma1 sigma2^-1)^3 is the Borromean link.",
-    "url": "https://livrepository.liverpool.ac.uk/3004871/1/trace-graphs-closed-braids.pdf"
-  },
+  "induced_permutation": [
+    1,
+    2,
+    3
+  ],
   "limitations": [
     "This constructs a braid-axis candidate with the required linking numbers, not a proved identification with the fixed axis A from the orbifold action.",
     "The cyclic relabelling check is a combinatorial symmetry of the crossing-event word, not a constructed order-three isometry of the pair (S3, closure union axis).",
     "The six braid crossings are crossings among the three Borromean components; they are not the mixed crossings between the braid axis and those components.",
     "No four-component planar diagram or mixed-crossing count is claimed."
   ],
-  "conclusion": {
-    "candidate_borromean_closure_verified_by_literature": true,
-    "candidate_axis_linking_vector_1_1_1_verified": true,
-    "candidate_braid_word_is_pure": true,
-    "candidate_identified_with_geometric_fixed_axis": false,
-    "mixed_crossing_minimum_attained": false
+  "literature_identification": {
+    "claim_supported": "The closure of (sigma1 sigma2^-1)^3 is the Borromean link.",
+    "source": "Fiedler and Kurlin, Recognizing Trace Graphs of Closed Braids, Osaka Journal of Mathematics 47 (2010), 885-909, Example 6.2.",
+    "url": "https://livrepository.liverpool.ac.uk/3004871/1/trace-graphs-closed-braids.pdf"
   },
+  "pairwise_linking_of_closure_components": {
+    "1-2": 0,
+    "1-3": 0,
+    "2-3": 0
+  },
+  "pairwise_signed_crossing_sums": {
+    "1-2": 0,
+    "1-3": 0,
+    "2-3": 0
+  },
+  "stage": 372,
+  "status": "closed_braid_axis_candidate_combinatorics_certified",
   "verifier": "scripts/borromean_stage372_closed_braid_axis_candidate.py"
 }

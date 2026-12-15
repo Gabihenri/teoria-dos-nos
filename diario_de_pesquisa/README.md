@@ -93,6 +93,7 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa 128 — Teste da identificação marcada da esfera quatro-puncturada para T₄₁ — 14/12/2026](etapa-128-teste-identificacao-marcada-esfera-t41-2026-12-14.md) — distingue a parametrização ilustrativa da Figura 13 da marcação não indicada no diagrama de T₄₁; registra a lacuna e os dados mínimos para fechá-la.
 - [Etapa 129 — Auditoria dos dados brutos KWZ21a para T₄₁ — 14/12/2026](etapa-129-auditoria-dados-brutos-kwz21a-t41-2026-12-14.md) — recupera palavra Morse e orientações usadas no atlas; distingue a normalização de δ da marcação ausente do extremo especial.
 - [Etapa 130 — Equivariância, perda do apontamento e simetria de T₄₁ — 14/12/2026](etapa-130-teste-equivariancia-e-perda-do-apontamento-4_1-2026-12-14.md) — separa naturalidade dos invariantes, perda do extremo na primeira etapa algébrica e simetria geométrica ainda não demonstrada.
+- [Etapa 131 — Grupo de simetrias do tangle T₄₁ e permutação dos extremos — 14/12/2026](etapa-131-grupo-simetrias-tangle-T41-e-permutacao-extremos-2026-12-14.md) — calcula o centralizador da inversão forte em D₄ e a ação da simetria periódica nos quatro extremos; identifica grupo não apontado Z₂ e estabilizador apontado trivial.
 - [Estabilidade local C1 de arcos próprios — 14/12/2026](estabilidade-C1-arcos-2026-12-14.md)
 - [Raio geométrico explícito de estabilidade — 14/12/2026](raio-geometrico-estabilidade-2026-12-14.md)
 - [Auditoria: reach, thickness e estabilidade de arcos — 14/12/2026](auditoria-reach-thickness-arcos-2026-12-14.md)

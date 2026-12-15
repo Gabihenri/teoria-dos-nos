@@ -147,3 +147,5 @@ def main():
 if __name__=="__main__": main()
 
 # Re-run after the Stage 568 workflow and certificate are present on main.
+
+# Verify the finalized Stage 568 certificate after the indexing correction.

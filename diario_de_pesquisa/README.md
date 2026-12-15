@@ -704,3 +704,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa 368 — Código de Gauss orientado com sinais — 15/12/2026](etapa-368-codigo-gauss-assinado-2026-12-15.md)
 
 - [Etapa 369 — Simetria e limite inferior para cruzamentos com o eixo — 15/12/2026](etapa-369-limite-inferior-cruzamentos-eixo-2026-12-15.md)
+
+- [Etapa 370 — Expansão de Magnus da palavra do eixo após preenchimento — 15/12/2026](etapa-370-expansao-magnus-palavra-eixo-2026-12-15.md)

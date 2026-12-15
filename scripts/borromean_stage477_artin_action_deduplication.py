@@ -145,7 +145,7 @@ def main():
     }
     assert all(payload["checks"].values()), payload["checks"]
     out = ROOT / "certificados/borromean_stage477_artin_action_deduplication.json"
-    out.write_text(json.dumps(payload, indent=2, ensure_ascii=False, sort_keys=True) + "\\n")
+    out.write_text(json.dumps(payload, indent=2, ensure_ascii=False, sort_keys=True) + "\n")
     for item in results:
         print(f"n={item['strands']} raw={item['raw_words_enumerated']} "
               f"distinct={item['distinct_braid_elements_by_artin_action']} "

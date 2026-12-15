@@ -8,7 +8,7 @@ A chave do estado é uma partição canônica dos \(2n\) terminais:
 \[
 (T_1,\ldots,T_n,F_1,\ldots,F_n),
 \]
-onde \(T_i\) são os terminais superiores e \(F_i\) os terminais da fronteira corrente. O coeficiente simbólico agrega todos os prefixos de suavizações que induzem a mesma partição.
+onde \(T_i\) são os terminais superiores e \(F_i\) os terminais da fronteira corrente. Na inicialização, identificamos \(T_i\sim F_i\), pois a fronteira corrente coincide fisicamente com a fronteira superior antes de processar o primeiro cruzamento. O coeficiente simbólico agrega todos os prefixos de suavizações que induzem a mesma partição.
 
 ## 2. Transição
 

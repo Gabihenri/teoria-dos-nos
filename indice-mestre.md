@@ -710,3 +710,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 - [Etapa 398 — ponte entre fecho da trança e Wirtinger](diario_de_pesquisa/etapa-398-ponte-fecho-tranca-wirtinger-2026-12-15.md) — sob xᵢ↦mᵢ, nenhum rᵢ é conjugado individualmente a Rⱼ ou Rⱼ⁻¹; isso não decide pertença aos fechos normais. Falta uma transformação de Nielsen/Tietze entre a apresentação candidata e a apresentação semissimplicial reduzida da Etapa 329.
 
 - [Etapa 399 — transporte dos relatores pela marcação de Nielsen](diario_de_pesquisa/etapa-399-transporte-relatores-marcacao-nielsen-2026-12-15.md) — após transportar r₁,r₂,r₃ para a base livre semissimplicial pela aplicação inversa de Nielsen da Etapa 329, nenhum é conjugado individualmente a A, B ou seus inversos. A igualdade dos fechos normais continua em aberto.
+
+- [Etapa 400 — busca limitada de pertença aos fechos normais](diario_de_pesquisa/etapa-400-busca-limitada-fechos-normais-2026-12-15.md) — busca exaustiva de produtos de até dois conjugados, com conjugadores de comprimento até 1, nas duas direções; nenhuma testemunha encontrada. Resultado inconclusivo, sem prova de não pertença.

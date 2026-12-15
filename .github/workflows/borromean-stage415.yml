@@ -1,0 +1,33 @@
+name: Borromean Stage 415 Conjugator Radius One Search
+concurrency:
+  group: borromean-stage415-${{ github.ref }}
+  cancel-in-progress: false
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage415_conjugator_radius_one_search.py"
+      - "certificados/borromean_stage329_explicit_wirtinger_isomorphism.json"
+      - ".github/workflows/borromean-stage415.yml"
+permissions:
+  contents: write
+jobs:
+  verify-stage415:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify bounded conjugator search
+        run: python scripts/borromean_stage415_conjugator_radius_one_search.py
+      - name: Publish certificate
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git pull --rebase origin main
+          git add certificados/borromean_stage415_conjugator_radius_one_search.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Add Stage 415 conjugator search certificate"
+            git push
+          fi

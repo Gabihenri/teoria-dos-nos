@@ -524,3 +524,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 - [Etapa 290 — Fronteiras faciais explícitas e ambiguidade especular — 15/12/2026](diario_de_pesquisa/etapa-290-fronteiras-faciais-espelhamento-meilhan-2026-12-15.md) — registra as oito órbitas faciais triangulares de cada sistema de rotação esférico; mantém explícita a ambiguidade entre espelhos.
 
 - [Etapa 291 — Confronto orientado com a figura de Meilhan e auditoria da convenção — 15/12/2026](diario_de_pesquisa/etapa-291-confronto-orientado-meilhan-2026-12-15.md) — compara os expoentes de conjugação com os dois sistemas espelhados; máscara 7 é selecionada apenas sob calibração explícita; corrige a chave antiga `sign`.
+
+- [Etapa 292 — Derivação local da rotação e da conjugação de Wirtinger](diario_de_pesquisa/etapa-292-derivacao-local-wirtinger-rotacao-2026-12-15.md) — deriva, sob convenções explícitas, a fórmula epsilon = p·sgn det(t_O,t_U), verifica as oito inversões locais e mantém separadas conjugação e writhe; a leitura geométrica independente da figura e a marcação da knot-strand cusp continuam pendentes.

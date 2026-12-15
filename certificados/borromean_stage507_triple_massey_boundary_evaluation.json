@@ -1,0 +1,93 @@
+{
+  "stage": 507,
+  "status": "integral_triple_massey_representative_verified",
+  "ci_run": 49602915353,
+  "ci_artifact_id": 16910751168,
+  "ci_artifact_name": "borromean-stage507-triple-massey-boundary-evaluation",
+  "ci_artifact_zip_sha256": "797283d95c321232e01f0cafb789c17d6010de489ad37608eecc782df9a6fb6c",
+  "ci_artifact_json_sha256": "1e778b0f7c71b39960827ecbde8741af554eb750a1a8b626933a1febf98ebacc",
+  "convention": {
+    "dP12": "u1 cup u2",
+    "dP23": "u2 cup u3",
+    "representative": "u1 cup P23 + P12 cup u3"
+  },
+  "defining_system": {
+    "P12_primitive_denominator": 1,
+    "P12_sha256": "0d41ebeaf9b51e4a32ddfde42509c75694f6381c965b4d52bd1dac257bc24cdb",
+    "P23_primitive_denominator": 1,
+    "P23_sha256": "2661dbb205a9d0b832bf4ea5f35018e393b53f7ac359b4b0f5b9557e3e39a16a"
+  },
+  "massey_cochain": {
+    "degree": 2,
+    "nonzero_triangle_coefficients": 27,
+    "sparse_coefficients_sha256": "b104d6cd6b1d3ddda977a45a0ed16bb5c90626231278a44559cf436a85946216",
+    "closed_on_all_576_tetrahedra": true
+  },
+  "boundary_restriction": {
+    "order": [
+      "boundary 1 (m2)",
+      "boundary 2 (m1)",
+      "boundary 3 (m3)"
+    ],
+    "raw_evaluation_vector": [
+      0,
+      1,
+      1
+    ],
+    "absolute_evaluation_vector": [
+      0,
+      1,
+      1
+    ],
+    "primitive_nonzero_class": true,
+    "components": [
+      {
+        "boundary_component": 1,
+        "matched_meridian_line": "m2",
+        "stage433_orientation_sign_to_meridian": -1,
+        "cells": {
+          "edges": 36,
+          "faces": 24
+        },
+        "fundamental_cycle_sha256": "035bd9a96c2f0af2e426ddf6416411849df9fe7ab24048c1d768f38e464ac962",
+        "massey_evaluation": 0
+      },
+      {
+        "boundary_component": 2,
+        "matched_meridian_line": "m1",
+        "stage433_orientation_sign_to_meridian": -1,
+        "cells": {
+          "edges": 216,
+          "faces": 144
+        },
+        "fundamental_cycle_sha256": "c168c4f4b7446d7068af63a9f149bc2d3dc7c1ef7bb3db5ffeb384c8eb9c827a",
+        "massey_evaluation": 1
+      },
+      {
+        "boundary_component": 3,
+        "matched_meridian_line": "m3",
+        "stage433_orientation_sign_to_meridian": 1,
+        "cells": {
+          "edges": 36,
+          "faces": 24
+        },
+        "fundamental_cycle_sha256": "035bd9a96c2f0af2e426ddf6416411849df9fe7ab24048c1d768f38e464ac962",
+        "massey_evaluation": 1
+      }
+    ]
+  },
+  "checks": {
+    "both_defining_coboundary_equations_verified": true,
+    "massey_representative_is_closed": true,
+    "three_boundary_fundamental_cycles_integral_and_primitive": true,
+    "boundary_evaluation_absolute_vector_is_0_1_1": true,
+    "nonzero_boundary_restriction_is_primitive": true
+  },
+  "limitations": [
+    "Boundary fundamental-cycle orientations were normalized combinatorially; their signs are not yet aligned with the oriented peripheral conventions of the diagram.",
+    "Stage433 matches boundary meridian lines homologically, not by a complete based peripheral conjugacy.",
+    "The cochain representative depends on the Stage506 spanning-tree gauge and primitive choices; the Massey class is independent because its indeterminacy is zero.",
+    "The absolute boundary restriction agrees with the classical Borromean pattern; an oriented sign-by-sign identification remains open."
+  ],
+  "verifier": "scripts/borromean_stage507_triple_massey_boundary_evaluation.py"
+}

@@ -474,3 +474,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 - [Etapa 260 — Confronto entre ocorrências gráficas e vértices combinatórios — 15/12/2026](diario_de_pesquisa/etapa-260-confronto-ocorrencias-graficas-vertices-combinatorios-2026-12-15.md) — registra 13 pontos marcados na Figura 2.3(B) versus 12 classes combinatórias; não infere as identificações.
 
 - [Etapa 261 — Grafo de adjacência dos 24 triângulos da cúspide strand — 15/12/2026](diario_de_pesquisa/etapa-261-grafo-adjacencia-24-triangulos-cuspide-strand-2026-12-15.md) — deriva os 36 pareamentos de lados diretamente dos mapas de face da Tabela 2.2.
+
+- [Etapa 262 — Leitura geométrica ampliada da Figura 2.3(B) — 15/12/2026](diario_de_pesquisa/etapa-262-leitura-geometrica-figura-23b-rotulos-perifericos-2026-12-15.md) — registra μ, λ, r, r′, x, y, p e a correspondência dos oito rótulos de tetraedros; não presume a identificação dos 24 triângulos.

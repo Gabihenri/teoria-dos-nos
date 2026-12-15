@@ -1,0 +1,33 @@
+{
+  "stage": 378,
+  "status": "bounded_nielsen_match_not_found",
+  "search": {
+    "method": "breadth-first bounded elementary Nielsen orbit in Aut(F3)",
+    "generators": ["x1", "x2", "x3"],
+    "elementary_moves": [
+      "invert one basis element",
+      "swap two basis elements",
+      "left-multiply one basis element by another or its inverse",
+      "right-multiply one basis element by another or its inverse"
+    ],
+    "max_depth": 2,
+    "distinct_basis_automorphisms_tested": 645,
+    "new_bases_by_depth": {"0": 1, "1": 30, "2": 614},
+    "relator_comparison": "cyclic conjugacy, allowing inversion and a bijection of the three relators"
+  },
+  "candidate_relator_lengths": {"r1": 16, "r2": 10, "r3": 26},
+  "wirtinger_relator_lengths": {"R1": 10, "R2": 10, "R3": 10},
+  "full_three_relator_cyclic_matches": [],
+  "full_marked_relator_match_found": false,
+  "logical_conclusion": {
+    "nielsen_equivalence_disproved": false,
+    "normal_closure_equality_disproved": false,
+    "reason": "The search covers only Nielsen move depth at most two and demands direct cyclic-conjugacy matching of the three relators. Deeper Nielsen sequences, Andrews-Curtis operations, or other normal-closure witnesses remain possible."
+  },
+  "ci": {
+    "run_id": 49507009330,
+    "url": "https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49507009330",
+    "conclusion": "success"
+  },
+  "verifier": "scripts/borromean_stage378_bounded_nielsen_orbit.py"
+}

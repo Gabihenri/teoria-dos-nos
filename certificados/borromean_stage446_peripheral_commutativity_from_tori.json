@@ -1,5 +1,72 @@
 {
+  "components": [
+    {
+      "boundary_component": 1,
+      "common_basepoint": "883",
+      "commutator_trivial_in_pi1_boundary_torus": true,
+      "commutator_trivial_in_pi1_compact_core": true,
+      "commutator_trivial_in_wirtinger_group_under_fixed_marking": true,
+      "commutator_word": "m3 m1^-1 m3^-1 m1 m3 m1^-1 m3^-1 m1 m2^-1 m1^-1 m3 m1 m3^-1 m2 m1^-1 m3 m1 m3^-1",
+      "commutator_word_length": 18,
+      "longitude_kernel_word": "m3 m1^-1 m3^-1 m1 m2^-1 m3 m1^-1 m3^-1 m1 m2 m1^-1 m3 m1 m3^-1",
+      "matched_meridian": "m2",
+      "meridian_word": "m2 m1^-1 m3 m1 m3^-1",
+      "proof": "The two classes form a Z-basis of H1(T_i;Z), and T_i is a torus. Thus pi1(T_i) is abelian and the corresponding based elements commute. Both loops are transported by the same basepoint path, so their images in pi1(core) still commute. The single fixed Stage 445 marking is an isomorphism, hence preserves this identity.",
+      "same_based_path_to_common_basepoint": true,
+      "torus_homology_basis_verified": true
+    },
+    {
+      "boundary_component": 2,
+      "common_basepoint": "883",
+      "commutator_trivial_in_pi1_boundary_torus": true,
+      "commutator_trivial_in_pi1_compact_core": true,
+      "commutator_trivial_in_wirtinger_group_under_fixed_marking": true,
+      "commutator_word": "m1 m2 m3^-1 m2^-1 m3 m1^-1 m2 m3^-1 m2^-1 m1 m2 m1^-1 m3 m1 m2^-1 m1^-1 m2 m1^-1 m3^-1 m1 m2^-1 m1^-1 m2 m3 m2^-1 m1 m3^-1 m2 m3 m2^-1",
+      "commutator_word_length": 30,
+      "longitude_kernel_word": "m2 m3^-1 m2^-1 m3 m1^-1 m2 m3^-1 m2^-1 m1 m2 m1^-1 m3 m1 m2^-1",
+      "matched_meridian": "m1",
+      "meridian_word": "m1",
+      "proof": "The two classes form a Z-basis of H1(T_i;Z), and T_i is a torus. Thus pi1(T_i) is abelian and the corresponding based elements commute. Both loops are transported by the same basepoint path, so their images in pi1(core) still commute. The single fixed Stage 445 marking is an isomorphism, hence preserves this identity.",
+      "same_based_path_to_common_basepoint": true,
+      "torus_homology_basis_verified": true
+    },
+    {
+      "boundary_component": 3,
+      "common_basepoint": "883",
+      "commutator_trivial_in_pi1_boundary_torus": true,
+      "commutator_trivial_in_pi1_compact_core": true,
+      "commutator_trivial_in_wirtinger_group_under_fixed_marking": true,
+      "commutator_word": "m2 m3^-1 m1 m2^-1 m1^-1 m2 m1 m2^-1 m1^-1 m2 m3^-1 m2^-1 m1 m2 m1^-1 m3 m2^-1 m1 m2 m1^-1 m3 m2^-1",
+      "commutator_word_length": 22,
+      "longitude_kernel_word": "m2 m3^-1 m1 m2^-1 m1^-1 m2 m3^-1 m1 m2^-1 m1^-1 m2 m3 m2^-1 m1 m2 m1^-1 m3 m2^-1",
+      "matched_meridian": "m3",
+      "meridian_word": "m1 m2 m1^-1 m3 m2^-1",
+      "proof": "The two classes form a Z-basis of H1(T_i;Z), and T_i is a torus. Thus pi1(T_i) is abelian and the corresponding based elements commute. Both loops are transported by the same basepoint path, so their images in pi1(core) still commute. The single fixed Stage 445 marking is an isomorphism, hence preserves this identity.",
+      "same_based_path_to_common_basepoint": true,
+      "torus_homology_basis_verified": true
+    }
+  ],
+  "fixed_global_marking": "component_markings['1']",
+  "limitations": [
+    "No explicit product of conjugates of the three Wirtinger relators (van Kampen certificate) is constructed in this stage.",
+    "The meridian conjugacy identifications for boundary components 1 and 3 remain open.",
+    "The preferred-longitude word identifications for boundary components 2 and 3 remain open; boundary 1 has the positive conjugacy-to-inverse certificate from Stage 445.",
+    "No ambient isotopy or diagram-to-triangulation homeomorphism is constructed."
+  ],
+  "logical_scope": "This proves the three based meridian/primitive-kernel-longitude pairs commute in the group of the compact core and in the single globally marked Wirtinger presentation. It does not by itself identify every based meridian with its named Wirtinger generator or every longitude with a chosen preferred-longitude word.",
+  "source_certificates": {
+    "stage422": "certificados/borromean_stage422_all_cusp_tori.json",
+    "stage434": "certificados/borromean_stage434_integral_peripheral_bases.json",
+    "stage435": "certificados/borromean_stage435_oriented_boundary_fundamental_cycles.json",
+    "stage437": "certificados/borromean_stage437_ambient_induced_boundary_orientations.json",
+    "stage438": "certificados/borromean_stage438_based_peripheral_words_all_tori.json",
+    "stage445": "certificados/borromean_stage445_common_marking_peripheral_audit.json"
+  },
   "stage": 446,
-  "status": "execution_pending",
-  "verifier": "scripts/borromean_stage446_peripheral_commutativity_from_tori.py"
+  "status": "verified_peripheral_commutativity_for_all_three_boundary_tori",
+  "theorem": "For each i, the two Stage 434 peripheral classes form an integral basis of H1(T_i;Z). Since T_i is a torus, its fundamental group is canonically isomorphic to H1(T_i;Z), hence is abelian. The based representatives from Stage 438 use the same path from the boundary basepoint to the common core basepoint, so their images commute in pi1(core). The Stage 445 fixed marking is a group isomorphism and carries each commutator to the identity in the Wirtinger group.",
+  "verifier": "scripts/borromean_stage446_peripheral_commutativity_from_tori.py",
+  "workflow_run": 49534830597,
+  "job_id": 152508307950,
+  "workflow_url": "https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49534830597"
 }

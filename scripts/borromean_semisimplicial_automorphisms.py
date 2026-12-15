@@ -193,7 +193,7 @@ def main():
             assert len(image_ids) == 1
             induced.append(next(iter(image_ids)))
         assert induced[strand_id] == strand_id
-        assert set(induced[crossing_ids]) == set(crossing_ids)
+        assert {induced[i] for i in crossing_ids} == set(crossing_ids)
         cusp_actions.add(tuple(induced))
         strand_stabilizer += 1
         if induced[crossing_ids[0]] == crossing_ids[1]:

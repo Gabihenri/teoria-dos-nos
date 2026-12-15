@@ -1,0 +1,301 @@
+{
+  "candidate_markings": {
+    "1": {
+      "candidate_longitude_vector": [
+        1,
+        1,
+        -1
+      ],
+      "checks": {
+        "D_is_single_component_sign_reversal": true,
+        "F_is_signed_permutation": true,
+        "corrected_action_equals_geometric_sigma_on_H1": true,
+        "corrected_longitude_equals_positive_linking_vector": true
+      },
+      "corrected_candidate_gamma_on_H1": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "corrected_candidate_longitude_vector": [
+        1,
+        1,
+        1
+      ],
+      "generator_map_matrix_F": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          -1
+        ]
+      ],
+      "single_component_orientation_matrix_D": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          -1
+        ]
+      ],
+      "transported_candidate_gamma_on_H1": [
+        [
+          0,
+          0,
+          -1
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          -1,
+          0
+        ]
+      ]
+    },
+    "2": {
+      "candidate_longitude_vector": [
+        -1,
+        1,
+        1
+      ],
+      "checks": {
+        "D_is_single_component_sign_reversal": true,
+        "F_is_signed_permutation": true,
+        "corrected_action_equals_geometric_sigma_on_H1": true,
+        "corrected_longitude_equals_positive_linking_vector": true
+      },
+      "corrected_candidate_gamma_on_H1": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "corrected_candidate_longitude_vector": [
+        1,
+        1,
+        1
+      ],
+      "generator_map_matrix_F": [
+        [
+          0,
+          0,
+          -1
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "single_component_orientation_matrix_D": [
+        [
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "transported_candidate_gamma_on_H1": [
+        [
+          0,
+          0,
+          -1
+        ],
+        [
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ]
+    },
+    "3": {
+      "candidate_longitude_vector": [
+        1,
+        -1,
+        1
+      ],
+      "checks": {
+        "D_is_single_component_sign_reversal": true,
+        "F_is_signed_permutation": true,
+        "corrected_action_equals_geometric_sigma_on_H1": true,
+        "corrected_longitude_equals_positive_linking_vector": true
+      },
+      "corrected_candidate_gamma_on_H1": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "corrected_candidate_longitude_vector": [
+        1,
+        1,
+        1
+      ],
+      "generator_map_matrix_F": [
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          -1
+        ],
+        [
+          1,
+          0,
+          0
+        ]
+      ],
+      "single_component_orientation_matrix_D": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          -1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "transported_candidate_gamma_on_H1": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          -1,
+          0
+        ]
+      ]
+    }
+  },
+  "conclusion": "For each of the three certified cyclic component markings, the transported candidate order-three action differs from the geometric cyclic action by signs on exactly one target meridian. Reversing that one meridian orientation conjugates the signed action matrix to the geometric 3-cycle and simultaneously changes the candidate longitude homology vector to (1,1,1). Thus the Stage 411 homological discrepancy is removable at the level of signed H1 data by one component orientation reversal.",
+  "conventions": {
+    "basis": "ordered Wirtinger meridians (m1,m2,m3)",
+    "candidate_gamma": "x1->x2, x2->x3, x3->x1 on H1",
+    "geometric_sigma": "m1->m2, m2->m3, m3->m1 on H1",
+    "matrix_convention": "columns are images of basis vectors"
+  },
+  "geometric_sigma_H1": [
+    [
+      0,
+      0,
+      1
+    ],
+    [
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0
+    ]
+  ],
+  "inputs": [
+    "certificados/borromean_stage373_braid_axis_peripheral_group.json",
+    "certificados/borromean_stage397_marked_action_peripheral_comparison.json",
+    "certificados/borromean_stage411_axis_longitude_peripheral_marking.json"
+  ],
+  "limitations": [
+    "The diagonal sign correction is currently a change of peripheral orientation coordinates on H1, not yet a certified automorphism of the Borromean group or a homeomorphism of its exterior.",
+    "No based-word conjugacy between the full candidate and geometric actions has been proved.",
+    "No lift of the sign correction to the full peripheral torus systems (meridian and longitude together) is certified here.",
+    "No isomorphism of the unfilled four-component exterior groups preserving all peripheral subgroups is established.",
+    "No equivariant ambient isotopy of the four-component links is established."
+  ],
+  "next_question": "Does the required single-component sign reversal lift to one of the certified automorphisms of the Borromean group/face-pairing complex, with the induced longitude sign and based peripheral paths?",
+  "stage": 412,
+  "status": "homological_orientation_correction_found_lift_to_group_unverified"
+}

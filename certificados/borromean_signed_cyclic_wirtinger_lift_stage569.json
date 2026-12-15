@@ -1,1 +1,347 @@
-{"stage":569,"status":"pending_generation_by_verifier","verifier":"scripts/borromean_signed_cyclic_wirtinger_lift_stage569.py"}
+{
+  "stage": 569,
+  "status": "signed_cyclic_monomial_lift_audit_completed_nontrivial_corrections_fail",
+  "inputs": [
+    "certificados/borromean_stage329_explicit_wirtinger_isomorphism.json",
+    "certificados/borromean_stage412_signed_cyclic_action_h1.json",
+    "certificados/borromean_stage421_cyclic_peripheral_symmetry.json"
+  ],
+  "presentation": {
+    "generators": [
+      "m1",
+      "m2",
+      "m3"
+    ],
+    "relators": [
+      "R1",
+      "R2",
+      "R3"
+    ],
+    "equivalence_test": "relator images must match the defining relator set bijectively up to cyclic conjugacy and inversion"
+  },
+  "signed_cyclic_maps": [
+    {
+      "edge_signs_m1_to_m2_m2_to_m3_m3_to_m1": [
+        -1,
+        -1,
+        -1
+      ],
+      "generator_images": {
+        "m1": [
+          -2
+        ],
+        "m2": [
+          -3
+        ],
+        "m3": [
+          -1
+        ]
+      },
+      "relator_matches": [
+        [],
+        [],
+        []
+      ],
+      "relators_preserved_bijectively": false,
+      "inverse_relator_matches": [
+        [],
+        [],
+        []
+      ],
+      "inverse_preserves_relators_bijectively": false,
+      "signed_cycle_has_order_three": false,
+      "signed_cycle_has_order_six": true,
+      "is_single_component_basis_reversal_conjugate": false,
+      "candidate_group_automorphism_certified": false
+    },
+    {
+      "edge_signs_m1_to_m2_m2_to_m3_m3_to_m1": [
+        -1,
+        -1,
+        1
+      ],
+      "generator_images": {
+        "m1": [
+          -2
+        ],
+        "m2": [
+          -3
+        ],
+        "m3": [
+          1
+        ]
+      },
+      "relator_matches": [
+        [],
+        [],
+        []
+      ],
+      "relators_preserved_bijectively": false,
+      "inverse_relator_matches": [
+        [],
+        [],
+        []
+      ],
+      "inverse_preserves_relators_bijectively": false,
+      "signed_cycle_has_order_three": true,
+      "signed_cycle_has_order_six": false,
+      "is_single_component_basis_reversal_conjugate": true,
+      "candidate_group_automorphism_certified": false
+    },
+    {
+      "edge_signs_m1_to_m2_m2_to_m3_m3_to_m1": [
+        -1,
+        1,
+        -1
+      ],
+      "generator_images": {
+        "m1": [
+          -2
+        ],
+        "m2": [
+          3
+        ],
+        "m3": [
+          -1
+        ]
+      },
+      "relator_matches": [
+        [],
+        [],
+        []
+      ],
+      "relators_preserved_bijectively": false,
+      "inverse_relator_matches": [
+        [],
+        [],
+        []
+      ],
+      "inverse_preserves_relators_bijectively": false,
+      "signed_cycle_has_order_three": true,
+      "signed_cycle_has_order_six": false,
+      "is_single_component_basis_reversal_conjugate": true,
+      "candidate_group_automorphism_certified": false
+    },
+    {
+      "edge_signs_m1_to_m2_m2_to_m3_m3_to_m1": [
+        -1,
+        1,
+        1
+      ],
+      "generator_images": {
+        "m1": [
+          -2
+        ],
+        "m2": [
+          3
+        ],
+        "m3": [
+          1
+        ]
+      },
+      "relator_matches": [
+        [
+          2
+        ],
+        [],
+        []
+      ],
+      "relators_preserved_bijectively": false,
+      "inverse_relator_matches": [
+        [],
+        [
+          1
+        ],
+        []
+      ],
+      "inverse_preserves_relators_bijectively": false,
+      "signed_cycle_has_order_three": false,
+      "signed_cycle_has_order_six": true,
+      "is_single_component_basis_reversal_conjugate": false,
+      "candidate_group_automorphism_certified": false
+    },
+    {
+      "edge_signs_m1_to_m2_m2_to_m3_m3_to_m1": [
+        1,
+        -1,
+        -1
+      ],
+      "generator_images": {
+        "m1": [
+          2
+        ],
+        "m2": [
+          -3
+        ],
+        "m3": [
+          -1
+        ]
+      },
+      "relator_matches": [
+        [],
+        [],
+        []
+      ],
+      "relators_preserved_bijectively": false,
+      "inverse_relator_matches": [
+        [],
+        [],
+        []
+      ],
+      "inverse_preserves_relators_bijectively": false,
+      "signed_cycle_has_order_three": true,
+      "signed_cycle_has_order_six": false,
+      "is_single_component_basis_reversal_conjugate": true,
+      "candidate_group_automorphism_certified": false
+    },
+    {
+      "edge_signs_m1_to_m2_m2_to_m3_m3_to_m1": [
+        1,
+        -1,
+        1
+      ],
+      "generator_images": {
+        "m1": [
+          2
+        ],
+        "m2": [
+          -3
+        ],
+        "m3": [
+          1
+        ]
+      },
+      "relator_matches": [
+        [],
+        [
+          3
+        ],
+        []
+      ],
+      "relators_preserved_bijectively": false,
+      "inverse_relator_matches": [
+        [],
+        [],
+        [
+          2
+        ]
+      ],
+      "inverse_preserves_relators_bijectively": false,
+      "signed_cycle_has_order_three": false,
+      "signed_cycle_has_order_six": true,
+      "is_single_component_basis_reversal_conjugate": false,
+      "candidate_group_automorphism_certified": false
+    },
+    {
+      "edge_signs_m1_to_m2_m2_to_m3_m3_to_m1": [
+        1,
+        1,
+        -1
+      ],
+      "generator_images": {
+        "m1": [
+          2
+        ],
+        "m2": [
+          3
+        ],
+        "m3": [
+          -1
+        ]
+      },
+      "relator_matches": [
+        [],
+        [],
+        [
+          1
+        ]
+      ],
+      "relators_preserved_bijectively": false,
+      "inverse_relator_matches": [
+        [
+          3
+        ],
+        [],
+        []
+      ],
+      "inverse_preserves_relators_bijectively": false,
+      "signed_cycle_has_order_three": false,
+      "signed_cycle_has_order_six": true,
+      "is_single_component_basis_reversal_conjugate": false,
+      "candidate_group_automorphism_certified": false
+    },
+    {
+      "edge_signs_m1_to_m2_m2_to_m3_m3_to_m1": [
+        1,
+        1,
+        1
+      ],
+      "generator_images": {
+        "m1": [
+          2
+        ],
+        "m2": [
+          3
+        ],
+        "m3": [
+          1
+        ]
+      },
+      "relator_matches": [
+        [
+          2
+        ],
+        [
+          3
+        ],
+        [
+          1
+        ]
+      ],
+      "relators_preserved_bijectively": true,
+      "inverse_relator_matches": [
+        [
+          3
+        ],
+        [
+          1
+        ],
+        [
+          2
+        ]
+      ],
+      "inverse_preserves_relators_bijectively": true,
+      "signed_cycle_has_order_three": true,
+      "signed_cycle_has_order_six": false,
+      "is_single_component_basis_reversal_conjugate": false,
+      "candidate_group_automorphism_certified": true
+    }
+  ],
+  "summary": {
+    "signed_cyclic_maps_tested": 8,
+    "maps_with_order_three": 4,
+    "maps_with_order_six": 4,
+    "maps_preserving_relator_set_bijectively": 1,
+    "only_certified_map_signs": [
+      1,
+      1,
+      1
+    ],
+    "single_component_basis_reversal_conjugates_tested": 3,
+    "single_component_corrections_lift_as_signed_generator_permutations": 0
+  },
+  "conclusion": [
+    "The unsigned cycle m1->m2, m2->m3, m3->m1 is a presentation automorphism, agreeing with the Stage 421 algebraic action.",
+    "All three signed cycles obtained by conjugating the ordinary cycle with a reversal of exactly one meridian have order three on H1, but none maps the Wirtinger relator set to itself up to cyclic conjugacy/inversion.",
+    "Thus the Stage 412 correction does not lift by a simple signed permutation of the Wirtinger generators.",
+    "This is not a no-go theorem for arbitrary group automorphisms: generator images involving nontrivial conjugating words or more general words remain untested."
+  ],
+  "limitations": [
+    "Only the eight signed cyclic monomial maps are classified, not all automorphisms of the Borromean group.",
+    "Relator preservation establishes an automorphism only for the maps passing both forward and inverse relator-set tests.",
+    "The algebraic candidate longitudes for components 2 and 3 from Stage 421 are not independently identified with geometric preferred longitudes.",
+    "No based peripheral-path transport, four-component exterior group lift, or equivariant ambient isotopy is established."
+  ],
+  "next_question": "Can a non-monomial automorphism, with conjugated generator images, realize the H1 sign correction while transporting the full meridian-longitude pairs?",
+  "verifier": "scripts/borromean_signed_cyclic_wirtinger_lift_stage569.py"
+}

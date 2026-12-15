@@ -1,9 +1,13 @@
 #!/usr/bin/env python3
 """Stage 500: deterministic resource and partition plan for the remaining Stage486 shards."""
 from __future__ import annotations
-import argparse, json
+import argparse, json, hashlib
 from pathlib import Path
-from borromean_stage480_one_step_braid_rewrites import canonical_conjugators, representative_digest
+from borromean_stage480_one_step_braid_rewrites import canonical_conjugators
+
+def representative_digest(words):
+    encoded=json.dumps([[list(letter) for letter in word] for word in words],separators=(',',':'),ensure_ascii=True).encode('utf-8')
+    return hashlib.sha256(encoded).hexdigest()
 
 OBSERVED = [
     {"shard":0,"roots":8,"profile_evaluations":116864,"elapsed_seconds":147.282,"max_rss_kb":None,"source_run":49582020030},

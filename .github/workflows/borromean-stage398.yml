@@ -1,0 +1,30 @@
+name: Borromean Stage 398 Candidate Wirtinger Normal Closure
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage398_candidate_wirtinger_normal_closure.py"
+      - "certificados/borromean_stage398_candidate_wirtinger_normal_closure.json"
+      - "certificados/borromean_stage329_explicit_wirtinger_isomorphism.json"
+      - "certificados/borromean_stage373_braid_axis_peripheral_group.json"
+      - ".github/workflows/borromean-stage398.yml"
+permissions:
+  contents: write
+jobs:
+  verify-stage398:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python scripts/borromean_stage398_candidate_wirtinger_normal_closure.py
+      - name: Commit generated certificate
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add certificados/borromean_stage398_candidate_wirtinger_normal_closure.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Add Stage 398 normal closure comparison certificate"
+            git push
+          fi

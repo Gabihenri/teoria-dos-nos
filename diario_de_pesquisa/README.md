@@ -421,3 +421,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 
 
 - [Etapa 210 — Mildness dos Borromeanos e classificação racional do peso nove — 14/12/2026](etapa-210-mildness-classificacao-racional-peso-nove-2026-12-14.md) — apresentação mild de 3 geradores/2 relatores, Hilbert–PBW e dimensão racional 940 no grau nove.
+
+- [Etapa 211 — Critério integral e ausência de torção nas camadas dos Borromeanos — 15/12/2026](etapa-211-criterio-integral-torsao-borromeanos-2026-12-15.md) — estende a mildness a todas as características pelo certificado combinatório de Anick e prova que as camadas da série central inferior são livres abelianas; em particular, G₉/G₁₀ ≅ Z⁹⁴⁰.

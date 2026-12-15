@@ -1,0 +1,185 @@
+{
+  "stage": 580,
+  "status": "three_cell_bounded_van_kampen_test_completed",
+  "input": "certificados/borromean_stage329_explicit_wirtinger_isomorphism.json",
+  "candidate_family": "pure signed cyclic permutations m_i -> m_(i+1)^epsilon_i",
+  "sign_patterns": [
+    [
+      1,
+      -1,
+      -1
+    ],
+    [
+      -1,
+      1,
+      -1
+    ],
+    [
+      -1,
+      -1,
+      1
+    ]
+  ],
+  "search": {
+    "pure_maps_tested": 3,
+    "generator_conjugators": "none",
+    "cell_conjugator_radius": 2,
+    "reduced_cell_conjugators": 37,
+    "oriented_conjugate_cells": 222,
+    "distinct_one_cell_words": 222,
+    "distinct_words_in_at_most_two_cell_dictionary": 49279,
+    "maximum_cells_per_word": 3,
+    "membership_algorithm": "Exact free reduction; test <=2-cell dictionary, then split off each possible first cell and test the remainder in the <=2-cell dictionary."
+  },
+  "summary": {
+    "pure_maps_tested": 3,
+    "maps_passing_all_forward_relators": 0,
+    "maps_passing_all_inverse_relators": 0,
+    "maps_passing_two_sided_bounded_presentation_test": 0,
+    "full_normal_closure_decided": false,
+    "free_group_automorphism_for_pure_maps": true
+  },
+  "results": [
+    {
+      "signs": [
+        1,
+        -1,
+        -1
+      ],
+      "forward_relators": [
+        {
+          "relator": "R1",
+          "image_length": 10,
+          "witness": null
+        },
+        {
+          "relator": "R2",
+          "image_length": 10,
+          "witness": null
+        },
+        {
+          "relator": "R3",
+          "image_length": 10,
+          "witness": null
+        }
+      ],
+      "inverse_relators": [
+        {
+          "relator": "R1",
+          "inverse_image_length": 10,
+          "witness": null
+        },
+        {
+          "relator": "R2",
+          "inverse_image_length": 10,
+          "witness": null
+        },
+        {
+          "relator": "R3",
+          "inverse_image_length": 10,
+          "witness": null
+        }
+      ],
+      "all_forward_relators_pass": false,
+      "all_inverse_relators_pass": false,
+      "two_sided_bounded_presentation_test": false
+    },
+    {
+      "signs": [
+        -1,
+        1,
+        -1
+      ],
+      "forward_relators": [
+        {
+          "relator": "R1",
+          "image_length": 10,
+          "witness": null
+        },
+        {
+          "relator": "R2",
+          "image_length": 10,
+          "witness": null
+        },
+        {
+          "relator": "R3",
+          "image_length": 10,
+          "witness": null
+        }
+      ],
+      "inverse_relators": [
+        {
+          "relator": "R1",
+          "inverse_image_length": 10,
+          "witness": null
+        },
+        {
+          "relator": "R2",
+          "inverse_image_length": 10,
+          "witness": null
+        },
+        {
+          "relator": "R3",
+          "inverse_image_length": 10,
+          "witness": null
+        }
+      ],
+      "all_forward_relators_pass": false,
+      "all_inverse_relators_pass": false,
+      "two_sided_bounded_presentation_test": false
+    },
+    {
+      "signs": [
+        -1,
+        -1,
+        1
+      ],
+      "forward_relators": [
+        {
+          "relator": "R1",
+          "image_length": 10,
+          "witness": null
+        },
+        {
+          "relator": "R2",
+          "image_length": 10,
+          "witness": null
+        },
+        {
+          "relator": "R3",
+          "image_length": 10,
+          "witness": null
+        }
+      ],
+      "inverse_relators": [
+        {
+          "relator": "R1",
+          "inverse_image_length": 10,
+          "witness": null
+        },
+        {
+          "relator": "R2",
+          "inverse_image_length": 10,
+          "witness": null
+        },
+        {
+          "relator": "R3",
+          "inverse_image_length": 10,
+          "witness": null
+        }
+      ],
+      "all_forward_relators_pass": false,
+      "all_inverse_relators_pass": false,
+      "two_sided_bounded_presentation_test": false
+    }
+  ],
+  "limitations": [
+    "Only the three pure signed cyclic representatives are tested; no nonempty generator conjugators are included.",
+    "Each van Kampen word is limited to a product of at most three conjugates of defining relators or inverses.",
+    "Cell conjugators have reduced length at most two.",
+    "Membership failure excludes only this finite certificate budget, not the full normal closure.",
+    "Passing the relator tests proves a presentation endomorphism only when all relators and inverse images pass; it does not by itself construct an ambient homeomorphism.",
+    "No simultaneous based peripheral transport is tested in this stage."
+  ],
+  "next": "If any pure representative survives, extend its explicit fillings to simultaneous based peripheral meridian-longitude transport; if none survives, increase the cell budget selectively or change the algebraic representation."
+}

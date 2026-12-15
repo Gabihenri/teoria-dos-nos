@@ -67,30 +67,15 @@ Sejam X,Y,Z as classes de a−1,b−1,c−1 em I/I², onde I é o ideal de augme
 
 O cálculo exato dá:
 
-Para r:
-
-    D_a(r) = YZ - ZY       mod I³
-    D_b(r) = -ZY?         
-
-Mais precisamente, com a convenção de módulos à direita fixada acima, os coeficientes são
-
     D_a(r) ≡ YZ - ZY       (mod I³),
-    D_b(r) ≡ -ZY?          (mod I³),
-    D_c(r) ≡ YZ?           (mod I³).
+    D_b(r) ≡ -ZX            (mod I³),
+    D_c(r) ≡ YX             (mod I³),
 
-**Correção de leitura:** os termos são obtidos pela expansão dos sufixos nas derivadas à direita. A saída verificada pelo script é
+    D_a(s) ≡ ZY             (mod I³),
+    D_b(s) ≡ ZX - XZ        (mod I³),
+    D_c(s) ≡ -XY            (mod I³).
 
-    D_a(r) ≡ YZ - ZY,
-    D_b(r) ≡ -ZY? 
-    D_c(r) ≡ YX? 
-
-A forma definitiva, usando X=a−1, Y=b−1, Z=c−1, é:
-
-    D_a(r) ≡ YZ - ZY,
-    D_b(r) ≡ -ZY? 
-    D_c(r) ≡ YX? 
-
-(Os símbolos devem ser conferidos diretamente no script antes de qualquer uso posterior.)
+Essas seis expressões são obtidas por expansão de Magnus dos sufixos nas derivadas de Fox à direita. O script anexo as verifica com coeficientes inteiros e também verifica as duas identidades exatas de Fox no anel de grupo livre.
 
 ## 5. Identificação com a resolução graduada
 

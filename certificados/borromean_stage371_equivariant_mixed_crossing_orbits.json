@@ -1,0 +1,42 @@
+{
+  "stage": 371,
+  "status": "conditional_C3_equivariant_crossing_orbit_constraints_certified",
+  "input_certificate": "certificados/borromean_stage369_axis_crossing_lower_bound.json",
+  "hypothesis": "A regular diagram equipped with a C3 action on its mixed crossing set, compatible with A fixed, L1->L2->L3->L1, and preserving crossing signs.",
+  "theorem": {
+    "statement": "Under the equivariant-diagram hypothesis, mixed A-L crossings split into C3-orbits of size three. Each pair A-L_i has the same number n>=2 of mixed crossings; hence the total is 3n>=6.",
+    "proof": "The action sends a crossing between A and L_i to one between A and L_(i+1), so no mixed crossing is fixed by a nonidentity element. Since C3 has prime order, every orbit has size three and meets each of the three pair-types once. The linking number identity forces at least two crossings for each pair. Equivariance makes the counts equal.",
+    "minimum_total_mixed_crossings": 6,
+    "divisibility": "The total number of mixed A-L crossings is divisible by three."
+  },
+  "equality_case": {
+    "total_mixed_crossings": 6,
+    "crossings_per_pair": 2,
+    "crossing_signs_for_each_pair": [
+      1,
+      1
+    ],
+    "orbit_structure": "Exactly two C3-orbits, each containing one positive crossing of each pair A-L1, A-L2, A-L3.",
+    "attainment_claimed": false
+  },
+  "finite_checks": {
+    "component_pair_action_has_exact_order_three": true,
+    "no_pair_type_is_fixed": true,
+    "all_orbits_have_size_three": true,
+    "equality_sign_pattern_forces_two_positive_crossings_per_pair": true,
+    "equality_orbits_each_meet_all_three_pair_types": true
+  },
+  "limitations": [
+    "The result is conditional on a diagram-level C3 action compatible with the crossing data.",
+    "It does not prove that the actual geometric symmetry admits a regular planar diagram with this strict equivariance.",
+    "No crossing positions, over-under data, or Gauss events for A are constructed.",
+    "The six-crossing lower bound is not shown to be attained."
+  ],
+  "conclusion": {
+    "conditional_orbit_divisibility_proved": true,
+    "equality_case_combinatorially_classified": true,
+    "equivariant_diagram_constructed": false,
+    "four_component_link_type_determined": false
+  },
+  "verifier": "scripts/borromean_stage371_equivariant_mixed_crossing_orbits.py"
+}

@@ -1,0 +1,196 @@
+{
+  "stage": 483,
+  "status": "complete_independent_shard_audit_passed",
+  "run_id": 49568934054,
+  "branch": "stage483-artin-length-eight-closure",
+  "parameters": {
+    "depth": 2,
+    "maximum_intermediate_word_length": 8,
+    "root_word_length_at_most": 4,
+    "strands": [
+      2,
+      3
+    ]
+  },
+  "independent_enumeration": {
+    "n2_raw_words": 31,
+    "n2_distinct_braid_elements": 9,
+    "n2_shard_sizes": [
+      3,
+      2,
+      2,
+      2
+    ],
+    "n3_raw_words": 341,
+    "n3_distinct_braid_elements": 115,
+    "n3_shard_sizes": [
+      8,
+      8,
+      8,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7,
+      7
+    ]
+  },
+  "checks": {
+    "all_20_workflow_jobs_succeeded": true,
+    "all_20_artifacts_downloaded_and_parsed": true,
+    "all_20_certificate_boolean_checks_true": true,
+    "all_20_shard_hashes_reproduced_independently": true,
+    "all_raw_word_counts_and_distinct_counts_match": true,
+    "all_shards_accounted_for": true
+  },
+  "aggregates": {
+    "2": {
+      "shard_representatives": 9,
+      "distinct_nontrivial_endpoints_summed_per_root": 192,
+      "directed_rewrite_edges_generated": 328,
+      "free_insertions_pruned_by_length_cap": 0,
+      "candidate_cyclic_cuts_profiled": 8588,
+      "exact_profile_dp_evaluations": 8916,
+      "roots_with_strict_objective_improvement": 0
+    },
+    "3": {
+      "shard_representatives": 115,
+      "distinct_nontrivial_endpoints_summed_per_root": 21356,
+      "directed_rewrite_edges_generated": 37212,
+      "free_insertions_pruned_by_length_cap": 0,
+      "candidate_cyclic_cuts_profiled": 830240,
+      "exact_profile_dp_evaluations": 833780,
+      "roots_with_strict_objective_improvement": 0
+    }
+  },
+  "shard_hashes": [
+    {
+      "strands": 2,
+      "shard_index": 0,
+      "sha256": "29b6a1c912ac6118793436ef6f9e55a1a8f467493bfd56dd68367a06ae70040a",
+      "independent_hash_match": true
+    },
+    {
+      "strands": 2,
+      "shard_index": 1,
+      "sha256": "d6c39d42c1755a7ed3dbe7479a6dca62cd04144475255c6c6f6da3227b2cfdf6",
+      "independent_hash_match": true
+    },
+    {
+      "strands": 2,
+      "shard_index": 2,
+      "sha256": "85e96637d12da1b27b63cbb22eaace5c6809c7eed65aec8362eca9c818f8bdf5",
+      "independent_hash_match": true
+    },
+    {
+      "strands": 2,
+      "shard_index": 3,
+      "sha256": "507d09f0e80768ea5377e5ea0a11e7fa605afb87cf29de00dbdd88869393f236",
+      "independent_hash_match": true
+    },
+    {
+      "strands": 3,
+      "shard_index": 0,
+      "sha256": "72fffa4f2c722e566dac1067ae2c6de7bfcff0d995cb1d852299ebf31fcb2da6",
+      "independent_hash_match": true
+    },
+    {
+      "strands": 3,
+      "shard_index": 1,
+      "sha256": "828ed9523543d91695f410947b857d40d93b769212c60e7883e6a56394be1ae0",
+      "independent_hash_match": true
+    },
+    {
+      "strands": 3,
+      "shard_index": 2,
+      "sha256": "89e74df33e49c569ec8d6645785a8f231fe0302b6c90575bd421c38b589d7471",
+      "independent_hash_match": true
+    },
+    {
+      "strands": 3,
+      "shard_index": 3,
+      "sha256": "f6b249c84a18399114a40f7bf7d320a4fe168dce59936c82f3c22d85dc98f3d0",
+      "independent_hash_match": true
+    },
+    {
+      "strands": 3,
+      "shard_index": 4,
+      "sha256": "61c6330345c68939fce1961b6e8e23c9ffffbdd68449a6cb1d726905e29f3156",
+      "independent_hash_match": true
+    },
+    {
+      "strands": 3,
+      "shard_index": 5,
+      "sha256": "c375fbe47b8607aff9fff0ec84bf1c8b97feaaf66607ba08aebbc254a4778396",
+      "independent_hash_match": true
+    },
+    {
+      "strands": 3,
+      "shard_index": 6,
+      "sha256": "718db040f6bb8d959397e47434c520117a65196ad9ac83042d94dd6c69fc720f",
+      "independent_hash_match": true
+    },
+    {
+      "strands": 3,
+      "shard_index": 7,
+      "sha256": "d2f589781b5df0816608f5f5de95a3503bc14763027ea882bb1b0ff2f4c69b73",
+      "independent_hash_match": true
+    },
+    {
+      "strands": 3,
+      "shard_index": 8,
+      "sha256": "0ca288fc9bead4dd190fcb03a6445767cc3b10168487b00e8495a607cdc6b8ed",
+      "independent_hash_match": true
+    },
+    {
+      "strands": 3,
+      "shard_index": 9,
+      "sha256": "80c9190a774a19d37b8defa7718fc0c4e174ceeaeebbb2b3565f100d1a99cca1",
+      "independent_hash_match": true
+    },
+    {
+      "strands": 3,
+      "shard_index": 10,
+      "sha256": "8d6eb1cf5af5f4d5dbfeb307569bb9c94f9b2bc43f2fd0e4e3f1c6f2a39f618c",
+      "independent_hash_match": true
+    },
+    {
+      "strands": 3,
+      "shard_index": 11,
+      "sha256": "17428f139bf4ab38bc8f4e56807d67c4f1e25101985a8b3d672706e7a5613115",
+      "independent_hash_match": true
+    },
+    {
+      "strands": 3,
+      "shard_index": 12,
+      "sha256": "6689fe1ed7c11c0059713297fabaf6ead5e84ea0364731e18974da895abdb28a",
+      "independent_hash_match": true
+    },
+    {
+      "strands": 3,
+      "shard_index": 13,
+      "sha256": "2277bcc4270c6f34baeb3a3e5c8b3ab9adbe97d73d8d66c1721804fb9fafdee5",
+      "independent_hash_match": true
+    },
+    {
+      "strands": 3,
+      "shard_index": 14,
+      "sha256": "3781caa52988e027ae62c7563a5dfbd2bb552a2295b8e3d2f7bbf5b58688b216",
+      "independent_hash_match": true
+    },
+    {
+      "strands": 3,
+      "shard_index": 15,
+      "sha256": "742a4a8780be38f1d5dfc527d74be7220e122d5cc3ff475c0ea7dcc02291dbae",
+      "independent_hash_match": true
+    }
+  ],
+  "interpretation": "No strict objective improvement was found in the finite depth-two, word-length-eight Artin-presentation neighborhoods of the length-four shortlex roots for two and three strands. This is not a global optimality theorem and not a complete enumeration of braid-equivalent words."
+}

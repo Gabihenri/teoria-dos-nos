@@ -62,3 +62,8 @@ Se uma subdivisão finita uniforme não resolver todas as identificações, regi
 - D. Ibarra, D. V. Mathews e J. S. Purcell, “On Geometric Triangulations of Double Twist Knots”, arXiv:2504.09901, seção 2.1, Tabela 2.2 e Figura 2.3. Os emparelhamentos são dados importados da fonte; a auditoria de incidências é nossa verificação computacional.
 
 Nenhuma alegação de novidade é feita.
+
+
+## Complemento após a Etapa 232
+
+A obstrução descrita aqui foi tratada sem colapsar ocorrências com o mesmo conjunto de vértices globais. A Etapa 232 constrói a subdivisão por flags locais e obtém um conjunto semissimplicial com mapas de faces verificados e ∂²=0. O resultado não é um complexo simplicial abstrato: as ocorrências duplicadas são mantidas como simplexos distintos. Ver o relatório e o script da Etapa 232.

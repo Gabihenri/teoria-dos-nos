@@ -779,4 +779,4 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 
 - [Etapa 434 — bases periféricas integrais](diario_de_pesquisa/etapa-434-bases-perifericas-integrais-2026-12-15.md) — verificador publicado para construir, em cada toro, um levantamento meridiano de Bézout e combiná-lo com o gerador primitivo do núcleo longitudinal da Etapa 432; execução verificada: workflow 49530222372, job verify-stage434 success.
 
-- [Etapa 435 — orientação coerente dos toros de fronteira](diario_de_pesquisa/etapa-435-orientacao-coerente-toros-fronteira-2026-12-15.md) — propagação combinatória de orientações nos triângulos das três fronteiras e certificação dos ciclos fundamentais integrais; execução pendente.
+- [Etapa 435 — orientação coerente dos toros de fronteira](diario_de_pesquisa/etapa-435-orientacao-coerente-toros-fronteira-2026-12-15.md) — propagação combinatória de orientações nos triângulos das três fronteiras e certificação dos ciclos fundamentais integrais; execução verificada: workflow 49530461368, job verify-stage435 success.

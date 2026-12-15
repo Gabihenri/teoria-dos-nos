@@ -3,7 +3,7 @@ from pathlib import Path
 lines=Path("stage583av_results.txt").read_text().splitlines()
 m=re.fullmatch(r"META C=(\d+) D2=(\d+) prefix_keys=(\d+) postings=(\d+) sample_c=(\d+) sample_p=(\d+) targets=(\d+)",lines[0]);assert m,lines[0]
 c,d,keys,posts,nc,np,nt=map(int,m.groups());assert (c,d,nc,np,nt)==(1123,1258837,32,64,3)
-rows=Path("stage583ae_targets.txt").read_text().splitlines();targets=[list(map(int,x.split())[4:]) for x in rows[1:]]
+rows=Path("stage583ae_targets.txt").read_text().splitlines();targets=[list(map(int,x.split()))[4:] for x in rows[1:]]
 def red(a,b):
  z=list(a)
  for x in b:

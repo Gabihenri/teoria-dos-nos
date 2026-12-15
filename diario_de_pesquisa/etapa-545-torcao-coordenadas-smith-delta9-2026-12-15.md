@@ -138,4 +138,4 @@ Construir uma descrição uniforme da componente torsional para os três casos \
 
 ## Homologação
 
-Aguardar CI.
+CI aprovada na execução `49618213134`; job `verify` concluído com `success`. As duas execuções anteriores falharam por uma expectativa de sinal incorreta na coordenada livre; a convenção foi corrigida e a execução final passou.

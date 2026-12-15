@@ -596,3 +596,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 - [Etapa 341 — Redução da cohomologia abeliana e do quociente A4](diario_de_pesquisa/etapa-341-reducao-cohomologia-abeliana-a4-2026-12-15.md) — prova H¹(C₃,Z³)=0 e H¹(C₃,V₄)=0; toda classe não abeliana possui representante no núcleo K=ker(G→V₄), de índice quatro. H¹(C₃,G) continua não classificado.
 
 - [Etapa 342 — Apresentação de Reidemeister–Schreier do núcleo de índice quatro](diario_de_pesquisa/etapa-342-reidemeister-schreier-kernel-2026-12-15.md) — construção de nove geradores, oito relatores e ação induzida de σ para K=ker(G→V₄); certificado de preservação dos relatores reescritos e classificação de cociclos permanecem pendentes.
+
+- [Etapa 343 — Busca limitada de cociclos no núcleo de Schreier](diario_de_pesquisa/etapa-343-busca-limitada-cociclos-kernel-2026-12-15.md) — enumeração de palavras de comprimento ≤3, teste de norma por redução livre e busca de coboundaries até comprimento 2; experimento limitado, não classificação.

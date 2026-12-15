@@ -11,6 +11,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 PRESENTATION = ROOT / "certificados/borromean_semisimplicial_pi1_presentation.json"
 TIETZE = ROOT / "certificados/borromean_stage318_tietze_loop_reduction.json"
+STAGE314 = ROOT / "certificados/borromean_semisimplicial_dual_path_groupoid_stage314.json"
 OUTPUT = ROOT / "certificados/borromean_stage319_S3_nontriviality_witness.json"
 
 IDENTITY = (0, 1, 2)
@@ -49,6 +50,9 @@ def evaluate(word, assignment):
 def main():
     presentation = json.loads(PRESENTATION.read_text(encoding="utf-8"))
     tietze = json.loads(TIETZE.read_text(encoding="utf-8"))
+    stage314 = json.loads(STAGE314.read_text(encoding="utf-8"))
+    stage314_word = [(name, int(sign)) for name, sign in stage314["difference_loop"]["reduced_word"]]
+    assert stage314_word == TARGET_STAGE314, ("Stage 314 target word mismatch", stage314_word, TARGET_STAGE314)
     assert tietze["checks"]["eliminations_are_single_occurrence_tietze_moves"]
     assert tietze["checks"]["eliminations_performed"] == 670
     assert tietze["target_residual"]
@@ -109,6 +113,7 @@ def main():
         },
         "target": {
             "stage314_word": TARGET_STAGE314,
+            "independently_recomputed_stage314_word_matches": True,
             "image": list(target_image),
             "residual_after_stage318": tietze["target_residual"]
         },

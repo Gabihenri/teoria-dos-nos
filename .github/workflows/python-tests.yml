@@ -79,13 +79,14 @@ jobs:
           python scripts/borromean_stage318_tietze_loop_reduction.py
           python scripts/borromean_stage319_finite_quotient_witness.py
           python scripts/borromean_stage320_peripheral_s3_images.py
+          python scripts/borromean_stage321_wirtinger_S3_peripheral_compatibility.py
 
       - name: Commit Stage 317 integral filling certificate
         if: success()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add certificados/borromean_stage317_explicit_filling_chain.json certificados/borromean_stage318_tietze_loop_reduction.json certificados/borromean_stage319_S3_nontriviality_witness.json certificados/borromean_stage320_peripheral_S3_images.json
+          git add certificados/borromean_stage317_explicit_filling_chain.json certificados/borromean_stage318_tietze_loop_reduction.json certificados/borromean_stage319_S3_nontriviality_witness.json certificados/borromean_stage320_peripheral_S3_images.json certificados/borromean_stage321_wirtinger_S3_compatibility.json
           if git diff --cached --quiet; then
             echo "Certificate unchanged; no commit required."
           else
@@ -104,5 +105,6 @@ jobs:
             certificados/borromean_stage318_tietze_loop_reduction.json
             certificados/borromean_stage319_S3_nontriviality_witness.json
             certificados/borromean_stage320_peripheral_S3_images.json
+            certificados/borromean_stage321_wirtinger_S3_compatibility.json
           if-no-files-found: warn
           retention-days: 30

@@ -318,3 +318,51 @@ Na última consulta:
 - Stage486 shard0 corrigido (#49585695186): ainda `in_progress`, etapa de cálculo ativa, sem artefato; `updated_at` permanecia em 16:10:38Z.
 
 Esses metadados não demonstram que os processos estejam travados nem que tenham falhado. Não foi iniciado outro shard nem alterado o código do cálculo em execução. A branch `main` continua fora do escopo.
+
+
+## 17. Interpretação matemática do perfil: invariante topológico versus largura da representação
+
+A análise das rotinas `profile_best`, `run_profile` e da construção `conjugator + base + inverse(conjugator)` permite separar duas grandezas que não devem ser confundidas.
+
+### 17.1 O que é preservado topologicamente
+
+Se β é a trança-base e c é uma trança conjugadora, então cβc^{-1} é conjugada a β em B_4. Pelo movimento de conjugação de Markov, seus fechos orientados são isotópicos. Além disso, uma decomposição de palavra uv e sua rotação cíclica vu representam fechos isotópicos. Por fim, as relações da apresentação de Artin substituem palavras sem alterar o elemento de B_4.
+
+Consequentemente, a igualdade exata do colchete de Kauffman calculado para esses representantes é a verificação esperada de um invariante do fecho. Ela é um controle de correção do cálculo, não uma descoberta de que os representantes têm o mesmo tipo de nó: essa equivalência já decorre das operações permitidas.
+
+### 17.2 O que o perfil mede
+
+O vetor W(w) = (T(w), S(w), B(w), L(w)) é definido a partir das camadas intermediárias da DP associada à palavra específica w:
+- T(w): maior soma dos suportes polinomiais de todos os estados vivos em uma camada;
+- S(w): maior suporte de um único estado;
+- B(w): maior comprimento em bits de um coeficiente intermediário;
+- L(w): maior número de estados vivos.
+
+Essas quantidades dependem da ordem dos geradores e da posição do corte na palavra. Elas não são invariantes do fecho. São medidas de largura/custo da **representação escolhida para executar uma DP exata**.
+
+Há uma evidência numérica direta dessa dependência: a palavra-base sem rotação tem perfil (93, 10, 6, 14), enquanto o melhor corte cíclico encontrado tem (66, 7, 5, 14), embora ambos produzam exatamente o mesmo polinômio final. A rotação não mudou o objeto topológico; mudou a sequência de estados intermediários.
+
+### 17.3 Formulação correta do problema computacional
+
+O experimento pode ser formalizado como a minimização de uma largura de representação sobre uma família restrita de palavras que apresentam o mesmo fecho:
+`min_{w em R(beta)} W(w)`,
+onde R(beta) é a família efetivamente gerada pelas conjugações amostradas, relações de Artin na BFS limitada e cortes cíclicos. A ordem lexicográfica dos quatro componentes é a convenção de otimização do experimento.
+
+Essa formulação evita duas interpretações incorretas:
+1. (66,7,5,14) não é um invariante de nó ou de trança;
+2. a ausência de melhoria nos shards auditados não prova que esse seja o mínimo sobre todas as palavras cujo fecho é isotópico ao fecho de beta.
+
+O resultado atual é um **limite superior construtivo** para a largura mínima nessa classe muito mais ampla, pois existe ao menos um representante com esse perfil. Não temos, até agora, um limite inferior correspondente que force qualquer representante a ter perfil lexicograficamente maior ou igual a (66,7,5,14).
+
+### 17.4 Próxima pergunta matemática
+
+A próxima linha de investigação não deve procurar uma explicação topológica para o número 66 como se fosse um invariante. Deve procurar:
+- limites inferiores para T(w), S(w), B(w) ou L(w) impostos pelo polinômio final e pela estrutura da DP;
+- uma caracterização de quando uma rotação reduz os picos intermediários;
+- relações entre a largura observada e parâmetros combinatórios do diagrama de trança (por exemplo, largura de fronteira do grafo de conectividade associado à sequência de cruzamentos).
+
+Uma primeira hipótese de trabalho — ainda não teorema — é que L(w) e parte de T(w) estejam relacionados à largura de separadores de conectividade induzidos pelos prefixos da palavra. Para testá-la, será necessário extrair, camada a camada, as partições de terminais e comparar sua estrutura com decomposições de caminho do grafo associado ao diagrama. Não se deve afirmar equivalência com pathwidth antes dessa construção formal.
+
+### 17.5 Estado operacional
+
+Na consulta mais recente, os dois cálculos primários continuavam marcados como `in_progress`, sem artefatos, e a execução duplicada do shard 1 continuava `pending`. Os horários de atualização dos registros permaneciam em 15:58:43Z e 16:10:38Z, respectivamente. Isso não prova travamento. A decisão de não iniciar novos shards permanece válida.

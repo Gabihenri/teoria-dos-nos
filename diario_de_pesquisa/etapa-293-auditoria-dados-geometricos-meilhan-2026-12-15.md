@@ -35,3 +35,8 @@ A auditoria revelou que o script anterior testava a consistência de uma fórmul
 ## Próxima etapa
 
 Construir um modelo local em S^3 (ou em uma bola orientada em R^3) com o ramo superior e inferior explicitamente parametrizados. Construir o meridiano positivo baseado no lado do leitor e calcular a palavra obtida ao transportar o ponto-base através do cruzamento. A meta é derivar, sem circularidade, qual ordem cíclica corresponde a cada conjugação de Wirtinger.
+
+
+## Resolução posterior — Etapa 294
+
+A ambiguidade da transcrição de incidências foi resolvida no nível da convenção local: a derivação 3D da Etapa 294 mostra que bit 1 corresponde a expoente de conjugação -1 para meridianos positivos baseados no colar superior. Assim, o vetor de Meilhan seleciona máscara 56 sob a orientação do plano voltada ao leitor. A enumeração da Etapa 293 permanece correta; sua conclusão sobre insuficiência dizia respeito apenas aos dados combinatórios então codificados, sem a regra local 3D.

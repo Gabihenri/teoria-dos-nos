@@ -442,3 +442,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 
 - [Etapa 220 — Derivadas de Fox completas, homologia trivial e espectral de Tor — 15/12/2026](etapa-220-fox-completo-homologia-espectral-tor-2026-12-15.md) — registra os seis coeficientes de Fox exatos, calcula homologia/cohomologia trivial e explicita o complexo para módulos locais; mantém condicional a convergência da sequência espectral integral.
 - [Etapa 221 — Caracteres abelianos e cohomologia com sistemas locais — 15/12/2026](etapa-221-caracteres-abelianos-cohomologia-sistemas-locais-2026-12-15.md) — classifica exatamente H⁰, H¹ e H² para todos os caracteres unidimensionais complexos do grupo dos Borromeanos e determina os loci de salto.
+
+- [Etapa 222 — Representação regular de S₃ e cohomologia não abeliana — 15/12/2026](etapa-222-representacao-regular-s3-cohomologia-nao-abeliana-2026-12-15.md) — constrói G↠S₃ por a↦(12), b↦(23), c↦1 e calcula exatamente (dim H⁰,dim H¹,dim H²)=(1,8,7) na representação regular de dimensão seis.

@@ -116,7 +116,7 @@ def main():
     image_group = closure([assignment["g68"], assignment["g665"], assignment["g668"], Q])
     assert len(image_group) == 12
     assert all(
-        sum(1 for i in range(4) if p[i] != i) % 2 == 0
+        sum(1 for i in range(4) for j in range(i + 1, 4) if p[i] > p[j]) % 2 == 0
         for p in image_group
     )
 
@@ -130,10 +130,6 @@ def main():
     assert len(subgroups) == 4
 
     # A4 conjugation acts transitively on its four C3 subgroups.
-    subgroup_list = list(subgroups)
-    orbit = set()
-    for h in image_group:
-        orbit.add(frozenset(conjugate(h, p) for p in next(iter(subgroups))))
     # Verify transitivity directly for every subgroup.
     for subgroup in subgroups:
         conjugates = {

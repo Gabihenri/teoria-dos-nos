@@ -1,0 +1,27 @@
+name: Borromean Stage 437 Ambient Boundary Orientations
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage437_ambient_induced_boundary_orientations.py"
+      - "scripts/borromean_stage431_integral_boundary_h1_maps.py"
+      - "scripts/borromean_semisimplicial_core.py"
+      - "certificados/borromean_stage435_oriented_boundary_fundamental_cycles.json"
+      - "certificados/borromean_stage436_torus_intersection_pairings.json"
+      - ".github/workflows/borromean-stage437.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify-stage437:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install exact algebra dependency
+        run: python -m pip install sympy
+      - name: Verify ambient-induced boundary orientations
+        run: python scripts/borromean_stage437_ambient_induced_boundary_orientations.py

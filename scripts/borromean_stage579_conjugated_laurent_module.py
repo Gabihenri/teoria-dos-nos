@@ -86,6 +86,17 @@ def main():
     base_r,base_s=fox(rels["R2"]),fox(rels["R3"])
     original={name:fox(rels[name]) for name in ("R2","R3")}
     ball=words_ball(2)
+    # The Jacobian row for m_i depends only on its own conjugator and sign.
+    # Cache these 3*2*37 rows once instead of recomputing them for every triple.
+    jac_cache={}
+    for i in (1,2,3):
+        for eps in (-1,1):
+            for w in ball:
+                image=conjugate(w,((i%3+1)*eps,))
+                jac_cache[(i,eps,w)]=fox(image)
+    substituted_cache={(name,signs):
+        tuple(abelian_substitution(q,signs) for q in original[name])
+        for signs in SIGNS for name in ("R2","R3")}
     tested=passed=failed=0
     per_sign=[]
     first_failures=[]
@@ -93,14 +104,12 @@ def main():
     for signs in SIGNS:
         n=p=0
         for ws in itertools.product(ball,repeat=3):
-            images={i:conjugate(ws[i-1],((i%3+1)*signs[i-1],))
-                    for i in (1,2,3)}
             # Exact abelianized Fox Jacobian: rows indexed by source generators.
-            J=[fox(images[i]) for i in (1,2,3)]
+            J=[jac_cache[(i,signs[i-1],ws[i-1])] for i in (1,2,3)]
             all_relators=True
             witnesses=[]
             for name in ("R2","R3"):
-                substituted=[abelian_substitution(q,signs) for q in original[name]]
+                substituted=substituted_cache[(name,signs)]
                 row=tuple(sp.cancel(sum(substituted[k]*J[k][j]
                                         for k in range(3))) for j in range(3))
                 ok=row_membership(row,base_r,base_s)

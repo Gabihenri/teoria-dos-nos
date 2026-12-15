@@ -1,0 +1,27 @@
+name: Knot Polynomial Normalization Audit Stage 555
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/knot_polynomial_normalization_audit_stage555.py"
+      - ".github/workflows/knot-polynomial-normalization-audit-stage555.yml"
+      - "diario_de_pesquisa/etapa-555-auditoria-normalizacoes-alexander-jones-2026-12-15.md"
+      - "scripts/borromean_stage460_jones_state_sum.py"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install exact symbolic algebra dependency
+        run: python -m pip install sympy
+      - name: Run normalization audit
+        working-directory: scripts
+        run: python knot_polynomial_normalization_audit_stage555.py

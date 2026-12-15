@@ -1,0 +1,283 @@
+{
+  "stage": 572,
+  "status": "all_three_homological_peripheral_extensions_compatible",
+  "inputs": [
+    "certificados/borromean_stage412_signed_cyclic_action_h1.json",
+    "certificados/borromean_van_kampen_conjugated_lift_stage571.json",
+    "certificados/borromean_stage451_peripheral_synthesis_audit.json"
+  ],
+  "conventions": {
+    "boundary_basis": "(mu_1,mu_2,mu_3,lambda_1,lambda_2,lambda_3)",
+    "intersection_matrix": "J=[[0,I],[-I,0]]",
+    "matrix_convention": "columns are images of basis vectors",
+    "peripheral_orientation": "outward-normal-first; <mu_i,lambda_i>=+1"
+  },
+  "necessary_condition": {
+    "rule": "A component orientation sign on the meridian must be accompanied by the same sign on its longitude for the induced map of oriented boundary tori to preserve the intersection pairing.",
+    "extension": "If F is the signed cyclic action on meridian classes, the corresponding six-dimensional peripheral action is diag(F,F).",
+    "test": "A^T J A = J"
+  },
+  "results": [
+    {
+      "candidate_marking": "1",
+      "signs": [
+        1,
+        -1,
+        -1
+      ],
+      "meridian_action_column_matrix": [
+        [
+          0,
+          0,
+          -1
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          -1,
+          0
+        ]
+      ],
+      "peripheral_action_on_ordered_basis_mu1_mu2_mu3_lambda1_lambda2_lambda3": [
+        [
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          -1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          -1
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          -1,
+          0
+        ]
+      ],
+      "preserves_boundary_intersection_form": true,
+      "determinant_meridian_action": 1,
+      "determinant_six_dimensional_peripheral_action": 1,
+      "same_sign_on_meridian_and_longitude_required": true,
+      "stage571_h1_action_matches": true
+    },
+    {
+      "candidate_marking": "2",
+      "signs": [
+        -1,
+        1,
+        -1
+      ],
+      "meridian_action_column_matrix": [
+        [
+          0,
+          0,
+          -1
+        ],
+        [
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ]
+      ],
+      "peripheral_action_on_ordered_basis_mu1_mu2_mu3_lambda1_lambda2_lambda3": [
+        [
+          0,
+          0,
+          -1,
+          0,
+          0,
+          0
+        ],
+        [
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          -1
+        ],
+        [
+          0,
+          0,
+          0,
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ]
+      ],
+      "preserves_boundary_intersection_form": true,
+      "determinant_meridian_action": 1,
+      "determinant_six_dimensional_peripheral_action": 1,
+      "same_sign_on_meridian_and_longitude_required": true,
+      "stage571_h1_action_matches": true
+    },
+    {
+      "candidate_marking": "3",
+      "signs": [
+        -1,
+        -1,
+        1
+      ],
+      "meridian_action_column_matrix": [
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          -1,
+          0
+        ]
+      ],
+      "peripheral_action_on_ordered_basis_mu1_mu2_mu3_lambda1_lambda2_lambda3": [
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          -1,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          -1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          -1,
+          0
+        ]
+      ],
+      "preserves_boundary_intersection_form": true,
+      "determinant_meridian_action": 1,
+      "determinant_six_dimensional_peripheral_action": 1,
+      "same_sign_on_meridian_and_longitude_required": true,
+      "stage571_h1_action_matches": true
+    }
+  ],
+  "summary": {
+    "candidate_markings_checked": 3,
+    "peripheral_extensions_preserving_intersection_form": 3,
+    "six_dimensional_determinants_all_plus_one": true,
+    "stage571_meridian_actions_reproduced": true,
+    "peripheral_homology_obstruction_found": false
+  },
+  "interpretation": [
+    "All three Stage 412 signed cyclic corrections admit a formally compatible extension to the direct sum of the three peripheral H1 groups.",
+    "The extension is forced at the level of oriented torus intersection forms: reversing a meridian orientation also reverses the corresponding longitude orientation.",
+    "Thus the present obstruction is not detected by peripheral homology or intersection pairing.",
+    "This is only a homological action on the direct sum of boundary H1 groups. It is not a based-word map, an automorphism of the Borromean group, or a homeomorphism of the exterior.",
+    "Stage 571's bounded non-abelian search remains negative and limited to its explicitly stated search class."
+  ],
+  "limitations": [
+    "No images of based longitude words under a group automorphism are established.",
+    "No simultaneous based peripheral map on pi_1 is constructed.",
+    "No automorphism of the full peripheral system or ambient homeomorphism is claimed.",
+    "The six-dimensional direct-sum action is a necessary-condition model, not a realization theorem."
+  ],
+  "next": "Stage 573 should test whether any signed cyclic candidate can extend from the peripheral homology action to explicit based words, using the Stage 448-450 simultaneous conjugators and exact relator certificates; distinguish failure of a bounded search from a proof of obstruction."
+}

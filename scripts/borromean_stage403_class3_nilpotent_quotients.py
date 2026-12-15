@@ -227,3 +227,5 @@ if __name__=="__main__":
 # Stage 403 verification rerun after determinant fix.
 
 # Exact lattice equality assertions are part of the Stage 403 verifier.
+
+# Final verification includes both inclusions of the integer relation lattices.

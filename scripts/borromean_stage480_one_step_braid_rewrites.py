@@ -114,7 +114,13 @@ def main():
     parser = argparse.ArgumentParser(description="Run Stage 480 for all widths or one selected strand count.")
     parser.add_argument("--strands", type=int, choices=(2, 3, 4),
                         help="run only this strand count; omit for the complete three-width search")
+    parser.add_argument("--shard-index", type=int, default=0,
+                        help="zero-based deterministic shard index")
+    parser.add_argument("--shard-count", type=int, default=1,
+                        help="number of deterministic shards")
     args = parser.parse_args()
+    if args.shard_count < 1 or not 0 <= args.shard_index < args.shard_count:
+        raise SystemExit("Require shard-count >= 1 and 0 <= shard-index < shard-count")
     source = json.loads(SOURCE.read_text())
     selected_cases = [w for w in source["cases"]
                       if args.strands is None or int(w["strands"]) == args.strands]
@@ -125,7 +131,9 @@ def main():
         strands = int(witness["strands"])
         print(f"START strands={strands}", flush=True)
         base = tuple((int(g), int(s)) for g, s in witness["best_word"])
-        raw, representatives = canonical_conjugators(strands, 4)
+        raw, all_representatives = canonical_conjugators(strands, 4)
+        representatives = [word for index, word in enumerate(all_representatives)
+                           if index % args.shard_count == args.shard_index]
         elements_improved = 0
         total_rewrites = 0
         total_rewrite_cuts = 0
@@ -174,6 +182,9 @@ def main():
             "strands": strands,
             "raw_words_in_length_four_ball": raw,
             "distinct_braid_elements": len(representatives),
+            "total_distinct_braid_elements": len(all_representatives),
+            "shard_index": args.shard_index,
+            "shard_count": args.shard_count,
             "canonical_representative_cuts_tested": sum(2 * len(w) + len(base) for w in representatives),
             "one_step_equivalent_rewrites_generated": total_rewrites,
             "one_step_rewrite_cuts_tested": total_rewrite_cuts,
@@ -205,7 +216,9 @@ def main():
             "all_selected_widths_tested": len(results) == len(selected_cases),
             "all_exact_artin_equalities_verified": all(x["all_rewrites_checked_by_exact_artin_action"] for x in results),
             "all_closure_brackets_exactly_preserved": all(x["all_closure_brackets_exactly_preserved"] for x in results),
-            "all_raw_words_accounted_for": all(x["raw_words_in_length_four_ball"] >= x["distinct_braid_elements"] for x in results)
+            "all_raw_words_accounted_for": all(
+                x["raw_words_in_length_four_ball"] >= x["total_distinct_braid_elements"] for x in results
+            )
         },
         "cases": results,
         "limitations": [
@@ -223,7 +236,11 @@ def main():
         "verifier": "scripts/borromean_stage480_one_step_braid_rewrites.py"
     }
     assert all(payload["checks"].values()), payload["checks"]
-    suffix = f"_n{args.strands}" if args.strands is not None else ""
+    if args.strands is None and args.shard_count != 1:
+        raise SystemExit("Sharding requires --strands to select exactly one width")
+    suffix = (f"_n{args.strands}_shard{args.shard_index}of{args.shard_count}"
+              if args.shard_count > 1 else
+              (f"_n{args.strands}" if args.strands is not None else ""))
     out = ROOT / f"certificados/borromean_stage480_one_step_braid_rewrites{suffix}.json"
     out.write_text(json.dumps(payload, indent=2, ensure_ascii=False, sort_keys=True) + "\n")
     for item in results:

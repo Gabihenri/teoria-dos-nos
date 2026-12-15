@@ -12,6 +12,7 @@ vector<Word> cells(int radius){const vector<Word>R={{2,-3,-2,3,1,-3,2,3,-2,-1},{
 bool dfs(const vector<Word>&v,vector<int>&path,Word&joined){if(path.size()==6){joined.clear();for(int i:path)joined=red(joined,v[i]);return joined.size()>64;}for(int i=1;i<(int)v.size();i++){if(v[i].size()!=14)continue;if(!path.empty()&&v[path.back()].back()==-v[i].front())continue;path.push_back(i);if(dfs(v,path,joined))return true;path.pop_back();}return false;}
 void outword(const Word&w){cout<<w.size();for(int x:w)cout<<" "<<x;}
 int main(){auto C2=cells(2),C3=cells(3);unordered_set<string>S3;for(auto&w:C3)S3.insert(key(w));size_t missing=0;for(auto&w:C2)if(!S3.count(key(w)))++missing;
+ size_t m2=0,m3=0;for(auto&w:C2)m2=max(m2,w.size());for(auto&w:C3)m3=max(m3,w.size());
  cout<<"META C2="<<C2.size()<<" C3="<<C3.size()<<" C2_nonidentity="<<C2.size()-1<<" C3_nonidentity="<<C3.size()-1<<" C2_subset_C3="<<(missing==0)<<" max_C2="<<m2<<" max_C3=";
  size_t m2=0,m3=0;for(auto&w:C2)m2=max(m2,w.size());for(auto&w:C3)m3=max(m3,w.size());cout<<m3<<"\n";
  vector<int>path;Word joined;if(!dfs(C2,path,joined)){cerr<<"no six-cell length witness found\n";return 2;}

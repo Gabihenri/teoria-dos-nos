@@ -732,3 +732,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa 382 — Magnus até grau 3 — 15/12/2026](etapa-382-magnus-grau-tres-2026-12-15.md) — comparação não comutativa exata dos termos cúbicos dos relatores.
 
 - [Etapa 383 — Base de Lyndon–Hall — 15/12/2026](etapa-383-base-lyndon-hall-grau-tres-2026-12-15.md) — as duas triplas geram a mesma rede de posto 2 em grau 3.
+
+- [Etapa 384 — Magnus exponencial em grau 4 — 15/12/2026](etapa-384-magnus-exponencial-grau-quatro-2026-12-15.md) — diferenças explícitas após alinhamento dos termos de grau 3.

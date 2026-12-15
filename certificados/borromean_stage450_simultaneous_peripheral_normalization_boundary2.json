@@ -1,5 +1,166 @@
 {
+  "based_longitude": [
+    [
+      "m2",
+      1
+    ],
+    [
+      "m3",
+      -1
+    ],
+    [
+      "m2",
+      -1
+    ],
+    [
+      "m3",
+      1
+    ],
+    [
+      "m1",
+      -1
+    ],
+    [
+      "m2",
+      1
+    ],
+    [
+      "m3",
+      -1
+    ],
+    [
+      "m2",
+      -1
+    ],
+    [
+      "m1",
+      1
+    ],
+    [
+      "m2",
+      1
+    ],
+    [
+      "m1",
+      -1
+    ],
+    [
+      "m3",
+      1
+    ],
+    [
+      "m1",
+      1
+    ],
+    [
+      "m2",
+      -1
+    ]
+  ],
+  "based_meridian": [
+    [
+      "m1",
+      1
+    ]
+  ],
+  "boundary_component": 2,
+  "checks": {
+    "based_commutator_has_explicit_three_cell_witness": true,
+    "based_meridian_is_m1_in_free_group": true,
+    "longitude_discrepancy_is_one_conjugate_of_R3_inverse": true,
+    "longitude_matches_inverse_preferred_modulo_R3": true,
+    "peripheral_pair_identification_verified": true,
+    "r1_reconstructed_exactly": true,
+    "r3_reconstructed_exactly": true
+  },
+  "fixed_global_marking": "component_markings['1']",
+  "interpretation": "Boundary torus 2 has based meridian exactly m1. Its based longitude differs from lambda_1^-1 by the single conjugate q*R3^-1*q^-1. Thus the peripheral pair is identified with (m1,lambda_1^-1) in the presented group. The based commutator has an explicit normal-closure certificate using two R3-cells and one R1-cell.",
+  "limitations": [
+    "The result is an algebraic identification under the fixed global marking; it does not construct an ambient isotopy or an explicit homeomorphism from the triangulated exterior to the diagram.",
+    "The longitude sign is inverse to the preferred Wirtinger longitude under the current boundary orientation convention.",
+    "No new geometric path between the diagrammatic and semisimplicial basepoints is constructed."
+  ],
+  "longitude_discrepancy_conjugator_q": [
+    [
+      "m2",
+      1
+    ],
+    [
+      "m3",
+      -1
+    ],
+    [
+      "m2",
+      -1
+    ],
+    [
+      "m3",
+      1
+    ],
+    [
+      "m2",
+      1
+    ],
+    [
+      "m1",
+      -1
+    ],
+    [
+      "m3",
+      -1
+    ]
+  ],
+  "matched_wirtinger_component": 1,
+  "normal_closure_certificate": {
+    "R1_identity": "R1 = lambda_1^-1 * m1 * lambda_1 * m1^-1",
+    "based_commutator_identity": "[m1,lambda_based] = (m1*q) * R3^-1 * (m1*q)^-1 * R1^-1 * q * R3 * q^-1",
+    "conjugators": {
+      "R1_inverse": "identity",
+      "final_R3": "q",
+      "first_R3_inverse": "m1*q"
+    },
+    "defining_relators": [
+      "R1",
+      "R3"
+    ],
+    "longitude_difference_identity": "lambda_based * lambda_1 = q * R3^-1 * q^-1",
+    "relator_cells": 3
+  },
+  "normalization": {
+    "based_meridian_equals_m1_exactly": true,
+    "exact_free_group_identity": "lambda_based * lambda_1 = q * R3^-1 * q^-1",
+    "longitude_based_equals_q_R3_inverse_q_inverse_lambda1_inverse": true,
+    "longitude_equals_preferred_inverse_modulo_R3": true,
+    "simultaneous_pair_identification": "(mu_based,lambda_based) = (m1,lambda_1^-1) in the presented group"
+  },
+  "preferred_longitude_target": [
+    [
+      "m3",
+      -1
+    ],
+    [
+      "m2",
+      1
+    ],
+    [
+      "m3",
+      1
+    ],
+    [
+      "m2",
+      -1
+    ]
+  ],
+  "source_certificates": {
+    "stage329": "certificados/borromean_stage329_explicit_wirtinger_isomorphism.json",
+    "stage443": "certificados/borromean_stage443_peripheral_commutator_identities.json",
+    "stage445": "certificados/borromean_stage445_common_marking_peripheral_audit.json",
+    "stage447": "certificados/borromean_stage447_homological_meridian_shear_audit.json"
+  },
   "stage": 450,
-  "status": "execution_pending",
-  "verifier": "scripts/borromean_stage450_simultaneous_peripheral_normalization_boundary2.py"
+  "status": "verified_simultaneous_peripheral_pair_normalization_boundary_2",
+  "verifier": "scripts/borromean_stage450_simultaneous_peripheral_normalization_boundary2.py",
+  "workflow_run": 49536661688,
+  "job_id": 152514646560,
+  "workflow_url": "https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49536661688"
 }

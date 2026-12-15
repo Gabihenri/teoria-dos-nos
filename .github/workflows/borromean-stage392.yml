@@ -1,0 +1,22 @@
+name: Borromean Stage 392 Two-Sided Syzygy Module
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage392_two_sided_syzygies.py"
+      - "certificados/borromean_stage392_two_sided_syzygy_module_degree5.json"
+      - "certificados/borromean_stage391_two_sided_magnus_ideal_degree5.json"
+      - "certificados/borromean_stage329_explicit_wirtinger_isomorphism.json"
+      - "certificados/borromean_stage373_braid_axis_peripheral_group.json"
+      - ".github/workflows/borromean-stage392.yml"
+permissions:
+  contents: read
+jobs:
+  verify-stage392:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python scripts/borromean_stage392_two_sided_syzygies.py

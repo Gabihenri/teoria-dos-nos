@@ -1,0 +1,74 @@
+{
+  "stage": 478,
+  "status": "passed",
+  "workflow_run": 49547633632,
+  "job_id": 152553027048,
+  "verifier": "scripts/borromean_stage478_canonical_conjugator_profiles.py",
+  "method": "Deduplicate length-at-most-four Artin-generator conjugator words by the faithful Artin action; retain the shortlex-minimal representative of each braid element; evaluate every cyclic cut of each canonical conjugate.",
+  "canonical_choice": "Shortest word, then lexicographically smallest generator-index/sign sequence within the finite length-four word ball.",
+  "cases": [
+    {
+      "strands": 2,
+      "raw_conjugator_words": 31,
+      "distinct_braid_elements": 9,
+      "duplicate_word_representations": 22,
+      "canonical_presentations_and_cuts_tested": 328,
+      "best_objective": [
+        11,
+        10,
+        1,
+        2
+      ],
+      "best_conjugator": [],
+      "best_cyclic_shift": 5,
+      "exact_bracket_preservation": true,
+      "matches_stage476": true
+    },
+    {
+      "strands": 3,
+      "raw_conjugator_words": 341,
+      "distinct_braid_elements": 115,
+      "duplicate_word_representations": 226,
+      "canonical_presentations_and_cuts_tested": 3540,
+      "best_objective": [
+        59,
+        17,
+        9,
+        5
+      ],
+      "best_conjugator": [],
+      "best_cyclic_shift": 13,
+      "exact_bracket_preservation": true,
+      "matches_stage476": true
+    },
+    {
+      "strands": 4,
+      "raw_conjugator_words": 1555,
+      "distinct_braid_elements": 469,
+      "duplicate_word_representations": 1086,
+      "canonical_presentations_and_cuts_tested": 10912,
+      "best_objective": [
+        66,
+        7,
+        5,
+        14
+      ],
+      "best_conjugator": [],
+      "best_cyclic_shift": 11,
+      "exact_bracket_preservation": true,
+      "matches_stage476": true
+    }
+  ],
+  "checks": {
+    "all_three_widths_tested": true,
+    "all_canonical_conjugates_exactly_preserve_closure_bracket": true,
+    "all_best_candidates_match_stage476": true,
+    "all_raw_words_accounted_for": true
+  },
+  "conclusion": "Using one shortlex-canonical conjugator per distinct braid element reduces profile/cut evaluations from the raw Stage 476 counts to 328, 3540, and 10912, respectively, while reproducing exactly the same best objective, identity conjugator, and cyclic shift in all three tested cases.",
+  "limitations": [
+    "Canonical representatives are shortlex-minimal only within the enumerated length-four word ball.",
+    "This does not optimize across alternate word spellings of the same braid element; presentation-dependent DP costs may differ.",
+    "Does not solve braid conjugacy or Markov equivalence."
+  ]
+}

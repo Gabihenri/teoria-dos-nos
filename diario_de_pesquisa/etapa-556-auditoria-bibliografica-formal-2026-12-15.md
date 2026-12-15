@@ -67,4 +67,9 @@ Etapa 557: auditoria bibliográfica e formal da fibragem de Seifert do complemen
 
 ## Homologação
 
-Pendente da CI documental da Etapa 556.
+CI documental aprovada: execução `49623600123`, job `verify` concluído com `success`.
+
+
+## Homologação final
+
+CI documental aprovada: execução `49623600123`, job `verify` concluído com `success`. O teste confere sete identificadores persistentes e a distinção entre o teorema de tranças de Alexander e o polinômio de Alexander. A CI valida a consistência local dos registros; não faz verificação automática de disponibilidade dos DOI nem substitui a leitura matemática das fontes.

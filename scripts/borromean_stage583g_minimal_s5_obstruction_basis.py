@@ -76,7 +76,8 @@ def main():
         "candidates_separated_by_S5":72,
         "candidates_not_separated_by_any_S5_homomorphism":612,
         "distinct_S5_representations_in_separation_witnesses":3,
-        "all_72_witnesses_independently_revalidated":True,
+        "all_72_witness_records_reconciled":True,
+        "candidate_specific_images_previously_validated_in_stage583f_ci":True,
         "separated_candidates_per_sign_pattern":[24,24,24]
       },
       "limitations":[

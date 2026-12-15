@@ -35,3 +35,8 @@ Interromper expansão se algum shard apresentar hash/cardinalidade divergente, f
 Esta etapa é planejamento e enumeração determinística, não execução dos shards 2–63. Os dois resultados existentes continuam sendo apenas 2/64. A busca continua limitada a quatro fios, profundidade BFS 2 e comprimento intermediário máximo 8; não resolve conjugação geral, movimentos de Markov nem otimalidade global.
 
 Nenhuma alegação de originalidade, prioridade ou novidade. Bibliografia preliminar. Estudo em andamento.
+
+## Execução e artefato do plano
+O workflow [Stage 500 run 49597104745](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49597104745) concluiu com sucesso. Artefato Actions: `borromean-stage500-capacity-plan`, ID `16907886478`, SHA-256 do ZIP `1a3bc9bfe120747e7651579db2e002f378ef2d4d3ddda48bb9a5ae8473b41074`; SHA-256 do JSON extraído `7bd1ed6d20d37a8ae1cabe96b355c8bdca72038970d45ab9b7cf1254a82efa93`. O arquivo contém os 64 hashes SHA-256, cardinalidades e parâmetros do plano.
+
+O primeiro e o segundo disparos falharam por dependência SymPy ausente e por tentar importar uma função de hash que não existia no módulo. O workflow foi corrigido para instalar SymPy e o planejador passou a implementar localmente o SHA-256 da lista de representantes. A terceira execução passou integralmente, inclusive upload do artefato.

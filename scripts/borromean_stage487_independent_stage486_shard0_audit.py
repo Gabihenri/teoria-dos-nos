@@ -342,9 +342,14 @@ def main():
         local_best = baseline
         for endpoint in endpoints:
             candidate = best_for_conjugator(endpoint)
-            if candidate[0] < local_best[0]:
+            # Improvement is defined by the four-component profile only.
+            # Word length and shift are deterministic tie-breakers, not
+            # mathematical improvements of the objective.
+            if tuple(candidate[1]) < tuple(local_best[1]):
                 local_best = candidate
-        improved = local_best[0] < baseline[0]
+            elif tuple(candidate[1]) == tuple(local_best[1]) and candidate[0] < local_best[0]:
+                local_best = candidate
+        improved = tuple(local_best[1]) < tuple(baseline[1])
         strict_improvements += int(improved)
         root_results.append({
             "root_index": index,

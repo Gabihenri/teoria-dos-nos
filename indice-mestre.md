@@ -400,3 +400,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 - [Etapa 223 — Quociente diédrico D₈, classes não abelianas e módulos de dimensão dois — 15/12/2026](diario_de_pesquisa/etapa-223-quociente-dihedral-d8-modulos-dimensao-dois-2026-12-15.md) — enumera 28 classes na fatia c=1 (seis classes de epimorfismos) e distingue módulos 2D com cohomologias (0,2,2) e (1,5,4).
 
 - [Etapa 224 — O grupo dos quatérnios Q₈ e limites dos invariantes cohomológicos — 15/12/2026](diario_de_pesquisa/etapa-224-quaternionios-q8-limites-invariantes-2026-12-15.md) — compara Q₈, D₈ e S₃: a fatia c=1 tem a mesma contagem (28 classes, seis classes de epimorfismos) e os módulos fiéis 2D têm dimensões cohomológicas (0,2,2); esses invariantes não distinguem os quocientes.
+
+- [Etapa 225 — Produto cup com coeficientes triviais: cálculo topológico e limite dos sistemas locais — 15/12/2026](diario_de_pesquisa/etapa-225-produto-cup-coeficientes-triviais-2026-12-15.md) — demonstra que H¹(G;Z)×H¹(G;Z)→H²(G;Z) é zero, pois todos os números de ligação par a par dos Borromeanos são zero; distingue esse resultado do produto cup com coeficientes locais, ainda não calculado.

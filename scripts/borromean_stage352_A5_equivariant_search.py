@@ -186,7 +186,7 @@ def main():
         ],
         "scope_limits": [
             "Only the target A5 is considered.",
-            "Only inner order-three automorphisms are considered; for A5 every automorphism is inner, but no other finite target is covered.",
+            "Every order-three automorphism of A5 is inner because Out(A5) is C2 and has no element of order 3; no other finite target is covered.",
             "No classification of nonabelian H1 for K is claimed."
         ],
         "verifier": "scripts/borromean_stage352_A5_equivariant_search.py"

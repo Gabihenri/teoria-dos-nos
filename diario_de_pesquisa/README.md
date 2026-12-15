@@ -319,3 +319,6 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 
 
 - [Etapa 176 — Matriz de enlace e limites do número de enlace — 14/12/2026](etapa-176-matriz-de-enlace-limites-2026-12-14.md) — registra transformações por orientação/ordenação e a limitação da matriz diante dos anéis borromeanos.
+
+
+- [Etapa 177 — Enlaces Brunnianos e invariante triplo de Milnor — 14/12/2026](etapa-177-brunnianos-invariante-triplo-milnor-2026-12-14.md) — estuda os borromeanos, o invariante triplo e a diferença entre isotopia ambiente e homotopia de enlace.

@@ -271,3 +271,6 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 
 
 - [Etapa 176 — Matriz de enlace e limites do número de enlace](diario_de_pesquisa/etapa-176-matriz-de-enlace-limites-2026-12-14.md) — organiza os números de enlace par a par e mostra, com os anéis borromeanos, que a matriz não é completa.
+
+
+- [Etapa 177 — Enlaces Brunnianos e invariante triplo de Milnor](diario_de_pesquisa/etapa-177-brunnianos-invariante-triplo-milnor-2026-12-14.md) — introduz a ligação coletiva dos borromeanos e a interpretação geométrica de \(\bar\mu(123)\) por interseções triplas.

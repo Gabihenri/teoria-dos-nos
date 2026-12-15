@@ -14,7 +14,7 @@ permissions:
 jobs:
   verify-stage432:
     runs-on: ubuntu-latest
-    timeout-minutes: 25
+    timeout-minutes: 25 # Exact integer kernel quotient certificate
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

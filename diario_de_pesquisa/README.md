@@ -1,3 +1,4 @@
+- [Etapa 536 — automorfismos geométricos do orbifold triangular — 15/12/2026](etapa-536-automorfismos-geometricos-orbifold-2026-12-15.md) — distinção de órbitas geométricas para Δ=9; não conclui não-isomorfismo abstrato; CI pendente.
 - [Etapa 535 — resíduo local da extensão central — 15/12/2026](etapa-535-residuo-local-extensao-central-2026-12-15.md) — exemplo com mesmos (Δ,|p|) e resíduos distintos; não prova não-isomorfismo; CI aprovada.
 
 - [Etapa 534 — invariantes dos grupos não esféricos — 15/12/2026](etapa-534-invariantes-grupos-nao-esfericos-2026-12-15.md) — invariantes necessários para Δ≥6; classificação das extensões infinitas em aberto; CI aprovada.

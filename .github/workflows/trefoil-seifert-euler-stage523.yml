@@ -1,0 +1,23 @@
+name: Trefoil Seifert Euler Stage 523
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/trefoil_seifert_euler_stage523.py"
+      - ".github/workflows/trefoil-seifert-euler-stage523.yml"
+      - "diario_de_pesquisa/etapa-523-invariante-euler-cirurgia-trevo-2026-12-15.md"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify surgery homology and Euler number
+        run: python scripts/trefoil_seifert_euler_stage523.py

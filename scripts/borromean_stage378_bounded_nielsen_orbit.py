@@ -15,6 +15,7 @@ ROOT=Path(__file__).resolve().parents[1]
 W=ROOT/"certificados/borromean_stage329_explicit_wirtinger_isomorphism.json"
 B=ROOT/"certificados/borromean_stage373_braid_axis_peripheral_group.json"
 PREV=ROOT/"certificados/borromean_stage377_expanded_normal_closure_search.json"
+CERT=ROOT/"certificados/borromean_stage378_bounded_nielsen_orbit.json"
 
 def red(w):
     out=[]
@@ -57,7 +58,7 @@ def elementary(basis):
     return out
 def basis_key(b): return tuple(tuple(w) for w in b)
 def main():
-    w=json.loads(W.read_text()); b=json.loads(B.read_text()); prev=json.loads(PREV.read_text())
+    w=json.loads(W.read_text()); b=json.loads(B.read_text()); prev=json.loads(PREV.read_text()); cert=json.loads(CERT.read_text())
     wr={k:tuple((g,int(e)) for g,e in v) for k,v in w["target_presentation"]["relators"].items()}
     br={k:tuple((g.replace("x","m"),int(e)) for g,e in v) for k,v in b["borromean_filling"]["closure_relators"].items()}
     identity=tuple(((f"m{i}",1),) for i in range(1,4))
@@ -96,6 +97,10 @@ def main():
       "logical_limit":"No match within depth two does not rule out deeper Nielsen equivalence, Andrews-Curtis moves, or equality of normal closures.",
       "previous_stage":prev["stage"]
     }
-    assert prev["stage"]==377 and len(seen)>1
+    assert prev["stage"]==377 and len(seen)==645
+    assert depth_counts=={0:1,1:30,2:614}
+    assert not hits
+    assert cert["stage"]==378 and cert["full_marked_relator_match_found"] is False
+    assert cert["search"]["distinct_basis_automorphisms_tested"]==len(seen)
     print(json.dumps(result,indent=2,sort_keys=True))
 if __name__=="__main__": main()

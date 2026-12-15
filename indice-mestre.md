@@ -646,3 +646,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 - [Etapa 366 — Matriz de ligações equivariantes do enlace levantado](diario_de_pesquisa/etapa-366-matriz-ligacoes-equivariantes-2026-12-15.md) — matriz integral, posto 2, assinatura zero e invariância por C3.
 
 - [Etapa 367 — Auditoria das indeterminações dos invariantes de Milnor](diario_de_pesquisa/etapa-367-auditoria-indeterminacoes-milnor-2026-12-15.md) — invariantes do subenlace Borromeano e perda de informação modular nos índices que envolvem o eixo.
+
+- [Etapa 368 — Código de Gauss orientado com sinais](diario_de_pesquisa/etapa-368-codigo-gauss-assinado-2026-12-15.md) — calibração local 3D seleciona a estrutura de rotação e determina os sinais dos seis cruzamentos; ligações par a par verificadas.

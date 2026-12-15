@@ -1,0 +1,29 @@
+name: Borromean Stage 498 Experimental Trail Synthesis
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage498_experimental_trail_synthesis.py"
+      - "certificados/borromean_stage498_sintese_trilha_experimental.json"
+      - ".github/workflows/borromean-stage498.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: stage498-experimental-trail-synthesis
+  cancel-in-progress: true
+jobs:
+  verify-stage498:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Recompute synthesis integrity checks
+        run: python scripts/borromean_stage498_experimental_trail_synthesis.py
+      - name: Include generated certificate in diff
+        run: git add -N certificados/borromean_stage498_sintese_trilha_experimental.json
+      - name: Compare generated certificate
+        run: git diff --exit-code -- certificados/borromean_stage498_sintese_trilha_experimental.json

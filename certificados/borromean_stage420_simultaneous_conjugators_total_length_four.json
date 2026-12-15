@@ -1,0 +1,122 @@
+{
+  "checks": {
+    "all_candidates_examined": true,
+    "all_distinct_maps_are_signed_permutations": true,
+    "candidate_count_matches_formula": true,
+    "conjugator_triple_count_correct": true,
+    "free_word_counts_correct": {
+      "0": true,
+      "1": true,
+      "2": true,
+      "3": true,
+      "4": true
+    },
+    "no_unbounded_completeness_claim": true
+  },
+  "limitations": [
+    "The total conjugator-length budget is four, not an independent radius-four cube.",
+    "The test checks individual relator images against defining relators up to cyclic conjugacy and inversion, with bijective matching.",
+    "Failure of this criterion does not prove failure to preserve the normal closure by arbitrary products of conjugates.",
+    "This is not a classification of all automorphisms of the Borromean group.",
+    "No complete based peripheral-system comparison or extension to a homeomorphism of the exterior is established."
+  ],
+  "results": {
+    "accepted_candidates_by_number_of_nonempty_conjugators": {
+      "0": 6,
+      "1": 144,
+      "2": 432,
+      "3": 192
+    },
+    "accepted_candidates_with_non_singleton_meridian_image": 0,
+    "accepted_maps": [
+      {
+        "m1": [
+          -3
+        ],
+        "m2": [
+          -2
+        ],
+        "m3": [
+          -1
+        ]
+      },
+      {
+        "m1": [
+          -2
+        ],
+        "m2": [
+          -1
+        ],
+        "m3": [
+          -3
+        ]
+      },
+      {
+        "m1": [
+          -1
+        ],
+        "m2": [
+          -3
+        ],
+        "m3": [
+          -2
+        ]
+      },
+      {
+        "m1": [
+          1
+        ],
+        "m2": [
+          2
+        ],
+        "m3": [
+          3
+        ]
+      },
+      {
+        "m1": [
+          2
+        ],
+        "m2": [
+          3
+        ],
+        "m3": [
+          1
+        ]
+      },
+      {
+        "m1": [
+          3
+        ],
+        "m2": [
+          1
+        ],
+        "m3": [
+          2
+        ]
+      }
+    ],
+    "accepted_syntactic_candidates": 774,
+    "distinct_induced_generator_maps": 6,
+    "distinct_maps_with_at_least_one_non_singleton_meridian_image": 0
+  },
+  "search_space": {
+    "acceptance_criterion": "each relator image is cyclically conjugate to exactly one defining relator or its inverse, with bijective matching",
+    "conjugator_rule": "q1,q2,q3 independently freely reduced; sum of free lengths at most four",
+    "conjugator_triples": 15553,
+    "formula": "48 times 15553",
+    "free_word_counts_by_length": {
+      "0": 1,
+      "1": 6,
+      "2": 30,
+      "3": 150,
+      "4": 750
+    },
+    "signed_permutations": 48,
+    "total_candidates": 746544
+  },
+  "source_presentation": "certificados/borromean_stage329_explicit_wirtinger_isomorphism.json",
+  "stage": 420,
+  "status": "completed_exact_simultaneous_conjugator_search_total_length_four",
+  "verifier": "scripts/borromean_stage420_simultaneous_conjugators_total_length_four.py"
+}

@@ -35,7 +35,7 @@
   },
   "comparison": {
     "abelianizations_equal": true,
-    "both_free_rank_zero": false
+    "both_free_rank_three": true
   },
   "interpretation": "Abelianization is a necessary isomorphism invariant. A mismatch would obstruct group isomorphism; a match does not prove isomorphism or equality of normal closures.",
   "limitations": [

@@ -1,0 +1,121 @@
+{
+  "stage": 494,
+  "status": "both_markov_stabilizations_exact_bracket_and_cyclic_width_verified",
+  "base_four_strand": {
+    "word_length": 16,
+    "writhe": 6,
+    "closure_bracket_laurent": {
+      "2": -1,
+      "6": 5,
+      "10": -4,
+      "14": 3,
+      "18": -1,
+      "-26": -1,
+      "-22": 2,
+      "-18": -4,
+      "-14": 4,
+      "-10": -3,
+      "-6": 2,
+      "-2": 2
+    },
+    "cyclic_cut_peak_sequence": [
+      14,
+      14,
+      14,
+      14,
+      14,
+      14,
+      14,
+      14,
+      14,
+      14,
+      14,
+      14,
+      14,
+      14,
+      14,
+      14
+    ],
+    "cyclic_cut_peak_histogram": {
+      "14": 16
+    }
+  },
+  "five_strand_markov_stabilizations": {
+    "positive": {
+      "word_length": 17,
+      "expected_markov_factor": "-A^3",
+      "cyclic_cuts": 17,
+      "exact_bracket_matches_expected_factor_for_every_cut": 17,
+      "cut_peak_live_state_sequence": [
+        28,
+        28,
+        28,
+        37,
+        41,
+        42,
+        42,
+        42,
+        42,
+        42,
+        41,
+        37,
+        37,
+        28,
+        28,
+        28,
+        28
+      ],
+      "cut_peak_histogram": {
+        "28": 7,
+        "37": 3,
+        "41": 2,
+        "42": 5
+      },
+      "maximum_over_cyclic_cuts": 42
+    },
+    "negative": {
+      "word_length": 17,
+      "expected_markov_factor": "-A^(-3)",
+      "cyclic_cuts": 17,
+      "exact_bracket_matches_expected_factor_for_every_cut": 17,
+      "cut_peak_live_state_sequence": [
+        28,
+        28,
+        28,
+        37,
+        41,
+        42,
+        42,
+        42,
+        42,
+        42,
+        41,
+        37,
+        37,
+        28,
+        28,
+        28,
+        28
+      ],
+      "cut_peak_histogram": {
+        "28": 7,
+        "37": 3,
+        "41": 2,
+        "42": 5
+      },
+      "maximum_over_cyclic_cuts": 42
+    }
+  },
+  "conclusion": [
+    "Both beta sigma_4 and beta sigma_4^{-1} have closures whose exact Kauffman brackets equal the four-strand base bracket multiplied by the expected Markov factor -A^3 and -A^(-3), respectively.",
+    "The equality holds for all 17 cyclic cuts of each stabilized word.",
+    "For either stabilization, five cyclic cuts attain the full 42-state five-strand connectivity ceiling; the maximum over cyclic cuts is 42.",
+    "The four-strand base has peak 14 on all 16 cyclic cuts. Thus the maximum live-connectivity width changes from 14 to 42 under Markov stabilization of this same closure."
+  ],
+  "scope_limitations": [
+    "The exact bracket factor verifies the standard bracket behavior under Markov stabilization; it does not identify the link type independently of the starting four-strand closure.",
+    "The width statement concerns this frontier DP and the maximum over cyclic cuts, not a topological invariant.",
+    "This does not minimize width over all Markov-equivalent presentations."
+  ],
+  "verifier": "scripts/borromean_stage494_markov_stabilization_bracket_width.py"
+}

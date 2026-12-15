@@ -797,4 +797,4 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 
 - [Etapa 443 — identidades de comutação dos pares periféricos de Wirtinger](diario_de_pesquisa/etapa-443-identidades-comutacao-pares-perifericos-2026-12-15.md) — os três relatores são comutadores explícitos; as longitudes preferenciais candidatas comutam com os meridianos correspondentes; CI aprovada: workflow 49533339319, job verify-stage443 success; três identidades de comutação certificadas por conjugados de relatores.
 
-- [Etapa 444 — extensão da busca de conjugação periférica](diario_de_pesquisa/etapa-444-extensao-busca-conjugacao-periferica-2026-12-15.md) — busca até conjugadores de comprimento 6 e testes de comutadores baseados; execução pendente.
+- [Etapa 444 — extensão da busca de conjugação periférica](diario_de_pesquisa/etapa-444-extensao-busca-conjugacao-periferica-2026-12-15.md) — busca até conjugadores de comprimento 6 e testes de comutadores baseados; CI aprovada (run 49533743367, job verify-stage444); busca até comprimento 6 sem novos certificados periféricos, resultados inconclusivos.

@@ -1,0 +1,52 @@
+{
+  "stage": 477,
+  "status": "passed",
+  "workflow_run": 49547299788,
+  "job_id": 152551837787,
+  "verifier": "scripts/borromean_stage477_artin_action_deduplication.py",
+  "method": "Faithful Artin representation B_n -> Aut(F_n), represented by exact freely reduced images of free generators.",
+  "maximum_word_length": 4,
+  "action": {
+    "sigma_i": {
+      "x_i": "x_i x_(i+1) x_i^-1",
+      "x_i_plus_1": "x_i",
+      "others": "fixed"
+    }
+  },
+  "cases": [
+    {
+      "strands": 2,
+      "raw_words_enumerated": 31,
+      "distinct_braid_elements": 9,
+      "duplicate_word_representations": 22,
+      "deduplication_fraction": 0.709677
+    },
+    {
+      "strands": 3,
+      "raw_words_enumerated": 341,
+      "distinct_braid_elements": 115,
+      "duplicate_word_representations": 226,
+      "deduplication_fraction": 0.662757
+    },
+    {
+      "strands": 4,
+      "raw_words_enumerated": 1555,
+      "distinct_braid_elements": 469,
+      "duplicate_word_representations": 1086,
+      "deduplication_fraction": 0.698392
+    }
+  ],
+  "checks": {
+    "inverse_relations_verified": true,
+    "far_commutation_relations_verified": true,
+    "yang_baxter_relations_verified": true,
+    "all_words_accounted_for": true,
+    "all_widths_tested": true
+  },
+  "conclusion": "The raw length-four word enumeration overcounts distinct braid elements substantially: about 70.97%, 66.28%, and 69.84% of the enumerated words are duplicate representations for 2, 3, and 4 strands respectively.",
+  "limitations": [
+    "Finite enumeration through length four only.",
+    "Deduplicates equality of braid elements, not conjugacy classes.",
+    "Does not include Markov stabilization or destabilization."
+  ]
+}

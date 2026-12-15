@@ -616,3 +616,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 - [Etapa 351 — Busca exaustiva de quocientes equivariantes em S4](diario_de_pesquisa/etapa-351-busca-equivariantes-S4-2026-12-15.md) — nenhum quociente não abeliano de K nas representações S4 com ação interna de ordem 3.
 
 - [Etapa 352 — Quocientes equivariantes em A5 e cohomologia torcida](diario_de_pesquisa/etapa-352-quocientes-A5-e-cohomologia-torcida-2026-12-15.md) — 240 representações com imagem K=A5 e duas classes em H1(C3,A5).
+
+- [Etapa 353 — Tentativa explícita de levantamento do cociclo de A5](diario_de_pesquisa/etapa-353-tentativa-levantamento-cociclo-A5-2026-12-15.md) — preimagem por comutador com norma abelianizada nula; identidade em K ainda não decidida.

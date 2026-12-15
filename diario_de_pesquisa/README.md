@@ -63,6 +63,7 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa 98 — Auditoria visual dos diagramas T_{4_1} e T_b — 14/12/2026](etapa-98-auditoria-visual-dos-diagramas-t4_1-e-tb-2026-12-14.md)
 - [Etapa 99 — Critério homológico para reconstruir a matriz da rotação — 14/12/2026](etapa-99-criterio-homologico-para-reconstruir-a-matriz-da-rotacao-2026-12-14.md)
 - [Etapa 100 — Mesma permutação módulo 2: matriz candidata e quarto de volta — 14/12/2026](etapa-100-mesma-permutacao-modulo-2-matrizes-candidata-e-quarto-de-volta-2026-12-14.md)
+- [Etapa 101 — Núcleo das permutações e twists puros — 14/12/2026](etapa-101-nucleo-de-permutacoes-e-twists-puros-2026-12-14.md)
 - [Estabilidade local C1 de arcos próprios — 14/12/2026](estabilidade-C1-arcos-2026-12-14.md)
 - [Raio geométrico explícito de estabilidade — 14/12/2026](raio-geometrico-estabilidade-2026-12-14.md)
 - [Auditoria: reach, thickness e estabilidade de arcos — 14/12/2026](auditoria-reach-thickness-arcos-2026-12-14.md)

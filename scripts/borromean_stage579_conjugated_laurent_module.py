@@ -125,7 +125,8 @@ def main():
     data=json.loads((ROOT/PRESENTATION).read_text())
     rels={f"R{i}":parse(data["target_presentation"]["relators"][f"R{i}"])
           for i in (1,2,3)}
-    base_r=tuple(to_laurent(q) for q in fox(rels["R2"]))\n    base_s=tuple(to_laurent(q) for q in fox(rels["R3"]))
+    base_r=tuple(to_laurent(q) for q in fox(rels["R2"]))
+    base_s=tuple(to_laurent(q) for q in fox(rels["R3"]))
     original={name:fox(rels[name]) for name in ("R2","R3")}
     ball=words_ball(2)
     # The Jacobian row for m_i depends only on its own conjugator and sign.

@@ -1,6 +1,41 @@
 {
   "stage": 469,
-  "status": "pending_workflow_execution",
+  "status": "seeded_random_laurent_stress_tests_passed",
   "seed": 20261215,
+  "generator": "Python random.Random; uniform generator index and independent uniform crossing sign",
+  "sample_design": "8 width/length configurations x 3 replicates = 24 words; prefix length min(7,m) cross-checked against SymPy frontier DP",
+  "extrema": {
+    "largest_support_case": {
+      "strands": 3,
+      "crossings": 24,
+      "replicate": 2,
+      "max_support_per_state": 15
+    },
+    "largest_coefficient_case": {
+      "strands": 3,
+      "crossings": 24,
+      "replicate": 2,
+      "max_coefficient_bits": 7,
+      "max_abs_coefficient": 122
+    },
+    "largest_state_count_case": {
+      "strands": 4,
+      "crossings": 12,
+      "replicate": 2,
+      "max_live_states": 14
+    }
+  },
+  "checks": {
+    "words_completed": 24,
+    "all_prefixes_match_sympy_frontier_dp": true,
+    "all_words_reproducible_from_seed": true
+  },
+  "interpretation": [
+    "The random sample reached support 15 per state, exceeding the deterministic examples recorded in Stage 468.",
+    "A coefficient of absolute value 122 (7 bits) appeared in the 3-strand, 24-crossing sample.",
+    "The 4-strand sample reached 14 live states, matching the maximum observed in prior deterministic families.",
+    "This is a finite reproducible sample, not a probabilistic theorem or a worst-case bound."
+  ],
+  "workflow_run": "https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49544182179",
   "verifier": "scripts/borromean_stage469_random_laurent_stress.py"
 }

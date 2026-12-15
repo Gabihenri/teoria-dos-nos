@@ -173,3 +173,8 @@ Saída obtida:
 A sétima camada está classificada. Não inferimos que a ausência de torção persista em pesos superiores. Também não apresentamos nesta etapa uma lista de 162 classes Lyndon originais como base: o certificado de Smith prova que o quociente é livre, mas a base correspondente às transformações unimodulares não foi expandida em coordenadas originais.
 
 Etapa 204 — iniciar peso oito. O primeiro passo será calcular \(\dim L_8(3)\), enumerar todos os multiplicadores bilaterais que podem contribuir até grau oito e determinar a interseção racional. Depois construiremos levantamentos e verificaremos a estrutura integral sem presumir que os fatores de Smith continuem sendo unidades.
+
+
+## Errata técnica da Etapa 203 — correção do script
+
+Na primeira versão publicada, a função `magnus_letter) construía a série de (m_i^{-1}) com expansão de dicionário por `**`, incompatível com chaves que são tuplas. Isso fazia o script falhar em execução antes dos cálculos. O erro foi corrigido no commit seguinte: agora os monômios ((i,ldots,i)) são inseridos explicitamente no dicionário. Esta correção elimina o erro de execução identificado, mas não equivale, por si só, a uma nova execução integral do script nem revalida automaticamente os postos e a forma de Smith reportados na etapa. Esses resultados permanecem aguardando reprodução independente.

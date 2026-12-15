@@ -96,10 +96,12 @@ def magnus_letter(g, exponent):
     if exponent == 1:
         return {(): 1, (g,): 1}
     if exponent == -1:
-        return {(): 1, **{
-            (g,) * degree: (-1) ** degree
-            for degree in range(1, DEGREE + 1)
-        }}
+        # E(m_g^{-1}) = 1 - X_g + X_g^2 - ...; tuple keys
+        # must be inserted as mapping entries, not expanded as kwargs.
+        result = {(): 1}
+        for degree in range(1, DEGREE + 1):
+            result[(g,) * degree] = (-1) ** degree
+        return result
     raise ValueError(exponent)
 
 

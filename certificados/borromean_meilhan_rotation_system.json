@@ -102,5 +102,6 @@
     "No ambient isotopy to the Ibarra-Mathews-Purcell triangulation or meridian-to-cusp identification is established."
   ],
   "verifier": "scripts/borromean_meilhan_rotation_system.py",
-  "workflow_run": "pending"
+  "workflow_run": "https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49470433567",
+  "workflow_conclusion": "success"
 }

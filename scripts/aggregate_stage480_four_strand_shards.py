@@ -2,12 +2,22 @@
 """Aggregate deterministic Stage 480 four-strand shards without rerunning DP."""
 from __future__ import annotations
 import argparse
+import hashlib
 import json
 from pathlib import Path
 
 from borromean_stage477_artin_action_deduplication import (
     braid_automorphism, words_through_length,
 )
+
+
+def representative_digest(words):
+    """Hash the canonical ordered representative list using stable JSON."""
+    encoded = json.dumps(
+        [[list(letter) for letter in word] for word in words],
+        separators=(",", ":"), ensure_ascii=True
+    ).encode("utf-8")
+    return hashlib.sha256(encoded).hexdigest()
 
 
 def independently_recompute_four_strand_partition():
@@ -28,11 +38,13 @@ def independently_recompute_four_strand_partition():
     ordered = sorted(
         representatives.values(), key=lambda word: (len(word), word)
     )
-    bucket_sizes = [
-        sum(index % 10 == shard for index in range(len(ordered)))
+    buckets = [
+        [word for index, word in enumerate(ordered) if index % 10 == shard]
         for shard in range(10)
     ]
-    return raw_count, len(ordered), bucket_sizes
+    bucket_sizes = [len(bucket) for bucket in buckets]
+    bucket_digests = [representative_digest(bucket) for bucket in buckets]
+    return raw_count, len(ordered), bucket_sizes, bucket_digests
 
 def key(candidate):
     return (tuple(candidate["objective"]), candidate["word_length"],
@@ -60,7 +72,7 @@ def main():
     # Re-enumerate every raw word and every Artin-action class independently
     # of the shard certificates. Check the exact expected modulo-10 bucket
     # cardinality, not merely raw_words >= distinct_elements.
-    raw_count, representative_count, expected_bucket_sizes = (
+    raw_count, representative_count, expected_bucket_sizes, expected_bucket_digests = (
         independently_recompute_four_strand_partition()
     )
     if raw_count != 1555 or representative_count != 469:
@@ -76,6 +88,11 @@ def main():
             raise SystemExit(
                 f"Shard {index} count {case['distinct_braid_elements']} does not "
                 f"match independently recomputed bucket size {expected_bucket_sizes[index]}"
+            )
+        if case.get("canonical_representatives_sha256") != expected_bucket_digests[index]:
+            raise SystemExit(
+                f"Shard {index} representative-list digest does not match "
+                "the independently recomputed modulo-10 bucket"
             )
     if not all(c["all_rewrites_checked_by_exact_artin_action"] and
                c["all_closure_brackets_exactly_preserved"] for c in cases):
@@ -106,14 +123,22 @@ def main():
         "all_exact_artin_equalities_verified": True,
         "all_closure_brackets_exactly_preserved": True,
         "all_raw_words_accounted_for": raw_count == 1555 and representative_count == 469,
-        "all_469_representatives_partitioned_exactly_once": True}
+        "all_469_representatives_partitioned_exactly_once": all(
+            c["canonical_representatives_sha256"] == expected_bucket_digests[c["shard_index"]]
+            for c in cases
+        )}
     full["raw_word_partition_audit"] = {
-        "method": "independent exhaustive re-enumeration of words_through_length(4, 4), exact Artin-action deduplication, and comparison of all ten modulo-10 shard bucket cardinalities",
+        "method": "independent exhaustive re-enumeration of words_through_length(4, 4), exact Artin-action deduplication, and comparison of each modulo-10 bucket's cardinality and SHA-256 digest of its canonical ordered representative list",
         "raw_words_recomputed": raw_count,
         "distinct_representatives_recomputed": representative_count,
         "expected_shard_bucket_sizes": expected_bucket_sizes,
         "certificate_shard_bucket_sizes": [
             next(c["distinct_braid_elements"] for c in cases if c["shard_index"] == i)
+            for i in range(10)
+        ],
+        "expected_shard_representative_sha256": expected_bucket_digests,
+        "certificate_shard_representative_sha256": [
+            next(c["canonical_representatives_sha256"] for c in cases if c["shard_index"] == i)
             for i in range(10)
         ],
     }

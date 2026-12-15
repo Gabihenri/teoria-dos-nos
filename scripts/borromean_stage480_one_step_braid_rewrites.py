@@ -2,6 +2,7 @@
 """Stage 480: one-step rewrites with exact cyclic-profile memoization."""
 from __future__ import annotations
 import argparse
+import hashlib
 import itertools
 import json
 from pathlib import Path
@@ -20,6 +21,15 @@ def candidate_key(candidate):
     return (tuple(candidate["objective"]), candidate["word_length"],
             len(candidate["conjugator"]), tuple(tuple(x) for x in candidate["conjugator"]),
             candidate["cyclic_shift"])
+
+
+def representative_digest(words):
+    """Hash the canonical ordered representative list using stable JSON."""
+    encoded = json.dumps(
+        [[list(letter) for letter in word] for word in words],
+        separators=(",", ":"), ensure_ascii=True
+    ).encode("utf-8")
+    return hashlib.sha256(encoded).hexdigest()
 
 
 def one_step_rewrites(strands, word):
@@ -186,6 +196,7 @@ def main():
             "total_distinct_braid_elements": len(all_representatives),
             "shard_index": args.shard_index,
             "shard_count": args.shard_count,
+            "canonical_representatives_sha256": representative_digest(representatives),
             "canonical_representative_cuts_tested": sum(2 * len(w) + len(base) for w in representatives),
             "one_step_equivalent_rewrites_generated": total_rewrites,
             "one_step_rewrite_cuts_tested": total_rewrite_cuts,

@@ -66,3 +66,26 @@ O agregador agora verifica a cardinalidade independente de cada bucket, mas os c
 Não se iniciou nova execução nem se fez push durante a execução pendente, para evitar o cancelamento automático configurado em `concurrency.cancel-in-progress`. A branch principal permaneceu em `e2aa89dafa53bcb55e5d94ffefb1287ce5b5b1ea`; a branch experimental permaneceu em `c0b9e948ad7b1f8575a2e7e6920c45bbf1eb5a8e` neste acompanhamento.
 
 **Decisão:** Etapa 480 continua parcial e não homologada. Não iniciar a Etapa 481 até resolver a execução pendente, validar os certificados 3/4 fios e fechar a auditoria de identidade dos shards.
+
+
+## Resultado consolidado da execução corrigida — 15/12/2026
+
+A execução GitHub Actions **49558734999** concluiu com sucesso: **13/13 jobs**, incluindo o agregador. O certificado agregado de quatro fios foi produzido e auditado. Os certificados de 2, 3 e 4 fios registram igualdade exata das ações de Artin nas reescritas retidas e preservação exata dos polinômios de fecho.
+
+| Fios | Palavras brutas | Elementos distintos | Reescritas equivalentes | Cortes de reescritas | Elementos melhorados | Melhor perfil antes/depois |
+|---:|---:|---:|---:|---:|---:|---|
+| 2 | 31 | 9 | 38 | 1.568 | 0 | `[11,10,1,2]` |
+| 3 | 341 | 115 | 1.636 | 57.408 | 0 | `[59,17,9,5]` |
+| 4 | 1.555 | 469 | 11.502 | 315.088 | 0 | `[66,7,5,14]` |
+
+No caso de quatro fios, o agregador reenumerou independentemente a bola de palavras, obteve 1.555 palavras e 469 classes pela ação de Artin, e confirmou as cardinalidades dos dez buckets: `[47,47,47,47,47,47,47,47,47,46]`. A soma dos dez certificados coincide com 469 elementos, 11.502 reescritas e 315.088 cortes.
+
+### Ressalva de integridade dos shards
+
+A auditoria do código identificou que a execução aprovada comparou as cardinalidades dos buckets, mas não comparou as identidades das listas processadas em cada shard. Portanto, a chave `all_469_representatives_partitioned_exactly_once` no certificado anterior é mais forte do que o teste efetivamente executado permite afirmar. A conclusão numérica e os testes algébricos por shard permanecem válidos, mas a verificação de partição ainda precisa ser fortalecida.
+
+Foi preparada uma correção adicional: cada worker passará a registrar SHA-256 da lista ordenada de representantes que processou; o agregador recomputará independentemente os dez hashes e exigirá igualdade shard a shard. A próxima CI deverá validar essa versão antes da homologação final.
+
+**Conclusão matemática provisória:** na bola de comprimento até quatro e na vizinhança de uma etapa definida acima, nenhuma das 593 classes teve melhoria segundo o perfil lexicográfico. Isto não demonstra otimalidade fora dessa vizinhança.
+
+**Status:** cálculos e verificações algébricas executados com sucesso; homologação final da partição aguarda CI com comparação de hashes de representantes. Etapa 481 ainda bloqueada.

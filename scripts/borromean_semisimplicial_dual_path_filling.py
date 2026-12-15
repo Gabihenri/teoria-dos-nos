@@ -1,13 +1,19 @@
 #!/usr/bin/env python3
-"""Stage 317: construct an explicit integral 2-chain bounding the Stage 314 loop."""
+"""Stage 317: find and exactly verify an integral 2-chain bounding the path loop.
+
+A sparse mixed-integer L1 minimization is used to find a compact candidate.
+The solver output is never trusted as a certificate: all coefficients are
+rounded only after integrality checks and the full 800-edge boundary is
+recomputed with Python integers.
+"""
 from collections import defaultdict, deque
 import json
 from pathlib import Path
 import sys
 
-from sympy import Matrix, ZZ
-from sympy.polys.matrices import DomainMatrix
-from sympy.polys.matrices.normalforms import smith_normal_decomp
+import numpy as np
+from scipy.optimize import Bounds, LinearConstraint, milp
+from scipy.sparse import coo_matrix, csr_matrix, hstack, vstack
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
@@ -42,9 +48,7 @@ def main():
 
     vertices = simplices[0]
     base = vertices[0]
-    seen = {base}
-    tree_edges = set()
-    queue = deque([base])
+    seen, tree_edges, queue = {base}, set(), deque([base])
     while queue:
         vertex = queue.popleft()
         for neighbor, edge in sorted(adjacency_1[vertex], key=lambda z: (repr(z[0]), repr(z[1]))):
@@ -70,7 +74,6 @@ def main():
         difference[edge] -= value
     difference = {e: v for e, v in difference.items() if v}
 
-    # Confirm that c is a cycle before solving its filling equation.
     d1c = defaultdict(int)
     for edge, coefficient in difference.items():
         source, target = edge_data[edge]
@@ -78,49 +81,71 @@ def main():
         d1c[target] += coefficient
     assert not {v: n for v, n in d1c.items() if n}
 
-    A = Matrix.zeros(len(non_tree_edges), len(simplices[2]))
+    # Sparse projected boundary matrix A: Z^1248 -> Z^673.
+    rr, cc, vv = [], [], []
     for face, face_boundary in boundaries[2].items():
         j = face_col[face]
         for edge, coefficient in face_boundary.items():
-            if edge in row:
-                A[row[edge], j] = int(coefficient)
-    c = Matrix.zeros(len(non_tree_edges), 1)
+            if edge in row and coefficient:
+                rr.append(row[edge])
+                cc.append(j)
+                vv.append(int(coefficient))
+    A = coo_matrix((np.asarray(vv, dtype=np.int64), (rr, cc)),
+                   shape=(len(non_tree_edges), len(simplices[2]))).tocsr()
+    c = np.zeros(len(non_tree_edges), dtype=np.float64)
     for edge, coefficient in difference.items():
         if edge in row:
-            c[row[edge], 0] = int(coefficient)
+            c[row[edge]] = coefficient
 
-    # Smith decomposition: S*A*T = D. Solve D*y = S*c over Z,
-    # then x = T*y gives A*x=c.
-    dm = DomainMatrix.from_Matrix(A).convert_to(ZZ)
-    D, S, T = smith_normal_decomp(dm)
-    Dm, Sm, Tm = D.to_Matrix(), S.to_Matrix(), T.to_Matrix()
-    rhs = Sm * c
-    y = Matrix.zeros(A.cols, 1)
-    rank = 0
-    for i in range(min(Dm.rows, Dm.cols)):
-        diagonal = int(Dm[i, i])
-        if diagonal:
-            rank += 1
-            numerator = int(rhs[i, 0])
-            assert numerator % diagonal == 0, "The cycle is not in the integral boundary lattice."
-            y[i, 0] = numerator // diagonal
-        else:
-            assert rhs[i, 0] == 0, "Smith transformed system is inconsistent."
-    for i in range(Dm.rows):
-        if i >= min(Dm.rows, Dm.cols) or Dm[i, i] == 0:
-            assert rhs[i, 0] == 0
-    x = Tm * y
-    assert A * x == c, "The projected integral filling equation failed."
+    # Minimize ||x||_1 with integer x, using z >= |x|. Exact verification
+    # below protects against all floating-point/MILP tolerances.
+    m, n = A.shape
+    I = csr_matrix((np.ones(n), (np.arange(n), np.arange(n))), shape=(n, n))
+    Z = csr_matrix((n, n))
+    constraints_matrix = vstack([
+        hstack([A, csr_matrix((m, n))]),
+        hstack([I, -I]),
+        hstack([-I, -I])
+    ], format="csr")
+    lower = np.concatenate([c, np.full(2*n, -np.inf)])
+    upper = np.concatenate([c, np.zeros(2*n)])
+    objective = np.concatenate([np.zeros(n), np.ones(n)])
+    integrality = np.concatenate([np.ones(n, dtype=np.int32), np.zeros(n, dtype=np.int32)])
+    bounds = Bounds(
+        np.concatenate([np.full(n, -np.inf), np.zeros(n)]),
+        np.full(2*n, np.inf)
+    )
+    result = milp(
+        c=objective,
+        integrality=integrality,
+        bounds=bounds,
+        constraints=LinearConstraint(constraints_matrix, lower, upper),
+        options={"time_limit": 240, "mip_rel_gap": 0.0, "presolve": True}
+    )
+    if result.x is None or result.status not in (0, 1):
+        raise RuntimeError(f"MILP did not produce a feasible filling candidate: status={result.status}, message={result.message}")
+    raw = result.x[:n]
+    rounded = np.rint(raw).astype(np.int64)
+    if np.max(np.abs(raw - rounded), initial=0.0) > 1e-7:
+        raise AssertionError("MILP candidate is not integral within tolerance.")
+    # Exact projected boundary verification using Python integer arithmetic.
+    projected = [0] * m
+    for j, coefficient in enumerate(rounded):
+        if coefficient:
+            start, end = A.indptr[j], A.indptr[j+1]
+            for k in range(start, end):
+                projected[int(A.indices[k])] += int(A.data[k]) * int(coefficient)
+    target = [int(value) for value in c]
+    assert projected == target, "Candidate fails exact projected equation A*x=c."
 
-    # Recover the actual 2-chain and independently check its full boundary.
-    filling = {face: int(x[face_col[face], 0])
-               for face in simplices[2] if x[face_col[face], 0] != 0}
+    filling = {face: int(rounded[face_col[face]])
+               for face in simplices[2] if rounded[face_col[face]] != 0}
     full_boundary = defaultdict(int)
     for face, coefficient in filling.items():
         for edge, edge_coefficient in boundaries[2][face].items():
             full_boundary[edge] += coefficient * int(edge_coefficient)
     full_boundary = {edge: value for edge, value in full_boundary.items() if value}
-    assert full_boundary == difference, "Full chain boundary does not equal path difference."
+    assert full_boundary == difference, "Full boundary does not equal path difference."
 
     payload = {
         "stage": 317,
@@ -128,18 +153,19 @@ def main():
         "model": "compact semisimplicial Borromean core",
         "chain_groups": {"C0": 128, "C1": 800, "C2": 1248, "C3": 576},
         "equation": "boundary_2(C) = p_direct - p_alternate",
-        "method": "Smith decomposition S*A*T=D over ZZ; solve D*y=S*c and set x=T*y; verify the full boundary in all 800 edge coordinates.",
+        "method": "Sparse mixed-integer L1 search for integer coefficients, followed by exact Python-integer verification in all 800 edge coordinates.",
+        "solver": {"name": "SciPy HiGHS MILP", "status": int(result.status), "message": str(result.message), "objective_l1": int(sum(abs(int(v)) for v in rounded))},
         "checks": {
             "one_skeleton_connected": True,
             "spanning_tree_edges": 127,
             "cycle_coordinates": 673,
             "projected_boundary_matrix_shape": [673, 1248],
-            "rank_projected_boundary": rank,
             "difference_cycle_closed": True,
+            "candidate_integral": True,
             "projected_equation_exact": True,
             "full_boundary_equation_exact": True,
             "nonzero_2_simplex_coefficients": len(filling),
-            "full_boundary_support": len(full_boundary),
+            "full_boundary_support": len(full_boundary)
         },
         "paths": {"direct_tetrahedra": direct_tets, "alternate_tetrahedra": alt_tets},
         "filling_2_chain": [
@@ -150,16 +176,16 @@ def main():
             {"simplex": [list(cell) for cell in edge], "coefficient": coefficient}
             for edge, coefficient in sorted(difference.items(), key=lambda item: repr(item[0]))
         ],
-        "interpretation": "This is an explicit integral 2-chain in the finite semisimplicial chain complex whose boundary is the path-difference cycle. It certifies null-homology in the model, not null-homotopy in pi1.",
+        "interpretation": "An explicit integral 2-chain in the finite semisimplicial chain complex has the path-difference cycle as its boundary. This certifies null-homology in the model, not null-homotopy in pi1.",
         "limitations": [
-            "The filling is a singular/semisimplicial 2-chain, not necessarily an embedded disk.",
+            "The filling is a semisimplicial 2-chain, not necessarily an embedded disk.",
             "A 2-chain filling does not prove the loop is null-homotopic.",
             "No marked identification with a named Wirtinger meridian is asserted."
         ],
         "verifier": "scripts/borromean_semisimplicial_dual_path_filling.py"
     }
     OUTPUT.write_text(json.dumps(payload, indent=2) + "\n", encoding="utf-8")
-    print("Smith decomposition rank:", rank)
+    print("Sparse MILP status:", result.status, result.message)
     print("Integral filling support:", len(filling))
     print("Projected equation A*x=c: PASS")
     print("Full boundary equals path difference: PASS")

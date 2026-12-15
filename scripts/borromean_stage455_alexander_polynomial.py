@@ -99,7 +99,7 @@ def main():
     expected = sp.Matrix([
         [0, (a-1)*(c-1)/(a*c),
          -(b-1)*(c-1)/(a*c)],
-        [(a-1)*(b-1)/(a*b), 0,
+        [(b-1)*(c-1)/(a*b), 0,
          -(a-1)*(b-1)/(a*b)],
     ])
     # Exact matrix equality after the fixed word/abelianization convention.

@@ -24,19 +24,17 @@ def minors(matrix, size):
     return out
 
 
-def same_generated_principal_gcd(left, right, variables):
-    """For this UFD test data, compare gcds up to a nonzero rational unit."""
-    lp = [sp.Poly(v, *variables) for v in left if v != 0]
-    rp = [sp.Poly(v, *variables) for v in right if v != 0]
-    if not lp or not rp:
-        return not lp and not rp
-    lg = lp[0]
-    for p in lp[1:]:
-        lg = sp.gcd(lg, p)
-    rg = rp[0]
-    for p in rp[1:]:
-        rg = sp.gcd(rg, p)
-    return sp.factor(lg.as_expr() / rg.as_expr()) in (1, -1)
+def ideal_equal(left, right, variables):
+    """Exact equality of finitely generated polynomial ideals via Groebner bases."""
+    left = [sp.expand(v) for v in left if sp.expand(v) != 0]
+    right = [sp.expand(v) for v in right if sp.expand(v) != 0]
+    if not left or not right:
+        return not left and not right
+    gb_left = sp.groebner(left, *variables, order="grevlex")
+    gb_right = sp.groebner(right, *variables, order="grevlex")
+    left_in_right = all(gb_right.reduce(v)[1] == 0 for v in left)
+    right_in_left = all(gb_left.reduce(v)[1] == 0 for v in right)
+    return left_in_right and right_in_left
 
 
 def main():
@@ -60,18 +58,17 @@ def main():
     # Exact ideal equality is visible: original minors remain, and every
     # new minor expands as a linear combination of original 2-minors.
     # Verify this by comparing gcds for this UFD sample.
-    redundant_row_ok = same_generated_principal_gcd(
-        old_minors, rel_minors, (x, y, z)
-    )
+    redundant_row_ok = ideal_equal(old_minors, rel_minors, (x, y, z))
 
     # Tietze II: add a generator u and a defining relator u*w^-1.
     # After elementary operations, the enlarged matrix is diag(A,1).
     stabilized = sp.diag(A, sp.Integer(1))
     new_maximal = minors(stabilized, 3)
     nonzero_new = [sp.factor(m) for m in new_maximal if m != 0]
-    stabilization_ok = same_generated_principal_gcd(
-        old_minors, nonzero_new, (x, y, z)
-    ) and len(nonzero_new) == len(old_minors)
+    stabilization_ok = (
+        len(nonzero_new) == len(old_minors)
+        and all(sp.factor(u-v) == 0 for u, v in zip(old_minors, nonzero_new))
+    )
 
     # Elementary row operation: R2 <- R2 + h R1.
     h = x*y + z
@@ -85,15 +82,14 @@ def main():
     # Elementary column operation: C3 <- C3 + h C1.
     col_op = A.copy()
     col_op[:, 2] = col_op[:, 2] + h * col_op[:, 0]
-    col_ok = same_generated_principal_gcd(
-        old_minors, minors(col_op, 2), (x, y, z)
-    )
+    col_ok = ideal_equal(old_minors, minors(col_op, 2), (x, y, z))
 
     # Multiplication of a row by a Laurent unit x^k (sample k=2).
     unit_op = A.copy()
     unit_op[0, :] = x**2 * unit_op[0, :]
-    unit_ok = same_generated_principal_gcd(
-        old_minors, minors(unit_op, 2), (x, y, z)
+    unit_minors = minors(unit_op, 2)
+    unit_ok = all(
+        sp.factor(v - x**2*u) == 0 for u, v in zip(old_minors, unit_minors)
     )
 
     checks = {
@@ -114,7 +110,7 @@ def main():
         "stabilized_matrix": [[str(stabilized[i, j]) for j in range(stabilized.cols)] for i in range(stabilized.rows)],
         "checks": checks,
         "limitations": [
-            "The script checks representative exact polynomial-matrix instances, not all matrices.",
+            "The script checks representative exact polynomial-matrix instances, not all matrices; polynomial ideal equalities use Groebner reduction.",
             "The general invariance argument is the Tietze/Fox-calculus proof in the diary.",
             "The result concerns determinantal (Fitting/Alexander) ideals; a chosen gcd generator is only defined up to units.",
             "The script does not independently derive Wirtinger presentations for all Reidemeister moves."

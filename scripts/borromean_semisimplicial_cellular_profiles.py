@@ -97,7 +97,7 @@ def main():
     # homology representation (H0=+1, H1=scalar, H2=+1).
     mismatches=[]
     for r in records:
-        expected=1-r["H1_action_scalar"]+1
+        expected=2-2*r["H1_action_scalar"]
         if r["lefschetz_number"]!=expected:
             mismatches.append({"index":r["index"],"order":r["order"],
               "traces":[r["C0"]["signed_trace"],r["C1"]["signed_trace"],r["C2"]["signed_trace"]],

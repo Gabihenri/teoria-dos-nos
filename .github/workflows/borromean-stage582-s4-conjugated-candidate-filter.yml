@@ -40,5 +40,5 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: borromean-stage582-s4-conjugated-filter
-          path: certificados/borromean_stage582_s4_conjugated_candidate_filter.json
+          path: certificados/borromean_stage582_s4_conjugated_candidate_filter_full.json
           if-no-files-found: error

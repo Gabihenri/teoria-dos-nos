@@ -1,0 +1,38 @@
+name: Hopf Signed Gauss Symmetries Stage 566
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/hopf_gauss_symmetries_stage566.py"
+      - "certificados/hopf_gauss_symmetries_stage566.json"
+      - ".github/workflows/hopf-gauss-symmetries-stage566.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify signed Gauss symmetry actions
+        working-directory: scripts
+        run: python hopf_gauss_symmetries_stage566.py
+      - name: Check certificate
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          c = json.loads(Path("certificados/hopf_gauss_symmetries_stage566.json").read_text())
+          t = c["transformations"]
+          assert t["basepoint_cyclic_shift"]["preserves_linking_number"] == 1
+          assert t["reverse_K1"]["linking_number"] == -1
+          assert t["reverse_both"]["linking_number"] == 1
+          assert t["planar_mirror"]["linking_number"] == -1
+          assert c["verified_distinctions"]["one_component_reversal_is_not_planar_mirror"]
+          print("Stage 566 JSON certificate: PASS")
+          PY

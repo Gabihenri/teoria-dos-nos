@@ -47,3 +47,13 @@ Referências preliminares; conferir edição e paginação antes de citações f
 ## Homologação
 
 Aguardar CI; somente após execução aprovada a etapa será marcada como homologada.
+
+## Resultado e homologação
+
+A execução GitHub Actions `49606427621` terminou com **success**; job `verify` (`152763507628`) aprovado. O verificador confirmou:
+- determinante da matriz de Seifert vazia igual a 1;
+- polinômio de Alexander normalizado do unknot igual a 1;
+- caso-base do colchete/Jones para uma única circunferência sem cruzamentos igual a 1;
+- writhe zero e zero cruzamentos no diagrama mínimo.
+
+Etapa 512 homologada no escopo de casos-base descrito. O workflow não realiza leitura automática do SVG nem calcula invariantes de diagramas arbitrários.

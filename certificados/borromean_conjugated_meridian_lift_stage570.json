@@ -1,0 +1,127 @@
+{
+  "stage": 570,
+  "status": "bounded_conjugated_meridian_search_completed",
+  "inputs": [
+    "certificados/borromean_stage329_explicit_wirtinger_isomorphism.json",
+    "certificados/borromean_stage412_signed_cyclic_action_h1.json"
+  ],
+  "search": {
+    "candidate_form": "m_i -> w_i m_(i+1)^(epsilon_i) w_i^-1, cyclic indices",
+    "orientation_corrections_tested": [
+      [
+        1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        1
+      ]
+    ],
+    "reduced_conjugator_words_per_generator": 37,
+    "maximum_reduced_conjugator_length": 2,
+    "independent_conjugator_triples_per_sign_pattern": 50653,
+    "total_candidate_maps_tested": 151959,
+    "relator_test": "Images of R1,R2,R3 must match the defining relator set bijectively up to cyclic conjugacy or inversion; inverse map tested as well.",
+    "full_normal_closure_membership_tested": false
+  },
+  "summary": {
+    "candidate_maps_tested": 151959,
+    "candidates_passing_forward_and_inverse_strict_relator_test": 0,
+    "h1_action_independent_of_conjugators": true,
+    "h1_matrices_for_three_corrections": [
+      {
+        "signs": [
+          1,
+          -1,
+          -1
+        ],
+        "images_on_H1": [
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            -1
+          ],
+          [
+            -1,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "signs": [
+          -1,
+          1,
+          -1
+        ],
+        "images_on_H1": [
+          [
+            0,
+            -1,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            -1,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "signs": [
+          -1,
+          -1,
+          1
+        ],
+        "images_on_H1": [
+          [
+            0,
+            -1,
+            0
+          ],
+          [
+            0,
+            0,
+            -1
+          ],
+          [
+            1,
+            0,
+            0
+          ]
+        ]
+      }
+    ]
+  },
+  "certified_candidates": [],
+  "conclusion": [
+    "Every conjugated-meridian candidate in this search has the same H1 action as its signed cyclic pattern; conjugating words cannot alter the abelianization.",
+    "No candidate in the finite search passed both strict relator-set tests.",
+    "Failure excludes only the stated finite conjugator ball under the strict relator-conjugacy criterion; it does not prove that no non-monomial automorphism exists.",
+    "A complete peripheral lift still requires simultaneous transport of meridians, preferred longitudes, and based peripheral paths."
+  ],
+  "limitations": [
+    "Conjugators restricted to reduced words of length at most 2.",
+    "Strict relator-conjugacy test is stronger than normal-closure membership.",
+    "No classification of arbitrary automorphisms of the Borromean group.",
+    "No geometric ambient isotopy or four-component exterior peripheral isomorphism established."
+  ],
+  "next": "Replace the strict individual relator test with explicit van Kampen normal-closure certificates; separately solve simultaneous longitude transport."
+}

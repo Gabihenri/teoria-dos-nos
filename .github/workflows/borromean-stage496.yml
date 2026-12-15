@@ -1,0 +1,27 @@
+name: Borromean Stage 496 Experimental Branch Audit
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage496_experimental_branch_audit.py"
+      - "certificados/borromean_stage496_experimental_branch_audit.json"
+      - ".github/workflows/borromean-stage496.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: stage496-experimental-branch-audit
+  cancel-in-progress: true
+jobs:
+  verify-stage496:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Recompute branch audit
+        run: python scripts/borromean_stage496_experimental_branch_audit.py
+      - name: Compare generated certificate
+        run: git diff --exit-code -- certificados/borromean_stage496_experimental_branch_audit.json

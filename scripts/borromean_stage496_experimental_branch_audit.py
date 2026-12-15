@@ -119,3 +119,5 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+# CI guard requires the committed certificate and verifies exact regeneration.

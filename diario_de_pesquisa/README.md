@@ -1,5 +1,7 @@
 # Diário de pesquisa
 
+- [Etapa 304 — Ação de D8 na homologia integral — 15/12/2026](etapa-304-acao-d8-homologia-integral-2026-12-15.md)
+
 - [Etapa 303 — Matrizes integrais, relações de D8 e homologia — 15/12/2026](etapa-303-matrizes-integrais-homologia-2026-12-15.md)
 
 - [Etapa 302 — Equivariância do complexo de cadeias completo — 15/12/2026](etapa-302-equivariancia-complexo-cadeias-2026-12-15.md)

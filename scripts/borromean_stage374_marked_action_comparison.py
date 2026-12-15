@@ -76,6 +76,7 @@ def main():
         return out
     sigma_m={k:g_to_m(v) for k,v in sigma_m.items()}
     expected={1:[(2,1)],2:[(3,1)],3:[(1,1)]}
+    print('DEBUG sigma_m', sigma_m)
     assert sigma_m==expected
 
     # Stage 373 candidate gamma on x_i; compare under the naive marking x_i=m_i.

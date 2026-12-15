@@ -474,3 +474,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa 236 — Identificação combinatória das três cúspides — 15/12/2026](etapa-236-identificacao-combinatoria-cuspides-2026-12-15.md) — explicita as três classes de vértices ideais e amplia o script de auditoria; a execução da modificação ainda não foi confirmada.
 
 - [Etapa 237 — Auditoria da marcação periférica na cúspide da strand — 15/12/2026](etapa-237-auditoria-marcacao-periferica-strand-2026-12-15.md) — marcação topológica confirmada, mas caminhos de arestas ainda não listados; próxima tarefa é mapear os rótulos geométricos aos vértices locais.
+
+- [Etapa 238 — Correspondência entre rótulos geométricos e vértices locais — 15/12/2026](etapa-238-correspondencia-rotulos-geometricos-vertices-locais-2026-12-15.md) — confirma o que as figuras e a tabela codificam separadamente; ainda não há bijeção local completa nem edge-paths periféricos.

@@ -364,3 +364,6 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 
 
 - [Etapa 207 — Peso nove: completamento modular exploratório e rede explícita](diario_de_pesquisa/etapa-207-peso-nove-completamento-exploratorio-2026-12-14.md) — postos modulares e posto racional exato 1244 dos levantamentos explícitos; completude ainda em aberto.
+
+
+- [Etapa 208 — Auditoria lógica dos limites modulares e da completude em peso nove](diario_de_pesquisa/etapa-208-auditoria-logica-completude-peso-nove-2026-12-14.md) — corrige a interpretação dos postos modulares e fixa a cota inferior racional de 1244 relações explícitas; a completude e a torção seguem em aberto.

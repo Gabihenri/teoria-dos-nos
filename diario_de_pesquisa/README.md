@@ -412,3 +412,6 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 
 
 - [Etapa 207 — Peso nove: completamento modular exploratório e rede explícita — 14/12/2026](etapa-207-peso-nove-completamento-exploratorio-2026-12-14.md) — resultados exploratórios, limites e próximos certificados necessários.
+
+
+- [Etapa 208 — Auditoria lógica dos limites modulares e da completude em peso nove — 14/12/2026](etapa-208-auditoria-logica-completude-peso-nove-2026-12-14.md) — separa limites inferiores modulares, posto racional dos levantamentos explícitos e o certificado superior ainda necessário.

@@ -1,0 +1,531 @@
+{
+  "stage": 329,
+  "status": "explicit_nielsen_isomorphism_to_wirtinger_presentation_certified",
+  "source_presentation": {
+    "generators": [
+      "g68",
+      "g665",
+      "g668"
+    ],
+    "original_relators": 14,
+    "distinct_relators": 2,
+    "distinct_relators_after_tietze": [
+      [
+        [
+          "g68",
+          -1
+        ],
+        [
+          "g665",
+          1
+        ],
+        [
+          "g668",
+          1
+        ],
+        [
+          "g665",
+          -1
+        ],
+        [
+          "g68",
+          1
+        ],
+        [
+          "g665",
+          1
+        ],
+        [
+          "g68",
+          -1
+        ],
+        [
+          "g668",
+          -1
+        ],
+        [
+          "g68",
+          1
+        ],
+        [
+          "g665",
+          -1
+        ]
+      ],
+      [
+        [
+          "g68",
+          -1
+        ],
+        [
+          "g665",
+          1
+        ],
+        [
+          "g668",
+          -1
+        ],
+        [
+          "g665",
+          -1
+        ],
+        [
+          "g668",
+          1
+        ],
+        [
+          "g68",
+          1
+        ],
+        [
+          "g665",
+          -1
+        ],
+        [
+          "g668",
+          -1
+        ],
+        [
+          "g665",
+          1
+        ],
+        [
+          "g668",
+          1
+        ]
+      ]
+    ]
+  },
+  "target_presentation": {
+    "generators": [
+      "m1",
+      "m2",
+      "m3"
+    ],
+    "relators": {
+      "R1": [
+        [
+          "m2",
+          1
+        ],
+        [
+          "m3",
+          -1
+        ],
+        [
+          "m2",
+          -1
+        ],
+        [
+          "m3",
+          1
+        ],
+        [
+          "m1",
+          1
+        ],
+        [
+          "m3",
+          -1
+        ],
+        [
+          "m2",
+          1
+        ],
+        [
+          "m3",
+          1
+        ],
+        [
+          "m2",
+          -1
+        ],
+        [
+          "m1",
+          -1
+        ]
+      ],
+      "R2": [
+        [
+          "m3",
+          1
+        ],
+        [
+          "m1",
+          -1
+        ],
+        [
+          "m3",
+          -1
+        ],
+        [
+          "m1",
+          1
+        ],
+        [
+          "m2",
+          1
+        ],
+        [
+          "m1",
+          -1
+        ],
+        [
+          "m3",
+          1
+        ],
+        [
+          "m1",
+          1
+        ],
+        [
+          "m3",
+          -1
+        ],
+        [
+          "m2",
+          -1
+        ]
+      ],
+      "R3": [
+        [
+          "m1",
+          1
+        ],
+        [
+          "m2",
+          -1
+        ],
+        [
+          "m1",
+          -1
+        ],
+        [
+          "m2",
+          1
+        ],
+        [
+          "m3",
+          1
+        ],
+        [
+          "m2",
+          -1
+        ],
+        [
+          "m1",
+          1
+        ],
+        [
+          "m2",
+          1
+        ],
+        [
+          "m1",
+          -1
+        ],
+        [
+          "m3",
+          -1
+        ]
+      ]
+    },
+    "source": "Meilhan, Example 3.6, with Tietze elimination recorded in diary Stage 186"
+  },
+  "free_group_automorphism": {
+    "phi_semisimplicial_to_wirtinger": {
+      "g68": [
+        [
+          "m1",
+          1
+        ],
+        [
+          "m2",
+          -1
+        ]
+      ],
+      "g665": [
+        [
+          "m1",
+          1
+        ]
+      ],
+      "g668": [
+        [
+          "m3",
+          -1
+        ]
+      ]
+    },
+    "psi_wirtinger_to_semisimplicial": {
+      "m1": [
+        [
+          "g665",
+          1
+        ]
+      ],
+      "m2": [
+        [
+          "g68",
+          -1
+        ],
+        [
+          "g665",
+          1
+        ]
+      ],
+      "m3": [
+        [
+          "g668",
+          -1
+        ]
+      ]
+    },
+    "phi_psi_are_mutual_inverses": true
+  },
+  "relator_images": {
+    "phi_A": [
+      [
+        "m2",
+        1
+      ],
+      [
+        "m3",
+        -1
+      ],
+      [
+        "m2",
+        -1
+      ],
+      [
+        "m1",
+        1
+      ],
+      [
+        "m2",
+        1
+      ],
+      [
+        "m1",
+        -1
+      ],
+      [
+        "m3",
+        1
+      ],
+      [
+        "m1",
+        1
+      ],
+      [
+        "m2",
+        -1
+      ],
+      [
+        "m1",
+        -1
+      ]
+    ],
+    "phi_A_conjugacy": {
+      "equals": "C R3^-1 C^-1",
+      "C": [
+        [
+          "m1",
+          1
+        ],
+        [
+          "m2",
+          1
+        ],
+        [
+          "m1",
+          -1
+        ],
+        [
+          "m3",
+          -1
+        ]
+      ]
+    },
+    "phi_B": [
+      [
+        "m2",
+        1
+      ],
+      [
+        "m3",
+        1
+      ],
+      [
+        "m1",
+        -1
+      ],
+      [
+        "m3",
+        -1
+      ],
+      [
+        "m1",
+        1
+      ],
+      [
+        "m2",
+        -1
+      ],
+      [
+        "m1",
+        -1
+      ],
+      [
+        "m3",
+        1
+      ],
+      [
+        "m1",
+        1
+      ],
+      [
+        "m3",
+        -1
+      ]
+    ],
+    "phi_B_identity": "R2^-1"
+  },
+  "redundant_wirtinger_relator_certificate": {
+    "U": [
+      [
+        "m1",
+        1
+      ],
+      [
+        "m2",
+        1
+      ],
+      [
+        "m3",
+        -1
+      ]
+    ],
+    "V": [
+      [
+        "m3",
+        1
+      ],
+      [
+        "m1",
+        -1
+      ],
+      [
+        "m3",
+        -1
+      ]
+    ],
+    "P": [
+      [
+        "m2",
+        -1
+      ],
+      [
+        "m3",
+        1
+      ],
+      [
+        "m1",
+        -1
+      ],
+      [
+        "m3",
+        -1
+      ],
+      [
+        "m2",
+        1
+      ],
+      [
+        "m3",
+        1
+      ],
+      [
+        "m2",
+        -1
+      ],
+      [
+        "m1",
+        1
+      ],
+      [
+        "m2",
+        1
+      ],
+      [
+        "m3",
+        -1
+      ]
+    ],
+    "identity": "R1 = U P^-1 U^-1",
+    "P_definition": "(m2^-1 R2 m2) (V R3 V^-1)",
+    "R1_in_normal_closure_of_R2_R3": true
+  },
+  "peripheral_images": {
+    "mu_strand_image": [
+      [
+        "m1",
+        1
+      ]
+    ],
+    "lambda_strand_image": [
+      [
+        "m2",
+        1
+      ],
+      [
+        "m3",
+        -1
+      ],
+      [
+        "m2",
+        -1
+      ],
+      [
+        "m3",
+        1
+      ]
+    ],
+    "preferred_lambda_1": [
+      [
+        "m3",
+        -1
+      ],
+      [
+        "m2",
+        1
+      ],
+      [
+        "m3",
+        1
+      ],
+      [
+        "m2",
+        -1
+      ]
+    ],
+    "lambda_image_equals_inverse_preferred_lambda_1": true
+  },
+  "checks": {
+    "two_distinct_semisimplicial_relators": true,
+    "phi_and_psi_are_inverse_free_group_automorphisms": true,
+    "phi_A_is_conjugate_to_R3_inverse": true,
+    "phi_B_equals_R2_inverse": true,
+    "R1_is_in_normal_closure_of_R2_R3": true,
+    "peripheral_meridian_maps_to_m1": true,
+    "peripheral_longitude_maps_to_inverse_preferred_lambda1": true
+  },
+  "interpretation": "The Tietze-reduced semisimplicial presentation is explicitly isomorphic to the full three-meridian Borromean Wirtinger presentation. Under this algebraic marking, the strand-cusp meridian maps to m1 and its longitude maps to the inverse of the preferred longitude of component 1, exactly the orientation-compatible sign from Stage 327.",
+  "limitations": [
+    "The component label m1 is one explicit choice among the three cyclically symmetric labels; no intrinsic geometric feature selects it over m2 or m3.",
+    "The free-group isomorphism is an algebraic marked presentation map; it is not an explicit ambient homeomorphism or isotopy.",
+    "No geometric path between the semisimplicial basepoint and the diagrammatic basepoint has been constructed.",
+    "The result identifies the peripheral subgroup algebraically, not the precise geometric embedding of the cusp into the diagram."
+  ],
+  "verifier": "scripts/borromean_stage329_explicit_wirtinger_isomorphism.py"
+}

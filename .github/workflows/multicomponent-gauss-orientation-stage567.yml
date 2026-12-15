@@ -1,0 +1,36 @@
+name: Multicomponent Gauss Orientation Stage 567
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/multicomponent_gauss_orientation_stage567.py"
+      - "certificados/multicomponent_gauss_orientation_stage567.json"
+      - ".github/workflows/multicomponent-gauss-orientation-stage567.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify orientation and mirror actions
+        working-directory: scripts
+        run: python multicomponent_gauss_orientation_stage567.py
+      - name: Check committed certificate
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          c=json.loads(Path("certificados/multicomponent_gauss_orientation_stage567.json").read_text())
+          assert c["orientation_action"]["all_independent_orientation_choices_checked"]==16
+          assert c["mirror_action"]["all_entries_negated"]
+          assert c["self_crossing_control"]["reversal_preserves_self_crossing_sign"]
+          assert c["self_crossing_control"]["mirror_flips_self_crossing_sign"]
+          print("Stage 567 certificate: PASS")
+          PY

@@ -678,3 +678,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 - [Etapa 382 — Expansão de Magnus até grau 3](diario_de_pesquisa/etapa-382-magnus-grau-tres-2026-12-15.md) — os termos lineares e quadráticos desaparecem; os termos cúbicos dos relatores correspondentes são opostos.
 
 - [Etapa 383 — Base de Lyndon–Hall em grau 3](diario_de_pesquisa/etapa-383-base-lyndon-hall-grau-tres-2026-12-15.md) — coordenadas exatas e igualdade das redes primitivas de classes iniciais.
+
+- [Etapa 384 — Magnus exponencial em grau 4](diario_de_pesquisa/etapa-384-magnus-exponencial-grau-quatro-2026-12-15.md) — comparação dos relatores na base de Lyndon de dimensão 18.

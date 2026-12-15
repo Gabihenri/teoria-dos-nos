@@ -259,3 +259,6 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 
 
 - [Etapa 172 — Teorema de Reidemeister](diario_de_pesquisa/etapa-172-teorema-reidemeister-2026-12-14.md) — enunciado, preservação por RI–RIII e esboço da suficiência via eventos singulares genéricos.
+
+
+- [Etapa 173 — Aplicações dos movimentos de Reidemeister](diario_de_pesquisa/etapa-173-aplicacoes-reidemeister-simplificacao-2026-12-14.md) — simplificação, unknot e trevo; distingue redução local de prova de trivialidade e registra a necessidade de cotas inferiores.

@@ -307,3 +307,6 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 
 
 - [Etapa 172 — Teorema de Reidemeister — 14/12/2026](etapa-172-teorema-reidemeister-2026-12-14.md) — formaliza os três movimentos, as duas implicações do teorema e as ressalvas sobre framing e orientação.
+
+
+- [Etapa 173 — Aplicações dos movimentos de Reidemeister — 14/12/2026](etapa-173-aplicacoes-reidemeister-simplificacao-2026-12-14.md) — aplicações à simplificação de diagramas, com ressalvas sobre trevo, não trivialidade e número mínimo de cruzamentos.

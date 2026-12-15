@@ -102,3 +102,7 @@ Não usamos a conjectura de Smith para concluir que a curva fixa é um nó trivi
 - CI: .github/workflows/borromean-stage361.yml
 
 **Classificação:** contagem exata provada, condicionada às realizações periféricas e à ação suave orientadora verificadas nas Etapas 331–334; a CI verifica a cadeia de hipóteses e preserva o certificado.
+
+## Verificação CI
+
+A CI dedicada concluiu com `success`: [execução 49499560576](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49499560576). O certificado foi gerado e confirmado em `certificados/borromean_stage361_smith_homology_sphere_exact_count.json`. A execução verifica as hipóteses periféricas e geométricas herdadas, a extensão de ordem três sobre os três preenchimentos e a aplicação da conclusão de Smith.

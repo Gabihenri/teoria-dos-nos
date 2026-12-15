@@ -692,3 +692,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa 362 — O eixo singular é um nó trivial: conjectura de Smith — 15/12/2026](etapa-362-eixo-unknot-conjectura-smith-2026-12-15.md)
 
 - [Etapa 363 — Nó quociente trivial e número de ligação três — 15/12/2026](etapa-363-no-quociente-e-ligacao-tres-2026-12-15.md)
+
+- [Etapa 364 — Cobertura não ramificada e dado periférico ausente — 15/12/2026](etapa-364-cobertura-nao-ramificada-lacuna-periferica-2026-12-15.md)

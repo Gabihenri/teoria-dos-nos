@@ -56,7 +56,7 @@ Em particular, não foram ainda enumeradas as órbitas globais de flags que repr
 ## 6. Próxima etapa — Etapa 276
 
 1. Usar as 24 faces \((t,u)\), \(u=1,2,3\), para filtrar as flags locais de fronteira.
-2. Identificar as 192 2-simplexos semissimpliciais da subdivisão do toro strand.
+2. Identificar os 144 2-simplexos semissimpliciais da subdivisão do toro strand; os 192 2-simplexos são a contagem da fronteira total, incluindo as duas cúspides crossing-circle.
 3. Identificar suas 288 arestas e os vértices da fronteira.
 4. Construir, em cada triângulo local, o mapa de subdivisão das três arestas antigas para caminhos de duas arestas baricêntricas.
 5. Comparar as identificações induzidas pelas colagens e pelas 36 órbitas da Etapa 271.

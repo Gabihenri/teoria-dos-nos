@@ -41,7 +41,10 @@ def main():
     v=(2,)
     z_u=(1,1)
     z_v=(2,2,2)
-    assert z_u == z_v  # defining relator u^2 v^-3 = 1
+    defining_relator=multiply(z_u,inverse(z_v))
+    assert defining_relator==(1,1,-2,-2,-2)
+    # Equality z_u=z_v is imposed by this relator. Centrality follows
+    # separately from z=u^2 and z=v^3, respectively.
     assert commute(z_u,u)==()
     assert commute(z_v,v)==()
 

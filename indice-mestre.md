@@ -696,3 +696,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 - [Etapa 391 — ideal bilateral de Magnus e syzygies com coeficientes variáveis](diario_de_pesquisa/etapa-391-ideal-bilateral-magnus-syzygies-grau-cinco-2026-12-15.md) — ideal bilateral truncado até grau 5; posto 68; obstruções de pertinência em ambas as direções.
 
 - [Etapa 392 — módulo de syzygies bilaterais e interseção dos ideais truncados](diario_de_pesquisa/etapa-392-modulo-syzygies-bilaterais-grau-cinco-2026-12-15.md) — interseção de dimensão 61; 61 syzygies cruzadas independentes no truncamento até grau 5.
+
+- [Etapa 393 — quocientes residuais e extensão ao grau seis](diario_de_pesquisa/etapa-393-quocientes-residuais-grau-seis-2026-12-15.md) — os quocientes residuais crescem de dimensão 7 para 34 em cada direção no truncamento até grau 6.

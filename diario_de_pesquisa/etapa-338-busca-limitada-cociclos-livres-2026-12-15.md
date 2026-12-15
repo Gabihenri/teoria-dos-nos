@@ -59,6 +59,43 @@ por \(b^{-1}\).
 - A busca finita não encontrou uma classe não trivial entre os cociclos cuja norma já
   se reduz a 1 livremente.
 
+
+## Resultado adicional: gerador primitivo do eixo singular
+
+O verificador scripts/borromean_stage338_singular_axis_generator.py encontrou a palavra
+
+\[
+h=g_{665}g_{68}^{-1}g_{668}^{-1}g_{665}.
+\]
+
+A igualdade \(\sigma(h)=h\) em \(G\) é certificada sem busca heurística: a diferença livremente reduzida satisfaz
+
+\[
+\sigma(h)h^{-1}=\operatorname{rot}_5(A^{-1}),
+\]
+
+isto é, é exatamente a quinta rotação cíclica do inverso de um relator definidor. Logo, \(h\) centraliza o elemento de isotropia \(t\) no grupo orbifold.
+
+Pelo isomorfismo de Nielsen da Etapa 329,
+
+\[
+\phi(h)=m_1m_2m_1^{-1}m_3m_1,
+\]
+
+cuja classe em \(H_1(G;\mathbb Z)\), na base meridiana, é \((1,1,1)\), portanto primitiva.
+
+O centralizador de um elemento elíptico não trivial numa rede hiperbólica torsion-free é cíclico. Como \(h\) é um elemento não trivial desse centralizador e sua classe de homologia é primitiva, ele gera o subgrupo de translações do eixo:
+
+\[
+C_G(t)=\langle h\rangle\cong\mathbb Z,
+\qquad
+C_\Gamma(t)=\langle t,h\rangle\cong C_3\times\mathbb Z.
+\]
+
+Isso identifica uma componente geodésica singular e seu gerador primitivo. Não determina se existem outras componentes associadas a classes de conjugação distintas de elementos de ordem três.
+
+Certificado: certificados/borromean_stage338_singular_axis_generator.json. A invariância do fecho normal sob \(\sigma\), necessária para a ação induzida em \(G\), foi certificada separadamente na Etapa 340.
+
 ## Limite essencial: completude
 
 Isto **não** calcula \(H^1(C_3,G)\). Um cociclo em \(G\) pode ter um levantamento

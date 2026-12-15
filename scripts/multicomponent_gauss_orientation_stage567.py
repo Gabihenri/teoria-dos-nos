@@ -80,3 +80,5 @@ def main():
 if __name__=="__main__": main()
 
 # Stage 567 committed certificate is independently checked by CI.
+
+# CI validates the committed Stage 567 certificate independently.

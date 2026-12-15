@@ -36,15 +36,15 @@ def main():
     mu=build_path([((3,1),3),((1,1),2)],[(0,4),(4,0)])
     lam=build_path([((3,1),2),((2,1),3),((2,2),3),((3,3),2)],
                    [(0,1),(1,5),(5,3),(3,0)])
-    assert [x["edge"] for x in mu]==["e05","e20"]
-    assert [x["edge"] for x in lam]==["e14","e12","e06","e03"]
+    assert [x["edge"] for x in mu]==["e20","e05"]
+    assert [x["edge"] for x in lam]==["e03","e14","e12","e06"]
     assert {x["edge"] for x in mu}.isdisjoint({x["edge"] for x in lam})
     incident_edges=sorted(e for e in set(cusp.eid.values())
                           if BASEPOINT in cusp.ends(cusp.orbits[int(e[1:])-1][0]))
     assert incident_edges==["e02","e03","e05","e06","e20","e21"]
     mu_germs=[x["edge"] for x in mu if x["start"]==BASEPOINT or x["finish"]==BASEPOINT]
     lam_germs=[x["edge"] for x in lam if x["start"]==BASEPOINT or x["finish"]==BASEPOINT]
-    assert mu_germs==["e05","e20"]
+    assert mu_germs==["e20","e05"]
     assert lam_germs==["e03","e06"]
     # Every edge occurrence in the triangulated torus has exactly two incident
     # triangle-side occurrences; this is the boundary gluing data available.

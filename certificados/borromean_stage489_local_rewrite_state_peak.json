@@ -1,0 +1,43 @@
+{
+  "stage": 489,
+  "status": "depth_two_local_rewrite_state_peak_audit_passed",
+  "strands": 4,
+  "base_word_length": 16,
+  "depth": 2,
+  "maximum_intermediate_word_length": 18,
+  "distinct_words_including_root": 454,
+  "new_words_by_bfs_layer": [
+    90,
+    363
+  ],
+  "directed_neighbor_edges_generated": 896,
+  "word_length_histogram": {
+    "14": 4,
+    "16": 82,
+    "18": 368
+  },
+  "cyclic_cuts_profiled": 7992,
+  "per_word_best_cyclic_peak_histogram": {
+    "14": 454
+  },
+  "all_cyclic_cut_peak_histogram": {
+    "14": 7992
+  },
+  "all_words_match_base_under_faithful_artin_action": true,
+  "checks": {
+    "exact_word_count": true,
+    "layer_counts": true,
+    "all_edges_preserve_braid_by_presentation_relations": true,
+    "all_words_have_same_artin_action": true,
+    "every_word_has_a_cyclic_cut_peak_of_14": true,
+    "every_cyclic_cut_has_peak_14": true
+  },
+  "interpretation": "No word in this depth-two local presentation neighborhood, under the length-18 ceiling, reduces the maximum live-state count below 14, even after optimizing over all cyclic cuts. This is finite evidence only.",
+  "limitations": [
+    "The search is centered at one 16-letter witness, not at every conjugate root.",
+    "BFS depth is limited to two and intermediate word length to 18.",
+    "Only the combinatorial live-state component is evaluated; Laurent support and coefficient metrics are not recomputed.",
+    "No Markov stabilization or destabilization moves are included."
+  ],
+  "verifier": "scripts/borromean_stage489_local_rewrite_state_peak.py"
+}

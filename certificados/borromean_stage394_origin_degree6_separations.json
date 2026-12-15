@@ -1,0 +1,4452 @@
+{
+  "comparison": "R_i versus r_i^-1, with all 27 monomial pairs (u,v) satisfying |u|+|v|=2",
+  "cyclic_symmetry_test": {
+    "matches_degree_six_vectors_and_multiplier_labels": {
+      "1_to_2": {
+        "exact_rotated_matches": 0,
+        "total_multiplier_pairs": 27
+      },
+      "2_to_3": {
+        "exact_rotated_matches": 0,
+        "total_multiplier_pairs": 27
+      },
+      "3_to_1": {
+        "exact_rotated_matches": 0,
+        "total_multiplier_pairs": 27
+      }
+    },
+    "permutation": "0->1, 1->2, 2->0"
+  },
+  "interpretation": "The degree-wise ranks and explicit vectors locate the first homogeneous degree in which the matched quadratic-multiplier columns separate. The cyclic test is an exact test of the chosen marked-generator permutation, not a proof that the full marked group actions are conjugate.",
+  "limitations": "All conclusions concern rational Magnus expansions truncated at degree six and the specified matched monomial multipliers. They do not decide equality of full two-sided ideals, equality of normal closures, or isomorphism of the groups.",
+  "method": "exact rational degree-sliced Magnus comparison of matched quadratic two-sided multipliers",
+  "pair_results": {
+    "R1_vs_r1^-1": {
+      "cumulative_ranks": {
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 27
+      },
+      "degree_ranks": {
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 27
+      },
+      "multiplier_count": 27,
+      "representatives": [
+        {
+          "degree_six_vector": [
+            {
+              "coefficient": "1",
+              "word": "002100"
+            },
+            {
+              "coefficient": "-1",
+              "word": "010200"
+            },
+            {
+              "coefficient": "1",
+              "word": "012000"
+            },
+            {
+              "coefficient": "-1",
+              "word": "012200"
+            },
+            {
+              "coefficient": "-1",
+              "word": "020100"
+            },
+            {
+              "coefficient": "-1",
+              "word": "021000"
+            },
+            {
+              "coefficient": "2",
+              "word": "021200"
+            },
+            {
+              "coefficient": "-1",
+              "word": "022100"
+            },
+            {
+              "coefficient": "1",
+              "word": "102000"
+            },
+            {
+              "coefficient": "-1",
+              "word": "120000"
+            },
+            {
+              "coefficient": "1",
+              "word": "122000"
+            },
+            {
+              "coefficient": "1",
+              "word": "201000"
+            },
+            {
+              "coefficient": "-2",
+              "word": "212000"
+            },
+            {
+              "coefficient": "1",
+              "word": "221000"
+            }
+          ],
+          "left": "",
+          "right": "00"
+        },
+        {
+          "degree_six_vector": [
+            {
+              "coefficient": "1",
+              "word": "002101"
+            },
+            {
+              "coefficient": "-1",
+              "word": "010201"
+            },
+            {
+              "coefficient": "1",
+              "word": "012001"
+            },
+            {
+              "coefficient": "-1",
+              "word": "012201"
+            },
+            {
+              "coefficient": "-1",
+              "word": "020101"
+            },
+            {
+              "coefficient": "-1",
+              "word": "021001"
+            },
+            {
+              "coefficient": "2",
+              "word": "021201"
+            },
+            {
+              "coefficient": "-1",
+              "word": "022101"
+            },
+            {
+              "coefficient": "1",
+              "word": "102001"
+            },
+            {
+              "coefficient": "-1",
+              "word": "120001"
+            },
+            {
+              "coefficient": "1",
+              "word": "122001"
+            },
+            {
+              "coefficient": "1",
+              "word": "201001"
+            },
+            {
+              "coefficient": "-2",
+              "word": "212001"
+            },
+            {
+              "coefficient": "1",
+              "word": "221001"
+            }
+          ],
+          "left": "",
+          "right": "01"
+        },
+        {
+          "degree_six_vector": [
+            {
+              "coefficient": "1",
+              "word": "002102"
+            },
+            {
+              "coefficient": "-1",
+              "word": "010202"
+            },
+            {
+              "coefficient": "1",
+              "word": "012002"
+            },
+            {
+              "coefficient": "-1",
+              "word": "012202"
+            },
+            {
+              "coefficient": "-1",
+              "word": "020102"
+            },
+            {
+              "coefficient": "-1",
+              "word": "021002"
+            },
+            {
+              "coefficient": "2",
+              "word": "021202"
+            },
+            {
+              "coefficient": "-1",
+              "word": "022102"
+            },
+            {
+              "coefficient": "1",
+              "word": "102002"
+            },
+            {
+              "coefficient": "-1",
+              "word": "120002"
+            },
+            {
+              "coefficient": "1",
+              "word": "122002"
+            },
+            {
+              "coefficient": "1",
+              "word": "201002"
+            },
+            {
+              "coefficient": "-2",
+              "word": "212002"
+            },
+            {
+              "coefficient": "1",
+              "word": "221002"
+            }
+          ],
+          "left": "",
+          "right": "02"
+        },
+        {
+          "degree_six_vector": [
+            {
+              "coefficient": "1",
+              "word": "002110"
+            },
+            {
+              "coefficient": "-1",
+              "word": "010210"
+            },
+            {
+              "coefficient": "1",
+              "word": "012010"
+            },
+            {
+              "coefficient": "-1",
+              "word": "012210"
+            },
+            {
+              "coefficient": "-1",
+              "word": "020110"
+            },
+            {
+              "coefficient": "-1",
+              "word": "021010"
+            },
+            {
+              "coefficient": "2",
+              "word": "021210"
+            },
+            {
+              "coefficient": "-1",
+              "word": "022110"
+            },
+            {
+              "coefficient": "1",
+              "word": "102010"
+            },
+            {
+              "coefficient": "-1",
+              "word": "120010"
+            },
+            {
+              "coefficient": "1",
+              "word": "122010"
+            },
+            {
+              "coefficient": "1",
+              "word": "201010"
+            },
+            {
+              "coefficient": "-2",
+              "word": "212010"
+            },
+            {
+              "coefficient": "1",
+              "word": "221010"
+            }
+          ],
+          "left": "",
+          "right": "10"
+        },
+        {
+          "degree_six_vector": [
+            {
+              "coefficient": "1",
+              "word": "002111"
+            },
+            {
+              "coefficient": "-1",
+              "word": "010211"
+            },
+            {
+              "coefficient": "1",
+              "word": "012011"
+            },
+            {
+              "coefficient": "-1",
+              "word": "012211"
+            },
+            {
+              "coefficient": "-1",
+              "word": "020111"
+            },
+            {
+              "coefficient": "-1",
+              "word": "021011"
+            },
+            {
+              "coefficient": "2",
+              "word": "021211"
+            },
+            {
+              "coefficient": "-1",
+              "word": "022111"
+            },
+            {
+              "coefficient": "1",
+              "word": "102011"
+            },
+            {
+              "coefficient": "-1",
+              "word": "120011"
+            },
+            {
+              "coefficient": "1",
+              "word": "122011"
+            },
+            {
+              "coefficient": "1",
+              "word": "201011"
+            },
+            {
+              "coefficient": "-2",
+              "word": "212011"
+            },
+            {
+              "coefficient": "1",
+              "word": "221011"
+            }
+          ],
+          "left": "",
+          "right": "11"
+        },
+        {
+          "degree_six_vector": [
+            {
+              "coefficient": "1",
+              "word": "002112"
+            },
+            {
+              "coefficient": "-1",
+              "word": "010212"
+            },
+            {
+              "coefficient": "1",
+              "word": "012012"
+            },
+            {
+              "coefficient": "-1",
+              "word": "012212"
+            },
+            {
+              "coefficient": "-1",
+              "word": "020112"
+            },
+            {
+              "coefficient": "-1",
+              "word": "021012"
+            },
+            {
+              "coefficient": "2",
+              "word": "021212"
+            },
+            {
+              "coefficient": "-1",
+              "word": "022112"
+            },
+            {
+              "coefficient": "1",
+              "word": "102012"
+            },
+            {
+              "coefficient": "-1",
+              "word": "120012"
+            },
+            {
+              "coefficient": "1",
+              "word": "122012"
+            },
+            {
+              "coefficient": "1",
+              "word": "201012"
+            },
+            {
+              "coefficient": "-2",
+              "word": "212012"
+            },
+            {
+              "coefficient": "1",
+              "word": "221012"
+            }
+          ],
+          "left": "",
+          "right": "12"
+        },
+        {
+          "degree_six_vector": [
+            {
+              "coefficient": "1",
+              "word": "002120"
+            },
+            {
+              "coefficient": "-1",
+              "word": "010220"
+            },
+            {
+              "coefficient": "1",
+              "word": "012020"
+            },
+            {
+              "coefficient": "-1",
+              "word": "012220"
+            },
+            {
+              "coefficient": "-1",
+              "word": "020120"
+            },
+            {
+              "coefficient": "-1",
+              "word": "021020"
+            },
+            {
+              "coefficient": "2",
+              "word": "021220"
+            },
+            {
+              "coefficient": "-1",
+              "word": "022120"
+            },
+            {
+              "coefficient": "1",
+              "word": "102020"
+            },
+            {
+              "coefficient": "-1",
+              "word": "120020"
+            },
+            {
+              "coefficient": "1",
+              "word": "122020"
+            },
+            {
+              "coefficient": "1",
+              "word": "201020"
+            },
+            {
+              "coefficient": "-2",
+              "word": "212020"
+            },
+            {
+              "coefficient": "1",
+              "word": "221020"
+            }
+          ],
+          "left": "",
+          "right": "20"
+        },
+        {
+          "degree_six_vector": [
+            {
+              "coefficient": "1",
+              "word": "002121"
+            },
+            {
+              "coefficient": "-1",
+              "word": "010221"
+            },
+            {
+              "coefficient": "1",
+              "word": "012021"
+            },
+            {
+              "coefficient": "-1",
+              "word": "012221"
+            },
+            {
+              "coefficient": "-1",
+              "word": "020121"
+            },
+            {
+              "coefficient": "-1",
+              "word": "021021"
+            },
+            {
+              "coefficient": "2",
+              "word": "021221"
+            },
+            {
+              "coefficient": "-1",
+              "word": "022121"
+            },
+            {
+              "coefficient": "1",
+              "word": "102021"
+            },
+            {
+              "coefficient": "-1",
+              "word": "120021"
+            },
+            {
+              "coefficient": "1",
+              "word": "122021"
+            },
+            {
+              "coefficient": "1",
+              "word": "201021"
+            },
+            {
+              "coefficient": "-2",
+              "word": "212021"
+            },
+            {
+              "coefficient": "1",
+              "word": "221021"
+            }
+          ],
+          "left": "",
+          "right": "21"
+        },
+        {
+          "degree_six_vector": [
+            {
+              "coefficient": "1",
+              "word": "002122"
+            },
+            {
+              "coefficient": "-1",
+              "word": "010222"
+            },
+            {
+              "coefficient": "1",
+              "word": "012022"
+            },
+            {
+              "coefficient": "-1",
+              "word": "012222"
+            },
+            {
+              "coefficient": "-1",
+              "word": "020122"
+            },
+            {
+              "coefficient": "-1",
+              "word": "021022"
+            },
+            {
+              "coefficient": "2",
+              "word": "021222"
+            },
+            {
+              "coefficient": "-1",
+              "word": "022122"
+            },
+            {
+              "coefficient": "1",
+              "word": "102022"
+            },
+            {
+              "coefficient": "-1",
+              "word": "120022"
+            },
+            {
+              "coefficient": "1",
+              "word": "122022"
+            },
+            {
+              "coefficient": "1",
+              "word": "201022"
+            },
+            {
+              "coefficient": "-2",
+              "word": "212022"
+            },
+            {
+              "coefficient": "1",
+              "word": "221022"
+            }
+          ],
+          "left": "",
+          "right": "22"
+        },
+        {
+          "degree_six_vector": [
+            {
+              "coefficient": "1",
+              "word": "000210"
+            },
+            {
+              "coefficient": "-1",
+              "word": "001020"
+            },
+            {
+              "coefficient": "1",
+              "word": "001200"
+            },
+            {
+              "coefficient": "-1",
+              "word": "001220"
+            },
+            {
+              "coefficient": "-1",
+              "word": "002010"
+            },
+            {
+              "coefficient": "-1",
+              "word": "002100"
+            },
+            {
+              "coefficient": "2",
+              "word": "002120"
+            },
+            {
+              "coefficient": "-1",
+              "word": "002210"
+            },
+            {
+              "coefficient": "1",
+              "word": "010200"
+            },
+            {
+              "coefficient": "-1",
+              "word": "012000"
+            },
+            {
+              "coefficient": "1",
+              "word": "012200"
+            },
+            {
+              "coefficient": "1",
+              "word": "020100"
+            },
+            {
+              "coefficient": "-2",
+              "word": "021200"
+            },
+            {
+              "coefficient": "1",
+              "word": "022100"
+            }
+          ],
+          "left": "0",
+          "right": "0"
+        },
+        {
+          "degree_six_vector": [
+            {
+              "coefficient": "1",
+              "word": "000211"
+            },
+            {
+              "coefficient": "-1",
+              "word": "001021"
+            },
+            {
+              "coefficient": "1",
+              "word": "001201"
+            },
+            {
+              "coefficient": "-1",
+              "word": "001221"
+            },
+            {
+              "coefficient": "-1",
+              "word": "002011"
+            },
+            {
+              "coefficient": "-1",
+              "word": "002101"
+            },
+            {
+              "coefficient": "2",
+              "word": "002121"
+            },
+            {
+              "coefficient": "-1",
+              "word": "002211"
+            },
+            {
+              "coefficient": "1",
+              "word": "010201"
+            },
+            {
+              "coefficient": "-1",
+              "word": "012001"
+            },
+            {
+              "coefficient": "1",
+              "word": "012201"
+            },
+            {
+              "coefficient": "1",
+              "word": "020101"
+            },
+            {
+              "coefficient": "-2",
+              "word": "021201"
+            },
+            {
+              "coefficient": "1",
+              "word": "022101"
+            }
+          ],
+          "left": "0",
+          "right": "1"
+        },
+        {
+          "degree_six_vector": [
+            {
+              "coefficient": "1",
+              "word": "000212"
+            },
+            {
+              "coefficient": "-1",
+              "word": "001022"
+            },
+            {
+              "coefficient": "1",
+              "word": "001202"
+            },
+            {
+              "coefficient": "-1",
+              "word": "001222"
+            },
+            {
+              "coefficient": "-1",
+              "word": "002012"
+            },
+            {
+              "coefficient": "-1",
+              "word": "002102"
+            },
+            {
+              "coefficient": "2",
+              "word": "002122"
+            },
+            {
+              "coefficient": "-1",
+              "word": "002212"
+            },
+            {
+              "coefficient": "1",
+              "word": "010202"
+            },
+            {
+              "coefficient": "-1",
+              "word": "012002"
+            },
+            {
+              "coefficient": "1",
+              "word": "012202"
+            },
+            {
+              "coefficient": "1",
+              "word": "020102"
+            },
+            {
+              "coefficient": "-2",
+              "word": "021202"
+            },
+            {
+              "coefficient": "1",
+              "word": "022102"
+            }
+          ],
+          "left": "0",
+          "right": "2"
+        },
+        {
+          "degree_six_vector": [
+            {
+              "coefficient": "1",
+              "word": "100210"
+            },
+            {
+              "coefficient": "-1",
+              "word": "101020"
+            },
+            {
+              "coefficient": "1",
+              "word": "101200"
+            },
+            {
+              "coefficient": "-1",
+              "word": "101220"
+            },
+            {
+              "coefficient": "-1",
+              "word": "102010"
+            },
+            {
+              "coefficient": "-1",
+              "word": "102100"
+            },
+            {
+              "coefficient": "2",
+              "word": "102120"
+            },
+            {
+              "coefficient": "-1",
+              "word": "102210"
+            },
+            {
+              "coefficient": "1",
+              "word": "110200"
+            },
+            {
+              "coefficient": "-1",
+              "word": "112000"
+            },
+            {
+              "coefficient": "1",
+              "word": "112200"
+            },
+            {
+              "coefficient": "1",
+              "word": "120100"
+            },
+            {
+              "coefficient": "-2",
+              "word": "121200"
+            },
+            {
+              "coefficient": "1",
+              "word": "122100"
+            }
+          ],
+          "left": "1",
+          "right": "0"
+        },
+        {
+          "degree_six_vector": [
+            {
+              "coefficient": "1",
+              "word": "100211"
+            },
+            {
+              "coefficient": "-1",
+              "word": "101021"
+            },
+            {
+              "coefficient": "1",
+              "word": "101201"
+            },
+            {
+              "coefficient": "-1",
+              "word": "101221"
+            },
+            {
+              "coefficient": "-1",
+              "word": "102011"
+            },
+            {
+              "coefficient": "-1",
+              "word": "102101"
+            },
+            {
+              "coefficient": "2",
+              "word": "102121"
+            },
+            {
+              "coefficient": "-1",
+              "word": "102211"
+            },
+            {
+              "coefficient": "1",
+              "word": "110201"
+            },
+            {
+              "coefficient": "-1",
+              "word": "112001"
+            },
+            {
+              "coefficient": "1",
+              "word": "112201"
+            },
+            {
+              "coefficient": "1",
+              "word": "120101"
+            },
+            {
+              "coefficient": "-2",
+              "word": "121201"
+            },
+            {
+              "coefficient": "1",
+              "word": "122101"
+            }
+          ],
+          "left": "1",
+          "right": "1"
+        },
+        {
+          "degree_six_vector": [
+            {
+              "coefficient": "1",
+              "word": "100212"
+            },
+            {
+              "coefficient": "-1",
+              "word": "101022"
+            },
+            {
+              "coefficient": "1",
+              "word": "101202"
+            },
+            {
+              "coefficient": "-1",
+              "word": "101222"
+            },
+            {
+              "coefficient": "-1",
+              "word": "102012"
+            },
+            {
+              "coefficient": "-1",
+              "word": "102102"
+            },
+            {
+              "coefficient": "2",
+              "word": "102122"
+            },
+            {
+              "coefficient": "-1",
+              "word": "102212"
+            },
+            {
+              "coefficient": "1",
+              "word": "110202"
+            },
+            {
+              "coefficient": "-1",
+              "word": "112002"
+            },
+            {
+              "coefficient": "1",
+              "word": "112202"
+            },
+            {
+              "coefficient": "1",
+              "word": "120102"
+            },
+            {
+              "coefficient": "-2",
+              "word": "121202"
+            },
+            {
+              "coefficient": "1",
+              "word": "122102"
+            }
+          ],
+          "left": "1",
+          "right": "2"
+        },
+        {
+          "degree_six_vector": [
+            {
+              "coefficient": "1",
+              "word": "200210"
+            },
+            {
+              "coefficient": "-1",
+              "word": "201020"
+            },
+            {
+              "coefficient": "1",
+              "word": "201200"
+            },
+            {
+              "coefficient": "-1",
+              "word": "201220"
+            },
+            {
+              "coefficient": "-1",
+              "word": "202010"
+            },
+            {
+              "coefficient": "-1",
+              "word": "202100"
+            },
+            {
+              "coefficient": "2",
+              "word": "202120"
+            },
+            {
+              "coefficient": "-1",
+              "word": "202210"
+            },
+            {
+              "coefficient": "1",
+              "word": "210200"
+            },
+            {
+              "coefficient": "-1",
+              "word": "212000"
+            },
+            {
+              "coefficient": "1",
+              "word": "212200"
+            },
+            {
+              "coefficient": "1",
+              "word": "220100"
+            },
+            {
+              "coefficient": "-2",
+              "word": "221200"
+            },
+            {
+              "coefficient": "1",
+              "word": "222100"
+            }
+          ],
+          "left": "2",
+          "right": "0"
+        },
+        {
+          "degree_six_vector": [
+            {
+              "coefficient": "1",
+              "word": "200211"
+            },
+            {
+              "coefficient": "-1",
+              "word": "201021"
+            },
+            {
+              "coefficient": "1",
+              "word": "201201"
+            },
+            {
+              "coefficient": "-1",
+              "word": "201221"
+            },
+            {
+              "coefficient": "-1",
+              "word": "202011"
+            },
+            {
+              "coefficient": "-1",
+              "word": "202101"
+            },
+            {
+              "coefficient": "2",
+              "word": "202121"
+            },
+            {
+              "coefficient": "-1",
+              "word": "202211"
+            },
+            {
+              "coefficient": "1",
+              "word": "210201"
+            },
+            {
+              "coefficient": "-1",
+              "word": "212001"
+            },
+            {
+              "coefficient": "1",
+              "word": "212201"
+            },
+            {
+              "coefficient": "1",
+              "word": "220101"
+            },
+            {
+              "coefficient": "-2",
+              "word": "221201"
+            },
+            {
+              "coefficient": "1",
+              "word": "222101"
+            }
+          ],
+          "left": "2",
+          "right": "1"
+        },
+        {
+          "degree_six_vector": [
+            {
+              "coefficient": "1",
+              "word": "200212"
+            },
+            {
+              "coefficient": "-1",
+              "word": "201022"
+            },
+            {
+              "coefficient": "1",
+              "word": "201202"
+            },
+            {
+              "coefficient": "-1",
+              "word": "201222"
+            },
+            {
+              "coefficient": "-1",
+              "word": "202012"
+            },
+            {
+              "coefficient": "-1",
+              "word": "202102"
+            },
+            {
+              "coefficient": "2",
+              "word": "202122"
+            },
+            {
+              "coefficient": "-1",
+              "word": "202212"
+            },
+            {
+              "coefficient": "1",
+              "word": "210202"
+            },
+            {
+              "coefficient": "-1",
+              "word": "212002"
+            },
+            {
+              "coefficient": "1",
+              "word": "212202"
+            },
+            {
+              "coefficient": "1",
+              "word": "220102"
+            },
+            {
+              "coefficient": "-2",
+              "word": "221202"
+            },
+            {
+              "coefficient": "1",
+              "word": "222102"
+            }
+          ],
+          "left": "2",
+          "right": "2"
+        },
+        {
+          "degree_six_vector": [
+            {
+              "coefficient": "1",
+              "word": "000021"
+            },
+            {
+              "coefficient": "-1",
+              "word": "000102"
+            },
+            {
+              "coefficient": "1",
+              "word": "000120"
+            },
+            {
+              "coefficient": "-1",
+              "word": "000122"
+            },
+            {
+              "coefficient": "-1",
+              "word": "000201"
+            },
+            {
+              "coefficient": "-1",
+              "word": "000210"
+            },
+            {
+              "coefficient": "2",
+              "word": "000212"
+            },
+            {
+              "coefficient": "-1",
+              "word": "000221"
+            },
+            {
+              "coefficient": "1",
+              "word": "001020"
+            },
+            {
+              "coefficient": "-1",
+              "word": "001200"
+            },
+            {
+              "coefficient": "1",
+              "word": "001220"
+            },
+            {
+              "coefficient": "1",
+              "word": "002010"
+            },
+            {
+              "coefficient": "-2",
+              "word": "002120"
+            },
+            {
+              "coefficient": "1",
+              "word": "002210"
+            }
+          ],
+          "left": "00",
+          "right": ""
+        },
+        {
+          "degree_six_vector": [
+            {
+              "coefficient": "1",
+              "word": "010021"
+            },
+            {
+              "coefficient": "-1",
+              "word": "010102"
+            },
+            {
+              "coefficient": "1",
+              "word": "010120"
+            },
+            {
+              "coefficient": "-1",
+              "word": "010122"
+            },
+            {
+              "coefficient": "-1",
+              "word": "010201"
+            },
+            {
+              "coefficient": "-1",
+              "word": "010210"
+            },
+            {
+              "coefficient": "2",
+              "word": "010212"
+            },
+            {
+              "coefficient": "-1",
+              "word": "010221"
+            },
+            {
+              "coefficient": "1",
+              "word": "011020"
+            },
+            {
+              "coefficient": "-1",
+              "word": "011200"
+            },
+            {
+              "coefficient": "1",
+              "word": "011220"
+            },
+            {
+              "coefficient": "1",
+              "word": "012010"
+            },
+            {
+              "coefficient": "-2",
+              "word": "012120"
+            },
+            {
+              "coefficient": "1",
+              "word": "012210"
+            }
+          ],
+          "left": "01",
+          "right": ""
+        },
+        {
+          "degree_six_vector": [
+            {
+              "coefficient": "1",
+              "word": "020021"
+            },
+            {
+              "coefficient": "-1",
+              "word": "020102"
+            },
+            {
+              "coefficient": "1",
+              "word": "020120"
+            },
+            {
+              "coefficient": "-1",
+              "word": "020122"
+            },
+            {
+              "coefficient": "-1",
+              "word": "020201"
+            },
+            {
+              "coefficient": "-1",
+              "word": "020210"
+            },
+            {
+              "coefficient": "2",
+              "word": "020212"
+            },
+            {
+              "coefficient": "-1",
+              "word": "020221"
+            },
+            {
+              "coefficient": "1",
+              "word": "021020"
+            },
+            {
+              "coefficient": "-1",
+              "word": "021200"
+            },
+            {
+              "coefficient": "1",
+              "word": "021220"
+            },
+            {
+              "coefficient": "1",
+              "word": "022010"
+            },
+            {
+              "coefficient": "-2",
+              "word": "022120"
+            },
+            {
+              "coefficient": "1",
+              "word": "022210"
+            }
+          ],
+          "left": "02",
+          "right": ""
+        },
+        {
+          "degree_six_vector": [
+            {
+              "coefficient": "1",
+              "word": "100021"
+            },
+            {
+              "coefficient": "-1",
+              "word": "100102"
+            },
+            {
+              "coefficient": "1",
+              "word": "100120"
+            },
+            {
+              "coefficient": "-1",
+              "word": "100122"
+            },
+            {
+              "coefficient": "-1",
+              "word": "100201"
+            },
+            {
+              "coefficient": "-1",
+              "word": "100210"
+            },
+            {
+              "coefficient": "2",
+              "word": "100212"
+            },
+            {
+              "coefficient": "-1",
+              "word": "100221"
+            },
+            {
+              "coefficient": "1",
+              "word": "101020"
+            },
+            {
+              "coefficient": "-1",
+              "word": "101200"
+            },
+            {
+              "coefficient": "1",
+              "word": "101220"
+            },
+            {
+              "coefficient": "1",
+              "word": "102010"
+            },
+            {
+              "coefficient": "-2",
+              "word": "102120"
+            },
+            {
+              "coefficient": "1",
+              "word": "102210"
+            }
+          ],
+          "left": "10",
+          "right": ""
+        },
+        {
+          "degree_six_vector": [
+            {
+              "coefficient": "1",
+              "word": "110021"
+            },
+            {
+              "coefficient": "-1",
+              "word": "110102"
+            },
+            {
+              "coefficient": "1",
+              "word": "110120"
+            },
+            {
+              "coefficient": "-1",
+              "word": "110122"
+            },
+            {
+              "coefficient": "-1",
+              "word": "110201"
+            },
+            {
+              "coefficient": "-1",
+              "word": "110210"
+            },
+            {
+              "coefficient": "2",
+              "word": "110212"
+            },
+            {
+              "coefficient": "-1",
+              "word": "110221"
+            },
+            {
+              "coefficient": "1",
+              "word": "111020"
+            },
+            {
+              "coefficient": "-1",
+              "word": "111200"
+            },
+            {
+              "coefficient": "1",
+              "word": "111220"
+            },
+            {
+              "coefficient": "1",
+              "word": "112010"
+            },
+            {
+              "coefficient": "-2",
+              "word": "112120"
+            },
+            {
+              "coefficient": "1",
+              "word": "112210"
+            }
+          ],
+          "left": "11",
+          "right": ""
+        },
+        {
+          "degree_six_vector": [
+            {
+              "coefficient": "1",
+              "word": "120021"
+            },
+            {
+              "coefficient": "-1",
+              "word": "120102"
+            },
+            {
+              "coefficient": "1",
+              "word": "120120"
+            },
+            {
+              "coefficient": "-1",
+              "word": "120122"
+            },
+            {
+              "coefficient": "-1",
+              "word": "120201"
+            },
+            {
+              "coefficient": "-1",
+              "word": "120210"
+            },
+            {
+              "coefficient": "2",
+              "word": "120212"
+            },
+            {
+              "coefficient": "-1",
+              "word": "120221"
+            },
+            {
+              "coefficient": "1",
+              "word": "121020"
+            },
+            {
+              "coefficient": "-1",
+              "word": "121200"
+            },
+            {
+              "coefficient": "1",
+              "word": "121220"
+            },
+            {
+              "coefficient": "1",
+              "word": "122010"
+            },
+            {
+              "coefficient": "-2",
+              "word": "122120"
+            },
+            {
+              "coefficient": "1",
+              "word": "122210"
+            }
+          ],
+          "left": "12",
+          "right": ""
+        },
+        {
+          "degree_six_vector": [
+            {
+              "coefficient": "1",
+              "word": "200021"
+            },
+            {
+              "coefficient": "-1",
+              "word": "200102"
+            },
+            {
+              "coefficient": "1",
+              "word": "200120"
+            },
+            {
+              "coefficient": "-1",
+              "word": "200122"
+            },
+            {
+              "coefficient": "-1",
+              "word": "200201"
+            },
+            {
+              "coefficient": "-1",
+              "word": "200210"
+            },
+            {
+              "coefficient": "2",
+              "word": "200212"
+            },
+            {
+              "coefficient": "-1",
+              "word": "200221"
+            },
+            {
+              "coefficient": "1",
+              "word": "201020"
+            },
+            {
+              "coefficient": "-1",
+              "word": "201200"
+            },
+            {
+              "coefficient": "1",
+              "word": "201220"
+            },
+            {
+              "coefficient": "1",
+              "word": "202010"
+            },
+            {
+              "coefficient": "-2",
+              "word": "202120"
+            },
+            {
+              "coefficient": "1",
+              "word": "202210"
+            }
+          ],
+          "left": "20",
+          "right": ""
+        },
+        {
+          "degree_six_vector": [
+            {
+              "coefficient": "1",
+              "word": "210021"
+            },
+            {
+              "coefficient": "-1",
+              "word": "210102"
+            },
+            {
+              "coefficient": "1",
+              "word": "210120"
+            },
+            {
+              "coefficient": "-1",
+              "word": "210122"
+            },
+            {
+              "coefficient": "-1",
+              "word": "210201"
+            },
+            {
+              "coefficient": "-1",
+              "word": "210210"
+            },
+            {
+              "coefficient": "2",
+              "word": "210212"
+            },
+            {
+              "coefficient": "-1",
+              "word": "210221"
+            },
+            {
+              "coefficient": "1",
+              "word": "211020"
+            },
+            {
+              "coefficient": "-1",
+              "word": "211200"
+            },
+            {
+              "coefficient": "1",
+              "word": "211220"
+            },
+            {
+              "coefficient": "1",
+              "word": "212010"
+            },
+            {
+              "coefficient": "-2",
+              "word": "212120"
+            },
+            {
+              "coefficient": "1",
+              "word": "212210"
+            }
+          ],
+          "left": "21",
+          "right": ""
+        },
+        {
+          "degree_six_vector": [
+            {
+              "coefficient": "1",
+              "word": "220021"
+            },
+            {
+              "coefficient": "-1",
+              "word": "220102"
+            },
+            {
+              "coefficient": "1",
+              "word": "220120"
+            },
+            {
+              "coefficient": "-1",
+              "word": "220122"
+            },
+            {
+              "coefficient": "-1",
+              "word": "220201"
+            },
+            {
+              "coefficient": "-1",
+              "word": "220210"
+            },
+            {
+              "coefficient": "2",
+              "word": "220212"
+            },
+            {
+              "coefficient": "-1",
+              "word": "220221"
+            },
+            {
+              "coefficient": "1",
+              "word": "221020"
+            },
+            {
+              "coefficient": "-1",
+              "word": "221200"
+            },
+            {
+              "coefficient": "1",
+              "word": "221220"
+            },
+            {
+              "coefficient": "1",
+              "word": "222010"
+            },
+            {
+              "coefficient": "-2",
+              "word": "222120"
+            },
+            {
+              "coefficient": "1",
+              "word": "222210"
+            }
+          ],
+          "left": "22",
+          "right": ""
+        }
+      ]
+    },
+    "R2_vs_r2^-1": {
+      "cumulative_ranks": {
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 27
+      },
+      "degree_ranks": {
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 27
+      },
+      "multiplier_count": 27,
+      "representatives": [
+        {
+          "degree_six_vector": [
+            {
+              "coefficient": "1",
+              "word": "021100"
+            },
+            {
+              "coefficient": "1",
+              "word": "022100"
+            },
+            {
+              "coefficient": "-2",
+              "word": "102100"
+            },
+            {
+              "coefficient": "-1",
+              "word": "102200"
+            },
+            {
+              "coefficient": "1",
+              "word": "110200"
+            },
+            {
+              "coefficient": "-1",
+              "word": "112000"
+            },
+            {
+              "coefficient": "2",
+              "word": "120100"
+            },
+            {
+              "coefficient": "2",
+              "word": "120200"
+            },
+            {
+              "coefficient": "-1",
+              "word": "122000"
+            },
+            {
+              "coefficient": "-1",
+              "word": "201100"
+            },
+            {
+              "coefficient": "-2",
+              "word": "202100"
+            },
+            {
+              "coefficient": "1",
+              "word": "220100"
+            }
+          ],
+          "left": "",
+          "right": "00"
+        },
+        {
+          "degree_six_vector": [
+            {
+              "coefficient": "1",
+              "word": "021101"
+            },
+            {
+              "coefficient": "1",
+              "word": "022101"
+            },
+            {
+              "coefficient": "-2",
+              "word": "102101"
+            },
+            {
+              "coefficient": "-1",
+              "word": "102201"
+            },
+            {
+              "coefficient": "1",
+              "word": "110201"
+            },
+            {
+              "coefficient": "-1",
+              "word": "112001"
+            },
+            {
+              "coefficient": "2",
+              "word": "120101"
+            },
+            {
+              "coefficient": "2",
+              "word": "120201"
+            },
+            {
+              "coefficient": "-1",
+              "word": "122001"
+            },
+            {
+              "coefficient": "-1",
+              "word": "201101"
+            },
+            {
+              "coefficient": "-2",
+              "word": "202101"
+            },
+            {
+              "coefficient": "1",
+              "word": "220101"
+            }
+          ],
+          "left": "",
+          "right": "01"
+        },
+        {
+          "degree_six_vector": [
+            {
+              "coefficient": "1",
+              "word": "021102"
+            },
+            {
+              "coefficient": "1",
+              "word": "022102"
+            },
+            {
+              "coefficient": "-2",
+              "word": "102102"
+            },
+            {
+              "coefficient": "-1",
+              "word": "102202"
+            },
+            {
+              "coefficient": "1",
+              "word": "110202"
+            },
+            {
+              "coefficient": "-1",
+              "word": "112002"
+            },
+            {
+              "coefficient": "2",
+              "word": "120102"
+            },
+            {
+              "coefficient": "2",
+              "word": "120202"
+            },
+            {
+              "coefficient": "-1",
+              "word": "122002"
+            },
+            {
+              "coefficient": "-1",
+              "word": "201102"
+            },
+            {
+              "coefficient": "-2",
+              "word": "202102"
+            },
+            {
+              "coefficient": "1",
+              "word": "220102"
+            }
+          ],
+          "left": "",
+          "right": "02"
+        },
+        {
+          "degree_six_vector": [
+            {
+              "coefficient": "1",
+              "word": "021110"
+            },
+            {
+              "coefficient": "1",
+              "word": "022110"
+            },
+            {
+              "coefficient": "-2",
+              "word": "102110"
+            },
+            {
+              "coefficient": "-1",
+              "word": "102210"
+            },
+            {
+              "coefficient": "1",
+              "word": "110210"
+            },
+            {
+              "coefficient": "-1",
+              "word": "112010"
+            },
+            {
+              "coefficient": "2",
+              "word": "120110"
+            },
+            {
+              "coefficient": "2",
+              "word": "120210"
+            },
+            {
+              "coefficient": "-1",
+              "word": "122010"
+            },
+            {
+              "coefficient": "-1",
+              "word": "201110"
+            },
+            {
+              "coefficient": "-2",
+              "word": "202110"
+            },
+            {
+              "coefficient": "1",
+              "word": "220110"
+            }
+          ],
+          "left": "",
+          "right": "10"
+        },
+        {
+          "degree_six_vector": [
+            {
+              "coefficient": "1",
+              "word": "021111"
+            },
+            {
+              "coefficient": "1",
+              "word": "022111"
+            },
+            {
+              "coefficient": "-2",
+              "word": "102111"
+            },
+            {
+              "coefficient": "-1",
+              "word": "102211"
+            },
+            {
+              "coefficient": "1",
+              "word": "110211"
+            },
+            {
+              "coefficient": "-1",
+              "word": "112011"
+            },
+            {
+              "coefficient": "2",
+              "word": "120111"
+            },
+            {
+              "coefficient": "2",
+              "word": "120211"
+            },
+            {
+              "coefficient": "-1",
+              "word": "122011"
+            },
+            {
+              "coefficient": "-1",
+              "word": "201111"
+            },
+            {
+              "coefficient": "-2",
+              "word": "202111"
+            },
+            {
+              "coefficient": "1",
+              "word": "220111"
+            }
+          ],
+          "left": "",
+          "right": "11"
+        },
+        {
+          "degree_six_vector": [
+            {
+              "coefficient": "1",
+              "word": "021112"
+            },
+            {
+              "coefficient": "1",
+              "word": "022112"
+            },
+            {
+              "coefficient": "-2",
+              "word": "102112"
+            },
+            {
+              "coefficient": "-1",
+              "word": "102212"
+            },
+            {
+              "coefficient": "1",
+              "word": "110212"
+            },
+            {
+              "coefficient": "-1",
+              "word": "112012"
+            },
+            {
+              "coefficient": "2",
+              "word": "120112"
+            },
+            {
+              "coefficient": "2",
+              "word": "120212"
+            },
+            {
+              "coefficient": "-1",
+              "word": "122012"
+            },
+            {
+              "coefficient": "-1",
+              "word": "201112"
+            },
+            {
+              "coefficient": "-2",
+              "word": "202112"
+            },
+            {
+              "coefficient": "1",
+              "word": "220112"
+            }
+          ],
+          "left": "",
+          "right": "12"
+        },
+        {
+          "degree_six_vector": [
+            {
+              "coefficient": "1",
+              "word": "021120"
+            },
+            {
+              "coefficient": "1",
+              "word": "022120"
+            },
+            {
+              "coefficient": "-2",
+              "word": "102120"
+            },
+            {
+              "coefficient": "-1",
+              "word": "102220"
+            },
+            {
+              "coefficient": "1",
+              "word": "110220"
+            },
+            {
+              "coefficient": "-1",
+              "word": "112020"
+            },
+            {
+              "coefficient": "2",
+              "word": "120120"
+            },
+            {
+              "coefficient": "2",
+              "word": "120220"
+            },
+            {
+              "coefficient": "-1",
+              "word": "122020"
+            },
+            {
+              "coefficient": "-1",
+              "word": "201120"
+            },
+            {
+              "coefficient": "-2",
+              "word": "202120"
+            },
+            {
+              "coefficient": "1",
+              "word": "220120"
+            }
+          ],
+          "left": "",
+          "right": "20"
+        },
+        {
+          "degree_six_vector": [
+            {
+              "coefficient": "1",
+              "word": "021121"
+            },
+            {
+              "coefficient": "1",
+              "word": "022121"
+            },
+            {
+              "coefficient": "-2",
+              "word": "102121"
+            },
+            {
+              "coefficient": "-1",
+              "word": "102221"
+            },
+            {
+              "coefficient": "1",
+              "word": "110221"
+            },
+            {
+              "coefficient": "-1",
+              "word": "112021"
+            },
+            {
+              "coefficient": "2",
+              "word": "120121"
+            },
+            {
+              "coefficient": "2",
+              "word": "120221"
+            },
+            {
+              "coefficient": "-1",
+              "word": "122021"
+            },
+            {
+              "coefficient": "-1",
+              "word": "201121"
+            },
+            {
+              "coefficient": "-2",
+              "word": "202121"
+            },
+            {
+              "coefficient": "1",
+              "word": "220121"
+            }
+          ],
+          "left": "",
+          "right": "21"
+        },
+        {
+          "degree_six_vector": [
+            {
+              "coefficient": "1",
+              "word": "021122"
+            },
+            {
+              "coefficient": "1",
+              "word": "022122"
+            },
+            {
+              "coefficient": "-2",
+              "word": "102122"
+            },
+            {
+              "coefficient": "-1",
+              "word": "102222"
+            },
+            {
+              "coefficient": "1",
+              "word": "110222"
+            },
+            {
+              "coefficient": "-1",
+              "word": "112022"
+            },
+            {
+              "coefficient": "2",
+              "word": "120122"
+            },
+            {
+              "coefficient": "2",
+              "word": "120222"
+            },
+            {
+              "coefficient": "-1",
+              "word": "122022"
+            },
+            {
+              "coefficient": "-1",
+              "word": "201122"
+            },
+            {
+              "coefficient": "-2",
+              "word": "202122"
+            },
+            {
+              "coefficient": "1",
+              "word": "220122"
+            }
+          ],
+          "left": "",
+          "right": "22"
+        },
+        {
+          "degree_six_vector": [
+            {
+              "coefficient": "1",
+              "word": "002110"
+            },
+            {
+              "coefficient": "1",
+              "word": "002210"
+            },
+            {
+              "coefficient": "-2",
+              "word": "010210"
+            },
+            {
+              "coefficient": "-1",
+              "word": "010220"
+            },
+            {
+              "coefficient": "1",
+              "word": "011020"
+            },
+            {
+              "coefficient": "-1",
+              "word": "011200"
+            },
+            {
+              "coefficient": "2",
+              "word": "012010"
+            },
+            {
+              "coefficient": "2",
+              "word": "012020"
+            },
+            {
+              "coefficient": "-1",
+              "word": "012200"
+            },
+            {
+              "coefficient": "-1",
+              "word": "020110"
+            },
+            {
+              "coefficient": "-2",
+              "word": "020210"
+            },
+            {
+              "coefficient": "1",
+              "word": "022010"
+            }
+          ],
+          "left": "0",
+          "right": "0"
+        },
+        {
+          "degree_six_vector": [
+            {
+              "coefficient": "1",
+              "word": "002111"
+            },
+            {
+              "coefficient": "1",
+              "word": "002211"
+            },
+            {
+              "coefficient": "-2",
+              "word": "010211"
+            },
+            {
+              "coefficient": "-1",
+              "word": "010221"
+            },
+            {
+              "coefficient": "1",
+              "word": "011021"
+            },
+            {
+              "coefficient": "-1",
+              "word": "011201"
+            },
+            {
+              "coefficient": "2",
+              "word": "012011"
+            },
+            {
+              "coefficient": "2",
+              "word": "012021"
+            },
+            {
+              "coefficient": "-1",
+              "word": "012201"
+            },
+            {
+              "coefficient": "-1",
+              "word": "020111"
+            },
+            {
+              "coefficient": "-2",
+              "word": "020211"
+            },
+            {
+              "coefficient": "1",
+              "word": "022011"
+            }
+          ],
+          "left": "0",
+          "right": "1"
+        },
+        {
+          "degree_six_vector": [
+            {
+              "coefficient": "1",
+              "word": "002112"
+            },
+            {
+              "coefficient": "1",
+              "word": "002212"
+            },
+            {
+              "coefficient": "-2",
+              "word": "010212"
+            },
+            {
+              "coefficient": "-1",
+              "word": "010222"
+            },
+            {
+              "coefficient": "1",
+              "word": "011022"
+            },
+            {
+              "coefficient": "-1",
+              "word": "011202"
+            },
+            {
+              "coefficient": "2",
+              "word": "012012"
+            },
+            {
+              "coefficient": "2",
+              "word": "012022"
+            },
+            {
+              "coefficient": "-1",
+              "word": "012202"
+            },
+            {
+              "coefficient": "-1",
+              "word": "020112"
+            },
+            {
+              "coefficient": "-2",
+              "word": "020212"
+            },
+            {
+              "coefficient": "1",
+              "word": "022012"
+            }
+          ],
+          "left": "0",
+          "right": "2"
+        },
+        {
+          "degree_six_vector": [
+            {
+              "coefficient": "1",
+              "word": "102110"
+            },
+            {
+              "coefficient": "1",
+              "word": "102210"
+            },
+            {
+              "coefficient": "-2",
+              "word": "110210"
+            },
+            {
+              "coefficient": "-1",
+              "word": "110220"
+            },
+            {
+              "coefficient": "1",
+              "word": "111020"
+            },
+            {
+              "coefficient": "-1",
+              "word": "111200"
+            },
+            {
+              "coefficient": "2",
+              "word": "112010"
+            },
+            {
+              "coefficient": "2",
+              "word": "112020"
+            },
+            {
+              "coefficient": "-1",
+              "word": "112200"
+            },
+            {
+              "coefficient": "-1",
+              "word": "120110"
+            },
+            {
+              "coefficient": "-2",
+              "word": "120210"
+            },
+            {
+              "coefficient": "1",
+              "word": "122010"
+            }
+          ],
+          "left": "1",
+          "right": "0"
+        },
+        {
+          "degree_six_vector": [
+            {
+              "coefficient": "1",
+              "word": "102111"
+            },
+            {
+              "coefficient": "1",
+              "word": "102211"
+            },
+            {
+              "coefficient": "-2",
+              "word": "110211"
+            },
+            {
+              "coefficient": "-1",
+              "word": "110221"
+            },
+            {
+              "coefficient": "1",
+              "word": "111021"
+            },
+            {
+              "coefficient": "-1",
+              "word": "111201"
+            },
+            {
+              "coefficient": "2",
+              "word": "112011"
+            },
+            {
+              "coefficient": "2",
+              "word": "112021"
+            },
+            {
+              "coefficient": "-1",
+              "word": "112201"
+            },
+            {
+              "coefficient": "-1",
+              "word": "120111"
+            },
+            {
+              "coefficient": "-2",
+              "word": "120211"
+            },
+            {
+              "coefficient": "1",
+              "word": "122011"
+            }
+          ],
+          "left": "1",
+          "right": "1"
+        },
+        {
+          "degree_six_vector": [
+            {
+              "coefficient": "1",
+              "word": "102112"
+            },
+            {
+              "coefficient": "1",
+              "word": "102212"
+            },
+            {
+              "coefficient": "-2",
+              "word": "110212"
+            },
+            {
+              "coefficient": "-1",
+              "word": "110222"
+            },
+            {
+              "coefficient": "1",
+              "word": "111022"
+            },
+            {
+              "coefficient": "-1",
+              "word": "111202"
+            },
+            {
+              "coefficient": "2",
+              "word": "112012"
+            },
+            {
+              "coefficient": "2",
+              "word": "112022"
+            },
+            {
+              "coefficient": "-1",
+              "word": "112202"
+            },
+            {
+              "coefficient": "-1",
+              "word": "120112"
+            },
+            {
+              "coefficient": "-2",
+              "word": "120212"
+            },
+            {
+              "coefficient": "1",
+              "word": "122012"
+            }
+          ],
+          "left": "1",
+          "right": "2"
+        },
+        {
+          "degree_six_vector": [
+            {
+              "coefficient": "1",
+              "word": "202110"
+            },
+            {
+              "coefficient": "1",
+              "word": "202210"
+            },
+            {
+              "coefficient": "-2",
+              "word": "210210"
+            },
+            {
+              "coefficient": "-1",
+              "word": "210220"
+            },
+            {
+              "coefficient": "1",
+              "word": "211020"
+            },
+            {
+              "coefficient": "-1",
+              "word": "211200"
+            },
+            {
+              "coefficient": "2",
+              "word": "212010"
+            },
+            {
+              "coefficient": "2",
+              "word": "212020"
+            },
+            {
+              "coefficient": "-1",
+              "word": "212200"
+            },
+            {
+              "coefficient": "-1",
+              "word": "220110"
+            },
+            {
+              "coefficient": "-2",
+              "word": "220210"
+            },
+            {
+              "coefficient": "1",
+              "word": "222010"
+            }
+          ],
+          "left": "2",
+          "right": "0"
+        },
+        {
+          "degree_six_vector": [
+            {
+              "coefficient": "1",
+              "word": "202111"
+            },
+            {
+              "coefficient": "1",
+              "word": "202211"
+            },
+            {
+              "coefficient": "-2",
+              "word": "210211"
+            },
+            {
+              "coefficient": "-1",
+              "word": "210221"
+            },
+            {
+              "coefficient": "1",
+              "word": "211021"
+            },
+            {
+              "coefficient": "-1",
+              "word": "211201"
+            },
+            {
+              "coefficient": "2",
+              "word": "212011"
+            },
+            {
+              "coefficient": "2",
+              "word": "212021"
+            },
+            {
+              "coefficient": "-1",
+              "word": "212201"
+            },
+            {
+              "coefficient": "-1",
+              "word": "220111"
+            },
+            {
+              "coefficient": "-2",
+              "word": "220211"
+            },
+            {
+              "coefficient": "1",
+              "word": "222011"
+            }
+          ],
+          "left": "2",
+          "right": "1"
+        },
+        {
+          "degree_six_vector": [
+            {
+              "coefficient": "1",
+              "word": "202112"
+            },
+            {
+              "coefficient": "1",
+              "word": "202212"
+            },
+            {
+              "coefficient": "-2",
+              "word": "210212"
+            },
+            {
+              "coefficient": "-1",
+              "word": "210222"
+            },
+            {
+              "coefficient": "1",
+              "word": "211022"
+            },
+            {
+              "coefficient": "-1",
+              "word": "211202"
+            },
+            {
+              "coefficient": "2",
+              "word": "212012"
+            },
+            {
+              "coefficient": "2",
+              "word": "212022"
+            },
+            {
+              "coefficient": "-1",
+              "word": "212202"
+            },
+            {
+              "coefficient": "-1",
+              "word": "220112"
+            },
+            {
+              "coefficient": "-2",
+              "word": "220212"
+            },
+            {
+              "coefficient": "1",
+              "word": "222012"
+            }
+          ],
+          "left": "2",
+          "right": "2"
+        },
+        {
+          "degree_six_vector": [
+            {
+              "coefficient": "1",
+              "word": "000211"
+            },
+            {
+              "coefficient": "1",
+              "word": "000221"
+            },
+            {
+              "coefficient": "-2",
+              "word": "001021"
+            },
+            {
+              "coefficient": "-1",
+              "word": "001022"
+            },
+            {
+              "coefficient": "1",
+              "word": "001102"
+            },
+            {
+              "coefficient": "-1",
+              "word": "001120"
+            },
+            {
+              "coefficient": "2",
+              "word": "001201"
+            },
+            {
+              "coefficient": "2",
+              "word": "001202"
+            },
+            {
+              "coefficient": "-1",
+              "word": "001220"
+            },
+            {
+              "coefficient": "-1",
+              "word": "002011"
+            },
+            {
+              "coefficient": "-2",
+              "word": "002021"
+            },
+            {
+              "coefficient": "1",
+              "word": "002201"
+            }
+          ],
+          "left": "00",
+          "right": ""
+        },
+        {
+          "degree_six_vector": [
+            {
+              "coefficient": "1",
+              "word": "010211"
+            },
+            {
+              "coefficient": "1",
+              "word": "010221"
+            },
+            {
+              "coefficient": "-2",
+              "word": "011021"
+            },
+            {
+              "coefficient": "-1",
+              "word": "011022"
+            },
+            {
+              "coefficient": "1",
+              "word": "011102"
+            },
+            {
+              "coefficient": "-1",
+              "word": "011120"
+            },
+            {
+              "coefficient": "2",
+              "word": "011201"
+            },
+            {
+              "coefficient": "2",
+              "word": "011202"
+            },
+            {
+              "coefficient": "-1",
+              "word": "011220"
+            },
+            {
+              "coefficient": "-1",
+              "word": "012011"
+            },
+            {
+              "coefficient": "-2",
+              "word": "012021"
+            },
+            {
+              "coefficient": "1",
+              "word": "012201"
+            }
+          ],
+          "left": "01",
+          "right": ""
+        },
+        {
+          "degree_six_vector": [
+            {
+              "coefficient": "1",
+              "word": "020211"
+            },
+            {
+              "coefficient": "1",
+              "word": "020221"
+            },
+            {
+              "coefficient": "-2",
+              "word": "021021"
+            },
+            {
+              "coefficient": "-1",
+              "word": "021022"
+            },
+            {
+              "coefficient": "1",
+              "word": "021102"
+            },
+            {
+              "coefficient": "-1",
+              "word": "021120"
+            },
+            {
+              "coefficient": "2",
+              "word": "021201"
+            },
+            {
+              "coefficient": "2",
+              "word": "021202"
+            },
+            {
+              "coefficient": "-1",
+              "word": "021220"
+            },
+            {
+              "coefficient": "-1",
+              "word": "022011"
+            },
+            {
+              "coefficient": "-2",
+              "word": "022021"
+            },
+            {
+              "coefficient": "1",
+              "word": "022201"
+            }
+          ],
+          "left": "02",
+          "right": ""
+        },
+        {
+          "degree_six_vector": [
+            {
+              "coefficient": "1",
+              "word": "100211"
+            },
+            {
+              "coefficient": "1",
+              "word": "100221"
+            },
+            {
+              "coefficient": "-2",
+              "word": "101021"
+            },
+            {
+              "coefficient": "-1",
+              "word": "101022"
+            },
+            {
+              "coefficient": "1",
+              "word": "101102"
+            },
+            {
+              "coefficient": "-1",
+              "word": "101120"
+            },
+            {
+              "coefficient": "2",
+              "word": "101201"
+            },
+            {
+              "coefficient": "2",
+              "word": "101202"
+            },
+            {
+              "coefficient": "-1",
+              "word": "101220"
+            },
+            {
+              "coefficient": "-1",
+              "word": "102011"
+            },
+            {
+              "coefficient": "-2",
+              "word": "102021"
+            },
+            {
+              "coefficient": "1",
+              "word": "102201"
+            }
+          ],
+          "left": "10",
+          "right": ""
+        },
+        {
+          "degree_six_vector": [
+            {
+              "coefficient": "1",
+              "word": "110211"
+            },
+            {
+              "coefficient": "1",
+              "word": "110221"
+            },
+            {
+              "coefficient": "-2",
+              "word": "111021"
+            },
+            {
+              "coefficient": "-1",
+              "word": "111022"
+            },
+            {
+              "coefficient": "1",
+              "word": "111102"
+            },
+            {
+              "coefficient": "-1",
+              "word": "111120"
+            },
+            {
+              "coefficient": "2",
+              "word": "111201"
+            },
+            {
+              "coefficient": "2",
+              "word": "111202"
+            },
+            {
+              "coefficient": "-1",
+              "word": "111220"
+            },
+            {
+              "coefficient": "-1",
+              "word": "112011"
+            },
+            {
+              "coefficient": "-2",
+              "word": "112021"
+            },
+            {
+              "coefficient": "1",
+              "word": "112201"
+            }
+          ],
+          "left": "11",
+          "right": ""
+        },
+        {
+          "degree_six_vector": [
+            {
+              "coefficient": "1",
+              "word": "120211"
+            },
+            {
+              "coefficient": "1",
+              "word": "120221"
+            },
+            {
+              "coefficient": "-2",
+              "word": "121021"
+            },
+            {
+              "coefficient": "-1",
+              "word": "121022"
+            },
+            {
+              "coefficient": "1",
+              "word": "121102"
+            },
+            {
+              "coefficient": "-1",
+              "word": "121120"
+            },
+            {
+              "coefficient": "2",
+              "word": "121201"
+            },
+            {
+              "coefficient": "2",
+              "word": "121202"
+            },
+            {
+              "coefficient": "-1",
+              "word": "121220"
+            },
+            {
+              "coefficient": "-1",
+              "word": "122011"
+            },
+            {
+              "coefficient": "-2",
+              "word": "122021"
+            },
+            {
+              "coefficient": "1",
+              "word": "122201"
+            }
+          ],
+          "left": "12",
+          "right": ""
+        },
+        {
+          "degree_six_vector": [
+            {
+              "coefficient": "1",
+              "word": "200211"
+            },
+            {
+              "coefficient": "1",
+              "word": "200221"
+            },
+            {
+              "coefficient": "-2",
+              "word": "201021"
+            },
+            {
+              "coefficient": "-1",
+              "word": "201022"
+            },
+            {
+              "coefficient": "1",
+              "word": "201102"
+            },
+            {
+              "coefficient": "-1",
+              "word": "201120"
+            },
+            {
+              "coefficient": "2",
+              "word": "201201"
+            },
+            {
+              "coefficient": "2",
+              "word": "201202"
+            },
+            {
+              "coefficient": "-1",
+              "word": "201220"
+            },
+            {
+              "coefficient": "-1",
+              "word": "202011"
+            },
+            {
+              "coefficient": "-2",
+              "word": "202021"
+            },
+            {
+              "coefficient": "1",
+              "word": "202201"
+            }
+          ],
+          "left": "20",
+          "right": ""
+        },
+        {
+          "degree_six_vector": [
+            {
+              "coefficient": "1",
+              "word": "210211"
+            },
+            {
+              "coefficient": "1",
+              "word": "210221"
+            },
+            {
+              "coefficient": "-2",
+              "word": "211021"
+            },
+            {
+              "coefficient": "-1",
+              "word": "211022"
+            },
+            {
+              "coefficient": "1",
+              "word": "211102"
+            },
+            {
+              "coefficient": "-1",
+              "word": "211120"
+            },
+            {
+              "coefficient": "2",
+              "word": "211201"
+            },
+            {
+              "coefficient": "2",
+              "word": "211202"
+            },
+            {
+              "coefficient": "-1",
+              "word": "211220"
+            },
+            {
+              "coefficient": "-1",
+              "word": "212011"
+            },
+            {
+              "coefficient": "-2",
+              "word": "212021"
+            },
+            {
+              "coefficient": "1",
+              "word": "212201"
+            }
+          ],
+          "left": "21",
+          "right": ""
+        },
+        {
+          "degree_six_vector": [
+            {
+              "coefficient": "1",
+              "word": "220211"
+            },
+            {
+              "coefficient": "1",
+              "word": "220221"
+            },
+            {
+              "coefficient": "-2",
+              "word": "221021"
+            },
+            {
+              "coefficient": "-1",
+              "word": "221022"
+            },
+            {
+              "coefficient": "1",
+              "word": "221102"
+            },
+            {
+              "coefficient": "-1",
+              "word": "221120"
+            },
+            {
+              "coefficient": "2",
+              "word": "221201"
+            },
+            {
+              "coefficient": "2",
+              "word": "221202"
+            },
+            {
+              "coefficient": "-1",
+              "word": "221220"
+            },
+            {
+              "coefficient": "-1",
+              "word": "222011"
+            },
+            {
+              "coefficient": "-2",
+              "word": "222021"
+            },
+            {
+              "coefficient": "1",
+              "word": "222201"
+            }
+          ],
+          "left": "22",
+          "right": ""
+        }
+      ]
+    },
+    "R3_vs_r3^-1": {
+      "cumulative_ranks": {
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 27
+      },
+      "degree_ranks": {
+        "3": 0,
+        "4": 0,
+        "5": 0,
+        "6": 27
+      },
+      "multiplier_count": 27,
+      "representatives": [
+        {
+          "degree_six_vector": [
+            {
+              "coefficient": "-1",
+              "word": "012200"
+            },
+            {
+              "coefficient": "-1",
+              "word": "021200"
+            },
+            {
+              "coefficient": "2",
+              "word": "102200"
+            },
+            {
+              "coefficient": "-1",
+              "word": "120200"
+            },
+            {
+              "coefficient": "3",
+              "word": "201200"
+            },
+            {
+              "coefficient": "1",
+              "word": "202100"
+            },
+            {
+              "coefficient": "-3",
+              "word": "210200"
+            },
+            {
+              "coefficient": "1",
+              "word": "212000"
+            },
+            {
+              "coefficient": "-2",
+              "word": "220100"
+            },
+            {
+              "coefficient": "1",
+              "word": "221000"
+            }
+          ],
+          "left": "",
+          "right": "00"
+        },
+        {
+          "degree_six_vector": [
+            {
+              "coefficient": "-1",
+              "word": "012201"
+            },
+            {
+              "coefficient": "-1",
+              "word": "021201"
+            },
+            {
+              "coefficient": "2",
+              "word": "102201"
+            },
+            {
+              "coefficient": "-1",
+              "word": "120201"
+            },
+            {
+              "coefficient": "3",
+              "word": "201201"
+            },
+            {
+              "coefficient": "1",
+              "word": "202101"
+            },
+            {
+              "coefficient": "-3",
+              "word": "210201"
+            },
+            {
+              "coefficient": "1",
+              "word": "212001"
+            },
+            {
+              "coefficient": "-2",
+              "word": "220101"
+            },
+            {
+              "coefficient": "1",
+              "word": "221001"
+            }
+          ],
+          "left": "",
+          "right": "01"
+        },
+        {
+          "degree_six_vector": [
+            {
+              "coefficient": "-1",
+              "word": "012202"
+            },
+            {
+              "coefficient": "-1",
+              "word": "021202"
+            },
+            {
+              "coefficient": "2",
+              "word": "102202"
+            },
+            {
+              "coefficient": "-1",
+              "word": "120202"
+            },
+            {
+              "coefficient": "3",
+              "word": "201202"
+            },
+            {
+              "coefficient": "1",
+              "word": "202102"
+            },
+            {
+              "coefficient": "-3",
+              "word": "210202"
+            },
+            {
+              "coefficient": "1",
+              "word": "212002"
+            },
+            {
+              "coefficient": "-2",
+              "word": "220102"
+            },
+            {
+              "coefficient": "1",
+              "word": "221002"
+            }
+          ],
+          "left": "",
+          "right": "02"
+        },
+        {
+          "degree_six_vector": [
+            {
+              "coefficient": "-1",
+              "word": "012210"
+            },
+            {
+              "coefficient": "-1",
+              "word": "021210"
+            },
+            {
+              "coefficient": "2",
+              "word": "102210"
+            },
+            {
+              "coefficient": "-1",
+              "word": "120210"
+            },
+            {
+              "coefficient": "3",
+              "word": "201210"
+            },
+            {
+              "coefficient": "1",
+              "word": "202110"
+            },
+            {
+              "coefficient": "-3",
+              "word": "210210"
+            },
+            {
+              "coefficient": "1",
+              "word": "212010"
+            },
+            {
+              "coefficient": "-2",
+              "word": "220110"
+            },
+            {
+              "coefficient": "1",
+              "word": "221010"
+            }
+          ],
+          "left": "",
+          "right": "10"
+        },
+        {
+          "degree_six_vector": [
+            {
+              "coefficient": "-1",
+              "word": "012211"
+            },
+            {
+              "coefficient": "-1",
+              "word": "021211"
+            },
+            {
+              "coefficient": "2",
+              "word": "102211"
+            },
+            {
+              "coefficient": "-1",
+              "word": "120211"
+            },
+            {
+              "coefficient": "3",
+              "word": "201211"
+            },
+            {
+              "coefficient": "1",
+              "word": "202111"
+            },
+            {
+              "coefficient": "-3",
+              "word": "210211"
+            },
+            {
+              "coefficient": "1",
+              "word": "212011"
+            },
+            {
+              "coefficient": "-2",
+              "word": "220111"
+            },
+            {
+              "coefficient": "1",
+              "word": "221011"
+            }
+          ],
+          "left": "",
+          "right": "11"
+        },
+        {
+          "degree_six_vector": [
+            {
+              "coefficient": "-1",
+              "word": "012212"
+            },
+            {
+              "coefficient": "-1",
+              "word": "021212"
+            },
+            {
+              "coefficient": "2",
+              "word": "102212"
+            },
+            {
+              "coefficient": "-1",
+              "word": "120212"
+            },
+            {
+              "coefficient": "3",
+              "word": "201212"
+            },
+            {
+              "coefficient": "1",
+              "word": "202112"
+            },
+            {
+              "coefficient": "-3",
+              "word": "210212"
+            },
+            {
+              "coefficient": "1",
+              "word": "212012"
+            },
+            {
+              "coefficient": "-2",
+              "word": "220112"
+            },
+            {
+              "coefficient": "1",
+              "word": "221012"
+            }
+          ],
+          "left": "",
+          "right": "12"
+        },
+        {
+          "degree_six_vector": [
+            {
+              "coefficient": "-1",
+              "word": "012220"
+            },
+            {
+              "coefficient": "-1",
+              "word": "021220"
+            },
+            {
+              "coefficient": "2",
+              "word": "102220"
+            },
+            {
+              "coefficient": "-1",
+              "word": "120220"
+            },
+            {
+              "coefficient": "3",
+              "word": "201220"
+            },
+            {
+              "coefficient": "1",
+              "word": "202120"
+            },
+            {
+              "coefficient": "-3",
+              "word": "210220"
+            },
+            {
+              "coefficient": "1",
+              "word": "212020"
+            },
+            {
+              "coefficient": "-2",
+              "word": "220120"
+            },
+            {
+              "coefficient": "1",
+              "word": "221020"
+            }
+          ],
+          "left": "",
+          "right": "20"
+        },
+        {
+          "degree_six_vector": [
+            {
+              "coefficient": "-1",
+              "word": "012221"
+            },
+            {
+              "coefficient": "-1",
+              "word": "021221"
+            },
+            {
+              "coefficient": "2",
+              "word": "102221"
+            },
+            {
+              "coefficient": "-1",
+              "word": "120221"
+            },
+            {
+              "coefficient": "3",
+              "word": "201221"
+            },
+            {
+              "coefficient": "1",
+              "word": "202121"
+            },
+            {
+              "coefficient": "-3",
+              "word": "210221"
+            },
+            {
+              "coefficient": "1",
+              "word": "212021"
+            },
+            {
+              "coefficient": "-2",
+              "word": "220121"
+            },
+            {
+              "coefficient": "1",
+              "word": "221021"
+            }
+          ],
+          "left": "",
+          "right": "21"
+        },
+        {
+          "degree_six_vector": [
+            {
+              "coefficient": "-1",
+              "word": "012222"
+            },
+            {
+              "coefficient": "-1",
+              "word": "021222"
+            },
+            {
+              "coefficient": "2",
+              "word": "102222"
+            },
+            {
+              "coefficient": "-1",
+              "word": "120222"
+            },
+            {
+              "coefficient": "3",
+              "word": "201222"
+            },
+            {
+              "coefficient": "1",
+              "word": "202122"
+            },
+            {
+              "coefficient": "-3",
+              "word": "210222"
+            },
+            {
+              "coefficient": "1",
+              "word": "212022"
+            },
+            {
+              "coefficient": "-2",
+              "word": "220122"
+            },
+            {
+              "coefficient": "1",
+              "word": "221022"
+            }
+          ],
+          "left": "",
+          "right": "22"
+        },
+        {
+          "degree_six_vector": [
+            {
+              "coefficient": "-1",
+              "word": "001220"
+            },
+            {
+              "coefficient": "-1",
+              "word": "002120"
+            },
+            {
+              "coefficient": "2",
+              "word": "010220"
+            },
+            {
+              "coefficient": "-1",
+              "word": "012020"
+            },
+            {
+              "coefficient": "3",
+              "word": "020120"
+            },
+            {
+              "coefficient": "1",
+              "word": "020210"
+            },
+            {
+              "coefficient": "-3",
+              "word": "021020"
+            },
+            {
+              "coefficient": "1",
+              "word": "021200"
+            },
+            {
+              "coefficient": "-2",
+              "word": "022010"
+            },
+            {
+              "coefficient": "1",
+              "word": "022100"
+            }
+          ],
+          "left": "0",
+          "right": "0"
+        },
+        {
+          "degree_six_vector": [
+            {
+              "coefficient": "-1",
+              "word": "001221"
+            },
+            {
+              "coefficient": "-1",
+              "word": "002121"
+            },
+            {
+              "coefficient": "2",
+              "word": "010221"
+            },
+            {
+              "coefficient": "-1",
+              "word": "012021"
+            },
+            {
+              "coefficient": "3",
+              "word": "020121"
+            },
+            {
+              "coefficient": "1",
+              "word": "020211"
+            },
+            {
+              "coefficient": "-3",
+              "word": "021021"
+            },
+            {
+              "coefficient": "1",
+              "word": "021201"
+            },
+            {
+              "coefficient": "-2",
+              "word": "022011"
+            },
+            {
+              "coefficient": "1",
+              "word": "022101"
+            }
+          ],
+          "left": "0",
+          "right": "1"
+        },
+        {
+          "degree_six_vector": [
+            {
+              "coefficient": "-1",
+              "word": "001222"
+            },
+            {
+              "coefficient": "-1",
+              "word": "002122"
+            },
+            {
+              "coefficient": "2",
+              "word": "010222"
+            },
+            {
+              "coefficient": "-1",
+              "word": "012022"
+            },
+            {
+              "coefficient": "3",
+              "word": "020122"
+            },
+            {
+              "coefficient": "1",
+              "word": "020212"
+            },
+            {
+              "coefficient": "-3",
+              "word": "021022"
+            },
+            {
+              "coefficient": "1",
+              "word": "021202"
+            },
+            {
+              "coefficient": "-2",
+              "word": "022012"
+            },
+            {
+              "coefficient": "1",
+              "word": "022102"
+            }
+          ],
+          "left": "0",
+          "right": "2"
+        },
+        {
+          "degree_six_vector": [
+            {
+              "coefficient": "-1",
+              "word": "101220"
+            },
+            {
+              "coefficient": "-1",
+              "word": "102120"
+            },
+            {
+              "coefficient": "2",
+              "word": "110220"
+            },
+            {
+              "coefficient": "-1",
+              "word": "112020"
+            },
+            {
+              "coefficient": "3",
+              "word": "120120"
+            },
+            {
+              "coefficient": "1",
+              "word": "120210"
+            },
+            {
+              "coefficient": "-3",
+              "word": "121020"
+            },
+            {
+              "coefficient": "1",
+              "word": "121200"
+            },
+            {
+              "coefficient": "-2",
+              "word": "122010"
+            },
+            {
+              "coefficient": "1",
+              "word": "122100"
+            }
+          ],
+          "left": "1",
+          "right": "0"
+        },
+        {
+          "degree_six_vector": [
+            {
+              "coefficient": "-1",
+              "word": "101221"
+            },
+            {
+              "coefficient": "-1",
+              "word": "102121"
+            },
+            {
+              "coefficient": "2",
+              "word": "110221"
+            },
+            {
+              "coefficient": "-1",
+              "word": "112021"
+            },
+            {
+              "coefficient": "3",
+              "word": "120121"
+            },
+            {
+              "coefficient": "1",
+              "word": "120211"
+            },
+            {
+              "coefficient": "-3",
+              "word": "121021"
+            },
+            {
+              "coefficient": "1",
+              "word": "121201"
+            },
+            {
+              "coefficient": "-2",
+              "word": "122011"
+            },
+            {
+              "coefficient": "1",
+              "word": "122101"
+            }
+          ],
+          "left": "1",
+          "right": "1"
+        },
+        {
+          "degree_six_vector": [
+            {
+              "coefficient": "-1",
+              "word": "101222"
+            },
+            {
+              "coefficient": "-1",
+              "word": "102122"
+            },
+            {
+              "coefficient": "2",
+              "word": "110222"
+            },
+            {
+              "coefficient": "-1",
+              "word": "112022"
+            },
+            {
+              "coefficient": "3",
+              "word": "120122"
+            },
+            {
+              "coefficient": "1",
+              "word": "120212"
+            },
+            {
+              "coefficient": "-3",
+              "word": "121022"
+            },
+            {
+              "coefficient": "1",
+              "word": "121202"
+            },
+            {
+              "coefficient": "-2",
+              "word": "122012"
+            },
+            {
+              "coefficient": "1",
+              "word": "122102"
+            }
+          ],
+          "left": "1",
+          "right": "2"
+        },
+        {
+          "degree_six_vector": [
+            {
+              "coefficient": "-1",
+              "word": "201220"
+            },
+            {
+              "coefficient": "-1",
+              "word": "202120"
+            },
+            {
+              "coefficient": "2",
+              "word": "210220"
+            },
+            {
+              "coefficient": "-1",
+              "word": "212020"
+            },
+            {
+              "coefficient": "3",
+              "word": "220120"
+            },
+            {
+              "coefficient": "1",
+              "word": "220210"
+            },
+            {
+              "coefficient": "-3",
+              "word": "221020"
+            },
+            {
+              "coefficient": "1",
+              "word": "221200"
+            },
+            {
+              "coefficient": "-2",
+              "word": "222010"
+            },
+            {
+              "coefficient": "1",
+              "word": "222100"
+            }
+          ],
+          "left": "2",
+          "right": "0"
+        },
+        {
+          "degree_six_vector": [
+            {
+              "coefficient": "-1",
+              "word": "201221"
+            },
+            {
+              "coefficient": "-1",
+              "word": "202121"
+            },
+            {
+              "coefficient": "2",
+              "word": "210221"
+            },
+            {
+              "coefficient": "-1",
+              "word": "212021"
+            },
+            {
+              "coefficient": "3",
+              "word": "220121"
+            },
+            {
+              "coefficient": "1",
+              "word": "220211"
+            },
+            {
+              "coefficient": "-3",
+              "word": "221021"
+            },
+            {
+              "coefficient": "1",
+              "word": "221201"
+            },
+            {
+              "coefficient": "-2",
+              "word": "222011"
+            },
+            {
+              "coefficient": "1",
+              "word": "222101"
+            }
+          ],
+          "left": "2",
+          "right": "1"
+        },
+        {
+          "degree_six_vector": [
+            {
+              "coefficient": "-1",
+              "word": "201222"
+            },
+            {
+              "coefficient": "-1",
+              "word": "202122"
+            },
+            {
+              "coefficient": "2",
+              "word": "210222"
+            },
+            {
+              "coefficient": "-1",
+              "word": "212022"
+            },
+            {
+              "coefficient": "3",
+              "word": "220122"
+            },
+            {
+              "coefficient": "1",
+              "word": "220212"
+            },
+            {
+              "coefficient": "-3",
+              "word": "221022"
+            },
+            {
+              "coefficient": "1",
+              "word": "221202"
+            },
+            {
+              "coefficient": "-2",
+              "word": "222012"
+            },
+            {
+              "coefficient": "1",
+              "word": "222102"
+            }
+          ],
+          "left": "2",
+          "right": "2"
+        },
+        {
+          "degree_six_vector": [
+            {
+              "coefficient": "-1",
+              "word": "000122"
+            },
+            {
+              "coefficient": "-1",
+              "word": "000212"
+            },
+            {
+              "coefficient": "2",
+              "word": "001022"
+            },
+            {
+              "coefficient": "-1",
+              "word": "001202"
+            },
+            {
+              "coefficient": "3",
+              "word": "002012"
+            },
+            {
+              "coefficient": "1",
+              "word": "002021"
+            },
+            {
+              "coefficient": "-3",
+              "word": "002102"
+            },
+            {
+              "coefficient": "1",
+              "word": "002120"
+            },
+            {
+              "coefficient": "-2",
+              "word": "002201"
+            },
+            {
+              "coefficient": "1",
+              "word": "002210"
+            }
+          ],
+          "left": "00",
+          "right": ""
+        },
+        {
+          "degree_six_vector": [
+            {
+              "coefficient": "-1",
+              "word": "010122"
+            },
+            {
+              "coefficient": "-1",
+              "word": "010212"
+            },
+            {
+              "coefficient": "2",
+              "word": "011022"
+            },
+            {
+              "coefficient": "-1",
+              "word": "011202"
+            },
+            {
+              "coefficient": "3",
+              "word": "012012"
+            },
+            {
+              "coefficient": "1",
+              "word": "012021"
+            },
+            {
+              "coefficient": "-3",
+              "word": "012102"
+            },
+            {
+              "coefficient": "1",
+              "word": "012120"
+            },
+            {
+              "coefficient": "-2",
+              "word": "012201"
+            },
+            {
+              "coefficient": "1",
+              "word": "012210"
+            }
+          ],
+          "left": "01",
+          "right": ""
+        },
+        {
+          "degree_six_vector": [
+            {
+              "coefficient": "-1",
+              "word": "020122"
+            },
+            {
+              "coefficient": "-1",
+              "word": "020212"
+            },
+            {
+              "coefficient": "2",
+              "word": "021022"
+            },
+            {
+              "coefficient": "-1",
+              "word": "021202"
+            },
+            {
+              "coefficient": "3",
+              "word": "022012"
+            },
+            {
+              "coefficient": "1",
+              "word": "022021"
+            },
+            {
+              "coefficient": "-3",
+              "word": "022102"
+            },
+            {
+              "coefficient": "1",
+              "word": "022120"
+            },
+            {
+              "coefficient": "-2",
+              "word": "022201"
+            },
+            {
+              "coefficient": "1",
+              "word": "022210"
+            }
+          ],
+          "left": "02",
+          "right": ""
+        },
+        {
+          "degree_six_vector": [
+            {
+              "coefficient": "-1",
+              "word": "100122"
+            },
+            {
+              "coefficient": "-1",
+              "word": "100212"
+            },
+            {
+              "coefficient": "2",
+              "word": "101022"
+            },
+            {
+              "coefficient": "-1",
+              "word": "101202"
+            },
+            {
+              "coefficient": "3",
+              "word": "102012"
+            },
+            {
+              "coefficient": "1",
+              "word": "102021"
+            },
+            {
+              "coefficient": "-3",
+              "word": "102102"
+            },
+            {
+              "coefficient": "1",
+              "word": "102120"
+            },
+            {
+              "coefficient": "-2",
+              "word": "102201"
+            },
+            {
+              "coefficient": "1",
+              "word": "102210"
+            }
+          ],
+          "left": "10",
+          "right": ""
+        },
+        {
+          "degree_six_vector": [
+            {
+              "coefficient": "-1",
+              "word": "110122"
+            },
+            {
+              "coefficient": "-1",
+              "word": "110212"
+            },
+            {
+              "coefficient": "2",
+              "word": "111022"
+            },
+            {
+              "coefficient": "-1",
+              "word": "111202"
+            },
+            {
+              "coefficient": "3",
+              "word": "112012"
+            },
+            {
+              "coefficient": "1",
+              "word": "112021"
+            },
+            {
+              "coefficient": "-3",
+              "word": "112102"
+            },
+            {
+              "coefficient": "1",
+              "word": "112120"
+            },
+            {
+              "coefficient": "-2",
+              "word": "112201"
+            },
+            {
+              "coefficient": "1",
+              "word": "112210"
+            }
+          ],
+          "left": "11",
+          "right": ""
+        },
+        {
+          "degree_six_vector": [
+            {
+              "coefficient": "-1",
+              "word": "120122"
+            },
+            {
+              "coefficient": "-1",
+              "word": "120212"
+            },
+            {
+              "coefficient": "2",
+              "word": "121022"
+            },
+            {
+              "coefficient": "-1",
+              "word": "121202"
+            },
+            {
+              "coefficient": "3",
+              "word": "122012"
+            },
+            {
+              "coefficient": "1",
+              "word": "122021"
+            },
+            {
+              "coefficient": "-3",
+              "word": "122102"
+            },
+            {
+              "coefficient": "1",
+              "word": "122120"
+            },
+            {
+              "coefficient": "-2",
+              "word": "122201"
+            },
+            {
+              "coefficient": "1",
+              "word": "122210"
+            }
+          ],
+          "left": "12",
+          "right": ""
+        },
+        {
+          "degree_six_vector": [
+            {
+              "coefficient": "-1",
+              "word": "200122"
+            },
+            {
+              "coefficient": "-1",
+              "word": "200212"
+            },
+            {
+              "coefficient": "2",
+              "word": "201022"
+            },
+            {
+              "coefficient": "-1",
+              "word": "201202"
+            },
+            {
+              "coefficient": "3",
+              "word": "202012"
+            },
+            {
+              "coefficient": "1",
+              "word": "202021"
+            },
+            {
+              "coefficient": "-3",
+              "word": "202102"
+            },
+            {
+              "coefficient": "1",
+              "word": "202120"
+            },
+            {
+              "coefficient": "-2",
+              "word": "202201"
+            },
+            {
+              "coefficient": "1",
+              "word": "202210"
+            }
+          ],
+          "left": "20",
+          "right": ""
+        },
+        {
+          "degree_six_vector": [
+            {
+              "coefficient": "-1",
+              "word": "210122"
+            },
+            {
+              "coefficient": "-1",
+              "word": "210212"
+            },
+            {
+              "coefficient": "2",
+              "word": "211022"
+            },
+            {
+              "coefficient": "-1",
+              "word": "211202"
+            },
+            {
+              "coefficient": "3",
+              "word": "212012"
+            },
+            {
+              "coefficient": "1",
+              "word": "212021"
+            },
+            {
+              "coefficient": "-3",
+              "word": "212102"
+            },
+            {
+              "coefficient": "1",
+              "word": "212120"
+            },
+            {
+              "coefficient": "-2",
+              "word": "212201"
+            },
+            {
+              "coefficient": "1",
+              "word": "212210"
+            }
+          ],
+          "left": "21",
+          "right": ""
+        },
+        {
+          "degree_six_vector": [
+            {
+              "coefficient": "-1",
+              "word": "220122"
+            },
+            {
+              "coefficient": "-1",
+              "word": "220212"
+            },
+            {
+              "coefficient": "2",
+              "word": "221022"
+            },
+            {
+              "coefficient": "-1",
+              "word": "221202"
+            },
+            {
+              "coefficient": "3",
+              "word": "222012"
+            },
+            {
+              "coefficient": "1",
+              "word": "222021"
+            },
+            {
+              "coefficient": "-3",
+              "word": "222102"
+            },
+            {
+              "coefficient": "1",
+              "word": "222120"
+            },
+            {
+              "coefficient": "-2",
+              "word": "222201"
+            },
+            {
+              "coefficient": "1",
+              "word": "222210"
+            }
+          ],
+          "left": "22",
+          "right": ""
+        }
+      ]
+    }
+  },
+  "stage": 394,
+  "truncation": "homogeneous degrees 3 through 6"
+}

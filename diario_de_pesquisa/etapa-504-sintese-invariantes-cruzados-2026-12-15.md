@@ -36,3 +36,11 @@ Esta etapa é uma síntese e uma verificação de consistência entre certificad
 - Workflow: .github/workflows/borromean-stage504.yml
 
 Status inicial: aguardando CI.
+
+## Homologação no CI
+- Execução: 49600162678 — success.
+- Artefato: borromean-stage504-cross-invariant-synthesis, ID 16909195877.
+- SHA-256 do ZIP: f21d04b802bd4d0c6d5aa56c41b720a591e595c8206abc398e5fbb48e9563cb3.
+- SHA-256 do JSON extraído: e9467816c81043316ae180ad277cc626754df1ab26306c00c2bb13ee929bbc3.
+- As onze verificações passaram.
+- Certificado preservado em certificados/borromean_stage504_cross_invariant_synthesis.json.

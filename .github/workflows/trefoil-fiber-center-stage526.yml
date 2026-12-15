@@ -1,0 +1,23 @@
+name: Trefoil Fiber Center Stage 526
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/trefoil_fiber_center_stage526.py"
+      - ".github/workflows/trefoil-fiber-center-stage526.yml"
+      - "diario_de_pesquisa/etapa-526-centro-fibra-cirurgias-trevo-2026-12-15.md"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify fiber order and homology constraints
+        run: python scripts/trefoil_fiber_center_stage526.py

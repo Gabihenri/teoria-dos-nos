@@ -680,3 +680,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa 356 — Busca exaustiva de preimagens curtas do cociclo de A5 — 15/12/2026](etapa-356-busca-preimagens-curtas-A5-2026-12-15.md)
 
 - [Etapa 357 — Testes de Van Kampen para todas as normas curtas — 15/12/2026](etapa-357-testes-van-kampen-normas-curtas-2026-12-15.md)
+
+- [Etapa 358 — Cohomologia não abeliana e componentes do locus fixo — 15/12/2026](etapa-358-bijecao-cohomologia-locus-fixo-2026-12-15.md)

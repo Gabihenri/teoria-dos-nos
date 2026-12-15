@@ -654,3 +654,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa 343 — Busca limitada de cociclos no núcleo de Schreier — 15/12/2026](etapa-343-busca-limitada-cociclos-kernel-2026-12-15.md) — busca exploratória em palavras de comprimento ≤3; sem alegação de completude.
 
 - [Etapa 344 — Certificados limitados de Van Kampen para normas — 15/12/2026](etapa-344-certificados-limitados-van-kampen-2026-12-15.md) — certificados positivos de norma em domínio finito; falhas de busca são inconclusivas.
+
+- [Etapa 345 — Comparação limitada por cobordismos torcidos — 15/12/2026](etapa-345-comparacao-limitada-cobordismos-torcidos-2026-12-15.md) — comparação finita de cociclos certificados com cobordismos torcidos explícitos.

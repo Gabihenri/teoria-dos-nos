@@ -1,0 +1,875 @@
+{
+  "stage": 330,
+  "status": "three_cyclic_algebraic_peripheral_markings_certified",
+  "component_markings": {
+    "1": {
+      "phi": {
+        "g68": [
+          [
+            "m1",
+            1
+          ],
+          [
+            "m2",
+            -1
+          ]
+        ],
+        "g665": [
+          [
+            "m1",
+            1
+          ]
+        ],
+        "g668": [
+          [
+            "m3",
+            -1
+          ]
+        ]
+      },
+      "psi": {
+        "m1": [
+          [
+            "g665",
+            1
+          ]
+        ],
+        "m2": [
+          [
+            "g68",
+            -1
+          ],
+          [
+            "g665",
+            1
+          ]
+        ],
+        "m3": [
+          [
+            "g668",
+            -1
+          ]
+        ]
+      },
+      "relator_images": {
+        "A_equals_C_R_inverse_Cinv": {
+          "target_relator": "R3",
+          "C": [
+            [
+              "m1",
+              1
+            ],
+            [
+              "m2",
+              1
+            ],
+            [
+              "m1",
+              -1
+            ],
+            [
+              "m3",
+              -1
+            ]
+          ],
+          "image": [
+            [
+              "m2",
+              1
+            ],
+            [
+              "m3",
+              -1
+            ],
+            [
+              "m2",
+              -1
+            ],
+            [
+              "m1",
+              1
+            ],
+            [
+              "m2",
+              1
+            ],
+            [
+              "m1",
+              -1
+            ],
+            [
+              "m3",
+              1
+            ],
+            [
+              "m1",
+              1
+            ],
+            [
+              "m2",
+              -1
+            ],
+            [
+              "m1",
+              -1
+            ]
+          ]
+        },
+        "B_equals_R_inverse": {
+          "target_relator": "R2",
+          "image": [
+            [
+              "m2",
+              1
+            ],
+            [
+              "m3",
+              1
+            ],
+            [
+              "m1",
+              -1
+            ],
+            [
+              "m3",
+              -1
+            ],
+            [
+              "m1",
+              1
+            ],
+            [
+              "m2",
+              -1
+            ],
+            [
+              "m1",
+              -1
+            ],
+            [
+              "m3",
+              1
+            ],
+            [
+              "m1",
+              1
+            ],
+            [
+              "m3",
+              -1
+            ]
+          ]
+        }
+      },
+      "redundancy_identity": {
+        "U": [
+          [
+            "m1",
+            1
+          ],
+          [
+            "m2",
+            1
+          ],
+          [
+            "m3",
+            -1
+          ]
+        ],
+        "V": [
+          [
+            "m3",
+            1
+          ],
+          [
+            "m1",
+            -1
+          ],
+          [
+            "m3",
+            -1
+          ]
+        ],
+        "P": [
+          [
+            "m2",
+            -1
+          ],
+          [
+            "m3",
+            1
+          ],
+          [
+            "m1",
+            -1
+          ],
+          [
+            "m3",
+            -1
+          ],
+          [
+            "m2",
+            1
+          ],
+          [
+            "m3",
+            1
+          ],
+          [
+            "m2",
+            -1
+          ],
+          [
+            "m1",
+            1
+          ],
+          [
+            "m2",
+            1
+          ],
+          [
+            "m3",
+            -1
+          ]
+        ],
+        "identity": "R1 = U P^-1 U^-1"
+      },
+      "peripheral_images": {
+        "mu": [
+          [
+            "m1",
+            1
+          ]
+        ],
+        "lambda": [
+          [
+            "m2",
+            1
+          ],
+          [
+            "m3",
+            -1
+          ],
+          [
+            "m2",
+            -1
+          ],
+          [
+            "m3",
+            1
+          ]
+        ],
+        "preferred_longitude": [
+          [
+            "m3",
+            -1
+          ],
+          [
+            "m2",
+            1
+          ],
+          [
+            "m3",
+            1
+          ],
+          [
+            "m2",
+            -1
+          ]
+        ],
+        "lambda_is_inverse_preferred": true
+      },
+      "checks": {
+        "phi_psi_are_inverse_free_automorphisms": true,
+        "both_semisimplicial_relators_match_wirtinger_relators": true,
+        "remaining_wirtinger_relator_is_redundant": true,
+        "peripheral_meridian_maps_to_component_meridian": true,
+        "peripheral_longitude_maps_to_inverse_preferred_longitude": true
+      }
+    },
+    "2": {
+      "phi": {
+        "g68": [
+          [
+            "m2",
+            1
+          ],
+          [
+            "m3",
+            -1
+          ]
+        ],
+        "g665": [
+          [
+            "m2",
+            1
+          ]
+        ],
+        "g668": [
+          [
+            "m1",
+            -1
+          ]
+        ]
+      },
+      "psi": {
+        "m1": [
+          [
+            "g668",
+            -1
+          ]
+        ],
+        "m2": [
+          [
+            "g665",
+            1
+          ]
+        ],
+        "m3": [
+          [
+            "g68",
+            -1
+          ],
+          [
+            "g665",
+            1
+          ]
+        ]
+      },
+      "relator_images": {
+        "A_equals_C_R_inverse_Cinv": {
+          "target_relator": "R1",
+          "C": [
+            [
+              "m2",
+              1
+            ],
+            [
+              "m3",
+              1
+            ],
+            [
+              "m2",
+              -1
+            ],
+            [
+              "m1",
+              -1
+            ]
+          ],
+          "image": [
+            [
+              "m3",
+              1
+            ],
+            [
+              "m1",
+              -1
+            ],
+            [
+              "m3",
+              -1
+            ],
+            [
+              "m2",
+              1
+            ],
+            [
+              "m3",
+              1
+            ],
+            [
+              "m2",
+              -1
+            ],
+            [
+              "m1",
+              1
+            ],
+            [
+              "m2",
+              1
+            ],
+            [
+              "m3",
+              -1
+            ],
+            [
+              "m2",
+              -1
+            ]
+          ]
+        },
+        "B_equals_R_inverse": {
+          "target_relator": "R3",
+          "image": [
+            [
+              "m3",
+              1
+            ],
+            [
+              "m1",
+              1
+            ],
+            [
+              "m2",
+              -1
+            ],
+            [
+              "m1",
+              -1
+            ],
+            [
+              "m2",
+              1
+            ],
+            [
+              "m3",
+              -1
+            ],
+            [
+              "m2",
+              -1
+            ],
+            [
+              "m1",
+              1
+            ],
+            [
+              "m2",
+              1
+            ],
+            [
+              "m1",
+              -1
+            ]
+          ]
+        }
+      },
+      "redundancy_identity": {
+        "U": [
+          [
+            "m2",
+            1
+          ],
+          [
+            "m3",
+            1
+          ],
+          [
+            "m1",
+            -1
+          ]
+        ],
+        "V": [
+          [
+            "m1",
+            1
+          ],
+          [
+            "m2",
+            -1
+          ],
+          [
+            "m1",
+            -1
+          ]
+        ],
+        "P": [
+          [
+            "m3",
+            -1
+          ],
+          [
+            "m1",
+            1
+          ],
+          [
+            "m2",
+            -1
+          ],
+          [
+            "m1",
+            -1
+          ],
+          [
+            "m3",
+            1
+          ],
+          [
+            "m1",
+            1
+          ],
+          [
+            "m3",
+            -1
+          ],
+          [
+            "m2",
+            1
+          ],
+          [
+            "m3",
+            1
+          ],
+          [
+            "m1",
+            -1
+          ]
+        ],
+        "identity": "R2 = U P^-1 U^-1"
+      },
+      "peripheral_images": {
+        "mu": [
+          [
+            "m2",
+            1
+          ]
+        ],
+        "lambda": [
+          [
+            "m3",
+            1
+          ],
+          [
+            "m1",
+            -1
+          ],
+          [
+            "m3",
+            -1
+          ],
+          [
+            "m1",
+            1
+          ]
+        ],
+        "preferred_longitude": [
+          [
+            "m1",
+            -1
+          ],
+          [
+            "m3",
+            1
+          ],
+          [
+            "m1",
+            1
+          ],
+          [
+            "m3",
+            -1
+          ]
+        ],
+        "lambda_is_inverse_preferred": true
+      },
+      "checks": {
+        "phi_psi_are_inverse_free_automorphisms": true,
+        "both_semisimplicial_relators_match_wirtinger_relators": true,
+        "remaining_wirtinger_relator_is_redundant": true,
+        "peripheral_meridian_maps_to_component_meridian": true,
+        "peripheral_longitude_maps_to_inverse_preferred_longitude": true
+      }
+    },
+    "3": {
+      "phi": {
+        "g68": [
+          [
+            "m3",
+            1
+          ],
+          [
+            "m1",
+            -1
+          ]
+        ],
+        "g665": [
+          [
+            "m3",
+            1
+          ]
+        ],
+        "g668": [
+          [
+            "m2",
+            -1
+          ]
+        ]
+      },
+      "psi": {
+        "m1": [
+          [
+            "g68",
+            -1
+          ],
+          [
+            "g665",
+            1
+          ]
+        ],
+        "m2": [
+          [
+            "g668",
+            -1
+          ]
+        ],
+        "m3": [
+          [
+            "g665",
+            1
+          ]
+        ]
+      },
+      "relator_images": {
+        "A_equals_C_R_inverse_Cinv": {
+          "target_relator": "R2",
+          "C": [
+            [
+              "m3",
+              1
+            ],
+            [
+              "m1",
+              1
+            ],
+            [
+              "m3",
+              -1
+            ],
+            [
+              "m2",
+              -1
+            ]
+          ],
+          "image": [
+            [
+              "m1",
+              1
+            ],
+            [
+              "m2",
+              -1
+            ],
+            [
+              "m1",
+              -1
+            ],
+            [
+              "m3",
+              1
+            ],
+            [
+              "m1",
+              1
+            ],
+            [
+              "m3",
+              -1
+            ],
+            [
+              "m2",
+              1
+            ],
+            [
+              "m3",
+              1
+            ],
+            [
+              "m1",
+              -1
+            ],
+            [
+              "m3",
+              -1
+            ]
+          ]
+        },
+        "B_equals_R_inverse": {
+          "target_relator": "R1",
+          "image": [
+            [
+              "m1",
+              1
+            ],
+            [
+              "m2",
+              1
+            ],
+            [
+              "m3",
+              -1
+            ],
+            [
+              "m2",
+              -1
+            ],
+            [
+              "m3",
+              1
+            ],
+            [
+              "m1",
+              -1
+            ],
+            [
+              "m3",
+              -1
+            ],
+            [
+              "m2",
+              1
+            ],
+            [
+              "m3",
+              1
+            ],
+            [
+              "m2",
+              -1
+            ]
+          ]
+        }
+      },
+      "redundancy_identity": {
+        "U": [
+          [
+            "m3",
+            1
+          ],
+          [
+            "m1",
+            1
+          ],
+          [
+            "m2",
+            -1
+          ]
+        ],
+        "V": [
+          [
+            "m2",
+            1
+          ],
+          [
+            "m3",
+            -1
+          ],
+          [
+            "m2",
+            -1
+          ]
+        ],
+        "P": [
+          [
+            "m1",
+            -1
+          ],
+          [
+            "m2",
+            1
+          ],
+          [
+            "m3",
+            -1
+          ],
+          [
+            "m2",
+            -1
+          ],
+          [
+            "m1",
+            1
+          ],
+          [
+            "m2",
+            1
+          ],
+          [
+            "m1",
+            -1
+          ],
+          [
+            "m3",
+            1
+          ],
+          [
+            "m1",
+            1
+          ],
+          [
+            "m2",
+            -1
+          ]
+        ],
+        "identity": "R3 = U P^-1 U^-1"
+      },
+      "peripheral_images": {
+        "mu": [
+          [
+            "m3",
+            1
+          ]
+        ],
+        "lambda": [
+          [
+            "m1",
+            1
+          ],
+          [
+            "m2",
+            -1
+          ],
+          [
+            "m1",
+            -1
+          ],
+          [
+            "m2",
+            1
+          ]
+        ],
+        "preferred_longitude": [
+          [
+            "m2",
+            -1
+          ],
+          [
+            "m1",
+            1
+          ],
+          [
+            "m2",
+            1
+          ],
+          [
+            "m1",
+            -1
+          ]
+        ],
+        "lambda_is_inverse_preferred": true
+      },
+      "checks": {
+        "phi_psi_are_inverse_free_automorphisms": true,
+        "both_semisimplicial_relators_match_wirtinger_relators": true,
+        "remaining_wirtinger_relator_is_redundant": true,
+        "peripheral_meridian_maps_to_component_meridian": true,
+        "peripheral_longitude_maps_to_inverse_preferred_longitude": true
+      }
+    }
+  },
+  "checks": {
+    "three_distinct_cyclic_component_labels": true,
+    "all_three_maps_are_free_group_isomorphisms": true,
+    "all_three_preserve_positive_meridian_and_inverse_preferred_longitude": true,
+    "all_three_retain_orientation_compatible_peripheral_sign": true
+  },
+  "interpretation": "The same semisimplicial peripheral subgroup admits three explicit algebraic markings, one to each cyclic component label m1,m2,m3. This confirms that the algebraic isomorphism can be transported around the C3 symmetry, while no intrinsic geometric datum in the unmarked triangulation selects one label.",
+  "limitations": [
+    "The three markings are related by the cyclic symmetry of the Wirtinger presentation.",
+    "No ambient homeomorphism or isotopy realizing any of the three algebraic maps is constructed.",
+    "No geometric path from the semisimplicial basepoint to the diagram basepoint is supplied.",
+    "The result does not break the C3 symmetry or identify a uniquely preferred component."
+  ],
+  "verifier": "scripts/borromean_stage330_cyclic_peripheral_markings.py"
+}

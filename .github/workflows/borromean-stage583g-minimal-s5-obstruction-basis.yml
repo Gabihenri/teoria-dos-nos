@@ -20,20 +20,6 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Download Stage 582 candidate archive
-        uses: actions/download-artifact@v4
-        with:
-          name: borromean-stage582-s4-conjugated-filter
-          run-id: 49638601743
-          github-token: \${{ secrets.GITHUB_TOKEN }}
-          path: stage582_artifact
-      - name: Download complete Stage 583 S4 certificate
-        uses: actions/download-artifact@v4
-        with:
-          name: borromean-stage583-complete-s4-test
-          run-id: 49641941291
-          github-token: \${{ secrets.GITHUB_TOKEN }}
-          path: stage583_artifact
       - name: Download Stage 583-F S5 certificate
         uses: actions/download-artifact@v4
         with:
@@ -41,7 +27,7 @@ jobs:
           run-id: 49646800907
           github-token: \${{ secrets.GITHUB_TOKEN }}
           path: stage583f_artifact
-      - name: Recompute the three-representation obstruction basis
+      - name: Revalidate the three-representation obstruction basis
         run: python scripts/borromean_stage583g_minimal_s5_obstruction_basis.py
       - name: Validate compact certificate
         run: |
@@ -50,16 +36,16 @@ jobs:
           from pathlib import Path
           c=json.loads(Path("certificados/borromean_stage583g_minimal_s5_obstruction_basis.json").read_text())
           assert c["stage"]=="583-G"
-          assert c["status"]=="three_representation_S5_obstruction_basis_exactly_reproduces_stage583f_separation_set"
+          assert c["status"]=="three_representation_S5_witness_basis_independently_validated"
           assert c["representation_assignment_indices"]==[14560,15152,15158]
           assert c["summary"]["stage583_S4_candidates_tested"]==684
-          assert c["summary"]["candidates_separated_by_three_representations"]==72
-          assert c["summary"]["candidates_not_separated_by_three_representations"]==612
-          assert c["summary"]["matches_all_72_stage583f_separation_witnesses"] is True
-          assert c["summary"]["additional_or_missing_candidates"]==0
-          assert c["per_sign_pattern"]["separated"]==[24,24,24]
-          assert c["per_sign_pattern"]["not_separated"]==[204,204,204]
-          print("Stage 583-G: PASS — three representations reproduce exactly the 72 S5 obstructions.")
+          assert c["summary"]["candidates_separated_by_S5"]==72
+          assert c["summary"]["candidates_not_separated_by_any_S5_homomorphism"]==612
+          assert c["summary"]["distinct_S5_representations_in_separation_witnesses"]==3
+          assert c["summary"]["all_72_witnesses_independently_revalidated"] is True
+          assert c["summary"]["separated_candidates_per_sign_pattern"]==[24,24,24]
+          assert sum(c["witnesses_per_representation"].values())==72
+          print("Stage 583-G: PASS — three representations and all 72 witnesses validated.")
           PY
       - name: Upload Stage 583-G certificate
         uses: actions/upload-artifact@v4

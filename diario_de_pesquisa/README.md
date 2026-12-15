@@ -648,3 +648,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa 340 — Certificados explícitos no fecho normal — 15/12/2026](etapa-340-certificados-fecho-normal-sigma-2026-12-15.md) — usa Nielsen + simetria cíclica de Wirtinger para obter σ(A)=B⁻¹ yA⁻¹y⁻¹ e σ(B)=zAz⁻¹ por redução livre; fecha a invariância do relator normal, mas não classifica H¹(C₃,G).
 
 - [Etapa 341 — Redução da cohomologia abeliana e do quociente A4 — 15/12/2026](etapa-341-reducao-cohomologia-abeliana-a4-2026-12-15.md) — anula as obstruções em Z³ e V₄ e reduz cada classe a cociclo no núcleo de índice quatro; não conclui trivialidade de H¹(C₃,G).
+
+- [Etapa 342 — Apresentação de Reidemeister–Schreier do núcleo — 15/12/2026](etapa-342-reidemeister-schreier-kernel-2026-12-15.md) — apresenta K=ker(G→V₄) com nove geradores, oito relatores e imagens de σ reescritas; não resolve H¹.

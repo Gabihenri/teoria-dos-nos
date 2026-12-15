@@ -534,3 +534,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa 266 — Lista local das 24 faces do desenvolvimento da Figura 2.3(B) — 15/12/2026](etapa-266-lista-local-24-faces-figura-23b-2026-12-15.md) — registra as 24 faces por cantos locais e separa a incidência do desenvolvimento das colagens do toro.
 
 - [Etapa 267 — Colagens das 12 arestas de fronteira e identificação com o link da cúspide — 15/12/2026](etapa-267-colagens-fronteira-link-cuspide-2026-12-15.md) — reconstrói as colagens retangulares, as classes globais dos vértices e a correspondência face-a-face.
+
+- [Etapa 268 — Marcação das 24 faces e ciclos periféricos da cúspide strand — 15/12/2026](etapa-268-marcacao-faces-ciclos-perifericos-cuspide-strand-2026-12-15.md) — associa as 24 faces aos rótulos Δᵢʲ e recupera os edge-paths orientados μ e λ no toro da cúspide.

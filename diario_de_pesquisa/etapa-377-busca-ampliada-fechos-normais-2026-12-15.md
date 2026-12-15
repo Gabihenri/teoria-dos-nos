@@ -36,3 +36,17 @@ A CI própria executa o script e verifica o tamanho exato do espaço de conjugad
 ## Próximo passo
 
 Se as inclusões permanecerem abertas, passar a buscas de transformações de Nielsen/Andrews–Curtis com certificados de palavras, e depois às classes externas da ação C3 e aos dados periféricos. Não se alegará originalidade ou prioridade.
+
+## Resultado da busca ampliada
+
+A execução CI 49506620735 terminou com sucesso. O algoritmo encontrou 222 conjugados elementares distintos por direção, formados a partir de 37 conjugadores reduzidos (comprimento até 2), e pesquisou produtos de até três conjugados. Os conjuntos de produtos de até dois fatores usados no meet-in-the-middle tiveram 49.279 e 49.243 palavras distintas nas duas direções.
+
+Resultado positivo adicional: R3 pertence ao fecho normal dos relatores candidatos. Um testemunho encontrado é
+
+(m2 m3) r2 (m2 m3)^-1 r1,
+
+que é uma rotação cíclica de R3 e, portanto, conjugado a R3 no grupo livre. Aqui r1 e r2 são os relatores candidatos da Etapa 373.
+
+Não foram encontrados testemunhos para R1,R2 no fecho normal candidato, nem para r1,r2,r3 no fecho normal de Wirtinger, dentro dos limites testados. A conclusão é assimétrica e parcial: não há igualdade demonstrada, nem desigualdade demonstrada. A busca não fornece certificados negativos de não pertinência.
+
+Certificado: `certificados/borromean_stage377_expanded_normal_closure_search.json`.

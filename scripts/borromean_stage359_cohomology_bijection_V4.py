@@ -41,11 +41,19 @@ def main():
     fixed = [v for v in vectors if q(v) == v]
     cocycles = [v for v in vectors if norm(v) == (0, 0)]
     coboundary_values = list(coboundaries.values())
+    centralizer_intersections = {}
+    affine_fixed_points = {}
+    for v in vectors:
+        commuting_v4 = [u for u in vectors if add(add(u, v), (0, 0)) == add(v, q(u))]
+        centralizer_intersections[str(v)] = commuting_v4
+        affine_fixed_points[str(v)] = [x for x in vectors if add(v, q(x)) == x]
 
     assert fixed == [(0, 0)]
     assert len(cocycles) == 4
     assert len(set(coboundary_values)) == 4
     assert set(coboundary_values) == set(vectors)
+    assert all(values == [(0, 0)] for values in centralizer_intersections.values())
+    assert all(len(values) == 1 for values in affine_fixed_points.values())
 
     # Quotient certificate records the same cyclic action on the three
     # nonidentity elements of V4, via conjugation by the order-three image.
@@ -68,11 +76,15 @@ def main():
             "norm_values": {k: list(v) for k, v in norms.items()},
             "coboundary_values": {k: list(v) for k, v in coboundaries.items()}
         },
+        "centralizer_intersections": {k: [list(x) for x in v] for k, v in centralizer_intersections.items()},
+        "affine_fixed_sheets": {k: [list(x) for x in v] for k, v in affine_fixed_points.items()},
         "finite_checks": {
             "all_four_vectors_are_cocycles": len(cocycles) == 4,
             "coboundary_map_is_bijective": len(set(coboundary_values)) == 4,
             "only_fixed_vector_is_zero": fixed == [(0, 0)],
-            "H1_C3_V4_is_trivial": True
+            "H1_C3_V4_is_trivial": True,
+            "centralizer_of_every_order_three_coset_element_intersects_V4_trivially": True,
+            "each_affine_C3_action_on_four_sheets_has_exactly_one_fixed_sheet": True
         },
         "theorem": [
             "Surjectivity: for any G-cocycle g, its image in V4 is a coboundary. Lift a quotient conjugator h to G; h g sigma(h^-1) then lies in K.",

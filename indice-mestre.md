@@ -235,3 +235,6 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 
 
 - [Etapa 164 — Extensão da meia-volta ao fechamento de S(5,2) e curva θ](diario_de_pesquisa/etapa-164-extensao-da-meia-volta-ao-fechamento-S52-e-curva-theta-2026-12-14.md) — auditoria condicional da extensão; a ação nos quatro endpoints e a colagem compatível ainda não foram demonstradas.
+
+
+- [Etapa 165 — Permutação dos endpoints pela meia-volta vertical e teste dos emparelhamentos](diario_de_pesquisa/etapa-165-permutacao-endpoints-meia-volta-vertical-e-emparelhamentos-2026-12-14.md) — ação ((NW NE)(SW SE)); reduz os candidatos locais a (P_v,P_d), sem ainda determinar o fechamento marcado (S(5,2)).

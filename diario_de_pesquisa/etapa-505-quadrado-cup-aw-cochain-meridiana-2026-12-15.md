@@ -9,7 +9,7 @@ A entrada é a cochain integral global \(U\) da Etapa 280, com 800 coeficientes 
 ## Método
 No modelo semissimplicial, usamos a diagonal de Alexander–Whitney. Para cada 2-simplexo representado por \([v_0,v_1,v_2]\), calculamos
 \[
-(U\smile U)([v_0,v_1,v_2])
+\(U\smile U\)([v_0,v_1,v_2])
 =U([v_0,v_1])\,U([v_1,v_2]).
 \]
 Em seguida verificamos diretamente que o cobordo do 2-cociclo resultante se anula nos 576 tetraedros. O sistema integral de cobordo é então resolvido exatamente sobre \(\mathbb Q\) para procurar uma cochain \(P\) com \(\delta P=U\smile U\).
@@ -26,10 +26,10 @@ Status inicial: aguardando CI. Nenhuma alegação de construção do produto tri
 
 ## Resultado e homologação
 A execução GitHub Actions `49600955598` terminou com `success`. O cálculo verificou:
-- a cochain global (U) é cociclo integral com 800 coeficientes;
-- o quadrado de Alexander–Whitney (U\smile U) tem **todos os 1.248 coeficientes iguais a zero**, não apenas classe cohomológica nula;
+- a cochain global \(U\) é cociclo integral com 800 coeficientes;
+- o quadrado de Alexander–Whitney \(U\smile U\) tem **todos os 1.248 coeficientes iguais a zero**, não apenas classe cohomológica nula;
 - o cobordo do quadrado foi verificado nos 576 tetraedros;
-- o sistema exato (delta P=U\smile U) admite a solução integral (P=0), com denominador comum 1 e resíduo identicamente zero.
+- o sistema exato \(\delta P=U\smile U\) admite a solução integral \(P=0\), com denominador comum 1 e resíduo identicamente zero.
 
 Artefato: `borromean-stage505-aw-cup-square`, ID 16907789454. SHA-256 do ZIP: `f4e206c8300b7c11d528c2d1bc31639eafb2e0029f9ff5fac34278c1eca97dbb`. SHA-256 do JSON extraído: `3178098ac868914ec6f5b02348dcccae16033a5f6ea83c57830f733347d3076b`.
 

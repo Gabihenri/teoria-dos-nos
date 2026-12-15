@@ -1,7 +1,7 @@
 {
   "stage": 385,
-  "method": "exact rational linear-algebra test in the degree-four Lyndon basis",
-  "conjugation_formula": "log(g w g^-1)=exp(ad(log(g)))(log(w)); when log(w) starts in degree 3, the degree-four change is [a_1,L_3], with a_1 the degree-one part of log(g)",
+  "method": "exact rational linear algebra in the degree-four Lyndon basis",
+  "conjugation_formula": "log(g w g^-1)=exp(ad(log(g)))(log(w)); degree-four change for log(w)=L3+L4+... is [a1,L3]",
   "basis_lyndon_words_degree4": [
     "0001",
     "0002",
@@ -106,6 +106,6 @@
       "discrepancy_in_conjugation_shift_space": false
     }
   },
-  "conclusion": "For each corresponding pair, the degree-four discrepancy is outside the three-dimensional space of possible degree-four shifts produced by conjugating that relator, with the generator marking held fixed. Thus none of the three discrepancies can be removed by conjugating that individual relator alone.",
-  "limitations": "This excludes only individual conjugation of each fixed relator under the fixed generator identification. It does not exclude multiplying relators by conjugates of other relators, changing the generating set, Nielsen or Andrews-Curtis moves, or other transformations of a normal generating set. It does not prove that the normal closures or presented groups differ."
+  "conclusion": "Each degree-four discrepancy lies outside the space of shifts possible by conjugating that individual relator while keeping the generator marking fixed.",
+  "limitations": "This does not exclude products by conjugates of other relators, changes of generating set, Nielsen or Andrews-Curtis moves, or other transformations of a normal generating set. It does not prove inequality of normal closures or presented groups."
 }

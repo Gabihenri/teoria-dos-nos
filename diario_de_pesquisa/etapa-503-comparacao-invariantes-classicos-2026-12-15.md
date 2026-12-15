@@ -34,3 +34,11 @@ A primeira execução do CI parou na comparação com o espelho. A inspeção do
 
 ## Correção da atribuição de cruzamentos a componentes
 A segunda execução identificou uma falha conceitual no primeiro rascunho do verificador: ele acumulava cruzamentos entre rótulos de fios como se cada fio fosse uma componente do fecho. Isso é falso em tranças cuja permutação de fecho tem ciclos não triviais, como o trevo, cujos dois fios pertencem à mesma componente. O algoritmo foi corrigido para primeiro decompor a permutação de fecho em ciclos, atribuir cada fio à componente efetiva e só então acumular cruzamentos entre componentes distintas; cruzamentos intracomponente são descartados no cálculo de linking. A condição de paridade é aplicada agora apenas aos pares de componentes efetivos. Esta correção torna explícita a distinção entre fios da apresentação e componentes do enlace.
+
+## Homologação
+- CI aprovado: execução 49599543376.
+- Artefato: borromean-stage503-invariant-comparison, ID 16909026597.
+- SHA-256 do ZIP: 145c3343bc95e46eaa61d2675efe80df1ada042a16ea1d15e0f79b95f4991e94.
+- SHA-256 do JSON extraído: 038c60762f9480a47b18e344b769d260e8e1f881b6261aab94840979af8684f1.
+- Certificado preservado em certificados/borromean_stage503_classical_invariant_comparison.json.
+- As oito verificações exatas passaram, incluindo os espelhamentos para todos os seis exemplos.

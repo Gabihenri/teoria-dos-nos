@@ -39,4 +39,4 @@ A classificação topológica dos três links como toros está agora certificada
 - Workflow: `.github/workflows/borromean-stage422.yml`.
 - Fonte da tabela de pareamentos: `scripts/borromean_strand_cusp_link.py`.
 
-**Classificação:** certificação combinatória finita de que os três links de cúspide são toros. A construção das marcações periféricas geométricas dos três componentes permanece em aberto.
+**Classificação:** certificação combinatória finita de que os três links de cúspide são toros, com tratamento explícito das células degeneradas e cálculo exato dos grupos de homologia racional. A construção das marcações periféricas geométricas dos três componentes permanece em aberto.

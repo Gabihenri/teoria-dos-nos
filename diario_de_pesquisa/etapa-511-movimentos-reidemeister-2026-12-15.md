@@ -30,3 +30,12 @@ Referências registradas como bibliografia preliminar, a conferir em edição e 
 ## Homologação
 
 Aguardar a CI e inspecionar o resultado antes de marcar a etapa como concluída.
+
+## Resultado e homologação
+
+A execução GitHub Actions `49606188989` terminou com **success**; job `verify` (`152762667131`) aprovado. As três verificações algébricas passaram:
+- RI: relação de Wirtinger local reduzida à identidade;
+- RII: composição dos automorfismos de Artin de cruzamentos inversos é a identidade em F2;
+- RIII: os dois lados induzem o mesmo automorfismo de F3, verificando a relação de tranças.
+
+O verificador foi também conferido localmente para as composições em F2 e F3. Etapa 511 homologada no escopo descrito. Não houve artefato binário da CI; o código, os diagramas SVG e o registro textual estão versionados no repositório.

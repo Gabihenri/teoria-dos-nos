@@ -21,3 +21,16 @@ Se os polinômios coincidirem, mas os máximos intermediários variarem, isso ev
 A verificação é finita e específica às três testemunhas. O argumento algébrico de conjugação cíclica é geral, mas o script não substitui a prova do teorema de Markov.
 
 **Status:** aguardando CI.
+
+
+## Resultados homologados — CI 49544756632
+
+As 72 rotações cíclicas (32, 24 e 16) preservaram exatamente o colchete do fecho nas três testemunhas adversariais. Entretanto, o custo intermediário depende do ponto de corte:
+
+| Fios | Cruzamentos | Suporte máximo entre rotações | Estados vivos |
+|---:|---:|---:|---:|
+| 2 | 32 | 10–15 | 2 |
+| 3 | 24 | 17–18 | 5 |
+| 4 | 16 | 7–10 | 14 |
+
+Assim, a mesma trança fechada pode apresentar perfis diferentes de suporte Laurent durante a execução da DP, conforme a rotação da palavra. Os números de estados permaneceram constantes em cada uma das três famílias. Isso sugere uma heurística concreta: escolher o ponto de corte que minimize o pico de suporte, sem alterar o invariante calculado.

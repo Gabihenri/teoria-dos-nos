@@ -439,3 +439,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa 218 — Diferenciais de Fox e recuperação da resolução graduada — 15/12/2026](etapa-218-diferenciais-fox-ponte-resolucao-graduada-2026-12-15.md) — os símbolos iniciais dos diferenciais de Fox reproduzem exatamente a resolução graduada da Etapa 216; a assfericidade do complexo de apresentação permanece como questão explícita.
 
 - [Etapa 219 — Assfericidade da apresentação dos Borromeanos e resolução sobre ZG — 15/12/2026](etapa-219-assfericidade-apresentacao-resolucao-zg-2026-12-15.md) — identifica a apresentação de dois relatores com a espinha de Wirtinger, prova assfericidade pelo exterior hiperbólico e conclui que o complexo de Fox é uma resolução livre sobre ZG.
+
+- [Etapa 220 — Derivadas de Fox completas, homologia trivial e espectral de Tor — 15/12/2026](etapa-220-fox-completo-homologia-espectral-tor-2026-12-15.md) — registra os seis coeficientes de Fox exatos, calcula homologia/cohomologia trivial e explicita o complexo para módulos locais; mantém condicional a convergência da sequência espectral integral.

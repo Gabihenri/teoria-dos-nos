@@ -391,3 +391,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 - [Etapa 218 — Diferenciais de Fox e recuperação da resolução graduada](diario_de_pesquisa/etapa-218-diferenciais-fox-ponte-resolucao-graduada-2026-12-15.md) — calcula os seis símbolos de Fox e identifica o complexo graduado associado com a resolução de Anick, sem presumir exatidão sobre ZG.
 
 - [Etapa 219 — Assfericidade da apresentação dos Borromeanos e resolução sobre ZG](diario_de_pesquisa/etapa-219-assfericidade-apresentacao-resolucao-zg-2026-12-15.md) — prova que o complexo de dois relatores é uma espinha assférica e identifica sua filtragem com a resolução de Anick.
+
+- [Etapa 220 — Derivadas de Fox completas, homologia trivial e espectral de Tor](diario_de_pesquisa/etapa-220-fox-completo-homologia-espectral-tor-2026-12-15.md) — calcula o diferencial celular integral completo e prepara cálculos com coeficientes locais sem presumir convergência não provada.

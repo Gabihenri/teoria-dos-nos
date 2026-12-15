@@ -1,4 +1,5 @@
-- [Etapa 536 — automorfismos geométricos do orbifold triangular](diario_de_pesquisa/etapa-536-automorfismos-geometricos-orbifold-2026-12-15.md) — ação geométrica (c\mapsto\pm c); automorfismos abstratos ainda não classificados; CI pendente.
+- [Etapa 536 — automorfismos geométricos do orbifold triangular](diario_de_pesquisa/etapa-536-automorfismos-geometricos-orbifold-2026-12-15.md) — ação geométrica (c\mapsto\pm c); automorfismos abstratos ainda não classificados; CI aprovada.
+
 - [Etapa 535 — resíduo local da extensão central](diario_de_pesquisa/etapa-535-residuo-local-extensao-central-2026-12-15.md) — identifica candidato adicional sq mod Δ; ação completa de Aut(Γ) pendente; CI aprovada.
 
 - [Etapa 534 — invariantes dos grupos não esféricos](diario_de_pesquisa/etapa-534-invariantes-grupos-nao-esfericos-2026-12-15.md) — recupera Δ pelo quociente central e |p| por H₁; suficiência da classificação fica em aberto; CI aprovada.

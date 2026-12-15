@@ -1,5 +1,7 @@
 # Diário de pesquisa
 
+- [Etapa 300 — Ação em cadeias dos geradores diedrais — 15/12/2026](etapa-300-acao-cadeias-geradores-diedrais-2026-12-15.md)
+
 - [Etapa 299 — Orientação da ação na superfície da cúspide — 15/12/2026](etapa-299-orientacao-superficie-cuspide-2026-12-15.md)
 
 - [Etapa 298 — Grupo de automorfismos e núcleo da ação periférica — 15/12/2026](etapa-298-grupo-automorfismos-nucleo-periferico-2026-12-15.md)

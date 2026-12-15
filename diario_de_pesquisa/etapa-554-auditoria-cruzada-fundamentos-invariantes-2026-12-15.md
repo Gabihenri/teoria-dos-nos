@@ -98,4 +98,4 @@ Etapa 555: revisão específica das convenções e normalizações dos polinômi
 
 ## Homologação
 
-Pendente da CI de regressão da Etapa 554 e da correção da Etapa 514.
+CI de regressão aprovada: execução `49622439720`, job `verify` concluído com `success`. A correção isolada da Etapa 514 também foi aprovada na execução `49622307028`.

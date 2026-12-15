@@ -3,8 +3,6 @@ on:
   push:
     branches: [main]
     paths:
-      - "diario_de_pesquisa/etapa-558-auditoria-apresentacoes-seifert-extensoes-centrais-2026-12-15.md"
-      - "bibliografia/README.md"
       - "scripts/trefoil_seifert_central_cross_audit_stage558.py"
       - "scripts/seifert_uniform_torsion_stage546.py"
       - ".github/workflows/trefoil-seifert-central-cross-audit-stage558.yml"

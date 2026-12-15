@@ -53,7 +53,7 @@ def main():
     rhs=(2,1,2)
     trefoil_rel=multiply(lhs,inverse(rhs))
     assert trefoil_rel==(1,2,1,-2,-1,-2)
-    assert exponent_sums(trefoil_rel,2)==(0,0)
+    assert exponent_sums(trefoil_rel,2)==(1,-1)
 
     # Abelianization: Hopf relator imposes no relation on Z^2.
     # Trefoil relator imposes x=y in the abelianization, hence Z.

@@ -1,0 +1,38 @@
+name: Hopf Combinatorial Map Stage 563
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/hopf_combinatorial_map_stage563.py"
+      - "certificados/hopf_combinatorial_map_stage563.json"
+      - ".github/workflows/hopf-combinatorial-map-stage563.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify Hopf combinatorial map
+        run: python scripts/hopf_combinatorial_map_stage563.py
+      - name: Check certificate matches verifier data
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          c = json.loads(Path("certificados/hopf_combinatorial_map_stage563.json").read_text())
+          assert c["derived"]["crossing_vertices"] == 2
+          assert c["derived"]["darts"] == 8
+          assert c["derived"]["graph_edges"] == 4
+          assert c["derived"]["face_count"] == 4
+          assert c["derived"]["euler_characteristic"] == 2
+          assert c["derived"]["genus"] == 0
+          assert c["derived"]["unoriented_link_components"] == 2
+          print("Stage 563 JSON certificate: PASS")
+          PY

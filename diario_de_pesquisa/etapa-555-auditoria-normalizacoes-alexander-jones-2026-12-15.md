@@ -73,7 +73,7 @@ Etapa 556: auditoria bibliográfica e formal dos resultados clássicos usados no
 
 ## Homologação
 
-Pendente da CI da Etapa 555.
+CI aprovada: execução `49623078231`, job `verify` concluído com `success`. As execuções anteriores falharam em testes auxiliares de substituição simbólica fracionária; o teste foi ajustado para comparar as expressões fechadas exatas, e a execução final passou.
 
 
 ## Nota de auditoria da CI

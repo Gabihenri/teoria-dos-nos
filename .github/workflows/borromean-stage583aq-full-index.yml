@@ -1,0 +1,32 @@
+name: Borromean Stage 583-AQ Full D2 Prefix Index
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage583aq_full_index.cpp"
+      - "scripts/borromean_stage583aq_finalize.py"
+      - ".github/workflows/borromean-stage583aq-full-index.yml"
+      - "stage583ae_targets.txt"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  full-index:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Compile full index validator
+        run: g++ -O3 -std=c++17 -Wall -Wextra -pedantic scripts/borromean_stage583aq_full_index.cpp -o /tmp/stage583aq
+      - name: Build full D2 index and validate sampled queries
+        run: /usr/bin/time -v /tmp/stage583aq < stage583ae_targets.txt > stage583aq_results.txt 2> stage583aq_time.txt
+      - name: Validate certificate
+        run: python scripts/borromean_stage583aq_finalize.py
+      - name: Upload full-index certificate
+        uses: actions/upload-artifact@v4
+        with:
+          name: borromean-stage583aq-full-d2-index
+          path: certificados/borromean_stage583aq_full_index.json
+          if-no-files-found: error

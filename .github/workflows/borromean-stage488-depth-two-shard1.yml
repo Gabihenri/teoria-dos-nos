@@ -1,3 +1,4 @@
+# Controlled pilot workflow; this file is intentionally isolated from the Stage486/487 workflows.
 name: Borromean Stage 488 — four-strand depth-two shard 1 pilot
 
 on:

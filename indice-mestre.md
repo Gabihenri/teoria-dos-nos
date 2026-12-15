@@ -292,3 +292,6 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 
 
 - [Etapa 183 — O quociente nilpotente G/G₄ dos borromeanos](diario_de_pesquisa/etapa-183-quociente-nilpotente-g-g4-borromeanos-2026-12-14.md) — deriva as relações de peso três, usa Jacobi e verifica o posto seis da camada graduada.
+
+
+- [Etapa 184 — Auditoria das três longitudes e dos sinais cíclicos](diario_de_pesquisa/etapa-184-auditoria-tres-longitudes-borromeanos-2026-12-14.md) — distingue longitudes de clasp-words, justifica os coeficientes cíclicos pelo invariante de Milnor e corrige a fundamentação das relações de peso três.

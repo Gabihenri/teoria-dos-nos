@@ -340,3 +340,6 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 
 
 - [Etapa 183 — O quociente nilpotente G/G₄ dos borromeanos — 14/12/2026](etapa-183-quociente-nilpotente-g-g4-borromeanos-2026-12-14.md) — registra as duas relações independentes de peso três e os limites da conclusão.
+
+
+- [Etapa 184 — Auditoria das três longitudes e dos sinais cíclicos — 14/12/2026](etapa-184-auditoria-tres-longitudes-borromeanos-2026-12-14.md) — registra a antissimetria de Milnor, os sinais cíclicos e os limites da derivação de palavras exatas.

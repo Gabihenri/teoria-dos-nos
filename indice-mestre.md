@@ -10,6 +10,8 @@
 
 ## Seções do repositório
 
+- [Etapa 456 — invariância do ideal de Alexander por Fox e Tietze](diario_de_pesquisa/etapa-456-invariancia-ideal-alexander-tietze-2026-12-15.md) — demonstração da invariância dos ideais elementares sob operações de Tietze e consequência para movimentos de Reidemeister.
+
 - [Etapa 455 — polinômio multivariável de Alexander dos Borromeanos](diario_de_pesquisa/etapa-455-polinomio-alexander-borromeanos-2026-12-15.md) — matriz de Fox abelianizada, três menores máximos e máximo divisor comum (x−1)(y−1)(z−1), até unidade de Laurent; especialização diagonal e caso do nó trivial verificados.
 
 - [Etapa 454 — sinais orientados nos movimentos de Reidemeister](diario_de_pesquisa/etapa-454-sinais-orientados-reidemeister-2026-12-15.md) — convenção ε=sgn det(v_sup,v_inf); determinantes exatos para RI, RII e RIII; oposição dos sinais em RII e preservação em RIII; verificador e certificado.

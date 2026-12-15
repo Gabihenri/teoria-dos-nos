@@ -12,7 +12,7 @@ from pathlib import Path
 
 ROOT=Path(__file__).resolve().parents[1]
 CERT=ROOT/"certificados"
-OUT=CERT/"borromean_stage582_s4_conjugated_candidate_filter.json"
+OUT=CERT/"borromean_stage582_s4_conjugated_candidate_filter_full.json"
 SIGNS=((1,-1,-1),(-1,1,-1),(-1,-1,1))
 ID=(0,1,2,3)
 ALPHABET=(1,-1,2,-2,3,-3)

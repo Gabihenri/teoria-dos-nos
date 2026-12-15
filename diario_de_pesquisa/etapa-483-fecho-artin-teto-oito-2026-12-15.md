@@ -62,3 +62,33 @@ Totais parciais dos quatro shards de três fios:
 - 0 raízes com melhoria estrita.
 
 Os totais não devem ser interpretados como valores globais dos 115 representantes. A busca continua com 12 shards de três fios pendentes. Os resultados parciais de dois fios permanecem inalterados.
+
+
+
+## Homologação integral — todos os 20 shards
+
+A execução do workflow terminou com sucesso: 20/20 jobs, sem falhas. Foram baixados e inspecionados os 20 artefatos (quatro shards de dois fios e dezesseis de três fios). Todos os certificados passaram em seus controles internos.
+
+Também foi refeita, de modo independente, a enumeração das palavras até comprimento quatro e a deduplicação pela ação fiel de Artin. Os totais reproduzidos foram 31 palavras brutas e 9 elementos para dois fios; 341 palavras brutas e 115 elementos para três fios. A partição round-robin dos representantes gerou exatamente as cardinalidades esperadas e os 20 hashes SHA-256 dos shards coincidiram com os certificados do workflow.
+
+### Totais finais auditados
+
+| Indicador | Dois fios | Três fios |
+|---|---:|---:|
+| Raízes/representantes | 9 | 115 |
+| Extremos não triviais somados por raiz | 192 | 21.356 |
+| Transições dirigidas geradas | 328 | 37.212 |
+| Inserções livres podadas pelo teto | 0 | 0 |
+| Cortes cíclicos candidatos perfilados | 8.588 | 830.240 |
+| Avaliações DP exatas | 8.916 | 833.780 |
+| Raízes com melhoria estrita | 0 | 0 |
+
+O total de extremos é somado por raiz; não é a cardinalidade de uma união global de extremos. O teto oito eliminou a poda de inserções livres que ocorria na etapa 482 com teto seis. Apesar do aumento substancial do bairro explorado, não apareceu melhoria estrita do objetivo em nenhuma das 124 raízes.
+
+O certificado agregado, com os 20 hashes e a auditoria independente, foi salvo em certificados/borromean_stage483_independent_shard_audit.json. Workflow: https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49568934054.
+
+### Conclusão e limites
+
+A evidência agora sustenta a ausência de melhoria no fecho limitado por BFS de profundidade dois e comprimento intermediário máximo oito, para as raízes shortlex de comprimento até quatro, em dois e três fios. Não é uma prova de otimalidade global: a profundidade continua limitada, não se resolve o problema geral de conjugação, e movimentos de Markov não foram incluídos.
+
+A etapa 483 está homologada. A branch main foi conferida antes e depois da auditoria e permaneceu em e2aa89dafa53bcb55e5d94ffefb1287ce5b5b1ea; nenhuma alteração foi feita nela.

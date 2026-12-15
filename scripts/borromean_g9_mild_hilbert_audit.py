@@ -56,7 +56,6 @@ def hilbert_and_pbw(max_degree=9):
     for n in range(1, max_degree + 1):
         c[n] = n * h[n] - sum(k * c[k] * h[n-k] / k
                                for k in range(1, n))
-        c[n] /= n
 
     # PBW: c_n=sum_{d|n} d*phi_d. Möbius inversion gives phi_n.
     phi = {}

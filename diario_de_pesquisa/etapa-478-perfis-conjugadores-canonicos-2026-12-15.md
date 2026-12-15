@@ -26,4 +26,23 @@ A ação fiel de Artin foi verificada na Etapa 477. Para a fundamentação sobre
 
 A CI deve confirmar igualdade exata do colchete para cada representante canônico, contabilizar os cortes avaliados e comparar o melhor vetor, conjugador e deslocamento com o certificado da Etapa 476.
 
-**Status:** aguardando CI.
+**Status:** homologada; resultados certificados abaixo.
+
+
+## Resultado homologado
+
+**CI:** PASS — [workflow 49547633632](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49547633632), job 152553027048.
+
+| Fios | Palavras brutas | Elementos distintos | Cortes avaliados com representantes canônicos | Melhor objetivo |
+|---:|---:|---:|---:|---|
+| 2 | 31 | 9 | 328 | [11, 10, 1, 2] |
+| 3 | 341 | 115 | 3.540 | [59, 17, 9, 5] |
+| 4 | 1.555 | 469 | 10.912 | [66, 7, 5, 14] |
+
+Em todos os casos, a busca canônica reproduziu exatamente o melhor objetivo, o conjugador identidade e o corte ótimo da Etapa 476. A igualdade exata do colchete foi verificada para cada conjugador canônico.
+
+Para quatro fios, o número de avaliações de cortes caiu de 36.700 para 10.912, uma redução de aproximadamente 70,26%, mantendo o mesmo ótimo observado. Para três fios, caiu de 10.688 para 3.540; para dois fios, de 1.188 para 328.
+
+Certificado: [borromean_stage478_canonical_conjugator_profiles.json](../certificados/borromean_stage478_canonical_conjugator_profiles.json).
+
+**Interpretação cuidadosa:** a redução vale para a estratégia de uma representação shortlex por elemento de trança. Como o custo DP depende da palavra apresentada, grafias alternativas do mesmo elemento podem ter custos diferentes; portanto, esta etapa não prova que o ótimo global sobre todas as grafias seja preservado.

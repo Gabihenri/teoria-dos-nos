@@ -102,7 +102,7 @@ def main():
     assert endpoint == [0, 1, 2]
     assert cycles == [[0], [1], [2]]
     assert len(events) == 6
-    assert sum(sign for _, _, sign in BRAID) == 0
+    assert sum(sign for _, sign in BRAID) == 0
     assert sums == {(0, 1): 0, (0, 2): 0, (1, 2): 0}
     assert linking == {"0-1": 0, "0-2": 0, "1-2": 0}
 

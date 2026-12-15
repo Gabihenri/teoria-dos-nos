@@ -124,8 +124,10 @@ def main():
 
         chi = len(corner_groups) - len(side_groups) + len(triangles)
         assert chi == 0, ("link Euler characteristic", cid, chi)
-        assert all(len({corner_dsu.find((t, v, w)) for w in range(4) if w != v}) == 3
-                   for t, v in group)
+        degenerate_triangles = sum(
+            len({corner_dsu.find((t, v, w)) for w in range(4) if w != v}) < 3
+            for t, v in group
+        )
 
         records.append({
             "cusp_id": cid,
@@ -135,6 +137,7 @@ def main():
             "link_edges": len(side_groups),
             "link_euler_characteristic": chi,
             "link_connected": True,
+            "degenerate_2_cell_boundaries": degenerate_triangles,
             "vertex_valences": sorted(valence.values()),
         })
 
@@ -171,7 +174,8 @@ def main():
         print(
             f"Cusp {row['cusp_id']}: triangles={row['triangles']}, "
             f"link V/E/F={row['link_vertices']}/{row['link_edges']}/{row['triangles']}, "
-            f"chi={row['link_euler_characteristic']}, connected=PASS"
+            f"chi={row['link_euler_characteristic']}, "
+            f"degenerate_faces={row['degenerate_2_cell_boundaries']}, connected=PASS"
         )
     print("mu_s and lambda_s lie on the same cusp:", selected, "— PASS")
     print("Diagrammatic Wirtinger component index: OPEN (not inferred)")

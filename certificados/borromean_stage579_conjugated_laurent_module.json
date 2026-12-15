@@ -1,0 +1,203 @@
+{
+  "stage": 579,
+  "status": "exhaustive_bounded_conjugator_laurent_module_filter_completed",
+  "input": "certificados/borromean_stage329_explicit_wirtinger_isomorphism.json",
+  "ring": "Z[x^±1,y^±1,z^±1]",
+  "presentation_relators_tested": [
+    "R2",
+    "R3"
+  ],
+  "why_two_relators": "Stage 329 certifies R1 in the normal closure of R2,R3.",
+  "candidate_family": "m_i -> w_i*m_(i+1)^epsilon_i*w_i^-1",
+  "search": {
+    "sign_patterns": [
+      [
+        1,
+        -1,
+        -1
+      ],
+      [
+        -1,
+        1,
+        -1
+      ],
+      [
+        -1,
+        -1,
+        1
+      ]
+    ],
+    "generator_conjugator_radius": 2,
+    "reduced_words_per_generator": 37,
+    "maps_per_sign_pattern": 50653,
+    "total_maps": 151959
+  },
+  "method": {
+    "fox_convention": "Left Fox D(uv)=D(u)+uD(v)",
+    "jacobian": "J_phi[i,j] = abelianized D_j(phi(m_i)); computed from actual conjugated words and cached by generator, sign, and conjugator.",
+    "chain_rule": "D(phi(R)) = phi(D(R)) * J_phi, with phi on Laurent coefficients induced by the signed cyclic abelianization.",
+    "membership": "Exact sparse Laurent arithmetic: divisibility by (x-1)(y-1) and (x-1)(z-1), followed by an exact cross-multiplied third-coordinate identity; equivalent to Cramer membership for these base rows.",
+    "necessary_not_sufficient": true
+  },
+  "summary": {
+    "maps_tested": 151959,
+    "maps_passing_both_independent_relator_tests": 151959,
+    "maps_rejected_by_laurent_module_obstruction": 0,
+    "full_normal_closure_decided": false,
+    "automorphism_group_classified": false
+  },
+  "per_sign_pattern": [
+    {
+      "signs": [
+        1,
+        -1,
+        -1
+      ],
+      "maps_tested": 50653,
+      "maps_passing_both_independent_relator_tests": 50653,
+      "maps_rejected": 0
+    },
+    {
+      "signs": [
+        -1,
+        1,
+        -1
+      ],
+      "maps_tested": 50653,
+      "maps_passing_both_independent_relator_tests": 50653,
+      "maps_rejected": 0
+    },
+    {
+      "signs": [
+        -1,
+        -1,
+        1
+      ],
+      "maps_tested": 50653,
+      "maps_passing_both_independent_relator_tests": 50653,
+      "maps_rejected": 0
+    }
+  ],
+  "sample_survivors": [
+    {
+      "signs": [
+        1,
+        -1,
+        -1
+      ],
+      "conjugators": [
+        [],
+        [],
+        []
+      ]
+    },
+    {
+      "signs": [
+        1,
+        -1,
+        -1
+      ],
+      "conjugators": [
+        [],
+        [],
+        [
+          1
+        ]
+      ]
+    },
+    {
+      "signs": [
+        1,
+        -1,
+        -1
+      ],
+      "conjugators": [
+        [],
+        [],
+        [
+          -1
+        ]
+      ]
+    },
+    {
+      "signs": [
+        1,
+        -1,
+        -1
+      ],
+      "conjugators": [
+        [],
+        [],
+        [
+          2
+        ]
+      ]
+    },
+    {
+      "signs": [
+        1,
+        -1,
+        -1
+      ],
+      "conjugators": [
+        [],
+        [],
+        [
+          -2
+        ]
+      ]
+    },
+    {
+      "signs": [
+        1,
+        -1,
+        -1
+      ],
+      "conjugators": [
+        [],
+        [],
+        [
+          3
+        ]
+      ]
+    },
+    {
+      "signs": [
+        1,
+        -1,
+        -1
+      ],
+      "conjugators": [
+        [],
+        [],
+        [
+          -3
+        ]
+      ]
+    },
+    {
+      "signs": [
+        1,
+        -1,
+        -1
+      ],
+      "conjugators": [
+        [],
+        [],
+        [
+          1,
+          1
+        ]
+      ]
+    }
+  ],
+  "sample_rejections": [],
+  "limitations": [
+    "This is an exhaustive search only within the three sign patterns and radius-two generator-conjugator family.",
+    "The module-membership condition is necessary, not sufficient, for normal-closure membership.",
+    "R1 is omitted as a test because Stage 329 certifies it as redundant in the normal closure of R2,R3.",
+    "A surviving map is not thereby a group endomorphism or automorphism; van Kampen certificates and inverse-map checks remain necessary.",
+    "No ambient homeomorphism or isotopy is established."
+  ],
+  "next": "Stage 580 should apply bounded van Kampen filling tests to the Laurent-module survivors, increasing the cell budget only for candidates that pass this necessary algebraic filter."
+}

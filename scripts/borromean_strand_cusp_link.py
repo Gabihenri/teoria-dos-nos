@@ -120,20 +120,23 @@ def main():
         for i in range(3):
             edge = tuple(sorted((values[(i + 1) % 3], values[(i + 2) % 3])))
             link_edges[edge] += 1
+    # Each quotient link edge occurs as two triangle-side incidences.
+    assert all(multiplicity % 2 == 0 for multiplicity in link_edges.values())
     vertex_valence = Counter()
     for (left, right), multiplicity in link_edges.items():
-        vertex_valence[left] += multiplicity
-        vertex_valence[right] += multiplicity
-    assert vertex_valence == Counter({0: 12, 1: 12, 2: 32, 3: 16, 4: 32, 5: 16, 6: 12, 7: 12})
+        edge_multiplicity = multiplicity // 2
+        vertex_valence[left] += edge_multiplicity
+        vertex_valence[right] += edge_multiplicity
+    assert vertex_valence == Counter({0: 6, 1: 6, 2: 16, 3: 8, 4: 16, 5: 8, 6: 6, 7: 6})
     valence_profile = sorted(vertex_valence.values())
-    assert valence_profile == [12, 12, 12, 12, 16, 16, 32, 32]
+    assert valence_profile == [6, 6, 6, 6, 8, 8, 16, 16]
 
     print("Strand-cusp link triangles: 24 — PASS")
     print("Ideal edge classes: 8 — PASS")
     print("Directed triangle sides: 72; paired link edges: 36")
     print("All side pairings reciprocal: PASS")
-    print("Link-vertex valences by edge class:", dict(sorted(vertex_valence.items())))
-    print("Valence profile:", valence_profile, "— PASS")
+    print("Link-vertex graph degrees by edge class:", dict(sorted(vertex_valence.items())))
+    print("Link-vertex degree profile:", valence_profile, "— PASS")
     print("Triangle table (t,v): opposite local vertex -> ideal edge class")
     for key in sorted(triangles):
         print(key, triangles[key])

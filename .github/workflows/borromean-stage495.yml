@@ -8,7 +8,7 @@ on:
       - ".github/workflows/borromean-stage495.yml"
   workflow_dispatch:
 permissions:
-  contents: write
+  contents: read
 concurrency:
   group: stage495-link-identification
   cancel-in-progress: true
@@ -23,10 +23,5 @@ jobs:
           python-version: "3.12"
       - name: Audit link identification and generate certificate
         run: python scripts/borromean_stage495_link_identification_audit.py
-      - name: Commit generated certificate
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add certificados/borromean_stage495_link_identification_audit.json
-          git diff --cached --quiet || git commit -m "Record Stage 495 link identification audit"
-          git push
+      - name: Compare generated certificate with committed artifact
+        run: git diff --exit-code -- certificados/borromean_stage495_link_identification_audit.json

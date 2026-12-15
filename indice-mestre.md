@@ -442,3 +442,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 - [Etapa 244 — Inventário de incidências visíveis na Figura 2.3(b) — 15/12/2026](diario_de_pesquisa/etapa-244-inventario-incidencias-figura-23b-2026-12-15.md) — registra a organização e os rótulos visíveis, mas conclui que a figura não fornece os pareamentos orientados nem a correspondência completa dos triângulos a (t,v); os edge-paths μ,λ permanecem não construídos.
 
 - [Etapa 245 — Correspondência dos rótulos Δᵢʲ com os tetraedros — 15/12/2026](diario_de_pesquisa/etapa-245-correspondencia-rotulos-triangulos-tetraedros-2026-12-15.md) — fixa a bijeção Δ₁¹,…,Δ₄² ↔ t=0,…,7 pela Tabela 2.2; a identificação do índice local v=1,2,3 para cada canto geométrico continua pendente.
+
+- [Etapa 246 — Restrições geométricas para as classes de vértices do toro da strand — 15/12/2026](diario_de_pesquisa/etapa-246-restricoes-geometricas-classes-vertices-strand-2026-12-15.md) — usa o perfil de graus (6,6,6,6,8,8,16,16) como filtro, não como identificação automática dos rótulos r,r′,x,y,p; formula o teste de isomorfismo marcado.

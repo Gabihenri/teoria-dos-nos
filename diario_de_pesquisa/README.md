@@ -218,7 +218,6 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Estabilizador de (P_{2,-3}) — 14/12/2026](estabilizador-pretzel-2-menos-3-2026-12-14.md)
 
 - [Critério geral de rigidez dos estabilizadores — 14/12/2026](criterio-rigidez-estabilizadores-2026-12-14.md)
-
 - [Simetrias de ordem dois em estabilizadores — 14/12/2026](simetrias-ordem-dois-estabilizadores-2026-12-14.md)
 
 - [Estabilizadores parabólicos de componentes — 14/12/2026](estabilizadores-parabolicos-multicurvas-2026-12-14.md)
@@ -439,7 +438,6 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 
 - [Etapa 193 — Preparação e auditoria combinatória do grau cinco — 14/12/2026](etapa-193-preparacao-grau-cinco-borromeanos-2026-12-14.md) — registra as 48 palavras de Lyndon e delimita as relações ainda necessárias para determinar G₅/G₆.
 
-
 - [Etapa 194 — Expansões de Magnus exatas até peso cinco — 14/12/2026](etapa-194-expansoes-magnus-peso-cinco-borromeanos-2026-12-14.md) — registra os termos de graus três, quatro e cinco dos relatores e a auditoria do produto R₁R₂R₃.
 
 
@@ -645,4 +643,4 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa 335 — Grupo orbifold, cúspide e volume exato — 15/12/2026](etapa-335-grupo-orbifold-volume-2026-12-15.md) — registra Γ = G ⋊ C₃, estabilizador axial C₃ × Z, uma cúspide toroidal e volume 2v₈/3.
 - [Etapa 336 — Homologia do orbifold e meridianos singulares — 15/12/2026](etapa-336-homologia-orbifold-meridianos-singulares-2026-12-15.md) — calcula H₁ᵒʳᵇ ≅ Z ⊕ Z/3 e mostra que todo gerador local de isotropia representa ±[t]; não determina o número de componentes singulares.
 - [Etapa 337 — Quociente A₄ e redução de cociclos — 15/12/2026](etapa-337-quociente-finito-equivariantes-A4-2026-12-15.md) — constrói Γ ↠ A₄ e prova H¹(C₃,H₁(G))=0; toda classe de isotropia tem representante com fator em [G,G], mas a cohomologia não abeliana e a contagem de eixos seguem abertas.
-- [Etapa 338 — Busca limitada de cociclos no grupo livre — 15/12/2026](etapa-338-busca-limitada-cociclos-livres-2026-12-15.md) — 39 cociclos livres de comprimento até 5 têm testemunhas de coboundário de comprimento até 6; o resultado não classifica os cociclos do quociente G.
+- [Etapa 338 — Busca limitada de cociclos no grupo livre — 15/12/2026](etapa-338-busca-limitada-cociclos-livres-2026-12-15.md) — 39 cociclos livres de comprimento até 5 têm testemunhas de coboundário de comprimento até 6; o resultado não classifica os cociclos do quociente G.\n- [Etapa 339 — Órbita dos relatores sob a simetria — 15/12/2026](etapa-339-orbita-relatores-sob-simetria-2026-12-15.md) — calcula exatamente σ(A), σ(B) e as segundas imagens; confirma σ³=1, mas ainda exige certificados explícitos no fecho normal.

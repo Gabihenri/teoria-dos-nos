@@ -1,0 +1,75 @@
+{
+  "status": "verified_peripheral_cycles_in_common_based_pi1_presentation",
+  "source_scripts": [
+    "scripts/borromean_semisimplicial_pi1.py",
+    "scripts/borromean_peripheral_pi1_words.py"
+  ],
+  "common_basepoint": {
+    "description": "local vertex corner corresponding to global cusp-link vertex 0 in triangle (3,1)",
+    "selection": "root_of[((3,'v',1,local_label),)] with local_label determined from the edge-orbit cusp data"
+  },
+  "graph_counts": {
+    "vertices": 128,
+    "edges": 800,
+    "tree_edges": 127,
+    "non_tree_generators": 673,
+    "2_simplex_relators": 1248
+  },
+  "generator_basis": {
+    "numbering": "g1,...,g673 in sorted non-tree-edge order after deterministic BFS from the common basepoint",
+    "note": "The words below use this same tree and generator ordering in both scripts."
+  },
+  "peripheral_cycles": {
+    "mu_strand": {
+      "subdivided_edge_count": 4,
+      "freely_reduced_word": [
+        [
+          "g628",
+          -1
+        ],
+        [
+          "g583",
+          1
+        ]
+      ],
+      "reduced_length": 2
+    },
+    "lambda_strand": {
+      "subdivided_edge_count": 8,
+      "freely_reduced_word": [
+        [
+          "g502",
+          -1
+        ],
+        [
+          "g501",
+          1
+        ],
+        [
+          "g499",
+          -1
+        ],
+        [
+          "g494",
+          1
+        ],
+        [
+          "g496",
+          -1
+        ],
+        [
+          "g568",
+          1
+        ]
+      ],
+      "reduced_length": 6
+    }
+  },
+  "marking_status": {
+    "knot_strand_cusp": "CERTIFIED",
+    "identification_with_named_wirtinger_meridian": "NOT_CERTIFIED",
+    "component_index_m1_m2_m3": "NOT_CERTIFIED",
+    "reason": "The geometric knot-strand cusp cycles are transported into the common semisimplicial pi1 basis, but no marked ambient path from this cusp to the diagrammatic Wirtinger basepoint/arcs has been certified."
+  },
+  "workflow_run": "https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49469344421"
+}

@@ -1,4 +1,7 @@
 name: Borromean Stage 411 Axis Longitude Peripheral Marking
+concurrency:
+  group: borromean-stage411-${{ github.ref }}
+  cancel-in-progress: false
 on:
   push:
     branches: [main]
@@ -26,9 +29,9 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git pull --rebase origin main
           git add certificados/borromean_stage411_axis_longitude_peripheral_marking.json
           if ! git diff --cached --quiet; then
             git commit -m "Add Stage 411 axis longitude peripheral marking certificate"
-            git pull --rebase origin main
             git push
           fi

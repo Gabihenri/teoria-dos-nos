@@ -108,8 +108,13 @@ def main():
   diffs[a]=[logs[a][5][i]-iv[5][i] for i in range(48)]
  # Degree-five first-order conjugation directions:
  # [X_i,Q4_j] for all three W relators, and [H2,L3_k] for two independent L3 initials.
- q4=[{B4[i]:logs[name][4][i] for i in range(18) if logs[name][4][i]} for name in ("R1","R2","R3")]
- l3=[{B3[i]:logs[name][3][i] for i in range(8) if logs[name][3][i]} for name in ("R1","R2")]
+ def lift(v,n):
+  p={}
+  for coefficient,poly in zip(v,bases[n]):
+   for monomial,value in poly.items():add(p,monomial,coefficient*value)
+  return p
+ q4=[lift(logs[name][4],4) for name in ("R1","R2","R3")]
+ l3=[lift(logs[name][3],3) for name in ("R1","R2")]
  cols=[];labels=[]
  for j,Q4 in enumerate(q4,1):
   for i in range(3):
@@ -126,4 +131,3 @@ def main():
  print(json.dumps(result,indent=2,sort_keys=True))
 if __name__=="__main__":main()
 
-# Stage 388 workflow trigger: execute the exact degree-five verifier on this revision.

@@ -674,3 +674,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa 353 — Tentativa explícita de levantamento do cociclo de A5 — 15/12/2026](etapa-353-tentativa-levantamento-cociclo-A5-2026-12-15.md) — teste de preimagens em K e da norma torcida.
 
 - [Etapa 354 — Busca ampliada de Van Kampen para a norma do levantamento de A5 — 15/12/2026](etapa-354-busca-ampliada-van-kampen-norma-A5-2026-12-15.md) — ampliação do raio de conjugadores e busca até três fatores.
+
+- [Etapa 355 — Busca de Van Kampen com raio de conjugação 3 — 15/12/2026](etapa-355-busca-van-kampen-raio-3-2026-12-15.md) — busca exaustiva até dois fatores.

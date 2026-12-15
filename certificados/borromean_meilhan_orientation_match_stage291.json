@@ -1,7 +1,7 @@
 {
   "stage": 291,
   "date": "2026-12-15",
-  "status": "conditional_orientation_match_audited",
+  "status": "superseded_by_stage294_local_3d_meridian_derivation",
   "source": {
     "author": "Jean-Baptiste Meilhan",
     "title": "Linking number and Milnor invariants",
@@ -27,21 +27,24 @@
     "not_writhe": true
   },
   "rotation_comparison": {
-    "convention": "bit 1 denotes local order (U_in,O_out,U_out,O_in); bit 0 denotes its reverse",
-    "calibration": "conjugation_epsilon +1 -> local rotation bit 1",
-    "selected_mask": 7,
-    "mirror_mask": 56,
-    "result": "The exponent pattern (+,+,+,-,-,-) matches mask 7 under the declared calibration; mask 56 is the global mirror under the opposite calibration."
+    "convention": "bit 1=(U_in,O_out,U_out,O_in); bit 0 is reverse",
+    "previous_calibration": "epsilon +1 -> bit 1",
+    "previous_selected_mask": 7,
+    "corrected_calibration": "epsilon -1 -> bit 1, derived from positive meridians and common upper-collar access paths",
+    "corrected_selected_mask": 56,
+    "mirror_mask": 7,
+    "result": "Stage 294 derives the local relation epsilon=-p*sign(det(t_O,t_U)); for the viewer-oriented projection plane and Meilhan exponent vector (+,+,+,-,-,-), the rotation mask is 56. Stage 291's mask 7 selection is superseded."
   },
   "conclusion": {
-    "established": "A convention-dependent algebraic matching selects one member of the mirror pair, namely mask 7 under the stated calibration.",
-    "not_established": "This is not an independent extraction of all six oriented tangent determinants from the rasterized diagram, and does not certify crossing writhe signs. The opposite global convention exchanges masks 7 and 56.",
-    "implication": "The source's positive-meridian convention is explicit, but a fully geometric calibration from the oriented projection plane to the local rotation bit still needs a local tangent/handedness derivation."
+    "established": "Stage 294 derives the convention-dependent local relation and selects mask 56 under the viewer-side projection orientation and positive meridian convention.",
+    "superseded": "The provisional epsilon +1 -> bit 1 calibration and mask 7 selection from this Stage 291 certificate are incorrect under the explicitly derived Stage 294 meridian convention.",
+    "not_established": "No writhe signs, no marked ambient isotopy to the semisimplicial triangulation, and no cusp-to-m_i identification."
   },
   "erratum": {
     "prior_certificate": "certificados/borromean_meilhan_crossing_incidence.json",
     "correction": "The old field 'sign' was renamed 'conjugation_epsilon'; it never represented writhe."
   },
   "verifier": "scripts/borromean_meilhan_orientation_match.py",
-  "workflow_run": "pending"
+  "workflow_run": "pending",
+  "superseded_by": "certificados/borromean_local_3d_wirtinger_stage294.json"
 }

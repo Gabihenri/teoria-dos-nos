@@ -241,3 +241,6 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 
 
 - [Etapa 166 — Fechamento denominador e seleção de P_v no chart padrão](diario_de_pesquisa/etapa-166-fechamento-denominador-e-candidato-Pv-para-S52-2026-12-14.md) — no chart de Purcell, o tangle 2/5 fecha por P_v e dá o figure-eight; a correspondência marcada com MSY permanece em aberto.
+
+
+- [Etapa 167 — Auditoria do mapa de fronteira entre Purcell e MSY](diario_de_pesquisa/etapa-167-auditoria-mapa-fronteira-purcell-msy-2026-12-14.md) — lacuna isolada na mudança de coordenadas marcada da esfera de quatro punctures e na conjugação da involução.

@@ -106,9 +106,7 @@ jobs:
           python scripts/borromean_stage340_explicit_normal_closure_sigma.py
           python scripts/borromean_stage341_cohomology_obstruction_reduction.py
           python scripts/borromean_stage342_reidemeister_schreier_kernel_presentation.py
-          python scripts/borromean_stage341_cohomology_obstruction_reduction.py
           python scripts/borromean_stage342_reidemeister_schreier_kernel.py
-          python scripts/borromean_stage343_bounded_kernel_cocycle_search.py
           python scripts/borromean_stage343_bounded_kernel_cocycle_search.py
           python scripts/borromean_stage344_bounded_van_kampen_norms.py
           python scripts/borromean_stage345_bounded_twisted_coboundary_comparison.py
@@ -124,8 +122,11 @@ jobs:
           else
             git commit -m "Atualiza certificados matemáticos das etapas recentes"
             git stash push --include-untracked -m "CI generated files outside certificate outputs"
-            git pull --rebase --strategy-option=ours origin main
-            git push
+            for attempt in 1 2 3; do
+              git pull --rebase --strategy-option=ours origin main
+              if git push; then break; fi
+              if [ "$attempt" -eq 3 ]; then exit 1; fi
+            done
           fi
       - name: Preserve Stage 317 integral filling certificate
         if: always()
@@ -152,5 +153,9 @@ jobs:
             certificados/borromean_stage340_explicit_normal_closure_sigma.json
             certificados/borromean_stage341_cohomology_obstruction_reduction.json
             certificados/borromean_stage342_reidemeister_schreier_kernel_presentation.json
+            certificados/borromean_stage342_reidemeister_schreier_kernel.json
+            certificados/borromean_stage343_bounded_kernel_cocycle_search.json
+            certificados/borromean_stage344_bounded_van_kampen_norms.json
+            certificados/borromean_stage345_bounded_twisted_coboundary_comparison.json
           if-no-files-found: warn
           retention-days: 30

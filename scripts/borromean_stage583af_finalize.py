@@ -36,7 +36,7 @@ pat=re.compile(r"TARGET (\d+) pattern=(\d+) candidate=(\d+) missing_relator=(\d+
 results=[]
 for line in [x for x in lines if x.startswith("TARGET ")]:
  m=pat.fullmatch(line);assert m,line
- order,k,idx,missing,yes,checks,sec=map(int,m.groups()[:6]);sec=float(m.group(7));tail=m.group(8).split()
+ order,k,idx,missing,yes,checks=map(int,m.groups()[:6]);sec=float(m.group(7));tail=m.group(8).split()
  assert order==len(results)<3
  src=rows[order];assert (k,idx,missing)==(src["pattern_index"],src["candidate_index_in_stage582"],src["missing_relator_index"])
  found=bool(yes);assert checks<=d2*cs and sec>0

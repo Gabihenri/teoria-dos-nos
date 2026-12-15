@@ -146,6 +146,7 @@ def main():
             f"bits={r['final_max_coefficient_bits']} merges={r['total_state_merges']} "
             f"cancellations={r['total_exact_term_cancellations']}"
         )
+    print("PROFILE_JSON:" + json.dumps(results, separators=(",", ":"), ensure_ascii=False))
     print("Stage 468: PASS")
 
 

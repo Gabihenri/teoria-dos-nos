@@ -1,0 +1,6 @@
+{
+  "stage": 470,
+  "status": "pending_workflow_execution",
+  "seed": 20261216,
+  "verifier": "scripts/borromean_stage470_adversarial_laurent_search.py"
+}

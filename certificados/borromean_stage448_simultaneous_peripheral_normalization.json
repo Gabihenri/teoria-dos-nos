@@ -1,5 +1,266 @@
 {
+  "based_longitude": [
+    [
+      "m3",
+      1
+    ],
+    [
+      "m1",
+      -1
+    ],
+    [
+      "m3",
+      -1
+    ],
+    [
+      "m1",
+      1
+    ],
+    [
+      "m2",
+      -1
+    ],
+    [
+      "m3",
+      1
+    ],
+    [
+      "m1",
+      -1
+    ],
+    [
+      "m3",
+      -1
+    ],
+    [
+      "m1",
+      1
+    ],
+    [
+      "m2",
+      1
+    ],
+    [
+      "m1",
+      -1
+    ],
+    [
+      "m3",
+      1
+    ],
+    [
+      "m1",
+      1
+    ],
+    [
+      "m3",
+      -1
+    ]
+  ],
+  "based_meridian_lift": [
+    [
+      "m2",
+      1
+    ],
+    [
+      "m1",
+      -1
+    ],
+    [
+      "m3",
+      1
+    ],
+    [
+      "m1",
+      1
+    ],
+    [
+      "m3",
+      -1
+    ]
+  ],
+  "boundary_component": 1,
+  "checks": {
+    "based_longitude_is_q_lambda2_inverse_q_inverse_in_free_group": true,
+    "based_meridian_is_m2_lambda2_in_free_group": true,
+    "based_pair_commutator_is_one_conjugate_of_R2_inverse": true,
+    "longitude_matches_conjugate_of_inverse_preferred_longitude": true,
+    "longitude_shear_correction_verified_in_free_group": true,
+    "normalized_meridian_matches_conjugate_of_m2_modulo_R2": true,
+    "q_is_inverse_of_based_meridian_in_free_group": true,
+    "r2_reconstructed_exactly": true,
+    "simultaneous_pair_conjugacy_verified": true
+  },
+  "fixed_global_marking": "component_markings['1']",
+  "interpretation": "For boundary torus 1 (homologically matched to Wirtinger component 2), the Bezout meridian lift is sheared by +lambda_2. The based longitude is a conjugate of lambda_2^{-1}. Multiplying the based meridian lift by the based longitude removes this shear. The resulting based pair is simultaneously conjugate, in the Wirtinger group, to (m2, lambda_2^{-1}); the only non-free equality needed is certified by the single defining relator R2.",
+  "limitations": [
+    "This simultaneous based-pair normalization is completed only for boundary component 1.",
+    "The result is an algebraic peripheral identification in the presented group; it does not construct an ambient isotopy or a homeomorphism from the triangulated exterior to the diagrammatic exterior.",
+    "Boundary components 2 and 3 still require corresponding simultaneous pair normalizations and explicit conjugacy/normal-closure certificates."
+  ],
+  "matched_wirtinger_component": 2,
+  "normal_closure_certificate": {
+    "based_commutator_identity": "[mu_based,lambda_based] = (lambda_2^-1*m2^-1) * R2^-1 * (lambda_2^-1*m2^-1)^-1",
+    "based_commutator_witness_conjugator": "lambda_2^-1 * m2^-1",
+    "conjugator_meridian_defect": "q * m2 * q^-1 * m2^-1 = R2",
+    "defining_relator": "R2",
+    "exact_identity": "R2 = lambda_2^-1 * m2 * lambda_2 * m2^-1",
+    "normalized_meridian_identity": "mu_based * lambda_based = R2 * m2",
+    "number_of_defining_relator_cells": 1
+  },
+  "normalization": {
+    "based_longitude_equals_q_lambda2_inverse_q_inverse": true,
+    "both_pair_entries_simultaneously_conjugated_by_q": true,
+    "formula": "mu_normalized = mu_based * lambda_based",
+    "normalized_longitude_word": [
+      [
+        "m3",
+        1
+      ],
+      [
+        "m1",
+        -1
+      ],
+      [
+        "m3",
+        -1
+      ],
+      [
+        "m1",
+        1
+      ],
+      [
+        "m2",
+        -1
+      ],
+      [
+        "m3",
+        1
+      ],
+      [
+        "m1",
+        -1
+      ],
+      [
+        "m3",
+        -1
+      ],
+      [
+        "m1",
+        1
+      ],
+      [
+        "m2",
+        1
+      ],
+      [
+        "m1",
+        -1
+      ],
+      [
+        "m3",
+        1
+      ],
+      [
+        "m1",
+        1
+      ],
+      [
+        "m3",
+        -1
+      ]
+    ],
+    "normalized_meridian_equals_q_m2_q_inverse": true,
+    "normalized_meridian_word": [
+      [
+        "m3",
+        1
+      ],
+      [
+        "m1",
+        -1
+      ],
+      [
+        "m3",
+        -1
+      ],
+      [
+        "m1",
+        1
+      ],
+      [
+        "m2",
+        1
+      ],
+      [
+        "m1",
+        -1
+      ],
+      [
+        "m3",
+        1
+      ],
+      [
+        "m1",
+        1
+      ],
+      [
+        "m3",
+        -1
+      ]
+    ],
+    "reason": "lambda_based is conjugate to lambda_2^{-1}; multiplying by it removes the +lambda_2 shear in mu_based = m2 * lambda_2."
+  },
+  "preferred_longitude_target": [
+    [
+      "m1",
+      -1
+    ],
+    [
+      "m3",
+      1
+    ],
+    [
+      "m1",
+      1
+    ],
+    [
+      "m3",
+      -1
+    ]
+  ],
+  "simultaneous_conjugator_q": [
+    [
+      "m3",
+      1
+    ],
+    [
+      "m1",
+      -1
+    ],
+    [
+      "m3",
+      -1
+    ],
+    [
+      "m1",
+      1
+    ],
+    [
+      "m2",
+      -1
+    ]
+  ],
+  "source_certificates": {
+    "stage329": "certificados/borromean_stage329_explicit_wirtinger_isomorphism.json",
+    "stage443": "certificados/borromean_stage443_peripheral_commutator_identities.json",
+    "stage445": "certificados/borromean_stage445_common_marking_peripheral_audit.json",
+    "stage447": "certificados/borromean_stage447_homological_meridian_shear_audit.json"
+  },
   "stage": 448,
-  "status": "execution_pending",
-  "verifier": "scripts/borromean_stage448_simultaneous_peripheral_normalization.py"
+  "status": "verified_simultaneous_peripheral_pair_normalization_boundary_1",
+  "verifier": "scripts/borromean_stage448_simultaneous_peripheral_normalization.py",
+  "workflow_run": 49535798532,
+  "job_id": 152511632748,
+  "workflow_url": "https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49535798532"
 }

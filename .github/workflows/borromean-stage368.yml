@@ -1,0 +1,46 @@
+name: Borromean Stage 368 signed Gauss code
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage368_signed_gauss_code.py"
+      - "certificados/borromean_meilhan_gauss_words.json"
+      - "certificados/borromean_local_3d_wirtinger_stage294.json"
+      - "certificados/borromean_meilhan_rotation_system.json"
+      - ".github/workflows/borromean-stage368.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: borromean-stage368-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  verify-stage368:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Derive and verify signed Gauss code
+        run: python scripts/borromean_stage368_signed_gauss_code.py
+      - name: Commit certificate
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add certificados/borromean_stage368_signed_gauss_code.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Add verified Stage 368 signed Gauss certificate"
+            git pull --rebase origin main
+            git push
+          fi
+      - name: Preserve certificate artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: borromean-stage368-certificate
+          path: certificados/borromean_stage368_signed_gauss_code.json
+          if-no-files-found: error

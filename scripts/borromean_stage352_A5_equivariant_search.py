@@ -55,6 +55,31 @@ def subgroup(generators):
     return seen
 
 
+def twisted_cohomology(tau, A5):
+    """Enumerate H^1(C3,A5) for alpha=Ad_tau by twisted cocycles/orbits."""
+    tau_inv = inv(tau)
+    tau2 = mul(tau, tau)
+    def alpha(x):
+        return mul(mul(tau, x), tau_inv)
+    def alpha2(x):
+        return mul(mul(tau2, x), inv(tau2))
+    cocycles = []
+    for g in A5:
+        norm = mul(mul(g, alpha(g)), alpha2(g))
+        if norm == ID:
+            cocycles.append(g)
+    unseen = set(cocycles)
+    orbit_sizes = []
+    while unseen:
+        representative = next(iter(unseen))
+        orbit = {mul(mul(inv(h), representative), alpha(h)) for h in A5}
+        assert orbit <= set(cocycles)
+        orbit_sizes.append(len(orbit))
+        unseen -= orbit
+    orbit_sizes.sort()
+    return len(cocycles), orbit_sizes
+
+
 def main():
     ambient = json.loads(AMBIENT.read_text(encoding="utf-8"))
     kernel = json.loads(KERNEL.read_text(encoding="utf-8"))
@@ -71,6 +96,14 @@ def main():
     order3 = [t for t in A5 if t != ID and mul(mul(t, t), t) == ID]
     assert len(A5) == 60 and len(order3) == 20
 
+    h1_checks = {}
+    for tau in order3:
+        cocycle_count, orbit_sizes = twisted_cohomology(tau, A5)
+        assert cocycle_count == 21 and orbit_sizes == [1, 20]
+        h1_checks["cocycle_count"] = cocycle_count
+        h1_checks["twisted_conjugacy_orbit_sizes"] = orbit_sizes
+        h1_checks["H1_class_count"] = len(orbit_sizes)
+        h1_checks["nontrivial_class_representative"] = list(inv(tau))
     relator_assignments = 0
     candidates = 0
     K_image_distribution = {}
@@ -99,6 +132,14 @@ def main():
                     "K_image_order": len(H)
                 })
 
+    assert relator_assignments == 15060
+    assert candidates == 420
+    assert K_image_distribution == {
+        "order_1_nonabelian_false": 140,
+        "order_3_nonabelian_false": 40,
+        "order_60_nonabelian_true": 240
+    }
+    assert len(nonabelian_examples) == 240
     payload = {
         "stage": 352,
         "status": ("nonabelian_K_images_found_in_A5_search"
@@ -113,6 +154,14 @@ def main():
             "equivariance_condition": "rho(sigma(x)) = tau rho(x) tau^-1 for each ambient generator x"
         },
         "K_image_distribution": K_image_distribution,
+        "quotient_nonabelian_cohomology": {
+            "target": "A5",
+            "action": "conjugation by tau, tau of order 3",
+            "computed_for_all_20_tau": h1_checks,
+            "result": "H1(C3,A5) has exactly two twisted-conjugacy classes",
+            "nontrivial_cocycle": "g=tau^-1; then g*alpha(g)*alpha^2(g)=1",
+            "nontriviality_reason": "For a coboundary g=h^-1*alpha(h), g*tau=h^-1*tau*h has order 3; for g=tau^-1, g*tau=1, so it cannot be a coboundary."
+        },
         "nonabelian_examples": nonabelian_examples,
         "checks": {
             "all_A5_elements_enumerated": len(A5) == 60,
@@ -121,11 +170,15 @@ def main():
             "equivariance_checked_on_generating_set": True,
             "all_nine_Schreier_generators_used": len(schreier) == 9,
             "subgroup_closure_exact": True,
-            "commutativity_test_exhaustive_inside_each_image": True
+            "commutativity_test_exhaustive_inside_each_image": True,
+            "twisted_cocycle_and_orbit_enumeration_exact": True,
+            "all_20_order_three_actions_have_two_H1_classes": True
         },
         "interpretation": [
             "The search is exhaustive for homomorphisms G -> A5 and inner actions induced by conjugation by an order-three element.",
             "Every reported K-image is computed from the nine Schreier generators, not inferred from the ambient image.",
+            "The quotient A5 has a nontrivial H1 class for each order-three inner action.",
+            "This quotient class is not automatically known to lift to a cocycle in K.",
             "If no nonabelian image occurs, this is only a negative result for this target and this action type.",
             "It does not prove H1(C3,K)=1 or determine singular link components."
         ],

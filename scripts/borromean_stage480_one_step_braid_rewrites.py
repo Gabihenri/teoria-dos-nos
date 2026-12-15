@@ -79,8 +79,9 @@ def profile_best(strands, base, conjugator, base_polynomial, cyclic_cache):
         })
         for rotated in unique_rotations:
             polynomial, layers = run_profile(strands, rotated)
-            if rotated == canonical:
-                assert sp.expand(sparse_to_sympy(polynomial) - sparse_to_sympy(base_polynomial)) == 0
+            # Every conjugate and every cyclic cut must preserve the exact
+            # closure polynomial, not merely the canonical representative.
+            assert sp.expand(sparse_to_sympy(polynomial) - sparse_to_sympy(base_polynomial)) == 0
             profile_by_rotation[rotated] = list(objective(layers))
             evaluations += 1
         cyclic_cache[key] = profile_by_rotation

@@ -276,3 +276,45 @@ Antes de substituir no pipeline oficial, a mudança deve passar por teste difere
 Não alterei o script enquanto as duas execuções primárias estão ativas; isso evita introduzir uma terceira variante no meio da medição e disparar execuções concorrentes. Não iniciei novos shards.
 
 A próxima revisão deve aplicar a otimização em commit isolado, com teste diferencial e medição de tempo/memória, depois que as execuções atuais terminarem ou forem formalmente encerradas. A conclusão matemática continua limitada aos shards auditados.
+
+
+## 16. Justificativa algébrica da comparação esparsa direta
+
+A substituição proposta não é uma heurística numérica. Ela decorre da unicidade da representação de um polinômio de Laurent.
+
+Seja P(A) = sum_k c_k A^k, com suporte finito e coeficientes inteiros. O anel Z[A,A^{-1}] é, como módulo sobre Z, livre com base formada pelas potências A^k, para k inteiro. Portanto:
+
+P = Q se, e somente se, o coeficiente de A^k em P coincide com o coeficiente de A^k em Q para todo k inteiro.
+
+Na representação esparsa normalizada, isso equivale exatamente a comparar os mapas `dict[int, int]` por igualdade.
+
+### Hipóteses computacionais verificadas no código
+
+- As chaves são expoentes inteiros.
+- Os valores são coeficientes inteiros exatos, não números de ponto flutuante.
+- `add` elimina entradas cujo coeficiente se torna zero.
+- `mul` elimina coeficientes finais nulos.
+- `scale_shift` preserva apenas coeficientes não nulos.
+- `run_profile` agrega usando essas operações e descarta estados com polinômio vazio.
+
+Assim, os polinômios devolvidos por `run_profile` estão em forma esparsa normalizada. A igualdade de dicionários é, portanto, equivalente à igualdade após expansão simbólica. Não se perde informação algébrica.
+
+### Escopo da otimização
+
+A troca reduz apenas o custo da **verificação de preservação do fecho**. Ela não altera:
+- as transições da DP;
+- a ordem de suavizações;
+- a contagem de componentes fechadas;
+- os coeficientes ou expoentes produzidos;
+- o perfil objetivo.
+
+Ainda falta medir o ganho de execução em ambiente CI e executar a bateria diferencial antes de modificar o caminho primário. A prova algébrica justifica a equivalência da operação; não substitui o teste de implementação nem demonstra por si só que o gargalo observado explica todo o atraso.
+
+### Estado operacional rechecado
+
+Na última consulta:
+- Stage488 shard1 primário (#49583019066): ainda `in_progress`, etapa de cálculo ativa, sem artefato; `updated_at` permanecia em 15:58:43Z.
+- Reexecução duplicada (#49583096362): `pending`, sem job iniciado.
+- Stage486 shard0 corrigido (#49585695186): ainda `in_progress`, etapa de cálculo ativa, sem artefato; `updated_at` permanecia em 16:10:38Z.
+
+Esses metadados não demonstram que os processos estejam travados nem que tenham falhado. Não foi iniciado outro shard nem alterado o código do cálculo em execução. A branch `main` continua fora do escopo.

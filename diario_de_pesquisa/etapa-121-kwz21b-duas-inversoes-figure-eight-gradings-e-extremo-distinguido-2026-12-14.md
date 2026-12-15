@@ -82,4 +82,4 @@ Não é válido escolher uma das inversões pelo fato de ambas terem \(k=0\), ne
 
 - A. Kotelskiy, L. Watson, C. Zibrowius, *Khovanov homology and strong inversions*, The Open Book Series 5 (2022), 223–242, especialmente §1, §2, Table 1 e §4. DOI: 10.2140/obs.2022.5.223. arXiv:2104.13592v1.
 - A. Kotelskiy, L. Watson, C. Zibrowius, *Thin links and Conway spheres*, §7.6 e §7.8.
-- K. Sakuma, *On the polynomials of periodic knots*, Osaka J. Math. 23 (1986), fonte da numeração das inversões citada por KWZ21b.
+- M. Sakuma, *On strongly invertible knots*, in *Algebraic and Topological Theories* (Kinosaki, 1984), 176–196, Kinokuniya, 1986. Referência [Sak86] citada por KWZ21b.

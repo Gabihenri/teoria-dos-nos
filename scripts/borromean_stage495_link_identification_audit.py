@@ -107,3 +107,5 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+
+# CI rerun marker: verifier remains read-only and regenerates the committed certificate.

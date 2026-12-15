@@ -1,0 +1,50 @@
+{
+  "stage": 306,
+  "date": "2026-12-15",
+  "status": "barycentric_flag_action_and_r_inverse_conjugacy_verified",
+  "barycentric_subdivision": {
+    "vertices": 72,
+    "edges": 216,
+    "triangles": 144,
+    "flags": 144,
+    "euler_characteristic": 0,
+    "construction": "A flag is (original vertex, incident edge, incident triangle), with strictly increasing dimensions; each of the 24 original triangles contributes six flags."
+  },
+  "group": {
+    "type": "D8",
+    "order": 8,
+    "r_index": 6,
+    "s_index": 2,
+    "r_inverse_index": 7,
+    "relation": "s r s = r^{-1}"
+  },
+  "r_and_inverse": {
+    "r_flag_cycle_lengths": {
+      "4": 36
+    },
+    "r_inverse_flag_cycle_lengths": {
+      "4": 36
+    },
+    "conjugating_reflection_index": 2,
+    "conjugacy_verified_on_all_144_flags": true,
+    "permutation_equality_srs_equals_r_inverse": true
+  },
+  "interpretation": {
+    "r_and_r_inverse_conjugate_in_D8": true,
+    "no_conjugacy_invariant_of_unmarked_D8_action_can_distinguish_them": true,
+    "additional_marking_must_not_be_preserved_by_conjugator": true
+  },
+  "verification": {
+    "all_flag_maps_bijections": true,
+    "r_times_r_inverse_identity": true,
+    "r_inverse_times_r_identity": true,
+    "barycentric_cell_counts_verified": true
+  },
+  "limits": [
+    "This is the induced combinatorial action on the barycentric subdivision of the strand-cusp triangulation.",
+    "The conjugacy is internal to the eight-element simplicial automorphism group.",
+    "No hyperbolic-isometry realization, marked ambient isotopy, or identification with Meilhan meridians is asserted."
+  ],
+  "verifier": "scripts/borromean_semisimplicial_barycentric_flags.py",
+  "workflow_run": "https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49475800452"
+}

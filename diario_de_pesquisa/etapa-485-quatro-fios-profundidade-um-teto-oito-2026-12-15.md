@@ -60,3 +60,22 @@ Todos os 20 certificados têm os cinco controles internos verdadeiros, hashes de
 **Observação sobre o teto:** como as raízes têm comprimento máximo quatro e uma inserção de par inverso aumenta o comprimento em dois, todas as inserções de um passo chegam no máximo a comprimento seis. Portanto, o teto oito não poda nenhuma inserção nesta etapa de profundidade um; isso é confirmado pela contagem zero de podas. A busca de um passo inclui integralmente as operações locais especificadas, mas não fecha equivalências por sequências de dois ou mais passos.
 
 A auditoria permanece parcial: 20/64 shards. Não inferir ainda resultado agregado dos 469 representantes nem otimalidade global.
+
+
+## Segunda auditoria parcial — 40 dos 64 shards
+
+A execução avançou para 40/64 shards concluídos. Foram baixados e auditados todos os 40 certificados disponíveis neste ponto. A enumeração independente dos representantes de quatro fios reproduziu os hashes de todos os shards, e a geração independente das vizinhanças de um passo reproduziu as contagens de extremos e transições.
+
+| Quantidade agregada nos 40 shards | Resultado |
+|---|---:|
+| Representantes processados | 293 |
+| Extremos não triviais somados por raiz | 7.152 |
+| Transições dirigidas | 7.152 |
+| Inserções podadas pelo teto | 0 |
+| Cortes cíclicos perfilados | 195.838 |
+| Avaliações DP exatas | 202.644 |
+| Melhorias estritas | 0 |
+
+Os 40 certificados passaram em todos os controles; 40/40 hashes de representantes foram reproduzidos independentemente. Todos reportam o mesmo perfil canônico e de vizinhança limitada: (66, 7, 5, 14).
+
+O teto oito continua não vinculante para a vizinhança de um passo: raízes de comprimento até quatro podem receber inserções de comprimento dois, chegando no máximo a seis. O resultado parcial não cobre os 176 representantes ainda não processados e não constitui prova de otimalidade global.

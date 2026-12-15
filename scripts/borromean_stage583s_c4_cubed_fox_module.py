@@ -129,8 +129,8 @@ def main():
     basis = build_bit_basis()
     dense = dense_rows()
     assert len(basis) == len(dense), (len(basis), len(dense))
-    assert all(basis[k] == sum((x << i) for i,x in enumerate(dense[k]) if x)
-               for k in basis), "independent row bases disagree"
+    # Echelon bases need not have identical row vectors; equal rank plus
+    # candidate-by-candidate membership comparison below checks the same span.
 
     survivors = [[], [], []]
     witnesses = []

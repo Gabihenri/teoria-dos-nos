@@ -32,3 +32,15 @@ Somamos essas avaliações com os coeficientes do ciclo fundamental orientado St
 A forma obtida usa a orientação interna determinística escolhida na Etapa 435 e a convenção Alexander–Whitney/Poincaré dualidade declarada no certificado. Não é ainda a orientação ambiente do núcleo nem a orientação independente do diagrama do enlace. O sinal pode inverter ao trocar a orientação da superfície. O cálculo também não identifica palavras periféricas não abelianas baseadas.
 
 **Status:** aguardando execução do verificador.
+
+
+## Execução verificada
+
+- GitHub Actions run [49530700704](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49530700704), job `verify-stage436`: **success**.
+- Em todos os componentes, os cociclos duais normalizados foram integrais e fechados; a antissimetria do produto cup foi confirmada; o valor absoluto da avaliação cruzada foi 1.
+- Matrizes na ordem (meridiano, núcleo longitudinal), com a orientação interna Stage 435:
+  - Componente 1 ↔ (m_2): (egin{pmatrix}0&-1\\1&0\end{pmatrix}).
+  - Componente 2 ↔ (m_1): (egin{pmatrix}0&1\\-1&0\end{pmatrix}).
+  - Componente 3 ↔ (m_3): (egin{pmatrix}0&-1\\1&0\end{pmatrix}).
+
+**Conclusão verificada:** os três emparelhamentos são alternados e unimodulares, como esperado para bases integrais de toros. Os sinais acima são relativos à orientação combinatória escolhida na Etapa 435 e à convenção Alexander–Whitney declarada. Ainda não representam uma orientação ambiente normalizada nem determinam a palavra periférica não abeliana.

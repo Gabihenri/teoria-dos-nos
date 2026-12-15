@@ -24,9 +24,18 @@ def main():
     stage330 = json.loads(STAGE330.read_text(encoding="utf-8"))
     stage327 = json.loads(STAGE327.read_text(encoding="utf-8"))
 
-    assert ideal["status"] == "three_ideal_cusp_classes_audited"
-    assert ideal["ideal_cusp_count"] == 3
-    assert ideal["mu_lambda_cusp_is_24_triangle_knot_strand_class"]
+    assert ideal["status"] in {
+        "three_ideal_cusp_classes_audited",
+        "three_ideal_cusps_separated_and_audited"
+    }
+    cusp_count = ideal.get("ideal_cusp_count", len(ideal.get("cusps", [])))
+    assert cusp_count == 3
+    same_peripheral_cusp = ideal.get(
+        "mu_lambda_cusp_is_24_triangle_knot_strand_class",
+        ideal.get("mu_lambda_same_cusp", False)
+        and ideal.get("selected_peripheral_cusp_type") == "knot_strand"
+    )
+    assert same_peripheral_cusp
     assert ideal["wirtinger_component_index"] == "NOT_CERTIFIED"
     assert stage329["status"] == "explicit_nielsen_isomorphism_to_wirtinger_presentation_certified"
     assert stage330["status"] == "three_cyclic_algebraic_peripheral_markings_certified"

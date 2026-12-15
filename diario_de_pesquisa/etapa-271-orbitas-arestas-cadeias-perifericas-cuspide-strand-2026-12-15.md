@@ -145,3 +145,7 @@ Construir uma comparação de cadeias que não dependa de atribuir prematurament
 - Etapas 259, 261, 268, 269 e 270 deste diário.
 
 **Classificação:** reconstrução combinatória e cálculo exato de cadeias periféricas. Não é um resultado novo sobre o enlace; não há alegação de prioridade.
+
+## 11. Reprodutibilidade computacional
+
+O script `scripts/borromean_strand_cusp_edge_orbits.py` foi adicionado para reconstruir as 72 ocorrências, calcular as 36 órbitas, atribuir os IDs e conferir os ciclos e suas fronteiras. Uma execução independente da mesma reconstrução em Python produziu `72 side occurrences -> 36 edge orbits`, `mu_s = e20 - e05` e `lambda_s = e03 + e14 - e12 - e06`, com ambas as fronteiras nulas. O script foi registrado no repositório; não há execução de CI reportada para este commit.

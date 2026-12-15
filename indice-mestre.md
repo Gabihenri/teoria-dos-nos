@@ -770,3 +770,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 - [Etapa 429 — auditoria de posto e núcleo dos mapas de inclusão](diario_de_pesquisa/etapa-429-auditoria-posto-nucleo-inclusao-2026-12-15.md) — recalcula os postos das nove matrizes da Etapa 428 por eliminação modular exata; todas têm posto 1, com núcleo e imagem unidimensionais. Auditoria finita; execução pendente, sem CI aprovada ainda.
 
 - [Etapa 430 — homologia integral do núcleo por forma de Smith](diario_de_pesquisa/etapa-430-homologia-integral-nucleo-forma-smith-2026-12-15.md) — forma de Smith integral da matriz 673×1248: posto 670, todos os fatores invariantes não nulos iguais a 1; certificado (H_1(M;\mathbb Z)\cong\mathbb Z^3). CI aprovada (49527573312). Os mapas integrais dos toros periféricos permanecem em aberto.
+
+- [Etapa 431 — aplicações integrais da fronteira em H1 do núcleo](diario_de_pesquisa/etapa-431-aplicacoes-integrais-fronteira-h1-nucleo-2026-12-15.md) — verificador publicado para representar as inclusões dos três componentes da fronteira em nível de apresentações integrais; execução pendente, sem matrizes integrais afirmadas.

@@ -1,3 +1,4 @@
+- [Etapa 548 — isomorfismos abstratos e equivalência de extensões](diario_de_pesquisa/etapa-548-isomorfismos-e-equivalencia-extensoes-2026-12-15.md) — obstrução necessária por órbitas de sinal; CI pendente.
 - [Etapa 547 — órbitas aritméticas das cirurgias primitivas](diario_de_pesquisa/etapa-547-orbitas-aritmeticas-cirurgias-primitivas-2026-12-15.md) — critério exato de sinais primitivos e órbitas conjuntas; CI aprovada.
 - [Etapa 546 — coordenadas uniformes da torção](diario_de_pesquisa/etapa-546-coordenadas-uniformes-torcao-2026-12-15.md) — cokernel \\(\\mathbb Z\\oplus C_{\\gcd(6,\\Delta)}\\), torsão cirúrgica constante e órbitas conjuntas por sinal; CI aprovada.
 - [Etapa 545 — torção em coordenadas de Smith: caso Δ=9](diario_de_pesquisa/etapa-545-torcao-coordenadas-smith-delta9-2026-12-15.md) — cokernel \\(\\mathbb Z\\oplus C_3\\), classes primitivas com mesmo \\((\\Delta,|p|)\\) e órbitas torsionais distintas; CI aprovada.

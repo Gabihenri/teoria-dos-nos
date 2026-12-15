@@ -1,0 +1,35 @@
+name: Borromean Stage 412 Signed Cyclic Action H1
+concurrency:
+  group: borromean-stage412-${{ github.ref }}
+  cancel-in-progress: false
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage412_signed_cyclic_action_h1.py"
+      - "certificados/borromean_stage373_braid_axis_peripheral_group.json"
+      - "certificados/borromean_stage397_marked_action_peripheral_comparison.json"
+      - "certificados/borromean_stage411_axis_longitude_peripheral_marking.json"
+      - ".github/workflows/borromean-stage412.yml"
+permissions:
+  contents: write
+jobs:
+  verify-stage412:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify signed H1 action and longitude correction
+        run: python scripts/borromean_stage412_signed_cyclic_action_h1.py
+      - name: Publish certificate
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git pull --rebase origin main
+          git add certificados/borromean_stage412_signed_cyclic_action_h1.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Add Stage 412 signed cyclic action H1 certificate"
+            git push
+          fi

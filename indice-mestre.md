@@ -548,3 +548,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 - [Etapa 302 — Equivariância do complexo de cadeias completo](diario_de_pesquisa/etapa-302-equivariancia-complexo-cadeias-2026-12-15.md) — verifica ∂₁F₁=F₀∂₁ e ∂₂F₂=F₁∂₂ em todos os oito automorfismos, nas 36 arestas e 24 faces.
 
 - [Etapa 303 — Matrizes integrais, relações de D8 e homologia](diario_de_pesquisa/etapa-303-matrizes-integrais-homologia-2026-12-15.md) — matrizes esparsas explícitas de r,s em C0,C1,C2; relações matriciais; SNF e H0=Z, H1=Z², H2=Z.
+
+- [Etapa 304 — Ação de D8 na homologia integral](diario_de_pesquisa/etapa-304-acao-d8-homologia-integral-2026-12-15.md) — deriva a representação em H0, H1 e H2; imagem em H1 isomorfa a C2, núcleo C4.

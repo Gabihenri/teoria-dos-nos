@@ -146,6 +146,7 @@ def main():
     Path("certificados").mkdir(exist_ok=True)
     Path("certificados/borromean_semisimplicial_cellular_profiles_stage305.json").write_text(
       json.dumps(payload,indent=2)+"\n",encoding="utf-8")
+    print("STAGE305_RECORDS_JSON",json.dumps(records,sort_keys=True))
     print("D8 element orders:",orders)
     for r in records:
         print("element",r["index"],"order",r["order"],

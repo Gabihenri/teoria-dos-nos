@@ -51,3 +51,18 @@ Os trabalhos de 3 e 4 fios continuam sem conclusão observável no momento deste
 A branch experimental contém a instrumentação, o workflow em matriz e este registro parcial. A `main` não foi alterada. Nenhuma conclusão de otimalidade global é autorizada por este experimento finito.
 
 **Status:** parcial — caso de 2 fios aprovado; casos de 3 e 4 fios aguardando CI; não homologada.
+
+
+## Atualização de acompanhamento — CI corrigida
+
+A revisão do agregador identificou que a condição anterior `raw_words >= distinct_elements` não validava a cobertura da partição. O código foi fortalecido para reenumerar independentemente `words_through_length(4, 4)`, recalcular as classes pela ação de Artin e exigir os valores exatos (1.555 palavras brutas, 469 representantes) e as cardinalidades esperadas dos dez lotes: `[47,47,47,47,47,47,47,47,47,46]`.
+
+A nova execução correspondente é a run **49558734999**, no commit `c0b9e948ad7b1f8575a2e7e6920c45bbf1eb5a8e`. Na última consulta, seu estado remoto permaneceu `in_progress`, com 1 de 12 trabalhos concluído e 11 trabalhos ainda na etapa principal de comparação. Apenas o artefato de 2 fios estava publicado. O campo `updated_at` da execução não avançou desde 14:06:43 UTC; a consulta de logs por trabalho retornou 404/BlobNotFound. Isso caracteriza uma execução sem progresso observável pela API consultada, mas não prova por si só que os processos computacionais estejam mortos.
+
+### Limite da auditoria de partição
+
+O agregador agora verifica a cardinalidade independente de cada bucket, mas os certificados individuais atuais armazenam contagens e não as identidades dos representantes. Assim, a validação garante que as quantidades dos dez lotes correspondem à partição determinística esperada, porém não compara um digest de cada lista efetivamente processada com um digest independente. A próxima revisão do protocolo de certificados deve acrescentar uma serialização canônica e hash SHA-256 da lista de representantes por shard, com recomputação independente no agregador.
+
+Não se iniciou nova execução nem se fez push durante a execução pendente, para evitar o cancelamento automático configurado em `concurrency.cancel-in-progress`. A branch principal permaneceu em `e2aa89dafa53bcb55e5d94ffefb1287ce5b5b1ea`; a branch experimental permaneceu em `c0b9e948ad7b1f8575a2e7e6920c45bbf1eb5a8e` neste acompanhamento.
+
+**Decisão:** Etapa 480 continua parcial e não homologada. Não iniciar a Etapa 481 até resolver a execução pendente, validar os certificados 3/4 fios e fechar a auditoria de identidade dos shards.

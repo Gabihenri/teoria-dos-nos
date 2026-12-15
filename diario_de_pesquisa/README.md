@@ -662,3 +662,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa 347 — Cohomologia integral da abelianização de K — 15/12/2026](etapa-347-cohomologia-integral-abelianizacao-k-2026-12-15.md) — formas de Smith e redução ao subgrupo comutador.
 
 - [Etapa 348 — Obstrução nilpotente e cohomologia unipotente — 15/12/2026](etapa-348-obstrucao-nilpotente-cohomologia-unipotente-2026-12-15.md) — lema geral e limites da estratégia nilpotente.
+
+- [Etapa 349 — Cohomologia em característica 3 da abelianização — 15/12/2026](etapa-349-cohomologia-modulo-3-abelianizacao-2026-12-15.md) — cálculo de cohomologia em F3.

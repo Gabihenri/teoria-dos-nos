@@ -1,0 +1,24 @@
+{
+  "stage": 379,
+  "status": "bounded_andrews_curtis_intersection_not_found",
+  "search": {
+    "method": "bidirectional breadth-first bounded Andrews-Curtis search",
+    "state_equivalence": "permutation of relators, individual inversion, and individual free conjugacy",
+    "elementary_moves": "replace s_i by s_i*s_j^(+/-1) or s_j^(+/-1)*s_i for i != j",
+    "max_depth_each_side": 2,
+    "candidate_states": 217,
+    "wirtinger_states": 256,
+    "candidate_states_by_depth": {"0": 1, "1": 16, "2": 200},
+    "wirtinger_states_by_depth": {"0": 1, "1": 18, "2": 237},
+    "intersection_count": 0
+  },
+  "bounded_ac_equivalence_found": false,
+  "explicit_ac_path": null,
+  "logical_conclusion": {
+    "andrews_curtis_equivalence_disproved": false,
+    "equality_of_normal_closures_disproved": false,
+    "reason": "The finite bidirectional search reaches depth at most two from each presentation. No intersection within this bound is not a non-equivalence or non-membership proof."
+  },
+  "previous_stage": 378,
+  "verifier": "scripts/borromean_stage379_bounded_andrews_curtis.py"
+}

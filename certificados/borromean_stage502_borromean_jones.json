@@ -1,0 +1,48 @@
+{
+  "stage": 502,
+  "status": "exact_borromean_jones_audit_passed",
+  "braid": "(sigma_1 sigma_2^(-1))^3",
+  "closure": {
+    "component_count": 3,
+    "pairwise_linking_numbers": {"1-2": 0, "1-3": 0, "2-3": 0},
+    "permutation": [0, 1, 2],
+    "signed_crossing_sums_by_component_pair": {
+      "(0, 1)": 0, "(0, 2)": 0, "(1, 2)": 0
+    },
+    "writhe": 0
+  },
+  "bracket": "-(A**24 - 3*A**20 + 2*A**16 - 4*A**12 + 2*A**8 - 3*A**4 + 1)/A**12",
+  "state_count": 64,
+  "state_circle_count_histogram": {"1": 16, "2": 30, "3": 16, "4": 2},
+  "jones_variable": "q=A^(-4)",
+  "jones_polynomial": "-q**3 + 3*q**2 - 2*q + 4 - 2*q**(-1) + 3*q**(-2) - q**(-3)",
+  "mirror_jones_polynomial": "-q**3 + 3*q**2 - 2*q + 4 - 2*q**(-1) + 3*q**(-2) - q**(-3)",
+  "checks": {
+    "all_64_states_DSU_equal_DFS": true,
+    "all_pairwise_linking_numbers_zero": true,
+    "closure_has_three_components": true,
+    "closure_permutation_identity": true,
+    "exact_Borromean_Jones_polynomial": true,
+    "independent_bracket_equals_stage460": true,
+    "mirror_polynomial_equal": true,
+    "mirror_substitution": true,
+    "writhe_zero": true
+  },
+  "method": [
+    "Disjoint-set union connectivity",
+    "Independent degree-two graph traversal",
+    "Exact symbolic comparison with Stage 460 state-sum implementation",
+    "Permutation-cycle closure component and strand-label crossing audit"
+  ],
+  "limitations": [
+    "The calculation certifies the stated braid presentation and conventions.",
+    "Jones is not a complete link invariant and does not identify arbitrary links.",
+    "The Borromean identification is inherited from the separate Stage 497 audit.",
+    "The state sum is exponential in the six crossings; no novelty or priority claim."
+  ],
+  "ci_run": 49598451963,
+  "ci_artifact_id": 16909075495,
+  "ci_artifact_zip_sha256": "a0dcd74af6b06a84578688bbcb40435551e1bde2482b56c820bb690b4902149a",
+  "ci_certificate_json_sha256": "b62b2f74e895071f8419ceddc35276a864cf5121d67fa2ce953e483f7c27161c",
+  "verifier": "scripts/borromean_stage502_borromean_jones_audit.py"
+}

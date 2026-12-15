@@ -1,0 +1,50 @@
+{
+  "stage": 286,
+  "date": "2026-12-15",
+  "status": "meilhan_diagram_local_marking_transcribed",
+  "source": {
+    "author": "Jean-Baptiste Meilhan",
+    "title": "Linking number and Milnor invariants",
+    "identifier": "arXiv:1812.03319",
+    "location": "Example 3.6, printed page 4, Figure showing Borromean rings; footnote 2",
+    "url": "https://arxiv.org/abs/1812.03319"
+  },
+  "diagram_local_correspondence": [
+    {
+      "component_label": 1,
+      "meridian": "m1",
+      "visual_position": "left"
+    },
+    {
+      "component_label": 2,
+      "meridian": "m2",
+      "visual_position": "right"
+    },
+    {
+      "component_label": 3,
+      "meridian": "m3",
+      "visual_position": "upper"
+    }
+  ],
+  "auxiliary_arc_labels": [
+    "n1",
+    "n2",
+    "n3"
+  ],
+  "meridian_convention": {
+    "positive": true,
+    "basepoint": "reader's eye",
+    "path_description": "small arrow underpassing an arc, going straight down to the projection plane, positively encircling that arc, and returning to the basepoint",
+    "source_note": "Meilhan footnote 2"
+  },
+  "established": [
+    "The three component labels in Meilhan's diagram are visually associated with m1, m2, m3 as listed.",
+    "The sign convention for the small meridian loops is explicitly stated in footnote 2."
+  ],
+  "not_established": [
+    "No component in this diagram has been identified with the knot-strand cusp in the Ibarra-Mathews-Purcell triangulation.",
+    "No ambient isotopy or marked diagram map between the two presentations has been constructed.",
+    "No semisimplicial edge path has been identified with m1, m2, or m3."
+  ],
+  "next_required": "Construct and certify a marked correspondence from the three labeled Meilhan components to the three geometrically distinguished cusps (one knot strand and two crossing circles), preserving orientation and positive meridian convention."
+}

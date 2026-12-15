@@ -27,9 +27,9 @@ Com a convenção à direita fixada nas etapas anteriores, a matriz calculada é
 \[
 A(x,y,z)=
 \begin{pmatrix}
-0 & \dfrac{(x-1)(z-1)}{xz}
-&-\dfrac{(y-1)(z-1)}{xz}\\[6pt]
-\dfrac{(x-1)(y-1)}{xy}&0
+0 & -\dfrac{(x-1)(z-1)}{xz}
+&\dfrac{(x-1)(y-1)}{xz}\\[6pt]
+\dfrac{(y-1)(z-1)}{xy}&0
 &-\dfrac{(x-1)(y-1)}{xy}
 \end{pmatrix}.
 \]

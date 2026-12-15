@@ -1,4 +1,4 @@
-- [Etapa 503 — comparação de invariantes clássicos em exemplos-padrão](diario_de_pesquisa/etapa-503-comparacao-invariantes-classicos-2026-12-15.md) — Jones e linkings para unknot, unlinks, Hopf, trevo e Borromeu; destaca a insuficiência dos linkings par a par.
+- [Etapa 503 — comparação de invariantes clássicos em exemplos-padrão](diario_de_pesquisa/etapa-503-comparacao-invariantes-classicos-2026-12-15.md) — Jones e linkings para unknot, unlinks, Hopf, trevo e Borromeu; destaca a insuficiência dos linkings par a par; CI aprovada (run 49599543376).
 - [Etapa 502 — cálculo exato do polinômio de Jones do enlace de Borromeu](diario_de_pesquisa/etapa-502-polinomio-jones-borromeano-2026-12-15.md) — 64 estados, dupla contagem independente das componentes e comparação simbólica com a Etapa 460.
 # Índice-mestre
 

@@ -1,0 +1,49 @@
+{
+  "stage": 377,
+  "status": "partial_positive_normal_closure_membership",
+  "search": {
+    "method": "meet-in-the-middle exact free-group search",
+    "generators": ["m1", "m2", "m3"],
+    "conjugator_words": 37,
+    "max_conjugator_length": 2,
+    "distinct_conjugate_atoms_per_direction": 222,
+    "max_conjugate_factors_per_identity": 3,
+    "pair_product_count_candidate_to_wirtinger": 49279,
+    "pair_product_count_wirtinger_to_candidate": 49243,
+    "free_reduction": "exact",
+    "cyclic_rotations_of_target_allowed": true
+  },
+  "candidate_relators_in_wirtinger_normal_closure": {
+    "r1": null,
+    "r2": null,
+    "r3": null
+  },
+  "wirtinger_relators_in_candidate_normal_closure": {
+    "R1": null,
+    "R2": null,
+    "R3": {
+      "factors": [
+        {"relator": "r2", "sign": 1, "conjugator": [["m2", 1], ["m3", 1]]},
+        {"relator": "r1", "sign": 1, "conjugator": []}
+      ],
+      "product_word": [
+        ["m2", 1], ["m3", 1], ["m2", -1], ["m1", 1], ["m2", 1],
+        ["m1", -1], ["m3", -1], ["m1", 1], ["m2", -1], ["m1", -1]
+      ],
+      "relation": "This product is a cyclic rotation of R3, hence conjugate to R3 in the free group.",
+      "conclusion": "R3 belongs to the normal closure of r1,r2,r3."
+    }
+  },
+  "logical_conclusion": {
+    "mutual_inclusion_proved": false,
+    "equality_of_normal_closures_proved": false,
+    "inequality_of_normal_closures_proved": false,
+    "reason": "No witness was found for R1,R2 or r1,r2,r3 within the stated bounds. Finite search failure is not a non-membership proof."
+  },
+  "ci": {
+    "run_id": 49506620735,
+    "url": "https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49506620735",
+    "conclusion": "success"
+  },
+  "verifier": "scripts/borromean_stage377_expanded_normal_closure_search.py"
+}

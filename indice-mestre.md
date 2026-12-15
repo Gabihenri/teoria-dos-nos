@@ -538,3 +538,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 - [Etapa 297 — Automorfismos do complexo semissimplicial e ação periférica](diario_de_pesquisa/etapa-297-automorfismos-complexo-sem-simplicial-acao-periferica-2026-12-15.md) — enumera exaustivamente os 8 automorfismos compatíveis com as colagens dos oito tetraedros; todos fixam a cúspide knot-strand, quatro trocam as duas cúspides crossing-circle, e a ação em H₁ periférico é I₂ ou −I₂.
 
 - [Etapa 298 — Grupo de automorfismos e núcleo da ação periférica](diario_de_pesquisa/etapa-298-grupo-automorfismos-nucleo-periferico-2026-12-15.md) — identifica o grupo combinatório como D₈, com apresentação r⁴=s²=1, srs=r⁻¹; a ação em H₁ periférico tem imagem C₂ e núcleo cíclico C₄ gerado por r.
+
+- [Etapa 299 — Orientação da ação na superfície da cúspide](diario_de_pesquisa/etapa-299-orientacao-superficie-cuspide-2026-12-15.md) — os oito automorfismos preservam a orientação do toro periférico; a ação por −I em H₁ inverte ambos os ciclos, mas tem determinante +1.

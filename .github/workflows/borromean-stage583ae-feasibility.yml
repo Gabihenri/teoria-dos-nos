@@ -1,0 +1,71 @@
+name: Borromean Stage 583-AE Five-Cell Search Feasibility
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage583ae_five_cell_benchmark.cpp"
+      - "scripts/borromean_stage583ae_finalize.py"
+      - ".github/workflows/borromean-stage583ae-feasibility.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  benchmark:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Download Stage 582 candidate family
+        uses: actions/download-artifact@v4
+        with:
+          name: borromean-stage582-s4-conjugated-filter
+          run-id: 49638601743
+          github-token: \${{ secrets.GITHUB_TOKEN }}
+          path: stage582_artifact
+      - name: Download Stage 583-A automorphism audit
+        uses: actions/download-artifact@v4
+        with:
+          name: borromean-stage583a-stallings-basis-audit
+          run-id: 49642903414
+          github-token: \${{ secrets.GITHUB_TOKEN }}
+          path: stage583a_artifact
+      - name: Download Stage 583-D four-cell audit
+        uses: actions/download-artifact@v4
+        with:
+          name: borromean-stage583d-four-cell-van-kampen-audit
+          run-id: 49644483622
+          github-token: \${{ secrets.GITHUB_TOKEN }}
+          path: stage583d_artifact
+      - name: Download Stage 583-F survivor audit
+        uses: actions/download-artifact@v4
+        with:
+          name: borromean-stage583f-s5-finite-quotient-obstruction
+          run-id: 49646800907
+          github-token: \${{ secrets.GITHUB_TOKEN }}
+          path: stage583f_artifact
+      - name: Download Stage 583-Y target audit
+        uses: actions/download-artifact@v4
+        with:
+          name: borromean-stage583y-third-relator-six-cell-audit
+          run-id: 49661440321
+          github-token: \${{ secrets.GITHUB_TOKEN }}
+          path: stage583y_artifact
+      - name: Reconstruct and certify 45 targets
+        run: python scripts/borromean_stage583ab_prepare_finalize.py prepare
+      - name: Compile five-cell feasibility benchmark
+        run: g++ -O3 -std=c++17 -Wall -Wextra -pedantic scripts/borromean_stage583ae_five_cell_benchmark.cpp -o /tmp/stage583ae
+      - name: Benchmark deterministic samples
+        run: /tmp/stage583ae < stage583ab_targets.txt > stage583ae_benchmark.txt
+      - name: Validate benchmark and write certificate
+        run: python scripts/borromean_stage583ae_finalize.py
+      - name: Upload Stage 583-AE benchmark certificate
+        uses: actions/upload-artifact@v4
+        with:
+          name: borromean-stage583ae-five-cell-feasibility
+          path: certificados/borromean_stage583ae_five_cell_feasibility.json
+          if-no-files-found: error

@@ -37,5 +37,6 @@
     "No meridian index has been assigned to the strand cusp."
   ],
   "verifier": "scripts/borromean_component_label_symmetry.py",
-  "workflow_run": "https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49469811395"
+  "workflow_run": "https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49469815302",
+  "workflow_conclusion": "success"
 }

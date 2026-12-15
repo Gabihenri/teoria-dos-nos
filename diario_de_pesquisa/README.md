@@ -670,3 +670,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa 351 — Busca exaustiva de quocientes equivariantes em S4 — 15/12/2026](etapa-351-busca-equivariantes-S4-2026-12-15.md) — enumeração completa das representações equivariantes para o alvo S4.
 
 - [Etapa 352 — Quocientes equivariantes em A5 e cohomologia torcida — 15/12/2026](etapa-352-quocientes-A5-e-cohomologia-torcida-2026-12-15.md) — enumeração de representações e cálculo de H1 no quociente A5.
+
+- [Etapa 353 — Tentativa explícita de levantamento do cociclo de A5 — 15/12/2026](etapa-353-tentativa-levantamento-cociclo-A5-2026-12-15.md) — teste de preimagens em K e da norma torcida.

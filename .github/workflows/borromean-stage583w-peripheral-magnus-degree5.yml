@@ -1,0 +1,44 @@
+name: Borromean Stage 583-W Peripheral Magnus Degree Five
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage583w_peripheral_magnus_degree5.py"
+      - ".github/workflows/borromean-stage583w-peripheral-magnus-degree5.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Download Stage 582 candidate archive
+        uses: actions/download-artifact@v4
+        with:
+          name: borromean-stage582-s4-conjugated-filter
+          run-id: 49638601743
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: stage582_artifact
+      - name: Download Stage 583-F S5 survivor certificate
+        uses: actions/download-artifact@v4
+        with:
+          name: borromean-stage583f-s5-finite-quotient-obstruction
+          run-id: 49646800907
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: stage583f_artifact
+      - name: Verify peripheral longitude obstruction in degree-five Magnus module
+        run: python scripts/borromean_stage583w_peripheral_magnus_degree5.py
+      - name: Upload Stage 583-W certificate
+        uses: actions/upload-artifact@v4
+        with:
+          name: borromean-stage583w-peripheral-magnus-degree5
+          path: certificados/borromean_stage583w_peripheral_magnus_degree5.json
+          if-no-files-found: error

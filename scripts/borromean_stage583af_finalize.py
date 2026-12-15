@@ -31,7 +31,7 @@ assert len(C)==1123
 lines=Path("stage583af_cpp_results.txt").read_text().splitlines()
 m=re.fullmatch(r"META C=(\d+) D2=(\d+) max_cell_length=(\d+) max_D2_length=(\d+) targets=(\d+)",lines[0]);assert m,lines[0]
 cs,d2,ml,md,n=map(int,m.groups());assert (cs,d2,ml,md,n)==(1123,1258837,16,32,3)
-assert lines[1]=="CONTROL positive_five_cell=PASS negative_length_129=PASS"
+assert lines[1]=="CONTROL positive_five_cell=PASS negative_length_129=PASS fast_complement_crosscheck=PASS"
 pat=re.compile(r"TARGET (\d+) pattern=(\d+) candidate=(\d+) missing_relator=(\d+) result=([01]) checks=(\d+) seconds=([0-9.eE+-]+)(.*)")
 results=[]
 for line in [x for x in lines if x.startswith("TARGET ")]:

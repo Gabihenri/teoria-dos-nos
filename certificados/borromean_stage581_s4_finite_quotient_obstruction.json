@@ -1,0 +1,400 @@
+{
+  "stage": 581,
+  "status": "exhaustive_s4_finite_quotient_obstruction_completed",
+  "input": "certificados/borromean_stage329_explicit_wirtinger_isomorphism.json",
+  "finite_group": "S4",
+  "permutation_convention": "Each tuple [p(0),p(1),p(2),p(3)] records a permutation; multiplication is function composition a after b; words are evaluated from left to right by repeated composition.",
+  "search": {
+    "all_permutations": 24,
+    "assignments_examined": 13824,
+    "homomorphisms_satisfying_all_three_relators": 3168,
+    "nonabelian_homomorphisms": 2664,
+    "abelian_homomorphisms": 504
+  },
+  "criterion": "If a representation rho kills R1,R2,R3 but rho(phi(Ri)) is nonidentity for some relator, then phi(Ri) is not in the normal closure of the defining relators; hence phi does not descend to an endomorphism of the presented group.",
+  "results": [
+    {
+      "signs": [
+        1,
+        -1,
+        -1
+      ],
+      "tests": [
+        {
+          "direction": "forward",
+          "representations_separating_map": 144,
+          "nonabelian_representations_separating_map": 144,
+          "witness": {
+            "meridian_images": [
+              [
+                0,
+                2,
+                3,
+                1
+              ],
+              [
+                1,
+                2,
+                0,
+                3
+              ],
+              [
+                2,
+                3,
+                1,
+                0
+              ]
+            ],
+            "failed_relator_images": [
+              {
+                "relator": "R1",
+                "image_permutation": [
+                  1,
+                  0,
+                  3,
+                  2
+                ]
+              },
+              {
+                "relator": "R2",
+                "image_permutation": [
+                  1,
+                  0,
+                  3,
+                  2
+                ]
+              },
+              {
+                "relator": "R3",
+                "image_permutation": [
+                  2,
+                  3,
+                  0,
+                  1
+                ]
+              }
+            ]
+          },
+          "map_descends_to_presented_group": false
+        },
+        {
+          "direction": "inverse",
+          "representations_separating_map": 144,
+          "nonabelian_representations_separating_map": 144,
+          "witness": {
+            "meridian_images": [
+              [
+                0,
+                2,
+                3,
+                1
+              ],
+              [
+                1,
+                2,
+                0,
+                3
+              ],
+              [
+                2,
+                3,
+                1,
+                0
+              ]
+            ],
+            "failed_relator_images": [
+              {
+                "relator": "R1",
+                "image_permutation": [
+                  1,
+                  0,
+                  3,
+                  2
+                ]
+              },
+              {
+                "relator": "R2",
+                "image_permutation": [
+                  1,
+                  0,
+                  3,
+                  2
+                ]
+              },
+              {
+                "relator": "R3",
+                "image_permutation": [
+                  2,
+                  3,
+                  0,
+                  1
+                ]
+              }
+            ]
+          },
+          "map_descends_to_presented_group": false
+        }
+      ]
+    },
+    {
+      "signs": [
+        -1,
+        1,
+        -1
+      ],
+      "tests": [
+        {
+          "direction": "forward",
+          "representations_separating_map": 144,
+          "nonabelian_representations_separating_map": 144,
+          "witness": {
+            "meridian_images": [
+              [
+                0,
+                2,
+                3,
+                1
+              ],
+              [
+                1,
+                2,
+                0,
+                3
+              ],
+              [
+                2,
+                3,
+                1,
+                0
+              ]
+            ],
+            "failed_relator_images": [
+              {
+                "relator": "R1",
+                "image_permutation": [
+                  3,
+                  2,
+                  1,
+                  0
+                ]
+              },
+              {
+                "relator": "R2",
+                "image_permutation": [
+                  1,
+                  0,
+                  3,
+                  2
+                ]
+              },
+              {
+                "relator": "R3",
+                "image_permutation": [
+                  1,
+                  0,
+                  3,
+                  2
+                ]
+              }
+            ]
+          },
+          "map_descends_to_presented_group": false
+        },
+        {
+          "direction": "inverse",
+          "representations_separating_map": 144,
+          "nonabelian_representations_separating_map": 144,
+          "witness": {
+            "meridian_images": [
+              [
+                0,
+                2,
+                3,
+                1
+              ],
+              [
+                1,
+                2,
+                0,
+                3
+              ],
+              [
+                2,
+                3,
+                1,
+                0
+              ]
+            ],
+            "failed_relator_images": [
+              {
+                "relator": "R1",
+                "image_permutation": [
+                  1,
+                  0,
+                  3,
+                  2
+                ]
+              },
+              {
+                "relator": "R2",
+                "image_permutation": [
+                  2,
+                  3,
+                  0,
+                  1
+                ]
+              },
+              {
+                "relator": "R3",
+                "image_permutation": [
+                  1,
+                  0,
+                  3,
+                  2
+                ]
+              }
+            ]
+          },
+          "map_descends_to_presented_group": false
+        }
+      ]
+    },
+    {
+      "signs": [
+        -1,
+        -1,
+        1
+      ],
+      "tests": [
+        {
+          "direction": "forward",
+          "representations_separating_map": 144,
+          "nonabelian_representations_separating_map": 144,
+          "witness": {
+            "meridian_images": [
+              [
+                0,
+                2,
+                3,
+                1
+              ],
+              [
+                1,
+                2,
+                0,
+                3
+              ],
+              [
+                2,
+                3,
+                1,
+                0
+              ]
+            ],
+            "failed_relator_images": [
+              {
+                "relator": "R1",
+                "image_permutation": [
+                  2,
+                  3,
+                  0,
+                  1
+                ]
+              },
+              {
+                "relator": "R2",
+                "image_permutation": [
+                  1,
+                  0,
+                  3,
+                  2
+                ]
+              },
+              {
+                "relator": "R3",
+                "image_permutation": [
+                  1,
+                  0,
+                  3,
+                  2
+                ]
+              }
+            ]
+          },
+          "map_descends_to_presented_group": false
+        },
+        {
+          "direction": "inverse",
+          "representations_separating_map": 144,
+          "nonabelian_representations_separating_map": 144,
+          "witness": {
+            "meridian_images": [
+              [
+                0,
+                2,
+                3,
+                1
+              ],
+              [
+                1,
+                2,
+                0,
+                3
+              ],
+              [
+                2,
+                3,
+                1,
+                0
+              ]
+            ],
+            "failed_relator_images": [
+              {
+                "relator": "R1",
+                "image_permutation": [
+                  1,
+                  0,
+                  3,
+                  2
+                ]
+              },
+              {
+                "relator": "R2",
+                "image_permutation": [
+                  1,
+                  0,
+                  3,
+                  2
+                ]
+              },
+              {
+                "relator": "R3",
+                "image_permutation": [
+                  3,
+                  2,
+                  1,
+                  0
+                ]
+              }
+            ]
+          },
+          "map_descends_to_presented_group": false
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "pure_signed_maps_tested": 3,
+    "all_three_forward_maps_separated": true,
+    "all_three_inverse_maps_separated": true,
+    "pure_maps_descending_to_group": 0,
+    "automorphism_group_classified": false
+  },
+  "limitations": [
+    "The conclusion concerns only the three pure signed cyclic maps and their explicit inverses.",
+    "A finite quotient obstruction proves failure to descend for a specific map; absence of an obstruction in S4 would not prove descent.",
+    "Maps with nontrivial generator conjugators are not classified.",
+    "No geometric homeomorphism or isotopy is constructed."
+  ],
+  "next": "Use the finite-quotient obstruction to prune the pure signed representatives from future peripheral-lift searches; investigate nontrivial conjugated maps with a systematic Nielsen/Whitehead or larger finite-quotient search."
+}

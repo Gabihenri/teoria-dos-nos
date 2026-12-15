@@ -486,3 +486,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa 242 — Leitura geométrica da Figura 2.3(b) e distinção entre direções e ciclos — 15/12/2026](etapa-242-leitura-geometrica-figura-23b-direcoes-ciclos-2026-12-15.md) — diferencia as setas de direção μ,λ de representantes celulares como edge-paths; extração de ciclos e correspondência dos 24 triângulos continuam pendentes.
 
 - [Etapa 243 — Candidatos periféricos pela borda do retângulo fundamental — 15/12/2026](etapa-243-candidatos-perifericos-borda-retangulo-fundamental-2026-12-15.md) — candidatos para μ e λ nos lados esquerdo e inferior; interseção unitária apenas condicional, pendente a verificação das identificações e o transporte ao modelo semissimplicial.
+
+- [Etapa 244 — Inventário de incidências visíveis na Figura 2.3(b) — 15/12/2026](etapa-244-inventario-incidencias-figura-23b-2026-12-15.md) — inventário visual dos rótulos e direções; a fonte não explicita os pareamentos orientados nem a correspondência completa a (t,v), portanto não autoriza edge-paths periféricos.

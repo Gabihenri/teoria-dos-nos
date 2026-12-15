@@ -24,11 +24,15 @@ jobs:
         run: python scripts/borromean_stage416_conjugator_radius_two_search.py
       - name: Publish certificate
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          rm -f certificados/borromean_stage416_conjugator_radius_two_search.json
           git pull --rebase origin main
+          if [ ! -f certificados/borromean_stage416_conjugator_radius_two_search.json ]; then
+            python scripts/borromean_stage416_conjugator_radius_two_search.py
+          fi
           git add certificados/borromean_stage416_conjugator_radius_two_search.json
           if ! git diff --cached --quiet; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git commit -m "Add Stage 416 radius-two search certificate"
             git push
           fi

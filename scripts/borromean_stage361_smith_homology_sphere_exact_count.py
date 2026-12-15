@@ -17,7 +17,7 @@ def main():
     s334 = json.loads(S334.read_text(encoding="utf-8"))
     s360 = json.loads(S360.read_text(encoding="utf-8"))
 
-    assert s331["checks"]["three_isometry_classes_exist"]
+    assert s331["checks"]["three_unique_isometry_classes_exist"]
     assert all(
         row["oriented_boundary_degree"] == 1
         and row["mostow_prasad_isometry_exists"]

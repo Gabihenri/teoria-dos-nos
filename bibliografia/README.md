@@ -90,3 +90,11 @@ A leitura de Moser deve sempre ser feita respeitando a sua própria base perifé
 - R. Strebel, “Explicit resolutions for the binary polyhedral groups and for other central extensions of the triangle groups”, *Commentarii Mathematici Helvetici* **58** (1983), 433–452. DOI: [10.5169/seals-44608](https://doi.org/10.5169/seals-44608). Fonte para apresentações de grupos que são extensões centrais de grupos triangulares, quocientes triangulares e casos binários poliédricos.
 - L. I. Nicolaescu, “Seiberg-Witten invariants of lens spaces”, *Canadian Journal of Mathematics* **53** (2001), no. 4, 780–808. DOI: [10.4153/CJM-2001-032-7](https://doi.org/10.4153/CJM-2001-032-7). Explicita a convenção dos invariantes normalizados e o número racional de Euler \(b-\sum_i\beta_i/\alpha_i\), além de advertir que diferentes fontes podem usar a convenção oposta.
 - B. Feng, A. Hanany, Y.-H. He e N. Prezas, “Discrete Torsion, Non-Abelian Orbifolds and the Schur Multiplier”, *Journal of High Energy Physics* **2001** (01), 033. DOI: [10.1088/1126-6708/2001/01/033](https://doi.org/10.1088/1126-6708/2001/01/033). Seção 3.1: demonstração de que os subgrupos finitos discretos de \(SU(2)\) têm multiplicador de Schur trivial.
+
+
+## Extensões centrais e automorfismos — fontes cotejadas na Etapa 559
+
+- K. S. Brown, *Cohomology of Groups*, Graduate Texts in Mathematics 87, Springer, 1982, cap. IV, §3, especialmente Teorema 3.12. Classificação das extensões de um grupo por um módulo abeliano fixado por \(H^2\), com equivalência que preserva as identificações do núcleo e do quociente. DOI: [10.1007/978-1-4684-9327-6](https://doi.org/10.1007/978-1-4684-9327-6).
+- B. Kolbe e M. E. Evans, “Isotopic tiling theory for hyperbolic surfaces”, *Geometriae Dedicata* 212 (2021), 177–204. Proposição 2: automorfismos de grupos de orbifolds compactos sem bordo hiperbólico ou cúspides são realizados geometricamente. DOI: [10.1007/s10711-020-00554-2](https://doi.org/10.1007/s10711-020-00554-2).
+- K. Dekimpe et al., “The Reidemeister zeta function of crystallographic groups”, *Journal of Algebra* 533 (2020). Fonte para o segundo teorema de Bieberbach e a realização afim de automorfismos de grupos cristalográficos. [Preprint](https://arxiv.org/abs/1709.07649).
+

@@ -1,5 +1,7 @@
 # Diário de pesquisa
 
+- [Etapa 465 — escalabilidade em largura e comprimento — 15/12/2026](etapa-465-escalabilidade-largura-comprimento-2026-12-15.md) — experimentos de largura, comprimento, tempo e memória.
+
 - [Etapa 464 — programação dinâmica por conectividade — 15/12/2026](etapa-464-programacao-dinamica-conectividade-2026-12-15.md) — agregação exata de estados parciais.
 
 - [Etapa 463 — recursão de suavizações para o Jones — 15/12/2026](etapa-463-recursao-skein-jones-2026-12-15.md) — algoritmo recursivo e testes exatos.

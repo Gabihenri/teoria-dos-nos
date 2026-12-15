@@ -1,4 +1,5 @@
-- [Etapa 518 — fibragem de Seifert do complemento do trevo](diario_de_pesquisa/etapa-518-fibragem-seifert-trevo-2026-12-15.md) — ação ponderada de S¹, fibra regular h e base orbifold D²(2,3); CI ainda não confirmada.
+- [Etapa 519 — meridiano e longitude do nó trevo](diario_de_pesquisa/etapa-519-meridiano-longitude-trevo-2026-12-15.md) — classes homológicas do meridiano e da longitude candidata, e relação com a fibra regular; CI pendente para a revisão final do verificador.
+- [Etapa 518 — fibragem de Seifert do complemento do trevo](diario_de_pesquisa/etapa-518-fibragem-seifert-trevo-2026-12-15.md) — ação ponderada de S¹, fibra regular h e base orbifold D²(2,3); CI aprovada (run 49608966115).
 - [Etapa 517 — centro do grupo do trevo](diario_de_pesquisa/etapa-517-centro-grupo-trevo-2026-12-15.md) — demonstração de Z(G)=⟨z⟩ e quociente C₂*C₃; CI aprovada (run 49608467120).
 - [Etapa 516 — transformações de Tietze e grupo do trevo](diario_de_pesquisa/etapa-516-transformacoes-tietze-trevo-2026-12-15.md) — equivalência entre ⟨x,y | xyx=yxy⟩ e ⟨u,v | u²=v³⟩; CI aprovada (run 49608194088).
 - [Etapa 515 — apresentações de Wirtinger](diario_de_pesquisa/etapa-515-apresentacoes-wirtinger-2026-12-15.md) — grupos do Hopf e do trevo, abelianizações e testemunha em S₃; CI aprovada (run 49607892742).

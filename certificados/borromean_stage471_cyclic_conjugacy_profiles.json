@@ -1,5 +1,70 @@
 {
   "stage": 471,
-  "status": "pending_workflow_execution",
+  "status": "cyclic_conjugacy_exactness_and_profile_sensitivity_passed",
+  "mathematical_basis": "Cyclic permutation uv -> vu is conjugation in the braid group; closures are isotopic by Markov conjugation.",
+  "cases": [
+    {
+      "strands": 2,
+      "crossings": 32,
+      "cyclic_rotations_tested": 32,
+      "rotation_profile_ranges": {
+        "max_support_per_state": [
+          10,
+          15
+        ],
+        "max_live_states": [
+          2,
+          2
+        ]
+      },
+      "all_rotations_same_exact_closure_bracket": true
+    },
+    {
+      "strands": 3,
+      "crossings": 24,
+      "cyclic_rotations_tested": 24,
+      "rotation_profile_ranges": {
+        "max_support_per_state": [
+          17,
+          18
+        ],
+        "max_live_states": [
+          5,
+          5
+        ]
+      },
+      "all_rotations_same_exact_closure_bracket": true
+    },
+    {
+      "strands": 4,
+      "crossings": 16,
+      "cyclic_rotations_tested": 16,
+      "rotation_profile_ranges": {
+        "max_support_per_state": [
+          7,
+          10
+        ],
+        "max_live_states": [
+          14,
+          14
+        ]
+      },
+      "all_rotations_same_exact_closure_bracket": true
+    }
+  ],
+  "checks": {
+    "all_witnesses_tested": true,
+    "all_cyclic_rotations_tested": true,
+    "all_exact_closure_brackets_invariant": true
+  },
+  "interpretation": [
+    "All 72 cyclic rotations preserve the exact closure bracket for the three stored adversarial words.",
+    "For 2 strands the maximum intermediate support varies from 10 to 15 across cuts, while live states remain 2.",
+    "For 3 strands support varies from 17 to 18, while live states remain 5.",
+    "For 4 strands support varies from 7 to 10, while live states remain 14.",
+    "Thus intermediate coefficient workload depends on the linear cut of a braid word, even when the closed braid and final bracket are unchanged.",
+    "This finite experiment does not replace a proof of the general Markov theorem."
+  ],
+  "workflow_run": "https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49544756632",
   "verifier": "scripts/borromean_stage471_cyclic_conjugacy_profiles.py"
 }

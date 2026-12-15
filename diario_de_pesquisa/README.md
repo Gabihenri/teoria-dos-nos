@@ -373,3 +373,6 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 
 
 - [Etapa 194 — Expansões de Magnus exatas até peso cinco — 14/12/2026](etapa-194-expansoes-magnus-peso-cinco-borromeanos-2026-12-14.md) — registra os termos de graus três, quatro e cinco dos relatores e a auditoria do produto R₁R₂R₃.
+
+
+- [Etapa 195 — Cancelamento explícito da relação de peso quatro — 14/12/2026](etapa-195-cancelamento-jacobi-peso-cinco-borromeanos-2026-12-14.md) — eleva a dependência de Jacobi por conjugados exatos e registra uma relação inicial explícita em peso cinco.

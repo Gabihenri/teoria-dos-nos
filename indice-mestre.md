@@ -325,3 +325,6 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 
 
 - [Etapa 194 — Expansões de Magnus exatas até peso cinco](diario_de_pesquisa/etapa-194-expansoes-magnus-peso-cinco-borromeanos-2026-12-14.md) — calcula exatamente os termos homogêneos dos três relatores até grau cinco, verifica simetria cíclica e o levantamento da relação de Jacobi; G₅/G₆ permanece em aberto.
+
+
+- [Etapa 195 — Cancelamento explícito da relação de peso quatro](diario_de_pesquisa/etapa-195-cancelamento-jacobi-peso-cinco-borromeanos-2026-12-14.md) — constrói uma palavra no fecho normal com termos de Magnus até grau quatro cancelados e identifica sua relação inicial não nula de peso cinco na base de Lyndon.

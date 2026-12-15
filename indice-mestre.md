@@ -1,3 +1,4 @@
+- [Etapa 527 — ordem exata da fibra nos preenchimentos esféricos](diario_de_pesquisa/etapa-527-ordem-exata-fibra-esferica-2026-12-15.md) — ordem exata provada para Δ=1; centro e limites homológicos para Δ=2,…,5; CI pendente.
 - [Etapa 526 — ordem da fibra regular e centro dos grupos](diario_de_pesquisa/etapa-526-centro-fibra-cirurgias-trevo-2026-12-15.md) — distinção entre ordem finita/infinita de h, centro e imagem em H1; CI pendente.
 - [Etapa 525 — grupos fundamentais das cirurgias no trevo](diario_de_pesquisa/etapa-525-grupos-fundamentais-cirurgia-trevo-2026-12-15.md) — apresentação periférica e quociente triangular; CI pendente.
 - [Etapa 524 — geometrias de Thurston das cirurgias no trevo](diario_de_pesquisa/etapa-524-geometria-cirurgias-trevo-2026-12-15.md) — classificação por χ_orb e e: S³, Nil, E³ e ~SL₂R; CI pendente.

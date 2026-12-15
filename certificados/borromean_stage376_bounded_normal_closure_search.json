@@ -1,0 +1,47 @@
+{
+  "stage":  376,
+  "status": "partial_normal_closure_membership_witness",
+  "method": {
+    "search": "products of at most two conjugates of relators or inverses",
+    "conjugator_length_max": 1,
+    "generators": ["m1", "m2", "m3"],
+    "distinct_conjugate_atoms_per_direction": 42,
+    "ordered_two_factor_products_per_direction": 1764,
+    "equality": "exact free reduction; cyclic rotations of target allowed"
+  },
+  "positive_witness": {
+    "target": "Wirtinger relator R3",
+    "candidate_relators_used": ["r2", "r1"],
+    "identity_up_to_cyclic_conjugacy": "R3 is conjugate in F(m1,m2,m3) to (m3 r2 m3^-1)(m2^-1 r1 m2)",
+    "factors": [
+      {"relator": "r2", "sign": 1, "conjugator": "m3"},
+      {"relator": "r1", "sign": 1, "conjugator": "m2^-1"}
+    ],
+    "conclusion": "R3 belongs to the normal closure of the braid-closure relators"
+  },
+  "negative_bounded_searches": {
+    "candidate_relators_in_wirtinger_normal_closure": {
+      "r1": false,
+      "r2": false,
+      "r3": false
+    },
+    "wirtinger_relators_in_candidate_normal_closure": {
+      "R1": false,
+      "R2": false,
+      "R3": true
+    }
+  },
+  "logical_conclusion": {
+    "equality_of_normal_closures_proved": false,
+    "inequality_of_normal_closures_proved": false,
+    "reason": "Only one positive membership identity was found. Negative results are limited to two conjugate factors and conjugators of length at most one."
+  },
+  "limitations": [
+    "No general decision procedure for equality of normal closures is implemented.",
+    "The finite search does not include Nielsen changes of marking.",
+    "Failure to find a witness for R1, R2, or candidate relators is inconclusive.",
+    "No C3 action transport or peripheral longitude conjugacy is concluded."
+  ],
+  "verifier": "scripts/borromean_stage376_bounded_normal_closure_search.py",
+  "ci_run": "https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49506315414"
+}

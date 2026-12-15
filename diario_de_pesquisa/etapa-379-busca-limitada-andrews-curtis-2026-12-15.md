@@ -21,3 +21,9 @@ A busca é finita e limitada. Ausência de interseção até profundidade 2 em c
 
 O script `scripts/borromean_stage379_bounded_andrews_curtis.py` carrega o certificado, repete a busca e confere contagens e eventual testemunho. O workflow dedicado executa a verificação automaticamente.
 
+
+## Resultado da execução
+
+A busca bidirecional examinou 217 estados na órbita da apresentação candidata (1, 16 e 200 nas profundidades 0, 1 e 2) e 256 estados na órbita de Wirtinger (1, 18 e 237). Não houve interseção entre as órbitas limitadas: nenhum caminho de Andrews–Curtis de até quatro movimentos, com no máximo dois movimentos a partir de cada lado, foi certificado.
+
+A CI 49507366014 terminou com sucesso. O resultado é apenas negativo dentro do limite escolhido; não prova não equivalência de Andrews–Curtis nem desigualdade dos fechos normais.

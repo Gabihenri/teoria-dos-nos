@@ -1,0 +1,22 @@
+name: Borromean Stage 422 All Cusp Tori
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage422_all_cusp_tori.py"
+      - "scripts/borromean_strand_cusp_link.py"
+      - ".github/workflows/borromean-stage422.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify-stage422:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Certify all cusp links
+        run: python scripts/borromean_stage422_all_cusp_tori.py

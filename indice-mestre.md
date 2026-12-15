@@ -10,6 +10,8 @@
 
 ## Seções do repositório
 
+- [Etapa 461 — invariância do Jones sob movimentos de Markov](diario_de_pesquisa/etapa-461-invariancia-markov-jones-2026-12-15.md) — relações de tranças, conjugação e estabilização com cancelamento pelo writhe.
+
 - [Etapa 460 — soma de estados do colchete para fechos de tranças](diario_de_pesquisa/etapa-460-soma-estados-jones-fechos-trancas-2026-12-15.md) — implementação exata por union-find e testes do nó trivial, Hopf e trevo.
 
 - [Etapa 459 — colchete de Kauffman e polinômio de Jones](diario_de_pesquisa/etapa-459-colchete-kauffman-jones-2026-12-15.md) — relações locais de Reidemeister, normalização pelo writhe e cálculo do trevo positivo.

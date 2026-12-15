@@ -756,3 +756,53 @@ Histograma: pico 28 em 7 cortes, 37 em 3, 41 em 2 e 42 em 5. Portanto, o máximo
 Essa observação corrige a leitura preliminar: a grafia não rotacionada termina com 28 estados, mas a estatística de máximo cíclico alcança 42. É precisamente por isso que a comparação deve usar o mesmo funcional (máximo sobre cortes), e não somente a camada final de uma grafia escolhida.
 
 O teste ainda é específico à estabilização positiva (\beta\sigma_4); a estabilização negativa e a auditoria Laurent completa dos cinco fios permanecem pendentes.
+
+
+## 28. Stage494 — auditoria Laurent exata das duas estabilizações de Markov
+
+A análise de conectividade foi reforçada com o colchete de Kauffman completo, usando coeficientes inteiros Laurent e fechamento explícito dos diagramas.
+
+Seja (\beta\in B_4) a palavra-base de 16 cruzamentos. Foram calculados:
+[
+\widehat{\beta\sigma_4},\qquad
+\widehat{\beta\sigma_4^{-1}}
+]
+na representação de cinco fios. Para a convenção de suavizações adotada, os polinômios de colchete obedecem exatamente:
+[
+\langle\widehat{\beta\sigma_4}\rangle
+=-A^3\langle\widehat\beta\rangle,
+\qquad
+\langle\widehat{\beta\sigma_4^{-1}}\rangle
+=-A^{-3}\langle\widehat\beta\rangle.
+]
+A igualdade foi conferida termo a termo como dicionários esparsos de coeficientes inteiros, para todos os 17 cortes cíclicos de cada palavra estabilizada: 34 verificações exatas, todas aprovadas.
+
+O colchete da palavra-base de quatro fios foi:
+[
+\begin{aligned}
+\langle\widehat\beta\rangle={}&
+3A^{14}-4A^{10}+5A^6-A^2+2A^{-2}+2A^{-6}\
+&-3A^{-10}+4A^{-14}-4A^{-18}+2A^{-22}\
+&-A^{-26}-A^{18}.
+\end{aligned}
+]
+A soma dos sinais da palavra-base (writhe da apresentação) é 6.
+
+### Efeito sobre a largura
+
+Para a palavra-base em quatro fios, todos os 16 cortes cíclicos têm pico de conectividade 14.
+
+Para ambas as estabilizações em cinco fios, os picos dos 17 cortes são:
+[
+28,28,28,37,41,42,42,42,42,42,41,37,37,28,28,28,28.
+]
+Logo, cinco cortes atingem o teto Catalan (C_5=42), e o máximo cíclico é 42 tanto na estabilização positiva quanto na negativa.
+
+**Conclusão importante:** a mesma classe de fecho, relacionada pelas estabilizações de Markov, apresenta máximo de largura 14 na apresentação de quatro fios e 42 na apresentação estabilizada de cinco fios. Portanto, o pico (L) do DP não é um invariante topológico; depende da apresentação e do número de fios. Isso reforça que qualquer alegação de ótimo global precisa especificar exatamente a classe de apresentações e o funcional minimizado.
+
+### Reprodutibilidade
+
+- Script: `scripts/borromean_stage494_markov_stabilization_bracket_width.py`
+- Certificado: `certificados/borromean_stage494_markov_stabilization_bracket_width.json`
+
+O script é independente dos módulos de DP anteriores e implementa diretamente a propagação de partições, os pesos Laurent, os laços fechados e o fecho Markov.

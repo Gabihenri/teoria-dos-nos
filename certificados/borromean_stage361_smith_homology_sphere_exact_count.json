@@ -1,0 +1,58 @@
+{
+  "stage": 361,
+  "status": "exactly_one_singular_geodesic_component_by_smith_homology_sphere_theorem",
+  "filling_extension": {
+    "filled_slopes": "the three meridian slopes of the Borromean components",
+    "filled_manifold": "S^3",
+    "peripheral_input": "Stage 332 verifies the order-three symmetry cyclically permutes the three meridians; Stage 331 verifies orientation-preserving geometric realizations.",
+    "extension_argument": [
+      "A torus boundary homeomorphism that preserves the meridian slope extends over the corresponding solid torus.",
+      "The symmetry cycles the three boundary tori. Choose extensions over the first two filling solid tori; define the third extension as the inverse of their composition.",
+      "Because the boundary action has order three, this third extension agrees on the boundary with the original third boundary map, and the resulting extension has cube equal to the identity.",
+      "The extended map is orientation-preserving and has exact order three because its restriction to the link exterior already has exact order three."
+    ],
+    "C3_action_on_S3_extends": true,
+    "orientation_preserving": true,
+    "exact_order": 3
+  },
+  "fixed_set": {
+    "nonempty": true,
+    "reason": "Stage 334 proves a nonempty fixed geodesic locus in the link exterior.",
+    "disjoint_from_filled_link": true,
+    "reason_disjoint": "The order-three map cyclically permutes the three pairwise disjoint link components, so no point of their union can be fixed.",
+    "therefore_fixed_set_in_S3_equals_fixed_set_in_link_exterior": true,
+    "dimension": 1,
+    "geometry": "a compact smooth 1-manifold, hence a disjoint union of circles"
+  },
+  "smith_theory": {
+    "coefficient_field": "F3",
+    "ambient_space": "S^3, an F3-homology 3-sphere",
+    "theorem": "For a smooth action of a finite p-group on a mod-p homology sphere, the fixed set, if nonempty, is a mod-p homology sphere.",
+    "fixed_set_dimension": 1,
+    "consequence": "The fixed set is an F3-homology 1-sphere; in particular its H0 has dimension one, so it is connected."
+  },
+  "conclusion": {
+    "number_of_fixed_geodesic_components": 1,
+    "number_of_singular_geodesic_link_components_in_orbifold_quotient": 1,
+    "proof_status": "proved conditional only on the audited peripheral extension and Smith theorem hypotheses, all checked above"
+  },
+  "consistency": {
+    "satisfies_stage360_bound_1_le_r_le_3": true,
+    "refines_stage360_to_r_equals_1": true
+  },
+  "checks": {
+    "three_meridian_slopes_are_preserved_cyclically": true,
+    "order_three_symmetry_exists_and_is_orientation_preserving": true,
+    "equivariant_extension_over_all_three_fillings_has_order_three": true,
+    "fixed_set_nonempty": true,
+    "fixed_set_disjoint_from_filled_link": true,
+    "smith_fixed_set_is_mod3_homology_circle": true,
+    "exactly_one_component": true
+  },
+  "limitations": [
+    "This determines the number of components, not the knot type of the fixed circle in S3.",
+    "It does not compute the geodesic length or complex length.",
+    "The unknot conclusion would require the Smith conjecture (or its modern theorem), which is not used here."
+  ],
+  "verifier": "scripts/borromean_stage361_smith_homology_sphere_exact_count.py"
+}

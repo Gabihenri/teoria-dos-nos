@@ -1,0 +1,23 @@
+name: Euclidean Triangle Group Extension Orbits Stage 551
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/euclidean_triangle_extension_orbits_stage551.py"
+      - ".github/workflows/euclidean-triangle-extension-orbits-stage551.yml"
+      - "diario_de_pesquisa/etapa-551-automorfismos-euclidiano-orbitas-extensoes-2026-12-15.md"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify Euclidean automorphisms and surgery orbits
+        run: python scripts/euclidean_triangle_extension_orbits_stage551.py

@@ -20,6 +20,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Install planner dependency
+        run: python -m pip install sympy
       - name: Build deterministic shard partition and resource plan
         run: python scripts/borromean_stage500_shard_capacity_plan.py --output /tmp/borromean_stage500_capacity_plan.json
       - uses: actions/upload-artifact@v4

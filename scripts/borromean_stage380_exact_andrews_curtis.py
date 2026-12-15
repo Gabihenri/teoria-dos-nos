@@ -85,10 +85,10 @@ def main():
       "logical_limit":"No intersection at depth at most three on each side does not disprove Andrews-Curtis equivalence or equality of normal closures.",
       "previous_stage":prev["stage"]}
     assert prev["stage"]==379
+    print(json.dumps(result,indent=2,sort_keys=True))
     cert=json.loads(CERT.read_text())
     assert cert["stage"]==380
     assert cert["candidate_states"]==len(left) and cert["wirtinger_states"]==len(right)
     assert cert["intersection_count"]==len(common)
     assert cert["bounded_ac_equivalence_found"]==(witness is not None)
-    print(json.dumps(result,indent=2,sort_keys=True))
 if __name__=="__main__": main()

@@ -1,0 +1,43 @@
+name: Borromean Stage 583-AF Exact Five-Cell Van Kampen Search
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage583af_five_cell_exact.cpp"
+      - "scripts/borromean_stage583af_finalize.py"
+      - ".github/workflows/borromean-stage583af-five-cell-exact.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify source-certified three-word target set
+        run: |
+          python - <<'PY'
+          import hashlib,json
+          from pathlib import Path
+          m=json.loads(Path("stage583ae_target_manifest.json").read_text())
+          assert hashlib.sha256(Path("stage583ae_targets.txt").read_bytes()).hexdigest()==m["targets_sha256"]
+          assert m["original_target_rows"]==45 and m["distinct_target_words"]==3
+          PY
+      - name: Compile exact C5 membership search
+        run: g++ -O3 -std=c++17 -Wall -Wextra -pedantic scripts/borromean_stage583af_five_cell_exact.cpp -o /tmp/stage583af
+      - name: Exhaustively search three distinct targets
+        run: /tmp/stage583af < stage583ae_targets.txt > stage583af_cpp_results.txt
+      - name: Independently validate exhaustive results and witnesses
+        run: python scripts/borromean_stage583af_finalize.py
+      - name: Upload Stage 583-AF exact search certificate
+        uses: actions/upload-artifact@v4
+        with:
+          name: borromean-stage583af-five-cell-exact-search
+          path: certificados/borromean_stage583af_five_cell_exact_search.json
+          if-no-files-found: error

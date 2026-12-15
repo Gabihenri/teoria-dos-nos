@@ -4,7 +4,7 @@ import json
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[1]
 T=ROOT/"certificados/borromean_stage329_explicit_wirtinger_isomorphism.json"
-B=ROOT/"certificados/borromean_stage373_braid_axis_peripheral_group.json"
+BRAID=ROOT/"certificados/borromean_stage373_braid_axis_peripheral_group.json"
 OUT=ROOT/"certificados/borromean_stage399_nielsen_transported_relators.json"
 def red(w):
  out=[]
@@ -36,7 +36,7 @@ def conjugator(u,v):
 def from_rows(rows,ix):
  return red(tuple(ix[n]*int(e) for n,e in rows))
 def main():
- t=json.loads(T.read_text());b=json.loads(B.read_text())
+ t=json.loads(T.read_text());b=json.loads(BRAID.read_text())
  # Stage 329 inverse Nielsen map psi: m -> g basis.
  psi={"m1":[("g665",1)],"m2":[("g68",-1),("g665",1)],"m3":[("g668",-1)]}
  # Re-encode the three g generators by 1,2,3 for compact free-word arithmetic.
@@ -49,8 +49,8 @@ def main():
  transported={i:sub(rs[i],psi_num) for i in (1,2,3)}
  ab=t["source_presentation"]["distinct_relators_after_tietze"]
  A=from_rows(ab[0],{"g68":2,"g665":1,"g668":3})
- B=from_rows(ab[1],{"g68":2,"g665":1,"g668":3})
- targets={"A":A,"B":B}
+ relB=from_rows(ab[1],{"g68":2,"g665":1,"g668":3})
+ targets={"A":A,"B":relB}
  comparisons={}
  for i,w in transported.items():
   comparisons[f"r{i}"]={

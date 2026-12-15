@@ -1,0 +1,1057 @@
+{
+  "stage": 317,
+  "status": "explicit_integral_filling_chain_verified",
+  "model": "compact semisimplicial Borromean core",
+  "chain_groups": {
+    "C0": 128,
+    "C1": 800,
+    "C2": 1248,
+    "C3": 576
+  },
+  "equation": "boundary_2(C) = p_direct - p_alternate",
+  "method": "Sparse mixed-integer L1 search for integer coefficients, followed by exact Python-integer verification in all 800 edge coordinates.",
+  "solver": {
+    "name": "SciPy HiGHS MILP",
+    "status": 0,
+    "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+    "objective_l1": 44
+  },
+  "checks": {
+    "one_skeleton_connected": true,
+    "spanning_tree_edges": 127,
+    "cycle_coordinates": 673,
+    "projected_boundary_matrix_shape": [
+      673,
+      1248
+    ],
+    "difference_cycle_closed": true,
+    "candidate_integral": true,
+    "projected_equation_exact": true,
+    "full_boundary_equation_exact": true,
+    "nonzero_2_simplex_coefficients": 44,
+    "full_boundary_support": 8
+  },
+  "paths": {
+    "direct_tetrahedra": [
+      0,
+      3
+    ],
+    "alternate_tetrahedra": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  "filling_2_chain": [
+    {
+      "simplex": [
+        [
+          2,
+          "v",
+          1,
+          2
+        ],
+        [
+          2,
+          "H",
+          "012"
+        ],
+        [
+          2,
+          "P"
+        ]
+      ],
+      "coefficient": -1
+    },
+    {
+      "simplex": [
+        [
+          2,
+          "v",
+          1,
+          2
+        ],
+        [
+          2,
+          "H",
+          "123"
+        ],
+        [
+          2,
+          "P"
+        ]
+      ],
+      "coefficient": 1
+    },
+    {
+      "simplex": [
+        [
+          2,
+          "l",
+          1,
+          3
+        ],
+        [
+          2,
+          "H",
+          "013"
+        ],
+        [
+          2,
+          "P"
+        ]
+      ],
+      "coefficient": 1
+    },
+    {
+      "simplex": [
+        [
+          2,
+          "l",
+          1,
+          3
+        ],
+        [
+          2,
+          "H",
+          "123"
+        ],
+        [
+          2,
+          "P"
+        ]
+      ],
+      "coefficient": -1
+    },
+    {
+      "simplex": [
+        [
+          3,
+          "v",
+          1,
+          3
+        ],
+        [
+          3,
+          "H",
+          "013"
+        ],
+        [
+          3,
+          "P"
+        ]
+      ],
+      "coefficient": 1
+    },
+    {
+      "simplex": [
+        [
+          3,
+          "v",
+          1,
+          3
+        ],
+        [
+          3,
+          "H",
+          "123"
+        ],
+        [
+          3,
+          "P"
+        ]
+      ],
+      "coefficient": -1
+    },
+    {
+      "simplex": [
+        [
+          3,
+          "l",
+          2,
+          3
+        ],
+        [
+          3,
+          "H",
+          "023"
+        ],
+        [
+          3,
+          "P"
+        ]
+      ],
+      "coefficient": -1
+    },
+    {
+      "simplex": [
+        [
+          3,
+          "l",
+          2,
+          3
+        ],
+        [
+          3,
+          "H",
+          "123"
+        ],
+        [
+          3,
+          "P"
+        ]
+      ],
+      "coefficient": 1
+    },
+    {
+      "simplex": [
+        [
+          4,
+          "v",
+          0,
+          3
+        ],
+        [
+          4,
+          "H",
+          "013"
+        ],
+        [
+          4,
+          "P"
+        ]
+      ],
+      "coefficient": -1
+    },
+    {
+      "simplex": [
+        [
+          4,
+          "v",
+          0,
+          3
+        ],
+        [
+          4,
+          "H",
+          "023"
+        ],
+        [
+          4,
+          "P"
+        ]
+      ],
+      "coefficient": 1
+    },
+    {
+      "simplex": [
+        [
+          4,
+          "v",
+          2,
+          3
+        ],
+        [
+          4,
+          "H",
+          "023"
+        ],
+        [
+          4,
+          "P"
+        ]
+      ],
+      "coefficient": -1
+    },
+    {
+      "simplex": [
+        [
+          4,
+          "v",
+          2,
+          3
+        ],
+        [
+          4,
+          "H",
+          "123"
+        ],
+        [
+          4,
+          "P"
+        ]
+      ],
+      "coefficient": 1
+    },
+    {
+      "simplex": [
+        [
+          4,
+          "l",
+          1,
+          3
+        ],
+        [
+          4,
+          "H",
+          "013"
+        ],
+        [
+          4,
+          "P"
+        ]
+      ],
+      "coefficient": 1
+    },
+    {
+      "simplex": [
+        [
+          4,
+          "l",
+          1,
+          3
+        ],
+        [
+          4,
+          "H",
+          "123"
+        ],
+        [
+          4,
+          "P"
+        ]
+      ],
+      "coefficient": -1
+    },
+    {
+      "simplex": [
+        [
+          5,
+          "v",
+          0,
+          2
+        ],
+        [
+          5,
+          "s",
+          0,
+          2,
+          3
+        ],
+        [
+          5,
+          "P"
+        ]
+      ],
+      "coefficient": -1
+    },
+    {
+      "simplex": [
+        [
+          5,
+          "v",
+          0,
+          3
+        ],
+        [
+          5,
+          "s",
+          0,
+          2,
+          3
+        ],
+        [
+          5,
+          "P"
+        ]
+      ],
+      "coefficient": 1
+    },
+    {
+      "simplex": [
+        [
+          5,
+          "v",
+          0,
+          2
+        ],
+        [
+          5,
+          "H",
+          "012"
+        ],
+        [
+          5,
+          "P"
+        ]
+      ],
+      "coefficient": 1
+    },
+    {
+      "simplex": [
+        [
+          5,
+          "v",
+          0,
+          3
+        ],
+        [
+          5,
+          "H",
+          "013"
+        ],
+        [
+          5,
+          "P"
+        ]
+      ],
+      "coefficient": -1
+    },
+    {
+      "simplex": [
+        [
+          5,
+          "v",
+          1,
+          3
+        ],
+        [
+          5,
+          "H",
+          "013"
+        ],
+        [
+          5,
+          "P"
+        ]
+      ],
+      "coefficient": 1
+    },
+    {
+      "simplex": [
+        [
+          5,
+          "v",
+          1,
+          3
+        ],
+        [
+          5,
+          "H",
+          "123"
+        ],
+        [
+          5,
+          "P"
+        ]
+      ],
+      "coefficient": -1
+    },
+    {
+      "simplex": [
+        [
+          5,
+          "l",
+          1,
+          2
+        ],
+        [
+          5,
+          "H",
+          "012"
+        ],
+        [
+          5,
+          "P"
+        ]
+      ],
+      "coefficient": -1
+    },
+    {
+      "simplex": [
+        [
+          5,
+          "l",
+          1,
+          2
+        ],
+        [
+          5,
+          "H",
+          "123"
+        ],
+        [
+          5,
+          "P"
+        ]
+      ],
+      "coefficient": 1
+    },
+    {
+      "simplex": [
+        [
+          6,
+          "v",
+          0,
+          1
+        ],
+        [
+          6,
+          "s",
+          0,
+          1,
+          2
+        ],
+        [
+          6,
+          "P"
+        ]
+      ],
+      "coefficient": -1
+    },
+    {
+      "simplex": [
+        [
+          6,
+          "v",
+          0,
+          2
+        ],
+        [
+          6,
+          "s",
+          0,
+          1,
+          2
+        ],
+        [
+          6,
+          "P"
+        ]
+      ],
+      "coefficient": 1
+    },
+    {
+      "simplex": [
+        [
+          6,
+          "v",
+          0,
+          1
+        ],
+        [
+          6,
+          "H",
+          "013"
+        ],
+        [
+          6,
+          "P"
+        ]
+      ],
+      "coefficient": 1
+    },
+    {
+      "simplex": [
+        [
+          6,
+          "v",
+          0,
+          2
+        ],
+        [
+          6,
+          "H",
+          "023"
+        ],
+        [
+          6,
+          "P"
+        ]
+      ],
+      "coefficient": -1
+    },
+    {
+      "simplex": [
+        [
+          6,
+          "v",
+          3,
+          2
+        ],
+        [
+          6,
+          "H",
+          "023"
+        ],
+        [
+          6,
+          "P"
+        ]
+      ],
+      "coefficient": 1
+    },
+    {
+      "simplex": [
+        [
+          6,
+          "v",
+          3,
+          2
+        ],
+        [
+          6,
+          "H",
+          "123"
+        ],
+        [
+          6,
+          "P"
+        ]
+      ],
+      "coefficient": -1
+    },
+    {
+      "simplex": [
+        [
+          6,
+          "l",
+          1,
+          3
+        ],
+        [
+          6,
+          "H",
+          "013"
+        ],
+        [
+          6,
+          "P"
+        ]
+      ],
+      "coefficient": -1
+    },
+    {
+      "simplex": [
+        [
+          6,
+          "l",
+          1,
+          3
+        ],
+        [
+          6,
+          "H",
+          "123"
+        ],
+        [
+          6,
+          "P"
+        ]
+      ],
+      "coefficient": 1
+    },
+    {
+      "simplex": [
+        [
+          0,
+          "v",
+          1,
+          2
+        ],
+        [
+          0,
+          "H",
+          "012"
+        ],
+        [
+          0,
+          "P"
+        ]
+      ],
+      "coefficient": -1
+    },
+    {
+      "simplex": [
+        [
+          0,
+          "v",
+          1,
+          2
+        ],
+        [
+          0,
+          "H",
+          "123"
+        ],
+        [
+          0,
+          "P"
+        ]
+      ],
+      "coefficient": 1
+    },
+    {
+      "simplex": [
+        [
+          7,
+          "v",
+          0,
+          2
+        ],
+        [
+          7,
+          "H",
+          "012"
+        ],
+        [
+          7,
+          "P"
+        ]
+      ],
+      "coefficient": 1
+    },
+    {
+      "simplex": [
+        [
+          7,
+          "v",
+          0,
+          2
+        ],
+        [
+          7,
+          "H",
+          "023"
+        ],
+        [
+          7,
+          "P"
+        ]
+      ],
+      "coefficient": -1
+    },
+    {
+      "simplex": [
+        [
+          7,
+          "v",
+          1,
+          2
+        ],
+        [
+          7,
+          "H",
+          "012"
+        ],
+        [
+          7,
+          "P"
+        ]
+      ],
+      "coefficient": -1
+    },
+    {
+      "simplex": [
+        [
+          7,
+          "v",
+          1,
+          2
+        ],
+        [
+          7,
+          "H",
+          "123"
+        ],
+        [
+          7,
+          "P"
+        ]
+      ],
+      "coefficient": 1
+    },
+    {
+      "simplex": [
+        [
+          7,
+          "l",
+          2,
+          3
+        ],
+        [
+          7,
+          "H",
+          "023"
+        ],
+        [
+          7,
+          "P"
+        ]
+      ],
+      "coefficient": 1
+    },
+    {
+      "simplex": [
+        [
+          7,
+          "l",
+          2,
+          3
+        ],
+        [
+          7,
+          "H",
+          "123"
+        ],
+        [
+          7,
+          "P"
+        ]
+      ],
+      "coefficient": -1
+    },
+    {
+      "simplex": [
+        [
+          0,
+          "l",
+          1,
+          3
+        ],
+        [
+          0,
+          "H",
+          "013"
+        ],
+        [
+          0,
+          "P"
+        ]
+      ],
+      "coefficient": 1
+    },
+    {
+      "simplex": [
+        [
+          0,
+          "l",
+          1,
+          3
+        ],
+        [
+          0,
+          "H",
+          "123"
+        ],
+        [
+          0,
+          "P"
+        ]
+      ],
+      "coefficient": -1
+    },
+    {
+      "simplex": [
+        [
+          1,
+          "v",
+          3,
+          2
+        ],
+        [
+          1,
+          "H",
+          "023"
+        ],
+        [
+          1,
+          "P"
+        ]
+      ],
+      "coefficient": 1
+    },
+    {
+      "simplex": [
+        [
+          1,
+          "v",
+          3,
+          2
+        ],
+        [
+          1,
+          "H",
+          "123"
+        ],
+        [
+          1,
+          "P"
+        ]
+      ],
+      "coefficient": -1
+    },
+    {
+      "simplex": [
+        [
+          1,
+          "l",
+          1,
+          2
+        ],
+        [
+          1,
+          "H",
+          "012"
+        ],
+        [
+          1,
+          "P"
+        ]
+      ],
+      "coefficient": -1
+    },
+    {
+      "simplex": [
+        [
+          1,
+          "l",
+          1,
+          2
+        ],
+        [
+          1,
+          "H",
+          "123"
+        ],
+        [
+          1,
+          "P"
+        ]
+      ],
+      "coefficient": 1
+    }
+  ],
+  "difference_1_chain": [
+    {
+      "simplex": [
+        [
+          2,
+          "H",
+          "012"
+        ],
+        [
+          2,
+          "P"
+        ]
+      ],
+      "coefficient": -1
+    },
+    {
+      "simplex": [
+        [
+          2,
+          "H",
+          "013"
+        ],
+        [
+          2,
+          "P"
+        ]
+      ],
+      "coefficient": 1
+    },
+    {
+      "simplex": [
+        [
+          3,
+          "H",
+          "013"
+        ],
+        [
+          3,
+          "P"
+        ]
+      ],
+      "coefficient": 1
+    },
+    {
+      "simplex": [
+        [
+          3,
+          "H",
+          "023"
+        ],
+        [
+          3,
+          "P"
+        ]
+      ],
+      "coefficient": -1
+    },
+    {
+      "simplex": [
+        [
+          0,
+          "H",
+          "012"
+        ],
+        [
+          0,
+          "P"
+        ]
+      ],
+      "coefficient": -1
+    },
+    {
+      "simplex": [
+        [
+          0,
+          "H",
+          "013"
+        ],
+        [
+          0,
+          "P"
+        ]
+      ],
+      "coefficient": 1
+    },
+    {
+      "simplex": [
+        [
+          1,
+          "H",
+          "012"
+        ],
+        [
+          1,
+          "P"
+        ]
+      ],
+      "coefficient": -1
+    },
+    {
+      "simplex": [
+        [
+          1,
+          "H",
+          "023"
+        ],
+        [
+          1,
+          "P"
+        ]
+      ],
+      "coefficient": 1
+    }
+  ],
+  "interpretation": "An explicit integral 2-chain in the finite semisimplicial chain complex has the path-difference cycle as its boundary. This certifies null-homology in the model, not null-homotopy in pi1.",
+  "limitations": [
+    "The filling is a semisimplicial 2-chain, not necessarily an embedded disk.",
+    "A 2-chain filling does not prove the loop is null-homotopic.",
+    "No marked identification with a named Wirtinger meridian is asserted."
+  ],
+  "verifier": "scripts/borromean_semisimplicial_dual_path_filling.py"
+}

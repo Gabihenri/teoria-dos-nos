@@ -1,0 +1,7104 @@
+{
+  "stage": 318,
+  "status": "REDUCTION_INCONCLUSIVE",
+  "presentation_source": "certificados/borromean_semisimplicial_pi1_presentation.json",
+  "target_source": "Etapa 314, W_d W_a^{-1}",
+  "target_initial": [
+    [
+      "g181",
+      -1
+    ],
+    [
+      "g141",
+      1
+    ],
+    [
+      "g142",
+      -1
+    ],
+    [
+      "g52",
+      1
+    ],
+    [
+      "g51",
+      -1
+    ],
+    [
+      "g581",
+      -1
+    ],
+    [
+      "g185",
+      1
+    ]
+  ],
+  "target_after_tietze": [
+    [
+      "g68",
+      -1
+    ],
+    [
+      "g665",
+      1
+    ],
+    [
+      "g668",
+      -1
+    ],
+    [
+      "g665",
+      -1
+    ],
+    [
+      "g668",
+      1
+    ],
+    [
+      "g68",
+      1
+    ]
+  ],
+  "target_residual": [
+    [
+      "g665",
+      1
+    ],
+    [
+      "g668",
+      -1
+    ],
+    [
+      "g665",
+      -1
+    ],
+    [
+      "g668",
+      1
+    ]
+  ],
+  "checks": {
+    "initial_generators_present": true,
+    "eliminations_are_single_occurrence_tietze_moves": true,
+    "eliminations_performed": 670,
+    "remaining_generators": 3,
+    "remaining_relators": 14,
+    "remaining_target_length": 4,
+    "dehn_reductions": 0
+  },
+  "eliminations": [
+    {
+      "generator": "g141",
+      "eliminated_from_relator_index": 251,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g181",
+      "eliminated_from_relator_index": 897,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g185",
+      "eliminated_from_relator_index": 897,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g52",
+      "eliminated_from_relator_index": 124,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g581",
+      "eliminated_from_relator_index": 1182,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g109",
+      "eliminated_from_relator_index": 274,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g110",
+      "eliminated_from_relator_index": 275,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g111",
+      "eliminated_from_relator_index": 276,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g112",
+      "eliminated_from_relator_index": 173,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g113",
+      "eliminated_from_relator_index": 173,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g115",
+      "eliminated_from_relator_index": 281,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g116",
+      "eliminated_from_relator_index": 282,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g117",
+      "eliminated_from_relator_index": 1067,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g118",
+      "eliminated_from_relator_index": 283,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g119",
+      "eliminated_from_relator_index": 283,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g120",
+      "eliminated_from_relator_index": 191,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g121",
+      "eliminated_from_relator_index": 191,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g123",
+      "eliminated_from_relator_index": 1063,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g124",
+      "eliminated_from_relator_index": 294,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g125",
+      "eliminated_from_relator_index": 295,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g126",
+      "eliminated_from_relator_index": 296,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g127",
+      "eliminated_from_relator_index": 443,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g128",
+      "eliminated_from_relator_index": 208,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g129",
+      "eliminated_from_relator_index": 208,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g132",
+      "eliminated_from_relator_index": 451,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g135",
+      "eliminated_from_relator_index": 208,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g137",
+      "eliminated_from_relator_index": 241,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g103",
+      "eliminated_from_relator_index": 242,
+      "occurrence_sign": -1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g104",
+      "eliminated_from_relator_index": 244,
+      "occurrence_sign": -1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g130",
+      "eliminated_from_relator_index": 269,
+      "occurrence_sign": -1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g114",
+      "eliminated_from_relator_index": 269,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g14",
+      "eliminated_from_relator_index": 147,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g140",
+      "eliminated_from_relator_index": 240,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g13",
+      "eliminated_from_relator_index": 267,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g143",
+      "eliminated_from_relator_index": 489,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g146",
+      "eliminated_from_relator_index": 280,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g15",
+      "eliminated_from_relator_index": 147,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g152",
+      "eliminated_from_relator_index": 918,
+      "occurrence_sign": -1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g154",
+      "eliminated_from_relator_index": 670,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g155",
+      "eliminated_from_relator_index": 670,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g16",
+      "eliminated_from_relator_index": 42,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g160",
+      "eliminated_from_relator_index": 1034,
+      "occurrence_sign": -1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g162",
+      "eliminated_from_relator_index": 669,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g165",
+      "eliminated_from_relator_index": 1039,
+      "occurrence_sign": -1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g147",
+      "eliminated_from_relator_index": 1039,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g166",
+      "eliminated_from_relator_index": 1039,
+      "occurrence_sign": -1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g148",
+      "eliminated_from_relator_index": 1039,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g168",
+      "eliminated_from_relator_index": 858,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g156",
+      "eliminated_from_relator_index": 989,
+      "occurrence_sign": -1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g169",
+      "eliminated_from_relator_index": 910,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g17",
+      "eliminated_from_relator_index": 42,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g176",
+      "eliminated_from_relator_index": 912,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g18",
+      "eliminated_from_relator_index": 42,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g184",
+      "eliminated_from_relator_index": 926,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g19",
+      "eliminated_from_relator_index": 42,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g224",
+      "eliminated_from_relator_index": 431,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g227",
+      "eliminated_from_relator_index": 310,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g228",
+      "eliminated_from_relator_index": 310,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g23",
+      "eliminated_from_relator_index": 269,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g230",
+      "eliminated_from_relator_index": 313,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g234",
+      "eliminated_from_relator_index": 327,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g235",
+      "eliminated_from_relator_index": 327,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g239",
+      "eliminated_from_relator_index": 340,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g24",
+      "eliminated_from_relator_index": 42,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g25",
+      "eliminated_from_relator_index": 42,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g257",
+      "eliminated_from_relator_index": 367,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g269",
+      "eliminated_from_relator_index": 406,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g273",
+      "eliminated_from_relator_index": 406,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g252",
+      "eliminated_from_relator_index": 420,
+      "occurrence_sign": -1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g226",
+      "eliminated_from_relator_index": 419,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g30",
+      "eliminated_from_relator_index": 269,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g306",
+      "eliminated_from_relator_index": 600,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g309",
+      "eliminated_from_relator_index": 491,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g312",
+      "eliminated_from_relator_index": 499,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g316",
+      "eliminated_from_relator_index": 510,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g317",
+      "eliminated_from_relator_index": 510,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g325",
+      "eliminated_from_relator_index": 529,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g339",
+      "eliminated_from_relator_index": 568,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g343",
+      "eliminated_from_relator_index": 568,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g323",
+      "eliminated_from_relator_index": 592,
+      "occurrence_sign": -1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g305",
+      "eliminated_from_relator_index": 591,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g346",
+      "eliminated_from_relator_index": 877,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g347",
+      "eliminated_from_relator_index": 876,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g349",
+      "eliminated_from_relator_index": 874,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g350",
+      "eliminated_from_relator_index": 874,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g391",
+      "eliminated_from_relator_index": 667,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g393",
+      "eliminated_from_relator_index": 669,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g396",
+      "eliminated_from_relator_index": 679,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g4",
+      "eliminated_from_relator_index": 255,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g40",
+      "eliminated_from_relator_index": 81,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g401",
+      "eliminated_from_relator_index": 691,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g402",
+      "eliminated_from_relator_index": 691,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g41",
+      "eliminated_from_relator_index": 81,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g420",
+      "eliminated_from_relator_index": 729,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g430",
+      "eliminated_from_relator_index": 767,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g433",
+      "eliminated_from_relator_index": 767,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g435",
+      "eliminated_from_relator_index": 892,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g436",
+      "eliminated_from_relator_index": 894,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g45",
+      "eliminated_from_relator_index": 81,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g454",
+      "eliminated_from_relator_index": 827,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g455",
+      "eliminated_from_relator_index": 827,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g456",
+      "eliminated_from_relator_index": 828,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g461",
+      "eliminated_from_relator_index": 849,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g476",
+      "eliminated_from_relator_index": 929,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g446",
+      "eliminated_from_relator_index": 893,
+      "occurrence_sign": -1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g355",
+      "eliminated_from_relator_index": 858,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g482",
+      "eliminated_from_relator_index": 927,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g471",
+      "eliminated_from_relator_index": 940,
+      "occurrence_sign": -1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g473",
+      "eliminated_from_relator_index": 947,
+      "occurrence_sign": -1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g474",
+      "eliminated_from_relator_index": 949,
+      "occurrence_sign": -1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g475",
+      "eliminated_from_relator_index": 950,
+      "occurrence_sign": -1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g483",
+      "eliminated_from_relator_index": 187,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g489",
+      "eliminated_from_relator_index": 190,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g50",
+      "eliminated_from_relator_index": 114,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g42",
+      "eliminated_from_relator_index": 138,
+      "occurrence_sign": -1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g21",
+      "eliminated_from_relator_index": 138,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g502",
+      "eliminated_from_relator_index": 159,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g504",
+      "eliminated_from_relator_index": 191,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g250",
+      "eliminated_from_relator_index": 308,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g267",
+      "eliminated_from_relator_index": 351,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g337",
+      "eliminated_from_relator_index": 511,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g345",
+      "eliminated_from_relator_index": 599,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g329",
+      "eliminated_from_relator_index": 583,
+      "occurrence_sign": -1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g336",
+      "eliminated_from_relator_index": 597,
+      "occurrence_sign": -1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g409",
+      "eliminated_from_relator_index": 671,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g427",
+      "eliminated_from_relator_index": 709,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g447",
+      "eliminated_from_relator_index": 840,
+      "occurrence_sign": -1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g438",
+      "eliminated_from_relator_index": 872,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g457",
+      "eliminated_from_relator_index": 812,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g354",
+      "eliminated_from_relator_index": 810,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g370",
+      "eliminated_from_relator_index": 661,
+      "occurrence_sign": -1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g372",
+      "eliminated_from_relator_index": 661,
+      "occurrence_sign": -1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g384",
+      "eliminated_from_relator_index": 700,
+      "occurrence_sign": -1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g407",
+      "eliminated_from_relator_index": 662,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g362",
+      "eliminated_from_relator_index": 637,
+      "occurrence_sign": -1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g377",
+      "eliminated_from_relator_index": 713,
+      "occurrence_sign": -1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g360",
+      "eliminated_from_relator_index": 711,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g389",
+      "eliminated_from_relator_index": 634,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g358",
+      "eliminated_from_relator_index": 628,
+      "occurrence_sign": -1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g376",
+      "eliminated_from_relator_index": 705,
+      "occurrence_sign": -1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g359",
+      "eliminated_from_relator_index": 707,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g390",
+      "eliminated_from_relator_index": 628,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g405",
+      "eliminated_from_relator_index": 628,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g367",
+      "eliminated_from_relator_index": 645,
+      "occurrence_sign": -1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g381",
+      "eliminated_from_relator_index": 716,
+      "occurrence_sign": -1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g412",
+      "eliminated_from_relator_index": 666,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g423",
+      "eliminated_from_relator_index": 666,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g424",
+      "eliminated_from_relator_index": 667,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g464",
+      "eliminated_from_relator_index": 805,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g479",
+      "eliminated_from_relator_index": 830,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g53",
+      "eliminated_from_relator_index": 114,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g34",
+      "eliminated_from_relator_index": 125,
+      "occurrence_sign": -1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g3",
+      "eliminated_from_relator_index": 124,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g39",
+      "eliminated_from_relator_index": 133,
+      "occurrence_sign": -1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g12",
+      "eliminated_from_relator_index": 132,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g44",
+      "eliminated_from_relator_index": 135,
+      "occurrence_sign": -1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g49",
+      "eliminated_from_relator_index": 139,
+      "occurrence_sign": -1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g31",
+      "eliminated_from_relator_index": 139,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g536",
+      "eliminated_from_relator_index": 992,
+      "occurrence_sign": -1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g495",
+      "eliminated_from_relator_index": 957,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g517",
+      "eliminated_from_relator_index": 990,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g518",
+      "eliminated_from_relator_index": 990,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g544",
+      "eliminated_from_relator_index": 1006,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g545",
+      "eliminated_from_relator_index": 1006,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g546",
+      "eliminated_from_relator_index": 897,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g511",
+      "eliminated_from_relator_index": 898,
+      "occurrence_sign": -1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g492",
+      "eliminated_from_relator_index": 898,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g547",
+      "eliminated_from_relator_index": 897,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g550",
+      "eliminated_from_relator_index": 1010,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g551",
+      "eliminated_from_relator_index": 1010,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g552",
+      "eliminated_from_relator_index": 908,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g553",
+      "eliminated_from_relator_index": 908,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g555",
+      "eliminated_from_relator_index": 1010,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g556",
+      "eliminated_from_relator_index": 1010,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g557",
+      "eliminated_from_relator_index": 1010,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g558",
+      "eliminated_from_relator_index": 1010,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g565",
+      "eliminated_from_relator_index": 997,
+      "occurrence_sign": -1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g542",
+      "eliminated_from_relator_index": 996,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g567",
+      "eliminated_from_relator_index": 938,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g533",
+      "eliminated_from_relator_index": 940,
+      "occurrence_sign": -1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g512",
+      "eliminated_from_relator_index": 975,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g548",
+      "eliminated_from_relator_index": 897,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g568",
+      "eliminated_from_relator_index": 162,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g569",
+      "eliminated_from_relator_index": 936,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g570",
+      "eliminated_from_relator_index": 937,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g571",
+      "eliminated_from_relator_index": 997,
+      "occurrence_sign": -1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g549",
+      "eliminated_from_relator_index": 996,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g573",
+      "eliminated_from_relator_index": 936,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g577",
+      "eliminated_from_relator_index": 1002,
+      "occurrence_sign": -1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g541",
+      "eliminated_from_relator_index": 936,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g249",
+      "eliminated_from_relator_index": 283,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g297",
+      "eliminated_from_relator_index": 497,
+      "occurrence_sign": -1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g285",
+      "eliminated_from_relator_index": 532,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g308",
+      "eliminated_from_relator_index": 457,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g324",
+      "eliminated_from_relator_index": 494,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g342",
+      "eliminated_from_relator_index": 530,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g561",
+      "eliminated_from_relator_index": 887,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g580",
+      "eliminated_from_relator_index": 955,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g582",
+      "eliminated_from_relator_index": 955,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g566",
+      "eliminated_from_relator_index": 975,
+      "occurrence_sign": -1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g543",
+      "eliminated_from_relator_index": 974,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g572",
+      "eliminated_from_relator_index": 977,
+      "occurrence_sign": -1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g554",
+      "eliminated_from_relator_index": 976,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g585",
+      "eliminated_from_relator_index": 178,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g248",
+      "eliminated_from_relator_index": 279,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g321",
+      "eliminated_from_relator_index": 478,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g448",
+      "eliminated_from_relator_index": 787,
+      "occurrence_sign": -1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g439",
+      "eliminated_from_relator_index": 814,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g458",
+      "eliminated_from_relator_index": 762,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g177",
+      "eliminated_from_relator_index": 759,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g196",
+      "eliminated_from_relator_index": 271,
+      "occurrence_sign": -1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g197",
+      "eliminated_from_relator_index": 271,
+      "occurrence_sign": -1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g242",
+      "eliminated_from_relator_index": 273,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g187",
+      "eliminated_from_relator_index": 255,
+      "occurrence_sign": -1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g223",
+      "eliminated_from_relator_index": 252,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g465",
+      "eliminated_from_relator_index": 775,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g480",
+      "eliminated_from_relator_index": 797,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g588",
+      "eliminated_from_relator_index": 181,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g589",
+      "eliminated_from_relator_index": 487,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g591",
+      "eliminated_from_relator_index": 519,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g209",
+      "eliminated_from_relator_index": 298,
+      "occurrence_sign": -1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g238",
+      "eliminated_from_relator_index": 296,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g299",
+      "eliminated_from_relator_index": 490,
+      "occurrence_sign": -1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g327",
+      "eliminated_from_relator_index": 488,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g54",
+      "eliminated_from_relator_index": 521,
+      "occurrence_sign": -1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g590",
+      "eliminated_from_relator_index": 488,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g48",
+      "eliminated_from_relator_index": 492,
+      "occurrence_sign": -1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g594",
+      "eliminated_from_relator_index": 183,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g204",
+      "eliminated_from_relator_index": 284,
+      "occurrence_sign": -1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g233",
+      "eliminated_from_relator_index": 282,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g289",
+      "eliminated_from_relator_index": 457,
+      "occurrence_sign": -1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g313",
+      "eliminated_from_relator_index": 454,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g452",
+      "eliminated_from_relator_index": 773,
+      "occurrence_sign": -1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g469",
+      "eliminated_from_relator_index": 771,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g478",
+      "eliminated_from_relator_index": 796,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g463",
+      "eliminated_from_relator_index": 811,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g596",
+      "eliminated_from_relator_index": 197,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g58",
+      "eliminated_from_relator_index": 666,
+      "occurrence_sign": -1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g151",
+      "eliminated_from_relator_index": 553,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g484",
+      "eliminated_from_relator_index": 553,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g505",
+      "eliminated_from_relator_index": 825,
+      "occurrence_sign": -1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g486",
+      "eliminated_from_relator_index": 825,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g529",
+      "eliminated_from_relator_index": 861,
+      "occurrence_sign": -1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g595",
+      "eliminated_from_relator_index": 654,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g597",
+      "eliminated_from_relator_index": 242,
+      "occurrence_sign": -1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g600",
+      "eliminated_from_relator_index": 252,
+      "occurrence_sign": -1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g605",
+      "eliminated_from_relator_index": 205,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g606",
+      "eliminated_from_relator_index": 402,
+      "occurrence_sign": -1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g608",
+      "eliminated_from_relator_index": 406,
+      "occurrence_sign": -1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g609",
+      "eliminated_from_relator_index": 172,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g61",
+      "eliminated_from_relator_index": 552,
+      "occurrence_sign": -1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g509",
+      "eliminated_from_relator_index": 552,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g310",
+      "eliminated_from_relator_index": 438,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g326",
+      "eliminated_from_relator_index": 470,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g531",
+      "eliminated_from_relator_index": 436,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g604",
+      "eliminated_from_relator_index": 397,
+      "occurrence_sign": -1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g607",
+      "eliminated_from_relator_index": 402,
+      "occurrence_sign": -1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g610",
+      "eliminated_from_relator_index": 171,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g612",
+      "eliminated_from_relator_index": 402,
+      "occurrence_sign": -1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g613",
+      "eliminated_from_relator_index": 169,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g614",
+      "eliminated_from_relator_index": 169,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g615",
+      "eliminated_from_relator_index": 176,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g617",
+      "eliminated_from_relator_index": 178,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g619",
+      "eliminated_from_relator_index": 179,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g453",
+      "eliminated_from_relator_index": 736,
+      "occurrence_sign": -1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g444",
+      "eliminated_from_relator_index": 757,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g462",
+      "eliminated_from_relator_index": 712,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g470",
+      "eliminated_from_relator_index": 732,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g62",
+      "eliminated_from_relator_index": 533,
+      "occurrence_sign": -1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g620",
+      "eliminated_from_relator_index": 175,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g622",
+      "eliminated_from_relator_index": 175,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g625",
+      "eliminated_from_relator_index": 165,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g628",
+      "eliminated_from_relator_index": 145,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g632",
+      "eliminated_from_relator_index": 5,
+      "occurrence_sign": -1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g633",
+      "eliminated_from_relator_index": 5,
+      "occurrence_sign": -1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g634",
+      "eliminated_from_relator_index": 7,
+      "occurrence_sign": -1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g635",
+      "eliminated_from_relator_index": 8,
+      "occurrence_sign": -1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g636",
+      "eliminated_from_relator_index": 7,
+      "occurrence_sign": -1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g645",
+      "eliminated_from_relator_index": 22,
+      "occurrence_sign": -1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g646",
+      "eliminated_from_relator_index": 22,
+      "occurrence_sign": -1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g650",
+      "eliminated_from_relator_index": 26,
+      "occurrence_sign": -1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g623",
+      "eliminated_from_relator_index": 27,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g651",
+      "eliminated_from_relator_index": 26,
+      "occurrence_sign": -1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g652",
+      "eliminated_from_relator_index": 26,
+      "occurrence_sign": -1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g653",
+      "eliminated_from_relator_index": 26,
+      "occurrence_sign": -1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g626",
+      "eliminated_from_relator_index": 27,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g655",
+      "eliminated_from_relator_index": 26,
+      "occurrence_sign": -1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g656",
+      "eliminated_from_relator_index": 26,
+      "occurrence_sign": -1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g657",
+      "eliminated_from_relator_index": 28,
+      "occurrence_sign": -1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g629",
+      "eliminated_from_relator_index": 29,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g394",
+      "eliminated_from_relator_index": 523,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g365",
+      "eliminated_from_relator_index": 524,
+      "occurrence_sign": -1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g392",
+      "eliminated_from_relator_index": 523,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g658",
+      "eliminated_from_relator_index": 28,
+      "occurrence_sign": -1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g659",
+      "eliminated_from_relator_index": 28,
+      "occurrence_sign": -1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g661",
+      "eliminated_from_relator_index": 32,
+      "occurrence_sign": -1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g662",
+      "eliminated_from_relator_index": 33,
+      "occurrence_sign": -1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g667",
+      "eliminated_from_relator_index": 43,
+      "occurrence_sign": -1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g669",
+      "eliminated_from_relator_index": 46,
+      "occurrence_sign": -1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g67",
+      "eliminated_from_relator_index": 517,
+      "occurrence_sign": -1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g670",
+      "eliminated_from_relator_index": 46,
+      "occurrence_sign": -1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g671",
+      "eliminated_from_relator_index": 47,
+      "occurrence_sign": -1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g69",
+      "eliminated_from_relator_index": 165,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g70",
+      "eliminated_from_relator_index": 151,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g71",
+      "eliminated_from_relator_index": 164,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g73",
+      "eliminated_from_relator_index": 240,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g74",
+      "eliminated_from_relator_index": 152,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g75",
+      "eliminated_from_relator_index": 258,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g76",
+      "eliminated_from_relator_index": 268,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g77",
+      "eliminated_from_relator_index": 313,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g78",
+      "eliminated_from_relator_index": 313,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g638",
+      "eliminated_from_relator_index": 317,
+      "occurrence_sign": -1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g575",
+      "eliminated_from_relator_index": 318,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g8",
+      "eliminated_from_relator_index": 72,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g80",
+      "eliminated_from_relator_index": 88,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g81",
+      "eliminated_from_relator_index": 90,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g82",
+      "eliminated_from_relator_index": 309,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g83",
+      "eliminated_from_relator_index": 111,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g84",
+      "eliminated_from_relator_index": 111,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g85",
+      "eliminated_from_relator_index": 307,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g86",
+      "eliminated_from_relator_index": 102,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g441",
+      "eliminated_from_relator_index": 591,
+      "occurrence_sign": -1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g459",
+      "eliminated_from_relator_index": 590,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g87",
+      "eliminated_from_relator_index": 104,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g442",
+      "eliminated_from_relator_index": 590,
+      "occurrence_sign": -1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g460",
+      "eliminated_from_relator_index": 589,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g88",
+      "eliminated_from_relator_index": 82,
+      "occurrence_sign": -1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g89",
+      "eliminated_from_relator_index": 82,
+      "occurrence_sign": -1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g9",
+      "eliminated_from_relator_index": 72,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g92",
+      "eliminated_from_relator_index": 83,
+      "occurrence_sign": -1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g93",
+      "eliminated_from_relator_index": 83,
+      "occurrence_sign": -1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g94",
+      "eliminated_from_relator_index": 83,
+      "occurrence_sign": -1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g95",
+      "eliminated_from_relator_index": 83,
+      "occurrence_sign": -1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g96",
+      "eliminated_from_relator_index": 83,
+      "occurrence_sign": -1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g97",
+      "eliminated_from_relator_index": 334,
+      "occurrence_sign": 1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g98",
+      "eliminated_from_relator_index": 83,
+      "occurrence_sign": -1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g99",
+      "eliminated_from_relator_index": 83,
+      "occurrence_sign": -1,
+      "substitution_length": 0,
+      "expression": []
+    },
+    {
+      "generator": "g142",
+      "eliminated_from_relator_index": 99,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g631",
+          -1
+        ]
+      ]
+    },
+    {
+      "generator": "g51",
+      "eliminated_from_relator_index": 50,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g507",
+          -1
+        ]
+      ]
+    },
+    {
+      "generator": "g507",
+      "eliminated_from_relator_index": 59,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g516",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g516",
+      "eliminated_from_relator_index": 63,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g32",
+          -1
+        ]
+      ]
+    },
+    {
+      "generator": "g32",
+      "eliminated_from_relator_index": 31,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g490",
+          -1
+        ]
+      ]
+    },
+    {
+      "generator": "g490",
+      "eliminated_from_relator_index": 4,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g672",
+          -1
+        ]
+      ]
+    },
+    {
+      "generator": "g631",
+      "eliminated_from_relator_index": 2,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g2",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g2",
+      "eliminated_from_relator_index": 2,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g22",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g22",
+      "eliminated_from_relator_index": 3,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g611",
+          -1
+        ]
+      ]
+    },
+    {
+      "generator": "g611",
+      "eliminated_from_relator_index": 2,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g673",
+          -1
+        ]
+      ]
+    },
+    {
+      "generator": "g672",
+      "eliminated_from_relator_index": 59,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g35",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g35",
+      "eliminated_from_relator_index": 58,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g5",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g5",
+      "eliminated_from_relator_index": 61,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g37",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g37",
+      "eliminated_from_relator_index": 36,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g494",
+          -1
+        ]
+      ]
+    },
+    {
+      "generator": "g494",
+      "eliminated_from_relator_index": 16,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g10",
+          -1
+        ]
+      ]
+    },
+    {
+      "generator": "g10",
+      "eliminated_from_relator_index": 60,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g559",
+          -1
+        ]
+      ]
+    },
+    {
+      "generator": "g559",
+      "eliminated_from_relator_index": 601,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g506",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g506",
+      "eliminated_from_relator_index": 600,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g487",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g487",
+      "eliminated_from_relator_index": 133,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g601",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g601",
+      "eliminated_from_relator_index": 140,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g602",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g602",
+      "eliminated_from_relator_index": 159,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g144",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g144",
+      "eliminated_from_relator_index": 292,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g28",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g28",
+      "eliminated_from_relator_index": 278,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g586",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g586",
+      "eliminated_from_relator_index": 276,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g20",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g20",
+      "eliminated_from_relator_index": 379,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g60",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g60",
+      "eliminated_from_relator_index": 380,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g164",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g164",
+      "eliminated_from_relator_index": 401,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g66",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g66",
+      "eliminated_from_relator_index": 593,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g515",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g515",
+      "eliminated_from_relator_index": 613,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g530",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g530",
+      "eliminated_from_relator_index": 613,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g574",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g574",
+      "eliminated_from_relator_index": 619,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g535",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g673",
+      "eliminated_from_relator_index": 1,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g630",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g630",
+      "eliminated_from_relator_index": 4,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g639",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g639",
+      "eliminated_from_relator_index": 3,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g7",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g7",
+      "eliminated_from_relator_index": 8,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g643",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g643",
+      "eliminated_from_relator_index": 10,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g27",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g27",
+      "eliminated_from_relator_index": 15,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g627",
+          -1
+        ]
+      ]
+    },
+    {
+      "generator": "g627",
+      "eliminated_from_relator_index": 15,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g29",
+          -1
+        ]
+      ]
+    },
+    {
+      "generator": "g29",
+      "eliminated_from_relator_index": 10,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g644",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g644",
+      "eliminated_from_relator_index": 9,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g618",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g618",
+      "eliminated_from_relator_index": 8,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g642",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g642",
+      "eliminated_from_relator_index": 7,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g6",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g6",
+      "eliminated_from_relator_index": 2,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g637",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g637",
+      "eliminated_from_relator_index": 13,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g33",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g33",
+      "eliminated_from_relator_index": 11,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g660",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g660",
+      "eliminated_from_relator_index": 11,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g43",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g43",
+      "eliminated_from_relator_index": 13,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g663",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g663",
+      "eliminated_from_relator_index": 12,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g36",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g36",
+      "eliminated_from_relator_index": 15,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g666",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g666",
+      "eliminated_from_relator_index": 15,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g47",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g47",
+      "eliminated_from_relator_index": 30,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g90",
+          -1
+        ]
+      ]
+    },
+    {
+      "generator": "g90",
+      "eliminated_from_relator_index": 29,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g485",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g485",
+      "eliminated_from_relator_index": 32,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g101",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g101",
+      "eliminated_from_relator_index": 31,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g122",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g122",
+      "eliminated_from_relator_index": 29,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g100",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g100",
+      "eliminated_from_relator_index": 29,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g498",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g498",
+      "eliminated_from_relator_index": 29,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g102",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g102",
+      "eliminated_from_relator_index": 29,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g136",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g136",
+      "eliminated_from_relator_index": 31,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g106",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g106",
+      "eliminated_from_relator_index": 29,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g131",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g131",
+      "eliminated_from_relator_index": 29,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g133",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g133",
+      "eliminated_from_relator_index": 29,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g107",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g107",
+      "eliminated_from_relator_index": 29,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g134",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g134",
+      "eliminated_from_relator_index": 29,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g108",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g108",
+      "eliminated_from_relator_index": 29,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g599",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g599",
+      "eliminated_from_relator_index": 29,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g139",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g139",
+      "eliminated_from_relator_index": 29,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g624",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g624",
+      "eliminated_from_relator_index": 29,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g647",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g647",
+      "eliminated_from_relator_index": 29,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g79",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g79",
+      "eliminated_from_relator_index": 29,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g138",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g138",
+      "eliminated_from_relator_index": 29,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g598",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g598",
+      "eliminated_from_relator_index": 29,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g72",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g72",
+      "eliminated_from_relator_index": 72,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g210",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g210",
+      "eliminated_from_relator_index": 70,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g240",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g240",
+      "eliminated_from_relator_index": 105,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g221",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g221",
+      "eliminated_from_relator_index": 103,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g260",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g260",
+      "eliminated_from_relator_index": 135,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g270",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g270",
+      "eliminated_from_relator_index": 165,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g654",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g654",
+      "eliminated_from_relator_index": 164,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g91",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g91",
+      "eliminated_from_relator_index": 222,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g302",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g302",
+      "eliminated_from_relator_index": 220,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g330",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g330",
+      "eliminated_from_relator_index": 220,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g332",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g332",
+      "eliminated_from_relator_index": 274,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g59",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g59",
+      "eliminated_from_relator_index": 274,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g153",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g153",
+      "eliminated_from_relator_index": 274,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g163",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g163",
+      "eliminated_from_relator_index": 277,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g63",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g63",
+      "eliminated_from_relator_index": 275,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g157",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g157",
+      "eliminated_from_relator_index": 275,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g158",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g158",
+      "eliminated_from_relator_index": 275,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g64",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g64",
+      "eliminated_from_relator_index": 275,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g159",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g159",
+      "eliminated_from_relator_index": 290,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g408",
+          -1
+        ]
+      ]
+    },
+    {
+      "generator": "g408",
+      "eliminated_from_relator_index": 298,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g369",
+          -1
+        ]
+      ]
+    },
+    {
+      "generator": "g369",
+      "eliminated_from_relator_index": 296,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g397",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g397",
+      "eliminated_from_relator_index": 292,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g352",
+          -1
+        ]
+      ]
+    },
+    {
+      "generator": "g352",
+      "eliminated_from_relator_index": 291,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g366",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g366",
+      "eliminated_from_relator_index": 301,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g374",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g374",
+      "eliminated_from_relator_index": 299,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g400",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g400",
+      "eliminated_from_relator_index": 316,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g417",
+          -1
+        ]
+      ]
+    },
+    {
+      "generator": "g417",
+      "eliminated_from_relator_index": 320,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g383",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g383",
+      "eliminated_from_relator_index": 342,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g429",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g429",
+      "eliminated_from_relator_index": 374,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g193",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g193",
+      "eliminated_from_relator_index": 380,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g171",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g171",
+      "eliminated_from_relator_index": 389,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g440",
+          -1
+        ]
+      ]
+    },
+    {
+      "generator": "g440",
+      "eliminated_from_relator_index": 389,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g351",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g351",
+      "eliminated_from_relator_index": 286,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g363",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g363",
+      "eliminated_from_relator_index": 285,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g278",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g278",
+      "eliminated_from_relator_index": 192,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g290",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g290",
+      "eliminated_from_relator_index": 192,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g291",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g291",
+      "eliminated_from_relator_index": 192,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g320",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g320",
+      "eliminated_from_relator_index": 179,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g283",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g283",
+      "eliminated_from_relator_index": 281,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g364",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g364",
+      "eliminated_from_relator_index": 282,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g404",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g404",
+      "eliminated_from_relator_index": 275,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g357",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g357",
+      "eliminated_from_relator_index": 274,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g388",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g388",
+      "eliminated_from_relator_index": 384,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g466",
+          -1
+        ]
+      ]
+    },
+    {
+      "generator": "g466",
+      "eliminated_from_relator_index": 384,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g467",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g467",
+      "eliminated_from_relator_index": 384,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g449",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g449",
+      "eliminated_from_relator_index": 384,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g468",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g468",
+      "eliminated_from_relator_index": 384,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g450",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g450",
+      "eliminated_from_relator_index": 387,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g481",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g481",
+      "eliminated_from_relator_index": 390,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g477",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g477",
+      "eliminated_from_relator_index": 396,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g161",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g161",
+      "eliminated_from_relator_index": 395,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g105",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g1",
+      "eliminated_from_relator_index": 165,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g583",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g11",
+      "eliminated_from_relator_index": 173,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g150",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g145",
+      "eliminated_from_relator_index": 86,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g603",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g149",
+      "eliminated_from_relator_index": 166,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g583",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g150",
+      "eliminated_from_relator_index": 241,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g303",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g167",
+      "eliminated_from_relator_index": 274,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g65",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g170",
+      "eliminated_from_relator_index": 30,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g186",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g172",
+      "eliminated_from_relator_index": 33,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g190",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g173",
+      "eliminated_from_relator_index": 33,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g189",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g174",
+      "eliminated_from_relator_index": 36,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g192",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g175",
+      "eliminated_from_relator_index": 37,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g192",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g178",
+      "eliminated_from_relator_index": 40,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g229",
+          -1
+        ]
+      ]
+    },
+    {
+      "generator": "g179",
+      "eliminated_from_relator_index": 46,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g201",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g180",
+      "eliminated_from_relator_index": 46,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g200",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g182",
+      "eliminated_from_relator_index": 53,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g206",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g183",
+      "eliminated_from_relator_index": 53,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g205",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g186",
+      "eliminated_from_relator_index": 29,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g222",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g188",
+      "eliminated_from_relator_index": 30,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g243",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g189",
+      "eliminated_from_relator_index": 31,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g191",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g190",
+      "eliminated_from_relator_index": 31,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g244",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g191",
+      "eliminated_from_relator_index": 31,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g245",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g192",
+      "eliminated_from_relator_index": 32,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g195",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g194",
+      "eliminated_from_relator_index": 32,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g246",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g195",
+      "eliminated_from_relator_index": 32,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g247",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g198",
+      "eliminated_from_relator_index": 32,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g229",
+          -1
+        ]
+      ]
+    },
+    {
+      "generator": "g199",
+      "eliminated_from_relator_index": 34,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g229",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g200",
+      "eliminated_from_relator_index": 36,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g202",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g201",
+      "eliminated_from_relator_index": 36,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g244",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g202",
+      "eliminated_from_relator_index": 36,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g245",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g203",
+      "eliminated_from_relator_index": 36,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g232",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g206",
+      "eliminated_from_relator_index": 41,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g246",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g207",
+      "eliminated_from_relator_index": 41,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g247",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g208",
+      "eliminated_from_relator_index": 41,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g237",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g211",
+      "eliminated_from_relator_index": 44,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g251",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g212",
+      "eliminated_from_relator_index": 47,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g245",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g213",
+      "eliminated_from_relator_index": 48,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g247",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g214",
+      "eliminated_from_relator_index": 49,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g253",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g215",
+      "eliminated_from_relator_index": 51,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g253",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g216",
+      "eliminated_from_relator_index": 53,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g254",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g217",
+      "eliminated_from_relator_index": 56,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g245",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g218",
+      "eliminated_from_relator_index": 57,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g256",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g219",
+      "eliminated_from_relator_index": 62,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g264",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g220",
+      "eliminated_from_relator_index": 62,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g259",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g222",
+      "eliminated_from_relator_index": 44,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g251",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g225",
+      "eliminated_from_relator_index": 90,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g272",
+          -1
+        ]
+      ]
+    },
+    {
+      "generator": "g229",
+      "eliminated_from_relator_index": 32,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g243",
+          -1
+        ]
+      ]
+    },
+    {
+      "generator": "g231",
+      "eliminated_from_relator_index": 32,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g493",
+          -1
+        ]
+      ]
+    },
+    {
+      "generator": "g232",
+      "eliminated_from_relator_index": 76,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g256",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g236",
+      "eliminated_from_relator_index": 35,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g503",
+          -1
+        ]
+      ]
+    },
+    {
+      "generator": "g237",
+      "eliminated_from_relator_index": 38,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g241",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g241",
+      "eliminated_from_relator_index": 39,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g497",
+          -1
+        ]
+      ]
+    },
+    {
+      "generator": "g243",
+      "eliminated_from_relator_index": 32,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g493",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g244",
+      "eliminated_from_relator_index": 312,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g437",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g245",
+      "eliminated_from_relator_index": 40,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g263",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g246",
+      "eliminated_from_relator_index": 144,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g298",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g247",
+      "eliminated_from_relator_index": 40,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g264",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g251",
+      "eliminated_from_relator_index": 38,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g262",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g253",
+      "eliminated_from_relator_index": 40,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g262",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g254",
+      "eliminated_from_relator_index": 42,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g255",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g255",
+      "eliminated_from_relator_index": 42,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g266",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g256",
+      "eliminated_from_relator_index": 44,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g265",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g258",
+      "eliminated_from_relator_index": 44,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g503",
+          -1
+        ]
+      ]
+    },
+    {
+      "generator": "g259",
+      "eliminated_from_relator_index": 46,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g261",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g26",
+      "eliminated_from_relator_index": 5,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g641",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g261",
+      "eliminated_from_relator_index": 45,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g266",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g262",
+      "eliminated_from_relator_index": 40,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g265",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g263",
+      "eliminated_from_relator_index": 94,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g279",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g264",
+      "eliminated_from_relator_index": 98,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g282",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g265",
+      "eliminated_from_relator_index": 45,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g271",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g266",
+      "eliminated_from_relator_index": 53,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g272",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g268",
+      "eliminated_from_relator_index": 48,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g271",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g272",
+      "eliminated_from_relator_index": 51,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g274",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g274",
+      "eliminated_from_relator_index": 53,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g528",
+          -1
+        ]
+      ]
+    },
+    {
+      "generator": "g275",
+      "eliminated_from_relator_index": 72,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g280",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g276",
+      "eliminated_from_relator_index": 74,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g282",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g277",
+      "eliminated_from_relator_index": 78,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g286",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g279",
+      "eliminated_from_relator_index": 76,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g284",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g280",
+      "eliminated_from_relator_index": 93,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g294",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g281",
+      "eliminated_from_relator_index": 73,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g319",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g282",
+      "eliminated_from_relator_index": 93,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g295",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g284",
+      "eliminated_from_relator_index": 74,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g493",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g286",
+      "eliminated_from_relator_index": 75,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g287",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g287",
+      "eliminated_from_relator_index": 76,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g319",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g288",
+      "eliminated_from_relator_index": 76,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g311",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g292",
+      "eliminated_from_relator_index": 80,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g315",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g293",
+      "eliminated_from_relator_index": 84,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g493",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g294",
+      "eliminated_from_relator_index": 86,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g334",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g295",
+      "eliminated_from_relator_index": 86,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g335",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g296",
+      "eliminated_from_relator_index": 86,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g493",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g298",
+      "eliminated_from_relator_index": 88,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g334",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g300",
+      "eliminated_from_relator_index": 88,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g328",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g301",
+      "eliminated_from_relator_index": 92,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g335",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g303",
+      "eliminated_from_relator_index": 92,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g331",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g304",
+      "eliminated_from_relator_index": 108,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g322",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g307",
+      "eliminated_from_relator_index": 109,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g344",
+          -1
+        ]
+      ]
+    },
+    {
+      "generator": "g311",
+      "eliminated_from_relator_index": 76,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g314",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g314",
+      "eliminated_from_relator_index": 77,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g593",
+          -1
+        ]
+      ]
+    },
+    {
+      "generator": "g315",
+      "eliminated_from_relator_index": 78,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g318",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g318",
+      "eliminated_from_relator_index": 78,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g584",
+          -1
+        ]
+      ]
+    },
+    {
+      "generator": "g319",
+      "eliminated_from_relator_index": 158,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g416",
+          -1
+        ]
+      ]
+    },
+    {
+      "generator": "g322",
+      "eliminated_from_relator_index": 104,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g528",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g328",
+      "eliminated_from_relator_index": 84,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g593",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g331",
+      "eliminated_from_relator_index": 88,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g338",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g333",
+      "eliminated_from_relator_index": 80,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g493",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g334",
+      "eliminated_from_relator_index": 120,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g386",
+          -1
+        ]
+      ]
+    },
+    {
+      "generator": "g338",
+      "eliminated_from_relator_index": 82,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g593",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g340",
+      "eliminated_from_relator_index": 89,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g593",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g341",
+      "eliminated_from_relator_index": 95,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g593",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g344",
+      "eliminated_from_relator_index": 89,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g593",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g348",
+      "eliminated_from_relator_index": 107,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g387",
+          -1
+        ]
+      ]
+    },
+    {
+      "generator": "g353",
+      "eliminated_from_relator_index": 115,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g399",
+          -1
+        ]
+      ]
+    },
+    {
+      "generator": "g356",
+      "eliminated_from_relator_index": 105,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g387",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g361",
+      "eliminated_from_relator_index": 108,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g406",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g368",
+      "eliminated_from_relator_index": 109,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g395",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g371",
+      "eliminated_from_relator_index": 113,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g406",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g373",
+      "eliminated_from_relator_index": 113,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g399",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g375",
+      "eliminated_from_relator_index": 116,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g411",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g378",
+      "eliminated_from_relator_index": 121,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g422",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g379",
+      "eliminated_from_relator_index": 121,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g413",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g38",
+      "eliminated_from_relator_index": 76,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g587",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g380",
+      "eliminated_from_relator_index": 122,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g414",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g382",
+      "eliminated_from_relator_index": 125,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g416",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g385",
+      "eliminated_from_relator_index": 129,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g419",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g386",
+      "eliminated_from_relator_index": 116,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g410",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g387",
+      "eliminated_from_relator_index": 116,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g411",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g395",
+      "eliminated_from_relator_index": 109,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g398",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g398",
+      "eliminated_from_relator_index": 109,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g621",
+          -1
+        ]
+      ]
+    },
+    {
+      "generator": "g399",
+      "eliminated_from_relator_index": 124,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g419",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g403",
+      "eliminated_from_relator_index": 111,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g616",
+          -1
+        ]
+      ]
+    },
+    {
+      "generator": "g406",
+      "eliminated_from_relator_index": 131,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g432",
+          -1
+        ]
+      ]
+    },
+    {
+      "generator": "g411",
+      "eliminated_from_relator_index": 112,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g422",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g413",
+      "eliminated_from_relator_index": 114,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g415",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g414",
+      "eliminated_from_relator_index": 115,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g415",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g415",
+      "eliminated_from_relator_index": 114,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g425",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g416",
+      "eliminated_from_relator_index": 116,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g418",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g418",
+      "eliminated_from_relator_index": 116,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g425",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g419",
+      "eliminated_from_relator_index": 119,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g426",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g421",
+      "eliminated_from_relator_index": 119,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g616",
+          -1
+        ]
+      ]
+    },
+    {
+      "generator": "g422",
+      "eliminated_from_relator_index": 167,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g437",
+          -1
+        ]
+      ]
+    },
+    {
+      "generator": "g425",
+      "eliminated_from_relator_index": 121,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g431",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g426",
+      "eliminated_from_relator_index": 163,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g443",
+          -1
+        ]
+      ]
+    },
+    {
+      "generator": "g428",
+      "eliminated_from_relator_index": 125,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g431",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g431",
+      "eliminated_from_relator_index": 125,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g434",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g432",
+      "eliminated_from_relator_index": 125,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g434",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g434",
+      "eliminated_from_relator_index": 129,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g641",
+          -1
+        ]
+      ]
+    },
+    {
+      "generator": "g437",
+      "eliminated_from_relator_index": 147,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g443",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g443",
+      "eliminated_from_relator_index": 147,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g445",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g445",
+      "eliminated_from_relator_index": 147,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g472",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g451",
+      "eliminated_from_relator_index": 147,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g472",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g46",
+      "eliminated_from_relator_index": 13,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g664",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g488",
+      "eliminated_from_relator_index": 35,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g603",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g491",
+      "eliminated_from_relator_index": 152,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g508",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g493",
+      "eliminated_from_relator_index": 155,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g513",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g496",
+      "eliminated_from_relator_index": 157,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g519",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g497",
+      "eliminated_from_relator_index": 158,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g519",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g499",
+      "eliminated_from_relator_index": 162,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g522",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g500",
+      "eliminated_from_relator_index": 165,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g524",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g501",
+      "eliminated_from_relator_index": 167,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g526",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g503",
+      "eliminated_from_relator_index": 57,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g528",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g508",
+      "eliminated_from_relator_index": 150,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g603",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g510",
+      "eliminated_from_relator_index": 150,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g603",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g513",
+      "eliminated_from_relator_index": 151,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g583",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g514",
+      "eliminated_from_relator_index": 151,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g583",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g519",
+      "eliminated_from_relator_index": 152,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g520",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g520",
+      "eliminated_from_relator_index": 152,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g521",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g521",
+      "eliminated_from_relator_index": 170,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g537",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g522",
+      "eliminated_from_relator_index": 154,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g587",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g523",
+      "eliminated_from_relator_index": 154,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g587",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g524",
+      "eliminated_from_relator_index": 155,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g592",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g525",
+      "eliminated_from_relator_index": 155,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g592",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g526",
+      "eliminated_from_relator_index": 156,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g527",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g527",
+      "eliminated_from_relator_index": 156,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g528",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g528",
+      "eliminated_from_relator_index": 63,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g564",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g532",
+      "eliminated_from_relator_index": 156,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g603",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g534",
+      "eliminated_from_relator_index": 157,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g583",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g538",
+      "eliminated_from_relator_index": 159,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g587",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g539",
+      "eliminated_from_relator_index": 160,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g592",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g540",
+      "eliminated_from_relator_index": 161,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g564",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g55",
+      "eliminated_from_relator_index": 90,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g593",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g56",
+      "eliminated_from_relator_index": 89,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g592",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g560",
+      "eliminated_from_relator_index": 147,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g603",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g562",
+      "eliminated_from_relator_index": 147,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g583",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g563",
+      "eliminated_from_relator_index": 151,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g564",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g564",
+      "eliminated_from_relator_index": 156,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g579",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g57",
+      "eliminated_from_relator_index": 84,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g593",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g576",
+      "eliminated_from_relator_index": 148,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g603",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g578",
+      "eliminated_from_relator_index": 148,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g583",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g583",
+      "eliminated_from_relator_index": 63,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g665",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g584",
+      "eliminated_from_relator_index": 63,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g665",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g587",
+      "eliminated_from_relator_index": 71,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g603",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g592",
+      "eliminated_from_relator_index": 89,
+      "occurrence_sign": -1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g665",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g593",
+      "eliminated_from_relator_index": 104,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g68",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g616",
+      "eliminated_from_relator_index": 3,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g640",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g621",
+      "eliminated_from_relator_index": 5,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g648",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g640",
+      "eliminated_from_relator_index": 3,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g641",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g641",
+      "eliminated_from_relator_index": 9,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g664",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g648",
+      "eliminated_from_relator_index": 4,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g649",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g649",
+      "eliminated_from_relator_index": 9,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g668",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g65",
+      "eliminated_from_relator_index": 96,
+      "occurrence_sign": 1,
+      "substitution_length": 1,
+      "expression": [
+        [
+          "g68",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g105",
+      "eliminated_from_relator_index": 0,
+      "occurrence_sign": 1,
+      "substitution_length": 2,
+      "expression": [
+        [
+          "g535",
+          1
+        ],
+        [
+          "g603",
+          -1
+        ]
+      ]
+    },
+    {
+      "generator": "g205",
+      "eliminated_from_relator_index": 14,
+      "occurrence_sign": -1,
+      "substitution_length": 2,
+      "expression": [
+        [
+          "g410",
+          -1
+        ],
+        [
+          "g537",
+          -1
+        ]
+      ]
+    },
+    {
+      "generator": "g271",
+      "eliminated_from_relator_index": 9,
+      "occurrence_sign": 1,
+      "substitution_length": 2,
+      "expression": [
+        [
+          "g665",
+          1
+        ],
+        [
+          "g579",
+          -1
+        ]
+      ]
+    },
+    {
+      "generator": "g335",
+      "eliminated_from_relator_index": 10,
+      "occurrence_sign": 1,
+      "substitution_length": 2,
+      "expression": [
+        [
+          "g410",
+          -1
+        ],
+        [
+          "g579",
+          -1
+        ]
+      ]
+    },
+    {
+      "generator": "g410",
+      "eliminated_from_relator_index": 26,
+      "occurrence_sign": -1,
+      "substitution_length": 2,
+      "expression": [
+        [
+          "g68",
+          -1
+        ],
+        [
+          "g664",
+          -1
+        ]
+      ]
+    },
+    {
+      "generator": "g535",
+      "eliminated_from_relator_index": 0,
+      "occurrence_sign": -1,
+      "substitution_length": 2,
+      "expression": [
+        [
+          "g664",
+          -1
+        ],
+        [
+          "g579",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g603",
+      "eliminated_from_relator_index": 40,
+      "occurrence_sign": 1,
+      "substitution_length": 2,
+      "expression": [
+        [
+          "g472",
+          -1
+        ],
+        [
+          "g579",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g472",
+      "eliminated_from_relator_index": 1,
+      "occurrence_sign": 1,
+      "substitution_length": 3,
+      "expression": [
+        [
+          "g664",
+          1
+        ],
+        [
+          "g668",
+          1
+        ],
+        [
+          "g664",
+          -1
+        ]
+      ]
+    },
+    {
+      "generator": "g579",
+      "eliminated_from_relator_index": 0,
+      "occurrence_sign": -1,
+      "substitution_length": 3,
+      "expression": [
+        [
+          "g664",
+          1
+        ],
+        [
+          "g668",
+          -1
+        ],
+        [
+          "g537",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g537",
+      "eliminated_from_relator_index": 11,
+      "occurrence_sign": -1,
+      "substitution_length": 3,
+      "expression": [
+        [
+          "g665",
+          -1
+        ],
+        [
+          "g668",
+          1
+        ],
+        [
+          "g68",
+          1
+        ]
+      ]
+    },
+    {
+      "generator": "g664",
+      "eliminated_from_relator_index": 8,
+      "occurrence_sign": -1,
+      "substitution_length": 3,
+      "expression": [
+        [
+          "g68",
+          -1
+        ],
+        [
+          "g665",
+          1
+        ],
+        [
+          "g668",
+          1
+        ]
+      ]
+    }
+  ],
+  "dehn_reductions": [],
+  "remaining_relators": [
+    [
+      [
+        "g68",
+        -1
+      ],
+      [
+        "g665",
+        1
+      ],
+      [
+        "g668",
+        1
+      ],
+      [
+        "g665",
+        -1
+      ],
+      [
+        "g68",
+        1
+      ],
+      [
+        "g665",
+        1
+      ],
+      [
+        "g68",
+        -1
+      ],
+      [
+        "g668",
+        -1
+      ],
+      [
+        "g68",
+        1
+      ],
+      [
+        "g665",
+        -1
+      ]
+    ],
+    [
+      [
+        "g68",
+        -1
+      ],
+      [
+        "g665",
+        1
+      ],
+      [
+        "g668",
+        1
+      ],
+      [
+        "g665",
+        -1
+      ],
+      [
+        "g68",
+        1
+      ],
+      [
+        "g665",
+        1
+      ],
+      [
+        "g68",
+        -1
+      ],
+      [
+        "g668",
+        -1
+      ],
+      [
+        "g68",
+        1
+      ],
+      [
+        "g665",
+        -1
+      ]
+    ],
+    [
+      [
+        "g68",
+        -1
+      ],
+      [
+        "g665",
+        1
+      ],
+      [
+        "g668",
+        -1
+      ],
+      [
+        "g665",
+        -1
+      ],
+      [
+        "g668",
+        1
+      ],
+      [
+        "g68",
+        1
+      ],
+      [
+        "g665",
+        -1
+      ],
+      [
+        "g668",
+        -1
+      ],
+      [
+        "g665",
+        1
+      ],
+      [
+        "g668",
+        1
+      ]
+    ],
+    [
+      [
+        "g68",
+        -1
+      ],
+      [
+        "g665",
+        1
+      ],
+      [
+        "g668",
+        1
+      ],
+      [
+        "g665",
+        -1
+      ],
+      [
+        "g68",
+        1
+      ],
+      [
+        "g665",
+        1
+      ],
+      [
+        "g68",
+        -1
+      ],
+      [
+        "g668",
+        -1
+      ],
+      [
+        "g68",
+        1
+      ],
+      [
+        "g665",
+        -1
+      ]
+    ],
+    [
+      [
+        "g68",
+        -1
+      ],
+      [
+        "g665",
+        1
+      ],
+      [
+        "g668",
+        1
+      ],
+      [
+        "g665",
+        -1
+      ],
+      [
+        "g68",
+        1
+      ],
+      [
+        "g665",
+        1
+      ],
+      [
+        "g68",
+        -1
+      ],
+      [
+        "g668",
+        -1
+      ],
+      [
+        "g68",
+        1
+      ],
+      [
+        "g665",
+        -1
+      ]
+    ],
+    [
+      [
+        "g68",
+        -1
+      ],
+      [
+        "g665",
+        1
+      ],
+      [
+        "g668",
+        1
+      ],
+      [
+        "g665",
+        -1
+      ],
+      [
+        "g68",
+        1
+      ],
+      [
+        "g665",
+        1
+      ],
+      [
+        "g68",
+        -1
+      ],
+      [
+        "g668",
+        -1
+      ],
+      [
+        "g68",
+        1
+      ],
+      [
+        "g665",
+        -1
+      ]
+    ],
+    [
+      [
+        "g68",
+        -1
+      ],
+      [
+        "g665",
+        1
+      ],
+      [
+        "g668",
+        1
+      ],
+      [
+        "g665",
+        -1
+      ],
+      [
+        "g68",
+        1
+      ],
+      [
+        "g665",
+        1
+      ],
+      [
+        "g68",
+        -1
+      ],
+      [
+        "g668",
+        -1
+      ],
+      [
+        "g68",
+        1
+      ],
+      [
+        "g665",
+        -1
+      ]
+    ],
+    [
+      [
+        "g68",
+        -1
+      ],
+      [
+        "g665",
+        1
+      ],
+      [
+        "g668",
+        1
+      ],
+      [
+        "g665",
+        -1
+      ],
+      [
+        "g68",
+        1
+      ],
+      [
+        "g665",
+        1
+      ],
+      [
+        "g68",
+        -1
+      ],
+      [
+        "g668",
+        -1
+      ],
+      [
+        "g68",
+        1
+      ],
+      [
+        "g665",
+        -1
+      ]
+    ],
+    [
+      [
+        "g68",
+        -1
+      ],
+      [
+        "g665",
+        1
+      ],
+      [
+        "g668",
+        -1
+      ],
+      [
+        "g665",
+        -1
+      ],
+      [
+        "g668",
+        1
+      ],
+      [
+        "g68",
+        1
+      ],
+      [
+        "g665",
+        -1
+      ],
+      [
+        "g668",
+        -1
+      ],
+      [
+        "g665",
+        1
+      ],
+      [
+        "g668",
+        1
+      ]
+    ],
+    [
+      [
+        "g68",
+        -1
+      ],
+      [
+        "g665",
+        1
+      ],
+      [
+        "g668",
+        -1
+      ],
+      [
+        "g665",
+        -1
+      ],
+      [
+        "g668",
+        1
+      ],
+      [
+        "g68",
+        1
+      ],
+      [
+        "g665",
+        -1
+      ],
+      [
+        "g668",
+        -1
+      ],
+      [
+        "g665",
+        1
+      ],
+      [
+        "g668",
+        1
+      ]
+    ],
+    [
+      [
+        "g68",
+        -1
+      ],
+      [
+        "g665",
+        1
+      ],
+      [
+        "g668",
+        -1
+      ],
+      [
+        "g665",
+        -1
+      ],
+      [
+        "g668",
+        1
+      ],
+      [
+        "g68",
+        1
+      ],
+      [
+        "g665",
+        -1
+      ],
+      [
+        "g668",
+        -1
+      ],
+      [
+        "g665",
+        1
+      ],
+      [
+        "g668",
+        1
+      ]
+    ],
+    [
+      [
+        "g68",
+        -1
+      ],
+      [
+        "g665",
+        1
+      ],
+      [
+        "g668",
+        -1
+      ],
+      [
+        "g665",
+        -1
+      ],
+      [
+        "g668",
+        1
+      ],
+      [
+        "g68",
+        1
+      ],
+      [
+        "g665",
+        -1
+      ],
+      [
+        "g668",
+        -1
+      ],
+      [
+        "g665",
+        1
+      ],
+      [
+        "g668",
+        1
+      ]
+    ],
+    [
+      [
+        "g68",
+        -1
+      ],
+      [
+        "g665",
+        1
+      ],
+      [
+        "g668",
+        -1
+      ],
+      [
+        "g665",
+        -1
+      ],
+      [
+        "g668",
+        1
+      ],
+      [
+        "g68",
+        1
+      ],
+      [
+        "g665",
+        -1
+      ],
+      [
+        "g668",
+        -1
+      ],
+      [
+        "g665",
+        1
+      ],
+      [
+        "g668",
+        1
+      ]
+    ],
+    [
+      [
+        "g68",
+        -1
+      ],
+      [
+        "g665",
+        1
+      ],
+      [
+        "g668",
+        -1
+      ],
+      [
+        "g665",
+        -1
+      ],
+      [
+        "g668",
+        1
+      ],
+      [
+        "g68",
+        1
+      ],
+      [
+        "g665",
+        -1
+      ],
+      [
+        "g668",
+        -1
+      ],
+      [
+        "g665",
+        1
+      ],
+      [
+        "g668",
+        1
+      ]
+    ]
+  ],
+  "interpretation": "The chosen elementary Tietze elimination strategy did not reduce the target to the empty word. This is inconclusive and does not prove nontriviality.",
+  "limitations": [
+    "The presentation is the unmarked semisimplicial presentation; no generator is identified with a named Wirtinger meridian.",
+    "A nonempty residual word after this elimination strategy is not a nontriviality certificate.",
+    "Any conclusion is relative to the correctness of the semisimplicial presentation certificate and the exact Stage 314 target word."
+  ],
+  "verifier": "scripts/borromean_stage318_tietze_loop_reduction.py"
+}

@@ -205,3 +205,16 @@ A auditoria levou 123,538 segundos e atingiu pico de memória residente de 72.79
 **Limite de homologação:** esta auditoria independente foi aprovada, mas a execução primária Stage488 ainda não disponibilizou o certificado de produção do shard 1. Portanto, os resultados acima ainda não foram confrontados com o certificado primário; o shard 1 não está fechado administrativamente. Não autoriza expansão em lote. Não há prova de equivalência completa de palavras de trança nem de otimalidade global.
 
 A branch `main` permanece intocada.
+
+
+## 12. Correção semântica do contador de melhoria estrita
+
+Na revisão do código do piloto primário Stage488, foi identificado que o campo `roots_with_strict_objective_improvement` usava a chave completa de ordenação dos candidatos. Essa chave inclui, após os quatro componentes do perfil, desempates por comprimento da palavra, comprimento e ordem do conjugador e deslocamento cíclico. Assim, uma troca apenas de desempate poderia ser contada indevidamente como melhoria estrita.
+
+O código foi corrigido no commit `ff1c20523da9c4fdcb4e00d28e48ea0612b566d4`: o contador agora incrementa somente quando `tuple(local_best["objective"]) < tuple(baseline["objective"])`. A ordenação completa continua disponível para selecionar representantes determinísticos quando os perfis são iguais.
+
+**Importante:** a execução primária #49583019066 foi iniciada antes dessa correção e continua associada ao commit antigo `14dde2374e76fea4a83cca33ea9deca22d9e50e3`. Seus resultados não serão apresentados como se tivessem sido produzidos pelo comparador corrigido. A alteração aplica-se às próximas execuções. A auditoria independente #49583713227 já comparou apenas o perfil objetivo e permanece válida.
+
+Na última consulta, a execução primária ainda estava `in_progress`, sem artefato publicado e sem atualização do registro do job desde `2026-12-15T15:58:43Z`; a leitura dos logs retornou BlobNotFound. A execução duplicada #49583096362 continuava pendente na fila de concorrência. Não foi iniciado outro processamento nem realizado cancelamento.
+
+A branch `main` continua no commit `e2aa89dafa53bcb55e5d94ffefb1287ce5b5b1ea`.

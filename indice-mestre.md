@@ -650,3 +650,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 - [Etapa 368 — Código de Gauss orientado com sinais](diario_de_pesquisa/etapa-368-codigo-gauss-assinado-2026-12-15.md) — calibração local 3D seleciona a estrutura de rotação e determina os sinais dos seis cruzamentos; ligações par a par verificadas.
 
 - [Etapa 369 — Simetria e limite inferior para cruzamentos com o eixo](diario_de_pesquisa/etapa-369-limite-inferior-cruzamentos-eixo-2026-12-15.md) — prova de pelo menos seis cruzamentos mistos entre o eixo e os três componentes Borromeanos.
+
+- [Etapa 370 — Expansão de Magnus da palavra do eixo após preenchimento](diario_de_pesquisa/etapa-370-expansao-magnus-palavra-eixo-2026-12-15.md) — expansão não comutativa até grau quatro da imagem da translação marcada; limitações do preenchimento explicitadas.

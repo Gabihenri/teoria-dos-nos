@@ -1,5 +1,6 @@
 # Diário de pesquisa
 
+- [Etapa 469 — estresse reprodutível com palavras aleatórias](diario_de_pesquisa/etapa-469-estresse-aleatorio-laurent-2026-12-15.md) — busca de crescimento e cancelamentos em palavras pseudoaleatórias com semente fixa.
 - [Etapa 468 — perfil de crescimento Laurent](diario_de_pesquisa/etapa-468-perfil-crescimento-laurent-2026-12-15.md) — suporte, tamanho dos coeficientes e cancelamentos por camada.
 - [Etapa 467 — comparação pareada da aritmética da fronteira](diario_de_pesquisa/etapa-467-comparacao-pareada-fronteira-2026-12-15.md) — mesma DP de conectividade, comparação entre coeficientes SymPy e Laurent esparsos.
 - [Etapa 466 — aritmética Laurent esparsa — 15/12/2026](etapa-466-aritmetica-laurent-esparsa-2026-12-15.md) — comparação exata de coeficientes esparsos com soma de estados.

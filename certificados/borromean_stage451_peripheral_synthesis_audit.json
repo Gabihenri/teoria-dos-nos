@@ -1,0 +1,5 @@
+{
+  "stage": 451,
+  "status": "execution_pending",
+  "verifier": "scripts/borromean_stage451_peripheral_synthesis_audit.py"
+}

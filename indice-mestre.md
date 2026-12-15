@@ -10,6 +10,7 @@
 
 ## Seções do repositório
 
+- [Etapa 467 — comparação pareada da aritmética da fronteira](diario_de_pesquisa/etapa-467-comparacao-pareada-fronteira-2026-12-15.md) — mesma DP de conectividade, comparação entre coeficientes SymPy e Laurent esparsos.
 - [Etapa 466 — aritmética Laurent esparsa](diario_de_pesquisa/etapa-466-aritmetica-laurent-esparsa-2026-12-15.md) — coeficientes inteiros esparsos na programação dinâmica por conectividade.
 
 - [Etapa 465 — escalabilidade em largura e comprimento](diario_de_pesquisa/etapa-465-escalabilidade-largura-comprimento-2026-12-15.md) — limites de Bell e benchmarks exatos da programação dinâmica.

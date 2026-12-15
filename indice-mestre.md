@@ -762,3 +762,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 - [Etapa 425 — componentes da fronteira semissimplicial](diario_de_pesquisa/etapa-425-componentes-da-fronteira-semissimplicial-2026-12-15.md) — verificador publicado para decompor a fronteira do núcleo compacto em componentes conexas e testar suas contagens celulares; execução pendente, sem resultado ou CI aprovado declarado.
 
 - [Etapa 426 — homologia componente a componente da fronteira](diario_de_pesquisa/etapa-426-homologia-componente-a-componente-da-fronteira-2026-12-15.md) — verificador publicado para calcular (b_0,b_1,b_2) de cada componente sobre ℝ_2, ℝ_3 e ℝ_1000003; execução pendente, sem resultado computacional nem CI aprovados declarados.
+
+- [Etapa 427 — inclusão da fronteira no núcleo em nível de cadeias](diario_de_pesquisa/etapa-427-inclusao-da-fronteira-em-nivel-de-cadeias-2026-12-15.md) — inclusão injetiva verificada e identidades (d_M i=i d_{\partial M}) aprovadas nos graus 1 e 2; o mapa induzido em (H_1) permanece em aberto.

@@ -187,7 +187,6 @@ def main():
         d2=[[0]*nF for _ in range(nE)]
         for j,tri in enumerate(tri_order):
             t,v=tri
-            ordered=local[tri]
             labels=[w for w in range(4) if w!=v]
             for w in labels:
                 side=(t,v,w)

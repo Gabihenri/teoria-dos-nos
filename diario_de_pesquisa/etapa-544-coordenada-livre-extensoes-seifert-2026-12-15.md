@@ -150,4 +150,4 @@ Calcular explicitamente a componente de torção da classe cirúrgica no cokerne
 
 ## Homologação
 
-Aguardar CI.
+CI aprovada nas execuções `49617514620` e `49617504681`; job `verify` concluído com `success` em ambas.

@@ -26,3 +26,15 @@ O script `scripts/borromean_stage378_bounded_nielsen_orbit.py` é executado por 
 ## Próximo passo
 
 Se não houver correspondência, ampliar o estudo para operações de Andrews–Curtis sobre a tripla de relatores, preservando palavras-testemunho e evitando interpretar busca finita negativa como prova de não equivalência.
+
+## Resultado da execução
+
+A CI 49507009330 terminou com sucesso. A busca examinou 645 bases distintas de F3: 1 na profundidade zero, 30 na profundidade um e 614 na profundidade dois.
+
+Não foi encontrada correspondência simultânea dos três relatores candidatos com os três relatores de Wirtinger por conjugação cíclica, inversão e permutação após qualquer uma dessas mudanças de base.
+
+Comprimentos antes da transformação: candidatos (16, 10, 26); Wirtinger (10, 10, 10).
+
+Esse resultado negativo é estritamente limitado. Não prova ausência de equivalência de Nielsen em profundidade maior, não executa movimentos de Andrews–Curtis sobre a tripla de relatores e não demonstra desigualdade dos fechos normais.
+
+Certificado: `certificados/borromean_stage378_bounded_nielsen_orbit.json`.

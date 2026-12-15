@@ -91,7 +91,7 @@
       "relation": "m1 = n3^-1 n1 n3"
     }
   ],
-  "sign_convention": "sign +1 means under_out = over * under_in * over^-1; sign -1 means under_out = over^-1 * under_in * over",
+  "sign_convention": "conjugation exponent +1 means under_out = over * under_in * over^-1; conjugation exponent -1 means under_out = over^-1 * under_in * over",
   "verified_invariants": {
     "crossing_count": 6,
     "component_count": 3,
@@ -103,7 +103,7 @@
     "each_arc_label_occurs_once_as_under_in": true,
     "each_arc_label_occurs_once_as_under_out": true,
     "each_arc_label_occurs_once_as_over_arc": true,
-    "crossing_signs": [
+    "conjugation_exponents": [
       1,
       1,
       1,
@@ -116,7 +116,8 @@
     "This is an incidence-level Wirtinger encoding derived from the six displayed conjugation relations.",
     "It is not a planar Gauss code: the cyclic order of all crossing encounters along each component has not been independently transcribed and checked.",
     "The encoding does not construct an ambient isotopy to the Ibarra-Mathews-Purcell two-octahedron decomposition.",
-    "No meridian m_i has been identified with the knot-strand cusp."
+    "No meridian m_i has been identified with the knot-strand cusp.",
+    "Values previously called crossing signs are conjugation exponents in Wirtinger equations, not oriented writhe signs; no writhe sign is certified here."
   ],
   "verifier": "scripts/borromean_meilhan_crossing_incidence.py",
   "workflow_run": "https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49470100874",

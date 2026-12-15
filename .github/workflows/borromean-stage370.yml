@@ -1,0 +1,33 @@
+name: Borromean Stage 370 Magnus expansion of axis word
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage370_axis_word_magnus_expansion.py"
+      - "certificados/borromean_stage338_singular_axis_generator.json"
+      - "certificados/borromean_stage370_axis_word_magnus_expansion.json"
+      - ".github/workflows/borromean-stage370.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  verify-stage370:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Recompute exact Magnus expansion
+        run: |
+          python scripts/borromean_stage370_axis_word_magnus_expansion.py
+          git diff --exit-code -- certificados/borromean_stage370_axis_word_magnus_expansion.json
+      - name: Preserve certificate artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: borromean-stage370-certificate
+          path: certificados/borromean_stage370_axis_word_magnus_expansion.json
+          if-no-files-found: error

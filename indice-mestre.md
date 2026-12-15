@@ -10,6 +10,8 @@
 
 ## Seções do repositório
 
+- [Etapa 465 — escalabilidade em largura e comprimento](diario_de_pesquisa/etapa-465-escalabilidade-largura-comprimento-2026-12-15.md) — limites de Bell e benchmarks exatos da programação dinâmica.
+
 - [Etapa 464 — programação dinâmica por conectividade](diario_de_pesquisa/etapa-464-programacao-dinamica-conectividade-2026-12-15.md) — estados canônicos de fronteira para a soma de estados do Jones.
 
 - [Etapa 463 — recursão de suavizações para o Jones](diario_de_pesquisa/etapa-463-recursao-skein-jones-2026-12-15.md) — expansão recursiva, prova de terminação e comparação exata com a soma iterativa.

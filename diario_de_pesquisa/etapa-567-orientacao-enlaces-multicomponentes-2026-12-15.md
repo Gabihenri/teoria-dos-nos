@@ -43,4 +43,4 @@ Reversões independentes atuam por congruência DΛD; reflexão planar atua por 
 Etapa 568: compatibilidade entre ação de orientação, sinais de Gauss e ação cíclica de deck C3, separando escolhas de orientação que preservam a simetria das que a quebram.
 
 ## Homologação
-Pendente da CI da Etapa 567.
+CI aprovada: execução `49630103714`, job `verify` concluído com `success`; tanto o verificador Python quanto a checagem independente do certificado JSON passaram. A primeira execução detectou que o fixture de cruzamento próprio precisava registrar duas ramas na mesma componente (`[K,K]`), e a incidência foi corrigida antes da homologação.

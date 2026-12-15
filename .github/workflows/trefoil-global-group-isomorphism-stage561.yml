@@ -1,0 +1,22 @@
+name: Trefoil Global Group Isomorphism Stage 561
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/trefoil_global_group_isomorphism_stage561.py"
+      - ".github/workflows/trefoil-global-group-isomorphism-stage561.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify global group isomorphism criterion
+        run: python scripts/trefoil_global_group_isomorphism_stage561.py

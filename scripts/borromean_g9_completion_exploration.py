@@ -171,8 +171,9 @@ def main():
     L8=[br(x[k],p) for k in ABC for p in L7]
     L9=[br(x[k],p) for k in ABC for p in L8]
     assert len(L9)==1944
+    hindex={w:j for j,w in enumerate(high)}
     exact_candidate_rank=rankq([
-        {i:c for i,c in enumerate([p.get(w,0) for w in high]) if c}
+        {hindex[w]:c for w,c in p.items() if len(w)==9 and c}
         for p in L9
     ])
 

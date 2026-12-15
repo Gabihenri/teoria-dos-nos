@@ -34,3 +34,8 @@ O limite de comprimento é parte do domínio matemático da experiência, não a
 ## Estado
 
 Código e workflow publicados na branch experimental `stage482-bounded-artin-relator-closure`. A execução automática foi solicitada pelo push do workflow; ainda não há resultado matemático homologado. Nenhuma alteração foi feita em `main`.
+
+
+## Ajuste de auditoria do limite de comprimento
+
+Na revisão dos primeiros certificados, identifiquei que a busca respeitava o teto de comprimento, mas a métrica publicada não contava explicitamente as inserções livres que deixavam de ser geradas quando a palavra já estava no limite. A enumeração de candidatos não foi ampliada nem alterada; corrigi apenas a contabilidade para registrar cada operação de inserção podada pelo teto. A execução foi disparada novamente para que os certificados finais tragam essa métrica corretamente. Os resultados da execução anterior ficam como preliminares, não como certificados finais.

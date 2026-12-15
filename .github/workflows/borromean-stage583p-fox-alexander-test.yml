@@ -1,0 +1,137 @@
+name: Borromean Stage 583-P Finite-Character Fox Alexander Test
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage583p_prepare_candidates.py"
+      - "scripts/borromean_stage583p_fox_alexander_test.cpp"
+      - ".github/workflows/borromean-stage583p-fox-alexander-test.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Download Stage 582 candidate archive
+        uses: actions/download-artifact@v4
+        with:
+          name: borromean-stage582-s4-conjugated-filter
+          run-id: 49638601743
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: stage582_artifact
+      - name: Download Stage 583-F survivor certificate
+        uses: actions/download-artifact@v4
+        with:
+          name: borromean-stage583f-s5-finite-quotient-obstruction
+          run-id: 49646800907
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: stage583f_artifact
+      - name: Prepare candidate relator images
+        run: python scripts/borromean_stage583p_prepare_candidates.py
+      - name: Compile Fox/Alexander verifier
+        run: g++ -O3 -std=c++17 scripts/borromean_stage583p_fox_alexander_test.cpp -o /tmp/borromean-stage583p
+      - name: Test all finite-field characters
+        run: |
+          mkdir -p certificados
+          /tmp/borromean-stage583p certificados/borromean_stage583p_fox_alexander_obstructions.json < stage583p_inputs.txt
+      - name: Independently validate Fox witnesses and survivor partition
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          c=json.loads(Path("certificados/borromean_stage583p_fox_alexander_obstructions.json").read_text())
+          it=iter(Path("stage583p_inputs.txt").read_text().split())
+          nc=int(next(it));candidates={}
+          for _ in range(nc):
+              k=int(next(it));idx=int(next(it));words=[]
+              for _j in range(3):
+                  n=int(next(it));words.append(tuple(int(next(it)) for _ in range(n)))
+              candidates[(k,idx)]=words
+          assert c["stage"]=="583-P"
+          assert c["status"]=="complete_finite_character_Fox_Alexander_module_obstruction_test"
+          primes=[3,5,7,11,13,17]
+          assert c["primes"]==primes and nc==612
+          rels=[
+            [2,-3,-2,3,1,-3,2,3,-2,-1],
+            [3,-1,-3,1,2,-1,3,1,-3,-2],
+            [1,-2,-1,2,3,-2,1,2,-1,-3]
+          ]
+          def fox(w,t,p):
+              v=[0,0,0];ti=[pow(x,-1,p) for x in t];prefix=1
+              for x in w:
+                  j=abs(x)-1
+                  if x>0:v[j]=(v[j]+prefix)%p
+                  else:v[j]=(v[j]-prefix*ti[j])%p
+                  prefix=prefix*(t[j] if x>0 else ti[j])%p
+              return v
+          def basis_rows(rows,p):
+              basis={}
+              for row in rows:
+                  v=list(row)
+                  for col in range(3):
+                      if col in basis and v[col]:
+                          q=v[col]
+                          v=[(v[j]-q*basis[col][j])%p for j in range(3)]
+                  pivot=next((j for j in range(3) if v[j]),None)
+                  if pivot is not None:
+                      q=pow(v[pivot],-1,p)
+                      basis[pivot]=[(x*q)%p for x in v]
+              return basis
+          def in_span(b,v,p):
+              v=list(v)
+              for col in range(3):
+                  if col in b and v[col]:
+                      q=v[col]
+                      v=[(v[j]-q*b[col][j])%p for j in range(3)]
+              return not any(v)
+          chars=[]
+          for p in primes:
+              for a in range(1,p):
+                for b in range(1,p):
+                  for d in range(1,p):
+                    t=(a,b,d)
+                    J=basis_rows([fox(r,t,p) for r in rels],p)
+                    chars.append((p,t,J))
+          assert len(chars)==c["search"]["characters_examined"]==7112
+          witnesses={(w["pattern_index"],w["candidate_index_in_stage582"]):w
+                     for w in c["separation_witnesses"]}
+          survivors={(p["pattern_index"],idx) for p in c["per_sign_pattern"] for idx in p["survivors"]}
+          assert len(witnesses)==len(c["separation_witnesses"])
+          assert set(witnesses).isdisjoint(survivors)
+          assert set(witnesses)|survivors==set(candidates)
+          for key,w in witnesses.items():
+              p=w["prime"];t=tuple(w["character"])
+              J=basis_rows([fox(r,t,p) for r in rels],p)
+              ri=int(w["relator"][1:])-1
+              v=fox(candidates[key][ri],t,p)
+              assert v==w["fox_vector"]
+              assert len(J)==w["row_rank"]
+              assert not in_span(J,v,p)
+          checks=0
+          for key in survivors:
+              for p,t,J in chars:
+                  checks+=1
+                  assert all(in_span(J,fox(word,t,p),p) for word in candidates[key])
+          expected=sum(w["character_index"] for w in witnesses.values())+len(survivors)*len(chars)
+          # Character index is one-based in the C++ traversal; a separating check is counted through that character.
+          assert c["search"]["candidate_character_checks"]==expected
+          assert c["summary"]["separated_by_Fox_specialization"]==len(witnesses)
+          assert c["summary"]["not_separated_by_tested_characters"]==len(survivors)
+          print("Stage 583-P: PASS — Fox/Alexander witnesses and all survivors independently validated.")
+          print(json.dumps(c["summary"],indent=2))
+          PY
+      - name: Upload Stage 583-P certificate
+        uses: actions/upload-artifact@v4
+        with:
+          name: borromean-stage583p-fox-alexander-obstructions
+          path: certificados/borromean_stage583p_fox_alexander_obstructions.json
+          if-no-files-found: error

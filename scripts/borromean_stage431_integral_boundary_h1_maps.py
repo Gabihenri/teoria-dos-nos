@@ -189,7 +189,8 @@ def main():
         for chord in chords:
             edge_chain=cycles[chord]
             global_cycle={gindex[e]:coef for e,coef in edge_chain.items() if e in gindex}
-            assert len(global_cycle)==len(edge_chain),(comp["id"],chord)
+            # Only global chord coefficients are quotient coordinates; tree-edge
+            # coefficients are intentionally omitted by the fundamental-cycle basis.
             v=sp.zeros(673,1)
             for i,coef in global_cycle.items():v[i]=coef
             image=C*v

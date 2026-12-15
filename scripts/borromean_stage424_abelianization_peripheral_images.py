@@ -86,3 +86,5 @@ def main():
     print("Stage 424: PASS")
 
 if __name__=="__main__":main()
+
+# Stage 424 reproducibility check: all calculations use integer exponent sums.

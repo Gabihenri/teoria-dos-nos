@@ -1,0 +1,44 @@
+name: Borromean Stage 367 Milnor indeterminacy audit
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage367_milnor_indeterminacy_audit.py"
+      - "certificados/borromean_stage366_equivariant_linking_matrix.json"
+      - ".github/workflows/borromean-stage367.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: borromean-stage367-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  verify-stage367:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Generate and verify exact indeterminacies
+        run: python scripts/borromean_stage367_milnor_indeterminacy_audit.py
+      - name: Commit certificate
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add certificados/borromean_stage367_milnor_indeterminacy_audit.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Add verified Stage 367 Milnor indeterminacy certificate"
+            git pull --rebase origin main
+            git push
+          fi
+      - name: Preserve certificate artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: borromean-stage367-certificate
+          path: certificados/borromean_stage367_milnor_indeterminacy_audit.json
+          if-no-files-found: error

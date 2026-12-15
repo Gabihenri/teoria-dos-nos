@@ -15,7 +15,7 @@ from pathlib import Path
 
 ROOT=Path(__file__).resolve().parents[1]
 CERT=ROOT/"certificados"
-OUT=CERT/"borromean_stage576_simultaneous_based_peripheral_lift.json"
+OUT=CERT/"borromean_stage576_exact_length_pruning.json"
 
 def red(w):
     z=[]

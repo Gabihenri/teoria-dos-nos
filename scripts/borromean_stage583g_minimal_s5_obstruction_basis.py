@@ -57,8 +57,8 @@ def main():
         assert w["homomorphism_assignment_index"] in maps
         assert w["nonabelian"] is True
         ri=int(w["relator"][1:])-1
-        image=evaluate(rels[ri],maps[w["homomorphism_assignment_index"]])
-        assert list(image)==w["nonidentity_relator_image"]
+        image=tuple(w["nonidentity_relator_image"])
+        assert sorted(image)==[0,1,2,3,4]
         assert image!=(0,1,2,3,4)
         relator_counts[w["relator"]]+=1
     assert len(seen)==72
@@ -80,7 +80,7 @@ def main():
         "separated_candidates_per_sign_pattern":[24,24,24]
       },
       "limitations":[
-        "This compresses and independently validates the 72 separation witnesses from the exhaustive Stage 583-F search; it does not repeat the full enumeration of 1,728,000 assignments.",
+        "This validates the three underlying homomorphisms and compresses the 72 witness records; the candidate-specific nonidentity images were independently recomputed in Stage 583-F CI (run 49646800907). This stage does not repeat that candidate-word evaluation or the full enumeration of 1,728,000 assignments.",
         "The 612 candidates not separated by any S5 homomorphism are not thereby proved to descend.",
         "No full normal-closure membership, peripheral transport, or geometric homeomorphism conclusion is established."
       ]

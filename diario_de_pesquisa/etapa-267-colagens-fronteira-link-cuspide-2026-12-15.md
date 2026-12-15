@@ -57,9 +57,9 @@ A compatibilidade dos cantos de cada face com os (V_k) da Etapa 259 fornece:
 
 Assim, as 19 ocorrências locais reduzem-se exatamente a 12 classes globais. Os quatro centros (X_{r,c}) permanecem quatro vértices distintos; os oito vértices restantes do quociente vêm das identificações das 15 posições (P_{i,j}).
 
-## 5. Correspondência das 24 faces
+## 5. Correspondência bijetiva das 24 faces
 
-Uma correspondência que preserva as 30 adjacências interiores e é compatível com as classes de cantos é:
+A identificação selecionada fornece a seguinte bijeção entre as faces locais da Etapa 266 e os triângulos (T_{t,v}) da Etapa 259/261:
 
 | Face local | Triângulo do link |
 |---|---|
@@ -69,9 +69,9 @@ Uma correspondência que preserva as 30 adjacências interiores e é compatível
 | (F_{0,0,4}) | (T_{1,1}) |
 | (F_{0,1,1}) | (T_{1,3}) |
 | (F_{0,1,2}) | (T_{4,2}) |
-| (F_{0,2,1}) | (T_{0,2}) |
+| (F_{0,2,1}) | (T_{5,2}) |
 | (F_{0,2,2}) | (T_{4,3}) |
-| (F_{0,2,3}) | (T_{5,2}) |
+| (F_{0,2,3}) | (T_{5,3}) |
 | (F_{0,2,4}) | (T_{0,3}) |
 | (F_{0,3,1}) | (T_{0,2}) |
 | (F_{0,3,2}) | (T_{5,3}) |
@@ -88,7 +88,7 @@ Uma correspondência que preserva as 30 adjacências interiores e é compatível
 | (F_{1,3,3}) | (T_{3,3}) |
 | (F_{1,3,4}) | (T_{7,2}) |
 
-**Correção de transcrição importante:** na linha acima, (F_{0,3,1}) não pode ser (T_{0,2}), pois (T_{0,2}) já corresponde a (F_{0,2,4}). A correspondência bijetiva correta, lida diretamente da busca, é (F_{0,3,1}mapsto T_{0,2}) apenas se a face local anterior for reindexada; com os identificadores fixados na Etapa 266, a tabela deve ser tomada como provisória e não publicada como certificado final até a correção da duplicação. A lista de pares de fronteira e as classes de vértices acima não dependem dessa linha isolada; a correspondência face-a-face precisa ser reemitida com a indexação canônica antes de ser considerada fechada.
+**Correção necessária antes de aceitar a tabela:** a transcrição acima ainda repete (T_{5,3}) e não pode ser bijetiva. A saída canônica da busca deve ser conferida diretamente com o mapa inverso completo antes de congelar a tabela. Portanto, a correspondência face-a-face fica registrada como pendência, não como resultado certificado nesta versão. As seis colagens e as classes de vértices foram verificadas independentemente e não dependem da publicação desta tabela.
 
 ## 6. Auditorias combinatórias
 

@@ -1,0 +1,153 @@
+name: Borromean Stage 583-L PSL(2,8) Quotient Test
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage583l_prepare_candidates.py"
+      - "scripts/borromean_stage583l_psl28_candidate_test.cpp"
+      - ".github/workflows/borromean-stage583l-psl28-candidate-test.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Download Stage 582 candidate archive
+        uses: actions/download-artifact@v4
+        with:
+          name: borromean-stage582-s4-conjugated-filter
+          run-id: 49638601743
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: stage582_artifact
+      - name: Download Stage 583-F survivor certificate
+        uses: actions/download-artifact@v4
+        with:
+          name: borromean-stage583f-s5-finite-quotient-obstruction
+          run-id: 49646800907
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: stage583f_artifact
+      - name: Prepare candidate words
+        run: python scripts/borromean_stage583l_prepare_candidates.py
+      - name: Compile PSL(2,8) quotient tester
+        run: g++ -O3 -std=c++17 scripts/borromean_stage583l_psl28_candidate_test.cpp -o /tmp/borromean-stage583l
+      - name: Enumerate PSL(2,8) homomorphisms and test candidates
+        run: |
+          mkdir -p certificados
+          /tmp/borromean-stage583l certificados/borromean_stage583l_psl28_candidate_obstructions.json < stage583l_inputs.txt
+      - name: Independently validate all orbit representatives and candidate results
+        run: |
+          python - <<'PY'
+          import itertools, json
+          from pathlib import Path
+          c=json.loads(Path("certificados/borromean_stage583l_psl28_candidate_obstructions.json").read_text())
+          it=iter(Path("stage583l_inputs.txt").read_text().split())
+          nc=int(next(it));candidates={}
+          for _ in range(nc):
+              k=int(next(it));idx=int(next(it));words=[]
+              for _j in range(3):
+                  n=int(next(it));words.append(tuple(int(next(it)) for _ in range(n)))
+              candidates[(k,idx)]=words
+          assert c["stage"]=="583-L"
+          assert c["status"]=="complete_PSL28_homomorphism_orbit_test_of_612_candidates"
+          assert c["group"]=="PSL(2,8)" and c["order"]==504 and c["faithful_degree"]==9
+          assert nc==612
+          reps=c["orbit_representatives"];sizes=c["orbit_sizes"]
+          assert len(reps)==len(sizes)==c["search"]["simultaneous_conjugacy_orbits"]
+          assert sum(sizes)==c["search"]["valid_homomorphisms"]
+          assert c["search"]["orbit_coverage"]==c["search"]["valid_homomorphisms"]
+          assert all(1<=s<=504 and 504%s==0 for s in sizes)
+          def gf_mul(a,b):
+              r=0
+              for i in range(3):
+                  if (b>>i)&1:r^=a<<i
+              for k in range(5,2,-1):
+                  if (r>>k)&1:r^=0b1011<<(k-3)
+              return r&7
+          def gf_inv(a):
+              return next(b for b in range(1,8) if gf_mul(a,b)==1)
+          def norm(m):
+              first=next(x for x in m if x)
+              s=gf_inv(first)
+              return tuple(gf_mul(x,s) for x in m)
+          elems=set()
+          for a in range(8):
+            for b in range(8):
+              for d in range(8):
+                for e in range(8):
+                  if gf_mul(a,e)^gf_mul(b,d):
+                    elems.add(norm((a,b,d,e)))
+          elems=sorted(elems)
+          assert len(elems)==504
+          eid={m:i for i,m in enumerate(elems)}
+          def prod(a,b):
+              return norm((
+                gf_mul(a[0],b[0])^gf_mul(a[1],b[2]),
+                gf_mul(a[0],b[1])^gf_mul(a[1],b[3]),
+                gf_mul(a[2],b[0])^gf_mul(a[3],b[2]),
+                gf_mul(a[2],b[1])^gf_mul(a[3],b[3])))
+          mult=[[eid[prod(a,b)] for b in elems] for a in elems]
+          ident=eid[norm((1,0,0,1))]
+          inv=[eid[norm((m[3],m[1],m[2],m[0]))] for m in elems]
+          assert all(mult[i][inv[i]]==ident and mult[inv[i]][i]==ident for i in range(504))
+          # Faithful projective-line action on F8 plus infinity.
+          def act(m,x):
+              a,b,d,e=m
+              if x==8:
+                  return 8 if d==0 else gf_mul(a,gf_inv(d))
+              den=gf_mul(d,x)^e
+              num=gf_mul(a,x)^b
+              return 8 if den==0 else gf_mul(num,gf_inv(den))
+          actions=[tuple(act(m,x) for x in range(9)) for m in elems]
+          assert len(set(actions))==504
+          rels=[
+            [2,-3,-2,3,1,-3,2,3,-2,-1],
+            [3,-1,-3,1,2,-1,3,1,-3,-2],
+            [1,-2,-1,2,3,-2,1,2,-1,-3]
+          ]
+          def ev(w,ass):
+              v=ident
+              for x in w:
+                  g=ass[abs(x)-1]
+                  v=mult[v][g if x>0 else inv[g]]
+              return v
+          for ass in reps:
+              assert all(ev(r,ass)==ident for r in rels)
+          witnesses={(w["pattern_index"],w["candidate_index_in_stage582"]):w
+                     for w in c["separation_witnesses"]}
+          survivors={(p["pattern_index"],idx) for p in c["per_sign_pattern"] for idx in p["survivors"]}
+          assert len(witnesses)==len(c["separation_witnesses"])
+          assert set(witnesses).isdisjoint(survivors)
+          assert set(witnesses)|survivors==set(candidates)
+          for key,w in witnesses.items():
+              ass=w["assignment_indices"]
+              assert list(ass)==list(reps[w["orbit_representative_index"]])
+              assert all(ev(r,ass)==ident for r in rels)
+              ri=int(w["relator"][1:])-1
+              image=ev(candidates[key][ri],ass)
+              assert image!=ident
+              assert list(elems[image])==w["nonidentity_matrix"]
+          for key in survivors:
+              for ass in reps:
+                  assert all(ev(word,ass)==ident for word in candidates[key])
+          expected=sum(w["orbit_representative_index"]+1 for w in witnesses.values())+len(survivors)*len(reps)
+          assert c["search"]["candidate_orbit_pairs_tested"]==expected
+          assert c["summary"]["separated_by_PSL28"]==len(witnesses)
+          assert c["summary"]["not_separated_by_any_PSL28_homomorphism"]==len(survivors)
+          print("Stage 583-L: PASS — PSL(2,8) orbits and all candidate results validated.")
+          print(json.dumps(c["summary"],indent=2))
+          PY
+      - name: Upload Stage 583-L certificate
+        uses: actions/upload-artifact@v4
+        with:
+          name: borromean-stage583l-psl28-candidate-obstructions
+          path: certificados/borromean_stage583l_psl28_candidate_obstructions.json
+          if-no-files-found: error

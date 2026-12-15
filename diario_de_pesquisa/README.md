@@ -492,3 +492,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa 245 — Correspondência dos rótulos Δᵢʲ com os tetraedros — 15/12/2026](etapa-245-correspondencia-rotulos-triangulos-tetraedros-2026-12-15.md) — cada rótulo Δᵢʲ identifica inequivocamente o tetraedro t; falta distinguir as três ocorrências locais v=1,2,3.
 
 - [Etapa 246 — Restrições geométricas para as classes de vértices do toro da strand — 15/12/2026](etapa-246-restricoes-geometricas-classes-vertices-strand-2026-12-15.md) — perfil de graus usado como filtro; correspondência geométrica requer isomorfismo marcado que preserve incidências e orientações.
+
+- [Etapa 247 — Auditoria visual das ocorrências Δᵢʲ na cúspide da strand — 15/12/2026](etapa-247-auditoria-visual-ocorrencias-triangulos-strand-2026-12-15.md) — distingue rótulos de tetraedro da identificação dos índices locais; a enumeração exige incidências completas dos 24 triângulos.

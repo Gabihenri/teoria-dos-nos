@@ -1,0 +1,53 @@
+{
+  "stage": 333,
+  "status": "C3_equivariant_triangulation_exists_by_Illman",
+  "finite_group": "C3",
+  "smooth_action": {
+    "source": "order-three Mostow isometry certified in Stage 332",
+    "order": 3,
+    "cusp_action": "cyclically permutes the three Borromean cusp tori"
+  },
+  "compact_core": {
+    "construction": "Choose a horospherical neighborhood in one cusp and take its C3 orbit; the three neighborhoods are disjoint and invariant as a union. Remove their interiors.",
+    "is_compact": true,
+    "is_smooth_3_manifold_with_boundary": true,
+    "boundary_components": 3,
+    "boundary_preserved_as_a_set_by_C3": true
+  },
+  "theorem": {
+    "name": "Illman's equivariant triangulation theorem",
+    "statement": "A smooth action of a finite group on a smooth manifold, with or without boundary, admits an equivariant triangulation; the boundary can be chosen as a subcomplex.",
+    "reference": "S. Illman, Smooth equivariant triangulations of G-manifolds for a finite group, Mathematische Annalen 233 (1978), 199\u2013220; see also Illman, The Equivariant Triangulation Theorem for Actions of Compact Lie Groups, Mathematische Annalen 262 (1983), 487\u2013502."
+  },
+  "conclusion": {
+    "finite_C3_equivariant_triangulation_exists": true,
+    "order_three_isometry_is_simplicial_on_some_triangulation": true,
+    "three_boundary_tori_are_cyclically_permuted_as_subcomplexes": true
+  },
+  "current_triangulation_obstruction": {
+    "tetrahedra": 8,
+    "cusp_link_triangle_counts": [
+      4,
+      4,
+      24
+    ],
+    "all_current_simplicial_automorphisms_fix_knot_strand_cusp": true,
+    "current_eight_tetrahedron_complex_is_not_C3_equivariant": true
+  },
+  "checks": {
+    "order_three_isometry_certified": true,
+    "three_cusps_audited": true,
+    "invariant_compact_core_can_be_chosen": true,
+    "Illman_hypotheses_met": true,
+    "equivariant_triangulation_exists": true,
+    "current_triangulation_not_invariant": true
+  },
+  "interpretation": "Although the eight-tetrahedron triangulation is not invariant under the order-three isometry, Illman's theorem guarantees a different finite triangulation of the compact core on which the C3 action is simplicial and permutes the three cusp boundary subcomplexes.",
+  "limitations": [
+    "Illman's theorem is existential; it does not output the number of tetrahedra or explicit face pairings.",
+    "No explicit equivariant triangulation is constructed in this stage.",
+    "No sequence of Pachner moves from the current eight-tetrahedron triangulation is supplied.",
+    "The chosen invariant horospherical truncation and its triangulation are not computed in coordinates."
+  ],
+  "verifier": "scripts/borromean_stage333_equivariant_triangulation_existence.py"
+}

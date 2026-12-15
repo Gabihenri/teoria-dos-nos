@@ -197,7 +197,6 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
   - [Fundamentos XXXII — Ação do twist sobre a família parametrizadora](fundamentos/32-acao-twist-familia-parametrizadora.md)
 
   - [Fundamentos XXXIII — Cálculo local da graduação de interseção em Khovanov](fundamentos/33-calculo-local-graduacao-intersecao-kh.md)
-
   - [Fundamentos XXXIV — Normalização absoluta da graduação na inclinação zero](fundamentos/34-normalizacao-absoluta-inclinacao-zero.md)
 
   - [Fundamentos XXXV — Lei de comparação transversal para o twist parabólico](fundamentos/35-lei-de-comparacao-transversal-e-twist.md)
@@ -398,7 +397,6 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 - [Etapa 222 — Representação regular de S₃ e cohomologia não abeliana](diario_de_pesquisa/etapa-222-representacao-regular-s3-cohomologia-nao-abeliana-2026-12-15.md) — primeiro cálculo matricial não abeliano: para a representação regular de S₃, postos de Fox 5 e 5 e dimensões cohomológicas (1,8,7).
 
 - [Etapa 223 — Quociente diédrico D₈, classes não abelianas e módulos de dimensão dois — 15/12/2026](diario_de_pesquisa/etapa-223-quociente-dihedral-d8-modulos-dimensao-dois-2026-12-15.md) — enumera 28 classes na fatia c=1 (seis classes de epimorfismos) e distingue módulos 2D com cohomologias (0,2,2) e (1,5,4).
-
 - [Etapa 224 — O grupo dos quatérnios Q₈ e limites dos invariantes cohomológicos — 15/12/2026](diario_de_pesquisa/etapa-224-quaternionios-q8-limites-invariantes-2026-12-15.md) — compara Q₈, D₈ e S₃: a fatia c=1 tem a mesma contagem (28 classes, seis classes de epimorfismos) e os módulos fiéis 2D têm dimensões cohomológicas (0,2,2); esses invariantes não distinguem os quocientes.
 
 - [Etapa 225 — Produto cup com coeficientes triviais: cálculo topológico e limite dos sistemas locais — 15/12/2026](diario_de_pesquisa/etapa-225-produto-cup-coeficientes-triviais-2026-12-15.md) — demonstra que H¹(G;Z)×H¹(G;Z)→H²(G;Z) é zero, pois todos os números de ligação par a par dos Borromeanos são zero; distingue esse resultado do produto cup com coeficientes locais, ainda não calculado.
@@ -593,3 +591,4 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 - [Etapa 335 — Grupo orbifold, cúspide e volume exato](diario_de_pesquisa/etapa-335-grupo-orbifold-volume-2026-12-15.md) — registra Γ = G ⋊ C₃, estabilizador axial C₃ × Z, uma cúspide toroidal e volume 2v₈/3.
 - [Etapa 336 — Homologia do orbifold e meridianos singulares](diario_de_pesquisa/etapa-336-homologia-orbifold-meridianos-singulares-2026-12-15.md) — H₁ do orbifold é Z ⊕ Z/3; os meridianos singulares têm classe de torção ±[t], sem determinar o número de componentes.
 - [Etapa 337 — Quociente A₄ e redução de cociclos](diario_de_pesquisa/etapa-337-quociente-finito-equivariantes-A4-2026-12-15.md) — Γ ↠ A₄ é compatível com C₃; H¹(C₃,H₁(G))=0 reduz cada classe de isotropia a representante em [G,G], sem classificar H¹(C₃,G).
+- [Etapa 338 — Busca limitada de cociclos no grupo livre](diario_de_pesquisa/etapa-338-busca-limitada-cociclos-livres-2026-12-15.md) — encontra 39 cociclos livres de comprimento até 5, todos coboundários com testemunhas de comprimento até 6; resultado limitado, sem classificação de H¹(C₃,G).

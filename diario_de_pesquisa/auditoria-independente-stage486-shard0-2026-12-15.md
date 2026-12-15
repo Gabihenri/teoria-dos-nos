@@ -178,3 +178,30 @@ A conclusão matemática das seções anteriores agora tem também reprodução 
 Com a execução corrigida do Stage487 aprovada e o artefato independente inspecionado, o shard 0/64 está fechado como auditoria computacional. A liberação não autoriza a execução em lote dos 63 shards restantes. O próximo passo controlado é somente o shard 1/64, mantendo quatro fios, profundidade 2 e teto intermediário 8. A nova execução registrará também tempo e memória de pico para estimar custo antes de qualquer expansão adicional.
 
 A branch `main` permanece intocada. A auditoria do shard 1 será independente e terá seu próprio certificado; não será extrapolada a partir dos resultados do shard 0.
+
+
+## 11. Auditoria independente do shard 1/64 — Stage488
+
+A auditoria independente do shard 1/64 foi concluída com sucesso no workflow [#49583713227](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49583713227), no commit `4397909888fec234b7c9063ddb6e9f8b49159582`.
+
+Parâmetros: quatro fios, raízes obtidas da bola de palavras de comprimento até 4, BFS de profundidade 2, teto de comprimento intermediário 8. A implementação de auditoria é autônoma: ação de Artin em F4, geração independente da vizinhança BFS e DP de fronteira com aritmética Laurent inteira esparsa.
+
+Resultados reproduzidos:
+
+- 1.555 palavras brutas e 469 elementos de trança distintos;
+- 8 raízes no shard 1/64;
+- 185 estados novos na camada 1 e 3.667 na camada 2, totalizando 3.852 endpoints;
+- 6.722 arestas dirigidas;
+- 3.860 classes cíclicas e 119.752 rotações avaliadas;
+- 119.752 comparações com polinômios exatos iguais;
+- zero raízes com melhoria estrita;
+- perfil de referência sem rotação: (93, 10, 6, 14);
+- melhor perfil canônico e limitado: (66, 7, 5, 14).
+
+A distribuição de endpoints por raiz foi [159, 430, 408, 591, 568, 564, 566, 566]. O hash SHA-256 dos representantes ordenados é `f0db3c65dd387b7431798d48a57ad6c437688c29af2e01dadd72105d67451dae`.
+
+A auditoria levou 123,538 segundos e atingiu pico de memória residente de 72.796 KiB. O artefato independente `stage488-independent-shard1-audit` (ID 16901622300) tem SHA-256 `019d4f69d79c28ec382fb9e57529a8592735c9b78d89565a15c170d8c1d3aef8`.
+
+**Limite de homologação:** esta auditoria independente foi aprovada, mas a execução primária Stage488 ainda não disponibilizou o certificado de produção do shard 1. Portanto, os resultados acima ainda não foram confrontados com o certificado primário; o shard 1 não está fechado administrativamente. Não autoriza expansão em lote. Não há prova de equivalência completa de palavras de trança nem de otimalidade global.
+
+A branch `main` permanece intocada.

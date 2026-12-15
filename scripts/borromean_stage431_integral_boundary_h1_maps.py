@@ -247,5 +247,8 @@ def main():
               "image generator",x["map_checks"]["image_lattice_basis"])
     print("All boundary relations vanish integrally — PASS")
     print("Stage 431: PASS")
+    print("CERTIFICATE_JSON_BEGIN")
+    print(json.dumps(payload,indent=2,sort_keys=True))
+    print("CERTIFICATE_JSON_END")
 
 if __name__=="__main__":main()

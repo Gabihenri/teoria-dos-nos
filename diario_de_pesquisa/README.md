@@ -1,5 +1,7 @@
 # Diário de pesquisa
 
+- [Etapa 309 — Enriquecimento local do ponto-base periférico — 15/12/2026](etapa-309-enriquecimento-local-ponto-base-2026-12-15.md)
+
 - [Etapa 308 — Estabilizadores do ponto-base periférico — 15/12/2026](etapa-308-estabilizadores-ponto-base-cusp-2026-12-15.md)
 
 - [Etapa 307 — Estabilizadores de flags distinguidos — 15/12/2026](etapa-307-estabilizadores-flags-distinguidos-2026-12-15.md)

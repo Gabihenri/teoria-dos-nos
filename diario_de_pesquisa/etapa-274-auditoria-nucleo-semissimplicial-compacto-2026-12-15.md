@@ -2,7 +2,7 @@
 
 ## 1. Correção do plano herdado
 
-A proposta inicial desta etapa era reconstruir do zero o complexo tridimensional compacto. A inspeção do HEAD da branch \`main\) revelou que isso repetiria trabalho já concluído nas Etapas 230–232.
+A proposta inicial desta etapa era reconstruir do zero o complexo tridimensional compacto. A inspeção do HEAD da branch `main` revelou que isso repetiria trabalho já concluído nas Etapas 230–232.
 
 A Etapa 230 construiu a decomposição por oito tetraedros truncados, com os 16 emparelhamentos de hexágonos derivados da Tabela 2.2 de Ibarra–Mathews–Purcell. A Etapa 231 detectou incidências não regulares: laços no quociente e hexágonos com vértices/arestas repetidos. A Etapa 232 resolveu precisamente essa dificuldade com subdivisão baricêntrica por flags locais e quociente semissimplicial.
 

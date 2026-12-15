@@ -26,3 +26,5 @@ jobs:
 # Verify the refined cross-syzygy quotient calculation.
 
 # Archive complete cross-syzygy basis in the runner output.
+
+# Final run includes archived certificate, corrected Stage 391 note, and both indexes.

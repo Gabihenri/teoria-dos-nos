@@ -1,0 +1,6 @@
+{
+  "stage": 469,
+  "status": "pending_workflow_execution",
+  "seed": 20261215,
+  "verifier": "scripts/borromean_stage469_random_laurent_stress.py"
+}

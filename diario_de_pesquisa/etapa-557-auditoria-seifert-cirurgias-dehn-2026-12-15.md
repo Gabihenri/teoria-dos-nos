@@ -84,5 +84,5 @@ Etapa 558: auditoria cruzada das apresentações de Seifert e das extensões cen
 
 ## Homologação
 
-CI aprovada: execução `49624286002`, job `verify` concluído com `success`. Foram executados o verificador de inclinações da Etapa 521 e o novo teste exato de conversão da convenção de Moser, distância à fibra, inclinação primitiva excepcional e casos de Euler racional.
+CI aprovada: execução `49624371308`, job `verify` concluído com `success`. Foram executados o verificador de inclinações da Etapa 521 e o novo teste exato de conversão da convenção de Moser, distância à fibra, inclinação primitiva excepcional e casos de Euler racional.
 

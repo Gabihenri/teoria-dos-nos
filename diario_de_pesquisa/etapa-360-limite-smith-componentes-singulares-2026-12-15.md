@@ -90,3 +90,7 @@ A desigualdade de Smith não distingue esses casos. Não afirmamos que existam t
 Próximo caminho: combinar a informação de Smith com a ação induzida em homologia, a homologia do par \((X,\partial X)\) e invariantes equivariantes mais refinados; em paralelo, buscar uma triangulação equivariante efetiva ou um cálculo de Nielsen/Reidemeister que detecte as classes de eixos individualmente.
 
 **Classificação:** limite superior rigoroso, \(1\leq r\leq3\); contagem exata não resolvida.
+
+## Refinamento posterior — Etapa 361
+
+O limite (1\leq r\leq3) desta etapa foi refinado para a igualdade (r=1). A Etapa 361 estende a simetria por preenchimentos meridianos a uma ação de ordem três em (S^3) e aplica a teoria de Smith para mostrar que o conjunto fixo não vazio é uma esfera de homologia de dimensão um, logo conectado. Consulte `diario_de_pesquisa/etapa-361-contagem-exata-smith-preenchimento-meridiano-2026-12-15.md`.

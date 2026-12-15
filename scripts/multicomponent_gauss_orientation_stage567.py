@@ -55,7 +55,7 @@ def main():
     block=[row[:3] for row in matrix[:3]]
     for signs in itertools.product((-1,1),repeat=3): assert conjugate_orientation(block,signs)==block
     assert mirror_matrix(block)==block
-    self_before={"S1":1}; self_branches={"S1":["K"]}
+    self_before={"S1":1}; self_branches={"S1":["K","K"]}
     self_reversed=transform_signs(self_before,self_branches,{"K"})
     self_mirrored=transform_signs(self_before,self_branches,(),True)
     assert self_reversed=={"S1":1} and self_mirrored=={"S1":-1}

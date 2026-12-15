@@ -1,7 +1,7 @@
 name: Borromean Stage 484 Artin Presentation Closure — Length Eight
 on:
   push:
-    branches: [stage484-artin-length-eight-closure]
+    branches: [stage484-artin-depth-three-length-eight]
     paths:
       - "scripts/borromean_stage484_artin_presentation_depth_three.py"
       - ".github/workflows/borromean-stage484.yml"

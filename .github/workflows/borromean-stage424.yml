@@ -1,0 +1,23 @@
+name: Borromean Stage 424 Abelianization
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage424_abelianization_peripheral_images.py"
+      - "certificados/borromean_stage329_explicit_wirtinger_isomorphism.json"
+      - "certificados/borromean_stage421_cyclic_peripheral_symmetry.json"
+      - ".github/workflows/borromean-stage424.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify-stage424:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify exact abelianization and peripheral images
+        run: python scripts/borromean_stage424_abelianization_peripheral_images.py

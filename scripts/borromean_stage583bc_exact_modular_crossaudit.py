@@ -49,7 +49,7 @@ def main():
     }
     parsed = {}
     for label, expected in expected_exact.items():
-        match = re.search(rf"^{re.escape(label)}:\\s+(\\d+)$", exact_text, re.MULTILINE)
+        match = re.search(rf"^{re.escape(label)}:\s+(\d+)$", exact_text, re.MULTILINE)
         assert match, f"Missing exact output line: {label}"
         value = int(match.group(1))
         assert value == expected, (label, value, expected)

@@ -41,7 +41,7 @@ Todos os 48/45 sextuplos acima de 0,01 bit e os 8/2 acima de 0,1 bit pertencem a
 
 ## Consequência global
 
-**Teorema combinatório AH.7.44:** para a holonomia {2,3}, qualquer sextuplo de classes que contenha ao menos uma das nove classes P03, P06, P08, P12, P15, P19, P21 ou P26 (além de P22) tem I6 identicamente zero para toda célula classe–palavra em que R esteja definida. A razão é a independência de R em relação à exclusão de uma classe com massa nula, que produz cancelamento par a par dos 64 termos.
+**Teorema combinatório AH.7.44:** para a holonomia {2,3}, qualquer sextuplo de classes que contenha ao menos uma das nove classes P03, P06, P08, P12, P15, P19, P21, P22 e P26 tem I6 identicamente zero para toda célula classe–palavra em que R esteja definida. A razão é a independência de R em relação à exclusão de uma classe com massa nula, que produz cancelamento par a par dos 64 termos.
 
 Consequentemente, qualquer interação de sexta ordem não nula em {2,3} está necessariamente contida em um sextuplo das treze classes ativas. Isso reduz o universo combinatório potencial de 74.613 para 1.716 configurações, uma redução de 97,70%.
 

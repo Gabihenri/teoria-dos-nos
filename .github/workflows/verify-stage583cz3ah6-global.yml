@@ -1,0 +1,62 @@
+name: Verify Stage 583-CZ.3-AH.6 global joint census real AG joins
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/borromean_stage583cz3ah6_global_joint_kernel_benchmark.cpp'
+      - 'scripts/borromean_stage583cz3ah3_pair_census.hpp'
+      - 'scripts/borromean_stage583cz3ah2_joint_kernel.hpp'
+      - '.github/workflows/verify-stage583cz3ah6-global.yml'
+      - 'scripts/borromean_stage583cz3af_edge_provenance_f5.py'
+      - 'scripts/borromean_stage583cc_exportar_equacoes_esparsas_f5.py'
+      - 'certificados/stage583bg_inputs.txt.gz.b64'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  ah6_global-global-joint-census:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Restore and verify exact archived CC input
+        run: |
+          base64 -d certificados/stage583bg_inputs.txt.gz.b64 | gzip -d > stage583bg_inputs.txt
+          test "$(sha256sum stage583bg_inputs.txt | cut -d ' ' -f 1)" = "819e2bd7e174b803576aa201c905b01dbcd073ad8f4f02fcdd7354744ebfb533"
+      - name: Reconstruct pre-summation edge provenance
+        run: python scripts/borromean_stage583cz3af_edge_provenance_f5.py
+      - name: Decompress provenance map
+        run: gzip -dc artifacts/borromean_stage583cz3af_edge_provenance_f5.jsonl.gz > artifacts/edge-provenance.jsonl
+      - name: Download canonical sparse equations archive
+        uses: actions/download-artifact@v4
+        with:
+          name: borromean-stage583cc-sparse-equations-f5
+          run-id: 49709895701
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: inputs
+      - name: Verify and decompress canonical equations
+        run: |
+          echo "ee23e3e54046911524a7f18a9c228cbf11f96c408e3dd92d1d7cf178245f4215  inputs/borromean_stage583cc_sparse_equations_f5.jsonl.gz" | sha256sum -c -
+          gzip -dc inputs/borromean_stage583cc_sparse_equations_f5.jsonl.gz > inputs/equations.jsonl
+      - name: Compile AH.6 global joint census
+        run: g++ -O3 -std=c++20 -march=native -pipe scripts/borromean_stage583cz3ah6_global_joint_kernel_benchmark.cpp -o /tmp/stage583cz3ah6_global
+      - name: Execute complete AG baseline and AH.6 global joint census
+        run: |
+          mkdir -p artifacts
+          /tmp/stage583cz3ah6_global inputs/equations.jsonl artifacts/edge-provenance.jsonl > artifacts/borromean_stage583cz3ah6_global_real_join_audit.json
+          python -m json.tool artifacts/borromean_stage583cz3ah6_global_real_join_audit.json > /dev/null
+          sha256sum artifacts/borromean_stage583cz3ah6_global_real_join_audit.json > artifacts/borromean_stage583cz3ah6_global_real_join_audit.sha256
+      - name: Upload AH.6 global joint census audit
+        uses: actions/upload-artifact@v4
+        with:
+          name: borromean-stage583cz3ah6-global-joint-kernel-benchmark
+          path: |
+            artifacts/borromean_stage583cz3ah6_global_real_join_audit.json
+            artifacts/borromean_stage583cz3ah6_global_real_join_audit.sha256
+          if-no-files-found: error

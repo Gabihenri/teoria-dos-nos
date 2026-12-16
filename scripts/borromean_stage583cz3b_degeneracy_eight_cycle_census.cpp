@@ -10,7 +10,7 @@ int main(int argc,char**argv){
   auto p=line.find("\"coefficients\":[");if(p==string::npos){return 4;}p+=16;
   while(p<line.size()&&line[p]!=']'){
    if(line[p]=='['){++p;while(p<line.size()&&(line[p]==' '||line[p]==','))++p;u64 c=0;while(p<line.size()&&isdigit((unsigned char)line[p]))c=c*10+(line[p++]-'0');if(c>=C){return 5;}
-    while(p<line.size()&&line[p]!=',')++p;++p;while(p<line.size()&&isdigit((unsigned char)line[p]))++p;while(p<line.size()&&line[p]!=']')++p;++p;
+    while(p<line.size()&&line[p]!=','){++p;}\n    ++p;\n    while(p<line.size()&&isdigit((unsigned char)line[p])){++p;}\n    while(p<line.size()&&line[p]!=']'){++p;}\n    ++p;
     g.a[row].push_back(R+c);g.a[R+c].push_back(row);++edges;
    }else ++p;
   }++row;

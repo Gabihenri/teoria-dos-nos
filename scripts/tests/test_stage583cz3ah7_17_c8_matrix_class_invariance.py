@@ -18,7 +18,7 @@ class C8ClassInvarianceTests(unittest.TestCase):
     def test_prefix_selection(self):
         roots=[10,20,30,40]
         self.assertTrue(ah717.is_prefix([10,20],roots))
-        self.assertTrue(ah717.is_prefix([30,10],roots))
+        self.assertTrue(ah717.is_prefix([20,10],roots))
         self.assertFalse(ah717.is_prefix([20,30],roots))
 
     def test_singleton_prefix(self):

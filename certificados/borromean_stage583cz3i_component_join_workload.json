@@ -1,0 +1,47 @@
+{
+  "stage": "583-CZ.3-I-component-join-workload",
+  "status": "passed",
+  "run_id": 49734748395,
+  "job_id": 153209021813,
+  "artifact_id": 16970005767,
+  "artifact_zip_sha256": "20ff1582f94757a11119c7ed86fb99a502c8c3e5a4d4d2b1ea7a5de91f012ec3",
+  "input_run_id": 49709895701,
+  "rows": 1629156,
+  "columns": 791676,
+  "edges": 2984225,
+  "simple_length3_paths": 188735227,
+  "distinct_endpoint_pairs": 41436748,
+  "candidate_joins": 747421394,
+  "components_including_isolates": 647441,
+  "nonisolated_components": 40709,
+  "top_components": [
+    {
+      "vertices": 102743,
+      "edges": 240668,
+      "endpoint_pairs": 6689209,
+      "candidate_joins": 151431985
+    },
+    {
+      "vertices": 109231,
+      "edges": 240468,
+      "endpoint_pairs": 5765372,
+      "candidate_joins": 119263072
+    },
+    {
+      "vertices": 76763,
+      "edges": 183524,
+      "endpoint_pairs": 4972944,
+      "candidate_joins": 116035868
+    },
+    {
+      "vertices": 50783,
+      "edges": 126380,
+      "endpoint_pairs": 3095303,
+      "candidate_joins": 76485379
+    }
+  ],
+  "top_four_candidate_joins": 463216304,
+  "top_four_share": 0.6197525354753225,
+  "method": "Union-find assigns every endpoint pair and candidate join to its connected component; candidate joins are recounted by the exact CZ.3-H predicate.",
+  "scope": "Workload decomposition only; internal path disjointness not enforced; no C8 count."
+}

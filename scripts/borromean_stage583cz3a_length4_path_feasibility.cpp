@@ -37,26 +37,6 @@ int main(int argc,char**argv){
  auto right=vector<vector<uint32_t>>(adj.begin()+R,adj.end());
  auto a=measure(left),b=measure(right);
  if(a.directed_simple_length4!=2386965691ULL||b.directed_simple_length4!=2386965691ULL||a.max_degree!=56||b.max_degree!=40)return 7;
- cout<<"{
-\"stage\":\"583-CZ.3-A-length4-path-feasibility\",
-\"status\":\"passed\",
-\"rows\":"<<rows<<",
-\"columns\":"<<C<<",
-\"edges\":"<<edges<<",
-\"row_side_directed_simple_length4_paths\":"<<a.directed_simple_length4<<",
-\"column_side_directed_simple_length4_paths\":"<<b.directed_simple_length4<<",
-\"undirected_simple_length4_paths_per_side\":"<<a.directed_simple_length4/2<<",
-\"row_side_max_degree\":"<<a.max_degree<<",
-\"column_side_max_degree\":"<<b.max_degree<<",
-\"row_side_max_paths_at_one_center\":"<<a.max_center_paths<<",
-\"column_side_max_paths_at_one_center\":"<<b.max_center_paths<<",
-\"two_sides_agree\":true,
-\"eight_cycle_count\":null,
-\"interpretation\":\"A simple 8-cycle can be represented by pairs of internally vertex-disjoint simple length-4 paths between opposite vertices on one bipartition side. This feasibility census counts candidate paths, not cycles; it demonstrates that naive path-pair materialization is impractical.\",
-\"method\":\"For each center v and ordered distinct neighbors x,y, count (deg(x)-1)(deg(y)-1) endpoint pairs and subtract common endpoints in N(x)\\{v} intersect N(y)\\{v}, enforcing a simple length-4 path.\",
-\"scope_limit\":\"No simple 8-cycle total is asserted in this stage.\"
-}
-";
- cerr<<"row paths="<<a.directed_simple_length4<<" col paths="<<b.directed_simple_length4<<" max degrees="<<a.max_degree<<","<<b.max_degree<<"
-";
+ cout<<"{\"stage\":\"583-CZ.3-A-length4-path-feasibility\",\"status\":\"passed\",\"rows\":"<<rows<<",\"columns\":"<<C<<",\"edges\":"<<edges<<",\"row_side_directed_simple_length4_paths\":"<<a.directed_simple_length4<<",\"column_side_directed_simple_length4_paths\":"<<b.directed_simple_length4<<",\"undirected_simple_length4_paths_per_side\":"<<a.directed_simple_length4/2<<",\"row_side_max_degree\":"<<a.max_degree<<",\"column_side_max_degree\":"<<b.max_degree<<",\"row_side_max_paths_at_one_center\":"<<a.max_center_paths<<",\"column_side_max_paths_at_one_center\":"<<b.max_center_paths<<",\"two_sides_agree\":true,\"eight_cycle_count\":null,\"interpretation\":\"Counts simple length-four paths only, not cycles.\",\"scope_limit\":\"No simple 8-cycle total is asserted.\"}\n";
+ cerr<<"row paths="<<a.directed_simple_length4<<" col paths="<<b.directed_simple_length4<<" max degrees="<<a.max_degree<<","<<b.max_degree<<"\n";
 }

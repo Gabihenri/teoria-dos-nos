@@ -253,7 +253,7 @@ def main():
         witness=None
         for a,b,d,basis in blocks:
             for wi,word in enumerate(words,1):
-                deriv=derivatives_from_terms(make_terms(word,rep_matrices,rep_matrices,RHO_BD,RHO_BE),a,b,d,P)
+                deriv=derivatives_from_terms(make_terms(word,rep_matrices,rep_matrices,RHO_BD,RHO_BE,P),a,b,d,P)
                 ok,row=vector_in_module(deriv,basis,P,d)
                 if not ok:
                     witness={"pattern_index":key[0],"candidate_index_in_stage582":key[1],

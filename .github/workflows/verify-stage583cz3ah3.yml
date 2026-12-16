@@ -1,0 +1,28 @@
+name: Verify Stage 583-CZ.3-AH.3 joint pair census
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage583cz3ah2_joint_kernel.hpp"
+      - "scripts/borromean_stage583cz3ah3_pair_census.hpp"
+      - "scripts/test_stage583cz3ah3_pair_census.cpp"
+      - ".github/workflows/verify-stage583cz3ah3.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  joint-pair-census:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Compile with strict warnings
+        run: |
+          g++ -std=c++17 -O2 -Wall -Wextra -Wconversion -Werror \
+            scripts/test_stage583cz3ah3_pair_census.cpp \
+            -o /tmp/test-ah3-pair-census
+      - name: Compare exact inclusion-exclusion with direct oracle
+        run: /tmp/test-ah3-pair-census

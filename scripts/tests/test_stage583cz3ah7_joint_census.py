@@ -15,6 +15,10 @@ class JointCensusTests(unittest.TestCase):
         self.assertEqual(len(classes), 30)
         self.assertEqual(classes, set(range(30)))
 
+    def test_dense_d8_order_has_expected_extreme_representatives(self):
+        self.assertEqual(ah7.dense_d8(0), 0)
+        self.assertEqual(ah7.dense_d8(255), 29)
+
     def test_independent_uniform_synthetic_table_has_zero_mi(self):
         matrix = [[10, 10] for _ in range(30)]
         result = ah7.analyze_matrix(matrix)

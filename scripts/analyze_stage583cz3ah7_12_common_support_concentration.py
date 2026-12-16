@@ -55,8 +55,8 @@ def analyze_common_support(x,y,roots):
     bc=sum(math.sqrt(a*b) for a,b in zip(pc,qc))
     na=math.sqrt(sum(a*a for a in pc)); nb=math.sqrt(sum(b*b for b in qc))
     cosine=sum(a*b for a,b in zip(pc,qc))/(na*nb) if na and nb else None
-    plus=[max(d,0.0)/2 for d in delta]
-    minus=[max(-d,0.0)/2 for d in delta]
+    plus=[max(d,0.0) for d in delta]
+    minus=[max(-d,0.0) for d in delta]
     roots_i=[roots[i] for i in I]
     log_ratios=[math.log2(a/b) for a,b in zip(pc,qc)]
     posmass=sum(plus); negmass=sum(minus)

@@ -1,7 +1,7 @@
 # Etapa 583-CC — exportação esparsa do sistema acoplado de gauge
 
 **Data:** 16/12/2026  
-**Estado:** entrada arquivada restaurada e hash-gate incorporado ao workflow; workflow corrigido após erro de formatação YAML; execução válida ainda não confirmada; etapa não homologada.
+**Estado:** entrada arquivada restaurada e hash-gate incorporado ao workflow; auditoria independente de JSONL adicionada ao exportador; execução CI e artefato ainda não confirmados; etapa não homologada.
 
 ## 1. Objetivo
 

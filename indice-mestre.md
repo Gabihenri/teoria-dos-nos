@@ -1,3 +1,4 @@
+- [Etapa 583-CJ — terceira ordem determinística de pivoteamento](diario_de_pesquisa/etapa-583cj-terceira-ordem-pivoteamento-hash-f5-2026-12-16.md) — regra SHA-256 de desempate publicada; CI de reprodução pendente.
 - [Etapa 583-CI — sensibilidade das coordenadas livres à ordem de pivoteamento](diario_de_pesquisa/etapa-583ci-sensibilidade-pivoteamento-f5-2026-12-16.md) — CI 49713668059 aprovada; 14.496 IDs comuns e 81.876 exclusivos por ordem; 4.350 colunas isoladas (4,4).
 - [Etapa 583-CH — classificação das coordenadas livres por deslocamento](diario_de_pesquisa/etapa-583ch-classificacao-coordenadas-livres-f5-2026-12-16.md) — CI 49713184250 aprovada; 96.372 coordenadas livres classificadas por deslocamento nas duas ordens de pivoteamento.
 - [Etapa 583-CG — redução esparsa global exata sobre F5](diario_de_pesquisa/etapa-583cg-reducao-esparsa-global-f5-2026-12-16.md) — homologada na CI 49712868312; posto 695.304, nulidade 96.372, sem contradições.

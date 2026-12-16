@@ -162,7 +162,7 @@ using PackedPairStates=PairStates;
 // Allocation-free census for two slices already sorted by (row,col) and
 // (col,row), as the AG production loop keeps both orderings. No PathRecord
 // vectors or associative containers are constructed per join.
-inline PairStates packed_pair_state_census_sorted(
+inline PairStates packed_pair_state_census_sorted_general(
         const std::vector<std::uint64_t>& row_sorted,
         const std::vector<std::uint64_t>& col_sorted,
         std::size_t a_begin,std::size_t a_end,
@@ -277,6 +277,56 @@ inline PairStates packed_pair_state_census_sorted(
         total[u][w]-=static_cast<u64>(excluded);
     }
     return total;
+}
+
+
+ // Exact quadratic kernel for tiny path-pair products. For small slices the
+ // direct admissibility predicate avoids four 32-state histograms and repeated
+ // sorted group scans. The general inclusion-exclusion kernel remains the
+ // reference fallback for larger products.
+inline PairStates packed_pair_state_census_direct_sorted(
+        const std::vector<std::uint64_t>& row_sorted,
+        std::size_t a_begin,std::size_t a_end,
+        std::uint32_t a_forbidden_row,std::uint32_t a_forbidden_col,
+        std::size_t b_begin,std::size_t b_end,
+        std::uint32_t b_forbidden_row,std::uint32_t b_forbidden_col) {
+    if(a_begin>a_end || b_begin>b_end || a_end>row_sorted.size() ||
+       b_end>row_sorted.size())
+        throw std::out_of_range("invalid direct AG slices");
+    PairStates out{};
+    for(std::size_t i=a_begin;i<a_end;++i) {
+        const auto x=from_ag_packed(row_sorted[i]);
+        if(x.row==a_forbidden_row || x.col==a_forbidden_col) continue;
+        for(std::size_t j=b_begin;j<b_end;++j) {
+            const auto y=from_ag_packed(row_sorted[j]);
+            if(y.row==b_forbidden_row || y.col==b_forbidden_col) continue;
+            if(x.row==y.row || x.col==y.col) continue;
+            checked_add(out[state(x)][state(y)],1);
+        }
+    }
+    return out;
+}
+
+inline PairStates packed_pair_state_census_sorted(
+        const std::vector<std::uint64_t>& row_sorted,
+        const std::vector<std::uint64_t>& col_sorted,
+        std::size_t a_begin,std::size_t a_end,
+        std::uint32_t a_forbidden_row,std::uint32_t a_forbidden_col,
+        std::size_t b_begin,std::size_t b_end,
+        std::uint32_t b_forbidden_row,std::uint32_t b_forbidden_col) {
+    constexpr std::size_t DIRECT_PRODUCT_LIMIT=256;
+    if(a_begin>a_end || b_begin>b_end || a_end>row_sorted.size() ||
+       b_end>row_sorted.size() || a_end>col_sorted.size() ||
+       b_end>col_sorted.size())
+        throw std::out_of_range("invalid sorted AG slices");
+    const auto na=a_end-a_begin,nb=b_end-b_begin;
+    if(na==0 || nb==0 || na<=DIRECT_PRODUCT_LIMIT/nb)
+        return packed_pair_state_census_direct_sorted(row_sorted,
+            a_begin,a_end,a_forbidden_row,a_forbidden_col,
+            b_begin,b_end,b_forbidden_row,b_forbidden_col);
+    return packed_pair_state_census_sorted_general(row_sorted,col_sorted,
+        a_begin,a_end,a_forbidden_row,a_forbidden_col,
+        b_begin,b_end,b_forbidden_row,b_forbidden_col);
 }
 
 inline Table classify(const PairStates& pairs,

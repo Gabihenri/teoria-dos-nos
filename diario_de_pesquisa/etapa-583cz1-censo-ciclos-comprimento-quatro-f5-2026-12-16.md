@@ -1,7 +1,7 @@
 # Etapa 583-CZ.1 — censo inicial de ciclos de comprimento quatro
 
 **Data:** 16/12/2026  
-**Estado:** implementação publicada; CI pendente. Não homologada.
+**Estado:** homologada; CI 49729203220 aprovada; certificado 16966433646 auditado independentemente.
 
 ## Objetivo
 
@@ -57,3 +57,16 @@ Foram identificadas 329 componentes com pelo menos um quadrado; as outras 40.380
 - A redução de coeficientes a presença/ausência de aresta descarta os valores não nulos como rótulos. Uma análise de ciclos rotulados exigirá uma etapa distinta.
 - Não se conclui equivalência de matrizes, conjugação não linear, levantamento de soluções ou equivalência geométrica do sistema de origem.
 - Não homologar até a CI aprovar e o certificado ser conferido independentemente.
+
+## Homologação e auditoria
+
+- CI: [49729203220](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49729203220), conclusão `success`; sete etapas operacionais concluídas, incluindo download, verificação SHA-256, compilação, censo e upload.
+- Artefato: 16966433646, `borromean-stage583cz1-cycle-census-f5`.
+- SHA-256 do ZIP do certificado CI: `da9235a26baa8b6357cef183bb97b64b09b8131694feb336d2219e4be59d6dca`.
+- SHA-256 do certificado JSON do artefato: `5df784cb316d2ed21ec6da2411c9ee9d8cfd431473f01ce516c2bbe44bb9154e`.
+- A auditoria independente recuperou novamente o artefato 583-CC, verificou o hash do JSONL gzip, reconstruiu as adjacências e repetiu a enumeração pelos dois lados bipartidos. Os dois totais foram exatamente 13.564.794.
+- A soma do histograma por componente reproduz 13.564.794; as frequências somam exatamente 40.709 componentes.
+- As quatro componentes gigantes concentram 5.770.074 quadrados (42,54% do total), apesar de serem apenas quatro componentes. Ao todo, 329/40.709 componentes (0,8082%) contêm quadrados.
+- Certificado versionado: `certificados/borromean_stage583cz_cycle_census_f5.json`.
+
+A etapa fica homologada somente para o censo exato de ciclos simples de comprimento quatro, com os limites acima preservados. Ciclos de comprimento 6 ou maior permanecem em aberto para a próxima subetapa.

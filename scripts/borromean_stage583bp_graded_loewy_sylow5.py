@@ -101,8 +101,8 @@ def main():
 
     # Compute all monomial image dimensions x^i y^j Q, 0<=i,j<5.
     monomial={}
-    for i in range(5):
-        for j in range(5):
+    for i in range(6):
+        for j in range(6):
             cols=compose_on_basis(xcols,ycols,n,i,j)
             monomial[f"{i},{j}"]=bn.rank_columns(cols)
     assert monomial["0,0"]==n

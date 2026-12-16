@@ -251,9 +251,13 @@ def main():
     excluded={}
     for key,words in sorted(candidates.items()):
         witness=None
+        # Build each candidate's three Fox derivative term streams once,
+        # then reuse them in all 49 simple blocks.
+        candidate_terms=[make_terms(word,rep_matrices,rep_matrices,RHO_BD,RHO_BE,P)
+                         for word in words]
         for a,b,d,basis in blocks:
-            for wi,word in enumerate(words,1):
-                deriv=derivatives_from_terms(make_terms(word,rep_matrices,rep_matrices,RHO_BD,RHO_BE,P),a,b,d,P)
+            for wi,terms in enumerate(candidate_terms,1):
+                deriv=derivatives_from_terms(terms,a,b,d,P)
                 ok,row=vector_in_module(deriv,basis,P,d)
                 if not ok:
                     witness={"pattern_index":key[0],"candidate_index_in_stage582":key[1],

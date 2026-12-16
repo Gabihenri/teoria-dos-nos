@@ -10,7 +10,7 @@ class AH736Tests(unittest.TestCase):
   self.assertEqual((-1)**(6-5),-1)
  def test_arbitrary_precision_log2(self):
   x=m.log2_ratio(3,12,2,6,80)
-  self.assertEqual(m.mp.nstr(x,20),m.mp.nstr(m.mp.mpf(0),20))
+  self.assertEqual(m.mp.nstr(x,20),m.mp.nstr(m.mp.log(3)/m.mp.log(2),20))
  def test_face_count(self):
   self.assertEqual(sum(1 for _ in itertools.combinations(range(6),5)),6)
 if __name__=="__main__":unittest.main()

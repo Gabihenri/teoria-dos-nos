@@ -162,3 +162,5 @@ int main(int argc,char**argv){
 // CI trigger: paired class distribution and exact componentwise dominance census.
 
 // Re-run after correcting JSON escaping in the certificate serializer.
+
+// Trigger CI for Etapa 583-CZ.3-AA component provenance certificate.

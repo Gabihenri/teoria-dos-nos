@@ -332,3 +332,21 @@ Alteração experimental aplicada:
 Commits: `824845c80a5df125c8ff16e28c6adadff26216a1`, `c8671cd0deaa3d78bff929ca2b672b75be29bbc8`, `439828391f01bf5847486161b192973a13528318`. As CIs desses commits estão em execução na última atualização; a alteração permanece experimental até aprovação de todos os testes. Não foi alterada a branch main, nem iniciado o censo global AH.6.
 
 A CI do despacho atualizado foi aprovada nos runs `49799497839` e `49799508401`; o benchmark ampliado com a fronteira explícita foi aprovado em `49799525221`. Os testes confirmam a nova fronteira 1.024/1.056 sem divergência. No benchmark com quatro padrões, produto 1.056 (33×32), o kernel direto ainda foi mais rápido em todos os padrões: disjunto (geral/direto 1,68×), linhas (2,15×), colunas (2,09×) e coordenadas (3,37×). Isso não significa que todo produto acima de 1.024 favoreça direto: em 2.048, o disjunto favoreceu geral, enquanto os padrões com sobreposição favoreceram direto. A heurística 1.024 permanece uma escolha conservadora até mapear formatos intermediários em todos os padrões.
+
+### Extensão da faixa direta até 1.536 — decisão experimental revisada
+
+O run `49799732306` concluiu com sucesso. Em quatro padrões de interseção e três formatos distintos com produto 1.536, o kernel direto venceu em todos:
+- disjunto: razões geral/direto 1,06× a 1,30×;
+- linhas compartilhadas: 1,26× a 1,65×;
+- colunas compartilhadas: 1,22× a 1,74×;
+- coordenadas coincidentes: 1,66× a 2,25×.
+
+Em produto 2.048, a vantagem deixa de ser uniforme: para disjuntos, 16×128 favoreceu o geral (geral/direto 0,814), enquanto 32×64 e 64×32 favoreceram o direto; padrões com sobreposição também variaram, embora em geral favorecessem direto. A razão é sempre tempo geral dividido pelo direto.
+
+Com essa evidência, a fronteira experimental foi elevada de 1.024 para 1.536, conservando o kernel geral para produtos acima. É um limiar heurístico, não ótimo universal: produto e aspecto geométrico interagem. A mudança abrange o maior produto observado na amostra real (312) com margem e mantém prudência antes da faixa 2.048, onde há cruzamento dependente da forma.
+
+Código/testes atualizados:
+- `DIRECT_PRODUCT_LIMIT=1536`;
+- fronteira diferencial 48×32=1.536 (direto) versus 49×32=1.568 (geral);
+- benchmark agora inclui 49×32 em cada padrão.
+Commits `487be0f0a8e0689b0d2ddbf0b38d144e37ef91df`, `8b3976fb61848380f921826af87fde37780eeeab`, `6d249b2a0769662d2c52615e0a0dddea6fd556b3`. A validação CI desta nova fronteira ainda está pendente; manter a decisão como experimental.

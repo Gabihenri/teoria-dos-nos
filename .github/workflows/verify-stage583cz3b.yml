@@ -45,3 +45,5 @@ jobs:
           if-no-files-found: error
 
 # depth-7 simple-cycle path audit
+
+# compile-fix retry

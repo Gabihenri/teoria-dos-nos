@@ -1,4 +1,4 @@
-- [Etapa 583-CL — graus de incidência das coordenadas livres estáveis](diario_de_pesquisa/etapa-583cl-graus-incidencia-colunas-f5-2026-12-16.md) — auditoria do padrão esparso original; CI pendente.
+- [Etapa 583-CL — graus de incidência das coordenadas livres estáveis](diario_de_pesquisa/etapa-583cl-graus-incidencia-colunas-f5-2026-12-16.md) — CI 49714230655 aprovada; 3.479 IDs comuns não isolados têm grau médio 11,0095.
 - [Etapa 583-CK — interseção de três cartas de coordenadas livres](diario_de_pesquisa/etapa-583ck-intersecao-tres-pivoteamentos-f5-2026-12-16.md) — CI 49714095875 aprovada; 7.829 IDs comuns, incluindo 3.479 não isolados.
 - [Etapa 583-CJ — terceira ordem determinística de pivoteamento](diario_de_pesquisa/etapa-583cj-terceira-ordem-pivoteamento-hash-f5-2026-12-16.md) — regra SHA-256 de desempate publicada; CI de reprodução pendente.
 - [Etapa 583-CI — sensibilidade das coordenadas livres à ordem de pivoteamento](diario_de_pesquisa/etapa-583ci-sensibilidade-pivoteamento-f5-2026-12-16.md) — CI 49713668059 aprovada; 14.496 IDs comuns e 81.876 exclusivos por ordem; 4.350 colunas isoladas (4,4).

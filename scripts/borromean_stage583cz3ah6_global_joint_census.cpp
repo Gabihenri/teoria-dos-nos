@@ -163,6 +163,8 @@ int main(int argc,char**argv){
  u64 hhi_1e8=(u64)(sumsq*100000000ULL/((__uint128_t)total_c8*total_c8));
  if(total_c8!=157435838818ULL || gnum>gden)return 18;
  if(top_hol.size()>10)top_hol.resize(10);
+ __uint128_t component_sum[30][2]{};for(const auto&cj:component_joint)for(int w=0;w<30;++w)for(int h=0;h<2;++h)component_sum[w][h]+=cj.cells[w][h];
+ for(int w=0;w<30;++w)for(int h=0;h<2;++h)if(component_sum[w][h]!=joint_global[w][h]/4){cerr<<"AH component/global reconciliation failure cell="<<w<<","<<h<<"\\n";return 39;}
  struct rusage ru{};getrusage(RUSAGE_SELF,&ru);auto ms=chrono::duration_cast<chrono::milliseconds>(chrono::steady_clock::now()-t0).count();
  cout<<"{\"stage\":\"583-CZ.3-AH.6-global-joint-census\",\"status\":\"passed\",\"components_with_paths\":"<<comp_n
  <<",\"simple_length3_paths\":"<<sum_paths<<",\"distinct_endpoint_pairs\":"<<sum_pairs<<",\"candidate_endpoint_pair_joins\":"<<sum_joins

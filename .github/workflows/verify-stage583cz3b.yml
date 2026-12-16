@@ -1,0 +1,45 @@
+name: Verify Stage 583-CZ.3-B
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/borromean_stage583cz3b_degeneracy_eight_cycle_census.cpp'
+      - '.github/workflows/verify-stage583cz3b.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: read
+
+jobs:
+  degeneracy-eight-cycle-census:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download audited Stage 583-CC equations
+        uses: actions/download-artifact@v4
+        with:
+          name: borromean-stage583cc-sparse-equations-f5
+          run-id: 49709895701
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: inputs
+      - name: Verify source and unpack
+        run: |
+          echo "ee23e3e54046911524a7f18a9c228cbf11f96c408e3dd92d1d7cf178245f4215  inputs/borromean_stage583cc_sparse_equations_f5.jsonl.gz" | sha256sum -c -
+          gzip -dc inputs/borromean_stage583cc_sparse_equations_f5.jsonl.gz > equations.jsonl
+          test "$(wc -l < equations.jsonl)" -eq 1629156
+      - name: Compile exact degeneracy enumerator
+        run: g++ -O3 -std=c++17 -Wall -Wextra -Werror scripts/borromean_stage583cz3b_degeneracy_eight_cycle_census.cpp -o eight-cycle-census
+      - name: Enumerate simple 8-cycles
+        run: |
+          mkdir -p artifacts
+          ./eight-cycle-census equations.jsonl | tee artifacts/borromean_stage583cz3b_eight_cycle_census.json
+          python -m json.tool artifacts/borromean_stage583cz3b_eight_cycle_census.json > /dev/null
+      - name: Upload exact census
+        uses: actions/upload-artifact@v4
+        with:
+          name: borromean-stage583cz3b-eight-cycle-census
+          path: artifacts/borromean_stage583cz3b_eight_cycle_census.json
+          if-no-files-found: error

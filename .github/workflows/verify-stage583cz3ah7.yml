@@ -1,0 +1,23 @@
+name: Verify Stage 583-CZ.3-AH.7 joint census analysis
+
+on:
+  push:
+    paths:
+      - "scripts/analyze_stage583cz3ah7_joint_census.py"
+      - "scripts/tests/test_stage583cz3ah7_joint_census.py"
+      - ".github/workflows/verify-stage583cz3ah7.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify-ah7:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run exact synthetic controls
+        run: python -m unittest discover -s scripts/tests -p "test_stage583cz3ah7_joint_census.py" -v

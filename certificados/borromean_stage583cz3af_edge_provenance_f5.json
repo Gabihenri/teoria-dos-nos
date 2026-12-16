@@ -1,0 +1,47 @@
+{
+  "stage": "583-CZ.3-AF-pre-summation-edge-provenance",
+  "status": "homologated",
+  "date": "2026-12-16",
+  "field": "F5",
+  "source_input_sha256": "819e2bd7e174b803576aa201c905b01dbcd073ad8f4f02fcdd7354744ebfb533",
+  "workflow_run_id": 49773114008,
+  "workflow_head_sha": "960064f60ff9af8daef32ad0e41f26154be9f8f4",
+  "artifact_id": 16986338817,
+  "artifact_zip_sha256": "4af6c9b6c8dbebfa8b77c5ec0ec5f4bff52dd5937bec4bc310bed88dafcede1c",
+  "edge_file": "borromean_stage583cz3af_edge_provenance_f5.jsonl.gz",
+  "edge_file_size_bytes": 13286735,
+  "edge_file_sha256_compressed": "979a8e0d6802df998d3637bec5aef65311d8a6b5e4794c03018cf03946b315ce",
+  "edge_file_sha256_uncompressed": "073659c36b5731cb228a432cd5231f3b14aa42adc194c2fd63944bcb86ecdd9e",
+  "rows": 1629156,
+  "columns": 791676,
+  "final_nonzero_edges": 2984225,
+  "final_edge_class_counts": {
+    "left_only": 1307830,
+    "right_only": 1676395,
+    "both_sum": 0,
+    "both_cancel": 0
+  },
+  "by_operator": {
+    "x": {
+      "rows": 814303,
+      "left_only": 605476,
+      "right_only": 778896,
+      "final_edges": 1384372
+    },
+    "y": {
+      "rows": 814853,
+      "left_only": 702354,
+      "right_only": 897499,
+      "final_edges": 1599853
+    }
+  },
+  "independent_audit": {
+    "records_read": 2984225,
+    "all_final_coefficients_equal_left_plus_right_mod_5": true,
+    "edges_with_both_contributions_nonzero": 0,
+    "row_vertices_with_edges": 1026774,
+    "max_row_degree": 56
+  },
+  "interpretation": "Every nonzero edge in the exported CC incidence matrix has exactly one nonzero pre-summation contribution: either G[T,U]N[U,S] or -N[T,U]G[U,S]. No overlapping nonzero contributions and no cancellations modulo 5 occur in the final edge support. This is an exact property of the audited finite matrix export.",
+  "scope_limit": "This establishes disjoint support of the two summand contributions in the exported matrix. It does not yet classify C8 cycles by their eight-edge provenance words, prove quadratic positivity, or establish a topological invariant."
+}

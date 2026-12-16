@@ -1,3 +1,5 @@
+- [Etapa 583-BL — certificados construtivos no submódulo de Fox sobre F5 — 16/12/2026](etapa-583bl-certificados-construtivos-fox-f5-2026-12-16.md) — decomposição explícita das palavras candidatas e anulador dual; resultados dependem da CI.
+
 - [Etapa 583-BK — auditoria de Fox no módulo não semissimples sobre F5 — 16/12/2026](etapa-583bk-auditoria-fox-modulo-f5-2026-12-16.md) — posto 296 em F5, dupla eliminação concordante, 612 mapas/1.836 palavras, 0 separados; radical não trivial não trouxe separação adicional. CI aprovada (run 49699469412), artefato 16955281589.
 
 - [Etapa 583-BK — auditoria de Fox no módulo não semissimples sobre F5 — 16/12/2026](etapa-583bk-auditoria-fox-modulo-f5-2026-12-16.md) — reavaliação dos 612 candidatos, com 43.200 translações e eliminação independente; resultados quantitativos aguardam CI.\n\n- [Etapa 583-BJ — módulo não semissimples em característica cinco — 16/12/2026](etapa-583bj-modulo-nao-semisimples-caracteristica-cinco-2026-12-16.md) — comutante local de dimensão 4 para a representação fiel de 25 pontos; módulo indecomponível e não simples; ação não trivial do radical de Jacobson demonstrada. Reauditoria Fox ainda pendente.

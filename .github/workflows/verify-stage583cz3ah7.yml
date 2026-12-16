@@ -9,6 +9,7 @@ on:
   workflow_dispatch:
 
 permissions:
+  actions: read
   contents: read
 
 jobs:
@@ -21,3 +22,25 @@ jobs:
           python-version: "3.12"
       - name: Run exact synthetic controls
         run: python -m unittest discover -s scripts/tests -p "test_stage583cz3ah7_joint_census.py" -v
+      - name: Download homologated AH.6 census
+        uses: actions/download-artifact@v4
+        with:
+          name: borromean-stage583cz3ah6-global-joint-kernel-benchmark
+          run-id: 49788331941
+          github-token: ${{ github.token }}
+          repository: Gabihenri/teoria-dos-nos
+          path: ah6-artifact
+      - name: Analyze exact global 30x2 census
+        run: |
+          mkdir -p artifacts
+          python scripts/analyze_stage583cz3ah7_joint_census.py \
+            ah6-artifact/borromean_stage583cz3ah6_global_real_join_audit.json \
+            --output artifacts/borromean_stage583cz3ah7_global_analysis.json
+          python -m json.tool artifacts/borromean_stage583cz3ah7_global_analysis.json > /dev/null
+          sha256sum artifacts/borromean_stage583cz3ah7_global_analysis.json > artifacts/borromean_stage583cz3ah7_global_analysis.sha256
+      - name: Upload reproducible AH.7 analysis
+        uses: actions/upload-artifact@v4
+        with:
+          name: borromean-stage583cz3ah7-global-analysis
+          path: artifacts/borromean_stage583cz3ah7_global_analysis.*
+          if-no-files-found: error

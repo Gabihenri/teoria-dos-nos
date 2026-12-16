@@ -63,3 +63,73 @@ Os termos (kappa_{jwh}) podem ser negativos; a soma em (w) para cada classe é u
 ## Limites
 
 A decomposição é uma identidade algébrica da distribuição empírica finita. Não produz p-valores, inferência IID, causalidade, equivalência de matrizes sob mudanças gerais de base, conjugação não linear ou invariância topológica do enlace.
+
+
+## Implementação e homologação
+
+**CI final:** [49912713256 — sucesso](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49912713256).  
+**Artefato:** `17052996168`, `borromean-stage583cz3ah7-18-exact-class-kl-contributions`.  
+**SHA-256 ZIP:** `c200bff4d04346e95571b683d1a206c1283c090d19b82992294a8eb613cacfea`.  
+**SHA-256 JSON:** `840512bc5e79fc890e32fad98824cf0b88bf113e194addfd83cc25006edbd4f0`, conferido com o manifesto interno.
+
+Quatro testes sintéticos passaram. A CI verificou os cinco artefatos de entrada, a invariância da matriz por classe e reconciliou os resultados por classe com AH.7.8. Duas execuções iniciais falharam por validação de status e chave de crosswalk do artefato AH.7.17; os contratos foram corrigidos e a execução final passou.
+
+## Reconciliação global
+
+| Grupo | Componentes | Classes exatas | (I(W;C\mid H)) |
+|---|---:|---:|---:|
+| Global | 20.909 | 22 | 0,24338958763745638 bits |
+| MI local positiva | 284 | 12 | 0,23858353043903358 bits |
+| Complemento MI local nula | 20.625 | 10 | 0,006208019795495438 bits |
+
+No grupo global, as massas brutas por holonomia são 393.224.484.964 para H={1,4} e 236.518.870.308 para H={2,3}; as informações condicionais são 0,24204277081952463 e 0,24562873814955888 bits. A média ponderada pelas massas recupera (I(W;C\mid H)).
+
+A reconciliação foi feita para cada uma das 30 classes D8 e cada holonomia, além dos totais por estrato. A maior discrepância numérica observada em protótipo independente ficou em aproximadamente (2,83\times10^{-15}) bits, abaixo da tolerância de (10^{-12}).
+
+## Ranking correto — contribuição total da classe
+
+**Grupo global**, contribuição ponderada pelos pesos brutos das holonomias:
+
+| Classe exata | Multiplicidade | Contribuição total (bits) | Participação em (I(W;C\mid H)) |
+|---|---:|---:|---:|
+| CU-cohort-19 (1.618 × 1.230; 4.500 arestas) | 35 | 0,0833587274 | 34,249% |
+| Singleton raiz 82674 (59.950 × 49.281) | 1 | 0,0530050291 | 21,778% |
+| CU-cohort-22 (2.571 × 1.720; 8.588 arestas) | 35 | 0,0181453741 | 7,455% |
+| CU-cohort-20 (1.886 × 1.325; 6.576 arestas) | 35 | 0,0179954617 | 7,394% |
+| CU-cohort-17 (1.201 × 930; 4.564 arestas) | 35 | 0,0178489168 | 7,333% |
+| CU-cohort-18 (1.619 × 1.124; 4.262 arestas) | 35 | 0,0158490158 | 6,512% |
+
+A coorte repetida CU-cohort-19 é a maior contribuição total, embora seu escore por componente seja 0,0023816779 bits. A classe singleton da raiz 82674 contribui 0,0530050291 bits por componente e ocupa o segundo lugar no total porque sua multiplicidade é um.
+
+## Ranking por componente — ordem diferente
+
+As maiores contribuições ponderadas por componente no grupo global são:
+1. Singleton raiz 82674: 0,0530050291 bits por componente.
+2. Singleton raiz 545423: 0,0042125048.
+3. Singleton raiz 332438: 0,0027352351.
+4. CU-cohort-19, multiplicidade 35: 0,0023816779.
+5. Singleton raiz 175358: 0,0018513177.
+
+Portanto, a ordem por componente não é a ordem por contribuição total da classe. O fator multiplicidade é substantivo: 35 componentes com escore individual menor podem formar a maior contribuição agregada.
+
+## Estratificação
+
+### MI local positiva
+
+12 classes e 284 componentes. A maior contribuição total é CU-cohort-19: 0,0840334810 bits (35,222% do total do estrato); a singleton raiz 82674 contribui 0,0536938570 bits (22,505%). A mesma distinção entre escore individual e total de classe permanece.
+
+### Complemento de MI local nula
+
+10 classes e 20.625 componentes. H={1,4} tem (I(W;C\mid H=h)=0,010968354182300053) bits; H={2,3} tem exatamente zero. A maior contribuição total ponderada é a coorte CU-cohort-10 (31 × 20; 62 arestas), multiplicidade 2.485, com 0,0014542217 bits (23,425% do total do estrato). Seu escore por componente é apenas (5,8520\times10^{-7}) bits. A classe de multiplicidade 45 (194 × 281; 644 arestas) tem o maior escore por componente do estrato, (1,7340\times10^{-5}), mas contribuição total menor, 0,0007802909 bits.
+
+Os estratos são subconjuntos do grupo global e têm normalizações próprias; suas informações condicionais não devem ser somadas para reconstruir a global.
+
+## Conclusão AH.7.18
+
+A correção da unidade de análise altera a interpretação: o ranking por raiz top-10 foi afetado por empates intraclasse; o ranking por classe exata, calculado diretamente das matrizes C8 comuns e ponderado pela multiplicidade, é a decomposição apropriada.
+
+O resultado central é a coexistência de duas ordenações:
+- **escore por componente:** singleton raiz 82674 lidera;
+- **contribuição total da classe:** CU-cohort-19, com 35 componentes isomorfos, lidera.
+
+A contribuição total por classe é uma decomposição exata de (I(W;C\mid H)) na distribuição empírica finita. Não constitui inferência IID, teste de significância, causalidade ou invariante topológico.

@@ -200,3 +200,19 @@ O workflow foi ampliado de 8 para até 32 fatias de caminhos por componente, man
 Adicionei ao profiler contadores explícitos para (n_A n_B): número de joins com produto até 256, número acima de 256, máximo e média do produto. A instrumentação mede diretamente a variável usada pelo despacho do kernel; evita inferir a adequação do limiar apenas a partir das médias separadas de (n_A) e (n_B). Alteração no commit `51cf487f3eb7c3b1188e9c6fc86a82788cd40123`.
 
 Essa instrumentação ainda requer compilação e execução CI. O perfil de 32 fatias foi disparado pelo workflow no commit `f47bf41edbe0faab2ea45beed41f7ec1507c0b1c`, anterior à inclusão dos novos contadores. Portanto, o artefato dessa execução não terá a distribuição do produto. A próxima execução do workflow deverá validar a instrumentação e gerar essa distribuição. Não alterar o limiar 256 antes dessa validação.
+
+### Perfil ampliado — 32 fatias por componente
+
+Run `49798050530` concluiu com sucesso; artifact `16999676404`, SHA256 `2831c4fd3aabd01cecba0b0809a31725a64b0dc8ae522291aa155b1c70631c4e`. O perfil cobriu 55 componentes e 604 joins:
+- slices A: mínimo 1, máximo 12, média 1,05132;
+- slices B: mínimo 1, máximo 26, média 1,16887;
+- kernel de referência: 82.387 ns;
+- cache incluindo construção: 1.729.177 ns;
+- 257 hits, 951 construções, zero expulsões; cache máximo por componente 25.552 bytes;
+- razão referência/cache 0,0476452.
+
+A ampliação aumentou a amostra de 198 para 604 joins e alcançou um produto máximo observado de 12×26 = 312, acima do limiar 256. Isso demonstra que o ramo geral não é apenas hipotético no perfil; contudo, o artefato foi produzido antes da inclusão dos contadores explícitos de produto, logo não informa quantos casos ultrapassaram o limiar. O kernel direto continua substancialmente mais rápido no agregado amostrado. A comparação agregada inclui custo de construção do cache e não deve ser tratada como benchmark universal.
+
+A instrumentação explícita do produto foi adicionada no commit `51cf487f3eb7c3b1188e9c6fc86a82788cd40123`. O workflow diferencial/compilação correspondente concluiu com sucesso no run `49798271203`, incluindo 501 casos diferenciais, fronteira 256/272, compilação do profiler e benchmark sintético. O perfil real com a instrumentação, run `49798271107`, permanece em execução na etapa de reconstrução da proveniência; aguardar seu artefato para contabilizar produtos até/acima de 256.
+
+Conclusão provisória: manter o despacho em 256 por ora. O perfil observado sustenta o kernel direto para a grande maioria dos slices pequenos, mas o máximo 312 mostra que é necessário preservar e testar o caminho geral para produtos maiores. Não elevar o limiar nem remover o caminho geral com base nesta amostra.

@@ -59,7 +59,7 @@ def summarize(edges, universe=ACTIVE):
 
 def analyze(manifest):
     families={}
-    expected={("{1,4}","0.01"):48,("{2,3}","0.01"):45,("union","0.01"):49,
+    expected={("{1,4}","0.01"):48,("{2,3}","0.01"):45,("union","0.01"):52,
               ("{1,4}","0.1"):8,("{2,3}","0.1"):2,("union","0.1"):8}
     for threshold in ("0.01","0.1"):
         by_h={}

@@ -38,3 +38,5 @@ jobs:
           name: borromean-stage583cz3c-component-path3-profile
           path: artifacts/borromean_stage583cz3c_component_path3_profile.json
           if-no-files-found: error
+
+# explicit CI trigger after initial workflow registration

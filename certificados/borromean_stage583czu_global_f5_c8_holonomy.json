@@ -1,7 +1,7 @@
 {
   "stage": "583-CZ.3-U",
   "title": "Censo global ponderado de holonomia F5 em ciclos C8",
-  "status": "homologada_em_uma_execucao_CI; reproducibilidade_independente_pendente",
+  "status": "homologada_com_duas_execucoes_independentes",
   "source": {
     "artifact": "borromean-stage583cc-sparse-equations-f5",
     "workflow_run": 49709895701,
@@ -45,7 +45,35 @@
     "artifact_id": 16974595711,
     "artifact_name": "borromean-stage583czu-global-f5-c8-holonomy",
     "artifact_zip_sha256": "bcaa70bf569b398f5c855bd6724e40f44d90b7b2dc64df60a494ec8874588d74",
-    "artifact_json_sha256": "67aa6d01080a9e7c67ba0ca9f958eb51c4a5c48db9cb5117f6dd595028227fc3"
+    "artifact_json_sha256": "67aa6d01080a9e7c67ba0ca9f958eb51c4a5c48db9cb5117f6dd595028227fc3",
+    "independent_reproduction": {
+      "workflow_run": 49746044959,
+      "job": 153245818713,
+      "conclusion": "success",
+      "artifact_id": 16974608026,
+      "artifact_name": "borromean-stage583czu-global-f5-c8-holonomy",
+      "artifact_zip_sha256": "b3ce4de5abc250e3166bcf41fc1d01ab9f140ec352f8677a8ffca90276253fde",
+      "artifact_json_sha256": "3c92f1a69bd624130d38a6492c41be5ada12ff33e49c6bf8dced25687cafb405",
+      "elapsed_ms": 498818,
+      "peak_rss_KiB": 1050540
+    },
+    "reproducibility_comparison": {
+      "exact_match_fields": [
+        "components_with_paths",
+        "simple_length3_paths",
+        "distinct_endpoint_pairs",
+        "candidate_endpoint_pair_joins",
+        "direct_oracle_checks",
+        "valid_decompositions",
+        "C8_total",
+        "C8_class_{1,4}",
+        "C8_class_{2,3}",
+        "maximum_component_paths",
+        "maximum_component_endpoint_pairs",
+        "maximum_component_candidate_joins"
+      ],
+      "outcome": "all counts identical across both successful executions; runtime and RSS differ as expected"
+    }
   },
   "interpretation": {
     "exactness": "censo exato para a matriz rotulada fornecida",

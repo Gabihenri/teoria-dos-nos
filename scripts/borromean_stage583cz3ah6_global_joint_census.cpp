@@ -63,7 +63,7 @@ struct Top{u64 value=0,paths=0,pairs=0;uint32_t root=0;};
 static void keep(vector<Top>&v,Top t){v.push_back(t);sort(v.begin(),v.end(),[](const Top&a,const Top&b){return a.value>b.value;});if(v.size()>4)v.pop_back();}
 struct HolTop{u64 c8=0,c14=0,c23=0,paths=0,pairs=0,joins=0;uint32_t root=0;};
 int main(int argc,char**argv){
- bool profile_real=false;u64 profile_limit=0;u64 profile_component_limit=128;
+ bool profile_real=false;u64 profile_limit=0;u64 profile_component_limit=64;
  if(argc!=3&&argc!=5)return 2;
  if(argc==5){if(string(argv[3])!="--profile-real")return 2;profile_real=true;profile_limit=stoull(argv[4]);if(!profile_limit)return 2;}
  vector<vector<pair<uint32_t,uint8_t>>>rn(R),cn(C);DSU d;ifstream in(argv[1]),prov(argv[2]);if(!in||!prov)return 3;
@@ -74,13 +74,17 @@ int main(int argc,char**argv){
  vector<vector<uint32_t>>comp_cols(N);for(uint32_t c=0;c<C;++c)if(!cn[c].empty())comp_cols[d.f(R+c)].push_back(c);
  vector<uint16_t>cnt(R,0);vector<uint32_t>touched;touched.reserve(200000);vector<int32_t>pair_index(R,-1),local(C,-1);
  u64 sum_paths=0,sum_pairs=0,sum_joins=0,sum_decomp=0,comp_n=0,oracle_n=0,ah_real_checks=0,ah_direct_checks=0,ah_kernel_ns=0;
- u64 profile_components=0,profile_joins=0,profile_cache_hits=0,profile_cache_misses=0,profile_cache_evictions=0;
+ u64 profile_components=0,profile_joins=0,profile_cache_hits=0,profile_cache_misses=0,profile_cache_evictions=0,profile_fallbacks=0,profile_min_columns=UINT64_MAX,profile_max_columns=0;__uint128_t profile_sum_columns=0;
  u64 profile_reference_ns=0,profile_cached_ns=0,profile_min_a=UINT64_MAX,profile_max_a=0,profile_min_b=UINT64_MAX,profile_max_b=0;
  __uint128_t profile_sum_a=0,profile_sum_b=0;u64 profile_cache_peak=0;
  u64 class14=0,class23=0,base_sum=0,row_sum=0,col_sum=0,both_sum=0,max_paths=0,max_pairs=0,max_joins=0;map<uint8_t,__uint128_t> word_decompositions; __uint128_t joint_global[30][2]{};
  struct ComponentJoint{uint32_t root;__uint128_t cells[30][2];};vector<ComponentJoint> component_joint;component_joint.reserve(35294);
  vector<Top>top_join;vector<HolTop>top_hol;auto t0=chrono::steady_clock::now();
- for(uint32_t root=0;root<N;++root){if(profile_real&&profile_components>=profile_component_limit)break;const auto&cols=comp_cols[root];if(cols.empty())continue;u64 cp=0,cq=0;
+ vector<uint32_t>profile_order;
+ if(profile_real){for(uint32_t r=0;r<N;++r)if(!comp_cols[r].empty())profile_order.push_back(r);
+   sort(profile_order.begin(),profile_order.end(),[&](uint32_t a,uint32_t b){return comp_cols[a].size()!=comp_cols[b].size()?comp_cols[a].size()>comp_cols[b].size():a<b;});}
+ for(uint64_t order=0;order<(profile_real?profile_order.size():N);++order){if(profile_real&&profile_components>=profile_component_limit)break;
+  const uint32_t root=profile_real?profile_order[order]:static_cast<uint32_t>(order);const auto&cols=comp_cols[root];if(cols.empty())continue;u64 cp=0,cq=0;
   for(uint32_t c0:cols){touched.clear();for(auto [rm,a]:cn[c0])for(auto [cm,b]:rn[rm])if(cm!=c0)for(auto [r0,z]:cn[cm])if(r0!=rm){if(!cnt[r0])touched.push_back(r0);if(cnt[r0]==UINT16_MAX)return 8;++cnt[r0];}for(uint32_t r0:touched){cp+=cnt[r0];++cq;cnt[r0]=0;}}
   if(cp==0){if(cq)return 9;continue;}if(!cq)return 10;
   __uint128_t joint_component[30][2]{};
@@ -164,7 +168,7 @@ int main(int argc,char**argv){
   for(uint32_t c:cols)local[c]=-1;
   if(profile_real){
     ++profile_components;profile_cache_hits+=profile_cache.hits();profile_cache_misses+=profile_cache.misses();
-    profile_cache_evictions+=profile_cache.evictions();profile_cache_peak=max<u64>(profile_cache_peak,profile_cache.peak_bytes());
+    profile_cache_evictions+=profile_cache.evictions();profile_fallbacks+=profile_cache.fallbacks();profile_cache_peak=max<u64>(profile_cache_peak,profile_cache.peak_bytes());profile_min_columns=min<u64>(profile_min_columns,cols.size());profile_max_columns=max<u64>(profile_max_columns,cols.size());profile_sum_columns+=cols.size();
     continue;
   }
   if(decomp%4||cl14%4||cl23%4)return 16;
@@ -174,10 +178,10 @@ int main(int argc,char**argv){
  }
  if(profile_real){
    cout<<"{\"mode\":\"AH6_real_join_profile\",\"component_limit\":"<<profile_component_limit
-       <<",\"components_sampled\":"<<profile_components<<",\"joins_sampled\":"<<profile_joins
+       <<",\"components_sampled\":"<<profile_components<<",\"joins_sampled\":"<<profile_joins<<",\"component_columns_min\":"<<(profile_components?profile_min_columns:0)<<",\"component_columns_max\":"<<profile_max_columns<<",\"component_columns_mean\":"<<(profile_components?double(profile_sum_columns)/profile_components:0)
        <<",\"reference_ns\":"<<profile_reference_ns<<",\"cached_ns_including_build\":"<<profile_cached_ns
        <<",\"cache_hits\":"<<profile_cache_hits<<",\"cache_misses_builds\":"<<profile_cache_misses
-       <<",\"cache_evictions\":"<<profile_cache_evictions<<",\"max_component_cache_bytes\":"<<profile_cache_peak
+       <<",\"cache_evictions\":"<<profile_cache_evictions<<",\"small_slice_fallbacks\":"<<profile_fallbacks<<",\"max_component_cache_bytes\":"<<profile_cache_peak
        <<",\"slice_a_min\":"<<(profile_joins?profile_min_a:0)<<",\"slice_a_max\":"<<profile_max_a
        <<",\"slice_a_mean\":"<<(profile_joins?double(profile_sum_a)/profile_joins:0)
        <<",\"slice_b_min\":"<<(profile_joins?profile_min_b:0)<<",\"slice_b_max\":"<<profile_max_b

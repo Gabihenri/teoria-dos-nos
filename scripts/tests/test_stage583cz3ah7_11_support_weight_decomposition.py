@@ -36,9 +36,9 @@ class SupportWeightTests(unittest.TestCase):
         self.assertIsNone(z["shared_support_conditional"])
 
     def test_conditional_same_and_different_weights(self):
-        same=ah711.profile_decomposition([1,3,0],[0,2,6])
+        same=ah711.profile_decomposition([1,3,2],[2,6,4])
         self.assertAlmostEqual(same["shared_support_conditional"]["metrics"]["total_variation_distance"],0)
-        diff=ah711.profile_decomposition([1,3,0],[0,6,2])
+        diff=ah711.profile_decomposition([1,3,2],[0,6,2])
         self.assertGreater(diff["shared_support_conditional"]["metrics"]["total_variation_distance"],0)
 
     def test_symmetry_and_directional_coverage(self):

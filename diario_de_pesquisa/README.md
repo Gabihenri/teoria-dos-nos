@@ -1,4 +1,5 @@
-- [Propostas de nome para o estudo](propostas-de-nome-do-estudo-2026-12-16.md) — seis títulos candidatos, critérios, recomendação e limites terminológicos; nenhum nome adotado.
+- [Decisão do título oficial — Opção E](decisao-titulo-estudo-2026-12-16.md) — escolha de Leandro Sabino dos Santos em 16/12/2026; sem alegação de originalidade e sem renomear o repositório/chat.
+- [Propostas de nome para o estudo](propostas-de-nome-do-estudo-2026-12-16.md) — seis títulos candidatos, critérios, recomendação e limites terminológicos; decisão final registrada no documento acima.
 - [Marco de síntese — estado, literatura, conjecturas e fechamento](sintese-geral-estado-literatura-conjecturas-e-fechamento-2026-12-16.md) — resultados demonstrados, literatura KWZ/Lewark–Zibrowius, limites, conjecturas e critério de parada.
 - [Etapa 583-CZ.3-AC — invariância C8 por classe estrutural](etapa-583cz3ac-invariancia-c8-classes-estruturais-2026-12-16.md) — duas execuções CI independentes aprovadas; certificados coincidem nos campos substantivos.
 - [Etapa 583-CZ.3-AG — palavras de proveniência L/R nos ciclos C8](etapa-583cz3ag-palavras-proveniencia-c8-2026-12-16.md) — método registrado; CI corrigida em execução, sem resultados homologados ainda.

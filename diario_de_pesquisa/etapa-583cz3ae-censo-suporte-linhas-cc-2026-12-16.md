@@ -1,0 +1,45 @@
+# Etapa 583-CZ.3-AE — censo do suporte das linhas do sistema CC
+
+**Data:** 16/12/2026  
+**Estado:** análise local independente concluída; CI 49770953314 em execução na última consulta.
+
+## 1. Objetivo
+
+Auditar a estrutura de suporte da exportação esparsa 583-CC sem confundir o número de coeficientes finais com o número de contribuições algébricas antes da soma em F5.
+
+## 2. Fonte
+
+- Artefato: `borromean_stage583cc_sparse_equations_f5.jsonl.gz`, obtido da execução 49709895701.
+- SHA-256 do gzip: `ee23e3e54046911524a7f18a9c228cbf11f96c408e3dd92d1d7cf178245f4215`.
+- SHA-256 do JSONL descompactado: `eb071d35f21214b5fc0200b352e4b5636526091db13acf12854640e9fc6c3eb2`.
+- O manifesto declara 1.629.156 linhas, 791.676 colunas compartilhadas e 2.984.225 coeficientes não nulos.
+
+## 3. Censo independente do suporte final
+
+A leitura independente do JSONL validou sequência de IDs de linha, campo F5, IDs de coluna ordenados e únicos, coeficientes entre 1 e 4, e os hashes dos fluxos comprimido e descompactado.
+
+Resultados:
+- 1.629.156 linhas escalares.
+- 2.984.225 coeficientes não nulos no sistema já combinado em F5.
+- 602.382 linhas com suporte vazio (coeficientes todos nulos).
+- 1.026.774 linhas com suporte não vazio.
+- 901.868 linhas com exatamente dois coeficientes não nulos.
+- Maior suporte observado numa linha: 56 coeficientes.
+- Linhas com termo independente não nulo: 310 para X e 741 para Y, total 1.051.
+- Linhas de X: 814.303; linhas de Y: 814.853.
+
+Distribuição de suporte por operador e total foi calculada integralmente pelo script versionado `scripts/borromean_stage583czae_row_support_census.py` e é emitida no certificado CI.
+
+## 4. Interpretação e limite lógico
+
+Quase 37% das linhas têm suporte vazio após a combinação dos termos, e mais de 55% têm exatamente dois coeficientes finais. Esses números descrevem a matriz esparsa exportada, não as contribuições separadas de `G[T,U]N[U,S]` e `-N[T,U]G[U,S]` antes da soma.
+
+Em particular, uma linha de suporte vazio pode decorrer de ausência de contribuições ou de cancelamento módulo 5; este censo não distingue os casos. Da mesma forma, não conta sobreposições entre os dois somatórios. Portanto, não deve ser usado como prova de emparelhamento quadrático ou positividade de holonomias.
+
+## 5. Reprodutibilidade
+
+- Script: `scripts/borromean_stage583czae_row_support_census.py`.
+- Workflow: `.github/workflows/verify-stage583czae.yml`.
+- Execução: 49770953314; pendente na última consulta, sem homologação antecipada.
+
+**Conclusão:** a exportação CC apresenta forte esparsidade e uma distribuição de suporte precisamente auditável. A separação das contribuições antes da redução em F5 permanece como tarefa distinta.

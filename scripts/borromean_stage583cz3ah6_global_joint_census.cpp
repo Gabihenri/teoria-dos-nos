@@ -106,7 +106,7 @@ int main(int argc,char**argv){
       const auto r0=chrono::steady_clock::now();
       const auto reference=ah3::packed_pair_state_census_sorted(rs,cs,po[pi],po[pi+1],r2,c2,po[qi],po[qi+1],r1,c1);
       const auto r1t=chrono::steady_clock::now();
-      const auto cached=ah6cache::census_slices(profile_cache,pi,po[pi],po[pi+1],r2,c2,qi,po[qi],po[qi+1],r1,c1,rs,cs);
+      const auto cached=ah6cache::census_slices(profile_cache,pi,po[pi],po[pi+1],r2,c2,qi,po[qi],po[qi+1],r1,c1,rs,cs,0);
       const auto c1t=chrono::steady_clock::now();
       if(reference!=cached){cerr<<"AH.6 real cache mismatch root="<<root<<" join="<<joins<<"\\n";return 40;}
       const auto ref_table=ah3::classify(reference,edge12,edge12p,edge21,edge21p);

@@ -75,7 +75,7 @@ def audit_group(items,reference):
         ref_by={c["profile_id"]:c for c in ref_h["class_contributions"]}
         for profile,rec in class_acc.items():
             terms_by_word=[sum(cell_terms[x[0]][w] for x in items if x[1]==profile) for w in range(30)]
-            expected=ref_by[profile]["class_total_KL_by_D8_bits"]
+            expected=ref_by[profile]["contribution_by_D8_bits"]
             for w,(a,b) in enumerate(zip(terms_by_word,expected)):
                 close(a,b,f"component-to-class {GROUP_NAME}/{h}/{profile}/{WORDS[w]}")
             close(sum(terms_by_word),ref_by[profile]["class_total_KL_bits"],"component class total")

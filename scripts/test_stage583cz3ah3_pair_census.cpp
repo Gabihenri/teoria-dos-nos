@@ -27,6 +27,33 @@ int main() {
         }
     }
 
+    // Integration adapter: exercise real AG-packed slices, endpoint filters,
+    // joint-state histograms and the complete 30x2 table against direct oracle.
+    {
+        std::vector<std::uint64_t> packed;
+        const std::vector<PathRecord> va{
+            {1,2,1,0},{1,3,2,5},{4,5,3,2},{6,7,4,7},
+            {90,8,2,1},{9,91,3,6}};
+        const std::vector<PathRecord> vb{
+            {1,8,4,6},{4,5,1,3},{9,5,2,2},{10,11,3,5},
+            {92,12,1,4},{13,93,4,0}};
+        const std::size_t split=va.size();
+        for(const auto& x:va) packed.push_back(to_ag_packed(x));
+        for(const auto& x:vb) packed.push_back(to_ag_packed(x));
+        const auto ah=packed_joint_histogram(packed,0,split,90,91);
+        const auto bh=packed_joint_histogram(packed,split,packed.size(),92,93);
+        Hist expected_a{},expected_b{};
+        for(const auto& x:va) if(x.row!=90&&x.col!=91) ++expected_a[state(x)];
+        for(const auto& x:vb) if(x.row!=92&&x.col!=93) ++expected_b[state(x)];
+        assert(ah==expected_a && bh==expected_b);
+        const auto pairs=packed_pair_state_census(
+            packed,0,split,90,91,split,packed.size(),92,93);
+        const auto fast=classify(pairs,1,0,1,1);
+        const auto slow=direct_oracle(va,vb,90,91,92,93,1,0,1,1);
+        for(std::size_t i=0;i<fast.size();++i)
+            for(std::size_t j=0;j<2;++j) assert(fast[i][j]==slow[i][j]);
+    }
+
     // No shared internal row or column.
     compare({{1,2,1,0},{3,4,2,5}},{{5,6,3,2},{7,8,4,7}});
 

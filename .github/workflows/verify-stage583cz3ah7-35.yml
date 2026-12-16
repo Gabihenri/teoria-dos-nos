@@ -1,4 +1,4 @@
-name: Verify Stage 583-CZ.3-AH.7.35 Fifth-Order Class Interactions
+name: Verify Stage 583-CZ.3-AH.7.35 Sixth-Order Class Interactions
 on:
   push:
     branches: [main]

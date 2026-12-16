@@ -31,3 +31,12 @@ No complemento AH.7.5, verificar numericamente se a classe `00101101` produz a c
 ## Limites
 
 Contribuições KL são uma decomposição algébrica da MI condicional na distribuição empírica finita ponderada pelas decomposições brutas. Valores negativos são admissíveis. Não inferir causalidade, mecanismo topológico, independência IID ou invariância do enlace.
+
+
+## Correção conceitual incorporada durante a auditoria
+
+A especificação inicial dizia que as contribuições agregadas por classe D8 poderiam ser negativas. Isso é matematicamente incorreto para a agregação por W: para cada classe w,
+
+K_w(h) = p(w|h) D_KL(P(C|W=w,H=h) || P(C|H=h)) ≥ 0.
+
+Logo, cada contribuição agregada por D8 é não negativa. Os termos assinados são as contribuições célula a célula (w,c), e podem ser negativos; sua soma sobre c para uma classe w é a KL não negativa acima. A implementação foi corrigida para reportar, para cada D8, a contribuição agregada não negativa e também os totais de células positivas/negativas e suas somas assinadas. O teste sintético agora verifica explicitamente uma célula negativa compensada por outra positiva, sem exigir uma contribuição D8 negativa. Essa correção substitui a exigência inicial impossível.

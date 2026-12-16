@@ -5,6 +5,7 @@ on:
     paths:
       - "scripts/analyze_stage583cz3ah7_45_significant_sextuple_concentration.py"
       - "scripts/tests/test_stage583cz3ah7_45_significant_sextuple_concentration.py"
+      - "dados/ah735-significant-sextuple-manifest.json"
       - ".github/workflows/verify-stage583cz3ah7-45.yml"
   workflow_dispatch:
 permissions:
@@ -21,21 +22,13 @@ jobs:
           python-version: "3.12"
       - name: Run synthetic controls
         run: python -m unittest discover -s scripts/tests -p "test_stage583cz3ah7_45_significant_sextuple_concentration.py" -v
-      - name: Download homologated AH.7.35 full census
-        uses: actions/download-artifact@v4
-        with:
-          name: borromean-stage583cz3ah7-35-sixth-order-class-interactions
-          run-id: 49924871163
-          github-token: ${{ secrets.GITHUB_TOKEN }}
-          repository: Gabihenri/teoria-dos-nos
-          path: inputs-ah735
-      - name: Verify source checksum
-        run: echo "769d2f33bc4356293e5637c1029c2d4f3aed1cad711dc6646de03f97d486fadc  inputs-ah735/borromean_stage583cz3ah7_35_sixth_order_class_interactions.json" | sha256sum -c -
+      - name: Verify compact extract provenance
+        run: echo "c7e250ecbd08cb3ae2ee4b57ed90ebec10f652cec256b5e36942105724c1f595  dados/ah735-significant-sextuple-manifest.json" | sha256sum -c -
       - name: Compute significant sextuple concentration
         run: |
           mkdir -p artifacts
           python scripts/analyze_stage583cz3ah7_45_significant_sextuple_concentration.py \
-            --ah735 inputs-ah735/borromean_stage583cz3ah7_35_sixth_order_class_interactions.json \
+            --manifest dados/ah735-significant-sextuple-manifest.json \
             --output artifacts/borromean_stage583cz3ah7_45_significant_sextuple_concentration.json
           sha256sum artifacts/borromean_stage583cz3ah7_45_significant_sextuple_concentration.json > artifacts/borromean_stage583cz3ah7_45_significant_sextuple_concentration.sha256
       - name: Upload AH.7.45 audit

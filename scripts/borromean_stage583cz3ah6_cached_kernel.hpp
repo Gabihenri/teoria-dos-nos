@@ -119,18 +119,19 @@ inline PairStates census(const CachedPath& a,const CachedPath& b,
                          std::uint32_t afr,std::uint32_t afc,
                          std::uint32_t bfr,std::uint32_t bfc) {
     auto admissible=[&](const CachedPath& p,std::uint32_t fr,std::uint32_t fc) {
-        auto h=p.total;
         const auto* r=p.find(p.rows,fr); const auto* c=p.find(p.cols,fc);
         const auto* e=p.find_exact(fr,fc);
-        h=subtract_exact(h,r); h=subtract_exact(h,c);
-        if(e) {
-            // Add back the row/column intersection removed twice.
-            std::array<std::uint64_t,32> tmp{};
-            for(const auto& x:h) tmp[x.state]=x.count;
-            for(const auto& x:*e) checked_add(tmp[x.state],x.count);
-            h=compress(tmp);
+        std::array<std::uint64_t,32> tmp{};
+        for(const auto& x:p.total) tmp[x.state]=x.count;
+        for(std::uint8_t state=0;state<32;++state) {
+            const u128 excluded=static_cast<u128>(get(r?*r:SparseHist{},state))+
+                                get(c?*c:SparseHist{},state)-
+                                get(e?*e:SparseHist{},state);
+            if(excluded>tmp[state])
+                throw std::underflow_error("AH.6 cached endpoint exclusion exceeds total");
+            tmp[state]-=static_cast<std::uint64_t>(excluded);
         }
-        return h;
+        return compress(tmp);
     };
     const auto ha=admissible(a,afr,afc),hb=admissible(b,bfr,bfc);
     PairStates out{},shared_row{},shared_col{},shared_both{};

@@ -42,3 +42,4 @@ O pós-processador passou a aceitar o campo opcional `joint_by_component_cycles`
 - distribuição da informação mútua global após retirar cada componente individualmente.
 
 A ausência do campo é reportada explicitamente como indisponibilidade, sem fabricar estimativas. Foram acrescentadas funções e testes sintéticos para reconciliação e leave-one-component-out. CI da versão com essa extensão: run 49789374579, job 153392696604, concluída com sucesso; integração opcional no relatório foi acrescentada em commit posterior e aguarda a nova CI.
+A integração opcional do campo `joint_by_component_cycles` no relatório foi verificada pela CI **49789437360**, job concluído com sucesso. O analisador agora informa explicitamente quando o artefato não contém esse campo; não presume que os totais globais substituam dados por componente.

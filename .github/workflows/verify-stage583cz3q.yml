@@ -34,3 +34,5 @@ jobs:
 # rerun after cycle edge ordering correction
 
 # rerun after inverse-class canonicalization fix
+
+# rerun after JSON newline fix

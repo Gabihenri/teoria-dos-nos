@@ -112,7 +112,7 @@ int main(int argc,char**argv){
  }
  auto ms=chrono::duration_cast<chrono::milliseconds>(chrono::steady_clock::now()-start).count();
  struct rusage ru{};getrusage(RUSAGE_SELF,&ru);
- if(joins!=LIMIT){cerr<<"processed joins="<<joins<<" expected="<<LIMIT<<"\\n";return 14;}\n if(validsum%4){cerr<<"decomposition total not divisible by four: "<<validsum<<"\\n";return 15;}
+ if(joins!=LIMIT){cerr<<"processed joins="<<joins<<" expected="<<LIMIT<<"\\n";return 14;} if(validsum%4){cerr<<"decomposition total not divisible by four: "<<validsum<<"\\n";return 15;}
  cout<<"{\"stage\":\"583-CZ.3-O-full-signature-merge-largest-component-benchmark\",\"status\":\"passed\",\"component_paths\":"<<maxp
  <<",\"component_endpoint_pairs\":"<<maxq<<",\"component_candidate_joins_total\":"<<EXPECT_JOINS
  <<",\"processed_candidate_joins\":"<<joins<<",\"direct_oracle_checks\":"<<oraclechecks

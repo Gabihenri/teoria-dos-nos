@@ -52,3 +52,5 @@ jobs:
 # trigger exact largest-component census
 
 # rebuild after C++ serialization correction
+
+# trigger corrected C++ output expression

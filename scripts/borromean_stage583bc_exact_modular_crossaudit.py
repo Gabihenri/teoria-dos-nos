@@ -104,7 +104,7 @@ def main():
             "The result does not establish peripheral preservation or geometric realization of any candidate map.",
         ],
     }
-    OUT.write_text(json.dumps(certificate, indent=2) + "\\n")
+    OUT.write_text(json.dumps(certificate, indent=2) + "\n")
     print(json.dumps(certificate, indent=2))
 
 

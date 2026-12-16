@@ -462,3 +462,11 @@ Conclusão metodológica: o resultado amplia a evidência empírica favorável a
 ### Instrumentação da exceção do dispatcher
 
 A rodada ampliada mostrou um único join roteado ao kernel geral. Para que a decisão possa ser auditada sem inferência, acrescentei ao JSON do profiler os tamanhos exatos dos dois slices e seu produto para cada caso encaminhado ao geral (`general_dispatch_slice_a`, `general_dispatch_slice_b`, `general_dispatch_product`). A instrumentação não altera o predicado nem o kernel; apenas expõe a forma responsável pela exceção. Commit `188abd42b5bfd332d2d167d50be8c4b2949ddba5`. A nova execução CI será necessária para produzir o campo.
+
+### Identificação exata da exceção — amostra ampliada
+
+A execução instrumentada concluiu (run `49801291362`, artifact `16998969459`). O único join encaminhado ao kernel geral tinha slices `20 × 99`, produto `1.980`. Isso explica diretamente a decisão atual: produto maior que 1.024 e slice mínimo 20, abaixo de `DIRECT_MIN_SLICE=24`; portanto, não satisfaz nem a regra de produto pequeno nem a regra balanceada.
+
+Os 2.390 joins da amostra foram mantidos: 2.389 diretos, 1 geral. Tempos acumulados desta execução: direto 243.216 ns; geral 3.652.455 ns; cache 9.448.016 ns. A razão geral/direto é aproximadamente 15,02; cache/direto aproximadamente 38,85. O tempo agregado de referência/dispatcher foi 261.552 ns. Como esses valores variam com ruído, carga e instrumentação, usar as razões apenas como evidência local, não como constante de desempenho.
+
+A classificação de slice `20 × 99` foi exposta no JSON para orientar uma experiência específica, não para alterar automaticamente o limiar. Próxima verificação: acrescentar esse formato ao benchmark sintético pareado com quatro padrões de sobreposição e aos testes de despacho, para decidir se baixar o mínimo de 24 para 20 é justificável. Até lá, manter a regra sem alteração.

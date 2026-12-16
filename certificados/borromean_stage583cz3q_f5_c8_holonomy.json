@@ -1,0 +1,54 @@
+{
+  "stage": "583-CZ.3-Q-F5-C8-alternating-holonomy",
+  "status": "homologated",
+  "date": "2026-12-16",
+  "repository": "Gabihenri/teoria-dos-nos",
+  "branch": "main",
+  "algebra": {
+    "field": "F5",
+    "cycle": "C0-R0-C1-R1-C2-R2-C3-R3-C0",
+    "oriented_holonomy": "h=(a[R0,C0]*a[R1,C1]*a[R2,C2]*a[R3,C3])/(a[R0,C1]*a[R1,C2]*a[R2,C3]*a[R3,C0]) mod 5",
+    "unoriented_classes": {
+      "{1,4}": 1,
+      "{2,3}": 2
+    },
+    "gauge_action": "a[r,c] -> u[r]*a[r,c]*v[c], with u[r],v[c] in F5*",
+    "gauge_invariance": "Every row and column factor occurs once in numerator and denominator, so h is unchanged.",
+    "decomposition_identity": "The four path-pair decompositions of an unoriented C8 give h,h^-1,h,h^-1 up to cyclic shift; the inverse-pair class is decomposition-independent."
+  },
+  "validation": {
+    "exhaustive_K4_4_supports": 65536,
+    "exhaustive_K4_4_cycles_checked": 18432,
+    "exhaustive_K4_4_class_counts": {
+      "{1,4}": 10240,
+      "{2,3}": 8192
+    },
+    "random_rectangular_weighted_matrices": 100,
+    "random_rectangular_cycles_checked": 16618,
+    "random_rectangular_class_counts": {
+      "{1,4}": 8410,
+      "{2,3}": 8208
+    },
+    "diagonal_row_column_rescalings_checked": true,
+    "independent_successful_ci_runs": 2
+  },
+  "ci": [
+    {
+      "run_id": 49741826904,
+      "job_id": 153232081976,
+      "conclusion": "success",
+      "head_sha": "99bca5c418cd2cc3a0c241037b6c79d68573de98",
+      "artifact_id": 16971359330,
+      "zip_sha256": "b0102c29c9f78b6c3f7338c8d5c9325cc1f9125d0a1f9ba5780c1a0f08beed9b"
+    },
+    {
+      "run_id": 49741835501,
+      "job_id": 153232108922,
+      "conclusion": "success",
+      "head_sha": "4ff13aecef3c5f73048bb54dc0bf148608662e97",
+      "artifact_id": 16971309955,
+      "zip_sha256": "fa8a2e58c09dab2cd03bf875dcae95e8dd1a668489c959501011997029cf6d07"
+    }
+  ],
+  "scope": "Algebraic identity and gauge invariance validated on all 4x4 bipartite support graphs with deterministic nonzero F5 labels and 100 random weighted rectangular matrices. Not yet evaluated on the full Stage 583-CC source matrix; not a topological invariant claim."
+}

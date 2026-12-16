@@ -139,10 +139,10 @@ inline PairStates census(const CachedPath& a,const CachedPath& b,
         return h;
     };
     const auto ha=admissible(a,afr,afc),hb=admissible(b,bfr,bfc);
-    PairStates out{};
+    PairStates out{},shared_row{},shared_col{},shared_both{};
     add_outer(out,ha,hb,+1);
     auto shared=[&](const std::vector<Group>& ga,const std::vector<Group>& gb,
-                    bool rows) {
+                    bool rows,PairStates& dst) {
         std::size_t i=0,j=0;
         while(i<ga.size()&&j<gb.size()) {
             if(ga[i].key<gb[j].key){++i;continue;}
@@ -153,21 +153,30 @@ inline PairStates census(const CachedPath& a,const CachedPath& b,
                 const auto* xb=rows?b.find_exact(key,bfc):b.find_exact(bfr,key);
                 const auto x=subtract_exact(ga[i].hist,xa);
                 const auto y=subtract_exact(gb[j].hist,xb);
-                add_outer(out,x,y,-1);
+                add_outer(dst,x,y,+1);
             }
             ++i;++j;
         }
     };
-    shared(a.rows,b.rows,true);
-    shared(a.cols,b.cols,false);
+    shared(a.rows,b.rows,true,shared_row);
+    shared(a.cols,b.cols,false,shared_col);
     std::size_t i=0,j=0;
     while(i<a.exact_coords.size()&&j<b.exact_coords.size()) {
         if(a.exact_coords[i]<b.exact_coords[j]){++i;continue;}
         if(b.exact_coords[j]<a.exact_coords[i]){++j;continue;}
         const auto [r,c]=a.exact_coords[i];
         if(r!=afr&&r!=bfr&&c!=afc&&c!=bfc)
-            add_outer(out,a.exact[i].hist,b.exact[j].hist,+1);
+            add_outer(shared_both,a.exact[i].hist,b.exact[j].hist,+1);
         ++i;++j;
+    }
+    for(int x=0;x<32;++x) for(int y=0;y<32;++y) {
+        if(shared_both[x][y]>shared_row[x][y] ||
+           shared_both[x][y]>shared_col[x][y])
+            throw std::logic_error("AH.6 cached intersection exceeds row/column overlap");
+        const u128 excluded=static_cast<u128>(shared_row[x][y])+shared_col[x][y]-shared_both[x][y];
+        if(excluded>out[x][y])
+            throw std::underflow_error("AH.6 cached union exclusion exceeds total");
+        out[x][y]-=static_cast<u64>(excluded);
     }
     return out;
 }

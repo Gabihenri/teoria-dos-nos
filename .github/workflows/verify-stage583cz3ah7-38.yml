@@ -1,0 +1,92 @@
+name: Verify Stage 583-CZ.3-AH.7.38 Structural Profiles vs Local Landscape
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/analyze_stage583cz3ah7_38_structural_profiles_vs_local_landscape.py"
+      - "scripts/tests/test_stage583cz3ah7_38_structural_profiles_vs_local_landscape.py"
+      - ".github/workflows/verify-stage583cz3ah7-38.yml"
+  workflow_dispatch:
+permissions:
+  actions: read
+  contents: read
+jobs:
+  audit-ah7-38:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run synthetic controls
+        run: python -m unittest discover -s scripts/tests -p "test_stage583cz3ah7_38_structural_profiles_vs_local_landscape.py" -v
+      - name: Download AH.7.1 component census
+        uses: actions/download-artifact@v4
+        with:
+          name: borromean-stage583cz3ah7-1-component-joint-census
+          run-id: 49803451685
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          repository: Gabihenri/teoria-dos-nos
+          path: inputs-ah71
+      - name: Download 583-AB structural census
+        uses: actions/download-artifact@v4
+        with:
+          name: borromean-stage583czab-component-invariants
+          run-id: 49766437176
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          repository: Gabihenri/teoria-dos-nos
+          path: inputs-ab
+      - name: Download AH.7.16 exact class bijection
+        uses: actions/download-artifact@v4
+        with:
+          name: borromean-stage583cz3ah7-16-profile-isomorphism-bijection
+          run-id: 49910985832
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          repository: Gabihenri/teoria-dos-nos
+          path: inputs-ah716
+      - name: Download AH.7.17 matrix invariance
+        uses: actions/download-artifact@v4
+        with:
+          name: borromean-stage583cz3ah7-17-c8-matrix-class-invariance
+          run-id: 49911648969
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          repository: Gabihenri/teoria-dos-nos
+          path: inputs-ah717
+      - name: Download AH.7.20 D8 decomposition
+        uses: actions/download-artifact@v4
+        with:
+          name: borromean-stage583cz3ah7-20-class-d8-kl-decomposition
+          run-id: 49914222969
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          repository: Gabihenri/teoria-dos-nos
+          path: inputs-ah720
+      - name: Download homologated AH.7.37 local neighborhood
+        uses: actions/download-artifact@v4
+        with:
+          name: borromean-stage583cz3ah7-37-one-swap-extremal-neighborhood
+          run-id: 49930267024
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          repository: Gabihenri/teoria-dos-nos
+          path: inputs-ah737
+      - name: Verify AH.7.37 checksum
+        run: |
+          echo "64ad586ed138dfd49c31ecb2ed5323837f3f5a8fcb0c600fb2194e21e868663b  inputs-ah737/borromean_stage583cz3ah7_37_one_swap_extremal_neighborhood.json" | sha256sum -c -
+      - name: Reconcile structural profiles and local effects
+        run: |
+          mkdir -p artifacts
+          python scripts/analyze_stage583cz3ah7_38_structural_profiles_vs_local_landscape.py \
+            --ah71 inputs-ah71/borromean_stage583cz3ah7_1_component_joint_census.json \
+            --ab inputs-ab/borromean_stage583czab_component_invariants.json \
+            --ah716 inputs-ah716/borromean_stage583cz3ah7_16_profile_isomorphism_bijection.json \
+            --ah717 inputs-ah717/borromean_stage583cz3ah7_17_c8_matrix_class_invariance.json \
+            --ah720 inputs-ah720/borromean_stage583cz3ah7_20_class_d8_kl.json \
+            --ah37 inputs-ah737/borromean_stage583cz3ah7_37_one_swap_extremal_neighborhood.json \
+            --output artifacts/borromean_stage583cz3ah7_38_structural_profiles_vs_local_landscape.json
+          sha256sum artifacts/borromean_stage583cz3ah7_38_structural_profiles_vs_local_landscape.json > artifacts/borromean_stage583cz3ah7_38_structural_profiles_vs_local_landscape.sha256
+      - name: Upload AH.7.38 audit
+        uses: actions/upload-artifact@v4
+        with:
+          name: borromean-stage583cz3ah7-38-structural-profiles-local-landscape
+          path: artifacts/borromean_stage583cz3ah7_38_structural_profiles_vs_local_landscape.*
+          if-no-files-found: error

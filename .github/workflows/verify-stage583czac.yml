@@ -52,3 +52,5 @@ jobs:
           name: borromean-stage583czac-c8-structural-class-invariance
           path: artifacts/borromean_stage583czac_c8_structural_class_invariance.json
           if-no-files-found: error
+
+# Independent reproduction trigger: identical source and audited input, separate runner.

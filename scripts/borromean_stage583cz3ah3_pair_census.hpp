@@ -246,12 +246,18 @@ inline PairStates packed_pair_state_census_sorted(
             const auto rr=x.row,cc=x.col;
             while(i<a_end) {const auto z=from_ag_packed(row_sorted[i]);
                 if(z.row!=rr||z.col!=cc) break;
-                if(z.row!=a_forbidden_row&&z.col!=a_forbidden_col)
-                    checked_add(gx[state(z)],1); ++i;}
+                if(z.row!=a_forbidden_row&&z.col!=a_forbidden_col) {
+                    checked_add(gx[state(z)],1);
+                }
+                ++i;
+            }
             while(j<b_end) {const auto z=from_ag_packed(row_sorted[j]);
                 if(z.row!=rr||z.col!=cc) break;
-                if(z.row!=b_forbidden_row&&z.col!=b_forbidden_col)
-                    checked_add(gy[state(z)],1); ++j;}
+                if(z.row!=b_forbidden_row&&z.col!=b_forbidden_col) {
+                    checked_add(gy[state(z)],1);
+                }
+                ++j;
+            }
             for(int u=0;u<STATES;++u) if(gx[u])
                 for(int w=0;w<STATES;++w) if(gy[w])
                     checked_add(shared_both[u][w],checked_product(gx[u],gy[w]));

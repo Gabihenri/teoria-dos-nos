@@ -99,3 +99,18 @@ Também é necessário distinguir:
 - 20.909 com C8 total positivo.
 
 Assim, “25 assinaturas ativas” no teste AC significa 25 assinaturas estruturais com pelo menos um componente no conjunto AA; não significa que cada uma tenha C8 positivo.
+
+
+## Perfil dos pares C8 por assinatura estrutural
+
+A leitura direta do certificado AA independente (`16984027239`) permite detalhar a distribuição das 25 assinaturas representadas:
+
+- 22 pares ordenados distintos `(C8_{1,4}, C8_{2,3})`;
+- o par `(0,0)` aparece em três assinaturas e soma 14.385 componentes;
+- o par `(4,0)` aparece em duas assinaturas e soma 3.990 componentes;
+- os outros 20 pares distintos aparecem uma vez cada;
+- 20.909 componentes pertencem a assinaturas com C8 positivo.
+
+As 20 assinaturas com pares não nulos exclusivos incluem tanto pares com segunda coordenada zero quanto pares com ambas as coordenadas positivas. Em todo o certificado, `C8_{2,3}` não domina `C8_{1,4}`; isso é uma observação deste censo, não um teorema geral.
+
+O perfil também revela dois níveis de repetição: uma mesma assinatura pode ter grande multiplicidade de componentes, e diferentes assinaturas podem compartilhar o mesmo par C8. Portanto, o par C8 não classifica sozinho as assinaturas estruturais; sua constância dentro de cada assinatura não implica injetividade entre assinaturas.

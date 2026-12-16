@@ -1111,4 +1111,6 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 - Contraexemplo: em um C8 bipartido isolado com sete rótulos 1 e um rótulo 2 em F5*, o único ciclo tem holonomia 2, logo C8_{1,4}=0 e C8_{2,3}=1. A dominância não vale para grafos rotulados arbitrários; requer hipóteses específicas da matriz.
 
 
-- [Etapa 583-CZ.3-AH.5 — auditoria do núcleo conjunto em joins reais AG](diario_de_pesquisa/etapa-583cz3ah5-auditoria-joins-reais-2026-12-16.md) — homologada (CI 49782687496); 1.000 joins reais com reconciliação das marginais, 64 oráculos diretos 30×2 e 10.000 verificações diretas AG; baseline global reproduzido. Censo conjunto global ainda pendente.
+- [Etapa 583-CZ.3-AH.5 — auditoria do núcleo conjunto em joins reais AG](diario_de_pesquisa/etapa-583cz3ah5-auditoria-joins-reais-2026-12-16.md) — homologada (CI 49782687496); 1.000 joins reais com reconciliação das marginais, 64 oráculos diretos 30×2 e baseline global reproduzido.
+- [Etapa 583-CZ.3-AH.6.1 — benchmark ampliado do núcleo conjunto](diario_de_pesquisa/etapa-583cz3ah6-1-benchmark-nucleo-conjunto-2026-12-16.md) — homologada (CI 49786006281); 10.000 joins reais, 64 oráculos diretos 30×2; custo medido de 24 ms para o núcleo conjunto nos 10.000 joins.
+- [Etapa 583-CZ.3-AH.6 — censo conjunto global palavra–holonomia](diario_de_pesquisa/etapa-583cz3ah6-censo-conjunto-global-2026-12-16.md) — em execução; exige divisibilidade por quatro em cada célula e reconciliação integral das marginais e totais AG.

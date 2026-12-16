@@ -46,3 +46,25 @@ No momento do registro, a restauração e verificação do arquivo CC estavam ap
 - A saída confirma que o baseline AG continua reconciliado com os totais homologados.
 
 **Limite:** esta etapa é uma auditoria de equivalência em joins reais amostrados, não o censo conjunto global. Mesmo se aprovada, a tabela palavra–holonomia global continuará pendente até uma execução dedicada que acumule e reconcilie todas as células para todos os joins.
+
+## Resultado final — AH.5 homologada
+
+**Estado:** aprovada em 16/12/2026, após execução integral e inspeção do artefato.
+
+- Workflow: execução `49782687496` — https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49782687496 — conclusão `success`.
+- Commit do código auditado: `b8af20f0e4ac745127b6cd88bb904ed6a7d79003`; workflow: `885ae55dddf633e038719ccad05061e7f866da58`.
+- Artefato: `borromean-stage583cz3ah5-real-join-audit`, ID `16992458556`; SHA-256 do ZIP: `aaa3cd418bb0adf39e5e99bc933e72668727f647459a32e22e93d1693155334f`.
+- SHA-256 do JSON interno: `d7d7d743f347afd5eb834323d6f81689b321b16cf8b99fbca649eedf5b1e224f`.
+
+### Resultado certificado
+
+- 35.294 componentes com caminhos; 188.735.227 caminhos simples de comprimento três; 41.436.748 pares de extremos distintos; 747.421.394 junções candidatas.
+- 1.000 joins reais passaram pela reconciliação das 30 marginais D8 e das duas marginais de holonomia.
+- 64 joins reais pequenos foram comparados com oráculo direto independente em todas as 60 células da tabela 30×2.
+- 10.000 verificações diretas da convolução escalar e 1.000 verificações diretas de padrões foram aprovadas.
+- 629.743.355.272 decomposições válidas; 157.435.838.818 ciclos C8; classes `{1,4}` = 98.306.121.241 e `{2,3}` = 59.129.717.577.
+- Tempo total: 766.022 ms; pico RSS: 1.156.088 KiB.
+
+A saída confirma o baseline AG e a integração AH.4/AH.3 nos joins reais auditados. **AH.5 não calcula a tabela conjunta global**: os 1.000 joins são uma auditoria amostral, e os 64 oráculos diretos são os casos pequenos elegíveis. A próxima tarefa é medir o custo do núcleo conjunto em amostra ampliada antes de decidir a viabilidade de um censo global AH.6.
+
+A palavra L/R permanece dependente da apresentação e da rotulação da matriz. Nenhuma invariância topológica ou interpretação causal é afirmada.

@@ -1,3 +1,4 @@
+- [Etapa 583-CO — alocação do posto estrutural por componente](diario_de_pesquisa/etapa-583co-posto-estrutural-por-componente-f5-2026-12-16.md) — distribuição do posto estrutural entre os blocos; CI pendente.
 - [Etapa 583-CN — componentes conexas do grafo bipartido](diario_de_pesquisa/etapa-583cn-componentes-grafo-bipartido-f5-2026-12-16.md) — CI 49714713271 aprovada; 40.709 blocos não triviais e 602.382 linhas vazias.
 - [Etapa 583-CM — posto estrutural por emparelhamento bipartido](diario_de_pesquisa/etapa-583cm-posto-estrutural-emparelhamento-f5-2026-12-16.md) — CI 49714386319 aprovada; posto estrutural 751.818 versus posto algébrico F5 695.304; diferença 56.514.
 - [Etapa 583-CL — graus de incidência das coordenadas livres estáveis](diario_de_pesquisa/etapa-583cl-graus-incidencia-colunas-f5-2026-12-16.md) — CI 49714230655 aprovada; 3.479 IDs comuns não isolados têm grau médio 11,0095.

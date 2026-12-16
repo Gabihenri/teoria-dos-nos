@@ -123,3 +123,5 @@ def main():
  v.output.parent.mkdir(parents=True,exist_ok=True);v.output.write_text(json.dumps(d,indent=2,sort_keys=True)+"\n")
  print(json.dumps({h:d["results_by_holonomy"][h]["summary"] for h in a.HOLONOMIES},sort_keys=True))
 if __name__=="__main__":main()
+
+# Exhaustive domain: C(22,4)=7,315 unordered quadruples per holonomy.

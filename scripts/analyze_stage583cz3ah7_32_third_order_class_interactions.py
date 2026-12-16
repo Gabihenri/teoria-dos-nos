@@ -50,14 +50,16 @@ def analyze(ah71,ab,ah716,ah717,ah720):
   for q in ids:
    if q not in ("P04","P20","P24","P11","P18","P05","P25"):continue
    others=[x for x in ids if x!=q];vals=[]
+   # q is the retained class; the two omitted classes must be distinct from q.
    for r,s in itertools.combinations(others,2):
-    logs=cache[tuple(sorted((q,r,s)))]
+    logs=cache[tuple(sorted((r,s)))]
     key=(q,a.TARGET)
     if key in logs:vals.append(abs(logs[key]))
-   target[q]={"scenarios":len(vals),"near_scenarios":sum(x<=a.THRESHOLD for x in vals),
+   target[q]={"scenarios":len(vals),"expected_scenarios":math.comb(21,2),
+    "near_scenarios":sum(x<=a.THRESHOLD for x in vals),
     "outside_scenarios":sum(x>a.THRESHOLD for x in vals),
     "min_distance_bits":min(vals) if vals else None,"max_distance_bits":max(vals) if vals else None,
-    "all_scenarios_near":bool(vals) and all(x<=a.THRESHOLD for x in vals)}
+    "all_scenarios_near":len(vals)==math.comb(21,2) and all(x<=a.THRESHOLD for x in vals)}
   for q,r,s in itertools.combinations(ids,3):
    ex=(q,r,s); triple=cache[ex]
    singles=[cache[(x,)] for x in ex]
@@ -97,6 +99,8 @@ def analyze(ah71,ab,ah716,ah717,ah720):
     "entered_pairs":entered,"exited_pairs":exited,
     "triples_with_any_crossing":sum(x["crossing_events"]>0 for x in triples),
     "triples_with_nonzero_third_order_residual_gt_1e-12":sum(x["max_abs_third_order_bits"]>1e-12 for x in triples),
+    "triples_with_max_residual_gt_0_01_bits":sum(x["max_abs_third_order_bits"]>0.01 for x in triples),
+    "triples_with_max_residual_gt_0_1_bits":sum(x["max_abs_third_order_bits"]>0.1 for x in triples),
     "median_abs_third_order_bits":median,
     "max_abs_third_order_bits":rank3[0]["max_abs_third_order_bits"],
     "max_third_order_triple":rank3[0]["excluded_classes"],

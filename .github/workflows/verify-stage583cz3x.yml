@@ -38,5 +38,5 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: borromean-stage583cz3x-full-componentwise-c8-distribution
-          path: artifacts/borromean_stage583cz3x_componentwise_c8_concentration.json
+          path: artifacts/borromean_stage583cz3x_full_componentwise_c8_distribution.json
           if-no-files-found: error

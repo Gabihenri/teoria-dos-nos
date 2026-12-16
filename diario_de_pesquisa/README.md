@@ -1,4 +1,4 @@
-- [Etapa 583-BT — matrizes de ação nos complementos bifiltrados sobre F5 — 16/12/2026](etapa-583bt-matrizes-acao-complementos-f5-2026-12-16.md) — matrizes de x e y em 25 complementos, 69 blocos não nulos, suporte à bifiltração certificado; CI 49704579477 aprovada.
+- [Etapa 583-BU — levantamento simultâneo dos complementos sobre F5 — 16/12/2026](etapa-583bu-levantamento-simultaneo-complementos-f5-2026-12-16.md) — teste de obstrução para eliminar blocos não adjacentes; CI pendente.\n\n- [Etapa 583-BT — matrizes de ação nos complementos bifiltrados sobre F5 — 16/12/2026](etapa-583bt-matrizes-acao-complementos-f5-2026-12-16.md) — matrizes de x e y em 25 complementos, 69 blocos não nulos, suporte à bifiltração certificado; CI 49704579477 aprovada.
 
 - [Etapa 583-BT — matrizes de ação nos complementos bifiltrados sobre F5 — 16/12/2026](etapa-583bt-matrizes-acao-complementos-f5-2026-12-16.md) — matrizes em blocos de x e y na base global; CI pendente.
 

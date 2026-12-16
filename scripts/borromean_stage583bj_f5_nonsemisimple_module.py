@@ -50,10 +50,10 @@ def main():
     comm_dim=N*N-rank_mod(commutant_equations([adjacent(i) for i in range(4)]),N*N)
     assert comm_dim==2
     I,J=eye(N),ones(N)
-    assert rank_mod([flat(I),flat(J)])==2
+    assert rank_mod([flat(I),flat(J)],N*N)==2
     assert all(sum(J[i][k]*J[k][j] for k in range(N))%P==0 for i in range(N) for j in range(N))
     I25=kron(I,I); N1,N2,N12=kron(J,I),kron(I,J),kron(J,J)
-    end_dim=rank_mod([flat(I25),flat(N1),flat(N2),flat(N12)])
+    end_dim=rank_mod([flat(I25),flat(N1),flat(N2),flat(N12)],25*25)
     assert end_dim==4
     Z=[[0]*25 for _ in range(25)]
     assert matmul(N1,N1)==Z and matmul(N2,N2)==Z
@@ -61,7 +61,7 @@ def main():
     ub=[]
     for i in range(4):
         v=[0]*5; v[i]=1; v[4]=4; ub.append(v)
-    assert rank_mod(ub)==4 and all(sum(v)%P==0 for v in ub)
+    assert rank_mod(ub,N)==4 and all(sum(v)%P==0 for v in ub)
     subdim=20
     assert 0<subdim<25
     result={

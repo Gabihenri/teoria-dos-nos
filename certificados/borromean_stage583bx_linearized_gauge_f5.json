@@ -1,0 +1,50 @@
+{
+  "stage": "583-BX",
+  "field": "F5",
+  "basis_dimension": 1579,
+  "gauge_family": "N has entries only from a cell to one of its two immediate cover cells (i+1,j) or (i,j+1); U=I+N is filtration-raising and hence nilpotent.",
+  "linearization": "(I+N)^(-1) G (I+N) = G + G N - N G modulo terms quadratic in N; each currently nonzero forbidden block is tested separately.",
+  "summary": {
+    "x": {
+      "nonzero_forbidden_blocks": 10,
+      "blockwise_cancellable": 10,
+      "blockwise_not_cancellable": 0,
+      "total_current_nonzero_entries": 310,
+      "total_local_gauge_variables_with_nonzero_effect": 43800
+    },
+    "y": {
+      "nonzero_forbidden_blocks": 19,
+      "blockwise_cancellable": 18,
+      "blockwise_not_cancellable": 1,
+      "total_current_nonzero_entries": 741,
+      "total_local_gauge_variables_with_nonzero_effect": 51658
+    }
+  },
+  "unique_blockwise_obstruction": {
+    "generator": "y",
+    "source_cell": [
+      0,
+      0
+    ],
+    "target_cell": [
+      4,
+      1
+    ],
+    "block_shape": [
+      58,
+      75
+    ],
+    "current_nonzero_entries": 14,
+    "local_cover_gauge_variables_with_nonzero_effect": 0,
+    "linearized_correction_rank": 0,
+    "augmented_rank": 1,
+    "residual_rank_after_corrections": 1,
+    "interpretation": "No immediate-cover gauge variable has a nonzero first-order effect on this block; it cannot be cancelled within the restricted gauge family."
+  },
+  "important_limit": "Each block is tested with its own local variables. Variables shared by different target blocks are not coupled, and new off-diagonal blocks created elsewhere are not constrained. Thus blockwise solvability is a local diagnostic, not a global simultaneous solution. Failure is an obstruction only for the restricted immediate-cover gauge family, not for all filtration-raising N.",
+  "input_sha256": "819e2bd7e174b803576aa201c905b01dbcd073ad8f4f02fcdd7354744ebfb533",
+  "workflow_run": 49707057098,
+  "artifact_id": 16958421355,
+  "artifact_sha256": "sha256:1744b171a6ac1b2827524a8657ae08c889700c46dfcffb686831bef74c460055",
+  "implementation_note": "An initial version had an indexing error when extracting rows for the N G term. It was corrected, and this certificate is from the subsequent successful CI run."
+}

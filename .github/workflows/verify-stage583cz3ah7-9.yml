@@ -28,11 +28,34 @@ jobs:
           github-token: ${{ secrets.GITHUB_TOKEN }}
           repository: Gabihenri/teoria-dos-nos
           path: inputs
+      - name: Download homologated AH.7.8 reference artifact
+        uses: actions/download-artifact@v4
+        with:
+          name: borromean-stage583cz3ah7-8-kl-d8-contributions
+          run-id: 49905354852
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          repository: Gabihenri/teoria-dos-nos
+          path: inputs-ah78
       - name: Compute component concentration
         run: |
           mkdir -p artifacts
           python scripts/analyze_stage583cz3ah7_9_kl_component_concentration.py inputs/borromean_stage583cz3ah7_1_component_joint_census.json --output artifacts/borromean_stage583cz3ah7_9_kl_component_concentration.json
           python -m json.tool artifacts/borromean_stage583cz3ah7_9_kl_component_concentration.json > /dev/null
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          ah78=json.loads(Path("inputs-ah78/borromean_stage583cz3ah7_8_kl_d8_contributions.json").read_text())
+          ah79=json.loads(Path("artifacts/borromean_stage583cz3ah7_9_kl_component_concentration.json").read_text())
+          for group in ah79["groups"]:
+              for h in ("{1,4}","{2,3}"):
+                  a=next(x for x in ah78["groups"][group]["holonomy_strata"] if x["holonomy"]==h)
+                  b=next(x for x in ah79["groups"][group]["holonomy_strata"] if x["holonomy"]==h)
+                  ka={x["canonical_word"]:x["KL_contribution_bits"] for x in a["d8_contributions"]}
+                  kb={x["canonical_word"]:x["KL_contribution_bits"] for x in b["classes"]}
+                  for word in set(ka)|set(kb):
+                      assert abs(ka.get(word,0.0)-kb.get(word,0.0))<1e-12, (group,h,word)
+          print("AH.7.9 class-by-class KL values reproduce homologated AH.7.8 within 1e-12 bits.")
+          PY
           sha256sum artifacts/borromean_stage583cz3ah7_9_kl_component_concentration.json > artifacts/borromean_stage583cz3ah7_9_kl_component_concentration.sha256
       - name: Upload reproducible AH.7.9 analysis
         uses: actions/upload-artifact@v4

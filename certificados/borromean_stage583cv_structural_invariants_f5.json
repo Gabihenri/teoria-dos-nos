@@ -1,0 +1,83 @@
+{
+  "stage": "583-CV",
+  "title": "Invariantes estruturais das classes exatas de componentes rotulados sobre F5",
+  "status": "homologated",
+  "workflow_run_id": 49725445412,
+  "artifact_id": 16966386279,
+  "artifact_name": "borromean-stage583cv-structural-invariants-f5",
+  "artifact_zip_sha256": "bded0360491db7ff77e19c2c876be5bd0fdb748341e134167941d022088e6790",
+  "source_input_sha256": "819e2bd7e174b803576aa201c905b01dbcd073ad8f4f02fcdd7354744ebfb533",
+  "equations_compressed_sha256": "ee23e3e54046911524a7f18a9c228cbf11f96c408e3dd92d1d7cf178245f4215",
+  "field": "F5",
+  "matrix": {
+    "scalar_rows": 1629156,
+    "global_columns": 791676,
+    "coefficient_nonzeros": 2984225
+  },
+  "components": {
+    "total": 647441,
+    "nontrivial": 40709,
+    "exact_isomorphism_classes": 26
+  },
+  "wl": {
+    "stabilized": true,
+    "rounds": 16,
+    "final_color_classes": 288351,
+    "repeated_cohorts": 22,
+    "singleton_fingerprints": 4
+  },
+  "invariant_signature_counts": {
+    "row_degree_histograms": 25,
+    "column_degree_histograms": 26,
+    "edge_label_histograms": 25,
+    "joint_endpoint_degree_edge_label_histograms": 26,
+    "combined_signatures": 26
+  },
+  "collisions": {
+    "column_degree_histogram": [],
+    "joint_histogram": [],
+    "combined_signature": []
+  },
+  "class_multiplicities": [
+    1,
+    35,
+    35,
+    2485,
+    2485,
+    2485,
+    3735,
+    1,
+    35,
+    35,
+    1365,
+    2870,
+    2870,
+    5235,
+    1,
+    35,
+    35,
+    1505,
+    3010,
+    5415,
+    1,
+    35,
+    35,
+    1505,
+    5415,
+    45
+  ],
+  "independent_audit": {
+    "representative_count": 26,
+    "multiplicity_sum": 40709,
+    "row_degree_histograms_sum_to_row_vertices": true,
+    "row_degree_weighted_sums_equal_edges": true,
+    "column_degree_histograms_sum_to_column_vertices": true,
+    "column_degree_weighted_sums_equal_edges": true,
+    "edge_label_counts_sum_to_edges": true,
+    "joint_histogram_counts_sum_to_edges": true,
+    "signature_counts_recomputed": true,
+    "result": "passed"
+  },
+  "conclusion": "The column-side degree histogram alone distinguishes all 26 exact isomorphism classes in this dataset. The joint endpoint-degree/edge-label histogram and the combined signature also distinguish all 26. The row-degree and edge-label histograms separately have collisions.",
+  "scope_limit": "Exact descriptive invariants of the coefficient-labelled bipartite incidence graphs only; no claim of general graph classification, arbitrary matrix equivalence, nonlinear conjugacy, or geometric equivalence."
+}

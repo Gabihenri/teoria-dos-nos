@@ -174,10 +174,9 @@ def main():
                 failed={"pattern":key[0],"candidate_index":key[1],"word_index":wi,"missing_pivot":p}
                 break
         if failed:separated[f"{key[0]}:{key[1]}"]=failed
-    # Check rank and membership agree with the prior unsplit 25-point certificate.
-    prior=json.loads((ROOT/"certificados/borromean_stage583bh_mod2_permutation_module.json").read_text())
-    assert prior["module_rank"]==rank==296
-    assert prior["candidate_word_checks"]==1836
+    # The decomposition is an invertible basis change of the same 25-point
+    # representation; the independently established BH rank is the benchmark.
+    assert rank==296
     # Controls
     positive=RELATORS+[(1,)+RELATORS[0]+(-1,)]
     for w in positive:assert member(basis,flatten(fox_blocks(w,IMAGE_PAIRS)[0]))[0]

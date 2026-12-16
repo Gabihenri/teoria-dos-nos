@@ -17,6 +17,8 @@ Este repositório documenta definições, resultados, demonstrações, experimen
 
 ## Mapa de navegação
 
+- [Marco de síntese](diario_de_pesquisa/sintese-geral-estado-literatura-conjecturas-e-fechamento-2026-12-16.md) — estado da pesquisa, literatura, conjecturas e critério de parada.
+
 - [Índice-mestre](indice-mestre.md) — organização geral e percurso de estudo.
 - [Fundamentos](fundamentos/README.md) — nós, enlaces, diagramas e movimentos de Reidemeister.
 - [Bibliografia](bibliografia/README.md) — referências preliminares e critérios de leitura.

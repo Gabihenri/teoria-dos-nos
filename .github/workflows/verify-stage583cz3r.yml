@@ -28,3 +28,5 @@ jobs:
           name: borromean-stage583cz3r-f5-c8-decompositions
           path: artifacts/borromean_stage583cz3r_f5_c8_decompositions.json
           if-no-files-found: error
+
+# trigger decomposition-level F5 holonomy audit

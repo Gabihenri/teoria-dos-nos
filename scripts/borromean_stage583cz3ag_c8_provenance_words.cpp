@@ -92,7 +92,7 @@ int main(int argc,char**argv){
     shared_rows(rs,po[pi],po[pi+1],r2,c2,rs,po[qi],po[qi+1],r1,c1,bins);
     shared_cols(cs,po[pi],po[pi+1],r2,c2,cs,po[qi],po[qi+1],r1,c1,bins);
     shared_exact(rs,po[pi],po[pi+1],r2,c2,rs,po[qi],po[qi+1],r1,c1,bins);
-    u64 direct[5]={};if(oracle_n<10000){direct_hist(packed,po[pi],po[pi+1],r2,c2,packed,po[qi],po[qi+1],r1,c1,direct);for(int k=1;k<=4;++k)if(direct[k]!=bins[k]){cerr<<"oracle mismatch join="<<joins<<" bin="<<k<<" got="<<bins[k]<<" direct="<<direct[k]<<"\n";return 14;}++oracle_n;}
+    u64 direct[5]={};if(oracle_n<10000){direct_hist(packed,po[pi],po[pi+1],r2,c2,packed,po[qi],po[qi+1],r1,c1,direct);for(int k=1;k<=4;++k)if(direct[k]!=bins[k]){cerr<<"oracle mismatch join="<<joins<<" bin="<<k<<" got="<<bins[k]<<" direct="<<direct[k]<<"\n";return 14;}u64 dpa[8]={},dpb[8]={};for(u64 z=po[pi];z<po[pi+1];++z)if(rr(packed[z])!=r2&&cc(packed[z])!=c2)++dpa[pp(packed[z])];for(u64 z=po[qi];z<po[qi+1];++z)if(rr(packed[z])!=r1&&cc(packed[z])!=c1)++dpb[pp(packed[z])];for(int k=0;k<8;++k)if(dpa[k]!=pa[k]||dpb[k]!=pb[k]){cerr<<"pattern oracle mismatch join="<<joins<<" pattern="<<k<<"\n";return 24;}++oracle_n;}
     for(int k=1;k<=4;++k)if(bins[k]){if(bins[k]>u64(1)<<60)return 15;u64 hol=(u64(k)*INV5[(edge12*edge21)%5])%5;if(hol==1||hol==4)cl14+=bins[k];else cl23+=bins[k];decomp+=bins[k];}for(int x=0;x<8;++x)if(pa[x])for(int y=0;y<8;++y)if(pb[y]){uint8_t word=uint8_t(x|(edge12p<<3)|(y<<4)|(edge21p<<7));word_decompositions[canon8(word)]+=(__uint128_t)pa[x]*pb[y];}
     cb+=accumulate(ha+1,ha+5,u64(0))*accumulate(hb+1,hb+5,u64(0));
   }}}}

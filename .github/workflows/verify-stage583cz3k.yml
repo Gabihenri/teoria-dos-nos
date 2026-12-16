@@ -1,0 +1,42 @@
+name: Verify Stage 583-CZ.3-K global walk correction
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/borromean_stage583cz3k_global_walk_correction.py'
+      - '.github/workflows/verify-stage583cz3k.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  global-walk-correction:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download audited Stage 583-CC equations
+        uses: actions/download-artifact@v4
+        with:
+          name: borromean-stage583cc-sparse-equations-f5
+          run-id: 49709895701
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: inputs
+      - name: Verify source
+        run: |
+          echo "ee23e3e54046911524a7f18a9c228cbf11f96c408e3dd92d1d7cf178245f4215  inputs/borromean_stage583cc_sparse_equations_f5.jsonl.gz" | sha256sum -c -
+      - name: Compute exact global walk correction
+        run: |
+          mkdir -p artifacts
+          python scripts/borromean_stage583cz3k_global_walk_correction.py inputs/borromean_stage583cc_sparse_equations_f5.jsonl.gz | tee artifacts/borromean_stage583cz3k_global_walk_correction.json
+          python -m json.tool artifacts/borromean_stage583cz3k_global_walk_correction.json > /dev/null
+      - name: Upload audit result
+        uses: actions/upload-artifact@v4
+        with:
+          name: borromean-stage583cz3k-global-walk-correction
+          path: artifacts/borromean_stage583cz3k_global_walk_correction.json
+          if-no-files-found: error
+
+# explicit CI trigger for full sparse-input validation

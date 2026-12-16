@@ -48,3 +48,5 @@ jobs:
 # rerun after diagnostic instrumentation
 
 # component-local bounded-memory retry
+
+# corrected pair-level CSR offsets

@@ -270,3 +270,16 @@ O run `49798668771` concluiu com sucesso. Os 501 testes diferenciais passaram; c
 Nesses formatos sintéticos, o direto foi mais rápido até produto 1024, inclusive acima do limiar atual. Isso não basta para elevar o limiar: o benchmark usa coordenadas sem colisões construídas e o kernel geral foi desenhado para aproveitar grupos/overlaps; produtos maiores e padrões reais podem mudar o ponto de cruzamento. Portanto, a decisão é investigar uma faixa maior, não alterar o despacho ainda.
 
 O benchmark foi ampliado no commit `9ed8f6c5d198815e98bfaefac5d10368bf2595ab` para incluir 64×64, 128×128, 256×256 e 512×512, com número de repetições ajustado inversamente ao produto para limitar o custo. A nova CI deve medir a região de possível cruzamento sem extrapolar os resultados anteriores.
+
+### Região de cruzamento do kernel direto/geral
+
+O run `49798835229` concluiu com sucesso, incluindo os testes diferenciais e o benchmark ampliado. Resultados pareados (300 repetições nos sete formatos menores na execução anterior; execução atual ajustou repetições para manter aproximadamente o mesmo volume de operações):
+- produtos 256–1024: direto mais rápido; razão geral/direto caiu de 3,95× em 256 para 1,59× em 1024;
+- produto 4096 (64×64): geral 1,84238 ms contra direto 3,23774 ms (geral 1,76× mais rápido);
+- produto 16.384 (128×128): geral 0,740994 ms contra direto 3,1363 ms;
+- produto 65.536 (256×256): geral 0,312514 ms contra direto 3,08472 ms;
+- produto 262.144 (512×512): geral 0,190519 ms contra direto 4,06759 ms.
+
+A mudança de desempenho entre 1024 e 4096 indica cruzamento nessa faixa para o padrão sintético testado. O limiar 256 é conservador demais nesse benchmark, pois encaminha para o kernel geral casos em que o direto ainda vence; porém, não se deve inferir um limiar universal a partir de uma única distribuição sintética.
+
+Foi ampliada a grade para medir produtos intermediários: 1536 (32×48), 2048 (32×64 e 16×128) e 3072 (48×64), além dos formatos existentes. Commit `b3815a4aad8a5269c7c681ee568ebfa0ca6ae88f`. A próxima CI deve delimitar a região de cruzamento. Ainda não alterar o limiar 256 até comparar os formatos e, idealmente, padrões com compartilhamento de linhas/colunas e coordenadas.

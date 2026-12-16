@@ -14,7 +14,11 @@ class AH743Tests(unittest.TestCase):
   z=m.pairwise_compare(q,added,cache)
   self.assertEqual(z["equal_pairs"],0);self.assertEqual(z["unequal_pairs"],32)
  def test_ratio_fraction_is_exact(self):
-  self.assertEqual(m.ratio_from_counts((3,12,2,6)),Fraction(3,2))
- def test_support_cell_one_class(self):
-  self.assertEqual(sum(1 for x in [1,0,0] if x>0),1)
+  self.assertEqual(m.ratio_from_counts((3,12,2,6)),Fraction(3,1))
+ def test_support_summary_identifies_single_holonomy_cell(self):
+  matrix=[[0,0] for _ in range(30)];matrix[0][0]=5
+  x=m.support_summary([{"profile_id":"PX","matrix":matrix}],["W"+str(i) for i in range(30)])["PX"]
+  self.assertEqual(x["support_cell_count"],1)
+  self.assertEqual(x["support_cells"][0]["holonomy"],"{1,4}")
+  self.assertEqual(x["mass_h23"],0)
 if __name__=="__main__":unittest.main()

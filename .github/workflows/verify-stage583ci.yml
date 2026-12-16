@@ -30,7 +30,7 @@ jobs:
       - name: Audit overlap of the two free-coordinate charts
         run: |
           python scripts/borromean_stage583ci_auditar_sensibilidade_pivoteamento_f5.py \
-            --artifact-zip inputs/borromean-stage583ch-free-column-classification.zip \
+            --artifact inputs \
             --output artifacts/borromean_stage583ci_sensibilidade_pivoteamento_f5.json
       - name: Upload pivot-order sensitivity certificate
         uses: actions/upload-artifact@v4

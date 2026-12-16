@@ -156,6 +156,120 @@ inline PairStates packed_pair_state_census(
                                    b_forbidden_row,b_forbidden_col);
 }
 
+
+using PackedPairStates=PairStates;
+
+// Allocation-free census for two slices already sorted by (row,col) and
+// (col,row), as the AG production loop keeps both orderings. No PathRecord
+// vectors or associative containers are constructed per join.
+inline PairStates packed_pair_state_census_sorted(
+        const std::vector<std::uint64_t>& row_sorted,
+        const std::vector<std::uint64_t>& col_sorted,
+        std::size_t a_begin,std::size_t a_end,
+        std::uint32_t a_forbidden_row,std::uint32_t a_forbidden_col,
+        std::size_t b_begin,std::size_t b_end,
+        std::uint32_t b_forbidden_row,std::uint32_t b_forbidden_col) {
+    if(a_begin>a_end || b_begin>b_end || a_end>row_sorted.size() ||
+       b_end>row_sorted.size() || a_end>col_sorted.size() ||
+       b_end>col_sorted.size())
+        throw std::out_of_range("invalid sorted AG slices");
+    PairStates total{},shared_row{},shared_col{},shared_both{};
+    Hist ha{},hb{};
+    auto accumulate_total=[](const std::vector<std::uint64_t>& v,
+                             std::size_t lo,std::size_t hi,
+                             std::uint32_t fr,std::uint32_t fc,Hist& h) {
+        for(std::size_t i=lo;i<hi;++i) {
+            const auto x=from_ag_packed(v[i]);
+            if(x.row!=fr && x.col!=fc) checked_add(h[state(x)],1);
+        }
+    };
+    accumulate_total(row_sorted,a_begin,a_end,a_forbidden_row,a_forbidden_col,ha);
+    accumulate_total(row_sorted,b_begin,b_end,b_forbidden_row,b_forbidden_col,hb);
+    for(int i=0;i<STATES;++i) if(ha[i])
+        for(int j=0;j<STATES;++j) if(hb[j])
+            total[i][j]=checked_product(ha[i],hb[j]);
+
+    auto subtract_group_intersection=[&](
+            const std::vector<std::uint64_t>& v,
+            std::size_t al,std::size_t ah,std::uint32_t afr,std::uint32_t afc,
+            std::size_t bl,std::size_t bh,std::uint32_t bfr,std::uint32_t bfc,
+            bool by_col,PairStates& dst) {
+        auto key_of=[&](std::uint64_t z) {
+            const auto x=from_ag_packed(z); return by_col?x.col:x.row;
+        };
+        auto advance=[&](std::size_t& i,std::size_t hi,std::uint32_t fr,
+                         std::uint32_t fc,std::uint32_t& key,Hist& hist) {
+            hist.fill(0);
+            while(i<hi) {
+                const auto x=from_ag_packed(v[i]);
+                if(x.row!=fr && x.col!=fc) break;
+                ++i;
+            }
+            if(i==hi) return false;
+            key=key_of(v[i]);
+            while(i<hi && key_of(v[i])==key) {
+                const auto x=from_ag_packed(v[i++]);
+                if(x.row!=fr && x.col!=fc) checked_add(hist[state(x)],1);
+            }
+            return true;
+        };
+        std::size_t i=al,j=bl; std::uint32_t ki=0,kj=0; Hist x{},y{};
+        bool xi=advance(i,ah,afr,afc,ki,x), yj=advance(j,bh,bfr,bfc,kj,y);
+        while(xi && yj) {
+            if(ki<kj) xi=advance(i,ah,afr,afc,ki,x);
+            else if(kj<ki) yj=advance(j,bh,bfr,bfc,kj,y);
+            else {
+                for(int u=0;u<STATES;++u) if(x[u])
+                    for(int w=0;w<STATES;++w) if(y[w])
+                        checked_add(dst[u][w],checked_product(x[u],y[w]));
+                xi=advance(i,ah,afr,afc,ki,x);
+                yj=advance(j,bh,bfr,bfc,kj,y);
+            }
+        }
+    };
+    subtract_group_intersection(row_sorted,a_begin,a_end,a_forbidden_row,a_forbidden_col,
+        row_sorted,b_begin,b_end,b_forbidden_row,b_forbidden_col,false,shared_row);
+    subtract_group_intersection(col_sorted,a_begin,a_end,a_forbidden_row,a_forbidden_col,
+        col_sorted,b_begin,b_end,b_forbidden_row,b_forbidden_col,true,shared_col);
+
+    // Exact shared (row,col) pairs are contiguous in row_sorted.
+    std::size_t i=a_begin,j=b_begin;
+    while(i<a_end && j<b_end) {
+        const auto x=from_ag_packed(row_sorted[i]);
+        const auto y=from_ag_packed(row_sorted[j]);
+        if(x.row==a_forbidden_row || x.col==a_forbidden_col) {++i;continue;}
+        if(y.row==b_forbidden_row || y.col==b_forbidden_col) {++j;continue;}
+        if(x.row<y.row || (x.row==y.row && x.col<y.col)) ++i;
+        else if(y.row<x.row || (y.row==x.row && y.col<x.col)) ++j;
+        else {
+            Hist gx{},gy{};
+            const auto rr=x.row,cc=x.col;
+            while(i<a_end) {const auto z=from_ag_packed(row_sorted[i]);
+                if(z.row!=rr||z.col!=cc) break;
+                if(z.row!=a_forbidden_row&&z.col!=a_forbidden_col)
+                    checked_add(gx[state(z)],1); ++i;}
+            while(j<b_end) {const auto z=from_ag_packed(row_sorted[j]);
+                if(z.row!=rr||z.col!=cc) break;
+                if(z.row!=b_forbidden_row&&z.col!=b_forbidden_col)
+                    checked_add(gy[state(z)],1); ++j;}
+            for(int u=0;u<STATES;++u) if(gx[u])
+                for(int w=0;w<STATES;++w) if(gy[w])
+                    checked_add(shared_both[u][w],checked_product(gx[u],gy[w]));
+        }
+    }
+    for(int u=0;u<STATES;++u) for(int w=0;w<STATES;++w) {
+        if(shared_both[u][w]>shared_row[u][w] ||
+           shared_both[u][w]>shared_col[u][w])
+            throw std::logic_error("AH.4 intersection exceeds a marginal overlap");
+        const u128 excluded=static_cast<u128>(shared_row[u][w])+
+                            shared_col[u][w]-shared_both[u][w];
+        if(excluded>total[u][w])
+            throw std::underflow_error("AH.4 union exclusion exceeds total");
+        total[u][w]-=static_cast<u64>(excluded);
+    }
+    return total;
+}
+
 inline Table classify(const PairStates& pairs,
                       std::uint8_t edge12_sig,std::uint8_t edge12_bit,
                       std::uint8_t edge21_sig,std::uint8_t edge21_bit) {

@@ -52,7 +52,7 @@ int main(int argc,char**argv){
   for(size_t ci=0;ci<cols.size();++ci){
    uint32_t c0=cols[ci];
    for(uint64_t i=col_pair_offsets[ci];i<col_pair_offsets[ci+1];++i)pair_index[endpoint_rows[i]]=(int32_t)i;
-   for(uint32_t rm:cn[c0])for(uint32_t cm:rn[rm])if(cm!=c0)for(uint32_t r0:cn[cm])if(r0!=rm){
+   for(auto [rm,a]:cn[c0])for(auto [cm,b]:rn[rm])if(cm!=c0)for(auto [r0,z]:cn[cm])if(r0!=rm){
     int32_t idx=pair_index[r0];if(idx<0){cerr<<"missing endpoint pair c="<<c0<<" r="<<r0<<"\n";return 10;}
     uint32_t pos=cursor[(uint32_t)idx]++;
     if(pos>=path_offsets[(uint32_t)idx+1]){cerr<<"CSR overflow\n";return 11;}

@@ -72,7 +72,7 @@ A junção por `root` encontrou correspondência para todos os 35.294 componente
 - cada assinatura contém exatamente um único par C8;
 - aparecem 22 pares C8 distintos entre essas 25 assinaturas.
 
-A diferença em relação às 26 assinaturas globais de AB é explicada exatamente por uma assinatura com 5.415 componentes e nenhum representante no conjunto C8-ativo. Logo, a expectativa anterior de 26 classes no teste AC era incorreta: o conjunto completo tem 26 assinaturas, mas apenas 25 têm caminhos relevantes para C8. O workflow foi corrigido para exigir 25 classes ativas, mantendo 35.294 como soma de componentes. Isso não altera a classificação global de 26 classes da Etapa 583-CV.
+A diferença em relação às 26 assinaturas globais de AB é explicada por uma assinatura com histograma de graus-coluna `[(1,2)]), multiplicidade 5.415, cujos componentes não pertencem ao conjunto de 35.294 componentes com caminhos simples de comprimento três processados por AA. Há também, entre os componentes com caminhos, outra assinatura estrutural distinta com multiplicidade 5.415; ela aparece no censo AA com par C8 (0,0). Portanto, multiplicidades iguais não identificam assinaturas. O censo AA cobre 25 das 26 assinaturas globais, totalizando 35.294 componentes com caminhos. Desses, 14.385 têm par C8 (0,0), distribuídos por três assinaturas; os outros 20.909 têm C8 total positivo. A expressão '25 classes ativas' deve ser entendida como 25 assinaturas representadas no conjunto com caminhos, e não como 25 classes com C8 positivo. O workflow AC foi corretamente ajustado para exigir 25 assinaturas representadas e soma de 35.294 componentes. Isso não altera a classificação global de 26 classes da Etapa 583-CV.
 
 Distribuição dos 25 grupos ativos por par: o par (0,0) ocorre em três assinaturas; (4,0) em duas; cada um dos outros 20 pares ocorre em uma assinatura. A contagem de componentes por assinatura coincide com as multiplicidades observadas no subconjunto ativo.
 
@@ -86,3 +86,16 @@ A reexecução AA terminou com sucesso (CI `49767248284`; job `153316687608`; ar
 O próprio certificado AA atualizado também contém `structural_class_c8_consistency`: 25 assinaturas ativas, soma de 35.294 componentes e `distinct_C8_pairs=1` em todas as 25. Portanto, a conclusão do cruzamento AB–AA foi reproduzida por uma execução independente do censo AA, sem depender da futura execução AC. O escopo permanece o grafo bipartido rotulado derivado da matriz; não se afirma que seja invariante topológico do enlace Borromeano.
 
 A CI dedicada AC continua em execução. Ela é uma reprodução separada do mesmo censo com validação específica de classe, não uma condição para a consistência já certificada no artefato AA atualizado; sua conclusão será registrada quando terminar.
+
+
+### Precisão adicional: multiplicidade 5.415 não identifica a classe ausente
+
+A auditoria direta dos dois JSONs confirma a identidade da assinatura ausente: histograma de graus-coluna `[(1,2)]), com 5.415 componentes em AB e zero raízes em AA. Entretanto, AA contém outra assinatura, com histograma diferente e também multiplicidade 5.415, que possui caminhos de comprimento três e par C8 `(0,0)`. Logo, a ausência deve ser estabelecida por comparação da assinatura completa e das raízes, nunca apenas pela multiplicidade.
+
+Também é necessário distinguir:
+- 40.709 componentes não triviais no universo AB;
+- 35.294 componentes com caminhos simples de comprimento três no universo AA;
+- 14.385 desses 35.294 com par C8 `(0,0)`;
+- 20.909 com C8 total positivo.
+
+Assim, “25 assinaturas ativas” no teste AC significa 25 assinaturas estruturais com pelo menos um componente no conjunto AA; não significa que cada uma tenha C8 positivo.

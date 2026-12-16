@@ -42,3 +42,5 @@ jobs:
           if-no-files-found: error
 
 # Full sparse input; exact path records retained in packed CSR, no cycle total asserted.
+
+# trigger exact packed-signature materialization

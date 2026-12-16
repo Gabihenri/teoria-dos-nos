@@ -103,3 +103,17 @@ A alteração do decodificador está no commit `76f84a5c3bb299e8134e20e7658b0e8f
 A execução CI `49781817813` foi disparada para o commit de teste. A execução `49781817813`, no commit `8eefb4d610caf91a4446ce9fc2e627c67cc01612`, terminou com **success**. A compilação estrita e o conjunto completo de testes, incluindo o round-trip AG, foram aprovados. Link: https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49781817813
 
 **Limite:** a correspondência de representação e fórmulas foi auditada no código-fonte, mas o laço AG ainda não foi substituído por acumulação conjunta. A ponte não equivale ao censo global.
+
+
+## 9. Adaptador de fatias compactadas AG e teste de integração local
+
+Foi acrescentada uma primeira ponte executável entre as fatias `packed` produzidas pela AG e o estado conjunto AH.3:
+- `packed_joint_histogram` lê uma fatia `[begin,end)`, decodifica cada registro no formato AG e acumula diretamente os 32 estados \((s,p)\), removendo os dois extremos internos proibidos;
+- `packed_pair_state_census` recebe duas fatias e os extremos proibidos de cada lado, converte os registros e executa a inclusão-exclusão conjunta 32×32;
+- o teste cria duas fatias no formato binário real AG, confere os histogramas conjuntos e compara a tabela final 30×2 com o oráculo direto.
+
+A execução `49782076698`, no commit `ca613f9069a3e694abae19a772aa6dba5cd9e9dc`, terminou com **success**: compilação estrita e comparação com o oráculo aprovadas. Link: https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49782076698
+
+A tentativa intermediária `49782040130` falhou na compilação porque o adaptador foi inicialmente inserido antes da declaração da rotina que invocava. A ordem foi corrigida no commit `3743608578ed140ee68ca92bf30a94bf2529ceed`; a execução posterior do teste de integração aprovou o código corrigido. A falha anterior permanece documentada, não é tratada como validação.
+
+**Limite de desempenho e escopo:** este adaptador ainda materializa vetores `PathRecord` e usa mapas para os agrupamentos. É apropriado como referência de integração e teste, mas não está autorizado a ser chamado para cada um dos aproximadamente 747 milhões de joins candidatos sem uma etapa de otimização. A AG de produção permanece intacta. Nenhum censo global conjunto foi executado; não há ainda tabela empírica palavra–holonomia.

@@ -1,0 +1,40 @@
+name: Verify Stage 583-CZ.3-C
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/borromean_stage583cz3c_component_path3_profile.py'
+      - '.github/workflows/verify-stage583cz3c.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  component-path3-profile:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download audited Stage 583-CC equations
+        uses: actions/download-artifact@v4
+        with:
+          name: borromean-stage583cc-sparse-equations-f5
+          run-id: 49709895701
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: inputs
+      - name: Verify source
+        run: |
+          echo "ee23e3e54046911524a7f18a9c228cbf11f96c408e3dd92d1d7cf178245f4215  inputs/borromean_stage583cc_sparse_equations_f5.jsonl.gz" | sha256sum -c -
+      - name: Compute component and path profile
+        run: |
+          mkdir -p artifacts
+          python scripts/borromean_stage583cz3c_component_path3_profile.py inputs/borromean_stage583cc_sparse_equations_f5.jsonl.gz | tee artifacts/borromean_stage583cz3c_component_path3_profile.json
+          python -m json.tool artifacts/borromean_stage583cz3c_component_path3_profile.json > /dev/null
+      - name: Upload audit result
+        uses: actions/upload-artifact@v4
+        with:
+          name: borromean-stage583cz3c-component-path3-profile
+          path: artifacts/borromean_stage583cz3c_component_path3_profile.json
+          if-no-files-found: error

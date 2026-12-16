@@ -132,3 +132,7 @@ O resultado é uma agregação de rankings truncados sobre um censo finito. Não
 ## Integração posterior — AH.7.16
 
 A AH.7.16 certificou uma bijeção entre as 26 assinaturas estruturais 583-AB e as 26 classes exatas de isomorfismo 583-CU (22 coortes repetidas confirmadas por VF2 e quatro singletons 1-WL distintos). Portanto, os perfis usados nesta etapa podem ser reinterpretados, com essa prova adicional, como classes exatas de isomorfismo dos grafos bipartidos rotulados em F5. A ressalva original desta etapa permanece válida como regra metodológica: a igualdade de perfil, isoladamente, não era o certificado; a conclusão depende da bijeção auditada em AH.7.16.
+
+## Retificação interpretativa — AH.7.17
+
+A AH.7.17 demonstrou igualdade da matriz C8 30×2 em todos os membros de cada classe exata e confirmou que os membros escolhidos no top-10 são prefixos por raiz crescente. Consequentemente, as participações 55,1%/56,9% de aparições top-10 por coortes repetidas são artefatos do corte top-10 e do desempate, não participações das classes na informação mútua. Os resultados permanecem como descrição do ranking por raiz, mas não devem ser usados como contribuição de classe. A análise correta deve ponderar o escore comum por componente pela multiplicidade da classe, mantendo separadas contribuição por componente e contribuição total da classe.

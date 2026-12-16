@@ -31,6 +31,46 @@ int main(){
  const auto build_ms=chrono::duration<double,milli>(t1-t0).count();
  const auto ref_ms=chrono::duration<double,milli>(r1-r0).count();
  const auto cache_ms=chrono::duration<double,milli>(c1-c0).count();
+
+ struct TinyQuery{size_t ab,ae,bb,be;};
+ vector<uint64_t> tiny_rows,tiny_cols;vector<TinyQuery> queries;queries.reserve(512);
+ for(int q=0;q<512;++q){
+   vector<uint64_t> aa,bbv;const int na=1+(q%2),nb=1+(q%40);
+   for(int k=0;k<na;++k)aa.push_back(pack(rng()%256,rng()%256,1+rng()%4,rng()%8));
+   for(int k=0;k<nb;++k)bbv.push_back(pack(rng()%256,rng()%256,1+rng()%4,rng()%8));
+   auto ar=aa,br=bbv,ac=aa,bcv=bbv;
+   sort(ar.begin(),ar.end(),rowcmp);sort(br.begin(),br.end(),rowcmp);
+   sort(ac.begin(),ac.end(),colcmp);sort(bcv.begin(),bcv.end(),colcmp);
+   TinyQuery z;z.ab=tiny_rows.size();tiny_rows.insert(tiny_rows.end(),ar.begin(),ar.end());
+   z.ae=tiny_rows.size();z.bb=tiny_rows.size();tiny_rows.insert(tiny_rows.end(),br.begin(),br.end());z.be=tiny_rows.size();
+   tiny_cols.insert(tiny_cols.end(),ac.begin(),ac.end());tiny_cols.insert(tiny_cols.end(),bcv.begin(),bcv.end());queries.push_back(z);
+ }
+ uint64_t tiny_checksum=0;
+ for(const auto& q:queries){
+   const auto fast=ah3::packed_pair_state_census_sorted(tiny_rows,tiny_cols,q.ab,q.ae,1000,1000,q.bb,q.be,1001,1001);
+   const auto general=ah3::packed_pair_state_census_sorted_general(tiny_rows,tiny_cols,q.ab,q.ae,1000,1000,q.bb,q.be,1001,1001);
+   if(fast!=general){cerr<<"tiny direct/general mismatch\\n";return 4;}
+ }
+ constexpr int tiny_repeats=200;
+ auto tg0=Clock::now();
+ for(int rep=0;rep<tiny_repeats;++rep)for(const auto&q:queries){
+   const auto x=ah3::packed_pair_state_census_sorted_general(tiny_rows,tiny_cols,q.ab,q.ae,1000,1000,q.bb,q.be,1001,1001);
+   tiny_checksum+=x[(rep+3)%32][(rep*7+1)%32];
+ }
+ auto tg1=Clock::now();
+ auto td0=Clock::now();
+ for(int rep=0;rep<tiny_repeats;++rep)for(const auto&q:queries){
+   const auto x=ah3::packed_pair_state_census_sorted(tiny_rows,tiny_cols,q.ab,q.ae,1000,1000,q.bb,q.be,1001,1001);
+   tiny_checksum+=x[(rep+3)%32][(rep*7+1)%32];
+ }
+ auto td1=Clock::now();
+ const auto tiny_general_ms=chrono::duration<double,milli>(tg1-tg0).count();
+ const auto tiny_direct_ms=chrono::duration<double,milli>(td1-td0).count();
+ cout<<"tiny_real_shape_queries="<<queries.size()<<"\\ntiny_repeats="<<tiny_repeats
+     <<"\\ntiny_general_ms="<<tiny_general_ms<<"\\ntiny_direct_ms="<<tiny_direct_ms
+     <<"\\ntiny_direct_speedup="<<(tiny_general_ms/tiny_direct_ms)
+     <<"\\ntiny_checksum="<<tiny_checksum<<"\\n";
+
  cout<<"synthetic_join_benchmark_v1\\n"<<"path_records_per_side=2400\\nrepeats="<<repeats
      <<"\\ncache_build_ms="<<build_ms<<"\\nreference_queries_ms="<<ref_ms
      <<"\\ncached_queries_ms="<<cache_ms<<"\\ncache_total_bytes="<<bytes(ca)+bytes(cb)

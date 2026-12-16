@@ -45,6 +45,32 @@ O perfil agrega contagens de componentes/joins, tempos de referência e cache, h
 - Correção: o emissor agora termina o JSON com newline real; commit `88a80c899237b219f004afb8bc6b628a9602bf7e`.
 - Reexecução: run `49793658833`, em andamento na etapa de reconstrução da proveniência quando este registro foi atualizado. Ainda não há resultado numérico real homologado.
 
+## 5. Resultado do primeiro perfil real
+
+Artefato do run `49793658833`: `borromean-stage583cz3ah6-real-join-cache-profile`, ID `16997577981`, SHA-256 `67282b53d7280d050139d257890d8a784f32d7bfba37cffd7cfda116a870ce90`.
+
+- 128 componentes iniciais por ordem crescente da raiz;
+- 1.024 joins comparados exatamente;
+- referência: 1.936.376 ns;
+- cache, incluindo construção: 3.539.362 ns;
+- razão referência/cache: 0,5471 (cache cerca de 1,83× mais lento);
+- 768 hits, 1.280 misses/builds, zero expulsões;
+- pico contabilizado por componente: 10.800 bytes;
+- slice A: mínimo 1, máximo 2, média 1,21094 registros;
+- slice B: mínimo 1, máximo 40, média 4,12891 registros.
+
+Todas as comparações 32×32 e classificações 30×2 passaram, pois o processo de perfil concluiu com código zero; a primeira execução não publicou artefato porque o JSON tinha um terminador literal `\\n`, corrigido no commit `88a80c899237b219f004afb8bc6b628a9602bf7e`.
+
+Interpretação: o recorte inicial é composto por slices muito pequenos e mostra que construir cache para esses joins não compensa. Ele não representa a distribuição global nem refuta possível ganho em slices grandes.
+
+## 6. Ajuste adaptativo em avaliação
+
+- `census_slices` agora encaminha ao kernel de referência slices com menos de 64 registros combinados e contabiliza fallback, evitando construir cache onde a amostra mostrou custo desnecessário.
+- O perfil foi alterado para selecionar os 64 componentes com maior número de colunas, em vez dos primeiros componentes por raiz, para investigar slices maiores.
+- O teste inclui verificação do fallback pequeno; os testes de cache reutilizado passam explicitamente limiar zero para isolar esse comportamento.
+- CI da versão corrigida do teste: run `49794103929`, em execução no momento da revisão.
+- Perfil dos maiores componentes: run `49794074966`, em execução no momento da revisão.
+
 ## 5. Limites e critérios
 
 A amostra usa os primeiros joins encontrados em cada um dos primeiros componentes por ordem de raiz, não uma amostra aleatória nem uma estratificação representativa do censo inteiro. O resultado serve para validar integração e obter observações reais iniciais, não para extrapolar runtime global. O pico registrado contabiliza capacidades retidas do cache, não RSS completo.

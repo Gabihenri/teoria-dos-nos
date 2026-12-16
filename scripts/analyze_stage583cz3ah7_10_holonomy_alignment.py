@@ -91,6 +91,7 @@ def group_analysis(items):
                          "net_KL_contribution_bits":net_a,"nonzero_component_count":len(nonzero_a)},
           "holonomy_2_3":{"positive_mass_bits":sum(pos_b),"negative_mass_bits":-sum(neg_b),
                          "net_KL_contribution_bits":net_b,"nonzero_component_count":len(nonzero_b)},
+          "KL_contribution_bits_by_holonomy":{LABELS[0]:net_a,LABELS[1]:net_b},
           "nonzero_support_jaccard":len(inter)/len(union) if union else None,
           "nonzero_support_intersection":len(inter),"nonzero_support_union":len(union),
           "positive_profile_alignment":profile_metrics(pos_a,pos_b),

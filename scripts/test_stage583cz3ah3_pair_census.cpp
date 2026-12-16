@@ -1,4 +1,5 @@
 #include "borromean_stage583cz3ah3_pair_census.hpp"
+#include <algorithm>
 #include <cassert>
 #include <iostream>
 #include <vector>

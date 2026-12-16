@@ -1,0 +1,21 @@
+{
+  "stage": "583-CM-structural-rank-bipartite-matching",
+  "status": "passed",
+  "field": "F5",
+  "workflow_run_id": 49714386319,
+  "artifact_id": 16961581039,
+  "source_input_sha256": "819e2bd7e174b803576aa201c905b01dbcd073ad8f4f02fcdd7354744ebfb533",
+  "equations_compressed_sha256": "ee23e3e54046911524a7f18a9c228cbf11f96c408e3dd92d1d7cf178245f4215",
+  "scalar_rows": 1629156,
+  "global_columns": 791676,
+  "coefficient_nonzeros": 2984225,
+  "isolated_columns": 4350,
+  "structural_rank": 751818,
+  "structural_nullity_lower_bound": 39858,
+  "matching_unmatched_columns": 39858,
+  "verified_numeric_rank_over_F5": 695304,
+  "verified_numeric_nullity_over_F5": 96372,
+  "numeric_rank_deficit_below_structural_rank": 56514,
+  "interpretation": "The incidence pattern permits rank at most 751,818, while exact Gaussian elimination over F5 gives rank 695,304. Thus 56,514 additional rank losses are not forced by the zero/nonzero pattern alone. Structural nullity lower bound is 39,858; the F5 nullity exceeds it by 56,514.",
+  "scope_limit": "Maximum matching is combinatorial structural rank. It does not identify the algebraic source of the 56,514 dependencies, construct a canonical nullspace basis, or establish nonlinear conjugacy."
+}

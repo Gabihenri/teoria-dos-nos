@@ -40,3 +40,5 @@ jobs:
           name: borromean-stage583cz3o-signature-merge-prefix
           path: artifacts/borromean_stage583cz3o_signature_merge_prefix.json
           if-no-files-found: error
+
+# trigger benchmark

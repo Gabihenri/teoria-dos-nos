@@ -1,9 +1,9 @@
 #include <bits/stdc++.h>
 using namespace std;
 struct Stats { uint64_t directed_simple_length4=0; uint32_t max_degree=0; uint64_t max_center_paths=0; };
-static Stats measure(const vector<vector<uint32_t>>& adj) {
+static Stats measure(const vector<vector<uint32_t>>& adj, uint32_t first, uint32_t count) {
  Stats s;
- for(uint32_t v=0;v<adj.size();++v){
+ for(uint32_t v=first;v<first+count;++v){
   const auto& n=adj[v]; s.max_degree=max<uint32_t>(s.max_degree,n.size()); uint64_t local=0;
   for(uint32_t x:n) for(uint32_t y:n) if(x!=y){
    const auto& a=adj[x]; const auto& b=adj[y]; uint64_t common=0; size_t i=0,j=0;

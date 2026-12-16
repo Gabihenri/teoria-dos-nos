@@ -390,3 +390,21 @@ A heurística shape-aware passou nos testes explícitos:
 - 2.048 com slice mínimo 16: geral;
 - 2.112: geral.
 Os testes diferenciais confirmam que as 1.024 células 32×32 e a classificação 30×2 permanecem idênticas ao kernel geral nos casos de fronteira e nos 500 casos aleatórios determinísticos. A regra ainda é experimental e não foi promovida para main. O perfil real disponível anteriormente tinha produto máximo 312; assim, a heurística garante o caminho direto para todos os 604 joins amostrados, mas isso não substitui um censo global nem valida a distribuição completa.
+
+### Auditoria direta dos dois kernels em fatias reais — protocolo instrumentado
+
+A bateria sintética anterior passou, mas não basta para homologar a heurística. A nova rodada mede, para cada join real da amostra determinística, os três caminhos sobre os mesmos slices:
+- dispatcher shape-aware;
+- kernel direto;
+- kernel geral.
+
+A execução verifica igualdade célula a célula das três matrizes 32×32 e igualdade das classificações 30×2 antes de aceitar as medidas. Registra ainda quantos joins reais o dispatcher encaminha a cada kernel, além dos tempos acumulados direto/geral/dispatcher. O cache permanece apenas como comparador experimental e não participa da decisão de despacho.
+
+Para evitar duplicação de lógica, a regra foi extraída para `packed_pair_state_uses_direct(na,nb)`, chamada tanto pelo dispatcher quanto pelo profiler. Os testes agora verificam explicitamente as decisões para slices vazios, 32×32, 24×64, 16×96, 32×64, 16×128 e 33×64, além dos testes diferenciais prévios.
+
+Commits:
+- `f7155d45c3875e649351f7ee25002a75c3d143ba`: predicado de despacho público ao profiler;
+- `a695968aca897539666fcabfb12aa0209caa02a8`: testes de decisão;
+- `16f55a6c4d5b7675a508a2e7a6cc5873c20e3de5`: comparação direta/geral/dispatcher em slices reais e métricas JSON.
+
+Na última consulta, o profiler compilou com sucesso no run `49800515702`, durante a reconstrução da proveniência; os testes diferenciais compilaram e passaram no run `49800515738`, que ainda executava os benchmarks sintéticos. A nova rodada real não está concluída. Não inferir resultados até o artefato ser produzido e auditado.

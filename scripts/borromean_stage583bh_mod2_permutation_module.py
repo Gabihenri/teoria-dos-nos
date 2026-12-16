@@ -90,6 +90,22 @@ def in_basis(basis,v):
         if old is None:return False,p
         v^=old
     return True,None
+def insert_basis_high(basis,v):
+    while v:
+        p=v.bit_length()-1
+        old=basis.get(p)
+        if old is None:
+            basis[p]=v
+            return True
+        v^=old
+    return False
+def in_basis_high(basis,v):
+    while v:
+        p=v.bit_length()-1
+        old=basis.get(p)
+        if old is None:return False,p
+        v^=old
+    return True,None
 def right_multiply(bits,g):
     action=pair_action(g);out=0
     for i,src in enumerate(action):
@@ -130,13 +146,13 @@ def main():
             assert end==(tuple(range(5)),tuple(range(5))),(key,w,end)
     # Generate the left module from all translates of the three relator
     # derivative triples.  Each triple is a 3x25x25 binary tensor.
+    relator_matrices=[fox_matrices(rel,IMAGE_PAIRS)[0] for rel in RELATORS]
     basis={}
     orbit_rows=0
     for a in perms:
         for b in perms:
             action=pair_action((a,b))
-            for rel in RELATORS:
-                mats,_=fox_matrices(rel,IMAGE_PAIRS)
+            for mats in relator_matrices:
                 insert_basis(basis,flatten_translate(mats,action))
                 orbit_rows+=1
     rank=len(basis)
@@ -153,6 +169,23 @@ def main():
                 failed={"pattern":key[0],"candidate_index":key[1],"word_index":wi,"missing_pivot":pivot}
                 break
         if failed:separated[f"{key[0]}:{key[1]}"]=failed
+    # Independent high-pivot elimination over the same exact orbit rows.
+    basis_high={}
+    for a in perms:
+        for b in perms:
+            action=pair_action((a,b))
+            for mats in relator_matrices:
+                insert_basis_high(basis_high,flatten_translate(mats,action))
+    assert len(basis_high)==rank
+    independent_checks=0
+    for key,words in sorted(candidates.items()):
+        for w in words:
+            mats,_=fox_matrices(w,IMAGE_PAIRS)
+            ok,_=in_basis_high(basis_high,flatten_translate(mats,tuple(range(Q))))
+            primary,_=in_basis(basis,flatten_translate(mats,tuple(range(Q))))
+            assert ok==primary,(key,w,ok,primary)
+            independent_checks+=1
+    assert independent_checks==1836
     # Positive controls: defining relators and conjugates must lie in the module.
     controls={}
     positive=RELATORS+[ (1,)+RELATORS[0]+(-1,) ]
@@ -169,10 +202,12 @@ def main():
     result={
       "stage":"583-BH","field":"F2","representation":"faithful permutation action of S5 x S5 on 25 ordered pairs",
       "group_order":len(product_actions),"module_dimension":D,"relator_orbit_rows":orbit_rows,
-      "module_rank":rank,"candidate_count":len(candidates),"candidate_word_checks":membership_checks,
+      "module_rank":rank,"independent_module_rank":len(basis_high),
+      "independent_membership_checks":independent_checks,
+      "candidate_count":len(candidates),"candidate_word_checks":membership_checks,
       "separated_candidate_count":len(separated),"separated_candidates":separated,
       "candidate_images_all_identity":True,"relator_images_all_identity":True,
-      "fox_fundamental_identity_checks":len(RELATORS)+membership_checks+1,
+      "fox_fundamental_identity_checks":len(RELATORS)+membership_checks,
       "positive_controls":controls,"negative_control_m1_in_module":negative_ok,
       "basis_pivots":sorted(basis),"input_sha256":hashlib.sha256(INPUT.read_bytes()).hexdigest()
     }

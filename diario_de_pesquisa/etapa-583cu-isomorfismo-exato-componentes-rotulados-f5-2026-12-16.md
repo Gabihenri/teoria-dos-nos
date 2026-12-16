@@ -1,24 +1,54 @@
 # Etapa 583-CU — isomorfismo exato dos componentes bipartidos rotulados
 
 **Data:** 16/12/2026  
-**Estado:** script e workflow publicados; CI `49720789983` em execução. A auditoria dos artefatos e das testemunhas ainda está pendente.
+**Estado:** homologada após CI aprovada e auditoria independente do artefato.
 
 ## Motivação
 
-A Etapa 583-CT estabilizou a partição 1-WL rotulada por coeficientes na rodada 16, produzindo 22 coortes repetidas que abrangem 40.705 componentes não triviais. Fingerprints iguais não garantem isomorfismo. Esta etapa compara os componentes por um algoritmo exato de isomorfismo de grafos.
+A Etapa 583-CT estabilizou a partição 1-WL rotulada por coeficientes na rodada 16, produzindo 22 coortes repetidas que abrangem 40.705 componentes não triviais. Fingerprints iguais não garantiam isomorfismo. Esta etapa testou cada componente das 22 coortes por isomorfismo exato de grafos rotulados.
 
 ## Método
 
-1. Reconstruir o grafo bipartido a partir do sistema esparso auditado em F5.
-2. Recalcular a partição 1-WL até estabilização, preservando os rótulos de aresta.
-3. Dentro de cada coorte repetida, construir cada componente e comparar com representantes usando VF2/GraphMatcher, exigindo preservação do lado bipartido, cor WL estável e rótulo de aresta em F5.
-4. Para cada correspondência positiva, exportar uma bijeção explícita de IDs globais dos vértices e seu SHA-256.
-5. Registrar componentes introduzidos como novos representantes. A ausência de correspondência em relação aos representantes anteriores é um resultado do algoritmo exato executado, mas não é fornecida como certificado formal compacto de não-isomorfismo.
+1. Reconstrução do grafo bipartido a partir do sistema esparso auditado em F5.
+2. Recálculo da partição 1-WL até estabilização.
+3. Comparação por VF2/GraphMatcher dentro de cada coorte repetida, exigindo preservação do lado bipartido, cor WL estável e rótulo da aresta em F5.
+4. Exportação de bijeções explícitas de IDs globais para todas as correspondências positivas, com SHA-256.
+5. Registro individual das comparações efetivamente realizadas.
 
-## Critério de auditoria
+## Execução e resultados
 
-O verificador independente deve conferir cada bijeção testemunha: bijetividade, lado bipartido, cor WL, adjacência e rótulos de aresta. O relatório também registra as comparações e a decomposição em classes exatas encontradas.
+- CI GitHub Actions: **49720789983**, conclusão `success`.
+- Artefato: `borromean-stage583cu-exact-isomorphism`, ID `16964402440`.
+- SHA-256 do ZIP: `5b885d248946bf14b150ba1aba149f964647340d0f15c772fbb5c9dde2b59390`.
+- Entrada: 1.629.156 linhas escalares, 791.676 colunas globais, 2.984.225 coeficientes não nulos; 647.441 componentes, das quais 40.709 não triviais.
+- Refinamento 1-WL estabilizado em 16 rodadas, com 288.351 classes finais.
+- As 22 coortes repetidas cobrem 40.705 componentes. Em cada coorte, VF2 encontrou exatamente uma classe de isomorfismo: **22 classes exatas nas 22 coortes**.
+- Foram processados 40.705 componentes e realizadas 40.683 comparações; todas as 40.683 comparações registradas foram positivas. Não houve comparação negativa registrada.
+- Foram emitidas 40.683 testemunhas explícitas, uma para cada componente que correspondeu a um representante.
 
-## Limites
+## Auditoria independente do artefato
 
-O resultado trata apenas de isomorfismo do grafo bipartido de incidência com coeficientes em F5. Não implica equivalência de matrizes sob mudanças gerais de base, conjugação não linear, nem equivalência geométrica. Uma partição 1-WL estável e um teste VF2 não substituem prova de levantamento ao sistema não linear original.
+O ZIP foi baixado e inspecionado. Foram conferidos:
+- 40.683 linhas de comparação e 40.683 testemunhas, com correspondência um-a-um entre componente, representante e hash;
+- bijetividade de todas as 40.683 aplicações, sem colisões no domínio ou na imagem;
+- SHA-256 de cada lista de pares, sem divergências;
+- reconstrução independente do grafo de entrada a partir do artefato 583-CC, conferindo os hashes e os totais de componentes;
+- preservação do lado bipartido e pertencimento dos vértices às componentes indicadas;
+- preservação de todas as 2.151.338 arestas não orientadas verificadas, incluindo os rótulos dos coeficientes em F5, em todas as 40.683 testemunhas.
+
+Nenhuma falha foi encontrada. A validação das arestas, junto com as bijeções e a igualdade do número de arestas em cada par, confirma os isomorfismos rotulados apresentados.
+
+## Interpretação e limites
+
+O resultado confirma que, dentro de cada uma das 22 coortes 1-WL repetidas, todos os componentes testados são isomorfos como grafos bipartidos com arestas rotuladas por coeficientes em F5. Portanto, os 40.705 componentes dessas coortes se agrupam em 22 classes exatas.
+
+As quatro componentes não incluídas nas coortes repetidas (fingerprints singleton) não foram comparadas nesta etapa. O resultado não classifica, por si só, possíveis isomorfismos entre coortes diferentes; tampouco é uma classificação global de todas as 40.709 componentes não triviais.
+
+A saída negativa do algoritmo não constitui certificado formal compacto de não-isomorfismo. Não se conclui equivalência de matrizes sob mudanças gerais de base, equivalência de sistemas não lineares, conjugação não linear, equivalência geométrica ou levantamento ao sistema original. A conclusão é estritamente sobre os grafos bipartidos de incidência rotulados, nos dados e no campo F5 auditados.
+
+## Arquivos
+
+- Código: `scripts/borromean_stage583cu_exact_isomorphism.py`
+- Workflow: `.github/workflows/verify-stage583cu.yml`
+- Certificado: `certificados/borromean_stage583cu_exact_isomorphism_f5.json`
+- Artefatos completos da execução: comparações JSONL gzip e testemunhas JSONL gzip no artefato CI acima.

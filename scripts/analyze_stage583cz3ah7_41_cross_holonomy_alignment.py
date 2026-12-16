@@ -87,8 +87,12 @@ def analyze(ah37,ah40,precision=80):
    zero_both=sum(abs(u)<=ZERO and abs(v)<=ZERO for u,v in zip(x,y))
    one_sided=sum((abs(u)<=ZERO) != (abs(v)<=ZERO) for u,v in zip(x,y))
    xx=[u for u,v in nonzero];yy=[v for u,v in nonzero]
-   return {"total_cells":len(x),"nonzero_in_both":len(nonzero),"numerical_zero_in_both":zero_both,
+   return {"total_cells":len(x),"nonzero_first":sum(abs(u)>ZERO for u in x),
+    "nonzero_second":sum(abs(v)>ZERO for v in y),
+    "nonzero_in_both":len(nonzero),"numerical_zero_in_both":zero_both,
     "zero_status_disagreement":one_sided,
+    "nonzero_only_first":sum(abs(u)>ZERO and abs(v)<=ZERO for u,v in zip(x,y)),
+    "nonzero_only_second":sum(abs(u)<=ZERO and abs(v)>ZERO for u,v in zip(x,y)),
     "pearson_r":mp.nstr(pearson(xx,yy,precision),precision) if len(xx)>1 else None,
     "spearman_rho":mp.nstr(pearson(rank_average(xx),rank_average(yy),precision),precision) if len(xx)>1 else None,
     "sign_concordance":sum((u>0)==(v>0) for u,v in nonzero),"sign_comparisons":len(nonzero),

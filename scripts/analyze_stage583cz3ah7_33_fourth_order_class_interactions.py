@@ -127,3 +127,5 @@ def main():
 if __name__=="__main__":main()
 
 # Exhaustive domain: C(22,4)=7,315 unordered quadruples per holonomy.
+
+# Include both deduplicated and multiplicity-weighted exposure summaries.

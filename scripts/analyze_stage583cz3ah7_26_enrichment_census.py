@@ -81,33 +81,37 @@ def analyze(ah71,ab,ah716,ah717,ah720,ah724,ah725):
  for hi,h in enumerate(HOLONOMIES):
   positives=[];zero_count=undefined=0
   class_values={}
+  class_zero=Counter();class_undefined=Counter();class_cells=Counter()
   word_values={w:[] for w in words}
+  word_zero=Counter();word_undefined=Counter()
   component_values=[]
   for root,pid,label,m in components:
    nc=component_totals[h][root]
    for wi,word in enumerate(words):
     nw=word_totals[h][wi];n=m[wi][hi]
     if nw<=0 or nc<=0:
-     undefined+=1
+     undefined+=1;word_undefined[word]+=1;class_undefined[pid]+=1;class_cells[pid]+=1
      continue
     if n==0:
-     zero_count+=1
+     zero_count+=1;word_zero[word]+=1;class_zero[pid]+=1;class_cells[pid]+=1
      continue
     R=(n*totals[h])/(nw*nc)
     if not math.isfinite(R) or R<=0:raise ValueError("invalid positive enrichment ratio")
     positives.append(R);word_values[word].append(R);component_values.append(R)
-    class_values.setdefault(pid,[]).append(R)
+    class_values.setdefault(pid,[]).append(R);class_cells[pid]+=1
   total_cells=len(components)*len(words)
   summary=summarize(positives,zero_count,undefined,total_cells)
   summary["total_mass"]=totals[h]
   summary["word_marginal_zero_words"]=[words[i] for i,v in enumerate(word_totals[h]) if v==0]
   summary["components_with_zero_holonomy_mass"]=sum(v==0 for v in component_totals[h].values())
-  summary["per_word"]={word:summarize(vals,0,0,len(components)) for word,vals in word_values.items()}
-  summary["per_exact_class"]={pid:summarize(vals,0,0,len(vals)) for pid,vals in sorted(class_values.items())}
+  summary["per_word"]={word:summarize(vals,word_zero[word],word_undefined[word],len(components)) for word,vals in word_values.items()}
+  summary["per_exact_class"]={pid:summarize(class_values.get(pid,[]),class_zero[pid],class_undefined[pid],class_cells[pid]) for pid in sorted(set(class_values)|set(class_zero)|set(class_undefined))}
   results[h]=summary
   cell_records[h]={"positive_values":positives,"word_values":word_values}
  # Explicitly locate the four AH.7.24 reversal cells in this full census.
  reversal_lookup={(int(x["component_root"]),x["word"]):x for x in ah724["global"]["reversals"]}
+ ref725={(int(x["component_root"]),x["word"]):x for x in ah725["reversals"]}
+ if set(reversal_lookup)!=set(ref725):raise ValueError("AH.7.24 and AH.7.25 reversal cell sets differ")
  reversals=[]
  for (root,word),record in sorted(reversal_lookup.items()):
   component=next((x for x in components if x[0]==root),None)
@@ -120,6 +124,9 @@ def analyze(ah71,ab,ah716,ah717,ah720,ah724,ah725):
    row[h]={"R":R,"log2_R_bits":math.log2(R)}
   if not (row[HOLONOMIES[0]]["R"]<1<row[HOLONOMIES[1]]["R"] or row[HOLONOMIES[1]]["R"]<1<row[HOLONOMIES[0]]["R"]):
    raise ValueError("AH.7.24 reversal does not cross R=1")
+  for h in HOLONOMIES:
+   if abs(row[h]["R"]-ref725[(root,word)]["by_holonomy"][h]["ratio_R"])>1e-12:
+    raise ValueError("reversal ratio does not reconcile with AH.7.25")
   reversals.append({"component_root":root,"profile_id":component[1],"word":word,
    "transition":record["transition"],"by_holonomy":row})
  # Rank each reversal by its absolute log-distance to the threshold within its holonomy's positive-R census.

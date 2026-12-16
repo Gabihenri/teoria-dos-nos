@@ -30,3 +30,5 @@ jobs:
           if-no-files-found: error
 
 # trigger signature histogram inclusion-exclusion audit
+
+# rerun after own-endpoint path exclusion fix

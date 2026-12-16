@@ -58,3 +58,9 @@ A homologação confirma a reprodução do censo para o artefato CC identificado
 ## 7. Verificação adicional: linhas vazias e termos independentes
 
 Uma varredura local independente cruzou o suporte final de cada linha com seu termo independente. Nenhuma das 602.382 linhas de suporte vazio possui termo independente não nulo. As 1.051 linhas com termo independente não nulo (310 de X e 741 de Y) têm todas suporte não vazio. Portanto, o artefato não contém contradição escalar imediata da forma `0 = c`, com `c != 0`. Isso é apenas uma condição necessária para consistência; não prova que o sistema completo seja consistente nem que exista solução. O script foi ampliado para certificar essa partição, mas a nova execução CI dessa versão ainda não foi observada como concluída.
+
+
+
+## 8. Reprodução ampliada com auditoria do termo independente
+
+A primeira tentativa de ampliar o script falhou por um erro sintático de quebra de linha escapada; essa execução não foi considerada evidência. O erro foi corrigido e a nova execução `49771723979` terminou com sucesso (job `153331928570`). Artefato `16984563230`, SHA-256 do ZIP `5b57d6e6c06c88da175decfc1cbfa49957e4b2d1e26fcdddf8f8572cb27e2a4e`. O certificado foi baixado e inspecionado: `empty_support_rows_with_nonzero_rhs_by_operator={"x":0,"y":0}` e `nonempty_support_rows_with_nonzero_rhs_by_operator={"x":310,"y":741}`. A auditoria adicional está, portanto, homologada.

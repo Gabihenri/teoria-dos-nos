@@ -1,0 +1,34 @@
+{
+  "stage": "583-CZ.3-D-path3-endpoint-join-work",
+  "status": "passed",
+  "date": "2026-12-16",
+  "source": {
+    "stage": "583-CC",
+    "artifact_id": 16957779751,
+    "sha256_gzip": "ee23e3e54046911524a7f18a9c228cbf11f96c408e3dd92d1d7cf178245f4215"
+  },
+  "workflow_run_id": 49733470358,
+  "artifact_id": 16969033439,
+  "artifact_name": "borromean-stage583cz3d-path3-endpoint-join-work",
+  "artifact_zip_sha256": "5d8db90db6666aa6b6fdcd7c21ff5ab84210748b16a9b4f9a7a4fbb36075ad68",
+  "artifact_json_sha256": "d03fdd9a34f1887f1343d3e782576d2047e35ce9dcaca008c9a57e3fbb7c18d8",
+  "ci_job_id": 153204843476,
+  "counts": {
+    "rows": 1629156,
+    "columns": 791676,
+    "edges": 2984225,
+    "simple_length3_paths": 188735227,
+    "endpoint_join_candidates_before_path_lookup_and_disjointness": 37906449566,
+    "largest_four_component_candidate_work": [
+      5699745890,
+      4953590132,
+      4024994377,
+      4001881927
+    ],
+    "largest_four_candidate_work_total": 18680212326,
+    "largest_four_candidate_work_share_percent": 49.279773072588476
+  },
+  "formula": "sum_(r,c in E) (sum_(x in N(r)\\{c}) deg(x)) * (sum_(y in N(c)\\{r}) deg(y))",
+  "interpretation": "For each simple 3-path with endpoints c1,r1, count all endpoint pairs c2 in N(r1), r2 in N(c1). This counts raw endpoint-join candidates before testing whether the second 3-path exists and before checking vertex-disjointness.",
+  "limits": "This is a workload upper bound, not an 8-cycle count. It does not claim that all candidates form a cycle."
+}

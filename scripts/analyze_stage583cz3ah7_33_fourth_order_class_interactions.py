@@ -1,0 +1,131 @@
+#!/usr/bin/env python3
+"""AH.7.33: exhaustive fourth-order class-deletion interaction census."""
+from __future__ import annotations
+import argparse, importlib.util, itertools, json, math
+from pathlib import Path
+HERE=Path(__file__).resolve().parent
+SPEC=importlib.util.spec_from_file_location("ah728",HERE/"analyze_stage583cz3ah7_28_leave_one_class_out.py")
+a=importlib.util.module_from_spec(SPEC);SPEC.loader.exec_module(a)
+
+def fourth_order(values):
+ if len(values)!=16 or any(v is None or not math.isfinite(v) for v in values):
+  raise ValueError("fourth-order inclusion-exclusion requires 16 finite log2 R values")
+ # values are ordered by all subsets of the four deleted classes, including empty and full.
+ # Caller supplies (subset, value) pairs through the dedicated helper below.
+ raise NotImplementedError("use fourth_order_from_subset_map")
+
+def fourth_order_from_subset_map(subset_values,quadruple):
+ q=tuple(quadruple)
+ if len(q)!=4:raise ValueError("exactly four deleted classes required")
+ total=0.0
+ for k in range(5):
+  for sub in itertools.combinations(q,k):
+   value=subset_values.get(tuple(sorted(sub)))
+   if value is None or not math.isfinite(value):raise ValueError("all 16 subset states must be finite")
+   total+=((-1)**(4-k))*value
+ return total
+
+def analyze(ah71,ab,ah716,ah717,ah720):
+ if ah720.get("status")!="validated":raise ValueError("AH.7.20 invalid")
+ classes=a.ah727.ah718.prepare_classes(ah71,ab,ah716,ah717)
+ words=ah720.get("D8_class_order")
+ if not isinstance(words,list) or len(words)!=30 or a.TARGET not in words:raise ValueError("D8 word order invalid")
+ positive=sorted((c for c in classes if sum(map(sum,c["matrix"]))>0),key=lambda c:c["profile_id"])
+ if len(positive)!=22 or sum(c["multiplicity"] for c in positive)!=20909:raise ValueError("positive class partition mismatch")
+ ids=[c["profile_id"] for c in positive];byid={c["profile_id"]:c for c in positive}
+ if len(set(ids))!=22:raise ValueError("duplicate profile IDs")
+ results={}
+ for hi,h in enumerate(a.HOLONOMIES):
+  cache={};state_info={}
+  exclusion_sets=[()]
+  for k in (1,2,3,4):exclusion_sets.extend(itertools.combinations(ids,k))
+  for excluded in exclusion_sets:
+   ex=set(excluded);selected=[c for c in positive if c["profile_id"] not in ex]
+   N=sum(c["multiplicity"]*sum(row[hi] for row in c["matrix"]) for c in selected)
+   nw=[sum(c["multiplicity"]*c["matrix"][wi][hi] for c in selected) for wi in range(len(words))]
+   logs={};near=near_weighted=0
+   for c in selected:
+    cm=sum(row[hi] for row in c["matrix"])
+    for wi,w in enumerate(words):
+     n=c["matrix"][wi][hi];wm=nw[wi]
+     if n>0 and N>0 and wm>0 and cm>0:
+      lr=math.log2(n*N/(wm*cm));key=(c["profile_id"],w);logs[key]=lr
+      if abs(lr)<=a.THRESHOLD:near+=1;near_weighted+=c["multiplicity"]
+   cache[tuple(excluded)]=logs
+   state_info[tuple(excluded)]={"remaining_class_count":len(selected),
+    "remaining_component_count":sum(c["multiplicity"] for c in selected),
+    "total_mass":N,"near_pairs":near,"near_weighted":near_weighted}
+  base=cache[()]
+  target={}
+  for q in ("P04","P20","P24","P11","P18","P05","P25"):
+   if q not in byid:continue
+   others=[x for x in ids if x!=q];vals=[]
+   for triple in itertools.combinations(others,3):
+    logs=cache[tuple(sorted(triple))];key=(q,a.TARGET)
+    if key in logs:vals.append(abs(logs[key]))
+   target[q]={"scenarios":len(vals),"expected_scenarios":math.comb(21,3),
+    "near_scenarios":sum(x<=a.THRESHOLD for x in vals),
+    "outside_scenarios":sum(x>a.THRESHOLD for x in vals),
+    "min_distance_bits":min(vals) if vals else None,"max_distance_bits":max(vals) if vals else None,
+    "all_scenarios_near":len(vals)==math.comb(21,3) and all(x<=a.THRESHOLD for x in vals)}
+  quads=[];all_abs=[];entered=exited=0
+  for q,r,s,t in itertools.combinations(ids,4):
+   quad=(q,r,s,t);full=cache[quad];max_abs=0.;witness=None;sum_abs=0.;count=0;ent=out=0;near=nearw=0
+   for key,l4 in full.items():
+    if key not in base:continue
+    subvals={}
+    valid=True
+    for k in range(4):
+     for sub in itertools.combinations(quad,k):
+      value=cache[tuple(sorted(sub))].get(key)
+      if value is None:valid=False;break
+      subvals[tuple(sorted(sub))]=value
+     if not valid:break
+    if not valid:continue
+    i4=fourth_order_from_subset_map(subvals,quad);ai=abs(i4)
+    count+=1;sum_abs+=ai;all_abs.append(ai)
+    if ai>max_abs:
+     max_abs=ai;witness={"retained_class":key[0],"word":key[1],"signed_fourth_order_bits":i4}
+    was=abs(base[key])<=a.THRESHOLD;now=abs(l4)<=a.THRESHOLD
+    if now:near+=1;nearw+=byid[key[0]]["multiplicity"]
+    if was!=now:
+     if now:ent+=1;entered+=1
+     else:out+=1;exited+=1
+   quads.append({"excluded_classes":list(quad),"remaining_class_count":18,
+    "remaining_component_count":state_info[quad]["remaining_component_count"],
+    "near_class_word_pairs":near,"near_component_cells":nearw,
+    "entered_pairs":ent,"exited_pairs":out,"crossing_events":ent+out,
+    "evaluated_fourth_order_cells":count,"max_abs_fourth_order_bits":max_abs,
+    "max_interaction_cell":witness,"sum_abs_fourth_order_bits":sum_abs,
+    "mean_abs_fourth_order_bits":sum_abs/count if count else 0.0})
+  ranked=sorted(quads,key=lambda x:(-x["max_abs_fourth_order_bits"],-x["crossing_events"],x["excluded_classes"]))
+  rankcross=sorted(quads,key=lambda x:(-x["crossing_events"],-x["max_abs_fourth_order_bits"],x["excluded_classes"]))
+  ordered=sorted(all_abs)
+  results[h]={"baseline":{"total_mass":state_info[()]["total_mass"],
+    "near_class_word_pairs":state_info[()]["near_pairs"],"near_component_cells":state_info[()]["near_weighted"]},
+   "summary":{"class_quadruple_exclusions":len(quads),"expected_quadruples":math.comb(22,4),
+    "evaluated_fourth_order_cells":len(all_abs),"crossing_events":entered+exited,
+    "entered_pairs":entered,"exited_pairs":exited,
+    "quadruples_with_any_crossing":sum(x["crossing_events"]>0 for x in quads),
+    "quadruples_with_max_residual_gt_0_01_bits":sum(x["max_abs_fourth_order_bits"]>0.01 for x in quads),
+    "quadruples_with_max_residual_gt_0_1_bits":sum(x["max_abs_fourth_order_bits"]>0.1 for x in quads),
+    "median_abs_fourth_order_bits":ordered[len(ordered)//2] if ordered else 0.,
+    "max_abs_fourth_order_bits":ranked[0]["max_abs_fourth_order_bits"],
+    "max_fourth_order_quadruple":ranked[0]["excluded_classes"],
+    "max_crossing_quadruple":rankcross[0]["excluded_classes"]},
+   "largest_fourth_order_quadruples":ranked[:25],"largest_crossing_quadruples":rankcross[:25],
+   "target_word_class_robustness":target,"all_quadruple_scenarios":quads}
+ return {"status":"validated","stage":"AH.7.33","target_word":a.TARGET,"threshold_bits":a.THRESHOLD,
+  "source_hashes":a.EXPECTED,
+  "fourth_order_definition":"I4(q,r,s,t;c,w)=sum over E subset {q,r,s,t} of (-1)^(4-|E|) f(E), f(E)=log2 R after excluding E.",
+  "method":"Exhaust all C(22,4)=7,315 unordered quadruple exclusions per holonomy. Cache all exclusion states of orders zero through four and evaluate the fourth finite difference over all 16 subset states for each retained positive class-word cell defined in every state. Boundary crossings compare the quadruple-exclusion state with baseline.",
+  "interpretation_limit":"Finite deterministic fourth-order non-additivity in the marginal-recomputed log2 R functional; not causal interaction, inferential significance, isotopy invariance, or universality.",
+  "results_by_holonomy":results}
+def main():
+ p=argparse.ArgumentParser()
+ for n in ("ah71","ab","ah716","ah717","ah720"):p.add_argument("--"+n,type=Path,required=True)
+ p.add_argument("--output",type=Path,required=True);v=p.parse_args()
+ d=analyze(*(a.load_json(getattr(v,n),n) for n in ("ah71","ab","ah716","ah717","ah720")))
+ v.output.parent.mkdir(parents=True,exist_ok=True);v.output.write_text(json.dumps(d,indent=2,sort_keys=True)+"\n")
+ print(json.dumps({h:d["results_by_holonomy"][h]["summary"] for h in a.HOLONOMIES},sort_keys=True))
+if __name__=="__main__":main()

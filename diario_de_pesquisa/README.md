@@ -1,6 +1,8 @@
-- [Etapa 583-BU — teste de levantamento simultâneo dos complementos sobre F5 — 16/12/2026](etapa-583bu-levantamento-simultaneo-complementos-f5-2026-12-16.md) — 1.508 vetores levantáveis; 71 obstruções individuais com alvo congelado; CI 49705253272 aprovada.
+- [Etapa 583-BV — subespaços levantáveis independentes da base local sobre F5 — 16/12/2026](etapa-583bv-subespacos-levantaveis-f5-2026-12-16.md) — núcleo da obstrução após quociente pelas correções possíveis; CI pendente.
 
-- [Etapa 583-BU — levantamento simultâneo dos complementos sobre F5 — 16/12/2026](etapa-583bu-levantamento-simultaneo-complementos-f5-2026-12-16.md) — teste de obstrução para eliminar blocos não adjacentes; CI pendente.\n\n- [Etapa 583-BT — matrizes de ação nos complementos bifiltrados sobre F5 — 16/12/2026](etapa-583bt-matrizes-acao-complementos-f5-2026-12-16.md) — matrizes de x e y em 25 complementos, 69 blocos não nulos, suporte à bifiltração certificado; CI 49704579477 aprovada.
+
+
+- [Etapa 583-BT — matrizes de ação nos complementos bifiltrados sobre F5 — 16/12/2026](etapa-583bt-matrizes-acao-complementos-f5-2026-12-16.md) — matrizes de x e y em 25 complementos, 69 blocos não nulos, suporte à bifiltração certificado; CI 49704579477 aprovada.
 
 - [Etapa 583-BS — complementos explícitos e teste de levantamento sobre F5 — 16/12/2026](etapa-583bs-complementos-e-levantamento-f5-2026-12-16.md) — 25 complementos locais; 1.579 vetores selecionados e posto global 1.579, formando uma base vetorial explícita de Q; CI específica 49702073050 e testes gerais 49702072898 aprovados.
 
@@ -18,7 +20,9 @@
 
 - [Etapa 583-BK — auditoria de Fox no módulo não semissimples sobre F5 — 16/12/2026](etapa-583bk-auditoria-fox-modulo-f5-2026-12-16.md) — posto 296 em F5, dupla eliminação concordante, 612 mapas/1.836 palavras, 0 separados; radical não trivial não trouxe separação adicional. CI aprovada (run 49699469412), artefato 16955281589.
 
-- [Etapa 583-BK — auditoria de Fox no módulo não semissimples sobre F5 — 16/12/2026](etapa-583bk-auditoria-fox-modulo-f5-2026-12-16.md) — reavaliação dos 612 candidatos, com 43.200 translações e eliminação independente; resultados quantitativos aguardam CI.\n\n- [Etapa 583-BJ — módulo não semissimples em característica cinco — 16/12/2026](etapa-583bj-modulo-nao-semisimples-caracteristica-cinco-2026-12-16.md) — comutante local de dimensão 4 para a representação fiel de 25 pontos; módulo indecomponível e não simples; ação não trivial do radical de Jacobson demonstrada. Reauditoria Fox ainda pendente.
+- [Etapa 583-BK — auditoria de Fox no módulo não semissimples sobre F5 — 16/12/2026](etapa-583bk-auditoria-fox-modulo-f5-2026-12-16.md) — reavaliação dos 612 candidatos, com 43.200 translações e eliminação independente; resultados quantitativos aguardam CI.
+
+- [Etapa 583-BJ — módulo não semissimples em característica cinco — 16/12/2026](etapa-583bj-modulo-nao-semisimples-caracteristica-cinco-2026-12-16.md) — comutante local de dimensão 4 para a representação fiel de 25 pontos; módulo indecomponível e não simples; ação não trivial do radical de Jacobson demonstrada. Reauditoria Fox ainda pendente.
 
 - [Etapa 569 — levantamento assinado da simetria C3 à apresentação de Wirtinger](diario_de_pesquisa/etapa-569-levantamento-assinado-wirtinger-c3-2026-12-15.md) — 8 ciclos assinados testados; só o ciclo não assinado preserva os reladores; nenhuma das 3 correções de orientação de H1 se levanta por permutação assinada simples; CI aprovada (run 49631133658).
 - [Etapa 568 — compatibilidade entre orientação, código de Gauss e simetria C3](diario_de_pesquisa/etapa-568-compatibilidade-orientacao-c3-2026-12-15.md) — 16 escolhas de orientação testadas; exatamente 4 preservam a marcação orientada C3; matriz e código de Gauss concordam; CI aprovada (run 49630601150).
@@ -90,7 +94,8 @@
 - [Etapa 512 — o nó trivial — 15/12/2026](etapa-512-no-trivial-2026-12-15.md) — simplificação por RI e avaliação dos casos-base dos invariantes de Alexander e Jones; CI aprovada (run 49606427621).
 - [Etapa 511 — movimentos de Reidemeister — 15/12/2026](etapa-511-movimentos-reidemeister-2026-12-15.md) — esquemas dos tipos I, II e III e verificador de identidades no grupo livre; CI aprovada (run 49606188989).
 - [Etapa 510 — indeterminação das primitivas de Massey — 15/12/2026](etapa-510-indeterminacao-primitivas-massey-2026-12-15.md) — testa mudanças integrais nas primitivas e a indeterminação clássica do produto triplo; homologada por CI; independência em relação às primitivas verificada no modelo.
-- [Etapa 509 — invariância de Massey sob mudança da árvore geradora](etapa-509-invariancia-massey-mudanca-arvore-2026-12-15.md) — recálculo integral em gauge alternativo; vetor assinado preservado (1,0,-1); CI aprovada (run 49604652811).\n- [Etapa 508 — orientação ambiente da restrição de Massey](etapa-508-orientacao-ambiente-restricao-massey-2026-12-15.md) — comparação certificada com os ciclos orientados, avaliação assinada (1,0,-1) na base meridiana e CI aprovada (run 49604102135).
+- [Etapa 509 — invariância de Massey sob mudança da árvore geradora](etapa-509-invariancia-massey-mudanca-arvore-2026-12-15.md) — recálculo integral em gauge alternativo; vetor assinado preservado (1,0,-1); CI aprovada (run 49604652811).
+- [Etapa 508 — orientação ambiente da restrição de Massey](etapa-508-orientacao-ambiente-restricao-massey-2026-12-15.md) — comparação certificada com os ciclos orientados, avaliação assinada (1,0,-1) na base meridiana e CI aprovada (run 49604102135).
 - [Etapa 507 — representante explícito do produto triplo de Massey](etapa-507-representante-massey-triplo-avaliacao-fronteira-2026-12-15.md) — usa as primitivas integrais da Etapa 506 para construir o cociclo de Massey, verificado nas 576 células tetraédricas, e obter a restrição primitiva (0,1,1) na ordem de fronteira (m2,m1,m3); CI aprovada (run 49602915353).
 - [Etapa 506 — três cociclos meridianos e nove produtos cup de Alexander–Whitney](etapa-506-tres-cociclos-meridianos-produtos-cup-aw-2026-12-15.md) — nove produtos em nível de cochains no modelo semissimplicial global; nove primitivas integrais certificadas (run 49601872914).
 - [Etapa 505 — quadrado cup de Alexander–Whitney da cochain meridiana global](etapa-505-quadrado-cup-aw-cochain-meridiana-2026-12-15.md) — primeiro cálculo cochain-level sobre a cochain global da Etapa 280; quadrado cup nulo em nível de cochains e primitiva integral verificada (run 49600955598).
@@ -107,9 +112,12 @@
 - [Etapa 480 — vizinhança de reescritas locais de tranças](etapa-480-reescritas-locais-trancas-2026-12-15.md) — compara representantes shortlex com comutações distantes, relações de Yang–Baxter e inserções de pares inversos; CI em fila.
 # Diário de pesquisa
 
-- [Etapa 479 — comparação de grafias alternativas por elemento de trança](etapa-479-grafias-alternativas-por-elemento-2026-12-15.md) — 48.576 cortes avaliados; nenhuma grafia alternativa melhorou o perfil DP sobre shortlex na bola de comprimento quatro; CI aprovada (run 49548049206).\n
-- [Etapa 478 — perfis de representantes canônicos de conjugadores](etapa-478-perfis-conjugadores-canonicos-2026-12-15.md) — reduz as avaliações para 10.912 no caso de quatro fios e reproduz o mesmo ótimo; CI aprovada (run 49547633632).\n
-- [Etapa 477 — deduplicação exata pela ação fiel de Artin](etapa-477-artin-action-deduplicacao-2026-12-15.md) — identifica palavras equivalentes como elementos de trança; 69,84% das palavras testadas para quatro fios são duplicatas; CI aprovada (run 49547299788).\n- [Etapa 476 — conjugação até comprimento quatro e corte cíclico](etapa-476-conjugacao-comprimento-quatro-2026-12-16.md) — 36.700 apresentações/cortes avaliados para quatro fios; o conjugador identidade continua ótimo; CI aprovada (run 49546602900).
+- [Etapa 479 — comparação de grafias alternativas por elemento de trança](etapa-479-grafias-alternativas-por-elemento-2026-12-15.md) — 48.576 cortes avaliados; nenhuma grafia alternativa melhorou o perfil DP sobre shortlex na bola de comprimento quatro; CI aprovada (run 49548049206).
+
+- [Etapa 478 — perfis de representantes canônicos de conjugadores](etapa-478-perfis-conjugadores-canonicos-2026-12-15.md) — reduz as avaliações para 10.912 no caso de quatro fios e reproduz o mesmo ótimo; CI aprovada (run 49547633632).
+
+- [Etapa 477 — deduplicação exata pela ação fiel de Artin](etapa-477-artin-action-deduplicacao-2026-12-15.md) — identifica palavras equivalentes como elementos de trança; 69,84% das palavras testadas para quatro fios são duplicatas; CI aprovada (run 49547299788).
+- [Etapa 476 — conjugação até comprimento quatro e corte cíclico](etapa-476-conjugacao-comprimento-quatro-2026-12-16.md) — 36.700 apresentações/cortes avaliados para quatro fios; o conjugador identidade continua ótimo; CI aprovada (run 49546602900).
 - [Etapa 475 — conjugação até comprimento três e corte cíclico](diario_de_pesquisa/etapa-475-conjugacao-comprimento-tres-2026-12-16.md) — amplia a busca conjunta de conjugadores curtos e rotações da palavra.
 - [Etapa 474 — otimização conjunta por conjugação e corte cíclico](diario_de_pesquisa/etapa-474-otimizacao-conjugacao-corte-ciclico-2026-12-16.md) — busca conjunta em conjugadores curtos e rotações, com verificação exata do colchete.
 - [Etapa 473 — busca por conjugação curta de tranças](diario_de_pesquisa/etapa-473-busca-conjugacao-curta-2026-12-16.md) — testa conjugadores de comprimento até dois e compara os custos da DP com igualdade exata do colchete.

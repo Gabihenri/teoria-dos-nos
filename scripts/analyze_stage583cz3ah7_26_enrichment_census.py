@@ -80,6 +80,7 @@ def analyze(ah71,ab,ah716,ah717,ah720,ah724,ah725):
  cell_records={}
  for hi,h in enumerate(HOLONOMIES):
   positives=[];zero_count=undefined=0
+  nearest_cells=[]
   class_values={}
   class_zero=Counter();class_undefined=Counter();class_cells=Counter()
   word_values={w:[] for w in words}
@@ -99,11 +100,21 @@ def analyze(ah71,ab,ah716,ah717,ah720,ah724,ah725):
     if not math.isfinite(R) or R<=0:raise ValueError("invalid positive enrichment ratio")
     positives.append(R);word_values[word].append(R);component_values.append(R)
     class_values.setdefault(pid,[]).append(R);class_cells[pid]+=1
+    nearest_cells.append((abs(math.log2(R)),root,pid,label,word,R))
   total_cells=len(components)*len(words)
   summary=summarize(positives,zero_count,undefined,total_cells)
   summary["total_mass"]=totals[h]
   summary["word_marginal_zero_words"]=[words[i] for i,v in enumerate(word_totals[h]) if v==0]
   summary["components_with_zero_holonomy_mass"]=sum(v==0 for v in component_totals[h].values())
+  unique_class_word={}
+  for distance,root,pid,label,word,R in nearest_cells:
+   key=(pid,word)
+   old=unique_class_word.get(key)
+   if old is None or distance<old[0]:unique_class_word[key]=(distance,root,pid,label,word,R)
+  unique_sorted=sorted(unique_class_word.values())
+  summary["unique_class_word_cells"] = len(unique_sorted)
+  summary["unique_class_word_near_unity_counts"]={str(t):sum(item[0]<=t for item in unique_sorted) for t in THRESHOLDS}
+  summary["closest_unique_class_word_cells"]=[{"component_root":root,"profile_id":pid,"class_label":label,"word":word,"R":R,"absolute_log2_distance_bits":distance} for distance,root,pid,label,word,R in unique_sorted[:50]]
   summary["per_word"]={word:summarize(vals,word_zero[word],word_undefined[word],len(components)) for word,vals in word_values.items()}
   summary["per_exact_class"]={pid:summarize(class_values.get(pid,[]),class_zero[pid],class_undefined[pid],class_cells[pid]) for pid in sorted(set(class_values)|set(class_zero)|set(class_undefined))}
   results[h]=summary

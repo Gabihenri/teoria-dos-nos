@@ -34,6 +34,13 @@ def analyze(ah37,ah38,precision=80):
  results={}
  for h,v in ah38["results_by_holonomy"].items():
   if h not in ("{1,4}","{2,3}"):raise ValueError("unexpected holonomy")
+  source_added=ah37["results_by_holonomy"][h]["grouped_by_added_class"]
+  if set(source_added)!={x["profile_id"] for x in v["inserted_class_profiles"]}:
+   raise ValueError("AH.7.37/AH.7.38 inserted class mismatch")
+  for item in v["inserted_class_profiles"]:
+   src=source_added[item["profile_id"]]
+   if abs(mp.mpf(item["mean_abs_I6_bits"])-mp.mpf(src["mean_abs_I6_bits"]))>mp.mpf("1e-70"):
+    raise ValueError("AH.7.37/AH.7.38 mean effect reconciliation failed")
   rows=[]
   for item in v["inserted_class_profiles"]:
    f=item["features"];mult=int(f["multiplicity"]);c8=int(f["C8_total_per_component"])

@@ -48,9 +48,7 @@ def proportionality(x,y,precision=80):
   return {"scale":fmt(alpha),"relative_residual":fmt(residual),
    "ratio_min":fmt(min(ratios)) if ratios else None,"ratio_max":fmt(max(ratios)) if ratios else None}
 
-def decomp_vectors(data,kind):
- x=data[kind]
- rows=x["row_labels"];cols=x["column_labels"]
+def decomp_vectors(rows,cols,x):
  rm=x["row_marginals"];cm=x["column_marginals"];inter=x["interaction_matrix"];grand=mp.mpf(x["grand_mean"])
  cells=[];interaction=[]
  for i,r in enumerate(rows):
@@ -65,10 +63,8 @@ def analyze(ah37,ah40,precision=80):
   vectors={};labels=None;source_rows={}
   for h in HOLONOMIES:
    v=ah40["results_by_holonomy"][h]
-   rows,cols,signed,signed_inter=decomp_vectors(v["signed_I6_decomposition"],"")
-   # decomp_vectors expects a wrapper, so use the actual object directly below.
-   rows,cols,signed,signed_inter=decomp_vectors({"row_labels":v["row_labels"],"column_labels":v["column_labels"],**v["signed_I6_decomposition"]},"")
-   _,_,absolute,abs_inter=decomp_vectors({"row_labels":v["row_labels"],"column_labels":v["column_labels"],**v["absolute_I6_decomposition"]},"")
+   rows,cols,signed,signed_inter=decomp_vectors(v["row_labels"],v["column_labels"],v["signed_I6_decomposition"])
+   _,_,absolute,abs_inter=decomp_vectors(v["row_labels"],v["column_labels"],v["absolute_I6_decomposition"])
    if labels is None:labels=(rows,cols)
    elif labels!=(rows,cols):raise ValueError("holonomy grids differ")
    source={(x["removed_from_center"],x["added_class"]):x for x in ah37["results_by_holonomy"][h]["neighbor_rows_ranked_by_fixed_witness_abs"]}

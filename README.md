@@ -17,6 +17,7 @@ Este repositório documenta definições, resultados, demonstrações, experimen
 
 ## Mapa de navegação
 
+- [Propostas de nome para o estudo](diario_de_pesquisa/propostas-de-nome-do-estudo-2026-12-16.md) — opções para decisão do autor; repositório e chat não foram renomeados.
 - [Marco de síntese](diario_de_pesquisa/sintese-geral-estado-literatura-conjecturas-e-fechamento-2026-12-16.md) — estado da pesquisa, literatura, conjecturas e critério de parada.
 
 - [Índice-mestre](indice-mestre.md) — organização geral e percurso de estudo.

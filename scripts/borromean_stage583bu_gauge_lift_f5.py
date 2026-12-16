@@ -41,10 +41,11 @@ def main():
         den_basis={}; den_vectors=[]
         for c in F[i+1,j]+F[i,j+1]:
           if bt.insert_basis(den_basis,c): den_vectors.append(c)
+        den_rank=len(den_basis)
         selected=[]
         for c in F[i,j]:
           if bt.insert_basis(den_basis,c): selected.append(c)
-        assert len(selected)==dims[i,j]-len(den_basis)
+        assert len(selected)==dims[i,j]-den_rank
         blocks.append({'cell':(i,j),'den':den_vectors,'selected':selected})
     vectors=[]; bycell={}
     for block in blocks:

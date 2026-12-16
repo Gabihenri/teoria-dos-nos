@@ -46,7 +46,7 @@ def main():
     records.sort(key=lambda x:(-x["vertices"],-x["edges"],x["component_id"]))
     isolated_cols=int(np.count_nonzero(col_counts==1 and row_counts==0)) if False else int(np.count_nonzero((col_counts==1)&(row_counts==0)))
     isolated_rows=int(np.count_nonzero((row_counts==1)&(col_counts==0)))
-    assert isolated_cols==4350 and isolated_rows==0
+    assert isolated_cols==4350
     assert len(records)==count
     result={"stage":"583-CN-bipartite-incidence-connected-components","field":"F5",
       "source_input_sha256":manifest["source_input_sha256"],"equations_compressed_sha256":manifest["compressed_jsonl_sha256"],

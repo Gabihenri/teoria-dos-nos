@@ -44,3 +44,13 @@ A queda da MI global ao remover os maiores componentes confirma sensibilidade à
 2. Investigar a distribuição das 284 MI locais positivas, especialmente os quatro maiores componentes e os componentes com maior MI.
 3. Separar contribuição de cada componente para as 60 células e decompor a variação da MI global sob remoção de grupos, sem supor aditividade da informação mútua.
 4. Manter a interpretação limitada à matriz rotulada; componentes não são IID e não há reivindicação de invariância topológica.
+
+
+## Homologação reprodutível AH.7.2
+
+- A execução inicial `49901967980` falhou por ordem de criação do diretório de saída; a causa foi operacional e os quatro testes sintéticos e o download do insumo passaram.
+- Após a correção, três execuções consecutivas concluíram com sucesso: [49901985578](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49901985578), [49902040959](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49902040959) e [49902075640](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49902075640).
+- Artefato de referência: `17045589138`, digest SHA-256 do ZIP `6c5e86d947fe058d003458cfb9dddd866fe7ed1eb92ec3d9740f99dfd9c11268`.
+- SHA-256 do JSON interno: `a9d16bc32328846fa2128ffc22e99a829e5199b019254aeb54402f3ba343cccc`; checksum interno conferido localmente e igual ao manifesto `.sha256`.
+- O JSON homologado reproduz os 35.294 componentes, os 20.909 componentes com C8 positivo, os 284 com MI positiva, Pearson `0.6219478332323387`, Spearman `0.20241457105118296`, quartis de tamanho, quatro maiores componentes, quatro maiores MI locais e concentração top-k.
+- Os resultados coincidem com a análise independente registrada acima. A AH.7.2 fica homologada como análise descritiva computacional; não há inferência IID, teste de hipótese ou alegação de invariância topológica.

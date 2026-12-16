@@ -40,3 +40,5 @@ jobs:
           name: borromean-stage583cz3n-disjoint-join-sample
           path: artifacts/borromean_stage583cz3n_disjoint_join_sample.json
           if-no-files-found: error
+
+# trigger exact largest-component sample

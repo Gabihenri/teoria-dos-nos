@@ -1,4 +1,4 @@
-name: Verify Stage 583-CZ.3-AH.7.32 Pairwise Class Interactions
+name: Verify Stage 583-CZ.3-AH.7.32 Third-Order Class Interactions
 on:
   push:
     branches: [main]

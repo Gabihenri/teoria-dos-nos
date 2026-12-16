@@ -118,6 +118,47 @@ def in_span(basis,vector,p,D,reverse=False):
                 elif b[j]: v[j]=(v[j]-q*b[j])%p
     return not any(v)
 
+
+def dense_basis(rows,p,D):
+    # Independent matrix-oriented elimination: pivot rows are stored in
+    # increasing column order, with elimination below each pivot.
+    matrix=[[x%p for x in row] for row in rows]
+    pivot_cols=[]; pivot_row=0
+    for col in range(D):
+        chosen=next((i for i in range(pivot_row,len(matrix)) if matrix[i][col]),None)
+        if chosen is None: continue
+        matrix[pivot_row],matrix[chosen]=matrix[chosen],matrix[pivot_row]
+        scale=pow(matrix[pivot_row][col],-1,p)
+        matrix[pivot_row]=[(x*scale)%p for x in matrix[pivot_row]]
+        for i in range(pivot_row+1,len(matrix)):
+            q=matrix[i][col]
+            if q:
+                matrix[i]=[(matrix[i][j]-q*matrix[pivot_row][j])%p for j in range(D)]
+        pivot_cols.append(col); pivot_row+=1
+        if pivot_row==len(matrix): break
+    return {col:matrix[i] for i,col in enumerate(pivot_cols)}
+
+def dense_member(basis,vector,p,D):
+    v=[x%p for x in vector]
+    for col,row in basis.items():
+        q=v[col]
+        if q:
+            v=[(v[j]-q*row[j])%p for j in range(D)]
+    return not any(v)
+
+def check_fox_fundamental_identity(word,images,comp,inv,n):
+    deriv=fox_vector(word,images,comp,inv,n)
+    endpoint=eval_word(word,images,comp,inv)
+    lhs=[0]*n
+    for j,g in enumerate(images):
+        for h,value in enumerate(deriv[j*n:(j+1)*n]):
+            if value:
+                lhs[comp[h][g]]+=value
+                lhs[h]-=value
+    rhs=[0]*n
+    rhs[endpoint]+=1; rhs[0]-=1
+    assert lhs==rhs, (word,endpoint,lhs,rhs)
+
 def main():
     perms,index,comp,inv=build_group()
     n=len(perms); D=3*n
@@ -135,12 +176,24 @@ def main():
     assert len(generated)==120, len(generated)
 
     candidates=read_candidates()
+    # Verify every candidate relator image is in ker(rho), and check the
+    # fundamental Fox identity independently in the group algebra.
+    fox_identity_checks=0
+    for rel in RELATORS:
+        check_fox_fundamental_identity(rel,images,comp,inv,n)
+        fox_identity_checks+=1
+    for words in candidates.values():
+        for word in words:
+            assert eval_word(word,images,comp,inv)==0
+            check_fox_fundamental_identity(word,images,comp,inv,n)
+            fox_identity_checks+=1
     prime_results=[]; all_witnesses={}
     for p in PRIMES:
         rows=translated_rows(RELATORS,images,comp,inv,n)
         low=reduce_basis(rows,p,D,False)
         high=reduce_basis(rows,p,D,True)
-        assert len(low)==len(high), (p,len(low),len(high))
+        dense=dense_basis(rows,p,D)
+        assert len(low)==len(high)==len(dense), (p,len(low),len(high),len(dense))
         witnesses=[]; survivor_keys=[]
         for key,words in sorted(candidates.items()):
             failed=None
@@ -148,7 +201,8 @@ def main():
                 v=fox_vector(word,images,comp,inv,n)
                 a=in_span(low,v,p,D,False)
                 b=in_span(high,v,p,D,True)
-                assert a==b, (p,key,j)
+                d=dense_member(dense,v,p,D)
+                assert a==b==d, (p,key,j)
                 if not a:
                     failed={"pattern_index":key[0],"candidate_index_in_stage582":key[1],
                             "relator":f"R{j}","fox_vector":v}
@@ -182,7 +236,11 @@ def main():
                  "not_separated_by_tested_modules":len(survivors)},
       "survivors_by_sign_pattern":[{"pattern_index":k,"indices":[i for j,i in survivors if j==k]} for k in range(3)],
       "separation_witnesses_by_prime":all_witnesses,
-      "independent_elimination":{"forward_pivot_order_and_reverse_pivot_order_agree":True},
+      "independent_elimination":{"sparse_forward_and_reverse_pivot_orders_agree":True,
+                                 "independent_dense_row_elimination_agrees":True},
+      "fox_identity_validation":{"checks":fox_identity_checks,
+                                 "all_candidate_images_lie_in_kernel_of_quotient":True,
+                                 "fundamental_identity_verified_in_Fp_S5":True},
       "limitations":[
         "This tests one explicit surjective quotient G -> S5 and coefficients in the listed finite fields.",
         "A failed span test is a rigorous obstruction to membership in the full normal closure.",

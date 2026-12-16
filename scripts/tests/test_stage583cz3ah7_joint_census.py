@@ -48,6 +48,20 @@ class JointCensusTests(unittest.TestCase):
             result["leave_one_component_out_global_mutual_information_bits"]
         )
 
+    def test_component_roots_must_be_valid_and_unique(self):
+        matrix = [["0", "0"] for _ in range(30)]
+        valid = [{"component_root": 10, "matrix": matrix}]
+        self.assertEqual(len(ah7.validate_component_items(valid)), 1)
+        with self.assertRaises(ValueError):
+            ah7.validate_component_items([
+                {"component_root": 10, "matrix": matrix},
+                {"component_root": 10, "matrix": matrix},
+            ])
+        with self.assertRaises(ValueError):
+            ah7.validate_component_items([
+                {"component_root": 2420832, "matrix": matrix}
+            ])
+
     def test_component_matrices_must_sum_to_global(self):
         component = [[0, 0] for _ in range(30)]
         global_matrix = [[0, 0] for _ in range(30)]

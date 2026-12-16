@@ -109,8 +109,14 @@ int main(int argc,char**argv){
   for(size_t i=0;i<cq;++i){sort(rs.begin()+po[i],rs.begin()+po[i+1],rowcmp);sort(cs.begin()+po[i],cs.begin()+po[i+1],colcmp);}
   for(uint32_t i=0;i<cols.size();++i)local[cols[i]]=i;
   u64 joins=0,decomp=0,cb=0,cr=0,ccol=0,cboth=0,cl14=0,cl23=0,profile_component_joins=0;
+  vector<u64> profile_pi_targets;
+  if(profile_real){const u64 target_count=min(profile_limit,cq);profile_pi_targets.reserve(target_count);
+    for(u64 k=0;k<target_count;++k){const u64 idx=target_count==1?0:
+      static_cast<u64>((static_cast<__uint128_t>(k)*(cq-1))/(target_count-1));
+      profile_pi_targets.push_back(idx);}
+  }
   ah6cache::ComponentCache profile_cache(64u*1024u*1024u);
-  for(size_t ci=0;ci<cols.size()&&(!profile_real||profile_component_joins<profile_limit);++ci){uint32_t c1=cols[ci];for(u64 pi=co[ci];pi<co[ci+1]&&(!profile_real||profile_component_joins<profile_limit);++pi){uint32_t r1=er[pi];for(auto [c2,e12v]:rn[r1]){if(profile_real&&profile_component_joins>=profile_limit)break;if(c2<=c1||local[c2]<0)continue;uint8_t edge12=e12v>>1,edge12p=e12v&1;uint32_t cj=local[c2];for(auto [r2,e21v]:cn[c1]){if(profile_real&&profile_component_joins>=profile_limit)break;if(r2==r1)continue;uint8_t edge21=e21v>>1,edge21p=e21v&1;auto it=lower_bound(er.begin()+co[cj],er.begin()+co[cj+1],r2);if(it==er.begin()+co[cj+1]||*it!=r2)continue;u64 qi=it-er.begin();++joins;
+  for(size_t ci=0;ci<cols.size()&&(!profile_real||profile_component_joins<profile_limit);++ci){uint32_t c1=cols[ci];for(u64 pi=co[ci];pi<co[ci+1]&&(!profile_real||profile_component_joins<profile_limit);++pi){if(profile_real&&!binary_search(profile_pi_targets.begin(),profile_pi_targets.end(),pi))continue;bool profile_pi_sampled=false;uint32_t r1=er[pi];for(auto [c2,e12v]:rn[r1]){if(profile_real&&(profile_component_joins>=profile_limit||profile_pi_sampled))break;if(c2<=c1||local[c2]<0)continue;uint8_t edge12=e12v>>1,edge12p=e12v&1;uint32_t cj=local[c2];for(auto [r2,e21v]:cn[c1]){if(profile_real&&(profile_component_joins>=profile_limit||profile_pi_sampled))break;if(r2==r1)continue;uint8_t edge21=e21v>>1,edge21p=e21v&1;auto it=lower_bound(er.begin()+co[cj],er.begin()+co[cj+1],r2);if(it==er.begin()+co[cj+1]||*it!=r2)continue;u64 qi=it-er.begin();++joins;
     if(profile_real){
       const u64 na=po[pi+1]-po[pi],nb=po[qi+1]-po[qi];
       const auto r0=chrono::steady_clock::now();
@@ -127,7 +133,7 @@ int main(int argc,char**argv){
       profile_min_a=min(profile_min_a,na);profile_max_a=max(profile_max_a,na);
       profile_min_b=min(profile_min_b,nb);profile_max_b=max(profile_max_b,nb);
       profile_sum_a+=na;profile_sum_b+=nb;
-      ++profile_component_joins;++profile_joins;
+      ++profile_component_joins;++profile_joins;profile_pi_sampled=true;
       continue;
     }
     u64 ha[5]={},hb[5]={},hr[5]={},hc[5]={},he[5]={};u64 pa[8]={},pb[8]={},prh[8]={},pch[8]={},peh[8]={};

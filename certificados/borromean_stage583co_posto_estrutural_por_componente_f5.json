@@ -1,0 +1,64 @@
+{
+  "stage": "583-CO-componentwise-structural-rank-allocation",
+  "status": "passed",
+  "field": "F5",
+  "workflow_run_id": 49714931497,
+  "artifact_id": 16960119003,
+  "source_input_sha256": "819e2bd7e174b803576aa201c905b01dbcd073ad8f4f02fcdd7354744ebfb533",
+  "equations_compressed_sha256": "ee23e3e54046911524a7f18a9c228cbf11f96c408e3dd92d1d7cf178245f4215",
+  "component_count": 647441,
+  "nontrivial_component_count": 40709,
+  "isolated_row_components": 602382,
+  "isolated_column_components": 4350,
+  "structural_rank_global": 751818,
+  "component_structural_rank_sum": 751818,
+  "structural_nullity_global": 39858,
+  "nontrivial_component_structural_nullity": 35508,
+  "structural_nullity_histogram_by_nontrivial_block": {
+    "0": 20685,
+    "1": 19800,
+    "13": 105,
+    "87": 45,
+    "117": 35,
+    "299": 3,
+    "4211": 1
+  },
+  "positive_structural_nullity_blocks": 19989,
+  "zero_structural_nullity_blocks": 20685,
+  "largest_structural_nullity_blocks": [
+    {
+      "component_id": 82664,
+      "vertices": 109231,
+      "rows": 59950,
+      "columns": 49281,
+      "structural_rank": 45070,
+      "structural_nullity": 4211
+    },
+    {
+      "component_id": 139251,
+      "vertices": 102743,
+      "rows": 60873,
+      "columns": 41870,
+      "structural_rank": 41571,
+      "structural_nullity": 299
+    },
+    {
+      "component_id": 204307,
+      "vertices": 76763,
+      "rows": 44548,
+      "columns": 32215,
+      "structural_rank": 31916,
+      "structural_nullity": 299
+    },
+    {
+      "component_id": 269363,
+      "vertices": 50783,
+      "rows": 28223,
+      "columns": 22560,
+      "structural_rank": 22261,
+      "structural_nullity": 299
+    }
+  ],
+  "interpretation": "The global maximum matching decomposes exactly across incidence components: the sum of component structural ranks is 751,818. The 39,858 structural nullity splits into 4,350 isolated columns and 35,508 across nontrivial blocks. Among 40,709 nontrivial blocks, 20,685 have zero structural nullity and 19,989 have positive structural nullity; one giant block accounts for 4,211 of the nontrivial structural nullity.",
+  "scope_limit": "Only structural rank is allocated. Component-wise exact F5 ranks remain uncomputed, so the 56,514 algebraic rank deficit has not been distributed."
+}

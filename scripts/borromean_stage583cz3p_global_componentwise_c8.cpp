@@ -23,7 +23,7 @@ int main(int argc,char**argv){
  if(row!=R||edges!=E)return 6;
  vector<vector<uint32_t>>comp_cols(N);for(uint32_t c=0;c<C;++c)if(!cn[c].empty())comp_cols[d.f(R+c)].push_back(c);
  vector<uint16_t>cnt(R,0);vector<uint32_t>touched;touched.reserve(200000);vector<int32_t>pair_index(R,-1),local(C,-1);
- u64 sum_paths=0,sum_pairs=0,sum_joins=0,sum_decomp=0,comp_n=0,oracle_n=0,oracle_compared=0;
+ u64 sum_paths=0,sum_pairs=0,sum_joins=0,sum_decomp=0,comp_n=0,oracle_n=0,oracle_compared=0,base_sum=0,sr_sum=0,sc_sum=0,sb_sum=0;
  u64 max_paths=0,max_pairs=0,max_joins=0;vector<Top>top_join,top_paths;
  auto t0=chrono::steady_clock::now();
  for(uint32_t root=0;root<N;++root){const auto&cols=comp_cols[root];if(cols.empty())continue;
@@ -43,18 +43,18 @@ int main(int argc,char**argv){
   vector<u64>rs=packed,cs=packed;auto rowcmp=[](u64 a,u64 b){return rr(a)!=rr(b)?rr(a)<rr(b):cc(a)<cc(b);};auto colcmp=[](u64 a,u64 b){return cc(a)!=cc(b)?cc(a)<cc(b):rr(a)<rr(b);};
   for(size_t i=0;i<er.size();++i){sort(rs.begin()+po[i],rs.begin()+po[i+1],rowcmp);sort(cs.begin()+po[i],cs.begin()+po[i+1],colcmp);}
   for(uint32_t i=0;i<cols.size();++i)local[cols[i]]=i;
-  u64 joins=0,decomp=0,base_sum=0,sr_sum=0,sc_sum=0,sb_sum=0;
+  u64 joins=0,decomp=0,comp_base_sum=0,comp_sr_sum=0,comp_sc_sum=0,comp_sb_sum=0;
   for(size_t ci=0;ci<cols.size();++ci){uint32_t c1=cols[ci];for(u64 pi=co[ci];pi<co[ci+1];++pi){uint32_t r1=er[pi];for(uint32_t c2:rn[r1]){if(c2<=c1||local[c2]<0)continue;uint32_t cj=local[c2];for(uint32_t r2:cn[c1]){if(r2==r1)continue;auto it=lower_bound(er.begin()+co[cj],er.begin()+co[cj+1],r2);if(it==er.begin()+co[cj+1]||*it!=r2)continue;u64 qi=it-er.begin();++joins;
     u64 al=po[pi],ah=po[pi+1],bl=po[qi],bh=po[qi+1];u64 na=filtered(rs,al,ah,r2,c2),nb=filtered(rs,bl,bh,r1,c1),base=na*nb;
     u64 sr=share_rows(rs,al,ah,r2,c2,rs,bl,bh,r1,c1),sc=share_cols(cs,al,ah,r2,c2,cs,bl,bh,r1,c1),sb=share_both(rs,al,ah,r2,c2,rs,bl,bh,r1,c1);
     if(sr+sc<sb||base<sr+sc-sb)return 14;u64 valid=base-sr-sc+sb;
     if(oracle_n<10000){u64 direct=oracle(packed,al,ah,r2,c2,packed,bl,bh,r1,c1);if(direct!=valid)return 15;++oracle_n;++oracle_compared;}
-    decomp+=valid;base_sum+=base;sr_sum+=sr;sc_sum+=sc;sb_sum+=sb;
+    decomp+=valid;comp_base_sum+=base;comp_sr_sum+=sr;comp_sc_sum+=sc;comp_sb_sum+=sb;
   }}}}
   for(uint32_t c:cols)local[c]=-1;
   if(decomp%4)return 16;
   ++comp_n;sum_paths+=cp;sum_pairs+=cq;sum_joins+=joins;sum_decomp+=decomp;
-  max_paths=max(max_paths,cp);max_pairs=max(max_pairs,cq);max_joins=max(max_joins,joins);
+  max_paths=max(max_paths,cp);max_pairs=max(max_pairs,cq);max_joins=max(max_joins,joins);base_sum+=comp_base_sum;sr_sum+=comp_sr_sum;sc_sum+=comp_sc_sum;sb_sum+=comp_sb_sum;
   keep(top_join,{joins,cp,cq,decomp/4,root},true);keep(top_paths,{cp,cp,cq,decomp/4,root},false);
  }
  if(sum_paths!=EXP_PATHS||sum_pairs!=EXP_PAIRS||sum_joins!=EXP_JOINS||comp_n!=35294||sum_decomp%4)return 17;

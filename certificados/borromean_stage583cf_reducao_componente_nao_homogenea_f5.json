@@ -1,0 +1,39 @@
+{
+  "stage": "583-CF-inhomogeneous-component-reduction",
+  "field": "F5",
+  "component_min_row_id": 82664,
+  "component_rows": 59950,
+  "component_columns": 49281,
+  "component_nonzeros": 240468,
+  "method": "Sparse exact Gaussian elimination with dynamic minimum-column-degree pivoting; two opposite deterministic tie-break orders.",
+  "ascending_tie_break": {
+    "pivots": 42079,
+    "dependent_zero_rows": 17871,
+    "contradictions": [],
+    "free_columns": 7202,
+    "remaining_rows_after_reduction": 0,
+    "remaining_active_columns": 0,
+    "peak_active_nonzeros": 240468,
+    "row_eliminations": 176115,
+    "scalar_updates": 467404,
+    "pivot_sequence_sha256": "a5deeb0474fc821abbb834050993e547b911825328570a3fa26788bbe8794803"
+  },
+  "descending_tie_break": {
+    "pivots": 42079,
+    "dependent_zero_rows": 17871,
+    "contradictions": [],
+    "free_columns": 7202,
+    "remaining_rows_after_reduction": 0,
+    "remaining_active_columns": 0,
+    "peak_active_nonzeros": 240468,
+    "row_eliminations": 205829,
+    "scalar_updates": 528524,
+    "pivot_sequence_sha256": "9f2bfd21d525201e4de0c32dca16187e38ea064f0a83dfe6a7ea1f2ddb50448d"
+  },
+  "rank_of_inhomogeneous_component": 42079,
+  "nullity_of_inhomogeneous_component": 7202,
+  "dependent_rows": 17871,
+  "consistency": "consistent: no zero-coefficient row with nonzero RHS in either reduction",
+  "global_implication": "All other connected components are homogeneous; therefore the full exported linear system is consistent. Full global rank and nullity remain uncomputed.",
+  "scope_limit": "Exact consistency and rank of the unique inhomogeneous component only; no full-system rank, full nullity, or nonlinear conjugacy conclusion."
+}

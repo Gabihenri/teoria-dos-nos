@@ -35,3 +35,40 @@ Certificado de bijeção entre perfil estrutural e classe de isomorfismo exato, 
 ## Limites
 
 A conclusão é exclusivamente sobre isomorfismo dos grafos bipartidos de incidência que preserva os lados e os rótulos de aresta em F5. Não implica equivalência de matrizes por mudanças gerais de base, conjugação não linear, equivalência geométrica ou invariância topológica do enlace de Borromeu.
+
+
+## Implementação e homologação
+
+**CI final:** [49910985832 — sucesso](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49910985832).  
+**Artefato:** `17051836325`, `borromean-stage583cz3ah7-16-profile-isomorphism-bijection`.  
+**SHA-256 ZIP:** `fd1c98a7859f434fe4799364c5b3396a38a33ed2651c447823805bdb15140d9e`.  
+**SHA-256 JSON:** `b219e7d95db048f49ccf0e33838918126999a160c6de1b6b3435182238850206`, conferido com o manifesto interno.
+
+Quatro testes sintéticos passaram. A CI baixou 583-AB e AH.7.15, leu o certificado versionado 583-CU, validou as identidades dos artefatos e conferiu a bijeção completa.
+
+## Resultado do crosswalk
+
+- 40.709 componentes cobertos por ambas as partições.
+- 26 perfis estruturais 583-AB.
+- 26 classes exatas 583-CU.
+- **22/22 perfis repetidos** correspondem univocamente às 22 coortes VF2 de 583-CU, pelo triplo (linhas, colunas, multiplicidade).
+- **4/4 perfis singleton** correspondem às quatro classes singleton separadas por fingerprints 1-WL distintos.
+- Nenhum perfil ou classe ficou sem correspondência.
+
+A tabela de crosswalk no artefato fornece, para cada uma das 22 classes repetidas, o identificador da coorte 583-CU, o perfil AH.7.15, dimensões e multiplicidade. As quatro classes singleton são listadas separadamente, com a raiz operacional correspondente.
+
+## Prova da bijeção
+
+A assinatura 583-AB contém dimensões dos dois lados, número de arestas, histogramas completos de graus e histograma de rótulos F5. Todos esses dados são invariantes sob isomorfismo de grafos bipartidos que preserva os lados e os rótulos.
+
+Logo, cada classe exata de isomorfismo 583-CU está contida em uma classe de assinatura 583-AB. As duas partições cobrem os mesmos 40.709 componentes e têm 26 blocos não vazios. A aplicação das 26 classes exatas aos 26 perfis é sobrejetiva entre conjuntos finitos de mesma cardinalidade; portanto, é bijetiva. A correspondência explícita dos 22 blocos repetidos e a contagem dos quatro singletons fornecem a auditoria operacional adicional.
+
+## Reinterpretação da AH.7.15
+
+Os perfis estruturais usados na AH.7.15 não são apenas agrupamentos por invariantes coincidentes: pela bijeção certificada, cada um corresponde exatamente a uma classe de isomorfismo dos grafos bipartidos de incidência rotulados em F5.
+
+Assim, os resultados AH.7.15 podem ser lidos diretamente como recorrência por classes exatas de isomorfismo:
+- H={1,4}: coortes repetidas contribuem 27/49 aparições top-10 (55,1%); classes singleton concentram as 15/15 posições top-1.
+- H={2,3}: coortes repetidas contribuem 37/65 aparições top-10 (56,9%); classes singleton concentram 13/15 posições top-1.
+
+Isso é mais forte do que uma coincidência de perfis, mas continua restrito à isomorfia de grafos bipartidos rotulados. Não se conclui equivalência de matrizes sob mudanças gerais de base, conjugação não linear, equivalência geométrica ou invariante topológico do enlace.

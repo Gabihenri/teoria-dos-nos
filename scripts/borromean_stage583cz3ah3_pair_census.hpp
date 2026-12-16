@@ -25,6 +25,11 @@ inline void checked_sub(u64& a,u64 b) {
     if(b>a) throw std::underflow_error("AH.3 inclusion-exclusion underflow");
     a-=b;
 }
+inline u64 checked_product(u64 a,u64 b) {
+    const u128 v=static_cast<u128>(a)*b;
+    if(v>UINT64_MAX) throw std::overflow_error("AH.3 product overflow");
+    return static_cast<u64>(v);
+}
 using Hist=std::array<u64,STATES>;
 inline std::map<std::uint32_t,Hist> group_by(const std::vector<PathRecord>& v,
                                              bool by_row,
@@ -52,7 +57,7 @@ inline PairStates admissible_pair_states(const std::vector<PathRecord>& a,
         checked_add(hb[state(y)],1);
     for(int i=0;i<STATES;++i) if(ha[i])
         for(int j=0;j<STATES;++j) if(hb[j])
-            total[i][j]=static_cast<u64>(static_cast<u128>(ha[i])*hb[j]);
+            total[i][j]=checked_product(ha[i],hb[j]);
 
     auto accumulate_shared=[&](bool by_row, PairStates& dst) {
         auto ga=group_by(a,by_row,forbidden_a_row,forbidden_a_col);
@@ -61,7 +66,7 @@ inline PairStates admissible_pair_states(const std::vector<PathRecord>& a,
             auto it=gb.find(key); if(it==gb.end()) continue;
             for(int i=0;i<STATES;++i) if(x[i])
                 for(int j=0;j<STATES;++j) if(it->second[j])
-                    checked_add(dst[i][j],static_cast<u64>(static_cast<u128>(x[i])*it->second[j]));
+                    checked_add(dst[i][j],checked_product(x[i],it->second[j]));
         }
     };
     accumulate_shared(true,shared_row);
@@ -76,7 +81,7 @@ inline PairStates admissible_pair_states(const std::vector<PathRecord>& a,
         auto it=gb.find(key); if(it==gb.end()) continue;
         for(int i=0;i<STATES;++i) if(x[i])
             for(int j=0;j<STATES;++j) if(it->second[j])
-                checked_add(shared_both[i][j],static_cast<u64>(static_cast<u128>(x[i])*it->second[j]));
+                checked_add(shared_both[i][j],checked_product(x[i],it->second[j]));
     }
 
     // Compute the union cardinality first, avoiding a negative intermediate

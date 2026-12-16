@@ -11,7 +11,7 @@ A AH calculará, para cada ciclo C8 contado na matriz CC rotulada, o par
 \[
 (w,h)\in \mathcal W_{D_8}\times\bigl\{\{1,4\},\{2,3\}\bigr\},
 \]
-onde \(\mathcal W_{D_8}\) é o conjunto de classes canônicas de palavras binárias de comprimento oito sob rotações e reversão. O resultado esperado é uma tabela conjunta com 16 linhas e duas classes de holonomia, sem pressupor independência.
+onde \(\mathcal W_{D_8}\) é o conjunto de classes canônicas de palavras binárias de comprimento oito sob rotações e reversão. O resultado esperado é uma tabela conjunta com 30 classes binárias possíveis sob D8 (incluindo classes de frequência zero) e duas classes de holonomia; a AG observou 16 classes ocupadas, sem pressupor independência.
 
 ## 2. Informação que precisa ser preservada
 

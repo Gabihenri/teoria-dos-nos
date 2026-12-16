@@ -65,7 +65,9 @@ A próxima etapa deve explorar redução esparsa exata sobre \\(\\mathbb F_5\\),
 ## 5. Reprodutibilidade
 
 - Verificador: `scripts/borromean_stage583cd_auditar_artefatos_f5.py`.
-- Certificado: `certificados/borromean_stage583cd_auditoria_entrada_f5.json`.
+- Certificado de integridade: `certificados/borromean_stage583cd_auditoria_entrada_f5.json`.
+- Perfil de esparsidade: `scripts/borromean_stage583cd_perfil_esparso_f5.py` e `certificados/borromean_stage583cd_perfil_esparso_f5.json`.
+- Decomposição em componentes: Etapa 583-CE.
 - CI 583-CB: `49709988807`.
 - CI 583-CC: `49709895701`.
 

@@ -190,40 +190,43 @@ inline PairStates packed_pair_state_census_sorted(
             total[i][j]=checked_product(ha[i],hb[j]);
 
     auto subtract_group_intersection=[&](
-            const std::vector<std::uint64_t>& v,
+            const std::vector<std::uint64_t>& va,
             std::size_t al,std::size_t ah,std::uint32_t afr,std::uint32_t afc,
+            const std::vector<std::uint64_t>& vb,
             std::size_t bl,std::size_t bh,std::uint32_t bfr,std::uint32_t bfc,
             bool by_col,PairStates& dst) {
         auto key_of=[&](std::uint64_t z) {
             const auto x=from_ag_packed(z); return by_col?x.col:x.row;
         };
-        auto advance=[&](std::size_t& i,std::size_t hi,std::uint32_t fr,
-                         std::uint32_t fc,std::uint32_t& key,Hist& hist) {
+        auto advance=[&](const std::vector<std::uint64_t>& v,std::size_t& pos,
+                         std::size_t hi,std::uint32_t fr,std::uint32_t fc,
+                         std::uint32_t& key,Hist& hist) {
             hist.fill(0);
-            while(i<hi) {
-                const auto x=from_ag_packed(v[i]);
+            while(pos<hi) {
+                const auto x=from_ag_packed(v[pos]);
                 if(x.row!=fr && x.col!=fc) break;
-                ++i;
+                ++pos;
             }
-            if(i==hi) return false;
-            key=key_of(v[i]);
-            while(i<hi && key_of(v[i])==key) {
-                const auto x=from_ag_packed(v[i++]);
+            if(pos==hi) return false;
+            key=key_of(v[pos]);
+            while(pos<hi && key_of(v[pos])==key) {
+                const auto x=from_ag_packed(v[pos++]);
                 if(x.row!=fr && x.col!=fc) checked_add(hist[state(x)],1);
             }
             return true;
         };
         std::size_t i=al,j=bl; std::uint32_t ki=0,kj=0; Hist x{},y{};
-        bool xi=advance(i,ah,afr,afc,ki,x), yj=advance(j,bh,bfr,bfc,kj,y);
+        bool xi=advance(va,i,ah,afr,afc,ki,x);
+        bool yj=advance(vb,j,bh,bfr,bfc,kj,y);
         while(xi && yj) {
-            if(ki<kj) xi=advance(i,ah,afr,afc,ki,x);
-            else if(kj<ki) yj=advance(j,bh,bfr,bfc,kj,y);
+            if(ki<kj) xi=advance(va,i,ah,afr,afc,ki,x);
+            else if(kj<ki) yj=advance(vb,j,bh,bfr,bfc,kj,y);
             else {
                 for(int u=0;u<STATES;++u) if(x[u])
                     for(int w=0;w<STATES;++w) if(y[w])
                         checked_add(dst[u][w],checked_product(x[u],y[w]));
-                xi=advance(i,ah,afr,afc,ki,x);
-                yj=advance(j,bh,bfr,bfc,kj,y);
+                xi=advance(va,i,ah,afr,afc,ki,x);
+                yj=advance(vb,j,bh,bfr,bfc,kj,y);
             }
         }
     };
@@ -244,18 +247,18 @@ inline PairStates packed_pair_state_census_sorted(
         else {
             Hist gx{},gy{};
             const auto rr=x.row,cc=x.col;
-            while(i<a_end) {const auto z=from_ag_packed(row_sorted[i]);
-                if(z.row!=rr||z.col!=cc) break;
-                if(z.row!=a_forbidden_row&&z.col!=a_forbidden_col) {
+            while(i<a_end) {
+                const auto z=from_ag_packed(row_sorted[i]);
+                if(z.row!=rr || z.col!=cc) break;
+                if(z.row!=a_forbidden_row && z.col!=a_forbidden_col)
                     checked_add(gx[state(z)],1);
-                }
                 ++i;
             }
-            while(j<b_end) {const auto z=from_ag_packed(row_sorted[j]);
-                if(z.row!=rr||z.col!=cc) break;
-                if(z.row!=b_forbidden_row&&z.col!=b_forbidden_col) {
+            while(j<b_end) {
+                const auto z=from_ag_packed(row_sorted[j]);
+                if(z.row!=rr || z.col!=cc) break;
+                if(z.row!=b_forbidden_row && z.col!=b_forbidden_col)
                     checked_add(gy[state(z)],1);
-                }
                 ++j;
             }
             for(int u=0;u<STATES;++u) if(gx[u])

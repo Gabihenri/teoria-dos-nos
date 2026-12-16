@@ -164,3 +164,5 @@ int main(int argc,char**argv){
 // Re-run after correcting JSON escaping in the certificate serializer.
 
 // Trigger CI for Etapa 583-CZ.3-AA component provenance certificate.
+
+// Independent reproduction trigger: provenance certificate root partition and pair multiplicities.

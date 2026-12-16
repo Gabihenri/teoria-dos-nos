@@ -12,8 +12,8 @@ class AH742Tests(unittest.TestCase):
   ratios=[(E,Fraction(2,1) if len(E)==6 else Fraction(1,1)) for E in m.subsets(q)]
   self.assertEqual(m.alternating_product(ratios),Fraction(2,1))
  def test_fifth_order_term_cancels(self):
-  q=("a","b","c","d","e","f")
-  ratios=[(E,Fraction(3,2) if len(E)==5 else Fraction(1,1)) for E in m.subsets(q)]
+  q=("a","b","c","d","e","f");lower=set(q[:5])
+  ratios=[(E,Fraction(3,2) if lower.issubset(E) else Fraction(1,1)) for E in m.subsets(q)]
   self.assertEqual(m.alternating_product(ratios),Fraction(1,1))
  def test_fraction_certificate_unit_is_one_over_one(self):
   c=m.fraction_certificate(Fraction(1,1),80)

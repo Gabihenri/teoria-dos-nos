@@ -1,0 +1,45 @@
+{
+  "stage": "583-CZ.3-N-largest-component-disjoint-join-sample",
+  "status": "passed",
+  "date": "2026-12-16",
+  "repository": "Gabihenri/teoria-dos-nos",
+  "branch": "main",
+  "ci": {
+    "run_id": 49738127183,
+    "job_id": 153220065974,
+    "conclusion": "success",
+    "head_sha": "1dc9395d900c0f769582b263d62b3cbe48fc88aa"
+  },
+  "input": {
+    "run_id": 49709895701,
+    "artifact_id": 16957779751,
+    "gzip_sha256": "ee23e3e54046911524a7f18a9c228cbf11f96c408e3dd92d1d7cf178245f4215"
+  },
+  "artifact": {
+    "id": 16971052141,
+    "name": "borromean-stage583cz3n-disjoint-join-sample",
+    "zip_sha256": "016e8d71dc97a8ac57fd7656898580aaa109b1c99bca09a1b5161adec3b0bab0",
+    "json_sha256": "02915143b82f90576b16281643cdeca667f9efdab041386a124cf262fe4ca56f"
+  },
+  "target_component": {
+    "simple_length3_paths": 26626772,
+    "distinct_endpoint_pairs": 6689209,
+    "candidate_endpoint_pair_joins": 151431985
+  },
+  "sample": {
+    "method": "reservoir sampling",
+    "size": 100000,
+    "seed": 5830313,
+    "endpoint_filtered_path_pair_products": 56051178,
+    "shared_internal_row_pairs": 4004967,
+    "shared_internal_column_pairs": 3430653,
+    "shared_both_pairs": 221861,
+    "valid_disjoint_path_pairs": 48837419,
+    "direct_oracle_valid_pairs": 48837419,
+    "path_pair_comparisons": 56051178,
+    "maximum_raw_path_pair_product": 125315,
+    "peak_rss_KiB": 546032
+  },
+  "identity": "valid = filtered_path_product - shared_internal_row - shared_internal_column + shared_both",
+  "scope": "Exact randomized reservoir audit on one largest component only. No full-component valid pair total and no global C8 count."
+}

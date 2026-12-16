@@ -1097,3 +1097,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 - Obstrução: rotação e reversão diédricas de um ciclo preservam o caráter quadrático (na reversão, h→h⁻¹ e χ(h⁻¹)=χ(h)); portanto não dão involução sinal-reversora. Procurar operações entre decomposições distintas.
 
 - CI AC concluída e certificado inspecionado: run 49768698463, artifact 16983948438, SHA-256 219e8a71957b06802b22c3d0866ed6b36674a3db9ecd0dc25d3d00bb4d734b04. 25/25 assinaturas com par C8 único; 35.294 componentes reconciliados. Homologação computacional, não prova universal.
+
+- Contraexemplo: em um C8 bipartido isolado com sete rótulos 1 e um rótulo 2 em F5*, o único ciclo tem holonomia 2, logo C8_{1,4}=0 e C8_{2,3}=1. A dominância não vale para grafos rotulados arbitrários; requer hipóteses específicas da matriz.

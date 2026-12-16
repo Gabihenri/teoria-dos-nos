@@ -112,8 +112,10 @@ def main():
             # N_{t,u}: row t receives -G_{U,S}[u,:].
             for ti,t_global in enumerate(tinds):
               for uj,u_global in enumerate(uinds):
-                row=block[uj]
-                vec={ti*nc+cj:(-row.get(s_global,0))%P for cj,s_global in enumerate(sinds) if row.get(s_global,0)%P}
+                vec={}
+                for cj,s_global in enumerate(sinds):
+                  value=block[cj].get(u_global,0)%P
+                  if value: vec[ti*nc+cj]=(-value)%P
                 if vec: insert(basis,vec); variable_count+=1
         residual=reduce(basis,rhs)
         solvable=not residual

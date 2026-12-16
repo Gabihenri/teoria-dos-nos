@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Stage 583-CC: export exact sparse coupled gauge equations over F5."""
+# Source input is restored and hash-checked by verify-stage583cc.yml.
 from __future__ import annotations
 import gzip, hashlib, json, sys
 from pathlib import Path

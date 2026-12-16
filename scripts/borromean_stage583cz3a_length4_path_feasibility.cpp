@@ -33,9 +33,7 @@ int main(int argc,char**argv){
   }++rows;
  }
  if(rows!=R||edges!=2984225)return 6;
- auto left=vector<vector<uint32_t>>(adj.begin(),adj.begin()+R);
- auto right=vector<vector<uint32_t>>(adj.begin()+R,adj.end());
- auto a=measure(left),b=measure(right);
+ auto a=measure(adj,0,R),b=measure(adj,R,C);
  if(a.directed_simple_length4!=2386965691ULL||b.directed_simple_length4!=2386965691ULL||a.max_degree!=56||b.max_degree!=40)return 7;
  cout<<"{\"stage\":\"583-CZ.3-A-length4-path-feasibility\",\"status\":\"passed\",\"rows\":"<<rows<<",\"columns\":"<<C<<",\"edges\":"<<edges<<",\"row_side_directed_simple_length4_paths\":"<<a.directed_simple_length4<<",\"column_side_directed_simple_length4_paths\":"<<b.directed_simple_length4<<",\"undirected_simple_length4_paths_per_side\":"<<a.directed_simple_length4/2<<",\"row_side_max_degree\":"<<a.max_degree<<",\"column_side_max_degree\":"<<b.max_degree<<",\"row_side_max_paths_at_one_center\":"<<a.max_center_paths<<",\"column_side_max_paths_at_one_center\":"<<b.max_center_paths<<",\"two_sides_agree\":true,\"eight_cycle_count\":null,\"interpretation\":\"Counts simple length-four paths only, not cycles.\",\"scope_limit\":\"No simple 8-cycle total is asserted.\"}\n";
  cerr<<"row paths="<<a.directed_simple_length4<<" col paths="<<b.directed_simple_length4<<" max degrees="<<a.max_degree<<","<<b.max_degree<<"\n";

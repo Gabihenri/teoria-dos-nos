@@ -132,10 +132,14 @@ int main(int argc,char**argv){
  <<",\"maximum_component_paths\":"<<max_paths<<",\"maximum_component_endpoint_pairs\":"<<max_pairs<<",\"maximum_component_candidate_joins\":"<<max_joins;
  cout<<",\"top_components_by_C8\":[";
  for(size_t i=0;i<top_hol.size();++i){const auto&t=top_hol[i];if(i)cout<<",";cout<<"{\"component_root\":"<<t.root<<",\"C8_total\":"<<t.c8<<",\"class_{1,4}\":"<<t.c14<<",\"class_{2,3}\":"<<t.c23<<",\"paths\":"<<t.paths<<",\"endpoint_pairs\":"<<t.pairs<<",\"candidate_joins\":"<<t.joins<<"}";}
- cout<<"],\\"joint_class_distribution\\":{\\"distinct_pairs\\":"<<joint.size()<<",\\"class_1_4_dominant_components\\":"<<dominant14<<",\\"class_2_3_dominant_components\\":"<<dominant23<<",\\"ties\\":"<<tied<<",\\"sum_product\\":\\""<<u128str(sumxy)<<"\\",\\"covariance\\":"<<(double)cov<<",\\"pearson_correlation\\":"<<(double)corr<<",\\"pairs\\":[";
- {bool first=true;for(const auto&kv:joint){if(!first)cout<<",";first=false;cout<<"{\\"class_1_4\\":"<<kv.first.first<<",\\"class_2_3\\":"<<kv.first.second<<",\\"component_count\\":"<<kv.second<<"}";}}
- cout<<"]},\\"difference_distribution\\":[";
- {bool first=true;for(const auto&kv:difference_hist){if(!first)cout<<",";first=false;cout<<"{\\"difference_1_4_minus_2_3\\":"<<kv.first<<",\\"component_count\\":"<<kv.second<<"}";}}
+ cout<<"],\"joint_class_distribution\":{\"distinct_pairs\":"<<joint.size()<<",\"class_1_4_dominant_components\":"<<dominant14<<",\"class_2_3_dominant_components\":"<<dominant23<<",\"ties\":"<<tied<<",\"sum_product\":\""<<u128str(sumxy)<<"\",\"covariance\":"<<(double)cov<<",\"pearson_correlation\":"<<(double)corr<<",\"pairs\":[";
+
+ {bool first=true;for(const auto&kv:joint){if(!first)cout<<",";first=false;cout<<"{\"class_1_4\":"<<kv.first.first<<",\"class_2_3\":"<<kv.first.second<<",\"component_count\":"<<kv.second<<"}";}}
+
+ cout<<"]},\"difference_distribution\":[";
+
+ {bool first=true;for(const auto&kv:difference_hist){if(!first)cout<<",";first=false;cout<<"{\"difference_1_4_minus_2_3\":"<<kv.first<<",\"component_count\":"<<kv.second<<"}";}}
+
   cout<<"],\"distribution_summary\":{\"components\":"<<ncomp<<",\"zero_C8_components\":"<<zero_components<<",\"top1_share_bp\":"<<bp(top1)<<",\"top4_share_bp\":"<<bp(top4)<<",\"top10_share_bp\":"<<bp(top10)<<",\"top1pct_share_bp\":"<<bp(top1p)<<",\"top5pct_share_bp\":"<<bp(top5p)<<",\"top10pct_share_bp\":"<<bp(top10p)<<",\"descending_q50\":"<<q50<<",\"descending_q90\":"<<q90<<",\"descending_q95\":"<<q95<<",\"descending_q99\":"<<q99<<"},\"full_distribution\":{\"distinct_C8_values\":"<<histogram.size()<<",\"histogram\":[";
  {bool first=true;for(const auto&kv:histogram){if(!first)cout<<",";first=false;cout<<"{\"C8_per_component\":"<<kv.first<<",\"component_count\":"<<kv.second<<"}";}}
  cout<<"],\"herfindahl_index_scaled_1e8\":"<<hhi_1e8<<",\"herfindahl_numerator\":\""<<u128str(sumsq)<<"\",\"herfindahl_denominator\":\""<<u128str((__uint128_t)total_c8*total_c8)<<"\",\"gini_numerator\":\""<<u128str(gnum)<<"\",\"gini_denominator\":\""<<u128str(gden)<<"\"},\"elapsed_ms\":"<<ms; cout<<",\"class_distributions\":{\"class_1_4\":{\"total\":"<<total14<<",\"distinct_values\":"<<hist14.size()<<",\"histogram\":[";

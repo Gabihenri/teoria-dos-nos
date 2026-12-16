@@ -1,7 +1,7 @@
 # Etapa 583-CZ.3-AB — censo independente de invariantes dos componentes
 
 **Data:** 16/12/2026  
-**Estado:** CI aprovada e certificado auditado independentemente.  
+**Estado:** homologada após duas execuções CI independentes aprovadas e comparação integral dos certificados.  
 **Escopo:** grafo bipartido de incidência rotulado pelos coeficientes em \(\mathbb F_5\), reconstruído do sistema esparso auditado 583-CC.
 
 ## Objetivo
@@ -24,7 +24,9 @@ A execução valida o número de linhas de entrada, o total de coeficientes não
 - Job: **153313951981**, conclusão `success`.
 - Commit verificado: `41dc4aacbe46140b0058336a4c8349f6534fc21a`.
 - Artefato: `16981704053`, `borromean-stage583czab-component-invariants`.
-- SHA-256 do ZIP informado pelo GitHub: `70445d47a3f909c015da1c3443b0f217ecce103adca24a4701bebaa63ff9256b`.
+- Segunda CI: **49766753628**, job **153315028058**, conclusão `success`, commit `d5eacab5363cb978a5e5c569f1e6a64697983814`.
+- Segundo artefato: `16982313324`; SHA-256 do ZIP informado pelo GitHub: `404b3f4c3b0895b96918249ed711ef1e267c5a28cfa8d0eed31e498bc8d3b858`.
+- SHA-256 do JSON extraído em ambas as execuções: `52a3325da87e0431f07e3372aa9674aa12b0012f007a7774d4cccd61d24cbeb1`. Os dois JSONs foram comparados integralmente e são idênticos byte a byte.
 - Componentes não triviais reconstruídos: **40.709**.
 - Arestas totais: **2.984.225**.
 - Soma das arestas por componente: **2.984.225**.

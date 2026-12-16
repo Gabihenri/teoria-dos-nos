@@ -75,14 +75,20 @@ def analyze(ah71,ah78,ah718,ah719):
                 mult=int(c["multiplicity"])
                 if mult!=int(old["multiplicity"]):raise ValueError("class multiplicity mismatch")
                 for i,v in enumerate(vec):word_from_classes[i]+=v
-                ranked=sorted([{"class_index":i,"canonical_word":D8_CLASSES[i],
-                    "class_total_KL_bits":v,"class_share":(v/total if total>0 else None),
-                    "per_component_KL_bits":v/mult} for i,v in enumerate(vec) if v>0],
-                    key=lambda x:(-x["class_total_KL_bits"],x["class_index"]))
+                positive=sorted([{"class_index":i,"canonical_word":D8_CLASSES[i],
+                    "signed_class_D8_term_bits":v,"per_component_signed_term_bits":v/mult}
+                    for i,v in enumerate(vec) if v>0],
+                    key=lambda x:(-x["signed_class_D8_term_bits"],x["class_index"]))
+                negative=sorted([{"class_index":i,"canonical_word":D8_CLASSES[i],
+                    "signed_class_D8_term_bits":v,"per_component_signed_term_bits":v/mult}
+                    for i,v in enumerate(vec) if v<0],
+                    key=lambda x:(x["signed_class_D8_term_bits"],x["class_index"]))
                 class_records.append({"profile_id":profile,"exact_class_label":c["exact_class_label"],
                     "class_type":c["class_type"],"multiplicity":mult,
                     "class_total_KL_bits":total,"per_component_KL_bits":float(c["per_component_KL_bits"]),
-                    "dominant_D8":ranked[0] if ranked else None,"top_D8_words":ranked[:5],
+                    "positive_D8_term_sum_bits":sum(positive_item["signed_class_D8_term_bits"] for positive_item in positive),
+                    "negative_D8_term_sum_bits":sum(negative_item["signed_class_D8_term_bits"] for negative_item in negative),
+                    "largest_positive_D8_terms":positive[:5],"largest_negative_D8_terms":negative[:5],
                     "contribution_by_D8_bits":vec})
                 wk=weighted_class_word.setdefault(profile,{"profile_id":profile,
                     "exact_class_label":c["exact_class_label"],"class_type":c["class_type"],
@@ -113,11 +119,14 @@ def analyze(ah71,ah78,ah718,ah719):
         for c in weighted_classes:
             vec=c["weighted_contribution_by_D8_bits"]
             close(sum(vec),c["weighted_class_total_KL_bits"],f"weighted class vector {group}/{c['profile_id']}")
-            c["top_D8_words"]=sorted([{"class_index":i,"canonical_word":D8_CLASSES[i],
-                "weighted_class_total_KL_bits":v,
-                "share_of_class_contribution":v/c["weighted_class_total_KL_bits"] if c["weighted_class_total_KL_bits"] else None,
-                "weighted_per_component_KL_bits":v/c["multiplicity"]}
-                for i,v in enumerate(vec) if v>0],key=lambda x:(-x["weighted_class_total_KL_bits"],x["class_index"]))[:5]
+            c["positive_D8_terms"]=sorted([{"class_index":i,"canonical_word":D8_CLASSES[i],
+                "weighted_signed_term_bits":v,"weighted_per_component_signed_term_bits":v/c["multiplicity"]}
+                for i,v in enumerate(vec) if v>0],key=lambda x:(-x["weighted_signed_term_bits"],x["class_index"]))[:5]
+            c["negative_D8_terms"]=sorted([{"class_index":i,"canonical_word":D8_CLASSES[i],
+                "weighted_signed_term_bits":v,"weighted_per_component_signed_term_bits":v/c["multiplicity"]}
+                for i,v in enumerate(vec) if v<0],key=lambda x:(x["weighted_signed_term_bits"],x["class_index"]))[:5]
+            c["positive_D8_term_sum_bits"]=sum(v for v in vec if v>0)
+            c["negative_D8_term_sum_bits"]=sum(v for v in vec if v<0)
         close(sum(c["weighted_class_total_KL_bits"] for c in weighted_classes),weighted_total,f"weighted classes total {group}")
         # Independent census control: global raw D8 x holonomy totals equal AH.7.1.
         if group=="global":

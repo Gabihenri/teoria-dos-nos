@@ -54,3 +54,14 @@ O censo integral com reconciliação (`49790097614`) continua na etapa de enumer
 ## Auditoria de cobertura dos joins — correção documental no código
 
 Na inspeção integral do laço de enumeração, confirmei que a acumulação AH.6 ocorre em todos os joins reais; não existe limitador de 1.000 joins. O comentário herdado de AH.5 dizia incorretamente “first 1,000 real AG joins”. Corrigi-o para explicitar a cobertura integral no commit `6222c20b2a0c8a7441496b2a92b202a60fbda80e`. Trata-se de correção de comentário, sem alteração da lógica executável. Como o workflow integral é disparado por mudanças nesse fonte, esta revisão pode iniciar nova execução completa; ela não deve ser confundida com os runs anteriores.
+
+## Reconsulta de CI e auditoria estrutural — 16/12/2026
+
+- O workflow de compilação disparado pela correção documental, 49790889677, concluiu com sucesso na revisão 6222c20b2a0c8a7441496b2a92b202a60fbda80e.
+- O workflow integral correspondente, 49790889684, continua em andamento; na consulta estava reconstruindo a proveniência. Não há artefato.
+- As execuções integrais anteriores 49789936134 e 49790097614 continuam sem estado terminal e sem artefatos; a execução AH.6 agregada em main, 49788331941, também segue sem estado terminal. Os timestamps de atualização permanecem antigos; isso é evidência de ausência de progresso observável, não prova suficiente de travamento ou falha. Os endpoints de logs retornaram 404 BlobNotFound, portanto não foi possível inspecionar progresso interno.
+- Reauditei o trecho final do C++: as 60 células globais são verificadas quanto à divisibilidade por quatro; o total bruto precisa ser 629743355272; as marginais D8 e holonomia são reconciliadas com os respectivos totais AG; a soma por componente é comparada célula a célula com a matriz global normalizada (código 39). O JSON preserva matrizes por componente e matriz global em contagens de ciclos.
+- A execução AH.6 component-resolved ainda precisa produzir o artefato para que essas verificações internas sejam observadas em execução real e para que o AH.7 calcule MI, entropias e leave-one-component-out. Nenhuma inferência estatística IID é prevista.
+- Os testes AH.7 de validação de identidade e a compilação C++ permanecem aprovados (49790598495, 49790584349, 49790598602); a compilação mais recente também passou (49790889677).
+
+**Decisão:** manter a branch experimental isolada. Não promover para main enquanto não houver execução integral concluída, artefato íntegro e reconciliação empírica completa.

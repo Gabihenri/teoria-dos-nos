@@ -54,6 +54,41 @@ inline u64 checked_product(u64 a,u64 b) {
     return static_cast<u64>(v);
 }
 using Hist=std::array<u64,STATES>;
+
+// Build the joint (signature, pattern) histogram directly from one AG slice.
+// The slice is [begin,end) in the component's packed path array. It deliberately
+// filters both forbidden internal endpoints before aggregation.
+inline Hist packed_joint_histogram(const std::vector<std::uint64_t>& packed,
+                                   std::size_t begin,std::size_t end,
+                                   std::uint32_t forbidden_row,
+                                   std::uint32_t forbidden_col) {
+    if(begin>end || end>packed.size())
+        throw std::out_of_range("invalid AG packed slice");
+    Hist out{};
+    for(std::size_t i=begin;i<end;++i) {
+        const auto x=from_ag_packed(packed[i]);
+        if(x.row==forbidden_row || x.col==forbidden_col) continue;
+        checked_add(out[state(x)],1);
+    }
+    return out;
+}
+inline PairStates packed_pair_state_census(
+        const std::vector<std::uint64_t>& packed,
+        std::size_t a_begin,std::size_t a_end,
+        std::uint32_t a_forbidden_row,std::uint32_t a_forbidden_col,
+        std::size_t b_begin,std::size_t b_end,
+        std::uint32_t b_forbidden_row,std::uint32_t b_forbidden_col) {
+    if(a_begin>a_end || b_begin>b_end ||
+       a_end>packed.size() || b_end>packed.size())
+        throw std::out_of_range("invalid AG packed pair slices");
+    std::vector<PathRecord> a,b;
+    a.reserve(a_end-a_begin); b.reserve(b_end-b_begin);
+    for(std::size_t i=a_begin;i<a_end;++i) a.push_back(from_ag_packed(packed[i]));
+    for(std::size_t i=b_begin;i<b_end;++i) b.push_back(from_ag_packed(packed[i]));
+    return admissible_pair_states(a,b,a_forbidden_row,a_forbidden_col,
+                                   b_forbidden_row,b_forbidden_col);
+}
+
 inline std::map<std::uint32_t,Hist> group_by(const std::vector<PathRecord>& v,
                                              bool by_row,
                                              std::uint32_t forbidden_row,

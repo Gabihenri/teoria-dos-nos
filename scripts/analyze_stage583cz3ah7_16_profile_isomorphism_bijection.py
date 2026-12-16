@@ -27,6 +27,32 @@ def signature(item):
 def signature_hash(sig):
     return hashlib.sha256(json.dumps(sig,sort_keys=True,separators=(",",":")).encode()).hexdigest()
 
+def map_profiles_to_cohorts(grouped,cohorts):
+    cu_by_key={}
+    for row in cohorts:
+        if not isinstance(row,list) or len(row)!=5:raise ValueError("invalid CU cohort summary row")
+        cohort,rows,cols,count,witnesses=map(int,row);key=(rows,cols,count)
+        if key in cu_by_key:raise ValueError("ambiguous repeated cohort key in CU certificate")
+        if witnesses!=count-1:raise ValueError("unexpected number of positive VF2 witnesses in cohort")
+        cu_by_key[key]={"cohort":cohort,"rows":rows,"columns":cols,"components":count,"positive_witnesses":witnesses}
+    repeated_map=[];matched_keys=set();singleton_profiles=[]
+    for digest,p in grouped.items():
+        sig=p["signature"];key=(sig["rows"],sig["columns"],p["multiplicity"])
+        if p["multiplicity"]>1:
+            if key not in cu_by_key:raise ValueError(f"583-AB repeated profile not matched to CU cohort: {key}")
+            if key in matched_keys:raise ValueError("two AB profiles map to same CU cohort")
+            matched_keys.add(key)
+            repeated_map.append({"profile_id":p["profile_id"],"signature_sha256":digest,
+              "cohort":cu_by_key[key]["cohort"],"rows":key[0],"columns":key[1],"multiplicity":key[2],
+              "positive_vf2_witnesses":cu_by_key[key]["positive_witnesses"]})
+        else:
+            if len(p["roots"])!=1:raise ValueError("singleton profile must contain exactly one root")
+            singleton_profiles.append({"profile_id":p["profile_id"],"signature_sha256":digest,
+              "component_root":p["roots"][0],"rows":sig["rows"],"columns":sig["columns"],"edges":sig["edges"]})
+    if len(repeated_map)!=len(cohorts) or len(matched_keys)!=len(cohorts):
+        raise ValueError("AB repeated profiles do not biject with CU repeated cohorts")
+    return repeated_map,singleton_profiles
+
 def certify_partition(ab,cu,ah715):
     if ab.get("status")!="passed" or ab.get("components")!=40709 or ab.get("edge_total")!=2984225:
         raise ValueError("583-AB census invalid")
@@ -69,30 +95,8 @@ def certify_partition(ab,cu,ah715):
 
     cohorts=cu.get("cohort_summary",[])
     if len(cohorts)!=22:raise ValueError("583-CU repeated cohort summary count mismatch")
-    cu_by_key={}
-    for row in cohorts:
-        if not isinstance(row,list) or len(row)!=5:raise ValueError("invalid CU cohort summary row")
-        cohort,rows,cols,count,witnesses=map(int,row)
-        key=(rows,cols,count)
-        if key in cu_by_key:raise ValueError("ambiguous repeated cohort key in CU certificate")
-        if witnesses!=count-1:raise ValueError("unexpected number of positive VF2 witnesses in cohort")
-        cu_by_key[key]={"cohort":cohort,"rows":rows,"columns":cols,"components":count,"positive_witnesses":witnesses}
-    repeated_map=[];matched_keys=set()
-    singleton_profiles=[]
-    for digest in ordered:
-        p=grouped[digest];sig=p["signature"];key=(sig["rows"],sig["columns"],p["multiplicity"])
-        if p["multiplicity"]>1:
-            if key not in cu_by_key:raise ValueError(f"583-AB repeated profile not matched to CU cohort: {key}")
-            if key in matched_keys:raise ValueError("two AB profiles map to same CU cohort")
-            matched_keys.add(key)
-            repeated_map.append({"profile_id":p["profile_id"],"signature_sha256":digest,
-              "cohort":cu_by_key[key]["cohort"],"rows":key[0],"columns":key[1],"multiplicity":key[2],
-              "positive_vf2_witnesses":cu_by_key[key]["positive_witnesses"]})
-        else:
-            if len(p["roots"])!=1:raise ValueError("singleton profile must contain exactly one root")
-            singleton_profiles.append({"profile_id":p["profile_id"],"signature_sha256":digest,
-              "component_root":p["roots"][0],"rows":sig["rows"],"columns":sig["columns"],"edges":sig["edges"]})
-    if len(repeated_map)!=22 or len(matched_keys)!=22 or len(singleton_profiles)!=4:
+    repeated_map,singleton_profiles=map_profiles_to_cohorts(grouped,cohorts)
+    if len(repeated_map)!=22 or len(singleton_profiles)!=4:
         raise ValueError("AB-to-CU class bijection incomplete")
     if len(ah715.get("groups",{}))!=3:raise ValueError("AH.7.15 result missing groups")
     expected_profiles=set(ordered)

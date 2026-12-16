@@ -52,3 +52,8 @@ Não somar diretamente contribuições condicionais de holonomias sem essa ponde
 - Testes sintéticos: uma classe sustentada por uma única palavra; duas classes compartilhando uma palavra; holonomia sem massa; ponderação por massas diferentes; termos célula-a-célula negativos cuja soma por classe continua KL não negativa.
 - Os grupos são subconjuntos aninhados, não amostras independentes.
 - Resultado é decomposição algébrica descritiva do censo finito. Não implica IID, significância, causalidade ou invariância topológica.
+
+
+## Correção matemática incorporada à implementação
+
+O termo agregado (K_{jwh}) para uma classe exata (j) e uma palavra D8 (w) pode ser negativo: é a soma, sobre componentes da classe, de contribuições célula-a-célula assinadas. A não negatividade KL vale para (K_{jh}=\sum_w K_{jwh}), não para cada parcela (K_{jwh}). Portanto, o relatório conserva os sinais e apresenta separadamente soma positiva, soma negativa e total líquido por classe. Não apresenta (K_{jwh}/K_{jh}) como participação percentual, pois a razão pode exceder 100% ou ser negativa devido ao cancelamento. Já a agregação sobre classes para cada palavra D8, (K_{wh}=\sum_jK_{jwh}), é a contribuição KL por linha e deve ser não negativa.

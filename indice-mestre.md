@@ -1,4 +1,4 @@
-- [Etapa 583-BV — subespaços levantáveis independentes da base local sobre F5](diario_de_pesquisa/etapa-583bv-subespacos-levantaveis-f5-2026-12-16.md) — posto da obstrução induzida em cada célula; mistura linear arbitrária na origem e alvo congelado; CI pendente.
+- [Etapa 583-BV — subespaços levantáveis independentes da base local sobre F5](diario_de_pesquisa/etapa-583bv-subespacos-levantaveis-f5-2026-12-16.md) — posto total de obstrução 53; subespaços levantáveis somam dimensão 1.526/1.579; CI 49705751068 aprovada.
 
 
 

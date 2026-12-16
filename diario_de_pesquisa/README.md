@@ -1,4 +1,4 @@
-- [Etapa 583-BV — subespaços levantáveis independentes da base local sobre F5 — 16/12/2026](etapa-583bv-subespacos-levantaveis-f5-2026-12-16.md) — núcleo da obstrução após quociente pelas correções possíveis; CI pendente.
+- [Etapa 583-BV — subespaços levantáveis independentes da base local sobre F5 — 16/12/2026](etapa-583bv-subespacos-levantaveis-f5-2026-12-16.md) — posto de obstrução 53; subespaços levantáveis de dimensão total 1.526; CI 49705751068 aprovada.
 
 
 

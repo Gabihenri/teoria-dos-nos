@@ -40,3 +40,5 @@ jobs:
           name: borromean-stage583czt-component-local-f5-path-signatures
           path: artifacts/borromean_stage583czt_component_local_f5_path_signatures.json
           if-no-files-found: error
+
+# trigger full-input F5 path-signature materialization

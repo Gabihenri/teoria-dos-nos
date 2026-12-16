@@ -1,0 +1,45 @@
+name: Verify Stage 583-CZ.3-AH.7.4 D8 mutual-information decomposition
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/analyze_stage583cz3ah7_4_d8_mi_decomposition.py"
+      - "scripts/tests/test_stage583cz3ah7_4_d8_mi_decomposition.py"
+      - ".github/workflows/verify-stage583cz3ah7-4.yml"
+  workflow_dispatch:
+
+permissions:
+  actions: read
+  contents: read
+
+jobs:
+  analyze-ah7-4:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run synthetic controls
+        run: python -m unittest discover -s scripts/tests -p "test_stage583cz3ah7_4_d8_mi_decomposition.py" -v
+      - name: Download validated AH.7.1 census
+        uses: actions/download-artifact@v4
+        with:
+          name: borromean-stage583cz3ah7-1-component-joint-census
+          run-id: 49803451685
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          repository: Gabihenri/teoria-dos-nos
+          path: inputs
+      - name: Decompose MI by D8 class
+        run: |
+          mkdir -p artifacts
+          python scripts/analyze_stage583cz3ah7_4_d8_mi_decomposition.py inputs/borromean_stage583cz3ah7_1_component_joint_census.json --output artifacts/borromean_stage583cz3ah7_4_d8_mi_decomposition.json
+          python -m json.tool artifacts/borromean_stage583cz3ah7_4_d8_mi_decomposition.json > /dev/null
+          sha256sum artifacts/borromean_stage583cz3ah7_4_d8_mi_decomposition.json > artifacts/borromean_stage583cz3ah7_4_d8_mi_decomposition.sha256
+      - name: Upload reproducible AH.7.4 analysis
+        uses: actions/upload-artifact@v4
+        with:
+          name: borromean-stage583cz3ah7-4-d8-mi-decomposition
+          path: artifacts/borromean_stage583cz3ah7_4_d8_mi_decomposition.*
+          if-no-files-found: error

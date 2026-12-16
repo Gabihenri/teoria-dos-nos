@@ -143,3 +143,11 @@ Na execução anterior, antes do fast path, o kernel geral consumiu 1.158.028 ns
 ## 10. Teste explícito da fronteira de despacho
 
 Foi acrescentado teste para os produtos exatos 256 (16×16, ramo direto) e 272 (17×16, ramo geral), ambos comparados célula a célula ao kernel geral e ao kernel cacheado. CI run `49797109635` concluiu com sucesso: teste diferencial, compilação do enumerador, compilação do benchmark e execução do benchmark.
+
+## 11. Amostragem estratificada por tamanho de componente
+
+A seleção anterior dos 64 maiores componentes podia super-representar a cauda superior. O modo de perfil agora ordena todos os componentes não vazios por número de colunas e seleciona 64 posições igualmente espaçadas nessa ordem, cobrindo a distribuição de tamanhos em vez de tomar apenas os maiores. Em cada componente selecionado, continuam sendo examinados até oito primeiros joins encontrados; portanto, a amostra é estratificada por tamanho de componente, mas ainda não é aleatória por join.
+
+- CI de testes, compilação e benchmark: run `49797264981`, sucesso.
+- Benchmark repetido no mesmo perfil sintético de slices pequenos: kernel geral 285,800 ms; direto 18,8275 ms; aceleração 15,1799×. A variação em relação à primeira execução (21,118×) confirma que o valor exato depende do ambiente; ambas sustentam a vantagem do caminho direto no workload sintético pequeno.
+- Perfil estratificado em dados reais: run `49797264975`, ainda em reconstrução de proveniência na última consulta. Aguardando artefato antes de registrar qualquer conclusão sobre distribuição real.

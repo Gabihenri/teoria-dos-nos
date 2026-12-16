@@ -1,3 +1,4 @@
+- [Etapa 583-CZ.3-A — viabilidade de ciclos de comprimento oito](etapa-583cz3a-viabilidade-ciclos-comprimento-oito-2026-12-16.md) — diagnóstico em CI; enumeração ingênua de caminhos de comprimento quatro envolve 4.773.931.382 caminhos orientados por lado.
 - [Etapa 583-CZ.2 — censo de ciclos simples de comprimento seis](etapa-583cz2-censo-ciclos-comprimento-seis-f5-2026-12-16.md) — homologada; CI 49729652416 aprovada; 1.221.937.183 hexágonos, dupla enumeração e histograma por componente auditados.
 - [Etapa 583-CZ.1 — censo inicial de ciclos de comprimento quatro](etapa-583cz1-censo-ciclos-comprimento-quatro-f5-2026-12-16.md) — homologada; CI 49729203220 aprovada; 13.564.794 quadrados, dupla contagem independente concordante.
 - [Etapa 583-CY — dimensão do espaço de ciclos](etapa-583cy-dimensao-espaco-ciclos-f5-2026-12-16.md) — homologada; CI 49728602280 aprovada; E−V+C=1.210.834.

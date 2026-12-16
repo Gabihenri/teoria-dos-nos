@@ -9,8 +9,10 @@ class ChainRuleTests(unittest.TestCase):
         # supports. Each component has local MI zero; pooled W-H MI is positive.
         c1={"component_root":1,"C8_total":2,"cells":[[0,"8"]]}
         c2={"component_root":2,"C8_total":2,"cells":[[3,"8"]]}
+        # A third component has two D8 rows deterministically paired to H.
+        c3={"component_root":3,"C8_total":2,"cells":[[0,"4"],[3,"4"]]}
         gm=[[0,0] for _ in range(30)]
-        for c in (c1,c2):
+        for c in (c1,c2,c3):
             for idx,v in c["cells"]: gm[idx//2][idx%2]+=int(v)
         return {"components_with_paths":2,"joint_by_component_decompositions":[c1,c2],
                 "joint_global_30x2_decompositions":gm}

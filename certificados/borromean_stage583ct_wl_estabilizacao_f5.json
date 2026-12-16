@@ -1,0 +1,259 @@
+{
+  "stage": "583-CT",
+  "title": "Refinamento 1-WL rotulado por coeficientes até estabilização",
+  "run_id": 49719529098,
+  "artifact_id": 16963746119,
+  "artifact_sha256": "3f3fb94b82969c31d00c67046ec759e2bd159911dc16567a7f724effb4710ba5",
+  "source_input_sha256": "819e2bd7e174b803576aa201c905b01dbcd073ad8f4f02fcdd7354744ebfb533",
+  "equations_compressed_sha256": "ee23e3e54046911524a7f18a9c228cbf11f96c408e3dd92d1d7cf178245f4215",
+  "field": "F5",
+  "scalar_rows": 1629156,
+  "global_columns": 791676,
+  "coefficient_nonzeros": 2984225,
+  "component_count": 647441,
+  "nontrivial_component_count": 40709,
+  "max_rounds": 32,
+  "rounds_completed": 16,
+  "stabilized": true,
+  "final_color_classes": 288351,
+  "final_old_classes_split": 0,
+  "final_vertices_in_split_old_classes": 0,
+  "elapsed_seconds": 198.819,
+  "refinement_history": [
+    {
+      "round": 1,
+      "color_classes": 19959,
+      "old_classes_split": 85,
+      "vertices_in_split_old_classes": 1814053
+    },
+    {
+      "round": 2,
+      "color_classes": 87693,
+      "old_classes_split": 9659,
+      "vertices_in_split_old_classes": 1750447
+    },
+    {
+      "round": 3,
+      "color_classes": 166853,
+      "old_classes_split": 26912,
+      "vertices_in_split_old_classes": 1410277
+    },
+    {
+      "round": 4,
+      "color_classes": 204916,
+      "old_classes_split": 19747,
+      "vertices_in_split_old_classes": 941885
+    },
+    {
+      "round": 5,
+      "color_classes": 231613,
+      "old_classes_split": 15685,
+      "vertices_in_split_old_classes": 689911
+    },
+    {
+      "round": 6,
+      "color_classes": 247824,
+      "old_classes_split": 9827,
+      "vertices_in_split_old_classes": 446220
+    },
+    {
+      "round": 7,
+      "color_classes": 259573,
+      "old_classes_split": 8660,
+      "vertices_in_split_old_classes": 278224
+    },
+    {
+      "round": 8,
+      "color_classes": 270845,
+      "old_classes_split": 8928,
+      "vertices_in_split_old_classes": 188559
+    },
+    {
+      "round": 9,
+      "color_classes": 278679,
+      "old_classes_split": 6467,
+      "vertices_in_split_old_classes": 102129
+    },
+    {
+      "round": 10,
+      "color_classes": 284446,
+      "old_classes_split": 4764,
+      "vertices_in_split_old_classes": 73497
+    },
+    {
+      "round": 11,
+      "color_classes": 287010,
+      "old_classes_split": 2187,
+      "vertices_in_split_old_classes": 30407
+    },
+    {
+      "round": 12,
+      "color_classes": 288013,
+      "old_classes_split": 838,
+      "vertices_in_split_old_classes": 12264
+    },
+    {
+      "round": 13,
+      "color_classes": 288277,
+      "old_classes_split": 231,
+      "vertices_in_split_old_classes": 3499
+    },
+    {
+      "round": 14,
+      "color_classes": 288332,
+      "old_classes_split": 46,
+      "vertices_in_split_old_classes": 840
+    },
+    {
+      "round": 15,
+      "color_classes": 288351,
+      "old_classes_split": 19,
+      "vertices_in_split_old_classes": 509
+    },
+    {
+      "round": 16,
+      "color_classes": 288351,
+      "old_classes_split": 0,
+      "vertices_in_split_old_classes": 0
+    }
+  ],
+  "distinct_component_fingerprints": 26,
+  "repeated_fingerprint_classes": 22,
+  "components_in_repeated_fingerprint_classes": 40705,
+  "repeated_fingerprint_groups": [
+    {
+      "component_count": 5415,
+      "row_vertices": 1,
+      "column_vertices": 2,
+      "fingerprint_color_classes": 3
+    },
+    {
+      "component_count": 5415,
+      "row_vertices": 2,
+      "column_vertices": 3,
+      "fingerprint_color_classes": 5
+    },
+    {
+      "component_count": 5235,
+      "row_vertices": 3,
+      "column_vertices": 4,
+      "fingerprint_color_classes": 7
+    },
+    {
+      "component_count": 3735,
+      "row_vertices": 4,
+      "column_vertices": 5,
+      "fingerprint_color_classes": 9
+    },
+    {
+      "component_count": 3010,
+      "row_vertices": 7,
+      "column_vertices": 6,
+      "fingerprint_color_classes": 13
+    },
+    {
+      "component_count": 2870,
+      "row_vertices": 10,
+      "column_vertices": 8,
+      "fingerprint_color_classes": 18
+    },
+    {
+      "component_count": 2870,
+      "row_vertices": 17,
+      "column_vertices": 12,
+      "fingerprint_color_classes": 29
+    },
+    {
+      "component_count": 2485,
+      "row_vertices": 13,
+      "column_vertices": 10,
+      "fingerprint_color_classes": 23
+    },
+    {
+      "component_count": 2485,
+      "row_vertices": 22,
+      "column_vertices": 15,
+      "fingerprint_color_classes": 37
+    },
+    {
+      "component_count": 2485,
+      "row_vertices": 31,
+      "column_vertices": 20,
+      "fingerprint_color_classes": 51
+    },
+    {
+      "component_count": 1505,
+      "row_vertices": 4,
+      "column_vertices": 4,
+      "fingerprint_color_classes": 5
+    },
+    {
+      "component_count": 1505,
+      "row_vertices": 12,
+      "column_vertices": 9,
+      "fingerprint_color_classes": 12
+    },
+    {
+      "component_count": 1365,
+      "row_vertices": 24,
+      "column_vertices": 16,
+      "fingerprint_color_classes": 22
+    },
+    {
+      "component_count": 45,
+      "row_vertices": 194,
+      "column_vertices": 281,
+      "fingerprint_color_classes": 426
+    },
+    {
+      "component_count": 35,
+      "row_vertices": 669,
+      "column_vertices": 562,
+      "fingerprint_color_classes": 1104
+    },
+    {
+      "component_count": 35,
+      "row_vertices": 1144,
+      "column_vertices": 843,
+      "fingerprint_color_classes": 1782
+    },
+    {
+      "component_count": 35,
+      "row_vertices": 1201,
+      "column_vertices": 930,
+      "fingerprint_color_classes": 1876
+    },
+    {
+      "component_count": 35,
+      "row_vertices": 1619,
+      "column_vertices": 1124,
+      "fingerprint_color_classes": 2460
+    },
+    {
+      "component_count": 35,
+      "row_vertices": 1618,
+      "column_vertices": 1230,
+      "fingerprint_color_classes": 2456
+    },
+    {
+      "component_count": 35,
+      "row_vertices": 1886,
+      "column_vertices": 1325,
+      "fingerprint_color_classes": 2845
+    },
+    {
+      "component_count": 35,
+      "row_vertices": 2382,
+      "column_vertices": 1791,
+      "fingerprint_color_classes": 3351
+    },
+    {
+      "component_count": 35,
+      "row_vertices": 2571,
+      "column_vertices": 1720,
+      "fingerprint_color_classes": 3805
+    }
+  ],
+  "interpretation": "A partição 1-WL rotulada estabilizou na rodada 16; é a partição equitativa alcançada pelo refinamento iniciado por lado bipartido e grau. Componentes com fingerprints iguais não estão provadas isomorfas.",
+  "scope_limit": "Grafo bipartido de incidência com rótulos de aresta em F5. Não prova isomorfismo de componentes com fingerprint igual, equivalência de matrizes, base canônica do núcleo, equivalência geométrica ou conjugação não linear."
+}

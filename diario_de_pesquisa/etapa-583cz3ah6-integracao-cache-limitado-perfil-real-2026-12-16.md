@@ -301,3 +301,15 @@ Tempos agregados do benchmark ampliado:
 O cruzamento depende da forma dos slices, não apenas do produto (n_A n_B). Em produto 2.048, dois formatos já apresentam resultados distintos. Logo, não existe base suficiente para substituir 256 por um limiar escalar universal derivado somente do produto. O atual despacho por produto é uma heurística, e qualquer mudança deve preservar correção diferencial.
 
 A próxima investigação adiciona padrões de interseção controlados (coordenadas disjuntas, linhas compartilhadas, colunas compartilhadas e coordenadas exatas compartilhadas), para testar quanto o kernel geral se beneficia da estrutura de sobreposição. A CI aprovada não altera o despacho de produção experimental.
+
+### Benchmark com sobreposições controladas — implementação
+
+O benchmark `scripts/benchmarks/bench_stage583cz3ah6_dispatch_threshold.cpp` foi reestruturado para comparar quatro geometrias de interseção entre os slices:
+1. `disjoint`: sem linhas/colunas compartilhadas;
+2. `shared_rows`: linhas compartilhadas, colunas distintas;
+3. `shared_cols`: colunas compartilhadas, linhas distintas;
+4. `shared_coordinates`: coordenadas (linha,coluna) coincidentes.
+
+Cada padrão é testado nos formatos 16×16, 32×32, 32×64, 64×64 e 128×128. Em cada caso, o kernel direto e o geral são comparados célula a célula antes da medição. O benchmark registra produto, padrão, repetições e razão temporal. A implementação está no commit `974add65321ce119b1b4e6db08b5754d1c2d6740`.
+
+Run `49799255043` foi disparado para compilar, executar testes diferenciais e benchmarks. Na última consulta, estava na compilação dos testes diferenciais. Os tempos com sobreposição ainda não foram homologados; o limiar de despacho permanece inalterado.

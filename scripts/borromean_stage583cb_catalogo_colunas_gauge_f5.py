@@ -88,6 +88,22 @@ def main():
                         count += 1
     assert count == 791676
     assert sum(by_displacement.values()) == count
+
+    # Independently parse the gzip stream to certify genuine JSONL framing.
+    audit_count = 0
+    audit_hash = hashlib.sha256()
+    with gzip.open(OUT, "rt", encoding="utf-8", newline="") as check:
+        for expected_id, raw in enumerate(check):
+            record = json.loads(raw)
+            assert record["column_id"] == expected_id
+            assert record["field"] == "F5"
+            assert record["shared_by"] == ["X", "Y"]
+            assert len(record["gauge_block_target"]) == 2
+            assert len(record["gauge_block_source"]) == 2
+            audit_count += 1
+            audit_hash.update(raw.encode("utf-8"))
+    assert audit_count == count
+    assert audit_hash.hexdigest() == digest.hexdigest()
     manifest = {
         "stage": "583-CB", "field": "F5",
         "source_stage": "583-BZ",

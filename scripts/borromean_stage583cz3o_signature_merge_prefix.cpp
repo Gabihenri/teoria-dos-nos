@@ -89,7 +89,7 @@ int main(int argc,char**argv){
  auto rowcmp=[](u64 a,u64 b){if(rowof(a)!=rowof(b))return rowof(a)<rowof(b);return colof(a)<colof(b);};
  auto colcmp=[](u64 a,u64 b){if(colof(a)!=colof(b))return colof(a)<colof(b);return rowof(a)<rowof(b);};
  for(size_t k=0;k<er.size();++k){sort(row_sorted.begin()+po[k],row_sorted.begin()+po[k+1],rowcmp);sort(col_sorted.begin()+po[k],col_sorted.begin()+po[k+1],colcmp);}
- constexpr u64 LIMIT=1000000,ORACLE=10000;u64 joins=0,validsum=0,basesum=0,rowsum=0,colsum=0,bothsum=0,oraclechecks=0;
+ constexpr u64 LIMIT=EXPECT_JOINS,ORACLE=10000;u64 joins=0,validsum=0,basesum=0,rowsum=0,colsum=0,bothsum=0,oraclechecks=0;
  auto start=chrono::steady_clock::now();
  for(size_t ci=0;ci<cols.size()&&joins<LIMIT;++ci){uint32_t c1=cols[ci];
   for(u64 pi=co[ci];pi<co[ci+1]&&joins<LIMIT;++pi){uint32_t r1=er[pi];
@@ -112,12 +112,12 @@ int main(int argc,char**argv){
  }
  auto ms=chrono::duration_cast<chrono::milliseconds>(chrono::steady_clock::now()-start).count();
  struct rusage ru{};getrusage(RUSAGE_SELF,&ru);
- if(joins!=LIMIT){cerr<<"processed joins="<<joins<<" expected="<<LIMIT<<"\\n";return 14;}
- cout<<"{\"stage\":\"583-CZ.3-O-full-signature-merge-prefix-benchmark\",\"status\":\"passed\",\"component_paths\":"<<maxp
+ if(joins!=LIMIT){cerr<<"processed joins="<<joins<<" expected="<<LIMIT<<"\\n";return 14;}\n if(validsum%4){cerr<<"decomposition total not divisible by four: "<<validsum<<"\\n";return 15;}
+ cout<<"{\"stage\":\"583-CZ.3-O-full-signature-merge-largest-component-benchmark\",\"status\":\"passed\",\"component_paths\":"<<maxp
  <<",\"component_endpoint_pairs\":"<<maxq<<",\"component_candidate_joins_total\":"<<EXPECT_JOINS
  <<",\"processed_join_prefix\":"<<joins<<",\"direct_oracle_checks\":"<<oraclechecks
- <<",\"valid_decompositions_prefix\":"<<validsum<<",\"filtered_products_prefix\":"<<basesum
- <<",\"shared_rows_prefix\":"<<rowsum<<",\"shared_columns_prefix\":"<<colsum<<",\"shared_both_prefix\":"<<bothsum
+ <<",\"valid_disjoint_path_pair_decompositions_component\":"<<validsum\n <<",\"simple_8_cycles_component\":"<<(validsum/4)<<",\"filtered_products_component\":"<<basesum
+ <<",\"shared_rows_component\":"<<rowsum<<",\"shared_columns_component\":"<<colsum<<",\"shared_both_component\":"<<bothsum
  <<",\"elapsed_ms_prefix\":"<<ms<<",\"peak_rss_KiB\":"<<ru.ru_maxrss
  <<",\"method\":\"Two sorted signature indexes per endpoint pair; merge row, column and exact-pair intersections after opposite-endpoint filtering.\","
  <<"\"scope\":\"Deterministic first one million joins of the largest component; exact per-join inclusion-exclusion and direct oracle for first ten thousand only; no full component or global C8 count.\"}\n";

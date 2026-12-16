@@ -1,0 +1,40 @@
+name: Verify Stage 583-CI
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/borromean_stage583ci_auditar_sensibilidade_pivoteamento_f5.py'
+      - '.github/workflows/verify-stage583ci.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: read
+
+jobs:
+  audit-pivot-order-sensitivity:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Download homologated Stage 583-CH classification
+        uses: actions/download-artifact@v4
+        with:
+          name: borromean-stage583ch-free-column-classification
+          run-id: 49713184250
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: inputs
+      - name: Audit overlap of the two free-coordinate charts
+        run: |
+          python scripts/borromean_stage583ci_auditar_sensibilidade_pivoteamento_f5.py \
+            --artifact-zip inputs/borromean-stage583ch-free-column-classification.zip \
+            --output artifacts/borromean_stage583ci_sensibilidade_pivoteamento_f5.json
+      - name: Upload pivot-order sensitivity certificate
+        uses: actions/upload-artifact@v4
+        with:
+          name: borromean-stage583ci-pivot-order-sensitivity
+          path: artifacts/borromean_stage583ci_sensibilidade_pivoteamento_f5.json
+          if-no-files-found: error

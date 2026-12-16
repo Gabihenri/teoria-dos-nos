@@ -1,0 +1,45 @@
+name: Verify Stage 583-CZ.3-A
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/borromean_stage583cz3a_length4_path_feasibility.cpp'
+      - '.github/workflows/verify-stage583cz3a.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: read
+
+jobs:
+  length4-path-feasibility:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download audited Stage 583-CC equations
+        uses: actions/download-artifact@v4
+        with:
+          name: borromean-stage583cc-sparse-equations-f5
+          run-id: 49709895701
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: inputs
+      - name: Verify source and unpack JSONL
+        run: |
+          echo "ee23e3e54046911524a7f18a9c228cbf11f96c408e3dd92d1d7cf178245f4215  inputs/borromean_stage583cc_sparse_equations_f5.jsonl.gz" | sha256sum -c -
+          gzip -dc inputs/borromean_stage583cc_sparse_equations_f5.jsonl.gz > equations.jsonl
+          test "$(wc -l < equations.jsonl)" -eq 1629156
+      - name: Compile feasibility counter
+        run: g++ -O3 -std=c++17 -Wall -Wextra -Werror scripts/borromean_stage583cz3a_length4_path_feasibility.cpp -o path-feasibility
+      - name: Count simple length-four paths from both sides
+        run: |
+          mkdir -p artifacts
+          ./path-feasibility equations.jsonl | tee artifacts/borromean_stage583cz3a_length4_path_feasibility.json
+          python -m json.tool artifacts/borromean_stage583cz3a_length4_path_feasibility.json > /dev/null
+      - name: Upload feasibility certificate
+        uses: actions/upload-artifact@v4
+        with:
+          name: borromean-stage583cz3a-path-feasibility
+          path: artifacts/borromean_stage583cz3a_length4_path_feasibility.json
+          if-no-files-found: error

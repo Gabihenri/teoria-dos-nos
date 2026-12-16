@@ -117,7 +117,7 @@ def main() -> None:
         "Finite census of the supplied labelled matrix; L/R provenance words "
         "are presentation-dependent and no topological invariance or causality is implied."
     )
-    rendered = json.dumps(report, indent=2, sort_keys=True) + "\\n"
+    rendered = json.dumps(report, indent=2, sort_keys=True) + "\n"
     if args.output:
         args.output.write_text(rendered)
     else:

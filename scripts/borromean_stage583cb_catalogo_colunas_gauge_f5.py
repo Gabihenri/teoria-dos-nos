@@ -61,7 +61,7 @@ def main():
     count = 0
     by_displacement = {}
     digest = hashlib.sha256()
-    with gzip.open(OUT, "wt", encoding="utf-8", newline="\\n") as stream:
+    with gzip.open(OUT, "wt", encoding="utf-8", newline="\n") as stream:
         for target in CELLS:
             for source in CELLS:
                 if target == source or not ge(target, source):
@@ -83,8 +83,8 @@ def main():
                             "shared_by": ["X", "Y"],
                         }
                         line = json.dumps(record, sort_keys=True, separators=(",", ":"))
-                        stream.write(line + "\\n")
-                        digest.update((line + "\\n").encode())
+                        stream.write(line + "\n")
+                        digest.update((line + "\n").encode())
                         count += 1
     assert count == 791676
     assert sum(by_displacement.values()) == count
@@ -101,7 +101,7 @@ def main():
         "artifact": OUT.name,
         "scope_limit": "This catalogue defines the common unknown-column universe only. It does not contain equation rows or coefficients and makes no rank, consistency, or solution-space claim."
     }
-    MANIFEST.write_text(json.dumps(manifest, indent=2, sort_keys=True) + "\\n")
+    MANIFEST.write_text(json.dumps(manifest, indent=2, sort_keys=True) + "\n")
     print(json.dumps(manifest, sort_keys=True))
 
 if __name__ == "__main__":

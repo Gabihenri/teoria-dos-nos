@@ -19,22 +19,10 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Download Stage 582 candidate archive
-        uses: actions/download-artifact@v4
-        with:
-          name: borromean-stage582-s4-conjugated-filter
-          run-id: 49638601743
-          github-token: \${{ secrets.GITHUB_TOKEN }}
-          path: stage582_artifact
-      - name: Download Stage 583-F survivor certificate
-        uses: actions/download-artifact@v4
-        with:
-          name: borromean-stage583f-s5-finite-quotient-obstruction
-          run-id: 49646800907
-          github-token: \${{ secrets.GITHUB_TOKEN }}
-          path: stage583f_artifact
-      - name: Prepare exact 612 candidates
-        run: python scripts/borromean_stage583bg_prepare_candidates.py
+      - name: Restore archived exact candidate input
+        run: |
+          base64 -d certificados/stage583bg_inputs.txt.gz.b64 | gzip -d > stage583bg_inputs.txt
+          test "$(head -n 1 stage583bg_inputs.txt)" = "612"
       - name: Compute radical and block decomposition audit
         run: python scripts/borromean_stage583bi_radical_annihilation.py
       - name: Upload Stage 583-BI certificate

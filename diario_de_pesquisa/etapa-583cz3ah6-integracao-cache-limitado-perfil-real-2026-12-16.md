@@ -239,3 +239,19 @@ Interpretação: na amostra, o despacho direto cobre 603/604 casos, e o caminho 
 Ressalvas: a amostra é determinística, estratificada por tamanho do componente e por posições de fatias de caminhos; em cada fatia selecionada, retém o primeiro join admissível. Não é amostra aleatória nem censo de joins, portanto as proporções 99,8344%/0,1656% descrevem apenas os 604 casos examinados. O produto médio é baixo e sensível à seleção, não uma estimativa populacional. O run de perfil e a CI diferencial/compilação `49798271203` concluíram com sucesso.
 
 Próximo passo: procurar deliberadamente casos de produto maior em fatias de caminhos dos componentes amostrados e comparar diretamente os tempos do kernel direto versus geral em torno e acima do limiar, sem executar o censo global. Manter AH.6 em branch experimental até uma avaliação estratificada mais abrangente.
+
+### Auditoria de limiar com distribuição instrumentada — conclusão
+
+O artefato do run `49798271107` confirmou a distribuição exata nos 604 joins amostrados:
+- 603/604 (≈ 99,8344%) têm (n_A n_B\leq256);
+- 1/604 (≈ 0,1656%) tem (n_A n_B>256);
+- máximo observado 312, média 1,88245.
+O único caso acima do limiar demonstra que o caminho geral não pode ser removido. A amostra, porém, não é aleatória nem exaustiva; essas proporções não são estimativas para o universo completo de joins.
+
+### Benchmark pareado do despacho — extensão
+
+Foi criado `scripts/benchmarks/bench_stage583cz3ah6_dispatch_threshold.cpp`, com comparação direta entre os kernels direto e geral, após validação célula a célula, para os formatos 16×16 (256), 1×257 (257), 17×16 (272), 12×26 (312), 16×32 (512), 8×64 (512) e 32×32 (1024). O benchmark usa 300 repetições por formato e checksum para impedir eliminação das computações.
+
+O workflow `.github/workflows/verify-stage583cz3ah6-cached-kernel.yml` foi ampliado para compilar e executar esse benchmark além dos testes diferenciais existentes. Execução disparada no push do commit `91da0c449aa3641f1026617a7e9a971b6ed1209d`, run `49798668771`; na última consulta estava compilando os testes diferenciais. Não considerar o benchmark homologado até o run concluir com sucesso.
+
+A decisão atual permanece: manter limiar 256 e ambos os caminhos; não integrar cache; não iniciar censo global AH.6.

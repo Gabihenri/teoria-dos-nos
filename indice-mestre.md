@@ -1,4 +1,11 @@
-- [Propostas de nome para o estudo](diario_de_pesquisa/propostas-de-nome-do-estudo-2026-12-16.md) — seis opções justificadas, recomendação editorial e ressalva de que a matriz CC ainda não foi identificada com as multicurvas de Khovanov; decisão de Leandro pendente.
+# Nós, enlaces e estruturas combinatório-algébricas: fundamentos topológicos e auditoria computacional de uma construção associada aos Borromeanos
+
+**Autoria:** Leandro Sabino dos Santos  
+**Título adotado em:** 16/12/2026
+
+- [Decisão do título — Opção E](diario_de_pesquisa/decisao-titulo-estudo-2026-12-16.md) — escolha expressa do autor; sem alegação de originalidade e sem renomear repositório/chat.
+
+- [Propostas de nome para o estudo](diario_de_pesquisa/propostas-de-nome-do-estudo-2026-12-16.md) — seis opções justificadas; Opção E escolhida pelo autor em 16/12/2026 e registrada no diário de decisão.
 - [Marco de síntese — estado, literatura, conjecturas e fechamento](diario_de_pesquisa/sintese-geral-estado-literatura-conjecturas-e-fechamento-2026-12-16.md) — síntese etapa por etapa, auditoria KWZ/Lewark–Zibrowius, três conjecturas testáveis e critério de parada com roteiro diagramático e publicação 3D.
 - [Conjecturas sobre a matriz CC e seus componentes](problemas_abertos/conjecturas-matriz-incidencia-borromeana.md) — ação de ordem 35 nas coortes, positividade quadrática para a origem CC e hipótese de núcleo comum nos quatro déficits macroscópicos.
 - [Etapa 583-CZ.3-AH.3 — inclusão-exclusão conjunta de pares de caminhos](diario_de_pesquisa/etapa-583cz3ah3-inclusao-exclusao-conjunta-2026-12-16.md) — núcleo 32×32 com exclusões por extremos, linha, coluna e interseção; oráculo direto, varreduras dos 32 estados e CI reforçada aprovada; ponte de codificação AG testada em CI aprovada; adaptador packed validado e núcleo AH.4 sem mapas para fatias ordenadas aprovado em CI; benchmark e integração global pendentes.

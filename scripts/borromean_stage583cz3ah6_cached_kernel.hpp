@@ -201,7 +201,7 @@ class ComponentCache {
     std::size_t budget_,retained_=0,peak_=0;
     std::unordered_map<std::uint64_t,Node> items_;
     std::list<std::uint64_t> lru_;
-    std::uint64_t hits_=0,misses_=0,builds_=0,evictions_=0;
+    std::uint64_t hits_=0,misses_=0,builds_=0,evictions_=0,fallbacks_=0;
     void evict_to_budget(std::size_t incoming) {
         while(retained_+incoming>budget_) {
             bool removed=false;
@@ -238,6 +238,8 @@ public:
         retained_+=bytes;peak_=std::max(peak_,retained_);
         return value;
     }
+    void note_fallback(){++fallbacks_;}
+    std::uint64_t fallbacks() const{return fallbacks_;}
     std::size_t budget_bytes() const{return budget_;}
     std::size_t retained_bytes() const{return retained_;}
     std::size_t peak_bytes() const{return peak_;}
@@ -255,7 +257,14 @@ inline PairStates census_slices(
         std::uint64_t b_id,std::size_t b_begin,std::size_t b_end,
         std::uint32_t b_forbidden_row,std::uint32_t b_forbidden_col,
         const std::vector<std::uint64_t>& row_sorted,
-        const std::vector<std::uint64_t>& col_sorted) {
+        const std::vector<std::uint64_t>& col_sorted,
+        std::size_t min_records_for_cache=64) {
+    if((a_end-a_begin)+(b_end-b_begin)<min_records_for_cache) {
+        cache.note_fallback();
+        return packed_pair_state_census_sorted(row_sorted,col_sorted,
+            a_begin,a_end,a_forbidden_row,a_forbidden_col,
+            b_begin,b_end,b_forbidden_row,b_forbidden_col);
+    }
     const auto a=cache.get_or_build(a_id,[&]{
         return CachedPath::build(row_sorted,col_sorted,a_begin,a_end);
     });

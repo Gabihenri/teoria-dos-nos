@@ -1,0 +1,35 @@
+{
+  "stage": "583-CZ.3-S-signature-histogram-inclusion-exclusion",
+  "status": "homologated",
+  "date": "2026-12-16",
+  "ci": {
+    "run_id": 49742651499,
+    "job_id": 153234753752,
+    "conclusion": "success",
+    "head_sha": "185fa3ad6f7eb2b7367a0b5b43f0bfa506aba9bc",
+    "artifact_id": 16973650346,
+    "artifact_sha256": "df18464361ca21799494a2172ed5aabe6446655e39fdba5efda7500368c498dc"
+  },
+  "validation": {
+    "exhaustive_K4_4_supports": 65536,
+    "exhaustive_K4_4_cycles": 18432,
+    "exhaustive_K4_4_inverse_holonomy_classes": {
+      "{1,4}": 10240,
+      "{2,3}": 8192
+    },
+    "random_weighted_rectangular_matrices": 100,
+    "random_weighted_rectangular_cycles": 17315,
+    "random_weighted_rectangular_inverse_holonomy_classes": {
+      "{1,4}": 8759,
+      "{2,3}": 8556
+    }
+  },
+  "algorithm": {
+    "path_signature": "s(P)=w1*w3/w2 in F5*, for oriented 3-edge path column-row-column-row.",
+    "pair_product": "For a join with cross-edge product x1*x2, h=(s(P)*s(Q))/(x1*x2) in F5*.",
+    "histogram_ie": "Convolve signature histograms of both path families; subtract row-wise shared-internal-vertex convolutions and column-wise shared-internal-vertex convolutions; add exact shared (row,column) pair convolutions.",
+    "endpoint_filter": "Exclude each path's own endpoints and the opposite path's endpoints before histogram aggregation.",
+    "validation": "Every signature-product bin matched direct path-pair enumeration for every tested join; class totals divisible by four decompositions."
+  },
+  "scope": "This certifies the weighted histogram inclusion-exclusion identity on exhaustive K4,4 supports and 100 random weighted rectangular matrices. It is not the full sparse source-matrix census and not a topological invariant."
+}

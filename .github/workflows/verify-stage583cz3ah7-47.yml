@@ -1,4 +1,5 @@
 name: Verify Stage 583-CZ.3-AH.7.47 Blocker Duality
+# The workflow is committed after its verifier and tests; this update activates the push trigger.
 on:
   push:
     branches: [main]

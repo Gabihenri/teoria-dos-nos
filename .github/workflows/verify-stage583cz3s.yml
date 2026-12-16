@@ -1,0 +1,30 @@
+name: Verify Stage 583-CZ.3-S F5 C8 signature histogram IE
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/verify_stage583cz3s_f5_c8_histogram_ie.py'
+      - '.github/workflows/verify-stage583cz3s.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  signature-histogram-ie:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify weighted histogram inclusion-exclusion
+        run: |
+          mkdir -p artifacts
+          python scripts/verify_stage583cz3s_f5_c8_histogram_ie.py artifacts/borromean_stage583cz3s_f5_c8_histogram_ie.json
+          python -m json.tool artifacts/borromean_stage583cz3s_f5_c8_histogram_ie.json > /dev/null
+      - name: Upload histogram IE certificate
+        uses: actions/upload-artifact@v4
+        with:
+          name: borromean-stage583cz3s-f5-c8-histogram-ie
+          path: artifacts/borromean_stage583cz3s_f5_c8_histogram_ie.json
+          if-no-files-found: error

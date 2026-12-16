@@ -1,5 +1,8 @@
 #!/usr/bin/env python3
-"""Classify pivot/free gauge columns by displacement after exact Stage 583-CG reductions."""
+"""Classify pivot/free gauge columns by displacement after exact Stage 583-CG reductions.
+
+The workflow consumes extracted JSONL gzip files and their adjacent manifests.
+"""
 import argparse,gzip,hashlib,heapq,io,json,zipfile,time,gc
 from pathlib import Path
 

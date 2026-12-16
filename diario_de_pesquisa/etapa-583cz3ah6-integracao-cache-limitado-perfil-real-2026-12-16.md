@@ -1,0 +1,50 @@
+# AH.6 — integração do cache limitado e perfil em joins reais
+
+**Branch:** `experimental/ah6-joint-kernel-profiling`  
+**Escopo:** instrumentação experimental; nenhuma alteração em `main`.
+
+## 1. Cache local ao componente
+
+O header `scripts/borromean_stage583cz3ah6_cached_kernel.hpp` recebeu:
+
+- estimativa explícita das capacidades dos vetores e histogramas retidos;
+- `ComponentCache`, LRU limitado por orçamento em bytes;
+- proteção contra expulsar objetos ainda em uso por uma consulta;
+- bypass sem retenção quando um objeto excede o orçamento ou não há espaço recuperável;
+- contadores de hits, misses/builds, expulsões, bytes retidos e pico;
+- adaptador `census_slices`, que recebe IDs dos path-pairs, offsets e os arrays ordenados reais `rs/cs`.
+
+O orçamento de perfil configurado é 64 MiB por componente. O cache não é global e é destruído ao fim do componente.
+
+## 2. Testes
+
+O teste `scripts/tests/test_stage583cz3ah6_cached_kernel.cpp` mantém os 501 casos diferenciais 32×32 e 30×2 e adiciona verificações de:
+- reutilização de dois path-pairs por IDs estáveis;
+- hits sem reconstrução em uma segunda consulta;
+- bypass quando o orçamento é menor que o objeto.
+
+CI run `49793076106` concluiu com sucesso; log registra: `501 differential cases passed (32x32 and 30x2); bounded cache reuse/bypass passed.`
+
+## 3. Modo de perfil em joins reais
+
+O enumerador `scripts/borromean_stage583cz3ah6_global_joint_census.cpp` ganhou a opção:
+
+```bash
+program equations.jsonl edge-provenance.jsonl --profile-real 8
+```
+
+Ela percorre até 128 componentes não vazios e amostra até oito joins reais por componente. Para cada join, mede referência e cache sobre os mesmos slices, exige igualdade de todas as 1.024 células 32×32 e igualdade da classificação 30×2. O tempo do cache inclui construção sob demanda. O modo não executa nem declara o censo global: termina após a amostra e emite JSON de perfil.
+
+O perfil agrega contagens de componentes/joins, tempos de referência e cache, hits/misses/expulsões, pico de cache por componente e estatísticas dos tamanhos dos slices.
+
+## 4. CI e execução real
+
+- CI de compilação do enumerador e testes: run `49793293381`, conclusão success.
+- Workflow de dados reais: `.github/workflows/verify-stage583cz3ah6-real-profile.yml`.
+- Execução inicial do perfil: run `49793398311`, disparada em 16/12/2026; estado observado durante a etapa de reconstrução da proveniência ainda em andamento. Nenhum resultado de desempenho real está homologado até a obtenção do artefato.
+
+## 5. Limites e critérios
+
+A amostra usa os primeiros joins encontrados em cada um dos primeiros componentes por ordem de raiz, não uma amostra aleatória nem uma estratificação representativa do censo inteiro. O resultado serve para validar integração e obter observações reais iniciais, não para extrapolar runtime global. O pico registrado contabiliza capacidades retidas do cache, não RSS completo.
+
+Não substituir o kernel de referência no censo completo, não promover a branch e não inferir aceleração global antes de analisar distribuição de tamanhos, reutilização, expulsões e memória real.

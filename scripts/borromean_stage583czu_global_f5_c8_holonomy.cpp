@@ -51,9 +51,9 @@ static void keep(vector<Top>&v,Top t){v.push_back(t);sort(v.begin(),v.end(),[](c
 int main(int argc,char**argv){
  if(argc!=2)return 2;vector<vector<pair<uint32_t,uint8_t>>>rn(R),cn(C);DSU d;ifstream in(argv[1]);if(!in)return 3;
  string line;uint32_t row=0;u64 edges=0;
- while(getline(in,line)){auto p=line.find("\\"coefficients\\":[");if(p==string::npos)return 4;p+=16;
+ while(getline(in,line)){auto p=line.find("\"coefficients\":[");if(p==string::npos)return 4;p+=16;
   while(p<line.size()&&line[p]!=']'){if(line[p]=='['){++p;while(p<line.size()&&(line[p]==' '||line[p]==','))++p;u64 c=0;while(p<line.size()&&isdigit((unsigned char)line[p]))c=c*10+(line[p++]-'0');if(c>=C)return 5;while(p<line.size()&&line[p]!=',')++p;++p;u64 v=0;while(p<line.size()&&isdigit((unsigned char)line[p]))v=v*10+(line[p++]-'0');if(v<1||v>4)return 6;while(p<line.size()&&line[p]!=']')++p;++p;rn[row].push_back({(uint32_t)c,(uint8_t)v});cn[c].push_back({row,(uint8_t)v});d.j(row,R+c);++edges;}else ++p;}++row;}
- if(row!=R||edges!=E){cerr<<"input mismatch "<<row<<" "<<edges<<"\\n";return 7;}
+ if(row!=R||edges!=E){cerr<<"input mismatch "<<row<<" "<<edges<<"\n";return 7;}
  vector<vector<uint32_t>>comp_cols(N);for(uint32_t c=0;c<C;++c)if(!cn[c].empty())comp_cols[d.f(R+c)].push_back(c);
  vector<uint16_t>cnt(R,0);vector<uint32_t>touched;touched.reserve(200000);vector<int32_t>pair_index(R,-1),local(C,-1);
  u64 sum_paths=0,sum_pairs=0,sum_joins=0,sum_decomp=0,comp_n=0,oracle_n=0;
@@ -85,7 +85,7 @@ int main(int argc,char**argv){
     shared_rows(rs,po[pi],po[pi+1],r2,c2,rs,po[qi],po[qi+1],r1,c1,bins);
     shared_cols(cs,po[pi],po[pi+1],r2,c2,cs,po[qi],po[qi+1],r1,c1,bins);
     shared_exact(rs,po[pi],po[pi+1],r2,c2,rs,po[qi],po[qi+1],r1,c1,bins);
-    u64 direct[5]={};if(oracle_n<10000){direct_hist(packed,po[pi],po[pi+1],r2,c2,packed,po[qi],po[qi+1],r1,c1,direct);for(int k=1;k<=4;++k)if(direct[k]!=bins[k]){cerr<<"oracle mismatch join="<<joins<<" bin="<<k<<" got="<<bins[k]<<" direct="<<direct[k]<<"\\n";return 14;}++oracle_n;}
+    u64 direct[5]={};if(oracle_n<10000){direct_hist(packed,po[pi],po[pi+1],r2,c2,packed,po[qi],po[qi+1],r1,c1,direct);for(int k=1;k<=4;++k)if(direct[k]!=bins[k]){cerr<<"oracle mismatch join="<<joins<<" bin="<<k<<" got="<<bins[k]<<" direct="<<direct[k]<<"\n";return 14;}++oracle_n;}
     for(int k=1;k<=4;++k)if(bins[k]){if(bins[k]>u64(1)<<60)return 15;u64 hol=(u64(k)*INV5[(edge12*edge21)%5])%5;if(hol==1||hol==4)cl14+=bins[k];else cl23+=bins[k];decomp+=bins[k];}
     cb+=accumulate(ha+1,ha+5,u64(0))*accumulate(hb+1,hb+5,u64(0));
   }}}}
@@ -94,12 +94,12 @@ int main(int argc,char**argv){
   ++comp_n;sum_paths+=cp;sum_pairs+=cq;sum_joins+=joins;sum_decomp+=decomp;class14+=cl14/4;class23+=cl23/4;
   max_paths=max(max_paths,cp);max_pairs=max(max_pairs,cq);max_joins=max(max_joins,joins);keep(top_join,{joins,cp,cq,root});
  }
- if(sum_paths!=EXP_PATHS||sum_pairs!=EXP_PAIRS||sum_joins!=EXP_JOINS||comp_n!=35294||sum_decomp%4||class14+class23!=157435838818ULL){cerr<<"global count mismatch paths="<<sum_paths<<" pairs="<<sum_pairs<<" joins="<<sum_joins<<" comps="<<comp_n<<" decompositions="<<sum_decomp<<" classes="<<class14<<","<<class23<<"\\n";return 17;}
+ if(sum_paths!=EXP_PATHS||sum_pairs!=EXP_PAIRS||sum_joins!=EXP_JOINS||comp_n!=35294||sum_decomp%4||class14+class23!=157435838818ULL){cerr<<"global count mismatch paths="<<sum_paths<<" pairs="<<sum_pairs<<" joins="<<sum_joins<<" comps="<<comp_n<<" decompositions="<<sum_decomp<<" classes="<<class14<<","<<class23<<"\n";return 17;}
  struct rusage ru{};getrusage(RUSAGE_SELF,&ru);auto ms=chrono::duration_cast<chrono::milliseconds>(chrono::steady_clock::now()-t0).count();
- cout<<"{\\"stage\\":\\"583-CZ.3-U-global-F5-C8-holonomy-distribution\\",\\"status\\":\\"passed\\",\\"components_with_paths\\":"<<comp_n
- <<",\\"simple_length3_paths\\":"<<sum_paths<<",\\"distinct_endpoint_pairs\\":"<<sum_pairs<<",\\"candidate_endpoint_pair_joins\\":"<<sum_joins
- <<",\\"direct_oracle_checks\\":"<<oracle_n<<",\\"valid_decompositions\\":"<<sum_decomp<<",\\"C8_total\\":"<<(sum_decomp/4)
- <<",\\"C8_class_{1,4}\\":"<<class14<<",\\"C8_class_{2,3}\\":"<<class23
- <<",\\"maximum_component_paths\\":"<<max_paths<<",\\"maximum_component_endpoint_pairs\\":"<<max_pairs<<",\\"maximum_component_candidate_joins\\":"<<max_joins
- <<",\\"elapsed_ms\\":"<<ms<<",\\"peak_rss_KiB\\":"<<ru.ru_maxrss<<",\\"method\\":\\"Signature convolution over F5* with exact row, column and pair inclusion-exclusion; opposite endpoints removed before aggregation; first 10000 joins checked against direct enumeration.\\",\\"scope\\":\\"Exact weighted C8 holonomy census of the supplied labelled matrix; not a topological invariant claim for the Borromean link.\\"}\\n";
+ cout<<"{\"stage\":\"583-CZ.3-U-global-F5-C8-holonomy-distribution\",\"status\":\"passed\",\"components_with_paths\":"<<comp_n
+ <<",\"simple_length3_paths\":"<<sum_paths<<",\"distinct_endpoint_pairs\":"<<sum_pairs<<",\"candidate_endpoint_pair_joins\":"<<sum_joins
+ <<",\"direct_oracle_checks\":"<<oracle_n<<",\"valid_decompositions\":"<<sum_decomp<<",\"C8_total\":"<<(sum_decomp/4)
+ <<",\"C8_class_{1,4}\":"<<class14<<",\"C8_class_{2,3}\":"<<class23
+ <<",\"maximum_component_paths\":"<<max_paths<<",\"maximum_component_endpoint_pairs\":"<<max_pairs<<",\"maximum_component_candidate_joins\":"<<max_joins
+ <<",\"elapsed_ms\":"<<ms<<",\"peak_rss_KiB\":"<<ru.ru_maxrss<<",\"method\":\"Signature convolution over F5* with exact row, column and pair inclusion-exclusion; opposite endpoints removed before aggregation; first 10000 joins checked against direct enumeration.\",\"scope\":\"Exact weighted C8 holonomy census of the supplied labelled matrix; not a topological invariant claim for the Borromean link.\"}\n";
 }

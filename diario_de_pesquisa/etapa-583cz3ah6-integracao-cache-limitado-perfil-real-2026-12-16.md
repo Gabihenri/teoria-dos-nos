@@ -472,3 +472,13 @@ Os 2.390 joins da amostra foram mantidos: 2.389 diretos, 1 geral. Tempos acumula
 A classificação de slice `20 × 99` foi exposta no JSON para orientar uma experiência específica, não para alterar automaticamente o limiar. Próxima verificação: acrescentar esse formato ao benchmark sintético pareado com quatro padrões de sobreposição e aos testes de despacho, para decidir se baixar o mínimo de 24 para 20 é justificável. Até lá, manter a regra sem alteração.
 
 A forma observada `20 × 99` foi acrescentada aos quatro padrões do benchmark sintético (disjunto, linhas compartilhadas, colunas compartilhadas e coordenadas compartilhadas) e ao teste explícito de fronteira do predicado. A regra segue inalterada: `20 × 99` é encaminhado ao geral até que medições específicas mostrem vantagem consistente do direto em diferentes geometrias. Commits `bd3a9495c5d1659a729020739a5b3e9fb2eafd7f` (benchmark) e `b066c36effa30a284e5bb338adfc81b27b41b88f` (teste). CI pendente.
+
+O benchmark sintético com o caso `20 × 99` concluiu no run `49801622393` (sucesso). Razão registrada como `general_over_direct`: abaixo de 1 favorece geral, acima de 1 favorece direto:
+- disjunto: 0,772;
+- linhas compartilhadas: 1,034 (vantagem direta pequena);
+- colunas compartilhadas: 0,918;
+- coordenadas compartilhadas: 1,448.
+
+Portanto, os padrões disjunto e colunas compartilhadas favorecem o geral, enquanto coordenadas compartilhadas favorecem o direto. A decisão conservadora de manter `DIRECT_MIN_SLICE=24` é consistente com a heterogeneidade observada; não reduzir o limite para 20 com base num único slice real. Os tempos são benchmarks sintéticos, com 1.000 repetições, e variam conforme ambiente; diferenças pequenas (p.ex. 1,034) não são evidência robusta de superioridade.
+
+O teste explícito `20 × 99` foi incluído. Duas primeiras execuções de CI falharam por escapes de newline introduzidos durante a edição do teste; o arquivo foi restaurado a partir da última versão válida e a alteração reaplicada preservando literais C++ e linhas. Run `49801949456` está validando a versão corrigida. Nenhuma mudança de limiar foi feita.

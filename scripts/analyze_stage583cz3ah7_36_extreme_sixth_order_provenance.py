@@ -46,35 +46,37 @@ def subsets_for(Q):
  return [tuple(x) for k in range(7) for x in itertools.combinations(Q,k)]
 
 def decompose(Q,key,cache,precision):
- rows=[]; by_order={k:mp.mpf("0") for k in range(7)}
- pos=mp.mpf("0");neg=mp.mpf("0")
- for E in subsets_for(Q):
-  f=cache[E].get(key)
-  if f is None: raise ValueError(f"missing finite f(E) for {E}, {key}")
-  sign=(-1)**(6-len(E));term=sign*f
-  by_order[len(E)]+=term
-  if term>=0:pos+=term
-  else:neg+=term
-  rows.append({"excluded_subset":list(E),"order":len(E),"sign":sign,
-   "f_log2_R_bits":mp.nstr(f,precision),"signed_term_bits":mp.nstr(term,precision)})
- total=sum(by_order.values())
- return {"terms":rows,"by_exclusion_order_signed_bits":{str(k):mp.nstr(v,precision) for k,v in by_order.items()},
-  "positive_term_sum_bits":mp.nstr(pos,precision),"negative_term_sum_bits":mp.nstr(neg,precision),
-  "signed_sum_bits":mp.nstr(total,precision),"absolute_sum_bits":mp.nstr(pos-neg,precision),
-  "cancellation_ratio":mp.nstr(abs(total)/(pos-neg) if pos!=neg else mp.mpf(0),precision)}
+ with mp.workdps(precision):
+  rows=[]; by_order={k:mp.mpf("0") for k in range(7)}
+  pos=mp.mpf("0");neg=mp.mpf("0")
+  for E in subsets_for(Q):
+   f=cache[E].get(key)
+   if f is None: raise ValueError(f"missing finite f(E) for {E}, {key}")
+   sign=(-1)**(6-len(E));term=sign*f
+   by_order[len(E)]+=term
+   if term>=0:pos+=term
+   else:neg+=term
+   rows.append({"excluded_subset":list(E),"order":len(E),"sign":sign,
+    "f_log2_R_bits":mp.nstr(f,precision),"signed_term_bits":mp.nstr(term,precision)})
+  total=sum(by_order.values())
+  return {"terms":rows,"by_exclusion_order_signed_bits":{str(k):mp.nstr(v,precision) for k,v in by_order.items()},
+   "positive_term_sum_bits":mp.nstr(pos,precision),"negative_term_sum_bits":mp.nstr(neg,precision),
+   "signed_sum_bits":mp.nstr(total,precision),"absolute_sum_bits":mp.nstr(pos-neg,precision),
+   "cancellation_ratio":mp.nstr(abs(total)/(pos-neg) if pos!=neg else mp.mpf(0),precision)}
 
 def lower_order(Q,key,cache,precision):
  # Five-way finite difference on each of the six 5-class faces, using the same witness.
- out=[]
- for removed in Q:
-  face=tuple(x for x in Q if x!=removed); total=mp.mpf("0")
-  for k in range(6):
-   for E in itertools.combinations(face,k):
-    f=cache[tuple(sorted(E))].get(key)
-    if f is None: raise ValueError(f"missing fifth-order face state {E}, {key}")
-    total+=((-1)**(5-k))*f
-  out.append({"removed_from_sixset":removed,"five_class_face":list(face),"I5_same_cell_bits":mp.nstr(total,precision)})
- return out
+ with mp.workdps(precision):
+  out=[]
+  for removed in Q:
+   face=tuple(x for x in Q if x!=removed); total=mp.mpf("0")
+   for k in range(6):
+    for E in itertools.combinations(face,k):
+     f=cache[tuple(sorted(E))].get(key)
+     if f is None: raise ValueError(f"missing fifth-order face state {E}, {key}")
+     total+=((-1)**(5-k))*f
+   out.append({"removed_from_sixset":removed,"five_class_face":list(face),"I5_same_cell_bits":mp.nstr(total,precision)})
+  return out
 
 def analyze(inputs,ah35,precision=80):
  if precision<50: raise ValueError("precision must be at least 50 decimal digits")

@@ -208,3 +208,9 @@ Assim, (C8_{1,4}-C8_{2,3}=-1).
 Este contraexemplo prova que não existe teorema universal de dominância para todos os grafos bipartidos com rótulos arbitrários em (mathbb F_5^	imes). Qualquer demonstração para o conjunto do estudo precisa usar hipóteses adicionais específicas da matriz de entrada, das equações de CC ou da construção que gera os componentes. A investigação de uma involução geral foi, portanto, redirecionada: procurar estrutura especial da matriz, não simetria diédrica do ciclo isolado.
 
 **Nota de rigor:** o contraexemplo é uma construção matemática explícita; não altera os resultados computacionais já certificados para os 35.294 componentes da matriz fornecida.
+
+
+
+### Segunda reprodução independente AC — run 49770146782
+
+A segunda execução AC terminou com sucesso: run `49770146782`, job `153326545464`, artefato `16985256725`. O ZIP tem SHA-256 `e4eb3577bab40b80ec409e7caabb7accb21516eefecde720bab0c425267f6e9d`. O JSON foi baixado e comparado com o certificado da primeira execução; todos os campos substantivos coincidem, excluídos apenas `elapsed_ms` e `peak_rss_KiB`. Reproduzem-se os 35.294 componentes com caminhos, 25 assinaturas ativas, 22 pares C8 distintos e constância do par dentro de cada assinatura. Assim, a reprodução AC independente fica homologada. A conclusão continua restrita à matriz bipartida rotulada, não sendo um invariante topológico do enlace.

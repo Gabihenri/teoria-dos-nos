@@ -98,7 +98,7 @@ int main(int argc,char**argv){
  if(sum_paths!=EXP_PATHS||sum_pairs!=EXP_PAIRS||sum_joins!=EXP_JOINS||comp_n!=35294||sum_decomp!=629743355272ULL||class14+class23!=157435838818ULL){cerr<<"global count mismatch paths="<<sum_paths<<" pairs="<<sum_pairs<<" joins="<<sum_joins<<" comps="<<comp_n<<" decompositions="<<sum_decomp<<" classes="<<class14<<","<<class23<<"\n";return 17;}
  sort(top_hol.begin(),top_hol.end(),[](const HolTop&a,const HolTop&b){return a.c8>b.c8;});if(top_hol.size()>10)top_hol.resize(10);
  struct rusage ru{};getrusage(RUSAGE_SELF,&ru);auto ms=chrono::duration_cast<chrono::milliseconds>(chrono::steady_clock::now()-t0).count();
- cout<<"{\"stage\":\"583-CZ.3-U-global-F5-C8-holonomy-distribution\",\"status\":\"passed\",\"components_with_paths\":"<<comp_n
+ cout<<"{\"stage\":\"583-CZ.3-V-componentwise-F5-C8-holonomy\",\"status\":\"passed\",\"components_with_paths\":"<<comp_n
  <<",\"simple_length3_paths\":"<<sum_paths<<",\"distinct_endpoint_pairs\":"<<sum_pairs<<",\"candidate_endpoint_pair_joins\":"<<sum_joins
  <<",\"direct_oracle_checks\":"<<oracle_n<<",\"valid_decompositions\":"<<sum_decomp<<",\"C8_total\":"<<(sum_decomp/4)
  <<",\"C8_class_{1,4}\":"<<class14<<",\"C8_class_{2,3}\":"<<class23

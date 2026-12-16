@@ -1,4 +1,4 @@
-- [Etapa 583-CP — déficit de posto algébrico por componente sobre F5](diario_de_pesquisa/etapa-583cp-deficit-algebrico-por-componente-f5-2026-12-16.md) — duas eliminações exatas para localizar as 56.514 dependências; CI pendente.
+- [Etapa 583-CP — déficit de posto algébrico por componente sobre F5](diario_de_pesquisa/etapa-583cp-deficit-algebrico-por-componente-f5-2026-12-16.md) — CI 49715217505 aprovada; déficit 56.514 distribuído exatamente por 40.709 blocos.
 - [Etapa 583-CO — alocação do posto estrutural por componente](diario_de_pesquisa/etapa-583co-posto-estrutural-por-componente-f5-2026-12-16.md) — CI 49714931497 aprovada; 35.508 dimensões de nulidade estrutural em blocos não triviais.
 - [Etapa 583-CN — componentes conexas do grafo bipartido](diario_de_pesquisa/etapa-583cn-componentes-grafo-bipartido-f5-2026-12-16.md) — CI 49714713271 aprovada; 40.709 blocos não triviais e 602.382 linhas vazias.
 - [Etapa 583-CM — posto estrutural por emparelhamento bipartido](diario_de_pesquisa/etapa-583cm-posto-estrutural-emparelhamento-f5-2026-12-16.md) — CI 49714386319 aprovada; posto estrutural 751.818 versus posto algébrico F5 695.304; diferença 56.514.

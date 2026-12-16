@@ -16,7 +16,7 @@ A cor inicial registra o lado bipartido e o grau. Em cada rodada, a assinatura d
 - Matriz: 1.629.156 linhas, 791.676 colunas e 2.984.225 coeficientes não nulos.
 - Grafo: 647.441 componentes totais, das quais 40.709 não triviais.
 - Classes de cores após as rodadas 1, 2 e 3: 19.959, 87.693 e 166.853.
-- Vértices cuja cor mudou em cada rodada: 1.813.035, 1.798.650 e 1.807.620.
+- Contagens brutas de IDs de cor numericamente diferentes entre rodadas: 1.813.035, 1.798.650 e 1.807.620. **Ressalva:** como as cores são renumeradas canonicamente em cada rodada, esses números não medem divisões reais das classes; a auditoria correta da partição é realizada na 583-CS.
 - Fingerprints distintos entre componentes não triviais: 26.
 - Classes de fingerprints repetidos: 22, abrangendo 40.705 componentes.
 - Quatro componentes não triviais têm fingerprint único.

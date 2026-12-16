@@ -1,0 +1,43 @@
+name: Verify Stage 583-CM
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/borromean_stage583cm_posto_estrutural_matching_f5.py'
+      - '.github/workflows/verify-stage583cm.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: read
+
+jobs:
+  structural-rank-matching:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install sparse graph dependencies
+        run: python -m pip install --disable-pip-version-check numpy scipy
+      - name: Download audited Stage 583-CC equations
+        uses: actions/download-artifact@v4
+        with:
+          name: borromean-stage583cc-sparse-equations-f5
+          run-id: 49709895701
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: inputs
+      - name: Compute maximum bipartite matching
+        run: |
+          python scripts/borromean_stage583cm_posto_estrutural_matching_f5.py \
+            --equations inputs/borromean_stage583cc_sparse_equations_f5.jsonl.gz \
+            --output-dir artifacts
+      - name: Upload structural-rank certificate
+        uses: actions/upload-artifact@v4
+        with:
+          name: borromean-stage583cm-structural-rank-matching
+          path: artifacts/
+          if-no-files-found: error

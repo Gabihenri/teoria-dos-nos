@@ -1,0 +1,212 @@
+{
+  "stage": "583-CQ-repeated-component-rank-profile-cohorts",
+  "status": "passed",
+  "field": "F5",
+  "workflow_run_id": 49715534401,
+  "artifact_id": 16961426427,
+  "source_input_sha256": "819e2bd7e174b803576aa201c905b01dbcd073ad8f4f02fcdd7354744ebfb533",
+  "equations_compressed_sha256": "ee23e3e54046911524a7f18a9c228cbf11f96c408e3dd92d1d7cf178245f4215",
+  "scalar_rows": 1629156,
+  "global_columns": 791676,
+  "coefficient_nonzeros": 2984225,
+  "component_count": 647441,
+  "nontrivial_component_count": 40709,
+  "profile_component_coverage": 40709,
+  "distinct_exact_component_profiles": 26,
+  "repeated_profile_count": 22,
+  "global_structural_rank": 751818,
+  "global_numeric_rank_f5": 695304,
+  "global_algebraic_rank_deficit": 56514,
+  "isolated_rows": 602382,
+  "isolated_columns": 4350,
+  "ascending_reduction": {
+    "rank": 695304,
+    "dependent_nonzero_rows": 331470,
+    "contradictions": 0,
+    "eliminations": 1939205,
+    "scalar_updates": 4765167
+  },
+  "descending_reduction": {
+    "rank": 695304,
+    "dependent_nonzero_rows": 331470,
+    "contradictions": 0,
+    "eliminations": 2357404,
+    "scalar_updates": 5581637
+  },
+  "component_rank_vectors_equal_for_two_pivot_orders": true,
+  "algebraic_deficit_histogram_by_component": {
+    "0": 19845,
+    "1": 20580,
+    "69": 35,
+    "87": 105,
+    "92": 105,
+    "105": 35,
+    "2686": 3,
+    "2991": 1
+  },
+  "selected_repeated_cohorts": [
+    {
+      "count": 5415,
+      "rows": 1,
+      "columns": 2,
+      "edges": 2,
+      "structural_rank": 1,
+      "numeric_rank_f5": 1,
+      "structural_nullity": 1,
+      "deficit": 0
+    },
+    {
+      "count": 5415,
+      "rows": 2,
+      "columns": 3,
+      "edges": 4,
+      "structural_rank": 2,
+      "numeric_rank_f5": 2,
+      "structural_nullity": 1,
+      "deficit": 0
+    },
+    {
+      "count": 5235,
+      "rows": 3,
+      "columns": 4,
+      "edges": 6,
+      "structural_rank": 3,
+      "numeric_rank_f5": 3,
+      "structural_nullity": 1,
+      "deficit": 0
+    },
+    {
+      "count": 3735,
+      "rows": 4,
+      "columns": 5,
+      "edges": 8,
+      "structural_rank": 4,
+      "numeric_rank_f5": 4,
+      "structural_nullity": 1,
+      "deficit": 0
+    },
+    {
+      "count": 35,
+      "rows": 669,
+      "columns": 562,
+      "edges": 1850,
+      "structural_rank": 562,
+      "numeric_rank_f5": 475,
+      "structural_nullity": 0,
+      "deficit": 87
+    },
+    {
+      "count": 35,
+      "rows": 1144,
+      "columns": 843,
+      "edges": 3056,
+      "structural_rank": 843,
+      "numeric_rank_f5": 756,
+      "structural_nullity": 0,
+      "deficit": 87
+    },
+    {
+      "count": 35,
+      "rows": 1201,
+      "columns": 930,
+      "edges": 4564,
+      "structural_rank": 917,
+      "numeric_rank_f5": 825,
+      "structural_nullity": 13,
+      "deficit": 92
+    },
+    {
+      "count": 35,
+      "rows": 1618,
+      "columns": 1230,
+      "edges": 4500,
+      "structural_rank": 1195,
+      "numeric_rank_f5": 1090,
+      "structural_nullity": 35,
+      "deficit": 105
+    },
+    {
+      "count": 35,
+      "rows": 1619,
+      "columns": 1124,
+      "edges": 4262,
+      "structural_rank": 1124,
+      "numeric_rank_f5": 1037,
+      "structural_nullity": 0,
+      "deficit": 87
+    },
+    {
+      "count": 35,
+      "rows": 1886,
+      "columns": 1325,
+      "edges": 6576,
+      "structural_rank": 1312,
+      "numeric_rank_f5": 1220,
+      "structural_nullity": 13,
+      "deficit": 92
+    },
+    {
+      "count": 35,
+      "rows": 2382,
+      "columns": 1791,
+      "edges": 7507,
+      "structural_rank": 1674,
+      "numeric_rank_f5": 1605,
+      "structural_nullity": 117,
+      "deficit": 69
+    },
+    {
+      "count": 35,
+      "rows": 2571,
+      "columns": 1720,
+      "edges": 8588,
+      "structural_rank": 1707,
+      "numeric_rank_f5": 1615,
+      "structural_nullity": 13,
+      "deficit": 92
+    }
+  ],
+  "largest_components": [
+    {
+      "component_id": 82664,
+      "rows": 59950,
+      "columns": 49281,
+      "edges": 240468,
+      "structural_rank": 45070,
+      "numeric_rank_f5": 42079,
+      "structural_nullity": 4211,
+      "deficit": 2991
+    },
+    {
+      "component_id": 139251,
+      "rows": 60873,
+      "columns": 41870,
+      "edges": 240668,
+      "structural_rank": 41571,
+      "numeric_rank_f5": 38885,
+      "structural_nullity": 299,
+      "deficit": 2686
+    },
+    {
+      "component_id": 204307,
+      "rows": 44548,
+      "columns": 32215,
+      "edges": 183524,
+      "structural_rank": 31916,
+      "numeric_rank_f5": 29230,
+      "structural_nullity": 299,
+      "deficit": 2686
+    },
+    {
+      "component_id": 269363,
+      "rows": 28223,
+      "columns": 22560,
+      "edges": 126380,
+      "structural_rank": 22261,
+      "numeric_rank_f5": 19575,
+      "structural_nullity": 299,
+      "deficit": 2686
+    }
+  ],
+  "interpretation": "Identical seven-field profiles are not asserted to imply graph isomorphism or matrix equivalence. Exact linear algebra over F5 only; no canonical kernel basis or nonlinear conjugacy."
+}

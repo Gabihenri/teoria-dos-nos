@@ -45,7 +45,7 @@
     "artifact_id": 16974595711,
     "artifact_name": "borromean-stage583czu-global-f5-c8-holonomy",
     "artifact_zip_sha256": "bcaa70bf569b398f5c855bd6724e40f44d90b7b2dc64df60a494ec8874588d74",
-    "artifact_json_sha256": "a ser calculado após inspeção do conteúdo extraído"
+    "artifact_json_sha256": "67aa6d01080a9e7c67ba0ca9f958eb51c4a5c48db9cb5117f6dd595028227fc3"
   },
   "interpretation": {
     "exactness": "censo exato para a matriz rotulada fornecida",

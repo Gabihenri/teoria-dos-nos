@@ -192,6 +192,10 @@
   "comparison_file": "stage583cu_pairwise_comparisons.jsonl.gz",
   "witness_file": "stage583cu_isomorphism_witnesses.jsonl.gz",
   "interpretation": "Each of the 22 repeated stable-1-WL cohorts consists of one exact isomorphism class under side-preserving, stable-color-preserving, F5-edge-label-preserving graph isomorphism.",
-  "exclusions": "Four singleton WL fingerprints were not compared. No global comparison across different WL cohorts is asserted. Algorithmic non-isomorphism outcomes are not standalone formal certificates.",
-  "scope_limit": "Only exact isomorphism of coefficient-labelled bipartite incidence graphs over F5. No arbitrary matrix equivalence, nonlinear conjugacy, geometric equivalence, or lift to the original nonlinear system."
+  "exclusions": "No components omitted from global classification. VF2 comparisons were performed within the 22 repeated cohorts; four singleton fingerprints are separate classes by the isomorphism-invariant stable 1-WL fingerprint.",
+  "scope_limit": "Only exact isomorphism of coefficient-labelled bipartite incidence graphs over F5. No arbitrary matrix equivalence, nonlinear conjugacy, geometric equivalence, or lift to the original nonlinear system.",
+  "exact_isomorphism_classes_found_global": 26,
+  "repeated_cohort_exact_classes_found": 22,
+  "singleton_wl_fingerprint_classes": 4,
+  "global_classification": "26 exact labelled-graph isomorphism classes among all 40,709 nontrivial components: 22 repeated WL fingerprint cohorts each form one VF2-confirmed class; four distinct singleton stable-WL fingerprints each form a separate class, since different stable WL fingerprints preclude isomorphism."
 }

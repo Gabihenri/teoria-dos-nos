@@ -1,0 +1,38 @@
+name: Verify Stage 583-CY
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/borromean_stage583cy_cycle_space_budget.py'
+      - '.github/workflows/verify-stage583cy.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: read
+
+jobs:
+  cycle-space-budget:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Download audited Stage 583-CX artifact
+        uses: actions/download-artifact@v4
+        with:
+          name: borromean-stage583cx-class-family-structure-f5
+          run-id: 49728400052
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: inputs
+      - name: Verify cycle-space dimension budget
+        run: python scripts/borromean_stage583cy_cycle_space_budget.py --artifact-json inputs/borromean_stage583cx_class_family_structure_f5.json --source-artifact-zip-sha256 d8f286b7cbb420f600bad07ffbab7c87475751c9ce6a9ea0b30e3729a56094b4 --output-dir artifacts
+      - name: Upload cycle-space certificate
+        uses: actions/upload-artifact@v4
+        with:
+          name: borromean-stage583cy-cycle-space-budget-f5
+          path: artifacts/
+          if-no-files-found: error

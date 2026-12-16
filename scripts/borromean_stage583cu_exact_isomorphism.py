@@ -168,7 +168,7 @@ def main():
                     comparisons.write(json.dumps({
                         "cohort": cohort_index, "component": comp,
                         "representative": rep_id, "isomorphic": False
-                    }, separators=(",", ":")) + "\\n")
+                    }, separators=(",", ":")) + "\n")
                 if matched_rep is None:
                     representatives.append((comp, graph))
                 else:
@@ -181,12 +181,12 @@ def main():
                         "cohort": cohort_index, "representative_component": matched_rep,
                         "component": comp, "mapping_sha256": mapping_hash,
                         "mapping": pairs
-                    }, separators=(",", ":")) + "\\n")
+                    }, separators=(",", ":")) + "\n")
                     comparisons.write(json.dumps({
                         "cohort": cohort_index, "component": comp,
                         "representative": matched_rep, "isomorphic": True,
                         "mapping_sha256": mapping_hash, "mapping_size": len(pairs)
-                    }, separators=(",", ":")) + "\\n")
+                    }, separators=(",", ":")) + "\n")
             total_components += len(selected)
             total_exact_classes += len(representatives)
             cohort_summaries.append({

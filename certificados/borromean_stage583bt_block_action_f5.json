@@ -1,0 +1,403 @@
+{
+  "stage": "583-BT",
+  "field": "F5",
+  "basis_dimension": 1579,
+  "global_basis_rank": 1579,
+  "input_sha256": "819e2bd7e174b803576aa201c905b01dbcd073ad8f4f02fcdd7354744ebfb533",
+  "x": {
+    "nonzero_block_count": 30,
+    "total_nonzero_matrix_entries": 1868,
+    "filtration_support_violations": [],
+    "adjacent_block_ranks_4x5": [
+      [
+        73,
+        58,
+        58,
+        58,
+        58
+      ],
+      [
+        73,
+        58,
+        58,
+        58,
+        58
+      ],
+      [
+        73,
+        58,
+        58,
+        58,
+        58
+      ],
+      [
+        73,
+        58,
+        58,
+        58,
+        58
+      ]
+    ],
+    "off_diagonal_blocks": [
+      {
+        "source": [
+          0,
+          0
+        ],
+        "target": [
+          1,
+          1
+        ],
+        "rank": 2
+      },
+      {
+        "source": [
+          0,
+          0
+        ],
+        "target": [
+          1,
+          2
+        ],
+        "rank": 2
+      },
+      {
+        "source": [
+          0,
+          0
+        ],
+        "target": [
+          1,
+          3
+        ],
+        "rank": 2
+      },
+      {
+        "source": [
+          0,
+          0
+        ],
+        "target": [
+          1,
+          4
+        ],
+        "rank": 2
+      },
+      {
+        "source": [
+          0,
+          1
+        ],
+        "target": [
+          1,
+          2
+        ],
+        "rank": 9
+      },
+      {
+        "source": [
+          0,
+          1
+        ],
+        "target": [
+          1,
+          3
+        ],
+        "rank": 9
+      },
+      {
+        "source": [
+          0,
+          1
+        ],
+        "target": [
+          1,
+          4
+        ],
+        "rank": 9
+      },
+      {
+        "source": [
+          0,
+          2
+        ],
+        "target": [
+          1,
+          3
+        ],
+        "rank": 9
+      },
+      {
+        "source": [
+          0,
+          2
+        ],
+        "target": [
+          1,
+          4
+        ],
+        "rank": 9
+      },
+      {
+        "source": [
+          0,
+          3
+        ],
+        "target": [
+          1,
+          4
+        ],
+        "rank": 9
+      }
+    ]
+  },
+  "y": {
+    "nonzero_block_count": 39,
+    "total_nonzero_matrix_entries": 2361,
+    "filtration_support_violations": [],
+    "adjacent_block_ranks_5x4": [
+      [
+        71,
+        71,
+        71,
+        71
+      ],
+      [
+        58,
+        58,
+        58,
+        58
+      ],
+      [
+        58,
+        58,
+        58,
+        58
+      ],
+      [
+        58,
+        58,
+        58,
+        58
+      ],
+      [
+        58,
+        58,
+        58,
+        58
+      ]
+    ],
+    "off_diagonal_blocks": [
+      {
+        "source": [
+          0,
+          0
+        ],
+        "target": [
+          0,
+          2
+        ],
+        "rank": 4
+      },
+      {
+        "source": [
+          0,
+          0
+        ],
+        "target": [
+          0,
+          3
+        ],
+        "rank": 4
+      },
+      {
+        "source": [
+          0,
+          0
+        ],
+        "target": [
+          0,
+          4
+        ],
+        "rank": 4
+      },
+      {
+        "source": [
+          0,
+          0
+        ],
+        "target": [
+          4,
+          1
+        ],
+        "rank": 4
+      },
+      {
+        "source": [
+          0,
+          0
+        ],
+        "target": [
+          4,
+          2
+        ],
+        "rank": 3
+      },
+      {
+        "source": [
+          0,
+          0
+        ],
+        "target": [
+          4,
+          3
+        ],
+        "rank": 3
+      },
+      {
+        "source": [
+          0,
+          0
+        ],
+        "target": [
+          4,
+          4
+        ],
+        "rank": 3
+      },
+      {
+        "source": [
+          1,
+          0
+        ],
+        "target": [
+          1,
+          2
+        ],
+        "rank": 10
+      },
+      {
+        "source": [
+          1,
+          0
+        ],
+        "target": [
+          1,
+          3
+        ],
+        "rank": 10
+      },
+      {
+        "source": [
+          1,
+          0
+        ],
+        "target": [
+          1,
+          4
+        ],
+        "rank": 10
+      },
+      {
+        "source": [
+          2,
+          0
+        ],
+        "target": [
+          2,
+          2
+        ],
+        "rank": 10
+      },
+      {
+        "source": [
+          2,
+          0
+        ],
+        "target": [
+          2,
+          3
+        ],
+        "rank": 10
+      },
+      {
+        "source": [
+          2,
+          0
+        ],
+        "target": [
+          2,
+          4
+        ],
+        "rank": 10
+      },
+      {
+        "source": [
+          3,
+          0
+        ],
+        "target": [
+          3,
+          2
+        ],
+        "rank": 10
+      },
+      {
+        "source": [
+          3,
+          0
+        ],
+        "target": [
+          3,
+          3
+        ],
+        "rank": 10
+      },
+      {
+        "source": [
+          3,
+          0
+        ],
+        "target": [
+          3,
+          4
+        ],
+        "rank": 10
+      },
+      {
+        "source": [
+          4,
+          0
+        ],
+        "target": [
+          4,
+          2
+        ],
+        "rank": 10
+      },
+      {
+        "source": [
+          4,
+          0
+        ],
+        "target": [
+          4,
+          3
+        ],
+        "rank": 10
+      },
+      {
+        "source": [
+          4,
+          0
+        ],
+        "target": [
+          4,
+          4
+        ],
+        "rank": 10
+      }
+    ]
+  },
+  "interpretation": "Exact block matrices in the explicit vector-space basis of Stage 583-BS. All nonzero blocks satisfy x(C_ij) subset F_(i+1,j) and y(C_ij) subset F_(i,j+1). The off-diagonal blocks show that the chosen complements are not preserved as a one-step graded splitting. This does not by itself classify indecomposable modules."
+}

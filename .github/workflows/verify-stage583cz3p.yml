@@ -40,3 +40,5 @@ jobs:
           name: borromean-stage583cz3p-global-componentwise-c8
           path: artifacts/borromean_stage583cz3p_global_componentwise_c8.json
           if-no-files-found: error
+
+# trigger full componentwise C8 census

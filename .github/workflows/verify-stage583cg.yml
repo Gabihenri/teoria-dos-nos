@@ -1,0 +1,42 @@
+name: Verify Stage 583-CG
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/borromean_stage583cg_reducao_esparsa_global_f5.py'
+      - '.github/workflows/verify-stage583cg.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: read
+
+jobs:
+  exact-global-reduction:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Download audited Stage 583-CC equations
+        uses: actions/download-artifact@v4
+        with:
+          name: borromean-stage583cc-sparse-equations-f5
+          run-id: 49709895701
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: artifacts
+      - name: Run exact global sparse reduction twice
+        run: |
+          python scripts/borromean_stage583cg_reducao_esparsa_global_f5.py \
+            --equations-gzip artifacts/borromean_stage583cc_sparse_equations_f5.jsonl.gz \
+            --manifest artifacts/borromean_stage583cc_sparse_equations_f5.manifest.json \
+            --output artifacts/borromean_stage583cg_reducao_global_f5.json
+      - name: Upload global reduction certificate
+        uses: actions/upload-artifact@v4
+        with:
+          name: borromean-stage583cg-global-rank-certificate
+          path: artifacts/borromean_stage583cg_reducao_global_f5.json
+          if-no-files-found: error

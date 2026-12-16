@@ -1,0 +1,29 @@
+name: Borromean Stage 583-BF Joint S5xS5 Image Certificate
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage583bf_joint_s5x_s5_image.py"
+      - ".github/workflows/borromean-stage583bf-joint-s5x-s5-image.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  certify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Enumerate joint image exactly
+        run: python scripts/borromean_stage583bf_joint_s5x_s5_image.py
+      - name: Upload exact joint-image certificate
+        uses: actions/upload-artifact@v4
+        with:
+          name: borromean-stage583bf-joint-s5x-s5-image
+          path: certificados/borromean_stage583bf_joint_s5x_s5_image.json
+          if-no-files-found: error

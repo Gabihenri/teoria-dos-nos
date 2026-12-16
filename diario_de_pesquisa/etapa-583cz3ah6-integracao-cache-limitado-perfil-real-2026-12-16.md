@@ -434,3 +434,5 @@ Interpretação limitada: evidência real favorável à seleção direta nos 604
 Após a auditoria inicial de 604 joins, ampliei `profile_component_limit` de 64 para 256, preservando a seleção sistemática ao longo da ordenação por tamanho dos componentes e até 32 fatias de caminhos igualmente espaçadas por componente. O objetivo é aumentar a cobertura dos estratos de tamanho sem afirmar amostragem aleatória. O workflow ainda usa `--profile-real 32`; portanto, o teto teórico é 8.192 joins, sujeito a componentes/fatias sem joins admissíveis.
 
 Commit `99268182f038caae54afa3478de3a12c0f7e957e`. Runs `49800913110` (perfil real) e `49800913142` (testes) foram disparados. A execução real ainda está em andamento; a regra shape-aware permanece experimental. A amostra anterior (55 componentes, 604 joins) e a nova rodada não devem ser combinadas como observações independentes, pois são determinísticas e potencialmente sobrepostas.
+
+A CI de testes para a ampliação de amostra concluiu com sucesso no run `49800913142`. O perfil real ampliado `49800913110` permanece em execução na etapa de reconstrução da proveniência; ainda sem artifact. Nenhum novo censo global foi iniciado.

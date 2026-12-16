@@ -1,7 +1,7 @@
 # Etapa 583-CC — exportação esparsa do sistema acoplado de gauge
 
 **Data:** 16/12/2026  
-**Estado:** implementação publicada; execução e homologação pela CI pendentes.
+**Estado:** implementação publicada; primeira execução da CI falhou por ausência de uma entrada de origem obrigatória; etapa não homologada.
 
 ## 1. Objetivo
 
@@ -29,7 +29,7 @@ A reconstrução parte dos módulos de Fox e das ações no quociente, sem depen
 
 ## 5. Limites
 
-Esta etapa exporta o sistema, mas não executa eliminação. Não afirma posto, consistência, nulidade, dimensão afim nem existência de conjugador. A homologação depende da CI produzir o artefato e do hash ser reproduzível. O custo de armazenamento, tempo e memória deverá ser observado antes de qualquer escalonamento global.
+Esta etapa exporta o sistema, mas não executa eliminação. Não afirma posto, consistência, nulidade, dimensão afim nem existência de conjugador. A primeira execução (run 49709174071) falhou antes da exportação: o módulo `borromean_stage583bk_f5_fox_module.py` tenta ler `stage583bg_inputs.txt` na raiz, mas esse arquivo não está presente no checkout de `main`. Assim, a reconstrução do módulo e a geração do JSONL não foram executadas. A falha é de disponibilidade/reprodutibilidade da entrada, não evidência sobre o sistema matemático. A etapa não está homologada. Antes de repetir a exportação, é necessário recuperar e versionar a entrada original ou fornecer um artefato imutável com hash e instruções verificáveis de obtenção. O custo de armazenamento, tempo e memória deverá ser observado antes de qualquer escalonamento global.
 
 ## 6. Reprodutibilidade
 

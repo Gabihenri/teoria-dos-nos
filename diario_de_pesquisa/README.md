@@ -1,6 +1,7 @@
-- [Etapa 583-CC — exportação esparsa do sistema acoplado de gauge — 16/12/2026](etapa-583cc-exportacao-equacoes-esparsas-gauge-f5-2026-12-16.md) — fonte arquivada restaurada, hash-gate e auditoria independente JSONL adicionados; execução CI ainda não confirmada.
+- [Etapa 583-CD — auditoria independente dos artefatos esparsos sobre F5 — 16/12/2026](etapa-583cd-auditoria-independente-sistema-esparso-f5-2026-12-16.md) — auditoria cruzada aprovada: 791.676 colunas, 1.629.156 linhas, 2.984.225 coeficientes; redução ainda não realizada.
+- [Etapa 583-CC — exportação esparsa do sistema acoplado de gauge — 16/12/2026](etapa-583cc-exportacao-equacoes-esparsas-gauge-f5-2026-12-16.md) — homologada na CI 49709895701; artefato validado pela auditoria independente 583-CD.
+- [Etapa 583-CB — catálogo determinístico das colunas compartilhadas de gauge — 16/12/2026](etapa-583cb-catalogo-colunas-gauge-f5-2026-12-16.md) — homologada na CI 49709988807; 791.676 IDs globais compartilhados e JSONL validado.
 
-- [Etapa 583-CB — catálogo determinístico das colunas compartilhadas de gauge — 16/12/2026](etapa-583cb-catalogo-colunas-gauge-f5-2026-12-16.md) — identidade global única para as 791.676 incógnitas; coeficientes e linhas ainda não exportados. CI pendente.
 
 - [Etapa 583-CA — auditoria de suficiência dos dados para propagação afim — 16/12/2026](etapa-583ca-perfil-graduado-gauge-f5-2026-12-16.md) — certificado agregado validado; exportação coeficiente-a-coeficiente ainda necessária para escalonamento afim. CI pendente.
 

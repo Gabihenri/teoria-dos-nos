@@ -314,7 +314,7 @@ inline PairStates packed_pair_state_census_sorted(
         std::uint32_t a_forbidden_row,std::uint32_t a_forbidden_col,
         std::size_t b_begin,std::size_t b_end,
         std::uint32_t b_forbidden_row,std::uint32_t b_forbidden_col) {
-    constexpr std::size_t DIRECT_PRODUCT_LIMIT=256;
+    constexpr std::size_t DIRECT_PRODUCT_LIMIT=1024;
     if(a_begin>a_end || b_begin>b_end || a_end>row_sorted.size() ||
        b_end>row_sorted.size() || a_end>col_sorted.size() ||
        b_end>col_sorted.size())

@@ -42,10 +42,10 @@ jobs:
           gzip -dc inputs/borromean_stage583cc_sparse_equations_f5.jsonl.gz > inputs/equations.jsonl
       - name: Compile AH.6 real-join profiler
         run: g++ -O3 -std=c++20 -march=native -pipe scripts/borromean_stage583cz3ah6_global_joint_census.cpp -o /tmp/stage583cz3ah6_profile
-      - name: Profile up to eight joins across evenly spaced path slices in each sampled component
+      - name: Profile up to 32 joins across evenly spaced path slices in each sampled component
         run: |
           mkdir -p artifacts
-          /tmp/stage583cz3ah6_profile inputs/equations.jsonl artifacts/edge-provenance.jsonl --profile-real 8 > artifacts/ah6_real_join_profile.json
+          /tmp/stage583cz3ah6_profile inputs/equations.jsonl artifacts/edge-provenance.jsonl --profile-real 32 > artifacts/ah6_real_join_profile.json
           python -m json.tool artifacts/ah6_real_join_profile.json
           python - <<'PY'
           import json

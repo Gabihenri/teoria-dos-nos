@@ -1,6 +1,7 @@
-# Teoria dos Nós
+# Nós, enlaces e estruturas combinatório-algébricas: fundamentos topológicos e auditoria computacional de uma construção associada aos Borromeanos
 
 **Autor:** Leandro Sabino dos Santos  
+**Título adotado em:** 16/12/2026  
 **Status:** estudo em andamento
 
 ## Objetivo
@@ -17,7 +18,8 @@ Este repositório documenta definições, resultados, demonstrações, experimen
 
 ## Mapa de navegação
 
-- [Propostas de nome para o estudo](diario_de_pesquisa/propostas-de-nome-do-estudo-2026-12-16.md) — opções para decisão do autor; repositório e chat não foram renomeados.
+- [Registro da decisão de título](diario_de_pesquisa/decisao-titulo-estudo-2026-12-16.md) — Opção E escolhida pelo autor em 16/12/2026; o nome do repositório e do chat permanece inalterado.
+- [Propostas de nome para o estudo](diario_de_pesquisa/propostas-de-nome-do-estudo-2026-12-16.md) — histórico das opções consideradas.
 - [Marco de síntese](diario_de_pesquisa/sintese-geral-estado-literatura-conjecturas-e-fechamento-2026-12-16.md) — estado da pesquisa, literatura, conjecturas e critério de parada.
 
 - [Índice-mestre](indice-mestre.md) — organização geral e percurso de estudo.

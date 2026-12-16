@@ -67,3 +67,12 @@ Os termos célula-a-célula assinados mostram compensações internas que não a
 ## Estado de validação da versão com rótulos canônicos
 
 A primeira execução AH.7.8 passou com a implementação matemática corrigida. Em seguida, os 30 rótulos canônicos D8 foram incorporados diretamente à saída do script para tornar o artefato autoexplicativo. A CI disparada por essa alteração de rótulos (`49905354852`) ainda estava em fila no momento deste registro; os valores acima provêm do artefato da execução aprovada anterior, cujos cálculos são idênticos e diferem apenas por não repetir os nomes canônicos em cada linha.
+
+
+### Homologação final da saída com rótulos canônicos
+
+A CI final [49905354852](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49905354852) concluiu com sucesso após incorporar os 30 rótulos canônicos D8 ao JSON. Artefato final: `17049086470`; SHA-256 ZIP `c31eea26a19c89b0bfc82e73c4a98c9da48379658a88c5770f828007bc390ee9`; SHA-256 JSON `ca7eeb385eedfdb04e4104ced3f0a8a5678086348b8f8a80cada5ba12fee050b`, conferido contra o manifesto interno.
+
+A CI final executou com sucesso os quatro testes sintéticos, baixou o censo AH.7.1 fixo, calculou a decomposição e publicou o artefato. Os valores acima foram conferidos no artefato final, agora com `canonical_word` em cada classe D8.
+
+Conclusão homologada: no complemento de MI local nula, a classe `00101101` contribui 0,009589733059 bits e `00000000` contribui 0,001378621124 bits em H={1,4}; H={2,3} tem MI condicional zero. Globalmente, `00000000` e `11111111` são as duas classes dominantes nas duas holonomias. As somas de contribuições KL por D8 reproduzem as MI condicionais, com resíduos inferiores a 10^-12 bits.

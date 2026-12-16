@@ -1,38 +1,44 @@
-# Etapa 583-CA — perfil graduado das dependências do sistema global de gauge
+# Etapa 583-CA — auditoria de suficiência dos dados para propagação afim
 
 **Data:** 16/12/2026  
-**Estado:** verificação computacional automatizada; interpretação estrutural restrita.
+**Estado:** auditoria automatizada do certificado agregado da Etapa 583-BZ.
 
 ## 1. Objetivo
 
-Dar continuidade à decomposição triangular da Etapa 583-BZ, quantificando por grau total de deslocamento o tamanho de cada camada do sistema global acoplado. O objetivo imediato é organizar a futura propagação afim sem confundir ordem triangular com solução.
+Determinar se o certificado publicado na Etapa 583-BZ contém os dados necessários para executar, de forma exata e reproduzível, a propagação dos espaços afins de soluções por grau de deslocamento.
 
-## 2. Método
+## 2. Verificações
 
-O verificador lê o certificado homologado da Etapa 583-BZ e reagrupa as variáveis de gauge e as equações por grau (q=|d|_1). Para cada camada, calcula o número acumulado de variáveis de gauge em graus estritamente menores. Confere novamente os totais globais e as incidências entre blocos.
+O verificador reabre o certificado de origem e confirma:
+- dimensão da base: 1.579;
+- variáveis globais de gauge: 791.676;
+- equações escalares: 1.629.156;
+- incidências reais entre blocos de operador e gauge: 711;
+- verificações de deslocamentos distintos: 411.
 
-A checagem usa aritmética inteira para contagens e validações estruturais; não executa eliminação sobre a matriz global.
+Em seguida, audita a presença de dados granulares: variáveis identificadas por deslocamento, equações separadas por grau, linhas esparsas com coeficientes e termos independentes, e mapa de colunas compartilhadas entre X e Y.
 
-## 3. Resultado e interpretação
+## 3. Resultado
 
-O perfil graduado registra, camada a camada:
-- variáveis de gauge disponíveis de graus anteriores;
-- equações escalares de X e Y;
-- blocos de saída e incidências não nulas de cada operador.
+O certificado atualmente publicado é um resumo estrutural agregado. Ele confirma as contagens e a triangularidade demonstradas anteriormente, mas não contém as linhas de coeficientes nem a decomposição das variáveis por grau em formato suficiente para escalonamento afim.
 
-Os totais devem coincidir com o certificado de origem: 791.676 variáveis globais, 1.629.156 equações escalares e 711 incidências reais entre blocos de operador e gauge. O escalonamento é compatível com a dependência estrita em grau menor estabelecida na Etapa 583-BZ.
+Portanto, não é legítimo deduzir posto por camada, consistência ou dimensão do espaço de soluções a partir desse resumo.
 
-## 4. Limites
+## 4. Próximo requisito técnico
 
-Esta etapa **não** resolve o sistema afim, não calcula o posto, não prova consistência e não determina a dimensão do espaço de soluções. O número de variáveis elegíveis numa camada é apenas uma contagem de disponibilidade estrutural, não o posto nem o número de variáveis efetivamente independentes naquela camada.
+A construção que gera o sistema global deverá exportar:
+1. identificadores de variáveis de gauge indexados pelo deslocamento, com identidade única compartilhada por X e Y;
+2. linhas esparsas completas, incluindo termos independentes;
+3. metadados de célula de origem/destino, operador e grau total;
+4. ordenação determinística e hashes das entradas.
 
-A próxima etapa deverá construir e testar a propagação exata dos espaços afins, mantendo as mesmas variáveis de gauge compartilhadas por X e Y. A viabilidade de memória e preenchimento precisa ser medida antes de escalar para o sistema completo.
+Somente depois dessa exportação será apropriado iniciar a eliminação exata por camadas, medindo preenchimento e memória.
 
 ## 5. Reprodutibilidade
 
 - Script: `scripts/borromean_stage583ca_perfil_graduado_f5.py`.
 - Entrada: `certificados/borromean_stage583bz_triangular_gauge_f5.json`.
-- Saída: `certificados/borromean_stage583ca_perfil_graduado_f5.json`.
+- Saída: `certificados/borromean_stage583ca_auditoria_propagacao_f5.json`.
 - Workflow: será registrado após a execução da CI.
 
 ## 6. Ressalvas gerais

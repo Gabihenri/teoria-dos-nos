@@ -124,3 +124,5 @@ def main():
 if __name__=="__main__":main()
 
 # Exhaustive domain: C(22,3)=1,540 unordered triples per holonomy.
+
+# Workflow label aligned with the audited third-order finite-difference statistic.

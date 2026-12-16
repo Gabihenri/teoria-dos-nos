@@ -1,5 +1,6 @@
-- [Etapa 583-CE — decomposição em componentes do grafo bipartido sobre F5 — 16/12/2026](etapa-583ce-componentes-bipartidos-sistema-f5-2026-12-16.md) — 40.709 componentes; uma única componente contém RHS não nulo; análise de posto ainda não iniciada.
-- [Etapa 583-CD — auditoria independente dos artefatos esparsos sobre F5 — 16/12/2026](etapa-583cd-auditoria-independente-sistema-esparso-f5-2026-12-16.md) — auditoria cruzada independente aprovada; sistema estruturalmente íntegro, sem conclusão de consistência.
+- [Etapa 583-CF — redução exata da componente não homogênea sobre F5 — 16/12/2026](etapa-583cf-reducao-componente-nao-homogenea-f5-2026-12-16.md) — posto local 42.079, nulidade local 7.202; sistema linear global consistente; posto/nulidade globais pendentes.
+- [Etapa 583-CE — decomposição em componentes do grafo bipartido sobre F5 — 16/12/2026](etapa-583ce-componentes-bipartidos-sistema-f5-2026-12-16.md) — 40.709 componentes independentes; RHS não nulo concentrado em uma única componente.
+- [Etapa 583-CD — auditoria independente dos artefatos esparsos sobre F5 — 16/12/2026](etapa-583cd-auditoria-independente-sistema-esparso-f5-2026-12-16.md) — auditoria cruzada independente aprovada; integridade e estrutura dos dados confirmadas.
 - [Etapa 583-CC — exportação esparsa do sistema acoplado de gauge — 16/12/2026](etapa-583cc-exportacao-equacoes-esparsas-gauge-f5-2026-12-16.md) — homologada na CI 49709895701; artefato validado pela auditoria independente 583-CD.
 - [Etapa 583-CB — catálogo determinístico das colunas compartilhadas de gauge — 16/12/2026](etapa-583cb-catalogo-colunas-gauge-f5-2026-12-16.md) — homologada na CI 49709988807; 791.676 IDs globais compartilhados e JSONL validado.
 

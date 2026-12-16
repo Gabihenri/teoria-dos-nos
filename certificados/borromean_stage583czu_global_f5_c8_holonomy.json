@@ -1,0 +1,59 @@
+{
+  "stage": "583-CZ.3-U",
+  "title": "Censo global ponderado de holonomia F5 em ciclos C8",
+  "status": "homologada_em_uma_execucao_CI; reproducibilidade_independente_pendente",
+  "source": {
+    "artifact": "borromean-stage583cc-sparse-equations-f5",
+    "workflow_run": 49709895701,
+    "sha256_gzip": "ee23e3e54046911524a7f18a9c228cbf11f96c408e3dd92d1d7cf178245f4215",
+    "rows": 1629156,
+    "columns": 791676,
+    "nonzero_coefficients": 2984225,
+    "field": "F5"
+  },
+  "method": {
+    "path_signature": "s(P)=a(Ra,C1)*a(R1,Ca)/a(Ra,Ca) mod 5",
+    "holonomy": "h(C)=s(P)*s(Q)/(x1*x2) mod 5",
+    "equivalence_classes": [
+      "{1,4}",
+      "{2,3}"
+    ],
+    "counting": "convolução de assinaturas em F5* com inclusão-exclusão exata por linha, coluna e par de vértices internos; extremos opostos excluídos antes da agregação",
+    "direct_oracle_checks": 10000
+  },
+  "result": {
+    "components_with_paths": 35294,
+    "simple_length3_paths": 188735227,
+    "distinct_endpoint_pairs": 41436748,
+    "candidate_endpoint_pair_joins": 747421394,
+    "valid_decompositions": 629743355272,
+    "C8_total": 157435838818,
+    "C8_class_1_4": 98306121241,
+    "C8_class_2_3": 59129717577
+  },
+  "performance": {
+    "maximum_component_paths": 26626772,
+    "maximum_component_endpoint_pairs": 6689209,
+    "maximum_component_candidate_joins": 151431985,
+    "elapsed_ms": 422016,
+    "peak_rss_KiB": 1050704
+  },
+  "verification": {
+    "workflow_run": 49743939812,
+    "job": 153238946995,
+    "conclusion": "success",
+    "artifact_id": 16974595711,
+    "artifact_name": "borromean-stage583czu-global-f5-c8-holonomy",
+    "artifact_zip_sha256": "bcaa70bf569b398f5c855bd6724e40f44d90b7b2dc64df60a494ec8874588d74",
+    "artifact_json_sha256": "a ser calculado após inspeção do conteúdo extraído"
+  },
+  "interpretation": {
+    "exactness": "censo exato para a matriz rotulada fornecida",
+    "caveat": "não constitui, sem prova adicional, invariante topológico do enlace Borromeano",
+    "arithmetic_checks": {
+      "classes_sum_to_C8_total": true,
+      "decompositions_divisible_by_four": true,
+      "decompositions_over_four": 157435838818
+    }
+  }
+}

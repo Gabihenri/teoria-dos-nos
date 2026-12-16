@@ -91,7 +91,7 @@ jobs:
             --ab inputs-ab/borromean_stage583czab_component_invariants.json \
             --ah716 inputs-ah716/borromean_stage583cz3ah7_16_profile_isomorphism_bijection.json \
             --ah717 inputs-ah717/borromean_stage583cz3ah7_17_c8_matrix_class_invariance.json \
-            --ah720 inputs-ah720/borromean_stage583cz3ah7_20_class-d8-kl.json \
+            --ah720 inputs-ah720/borromean_stage583cz3ah7_20_class_d8_kl.json \
             --ah37 inputs-ah737/borromean_stage583cz3ah7_37_one_swap_extremal_neighborhood.json \
             --ah42 inputs-ah742/borromean_stage583cz3ah7_42_exact_rational_i6_support.json \
             --output artifacts/borromean_stage583cz3ah7_43_pairwise_zero_mass_cancellation.json

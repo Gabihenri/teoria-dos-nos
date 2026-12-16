@@ -1,0 +1,23 @@
+name: Verify Stage 583-CZ.3-L endpoint-disjoint identity
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'tests/test_stage583cz3l_exhaustive_disjoint_pairs.py'
+      - '.github/workflows/verify-stage583cz3l.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  exhaustive-disjoint-pairs:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Exhaustive endpoint and internal-disjointness oracle
+        run: python tests/test_stage583cz3l_exhaustive_disjoint_pairs.py
+
+# trigger for exact exhaustive endpoint-disjointness validation

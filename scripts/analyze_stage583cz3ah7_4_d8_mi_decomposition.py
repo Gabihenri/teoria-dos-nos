@@ -103,9 +103,7 @@ def analyze(data):
         "status": "validated", "component_count": len(components),
         "components_with_positive_C8": sum(1 for x in components if x["C8_total"] > 0),
         "components_with_positive_local_MI": sum(
-            1 for x in components if x["C8_total"] > 0 and
-            mutual_information([[0,0] for _ in range(30)]) >= 0) if False else
-            sum(1 for x in components if x["C8_total"] > 0 and component_mi(x) > 1e-15),
+            1 for x in components if x["C8_total"] > 0 and component_mi(x) > 1e-15),
         "groups": profiles,
         "interpretation_limit": "The row-wise KL terms add to MI within each group. Group MIs themselves are not additive across the partition. Descriptive only; no IID or topological invariance claim."
     }

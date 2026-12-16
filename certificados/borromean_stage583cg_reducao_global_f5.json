@@ -1,0 +1,43 @@
+{
+  "stage": "583-CG-global-sparse-reduction",
+  "status": "passed",
+  "field": "F5",
+  "source_input_sha256": "819e2bd7e174b803576aa201c905b01dbcd073ad8f4f02fcdd7354744ebfb533",
+  "equations_uncompressed_sha256": "eb071d35f21214b5fc0200b352e4b5636526091db13acf12854640e9fc6c3eb2",
+  "equations_compressed_sha256": "ee23e3e54046911524a7f18a9c228cbf11f96c408e3dd92d1d7cf178245f4215",
+  "total_columns": 791676,
+  "total_rows": 1629156,
+  "coefficient_nonzeros": 2984225,
+  "ascending_tie_break": {
+    "pivot_order": "ascending",
+    "rank": 695304,
+    "dependent_nonzero_rows": 331470,
+    "contradictions": [],
+    "active_free_columns": 92022,
+    "isolated_columns": 4350,
+    "global_nullity": 96372,
+    "zero_coefficient_rows": 602382,
+    "peak_active_nonzeros": 2984225,
+    "row_eliminations": 1939205,
+    "scalar_updates": 4765167,
+    "pivot_sequence_sha256": "f1a4daa8a0c1a3fe02b41ffe9d35f63d17f08f4e0db51179164e92d30e100d55"
+  },
+  "descending_tie_break": {
+    "pivot_order": "descending",
+    "rank": 695304,
+    "dependent_nonzero_rows": 331470,
+    "contradictions": [],
+    "active_free_columns": 92022,
+    "isolated_columns": 4350,
+    "global_nullity": 96372,
+    "zero_coefficient_rows": 602382,
+    "peak_active_nonzeros": 2984225,
+    "row_eliminations": 2357404,
+    "scalar_updates": 5581637,
+    "pivot_sequence_sha256": "d9375d0eeb99ffc646c916dc71a739f516ac4bfcdfa56b86ca86eeea18dd612a"
+  },
+  "global_rank": 695304,
+  "global_nullity": 96372,
+  "consistency": "consistent: both exact reductions produced no contradictory zero row",
+  "scope_limit": "Exact rank and consistency of the full exported linear system over F5 only; no nonlinear conjugacy conclusion."
+}

@@ -1,0 +1,49 @@
+name: Borromean Stage 583-BG Split Group Algebra Fox Test
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage583bg_split_group_algebra_fox.py"
+      - "scripts/borromean_stage583bg_prepare_candidates.py"
+      - ".github/workflows/borromean-stage583bg-split-group-algebra-fox.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install numerical backend
+        run: python -m pip install numpy
+      - name: Download Stage 582 candidate archive
+        uses: actions/download-artifact@v4
+        with:
+          name: borromean-stage582-s4-conjugated-filter
+          run-id: 49638601743
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: stage582_artifact
+      - name: Download Stage 583-F survivor certificate
+        uses: actions/download-artifact@v4
+        with:
+          name: borromean-stage583f-s5-finite-quotient-obstruction
+          run-id: 49646800907
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: stage583f_artifact
+      - name: Reconstruct all 612 candidate relator images
+        run: python scripts/borromean_stage583bg_prepare_candidates.py
+      - name: Compute split semisimple blockwise Fox modules
+        run: python scripts/borromean_stage583bg_split_group_algebra_fox.py
+      - name: Upload Stage 583-BG certificate
+        uses: actions/upload-artifact@v4
+        with:
+          name: borromean-stage583bg-split-group-algebra-fox
+          path: certificados/borromean_stage583bg_split_group_algebra_fox.json
+          if-no-files-found: error

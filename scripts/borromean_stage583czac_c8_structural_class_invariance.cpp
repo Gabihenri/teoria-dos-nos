@@ -171,3 +171,5 @@ int main(int argc,char**argv){
 // Trigger CI for Etapa 583-CZ.3-AA component provenance certificate.
 
 // Independent reproduction trigger: provenance certificate root partition and pair multiplicities.
+
+// Independent reproduction trigger: AC certificate re-execution on a separate GitHub Actions runner.

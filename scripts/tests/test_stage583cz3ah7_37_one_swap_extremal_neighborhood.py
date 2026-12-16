@@ -3,7 +3,7 @@ P=pathlib.Path(__file__).parents[1]/"analyze_stage583cz3ah7_37_one_swap_extremal
 s=importlib.util.spec_from_file_location("ah737",P);m=importlib.util.module_from_spec(s);s.loader.exec_module(m)
 class AH737Tests(unittest.TestCase):
  def test_exactly_ninety_neighbors(self):
-  universe={f"P{i:02d}" for i in range(1,23)}
+  universe=set(m.CENTER)|{"P13"}|{f"X{i:02d}" for i in range(1,16)}
   n=m.one_swap_neighbors(m.CENTER,universe,"P13")
   self.assertEqual(len(n),90)
  def test_all_neighbors_are_one_swap_and_protect_witness(self):

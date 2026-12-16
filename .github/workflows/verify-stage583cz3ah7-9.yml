@@ -1,0 +1,42 @@
+name: Verify Stage 583-CZ.3-AH.7.9 component KL concentration
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/analyze_stage583cz3ah7_9_kl_component_concentration.py"
+      - "scripts/tests/test_stage583cz3ah7_9_kl_component_concentration.py"
+      - ".github/workflows/verify-stage583cz3ah7-9.yml"
+  workflow_dispatch:
+permissions:
+  actions: read
+  contents: read
+jobs:
+  analyze-ah7-9:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run synthetic controls
+        run: python -m unittest discover -s scripts/tests -p "test_stage583cz3ah7_9_kl_component_concentration.py" -v
+      - name: Download validated AH.7.1 census
+        uses: actions/download-artifact@v4
+        with:
+          name: borromean-stage583cz3ah7-1-component-joint-census
+          run-id: 49803451685
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          repository: Gabihenri/teoria-dos-nos
+          path: inputs
+      - name: Compute component concentration
+        run: |
+          mkdir -p artifacts
+          python scripts/analyze_stage583cz3ah7_9_kl_component_concentration.py inputs/borromean_stage583cz3ah7_1_component_joint_census.json --output artifacts/borromean_stage583cz3ah7_9_kl_component_concentration.json
+          python -m json.tool artifacts/borromean_stage583cz3ah7_9_kl_component_concentration.json > /dev/null
+          sha256sum artifacts/borromean_stage583cz3ah7_9_kl_component_concentration.json > artifacts/borromean_stage583cz3ah7_9_kl_component_concentration.sha256
+      - name: Upload reproducible AH.7.9 analysis
+        uses: actions/upload-artifact@v4
+        with:
+          name: borromean-stage583cz3ah7-9-kl-component-concentration
+          path: artifacts/borromean_stage583cz3ah7_9_kl_component_concentration.*
+          if-no-files-found: error

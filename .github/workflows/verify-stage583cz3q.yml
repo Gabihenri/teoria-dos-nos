@@ -32,3 +32,5 @@ jobs:
 # trigger algebraic holonomy verifier
 
 # rerun after cycle edge ordering correction
+
+# rerun after inverse-class canonicalization fix

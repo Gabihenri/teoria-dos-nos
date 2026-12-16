@@ -18,13 +18,13 @@ static Stats measure(const vector<vector<uint32_t>>& adj) {
  return s;
 }
 int main(int argc,char**argv){
- if(argc!=2)return 2; ifstream in(argv[1]); if(!in)return 3;
+ if(argc!=2){return 2;}\n ifstream in(argv[1]); if(!in){return 3;}
  constexpr uint32_t R=1629156,C=791676,N=R+C; vector<vector<uint32_t>> adj(N); string line; uint64_t rows=0,edges=0;
  while(getline(in,line)){
-  auto p=line.find("\"coefficients\":["); if(p==string::npos)return 4; p+=16;
+  auto p=line.find("\"coefficients\":["); if(p==string::npos){return 4;}\n  p+=16;
   while(p<line.size()&&line[p]!=']'){
    if(line[p]=='['){++p;while(p<line.size()&&(line[p]==' '||line[p]==','))++p;uint64_t c=0;while(p<line.size()&&isdigit((unsigned char)line[p]))c=c*10+(line[p++]-'0');if(c>=C)return 5;
-    while(p<line.size()&&line[p]!=',')++p;++p;while(p<line.size()&&isdigit((unsigned char)line[p]))++p;while(p<line.size()&&line[p]!=']')++p;++p;
+    while(p<line.size()&&line[p]!=','){++p;}\n    ++p; while(p<line.size()&&isdigit((unsigned char)line[p])){++p;} while(p<line.size()&&line[p]!=']'){++p;} ++p;
     adj[rows].push_back(R+c);adj[R+c].push_back((uint32_t)rows);++edges;
    }else ++p;
   }++rows;

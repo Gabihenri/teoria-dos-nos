@@ -19,22 +19,19 @@ static void check(vector<uint64_t> a,vector<uint64_t> b,uint32_t afr,uint32_t af
  rows.insert(rows.end(),b.begin(),b.end()); cols.insert(cols.end(),bc.begin(),bc.end());
  const auto ref=ah3::packed_pair_state_census_sorted(rows,cols,ab,ae,afr,afc,bb,be,bfr,bfc);
  const auto general=ah3::packed_pair_state_census_sorted_general(rows,cols,ab,ae,afr,afc,bb,be,bfr,bfc);
- if(ref!=general){cerr<<"small-slice direct/general 32x32 mismatch
-";abort();}
+ if(ref!=general){cerr<<"small-slice direct/general 32x32 mismatch\\n";abort();}
  const auto ca=ah6cache::CachedPath::build(rows,cols,ab,ae);
  const auto cb=ah6cache::CachedPath::build(rows,cols,bb,be);
  const auto got=ah6cache::census(ca,cb,afr,afc,bfr,bfc);
  if(ref!=got){
    for(int x=0;x<32;++x)for(int y=0;y<32;++y)if(ref[x][y]!=got[x][y]){
      cerr<<"32x32 mismatch state="<<x<<","<<y<<" ref="<<ref[x][y]<<" got="<<got[x][y]
-         <<" slices="<<a.size()<<","<<b.size()<<" forbidden="<<afr<<","<<afc<<";"<<bfr<<","<<bfc<<"
-";
+         <<" slices="<<a.size()<<","<<b.size()<<" forbidden="<<afr<<","<<afc<<";"<<bfr<<","<<bfc<<"\\n";
      abort();
    }
  }
  const auto e12=uint8_t(1),e21=uint8_t(2),bit12=uint8_t(1),bit21=uint8_t(0);
- if(ah3::classify(ref,e12,bit12,e21,bit21)!=ah3::classify(got,e12,bit12,e21,bit21)){cerr<<"30x2 mismatch
-";abort();}
+ if(ah3::classify(ref,e12,bit12,e21,bit21)!=ah3::classify(got,e12,bit12,e21,bit21)){cerr<<"30x2 mismatch\\n";abort();}
 }
 
 static void check_component_cache(){
@@ -70,8 +67,7 @@ int main(){
     ah3::packed_pair_state_uses_direct(20,99) ||
     ah3::packed_pair_state_uses_direct(33,64) ||
     !ah3::packed_pair_state_uses_direct(0,128)) {
-   cerr<<"AH.6 shape-aware dispatch predicate mismatch
-"; return 3;
+   cerr<<"AH.6 shape-aware dispatch predicate mismatch\\n"; return 3;
  }
 
  check_component_cache();
@@ -104,6 +100,5 @@ int main(){
    uint32_t afr=rng()%9,afc=rng()%9,bfr=rng()%9,bfc=rng()%9;
    check(a,b,afr,afc,bfr,bfc);
  }
- cout<<"AH.6 cached kernel: 501 differential cases passed (32x32 and 30x2); direct/general kernel (including shape-aware 1024/1536/2048/2112 dispatch cases), bounded cache reuse/bypass and small-slice fallback passed.
-";
+ cout<<"AH.6 cached kernel: 501 differential cases passed (32x32 and 30x2); direct/general kernel (including shape-aware 1024/1536/2048/2112 dispatch cases), bounded cache reuse/bypass and small-slice fallback passed.\n";
 }

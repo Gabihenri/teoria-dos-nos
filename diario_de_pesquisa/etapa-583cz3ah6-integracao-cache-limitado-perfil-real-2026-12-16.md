@@ -330,3 +330,5 @@ Alteração experimental aplicada:
 - benchmark de sobreposição inclui também 33×32 para observar o primeiro ponto acima da fronteira.
 
 Commits: `824845c80a5df125c8ff16e28c6adadff26216a1`, `c8671cd0deaa3d78bff929ca2b672b75be29bbc8`, `439828391f01bf5847486161b192973a13528318`. As CIs desses commits estão em execução na última atualização; a alteração permanece experimental até aprovação de todos os testes. Não foi alterada a branch main, nem iniciado o censo global AH.6.
+
+A CI do despacho atualizado foi aprovada nos runs `49799497839` e `49799508401`; o benchmark ampliado com a fronteira explícita foi aprovado em `49799525221`. Os testes confirmam a nova fronteira 1.024/1.056 sem divergência. No benchmark com quatro padrões, produto 1.056 (33×32), o kernel direto ainda foi mais rápido em todos os padrões: disjunto (geral/direto 1,68×), linhas (2,15×), colunas (2,09×) e coordenadas (3,37×). Isso não significa que todo produto acima de 1.024 favoreça direto: em 2.048, o disjunto favoreceu geral, enquanto os padrões com sobreposição favoreceram direto. A heurística 1.024 permanece uma escolha conservadora até mapear formatos intermediários em todos os padrões.

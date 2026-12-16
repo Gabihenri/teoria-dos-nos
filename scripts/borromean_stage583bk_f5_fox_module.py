@@ -86,8 +86,6 @@ def fox_blocks(word):
             prefix = h
         rowperm = point_permutation(h)
         block = blocks[j]
-        for r, rr in enumerate(rowperm):
-            key = rr*N + r  # temporary placeholder; overwritten below
         # Add the full permutation matrix rho(h), with sign.
         for col, rr in enumerate(rowperm):
             key = rr*N + col
@@ -174,9 +172,13 @@ def check_fundamental_identity(word, blocks, endpoint):
     lhs = {}
     for j, block in enumerate(blocks):
         pmap = point_permutation(IMAGE_PAIRS[j])
+        invmap = [0]*N
+        for old, new in enumerate(pmap):
+            invmap[new] = old
         for key, value in block.items():
             row, col = divmod(key, N)
-            k1 = pmap[row]*N + col
+            # Right multiplication D_j (rho(x_j)-I) permutes columns.
+            k1 = row*N + invmap[col]
             lhs[k1] = lhs.get(k1, 0) + value
             lhs[key] = lhs.get(key, 0) - value
     rhs = {}

@@ -43,3 +43,5 @@ jobs:
           name: borromean-stage583cz3a-path-feasibility
           path: artifacts/borromean_stage583cz3a_length4_path_feasibility.json
           if-no-files-found: error
+
+# CI audit: stage 583-CZ.3-A

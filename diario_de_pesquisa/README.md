@@ -934,3 +934,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa 392 — módulo de syzygies bilaterais e interseção dos ideais truncados — 15/12/2026](etapa-392-modulo-syzygies-bilaterais-grau-cinco-2026-12-15.md) — núcleo exato da matriz 351×204 e base cruzada da interseção.
 
 - [Etapa 393 — quocientes residuais e extensão ao grau seis — 15/12/2026](etapa-393-quocientes-residuais-grau-seis-2026-12-15.md) — postos exatos, interseção e bases complementares de dimensão 34.
+
+- Complemento AC exploratório: nas 25 assinaturas com caminhos, C8_{1,4} ≥ C8_{2,3}; igualdade somente nos três pares (0,0), e desigualdade estrita nas 22 assinaturas restantes. Relação observada no censo, não teorema universal.

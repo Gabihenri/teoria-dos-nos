@@ -1,7 +1,7 @@
 # Etapa 583-CK — interseção de três cartas de coordenadas livres
 
 **Data:** 16/12/2026  
-**Estado:** implementação publicada; CI de comparação pendente.
+**Estado:** homologada pela CI 49714095875; artefato conferido.
 
 ## 1. Motivação
 
@@ -36,3 +36,18 @@ O script `scripts/borromean_stage583ck_comparar_tres_pivoteamentos_f5.py` verifi
 A interseção tripla de 7.829 IDs é uma estabilidade observada sob três regras determinísticas específicas. Como 4.350 são colunas isoladas, o subconjunto não isolado comum é 3.479. Mesmo essa persistência não demonstra que tais coordenadas definam um subespaço geométrico canônico: diferentes heurísticas de pivoteamento não esgotam todas as escolhas possíveis.
 
 Não se conclui conjugação não linear nem se identifica uma base canônica do núcleo.
+
+## 5. Homologação
+
+A CI `49714095875` foi aprovada. O artefato `16961475772` foi baixado e seu JSON conferido. As verificações automáticas confirmaram:
+- hashes idênticos para os dados de origem, equações e catálogo de colunas;
+- 96.372 coordenadas livres em cada uma das três cartas;
+- interseções par a par de 14.496, 31.434 e 32.343;
+- interseção tripla de 7.829 IDs;
+- 4.350 colunas isoladas comuns e 3.479 IDs comuns não isolados.
+
+As contagens exclusivas de cada carta foram 58.271 (crescente), 57.362 (decrescente) e 40.424 (SHA-256). O certificado final está em `certificados/borromean_stage583ck_intersecao_tres_pivoteamentos_f5.json`.
+
+## 6. Conclusão delimitada
+
+A comparação está reproduzida e homologada. Os 3.479 IDs não isolados comuns são candidatos para investigação estrutural posterior, não uma base canônica demonstrada. O próximo passo é testar se esses IDs comuns correspondem a colunas estruturalmente forçadas pelo padrão de incidência da matriz, distinguindo estabilidade por heurística de propriedades independentes da eliminação.

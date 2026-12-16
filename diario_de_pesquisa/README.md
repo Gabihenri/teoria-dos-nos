@@ -936,3 +936,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa 393 — quocientes residuais e extensão ao grau seis — 15/12/2026](etapa-393-quocientes-residuais-grau-seis-2026-12-15.md) — postos exatos, interseção e bases complementares de dimensão 34.
 
 - Complemento AC exploratório: nas 25 assinaturas com caminhos, C8_{1,4} ≥ C8_{2,3}; igualdade somente nos três pares (0,0), e desigualdade estrita nas 22 assinaturas restantes. Relação observada no censo, não teorema universal.
+
+- Lema algébrico C8: {1,4} são os quadrados não nulos de F5 e {2,3} os não quadrados; a diferença C8_{1,4}−C8_{2,3} é um saldo de caráter quadrático sobre as decomposições válidas, dividido por quatro. Não há ainda prova universal de positividade.

@@ -38,3 +38,5 @@ jobs:
           name: borromean-stage583cz3d-path3-endpoint-join-work
           path: artifacts/borromean_stage583cz3d_path3_endpoint_join_work.json
           if-no-files-found: error
+
+# explicit trigger for stage 583-CZ.3-D

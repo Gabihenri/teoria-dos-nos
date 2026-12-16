@@ -216,3 +216,26 @@ A ampliação aumentou a amostra de 198 para 604 joins e alcançou um produto m�
 A instrumentação explícita do produto foi adicionada no commit `51cf487f3eb7c3b1188e9c6fc86a82788cd40123`. O workflow diferencial/compilação correspondente concluiu com sucesso no run `49798271203`, incluindo 501 casos diferenciais, fronteira 256/272, compilação do profiler e benchmark sintético. O perfil real com a instrumentação, run `49798271107`, permanece em execução na etapa de reconstrução da proveniência; aguardar seu artefato para contabilizar produtos até/acima de 256.
 
 Conclusão provisória: manter o despacho em 256 por ora. O perfil observado sustenta o kernel direto para a grande maioria dos slices pequenos, mas o máximo 312 mostra que é necessário preservar e testar o caminho geral para produtos maiores. Não elevar o limiar nem remover o caminho geral com base nesta amostra.
+
+### Distribuição observada do produto dos slices — perfil real instrumentado
+
+O run `49798271107` concluiu com sucesso. Artifact `16998779398`, SHA256 do ZIP `e8fb1a43238c286dce47ea29a41ad7f2bd437261f1e698c030fb927bf17dd900`. SHA256 do JSON interno: `c418789cd8cff32a3e31651164d15390bab8973c0d3367454f8dff1668abad59`.
+
+A amostra estratificada contém 55 componentes e 604 joins:
+- produto (n_A n_B\leq256): 603 joins (99,8344%);
+- produto (n_A n_B>256): 1 join (0,1656%);
+- produto máximo: 312; produto médio: 1,88245;
+- slices A: mínimo 1, máximo 12, média 1,05132;
+- slices B: mínimo 1, máximo 26, média 1,16887.
+
+Tempos agregados nesta execução:
+- kernel de referência com despacho direto/geral: 76.624 ns;
+- cache incluindo construção: 1.473.943 ns;
+- razão referência/cache: 0,0519857 (cache aproximadamente 19,24 vezes mais lento);
+- 257 hits, 951 construções, zero expulsões; máximo retido por componente 25.552 bytes.
+
+Interpretação: na amostra, o despacho direto cobre 603/604 casos, e o caminho geral é efetivamente necessário para ao menos um caso observado. Isso sustenta manter o limiar 256 e preservar ambos os caminhos. Não justifica elevar o limiar para abranger o caso 312: uma amostra de 604 joins não estabelece que os custos relativos sejam ótimos para todas as configurações. O cache continua sem vantagem prática neste perfil; não deve ser integrado ao caminho principal AH.6 por enquanto.
+
+Ressalvas: a amostra é determinística, estratificada por tamanho do componente e por posições de fatias de caminhos; em cada fatia selecionada, retém o primeiro join admissível. Não é amostra aleatória nem censo de joins, portanto as proporções 99,8344%/0,1656% descrevem apenas os 604 casos examinados. O produto médio é baixo e sensível à seleção, não uma estimativa populacional. O run de perfil e a CI diferencial/compilação `49798271203` concluíram com sucesso.
+
+Próximo passo: procurar deliberadamente casos de produto maior em fatias de caminhos dos componentes amostrados e comparar diretamente os tempos do kernel direto versus geral em torno e acima do limiar, sem executar o censo global. Manter AH.6 em branch experimental até uma avaliação estratificada mais abrangente.

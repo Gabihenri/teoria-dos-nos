@@ -13,6 +13,29 @@ using namespace ah_joint;
 constexpr int STATES=32;
 using PairStates=std::array<std::array<u64,STATES>,STATES>;
 struct PathRecord { std::uint32_t row, col; std::uint8_t signature, pattern; };
+
+// Exact decoder for the compact AG record:
+// (row << 26) | (col << 6) | (signature << 3) | pattern.
+// The coordinate widths and masks are those used by the AG enumerator.
+inline PathRecord from_ag_packed(std::uint64_t packed) {
+    constexpr std::uint32_t coordinate_mask=(1u<<20)-1;
+    const auto row=static_cast<std::uint32_t>(packed>>26);
+    const auto col=static_cast<std::uint32_t>((packed>>6)&coordinate_mask);
+    const auto signature=static_cast<std::uint8_t>((packed>>3)&7u);
+    const auto pattern=static_cast<std::uint8_t>(packed&7u);
+    if(signature<1||signature>4)
+        throw std::invalid_argument("invalid AG packed signature");
+    return {row,col,signature,pattern};
+}
+inline std::uint64_t to_ag_packed(const PathRecord& x) {
+    if(x.row>0x3ffffffu || x.col>((1u<<20)-1) ||
+       x.signature<1 || x.signature>4 || x.pattern>7)
+        throw std::invalid_argument("PathRecord outside AG packed format");
+    return (static_cast<std::uint64_t>(x.row)<<26) |
+           (static_cast<std::uint64_t>(x.col)<<6) |
+           (static_cast<std::uint64_t>(x.signature)<<3) |
+           static_cast<std::uint64_t>(x.pattern);
+}
 inline int state(const PathRecord& x) {
     if(x.signature<1||x.signature>4||x.pattern>7) throw std::invalid_argument("invalid path state");
     return (x.signature-1)*8+x.pattern;

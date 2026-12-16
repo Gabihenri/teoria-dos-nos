@@ -50,3 +50,5 @@ jobs:
 # corrected paths for exact component pass
 
 # trigger exact largest-component census
+
+# rebuild after C++ serialization correction

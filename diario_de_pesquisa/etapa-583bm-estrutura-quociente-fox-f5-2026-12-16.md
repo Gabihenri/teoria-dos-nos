@@ -2,7 +2,7 @@
 
 **Data:** 16/12/2026  
 **Base verificada:** Etapa 583-BL, commit 6bf35f08e8792ed849f1c85b820b207ec4d86a4f, CI aprovada.  
-**Estado:** implementação publicada; resultados numéricos aguardam CI.
+**Estado:** homologada pela CI 49700085151, execução concluída com sucesso no commit ce01e1229b6cbfa6dcb3da116bd0c65ddd63a95d.
 
 ## 1. Objeto
 
@@ -28,8 +28,25 @@ Calcula também:
 - dimensão dos invariantes Q^H;
 - dimensões análogas para cada fator S5.
 
-## 4. Interpretação e limites
+## 4. Resultados homologados
+
+A execução sobre a entrada arquivada (SHA-256 `819e2bd7e174b803576aa201c905b01dbcd073ad8f4f02fcdd7354744ebfb533`) confirmou:
+
+- dimensão ambiente: 1.875;
+- dimensão do submódulo M: 296;
+- dimensão do quociente Q: 1.579;
+- postos de A1–A4 menos identidade: 305 cada;
+- postos de B1–B4 menos identidade: 303 cada;
+- dimensão dos coinvariantes globais Q_H: 75;
+- dimensão dos invariantes globais Q^H: 86;
+- para o primeiro fator S5: coinvariantes 359 e invariantes 359;
+- para o segundo fator S5: coinvariantes 367 e invariantes 367;
+- 36 relações de Coxeter/comutação verificadas na apresentação dos geradores.
+
+A diferença global 86−75=11 é significativa: se Q fosse semissimples como módulo de F5[H], as multiplicidades de cópias do módulo trivial calculadas por invariantes e coinvariantes coincidiriam. Portanto, Q **não é semissimples** como F5[H]-módulo. Essa conclusão é sobre o módulo finito explicitamente construído.
+
+## 5. Interpretação e limites
 
 Invariantes e coinvariantes medem, respectivamente, vetores fixos e o maior quociente trivial. Eles não fornecem, isoladamente, uma decomposição em fatores de composição nem uma classificação do módulo. Como o corpo tem característica 5, não se pode aplicar Maschke a H, pois 5 divide |H|=14400.
 
-Nenhum resultado positivo no quociente demonstra pertencimento ao fecho normal; nenhum resultado sobre o módulo substitui a verificação topológica/periférica. O estudo permanece exploratório, sem alegações de originalidade ou prioridade; bibliografia preliminar.
+Nenhum resultado positivo no quociente demonstra pertencimento ao fecho normal; nenhum resultado sobre o módulo substitui a verificação topológica/periférica. O estudo permanece em andamento, sem alegações de originalidade ou prioridade; bibliografia preliminar. O certificado JSON está anexado à execução da CI.

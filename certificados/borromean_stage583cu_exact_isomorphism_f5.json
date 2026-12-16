@@ -1,0 +1,197 @@
+{
+  "stage": "583-CU-exact-labelled-component-isomorphism",
+  "status": "passed",
+  "field": "F5",
+  "ci_run_id": 49720789983,
+  "artifact_id": 16964402440,
+  "artifact_zip_sha256": "5b885d248946bf14b150ba1aba149f964647340d0f15c772fbb5c9dde2b59390",
+  "source_input_sha256": "819e2bd7e174b803576aa201c905b01dbcd073ad8f4f02fcdd7354744ebfb533",
+  "equations_compressed_sha256": "ee23e3e54046911524a7f18a9c228cbf11f96c408e3dd92d1d7cf178245f4215",
+  "scalar_rows": 1629156,
+  "global_columns": 791676,
+  "coefficient_nonzeros": 2984225,
+  "component_count": 647441,
+  "nontrivial_component_count": 40709,
+  "wl_stabilized": true,
+  "wl_rounds_completed": 16,
+  "wl_final_color_classes": 288351,
+  "repeated_wl_cohorts": 22,
+  "repeated_wl_components_total": 40705,
+  "components_processed": 40705,
+  "exact_isomorphism_classes_found": 22,
+  "pairwise_comparisons": 40683,
+  "pairwise_isomorphic_comparisons": 40683,
+  "pairwise_nonisomorphic_comparisons": 0,
+  "witness_count": 40683,
+  "verified_witness_bijections": 40683,
+  "independently_verified_undirected_edges": 2151338,
+  "cohort_summary": [
+    [
+      1,
+      1,
+      2,
+      5415,
+      5414
+    ],
+    [
+      2,
+      2,
+      3,
+      5415,
+      5414
+    ],
+    [
+      3,
+      3,
+      4,
+      5235,
+      5234
+    ],
+    [
+      4,
+      4,
+      5,
+      3735,
+      3734
+    ],
+    [
+      5,
+      7,
+      6,
+      3010,
+      3009
+    ],
+    [
+      6,
+      10,
+      8,
+      2870,
+      2869
+    ],
+    [
+      7,
+      17,
+      12,
+      2870,
+      2869
+    ],
+    [
+      8,
+      13,
+      10,
+      2485,
+      2484
+    ],
+    [
+      9,
+      22,
+      15,
+      2485,
+      2484
+    ],
+    [
+      10,
+      31,
+      20,
+      2485,
+      2484
+    ],
+    [
+      11,
+      4,
+      4,
+      1505,
+      1504
+    ],
+    [
+      12,
+      12,
+      9,
+      1505,
+      1504
+    ],
+    [
+      13,
+      24,
+      16,
+      1365,
+      1364
+    ],
+    [
+      14,
+      194,
+      281,
+      45,
+      44
+    ],
+    [
+      15,
+      669,
+      562,
+      35,
+      34
+    ],
+    [
+      16,
+      1144,
+      843,
+      35,
+      34
+    ],
+    [
+      17,
+      1201,
+      930,
+      35,
+      34
+    ],
+    [
+      18,
+      1619,
+      1124,
+      35,
+      34
+    ],
+    [
+      19,
+      1618,
+      1230,
+      35,
+      34
+    ],
+    [
+      20,
+      1886,
+      1325,
+      35,
+      34
+    ],
+    [
+      21,
+      2382,
+      1791,
+      35,
+      34
+    ],
+    [
+      22,
+      2571,
+      1720,
+      35,
+      34
+    ]
+  ],
+  "cohort_summary_columns": [
+    "cohort",
+    "row_vertices_per_component",
+    "column_vertices_per_component",
+    "components",
+    "positive_witnesses"
+  ],
+  "elapsed_seconds": 1018.937,
+  "comparison_file": "stage583cu_pairwise_comparisons.jsonl.gz",
+  "witness_file": "stage583cu_isomorphism_witnesses.jsonl.gz",
+  "interpretation": "Each of the 22 repeated stable-1-WL cohorts consists of one exact isomorphism class under side-preserving, stable-color-preserving, F5-edge-label-preserving graph isomorphism.",
+  "exclusions": "Four singleton WL fingerprints were not compared. No global comparison across different WL cohorts is asserted. Algorithmic non-isomorphism outcomes are not standalone formal certificates.",
+  "scope_limit": "Only exact isomorphism of coefficient-labelled bipartite incidence graphs over F5. No arbitrary matrix equivalence, nonlinear conjugacy, geometric equivalence, or lift to the original nonlinear system."
+}

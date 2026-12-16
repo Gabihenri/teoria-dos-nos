@@ -25,7 +25,7 @@ Todas as conjecturas abaixo dizem respeito à construção CC e à sua proveniê
 - A classificação 583-CU/583-CV encontrou 26 classes exatas de grafos bipartidos rotulados.
 - Oito dessas classes têm multiplicidade exatamente 35.
 - Cada membro das coortes repetidas é isomorfo ao representante preservando as duas partes bipartidas e todos os rótulos em \(\mathbb F_5\).
-- Os oito perfis têm déficits algébricos, respectivamente, \(69,87,87,92,92,92,105\), isto é, oito ocorrências de perfil com a lista de valores \(69\), três \(87\), três \(92\) e um \(105\).
+- Os oito perfis têm déficits algébricos, respectivamente, \(69,87,87,87,92,92,92,105\): uma ocorrência de 69, três de 87, três de 92 e uma de 105.
 
 **O que a refutaria.** A conjectura é refutada se uma reconstrução dos índices originais mostrar que não existe permutação de ordem 35 que preserve simultaneamente as matrizes \(X,Y\), os blocos de filtragem, o operador e a proveniência termo a termo, ou se a ação induzida não for livre e transitiva em alguma das oito famílias. Uma permutação arbitrária dos componentes abstratos do grafo não conta como evidência: a ação deve vir dos índices matemáticos originais.
 

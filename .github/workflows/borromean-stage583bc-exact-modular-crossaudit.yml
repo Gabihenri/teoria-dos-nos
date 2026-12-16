@@ -1,0 +1,35 @@
+name: Borromean Stage 583-BC Exact and Modular Magnus Cross-Audit
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage583bc_exact_modular_crossaudit.py"
+      - "scripts/borromean_g7_filtered_completion.py"
+      - "scripts/borromean_stage583bb_magnus_bilateral_ideal_degree7.py"
+      - ".github/workflows/borromean-stage583bc-exact-modular-crossaudit.yml"
+      - "certificados/borromean_stage329_explicit_wirtinger_isomorphism.json"
+      - "stage583ae_targets.txt"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  cross-audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install exact algebra dependency
+        run: python -m pip install sympy
+      - name: Cross-audit rational and modular degree-seven computations
+        run: python -u scripts/borromean_stage583bc_exact_modular_crossaudit.py
+      - name: Upload Stage 583-BC certificate
+        uses: actions/upload-artifact@v4
+        with:
+          name: borromean-stage583bc-exact-modular-crossaudit
+          path: certificados/borromean_stage583bc_exact_modular_crossaudit.json
+          if-no-files-found: error

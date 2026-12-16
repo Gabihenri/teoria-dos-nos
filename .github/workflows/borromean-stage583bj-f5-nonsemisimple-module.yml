@@ -1,0 +1,30 @@
+name: Borromean Stage 583-BJ F5 Non-Semisimple Module Audit
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage583bj_f5_nonsemisimple_module.py"
+      - ".github/workflows/borromean-stage583bj-f5-nonsemisimple-module.yml"
+      - "diario_de_pesquisa/etapa-583bj-modulo-nao-semisimples-caracteristica-cinco-2026-12-16.md"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify the F5 module structure
+        run: python scripts/borromean_stage583bj_f5_nonsemisimple_module.py
+      - name: Upload Stage 583-BJ certificate
+        uses: actions/upload-artifact@v4
+        with:
+          name: borromean-stage583bj-f5-nonsemisimple-module
+          path: certificados/borromean_stage583bj_f5_nonsemisimple_module.json
+          if-no-files-found: error

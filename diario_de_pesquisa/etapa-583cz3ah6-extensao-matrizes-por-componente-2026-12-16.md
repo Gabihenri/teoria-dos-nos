@@ -65,3 +65,11 @@ Na inspeção integral do laço de enumeração, confirmei que a acumulação AH
 - Os testes AH.7 de validação de identidade e a compilação C++ permanecem aprovados (49790598495, 49790584349, 49790598602); a compilação mais recente também passou (49790889677).
 
 **Decisão:** manter a branch experimental isolada. Não promover para main enquanto não houver execução integral concluída, artefato íntegro e reconciliação empírica completa.
+
+## Auditoria de etapas de execução — atualização posterior
+
+A consulta detalhada dos jobs confirmou que as três execuções component-resolved (49789936134, 49790097614 e 49790889684) completaram com sucesso: checkout, setup Python, restauração e SHA-256 do input CC, reconstrução da proveniência, descompressão, download do arquivo canônico de equações, verificação SHA-256, descompressão e compilação C++20. Todas permanecem na etapa 10, execução do censo integral; etapa 11 (upload do artefato) ainda pendente. Nenhum artefato foi publicado.
+
+A execução 49790889677 de compilação está concluída com sucesso. A execução 49788331941 em main também permanece na etapa de enumeração integral, sem artefato. Os estados e timestamps das execuções integrais não avançaram desde os horários registrados pelo GitHub; os logs de job não puderam ser obtidos (404 BlobNotFound). O workflow component-resolved define timeout de 360 minutos. Como a API continua retornando in_progress sem logs ou atualização de etapa, o estado deve ser tratado como anômalo/sem progresso observável, mas não há evidência de resultado ou falha do cálculo. Não foi possível cancelar os jobs pelo conjunto de ações GitHub disponível nesta sessão.
+
+**Ação técnica:** não iniciar mais cópias concorrentes do censo e não alterar parâmetros matemáticos para tentar acelerar sem perfil de desempenho. A próxima decisão operacional deve ser interromper manualmente, pela interface GitHub Actions, as execuções que excederam o timeout e iniciar uma única execução controlada, ou recuperar um artefato se algum job concluir. A homologação continua bloqueada até a saída integral e as reconciliações.

@@ -86,8 +86,9 @@ def main():
         tinds=bycell[T]; sinds=bycell[S]
         nr=len(tinds); nc=len(sinds); rhs={}
         for cj,col in enumerate(entries):
-          for ri,val in col.items():
-            if val%P: rhs[ri*nc+cj]=val%P
+          for ri,r_global in enumerate(tinds):
+            val=col.get(r_global,0)%P
+            if val: rhs[ri*nc+cj]=val
         basis={}; variable_count=0
         # Linearized conjugation: G' = G + G N - N G.
         # N is restricted to immediate cover arrows of the bifiltration.

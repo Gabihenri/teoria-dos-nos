@@ -64,7 +64,7 @@ def analyze(ah71,ab,ah716,ah717,ah720):
   sexts=[];all_abs=[];entered=exited=entered_weighted=exited_weighted=0;near_pair_exposure=near_component_exposure=0
   for sext in itertools.combinations(ids,6):
    full=cache[sext];max_abs=0.;witness=None;sum_abs=0.;count=0;ent=out=entw=outw=0;near=nearw=0
-   for key,l6 in full.items()
+   for key,l6 in full.items():
     if key not in base:continue
     subvals={}
     valid=True
@@ -113,8 +113,8 @@ def analyze(ah71,ab,ah716,ah717,ah720):
    "target_word_class_robustness":target,"all_sextuple_scenarios":sexts}
  return {"status":"validated","stage":"AH.7.35","target_word":a.TARGET,"threshold_bits":a.THRESHOLD,
   "source_hashes":a.EXPECTED,
-  "sixth_order_definition":"I5(Q;c,w)=sum over E subset Q of (-1)^(5-|E|) f(E), where Q has five deleted classes and f(E)=log2 R after excluding E.",
-  "method":"Exhaust all C(22,6)=74,613 unordered sextuple exclusions per holonomy. Cache all exclusion states of orders zero through five and evaluate the fifth finite difference over all 64 subset states for each retained positive class-word cell defined in every state. Boundary crossings compare the sextuple-exclusion state with baseline.",
+  "sixth_order_definition":"I6(Q;c,w)=sum over E subset Q of (-1)^(6-|E|) f(E), where Q has six deleted classes and f(E)=log2 R after excluding E.",
+  "method":"Exhaust all C(22,6)=74,613 unordered sextuple exclusions per holonomy. Cache all exclusion states of orders zero through six and evaluate the sixth finite difference over all 64 subset states for each retained positive class-word cell defined in every state. Boundary crossings compare the sextuple-exclusion state with baseline.",
   "interpretation_limit":"Finite deterministic sixth-order non-additivity in the marginal-recomputed log2 R functional; not causal interaction, inferential significance, isotopy invariance, or universality.",
   "results_by_holonomy":results}
 def main():

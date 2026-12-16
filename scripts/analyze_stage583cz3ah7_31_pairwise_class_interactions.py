@@ -31,7 +31,6 @@ def analyze(ah71,ab,ah716,ah717,ah720):
   near_baseline={(k) for k,r in base.items() if r["R"] is not None and r["R"]>0 and r["distance_bits"]<=a.THRESHOLD}
   baseline_weight=sum(base[k]["multiplicity"] for k in near_baseline)
   for q,rid in itertools.combinations(ids,2):
-   rem,N2,nw2,rows=a.census(positive,words,hi,q) # overwritten below with exact double-exclusion census
    selected=[c for c in positive if c["profile_id"] not in (q,rid)]
    N2=sum(c["multiplicity"]*sum(row[hi] for row in c["matrix"]) for c in selected)
    nw2=[sum(c["multiplicity"]*c["matrix"][wi][hi] for c in selected) for wi in range(len(words))]
@@ -43,11 +42,12 @@ def analyze(ah71,ab,ah716,ah717,ah720):
      R=None if N2==0 or wm==0 or cm==0 else n*N2/(wm*cm)
      two[(c["profile_id"],w)]={"profile_id":c["profile_id"],"word":w,"multiplicity":c["multiplicity"],"R":R,
        "distance_bits":abs(math.log2(R)) if R is not None and R>0 else None}
-   interactions=[]; max_interaction=0.; sum_abs=0.; near_after=[]; pair_enter=pair_exit=0
+   interactions=[]; max_interaction=0.; max_interaction_cell=None; sum_abs=0.; near_after=[]; pair_enter=pair_exit=0
    for key,z2 in two.items():
     b=base[key];q1=single[q][key];r1=single[rid][key]
     if any(z["R"] is None or z["R"]<=0 for z in (b,q1,r1,z2)): continue
-    eps=interaction(b,q1,r1,z2);ae=abs(eps);max_interaction=max(max_interaction,ae);sum_abs+=ae
+    eps=interaction(b,q1,r1,z2);ae=abs(eps);sum_abs+=ae
+    if ae>max_interaction: max_interaction=ae;max_interaction_cell={"retained_class":key[0],"word":key[1],"signed_interaction_bits":eps}
     was=b["distance_bits"]<=a.THRESHOLD;now=z2["distance_bits"]<=a.THRESHOLD
     if was!=now:
      crossing_events+=1
@@ -61,7 +61,7 @@ def analyze(ah71,ab,ah716,ah717,ah720):
     "near_component_cells":sum(two[k]["multiplicity"] for k in near_after),
     "entered_pairs":pair_enter,"exited_pairs":pair_exit,
     "crossing_events":pair_enter+pair_exit,
-    "max_abs_interaction_bits":max_interaction,
+    "max_abs_interaction_bits":max_interaction,"max_interaction_cell":max_interaction_cell,
     "sum_abs_interaction_bits":sum_abs,
     "mean_abs_interaction_bits":sum_abs/len(interactions) if interactions else 0.0}
    pairs.append(pair_info)

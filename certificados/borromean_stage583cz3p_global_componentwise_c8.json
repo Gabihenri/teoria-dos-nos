@@ -1,0 +1,84 @@
+{
+  "stage": "583-CZ.3-P-global-componentwise-C8-census",
+  "status": "homologated",
+  "date": "2026-12-16",
+  "repository": "Gabihenri/teoria-dos-nos",
+  "branch": "main",
+  "source": {
+    "run_id": 49709895701,
+    "artifact_id": 16957779751,
+    "gzip_sha256": "ee23e3e54046911524a7f18a9c228cbf11f96c408e3dd92d1d7cf178245f4215"
+  },
+  "ci": [
+    {
+      "run_id": 49739291903,
+      "job_id": 153223866894,
+      "conclusion": "success",
+      "head_sha": "34d0dbac13ddc50f438dc3f8b5796d7b1aacb622",
+      "artifact_id": 16971143537,
+      "zip_sha256": "738b6a80c0f8cbf7b99cc3b9e6e77f35b2a8a7cd8ff4adfe3cb6867e26d0f651",
+      "json_sha256": "0f9bbdc81c16d45e48b0e66d947c02791e99583f90cd148b723be98a7922e392"
+    },
+    {
+      "run_id": 49739298175,
+      "job_id": 153223887150,
+      "conclusion": "success",
+      "head_sha": "20a9151e4483e261e324b29a0fba65bf301de378",
+      "artifact_id": 16971138665,
+      "zip_sha256": "b59601b0589a15201845687d6de6e731689ede5e300afe836d60af51744733e7",
+      "json_sha256": "139ce966d86ed9f73bef4466be1cd84100ae831998903dfcd2c755b023aa7a50"
+    }
+  ],
+  "totals": {
+    "components_with_paths": 35294,
+    "simple_length3_paths": 188735227,
+    "distinct_endpoint_pairs": 41436748,
+    "candidate_endpoint_pair_joins": 747421394,
+    "filtered_path_pair_products": 718757335758,
+    "shared_internal_row_pairs": 49058540994,
+    "shared_internal_column_pairs": 42747171270,
+    "shared_both_pairs": 2791731778,
+    "valid_disjoint_path_pair_decompositions": 629743355272,
+    "simple_8_cycles": 157435838818,
+    "identity": "718757335758 - 49058540994 - 42747171270 + 2791731778 = 629743355272; /4 = 157435838818"
+  },
+  "validation": {
+    "direct_oracle_checks_per_run": 10000,
+    "independent_successful_runs": 2,
+    "all_audited_input_counts_reproduced": true
+  },
+  "performance": {
+    "run_49739291903_elapsed_ms": 209636,
+    "run_49739291903_peak_rss_KiB": 966496,
+    "run_49739298175_elapsed_ms": 209636,
+    "run_49739298175_peak_rss_KiB": 966496
+  },
+  "top_components_by_candidate_joins": [
+    {
+      "candidate_joins": 151431985,
+      "paths": 26626772,
+      "endpoint_pairs": 6689209,
+      "C8": 19156096300
+    },
+    {
+      "candidate_joins": 119263072,
+      "paths": 21885534,
+      "endpoint_pairs": 5765372,
+      "C8": 7514389521
+    },
+    {
+      "candidate_joins": 116035868,
+      "paths": 21813013,
+      "endpoint_pairs": 4972944,
+      "C8": 18804173848
+    },
+    {
+      "candidate_joins": 76485379,
+      "paths": 16483608,
+      "endpoint_pairs": 3095303,
+      "C8": 18451760024
+    }
+  ],
+  "method": "For every nonisolated connected component, build compact CSR signatures for all simple length-three paths by endpoint pair. For all candidate joins, exclude internal vertices equal to opposite endpoints and apply exact inclusion-exclusion using sorted row, column and exact-pair signatures. Check the first 10,000 joins against the direct path-pair oracle in each run.",
+  "scope": "Exact C8 count in the entire supplied bipartite incidence graph, across all nonisolated components. This graph-level statistic is not asserted to be a topological invariant of the Borromean link."
+}

@@ -41,14 +41,14 @@ static void check_component_cache(){
  vector<uint64_t> cols=rows;sort(cols.begin(),cols.end(),colcmp);
  ah6cache::ComponentCache cache(1<<20);
  const auto first=ah6cache::census_slices(cache,10,0,4,1,1,20,4,8,2,2,rows,cols,0);
- const auto second=ah6cache::census_slices(cache,10,0,4,1,2,20,4,8,2,1,rows,cols);
+ const auto second=ah6cache::census_slices(cache,10,0,4,1,2,20,4,8,2,1,rows,cols,0);
  const auto ref=ah3::packed_pair_state_census_sorted(rows,cols,0,4,1,2,4,8,2,1);
  if(second!=ref||cache.builds()!=2||cache.hits()!=2||cache.retained_bytes()==0)
    throw runtime_error("AH.6 component cache reuse failed");
  (void)first;
  ah6cache::ComponentCache no_store(1);
- (void)ah6cache::census_slices(no_store,10,0,4,1,1,20,4,8,2,2,rows,cols);
- (void)ah6cache::census_slices(no_store,10,0,4,1,2,20,4,8,2,1,rows,cols);
+ (void)ah6cache::census_slices(no_store,10,0,4,1,1,20,4,8,2,2,rows,cols,0);
+ (void)ah6cache::census_slices(no_store,10,0,4,1,2,20,4,8,2,1,rows,cols,0);
  if(no_store.builds()!=4||no_store.retained_bytes()!=0)
    throw runtime_error("AH.6 byte-budget bypass failed");
  ah6cache::ComponentCache small_slice(1<<20);

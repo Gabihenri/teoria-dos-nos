@@ -28,3 +28,5 @@ jobs:
           name: borromean-stage583cz3s-f5-c8-histogram-ie
           path: artifacts/borromean_stage583cz3s_f5_c8_histogram_ie.json
           if-no-files-found: error
+
+# trigger signature histogram inclusion-exclusion audit

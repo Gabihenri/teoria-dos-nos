@@ -52,7 +52,7 @@ def holonomy(mat, edges):
     return numerator * inv(denominator) % P
 
 def unoriented_class(h: int) -> int:
-    return min(h, inv(h))
+    return 1 if h in (1, 4) else 2
 
 def check_cycle(mat, edges):
     h = holonomy(mat, edges)

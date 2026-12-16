@@ -1,0 +1,61 @@
+name: Verify Stage 583-CZ.3-AH.7.15 structural profile recurrence cohorts
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/analyze_stage583cz3ah7_15_profile_cohort_recurrence.py"
+      - "scripts/tests/test_stage583cz3ah7_15_profile_cohort_recurrence.py"
+      - ".github/workflows/verify-stage583cz3ah7-15.yml"
+  workflow_dispatch:
+permissions:
+  actions: read
+  contents: read
+jobs:
+  analyze-ah7-15:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run synthetic controls
+        run: python -m unittest discover -s scripts/tests -p "test_stage583cz3ah7_15_profile_cohort_recurrence.py" -v
+      - name: Download fixed AH.7.1 census
+        uses: actions/download-artifact@v4
+        with:
+          name: borromean-stage583cz3ah7-1-component-joint-census
+          run-id: 49803451685
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          repository: Gabihenri/teoria-dos-nos
+          path: inputs-ah71
+      - name: Download 583-AB structural census
+        uses: actions/download-artifact@v4
+        with:
+          name: borromean-stage583czab-component-invariants
+          run-id: 49766437176
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          repository: Gabihenri/teoria-dos-nos
+          path: inputs-ab
+      - name: Download AH.7.13 recurrence
+        uses: actions/download-artifact@v4
+        with:
+          name: borromean-stage583cz3ah7-13-interclass-dominant-recurrence
+          run-id: 49908566904
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          repository: Gabihenri/teoria-dos-nos
+          path: inputs-ah713
+      - name: Aggregate recurrence by exact structural profile
+        run: |
+          mkdir -p artifacts
+          python scripts/analyze_stage583cz3ah7_15_profile_cohort_recurrence.py \
+            --ah71 inputs-ah71/borromean_stage583cz3ah7_1_component_joint_census.json \
+            --ab inputs-ab/borromean_stage583czab_component_invariants.json \
+            --ah713 inputs-ah713/borromean_stage583cz3ah7_13_interclass_dominant_recurrence.json \
+            --output artifacts/borromean_stage583cz3ah7_15_profile_cohort_recurrence.json
+          sha256sum artifacts/borromean_stage583cz3ah7_15_profile_cohort_recurrence.json > artifacts/borromean_stage583cz3ah7_15_profile_cohort_recurrence.sha256
+      - name: Upload reproducible AH.7.15 analysis
+        uses: actions/upload-artifact@v4
+        with:
+          name: borromean-stage583cz3ah7-15-profile-cohort-recurrence
+          path: artifacts/borromean_stage583cz3ah7_15_profile_cohort_recurrence.*
+          if-no-files-found: error

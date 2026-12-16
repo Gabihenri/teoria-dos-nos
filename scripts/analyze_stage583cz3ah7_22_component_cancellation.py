@@ -38,7 +38,7 @@ def component_matrices(ah71,classes):
              class_by_root[root]["class_type"],by_root[root]) for root in sorted(by_root)]
 def audit_group(items,reference):
     # Items are (root, profile_id, class label, type, 30x2 component matrix).
-    results={}; all_weighted={x[0]:{"root":x[0],"profile_id":x[1],"exact_class_label":x[2],"class_type":x[3],
+    results={}; negative_roots_by_h={}; all_weighted={x[0]:{"root":x[0],"profile_id":x[1],"exact_class_label":x[2],"class_type":x[3],
                                   "P":0.0,"N":0.0,"per_holonomy":{}} for x in items}
     total_all=sum(sum(map(sum,x[4])) for x in items)
     if total_all<=0: raise ValueError("empty group")
@@ -96,6 +96,7 @@ def audit_group(items,reference):
             all_weighted[root]["N"]+=p_h*sp["negative_bits"]
             all_weighted[root]["per_holonomy"][h]=sp
             comp_records.append({"root":root,"profile_id":profile,**sp})
+        negative_roots_by_h[h]=sorted(z["root"] for z in comp_records if z["negative_bits"]<0)
         results[h]={"raw_decompositions":N,"weight":p_h,"MI_bits":mi,"P":P,"N":neg,"L":L,
                     "cancellation_fraction":(-neg/P if P>0 else None),
                     "components_with_negative":sum(z["negative_bits"]<0 for z in comp_records),
@@ -135,6 +136,13 @@ def audit_group(items,reference):
         "components_with_negative":sum(z["negative_bits"]<0 for z in all_weighted.values()),
         "components_with_positive":sum(z["positive_bits"]>0 for z in all_weighted.values()),
         "components_with_both_signs":sum(z["negative_bits"]<0 and z["positive_bits"]>0 for z in all_weighted.values()),
+        "negative_component_overlap_between_holonomies":{"H_1_4_count":len(negative_roots_by_h["{1,4}"]),
+            "H_2_3_count":len(negative_roots_by_h["{2,3}"]),
+            "intersection_count":len(set(negative_roots_by_h["{1,4}"]) & set(negative_roots_by_h["{2,3}"])),
+            "union_count":len(set(negative_roots_by_h["{1,4}"]) | set(negative_roots_by_h["{2,3}"])),
+            "only_H_1_4_count":len(set(negative_roots_by_h["{1,4}"]) - set(negative_roots_by_h["{2,3}"])),
+            "only_H_2_3_count":len(set(negative_roots_by_h["{2,3}"]) - set(negative_roots_by_h["{1,4}"]))},
+        "negative_mass_concentration":{"top_4_component_share":sum(-z["negative_bits"] for z in sorted([q for q in all_weighted.values() if q["negative_bits"]<0],key=lambda q:(q["negative_bits"],q["root"]))[:4])/(-ntotal) if ntotal<0 else None},
         "holonomy_strata":results,
         "classes":sorted(wclasses.values(),key=lambda z:(z["N"],z["profile_id"])),
         "components_top_negative":sorted([z for z in all_weighted.values() if z["negative_bits"]<0],key=lambda z:(z["negative_bits"],z["root"]))[:50],

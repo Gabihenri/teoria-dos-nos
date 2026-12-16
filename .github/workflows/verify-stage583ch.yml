@@ -1,0 +1,49 @@
+name: Verify Stage 583-CH
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/borromean_stage583ch_classificar_colunas_livres_f5.py'
+      - '.github/workflows/verify-stage583ch.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: read
+
+jobs:
+  classify-free-columns:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Download audited Stage 583-CC equations
+        uses: actions/download-artifact@v4
+        with:
+          name: borromean-stage583cc-sparse-equations-f5
+          run-id: 49709895701
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: inputs/equations
+      - name: Download audited Stage 583-CB column catalogue
+        uses: actions/download-artifact@v4
+        with:
+          name: borromean-stage583cb-shared-gauge-columns-f5
+          run-id: 49709988807
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: inputs/columns
+      - name: Classify free coordinates in two pivot orders
+        run: |
+          python scripts/borromean_stage583ch_classificar_colunas_livres_f5.py \
+            --equations-zip inputs/equations/borromean-stage583cc-sparse-equations-f5.zip \
+            --columns-zip inputs/columns/borromean-stage583cb-shared-gauge-columns-f5.zip \
+            --output-dir artifacts
+      - name: Upload free-column classification
+        uses: actions/upload-artifact@v4
+        with:
+          name: borromean-stage583ch-free-column-classification
+          path: artifacts/
+          if-no-files-found: error

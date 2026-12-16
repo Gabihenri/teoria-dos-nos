@@ -32,7 +32,8 @@ class ZeroMISupportTests(unittest.TestCase):
         self.assertEqual(r["C8_zero_components"],1)
         self.assertEqual(r["C8_positive_zero_local_MI_components"],2)
         self.assertEqual(r["positive_local_MI_components"],1)
-        self.assertEqual(r["support_pattern_count"],2)\n        self.assertEqual(r["exact_matrix_signature_count"],2)
+        self.assertEqual(r["support_pattern_count"],2)
+        self.assertEqual(r["exact_matrix_signature_count"],2)
 
     def test_rejects_global_mismatch(self):
         d=self.fixture(); d["joint_global_30x2_decompositions"][0][0]+=1

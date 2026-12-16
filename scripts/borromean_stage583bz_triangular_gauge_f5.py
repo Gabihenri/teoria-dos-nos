@@ -106,7 +106,7 @@ def main():
       'gauge_variables_by_displacement':var_degree,
       'output_equations_by_displacement':degree,
       'output_block_counts':{name:len(records) for name,records in all_outputs.items()},
-      'actual_gauge_operator_block_incidences':incidences,
+      'actual_gauge_operator_block_incidences':sum(r['nonzero_operator_blocks'] for records in all_outputs.values() for r in records),\n      'distinct_gauge_displacement_checks':incidences,
       'structural_certificate':'Every nonzero coefficient in the commutator equations has displacement d_out=d_N+d_G with d_G nonzero and coordinatewise nonnegative. Therefore |d_N|_1<|d_out|_1. Ordering by total displacement makes the global coupled coefficient matrix strictly block-triangular in displacement: equations at degree q involve only gauge variables of degrees <q. The same N variables remain shared across X and Y.',
       'scope_limit':'This establishes a graded dependency structure, not consistency or a rank value. The next computation must propagate affine solution spaces degree by degree, preserving shared variables across both operators.',
       'input_sha256':hashlib.sha256(bk.INPUT.read_bytes()).hexdigest()}

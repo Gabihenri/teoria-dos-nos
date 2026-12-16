@@ -40,7 +40,7 @@ static void check_component_cache(){
  sort(rows.begin(),rows.end(),rowcmp);
  vector<uint64_t> cols=rows;sort(cols.begin(),cols.end(),colcmp);
  ah6cache::ComponentCache cache(1<<20);
- const auto first=ah6cache::census_slices(cache,10,0,4,1,1,20,4,8,2,2,rows,cols);
+ const auto first=ah6cache::census_slices(cache,10,0,4,1,1,20,4,8,2,2,rows,cols,0);
  const auto second=ah6cache::census_slices(cache,10,0,4,1,2,20,4,8,2,1,rows,cols);
  const auto ref=ah3::packed_pair_state_census_sorted(rows,cols,0,4,1,2,4,8,2,1);
  if(second!=ref||cache.builds()!=2||cache.hits()!=2||cache.retained_bytes()==0)
@@ -51,6 +51,10 @@ static void check_component_cache(){
  (void)ah6cache::census_slices(no_store,10,0,4,1,2,20,4,8,2,1,rows,cols);
  if(no_store.builds()!=4||no_store.retained_bytes()!=0)
    throw runtime_error("AH.6 byte-budget bypass failed");
+ ah6cache::ComponentCache small_slice(1<<20);
+ (void)ah6cache::census_slices(small_slice,10,0,4,1,1,20,4,8,2,2,rows,cols);
+ if(small_slice.builds()!=0||small_slice.fallbacks()!=1)
+   throw runtime_error("AH.6 small-slice reference fallback failed");
 }
 int main(){
  check_component_cache();
@@ -64,5 +68,5 @@ int main(){
    uint32_t afr=rng()%9,afc=rng()%9,bfr=rng()%9,bfc=rng()%9;
    check(a,b,afr,afc,bfr,bfc);
  }
- cout<<"AH.6 cached kernel: 501 differential cases passed (32x32 and 30x2); bounded cache reuse/bypass passed.\n";
+ cout<<"AH.6 cached kernel: 501 differential cases passed (32x32 and 30x2); bounded cache reuse/bypass and small-slice fallback passed.\n";
 }

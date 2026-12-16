@@ -1,0 +1,51 @@
+{
+  "stage": "583-CZ.3-K-global-walk-correction-audit",
+  "status": "passed",
+  "run_id": 49736824776,
+  "job_id": 153215823203,
+  "artifact_id": 16971015905,
+  "artifact_zip_sha256": "8f6bef1fe3ead1a59cbc9ed759fbff956d4e72ff77c90e96ac705cf99119a3ba",
+  "json_sha256": "7a7f8fdf626eca1333e02542f7277c48060069d8e52b46a9ac9b4ca0f5b9d54d",
+  "input_run_id": 49709895701,
+  "input_gzip_sha256": "ee23e3e54046911524a7f18a9c228cbf11f96c408e3dd92d1d7cf178245f4215",
+  "rows": 1629156,
+  "columns": 791676,
+  "edges": 2984225,
+  "components_including_isolates": 647441,
+  "nonisolated_components": 40709,
+  "total_length3_walks": 228900048,
+  "repeated_endpoint_walks_removed": 40164821,
+  "simple_length3_paths": 188735227,
+  "largest_four_components": [
+    {
+      "vertices": 102743,
+      "edges": 240668,
+      "length3_walks": 31494302,
+      "repeated_endpoint_walks_removed": 4867530,
+      "simple_length3_paths": 26626772
+    },
+    {
+      "vertices": 109231,
+      "edges": 240468,
+      "length3_walks": 26262808,
+      "repeated_endpoint_walks_removed": 4377274,
+      "simple_length3_paths": 21885534
+    },
+    {
+      "vertices": 76763,
+      "edges": 183524,
+      "length3_walks": 25659067,
+      "repeated_endpoint_walks_removed": 3846054,
+      "simple_length3_paths": 21813013
+    },
+    {
+      "vertices": 50783,
+      "edges": 126380,
+      "length3_walks": 19241866,
+      "repeated_endpoint_walks_removed": 2758258,
+      "simple_length3_paths": 16483608
+    }
+  ],
+  "method": "For each middle column x, sum deg(x)*sum_{y in N(x)}deg(y) to count all length-three walks; subtract deg(r)+deg(c)-1 for every edge (r,c). Aggregate by DSU component.",
+  "scope": "Exact scalar total and component profile only; no per-endpoint-pair multiplicities, no internal-disjoint path-pair count, no C8 count."
+}

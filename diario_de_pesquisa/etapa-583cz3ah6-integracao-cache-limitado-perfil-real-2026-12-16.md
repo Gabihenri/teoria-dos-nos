@@ -151,3 +151,17 @@ A seleção anterior dos 64 maiores componentes podia super-representar a cauda 
 - CI de testes, compilação e benchmark: run `49797264981`, sucesso.
 - Benchmark repetido no mesmo perfil sintético de slices pequenos: kernel geral 285,800 ms; direto 18,8275 ms; aceleração 15,1799×. A variação em relação à primeira execução (21,118×) confirma que o valor exato depende do ambiente; ambas sustentam a vantagem do caminho direto no workload sintético pequeno.
 - Perfil estratificado em dados reais: run `49797264975`, ainda em reconstrução de proveniência na última consulta. Aguardando artefato antes de registrar qualquer conclusão sobre distribuição real.
+
+### Resultado do perfil estratificado
+
+Run `49797264975`, commit `b693da7f6982cbf7a998cebe1dde95065dd9eaee`, artefato `16998623588`, digest ZIP `a725f37c05bfbcfe186883937ad2f1016a41895707a3aa9c1eb72bf1adc2ca73`.
+
+- 55 componentes não vazios efetivamente amostrados (de até 64 posições estratificadas); 324 joins reais.
+- Tamanho dos componentes em colunas: mínimo 3, máximo 49.281, média 904,036.
+- Slice A: média 1,01852, máximo 2; slice B: média 1,27469, máximo 40.
+- Kernel direto: 23.828 ns; cache forçado, incluindo construção: 624.242 ns.
+- Razão direto/cache: 0,0381711; cache cerca de 26,2× mais lento.
+- Cache: 270 hits, 378 construções, zero expulsões; pico retido 10.800 bytes.
+- CI de testes/benchmark no mesmo commit: run `49797264981`, sucesso.
+
+O recorte cobre componentes desde 3 até 49.281 colunas, reduzindo o viés de selecionar apenas os maiores. Ainda assim, são os primeiros joins encontrados em cada componente selecionado, e não uma amostra aleatória de todos os joins. A conclusão sustentada é mais limitada e robusta: nas fatias efetivamente observadas nesse desenho estratificado, os slices continuam minúsculos e o cache não compensa seu custo. Não extrapolar o fator 26,2× ao censo completo.

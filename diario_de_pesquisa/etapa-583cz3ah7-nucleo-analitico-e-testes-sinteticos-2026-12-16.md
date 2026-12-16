@@ -33,3 +33,12 @@ A execução real exige o artefato AH.6 homologado. Não foram calculadas métri
 A palavra L/R continua sendo dependente da apresentação/rotulação da matriz; nenhuma invariância topológica ou causalidade é alegada.
 
 **Autoria:** Leandro Sabino dos Santos.
+
+## Complemento — robustez por componente
+
+O pós-processador passou a aceitar o campo opcional `joint_by_component_cycles`, com uma matriz 30×2 por componente. Quando presente, exige que a soma exata de todas as matrizes reproduza a matriz global e calcula:
+- informação mútua de cada componente não vazio;
+- resumo descritivo (mínimo, mediana, média e máximo);
+- distribuição da informação mútua global após retirar cada componente individualmente.
+
+A ausência do campo é reportada explicitamente como indisponibilidade, sem fabricar estimativas. Foram acrescentadas funções e testes sintéticos para reconciliação e leave-one-component-out. CI da versão com essa extensão: run 49789374579, job 153392696604, concluída com sucesso; integração opcional no relatório foi acrescentada em commit posterior e aguarda a nova CI.

@@ -1,7 +1,7 @@
 # Etapa 583-CZ.3-AC — invariância de C8 sob isomorfismo rotulado
 
 **Data:** 16/12/2026  
-**Estado:** lema matemático demonstrado; censo computacional por classe em CI.
+**Estado:** lema matemático demonstrado; cruzamento independente de certificados confirma constância nas 25 classes estruturais C8-ativas; reprodução dedicada AC ainda pendente.
 
 ## Pergunta
 
@@ -56,3 +56,24 @@ O resultado numérico permanece pendente até a conclusão e inspeção do certi
 ## Limites
 
 O lema é uma propriedade combinatória dos grafos bipartidos com arestas rotuladas e da função de classificação dos ciclos. Não afirma que esses números sejam invariantes de isotopia do enlace de Borromeu, nem que os grafos sejam completos para classificar o sistema algébrico ou geométrico de origem.
+
+
+## Cruzamento independente dos certificados AB e AA
+
+Antes da conclusão da CI dedicada AC, foi possível verificar a afirmação por junção independente de dois certificados já homologados:
+
+- AB: artefato `16982313324`, SHA-256 do ZIP `404b3f4c3b0895b96918249ed711ef1e267c5a28cfa8d0eed31e498bc8d3b858`; contém os 40.709 componentes e seus histogramas de graus por lado.
+- AA: artefato `16982148855`, SHA-256 do ZIP `80ea71713e629967371a168c63b322e964e0234522da6387d4b0d2358e93ebd`; contém os 35.294 componentes C8-ativos, identificados por raízes operacionais, e seus pares C8.
+
+A junção por `root` encontrou correspondência para todos os 35.294 componentes ativos, sem raiz ausente. Agrupando-os pelo histograma de graus do lado-coluna:
+
+- há **25 assinaturas estruturais ativas**, não 26;
+- as 25 assinaturas cobrem exatamente 35.294 componentes;
+- cada assinatura contém exatamente um único par C8;
+- aparecem 22 pares C8 distintos entre essas 25 assinaturas.
+
+A diferença em relação às 26 assinaturas globais de AB é explicada exatamente por uma assinatura com 5.415 componentes e nenhum representante no conjunto C8-ativo. Logo, a expectativa anterior de 26 classes no teste AC era incorreta: o conjunto completo tem 26 assinaturas, mas apenas 25 têm caminhos relevantes para C8. O workflow foi corrigido para exigir 25 classes ativas, mantendo 35.294 como soma de componentes. Isso não altera a classificação global de 26 classes da Etapa 583-CV.
+
+Distribuição dos 25 grupos ativos por par: o par (0,0) ocorre em três assinaturas; (4,0) em duas; cada um dos outros 20 pares ocorre em uma assinatura. A contagem de componentes por assinatura coincide com as multiplicidades observadas no subconjunto ativo.
+
+Este cruzamento é uma verificação independente por certificados previamente aprovados; não substitui a reprodução dedicada AC, que permanece necessária para homologar o novo pipeline. As raízes DSU são usadas apenas como chaves operacionais de junção entre esses dois artefatos, não como identificadores canônicos de classe.

@@ -52,3 +52,78 @@ Análise primária: grupo global, contribuições positivas, H={1,4} e H={2,3}. 
 ## Limites
 
 A unidade de agrupamento é um perfil de invariantes, não necessariamente uma classe de isomorfismo. Enriquecimento é uma razão descritiva, não um teste de significância. As listas AH.7.13 são truncadas em top-10; não se infere recorrência fora desse corte. Não há IID, causalidade, mecanismo topológico ou invariância demonstrados.
+
+
+## Implementação e homologação
+
+**CI final:** [49910444190 — sucesso](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49910444190).  
+**Artefato:** `17050527546`, `borromean-stage583cz3ah7-15-profile-cohort-recurrence`.  
+**SHA-256 ZIP:** `92466ff4ae9390210e851205f06170a79ebf703bfacdb02ae187a2f37b298e58`.  
+**SHA-256 JSON:** `882edc472171568abe67f72651e326987ced5b0799ff0b8d7e2e7fdc02f415cf`, conferido com o manifesto interno.
+
+Quatro testes sintéticos passaram na CI final. Duas primeiras execuções falharam porque o fixture de teste não incluía todos os roots presentes nas listas top-10; o fixture foi completado e a execução final passou nos testes, downloads, reconciliação e upload. Nenhum dado de entrada ou resultado científico foi alterado para contornar o teste.
+
+## Cobertura e partição de perfis
+
+- 40.709 componentes não triviais em 583-AB, particionados em **26 perfis estruturais exatos**.
+- 35.294 raízes AH.7.1, todas cruzadas sem perda com 583-AB.
+- **25 dos 26 perfis** aparecem no universo AH.7.1 com caminhos.
+- 5.415 componentes 583-AB ficam fora do universo AH.7.1 por não terem caminhos relevantes.
+- 20.909 componentes com C8 positivo e 14.385 com C8 zero.
+
+O perfil é o tuple completo de dimensões, arestas e histogramas de graus/rótulos. Não é tratado como certificado de isomorfismo.
+
+## Resultados — sinal positivo
+
+### Direção H={1,4}
+
+As 15 classes elegíveis geram 49 aparições top-10. Apenas seis perfis estruturais contêm componentes que aparecem nos rankings:
+
+| Perfil estrutural (linhas, colunas, arestas) | Multiplicidade com caminhos | Aparições top-10 | Top-1 |
+|---|---:|---:|---:|
+| (1.618, 1.230, 4.500) | 35 | 18 | 0 |
+| (59.950, 49.281, 240.468) | 1 | 9 | 9 |
+| (2.382, 1.791, 7.507) | 35 | 9 | 0 |
+| (60.873, 41.870, 240.668) | 1 | 5 | 5 |
+| (44.548, 32.215, 183.524) | 1 | 5 | 0 |
+| (28.223, 22.560, 126.380) | 1 | 3 | 1 |
+
+As duas coortes de multiplicidade 35 somam **27/49 (55,1%)** das aparições top-10. Nelas, 9 componentes de 35 aparecem no primeiro perfil (18 aparições; máximo de duas por raiz) e 9 de 35 no segundo (9 aparições). Os quatro perfis singleton somam as outras 22 aparições, mas concentram todas as 15 aparições top-1.
+
+### Direção H={2,3}
+
+As 15 classes elegíveis geram 65 aparições top-10. Sete perfis contêm componentes recorrentes:
+
+| Perfil estrutural (linhas, colunas, arestas) | Multiplicidade com caminhos | Aparições top-10 | Top-1 |
+|---|---:|---:|---:|
+| (1.619, 1.124, 4.262) | 35 | 19 | 1 |
+| (2.571, 1.720, 8.588) | 35 | 10 | 1 |
+| (60.873, 41.870, 240.668) | 1 | 9 | 5 |
+| (28.223, 22.560, 126.380) | 1 | 8 | 5 |
+| (2.382, 1.791, 7.507) | 35 | 8 | 0 |
+| (44.548, 32.215, 183.524) | 1 | 8 | 0 |
+| (59.950, 49.281, 240.468) | 1 | 3 | 3 |
+
+As três coortes de multiplicidade 35 somam **37/65 (56,9%)** das aparições top-10. Nos dois primeiros perfis, 10 de 35 componentes aparecem; no terceiro, 8 de 35. Os quatro perfis singleton somam 28 aparições e 13 das 15 aparições top-1.
+
+## Estrutura em duas escalas
+
+O resultado sugere uma decomposição descritiva em duas escalas:
+1. **Liderança top-1:** dominada por componentes singleton de grande porte, com recorrência repetida da mesma raiz entre classes D8.
+2. **Presença top-5/top-10:** contribuição expressiva de coortes estruturais repetidas de 35 componentes. A recorrência distribui-se por vários membros dessas coortes, em vez de ser produzida por uma única raiz.
+
+Assim, a recorrência não é explicada exclusivamente pelos quatro componentes gigantes nem exclusivamente por famílias repetidas. Ambos contribuem, mas em posições diferentes do ranking.
+
+## Termos negativos em módulo e estratos
+
+O sinal negativo tem apenas três classes elegíveis por direção e permanece exploratório:
+- H={1,4}: 21 aparições top-10 em três perfis, dois perfis de multiplicidade 35 (10 aparições cada) e um singleton (1).
+- H={2,3}: 22 aparições em três perfis, um perfil de multiplicidade 35 (20 aparições) e dois singletons (1 cada).
+
+O grupo de MI local positiva reproduz os perfis recorrentes positivos do grupo global; por ser subconjunto, não é replicação independente. O complemento de MI local nula tem zero classes elegíveis por falta de suporte comum.
+
+## Conclusão AH.7.15
+
+A recorrência positiva está distribuída entre perfis singleton e coortes repetidas de multiplicidade 35. As coortes repetidas respondem por pouco mais da metade das aparições top-10, enquanto os singletons concentram a maior parte das posições top-1. Essa distinção explica por que AH.7.13 encontrou raízes dominantes persistentes, mas também forte variação dos conjuntos top-10 entre classes.
+
+O resultado é uma agregação de rankings truncados sobre um censo finito. Não demonstra que os perfis sejam classes de isomorfismo, que a repetição tenha causa topológica, nem que haja significância, IID, causalidade ou universalidade.

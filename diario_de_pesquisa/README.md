@@ -1,6 +1,18 @@
-- [Etapa 583-CC — exportação esparsa do sistema acoplado de gauge — 16/12/2026](etapa-583cc-exportacao-equacoes-esparsas-gauge-f5-2026-12-16.md) — fonte restaurada e workflow corrigido; sem execução/artefato confirmado até a última consulta.\n\n- [Etapa 583-CC — exportação esparsa do sistema acoplado de gauge — 16/12/2026](etapa-583cc-exportacao-equacoes-esparsas-gauge-f5-2026-12-16.md) — entrada arquivada restaurada; execução válida da CI ainda pendente.\n\n- [Etapa 583-CC — exportação esparsa do sistema acoplado de gauge — 16/12/2026](etapa-583cc-exportacao-equacoes-esparsas-gauge-f5-2026-12-16.md) — dependência 583-BG restaurada por descompactação e hash; aguardando nova CI.\n\n- [Etapa 583-CC — exportação esparsa do sistema acoplado de gauge — 16/12/2026](etapa-583cc-exportacao-equacoes-esparsas-gauge-f5-2026-12-16.md) — primeira CI bloqueada por entrada original ausente (`stage583bg_inputs.txt`); exportação ainda não validada.\n\n- [Etapa 583-CC — exportação esparsa do sistema acoplado de gauge — 16/12/2026](etapa-583cc-exportacao-equacoes-esparsas-gauge-f5-2026-12-16.md) — implementação de exportação JSONL gzip das equações X/Y com colunas compartilhadas; aguarda execução e homologação da CI.\n\n- [Etapa 583-CB — catálogo determinístico das colunas compartilhadas de gauge — 16/12/2026](etapa-583cb-catalogo-colunas-gauge-f5-2026-12-16.md) — identidade global única para as 791.676 incógnitas; coeficientes e linhas ainda não exportados. CI pendente.\n\n- [Etapa 583-CA — auditoria de suficiência dos dados para propagação afim — 16/12/2026](etapa-583ca-perfil-graduado-gauge-f5-2026-12-16.md) — certificado agregado validado; exportação coeficiente-a-coeficiente ainda necessária para escalonamento afim. CI pendente.\n\n- [Etapa 583-BZ — decomposição triangular por deslocamento do sistema global de gauge — 16/12/2026](etapa-583bz-decomposicao-triangular-gauge-f5-2026-12-16.md) — 711 incidências reais GN/NG e dependência estrita em grau menor; CI 49708397158 aprovada; artefato 16959155217.\n\n- [Etapa 583-BY — sistema global acoplado de gauge: auditoria de suporte sobre F5 — 16/12/2026](etapa-583by-sistema-global-gauge-suporte-f5-2026-12-16.md) — 791.676 incógnitas e 1.629.156 equações; nenhuma obstrução em linha nula, mas posto global ainda não calculado; CI 49707537884 aprovada.\n\n- [Etapa 583-BX — teste linearizado de gauge por blocos sobre F5 — 16/12/2026](etapa-583bx-teste-linearizado-gauge-blocos-f5-2026-12-16.md) — 28/29 blocos canceláveis isoladamente na linearização; exceção y:(0,0)→(4,1) na família de cobertura imediata; CI 49707057098 aprovada.\n\n- [Etapa 583-BW — compatibilidade dos subespaços levantáveis sob x e y sobre F5 — 16/12/2026](etapa-583bw-compatibilidade-subespacos-x-y-f5-2026-12-16.md) — compatível integralmente em 24/25 células; no topo, subespaço simultâneo de dimensão 62/70; CI 49706339316 aprovada.\n\n- [Etapa 583-BV — subespaços levantáveis independentes da base local sobre F5 — 16/12/2026](etapa-583bv-subespacos-levantaveis-f5-2026-12-16.md) — posto de obstrução 53; subespaços levantáveis de dimensão total 1.526; CI 49705751068 aprovada.
+- [Etapa 583-CC — exportação esparsa do sistema acoplado de gauge — 16/12/2026](etapa-583cc-exportacao-equacoes-esparsas-gauge-f5-2026-12-16.md) — fonte restaurada e workflow corrigido; sem execução/artefato confirmado até a última consulta.
 
+- [Etapa 583-CB — catálogo determinístico das colunas compartilhadas de gauge — 16/12/2026](etapa-583cb-catalogo-colunas-gauge-f5-2026-12-16.md) — identidade global única para as 791.676 incógnitas; coeficientes e linhas ainda não exportados. CI pendente.
 
+- [Etapa 583-CA — auditoria de suficiência dos dados para propagação afim — 16/12/2026](etapa-583ca-perfil-graduado-gauge-f5-2026-12-16.md) — certificado agregado validado; exportação coeficiente-a-coeficiente ainda necessária para escalonamento afim. CI pendente.
+
+- [Etapa 583-BZ — decomposição triangular por deslocamento do sistema global de gauge — 16/12/2026](etapa-583bz-decomposicao-triangular-gauge-f5-2026-12-16.md) — 711 incidências reais GN/NG e dependência estrita em grau menor; CI 49708397158 aprovada; artefato 16959155217.
+
+- [Etapa 583-BY — sistema global acoplado de gauge: auditoria de suporte sobre F5 — 16/12/2026](etapa-583by-sistema-global-gauge-suporte-f5-2026-12-16.md) — 791.676 incógnitas e 1.629.156 equações; nenhuma obstrução em linha nula, mas posto global ainda não calculado; CI 49707537884 aprovada.
+
+- [Etapa 583-BX — teste linearizado de gauge por blocos sobre F5 — 16/12/2026](etapa-583bx-teste-linearizado-gauge-blocos-f5-2026-12-16.md) — 28/29 blocos canceláveis isoladamente na linearização; exceção y:(0,0)→(4,1) na família de cobertura imediata; CI 49707057098 aprovada.
+
+- [Etapa 583-BW — compatibilidade dos subespaços levantáveis sob x e y sobre F5 — 16/12/2026](etapa-583bw-compatibilidade-subespacos-x-y-f5-2026-12-16.md) — compatível integralmente em 24/25 células; no topo, subespaço simultâneo de dimensão 62/70; CI 49706339316 aprovada.
+
+- [Etapa 583-BV — subespaços levantáveis independentes da base local sobre F5 — 16/12/2026](etapa-583bv-subespacos-levantaveis-f5-2026-12-16.md) — posto de obstrução 53; subespaços levantáveis de dimensão total 1.526; CI 49705751068 aprovada.
 
 - [Etapa 583-BT — matrizes de ação nos complementos bifiltrados sobre F5 — 16/12/2026](etapa-583bt-matrizes-acao-complementos-f5-2026-12-16.md) — matrizes de x e y em 25 complementos, 69 blocos não nulos, suporte à bifiltração certificado; CI 49704579477 aprovada.
 
@@ -19,8 +31,6 @@
 - [Etapa 583-BL — certificados construtivos no submódulo de Fox sobre F5 — 16/12/2026](etapa-583bl-certificados-construtivos-fox-f5-2026-12-16.md) — decomposição explícita das palavras candidatas e anulador dual; resultados dependem da CI.
 
 - [Etapa 583-BK — auditoria de Fox no módulo não semissimples sobre F5 — 16/12/2026](etapa-583bk-auditoria-fox-modulo-f5-2026-12-16.md) — posto 296 em F5, dupla eliminação concordante, 612 mapas/1.836 palavras, 0 separados; radical não trivial não trouxe separação adicional. CI aprovada (run 49699469412), artefato 16955281589.
-
-- [Etapa 583-BK — auditoria de Fox no módulo não semissimples sobre F5 — 16/12/2026](etapa-583bk-auditoria-fox-modulo-f5-2026-12-16.md) — reavaliação dos 612 candidatos, com 43.200 translações e eliminação independente; resultados quantitativos aguardam CI.
 
 - [Etapa 583-BJ — módulo não semissimples em característica cinco — 16/12/2026](etapa-583bj-modulo-nao-semisimples-caracteristica-cinco-2026-12-16.md) — comutante local de dimensão 4 para a representação fiel de 25 pontos; módulo indecomponível e não simples; ação não trivial do radical de Jacobson demonstrada. Reauditoria Fox ainda pendente.
 
@@ -520,128 +530,87 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 
 - [Auditoria da fonte computacional kht++ para o complexo de T_a — 14/12/2026](auditoria-fonte-computacional-khtpp-Ta-2026-12-14.md)
 
-
 - [Etapa 169 — Convenção de fechamento e comparação do tangle racional 2/5 com 4_1 — 14/12/2026](etapa-169-convencao-fechamento-2-5-figura-oito-2026-12-14.md) — fixa o fechamento denominador no chart de Purcell, identifica o resultado com o figure-eight e corrige a inferência excessiva sobre a ação de orientação nas permutações dos endpoints.
-
 
 - [Etapa 170 — Fechamento documental da trilha dos tangles racionais — 14/12/2026](etapa-170-fechamento-trilha-tangles-racionais-2026-12-14.md) — síntese de resultados, correções, questões abertas, bibliografia preliminar e transição para diagramas e invariantes.
 
-
 - [Etapa 171 — Fundamentos dos diagramas de nós — 14/12/2026](etapa-171-fundamentos-diagramas-nos-2026-12-14.md) — definições de nós tame, enlaces, projeções regulares, informação sobre/por baixo e número de cruzamentos.
-
 
 - [Etapa 172 — Teorema de Reidemeister — 14/12/2026](etapa-172-teorema-reidemeister-2026-12-14.md) — formaliza os três movimentos, as duas implicações do teorema e as ressalvas sobre framing e orientação.
 
-
 - [Etapa 173 — Aplicações dos movimentos de Reidemeister — 14/12/2026](etapa-173-aplicacoes-reidemeister-simplificacao-2026-12-14.md) — aplicações à simplificação de diagramas, com ressalvas sobre trevo, não trivialidade e número mínimo de cruzamentos.
-
 
 - [Etapa 174 — Orientação, sinais de cruzamento e writhe — 14/12/2026](etapa-174-orientacao-sinais-writhe-2026-12-14.md) — define sinais de cruzamento pela orientação do plano e estuda writhe e isotopia regular.
 
-
 - [Etapa 175 — Número de enlace e enlace de Hopf — 14/12/2026](etapa-175-numero-de-enlace-hopf-2026-12-14.md) — demonstra a fórmula diagramática e sua invariância, com exemplos de Hopf e Whitehead.
-
 
 - [Etapa 176 — Matriz de enlace e limites do número de enlace — 14/12/2026](etapa-176-matriz-de-enlace-limites-2026-12-14.md) — registra transformações por orientação/ordenação e a limitação da matriz diante dos anéis borromeanos.
 
-
 - [Etapa 177 — Enlaces Brunnianos e invariante triplo de Milnor — 14/12/2026](etapa-177-brunnianos-invariante-triplo-milnor-2026-12-14.md) — estuda os borromeanos, o invariante triplo e a diferença entre isotopia ambiente e homotopia de enlace.
-
 
 - [Etapa 178 — Definição algébrica dos invariantes de Milnor e expansão de Magnus — 14/12/2026](etapa-178-definicao-algebrica-milnor-magnus-2026-12-14.md) — constrói a definição algébrica e registra o cálculo do comutador no grau dois, com as ressalvas de basamento e convenção.
 
-
 - [Etapa 179 — Cálculo diagramático dos borromeanos por Wirtinger — 14/12/2026](etapa-179-calculo-diagramatico-borromeanos-wirtinger-2026-12-14.md) — registra a apresentação diagramática, a longitude da terceira componente e o coeficiente \(\bar\mu(123)=1\), com ressalvas de convenção.
-
 
 - [Etapa 180 — Verificação computacional da expansão de Magnus — 14/12/2026](etapa-180-verificacao-computacional-magnus-2026-12-14.md) — registra a expansão até grau quatro e os testes reproduzíveis em Python.
 
-
 - [Etapa 181 — Auditoria independente da longitude e do invariante triplo — 14/12/2026](etapa-181-auditoria-independente-longitude-borromeanos-2026-12-14.md) — confirma geometricamente o valor do invariante triplo, sem afirmar identidade literal entre palavras de longitude de diagramas distintos.
-
 
 - [Etapa 182 — O grupo dos borromeanos e a série central inferior — 14/12/2026](etapa-182-grupo-borromeanos-serie-central-inferior-2026-12-14.md) — registra por que o quociente abstrato de classe dois coincide com o do unlink, enquanto as longitudes guardam o invariante triplo.
 
-
 - [Etapa 183 — O quociente nilpotente G/G₄ dos borromeanos — 14/12/2026](etapa-183-quociente-nilpotente-g-g4-borromeanos-2026-12-14.md) — registra as duas relações independentes de peso três e os limites da conclusão.
-
 
 - [Etapa 184 — Auditoria das três longitudes e dos sinais cíclicos — 14/12/2026](etapa-184-auditoria-tres-longitudes-borromeanos-2026-12-14.md) — registra a antissimetria de Milnor, os sinais cíclicos e os limites da derivação de palavras exatas.
 
-
 - [Etapa 185 — As três longitudes explícitas dos borromeanos — 14/12/2026](etapa-185-tres-longitudes-explicitas-borromeanos-2026-12-14.md) — registra as três palavras no mesmo sistema diagramático e as verificações algébricas exatas.
-
 
 - [Etapa 186 — Auditoria e eliminação das relações de Wirtinger — 14/12/2026](etapa-186-auditoria-eliminacao-wirtinger-borromeanos-2026-12-14.md) — registra a correção da apresentação de Wirtinger e a eliminação exata dos meridianos auxiliares.
 
-
 - [Etapa 187 — Comutação entre meridianos e longitudes dos borromeanos — 14/12/2026](etapa-187-comutacao-meridianos-longitudes-borromeanos-2026-12-14.md) — registra a prova da comutação periférica para as três componentes.
-
 
 - [Etapa 188 — Abelianização e informação periférica dos borromeanos — 14/12/2026](etapa-188-abelianizacao-informacao-periferica-borromeanos-2026-12-14.md) — registra a base meridiana de H1 e a distinção entre longitude preferida e paralelo enquadrado.
 
-
 - [Etapa 189 — O quociente G₂/G₃ e as classes comutadoras dos borromeanos — 14/12/2026](etapa-189-quociente-g2-g3-classes-comutadoras-borromeanos-2026-12-14.md) — registra a identificação do módulo de grau dois e as verificações de Magnus.
-
 
 - [Etapa 190 — Auditoria de G₃/G₄ para os borromeanos — 14/12/2026](etapa-190-auditoria-g3-g4-borromeanos-2026-12-14.md) — registra a expansão de Magnus, a base de Lyndon e a verificação de ausência de torção.
 
-
 - [Etapa 191 — Base explícita de G₃/G₄ por comutadores meridiano-longitude — 14/12/2026](etapa-191-base-g3-g4-meridiano-longitude-borromeanos-2026-12-14.md) — registra a base de Lyndon sobrevivente e as coordenadas exatas dos seis comutadores mistos.
 
-
 - [Etapa 192 — O quociente G₄/G₅ dos borromeanos — 14/12/2026](etapa-192-quociente-g4-g5-borromeanos-2026-12-14.md) — registra a base de Lyndon de grau quatro, a auditoria da syzygy de Jacobi e a ação graduada dos meridianos.
-
 
 - [Etapa 193 — Preparação e auditoria combinatória do grau cinco — 14/12/2026](etapa-193-preparacao-grau-cinco-borromeanos-2026-12-14.md) — registra as 48 palavras de Lyndon e delimita as relações ainda necessárias para determinar G₅/G₆.
 
 - [Etapa 194 — Expansões de Magnus exatas até peso cinco — 14/12/2026](etapa-194-expansoes-magnus-peso-cinco-borromeanos-2026-12-14.md) — registra os termos de graus três, quatro e cinco dos relatores e a auditoria do produto R₁R₂R₃.
 
-
 - [Etapa 195 — Cancelamento explícito da relação de peso quatro — 14/12/2026](etapa-195-cancelamento-jacobi-peso-cinco-borromeanos-2026-12-14.md) — eleva a dependência de Jacobi por conjugados exatos e registra uma relação inicial explícita em peso cinco.
-
 
 - [Etapa 196 — Módulo candidato de relações de peso cinco — 14/12/2026](etapa-196-modulo-candidato-relacoes-peso-cinco-borromeanos-2026-12-14.md) — auditoria integral das famílias [L₂,rᵢ] e [Xₖ,sⱼ,ᵢ] em grau cinco.
 
-
 - [Etapa 197 — Núcleo de syzygies da família candidata — 14/12/2026](etapa-197-nucleo-syzygies-peso-cinco-borromeanos-2026-12-14.md) — núcleo da matriz candidata de grau cinco, gerado pelas seis identidades de Jacobi.
-
 
 - [Etapa 198 — Levantamentos filtrados das syzygies de Jacobi — 14/12/2026](etapa-198-levantamentos-filtrados-syzygies-borromeanos-2026-12-14.md) — Magnus até grau seis para os seis levantamentos das identidades de Jacobi.
 
-
 - [Etapa 199 — Completamento associativo filtrado em peso cinco — 14/12/2026](etapa-199-completamento-associativo-filtrado-peso-cinco-borromeanos-2026-12-14.md) — completamento linear exato do ideal bilateral de Magnus até grau cinco.
-
 
 - [Etapa 200 — Ponte de Quillen e classificação integral de G₅/G₆ — 14/12/2026](etapa-200-ponte-quillen-classificacao-integral-g5-g6-borromeanos-2026-12-14.md) — prova o posto racional 30 e exclui torção na quinta camada.
 
-
 - [Etapa 201 — Auditoria dos levantamentos e base explícita de G₅/G₆ — 14/12/2026](etapa-201-auditoria-levantamentos-base-explicita-g5-g6-borromeanos-2026-12-14.md) — 24 levantamentos verificados, menor unimodular e 30 geradores livres explícitos.
-
 
 - [Etapa 202 — Peso seis: completamento de Magnus e classificação de G₆/G₇ — 14/12/2026](etapa-202-peso-seis-completamento-magnus-classificacao-g6-g7-borromeanos-2026-12-14.md) — cálculo completo em peso seis e certificado integral de ausência de torção.
 
-
 - [Etapa 203 — Peso sete: completamento de Magnus e classificação de G₇/G₈ — 14/12/2026](etapa-203-peso-sete-completamento-magnus-classificacao-g7-g8-borromeanos-2026-12-14.md) — completamento bilateral exato, 216 levantamentos e certificado integral de Smith.
-
 
 - [Etapa 204 — Peso oito: preparação combinatória e auditoria de execução — 14/12/2026](etapa-204-peso-oito-preparacao-combinatoria-auditoria-2026-12-14.md) — parâmetros exatos do completamento de Magnus em peso oito; sem alegação de posto ou classificação integral.
 
-
 - [Etapa 205 — Completamento exato em peso oito e classificação de G₈/G₉ — 14/12/2026](etapa-205-completamento-peso-oito-classificacao-g8-g9-borromeanos-2026-12-14.md) — completamento bilateral exato e certificado integral de Smith em peso oito.
-
 
 - [Etapa 206 — Peso nove: auditoria combinatória e preparação do completamento — 14/12/2026](etapa-206-peso-nove-auditoria-combinatoria-preparacao-2026-12-14.md) — enumeração Lyndon e parâmetros exatos do completamento em peso nove.
 
-
 - [Etapa 207 — Peso nove: completamento modular exploratório e rede explícita — 14/12/2026](etapa-207-peso-nove-completamento-exploratorio-2026-12-14.md) — resultados exploratórios, limites e próximos certificados necessários.
-
 
 - [Etapa 208 — Auditoria lógica dos limites modulares e da completude em peso nove — 14/12/2026](etapa-208-auditoria-logica-completude-peso-nove-2026-12-14.md) — separa limites inferiores modulares, posto racional dos levantamentos explícitos e o certificado superior ainda necessário.
 
-
 - [Etapa 209 — Auditoria independente da rede explícita em peso nove — 14/12/2026](etapa-209-auditoria-independente-rede-peso-nove-2026-12-14.md) — cálculo exato com Fraction confirma rank 1244 para a família explícita; limite superior permanece em aberto.
-
 
 - [Etapa 210 — Mildness dos Borromeanos e classificação racional do peso nove — 14/12/2026](etapa-210-mildness-classificacao-racional-peso-nove-2026-12-14.md) — apresentação mild de 3 geradores/2 relatores, Hilbert–PBW e dimensão racional 940 no grau nove.
 

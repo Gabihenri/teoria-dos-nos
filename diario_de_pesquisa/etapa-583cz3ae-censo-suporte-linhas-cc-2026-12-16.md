@@ -1,7 +1,7 @@
 # Etapa 583-CZ.3-AE — censo do suporte das linhas do sistema CC
 
 **Data:** 16/12/2026  
-**Estado:** análise local independente concluída; CI 49770953314 em execução na última consulta.
+**Estado:** homologada; CI 49770953314 aprovada e certificado inspecionado.
 
 ## 1. Objetivo
 
@@ -43,3 +43,13 @@ Em particular, uma linha de suporte vazio pode decorrer de ausência de contribu
 - Execução: 49770953314; pendente na última consulta, sem homologação antecipada.
 
 **Conclusão:** a exportação CC apresenta forte esparsidade e uma distribuição de suporte precisamente auditável. A separação das contribuições antes da redução em F5 permanece como tarefa distinta.
+
+## 6. Homologação CI
+
+- Execução: `49770953314` — conclusão `success`.
+- Job: `153329285634` — `row-support-census`, aprovado.
+- Artefato: `16986075252`, `borromean-stage583czae-row-support-census`.
+- SHA-256 do ZIP: `818916ed4c1b5d62c0f5c92488656795c307dd5bd329028b2d9c28412d59ae50`.
+- O JSON do certificado foi baixado e inspecionado; seus totais e histogramas coincidem com a leitura independente local.
+
+A homologação confirma a reprodução do censo para o artefato CC identificado pelos hashes acima. Não amplia o escopo lógico descrito na seção 4.

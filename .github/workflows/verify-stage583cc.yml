@@ -9,7 +9,7 @@ on:
       - 'scripts/borromean_stage583bn_sylow5_restriction.py'
       - 'scripts/borromean_stage583bs_complement_lifting_f5.py'
       - 'scripts/borromean_stage583bt_block_action_f5.py'
-      - '.github/workflows/verify-stage583cc.yml'
+      - '.github/workflows/verify-stage583cc.yml'\n      - 'certificados/stage583bg_inputs.txt.gz.b64'
   workflow_dispatch:
 
 permissions:
@@ -24,6 +24,14 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - name: Restore exact archived Stage 583-BG input
+        run: |
+          base64 -d certificados/stage583bg_inputs.txt.gz.b64 | gzip -d > stage583bg_inputs.txt
+          test "$(head -n 1 stage583bg_inputs.txt)" = "612"
+          echo "Expected source SHA-256: 819e2bd7e174b803576aa201c905b01dbcd073ad8f4f02fcdd7354744ebfb533"
+          echo "Actual source SHA-256:"
+          sha256sum stage583bg_inputs.txt
+          test "$(sha256sum stage583bg_inputs.txt | cut -d ' ' -f 1)" = "819e2bd7e174b803576aa201c905b01dbcd073ad8f4f02fcdd7354744ebfb533"
       - name: Export exact coupled sparse equations
         run: python scripts/borromean_stage583cc_exportar_equacoes_esparsas_f5.py
       - name: Upload equations and manifest

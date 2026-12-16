@@ -1,0 +1,39 @@
+name: Verify Stage 583-CZ.3-AF edge provenance
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/borromean_stage583cz3af_edge_provenance_f5.py'
+      - 'scripts/borromean_stage583cc_exportar_equacoes_esparsas_f5.py'
+      - 'scripts/borromean_stage583bk_f5_fox_module.py'
+      - 'scripts/borromean_stage583bn_sylow5_restriction.py'
+      - 'scripts/borromean_stage583bs_complement_lifting_f5.py'
+      - 'scripts/borromean_stage583bt_block_action_f5.py'
+      - '.github/workflows/verify-stage583cz3af.yml'
+      - 'certificados/stage583bg_inputs.txt.gz.b64'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  edge-provenance:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Restore and verify exact archived input
+        run: |
+          base64 -d certificados/stage583bg_inputs.txt.gz.b64 | gzip -d > stage583bg_inputs.txt
+          test "$(sha256sum stage583bg_inputs.txt | cut -d ' ' -f 1)" = "819e2bd7e174b803576aa201c905b01dbcd073ad8f4f02fcdd7354744ebfb533"
+      - name: Reconstruct and retain pre-summation edge provenance
+        run: python scripts/borromean_stage583cz3af_edge_provenance_f5.py
+      - name: Upload exact provenance map
+        uses: actions/upload-artifact@v4
+        with:
+          name: borromean-stage583cz3af-edge-provenance-f5
+          path: |
+            artifacts/borromean_stage583cz3af_edge_provenance_f5.jsonl.gz
+            artifacts/borromean_stage583cz3af_edge_provenance_f5.manifest.json
+          if-no-files-found: error

@@ -25,6 +25,18 @@ Um isomorfismo de grafos induz uma bijeção entre os ciclos simples de comprime
 
 Como cada aresta mantém seu rótulo, o multiconjunto ordenado dos oito rótulos ao longo do ciclo é preservado, a menos de mudança do vértice inicial e de orientação. O produto em \(\mathbb F_5^*\) é comutativo, logo independe dessas escolhas. Portanto o produto do ciclo e sua classe em \(\{1,4\}\) ou \(\{2,3\}\) são preservados. A bijeção de ciclos restringe-se, assim, a bijeções entre as duas classes de produto, preservando suas cardinalidades. \(\square\)
 
+### Correspondência com o algoritmo efetivamente auditado
+
+A implementação não classifica ciclos por um produto abstrato de oito arestas sem estrutura adicional. Ela agrega pares de caminhos rotulados de comprimento três, ligados pelas duas arestas de conexão do quadrado de extremos. Para um par de caminhos, o rótulo de holonomia é calculado como
+\[
+h=k\,(e_{12}e_{21})^{-1}\pmod 5,
+\]
+em que \(k\) é o produto dos rótulos dos dois caminhos e \(e_{12},e_{21}\) são os rótulos das arestas de conexão. A seleção de caminhos e as correções por interseções removem coincidências de vértices/arestas que não pertencem à configuração simples pretendida.
+
+Essa expressão é exatamente o produto orientado ao longo do ciclo de oito arestas formado pelos dois caminhos e pelas duas conexões (a orientação global pode inverter o produto, mas as classes \(\{1,4\}\) e \(\{2,3\}\) são fechadas por inversão em \(\mathbb F_5^*\)). Um isomorfismo que preserva lados e rótulos leva cada configuração válida a uma configuração válida, preserva \(h\), e possui inversa com a mesma propriedade. A multiplicidade de representação e a divisão final por quatro também são preservadas, pois a bijeção transporta a mesma configuração e suas representações.
+
+Assim, o lema aplica-se à quantidade calculada pelo algoritmo, não apenas a uma contagem informal de ciclos. A auditoria direta de até 10.000 joins contra enumeração direta, implementada no código, continua sendo uma verificação computacional adicional da construção.
+
 ## Aplicação ao conjunto auditado
 
 As Etapas 583-CU e 583-CV identificaram 26 classes exatas entre 40.709 componentes não triviais. O histograma de graus do lado-coluna distingue as 26 classes (26 assinaturas distintas). Portanto, para os 35.294 componentes que possuem os caminhos relevantes para a contagem C8, esse histograma é uma chave estrutural suficiente para agrupar os membros da mesma classe exata.

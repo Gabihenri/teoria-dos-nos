@@ -25,7 +25,7 @@ int main(int argc,char**argv){
   }
   ++row;
  }
- if(row!=R||edges!=E)return 6;
+ if(row!=R||edges!=E){cerr<<"input mismatch rows="<<row<<" edges="<<edges<<"\\n";return 6;}
 
  // Pass 1: build compact CSR of endpoint pairs and their path multiplicities.
  vector<uint64_t> offsets(C+1,0);
@@ -38,7 +38,7 @@ int main(int argc,char**argv){
   for(uint32_t rm:cn[c0])for(uint32_t cm:rn[rm])if(cm!=c0)
    for(uint32_t r0:cn[cm])if(r0!=rm){
     if(count[r0]==0)touched.push_back(r0);
-    if(count[r0]==UINT16_MAX)return 7;
+    if(count[r0]==UINT16_MAX){cerr<<"multiplicity overflow\\n";return 7;}
     ++count[r0];
    }
   sort(touched.begin(),touched.end());
@@ -48,7 +48,7 @@ int main(int argc,char**argv){
   }
   offsets[c0+1]=endpoint_rows.size();
  }
- if(paths!=PATHS||endpoint_rows.size()!=PAIRS||max_mult!=355)return 8;
+ if(paths!=PATHS||endpoint_rows.size()!=PAIRS||max_mult!=355){cerr<<"pass1 mismatch paths="<<paths<<" pairs="<<endpoint_rows.size()<<" max="<<max_mult<<"\\n";return 8;}
 
  // Pass 2: place each internal (row,column) pair in its endpoint-pair CSR slice.
  // 21 bits encode an internal row and 20 bits encode an internal column.
@@ -61,21 +61,21 @@ int main(int argc,char**argv){
   for(uint64_t i=offsets[c0];i<offsets[c0+1];++i)pair_index[endpoint_rows[i]]=(int32_t)i;
   for(uint32_t rm:cn[c0])for(uint32_t cm:rn[rm])if(cm!=c0)
    for(uint32_t r0:cn[cm])if(r0!=rm){
-    int32_t idx=pair_index[r0];if(idx<0)return 9;
+    int32_t idx=pair_index[r0];if(idx<0){cerr<<"missing endpoint pair c="<<c0<<" r="<<r0<<"\\n";return 9;}
     uint32_t pos=cursor[(uint32_t)idx]++;
-    if(pos>=offsets[(uint32_t)idx+1])return 10;
+    if(pos>=offsets[(uint32_t)idx+1]){cerr<<"CSR overflow idx="<<idx<<" pos="<<pos<<" end="<<offsets[(uint32_t)idx+1]<<"\\n";return 10;}
     u64 code=(u64(rm)<<20)|u64(cm);
     packed_paths[pos]=code;
     checksum^=code;checksum*=1099511628211ULL;
    }
   for(uint64_t i=offsets[c0];i<offsets[c0+1];++i){
    uint32_t idx=(uint32_t)i;
-   if(cursor[idx]!=offsets[idx]+multiplicity[idx])return 11;
+   if(cursor[idx]!=offsets[idx]+multiplicity[idx]){cerr<<"CSR underfill idx="<<idx<<" cursor="<<cursor[idx]<<" expected="<<offsets[idx]+multiplicity[idx]<<"\\n";return 11;}
    pair_index[endpoint_rows[idx]]=-1;
   }
  }
  // Check each packed internal pair decodes into the graph's valid index ranges.
- for(u64 code:packed_paths)if((code>>20)>=R||(code&CMASK)>=C)return 12;
+ for(u64 code:packed_paths)if((code>>20)>=R||(code&CMASK)>=C){cerr<<"packed decode out of range\\n";return 12;}
 
  struct rusage usage{};getrusage(RUSAGE_SELF,&usage);
  u64 payload=paths*sizeof(u64)+u64(PAIRS)*sizeof(uint32_t)

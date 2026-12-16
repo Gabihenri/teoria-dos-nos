@@ -1,0 +1,67 @@
+name: Profile AH.6 bounded cache on real joins
+on:
+  push:
+    branches: [experimental/ah6-joint-kernel-profiling]
+    paths:
+      - 'scripts/borromean_stage583cz3ah6_global_joint_census.cpp'
+      - 'scripts/borromean_stage583cz3ah6_cached_kernel.hpp'
+      - 'scripts/borromean_stage583cz3ah3_pair_census.hpp'
+      - 'scripts/borromean_stage583cz3ah2_joint_kernel.hpp'
+      - '.github/workflows/verify-stage583cz3ah6-real-profile.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  real-join-profile:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Restore and verify exact archived CC input
+        run: |
+          base64 -d certificados/stage583bg_inputs.txt.gz.b64 | gzip -d > stage583bg_inputs.txt
+          test "$(sha256sum stage583bg_inputs.txt | cut -d ' ' -f 1)" = "819e2bd7e174b803576aa201c905b01dbcd073ad8f4f02fcdd7354744ebfb533"
+      - name: Reconstruct pre-summation edge provenance
+        run: python scripts/borromean_stage583cz3af_edge_provenance_f5.py
+      - name: Decompress provenance map
+        run: gzip -dc artifacts/borromean_stage583cz3af_edge_provenance_f5.jsonl.gz > artifacts/edge-provenance.jsonl
+      - name: Download canonical sparse equations archive
+        uses: actions/download-artifact@v4
+        with:
+          name: borromean-stage583cc-sparse-equations-f5
+          run-id: 49709895701
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: inputs
+      - name: Verify and decompress canonical equations
+        run: |
+          echo "ee23e3e54046911524a7f18a9c228cbf11f96c408e3dd92d1d7cf178245f4215  inputs/borromean_stage583cc_sparse_equations_f5.jsonl.gz" | sha256sum -c -
+          gzip -dc inputs/borromean_stage583cc_sparse_equations_f5.jsonl.gz > inputs/equations.jsonl
+      - name: Compile AH.6 real-join profiler
+        run: g++ -O3 -std=c++20 -march=native -pipe scripts/borromean_stage583cz3ah6_global_joint_census.cpp -o /tmp/stage583cz3ah6_profile
+      - name: Profile first eight real joins in each of up to 128 components
+        run: |
+          mkdir -p artifacts
+          /tmp/stage583cz3ah6_profile inputs/equations.jsonl artifacts/edge-provenance.jsonl --profile-real 8 > artifacts/ah6_real_join_profile.json
+          python -m json.tool artifacts/ah6_real_join_profile.json
+          python - <<'PY'
+          import json
+          p=json.load(open("artifacts/ah6_real_join_profile.json"))
+          assert p["mode"] == "AH6_real_join_profile"
+          assert p["components_sampled"] > 0
+          assert p["joins_sampled"] > 0
+          assert p["reference_to_cached_ratio"] > 0
+          print("real_join_profile_checks=passed")
+          PY
+          sha256sum artifacts/ah6_real_join_profile.json > artifacts/ah6_real_join_profile.sha256
+      - name: Upload real-join profile
+        uses: actions/upload-artifact@v4
+        with:
+          name: borromean-stage583cz3ah6-real-join-cache-profile
+          path: |
+            artifacts/ah6_real_join_profile.json
+            artifacts/ah6_real_join_profile.sha256
+          if-no-files-found: error

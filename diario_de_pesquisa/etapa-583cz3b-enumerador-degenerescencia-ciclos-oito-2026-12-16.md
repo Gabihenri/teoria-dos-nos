@@ -43,3 +43,7 @@ A compilação foi aprovada na CI 49730876233, mas a etapa de enumeração perma
 Há uma ressalva algorítmica importante: a condição `rank(y) > rank(v)` mantém os vértices do ciclo acima da raiz mínima, mas **não** limita a ramificação em cada vértice à degenerescência 12. O grau de um vértice dentro do subgrafo induzido pelos vértices posteriores à raiz pode ser muito maior que 12. Assim, não é correto atribuir complexidade de ramificação limitada por 12 a esta DFS. O valor de degenerescência 12 é válido para o peeling global, mas não fornece, por si só, o limite de ramificação usado pela implementação.
 
 A contagem produzida por esta implementação não deve ser usada. O código permanece como protótipo experimental, não homologado. A próxima subetapa deve substituir a enumeração bruta por um método com limite de complexidade demonstrado e validar primeiro em subgrafos menores com contagens exaustivas independentes.
+
+## Situação das execuções remotas — 16/12/2026, 06:17 UTC
+
+As execuções `49730876233` e `49730884821` continuam reportadas pelo GitHub Actions como `in_progress`, ambas paradas na etapa de enumeração e sem artefato publicado. A compilação foi concluída, mas não há contagem nem conclusão terminal para auditar. A implementação permanece experimental e não homologada; os resultados homologados das etapas CZ.3-C e CZ.3-D não dependem dessas execuções.

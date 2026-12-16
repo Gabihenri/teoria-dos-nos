@@ -157,7 +157,7 @@ def main():
     }
     with open(sys.argv[1], "w", encoding="utf-8") as f:
         json.dump(result, f, sort_keys=True, indent=2)
-        f.write("\\n")
+        f.write("\n")
     print(json.dumps(result, sort_keys=True))
 
 if __name__ == "__main__":

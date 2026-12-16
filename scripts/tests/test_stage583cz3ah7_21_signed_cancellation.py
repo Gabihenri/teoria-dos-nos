@@ -17,4 +17,11 @@ class SignedCancellationTests(unittest.TestCase):
  def test_nested_strata_not_independent(self):
   universe={"a","b","c"};positive={"a","b"};zero={"c"}
   self.assertTrue(positive.issubset(universe));self.assertTrue(zero.issubset(universe));self.assertTrue(positive.isdisjoint(zero))
+ def test_weight_signs_before_pooling_holonomies(self):
+  # Opposite signs in two strata cancel in the pooled vector, but not in weighted P/N.
+  x=m.weighted_split([(0.5,[1.0,-1.0]),(0.5,[-1.0,1.0])])
+  self.assertAlmostEqual(x["positive_sum_bits"],1.0)
+  self.assertAlmostEqual(x["negative_sum_bits"],-1.0)
+  self.assertAlmostEqual(x["net_KL_bits"],0.0)
+  self.assertAlmostEqual(x["cancellation_fraction"],1.0)
 if __name__=="__main__":unittest.main()

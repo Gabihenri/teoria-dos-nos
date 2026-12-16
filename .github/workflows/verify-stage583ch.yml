@@ -38,8 +38,8 @@ jobs:
       - name: Classify free coordinates in two pivot orders
         run: |
           python scripts/borromean_stage583ch_classificar_colunas_livres_f5.py \
-            --equations-zip inputs/equations/borromean-stage583cc-sparse-equations-f5.zip \
-            --columns-zip inputs/columns/borromean-stage583cb-shared-gauge-columns-f5.zip \
+            --equations-zip inputs/equations/borromean_stage583cc_sparse_equations_f5.jsonl.gz \
+            --columns-zip inputs/columns/borromean_stage583cb_gauge_columns_f5.jsonl.gz \
             --output-dir artifacts
       - name: Upload free-column classification
         uses: actions/upload-artifact@v4

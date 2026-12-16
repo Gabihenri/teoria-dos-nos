@@ -19,8 +19,8 @@ class AH728Tests(unittest.TestCase):
     def test_baseline_and_leaveout_target_shares_are_recomputed(self):
         words=["11111111","other"]
         rows=[
-          {"word":words[0],"R":1.01,"multiplicity":3,"distance_bits":0.014},
-          {"word":words[1],"R":1.02,"multiplicity":1,"distance_bits":0.029},
+          {"profile_id":"A","word":words[0],"R":1.01,"multiplicity":3,"distance_bits":0.014},
+          {"profile_id":"B","word":words[1],"R":1.02,"multiplicity":1,"distance_bits":0.029},
         ]
         x=m.metrics(rows,words)
         self.assertEqual(x["by_word"][words[0]]["component_weighted_count"],3)
@@ -39,7 +39,7 @@ class AH728Tests(unittest.TestCase):
 
     def test_tie_rank_is_deterministic_and_competition_rank_one(self):
         words=["11111111","b","c"]
-        rows=[{"word":w,"R":1.0,"multiplicity":1,"distance_bits":0.0} for w in words]
+        rows=[{"profile_id":w,"word":w,"R":1.0,"multiplicity":1,"distance_bits":0.0} for w in words]
         x=m.metrics(rows,words)
         self.assertEqual(x["target_weighted_rank"],1)
         self.assertEqual(x["target_class_rank"],1)

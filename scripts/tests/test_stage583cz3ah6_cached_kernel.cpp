@@ -15,8 +15,8 @@ static void check(vector<uint64_t> a,vector<uint64_t> b,uint32_t afr,uint32_t af
  sort(a.begin(),a.end(),rowcmp);sort(b.begin(),b.end(),rowcmp);
  vector<uint64_t> ac=a,bc=b;sort(ac.begin(),ac.end(),colcmp);sort(bc.begin(),bc.end(),colcmp);
  const auto ref=ah3::packed_pair_state_census_sorted(a,ac,0,a.size(),afr,afc,0,b.size(),bfr,bfc);
- const auto ca=ah6cache::CachedPath::build(a,0,a.size());
- const auto cb=ah6cache::CachedPath::build(b,0,b.size());
+ const auto ca=ah6cache::CachedPath::build(a,ac,0,a.size());
+ const auto cb=ah6cache::CachedPath::build(b,bc,0,b.size());
  const auto got=ah6cache::census(ca,cb,afr,afc,bfr,bfc);
  if(ref!=got){cerr<<"32x32 mismatch\n";abort();}
  const auto e12=uint8_t(1),e21=uint8_t(2),bit12=uint8_t(1),bit21=uint8_t(0);

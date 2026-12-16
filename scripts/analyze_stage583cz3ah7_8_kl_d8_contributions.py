@@ -34,6 +34,15 @@ def row_kl_contributions(matrix):
         result.append(value)
     return result
 
+def signed_cell_contributions(matrix):
+    total=sum(map(sum,matrix))
+    if not total: return []
+    nrows=len(matrix); ncols=len(matrix[0]) if matrix else 0
+    row_totals=[sum(row) for row in matrix]
+    col_totals=[sum(matrix[w][c] for w in range(nrows)) for c in range(ncols)]
+    return [[(n/total)*math.log2((n*total)/(row_totals[w]*col_totals[c]))
+             if n else 0.0 for c,n in enumerate(row)] for w,row in enumerate(matrix)]
+
 def parse_component(item):
     m=[[0,0] for _ in range(30)]; seen=set()
     for idx,raw in item.get("cells",[]):
@@ -63,17 +72,23 @@ def analyze_group(items):
         mi=mi_matrix(matrix)
         row_totals=[sum(row) for row in matrix]
         component_counts=[sum(matrix[w][c] for w in range(30)) for c in range(len(items))]
+        cell_values=signed_cell_contributions(matrix)
         records=[]
         for w,k in enumerate(contributions):
             if row_totals[w]:
                 present=sum(1 for c in range(len(items)) if matrix[w][c])
+                signed=[cell_values[w][c] for c in range(len(items)) if matrix[w][c]]
                 records.append({
                     "class_index":w,
                     "raw_decompositions":row_totals[w],
                     "fraction_within_h":row_totals[w]/h_total,
                     "components_with_positive_mass":present,
                     "KL_contribution_bits":k,
-                    "share_of_conditional_MI":k/mi if abs(mi)>1e-15 else None
+                    "share_of_conditional_MI":k/mi if abs(mi)>1e-15 else None,
+                    "positive_cell_contribution_sum_bits":sum(x for x in signed if x>0),
+                    "negative_cell_contribution_sum_bits":sum(x for x in signed if x<0),
+                    "positive_component_cells":sum(1 for x in signed if x>0),
+                    "negative_component_cells":sum(1 for x in signed if x<0)
                 })
         records.sort(key=lambda x:x["class_index"])
         residual=sum(contributions)-mi

@@ -23,6 +23,7 @@ jobs:
           python-version: "3.12"
       - name: Run synthetic controls
         run: python -m unittest discover -s scripts/tests -p "test_stage583cz3ah7_2_component_size_dependence.py" -v
+      # Pin the exact validated AH.7.1 run to keep this follow-up reproducible.
       - name: Download validated AH.7.1 census
         uses: actions/download-artifact@v4
         with:

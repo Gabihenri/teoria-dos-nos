@@ -1,0 +1,28 @@
+name: Verify Stage 583-CZ.3-AH.2 joint kernel
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage583cz3ah2_joint_kernel.hpp"
+      - "scripts/test_stage583cz3ah2_joint_kernel.cpp"
+      - ".github/workflows/verify-stage583cz3ah2.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  joint-kernel:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Compile with strict warnings
+        run: |
+          g++ -std=c++17 -O2 -Wall -Wextra -Wconversion -Werror \
+            scripts/test_stage583cz3ah2_joint_kernel.cpp \
+            -o /tmp/test-ah2-joint-kernel
+      - name: Run synthetic exactness tests
+        run: /tmp/test-ah2-joint-kernel

@@ -42,3 +42,5 @@ jobs:
           if-no-files-found: error
 
 # trigger weighted C8 holonomy census
+
+# rerun after C++ literal escaping fix

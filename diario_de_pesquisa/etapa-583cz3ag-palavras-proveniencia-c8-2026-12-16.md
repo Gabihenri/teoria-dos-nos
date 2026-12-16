@@ -19,7 +19,7 @@ A palavra L/R é formada pelas três arestas do primeiro caminho de comprimento 
 
 O programa `scripts/borromean_stage583cz3ag_c8_provenance_words.cpp` reutiliza o censo exato de caminhos, pares de extremidades e junções da etapa 583-CZ.3-X. O arquivo de proveniência AF é lido em paralelo ao arquivo canônico de equações, verificando para cada registro os identificadores de linha/coluna e o coeficiente final. A marca L/R é incorporada à codificação compacta de cada caminho de comprimento três.
 
-Para cada junção candidata, as frequências dos oito padrões de caminho são corrigidas primeiro pela exclusão exata de caminhos que contêm os vértices extremos proibidos. Em seguida, o produto dos histogramas dos dois caminhos recebe inclusão-exclusão por linhas e colunas internas compartilhadas, com adição de volta da interseção (mesmo par linha-coluna), reproduzindo a regra de admissibilidade do censo C8 original. Um oráculo de enumeração direta confere os histogramas de caminhos nos primeiros 10.000 casos e a matriz de pares de padrões nos primeiros 1.000. As frequências válidas são então combinadas com as duas arestas de junção, canonicalizadas sob D8 e acumuladas globalmente.
+Para cada junção candidata, as frequências dos oito padrões de caminho são corrigidas primeiro pela exclusão exata de caminhos que contêm os vértices extremos proibidos. Em seguida, o produto dos histogramas dos dois caminhos recebe inclusão-exclusão por linhas e colunas internas compartilhadas, com adição de volta da interseção (mesmo par linha-coluna), reproduzindo a regra de admissibilidade do censo C8 original. O código também constrói uma matriz agregada de frequências dos pares de padrões e a corrige por inclusão-exclusão. As frequências válidas são então combinadas com as duas arestas de junção, canonicalizadas sob D8 e acumuladas globalmente.
 
 O total de decomposições deve reproduzir 629.743.355.272; cada ciclo C8 deve aparecer quatro vezes no esquema de decomposição já auditado, de modo que o total após divisão por quatro deve ser 157.435.838.818. O código exige essas identidades e a divisibilidade por quatro de cada classe de palavra canônica.
 
@@ -35,5 +35,13 @@ A palavra depende da apresentação matricial e da rotulagem CC. Não é apresen
 - Workflow: `.github/workflows/verify-stage583cz3ag.yml`.
 - Execução inicial, falha de compilação por escopo: `49774395254`.
 - Execução intermediária, sem a inclusão-exclusão dos pares de caminhos: `49774476290` (não homologável).
-- Execução atual, com inclusão-exclusão por linhas/colunas e oráculos de pares: `49775182562`.
-- A homologação dependerá da conclusão bem-sucedida, da inspeção do JSON e da confirmação dos totais e dos oráculos. Até lá, não há contagens de palavras homologadas.
+- Execução atual, com inclusão-exclusão por linhas/colunas e verificações diretas parciais: `49775182562`.
+- A homologação dependerá da conclusão bem-sucedida, da inspeção do JSON e da confirmação dos totais. Até lá, não há contagens de palavras homologadas.
+
+## 6. Auditoria complementar do oráculo e pendências
+
+A inspeção linha a linha do código da execução atual refinou o alcance das verificações independentes. O oráculo direto dos primeiros 10.000 joins compara os quatro bins de holonomia obtidos pela convolução com a enumeração direta e compara, separadamente, as oito marginais de padrões L/R de cada caminho. **Ele não compara a matriz conjunta completa 8×8 de pares de padrões com uma enumeração direta independente.** Portanto, não se deve descrever o teste atual como validação direta da matriz conjunta; a conferência de marginais não implica a conferência de todas as associações.
+
+Há também uma inconsistência editorial no JSON produzido pelo executável: o campo `stage` ainda contém `583-CZ.3-X-full-componentwise-C8-distribution`, embora este programa seja da AG. Isso deve ser corrigido no código e validado em nova execução antes da homologação final. A execução 49775182562 foi iniciada com o código anterior e não pode, por si só, certificar uma correção posterior.
+
+Assim, a execução atual permanece útil para avaliar o censo agregado e as marginais, mas a homologação forte da distribuição conjunta L/R exige acrescentar um oráculo direto da tabela 8×8 em uma amostra determinística de joins e confirmar a identidade do campo `stage` no artefato. Nenhum resultado da AG deve ser promovido a fato homologado antes dessas verificações.

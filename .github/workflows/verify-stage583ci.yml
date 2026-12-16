@@ -1,5 +1,5 @@
 name: Verify Stage 583-CI
-# Re-run audit after canonical JSON and newline framing fixes in the digest checker.
+# Re-run audit after canonical JSON and newline framing and output-directory fixes in the audit script.
 
 on:
   push:

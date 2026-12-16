@@ -39,9 +39,11 @@ O perfil agrega contagens de componentes/joins, tempos de referência e cache, h
 
 ## 4. CI e execução real
 
-- CI de compilação do enumerador e testes: run `49793293381`, conclusão success.
+- CI de compilação do enumerador, testes diferenciais, cache limitado e benchmark: run `49793658780`, conclusão success.
 - Workflow de dados reais: `.github/workflows/verify-stage583cz3ah6-real-profile.yml`.
-- Execução inicial do perfil: run `49793398311`, disparada em 16/12/2026; estado observado durante a etapa de reconstrução da proveniência ainda em andamento. Nenhum resultado de desempenho real está homologado até a obtenção do artefato.
+- Primeira execução do perfil: run `49793398311`. A reconstrução dos dados e a compilação concluíram; o programa de perfil retornou sem erro, mas a validação do arquivo falhou por um terminador de linha JSON serializado como texto literal (`\\n`). Nenhum artefato foi publicado nessa tentativa.
+- Correção: o emissor agora termina o JSON com newline real; commit `88a80c899237b219f004afb8bc6b628a9602bf7e`.
+- Reexecução: run `49793658833`, em andamento na etapa de reconstrução da proveniência quando este registro foi atualizado. Ainda não há resultado numérico real homologado.
 
 ## 5. Limites e critérios
 

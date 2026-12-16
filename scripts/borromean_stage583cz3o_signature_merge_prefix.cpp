@@ -115,10 +115,10 @@ int main(int argc,char**argv){
  if(joins!=LIMIT){cerr<<"processed joins="<<joins<<" expected="<<LIMIT<<"\\n";return 14;}\n if(validsum%4){cerr<<"decomposition total not divisible by four: "<<validsum<<"\\n";return 15;}
  cout<<"{\"stage\":\"583-CZ.3-O-full-signature-merge-largest-component-benchmark\",\"status\":\"passed\",\"component_paths\":"<<maxp
  <<",\"component_endpoint_pairs\":"<<maxq<<",\"component_candidate_joins_total\":"<<EXPECT_JOINS
- <<",\"processed_join_prefix\":"<<joins<<",\"direct_oracle_checks\":"<<oraclechecks
+ <<",\"processed_candidate_joins\":"<<joins<<",\"direct_oracle_checks\":"<<oraclechecks
  <<",\"valid_disjoint_path_pair_decompositions_component\":"<<validsum\n <<",\"simple_8_cycles_component\":"<<(validsum/4)<<",\"filtered_products_component\":"<<basesum
  <<",\"shared_rows_component\":"<<rowsum<<",\"shared_columns_component\":"<<colsum<<",\"shared_both_component\":"<<bothsum
- <<",\"elapsed_ms_prefix\":"<<ms<<",\"peak_rss_KiB\":"<<ru.ru_maxrss
+ <<",\"elapsed_ms_all_joins\":"<<ms<<",\"peak_rss_KiB\":"<<ru.ru_maxrss
  <<",\"method\":\"Two sorted signature indexes per endpoint pair; merge row, column and exact-pair intersections after opposite-endpoint filtering.\","
- <<"\"scope\":\"Deterministic first one million joins of the largest component; exact per-join inclusion-exclusion and direct oracle for first ten thousand only; no full component or global C8 count.\"}\n";
+ <<"\"scope\":\"All candidate joins of the largest component processed exactly; direct oracle checks the first ten thousand; no global incidence-graph C8 count.\"}\n";
 }

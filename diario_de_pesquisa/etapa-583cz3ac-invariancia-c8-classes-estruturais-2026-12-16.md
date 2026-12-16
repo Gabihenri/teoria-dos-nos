@@ -114,3 +114,25 @@ A leitura direta do certificado AA independente (`16984027239`) permite detalhar
 As 20 assinaturas com pares não nulos exclusivos incluem tanto pares com segunda coordenada zero quanto pares com ambas as coordenadas positivas. Em todo o certificado, `C8_{2,3}` não domina `C8_{1,4}`; isso é uma observação deste censo, não um teorema geral.
 
 O perfil também revela dois níveis de repetição: uma mesma assinatura pode ter grande multiplicidade de componentes, e diferentes assinaturas podem compartilhar o mesmo par C8. Portanto, o par C8 não classifica sozinho as assinaturas estruturais; sua constância dentro de cada assinatura não implica injetividade entre assinaturas.
+
+
+## Etapa complementar — dominância coordenada e dependência do tamanho
+
+A partir da junção independente entre AA (25 assinaturas com caminhos) e AB (invariantes de componentes), foi verificada a seguinte propriedade finita:
+
+[
+C8_{1,4}ge C8_{2,3}
+]
+
+em todas as 25 assinaturas. A igualdade ocorre exatamente nas três assinaturas com par ((0,0)), que somam 14.385 componentes. Nas outras 22? **Correção de contagem:** há 22 assinaturas com par não nulo? A distribuição tem 25 assinaturas, três nulas, portanto 22 não nulas; em todas elas a desigualdade é estrita. Essas 22 assinaturas somam 20.909 componentes. Nenhuma assinatura apresentou (C8_{1,4}<C8_{2,3}).
+
+A relação não é uma simples consequência de o primeiro contador ser sempre positivo: o resultado é uma observação exata do censo e da convenção de classes ({1,4}), ({2,3}). Não foi demonstrado um argumento combinatório geral que imponha essa dominância para qualquer grafo admissível.
+
+Também foi explorada a associação entre (C8) e os tamanhos (número de linhas, colunas e arestas) dos componentes. Os componentes de uma mesma assinatura têm os mesmos tamanhos e o mesmo histograma de coeficientes, mas os valores C8 não obedecem a uma proporcionalidade simples com o quadrado do número de arestas: as razões (C8_{1,4}/E^2) variam amplamente entre assinaturas. Assim, não se registra uma lei de escala sem prova adicional.
+
+A estrutura observada fica resumida em três níveis:
+1. a assinatura por histograma de graus-coluna é constante na classe exata identificada no censo anterior;
+2. o par C8 é constante em cada uma das 25 assinaturas representadas;
+3. o mapa assinatura (	o) par C8 não é injetivo: há três assinaturas com ((0,0)) e duas com ((4,0)).
+
+**Escopo:** conclusões empíricas exatas para este conjunto finito de componentes, não invariantes topológicos do enlace de Borromeu nem teoremas universais sobre grafos bipartidos rotulados.

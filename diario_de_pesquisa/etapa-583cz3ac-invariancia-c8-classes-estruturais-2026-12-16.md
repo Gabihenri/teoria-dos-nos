@@ -193,3 +193,18 @@ Recomputação independente sobre o JSON:
 - zero discrepâncias na constância do par dentro das 25 assinaturas.
 
 Isto homologa a reprodução computacional AC para o conjunto de entrada e a implementação versionada. Não homologa uma prova universal da dominância, nem transforma as contagens em invariantes topológicos do enlace.
+
+
+## Contraexemplo mínimo à dominância universal em grafos rotulados
+
+A busca por positividade deve respeitar o domínio do enunciado. Para grafos bipartidos rotulados arbitrários, a desigualdade (C8_{1,4}ge C8_{2,3}) é falsa.
+
+Considere o ciclo bipartido simples de oito vértices (C_8), sem outras arestas, com sete rótulos iguais a (1inmathbb F_5^	imes) e o oitavo igual a (2). Seu único ciclo simples de comprimento oito tem produto orientado (h=2), portanto (chi(h)=-1). Logo, nesta convenção:
+[
+C8_{1,4}=0,qquad C8_{2,3}=1.
+]
+Assim, (C8_{1,4}-C8_{2,3}=-1).
+
+Este contraexemplo prova que não existe teorema universal de dominância para todos os grafos bipartidos com rótulos arbitrários em (mathbb F_5^	imes). Qualquer demonstração para o conjunto do estudo precisa usar hipóteses adicionais específicas da matriz de entrada, das equações de CC ou da construção que gera os componentes. A investigação de uma involução geral foi, portanto, redirecionada: procurar estrutura especial da matriz, não simetria diéd rica do ciclo isolado.
+
+**Nota de rigor:** o contraexemplo é uma construção matemática explícita; não altera os resultados computacionais já certificados para os 35.294 componentes da matriz fornecida.

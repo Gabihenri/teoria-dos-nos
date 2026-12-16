@@ -1,3 +1,4 @@
+- [Etapa 583-CZ.3-A — viabilidade de ciclos de comprimento oito](diario_de_pesquisa/etapa-583cz3a-viabilidade-ciclos-comprimento-oito-2026-12-16.md) — em verificação; sem contagem de ciclos 8 ainda.
 - [Etapa 583-CZ.2 — censo de ciclos simples de comprimento seis](diario_de_pesquisa/etapa-583cz2-censo-ciclos-comprimento-seis-f5-2026-12-16.md) — homologada; CI 49729652416 aprovada; 1.221.937.183 ciclos de comprimento seis confirmados independentemente nos dois lados.
 - [Etapa 583-CZ.1 — censo inicial de ciclos de comprimento quatro](diario_de_pesquisa/etapa-583cz1-censo-ciclos-comprimento-quatro-f5-2026-12-16.md) — homologada; CI 49729203220 aprovada; 13.564.794 ciclos simples de comprimento quatro, confirmados pelos dois lados bipartidos.
 - [Etapa 583-CY — dimensão do espaço de ciclos](diario_de_pesquisa/etapa-583cy-dimensao-espaco-ciclos-f5-2026-12-16.md) — homologada; CI 49728602280 aprovada; dimensão total 1.210.834, confirmada por E−V+C.

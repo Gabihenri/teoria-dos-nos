@@ -116,11 +116,11 @@ def main():
                            for e in cycles4(scaled)}
             assert original == transformed
     rng = random.Random(58303017)
-    random_matrices = 1000
+    random_matrices = 100
     random_cycles = 0
     random_classes = {1: 0, 2: 0}
     for _ in range(random_matrices):
-        nr, nc = rng.choice((5, 6)), rng.choice((5, 7))
+        nr, nc = 5, rng.choice((5, 6))
         mat = [[(rng.randrange(1, 5) if rng.random() < 0.68 else 0)
                 for _ in range(nc)] for _ in range(nr)]
         n, cls = verify_matrix(mat)

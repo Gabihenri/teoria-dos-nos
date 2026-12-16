@@ -99,3 +99,43 @@ Execuções:
 - Perfil real: run `49796283020`, ainda em reconstrução de proveniência na última consulta.
 
 Nenhum resultado do experimento de admissão forçada foi homologado até a publicação do artefato. Não integrar o cache ao censo principal antes desse resultado.
+
+## 8. Fast path exato para slices pequenos
+
+A evidência das duas amostras reais mostrou que os pares consultados são muito pequenos: na amostra de 512 joins, o primeiro slice tinha 1–2 registros e o segundo 1–40. O kernel geral de inclusão-exclusão construía histogramas e percorria grupos ordenados para um problema que, nesses tamanhos, admite enumeração direta.
+
+Foi introduzido em `scripts/borromean_stage583cz3ah3_pair_census.hpp`:
+- `packed_pair_state_census_direct_sorted(...)`: enumera os pares de registros dos dois slices, filtra os quatro endpoints proibidos e descarta igualdade de linha ou coluna; acumula diretamente nas 1.024 células 32×32;
+- `packed_pair_state_census_sorted_general(...)`: preserva, sem alteração algorítmica, o kernel anterior de inclusão-exclusão;
+- `packed_pair_state_census_sorted(...)`: despacha para o kernel direto quando o produto dos tamanhos dos slices é no máximo 256; caso contrário, usa o kernel geral.
+
+O limiar 256 cobre o máximo de 80 pares observado na amostra real, com margem. Não é uma constante universal: deverá ser reavaliado se a distribuição de tamanhos mudar.
+
+### Equivalência e CI
+
+- 501 casos diferenciais determinísticos/aleatórios com comparação célula a célula entre o despachante (direto ou geral) e o kernel geral; classificação 30×2 e cache também comparados.
+- CI run `49796660099` e run `49796807217`: sucesso.
+- Benchmark sintético com 512 pares de slices de forma semelhante à amostra real, 200 repetições:
+  - kernel geral: 240,096 ms;
+  - kernel direto: 11,3692 ms;
+  - aceleração observada: 21,118×.
+- Benchmark antigo de slices grandes continua registrando vantagem do cache em consultas repetidas; não representa o padrão dos joins reais amostrados.
+
+### Comparação pareada nos mesmos 512 joins reais
+
+Run `49796642713`, commit `3af68c9de45bedbae68a2e5993b4680f240c6649`, artefato `16998319820`, digest ZIP `0840e5a55ed4419fd274a74420c0d0c5c206b0c06a23c6831b226c199c6f7f04`.
+
+- Kernel direto (referência atual): 119.298 ns no total.
+- Cache com admissão forçada, incluindo construção: 2.844.162 ns.
+- Razão direta/cache: 0,0419449; cache aproximadamente 23,84× mais lento.
+- Hits 384, construções 640, sem expulsões; pico de memória retida 10.800 bytes.
+- Distribuição dos slices idêntica à amostra anterior: A média 1,01172, B média 1,50195, máximos 2 e 40.
+
+Na execução anterior, antes do fast path, o kernel geral consumiu 1.158.028 ns para os mesmos 512 joins. A nova medição direta foi cerca de 9,71× menor nesse recorte. Os tempos são microbenchmarks de uma amostra pequena e não devem ser convertidos em previsão de aceleração do censo completo; a igualdade exata das tabelas é o resultado de correção central.
+
+## 9. Decisão técnica atualizada
+
+1. Manter o cache esparso como experimento e benchmark de workload com slices grandes/repetidos; não o usar no censo real atual.
+2. Adotar o despacho direto para produtos de slices até 256 no ramo experimental do AH.6; preservar o kernel geral como caminho para casos maiores e como oráculo diferencial.
+3. Antes de qualquer promoção para `main`, ampliar a amostra de joins por componente e incluir distribuição de produtos `|A|×|B|`, para confirmar que o limiar cobre a massa real e não cria regressões nos casos maiores.
+4. O censo AH.6 integral continua bloqueado até análise de custo total, memória e execução sustentável. Nenhum resultado global novo foi produzido por estes perfis.

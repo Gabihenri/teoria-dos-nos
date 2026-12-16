@@ -1,7 +1,7 @@
 # Etapa 583-CZ.3-AH.7.1 — censo conjunto estratificado por componente
 
 **Data:** 16/12/2026  
-**Estado:** protocolo registrado; implementação e CI pendentes.
+**Estado:** homologada; censo integral, reconciliação e análise por componente aprovados em duas execuções independentes.
 
 ## Motivação
 
@@ -84,3 +84,32 @@ As matrizes locais pertencem à matriz rotulada e à apresentação fixada. A an
 - A atualização posterior do workflow para incluir disparo por push em alterações do próprio arquivo está no commit `523dcb14735fc2f50b579388cb44a783cddb295d`; a execução dedicada já iniciada permanece rastreada pelo SHA de código acima.
 
 **Status científico:** preparação e controles aprovados; censo por componente ainda não homologado. Não há valores de MI por componente autorizados até a conclusão do censo, reconciliação integral e análise.
+
+
+## Resultado homologado — censo AH.7.1
+
+- Execução principal: [CI 49803451685](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49803451685), conclusão `success`, commit `523dcb14735fc2f50b579388cb44a783cddb295d`.
+- Reprodução independente: [CI 49803159604](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49803159604), conclusão `success`, commit `a621b7e62ec62ac0d1323b125bc8524b9547bfcf`.
+- Artefato principal: ID `17008002286`, `borromean-stage583cz3ah7-1-component-joint-census`; digest SHA-256 do ZIP `7705abdcc527449d5b06ad519b60eab23e5a7fefb349c08fb7059f0fcd842775`.
+- SHA-256 do JSON do censo: `42c2024236ad3cf23773eac8d326664026f7dfe71e6a3885c561a253748d9a87`; SHA-256 do JSON de análise: `22d71aef6e105b75d13848d341c7a57ea244fd922b7f76a8f30e83d9583c2157`.
+- As duas execuções reproduziram exatamente as 35.294 matrizes locais esparsas, a matriz global e o relatório analítico. O tempo de execução variou, como esperado, mas os dados matemáticos e as métricas coincidiram.
+- Os 35.294 componentes foram serializados; 20.909 têm C8 positivo e 14.385 têm matriz conjunta nula.
+- A soma das matrizes locais reproduz exatamente as 60 células da matriz global bruta. Em todos os componentes, a soma bruta dividida por quatro coincide com o C8_total registrado. As marginais globais e os controles AH.6 também permanecem reconciliados.
+- Informação mútua global reproduzida: `0.00012482286371589464` bits; normalizada pela menor entropia: `0.00033132959901837527`.
+- MI local nos 20.909 componentes não vazios: mediana 0; média `1.4888980244562696e-6` bits; máximo `0.0005224034528936988` bits. A MI local é estritamente positiva em apenas 284 componentes (1,3583%); os outros 20.625 têm MI numericamente zero.
+
+## Leitura descritiva adicional da heterogeneidade
+
+Uma leitura independente das matrizes do artefato principal, sem inferência probabilística, encontrou:
+
+- Todos os 284 componentes com MI local positiva estão no quartil superior de tamanho C8; os três quartis inferiores não têm MI local positiva.
+- Correlação de Pearson entre `log10(C8_total)` e MI local: `0.6219478332`; correlação de Spearman entre C8_total e MI local: `0.2024145711`. São estatísticas descritivas sobre componentes dependentes, com muitos empates em MI zero; não se reportam p-valores nem se interpreta correlação como causalidade.
+- O maior componente tem 19.156.096.300 ciclos (12,1676% do total) e MI local `0.0005048740` bits. O maior valor de MI local, `0.0005224035` bits, ocorre em outro componente, com 7.514.389.521 ciclos. Portanto, maior volume e maior associação local não são a mesma ordenação.
+- Os quatro maiores componentes concentram 40,6047% dos ciclos; os dez maiores, 43,6481%; os cem maiores, 88,9307%.
+- Retirar o maior componente reduz a MI global para `0.0001027013345` bits (queda de 17,72%). Retirar os quatro maiores reduz para `0.00007523857809` (queda de 39,72%); retirar os dez maiores resulta em `0.00007777275050` (queda de 37,69%). A não monotonicidade entre top-4 e top-10 confirma que a influência não se resume a uma simples concentração aditiva.
+
+## Interpretação e limites
+
+O resultado mais forte é a heterogeneidade: a MI global pequena não representa uma MI local uniformemente pequena. A maior parte dos componentes não vazios tem MI local exatamente zero na precisão calculada; uma minoria de componentes grandes concentra os desvios locais. Ainda assim, a agregação de todas as matrizes produz MI global muito pequena. Isso é compatível com compensação e diluição na mistura, mas não prova um mecanismo de cancelamento específico.
+
+As correlações e os quartis são descrições da matriz rotulada fixada. Componentes não são tratados como amostra IID; não se atribuem significâncias estatísticas. Nada aqui estabelece invariância topológica, causalidade ou propriedade intrínseca do enlace de Borromeu.

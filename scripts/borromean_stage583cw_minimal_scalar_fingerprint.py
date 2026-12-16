@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Etapa 583-CW: minimal scalar fingerprints for the 26 exact component classes."""
+# Input artifact path is the extracted JSON at the workflow inputs root.
 import argparse
 import hashlib
 import json

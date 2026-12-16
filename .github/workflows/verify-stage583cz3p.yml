@@ -42,3 +42,5 @@ jobs:
           if-no-files-found: error
 
 # trigger full componentwise C8 census
+
+# rerun after global accumulator scope fix

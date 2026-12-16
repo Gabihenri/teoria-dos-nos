@@ -5,6 +5,7 @@ import argparse, json, math
 from pathlib import Path
 
 LABELS=["{1,4}","{2,3}"]
+D8_CLASSES=["00000000","00000001","00000011","00000101","00000111","00001001","00001011","00001111","00010001","00010011","00010101","00010111","00011011","00011111","00100101","00100111","00101011","00101101","00101111","00110011","00110111","00111111","01010101","01010111","01011011","01011111","01101111","01110111","01111111","11111111"]
 
 def entropy(counts):
     total=sum(counts)
@@ -80,6 +81,7 @@ def analyze_group(items):
                 signed=[cell_values[w][c] for c in range(len(items)) if matrix[w][c]]
                 records.append({
                     "class_index":w,
+                    "canonical_word":D8_CLASSES[w],
                     "raw_decompositions":row_totals[w],
                     "fraction_within_h":row_totals[w]/h_total,
                     "components_with_positive_mass":present,

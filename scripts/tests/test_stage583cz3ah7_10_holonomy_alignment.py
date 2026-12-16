@@ -44,7 +44,8 @@ class AlignmentTests(unittest.TestCase):
         self.assertLess(abs(sum(result["classes"][0][k]["net_KL_contribution_bits"] for k in ("holonomy_1_4","holonomy_2_3"))),1.0)
 
     def test_absent_holonomy(self):
-        items=[(1,[[8,0],[2,0]]+[[0,0] for _ in range(28)])]
+        items=[(1,[[8,0],[2,0]]+[[0,0] for _ in range(28)]),
+               (2,[[4,0],[6,0]]+[[0,0] for _ in range(28)])]
         result=ah710.group_analysis(items)
         self.assertIsNone(result["I_W_C_given_h_bits"]["{2,3}"])
         self.assertIsNone(result["classes"][0]["positive_profile_alignment"]["weighted_overlap"])

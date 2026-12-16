@@ -29,7 +29,7 @@ jobs:
           github-token: ${{ secrets.GITHUB_TOKEN }}
           path: inputs
       - name: Compute exact class-family census
-        run: python scripts/borromean_stage583cx_class_family_structure.py --artifact-zip inputs/borromean-stage583cw-minimal-scalar-fingerprint-f5.zip --output-dir artifacts
+        run: python scripts/borromean_stage583cx_class_family_structure.py --artifact-json inputs/borromean_stage583cw_minimal_scalar_fingerprint_f5.json --output-dir artifacts
       - name: Upload class-family certificate
         uses: actions/upload-artifact@v4
         with:

@@ -1,3 +1,5 @@
+- [Etapa 583-BT — matrizes de ação nos complementos bifiltrados sobre F5](diario_de_pesquisa/etapa-583bt-matrizes-acao-complementos-f5-2026-12-16.md) — cálculo exato dos blocos de x e y na base global de 583-BS; testes de suporte à bifiltração; CI pendente.
+
 - [Etapa 583-BS — complementos explícitos e teste de levantamento sobre F5](diario_de_pesquisa/etapa-583bs-complementos-e-levantamento-f5-2026-12-16.md) — 25 complementos locais; 1.579 vetores selecionados e posto global 1.579, formando uma base vetorial explícita de Q; CI específica 49702073050 e testes gerais 49702072898 aprovados.
 
 - [Etapa 583-BR — quocientes associados à bifiltração monomial sobre F5](diario_de_pesquisa/etapa-583br-quocientes-bifiltrados-f5-2026-12-16.md) — dimensões de Gᵢⱼ; soma 1.579; identidade Fᵢ₊₁,ⱼ ∩ Fᵢ,ⱼ₊₁ = Fᵢ₊₁,ⱼ₊₁ nas 25 células; CI 49701702340 aprovada.

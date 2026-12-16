@@ -1,0 +1,50 @@
+# Etapa 583-CZ.3-AH.3 — inclusão-exclusão conjunta de pares de caminhos
+
+**Data:** 16/12/2026  
+**Estado:** núcleo genérico e oráculo direto implementados; CI em validação. Ainda não integrado ao enumerador de produção da AG; nenhum censo conjunto global homologado.
+
+## 1. Diagnóstico da implementação AG
+
+A leitura do enumerador `borromean_stage583cz3ag_c8_provenance_words.cpp` mostrou que os registros compactados preservam assinatura e padrão no mesmo inteiro. Entretanto, as rotinas que corrigem os caminhos e os pares de caminhos calculam separadamente histogramas de assinatura e de padrão. Essa separação não preserva a dependência entre as duas coordenadas e, por isso, não pode produzir uma tabela conjunta palavra–holonomia válida.
+
+## 2. Núcleo AH.3
+
+Criado `scripts/borromean_stage583cz3ah3_pair_census.hpp`. A unidade elementar é o estado de caminho
+\[
+(s,p)\in\mathbb F_5^*\times\{0,\ldots,7\},
+\]
+codificado em 32 estados. Para dois conjuntos de caminhos, o núcleo:
+1. remove registros que contêm os extremos proibidos;
+2. forma o produto dos histogramas conjuntos;
+3. subtrai os pares que compartilham a linha interna;
+4. subtrai os pares que compartilham a coluna interna;
+5. adiciona de volta os pares que compartilham simultaneamente o mesmo par linha–coluna;
+6. classifica cada célula de estado conjunto em palavra D8 × classe quadrática de holonomia.
+
+A implementação verifica overflow e underflow em cada célula. Também inclui um oráculo direto que enumera os pares admissíveis sem usar a convolução nem a inclusão-exclusão.
+
+## 3. Testes sintéticos
+
+Criado `scripts/test_stage583cz3ah3_pair_census.cpp`, comparando a tabela agregada com o oráculo direto em cenários:
+- sem interseções;
+- linha compartilhada;
+- coluna compartilhada;
+- mesmo par linha–coluna;
+- sobreposição mista e extremos proibidos;
+- estados com proveniências iguais e assinaturas distintas.
+
+Workflow: `.github/workflows/verify-stage583cz3ah3.yml`, compilação C++17 com avisos estritos.
+
+## 4. Limites e próximo passo
+
+Este núcleo implementa a álgebra exata genérica, mas ainda não foi conectado às estruturas compactadas por componente da AG. A integração requer construir listas de registros `(linha interna, coluna interna, assinatura, padrão)` para cada par de extremos e substituir as correções marginais por chamadas conjuntas. O custo de memória/tempo deve ser medido antes de executar os 35.294 componentes.
+
+A homologação global continua bloqueada até:
+- CI aprovada;
+- oráculo independente comparado em pelo menos 1.000 joins reais;
+- tabela 30×2 produzida com divisibilidade por quatro em cada célula;
+- soma bruta 629.743.355.272 e normalizada 157.435.838.818;
+- marginais de palavra e holonomia reconciliadas célula a célula com AG;
+- artefato completo e hash auditados.
+
+Nenhuma associação palavra–holonomia, correlação, independência ou causalidade é afirmada nesta etapa.

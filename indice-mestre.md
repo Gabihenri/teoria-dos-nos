@@ -1,7 +1,7 @@
-- [Etapa 583-CD — plano de auditoria e redução esparsa sobre F5](problemas_abertos/etapa-583cd-plano-auditoria-e-reducao-esparsa-f5.md) — especificação preparatória, bloqueada até a exportação e homologação do sistema da Etapa 583-CC.
-- [Etapa 583-CC — exportação esparsa do sistema acoplado de gauge](diario_de_pesquisa/etapa-583cc-exportacao-equacoes-esparsas-gauge-f5-2026-12-16.md) — entrada 583-BG restaurada com hash-gate; workflow YAML corrigido; execução automática não confirmada pelo conector, sem artefato validado.
+- [Etapa 583-CD — auditoria independente dos artefatos esparsos sobre F5](diario_de_pesquisa/etapa-583cd-auditoria-independente-sistema-esparso-f5-2026-12-16.md) — auditoria cruzada dos dois artefatos aprovada; 1.629.156 linhas parseadas, 2.984.225 coeficientes e 4.350 colunas isoladas no deslocamento (4,4); sem conclusão de posto/consistência.
+- [Etapa 583-CB — catálogo determinístico das colunas compartilhadas de gauge](diario_de_pesquisa/etapa-583cb-catalogo-colunas-gauge-f5-2026-12-16.md) — homologada; CI 49709988807 aprovada; 791.676 IDs sequenciais, JSONL e hash verificados.
+- [Etapa 583-CC — exportação esparsa do sistema acoplado de gauge](diario_de_pesquisa/etapa-583cc-exportacao-equacoes-esparsas-gauge-f5-2026-12-16.md) — homologada; CI 49709895701 aprovada; 1.629.156 linhas, 2.984.225 coeficientes não nulos; artefato auditado independentemente.
 
-- [Etapa 583-CB — catálogo determinístico das colunas compartilhadas de gauge](diario_de_pesquisa/etapa-583cb-catalogo-colunas-gauge-f5-2026-12-16.md) — delimitadores JSONL corrigidos; workflow agora restaura entrada 583-BG com hash-gate; reconstrução e CI ainda pendentes.
 
 - [Etapa 583-CA — auditoria de suficiência dos dados para propagação afim](diario_de_pesquisa/etapa-583ca-perfil-graduado-gauge-f5-2026-12-16.md) — confirmou os totais de 583-BZ, mas identificou ausência de linhas esparsas, RHS e mapa de colunas compartilhadas; não calcula posto nem consistência. CI pendente.
 

@@ -1,0 +1,76 @@
+{
+  "stage": "583-CN-bipartite-incidence-connected-components",
+  "status": "passed",
+  "field": "F5",
+  "workflow_run_id": 49714713271,
+  "artifact_id": 16961153756,
+  "source_input_sha256": "819e2bd7e174b803576aa201c905b01dbcd073ad8f4f02fcdd7354744ebfb533",
+  "equations_compressed_sha256": "ee23e3e54046911524a7f18a9c228cbf11f96c408e3dd92d1d7cf178245f4215",
+  "scalar_rows": 1629156,
+  "global_columns": 791676,
+  "coefficient_nonzeros": 2984225,
+  "component_count": 647441,
+  "nontrivial_component_count": 40709,
+  "isolated_row_components": 602382,
+  "isolated_column_components": 4350,
+  "component_size_histogram_vertices": {
+    "1": 606732,
+    "3": 5415,
+    "5": 5415,
+    "7": 5235,
+    "8": 1505,
+    "9": 3735,
+    "13": 3010,
+    "18": 2870,
+    "21": 1505,
+    "23": 2485,
+    "29": 2870,
+    "37": 2485,
+    "40": 1365,
+    "51": 2485,
+    "475": 45,
+    "1231": 35,
+    "1987": 35,
+    "2131": 35,
+    "2743": 35,
+    "2848": 35,
+    "3211": 35,
+    "4173": 35,
+    "4291": 35,
+    "50783": 1,
+    "76763": 1,
+    "102743": 1,
+    "109231": 1
+  },
+  "largest_components": [
+    {
+      "vertices": 109231,
+      "rows": 59950,
+      "columns": 49281,
+      "edges": 240468
+    },
+    {
+      "vertices": 102743,
+      "rows": 60873,
+      "columns": 41870,
+      "edges": 240668
+    },
+    {
+      "vertices": 76763,
+      "rows": 44548,
+      "columns": 32215,
+      "edges": 183524
+    },
+    {
+      "vertices": 50783,
+      "rows": 28223,
+      "columns": 22560,
+      "edges": 126380
+    }
+  ],
+  "structural_rank_global": 751818,
+  "numeric_rank_f5": 695304,
+  "rank_deficit": 56514,
+  "interpretation": "The graph has 647,441 connected components. Of these, 606,732 are singleton vertices: 602,382 rows with no nonzero coefficients and 4,350 columns with no incident equations. The remaining 40,709 nontrivial incidence blocks include four giant blocks with 50,783 to 109,231 vertices; 35 repeated blocks occur at each of eight distinct vertex counts from 1,231 to 4,291. This decomposition allows subsequent rank computations blockwise.",
+  "scope_limit": "Incidence components do not determine coefficient-aware ranks. The 56,514 rank deficit has not yet been allocated among components; no nonlinear conjugacy is established."
+}

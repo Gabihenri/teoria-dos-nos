@@ -122,7 +122,7 @@ def prepare_classes(ah71,ab,ah716,ah717):
     return classes
 
 def analyze(ah71,ab,ah716,ah717,ah78):
-    if ah78.get("status")!="passed":raise ValueError("AH.7.8 reference invalid")
+    if ah78.get("status")!="validated":raise ValueError("AH.7.8 reference invalid")
     classes=prepare_classes(ah71,ab,ah716,ah717)
     positive=[c for c in classes if sum(map(sum,c["matrix"]))>0 and c["local_MI_bits"]>1e-15]
     zero=[c for c in classes if sum(map(sum,c["matrix"]))>0 and c["local_MI_bits"]<=1e-15]

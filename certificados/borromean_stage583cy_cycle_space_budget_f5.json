@@ -1,0 +1,111 @@
+{
+  "stage": "583-CY-cycle-space-dimension-budget",
+  "status": "homologated",
+  "workflow_run_id": 49728602280,
+  "artifact_id": 16966589977,
+  "artifact_name": "borromean-stage583cy-cycle-space-budget-f5",
+  "artifact_zip_sha256": "5e1f0e450a4b1ee6a4011132c7e975cb647710694251b7e63485c1beef77507e",
+  "source_stage": "583-CX",
+  "source_artifact_zip_sha256": "d8f286b7cbb420f600bad07ffbab7c87475751c9ce6a9ea0b30e3729a56094b4",
+  "source_artifact_json_sha256": "329dd68d37d14ef4541570a54d64d69131d9e083d5159a66befc7c42435c4f33",
+  "source_input_sha256": "819e2bd7e174b803576aa201c905b01dbcd073ad8f4f02fcdd7354744ebfb533",
+  "equations_compressed_sha256": "ee23e3e54046911524a7f18a9c228cbf11f96c408e3dd92d1d7cf178245f4215",
+  "field": "F5",
+  "exact_class_count": 26,
+  "nontrivial_component_count": 40709,
+  "weighted_graph_totals": {
+    "vertices": 1814100,
+    "edges": 2984225,
+    "components": 40709
+  },
+  "cycle_space_dimension_total": 1210834,
+  "euler_identity": {
+    "edges_minus_vertices_plus_components": 1210834,
+    "verified": true
+  },
+  "cycle_dimension_by_multiplicity": [
+    {
+      "multiplicity_per_class": 1,
+      "class_count": 4,
+      "component_count": 4,
+      "cycle_space_dimension": 451524
+    },
+    {
+      "multiplicity_per_class": 35,
+      "class_count": 8,
+      "component_count": 280,
+      "cycle_space_dimension": 640360
+    },
+    {
+      "multiplicity_per_class": 45,
+      "class_count": 1,
+      "component_count": 45,
+      "cycle_space_dimension": 7650
+    },
+    {
+      "multiplicity_per_class": 1365,
+      "class_count": 1,
+      "component_count": 1365,
+      "cycle_space_dimension": 12285
+    },
+    {
+      "multiplicity_per_class": 1505,
+      "class_count": 2,
+      "component_count": 3010,
+      "cycle_space_dimension": 7525
+    },
+    {
+      "multiplicity_per_class": 2485,
+      "class_count": 3,
+      "component_count": 7455,
+      "cycle_space_dimension": 59640
+    },
+    {
+      "multiplicity_per_class": 2870,
+      "class_count": 2,
+      "component_count": 5740,
+      "cycle_space_dimension": 25830
+    },
+    {
+      "multiplicity_per_class": 3010,
+      "class_count": 1,
+      "component_count": 3010,
+      "cycle_space_dimension": 6020
+    },
+    {
+      "multiplicity_per_class": 3735,
+      "class_count": 1,
+      "component_count": 3735,
+      "cycle_space_dimension": 0
+    },
+    {
+      "multiplicity_per_class": 5235,
+      "class_count": 1,
+      "component_count": 5235,
+      "cycle_space_dimension": 0
+    },
+    {
+      "multiplicity_per_class": 5415,
+      "class_count": 2,
+      "component_count": 10830,
+      "cycle_space_dimension": 0
+    }
+  ],
+  "four_multiplicity_one_components": {
+    "cycle_space_dimension": 451524,
+    "share_of_total": 0.37290330466438837
+  },
+  "multiplicity_35_family": {
+    "cycle_space_dimension": 640360,
+    "share_of_total": 0.5288586214130095
+  },
+  "independent_audit": {
+    "zip_sha256_recomputed": true,
+    "cycle_rank_recomputed_for_26_classes": true,
+    "multiplicity_weighting_recomputed": true,
+    "euler_identity_verified": true,
+    "family_sum_verified": true,
+    "result": "passed"
+  },
+  "scope_limit": "Graph cycle-space dimension only; not nullity of the coefficient matrix or any nonlinear/geometric equivalence."
+}

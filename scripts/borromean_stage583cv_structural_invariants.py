@@ -62,8 +62,8 @@ def main():
         wl_groups[fp].append(comp)
     classes=[]
     for fp,ids in wl_groups.items():
-        for comp in ids:
-            nodes=component_nodes[comp]
+        comp=ids[0]  # one representative per stable-WL fingerprint / exact class
+        nodes=component_nodes[comp]
             row_degrees=Counter(int(degree[v]) for v in nodes if v<m)
             col_degrees=Counter(int(degree[v]) for v in nodes if v>=m)
             edge_labels=Counter(); endpoint_profile=Counter()
@@ -80,7 +80,7 @@ def main():
               "edge_label_histogram":[[k,v] for k,v in sorted(edge_labels.items())],
               "degree_pair_label_histogram":[[x,y,z,v] for (x,y,z),v in sorted(endpoint_profile.items())]
             }
-            classes.append({"component_id":int(comp),"wl_fingerprint":hashlib.sha256(json.dumps(fp,separators=(",",":")).encode()).hexdigest(),"row_vertices":sum(1 for v in nodes if v<m),"column_vertices":sum(1 for v in nodes if v>=m),"edges":int(sum(edge_labels.values())),"invariants":signature})
+            classes.append({"component_id":int(comp),"class_multiplicity":len(ids),"wl_fingerprint":hashlib.sha256(json.dumps(fp,separators=(",",":")).encode()).hexdigest(),"row_vertices":sum(1 for v in nodes if v<m),"column_vertices":sum(1 for v in nodes if v>=m),"edges":int(sum(edge_labels.values())),"invariants":signature})
     groups=defaultdict(list)
     for c in classes:
         key=json.dumps(c["invariants"],sort_keys=True,separators=(",",":"))
@@ -91,13 +91,17 @@ def main():
       "status":"passed","field":"F5","source_input_sha256":manifest["source_input_sha256"],
       "equations_compressed_sha256":manifest["compressed_jsonl_sha256"],
       "scalar_rows":m,"global_columns":n,"coefficient_nonzeros":nnz,
-      "component_count":int(nc),"nontrivial_component_count":len(classes),
+      "component_count":int(nc),"nontrivial_component_count":int(sum(counts>1)),
+      "wl_fingerprint_class_count":len(classes),
       "wl_stabilized":stable,"wl_rounds_completed":len(history),
       "wl_final_color_classes":int(colors.max())+1,"wl_round_history":history,
-      "exact_classes_from_583cu":26,"class_representatives":classes,
+      "exact_classes_from_583cu":26,
+      "repeated_wl_cohorts":sum(len(ids)>1 for ids in wl_groups.values()),
+      "singleton_wl_fingerprints":sum(len(ids)==1 for ids in wl_groups.values()),"class_representatives":classes,
       "distinct_invariant_signatures":len(groups),
       "invariant_signature_collision_groups":collisions,
       "classes_distinguished_by_invariants":len(groups),
+      "invariant_signatures_are_unique_across_26_classes":len(groups)==26,
       "interpretation":"Degree histograms by bipartition side, edge-label counts in F5, and joint endpoint-degree/edge-label histograms are exact isomorphism invariants. Equal signatures do not prove isomorphism; distinct signatures prove non-isomorphism. The 22 repeated stable-WL cohorts are the 22 VF2-confirmed classes from 583-CU; four singleton fingerprints complete the 26 classes.",
       "scope_limit":"Descriptive combinatorial invariants of the coefficient-labelled bipartite incidence graphs only; no arbitrary matrix equivalence, nonlinear conjugacy, or geometric equivalence.",
       "elapsed_seconds":round(time.time()-start,3)

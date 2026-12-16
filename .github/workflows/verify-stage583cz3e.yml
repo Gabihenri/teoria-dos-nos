@@ -1,0 +1,21 @@
+name: Verify Stage 583-CZ.3-E path-pair identity
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'tests/test_stage583cz3e_path3_pair_identity.py'
+      - '.github/workflows/verify-stage583cz3e.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  exact-small-graph-oracle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run exhaustive identity checks
+        run: python tests/test_stage583cz3e_path3_pair_identity.py

@@ -21,3 +21,5 @@ jobs:
         run: python tests/test_stage583cz3l_exhaustive_disjoint_pairs.py
 
 # trigger for exact exhaustive endpoint-disjointness validation
+
+# explicit CI trigger for exhaustive Stage 583-CZ.3-L

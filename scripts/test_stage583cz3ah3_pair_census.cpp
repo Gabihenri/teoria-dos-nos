@@ -34,5 +34,24 @@ int main() {
     std::vector<PathRecord> b{{9,10,1,4},{11,12,2,4},{13,14,3,4},{15,16,4,4}};
     compare(a,b);
 
+    // Deterministic grid sweeps over all 32 states and overlapping coordinates.
+    for (unsigned seed=0;seed<8;++seed) {
+        std::vector<PathRecord> ga,gb;
+        for (std::uint32_t row=1;row<=3;++row) {
+            for (std::uint32_t col=1;col<=3;++col) {
+                for (std::uint8_t sig=1;sig<=4;++sig) {
+                    for (std::uint8_t pat=0;pat<8;++pat) {
+                        const unsigned code=row*17u+col*11u+sig*7u+pat*5u+seed;
+                        if ((code%3u)!=0u) ga.push_back({row,col,sig,pat});
+                        if ((code%4u)!=1u) gb.push_back({row,col,sig,pat});
+                    }
+                }
+            }
+        }
+        if (!ga.empty()) ga.push_back(ga.front());
+        if (!gb.empty()) gb.push_back(gb.back());
+        compare(ga,gb);
+    }
+
     std::cout << "AH.3 joint pair-census tests passed\n";
 }

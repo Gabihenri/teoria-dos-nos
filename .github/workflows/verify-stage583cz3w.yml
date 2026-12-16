@@ -4,7 +4,7 @@ on:
   push:
     branches: [main]
     paths:
-      - 'scripts/borromean_stage583cz3w_componentwise_f5_c8_holonomy.cpp'
+      - 'scripts/borromean_stage583cz3w_componentwise_c8_concentration.cpp'
       - '.github/workflows/verify-stage583cz3w.yml'
   workflow_dispatch:
 
@@ -31,12 +31,12 @@ jobs:
         run: |
           mkdir -p artifacts
           gzip -dc inputs/borromean_stage583cc_sparse_equations_f5.jsonl.gz > inputs/equations.jsonl
-          g++ -O3 -std=c++20 -march=native -pipe scripts/borromean_stage583cz3w_componentwise_f5_c8_holonomy.cpp -o /tmp/stage583cz3w
-          /tmp/stage583cz3w inputs/equations.jsonl > artifacts/borromean_stage583cz3w_componentwise_f5_c8_holonomy.json
-          python -m json.tool artifacts/borromean_stage583cz3w_componentwise_f5_c8_holonomy.json > /dev/null
+          g++ -O3 -std=c++20 -march=native -pipe scripts/borromean_stage583cz3w_componentwise_c8_concentration.cpp -o /tmp/stage583cz3w
+          /tmp/stage583cz3w inputs/equations.jsonl > artifacts/borromean_stage583cz3w_componentwise_c8_concentration.json
+          python -m json.tool artifacts/borromean_stage583cz3w_componentwise_c8_concentration.json > /dev/null
       - name: Upload concentration census certificate
         uses: actions/upload-artifact@v4
         with:
-          name: borromean-stage583cz3w-componentwise-f5-c8-holonomy
-          path: artifacts/borromean_stage583cz3w_componentwise_f5_c8_holonomy.json
+          name: borromean-stage583cz3w-componentwise-c8-concentration
+          path: artifacts/borromean_stage583cz3w_componentwise_c8_concentration.json
           if-no-files-found: error

@@ -1,7 +1,7 @@
 # Etapa 583-CB — catálogo determinístico das colunas compartilhadas de gauge
 
 **Data:** 16/12/2026  
-**Estado:** implementação e verificação estrutural automatizada; CI pendente.
+**Estado:** exportador corrigido para delimitação JSONL real e auditoria independente de leitura adicionada; CI de revalidação pendente; artefato anterior não deve ser considerado validado.
 
 ## 1. Objetivo
 

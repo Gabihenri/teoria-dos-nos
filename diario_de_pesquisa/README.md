@@ -1,3 +1,4 @@
+- [Etapa 583-CQ — coortes de perfis exatos dos componentes — 16/12/2026](etapa-583cq-coortes-perfis-componentes-f5-2026-12-16.md) — famílias de componentes por perfil estrutural e algébrico; CI pendente.
 - [Etapa 583-CP — déficit de posto algébrico por componente sobre F5 — 16/12/2026](etapa-583cp-deficit-algebrico-por-componente-f5-2026-12-16.md) — CI aprovada; duas ordens de pivoteamento concordantes.
 - [Etapa 583-CO — alocação do posto estrutural por componente — 16/12/2026](etapa-583co-posto-estrutural-por-componente-f5-2026-12-16.md) — CI aprovada; nulidade estrutural distribuída por 40.709 blocos.
 - [Etapa 583-CN — componentes conexas do grafo bipartido — 16/12/2026](etapa-583cn-componentes-grafo-bipartido-f5-2026-12-16.md) — CI aprovada; decomposição em 40.709 blocos não triviais.

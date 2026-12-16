@@ -1,0 +1,86 @@
+{
+  "stage": "583-CW",
+  "title": "Fingerprint escalar mínimo das 26 classes exatas sobre F5",
+  "status": "homologated",
+  "workflow_run_id": 49727924538,
+  "artifact_id": 16967211362,
+  "artifact_name": "borromean-stage583cw-minimal-scalar-fingerprint-f5",
+  "artifact_zip_sha256": "e06b7151c29bb468d766c9eff29b25545c3f5d81352faddc4f65c37892468d3e",
+  "source_stage": "583-CV",
+  "source_artifact_zip_sha256": "bded0360491db7ff77e19c2c876be5bd0fdb748341e134167941d022088e6790",
+  "source_artifact_json_sha256": "91bf0f81c4202c0e877b32f5f3752596eda2c8ff7328e2f2e7c6beebdcd368a8",
+  "source_input_sha256": "819e2bd7e174b803576aa201c905b01dbcd073ad8f4f02fcdd7354744ebfb533",
+  "equations_compressed_sha256": "ee23e3e54046911524a7f18a9c228cbf11f96c408e3dd92d1d7cf178245f4215",
+  "field": "F5",
+  "exact_classes": 26,
+  "nontrivial_components": 40709,
+  "component_multiplicity_sum": 40709,
+  "minimal_fingerprint": {
+    "m0": "number of column vertices",
+    "m1": "sum of column degrees, equal to number of edges",
+    "ordered_pair": "(m0,m1)",
+    "distinct_signatures": 26,
+    "collisions": []
+  },
+  "single_coordinate_controls": {
+    "column_vertices": {
+      "distinct_signatures": 25,
+      "collision": {
+        "value": 4,
+        "representative_component_ids": [
+          183137,
+          297418
+        ]
+      }
+    },
+    "edge_count": {
+      "distinct_signatures": 25,
+      "collision": {
+        "value": 8,
+        "representative_component_ids": [
+          119401,
+          297418
+        ]
+      }
+    },
+    "row_vertices": {
+      "distinct_signatures": 25,
+      "collision": {
+        "value": 4,
+        "representative_component_ids": [
+          119401,
+          297418
+        ]
+      }
+    }
+  },
+  "alternative_pairs": {
+    "row_vertices_plus_edges": {
+      "distinct_signatures": 25,
+      "collision": {
+        "value": [
+          4,
+          8
+        ],
+        "representative_component_ids": [
+          119401,
+          297418
+        ]
+      }
+    },
+    "total_vertices_plus_edges": {
+      "distinct_signatures": 26,
+      "collisions": []
+    }
+  },
+  "independent_audit": {
+    "representative_count": 26,
+    "multiplicity_sum": 40709,
+    "degree_histogram_sums_revalidated": true,
+    "edge_label_and_joint_profile_totals_revalidated": true,
+    "signature_counts_recomputed": true,
+    "result": "passed"
+  },
+  "conclusion": "The ordered pair (number of column vertices, number of edges) separates all 26 exact isomorphism classes. Each coordinate alone separates only 25. This is a finite dataset-specific fingerprint, not a universal graph-isomorphism criterion.",
+  "scope_limit": "Coefficient-labelled bipartite incidence graphs over F5 only; no general matrix equivalence, nonlinear conjugacy, or geometric equivalence."
+}

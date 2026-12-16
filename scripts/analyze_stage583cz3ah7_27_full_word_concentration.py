@@ -70,7 +70,7 @@ def analyze(ah71,ab,ah716,ah717,ah720):
    for j,word in enumerate(words):
     wm=nw[j];n=m[j][hi]
     R=None if wm==0 or cm==0 else (n*N)/(wm*cm)
-    class_by_word[word].append({"profile_id":pid,"multiplicity":c["multiplicity"],"R":R})
+    class_by_word[word].append({"profile_id":pid,"multiplicity":c["multiplicity"],"n_joint":n,"n_word":wm,"n_component":cm,"R":R,"within_component_word_share":n/cm if cm else None,"global_word_share":wm/N if N else None,"log2_R_bits":math.log2(R) if R and R>0 else None})
   word_stats={}
   for word in words:
    word_stats[word]={
@@ -115,7 +115,10 @@ def analyze(ah71,ab,ah716,ah717,ah720):
     "near_unity_counts_weighted":target_near,"near_unity_counts_class_deduplicated":target_class_near,
     "share_of_all_near_unity_component_cells":{str(t):target_near[str(t)]/total_near[str(t)] if total_near[str(t)] else None for t in THRESHOLDS},
     "share_of_all_near_unity_class_word_pairs":{str(t):target_class_near[str(t)]/sum(x["one_vote_per_exact_class"]["near_unity"][str(t)] for x in word_stats.values()) if sum(x["one_vote_per_exact_class"]["near_unity"][str(t)] for x in word_stats.values()) else None for t in THRESHOLDS},
-    "top_nearest_classes":class_target[:15],"log_ratio_decomposition":decomposition},
+    "top_nearest_classes":class_target[:15],
+    "all_exact_class_cells_for_target_word":class_by_word[TARGET],
+    "multiplicity_weighted_near_unity_class_contributions":{str(t):[{"profile_id":x["profile_id"],"multiplicity":x["multiplicity"],"R":x["R"],"abs_log2_R_bits":abs(x["log2_R_bits"])} for x in class_by_word[TARGET] if x["R"] is not None and x["R"]>0 and abs(math.log2(x["R"]))<=t] for t in THRESHOLDS},
+    "log_ratio_decomposition":decomposition},
    "all_words":word_stats,
    "target_word_rank_by_near_0_1_component_cells":1+sum(v["component_weighted"]["near_unity"]["0.1"]>target_near["0.1"] for v in word_stats.values()),
    "target_word_rank_by_near_0_1_class_pairs":1+sum(v["one_vote_per_exact_class"]["near_unity"]["0.1"]>target_class_near["0.1"] for v in word_stats.values()),

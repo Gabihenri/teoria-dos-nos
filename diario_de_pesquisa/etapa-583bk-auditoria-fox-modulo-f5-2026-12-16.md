@@ -5,7 +5,7 @@
 **Representação:** ação fiel nos 25 pares ordenados.  
 **Corpo:** F5.  
 **Dimensão ambiente de Fox:** 3 × 25² = 1.875.  
-**Estado:** cálculo reproduzível submetido à CI; conclusões numéricas dependem da execução homologada.
+**CI final:** [run 49699469412](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49699469412), sucesso.  \n**Artefato:** ID `16955281589`, `borromean-stage583bk-f5-fox-module-audit`.  \n**SHA-256 do ZIP:** `d27ee7c7898f1779e8e56527318252cc318d31d842b4ab119116015d91c50ccd`.
 
 ## 1. Objetivo
 
@@ -32,7 +32,7 @@ A entrada exata é restaurada do arquivo versionado certificados/stage583bg_inpu
 
 Antes da redução, confirma-se que todos os relatores e todas as palavras candidatas têm imagem identidade em H. A identidade fundamental de Fox é conferida entrada a entrada na representação de 25 pontos.
 
-O espaço M é calculado com as 14.400 translações de grupo para cada um dos três relatores: 43.200 linhas. A redução é repetida com pivôs em ordem crescente e decrescente; os postos e as decisões de pertinência devem coincidir.
+O espaço M é calculado como o menor subespaço invariante sob as oito transposições adjacentes (quatro em cada fator), começando pelos três vetores de relatores. Esse fechamento é exatamente o span de todas as translações por H, mas evita materializar as 43.200 linhas orbitais. Foram processadas 2.371 linhas no fechamento. A redução é repetida com pivôs em ordem crescente e decrescente; os postos e as decisões de pertinência devem coincidir.
 
 Controles positivos: os três relatores e um conjugado de R1 devem pertencer ao espaço. O controle m1 é registrado apenas como controle algébrico de sanidade, pois sua imagem em H não é identidade e ele não é candidato elegível a uma obstrução de fecho normal.
 
@@ -44,7 +44,23 @@ A comparação com as etapas 583-BH e 583-BI deve considerar que a representaç�
 
 ## 5. Resultado
 
-Os números finais — posto, quantidade de candidatos separados, testemunhos e hash da entrada — serão preenchidos a partir do certificado JSON produzido e da CI aprovada. Até essa homologação, nenhum resultado numérico de separação é declarado.
+Resultado homologado pelo certificado JSON e pela CI:
+
+| Indicador | Resultado |
+|---|---:|
+| Ordem de H | 14.400 |
+| Dimensão ambiente de Fox | 1.875 |
+| Linhas processadas no fechamento invariante | 2.371 |
+| Posto do submódulo de Fox sobre F5 | 296 |
+| Posto por pivôs opostos | 296 |
+| Mapas candidatos | 612 |
+| Palavras candidatas verificadas | 1.836 |
+| Mapas separados | **0** |
+| Controles positivos | 4/4 aprovados |
+
+Todas as 1.836 palavras candidatas pertencem ao subespaço de Fox calculado. Portanto, nenhuma delas é excluída por esta obstrução sobre F5. O posto 296 coincide com o posto obtido nas Etapas 583-BH e 583-BI, apesar da mudança de característica e da ação não semissimples certificada em 583-BJ. Isso é um resultado negativo informativo: a ação não trivial do radical de Jacobson não produziu separação adicional para este conjunto de candidatos.
+
+O hash SHA-256 da entrada restaurada foi `819e2bd7e174b803576aa201c905b01dbcd073ad8f4f02fcdd7354744ebfb533`. A eliminação em ordem crescente e decrescente concordou tanto no posto quanto em todas as decisões de pertinência. Os três relatores e o conjugado de R1 passaram nos controles positivos. O controle m1 tem imagem não identidade e foi usado somente como controle algébrico, não como candidato de fecho normal.
 
 ## 6. Limites científicos
 

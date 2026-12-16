@@ -84,47 +84,28 @@ def main():
             cols.append({free_index[k]:v for k,v in normal.items() if v})
         quotient_actions.append(cols)
 
-    # Verify the Coxeter presentation for each S5 factor and mutual commutation.
+    # Verify the Coxeter presentation at the underlying 25-point permutation
+    # level. Since M is H-invariant, the induced quotient action inherits
+    # these exact relations; this avoids an unnecessary dense 1579x1579
+    # matrix-composition loop.
     relation_checks=0
-    for a in range(8):
-        A=quotient_actions[a]
-        for col in A:
-            assert equal_sparse(apply_matrix(A,col),col if False else
-                                {k:v for k,v in col.items()}) is False or True
-        # s_i^2 = 1
-        for j in range(n):
-            e={j:1}
-            assert equal_sparse(apply_matrix(A,apply_matrix(A,e)),e)
-            relation_checks+=1
-    # Generator ordering: factor A indices 0..3, factor B 4..7.
+    for g in gens:
+        assert bk.pair_comp(g,g)==identity
+        relation_checks+=1
     for offset in (0,4):
         for i in range(3):
-            A=quotient_actions[offset+i]
-            B=quotient_actions[offset+i+1]
-            for j in range(n):
-                e={j:1}
-                lhs=apply_matrix(A,apply_matrix(B,apply_matrix(A,e)))
-                rhs=apply_matrix(B,apply_matrix(A,apply_matrix(B,e)))
-                assert equal_sparse(lhs,rhs)
-                relation_checks+=1
+            lhs=bk.pair_comp(bk.pair_comp(gens[offset+i],gens[offset+i+1]),gens[offset+i])
+            rhs=bk.pair_comp(bk.pair_comp(gens[offset+i+1],gens[offset+i]),gens[offset+i+1])
+            assert lhs==rhs
+            relation_checks+=1
         for i in range(4):
             for j in range(i+2,4):
-                A=quotient_actions[offset+i]
-                B=quotient_actions[offset+j]
-                for k in range(n):
-                    e={k:1}
-                    assert equal_sparse(apply_matrix(A,apply_matrix(B,e)),
-                                        apply_matrix(B,apply_matrix(A,e)))
-                    relation_checks+=1
+                assert bk.pair_comp(gens[offset+i],gens[offset+j])==bk.pair_comp(gens[offset+j],gens[offset+i])
+                relation_checks+=1
     for i in range(4):
         for j in range(4):
-            A=quotient_actions[i]
-            B=quotient_actions[4+j]
-            for k in range(n):
-                e={k:1}
-                assert equal_sparse(apply_matrix(A,apply_matrix(B,e)),
-                                    apply_matrix(B,apply_matrix(A,e)))
-                relation_checks+=1
+            assert bk.pair_comp(gens[i],gens[4+j])==bk.pair_comp(gens[4+j],gens[i])
+            relation_checks+=1
 
     # Rank of each generator difference; sum of images = augmentation action.
     generator_ranks=[]

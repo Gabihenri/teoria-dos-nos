@@ -4,9 +4,13 @@ import argparse,gzip,hashlib,heapq,io,json,zipfile,time,gc
 from pathlib import Path
 
 def archive(path):
-    with zipfile.ZipFile(path) as z:
-        data=z.read(next(n for n in z.namelist() if n.endswith(".jsonl.gz")))
-        manifest=json.loads(z.read(next(n for n in z.namelist() if n.endswith(".manifest.json"))))
+    if zipfile.is_zipfile(path):
+        with zipfile.ZipFile(path) as z:
+            data=z.read(next(n for n in z.namelist() if n.endswith(".jsonl.gz")))
+            manifest=json.loads(z.read(next(n for n in z.namelist() if n.endswith(".manifest.json"))))
+    else:
+        data=path.read_bytes()
+        manifest=json.loads(path.with_name(path.name.replace(".jsonl.gz",".manifest.json")).read_text())
     assert hashlib.sha256(data).hexdigest()==manifest["compressed_jsonl_sha256"]
     return data,manifest
 

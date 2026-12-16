@@ -2,7 +2,7 @@
 
 **Data:** 16/12/2026  
 **Repositório:** `Gabihenri/teoria-dos-nos`, branch `main`  
-**Status:** resultado integral aprovado em CI; segunda execução independente solicitada para reforço de reprodutibilidade.
+**Status:** homologada com duas execuções independentes aprovadas em CI e artefatos conferidos.
 
 ## Objetivo
 
@@ -78,3 +78,20 @@ O resultado é um censo exato da holonomia algébrica dos ciclos (C_8) na **matr
 ## Próxima etapa
 
 A etapa CZ.3-V deverá estudar a estabilidade e a estrutura da distribuição sob transformações de gauge e sob representações equivalentes da mesma estrutura de dados, separando cuidadosamente invariância algébrica, invariância combinatória e eventual invariância topológica. Qualquer passagem para uma afirmação topológica dependerá de uma demonstração independente que relacione a matriz e sua holonomia às operações topológicas admissíveis.
+
+## Reprodutibilidade independente — homologação final
+
+A segunda execução foi concluída sobre o mesmo commit de código e a mesma fonte auditada, em execução CI separada:
+
+- Workflow run: `49746044959`
+- Job: `153245818713`
+- Conclusão: `success`
+- Artefato: `16974608026`
+- SHA-256 ZIP: `b3ce4de5abc250e3166bcf41fc1d01ab9f140ec352f8677a8ffca90276253fde`
+- SHA-256 JSON: `3c92f1a69bd624130d38a6492c41be5ada12ff33e49c6bf8dced25687cafb405`
+- Tempo: 498.818 ms
+- Pico RSS: 1.050.540 KiB
+
+O JSON do segundo artefato foi extraído e conferido. As duas execuções coincidem exatamente em todos os totais centrais: 35.294 componentes, 188.735.227 caminhos, 41.436.748 pares de extremos, 747.421.394 junções candidatas, 10.000 verificações pelo oráculo direto, 629.743.355.272 decomposições válidas, 157.435.838.818 ciclos C8, 98.306.121.241 ciclos na classe {1,4} e 59.129.717.577 na classe {2,3}. Também coincidem as métricas de maior componente e junções máximas. Tempo e RSS variam entre execuções, como esperado.
+
+**Conclusão:** CZ.3-U está homologada com reprodutibilidade independente. A homologação certifica o censo algébrico da matriz rotulada, não um invariante topológico do enlace.

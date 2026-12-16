@@ -1,3 +1,5 @@
+- [Etapa 583-BM — estrutura do quociente de Fox sobre F5 — 16/12/2026](etapa-583bm-estrutura-quociente-fox-f5-2026-12-16.md) — ação induzida, invariantes e coinvariantes; CI pendente.
+
 - [Etapa 583-BL — certificados construtivos no submódulo de Fox sobre F5 — 16/12/2026](etapa-583bl-certificados-construtivos-fox-f5-2026-12-16.md) — decomposição explícita das palavras candidatas e anulador dual; resultados dependem da CI.
 
 - [Etapa 583-BK — auditoria de Fox no módulo não semissimples sobre F5 — 16/12/2026](etapa-583bk-auditoria-fox-modulo-f5-2026-12-16.md) — posto 296 em F5, dupla eliminação concordante, 612 mapas/1.836 palavras, 0 separados; radical não trivial não trouxe separação adicional. CI aprovada (run 49699469412), artefato 16955281589.

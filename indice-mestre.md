@@ -1,3 +1,5 @@
+- [Etapa 583-BM — estrutura do quociente de Fox sobre F5](diario_de_pesquisa/etapa-583bm-estrutura-quociente-fox-f5-2026-12-16.md) — ação induzida de S5×S5 em Q de dimensão 1.579; invariantes, coinvariantes e relações de Coxeter serão homologados pela CI.
+
 - [Etapa 583-BL — certificados construtivos no submódulo de Fox sobre F5](diario_de_pesquisa/etapa-583bl-certificados-construtivos-fox-f5-2026-12-16.md) — transforma as 1.836 decisões de pertinência da Etapa BK em decomposições explícitas na base de 296 vetores e constrói o anulador dual de dimensão 1.579; CI e certificado ainda pendentes.
 
 - [Etapa 583-BK — auditoria de Fox no módulo não semissimples sobre F5](diario_de_pesquisa/etapa-583bk-auditoria-fox-modulo-f5-2026-12-16.md) — em H=S5×S5 sobre F5, ambiente 1.875, fechamento invariante pelos 8 geradores com 2.371 linhas, posto 296 (pivôs opostos concordam); 612 candidatos/1.836 palavras, 0 separados. A ação não trivial do radical detectada em 583-BJ não aumentou a separação; todos os candidatos passam, sem prova de pertinência ao fecho normal. CI 49699469412; artefato 16955281589.

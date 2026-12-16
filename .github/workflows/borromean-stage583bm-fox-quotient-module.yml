@@ -1,0 +1,36 @@
+name: Borromean Stage 583-BM Fox Quotient Module
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage583bm_fox_quotient_module.py"
+      - "scripts/borromean_stage583bk_f5_fox_module.py"
+      - ".github/workflows/borromean-stage583bm-fox-quotient-module.yml"
+      - "diario_de_pesquisa/etapa-583bm-estrutura-quociente-fox-f5-2026-12-16.md"
+      - "certificados/stage583bg_inputs.txt.gz.b64"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Restore exact archived input
+        run: |
+          base64 -d certificados/stage583bg_inputs.txt.gz.b64 | gzip -d > stage583bg_inputs.txt
+          test "$(head -n 1 stage583bg_inputs.txt)" = "612"
+      - name: Compute and verify quotient action
+        run: python scripts/borromean_stage583bm_fox_quotient_module.py
+      - name: Upload quotient module certificate
+        uses: actions/upload-artifact@v4
+        with:
+          name: borromean-stage583bm-fox-quotient-module
+          path: certificados/borromean_stage583bm_fox_quotient_module.json
+          if-no-files-found: error

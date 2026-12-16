@@ -43,3 +43,52 @@ A unidade correta para classificar a contribuição é a classe exata de isomorf
 ## Limites
 
 A invariância testada é da matriz conjunta C8 no censo e, por consequência algébrica, dos termos KL definidos a partir dela. Não demonstra equivalência de matrizes sob mudanças gerais de base, conjugação não linear, equivalência geométrica ou invariante topológico do enlace.
+
+
+## Implementação e homologação
+
+**CI final:** [49911648969 — sucesso](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49911648969).  
+**Artefato:** `17050673060`, `borromean-stage583cz3ah7-17-c8-matrix-class-invariance`.  
+**SHA-256 ZIP:** `bb244fe320dbf27f9e54b220eb4b96862d0cd7bd1ba663b54f275bcbca874b97`.  
+**SHA-256 JSON:** `68f84e025d509e949ad634f284c957a9df1582a618883943cc26c7fe37a3801c`, conferido com o manifesto interno.
+
+Quatro testes sintéticos passaram. A CI baixou os quatro artefatos fixos, verificou os hashes, cruzou as classes exatas e auditou todas as listas top-10 elegíveis.
+
+## Invariância da matriz C8
+
+- 35.294 componentes AH.7.1, agrupados em 25 classes com caminhos.
+- 26 classes exatas no universo global 583-CU; uma classe não tem componentes no censo com caminhos.
+- **25/25 classes com caminhos têm exatamente uma matriz C8 conjunta 30×2 distinta.**
+- **35.294/35.294 componentes** apresentam a matriz idêntica à dos demais membros da sua classe.
+- Foram comparados todos os pares intraclasse: **60.553.530 comparações**, sem divergência.
+- A soma das células continua reconciliando com (4C8_{total}) para cada componente.
+
+## Auditoria do desempate top-10
+
+Em cada lista top-10, os membros selecionados de uma classe são exatamente o prefixo de menores raízes DSU dessa classe. Nenhuma exceção:
+
+| Grupo/sinal/direção | Classes elegíveis | Prefixos verificados | Falhas |
+|---|---:|---:|---:|
+| Global, positivo, H={1,4} | 15 | 25 | 0 |
+| Global, positivo, H={2,3} | 15 | 32 | 0 |
+| Global, negativo, H={1,4} | 3 | 3 | 0 |
+| Global, negativo, H={2,3} | 3 | 4 | 0 |
+| MI local positiva, positivo, H={1,4} | 15 | 25 | 0 |
+| MI local positiva, positivo, H={2,3} | 15 | 32 | 0 |
+| MI local positiva, negativo, H={1,4} | 3 | 3 | 0 |
+| MI local positiva, negativo, H={2,3} | 3 | 4 | 0 |
+
+O complemento de MI local nula não tem classes elegíveis. As contagens de prefixos coincidem com o número de perfis de classe que contribuem para cada lista.
+
+## Consequência e correção das etapas AH.7.13–AH.7.15
+
+Como a matriz C8 por componente é idêntica dentro de cada classe exata, os termos KL calculados deterministicamente a partir dela e das mesmas margens globais também são idênticos para todos os membros da classe. A seleção parcial de membros no top-10 é, portanto, produzida pelo truncamento e pelo desempate por raiz crescente.
+
+Assim:
+1. As contagens top-1/top-5/top-10 por raiz em AH.7.13 são reproduzíveis, mas não demonstram dominância individual entre componentes isomorfos.
+2. As correlações AH.7.14 entre essas contagens por raiz e atributos estruturais são sensíveis ao desempate e não devem ser interpretadas como associação estrutural substantiva.
+3. As participações top-10 por perfil em AH.7.15 também dependem de quantos membros empatados couberam no corte; não representam participação da classe na informação mútua.
+4. AH.7.16 permanece válida: a bijeção entre os 26 perfis e as 26 classes exatas está homologada.
+5. A unidade correta para a próxima decomposição é a classe exata, distinguindo contribuição por componente (igual em todos os membros) de contribuição total da classe (multiplicidade vezes contribuição por componente).
+
+Os resultados numéricos antigos permanecem no histórico como saídas fiéis do ranking truncado; suas interpretações de dominância por raiz/perfil ficam explicitamente substituídas por esta auditoria.

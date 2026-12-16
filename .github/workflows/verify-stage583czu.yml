@@ -1,0 +1,42 @@
+name: Verify Stage 583-CZ.3-U global F5 C8 holonomy census
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/borromean_stage583czu_global_f5_c8_holonomy.cpp'
+      - '.github/workflows/verify-stage583czu.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  full-weighted-c8-census:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download audited Stage 583-CC equations
+        uses: actions/download-artifact@v4
+        with:
+          name: borromean-stage583cc-sparse-equations-f5
+          run-id: 49709895701
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: inputs
+      - name: Verify source archive
+        run: |
+          echo "ee23e3e54046911524a7f18a9c228cbf11f96c408e3dd92d1d7cf178245f4215  inputs/borromean_stage583cc_sparse_equations_f5.jsonl.gz" | sha256sum -c -
+      - name: Compile and execute global weighted census
+        run: |
+          mkdir -p artifacts
+          gzip -dc inputs/borromean_stage583cc_sparse_equations_f5.jsonl.gz > inputs/equations.jsonl
+          g++ -O3 -std=c++20 -march=native -pipe scripts/borromean_stage583czu_global_f5_c8_holonomy.cpp -o /tmp/stage583czu
+          /tmp/stage583czu inputs/equations.jsonl > artifacts/borromean_stage583czu_global_f5_c8_holonomy.json
+          python -m json.tool artifacts/borromean_stage583czu_global_f5_c8_holonomy.json > /dev/null
+      - name: Upload global weighted census certificate
+        uses: actions/upload-artifact@v4
+        with:
+          name: borromean-stage583czu-global-f5-c8-holonomy
+          path: artifacts/borromean_stage583czu_global_f5_c8_holonomy.json
+          if-no-files-found: error

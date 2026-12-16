@@ -7,8 +7,11 @@ class KLContributionTests(unittest.TestCase):
     def test_negative_row_contribution_and_nonnegative_total_mi(self):
         matrix=[[50,50],[90,10]]
         values=ah78.row_kl_contributions(matrix)
-        self.assertLess(values[0],0)
+        cells=ah78.signed_cell_contributions(matrix)
+        self.assertGreaterEqual(values[0],0)
         self.assertGreater(values[1],0)
+        self.assertLess(cells[0][0],0)
+        self.assertGreater(cells[0][1],0)
         self.assertGreaterEqual(ah78.mi_matrix(matrix),0)
         self.assertAlmostEqual(sum(values),ah78.mi_matrix(matrix),places=12)
 

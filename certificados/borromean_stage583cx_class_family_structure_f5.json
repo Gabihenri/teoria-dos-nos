@@ -1,0 +1,192 @@
+{
+  "stage": "583-CX-exact-class-family-structure",
+  "status": "homologated",
+  "workflow_run_id": 49728400052,
+  "artifact_id": 16967555356,
+  "artifact_name": "borromean-stage583cx-class-family-structure-f5",
+  "artifact_zip_sha256": "d8f286b7cbb420f600bad07ffbab7c87475751c9ce6a9ea0b30e3729a56094b4",
+  "source_stage": "583-CW",
+  "source_artifact_zip_sha256": "e06b7151c29bb468d766c9eff29b25545c3f5d81352faddc4f65c37892468d3e",
+  "source_artifact_json_sha256": "0058146eeb9fdd8d6d4e5251e0bc1a25dcbbfbafaa7e4c55136ab0fa84d50113",
+  "source_input_sha256": "819e2bd7e174b803576aa201c905b01dbcd073ad8f4f02fcdd7354744ebfb533",
+  "equations_compressed_sha256": "ee23e3e54046911524a7f18a9c228cbf11f96c408e3dd92d1d7cf178245f4215",
+  "field": "F5",
+  "exact_class_count": 26,
+  "nontrivial_component_count": 40709,
+  "weighted_global_totals": {
+    "row_vertices": 1026774,
+    "column_vertices": 787326,
+    "vertices": 1814100,
+    "edges": 2984225
+  },
+  "multiplicity_families": [
+    {
+      "per_class_multiplicity": 1,
+      "number_of_exact_classes": 4,
+      "components_in_family": 4,
+      "edges_weighted": 791040,
+      "vertices_weighted": 339520,
+      "representative_ids": [
+        82664,
+        139251,
+        204307,
+        269363
+      ]
+    },
+    {
+      "per_class_multiplicity": 35,
+      "number_of_exact_classes": 8,
+      "components_in_family": 280,
+      "edges_weighted": 1431605,
+      "vertices_weighted": 791525,
+      "representative_ids": [
+        82665,
+        82700,
+        139252,
+        139287,
+        204308,
+        204343,
+        269364,
+        269399
+      ]
+    },
+    {
+      "per_class_multiplicity": 45,
+      "number_of_exact_classes": 1,
+      "components_in_family": 45,
+      "edges_weighted": 28980,
+      "vertices_weighted": 21375,
+      "representative_ids": [
+        565550
+      ]
+    },
+    {
+      "per_class_multiplicity": 1365,
+      "number_of_exact_classes": 1,
+      "components_in_family": 1365,
+      "edges_weighted": 65520,
+      "vertices_weighted": 54600,
+      "representative_ids": [
+        145876
+      ]
+    },
+    {
+      "per_class_multiplicity": 1505,
+      "number_of_exact_classes": 2,
+      "components_in_family": 3010,
+      "edges_weighted": 48160,
+      "vertices_weighted": 43645,
+      "representative_ids": [
+        219895,
+        297418
+      ]
+    },
+    {
+      "per_class_multiplicity": 2485,
+      "number_of_exact_classes": 3,
+      "components_in_family": 7455,
+      "edges_weighted": 328020,
+      "vertices_weighted": 275835,
+      "representative_ids": [
+        82701,
+        91593,
+        103815
+      ]
+    },
+    {
+      "per_class_multiplicity": 2870,
+      "number_of_exact_classes": 2,
+      "components_in_family": 5740,
+      "edges_weighted": 154980,
+      "vertices_weighted": 134890,
+      "representative_ids": [
+        154839,
+        167306
+      ]
+    },
+    {
+      "per_class_multiplicity": 3010,
+      "number_of_exact_classes": 1,
+      "components_in_family": 3010,
+      "edges_weighted": 42140,
+      "vertices_weighted": 39130,
+      "representative_ids": [
+        232362
+      ]
+    },
+    {
+      "per_class_multiplicity": 3735,
+      "number_of_exact_classes": 1,
+      "components_in_family": 3735,
+      "edges_weighted": 29880,
+      "vertices_weighted": 33615,
+      "representative_ids": [
+        119401
+      ]
+    },
+    {
+      "per_class_multiplicity": 5235,
+      "number_of_exact_classes": 1,
+      "components_in_family": 5235,
+      "edges_weighted": 31410,
+      "vertices_weighted": 36645,
+      "representative_ids": [
+        183137
+      ]
+    },
+    {
+      "per_class_multiplicity": 5415,
+      "number_of_exact_classes": 2,
+      "components_in_family": 10830,
+      "edges_weighted": 32490,
+      "vertices_weighted": 43320,
+      "representative_ids": [
+        248193,
+        313249
+      ]
+    }
+  ],
+  "topology_by_cycle_rank": {
+    "tree": {
+      "class_count": 4,
+      "component_count": 19800,
+      "edges_total": 93780,
+      "component_share_percent": 48.637893340538945,
+      "edge_share_percent": 3.1425244410190247
+    },
+    "unicyclic": {
+      "class_count": 1,
+      "component_count": 1505,
+      "edges_total": 12040,
+      "component_share_percent": 3.696971185732885,
+      "edge_share_percent": 0.4034548333319371
+    },
+    "multicyclic": {
+      "class_count": 21,
+      "component_count": 19404,
+      "edges_total": 2878405,
+      "component_share_percent": 47.66513547372817,
+      "edge_share_percent": 96.45402072564903
+    }
+  },
+  "multiplicity_one_four_large_components": {
+    "class_count": 4,
+    "component_count": 4,
+    "vertices_total": 339520,
+    "edges_total": 791040,
+    "component_share_percent": 0.009825837038492716,
+    "vertex_share_percent": 18.71561655917535,
+    "edge_share_percent": 26.507384664360096
+  },
+  "independent_audit": {
+    "artifact_zip_sha256_recomputed": true,
+    "class_count_recomputed": 26,
+    "multiplicities_sum_to_40709": true,
+    "weighted_totals_recomputed": true,
+    "cycle_rank_categories_recomputed": true,
+    "topology_component_counts_sum_to_40709": true,
+    "topology_edge_counts_sum_to_2984225": true,
+    "result": "passed"
+  },
+  "scope_limit": "Exact structural census of the 26 already certified incidence-graph isomorphism classes over F5; no matrix equivalence, nonlinear conjugacy or geometric equivalence is inferred."
+}

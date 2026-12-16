@@ -33,8 +33,7 @@ def summarize_rows(rows,forced_set,active_set):
    "count_gt_0_01_bits":sum(x>0.01 for x in vals),"count_gt_0_1_bits":sum(x>0.1 for x in vals),
    "count_gt_1e-10_bits":sum(x>TOL for x in vals)}
  return {"forced_by_zero_mass_class":stats(forced),"active_only":stats(active),
-  "largest_residual_sextuple_in_active_only":max(active,key=lambda x:x["max_abs_sixth_order_bits"])["excluded_classes"],
-  "threshold_exceeders_all_in_active_only":all(not set(x["excluded_classes"])&set(q for q in []) for x in [])}
+  "largest_residual_sextuple_in_active_only":max(active,key=lambda x:x["max_abs_sixth_order_bits"])["excluded_classes"]}
 
 def analyze(ah35,ah43):
  zero=set(ah43["zero_mass_class_profiles"])
@@ -70,7 +69,7 @@ def analyze(ah35,ah43):
   "class_universe_count":len(universe),"zero_mass_class_count":len(zero),"active_class_count":len(active),
   "zero_mass_classes":sorted(zero),"active_classes":sorted(active),
   "combinatorial_partition":{"all_sextuples":len(all_q),"forced_zero_sextuples":len(forced),
-   "potentially_nonzero_sextuples":len(active_q),"identity":"C(22,6)=C(22,6)-C(13,6)+C(13,6)",
+   "potentially_nonzero_sextuples":len(active_q),"identity":"C(22,6)=72,897+C(13,6)=74,613",
    "forced_zero_fraction":len(forced)/len(all_q),"potentially_nonzero_fraction":len(active_q)/len(all_q)},
   "results_by_holonomy":results,
   "theorem_scope":"In {2,3}, every sextuple containing at least one of the nine zero-mass classes has I6 identically zero for every defined retained-class/word cell, by pairwise cancellation. Only sextuples contained in the 13 active classes can support nonzero I6.",

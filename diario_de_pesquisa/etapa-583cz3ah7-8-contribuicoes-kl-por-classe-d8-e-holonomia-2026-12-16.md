@@ -40,3 +40,30 @@ A especificação inicial dizia que as contribuições agregadas por classe D8 p
 K_w(h) = p(w|h) D_KL(P(C|W=w,H=h) || P(C|H=h)) ≥ 0.
 
 Logo, cada contribuição agregada por D8 é não negativa. Os termos assinados são as contribuições célula a célula (w,c), e podem ser negativos; sua soma sobre c para uma classe w é a KL não negativa acima. A implementação foi corrigida para reportar, para cada D8, a contribuição agregada não negativa e também os totais de células positivas/negativas e suas somas assinadas. O teste sintético agora verifica explicitamente uma célula negativa compensada por outra positiva, sem exigir uma contribuição D8 negativa. Essa correção substitui a exigência inicial impossível.
+
+
+## Resultados numéricos da análise AH.7.8
+
+A execução analítica completa passou na CI [49905160022](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49905160022), com os quatro controles sintéticos, download do censo fixo AH.7.1, reconciliação e publicação do artefato `17050180869`. O ZIP tem SHA-256 `dd08e0bd721d2156419ecea58f30c487471eb627598e52b7e212d90ec3b44ba4`; JSON `42407b01eac3acd8d10c9dc0032ad308f29c6742047e5890ede06d5fa2133294`, conferido com o manifesto.
+
+As contribuições agregadas por classe D8 são KL e, portanto, não negativas. No grupo global, em H={1,4}, as maiores são:
+- `00000000`: 0,185408978295 bits;
+- `11111111`: 0,053924980962 bits;
+- `00110011`: 0,002016885417 bits.
+
+Em H={2,3}, as maiores são:
+- `00000000`: 0,187487208913 bits;
+- `11111111`: 0,056459913184 bits;
+- `00110011`: 0,001283528537 bits.
+
+No estrato dos 284 componentes com MI local positiva, o padrão dominante permanece o mesmo: `00000000` e `11111111` dominam em ambas as holonomias. As contribuições condicionais totais são 0,237631694255 bits em H={1,4} e 0,240166521689 bits em H={2,3}.
+
+No complemento de MI local nula:
+- H={1,4}: `00101101` contribui 0,009589733059 bits; `00000000`, 0,001378621124 bits. A soma é 0,010968354182 bits.
+- H={2,3}: MI condicional é exatamente zero; só existe a classe `00000000`, cuja contribuição agregada é zero.
+
+Os termos célula-a-célula assinados mostram compensações internas que não aparecem no total por D8. No grupo global, a soma dos termos negativos de células é −0,011934801250 bits para `00000000` e −0,022375486717 bits para `11111111` em H={1,4}; em H={2,3}, são −0,012283866951 e −0,021863139360 bits, respectivamente. Apesar desses termos negativos, a soma sobre componentes de cada classe D8 é não negativa, conforme a forma KL.
+
+## Estado de validação da versão com rótulos canônicos
+
+A primeira execução AH.7.8 passou com a implementação matemática corrigida. Em seguida, os 30 rótulos canônicos D8 foram incorporados diretamente à saída do script para tornar o artefato autoexplicativo. A CI disparada por essa alteração de rótulos (`49905354852`) ainda estava em fila no momento deste registro; os valores acima provêm do artefato da execução aprovada anterior, cujos cálculos são idênticos e diferem apenas por não repetir os nomes canônicos em cada linha.

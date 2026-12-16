@@ -116,3 +116,5 @@ def main():
  v.output.parent.mkdir(parents=True,exist_ok=True);raw=json.dumps(d,indent=2,sort_keys=True)+"\n";v.output.write_text(raw)
  print(json.dumps({h:d["results_by_holonomy"][h]["summary"] for h in a.HOLONOMIES},sort_keys=True))
 if __name__=="__main__":main()
+
+# Exhaustive domain: C(22,2)=231 unordered class pairs per holonomy.

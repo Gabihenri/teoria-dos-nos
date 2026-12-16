@@ -1,3 +1,4 @@
+- [Etapa 583-CZ.1 — censo inicial de ciclos de comprimento quatro](etapa-583cz1-censo-ciclos-comprimento-quatro-f5-2026-12-16.md) — implementação publicada; CI pendente; 13.564.794 quadrados observados localmente, dupla contagem independente concordante.
 - [Etapa 583-CY — dimensão do espaço de ciclos](etapa-583cy-dimensao-espaco-ciclos-f5-2026-12-16.md) — homologada; CI 49728602280 aprovada; E−V+C=1.210.834.
 - [Etapa 583-CX — famílias estruturais das 26 classes](etapa-583cx-familias-estruturais-classes-f5-2026-12-16.md) — homologada; CI 49728400052 aprovada; censo topológico auditado.
 - [Etapa 583-CW — fingerprint escalar mínimo das 26 classes](etapa-583cw-fingerprint-escalar-minimo-classes-f5-2026-12-16.md) — homologada; CI 49727924538 aprovada; par (colunas, arestas) separa 26/26 classes.

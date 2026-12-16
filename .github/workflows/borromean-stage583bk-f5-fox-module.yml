@@ -1,0 +1,35 @@
+name: Borromean Stage 583-BK F5 Fox Module Audit
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage583bk_f5_fox_module.py"
+      - ".github/workflows/borromean-stage583bk-f5-fox-module.yml"
+      - "diario_de_pesquisa/etapa-583bk-auditoria-fox-modulo-f5-2026-12-16.md"
+      - "certificados/stage583bg_inputs.txt.gz.b64"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Restore exact archived candidate input
+        run: |
+          base64 -d certificados/stage583bg_inputs.txt.gz.b64 | gzip -d > stage583bg_inputs.txt
+          test "$(head -n 1 stage583bg_inputs.txt)" = "612"
+      - name: Compute F5 Fox module and cross-check elimination
+        run: python scripts/borromean_stage583bk_f5_fox_module.py
+      - name: Upload Stage 583-BK certificate
+        uses: actions/upload-artifact@v4
+        with:
+          name: borromean-stage583bk-f5-fox-module-audit
+          path: certificados/borromean_stage583bk_f5_fox_module.json
+          if-no-files-found: error

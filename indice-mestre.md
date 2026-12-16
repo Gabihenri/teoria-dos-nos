@@ -1166,3 +1166,6 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 
 
 - [Etapa 583-CZ.3-AH.7.21 — auditoria do cancelamento assinado classe–palavra D8](diario_de_pesquisa/etapa-583cz3ah7-21-auditoria-cancelamento-assinado-classe-palavra-2026-12-16.md) — protocolo registrado após AH.7.20; quantifica parcelas positivas/negativas, fração de cancelamento por classe e palavra, ponderação entre holonomias e reconciliação. Implementação, artefato e CI pendentes; sem novos resultados numéricos homologados.
+
+
+- [Etapa 583-CZ.3-AH.7.21 — auditoria do cancelamento assinado classe–palavra D8](diario_de_pesquisa/etapa-583cz3ah7-21-auditoria-cancelamento-assinado-classe-palavra-2026-12-16.md) — HOMOLOGADA. Sete testes sintéticos, reconciliações a 1e-12 bits e CI 49915118684 aprovada. Quantifica cancelamento por classe/palavra e por holonomia; no censo global, P=0,27769841821770963, N=−0,03430883058025322 e líquido=0,24338958763745638 bits. Artefato 17053156480; JSON SHA-256 36d5b69e05852e0b3244106e3f09926f9642bd0561e7aa5ad5465b48d55324b0.

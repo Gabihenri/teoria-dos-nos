@@ -1,0 +1,85 @@
+{
+  "stage": "583-CP-exact-F5-rank-deficit-by-incidence-component",
+  "status": "passed",
+  "workflow_run_id": 49715217505,
+  "artifact_id": 16960184710,
+  "source_input_sha256": "819e2bd7e174b803576aa201c905b01dbcd073ad8f4f02fcdd7354744ebfb533",
+  "equations_compressed_sha256": "ee23e3e54046911524a7f18a9c228cbf11f96c408e3dd92d1d7cf178245f4215",
+  "field": "F5",
+  "scalar_rows": 1629156,
+  "global_columns": 791676,
+  "coefficient_nonzeros": 2984225,
+  "component_count": 647441,
+  "nontrivial_component_count": 40709,
+  "isolated_rows": 602382,
+  "isolated_columns": 4350,
+  "structural_rank": 751818,
+  "numeric_rank_f5": 695304,
+  "algebraic_rank_deficit": 56514,
+  "ascending": {
+    "dependent_nonzero_rows": 331470,
+    "eliminations": 1939205,
+    "scalar_updates": 4765167,
+    "contradictions": 0
+  },
+  "descending": {
+    "dependent_nonzero_rows": 331470,
+    "eliminations": 2357404,
+    "scalar_updates": 5581637,
+    "contradictions": 0
+  },
+  "component_rank_vectors_equal": true,
+  "elapsed_seconds": 56.49,
+  "algebraic_deficit_histogram_by_component": {
+    "0": 19845,
+    "1": 20580,
+    "69": 35,
+    "87": 105,
+    "92": 105,
+    "105": 35,
+    "2686": 3,
+    "2991": 1
+  },
+  "nonzero_deficit_components": 20864,
+  "zero_deficit_components": 19845,
+  "largest_components": [
+    {
+      "component_id": 82664,
+      "rows": 59950,
+      "columns": 49281,
+      "structural_rank": 45070,
+      "numeric_rank_f5": 42079,
+      "deficit": 2991,
+      "structural_nullity": 4211
+    },
+    {
+      "component_id": 139251,
+      "rows": 60873,
+      "columns": 41870,
+      "structural_rank": 41571,
+      "numeric_rank_f5": 38885,
+      "deficit": 2686,
+      "structural_nullity": 299
+    },
+    {
+      "component_id": 204307,
+      "rows": 44548,
+      "columns": 32215,
+      "structural_rank": 31916,
+      "numeric_rank_f5": 29230,
+      "deficit": 2686,
+      "structural_nullity": 299
+    },
+    {
+      "component_id": 269363,
+      "rows": 28223,
+      "columns": 22560,
+      "structural_rank": 22261,
+      "numeric_rank_f5": 19575,
+      "deficit": 2686,
+      "structural_nullity": 299
+    }
+  ],
+  "interpretation": "The 56,514 structural-minus-algebraic rank deficit is now exactly localized across incidence components. 19,845 nontrivial components have zero deficit and 20,864 have positive deficit. The largest four blocks account for 11,049 (19.55%) of the deficit; the remaining deficit is distributed among many smaller repeated component cohorts. The two independent pivot orders produced identical component rank vectors.",
+  "scope_limit": "Exact linear algebra on the exported matrix over F5 only. The rank deficit is relative to the structural matching rank, not a proof of a geometric or nonlinear obstruction. No canonical kernel basis or nonlinear conjugacy is established."
+}

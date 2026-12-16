@@ -136,3 +136,26 @@ A estrutura observada fica resumida em três níveis:
 3. o mapa assinatura (	o) par C8 não é injetivo: há três assinaturas com ((0,0)) e duas com ((4,0)).
 
 **Escopo:** conclusões empíricas exatas para este conjunto finito de componentes, não invariantes topológicos do enlace de Borromeu nem teoremas universais sobre grafos bipartidos rotulados.
+
+
+## Lema algébrico — classes C8 como caráter quadrático em F5
+
+A partição dos produtos de holonomia não é arbitrária. Em (mathbb F_5^	imes), os quadrados não nulos são exatamente ({1,4}), enquanto os não quadrados são ({2,3}). Seja (chi:mathbb F_5^	imes	o{+1,-1}) o caráter quadrático de Legendre, com (chi(1)=chi(4)=+1) e (chi(2)=chi(3)=-1).
+
+Para cada configuração válida de dois caminhos de comprimento três conectados por duas arestas, o código calcula
+[
+h=k(e_{12}e_{21})^{-1}inmathbb F_5^	imes,
+]
+onde (k) é o produto dos rótulos dos dois caminhos e (e_{12},e_{21}) são os rótulos das arestas de conexão. Logo,
+[
+chi(h)=chi(k)chi(e_{12}e_{21}),
+]
+pois (chi(x^{-1})=chi(x)) para (chi(x)in{pm1}).
+
+Assim, cada decomposição válida contribui (+1) à diferença entre os contadores quando (hin{1,4}), e (-1) quando (hin{2,3}). Com a normalização por quatro usada na contagem de ciclos simples,
+[
+C8_{1,4}-C8_{2,3}
+=rac14sum_{	ext{decomposições válidas}}chi!left(k(e_{12}e_{21})^{-1}ight).
+]
+
+A fórmula é uma identidade exata para a convenção algorítmica auditada. Ela reduz a dominância observada a um saldo de caráter quadrático. Entretanto, não prova que esse saldo seja sempre não negativo: isso exigiria uma involução, emparelhamento ou argumento de positividade que controle as contribuições negativas. A dominância observada nas 35.294 componentes com caminhos permanece, portanto, um resultado finito do censo, não um teorema universal.

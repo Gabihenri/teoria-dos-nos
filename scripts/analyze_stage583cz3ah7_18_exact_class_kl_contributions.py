@@ -102,15 +102,15 @@ def prepare_classes(ah71,ab,ah716,ah717):
         if root not in root_digest:raise ValueError("AH.7.1 root absent from AB")
         digest=root_digest[root];matrix=matrix_from_component(item)
         class_members[digest].append({"root":root,"C8_total":item["C8_total"],"matrix":matrix})
-    uniform_reference={x["signature_sha256"]:x for x in ah717["class_C8_matrices"]}
+    uniform_reference={x["profile_id"]:x for x in ah717["class_C8_matrices"]}
     classes=[]
     for digest,meta in digest_meta.items():
         members=class_members.get(digest,[])
         if not members:continue
         hashes={hashlib.sha256(json.dumps({"C8_total":m["C8_total"],"cells":[[w*2+h,v] for w,row in enumerate(m["matrix"]) for h,v in enumerate(row) if v]},separators=(",",":")).encode()).hexdigest() for m in members}
         if len(hashes)!=1:raise ValueError("matrix nonuniform within exact class")
-        ref=uniform_reference.get(digest)
-        if not ref or ref["matrix_sha256"] not in hashes:raise ValueError("AH.7.17 matrix hash mismatch")
+        ref=uniform_reference.get(meta["profile_id"])
+        if not ref or ref["exact_class_label"]!=meta["exact_class_label"] or ref["matrix_sha256"] not in hashes:raise ValueError("AH.7.17 matrix hash mismatch")
         c8vals={m["C8_total"] for m in members}
         if len(c8vals)!=1:raise ValueError("C8_total varies within exact class")
         matrix=members[0]["matrix"];local_mi=mi_matrix(matrix)

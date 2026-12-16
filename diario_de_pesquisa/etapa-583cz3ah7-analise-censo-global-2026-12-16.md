@@ -5,6 +5,10 @@
 
 ## Fonte e validação
 
+- Reexecução reproduzível em CI: [workflow 49802505810](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49802505810), job `verify-ah7`, conclusão `success`; controles sintéticos, download do AH.6, análise do censo real e upload do relatório concluídos.
+- Artefato de análise: ID `17002490006`, `borromean-stage583cz3ah7-global-analysis`; digest SHA-256 do ZIP: `8e7ee8b978cfe0fa8eac49afc753c41203179727ee60d2ccc7949246e9ee1a8b`.
+- SHA-256 do JSON de análise: `d46ddd92647036af7b894c2b36e74703586f9949d10eb051a44dbaa4a2646cf4`.
+
 - Entrada exclusiva: JSON do artefato AH.6, ID `16997193039`.
 - SHA-256 do JSON: `53d6908fbbe200ec9f9cc4db8bc933a6ccd47e1d8153fd9eb1c7c3af14ce92a1`.
 - O artefato AH.6 passou as verificações de integridade, divisibilidade por quatro, igualdade bruto/normalizado, marginais D8, marginais de holonomia e total AG.

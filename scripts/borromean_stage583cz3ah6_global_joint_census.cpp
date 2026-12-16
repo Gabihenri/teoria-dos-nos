@@ -75,7 +75,7 @@ int main(int argc,char**argv){
  vector<uint16_t>cnt(R,0);vector<uint32_t>touched;touched.reserve(200000);vector<int32_t>pair_index(R,-1),local(C,-1);
  u64 sum_paths=0,sum_pairs=0,sum_joins=0,sum_decomp=0,comp_n=0,oracle_n=0,ah_real_checks=0,ah_direct_checks=0,ah_kernel_ns=0;
  u64 profile_components=0,profile_joins=0,profile_cache_hits=0,profile_cache_misses=0,profile_cache_evictions=0,profile_fallbacks=0,profile_min_columns=UINT64_MAX,profile_max_columns=0;__uint128_t profile_sum_columns=0;
- u64 profile_reference_ns=0,profile_cached_ns=0,profile_min_a=UINT64_MAX,profile_max_a=0,profile_min_b=UINT64_MAX,profile_max_b=0;
+ u64 profile_reference_ns=0,profile_cached_ns=0,profile_direct_ns=0,profile_general_ns=0,profile_dispatch_direct=0,profile_dispatch_general=0,profile_min_a=UINT64_MAX,profile_max_a=0,profile_min_b=UINT64_MAX,profile_max_b=0;
  __uint128_t profile_sum_a=0,profile_sum_b=0,profile_sum_product=0;u64 profile_cache_peak=0,profile_products_le_256=0,profile_products_gt_256=0,profile_max_product=0;
  u64 class14=0,class23=0,base_sum=0,row_sum=0,col_sum=0,both_sum=0,max_paths=0,max_pairs=0,max_joins=0;map<uint8_t,__uint128_t> word_decompositions; __uint128_t joint_global[30][2]{};
  struct ComponentJoint{uint32_t root;__uint128_t cells[30][2];};vector<ComponentJoint> component_joint;component_joint.reserve(35294);
@@ -122,9 +122,19 @@ int main(int argc,char**argv){
       const auto r0=chrono::steady_clock::now();
       const auto reference=ah3::packed_pair_state_census_sorted(rs,cs,po[pi],po[pi+1],r2,c2,po[qi],po[qi+1],r1,c1);
       const auto r1t=chrono::steady_clock::now();
+      const auto direct0=chrono::steady_clock::now();
+      const auto direct=ah3::packed_pair_state_census_direct_sorted(rs,po[pi],po[pi+1],r2,c2,po[qi],po[qi+1],r1,c1);
+      const auto direct1=chrono::steady_clock::now();
+      const auto general0=chrono::steady_clock::now();
+      const auto general=ah3::packed_pair_state_census_sorted_general(rs,cs,po[pi],po[pi+1],r2,c2,po[qi],po[qi+1],r1,c1);
+      const auto general1=chrono::steady_clock::now();
       const auto cached=ah6cache::census_slices(profile_cache,pi,po[pi],po[pi+1],r2,c2,qi,po[qi],po[qi+1],r1,c1,rs,cs,0);
       const auto c1t=chrono::steady_clock::now();
+      if(direct!=general || reference!=direct){cerr<<"AH.6 real direct/general mismatch root="<<root<<" join="<<joins<<"\\n";return 42;}
       if(reference!=cached){cerr<<"AH.6 real cache mismatch root="<<root<<" join="<<joins<<"\\n";return 40;}
+      if(ah3::packed_pair_state_uses_direct(na,nb))++profile_dispatch_direct;else ++profile_dispatch_general;
+      profile_direct_ns+=chrono::duration_cast<chrono::nanoseconds>(direct1-direct0).count();
+      profile_general_ns+=chrono::duration_cast<chrono::nanoseconds>(general1-general0).count();
       const auto ref_table=ah3::classify(reference,edge12,edge12p,edge21,edge21p);
       const auto cache_table=ah3::classify(cached,edge12,edge12p,edge21,edge21p);
       if(ref_table!=cache_table){cerr<<"AH.6 real cache classification mismatch root="<<root<<" join="<<joins<<"\\n";return 41;}
@@ -196,6 +206,8 @@ int main(int argc,char**argv){
  if(profile_real){
    cout<<"{\"mode\":\"AH6_real_join_profile\",\"component_limit\":"<<profile_component_limit
        <<",\"components_sampled\":"<<profile_components<<",\"joins_sampled\":"<<profile_joins<<",\"component_columns_min\":"<<(profile_components?profile_min_columns:0)<<",\"component_columns_max\":"<<profile_max_columns<<",\"component_columns_mean\":"<<(profile_components?double(profile_sum_columns)/profile_components:0)
+       <<",\"dispatch_direct_joins\":"<<profile_dispatch_direct<<",\"dispatch_general_joins\":"<<profile_dispatch_general
+       <<",\"direct_kernel_ns\":"<<profile_direct_ns<<",\"general_kernel_ns\":"<<profile_general_ns
        <<",\"reference_ns\":"<<profile_reference_ns<<",\"cached_ns_including_build\":"<<profile_cached_ns
        <<",\"cache_hits\":"<<profile_cache_hits<<",\"cache_misses_builds\":"<<profile_cache_misses
        <<",\"cache_evictions\":"<<profile_cache_evictions<<",\"small_slice_fallbacks\":"<<profile_fallbacks<<",\"max_component_cache_bytes\":"<<profile_cache_peak

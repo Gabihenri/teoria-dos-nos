@@ -31,9 +31,9 @@ jobs:
         run: |
           mkdir -p artifacts
           gzip -dc inputs/borromean_stage583cc_sparse_equations_f5.jsonl.gz > inputs/equations.jsonl
-          g++ -O3 -std=c++20 -march=native -pipe scripts/borromean_stage583cz3x_componentwise_c8_concentration.cpp -o /tmp/stage583cz3x
+          g++ -O3 -std=c++20 -march=native -pipe scripts/borromean_stage583cz3x_full_componentwise_c8_distribution.cpp -o /tmp/stage583cz3x
           /tmp/stage583cz3x inputs/equations.jsonl > artifacts/borromean_stage583cz3x_full_componentwise_c8_distribution.json
-          python -m json.tool artifacts/borromean_stage583cz3x_componentwise_c8_concentration.json > /dev/null
+          python -m json.tool artifacts/borromean_stage583cz3x_full_componentwise_c8_distribution.json > /dev/null
       - name: Upload concentration census certificate
         uses: actions/upload-artifact@v4
         with:

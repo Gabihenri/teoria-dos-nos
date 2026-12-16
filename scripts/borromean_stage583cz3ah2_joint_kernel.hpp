@@ -11,7 +11,7 @@ namespace ah_joint {
 using u64 = std::uint64_t;
 using u128 = __uint128_t;
 using Path = std::array<std::array<u64,8>,5>; // signature 1..4, pattern 0..7
-using Table = std::array<std::array<u64,2>,16>; // D8 word class, holonomy class
+using Table = std::array<std::array<u64,2>,30>; // all binary bracelets of length 8, x holonomy class
 
 inline std::uint8_t canonical_d8_raw(std::uint8_t w) {
     std::uint8_t best = 255;
@@ -29,7 +29,7 @@ inline std::uint8_t canonical_d8_raw(std::uint8_t w) {
     return best;
 }
 
-// Dense lexicographic rank of the D8 representative: exactly 16 values 0..15.
+// Dense lexicographic rank of the D8 representative: exactly 30 binary bracelets.
 inline std::uint8_t canonical_d8(std::uint8_t w) {
     const auto best=canonical_d8_raw(w);
     std::uint8_t rank=0;

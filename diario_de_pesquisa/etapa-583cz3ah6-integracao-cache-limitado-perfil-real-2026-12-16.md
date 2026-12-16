@@ -408,3 +408,7 @@ Commits:
 - `16f55a6c4d5b7675a508a2e7a6cc5873c20e3de5`: comparação direta/geral/dispatcher em slices reais e métricas JSON.
 
 Na última consulta, o profiler compilou com sucesso no run `49800515702`, durante a reconstrução da proveniência; os testes diferenciais compilaram e passaram no run `49800515738`, que ainda executava os benchmarks sintéticos. A nova rodada real não está concluída. Não inferir resultados até o artefato ser produzido e auditado.
+
+O run sintético `49800515738` concluiu com sucesso após a extração do predicado de despacho. Os 501 testes diferenciais passaram e o benchmark de quatro padrões foi executado em 13 formatos, incluindo as fronteiras shape-aware. Reconfirmou-se a dependência de forma: no padrão disjunto, 16×96 e 16×128 favorecem o kernel geral; em slices com linhas/colunas/coords compartilhadas, o direto pode continuar mais rápido no mesmo produto. Diferenças próximas de 1 variam entre execuções e não devem ser tratadas como limiar universal.
+
+A execução real `49800515702` ainda está reconstruindo a proveniência pré-soma. A compilação do profiler atualizado ainda não começou nessa execução; por isso, ainda não há contagem real de dispatch nem comparação de tempos em slices reais para a regra shape-aware. O endpoint de logs retornou BlobNotFound, portanto não se atribui causa nem progresso interno adicional ao job.

@@ -1111,4 +1111,4 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 - Contraexemplo: em um C8 bipartido isolado com sete rótulos 1 e um rótulo 2 em F5*, o único ciclo tem holonomia 2, logo C8_{1,4}=0 e C8_{2,3}=1. A dominância não vale para grafos rotulados arbitrários; requer hipóteses específicas da matriz.
 
 
-AH.5: auditoria do núcleo AH.4 nos primeiros 1.000 joins reais AG, com reconciliação de marginais e oráculo direto 30×2 em joins pequenos. Workflow 49782687496 em andamento; nenhuma homologação real/global até a conclusão.
+- [Etapa 583-CZ.3-AH.5 — auditoria do núcleo conjunto em joins reais AG](diario_de_pesquisa/etapa-583cz3ah5-auditoria-joins-reais-2026-12-16.md) — homologada (CI 49782687496); 1.000 joins reais com reconciliação das marginais, 64 oráculos diretos 30×2 e 10.000 verificações diretas AG; baseline global reproduzido. Censo conjunto global ainda pendente.

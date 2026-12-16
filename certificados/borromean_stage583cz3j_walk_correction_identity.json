@@ -1,0 +1,18 @@
+{
+  "stage": "583-CZ.3-J-walk-correction-identity",
+  "status": "passed",
+  "workflow_runs": [
+    49736594619,
+    49736627281
+  ],
+  "successful_jobs": [
+    153215057372,
+    153215163898
+  ],
+  "exhaustive_bipartite_graphs_4x4": 65536,
+  "random_rectangular_graphs": 1000,
+  "seed": 5830310,
+  "identity": "P[r,c] = (A A^T A)[r,c] - A[r,c]*(deg(r)+deg(c)-1)",
+  "oracle": "Direct enumeration of simple 3-edge paths",
+  "scope": "Exhaustive small-graph validation of a scalar identity; not a full-scale matrix computation and not a C8 count."
+}

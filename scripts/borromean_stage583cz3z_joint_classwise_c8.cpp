@@ -154,3 +154,5 @@ int main(int argc,char**argv){
 // CI trigger: full component histogram, exact HHI and Gini certificate.
 
 // Independent reproduction trigger: no algorithmic change; Stage 583-CZ.3-Z independent certificate rerun.
+
+// CI trigger: paired class distribution and exact componentwise dominance census.

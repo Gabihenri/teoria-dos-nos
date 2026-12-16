@@ -103,3 +103,5 @@ int main(int argc,char**argv){
  <<",\"maximum_component_paths\":"<<max_paths<<",\"maximum_component_endpoint_pairs\":"<<max_pairs<<",\"maximum_component_candidate_joins\":"<<max_joins
  <<",\"elapsed_ms\":"<<ms<<",\"peak_rss_KiB\":"<<ru.ru_maxrss<<",\"method\":\"Signature convolution over F5* with exact row, column and pair inclusion-exclusion; opposite endpoints removed before aggregation; first 10000 joins checked against direct enumeration.\",\"scope\":\"Exact weighted C8 holonomy census of the supplied labelled matrix; not a topological invariant claim for the Borromean link.\"}\n";
 }
+
+// Independent reproducibility pass: same audited source, deterministic census.

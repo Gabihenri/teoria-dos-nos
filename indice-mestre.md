@@ -1163,3 +1163,6 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 - [Etapa 583-CZ.3-AH.7.19 — decomposição entre massa e divergência por classe exata](diario_de_pesquisa/etapa-583cz3ah7-19-decomposicao-massa-e-divergencia-por-classe-2026-12-16.md) — **homologada** pela CI 49913330765, artefato 17052701005; confirmou (K_{jh}=p(j\mid h)D_{jh}): classes com pouca massa podem ter divergência alta e contribuição total pequena; no complemento MI local nula, 99,9% da massa H={1,4} tem divergência quase zero.
 
 - [Etapa 583-CZ.3-AH.7.20 — decomposição KL por classe exata e palavra D8](diario_de_pesquisa/etapa-583cz3ah7-20-decomposicao-kl-por-classe-exata-e-palavra-d8-2026-12-16.md) — **homologada** pela CI 49914222969, artefato 17052946470; globalmente `00000000` e `11111111` respondem por 99,0456% da MI; no complemento MI local nula, `00101101` responde por 87,4309%; termos classe–D8 são assinados e foram preservados.
+
+
+- [Etapa 583-CZ.3-AH.7.21 — auditoria do cancelamento assinado classe–palavra D8](diario_de_pesquisa/etapa-583cz3ah7-21-auditoria-cancelamento-assinado-classe-palavra-2026-12-16.md) — protocolo registrado após AH.7.20; quantifica parcelas positivas/negativas, fração de cancelamento por classe e palavra, ponderação entre holonomias e reconciliação. Implementação, artefato e CI pendentes; sem novos resultados numéricos homologados.

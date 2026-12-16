@@ -172,32 +172,38 @@ def derivatives_from_terms(terms,a,b,d,p):
     for j,sign,pa,pb in terms:deriv[j]=(deriv[j]+sign*np.kron(pa[a],pb[b]))%p
     return deriv
 def build_row_basis(relator_derivatives,p,d):
-    basis={};width=3*d
+    width=3*d;rows=[]
     for rel in relator_derivatives:
         for k in range(d):
             v=[]
             for j in range(3):v.extend(int(x)%p for x in rel[j][k,:])
-            for col in range(width):
-                q=v[col]
-                if q and col in basis:
-                    row=basis[col];v=[(v[t]-q*row[t])%p for t in range(width)]
-            pivot=next((c for c,x in enumerate(v) if x),None)
-            if pivot is not None:
-                scale=pow(v[pivot],-1,p);basis[pivot]=[(x*scale)%p for x in v]
-    return basis
-def row_in_basis(v,basis,p):
-    v=[int(x)%p for x in v]
-    for col in sorted(basis):
-        q=v[col]
-        if q:
-            row=basis[col];v=[(v[t]-q*row[t])%p for t in range(len(v))]
-    return not any(v)
+            rows.append(v)
+    matrix=np.array(rows,dtype=np.int64)%p
+    pivot_cols=[];pivot_row=0
+    for col in range(width):
+        chosen=next((i for i in range(pivot_row,len(matrix)) if matrix[i,col]),None)
+        if chosen is None:continue
+        matrix[[pivot_row,chosen]]=matrix[[chosen,pivot_row]]
+        scale=pow(int(matrix[pivot_row,col]),-1,p)
+        matrix[pivot_row,:]=(matrix[pivot_row,:]*scale)%p
+        for i in range(len(matrix)):
+            if i==pivot_row:continue
+            q=int(matrix[i,col])
+            if q:matrix[i,:]=(matrix[i,:]-q*matrix[pivot_row,:])%p
+        pivot_cols.append(col);pivot_row+=1
+        if pivot_row==len(matrix):break
+    return pivot_cols,matrix[:pivot_row,:].copy()
 def vector_in_module(deriv,basis,p,d):
-    for k in range(d):
-        v=[]
-        for j in range(3):v.extend(int(x)%p for x in deriv[j][k,:])
-        if not row_in_basis(v,basis,p):return False,k
-    return True,None
+    pivot_cols,rows=basis
+    vectors=np.concatenate([x.T for x in deriv],axis=0).T
+    # vectors now has one row per output coordinate, with the three
+    # derivative matrices concatenated horizontally.
+    if len(pivot_cols)==3*d:return True,None
+    free_cols=[c for c in range(3*d) if c not in set(pivot_cols)]
+    residual=(vectors[:,free_cols]-
+              (vectors[:,pivot_cols]@rows[:,free_cols]))%p
+    bad=np.argwhere(np.any(residual!=0,axis=1))
+    return (False,int(bad[0,0])) if len(bad) else (True,None)
 def main():
     assert P>5 and 14400%P!=0
     assert partitions(5)==SHAPES
@@ -233,7 +239,7 @@ def main():
             basis=build_row_basis(rel_derivs,P,d)
             blocks.append((a,b,d,basis))
             block_summary.append({"partition_pair":[list(SHAPES[a]),list(SHAPES[b])],
-                "matrix_size":d,"rowspace_rank":len(basis),"ambient_row_width":3*d,
+                "matrix_size":d,"rowspace_rank":len(basis[0]),"ambient_row_width":3*d,
                 "generating_rows":3*d})
     conjugate=(1,)+RELATORS[0]+(-1,)
     controls=[("R1",RELATORS[0]),("R2",RELATORS[1]),("R3",RELATORS[2]),("m1_R1_m1^-1",conjugate)]
@@ -262,7 +268,7 @@ def main():
                 if not ok:
                     witness={"pattern_index":key[0],"candidate_index_in_stage582":key[1],
                         "target_relator":f"R{wi}","partition_pair":[list(SHAPES[a]),list(SHAPES[b])],
-                        "matrix_size":d,"failed_output_row":row,"block_rowspace_rank":len(basis)}
+                        "matrix_size":d,"failed_output_row":row,"block_rowspace_rank":len(basis[0])}
                     break
             if witness:break
         if witness:excluded[f"{key[0]}:{key[1]}"]=witness

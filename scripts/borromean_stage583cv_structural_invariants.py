@@ -64,23 +64,23 @@ def main():
     for fp,ids in wl_groups.items():
         comp=ids[0]  # one representative per stable-WL fingerprint / exact class
         nodes=component_nodes[comp]
-            row_degrees=Counter(int(degree[v]) for v in nodes if v<m)
-            col_degrees=Counter(int(degree[v]) for v in nodes if v>=m)
-            edge_labels=Counter(); endpoint_profile=Counter()
-            for v in nodes:
-                if v>=m: continue
-                lo,hi=adj.indptr[v],adj.indptr[v+1]
-                for k in range(lo,hi):
-                    w=int(adj.indices[k])
-                    edge_labels[int(adj.data[k])%5]+=1
-                    endpoint_profile[(int(degree[v]),int(degree[w]),int(adj.data[k])%5)]+=1
-            signature={
-              "row_degree_histogram":[[k,v] for k,v in sorted(row_degrees.items())],
-              "column_degree_histogram":[[k,v] for k,v in sorted(col_degrees.items())],
-              "edge_label_histogram":[[k,v] for k,v in sorted(edge_labels.items())],
-              "degree_pair_label_histogram":[[x,y,z,v] for (x,y,z),v in sorted(endpoint_profile.items())]
-            }
-            classes.append({"component_id":int(comp),"class_multiplicity":len(ids),"wl_fingerprint":hashlib.sha256(json.dumps(fp,separators=(",",":")).encode()).hexdigest(),"row_vertices":sum(1 for v in nodes if v<m),"column_vertices":sum(1 for v in nodes if v>=m),"edges":int(sum(edge_labels.values())),"invariants":signature})
+        row_degrees=Counter(int(degree[v]) for v in nodes if v<m)
+        col_degrees=Counter(int(degree[v]) for v in nodes if v>=m)
+        edge_labels=Counter(); endpoint_profile=Counter()
+        for v in nodes:
+            if v>=m: continue
+            lo,hi=adj.indptr[v],adj.indptr[v+1]
+            for k in range(lo,hi):
+                w=int(adj.indices[k])
+                edge_labels[int(adj.data[k])%5]+=1
+                endpoint_profile[(int(degree[v]),int(degree[w]),int(adj.data[k])%5)]+=1
+        signature={
+          "row_degree_histogram":[[k,v] for k,v in sorted(row_degrees.items())],
+          "column_degree_histogram":[[k,v] for k,v in sorted(col_degrees.items())],
+          "edge_label_histogram":[[k,v] for k,v in sorted(edge_labels.items())],
+          "degree_pair_label_histogram":[[x,y,z,v] for (x,y,z),v in sorted(endpoint_profile.items())]
+        }
+        classes.append({"component_id":int(comp),"class_multiplicity":len(ids),"wl_fingerprint":hashlib.sha256(json.dumps(fp,separators=(",",":")).encode()).hexdigest(),"row_vertices":sum(1 for v in nodes if v<m),"column_vertices":sum(1 for v in nodes if v>=m),"edges":int(sum(edge_labels.values())),"invariants":signature})
     groups=defaultdict(list)
     for c in classes:
         key=json.dumps(c["invariants"],sort_keys=True,separators=(",",":"))

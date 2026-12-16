@@ -12,18 +12,13 @@ EXPECTED_CW_ZIP_SHA256 = "e06b7151c29bb468d766c9eff29b25545c3f5d81352faddc4f65c3
 def main():
     p = argparse.ArgumentParser()
     p.add_argument("--artifact-json", type=Path, required=True)
+    p.add_argument("--source-artifact-zip-sha256", required=True)
     p.add_argument("--output-dir", type=Path, required=True)
     a = p.parse_args()
-    raw_zip = a.artifact_zip.read_bytes()
-    zip_sha = hashlib.sha256(raw_zip).hexdigest()
-    if zip_sha != EXPECTED_CW_ZIP_SHA256:
-        raise ValueError("unexpected 583-CW artifact digest")
-    with zipfile.ZipFile(a.artifact_zip) as z:
-        names = [n for n in z.namelist() if n.endswith(".json")]
-        if len(names) != 1:
-            raise ValueError(f"expected one JSON file, found {names}")
-        raw = z.read(names[0])
+    raw = a.artifact_json.read_bytes()
     source_json_sha = hashlib.sha256(raw).hexdigest()
+    if a.source_artifact_zip_sha256 != EXPECTED_CW_ZIP_SHA256:
+        raise ValueError("unexpected 583-CW artifact digest")
     cw = json.loads(raw)
     if cw["exact_class_count"] != 26 or cw["nontrivial_component_count"] != 40709:
         raise ValueError("unexpected upstream class/component counts")
@@ -38,9 +33,9 @@ def main():
     for x in classes:
         r, c, e, m = (int(x[k]) for k in ("row_vertices", "column_vertices", "edges", "multiplicity"))
         n = r + c
-        beta = e - n + 1  # connected component cyclomatic number
+        beta = e - n + 1
         if beta < 0:
-            raise ValueError("negative cyclomatic number for a connected component")
+            raise ValueError("negative cycle rank for a connected component")
         kind = "tree" if beta == 0 else ("unicyclic" if beta == 1 else "multicyclic")
         rows_total += r*m
         cols_total += c*m
@@ -72,8 +67,8 @@ def main():
             "per_class_multiplicity": m,
             "number_of_exact_classes": len(group),
             "components_in_family": m*len(group),
-            "edges_per_component_sum_weighted": sum(x["edges"] for x in group)*m,
-            "vertices_per_component_sum_weighted": sum(x["row_vertices"]+x["column_vertices"] for x in group)*m,
+            "edges_weighted": sum(x["edges"] for x in group)*m,
+            "vertices_weighted": sum(x["row_vertices"]+x["column_vertices"] for x in group)*m,
             "representative_ids": [x["representative_component_id"] for x in group]
         })
 
@@ -92,7 +87,7 @@ def main():
         "stage": "583-CX-exact-class-family-structure",
         "status": "passed",
         "source_stage": "583-CW",
-        "source_artifact_zip_sha256": zip_sha,
+        "source_artifact_zip_sha256": a.source_artifact_zip_sha256,
         "source_artifact_json_sha256": source_json_sha,
         "source_input_sha256": cw["source_input_sha256"],
         "equations_compressed_sha256": cw["equations_compressed_sha256"],
@@ -106,9 +101,7 @@ def main():
             "edges": edges_total
         },
         "multiplicity_families": multiplicity_summary,
-        "topology_by_cycle_rank": {
-            k: v for k, v in sorted(topology.items())
-        },
+        "topology_by_cycle_rank": dict(sorted(topology.items())),
         "multiplicity_one_four_large_components": {
             "class_count": len(giant),
             "component_count": len(giant),
@@ -120,13 +113,7 @@ def main():
             "edge_share_decimal": float(Fraction(giant_edges, edges_total))
         },
         "class_profiles": profiles,
-        "interpretation": {
-            "trees": "The four tree classes account for 19,800 components.",
-            "unicyclic": "One exact class accounts for 1,505 unicyclic components.",
-            "multicyclic": "The remaining 21 exact classes account for 19,404 multicyclic components.",
-            "large_components": "Four multiplicity-one classes contain only four components but a substantial share of all vertices and edges."
-        },
-        "scope_limit": "Exact structural census of the 26 already certified incidence-graph isomorphism classes over F5. Cycle rank is a graph invariant; this census does not establish matrix equivalence, nonlinear conjugacy, or geometric equivalence."
+        "scope_limit": "Exact structural census of the 26 already certified incidence-graph isomorphism classes over F5; no matrix equivalence, nonlinear conjugacy or geometric equivalence is inferred."
     }
     a.output_dir.mkdir(parents=True, exist_ok=True)
     out = a.output_dir / "borromean_stage583cx_class_family_structure_f5.json"

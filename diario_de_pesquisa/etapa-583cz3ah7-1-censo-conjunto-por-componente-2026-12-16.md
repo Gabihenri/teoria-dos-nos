@@ -70,3 +70,17 @@ As matrizes locais pertencem à matriz rotulada e à apresentação fixada. A an
 - Commit dos testes: `3cf37e101d95ecb3691c2e5a28f1de01628e1548`.
 - Workflow de censo disparado: [49802996949](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49802996949). Compilação C++ concluída com sucesso; execução integral ainda em andamento no momento deste registro.
 - A homologação AH.7.1 depende da execução completa, reconciliação dos 35.294 registros e análise reproduzível. Nenhuma métrica por componente é antecipada neste ponto.
+
+## Reexecução dedicada da AH.7.1
+
+- Workflow dedicado: [execução 49803159604](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49803159604), commit de código `a621b7e62ec62ac0d1323b125bc8524b9547bfcf`.
+- Controles sintéticos: aprovados.
+- Restauração do arquivo CC e conferência SHA-256: aprovadas.
+- Reconstrução da proveniência pré-soma: aprovada.
+- Download e verificação do arquivo de equações esparsas canônicas: aprovados.
+- Compilação do executável AH.7.1: aprovada.
+- No último estado consultado, a etapa de execução integral do censo estava em andamento; análise e upload dos artefatos ainda pendentes.
+- A execução 49802996949 é uma execução separada do workflow global AH.6, ainda em andamento na última consulta. Não confundir com a execução dedicada AH.7.1.
+- A atualização posterior do workflow para incluir disparo por push em alterações do próprio arquivo está no commit `523dcb14735fc2f50b579388cb44a783cddb295d`; a execução dedicada já iniciada permanece rastreada pelo SHA de código acima.
+
+**Status científico:** preparação e controles aprovados; censo por componente ainda não homologado. Não há valores de MI por componente autorizados até a conclusão do censo, reconciliação integral e análise.

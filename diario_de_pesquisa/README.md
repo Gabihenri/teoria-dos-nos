@@ -1,3 +1,4 @@
+- [Etapa 583-CI — sensibilidade das coordenadas livres à ordem de pivoteamento — 16/12/2026](etapa-583ci-sensibilidade-pivoteamento-f5-2026-12-16.md) — CI aprovada; interseção de 14.496 coordenadas livres entre duas ordens.
 - [Etapa 583-CH — classificação das coordenadas livres por deslocamento — 16/12/2026](etapa-583ch-classificacao-coordenadas-livres-f5-2026-12-16.md) — CI 49713184250 aprovada; distribuição de 96.372 coordenadas livres em duas ordens.
 - [Etapa 583-CG — redução esparsa global exata sobre F5 — 16/12/2026](etapa-583cg-reducao-esparsa-global-f5-2026-12-16.md) — CI 49712868312 aprovada; posto global 695.304 e nulidade 96.372.
 - [Etapa 583-CF — redução exata da componente não homogênea sobre F5 — 16/12/2026](etapa-583cf-reducao-componente-nao-homogenea-f5-2026-12-16.md) — posto local 42.079, nulidade local 7.202; sistema linear global consistente; posto/nulidade globais pendentes.

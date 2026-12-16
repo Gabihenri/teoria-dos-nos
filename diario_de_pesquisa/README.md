@@ -1,4 +1,4 @@
-- [Etapa 583-BV — subespaços levantáveis independentes da base local sobre F5 — 16/12/2026](etapa-583bv-subespacos-levantaveis-f5-2026-12-16.md) — posto de obstrução 53; subespaços levantáveis de dimensão total 1.526; CI 49705751068 aprovada.
+- [Etapa 583-BW — compatibilidade dos subespaços levantáveis sob x e y sobre F5 — 16/12/2026](etapa-583bw-compatibilidade-subespacos-x-y-f5-2026-12-16.md) — calcula o maior subespaço local cujas imagens por x e y permanecem levantáveis nas células de destino; CI pendente.\n\n- [Etapa 583-BV — subespaços levantáveis independentes da base local sobre F5 — 16/12/2026](etapa-583bv-subespacos-levantaveis-f5-2026-12-16.md) — posto de obstrução 53; subespaços levantáveis de dimensão total 1.526; CI 49705751068 aprovada.
 
 
 

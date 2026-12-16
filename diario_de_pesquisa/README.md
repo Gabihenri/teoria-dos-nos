@@ -1,3 +1,4 @@
+- [Etapa 583-CP — déficit de posto algébrico por componente sobre F5 — 16/12/2026](etapa-583cp-deficit-algebrico-por-componente-f5-2026-12-16.md) — cálculo exato por pivôs atribuídos a componentes; CI pendente.
 - [Etapa 583-CO — alocação do posto estrutural por componente — 16/12/2026](etapa-583co-posto-estrutural-por-componente-f5-2026-12-16.md) — CI aprovada; nulidade estrutural distribuída por 40.709 blocos.
 - [Etapa 583-CN — componentes conexas do grafo bipartido — 16/12/2026](etapa-583cn-componentes-grafo-bipartido-f5-2026-12-16.md) — CI aprovada; decomposição em 40.709 blocos não triviais.
 - [Etapa 583-CM — posto estrutural por emparelhamento bipartido — 16/12/2026](etapa-583cm-posto-estrutural-emparelhamento-f5-2026-12-16.md) — CI aprovada; posto estrutural 751.818 e déficit algébrico adicional 56.514.

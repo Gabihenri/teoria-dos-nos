@@ -45,3 +45,35 @@ A inspeção linha a linha do código da execução 49775182562 refinou o alcanc
 Havia também uma inconsistência editorial no JSON produzido pelo executável: o campo `stage` continha `583-CZ.3-X-full-componentwise-C8-distribution`, embora este programa seja da AG. O código foi corrigido no commit `499531c9e9b2372bb7dcfe3173e7e136461db4a7`, que também acrescenta uma comparação direta, para os primeiros 1.000 joins do oráculo, de todas as 64 células da matriz conjunta 8×8 de padrões L/R. Essa enumeração direta compara os dois caminhos após a remoção dos extremos proibidos e exclui pares que compartilham linha ou coluna. A execução 49775182562 foi iniciada com o código anterior e não pode, por si só, certificar essas correções. A nova execução CI `49775946293`, disparada pelo commit corrigido `499531c9e9b2372bb7dcfe3173e7e136461db4a7`, já iniciou; no último exame, estava reconstruindo a proveniência AF antes da compilação e do censo corrigido.
 
 Assim, a execução atual permanece útil para avaliar o censo agregado e as marginais. A homologação da distribuição conjunta L/R depende agora da conclusão bem-sucedida da nova execução CI, incluindo o oráculo direto 8×8, da conferência dos totais e da inspeção do rótulo `stage` no JSON. Nenhum resultado da AG deve ser promovido a fato homologado antes dessas verificações.
+
+
+## 7. Homologação computacional da execução corrigida
+
+A execução corrigida **49775946293** terminou com sucesso em 16/12/2026. Job `153346470153`, conclusão `success`; as etapas de reconstrução da proveniência, verificação das equações, compilação, censo e upload do artefato foram concluídas.
+
+Artefato `borromean-stage583cz3ag-c8-provenance-words`, ID `16989106342`, SHA-256 do ZIP `49874f7fd4849817d3b0b7201d5a33f0bf275e4aaa695f30c1aeba7454276f16`. O JSON contém `stage = "583-CZ.3-AG-C8-provenance-word-census"` e `status = "passed"`.
+
+### 7.1 Totais reconciliados
+
+- 35.294 componentes com caminhos;
+- 188.735.227 caminhos simples de comprimento três;
+- 41.436.748 pares distintos de extremidades;
+- 747.421.394 junções candidatas;
+- 629.743.355.272 decomposições válidas;
+- 157.435.838.818 ciclos C8 após divisão por quatro;
+- classe de holonomia {1,4}: 98.306.121.241;
+- classe {2,3}: 59.129.717.577.
+
+As duas classes somam exatamente o total C8. O histograma de palavras L/R tem 16 classes diedrais e soma 157.435.838.818. A distribuição por componente contém 22 valores distintos, soma 35.294 componentes e reproduz exatamente o total C8. A conferência independente do ZIP reproduziu o SHA-256 informado pelo GitHub.
+
+### 7.2 Oráculos e escopo
+
+O executável realizou 10.000 verificações diretas dos bins de holonomia e das marginais de padrões dos dois caminhos. Nos primeiros 1.000 joins, comparou também, por enumeração direta independente, as 64 células da matriz conjunta 8×8 de padrões L/R, após excluir os extremos proibidos e pares que compartilham linha ou coluna. A execução concluiu sem divergências; o código-fonte no commit `499531c9e9b2372bb7dcfe3173e7e136461db4a7` contém explicitamente essa checagem.
+
+O cálculo levou 994.064 ms (aproximadamente 16,57 min) e registrou pico de RSS de 1.155.900 KiB. O resultado homologa o **censo computacional exato para a matriz rotulada e os arquivos de entrada identificados pelo workflow**.
+
+### 7.3 Distribuição observada e ressalvas
+
+A classe canônica `11111111` contém 146.613.207.766 ciclos; `00110011`, 188.318.901. Há 14.385 componentes sem ciclos C8. Esses valores são estatísticas da apresentação matricial rotulada, não invariantes topológicos do enlace. A palavra L/R depende da apresentação e da rotulagem; não foi identificada como dado de multicurvas de Khovanov de KWZ. A homologação computacional não prova uma lei universal nem causalidade entre palavra e holonomia.
+
+**Estado:** AG homologada computacionalmente dentro do escopo acima. A próxima etapa é AH: cruzar a palavra diedral L/R com a classe de holonomia {1,4}/{2,3}, calcular a tabela conjunta, condicionais, concentração e medidas de dependência, mantendo explícita a natureza associativa e dependente da apresentação.

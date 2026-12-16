@@ -350,3 +350,26 @@ Código/testes atualizados:
 - fronteira diferencial 48×32=1.536 (direto) versus 49×32=1.568 (geral);
 - benchmark agora inclui 49×32 em cada padrão.
 Commits `487be0f0a8e0689b0d2ddbf0b38d144e37ef91df`, `8b3976fb61848380f921826af87fde37780eeeab`, `6d249b2a0769662d2c52615e0a0dddea6fd556b3`. A validação CI desta nova fronteira ainda está pendente; manter a decisão como experimental.
+
+### Revisão: produto isolado não define limiar seguro
+
+O run `49799904678` concluiu com sucesso (501 testes diferenciais e benchmarks). A grade nova revelou uma exceção decisiva no produto 1.536:
+- 48×32 e 24×64 favoreceram o direto em todos os padrões testados;
+- 16×96, no padrão disjunto, favoreceu o kernel geral (geral/direto 0,828), embora os padrões com sobreposição favorecessem o direto.
+
+Portanto, a regra escalar `product<=1536` foi rejeitada: ela encaminharia 16×96 para o direto mesmo quando o geral venceu. Isso confirma a interação entre produto e aspecto dos slices.
+
+Nova heurística experimental shape-aware implementada:
+- direto se (n_A n_B\leq1024);
+- também direto se (n_A n_B\leq2048) e (min(n_A,n_B)\geq24);
+- geral nos demais casos.
+As comparações usam divisões inteiras para evitar overflow no teste do produto. A regra é conservadora: em 2.048, 16×128 favoreceu o geral em alguns padrões, enquanto 32×64 e 64×32 favoreceram o direto; o critério de slice mínimo encaminha 16×128 ao geral e 32×64 ao direto.
+
+Testes de fronteira e forma foram ampliados:
+- 32×32=1.024: direto;
+- 24×64=1.536: direto;
+- 16×96=1.536: geral;
+- 32×64=2.048: direto;
+- 16×128=2.048: geral;
+- 33×64=2.112: geral.
+O benchmark agora inclui 33×64 nos quatro padrões de sobreposição. Commits `960d1eb3c43b684c4afe420620e1c58a4eab37bc`, `e5c485f4cd230ce6e6cdaf644c28edbf671e9793`, `bab13df12a9975f3c72f9b24350a919b75bfe348`. A nova CI está pendente; não promover esta heurística para main antes da aprovação e de uma revisão dos resultados.

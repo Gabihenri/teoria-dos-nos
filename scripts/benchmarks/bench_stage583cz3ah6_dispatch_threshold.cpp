@@ -16,7 +16,7 @@ static bool colcmp(uint64_t a,uint64_t b){auto x=ah3::from_ag_packed(a),y=ah3::f
 struct Case{size_t ab,ae,bb,be;size_t na,nb;string pattern;};
 int main(){
  mt19937_64 rng(0x583c3a6d15ULL);
- const vector<pair<size_t,size_t>> shapes={{16,16},{32,32},{33,32},{48,32},{24,64},{16,96},{64,32},{16,128},{32,64},{64,64},{128,128}};
+ const vector<pair<size_t,size_t>> shapes={{16,16},{32,32},{33,32},{48,32},{49,32},{24,64},{16,96},{64,32},{16,128},{32,64},{64,64},{128,128}};
  const vector<string> patterns={"disjoint","shared_rows","shared_cols","shared_coordinates"};
  vector<uint64_t> rows,cols;vector<Case> cases;
  for(const auto& pattern:patterns) for(auto [na,nb]:shapes){

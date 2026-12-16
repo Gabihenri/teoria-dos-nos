@@ -1,0 +1,42 @@
+name: Verify Stage 583-CZ.3-AH.7.8 KL contributions by D8 and holonomy
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/analyze_stage583cz3ah7_8_kl_d8_contributions.py"
+      - "scripts/tests/test_stage583cz3ah7_8_kl_d8_contributions.py"
+      - ".github/workflows/verify-stage583cz3ah7-8.yml"
+  workflow_dispatch:
+permissions:
+  actions: read
+  contents: read
+jobs:
+  analyze-ah7-8:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run synthetic controls
+        run: python -m unittest discover -s scripts/tests -p "test_stage583cz3ah7_8_kl_d8_contributions.py" -v
+      - name: Download validated AH.7.1 census
+        uses: actions/download-artifact@v4
+        with:
+          name: borromean-stage583cz3ah7-1-component-joint-census
+          run-id: 49803451685
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          repository: Gabihenri/teoria-dos-nos
+          path: inputs
+      - name: Compute KL contributions
+        run: |
+          mkdir -p artifacts
+          python scripts/analyze_stage583cz3ah7_8_kl_d8_contributions.py inputs/borromean_stage583cz3ah7_1_component_joint_census.json --output artifacts/borromean_stage583cz3ah7_8_kl_d8_contributions.json
+          python -m json.tool artifacts/borromean_stage583cz3ah7_8_kl_d8_contributions.json > /dev/null
+          sha256sum artifacts/borromean_stage583cz3ah7_8_kl_d8_contributions.json > artifacts/borromean_stage583cz3ah7_8_kl_d8_contributions.sha256
+      - name: Upload reproducible AH.7.8 analysis
+        uses: actions/upload-artifact@v4
+        with:
+          name: borromean-stage583cz3ah7-8-kl-d8-contributions
+          path: artifacts/borromean_stage583cz3ah7_8_kl_d8_contributions.*
+          if-no-files-found: error

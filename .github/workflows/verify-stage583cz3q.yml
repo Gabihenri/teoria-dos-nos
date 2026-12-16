@@ -30,3 +30,5 @@ jobs:
           if-no-files-found: error
 
 # trigger algebraic holonomy verifier
+
+# rerun after cycle edge ordering correction

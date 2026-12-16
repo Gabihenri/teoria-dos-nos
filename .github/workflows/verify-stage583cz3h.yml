@@ -40,3 +40,5 @@ jobs:
           name: borromean-stage583cz3h-distinct-endpoint-pair-joins
           path: artifacts/borromean_stage583cz3h_distinct_endpoint_pair_joins.json
           if-no-files-found: error
+
+# explicit trigger for the full distinct endpoint-pair join census

@@ -1,33 +1,69 @@
 # Etapa 583-CZ.3-AH.7.40 — decomposição fatorial da vizinhança de troca
 
 **Data:** 16/12/2026  
-**Estado:** PROTOCOLO REGISTRADO — execução pendente; não homologada.
+**Estado:** HOMOLOGADA — grade completa 6×15 em cada holonomia, duas respostas decompostas em 80 dígitos, identidades de soma de quadrados reconciliadas, quatro testes sintéticos aprovados e artefato conferido.
 
-## Motivação
+## Pergunta e método
 
-A AH.7.37 fornece uma matriz balanceada de 6 classes retiradas × 15 classes inseridas. A AH.7.38/AH.7.39 mostraram diferenças de perfil e de escala entre as classes, mas as médias marginais não dizem se a influência de uma classe inserida depende de qual classe do sextuplo central foi removida.
+A AH.7.37 fornece uma matriz balanceada de seis classes retiradas × quinze classes inseridas. Esta etapa testa se a influência de uma classe inserida depende de qual classe do sextuplo central foi removida.
 
-## Objetivos
-
-1. Reorganizar os 90 vizinhos como matriz completa 6×15, separadamente para cada holonomia.
-2. Decompor os valores assinados I6 e os módulos |I6| em média geral, efeito marginal da classe retirada, efeito marginal da classe inserida e resíduo de interação entre o par de troca.
-3. Calcular somas de quadrados e frações descritivas da variação atribuídas aos efeitos de retirada, inserção e interação, verificando a identidade de reconstrução.
-4. Identificar as trocas com maior interação positiva e negativa, especialmente P25/P17 inseridas contra P04/P05/P11/P18/P20/P24 retiradas.
-5. Comparar a decomposição entre {1,4} e {2,3}, mantendo a distinção entre interação na matriz assinada e interação na matriz de módulos.
-6. Verificar se o efeito médio de P25 é estável ao longo das seis remoções ou se decorre principalmente de combinações específicas.
-
-## Método e controles
-
-A matriz é um desenho fatorial balanceado completo, com seis linhas (classe retirada) e quinze colunas (classe inserida). Para cada resposta y, será usada a decomposição:
+Para cada holonomia e para as duas respostas (I6 assinado e |I6|), a matriz foi decomposta em:
 \[
 y_{ra}=\bar y+(\bar y_{r\cdot}-\bar y)+(\bar y_{\cdot a}-\bar y)+\varepsilon_{ra}.
 \]
-A soma de quadrados total será reconciliada com as parcelas de linha, coluna e interação. A aritmética será acumulada em precisão arbitrária de 80 dígitos. Valores residuais na escala de 10^-70 serão tratados como numericamente nulos.
+As parcelas são, respectivamente, média geral, efeito marginal da classe retirada, efeito marginal da classe inserida e interação residual do par de troca. As somas de quadrados foram acumuladas em precisão arbitrária de 80 dígitos e a identidade total = retirada + inserção + interação foi verificada.
 
-## Critério de conclusão
+## Resultado central: efeito de inserção domina, mas há interação de par substancial
 
-A etapa só poderá ser homologada após validação da grade 6×15 sem células ausentes/duplicadas, testes sintéticos de decomposição balanceada, reconciliação das somas de quadrados, CI aprovada e artefato baixado/conferido por SHA-256.
+Para a resposta |I6|, as frações da soma de quadrados são:
 
-## Limites interpretativos
+| Componente | {1,4} | {2,3} |
+|---|---:|---:|
+| Classe retirada | 3,09% | 3,19% |
+| Classe inserida | 76,42% | 76,08% |
+| Interação retirada × inserida | **20,49%** | **20,73%** |
 
-A decomposição é descritiva de um desenho fatorial finito e não constitui ANOVA inferencial, p-valores, causalidade, invariância por isotopia ou universalidade. A interação residual quantifica não aditividade nessa matriz de substituições específica.
+Para I6 assinado, o efeito de inserção explica 79,10% em {1,4} e 78,90% em {2,3}; a interação retirada × inserida explica 20,59% e 20,77%; o efeito marginal da retirada fica em 0,32% nas duas. Assim, a hierarquia geral depende principalmente da classe inserida, mas cerca de um quinto da variação entre trocas é específica do par.
+
+Isso confirma que médias por classe inserida, embora úteis, escondem uma interação relevante com a classe retirada. A decomposição é descritiva de uma grade completa, não uma ANOVA inferencial.
+
+## Padrão específico de P25
+
+P25 tem o maior efeito marginal de inserção nas duas holonomias. Contudo, seu efeito absoluto varia bastante conforme a classe retirada:
+
+| Classe retirada | {1,4}: |I6| | {2,3}: |I6| |
+|---|---:|---:|
+| P04 | 0,027914789 | 0,028567719 |
+| P05 | 0,008413308 | 0,008511805 |
+| P11 | 0,008225599 | 0,008267838 |
+| P18 | 0,008605371 | 0,008764061 |
+| P20 | 0,027814755 | 0,028364172 |
+| P24 | 0,027698957 | 0,028143211 |
+
+O máximo é aproximadamente 3,39 vezes o mínimo em {1,4} e 3,46 vezes em {2,3}. As maiores interações positivas de |I6| são P04→P25, P20→P25 e P24→P25. As maiores interações negativas são P11→P25, P05→P25 e P18→P25.
+
+O padrão é estável entre holonomias: inserir P25 é especialmente influente quando a remoção recai em P04, P20 ou P24; seu efeito cai quando a remoção recai em P05, P11 ou P18. Portanto, a influência de P25 não é um efeito aditivo constante.
+
+## Padrão de P17 e efeitos de retirada
+
+P17 também tem efeito marginal positivo, mas menor que P25. Seu |I6| varia por fator aproximado de 2,46 em {1,4} e 2,45 em {2,3}. Na resposta absoluta, as interações mais fortes de P17 seguem o mesmo agrupamento geral: combinações com retirada de P04/P20 são positivas e combinações com P05/P11 tendem a ser negativas. Na resposta assinada, alguns sinais se invertem, reforçando a necessidade de manter I6 e |I6| separados.
+
+Os efeitos marginais de retirada em |I6| são positivos para P04, P20 e P24 e negativos para P05, P11 e P18 nas duas holonomias. A contribuição marginal da retirada é pequena em termos de soma de quadrados, mas o sinal da interação por par mostra que ela modula fortemente a influência de P25/P17.
+
+## Conclusão científica
+
+**Conclusão AH.7.40:** a paisagem local de |I6| é dominada pelo efeito marginal da classe inserida (cerca de 76%), mas contém uma componente de interação retirada × inserida de aproximadamente 20,5% em ambas as holonomias. A influência de P25 depende claramente de qual classe do sextuplo central é removida: é alta com P04/P20/P24 e menor com P05/P11/P18. P17 apresenta modulação semelhante, embora de menor amplitude.
+
+A regularidade entre holonomias é notável, mas permanece um resultado da matriz rotulada 6×15. Não é ANOVA inferencial, não prova causalidade, não estabelece invariância por isotopia e não autoriza generalização para outras vizinhanças ou para a sétima ordem.
+
+## Implementação, CI e integridade
+
+- Script: `scripts/analyze_stage583cz3ah7_40_two_way_swap_decomposition.py`.
+- Testes: `scripts/tests/test_stage583cz3ah7_40_two_way_swap_decomposition.py` — quatro controles sintéticos aprovados.
+- Workflow: `.github/workflows/verify-stage583cz3ah7-40.yml`.
+- CI: [49931942632 — sucesso](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49931942632).
+- Commit da execução final: `fd98a45683aadb8a24921b30ef20ab5dbbfafd94`.
+- Artefato: 17061755003, `borromean-stage583cz3ah7-40-two-way-swap-decomposition`.
+- SHA-256 ZIP: `f99b99296cbfdd965f43b2cf0830ce54827ff980ef49ba7ad1497137b02f8eb5`.
+- SHA-256 JSON: `24393f3794d5a2d981004b296bbb2b62f7c7ed6b4fc5ecdc42df01daa046d726`.
+- O SHA-256 do JSON confere com o arquivo `.sha256` interno do artefato baixado; o arquivo foi reaberto e conferido.

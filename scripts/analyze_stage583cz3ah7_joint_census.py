@@ -85,6 +85,7 @@ def analyze_component_matrices(
     component_mi = []
     loo_mi = []
     positive_components = 0
+    ranked_components = []
     for matrix in component_matrices:
         if len(matrix) != 30 or any(len(row) != 2 for row in matrix):
             raise ValueError("each component matrix must be exactly 30x2")
@@ -97,14 +98,17 @@ def analyze_component_matrices(
         if total:
             positive_components += 1
             component_mi.append(analyze_matrix(matrix)["mutual_information_bits"])
-        remaining = [
-            [global_matrix[w][h] - matrix[w][h] for h in range(2)]
-            for w in range(30)
-        ]
-        if any(x < 0 for row in remaining for x in row):
-            raise ValueError("component cell exceeds global cell")
-        if sum(map(sum, remaining)) > 0:
-            loo_mi.append(analyze_matrix(remaining)["mutual_information_bits"])
+            remaining = [
+                [global_matrix[w][h] - matrix[w][h] for h in range(2)]
+                for w in range(30)
+            ]
+            if any(x < 0 for row in remaining for x in row):
+                raise ValueError("component cell exceeds global cell")
+            if sum(map(sum, remaining)) > 0:
+                loo_mi.append(analyze_matrix(remaining)["mutual_information_bits"])
+        else:
+            remaining = global_matrix
+        ranked_components.append((total, matrix))
     if aggregate != global_matrix:
         raise ValueError("component matrices do not sum exactly to global matrix")
 
@@ -113,19 +117,47 @@ def analyze_component_matrices(
             return None
         ordered = sorted(values)
         n = len(ordered)
+        def quantile(p: float) -> float:
+            if n == 1:
+                return ordered[0]
+            position = (n - 1) * p
+            lo, hi = math.floor(position), math.ceil(position)
+            return ordered[lo] + (ordered[hi] - ordered[lo]) * (position - lo)
         return {
             "count": n,
             "min_bits": ordered[0],
-            "median_bits": (ordered[(n - 1) // 2] + ordered[n // 2]) / 2,
+            "q10_bits": quantile(0.10),
+            "q25_bits": quantile(0.25),
+            "median_bits": quantile(0.50),
+            "q75_bits": quantile(0.75),
+            "q90_bits": quantile(0.90),
             "mean_bits": sum(ordered) / n,
             "max_bits": ordered[-1],
         }
 
+    ranked_components.sort(key=lambda item: item[0], reverse=True)
+    leave_top_k = {}
+    for k in (1, 4, 10):
+        removed = ranked_components[:k]
+        remaining = [
+            [
+                global_matrix[w][h] - sum(matrix[w][h] for _, matrix in removed)
+                for h in range(2)
+            ]
+            for w in range(30)
+        ]
+        if any(x < 0 for row in remaining for x in row):
+            raise ValueError(f"top-{k} component removal exceeds global cell")
+        leave_top_k[str(k)] = (
+            analyze_matrix(remaining)["mutual_information_bits"]
+            if sum(map(sum, remaining)) > 0 else None
+        )
     return {
         "component_count": len(component_matrices),
         "components_with_positive_C8": positive_components,
         "component_mutual_information_bits": summary(component_mi),
         "leave_one_component_out_global_mutual_information_bits": summary(loo_mi),
+        "leave_top_k_components_out_global_mutual_information_bits": leave_top_k,
         "dependence_note": (
             "Component-level descriptive heterogeneity; components are not assumed IID."
         ),
@@ -163,6 +195,51 @@ def validate_artifact(data: dict) -> list[list[int]]:
     return cycles
 
 
+def parse_component_sparse_matrices(
+    data: dict, global_cycles: list[list[int]]
+) -> tuple[list[list[list[int]]], list[dict]]:
+    raw_components = data.get("joint_by_component_decompositions")
+    if not isinstance(raw_components, list):
+        raise ValueError("missing joint_by_component_decompositions")
+    global_raw = [[4 * global_cycles[w][h] for h in range(2)] for w in range(30)]
+    matrices = []
+    metadata = []
+    roots = set()
+    aggregate = [[0, 0] for _ in range(30)]
+    for item in raw_components:
+        root = item.get("component_root")
+        if type(root) is not int or root < 0 or root in roots:
+            raise ValueError("invalid or duplicate component_root")
+        roots.add(root)
+        matrix = [[0, 0] for _ in range(30)]
+        seen = set()
+        for cell in item.get("cells", []):
+            if not isinstance(cell, list) or len(cell) != 2:
+                raise ValueError("sparse cell must be [flat_index, decimal_count]")
+            index, raw_count = cell
+            if type(index) is not int or not 0 <= index < 60 or index in seen:
+                raise ValueError("invalid or duplicate sparse cell index")
+            seen.add(index)
+            count = int(raw_count)
+            if count <= 0:
+                raise ValueError("sparse cells must store positive counts only")
+            matrix[index // 2][index % 2] = count
+        raw_total = sum(map(sum, matrix))
+        if raw_total % 4:
+            raise ValueError(f"component {root} raw total is not divisible by four")
+        c8_total = item.get("C8_total")
+        if type(c8_total) is not int or raw_total // 4 != c8_total:
+            raise ValueError(f"component {root} C8 total does not reconcile")
+        for w in range(30):
+            for h in range(2):
+                aggregate[w][h] += matrix[w][h]
+        matrices.append(matrix)
+        metadata.append({"component_root": root, "C8_total": c8_total})
+    if aggregate != global_raw:
+        raise ValueError("sparse component matrices do not sum exactly to global raw matrix")
+    return matrices, metadata
+
+
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("input", type=Path)
@@ -184,14 +261,16 @@ def main() -> None:
         if key in data
     }
     report["occupied_word_classes"] = sum(total > 0 for total in report["row_totals"])
-    if "joint_by_component_cycles" in data:
-        component_matrices = [
-            parse_int_matrix(item["matrix"])
-            for item in data["joint_by_component_cycles"]
-        ]
+    if "joint_by_component_decompositions" in data:
+        component_matrices, component_metadata = parse_component_sparse_matrices(data, matrix)
+        global_raw = [[4 * matrix[w][h] for h in range(2)] for w in range(30)]
         report["component_analysis"] = analyze_component_matrices(
-            component_matrices, matrix
+            component_matrices, global_raw
         )
+        report["component_analysis"]["status"] = "validated"
+        report["component_analysis"]["component_metadata_count"] = len(component_metadata)
+        report["component_analysis"]["component_total_checks"] = "all component raw totals / 4 equal recorded C8_total"
+        report["component_analysis"]["matrix_reconciliation"] = "all 60 cells sum exactly to global raw decomposition matrix"
     else:
         report["component_analysis"] = {
             "status": "not_available",

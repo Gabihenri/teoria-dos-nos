@@ -73,8 +73,8 @@ def profile_decomposition(x,y):
           "shared_support_conditional":None,"tv_decomposition":None})
         return result
     p=[v/sx for v in x]; q=[v/sy for v in y]
-    pI=sum(p[i] for i in I); qI=sum(q[i] for i in I)
-    pE=1-pI; qE=1-qI
+    pI=min(1.0,max(0.0,sum(p[i] for i in I))); qI=min(1.0,max(0.0,sum(q[i] for i in I)))
+    pE=max(0.0,1-pI); qE=max(0.0,1-qI)
     global_m=normalized_metrics(p,q)
     # Shared-support conditional profiles compare only relative weights among shared components.
     cond=None

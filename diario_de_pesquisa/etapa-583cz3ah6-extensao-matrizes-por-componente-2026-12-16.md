@@ -37,3 +37,8 @@ O código foi inspecionado: a matriz `joint_component` é inicializada por compo
 ## Reforço de reconciliação interna
 
 Foi acrescentada uma verificação C++ antes da serialização: a soma de cada uma das 60 células sobre todos os componentes com C8 deve coincidir exatamente com a respectiva célula da matriz global normalizada. Divergência encerra com código 39. A mudança está no commit `d89c7ca2ae56358103bca3a963faac9abac6be76`; workflows associados `49790097614` e `49790097564` foram enfileirados para validar a nova revisão. A execução anterior `49789936134` permanece na revisão anterior e não substitui a validação desta checagem adicional.
+## Estado atualizado das validações da revisão com reconciliação
+
+Na revisão `d89c7ca2ae56358103bca3a963faac9abac6be76`, o workflow `49790097564` concluiu com sucesso: compilação C++20 do censo global com serialização por componente e controles sintéticos. O workflow integral `49790097614` continua em andamento; na última consulta havia concluído restauração/verificação da entrada CC e estava reconstruindo a proveniência. Portanto, a nova checagem de reconciliação já passou pela compilação, mas ainda não pela execução integral.
+
+O workflow integral anterior `49789936134` também continua em andamento, na etapa de enumeração completa, porém usa revisão anterior sem a reconciliação interna código 39. Nenhum dos dois workflows integrais apresentou artefato na última consulta. A extensão continua experimental e não homologada.

@@ -458,3 +458,7 @@ O kernel geral consumiu aproximadamente 14,88 vezes o tempo do direto. O cache c
 A decisão encaminhou somente um join ao geral; logo, a regra shape-aware não força todos os slices para o caminho direto. As 2.390 comparações passaram pela verificação de igualdade entre kernel direto, geral e dispatcher. A amostra continua determinística, com componentes selecionados sistematicamente e slices espaçados; não representa amostragem probabilística dos 747.421.394 joins candidatos e não autoriza extrapolação da fração 2.389/2.390 para a população.
 
 Conclusão metodológica: o resultado amplia a evidência empírica favorável ao despacho shape-aware em slices reais e reforça a decisão de não usar cache como caminho principal. A implementação permanece na branch experimental; nenhum censo integral AH.6 foi executado e nenhuma conclusão topológica decorre do benchmark.
+
+### Instrumentação da exceção do dispatcher
+
+A rodada ampliada mostrou um único join roteado ao kernel geral. Para que a decisão possa ser auditada sem inferência, acrescentei ao JSON do profiler os tamanhos exatos dos dois slices e seu produto para cada caso encaminhado ao geral (`general_dispatch_slice_a`, `general_dispatch_slice_b`, `general_dispatch_product`). A instrumentação não altera o predicado nem o kernel; apenas expõe a forma responsável pela exceção. Commit `188abd42b5bfd332d2d167d50be8c4b2949ddba5`. A nova execução CI será necessária para produzir o campo.

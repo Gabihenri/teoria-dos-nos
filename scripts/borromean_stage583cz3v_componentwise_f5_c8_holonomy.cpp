@@ -109,3 +109,5 @@ int main(int argc,char**argv){
 }
 
 // Independent reproducibility pass: same audited source, deterministic census.
+
+// Componentwise Stage 583-CZ.3-V reproducibility run.

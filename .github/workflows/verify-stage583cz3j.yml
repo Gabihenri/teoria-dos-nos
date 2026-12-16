@@ -1,0 +1,23 @@
+name: Verify Stage 583-CZ.3-J walk correction identity
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'tests/test_stage583cz3j_walk_correction_identity.py'
+      - '.github/workflows/verify-stage583cz3j.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  exhaustive-walk-correction:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Exhaustive identity verification
+        run: python tests/test_stage583cz3j_walk_correction_identity.py
+
+# explicit CI trigger for the exact walk-to-simple-path correction

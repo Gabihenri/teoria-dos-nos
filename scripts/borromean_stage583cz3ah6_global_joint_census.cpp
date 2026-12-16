@@ -76,7 +76,7 @@ int main(int argc,char**argv){
  u64 sum_paths=0,sum_pairs=0,sum_joins=0,sum_decomp=0,comp_n=0,oracle_n=0,ah_real_checks=0,ah_direct_checks=0,ah_kernel_ns=0;
  u64 profile_components=0,profile_joins=0,profile_cache_hits=0,profile_cache_misses=0,profile_cache_evictions=0,profile_fallbacks=0,profile_min_columns=UINT64_MAX,profile_max_columns=0;__uint128_t profile_sum_columns=0;
  u64 profile_reference_ns=0,profile_cached_ns=0,profile_min_a=UINT64_MAX,profile_max_a=0,profile_min_b=UINT64_MAX,profile_max_b=0;
- __uint128_t profile_sum_a=0,profile_sum_b=0;u64 profile_cache_peak=0;
+ __uint128_t profile_sum_a=0,profile_sum_b=0,profile_sum_product=0;u64 profile_cache_peak=0,profile_products_le_256=0,profile_products_gt_256=0,profile_max_product=0;
  u64 class14=0,class23=0,base_sum=0,row_sum=0,col_sum=0,both_sum=0,max_paths=0,max_pairs=0,max_joins=0;map<uint8_t,__uint128_t> word_decompositions; __uint128_t joint_global[30][2]{};
  struct ComponentJoint{uint32_t root;__uint128_t cells[30][2];};vector<ComponentJoint> component_joint;component_joint.reserve(35294);
  vector<Top>top_join;vector<HolTop>top_hol;auto t0=chrono::steady_clock::now();
@@ -133,6 +133,7 @@ int main(int argc,char**argv){
       profile_min_a=min(profile_min_a,na);profile_max_a=max(profile_max_a,na);
       profile_min_b=min(profile_min_b,nb);profile_max_b=max(profile_max_b,nb);
       profile_sum_a+=na;profile_sum_b+=nb;
+      const u64 product=na*nb;profile_sum_product+=product;profile_max_product=max(profile_max_product,product);if(product<=256)++profile_products_le_256;else ++profile_products_gt_256;
       ++profile_component_joins;++profile_joins;profile_pi_sampled=true;
       continue;
     }
@@ -202,6 +203,8 @@ int main(int argc,char**argv){
        <<",\"slice_a_mean\":"<<(profile_joins?double(profile_sum_a)/profile_joins:0)
        <<",\"slice_b_min\":"<<(profile_joins?profile_min_b:0)<<",\"slice_b_max\":"<<profile_max_b
        <<",\"slice_b_mean\":"<<(profile_joins?double(profile_sum_b)/profile_joins:0)
+       <<",\"slice_product_le_256\":"<<profile_products_le_256<<",\"slice_product_gt_256\":"<<profile_products_gt_256
+       <<",\"slice_product_max\":"<<profile_max_product<<",\"slice_product_mean\":"<<(profile_joins?double(profile_sum_product)/profile_joins:0)
        <<",\"reference_to_cached_ratio\":"<<(profile_cached_ns?double(profile_reference_ns)/profile_cached_ns:0)<<"}\n";
    return 0;
  }

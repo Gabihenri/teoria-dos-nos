@@ -36,3 +36,5 @@ jobs:
 # rerun after inverse-class canonicalization fix
 
 # rerun after JSON newline fix
+
+# rerun bounded rectangular validation workload

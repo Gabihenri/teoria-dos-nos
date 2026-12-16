@@ -1,0 +1,39 @@
+{
+  "stage": "583-CZ.3-M-component-local-packed-endpoint-signatures",
+  "status": "passed",
+  "date": "2026-12-16",
+  "repository": "Gabihenri/teoria-dos-nos",
+  "branch": "main",
+  "ci": {
+    "run_id": 49737776837,
+    "job_id": 153218922192,
+    "conclusion": "success",
+    "head_sha": "10768ae5fce668239b212af57a1baaa016955b82"
+  },
+  "input": {
+    "run_id": 49709895701,
+    "artifact_id": 16957779751,
+    "gzip_sha256": "ee23e3e54046911524a7f18a9c228cbf11f96c408e3dd92d1d7cf178245f4215"
+  },
+  "artifact": {
+    "id": 16969928661,
+    "name": "borromean-stage583cz3m-packed-endpoint-signatures",
+    "zip_sha256": "cddcba18975c8e2d573117e3f744172cb5677ad2f987900558041823443d1dbb"
+  },
+  "rows": 1629156,
+  "columns": 791676,
+  "edges": 2984225,
+  "components_with_paths": 35294,
+  "simple_length3_paths": 188735227,
+  "distinct_endpoint_pairs": 41436748,
+  "maximum_paths_per_endpoint_pair": 355,
+  "maximum_component_paths": 26626772,
+  "maximum_component_endpoint_pairs": 6689209,
+  "maximum_component_csr_payload_bytes": 333754914,
+  "maximum_component_csr_payload_GiB": 0.310833486,
+  "sum_of_component_csr_payload_bytes": 2262519952,
+  "peak_rss_KiB": 561844,
+  "packed_internal_pair_checksum_fnv1a": "11ddd2e80568c6b8",
+  "method": "Two-pass exact CSR materialization one connected component at a time; each length-three path stores its two internal vertices in one uint64.",
+  "scope": "Full-input signature materialization and memory profile only; no endpoint-pair joins, disjoint path-pair total, or C8 count."
+}

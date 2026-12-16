@@ -64,7 +64,7 @@ int main(int argc,char**argv){
  vector<vector<uint32_t>>comp_cols(N);for(uint32_t c=0;c<C;++c)if(!cn[c].empty())comp_cols[d.f(R+c)].push_back(c);
  vector<uint16_t>cnt(R,0);vector<uint32_t>touched;touched.reserve(200000);vector<int32_t>pair_index(R,-1),local(C,-1);
  u64 sum_paths=0,sum_pairs=0,sum_joins=0,sum_decomp=0,comp_n=0,oracle_n=0;
- u64 class14=0,class23=0,base_sum=0,row_sum=0,col_sum=0,both_sum=0,max_paths=0,max_pairs=0,max_joins=0;
+ u64 class14=0,class23=0,base_sum=0,row_sum=0,col_sum=0,both_sum=0,max_paths=0,max_pairs=0,max_joins=0;map<uint8_t,__uint128_t> word_decompositions;
  vector<Top>top_join;vector<HolTop>top_hol;auto t0=chrono::steady_clock::now();
  for(uint32_t root=0;root<N;++root){const auto&cols=comp_cols[root];if(cols.empty())continue;u64 cp=0,cq=0;
   for(uint32_t c0:cols){touched.clear();for(auto [rm,a]:cn[c0])for(auto [cm,b]:rn[rm])if(cm!=c0)for(auto [r0,z]:cn[cm])if(r0!=rm){if(!cnt[r0])touched.push_back(r0);if(cnt[r0]==UINT16_MAX)return 8;++cnt[r0];}for(uint32_t r0:touched){cp+=cnt[r0];++cq;cnt[r0]=0;}}
@@ -79,7 +79,7 @@ int main(int argc,char**argv){
   vector<u64>rs=packed,cs=packed;auto rowcmp=[](u64 a,u64 b){return rr(a)!=rr(b)?rr(a)<rr(b):cc(a)<cc(b);};auto colcmp=[](u64 a,u64 b){return cc(a)!=cc(b)?cc(a)<cc(b):rr(a)<rr(b);};
   for(size_t i=0;i<cq;++i){sort(rs.begin()+po[i],rs.begin()+po[i+1],rowcmp);sort(cs.begin()+po[i],cs.begin()+po[i+1],colcmp);}
   for(uint32_t i=0;i<cols.size();++i)local[cols[i]]=i;
-  u64 joins=0,decomp=0,cb=0,cr=0,ccol=0,cboth=0,cl14=0,cl23=0;map<uint8_t,__uint128_t> word_decompositions;
+  u64 joins=0,decomp=0,cb=0,cr=0,ccol=0,cboth=0,cl14=0,cl23=0;
   for(size_t ci=0;ci<cols.size();++ci){uint32_t c1=cols[ci];for(u64 pi=co[ci];pi<co[ci+1];++pi){uint32_t r1=er[pi];for(auto [c2,e12v]:rn[r1]){if(c2<=c1||local[c2]<0)continue;uint8_t edge12=e12v>>1,edge12p=e12v&1;uint32_t cj=local[c2];for(auto [r2,e21v]:cn[c1]){if(r2==r1)continue;uint8_t edge21=e21v>>1,edge21p=e21v&1;auto it=lower_bound(er.begin()+co[cj],er.begin()+co[cj+1],r2);if(it==er.begin()+co[cj+1]||*it!=r2)continue;u64 qi=it-er.begin();++joins;
     u64 ha[5]={},hb[5]={},hr[5]={},hc[5]={},he[5]={};u64 pa[8]={},pb[8]={},prh[8]={},pch[8]={},peh[8]={};
     for(int k=1;k<=4;++k){ha[k]=ph[pi][k];hb[k]=ph[qi][k];}for(int k=0;k<8;++k){pa[k]=pph[pi][k];pb[k]=pph[qi][k];}

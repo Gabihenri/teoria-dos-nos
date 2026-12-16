@@ -163,15 +163,14 @@ def main():
                         matched_rep = rep_id
                         matched_mapping = matcher.mapping
                         break
-                if matched_rep is None:
-                    representatives.append((comp, graph))
-                    cohort_noniso += len(representatives) - 1
-                    total_nonisomorphic += len(representatives) - 1
+                    cohort_noniso += 1
+                    total_nonisomorphic += 1
                     comparisons.write(json.dumps({
                         "cohort": cohort_index, "component": comp,
-                        "representative": None, "isomorphic": None,
-                        "note": "Introduced as a new representative; no pairwise negative certificate is claimed."
-                    }, separators=(",", ":")) + "\n")
+                        "representative": rep_id, "isomorphic": False
+                    }, separators=(",", ":")) + "\\n")
+                if matched_rep is None:
+                    representatives.append((comp, graph))
                 else:
                     cohort_iso += 1
                     total_isomorphic += 1
@@ -182,12 +181,12 @@ def main():
                         "cohort": cohort_index, "representative_component": matched_rep,
                         "component": comp, "mapping_sha256": mapping_hash,
                         "mapping": pairs
-                    }, separators=(",", ":")) + "\n")
+                    }, separators=(",", ":")) + "\\n")
                     comparisons.write(json.dumps({
                         "cohort": cohort_index, "component": comp,
                         "representative": matched_rep, "isomorphic": True,
                         "mapping_sha256": mapping_hash, "mapping_size": len(pairs)
-                    }, separators=(",", ":")) + "\n")
+                    }, separators=(",", ":")) + "\\n")
             total_components += len(selected)
             total_exact_classes += len(representatives)
             cohort_summaries.append({
@@ -220,6 +219,8 @@ def main():
         "components_processed": total_components,
         "exact_isomorphism_classes_found": total_exact_classes,
         "components_matching_representatives": total_isomorphic,
+        "pairwise_isomorphic_comparisons": total_isomorphic,
+        "pairwise_nonisomorphic_comparisons": total_nonisomorphic,
         "pairwise_comparisons": total_comparisons,
         "cohorts": cohort_summaries,
         "witness_file": witnesses_path.name,

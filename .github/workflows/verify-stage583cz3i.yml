@@ -1,0 +1,42 @@
+name: Verify Stage 583-CZ.3-I component join workload
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/borromean_stage583cz3i_component_join_workload.cpp'
+      - '.github/workflows/verify-stage583cz3i.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  component-join-workload:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download audited 583-CC source
+        uses: actions/download-artifact@v4
+        with:
+          name: borromean-stage583cc-sparse-equations-f5
+          run-id: 49709895701
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: inputs
+      - name: Verify source hash
+        run: |
+          echo "ee23e3e54046911524a7f18a9c228cbf11f96c408e3dd92d1d7cf178245f4215  inputs/borromean_stage583cc_sparse_equations_f5.jsonl.gz" | sha256sum -c -
+      - name: Compile and profile component join workload
+        run: |
+          gzip -dc inputs/borromean_stage583cc_sparse_equations_f5.jsonl.gz > inputs/equations.jsonl
+          g++ -O3 -std=c++20 -Wall -Wextra -pedantic scripts/borromean_stage583cz3i_component_join_workload.cpp -o /tmp/component-join-workload
+          mkdir -p artifacts
+          /tmp/component-join-workload inputs/equations.jsonl | tee artifacts/borromean_stage583cz3i_component_join_workload.json
+          python -m json.tool artifacts/borromean_stage583cz3i_component_join_workload.json > /dev/null
+      - name: Upload result
+        uses: actions/upload-artifact@v4
+        with:
+          name: borromean-stage583cz3i-component-join-workload
+          path: artifacts/borromean_stage583cz3i_component_join_workload.json
+          if-no-files-found: error

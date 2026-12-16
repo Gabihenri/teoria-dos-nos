@@ -144,3 +144,7 @@ O grupo de MI local positiva reproduz as mesmas raízes recorrentes principais d
 5. Não há base para declarar mecanismo causal ou topológico. A regularidade encontrada orienta uma etapa futura: testar se os componentes recorrentes pertencem às famílias de perfis exatos de 583-CQ/583-CX e se a recorrência é explicada por coortes estruturais repetidas.
 
 A conclusão é descritiva e finita. Não há p-valores, inferência IID, causalidade, independência ou invariância topológica demonstradas.
+
+## Retificação interpretativa — AH.7.17
+
+As correlações desta etapa usam contagens de aparição por raiz em listas top-10. AH.7.17 provou que os membros de uma classe exata têm matrizes C8 idênticas e que o top-10 seleciona apenas prefixos por raiz crescente dentro de empates. Portanto, as correlações e contrastes selecionado/não selecionado são sensíveis ao desempate e não constituem evidência de associação estrutural substantiva. Devem ser tratados como auditoria do comportamento do ranking truncado, não como propriedade dos componentes. A análise corrigida deve usar escores por classe exata.

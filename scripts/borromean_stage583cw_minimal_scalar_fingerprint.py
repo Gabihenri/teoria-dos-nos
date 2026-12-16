@@ -6,7 +6,7 @@ from pathlib import Path
 
 def main():
     p=argparse.ArgumentParser()
-    p.add_argument("--artifact-zip",type=Path,required=True)
+    p.add_argument("--artifact-json",type=Path,required=True)\n    p.add_argument("--source-artifact-zip-sha256",required=True)
     p.add_argument("--output-dir",type=Path,required=True)
     a=p.parse_args()
     zip_bytes=a.artifact_zip.read_bytes()
@@ -46,7 +46,7 @@ def main():
       "stage":"583-CW-minimal-scalar-fingerprint-26-exact-classes",
       "status":"passed",
       "source_stage":"583-CV",
-      "source_artifact_zip_sha256":zip_sha,
+      "source_artifact_zip_sha256":zip_sha,\n      "source_artifact_json_sha256":json_sha,
       "source_input_sha256":cv["source_input_sha256"],
       "equations_compressed_sha256":cv["equations_compressed_sha256"],
       "field":"F5",

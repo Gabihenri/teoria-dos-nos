@@ -125,7 +125,7 @@ int main(int argc,char**argv){
  if(dominant14+dominant23+tied!=ncomp || joint.empty() || difference_hist.empty())return 19;
  if(top_hol.size()>10)top_hol.resize(10);
  struct rusage ru{};getrusage(RUSAGE_SELF,&ru);auto ms=chrono::duration_cast<chrono::milliseconds>(chrono::steady_clock::now()-t0).count();
- cout<<"{\"stage\":\"583-CZ.3-Z-joint-classwise-C8-distribution\",\"status\":\"passed\",\"components_with_paths\":"<<comp_n
+ cout<<"{\"stage\":\"583-CZ.3-AA-component-provenance-joint-C8\",\"status\":\"passed\",\"components_with_paths\":"<<comp_n
  <<",\"simple_length3_paths\":"<<sum_paths<<",\"distinct_endpoint_pairs\":"<<sum_pairs<<",\"candidate_endpoint_pair_joins\":"<<sum_joins
  <<",\"direct_oracle_checks\":"<<oracle_n<<",\"valid_decompositions\":"<<sum_decomp<<",\"C8_total\":"<<(sum_decomp/4)
  <<",\"C8_class_{1,4}\":"<<class14<<",\"C8_class_{2,3}\":"<<class23

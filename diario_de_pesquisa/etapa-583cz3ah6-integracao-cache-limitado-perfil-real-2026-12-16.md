@@ -255,3 +255,18 @@ Foi criado `scripts/benchmarks/bench_stage583cz3ah6_dispatch_threshold.cpp`, com
 O workflow `.github/workflows/verify-stage583cz3ah6-cached-kernel.yml` foi ampliado para compilar e executar esse benchmark além dos testes diferenciais existentes. Execução disparada no push do commit `91da0c449aa3641f1026617a7e9a971b6ed1209d`, run `49798668771`; na última consulta estava compilando os testes diferenciais. Não considerar o benchmark homologado até o run concluir com sucesso.
 
 A decisão atual permanece: manter limiar 256 e ambos os caminhos; não integrar cache; não iniciar censo global AH.6.
+
+### Primeiro benchmark pareado do limiar — CI aprovada
+
+O run `49798668771` concluiu com sucesso. Os 501 testes diferenciais passaram; compilação do profiler e os dois benchmarks também passaram. O benchmark pareado (300 repetições por formato) mediu:
+- 16×16, produto 256: direto 0,129621 ms; geral 0,723679 ms (geral 5,58× mais lento);
+- 1×257, produto 257: direto 0,126962 ms; geral 0,540799 ms (4,26×);
+- 17×16, produto 272: direto 0,136665 ms; geral 0,700585 ms (5,13×);
+- 12×26, produto 312: direto 0,181980 ms; geral 0,655935 ms (3,60×);
+- 16×32, produto 512: direto 0,277966 ms; geral 0,723211 ms (2,60×);
+- 8×64, produto 512: direto 0,266307 ms; geral 0,611960 ms (2,30×);
+- 32×32, produto 1024: direto 0,552327 ms; geral 0,936940 ms (1,70×).
+
+Nesses formatos sintéticos, o direto foi mais rápido até produto 1024, inclusive acima do limiar atual. Isso não basta para elevar o limiar: o benchmark usa coordenadas sem colisões construídas e o kernel geral foi desenhado para aproveitar grupos/overlaps; produtos maiores e padrões reais podem mudar o ponto de cruzamento. Portanto, a decisão é investigar uma faixa maior, não alterar o despacho ainda.
+
+O benchmark foi ampliado no commit `9ed8f6c5d198815e98bfaefac5d10368bf2595ab` para incluir 64×64, 128×128, 256×256 e 512×512, com número de repetições ajustado inversamente ao produto para limitar o custo. A nova CI deve medir a região de possível cruzamento sem extrapolar os resultados anteriores.

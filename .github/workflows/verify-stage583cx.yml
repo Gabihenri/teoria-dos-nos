@@ -1,0 +1,38 @@
+name: Verify Stage 583-CX
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/borromean_stage583cx_class_family_structure.py'
+      - '.github/workflows/verify-stage583cx.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: read
+
+jobs:
+  class-family-structure:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Download audited Stage 583-CW artifact
+        uses: actions/download-artifact@v4
+        with:
+          name: borromean-stage583cw-minimal-scalar-fingerprint-f5
+          run-id: 49727924538
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: inputs
+      - name: Compute exact class-family census
+        run: python scripts/borromean_stage583cx_class_family_structure.py --artifact-zip inputs/borromean-stage583cw-minimal-scalar-fingerprint-f5.zip --output-dir artifacts
+      - name: Upload class-family certificate
+        uses: actions/upload-artifact@v4
+        with:
+          name: borromean-stage583cx-class-family-structure-f5
+          path: artifacts/
+          if-no-files-found: error

@@ -139,3 +139,5 @@ def main():
     a.output.write_text(json.dumps(result,indent=2,sort_keys=True)+"\n")
     print(json.dumps(result["global_summary"],sort_keys=True))
 if __name__=="__main__":main()
+
+# AH.7.23 CI trigger: exact source-backed comparison.

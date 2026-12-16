@@ -1,7 +1,7 @@
 # Etapa 583-CS — estabilização da partição 1-WL rotulada por coeficientes
 
 **Data:** 16/12/2026  
-**Estado inicial:** script e workflow publicados; aguardando CI.
+**Estado final:** CI 49718212708 aprovada; artefato 16962084196 baixado e auditado.
 
 ## Motivação
 
@@ -20,6 +20,10 @@ O grafo bipartido é reconstruído da exportação auditada da 583-CC, com coefi
 - Se estabilizar antes ou na oitava rodada, registrar a partição equitativa final alcançada por este 1-WL.
 - Se não estabilizar, registrar explicitamente o limite de oito rodadas e não alegar estabilidade.
 - Fingerprints iguais continuam sem constituir prova de isomorfismo; para isso será necessário um teste exato de isomorfismo com preservação dos lados bipartidos e dos rótulos das arestas.
+
+## Resultado auditado (CI 49718212708)
+
+A execução completou oito rodadas, mas **não estabilizou**. As classes de cores foram 19.959, 87.693, 166.853, 204.916, 231.613, 247.824, 259.573 e 270.845. Na oitava rodada, 8.928 classes antigas dividiram-se, envolvendo 188.559 vértices. Permaneceram 26 fingerprints distintos; 22 fingerprints repetidos cobrem 40.705 dos 40.709 componentes não triviais. O artefato (`borromean-stage583cs-wl-stabilization`, SHA-256 `8b3743748ff9c0de8afe7a79b5c13d89600af082d281149dcbc5b5a85d8ed2af`) confirma `stabilized=false`. A aprovação da CI valida a execução/certificado, não a estabilização.
 
 ## Limites
 

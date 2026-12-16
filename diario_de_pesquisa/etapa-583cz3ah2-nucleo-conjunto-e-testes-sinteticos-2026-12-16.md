@@ -51,3 +51,12 @@ A revisão exaustiva estabeleceu a distinção necessária:
 O núcleo foi corrigido para mapear cada representante diedral a um índice denso entre 0 e 29 e a tabela passou a ter dimensão 30×2. O teste agora percorre as 256 palavras e exige que todas as 30 classes sejam alcançadas. A CI foi novamente disparada para o HEAD corrigido; seu resultado ainda precisa ser verificado.
 
 A execução inicial bem-sucedida da CI certifica apenas os testes locais da versão anterior e **não** certifica a correção exaustiva posterior. A AH.2 permanece em validação, e a integração AH.3 no enumerador global continua pendente.
+
+
+## 5. CI da versão corrigida
+
+A execução `49781049029` concluiu com sucesso no commit `32fc458f9c9e9c95dd155456437e7448a0d3fccd`. O job `joint-kernel` compilou com `-Wall -Wextra -Wconversion -Werror` e executou os testes sintéticos e a enumeração exaustiva das 256 palavras. A verificação confirmou 30 índices densos D8, todos no intervalo 0–29, além dos casos de inclusão-exclusão, holonomia e montagem da palavra.
+
+Link: https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49781049029
+
+**Estado atualizado:** núcleo local AH.2 e sua CI homologados. A etapa AH global permanece aberta: falta integrar os estados conjuntos e a inclusão-exclusão 32×32 no enumerador completo, executar o oráculo independente de joins, gerar o artefato integral e reconciliar as 30 linhas (incluindo zeros) com as 16 classes ocupadas e as duas marginais da AG. Nenhuma associação empírica palavra–holonomia está homologada.

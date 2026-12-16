@@ -1,0 +1,70 @@
+name: Verify Stage 583-CZ.3-AH.7.17 C8 matrix class invariance and top-10 tie breaks
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/analyze_stage583cz3ah7_17_c8_matrix_class_invariance.py"
+      - "scripts/tests/test_stage583cz3ah7_17_c8_matrix_class_invariance.py"
+      - ".github/workflows/verify-stage583cz3ah7-17.yml"
+  workflow_dispatch:
+permissions:
+  actions: read
+  contents: read
+jobs:
+  verify-ah7-17:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run synthetic controls
+        run: python -m unittest discover -s scripts/tests -p "test_stage583cz3ah7_17_c8_matrix_class_invariance.py" -v
+      - name: Download fixed AH.7.1 census
+        uses: actions/download-artifact@v4
+        with:
+          name: borromean-stage583cz3ah7-1-component-joint-census
+          run-id: 49803451685
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          repository: Gabihenri/teoria-dos-nos
+          path: inputs-ah71
+      - name: Download 583-AB structural census
+        uses: actions/download-artifact@v4
+        with:
+          name: borromean-stage583czab-component-invariants
+          run-id: 49766437176
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          repository: Gabihenri/teoria-dos-nos
+          path: inputs-ab
+      - name: Download exact class bijection AH.7.16
+        uses: actions/download-artifact@v4
+        with:
+          name: borromean-stage583cz3ah7-16-profile-isomorphism-bijection
+          run-id: 49910985832
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          repository: Gabihenri/teoria-dos-nos
+          path: inputs-ah716
+      - name: Download root recurrence AH.7.13
+        uses: actions/download-artifact@v4
+        with:
+          name: borromean-stage583cz3ah7-13-interclass-dominant-recurrence
+          run-id: 49908566904
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          repository: Gabihenri/teoria-dos-nos
+          path: inputs-ah713
+      - name: Verify matrices and ranking tie breaks
+        run: |
+          mkdir -p artifacts
+          python scripts/analyze_stage583cz3ah7_17_c8_matrix_class_invariance.py \
+            --ah71 inputs-ah71/borromean_stage583cz3ah7_1_component_joint_census.json \
+            --ab inputs-ab/borromean_stage583czab_component_invariants.json \
+            --ah716 inputs-ah716/borromean_stage583cz3ah7_16_profile_isomorphism_bijection.json \
+            --ah713 inputs-ah713/borromean_stage583cz3ah7_13_interclass_dominant_recurrence.json \
+            --output artifacts/borromean_stage583cz3ah7_17_c8_matrix_class_invariance.json
+          sha256sum artifacts/borromean_stage583cz3ah7_17_c8_matrix_class_invariance.json > artifacts/borromean_stage583cz3ah7_17_c8_matrix_class_invariance.sha256
+      - name: Upload reproducible AH.7.17 audit
+        uses: actions/upload-artifact@v4
+        with:
+          name: borromean-stage583cz3ah7-17-c8-matrix-class-invariance
+          path: artifacts/borromean_stage583cz3ah7_17_c8_matrix_class_invariance.*
+          if-no-files-found: error

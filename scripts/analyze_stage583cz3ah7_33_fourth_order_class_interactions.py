@@ -61,9 +61,9 @@ def analyze(ah71,ab,ah716,ah717,ah720):
     "outside_scenarios":sum(x>a.THRESHOLD for x in vals),
     "min_distance_bits":min(vals) if vals else None,"max_distance_bits":max(vals) if vals else None,
     "all_scenarios_near":len(vals)==math.comb(21,3) and all(x<=a.THRESHOLD for x in vals)}
-  quads=[];all_abs=[];entered=exited=0
+  quads=[];all_abs=[];entered=exited=entered_weighted=exited_weighted=0;near_pair_exposure=near_component_exposure=0
   for q,r,s,t in itertools.combinations(ids,4):
-   quad=(q,r,s,t);full=cache[quad];max_abs=0.;witness=None;sum_abs=0.;count=0;ent=out=0;near=nearw=0
+   quad=(q,r,s,t);full=cache[quad];max_abs=0.;witness=None;sum_abs=0.;count=0;ent=out=entw=outw=0;near=nearw=0
    for key,l4 in full.items():
     if key not in base:continue
     subvals={}
@@ -83,12 +83,13 @@ def analyze(ah71,ab,ah716,ah717,ah720):
     was=abs(base[key])<=a.THRESHOLD;now=abs(l4)<=a.THRESHOLD
     if now:near+=1;nearw+=byid[key[0]]["multiplicity"]
     if was!=now:
-     if now:ent+=1;entered+=1
-     else:out+=1;exited+=1
+     if now:ent+=1;entered+=1;entw+=byid[key[0]]["multiplicity"];entered_weighted+=byid[key[0]]["multiplicity"]
+     else:out+=1;exited+=1;outw+=byid[key[0]]["multiplicity"];exited_weighted+=byid[key[0]]["multiplicity"]
+   near_pair_exposure+=near;near_component_exposure+=nearw
    quads.append({"excluded_classes":list(quad),"remaining_class_count":18,
     "remaining_component_count":state_info[quad]["remaining_component_count"],
     "near_class_word_pairs":near,"near_component_cells":nearw,
-    "entered_pairs":ent,"exited_pairs":out,"crossing_events":ent+out,
+    "entered_pairs":ent,"exited_pairs":out,"crossing_events":ent+out,"entered_component_weight":entw,"exited_component_weight":outw,
     "evaluated_fourth_order_cells":count,"max_abs_fourth_order_bits":max_abs,
     "max_interaction_cell":witness,"sum_abs_fourth_order_bits":sum_abs,
     "mean_abs_fourth_order_bits":sum_abs/count if count else 0.0})
@@ -99,7 +100,8 @@ def analyze(ah71,ab,ah716,ah717,ah720):
     "near_class_word_pairs":state_info[()]["near_pairs"],"near_component_cells":state_info[()]["near_weighted"]},
    "summary":{"class_quadruple_exclusions":len(quads),"expected_quadruples":math.comb(22,4),
     "evaluated_fourth_order_cells":len(all_abs),"crossing_events":entered+exited,
-    "entered_pairs":entered,"exited_pairs":exited,
+    "entered_pairs":entered,"exited_pairs":exited,"entered_component_weight":entered_weighted,"exited_component_weight":exited_weighted,
+    "near_pair_exposure_across_quadruples":near_pair_exposure,"near_component_exposure_across_quadruples":near_component_exposure,
     "quadruples_with_any_crossing":sum(x["crossing_events"]>0 for x in quads),
     "quadruples_with_max_residual_gt_0_01_bits":sum(x["max_abs_fourth_order_bits"]>0.01 for x in quads),
     "quadruples_with_max_residual_gt_0_1_bits":sum(x["max_abs_fourth_order_bits"]>0.1 for x in quads),

@@ -1,0 +1,30 @@
+name: Verify Stage 583-CZ.3-R F5 C8 four decompositions
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/verify_stage583cz3r_f5_c8_decompositions.py'
+      - '.github/workflows/verify-stage583cz3r.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  f5-c8-decompositions:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify all four path decompositions
+        run: |
+          mkdir -p artifacts
+          python scripts/verify_stage583cz3r_f5_c8_decompositions.py artifacts/borromean_stage583cz3r_f5_c8_decompositions.json
+          python -m json.tool artifacts/borromean_stage583cz3r_f5_c8_decompositions.json > /dev/null
+      - name: Upload decomposition certificate
+        uses: actions/upload-artifact@v4
+        with:
+          name: borromean-stage583cz3r-f5-c8-decompositions
+          path: artifacts/borromean_stage583cz3r_f5_c8_decompositions.json
+          if-no-files-found: error

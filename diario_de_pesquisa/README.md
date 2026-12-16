@@ -1,3 +1,4 @@
+- [Etapa 583-CY — dimensão do espaço de ciclos](etapa-583cy-dimensao-espaco-ciclos-f5-2026-12-16.md) — verificador publicado; CI pendente.
 - [Etapa 583-CX — famílias estruturais das 26 classes](etapa-583cx-familias-estruturais-classes-f5-2026-12-16.md) — homologada; CI 49728400052 aprovada; censo topológico auditado.
 - [Etapa 583-CW — fingerprint escalar mínimo das 26 classes](etapa-583cw-fingerprint-escalar-minimo-classes-f5-2026-12-16.md) — homologada; CI 49727924538 aprovada; par (colunas, arestas) separa 26/26 classes.
 - [Etapa 583-CV — invariantes estruturais das classes exatas de componentes](etapa-583cv-invariantes-estruturais-classes-exatas-f5-2026-12-16.md) — homologada; CI 49725445412 aprovada; histograma de graus do lado-coluna separa as 26 classes exatas.

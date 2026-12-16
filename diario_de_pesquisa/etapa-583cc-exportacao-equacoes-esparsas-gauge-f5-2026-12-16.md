@@ -1,7 +1,7 @@
 # Etapa 583-CC — exportação esparsa do sistema acoplado de gauge
 
 **Data:** 16/12/2026  
-**Estado:** dependência de entrada restaurada a partir do arquivo arquivado da Etapa 583-BY; nova execução da CI pendente; etapa ainda não homologada.
+**Estado:** entrada arquivada restaurada e hash-gate incorporado ao workflow; workflow corrigido após erro de formatação YAML; execução válida ainda não confirmada; etapa não homologada.
 
 ## 1. Objetivo
 
@@ -29,7 +29,7 @@ A reconstrução parte dos módulos de Fox e das ações no quociente, sem depen
 
 ## 5. Limites
 
-Esta etapa exporta o sistema, mas não executa eliminação. Não afirma posto, consistência, nulidade, dimensão afim nem existência de conjugador. A primeira execução (run 49709174071) falhou antes da exportação porque `stage583bg_inputs.txt` não estava materializado na raiz do checkout. A investigação recuperou a fonte arquivada já versionada em `certificados/stage583bg_inputs.txt.gz.b64`, usada pela Etapa 583-BY. O workflow foi corrigido para decodificar/descompactar essa entrada e exigir o SHA-256 previamente registrado `819e2bd7e174b803576aa201c905b01dbcd073ad8f4f02fcdd7354744ebfb533` antes de executar o exportador. Assim, a falha de disponibilidade foi endereçada sem recriar nem substituir os dados originais. A nova execução ainda precisa confirmar a integridade do hash, a reconstrução e a geração do JSONL; a etapa permanece não homologada até CI aprovada. O custo de armazenamento, tempo e memória deverá ser observado antes de qualquer escalonamento global.
+Esta etapa exporta o sistema, mas não executa eliminação. Não afirma posto, consistência, nulidade, dimensão afim nem existência de conjugador. A primeira execução (run 49709174071) falhou antes da exportação porque `stage583bg_inputs.txt` não estava materializado na raiz do checkout. A investigação recuperou a fonte arquivada já versionada em `certificados/stage583bg_inputs.txt.gz.b64`, usada pela Etapa 583-BY. O workflow foi corrigido para decodificar/descompactar essa entrada e exigir o SHA-256 previamente registrado `819e2bd7e174b803576aa201c905b01dbcd073ad8f4f02fcdd7354744ebfb533` antes de executar o exportador. Assim, a falha de disponibilidade foi endereçada sem recriar nem substituir os dados originais. A atualização subsequente do workflow continha inicialmente uma quebra de linha literal incorreta no filtro de caminhos; duas execuções sem jobs foram observadas durante essa correção. O YAML foi então corrigido, e uma alteração inócua no script foi enviada para provocar nova verificação. Até a última consulta, não havia execução associada ao commit mais recente. Portanto, ainda não há confirmação de hash validado, reconstrução nem geração do JSONL; a etapa permanece não homologada até CI aprovada. O custo de armazenamento, tempo e memória deverá ser observado antes de qualquer escalonamento global.
 
 ## 6. Reprodutibilidade
 

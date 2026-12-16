@@ -13,8 +13,10 @@ def mi_matrix(m):
     total=sum(map(sum,m))
     if not total: return 0.0
     rows=[sum(r) for r in m]
-    cols=[sum(m[w][h] for w in range(len(m))) for h in range(2)]
-    return entropy(rows)+entropy(cols)-entropy([total])
+    width=len(m[0]) if m else 0
+    cols=[sum(m[w][j] for w in range(len(m))) for j in range(width)]
+    joint=[x for row in m for x in row]
+    return entropy(rows)+entropy(cols)-entropy(joint)
 
 def component_matrix(item):
     m=[[0,0] for _ in range(30)]

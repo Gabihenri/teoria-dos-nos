@@ -3,7 +3,6 @@
 import argparse
 import hashlib
 import json
-import zipfile
 from collections import defaultdict
 from fractions import Fraction
 from pathlib import Path
@@ -12,7 +11,7 @@ EXPECTED_CW_ZIP_SHA256 = "e06b7151c29bb468d766c9eff29b25545c3f5d81352faddc4f65c3
 
 def main():
     p = argparse.ArgumentParser()
-    p.add_argument("--artifact-zip", type=Path, required=True)
+    p.add_argument("--artifact-json", type=Path, required=True)
     p.add_argument("--output-dir", type=Path, required=True)
     a = p.parse_args()
     raw_zip = a.artifact_zip.read_bytes()

@@ -3,13 +3,13 @@ using namespace std;
 using u64=uint64_t; using u128=__uint128_t;
 struct Graph { vector<vector<uint32_t>> a; };
 int main(int argc,char**argv){
- if(argc!=2)return 2;
+ if(argc!=2){return 2;}
  constexpr uint32_t R=1629156,C=791676,N=R+C;
- Graph g{vector<vector<uint32_t>>(N)}; ifstream in(argv[1]); if(!in)return 3; string line; uint32_t row=0;u64 edges=0;
+ Graph g{vector<vector<uint32_t>>(N)}; ifstream in(argv[1]); if(!in){return 3;} string line; uint32_t row=0;u64 edges=0;
  while(getline(in,line)){
-  auto p=line.find("\"coefficients\":[");if(p==string::npos)return 4;p+=16;
+  auto p=line.find("\"coefficients\":[");if(p==string::npos){return 4;}p+=16;
   while(p<line.size()&&line[p]!=']'){
-   if(line[p]=='['){++p;while(p<line.size()&&(line[p]==' '||line[p]==','))++p;u64 c=0;while(p<line.size()&&isdigit((unsigned char)line[p]))c=c*10+(line[p++]-'0');if(c>=C)return 5;
+   if(line[p]=='['){++p;while(p<line.size()&&(line[p]==' '||line[p]==','))++p;u64 c=0;while(p<line.size()&&isdigit((unsigned char)line[p]))c=c*10+(line[p++]-'0');if(c>=C){return 5;}
     while(p<line.size()&&line[p]!=',')++p;++p;while(p<line.size()&&isdigit((unsigned char)line[p]))++p;while(p<line.size()&&line[p]!=']')++p;++p;
     g.a[row].push_back(R+c);g.a[R+c].push_back(row);++edges;
    }else ++p;
@@ -27,11 +27,11 @@ int main(int argc,char**argv){
  vector<uint32_t> path(7);
  for(uint32_t v:order){
   vector<uint32_t> fn;for(auto w:g.a[v])if(rank[w]>rank[v])fn.push_back(w);
-  if(fn.size()<2)continue;++roots;for(auto w:fn)mark[w]=v;
+  if(fn.size()<2){continue;}\n  ++roots;for(auto w:fn){mark[w]=v;}
   u64 local_nodes=0;
   function<void(uint32_t,int,uint32_t)> dfs=[&](uint32_t x,int depth,uint32_t start){
    ++local_nodes;
-   if(depth==6){if(mark[x]==v&&rank[x]>rank[start])++cycles;return;}
+   if(depth==7){if(mark[x]==v&&rank[x]>rank[start])++cycles;return;}
    for(auto y:g.a[x])if(rank[y]>rank[v]){
     bool used=(y==start);for(int k=1;k<depth;++k)if(path[k]==y){used=true;break;}
     if(!used){path[depth]=y;dfs(y,depth+1,start);}

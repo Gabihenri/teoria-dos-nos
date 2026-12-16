@@ -1,0 +1,62 @@
+{
+  "stage": "583-CZ.1-incidence-cycle-census",
+  "status": "homologated",
+  "workflow_run_id": 49729203220,
+  "artifact_id": 16966433646,
+  "artifact_name": "borromean-stage583cz1-cycle-census-f5",
+  "artifact_zip_sha256": "da9235a26baa8b6357cef183bb97b64b09b8131694feb336d2219e4be59d6dca",
+  "source_stage": "583-CC",
+  "source_artifact_id": 16957779751,
+  "source_artifact_zip_sha256": "d067c3ee8067f671390cc287c6ea7bba95c0c43a8447356a26f772500640a426",
+  "source_compressed_jsonl_sha256": "ee23e3e54046911524a7f18a9c228cbf11f96c408e3dd92d1d7cf178245f4215",
+  "field": "F5",
+  "rows": 1629156,
+  "columns": 791676,
+  "edges": 2984225,
+  "nonisolated_components": 40709,
+  "isolated_vertices": 606732,
+  "cycle_rank_sum": 1210834,
+  "component_types": {
+    "trees": 19800,
+    "unicyclic": 1505,
+    "multicyclic": 19404
+  },
+  "degree_stats": {
+    "row_max": 56,
+    "column_max": 40,
+    "row_degree_sum": 2984225,
+    "column_degree_sum": 2984225
+  },
+  "four_cycle_census": {
+    "row_side_count": 13564794,
+    "column_side_count": 13564794,
+    "independent_counts_agree": true,
+    "components_with_four_cycles": 329,
+    "component_four_cycle_count_histogram": {
+      "0": 40380,
+      "2941": 45,
+      "5882": 35,
+      "8823": 35,
+      "11764": 35,
+      "14632": 35,
+      "28994": 35,
+      "43686": 35,
+      "49610": 35,
+      "55534": 35,
+      "1234326": 1,
+      "1323066": 1,
+      "1482336": 1,
+      "1730346": 1
+    }
+  },
+  "independent_audit": {
+    "source_sha256_recomputed": true,
+    "row_side_four_cycle_count_recomputed": true,
+    "column_side_four_cycle_count_recomputed": true,
+    "component_cycle_histogram_recomputed": true,
+    "cycle_rank_and_component_partition_recomputed": true,
+    "all_totals_match_ci_certificate": true,
+    "result": "passed"
+  },
+  "scope_limit": "Exact 4-cycle census in the certified bipartite incidence graph. No cycles of length 6 or greater are counted in this substage; not the nullity of the coefficient matrix and not a knot invariant."
+}

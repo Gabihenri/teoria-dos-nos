@@ -73,6 +73,65 @@ def analyze_matrix(matrix: list[list[int]]) -> dict:
     }
 
 
+
+def analyze_component_matrices(
+    component_matrices: list[list[list[int]]], global_matrix: list[list[int]]
+) -> dict:
+    """Analyze component-level dependence and exact leave-one-component-out MI."""
+    analyze_matrix(global_matrix)  # validates shape, type, and positive total
+    if not component_matrices:
+        raise ValueError("component matrices must not be empty")
+    aggregate = [[0, 0] for _ in range(30)]
+    component_mi = []
+    loo_mi = []
+    positive_components = 0
+    for matrix in component_matrices:
+        if len(matrix) != 30 or any(len(row) != 2 for row in matrix):
+            raise ValueError("each component matrix must be exactly 30x2")
+        if any(type(x) is not int or x < 0 for row in matrix for x in row):
+            raise ValueError("component cells must be nonnegative integers")
+        total = sum(map(sum, matrix))
+        for w in range(30):
+            for h in range(2):
+                aggregate[w][h] += matrix[w][h]
+        if total:
+            positive_components += 1
+            component_mi.append(analyze_matrix(matrix)["mutual_information_bits"])
+        remaining = [
+            [global_matrix[w][h] - matrix[w][h] for h in range(2)]
+            for w in range(30)
+        ]
+        if any(x < 0 for row in remaining for x in row):
+            raise ValueError("component cell exceeds global cell")
+        if sum(map(sum, remaining)) > 0:
+            loo_mi.append(analyze_matrix(remaining)["mutual_information_bits"])
+    if aggregate != global_matrix:
+        raise ValueError("component matrices do not sum exactly to global matrix")
+
+    def summary(values: list[float]) -> dict | None:
+        if not values:
+            return None
+        ordered = sorted(values)
+        n = len(ordered)
+        return {
+            "count": n,
+            "min_bits": ordered[0],
+            "median_bits": (ordered[(n - 1) // 2] + ordered[n // 2]) / 2,
+            "mean_bits": sum(ordered) / n,
+            "max_bits": ordered[-1],
+        }
+
+    return {
+        "component_count": len(component_matrices),
+        "components_with_positive_C8": positive_components,
+        "component_mutual_information_bits": summary(component_mi),
+        "leave_one_component_out_global_mutual_information_bits": summary(loo_mi),
+        "dependence_note": (
+            "Component-level descriptive heterogeneity; components are not assumed IID."
+        ),
+    }
+
+
 def parse_int_matrix(raw: list[list[str]]) -> list[list[int]]:
     return [[int(x) for x in row] for row in raw]
 

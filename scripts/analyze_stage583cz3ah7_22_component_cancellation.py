@@ -79,7 +79,6 @@ def audit_group(items,reference):
             for w,(a,b) in enumerate(zip(terms_by_word,expected)):
                 close(a,b,f"component-to-class {GROUP_NAME}/{h}/{profile}/{WORDS[w]}")
             close(sum(terms_by_word),ref_by[profile]["class_total_KL_bits"],"component class total")
-            rec.update(signed([v for root in cell_terms for v in cell_terms[root] if next(x[1] for x in items if x[0]==root)==profile]))
             rec["cancellation_fraction"]=-rec["N"]/rec["P"] if rec["P"]>0 else None
             rec["components_with_negative"] = sum(1 for z in rec["component_rows"] if z["negative_bits"]<0)
             rec["components_with_positive"] = sum(1 for z in rec["component_rows"] if z["positive_bits"]>0)

@@ -76,3 +76,26 @@ Interpretação: o recorte inicial é composto por slices muito pequenos e mostr
 A amostra usa os primeiros joins encontrados em cada um dos primeiros componentes por ordem de raiz, não uma amostra aleatória nem uma estratificação representativa do censo inteiro. O resultado serve para validar integração e obter observações reais iniciais, não para extrapolar runtime global. O pico registrado contabiliza capacidades retidas do cache, não RSS completo.
 
 Não substituir o kernel de referência no censo completo, não promover a branch e não inferir aceleração global antes de analisar distribuição de tamanhos, reutilização, expulsões e memória real.
+
+## 6. Segunda amostra real: componentes maiores e slices pequenos
+
+Run `49794074966`, artefato `16996552408`, SHA-256 do ZIP `9900b3099d1ebcc73f08b0e74b63731995f7dc1deaf74ee7dd1354f7c11fa473`.
+
+A amostra foi ordenada pelos componentes com maior número de colunas; 64 componentes e 512 joins:
+- colunas por componente: mínimo 1.720, máximo 49.281, média 3.931,42;
+- slices A: mínimo 1, máximo 2, média 1,01172;
+- slices B: mínimo 1, máximo 40, média 1,50195;
+- todos os 512 joins usaram o fallback (512 fallback; zero hits, zero builds, zero expulsões);
+- tempo referência 1.198.108 ns; caminho com fallback 857.435 ns; razão 1,39732.
+
+A amostra não mede benefício de cache, porque não admitiu nenhum objeto. Ela mostra que até em componentes grandes os primeiros joins amostrados têm slices minúsculos. A diferença temporal de sub-milissegundos é sensível a ruído e não deve ser tratada como aceleração.
+
+## 7. Experimento controlado com admissão forçada
+
+Commit `a330b3d6ae901abca14e81faf55041cce21e9d91` altera somente a chamada do perfil para usar limiar zero, forçando a construção do cache mesmo para slices pequenos. Isso permite medir a frequência real de reutilização e o custo de construção sem confundir a medição com fallback.
+
+Execuções:
+- CI diferencial/compilação/benchmark: run `49796283030`, ainda em andamento na última consulta; compilação do teste, teste diferencial e compilação do enumerador concluíram com sucesso.
+- Perfil real: run `49796283020`, ainda em reconstrução de proveniência na última consulta.
+
+Nenhum resultado do experimento de admissão forçada foi homologado até a publicação do artefato. Não integrar o cache ao censo principal antes desse resultado.

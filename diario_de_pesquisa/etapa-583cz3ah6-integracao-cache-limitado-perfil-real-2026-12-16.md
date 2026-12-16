@@ -139,3 +139,7 @@ Na execução anterior, antes do fast path, o kernel geral consumiu 1.158.028 ns
 2. Adotar o despacho direto para produtos de slices até 256 no ramo experimental do AH.6; preservar o kernel geral como caminho para casos maiores e como oráculo diferencial.
 3. Antes de qualquer promoção para `main`, ampliar a amostra de joins por componente e incluir distribuição de produtos `|A|×|B|`, para confirmar que o limiar cobre a massa real e não cria regressões nos casos maiores.
 4. O censo AH.6 integral continua bloqueado até análise de custo total, memória e execução sustentável. Nenhum resultado global novo foi produzido por estes perfis.
+
+## 10. Teste explícito da fronteira de despacho
+
+Foi acrescentado teste para os produtos exatos 256 (16×16, ramo direto) e 272 (17×16, ramo geral), ambos comparados célula a célula ao kernel geral e ao kernel cacheado. CI run `49797109635` concluiu com sucesso: teste diferencial, compilação do enumerador, compilação do benchmark e execução do benchmark.

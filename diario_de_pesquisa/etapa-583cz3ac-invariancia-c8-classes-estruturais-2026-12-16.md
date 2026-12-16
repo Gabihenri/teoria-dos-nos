@@ -77,3 +77,12 @@ A diferença em relação às 26 assinaturas globais de AB é explicada exatamen
 Distribuição dos 25 grupos ativos por par: o par (0,0) ocorre em três assinaturas; (4,0) em duas; cada um dos outros 20 pares ocorre em uma assinatura. A contagem de componentes por assinatura coincide com as multiplicidades observadas no subconjunto ativo.
 
 Este cruzamento é uma verificação independente por certificados previamente aprovados; não substitui a reprodução dedicada AC, que permanece necessária para homologar o novo pipeline. As raízes DSU são usadas apenas como chaves operacionais de junção entre esses dois artefatos, não como identificadores canônicos de classe.
+
+
+### Reexecução independente do certificado AA (run 49767248284)
+
+A reexecução AA terminou com sucesso (CI `49767248284`; job `153316687608`; artefato `16984027239`, ZIP SHA-256 `1027d9e5fc4ff1584a8c360dacc3bb680c752b9578a27ac6d8fe096cae33c682`). O JSON certificado reporta `status=passed`, 35.294 componentes C8-ativos, 188.735.227 caminhos, 41.436.748 pares de extremos distintos, 747.421.394 junções candidatas, 10.000 verificações-oráculo diretas, 629.743.355.272 decomposições válidas e total C8 157.435.838.818.
+
+O próprio certificado AA atualizado também contém `structural_class_c8_consistency`: 25 assinaturas ativas, soma de 35.294 componentes e `distinct_C8_pairs=1` em todas as 25. Portanto, a conclusão do cruzamento AB–AA foi reproduzida por uma execução independente do censo AA, sem depender da futura execução AC. O escopo permanece o grafo bipartido rotulado derivado da matriz; não se afirma que seja invariante topológico do enlace Borromeano.
+
+A CI dedicada AC continua em execução. Ela é uma reprodução separada do mesmo censo com validação específica de classe, não uma condição para a consistência já certificada no artefato AA atualizado; sua conclusão será registrada quando terminar.

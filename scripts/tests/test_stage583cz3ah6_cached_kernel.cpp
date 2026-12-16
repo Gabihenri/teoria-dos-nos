@@ -25,7 +25,7 @@ static void check(vector<uint64_t> a,vector<uint64_t> b,uint32_t afr,uint32_t af
 int main(){
  check({pack(1,1,1,0),pack(1,1,2,1),pack(1,2,3,2),pack(2,1,4,3),pack(2,2,1,4),pack(3,3,2,5)},
        {pack(1,1,2,6),pack(1,2,3,7),pack(2,1,4,0),pack(2,2,1,1),pack(3,3,2,2)},1,1,2,2);
- mt19937_64 rng(0x583cz3a6);
+ mt19937_64 rng(0x583c3a6);
  for(int t=0;t<500;++t){
    vector<uint64_t>a,b;int na=1+rng()%45,nb=1+rng()%45;
    for(int i=0;i<na;++i)a.push_back(pack(rng()%9,rng()%9,1+rng()%4,rng()%8));

@@ -47,3 +47,66 @@ Repetir a análise para os termos negativos em módulo, sem misturar sinais.
 ## Limites
 
 A decomposição é uma identidade descritiva dos vetores empíricos finitos. Não representa inferência IID, teste estatístico, causalidade, relevância topológica individual ou invariância.
+
+
+## Implementação e homologação
+
+**CI final:** [49907391540 — sucesso](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49907391540).  
+**Artefato:** `17048194003`, `borromean-stage583cz3ah7-11-support-weight-decomposition`.  
+**SHA-256 ZIP:** `abdd2ce91491ed98f8f4c1cdfdecbb3fb8c591a355a800e0e3fcfad634c0c981`.  
+**SHA-256 JSON:** `4b1f28556e4446ff9999ab02ea2d080782055e2946f99f01724087c55794eccf`, conferido com o manifesto interno.
+
+A CI executou sete testes sintéticos e recalculou o censo fixo AH.7.1. As contribuições líquidas por classe/holonomia reconciliaram com AH.7.10 e os valores de informação mútua condicional com AH.7.8, dentro de 10^-12 bits. Todas as identidades TV = 1 − sobreposição ponderada e TV = parcela de suporte exclusivo + redistribuição no suporte comum foram verificadas. O resíduo máximo reportado para a decomposição TV ficou em escala de arredondamento de ponto flutuante.
+
+## Resultados numéricos
+
+### Classe D8 `00101101` — grupo global (20.909 componentes)
+
+**Contribuições positivas:**
+- Suportes: 20.758 componentes em H={1,4} e 39 em H={2,3}; interseção 38; diferenças exclusivas 20.720 e 1.
+- Cobertura direcional: H={1,4} coberto por H={2,3}: 0,1831%; H={2,3} coberto por H={1,4}: 97,4359%.
+- Jaccard: 0,00183053; sobreposição ponderada: 0,20317977; TV global: 0,79682023.
+- Decomposição da TV: **0,45802231** atribuível à massa em suportes exclusivos e **0,33879792** à redistribuição de pesos nos componentes compartilhados.
+- Fração da massa positiva situada na interseção: 21,2178% em H={1,4} e 87,1777% em H={2,3}.
+- Condicionando aos 38 componentes compartilhados: sobreposição ponderada 0,73695865; TV condicional 0,26304135; Bhattacharyya 0,93875192; Spearman 0,99899950.
+
+A conclusão é mais precisa que “suporte diferente”: a divergência total é formada por uma parcela de suporte exclusivo ligeiramente maior e uma parcela substancial de redistribuição. Além disso, quase toda a massa de H={2,3} está nos componentes compartilhados, mas somente cerca de um quinto da massa de H={1,4} está neles.
+
+**Contribuições negativas em módulo:**
+- Suportes: 106 e 105; interseção 105; Jaccard 0,99056604.
+- TV global 0,14556678, dividida em 0,07278339 de massa exclusiva e 0,07278339 de redistribuição comum.
+- Após condicionar aos componentes compartilhados, TV 0,01943486 e sobreposição ponderada 0,98056514.
+
+### Classe `00101101` — grupo de MI local positiva (284 componentes)
+
+**Contribuições positivas:**
+- Suportes 178 e 39; interseção 38; diferenças exclusivas 140 e 1.
+- Jaccard 0,21229050; TV global 0,48010082.
+- Parcela de suporte exclusivo: **0,23130097**; redistribuição no suporte comum: **0,24879985**.
+- Frações da massa na interseção: 66,5411% em H={1,4} e 87,1987% em H={2,3}.
+- Condicionando aos 38 componentes compartilhados: TV 0,27024271, sobreposição ponderada 0,72975729 e Spearman 0,99899950.
+
+Neste estrato, a divergência de pesos no suporte comum é ligeiramente maior que a parcela atribuível à exclusividade de suporte. A diferença entre as holonomias, portanto, não é explicada apenas pela presença/ausência de componentes.
+
+**Contribuições negativas em módulo:**
+- Suportes 106 e 105; interseção 105.
+- TV global 0,13015795, repartida em 0,06507898 de suporte exclusivo e 0,06507898 de redistribuição.
+- TV condicional no suporte comum: 0,03315690.
+
+### Classes de controle
+
+No grupo global, as classes `00000000` (186 componentes comuns) e `11111111` (143 componentes comuns) têm suportes positivos coincidentes. Logo, a parcela de suporte exclusivo é zero e toda a TV positiva decorre de redistribuição de pesos:
+- `00000000`: TV = 0,04353699; sobreposição = 0,95646301.
+- `11111111`: TV = 0,02039127; sobreposição = 0,97960873.
+
+No complemento de MI local nula (20.625 componentes), H={2,3} tem vetor positivo nulo para `00101101` e `00000000`. A comparação normalizada é indefinida; o artefato preserva `null`. Para `00101101`, o suporte positivo é de 20.580 componentes somente em H={1,4}, sem interseção.
+
+## Conclusão da AH.7.11
+
+A divergência positiva da classe `00101101` tem duas fontes distintas, e sua importância muda conforme o estrato:
+1. No grupo global, a parcela de suporte exclusivo (0,4580) é maior que a redistribuição dentro da interseção (0,3388).
+2. No grupo de MI local positiva, a redistribuição no suporte compartilhado (0,2488) supera ligeiramente a parcela exclusiva (0,2313).
+3. Para `00000000` e `11111111`, os suportes coincidem e a diferença remanescente é inteiramente de pesos.
+4. No complemento de MI local nula, uma holonomia tem vetor nulo, não existindo comparação normalizada legítima.
+
+A leitura é estritamente descritiva e finita. As decomposições são identidades algébricas dos perfis empíricos; não constituem inferência IID, teste de significância, causalidade ou invariância topológica.

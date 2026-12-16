@@ -1,3 +1,4 @@
+- [Diagnóstico de escalabilidade AH.6](diagnostico-escalabilidade-ah6-2026-12-16.md) — benchmark AH.5 indica risco crítico de inviabilidade do censo integral; extrapolação ilustrativa, análise do caminho crítico e critérios para uma revisão otimizada.
 - [Propostas de nome para o estudo](propostas-de-nome-do-estudo-2026-12-16.md) — seis títulos candidatos, critérios, recomendação e limites terminológicos; nenhum nome adotado.
 - [Marco de síntese — estado, literatura, conjecturas e fechamento](sintese-geral-estado-literatura-conjecturas-e-fechamento-2026-12-16.md) — resultados demonstrados, literatura KWZ/Lewark–Zibrowius, limites, conjecturas e critério de parada.
 - [Etapa 583-CZ.3-AC — invariância C8 por classe estrutural](etapa-583cz3ac-invariancia-c8-classes-estruturais-2026-12-16.md) — duas execuções CI independentes aprovadas; certificados coincidem nos campos substantivos.

@@ -12,6 +12,21 @@ static void compare(const std::vector<PathRecord>& a,const std::vector<PathRecor
         for(std::size_t j=0;j<2;++j) assert(fast[i][j]==slow[i][j]);
 }
 int main() {
+    // Round-trip the exact compact AG representation for boundary values.
+    for (std::uint32_t row : {0u,1u,1629155u}) {
+        for (std::uint32_t col : {0u,1u,791675u}) {
+            for (std::uint8_t sig=1;sig<=4;++sig) {
+                for (std::uint8_t pat=0;pat<8;++pat) {
+                    const PathRecord original{row,col,sig,pat};
+                    assert(from_ag_packed(to_ag_packed(original)).row==row);
+                    const auto decoded=from_ag_packed(to_ag_packed(original));
+                    assert(decoded.col==col && decoded.signature==sig &&
+                           decoded.pattern==pat);
+                }
+            }
+        }
+    }
+
     // No shared internal row or column.
     compare({{1,2,1,0},{3,4,2,5}},{{5,6,3,2},{7,8,4,7}});
 

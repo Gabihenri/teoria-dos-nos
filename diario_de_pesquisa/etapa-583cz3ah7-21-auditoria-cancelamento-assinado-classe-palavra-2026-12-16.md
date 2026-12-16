@@ -123,3 +123,31 @@ A CI confirmou:
 **Conclusão AH.7.21:** o cancelamento assinado está localizado nas parcelas de MI local positiva, com concentração absoluta na classe P13 e nas palavras D8 \`11111111\` e \`00000000\`. A classe P24 tem a maior fração de cancelamento global, embora não a maior massa cancelada. O complemento de MI local nula não contém parcelas negativas no censo auditado.
 
 A interpretação permanece algébrica e descritiva do censo empírico finito. Não implica IID, significância estatística, causalidade, estabilidade topológica ou invariância sob isotopia de enlaces.
+
+
+## Retificação de ponderação entre holonomias — 16/12/2026
+
+A auditoria intraclasse AH.7.22 identificou uma falha na agregação global da primeira versão desta etapa: o vetor assinado classe–D8 era ponderado entre holonomias antes da separação de sinais. Quando um mesmo termo muda de sinal entre holonomias, esse procedimento cancela parcelas positivas e negativas entre estratos e subestima as massas assinadas.
+
+A definição correta é ponderar separadamente as massas positivas e negativas em cada holonomia:
+\[
+P_{\mathrm{global}}=\sum_h p(h)\sum_{j,w}\max(K_{jwh},0),\qquad
+N_{\mathrm{global}}=\sum_h p(h)\sum_{j,w}\min(K_{jwh},0).
+\]
+A soma líquida continua sendo \(P+N=I(W;C\mid H)\). O vetor líquido classe–D8 ponderado permanece útil, mas não pode ser usado para reconstruir as massas positivas e negativas depois do pooling.
+
+A implementação foi corrigida em \`scripts/analyze_stage583cz3ah7_21_signed_cancellation.py\`; foi acrescentado teste de regressão com reversão de sinal entre duas holonomias. **Oito testes sintéticos passaram.**
+
+**CI corretiva:** [49916083698 — sucesso](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49916083698).  
+**Artefato corrigido:** 17055045283.  
+**SHA-256 ZIP:** \`eaacac9d4ef1ca79eed547bd2737c331984918d062063b2363267884c4220da3\`.  
+**SHA-256 JSON:** \`d90e3d24c95ba125d348c8e270ce7d1763c4e98cc33edea88bbeeae6332c1239\`.
+
+Valores globais corrigidos:
+- \(P=0,2777005581638439\) bits;
+- \(N=-0,03431097052638754\) bits;
+- \(L=P+N=0,24338958763745638\) bits.
+
+No grupo de MI local positiva: \(P=0,27271099443079283\), \(N=-0,03412746399175929\), \(L=0,23858353043903355\) bits. No complemento de MI local nula, \(P=L=0,006208019795495439\) bits e \(N=0\).
+
+A retificação altera as massas assinadas e frações de cancelamento agregadas, não a MI líquida, a ordenação por maior massa negativa das quatro classes líderes, nem as marginais D8 líquidas. Todos os números anteriores de \(P,N,\rho\) globais nesta etapa ficam superseded por esta seção.

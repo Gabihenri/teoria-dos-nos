@@ -173,6 +173,34 @@ def main():
     assert per_operator["x"]["scalar_rows"] == 814303
     assert per_operator["y"]["scalar_rows"] == 814853
     assert row_count == 1629156
+
+    # Re-open the compressed stream and independently validate JSONL framing,
+    # row IDs, field values, sorted unique columns, and aggregate counters.
+    audit_hash = hashlib.sha256()
+    audit_rows = audit_nnz = audit_rhs = 0
+    audit_by_operator = {"x": 0, "y": 0}
+    with gzip.open(OUT, "rt", encoding="utf-8", newline="") as check:
+        for expected_id, raw in enumerate(check):
+            record = json.loads(raw)
+            assert record["row_id"] == expected_id
+            assert record["operator"] in ("x", "y")
+            assert record["field"] == "F5"
+            assert 0 <= record["rhs"] < P
+            pairs = record["coefficients"]
+            ids = [pair[0] for pair in pairs]
+            assert ids == sorted(set(ids))
+            assert all(0 <= cid < ncols and 1 <= value < P for cid, value in pairs)
+            audit_nnz += len(pairs)
+            audit_rhs += bool(record["rhs"])
+            audit_by_operator[record["operator"]] += 1
+            audit_rows += 1
+            audit_hash.update(raw.encode("utf-8"))
+    assert audit_rows == row_count
+    assert audit_nnz == nnz
+    assert audit_rhs == rhs_nnz
+    assert audit_by_operator == {k: v["scalar_rows"] for k, v in per_operator.items()}
+    assert audit_hash.hexdigest() == row_hash.hexdigest()
+
     manifest = {
         "stage": "583-CC", "field": "F5", "source_stage": "583-BY",
         "source_input_sha256": input_sha,

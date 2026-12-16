@@ -50,7 +50,7 @@ def analyze(ah71,ab,ah716,ah717,ah720):
  for hi,h in enumerate(HOLONOMIES):
   N=sum(m[w][hi] for _,_,_,m in components for w in range(30))
   nw=[sum(m[w][hi] for _,_,_,m in components) for w in range(30)]
-  nc={root:sum(m[w][hi] for w in range(30)) for root,_,_,_ in components}
+  nc={root:sum(m[w][hi] for w in range(30)) for root,_,_,m in components}
   class_members={}
   for c in classes:
    if sum(map(sum,c["matrix"]))>0:

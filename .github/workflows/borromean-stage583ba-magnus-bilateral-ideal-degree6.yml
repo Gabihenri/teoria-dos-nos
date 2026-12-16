@@ -1,0 +1,31 @@
+name: Borromean Stage 583-BA Degree Six Bilateral Magnus Ideal
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage583ba_magnus_bilateral_ideal_degree6.py"
+      - ".github/workflows/borromean-stage583ba-magnus-bilateral-ideal-degree6.yml"
+      - "certificados/borromean_stage329_explicit_wirtinger_isomorphism.json"
+      - "stage583ae_targets.txt"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify degree-six bilateral Magnus ideal
+        run: python scripts/borromean_stage583ba_magnus_bilateral_ideal_degree6.py
+      - name: Upload Stage 583-BA certificate
+        uses: actions/upload-artifact@v4
+        with:
+          name: borromean-stage583ba-magnus-bilateral-ideal-degree6
+          path: certificados/borromean_stage583ba_magnus_bilateral_ideal_degree6.json
+          if-no-files-found: error

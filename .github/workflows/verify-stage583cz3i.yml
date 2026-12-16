@@ -40,3 +40,5 @@ jobs:
           name: borromean-stage583cz3i-component-join-workload
           path: artifacts/borromean_stage583cz3i_component_join_workload.json
           if-no-files-found: error
+
+# trigger full-source component workload profiling

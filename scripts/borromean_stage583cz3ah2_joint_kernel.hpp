@@ -19,10 +19,10 @@ inline std::uint8_t canonical_d8(std::uint8_t w) {
         std::uint8_t v=w;
         if (rev) {
             v=0;
-            for (int i=0;i<8;++i) v |= ((w>>i)&1) << (7-i);
+            for (int i=0;i<8;++i) v = static_cast<std::uint8_t>(v | static_cast<std::uint8_t>(((w>>i)&1u) << (7-i)));
         }
         for (int k=0;k<8;++k) {
-            const auto r=static_cast<std::uint8_t>((v>>k)|(v<<(8-k)));
+            const auto r=static_cast<std::uint8_t>(static_cast<unsigned>(v>>k)|(static_cast<unsigned>(v)<<(8-k)));
             if (r<best) best=r;
         }
     }

@@ -1219,3 +1219,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 
 
 - [Etapa 583-CZ.3-AH.7.45 — concentração combinatória dos sextuplos significativos](diario_de_pesquisa/etapa-583cz3ah7-45-concentracao-combinatoria-dos-sextuplos-significativos-2026-12-16.md) — **HOMOLOGADA** pela CI 49936341319. Dos 48/45 sextuplos acima de 0,01 bit, 41 são comuns às duas holonomias (Jaccard 0,7885); no limiar de 0,1 bit, os dois sextuplos de {2,3} estão contidos nos oito de {1,4}. P13, P24 e P20 são as classes mais recorrentes; P20–P24 aparece em todos os casos acima de 0,1 bit. Extrato manifest SHA-256 `c7e250ecbd08cb3ae2ee4b57ed90ebec10f652cec256b5e36942105724c1f595`; artefato 17061084336; JSON SHA-256 `265b778605626e4ccb4a7add87ff3f890460ca74f06f1b8c4651441f7b190223`.
+
+- [Etapa 583-CZ.3-AH.7.46 — núcleos e transversais mínimos dos sextuplos significativos](diario_de_pesquisa/etapa-583cz3ah7-46-nucleos-e-transversais-minimos-dos-sextuplos-significativos-2026-12-16.md) — protocolo registrado, execução pendente. Calcular interseções globais e todos os hitting sets de cardinalidade mínima para os sextuplos acima de 0,01 e 0,1 bit, por holonomia e na união.

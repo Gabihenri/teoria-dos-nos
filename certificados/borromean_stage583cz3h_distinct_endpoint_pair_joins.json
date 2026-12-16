@@ -1,0 +1,38 @@
+{
+  "stage": "583-CZ.3-H-distinct-endpoint-pair-joins",
+  "status": "passed",
+  "date": "2026-12-16",
+  "source": {
+    "stage": "583-CC",
+    "artifact_id": 16957779751,
+    "sha256_gzip": "ee23e3e54046911524a7f18a9c228cbf11f96c408e3dd92d1d7cf178245f4215"
+  },
+  "workflow_run_id": 49734347694,
+  "ci_job_id": 153207703905,
+  "ci_conclusion": "success",
+  "artifact_id": 16969970054,
+  "artifact_name": "borromean-stage583cz3h-distinct-endpoint-pair-joins",
+  "artifact_zip_sha256": "c402fa5b8692f330af16fc44a4495bb5acf5678356f1f8e06a572b3ea6ab56b9",
+  "artifact_json_sha256": "computed below from extracted JSON",
+  "counts": {
+    "rows": 1629156,
+    "columns": 791676,
+    "edges": 2984225,
+    "simple_length3_paths": 188735227,
+    "distinct_endpoint_pairs": 41436748,
+    "unordered_distinct_endpoint_pair_joins_with_cross_edges": 747421394,
+    "endpoint_pairs_participating_in_at_least_one_join": 29625682
+  },
+  "interpretation": "Unordered pairs of distinct endpoint pairs (c1,r1),(c2,r2), c1<c2, each represented by at least one simple 3-path, with both cross edges (r1,c2) and (r2,c1) present. Internal-vertex disjointness is not checked.",
+  "comparison": {
+    "stage_583cz3d_weighted_raw_path_join_candidates": 37906449566,
+    "distinct_endpoint_pair_joins": 747421394,
+    "reduction_factor": 50.711
+  },
+  "validation": {
+    "ci_artifact_downloaded_and_zip_sha256_verified": true,
+    "independent_full_scale_implementation": false,
+    "local_independent_attempt": "Timed out at 15 minutes; no independent H count claimed."
+  },
+  "limits": "This is a candidate count, not a count of simple 8-cycles. Pairs may have no internally vertex-disjoint pair of paths. No global C8 total is claimed."
+}

@@ -172,3 +172,24 @@ Considere um ciclo orientado (C=(v_0,v_1,ldots,v_7,v_0)), com rótulos não nulo
 Portanto, as simetrias diédricas naturais do ciclo preservam o sinal do caráter quadrático. Elas não fornecem a involução sinal-reversora necessária para provar (C8_{1,4}-C8_{2,3}ge0).
 
 Esta é uma obstrução apenas à estratégia ingênua baseada em rotação/reversão do mesmo ciclo; não exclui uma involução mais rica no espaço das decomposições (que poderia trocar caminhos, pontos de conexão ou configurações distintas). A próxima busca deve estudar operações entre decomposições distintas e verificar se preservam admissibilidade, multiplicidade e correção de interseções.
+
+
+## Execução AC concluída — certificado inspecionado
+
+A execução GitHub Actions `49768698463` terminou com sucesso. Job `153321612483`; artefato `16983948438`.
+
+Verificação do artefato baixado:
+- SHA-256 do ZIP: `219e8a71957b06802b22c3d0866ed6b36674a3db9ecd0dc25d3d00bb4d734b04`, igual ao digest publicado pelo GitHub.
+- JSON: `status=passed), 35.294 componentes com caminhos; 188.735.227 caminhos simples de comprimento três; 41.436.748 pares de extremos; 747.421.394 junções candidatas; 10.000 verificações por oráculo direto.
+- 629.743.355.272 decomposições válidas; 157.435.838.818 ciclos C8 ponderados.
+- Totais: (C8_{1,4}=98.306.121.241), (C8_{2,3}=59.129.717.577).
+- 25 assinaturas estruturais, 25 entradas; cada uma tem exatamente um par C8; multiplicidades somam 35.294.
+
+Recomputação independente sobre o JSON:
+- 22 pares C8 distintos;
+- 14.385 componentes no par (0,0);
+- 20.909 componentes com (C8_{1,4}>C8_{2,3});
+- zero componentes com (C8_{2,3}>C8_{1,4});
+- zero discrepâncias na constância do par dentro das 25 assinaturas.
+
+Isto homologa a reprodução computacional AC para o conjunto de entrada e a implementação versionada. Não homologa uma prova universal da dominância, nem transforma as contagens em invariantes topológicos do enlace.

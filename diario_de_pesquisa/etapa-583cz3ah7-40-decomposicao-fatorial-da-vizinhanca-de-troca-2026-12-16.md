@@ -67,3 +67,38 @@ A regularidade entre holonomias é notável, mas permanece um resultado da matri
 - SHA-256 ZIP: `f99b99296cbfdd965f43b2cf0830ce54827ff980ef49ba7ad1497137b02f8eb5`.
 - SHA-256 JSON: `24393f3794d5a2d981004b296bbb2b62f7c7ed6b4fc5ecdc42df01daa046d726`.
 - O SHA-256 do JSON confere com o arquivo `.sha256` interno do artefato baixado; o arquivo foi reaberto e conferido.
+
+
+## Resultados e auditoria concluída
+
+A decomposição foi executada sobre a grade completa de 90 trocas em cada holonomia. Para |I6|, as parcelas da soma de quadrados foram:
+
+| Parcela | {1,4} | {2,3} |
+|---|---:|---:|
+| Classe retirada | 3,092% | 3,194% |
+| Classe inserida | 76,419% | 76,079% |
+| Interação do par | 20,489% | 20,727% |
+
+Para I6 assinado, as parcelas foram 0,319%/0,323% (retirada), 79,095%/78,905% (inserção) e 20,586%/20,773% (interação), para {1,4}/{2,3}. As discrepâncias das identidades de soma de quadrados ficaram abaixo de 10^-83.
+
+P25 varia de 0,00822560 a 0,02791479 bit em {1,4} e de 0,00826784 a 0,02856772 bit em {2,3}; as razões máximo/mínimo são 3,394 e 3,455. P17 varia de 0,00506920 a 0,01246168 e de 0,00490572 a 0,01202676 bit; razões 2,458 e 2,452. Em ambos os casos, retirar P04/P20/P24 gera efeitos maiores que retirar P05/P11/P18.
+
+O campo de auditoria registra 54 células abaixo de 10^-70 bit em cada holonomia. Essas células são tratadas como numericamente nulas; a contagem não representa uma amostra estatística independente.
+
+## Conclusão
+
+A paisagem de troca é dominada pelo efeito médio da classe inserida, mas cerca de um quinto da variação de |I6| corresponde à interação específica do par. P25 e P17 apresentam uma modulação consistente entre holonomias conforme a classe retirada. O resultado explica por que as médias marginais não bastam e sugere, como próxima investigação, testar a estabilidade do agrupamento {P04,P20,P24}/{P05,P11,P18} em outras testemunhas, sem aumentar ainda a ordem algébrica.
+
+A decomposição é descritiva e finita; não é ANOVA inferencial, não produz p-valores e não estabelece causalidade, invariância por isotopia ou universalidade.
+
+## Implementação, CI e integridade
+
+- Script: `scripts/analyze_stage583cz3ah7_40_two_way_swap_decomposition.py`.
+- Testes: `scripts/tests/test_stage583cz3ah7_40_two_way_swap_decomposition.py` — quatro controles sintéticos aprovados.
+- Workflow: `.github/workflows/verify-stage583cz3ah7-40.yml`.
+- CI: [49931942632 — sucesso](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49931942632).
+- Commit da implementação: `fd98a45683aadb8a24921b30ef20ab5dbbfafd94`.
+- Artefato: 17061755003, `borromean-stage583cz3ah7-40-two-way-swap-decomposition`.
+- SHA-256 ZIP: `f99b99296cbfdd965f43b2cf0830ce54827ff980ef49ba7ad1497137b02f8eb5`.
+- SHA-256 JSON: `24393f3794d5a2d981004b296bbb2b62f7c7ed6b4fc5ecdc42df01daa046d726`.
+- JSON baixado, reaberto e validado; SHA-256 confere com o arquivo interno `.sha256`.

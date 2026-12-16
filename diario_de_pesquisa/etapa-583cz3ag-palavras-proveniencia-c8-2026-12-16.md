@@ -1,0 +1,38 @@
+# Etapa 583-CZ.3-AG — palavras de proveniência L/R nos ciclos C8
+
+**Data:** 16/12/2026  
+**Estado:** implementação registrada; CI 49774476290 enfileirada após correção de escopo do acumulador. A primeira execução 49774395254 foi iniciada antes dessa correção e não deve ser usada para homologar o código atual.
+
+## 1. Pergunta
+
+A etapa AF demonstrou que cada aresta não nula da matriz CC tem proveniência exclusiva L ou R: o coeficiente vem de exatamente um dos dois somatórios. A etapa AG testa como essas marcas binárias se distribuem ao longo dos oito lados de cada ciclo C8 contado pelo censo anterior.
+
+## 2. Palavra de um ciclo
+
+Para a representação do ciclo usada pelo censo C8, a sequência de arestas é:
+
+`c1 — rm — cm — r1 — c2 — rm2 — cm2 — r2 — c1`.
+
+A palavra L/R é formada pelas três arestas do primeiro caminho de comprimento três, pela aresta de junção, pelas três arestas do segundo caminho e pela aresta de fechamento. Codifica-se L=0 e R=1. Cada palavra binária de comprimento oito é reduzida à menor representante de sua órbita sob rotações e reversão (ação diedral D8).
+
+## 3. Método computacional
+
+O programa `scripts/borromean_stage583cz3ag_c8_provenance_words.cpp` reutiliza o censo exato de caminhos, pares de extremidades e junções da etapa 583-CZ.3-X. O arquivo de proveniência AF é lido em paralelo ao arquivo canônico de equações, verificando para cada registro os identificadores de linha/coluna e o coeficiente final. A marca L/R é incorporada à codificação compacta de cada caminho de comprimento três.
+
+Para cada junção candidata, as frequências dos oito padrões de caminho são corrigidas pela exclusão exata de caminhos que compartilham os vértices extremos proibidos. Um oráculo de enumeração direta confere as frequências dos padrões dos dois caminhos nos primeiros 10.000 casos. As frequências são então combinadas com as duas arestas de junção, canonicalizadas sob D8 e acumuladas globalmente.
+
+O total de decomposições deve reproduzir 629.743.355.272; cada ciclo C8 deve aparecer quatro vezes no esquema de decomposição já auditado, de modo que o total após divisão por quatro deve ser 157.435.838.818. O código exige essas identidades e a divisibilidade por quatro de cada classe de palavra canônica.
+
+## 4. Limites
+
+Esta primeira etapa classifica a palavra L/R sem ainda condicionar a distribuição pela holonomia quadrática `{1,4}` ou `{2,3}`. Portanto, não pode explicar por si só a dominância entre essas classes. A etapa seguinte deverá cruzar (palavra diedral, classe de holonomia) e procurar uma regra estrutural ou um contraexemplo.
+
+A palavra depende da apresentação matricial e da rotulagem CC. Não é apresentada como invariante topológico do enlace nem como dado de multicurvas de Khovanov de KWZ.
+
+## 5. Execução e homologação
+
+- Script: `scripts/borromean_stage583cz3ag_c8_provenance_words.cpp`.
+- Workflow: `.github/workflows/verify-stage583cz3ag.yml`.
+- Execução inicial, anterior à correção de escopo: `49774395254`.
+- Execução com o código corrigido: `49774476290`.
+- A homologação dependerá da conclusão bem-sucedida, da inspeção do JSON e da confirmação dos totais e dos oráculos. Até lá, não há contagens de palavras homologadas.

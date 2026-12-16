@@ -63,7 +63,7 @@ struct Top{u64 value=0,paths=0,pairs=0;uint32_t root=0;};
 static void keep(vector<Top>&v,Top t){v.push_back(t);sort(v.begin(),v.end(),[](const Top&a,const Top&b){return a.value>b.value;});if(v.size()>4)v.pop_back();}
 struct HolTop{u64 c8=0,c14=0,c23=0,paths=0,pairs=0,joins=0;uint32_t root=0;};
 int main(int argc,char**argv){
- bool profile_real=false;u64 profile_limit=0;u64 profile_component_limit=64;
+ bool profile_real=false;u64 profile_limit=0;u64 profile_component_limit=256;
  if(argc!=3&&argc!=5)return 2;
  if(argc==5){if(string(argv[3])!="--profile-real")return 2;profile_real=true;profile_limit=stoull(argv[4]);if(!profile_limit)return 2;}
  vector<vector<pair<uint32_t,uint8_t>>>rn(R),cn(C);DSU d;ifstream in(argv[1]),prov(argv[2]);if(!in||!prov)return 3;

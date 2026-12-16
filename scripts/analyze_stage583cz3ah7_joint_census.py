@@ -172,13 +172,20 @@ def main() -> None:
     matrix = validate_artifact(data)
     report = analyze_matrix(matrix)
     if "joint_by_component_cycles" in data:
+        component_items = data["joint_by_component_cycles"]
+        roots = [item["component_root"] for item in component_items]
+        if any(type(root) is not int or not 0 <= root < 2420832 for root in roots):
+            raise ValueError("component roots must be unique valid matrix vertex IDs")
+        if len(set(roots)) != len(roots):
+            raise ValueError("component roots must be unique")
         component_matrices = [
             parse_int_matrix(item["matrix"])
-            for item in data["joint_by_component_cycles"]
+            for item in component_items
         ]
         report["component_analysis"] = analyze_component_matrices(
             component_matrices, matrix
         )
+        report["component_analysis"]["component_roots_validated"] = len(roots)
     else:
         report["component_analysis"] = {
             "status": "not_available",

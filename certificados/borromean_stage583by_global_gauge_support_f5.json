@@ -1,0 +1,36 @@
+{
+  "stage": "583-BY",
+  "field": "F5",
+  "basis_dimension": 1579,
+  "gauge_family": "All strictly filtration-raising blocks N[U,S] with U>=S coordinatewise and U!=S; no restriction to immediate covers. A single common N is used for X and Y.",
+  "linearized_system": "For both G=X,Y impose every forbidden comparable block of G+GN-NG to vanish, including blocks currently zero. The same entries of N are shared by all equations.",
+  "strictly_comparable_cell_pairs": 200,
+  "global_unknowns": 791676,
+  "per_generator": {
+    "x": {
+      "forbidden_cell_pairs": 205,
+      "scalar_equations": 814303,
+      "rows_touched_by_some_global_gauge_variable": 513348,
+      "rows_with_no_gauge_coefficient": 300955,
+      "nonzero_current_rhs_entries": 310,
+      "nonzero_rhs_entries_in_zero_rows": 0
+    },
+    "y": {
+      "forbidden_cell_pairs": 205,
+      "scalar_equations": 814853,
+      "rows_touched_by_some_global_gauge_variable": 513426,
+      "rows_with_no_gauge_coefficient": 301427,
+      "nonzero_current_rhs_entries": 741,
+      "nonzero_rhs_entries_in_zero_rows": 0
+    }
+  },
+  "total_scalar_equations": 1629156,
+  "total_current_rhs_nonzero_entries": 1051,
+  "total_rows_without_any_gauge_coefficient": 602382,
+  "total_nonzero_rhs_in_zero_rows": 0,
+  "conclusion": "No immediate zero-row obstruction exists in the full filtration-raising gauge family. This does not prove consistency: exact rank/compatibility of the 1,629,156-equation coupled system remains uncomputed.",
+  "input_sha256": "819e2bd7e174b803576aa201c905b01dbcd073ad8f4f02fcdd7354744ebfb533",
+  "workflow_run": 49707537884,
+  "artifact_id": 16958192700,
+  "artifact_sha256": "sha256:ef3554d99d62855f8c5498076f3f380d28bde7847647dd979cc1d453f9fb3373"
+}

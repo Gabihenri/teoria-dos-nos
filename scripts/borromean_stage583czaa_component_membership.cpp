@@ -93,6 +93,7 @@ int main(int argc,char**argv){
   }}}}
   for(uint32_t c:cols)local[c]=-1;
   if(decomp%4||cl14%4||cl23%4)return 16;
+  {map<uint32_t,uint32_t> degree_hist;for(uint32_t c:cols)++degree_hist[(uint32_t)cn[c].size()];vector<pair<uint32_t,uint32_t>> key(degree_hist.begin(),degree_hist.end());structural_class_pairs[key][{cl14/4,cl23/4}]++;}
   ++comp_n;sum_paths+=cp;sum_pairs+=cq;sum_joins+=joins;sum_decomp+=decomp;class14+=cl14/4;class23+=cl23/4;
   max_paths=max(max_paths,cp);max_pairs=max(max_pairs,cq);max_joins=max(max_joins,joins);keep(top_join,{joins,cp,cq,root});top_hol.push_back({(cl14+cl23)/4,cl14/4,cl23/4,cp,cq,joins,root});
  }
@@ -117,6 +118,7 @@ int main(int argc,char**argv){
  if(total_c8!=157435838818ULL || total14!=98306121241ULL || total23!=59129717577ULL || gnum>gden || g14>d14 || g23>d23)return 18;
  map<pair<u64,u64>,u64> joint; map<pair<u64,u64>,vector<uint32_t>> joint_roots; map<int64_t,u64> difference_hist;
  u64 dominant14=0,dominant23=0,tied=0; __uint128_t sumxy=0;
+ map<vector<pair<uint32_t,uint32_t>>,map<pair<u64,u64>,u64>> structural_class_pairs;
  for(const auto&t:top_hol){joint[{t.c14,t.c23}]++;joint_roots[{t.c14,t.c23}].push_back(t.root);difference_hist[(int64_t)t.c14-(int64_t)t.c23]++;sumxy+=(__uint128_t)t.c14*t.c23;if(t.c14>t.c23)++dominant14;else if(t.c23>t.c14)++dominant23;else ++tied;}
  long double cov=(long double)sumxy/ncomp-((long double)total14/ncomp)*((long double)total23/ncomp);
  long double var14=(long double)sq14/ncomp-((long double)total14/ncomp)*((long double)total14/ncomp);
@@ -146,7 +148,9 @@ int main(int argc,char**argv){
  {bool first=true;for(const auto&kv:hist14){if(!first)cout<<",";first=false;cout<<"{\"value\":"<<kv.first<<",\"component_count\":"<<kv.second<<"}";}}
  cout<<"],\"hhi_scaled_1e8\":"<<h14<<",\"hhi_numerator\":\""<<u128str(sq14)<<"\",\"hhi_denominator\":\""<<u128str((__uint128_t)total14*total14)<<"\",\"gini_numerator\":\""<<u128str(g14)<<"\",\"gini_denominator\":\""<<u128str(d14)<<"\"},\"class_2_3\":{\"total\":"<<total23<<",\"distinct_values\":"<<hist23.size()<<",\"histogram\":[";
  {bool first=true;for(const auto&kv:hist23){if(!first)cout<<",";first=false;cout<<"{\"value\":"<<kv.first<<",\"component_count\":"<<kv.second<<"}";}}
- cout<<"],\"hhi_scaled_1e8\":"<<h23<<",\"hhi_numerator\":\""<<u128str(sq23)<<"\",\"hhi_denominator\":\""<<u128str((__uint128_t)total23*total23)<<"\",\"gini_numerator\":\""<<u128str(g23)<<"\",\"gini_denominator\":\""<<u128str(d23)<<"\"}},\"peak_rss_KiB\":"<<ru.ru_maxrss<<",\"method\":\"Signature convolution over F5* with exact row, column and pair inclusion-exclusion; opposite endpoints removed before aggregation; first 10000 joins checked against direct enumeration.\",\"scope\":\"Exact componentwise weighted C8 holonomy census of the supplied labelled matrix; component concentration and quantiles for the supplied labelled matrix; not a topological invariant claim for the Borromean link.\"}\n";
+ cout<<"],\"hhi_scaled_1e8\":"<<h23<<",\"hhi_numerator\":\""<<u128str(sq23)<<"\",\"hhi_denominator\":\""<<u128str((__uint128_t)total23*total23)<<"\",\"gini_numerator\":\""<<u128str(g23)<<"\",\"gini_denominator\":\""<<u128str(d23)<<"\"}}"; cout<<",\"structural_class_c8_consistency\":{\"class_count\":"<<structural_class_pairs.size()<<",\"classes\":[";
+ {bool fc=true;for(const auto&kv:structural_class_pairs){if(!fc)cout<<",";fc=false;cout<<"{\"column_degree_histogram\":[";bool fd=true;for(auto [deg,count]:kv.first){if(!fd)cout<<",";fd=false;cout<<"["<<deg<<","<<count<<"]";}cout<<"],\"component_count\":";u64 total=0;for(auto p:kv.second)total+=p.second;cout<<total<<",\"distinct_C8_pairs\":"<<kv.second.size()<<",\"pairs\":[";bool fp=true;for(auto [p,count]:kv.second){if(!fp)cout<<",";fp=false;cout<<"{\"class_1_4\":"<<p.first<<",\"class_2_3\":"<<p.second<<",\"component_count\":"<<count<<"}";}cout<<"]}";}}
+ cout<<"]},\"peak_rss_KiB\":"<<ru.ru_maxrss<<",\"method\":\"Signature convolution over F5* with exact row, column and pair inclusion-exclusion; opposite endpoints removed before aggregation; first 10000 joins checked against direct enumeration.\",\"scope\":\"Exact componentwise weighted C8 holonomy census of the supplied labelled matrix; component concentration and quantiles for the supplied labelled matrix; not a topological invariant claim for the Borromean link.\"}\n";
 }
 
 // Stage 583-CZ.3-Z: paired joint distribution, dominance counts, differences and covariance.

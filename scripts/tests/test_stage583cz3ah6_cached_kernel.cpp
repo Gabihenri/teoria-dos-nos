@@ -61,10 +61,10 @@ static void check_component_cache(){
 int main(){
  check_component_cache();
  vector<uint64_t> threshold_a,threshold_b,above_a;
- for(uint32_t k=0;k<32;++k){threshold_a.push_back(pack(k,k+1,1+(k%4),k%8));threshold_b.push_back(pack(k+40,k+41,1+(k%4),k%8));}
- for(uint32_t k=0;k<33;++k)above_a.push_back(pack(k+80,k+81,1+(k%4),k%8));
- check(threshold_a,threshold_b,900,901,902,903); // 32 x 32 = 1024: direct branch
- check(above_a,threshold_b,900,901,902,903); // 33 x 32 = 1056: general branch
+ for(uint32_t k=0;k<48;++k){threshold_a.push_back(pack(k,k+1,1+(k%4),k%8));threshold_b.push_back(pack(k+60,k+61,1+(k%4),k%8));}
+ for(uint32_t k=0;k<49;++k)above_a.push_back(pack(k+100,k+101,1+(k%4),k%8));
+ check(threshold_a,threshold_b,900,901,902,903); // 48 x 32 = 1536: direct branch
+ check(above_a,threshold_b,900,901,902,903); // 49 x 32 = 1568: general branch
  check({pack(1,1,1,0),pack(1,1,2,1),pack(1,2,3,2),pack(2,1,4,3),pack(2,2,1,4),pack(3,3,2,5)},
        {pack(1,1,2,6),pack(1,2,3,7),pack(2,1,4,0),pack(2,2,1,1),pack(3,3,2,2)},1,1,2,2);
  mt19937_64 rng(0x583c3a6);
@@ -75,5 +75,5 @@ int main(){
    uint32_t afr=rng()%9,afc=rng()%9,bfr=rng()%9,bfc=rng()%9;
    check(a,b,afr,afc,bfr,bfc);
  }
- cout<<"AH.6 cached kernel: 501 differential cases passed (32x32 and 30x2); direct/general kernel (including 1024/1056 dispatch boundary), bounded cache reuse/bypass and small-slice fallback passed.\n";
+ cout<<"AH.6 cached kernel: 501 differential cases passed (32x32 and 30x2); direct/general kernel (including 1536/1568 dispatch boundary), bounded cache reuse/bypass and small-slice fallback passed.\n";
 }

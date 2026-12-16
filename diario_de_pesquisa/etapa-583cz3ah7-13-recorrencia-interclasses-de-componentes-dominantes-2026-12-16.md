@@ -96,3 +96,7 @@ No complemento de MI local nula, nenhuma combinação sinal/direção possui sup
 5. O grupo de MI local positiva replica o padrão global, mas é aninhado; o complemento de MI local nula não oferece suporte comum para esta comparação.
 
 O achado é uma regularidade descritiva dos rankings do censo finito, truncados em top-10. Não demonstra mecanismo topológico comum, causalidade, significância estatística, IID ou universalidade. Uma investigação posterior pode testar se a recorrência está associada a atributos estruturais das próprias componentes, desde que esses atributos sejam definidos independentemente dos rankings e submetidos a auditoria.
+
+## Retificação interpretativa — AH.7.17
+
+A auditoria AH.7.17 demonstrou que todos os componentes da mesma classe exata têm a mesma matriz C8 30×2 e que, em todas as listas top-10, os membros selecionados de uma classe são apenas o prefixo de menores raízes DSU. Portanto, as frequências top-1/top-5/top-10 por raiz registradas aqui são resultados do desempate determinístico após truncamento, não evidência de dominância individual entre componentes isomorfos. Os cálculos originais permanecem reproduzíveis, mas sua interpretação por raiz fica substituída. A unidade correta passa a ser a classe exata de isomorfismo; ver AH.7.17 e AH.7.18.

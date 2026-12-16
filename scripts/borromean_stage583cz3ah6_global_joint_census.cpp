@@ -182,7 +182,7 @@ int main(int argc,char**argv){
        <<",\"slice_a_mean\":"<<(profile_joins?double(profile_sum_a)/profile_joins:0)
        <<",\"slice_b_min\":"<<(profile_joins?profile_min_b:0)<<",\"slice_b_max\":"<<profile_max_b
        <<",\"slice_b_mean\":"<<(profile_joins?double(profile_sum_b)/profile_joins:0)
-       <<",\"reference_to_cached_ratio\":"<<(profile_cached_ns?double(profile_reference_ns)/profile_cached_ns:0)<<"}\\n";
+       <<",\"reference_to_cached_ratio\":"<<(profile_cached_ns?double(profile_reference_ns)/profile_cached_ns:0)<<"}\n";
    return 0;
  }
  __uint128_t joint_total=0, joint_cols[2]={}, joint_rows[30]={};

@@ -1,7 +1,7 @@
 # Etapa 583-CZ.3-AF — proveniência pré-soma das arestas da matriz CC
 
 **Data:** 16/12/2026  
-**Estado:** implementação registrada; CI 49773114008 em execução no momento desta anotação. Nenhum resultado numérico foi homologado ainda.
+**Estado:** homologada; CI 49773114008 aprovada e artefato inspecionado independentemente.
 
 ## 1. Pergunta
 
@@ -43,3 +43,27 @@ O arquivo contém apenas as arestas finais não nulas com seus dois termos separ
 - Execução CI: `49773114008`.
 - Estado observado nesta anotação: `in_progress`, etapa de reconstrução e emissão da proveniência.
 - Não registrar contagens ou alegar homologação até a conclusão bem-sucedida e inspeção do manifesto/artefato.
+## 6. Resultado homologado
+
+A execução `49773114008` terminou com sucesso. O artefato contém 2.984.225 arestas não nulas, cada uma registrada com suas duas contribuições pré-soma. A leitura independente de todos os registros confirmou:
+
+- 1.307.830 arestas `left_only` (contribuição positiva do primeiro somatório);
+- 1.676.395 arestas `right_only` (contribuição negativa do segundo somatório);
+- zero arestas com ambas as contribuições não nulas;
+- zero cancelamentos entre os dois somatórios no suporte final;
+- para cada registro, o coeficiente final coincide com `left + right (mod 5)`;
+- as contagens por operador são X: 605.476 à esquerda e 778.896 à direita; Y: 702.354 à esquerda e 897.499 à direita.
+
+A soma das duas classes é exatamente 2.984.225. A auditoria independente percorreu todos os registros, confirmou 1.026.774 linhas com pelo menos uma aresta e grau máximo de linha 56, em concordância com o censo AE.
+
+**Conclusão exata desta etapa:** no sistema CC exportado, o suporte não nulo dos dois somatórios é disjunto. Cada aresta do grafo de incidência tem proveniência única: um dos dois termos, nunca a soma de ambos. Portanto, a redução módulo 5 não está escondendo cancelamentos entre esses dois termos nas arestas que permanecem no grafo. Isso é uma propriedade da exportação matricial finita auditada, não uma prova topológica.
+
+## 7. Reprodutibilidade e certificados
+
+- CI: `49773114008` — `success`.
+- Artefato: `16986338817`, ZIP SHA-256 `4af6c9b6c8dbebfa8b77c5ec0ec5f4bff52dd5937bec4bc310bed88dafcede1`.
+- Arquivo comprimido de proveniência: 13.286.735 bytes; SHA-256 `979a8e0d6802df998d3637bec5aef65311d8a6b5e4794c03018cf03946b315ce`.
+- SHA-256 do fluxo descompactado: `073659c36b5731cb228a432cd5231f3b14aa42adc194c2fd63944bcb86ecdd9e`.
+- Certificado versionado: `certificados/borromean_stage583cz3af_edge_provenance_f5.json`.
+
+A próxima etapa pode agora atribuir a cada aresta um tipo binário de proveniência (L/R) e estudar as palavras de oito letras induzidas nos ciclos C8. O primeiro teste deve ser a distribuição dessas palavras e de suas órbitas sob rotações e reversão, sem pressupor que qualquer padrão implique produto quadrado.

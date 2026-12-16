@@ -1,0 +1,31 @@
+{
+  "stage": "583-CE-bipartite-components",
+  "status": "profiled",
+  "field": "F5",
+  "equation_rows": 1629156,
+  "column_count": 791676,
+  "zero_coefficient_rows_removed_from_graph": 602382,
+  "isolated_columns": 4350,
+  "nonzero_rows_in_components": 1026774,
+  "nonisolated_columns_in_components": 787326,
+  "coefficient_edges": 2984225,
+  "nonzero_rhs_rows": 1051,
+  "component_count": 40709,
+  "components_with_rhs": 1,
+  "largest_components": [
+    {"rows":59950,"columns":49281,"edges":240468,"min_row":82664,"rhs_nonzero_rows":1051,"x_rows":28558,"y_rows":31392},
+    {"rows":60873,"columns":41870,"edges":240668,"min_row":175348,"rhs_nonzero_rows":0,"x_rows":32215,"y_rows":28658},
+    {"rows":44548,"columns":32215,"edges":183524,"min_row":332428,"rhs_nonzero_rows":0,"x_rows":22560,"y_rows":21988},
+    {"rows":28223,"columns":22560,"edges":126380,"min_row":545413,"rhs_nonzero_rows":0,"x_rows":12905,"y_rows":15318}
+  ],
+  "component_size_frequency_rows_cols": {
+    "1,2":5415,"2,3":5415,"3,4":5235,"4,4":1505,"4,5":3735,"7,6":3010,
+    "10,8":2870,"12,9":1505,"13,10":2485,"17,12":2870,"22,15":2485,"24,16":1365,
+    "31,20":2485,"194,281":45,"669,562":35,"1144,843":35,"1201,930":35,
+    "1618,1230":35,"1619,1124":35,"1886,1325":35,"2382,1791":35,"2571,1720":35,
+    "28223,22560":1,"44548,32215":1,"59950,49281":1,"60873,41870":1
+  },
+  "operator_nonzero_rows": {"x":513348,"y":513426},
+  "method": "Union-find on the bipartite graph with row vertices and shared global column vertices; component identifier is the minimum row_id in that component.",
+  "interpretation": "Each connected component is an independent linear subsystem after simultaneous row/column permutation. This graph decomposition does not compute component rank or consistency."
+}

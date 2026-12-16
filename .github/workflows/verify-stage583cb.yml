@@ -1,0 +1,32 @@
+name: Verify Stage 583-CB
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/borromean_stage583cb_catalogo_colunas_gauge_f5.py'
+      - 'certificados/borromean_stage583bz_triangular_gauge_f5.json'
+      - '.github/workflows/verify-stage583cb.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify-stage583cb:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Build deterministic shared-column catalogue
+        run: python scripts/borromean_stage583cb_catalogo_colunas_gauge_f5.py
+      - name: Upload catalogue and manifest
+        uses: actions/upload-artifact@v4
+        with:
+          name: borromean-stage583cb-shared-gauge-columns-f5
+          path: |
+            artifacts/borromean_stage583cb_gauge_columns_f5.jsonl.gz
+            artifacts/borromean_stage583cb_gauge_columns_f5.manifest.json
+          if-no-files-found: error

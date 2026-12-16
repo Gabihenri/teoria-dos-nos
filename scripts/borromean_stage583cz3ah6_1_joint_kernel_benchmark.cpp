@@ -176,7 +176,7 @@ int main(int argc,char**argv){
  if(total_c8!=157435838818ULL || gnum>gden)return 18;
  if(top_hol.size()>10)top_hol.resize(10);
  struct rusage ru{};getrusage(RUSAGE_SELF,&ru);auto ms=chrono::duration_cast<chrono::milliseconds>(chrono::steady_clock::now()-t0).count();
- cout<<"{\"stage\":\"583-CZ.3-AH.5-real-join-audit\",\"status\":\"passed\",\"components_with_paths\":"<<comp_n
+ cout<<"{\"stage\":\"583-CZ.3-AH.6.1-joint-kernel-benchmark\",\"status\":\"passed\",\"components_with_paths\":"<<comp_n
  <<",\"simple_length3_paths\":"<<sum_paths<<",\"distinct_endpoint_pairs\":"<<sum_pairs<<",\"candidate_endpoint_pair_joins\":"<<sum_joins
  <<",\"direct_oracle_checks\":"<<oracle_n<<",\"AH_real_join_checks\":"<<ah_real_checks<<",\"AH_direct_30x2_checks\":"<<ah_direct_checks<<",\"AH_kernel_10000_elapsed_ms\":"<<(ah_kernel_ns/1000000)<<",\"valid_decompositions\":"<<sum_decomp<<",\"C8_total\":"<<(sum_decomp/4)
  <<",\"C8_class_{1,4}\":"<<class14<<",\"C8_class_{2,3}\":"<<class23

@@ -1,0 +1,123 @@
+{
+  "stage": "583-BS",
+  "field": "F5",
+  "group": "C5 x C5",
+  "quotient_dimension": 1579,
+  "associated_quotient_dimensions_5x5": [
+    [
+      75,
+      71,
+      71,
+      71,
+      71
+    ],
+    [
+      73,
+      58,
+      58,
+      58,
+      58
+    ],
+    [
+      73,
+      58,
+      58,
+      58,
+      58
+    ],
+    [
+      73,
+      58,
+      58,
+      58,
+      58
+    ],
+    [
+      73,
+      58,
+      58,
+      58,
+      58
+    ]
+  ],
+  "selected_complement_dimensions_5x5": [
+    [
+      75,
+      71,
+      71,
+      71,
+      71
+    ],
+    [
+      73,
+      58,
+      58,
+      58,
+      58
+    ],
+    [
+      73,
+      58,
+      58,
+      58,
+      58
+    ],
+    [
+      73,
+      58,
+      58,
+      58,
+      58
+    ],
+    [
+      73,
+      58,
+      58,
+      58,
+      58
+    ]
+  ],
+  "denominator_ranks_5x5": [
+    [
+      1504,
+      1141,
+      838,
+      535,
+      232
+    ],
+    [
+      1147,
+      870,
+      638,
+      406,
+      174
+    ],
+    [
+      842,
+      638,
+      464,
+      290,
+      116
+    ],
+    [
+      537,
+      406,
+      290,
+      174,
+      58
+    ],
+    [
+      232,
+      174,
+      116,
+      58,
+      0
+    ]
+  ],
+  "number_of_selected_complement_vectors": 1579,
+  "global_rank_of_all_complements": 1579,
+  "local_complements_span_each_Fij": true,
+  "global_complements_form_basis_of_Q": true,
+  "input_sha256": "819e2bd7e174b803576aa201c905b01dbcd073ad8f4f02fcdd7354744ebfb533",
+  "interpretation": "The union of the 25 locally selected complements has 1579 vectors and exact global rank 1579, hence is a vector-space basis of Q. This does not assert a direct sum of H-modules or stability of each complement under x and y."
+}

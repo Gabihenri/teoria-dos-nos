@@ -1,0 +1,32 @@
+name: Borromean Stage 583-BH Modular Permutation Fox Module
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage583bh_mod2_permutation_module.py"
+      - "scripts/borromean_stage583bg_prepare_candidates.py"
+      - ".github/workflows/borromean-stage583bh-mod2-permutation-module.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Prepare exact 612 candidates
+        run: python scripts/borromean_stage583bg_prepare_candidates.py
+      - name: Compute modular permutation Fox module
+        run: python scripts/borromean_stage583bh_mod2_permutation_module.py
+      - name: Upload Stage 583-BH certificate
+        uses: actions/upload-artifact@v4
+        with:
+          name: borromean-stage583bh-mod2-permutation-fox-module
+          path: certificados/borromean_stage583bh_mod2_permutation_module.json
+          if-no-files-found: error

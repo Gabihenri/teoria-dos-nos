@@ -1,0 +1,54 @@
+name: Verify Stage 583-CL
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/borromean_stage583cl_auditar_graus_incidencia_f5.py'
+      - '.github/workflows/verify-stage583cl.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: read
+
+jobs:
+  audit-original-incidence-degrees:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Download Stage 583-CC equations
+        uses: actions/download-artifact@v4
+        with:
+          name: borromean-stage583cc-sparse-equations-f5
+          run-id: 49709895701
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: inputs/equations
+      - name: Download Stage 583-CH charts
+        uses: actions/download-artifact@v4
+        with:
+          name: borromean-stage583ch-free-column-classification
+          run-id: 49713184250
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: inputs/ch
+      - name: Download Stage 583-CJ chart
+        uses: actions/download-artifact@v4
+        with:
+          name: borromean-stage583cj-hash-pivot-classification
+          run-id: 49713803651
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: inputs/cj
+      - name: Audit original column incidence degrees
+        run: |
+          python scripts/borromean_stage583cl_auditar_graus_incidencia_f5.py \
+            --equations inputs/equations/borromean_stage583cc_sparse_equations_f5.jsonl.gz \
+            --ch-dir inputs/ch --cj-dir inputs/cj --output-dir artifacts
+      - name: Upload incidence degree certificate
+        uses: actions/upload-artifact@v4
+        with:
+          name: borromean-stage583cl-incidence-degree-audit
+          path: artifacts/
+          if-no-files-found: error

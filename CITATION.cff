@@ -1,7 +1,8 @@
 cff-version: 1.2.0
 message: "Se este repositório for utilizado, cite-o como indicado abaixo."
-title: "Teoria dos Nós"
+title: "Nós, enlaces e estruturas combinatório-algébricas: fundamentos topológicos e auditoria computacional de uma construção associada aos Borromeanos"
 authors:
   - family-names: "dos Santos"
     given-names: "Leandro Sabino"
 type: software
+ date-released: 2026-12-16

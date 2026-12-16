@@ -48,3 +48,17 @@ A homologação global continua bloqueada até:
 - artefato completo e hash auditados.
 
 Nenhuma associação palavra–holonomia, correlação, independência ou causalidade é afirmada nesta etapa.
+
+
+## 5. Auditoria da primeira CI e correção
+
+A primeira execução `49781289304` compilou, mas falhou durante os testes por underflow na rotina de inclusão-exclusão. O problema não era um dado inválido: a implementação subtraía primeiro a sobreposição por linha e depois a sobreposição por coluna, antes de adicionar a interseção. Esse caminho pode criar um intermediário negativo mesmo quando a exclusão da união é válida.
+
+A rotina foi reescrita para acumular separadamente, em cada célula dos 32×32 estados:
+- pares que compartilham linha;
+- pares que compartilham coluna;
+- pares que compartilham simultaneamente linha e coluna.
+
+Em seguida calcula a cardinalidade da união \(R+C-I\) em aritmética de 128 bits e só então a subtrai do total. O código também verifica que a interseção não excede nenhuma das duas marginais e que a união não excede o total. Commit da correção: `eeb19d3f6f7f65b3a495585a76bcefba78f8f16c`.
+
+A CI da versão corrigida foi disparada como execução `49781390203`; aguarda-se a conclusão. A execução anterior permanece registrada como falha e não é apresentada como validação.

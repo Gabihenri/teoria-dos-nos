@@ -103,7 +103,7 @@ def analyze(ah71,ab,ah716,ah717,ah720):
     "min_target_class_share":min(x["all_metrics"]["target_class_share"] for x in loo),
     "max_target_class_share":max(x["all_metrics"]["target_class_share"] for x in loo),
     "deletions_with_target_count_zero_weighted":sum(x["target_metrics"]["component_weighted_count"]==0 for x in loo),
-    "deletions_with_target_count_zero_class":sum(x["target_metrics"]["class_deduplicated_count"]==0 for x in loo)}}}
+    "deletions_with_target_count_zero_class":sum(x["target_metrics"]["class_deduplicated_count"]==0 for x in loo)}}
  return {"status":"validated","stage":"AH.7.28","target_word":TARGET,
   "threshold_abs_log2_R_bits":THRESHOLD,"sources":EXPECTED,
   "method":{"deletion_unit":"one exact isomorphism class at a time","recalculation":"remove its multiplicity-weighted C8 matrix from N_h and every n_wh; recompute each remaining class R using its own per-component n_ch","metrics":"both component-weighted and one-vote-per-class near-boundary counts; recompute rankings among all 30 D8 words","interpretation":"descriptive finite-census influence analysis, not inferential jackknife or uncertainty interval"},

@@ -1,0 +1,86 @@
+name: Verify Stage 583-CZ.3-AH.7.11 support-weight decomposition
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/analyze_stage583cz3ah7_11_support_weight_decomposition.py"
+      - "scripts/tests/test_stage583cz3ah7_11_support_weight_decomposition.py"
+      - ".github/workflows/verify-stage583cz3ah7-11.yml"
+  workflow_dispatch:
+permissions:
+  actions: read
+  contents: read
+jobs:
+  analyze-ah7-11:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run synthetic controls
+        run: python -m unittest discover -s scripts/tests -p "test_stage583cz3ah7_11_support_weight_decomposition.py" -v
+      - name: Download fixed AH.7.1 census
+        uses: actions/download-artifact@v4
+        with:
+          name: borromean-stage583cz3ah7-1-component-joint-census
+          run-id: 49803451685
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          repository: Gabihenri/teoria-dos-nos
+          path: inputs
+      - name: Download homologated AH.7.8 reference
+        uses: actions/download-artifact@v4
+        with:
+          name: borromean-stage583cz3ah7-8-kl-d8-contributions
+          run-id: 49905354852
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          repository: Gabihenri/teoria-dos-nos
+          path: inputs-ah78
+      - name: Download homologated AH.7.10 reference
+        uses: actions/download-artifact@v4
+        with:
+          name: borromean-stage583cz3ah7-10-holonomy-alignment
+          run-id: 49906617248
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          repository: Gabihenri/teoria-dos-nos
+          path: inputs-ah710
+      - name: Compute decomposition and reconcile
+        run: |
+          mkdir -p artifacts
+          python scripts/analyze_stage583cz3ah7_11_support_weight_decomposition.py inputs/borromean_stage583cz3ah7_1_component_joint_census.json --output artifacts/borromean_stage583cz3ah7_11_support_weight_decomposition.json
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          result=json.loads(Path("artifacts/borromean_stage583cz3ah7_11_support_weight_decomposition.json").read_text())
+          ref=json.loads(Path("inputs-ah710/borromean_stage583cz3ah7_10_holonomy_alignment.json").read_text())
+          ah78=json.loads(Path("inputs-ah78/borromean_stage583cz3ah7_8_kl_d8_contributions.json").read_text())
+          for group,g in result["groups"].items():
+              old=ref["groups"][group]
+              for cls in g["classes"]:
+                  w=cls["class_index"]
+                  oldcls=next((x for x in old["classes"] if x["class_index"]==w),None)
+                  if oldcls is None: raise AssertionError((group,w,"missing AH.7.10 class"))
+                  for h in ("{1,4}","{2,3}"):
+                      if abs(cls["net_KL_contribution_bits_by_holonomy"][h]-oldcls["KL_contribution_bits_by_holonomy"][h])>1e-12:
+                          raise AssertionError((group,w,h,"AH.7.10 reconciliation"))
+                  for sign_key in ("positive_terms","negative_absolute_terms"):
+                      p=cls[sign_key]
+                      if p["defined"]:
+                          tv=p["tv_decomposition"]["total_variation_distance"]
+                          ov=p["global_metrics"]["weighted_overlap"]
+                          assert abs(tv-(1-ov))<1e-12
+                          assert abs(p["tv_decomposition"]["reconciliation_residual"])<1e-12
+          for group,g in result["groups"].items():
+              for h in ("{1,4}","{2,3}"):
+                  s=next(x for x in ah78["groups"][group]["holonomy_strata"] if x["holonomy"]==h)
+                  if s["raw_decompositions"]:
+                      assert abs(g["I_W_C_given_h_bits"][h]-s["I_W_C_given_h_bits"])<1e-12
+          print("AH.7.11 reconciles with AH.7.8 and AH.7.10; all TV identities hold.")
+          PY
+          sha256sum artifacts/borromean_stage583cz3ah7_11_support_weight_decomposition.json > artifacts/borromean_stage583cz3ah7_11_support_weight_decomposition.sha256
+      - name: Upload reproducible AH.7.11 analysis
+        uses: actions/upload-artifact@v4
+        with:
+          name: borromean-stage583cz3ah7-11-support-weight-decomposition
+          path: artifacts/borromean_stage583cz3ah7_11_support_weight_decomposition.*
+          if-no-files-found: error

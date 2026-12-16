@@ -1,4 +1,4 @@
-- [Etapa 583-CU — isomorfismo exato dos componentes bipartidos rotulados](etapa-583cu-isomorfismo-exato-componentes-rotulados-f5-2026-12-16.md) — homologada; CI 49720789983 aprovada; 22 classes exatas nas 22 coortes repetidas, com 40.683 testemunhas verificadas independentemente.
+- [Etapa 583-CU — isomorfismo exato dos componentes bipartidos rotulados](etapa-583cu-isomorfismo-exato-componentes-rotulados-f5-2026-12-16.md) — homologada; CI 49720789983 aprovada; 26 classes exatas globais (22 coortes confirmadas por VF2 + 4 fingerprints singleton), com 40.683 testemunhas verificadas independentemente.
 
 - [Etapa 583-CT — prolongamento do refinamento 1-WL rotulado por coeficientes](diario_de_pesquisa/etapa-583ct-prolongamento-wl-rotulado-f5-2026-12-16.md) — CI 49719529098 aprovada; estabilização exata na rodada 16, com 288.351 classes; 22 fingerprints repetidos cobrindo 40.705 componentes.
 - [Etapa 583-CS — estabilização da partição 1-WL rotulada por coeficientes](diario_de_pesquisa/etapa-583cs-estabilizacao-wl-rotulado-f5-2026-12-16.md) — CI 49718212708 aprovada; 8 rodadas não estabilizaram; continuação homologada em 583-CT.

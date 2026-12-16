@@ -9,7 +9,9 @@ assert hashlib.sha256(raw).hexdigest() == "ee23e3e54046911524a7f18a9c228cbf11f96
 data = gzip.decompress(raw)
 assert hashlib.sha256(data).hexdigest() == "eb071d35f21214b5fc0200b352e4b5636526091db13acf12854640e9fc6c3eb2"
 combined, by_op = collections.Counter(), {"x": collections.Counter(), "y": collections.Counter()}
-rhs = collections.Counter()\nempty_support_rhs = collections.Counter()\nnonempty_support_rhs = collections.Counter()
+rhs = collections.Counter()
+empty_support_rhs = collections.Counter()
+nonempty_support_rhs = collections.Counter()
 rows = nnz = 0
 for line in data.splitlines():
     d = json.loads(line)
@@ -22,11 +24,17 @@ for line in data.splitlines():
     degree = len(pairs)
     combined[degree] += 1
     by_op[d["operator"]][degree] += 1
-    rhs[d["operator"]] += bool(d["rhs"])\n    if degree == 0:\n        empty_support_rhs[d["operator"]] += bool(d["rhs"])\n    else:\n        nonempty_support_rhs[d["operator"]] += bool(d["rhs"])
+    rhs[d["operator"]] += bool(d["rhs"])
+    if degree == 0:
+        empty_support_rhs[d["operator"]] += bool(d["rhs"])
+    else:
+        nonempty_support_rhs[d["operator"]] += bool(d["rhs"])
     nnz += degree
     rows += 1
 assert rows == 1629156 and nnz == 2984225
-assert rhs == {"x": 310, "y": 741}\nassert empty_support_rhs == {"x": 0, "y": 0}\nassert nonempty_support_rhs == {"x": 310, "y": 741}
+assert rhs == {"x": 310, "y": 741}
+assert empty_support_rhs == {"x": 0, "y": 0}
+assert nonempty_support_rhs == {"x": 310, "y": 741}
 assert combined[0] == 602382 and combined[2] == 901868
 assert max(combined) == 56
 assert sum(v for k,v in combined.items() if k > 0) == 1026774
@@ -41,7 +49,9 @@ out = {
  "rows_with_nonempty_support":rows-combined[0],
  "row_support_size_histogram":dict(sorted(combined.items())),
  "per_operator_support_size_histogram":{k:dict(sorted(v.items())) for k,v in by_op.items()},
- "nonzero_rhs_rows_by_operator":dict(rhs),\n "empty_support_rows_with_nonzero_rhs_by_operator":dict(empty_support_rhs),\n "nonempty_support_rows_with_nonzero_rhs_by_operator":dict(nonempty_support_rhs),
+ "nonzero_rhs_rows_by_operator":dict(rhs),
+ "empty_support_rows_with_nonzero_rhs_by_operator":dict(empty_support_rhs),
+ "nonempty_support_rows_with_nonzero_rhs_by_operator":dict(nonempty_support_rhs),
  "maximum_row_support":max(combined),
  "scope_limit":"Audits the exported, already combined coefficients. It does not separate the two algebraic summands before their F5 addition and therefore does not count cancellations between them."
 }

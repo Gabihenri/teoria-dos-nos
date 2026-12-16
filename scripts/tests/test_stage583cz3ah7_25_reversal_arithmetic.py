@@ -20,7 +20,7 @@ class AH725Tests(unittest.TestCase):
           m.log2ratio(a["N_total"],b["N_total"]),
           -m.log2ratio(a["n_word"],b["n_word"]),
           -m.log2ratio(a["n_component"],b["n_component"]))
-        direct=m.log2((a["n_joint"]*a["N_total"]/(a["n_word"]*a["n_component"]))/
+        direct=math.log2((a["n_joint"]*a["N_total"]/(a["n_word"]*a["n_component"]))/
           (b["n_joint"]*b["N_total"]/(b["n_word"]*b["n_component"])))
         self.assertAlmostEqual(sum(pieces),direct,places=12)
 

@@ -46,7 +46,7 @@ def class_features(classes,ab,ah716,words):
    if pid in signatures and signatures[pid]!=sig:raise ValueError("signature varies inside exact profile")
    signatures[pid]=sig
  positive=sorted((c for c in classes if sum(map(sum,c["matrix"]))>0),key=lambda x:x["profile_id"])
- if len(positive)!=22 or set(signatures)<={c["profile_id"] for c in positive}:raise ValueError("positive class/signature map incomplete")
+ if len(positive)!=22 or not {c["profile_id"] for c in positive}<=set(signatures):raise ValueError("positive class/signature map incomplete")
  wi=words.index("11111111")
  out={}
  for c in positive:

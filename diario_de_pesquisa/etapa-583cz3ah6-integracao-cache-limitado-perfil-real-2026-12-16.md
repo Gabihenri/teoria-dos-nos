@@ -283,3 +283,5 @@ O run `49798835229` concluiu com sucesso, incluindo os testes diferenciais e o b
 A mudança de desempenho entre 1024 e 4096 indica cruzamento nessa faixa para o padrão sintético testado. O limiar 256 é conservador demais nesse benchmark, pois encaminha para o kernel geral casos em que o direto ainda vence; porém, não se deve inferir um limiar universal a partir de uma única distribuição sintética.
 
 Foi ampliada a grade para medir produtos intermediários: 1536 (32×48), 2048 (32×64 e 16×128) e 3072 (48×64), além dos formatos existentes. Commit `b3815a4aad8a5269c7c681ee568ebfa0ca6ae88f`. A próxima CI deve delimitar a região de cruzamento. Ainda não alterar o limiar 256 até comparar os formatos e, idealmente, padrões com compartilhamento de linhas/colunas e coordenadas.
+
+A ampliação intermediária está sendo verificada no run `49798960274` (workflow de kernel AH.6). Na última consulta, a compilação dos testes diferenciais estava em andamento; os resultados dos novos formatos ainda não estão disponíveis. Nenhuma mudança no limiar foi aplicada.

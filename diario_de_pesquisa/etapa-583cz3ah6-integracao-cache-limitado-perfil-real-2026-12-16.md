@@ -165,3 +165,13 @@ Run `49797264975`, commit `b693da7f6982cbf7a998cebe1dde95065dd9eaee`, artefato `
 - CI de testes/benchmark no mesmo commit: run `49797264981`, sucesso.
 
 O recorte cobre componentes desde 3 até 49.281 colunas, reduzindo o viés de selecionar apenas os maiores. Ainda assim, são os primeiros joins encontrados em cada componente selecionado, e não uma amostra aleatória de todos os joins. A conclusão sustentada é mais limitada e robusta: nas fatias efetivamente observadas nesse desenho estratificado, os slices continuam minúsculos e o cache não compensa seu custo. Não extrapolar o fator 26,2× ao censo completo.
+
+## 12. Amostragem interna de joins por fatias de caminhos
+
+A amostragem anterior selecionava os primeiros oito joins encontrados em cada componente. Isso podia concentrar observações em poucas fatias iniciais, mesmo após estratificar os componentes por tamanho.
+
+O profiler agora seleciona até oito índices de fatias `pi` igualmente espaçados no conjunto ordenado de caminhos do componente. Para cada fatia selecionada, registra o primeiro join admissível encontrado e não adiciona outros joins daquela mesma fatia. Assim, a amostra cobre o eixo interno de caminhos em cada componente, mantendo limite de até oito joins por componente. O procedimento é determinístico e não aleatório; não deve ser descrito como amostragem probabilística nem como amostra uniforme de todos os joins.
+
+- O teste diferencial e a compilação do profiler passaram no run `49797672402` (501 casos, fronteira de despacho 256/272, classificação 30×2).
+- Benchmark sintético desse run: 512 pares de slices, 200 repetições; kernel geral 198,000 ms, direto 9,12335 ms, aceleração 21,70×. É evidência sintética, não medição do censo.
+- Perfis reais foram disparados nos runs `49797672282` e `49797695911` em commits consecutivos do mesmo ajuste (a alteração do rótulo do workflow também disparou o perfil). Ambos ainda estavam reconstruindo proveniência na última consulta; aguardam-se os artefatos. As execuções são redundantes e não devem ser interpretadas como réplicas estatísticas independentes.

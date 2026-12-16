@@ -68,7 +68,7 @@ def analyze(inputs,ah37,ah42):
  for hi,h in enumerate(base.HOLONOMIES):
   rows=ah37["results_by_holonomy"][h]["neighbor_rows_ranked_by_fixed_witness_abs"]
   qlist=[tuple(x["excluded_classes"]) for x in rows]
-  needed={tuple(sorted(E)) for Q in qlist for k in range(6) for E in itertools.combinations(Q,k)}
+  needed={tuple(sorted(E)) for Q in qlist for k in range(7) for E in itertools.combinations(Q,k)}
   counts={}
   for E in sorted(needed,key=lambda z:(len(z),z)):
    excluded=set(E);selected=[c for c in positive if c["profile_id"] not in excluded]

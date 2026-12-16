@@ -1,7 +1,7 @@
 # Etapa 583-CC — exportação esparsa do sistema acoplado de gauge
 
 **Data:** 16/12/2026  
-**Estado:** implementação publicada; primeira execução da CI falhou por ausência de uma entrada de origem obrigatória; etapa não homologada.
+**Estado:** dependência de entrada restaurada a partir do arquivo arquivado da Etapa 583-BY; nova execução da CI pendente; etapa ainda não homologada.
 
 ## 1. Objetivo
 
@@ -29,7 +29,7 @@ A reconstrução parte dos módulos de Fox e das ações no quociente, sem depen
 
 ## 5. Limites
 
-Esta etapa exporta o sistema, mas não executa eliminação. Não afirma posto, consistência, nulidade, dimensão afim nem existência de conjugador. A primeira execução (run 49709174071) falhou antes da exportação: o módulo `borromean_stage583bk_f5_fox_module.py` tenta ler `stage583bg_inputs.txt` na raiz, mas esse arquivo não está presente no checkout de `main`. Assim, a reconstrução do módulo e a geração do JSONL não foram executadas. A falha é de disponibilidade/reprodutibilidade da entrada, não evidência sobre o sistema matemático. A etapa não está homologada. Antes de repetir a exportação, é necessário recuperar e versionar a entrada original ou fornecer um artefato imutável com hash e instruções verificáveis de obtenção. O custo de armazenamento, tempo e memória deverá ser observado antes de qualquer escalonamento global.
+Esta etapa exporta o sistema, mas não executa eliminação. Não afirma posto, consistência, nulidade, dimensão afim nem existência de conjugador. A primeira execução (run 49709174071) falhou antes da exportação porque `stage583bg_inputs.txt` não estava materializado na raiz do checkout. A investigação recuperou a fonte arquivada já versionada em `certificados/stage583bg_inputs.txt.gz.b64`, usada pela Etapa 583-BY. O workflow foi corrigido para decodificar/descompactar essa entrada e exigir o SHA-256 previamente registrado `819e2bd7e174b803576aa201c905b01dbcd073ad8f4f02fcdd7354744ebfb533` antes de executar o exportador. Assim, a falha de disponibilidade foi endereçada sem recriar nem substituir os dados originais. A nova execução ainda precisa confirmar a integridade do hash, a reconstrução e a geração do JSONL; a etapa permanece não homologada até CI aprovada. O custo de armazenamento, tempo e memória deverá ser observado antes de qualquer escalonamento global.
 
 ## 6. Reprodutibilidade
 

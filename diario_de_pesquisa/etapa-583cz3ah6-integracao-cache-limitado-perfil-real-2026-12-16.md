@@ -373,3 +373,20 @@ Testes de fronteira e forma foram ampliados:
 - 16×128=2.048: geral;
 - 33×64=2.112: geral.
 O benchmark agora inclui 33×64 nos quatro padrões de sobreposição. Commits `960d1eb3c43b684c4afe420620e1c58a4eab37bc`, `e5c485f4cd230ce6e6cdaf644c28edbf671e9793`, `bab13df12a9975f3c72f9b24350a919b75bfe348`. A nova CI está pendente; não promover esta heurística para main antes da aprovação e de uma revisão dos resultados.
+
+### CI da heurística shape-aware — aprovada
+
+Run `49800118754` concluiu com sucesso: compilação, 501 testes diferenciais, benchmark pareado e grade de quatro padrões concluídos. A nova bateria confirmou que a decisão precisa considerar forma:
+- em 1.536, 16×96 disjunto favoreceu geral (geral/direto 0,844), enquanto 48×32 e 24×64 favoreceram direto; sobreposições também alteraram a vantagem;
+- em 2.048, 16×128 favoreceu geral em disjunto/linhas/colunas; 64×32 favoreceu direto nos quatro padrões; 32×64 variou, com geral ligeiramente mais rápido em disjunto nesta execução e direto nos três padrões de sobreposição;
+- em 2.112, o geral venceu em disjunto, enquanto direto venceu nos padrões com sobreposição.
+As razões variam entre execuções e hardware compartilhado; diferenças próximas de 1 não devem ser superinterpretadas.
+
+A heurística shape-aware passou nos testes explícitos:
+- 1.024: direto;
+- 1.536 com slice mínimo 24: direto;
+- 1.536 com slice mínimo 16: geral;
+- 2.048 com slice mínimo 32: direto;
+- 2.048 com slice mínimo 16: geral;
+- 2.112: geral.
+Os testes diferenciais confirmam que as 1.024 células 32×32 e a classificação 30×2 permanecem idênticas ao kernel geral nos casos de fronteira e nos 500 casos aleatórios determinísticos. A regra ainda é experimental e não foi promovida para main. O perfil real disponível anteriormente tinha produto máximo 312; assim, a heurística garante o caminho direto para todos os 604 joins amostrados, mas isso não substitui um censo global nem valida a distribuição completa.

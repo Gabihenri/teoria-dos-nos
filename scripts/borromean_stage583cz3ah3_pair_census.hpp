@@ -72,22 +72,6 @@ inline Hist packed_joint_histogram(const std::vector<std::uint64_t>& packed,
     }
     return out;
 }
-inline PairStates packed_pair_state_census(
-        const std::vector<std::uint64_t>& packed,
-        std::size_t a_begin,std::size_t a_end,
-        std::uint32_t a_forbidden_row,std::uint32_t a_forbidden_col,
-        std::size_t b_begin,std::size_t b_end,
-        std::uint32_t b_forbidden_row,std::uint32_t b_forbidden_col) {
-    if(a_begin>a_end || b_begin>b_end ||
-       a_end>packed.size() || b_end>packed.size())
-        throw std::out_of_range("invalid AG packed pair slices");
-    std::vector<PathRecord> a,b;
-    a.reserve(a_end-a_begin); b.reserve(b_end-b_begin);
-    for(std::size_t i=a_begin;i<a_end;++i) a.push_back(from_ag_packed(packed[i]));
-    for(std::size_t i=b_begin;i<b_end;++i) b.push_back(from_ag_packed(packed[i]));
-    return admissible_pair_states(a,b,a_forbidden_row,a_forbidden_col,
-                                   b_forbidden_row,b_forbidden_col);
-}
 
 inline std::map<std::uint32_t,Hist> group_by(const std::vector<PathRecord>& v,
                                              bool by_row,
@@ -155,6 +139,23 @@ inline PairStates admissible_pair_states(const std::vector<PathRecord>& a,
     }
     return total;
 }
+inline PairStates packed_pair_state_census(
+        const std::vector<std::uint64_t>& packed,
+        std::size_t a_begin,std::size_t a_end,
+        std::uint32_t a_forbidden_row,std::uint32_t a_forbidden_col,
+        std::size_t b_begin,std::size_t b_end,
+        std::uint32_t b_forbidden_row,std::uint32_t b_forbidden_col) {
+    if(a_begin>a_end || b_begin>b_end ||
+       a_end>packed.size() || b_end>packed.size())
+        throw std::out_of_range("invalid AG packed pair slices");
+    std::vector<PathRecord> a,b;
+    a.reserve(a_end-a_begin); b.reserve(b_end-b_begin);
+    for(std::size_t i=a_begin;i<a_end;++i) a.push_back(from_ag_packed(packed[i]));
+    for(std::size_t i=b_begin;i<b_end;++i) b.push_back(from_ag_packed(packed[i]));
+    return admissible_pair_states(a,b,a_forbidden_row,a_forbidden_col,
+                                   b_forbidden_row,b_forbidden_col);
+}
+
 inline Table classify(const PairStates& pairs,
                       std::uint8_t edge12_sig,std::uint8_t edge12_bit,
                       std::uint8_t edge21_sig,std::uint8_t edge21_bit) {

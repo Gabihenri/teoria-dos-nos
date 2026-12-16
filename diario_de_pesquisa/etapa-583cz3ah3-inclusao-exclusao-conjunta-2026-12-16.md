@@ -62,3 +62,12 @@ A rotina foi reescrita para acumular separadamente, em cada célula dos 32×32 e
 Em seguida calcula a cardinalidade da união \(R+C-I\) em aritmética de 128 bits e só então a subtrai do total. O código também verifica que a interseção não excede nenhuma das duas marginais e que a união não excede o total. Commit da correção: `eeb19d3f6f7f65b3a495585a76bcefba78f8f16c`.
 
 A CI da versão corrigida foi disparada como execução `49781390203`; aguarda-se a conclusão. A execução anterior permanece registrada como falha e não é apresentada como validação.
+
+
+## 6. CI da correção aprovada
+
+A execução `49781390203`, no commit `eeb19d3f6f7f65b3a495585a76bcefba78f8f16c`, terminou com **success**. O job compilou com `-Wall -Wextra -Wconversion -Werror` e passou os testes contra o oráculo direto nos seis cenários sintéticos, incluindo a interseção simultânea por linha e coluna.
+
+Link: https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49781390203
+
+A aprovação valida o núcleo genérico e os casos sintéticos. Não valida ainda a integração sobre os 35.294 componentes nem o censo conjunto real. A etapa AH.3 permanece parcialmente concluída, com o próximo trabalho concentrado na adaptação do enumerador AG e na auditoria de custo computacional.

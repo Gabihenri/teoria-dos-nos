@@ -1,0 +1,48 @@
+{
+  "stage": "583-CZ.3-T-component-local-packed-F5-path-signatures",
+  "status": "homologated",
+  "date": "2026-12-16",
+  "repository": "Gabihenri/teoria-dos-nos",
+  "branch": "main",
+  "input": {
+    "run_id": 49709895701,
+    "artifact_id": 16957779751,
+    "gzip_sha256": "ee23e3e54046911524a7f18a9c228cbf11f96c408e3dd92d1d7cf178245f4215"
+  },
+  "ci": {
+    "run_id": 49743391307,
+    "job_id": 153237144612,
+    "conclusion": "success",
+    "head_sha": "09abf89fde6da0c16b468a6bda39f309ef89fbbe",
+    "artifact_id": 16972269943,
+    "artifact_sha256": "04e9fd9a8c76865a4ae2bd826194b84554daee16140e1c0b88b6a4fe2c09945f"
+  },
+  "matrix": {
+    "rows": 1629156,
+    "columns": 791676,
+    "nonzero_coefficients": 2984225
+  },
+  "paths": {
+    "components_with_paths": 35294,
+    "simple_length3_paths": 188735227,
+    "distinct_endpoint_pairs": 41436748,
+    "maximum_paths_per_endpoint_pair": 355,
+    "maximum_component_paths": 26626772,
+    "maximum_component_endpoint_pairs": 6689209
+  },
+  "signature_histogram_F5": {
+    "1": 71393001,
+    "2": 23262945,
+    "3": 23616409,
+    "4": 70462872
+  },
+  "memory": {
+    "maximum_component_csr_payload_bytes": 333754914,
+    "maximum_component_csr_payload_GiB": 0.310833486,
+    "sum_component_csr_payload_bytes": 2262519952,
+    "peak_rss_KiB": 580288
+  },
+  "checksum_fnv1a": "5001a4388cda394b",
+  "method": "Two-pass component-local CSR; each uint64 stores the two internal vertices and the F5 path signature s(P)=a(Ra,C1)*a(R1,Ca)/a(Ra,Ca). The signature histogram is accumulated over all 188,735,227 simple length-three paths.",
+  "scope": "Full-input path-signature materialization only. No weighted endpoint-pair joins, disjoint path-pair total, or global C8 holonomy distribution has been computed. The histogram is over paths, not cycles, and is not a topological invariant."
+}

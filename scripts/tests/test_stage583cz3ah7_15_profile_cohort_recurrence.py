@@ -32,7 +32,9 @@ class ProfileCohortTests(unittest.TestCase):
     def test_recurrence_counts_from_class_lists(self):
         data={"groups":{"global":{"positive":{"H_1_4_excess":{
           "eligible_class_count":2,"root_recurrence":[
-            {"component_root":7,"classes_top1":2,"classes_top5":2,"classes_top10":2}],
+            {"component_root":7,"classes_top1":2,"classes_top5":2,"classes_top10":2},
+            {"component_root":8,"classes_top1":0,"classes_top5":1,"classes_top10":1},
+            {"component_root":9,"classes_top1":0,"classes_top5":1,"classes_top10":1}],
           "eligible_classes":[{"top10_roots":[7,8]},{"top10_roots":[7,9]}]}}}}}
         n,c=ah715.recurrence_counts(data,"global","positive","H_1_4_excess")
         self.assertEqual(n,2);self.assertEqual(c[7]["classes_top10"],2);self.assertEqual(c[7]["classes_top5"],2)

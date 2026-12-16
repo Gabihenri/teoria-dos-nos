@@ -1,4 +1,4 @@
-- [Etapa 583-CC — exportação esparsa do sistema acoplado de gauge — 16/12/2026](etapa-583cc-exportacao-equacoes-esparsas-gauge-f5-2026-12-16.md) — fonte restaurada e workflow corrigido; sem execução/artefato confirmado até a última consulta.
+- [Etapa 583-CC — exportação esparsa do sistema acoplado de gauge — 16/12/2026](etapa-583cc-exportacao-equacoes-esparsas-gauge-f5-2026-12-16.md) — fonte arquivada restaurada, hash-gate e auditoria independente JSONL adicionados; execução CI ainda não confirmada.
 
 - [Etapa 583-CB — catálogo determinístico das colunas compartilhadas de gauge — 16/12/2026](etapa-583cb-catalogo-colunas-gauge-f5-2026-12-16.md) — identidade global única para as 791.676 incógnitas; coeficientes e linhas ainda não exportados. CI pendente.
 

@@ -37,3 +37,11 @@ Esta etapa fixa a identidade e a ordenação das incógnitas, mas ainda não exp
 ## 6. Ressalvas gerais
 
 Estudo em andamento. Não se faz alegação de originalidade, prioridade ou resultado inédito. A bibliografia permanece preliminar e requer auditoria específica antes de qualquer afirmação de novidade.
+
+## 7. Auditoria adicional de execução e correção
+
+A inspeção do código identificou que a versão anterior escrevia separadores `\\n` literais, e não quebras de linha reais, no fluxo destinado a JSONL. O exportador foi corrigido e recebeu uma releitura independente do gzip, com análise de cada registro JSON, sequência de IDs e recomputação do hash.
+
+A execução CI 49709917712 confirmou uma segunda pendência operacional: o workflow 583-CB também não restaurava `stage583bg_inputs.txt` antes de importar o módulo de Fox. O job falhou com `FileNotFoundError`. O workflow foi atualizado para restaurar o arquivo arquivado `certificados/stage583bg_inputs.txt.gz.b64`, validar a primeira linha e conferir o SHA-256 conhecido antes da geração.
+
+A nova execução após essa correção ainda não foi confirmada. Assim, o catálogo 583-CB permanece pendente de reconstrução e validação do artefato corrigido.

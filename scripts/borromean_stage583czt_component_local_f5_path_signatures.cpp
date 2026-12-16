@@ -82,7 +82,7 @@ int main(int argc,char**argv){
   <<",\"maximum_component_csr_payload_bytes\":"<<max_payload
   <<",\"maximum_component_csr_payload_GiB\":"<<setprecision(9)<<(double)max_payload/(1024.0*1024*1024)
   <<",\"sum_of_component_csr_payload_bytes\":"<<sum_payload<<",\"peak_rss_KiB\":"<<usage.ru_maxrss
-  <<",\"packed_path_signature_checksum_fnv1a\":\""<<hex<<checksum<<"\","
+  <<",\"packed_path_signature_checksum_fnv1a\":\""<<hex<<checksum<<"\","<<dec
   <<"\"path_signature_histogram_F5\":{\"1\":"<<signature_hist[1]<<",\"2\":"<<signature_hist[2]<<",\"3\":"<<signature_hist[3]<<",\"4\":"<<signature_hist[4]<<"},"
   <<"\"method\":\"Two-pass component-local CSR; each uint64 stores both internal vertices and the F5 path signature.\","
   <<"\"scope\":\"Full-input path-signature materialization only; weighted joins and the global C8 holonomy distribution remain uncomputed.\"}\n";

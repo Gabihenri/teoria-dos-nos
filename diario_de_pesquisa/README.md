@@ -1,3 +1,4 @@
+- [AH.6 — fast path esparso: equivalência e benchmark sintético](etapa-583cz3ah6-fastpath-esparso-equivalencia-benchmark-2026-12-16.md) — cache esparsa por path-pair, 501 testes diferenciais aprovados e benchmark pareado sintético; sem homologação de desempenho real.
 - [Revisão do kernel AH.6 e protocolo de perfil](etapa-583cz3ah6-revisao-kernel-e-protocolo-perfil-2026-12-16.md) — inspeção do caminho repetido, histograma conjunto esparso, métrica de tempo não instrumentada e testes diferenciais.
 - [Projeto do kernel conjunto AH.6 com cache](etapa-583cz3ah6-projeto-kernel-conjunto-cache-2026-12-16.md) — reformulação por histogramas conjuntos reutilizáveis, plano de perfil e critérios de equivalência exata.
 - [Diagnóstico de escalabilidade AH.6](diagnostico-escalabilidade-ah6-2026-12-16.md) — benchmark AH.5 indica risco crítico de inviabilidade do censo integral; extrapolação ilustrativa, análise do caminho crítico e critérios para uma revisão otimizada.

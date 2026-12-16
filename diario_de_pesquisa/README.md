@@ -1,3 +1,4 @@
+- [Etapa 583-CV — invariantes estruturais das classes exatas de componentes](diario_de_pesquisa/etapa-583cv-invariantes-estruturais-classes-exatas-f5-2026-12-16.md) — em execução; CI 49725445412 recalcula descritores de graus, rótulos F5 e perfis conjuntos nas 26 classes.
 - [Etapa 583-CU — isomorfismo exato dos componentes bipartidos rotulados](etapa-583cu-isomorfismo-exato-componentes-rotulados-f5-2026-12-16.md) — homologada; CI 49720789983 aprovada; 26 classes exatas globais (22 coortes confirmadas por VF2 + 4 fingerprints singleton), com 40.683 testemunhas verificadas independentemente.
 
 - [Etapa 583-CT — prolongamento do refinamento 1-WL rotulado por coeficientes](diario_de_pesquisa/etapa-583ct-prolongamento-wl-rotulado-f5-2026-12-16.md) — CI 49719529098 aprovada; estabilização exata na rodada 16, com 288.351 classes; 22 fingerprints repetidos cobrindo 40.705 componentes.

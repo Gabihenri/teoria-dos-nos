@@ -1,0 +1,128 @@
+#!/usr/bin/env python3
+"""Exact descriptive analysis of the AH.6 word-by-holonomy census."""
+from __future__ import annotations
+import argparse
+import json
+import math
+from pathlib import Path
+
+
+def canonical_d8_raw(word: int) -> int:
+    best = 255
+    for rev in (False, True):
+        value = word
+        if rev:
+            value = sum(((word >> i) & 1) << (7 - i) for i in range(8))
+        for shift in range(8):
+            rotated = ((value >> shift) | (value << (8 - shift))) & 255
+            best = min(best, rotated)
+    return best
+
+
+def dense_d8(word: int) -> int:
+    best = canonical_d8_raw(word)
+    return sum(canonical_d8_raw(x) == x for x in range(best))
+
+
+def entropy(probabilities: list[float]) -> float:
+    return -sum(p * math.log2(p) for p in probabilities if p > 0.0)
+
+
+def analyze_matrix(matrix: list[list[int]]) -> dict:
+    if len(matrix) != 30 or any(len(row) != 2 for row in matrix):
+        raise ValueError("matrix must be exactly 30x2")
+    if any(type(x) is not int or x < 0 for row in matrix for x in row):
+        raise ValueError("matrix cells must be nonnegative integers")
+    total = sum(map(sum, matrix))
+    if total <= 0:
+        raise ValueError("matrix total must be positive")
+    rows = [sum(row) for row in matrix]
+    cols = [sum(matrix[w][h] for w in range(30)) for h in range(2)]
+    joint = [[x / total for x in row] for row in matrix]
+    pw = [x / total for x in rows]
+    ph = [x / total for x in cols]
+    h_w, h_h = entropy(pw), entropy(ph)
+    h_joint = entropy([x for row in joint for x in row])
+    mi = sum(
+        joint[w][h] * math.log2(joint[w][h] / (pw[w] * ph[h]))
+        for w in range(30) for h in range(2) if joint[w][h] > 0.0
+    )
+    conditional_h_given_w = [
+        ([matrix[w][h] / rows[w] for h in range(2)] if rows[w] else None)
+        for w in range(30)
+    ]
+    conditional_w_given_h = [
+        ([matrix[w][h] / cols[h] for w in range(30)] if cols[h] else None)
+        for h in range(2)
+    ]
+    return {
+        "total": total,
+        "row_totals": rows,
+        "column_totals": cols,
+        "p_word": pw,
+        "p_holonomy": ph,
+        "p_holonomy_given_word": conditional_h_given_w,
+        "p_word_given_holonomy": conditional_w_given_h,
+        "entropy_word_bits": h_w,
+        "entropy_holonomy_bits": h_h,
+        "entropy_joint_bits": h_joint,
+        "mutual_information_bits": mi,
+        "mutual_information_normalized_by_min_entropy": (
+            mi / min(h_w, h_h) if min(h_w, h_h) > 0 else None
+        ),
+    }
+
+
+def parse_int_matrix(raw: list[list[str]]) -> list[list[int]]:
+    return [[int(x) for x in row] for row in raw]
+
+
+def validate_artifact(data: dict) -> list[list[int]]:
+    raw = parse_int_matrix(data["joint_global_30x2_decompositions"])
+    cycles = parse_int_matrix(data["joint_global_30x2_cycles"])
+    if len(raw) != 30 or len(cycles) != 30:
+        raise ValueError("AH.6 matrices must have 30 rows")
+    for w in range(30):
+        for h in range(2):
+            if raw[w][h] % 4:
+                raise ValueError(f"raw cell ({w},{h}) is not divisible by four")
+            if raw[w][h] // 4 != cycles[w][h]:
+                raise ValueError(f"raw/normalized mismatch at ({w},{h})")
+    result = analyze_matrix(cycles)
+    if result["total"] != 157435838818:
+        raise ValueError("normalized total does not match AG")
+    expected_cols = [int(data["C8_class_{1,4}"]), int(data["C8_class_{2,3}"])]
+    if result["column_totals"] != expected_cols:
+        raise ValueError("holonomy marginals do not match AG")
+    word_hist = data["provenance_word_dihedral_histogram"]
+    expected_rows = [0] * 30
+    for item in word_hist:
+        word = int(item["canonical_word"], 2)
+        expected_rows[dense_d8(word)] += int(item["cycles"])
+    if result["row_totals"] != expected_rows:
+        raise ValueError("word marginals do not match AG")
+    return cycles
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser()
+    parser.add_argument("input", type=Path)
+    parser.add_argument("--output", type=Path)
+    args = parser.parse_args()
+    data = json.loads(args.input.read_text())
+    matrix = validate_artifact(data)
+    report = analyze_matrix(matrix)
+    report["validation"] = "passed"
+    report["interpretation_scope"] = (
+        "Finite census of the supplied labelled matrix; L/R provenance words "
+        "are presentation-dependent and no topological invariance or causality is implied."
+    )
+    rendered = json.dumps(report, indent=2, sort_keys=True) + "\\n"
+    if args.output:
+        args.output.write_text(rendered)
+    else:
+        print(rendered, end="")
+
+
+if __name__ == "__main__":
+    main()

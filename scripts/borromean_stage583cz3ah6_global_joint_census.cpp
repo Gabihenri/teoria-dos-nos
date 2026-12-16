@@ -1,5 +1,6 @@
 #include <bits/stdc++.h>
 #include "borromean_stage583cz3ah3_pair_census.hpp"
+#include "borromean_stage583cz3ah6_cached_kernel.hpp"
 #include <sys/resource.h>
 using namespace std; using u64=uint64_t;
 static string u128str(__uint128_t x){if(!x)return "0";string s;while(x){s.push_back(char('0'+x%10));x/=10;}reverse(s.begin(),s.end());return s;}
@@ -62,7 +63,10 @@ struct Top{u64 value=0,paths=0,pairs=0;uint32_t root=0;};
 static void keep(vector<Top>&v,Top t){v.push_back(t);sort(v.begin(),v.end(),[](const Top&a,const Top&b){return a.value>b.value;});if(v.size()>4)v.pop_back();}
 struct HolTop{u64 c8=0,c14=0,c23=0,paths=0,pairs=0,joins=0;uint32_t root=0;};
 int main(int argc,char**argv){
- if(argc!=3)return 2;vector<vector<pair<uint32_t,uint8_t>>>rn(R),cn(C);DSU d;ifstream in(argv[1]),prov(argv[2]);if(!in||!prov)return 3;
+ bool profile_real=false;u64 profile_limit=0;u64 profile_component_limit=128;
+ if(argc!=3&&argc!=5)return 2;
+ if(argc==5){if(string(argv[3])!="--profile-real")return 2;profile_real=true;profile_limit=stoull(argv[4]);if(!profile_limit)return 2;}
+ vector<vector<pair<uint32_t,uint8_t>>>rn(R),cn(C);DSU d;ifstream in(argv[1]),prov(argv[2]);if(!in||!prov)return 3;
  string line,pline;uint32_t row=0;u64 edges=0;
  while(getline(in,line)){auto p=line.find("\"coefficients\":[");if(p==string::npos)return 4;p+=16;
   while(p<line.size()&&line[p]!=']'){if(line[p]=='['){++p;while(p<line.size()&&(line[p]==' '||line[p]==','))++p;u64 c=0;while(p<line.size()&&isdigit((unsigned char)line[p]))c=c*10+(line[p++]-'0');if(c>=C)return 5;while(p<line.size()&&line[p]!=',')++p;++p;u64 v=0;while(p<line.size()&&isdigit((unsigned char)line[p]))v=v*10+(line[p++]-'0');if(v<1||v>4)return 6;while(p<line.size()&&line[p]!=']')++p;++p;if(!getline(prov,pline))return 18;unsigned pr,pc,lv,rv,pf;if(sscanf(pline.c_str(),"[%u,%u,%u,%u,%u]",&pr,&pc,&lv,&rv,&pf)!=5||pr!=row||pc!=c||pf!=v)return 19;uint8_t side=(lv?0:1);uint8_t encoded=uint8_t((v<<1)|side);rn[row].push_back({(uint32_t)c,encoded});cn[c].push_back({row,encoded});d.j(row,R+c);++edges;}else ++p;}++row;}
@@ -70,10 +74,13 @@ int main(int argc,char**argv){
  vector<vector<uint32_t>>comp_cols(N);for(uint32_t c=0;c<C;++c)if(!cn[c].empty())comp_cols[d.f(R+c)].push_back(c);
  vector<uint16_t>cnt(R,0);vector<uint32_t>touched;touched.reserve(200000);vector<int32_t>pair_index(R,-1),local(C,-1);
  u64 sum_paths=0,sum_pairs=0,sum_joins=0,sum_decomp=0,comp_n=0,oracle_n=0,ah_real_checks=0,ah_direct_checks=0,ah_kernel_ns=0;
+ u64 profile_components=0,profile_joins=0,profile_cache_hits=0,profile_cache_misses=0,profile_cache_evictions=0;
+ u64 profile_reference_ns=0,profile_cached_ns=0,profile_min_a=UINT64_MAX,profile_max_a=0,profile_min_b=UINT64_MAX,profile_max_b=0;
+ __uint128_t profile_sum_a=0,profile_sum_b=0;u64 profile_cache_peak=0;
  u64 class14=0,class23=0,base_sum=0,row_sum=0,col_sum=0,both_sum=0,max_paths=0,max_pairs=0,max_joins=0;map<uint8_t,__uint128_t> word_decompositions; __uint128_t joint_global[30][2]{};
  struct ComponentJoint{uint32_t root;__uint128_t cells[30][2];};vector<ComponentJoint> component_joint;component_joint.reserve(35294);
  vector<Top>top_join;vector<HolTop>top_hol;auto t0=chrono::steady_clock::now();
- for(uint32_t root=0;root<N;++root){const auto&cols=comp_cols[root];if(cols.empty())continue;u64 cp=0,cq=0;
+ for(uint32_t root=0;root<N;++root){if(profile_real&&profile_components>=profile_component_limit)break;const auto&cols=comp_cols[root];if(cols.empty())continue;u64 cp=0,cq=0;
   for(uint32_t c0:cols){touched.clear();for(auto [rm,a]:cn[c0])for(auto [cm,b]:rn[rm])if(cm!=c0)for(auto [r0,z]:cn[cm])if(r0!=rm){if(!cnt[r0])touched.push_back(r0);if(cnt[r0]==UINT16_MAX)return 8;++cnt[r0];}for(uint32_t r0:touched){cp+=cnt[r0];++cq;cnt[r0]=0;}}
   if(cp==0){if(cq)return 9;continue;}if(!cq)return 10;
   __uint128_t joint_component[30][2]{};
@@ -87,8 +94,28 @@ int main(int argc,char**argv){
   vector<u64>rs=packed,cs=packed;auto rowcmp=[](u64 a,u64 b){return rr(a)!=rr(b)?rr(a)<rr(b):cc(a)<cc(b);};auto colcmp=[](u64 a,u64 b){return cc(a)!=cc(b)?cc(a)<cc(b):rr(a)<rr(b);};
   for(size_t i=0;i<cq;++i){sort(rs.begin()+po[i],rs.begin()+po[i+1],rowcmp);sort(cs.begin()+po[i],cs.begin()+po[i+1],colcmp);}
   for(uint32_t i=0;i<cols.size();++i)local[cols[i]]=i;
-  u64 joins=0,decomp=0,cb=0,cr=0,ccol=0,cboth=0,cl14=0,cl23=0;
-  for(size_t ci=0;ci<cols.size();++ci){uint32_t c1=cols[ci];for(u64 pi=co[ci];pi<co[ci+1];++pi){uint32_t r1=er[pi];for(auto [c2,e12v]:rn[r1]){if(c2<=c1||local[c2]<0)continue;uint8_t edge12=e12v>>1,edge12p=e12v&1;uint32_t cj=local[c2];for(auto [r2,e21v]:cn[c1]){if(r2==r1)continue;uint8_t edge21=e21v>>1,edge21p=e21v&1;auto it=lower_bound(er.begin()+co[cj],er.begin()+co[cj+1],r2);if(it==er.begin()+co[cj+1]||*it!=r2)continue;u64 qi=it-er.begin();++joins;
+  u64 joins=0,decomp=0,cb=0,cr=0,ccol=0,cboth=0,cl14=0,cl23=0,profile_component_joins=0;
+  ah6cache::ComponentCache profile_cache(64u*1024u*1024u);
+  for(size_t ci=0;ci<cols.size()&&(!profile_real||profile_component_joins<profile_limit);++ci){uint32_t c1=cols[ci];for(u64 pi=co[ci];pi<co[ci+1]&&(!profile_real||profile_component_joins<profile_limit);++pi){uint32_t r1=er[pi];for(auto [c2,e12v]:rn[r1]){if(profile_real&&profile_component_joins>=profile_limit)break;if(c2<=c1||local[c2]<0)continue;uint8_t edge12=e12v>>1,edge12p=e12v&1;uint32_t cj=local[c2];for(auto [r2,e21v]:cn[c1]){if(profile_real&&profile_component_joins>=profile_limit)break;if(r2==r1)continue;uint8_t edge21=e21v>>1,edge21p=e21v&1;auto it=lower_bound(er.begin()+co[cj],er.begin()+co[cj+1],r2);if(it==er.begin()+co[cj+1]||*it!=r2)continue;u64 qi=it-er.begin();++joins;
+    if(profile_real){
+      const u64 na=po[pi+1]-po[pi],nb=po[qi+1]-po[qi];
+      const auto r0=chrono::steady_clock::now();
+      const auto reference=ah3::packed_pair_state_census_sorted(rs,cs,po[pi],po[pi+1],r2,c2,po[qi],po[qi+1],r1,c1);
+      const auto r1t=chrono::steady_clock::now();
+      const auto cached=ah6cache::census_slices(profile_cache,pi,po[pi],po[pi+1],r2,c2,qi,po[qi],po[qi+1],r1,c1,rs,cs);
+      const auto c1t=chrono::steady_clock::now();
+      if(reference!=cached){cerr<<"AH.6 real cache mismatch root="<<root<<" join="<<joins<<"\\n";return 40;}
+      const auto ref_table=ah3::classify(reference,edge12,edge12p,edge21,edge21p);
+      const auto cache_table=ah3::classify(cached,edge12,edge12p,edge21,edge21p);
+      if(ref_table!=cache_table){cerr<<"AH.6 real cache classification mismatch root="<<root<<" join="<<joins<<"\\n";return 41;}
+      profile_reference_ns+=chrono::duration_cast<chrono::nanoseconds>(r1t-r0).count();
+      profile_cached_ns+=chrono::duration_cast<chrono::nanoseconds>(c1t-r1t).count();
+      profile_min_a=min(profile_min_a,na);profile_max_a=max(profile_max_a,na);
+      profile_min_b=min(profile_min_b,nb);profile_max_b=max(profile_max_b,nb);
+      profile_sum_a+=na;profile_sum_b+=nb;
+      ++profile_component_joins;++profile_joins;
+      continue;
+    }
     u64 ha[5]={},hb[5]={},hr[5]={},hc[5]={},he[5]={};u64 pa[8]={},pb[8]={},prh[8]={},pch[8]={},peh[8]={};
     for(int k=1;k<=4;++k){ha[k]=ph[pi][k];hb[k]=ph[qi][k];}for(int k=0;k<8;++k){pa[k]=pph[pi][k];pb[k]=pph[qi][k];}
     row_hist(rs,po[pi],po[pi+1],r2,hr);col_hist(cs,po[pi],po[pi+1],c2,hc);exact_hist(rs,po[pi],po[pi+1],r2,c2,he);
@@ -135,10 +162,28 @@ int main(int argc,char**argv){
     cb+=accumulate(ha+1,ha+5,u64(0))*accumulate(hb+1,hb+5,u64(0));
   }}}}
   for(uint32_t c:cols)local[c]=-1;
+  if(profile_real){
+    ++profile_components;profile_cache_hits+=profile_cache.hits();profile_cache_misses+=profile_cache.misses();
+    profile_cache_evictions+=profile_cache.evictions();profile_cache_peak=max<u64>(profile_cache_peak,profile_cache.peak_bytes());
+    continue;
+  }
   if(decomp%4||cl14%4||cl23%4)return 16;
   ++comp_n;sum_paths+=cp;sum_pairs+=cq;sum_joins+=joins;sum_decomp+=decomp;class14+=cl14/4;class23+=cl23/4;
   ComponentJoint cj{};cj.root=root;bool component_has_joint=false;for(int w=0;w<30;++w)for(int h=0;h<2;++h){if(joint_component[w][h]%4){cerr<<"AH component cell divisibility failure root="<<root<<" cell="<<w<<","<<h<<"\\n";return 38;}cj.cells[w][h]=joint_component[w][h]/4;if(cj.cells[w][h])component_has_joint=true;}if(component_has_joint)component_joint.push_back(cj);
   max_paths=max(max_paths,cp);max_pairs=max(max_pairs,cq);max_joins=max(max_joins,joins);keep(top_join,{joins,cp,cq,root});top_hol.push_back({(cl14+cl23)/4,cl14/4,cl23/4,cp,cq,joins,root});
+ }
+ if(profile_real){
+   cout<<"{\\\"mode\\\":\\\"AH6_real_join_profile\\\",\\\"component_limit\\\":"<<profile_component_limit
+       <<",\\\"components_sampled\\\":"<<profile_components<<",\\\"joins_sampled\\\":"<<profile_joins
+       <<",\\\"reference_ns\\\":"<<profile_reference_ns<<",\\\"cached_ns_including_build\\\":"<<profile_cached_ns
+       <<",\\\"cache_hits\\\":"<<profile_cache_hits<<",\\\"cache_misses_builds\\\":"<<profile_cache_misses
+       <<",\\\"cache_evictions\\\":"<<profile_cache_evictions<<",\\\"max_component_cache_bytes\\\":"<<profile_cache_peak
+       <<",\\\"slice_a_min\\\":"<<(profile_joins?profile_min_a:0)<<",\\\"slice_a_max\\\":"<<profile_max_a
+       <<",\\\"slice_a_mean\\\":"<<(profile_joins?double(profile_sum_a)/profile_joins:0)
+       <<",\\\"slice_b_min\\\":"<<(profile_joins?profile_min_b:0)<<",\\\"slice_b_max\\\":"<<profile_max_b
+       <<",\\\"slice_b_mean\\\":"<<(profile_joins?double(profile_sum_b)/profile_joins:0)
+       <<",\\\"reference_to_cached_ratio\\\":"<<(profile_cached_ns?double(profile_reference_ns)/profile_cached_ns:0)<<"}\\n";
+   return 0;
  }
  __uint128_t joint_total=0, joint_cols[2]={}, joint_rows[30]={};
  for(int w=0;w<30;++w)for(int h=0;h<2;++h){const auto v=joint_global[w][h];joint_total+=v;joint_rows[w]+=v;joint_cols[h]+=v;if(v%4){cerr<<"AH.6 cell divisibility failure "<<w<<","<<h<<"\\n";return 34;}}

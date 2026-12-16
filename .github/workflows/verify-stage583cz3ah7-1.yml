@@ -1,6 +1,10 @@
 name: Verify Stage 583-CZ.3-AH.7.1 component joint census
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/verify-stage583cz3ah7-1.yml"
   workflow_dispatch:
 
 permissions:

@@ -1091,3 +1091,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 - [Etapa 583-AU — busca exata particionada de seis células](diario_de_pesquisa/etapa-583au-busca-exata-seis-celulas-particionada-2026-12-15.md) — 48 shards cobriram todos os 1.258.837 valores de p por alvo; 1.963.650 pares candidatos por alvo, zero acertos em D₂; CI aprovada (run 49671796188), artefato agregado 16941761899. Exclui C⁶ apenas para C de raio 3, não o fecho normal completo.
 
 - Complemento AC exploratório: nas 25 assinaturas com caminhos, C8_{1,4} ≥ C8_{2,3}; igualdade somente nos três pares (0,0), e desigualdade estrita nas 22 assinaturas restantes. Relação observada no censo, não teorema universal.
+
+- Lema algébrico C8: {1,4} são os quadrados não nulos de F5 e {2,3} os não quadrados; a diferença C8_{1,4}−C8_{2,3} é um saldo de caráter quadrático sobre as decomposições válidas, dividido por quatro. Não há ainda prova universal de positividade.

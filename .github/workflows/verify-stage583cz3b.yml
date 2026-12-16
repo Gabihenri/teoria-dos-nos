@@ -43,3 +43,5 @@ jobs:
           name: borromean-stage583cz3b-eight-cycle-census
           path: artifacts/borromean_stage583cz3b_eight_cycle_census.json
           if-no-files-found: error
+
+# depth-7 simple-cycle path audit

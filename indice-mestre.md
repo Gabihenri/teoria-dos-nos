@@ -1109,3 +1109,6 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 - CI AC concluída e certificado inspecionado: run 49768698463, artifact 16983948438, SHA-256 219e8a71957b06802b22c3d0866ed6b36674a3db9ecd0dc25d3d00bb4d734b04. 25/25 assinaturas com par C8 único; 35.294 componentes reconciliados. Homologação computacional, não prova universal.
 
 - Contraexemplo: em um C8 bipartido isolado com sete rótulos 1 e um rótulo 2 em F5*, o único ciclo tem holonomia 2, logo C8_{1,4}=0 e C8_{2,3}=1. A dominância não vale para grafos rotulados arbitrários; requer hipóteses específicas da matriz.
+
+
+AH.5: auditoria do núcleo AH.4 nos primeiros 1.000 joins reais AG, com reconciliação de marginais e oráculo direto 30×2 em joins pequenos. Workflow 49782687496 em andamento; nenhuma homologação real/global até a conclusão.

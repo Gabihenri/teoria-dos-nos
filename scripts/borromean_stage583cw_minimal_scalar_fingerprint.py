@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Etapa 583-CW: minimal scalar fingerprints for the 26 exact component classes."""
+# The source CV artifact is downloaded and digest-checked by the workflow.
 import argparse, hashlib, json, zipfile
 from collections import Counter
 from pathlib import Path

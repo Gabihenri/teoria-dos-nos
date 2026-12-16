@@ -59,6 +59,47 @@ class JointCensusTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             ah7.analyze_component_matrices([component], global_matrix)
 
+    def test_sparse_component_matrices_reconcile_raw_global_and_c8_totals(self):
+        global_cycles = [[0, 0] for _ in range(30)]
+        global_cycles[0] = [1, 0]
+        data = {
+            "joint_by_component_decompositions": [
+                {"component_root": 12, "C8_total": 1, "cells": [[0, "4"]]},
+                {"component_root": 19, "C8_total": 0, "cells": []},
+            ]
+        }
+        matrices, metadata = ah7.parse_component_sparse_matrices(data, global_cycles)
+        self.assertEqual(len(matrices), 2)
+        self.assertEqual(metadata[0]["component_root"], 12)
+        self.assertEqual(matrices[0][0], [4, 0])
+        self.assertEqual(sum(map(sum, matrices[1])), 0)
+
+    def test_sparse_component_parser_rejects_nonreconciling_cells(self):
+        global_cycles = [[0, 0] for _ in range(30)]
+        global_cycles[0] = [1, 0]
+        data = {
+            "joint_by_component_decompositions": [
+                {"component_root": 12, "C8_total": 1, "cells": [[0, "3"]]}
+            ]
+        }
+        with self.assertRaises(ValueError):
+            ah7.parse_component_sparse_matrices(data, global_cycles)
+
+    def test_component_analysis_reports_top_k_sensitivity(self):
+        first = [[0, 0] for _ in range(30)]
+        second = [[0, 0] for _ in range(30)]
+        first[0] = [40, 0]
+        first[1] = [0, 40]
+        second[0] = [40, 40]
+        second[1] = [40, 40]
+        global_matrix = [
+            [first[w][h] + second[w][h] for h in range(2)]
+            for w in range(30)
+        ]
+        result = ah7.analyze_component_matrices([first, second], global_matrix)
+        self.assertEqual(set(result["leave_top_k_components_out_global_mutual_information_bits"]), {"1", "4", "10"})
+        self.assertEqual(result["component_mutual_information_bits"]["count"], 2)
+
     def test_rejects_bad_shape_and_negative_cells(self):
         with self.assertRaises(ValueError):
             ah7.analyze_matrix([[1, 2]])

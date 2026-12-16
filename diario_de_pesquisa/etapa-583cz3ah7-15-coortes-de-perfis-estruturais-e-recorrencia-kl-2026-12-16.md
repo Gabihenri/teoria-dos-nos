@@ -127,3 +127,8 @@ O grupo de MI local positiva reproduz os perfis recorrentes positivos do grupo g
 A recorrência positiva está distribuída entre perfis singleton e coortes repetidas de multiplicidade 35. As coortes repetidas respondem por pouco mais da metade das aparições top-10, enquanto os singletons concentram a maior parte das posições top-1. Essa distinção explica por que AH.7.13 encontrou raízes dominantes persistentes, mas também forte variação dos conjuntos top-10 entre classes.
 
 O resultado é uma agregação de rankings truncados sobre um censo finito. Não demonstra que os perfis sejam classes de isomorfismo, que a repetição tenha causa topológica, nem que haja significância, IID, causalidade ou universalidade.
+
+
+## Integração posterior — AH.7.16
+
+A AH.7.16 certificou uma bijeção entre as 26 assinaturas estruturais 583-AB e as 26 classes exatas de isomorfismo 583-CU (22 coortes repetidas confirmadas por VF2 e quatro singletons 1-WL distintos). Portanto, os perfis usados nesta etapa podem ser reinterpretados, com essa prova adicional, como classes exatas de isomorfismo dos grafos bipartidos rotulados em F5. A ressalva original desta etapa permanece válida como regra metodológica: a igualdade de perfil, isoladamente, não era o certificado; a conclusão depende da bijeção auditada em AH.7.16.

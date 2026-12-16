@@ -1,0 +1,38 @@
+{
+  "stage": "583-CZ.3-G-endpoint-pair-compression",
+  "status": "passed",
+  "date": "2026-12-16",
+  "source": {
+    "stage": "583-CC",
+    "artifact_id": 16957779751,
+    "sha256_gzip": "ee23e3e54046911524a7f18a9c228cbf11f96c408e3dd92d1d7cf178245f4215"
+  },
+  "workflow_run_id": 49734131228,
+  "ci_job_id": 153206998959,
+  "ci_conclusion": "success",
+  "artifact_id": 16969705568,
+  "artifact_name": "borromean-stage583cz3g-endpoint-pair-compression",
+  "artifact_zip_sha256": "c229decdf0ab27820a342fc9398ddddbd72c842a2c83b3821ff4e0c24cac433b",
+  "artifact_json_sha256": "760750342bc3f88d9e7a207fb9f5b4365d22d74249c4daa74047eeda135f2ab3",
+  "counts": {
+    "rows": 1629156,
+    "columns": 791676,
+    "edges": 2984225,
+    "simple_length3_paths": 188735227,
+    "distinct_endpoint_pairs": 41436748,
+    "path_to_pair_compression_ratio": 4.5547789368,
+    "columns_with_pairs": 771081,
+    "maximum_paths_per_endpoint_pair": 355,
+    "multiplicity_histogram_bins": 263,
+    "pairs_with_multiplicity_one": 24747670,
+    "pairs_with_multiplicity_one_fraction": 0.597399
+  },
+  "independent_validation": {
+    "method": "Independent C++ implementation: materialize the row-endpoint list separately for each column endpoint, sort it, and run-length encode multiplicities. This differs from the CI implementation's row counter array and touched list.",
+    "result": "Exact agreement for total paths, distinct endpoint pairs, maximum multiplicity, and all 263 histogram bins.",
+    "elapsed_seconds": 6.05,
+    "max_rss_kib": 124416
+  },
+  "interpretation": "The 188,735,227 simple length-three paths collapse to 41,436,748 distinct ordered bipartition endpoint pairs (column endpoint, row endpoint). The average multiplicity is 4.5548; the maximum is 355.",
+  "limits": "Endpoint-pair aggregation alone does not count cycles of length eight and does not remove the need to enforce internal-vertex disjointness. No global C8 count is claimed."
+}

@@ -33,8 +33,8 @@ jobs:
           path: inputs
       - name: Analyze component-size dependence
         run: |
-          python scripts/analyze_stage583cz3ah7_2_component_size_dependence.py inputs/borromean_stage583cz3ah7_1_component_joint_census.json --output artifacts/borromean_stage583cz3ah7_2_component_size_dependence.json
           mkdir -p artifacts
+          python scripts/analyze_stage583cz3ah7_2_component_size_dependence.py inputs/borromean_stage583cz3ah7_1_component_joint_census.json --output artifacts/borromean_stage583cz3ah7_2_component_size_dependence.json
           python -m json.tool artifacts/borromean_stage583cz3ah7_2_component_size_dependence.json > /dev/null
           sha256sum artifacts/borromean_stage583cz3ah7_2_component_size_dependence.json > artifacts/borromean_stage583cz3ah7_2_component_size_dependence.sha256
       - name: Upload reproducible AH.7.2 analysis

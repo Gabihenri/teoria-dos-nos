@@ -1,0 +1,30 @@
+name: Verify Stage 583-CZ.3-Q F5 C8 alternating holonomy
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/verify_stage583cz3q_f5_c8_holonomy.py'
+      - '.github/workflows/verify-stage583cz3q.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  f5-c8-holonomy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify exact F5 cycle holonomy identities
+        run: |
+          mkdir -p artifacts
+          python scripts/verify_stage583cz3q_f5_c8_holonomy.py artifacts/borromean_stage583cz3q_f5_c8_holonomy.json
+          python -m json.tool artifacts/borromean_stage583cz3q_f5_c8_holonomy.json > /dev/null
+      - name: Upload algebraic verification certificate
+        uses: actions/upload-artifact@v4
+        with:
+          name: borromean-stage583cz3q-f5-c8-holonomy
+          path: artifacts/borromean_stage583cz3q_f5_c8_holonomy.json
+          if-no-files-found: error

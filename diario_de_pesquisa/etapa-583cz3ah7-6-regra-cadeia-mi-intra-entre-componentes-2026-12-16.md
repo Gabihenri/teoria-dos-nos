@@ -42,3 +42,8 @@ Repetir separadamente para o grupo dos 284 componentes com MI local positiva e p
 ## Limites interpretativos
 
 A identidade é uma decomposição informacional exata da distribuição empírica finita da matriz rotulada. Não demonstra mecanismo topológico, causalidade, invariância do enlace ou independência estatística. As MI de subconjuntos não são parcelas aditivas da MI global.
+
+
+## Implementação AH.7.6
+
+Foram adicionados o analisador Python, os testes sintéticos e o workflow dedicado. A função de informação mútua matricial foi revisada para suportar matrizes com qualquer número de colunas, pois os termos I(W;C) e I(W;C|H) têm dimensão dependente do número de componentes. A CI executa o censo AH.7.1 fixado (run 49803451685), reconcilia as 60 células, calcula os termos para a distribuição global e para os dois estratos e exige resíduo absoluto inferior a 10^-12 bits. Estado: aguardando execução e artefato; nenhum valor AH.7.6 homologado ainda.

@@ -42,3 +42,5 @@ jobs:
           if-no-files-found: error
 
 # trigger full-input F5 path-signature materialization
+
+# rerun after C++ newline syntax correction

@@ -1,7 +1,7 @@
 # Etapa 583-CG — redução esparsa global exata sobre F5
 
 **Data:** 16/12/2026  
-**Estado:** duas reduções globais independentes por ordem de desempate concluídas localmente; posto 695.304 e nulidade 96.372 coincidentes; CI de reprodução no GitHub Actions pendente.
+**Estado:** homologada pela CI 49712868312; as duas reduções globais independentes foram reproduzidas no GitHub Actions, com artefato de certificado publicado e baixado para conferência.
 
 ## 1. Entrada validada
 

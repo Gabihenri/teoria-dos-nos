@@ -21,3 +21,5 @@ jobs:
         run: python tests/test_stage583cz3j_walk_correction_identity.py
 
 # explicit CI trigger for the exact walk-to-simple-path correction
+
+# CI dispatch marker 583-CZ.3-J

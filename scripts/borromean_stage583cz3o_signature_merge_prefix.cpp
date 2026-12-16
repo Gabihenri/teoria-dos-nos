@@ -94,7 +94,7 @@ int main(int argc,char**argv){
  for(size_t ci=0;ci<cols.size()&&joins<LIMIT;++ci){uint32_t c1=cols[ci];
   for(u64 pi=co[ci];pi<co[ci+1]&&joins<LIMIT;++pi){uint32_t r1=er[pi];
    for(uint32_t c2:rn[r1]){if(c2<=c1||local[c2]<0)continue;uint32_t cj=local[c2];
-    for(uint32_t r2:cn[c1]){if(r2==r1)continue;auto it=lower_bound(er.begin()+co[cj],er.begin()+co[cj+1],r2);if(it==er.begin()+co[cj+1]||*it!=r2)continue;
+    for(uint32_t r2:cn[c1]){if(joins>=LIMIT)break;if(r2==r1)continue;auto it=lower_bound(er.begin()+co[cj],er.begin()+co[cj+1],r2);if(it==er.begin()+co[cj+1]||*it!=r2)continue;
      u64 qi=it-er.begin();++joins;
      u64 al=po[pi],ah=po[pi+1],bl=po[qi],bh=po[qi+1];
      u64 na=filtered_count(row_sorted,al,ah,r2,c2),nb=filtered_count(row_sorted,bl,bh,r1,c1);
@@ -112,7 +112,7 @@ int main(int argc,char**argv){
  }
  auto ms=chrono::duration_cast<chrono::milliseconds>(chrono::steady_clock::now()-start).count();
  struct rusage ru{};getrusage(RUSAGE_SELF,&ru);
- if(joins!=LIMIT)return 14;
+ if(joins!=LIMIT){cerr<<"processed joins="<<joins<<" expected="<<LIMIT<<"\\n";return 14;}
  cout<<"{\"stage\":\"583-CZ.3-O-full-signature-merge-prefix-benchmark\",\"status\":\"passed\",\"component_paths\":"<<maxp
  <<",\"component_endpoint_pairs\":"<<maxq<<",\"component_candidate_joins_total\":"<<EXPECT_JOINS
  <<",\"processed_join_prefix\":"<<joins<<",\"direct_oracle_checks\":"<<oraclechecks

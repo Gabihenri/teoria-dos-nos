@@ -171,6 +171,19 @@ def main() -> None:
     data = json.loads(args.input.read_text())
     matrix = validate_artifact(data)
     report = analyze_matrix(matrix)
+    report["source_stage"] = data.get("stage")
+    report["source_counts"] = {
+        key: data.get(key)
+        for key in (
+            "components_with_paths",
+            "candidate_endpoint_pair_joins",
+            "direct_oracle_checks",
+            "AH_real_join_checks",
+            "AH_direct_30x2_checks",
+        )
+        if key in data
+    }
+    report["occupied_word_classes"] = sum(total > 0 for total in report["row_totals"])
     if "joint_by_component_cycles" in data:
         component_matrices = [
             parse_int_matrix(item["matrix"])

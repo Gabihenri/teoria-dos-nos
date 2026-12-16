@@ -51,8 +51,10 @@ struct CachedPath {
     std::vector<Group> rows,cols,exact;
 
     static CachedPath build(const std::vector<std::uint64_t>& row_sorted,
+                            const std::vector<std::uint64_t>& col_sorted,
                             std::size_t begin,std::size_t end) {
-        if(begin>end||end>row_sorted.size()) throw std::out_of_range("AH.6 cache slice");
+        if(begin>end||end>row_sorted.size()||end>col_sorted.size())
+            throw std::out_of_range("AH.6 cache slice");
         CachedPath out;
         std::array<std::uint64_t,32> all{};
         for(std::size_t i=begin;i<end;++i) add_record(all,row_sorted[i]);
@@ -75,20 +77,12 @@ struct CachedPath {
             return groups;
         };
         out.rows=build_groups(true);
-        // Column groups must be built from column-sorted input; this overload
-        // receives row-sorted only, so sort a local copy once at cache creation.
-        std::vector<std::uint64_t> by_col(row_sorted.begin()+begin,row_sorted.begin()+end);
-        std::sort(by_col.begin(),by_col.end(),[](auto a,auto b){
-            const auto x=from_ag_packed(a),y=from_ag_packed(b);
-            return x.col!=y.col?x.col<y.col:x.row<y.row;
-        });
-        auto old_begin=begin; (void)old_begin;
-        std::size_t i=0;
-        while(i<by_col.size()) {
-            const auto first=from_ag_packed(by_col[i]); const auto key=first.col;
+        std::size_t i=begin;
+        while(i<end) {
+            const auto first=from_ag_packed(col_sorted[i]); const auto key=first.col;
             std::array<std::uint64_t,32> h{};
-            while(i<by_col.size()&&from_ag_packed(by_col[i]).col==key)
-                add_record(h,by_col[i++]);
+            while(i<end&&from_ag_packed(col_sorted[i]).col==key)
+                add_record(h,col_sorted[i++]);
             out.cols.push_back({key,compress(h)});
         }
         i=begin;

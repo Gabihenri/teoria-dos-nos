@@ -20,6 +20,13 @@ def split_signed(values):
     if net < -TOL: raise ValueError(f"negative KL marginal: {net}")
     return {"positive_sum_bits":p,"negative_sum_bits":n,"net_KL_bits":net,
             "negative_mass_abs_bits":-n,"cancellation_fraction":(-n/p if p>0 else None)}
+def weighted_split(strata):
+    """Weight each stratum after splitting signs; never split a sign-mixed pooled vector."""
+    p=sum(weight*sum(max(x,0.0) for x in values) for weight,values in strata)
+    n=sum(weight*sum(min(x,0.0) for x in values) for weight,values in strata)
+    net=p+n
+    return {"positive_sum_bits":p,"negative_sum_bits":n,"net_KL_bits":net,
+            "negative_mass_abs_bits":-n,"cancellation_fraction":(-n/p if p>0 else None)}
 def audit(data):
     if data.get("status")!="validated" or len(data.get("D8_class_order",[]))!=30:
         raise ValueError("AH.7.20 artifact status or D8 dimension invalid")
@@ -45,8 +52,11 @@ def audit(data):
                 crecords.append(rec);vectors.append(v)
                 wc=weighted_classes.setdefault(c["profile_id"],{"profile_id":c["profile_id"],
                     "exact_class_label":c["exact_class_label"],"class_type":c["class_type"],
-                    "multiplicity":int(c["multiplicity"]),"terms":[0.0]*30})
+                    "multiplicity":int(c["multiplicity"]),"terms":[0.0]*30,
+                    "positive_mass_bits":0.0,"negative_mass_bits":0.0})
                 for i,x in enumerate(v): wc["terms"][i]+=ph*x
+                wc["positive_mass_bits"]+=ph*sum(max(x,0.0) for x in v)
+                wc["negative_mass_bits"]+=ph*sum(min(x,0.0) for x in v)
             wrecords=[]
             for i,word in enumerate(words):
                 vals=[v[i] for v in vectors];close(sum(vals),marginal[i],f"class-to-word {group}/{h}/{word}")
@@ -71,10 +81,13 @@ def audit(data):
             sp=split_signed([p,n]);weighted_words.append({"word":word,"index":i,**sp})
         weighted_class_rows=[]
         for wc in weighted_classes.values():
-            v=wc["terms"];sp=split_signed(v)
+            v=wc["terms"];p=wc["positive_mass_bits"];n=wc["negative_mass_bits"]
+            sp={"positive_sum_bits":p,"negative_sum_bits":n,"net_KL_bits":sum(v),
+                "negative_mass_abs_bits":-n,"cancellation_fraction":(-n/p if p>0 else None)}
+            close(sum(v),p+n,f"weighted class signed split {group}/{wc['profile_id']}")
             weighted_class_rows.append({k:wc[k] for k in ("profile_id","exact_class_label","class_type","multiplicity")} | sp |
-                {"positive_D8_terms":[{"word":words[i],"index":i,"signed_term_bits":x} for i,x in enumerate(v) if x>0],
-                 "negative_D8_terms":[{"word":words[i],"index":i,"signed_term_bits":x} for i,x in enumerate(v) if x<0]})
+                {"positive_net_D8_terms":[{"word":words[i],"index":i,"signed_term_bits":x} for i,x in enumerate(v) if x>0],
+                 "negative_net_D8_terms":[{"word":words[i],"index":i,"signed_term_bits":x} for i,x in enumerate(v) if x<0]})
             close(sum(v),sum(hweight[h]*next(c["class_total_KL_bits"] for c in g["holonomy_strata"][h]["class_contributions"] if c["profile_id"]==wc["profile_id"]) for h in HOLONOMIES),"weighted class")
         total=float(g["I_W_C_given_H_bits"])
         close(sum(x["net_KL_bits"] for x in weighted_words),total,"weighted MI by words")

@@ -63,7 +63,7 @@ int main(){
     !ah3::packed_pair_state_uses_direct(24,64) ||
     ah3::packed_pair_state_uses_direct(16,96) ||
     !ah3::packed_pair_state_uses_direct(32,64) ||
-    ah3::packed_pair_state_uses_direct(16,128) ||
+    ah3::packed_pair_state_uses_direct(16,128) ||\n    ah3::packed_pair_state_uses_direct(20,99) ||
     ah3::packed_pair_state_uses_direct(33,64) ||
     !ah3::packed_pair_state_uses_direct(0,128)) {
    cerr<<"AH.6 shape-aware dispatch predicate mismatch\\n"; return 3;
@@ -71,7 +71,7 @@ int main(){
 
  check_component_cache();
  vector<uint64_t> threshold_a,threshold_b,balanced_a,balanced_b,skinny_a,skinny_b;
- vector<uint64_t> balanced2_a,balanced2_b,skinny2_a,skinny2_b,over_a,over_b;
+ vector<uint64_t> balanced2_a,balanced2_b,skinny2_a,skinny2_b,over_a,over_b,exception_a,exception_b;
  auto fill=[](vector<uint64_t>& v,uint32_t n,uint32_t ro,uint32_t co){
    for(uint32_t k=0;k<n;++k)v.push_back(pack(k+ro,k+co,1+(k%4),k%8));
  };
@@ -80,13 +80,13 @@ int main(){
  fill(skinny_a,16,300,301);fill(skinny_b,96,400,401);
  fill(balanced2_a,32,500,501);fill(balanced2_b,64,600,601);
  fill(skinny2_a,16,700,701);fill(skinny2_b,128,800,801);
- fill(over_a,33,900,901);fill(over_b,64,1000,1001);
+ fill(over_a,33,900,901);fill(over_b,64,1000,1001);\n fill(exception_a,20,1100,1101);fill(exception_b,99,1200,1201);
  check(threshold_a,threshold_b,1900,1901,1902,1903); // 32x32=1024: direct
  check(balanced_a,balanced_b,1900,1901,1902,1903); // 24x64=1536, balanced: direct
  check(skinny_a,skinny_b,1900,1901,1902,1903); // 16x96=1536, skinny: general
  check(balanced2_a,balanced2_b,1900,1901,1902,1903); // 32x64=2048, balanced: direct
  check(skinny2_a,skinny2_b,1900,1901,1902,1903); // 16x128=2048, skinny: general
- check(over_a,over_b,1900,1901,1902,1903); // 33x64=2112: general
+ check(over_a,over_b,1900,1901,1902,1903); // 33x64=2112: general\n check(exception_a,exception_b,1900,1901,1902,1903); // 20x99=1980: observed real-slice exception, general
  check({pack(1,1,1,0),pack(1,1,2,1),pack(1,2,3,2),pack(2,1,4,3),pack(2,2,1,4),pack(3,3,2,5)},
        {pack(1,1,2,6),pack(1,2,3,7),pack(2,1,4,0),pack(2,2,1,1),pack(3,3,2,2)},1,1,2,2);
  mt19937_64 rng(0x583c3a6);

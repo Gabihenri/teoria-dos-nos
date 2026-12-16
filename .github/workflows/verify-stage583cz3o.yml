@@ -54,3 +54,5 @@ jobs:
 # rebuild after C++ serialization correction
 
 # trigger corrected C++ output expression
+
+# rerun after C++ statement separator fix

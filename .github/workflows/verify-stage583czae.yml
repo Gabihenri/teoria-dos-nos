@@ -1,0 +1,46 @@
+name: Verify Stage 583-CZ.3-AE row-support census
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/borromean_stage583czae_row_support_census.py'
+      - '.github/workflows/verify-stage583czae.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  row-support-census:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download audited Stage 583-CC equations
+        uses: actions/download-artifact@v4
+        with:
+          name: borromean-stage583cc-sparse-equations-f5
+          run-id: 49709895701
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: inputs
+      - name: Run independent support census
+        run: |
+          python scripts/borromean_stage583czae_row_support_census.py inputs/borromean_stage583cc_sparse_equations_f5.jsonl.gz > artifacts.json
+          python -m json.tool artifacts.json
+          python - <<'PY'
+          import json
+          d=json.load(open('artifacts.json'))
+          assert d['status']=='passed'
+          assert d['rows']==1629156
+          assert d['nonzero_coefficients']==2984225
+          assert d['rows_with_empty_coefficient_support']==602382
+          assert d['rows_with_nonempty_support']==1026774
+          assert d['maximum_row_support']==56
+          PY
+      - name: Upload certificate
+        uses: actions/upload-artifact@v4
+        with:
+          name: borromean-stage583czae-row-support-census
+          path: artifacts.json
+          if-no-files-found: error

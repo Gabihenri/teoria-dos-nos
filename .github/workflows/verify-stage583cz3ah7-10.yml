@@ -1,0 +1,66 @@
+name: Verify Stage 583-CZ.3-AH.7.10 holonomy component alignment
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/analyze_stage583cz3ah7_10_holonomy_alignment.py"
+      - "scripts/tests/test_stage583cz3ah7_10_holonomy_alignment.py"
+      - ".github/workflows/verify-stage583cz3ah7-10.yml"
+  workflow_dispatch:
+permissions:
+  actions: read
+  contents: read
+jobs:
+  analyze-ah7-10:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run synthetic controls
+        run: python -m unittest discover -s scripts/tests -p "test_stage583cz3ah7_10_holonomy_alignment.py" -v
+      - name: Download validated AH.7.1 census
+        uses: actions/download-artifact@v4
+        with:
+          name: borromean-stage583cz3ah7-1-component-joint-census
+          run-id: 49803451685
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          repository: Gabihenri/teoria-dos-nos
+          path: inputs
+      - name: Download homologated AH.7.8 reference artifact
+        uses: actions/download-artifact@v4
+        with:
+          name: borromean-stage583cz3ah7-8-kl-d8-contributions
+          run-id: 49905354852
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          repository: Gabihenri/teoria-dos-nos
+          path: inputs-ah78
+      - name: Compute holonomy alignment
+        run: |
+          mkdir -p artifacts
+          python scripts/analyze_stage583cz3ah7_10_holonomy_alignment.py inputs/borromean_stage583cz3ah7_1_component_joint_census.json --output artifacts/borromean_stage583cz3ah7_10_holonomy_alignment.json
+          python -m json.tool artifacts/borromean_stage583cz3ah7_10_holonomy_alignment.json > /dev/null
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          ah78=json.loads(Path("inputs-ah78/borromean_stage583cz3ah7_8_kl_d8_contributions.json").read_text())
+          ah710=json.loads(Path("artifacts/borromean_stage583cz3ah7_10_holonomy_alignment.json").read_text())
+          for group, result in ah710["groups"].items():
+              for h in ("{1,4}","{2,3}"):
+                  a=next(x for x in ah78["groups"][group]["holonomy_strata"] if x["holonomy"]==h)
+                  b=result["I_W_C_given_h_bits"][h]
+                  if b is not None:
+                      ka={x["canonical_word"]:x["KL_contribution_bits"] for x in a["d8_contributions"]}
+                      kb={x["canonical_word"]:x["net_KL_contribution_bits"] for x in result["classes"]}
+                      for word in set(ka)|set(kb):
+                          assert abs(ka.get(word,0.0)-kb.get(word,0.0))<1e-12, (group,h,word)
+          print("AH.7.10 signed cell terms reconcile class-by-class with homologated AH.7.8.")
+          PY
+          sha256sum artifacts/borromean_stage583cz3ah7_10_holonomy_alignment.json > artifacts/borromean_stage583cz3ah7_10_holonomy_alignment.sha256
+      - name: Upload reproducible AH.7.10 analysis
+        uses: actions/upload-artifact@v4
+        with:
+          name: borromean-stage583cz3ah7-10-holonomy-alignment
+          path: artifacts/borromean_stage583cz3ah7_10_holonomy_alignment.*
+          if-no-files-found: error

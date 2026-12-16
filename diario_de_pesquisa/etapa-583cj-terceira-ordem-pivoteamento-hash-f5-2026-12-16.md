@@ -1,7 +1,7 @@
 # Etapa 583-CJ — terceira ordem determinística de pivoteamento
 
 **Data:** 16/12/2026  
-**Estado:** script e workflow publicados; execução de reprodução pendente.
+**Estado:** homologada pela CI 49713803651; certificado e artefato conferidos.
 
 ## 1. Motivação
 
@@ -31,3 +31,26 @@ Após a execução, comparar a terceira lista com as listas crescente e decresce
 ## 5. Limites
 
 O teste não modifica a matriz nem o campo, e não produz nova conclusão sobre conjugação não linear. Seu propósito é medir sensibilidade algorítmica da parametrização livre.
+
+## 6. Resultado da execução homologada
+
+A CI `49713803651` concluiu com sucesso. O artefato `16960218823` foi baixado e o certificado JSON foi conferido. A redução reproduziu:
+- posto 695.304;
+- nulidade 96.372;
+- 331.470 linhas dependentes;
+- zero contradições;
+- pico de 2.984.225 coeficientes ativos;
+- 2.300.695 eliminações de linhas e 5.471.289 atualizações escalares.
+
+A distribuição das coordenadas livres por deslocamento coincidiu com a ordem crescente da Etapa 583-CH em todos os deslocamentos até (3,4), mas diferiu na borda:
+- (4,0): 4.927;
+- (4,1): 4.275;
+- (4,2): 4.218;
+- (4,3): 4.177;
+- (4,4): 4.350.
+
+O arquivo de coordenadas livres tem SHA-256 descompactado `12394a12cd9e151d7bcf890f52a2514fade7e5d9a2f6696ed49d62fbeb991cde`.
+
+## 7. Interpretação
+
+A terceira heurística preserva a mesma dimensão do núcleo e novamente seleciona uma carta de coordenadas diferente. A coincidência de contagens por deslocamento com a ordem crescente em grande parte do catálogo não implica coincidência dos IDs livres; a comparação de conjuntos é o teste apropriado. A etapa seguinte compara diretamente as três listas.

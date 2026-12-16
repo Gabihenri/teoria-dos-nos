@@ -8,6 +8,7 @@ s=importlib.util.spec_from_file_location("ah727",P)
 m=importlib.util.module_from_spec(s);s.loader.exec_module(m)
 
 class AH727Tests(unittest.TestCase):
+    # Boundary, zero-policy, and multiplicity controls for the full census.
     def test_log_distance_is_symmetric_around_one(self):
         self.assertAlmostEqual(abs(math.log2(0.5)),abs(math.log2(2.0)))
         self.assertEqual(abs(math.log2(1.0)),0.0)

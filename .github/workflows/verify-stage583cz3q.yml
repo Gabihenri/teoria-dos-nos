@@ -28,3 +28,5 @@ jobs:
           name: borromean-stage583cz3q-f5-c8-holonomy
           path: artifacts/borromean_stage583cz3q_f5_c8_holonomy.json
           if-no-files-found: error
+
+# trigger algebraic holonomy verifier

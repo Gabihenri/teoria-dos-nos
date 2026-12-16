@@ -37,6 +37,6 @@ A triangularidade por deslocamento não resolve a consistência do sistema nem d
 ## 5. Reprodutibilidade
 
 - Script: scripts/borromean_stage583bz_triangular_gauge_f5.py.
-- Workflow: https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49708004744 — aprovado.
-- Artefato: ID 16958466257; SHA-256 6feb1035acbaa4fab4a951ae1fae304ef1ca3f50c13105a2295fe8299203dba3.
+- Workflow: https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49708397158 — aprovado.
+- Artefato: ID 16959155217; SHA-256 6e6c24f07fdb7addeb89ecdd320758e29fa20948bacc20f52bd3155bf801f996.
 - Entrada arquivada SHA-256: 819e2bd7e174b803576aa201c905b01dbcd073ad8f4f02fcdd7354744ebfb533.

@@ -22,7 +22,7 @@
   "conclusion": "The global coupled coefficient system is strictly block-triangular when rows and gauge variables are ordered by total displacement. Equations at displacement degree q involve only gauge variables of strictly smaller degree. The same N variables remain shared by X and Y.",
   "scope_limit": "This structural decomposition does not prove consistency or determine rank. Affine solution spaces must be propagated degree by degree, preserving coupling between X and Y.",
   "input_sha256": "819e2bd7e174b803576aa201c905b01dbcd073ad8f4f02fcdd7354744ebfb533",
-  "workflow_run": 49708004744,
-  "artifact_id": 16958466257,
-  "artifact_sha256": "sha256:6feb1035acbaa4fab4a951ae1fae304ef1ca3f50c13105a2295fe8299203dba3"
+  "workflow_run": 49708397158,
+  "artifact_id": 16959155217,
+  "artifact_sha256": "sha256:6e6c24f07fdb7addeb89ecdd320758e29fa20948bacc20f52bd3155bf801f996"
 }

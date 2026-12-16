@@ -46,3 +46,5 @@ jobs:
 # trigger exact packed-signature materialization
 
 # rerun after diagnostic instrumentation
+
+# component-local bounded-memory retry

@@ -436,3 +436,25 @@ Após a auditoria inicial de 604 joins, ampliei `profile_component_limit` de 64 
 Commit `99268182f038caae54afa3478de3a12c0f7e957e`. Runs `49800913110` (perfil real) e `49800913142` (testes) foram disparados. A execução real ainda está em andamento; a regra shape-aware permanece experimental. A amostra anterior (55 componentes, 604 joins) e a nova rodada não devem ser combinadas como observações independentes, pois são determinísticas e potencialmente sobrepostas.
 
 A CI de testes para a ampliação de amostra concluiu com sucesso no run `49800913142`. O perfil real ampliado `49800913110` permanece em execução na etapa de reconstrução da proveniência; ainda sem artifact. Nenhum novo censo global foi iniciado.
+
+### Segunda auditoria real ampliada — 256 componentes
+
+Run `49800913110` concluiu com sucesso; artifact `17001645011`. SHA-256 do JSON `ah6_real_join_profile.json`: `6851c19360e15aa084fd363f27a291a53f3fc909c1ac13751ad7743d4b5be648`. A CI de testes da alteração também passou no run `49800913142`.
+
+Resultados da amostra determinística:
+- 222 componentes efetivamente amostrados (limite 256; componentes sem fatias/join não entram);
+- 2.390 joins verificados;
+- dispatcher: 2.389 diretos e 1 geral;
+- fatias A: mínimo 1, máximo 99, média 1,11046;
+- fatias B: mínimo 1, máximo 99, média 1,20921;
+- produto: 2.384/2.390 ≤256; 6 >256; máximo 1.980; média 3,25649;
+- tempo acumulado direto: 160.863 ns;
+- tempo acumulado geral: 2.393.226 ns;
+- tempo dispatcher: 176.492 ns;
+- cache incluindo construção: 7.000.731 ns; 1.023 hits, 3.757 construções, zero expulsões; pico 56.528 bytes.
+
+O kernel geral consumiu aproximadamente 14,88 vezes o tempo do direto. O cache consumiu aproximadamente 43,5 vezes o tempo do direto. O dispatcher gastou 15.629 ns adicionais frente ao kernel direto isolado, cerca de 9,7% na soma medida; tempos absolutos muito pequenos, sensíveis ao ruído e à instrumentação.
+
+A decisão encaminhou somente um join ao geral; logo, a regra shape-aware não força todos os slices para o caminho direto. As 2.390 comparações passaram pela verificação de igualdade entre kernel direto, geral e dispatcher. A amostra continua determinística, com componentes selecionados sistematicamente e slices espaçados; não representa amostragem probabilística dos 747.421.394 joins candidatos e não autoriza extrapolação da fração 2.389/2.390 para a população.
+
+Conclusão metodológica: o resultado amplia a evidência empírica favorável ao despacho shape-aware em slices reais e reforça a decisão de não usar cache como caminho principal. A implementação permanece na branch experimental; nenhum censo integral AH.6 foi executado e nenhuma conclusão topológica decorre do benchmark.

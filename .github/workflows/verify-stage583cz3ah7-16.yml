@@ -1,0 +1,54 @@
+name: Verify Stage 583-CZ.3-AH.7.16 profile-to-isomorphism partition bijection
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/analyze_stage583cz3ah7_16_profile_isomorphism_bijection.py"
+      - "scripts/tests/test_stage583cz3ah7_16_profile_isomorphism_bijection.py"
+      - ".github/workflows/verify-stage583cz3ah7-16.yml"
+      - "certificados/borromean_stage583cu_exact_isomorphism_f5.json"
+  workflow_dispatch:
+permissions:
+  actions: read
+  contents: read
+jobs:
+  verify-ah7-16:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run synthetic controls
+        run: python -m unittest discover -s scripts/tests -p "test_stage583cz3ah7_16_profile_isomorphism_bijection.py" -v
+      - name: Download 583-AB structural census
+        uses: actions/download-artifact@v4
+        with:
+          name: borromean-stage583czab-component-invariants
+          run-id: 49766437176
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          repository: Gabihenri/teoria-dos-nos
+          path: inputs-ab
+      - name: Download homologated AH.7.15 profile recurrence
+        uses: actions/download-artifact@v4
+        with:
+          name: borromean-stage583cz3ah7-15-profile-cohort-recurrence
+          run-id: 49910444190
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          repository: Gabihenri/teoria-dos-nos
+          path: inputs-ah715
+      - name: Certify the partition bijection
+        run: |
+          mkdir -p artifacts
+          python scripts/analyze_stage583cz3ah7_16_profile_isomorphism_bijection.py \
+            --ab inputs-ab/borromean_stage583czab_component_invariants.json \
+            --cu certificados/borromean_stage583cu_exact_isomorphism_f5.json \
+            --ah715 inputs-ah715/borromean_stage583cz3ah7_15_profile_cohort_recurrence.json \
+            --output artifacts/borromean_stage583cz3ah7_16_profile_isomorphism_bijection.json
+          sha256sum artifacts/borromean_stage583cz3ah7_16_profile_isomorphism_bijection.json > artifacts/borromean_stage583cz3ah7_16_profile_isomorphism_bijection.sha256
+      - name: Upload reproducible AH.7.16 partition certificate
+        uses: actions/upload-artifact@v4
+        with:
+          name: borromean-stage583cz3ah7-16-profile-isomorphism-bijection
+          path: artifacts/borromean_stage583cz3ah7_16_profile_isomorphism_bijection.*
+          if-no-files-found: error

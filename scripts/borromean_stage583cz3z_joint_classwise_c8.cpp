@@ -160,3 +160,5 @@ int main(int argc,char**argv){
 // Independent reproduction trigger: no algorithmic change; Stage 583-CZ.3-Z independent certificate rerun.
 
 // CI trigger: paired class distribution and exact componentwise dominance census.
+
+// Re-run after correcting JSON escaping in the certificate serializer.

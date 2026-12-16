@@ -30,9 +30,9 @@ def cycles4(mat: list[list[int]]):
             for tail in itertools.permutations(cols[1:]):
                 cs = (c0,) + tail
                 for rs in itertools.permutations(rows):
-                    edges = tuple((rs[i], cs[i]) for i in range(4)) + tuple(
-                        (rs[i], cs[(i + 1) % 4]) for i in range(4)
-                    )
+                    edges = tuple(edge for i in range(4) for edge in (
+                        (rs[i], cs[i]), (rs[i], cs[(i + 1) % 4])
+                    ))
                     key = frozenset(edges)
                     if key in seen:
                         continue

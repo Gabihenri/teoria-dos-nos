@@ -117,3 +117,41 @@ A execução `49782076698`, no commit `ca613f9069a3e694abae19a772aa6dba5cd9e9dc`
 A tentativa intermediária `49782040130` falhou na compilação porque o adaptador foi inicialmente inserido antes da declaração da rotina que invocava. A ordem foi corrigida no commit `3743608578ed140ee68ca92bf30a94bf2529ceed`; a execução posterior do teste de integração aprovou o código corrigido. A falha anterior permanece documentada, não é tratada como validação.
 
 **Limite de desempenho e escopo:** este adaptador ainda materializa vetores `PathRecord` e usa mapas para os agrupamentos. É apropriado como referência de integração e teste, mas não está autorizado a ser chamado para cada um dos aproximadamente 747 milhões de joins candidatos sem uma etapa de otimização. A AG de produção permanece intacta. Nenhum censo global conjunto foi executado; não há ainda tabela empírica palavra–holonomia.
+
+
+## 10. Núcleo AH.4 sem mapas para fatias ordenadas — CI aprovada
+
+Foi implementada uma segunda via de cálculo, voltada à futura integração de produção: `packed_pair_state_census_sorted`.
+
+### Contrato de entrada
+
+Recebe duas representações compactadas de cada conjunto de caminhos:
+- uma ordenada por `(row,col)`;
+- outra ordenada por `(col,row)`.
+
+Esse é o arranjo já mantido pelo enumerador AG em cada componente. A função trabalha diretamente sobre intervalos das fatias, decodifica os campos compactados e não cria vetores de `PathRecord`, mapas associativos ou contêineres dinâmicos por chamada.
+
+### Cálculo
+
+A rotina constrói o produto dos histogramas conjuntos de 32 estados e calcula separadamente:
+- sobreposição por linha interna;
+- sobreposição por coluna interna;
+- interseção exata do mesmo par linha–coluna.
+
+A união das exclusões é aplicada célula a célula como (R+C-I), com aritmética de 128 bits para a verificação, antes da subtração. A tabela resultante mantém os 32×32 estados; a classificação posterior continua sendo feita pela rotina AH.2/AH.3.
+
+### Testes e correções registradas
+
+O teste compara o novo núcleo, célula a célula, com:
+1. o núcleo genérico de referência baseado em mapas;
+2. o oráculo direto por enumeração de pares.
+
+Foram incluídos dados com coordenadas repetidas, extremos proibidos e oito varreduras determinísticas cobrindo os 32 estados.
+
+As primeiras execuções da nova rotina falharam na compilação. Os logs identificaram, respectivamente, assinatura incompleta do agrupador, blocos com indentação ambígua sob `-Werror` e ausência do cabeçalho `<algorithm>` no teste. Esses erros foram corrigidos; nenhuma dessas tentativas é contabilizada como validação.
+
+A execução final **49782405549**, no commit `867c04c5bd208120bb8cc589101e3f0fc9aa1968`, terminou com **success**: compilação estrita e comparação com os dois métodos de referência aprovadas. Link: https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49782405549
+
+### Limite atual
+
+A aprovação demonstra equivalência exata em casos sintéticos controlados, não desempenho medido em escala global. Ainda não há benchmark representativo dos 35.294 componentes nem execução de 747.421.394 joins candidatos com a rotina otimizada. O próximo passo é instrumentar um benchmark por componente e integrar primeiro um lote determinístico de joins reais, comparando cada resultado com o método AG e com o oráculo independente. A homologação global continua bloqueada.

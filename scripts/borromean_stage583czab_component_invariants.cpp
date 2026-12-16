@@ -36,15 +36,15 @@ int main(int argc,char**argv){
  for(uint32_t r=0;r<R;++r)if(dr[r]){auto &x=inv[d.f(r)];++x.rows;++x.rd[dr[r]];for(int k=1;k<=4;++k)x.coeff[k]+=wr[r][k];}
  for(uint32_t c=0;c<C;++c)if(dc[c]){auto &x=inv[d.f(R+c)];++x.cols;++x.cd[dc[c]];}
  uint64_t total=0;
- cout<<"{\\\"stage\\\":\\\"583-CZ.3-AB-component-invariants\\\",\\\"status\\\":\\\"passed\\\",\\\"components\\\":"<<inv.size()<<",\\\"edge_total\\\":"<<edges<<",\\\"components_data\\\":[";
+ cout<<"{\"stage\":\"583-CZ.3-AB-component-invariants\",\"status\":\"passed\",\"components\":"<<inv.size()<<",\"edge_total\":"<<edges<<",\"components_data\":[";
  bool first=true;
  for(auto &[root,x]:inv){
   x.edges=accumulate(x.coeff.begin(),x.coeff.end(),uint64_t(0));total+=x.edges;
   if(!first)cout<<",";first=false;
-  cout<<"{\\\"root\\\":"<<root<<",\\\"rows\\\":"<<x.rows<<",\\\"columns\\\":"<<x.cols<<",\\\"edges\\\":"<<x.edges<<",\\\"row_degree_histogram\\\":";
-  emit_hist(x.rd);cout<<",\\\"column_degree_histogram\\\":";emit_hist(x.cd);
-  cout<<",\\\"coefficient_histogram\\\":["<<x.coeff[1]<<","<<x.coeff[2]<<","<<x.coeff[3]<<","<<x.coeff[4]<<"]}";
+  cout<<"{\"root\":"<<root<<",\"rows\":"<<x.rows<<",\"columns\":"<<x.cols<<",\"edges\":"<<x.edges<<",\"row_degree_histogram\":";
+  emit_hist(x.rd);cout<<",\"column_degree_histogram\":";emit_hist(x.cd);
+  cout<<",\"coefficient_histogram\":["<<x.coeff[1]<<","<<x.coeff[2]<<","<<x.coeff[3]<<","<<x.coeff[4]<<"]}";
  }
- cout<<"]}\\n";
+ cout<<"]}\n";
  if(total!=edges)return 8;
 }

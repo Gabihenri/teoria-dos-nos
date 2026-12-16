@@ -13,7 +13,7 @@ using u128 = __uint128_t;
 using Path = std::array<std::array<u64,8>,5>; // signature 1..4, pattern 0..7
 using Table = std::array<std::array<u64,2>,16>; // D8 word class, holonomy class
 
-inline std::uint8_t canonical_d8(std::uint8_t w) {
+inline std::uint8_t canonical_d8_raw(std::uint8_t w) {
     std::uint8_t best = 255;
     for (int rev=0; rev<2; ++rev) {
         std::uint8_t v=w;
@@ -27,6 +27,17 @@ inline std::uint8_t canonical_d8(std::uint8_t w) {
         }
     }
     return best;
+}
+
+// Dense lexicographic rank of the D8 representative: exactly 16 values 0..15.
+inline std::uint8_t canonical_d8(std::uint8_t w) {
+    const auto best=canonical_d8_raw(w);
+    std::uint8_t rank=0;
+    for (unsigned x=0;x<best;++x) {
+        const auto candidate=static_cast<std::uint8_t>(x);
+        if (canonical_d8_raw(candidate)==candidate) ++rank;
+    }
+    return rank;
 }
 
 inline void subtract_exact(Path& total, const Path& row, const Path& col,

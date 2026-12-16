@@ -66,3 +66,53 @@ Para cada grupo (global, MI local positiva, complemento de MI local nula):
 ## Limites
 
 A decomposição é algébrica e descritiva para a distribuição empírica finita. A intensidade KL não é efeito causal nem medida topológica. Não há inferência IID, teste de significância ou invariância topológica demonstrados.
+
+
+## Implementação e homologação
+
+**CI final:** [49913330765 — sucesso](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49913330765).  
+**Artefato:** `17052701005`, `borromean-stage583cz3ah7-19-class-mass-divergence`.  
+**SHA-256 ZIP:** `a6ba752f21c0ff0f360a73815d7c2e6485978f53ccdf17abf74dcdfed978b2af`.  
+**SHA-256 JSON:** `e8a6ee919a6bfa41c5ea337c1901a4f0f9a5667adbb2b01ff0488ee3a6c256ca`, conferido com o manifesto interno.
+
+Três testes sintéticos passaram. A CI baixou os seis artefatos fixos, verificou hashes, a identidade (K_{jh}=p(j\mid h)D_{jh}), as massas unitárias por holonomia e a reconciliação com AH.7.8/AH.7.18.
+
+## Resultado global
+
+### Holonomia H={1,4}
+
+- CU-cohort-19 (multiplicidade 35): massa 2,1523%; divergência 3,937634 bits; contribuição total 0,084747746 bits.
+- Singleton raiz 82674: massa 4,7995%; divergência 1,128837 bits; contribuição 0,054178450 bits.
+- CU-cohort-22: massa 17,7641%; divergência 0,099976 bits; contribuição 0,017759869 bits.
+- CU-cohort-20: massa 17,6299%; divergência 0,099990 bits; contribuição 0,017628166 bits.
+- CU-cohort-17: massa 17,4952%; divergência 0,100032 bits; contribuição 0,017500829 bits.
+
+Há classes de divergência muito alta (16,138212 bits), mas com massa minúscula (da ordem de (10^{-8})); por isso, sua contribuição total é pequena. Alta divergência, isoladamente, não implica alta contribuição.
+
+### Holonomia H={2,3}
+
+- CU-cohort-19: massa 2,1088%; divergência 3,843303 bits; contribuição 0,081049415 bits.
+- Singleton raiz 82674: massa 4,7289%; divergência 1,079617 bits; contribuição 0,051054158 bits.
+- CU-cohort-22: massa 17,7349%; divergência 0,105928 bits; contribuição 0,018786296 bits.
+- CU-cohort-20: massa 17,5638%; divergência 0,105934 bits; contribuição 0,018606108 bits.
+- CU-cohort-17: massa 17,3926%; divergência 0,105951 bits; contribuição 0,018427630 bits.
+
+O ordenamento por contribuição total é determinado pelo produto massa × divergência, não por qualquer fator isolado.
+
+## Caso diagnóstico — complemento de MI local nula
+
+Na holonomia H={1,4}:
+- CU-cohort-14, multiplicidade 45: concentra **99,9044% da massa bruta**, mas tem divergência de apenas 0,001380 bits e contribuição 0,001378621 bits.
+- As outras nove classes dividem aproximadamente 0,0956% da massa, mas apresentam divergência de 10,030635 bits; em conjunto, contribuem cerca de 0,009589733 bits.
+
+Assim, quase toda a massa está numa classe quase não divergente, enquanto uma fração muito pequena da massa carrega a maior parte da informação mútua do estrato. Para H={2,3}, CU-cohort-14 concentra 100% da massa, mas sua divergência é zero; todas as outras classes têm massa zero e divergência indefinida.
+
+## Conclusão AH.7.19
+
+A decomposição esclarece a diferença entre massa e intensidade:
+1. Classes repetidas podem contribuir muito por sua massa total, mesmo com divergência moderada.
+2. Classes com divergência muito alta podem contribuir pouco quando sua massa é quase nula.
+3. No complemento de MI local nula, a maior parte da informação em H={1,4} vem de classes de massa extremamente pequena, não da classe que concentra quase todas as decomposições.
+4. A contribuição correta permanece (p(j\mid h)D_{KL}); rankings de massa, divergência e produto são distintos.
+
+A identidade recompõe exatamente a informação mútua condicional por holonomia e, após ponderação pela massa de cada holonomia, a contribuição total global. Trata-se de uma decomposição algébrica do censo finito, sem inferência IID, significância estatística, causalidade ou interpretação topológica.

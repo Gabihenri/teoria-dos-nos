@@ -53,3 +53,8 @@ Em particular, uma linha de suporte vazio pode decorrer de ausência de contribu
 - O JSON do certificado foi baixado e inspecionado; seus totais e histogramas coincidem com a leitura independente local.
 
 A homologação confirma a reprodução do censo para o artefato CC identificado pelos hashes acima. Não amplia o escopo lógico descrito na seção 4.
+
+
+## 7. Verificação adicional: linhas vazias e termos independentes
+
+Uma varredura local independente cruzou o suporte final de cada linha com seu termo independente. Nenhuma das 602.382 linhas de suporte vazio possui termo independente não nulo. As 1.051 linhas com termo independente não nulo (310 de X e 741 de Y) têm todas suporte não vazio. Portanto, o artefato não contém contradição escalar imediata da forma `0 = c`, com `c != 0`. Isso é apenas uma condição necessária para consistência; não prova que o sistema completo seja consistente nem que exista solução. O script foi ampliado para certificar essa partição, mas a nova execução CI dessa versão ainda não foi observada como concluída.

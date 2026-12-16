@@ -1,0 +1,37 @@
+#include "../borromean_stage583cz3ah6_cached_kernel.hpp"
+#include <algorithm>
+#include <cassert>
+#include <cstdint>
+#include <iostream>
+#include <random>
+#include <vector>
+using namespace std;
+static uint64_t pack(uint32_t r,uint32_t c,uint8_t s,uint8_t p){
+ return (uint64_t(r)<<26)|(uint64_t(c)<<6)|(uint64_t(s)<<3)|p;
+}
+static bool rowcmp(uint64_t a,uint64_t b){auto x=ah3::from_ag_packed(a),y=ah3::from_ag_packed(b);return x.row!=y.row?x.row<y.row:x.col<y.col;}
+static bool colcmp(uint64_t a,uint64_t b){auto x=ah3::from_ag_packed(a),y=ah3::from_ag_packed(b);return x.col!=y.col?x.col<y.col:x.row<y.row;}
+static void check(vector<uint64_t> a,vector<uint64_t> b,uint32_t afr,uint32_t afc,uint32_t bfr,uint32_t bfc){
+ sort(a.begin(),a.end(),rowcmp);sort(b.begin(),b.end(),rowcmp);
+ vector<uint64_t> ac=a,bc=b;sort(ac.begin(),ac.end(),colcmp);sort(bc.begin(),bc.end(),colcmp);
+ const auto ref=ah3::packed_pair_state_census_sorted(a,ac,0,a.size(),afr,afc,0,b.size(),bfr,bfc);
+ const auto ca=ah6cache::CachedPath::build(a,0,a.size());
+ const auto cb=ah6cache::CachedPath::build(b,0,b.size());
+ const auto got=ah6cache::census(ca,cb,afr,afc,bfr,bfc);
+ if(ref!=got){cerr<<"32x32 mismatch\n";abort();}
+ const auto e12=uint8_t(1),e21=uint8_t(2),bit12=uint8_t(1),bit21=uint8_t(0);
+ if(ah3::classify(ref,e12,bit12,e21,bit21)!=ah3::classify(got,e12,bit12,e21,bit21)){cerr<<"30x2 mismatch\n";abort();}
+}
+int main(){
+ check({pack(1,1,1,0),pack(1,1,2,1),pack(1,2,3,2),pack(2,1,4,3),pack(2,2,1,4),pack(3,3,2,5)},
+       {pack(1,1,2,6),pack(1,2,3,7),pack(2,1,4,0),pack(2,2,1,1),pack(3,3,2,2)},1,1,2,2);
+ mt19937_64 rng(0x583cz3a6);
+ for(int t=0;t<500;++t){
+   vector<uint64_t>a,b;int na=1+rng()%45,nb=1+rng()%45;
+   for(int i=0;i<na;++i)a.push_back(pack(rng()%9,rng()%9,1+rng()%4,rng()%8));
+   for(int i=0;i<nb;++i)b.push_back(pack(rng()%9,rng()%9,1+rng()%4,rng()%8));
+   uint32_t afr=rng()%9,afc=rng()%9,bfr=rng()%9,bfc=rng()%9;
+   check(a,b,afr,afc,bfr,bfc);
+ }
+ cout<<"AH.6 cached kernel: 501 differential cases passed (32x32 and 30x2).\n";
+}

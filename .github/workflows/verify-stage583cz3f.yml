@@ -1,0 +1,21 @@
+name: Verify Stage 583-CZ.3-F endpoint aggregation
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'tests/test_stage583cz3f_endpoint_aggregation.py'
+      - '.github/workflows/verify-stage583cz3f.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  endpoint-aggregation-oracle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Compare inclusion-exclusion aggregation with brute force
+        run: python tests/test_stage583cz3f_endpoint_aggregation.py

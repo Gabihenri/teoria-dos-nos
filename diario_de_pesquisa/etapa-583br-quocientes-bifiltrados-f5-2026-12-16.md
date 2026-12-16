@@ -2,7 +2,7 @@
 
 **Data:** 16/12/2026  
 **Base:** Etapa 583-BQ, commit documental 5d864545911f00c3541e3ae1b5ac9a8684299911.  
-**Estado:** implementação publicada; aguardando CI.
+**Estado:** homologada pela CI 49701702340, concluída com sucesso no commit de cálculo dbb8ce2c26808fff415a4e117d33ae999451fc71.
 
 ## 1. Objetivo
 

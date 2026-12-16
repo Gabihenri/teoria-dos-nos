@@ -21,8 +21,13 @@ def load_ah35(path):
 
 def log2_ratio(n,N,wm,cm,precision):
  if min(n,N,wm,cm)<=0: return None
+ def exact_count(value):
+  if isinstance(value,float):
+   if not value.is_integer(): raise ValueError(f"non-integral count in source: {value!r}")
+   value=int(value)
+  return mp.mpf(str(value))
  with mp.workdps(precision):
-  x=mp.mpf(n)*N/(mp.mpf(wm)*cm)
+  x=exact_count(n)*exact_count(N)/(exact_count(wm)*exact_count(cm))
   return mp.log(x)/mp.log(2)
 
 def state_values(positive,words,hi,excluded,precision):

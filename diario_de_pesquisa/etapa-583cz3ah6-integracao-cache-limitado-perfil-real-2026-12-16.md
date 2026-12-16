@@ -68,8 +68,8 @@ Interpretação: o recorte inicial é composto por slices muito pequenos e mostr
 - `census_slices` agora encaminha ao kernel de referência slices com menos de 64 registros combinados e contabiliza fallback, evitando construir cache onde a amostra mostrou custo desnecessário.
 - O perfil foi alterado para selecionar os 64 componentes com maior número de colunas, em vez dos primeiros componentes por raiz, para investigar slices maiores.
 - O teste inclui verificação do fallback pequeno; os testes de cache reutilizado passam explicitamente limiar zero para isolar esse comportamento.
-- CI da versão corrigida do teste: run `49794103929`, em execução no momento da revisão.
-- Perfil dos maiores componentes: run `49794074966`, em execução no momento da revisão.
+- CI da versão corrigida do teste e compilação do enumerador: run `49794103929`, conclusão success; log confirma 501 casos diferenciais, reutilização/bypass e fallback pequeno aprovados.
+- Perfil dos maiores componentes: run `49794074966`, ainda em execução durante esta atualização.
 
 ## 5. Limites e critérios
 

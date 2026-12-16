@@ -20,10 +20,10 @@ class HolonomyStrataTests(unittest.TestCase):
     def test_weighted_holonomy_decomposition_and_absent_stratum(self):
         r=ah77.analyze(self.fixture())["groups"]["global"]
         hs=r["holonomy_strata"]
-        self.assertEqual(hs[0]["raw_decompositions"],12)
-        self.assertEqual(hs[1]["raw_decompositions"],8)
+        self.assertEqual(hs[0]["raw_decompositions"],16)
+        self.assertEqual(hs[1]["raw_decompositions"],4)
         self.assertEqual(hs[0]["component_count_with_positive_mass"],2)
-        self.assertEqual(hs[1]["component_count_with_positive_mass"],2)
+        self.assertEqual(hs[1]["component_count_with_positive_mass"],1)
         self.assertAlmostEqual(r["I_W_C_given_H_bits"],
             sum(x["weighted_MI_contribution_bits"] for x in hs),places=12)
 

@@ -1,3 +1,4 @@
+- [Etapa 583-CS — estabilização da partição 1-WL rotulada por coeficientes — 16/12/2026](etapa-583cs-estabilizacao-wl-rotulado-f5-2026-12-16.md) — protocolo de estabilização com contagem correta de divisões de classes; CI em execução.
 - [Etapa 583-CR — refinamento 1-WL do grafo bipartido rotulado por coeficientes — 16/12/2026](etapa-583cr-refinamento-wl-rotulado-f5-2026-12-16.md) — 26 fingerprints, 22 classes repetidas cobrindo 40.705 componentes; comparação agregada com 583-CQ; CI 49716064269 aprovada.
 - [Etapa 583-CQ — coortes de perfis exatos dos componentes — 16/12/2026](etapa-583cq-coortes-perfis-componentes-f5-2026-12-16.md) — 26 perfis exatos em 40.709 componentes, 22 perfis repetidos; CI 49715534401 aprovada; déficit algébrico F5 total 56.514.
 - [Etapa 583-CQ — coortes de perfis exatos dos componentes — 16/12/2026](etapa-583cq-coortes-perfis-componentes-f5-2026-12-16.md) — famílias de componentes por perfil estrutural e algébrico; CI pendente.

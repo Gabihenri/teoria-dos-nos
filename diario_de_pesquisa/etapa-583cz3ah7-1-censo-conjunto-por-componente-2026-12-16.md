@@ -1,0 +1,53 @@
+# Etapa 583-CZ.3-AH.7.1 — censo conjunto estratificado por componente
+
+**Data:** 16/12/2026  
+**Estado:** protocolo registrado; implementação e CI pendentes.
+
+## Motivação
+
+A análise AH.7 encontrou informação mútua global muito pequena, mas o censo AH.6 mostrou concentração extrema de C8 em poucos componentes. O artefato AH.6 contém a distribuição de C8 total por componente e as dez maiores contribuições, porém não contém as matrizes conjuntas palavra D8 × holonomia 30×2 por componente. Sem essa resolução, não se pode distinguir associação uniformemente fraca de heterogeneidade ou cancelamento entre componentes.
+
+## Objetivo
+
+Reexecutar o mesmo censo AH.6, sem alterar a definição de ciclo, as palavras D8, a classificação quadrática ou os totais, preservando também a tabela conjunta 30×2 separadamente em cada um dos 35.294 componentes.
+
+## Representação proposta
+
+- Uma entrada por componente, identificada pela raiz canônica já usada no censo AG.
+- Matriz densa 30×2 de inteiros não negativos por componente, serializada em strings decimais para preservar exatidão em qualquer leitor JSON.
+- Componentes sem ciclos C8 devem permanecer presentes com matriz nula; não omitir zeros estruturais.
+- Campo de versão e descrição da ordem das 30 classes D8; as duas colunas permanecem na ordem {1,4}, {2,3}.
+- Manter também a matriz global 30×2 e os totais por componente já existentes.
+- A soma, célula a célula, das 35.294 matrizes por componente deve reproduzir exatamente a matriz global AH.6.
+- Se o tamanho do artefato for excessivo, pode-se adotar codificação esparsa de pares (índice da classe D8, contagem {1,4}, contagem {2,3}), desde que zeros sejam interpretados sem ambiguidade e a reconstrução seja exata.
+
+## Verificações obrigatórias
+
+1. Reproduzir os 35.294 componentes e os 747.421.394 joins candidatos.
+2. Preservar os totais AG: 629.743.355.272 decomposições e 157.435.838.818 ciclos C8.
+3. Verificar divisibilidade por quatro célula a célula em cada componente antes da normalização, se a implementação acumular decomposições brutas por componente.
+4. Reconciliar todas as 60 células globais pela soma das matrizes locais.
+5. Reconciliar, em cada componente, a soma das 60 células com o total C8 daquele componente já certificado em AH.6.
+6. Reconciliar as duas marginais globais de holonomia e as 30 marginais D8.
+7. Reexecutar os oráculos diretos em até 64 joins pequenos elegíveis, comparando as 60 células.
+8. Confirmar hashes da entrada CC, da proveniência pré-soma, das equações esparsas e do JSON final.
+9. Testar a análise AH.7 no artefato novo e exigir que as matrizes locais somem exatamente à matriz global.
+
+## Análise autorizada após homologação
+
+- Distribuição da informação mútua entre componentes não vazios, com mínimo, mediana, média, máximo e quantis.
+- Leave-one-component-out da informação mútua global para cada componente não vazio.
+- Leave-top-k-out para os maiores componentes, com k explicitamente declarado.
+- Comparação entre informação mútua agregada e distribuição das informações mútuas locais.
+- Decomposição por componente das contribuições para cada uma das 60 células e para a diferença global entre as classes de holonomia.
+- Análise de sensibilidade removendo os maiores componentes, sem tratar componentes como amostra IID.
+
+## Critério de homologação
+
+Nenhuma conclusão por componente será aceita se a soma das matrizes locais não reproduzir, bit a bit, a matriz global AH.6, se algum total local divergir do C8 previamente certificado, ou se qualquer controle direto falhar. Falha de memória/tempo deve gerar resultado inconclusivo e diagnóstico operacional, não redução silenciosa do escopo.
+
+## Limites interpretativos
+
+As matrizes locais pertencem à matriz rotulada e à apresentação fixada. A análise poderá descrever heterogeneidade da associação palavra–holonomia dentro deste censo finito; não demonstrará invariância topológica, causalidade ou propriedade intrínseca do enlace de Borromeu. Não usar testes IID sobre ciclos ou componentes sem um modelo probabilístico justificado.
+
+**Autoria:** Leandro Sabino dos Santos.

@@ -40,3 +40,5 @@ jobs:
           name: borromean-stage583czu-global-f5-c8-holonomy
           path: artifacts/borromean_stage583czu_global_f5_c8_holonomy.json
           if-no-files-found: error
+
+# trigger weighted C8 holonomy census

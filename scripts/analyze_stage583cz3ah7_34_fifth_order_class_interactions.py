@@ -129,3 +129,5 @@ if __name__=="__main__":main()
 # Exhaustive domain: C(22,5)=26,334 unordered quintuples per holonomy.
 
 # Include both deduplicated and multiplicity-weighted exposure summaries.
+
+# Fifth-order finite difference uses all 32 subset states per quintuple.

@@ -102,9 +102,11 @@ def analyze_slice(features,group,sign,direction,nclasses,counts):
         for outcome in OUTCOMES:
             corr[subset_name][outcome]={feat:spearman([x[outcome] for x in subset],[x[feat] for x in subset])
               for feat in FEATURES}
-    selected=[x for x in rows if x["classes_top10"]>0]
-    unselected=[x for x in rows if x["classes_top10"]==0]
-    contrast={feat:{"appeared_top10":summary([x[feat] for x in selected]),
+    contrast={}
+    for subset_name,subset in subsets.items():
+        selected=[x for x in subset if x["classes_top10"]>0]
+        unselected=[x for x in subset if x["classes_top10"]==0]
+        contrast[subset_name]={feat:{"appeared_top10":summary([x[feat] for x in selected]),
                     "never_top10":summary([x[feat] for x in unselected])} for feat in FEATURES}
     top=sorted(rows,key=lambda x:(-x["classes_top1"],-x["classes_top5"],-x["classes_top10"],x["component_root"]))
     top=[x for x in top if x["classes_top10"]>0][:25]

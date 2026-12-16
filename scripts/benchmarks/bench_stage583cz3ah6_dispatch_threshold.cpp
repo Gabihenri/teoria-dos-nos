@@ -15,7 +15,7 @@ static bool colcmp(uint64_t a,uint64_t b){auto x=ah3::from_ag_packed(a),y=ah3::f
 struct Case{size_t ab,ae,bb,be;size_t na,nb;};
 int main(){
  mt19937_64 rng(0x583c3a6d15ULL);
- const vector<pair<size_t,size_t>> shapes={{16,16},{1,257},{17,16},{12,26},{16,32},{8,64},{32,32}};
+ const vector<pair<size_t,size_t>> shapes={{16,16},{1,257},{17,16},{12,26},{16,32},{8,64},{32,32},{64,64},{128,128},{256,256},{512,512}};
  vector<uint64_t> rows,cols;vector<Case> cases;
  for(auto [na,nb]:shapes){
   vector<uint64_t>a,b,ac,bc;
@@ -28,8 +28,9 @@ int main(){
   cols.insert(cols.end(),ac.begin(),ac.end());cols.insert(cols.end(),bc.begin(),bc.end());
   cases.push_back(q);
  }
- constexpr int repeats=300;uint64_t checksum=0;
+ uint64_t checksum=0;
  for(const auto&q:cases){
+  const int repeats=max(10,min(1000,int(2000000/(q.na*q.nb))));
   auto d=ah3::packed_pair_state_census_direct_sorted(rows,q.ab,q.ae,999999,999999,q.bb,q.be,999998,999998);
   auto g=ah3::packed_pair_state_census_sorted_general(rows,cols,q.ab,q.ae,999999,999999,q.bb,q.be,999998,999998);
   if(d!=g){cerr<<"dispatch threshold differential mismatch "<<q.na<<"x"<<q.nb<<"\\n";return 2;}
@@ -41,7 +42,7 @@ int main(){
   const auto direct=chrono::duration<double,milli>(t1-t0).count();
   const auto general=chrono::duration<double,milli>(t2-t1).count();
   cout<<"shape="<<q.na<<"x"<<q.nb<<" product="<<q.na*q.nb
-      <<" direct_ms="<<direct<<" general_ms="<<general
+      <<" repeats="<<repeats<<" direct_ms="<<direct<<" general_ms="<<general
       <<" general_over_direct="<<(direct?general/direct:0)<<"\\n";
  }
  cout<<"threshold_benchmark_checksum="<<checksum<<"\\n";

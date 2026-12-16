@@ -1,3 +1,4 @@
+- [Propostas de nome para o estudo](propostas-de-nome-do-estudo-2026-12-16.md) — seis títulos candidatos, critérios, recomendação e limites terminológicos; nenhum nome adotado.
 - [Marco de síntese — estado, literatura, conjecturas e fechamento](sintese-geral-estado-literatura-conjecturas-e-fechamento-2026-12-16.md) — resultados demonstrados, literatura KWZ/Lewark–Zibrowius, limites, conjecturas e critério de parada.
 - [Etapa 583-CZ.3-AC — invariância C8 por classe estrutural](etapa-583cz3ac-invariancia-c8-classes-estruturais-2026-12-16.md) — duas execuções CI independentes aprovadas; certificados coincidem nos campos substantivos.
 - [Etapa 583-CZ.3-AE — censo do suporte das linhas CC](diario_de_pesquisa/etapa-583cz3ae-censo-suporte-linhas-cc-2026-12-16.md) — auditoria independente: 1.629.156 linhas, 2.984.225 coeficientes finais não nulos, 602.382 suportes vazios e máximo de 56 coeficientes por linha; não separa contribuições pré-soma.

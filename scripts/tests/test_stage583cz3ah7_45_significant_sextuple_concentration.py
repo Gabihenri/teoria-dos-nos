@@ -7,8 +7,7 @@ class AH745Tests(unittest.TestCase):
   self.assertEqual(len(list(m.itertools.combinations(m.ACTIVE_CLASSES,6))),1716)
  def test_significant_set_summary(self):
   q1=list(m.ACTIVE_CLASSES[:6]);q2=list(m.ACTIVE_CLASSES[1:7])
-  scenarios=[{"excluded_classes":q1,"max_abs_sixth_order_bits":0.02},{"excluded_classes":q2,"max_abs_sixth_order_bits":0.2}]
-  z=m.summarize_sets(scenarios,0.01)
+  z=m.summarize_sets([q1,q2])
   self.assertEqual(z["count"],2);self.assertTrue(z["all_sextuples_inside_active_universe"])
   self.assertEqual(z["class_frequency"][0]["count"],2)
  def test_cross_holonomy_jaccard(self):
@@ -18,6 +17,9 @@ class AH745Tests(unittest.TestCase):
   self.assertEqual(z["intersection_count"],1);self.assertEqual(z["only_{1,4}_count"],1)
   self.assertEqual(z["jaccard"],0.5)
  def test_reject_duplicate_significant_sextuples(self):
-  q=list(m.ACTIVE_CLASSES[:6]);s=[{"excluded_classes":q,"max_abs_sixth_order_bits":0.02}]*2
-  with self.assertRaises(ValueError):m.summarize_sets(s,0.01)
+  q=list(m.ACTIVE_CLASSES[:6])
+  with self.assertRaises(ValueError):m.summarize_sets([q,q])
+ def test_manifest_cardinality_checks(self):
+  manifest={"active_classes":list(m.ACTIVE_CLASSES),"thresholds":{"{1,4}":{"0.01":[list(m.ACTIVE_CLASSES[:6])],"0.1":[]},"{2,3}":{"0.01":[],"0.1":[]}}}
+  with self.assertRaises(ValueError):m.analyze(manifest)
 if __name__=="__main__":unittest.main()

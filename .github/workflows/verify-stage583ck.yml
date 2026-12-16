@@ -1,0 +1,46 @@
+name: Verify Stage 583-CK
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/borromean_stage583ck_comparar_tres_pivoteamentos_f5.py'
+      - '.github/workflows/verify-stage583ck.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  actions: read
+
+jobs:
+  compare-three-pivot-charts:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Download Stage 583-CH two pivot charts
+        uses: actions/download-artifact@v4
+        with:
+          name: borromean-stage583ch-free-column-classification
+          run-id: 49713184250
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: inputs/ch
+      - name: Download Stage 583-CJ hash pivot chart
+        uses: actions/download-artifact@v4
+        with:
+          name: borromean-stage583cj-hash-pivot-classification
+          run-id: 49713803651
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: inputs/cj
+      - name: Compare all three exact coordinate charts
+        run: |
+          python scripts/borromean_stage583ck_comparar_tres_pivoteamentos_f5.py \
+            --ch-dir inputs/ch --cj-dir inputs/cj --output-dir artifacts
+      - name: Upload three-chart intersection certificate
+        uses: actions/upload-artifact@v4
+        with:
+          name: borromean-stage583ck-three-pivot-intersection
+          path: artifacts/
+          if-no-files-found: error

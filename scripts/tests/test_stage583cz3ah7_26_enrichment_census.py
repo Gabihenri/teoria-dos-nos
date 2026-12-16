@@ -8,6 +8,7 @@ s=importlib.util.spec_from_file_location("ah726",P)
 m=importlib.util.module_from_spec(s);s.loader.exec_module(m)
 
 class AH726Tests(unittest.TestCase):
+    # Reproducibility controls for the full-census audit.
     def test_quantile_interpolates(self):
         self.assertAlmostEqual(m.quantile([0.0,10.0],0.25),2.5)
         self.assertEqual(m.quantile([],0.5),None)

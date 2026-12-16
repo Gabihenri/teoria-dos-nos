@@ -4,10 +4,10 @@ on:
   push:
     branches: [main]
     paths:
-      - 'scripts/borromean_stage583cz3ah6_1_real_join_audit.cpp'
+      - 'scripts/borromean_stage583cz3ah6_1_joint_kernel_benchmark.cpp'
       - 'scripts/borromean_stage583cz3ah3_pair_census.hpp'
       - 'scripts/borromean_stage583cz3ah2_joint_kernel.hpp'
-      - '.github/workflows/verify-stage583cz3ah6_1.yml'
+      - '.github/workflows/verify-stage583cz3ah6-1.yml'
       - 'scripts/borromean_stage583cz3af_edge_provenance_f5.py'
       - 'scripts/borromean_stage583cc_exportar_equacoes_esparsas_f5.py'
       - 'certificados/stage583bg_inputs.txt.gz.b64'
@@ -45,7 +45,7 @@ jobs:
           echo "ee23e3e54046911524a7f18a9c228cbf11f96c408e3dd92d1d7cf178245f4215  inputs/borromean_stage583cc_sparse_equations_f5.jsonl.gz" | sha256sum -c -
           gzip -dc inputs/borromean_stage583cc_sparse_equations_f5.jsonl.gz > inputs/equations.jsonl
       - name: Compile AH.6.1 real-join audit
-        run: g++ -O3 -std=c++20 -march=native -pipe scripts/borromean_stage583cz3ah6_1_real_join_audit.cpp -o /tmp/stage583cz3ah6_1
+        run: g++ -O3 -std=c++20 -march=native -pipe scripts/borromean_stage583cz3ah6_1_joint_kernel_benchmark.cpp -o /tmp/stage583cz3ah6_1
       - name: Execute complete AG baseline and AH.6.1 real-join audit
         run: |
           mkdir -p artifacts
@@ -55,7 +55,7 @@ jobs:
       - name: Upload AH.6.1 audit
         uses: actions/upload-artifact@v4
         with:
-          name: borromean-stage583cz3ah6_1-real-join-audit
+          name: borromean-stage583cz3ah6-1-joint-kernel-benchmark
           path: |
             artifacts/borromean_stage583cz3ah6_1_real_join_audit.json
             artifacts/borromean_stage583cz3ah6_1_real_join_audit.sha256

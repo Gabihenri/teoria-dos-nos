@@ -1,3 +1,5 @@
+- [Etapa 583-BQ — interseções das imagens monomiais sobre F5](diario_de_pesquisa/etapa-583bq-intersecoes-imagens-monomiais-f5-2026-12-16.md) — identidade certificada x^iQ ∩ y^jQ = x^iy^jQ para todos os 36 pares 0≤i,j≤5; CI 49701393210 aprovada.
+
 - [Etapa 583-BP — módulo graduado associado à filtração de Loewy](diario_de_pesquisa/etapa-583bp-modulo-graduado-loewy-sylow5-2026-12-16.md) — dimensões de x^iy^jQ e postos das aplicações induzidas nas nove camadas; assimetria de dois postos nas quatro primeiras camadas; CI 49701007361 aprovada.
 
 - [Etapa 583-BN — restrição do quociente de Fox ao Sylow 5](diario_de_pesquisa/etapa-583bn-restricao-sylow5-fox-f5-2026-12-16.md) — em P=C5×C5, postos A−I/B−I 1.220/1.212; invariantes 86 e coinvariantes 75, iguais aos de H. Restrição não semissimples; CI 49700397685 aprovada.

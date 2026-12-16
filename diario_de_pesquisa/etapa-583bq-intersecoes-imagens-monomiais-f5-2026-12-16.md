@@ -2,7 +2,7 @@
 
 **Data:** 16/12/2026  
 **Base:** Etapa 583-BP, commit documental f43ee8317cdbfcd3bdc175ef3888c875353cc44b.  
-**Estado:** implementação publicada; aguardando CI.
+**Estado:** homologada pela CI 49701393210, concluída com sucesso no commit de cálculo 692b0e4ef0cc6f28615f8426913d13cf19a4caee.
 
 ## 1. Questão
 

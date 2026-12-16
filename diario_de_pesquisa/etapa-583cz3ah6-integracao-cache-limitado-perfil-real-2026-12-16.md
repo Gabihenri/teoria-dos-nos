@@ -194,3 +194,9 @@ Conclusão do perfil: mesmo selecionando fatias internas igualmente espaçadas, 
 ### Ampliação da amostra
 
 O workflow foi ampliado de 8 para até 32 fatias de caminhos por componente, mantendo seleção igualmente espaçada e até um join admissível por fatia. O objetivo é elevar a cobertura de joins por componente e observar caudas de tamanho que a amostra curta pode não ter alcançado. O próximo artefato será avaliado antes de alterar o limiar de despacho.
+
+### Instrumentação da distribuição do produto dos slices
+
+Adicionei ao profiler contadores explícitos para (n_A n_B): número de joins com produto até 256, número acima de 256, máximo e média do produto. A instrumentação mede diretamente a variável usada pelo despacho do kernel; evita inferir a adequação do limiar apenas a partir das médias separadas de (n_A) e (n_B). Alteração no commit `51cf487f3eb7c3b1188e9c6fc86a82788cd40123`.
+
+Essa instrumentação ainda requer compilação e execução CI. O perfil de 32 fatias foi disparado pelo workflow no commit `f47bf41edbe0faab2ea45beed41f7ec1507c0b1c`, anterior à inclusão dos novos contadores. Portanto, o artefato dessa execução não terá a distribuição do produto. A próxima execução do workflow deverá validar a instrumentação e gerar essa distribuição. Não alterar o limiar 256 antes dessa validação.

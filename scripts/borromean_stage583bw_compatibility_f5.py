@@ -10,11 +10,12 @@ import borromean_stage583bt_block_action_f5 as bt
 P=5; OUT=ROOT/'certificados/borromean_stage583bw_compatibility_f5.json'
 
 def reduce_mod(basis,vector):
+    # Eliminate every pivot of the correction image, even when a
+    # non-pivot coordinate with a smaller index remains in the vector.
     v={k:x%P for k,x in vector.items() if x%P}
-    while v:
-        p=min(v)
-        if p not in basis: break
-        bt.add_scaled(v,basis[p],-v[p])
+    for p in sorted(basis):
+        if p in v:
+            bt.add_scaled(v,basis[p],-v[p])
     return v
 
 def kernel_from_columns(columns):

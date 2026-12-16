@@ -27,3 +27,11 @@ O script valida os hashes dos dois artefatos de entrada, reexecuta as duas orden
 ## 4. Limites
 
 As duas listas de colunas livres podem diferir, embora representem escolhas de coordenadas para o mesmo núcleo de dimensão 96.372. Esta etapa não constrói uma base explícita do núcleo, não calcula uma decomposição geométrica canônica e não estabelece conjugação não linear.
+
+## 5. Histórico de CI e correção
+
+A primeira execução, run `49713118797`, falhou antes da classificação porque o workflow apontava para nomes de arquivos ZIP, enquanto `actions/download-artifact` extrai diretamente os arquivos JSONL gzip e manifestos. Os logs confirmaram `FileNotFoundError` no caminho do ZIP.
+
+O script foi ajustado para aceitar tanto ZIP quanto JSONL gzip extraído, e o workflow foi corrigido para apontar aos arquivos extraídos. Alterações publicadas nos commits `3d4c545fd5dbcc5ef21388add81cde424b535a81`, `c804a0037f103715d34946f30495e801c92e4e6e` e `16cb07adf75a7546ff4d3b750e3845dd5cacb6a0`.
+
+A execução corrigida ainda não foi localizada no GitHub Actions. Portanto, esta etapa permanece **não homologada** e nenhuma contagem de colunas livres por deslocamento é reportada.

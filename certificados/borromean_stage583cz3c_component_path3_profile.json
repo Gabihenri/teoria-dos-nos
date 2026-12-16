@@ -52,6 +52,6 @@
     "ci_job_id": 153203717726,
     "ci_conclusion": "success",
     "artifact_zip_sha256_verified": true,
-    "artifact_json_sha256": "computed from extracted JSON separately in the next audit"
+    "artifact_json_sha256": "9d24ad471afeaabd27195a718b0a12e84f2949b17fd01108348b160c78daf212"
   }
 }

@@ -31,7 +31,8 @@ jobs:
       - name: Verify input digest and compute recurrence
         run: |
           cd inputs
-          sha256sum -c borromean_stage583cz3ah7_12_common_support_concentration.sha256
+          expected=$(cut -d' ' -f1 borromean_stage583cz3ah7_12_common_support_concentration.sha256)
+          printf '%s  %s\\n' "$expected" borromean_stage583cz3ah7_12_common_support_concentration.json | sha256sum -c -
           cd ..
           mkdir -p artifacts
           python scripts/analyze_stage583cz3ah7_13_interclass_dominant_recurrence.py inputs/borromean_stage583cz3ah7_12_common_support_concentration.json --output artifacts/borromean_stage583cz3ah7_13_interclass_dominant_recurrence.json

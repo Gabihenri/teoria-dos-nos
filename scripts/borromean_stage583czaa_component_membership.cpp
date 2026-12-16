@@ -59,6 +59,7 @@ int main(int argc,char**argv){
  vector<vector<uint32_t>>comp_cols(N);for(uint32_t c=0;c<C;++c)if(!cn[c].empty())comp_cols[d.f(R+c)].push_back(c);
  vector<uint16_t>cnt(R,0);vector<uint32_t>touched;touched.reserve(200000);vector<int32_t>pair_index(R,-1),local(C,-1);
  u64 sum_paths=0,sum_pairs=0,sum_joins=0,sum_decomp=0,comp_n=0,oracle_n=0;
+ map<vector<pair<uint32_t,uint32_t>>,map<pair<u64,u64>,u64>> structural_class_pairs;
  u64 class14=0,class23=0,base_sum=0,row_sum=0,col_sum=0,both_sum=0,max_paths=0,max_pairs=0,max_joins=0;
  vector<Top>top_join;vector<HolTop>top_hol;auto t0=chrono::steady_clock::now();
  for(uint32_t root=0;root<N;++root){const auto&cols=comp_cols[root];if(cols.empty())continue;u64 cp=0,cq=0;
@@ -118,7 +119,7 @@ int main(int argc,char**argv){
  if(total_c8!=157435838818ULL || total14!=98306121241ULL || total23!=59129717577ULL || gnum>gden || g14>d14 || g23>d23)return 18;
  map<pair<u64,u64>,u64> joint; map<pair<u64,u64>,vector<uint32_t>> joint_roots; map<int64_t,u64> difference_hist;
  u64 dominant14=0,dominant23=0,tied=0; __uint128_t sumxy=0;
- map<vector<pair<uint32_t,uint32_t>>,map<pair<u64,u64>,u64>> structural_class_pairs;
+
  for(const auto&t:top_hol){joint[{t.c14,t.c23}]++;joint_roots[{t.c14,t.c23}].push_back(t.root);difference_hist[(int64_t)t.c14-(int64_t)t.c23]++;sumxy+=(__uint128_t)t.c14*t.c23;if(t.c14>t.c23)++dominant14;else if(t.c23>t.c14)++dominant23;else ++tied;}
  long double cov=(long double)sumxy/ncomp-((long double)total14/ncomp)*((long double)total23/ncomp);
  long double var14=(long double)sq14/ncomp-((long double)total14/ncomp)*((long double)total14/ncomp);

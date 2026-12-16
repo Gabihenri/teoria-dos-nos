@@ -43,7 +43,8 @@ inline PairStates admissible_pair_states(const std::vector<PathRecord>& a,
                                           std::uint32_t forbidden_a_col,
                                           std::uint32_t forbidden_b_row,
                                           std::uint32_t forbidden_b_col) {
-    PairStates out{};
+    PairStates total{};
+    PairStates shared_row{}, shared_col{}, shared_both{};
     Hist ha{},hb{};
     for(const auto& x:a) if(x.row!=forbidden_a_row&&x.col!=forbidden_a_col)
         checked_add(ha[state(x)],1);
@@ -51,22 +52,21 @@ inline PairStates admissible_pair_states(const std::vector<PathRecord>& a,
         checked_add(hb[state(y)],1);
     for(int i=0;i<STATES;++i) if(ha[i])
         for(int j=0;j<STATES;++j) if(hb[j])
-            out[i][j]=static_cast<u64>(static_cast<u128>(ha[i])*hb[j]);
+            total[i][j]=static_cast<u64>(static_cast<u128>(ha[i])*hb[j]);
 
-    auto subtract_shared=[&](bool by_row) {
+    auto accumulate_shared=[&](bool by_row, PairStates& dst) {
         auto ga=group_by(a,by_row,forbidden_a_row,forbidden_a_col);
         auto gb=group_by(b,by_row,forbidden_b_row,forbidden_b_col);
         for(const auto& [key,x]:ga) {
             auto it=gb.find(key); if(it==gb.end()) continue;
             for(int i=0;i<STATES;++i) if(x[i])
                 for(int j=0;j<STATES;++j) if(it->second[j])
-                    checked_sub(out[i][j],static_cast<u64>(static_cast<u128>(x[i])*it->second[j]));
+                    checked_add(dst[i][j],static_cast<u64>(static_cast<u128>(x[i])*it->second[j]));
         }
     };
-    subtract_shared(true);
-    subtract_shared(false);
+    accumulate_shared(true,shared_row);
+    accumulate_shared(false,shared_col);
 
-    // Add back the intersection: both paths share the same (row,column) pair.
     std::map<std::pair<std::uint32_t,std::uint32_t>,Hist> ga,gb;
     for(const auto& x:a) if(x.row!=forbidden_a_row&&x.col!=forbidden_a_col)
         checked_add(ga[{x.row,x.col}][state(x)],1);
@@ -76,9 +76,21 @@ inline PairStates admissible_pair_states(const std::vector<PathRecord>& a,
         auto it=gb.find(key); if(it==gb.end()) continue;
         for(int i=0;i<STATES;++i) if(x[i])
             for(int j=0;j<STATES;++j) if(it->second[j])
-                checked_add(out[i][j],static_cast<u64>(static_cast<u128>(x[i])*it->second[j]));
+                checked_add(shared_both[i][j],static_cast<u64>(static_cast<u128>(x[i])*it->second[j]));
     }
-    return out;
+
+    // Compute the union cardinality first, avoiding a negative intermediate
+    // when row and column exclusions overlap in the same state-pair cell.
+    for(int i=0;i<STATES;++i) for(int j=0;j<STATES;++j) {
+        if(shared_both[i][j]>shared_row[i][j] ||
+           shared_both[i][j]>shared_col[i][j])
+            throw std::logic_error("AH.3 intersection exceeds a marginal overlap");
+        const u128 excluded=static_cast<u128>(shared_row[i][j])+shared_col[i][j]-shared_both[i][j];
+        if(excluded>total[i][j])
+            throw std::underflow_error("AH.3 union exclusion exceeds total");
+        total[i][j]-=static_cast<u64>(excluded);
+    }
+    return total;
 }
 inline Table classify(const PairStates& pairs,
                       std::uint8_t edge12_sig,std::uint8_t edge12_bit,

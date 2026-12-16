@@ -1,4 +1,4 @@
-- [Etapa 583-CQ — coortes de perfis exatos dos componentes](diario_de_pesquisa/etapa-583cq-coortes-perfis-componentes-f5-2026-12-16.md) — agrupamento por linhas, colunas, arestas e postos exatos; CI pendente.
+- [Etapa 583-CQ — coortes de perfis exatos dos componentes](diario_de_pesquisa/etapa-583cq-coortes-perfis-componentes-f5-2026-12-16.md) — 26 perfis exatos em 40.709 componentes, 22 repetidos; CI 49715534401 aprovada, déficit total 56.514.
 - [Etapa 583-CP — déficit de posto algébrico por componente sobre F5](diario_de_pesquisa/etapa-583cp-deficit-algebrico-por-componente-f5-2026-12-16.md) — CI 49715217505 aprovada; déficit 56.514 distribuído exatamente por 40.709 blocos.
 - [Etapa 583-CO — alocação do posto estrutural por componente](diario_de_pesquisa/etapa-583co-posto-estrutural-por-componente-f5-2026-12-16.md) — CI 49714931497 aprovada; 35.508 dimensões de nulidade estrutural em blocos não triviais.
 - [Etapa 583-CN — componentes conexas do grafo bipartido](diario_de_pesquisa/etapa-583cn-componentes-grafo-bipartido-f5-2026-12-16.md) — CI 49714713271 aprovada; 40.709 blocos não triviais e 602.382 linhas vazias.

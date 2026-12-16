@@ -1,5 +1,8 @@
 #!/usr/bin/env python3
-"""Descriptive size/heterogeneity analysis for the validated AH.7.1 census."""
+"""Descriptive size/heterogeneity analysis for the validated AH.7.1 census.
+
+No IID or inferential interpretation is attached to component-level correlations.
+"""
 from __future__ import annotations
 import argparse
 import json

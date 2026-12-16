@@ -1,0 +1,38 @@
+{
+  "stage": "583-CZ.3-R-F5-C8-four-decomposition-verification",
+  "status": "homologated",
+  "date": "2026-12-16",
+  "repository": "Gabihenri/teoria-dos-nos",
+  "branch": "main",
+  "ci": {
+    "run_id": 49742353820,
+    "job_id": 153233778610,
+    "conclusion": "success",
+    "head_sha": "a9d3fa613bc0ef68589b9efedf45137974d09104",
+    "artifact_id": 16972134152,
+    "artifact_sha256": "6683d6a151d6f552bedbbdc433291b063cd85a49ffeb32b68e41f3bf397b4429"
+  },
+  "method": {
+    "path_signature": "For a three-edge path with ordered edge coefficients (w1,w2,w3), s=w1*w3/w2 in F5*.",
+    "decomposition": "A C8 split by two opposite cross-edges into two 3-edge paths. If the omitted cross-edges are at cyclic positions k and k+4, then for odd k h=s1*s2/(x1*x2), and for even k h=(x1*x2)/(s1*s2), where x1,x2 are cross-edge coefficients.",
+    "conclusion": "All four path-pair decompositions reproduce exactly the same oriented holonomy h, not merely the same inverse class.",
+    "gauge": "The unoriented class {h,h^-1} is invariant under independent nonzero diagonal row/column rescaling."
+  },
+  "validation": {
+    "exhaustive_K4_4_supports": 65536,
+    "exhaustive_K4_4_cycles": 18432,
+    "exhaustive_K4_4_decompositions_checked": 73728,
+    "exhaustive_class_counts": {
+      "{1,4}": 10240,
+      "{2,3}": 8192
+    },
+    "random_weighted_rectangular_matrices": 100,
+    "random_weighted_rectangular_cycles": 17095,
+    "random_weighted_rectangular_decompositions_checked": 68380,
+    "random_class_counts": {
+      "{1,4}": 8474,
+      "{2,3}": 8621
+    }
+  },
+  "scope": "This certifies the local decomposition formula and gauge invariance on exhaustive K4,4 supports and 100 random weighted rectangular matrices. It does not compute the holonomy distribution on the full 1,629,156 by 791,676 sparse source matrix, nor does it establish a topological link invariant."
+}

@@ -38,3 +38,16 @@ A integração deverá:
 - conferir a soma bruta 629.743.355.272 e a soma normalizada 157.435.838.818.
 
 A AH só poderá ser homologada após integração global, CI aprovada, artefato auditado e reconciliação completa. Até lá, nenhuma associação palavra–holonomia é afirmada.
+
+
+## 4. Correção de auditoria da indexação diedral
+
+A primeira versão do núcleo continha um erro de dimensão: usava o representante binário canônico (um inteiro entre 0 e 255) diretamente como índice de uma tabela com 16 linhas. A CI inicial passou nos exemplos, mas esses exemplos não cobriam todas as palavras e não detectaram o problema.
+
+A revisão exaustiva estabeleceu a distinção necessária:
+- existem **30** classes de palavras binárias de comprimento oito sob rotações e reversão (bracelets binários);
+- a AG observou apenas **16 classes ocupadas** no conjunto de dados, não 16 classes possíveis.
+
+O núcleo foi corrigido para mapear cada representante diedral a um índice denso entre 0 e 29 e a tabela passou a ter dimensão 30×2. O teste agora percorre as 256 palavras e exige que todas as 30 classes sejam alcançadas. A CI foi novamente disparada para o HEAD corrigido; seu resultado ainda precisa ser verificado.
+
+A execução inicial bem-sucedida da CI certifica apenas os testes locais da versão anterior e **não** certifica a correção exaustiva posterior. A AH.2 permanece em validação, e a integração AH.3 no enumerador global continua pendente.

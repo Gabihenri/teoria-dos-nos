@@ -101,7 +101,7 @@ int main(int argc,char**argv){
     shared_cols(cs,po[pi],po[pi+1],r2,c2,cs,po[qi],po[qi+1],r1,c1,bins);
     shared_exact(rs,po[pi],po[pi+1],r2,c2,rs,po[qi],po[qi+1],r1,c1,bins);
     u64 wbins[8][8]={};for(int x=0;x<8;++x)if(pa[x])for(int y=0;y<8;++y)if(pb[y])wbins[x][y]=pa[x]*pb[y];shared_rows_phist(rs,po[pi],po[pi+1],r2,c2,rs,po[qi],po[qi+1],r1,c1,wbins);shared_cols_phist(cs,po[pi],po[pi+1],r2,c2,cs,po[qi],po[qi+1],r1,c1,wbins);shared_exact_phist(rs,po[pi],po[pi+1],r2,c2,rs,po[qi],po[qi+1],r1,c1,wbins);
-    // AH.5: exercise the joint kernel on the first 1,000 real AG joins.
+    // AH.6 component-resolved extension: accumulate the joint kernel for every real AG join.
     // Reconcile both marginals against the already-homologated AG calculation.
     {
       const auto joint_states=ah3::packed_pair_state_census_sorted(rs,cs,po[pi],po[pi+1],r2,c2,po[qi],po[qi+1],r1,c1);

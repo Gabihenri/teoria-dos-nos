@@ -1,0 +1,184 @@
+{
+  "stage": "583-CR-coefficient-labelled-bipartite-1wl",
+  "status": "passed",
+  "date": "2026-12-16",
+  "workflow_run_id": 49716064269,
+  "workflow_head_sha": "f3a6473dd8d6bf1c58112818a06e80feb7cf3ca6",
+  "artifact_id": 16961108300,
+  "artifact_name": "borromean-stage583cr-coefficient-labelled-wl",
+  "artifact_sha256": "f84f7943f19b65b04fed01d98e3dbf0236728a6cce579ce9db73e0359304b41e",
+  "field": "F5",
+  "rounds": 3,
+  "source_input_sha256": "819e2bd7e174b803576aa201c905b01dbcd073ad8f4f02fcdd7354744ebfb533",
+  "equations_compressed_sha256": "ee23e3e54046911524a7f18a9c228cbf11f96c408e3dd92d1d7cf178245f4215",
+  "scalar_rows": 1629156,
+  "global_columns": 791676,
+  "coefficient_nonzeros": 2984225,
+  "total_components": 647441,
+  "nontrivial_components": 40709,
+  "distinct_component_fingerprints": 26,
+  "repeated_fingerprint_classes": 22,
+  "components_in_repeated_fingerprint_classes": 40705,
+  "singleton_fingerprint_components": 4,
+  "refinement_rounds": [
+    {
+      "round": 1,
+      "color_classes": 19959,
+      "changed_vertices": 1813035
+    },
+    {
+      "round": 2,
+      "color_classes": 87693,
+      "changed_vertices": 1798650
+    },
+    {
+      "round": 3,
+      "color_classes": 166853,
+      "changed_vertices": 1807620
+    }
+  ],
+  "repeated_fingerprint_classes_summary": [
+    {
+      "count": 5415,
+      "rows": 1,
+      "columns": 2,
+      "classes": 3
+    },
+    {
+      "count": 5415,
+      "rows": 2,
+      "columns": 3,
+      "classes": 5
+    },
+    {
+      "count": 5235,
+      "rows": 3,
+      "columns": 4,
+      "classes": 7
+    },
+    {
+      "count": 3735,
+      "rows": 4,
+      "columns": 5,
+      "classes": 9
+    },
+    {
+      "count": 3010,
+      "rows": 7,
+      "columns": 6,
+      "classes": 13
+    },
+    {
+      "count": 2870,
+      "rows": 10,
+      "columns": 8,
+      "classes": 18
+    },
+    {
+      "count": 2870,
+      "rows": 17,
+      "columns": 12,
+      "classes": 28
+    },
+    {
+      "count": 2485,
+      "rows": 13,
+      "columns": 10,
+      "classes": 23
+    },
+    {
+      "count": 2485,
+      "rows": 22,
+      "columns": 15,
+      "classes": 36
+    },
+    {
+      "count": 2485,
+      "rows": 31,
+      "columns": 20,
+      "classes": 37
+    },
+    {
+      "count": 1505,
+      "rows": 4,
+      "columns": 4,
+      "classes": 5
+    },
+    {
+      "count": 1505,
+      "rows": 12,
+      "columns": 9,
+      "classes": 12
+    },
+    {
+      "count": 1365,
+      "rows": 24,
+      "columns": 16,
+      "classes": 22
+    },
+    {
+      "count": 45,
+      "rows": 194,
+      "columns": 281,
+      "classes": 269
+    },
+    {
+      "count": 35,
+      "rows": 669,
+      "columns": 562,
+      "classes": 672
+    },
+    {
+      "count": 35,
+      "rows": 1144,
+      "columns": 843,
+      "classes": 1075
+    },
+    {
+      "count": 35,
+      "rows": 1201,
+      "columns": 930,
+      "classes": 1779
+    },
+    {
+      "count": 35,
+      "rows": 1619,
+      "columns": 1124,
+      "classes": 1475
+    },
+    {
+      "count": 35,
+      "rows": 1618,
+      "columns": 1230,
+      "classes": 1293
+    },
+    {
+      "count": 35,
+      "rows": 1886,
+      "columns": 1325,
+      "classes": 2687
+    },
+    {
+      "count": 35,
+      "rows": 2382,
+      "columns": 1791,
+      "classes": 3050
+    },
+    {
+      "count": 35,
+      "rows": 2571,
+      "columns": 1720,
+      "classes": 3514
+    }
+  ],
+  "comparison_with_stage_583cq": {
+    "stage_583cq_workflow_run_id": 49715534401,
+    "stage_583cq_artifact_id": 16961426427,
+    "repeated_profile_classes": 22,
+    "component_coverage": 40709,
+    "matching_multiset_by_rows_columns_and_component_count": true,
+    "interpretation": "As 22 classes repetidas do 1-WL coincidem, como multiconjunto de (número de linhas, número de colunas, multiplicidade), com as 22 coortes repetidas de perfis exatos da 583-CQ. O refinamento não subdividiu nenhuma dessas coortes segundo essa comparação agregada; quatro componentes não triviais têm fingerprints únicos. A comparação é de multiconjuntos agregados, não uma prova de isomorfismo nem uma identificação canônica dos membros de cada classe."
+  },
+  "interpretation": "Fingerprints diferentes implicam não isomorfismo como grafos bipartidos com rótulos de aresta preservados. Fingerprints iguais indicam apenas indistinguibilidade por três rodadas deste 1-WL; não provam isomorfismo nem equivalência de matrizes.",
+  "scope_limit": "Refinamento do grafo de incidência bipartido com rótulos F5 da matriz esparsa exportada. Não fornece certificado canônico de isomorfismo, base canônica do núcleo, equivalência da representação original ou conjugação não linear."
+}

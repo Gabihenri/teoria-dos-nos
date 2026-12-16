@@ -19,7 +19,9 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Install arbitrary-precision dependency used by provenance module\n        run: python -m pip install mpmath\n      - name: Run synthetic controls
+      - name: Install arbitrary-precision dependency used by provenance module
+        run: python -m pip install mpmath
+      - name: Run synthetic controls
         run: python -m unittest discover -s scripts/tests -p "test_stage583cz3ah7_38_structural_profiles_vs_local_landscape.py" -v
       - name: Download AH.7.1 component census
         uses: actions/download-artifact@v4

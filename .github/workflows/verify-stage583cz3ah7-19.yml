@@ -1,0 +1,88 @@
+name: Verify Stage 583-CZ.3-AH.7.19 class mass-divergence decomposition
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/analyze_stage583cz3ah7_19_class_mass_divergence.py"
+      - "scripts/tests/test_stage583cz3ah7_19_class_mass_divergence.py"
+      - ".github/workflows/verify-stage583cz3ah7-19.yml"
+  workflow_dispatch:
+permissions:
+  actions: read
+  contents: read
+jobs:
+  analyze-ah7-19:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run synthetic controls
+        run: python -m unittest discover -s scripts/tests -p "test_stage583cz3ah7_19_class_mass_divergence.py" -v
+      - name: Download AH.7.1 census
+        uses: actions/download-artifact@v4
+        with:
+          name: borromean-stage583cz3ah7-1-component-joint-census
+          run-id: 49803451685
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          repository: Gabihenri/teoria-dos-nos
+          path: inputs-ah71
+      - name: Download 583-AB structural census
+        uses: actions/download-artifact@v4
+        with:
+          name: borromean-stage583czab-component-invariants
+          run-id: 49766437176
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          repository: Gabihenri/teoria-dos-nos
+          path: inputs-ab
+      - name: Download AH.7.16 exact class bijection
+        uses: actions/download-artifact@v4
+        with:
+          name: borromean-stage583cz3ah7-16-profile-isomorphism-bijection
+          run-id: 49910985832
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          repository: Gabihenri/teoria-dos-nos
+          path: inputs-ah716
+      - name: Download AH.7.17 matrix invariance
+        uses: actions/download-artifact@v4
+        with:
+          name: borromean-stage583cz3ah7-17-c8-matrix-class-invariance
+          run-id: 49911648969
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          repository: Gabihenri/teoria-dos-nos
+          path: inputs-ah717
+      - name: Download AH.7.18 class KL decomposition
+        uses: actions/download-artifact@v4
+        with:
+          name: borromean-stage583cz3ah7-18-exact-class-kl-contributions
+          run-id: 49912713256
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          repository: Gabihenri/teoria-dos-nos
+          path: inputs-ah718
+      - name: Download AH.7.8 reconciliation reference
+        uses: actions/download-artifact@v4
+        with:
+          name: borromean-stage583cz3ah7-8-kl-d8-contributions
+          run-id: 49905354852
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          repository: Gabihenri/teoria-dos-nos
+          path: inputs-ah78
+      - name: Decompose class mass and divergence
+        run: |
+          mkdir -p artifacts
+          python scripts/analyze_stage583cz3ah7_19_class_mass_divergence.py \
+            --ah71 inputs-ah71/borromean_stage583cz3ah7_1_component_joint_census.json \
+            --ab inputs-ab/borromean_stage583czab_component_invariants.json \
+            --ah716 inputs-ah716/borromean_stage583cz3ah7_16_profile_isomorphism_bijection.json \
+            --ah717 inputs-ah717/borromean_stage583cz3ah7_17_c8_matrix_class_invariance.json \
+            --ah718 inputs-ah718/borromean_stage583cz3ah7_18_exact_class_kl_contributions.json \
+            --ah78 inputs-ah78/borromean_stage583cz3ah7_8_kl_d8_contributions.json \
+            --output artifacts/borromean_stage583cz3ah7_19_class_mass_divergence.json
+          sha256sum artifacts/borromean_stage583cz3ah7_19_class_mass_divergence.json > artifacts/borromean_stage583cz3ah7_19_class_mass_divergence.sha256
+      - name: Upload class mass-divergence decomposition
+        uses: actions/upload-artifact@v4
+        with:
+          name: borromean-stage583cz3ah7-19-class-mass-divergence
+          path: artifacts/borromean_stage583cz3ah7_19_class_mass_divergence.*
+          if-no-files-found: error

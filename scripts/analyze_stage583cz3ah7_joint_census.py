@@ -171,6 +171,19 @@ def main() -> None:
     data = json.loads(args.input.read_text())
     matrix = validate_artifact(data)
     report = analyze_matrix(matrix)
+    if "joint_by_component_cycles" in data:
+        component_matrices = [
+            parse_int_matrix(item["matrix"])
+            for item in data["joint_by_component_cycles"]
+        ]
+        report["component_analysis"] = analyze_component_matrices(
+            component_matrices, matrix
+        )
+    else:
+        report["component_analysis"] = {
+            "status": "not_available",
+            "reason": "AH.6 artifact does not yet include component-level 30x2 matrices.",
+        }
     report["validation"] = "passed"
     report["interpretation_scope"] = (
         "Finite census of the supplied labelled matrix; L/R provenance words "

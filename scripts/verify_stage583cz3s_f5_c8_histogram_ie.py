@@ -20,9 +20,11 @@ def path_catalog(mat,c,r):
     """All 3-edge paths c -> row -> column -> r, keyed by internal (row,column)."""
     out={}
     for ri in range(len(mat)):
+        if ri==r: continue
         a=mat[ri][c]
         if not a: continue
         for ci in range(len(mat[0])):
+            if ci==c: continue
             b=mat[ri][ci]; d=mat[r][ci]
             if b and d:
                 out[(ri,ci)]=(a*d*pow(b,3,P))%P

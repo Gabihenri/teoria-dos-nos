@@ -14,8 +14,8 @@ def fifth_order_from_subset_map(subset_values,quintuple):
  for k in range(6):
   for sub in itertools.combinations(q,k):
    value=subset_values.get(tuple(sorted(sub)))
-   if value is None or not math.isfinite(value):raise ValueError("all 16 subset states must be finite")
-   total+=((-1)**(4-k))*value
+   if value is None or not math.isfinite(value):raise ValueError("all 32 subset states must be finite")
+   total+=((-1)**(5-k))*value
  return total
 
 def analyze(ah71,ab,ah716,ah717,ah720):
@@ -60,7 +60,7 @@ def analyze(ah71,ab,ah716,ah717,ah720):
     "near_scenarios":sum(x<=a.THRESHOLD for x in vals),
     "outside_scenarios":sum(x>a.THRESHOLD for x in vals),
     "min_distance_bits":min(vals) if vals else None,"max_distance_bits":max(vals) if vals else None,
-    "all_scenarios_near":len(vals)==math.comb(21,3) and all(x<=a.THRESHOLD for x in vals)}
+    "all_scenarios_near":len(vals)==math.comb(21,4) and all(x<=a.THRESHOLD for x in vals)}
   quints=[];all_abs=[];entered=exited=entered_weighted=exited_weighted=0;near_pair_exposure=near_component_exposure=0
   for quint in itertools.combinations(ids,5):
    full=cache[quint];max_abs=0.;witness=None;sum_abs=0.;count=0;ent=out=entw=outw=0;near=nearw=0

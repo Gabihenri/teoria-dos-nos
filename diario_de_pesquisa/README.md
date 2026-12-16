@@ -1,3 +1,4 @@
+- [AH.6 — cache limitado e perfil em joins reais](etapa-583cz3ah6-integracao-cache-limitado-perfil-real-2026-12-16.md) — LRU de 64 MiB por componente, adaptador sobre slices reais, testes de reutilização/bypass e modo de amostragem diferencial real.
 - [AH.6 — fast path esparso: equivalência e benchmark sintético](etapa-583cz3ah6-fastpath-esparso-equivalencia-benchmark-2026-12-16.md) — cache esparsa por path-pair, 501 testes diferenciais aprovados e benchmark pareado sintético; sem homologação de desempenho real.
 - [Revisão do kernel AH.6 e protocolo de perfil](etapa-583cz3ah6-revisao-kernel-e-protocolo-perfil-2026-12-16.md) — inspeção do caminho repetido, histograma conjunto esparso, métrica de tempo não instrumentada e testes diferenciais.
 - [Projeto do kernel conjunto AH.6 com cache](etapa-583cz3ah6-projeto-kernel-conjunto-cache-2026-12-16.md) — reformulação por histogramas conjuntos reutilizáveis, plano de perfil e critérios de equivalência exata.

@@ -47,3 +47,5 @@ jobs:
 # depth-7 simple-cycle path audit
 
 # compile-fix retry
+
+# literal-newline correction

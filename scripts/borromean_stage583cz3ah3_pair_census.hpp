@@ -307,6 +307,16 @@ inline PairStates packed_pair_state_census_direct_sorted(
     return out;
 }
 
+inline bool packed_pair_state_uses_direct(std::size_t na,std::size_t nb) {
+    constexpr std::size_t DIRECT_PRODUCT_LIMIT=1024;
+    constexpr std::size_t DIRECT_BALANCED_PRODUCT_LIMIT=2048;
+    constexpr std::size_t DIRECT_MIN_SLICE=24;
+    const auto min_slice=na<nb?na:nb;
+    const bool direct_small=(na==0 || nb==0 || na<=DIRECT_PRODUCT_LIMIT/nb);
+    const bool direct_balanced=(nb!=0 && min_slice>=DIRECT_MIN_SLICE &&
+                                na<=DIRECT_BALANCED_PRODUCT_LIMIT/nb);
+    return direct_small || direct_balanced;
+}
 inline PairStates packed_pair_state_census_sorted(
         const std::vector<std::uint64_t>& row_sorted,
         const std::vector<std::uint64_t>& col_sorted,
@@ -314,19 +324,12 @@ inline PairStates packed_pair_state_census_sorted(
         std::uint32_t a_forbidden_row,std::uint32_t a_forbidden_col,
         std::size_t b_begin,std::size_t b_end,
         std::uint32_t b_forbidden_row,std::uint32_t b_forbidden_col) {
-    constexpr std::size_t DIRECT_PRODUCT_LIMIT=1024;
-    constexpr std::size_t DIRECT_BALANCED_PRODUCT_LIMIT=2048;
-    constexpr std::size_t DIRECT_MIN_SLICE=24;
     if(a_begin>a_end || b_begin>b_end || a_end>row_sorted.size() ||
        b_end>row_sorted.size() || a_end>col_sorted.size() ||
        b_end>col_sorted.size())
         throw std::out_of_range("invalid sorted AG slices");
     const auto na=a_end-a_begin,nb=b_end-b_begin;
-    const auto min_slice=na<nb?na:nb;
-    const bool direct_small=(na==0 || nb==0 || na<=DIRECT_PRODUCT_LIMIT/nb);
-    const bool direct_balanced=(nb!=0 && min_slice>=DIRECT_MIN_SLICE &&
-                                na<=DIRECT_BALANCED_PRODUCT_LIMIT/nb);
-    if(direct_small || direct_balanced)
+    if(packed_pair_state_uses_direct(na,nb))
         return packed_pair_state_census_direct_sorted(row_sorted,
             a_begin,a_end,a_forbidden_row,a_forbidden_col,
             b_begin,b_end,b_forbidden_row,b_forbidden_col);

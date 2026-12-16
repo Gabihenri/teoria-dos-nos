@@ -159,3 +159,16 @@ C8_{1,4}-C8_{2,3}
 ]
 
 A fórmula é uma identidade exata para a convenção algorítmica auditada. Ela reduz a dominância observada a um saldo de caráter quadrático. Entretanto, não prova que esse saldo seja sempre não negativo: isso exigiria uma involução, emparelhamento ou argumento de positividade que controle as contribuições negativas. A dominância observada nas 35.294 componentes com caminhos permanece, portanto, um resultado finito do censo, não um teorema universal.
+
+
+## Obstrução a uma involução simples — simetrias diédricas
+
+Considere um ciclo orientado (C=(v_0,v_1,ldots,v_7,v_0)), com rótulos não nulos em (mathbb F_5), e holonomia (h(C)) definida pelo produto orientado dos rótulos (com inversão quando a aresta é percorrida contra sua orientação de referência).
+
+- Uma rotação cíclica apenas muda o ponto inicial da escrita do ciclo; (h(C)) permanece igual.
+- A reversão da orientação substitui (h(C)) por (h(C)^{-1}).
+- Como (chi(h)in{pm1}), vale (chi(h^{-1})=chi(h)).
+
+Portanto, as simetrias diédricas naturais do ciclo preservam o sinal do caráter quadrático. Elas não fornecem a involução sinal-reversora necessária para provar (C8_{1,4}-C8_{2,3}ge0).
+
+Esta é uma obstrução apenas à estratégia ingênua baseada em rotação/reversão do mesmo ciclo; não exclui uma involução mais rica no espaço das decomposições (que poderia trocar caminhos, pontos de conexão ou configurações distintas). A próxima busca deve estudar operações entre decomposições distintas e verificar se preservam admissibilidade, multiplicidade e correção de interseções.

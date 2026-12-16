@@ -57,16 +57,24 @@ def main():
     assert x_dims==[1579,1220,915,610,305,0]
     assert y_dims==[1579,1212,909,606,303,0]
 
+    product_dims=[]
     intersections=[]
     sums=[]
     for i in range(6):
         irow=[]
         srow=[]
         for j in range(6):
+            product_cols=[]
+            for q in range(n):
+                v=apply_power(xcols,{q:1},i)
+                v=apply_power(ycols,v,j)
+                product_cols.append(v)
+            product_dim=rank(product_cols)
             combined=x_images[i]+y_images[j]
             sum_dim=rank(combined)
             inter=x_dims[i]+y_dims[j]-sum_dim
             assert 0<=inter<=min(x_dims[i],y_dims[j])
+            assert product_dim==inter
             irow.append(inter)
             srow.append(sum_dim)
         intersections.append(irow)
@@ -95,12 +103,13 @@ def main():
       "x_power_image_dimensions":x_dims,
       "y_power_image_dimensions":y_dims,
       "intersection_dimensions_xiQ_cap_yjQ":intersections,
+      "product_image_dimensions_xi_yj_Q":intersections,
       "sum_dimensions_xiQ_plus_yjQ":sums,
       "intersection_formula":"dim(U intersect V)=dim(U)+dim(V)-dim(U+V)",
       "monotonicity_verified":monotonic,
       "boundary_cases_verified":True,
       "input_sha256":hashlib.sha256(bk.INPUT.read_bytes()).hexdigest(),
-      "interpretation":"All intersections are computed in the same 1579-dimensional quotient coordinates. The sum dimension is obtained by exact rank over F5 of the concatenated image-column families; the intersection dimension follows from the dimension formula. This is a lattice of subspaces x^iQ and y^jQ, not a direct-sum bigrading and not a criterion for normal-closure membership."
+      "interpretation":"All intersections and product images are computed in the same 1579-dimensional quotient coordinates. For every pair (i,j), exact ranks show dim(x^i y^j Q)=dim(x^iQ intersect y^jQ); since the product image is contained in both factors, equality of dimensions proves x^iQ intersect y^jQ=x^i y^jQ. The sum dimension is obtained by exact rank over F5 of the concatenated image-column families. This is an intersection lattice, not a direct-sum bigrading and not a criterion for normal-closure membership."
     }
     OUT.parent.mkdir(parents=True,exist_ok=True)
     OUT.write_text(json.dumps(result,indent=2,sort_keys=True)+"\n")

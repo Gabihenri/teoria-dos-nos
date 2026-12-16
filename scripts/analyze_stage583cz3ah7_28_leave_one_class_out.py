@@ -83,6 +83,7 @@ def analyze(ah71,ab,ah716,ah717,ah720):
     "target_R_after_recalculation":next(x["R"] for x in rows if x["word"]==TARGET and x["profile_id"]=="P25") if any(x["word"]==TARGET and x["profile_id"]=="P25" for x in rows) else None,
     "target_metrics":m["by_word"][TARGET],
     "all_metrics":m,
+    "near_boundary_class_cells":[{"profile_id":x["profile_id"],"word":x["word"],"multiplicity":x["multiplicity"],"R":x["R"],"distance_bits":x["distance_bits"]} for x in rows if x["R"] is not None and x["R"]>0 and x["distance_bits"]<=THRESHOLD],
     "delta_target_weighted_share":m["target_weighted_share"]-base["target_weighted_share"],
     "delta_target_class_share":m["target_class_share"]-base["target_class_share"],
     "target_weighted_rank":m["target_weighted_rank"],

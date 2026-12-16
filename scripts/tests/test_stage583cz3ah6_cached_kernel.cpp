@@ -14,9 +14,12 @@ static bool colcmp(uint64_t a,uint64_t b){auto x=ah3::from_ag_packed(a),y=ah3::f
 static void check(vector<uint64_t> a,vector<uint64_t> b,uint32_t afr,uint32_t afc,uint32_t bfr,uint32_t bfc){
  sort(a.begin(),a.end(),rowcmp);sort(b.begin(),b.end(),rowcmp);
  vector<uint64_t> ac=a,bc=b;sort(ac.begin(),ac.end(),colcmp);sort(bc.begin(),bc.end(),colcmp);
- const auto ref=ah3::packed_pair_state_census_sorted(a,ac,0,a.size(),afr,afc,0,b.size(),bfr,bfc);
- const auto ca=ah6cache::CachedPath::build(a,ac,0,a.size());
- const auto cb=ah6cache::CachedPath::build(b,bc,0,b.size());
+ vector<uint64_t> rows=a,cols=ac;
+ const size_t ab=0,ae=a.size(),bb=rows.size(),be=bb+b.size();
+ rows.insert(rows.end(),b.begin(),b.end()); cols.insert(cols.end(),bc.begin(),bc.end());
+ const auto ref=ah3::packed_pair_state_census_sorted(rows,cols,ab,ae,afr,afc,bb,be,bfr,bfc);
+ const auto ca=ah6cache::CachedPath::build(rows,cols,ab,ae);
+ const auto cb=ah6cache::CachedPath::build(rows,cols,bb,be);
  const auto got=ah6cache::census(ca,cb,afr,afc,bfr,bfc);
  if(ref!=got){
    for(int x=0;x<32;++x)for(int y=0;y<32;++y)if(ref[x][y]!=got[x][y]){
@@ -26,7 +29,7 @@ static void check(vector<uint64_t> a,vector<uint64_t> b,uint32_t afr,uint32_t af
    }
  }
  const auto e12=uint8_t(1),e21=uint8_t(2),bit12=uint8_t(1),bit21=uint8_t(0);
- if(ah3::classify(ref,e12,bit12,e21,bit21)!=ah3::classify(got,e12,bit12,e21,bit21)){cerr<<"30x2 mismatch\n";abort();}
+ if(ah3::classify(ref,e12,bit12,e21,bit21)!=ah3::classify(got,e12,bit12,e21,bit21)){cerr<<"30x2 mismatch\\n";abort();}
 }
 int main(){
  check({pack(1,1,1,0),pack(1,1,2,1),pack(1,2,3,2),pack(2,1,4,3),pack(2,2,1,4),pack(3,3,2,5)},

@@ -9,7 +9,8 @@ on:
       - 'scripts/borromean_stage583bn_sylow5_restriction.py'
       - 'scripts/borromean_stage583bs_complement_lifting_f5.py'
       - 'scripts/borromean_stage583bt_block_action_f5.py'
-      - '.github/workflows/verify-stage583cc.yml'\n      - 'certificados/stage583bg_inputs.txt.gz.b64'
+      - '.github/workflows/verify-stage583cc.yml'
+      - 'certificados/stage583bg_inputs.txt.gz.b64'
   workflow_dispatch:
 
 permissions:

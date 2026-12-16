@@ -175,3 +175,22 @@ O profiler agora seleciona até oito índices de fatias `pi` igualmente espaçad
 - O teste diferencial e a compilação do profiler passaram no run `49797672402` (501 casos, fronteira de despacho 256/272, classificação 30×2).
 - Benchmark sintético desse run: 512 pares de slices, 200 repetições; kernel geral 198,000 ms, direto 9,12335 ms, aceleração 21,70×. É evidência sintética, não medição do censo.
 - Perfis reais foram disparados nos runs `49797672282` e `49797695911` em commits consecutivos do mesmo ajuste (a alteração do rótulo do workflow também disparou o perfil). Ambos ainda estavam reconstruindo proveniência na última consulta; aguardam-se os artefatos. As execuções são redundantes e não devem ser interpretadas como réplicas estatísticas independentes.
+
+### Resultado do perfil interno estratificado — 8 fatias por componente
+
+Os dois workflows acionados pelos commits consecutivos concluíram com sucesso. O perfil do run `49797672282` (commit `9a365de5eff81d76fd4142fb9127b4a3b03192b1`, artifact `16999240469`, ZIP SHA256 `c18ce774bacfdae4c2ab8718731cce03fe684c40e4c83c4c709db20c5008d657`) produziu:
+- 55 componentes; 198 joins;
+- colunas por componente: mínimo 3, máximo 49.281, média 904,036;
+- slices A: mínimo 1, máximo 4, média 1,03535;
+- slices B: mínimo 1, máximo 4, média 1,04545;
+- kernel direto: 18.542 ns; cache incluindo construção: 534.161 ns;
+- 27 hits, 369 construções, zero expulsões; pico de cache 3.816 bytes;
+- razão direto/cache 0,0347124 (cache aproximadamente 28,8× mais lento).
+
+A segunda execução, run `49797695911` (commit `efdafd7c3541ae5c38ebe5051ad7e1b28f89d169`, artifact `16999005859`, ZIP SHA256 `a6a681d29f0f0d098f3c5051d76bcbc9a281a4a11653fe7f5bc10362a8fe0978`), repetiu exatamente 55 componentes e 198 joins; slices A média 1,03535 e B média 1,04545; direto 20.598 ns, cache 570.094 ns, 27 hits, 369 construções, pico 3.816 bytes, razão 0,0361309. As execuções compartilham praticamente o mesmo desenho e não são réplicas estatísticas independentes; a diferença de tempo é ruído de execução.
+
+Conclusão do perfil: mesmo selecionando fatias internas igualmente espaçadas, os pares reais continuam muito pequenos. O kernel direto é claramente preferível nesse recorte; não há suporte para adotar cache. O total de 198 joins é pequeno demais para declarar o limiar 256 definitivamente calibrado.
+
+### Ampliação da amostra
+
+O workflow foi ampliado de 8 para até 32 fatias de caminhos por componente, mantendo seleção igualmente espaçada e até um join admissível por fatia. O objetivo é elevar a cobertura de joins por componente e observar caudas de tamanho que a amostra curta pode não ter alcançado. O próximo artefato será avaliado antes de alterar o limiar de despacho.

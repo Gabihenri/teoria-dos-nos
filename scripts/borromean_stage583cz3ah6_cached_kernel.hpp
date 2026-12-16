@@ -7,6 +7,9 @@
 #include <cstdint>
 #include <stdexcept>
 #include <vector>
+#include <list>
+#include <memory>
+#include <unordered_map>
 
 namespace ah6cache {
 using namespace ah3;
@@ -103,6 +106,16 @@ struct CachedPath {
         return out;
     }
     std::vector<std::pair<std::uint32_t,std::uint32_t>> exact_coords;
+    std::size_t estimated_bytes() const {
+        std::size_t n=total.capacity()*sizeof(Entry);
+        auto add=[&](const std::vector<Group>& v) {
+            n+=v.capacity()*sizeof(Group);
+            for(const auto& g:v) n+=g.hist.capacity()*sizeof(Entry);
+        };
+        add(rows);add(cols);add(exact);
+        n+=exact_coords.capacity()*sizeof(std::pair<std::uint32_t,std::uint32_t>);
+        return n;
+    }
     const SparseHist* find(const std::vector<Group>& v,std::uint32_t key) const {
         auto it=std::lower_bound(v.begin(),v.end(),key,
             [](const Group& g,std::uint32_t k){return g.key<k;});
@@ -177,5 +190,79 @@ inline PairStates census(const CachedPath& a,const CachedPath& b,
         out[x][y]-=static_cast<u64>(excluded);
     }
     return out;
+}
+
+class ComponentCache {
+    struct Node {
+        std::shared_ptr<const CachedPath> value;
+        std::size_t bytes=0;
+        std::list<std::uint64_t>::iterator lru;
+    };
+    std::size_t budget_,retained_=0,peak_=0;
+    std::unordered_map<std::uint64_t,Node> items_;
+    std::list<std::uint64_t> lru_;
+    std::uint64_t hits_=0,misses_=0,builds_=0,evictions_=0;
+    void evict_to_budget(std::size_t incoming) {
+        while(retained_+incoming>budget_) {
+            bool removed=false;
+            for(auto it=lru_.rbegin();it!=lru_.rend();++it) {
+                auto found=items_.find(*it);
+                if(found!=items_.end()&&found->second.value.use_count()==1) {
+                    retained_-=found->second.bytes;
+                    auto erase_it=std::next(it).base();
+                    items_.erase(found);
+                    lru_.erase(erase_it);
+                    ++evictions_;removed=true;break;
+                }
+            }
+            if(!removed) break;
+        }
+    }
+public:
+    explicit ComponentCache(std::size_t byte_budget):budget_(byte_budget){}
+    template<class Factory>
+    std::shared_ptr<const CachedPath> get_or_build(std::uint64_t key,Factory&& factory) {
+        auto found=items_.find(key);
+        if(found!=items_.end()) {
+            ++hits_;lru_.splice(lru_.begin(),lru_,found->second.lru);
+            return found->second.value;
+        }
+        ++misses_;++builds_;
+        auto value=std::make_shared<CachedPath>(factory());
+        const auto bytes=value->estimated_bytes();
+        if(bytes>budget_) return value;
+        evict_to_budget(bytes);
+        if(retained_+bytes>budget_) return value;
+        lru_.push_front(key);
+        items_.emplace(key,Node{value,bytes,lru_.begin()});
+        retained_+=bytes;peak_=std::max(peak_,retained_);
+        return value;
+    }
+    std::size_t budget_bytes() const{return budget_;}
+    std::size_t retained_bytes() const{return retained_;}
+    std::size_t peak_bytes() const{return peak_;}
+    std::size_t size() const{return items_.size();}
+    std::uint64_t hits() const{return hits_;}
+    std::uint64_t misses() const{return misses_;}
+    std::uint64_t builds() const{return builds_;}
+    std::uint64_t evictions() const{return evictions_;}
+};
+
+inline PairStates census_slices(
+        ComponentCache& cache,
+        std::uint64_t a_id,std::size_t a_begin,std::size_t a_end,
+        std::uint32_t a_forbidden_row,std::uint32_t a_forbidden_col,
+        std::uint64_t b_id,std::size_t b_begin,std::size_t b_end,
+        std::uint32_t b_forbidden_row,std::uint32_t b_forbidden_col,
+        const std::vector<std::uint64_t>& row_sorted,
+        const std::vector<std::uint64_t>& col_sorted) {
+    const auto a=cache.get_or_build(a_id,[&]{
+        return CachedPath::build(row_sorted,col_sorted,a_begin,a_end);
+    });
+    const auto b=cache.get_or_build(b_id,[&]{
+        return CachedPath::build(row_sorted,col_sorted,b_begin,b_end);
+    });
+    return census(*a,*b,a_forbidden_row,a_forbidden_col,
+                  b_forbidden_row,b_forbidden_col);
 }
 } // namespace ah6cache

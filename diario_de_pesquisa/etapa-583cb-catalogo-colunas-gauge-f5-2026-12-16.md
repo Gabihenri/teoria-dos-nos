@@ -1,7 +1,7 @@
 # Etapa 583-CB — catálogo determinístico das colunas compartilhadas de gauge
 
 **Data:** 16/12/2026  
-**Estado:** exportador corrigido para delimitação JSONL real e auditoria independente de leitura adicionada; CI de revalidação pendente; artefato anterior não deve ser considerado validado.
+**Estado:** homologada; CI 49709988807 aprovada e artefato reconstruído com JSONL válido, hash conferido e auditoria independente concluída na Etapa 583-CD.
 
 ## 1. Objetivo
 

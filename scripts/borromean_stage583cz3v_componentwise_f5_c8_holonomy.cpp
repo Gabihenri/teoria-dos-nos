@@ -103,7 +103,7 @@ int main(int argc,char**argv){
  <<",\"direct_oracle_checks\":"<<oracle_n<<",\"valid_decompositions\":"<<sum_decomp<<",\"C8_total\":"<<(sum_decomp/4)
  <<",\"C8_class_{1,4}\":"<<class14<<",\"C8_class_{2,3}\":"<<class23
  <<",\"maximum_component_paths\":"<<max_paths<<",\"maximum_component_endpoint_pairs\":"<<max_pairs<<",\"maximum_component_candidate_joins\":"<<max_joins
- <<",\"elapsed_ms\":"<<ms<<",\"peak_rss_KiB\":"<<ru.ru_maxrss<<",\"method\":\"Signature convolution over F5* with exact row, column and pair inclusion-exclusion; opposite endpoints removed before aggregation; first 10000 joins checked against direct enumeration.\",\"scope\":\"Exact componentwise weighted C8 holonomy census of the supplied labelled matrix; top ten components by C8 count; not a topological invariant claim for the Borromean link.\"}\n";
+ ;cout<<",\\"top_components_by_C8\\":[";for(size_t i=0;i<top_hol.size();++i){const auto&t=top_hol[i];if(i)cout<<",";cout<<"{\\"component_root\\":"<<t.root<<",\\"C8_total\\":"<<t.c8<<",\\"class_{1,4}\\":"<<t.c14<<",\\"class_{2,3}\\":"<<t.c23<<",\\"paths\\":"<<t.paths<<",\\"endpoint_pairs\\":"<<t.pairs<<",\\"candidate_joins\\":"<<t.joins<<"}";}cout<<"],<<",\"elapsed_ms\":"<<ms<<",\"peak_rss_KiB\":"<<ru.ru_maxrss<<",\"method\":\"Signature convolution over F5* with exact row, column and pair inclusion-exclusion; opposite endpoints removed before aggregation; first 10000 joins checked against direct enumeration.\",\"scope\":\"Exact componentwise weighted C8 holonomy census of the supplied labelled matrix; top ten components by C8 count; not a topological invariant claim for the Borromean link.\"}\n";
 }
 
 // Independent reproducibility pass: same audited source, deterministic census.

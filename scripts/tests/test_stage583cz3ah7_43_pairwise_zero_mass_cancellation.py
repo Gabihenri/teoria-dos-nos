@@ -5,7 +5,7 @@ s=importlib.util.spec_from_file_location("ah743",P);m=importlib.util.module_from
 class AH743Tests(unittest.TestCase):
  def test_pairwise_identity_when_ratio_independent_of_added_class(self):
   q=("a","b","c","d","e","f");added="f"
-  cache={E:Fraction(2,3) for k in range(6) for E in itertools.combinations(q,k)}
+  cache={E:Fraction(2,3) for k in range(7) for E in itertools.combinations(q,k)}
   z=m.pairwise_compare(q,added,cache)
   self.assertEqual(z["equal_pairs"],32);self.assertEqual(z["unequal_pairs"],0)
  def test_pairwise_nonidentity(self):

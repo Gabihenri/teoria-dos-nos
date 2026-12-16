@@ -15,7 +15,7 @@ static bool colcmp(uint64_t a,uint64_t b){auto x=ah3::from_ag_packed(a),y=ah3::f
 struct Case{size_t ab,ae,bb,be;size_t na,nb;};
 int main(){
  mt19937_64 rng(0x583c3a6d15ULL);
- const vector<pair<size_t,size_t>> shapes={{16,16},{1,257},{17,16},{12,26},{16,32},{8,64},{32,32},{64,64},{128,128},{256,256},{512,512}};
+ const vector<pair<size_t,size_t>> shapes={{16,16},{1,257},{17,16},{12,26},{16,32},{8,64},{32,32},{32,48},{32,64},{16,128},{48,64},{64,64},{128,128},{256,256},{512,512}};
  vector<uint64_t> rows,cols;vector<Case> cases;
  for(auto [na,nb]:shapes){
   vector<uint64_t>a,b,ac,bc;

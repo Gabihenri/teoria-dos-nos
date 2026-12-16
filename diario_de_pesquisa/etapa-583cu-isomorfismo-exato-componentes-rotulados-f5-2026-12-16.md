@@ -1,7 +1,7 @@
 # Etapa 583-CU — isomorfismo exato dos componentes bipartidos rotulados
 
 **Data:** 16/12/2026  
-**Estado inicial:** script e workflow publicados; CI pendente.
+**Estado:** script e workflow publicados; CI `49720789983` em execução. A auditoria dos artefatos e das testemunhas ainda está pendente.
 
 ## Motivação
 

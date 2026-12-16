@@ -29,3 +29,8 @@ Esta branch não altera `main`, não modifica a execução AH.6 já em andamento
 ## Verificação de compilação
 
 Workflow: `49789757328` — compilação C++20 da serialização por componente e testes sintéticos AH.7 concluídos com sucesso. Isso valida compilação e controles sintéticos, mas não executa o censo integral nem verifica ainda a divisibilidade local por quatro ou a reconciliação empírica das matrizes.
+## Execução integral experimental iniciada
+
+Workflow `49789936134` iniciou o censo integral component-resolved usando as mesmas entradas canônicas e hashes do baseline AH.6. Na primeira inspeção, a entrada CC foi restaurada e verificada, e a reconstrução da proveniência estava em andamento. O passo de enumeração integral ainda não começou. A execução antiga AH.6 em `main` (`49788331941`) permanecia `in_progress` sem alteração de `updated_at` desde `11:41:50Z` e sem artefato; ela não foi cancelada.
+
+O código foi inspecionado: a matriz `joint_component` é inicializada por componente e recebe as contribuições de cada join real, enquanto `joint_global` mantém o agregado. A checagem por componente exige divisibilidade por quatro em cada uma das 60 células antes de serializar ciclos. Esta inspeção é estrutural; a confirmação empírica depende da execução e das reconciliações finais.

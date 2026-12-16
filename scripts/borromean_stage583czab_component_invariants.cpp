@@ -1,4 +1,5 @@
 #include <bits/stdc++.h>
+// Independent reproduction run: same audited input and exact census assertions.
 using namespace std;
 static constexpr uint32_t R=1629156,C=791676,N=R+C,CMASK=(1u<<20)-1;
 static constexpr uint64_t E=2984225;

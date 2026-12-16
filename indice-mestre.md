@@ -1,6 +1,19 @@
-- [Etapa 583-CD — plano de auditoria e redução esparsa sobre F5](problemas_abertos/etapa-583cd-plano-auditoria-e-reducao-esparsa-f5.md) — especificação preparatória, bloqueada até a exportação e homologação do sistema da Etapa 583-CC.\n- [Etapa 583-CC — exportação esparsa do sistema acoplado de gauge](diario_de_pesquisa/etapa-583cc-exportacao-equacoes-esparsas-gauge-f5-2026-12-16.md) — entrada 583-BG restaurada com hash-gate; workflow YAML corrigido; execução automática não confirmada pelo conector, sem artefato validado.\n\n- [Etapa 583-CC — exportação esparsa do sistema acoplado de gauge](diario_de_pesquisa/etapa-583cc-exportacao-equacoes-esparsas-gauge-f5-2026-12-16.md) — entrada 583-BG recuperada e hash-gate adicionado; workflow YAML corrigido; CI válida ainda não confirmada.\n\n- [Etapa 583-CC — exportação esparsa do sistema acoplado de gauge](diario_de_pesquisa/etapa-583cc-exportacao-equacoes-esparsas-gauge-f5-2026-12-16.md) — entrada original recuperada do arquivo arquivado 583-BG; workflow agora valida SHA-256 antes da exportação; nova CI pendente.\n\n- [Etapa 583-CC — exportação esparsa do sistema acoplado de gauge](diario_de_pesquisa/etapa-583cc-exportacao-equacoes-esparsas-gauge-f5-2026-12-16.md) — exportador implementado, mas CI bloqueada porque `stage583bg_inputs.txt` não está no checkout de main; artefato não gerado e etapa não homologada.\n\n- [Etapa 583-CC — exportação esparsa do sistema acoplado de gauge](diario_de_pesquisa/etapa-583cc-exportacao-equacoes-esparsas-gauge-f5-2026-12-16.md) — exportador determinístico das 1.629.156 linhas escalares sobre F5, referenciando as 791.676 colunas compartilhadas do catálogo 583-CB; CI pendente.\n\n- [Etapa 583-CB — catálogo determinístico das colunas compartilhadas de gauge](diario_de_pesquisa/etapa-583cb-catalogo-colunas-gauge-f5-2026-12-16.md) — catálogo ordenado das 791.676 incógnitas, com IDs únicos compartilhados entre X e Y; artefato JSONL gzip e hashes via CI.\n\n- [Etapa 583-CA — auditoria de suficiência dos dados para propagação afim](diario_de_pesquisa/etapa-583ca-perfil-graduado-gauge-f5-2026-12-16.md) — confirmou os totais de 583-BZ, mas identificou ausência de linhas esparsas, RHS e mapa de colunas compartilhadas; não calcula posto nem consistência. CI pendente.\n\n- [Etapa 583-BZ — decomposição triangular por deslocamento do sistema global de gauge](diario_de_pesquisa/etapa-583bz-decomposicao-triangular-gauge-f5-2026-12-16.md) — 791.676 incógnitas; 1.629.156 equações; 711 incidências reais GN/NG; dependência estrita em grau menor; CI 49708397158 aprovada; artefato 16959155217.\n\n- [Etapa 583-BY — sistema global acoplado de gauge: auditoria de suporte sobre F5](diario_de_pesquisa/etapa-583by-sistema-global-gauge-suporte-f5-2026-12-16.md) — sistema global: 791.676 incógnitas, 1.629.156 equações; 0 termos independentes em linhas nulas; posto global ainda em aberto; CI 49707537884 aprovada.\n\n- [Etapa 583-BX — teste linearizado de gauge por blocos sobre F5](diario_de_pesquisa/etapa-583bx-teste-linearizado-gauge-blocos-f5-2026-12-16.md) — 28/29 blocos canceláveis isoladamente; exceção y:(0,0)→(4,1) para gauges de cobertura imediata; CI 49707057098 aprovada.\n\n- [Etapa 583-BW — compatibilidade dos subespaços levantáveis sob x e y sobre F5](diario_de_pesquisa/etapa-583bw-compatibilidade-subespacos-x-y-f5-2026-12-16.md) — compatibilidade em 24/25 células; no topo (0,0), dimensão simultaneamente compatível 62/70; CI 49706339316 aprovada.\n\n- [Etapa 583-BV — subespaços levantáveis independentes da base local sobre F5](diario_de_pesquisa/etapa-583bv-subespacos-levantaveis-f5-2026-12-16.md) — posto total de obstrução 53; subespaços levantáveis somam dimensão 1.526/1.579; CI 49705751068 aprovada.
+- [Etapa 583-CD — plano de auditoria e redução esparsa sobre F5](problemas_abertos/etapa-583cd-plano-auditoria-e-reducao-esparsa-f5.md) — especificação preparatória, bloqueada até a exportação e homologação do sistema da Etapa 583-CC.
+- [Etapa 583-CC — exportação esparsa do sistema acoplado de gauge](diario_de_pesquisa/etapa-583cc-exportacao-equacoes-esparsas-gauge-f5-2026-12-16.md) — entrada 583-BG restaurada com hash-gate; workflow YAML corrigido; execução automática não confirmada pelo conector, sem artefato validado.
 
+- [Etapa 583-CB — catálogo determinístico das colunas compartilhadas de gauge](diario_de_pesquisa/etapa-583cb-catalogo-colunas-gauge-f5-2026-12-16.md) — catálogo ordenado das 791.676 incógnitas, com IDs únicos compartilhados entre X e Y; artefato JSONL gzip e hashes via CI.
 
+- [Etapa 583-CA — auditoria de suficiência dos dados para propagação afim](diario_de_pesquisa/etapa-583ca-perfil-graduado-gauge-f5-2026-12-16.md) — confirmou os totais de 583-BZ, mas identificou ausência de linhas esparsas, RHS e mapa de colunas compartilhadas; não calcula posto nem consistência. CI pendente.
+
+- [Etapa 583-BZ — decomposição triangular por deslocamento do sistema global de gauge](diario_de_pesquisa/etapa-583bz-decomposicao-triangular-gauge-f5-2026-12-16.md) — 791.676 incógnitas; 1.629.156 equações; 711 incidências reais GN/NG; dependência estrita em grau menor; CI 49708397158 aprovada; artefato 16959155217.
+
+- [Etapa 583-BY — sistema global acoplado de gauge: auditoria de suporte sobre F5](diario_de_pesquisa/etapa-583by-sistema-global-gauge-suporte-f5-2026-12-16.md) — sistema global: 791.676 incógnitas, 1.629.156 equações; 0 termos independentes em linhas nulas; posto global ainda em aberto; CI 49707537884 aprovada.
+
+- [Etapa 583-BX — teste linearizado de gauge por blocos sobre F5](diario_de_pesquisa/etapa-583bx-teste-linearizado-gauge-blocos-f5-2026-12-16.md) — 28/29 blocos canceláveis isoladamente; exceção y:(0,0)→(4,1) para gauges de cobertura imediata; CI 49707057098 aprovada.
+
+- [Etapa 583-BW — compatibilidade dos subespaços levantáveis sob x e y sobre F5](diario_de_pesquisa/etapa-583bw-compatibilidade-subespacos-x-y-f5-2026-12-16.md) — compatibilidade em 24/25 células; no topo (0,0), dimensão simultaneamente compatível 62/70; CI 49706339316 aprovada.
+
+- [Etapa 583-BV — subespaços levantáveis independentes da base local sobre F5](diario_de_pesquisa/etapa-583bv-subespacos-levantaveis-f5-2026-12-16.md) — posto total de obstrução 53; subespaços levantáveis somam dimensão 1.526/1.579; CI 49705751068 aprovada.
 
 - [Etapa 583-BT — matrizes de ação nos complementos bifiltrados sobre F5](diario_de_pesquisa/etapa-583bt-matrizes-acao-complementos-f5-2026-12-16.md) — 30 blocos não nulos de x e 39 de y; suporte à bifiltração confirmado sem violações; blocos não adjacentes identificados; CI 49704579477 aprovada.
 
@@ -19,8 +32,6 @@
 - [Etapa 583-BL — certificados construtivos no submódulo de Fox sobre F5](diario_de_pesquisa/etapa-583bl-certificados-construtivos-fox-f5-2026-12-16.md) — transforma as 1.836 decisões de pertinência da Etapa BK em decomposições explícitas na base de 296 vetores e constrói o anulador dual de dimensão 1.579; CI e certificado ainda pendentes.
 
 - [Etapa 583-BK — auditoria de Fox no módulo não semissimples sobre F5](diario_de_pesquisa/etapa-583bk-auditoria-fox-modulo-f5-2026-12-16.md) — em H=S5×S5 sobre F5, ambiente 1.875, fechamento invariante pelos 8 geradores com 2.371 linhas, posto 296 (pivôs opostos concordam); 612 candidatos/1.836 palavras, 0 separados. A ação não trivial do radical detectada em 583-BJ não aumentou a separação; todos os candidatos passam, sem prova de pertinência ao fecho normal. CI 49699469412; artefato 16955281589.
-
-- [Etapa 583-BK — auditoria de Fox no módulo não semissimples sobre F5](diario_de_pesquisa/etapa-583bk-auditoria-fox-modulo-f5-2026-12-16.md) — reavalia os 612 candidatos na representação fiel de 25 pontos de S5×S5 sobre F5; espaço ambiente de Fox 1.875, 43.200 translações e dupla eliminação por pivôs opostos. Os resultados numéricos ficam condicionados à CI e ao certificado JSON.
 
 - [Etapa 583-BJ — módulo não semissimples em característica cinco](diario_de_pesquisa/etapa-583bj-modulo-nao-semisimples-caracteristica-cinco-2026-12-16.md) — para a ação fiel de S5×S5 em 25 pontos sobre F5, o comutante tem dimensão 4 e é local; o módulo é indecomponível, não simples e não semissimples, logo o radical de Jacobson age não trivialmente. Verificador estrutural e workflow adicionados; auditoria Fox dos 612 candidatos fica para a próxima etapa.
 
@@ -96,7 +107,6 @@
 - [Etapa 583-C — teste de van Kampen com até três células](diario_de_pesquisa/etapa-583c-teste-van-kampen-tres-celulas-2026-12-15.md) — 684 sobreviventes de S4 testados; 594 são automorfismos de F₃; nenhum passa simultaneamente os três relatores no orçamento de três células; CI aprovada (run 49643921397).
 - [Etapa 583-B — filtro estrito de conjugação dos relatores](diario_de_pesquisa/etapa-583b-filtro-estrito-conjugacao-relatores-2026-12-15.md) — 3.626 automorfismos livres examinados; nenhum permuta estritamente as classes dos relatores; CI aprovada (run 49643403257); falha não prova não-descida ao fecho normal.
 - [Etapa 583 — teste integral da família de representações S4](diario_de_pesquisa/etapa-583-teste-integral-representacoes-s4-2026-12-15.md) — 19.160 candidatos testados contra as 3.168 representações válidas, com 60.679.720 testes; 684 sobrevivem a todos os quocientes S4; CI aprovada (run 49641941291).
-- [Etapa 583-B — filtro estrito de conjugação dos relatores](diario_de_pesquisa/etapa-583b-filtro-estrito-conjugacao-relatores-2026-12-15.md) — 3.626 automorfismos livres examinados; nenhum permuta estritamente as classes dos relatores; CI aprovada (run 49643403257); falha não prova não-descida ao fecho normal.
 - [Etapa 583-A — auditoria de automorfismos livres por dobramentos de Stallings](diario_de_pesquisa/etapa-583a-auditoria-stallings-automorfismos-f3-2026-12-15.md) — 19.160 mapas da Etapa 582 classificados em 3.626 automorfismos de F₃ e 15.534 endomorfismos não sobrejetivos; CI aprovada (run 49642903414); não certifica descida ao grupo apresentado.
 - [Etapa 569 — levantamento assinado da simetria C3 à apresentação de Wirtinger](diario_de_pesquisa/etapa-569-levantamento-assinado-wirtinger-c3-2026-12-15.md) — 8 ciclos assinados testados; só o ciclo não assinado preserva os reladores; nenhuma das 3 correções de orientação de H1 se levanta por permutação assinada simples; CI aprovada (run 49631133658).
 - [Etapa 568 — compatibilidade entre orientação, código de Gauss e simetria C3](diario_de_pesquisa/etapa-568-compatibilidade-orientacao-c3-2026-12-15.md) — 16 escolhas de orientação testadas; exatamente 4 preservam a marcação orientada C3; matriz e código de Gauss concordam; CI aprovada (run 49630601150).
@@ -196,7 +206,6 @@
 - [Etapa 497 — identificação da trança dos anéis de Borromeu](diario_de_pesquisa/etapa-497-identificacao-tranca-borromeu-2026-12-15.md) — identifica o fecho de `(σ₁σ₂⁻¹)³` como Borromeu por Fiedler–Kurlin, Exemplo 6.2; verifica os dados combinatórios e as expansões de Magnus com `μ₁₂₃=+1` na convenção documentada; CI aprovada (run 49595033745).
 
 - [Etapa 496 — recuperação e auditoria da trilha experimental](diario_de_pesquisa/etapa-496-auditoria-trilha-experimental-2026-12-15.md) — audita as etapas 487–495; distingue saturação de estados de conectividade de invariantes topológicos e registra a candidata `(σ₁σ₂⁻¹)³` sem presumir identificação apenas por componentes e linkings; CI aprovada (run 49594386799).
-
 
 - [Etapa 495 — correção da identificação do enlace](diario_de_pesquisa/etapa-495-correcao-identificacao-enlace-2026-12-15.md) — corrige a classificação topológica: a Etapa 470 é um estresse genérico sem certificação de tipo; a palavra-base da Etapa 494 tem duas componentes e não é o enlace de Borromeu. CI aprovada (run 49593730196).
 
@@ -452,159 +461,107 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 
   - [Fundamentos XLIII — Estabilização especial horizontal em HFT](fundamentos/43-estabilizacao-especial-horizontal-resultado-hft.md)
 
-
 - [Auditoria da fonte computacional kht++ para o complexo de T_a — 14/12/2026](auditoria-fonte-computacional-khtpp-Ta-2026-12-14.md)
-
 
 - [Tradução geométrica de multicurvas em complexos sobre a álgebra do quiver — 14/12/2026](diario_de_pesquisa/traducao-geometrica-multicurvas-complexos-quiver-2026-12-14.md)
 
-
 - [Etapa 161 — Auditoria do eixo, dos vértices e dos limites da Figura 2.5(a)](diario_de_pesquisa/etapa-161-auditoria-eixo-vertices-e-limites-da-figura-2-5-I1-2-1-2026-12-14.md) — delimita a informação diagramática disponível e mantém em aberto a reconstrução marcada do quociente.
-
 
 - [Etapa 162 — Auditoria da apresentação 2-bridge do figure-eight e dos modelos I₁](diario_de_pesquisa/etapa-162-auditoria-apresentacao-2-bridge-figure-eight-I1-2-1-2026-12-14.md) — origem 2-bridge confirmada; correspondência individual (H/G) e projeção (	heta) continuam em aberto.
 
-
 - [Etapa 163 — Quociente do tangle racional 2/5 pela meia-volta vertical](diario_de_pesquisa/etapa-163-quociente-tangle-racional-2-5-eixo-vertical-2026-12-14.md) — resultado explícito de tangle quociente (1/5), com ressalva sobre a equivalência marcada ao modelo I₁.
-
 
 - [Etapa 164 — Extensão da meia-volta ao fechamento de S(5,2) e curva θ](diario_de_pesquisa/etapa-164-extensao-da-meia-volta-ao-fechamento-S52-e-curva-theta-2026-12-14.md) — auditoria condicional da extensão; a ação nos quatro endpoints e a colagem compatível ainda não foram demonstradas.
 
-
 - [Etapa 165 — Permutação dos endpoints pela meia-volta vertical e teste dos emparelhamentos](diario_de_pesquisa/etapa-165-permutacao-endpoints-meia-volta-vertical-e-emparelhamentos-2026-12-14.md) — ação ((NW NE)(SW SE)); reduz os candidatos locais a (P_v,P_d), sem ainda determinar o fechamento marcado (S(5,2)).
-
 
 - [Etapa 166 — Fechamento denominador e seleção de P_v no chart padrão](diario_de_pesquisa/etapa-166-fechamento-denominador-e-candidato-Pv-para-S52-2026-12-14.md) — no chart de Purcell, o tangle 2/5 fecha por P_v e dá o figure-eight; a correspondência marcada com MSY permanece em aberto.
 
-
 - [Etapa 167 — Auditoria do mapa de fronteira entre Purcell e MSY](diario_de_pesquisa/etapa-167-auditoria-mapa-fronteira-purcell-msy-2026-12-14.md) — lacuna isolada na mudança de coordenadas marcada da esfera de quatro punctures e na conjugação da involução.
-
 
 - [Etapa 168 — Double cover toroidal, ação da meia-volta e emparelhamento do tangle 2/5](diario_de_pesquisa/etapa-168-double-cover-toroidal-e-emparelhamento-2-5-2026-12-14.md) — classe meridiana, quatro pontos de 2-torsão e argumento (V_4) para preservar os três emparelhamentos sob identificação orientada.
 
-
 - [Etapa 169 — Convenção de fechamento e comparação do tangle racional 2/5 com 4_1](diario_de_pesquisa/etapa-169-convencao-fechamento-2-5-figura-oito-2026-12-14.md) — fixa o fechamento denominador no chart de Purcell, identifica o resultado com o figure-eight e corrige a inferência excessiva sobre a ação de orientação nas permutações dos endpoints.
-
 
 - [Etapa 170 — Fechamento documental da trilha dos tangles racionais](diario_de_pesquisa/etapa-170-fechamento-trilha-tangles-racionais-2026-12-14.md) — encerra a trilha como frente ativa, consolida resultados e correções e preserva explicitamente as correspondências marcadas ainda abertas.
 
-
 - [Etapa 171 — Fundamentos dos diagramas de nós](diario_de_pesquisa/etapa-171-fundamentos-diagramas-nos-2026-12-14.md) — distingue nó espacial, projeção regular e diagrama; define o número de cruzamentos do diagrama e o mínimo da classe.
-
 
 - [Etapa 172 — Teorema de Reidemeister](diario_de_pesquisa/etapa-172-teorema-reidemeister-2026-12-14.md) — enunciado, preservação por RI–RIII e esboço da suficiência via eventos singulares genéricos.
 
-
 - [Etapa 173 — Aplicações dos movimentos de Reidemeister](diario_de_pesquisa/etapa-173-aplicacoes-reidemeister-simplificacao-2026-12-14.md) — simplificação, unknot e trevo; distingue redução local de prova de trivialidade e registra a necessidade de cotas inferiores.
-
 
 - [Etapa 174 — Orientação, sinais de cruzamento e writhe](diario_de_pesquisa/etapa-174-orientacao-sinais-writhe-2026-12-14.md) — fixa a convenção determinantal dos sinais, define writhe e analisa sua variação sob RI–RIII.
 
-
 - [Etapa 175 — Número de enlace e enlace de Hopf](diario_de_pesquisa/etapa-175-numero-de-enlace-hopf-2026-12-14.md) — define lk pela soma dos cruzamentos mistos, prova integridade e invariância, e aplica ao Hopf e Whitehead.
-
 
 - [Etapa 176 — Matriz de enlace e limites do número de enlace](diario_de_pesquisa/etapa-176-matriz-de-enlace-limites-2026-12-14.md) — organiza os números de enlace par a par e mostra, com os anéis borromeanos, que a matriz não é completa.
 
-
 - [Etapa 177 — Enlaces Brunnianos e invariante triplo de Milnor](diario_de_pesquisa/etapa-177-brunnianos-invariante-triplo-milnor-2026-12-14.md) — introduz a ligação coletiva dos borromeanos e a interpretação geométrica de \(\bar\mu(123)\) por interseções triplas.
-
 
 - [Etapa 178 — Definição algébrica dos invariantes de Milnor e expansão de Magnus](diario_de_pesquisa/etapa-178-definicao-algebrica-milnor-magnus-2026-12-14.md) — define grupo, meridianos, longitudes, série central inferior e expansão de Magnus; calcula o termo de grau dois dos borromeanos.
 
-
 - [Etapa 179 — Cálculo diagramático dos borromeanos por Wirtinger](diario_de_pesquisa/etapa-179-calculo-diagramatico-borromeanos-wirtinger-2026-12-14.md) — deriva a longitude por relações de Wirtinger e calcula a expansão de Magnus, distinguindo palavra exata e igualdade módulo \(F_3\).
-
 
 - [Etapa 180 — Verificação computacional da expansão de Magnus](diario_de_pesquisa/etapa-180-verificacao-computacional-magnus-2026-12-14.md) — implementa séries não comutativas truncadas com inteiros exatos e testa o coeficiente triplo e transformações de orientação.
 
-
 - [Etapa 181 — Auditoria independente da longitude e do invariante triplo](diario_de_pesquisa/etapa-181-auditoria-independente-longitude-borromeanos-2026-12-14.md) — compara a derivação por Wirtinger com o cálculo geométrico de Mellor–Melvin e uma apresentação independente de Miura–Suzuki, registrando limites de equivalência entre palavras.
-
 
 - [Etapa 182 — O grupo dos borromeanos e a série central inferior](diario_de_pesquisa/etapa-182-grupo-borromeanos-serie-central-inferior-2026-12-14.md) — analisa (G/G_2), (G_2/G_3), (G/G_3) e a informação periférica das longitudes.
 
-
 - [Etapa 183 — O quociente nilpotente G/G₄ dos borromeanos](diario_de_pesquisa/etapa-183-quociente-nilpotente-g-g4-borromeanos-2026-12-14.md) — deriva as relações de peso três, usa Jacobi e verifica o posto seis da camada graduada.
-
 
 - [Etapa 184 — Auditoria das três longitudes e dos sinais cíclicos](diario_de_pesquisa/etapa-184-auditoria-tres-longitudes-borromeanos-2026-12-14.md) — distingue longitudes de clasp-words, justifica os coeficientes cíclicos pelo invariante de Milnor e corrige a fundamentação das relações de peso três.
 
-
 - [Etapa 185 — As três longitudes explícitas dos borromeanos](diario_de_pesquisa/etapa-185-tres-longitudes-explicitas-borromeanos-2026-12-14.md) — extrai as três palavras por permutação cíclica explicitamente indicada no Exemplo 3.6 de Meilhan e verifica suas expansões de Magnus.
-
 
 - [Etapa 186 — Auditoria e eliminação das relações de Wirtinger](diario_de_pesquisa/etapa-186-auditoria-eliminacao-wirtinger-borromeanos-2026-12-14.md) — corrige a orientação das conjugações, elimina os geradores auxiliares por Tietze e registra os três relatores reduzidos.
 
-
 - [Etapa 187 — Comutação entre meridianos e longitudes dos borromeanos](diario_de_pesquisa/etapa-187-comutacao-meridianos-longitudes-borromeanos-2026-12-14.md) — demonstra que cada comutador meridiano-longitude é conjugado do relator correspondente e verifica as três identidades por palavras livres.
-
 
 - [Etapa 188 — Abelianização e informação periférica dos borromeanos](diario_de_pesquisa/etapa-188-abelianizacao-informacao-periferica-borromeanos-2026-12-14.md) — calcula as imagens homológicas das longitudes preferidas, esclarece a mudança por enquadramento e localiza a informação no quociente comutador.
 
-
 - [Etapa 189 — O quociente G₂/G₃ e as classes comutadoras dos borromeanos](diario_de_pesquisa/etapa-189-quociente-g2-g3-classes-comutadoras-borromeanos-2026-12-14.md) — prova que G₂/G₃ é Z³, fixa a base de comutadores e calcula as coordenadas das três longitudes.
-
 
 - [Etapa 190 — Auditoria de G₃/G₄ para os borromeanos](diario_de_pesquisa/etapa-190-auditoria-g3-g4-borromeanos-2026-12-14.md) — confirma as duas relações independentes de grau três, a primitividade da rede de relações e G₃/G₄ ≅ Z⁶.
 
-
 - [Etapa 191 — Base explícita de G₃/G₄ por comutadores meridiano-longitude](diario_de_pesquisa/etapa-191-base-g3-g4-meridiano-longitude-borromeanos-2026-12-14.md) — identifica os seis comutadores mistos fora da diagonal como uma base integral da camada de grau três.
-
 
 - [Etapa 192 — O quociente G₄/G₅ dos borromeanos](diario_de_pesquisa/etapa-192-quociente-g4-g5-borromeanos-2026-12-14.md) — calcula as seis relações de peso quatro, certifica a rede primitiva e obtém G₄/G₅ ≅ Z¹²; a ação dos meridianos sobre G₃/G₄ é sobrejetiva.
 
-
 - [Etapa 193 — Preparação e auditoria combinatória do grau cinco](diario_de_pesquisa/etapa-193-preparacao-grau-cinco-borromeanos-2026-12-14.md) — confirma rank L₅(3)=48 por Witt e enumeração Lyndon; deixa explicitamente em aberto o quociente G₅/G₆ até a auditoria das syzygies.
-
 
 - [Etapa 194 — Expansões de Magnus exatas até peso cinco](diario_de_pesquisa/etapa-194-expansoes-magnus-peso-cinco-borromeanos-2026-12-14.md) — calcula exatamente os termos homogêneos dos três relatores até grau cinco, verifica simetria cíclica e o levantamento da relação de Jacobi; G₅/G₆ permanece em aberto.
 
-
 - [Etapa 195 — Cancelamento explícito da relação de peso quatro](diario_de_pesquisa/etapa-195-cancelamento-jacobi-peso-cinco-borromeanos-2026-12-14.md) — constrói uma palavra no fecho normal com termos de Magnus até grau quatro cancelados e identifica sua relação inicial não nula de peso cinco na base de Lyndon.
-
 
 - [Etapa 196 — Módulo candidato de relações de peso cinco](diario_de_pesquisa/etapa-196-modulo-candidato-relacoes-peso-cinco-borromeanos-2026-12-14.md) — constrói 24 geradores candidatos, calcula posto 18, verifica um menor unimodular e mostra que a relação da Etapa 195 é redundante nessa família; a completude do ideal inicial permanece aberta.
 
-
 - [Etapa 197 — Núcleo de syzygies da família candidata](diario_de_pesquisa/etapa-197-nucleo-syzygies-peso-cinco-borromeanos-2026-12-14.md) — determina as seis dependências da matriz de peso cinco como identidades de Jacobi; não confunde o núcleo homogêneo com syzygies filtradas dos relatores exatos.
-
 
 - [Etapa 198 — Levantamentos filtrados das syzygies de Jacobi](diario_de_pesquisa/etapa-198-levantamentos-filtrados-syzygies-borromeanos-2026-12-14.md) — seis levantamentos exatos têm ordem inicial seis; não produzem relações novas em peso cinco. A completude geral permanece aberta.
 
-
 - [Etapa 199 — Completamento associativo filtrado em peso cinco — 14/12/2026](diario_de_pesquisa/etapa-199-completamento-associativo-filtrado-peso-cinco-borromeanos-2026-12-14.md) — inclui todos os 102 multiplicadores bilaterais até peso cinco; a interseção com a álgebra de Lie tem dimensão 18 e coincide com o módulo candidato.
-
 
 - [Etapa 200 — Ponte de Quillen e classificação integral de G₅/G₆](diario_de_pesquisa/etapa-200-ponte-quillen-classificacao-integral-g5-g6-borromeanos-2026-12-14.md) — identifica o cálculo bilateral de Magnus com o graduado racional e, usando a rede primitiva, conclui G₅/G₆ ≅ Z³⁰.
 
-
 - [Etapa 201 — Auditoria dos levantamentos e base explícita de G₅/G₆](diario_de_pesquisa/etapa-201-auditoria-levantamentos-base-explicita-g5-g6-borromeanos-2026-12-14.md) — verifica 24 palavras do fecho normal e apresenta uma base integral de 30 classes Lyndon.
-
 
 - [Etapa 202 — Peso seis: completamento de Magnus e classificação de G₆/G₇](diario_de_pesquisa/etapa-202-peso-seis-completamento-magnus-classificacao-g6-g7-borromeanos-2026-12-14.md) — interseção de Lie de dimensão 51, levantamentos integrais e conclusão G₆/G₇ ≅ Z⁶⁵.
 
-
 - [Etapa 203 — Peso sete: completamento de Magnus e classificação de G₇/G₈](diario_de_pesquisa/etapa-203-peso-sete-completamento-magnus-classificacao-g7-g8-borromeanos-2026-12-14.md) — 1641 multiplicadores, 150 relações de Lie e forma de Smith com fatores invariantes unitários; G₇/G₈ ≅ Z¹⁶².
-
 
 - [Etapa 204 — Peso oito: preparação combinatória e auditoria de execução](diario_de_pesquisa/etapa-204-peso-oito-preparacao-combinatoria-auditoria-2026-12-14.md) — dimensão de Lie 810, 6015 multiplicadores e 3280 coordenadas inferiores; classificação ainda em aberto.
 
-
 - [Etapa 205 — Completamento exato em peso oito e classificação de G₈/G₉](diario_de_pesquisa/etapa-205-completamento-peso-oito-classificacao-g8-g9-borromeanos-2026-12-14.md) — posto racional 429 para as relações de Lie, 648 levantamentos e forma de Smith unitária; G₈/G₉ ≅ Z³⁸¹.
-
 
 - [Etapa 206 — Peso nove: auditoria combinatória e preparação do completamento](diario_de_pesquisa/etapa-206-peso-nove-auditoria-combinatoria-preparacao-2026-12-14.md) — Witt: dim L₉(3)=2184; 21324 multiplicadores bilaterais; 9841 coordenadas inferiores.
 
-
 - [Etapa 207 — Peso nove: completamento modular exploratório e rede explícita](diario_de_pesquisa/etapa-207-peso-nove-completamento-exploratorio-2026-12-14.md) — postos modulares e posto racional exato 1244 dos levantamentos explícitos; completude ainda em aberto.
-
 
 - [Etapa 208 — Auditoria lógica dos limites modulares e da completude em peso nove](diario_de_pesquisa/etapa-208-auditoria-logica-completude-peso-nove-2026-12-14.md) — corrige a interpretação dos postos modulares e fixa a cota inferior racional de 1244 relações explícitas; a completude e a torção seguem em aberto.
 
-
 - [Etapa 209 — Auditoria independente da rede explícita em peso nove](diario_de_pesquisa/etapa-209-auditoria-independente-rede-peso-nove-2026-12-14.md) — posto racional reproduzido: 1244 para os 1944 levantamentos; não certifica completude da interseção.
-
 
 - [Etapa 210 — Mildness dos Borromeanos e classificação racional do peso nove](diario_de_pesquisa/etapa-210-mildness-classificacao-racional-peso-nove-2026-12-14.md) — mildness de Anick/Labute fecha a dimensão racional: rank(G₉/G₁₀)=940; dimensão do ideal em peso nove =1244; torção integral em aberto.
 
@@ -1049,12 +1006,9 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 
 - [Etapa 451 — síntese e auditoria cruzada dos três pares periféricos](diario_de_pesquisa/etapa-451-sintese-auditoria-cruzada-tres-pares-perifericos-2026-12-15.md) — consolida topologia dos toros, homologia integral, correspondência meridiana, orientação ambiente e normalizações simultâneas; auditoria cruzada aprovada (run 49537146412, job verify-stage451); coerência dos três pares periféricos confirmada.
 
-
 - [Etapa 570 — busca limitada de levantamentos não-monomiais conjugados](diario_de_pesquisa/etapa-570-busca-limitada-levantamentos-nao-monomiais-2026-12-15.md) — 151.959 mapas conjugados testados com conjugadores reduzidos de comprimento até 2; nenhum passou o teste estrito dos três relatores e da aplicação inversa. Resultado limitado, sem alegação de obstrução geral; CI corrigida aprovada (run 49631662674).
 
-
 - [Etapa 571 — busca de fecho normal por certificados limitados de van Kampen](diario_de_pesquisa/etapa-571-busca-fecho-normal-van-kampen-2026-12-15.md) — substitui o teste estrito por produtos exatos de até dois conjugados de relatores; 49.279 palavras de fecho normal pré-computadas e 151.959 mapas testados, sem candidato que passe também no inverso. Resultado limitado, não é obstrução geral; CI aprovada (run 49632216201).
-
 
 - [Etapa 572 — extensão homológica periférica das três correções](diario_de_pesquisa/etapa-572-extensao-homologica-periferica-2026-12-15.md) — as três ações assinadas admitem extensão formal A=diag(F,F) que preserva a forma de interseção dos toros; nenhuma obstrução homológica periférica detectada. Resultado necessário, não um levantamento em pi1; CI corrigida aprovada (run 49632657520).
 
@@ -1079,4 +1033,3 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 - [Etapa 583-AQ — construção integral do índice corrigido em D₂](diario_de_pesquisa/etapa-583aq-indice-corrigido-integral-d2-2026-12-15.md) — índice completo com 13.779.286 chaves e 37.748.185 postings; pico RSS 4,68 GiB; consultas amostrais coincidentes; CI aprovada (run 49670466601), artefato 16941240802.
 - [Etapa 583-AP — escalabilidade do índice corrigido por prefixos](diario_de_pesquisa/etapa-583ap-escalabilidade-memoria-indice-prefixos-corrigido-2026-12-15.md) — RSS incremental medido até 50 mil palavras; 1.497.642 postings e 149.892 KiB incrementais; CI aprovada (run 49670092178), artefato 16941127344.
 - [Etapa 583-AU — busca exata particionada de seis células](diario_de_pesquisa/etapa-583au-busca-exata-seis-celulas-particionada-2026-12-15.md) — 48 shards cobriram todos os 1.258.837 valores de p por alvo; 1.963.650 pares candidatos por alvo, zero acertos em D₂; CI aprovada (run 49671796188), artefato agregado 16941761899. Exclui C⁶ apenas para C de raio 3, não o fecho normal completo.
-- [Etapa 583-AW — amostragem de C⁷ cobrindo todas as primeiras células](diario_de_pesquisa/etapa-583aw-amostragem-todas-primeiras-celulas-sete-celulas-2026-12-15.md) — todos os 1.123 primeiros fatores c; 256 valores de p por c e por alvo; zero acertos, controle positivo aprovado; CI aprovada (run 49672870422), artefato 16941752511. É amostra, não exclusão de C⁷.

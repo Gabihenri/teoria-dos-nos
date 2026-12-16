@@ -1,0 +1,71 @@
+name: Verify Stage 583-CZ.3-AH.7.12 common-support discrepancy concentration
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/analyze_stage583cz3ah7_12_common_support_concentration.py"
+      - "scripts/tests/test_stage583cz3ah7_12_common_support_concentration.py"
+      - ".github/workflows/verify-stage583cz3ah7-12.yml"
+  workflow_dispatch:
+permissions:
+  actions: read
+  contents: read
+jobs:
+  analyze-ah7-12:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run synthetic controls
+        run: python -m unittest discover -s scripts/tests -p "test_stage583cz3ah7_12_common_support_concentration.py" -v
+      - name: Download fixed AH.7.1 census
+        uses: actions/download-artifact@v4
+        with:
+          name: borromean-stage583cz3ah7-1-component-joint-census
+          run-id: 49803451685
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          repository: Gabihenri/teoria-dos-nos
+          path: inputs
+      - name: Download homologated AH.7.11 reference
+        uses: actions/download-artifact@v4
+        with:
+          name: borromean-stage583cz3ah7-11-support-weight-decomposition
+          run-id: 49907391540
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          repository: Gabihenri/teoria-dos-nos
+          path: inputs-ah711
+      - name: Compute concentration and reconcile
+        run: |
+          mkdir -p artifacts
+          python scripts/analyze_stage583cz3ah7_12_common_support_concentration.py inputs/borromean_stage583cz3ah7_1_component_joint_census.json --output artifacts/borromean_stage583cz3ah7_12_common_support_concentration.json
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          new=json.loads(Path("artifacts/borromean_stage583cz3ah7_12_common_support_concentration.json").read_text())
+          old=json.loads(Path("inputs-ah711/borromean_stage583cz3ah7_11_support_weight_decomposition.json").read_text())
+          for group,g in new["groups"].items():
+              ref=old["groups"][group]
+              for cls in g["classes"]:
+                  prior=next(x for x in ref["classes"] if x["class_index"]==cls["class_index"])
+                  for sign,oldkey in (("positive","positive_terms"),("negative_absolute","negative_absolute_terms")):
+                      n=cls["signs"][sign]; o=prior[oldkey]
+                      if o["defined"]:
+                          assert n["defined"], (group,cls["canonical_word"],sign,"expected common support")
+                          tv=n["conditional_metrics"]["total_variation_distance"]
+                          expected=o["shared_support_conditional"]["metrics"]["total_variation_distance"]
+                          assert abs(tv-expected)<1e-12, (group,cls["canonical_word"],sign,tv,expected)
+                          d=n["directional_discrepancy"]["reconciliation"]
+                          assert abs(d["positive_residual"])<1e-12 and abs(d["negative_residual"])<1e-12
+                      else:
+                          assert not n["defined"], (group,cls["canonical_word"],sign,"unexpected support")
+          print("AH.7.12 conditional TV and directional masses reconcile with AH.7.11.")
+          PY
+          sha256sum artifacts/borromean_stage583cz3ah7_12_common_support_concentration.json > artifacts/borromean_stage583cz3ah7_12_common_support_concentration.sha256
+      - name: Upload reproducible AH.7.12 analysis
+        uses: actions/upload-artifact@v4
+        with:
+          name: borromean-stage583cz3ah7-12-common-support-concentration
+          path: artifacts/borromean_stage583cz3ah7_12_common_support_concentration.*
+          if-no-files-found: error

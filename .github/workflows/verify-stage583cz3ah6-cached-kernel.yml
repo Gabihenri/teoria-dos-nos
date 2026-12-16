@@ -8,6 +8,7 @@ on:
       - 'scripts/borromean_stage583cz3ah3_pair_census.hpp'
       - 'scripts/borromean_stage583cz3ah2_joint_kernel.hpp'
       - 'scripts/tests/test_stage583cz3ah6_cached_kernel.cpp'
+      - 'scripts/benchmarks/bench_stage583cz3ah6_cached_kernel.cpp'
       - '.github/workflows/verify-stage583cz3ah6-cached-kernel.yml'
   workflow_dispatch:
 permissions:

@@ -3,7 +3,7 @@ P=pathlib.Path(__file__).parents[1]/"analyze_stage583cz3ah7_28_leave_one_class_o
 s=importlib.util.spec_from_file_location("ah728",P);m=importlib.util.module_from_spec(s);s.loader.exec_module(m)
 
 class AH728Tests(unittest.TestCase):
-    # Regression suite: every deletion recomputes N_h and all word marginals.
+    # Regression suite: every deletion recomputes N_h and all word marginals; class-level near-boundary records are retained.
     def test_census_recomputes_all_marginals_after_deletion(self):
         classes=[
           {"profile_id":"A","exact_class_label":"A","multiplicity":2,"matrix":[[8,4],[2,6]]},

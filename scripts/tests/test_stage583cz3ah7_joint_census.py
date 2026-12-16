@@ -30,6 +30,31 @@ class JointCensusTests(unittest.TestCase):
             result["mutual_information_normalized_by_min_entropy"], 1.0, places=12
         )
 
+    def test_component_matrices_reconcile_and_leave_one_out(self):
+        first = [[0, 0] for _ in range(30)]
+        second = [[0, 0] for _ in range(30)]
+        first[0] = [10, 0]
+        first[1] = [0, 10]
+        second[0] = [10, 10]
+        second[1] = [10, 10]
+        global_matrix = [
+            [first[w][h] + second[w][h] for h in range(2)]
+            for w in range(30)
+        ]
+        result = ah7.analyze_component_matrices([first, second], global_matrix)
+        self.assertEqual(result["component_count"], 2)
+        self.assertEqual(result["components_with_positive_C8"], 2)
+        self.assertIsNotNone(
+            result["leave_one_component_out_global_mutual_information_bits"]
+        )
+
+    def test_component_matrices_must_sum_to_global(self):
+        component = [[0, 0] for _ in range(30)]
+        global_matrix = [[0, 0] for _ in range(30)]
+        global_matrix[0][0] = 1
+        with self.assertRaises(ValueError):
+            ah7.analyze_component_matrices([component], global_matrix)
+
     def test_rejects_bad_shape_and_negative_cells(self):
         with self.assertRaises(ValueError):
             ah7.analyze_matrix([[1, 2]])

@@ -45,3 +45,8 @@ O workflow integral anterior `49789936134` também continua em andamento, na eta
 ## Endurecimento do pós-processador AH.7
 
 O analisador agora valida também a identidade dos componentes serializados: `component_root` deve ser inteiro, pertencer ao intervalo de IDs dos vértices da matriz (0 a 2.420.831) e ser único no artefato. A validação foi extraída para função testável e recebeu controle sintético de IDs duplicados e fora do intervalo. Commits: `028c17dc1a6e4f9249e83d8be7b473bc9e63a0d6`, `9bed59431ee29bc5d843b457f7e750ac83630dad`, `6eadceeb6f92d7ff62712a9e68c76647912ce2ca`. A CI disparada pelo push ainda precisa ser consultada; isto não substitui a execução do censo integral.
+## CI do endurecimento AH.7
+
+Os testes sintéticos da validação de identidade dos componentes passaram nas execuções `49790584317` e `49790598495` (sucesso). Foram testados IDs válidos, duplicados e fora do intervalo. A compilação C++ correspondente está sendo verificada nas execuções `49790584349` e `49790598602`; na última consulta, a primeira já havia concluído compilação e controles sintéticos, restando a finalização do job, e a segunda estava compilando. Isso valida o pós-processador sintético e a revisão de compilação, não o censo integral.
+
+O censo integral com reconciliação (`49790097614`) continua na etapa de enumeração, sem artefato e sem atualização observável do run desde `11:52:01Z`. O run anterior (`49789936134`) também permanece sem conclusão. Não inferir sucesso, falha ou travamento apenas pela ausência de atualização; manter ambas como execuções pendentes até status terminal.

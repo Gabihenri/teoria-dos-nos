@@ -100,6 +100,6 @@ Foi adicionada ao cabeçalho AH.3 a conversão bidirecional `from_ag_packed` / `
 
 A alteração do decodificador está no commit `76f84a5c3bb299e8134e20e7658b0e8fb71e87c5`; o teste de round-trip está no commit `8eefb4d610caf91a4446ce9fc2e627c67cc01612`.
 
-A execução CI `49781817813` foi disparada para o commit de teste. No momento deste registro, a compilação estrita ainda estava em andamento; portanto, não declaro esta extensão aprovada até a conclusão do workflow.
+A execução CI `49781817813` foi disparada para o commit de teste. A execução `49781817813`, no commit `8eefb4d610caf91a4446ce9fc2e627c67cc01612`, terminou com **success**. A compilação estrita e o conjunto completo de testes, incluindo o round-trip AG, foram aprovados. Link: https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49781817813
 
 **Limite:** a correspondência de representação e fórmulas foi auditada no código-fonte, mas o laço AG ainda não foi substituído por acumulação conjunta. A ponte não equivale ao censo global.

@@ -131,3 +131,5 @@ int main(int argc,char**argv){
 
 
 
+
+// CI trigger: full component histogram, exact HHI and Gini certificate.

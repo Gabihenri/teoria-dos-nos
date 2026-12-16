@@ -1,7 +1,7 @@
 # Etapa 583-CZ.3-AG — palavras de proveniência L/R nos ciclos C8
 
 **Data:** 16/12/2026  
-**Estado:** implementação registrada; CI 49774476290 enfileirada após correção de escopo do acumulador. A primeira execução 49774395254 foi iniciada antes dessa correção e não deve ser usada para homologar o código atual.
+**Estado:** implementação em validação; CI 49775182562 executa a versão com inclusão-exclusão exata de vértices compartilhados. A execução 49774395254 falhou na compilação por escopo do acumulador; a 49774476290 corrigiu o escopo, mas antecedeu a correção combinatória de compartilhamento de linhas/colunas e não pode homologar o resultado.
 
 ## 1. Pergunta
 
@@ -33,6 +33,7 @@ A palavra depende da apresentação matricial e da rotulagem CC. Não é apresen
 
 - Script: `scripts/borromean_stage583cz3ag_c8_provenance_words.cpp`.
 - Workflow: `.github/workflows/verify-stage583cz3ag.yml`.
-- Execução inicial, anterior à correção de escopo: `49774395254`.
-- Execução com o código corrigido: `49774476290`.
+- Execução inicial, falha de compilação por escopo: `49774395254`.
+- Execução intermediária, sem a inclusão-exclusão dos pares de caminhos: `49774476290` (não homologável).
+- Execução atual, com inclusão-exclusão por linhas/colunas e oráculos de pares: `49775182562`.
 - A homologação dependerá da conclusão bem-sucedida, da inspeção do JSON e da confirmação dos totais e dos oráculos. Até lá, não há contagens de palavras homologadas.

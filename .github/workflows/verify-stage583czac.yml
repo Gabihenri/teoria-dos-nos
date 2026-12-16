@@ -41,8 +41,8 @@ jobs:
           assert d['stage']=='583-CZ.3-AC-C8-invariance-by-structural-class'
           assert d['status']=='passed'
           s=d['structural_class_c8_consistency']
-          assert s['class_count']==26
-          assert len(s['classes'])==26
+          assert s['class_count']==25  # one of the 26 global signatures has no C8-active component
+          assert len(s['classes'])==25
           assert all(x['distinct_C8_pairs']==1 for x in s['classes'])
           assert sum(x['component_count'] for x in s['classes'])==35294
           PY

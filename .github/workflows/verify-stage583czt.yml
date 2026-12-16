@@ -1,0 +1,42 @@
+name: Verify Stage 583-CZ.3-T full F5 path signature materialization
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/borromean_stage583czt_component_local_f5_path_signatures.cpp'
+      - '.github/workflows/verify-stage583czt.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  full-input-f5-path-signatures:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download audited Stage 583-CC equations
+        uses: actions/download-artifact@v4
+        with:
+          name: borromean-stage583cc-sparse-equations-f5
+          run-id: 49709895701
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: inputs
+      - name: Verify source archive
+        run: |
+          echo "ee23e3e54046911524a7f18a9c228cbf11f96c408e3dd92d1d7cf178245f4215  inputs/borromean_stage583cc_sparse_equations_f5.jsonl.gz" | sha256sum -c -
+      - name: Materialize full-input path signatures
+        run: |
+          mkdir -p artifacts
+          gzip -dc inputs/borromean_stage583cc_sparse_equations_f5.jsonl.gz > inputs/equations.jsonl
+          g++ -O3 -std=c++20 -march=native -pipe scripts/borromean_stage583czt_component_local_f5_path_signatures.cpp -o /tmp/stage583czt
+          /tmp/stage583czt inputs/equations.jsonl > artifacts/borromean_stage583czt_component_local_f5_path_signatures.json
+          python -m json.tool artifacts/borromean_stage583czt_component_local_f5_path_signatures.json > /dev/null
+      - name: Upload full-input signature certificate
+        uses: actions/upload-artifact@v4
+        with:
+          name: borromean-stage583czt-component-local-f5-path-signatures
+          path: artifacts/borromean_stage583czt_component_local_f5_path_signatures.json
+          if-no-files-found: error

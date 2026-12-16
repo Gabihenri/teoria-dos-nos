@@ -59,6 +59,16 @@ static void check_component_cache(){
    throw runtime_error("AH.6 small-slice reference fallback failed");
 }
 int main(){
+ if(!ah3::packed_pair_state_uses_direct(32,32) ||
+    !ah3::packed_pair_state_uses_direct(24,64) ||
+    ah3::packed_pair_state_uses_direct(16,96) ||
+    !ah3::packed_pair_state_uses_direct(32,64) ||
+    ah3::packed_pair_state_uses_direct(16,128) ||
+    ah3::packed_pair_state_uses_direct(33,64) ||
+    !ah3::packed_pair_state_uses_direct(0,128)) {
+   cerr<<"AH.6 shape-aware dispatch predicate mismatch\\n"; return 3;
+ }
+
  check_component_cache();
  vector<uint64_t> threshold_a,threshold_b,balanced_a,balanced_b,skinny_a,skinny_b;
  vector<uint64_t> balanced2_a,balanced2_b,skinny2_a,skinny2_b,over_a,over_b;

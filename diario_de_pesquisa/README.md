@@ -1,4 +1,4 @@
-- [Etapa 583-CM — posto estrutural por emparelhamento bipartido — 16/12/2026](etapa-583cm-posto-estrutural-emparelhamento-f5-2026-12-16.md) — máximo emparelhamento no grafo de incidência; CI pendente.
+- [Etapa 583-CM — posto estrutural por emparelhamento bipartido — 16/12/2026](etapa-583cm-posto-estrutural-emparelhamento-f5-2026-12-16.md) — CI aprovada; posto estrutural 751.818 e déficit algébrico adicional 56.514.
 - [Etapa 583-CL — graus de incidência das coordenadas livres estáveis — 16/12/2026](etapa-583cl-graus-incidencia-colunas-f5-2026-12-16.md) — CI aprovada; incidência original auditada em 2.984.225 coeficientes.
 - [Etapa 583-CK — interseção de três cartas de coordenadas livres — 16/12/2026](etapa-583ck-intersecao-tres-pivoteamentos-f5-2026-12-16.md) — CI 49714095875 aprovada; interseção tripla de 7.829 IDs.
 - [Etapa 583-CJ — terceira ordem determinística de pivoteamento — 16/12/2026](etapa-583cj-terceira-ordem-pivoteamento-hash-f5-2026-12-16.md) — terceira heurística SHA-256 para testar estabilidade das coordenadas livres; CI pendente.

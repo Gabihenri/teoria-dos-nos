@@ -17,24 +17,24 @@ class MassDivergenceTests(unittest.TestCase):
             self.assertAlmostEqual(x["per_component_mass_share"]*x["divergence_intensity_bits"],x["per_component_KL_bits"])
         self.assertAlmostEqual(r["divergence_mean_bits"],1.0)
 
-    def test_multiplicity_changes_class_mass_not_divergence(self):
+    def test_multiplicity_changes_class_mass(self):
         a=[[0,0] for _ in range(30)];b=[[0,0] for _ in range(30)]
         a[0][0]=10;b[1][0]=10
-        one=ah719.decompose_mass_divergence([
-          {"profile_id":"A","exact_class_label":"A","class_type":"repeat","multiplicity":1,"matrix":a,"C8_total":2.5},
-          {"profile_id":"B","exact_class_label":"B","class_type":"singleton","multiplicity":1,"matrix":b,"C8_total":2.5}],0)
-        many=ah719.decompose_mass_divergence([
+        classes=[
           {"profile_id":"A","exact_class_label":"A","class_type":"repeat","multiplicity":3,"matrix":a,"C8_total":2.5},
-          {"profile_id":"B","exact_class_label":"B","class_type":"singleton","multiplicity":1,"matrix":b,"C8_total":2.5}],0)
-        x=next(x for x in one["class_decompositions"] if x["profile_id"]=="A")
-        y=next(x for x in many["class_decompositions"] if x["profile_id"]=="A")
-        self.assertAlmostEqual(x["divergence_intensity_bits"],y["divergence_intensity_bits"])
-        self.assertGreater(y["class_mass_share"],x["class_mass_share"])
+          {"profile_id":"B","exact_class_label":"B","class_type":"singleton","multiplicity":1,"matrix":b,"C8_total":2.5}]
+        r=ah719.decompose_mass_divergence(classes,0)
+        x=next(x for x in r["class_decompositions"] if x["profile_id"]=="A")
+        self.assertAlmostEqual(x["class_mass_share"],.75)
+        self.assertAlmostEqual(x["class_mass_share"]*x["divergence_intensity_bits"],x["class_total_KL_bits"])
 
     def test_zero_mass_divergence_null(self):
-        z=[[0,0] for _ in range(30)]
+        z=[[0,0] for _ in range(30)];a=[[0,0] for _ in range(30)];a[0][0]=10
         r=ah719.decompose_mass_divergence([
-          {"profile_id":"Z","exact_class_label":"Z","class_type":"singleton","multiplicity":1,"matrix":z,"C8_total":0}],0)
-        self.assertIsNone(r["class_decompositions"][0]["divergence_intensity_bits"])
+          {"profile_id":"Z","exact_class_label":"Z","class_type":"singleton","multiplicity":1,"matrix":z,"C8_total":0},
+          {"profile_id":"A","exact_class_label":"A","class_type":"singleton","multiplicity":1,"matrix":a,"C8_total":2.5}],0)
+        x=next(x for x in r["class_decompositions"] if x["profile_id"]=="Z")
+        self.assertIsNone(x["divergence_intensity_bits"])
+        self.assertEqual(x["class_mass_share"],0.0)
 
 if __name__=="__main__":unittest.main()

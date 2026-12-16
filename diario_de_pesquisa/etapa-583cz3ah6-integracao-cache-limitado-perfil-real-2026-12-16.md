@@ -313,3 +313,20 @@ O benchmark `scripts/benchmarks/bench_stage583cz3ah6_dispatch_threshold.cpp` foi
 Cada padrão é testado nos formatos 16×16, 32×32, 32×64, 64×64 e 128×128. Em cada caso, o kernel direto e o geral são comparados célula a célula antes da medição. O benchmark registra produto, padrão, repetições e razão temporal. A implementação está no commit `974add65321ce119b1b4e6db08b5754d1c2d6740`.
 
 Run `49799255043` foi disparado para compilar, executar testes diferenciais e benchmarks. Na última consulta, estava na compilação dos testes diferenciais. Os tempos com sobreposição ainda não foram homologados; o limiar de despacho permanece inalterado.
+
+### Decisão experimental: ampliar o fast path direto até produto 1.024
+
+A bateria controlada com sobreposições foi concluída no run `49799255043` (CI success; equivalência célula a célula verificada antes de cada medição). Resultados:
+- 1.024: direto mais rápido em todos os quatro padrões: disjunto (1,53×), linhas compartilhadas (2,56×), colunas compartilhadas (2,69×), coordenadas coincidentes (4,07×), razões geral/direto;
+- 2.048: direto mais rápido nos padrões com sobreposição (1,37× em linhas; 1,29× em colunas; 2,01× em coordenadas), e quase empate em disjunto (geral/direto 1,027);
+- 4.096: resultado dependente do padrão: geral 1,52× mais rápido em disjunto; direto 1,14× mais rápido em linhas compartilhadas; quase empate em colunas; direto 1,54× mais rápido em coordenadas coincidentes;
+- 16.384: geral mais rápido em disjunto, linhas e colunas; nas coordenadas coincidentes, geral/direto=0,813, vantagem modesta para o geral.
+
+As razões foram calculadas como tempo geral dividido pelo direto; valor acima de 1 favorece direto. A evidência sustenta um fast path direto até 1.024 para os padrões testados e mantém o kernel geral acima desse limite. Não se conclui que 1.024 seja ótimo universal, mas a escolha é mais defensável que 256: abrange todos os casos observados no perfil real instrumentado (produto máximo 312) e a faixa 1.024 teve vantagem em quatro geometrias controladas. A forma e as sobreposições continuam relevantes para produtos maiores.
+
+Alteração experimental aplicada:
+- `DIRECT_PRODUCT_LIMIT` elevado de 256 para 1.024 em `scripts/borromean_stage583cz3ah3_pair_census.hpp`;
+- testes de fronteira agora cobrem 32×32=1.024 (direto) e 33×32=1.056 (geral);
+- benchmark de sobreposição inclui também 33×32 para observar o primeiro ponto acima da fronteira.
+
+Commits: `824845c80a5df125c8ff16e28c6adadff26216a1`, `c8671cd0deaa3d78bff929ca2b672b75be29bbc8`, `439828391f01bf5847486161b192973a13528318`. As CIs desses commits estão em execução na última atualização; a alteração permanece experimental até aprovação de todos os testes. Não foi alterada a branch main, nem iniciado o censo global AH.6.

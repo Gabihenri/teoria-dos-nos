@@ -285,3 +285,19 @@ A mudança de desempenho entre 1024 e 4096 indica cruzamento nessa faixa para o 
 Foi ampliada a grade para medir produtos intermediários: 1536 (32×48), 2048 (32×64 e 16×128) e 3072 (48×64), além dos formatos existentes. Commit `b3815a4aad8a5269c7c681ee568ebfa0ca6ae88f`. A próxima CI deve delimitar a região de cruzamento. Ainda não alterar o limiar 256 até comparar os formatos e, idealmente, padrões com compartilhamento de linhas/colunas e coordenadas.
 
 A ampliação intermediária está sendo verificada no run `49798960274` (workflow de kernel AH.6). Na última consulta, a compilação dos testes diferenciais estava em andamento; os resultados dos novos formatos ainda não estão disponíveis. Nenhuma mudança no limiar foi aplicada.
+
+### Delimitação intermediária do cruzamento — CI aprovada
+
+O run `49798960274` concluiu com sucesso: compilação e 501 testes diferenciais passaram; os benchmarks pareados também passaram.
+
+Tempos agregados do benchmark ampliado:
+- produto 1.024: direto 1,71239 ms; geral 3,20469 ms (direto 1,87× mais rápido);
+- produto 1.536: direto 2,49994 ms; geral 3,27880 ms (direto 1,31×);
+- produto 2.048, formato 32×64: praticamente empate (direto 3,09824 ms; geral 3,08857 ms);
+- produto 2.048, formato 16×128: geral mais rápido (2,68018 ms contra 3,09772 ms);
+- produto 3.072: geral 2,51316 ms contra direto 3,19078 ms;
+- produto 4.096: geral 2,30248 ms contra direto 3,23297 ms.
+
+O cruzamento depende da forma dos slices, não apenas do produto (n_A n_B). Em produto 2.048, dois formatos já apresentam resultados distintos. Logo, não existe base suficiente para substituir 256 por um limiar escalar universal derivado somente do produto. O atual despacho por produto é uma heurística, e qualquer mudança deve preservar correção diferencial.
+
+A próxima investigação adiciona padrões de interseção controlados (coordenadas disjuntas, linhas compartilhadas, colunas compartilhadas e coordenadas exatas compartilhadas), para testar quanto o kernel geral se beneficia da estrutura de sobreposição. A CI aprovada não altera o despacho de produção experimental.

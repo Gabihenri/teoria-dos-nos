@@ -1,0 +1,57 @@
+{
+  "stage": "583-CZ.3-C-component-path3-profile",
+  "status": "passed",
+  "date": "2026-12-16",
+  "source": {
+    "stage": "583-CC",
+    "artifact_id": 16957779751,
+    "sha256_gzip": "ee23e3e54046911524a7f18a9c228cbf11f96c408e3dd92d1d7cf178245f4215"
+  },
+  "workflow_run_id": 49733122115,
+  "artifact_id": 16968502691,
+  "artifact_name": "borromean-stage583cz3c-component-path3-profile",
+  "artifact_zip_sha256": "8926bae6004a04cf5a4fd2d86c8400813fe924badf44a4322a606b283fafce72",
+  "counts": {
+    "rows": 1629156,
+    "columns": 791676,
+    "edges": 2984225,
+    "components_including_isolates": 647441,
+    "isolated_vertices": 606732,
+    "nonisolated_components": 40709,
+    "simple_length3_paths_total": 188735227,
+    "degree_max_row": 56,
+    "degree_max_column": 40,
+    "largest_four_components": [
+      {
+        "vertices": 102743,
+        "edges": 240668,
+        "simple_length3_paths": 26626772
+      },
+      {
+        "vertices": 109231,
+        "edges": 240468,
+        "simple_length3_paths": 21885534
+      },
+      {
+        "vertices": 76763,
+        "edges": 183524,
+        "simple_length3_paths": 21813013
+      },
+      {
+        "vertices": 50783,
+        "edges": 126380,
+        "simple_length3_paths": 16483608
+      }
+    ],
+    "simple_length3_paths_in_largest_four": 86808927,
+    "largest_four_share_percent": 45.99508442586608
+  },
+  "method": "Two-pass exact disjoint-set component analysis. Each undirected simple length-three path is counted once by its unique middle edge using (deg(row)-1)*(deg(column)-1).",
+  "interpretation": "This is a structural census of the unlabelled bipartite incidence graph, not a knot/link invariant and not the number of 8-cycles.",
+  "audit": {
+    "ci_job_id": 153203717726,
+    "ci_conclusion": "success",
+    "artifact_zip_sha256_verified": true,
+    "artifact_json_sha256": "computed from extracted JSON separately in the next audit"
+  }
+}

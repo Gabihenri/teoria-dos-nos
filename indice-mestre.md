@@ -1,3 +1,5 @@
+- [Etapa 583-BN — restrição do quociente de Fox ao Sylow 5](diario_de_pesquisa/etapa-583bn-restricao-sylow5-fox-f5-2026-12-16.md) — restringe Q de dimensão 1.579 a P=C5×C5 e calcula invariantes, coinvariantes e postos de A−I/B−I; resultados aguardam CI.
+
 - [Etapa 583-BM — estrutura do quociente de Fox sobre F5](diario_de_pesquisa/etapa-583bm-estrutura-quociente-fox-f5-2026-12-16.md) — Q tem dimensão 1.579, invariantes globais 86 e coinvariantes 75; a diferença certifica que Q não é semissimples como F5[S5×S5]-módulo. CI 49700085151 aprovada.
 
 - [Etapa 583-BL — certificados construtivos no submódulo de Fox sobre F5](diario_de_pesquisa/etapa-583bl-certificados-construtivos-fox-f5-2026-12-16.md) — transforma as 1.836 decisões de pertinência da Etapa BK em decomposições explícitas na base de 296 vetores e constrói o anulador dual de dimensão 1.579; CI e certificado ainda pendentes.

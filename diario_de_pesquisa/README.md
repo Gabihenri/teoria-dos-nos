@@ -1,3 +1,5 @@
+- [Etapa 583-BN — restrição do quociente de Fox ao Sylow 5 — 16/12/2026](etapa-583bn-restricao-sylow5-fox-f5-2026-12-16.md) — ação de C5×C5, espaços fixos e coinvariantes; CI pendente.
+
 - [Etapa 583-BM — estrutura do quociente de Fox sobre F5 — 16/12/2026](etapa-583bm-estrutura-quociente-fox-f5-2026-12-16.md) — dimensão 1.579; invariantes 86, coinvariantes 75; não semissimplicidade do quociente certificada; CI 49700085151 aprovada.
 
 - [Etapa 583-BL — certificados construtivos no submódulo de Fox sobre F5 — 16/12/2026](etapa-583bl-certificados-construtivos-fox-f5-2026-12-16.md) — decomposição explícita das palavras candidatas e anulador dual; resultados dependem da CI.

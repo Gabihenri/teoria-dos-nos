@@ -29,7 +29,7 @@ jobs:
           github-token: ${{ secrets.GITHUB_TOKEN }}
           path: inputs
       - name: Verify minimal scalar fingerprints
-        run: python scripts/borromean_stage583cw_minimal_scalar_fingerprint.py --artifact-json inputs/borromean_stage583cv-structural-invariants-f5/borromean_stage583cv_structural_invariants_f5.json --source-artifact-zip-sha256 bded0360491db7ff77e19c2c876be5bd0fdb748341e134167941d022088e6790 --output-dir artifacts
+        run: python scripts/borromean_stage583cw_minimal_scalar_fingerprint.py --artifact-json inputs/borromean_stage583cv_structural_invariants_f5.json --source-artifact-zip-sha256 bded0360491db7ff77e19c2c876be5bd0fdb748341e134167941d022088e6790 --output-dir artifacts
       - name: Upload minimal fingerprint certificate
         uses: actions/upload-artifact@v4
         with:

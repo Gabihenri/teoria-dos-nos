@@ -268,6 +268,10 @@ Se uma conjectura permanecer aberta, isso não impede o fechamento editorial da 
 
 As referências clássicas e complementares, incluindo Kawauchi, Lickorish, Rolfsen, Ozsváth–Stipsicz–Szabó e fontes sobre o Borromeu, permanecem catalogadas em bibliografia/README.md.
 
+## 10. Complemento — propostas de nome
+
+As opções de título e suas justificativas foram registradas em [Propostas de nome para o estudo](propostas-de-nome-do-estudo-2026-12-16.md). A recomendação técnica é “Estrutura combinatório-algébrica das equações CC sobre \\(\\mathbb F_5\\): perfis de incidência, holonomias C8 e déficits de posto”, com subtítulo opcional que mencione a associação ao estudo do enlace de Borromeu. Nenhuma mudança de nome foi aplicada; a decisão pertence a Leandro.
+
 ## 9. Estado do marco
 
 Esta síntese registra o estado da pesquisa em 16/12/2026. As conjecturas não são promovidas a teoremas. Os cálculos matriciais não são promovidos a invariantes topológicos. A próxima retomada deve obedecer ao roteiro e ao critério de parada acima, sem abrir uma trilha alheia a este repositório.

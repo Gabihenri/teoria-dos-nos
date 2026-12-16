@@ -52,7 +52,7 @@ jobs:
                   b=result["I_W_C_given_h_bits"][h]
                   if b is not None:
                       ka={x["canonical_word"]:x["KL_contribution_bits"] for x in a["d8_contributions"]}
-                      kb={x["canonical_word"]:x["net_KL_contribution_bits"] for x in result["classes"]}
+                      kb={x["canonical_word"]:x["KL_contribution_bits_by_holonomy"][h] for x in result["classes"]}
                       for word in set(ka)|set(kb):
                           assert abs(ka.get(word,0.0)-kb.get(word,0.0))<1e-12, (group,h,word)
           print("AH.7.10 signed cell terms reconcile class-by-class with homologated AH.7.8.")

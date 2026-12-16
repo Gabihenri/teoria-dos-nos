@@ -14,7 +14,7 @@ class ChainRuleTests(unittest.TestCase):
         gm=[[0,0] for _ in range(30)]
         for c in (c1,c2,c3):
             for idx,v in c["cells"]: gm[idx//2][idx%2]+=int(v)
-        return {"components_with_paths":2,"joint_by_component_decompositions":[c1,c2],
+        return {"components_with_paths":3,"joint_by_component_decompositions":[c1,c2,c3],
                 "joint_global_30x2_decompositions":gm}
 
     def test_chain_rule_and_between_component_effect(self):

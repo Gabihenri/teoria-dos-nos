@@ -1,0 +1,39 @@
+name: Verify Stage 583-CZ.3-AB component graph invariants
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/borromean_stage583czab_component_invariants.cpp'
+      - '.github/workflows/verify-stage583czab.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  component-graph-invariants:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download audited Stage 583-CC equations
+        uses: actions/download-artifact@v4
+        with:
+          name: borromean-stage583cc-sparse-equations-f5
+          run-id: 49709895701
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: inputs
+      - name: Verify source archive
+        run: |
+          echo "ee23e3e54046911524a7f18a9c228cbf11f96c408e3dd92d1d7cf178245f4215  inputs/borromean_stage583cc_sparse_equations_f5.jsonl.gz" | sha256sum -c -
+      - name: Compile and execute component invariant census
+        run: |
+          mkdir -p artifacts
+          gzip -dc inputs/borromean_stage583cc_sparse_equations_f5.jsonl.gz > inputs/equations.jsonl
+          g++ -O3 -std=c++20 -pipe scripts/borromean_stage583czab_component_invariants.cpp -o /tmp/stage583czab
+          /tmp/stage583czab inputs/equations.jsonl > artifacts/borromean_stage583czab_component_invariants.json
+          python -m json.tool artifacts/borromean_stage583czab_component_invariants.json > /dev/null
+      - name: Upload component invariant certificate
+        uses: actions/upload-artifact@v4
+        with:
+          name: borromean-stage583czab-component-invariants
+          path: artifacts/borromean_stage583czab_component_invariants.json
+          if-no-files-found: error

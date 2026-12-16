@@ -32,7 +32,7 @@ jobs:
           mkdir -p artifacts
           gzip -dc inputs/borromean_stage583cc_sparse_equations_f5.jsonl.gz > inputs/equations.jsonl
           g++ -O3 -std=c++20 -march=native -pipe scripts/borromean_stage583cz3m_packed_endpoint_signatures.cpp -o /tmp/stage583cz3m
-          /tmp/stage583cz3m inputs/equations.jsonl | tee artifacts/borromean_stage583cz3m_packed_endpoint_signatures.json
+          /tmp/stage583cz3m inputs/equations.jsonl > artifacts/borromean_stage583cz3m_packed_endpoint_signatures.json
           python -m json.tool artifacts/borromean_stage583cz3m_packed_endpoint_signatures.json > /dev/null
       - name: Upload signature memory profile
         uses: actions/upload-artifact@v4
@@ -50,3 +50,5 @@ jobs:
 # component-local bounded-memory retry
 
 # corrected pair-level CSR offsets
+
+# propagate executable failure and verify output file

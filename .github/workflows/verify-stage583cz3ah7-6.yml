@@ -1,0 +1,45 @@
+name: Verify Stage 583-CZ.3-AH.7.6 chain-rule MI decomposition
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/analyze_stage583cz3ah7_6_chain_rule_mi.py"
+      - "scripts/tests/test_stage583cz3ah7_6_chain_rule_mi.py"
+      - ".github/workflows/verify-stage583cz3ah7-6.yml"
+  workflow_dispatch:
+
+permissions:
+  actions: read
+  contents: read
+
+jobs:
+  analyze-ah7-6:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run synthetic controls
+        run: python -m unittest discover -s scripts/tests -p "test_stage583cz3ah7_6_chain_rule_mi.py" -v
+      - name: Download validated AH.7.1 census
+        uses: actions/download-artifact@v4
+        with:
+          name: borromean-stage583cz3ah7-1-component-joint-census
+          run-id: 49803451685
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          repository: Gabihenri/teoria-dos-nos
+          path: inputs
+      - name: Compute chain-rule decomposition
+        run: |
+          mkdir -p artifacts
+          python scripts/analyze_stage583cz3ah7_6_chain_rule_mi.py inputs/borromean_stage583cz3ah7_1_component_joint_census.json --output artifacts/borromean_stage583cz3ah7_6_chain_rule_mi.json
+          python -m json.tool artifacts/borromean_stage583cz3ah7_6_chain_rule_mi.json > /dev/null
+          sha256sum artifacts/borromean_stage583cz3ah7_6_chain_rule_mi.json > artifacts/borromean_stage583cz3ah7_6_chain_rule_mi.sha256
+      - name: Upload reproducible AH.7.6 analysis
+        uses: actions/upload-artifact@v4
+        with:
+          name: borromean-stage583cz3ah7-6-chain-rule-mi
+          path: artifacts/borromean_stage583cz3ah7_6_chain_rule_mi.*
+          if-no-files-found: error

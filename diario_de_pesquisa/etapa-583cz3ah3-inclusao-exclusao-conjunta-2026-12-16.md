@@ -71,3 +71,18 @@ A execução `49781390203`, no commit `eeb19d3f6f7f65b3a495585a76bcefba78f8f16c`
 Link: https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49781390203
 
 A aprovação valida o núcleo genérico e os casos sintéticos. Não valida ainda a integração sobre os 35.294 componentes nem o censo conjunto real. A etapa AH.3 permanece parcialmente concluída, com o próximo trabalho concentrado na adaptação do enumerador AG e na auditoria de custo computacional.
+
+
+## 7. Reforço da auditoria do núcleo de referência
+
+Após a primeira aprovação sintética, acrescentei:
+- multiplicação protegida por aritmética de 128 bits, com erro explícito se o produto exceder `uint64_t`;
+- oito varreduras determinísticas sobre grades de coordenadas 3×3, cobrindo os 32 estados \((s,p)\);
+- registros repetidos na mesma coordenada/estado para verificar multiplicidades;
+- comparação célula a célula da tabela palavra D8 × classe de holonomia com o oráculo direto.
+
+A execução `49781625204`, no commit `cc437f8704b03d2c32bbd7b23c3073a4606dfa72`, terminou com **success**. Compilação com avisos estritos e testes do oráculo concluídos.
+
+Link: https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49781625204
+
+**Limite preservado:** essa CI aumenta a confiança no núcleo matemático de referência, mas ainda não é uma execução do censo global. O arquivo AG continua a usar marginais separadas para assinatura e proveniência; a substituição por uma acumulação conjunta no laço de produção permanece a tarefa central seguinte.

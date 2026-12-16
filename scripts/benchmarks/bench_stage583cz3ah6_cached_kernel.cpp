@@ -25,7 +25,8 @@ int main(){
  rows.insert(rows.end(),b.begin(),b.end());cols.insert(cols.end(),bc.begin(),bc.end());
  auto t0=Clock::now();const auto ca=ah6cache::CachedPath::build(rows,cols,ab,ae);const auto cb=ah6cache::CachedPath::build(rows,cols,bb,be);auto t1=Clock::now();
  constexpr int repeats=400;uint64_t checksum=0;
- auto r0=Clock::now();for(int k=0;k<repeats;++k){uint32_t afr=k%256,afc=(k*7)%256,bfr=(k*11)%256,bfc=(k*13)%256;auto x=ah3::packed_pair_state_census_sorted(rows,cols,ab,ae,afr,afc,bb,be,bfr,bfc);auto y=ah6cache::census(ca,cb,afr,afc,bfr,bfc);if(x!=y)return 3;checksum+=x[k%32][(k*3)%32];}auto r1=Clock::now();
+ for(int k=0;k<repeats;++k){uint32_t afr=k%256,afc=(k*7)%256,bfr=(k*11)%256,bfc=(k*13)%256;auto x=ah3::packed_pair_state_census_sorted(rows,cols,ab,ae,afr,afc,bb,be,bfr,bfc);auto y=ah6cache::census(ca,cb,afr,afc,bfr,bfc);if(x!=y){cerr<<"differential mismatch at repeat "<<k<<"\\n";return 3;}}
+ auto r0=Clock::now();for(int k=0;k<repeats;++k){uint32_t afr=k%256,afc=(k*7)%256,bfr=(k*11)%256,bfc=(k*13)%256;auto x=ah3::packed_pair_state_census_sorted(rows,cols,ab,ae,afr,afc,bb,be,bfr,bfc);checksum+=x[k%32][(k*3)%32];}auto r1=Clock::now();
  auto c0=Clock::now();for(int k=0;k<repeats;++k){uint32_t afr=k%256,afc=(k*7)%256,bfr=(k*11)%256,bfc=(k*13)%256;auto x=ah6cache::census(ca,cb,afr,afc,bfr,bfc);checksum+=x[k%32][(k*3)%32];}auto c1=Clock::now();
  const auto build_ms=chrono::duration<double,milli>(t1-t0).count();
  const auto ref_ms=chrono::duration<double,milli>(r1-r0).count();

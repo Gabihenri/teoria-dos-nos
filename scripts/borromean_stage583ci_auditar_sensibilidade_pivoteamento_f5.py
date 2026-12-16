@@ -46,5 +46,6 @@ def main():
       "symmetric_difference_count":len(A^D),
       "interpretation":"The two deterministic pivot orders select different free-coordinate charts: only 14,496 IDs coincide, while 81,876 IDs are exclusive to each order. This is pivot-order dependence of coordinate choices, not evidence that the kernel itself changes. The invariant nullity remains 96,372.",
       "scope_limit":"Compares coordinate charts selected by two pivot orders. It does not construct a canonical basis, identify invariant geometric subspaces, or prove nonlinear conjugacy."}
+    a.output.parent.mkdir(parents=True,exist_ok=True)
     a.output.write_text(json.dumps(cert,indent=2,sort_keys=True)+"\n");print(json.dumps(cert,sort_keys=True))
 if __name__=="__main__":main()

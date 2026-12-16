@@ -40,3 +40,5 @@ jobs:
           name: borromean-stage583cz3g-endpoint-pair-compression
           path: artifacts/borromean_stage583cz3g_endpoint_pair_compression.json
           if-no-files-found: error
+
+# explicit trigger for the full endpoint-pair aggregation run

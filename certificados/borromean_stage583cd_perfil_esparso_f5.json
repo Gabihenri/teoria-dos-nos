@@ -1,0 +1,19 @@
+{
+  "stage": "583-CD-sparsity-profile",
+  "field": "F5",
+  "columns": 791676,
+  "rows": 1629156,
+  "operators": {
+    "x": {"rows": 814303, "zero_coefficient_rows": 300955, "rhs_nonzero_rows": 310, "nonzero_coefficients": 1384372, "max_row_nonzeros": 53, "mean_row_nonzeros": 1.70007, "median_row_nonzeros": 2, "p90_row_nonzeros": 2, "p99_row_nonzeros": 16},
+    "y": {"rows": 814853, "zero_coefficient_rows": 301427, "rhs_nonzero_rows": 741, "nonzero_coefficients": 1599853, "max_row_nonzeros": 56, "mean_row_nonzeros": 1.963364, "median_row_nonzeros": 2, "p90_row_nonzeros": 2, "p99_row_nonzeros": 18}
+  },
+  "zero_coefficient_nonzero_rhs_rows": {"x": 0, "y": 0},
+  "isolated_columns": 4350,
+  "isolated_columns_by_displacement": {"4,4": 4350},
+  "nonisolated_columns": 787326,
+  "column_degree_max": 40,
+  "column_degree_mean": 3.769503,
+  "column_degree_quantiles": {"p50": 3, "p90": 7, "p99": 22, "p999": 32},
+  "total_coefficient_nonzeros": 2984225,
+  "interpretation": "Descriptive sparsity profile only. Zero columns are unconstrained by this exported matrix; no rank or consistency conclusion is asserted."
+}

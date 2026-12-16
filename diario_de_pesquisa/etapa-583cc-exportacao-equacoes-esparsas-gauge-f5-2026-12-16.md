@@ -1,0 +1,43 @@
+# Etapa 583-CC — exportação esparsa do sistema acoplado de gauge
+
+**Data:** 16/12/2026  
+**Estado:** implementação publicada; execução e homologação pela CI pendentes.
+
+## 1. Objetivo
+
+Gerar a representação coeficiente-a-coeficiente do sistema linearizado global sobre \\(\\mathbb F_5\\), usando a identidade única das 791.676 incógnitas estabelecida no catálogo 583-CB.
+
+## 2. Equações
+
+Para cada operador (G\in\{X,Y\}), cada bloco comparável proibido ((T,S)) e cada entrada escalar, exporta-se a equação correspondente a
+
+\[
+G[T,S]+\sum_U G[T,U]N[U,S]-\sum_U N[T,U]G[U,S]=0.
+\]
+
+Os coeficientes são reduzidos em \\(\\mathbb F_5\\). As duas famílias de operadores referenciam a mesma numeração global de colunas. Linhas sem coeficientes e com termo independente nulo também são preservadas.
+
+## 3. Ordenação e formato
+
+O fluxo é JSONL gzip, com uma linha por equação escalar. A ordenação é determinística: operador X antes de Y; depois células de destino/origem e coordenadas escalares em ordem lexicográfica. Cada registro inclui ID da linha, metadados celulares, lista esparsa \\( [\\text{coluna},\\text{coeficiente}] \\), termo independente e corpo.
+
+O manifesto registra totais por operador, contagem de não nulos e hashes SHA-256 do fluxo descompactado e do arquivo comprimido.
+
+## 4. Verificações estruturais esperadas
+
+A reconstrução parte dos módulos de Fox e das ações no quociente, sem depender de dimensões celulares presumidas em um certificado agregado. O script exige 1.579 dimensões totais, 791.676 colunas compartilhadas e 1.629.156 linhas escalares (814.303 para X e 814.853 para Y).
+
+## 5. Limites
+
+Esta etapa exporta o sistema, mas não executa eliminação. Não afirma posto, consistência, nulidade, dimensão afim nem existência de conjugador. A homologação depende da CI produzir o artefato e do hash ser reproduzível. O custo de armazenamento, tempo e memória deverá ser observado antes de qualquer escalonamento global.
+
+## 6. Reprodutibilidade
+
+- Script: `scripts/borromean_stage583cc_exportar_equacoes_esparsas_f5.py`.
+- Artefato: `artifacts/borromean_stage583cc_sparse_equations_f5.jsonl.gz`.
+- Manifesto: `artifacts/borromean_stage583cc_sparse_equations_f5.manifest.json`.
+- Workflow: `.github/workflows/verify-stage583cc.yml`.
+
+## 7. Ressalvas gerais
+
+Estudo em andamento. Não se faz alegação de originalidade, prioridade ou resultado inédito. A bibliografia permanece preliminar e requer auditoria específica antes de qualquer afirmação de novidade.

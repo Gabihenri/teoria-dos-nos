@@ -1,4 +1,4 @@
-- [Etapa 583-CW — fingerprint escalar mínimo das 26 classes](diario_de_pesquisa/etapa-583cw-fingerprint-escalar-minimo-classes-f5-2026-12-16.md) — verificador publicado; testa se (número de colunas, número de arestas) separa as 26 classes; CI pendente.
+- [Etapa 583-CW — fingerprint escalar mínimo das 26 classes](diario_de_pesquisa/etapa-583cw-fingerprint-escalar-minimo-classes-f5-2026-12-16.md) — homologada; CI 49727924538 aprovada; o par (número de colunas, número de arestas) distingue 26/26 classes.
 - [Etapa 583-CV — invariantes estruturais das classes exatas de componentes](diario_de_pesquisa/etapa-583cv-invariantes-estruturais-classes-exatas-f5-2026-12-16.md) — homologada; CI 49725445412 aprovada, artefato auditado; o histograma de graus do lado-coluna distingue as 26 classes.
 - [Etapa 583-CU — isomorfismo exato dos componentes bipartidos rotulados](diario_de_pesquisa/etapa-583cu-isomorfismo-exato-componentes-rotulados-f5-2026-12-16.md) — homologada; CI 49720789983 aprovada; 40.705 componentes em 22 coortes, 26 classes exatas globais (22 VF2 + 4 fingerprints singleton), 40.683 testemunhas verificadas independentemente.
 

@@ -1,0 +1,15 @@
+{
+  "stage": "583-CZ.3-L-exhaustive-endpoint-disjoint-pair-identity",
+  "status": "passed",
+  "run_id": 49737081374,
+  "job_id": 153216652424,
+  "commit": "823b5a8b416d4a8925f88aa118ddb16343b201d4",
+  "exhaustive_bipartite_4x4_graphs": 65536,
+  "random_rectangular_graphs": 900,
+  "seed": 5830312,
+  "exhaustive_valid_decompositions_sum": 73728,
+  "random_valid_decompositions_sum": 361940,
+  "identity": "After excluding internal vertices equal to opposite-path endpoints, disjoint path pairs = |P'||Q'| - shared internal rows - shared internal columns + shared internal row-column pairs.",
+  "oracle": "Direct path-pair enumeration with all four internal/endpoint vertex-disjointness constraints and both cross edges.",
+  "scope": "Exhaustive validation on 4x4 and randomized rectangular graphs only; no global disjoint-pair or C8 count."
+}

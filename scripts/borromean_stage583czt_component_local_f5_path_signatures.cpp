@@ -70,7 +70,7 @@ int main(int argc,char**argv){
   max_payload=max(max_payload,payload);sum_payload+=payload;total_paths+=comp_paths;total_pairs+=comp_pairs;
   global_max_mult=max(global_max_mult,comp_max_mult);
  }
- if(total_paths!=PATHS||total_pairs!=PAIRS||global_max_mult!=355){
+ if(signature_hist[1]+signature_hist[2]+signature_hist[3]+signature_hist[4]!=total_paths){cerr<<"signature histogram mismatch\\n";return 17;}\n if(total_paths!=PATHS||total_pairs!=PAIRS||global_max_mult!=355){
   cerr<<"global mismatch paths="<<total_paths<<" pairs="<<total_pairs<<" max="<<global_max_mult<<"\n";return 14;}
  struct rusage usage{};getrusage(RUSAGE_SELF,&usage);
  cout<<"{\"stage\":\"583-CZ.3-T-component-local-packed-F5-path-signatures\","

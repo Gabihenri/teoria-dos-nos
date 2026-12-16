@@ -1,3 +1,4 @@
+- [Etapa 583-CG — redução esparsa global exata sobre F5 — 16/12/2026](etapa-583cg-reducao-esparsa-global-f5-2026-12-16.md) — posto 695.304, nulidade 96.372; duas ordens concordantes; CI pendente.
 - [Etapa 583-CF — redução exata da componente não homogênea sobre F5 — 16/12/2026](etapa-583cf-reducao-componente-nao-homogenea-f5-2026-12-16.md) — posto local 42.079, nulidade local 7.202; sistema linear global consistente; posto/nulidade globais pendentes.
 - [Etapa 583-CE — decomposição em componentes do grafo bipartido sobre F5 — 16/12/2026](etapa-583ce-componentes-bipartidos-sistema-f5-2026-12-16.md) — 40.709 componentes independentes; RHS não nulo concentrado em uma única componente.
 - [Etapa 583-CD — auditoria independente dos artefatos esparsos sobre F5 — 16/12/2026](etapa-583cd-auditoria-independente-sistema-esparso-f5-2026-12-16.md) — auditoria cruzada independente aprovada; integridade e estrutura dos dados confirmadas.

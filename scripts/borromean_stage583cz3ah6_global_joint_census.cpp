@@ -173,16 +173,16 @@ int main(int argc,char**argv){
   max_paths=max(max_paths,cp);max_pairs=max(max_pairs,cq);max_joins=max(max_joins,joins);keep(top_join,{joins,cp,cq,root});top_hol.push_back({(cl14+cl23)/4,cl14/4,cl23/4,cp,cq,joins,root});
  }
  if(profile_real){
-   cout<<"{\\\"mode\\\":\\\"AH6_real_join_profile\\\",\\\"component_limit\\\":"<<profile_component_limit
-       <<",\\\"components_sampled\\\":"<<profile_components<<",\\\"joins_sampled\\\":"<<profile_joins
-       <<",\\\"reference_ns\\\":"<<profile_reference_ns<<",\\\"cached_ns_including_build\\\":"<<profile_cached_ns
-       <<",\\\"cache_hits\\\":"<<profile_cache_hits<<",\\\"cache_misses_builds\\\":"<<profile_cache_misses
-       <<",\\\"cache_evictions\\\":"<<profile_cache_evictions<<",\\\"max_component_cache_bytes\\\":"<<profile_cache_peak
-       <<",\\\"slice_a_min\\\":"<<(profile_joins?profile_min_a:0)<<",\\\"slice_a_max\\\":"<<profile_max_a
-       <<",\\\"slice_a_mean\\\":"<<(profile_joins?double(profile_sum_a)/profile_joins:0)
-       <<",\\\"slice_b_min\\\":"<<(profile_joins?profile_min_b:0)<<",\\\"slice_b_max\\\":"<<profile_max_b
-       <<",\\\"slice_b_mean\\\":"<<(profile_joins?double(profile_sum_b)/profile_joins:0)
-       <<",\\\"reference_to_cached_ratio\\\":"<<(profile_cached_ns?double(profile_reference_ns)/profile_cached_ns:0)<<"}\\n";
+   cout<<"{\"mode\":\"AH6_real_join_profile\",\"component_limit\":"<<profile_component_limit
+       <<",\"components_sampled\":"<<profile_components<<",\"joins_sampled\":"<<profile_joins
+       <<",\"reference_ns\":"<<profile_reference_ns<<",\"cached_ns_including_build\":"<<profile_cached_ns
+       <<",\"cache_hits\":"<<profile_cache_hits<<",\"cache_misses_builds\":"<<profile_cache_misses
+       <<",\"cache_evictions\":"<<profile_cache_evictions<<",\"max_component_cache_bytes\":"<<profile_cache_peak
+       <<",\"slice_a_min\":"<<(profile_joins?profile_min_a:0)<<",\"slice_a_max\":"<<profile_max_a
+       <<",\"slice_a_mean\":"<<(profile_joins?double(profile_sum_a)/profile_joins:0)
+       <<",\"slice_b_min\":"<<(profile_joins?profile_min_b:0)<<",\"slice_b_max\":"<<profile_max_b
+       <<",\"slice_b_mean\":"<<(profile_joins?double(profile_sum_b)/profile_joins:0)
+       <<",\"reference_to_cached_ratio\":"<<(profile_cached_ns?double(profile_reference_ns)/profile_cached_ns:0)<<"}\\n";
    return 0;
  }
  __uint128_t joint_total=0, joint_cols[2]={}, joint_rows[30]={};

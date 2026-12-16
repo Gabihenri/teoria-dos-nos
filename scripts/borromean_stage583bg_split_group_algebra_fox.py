@@ -239,7 +239,7 @@ def main():
     controls=[("R1",RELATORS[0]),("R2",RELATORS[1]),("R3",RELATORS[2]),("m1_R1_m1^-1",conjugate)]
     for a,b,d,basis in blocks:
         for name,word in controls:
-            deriv=derivatives_from_terms(make_terms(word,rep_matrices,rep_matrices,RHO_BD,RHO_BE),a,b,d,P)
+            deriv=derivatives_from_terms(make_terms(word,rep_matrices,rep_matrices,RHO_BD,RHO_BE,P),a,b,d,P)
             ok,_=vector_in_module(deriv,basis,P,d);assert ok,(name,a,b)
     neg_terms=make_terms((1,),rep_matrices,rep_matrices,RHO_BD,RHO_BE,P)
     negative_control_rejected=False

@@ -1,3 +1,4 @@
+- [Etapa 583-CL — graus de incidência das coordenadas livres estáveis — 16/12/2026](etapa-583cl-graus-incidencia-colunas-f5-2026-12-16.md) — contagem de incidências no sistema original; CI pendente.
 - [Etapa 583-CK — interseção de três cartas de coordenadas livres — 16/12/2026](etapa-583ck-intersecao-tres-pivoteamentos-f5-2026-12-16.md) — CI 49714095875 aprovada; interseção tripla de 7.829 IDs.
 - [Etapa 583-CJ — terceira ordem determinística de pivoteamento — 16/12/2026](etapa-583cj-terceira-ordem-pivoteamento-hash-f5-2026-12-16.md) — terceira heurística SHA-256 para testar estabilidade das coordenadas livres; CI pendente.
 - [Etapa 583-CI — sensibilidade das coordenadas livres à ordem de pivoteamento — 16/12/2026](etapa-583ci-sensibilidade-pivoteamento-f5-2026-12-16.md) — CI aprovada; interseção de 14.496 coordenadas livres entre duas ordens.

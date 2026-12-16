@@ -30,3 +30,13 @@ Não extrapolar para o censo integral antes de inspecionar o tempo medido, a mem
 ## Limite científico
 
 O alvo é a distribuição conjunta na matriz rotulada fornecida. As palavras L/R dependem da apresentação e rotulação da matriz; não são declaradas invariantes topológicas do enlace de Borromeu.
+## Resultado final — benchmark AH.6.1 aprovado
+
+- CI concluído com sucesso: run `49786006281` — https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49786006281.
+- Artefato ID `16993964471`; digest SHA-256 do ZIP `dbb86874141dd33880f4cdd458afe53333bc1de49f930bd38bbf0cf746777c09`.
+- SHA-256 do JSON interno `5f75ab2e40c67f728400c2d2663e6ddb60d3f67ec4f55e7dbb6405a8c4d20876`.
+- 10.000 joins reais processados pelo núcleo conjunto e reconciliados com as marginais AG; 64 joins pequenos confrontados célula a célula com enumeração direta 30×2.
+- Tempo acumulado medido do núcleo conjunto + classificação nos 10.000 joins: 24 ms. O baseline integral levou 664.099 ms e atingiu 1.155.884 KiB de RSS.
+- O baseline reproduziu 35.294 componentes, 188.735.227 caminhos, 41.436.748 pares de extremos, 747.421.394 junções candidatas, 629.743.355.272 decomposições e 157.435.838.818 ciclos C8.
+
+**Decisão:** a projeção linear de cerca de 30 minutos para o núcleo conjunto em todos os joins é apenas estimativa de capacidade, não resultado. Ela é suficientemente favorável para autorizar a tentativa AH.6 global, sujeita a timeout e reconciliações estritas.

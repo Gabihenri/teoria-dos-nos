@@ -136,7 +136,7 @@ def audit_group(items,reference):
         "components_with_positive":sum(z["positive_bits"]>0 for z in all_weighted.values()),
         "components_with_both_signs":sum(z["negative_bits"]<0 and z["positive_bits"]>0 for z in all_weighted.values()),
         "holonomy_strata":results,
-        "classes":sorted(wclasses.values(),key=lambda z:(-z["negative_bits"],z["profile_id"])),
+        "classes":sorted(wclasses.values(),key=lambda z:(z["N"],z["profile_id"])),
         "components_top_negative":sorted([z for z in all_weighted.values() if z["negative_bits"]<0],key=lambda z:(z["negative_bits"],z["root"]))[:50],
         "components_top_positive":sorted([z for z in all_weighted.values() if z["positive_bits"]>0],key=lambda z:(-z["positive_bits"],z["root"]))[:50]}
 GROUP_NAME="global"

@@ -44,3 +44,5 @@ jobs:
 # Full sparse input; exact path records retained in packed CSR, no cycle total asserted.
 
 # trigger exact packed-signature materialization
+
+# rerun after diagnostic instrumentation

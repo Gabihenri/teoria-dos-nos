@@ -1,0 +1,292 @@
+{
+  "stage": "583-BW",
+  "field": "F5",
+  "basis_dimension": 1579,
+  "sum_local_liftable_dimensions": 1526,
+  "sum_maximal_simultaneously_compatible_dimensions": 1518,
+  "sum_x_obstruction_ranks": 8,
+  "sum_y_obstruction_ranks": 8,
+  "criterion": "K_ij is the kernel of the paired (x,y) forbidden-coordinate obstruction modulo corrections in D_ij, with the BS/BT target splitting fixed. For each cell, the induced associated-graded maps x:G_ij->G_(i+1,j) and y:G_ij->G_(i,j+1) are tested on K_ij modulo K at the target. The paired rank is the rank of K_ij -> (G_x/K_x) direct-sum (G_y/K_y); its kernel is the largest subspace of K_ij whose two outgoing images both land in the corresponding target liftable subspaces. This is a compatibility test for the fixed splitting, not a proof of existence or nonexistence of a global gauge U.",
+  "cells": [
+    {
+      "cell": [
+        0,
+        0
+      ],
+      "local_liftable_dimension": 70,
+      "x_image_obstruction_rank_mod_K_target": 8,
+      "y_image_obstruction_rank_mod_K_target": 8,
+      "paired_compatibility_obstruction_rank": 8,
+      "maximal_subspace_compatible_with_both_actions": 62
+    },
+    {
+      "cell": [
+        0,
+        1
+      ],
+      "local_liftable_dimension": 62,
+      "x_image_obstruction_rank_mod_K_target": 0,
+      "y_image_obstruction_rank_mod_K_target": 0,
+      "paired_compatibility_obstruction_rank": 0,
+      "maximal_subspace_compatible_with_both_actions": 62
+    },
+    {
+      "cell": [
+        0,
+        2
+      ],
+      "local_liftable_dimension": 62,
+      "x_image_obstruction_rank_mod_K_target": 0,
+      "y_image_obstruction_rank_mod_K_target": 0,
+      "paired_compatibility_obstruction_rank": 0,
+      "maximal_subspace_compatible_with_both_actions": 62
+    },
+    {
+      "cell": [
+        0,
+        3
+      ],
+      "local_liftable_dimension": 71,
+      "x_image_obstruction_rank_mod_K_target": 0,
+      "y_image_obstruction_rank_mod_K_target": 0,
+      "paired_compatibility_obstruction_rank": 0,
+      "maximal_subspace_compatible_with_both_actions": 71
+    },
+    {
+      "cell": [
+        0,
+        4
+      ],
+      "local_liftable_dimension": 71,
+      "x_image_obstruction_rank_mod_K_target": 0,
+      "y_image_obstruction_rank_mod_K_target": 0,
+      "paired_compatibility_obstruction_rank": 0,
+      "maximal_subspace_compatible_with_both_actions": 71
+    },
+    {
+      "cell": [
+        1,
+        0
+      ],
+      "local_liftable_dimension": 63,
+      "x_image_obstruction_rank_mod_K_target": 0,
+      "y_image_obstruction_rank_mod_K_target": 0,
+      "paired_compatibility_obstruction_rank": 0,
+      "maximal_subspace_compatible_with_both_actions": 63
+    },
+    {
+      "cell": [
+        1,
+        1
+      ],
+      "local_liftable_dimension": 58,
+      "x_image_obstruction_rank_mod_K_target": 0,
+      "y_image_obstruction_rank_mod_K_target": 0,
+      "paired_compatibility_obstruction_rank": 0,
+      "maximal_subspace_compatible_with_both_actions": 58
+    },
+    {
+      "cell": [
+        1,
+        2
+      ],
+      "local_liftable_dimension": 58,
+      "x_image_obstruction_rank_mod_K_target": 0,
+      "y_image_obstruction_rank_mod_K_target": 0,
+      "paired_compatibility_obstruction_rank": 0,
+      "maximal_subspace_compatible_with_both_actions": 58
+    },
+    {
+      "cell": [
+        1,
+        3
+      ],
+      "local_liftable_dimension": 58,
+      "x_image_obstruction_rank_mod_K_target": 0,
+      "y_image_obstruction_rank_mod_K_target": 0,
+      "paired_compatibility_obstruction_rank": 0,
+      "maximal_subspace_compatible_with_both_actions": 58
+    },
+    {
+      "cell": [
+        1,
+        4
+      ],
+      "local_liftable_dimension": 58,
+      "x_image_obstruction_rank_mod_K_target": 0,
+      "y_image_obstruction_rank_mod_K_target": 0,
+      "paired_compatibility_obstruction_rank": 0,
+      "maximal_subspace_compatible_with_both_actions": 58
+    },
+    {
+      "cell": [
+        2,
+        0
+      ],
+      "local_liftable_dimension": 63,
+      "x_image_obstruction_rank_mod_K_target": 0,
+      "y_image_obstruction_rank_mod_K_target": 0,
+      "paired_compatibility_obstruction_rank": 0,
+      "maximal_subspace_compatible_with_both_actions": 63
+    },
+    {
+      "cell": [
+        2,
+        1
+      ],
+      "local_liftable_dimension": 58,
+      "x_image_obstruction_rank_mod_K_target": 0,
+      "y_image_obstruction_rank_mod_K_target": 0,
+      "paired_compatibility_obstruction_rank": 0,
+      "maximal_subspace_compatible_with_both_actions": 58
+    },
+    {
+      "cell": [
+        2,
+        2
+      ],
+      "local_liftable_dimension": 58,
+      "x_image_obstruction_rank_mod_K_target": 0,
+      "y_image_obstruction_rank_mod_K_target": 0,
+      "paired_compatibility_obstruction_rank": 0,
+      "maximal_subspace_compatible_with_both_actions": 58
+    },
+    {
+      "cell": [
+        2,
+        3
+      ],
+      "local_liftable_dimension": 58,
+      "x_image_obstruction_rank_mod_K_target": 0,
+      "y_image_obstruction_rank_mod_K_target": 0,
+      "paired_compatibility_obstruction_rank": 0,
+      "maximal_subspace_compatible_with_both_actions": 58
+    },
+    {
+      "cell": [
+        2,
+        4
+      ],
+      "local_liftable_dimension": 58,
+      "x_image_obstruction_rank_mod_K_target": 0,
+      "y_image_obstruction_rank_mod_K_target": 0,
+      "paired_compatibility_obstruction_rank": 0,
+      "maximal_subspace_compatible_with_both_actions": 58
+    },
+    {
+      "cell": [
+        3,
+        0
+      ],
+      "local_liftable_dimension": 63,
+      "x_image_obstruction_rank_mod_K_target": 0,
+      "y_image_obstruction_rank_mod_K_target": 0,
+      "paired_compatibility_obstruction_rank": 0,
+      "maximal_subspace_compatible_with_both_actions": 63
+    },
+    {
+      "cell": [
+        3,
+        1
+      ],
+      "local_liftable_dimension": 58,
+      "x_image_obstruction_rank_mod_K_target": 0,
+      "y_image_obstruction_rank_mod_K_target": 0,
+      "paired_compatibility_obstruction_rank": 0,
+      "maximal_subspace_compatible_with_both_actions": 58
+    },
+    {
+      "cell": [
+        3,
+        2
+      ],
+      "local_liftable_dimension": 58,
+      "x_image_obstruction_rank_mod_K_target": 0,
+      "y_image_obstruction_rank_mod_K_target": 0,
+      "paired_compatibility_obstruction_rank": 0,
+      "maximal_subspace_compatible_with_both_actions": 58
+    },
+    {
+      "cell": [
+        3,
+        3
+      ],
+      "local_liftable_dimension": 58,
+      "x_image_obstruction_rank_mod_K_target": 0,
+      "y_image_obstruction_rank_mod_K_target": 0,
+      "paired_compatibility_obstruction_rank": 0,
+      "maximal_subspace_compatible_with_both_actions": 58
+    },
+    {
+      "cell": [
+        3,
+        4
+      ],
+      "local_liftable_dimension": 58,
+      "x_image_obstruction_rank_mod_K_target": 0,
+      "y_image_obstruction_rank_mod_K_target": 0,
+      "paired_compatibility_obstruction_rank": 0,
+      "maximal_subspace_compatible_with_both_actions": 58
+    },
+    {
+      "cell": [
+        4,
+        0
+      ],
+      "local_liftable_dimension": 73,
+      "x_image_obstruction_rank_mod_K_target": 0,
+      "y_image_obstruction_rank_mod_K_target": 0,
+      "paired_compatibility_obstruction_rank": 0,
+      "maximal_subspace_compatible_with_both_actions": 73
+    },
+    {
+      "cell": [
+        4,
+        1
+      ],
+      "local_liftable_dimension": 58,
+      "x_image_obstruction_rank_mod_K_target": 0,
+      "y_image_obstruction_rank_mod_K_target": 0,
+      "paired_compatibility_obstruction_rank": 0,
+      "maximal_subspace_compatible_with_both_actions": 58
+    },
+    {
+      "cell": [
+        4,
+        2
+      ],
+      "local_liftable_dimension": 58,
+      "x_image_obstruction_rank_mod_K_target": 0,
+      "y_image_obstruction_rank_mod_K_target": 0,
+      "paired_compatibility_obstruction_rank": 0,
+      "maximal_subspace_compatible_with_both_actions": 58
+    },
+    {
+      "cell": [
+        4,
+        3
+      ],
+      "local_liftable_dimension": 58,
+      "x_image_obstruction_rank_mod_K_target": 0,
+      "y_image_obstruction_rank_mod_K_target": 0,
+      "paired_compatibility_obstruction_rank": 0,
+      "maximal_subspace_compatible_with_both_actions": 58
+    },
+    {
+      "cell": [
+        4,
+        4
+      ],
+      "local_liftable_dimension": 58,
+      "x_image_obstruction_rank_mod_K_target": 0,
+      "y_image_obstruction_rank_mod_K_target": 0,
+      "paired_compatibility_obstruction_rank": 0,
+      "maximal_subspace_compatible_with_both_actions": 58
+    }
+  ],
+  "input_sha256": "819e2bd7e174b803576aa201c905b01dbcd073ad8f4f02fcdd7354744ebfb533",
+  "workflow_run": 49706339316,
+  "artifact_id": 16958051058,
+  "artifact_sha256": "sha256:714c05275d81e994a0e4c8103fa2630487f7e366adb8bdf1b34cf2fd60cccead",
+  "note": "A first CI execution exposed a reduction-order bug in quotienting by the correction image; the reducer was corrected to eliminate every pivot, and this final certificate comes from the subsequent successful run."
+}

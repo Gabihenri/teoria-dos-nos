@@ -1,0 +1,30 @@
+name: Verify Stage 583-CA
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/borromean_stage583ca_perfil_graduado_f5.py'
+      - 'certificados/borromean_stage583bz_triangular_gauge_f5.json'
+      - '.github/workflows/verify-stage583ca.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify-stage583ca:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify graded dependency profile
+        run: python scripts/borromean_stage583ca_perfil_graduado_f5.py
+      - name: Upload certificate
+        uses: actions/upload-artifact@v4
+        with:
+          name: borromean-stage583ca-perfil-graduado-f5
+          path: certificados/borromean_stage583ca_perfil_graduado_f5.json
+          if-no-files-found: error

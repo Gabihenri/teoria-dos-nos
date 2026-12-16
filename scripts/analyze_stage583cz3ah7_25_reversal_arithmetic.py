@@ -9,6 +9,7 @@ EXPECTED={
  "ab":"52a3325da87e0431f07e3372aa9674aa12b0012f007a7774d4cccd61d24cbeb1",
  "ah716":"b219e7d95db048f49ccf0e33838918126999a160c6de1b6b3435182238850206",
  "ah717":"68f84e025d509e949ad634f284c957a9df1582a618883943cc26c7fe37a3801c",
+ "ah720":"22458ed3535cfdacafb4f2dabbe6a54809a35896dd2c1eafd55b56cb95a36cd8",
  "ah724":"91c003ad665e701a807944cc6d5187df62f2e82d3eb59d6635424b7268530ed4",
 }
 HOLONOMIES=("{1,4}","{2,3}")
@@ -35,7 +36,7 @@ def log2ratio(a,b):
  if a<=0 or b<=0:raise ValueError("log ratio requires positive counts")
  return math.log2(a/b)
 
-def analyze(ah71,ab,ah716,ah717,ah724):
+def analyze(ah71,ab,ah716,ah717,ah720,ah724):
  if ah724.get("status")!="validated" or ah724.get("stage")!="AH.7.24":raise ValueError("AH.7.24 reference invalid")
  classes=ah718.prepare_classes(ah71,ab,ah716,ah717)
  by_root={}
@@ -50,9 +51,8 @@ def analyze(ah71,ab,ah716,ah717,ah724):
   totals[h]=sum(by_root[r]["matrix"][w][hi] for r in roots for w in range(30))
   rows[h]=[sum(by_root[r]["matrix"][w][hi] for r in roots) for w in range(30)]
   cols[h]={r:sum(by_root[r]["matrix"][w][hi] for w in range(30)) for r in roots}
- words=ah724["global"]["D8_word_transition_counts"]
- # Recover canonical word order from the 30-element map, and use exact target words.
- if len(words)!=30:raise ValueError("AH.7.24 D8 word map invalid")
+ words=ah720["D8_class_order"]
+ if len(words)!=30:raise ValueError("AH.7.20 D8 class order invalid")
  results=[]
  for (root,word),expected_transition in EXPECTED_REVERSALS.items():
   meta=by_root[root]
@@ -60,8 +60,7 @@ def analyze(ah71,ab,ah716,ah717,ah724):
    raise ValueError("reversal component is not in expected singleton class")
   # Matrix order follows AH.7.20 D8_class_order, stored in AH.7.24 class audit.
   # Find the word index by its key in the transition map; insertion order is preserved by JSON.
-  word_order=list(words.keys())
-  wi=word_order.index(word)
+  wi=words.index(word)
   factors={}
   for hi,h in enumerate(HOLONOMIES):
    n=meta["matrix"][wi][hi];N=totals[h];nw=rows[h][wi];nc=cols[h][root]
@@ -95,16 +94,16 @@ def analyze(ah71,ab,ah716,ah717,ah724):
    if abs(x["by_holonomy"][h]["signed_KL_term_bits"]-rr[key])>1e-12:
     raise ValueError("AH.7.24 signed contribution reconciliation failed")
  return {"status":"validated","stage":"AH.7.25",
-  "sources":{"AH.7.1":EXPECTED["ah71"],"583-AB":EXPECTED["ab"],"AH.7.16":EXPECTED["ah716"],"AH.7.17":EXPECTED["ah717"],"AH.7.24":EXPECTED["ah724"]},
+  "sources":{"AH.7.1":EXPECTED["ah71"],"583-AB":EXPECTED["ab"],"AH.7.16":EXPECTED["ah716"],"AH.7.17":EXPECTED["ah717"],"AH.7.20":EXPECTED["ah720"],"AH.7.24":EXPECTED["ah724"]},
   "formula":"sign(k)=sign(log2 R), R=n_joint*N_total/(n_word*n_component), since n_joint/N_total>0. Delta log2 R = log2(n_joint14/n_joint23)+log2(N14/N23)-log2(n_word14/n_word23)-log2(n_component14/n_component23).",
   "component_count":len(roots),"reversal_count":len(results),"reversals":results,
   "interpretation_limit":"Exact arithmetic decomposition for the four previously identified cells in this finite weighted census. It does not establish causal or topological interpretation, significance, or universality."}
 
 def main():
  p=argparse.ArgumentParser()
- for n in ("ah71","ab","ah716","ah717","ah724"):p.add_argument("--"+n,type=Path,required=True)
+ for n in ("ah71","ab","ah716","ah717","ah720","ah724"):p.add_argument("--"+n,type=Path,required=True)
  p.add_argument("--output",type=Path,required=True);a=p.parse_args()
- d=analyze(*(load_json(getattr(a,n),n) for n in ("ah71","ab","ah716","ah717","ah724")))
+ d=analyze(*(load_json(getattr(a,n),n) for n in ("ah71","ab","ah716","ah717","ah720","ah724")))
  a.output.parent.mkdir(parents=True,exist_ok=True);a.output.write_text(json.dumps(d,indent=2,sort_keys=True)+"\n")
  print(json.dumps({"status":d["status"],"reversals":[{"root":x["component_root"],"word":x["word"],"transition":x["transition"],"R14":x["by_holonomy"][HOLONOMIES[0]]["ratio_R"],"R23":x["by_holonomy"][HOLONOMIES[1]]["ratio_R"],"factorization":x["factorization_H14_minus_H23"]} for x in d["reversals"]]},sort_keys=True))
 if __name__=="__main__":main()

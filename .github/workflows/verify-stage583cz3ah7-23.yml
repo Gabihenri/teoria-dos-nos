@@ -25,7 +25,7 @@ jobs:
         with:
           name: borromean-stage583cz3ah7-20-class-d8-kl-decomposition
           run-id: 49914222969
-          github-token: \${{ secrets.GITHUB_TOKEN }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
           repository: Gabihenri/teoria-dos-nos
           path: inputs-ah720
       - name: Compare signed terms across holonomies

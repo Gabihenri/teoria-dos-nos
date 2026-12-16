@@ -1,7 +1,7 @@
 # Etapa 583-CC — exportação esparsa do sistema acoplado de gauge
 
 **Data:** 16/12/2026  
-**Estado:** entrada arquivada restaurada e hash-gate incorporado ao workflow; auditoria independente de JSONL adicionada ao exportador; execução CI e artefato ainda não confirmados; etapa não homologada.
+**Estado:** homologada; CI 49709895701 aprovada, artefato gerado e submetido à auditoria cruzada independente da Etapa 583-CD.
 
 ## 1. Objetivo
 

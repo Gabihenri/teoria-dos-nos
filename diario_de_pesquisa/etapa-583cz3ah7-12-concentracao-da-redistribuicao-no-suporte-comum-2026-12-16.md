@@ -13,11 +13,11 @@ Para cada grupo, classe D8 e sinal, tomar os vetores positivos (ou negativos em 
 
 Definir:
 - discrepância direcional `delta_c = p'_c - q'_c`;
-- massa de discrepância por componente `d_c = |delta_c|/2`;
-- TV condicional `TV_I = sum_c d_c`;
+- atribuição simétrica de TV por componente `d_c = |delta_c|/2`, cuja soma é `TV_I`;
+- excesso direcional de H={1,4}: `max(delta_c,0)`; excesso direcional de H={2,3}: `max(-delta_c,0)`; cada soma direcional, separadamente, é igual a `TV_I`;
 - log-razão `r_c = log2(p'_c/q'_c)`.
 
-Separar componentes com delta positivo (maior peso relativo em H={1,4}) e negativo (maior peso relativo em H={2,3}). Para cada direção, a soma das discrepâncias absolutas dividida por dois deve reconciliar com TV_I.
+Separar componentes com delta positivo (maior peso relativo em H={1,4}) e negativo (maior peso relativo em H={2,3}). A concentração de cada direção usa o excesso não dividido por dois; a atribuição simétrica por componente usa `d_c`.
 
 ## Métricas
 

@@ -81,7 +81,8 @@ def analyze(data):
         "C8_zero_components":empty,"C8_positive_zero_local_MI_components":zero_nonempty,
         "positive_local_MI_components":positive,
         "zero_MI_support_signatures":profiles,
-        "support_pattern_count":len({(tuple(x["D8_support"]),tuple(x["holonomy_support"])) for x in profiles}),\n        "exact_matrix_signature_count":len(profiles),
+        "support_pattern_count":len({(tuple(x["D8_support"]),tuple(x["holonomy_support"])) for x in profiles}),
+        "exact_matrix_signature_count":len(profiles),
         "interpretation_limit":"Exact support-pattern census for this finite labelled matrix. No IID, causal, or topological-invariance inference."
     }
 

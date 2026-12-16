@@ -82,7 +82,17 @@ int main(int argc,char**argv){
  vector<Top>top_join;vector<HolTop>top_hol;auto t0=chrono::steady_clock::now();
  vector<uint32_t>profile_order;
  if(profile_real){for(uint32_t r=0;r<N;++r)if(!comp_cols[r].empty())profile_order.push_back(r);
-   sort(profile_order.begin(),profile_order.end(),[&](uint32_t a,uint32_t b){return comp_cols[a].size()!=comp_cols[b].size()?comp_cols[a].size()>comp_cols[b].size():a<b;});}
+   sort(profile_order.begin(),profile_order.end(),[&](uint32_t a,uint32_t b){return comp_cols[a].size()!=comp_cols[b].size()?comp_cols[a].size()>comp_cols[b].size():a<b;});
+   if(profile_order.size()>profile_component_limit){
+     vector<uint32_t> stratified;stratified.reserve(profile_component_limit);
+     for(u64 k=0;k<profile_component_limit;++k){
+       const auto idx=profile_component_limit==1?0:
+         static_cast<size_t>((static_cast<__uint128_t>(k)*(profile_order.size()-1))/(profile_component_limit-1));
+       stratified.push_back(profile_order[idx]);
+     }
+     profile_order.swap(stratified);
+   }
+ }
  for(uint64_t order=0;order<(profile_real?profile_order.size():N);++order){if(profile_real&&profile_components>=profile_component_limit)break;
   const uint32_t root=profile_real?profile_order[order]:static_cast<uint32_t>(order);const auto&cols=comp_cols[root];if(cols.empty())continue;u64 cp=0,cq=0;
   for(uint32_t c0:cols){touched.clear();for(auto [rm,a]:cn[c0])for(auto [cm,b]:rn[rm])if(cm!=c0)for(auto [r0,z]:cn[cm])if(r0!=rm){if(!cnt[r0])touched.push_back(r0);if(cnt[r0]==UINT16_MAX)return 8;++cnt[r0];}for(uint32_t r0:touched){cp+=cnt[r0];++cq;cnt[r0]=0;}}

@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - 'scripts/borromean_stage583cb_catalogo_colunas_gauge_f5.py'
+      - 'certificados/stage583bg_inputs.txt.gz.b64'
       - 'certificados/borromean_stage583bz_triangular_gauge_f5.json'
       - '.github/workflows/verify-stage583cb.yml'
   workflow_dispatch:
@@ -20,6 +21,11 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - name: Restore exact archived Stage 583-BG input
+        run: |
+          base64 -d certificados/stage583bg_inputs.txt.gz.b64 | gzip -d > stage583bg_inputs.txt
+          test "$(head -n 1 stage583bg_inputs.txt)" = "612"
+          test "$(sha256sum stage583bg_inputs.txt | cut -d ' ' -f 1)" = "819e2bd7e174b803576aa201c905b01dbcd073ad8f4f02fcdd7354744ebfb533"
       - name: Build deterministic shared-column catalogue
         run: python scripts/borromean_stage583cb_catalogo_colunas_gauge_f5.py
       - name: Upload catalogue and manifest

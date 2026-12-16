@@ -1095,3 +1095,5 @@ Cada resultado será classificado como definição, exemplo, conjectura, evidên
 - Lema algébrico C8: {1,4} são os quadrados não nulos de F5 e {2,3} os não quadrados; a diferença C8_{1,4}−C8_{2,3} é um saldo de caráter quadrático sobre as decomposições válidas, dividido por quatro. Não há ainda prova universal de positividade.
 
 - Obstrução: rotação e reversão diédricas de um ciclo preservam o caráter quadrático (na reversão, h→h⁻¹ e χ(h⁻¹)=χ(h)); portanto não dão involução sinal-reversora. Procurar operações entre decomposições distintas.
+
+- CI AC concluída e certificado inspecionado: run 49768698463, artifact 16983948438, SHA-256 219e8a71957b06802b22c3d0866ed6b36674a3db9ecd0dc25d3d00bb4d734b04. 25/25 assinaturas com par C8 único; 35.294 componentes reconciliados. Homologação computacional, não prova universal.

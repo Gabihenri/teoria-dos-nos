@@ -67,7 +67,7 @@ int main(int argc,char**argv){
  <<",\"top_four_components_by_candidate_joins\":[";
  for(size_t i=0;i<top_join.size();++i){if(i)cout<<",";cout<<"{\"candidate_joins\":"<<top_join[i].value<<",\"paths\":"<<top_join[i].paths<<",\"endpoint_pairs\":"<<top_join[i].pairs<<",\"C8\":"<<top_join[i].cycles<<"}";}
  cout<<"],\"top_four_components_by_paths\":[";
- for(size_t i=0;i<top_paths.size();++i){if(i)cout<<",";cout<<"{\"paths\":"<<top_paths[i].paths<<",\"candidate_joins\":"<<top_paths[i].value<<",\"endpoint_pairs\":"<<top_paths[i].pairs<<",\"C8\":"<<top_paths[i].cycles<<"}";}
+ for(size_t i=0;i<top_paths.size();++i){if(i)cout<<",";cout<<"{\"paths\":"<<top_paths[i].paths<<",\"endpoint_pairs\":"<<top_paths[i].pairs<<",\"C8\":"<<top_paths[i].cycles<<"}";}
  cout<<"],\"filtered_products_all_components\":"<<base_sum<<",\"shared_rows_all_components\":"<<sr_sum<<",\"shared_columns_all_components\":"<<sc_sum<<",\"shared_both_all_components\":"<<sb_sum
  <<",\"elapsed_ms\":"<<ms<<",\"peak_rss_KiB\":"<<ru.ru_maxrss
  <<",\"method\":\"Component-local CSR path signatures; two sorted indexes per endpoint pair; exact endpoint filtering and row/column/exact-pair inclusion-exclusion over every candidate join. First 10000 joins checked by direct oracle.\","

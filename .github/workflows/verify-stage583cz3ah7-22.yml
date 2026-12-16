@@ -25,7 +25,7 @@ jobs:
         with:
           name: borromean-stage583cz3ah7-1-component-joint-census
           run-id: 49803451685
-          github-token: \${{ secrets.GITHUB_TOKEN }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
           repository: Gabihenri/teoria-dos-nos
           path: inputs-ah71
       - name: Download 583-AB structural census
@@ -33,7 +33,7 @@ jobs:
         with:
           name: borromean-stage583czab-component-invariants
           run-id: 49766437176
-          github-token: \${{ secrets.GITHUB_TOKEN }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
           repository: Gabihenri/teoria-dos-nos
           path: inputs-ab
       - name: Download AH.7.16 exact class bijection
@@ -41,7 +41,7 @@ jobs:
         with:
           name: borromean-stage583cz3ah7-16-profile-isomorphism-bijection
           run-id: 49910985832
-          github-token: \${{ secrets.GITHUB_TOKEN }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
           repository: Gabihenri/teoria-dos-nos
           path: inputs-ah716
       - name: Download AH.7.17 matrix invariance
@@ -49,7 +49,7 @@ jobs:
         with:
           name: borromean-stage583cz3ah7-17-c8-matrix-class-invariance
           run-id: 49911648969
-          github-token: \${{ secrets.GITHUB_TOKEN }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
           repository: Gabihenri/teoria-dos-nos
           path: inputs-ah717
       - name: Download AH.7.20 signed class-D8 decomposition
@@ -57,7 +57,7 @@ jobs:
         with:
           name: borromean-stage583cz3ah7-20-class-d8-kl-decomposition
           run-id: 49914222969
-          github-token: \${{ secrets.GITHUB_TOKEN }}
+          github-token: ${{ secrets.GITHUB_TOKEN }}
           repository: Gabihenri/teoria-dos-nos
           path: inputs-ah720
       - name: Recompute signed terms by individual component

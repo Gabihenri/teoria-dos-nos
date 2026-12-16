@@ -20,3 +20,7 @@ jobs:
         run: g++ -O2 -std=c++20 -Wall -Wextra -Werror -pedantic scripts/tests/test_stage583cz3ah6_cached_kernel.cpp -o /tmp/ah6-cache-test
       - name: Run 32x32 and 30x2 differential tests
         run: /tmp/ah6-cache-test
+      - name: Compile paired synthetic benchmark
+        run: g++ -O3 -std=c++20 -Wall -Wextra -Werror -pedantic scripts/benchmarks/bench_stage583cz3ah6_cached_kernel.cpp -o /tmp/ah6-cache-bench
+      - name: Run paired benchmark with differential guard
+        run: /tmp/ah6-cache-bench

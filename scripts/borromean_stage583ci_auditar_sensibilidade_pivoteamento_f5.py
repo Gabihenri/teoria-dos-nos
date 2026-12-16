@@ -20,7 +20,7 @@ def read_archive(path):
         assert len(rows)==summary["orders"][order]["nullity"]
         assert [r["column_id"] for r in rows]==sorted(r["column_id"] for r in rows)
         sets[order]={r["column_id"]:tuple(r["displacement"]) for r in rows}
-        digest=hashlib.sha256(b"".join((json.dumps({"column_id":r["column_id"],"displacement":r["displacement"]},separators=(",",":"))+"\\n").encode() for r in rows)).hexdigest()
+        digest=hashlib.sha256(b"".join((json.dumps({"column_id":r["column_id"],"displacement":r["displacement"]},sort_keys=True,separators=(",",":"))+"\\n").encode() for r in rows)).hexdigest()
         assert digest==summary["orders"][order]["free_columns_uncompressed_sha256"]
     return summary,sets
 

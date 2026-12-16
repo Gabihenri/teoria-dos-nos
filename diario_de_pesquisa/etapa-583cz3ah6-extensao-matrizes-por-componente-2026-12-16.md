@@ -26,3 +26,6 @@ O artefato global AH.6 originalmente preserva somente a matriz agregada 30×2. I
 ## Limites
 
 Esta branch não altera `main`, não modifica a execução AH.6 já em andamento e não produz resultados empíricos. A divisão por quatro por célula e componente é uma condição a testar, não uma conclusão assumida. A associação permanece descritiva da matriz rotulada e da apresentação adotada.
+## Verificação de compilação
+
+Workflow: `49789757328` — compilação C++20 da serialização por componente e testes sintéticos AH.7 concluídos com sucesso. Isso valida compilação e controles sintéticos, mas não executa o censo integral nem verifica ainda a divisibilidade local por quatro ou a reconciliação empírica das matrizes.

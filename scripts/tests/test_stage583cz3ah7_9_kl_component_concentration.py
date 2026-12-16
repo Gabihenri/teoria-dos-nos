@@ -5,9 +5,9 @@ ah79=importlib.util.module_from_spec(SPEC); SPEC.loader.exec_module(ah79)
 
 class ComponentConcentrationTests(unittest.TestCase):
     def test_signed_terms_and_positive_only_concentration(self):
-        items=[(10,[[50,0]]+[[0,0] for _ in range(29)]),(20,[[0,50]]+[[0,0] for _ in range(29)])]
-        # Add a second D8 class to make the class/component association nontrivial.
-        items[0][1][1][0]=40; items[1][1][1][1]=10
+        items=[(10,[[50,0]]+[[0,0] for _ in range(29)]),(20,[[50,0]]+[[0,0] for _ in range(29)])]
+        # Add a second D8 class with a different component profile, in the same holonomy stratum.
+        items[0][1][1][0]=40; items[1][1][1][0]=10
         result=ah79.analyze_group(items)["holonomy_strata"][0]["classes"]
         row=next(x for x in result if x["class_index"]==0)
         self.assertGreater(row["positive_cell_contribution_sum_bits"],0)

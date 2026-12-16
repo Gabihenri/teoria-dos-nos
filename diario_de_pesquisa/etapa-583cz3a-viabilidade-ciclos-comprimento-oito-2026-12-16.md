@@ -23,11 +23,11 @@ Reconstruindo a fonte auditada 583-CC:
 - arestas: 2.984.225;
 - maior grau do lado das equações: 56;
 - maior grau do lado das incógnitas: 40;
-- caminhos simples orientados de comprimento quatro, pelo lado das equações: **4.773.931.382**;
-- caminhos simples orientados de comprimento quatro, pelo lado das incógnitas: **4.773.931.382**;
+- caminhos simples orientados de comprimento quatro, pelo lado das equações: **2.386.965.691**;
+- caminhos simples orientados de comprimento quatro, pelo lado das incógnitas: **2.386.965.691**;
 - caminhos não orientados por lado: **2.386.965.691**.
 
-O máximo de caminhos orientados com centro fixo foi 927.680 no lado das equações; o certificado CI registrará também o máximo do lado das incógnitas.
+A soma nos dois lados é 4.773.931.382 caminhos orientados. O máximo de caminhos orientados com centro fixo será registrado no certificado CI.
 
 ## Consequência metodológica
 

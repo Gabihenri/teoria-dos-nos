@@ -31,7 +31,29 @@ static void check(vector<uint64_t> a,vector<uint64_t> b,uint32_t afr,uint32_t af
  const auto e12=uint8_t(1),e21=uint8_t(2),bit12=uint8_t(1),bit21=uint8_t(0);
  if(ah3::classify(ref,e12,bit12,e21,bit21)!=ah3::classify(got,e12,bit12,e21,bit21)){cerr<<"30x2 mismatch\\n";abort();}
 }
+
+static void check_component_cache(){
+ vector<uint64_t> rows={
+  pack(1,1,1,0),pack(1,2,2,1),pack(2,1,3,2),pack(2,2,4,3),
+  pack(3,3,1,4),pack(3,4,2,5),pack(4,3,3,6),pack(4,4,4,7),
+  pack(5,5,1,0),pack(5,6,2,1),pack(6,5,3,2),pack(6,6,4,3)};
+ sort(rows.begin(),rows.end(),rowcmp);
+ vector<uint64_t> cols=rows;sort(cols.begin(),cols.end(),colcmp);
+ ah6cache::ComponentCache cache(1<<20);
+ const auto first=ah6cache::census_slices(cache,10,0,4,1,1,20,4,8,2,2,rows,cols);
+ const auto second=ah6cache::census_slices(cache,10,0,4,1,2,20,4,8,2,1,rows,cols);
+ const auto ref=ah3::packed_pair_state_census_sorted(rows,cols,0,4,1,2,4,8,2,1);
+ if(second!=ref||cache.builds()!=2||cache.hits()!=2||cache.retained_bytes()==0)
+   throw runtime_error("AH.6 component cache reuse failed");
+ (void)first;
+ ah6cache::ComponentCache no_store(1);
+ (void)ah6cache::census_slices(no_store,10,0,4,1,1,20,4,8,2,2,rows,cols);
+ (void)ah6cache::census_slices(no_store,10,0,4,1,2,20,4,8,2,1,rows,cols);
+ if(no_store.builds()!=4||no_store.retained_bytes()!=0)
+   throw runtime_error("AH.6 byte-budget bypass failed");
+}
 int main(){
+ check_component_cache();
  check({pack(1,1,1,0),pack(1,1,2,1),pack(1,2,3,2),pack(2,1,4,3),pack(2,2,1,4),pack(3,3,2,5)},
        {pack(1,1,2,6),pack(1,2,3,7),pack(2,1,4,0),pack(2,2,1,1),pack(3,3,2,2)},1,1,2,2);
  mt19937_64 rng(0x583c3a6);
@@ -42,5 +64,5 @@ int main(){
    uint32_t afr=rng()%9,afc=rng()%9,bfr=rng()%9,bfc=rng()%9;
    check(a,b,afr,afc,bfr,bfc);
  }
- cout<<"AH.6 cached kernel: 501 differential cases passed (32x32 and 30x2).\n";
+ cout<<"AH.6 cached kernel: 501 differential cases passed (32x32 and 30x2); bounded cache reuse/bypass passed.\n";
 }

@@ -180,7 +180,7 @@ A execução GitHub Actions `49768698463` terminou com sucesso. Job `15332161248
 
 Verificação do artefato baixado:
 - SHA-256 do ZIP: `219e8a71957b06802b22c3d0866ed6b36674a3db9ecd0dc25d3d00bb4d734b04`, igual ao digest publicado pelo GitHub.
-- JSON: `status=passed), 35.294 componentes com caminhos; 188.735.227 caminhos simples de comprimento três; 41.436.748 pares de extremos; 747.421.394 junções candidatas; 10.000 verificações por oráculo direto.
+- JSON: `status=passed`, 35.294 componentes com caminhos; 188.735.227 caminhos simples de comprimento três; 41.436.748 pares de extremos; 747.421.394 junções candidatas; 10.000 verificações por oráculo direto.
 - 629.743.355.272 decomposições válidas; 157.435.838.818 ciclos C8 ponderados.
 - Totais: (C8_{1,4}=98.306.121.241), (C8_{2,3}=59.129.717.577).
 - 25 assinaturas estruturais, 25 entradas; cada uma tem exatamente um par C8; multiplicidades somam 35.294.
@@ -205,6 +205,6 @@ C8_{1,4}=0,qquad C8_{2,3}=1.
 ]
 Assim, (C8_{1,4}-C8_{2,3}=-1).
 
-Este contraexemplo prova que não existe teorema universal de dominância para todos os grafos bipartidos com rótulos arbitrários em (mathbb F_5^	imes). Qualquer demonstração para o conjunto do estudo precisa usar hipóteses adicionais específicas da matriz de entrada, das equações de CC ou da construção que gera os componentes. A investigação de uma involução geral foi, portanto, redirecionada: procurar estrutura especial da matriz, não simetria diéd rica do ciclo isolado.
+Este contraexemplo prova que não existe teorema universal de dominância para todos os grafos bipartidos com rótulos arbitrários em (mathbb F_5^	imes). Qualquer demonstração para o conjunto do estudo precisa usar hipóteses adicionais específicas da matriz de entrada, das equações de CC ou da construção que gera os componentes. A investigação de uma involução geral foi, portanto, redirecionada: procurar estrutura especial da matriz, não simetria diédrica do ciclo isolado.
 
 **Nota de rigor:** o contraexemplo é uma construção matemática explícita; não altera os resultados computacionais já certificados para os 35.294 componentes da matriz fornecida.

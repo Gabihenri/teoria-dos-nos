@@ -412,3 +412,19 @@ Na última consulta, o profiler compilou com sucesso no run `49800515702`, duran
 O run sintético `49800515738` concluiu com sucesso após a extração do predicado de despacho. Os 501 testes diferenciais passaram e o benchmark de quatro padrões foi executado em 13 formatos, incluindo as fronteiras shape-aware. Reconfirmou-se a dependência de forma: no padrão disjunto, 16×96 e 16×128 favorecem o kernel geral; em slices com linhas/colunas/coords compartilhadas, o direto pode continuar mais rápido no mesmo produto. Diferenças próximas de 1 variam entre execuções e não devem ser tratadas como limiar universal.
 
 A execução real `49800515702` concluiu com sucesso a reconstrução da proveniência, download e verificação das equações canônicas e compilação do profiler atualizado. Está agora executando a amostra de joins reais; ainda não há artefato nem contagem real de dispatch ou comparação de tempos. O endpoint de logs retornou BlobNotFound numa consulta intermediária, mas o estado das etapas foi confirmado pela API de jobs.
+
+### Auditoria pareada em slices reais — resultado concluído
+
+Run `49800515702` concluiu com sucesso; artifact `16998923194`, arquivo `ah6_real_join_profile.json`. SHA-256 do JSON: `a4bad97b336f1a60c0a4ddf2513dfea78d828eef9e6c52b71c01a048410546a8` (confirmado contra o arquivo de checksum do artifact).
+
+A amostra determinística selecionou 55 componentes e 604 joins:
+- dispatcher shape-aware: 604 diretos, 0 gerais;
+- slice product: 603/604 ≤256 e 1/604 >256; máximo 312, média 1,88245;
+- kernel direto: 59.391 ns acumulados;
+- kernel geral: 988.454 ns acumulados;
+- dispatcher: 69.233 ns acumulados;
+- cache incluindo construções: 2.524.507 ns; 257 hits, 951 construções, zero expulsões, pico 25.552 bytes.
+
+O profiler verificou, para cada join amostrado, igualdade célula a célula entre direto, geral e dispatcher, além da classificação 30×2; qualquer divergência teria encerrado com erro. Na amostra, o geral consumiu aproximadamente 16,64 vezes o tempo do direto; o cache consumiu aproximadamente 42,5 vezes o tempo do direto. O dispatcher ficou cerca de 16,6% acima do tempo do kernel direto isolado, diferença pequena em termos absolutos (9,842 µs no total) e sujeita à granularidade/ruído do benchmark.
+
+Interpretação limitada: evidência real favorável à seleção direta nos 604 joins amostrados, não estimativa probabilística para os 747.421.394 joins. A amostra foi construída por componentes escolhidos deterministicamente e fatias de caminhos espaçadas, sem sorteio uniforme. A decisão shape-aware é agora sustentada por equivalência exata e desempenho real nessa amostra, mas permanece experimental. Cache não deve ser usado como caminho principal. Nenhuma execução integral AH.6 foi iniciada.

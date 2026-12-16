@@ -86,3 +86,20 @@ A execução `49781625204`, no commit `cc437f8704b03d2c32bbd7b23c3073a4606dfa72`
 Link: https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49781625204
 
 **Limite preservado:** essa CI aumenta a confiança no núcleo matemático de referência, mas ainda não é uma execução do censo global. O arquivo AG continua a usar marginais separadas para assinatura e proveniência; a substituição por uma acumulação conjunta no laço de produção permanece a tarefa central seguinte.
+
+
+## 8. Ponte de compatibilidade com o formato compactado AG
+
+A inspeção do laço AG permitiu confirmar a correspondência das convenções usadas na AH.3:
+- registro compacto: `(row << 26) | (col << 6) | (signature << 3) | pattern`;
+- assinatura de caminho: `a * z * inverse(b) mod 5`;
+- holonomia do ciclo: `s1 * s2 * inverse(edge12 * edge21) mod 5`;
+- palavra de oito bits: `p1 | (edge12_bit << 3) | (p2 << 4) | (edge21_bit << 7)`.
+
+Foi adicionada ao cabeçalho AH.3 a conversão bidirecional `from_ag_packed` / `to_ag_packed`, com validação dos campos e das larguras do formato. Os testes agora percorrem valores de fronteira para linha, coluna, as quatro assinaturas não nulas e os oito padrões, verificando o round-trip exato.
+
+A alteração do decodificador está no commit `76f84a5c3bb299e8134e20e7658b0e8fb71e87c5`; o teste de round-trip está no commit `8eefb4d610caf91a4446ce9fc2e627c67cc01612`.
+
+A execução CI `49781817813` foi disparada para o commit de teste. No momento deste registro, a compilação estrita ainda estava em andamento; portanto, não declaro esta extensão aprovada até a conclusão do workflow.
+
+**Limite:** a correspondência de representação e fórmulas foi auditada no código-fonte, mas o laço AG ainda não foi substituído por acumulação conjunta. A ponte não equivale ao censo global.

@@ -1,0 +1,79 @@
+name: Verify Stage 583-CZ.3-AH.7.32 Pairwise Class Interactions
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/analyze_stage583cz3ah7_32_third_order_class_interactions.py"
+      - "scripts/tests/test_stage583cz3ah7_32_third_order_class_interactions.py"
+      - ".github/workflows/verify-stage583cz3ah7-32.yml"
+  workflow_dispatch:
+permissions:
+  actions: read
+  contents: read
+jobs:
+  audit-ah7-32:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run synthetic controls
+        run: python -m unittest discover -s scripts/tests -p "test_stage583cz3ah7_32_third_order_class_interactions.py" -v
+      - name: Download AH.7.1 component census
+        uses: actions/download-artifact@v4
+        with:
+          name: borromean-stage583cz3ah7-1-component-joint-census
+          run-id: 49803451685
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          repository: Gabihenri/teoria-dos-nos
+          path: inputs-ah71
+      - name: Download 583-AB structural census
+        uses: actions/download-artifact@v4
+        with:
+          name: borromean-stage583czab-component-invariants
+          run-id: 49766437176
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          repository: Gabihenri/teoria-dos-nos
+          path: inputs-ab
+      - name: Download AH.7.16 exact class bijection
+        uses: actions/download-artifact@v4
+        with:
+          name: borromean-stage583cz3ah7-16-profile-isomorphism-bijection
+          run-id: 49910985832
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          repository: Gabihenri/teoria-dos-nos
+          path: inputs-ah716
+      - name: Download AH.7.17 matrix invariance
+        uses: actions/download-artifact@v4
+        with:
+          name: borromean-stage583cz3ah7-17-c8-matrix-class-invariance
+          run-id: 49911648969
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          repository: Gabihenri/teoria-dos-nos
+          path: inputs-ah717
+      - name: Download AH.7.20 D8 decomposition
+        uses: actions/download-artifact@v4
+        with:
+          name: borromean-stage583cz3ah7-20-class-d8-kl-decomposition
+          run-id: 49914222969
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          repository: Gabihenri/teoria-dos-nos
+          path: inputs-ah720
+      - name: Recompute all 1,540 third-order class-deletion interactions
+        run: |
+          mkdir -p artifacts
+          python scripts/analyze_stage583cz3ah7_32_third_order_class_interactions.py \
+            --ah71 inputs-ah71/borromean_stage583cz3ah7_1_component_joint_census.json \
+            --ab inputs-ab/borromean_stage583czab_component_invariants.json \
+            --ah716 inputs-ah716/borromean_stage583cz3ah7_16_profile_isomorphism_bijection.json \
+            --ah717 inputs-ah717/borromean_stage583cz3ah7_17_c8_matrix_class_invariance.json \
+            --ah720 inputs-ah720/borromean_stage583cz3ah7_20_class_d8_kl.json \
+            --output artifacts/borromean_stage583cz3ah7_32_third_order_class_interactions.json
+          sha256sum artifacts/borromean_stage583cz3ah7_32_third_order_class_interactions.json > artifacts/borromean_stage583cz3ah7_32_third_order_class_interactions.sha256
+      - name: Upload AH.7.32 audit
+        uses: actions/upload-artifact@v4
+        with:
+          name: borromean-stage583cz3ah7-32-third-order-interactions
+          path: artifacts/borromean_stage583cz3ah7_32_third_order_class_interactions.*
+          if-no-files-found: error

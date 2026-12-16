@@ -306,7 +306,7 @@ def main():
     }
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps(result, indent=2, sort_keys=True)+"\n")
-    print(json.dumps({k:result[k] for k in ("group_order","fox_ambient_dimension","relator_orbit_rows",
+    print(json.dumps({k:result[k] for k in ("group_order","fox_ambient_dimension","invariant_closure_generator_rows",
           "module_rank","independent_reverse_pivot_rank","candidate_count","candidate_word_checks",
           "separated_candidate_count","positive_controls","input_sha256")}, sort_keys=True))
 

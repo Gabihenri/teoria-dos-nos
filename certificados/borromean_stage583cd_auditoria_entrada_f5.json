@@ -1,0 +1,20 @@
+{
+  "stage": "583-CD-input-audit",
+  "status": "passed",
+  "field": "F5",
+  "source_input_sha256": "819e2bd7e174b803576aa201c905b01dbcd073ad8f4f02fcdd7354744ebfb533",
+  "column_count": 791676,
+  "equation_rows": 1629156,
+  "rows_by_operator": {"x": 814303, "y": 814853},
+  "coefficient_nonzeros_by_operator": {"x": 1384372, "y": 1599853},
+  "nonzero_rhs_rows_by_operator": {"x": 310, "y": 741},
+  "total_coefficient_nonzeros": 2984225,
+  "total_nonzero_rhs_rows": 1051,
+  "columns_artifact_zip_sha256": "1d0f27c57583409f8e14df7b6d5ebbb09086d4b82ae22af3ba0095cbb7d33908",
+  "equations_artifact_zip_sha256": "d067c3ee8067f671390cc287c6ea7bba95c0c43a8447356a26f772500640a426",
+  "columns_compressed_jsonl_sha256": "13b216b2854939e1e1154a614fae23f487651d933be32c376f0910ec8ee6693b",
+  "equations_compressed_jsonl_sha256": "ee23e3e54046911524a7f18a9c228cbf11f96c408e3dd92d1d7cf178245f4215",
+  "columns_uncompressed_jsonl_sha256": "1009932103fd898ea7991203bc3bbeebf01b773ee5540483008a0edf7d407c70",
+  "equations_uncompressed_jsonl_sha256": "eb071d35f21214b5fc0200b352e4b5636526091db13acf12854640e9fc6c3eb2",
+  "scope_limit": "Input integrity and structural consistency only; no row reduction, rank, consistency of the linear system, nullity, or solution-space conclusion."
+}

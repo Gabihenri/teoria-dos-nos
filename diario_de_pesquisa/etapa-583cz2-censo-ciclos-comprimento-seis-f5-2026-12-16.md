@@ -1,7 +1,7 @@
 # Etapa 583-CZ.2 — censo de ciclos simples de comprimento seis
 
 **Data:** 16/12/2026  
-**Estado:** implementação publicada; CI 49729652416 em execução. Não homologada.
+**Estado:** homologada; CI 49729652416 aprovada; certificado 16967084014 auditado independentemente.
 
 ## Objetivo
 
@@ -55,3 +55,16 @@ Um primeiro protótipo exploratório produziu 152.892 e 851 triângulos. A audit
 - A dimensão do espaço de ciclos (1.210.834) não é o número de ciclos simples.
 - Trata-se de invariante combinatório do grafo de incidência sem rótulos de coeficientes; não é nulidade da matriz sobre F5, nem invariante de nó ou enlace.
 - Não homologar sem CI aprovada e auditoria independente do certificado publicado.
+
+## Homologação e auditoria
+
+- CI: [49729652416](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49729652416), conclusão `success`; download, hash da fonte, compilação estrita, contagens nos dois lados e upload concluídos.
+- Artefato CI: 16967084014, `borromean-stage583cz2-six-cycle-census-f5`.
+- SHA-256 do ZIP do certificado CI: `456cda5ee2f58479014c2d1a522249ba41e2da5e8d68256509d2057d035e5f90`.
+- SHA-256 do JSON extraído: `0e49b14cdb01c9321ec206a69976b77cac0d967a3c7ea8d5462a4db164b20b47`.
+- Auditoria independente: o artefato foi baixado e descompactado; os hashes foram recalculados; a reconstrução local a partir da fonte 583-CC reproduziu as duas contagens, os dois números de triângulos de projeção e o histograma completo por componente.
+- O histograma contém 40.709 componentes e sua soma ponderada é exatamente 1.221.937.183.
+- As quatro maiores componentes concentram 505.772.363 hexágonos (41,3910%).
+- Certificado versionado: `certificados/borromean_stage583cz2_six_cycle_census_f5.json`.
+
+A Etapa 583-CZ.2 fica homologada exclusivamente para o censo de ciclos simples de comprimento seis, com as ressalvas de escopo acima.

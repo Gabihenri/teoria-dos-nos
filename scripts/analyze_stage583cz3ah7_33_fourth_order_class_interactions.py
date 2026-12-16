@@ -7,13 +7,6 @@ HERE=Path(__file__).resolve().parent
 SPEC=importlib.util.spec_from_file_location("ah728",HERE/"analyze_stage583cz3ah7_28_leave_one_class_out.py")
 a=importlib.util.module_from_spec(SPEC);SPEC.loader.exec_module(a)
 
-def fourth_order(values):
- if len(values)!=16 or any(v is None or not math.isfinite(v) for v in values):
-  raise ValueError("fourth-order inclusion-exclusion requires 16 finite log2 R values")
- # values are ordered by all subsets of the four deleted classes, including empty and full.
- # Caller supplies (subset, value) pairs through the dedicated helper below.
- raise NotImplementedError("use fourth_order_from_subset_map")
-
 def fourth_order_from_subset_map(subset_values,quadruple):
  q=tuple(quadruple)
  if len(q)!=4:raise ValueError("exactly four deleted classes required")
@@ -82,6 +75,7 @@ def analyze(ah71,ab,ah716,ah717,ah720):
       subvals[tuple(sorted(sub))]=value
      if not valid:break
     if not valid:continue
+    subvals[quad]=l4
     i4=fourth_order_from_subset_map(subvals,quad);ai=abs(i4)
     count+=1;sum_abs+=ai;all_abs.append(ai)
     if ai>max_abs:

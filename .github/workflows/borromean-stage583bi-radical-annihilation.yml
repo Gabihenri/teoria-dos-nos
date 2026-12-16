@@ -1,0 +1,45 @@
+name: Borromean Stage 583-BI Jacobson Radical Module Audit
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage583bi_radical_annihilation.py"
+      - ".github/workflows/borromean-stage583bi-radical-annihilation.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Download Stage 582 candidate archive
+        uses: actions/download-artifact@v4
+        with:
+          name: borromean-stage582-s4-conjugated-filter
+          run-id: 49638601743
+          github-token: \${{ secrets.GITHUB_TOKEN }}
+          path: stage582_artifact
+      - name: Download Stage 583-F survivor certificate
+        uses: actions/download-artifact@v4
+        with:
+          name: borromean-stage583f-s5-finite-quotient-obstruction
+          run-id: 49646800907
+          github-token: \${{ secrets.GITHUB_TOKEN }}
+          path: stage583f_artifact
+      - name: Prepare exact 612 candidates
+        run: python scripts/borromean_stage583bg_prepare_candidates.py
+      - name: Compute radical and block decomposition audit
+        run: python scripts/borromean_stage583bi_radical_annihilation.py
+      - name: Upload Stage 583-BI certificate
+        uses: actions/upload-artifact@v4
+        with:
+          name: borromean-stage583bi-jacobson-radical-audit
+          path: certificados/borromean_stage583bi_radical_annihilation.json
+          if-no-files-found: error

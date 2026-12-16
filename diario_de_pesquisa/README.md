@@ -1,3 +1,4 @@
+- [Revisão do kernel AH.6 e protocolo de perfil](etapa-583cz3ah6-revisao-kernel-e-protocolo-perfil-2026-12-16.md) — inspeção do caminho repetido, histograma conjunto esparso, métrica de tempo não instrumentada e testes diferenciais.
 - [Projeto do kernel conjunto AH.6 com cache](etapa-583cz3ah6-projeto-kernel-conjunto-cache-2026-12-16.md) — reformulação por histogramas conjuntos reutilizáveis, plano de perfil e critérios de equivalência exata.
 - [Diagnóstico de escalabilidade AH.6](diagnostico-escalabilidade-ah6-2026-12-16.md) — benchmark AH.5 indica risco crítico de inviabilidade do censo integral; extrapolação ilustrativa, análise do caminho crítico e critérios para uma revisão otimizada.
 - [Propostas de nome para o estudo](propostas-de-nome-do-estudo-2026-12-16.md) — seis títulos candidatos, critérios, recomendação e limites terminológicos; nenhum nome adotado.

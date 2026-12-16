@@ -33,3 +33,20 @@ No complemento AH.7.5, os 20.580 componentes da classe D8 `00101101` suportam ap
 ## Limites
 
 É uma decomposição exata da distribuição empírica finita ponderada por decomposições brutas. Não implica causalidade, independência IID, invariância topológica ou universalidade.
+
+
+## Resultado homologado
+
+- CI final: [run 49904705359](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49904705359), success. Os três controles sintéticos passaram; o censo AH.7.1 fixado foi baixado; a análise completa e a publicação do artefato passaram.
+- Artefato: `17050235249`, `borromean-stage583cz3ah7-7-holonomy-strata`; SHA-256 do ZIP: `b455ec8f3ec756d1f6941407d529103edca994b9f25f6fcaf8f1be71d4d5e466`. SHA-256 do JSON: `3c148ec65045b85370fb42e867e0dcdfbdbacaa1ed401a98909ece7a6bd18d60`, conferido com o manifesto interno.
+- Global (20.909 componentes, 629.743.355.272 decomposições): H={1,4} tem massa 62,4420%, MI condicional I(W;C|h)=0,2420427708 bits e contribuição ponderada 0,1511364004 bits; H={2,3} tem massa 37,5580%, MI condicional 0,2456287381 bits e contribuição ponderada 0,0922531872 bits. H={1,4} tem massa em 20.909 componentes; H={2,3}, em 329.
+- Estrato de MI local positiva (284 componentes): as duas holonomias têm massa nos 284 componentes. I(W;C|h) = 0,2376316943 bits para H={1,4} e 0,2401665217 bits para H={2,3}; contribuições ponderadas = 0,1484001978 e 0,0901833326 bits, respectivamente.
+- Complemento de MI local nula (20.625 componentes; 822.745.320 decomposições): H={1,4} contém 465.668.700 decomposições (56,5994%), I(W;C|h)=0,01096835418 bits e contribuição ponderada = 0,006208019795 bits. H={2,3} contém 357.076.620 decomposições (43,4006%), distribuídas em 45 componentes, mas todas na classe D8 00000000; portanto I(W;C|h)=0 e contribuição ponderada = 0.
+- Assim, no complemento, toda a informação condicional entre W e C dada H vem da classe H={1,4}; H={2,3} tem 45 componentes ocupados, mas nenhuma variação de W entre eles. Isso reproduz exatamente I(W;C|H)=0,006208019795 bits da AH.7.6.
+- A soma das contribuições ponderadas por H reproduz I(W;C|H) nos três estratos; os resíduos da regra da cadeia AH.7.6 são −1,49×10^-16 bits (global), 8,79×10^-16 (MI positiva) e −6,07×10^-18 (complemento).
+
+## Interpretação e limite
+
+A diferença entre as duas holonomias não é apenas de peso: a classe {2,3} está concentrada em 329 componentes na distribuição global, e no complemento sua ocupação ocorre em apenas 45 componentes e uma única classe D8. Isso zera a MI condicional W–C nesse estrato, enquanto a classe {1,4} carrega integralmente o termo I(W;C|H) do complemento. No estrato positivo, por outro lado, ambas as holonomias ocupam todos os 284 componentes e apresentam MI condicional semelhante.
+
+Os resultados são descrições exatas da distribuição empírica finita ponderada pelas decomposições brutas. Não sustentam causalidade, independência IID, mecanismo topológico ou invariância do enlace.

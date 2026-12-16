@@ -51,3 +51,22 @@ Nenhuma conclusão por componente será aceita se a soma das matrizes locais nã
 As matrizes locais pertencem à matriz rotulada e à apresentação fixada. A análise poderá descrever heterogeneidade da associação palavra–holonomia dentro deste censo finito; não demonstrará invariância topológica, causalidade ou propriedade intrínseca do enlace de Borromeu. Não usar testes IID sobre ciclos ou componentes sem um modelo probabilístico justificado.
 
 **Autoria:** Leandro Sabino dos Santos.
+
+## Implementação computacional preparada
+
+- O produtor AH.6 foi estendido para acumular, durante a passagem de cada componente, a matriz local 30×2 de decomposições conjuntas palavra–holonomia.
+- A serialização é esparsa: cada componente registra a raiz canônica, o total C8 local e apenas as células não nulas como pares `[índice_linear, contagem_decimal]`, com índice (2w+h).
+- As contagens por célula são **decomposições brutas**, não ciclos normalizados por célula. Isso é deliberado: a divisibilidade por quatro é exigida para o total bruto do componente, enquanto a divisibilidade de cada célula só foi certificada globalmente. Não se presume divisibilidade local célula a célula.
+- O total bruto de cada componente é conferido contra seu C8 já calculado no mesmo laço; a soma das matrizes locais é re-agregada e comparada célula a célula com a matriz global bruta 30×2.
+- O pós-processador reconstrói matrizes densas locais, verifica raízes únicas, índices esparsos sem duplicação, contagens positivas, divisibilidade do total local por quatro, C8 local e reconciliação exata das 60 células.
+- A análise usa as contagens brutas tanto nas matrizes locais quanto na matriz global (quatro vezes a matriz global de ciclos). A informação mútua é invariante a essa escala comum.
+- Métricas implementadas: distribuição de MI entre componentes não vazios (mínimo, quantis 10/25/50/75/90, média e máximo), leave-one-component-out global e leave-top-1/4/10-out.
+- Testes sintéticos acrescentados para matriz esparsa, componente nulo, divergência de total e sensibilidade top-k.
+
+## Execução e estado de validação
+
+- Commit do acumulador C++: `510b85553259f56d7f07f0117d88571df89bab18`.
+- Commit do analisador: `352d363fb6c90951add902d9b14fc368cdb0fd4f`.
+- Commit dos testes: `3cf37e101d95ecb3691c2e5a28f1de01628e1548`.
+- Workflow de censo disparado: [49802996949](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49802996949). Compilação C++ concluída com sucesso; execução integral ainda em andamento no momento deste registro.
+- A homologação AH.7.1 depende da execução completa, reconciliação dos 35.294 registros e análise reproduzível. Nenhuma métrica por componente é antecipada neste ponto.

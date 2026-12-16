@@ -1,4 +1,4 @@
-name: Verify Stage 583-CA
+name: Verify Stage 583-CA (coefficient-data audit)
 
 on:
   push:

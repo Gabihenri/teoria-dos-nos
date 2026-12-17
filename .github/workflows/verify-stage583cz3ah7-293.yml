@@ -1,0 +1,26 @@
+name: Verify Stage 583-CZ.3-AH.7.293 Exact 4x4 C4 Pair-Block Audit
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/verify_stage583cz3ah7_293_m4_c4_pair_block_audit.py"
+      - "scripts/tests/test_stage583cz3ah7_293_m4_c4_pair_block_audit.py"
+      - ".github/workflows/verify-stage583cz3ah7-293.yml"
+      - "diario_de_pesquisa/etapa-583cz3ah7-293-auditoria-bloco-c4-4x4-2026-12-17.md"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  exact-census:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run exact 4x4 census
+        run: python scripts/verify_stage583cz3ah7_293_m4_c4_pair_block_audit.py
+      - name: Unit tests
+        run: |
+          python -m pip install pytest
+          pytest -q scripts/tests/test_stage583cz3ah7_293_m4_c4_pair_block_audit.py

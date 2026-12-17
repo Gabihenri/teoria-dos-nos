@@ -40,3 +40,12 @@ O teste do determinante vazio registra apenas a convenção algébrica; não é 
 
 ## Estatuto
 A apresentação do módulo está respaldada por uma fonte didática de nível avançado, com convenções explicitadas. O cálculo de (P(-3,5,7)) foi reproduzido exatamente. A CI ainda precisa executar após o commit. Não se afirma prova autônoma da não trivialidade do pretzel nem novidade.
+
+## Homologação computacional
+
+- Workflow: `Verify Alexander Seifert examples`
+- Run: `50132600570` — **success**.
+- Job `exact-examples`: todas as 11 etapas concluídas com sucesso; verificador exato e testes unitários passaram.
+- Testes cobrem trefoil, (P(-3,5,7)), determinante vazio e rejeição de matriz fora do formato suportado.
+
+A CI confirma os cálculos implementados e os casos de teste, não prova a realização topológica das matrizes nem a não trivialidade do pretzel.

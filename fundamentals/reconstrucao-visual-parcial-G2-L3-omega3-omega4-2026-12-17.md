@@ -386,3 +386,12 @@ Após remover uma linha duplicada inofensiva na coleta dos IDs, a execução do 
 - etapa `Run tangle connectivity regression tests`: `success`.
 
 Essa homologação cobre a integridade estrutural dos dados de conectividade e a robustez contra entradas malformadas. Não certifica planarity, rotação cíclica, transcrição da prancha de G2 ou isotopia por movimentos de Reidemeister.
+
+
+## Auditoria de robustez: identificador de estágio não-hashable
+
+A inspeção do validador de prontidão revelou que a construção do mapa `by_id` usava diretamente o campo `stage.id` como chave antes de validar seu tipo. Um JSON malformado com `id: ["S1"]` poderia causar `TypeError` em vez de uma mensagem de validação.
+
+A validação agora exige que os quatro IDs de estágio sejam strings não vazias antes de verificar unicidade e construir o mapa. Foi acrescentado teste adversarial específico. Commits: `9a9fd95afd31b2d12a6222217c894d0596055eb2` (correção) e `bad89806b1a1a7209f487c62b36cd00c50cc3fd2` (teste).
+
+A consulta de workflows para o commit de teste ainda não retornou execução. Portanto, esta alteração está publicada, mas a CI permanece pendente. O escopo é robustez do validador de prontidão; não altera a transcrição geométrica nem certifica G2.

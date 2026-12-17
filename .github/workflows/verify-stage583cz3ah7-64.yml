@@ -1,0 +1,30 @@
+name: Verify Stage 583-CZ.3-AH.7.64 Quadruple Obstruction
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/analyze_stage583cz3ah7_64_quadruple_obstruction.py"
+      - "scripts/tests/test_stage583cz3ah7_64_quadruple_obstruction.py"
+      - ".github/workflows/verify-stage583cz3ah7-64.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit-ah7-64:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run tests
+        run: python -m unittest discover -s scripts/tests -p "test_stage583cz3ah7_64_quadruple_obstruction.py" -v
+      - name: Audit parameter range
+        run: python scripts/analyze_stage583cz3ah7_64_quadruple_obstruction.py --output artifacts/ah764-quadruple-obstruction.json --max-m 40
+      - name: Upload certificate
+        uses: actions/upload-artifact@v4
+        with:
+          name: ah764-quadruple-obstruction
+          path: artifacts/ah764-quadruple-obstruction.json
+          if-no-files-found: error

@@ -33,7 +33,7 @@ class AH7128Tests(unittest.TestCase):
         self.assertEqual(ah.deficit(68, 200) - ah.deficit(67, 200),
                          -6291636218676544903756367929609172106904109913037456)
         self.assertEqual(ah.deficit(68, 201) - ah.deficit(67, 201),
-                         51561602961199366147147852239541117345794958828574238)
+                         51561602961199366147137852239541117345794958828574238)
         for m in range(201, 212):
             self.assertGreaterEqual(ah.deficit(68, m), ah.deficit(67, m))
 

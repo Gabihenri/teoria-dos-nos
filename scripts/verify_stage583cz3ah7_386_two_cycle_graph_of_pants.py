@@ -17,32 +17,71 @@ AH379, AH377 = AH385.AH379, AH385.AH377
 
 
 def _pair_of_pants(prefix):
-    """Cubical planar pair of pants: a 5x3 cell rectangle with two holes."""
-    cells = {(x, y) for x in range(5) for y in range(3)
-             if (x, y) not in {(1, 1), (3, 1)}}
+    """Triangulated tetrahedral sphere with three disjoint triangular vertex caps removed.
+
+    A barycentric subdivision of each tetrahedron face uses edge-compatible
+    global vertex labels. Removing the three small corner triangles around
+    tetrahedron vertices 0, 1 and 2 creates three hexagonal boundary circles.
+    """
+    n = 3
+    oriented_faces = [(0,2,1), (0,1,3), (0,3,2), (1,2,3)]
     vertices, edges, faces = set(), {}, []
-    def vertex(x, y):
-        return f"{prefix}v{x}_{y}"
-    def edge(a, b):
-        key = tuple(sorted((a, b)))
-        eid = f"{prefix}e{len(edges)}"
+    edge_lookup = {}
+
+    def point(a, b, c, i, j):
+        counts = [0, 0, 0, 0]
+        counts[a] = n-i-j
+        counts[b] = i
+        counts[c] = j
+        return tuple(counts)
+
+    def directed_edge(u, v):
+        key = tuple(sorted((u, v)))
         if key not in edge_lookup:
+            eid = f"{prefix}e{len(edges)}"
             edge_lookup[key] = eid
             edges[eid] = key
-        return edge_lookup[key], 1 if edges[edge_lookup[key]] == (a, b) else -1
-    edge_lookup = {}
-    for x, y in sorted(cells):
-        bl, br = vertex(x,y), vertex(x+1,y)
-        tr, tl = vertex(x+1,y+1), vertex(x,y+1)
-        vertices.update((bl, br, tr, tl))
-        faces.append([edge(bl,br), edge(br,tr), edge(tr,tl), edge(tl,bl)])
-    complex_data = {"vertices": sorted(vertices), "edges": edges, "faces": faces}
+        eid = edge_lookup[key]
+        return eid, 1 if edges[eid] == (u, v) else -1
+
+    for a, b, c in oriented_faces:
+        for i in range(n+1):
+            for j in range(n+1-i):
+                vertices.add(point(a,b,c,i,j))
+        for i in range(n):
+            for j in range(n-i):
+                lower = [
+                    point(a,b,c,i,j),
+                    point(a,b,c,i+1,j),
+                    point(a,b,c,i,j+1),
+                ]
+                # Delete the corner triangle at a selected tetrahedron vertex.
+                if not (lower[0] == point(a,b,c,n,0) and a in (0,1,2)):
+                    faces.append([directed_edge(lower[k], lower[(k+1)%3]) for k in range(3)])
+                if i+j <= n-2:
+                    upper = [
+                        point(a,b,c,i+1,j),
+                        point(a,b,c,i+1,j+1),
+                        point(a,b,c,i,j+1),
+                    ]
+                    # Corner caps at b or c are represented by the neighboring
+                    # lower triangles in the same face; remove those too.
+                    remove_upper = (
+                        (upper[0] == point(a,b,c,0,n) and b in (0,1,2))
+                        or (upper[2] == point(a,b,c,0,n) and c in (0,1,2))
+                    )
+                    if not remove_upper:
+                        faces.append([directed_edge(upper[k], upper[(k+1)%3]) for k in range(3)])
+
+    complex_data = {"vertices": sorted(vertices, key=repr), "edges": edges, "faces": faces}
     complex_data["boundary_components"] = AH379.derive_boundary_components(complex_data)
     if len(complex_data["boundary_components"]) != 3:
-        raise AssertionError("grid fixture must have exactly three boundary components")
+        raise AssertionError(f"pair-of-pants fixture has {len(complex_data['boundary_components'])} boundary components")
+    lengths = {len(component["edges"]) for component in complex_data["boundary_components"]}
+    if lengths != {6}:
+        raise AssertionError(f"boundary cycles must all have six edges, got {lengths}")
     AH377.classify_surface(complex_data)
     return complex_data
-
 
 def _graph_fixture():
     surfaces = [_pair_of_pants(f"P{i}_") for i in range(4)]

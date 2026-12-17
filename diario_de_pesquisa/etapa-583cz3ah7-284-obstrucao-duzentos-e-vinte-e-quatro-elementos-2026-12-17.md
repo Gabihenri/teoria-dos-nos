@@ -1,0 +1,55 @@
+# Etapa 583-CZ.3-AH.7.284 — obstrução no nível dos conjuntos de 224 elementos
+
+**Data:** 17/12/2026  
+**Repositório:** `Gabihenri/teoria-dos-nos`  
+**Branch:** `main`
+
+## Objetivo
+Comparar os déficits consecutivos D224(m) e D223(m), determinar o primeiro limiar positivo e registrar uma auditoria por aritmética inteira exata.
+
+## Definições
+\[
+D_k(m)=\binom{m}{k}-\sum_{r=2}^{k-2}(k-1-r)\binom{m}{r}.
+\]
+\[
+\Delta_{224}(m)=D_{224}(m)-D_{223}(m)
+=\binom{m}{224}-\binom{m}{223}-\sum_{r=2}^{222}\binom{m}{r}.
+\]
+\[
+\frac{\Delta_{224}(m)}{\binom{m}{223}}
+=\frac{m-223}{224}-\sum_{r=2}^{222}\frac{\binom{m}{r}}{\binom{m}{223}}.
+\]
+
+## Resultado exato
+O primeiro limiar positivo é m=669: a diferença é negativa para todo inteiro 224≤m≤668 e positiva em 669. A verificação usa inteiros exatos, sem ponto flutuante.
+
+\[
+\Delta_{224}(669)=23438700020351841159019906406269848559834109846641091407505511006938209000554487795530124491325179533239546060264015211186826684852888447405667171500890382859927365437913752032707374
+\]
+\[
+D_{224}(669)=188223525121291496098307074498720846609255251612108616452939689794051482080598429811246824756371574453848235747321012333071488407383932419990589529343565063841106666915532659265428245
+\]
+O limite condicional em 669 é
+\[
+\max\{2^{669}-D_{224}(669),3\cdot2^{667}\}
+=2449441655328671218285701675579528306162808816812212134007452523696051566705335433013154422323842675030629470106190386117140676504542524959449872281762456297915598537299373396471520476257164838858335467.
+\]
+
+A monotonicidade normalizada foi auditada por produtos cruzados inteiros em m=669,...,684. A justificativa geral decorre da decomposição normalizada: o termo linear cresce e cada razão binomial de ordem inferior diminui.
+
+## Arquivos e testes
+- `scripts/analyze_stage583cz3ah7_284_224set_obstruction.py`
+- `scripts/tests/test_stage583cz3ah7_284_224set_obstruction.py`
+- `.github/workflows/verify-stage583cz3ah7-284.yml`
+- Certificado: `artifacts/ah7284-224set-obstruction.json`
+
+Cinco testes cobrem definição no bordo, identidade da diferença, limiar exaustivo, produtos cruzados e domínio do limite condicional.
+
+## Escopo lógico
+**Algébrico:** identidade da diferença dos déficits.  
+**Computacionalmente verificável:** sinais inteiros no intervalo finito até o limiar, valor no limiar, limite numérico e produtos cruzados finitos.  
+**Condicional:** μ(G)≤max{2^m−D224(m),3·2^(m−2)} depende dos lemas estruturais e de singleton herdados.  
+**Em aberto:** extensão desses lemas, atingibilidade, sharpness, optimalidade e novidade. CI não substitui demonstração matemática.
+
+## Homologação CI
+As execuções de integração, validação após o registro e conferência final serão acrescentadas ao índice após a conclusão do workflow. A homologação permanece restrita aos cálculos e testes descritos; não demonstra extensão estrutural, atingibilidade, sharpness, optimalidade ou novidade.

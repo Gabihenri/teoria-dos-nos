@@ -67,6 +67,18 @@ def verify():
         "secondary_score_values": sorted({r["secondary_minimum"] for r in scenarios}),
         "secondary_tie_scenarios": sum(r["secondary_minimizer_count"] > 1 for r in scenarios),
         "selected_baseline_tree_preserved": sum(r["selected_baseline_tree_unchanged"] for r in scenarios),
+        "scenario_outcomes": [
+            {
+                "edges": r["perturbed_edges"],
+                "deltas": r["deltas"],
+                "mst_cost": r["mst_cost"],
+                "mst_count": r["mst_count"],
+                "secondary_minimum": r["secondary_minimum"],
+                "secondary_minimizer_count": r["secondary_minimizer_count"],
+                "selected_trees": r["selected_trees"],
+            }
+            for r in scenarios
+        ],
         "changed_winner_scenarios": [
             {"edges": r["perturbed_edges"], "deltas": r["deltas"],
              "mst_cost": r["mst_cost"], "mst_count": r["mst_count"],

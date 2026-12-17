@@ -121,6 +121,10 @@ def main() -> None:
         assert result["degree_p"] == degree, result
         assert result["b_leading"] == -1, result
         print(result)
+    for m in range(1, 51):
+        result = unknot_anchor_summary(m)
+        assert result["degree_p"] == 4 * m + 3, result
+        assert result["b_leading"] == -1, result
 
 
 if __name__ == "__main__":

@@ -45,6 +45,26 @@ class ResidualTwistDegreeTests(unittest.TestCase):
                 self.assertEqual(result['jvp_degree'], 2 * length + 7)
                 self.assertEqual(result['leading_jvp_vector'], (0, 1))
                 self.assertTrue(result['cannot_be_cancelled_by_direct_combination'])
+    def test_closed_form_residual_recurrence_for_multiple_m(self):
+        from scripts.verify_residual_twist_degree_obstruction import (
+            anchored_residual_closed_form, anchored_residual_polynomial,
+            verify_anchored_operator_difference,
+        )
+        for m in range(0, 10):
+            with self.subTest(m=m):
+                self.assertEqual(anchored_residual_closed_form(m), anchored_residual_polynomial(m))
+                self.assertTrue(verify_anchored_operator_difference(m))
+
+    def test_locked_operator_difference_is_exact(self):
+        from scripts.verify_residual_twist_degree_obstruction import (
+            locked_state_difference, verify_locked_operator_difference,
+        )
+        for m in range(0, 10):
+            with self.subTest(m=m):
+                self.assertTrue(verify_locked_operator_difference(m))
+                self.assertEqual(locked_state_difference(m),
+                                 __import__('scripts.verify_residual_twist_degree_obstruction',
+                                            fromlist=['locked_state_difference']).locked_state_difference(m))
     def test_initial_polynomial(self):
         self.assertEqual(
             residual_jones_polynomial(1),

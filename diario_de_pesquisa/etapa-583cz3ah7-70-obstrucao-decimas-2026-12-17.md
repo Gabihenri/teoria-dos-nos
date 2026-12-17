@@ -1,7 +1,7 @@
 # Etapa 583-CZ.3-AH.7.70 — obstrução no nível das décimas
 
 **Data:** 17/12/2026  
-**Estado:** LIMITE ESTRUTURAL DEMONSTRADO; AUDITORIA PARAMÉTRICA IMPLEMENTADA; CI PENDENTE.
+**Estado:** LIMITE ESTRUTURAL DEMONSTRADO; AUDITORIA PARAMÉTRICA ATÉ m=14 APROVADA; CI APROVADA (run 49942591276).
 
 ## 1. Configuração
 
@@ -47,7 +47,7 @@ D_{10}\ge\binom m{10}-\binom m8-2\binom m7
 -6\binom m3-7\binom m2.
 }
 \]
-A contagem agrega oito contribuições de pares, sete de triplas, seis de quadrúplas, cinco de quíntuplas, quatro de quíntuplas de ordem cinco, três de sêxtuplas, duas de sétuplas e uma de oitavas. Após comparação com os níveis completos, restam os coeficientes 7,6,5,4,3,2,1,0 nos níveis 2 a 9. A parte linear é não negativa porque o total de geradores de tamanhos 2 a 10 é no máximo m.
+A contagem agrega oito contribuições de pares, sete de triplas, seis de quadrúplas, cinco de subconjuntos de cinco elementos, quatro de subconjuntos de seis elementos, três de sétuplas, duas de oitavas e uma de nonas. Após comparação com os níveis completos, restam os coeficientes 7,6,5,4,3,2,1,0 nos níveis 2 a 9. A parte linear é não negativa porque o total de geradores de tamanhos 2 a 10 é no máximo m.
 
 ## 5. Limiar exato em relação a AH.7.69
 
@@ -109,5 +109,7 @@ Não há alegação de sharpness, classificação dos extremizadores ou prova de
 - `scripts/tests/test_stage583cz3ah7_70_decuple_obstruction.py`
 - `.github/workflows/verify-stage583cz3ah7-70.yml`
 - certificado: `artifacts/ah770-decuple-obstruction.json`
+
+**CI:** run 49942591276 concluído com sucesso; testes unitários e auditoria exaustiva dos parâmetros inteiros até m=14 aprovados. Foram auditados 2.002.000 vetores de parâmetros no total (incluindo m=10,...,14). Artifact `ah770-decuple-obstruction`, ID `17065576305`, SHA-256 `7016626b9f4ad92cf5a115eb43617f5a46d1e35b6a90b830248e8ebb49402618`.
 
 **Conclusão:** a estrutura da estrela de nove pares produz uma obstrução no décimo nível e melhora AH.7.69 exatamente a partir de m=27.

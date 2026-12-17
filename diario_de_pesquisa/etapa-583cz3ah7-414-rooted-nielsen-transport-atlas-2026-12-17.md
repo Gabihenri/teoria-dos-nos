@@ -33,3 +33,18 @@ O atlas é finito e depende das bases canônicas e dos certificados Nielsen já 
 - `.github/workflows/verify-stage583cz3ah7-414.yml`
 
 Resultado e CI aguardando execução.
+
+## Resultado homologado
+
+Workflow `50069376800` concluído com sucesso:
+- Vértices: 8.
+- Arestas não orientadas: 18.
+- Arestas na árvore geradora BFS: 7.
+- Cordas fora da árvore: 11.
+- Transportes raiz-vértice verificados: **8/8**.
+- Compatibilidade dos mapas dirigidos de aresta com o atlas: **18/18**.
+- Todos os caminhos da raiz alcançam exatamente as bases canônicas registradas: sim.
+- Todos os mapas de aresta concordam com o atlas: sim.
+- Testes automatizados: **3 passed**.
+
+**Conclusão:** existe, para o grafo finito estudado, um atlas explícito de oito transportes Nielsen a partir da árvore 0, construído sobre uma árvore geradora com sete arestas. Todos os dezoito mapas canônicos de aresta são compatíveis com esse atlas por igualdade exata de palavras livres reduzidas. O resultado reforça a independência de caminho no grafo examinado, sem extrapolar para uma classificação geral de bases de (F_5) ou uma apresentação de (mathrm{Aut}(F_5)).

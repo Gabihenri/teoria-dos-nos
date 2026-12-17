@@ -70,3 +70,9 @@ Arquivos:
 - `.github/workflows/verify-stage583cz3ah7-336.yml`
 
 O verificador é determinístico e não usa aleatoriedade. A homologação CI confirma a enumeração e os invariantes codificados, não uma impossibilidade global.
+
+## 6. CI e homologação
+
+A execução GitHub Actions [50037162700](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50037162700) concluiu com sucesso: a enumeração exaustiva e os testes automatizados passaram.
+
+**AH.7.336 homologada pela CI**, no escopo estrito da vizinhança de incidência até raio três definida nesta etapa. A CI não transforma a ausência local em impossibilidade geral.

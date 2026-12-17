@@ -85,3 +85,6 @@ A auditoria finita percorre m=3,...,500. O argumento estrutural e o teorema AH.7
 **Demonstrado:** limite estrutural geral por níveis; exceção estrela; ramo unitário por colisões; maximização de D_k(m) em (k_*(m)).
 
 **Não demonstrado:** sharpness do limite combinado, classificação de igualdade, caracterização dos grafos extremizantes para m≥5, nem novidade em relação à literatura. A CI verifica cálculos e implementação, não substitui o argumento combinatório.
+
+## Ajuste de teste e revalidação
+A primeira execução detectou uma expectativa incorreta no teste auxiliar: o caso r=3 não possui o termo de uniões curtas (a soma t=2,...,r−2 é vazia); a exceção estrela é apenas C(q,2). O teste foi corrigido para r=4, onde os termos C(a,2) e C(q,3) aparecem. A falha era no fixture de teste, não no argumento estrutural. A revalidação da CI após esta correção permanece pendente.

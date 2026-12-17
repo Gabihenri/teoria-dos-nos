@@ -1,0 +1,74 @@
+# Demonstração geral do grau da família residual — auditoria Carmi–Cohen
+
+**Data:** 17/12/2026  
+**Escopo:** consequência algébrica da recorrência residual publicada na auditoria externa. Este documento não reivindica a identificação geométrica da família com o cubo residual do manuscrito.
+
+## 1. Base algébrica
+
+Trabalhamos em (mathbb Z[p]{1,x}), com
+[
+p=x-x^{-1},qquad x^2=px+1.
+]
+Como (x) é invertível na extensão, cada potência (x^n), para (nge0), tem representação única
+[
+x^n=A_n(p)+xB_n(p).
+]
+
+Multiplicando por x e usando (x^2=px+1):
+[
+x^{n+1}=A_nx+B_n(px+1)
+=B_n+x(A_n+pB_n).
+]
+Logo
+[
+A_{n+1}=B_n,qquad B_{n+1}=A_n+pB_n.
+]
+
+Com (A_0=1,B_0=0), obtemos (A_1=0,B_1=1), (A_2=1,B_2=p). Por indução:
+- para (nge1), (B_n) é mónico de grau (n-1);
+- para (nge2), (A_n=B_{n-1}), de grau (n-2).
+
+A indução do primeiro item é imediata: (B_{n+1}=A_n+pB_n); o segundo somando tem grau n e coeficiente líder 1, enquanto (A_n) tem grau no máximo n−2.
+
+## 2. Família residual e termo líder
+
+Para (L=2m+1), a recorrência auditada é
+[
+V_L=x^{4m}(x^2+x^6-x^8)
++(x^2-x^4+x^6-x^8)sum_{j=0}^{m-1}x^{4j}.
+]
+
+O primeiro bloco contém (-x^{4m+8}=-x^{2L+6}). Todos os outros monômios do primeiro bloco têm expoente no máximo (4m+6=2L+4).
+
+No segundo bloco, o maior expoente é
+[
+4(m-1)+8=4m+4=2L+2.
+]
+Portanto o monômio (-x^{2L+6}) é o único termo de maior expoente em toda a expressão.
+
+Na representação (x^N=A_N+xB_N), para (Nge1), (B_N) é mónico de grau (N-1), enquanto (A_N) tem grau (N-2). Assim, o coeficiente de maior grau na componente (xB(p)) de (V_L) vem exclusivamente de (-x^{2L+6}), e vale −1.
+
+Conclui-se:
+[
+oxed{deg_p V_L=2L+5,qquad [p^{2L+5}]B(p)=-1.}
+]
+
+Em particular, para (L=23):
+[
+deg_pV_{23}=51,qquad b_{51}=-1.
+]
+
+## 3. Consequência lógica condicional
+
+Se:
+1. a expressão fechada representa de fato o estado all-positive do cubo residual (Q_ho) para cada L ímpar;
+2. o host de três cruzamentos e uma componente satisfaz os parâmetros usados no limite do manuscrito;
+3. a quantificação do Lema 5.8 inclui esses comprimentos L sem hipótese adicional omitida;
+
+então a lei (deg_pV_L=2L+5) contradiz qualquer teto residual uniforme 22 quando (Lge9) (pois (2L+5>22)).
+
+A demonstração acima fecha apenas a álgebra. As três premissas geométricas/lógicas da aplicação continuam exigindo verificação no manuscrito e no diagrama marcado. Não se conclui que a conjectura de detecção do unknot é falsa, nem que existe um nó não trivial com Jones igual a 1.
+
+## 4. Verificação computacional
+
+O script `scripts/verify_carmi_cohen_residual_degree.py` realiza a conversão exata para a base (1,x). A suíte foi ampliada para todos os comprimentos ímpares de 1 a 101, além dos casos destacados L=23 e L=31. A prova geral, porém, é a indução algébrica das seções 1–2; a bateria computacional é uma checagem independente de implementação.

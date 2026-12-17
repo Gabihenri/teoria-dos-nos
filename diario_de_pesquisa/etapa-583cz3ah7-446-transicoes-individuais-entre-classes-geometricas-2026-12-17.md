@@ -70,3 +70,17 @@ Os resíduos continuam sendo os mesmos registros fixos de AH.429; a classificaç
 - Testes unitários: 4/4 aprovados.
 - Conservação: 153 pares, 578 cenários, 15 cenários residuais.
 - AH.7.446 homologada.
+
+
+## Auditoria estrutural complementar da diferença simétrica das árvores
+
+A diferença simétrica entre as árvores AH.421 e alternativa é formada pelas arestas (0,1) e (2,3). A partir dos 153 registros de pares da própria saída homologada, foi feita uma tabulação complementar de incidência dessas duas arestas:
+
+- 33 pares contêm pelo menos uma das duas arestas trocadas;
+- 32 desses 33 pares mudam de classe;
+- o único par incidente que não muda de classe é ((0,1),(2,3)), classificado como corda–árvore nas duas árvores;
+- os outros 120 pares não contêm nenhuma das arestas trocadas e nenhum deles muda de classe.
+
+Portanto, neste censo específico, todas as 32 reclassificações estão associadas à incidência de ao menos uma aresta da diferença simétrica. Trata-se de uma associação combinatória exata no conjunto finito examinado, não de uma afirmação causal ou de um teorema geral. O par formado pelas duas arestas trocadas é um caso de controle particularmente informativo: ambas as arestas mudam de papel relativo à árvore, mas a classe conjunta do par permanece corda–árvore.
+
+Esta auditoria deriva da saída integral da CI homologadora; deverá ser convertida em verificador independente e testes dedicados na etapa seguinte antes de ser tratada como certificado reprodutível autônomo.

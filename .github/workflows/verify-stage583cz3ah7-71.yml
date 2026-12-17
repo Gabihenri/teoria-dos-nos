@@ -1,0 +1,30 @@
+name: Verify Stage 583-CZ.3-AH.7.71 Undecuple Obstruction
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/analyze_stage583cz3ah7_71_undecuple_obstruction.py"
+      - "scripts/tests/test_stage583cz3ah7_71_undecuple_obstruction.py"
+      - ".github/workflows/verify-stage583cz3ah7-71.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit-ah7-71:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run tests
+        run: python -m unittest discover -s scripts/tests -p "test_stage583cz3ah7_71_undecuple_obstruction.py" -v
+      - name: Audit integer parameters through m=14
+        run: python scripts/analyze_stage583cz3ah7_71_undecuple_obstruction.py --output artifacts/ah771-undecuple-obstruction.json --max-m 14
+      - name: Upload certificate
+        uses: actions/upload-artifact@v4
+        with:
+          name: ah771-undecuple-obstruction
+          path: artifacts/ah771-undecuple-obstruction.json
+          if-no-files-found: error

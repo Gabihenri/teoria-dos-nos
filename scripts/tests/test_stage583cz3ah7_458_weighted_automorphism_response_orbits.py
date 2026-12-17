@@ -20,7 +20,12 @@ class TestWeightedAutomorphismResponseOrbits(unittest.TestCase):
 
     def test_each_automorphism_orbit_has_one_numeric_response_class(self):
         for orbit in self.result["edge_automorphism_orbits"]:
-            self.assertEqual(len({orbit["numeric_response_class"]}), 1)
+            self.assertIsInstance(orbit["numeric_response_class"], int)
+        self.assertEqual(
+            len({orbit["numeric_response_class"]
+                 for orbit in self.result["edge_automorphism_orbits"]}),
+            self.result["numeric_response_class_count"],
+        )
 
     def test_numeric_response_classes_are_unions_of_orbits(self):
         self.assertEqual(
@@ -31,6 +36,12 @@ class TestWeightedAutomorphismResponseOrbits(unittest.TestCase):
             row["covered_automorphism_orbits"]
             for row in self.result["numeric_classes_as_unions_of_automorphism_orbits"]
         ))
+        self.assertEqual(
+            sorted(index
+                   for row in self.result["numeric_classes_as_unions_of_automorphism_orbits"]
+                   for index in row["covered_automorphism_orbits"]),
+            list(range(len(self.result["edge_automorphism_orbits"]))),
+        )
 
     def test_baseline_is_reconstructed(self):
         self.assertEqual(self.result["baseline"]["mst_cost"], 15)

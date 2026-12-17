@@ -29,9 +29,22 @@ A amplitude de exclusão é uma análise determinística de sensibilidade. Não 
 - Testes: `scripts/tests/test_stage583cz3ah7_441_leave_one_pair_out_stability.py`
 - Workflow: `.github/workflows/verify-stage583cz3ah7-441.yml`
 
+## Resultado computacional provisório
+
+A execução integral do verificador na CI `50085956310` produziu:
+
+- Censo: 153 pares, 578 cenários válidos e 15 cenários residuais.
+- Taxa global integral: 2,595%.
+- Leave-one-pair-out global: mínimo 2,091%, máximo 2,613%, amplitude 0,523 ponto percentual.
+- Árvore–árvore: 21 pares, 72 cenários, 6 resíduos; taxa integral 8,333%; faixa LOO 5,882%–8,824%.
+- Corda–árvore: 77 pares, 286 cenários, 9 resíduos; taxa integral 3,147%; faixa LOO 2,128%–3,191%.
+- Corda–corda: 55 pares, 220 cenários, nenhum resíduo; faixa LOO 0%.
+
+A menor taxa global ocorre ao excluir o par `[[0,1],[2,3]]`. Esses números são resultados do verificador integral, mas ainda são provisórios para fins de homologação porque a suíte unitária não passou naquela execução.
+
 ## Estado
 
-A execução integral do verificador passou na CI `50085956310`, mas um teste unitário revelou expectativa incorreta no fixture sintético (mínimo esperado 0 em vez de 0,5). O verificador do censo não falhou. A expectativa foi corrigida; nova CI disparada. A etapa permanece não homologada até os testes corrigidos passarem.
+A CI `50085956310` concluiu o cálculo integral com sucesso, mas falhou em um teste unitário por expectativa incorreta no fixture sintético (mínimo esperado 0 em vez de 0,5). A versão atual do teste em `main` foi corrigida: ao excluir o par com um único resíduo em um cenário, restam um resíduo em dois cenários, taxa 0,5. A correção está no commit `c45c168c23e3230364d601ceee7fe1694bcc61f9`; atualização do workflow no commit `73c28fb7440b73b558a8021613fb962723957435`. Ainda não foi localizada uma nova execução de CI associada a esses commits. Portanto, AH.7.441 permanece não homologada.
 
 ## Escopo
 

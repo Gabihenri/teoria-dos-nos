@@ -28,9 +28,24 @@ Os canais marginais podem se sobrepor; a tabela de quatro estados evita somá-lo
 - Testes: `scripts/tests/test_stage583cz3ah7_443_channel_by_pair_geometry.py`
 - Workflow: `.github/workflows/verify-stage583cz3ah7-443.yml`
 
+## Resultado da CI
+
+CI `50086487319` aprovada: verificador integral e teste unitário concluídos com sucesso.
+
+| Classe geométrica | Pares | Cenários | Nenhum | Só primário | Só secundário | Ambos | União residual |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Árvore–árvore | 21 | 72 | 66 | 0 | 6 | 0 | 6 |
+| Corda–árvore | 77 | 286 | 277 | 1 | 6 | 2 | 9 |
+| Corda–corda | 55 | 220 | 220 | 0 | 0 | 0 | 0 |
+| **Total** | **153** | **578** | **563** | **1** | **12** | **2** | **15** |
+
+As taxas da união residual são 8,333% em árvore–árvore, 3,147% em corda–árvore e 0% em corda–corda. No canal primário, os três cenários residuais pertencem à classe corda–árvore; no secundário, há 6 em árvore–árvore e 8 em corda–árvore. Os dois cenários em ambos os canais também pertencem a corda–árvore.
+
+A tabela confirma a concentração dos resíduos neste censo condicionado, mas não demonstra que a geometria cause o resíduo ou que a ausência em corda–corda seja universal.
+
 ## Estado
 
-Implementação publicada; aguardando CI. A tabela numérica completa será registrada após a execução integral.
+Homologada — CI `50086487319` aprovada; verificador integral e teste unitário passaram.
 
 ## Escopo
 

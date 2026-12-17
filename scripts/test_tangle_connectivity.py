@@ -1,0 +1,76 @@
+#!/usr/bin/env python3
+"""Regression tests for generic tangle connectivity validation."""
+import copy
+import unittest
+
+from verify_tangle_connectivity import validate
+
+
+def fixture():
+    darts = ["a", "b", "c", "d"]
+    ports = [{"id": f"P{i}", "orientation": "IN"} for i in range(4)]
+    arcs = [{
+        "id": f"e{i}",
+        "endpoints": [
+            {"kind": "crossing", "crossing_id": "X", "dart_id": dart, "flow": "OUT"},
+            {"kind": "boundary", "port_id": f"P{i}", "flow": "IN"},
+        ],
+    } for i, dart in enumerate(darts)]
+    return {
+        "crossings": [{
+            "id": "X", "darts": darts,
+            "strands": [["a", "c"], ["b", "d"]],
+            "over_strand": ["a", "c"], "sign": 1,
+        }],
+        "boundary_ports": ports,
+        "arcs": arcs,
+    }
+
+
+class TangleConnectivityTests(unittest.TestCase):
+    def test_valid_oriented_tangle_passes(self):
+        self.assertEqual(validate(fixture()), [])
+
+    def test_missing_dart_endpoint_is_rejected(self):
+        data = fixture()
+        data["arcs"].pop()
+        self.assertTrue(any("occurs 0 times" in e for e in validate(data)))
+
+    def test_duplicate_dart_endpoint_is_rejected(self):
+        data = fixture()
+        data["arcs"][1]["endpoints"][0]["dart_id"] = "a"
+        self.assertTrue(any("occurs 2 times" in e for e in validate(data)))
+
+    def test_same_arc_endpoint_twice_is_rejected(self):
+        data = fixture()
+        data["arcs"][0]["endpoints"][1] = copy.deepcopy(data["arcs"][0]["endpoints"][0])
+        self.assertTrue(any("cannot pair an endpoint with itself" in e for e in validate(data)))
+
+    def test_arc_orientation_must_be_opposed(self):
+        data = fixture()
+        data["arcs"][0]["endpoints"][1]["flow"] = "OUT"
+        self.assertTrue(any("one OUT endpoint" in e for e in validate(data)))
+
+    def test_boundary_orientation_must_match_incident_arc(self):
+        data = fixture()
+        data["boundary_ports"][0]["orientation"] = "OUT"
+        self.assertTrue(any("disagrees with port orientation" in e for e in validate(data)))
+
+    def test_strand_pairs_must_partition_darts(self):
+        data = fixture()
+        data["crossings"][0]["strands"] = [["a", "b"], ["b", "d"]]
+        self.assertTrue(any("partition the four darts" in e for e in validate(data)))
+
+    def test_boolean_sign_is_rejected(self):
+        data = fixture()
+        data["crossings"][0]["sign"] = True
+        self.assertTrue(any("integer +1 or -1" in e for e in validate(data)))
+
+    def test_malformed_arc_record_is_rejected_without_crashing(self):
+        data = fixture()
+        data["arcs"][0] = None
+        self.assertTrue(any("every arc must be an object" in e for e in validate(data)))
+
+
+if __name__ == "__main__":
+    unittest.main(verbosity=2)

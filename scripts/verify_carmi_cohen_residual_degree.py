@@ -92,3 +92,5 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+
+# Reproducibility note: this checks algebra only, not the source diagram identification.

@@ -1,4 +1,4 @@
-- AH.7.477 — **homologada** na CI `50114566300`: 1.860.912 candidatas classificadas; 828.696 trocas válidas e 1.032.216 desconectadas; conectividade equivale a g cruzar o corte de T−f.
+- Lema de validade da troca em árvore geradora — `fundamentals/lemma-validade-troca-aresta-arvore-geradora.md`; T−f+g é árvore se e somente se g cruza o corte fundamental de f.\n- AH.7.477 — **homologada** na CI `50114566300`: 1.860.912 candidatas classificadas; 828.696 trocas válidas e 1.032.216 desconectadas; conectividade equivale a g cruzar o corte de T−f.
 - AH.7.471 — lema demonstrado para a atualização do corte fundamental sob troca de base; auditoria implementada nas duas transições secundárias, CI pendente.
 - AH.7.470 — **homologada** na CI `50109897578`: partições fundamentais e fronteiras de acordes verificadas nas duas trocas; quedas de inclinação 1 e 3 reproduzidas exatamente.
 - AH.7.469 — **homologada** na CI `50109717630`: 8.712 árvores, 156.816 pares árvore-aresta, zero divergências na identidade do corte fundamental.

@@ -38,3 +38,11 @@ A execução `50097695692` concluiu o cálculo com sucesso e avançou para os te
 ## Limites
 
 Mesmo que a execução confirme coincidências ou diferenças específicas, o resultado será descritivo e restrito aos 578 cenários válidos, aos registros AH.429 e às 16 correspondências AH.450. Não demonstra invariância universal, causalidade ou propriedade topológica.
+
+### Resultado preliminar do cálculo (ainda sem homologação)
+
+A etapa de cálculo da execução `50097695692` terminou com sucesso e produziu alinhamento completo dos 578 cenários: 16 emparelhamentos, 57 igualdades e 5 divergências no total. Na aresta companheira excepcional `(1,3)`, os quatro cenários alinham-se assim: três coincidem e um diverge. A divergência única ocorre na chave assinada `(delta da aresta trocada = -1, delta da companheira = +1)`, com resíduos `(0,-6)` no lado `(0,1)` e `(0,2)` no lado `(2,3)`. Nos outros três cenários, os vetores são iguais.
+
+A primeira execução falhou somente nos testes unitários: a função comparadora impunha globalmente 16 emparelhamentos, impedindo seu uso em uma fixture sintética de um emparelhamento. A validação de 16 emparelhamentos foi movida para `verify()`, onde pertence ao contrato dos dados completos; a função comparadora agora aceita subconjuntos para testes. Correção no commit `046198c76da121202d12391bc4815fb1a8e748c0`. A fixture foi também ajustada para testar uma igualdade e uma divergência.
+
+**Status: resultado numérico preliminar; CI integral ainda pendente.**

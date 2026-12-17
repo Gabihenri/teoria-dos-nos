@@ -57,3 +57,8 @@ Cinco testes cobrem definição no bordo, identidade da diferença, limiar exaus
 
 ## Homologação CI
 As execuções de integração, validação após o registro e conferência final serão acrescentadas ao índice após a conclusão do workflow. A homologação permanece restrita aos cálculos e testes descritos; não demonstra extensão estrutural, atingibilidade, sharpness, optimalidade ou novidade.
+
+## CI de correção da normalização
+- [Execução final](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50010037466) — sucesso; cinco testes, incluindo a identidade normalizada corrigida.
+- Artefato: `ah7285-225set-obstruction` (ID `17094839427`); digest SHA-256: `97b8f2491a8726d5ac20efd6ef99148823d1a62d79d88552debb2958ded5b79c`.
+- Commit de teste/correção: `3f9399b5f43e81ac473a9e7f9e6a1e574de3b4ee`.

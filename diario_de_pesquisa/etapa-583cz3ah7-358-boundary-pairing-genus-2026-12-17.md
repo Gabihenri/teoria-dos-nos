@@ -33,3 +33,6 @@ Portanto, neste modelo específico, **não é verdade que todo emparelhamento de
 - `.github/workflows/verify-stage583cz3ah7-358.yml`
 
 **Estado:** CI pendente.
+
+## Auditoria da CI e correção dos fixtures
+A primeira execução `50043614291` confirmou que o verificador principal executou, mas dois testes estavam com as etiquetas planar/gênero-1 trocadas: a bijeção identidade produz gênero 1 (χ=0), enquanto a bijeção que inverte a ordem cíclica do patch direito produz gênero 0 (χ=2). Os fixtures foram corrigidos no commit `ae9b5a3e6343f9ac5c7b782b99f84eb3fe4d082f`. A dependência pytest foi fixada em 9.2.0 no workflow (`d97004f80bd6fa324134cde9c3eb00edd2c8b6b2`). A execução disponível refere-se à versão anterior dos testes; **a versão corrigida ainda aguarda uma nova execução de CI**, portanto a etapa não está homologada.

@@ -1,0 +1,47 @@
+name: Verify Stage 583-CZ.3-AH.7.464 MST Critical Transition Events
+run-name: AH.7.464 exact critical MST transition events
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/verify_stage583cz3ah7_464_mst_critical_transition_events.py"
+      - "scripts/tests/test_stage583cz3ah7_464_mst_critical_transition_events.py"
+      - "scripts/verify_stage583cz3ah7_456_all_edge_response_classes.py"
+      - "scripts/verify_stage583cz3ah7_425_single_edge_sensitivity.py"
+      - ".github/workflows/verify-stage583cz3ah7-464.yml"
+  workflow_dispatch:
+concurrency:
+  group: ah464-mst-critical-transitions
+  cancel-in-progress: true
+permissions:
+  contents: read
+jobs:
+  critical-transition-events:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Compute exact critical transition events
+        run: python scripts/verify_stage583cz3ah7_464_mst_critical_transition_events.py > result.json
+      - name: Publish result summary
+        run: |
+          python - <<'PY'
+          import json, os
+          d=json.load(open("result.json",encoding="utf-8"))
+          lines=["## AH.7.464 — exact MST critical transition events",
+                 f"- Edges: {d['edge_count']}",
+                 f"- Critical events: {d['critical_event_count']}",
+                 f"- Baseline MST count: {d['baseline_mst_count']}"]
+          with open(os.environ["GITHUB_STEP_SUMMARY"],"a",encoding="utf-8") as f:
+              f.write("\\n".join(lines)+"\\n")
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ah464-mst-critical-transition-events
+          path: result.json
+          if-no-files-found: error
+      - name: Run AH.464 unit tests
+        run: python -m unittest scripts/tests/test_stage583cz3ah7_464_mst_critical_transition_events.py -v

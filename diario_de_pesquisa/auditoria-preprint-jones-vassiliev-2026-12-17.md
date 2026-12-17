@@ -207,3 +207,12 @@ O programa confere sinais opostos, dois ramos distintos, overstrand declarado, b
 Limite explícito: o verificador não reconstrói geometria planar nem valida por conta própria as declarações de bigon, over/under e orientação. Ele só testa a consistência dos dados de entrada, que ainda precisam ser transcritos da figura original e justificados independentemente. O workflow foi criado e está ativo, mas a execução CI ainda não foi confirmada.
 
 Commits: verificador b16a300d68592ef69e9852ff21f75591b8659fd2; testes c1931e8433e83f84c410614244e33f70969cba2b; workflow d20ff4434a9bfdf55c2a5e587e9765253e8dd0c4.
+
+
+## 17/12/2026 — Fortalecimento do verificador RII
+
+A revisão identificou duas lacunas na primeira versão do verificador: crossings poderiam ser reutilizados em pares RII distintos, e o crossing residual poderia também aparecer entre os crossings removidos. Foi adicionada validação por estado para impedir ambas as situações, além de exigir quatro portos de fronteira distintos, dois ramos residuais distintos e sinal residual ±1.
+
+Foram adicionados três testes negativos para reutilização de crossing, remoção indevida do residual e quantidade incorreta de portos. Isso amplia a verificação de consistência dos dados fornecidos, mas não verifica a geometria que originou os dados.
+
+A consulta ao GitHub não retornou execução CI nem status associado aos commits. A execução dos testes continua pendente; não registrar como homologado.

@@ -1,0 +1,47 @@
+name: Verify Stage 583-CZ.3-AH.7.488 Structural Boundary Swap
+run-name: AH.7.488 structural boundary swap
+on:
+  push:
+    branches: [main]
+    paths:
+      - "fundamentals/proposition-structural-boundary-swap-under-reversal.md"
+      - "scripts/verify_stage583cz3ah7_488_structural_boundary_swap.py"
+      - "scripts/tests/test_stage583cz3ah7_488_structural_boundary_swap.py"
+      - ".github/workflows/verify-stage583cz3ah7-488.yml"
+  workflow_dispatch:
+concurrency:
+  group: ah488-structural-boundary-swap
+  cancel-in-progress: true
+permissions:
+  contents: read
+jobs:
+  structural-swap:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Audit structural boundary swap
+        run: python scripts/verify_stage583cz3ah7_488_structural_boundary_swap.py > result.json
+      - name: Publish result summary
+        run: |
+          python - <<'PY'
+          import json, os
+          d=json.load(open("result.json",encoding="utf-8"))
+          lines=["## AH.7.488 — structural boundary swap",
+                 f"- Valid directed exchanges: {d['valid_directed_exchanges']}",
+                 f"- Incidence classes: {d['incidence_class_count']}",
+                 f"- Structural swap: {d['identity']}",
+                 f"- Reverse component partition preserved: {d['reverse_component_partition_preserved']}"]
+          with open(os.environ["GITHUB_STEP_SUMMARY"],"a",encoding="utf-8") as f:
+              f.write("\n".join(lines)+"\n")
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ah488-structural-boundary-swap
+          path: result.json
+          if-no-files-found: error
+      - name: Run AH.488 unit tests
+        run: python scripts/tests/test_stage583cz3ah7_488_structural_boundary_swap.py -v

@@ -1,0 +1,45 @@
+name: Verify Stage 583-CZ.3-AH.7.501 Reversal Orbit Compression
+run-name: AH.7.501 lossless reversal orbit compression
+on:
+  push:
+    branches: [main]
+    paths:
+      - "fundamentals/protocol-reversal-orbit-compression.md"
+      - "scripts/verify_stage583cz3ah7_501_reversal_compression.py"
+      - "scripts/tests/test_stage583cz3ah7_501_reversal_compression.py"
+      - ".github/workflows/verify-stage583cz3ah7-501.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  reversal-compression:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify lossless reversal orbit encoding and measure bytes
+        run: python scripts/verify_stage583cz3ah7_501_reversal_compression.py > result.json
+      - name: Publish result summary
+        run: |
+          python - <<'PY'
+          import json, os
+          d=json.load(open("result.json",encoding="utf-8"))["summary"]
+          lines=["## AH.7.501 — reversal orbit compression",
+                 f"- Exact reconstruction: {d['exact_reconstruction']}",
+                 f"- Classes stored: {d['classes_stored']} / {d['classes_original']}",
+                 f"- Support terms stored: {d['stored_terms']} / {d['original_support_terms']}",
+                 f"- JSON: {d['json_bytes_baseline']} -> {d['json_bytes_reversal']} B",
+                 f"- gzip: {d['gzip_bytes_baseline']} -> {d['gzip_bytes_reversal']} B"]
+          with open(os.environ["GITHUB_STEP_SUMMARY"],"a",encoding="utf-8") as f:
+              f.write("\n".join(lines)+"\n")
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ah501-reversal-orbit-compression
+          path: result.json
+          if-no-files-found: error
+      - name: Run AH.501 unit tests
+        run: python scripts/tests/test_stage583cz3ah7_501_reversal_compression.py -v

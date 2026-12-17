@@ -274,3 +274,13 @@ O validador foi corrigido:
 Os testes agora cobrem tanto a rejeição de duplicatas dentro de um mesmo estágio quanto a aceitação de identidades persistentes entre estágios. Essa distinção evita confundir continuidade topológica com duplicação inválida.
 
 A alteração foi enviada ao branch `main`. A execução de CI correspondente ainda não foi confirmada; portanto, não declaro esta correção homologada. A validação continua estrutural e não certifica isotopia nem movimentos Reidemeister.
+
+
+### CI da correção de identidade entre estágios
+
+A correção de unicidade local por estágio passou na CI dedicada:
+- run `50159735554`, execução #13;
+- job `unit-tests`, conclusão `success`;
+- regressões, bookkeeping e rejeição do template incompleto: todos os passos concluídos com sucesso.
+
+A suíte passa a totalizar **23 testes**: 16 de prontidão/transcrição e 7 de palavras residuais. A mudança foi importante porque evita rejeitar a persistência legítima de crossing IDs e semiarcos entre diagramas sucessivos.

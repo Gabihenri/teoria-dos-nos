@@ -41,7 +41,7 @@ A execução integral AH.454 reconstruiu os quatro cenários assinados em cada l
 
 Os outros três cenários alinhados têm resíduos iguais entre os lados. A diferença excepcional de oito unidades decorre, aritmeticamente, da diferença entre os valores isolados 127 e 119 da aresta perturbada; os termos conjunto, companheira e base coincidem neste cenário. Isso identifica a parcela numérica divergente, sem estabelecer mecanismo causal.
 
-**CI integral aprovada:** [run 50100370548](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50100370548), commit `9cca90a273a7e17f4a62aabf108bf9f87824251f`; cálculo principal e três testes unitários concluídos com sucesso. Uma execução posterior, acionada por atualização somente dos testes, permanece em andamento e será observada separadamente.
+**CI integral final aprovada:** [run 50100684899](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50100684899), commit `9842b8cd4a369769c82dd527e088d32855a3cc28`; cálculo principal e três testes unitários concluídos com sucesso. A execução também confirma a versão final dos testes após a correção da assinatura de `decompose`.
 
 **Estado: homologada computacionalmente**, restrita aos registros AH.428/AH.429 e à correspondência finita AH.450 com companheira (1,3). Não demonstra causalidade, propriedade topológica geral nem invariância universal.
 

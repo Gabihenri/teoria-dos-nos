@@ -101,3 +101,7 @@ O script enumera multiconjuntos sem ordená-los artificialmente, constrói as fi
 **Conjectura auxiliar:** a desigualdade \(2E\geq3\Delta\) em dimensão arbitrária sob as hipóteses do problema.
 
 **Em aberto:** provar a conjectura auxiliar, determinar se ela pode ser fortalecida para fornecer uma cota inferior absoluta para \(\Delta\), e estabelecer a conjectura principal \(\mu\leq2^{m-1}\).
+
+## 8. CI e homologação
+
+A execução [\`50016205633\`](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50016205633) terminou com sucesso. O censo exato, a desigualdade observada, os 20 casos de igualdade e os testes unitários foram aprovados. A CI certifica a reprodutibilidade em 5×5, não a conjectura auxiliar para dimensões arbitrárias.

@@ -64,7 +64,7 @@ def extremal_isomorphism_census(m,n):
 
 def cycle_formula(n):
     if n<4 or n%2:raise ValueError("n must be even and at least 4")
-    return sum((n//k)*math.comb(k,n-2*k)
+    return sum((n*math.comb(k,n-2*k))//k
                for k in range((n+2)//3,(n//2)+1))
 
 def cycle_direct(n):

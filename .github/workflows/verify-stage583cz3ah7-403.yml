@@ -1,0 +1,28 @@
+name: Verify Stage 583-CZ.3-AH.7.403 Connector Route Exchanges
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/verify_stage583cz3ah7_386_two_cycle_graph_of_pants.py"
+      - "scripts/verify_stage583cz3ah7_394_full_graph_to_cellular_isomorphism.py"
+      - "scripts/verify_stage583cz3ah7_401_all_graph_tree_maps.py"
+      - "scripts/verify_stage583cz3ah7_402_tree_exchange_graph.py"
+      - "scripts/verify_stage583cz3ah7_403_connector_route_exchanges.py"
+      - "scripts/tests/test_stage583cz3ah7_403_connector_route_exchanges.py"
+      - ".github/workflows/verify-stage583cz3ah7-403.yml"
+      - "diario_de_pesquisa/etapa-583cz3ah7-403-connector-route-exchanges-2026-12-17.md"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  connector-route-exchanges:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python scripts/verify_stage583cz3ah7_403_connector_route_exchanges.py
+      - run: |
+          python -m pip install pytest==9.2.0
+          pytest -q scripts/tests/test_stage583cz3ah7_403_connector_route_exchanges.py

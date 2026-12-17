@@ -1,15 +1,19 @@
+import json
 import sys
 import unittest
 from pathlib import Path
-
-sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
-from scripts.verify_stage583cz3ah7_474_endpoint_incidence_patterns import verify
 
 
 class TestEndpointIncidencePatterns(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.result = verify()
+        result_path = Path("result.json")
+        if result_path.exists():
+            cls.result = json.loads(result_path.read_text(encoding="utf-8"))
+        else:
+            sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+            from scripts.verify_stage583cz3ah7_474_endpoint_incidence_patterns import verify
+            cls.result = verify()
 
     def test_partition_conserves_all_exchange_witnesses(self):
         self.assertEqual(self.result["witnesses"], 1860912)

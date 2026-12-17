@@ -28,6 +28,6 @@ class AH7287Tests(unittest.TestCase):
     self.assertEqual(lhs,rhs)
  def test_audit_scope(self):
   result=ah.audit()
-  self.assertIn("all integers k>=3",result["theorem"])
+  self.assertIn("For every integer k>=3",result["theorem"])
   self.assertIn("does not prove extension",result["scope"])
 if __name__=="__main__": unittest.main()

@@ -48,6 +48,51 @@ def verify_seed_skein_identity() -> bool:
     lhs = add_x(shift_x({2: 1, 6: 1, 8: -1}, -2), {2: -1})
     return lhs == skein_defect()
 
+def p_squared_times(poly: PolyX) -> PolyX:
+    """Multiply by p^2=(x-x^-1)^2; the supplied residuals have min exponent >=2."""
+    result = add_x(shift_x(poly, 2), shift_x(poly, 0), scale=-2)
+    return add_x(result, shift_x(poly, -2))
+
+def anchored_growth_defect() -> PolyX:
+    """D=x^4-1+p*x^2*H for the actual unknot-anchored twist recurrence."""
+    px2h = shift_x(skein_defect(), 2)
+    return add_x(add_x({4: 1}, {0: -1}), px2h)
+
+def anchored_growth_defect_factorization() -> PolyX:
+    """Expand (x^2-1)(1-x^6), the exact factorization of D."""
+    return multiply_x({2: 1, 0: -1}, {0: 1, 6: -1})
+
+def anchored_residual_polynomial(m: int) -> PolyX:
+    """R_m for m>=0, with R_0=1 and R_(m+1)=x^4 R_m+p*x^2*H."""
+    if m < 0:
+        raise ValueError('m must be nonnegative')
+    value: PolyX = {0: 1}
+    forcing = shift_x(skein_defect(), 2)
+    for _ in range(m):
+        value = add_x(shift_x(value, 4), forcing)
+    return value
+
+def locked_state_growth_term(length: int) -> PolyX:
+    """Return -p^2 R_m, where the residual block has odd length L=2m-1."""
+    if length < 1 or length % 2 == 0:
+        raise ValueError('length must be a positive odd integer')
+    m = (length + 1) // 2
+    return shift_x(p_squared_times(anchored_residual_polynomial(m)), 0, scale=-1)
+
+def locked_state_growth_audit(length: int, direct_combination_cap: int = 18) -> dict:
+    growth = locked_state_growth_term(length)
+    jvp = jvp_coefficients(growth)
+    degree = max(jvp, default=-1)
+    leading = jvp.get(degree, (0, 0))
+    return {
+        'length': length,
+        'twist_parameter_m': (length + 1) // 2,
+        'growth_term': growth,
+        'jvp_degree': degree,
+        'leading_jvp_vector': leading,
+        'direct_combination_cap': direct_combination_cap,
+        'cannot_be_cancelled_by_direct_combination': degree > direct_combination_cap and leading != (0, 0),
+    }
 def verify_residual_skein_identity(length: int) -> bool:
     if length < 3 or length % 2 == 0:
         raise ValueError('length must be an odd integer at least 3')

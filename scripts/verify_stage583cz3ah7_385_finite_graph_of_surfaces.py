@@ -126,14 +126,17 @@ def graph_of_surfaces_presentation(surfaces, gluings, degrees=None):
     }
 
 
-def quotient_graph_of_surfaces(surfaces, gluings, offsets=None):
+def quotient_graph_of_surfaces(surfaces, gluings, offsets=None, degrees=None):
     """Construct the finite CW quotient for a connected graph of surface gluings."""
     if len(surfaces) < 2 or not gluings:
         raise ValueError("at least two surfaces and one gluing edge are required")
     _graph_tree(len(surfaces), gluings)
     offsets = offsets if offsets is not None else [0] * len(gluings)
+    degrees = degrees if degrees is not None else [-1] * len(gluings)
     if len(offsets) != len(gluings):
         raise ValueError("one cyclic offset is required per gluing")
+    if len(degrees) != len(gluings) or any(d not in (-1, 1) for d in degrees):
+        raise ValueError("one boundary degree (+1 or -1) is required per gluing")
     for surface in surfaces:
         AH377.classify_surface(surface)
 
@@ -149,7 +152,7 @@ def quotient_graph_of_surfaces(surfaces, gluings, offsets=None):
         boundary_data.append(surface.get("boundary_components", []))
 
     used = [set() for _ in surfaces]
-    for edge, offset in zip(gluings, offsets):
+    for edge, offset, degree in zip(gluings, offsets, degrees):
         u, v = edge["left"], edge["right"]
         a, b = edge["left_boundary"], edge["right_boundary"]
         if not (0 <= a < len(boundary_data[u]) and 0 <= b < len(boundary_data[v])):
@@ -165,8 +168,14 @@ def quotient_graph_of_surfaces(surfaces, gluings, offsets=None):
         if not isinstance(offset, int) or not 0 <= offset < n:
             raise ValueError("offset must be an integer in the cyclic range")
         for j in range(n):
-            vu.union((u, lc["vertices"][j]), (v, rc["vertices"][(offset-j) % n]))
-            eu.union((u, lc["edges"][j]), (v, rc["edges"][(offset-j-1) % n]))
+            if degree == -1:
+                target_vertex = (offset-j) % n
+                target_edge = (offset-j-1) % n
+            else:
+                target_vertex = (offset+j) % n
+                target_edge = (offset+j) % n
+            vu.union((u, lc["vertices"][j]), (v, rc["vertices"][target_vertex]))
+            eu.union((u, lc["edges"][j]), (v, rc["edges"][target_edge]))
 
     classes = {}
     for i, surface in enumerate(surfaces):
@@ -213,7 +222,8 @@ def _abelianized_rank(presentation):
 
 
 def compare_graph(surfaces, gluings, offsets=None, degrees=None):
-    quotient = quotient_graph_of_surfaces(surfaces, gluings, offsets)
+    degrees = degrees if degrees is not None else [-1] * len(gluings)
+    quotient = quotient_graph_of_surfaces(surfaces, gluings, offsets, degrees)
     geometric = AH381.cellular_fundamental_group(quotient["complex"])
     algebraic = graph_of_surfaces_presentation(surfaces, gluings, degrees)
     gs = AH383._canonical_signature(geometric)
@@ -241,7 +251,7 @@ def verify():
         {"left": 1, "right": 2, "left_boundary": 1, "right_boundary": 0},
         {"left": 2, "right": 0, "left_boundary": 1, "right_boundary": 1},
     ]
-    result = compare_graph(surfaces, gluings, [0, 0, 0], [-1, -1, -1])
+    result = compare_graph(surfaces, gluings, [0, 0, 0], [1, -1, -1])
     assert result["graph"]["cycle_rank"] == 1
     assert len(result["stable_letters"]) == 1
     assert result["surface_classification"] == {"type": "orientable", "genus": 1}, result

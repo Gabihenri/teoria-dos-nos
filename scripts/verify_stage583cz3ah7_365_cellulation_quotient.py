@@ -58,6 +58,10 @@ def validate_surface(surface):
 
 def glue_cellulations(A,B,cycle_a,cycle_b,offset=0):
     validate_surface(A); validate_surface(B)
+    if set(A["vertices"]) & set(B["vertices"]):
+        raise ValueError("vertex identifiers must be disjoint between patches")
+    if set(A["edges"]) & set(B["edges"]):
+        raise ValueError("edge identifiers must be disjoint between patches")
     if cycle_a not in A["boundary_cycles"] or cycle_b not in B["boundary_cycles"]:
         raise ValueError("selected cycles must be declared boundary components")
     ca,cb=cycle_a,cycle_b

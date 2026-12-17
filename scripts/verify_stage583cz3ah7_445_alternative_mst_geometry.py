@@ -2,6 +2,7 @@
 """AH.7.445: reclassify the fixed residual census against the alternate primary MST."""
 import importlib.util
 from collections import Counter, defaultdict, deque
+from functools import lru_cache
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -17,6 +18,11 @@ def _load(name, filename):
 AH429 = _load("ah7445_429", "verify_stage583cz3ah7_429_interaction_residuals.py")
 AH420 = _load("ah7445_420", "verify_stage583cz3ah7_420_mst_cycle_profiles.py")
 AH421 = _load("ah7445_421", "verify_stage583cz3ah7_421_lexicographic_mst_selection.py")
+# Share and memoize the expensive AH.420 profile computation across the AH.421
+# selector, the alternative-tree lookup, and the unit tests in this process.
+AH421.AH420 = AH420
+AH420.verify = lru_cache(maxsize=1)(AH420.verify)
+AH421.verify = lru_cache(maxsize=1)(AH421.verify)
 VERTICES = tuple(range(8))
 
 

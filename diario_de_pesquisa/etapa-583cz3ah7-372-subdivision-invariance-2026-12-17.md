@@ -41,4 +41,4 @@ Também não reconstrói ainda o mapa ribbon ((D,\alpha,\sigma)) nem associa a c
 - `scripts/tests/test_stage583cz3ah7_372_subdivision_invariance.py`.
 - `.github/workflows/verify-ah7-372-subdivision-invariance.yml`.
 
-**Estado:** implementação e testes submetidos; CI pendente.
+**CI homologada:** execução GitHub Actions `50188169253` concluída com sucesso; verificador AH.7.371 aprovado e 16 testes passaram em 0,15 s. A homologação é computacional e restrita aos casos e invariantes declarados; revisão matemática e integração continuam pendentes.

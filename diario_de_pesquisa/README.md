@@ -1,3 +1,4 @@
+- [Etapa 583-CZ.3-AH.7.332 — prova por seis casos da classificação de incidência — 17/12/2026](etapa-583cz3ah7-332-symbolic-incidence-proof-2026-12-17.md) — redução a seis casos e limite cinco no modelo de incidência.
 - [Etapa 583-CZ.3-AH.7.331 — classificação exata pela incidência dos geradores — 17/12/2026](etapa-583cz3ah7-331-incidence-classification-2026-12-17.md) — limite cinco na classificação finita de três elementos por três geradores.
 - [Etapa 583-CZ.3-AH.7.330 — auditoria da relaxação combinatória no cubo tridimensional — 17/12/2026](etapa-583cz3ah7-330-three-cube-relaxation-2026-12-17.md) — contraexemplo abstrato com seis rótulos; exige incorporar fibras e incidências completas.
 - [Etapa 583-CZ.3-AH.7.329 — vetores de evitação sob restrições das fibras — 17/12/2026](etapa-583cz3ah7-329-fibre-constrained-evasion-2026-12-17.md) — obstrução finita de seis rótulos para o esqueleto AH.7.322.

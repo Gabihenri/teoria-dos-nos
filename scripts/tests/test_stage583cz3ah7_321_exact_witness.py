@@ -20,11 +20,10 @@ def test_residual_labels_are_four_distinct_nonempty_subsets():
     assert all(not (value & ~GENERATORS[TOGGLE]) for value in values)
 
 
-def test_labels_form_a_strict_inclusion_chain():
-    ordered = sorted(set(LABELS.values()), key=lambda x: (x.bit_count(), x))
-    assert ordered == [2, 256, 258, 262]
-    assert all(
-        ordered[i] != ordered[i + 1]
-        and (ordered[i] & ordered[i + 1]) == ordered[i]
-        for i in range(len(ordered) - 1)
-    )
+def test_labels_form_a_four_element_poset_not_a_chain():
+    values = set(LABELS.values())
+    assert values == {2, 256, 258, 262}
+    assert (2 & 256) == 0  # the singleton labels are incomparable
+    assert (2 & 258) == 2
+    assert (256 & 258) == 256
+    assert (258 & 262) == 258

@@ -49,3 +49,8 @@ A primeira execução da CI `50112482870` falhou na checagem de simetria do hist
 ## Homologação
 
 **Homologada** na execução `50113833993`, concluída com sucesso. O verificador corrigido classificou as 1.860.912 testemunhas em nove padrões de incidência; as nove classes contêm sinais negativo, nulo e positivo, e a classe triangular mantém histograma simétrico. Artefato `ah474-endpoint-incidence-patterns` publicado e testes unitários aprovados.
+
+
+## Nota de revisão metodológica — 17/12/2026
+
+A CI verde confirma a execução do classificador, mas não corrige a hipótese de validade herdada da AH.473. Os nove padrões e suas frequências descrevem as 1.860.912 configurações históricas; como parte delas não produz uma árvore após (T-f+g), não constituem a distribuição de padrões das trocas de base válidas. A AH.477 audita a conectividade e a classificação válida será reavaliada.

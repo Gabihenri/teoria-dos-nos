@@ -56,7 +56,7 @@ def _graph_tree(vertex_count, gluings):
     return tree_edges
 
 
-def graph_of_surfaces_presentation(surfaces, gluings, degrees=None):
+def graph_of_surfaces_presentation(surfaces, gluings, degrees=None, tree_edges=None):
     """Presentation from vertex groups, edge maps, a maximal tree and stable letters.
 
     Each gluing record has left/right vertex indices and boundary component indices.

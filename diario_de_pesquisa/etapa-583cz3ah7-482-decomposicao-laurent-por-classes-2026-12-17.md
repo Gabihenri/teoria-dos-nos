@@ -29,3 +29,12 @@ Nas classes auto-reversas, cada polinômio é recíproco por si. Nas classes nã
 ## Estado
 
 Pendente de execução integral, artefato e CI verde. A predição decorre formalmente da involução, mas a decomposição numérica por classe ainda será auditada.
+
+
+## Resultado e homologação
+
+**Homologada** na CI `50118073575`: [execução](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50118073575). O cálculo integral, o artefato `ah482-classwise-laurent-decomposition` e os testes unitários passaram. O artefato foi baixado e inspecionado.
+
+A auditoria confirmou 828.696 trocas direcionadas válidas distribuídas em oito classes: quatro auto-reversas e dois pares reversos. Para cada assinatura ((a,b,c,u)), a classe reversa ((b,a,c,u)) tem cardinalidade igual e histograma refletido. A soma dos oito polinômios de classe reproduz exatamente o histograma global. A soma dos momentos de ordens 2 e 4 reproduz (6.371.488) e (112.033.888), respectivamente.
+
+A reciprocidade global de AH.481 está, assim, decomposta e verificada classe a classe. Escopo permanece o censo finito de trocas de árvores geradoras no grafo auxiliar, sem interpretação como invariante topológico.

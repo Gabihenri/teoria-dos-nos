@@ -5,6 +5,8 @@ on:
     paths:
       - "scripts/verify_stage583cz3ah7_319_comparable_labels_in_component.py"
       - "scripts/tests/test_stage583cz3ah7_319_comparable_labels_in_component.py"
+      - "scripts/verify_stage583cz3ah7_319_exact_witness.py"
+      - "scripts/tests/test_stage583cz3ah7_319_exact_witness.py"
       - ".github/workflows/verify-stage583cz3ah7-319.yml"
       - "diario_de_pesquisa/etapa-583cz3ah7-319-comparable-labels-in-component-2026-12-17.md"
   workflow_dispatch:
@@ -20,7 +22,9 @@ jobs:
           python-version: "3.12"
       - name: Run deterministic search
         run: python scripts/verify_stage583cz3ah7_319_comparable_labels_in_component.py
+      - name: Verify exact witness
+        run: python scripts/verify_stage583cz3ah7_319_exact_witness.py
       - name: Unit tests
         run: |
           python -m pip install pytest
-          pytest -q scripts/tests/test_stage583cz3ah7_319_comparable_labels_in_component.py
+          pytest -q scripts/tests/test_stage583cz3ah7_319_comparable_labels_in_component.py scripts/tests/test_stage583cz3ah7_319_exact_witness.py

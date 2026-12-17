@@ -35,3 +35,30 @@ A minimalidade é relativa ao número de setas geradoras necessárias para conec
 - `.github/workflows/verify-stage583cz3ah7-416.yml`
 
 Resultado e CI aguardando execução.
+
+## Resultado homologado
+
+A execução específica `50070038199` concluiu com sucesso (job `154362878148`):
+- Objetos: **8**.
+- Arestas de troca disponíveis: **18**.
+- Geradores selecionados: **7**.
+- Limite inferior por conectividade: **7**.
+- Mapas de aresta reconstruídos por composição da árvore: **18/18**.
+- Verificações dirigidas incluindo inversas: **36/36**.
+- Testes automatizados: **2 passed**.
+
+O replay confirmou os sete geradores e suas inversas. Os 18 mapas de aresta coincidem exatamente, como tuplas de palavras livres reduzidas, com as rotas compostas pela árvore geradora. Logo, sete setas bastam e são mínimas para gerar por composição e inversas o grupóide conexo restrito aos oito objetos.
+
+### Sete geradores escolhidos
+
+| Aresta | Movimentos Nielsen |
+|---|---:|
+| 0 → 1 | 3 |
+| 0 → 2 | 2 |
+| 0 → 4 | 3 |
+| 0 → 6 | 4 |
+| 1 → 3 | 2 |
+| 1 → 5 | 7 |
+| 2 → 7 | 2 |
+
+**Ressalva:** a minimalidade provada é em número de setas geradoras para conectar os oito objetos, não em número total de movimentos Nielsen. A busca por transportes de menor custo em movimentos é uma questão distinta.

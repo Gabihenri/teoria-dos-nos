@@ -119,3 +119,21 @@ python scripts/verify_g2_L3_transcription_readiness.py --require-complete
 Deve falhar enquanto os crossing IDs, quatro semiarcos, relações over/under, orientações e discos locais permanecerem sem transcrição. Esse modo evita que o template vazio seja confundido com certificado.
 
 **Limite:** mesmo quando os campos estiverem preenchidos, o programa verifica completude estrutural dos dados, não a validade topológica dos movimentos. Uma revisão matemática independente continua necessária.
+
+
+## Testes de regressão do validador
+
+Criado `scripts/test_g2_L3_transcription_readiness.py`, com seis testes:
+1. template de referência passa na auditoria de bookkeeping;
+2. template vazio falha no modo `--require-complete`;
+3. multiplicidade incorreta do sinal oposto é rejeitada;
+4. comprimento incorreto do estágio intermediário é rejeitado;
+5. reordenação dos movimentos é rejeitada;
+6. ID duplicado de estágio é rejeitado.
+
+Execução prevista a partir da raiz:
+```bash
+python -m unittest discover -s scripts -p 'test_g2_L3_transcription_readiness.py' -v
+```
+
+Os testes exercitam o validador de estrutura; não certificam movimentos topológicos.

@@ -46,4 +46,4 @@ jobs:
           path: result.json
           if-no-files-found: error
       - name: Run AH.469 unit tests
-        run: python -m unittest scripts/tests/test_stage583cz3ah7_469_global_cut_sensitivity.py -v
+        run: python scripts/tests/test_stage583cz3ah7_469_global_cut_sensitivity.py -v

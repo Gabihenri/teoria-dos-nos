@@ -68,11 +68,11 @@ def annulus():
 def verify():
     d1=disk(); d2=disk(); a=annulus()
     dd=glue_surface_data(d1,d2,d1["boundary_cycles"][0],d2["boundary_cycles"][0])
-    ad=glue_surface_data(a,d1,a["boundary_cycles"][0],d1["boundary_cycles"][0])
+    aa=glue_surface_data(a,a,a["boundary_cycles"][0],a["boundary_cycles"][1])
     assert (dd["genus"],dd["boundary_components"],dd["euler_characteristic"])==(0,0,2)
-    assert (ad["genus"],ad["boundary_components"],ad["euler_characteristic"])==(0,1,1)
+    assert (aa["genus"],aa["boundary_components"],aa["euler_characteristic"])==(0,2,0)
     return {"disk_plus_disk":{"genus":dd["genus"],"boundary_components":dd["boundary_components"],"chi":dd["euler_characteristic"]},
-            "annulus_plus_disk":{"genus":ad["genus"],"boundary_components":ad["boundary_components"],"chi":ad["euler_characteristic"]},
+            "annulus_plus_annulus":{"genus":aa["genus"],"boundary_components":aa["boundary_components"],"chi":aa["euler_characteristic"]},
             "scope":"certifies reverse boundary pairing and genus additivity; no quotient rotation system"}
 
 

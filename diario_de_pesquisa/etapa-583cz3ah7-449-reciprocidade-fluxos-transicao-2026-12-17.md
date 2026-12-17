@@ -36,3 +36,20 @@ A comparação está condicionada às duas árvores primárias mínimas examinad
 ## Estado
 
 Implementação publicada; CI pendente. Não homologar antes da execução integral e dos quatro testes unitários.
+
+## Resultados certificados e homologação
+
+CI: [50092750266](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50092750266), commit `f2ce950f46f39b4f17e3778af3afa17d9794d43a`; cálculo integral e quatro testes unitários aprovados.
+
+A comparação confirmou igualdade exata das multiplicidades das transições reversas:
+- `chord_chord -> chord_tree`: 10 em `edge_01`, correspondendo a `chord_tree -> chord_chord`: 10 em `edge_23`;
+- `chord_tree -> tree_tree`: 6 em `edge_01`, correspondendo a `tree_tree -> chord_tree`: 6 em `edge_23`.
+
+Balanços líquidos (entradas menos saídas):
+- `edge_01`: `chord_chord = -10`, `chord_tree = +4`, `tree_tree = +6`;
+- `edge_23`: `chord_chord = +10`, `chord_tree = -4`, `tree_tree = -6`;
+- combinado: balanço zero em todas as três classes.
+
+Conservação: 153 pares e 578 cenários. Cada assinatura exclusiva tem 16 pares que mudam de classe. Os fluxos reversos cancelam exatamente quando as duas assinaturas são agregadas.
+
+**AH.7.449 homologada.** A identidade é exata para as duas árvores primárias examinadas e o censo fixo AH.429; não demonstra causalidade, invariância topológica nem universalidade.

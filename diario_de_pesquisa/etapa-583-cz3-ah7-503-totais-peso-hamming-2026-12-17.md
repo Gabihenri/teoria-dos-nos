@@ -23,3 +23,10 @@ A regularidade é verificada computacionalmente no censo AH.494. Ela sugere uma 
 
 ## Limite
 Resultado auxiliar do censo de trocas em árvores geradoras, não invariante topológico de nós/links.
+
+
+## Homologação computacional e explicação estrutural
+
+A CI `50128010414` terminou com sucesso: verificador, resumo, artefato e três testes unitários aprovados. A regularidade dos totais está homologada para o censo finito de 828.696 trocas.
+
+A investigação seguinte identificou uma explicação combinatória candidata e explícita: reversão `R:(T;e,f,g)→(T-f+g;e,g,f)` e rotação `C:(T;e,f,g)→(T-f+g;g,e,f)`. Elas induzem, respectivamente, a transposição `(a,b,c)→(b,a,c)` e o ciclo `(a,b,c)→(b,c,a)), gerando `S3`. A demonstração detalhada e o teste dos histogramas tridimensionais foram separados na AH.504; a covariância tridimensional ainda aguarda CI.

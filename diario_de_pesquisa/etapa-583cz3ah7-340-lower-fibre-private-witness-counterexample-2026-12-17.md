@@ -104,3 +104,10 @@ O que ele **não** preserva é a unicidade da fatia externa da AH.7.335: agora a
 - \`.github/workflows/verify-stage583cz3ah7-340.yml\`
 
 A CI confere as fibras por enumeração exata, os sete vértices e rótulos essenciais, a conectividade e as duas coberturas externas minimais. A conclusão é um contraexemplo matemático concreto, não uma conjectura.
+
+
+## 7. Homologação CI
+
+A execução [50038872062](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50038872062) concluiu com sucesso. O verificador exato e os quatro testes passaram, incluindo a enumeração integral das fibras inferior e superior relevante, a classificação das coberturas residuais minimais, os sete rótulos essenciais e a conectividade.
+
+**AH.7.340 homologada pela CI.** A homologação certifica a instância concreta e as verificações codificadas. A refutação da implicação geral decorre da construção explícita descrita nas seções 2–5.

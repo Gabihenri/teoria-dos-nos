@@ -52,3 +52,37 @@ O verificador scripts/verify_planar_rii_bigon.py cobre parte do item 3 para um c
 A via mais produtiva é localizar no argumento textual a definição exata da classe de blocos Z admissíveis e das hipóteses de orientação. Sem isso, “para todo Z” não é uma proposição formalmente especificada. Depois, a máquina pode ser expressa como um lema parametrizado por essas hipóteses, sem inventar uma expansão L=3.
 
 **Conclusão:** a fonte sustenta um contrato de redução por classes de sinais; a certificação geométrica independente da máquina G1 continua pendente.
+
+
+## 7. Explicitação dos 16 estados
+
+Com a ordem de sinais ((y_0,y'_0,y_{L+1},y'_{L+1})), a partição registrada no protocolo é:
+
+| Classe | Estados |
+|---|---|
+| I | `+-++`, `+---`, `-+++`, `-+--` |
+| II | `+++-`, `++-+`, `--+-`, `---+` |
+| III | `+-+-`, `+--+`, `-++-`, `-+-+` |
+| Bloqueados | `++++`, `++--`, `--++`, `----` |
+
+A ordem dos símbolos é parte da definição; sem ela, palavras como `+-+-` podem ser interpretadas incorretamente.
+
+## 8. Precisão sobre a notação dos limites
+
+A extração textual da Proposição 5.12 registra os limites (B_I\le B_{\mathrm{host}}+5) para os padrões I/II em conjunto e (B_{II}\le B_{\mathrm{host}}-1) para o padrão III. A tabela auxiliar de extração contém uma inconsistência de subscrito em sua linha Tipo II; não se deve ler isso como um terceiro limite nem atribuir (B_I) separadamente a cada subpadrão.
+
+Assim, a leitura segura é:
+- **Família I/II:** um RII; depois dos movimentos R1, no máximo dois crossings de clasp e um loop adicional; limite (B_I\le B_{\mathrm{host}}+5).
+- **Família III:** dois RII; depois dos movimentos R1, nenhum crossing de clasp e no máximo um loop adicional; limite (B_{II}\le B_{\mathrm{host}}-1).
+
+Os subscritos (I,II) designam as duas famílias de estimativa da proposição, não devem ser confundidos automaticamente com as três classes geométricas individuais.
+
+## 9. Uniformidade em Z: hipótese e lacuna de formalização
+
+A fonte declara que (Z\in Q_Z) é arbitrário e que os padrões funcionam uniformemente para todas as atribuições de sinais em (Z). Isso é uma afirmação dos autores que foi recuperada na leitura da subseção 5.6. Para convertê-la em um lema formal independente neste repositório, ainda precisamos transcrever a definição de (Q_Z), incluindo:
+- a estrutura permitida de (Z) e a posição de suas extremidades;
+- a convenção de orientação dos fios em (Z);
+- quais atribuições de sinais são quantificadas;
+- a relação de adjacência entre os crossings residuais e os clasps da máquina.
+
+Sem esses dados, a expressão “para todo (Z\in Q_Z)” pode ser citada como afirmação da fonte, mas não reprovada nem provada por nosso verificador combinatório atual.

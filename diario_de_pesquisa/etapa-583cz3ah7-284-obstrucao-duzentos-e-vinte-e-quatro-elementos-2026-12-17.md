@@ -52,4 +52,10 @@ Cinco testes cobrem definição no bordo, identidade da diferença, limiar exaus
 **Em aberto:** extensão desses lemas, atingibilidade, sharpness, optimalidade e novidade. CI não substitui demonstração matemática.
 
 ## Homologação CI
-As execuções de integração, validação após o registro e conferência final serão acrescentadas ao índice após a conclusão do workflow. A homologação permanece restrita aos cálculos e testes descritos; não demonstra extensão estrutural, atingibilidade, sharpness, optimalidade ou novidade.
+
+- [CI de integração](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50009323744) — sucesso; cinco testes aprovados; certificado gerado e enviado.
+- [CI final de registro](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50009329849) — sucesso; cinco testes aprovados; certificado gerado e enviado.
+- Artefato final: [17094932872](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50009329849) — `ah7284-224set-obstruction`; SHA-256 do ZIP: `ee1159adc296ad2fa4c4bb05094b0407d93eb1b087286329e0ec952a086d0cae`.
+- Commit auditado pela CI final: `6d3a4b511e6f2025a2aa878254c12b5038f6f597`.
+
+Homologação computacional restrita aos cálculos e testes descritos; não demonstra extensão estrutural, atingibilidade, sharpness, optimalidade ou novidade.

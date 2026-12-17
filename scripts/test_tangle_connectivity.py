@@ -81,6 +81,18 @@ class TangleConnectivityTests(unittest.TestCase):
         data["arcs"][0]["endpoints"][0]["flow"] = []
         self.assertTrue(any("flow must be IN or OUT" in e for e in validate(data)))
 
+    def test_unhashable_crossing_id_is_rejected_without_crashing(self):
+        data = fixture()
+        data["crossings"][0]["id"] = []
+        self.assertTrue(any("crossing needs a non-empty string ID" in e
+                            for e in validate(data)))
+
+    def test_unhashable_boundary_port_id_is_rejected_without_crashing(self):
+        data = fixture()
+        data["boundary_ports"][0]["id"] = []
+        self.assertTrue(any("boundary port needs a non-empty string ID" in e
+                            for e in validate(data)))
+
     def test_crossing_and_dart_ids_cannot_alias_via_separator(self):
         data = fixture()
         data["crossings"][0]["darts"] = ["a:b", "c", "d", "e"]

@@ -1,9 +1,9 @@
 - AH.7.471 — lema demonstrado para a atualização do corte fundamental sob troca de base; auditoria implementada nas duas transições secundárias, CI pendente.
-- AH.7.470 — cálculo e artefato concluídos: as partições fundamentais mudam em ambas as trocas; as quedas de inclinação (1 e 3) coincidem com a redução da cardinalidade dos acordes que cruzam o novo corte; testes CI pendentes.
+- AH.7.470 — **homologada** na CI `50109897578`: partições fundamentais e fronteiras de acordes verificadas nas duas trocas; quedas de inclinação 1 e 3 reproduzidas exatamente.
 - AH.7.469 — **homologada** na CI `50109717630`: 8.712 árvores, 156.816 pares árvore-aresta, zero divergências na identidade do corte fundamental.
 - AH.7.468 — **homologada** na CI `50109708586`: duas transições secundárias, ambas trocas de base de uma aresta; inclinações 5→4 e 7→4 confirmadas por cortes fundamentais.
 - AH.7.467 — **homologada** na CI `50108313909`: 18 arestas auditadas, dois eventos secundários e zero violações da monotonicidade das inclinações ativas.
-- AH.7.466 — cálculo exato encontrou duas transições secundárias (arestas (1,5) em δ=-6 e (4,6) em δ=-17/3); asserção de fronteira corrigida e workflow passou a executar testes diretamente; nova CI `50109393654` em fila.
+- AH.7.466 — **homologada** na CI `50110522858`: duas transições secundárias exatas, em δ=-6 e δ=-17/3; cálculo, artefato e três testes aprovados.
 - AH.7.465 — **homologada** na CI `50107242658`: teorema da transição única verificado em 18 arestas; valores críticos distintos \(-4,-2,-1,0,1,2\); família crítica máxima com 8 MSTs.
 - AH.7.464 — **homologada** na CI `50106886483`: 18 eventos críticos exatos, um por aresta; no ponto crítico, a família completa de MSTs é a união das famílias minimizantes dos dois lados. Nenhum evento coincide com peso perturbado não positivo.
 - [Etapa 583-CZ.3-AH.7.465 — estrutura de transição de uma única mudança](diario_de_pesquisa/etapa-583cz3ah7-465-estrutura-transicao-uma-unica-mudanca-2026-12-17.md) — **homologada** na CI `50107242658`; prova que, sob perturbação isolada de uma aresta, a família de MSTs pode mudar no máximo uma vez.

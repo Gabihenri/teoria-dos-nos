@@ -1,0 +1,28 @@
+name: Verify Stage 583-CZ.3-AH.7.349 Reidemeister I Rewrite
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/verify_stage583cz3ah7_348_plane_diagram_schema.py"
+      - "scripts/verify_stage583cz3ah7_349_reidemeister_i_rewrite.py"
+      - "scripts/tests/test_stage583cz3ah7_349_reidemeister_i_rewrite.py"
+      - ".github/workflows/verify-stage583cz3ah7-349.yml"
+      - "diario_de_pesquisa/etapa-583cz3ah7-349-reidemeister-i-rewrite-2026-12-17.md"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  reidemeister-i:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify R1 insertion and inverse
+        working-directory: scripts
+        run: python verify_stage583cz3ah7_349_reidemeister_i_rewrite.py
+      - name: Run tests
+        run: |
+          python -m pip install pytest
+          pytest -q scripts/tests/test_stage583cz3ah7_349_reidemeister_i_rewrite.py

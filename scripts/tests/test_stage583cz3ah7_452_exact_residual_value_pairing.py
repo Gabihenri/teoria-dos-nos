@@ -8,8 +8,9 @@ class TestExactResidualValuePairing(unittest.TestCase):
         matches = []
         self.records = []
         for i in range(16):
-            left = [[i, i + 1], [i + 1, i + 2]]
-            right = [[i + 1, i + 2], [i + 2, i + 3]]
+            base = 10 * i
+            left = [[base, base + 1], [base + 1, base + 2]]
+            right = [[base + 1, base + 2], [base + 2, base + 3]]
             matches.append({
                 "common_companion_edge": [i + 1, i + 2],
                 "edge_01_pair": left,
@@ -31,14 +32,15 @@ class TestExactResidualValuePairing(unittest.TestCase):
 
     def test_exact_joint_multiset_is_order_independent(self):
         result = compare_profiles(self.pairing, self.records)
-        self.assertEqual(result["exact_joint_value_multiset_equal_match_count"], 1)
-        self.assertTrue(result["comparisons"][0]["exact_joint_value_multiset_equal"])
+        self.assertEqual(result["exact_joint_value_multiset_equal_match_count"], 16)
+        self.assertTrue(all(row["exact_joint_value_multiset_equal"] for row in result["comparisons"]))
 
     def test_detects_same_marginals_but_different_joint_values(self):
         self.records[-1]["mst_cost_interaction"] = 3
         result = compare_profiles(self.pairing, self.records)
-        self.assertEqual(result["exact_joint_value_multiset_equal_match_count"], 0)
+        self.assertEqual(result["exact_joint_value_multiset_equal_match_count"], 15)
         self.assertFalse(result["comparisons"][0]["exact_joint_value_multiset_equal"])
+        self.assertTrue(all(row["exact_joint_value_multiset_equal"] for row in result["comparisons"][1:]))
 
     def test_preserves_multiplicity(self):
         self.records[3] = dict(self.records[2])

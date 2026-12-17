@@ -136,3 +136,57 @@ A definição de (Q_Z) e a divisão entre seis estados escapáveis e dois excepc
 Foi acrescentado `scripts/verify_g1_locked_state_decomposition.py`. Ele enumera os 16 estados do bloco de clasps, verifica que 12 são diretamente redutíveis e 4 são travados; em seguida, combina os quatro travados com os extremos residuais pertinentes e confirma a divisão em seis pares algébrico-escapáveis e dois pares excepcionais G2. O script audita rótulos e cardinalidades, não diagramas, movimentos nem isotopia.
 
 Execução: `python scripts/verify_g1_locked_state_decomposition.py`.
+
+
+## 13. Reconstrução textual de G2 — colapso dos dois estados excepcionais
+
+**Fonte primária:** Carmi–Cohen, arXiv:2606.22410v1, §5.6, (G2), linhas HTML 2151–2200.
+
+A fonte define, para (s\in\{+,-\}),
+[
+\Xi_s=([s,s;s,s];Z=\{s\}^{L}).
+]
+Assim:
+- (Xi_+=([++;++];\alpha_Z));
+- (Xi_-=([--;--];\omega_Z)).
+
+Sejam (z_L,z_R) os dois crossings extremos do twist residual, adjacentes aos clasps esquerdo e direito. A condição (L\ge3) garante que são crossings distintos. O argumento descrito é:
+
+1. Aplicar no extremo esquerdo um movimento R3 que desliza (z_L) através do fio do seed.
+2. Remover o crossing deslocado por um R1.
+3. Repetir a mesma sequência no extremo direito: outro R3 e outro R1.
+4. O diagrama resultante tem o mesmo estado de clasp e bloco residual com (L-2) crossings, todos de sinal (s).
+5. Inserir no disco do twist um par cancelável R2 de sinais ((s,-s)), restaurando o comprimento (L), agora com (L-1) sinais (s) e um sinal (-s).
+
+Em notação:
+[
+D([s,s;s,s];Z=\{s\}^{L})
+\simeq
+D([s,s;s,s];Z=\{s\}^{L-2})
+\simeq
+D([s,s;s,s];Z_s^{ne}),
+]
+onde, após reindexação,
+[
+Z_s^{ne}=(s,\ldots,s,-s)\notin\{\alpha_Z,\omega_Z\}.
+]
+Todas as isotopias são relativas à fronteira do disco de plantio. A primeira equivalência usa (2R3+2R1); a segunda insere um par (R2).
+
+### Consequência para o argumento de vanishing
+
+Para (r>\widehat B), assumindo (G_{r+1}(Q_{\mathcal M}^{E})) e (G_{r+2}(Q_{\mathcal M}^{E})), G1/C1d já fornece (f_r=0) em todo estado de clasp quando o residual não é extremo. Como cada (Xi_s) é isotópico, relativamente à fronteira, a um estado residual não extremo, a invariância por isotopia transfere o anulamento:
+[
+f_r(E;[++;++];\alpha_Z)=0,
+\qquad
+f_r(E;[--;--];\omega_Z)=0.
+]
+Esse é precisamente o conteúdo geométrico necessário para G2/C2. O colapso não afirma que o diagrama excepcional é diretamente redutível por RII; ele o transporta para a região não excepcional, onde G1 já controla o grau.
+
+### O que está e não está reconstruído independentemente
+
+- **Extraído da fonte:** identidades dos dois estados (Xi_s), distinção dos crossings extremos por (L\ge3), sequência (R3,R1) em cada extremo, inserção do par (R2), mistura do sinal residual e isotopia relativa à fronteira.
+- **Formalizado aqui:** dependência lógica G2 (Leftarrow) G1/C1d + invariância dos coeficientes sob isotopia relativa à fronteira.
+- **Ainda não certificado mecanicamente:** crossing IDs, rotações cíclicas, over/under e discos explícitos de suporte para os dois R3, dois R1 e R2. A figura de (L=3) orienta a reconstrução visual, mas não deve ser convertida em dados PD sem transcrição independente.
+- **Não é uma nova prova:** esta é uma decomposição auditável do argumento publicado, não uma demonstração independente completa da geometria da máquina.
+
+A fonte apresenta explicitamente a instância ilustrativa (L=3): dois R3, dois R1 e um R2 convertem o residual homogêneo em um residual não extremo de três crossings.

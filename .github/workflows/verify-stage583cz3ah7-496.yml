@@ -1,0 +1,49 @@
+name: Verify Stage 583-CZ.3-AH.7.496 Mixed Radix
+run-name: AH.7.496 mixed-radix vector encoding
+on:
+  push:
+    branches: [main]
+    paths:
+      - "fundamentals/protocol-mixed-radix-vectors.md"
+      - "scripts/verify_stage583cz3ah7_496_mixed_radix.py"
+      - "scripts/tests/test_stage583cz3ah7_496_mixed_radix.py"
+      - ".github/workflows/verify-stage583cz3ah7-496.yml"
+  workflow_dispatch:
+concurrency:
+  group: ah496-mixed-radix
+  cancel-in-progress: true
+permissions:
+  contents: read
+jobs:
+  mixed-radix:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify bounded mixed-radix encoding
+        run: python scripts/verify_stage583cz3ah7_496_mixed_radix.py > result.json
+      - name: Publish result summary
+        run: |
+          python - <<'PY'
+          import json, os
+          d=json.load(open("result.json",encoding="utf-8"))
+          lines=["## AH.7.496 — mixed-radix vectors",
+                 f"- Bounded cases: {d['cases']}",
+                 f"- Vectors checked: {d['vectors_checked']}",
+                 f"- Exact round trips: {d['all_round_trips_exact']}",
+                 f"- Contiguous code images: {d['all_code_images_are_contiguous']}",
+                 f"- AH.495 specialization codes: {d['ah495_specialization_codes']}",
+                 f"- Scope: {d['scope']}"]
+          with open(os.environ["GITHUB_STEP_SUMMARY"],"a",encoding="utf-8") as f:
+              f.write("\n".join(lines)+"\n")
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ah496-mixed-radix
+          path: result.json
+          if-no-files-found: error
+      - name: Run AH.496 unit tests
+        run: python scripts/tests/test_stage583cz3ah7_496_mixed_radix.py -v

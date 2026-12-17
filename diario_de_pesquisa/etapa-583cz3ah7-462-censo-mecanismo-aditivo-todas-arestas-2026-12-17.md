@@ -26,6 +26,21 @@ O verificador também calcula casos parciais, em que as condições valem apenas
 
 O domínio usa `delta ∈ {-3,-2,-1,+1,+2,+3}`, excluindo somente perturbações que tornem o peso não positivo. A enumeração é exata sobre as árvores geradoras do grafo finito.
 
+## Resultado do censo exato
+
+**Homologada** na CI `50106025993` (cálculo integral, artefato JSON e testes unitários aprovados).
+
+Das 18 arestas:
+- **4 plenamente aditivas** em todo o domínio admissível: `(1,5), (1,6), (4,6), (5,6)`;
+- **6 parcialmente aditivas**:
+  - `(0,4)): incrementos (+1,+2,+3);
+  - `(0,6),(3,5),(3,7),(4,7),(5,7)): incrementos (-1,+1,+2,+3);
+- **8 sem incremento aditivo completo** no domínio: `(0,1),(0,2),(1,3),(2,3),(2,4),(2,7),(4,5),(6,7)`.
+
+A verificação independente por recomputação direta do funcional secundário coincidiu com a identidade de sensibilidade em todos os cenários calculados.
+
+**Conclusão delimitada:** neste grafo e no domínio discreto testado, as quatro arestas da classe numérica excepcional são exatamente as quatro que satisfazem integralmente o critério aditivo. A classificação não afirma que sejam as únicas em outros domínios ou grafos.
+
 ## Relação com resultados anteriores
 
 A AH.460 homologada certificou o mecanismo nas quatro arestas `(1,5), (1,6), (4,6), (5,6)`. A AH.462 verifica se há outras arestas com o mesmo comportamento, sem assumir a resposta.
@@ -36,4 +51,4 @@ A classificação vale somente para esta instância e para o domínio discreto e
 
 ## Homologação
 
-Pendente de execução integral e testes CI.
+**Homologada** na CI `50106025993`.

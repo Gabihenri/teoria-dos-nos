@@ -109,3 +109,25 @@ A leitura textual de G2 e a leitura da figura devem permanecer separadas. O text
 **Status correto:** objeção específica e quantitativamente certificada para os PDs publicados pela auditoria externa; correspondência figura→PD ainda não revalidada por nós. G2 não deve ser declarado validado só porque a sequência textual parece plausível. Também não deve ser declarado refutado como fato estabelecido por nossa reconstrução até repetirmos a leitura dos portos.
 
 Fonte externa: Caleb Barnett, *Jones unknot detection: a concrete failure in the claimed proof* (31/10/2026), seção 1–2, https://raw.githubusercontent.com/barnettcaleb1/jones-unknot-research/main/archive/outputs/jones-preprint-local-move-audit.txt; revisão de dependências, https://raw.githubusercontent.com/barnettcaleb1/jones-unknot-research/main/archive/work/paper/carmi-cohen-obstruction/claim-review.md.
+
+
+## 8. Segunda leitura visual independente da sequência G2 (17/12/2026)
+
+Foi aberta diretamente a versão v1 do PDF do arXiv, sem usar os códigos PD da auditoria externa:
+- p. 45 impressa: enunciado G2, identificação dos dois cruzamentos residuais extremos z_L,z_R, descrição textual de R3 seguido de R1 em cada extremidade, inserção posterior de um par R2 de sinais (s,-s), e conclusão de isotopia relativa à fronteira.
+- p. 46 impressa: ilustração para L=3, com três linhas de desenhos e os rótulos de estado inicial e final.
+- p. 47 impressa: G3, G4 (recuperação do twist ordinário por dois smoothings) e G5–G6.
+
+**O que a leitura própria confirma:** o texto de G2 realmente afirma que os quatro sinais de clasp permanecem [s,s;s,s], enquanto o bloco residual termina com L-1 cruzamentos de sinal s e um de sinal -s. A página 45 desenha a sequência R3/R1 nas duas extremidades e o R2 no disco residual. Portanto a objeção não pode ser resumida como “o artigo não descreve movimentos”: a descrição está presente e é específica.
+
+**O que a leitura própria ainda não certifica:** não reconstruímos de forma independente a ordem cíclica dos quatro portos em cada cruzamento nem a orientação do componente fechado ao longo das cinco imagens de p. 46. Uma inspeção visual não substitui um tangle code com convenção explícita de portos e orientação. A afirmação de que o endpoint desenhado troca os quatro clasp signs e reverte a orientação continua sendo, por enquanto, uma objeção externa apoiada na transcrição de Barnett; os PDs publicados por ele não foram usados como se fossem nossos.
+
+**Separação do estado lógico:**
+1. A sequência textual R3/R1/R2 é uma proposta de isotopia relativa à fronteira.
+2. A verificação decisiva é comparar o tangle orientado inicial e final, mantendo os mesmos quatro clasp coordinates.
+3. O teste de bracket por fechamento pode refutar a isotopia relativa à fronteira se os diagramas de fechamento forem transcritos corretamente.
+4. O nosso trabalho anterior reproduziu os brackets dos PDs externos, mas não a transcrição figura→PD. Essa distinção permanece obrigatória.
+
+A figura G4 na p. 47 também foi inspecionada. Ela representa a alegação de que suavizar um crossing em cada clasp produz o twist anti-paralelo ordinário. Ainda não foi feita uma reconstrução de portos independente para G4; portanto (C4) não está homologada por esta leitura.
+
+**Resultado desta etapa:** a leitura direta do PDF foi repetida e localizada por página, mas não altera o veredito prudente: G2 e G4 seguem sob auditoria geométrica. Não declarar G2 refutado nem validado até concluir a transcrição independente.

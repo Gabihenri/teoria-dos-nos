@@ -1,3 +1,4 @@
+- AH.7.471 — lema demonstrado para a atualização do corte fundamental sob troca de base; auditoria implementada nas duas transições secundárias, CI pendente.
 - AH.7.470 — cálculo e artefato concluídos: as partições fundamentais mudam em ambas as trocas; as quedas de inclinação (1 e 3) coincidem com a redução da cardinalidade dos acordes que cruzam o novo corte; testes CI pendentes.
 - AH.7.469 — **homologada** na CI `50109717630`: 8.712 árvores, 156.816 pares árvore-aresta, zero divergências na identidade do corte fundamental.
 - AH.7.468 — **homologada** na CI `50109708586`: duas transições secundárias, ambas trocas de base de uma aresta; inclinações 5→4 e 7→4 confirmadas por cortes fundamentais.

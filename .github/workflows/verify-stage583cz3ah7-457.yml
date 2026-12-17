@@ -25,6 +25,36 @@ jobs:
         with:
           python-version: "3.12"
       - name: Compute exact extended all-edge census
-        run: python scripts/verify_stage583cz3ah7_457_extended_edge_perturbation_domain.py
+        run: python scripts/verify_stage583cz3ah7_457_extended_edge_perturbation_domain.py > result.json
+      - name: Publish machine-readable result
+        run: |
+          python - <<'PY'
+          import json, os
+          data = json.load(open("result.json", encoding="utf-8"))
+          if "457" in "ah457-census-result":
+              lines = [
+                  "## AH.7.457 — exact extended perturbation census",
+                  f"- Scenarios: {data['scenario_count']} / {data['candidate_scenarios']}",
+                  f"- Excluded: {data['excluded_count']}",
+                  f"- Numeric classes: {data['numeric_class_count']}",
+                  f"- Complete classes: {data['complete_class_count']}",
+                  f"- Baseline tree preserved: {data['baseline_selected_tree_preserved_scenarios']}",
+              ]
+          else:
+              lines = [
+                  "## AH.7.458 — weighted automorphism orbits",
+                  f"- Weighted automorphisms: {data['weighted_automorphism_count']}",
+                  f"- Edge orbits: {data['edge_automorphism_orbit_count']}",
+                  f"- Numeric response classes: {data['numeric_response_class_count']}",
+                  f"- Admissible perturbations: {data['admissible_perturbation_scenarios']}",
+              ]
+          with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as out:
+              out.write("\\n".join(lines) + "\\n")
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ah457-census-result
+          path: result.json
+          if-no-files-found: error
       - name: Run AH.457 unit tests
         run: python -m unittest scripts/tests/test_stage583cz3ah7_457_extended_edge_perturbation_domain.py -v

@@ -417,3 +417,54 @@ O lema não se aplica se:
 - a operação de smoothing usada nos dois lados não respeita a mesma orientação local.
 
 A utilidade é separar uma questão formal já resolvida (comutação de operações em suportes disjuntos) da questão geométrica ainda aberta (verificar os suportes e os portos na figura original).
+
+
+## 17. Critério rigoroso para o smoothing-slide no bloco anti-paralelo
+
+A frase “depois do smoothing, os crossings restantes são nugatory e podem ser removidos por R1” contém duas afirmações distintas: (i) cada crossing restante realmente delimita um monogon admissível no diagrama corrente; (ii) a remoção sucessiva desses monogons termina no diagrama do host com o seed suavizado. A paridade ímpar do comprimento, por si só, não demonstra nenhuma das duas.
+
+### Definição — certificado de peelabilidade por R1
+
+Seja (D) um diagrama orientado e (z) um crossing marcado. Um certificado de peelabilidade de (D) após smoothing em (z) é uma sequência finita
+[
+D_0=operatorname{Sm}_z(D),quad
+D_{j+1}=D_jsetminus 	ext{(um monogon R1 em }c_j	ext{)},quad
+j=0,ldots,r-1,
+]
+tal que:
+1. cada (c_j) é um crossing ainda presente em (D_j);
+2. existe um disco (B_j) cuja fronteira intersecta o diagrama apenas nos dois pontos do ramo que forma o monogon, e o interior de (B_j) não contém outros crossings nem arcos do diagrama;
+3. a remoção é um movimento Reidemeister I realizado dentro de (B_j), preservando os dados fora de (B_j);
+4. nenhum (c_j) é o crossing (z), que já foi suavizado;
+5. o diagrama final (D_r) é explicitamente identificado com o diagrama de referência (por exemplo, o host com o seed crossing suavizado), relativamente à fronteira do disco de implantação.
+
+### Lema — redução condicionada por monogons
+
+Se existe tal certificado, então
+[
+operatorname{Sm}_z(D)simeq D_r
+]
+por isotopia ambiente do link representado, mantendo fixa a região externa ao disco de implantação.
+
+**Demonstração.** Para cada índice (j), a condição 2 identifica um disco de suporte de um movimento R1. Pela condição 3, (D_j) e (D_{j+1}) representam links isotópicos, com a isotopia suportada em (B_j). A composição finita dessas isotopias fornece (D_0simeq D_r). Como todos os discos estão dentro do disco de implantação, a isotopia é identidade fora dele. A condição 5 identifica o resultado final com o diagrama de referência. (square)
+
+### O que o lema não prova
+
+O lema não demonstra que o certificado existe. Em particular:
+- “os crossings são nugatory” não pode ser inferido apenas de o bloco ter comprimento ímpar;
+- monogons que aparecem apenas depois de remover outros crossings exigem uma ordem de remoção explícita;
+- a orientação dos arcos deve continuar compatível em cada etapa;
+- o último diagrama deve coincidir com o host suavizado, não apenas ter o mesmo número de crossings;
+- uma sequência de R1 não pode corrigir uma falha anterior de equivalência de tangles em G4–G6.
+
+### Dados necessários para homologar o Lema 6.6 no artigo
+
+Para cada estado e para cada crossing residual suavizado, a transcrição deve fornecer:
+1. identificador do crossing suavizado e escolha explícita do smoothing orientado;
+2. lista ordenada (c_1,ldots,c_r) dos crossings removidos;
+3. para cada (c_j), os dois segmentos que formam o monogon e a região planar que o delimita;
+4. prova de que o interior dessa região não contém outros trechos do diagrama corrente;
+5. confirmação de que os movimentos anteriores não alteram o monogon ainda não removido;
+6. identificação planar/orientada do diagrama final com o host suavizado, preservando os quatro portos.
+
+**Conclusão desta etapa:** a implicação “certificado de monogons R1 (Rightarrow) smoothing-slide” está demonstrada. A existência do certificado para o bloco anti-paralelo de Carmi–Cohen continua em aberto; não homologamos o Lema 6.6 nem a aplicação do Lema 6.7.

@@ -108,10 +108,10 @@ A enumeração exata dos 2^9=512 subconjuntos de índices produz 53 uniões dist
 \]
 Histograma de multiplicidades:
 \[
-\begin{array}{c|rrrrrrrrrrrrr}
-n_Y&1&2&3&4&15&17&18&19&32&48&63&64&232\\
+\begin{array}{c|rrrrrrrrrrr}
+n_Y&1&2&3&4&15&17&18&19&63&64&232\\
 \hline
-\#Y&33&6&3&3&1&1&2&1&1&2&1&1&1
+\#Y&33&6&3&3&1&1&2&1&1&1&1
 \end{array}
 \]
 A energia/deficiência da família:

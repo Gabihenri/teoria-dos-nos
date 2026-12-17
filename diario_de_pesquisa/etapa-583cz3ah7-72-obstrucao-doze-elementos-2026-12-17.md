@@ -34,6 +34,12 @@ D_{12}\ge\binom m{12}-\binom m{10}-2\binom m9
 \]
 A desigualdade é um limite inferior para o déficit de subconjuntos não geráveis, não uma contagem exata de ausências.
 
+A desigualdade decorre de uma majorante uniforme. Na soma de N_k, cada termo C(a_{k-1},j) é no máximo C(m,j), pois a_{k-1}≤m; cada C(q,k−1) é no máximo C(m,k−1); e a soma dos termos lineares q+t+...+h é no máximo m. Assim, o custo total das contagens geráveis é no máximo
+\\[
+m+\\sum_{r=2}^{10}(12-r)\\binom mr+\\binom m{11}.
+\\]
+Subtraindo essa majorante de m+Σ_{k=2}^{12} C(m,k), os termos m e C(m,11) cancelam, restando exatamente o déficit declarado. Portanto, a desigualdade é válida para todo m, e não apenas para os parâmetros auditados na CI.
+
 ## 4. Limiar de melhora sobre AH.7.71
 
 \[

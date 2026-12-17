@@ -1,4 +1,5 @@
 name: Verify Stage 583-CZ.3-AH.7.416 Minimal Nielsen Generators
+run-name: AH.7.416 exact reconstruction and minimality
 on:
   push:
     branches: [main]

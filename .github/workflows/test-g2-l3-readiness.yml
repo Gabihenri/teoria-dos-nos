@@ -1,0 +1,36 @@
+name: Test G2 L3 transcription readiness
+
+on:
+  push:
+    paths:
+      - "scripts/verify_g2_L3_transcription_readiness.py"
+      - "scripts/test_g2_L3_transcription_readiness.py"
+      - "data/g2_L3_tangle_transcription.template.json"
+      - ".github/workflows/test-g2-l3-readiness.yml"
+  pull_request:
+    paths:
+      - "scripts/verify_g2_L3_transcription_readiness.py"
+      - "scripts/test_g2_L3_transcription_readiness.py"
+      - "data/g2_L3_tangle_transcription.template.json"
+      - ".github/workflows/test-g2-l3-readiness.yml"
+
+jobs:
+  unit-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Run G2 L3 readiness regression tests
+        run: python -m unittest discover -s scripts -p 'test_g2_L3_transcription_readiness.py' -v
+      - name: Check template bookkeeping
+        run: python scripts/verify_g2_L3_transcription_readiness.py
+      - name: Confirm incomplete template is not certified
+        run: |
+          if python scripts/verify_g2_L3_transcription_readiness.py --require-complete; then
+            echo "ERROR: blank transcription template was incorrectly accepted as complete"
+            exit 1
+          else
+            echo "PASS: blank transcription template correctly rejected in complete mode"
+          fi

@@ -299,3 +299,22 @@ A suíte contém nove testes, incluindo partição exata, disjunção, contagens
 - job `unit-tests`, conclusão `success`.
 
 **Escopo:** o livro-caixa verifica apenas consistência de identidades e contagens. Não verifica incidência planar, over/under, sinais, discos de suporte ou isotopia. A transcrição real continua pendente.
+
+
+## Auditoria adversarial do livro-caixa de crossings — revisão 2
+
+A auditoria encontrou dois falsos positivos potenciais no verificador de linhagem: um conjunto de quatro diagramas vazios poderia satisfazer partições vazias; e uma identidade removida poderia ser reutilizada mais tarde como se fosse um crossing novo. Foram corrigidos:
+
+- cardinalidades obrigatórias do livro-caixa L=3: S0=3, S1=3, S2=1, S3=3;
+- conjunto de estágios estritamente limitado a S0, S1, S2 e S3;
+- IDs introduzidos devem ser novos em relação aos estágios anteriores;
+- IDs removidos não podem reaparecer nos estágios posteriores.
+
+Foram acrescentados três testes adversariais: diagramas vazios, estágio extra e ressurreição de identidade removida. O workflow agora inclui os arquivos do livro-caixa também no filtro de `pull_request`, não apenas em `push`.
+
+CI:
+- run `50160803112`, execução #19;
+- job `unit-tests`, concluído com `success`;
+- etapas de regressão, bookkeeping do template e rejeição do template incompleto: todas `success`.
+
+A suíte combinada executa 35 testes: 16 de prontidão/transcrição, 7 de contabilidade de palavras e 12 de linhagem. Isso valida as regras estruturais codificadas, não a reconstrução geométrica da figura nem a isotopia.

@@ -78,8 +78,8 @@ def _pair_of_pants(prefix):
     if len(complex_data["boundary_components"]) != 3:
         raise AssertionError(f"pair-of-pants fixture has {len(complex_data['boundary_components'])} boundary components")
     lengths = {len(component["edges"]) for component in complex_data["boundary_components"]}
-    if lengths != {6}:
-        raise AssertionError(f"boundary cycles must all have six edges, got {lengths}")
+    if lengths != {3}:
+        raise AssertionError(f"boundary cycles must all have three edges, got {lengths}")
     AH377.classify_surface(complex_data)
     return complex_data
 

@@ -37,4 +37,4 @@ V=12,quad E=12,quad F=2,quad b=0,quad\chi=2,quad g=0.
 - `scripts/tests/test_stage583cz3ah7_371_common_boundary_subdivision.py`
 - `.github/workflows/verify-ah7-371-common-boundary-subdivision.yml`
 
-**Estado:** implementação e testes submetidos; CI pendente.
+**CI homologada:** execução GitHub Actions `50187951172` concluída com sucesso; verificador principal aprovado e 7 testes passaram em 0,14 s. A homologação limita-se à subdivisão combinatória declarada; revisão matemática e integração continuam pendentes.

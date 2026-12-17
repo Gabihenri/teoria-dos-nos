@@ -5,6 +5,8 @@ on:
     paths:
       - "scripts/verify_g2_L3_transcription_readiness.py"
       - "scripts/test_g2_L3_transcription_readiness.py"
+      - "scripts/verify_g2_residual_word_collapse.py"
+      - "scripts/test_g2_residual_word_collapse.py"
       - "data/g2_L3_tangle_transcription.template.json"
       - ".github/workflows/test-g2-l3-readiness.yml"
   pull_request:
@@ -23,7 +25,9 @@ jobs:
         with:
           python-version: "3.11"
       - name: Run G2 L3 readiness regression tests
-        run: python -m unittest discover -s scripts -p 'test_g2_L3_transcription_readiness.py' -v
+        run: |
+          python -m unittest discover -s scripts -p 'test_g2_L3_transcription_readiness.py' -v
+          python -m unittest discover -s scripts -p 'test_g2_residual_word_collapse.py' -v
       - name: Check template bookkeeping
         run: python scripts/verify_g2_L3_transcription_readiness.py
       - name: Confirm incomplete template is not certified

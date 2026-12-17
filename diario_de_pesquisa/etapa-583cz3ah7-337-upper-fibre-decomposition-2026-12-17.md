@@ -84,3 +84,9 @@ Arquivos:
 - `.github/workflows/verify-stage583cz3ah7-337.yml`
 
 O verificador repete a enumeração de 36.051 mutações, testa os 1.024 subconjuntos em cada família e compara a fibra superior com a elevação da família de coberturas internas. A homologação CI valida a enumeração e as afirmações finitas desta etapa, não uma identidade universal.
+
+## 6. CI e homologação
+
+A execução GitHub Actions [50037513717](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50037513717) concluiu com sucesso. O enumerador de 36.051 famílias e os quatro testes passaram.
+
+**AH.7.337 homologada pela CI.** A homologação cobre a decomposição exata nas 26 famílias da vizinhança local AH.7.336; não promove a hipótese de saturação da fatia externa a teorema universal.

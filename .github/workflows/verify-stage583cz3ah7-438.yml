@@ -1,0 +1,28 @@
+name: Verify Stage 583-CZ.3-AH.7.438 Component Residual Aggregation
+run-name: AH.7.438 component-level residual aggregation
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/verify_stage583cz3ah7_435_nonzero_pair_decomposition.py"
+      - "scripts/verify_stage583cz3ah7_436_pair_incidence_support.py"
+      - "scripts/verify_stage583cz3ah7_437_edge_residual_incidence.py"
+      - "scripts/verify_stage583cz3ah7_438_component_residual_aggregation.py"
+      - "scripts/tests/test_stage583cz3ah7_438_component_residual_aggregation.py"
+      - ".github/workflows/verify-stage583cz3ah7-438.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  component-residual-aggregation:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Aggregate edge residuals by support component
+        run: python scripts/verify_stage583cz3ah7_438_component_residual_aggregation.py
+      - name: Run component aggregation tests
+        run: python -m unittest scripts/tests/test_stage583cz3ah7_438_component_residual_aggregation.py -v

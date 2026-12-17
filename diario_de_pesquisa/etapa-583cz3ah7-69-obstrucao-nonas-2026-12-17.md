@@ -1,7 +1,7 @@
 # Etapa 583-CZ.3-AH.7.69 — obstrução no nível das nonas
 
 **Data:** 17/12/2026  
-**Estado:** LIMITE ESTRUTURAL DEMONSTRADO; AUDITORIA PARAMÉTRICA IMPLEMENTADA; CI PENDENTE.
+**Estado:** LIMITE ESTRUTURAL DEMONSTRADO; AUDITORIA PARAMÉTRICA ATÉ m=16 APROVADA; CI APROVADA (run 49942112211).
 
 ## 1. Configuração
 
@@ -108,5 +108,7 @@ Não há alegação de sharpness, classificação dos extremizadores ou prova de
 - `scripts/tests/test_stage583cz3ah7_69_nonuple_obstruction.py`
 - `.github/workflows/verify-stage583cz3ah7-69.yml`
 - certificado: `artifacts/ah769-nonuple-obstruction.json`
+
+**CI:** run 49942112211 concluído com sucesso; testes unitários e auditoria exaustiva dos parâmetros inteiros até m=16 aprovados. Artifact `ah769-nonuple-obstruction`, ID `17066226050`, SHA-256 `593d52ea2aca7aed53b0628d92c7e6aaaff8e25dfced63135bfa74d9efa0c338`.
 
 **Conclusão:** a estrutura da estrela de oito pares produz uma obstrução no nono nível e melhora AH.7.68 exatamente a partir de m=24.

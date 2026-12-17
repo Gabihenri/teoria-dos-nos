@@ -2,6 +2,7 @@ import unittest
 from scripts.verify_oriented_tangle_transcription import (
     Crossing, OrientedArc, OrientedTangle, validate_tangle,
     boundary_orientation_signature, boundary_connectivity_signature,
+    closed_component_count,
     relative_boundary_errors,
 )
 
@@ -34,6 +35,26 @@ def two_crossing_tangle():
             OrientedArc("c1_to_c2_other", ("crossing", "b"), ("crossing", "h")),
             OrientedArc("c2_to_e", ("crossing", "f"), ("port", "E")),
         ),
+    )
+
+
+def with_two_closed_components():
+    base = valid()
+    closed_crossings = (
+        Crossing("c2", ("e", "f", "g", "h"), ("e", "g"), 1),
+        Crossing("c3", ("i", "j", "k", "l"), ("i", "k"), -1),
+    )
+    closed_arcs = (
+        OrientedArc("loop1_a", ("crossing", "e"), ("crossing", "i")),
+        OrientedArc("loop1_b", ("crossing", "k"), ("crossing", "g")),
+        OrientedArc("loop2_a", ("crossing", "f"), ("crossing", "j")),
+        OrientedArc("loop2_b", ("crossing", "l"), ("crossing", "h")),
+    )
+    return OrientedTangle(
+        "with-two-closed-components",
+        base.boundary_order,
+        base.crossings + closed_crossings,
+        base.arcs + closed_arcs,
     )
 
 
@@ -119,6 +140,17 @@ class TestOrientedTangleTranscription(unittest.TestCase):
         )
         errors = relative_boundary_errors(initial, final)
         self.assertTrue(any("boundary connectivity differs" in e for e in errors), errors)
+
+    def test_closed_components_are_counted_and_compared(self):
+        base = valid()
+        augmented = with_two_closed_components()
+        self.assertEqual(validate_tangle(augmented), [])
+        self.assertEqual(boundary_connectivity_signature(base),
+                         boundary_connectivity_signature(augmented))
+        self.assertEqual(closed_component_count(base), 0)
+        self.assertEqual(closed_component_count(augmented), 2)
+        errors = relative_boundary_errors(base, augmented)
+        self.assertTrue(any("closed component count differs" in e for e in errors), errors)
 
     def test_relative_boundary_check_accepts_same_boundary_data(self):
         initial = valid()

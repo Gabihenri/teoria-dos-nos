@@ -74,3 +74,13 @@ Dependências reutilizadas, sem alteração:
 A homologação desta etapa depende da execução do workflow AH.7.370 sobre os arquivos listados. O escopo da CI é a execução do pipeline e dos testes finitos; não substitui a prova geral nem amplia as hipóteses dos módulos anteriores.
 
 **Estado epistemológico:** construção computacional validável em uma família finita; extensão para patches ribbon arbitrárias permanece em aberto.
+
+
+## Homologação CI
+
+- Execução inicial: [50048279598](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50048279598) — sucesso.
+- Execução após o registro do diário: [50048323612](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50048323612) — sucesso.
+- O verificador executou as 33 composições; a suíte específica contém **18 testes aprovados**.
+- Homologação restrita à família de discos poligonais e às hipóteses CW declaradas. A conversão geral de patches ribbon com bordo permanece aberta.
+
+**Estado:** homologada computacionalmente para o escopo declarado.

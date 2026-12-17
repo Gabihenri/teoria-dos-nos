@@ -210,6 +210,17 @@ def _transport_minimal_basis(surface, tree_a, tree_b, data_a, data_b):
     return forward, inverse
 
 
+def _project_edge_word(edge_word, projection):
+    return _reduce(
+        letter
+        for symbol in edge_word
+        for letter in (
+            projection[f"g{abs(symbol)}"] if symbol > 0
+            else _inverse(projection[f"g{abs(symbol)}"])
+        )
+    )
+
+
 def _audit_surface(surface, index):
     tree_a = AH392.spanning_tree(surface, reverse=False)
     tree_b = AH392.spanning_tree(surface, reverse=True)
@@ -226,11 +237,27 @@ def _audit_surface(surface, index):
         if _substitute(inverse[i], forward) != (i,):
             raise AssertionError(f"surface {index}: minimal A->B composition fails")
 
-    # Compare all three boundary inclusions after transport to the minimal bases.
+    # Boundary cycles must be based at the same geometric root. Use the
+    # canonical tree-A connector for both tree bases, as in AH.397.
+    connector_tree = tree_a
+    based_boundary_a = []
+    based_boundary_b = []
+    for component in surface["boundary_components"]:
+        walk = AH397._boundary_walk(surface, component)
+        start_vertex = component["vertices"][0]
+        loop_a = AH397._based_cell_loop(
+            surface, tree_a, walk, start_vertex, connector_tree
+        )
+        loop_b = AH397._based_cell_loop(
+            surface, tree_b, walk, start_vertex, connector_tree
+        )
+        based_boundary_a.append(_project_edge_word(loop_a, data_a["projection"]))
+        based_boundary_b.append(_project_edge_word(loop_b, data_b["projection"]))
+
     boundary_checks = []
-    for j, (word_a, word_b) in enumerate(zip(data_a["boundary_words"], data_b["boundary_words"])):
+    for j, (word_a, word_b) in enumerate(zip(based_boundary_a, based_boundary_b)):
         if _substitute(word_a, forward) != word_b:
-            raise AssertionError(f"surface {index}: boundary component {j} not transported in F2")
+            raise AssertionError(f"surface {index}: based boundary component {j} not transported in F2")
         boundary_checks.append(j)
 
     return {
@@ -247,7 +274,7 @@ def _audit_surface(surface, index):
         "both_compositions_identity": True,
         "boundary_component_count": len(boundary_checks),
         "all_boundary_inclusions_transport_exactly": True,
-        "boundary_words_in_F2": [list(word) for word in data_a["boundary_words"]],
+        "boundary_words_in_F2": [list(word) for word in based_boundary_a],
     }
 
 

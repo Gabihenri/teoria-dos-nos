@@ -1,0 +1,49 @@
+name: Verify Stage 583-CZ.3-AH.7.472 All Exchange Cut Updates
+run-name: AH.7.472 exhaustive cut update audit
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/verify_stage583cz3ah7_472_all_exchange_cut_updates.py"
+      - "scripts/tests/test_stage583cz3ah7_472_all_exchange_cut_updates.py"
+      - "scripts/verify_stage583cz3ah7_466_secondary_lower_envelopes.py"
+      - "scripts/verify_stage583cz3ah7_456_all_edge_response_classes.py"
+      - ".github/workflows/verify-stage583cz3ah7-472.yml"
+  workflow_dispatch:
+concurrency:
+  group: ah472-all-exchange-cut-updates
+  cancel-in-progress: true
+permissions:
+  contents: read
+jobs:
+  all-exchanges:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Enumerate all one-edge exchanges and verify cut updates
+        run: python scripts/verify_stage583cz3ah7_472_all_exchange_cut_updates.py > result.json
+      - name: Publish result summary
+        run: |
+          python - <<'PY'
+          import json, os
+          d=json.load(open("result.json",encoding="utf-8"))
+          lines=["## AH.7.472 — exhaustive one-edge exchange cut updates",
+                 f"- Spanning trees: {d['spanning_trees']}",
+                 f"- Valid ordered exchange witnesses: {d['valid_ordered_exchange_witnesses']}",
+                 f"- Distinct removed edges: {d['distinct_removed_edges_seen']}",
+                 f"- All identities verified: {d['all_cut_update_identities_verified']}",
+                 f"- Slope-change histogram: {d['slope_drop_histogram']}"]
+          with open(os.environ["GITHUB_STEP_SUMMARY"],"a",encoding="utf-8") as f:
+              f.write("\\n".join(lines)+"\\n")
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ah472-all-exchange-cut-updates
+          path: result.json
+          if-no-files-found: error
+      - name: Run AH.472 unit tests
+        run: python scripts/tests/test_stage583cz3ah7_472_all_exchange_cut_updates.py -v

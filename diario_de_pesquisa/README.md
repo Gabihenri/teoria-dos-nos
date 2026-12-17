@@ -1,3 +1,4 @@
+- [Etapa 583-CZ.3-AH.7.330 — auditoria da relaxação combinatória no cubo tridimensional — 17/12/2026](etapa-583cz3ah7-330-three-cube-relaxation-2026-12-17.md) — contraexemplo abstrato com seis rótulos; exige incorporar fibras e incidências completas.
 - [Etapa 583-CZ.3-AH.7.329 — vetores de evitação sob restrições das fibras — 17/12/2026](etapa-583cz3ah7-329-fibre-constrained-evasion-2026-12-17.md) — obstrução finita de seis rótulos para o esqueleto AH.7.322.
 - [Etapa 583-CZ.3-AH.7.328 — classificação exaustiva dos vetores de evitação — 17/12/2026](etapa-583cz3ah7-328-evasion-vectors-2026-12-17.md) — classificação dos bloqueadores e limite abstrato de seis padrões.
 - [Etapa 583-CZ.3-AH.7.327 — matriz de incidência dos elementos residuais — 17/12/2026](etapa-583cz3ah7-327-incidence-matrix-2026-12-17.md) — matriz exata e fórmula dos vetores de evitação.

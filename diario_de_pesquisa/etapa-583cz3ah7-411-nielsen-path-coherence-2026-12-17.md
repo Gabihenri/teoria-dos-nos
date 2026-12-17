@@ -24,3 +24,14 @@ O teste não compara apenas abelianizações: compara palavras livres reduzidas.
 - `.github/workflows/verify-stage583cz3ah7-411.yml`
 
 Resultado e CI aguardando execução.
+
+## Correção metodológica após a primeira execução
+
+A primeira versão tentou compor diretamente o certificado AH.410 de uma aresta com o certificado da aresta seguinte. A CI identificou corretamente uma incompatibilidade na junção: o ponto inicial do certificado AH.410 é a tupla candidata intermediária construída pela fatoração matricial da AH.406, e não a tupla canônica da árvore de origem. Portanto, o certificado AH.410 isolado não é, por si só, um mapa entre bases canônicas de árvores consecutivas.
+
+A versão corrigida inclui explicitamente, antes do certificado AH.410, o levantamento Nielsen da fatoração de (GL(5,\\mathbb Z)) já definido pela AH.406. A sequência completa passa a ser:
+1. tupla canônica da árvore de origem;
+2. levantamento Nielsen das operações de redução matricial, reproduzindo a tupla candidata AH.406;
+3. certificado AH.410 da candidata à tupla canônica da árvore-alvo.
+
+Somente esses mapas completos origem-canônica → alvo-canônico são então compostos ao longo do grafo. Essa distinção é essencial para que o teste de coerência tenha domínio e contradomínio compatíveis.

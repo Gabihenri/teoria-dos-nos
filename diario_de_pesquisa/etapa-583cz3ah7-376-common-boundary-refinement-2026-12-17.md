@@ -72,3 +72,13 @@ A suíte cobre:
 ## Critério de homologação
 
 A etapa só será considerada homologada depois que o verificador e todos os testes da CI AH.7.376 passarem. A aprovação computacional valida os casos implementados, não substitui a demonstração matemática geral.
+
+
+## Homologação computacional
+
+- [Execução 50050452209](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50050452209) — sucesso.
+- [Execução 50050487861](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50050487861) — sucesso, incluindo o diário atualizado.
+- Verificador principal aprovado e nove testes aprovados.
+- A suíte confirma os refinamentos 3/4 → 12 e 5/7 → 35, a preservação de Euler, a reescrita de incidências negativas, a preservação de arestas internas e a ausência de mutação das entradas.
+
+**Homologação limitada:** ciclos simpliciais finitos com extremos explícitos e subdivisão uniforme de cada aresta de uma componente. O mínimo múltiplo comum é matematicamente mínimo entre subdivisões uniformes por aresta, não necessariamente entre todos os refinamentos celulares possíveis.

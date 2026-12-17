@@ -49,6 +49,10 @@ A igualdade entre a inclinação e a cardinalidade dos acordes no corte é demon
 
 Os resultados dizem respeito ao grafo auxiliar e ao funcional secundário; não são invariantes topológicos de nós ou enlaces.
 
+## Homologação CI
+
+**Homologada** na CI `50109897578`. O cálculo de partições e fronteiras dos cortes, o artefato e os três testes unitários passaram. Em ambos os eventos, a queda da inclinação coincidiu com a queda da cardinalidade dos acordes que cruzam o corte: 1 e 3, respectivamente.
+
 ## Homologação
 
-Pendente de cálculo integral e CI verde.
+**Homologada** na CI `50109897578`.

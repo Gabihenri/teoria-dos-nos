@@ -176,6 +176,50 @@ def boundary_connectivity_signature(tangle: OrientedTangle) -> tuple[tuple[str, 
     return tuple(signature)
 
 
+def closed_component_count(tangle: OrientedTangle) -> int:
+    """Count closed oriented components in the supplied crossing-arc graph.
+
+    Components meeting the boundary are excluded. The current data model
+    represents closed components only when they contain at least one crossing;
+    crossing-free circles need an explicit component/arc representation.
+    """
+    errors = validate_tangle(tangle)
+    if errors:
+        raise ValueError("invalid tangle: " + "; ".join(errors))
+
+    crossing_partner: dict[str, str] = {}
+    for crossing in tangle.crossings:
+        order = crossing.cyclic_order
+        for i, halfedge in enumerate(order):
+            crossing_partner[halfedge] = order[(i + 2) % 4]
+
+    outgoing: dict[Endpoint, OrientedArc] = {
+        arc.source: arc for arc in tangle.arcs
+    }
+    visited: set[str] = set()
+    count = 0
+
+    for start_arc in tangle.arcs:
+        if start_arc.arc_id in visited:
+            continue
+        current = start_arc
+        component_arcs: set[str] = set()
+        closed = False
+        while current.arc_id not in component_arcs and current.arc_id not in visited:
+            component_arcs.add(current.arc_id)
+            endpoint = current.target
+            if endpoint[0] == "port":
+                break
+            partner = crossing_partner[endpoint[1]]
+            current = outgoing[("crossing", partner)]
+        else:
+            closed = current.arc_id in component_arcs
+        visited.update(component_arcs)
+        if closed:
+            count += 1
+    return count
+
+
 def relative_boundary_errors(
     initial: OrientedTangle, final: OrientedTangle
 ) -> list[str]:
@@ -199,6 +243,8 @@ def relative_boundary_errors(
         errors.append("oriented boundary endpoint signature differs")
     if boundary_connectivity_signature(initial) != boundary_connectivity_signature(final):
         errors.append("oriented boundary connectivity differs")
+    if closed_component_count(initial) != closed_component_count(final):
+        errors.append("closed component count differs")
     return errors
 
 

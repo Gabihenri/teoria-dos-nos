@@ -11,11 +11,14 @@ RESULT = M.verify()
 def test_all_single_edge_perturbations_are_examined():
     assert RESULT["vertices"] == 8
     assert RESULT["edges"] == 18
-    assert RESULT["perturbation_scenarios"] == 36
+    assert RESULT["perturbation_scenarios"] + RESULT["excluded_scenario_count"] == 36
+    assert RESULT["excluded_scenario_count"] == len(RESULT["excluded_nonpositive_scenarios"])
     assert RESULT["baseline"]["mst_cost"] == 15
     assert RESULT["baseline"]["mst_count"] == 2
     assert RESULT["baseline"]["secondary_minimum"] == 124
-    assert len(RESULT["scenarios"]) == 36
+    assert len(RESULT["scenarios"]) == RESULT["perturbation_scenarios"]
+    assert all(row["new_weight"] > 0 for row in RESULT["scenarios"])
+    assert all(row["baseline_weight"] == 1 for row in RESULT["excluded_nonpositive_scenarios"])
 
 
 def test_every_perturbation_has_a_valid_lexicographic_solution():

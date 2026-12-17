@@ -1,0 +1,28 @@
+name: Verify Stage 583-CZ.3-AH.7.445 Alternative MST Geometry
+run-name: AH.7.445 reclassify residual census under alternate primary MST
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/verify_stage583cz3ah7_429_interaction_residuals.py"
+      - "scripts/verify_stage583cz3ah7_420_mst_cycle_profiles.py"
+      - "scripts/verify_stage583cz3ah7_421_lexicographic_mst_selection.py"
+      - "scripts/verify_stage583cz3ah7_445_alternative_mst_geometry.py"
+      - "scripts/tests/test_stage583cz3ah7_445_alternative_mst_geometry.py"
+      - ".github/workflows/verify-stage583cz3ah7-445.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  alternative-mst-geometry:
+    runs-on: ubuntu-latest
+    timeout-minutes: 61
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Reclassify residual census under alternate primary MST
+        run: python scripts/verify_stage583cz3ah7_445_alternative_mst_geometry.py
+      - name: Run alternative-tree geometry tests
+        run: python -m unittest scripts/tests/test_stage583cz3ah7_445_alternative_mst_geometry.py -v

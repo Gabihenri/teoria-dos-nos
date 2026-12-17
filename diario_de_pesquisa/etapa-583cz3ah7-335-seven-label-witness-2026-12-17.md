@@ -166,3 +166,9 @@ Arquivos:
 - `.github/workflows/verify-stage583cz3ah7-335.yml`
 
 **Estado:** certificado exato construído; homologação CI pendente.
+
+## 9. CI e homologação
+
+A execução GitHub Actions [50036727645](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50036727645) concluiu com sucesso. O verificador integral e os quatro testes automatizados passaram.
+
+**AH.7.335 homologada pela CI.** A homologação confirma o certificado computacional da família e os filtros implementados; a identificação do escopo matemático continua sendo a explicitada nesta etapa.

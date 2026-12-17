@@ -1,0 +1,27 @@
+name: Verify Stage 583-CZ.3-AH.7.454 Exceptional Residual Decomposition
+run-name: AH.7.454 decompose exceptional secondary residual
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/verify_stage583cz3ah7_454_exception_residual_decomposition.py"
+      - "scripts/tests/test_stage583cz3ah7_454_exception_residual_decomposition.py"
+      - "scripts/verify_stage583cz3ah7_428_pairwise_synergy.py"
+      - "scripts/verify_stage583cz3ah7_429_interaction_residuals.py"
+      - ".github/workflows/verify-stage583cz3ah7-454.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  exceptional-residual-decomposition:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Decompose exceptional residual into exact raw terms
+        run: python scripts/verify_stage583cz3ah7_454_exception_residual_decomposition.py
+      - name: Run AH.454 unit tests
+        run: python -m unittest scripts/tests/test_stage583cz3ah7_454_exception_residual_decomposition.py -v

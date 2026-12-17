@@ -1,7 +1,7 @@
 # Etapa 583-CZ.3-AH.7.159 — obstrução no nível dos conjuntos de 99 elementos
 
 **Data:** 17/12/2026  
-**Estado:** EM VERIFICAÇÃO — derivação e testes submetidos à CI; homologação depende de execução aprovada.
+**Estado:** CI 1, CI 2 e CI 3 aprovadas; verificação computacional homologada, sem alegação de optimalidade.
 
 ## Contagem geradora
 
@@ -46,3 +46,7 @@ Em (m=294), o limite é:
 ## Escopo lógico
 
 A etapa estende a contagem estrutural e o limite superior para 99 elementos. A auditoria finita cobre somente (m=6,7); não demonstra atingibilidade, optimalidade ou novidade matemática. A conclusão depende também da validade do lema estrutural de famílias geradoras e da separação do caso singleton, herdados da cadeia anterior; esta CI verifica a implementação e os casos finitos, não substitui a prova desses lemas.
+
+- CI inicial: [run 49982038806](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49982038806), `completed/success`; testes, auditoria de 2.178 vetores e certificado aprovados. Artefato ID `17083795125`, SHA-256 `351e4a4ea477ef942a4ab3b68ccea31c35bff6b2205e9afc7879ad048e798f98`.
+- Reexecução após registro no índice: [run 49982042064](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49982042064), `completed/success`.
+- CI final do commit indexado: [run 49982052505](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49982052505), `completed/success`; artefato ID `17083561566`, SHA-256 `5bf101bef1d254d97394215844c7275ea9abf94633735b1c54f7d1025b6043f8`.

@@ -42,3 +42,17 @@ O verificador reutiliza a estratificação corrigida AH.478 e compara todas as c
 ## Estado
 
 Pendente de cálculo, artefato, testes e CI verde.
+
+
+## Resultado e homologação
+
+**Homologada** na CI `50116441921`. O artefato `ah479-reversal-involution` confirmou:
+
+- 828.696 trocas direcionadas válidas, organizadas em 414.348 pares reversos distintos;
+- 8 classes de incidência;
+- 4 classes auto-reversas: `(0,0,0,6)`, `(0,0,1,5)`, `(1,1,0,4)` e `(1,1,1,3)`;
+- 2 pares de classes mutuamente reversas: `(0,1,0,5) ↔ (1,0,0,5)` e `(0,1,1,4) ↔ (1,0,1,4)`;
+- todas as classes reversas têm a mesma cardinalidade e histogramas exatamente refletidos;
+- as quatro classes auto-reversas têm histogramas simétricos.
+
+A involução não tem pontos fixos, pois a aresta retirada e a inserida trocam seus papéis entre árvore e não-árvore. O lema foi confirmado em todas as classes e os testes unitários passaram. Artefato publicado.

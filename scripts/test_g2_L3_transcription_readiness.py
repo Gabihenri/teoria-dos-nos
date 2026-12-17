@@ -40,6 +40,24 @@ class G2L3ReadinessTests(unittest.TestCase):
         )
         self.assertTrue(any("move ledger" in e for e in validate(data)))
 
+    def test_boolean_move_multiplicity_is_not_accepted_as_integer_one(self):
+        data = self._complete_fixture()
+        data["move_certificates"][2]["multiplicity"] = True
+        errors = validate(data, require_complete=True)
+        self.assertIn(
+            "move multiplicities must be integers; booleans are not accepted",
+            errors,
+        )
+
+    def test_non_string_move_identifier_is_rejected(self):
+        data = copy.deepcopy(self.base)
+        data["move_certificates"][0]["id"] = ["M1"]
+        errors = validate(data)
+        self.assertIn(
+            "move id, type, from, and to fields must be non-empty strings",
+            errors,
+        )
+
     def test_non_object_root_returns_validation_error(self):
         self.assertIn("document root must be a JSON object", validate([]))
 

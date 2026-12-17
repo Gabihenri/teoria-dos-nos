@@ -21,7 +21,10 @@ permissions:
 jobs:
   nielsen-path-coherence:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
+    concurrency:
+      group: ah7411-nielsen-coherence-${{ github.ref }}
+      cancel-in-progress: true
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5

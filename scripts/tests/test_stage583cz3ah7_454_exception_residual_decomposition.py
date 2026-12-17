@@ -3,8 +3,8 @@ from scripts.verify_stage583cz3ah7_454_exception_residual_decomposition import d
 
 class TestExceptionResidualDecomposition(unittest.TestCase):
     def test_signed_second_difference_reconstruction(self):
-        row = {"pair_secondary_minimum": 12, "isolated_a": {"secondary_minimum": 5}, "isolated_b": {"secondary_minimum": 8}}
-        result = decompose(row, 4)
+        row = {"edges": [[0, 1], [1, 3]], "deltas": [-1, 1], "pair_secondary_minimum": 12, "isolated_a": {"secondary_minimum": 5}, "isolated_b": {"secondary_minimum": 8}}
+        result = decompose(row, 4, (0, 1), (1, 3))
         self.assertEqual(result["signed_sum"], [12, -5, -8, 4])
         self.assertEqual(result["reconstructed_secondary_interaction"], 3)
 

@@ -37,16 +37,13 @@ def _spanning_graph_trees(vertex_count, gluings):
 
 
 def _local_tree_choices(surfaces):
-    choices = []
-    for surface in surfaces:
-        forward = AH392.spanning_tree(surface, reverse=False)
-        reverse = AH392.spanning_tree(surface, reverse=True)
-        variants = [forward]
-        if reverse != forward:
-            variants.append(reverse)
-        choices.append(variants)
-    return choices
-
+    # Keep each vertex presentation's canonical tree fixed: changing it also
+    # changes the edge-inclusion words in the presentation and needs a
+    # coordinated Tietze/Nielsen basis transport (reserved for a later stage).
+    return [
+        [AH394.AH381._edge_word(surface, None)[0]]
+        for surface in surfaces
+    ]
 
 def _evaluate_choice(surfaces, gluings, offsets, degrees, quotient,
                      provenance, vertex_provenance, edge_images,

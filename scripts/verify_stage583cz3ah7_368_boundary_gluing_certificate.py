@@ -5,7 +5,10 @@ This stage certifies the reversed cyclic boundary identification and its
 Euler/genus consequences. It deliberately does not claim to reconstruct the
 quotient rotation system (alpha, sigma).
 """
-import sys\nfrom pathlib import Path\nsys.path.insert(0, str(Path(__file__).resolve().parent))\nfrom verify_stage583cz3ah7_367_ribbon_patch_boundaries import analyze_ribbon_patch
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from verify_stage583cz3ah7_367_ribbon_patch_boundaries import analyze_ribbon_patch
 
 
 def reverse_cycle(cycle):

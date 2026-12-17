@@ -67,7 +67,28 @@ def graph_of_surfaces_presentation(surfaces, gluings, degrees=None, tree_edges=N
         degrees = [-1] * len(gluings)
     if len(degrees) != len(gluings) or any(x not in (-1, 1) for x in degrees):
         raise ValueError("one boundary degree (+1 or -1) is required per gluing")
-    tree_edges = _graph_tree(len(surfaces), gluings)
+    if tree_edges is None:
+        tree_edges = _graph_tree(len(surfaces), gluings)
+    else:
+        tree_edges = set(tree_edges)
+        if len(tree_edges) != len(surfaces) - 1 or any(
+            not isinstance(i, int) or i < 0 or i >= len(gluings) for i in tree_edges
+        ):
+            raise ValueError("tree_edges must contain exactly V-1 valid gluing indices")
+        parent = list(range(len(surfaces)))
+        def find(vertex):
+            while parent[vertex] != vertex:
+                parent[vertex] = parent[parent[vertex]]
+                vertex = parent[vertex]
+            return vertex
+        for edge_index in tree_edges:
+            edge = gluings[edge_index]
+            a, b = find(edge["left"]), find(edge["right"])
+            if a == b:
+                raise ValueError("tree_edges contains a cycle")
+            parent[a] = b
+        if len({find(i) for i in range(len(surfaces))}) != 1:
+            raise ValueError("tree_edges is not connected")
     presentations = [AH381.cellular_fundamental_group(s) for s in surfaces]
     loops = [AH382.based_boundary_words(s, p, f"V{i}")
              for i, (s, p) in enumerate(zip(surfaces, presentations))]

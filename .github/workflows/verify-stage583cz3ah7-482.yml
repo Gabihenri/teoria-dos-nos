@@ -1,0 +1,51 @@
+name: Verify Stage 583-CZ.3-AH.7.482 Classwise Laurent Decomposition
+run-name: AH.7.482 classwise Laurent reciprocity audit
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/verify_stage583cz3ah7_482_classwise_laurent_decomposition.py"
+      - "scripts/tests/test_stage583cz3ah7_482_classwise_laurent_decomposition.py"
+      - "scripts/verify_stage583cz3ah7_478_valid_exchange_stratification.py"
+      - "scripts/verify_stage583cz3ah7_472_all_exchange_cut_updates.py"
+      - "scripts/verify_stage583cz3ah7_466_secondary_lower_envelopes.py"
+      - "scripts/verify_stage583cz3ah7_456_all_edge_response_classes.py"
+      - ".github/workflows/verify-stage583cz3ah7-482.yml"
+  workflow_dispatch:
+concurrency:
+  group: ah482-classwise-laurent
+  cancel-in-progress: true
+permissions:
+  contents: read
+jobs:
+  classwise-laurent:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Audit classwise Laurent decomposition
+        run: python scripts/verify_stage583cz3ah7_482_classwise_laurent_decomposition.py > result.json
+      - name: Publish result summary
+        run: |
+          python - <<'PY'
+          import json, os
+          d=json.load(open("result.json",encoding="utf-8"))
+          lines=["## AH.7.482 — classwise Laurent decomposition",
+                 f"- Valid directed exchanges: {d['valid_directed_exchanges']}",
+                 f"- Incidence classes: {d['incidence_class_count']}",
+                 f"- Self-reversing classes: {d['self_reversing_class_count']}",
+                 f"- Reverse class pairs: {d['reverse_class_pair_count']}",
+                 f"- Sum of class polynomials equals global: {d['sum_of_class_polynomials_equals_global']}"]
+          with open(os.environ["GITHUB_STEP_SUMMARY"],"a",encoding="utf-8") as f:
+              f.write("\n".join(lines)+"\n")
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ah482-classwise-laurent-decomposition
+          path: result.json
+          if-no-files-found: error
+      - name: Run AH.482 unit tests
+        run: python scripts/tests/test_stage583cz3ah7_482_classwise_laurent_decomposition.py -v

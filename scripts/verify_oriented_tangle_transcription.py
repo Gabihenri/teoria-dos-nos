@@ -110,6 +110,46 @@ def validate_tangle(tangle: OrientedTangle) -> list[str]:
             errors.append(f"boundary port {p} must belong to exactly one oriented arc")
     return errors
 
+
+def boundary_orientation_signature(tangle: OrientedTangle) -> tuple[tuple[str, str], ...]:
+    """Return the oriented endpoint data in the declared cyclic port order.
+
+    'outgoing' means the oriented arc starts at the boundary port and enters
+    the tangle disk; 'incoming' means it ends at the port.
+    """
+    by_port: dict[str, str] = {}
+    for arc in tangle.arcs:
+        if arc.source[0] == "port":
+            by_port[arc.source[1]] = "outgoing"
+        if arc.target[0] == "port":
+            by_port[arc.target[1]] = "incoming"
+    return tuple((port, by_port.get(port, "missing")) for port in tangle.boundary_order)
+
+
+def relative_boundary_errors(
+    initial: OrientedTangle, final: OrientedTangle
+) -> list[str]:
+    """Check necessary oriented boundary conditions for relative-disk isotopy.
+
+    Passing this test is necessary, not sufficient, for relative-boundary
+    equivalence. It does not establish an isotopy or Reidemeister sequence.
+    """
+    errors: list[str] = []
+    initial_errors = validate_tangle(initial)
+    final_errors = validate_tangle(final)
+    if initial_errors:
+        errors.append("initial tangle is invalid: " + "; ".join(initial_errors))
+    if final_errors:
+        errors.append("final tangle is invalid: " + "; ".join(final_errors))
+    if errors:
+        return errors
+    if initial.boundary_order != final.boundary_order:
+        errors.append("cyclic boundary port order differs")
+    if boundary_orientation_signature(initial) != boundary_orientation_signature(final):
+        errors.append("oriented boundary endpoint signature differs")
+    return errors
+
+
 def require_valid_tangle(tangle: OrientedTangle) -> None:
     errors = validate_tangle(tangle)
     if errors:

@@ -36,8 +36,7 @@ def verify():
     transition_graph = []
 
     for edge in sorted(weights):
-        cost_without, winners_without = _minimum_group(records, False)
-        # _minimum_group above tests membership of False, so compute explicitly.
+        # Partition the complete spanning-tree family by whether it contains the perturbed edge.
         without = [r for r in records if edge not in r["tree"]]
         with_edge = [r for r in records if edge in r["tree"]]
         cost_without = Fraction(min(r["primary"] for r in without)) if without else None
@@ -84,10 +83,12 @@ def verify():
             "right_tree_count": len(right),
             "critical_tree_count": len(at),
             "families_disjoint": not ({_tree_key(r) for r in left} & {_tree_key(r) for r in right}),
-            "secondary_scores_at_critical": sorted(
-                str(Fraction(r["secondary"]) + critical * r["coefficients"][edge])
-                for r in at
-            ),
+            "secondary_scores_at_critical": [
+                str(score) for score in sorted(
+                    Fraction(r["secondary"]) + critical * r["coefficients"][edge]
+                    for r in at
+                )
+            ],
             "event_at_zero": critical == 0,
             "event_at_nonpositive_weight": Fraction(weights[edge]) + critical <= 0,
         }

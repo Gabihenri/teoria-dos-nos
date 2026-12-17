@@ -344,3 +344,8 @@ Foi implementado `scripts/verify_tangle_connectivity.py`, um validador genérico
 A suíte `scripts/test_tangle_connectivity.py` contém 11 testes, incluindo cobertura ausente/duplicada, autoemparelhamento, orientação incompatível, partição incorreta das strands, sinal booleano e entradas aninhadas malformadas. O workflow `.github/workflows/test-tangle-connectivity.yml` executa essa suíte em push e pull_request.
 
 O verificador não recebe dados G2 ainda: o template oficial permanece sem crossings, darts, portos e arcos. A checagem confirma apenas integridade de conectividade e orientação quando uma transcrição for fornecida; não verifica planarity, alternância over/under ao longo das componentes, nem isotopia de Reidemeister. A execução CI deste workflow não apareceu na consulta de runs para os commits desta rodada, portanto o status permanece pendente de observação.
+
+
+### CI da conectividade/orientação
+
+A suíte dedicada passou: run `50161600452`, job `connectivity-tests`, conclusão `success`. As 11 regressões do verificador de conectividade/orientação foram executadas com sucesso. Isso homologa a suíte de integridade de dados, não a transcrição G2, planarity ou isotopia.

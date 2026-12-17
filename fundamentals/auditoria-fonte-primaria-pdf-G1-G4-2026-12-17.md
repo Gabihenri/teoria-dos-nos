@@ -1,0 +1,39 @@
+# Auditoria da fonte primária de G1 — PDF e disponibilidade dos diagramas
+
+**Data:** 17/12/2026  
+**Fonte:** Carmi–Cohen, *On trivial Jones–Vassiliev polynomials*, arXiv:2606.22410v1, PDF de 62 páginas.
+
+## 1. Correção do estado documental anterior
+
+A fonte primária em PDF foi localizada em uma cópia pública do artigo (PDF da versão v1). Portanto, a formulação anterior de que não havia acesso à fonte em PDF deve ser refinada.
+
+O PDF está disponível em:
+- https://pdfs.assets.alphaxiv.org/2606.22410v1.pdf
+- página de artigo: https://arxiv.org/abs/2606.22410
+
+## 2. Inspeção visual das páginas relevantes
+
+- **Página impressa 23 (página PDF 23, índice zero 22):** contém um esquema em três painéis da remoção do crossing-semente, da abertura do disco e da inserção do bloco de twist anti-paralelo. A figura esclarece a operação global de plantio.
+- **Páginas impressas 39–40 (páginas PDF 39–40, índices zero 38–39):** contêm a Proposition 5.12, incluindo G0–G8. A inspeção visual confirma que essas páginas são essencialmente textuais; não apresentam a sequência de diagramas locais de Reidemeister que permitiria transcrever crossing por crossing as reduções de G1.
+- **G1, página impressa 39:** lista as doze faces controladas em termos dos estados dos quatro crossings de clasp e afirma que, após os cancelamentos locais prescritos pela máquina, os diagramas têm grau JVP limitado por \(B_{\rm host}+11\). A página não desenha as reduções individuais.
+- **G4, página impressa 39:** identifica a face residual por double smoothing e afirma que ela é um twist anti-paralelo ordinário. A afirmação é textual; a página não fornece um filme de isotopia relativo à fronteira.
+
+## 3. Consequência metodológica
+
+A imagem de plantio da página 23 não deve ser confundida com uma prova visual dos cancelamentos de G1. Ela mostra como o twist é inserido no disco do crossing-semente, mas não especifica todos os crossing IDs, rotações cíclicas, sobre/baixo, sinais e sequências RII/R1 dos doze estados.
+
+Assim, o bloqueio foi refinado:
+
+- **Disponível:** PDF primário completo; esquema global de plantio; lista formal dos doze estados G1; formulação textual de G4.
+- **Não disponível na fonte consultada:** diagramas locais completos ou sequências ilustradas de Reidemeister para certificar as reduções G1, nem um filme geométrico explícito para G4.
+- **Não inferir:** um PD completo ou uma rotação planar apenas a partir da lista de sinais.
+
+## 4. Próxima ação legítima
+
+Prosseguir com uma reconstrução combinatória abstrata a partir da definição 5.4, da convenção de estados da seção 5.1.2 e da figura de plantio da página 23, mantendo os dados locais que não são determinados pelo texto como unknown. Separar claramente:
+1. o que decorre da definição formal;
+2. o que é legível na figura de plantio;
+3. o que seria uma hipótese adicional sobre o desenho local;
+4. o que só pode ser certificado após obter ou construir uma isotopia explícita.
+
+A auditoria atual **não valida nem refuta** G1/G4; demonstra apenas que o PDF acessível não fornece, nessas páginas, a transcrição gráfica necessária para um certificado visual independente.

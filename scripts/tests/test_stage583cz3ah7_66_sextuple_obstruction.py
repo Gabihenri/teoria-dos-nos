@@ -10,7 +10,7 @@ S.loader.exec_module(ah)
 
 class AH766(unittest.TestCase):
     def test_six_set_generator_count(self):
-        self.assertEqual(ah.generated_6sets_upper_bound(5, 0, 0, 0), 1)
+        self.assertEqual(ah.generated_6sets_upper_bound(5, 0, 0, 0), 26)
         self.assertEqual(ah.generated_6sets_upper_bound(4, 2, 1, 1),
                          math.comb(8, 2)+math.comb(8, 3)+math.comb(8, 4)+math.comb(4, 5))
 

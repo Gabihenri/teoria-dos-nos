@@ -233,3 +233,20 @@ A identidade algébrica de reversão para palavras maiores continua verdadeira c
 ### CI após a correção de escopo
 
 A versão que restringe a comparação visual a L=3 passou na CI dedicada: run `50158950132`, job `unit-tests`, conclusão `success`. A correção não altera a contagem de testes; remove apenas a extrapolação indevida da evidência visual para L>3.
+
+
+## Endurecimento do validador de completude (auditoria adversarial)
+
+A revisão do verificador encontrou uma fragilidade: antes, uma transcrição podia marcar quatro semiarcos repetidos como “completos”, e o ledger aceitava identificadores vazios de discos de suporte desde que a lista tivesse o comprimento esperado. Isso era apenas uma checagem de preenchimento, não de consistência mínima.
+
+O validador foi endurecido para exigir, em cada crossing:
+- quatro identificadores de semiarcos não vazios e distintos;
+- igualdade entre os conjuntos de semiarcos cíclicos e orientados;
+- identificadores de crossings distintos globalmente;
+- semiarcos sem reutilização entre crossings distintos.
+
+Para cada movimento marcado como verificado, agora exige também identificadores de discos de suporte não vazios e distintos, na quantidade declarada. A validação de valores aninhados malformados foi protegida para retornar erro, em vez de lançar exceção.
+
+Foram adicionados quatro testes adversariais: IDs de crossing duplicados, semiarcos repetidos, estruturas aninhadas malformadas e discos de suporte vazios. A fixture positiva de completude usa agora IDs e semiarcos distintos por estágio; um dos testes foi ajustado para introduzir efetivamente uma duplicação, e não repetir o valor já existente.
+
+**Limite importante:** isso continua sendo uma validação de consistência de dados. Não verifica a topologia do grafo planar, as rotações geométricas, a relação over/under em contexto, nem a validade dos movimentos Reidemeister. O status do template oficial permanece `template_untranscribed`; nenhum dado geométrico foi preenchido por suposição.

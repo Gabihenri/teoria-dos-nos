@@ -1,0 +1,27 @@
+name: Test planar RII bigon verifier
+
+on:
+  push:
+    paths:
+      - "scripts/verify_planar_rii_bigon.py"
+      - "scripts/demo_auxiliary_rii_bigon.py"
+      - "scripts/test_planar_rii_bigon.py"
+      - ".github/workflows/test-planar-rii-bigon.yml"
+  pull_request:
+    paths:
+      - "scripts/verify_planar_rii_bigon.py"
+      - "scripts/demo_auxiliary_rii_bigon.py"
+      - "scripts/test_planar_rii_bigon.py"
+      - ".github/workflows/test-planar-rii-bigon.yml"
+
+jobs:
+  planar-certificate-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Run planar RII verifier regression tests
+        working-directory: scripts
+        run: python -m unittest test_planar_rii_bigon.py -v

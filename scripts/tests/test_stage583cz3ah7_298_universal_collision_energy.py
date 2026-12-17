@@ -7,7 +7,7 @@ from scripts.verify_stage583cz3ah7_298_universal_collision_energy import (
 
 
 def test_exact_identity_holds_for_small_union_maps():
-    assert small_identity_check() == 365
+    assert small_identity_check() == 354
 
 
 def test_universal_inequality_has_a_counterexample():

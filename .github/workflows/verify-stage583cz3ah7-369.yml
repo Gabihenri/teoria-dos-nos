@@ -1,0 +1,25 @@
+name: Verify Stage 583-CZ.3-AH.7.369 Ribbon Gluing Ledger
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/verify_stage583cz3ah7_369_ribbon_gluing_ledger.py"
+      - "scripts/verify_stage583cz3ah7_367_ribbon_patch_boundaries.py"
+      - "scripts/tests/test_stage583cz3ah7_369_ribbon_gluing_ledger.py"
+      - ".github/workflows/verify-stage583cz3ah7-369.yml"
+      - "diario_de_pesquisa/etapa-583cz3ah7-369-ribbon-gluing-ledger-2026-12-17.md"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  ribbon-gluing-ledger:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python scripts/verify_stage583cz3ah7_369_ribbon_gluing_ledger.py
+      - run: |
+          python -m pip install pytest==9.2.0
+          pytest -q scripts/tests/test_stage583cz3ah7_369_ribbon_gluing_ledger.py

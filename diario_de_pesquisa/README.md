@@ -1,3 +1,4 @@
+- [Etapa 583-CZ.3-AH.7.356 — mapas planares desconexos e ciclos de fronteira — 17/12/2026](etapa-583cz3ah7-356-disconnected-plane-map-2026-12-17.md) — valida rotação, fios e ciclos de fronteira em mapas possivelmente desconexos.
 - [Etapa 583-CZ.3-AH.7.355 — colagem por permutação dos terminais — 17/12/2026](etapa-583cz3ah7-355-endpoint-permutation-gluing-2026-12-17.md) — composição de caminhos abertos por uma bijeção exterior; componentes fechados calculados por ciclos da permutação.
 - [Etapa 583-CZ.3-AH.7.354 — interface de colagem por fronteira — 17/12/2026](etapa-583cz3ah7-354-boundary-gluing-2026-12-17.md) — compõe patch local de dois fios com arcos exteriores fixos.
 - [Etapa 583-CZ.3-AH.7.353 — colagem global explícita R2 — 17/12/2026](etapa-583cz3ah7-353-r2-global-gluing-2026-12-17.md) — dois mapas globais explícitos, preservação de componentes de fio e verificação planar (V-E+F=2C).

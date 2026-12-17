@@ -5,10 +5,23 @@ from scripts.verify_residual_twist_degree_obstruction import (
     host_threshold,
     jvp_coefficients,
     residual_jones_polynomial,
+    seed_smoothing_polynomial,
+    skein_defect,
+    verify_seed_skein_identity,
+    verify_residual_skein_identity,
 )
 
 
 class ResidualTwistDegreeTests(unittest.TestCase):
+    def test_seed_skein_determines_the_smoothing(self):
+        self.assertEqual(seed_smoothing_polynomial(), {-1: -1, 5: -1})
+        self.assertEqual(skein_defect(), {0: 1, 2: -1, 4: 1, 6: -1})
+        self.assertTrue(verify_seed_skein_identity())
+
+    def test_residual_skein_identity_at_multiple_lengths(self):
+        for length in (3, 5, 7, 23, 51, 101):
+            with self.subTest(length=length):
+                self.assertTrue(verify_residual_skein_identity(length))
     def test_initial_polynomial(self):
         self.assertEqual(
             residual_jones_polynomial(1),

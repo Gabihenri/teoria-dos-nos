@@ -1,7 +1,7 @@
 # Etapa 583-CZ.3-AH.7.195 — obstrução no nível dos conjuntos de 135 elementos
 
 **Data:** 17/12/2026  
-**Estado:** submetida à CI; conclusão algébrica exata, extensão combinatória condicional.
+**Estado:** auditoria inicial aprovada; certificado JSON corrigido para terminar com newline real e reexecutar CI sobre a versão corrigida. Conclusão algébrica exata, extensão combinatória condicional.
 
 ## Comparação dos déficits
 

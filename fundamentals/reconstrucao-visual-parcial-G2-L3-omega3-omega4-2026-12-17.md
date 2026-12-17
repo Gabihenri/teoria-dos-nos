@@ -433,3 +433,10 @@ Correção: `cyclic_darts` agora deve coincidir com a linha de rotação do vér
 Commits: correção `04a75e5dcdae803a14f1b4f44cc37bf198a9fac0`; testes `2bd52d2336b6b438ad9d4c63a1d95a2fcda7d2ba`. Na consulta após o commit, não havia workflow run associado e o status combinado não apresentava checks; portanto, **CI pendente/não confirmada**. A fixture continua sintética e não representa a figura G2.
 
 O validador agora garante consistência entre ordem local declarada e rotação usada para faces, mas ainda não certifica que o sistema de rotações fornecido corresponda a uma transcrição correta de uma figura publicada.
+
+
+### Correção do teste de invariância por deslocamento cíclico
+
+A primeira execução da CI do commit `2bd52d2336b6b438ad9d4c63a1d95a2fcda7d2ba` falhou em `test_cyclic_shift_of_rotation_order_is_accepted`. A causa foi o próprio teste: deslocou `cyclic_darts`, mas não deslocou simultaneamente `strand_by_dart`, quebrando a correspondência posicional entre semiarcos e rótulos de strands. O verificador corretamente rejeitou essa fixture inconsistente.
+
+O teste foi corrigido para deslocar as duas tuplas em conjunto, preservando a associação dart→strand. Commit da correção do teste: `c4ab6310266c137fda73335d2d43d45e8db2dcb9`. A CI do commit corretivo ainda não foi localizada/confirmada. Portanto, a mudança de código não deve ser marcada como homologada até uma execução bem-sucedida.

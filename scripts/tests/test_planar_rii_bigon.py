@@ -6,11 +6,12 @@ from verify_planar_rii_bigon import Crossing, BigonCertificate, validate_bigon
 
 def cert(sign_b=-1, over_b="u", connect=True):
     a=Crossing("A",("a0","a1","a2","a3"),("u","v","u","v"),"u",1)
-    b=Crossing("B",("b0","b1","b2","b3"),("u","v","u","v"),over_b,sign_b)
+    # B cyclic order is b1,b0,b2,b3; labels follow that order.
+    b=Crossing("B",("b1","b0","b2","b3"),("v","u","v","u"),over_b,sign_b)
     edges=(("a0","b0"),("a1","b1"),("a2","x"),("a3","y"),("b2","z"),("b3","w"))
     if not connect:
         edges=(("a0","x"),("a1","b1"),("a2","b0"),("a3","y"),("b2","z"),("b3","w"))
-    rotation=(("A",a.cyclic_darts),("B",("b1","b0","b2","b3")),
+    rotation=(("A",a.cyclic_darts),("B",b.cyclic_darts),
               ("X",("x",)),("Y",("y",)),("Z",("z",)),("W",("w",)))
     return BigonCertificate(edges,(a,b),rotation)
 
@@ -39,15 +40,17 @@ class TestPlanarRIIBigon(unittest.TestCase):
         )
         rotation=(
             ("A",("a0","a1","a2","a3")),
-            ("B",("b0","b2","b1","b3")),
+            ("B",("b0","b1","b3","b2")),
             ("C",("c0","c1","c2","c3")),
             ("D",("d1","d0","d2","d3")),
             ("X",("x",)),("Y",("y",)),("Z",("z",)),("W",("w",)),
             ("R",("r",)),("S",("s",)),("T",("t",)),("U",("u",)),
         )
+        b_unrelated=Crossing("B",("b0","b1","b3","b2"),("u","v","u","v"),"u",-1)
+        crossings=(c.crossings[0],b_unrelated)
         self.assertTrue(any(
             "for the candidate crossings" in e
-            for e in validate_bigon(BigonCertificate(edges,c.crossings,rotation))
+            for e in validate_bigon(BigonCertificate(edges,crossings,rotation))
         ))
 
 

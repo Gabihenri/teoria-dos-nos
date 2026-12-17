@@ -26,6 +26,21 @@ Arquivos:
 - Testes: `scripts/tests/test_stage583cz3ah7_468_basis_exchange_cut_sensitivity.py`
 - Workflow: `.github/workflows/verify-stage583cz3ah7-468.yml`
 
+## Resultado do cálculo AH.468
+
+O artefato confirmou que **as duas transições secundárias são trocas de base por uma única aresta**, mantendo a aresta perturbada em ambas as árvores.
+
+| Aresta perturbada | Evento | Aresta que sai | Aresta que entra | Inclinação antes → depois |
+|---|---:|---|---|---:|
+| (1,5) | `-6` | (4,5) | (2,3) | 5 → 4 |
+| (4,6) | `-17/3` | (6,7) | (2,7) | 7 → 4 |
+
+A contagem dos acordes que cruzam o corte fundamental coincide exatamente com a inclinação:
+- Para (1,5): 5 acordes antes e 4 depois.
+- Para (4,6): 7 acordes antes e 4 depois.
+
+O cálculo do verificador e a publicação do artefato foram concluídos com sucesso. Os testes unitários ainda estavam em execução no momento deste registro; portanto, a etapa não está homologada.
+
 ## Estado epistemológico
 
 A identidade entre coeficiente e tamanho do corte é combinatória. A afirmação de que as duas mudanças observadas são trocas de uma aresta é uma constatação computacional específica desta instância, a ser validada pela CI. Não é uma afirmação geral sobre todos os envelopes secundários.

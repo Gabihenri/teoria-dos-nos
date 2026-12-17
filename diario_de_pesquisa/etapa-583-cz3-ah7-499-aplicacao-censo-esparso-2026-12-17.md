@@ -39,3 +39,10 @@ A etapa de cálculo do workflow `50126231889` concluiu com sucesso e publicou o 
 Economia observada no esquema definido: **2.099 B (61,0%) em JSON** e **344 B (27,6%) em gzip**. A reconstrução foi exata nas oito classes; total de 828.696 trocas e suporte agregado de 348 termos foram preservados. A soma das larguras teóricas dos rankings foi 5.021 bits.
 
 **Estado da CI:** o cálculo, o resumo e a publicação do artefato passaram. O passo de testes unitários ainda estava em execução na última consulta; portanto, a etapa permanece preliminar, sem homologação final. A execução duplicada `50126312286` também completou o cálculo e publicou artefato.
+
+
+## Homologação computacional
+
+A execução `50126231889` concluiu com sucesso: cálculo, resumo, upload do artefato e testes unitários AH.499 aprovados. A execução independente `50126312286` também concluiu com sucesso. Assim, AH.499 está **homologada computacionalmente**, restrita ao censo, à reconstrução exata e aos esquemas de serialização especificados.
+
+Artefato principal: `ah499-sparse-census`, ID `17150126373`, SHA-256 `bfadc8b9939277ca9de7fa5e3e35ebfadcdfe5aa7fa727194f81889d436b345c`.

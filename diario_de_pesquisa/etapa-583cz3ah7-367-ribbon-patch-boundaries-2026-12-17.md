@@ -50,6 +50,6 @@ O verificador checa cobertura disjunta dos darts pelos ciclos de vértices, empa
 - `.github/workflows/verify-stage583cz3ah7-367.yml`
 
 ## Auditoria da CI
-A primeira execução confirmou o verificador, mas um teste negativo usava um dart inexistente, acionando validação anterior à sobreposição pretendida. O fixture foi corrigido para usar quatro darts válidos em dois pares de arestas, com ciclos de vértice sobrepostos. A CI precisa ser reexecutada para homologação.
+A primeira execução confirmou o verificador, mas um teste negativo usava um dart inexistente, acionando validação anterior à sobreposição pretendida. O fixture foi corrigido para usar quatro darts válidos em dois pares de arestas, com ciclos de vértice sobrepostos. A execução corrigida `50046583779` concluiu com sucesso: 7 testes passaram em 0,09 s.
 
-**Estado atual:** CI pendente após correção do fixture.
+**Estado:** homologada para o escopo declarado.

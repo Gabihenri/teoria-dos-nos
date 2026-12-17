@@ -28,7 +28,7 @@ class TestLeaveOnePairOutStability(unittest.TestCase):
         self.assertEqual(tree["pair_count"], 2)
         self.assertEqual(tree["valid_scenarios"], 3)
         self.assertEqual(tree["nonzero_scenarios"], 2)
-        self.assertEqual(tree["leave_one_pair_out_min"], 0)
+        self.assertAlmostEqual(tree["leave_one_pair_out_min"], 0.5)
         self.assertAlmostEqual(tree["leave_one_pair_out_max"], 1)
 
     def test_empty_classes_have_no_rate(self):

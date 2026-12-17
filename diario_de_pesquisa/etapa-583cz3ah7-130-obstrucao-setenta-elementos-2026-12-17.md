@@ -1,7 +1,7 @@
 # Etapa 583-CZ.3-AH.7.130 — obstrução no nível dos conjuntos de setenta elementos
 
 **Data:** 17/12/2026  
-**Estado:** EM HOMOLOGAÇÃO — aguardando CI.
+**Estado:** HOMOLOGADA — CI 49974862794 aprovada em 17/12/2026; artefato `ah7130-70set-obstruction` (ID 17080137823), SHA-256 `22554e8e5f3a4ca79ccbfac2f6431da734c9aa5ff9aae04f8647e51c9c2d8c4a`.
 
 ## 1. Estrutura extrema
 
@@ -75,8 +75,20 @@ O vetor (g2,...,g70) possui 69 coordenadas inteiras não negativas, com soma ≤
 
 ## 6. Arquivos e CI
 
-A etapa inclui analisador, sete testes, workflow dedicado e certificado JSON. A homologação ficará pendente até o workflow concluir com sucesso.
+A etapa inclui analisador, sete testes, workflow dedicado e certificado JSON. A execução homologatória terminou com sucesso.
 
 ## 7. Escopo e ressalvas
 
 O resultado é uma obstrução combinatória e um limite superior. CI verde certifica testes, auditoria finita e geração do certificado; não prova atingibilidade, optimalidade ou novidade na literatura.
+
+
+## 8. Homologação
+
+A execução [49974862794](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49974862794) terminou com conclusão `success`:
+- sete testes aprovados;
+- auditoria exaustiva de 2.178 vetores viáveis (m=6: 462; m=7: 1.716);
+- geração e upload do certificado aprovados;
+- artefato ID `17080137823`, nome `ah7130-70set-obstruction`;
+- SHA-256 `22554e8e5f3a4ca79ccbfac2f6431da734c9aa5ff9aae04f8647e51c9c2d8c4a`.
+
+A homologação confirma a implementação e a auditoria finita, não atingibilidade nem optimalidade do limite.

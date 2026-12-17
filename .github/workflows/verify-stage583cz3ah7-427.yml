@@ -1,0 +1,29 @@
+name: Verify Stage 583-CZ.3-AH.7.427 Two-Edge Sensitivity
+run-name: AH.7.427 simultaneous perturbations of two edges
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/verify_stage583cz3ah7_420_mst_cycle_profiles.py"
+      - "scripts/verify_stage583cz3ah7_421_lexicographic_mst_selection.py"
+      - "scripts/verify_stage583cz3ah7_425_single_edge_sensitivity.py"
+      - "scripts/verify_stage583cz3ah7_427_two_edge_sensitivity.py"
+      - "scripts/tests/test_stage583cz3ah7_427_two_edge_sensitivity.py"
+      - ".github/workflows/verify-stage583cz3ah7-427.yml"
+      - "diario_de_pesquisa/etapa-583cz3ah7-427-two-edge-sensitivity-2026-12-17.md"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  two-edge-sensitivity:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python scripts/verify_stage583cz3ah7_427_two_edge_sensitivity.py
+      - run: |
+          python -m pip install pytest==9.2.0
+          pytest -q scripts/tests/test_stage583cz3ah7_427_two_edge_sensitivity.py

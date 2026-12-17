@@ -22,6 +22,29 @@ class ResidualTwistDegreeTests(unittest.TestCase):
         for length in (3, 5, 7, 23, 51, 101):
             with self.subTest(length=length):
                 self.assertTrue(verify_residual_skein_identity(length))
+    def test_unknot_anchored_growth_defect_factorization(self):
+        from scripts.verify_residual_twist_degree_obstruction import (
+            anchored_growth_defect, anchored_growth_defect_factorization,
+        )
+        expected = {0: -1, 2: 1, 6: 1, 8: -1}
+        self.assertEqual(anchored_growth_defect(), expected)
+        self.assertEqual(anchored_growth_defect_factorization(), expected)
+
+    def test_locked_state_growth_exceeds_direct_state_cap(self):
+        from scripts.verify_residual_twist_degree_obstruction import locked_state_growth_audit
+        result = locked_state_growth_audit(7)
+        self.assertEqual(result['jvp_degree'], 21)
+        self.assertEqual(result['leading_jvp_vector'], (0, 1))
+        self.assertTrue(result['cannot_be_cancelled_by_direct_combination'])
+
+    def test_locked_state_growth_is_unbounded_for_odd_lengths(self):
+        from scripts.verify_residual_twist_degree_obstruction import locked_state_growth_audit
+        for length in (7, 9, 11, 23, 51):
+            with self.subTest(length=length):
+                result = locked_state_growth_audit(length)
+                self.assertEqual(result['jvp_degree'], 2 * length + 7)
+                self.assertEqual(result['leading_jvp_vector'], (0, 1))
+                self.assertTrue(result['cannot_be_cancelled_by_direct_combination'])
     def test_initial_polynomial(self):
         self.assertEqual(
             residual_jones_polynomial(1),

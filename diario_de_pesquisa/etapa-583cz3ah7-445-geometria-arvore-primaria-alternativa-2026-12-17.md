@@ -50,3 +50,14 @@ A etapa será homologada se:
 ## Escopo lógico
 
 Censo finito e reclassificação determinística condicionados ao grafo ponderado de oito vértices e dezoito arestas. Não estabelece que padrões observados sejam invariantes sob qualquer árvore geradora, nem que sejam propriedades topológicas do enlace associado.
+
+
+## Otimização da validação — 17/12/2026
+
+A primeira execução permaneceu sem atualização por vários minutos durante a reconstrução das árvores. A auditoria do fluxo identificou recomputações redundantes de AH.420/AH.421: o seletor AH.421 invoca AH.420, e a busca da árvore alternativa voltava a invocar ambos; os testes repetiam a mesma reconstrução em diferentes casos.
+
+Foi aplicada memoização em processo ao verificador AH.420 e ao seletor AH.421, compartilhando a instância AH.420 usada pelo AH.421. Isso reutiliza os mesmos perfis certificados durante a verificação integral e os testes, sem alterar dados, critérios, classificações ou asserções científicas. O limite do job foi reduzido de 61 para 20 minutos para impedir espera excessiva sem diagnóstico.
+
+Commits de implementação: `7f875d47a93d4a0d94b3c3232cefe4abd78aad25` (memoização) e `46aa731d1292285872bd2e94adb61ed1d8337b5c` (limite de execução).
+
+A execução original `50087993727` avançou do cálculo integral para os testes unitários; duas execuções com a otimização foram iniciadas pelos commits subsequentes (`50088660958` e `50088668252`). Nenhuma delas está homologada neste registro. O resultado científico permanece pendente até a conclusão integral e aprovação dos testes.

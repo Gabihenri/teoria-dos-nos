@@ -22,3 +22,18 @@ O verificador reconstrói os histogramas por classe e mede UTF-8 em JSON compact
 ## Estado
 
 Pendente de CI, inspeção do artefato e testes.
+
+
+## Resultado preliminar do artefato
+
+O artefato \`ah494-serialization-cost\` foi baixado e inspecionado. Para 828.696 trocas válidas, oito classes e 348 termos bivariados/radix (120 termos após projeção Laurent), os tamanhos medidos foram:
+
+| Representação | JSON compacto | JSON gzip | CSV | CSV gzip |
+|---|---:|---:|---:|---:|
+| Bivariada | 3.781 B | 1.266 B | 5.699 B | 1.473 B |
+| Laurent | 1.300 B | 457 B | 1.857 B | 518 B |
+| Radix | 3.443 B | 1.248 B | 5.356 B | 1.444 B |
+
+No esquema testado, radix economizou 338 B em JSON, 18 B em JSON gzip, 343 B em CSV e 29 B em CSV gzip frente à bivariada. Laurent é menor, mas perde a informação do par \((X,Y)\), conforme AH.490–AH.491. O artefato confirma reconstrução das três representações e decodificação radix exata.
+
+**Estado de CI:** execução \`50124330545\`; cálculo e publicação do artefato concluídos com sucesso, mas os testes unitários ainda estavam em execução na última consulta. Portanto, estes números são preliminares e a etapa permanece pendente de homologação.

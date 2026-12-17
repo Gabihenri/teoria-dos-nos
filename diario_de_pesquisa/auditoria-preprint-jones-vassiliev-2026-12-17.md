@@ -196,3 +196,14 @@ Para comparar Z+ e Z−, os pares devem ter identificadores estáveis e uma bije
 Foi incluída tabela de transcrição com campos ainda desconhecidos marcados explicitamente como “?”. Nenhum crossing foi inventado e nenhum PD externo foi reutilizado. A regra de decisão suspende a homologação se a figura não determinar portos, orientação, over/under ou bigon vazio.
 
 Documento técnico: seção 13 de fundamentals/leitura-direta-G2-e-limites-carmi-cohen-2026-12-17.md. Resultado: protocolo verificável definido; G4–G6 continuam não homologados até preenchimento independente da tabela.
+
+
+## 17/12/2026 — Verificador de consistência RII orientado
+
+Foi implementado um verificador de consistência interna para certificados de cancelamento RII em diagramas orientados, com quatro testes unitários e workflow dedicado.
+
+O programa confere sinais opostos, dois ramos distintos, overstrand declarado, bigon vazio declarado, preservação da fronteira, pareamento idêntico entre Z+ e Z−, crossing residual comum e inversão do seu sinal. Os testes cobrem o caso consistente e três falhas: bigon não certificado, pareamento divergente e assinatura de fronteira incompatível.
+
+Limite explícito: o verificador não reconstrói geometria planar nem valida por conta própria as declarações de bigon, over/under e orientação. Ele só testa a consistência dos dados de entrada, que ainda precisam ser transcritos da figura original e justificados independentemente. O workflow foi criado e está ativo, mas a execução CI ainda não foi confirmada.
+
+Commits: verificador b16a300d68592ef69e9852ff21f75591b8659fd2; testes c1931e8433e83f84c410614244e33f70969cba2b; workflow d20ff4434a9bfdf55c2a5e587e9765253e8dd0c4.

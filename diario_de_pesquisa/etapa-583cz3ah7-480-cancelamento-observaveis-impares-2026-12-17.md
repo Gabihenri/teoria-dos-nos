@@ -30,3 +30,18 @@ O verificador audita a simetria global e os momentos ímpares de ordens 1, 3, 5 
 ## Estado
 
 Pendente de cálculo, artefato, testes e CI verde.
+
+
+## Resultado e homologação
+
+**Homologada** na CI `50116992230`: [execução](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50116992230). O cálculo completo, o artefato `ah480-odd-observable-cancellation` e os testes unitários passaram.
+
+Resultados auditados:
+- 828.696 trocas direcionadas válidas e 414.348 pares reversos;
+- 8 classes de incidência;
+- momentos ímpares globais de ordens 1, 3, 5 e 7 exatamente nulos;
+- nas quatro classes auto-reversas, momentos ímpares nulos individualmente;
+- nos dois pares de classes reversas, cancelamento exato dos momentos ímpares;
+- histograma global simétrico.
+
+Os momentos pares calculados no mesmo histograma são: ordem 2 = 6.371.488; ordem 4 = 112.033.888; ordem 6 = 2.855.399.008. A AH.481 estudará a função geradora que codifica integralmente esse histograma.

@@ -31,3 +31,24 @@ Ainda não é um isomorfismo completo, gerador por gerador, entre a apresentaç�
 ## Estado
 
 A homologação depende da execução da CI.
+
+
+## Resultado homologado
+
+A CI [50058716286](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50058716286) passou: verificador executado e três testes aprovados.
+
+O quociente confirmado é orientável de gênero 2, com 53 vértices, 165 arestas, 108 faces e posto celular livre 5. As cinco identificações de fronteira foram verificadas, com palavras baseadas na base celular tree-cotree:
+
+| Colagem | Espaços-vértice | Grau | Palavra comum |
+|---:|---|---:|---|
+| 0 | 0–1 | +1 | \(a_1^{-1}\) |
+| 1 | 1–2 | +1 | \(a_3^{-1}\) |
+| 2 | 2–0 | +1 | \(a_2^{-1}\) |
+| 3 | 0–3 | +1 | \(a_1a_2^{-1}\) |
+| 4 | 1–3 | +1 | \(a_1a_3^{-1}\) |
+
+Os símbolos (a_1,a_2,a_3) aqui são apenas os índices da base celular retornada pelo verificador; os outros dois geradores não aparecem nas palavras de fronteira. Em cada colagem, os laços dos dois lados, transportados ao mesmo ponto-base global, coincidiram após a eliminação das árvores primal e dual.
+
+A primeira execução falhou por um argumento de proveniência de vértice omitido no lado direito; a correção foi feita e a execução seguinte passou integralmente. A verificação é específica à fixture AH.386.
+
+**Conclusão:** compatibilidade das cinco inclusões de fronteira demonstrada computacionalmente. A identificação integral dos geradores internos dos quatro espaços-vértice e das duas letras estáveis com a base celular permanece como próximo problema.

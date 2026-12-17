@@ -1,0 +1,29 @@
+name: Verify Stage 583-CZ.3-AH.7.418 Fundamental Cycle Nielsen Cost Profile
+run-name: AH.7.418 weighted fundamental-cycle cost profile
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/verify_stage583cz3ah7_411_nielsen_path_coherence.py"
+      - "scripts/verify_stage583cz3ah7_412_exchange_graph_cycle_basis.py"
+      - "scripts/verify_stage583cz3ah7_414_rooted_nielsen_transport_atlas.py"
+      - "scripts/verify_stage583cz3ah7_418_fundamental_cycle_cost_profile.py"
+      - "scripts/tests/test_stage583cz3ah7_418_fundamental_cycle_cost_profile.py"
+      - ".github/workflows/verify-stage583cz3ah7-418.yml"
+      - "diario_de_pesquisa/etapa-583cz3ah7-418-fundamental-cycle-cost-profile-2026-12-17.md"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  fundamental-cycle-cost-profile:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python scripts/verify_stage583cz3ah7_418_fundamental_cycle_cost_profile.py
+      - run: |
+          python -m pip install pytest==9.2.0
+          pytest -q scripts/tests/test_stage583cz3ah7_418_fundamental_cycle_cost_profile.py

@@ -7,7 +7,6 @@ separate diagram transcription and must be independently justified.
 """
 from __future__ import annotations
 from dataclasses import dataclass
-from typing import Iterable
 
 @dataclass(frozen=True)
 class RIIpair:
@@ -43,8 +42,33 @@ def validate_pair(pair: RIIpair) -> list[str]:
         errors.append("oriented boundary not certified as preserved")
     return errors
 
+def validate_state(state: ReducedState) -> list[str]:
+    """Check disjointness and boundary data inside one reduced state."""
+    errors: list[str] = []
+    if len(state.boundary_signature) != 4:
+        errors.append("oriented boundary signature must contain four ports")
+    if len(set(state.boundary_signature)) != len(state.boundary_signature):
+        errors.append("oriented boundary ports must be distinct")
+    if len(set(state.residual_strands)) != 2:
+        errors.append("residual crossing must use two distinct strands")
+    if state.residual_sign not in (-1, 1):
+        errors.append("residual crossing sign must be +1 or -1")
+    used_crossings: set[str] = set()
+    for i, pair in enumerate(state.pairs, 1):
+        for error in validate_pair(pair):
+            errors.append(f"{state.state} pair {i}: {error}")
+        overlap = used_crossings.intersection(pair.crossing_ids)
+        if overlap:
+            errors.append(f"{state.state} RII pairs reuse crossings: {sorted(overlap)}")
+        used_crossings.update(pair.crossing_ids)
+    if state.residual_crossing in used_crossings:
+        errors.append(f"{state.state} residual crossing is also removed by RII")
+    return errors
+
 def validate_comparison(plus: ReducedState, minus: ReducedState) -> list[str]:
     errors: list[str] = []
+    errors.extend(validate_state(plus))
+    errors.extend(validate_state(minus))
     if plus.state != "Z+" or minus.state != "Z-":
         errors.append("states must be supplied in Z+, Z- order")
     if plus.boundary_signature != minus.boundary_signature:
@@ -62,10 +86,6 @@ def validate_comparison(plus: ReducedState, minus: ReducedState) -> list[str]:
             return (p.crossing_ids, p.strands, p.overstrand)
         if {key(p) for p in plus.pairs} != {key(p) for p in minus.pairs}:
             errors.append("RII pairing is not identical between Z+ and Z-")
-    for label, state in (("Z+", plus), ("Z-", minus)):
-        for i, pair in enumerate(state.pairs, 1):
-            for error in validate_pair(pair):
-                errors.append(f"{label} pair {i}: {error}")
     return errors
 
 def require_valid_comparison(plus: ReducedState, minus: ReducedState) -> None:

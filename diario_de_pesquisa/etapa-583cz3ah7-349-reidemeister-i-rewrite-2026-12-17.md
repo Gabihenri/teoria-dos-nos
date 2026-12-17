@@ -51,4 +51,4 @@ A decoração de sobre/baixo é validada como uma das duas passagens opostas do 
 - `scripts/tests/test_stage583cz3ah7_349_reidemeister_i_rewrite.py`
 - `.github/workflows/verify-stage583cz3ah7-349.yml`
 
-**Estado inicial:** patch e testes registrados; CI pendente.
+**Homologação CI:** execuções 50041536879 e 50041542724 concluídas com sucesso; job `reidemeister-i` aprovado em ambas. Homologação computacional restrita ao patch canônico e aos testes descritos; não é um reconhecedor geral de R1.

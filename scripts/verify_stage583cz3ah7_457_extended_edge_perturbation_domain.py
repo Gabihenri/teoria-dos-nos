@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """AH.7.457: extend the all-edge discrete perturbation census to |delta| <= 3."""
+import json
 from collections import defaultdict
 from pathlib import Path
 import importlib.util
@@ -134,4 +135,4 @@ def verify():
 
 
 if __name__ == "__main__":
-    print(verify())
+    print(json.dumps(verify(), sort_keys=True))

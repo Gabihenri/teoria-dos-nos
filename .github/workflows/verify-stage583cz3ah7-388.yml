@@ -1,0 +1,30 @@
+name: Verify Stage 583-CZ.3-AH.7.388 Polygon Schema Genus Audit
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/verify_stage583cz3ah7_381_fundamental_group_presentations.py"
+      - "scripts/verify_stage583cz3ah7_382_van_kampen_pushout.py"
+      - "scripts/verify_stage583cz3ah7_383_geometric_algebraic_presentation_comparison.py"
+      - "scripts/verify_stage583cz3ah7_385_finite_graph_of_surfaces.py"
+      - "scripts/verify_stage583cz3ah7_386_two_cycle_graph_of_pants.py"
+      - "scripts/verify_stage583cz3ah7_387_rank_three_mixed_surface_graph.py"
+      - "scripts/verify_stage583cz3ah7_388_polygon_schema_genus_audit.py"
+      - "scripts/tests/test_stage583cz3ah7_388_polygon_schema_genus_audit.py"
+      - ".github/workflows/verify-stage583cz3ah7-388.yml"
+      - "diario_de_pesquisa/etapa-583cz3ah7-388-polygon-schema-genus-audit-2026-12-17.md"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  polygon-schema-audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python scripts/verify_stage583cz3ah7_388_polygon_schema_genus_audit.py
+      - run: |
+          python -m pip install pytest==9.2.0
+          pytest -q scripts/tests/test_stage583cz3ah7_388_polygon_schema_genus_audit.py

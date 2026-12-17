@@ -1,0 +1,26 @@
+name: Verify Stage 583-CZ.3-AH.7.314 Branched and Multicycle Witnesses
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/verify_stage583cz3ah7_314_branched_multicycle_witnesses.py"
+      - "scripts/tests/test_stage583cz3ah7_314_branched_multicycle_witnesses.py"
+      - ".github/workflows/verify-stage583cz3ah7-314.yml"
+      - "diario_de_pesquisa/etapa-583cz3ah7-314-branched-multicycle-witnesses-2026-12-17.md"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  exact-certificates:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify exact 7x7 witnesses
+        run: python scripts/verify_stage583cz3ah7_314_branched_multicycle_witnesses.py
+      - name: Unit tests
+        run: |
+          python -m pip install pytest
+          pytest -q scripts/tests/test_stage583cz3ah7_314_branched_multicycle_witnesses.py

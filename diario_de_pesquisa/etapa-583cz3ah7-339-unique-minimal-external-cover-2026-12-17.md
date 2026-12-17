@@ -74,3 +74,12 @@ A segunda noção é mais flexível e provavelmente mais útil para estudar fam�
 - \`.github/workflows/verify-stage583cz3ah7-339.yml\`
 
 A CI verifica a caracterização por enumeração exata em três elementos e os exemplos de controle. Não se afirma que toda família admissível do problema satisfaça unicidade de cobertura mínima.
+
+
+## 7. Homologação CI
+
+A execução [50038487040](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50038487040) concluiu com sucesso. O passo de verificação exata e os quatro testes automatizados passaram.
+
+**AH.7.339 homologada pela CI.** A homologação cobre a implementação, os exemplos e a enumeração exaustiva de três elementos. O teorema geral é sustentado pela demonstração combinatória da seção 2; a CI não substitui essa prova.
+
+A pendência de CI da AH.7.338 permanece separada: a AH.7.339 não deve ser interpretada como reexecução retroativa daquela workflow.

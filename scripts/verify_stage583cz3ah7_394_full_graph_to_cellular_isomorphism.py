@@ -140,7 +140,9 @@ def _graph_presentation_map(surfaces, gluings, offsets, degrees, quotient,
     graph_tree, parent, parent_edge = _graph_tree_and_routes(len(surfaces), gluings)
     routes = (parent, parent_edge)
     basepoint = min(surfaces[0]["vertices"], key=repr)
-    presentation = AH385.graph_of_surfaces_presentation(\n        surfaces, gluings, degrees, tree_edges=graph_tree\n    )
+    presentation = AH385.graph_of_surfaces_presentation(
+        surfaces, gluings, degrees, tree_edges=graph_tree
+    )
     images = {}
 
     for vertex_index, surface in enumerate(surfaces):

@@ -83,10 +83,16 @@ def verify():
     )
     if sum(row["nonzero_scenario_incidence"] for row in components) != 30:
         raise AssertionError("expected 30 edge-attributed scenario incidences")
-    if sum(row["cost_nonzero_incidence"] for row in components) != 4:
-        raise AssertionError("unexpected primary-cost residual incidence total")
-    if sum(row["secondary_nonzero_incidence"] for row in components) != 28:
-        raise AssertionError("unexpected secondary residual incidence total")
+    expected_primary = 2 * sum(
+        profile["cost_nonzero_count"] for profile in prior["profiles"]
+    )
+    expected_secondary = 2 * sum(
+        profile["secondary_nonzero_count"] for profile in prior["profiles"]
+    )
+    if sum(row["cost_nonzero_incidence"] for row in components) != expected_primary:
+        raise AssertionError("primary-cost incidence total is not conserved from AH.7.435")
+    if sum(row["secondary_nonzero_incidence"] for row in components) != expected_secondary:
+        raise AssertionError("secondary incidence total is not conserved from AH.7.435")
     return {
         "component_count": len(components),
         "components": components,

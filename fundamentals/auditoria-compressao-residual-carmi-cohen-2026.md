@@ -87,3 +87,42 @@ Se todas essas identificações e quantificações estiverem corretas, (51>22) c
 - Caleb Barnett, *Jones unknot detection: a concrete failure in the claimed proof* (31/10/2026), https://raw.githubusercontent.com/barnettcaleb1/jones-unknot-research/main/archive/outputs/jones-preprint-local-move-audit.txt.
 
 As duas últimas são auditorias externas independentes no sentido de serem produzidas fora deste repositório, mas não equivalem a revisão por pares nem a confirmação por especialista independente.
+
+
+## 7. Verificação independente do certificado de bracket associado a G2
+
+Foi implementado um segundo verificador, separado da recorrência residual, para os três códigos PD de sete cruzamentos transcritos na auditoria externa de G2. O programa enumera os (2^7=128) estados de suavização, conta exatamente os círculos e soma os pesos em (mathbb Z[A,A^{-1}]), na convenção (delta=-A^2-A^{-2}), (langleigcircangle=1).
+
+Resultados reproduzidos:
+[
+egin{aligned}
+langle D_{ini}angle={}&A^{-15}-A^{-11}+2A^{-7}-A^{-3}+2A-A^5,\
+langle D_{fix}angle={}&A^{-5}+A^{-1},\
+langle D_{fig}angle={}&A^{-9}-A^{-5}+2A^{-1}-A^3+2A^7-A^{11}.
+end{aligned}
+]
+Os spans são, respectivamente, 20, 4 e 20. Além disso,
+[
+langle D_{fig}angle=A^6langle D_{ini}angle.
+]
+
+Como o span do bracket é preservado por movimentos de Reidemeister (a normalização de Jones só introduz fator monomial), os dois primeiros códigos não representam fechamentos isotópicos. O terceiro é compatível com o efeito de fator monomial indicado pela auditoria.
+
+**O que foi independentemente confirmado:** a incidência dos rótulos nos três PDs, a enumeração de todos os 128 estados, os três polinômios e os spans.
+
+**O que permanece como entrada não revalidada por nós:** a transcrição dos portos e da ordem cíclica das figuras originais do manuscrito para os três códigos PD. Portanto, a conclusão geométrica sobre G2 é condicional à fidelidade dessa transcrição. A aritmética não substitui a leitura direta das figuras.
+
+CI específica: workflow `50135355763`, job `154593294761`, sucesso em todas as etapas e testes.
+
+Arquivos do verificador:
+- `scripts/verify_carmi_cohen_g2_bracket.py`
+- `scripts/tests/test_carmi_cohen_g2_bracket.py`
+- `.github/workflows/verify-carmi-cohen-g2-bracket.yml`
+
+## 8. Estado atualizado da auditoria
+
+A evidência agora é mais forte do que a objeção de grau isolada: há uma incompatibilidade explícita entre o fechamento inicial e o endpoint que G2 afirma obter mantendo fixos os quatro clasp crossings, segundo os códigos PD auditados. Contudo, a origem geométrica desses códigos ainda requer conferência direta com as figuras do PDF original.
+
+Formulação permitida: **“O certificado de bracket reproduzido detecta que o PD do endpoint fixo-clasp alegado não é equivalente ao PD inicial; se a transcrição das figuras estiver correta, G2 falha como isotopia relativa à fronteira.”**
+
+Formulações ainda não permitidas: “a conjectura de Jones é falsa”, “há um contraexemplo”, ou “o teorema principal foi refutado”.

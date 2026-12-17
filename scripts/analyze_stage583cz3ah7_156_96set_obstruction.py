@@ -18,7 +18,7 @@ def prefix(n: int, kmax: int) -> int:
 
 def generated_96sets_upper_bound(*counts: int) -> int:
     if len(counts) != SLOTS or min(counts) < 0:
-        raise ValueError("require ninety-five nonnegative counts for sizes 2..94")
+        raise ValueError("require ninety-five nonnegative counts for sizes 2..96")
     q = counts[0]
     a = sum(counts[:-1])
     return counts[-1] + prefix(a, 94) + C(q, 95)
@@ -95,11 +95,11 @@ def main():
     rows=audit_parameters(args.min_m,args.max_m)
     result={
       "stage":"AH.7.156",
-      "ninety_five_set_counting":"A minimal generating subfamily for a 96-set has at most 94 members. If it has 94, all generators are pairs sharing the unique remaining point, hence a star. N96 <= g96 + sum_{r=2}^{94} C(a,r) + C(q,94), a=sum(g2,...,g95), q=g2.",
+      "ninety_five_set_counting":"A minimal generating subfamily for a 96-set has at most 95 members. If it has 95, all generators are pairs sharing the unique remaining point, hence a star. N96 <= g96 + sum_{r=2}^{94} C(a,r) + C(q,95), a=sum(g2,...,g95), q=g2.",
       "deficit":"D96>=C(m,96)-sum_{r=2}^{94}(95-r)C(m,r).",
-      "star_exception":"C(q,94), exactly choosing 94 leaves of the star.",
-      "improvement":"D96-D95=C(m,96)-C(m,95)-sum_{r=2}^{94}C(m,r). Negative at m=280 and m=281; first positive at m=282.",
-      "threshold_ratio":{"m280":"-667533644736574021438819733807453839196923602095167206999055853822073769/57328933691503587764233307442927301075519226990128601615395217517875654400","m281":"-124915419194179237351982145157501144195038339235601680350520916915989003/105873595285115496758140543584115741502370185328543949757463748480592942400","m282":"54667020295978903340688186553010149647495957443550967777478846234527079/6024892315690156409201015697855037655870929727101078363758405220770297600"},
+      "star_exception":"C(q,94), exactly choosing 95 leaves of the star.",
+      "improvement":"D96-D95=C(m,96)-C(m,95)-sum_{r=2}^{94}C(m,r). Negative at m=282, m=283 and m=284; first positive at m=285.",
+      "threshold_ratio":{"m282":"-259129454479550076305198047710273061595781632509630197001604759013925921/11735988156604783838756145161446792100498581864248975562737726836292142200","m283":"-11255152624657825890268807613492306532097145640548508807438632771351431/977692656659404412942716252485999344151910700245340394781358186812805550","m284":"-1633167142465111638933604042601218323215984391653314426823124867482614673/1411954611987526253891485284122121095396916823188355843322967410385233819400","m285":"903036193720764494788877995913984198487015580753256131822065583635783325033/100424337945197469142520057840273083729487060294759118644809467799489447710500"},
       "universal_bound":"mu <= max(2^m-D96,3*2^(m-2)) for m>=285.",
       "audit":rows,
       "scope":"structural combinatorial upper bound and finite integer-parameter audit; no sharpness claim"

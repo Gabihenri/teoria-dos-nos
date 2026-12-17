@@ -49,4 +49,7 @@ O verificador checa cobertura disjunta dos darts pelos ciclos de vértices, empa
 - `scripts/tests/test_stage583cz3ah7_367_ribbon_patch_boundaries.py`
 - `.github/workflows/verify-stage583cz3ah7-367.yml`
 
-**Estado inicial:** CI pendente.
+## Auditoria da CI
+A primeira execução confirmou o verificador, mas um teste negativo usava um dart inexistente, acionando validação anterior à sobreposição pretendida. O fixture foi corrigido para usar quatro darts válidos em dois pares de arestas, com ciclos de vértice sobrepostos. A CI precisa ser reexecutada para homologação.
+
+**Estado atual:** CI pendente após correção do fixture.

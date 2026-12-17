@@ -1,4 +1,4 @@
-name: Verify Stage 583-CZ.3-AH.7.155 95-Set Obstruction
+name: Verify Stage 583-CZ.3-AH.7.155 95-Set Obstruction (verified)
 on:
   push:
     branches: [main]

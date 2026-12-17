@@ -8,12 +8,14 @@ from verify_tangle_connectivity import validate
 
 def fixture():
     darts = ["a", "b", "c", "d"]
-    ports = [{"id": f"P{i}", "orientation": "IN"} for i in range(4)]
+    dart_flows = {"a": "OUT", "b": "OUT", "c": "IN", "d": "IN"}
+    ports = [{"id": f"P{i}", "orientation": "IN" if dart_flows[dart] == "OUT" else "OUT"}
+             for i, dart in enumerate(darts)]
     arcs = [{
         "id": f"e{i}",
         "endpoints": [
-            {"kind": "crossing", "crossing_id": "X", "dart_id": dart, "flow": "OUT"},
-            {"kind": "boundary", "port_id": f"P{i}", "flow": "IN"},
+            {"kind": "crossing", "crossing_id": "X", "dart_id": dart, "flow": dart_flows[dart]},
+            {"kind": "boundary", "port_id": f"P{i}", "flow": "IN" if dart_flows[dart] == "OUT" else "OUT"},
         ],
     } for i, dart in enumerate(darts)]
     return {
@@ -60,6 +62,16 @@ class TangleConnectivityTests(unittest.TestCase):
         data = fixture()
         data["crossings"][0]["strands"] = [["a", "b"], ["b", "d"]]
         self.assertTrue(any("partition the four darts" in e for e in validate(data)))
+
+    def test_each_oriented_strand_has_one_in_and_one_out_dart(self):
+        data = fixture()
+        # Keep each arc and boundary port individually well-oriented, but make
+        # both darts of the first crossing strand point out of the crossing.
+        data["arcs"][2]["endpoints"][0]["flow"] = "OUT"
+        data["boundary_ports"][2]["orientation"] = "IN"
+        data["arcs"][2]["endpoints"][1]["flow"] = "IN"
+        self.assertTrue(any("strand pair 1 must have one IN dart and one OUT dart" in e
+                            for e in validate(data)))
 
     def test_boolean_sign_is_rejected(self):
         data = fixture()

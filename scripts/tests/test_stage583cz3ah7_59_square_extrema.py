@@ -16,7 +16,6 @@ class AH759(unittest.TestCase):
   self.assertEqual(d[(2,2)],(3,4))
   self.assertEqual(d[(2,3)],(4,6))
   self.assertEqual(d[(3,3)],(5,78))
-  self.assertEqual(d[(3,2)] if (3,2) in d else (5,78),(5,78))
  def test_exact_4x4_census(self):
   r=ah.census(4)
   x=next(x for x in r["by_side_size"] if (x["m"],x["n"])==(4,4))

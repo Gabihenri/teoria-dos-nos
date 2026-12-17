@@ -63,7 +63,7 @@ D_7-D_6=
 \binom m7-\binom m6-\binom m5
 -\binom m4-\binom m3-\binom m2.
 \]
-Essa diferença é não negativa para m≥18. Portanto, na classe sem geradores unitários:
+Essa diferença é não negativa para m≥18: dividindo por \(\binom m7\), basta observar que \(\sum_{k=2}^{6}\binom mk/\binom m7\) é decrescente em m, pois cada razão o é; em m=18 a soma vale \(47/48<1\). Portanto, na classe sem geradores unitários:
 \[
 \boxed{
 \mu(G)\le

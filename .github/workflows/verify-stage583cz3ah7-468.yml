@@ -45,4 +45,4 @@ jobs:
           path: result.json
           if-no-files-found: error
       - name: Run AH.468 unit tests
-        run: python -m unittest scripts/tests/test_stage583cz3ah7_468_basis_exchange_cut_sensitivity.py -v
+        run: python scripts/tests/test_stage583cz3ah7_468_basis_exchange_cut_sensitivity.py -v

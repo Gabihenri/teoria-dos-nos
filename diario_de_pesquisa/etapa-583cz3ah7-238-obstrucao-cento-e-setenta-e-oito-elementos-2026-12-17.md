@@ -52,3 +52,8 @@ Em \(m=531\), o limite calculado é
 ## Auditoria e limites
 
 Cinco testes cobrem identidades de fronteira, identidade da diferença, exaustão do intervalo anterior ao primeiro limiar, monotonicidade normalizada por aritmética inteira e limite condicional. A CI valida código e aritmética finita; não demonstra que os lemas estruturais se estendem a \(k=178\), nem prova atingibilidade, optimalidade ou novidade. A conclusão combinatória permanece condicional.
+
+
+## Homologação CI
+
+Execução: [49996103456](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49996103456) — **success**. Job audit-ah7-238 (ID 154111016246), cinco testes aprovados e certificado ah7238-178set-obstruction (artifact ID 17088749226; SHA-256 cfb1424fda38eb7eda68be325ca514ef771868e01d5d37ed26d68c5fe3a051fb). A CI confirma os testes e a geração do certificado; permanece a ressalva matemática sobre os lemas estruturais.

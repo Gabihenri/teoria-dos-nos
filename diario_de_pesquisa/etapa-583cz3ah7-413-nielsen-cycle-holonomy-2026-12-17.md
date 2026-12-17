@@ -35,3 +35,16 @@ Resultado e CI aguardando execução.
 A primeira execução do workflow `50068489273` falhou antes de alcançar o teste dos ciclos. O traceback apontou `KeyError: 'candidate_words'` dentro da AH.411: o verificador lia esse campo no registro AH.404, embora os candidatos sejam produzidos pela AH.406. A AH.411 foi corrigida para obter os registros candidatos da saída `AH406.verify()` e validar explicitamente a coincidência das tuplas-alvo canônicas. Também foi acrescentado teste para a exportação dos 18 mapas completos.
 
 A falha não constitui evidência de holonomia não trivial; o teste de ciclos não chegou a ser executado. **A AH.413 permanece não homologada até uma execução posterior completar o verificador e os testes.**
+
+## Resultado homologado
+
+Workflow consolidado `50068793624` concluído com sucesso. O verificador da AH.7.413 passou após a validação da AH.7.411:
+- Ciclos fundamentais examinados: **11/11**.
+- Composições que retornam exatamente à tupla inicial: **11/11**.
+- Total de movimentos Nielsen percorridos nos onze ciclos: **148**.
+- Maior comprimento de ciclo em movimentos Nielsen: **21**.
+- Testes automatizados conjuntos: **5 passed**.
+
+**Conclusão:** para a base de ciclos fundamentais calculada na AH.412, a composição dos mapas canônicos de aresta, usando sequências inversas exatas quando a aresta é percorrida ao contrário, atua trivialmente sobre a tupla canônica inicial em todos os onze ciclos. Trata-se de uma certificação explícita de relações de ciclo para este grafo finito e estas bases; não é uma apresentação do grupo completo de automorfismos nem um teorema geral de grupos de classes de mapeamento.
+
+A execução de CI `50069079814` foi iniciada posteriormente para revalidar a otimização dos testes com cache por módulo; seu resultado ainda deve ser consultado separadamente.

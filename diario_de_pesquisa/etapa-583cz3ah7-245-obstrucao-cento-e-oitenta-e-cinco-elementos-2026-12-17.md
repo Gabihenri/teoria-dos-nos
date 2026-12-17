@@ -1,7 +1,7 @@
 # Etapa 583-CZ.3-AH.7.245 — obstrução no nível dos conjuntos de 185 elementos
 
 **Data:** 17/12/2026  
-**Estado:** cálculo inteiro independente preparado; aguardando CI.
+**Estado:** homologada computacionalmente; conclusão matemática estrutural permanece condicional.
 
 ## Comparação dos déficits
 
@@ -38,3 +38,13 @@ Em \(m=552\), o limite calculado é
 ## Escopo
 
 Os testes e a CI validam a aritmética inteira implementada e o certificado finito. Não demonstram a extensão dos lemas estruturais a \(k=185\), nem atingibilidade, optimalidade ou novidade. A conclusão combinatória permanece condicional.
+
+## Homologação computacional
+
+- Workflow: [execução 49997041220](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49997041220).
+- Job `audit-ah7-245`: `154114070193`, concluído com sucesso.
+- Cinco testes passaram; geração e upload do certificado aprovados.
+- Artefato: `ah7245-185set-obstruction`, ID `17089059781`.
+- SHA-256: `84485ea8de6955105dca85220b479eb75b7a239134f1e5f1f3d599ef2b8e9086`.
+
+A homologação certifica a execução computacional descrita nesta etapa; não substitui a prova dos lemas estruturais.

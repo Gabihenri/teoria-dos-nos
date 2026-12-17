@@ -35,3 +35,9 @@ A versão corrigida inclui explicitamente, antes do certificado AH.410, o levant
 3. certificado AH.410 da candidata à tupla canônica da árvore-alvo.
 
 Somente esses mapas completos origem-canônica → alvo-canônico são então compostos ao longo do grafo. Essa distinção é essencial para que o teste de coerência tenha domínio e contradomínio compatíveis.
+
+## Situação de validação
+
+A execução inicial `50067495885` falhou corretamente ao detectar incompatibilidade entre a tupla candidata intermediária e a base canônica da árvore seguinte. A implementação foi então corrigida para incluir, em cada aresta, o levantamento Nielsen da fatoração matricial AH.406 antes do certificado AH.410. Também foram normalizadas as chaves das árvores e incluída uma verificação explícita da orientação acíclica dos índices.
+
+A versão corrigida está no branch `main`, mas **ainda não há execução de CI confirmada para esse código corrigido**. Portanto, nenhuma conclusão de coerência de caminhos é homologada nesta etapa. A primeira falha permanece registrada como evidência de que a composição ingênua não era válida.

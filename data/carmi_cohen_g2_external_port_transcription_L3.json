@@ -440,5 +440,43 @@
     "The source-machine code checks planarity and obtains PDs using Spherogram; this repository's existing bracket script independently recomputes state sums only for the supplied PDs.",
     "The horizontal closure is used as an unoriented relative-boundary obstruction: differing Jones polynomials rule out relative-boundary isotopy if the transcribed PDs are faithful.",
     "This audit concerns the claimed fixed-oriented cube identification in G2; it does not claim the drawn Reidemeister movie itself is impossible."
-  ]
+  ],
+  "spherogram_rotation_offsets": {
+    "omega1": {
+      "a": 1,
+      "d": 1
+    },
+    "omega5": {
+      "b": 1,
+      "c": 1,
+      "z0": 1
+    },
+    "claimed": {
+      "a": 1,
+      "d": 1,
+      "z0": 1
+    },
+    "swapped": {
+      "b": 1,
+      "c": 1
+    }
+  },
+  "orientation_reconstruction": {
+    "closure": "vertical",
+    "start_orientations": [
+      [
+        "a",
+        1
+      ],
+      [
+        "c",
+        1
+      ],
+      [
+        "a",
+        2
+      ]
+    ],
+    "note": "These are the explicit fixed-orientation inputs used by the imported source_machine.py; they are not inferred from the PD alone."
+  }
 }

@@ -1,0 +1,46 @@
+name: Verify Stage 583-CZ.3-AH.7.500 Eight Incidence Classes
+run-name: AH.7.500 structural classification of incidence classes
+on:
+  push:
+    branches: [main]
+    paths:
+      - "fundamentals/protocol-eight-incidence-classes.md"
+      - "scripts/verify_stage583cz3ah7_500_incidence_structure.py"
+      - "scripts/tests/test_stage583cz3ah7_500_incidence_structure.py"
+      - ".github/workflows/verify-stage583cz3ah7-500.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  incidence-structure:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify eight structural signatures and reversal
+        run: python scripts/verify_stage583cz3ah7_500_incidence_structure.py > result.json
+      - name: Publish result summary
+        run: |
+          python - <<'PY'
+          import json, os
+          d=json.load(open("result.json",encoding="utf-8"))
+          lines=["## AH.7.500 — eight incidence classes",
+                 f"- Directed exchanges: {d['valid_directed_exchanges']}",
+                 f"- Classes: {d['incidence_classes']}",
+                 f"- Theoretical patterns observed: {d['all_theoretical_patterns_observed']}",
+                 f"- Self-reverse classes: {d['self_reverse_classes']}",
+                 f"- Paired classes: {d['paired_classes']}",
+                 f"- Exact transpose checks: {d['class_reversal_transpose_checks']}"]
+          with open(os.environ["GITHUB_STEP_SUMMARY"],"a",encoding="utf-8") as f:
+              f.write("\n".join(lines)+"\n")
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ah500-eight-incidence-classes
+          path: result.json
+          if-no-files-found: error
+      - name: Run AH.500 unit tests
+        run: python scripts/tests/test_stage583cz3ah7_500_incidence_structure.py -v

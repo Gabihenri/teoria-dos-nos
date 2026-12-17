@@ -59,10 +59,30 @@ def _reduce_word(word):
     return reduced
 
 
-def cellular_fundamental_group(complex_data):
+def cellular_fundamental_group(complex_data, tree_edges=None):
     """Return a finite presentation of pi_1 and boundary-loop words."""
     audit = AH377.classify_surface(complex_data)
-    tree_edges, basepoint = _edge_word(complex_data, None)
+    canonical_tree, basepoint = _edge_word(complex_data, None)
+    if tree_edges is None:
+        tree_edges = canonical_tree
+    else:
+        tree_edges = set(tree_edges)
+        if len(tree_edges) != len(complex_data["vertices"]) - 1 or not tree_edges.issubset(complex_data["edges"]):
+            raise ValueError("tree_edges must contain V-1 valid edge identifiers")
+        parent = {vertex: vertex for vertex in complex_data["vertices"]}
+        def find(vertex):
+            while parent[vertex] != vertex:
+                parent[vertex] = parent[parent[vertex]]
+                vertex = parent[vertex]
+            return vertex
+        for edge in tree_edges:
+            u, v = complex_data["edges"][edge]
+            a, b = find(u), find(v)
+            if a == b:
+                raise ValueError("tree_edges contains a cycle")
+            parent[a] = b
+        if len({find(vertex) for vertex in complex_data["vertices"]}) != 1:
+            raise ValueError("tree_edges is not connected")
     generators = [edge for edge in complex_data["edges"] if edge not in tree_edges]
     generator_index = {edge: f"g{i+1}" for i, edge in enumerate(generators)}
 

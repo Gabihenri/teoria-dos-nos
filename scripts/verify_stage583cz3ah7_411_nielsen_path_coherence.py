@@ -61,8 +61,8 @@ def verify():
     edges = {}
     adjacency = defaultdict(list)
     for pair, transition in transitions.items():
-        source_tree = tuple(graph["maximal_trees"][pair[0]])
-        target_tree = tuple(graph["maximal_trees"][pair[1]])
+        source_tree = tuple(sorted(graph["maximal_trees"][pair[0]]))
+        target_tree = tuple(sorted(graph["maximal_trees"][pair[1]]))
         source_record, target_record = records[source_tree], records[target_tree]
         source_names = source_record["survivor_names"]
         target_names = target_record["survivor_names"]
@@ -101,6 +101,8 @@ def verify():
         adjacency[pair[0]].append(pair[1])
 
     vertices = sorted({v for pair in edges for v in pair})
+    if any(source >= target for source, target in edges):
+        raise AssertionError("expected the indexed AH.402 orientation to be acyclic");
     path_counts = defaultdict(int)
     endpoint_states = defaultdict(set)
     paths_examined = 0

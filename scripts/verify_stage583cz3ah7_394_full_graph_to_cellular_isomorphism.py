@@ -152,7 +152,7 @@ def _graph_presentation_map(surfaces, gluings, offsets, degrees, quotient,
         local_presentation = AH381.cellular_fundamental_group(surface)
         local_root = local_presentation["basepoint"]
         connector = _path_to_surface_vertex(
-            vertex_index, local_root, surfaces, gluings, offsets, degrees, routes
+            vertex_index, local_root, surfaces, gluings, offsets, degrees, routes, local_trees
         )
         local_tree, _ = AH381._edge_word(surface, None)
         for generator in local_presentation["generators"]:

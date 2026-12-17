@@ -1,3 +1,4 @@
+- AH.7.467 — lema demonstrado e auditoria computacional implementada para verificar que as inclinações ativas do envelope secundário são não crescentes; CI pendente.
 - AH.7.467 — lema matemático registrado: as inclinações ativas de um envelope inferior afim são não crescentes; aplicação computacional às 18 perturbações depende da auditoria AH.466.
 - AH.7.466 — **em verificação**: envelopes inferiores exatos do funcional secundário em cada lado das transições primárias; verificador e testes adicionados, CI `50107687109` aguardando execução após reprocessamento.
 - AH.7.465 — **homologada** na CI `50107242658`: teorema da transição única verificado em 18 arestas; valores críticos distintos \(-4,-2,-1,0,1,2\); família crítica máxima com 8 MSTs.

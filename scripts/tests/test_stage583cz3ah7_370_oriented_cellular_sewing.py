@@ -88,10 +88,17 @@ def test_nonselected_boundaries_survive():
     assert r["boundary_components"] == 1
     assert len(r["remaining_boundary_cycles"]) == 1
     assert (r["euler_characteristic"], r["genus"]) == (1, 0)
+def triangle(prefix):
+    vertices = [f"{prefix}v{i}" for i in range(3)]
+    edges = {f"{prefix}e{i}": (vertices[i], vertices[(i + 1) % 3]) for i in range(3)}
+    cycle = [(f"{prefix}e{i}", 1) for i in range(3)]
+    return {"vertices": vertices, "edges": edges, "faces": [cycle], "boundary_cycles": [cycle]}
+
+
 def test_unequal_boundary_lengths_rejected():
-    a, b = square("a"), square("b")
+    a, b = square("a"), triangle("b")
     with pytest.raises(ValueError, match="common subdivision"):
-        M.glue_cellulations(a, b, a["boundary_cycles"][0], b["boundary_cycles"][0][:-1])
+        M.glue_cellulations(a, b, a["boundary_cycles"][0], b["boundary_cycles"][0])
 
 
 def test_selected_cycle_must_be_declared():

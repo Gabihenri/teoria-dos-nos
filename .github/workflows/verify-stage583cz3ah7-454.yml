@@ -10,6 +10,9 @@ on:
       - "scripts/verify_stage583cz3ah7_429_interaction_residuals.py"
       - ".github/workflows/verify-stage583cz3ah7-454.yml"
   workflow_dispatch:
+concurrency:
+  group: ah454-exception-residual-decomposition
+  cancel-in-progress: true
 permissions:
   contents: read
 jobs:

@@ -79,6 +79,7 @@ def validate(data: object) -> list[str]:
         expected_endpoints.add(("boundary", port["id"], ""))
 
     seen: dict[tuple[str, str, str], int] = {}
+    crossing_dart_flows: dict[tuple[str, str, str], str] = {}
     arc_ids: set[str] = set()
     for arc in arcs:
         if not isinstance(arc, dict):
@@ -128,10 +129,32 @@ def validate(data: object) -> list[str]:
             if key not in expected_endpoints:
                 errors.append(f"{aid}: endpoint {key} is not declared")
             seen[key] = seen.get(key, 0) + 1
+            if kind == "crossing" and valid_flow:
+                crossing_dart_flows[key] = flow
         if len(normalized) == 2 and normalized[0] == normalized[1]:
             errors.append(f"{aid}: an arc cannot pair an endpoint with itself")
         if len(flows) == 2 and set(flows) != {"IN", "OUT"}:
             errors.append(f"{aid}: oriented arc must connect one OUT endpoint to one IN endpoint")
+
+    # At each crossing, the two darts belonging to one oriented strand must
+    # have opposite local flow: one enters the crossing and one leaves it.
+    # Arc-level OUT->IN checks alone do not enforce this vertex condition.
+    for crossing in crossings:
+        cid = crossing["id"]
+        strands = crossing.get("strands")
+        if not isinstance(strands, list) or len(strands) != 2:
+            continue
+        for index, pair in enumerate(strands):
+            if not isinstance(pair, list) or len(pair) != 2 or not all(
+                isinstance(dart, str) and dart.strip() for dart in pair
+            ):
+                continue
+            flows = [crossing_dart_flows.get(("crossing", cid, dart)) for dart in pair]
+            # Missing/invalid incidences are reported by the endpoint checks below.
+            if all(flow in ("IN", "OUT") for flow in flows) and set(flows) != {"IN", "OUT"}:
+                errors.append(
+                    f"{cid}: strand pair {index + 1} must have one IN dart and one OUT dart"
+                )
 
     for endpoint in expected_endpoints:
         count = seen.get(endpoint, 0)

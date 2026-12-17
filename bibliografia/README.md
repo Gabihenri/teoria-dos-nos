@@ -131,3 +131,11 @@ A leitura de Moser deve sempre ser feita respeitando a sua própria base perifé
 ## Família de pretzels com Alexander trivial e Jones não trivial
 
 - R. A. Landvoy, “The Jones polynomial of pretzel knots and links”, *Topology and its Applications* 83 (1998), 135–147, DOI [10.1016/S0166-8641(97)00100-4](https://doi.org/10.1016/S0166-8641(97)00100-4). Proposição 5.1, pp. 145–146: (P(c,-2c-1,-2c+1)) tem Jones não trivial para todo inteiro ímpar (c<-1), enquanto a família tem Alexander trivial; (P(-1,1,3)) é o unknot.
+
+
+## Conjectura de detecção do unknot pelo Jones — atualização 2026
+
+- A. Carmi, E. Cohen, “On trivial Jones--Vassiliev polynomials”, arXiv:2606.22410 (2026), https://arxiv.org/abs/2606.22410. **Preprint:** o resumo anuncia uma prova de que o Jones detecta o unknot; a demonstração integral ainda precisa de auditoria independente neste projeto.
+- D. Korzun, E. Lanina, A. Sleptsov, “Closed 4-braids and the Jones unknot conjecture”, *Ann. Inst. Henri Poincaré D* 13 (2026), 711–746, DOI 10.4171/AIHPD/213.
+- S. Bigelow, “Does the Jones Polynomial Detect the Unknot?”, *J. Knot Theory Ramifications* 11 (2002), 493–505, DOI 10.1142/S0218216502001779.
+- O. T. Dasbach, S. Hougardy, “Does the Jones Polynomial Detect Unknottedness?”, *Experimental Mathematics* 6 (1997), 51–56, DOI 10.1080/10586458.1997.10504350.

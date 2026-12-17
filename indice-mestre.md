@@ -1,4 +1,4 @@
-- AH.7.484 — reconstrução dos momentos pares (2, 4, 6, 8) a partir dos momentos mistos das fronteiras brutas X=|E(W,B)| e Y=|E(U,W)|, classe a classe; CI pendente.
+- AH.7.484 — **homologada** na CI `50118928876`: 828.696 trocas válidas, oito classes; expansão binomial dos momentos mistos das fronteiras brutas reproduz exatamente os momentos pares globais e por classe.
 - AH.7.483 — **homologada** na CI `50118572718`: decomposição exata dos momentos pares (2, 4, 6, 8) pelas oito classes; pares reversos têm contribuições iguais; participações racionais exatas.
 - AH.7.482 — **homologada** na CI `50118073575`: oito classes de incidência; quatro auto-reversas e dois pares reversos; reciprocidade e recomposição global exatas.
 - AH.7.481 — **homologada** na CI `50117556608`: função de Laurent recíproca `P(z)=P(z⁻¹)`, suporte [-8,8], `P(1)=828.696`; momentos pares até ordem 8 calculados exatamente.

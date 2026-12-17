@@ -57,14 +57,17 @@ class ResidualTwistDegreeTests(unittest.TestCase):
 
     def test_locked_operator_difference_is_exact(self):
         from scripts.verify_residual_twist_degree_obstruction import (
-            locked_state_difference, verify_locked_operator_difference,
+            locked_state_difference, locked_state_growth_parameter,
+            add_x, verify_locked_operator_difference,
         )
         for m in range(0, 10):
             with self.subTest(m=m):
                 self.assertTrue(verify_locked_operator_difference(m))
-                self.assertEqual(locked_state_difference(m),
-                                 __import__('scripts.verify_residual_twist_degree_obstruction',
-                                            fromlist=['locked_state_difference']).locked_state_difference(m))
+                self.assertEqual(
+                    add_x(locked_state_growth_parameter(m + 1),
+                          locked_state_growth_parameter(m), scale=-1),
+                    locked_state_difference(m),
+                )
     def test_initial_polynomial(self):
         self.assertEqual(
             residual_jones_polynomial(1),

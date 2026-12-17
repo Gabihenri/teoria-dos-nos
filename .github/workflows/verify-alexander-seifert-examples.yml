@@ -1,0 +1,28 @@
+name: Verify Alexander Seifert examples
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/verify_alexander_seifert_examples.py"
+      - "scripts/tests/test_alexander_seifert_examples.py"
+      - ".github/workflows/verify-alexander-seifert-examples.yml"
+  pull_request:
+    paths:
+      - "scripts/verify_alexander_seifert_examples.py"
+      - "scripts/tests/test_alexander_seifert_examples.py"
+      - ".github/workflows/verify-alexander-seifert-examples.yml"
+  workflow_dispatch:
+
+jobs:
+  exact-examples:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run exact determinant verifier
+        run: python scripts/verify_alexander_seifert_examples.py
+      - name: Run unit tests
+        run: python -m unittest scripts.tests.test_alexander_seifert_examples -v

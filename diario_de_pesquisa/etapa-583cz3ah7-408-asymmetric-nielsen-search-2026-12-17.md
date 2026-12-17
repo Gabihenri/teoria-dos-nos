@@ -24,3 +24,14 @@ Encontrar uma sequência fornece certificado explícito. Não encontrar caminho 
 - `.github/workflows/verify-stage583cz3ah7-408.yml`
 
 Resultado numérico e CI serão acrescentados após execução.
+
+## Resultado computacional e CI
+
+Workflow `50066823799` concluído com sucesso:
+- Verificador principal: sucesso.
+- Testes: **2 aprovados**.
+- As duas transições foram examinadas.
+- Nenhum caminho foi encontrado com profundidade 2 na origem e 3 no destino.
+- Para cada transição, a bola da origem contém 5.951 estados e a do destino 311.646 estados.
+
+Assim, a busca não encontrou certificado de comprimento até 5 dentro dessa distribuição assimétrica de profundidades. Isso não prova não-equivalência; apenas desloca a fronteira da busca limitada. A AH.408 está validada como experimento computacional reproduzível, não como resolução das duas transições.

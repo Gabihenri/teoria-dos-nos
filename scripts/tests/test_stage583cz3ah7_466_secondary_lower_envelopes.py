@@ -45,5 +45,8 @@ class TestSecondaryLowerEnvelopes(unittest.TestCase):
                 self.assertGreaterEqual(Fraction(cell["interval"]["lower"]), critical)
 
 
-    # Equality is allowed at an open interval boundary; the endpoint itself is excluded.\n# This test file is run directly by its workflow.\n\n\nif __name__ == "__main__":
+    # Equality is allowed at an open interval boundary; the endpoint itself is excluded.
+
+
+if __name__ == "__main__":
     unittest.main()

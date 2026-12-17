@@ -372,3 +372,17 @@ Na revisão adversarial seguinte, identifiquei uma exceção não controlada: o 
 A correção faz a verificação de unicidade somente depois de confirmar que todos os IDs são strings não vazias. Foram acrescentados dois testes para IDs de crossing e de porto não-hashable. Commits: `5c6003618b85b015efeffe7e83021b73e9b6628f` (correção) e `90d4dcdc05c48dbe1652ac1691ba49faa75062b6` (testes).
 
 A consulta de execuções associadas ao commit de teste ainda não retornou um workflow; por isso, os dois novos casos permanecem sem confirmação de CI. A mudança é uma proteção de robustez do validador e não altera o estado científico da reconstrução G2.
+
+
+## CI da auditoria de IDs malformados e regressão de conectividade
+
+A suíte do verificador foi executada com sucesso na CI dedicada:
+- commit de teste `90d4dcdc05c48dbe1652ac1691ba49faa75062b6`;
+- run `50162423711` (#7), job `connectivity-tests`;
+- 14 testes executados, incluindo IDs não-hashable de crossing e boundary port; todos passaram.
+
+Após remover uma linha duplicada inofensiva na coleta dos IDs, a execução do commit `151be32d5bd5ccd33028edc46b7a3bca8b95196a` também passou:
+- run `50163029596` (#8), job `connectivity-tests`;
+- etapa `Run tangle connectivity regression tests`: `success`.
+
+Essa homologação cobre a integridade estrutural dos dados de conectividade e a robustez contra entradas malformadas. Não certifica planarity, rotação cíclica, transcrição da prancha de G2 ou isotopia por movimentos de Reidemeister.

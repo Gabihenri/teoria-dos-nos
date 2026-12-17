@@ -94,30 +94,70 @@ def validate_bigon(cert: BigonCertificate) -> list[str]:
     # Verify that the supplied rotation system has a face of length two
     # whose boundary uses precisely the two connecting edges.
     sigma={}
-    for _,ds in cert.rotation:
-        if not ds: continue
-        for i,d in enumerate(ds): sigma[d]=ds[(i-1)%len(ds)]
+    vertex_by_dart={}
+    for vertex,ds in cert.rotation:
+        for i,d in enumerate(ds):
+            if d in vertex_by_dart:
+                errors.append(f"dart {d} occurs more than once in the rotation system")
+            vertex_by_dart[d]=vertex
+            sigma[d]=ds[(i-1)%len(ds)] if ds else d
     if set(sigma)!=darts:
         errors.append("rotation system does not cover every dart exactly once")
-    else:
-        phi={d:sigma[edge_map[d]] for d in darts}
-        faces=_cycles(phi)
-        vertex_by_dart={d:v for v,ds in cert.rotation for d in ds}
-        # A length-two face elsewhere in the map is irrelevant: its two
-        # boundary darts must be exactly the candidate A/B crossings, and
-        # each dart must run along one of the two A--B connecting edges.
-        bigon_faces=[
-            face for face in faces
-            if len(face)==2
-            and {vertex_by_dart.get(d) for d in face}=={a.vertex,b.vertex}
-            and all(
-                (vertex_by_dart.get(d)==a.vertex and edge_map[d] in b.cyclic_darts)
-                or (vertex_by_dart.get(d)==b.vertex and edge_map[d] in a.cyclic_darts)
-                for d in face
+    if errors:
+        return errors
+
+    phi={d:sigma[edge_map[d]] for d in darts}
+    faces=_cycles(phi)
+
+    # Check planarity component by component. A disconnected map can have
+    # total Euler characteristic 2 while one component is non-planar, so a
+    # single global V-E+F check would be insufficient.
+    adjacency={v:set() for v,_ in cert.rotation}
+    for d,mate in edge_map.items():
+        va,vb=vertex_by_dart[d],vertex_by_dart[mate]
+        adjacency[va].add(vb)
+        adjacency[vb].add(va)
+    component_of={}
+    components=[]
+    for vertex in adjacency:
+        if vertex in component_of:
+            continue
+        cid=len(components)
+        stack=[vertex]; members=set()
+        while stack:
+            current=stack.pop()
+            if current in members:
+                continue
+            members.add(current); component_of[current]=cid
+            stack.extend(adjacency[current]-members)
+        components.append(members)
+    for cid,members in enumerate(components):
+        vertex_count=len(members)
+        edge_count=sum(1 for d,mate in edge_map.items()
+                       if vertex_by_dart[d] in members and d < mate)
+        face_count=sum(1 for face in faces
+                       if face and vertex_by_dart[face[0]] in members)
+        if vertex_count-edge_count+face_count != 2:
+            errors.append(
+                f"rotation component {cid} is not a planar sphere embedding "
+                f"(V-E+F={vertex_count-edge_count+face_count}, expected 2)"
             )
-        ]
-        if not bigon_faces:
-            errors.append("rotation system contains no two-edge bigon face for the candidate crossings")
+
+    # A length-two face elsewhere in the map is irrelevant: its two
+    # boundary darts must be exactly the candidate A/B crossings, and
+    # each dart must run along one of the two A--B connecting edges.
+    bigon_faces=[
+        face for face in faces
+        if len(face)==2
+        and {vertex_by_dart.get(d) for d in face}=={a.vertex,b.vertex}
+        and all(
+            (vertex_by_dart.get(d)==a.vertex and edge_map[d] in b.cyclic_darts)
+            or (vertex_by_dart.get(d)==b.vertex and edge_map[d] in a.cyclic_darts)
+            for d in face
+        )
+    ]
+    if not bigon_faces:
+        errors.append("rotation system contains no two-edge bigon face for the candidate crossings")
     return errors
 
 def require_valid_bigon(cert: BigonCertificate) -> None:

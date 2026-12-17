@@ -130,3 +130,9 @@ Portanto, os quatro estados travados do cubo de clasp não são quatro estados s
 A redução geométrica direta (G1) aplica-se aos doze estados de (Y) em que pelo menos um dos dois clasps está em estado misto cancelável. O argumento global da máquina, porém, não termina aí: os quatro estados travados são tratados usando as hipóteses (C1)–(C3), os estados residuais extremos (alpha_Z,omega_Z) e a redução excepcional (G2). Assim, uma formalização completa da compressão (G_q(Q_{\mathcal M})) precisa combinar G1 com o escape algébrico e G2; não basta certificar três padrões RII/R1.
 
 A definição de (Q_Z) e a divisão entre seis estados escapáveis e dois excepcionais já estão agora explicitadas. Continua pendente a transcrição PD e a certificação geométrica dos discos de suporte dos movimentos, mas a quantificação sobre o bloco residual deixou de ser inteiramente opaca: sua estrutura combinatória é a de um twist anti-paralelo ímpar, com (L\ge3).
+
+## 12. Verificador combinatório da decomposição travada
+
+Foi acrescentado `scripts/verify_g1_locked_state_decomposition.py`. Ele enumera os 16 estados do bloco de clasps, verifica que 12 são diretamente redutíveis e 4 são travados; em seguida, combina os quatro travados com os extremos residuais pertinentes e confirma a divisão em seis pares algébrico-escapáveis e dois pares excepcionais G2. O script audita rótulos e cardinalidades, não diagramas, movimentos nem isotopia.
+
+Execução: `python scripts/verify_g1_locked_state_decomposition.py`.

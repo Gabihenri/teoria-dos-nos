@@ -13,9 +13,9 @@ WITNESS = (8, 36, 15, 32, 59, 1)
 Y = 45
 Z = 47
 LOWER_FIBRE = [35, 43]
-I = 41
+I = 43
 TOGGLE_INDEX = 3
-UNIQUE_EXTERNAL_SLICE = [8, 9, 40, 41]
+UNIQUE_EXTERNAL_SLICE = [4]
 INTERNAL_COVERS = [8, 9, 40, 41, 16, 17, 48, 49]  # replaced by exact assertion below
 ESSENTIAL = [8, 9, 40, 41]
 ESSENTIAL_EDGES = [(8, 9), (8, 40), (9, 41), (40, 41)]
@@ -91,7 +91,7 @@ def witness_certificate():
         k for k in range(1 << 6)
         if not (k & ~I) and union_of(WITNESS, k | slices[0]) == Z
     ]
-    assert covers == [8, 9, 40, 41, 16, 17, 48, 49] or covers == [8, 9, 40, 41, 16, 17, 48, 49]
+    assert covers == [2, 3, 8, 9, 10, 11, 34, 35, 40, 41, 42, 43]
     cover_set = set(covers)
     essential = [
         k for k in covers

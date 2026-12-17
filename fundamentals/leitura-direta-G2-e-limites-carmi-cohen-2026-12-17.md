@@ -94,3 +94,18 @@ O argumento não depende de Theorem 5.10 nem de sua hipótese posterior de vanis
 A objeção permanece **condicional à identificação geométrica** da família residual com o estado all-positive de (Q_ho). O cálculo algébrico da recorrência e a conversão para a base (1,x) foram reproduzidos no nosso verificador; a derivação da recorrência a partir do diagrama específico do trevo ainda precisa ser refeita diretamente por nós. A auditoria externa de Barnett fornece a recorrência, os valores iniciais e a identificação proposta, mas isso ainda é evidência externa, não derivação geométrica própria.
 
 A aritmética do limiar (22) está correta sob a definição do artigo. A correção anterior que reduzia (B_{host}) em dois foi incorreta.
+
+## 7. Evidência externa específica contra G2 — não confundir texto e figura
+
+A revisão externa de Barnett, feita sobre a versão v1 e as figuras-fonte, afirma que a sequência visual de L=3 termina com os quatro clasp crossings invertidos e a orientação do componente fechado revertida, embora o texto de G2 descreva a transformação como se os quatro clasp crossings permanecessem fixos. A revisão fornece três códigos PD (inicial, endpoint alegado com clasps fixos, endpoint efetivamente desenhado) e um certificado de bracket para o fechamento sem orientação:
+- inicial: span 20;
+- endpoint com clasps fixos: span 4;
+- endpoint da figura: span 20 e bracket igual a (A^6) vezes o inicial.
+
+Nosso script `verify_carmi_cohen_g2_bracket.py` reproduz exatamente os três resultados para os PDs fornecidos. Isso é uma verificação independente da soma de estados, mas **não** uma derivação independente dos PDs a partir das figuras. A revisão externa afirma que seu mapeamento de portos foi lido das imagens e passou checagem de planaridade; ainda não repetimos essa transcrição.
+
+A leitura textual de G2 e a leitura da figura devem permanecer separadas. O texto descreve uma sequência R3/R1/R2 que seria válida se o endpoint preservasse os quatro clasp signs e a orientação. A alegação externa é que a figura não representa esse endpoint: ela muda os quatro clasp signs e a orientação do componente fechado. A discrepância, se a transcrição externa estiver correta, invalida G2 como isotopia relativa à fronteira no cubo orientado especificado.
+
+**Status correto:** objeção específica e quantitativamente certificada para os PDs publicados pela auditoria externa; correspondência figura→PD ainda não revalidada por nós. G2 não deve ser declarado validado só porque a sequência textual parece plausível. Também não deve ser declarado refutado como fato estabelecido por nossa reconstrução até repetirmos a leitura dos portos.
+
+Fonte externa: Caleb Barnett, *Jones unknot detection: a concrete failure in the claimed proof* (31/10/2026), seção 1–2, https://raw.githubusercontent.com/barnettcaleb1/jones-unknot-research/main/archive/outputs/jones-preprint-local-move-audit.txt; revisão de dependências, https://raw.githubusercontent.com/barnettcaleb1/jones-unknot-research/main/archive/work/paper/carmi-cohen-obstruction/claim-review.md.

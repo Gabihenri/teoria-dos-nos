@@ -95,3 +95,9 @@ O teorema é geral para famílias finitas de conjuntos e prova a equivalência i
 - `.github/workflows/verify-stage583cz3ah7-338.yml`
 
 A CI verifica o teorema por enumeração exata nas duas testemunhas e nas 26 famílias da classe local. A homologação não é uma prova computacional da demonstração geral, que está escrita acima; os testes conferem as instâncias e a implementação.
+
+## 7. Auditoria da primeira execução CI
+
+A primeira execução `50037841126` falhou antes dos testes porque o verificador tratou o retorno-resumo de `enumerate_class()` da AH.337 como se fosse uma tupla de sobreviventes. A falha era de integração do verificador, não uma contradição do critério matemático. A interface foi corrigida: o script agora lê o resumo e reconstrói explicitamente as 26 famílias sobreviventes para testar a condição residual em cada uma. Também foi acrescentado um caso sintético em que há duas coberturas residuais, confirmando que o critério detecta a não unicidade.
+
+A etapa permanece **pendente de nova CI bem-sucedida** até a execução corrigida terminar.

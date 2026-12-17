@@ -25,7 +25,7 @@ class G2ResidualWordTests(unittest.TestCase):
 
     def test_mirror_operation_preserves_counts(self):
         plus = G2Collapse("+", ("+",) * 9).verify()
-        minus = G2Collapse("-", ("-",) *  nine).verify()
+        minus = G2Collapse("-", ("-",) *  9).verify()
         self.assertEqual(plus["final_length"], minus["final_length"])
         self.assertEqual(plus["residual_word"], "++++++++-")
         self.assertEqual(minus["residual_word"], "--------+")

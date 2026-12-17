@@ -1,5 +1,8 @@
 #!/usr/bin/env python3
-"""AH.7.319: deterministic search for comparable distinct residual labels in one component."""
+"""AH.7.319: deterministic search for comparable distinct residual labels in one component.
+
+The search is exploratory; only a returned full certificate establishes a witness.
+"""
 from collections import defaultdict, Counter
 from itertools import combinations
 import random

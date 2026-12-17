@@ -492,3 +492,28 @@ Foram preparados 11 testes: um caso positivo sintético e dez casos negativos (f
 ### Resultado da CI do verificador R1
 
 O workflow `Verify R1 peelability certificate consistency` executou com sucesso: run `50140936152`, job `154612874217`. O log confirma **11 testes executados, todos aprovados**. Isso homologa apenas o comportamento do verificador sobre certificados sintéticos; não valida a existência dos monogons no diagrama de Carmi–Cohen nem o Lema 6.6.
+
+
+## 19. Reinspeção visual independente das figuras G2 (17/12/2026)
+
+A cópia integral v1 do manuscrito foi aberta novamente em uma fonte pública alternativa (PDF de 62 páginas). A página impressa 45 foi inspecionada como imagem em alta resolução, não apenas por extração de texto. Ela mostra explicitamente:
+
+1. o estado excepcional com os quatro clasp coordinates iguais a \(s\) e o bloco residual \(Z=(s)^L\);
+2. dois crossings terminais distintos \(z_L,z_R\), destacados nas extremidades;
+3. no extremo esquerdo, um R3 que desliza \(z_L\) através do seed strand, seguido de R1 que o remove;
+4. a mesma sequência no extremo direito;
+5. inserção posterior de um par R2 com sinais \((s,-s)\), restaurando o comprimento \(L\) e deixando um crossing residual com sinal oposto.
+
+A página impressa 46 foi inspecionada como imagem para o exemplo \(L=3\). A sequência desenhada é compatível, em nível esquemático, com dois R3, dois R1 e um R2. As setas de orientação e os quatro ramos do seed são visíveis, mas a figura não fornece uma codificação combinatória explícita (ordem cíclica completa dos semiarcos, identificadores de todos os segmentos e correspondência inequívoca dos quatro portos antes/depois). Não é seguro converter o desenho em um certificado RII/R1 sem fixar convenções de leitura e transcrever cada arco.
+
+### Resultado da reinspeção
+
+- **Confirmado visualmente:** a sequência de tipos de movimento alegada no texto G2 está de fato representada no desenho; não há base para dizer que a figura omite os dois movimentos R3 ou os dois R1.
+- **Ainda não certificado:** equivalência de tangles relativa aos quatro portos, preservação da orientação em cada porto, e a alegação de que o estado final pertence ao mesmo cubo de clasp coordinates fixos. O desenho esquemático não substitui uma transcrição planar completa.
+- **Sem novo cálculo de bracket:** nenhum PD foi inferido nesta etapa; os códigos PD externos permanecem fora da evidência independente.
+
+### Consequência para o estado lógico
+
+G2 continua **plausível e não refutado**, com a sequência local de movimentos confirmada visualmente em nível de figura. A questão que resta não é a mera presença dos movimentos, mas a equivalência relativa à fronteira e a identificação dos sinais/portos. O verificador RII/R1 continua sendo apenas um validador de certificados fornecidos; não pode preencher essas lacunas a partir da imagem.
+
+Fonte primária consultada: Carmi–Cohen, arXiv:2606.22410v1, p. 45–46 (PDF público de 62 páginas). A cópia consultada mantém a identificação v1 e a data de submissão de 21/06/2026.

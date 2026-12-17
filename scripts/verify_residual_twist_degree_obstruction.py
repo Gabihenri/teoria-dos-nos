@@ -62,6 +62,40 @@ def anchored_growth_defect_factorization() -> PolyX:
     """Expand (x^2-1)(1-x^6), the exact factorization of D."""
     return multiply_x({2: 1, 0: -1}, {0: 1, 6: -1})
 
+def geometric_sum_x4(m: int) -> PolyX:
+    """Return 1+x^4+...+x^(4(m-1)); the empty sum is zero."""
+    if m < 0:
+        raise ValueError('m must be nonnegative')
+    return {4 * j: 1 for j in range(m)}
+
+def anchored_residual_closed_form(m: int) -> PolyX:
+    """Exact polynomial form R_m=1+D*(1+x^4+...+x^(4(m-1)))."""
+    return add_x({0: 1}, multiply_x(anchored_growth_defect(), geometric_sum_x4(m)))
+
+def anchored_residual_difference(m: int) -> PolyX:
+    """Return R_(m+1)-R_m = D*x^(4m)."""
+    if m < 0:
+        raise ValueError('m must be nonnegative')
+    return shift_x(anchored_growth_defect(), 4 * m)
+
+def locked_state_difference(m: int) -> PolyX:
+    """Return T_(m+1)-T_m=-p^2*D*x^(4m) for T_m=C-p^2 R_m."""
+    return shift_x(p_squared_times(anchored_growth_defect()), 4 * m, scale=-1)
+
+def verify_anchored_operator_difference(m: int) -> bool:
+    if m < 0:
+        raise ValueError('m must be nonnegative')
+    r_m = anchored_residual_closed_form(m)
+    r_next = anchored_residual_closed_form(m + 1)
+    observed = add_x(r_next, r_m, scale=-1)
+    return observed == anchored_residual_difference(m)
+
+def verify_locked_operator_difference(m: int) -> bool:
+    if m < 0:
+        raise ValueError('m must be nonnegative')
+    observed = add_x(locked_state_growth_term(2 * m + 1),
+                     locked_state_growth_term(2 * m - 1), scale=-1) if m >= 1 else locked_state_difference(m)
+    return observed == locked_state_difference(m)
 def anchored_residual_polynomial(m: int) -> PolyX:
     """R_m for m>=0, with R_0=1 and R_(m+1)=x^4 R_m+p*x^2*H."""
     if m < 0:

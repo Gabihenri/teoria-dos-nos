@@ -1,3 +1,4 @@
+- AH.7.466 — **em verificação**: envelopes inferiores exatos do funcional secundário em cada lado das transições primárias; verificador e testes adicionados, CI `50107687109` aguardando execução após reprocessamento.
 - AH.7.465 — **homologada** na CI `50107242658`: teorema da transição única verificado em 18 arestas; valores críticos distintos \(-4,-2,-1,0,1,2\); família crítica máxima com 8 MSTs.
 - AH.7.464 — **homologada** na CI `50106886483`: 18 eventos críticos exatos, um por aresta; no ponto crítico, a família completa de MSTs é a união das famílias minimizantes dos dois lados. Nenhum evento coincide com peso perturbado não positivo.
 - [Etapa 583-CZ.3-AH.7.465 — estrutura de transição de uma única mudança](diario_de_pesquisa/etapa-583cz3ah7-465-estrutura-transicao-uma-unica-mudanca-2026-12-17.md) — prova que, sob perturbação isolada de uma aresta, o custo mínimo é o mínimo de duas funções afins e a família de MSTs pode mudar no máximo uma vez; CI pendente.

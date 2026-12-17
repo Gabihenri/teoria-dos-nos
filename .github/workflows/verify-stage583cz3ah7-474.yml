@@ -1,0 +1,50 @@
+name: Verify Stage 583-CZ.3-AH.7.474 Endpoint Incidence Patterns
+run-name: AH.7.474 endpoint-incidence classification
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/verify_stage583cz3ah7_474_endpoint_incidence_patterns.py"
+      - "scripts/tests/test_stage583cz3ah7_474_endpoint_incidence_patterns.py"
+      - "scripts/verify_stage583cz3ah7_473_stratified_exchange_sensitivity.py"
+      - "scripts/verify_stage583cz3ah7_472_all_exchange_cut_updates.py"
+      - "scripts/verify_stage583cz3ah7_466_secondary_lower_envelopes.py"
+      - "scripts/verify_stage583cz3ah7_456_all_edge_response_classes.py"
+      - ".github/workflows/verify-stage583cz3ah7-474.yml"
+  workflow_dispatch:
+concurrency:
+  group: ah474-endpoint-incidence-patterns
+  cancel-in-progress: true
+permissions:
+  contents: read
+jobs:
+  incidence-classification:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Classify all exact exchange witnesses
+        run: python scripts/verify_stage583cz3ah7_474_endpoint_incidence_patterns.py > result.json
+      - name: Publish result summary
+        run: |
+          python - <<'PY'
+          import json, os
+          d=json.load(open("result.json",encoding="utf-8"))
+          lines=["## AH.7.474 — endpoint-incidence patterns",
+                 f"- Valid exchange witnesses: {d['witnesses']}",
+                 f"- Distinct endpoint-incidence patterns: {d['incidence_pattern_count']}",
+                 f"- Every pattern has negative, zero and positive changes: {d['all_classes_mixed_sign_or_zero']}",
+                 f"- Triangle-pattern histogram symmetric: {d['triangle_pattern_symmetric_histogram']}"]
+          with open(os.environ["GITHUB_STEP_SUMMARY"],"a",encoding="utf-8") as f:
+              f.write("\\n".join(lines)+"\\n")
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ah474-endpoint-incidence-patterns
+          path: result.json
+          if-no-files-found: error
+      - name: Run AH.474 unit tests
+        run: python scripts/tests/test_stage583cz3ah7_474_endpoint_incidence_patterns.py -v

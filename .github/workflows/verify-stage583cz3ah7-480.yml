@@ -1,0 +1,51 @@
+name: Verify Stage 583-CZ.3-AH.7.480 Odd Observable Cancellation
+run-name: AH.7.480 odd moment cancellation audit
+on:
+  push:
+    branches: [main]
+    paths:
+      - "fundamentals/corolario-cancelamento-observaveis-impares-reversao.md"
+      - "scripts/verify_stage583cz3ah7_480_odd_moment_cancellation.py"
+      - "scripts/tests/test_stage583cz3ah7_480_odd_moment_cancellation.py"
+      - "scripts/verify_stage583cz3ah7_478_valid_exchange_stratification.py"
+      - "scripts/verify_stage583cz3ah7_472_all_exchange_cut_updates.py"
+      - "scripts/verify_stage583cz3ah7_466_secondary_lower_envelopes.py"
+      - "scripts/verify_stage583cz3ah7_456_all_edge_response_classes.py"
+      - ".github/workflows/verify-stage583cz3ah7-480.yml"
+  workflow_dispatch:
+concurrency:
+  group: ah480-odd-observable-cancellation
+  cancel-in-progress: true
+permissions:
+  contents: read
+jobs:
+  odd-cancellation:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Audit odd observable cancellation
+        run: python scripts/verify_stage583cz3ah7_480_odd_moment_cancellation.py > result.json
+      - name: Publish result summary
+        run: |
+          python - <<'PY'
+          import json, os
+          d=json.load(open("result.json",encoding="utf-8"))
+          lines=["## AH.7.480 — odd observable cancellation",
+                 f"- Directed exchanges: {d['valid_directed_exchanges']}",
+                 f"- Reverse pairs: {d['reverse_pairs']}",
+                 f"- Incidence classes: {d['incidence_class_count']}",
+                 f"- Odd moments 1, 3, 5, 7 vanish: {d['all_odd_global_moments_through_order_7_vanish']}"]
+          with open(os.environ["GITHUB_STEP_SUMMARY"],"a",encoding="utf-8") as f:
+              f.write("\n".join(lines)+"\n")
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ah480-odd-observable-cancellation
+          path: result.json
+          if-no-files-found: error
+      - name: Run AH.480 unit tests
+        run: python scripts/tests/test_stage583cz3ah7_480_odd_moment_cancellation.py -v

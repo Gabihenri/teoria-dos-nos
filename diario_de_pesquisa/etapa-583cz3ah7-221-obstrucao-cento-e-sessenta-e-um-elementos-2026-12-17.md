@@ -38,3 +38,15 @@ Em \(m=480\), o limite calculado é
 ## Auditoria e limites
 
 Cinco testes verificam as identidades de fronteira, a identidade da diferença, os sinais, o primeiro limiar, a monotonicidade e o limite condicional. A CI valida implementação e aritmética, não prova a extensão dos lemas estruturais a \(k=161\), atingibilidade, optimalidade ou novidade. A conclusão combinatória permanece condicional.
+
+
+## Registro de CI
+
+- Run: \`49992762920\`
+- Job: \`154100125879\`
+- Resultado: \`completed / success\`
+- Cinco testes aprovados; certificado JSON gerado e enviado.
+- Artefato: \`ah7221-161set-obstruction\` (ID \`17087992326\`)
+- SHA-256: \`d216469f25f66ada38e05887583ca8d1c7f5ca326558314c5b2967c26b7baca8\`
+
+A homologação é computacional: não prova a extensão dos lemas estruturais, atingibilidade, optimalidade ou novidade matemática.

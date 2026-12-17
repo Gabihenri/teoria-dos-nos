@@ -1,7 +1,7 @@
 # Etapa 583-CZ.3-AH.7.77 — obstrução no nível dos conjuntos de dezessete elementos
 
 **Data:** 17/12/2026  
-**Estado:** LIMITE ESTRUTURAL DEMONSTRADO; TESTES IMPLEMENTADOS; AUDITORIA PARAMÉTRICA E CI PENDENTES.
+**Estado:** HOMOLOGADA — CI concluída com sucesso.
 
 ## 1. Configuração
 
@@ -63,8 +63,8 @@ Com geradores unitários, permanece \(\mu\le3\cdot2^{m-2}\). Logo:
 | 48 | 1.161.275.649.568 | 280.313.701.061.088 | 211.106.232.532.992 | 280.313.701.061.088 |
 | 49 | 2.202.434.411.737 | 560.747.519.009.575 | 422.212.465.065.984 | 560.747.519.009.575 |
 | 50 | 3.899.358.706.600 | 1.122.000.548.136.024 | 844.424.930.131.968 | 1.122.000.548.136.024 |
-| 51 | 6.502.881.272.768 | 2.244.479.997.644.288 | 1.688.849.860.263.936 | 2.244.479.997.644.288 |
-| 52 | 10.414.842.584.184 | 4.488.816.461.074.808 | 3.377.699.720.527.872 | 4.488.816.461.074.808 |
+| 51 | 6.590.749.592.350 | 2.245.209.064.092.898 | 1.688.849.860.263.936 | 2.245.209.064.092.898 |
+| 52 | 10.765.563.543.736 | 4.492.834.063.826.760 | 3.377.699.720.527.872 | 4.492.834.063.826.760 |
 
 São limites superiores, não máximos atingidos.
 
@@ -77,7 +77,7 @@ O script enumera vetores inteiros não negativos (g2,...,g17) com soma ≤m e ve
 \]
 vetores.
 
-A auditoria finita não substitui o argumento estrutural geral; ela confere a implementação da contagem nos parâmetros examinados. Não há alegação de sharpness nem classificação de extremizadores.
+A auditoria finita não substitui o argumento estrutural geral; ela confere a implementação da contagem nos parâmetros examinados. Não há alegação de sharpness nem classificação de extremizadores.\n\n**Homologação CI:** workflow run `49945587480`, conclusão `success`; testes, auditoria e upload aprovados. Foram auditados 7.354.710 vetores. Artefato `17066887472`, SHA-256 `7fd48497a10cbb15e880bd9cd615ed17258112e0c6b07fba2b17f1a0ae2665a5`.
 
 ## 7. Arquivos
 
@@ -86,4 +86,4 @@ A auditoria finita não substitui o argumento estrutural geral; ela confere a im
 - `.github/workflows/verify-stage583cz3ah7-77.yml`
 - certificado: `artifacts/ah777-septendecuple-obstruction.json`
 
-**Conclusão:** o caso excepcional de dezesseis geradores é uma estrela de dezesseis pares; a obstrução do nível 17 melhora AH.7.76 a partir de m=48. A homologação aguarda a CI.
+**Conclusão:** o caso excepcional de dezesseis geradores é uma estrela de dezesseis pares; a obstrução do nível 17 melhora AH.7.76 a partir de m=48. Etapa homologada.

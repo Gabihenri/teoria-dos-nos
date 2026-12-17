@@ -105,3 +105,11 @@ O script enumera multiconjuntos sem ordená-los artificialmente, constrói as fi
 ## 8. CI e homologação
 
 A execução [\`50016205633\`](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50016205633) terminou com sucesso. O censo exato, a desigualdade observada, os 20 casos de igualdade e os testes unitários foram aprovados. A CI certifica a reprodutibilidade em 5×5, não a conjectura auxiliar para dimensões arbitrárias.
+
+## 9. Correção posterior — AH.7.298
+
+A desigualdade \(2E\geq3\Delta\), inicialmente tratada aqui como conjectura auxiliar, foi provada em geral na AH.7.298. O argumento vale para qualquer aplicação de união: se duas subfamílias distintas \(S,T\) têm a mesma união, então \(S\cup T\) é uma terceira subfamília distinta na mesma fibra. Logo toda fibra tem tamanho 1 ou pelo menos 3, e
+\[
+2E-3\Delta=\sum_Y(n_Y-1)(n_Y-3)\geq0.
+\]
+Portanto, os dados 5×5 deste diário permanecem como censo exato, mas não são necessários para provar a desigualdade. A conjectura principal sobre \(\mu\leq2^{m-1}\) permanece aberta.

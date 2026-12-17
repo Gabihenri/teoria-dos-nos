@@ -38,3 +38,10 @@ As contribuições de todas as classes devem somar os valores globais (M_2=6.371
 ## Estado
 
 Pendente de execução integral, artefato e CI verde. As identidades de reversão são consequências de AH.479; os valores e a decomposição exata serão auditados computacionalmente.
+
+
+## Resultado computacional preliminar
+
+O cálculo integral da CI `50118572718` terminou com sucesso e o artefato `ah483-even-moment-decomposition` foi baixado e inspecionado. Os dados confirmam oito classes e 828.696 trocas direcionadas. As contribuições por classe somam exatamente os momentos globais de ordens 2, 4, 6 e 8: 6.371.488; 112.033.888; 2.855.399.008; 92.571.596.128. Os dois pares reversos têm contribuições pares idênticas em cada ordem. As participações foram expressas como frações racionais exatas.
+
+**Situação:** cálculo e artefato validados; etapa de testes unitários ainda em execução. Não homologar até conclusão verde da execução completa.

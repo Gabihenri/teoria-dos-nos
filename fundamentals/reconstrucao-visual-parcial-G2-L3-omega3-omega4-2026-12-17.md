@@ -100,3 +100,22 @@ A referência visual primária agora é a prancha completa do PDF, página impre
 Criado `data/g2_L3_tangle_transcription.template.json`. O arquivo fixa quatro estágios abstratos e três blocos de movimentos conforme a prancha, mas deixa vazios os crossings, semiarcos, incidências e discos de suporte. Campos não determinados pela imagem permanecem explicitamente como `UNASSIGNED`/listas vazias. Os campos `verified` permanecem falsos.
 
 O template impede que a sequência textual da fonte seja confundida com um certificado computacional. Para promovê-lo, será necessário transcrever a imersão planar e provar que cada suporte local contém exatamente o padrão de R3, R1 ou R2 correspondente, mantendo a fronteira fixa.
+
+
+## Validador de consistência e prontidão da transcrição
+
+Foi criado `scripts/verify_g2_L3_transcription_readiness.py`.
+
+Modo padrão:
+```bash
+python scripts/verify_g2_L3_transcription_readiness.py
+```
+Confere a sequência de quatro estágios e o livro-caixa (2R3\to2R1\to R2), incluindo comprimentos (3\to3\to1\to3) e a palavra final com exatamente um sinal oposto.
+
+Modo de prontidão geométrica:
+```bash
+python scripts/verify_g2_L3_transcription_readiness.py --require-complete
+```
+Deve falhar enquanto os crossing IDs, quatro semiarcos, relações over/under, orientações e discos locais permanecerem sem transcrição. Esse modo evita que o template vazio seja confundido com certificado.
+
+**Limite:** mesmo quando os campos estiverem preenchidos, o programa verifica completude estrutural dos dados, não a validade topológica dos movimentos. Uma revisão matemática independente continua necessária.

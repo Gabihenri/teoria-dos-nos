@@ -20,3 +20,19 @@ Somente declarar economia se o número de bytes medidos for menor. Se o custo do
 
 ## Limites
 Codificação lossless do censo finito AH.494, condicionada à simetria AH.500. Não é invariante topológico nem alegação de compressão universal.
+
+
+## Resultado experimental obtido
+
+A CI `50127268067` concluiu o verificador principal e publicou o artefato `ah501-reversal-orbit-compression` (ID `17151210766`, SHA-256 `f7dd84c23b9e381604e5424b90c35b156b2269e29ddcc28320ce485dd122bf6d`). O arquivo `result.json` foi inspecionado.
+
+- Reconstrução exata: **sim**, os oito histogramas originais foram recuperados.
+- Classes armazenadas: 6 de 8.
+- Termos de suporte armazenados: 183 de 348 (redução de 165 termos, 47,4%).
+- JSON compacto: 3.781 → 2.474 bytes (economia de 1.307 bytes; 34,6%).
+- gzip determinístico: 1.266 → 915 bytes (economia de 351 bytes; 27,7%).
+- Total do censo: 828.696 trocas dirigidas.
+
+A redução é real para os esquemas e o censo testados, inclusive após incluir metadados. Não é uma afirmação universal de compressão.
+
+**Estado:** o verificador, resumo e upload do artefato terminaram com sucesso; o passo de testes unitários ainda estava em execução na última consulta. Homologação final aguarda o encerramento desse passo.

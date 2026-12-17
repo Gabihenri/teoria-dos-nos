@@ -1,3 +1,4 @@
+- AH.7.469 — lema demonstrado para o coeficiente de sensibilidade por corte fundamental; auditoria exaustiva implementada para todos os pares (árvore geradora, aresta), CI pendente.
 - AH.7.468 — **em verificação**: audita se as duas transições secundárias são trocas de base por uma aresta e verifica o coeficiente de sensibilidade pela cardinalidade do corte fundamental.
 - AH.7.467 — **homologada** na CI `50108313909`: 18 arestas auditadas, dois eventos secundários e zero violações da monotonicidade das inclinações ativas.
 - AH.7.466 — cálculo exato encontrou duas transições secundárias (arestas (1,5) em δ=-6 e (4,6) em δ=-17/3); primeira CI falhou por asserção estrita incorreta na fronteira aberta; teste corrigido, aguardando nova CI.

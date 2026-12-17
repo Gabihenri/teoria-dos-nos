@@ -28,6 +28,7 @@ class TestLeaveOnePairOutStability(unittest.TestCase):
         self.assertEqual(tree["pair_count"], 2)
         self.assertEqual(tree["valid_scenarios"], 3)
         self.assertEqual(tree["nonzero_scenarios"], 2)
+        # Omitting the one-scenario residual pair leaves 1 residual in 2 scenarios.
         self.assertAlmostEqual(tree["leave_one_pair_out_min"], 0.5)
         self.assertAlmostEqual(tree["leave_one_pair_out_max"], 1)
 

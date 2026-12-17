@@ -17,16 +17,10 @@ AH379, AH377 = AH385.AH379, AH385.AH377
 
 
 def _pair_of_pants(prefix):
-    """Triangulated tetrahedral sphere with three disjoint triangular vertex caps removed.
-
-    A barycentric subdivision of each tetrahedron face uses edge-compatible
-    global vertex labels. Removing the three small corner triangles around
-    tetrahedron vertices 0, 1 and 2 creates three hexagonal boundary circles.
-    """
+    """Tetrahedral sphere triangulation with three disjoint corner caps removed."""
     n = 3
     oriented_faces = [(0,2,1), (0,1,3), (0,3,2), (1,2,3)]
-    vertices, edges, faces = set(), {}, []
-    edge_lookup = {}
+    vertices, triangles = set(), []
 
     def point(a, b, c, i, j):
         counts = [0, 0, 0, 0]
@@ -35,6 +29,37 @@ def _pair_of_pants(prefix):
         counts[c] = j
         return tuple(counts)
 
+    for a, b, c in oriented_faces:
+        for i in range(n+1):
+            for j in range(n+1-i):
+                vertices.add(point(a,b,c,i,j))
+        for i in range(n):
+            for j in range(n-i):
+                triangles.append((
+                    point(a,b,c,i,j),
+                    point(a,b,c,i+1,j),
+                    point(a,b,c,i,j+1),
+                ))
+                if i+j <= n-2:
+                    triangles.append((
+                        point(a,b,c,i+1,j),
+                        point(a,b,c,i+1,j+1),
+                        point(a,b,c,i,j+1),
+                    ))
+
+    kept = []
+    for triangle in triangles:
+        is_removed_cap = False
+        for q in (0, 1, 2):
+            tip = any(p[q] == n for p in triangle)
+            near = sum(p[q] == n-1 for p in triangle)
+            if tip and near == 2:
+                is_removed_cap = True
+                break
+        if not is_removed_cap:
+            kept.append(triangle)
+
+    edges, edge_lookup, faces = {}, {}, []
     def directed_edge(u, v):
         key = tuple(sorted((u, v)))
         if key not in edge_lookup:
@@ -44,34 +69,9 @@ def _pair_of_pants(prefix):
         eid = edge_lookup[key]
         return eid, 1 if edges[eid] == (u, v) else -1
 
-    for a, b, c in oriented_faces:
-        for i in range(n+1):
-            for j in range(n+1-i):
-                vertices.add(point(a,b,c,i,j))
-        for i in range(n):
-            for j in range(n-i):
-                lower = [
-                    point(a,b,c,i,j),
-                    point(a,b,c,i+1,j),
-                    point(a,b,c,i,j+1),
-                ]
-                # Delete the corner triangle at a selected tetrahedron vertex.
-                if not (lower[0] == point(a,b,c,n,0) and a in (0,1,2)):
-                    faces.append([directed_edge(lower[k], lower[(k+1)%3]) for k in range(3)])
-                if i+j <= n-2:
-                    upper = [
-                        point(a,b,c,i+1,j),
-                        point(a,b,c,i+1,j+1),
-                        point(a,b,c,i,j+1),
-                    ]
-                    # Corner caps at b or c are represented by the neighboring
-                    # lower triangles in the same face; remove those too.
-                    remove_upper = (
-                        (upper[0] == point(a,b,c,0,n) and b in (0,1,2))
-                        or (upper[2] == point(a,b,c,0,n) and c in (0,1,2))
-                    )
-                    if not remove_upper:
-                        faces.append([directed_edge(upper[k], upper[(k+1)%3]) for k in range(3)])
+    for triangle in kept:
+        faces.append([directed_edge(triangle[k], triangle[(k+1)%3])
+                      for k in range(3)])
 
     complex_data = {"vertices": sorted(vertices, key=repr), "edges": edges, "faces": faces}
     complex_data["boundary_components"] = AH379.derive_boundary_components(complex_data)

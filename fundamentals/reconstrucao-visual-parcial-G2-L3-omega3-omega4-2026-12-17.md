@@ -407,3 +407,14 @@ Commits: `634c05c6b0f335dd719bcaf55d2b8c67e5ee6ed5` (correção) e `f695ee13a9d8
 
 
 **Resultado posterior da CI:** o teste adversarial de crossing ID não-hashable foi aprovado no run `50163918799`, job `unit-tests`. Os passos `Run G2 L3 readiness regression tests`, `Check template bookkeeping` e `Confirm incomplete template is not certified` concluíram com sucesso. A aprovação cobre o validador de prontidão e o bookkeeping; não certifica movimentos geométricos.
+
+
+## Auditoria do livro-caixa de movimentos — booleanos aceitos como multiplicidade
+
+A comparação direta do livro-caixa com a sequência esperada usava igualdade Python, na qual `True == 1`. Como a multiplicidade de R2 é 1, um certificado malformado poderia fornecer `multiplicity: true` e passar pela comparação de sequência, apesar de o campo não ser um inteiro JSON semanticamente válido para a contagem.
+
+O validador agora exige `type(multiplicity) is int` para cada movimento e exige que `id`, `type`, `from` e `to` sejam strings não vazias. Foram adicionados testes para a multiplicidade booleana e para ID de movimento não-string.
+
+Commits: `86b8b7a27981868eb5a1c1839bcf57819011d0ae` (correção) e `31065df0dfccdced3ed3e26902b9696ae9ca2274` (testes). CI: run `50164223019` estava em execução na última consulta; não registrar como aprovada até confirmação dos steps.
+
+Esta é uma verificação de tipagem e integridade do livro-caixa. Não valida a geometria dos discos de suporte nem a isotopia dos movimentos.

@@ -136,8 +136,11 @@ def _word_of_tagged_walk(walk, provenance, edge_images):
 
 
 def _graph_presentation_map(surfaces, gluings, offsets, degrees, quotient,
-                            provenance, vertex_provenance, edge_images):
-    graph_tree, parent, parent_edge = _graph_tree_and_routes(len(surfaces), gluings)
+                            provenance, vertex_provenance, edge_images,
+                            graph_tree_override=None, local_trees=None):
+    graph_tree, parent, parent_edge = _graph_tree_and_routes(
+        len(surfaces), gluings, graph_tree_override
+    )
     routes = (parent, parent_edge)
     basepoint = min(surfaces[0]["vertices"], key=repr)
     presentation = AH385.graph_of_surfaces_presentation(

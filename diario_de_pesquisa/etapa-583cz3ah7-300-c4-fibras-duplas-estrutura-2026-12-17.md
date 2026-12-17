@@ -91,7 +91,7 @@ representa:
 \[
 \begin{aligned}
 B_1&=\{1,2,3\},&B_2&=\{1,2,4\},&B_3&=\{5\},\\
-B_4&=\{1\},&B_5&=\{5,6\},&B_6&=\{5,6\}.
+B_4&=\{1\},&B_5&=\{1,5,6\},&B_6&=\{1,5,6\}.
 \end{aligned}
 \]
 
@@ -107,7 +107,7 @@ O cover mínimo \(S=\{1,2,3\}\) contém o par \(C_4\), e \(B_4\subseteq Y\) é o
 
 A fibra da união total \(U=\{1,\ldots,6\}\) tem 12 representantes, confirmando a proposição com margem. Nesta família:
 \[
-\mu=15,\quad D=6,\quad P=327,\quad P-D=321.
+\mu=15,\quad D=6,\quad P=396,\quad P-D=390.
 \]
 A família é uma testemunha estrutural, não um caso extremal.
 

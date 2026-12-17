@@ -102,10 +102,12 @@ def _validate_and_build(complex_data):
             if incoming_head != vertex:
                 raise AssertionError("face walk continuity lost")
             # Endpoint index 0 is the stored tail, 1 is stored head.
-            in_endpoints = edges[incoming_eid]
-            out_endpoints = edges[outgoing_eid]
-            in_index = 0 if in_endpoints[0] == vertex else 1
-            out_index = 0 if out_endpoints[0] == vertex else 1
+            incoming_sign = previous[1]
+            outgoing_sign = current[1]
+            # Incoming traversal ends at stored head for +1, stored tail for -1.
+            # Outgoing traversal starts at stored tail for +1, stored head for -1.
+            in_index = 1 if incoming_sign == 1 else 0
+            out_index = 0 if outgoing_sign == 1 else 1
             gin, gout = (incoming_eid, in_index), (outgoing_eid, out_index)
             link_adj[gin].append(gout)
             link_adj[gout].append(gin)

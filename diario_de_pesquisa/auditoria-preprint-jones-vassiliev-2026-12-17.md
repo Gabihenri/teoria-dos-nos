@@ -93,3 +93,8 @@ Foi explicitado o passo local da recorrência fornecido pela revisão externa: (
 x^2pH=x^2(x-x^{-1})(-x-x^5)=x^2-x^4+x^6-x^8.
 ]
 A identidade foi incluída no script e teste unitário. A redução RII do diagrama trocado ainda não foi reconstruída independentemente; a auditoria externa alerta que a família depende de seed anti-paralelo marcado e não pode ser substituída por crossing arbitrário do braid usual.
+
+
+## CI da verificação skein + grau residual
+
+Após corrigir o literal de quebra de linha que causou uma falha sintática na primeira execução, a execução seguinte terminou com sucesso: workflow `50136822362`, job `154598493169`. Passaram tanto a execução do verificador como os testes unitários, incluindo a identidade exata (x^2pH=C(x)) e a lei do grau para todos os L ímpares de 1 a 101. A CI certifica a aritmética implementada, não a identificação geométrica do diagrama residual.

@@ -40,3 +40,10 @@ Esses números ainda dependem da auditoria AH.477 e da CI verde.
 ## Estado epistemológico
 
 A descoberta é uma correção de escopo e contagem, não uma refutação dos lemas abstratos de troca de base. Não declarar AH.477 homologada até cálculo, artefato e testes passarem.
+
+
+## Resultado e homologação
+
+**Homologada** na CI `50114566300`: 8.712 árvores geradoras produziram 1.860.912 configurações candidatas. A auditoria direta classificou **828.696 trocas que preservam árvore** e **1.032.216 candidatas desconectadas**. Em todas as 1.032.216 inválidas, a aresta inserida conecta a mesma componente de (T-f) que já contém a aresta retida, deixando a outra componente isolada. A condição de conectividade foi equivalente, em todas as configurações, a (g) cruzar o corte fundamental de (f) em (T). Artefato `ah477-exchange-validity-audit` publicado e testes aprovados.
+
+A fração de trocas válidas no conjunto de configurações enumeradas é exatamente (828696/1860912\), aproximadamente 44,53%. Isso é uma razão do censo finito, não uma probabilidade amostral.

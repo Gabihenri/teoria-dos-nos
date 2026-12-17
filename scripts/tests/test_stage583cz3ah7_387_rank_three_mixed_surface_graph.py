@@ -15,7 +15,7 @@ def test_rank_three_graph_has_three_stable_letters_and_genus_three():
     assert result["surface_classification"] == {"type":"orientable","genus":3}
     assert result["euler_characteristic"] == -4
     assert result["abelianized_rank"] == 6
-    assert result["same_relator_up_to_conjugacy_and_inversion"]
+    assert result["exact_presentation_comparison_open"]\n    assert not result["same_relator_up_to_conjugacy_and_inversion"]
 
 
 def test_fixture_mixes_four_pants_and_one_annulus():

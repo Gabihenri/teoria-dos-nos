@@ -11,10 +11,12 @@ class ResidualDegreeAuditTests(unittest.TestCase):
                 self.assertEqual(result["degree_p"], degree)
                 self.assertEqual(result["b_leading"], -1)
 
-    def test_general_degree_law_on_odd_samples(self):
-        for L in (1, 3, 5, 7, 9, 11, 23, 31):
+    def test_general_degree_law_on_all_odd_lengths_through_101(self):
+        for L in range(1, 102, 2):
             with self.subTest(L=L):
-                self.assertEqual(summary(L)["degree_p"], 2 * L + 5)
+                result = summary(L)
+                self.assertEqual(result["degree_p"], 2 * L + 5)
+                self.assertEqual(result["b_leading"], -1)
 
     def test_rejects_even_or_nonpositive_length(self):
         for L in (-1, 0, 2, 4):

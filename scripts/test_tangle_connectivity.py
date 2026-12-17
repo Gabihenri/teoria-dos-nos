@@ -81,6 +81,37 @@ class TangleConnectivityTests(unittest.TestCase):
         data["arcs"][0]["endpoints"][0]["flow"] = []
         self.assertTrue(any("flow must be IN or OUT" in e for e in validate(data)))
 
+    def test_crossing_and_dart_ids_cannot_alias_via_separator(self):
+        data = fixture()
+        data["crossings"][0]["darts"] = ["a:b", "c", "d", "e"]
+        data["crossings"][0]["strands"] = [["a:b", "d"], ["c", "e"]]
+        data["crossings"][0]["over_strand"] = ["a:b", "d"]
+        data["arcs"] = [{
+            "id": f"left-{i}",
+            "endpoints": [
+                {"kind": "crossing", "crossing_id": "X", "dart_id": dart, "flow": "OUT"},
+                {"kind": "boundary", "port_id": f"P{i}", "flow": "IN"},
+            ],
+        } for i, dart in enumerate(["c", "d", "e"], start=1)]
+        data["crossings"].append({
+            "id": "X:a", "darts": ["b", "f", "g", "h"],
+            "strands": [["b", "g"], ["f", "h"]],
+            "over_strand": ["b", "g"], "sign": 1,
+        })
+        data["boundary_ports"] = [
+            {"id": f"P{i}", "orientation": "IN"} for i in range(1, 8)
+        ]
+        data["arcs"].extend({
+            "id": f"right-{i}",
+            "endpoints": [
+                {"kind": "crossing", "crossing_id": "X:a", "dart_id": dart, "flow": "OUT"},
+                {"kind": "boundary", "port_id": f"P{i+3}", "flow": "IN"},
+            ],
+        } for i, dart in enumerate(["b", "f", "g", "h"], start=1))
+        # X/a:b is deliberately omitted; X:a/b is present.
+        self.assertTrue(any("('crossing', 'X', 'a:b') occurs 0 times" in e
+                            for e in validate(data)))
+
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)

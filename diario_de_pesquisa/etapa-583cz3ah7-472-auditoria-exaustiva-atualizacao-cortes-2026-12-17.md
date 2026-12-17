@@ -70,3 +70,8 @@ A demonstração abstrata é AH.471. AH.472 verifica exaustivamente o domínio d
 ## Homologação
 
 **Homologada** na CI `50111315871`: cálculo integral concluído, artefato `ah472-all-exchange-cut-updates` publicado e três testes unitários aprovados. A auditoria confirmou as 1.860.912 testemunhas sem divergências.
+
+
+## Nota de revisão metodológica — 17/12/2026
+
+Uma auditoria posterior identificou que o enumerador histórico não verificava a conectividade de (T-f+g) em cada orientação. Portanto, as 1.860.912 configurações descritas acima não podem, em conjunto, ser chamadas de trocas válidas de árvore. A etapa AH.477 classifica separadamente as candidatas conectadas e desconectadas; AH.476 restringe a identidade de fronteira ao subconjunto conectado. Até a conclusão dessa auditoria, a homologação computacional original permanece registrada, mas a interpretação de “todas as trocas válidas” fica suspensa.

@@ -1,0 +1,27 @@
+name: Verify Stage 583-CZ.3-AH.7.451 Companion Residual Profiles
+run-name: AH.7.451 compare residual profiles across companion matches
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/verify_stage583cz3ah7_451_companion_residual_profiles.py"
+      - "scripts/tests/test_stage583cz3ah7_451_companion_residual_profiles.py"
+      - "scripts/verify_stage583cz3ah7_450_common_companion_pairing.py"
+      - "scripts/verify_stage583cz3ah7_446_pair_class_transitions.py"
+      - ".github/workflows/verify-stage583cz3ah7-451.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  companion-residual-profiles:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Compare companion residual profiles
+        run: python scripts/verify_stage583cz3ah7_451_companion_residual_profiles.py
+      - name: Run companion residual profile tests
+        run: python -m unittest scripts/tests/test_stage583cz3ah7_451_companion_residual_profiles.py -v

@@ -354,3 +354,12 @@ A suíte dedicada passou: run `50161600452`, job `connectivity-tests`, conclusã
 ### CI do validador planar auxiliar
 
 A execução dedicada foi localizada e verificada: run `50161242316`, job `planar-certificate-tests`, conclusão `success`. O passo `Run planar RII verifier regression tests` também concluiu com `success`. Isso cobre a fixture sintética e os oito testes adversariais; não transforma a fixture em transcrição da figura G2.
+
+
+## Auditoria de colisão de identificadores no verificador de conectividade
+
+Foi encontrada uma ambiguidade na chave interna usada para identificar uma extremidade de crossing: concatenar `crossing_id` e `dart_id` com `:` não é injetivo. Por exemplo, `(crossing_id='X', dart_id='a:b')` e `(crossing_id='X:a', dart_id='b')` produzem a mesma string composta. Em certas transcrições malformadas, isso poderia mascarar a ausência de um semiarco.
+
+A implementação foi corrigida para usar tuplas estruturadas de três campos (`kind`, `crossing_id`, `dart_id`), sem serialização ambígua. Foi acrescentado um teste adversarial que constrói precisamente essa colisão e exige a rejeição do semiarco ausente. Commits: `8616f333ad837c9ba21eeb09aaf997d95d7836c0` (correção) e `c9d039848e7ede45f2165471eaec0c5deba9a25b` (regressão).
+
+**Estado:** correção e teste publicados; CI específica para o commit de teste ainda não apareceu na consulta de runs. A alteração aumenta a segurança do bookkeeping de conectividade, mas não fornece qualquer dado geométrico novo para G2.

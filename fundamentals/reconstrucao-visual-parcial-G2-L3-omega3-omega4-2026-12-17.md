@@ -349,3 +349,8 @@ O verificador não recebe dados G2 ainda: o template oficial permanece sem cross
 ### CI da conectividade/orientação
 
 A suíte dedicada passou: run `50161600452`, job `connectivity-tests`, conclusão `success`. As 11 regressões do verificador de conectividade/orientação foram executadas com sucesso. Isso homologa a suíte de integridade de dados, não a transcrição G2, planarity ou isotopia.
+
+
+### CI do validador planar auxiliar
+
+A execução dedicada foi localizada e verificada: run `50161242316`, job `planar-certificate-tests`, conclusão `success`. O passo `Run planar RII verifier regression tests` também concluiu com `success`. Isso cobre a fixture sintética e os oito testes adversariais; não transforma a fixture em transcrição da figura G2.

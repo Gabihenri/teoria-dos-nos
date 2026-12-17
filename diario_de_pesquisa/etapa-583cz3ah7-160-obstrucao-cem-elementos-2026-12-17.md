@@ -1,7 +1,7 @@
 # Etapa 583-CZ.3-AH.7.160 — obstrução no nível dos conjuntos de 100 elementos
 
 **Data:** 17/12/2026  
-**Estado:** submetida à CI; conclusão restrita à comparação algébrica exata.
+**Estado:** CI 5 aprovada; certificado computacional gerado. Conclusão restrita à comparação algébrica exata.
 
 ## Comparação de déficits
 
@@ -43,3 +43,6 @@ Em (m=297), o lado direito é:
 ## Limites
 
 Esta etapa certifica a álgebra exata da sequência (D_k) e o limiar. Não re-prova os lemas combinatórios herdados, não prova atingibilidade/optimalidade e não reivindica novidade. A extensão estrutural ao caso 100 deve permanecer condicional até revisão independente do lema de famílias geradoras.
+
+- CI final: [run 49982321610](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49982321610), `completed/success`; cinco testes, certificado e upload aprovados. Artefato ID `17083472318`, SHA-256 `63091131be90da31a24531ccd5fd3b5033b1eb02b0051ac4118c92dac0bbf23a`.
+- A primeira execução falhou em duas asserções de fronteira mal formuladas; o log foi inspecionado, os testes foram corrigidos e a CI final passou. A falha inicial não foi ocultada.

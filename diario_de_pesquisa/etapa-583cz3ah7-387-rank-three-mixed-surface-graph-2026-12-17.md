@@ -63,3 +63,10 @@ Isso não deve ser tratado como equivalência demonstrada. A discrepância apont
 - A CI valida a construção do fixture, a contagem de ciclos, os três geradores estáveis, os invariantes topológicos e o diagnóstico persistente da divergência entre relatores.
 
 A etapa permanece **parcialmente validada**: a CI verde certifica o comportamento do verificador e os invariantes acima, não a equivalência dos grupos apresentados. O problema de transporte dos caminhos de base segue como questão aberta para AH.7.388.
+
+
+## Revisão posterior — AH.7.388
+
+A divergência lexical entre o relator geométrico e o relator do grafo de espaços foi reavaliada em AH.7.388. Ambos definem esquemas poligonais de uma única classe de vértices, seis pares de lados e uma face, com característica de Euler -4 e gênero orientável 3. Portanto, a diferença sob rotação cíclica/inversão não indicava grupos distintos: as duas apresentações representam o grupo fundamental da superfície fechada orientável de gênero 3. A comparação lexical anterior era insuficiente por não permitir mudança de base. A construção de uma sequência explícita de Nielsen permanece não implementada.
+
+A conclusão de AH.7.387 deve ser lida com esta correção: os invariantes topológicos e as duas apresentações são compatíveis com o mesmo grupo de superfície; não há contraexemplo demonstrado ao teorema do grafo de espaços.

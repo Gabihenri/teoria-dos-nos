@@ -8,7 +8,6 @@ from an image or certify Reidemeister equivalence.
 from __future__ import annotations
 
 from collections import defaultdict
-from typing import Hashable
 
 from scripts.verify_oriented_tangle_transcription import (
     OrientedTangle,
@@ -40,11 +39,10 @@ def validate_disk_planarity(tangle: OrientedTangle) -> list[str]:
     # Each arc contributes two darts, paired by alpha.
     alpha: dict[Dart, Dart] = {}
     dart_at_halfedge: dict[str, Dart] = {}
-    dart_at_port: dict[str, Dart] = {}
     vertex_of_dart: dict[Dart, Vertex] = {}
     edge_pairs: list[tuple[Dart, Dart]] = []
 
-    for index, arc in enumerate(tangle.arcs):
+    for arc in tangle.arcs:
         d_source: Dart = (f"arc:{arc.arc_id}", 0)
         d_target: Dart = (f"arc:{arc.arc_id}", 1)
         alpha[d_source] = d_target
@@ -58,7 +56,6 @@ def validate_disk_planarity(tangle: OrientedTangle) -> list[str]:
                 dart_at_halfedge[identifier] = dart
             else:
                 vertex_of_dart[dart] = ("port", identifier)
-                dart_at_port[identifier] = dart
 
     # Add the oriented boundary cycle p_i -> p_(i+1).
     boundary_out: dict[str, Dart] = {}
@@ -127,12 +124,9 @@ def validate_disk_planarity(tangle: OrientedTangle) -> list[str]:
         union(vertex_of_dart[da], vertex_of_dart[db])
 
     vertices_by_component: dict[Vertex, set[Vertex]] = defaultdict(set)
-    darts_by_component: dict[Vertex, set[Dart]] = defaultdict(set)
     edges_by_component: dict[Vertex, int] = defaultdict(int)
     for vertex in rotations:
         vertices_by_component[find(vertex)].add(vertex)
-    for dart, vertex in vertex_of_dart.items():
-        darts_by_component[find(vertex)].add(dart)
     for da, _ in edge_pairs:
         edges_by_component[find(vertex_of_dart[da])] += 1
 
@@ -159,9 +153,12 @@ def validate_disk_planarity(tangle: OrientedTangle) -> list[str]:
             )
 
     # The prescribed boundary must itself be one complete face.
-    boundary_darts = {d for d in alpha if d[0].startswith("boundary:")}
-    boundary_faces = [face for face in face_cycles if face & boundary_darts]
-    if len(boundary_faces) != 1 or boundary_faces[0] != boundary_darts:
+    # A face cycle traverses one dart per boundary edge, not both darts.
+    # With the chosen rotations, these are the darts directed along the
+    # prescribed counter-clockwise boundary cycle.
+    boundary_face_darts = set(boundary_out.values())
+    boundary_faces = [face for face in face_cycles if face & boundary_face_darts]
+    if len(boundary_faces) != 1 or boundary_faces[0] != boundary_face_darts:
         errors.append("prescribed boundary cycle is not a single distinguished face")
 
     return errors

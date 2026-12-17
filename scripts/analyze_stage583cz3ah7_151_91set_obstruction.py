@@ -50,7 +50,7 @@ def deficit(k: int, m: int) -> int:
 def no_singleton_upper_bound(m: int) -> int:
     if m < 270:
         raise ValueError("AH.7.151 improvement is established only for m>=270")
-    return (1 << m) - deficit(90, m)
+    return (1 << m) - deficit(91, m)
 
 def singleton_upper_bound(m: int) -> int:
     if m < 2:
@@ -81,7 +81,7 @@ def audit_parameters(min_m: int=6, max_m: int=7):
                 vectors+=1
         target=deficit(K,m)
         assert minimum>=target,(m,minimum,target)
-        rows.append({"m":m,"parameter_vectors":vectors,"minimum_missing_1_to_90":minimum,"target_D91":target})
+        rows.append({"m":m,"parameter_vectors":vectors,"minimum_missing_1_to_91":minimum,"target_D91":target})
     return rows
 
 def main():
@@ -95,10 +95,10 @@ def main():
     rows=audit_parameters(args.min_m,args.max_m)
     result={
       "stage":"AH.7.151",
-      "ninety_one_set_counting":"A minimal generating subfamily for a 91-set has at most 89 members. If it has 89, all generators are pairs sharing the unique remaining point, hence a star. N91 <= g91 + sum_{r=2}^{89} C(a,r) + C(q,90), a=sum(g2,...,g90), q=g2.",
-      "deficit":"D91>=C(m,90)-sum_{r=2}^{89}(89-r)C(m,r).",
-      "star_exception":"C(q,89), exactly choosing 89 leaves of the star.",
-      "improvement":"D91-D89=C(m,91)-C(m,90)-sum_{r=2}^{88}C(m,r). First positive at m=270; negative at m=269.",
+      "ninety_one_set_counting":"A minimal generating subfamily for a 91-set has at most 90 members. If it has 90, all generators are pairs sharing the unique remaining point, hence a star. N91 <= g91 + sum_{r=2}^{89} C(a,r) + C(q,90), a=sum(g2,...,g90), q=g2.",
+      "deficit":"D91>=C(m,91)-sum_{r=2}^{89}(90-r)C(m,r).",
+      "star_exception":"C(q,90), exactly choosing 90 leaves of the star.",
+      "improvement":"D91-D90=C(m,91)-C(m,90)-sum_{r=2}^{89}C(m,r). First positive at m=270; negative at m=269.",
       "threshold_ratio":{"m269":"-69636379176137975376530828454726512267075110551553751154296363100301/54405518785562804058749142610069314169439099951852663244485591879498160","m270":"243899472402818459108437017444834454532025962491085257164407504021/25908189533366474442971817480643079505537749378508541402972948560960"},
       "universal_bound":"mu <= max(2^m-D91,3*2^(m-2)) for m>=270.",
       "audit":rows,

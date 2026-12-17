@@ -58,3 +58,16 @@ Para superfícies orientadas, a compatibilidade das orientações globais requer
 ## Critério de homologação
 
 A etapa será homologada após o verificador e os testes passarem na CI. O sucesso valida a implementação nos exemplos finitos e nos casos de rejeição cobertos; não substitui a demonstração topológica geral acima.
+
+
+## Auditoria e homologação computacional
+
+A primeira execução de testes revelou uma lacuna de validação: uma entrada que não era superfície poderia ser transformada em uma superfície após receber uma tampa. Isso não satisfazia o escopo declarado de colagem **entre superfícies válidas**.
+
+Correção aplicada: antes de qualquer refinamento ou identificação, AH.7.379 agora executa AH.7.377 separadamente sobre os dois operandos e rejeita qualquer peça que não seja uma superfície compacta conexa válida. A classificação final do quociente continua sendo feita de modo independente.
+
+- [Execução inicial 50051494661](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50051494661) — falhou no teste que expôs a lacuna.
+- [Execução 50051532125](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50051532125) — falhou pela mesma lacuna antes da correção.
+- [Execução corrigida 50051586656](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50051586656) — sucesso; verificador e sete testes aprovados.
+
+**Homologação:** a implementação passa a validar as duas superfícies de entrada e o quociente final nos exemplos cobertos. A conclusão computacional continua limitada às apresentações finitas e às colagens PL reversoras implementadas.

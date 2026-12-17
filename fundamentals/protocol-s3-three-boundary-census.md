@@ -28,7 +28,7 @@ A árvore nova contém (e,g), e (f) cruza o corte ao remover (g); portanto a ima
 [
 (T;e,f,g)\mapsto(T-f+g;g,e,f).
 ]
-A árvore nova contém (g,e), e (f) cruza o corte ao remover (e); portanto a imagem é válida. Aplicar (C) três vezes retorna à testemunha inicial. As componentes tornam-se (U'=W,W'=U,B'=B), logo
+A árvore nova contém (g,e), e (f) cruza o corte ao remover (e); portanto a imagem é válida. Aplicar (C) três vezes retorna à testemunha inicial. As componentes tornam-se (U'=B,W'=U,B'=W), logo
 [
 (a,b,c)\mapsto(b,c,a),\qquad(x,y,z)\mapsto(z,y,x).
 ]

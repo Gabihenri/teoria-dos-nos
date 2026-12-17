@@ -21,8 +21,7 @@ O verificador reconstrói os histogramas por classe e mede UTF-8 em JSON compact
 
 ## Estado
 
-Pendente de CI, inspeção do artefato e testes.
-
+**Homologada computacionalmente** após conclusão da execução CI `50124330545`: job `serialization-cost` concluído com sucesso; etapa de medição, publicação do resumo, upload do artefato e testes unitários AH.494 concluídos com sucesso. O artefato `ah494-serialization-cost` está disponível (ID `17150205004`, SHA-256 `6d20714e6c7a62ffbdfc20dbcf8e30a4f206226050b8d81f8c50a59f6c8dea85`). A homologação é restrita ao verificador, aos testes e aos esquemas/dados definidos nesta etapa.
 
 ## Resultado preliminar do artefato
 

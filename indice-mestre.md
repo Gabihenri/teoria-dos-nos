@@ -1,4 +1,4 @@
-- AH.7.499 — aplicação do ranking esparso ao censo AH.494: extração dos oito histogramas, reconstrução exata e comparação JSON/gzip com radix; verificador, testes e CI em execução; nenhum resultado de economia confirmado.
+- AH.7.499 — resultado preliminar: reconstrução exata de 828.696 trocas em 8 classes; ranking esparso reduz JSON de 3.443 para 1.344 B (−61,0%) e gzip de 1.248 para 904 B (−27,6%). Cálculo e artefato publicados; testes unitários ainda em execução, sem homologação final.
 - AH.7.498 — **homologada** na CI `50125918798`: ranking combinádico de histogramas esparsos, com 2.345 casos exaustivos de teste; artefato `17150270895`. Aplicação ao censo real em AH.499.
 - AH.7.497 — **homologada** na CI `50125565269`: limite inferior `ceil(log2 N)` para códigos binários injetivos de comprimento fixo; codificação mista atinge o limite em caixas finitas; artefato `17148582777`.
 - AH.7.496 — **homologada** na CI `50125314720`: codificação mista bijetiva em caixas finitas; verificador, testes e artefato `17150630147` aprovados.

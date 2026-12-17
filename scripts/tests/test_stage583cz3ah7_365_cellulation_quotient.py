@@ -20,9 +20,13 @@ def test_reversed_boundary_identification_matches_endpoints():
 
 
 def test_unequal_subdivision_rejected():
-    a,b=M.square_disk("a"),M.square_disk("b")
+    a=M.square_disk("a")
+    v=["b0","b1","b2"]
+    edges={"be0":(v[0],v[1]),"be1":(v[1],v[2]),"be2":(v[2],v[0])}
+    cycle=[("be0",1),("be1",1),("be2",1)]
+    b={"vertices":v,"edges":edges,"faces":[cycle],"boundary_cycles":[cycle]}
     with pytest.raises(ValueError,match="common subdivision"):
-        M.glue_cellulations(a,b,a["boundary_cycles"][0],b["boundary_cycles"][0][:-1])
+        M.glue_cellulations(a,b,a["boundary_cycles"][0],b["boundary_cycles"][0])
 
 
 def test_invalid_boundary_cycle_rejected():

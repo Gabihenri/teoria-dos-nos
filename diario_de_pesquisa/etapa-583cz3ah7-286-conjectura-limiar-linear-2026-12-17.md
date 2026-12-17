@@ -68,3 +68,6 @@ O certificado não é prova uniforme para todos os k e não demonstra qualquer e
 - [Execução final](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50010122949) — sucesso; cinco testes, certificado gerado e enviado.
 - Artefato: `ah7286-threshold-conjecture` (ID `17095316334`); digest SHA-256: `e6f5e70c05eced663866a939df9579cf0a1bafa1f7ae504e505d177621ecf31c`.
 - Commit auditado: `08d272ce450311efde57797b09211d563553deec`.
+
+## Atualização de estatuto — AH.7.287
+A conjectura (m_k=3k-3) foi promovida a teorema para todo inteiro (k\geq3) pela demonstração analítica registrada em `etapa-583cz3ah7-287-demonstracao-limiar-linear-2026-12-17.md`. A verificação computacional finita da AH.7.286 permanece como evidência histórica, não como fundamento da prova universal.

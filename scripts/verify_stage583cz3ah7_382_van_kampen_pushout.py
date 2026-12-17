@@ -70,7 +70,8 @@ def based_boundary_words(complex_data, presentation, prefix):
         if len(vertices) != len(edges) or not vertices:
             raise ValueError("boundary component must be a nonempty cyclic edge walk")
         start = vertices[0]
-        path = _path_word(start, parent, parent_step)
+        # The chosen tree path is trivial in the maximal-tree presentation;
+        # its conjugation therefore reduces to the identity.
         loop = []
         for i, edge in enumerate(edges):
             u, v = complex_data["edges"][edge]

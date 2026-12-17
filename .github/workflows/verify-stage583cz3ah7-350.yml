@@ -1,0 +1,28 @@
+name: Verify Stage 583-CZ.3-AH.7.350 R1 Monogon Detection
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/verify_stage583cz3ah7_348_plane_diagram_schema.py"
+      - "scripts/verify_stage583cz3ah7_350_r1_monogon_detection.py"
+      - "scripts/tests/test_stage583cz3ah7_350_r1_monogon_detection.py"
+      - ".github/workflows/verify-stage583cz3ah7-350.yml"
+      - "diario_de_pesquisa/etapa-583cz3ah7-350-r1-monogon-detection-2026-12-17.md"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  r1-monogon-detection:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify local R1 candidates
+        working-directory: scripts
+        run: python verify_stage583cz3ah7_350_r1_monogon_detection.py
+      - name: Run tests
+        run: |
+          python -m pip install pytest
+          pytest -q scripts/tests/test_stage583cz3ah7_350_r1_monogon_detection.py

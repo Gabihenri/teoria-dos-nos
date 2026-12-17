@@ -111,7 +111,7 @@ def main():
       "scope":"structural combinatorial upper bound and finite integer-parameter audit; no sharpness claim"
     }
     args.output.parent.mkdir(parents=True,exist_ok=True)
-    args.output.write_text(json.dumps(result,indent=2)+"\\n")
+    args.output.write_text(json.dumps(result,indent=2)+"\n")
     print(json.dumps({"audited_m":len(rows),"parameter_vectors":sum(x["parameter_vectors"] for x in rows),
       "universal_bounds":[(m,universal_upper_bound(m)) for m in range(291,296)]}))
 if __name__=="__main__": main()

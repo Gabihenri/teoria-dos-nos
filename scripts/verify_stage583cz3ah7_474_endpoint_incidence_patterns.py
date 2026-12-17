@@ -57,7 +57,7 @@ def classify(result):
             for x in classes
         ),
         "triangle_pattern_symmetric_histogram": next(
-            (x["histogram"] == {str(-d): n for d, n in x["histogram"].items()}
+            (x["histogram"] == {str(-int(d)): n for d, n in x["histogram"].items()}
              for x in classes
              if x["endpoint_intersections_ef_eg_fg"] == [1, 1, 1]
              and x["distinct_vertices_in_triple"] == 3), False

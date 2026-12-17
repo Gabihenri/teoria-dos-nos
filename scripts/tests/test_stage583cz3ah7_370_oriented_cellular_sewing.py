@@ -62,20 +62,32 @@ def test_all_cyclic_offsets_produce_sphere_for_square_disks():
         assert (r["vertices"], r["edges"], r["faces"], r["genus"]) == (4, 4, 2, 0)
 
 
+def annulus(prefix):
+    outer = [f"{prefix}o{i}" for i in range(4)]
+    inner = [f"{prefix}i{i}" for i in range(4)]
+    edges = {}
+    for i in range(4):
+        edges[f"{prefix}oE{i}"] = (outer[i], outer[(i + 1) % 4])
+        edges[f"{prefix}iE{i}"] = (inner[i], inner[(i + 1) % 4])
+        edges[f"{prefix}sE{i}"] = (outer[i], inner[i])
+    faces = []
+    for i in range(4):
+        j = (i + 1) % 4
+        faces.append([(f"{prefix}oE{i}", 1), (f"{prefix}sE{j}", 1),
+                      (f"{prefix}iE{i}", -1), (f"{prefix}sE{i}", -1)])
+    outer_cycle = [(f"{prefix}oE{i}", 1) for i in range(4)]
+    inner_cycle = [(f"{prefix}iE{i}", -1) for i in (3, 2, 1, 0)]
+    return {"vertices": outer + inner, "edges": edges, "faces": faces,
+            "boundary_cycles": [outer_cycle, inner_cycle]}
+
+
 def test_nonselected_boundaries_survive():
-    a = square("a")
-    # Add a second independent disk boundary component to A.
-    extra = square("ax")
-    a["vertices"] += extra["vertices"]
-    a["edges"].update(extra["edges"])
-    a["faces"] += extra["faces"]
-    a["boundary_cycles"] += extra["boundary_cycles"]
+    a = annulus("a")
     b = square("b")
     r = M.glue_cellulations(a, b, a["boundary_cycles"][0], b["boundary_cycles"][0])
     assert r["boundary_components"] == 1
     assert len(r["remaining_boundary_cycles"]) == 1
-
-
+    assert (r["euler_characteristic"], r["genus"]) == (1, 0)
 def test_unequal_boundary_lengths_rejected():
     a, b = square("a"), square("b")
     with pytest.raises(ValueError, match="common subdivision"):

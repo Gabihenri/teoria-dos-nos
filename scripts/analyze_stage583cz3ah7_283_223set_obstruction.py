@@ -38,6 +38,6 @@ def main() -> None:
       "conditional_bound":"mu <= max(2^m-D223,3*2^(m-2)) for m>=666, conditional on inherited structural and singleton lemmas.",
       "delta_at_666":delta(666),"deficit_at_666":deficit(223,666),"bound_at_666":conditional_bound(666),
       "scope":"exact integer arithmetic and finite implementation checks only; no proof of structural lemma extension, sharpness, optimality, attainability, or novelty"}
-    a.output.parent.mkdir(parents=True,exist_ok=True); a.output.write_text(json.dumps(result,indent=2)+"\\n",encoding="utf-8")
+    a.output.parent.mkdir(parents=True,exist_ok=True); a.output.write_text(json.dumps(result,indent=2)+"\n",encoding="utf-8")
     print(json.dumps({"threshold":666,"deltas":values,"bound_at_666":result["bound_at_666"]}))
 if __name__=="__main__": main()

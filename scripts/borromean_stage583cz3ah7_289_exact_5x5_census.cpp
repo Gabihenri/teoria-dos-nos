@@ -65,7 +65,7 @@ int cycle_mu(){
 int main(){
     uint64_t total=1;
     for(int i=0;i<M;i++) total*=FULL;
-    uint64_t admissible=0, max_mu=-1, maximizers=0;
+    uint64_t admissible=0, maximizers=0; int max_mu=-1;
     map<uint64_t,uint64_t> classes;
     Rows a{};
     for(a[0]=1;a[0]<=FULL;a[0]++)
@@ -76,10 +76,10 @@ int main(){
         if(!connected(a)) continue;
         ++admissible;
         int v=union_count(a);
-        if((uint64_t)v>max_mu){
+        if(v>max_mu){
             max_mu=v; maximizers=0; classes.clear();
         }
-        if((uint64_t)v==max_mu){
+        if(v==max_mu){
             ++maximizers;
             ++classes[canonical(a)];
         }

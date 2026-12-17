@@ -1,0 +1,28 @@
+name: Verify Stage 583-CZ.3-AH.7.411 Nielsen Path Coherence
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/verify_stage583cz3ah7_406_candidate_nielsen_lifts.py"
+      - "scripts/verify_stage583cz3ah7_407_bounded_nielsen_search.py"
+      - "scripts/verify_stage583cz3ah7_409_symmetric_depth3_nielsen_search.py"
+      - "scripts/verify_stage583cz3ah7_410_global_nielsen_certificates.py"
+      - "scripts/verify_stage583cz3ah7_411_nielsen_path_coherence.py"
+      - "scripts/tests/test_stage583cz3ah7_411_nielsen_path_coherence.py"
+      - ".github/workflows/verify-stage583cz3ah7-411.yml"
+      - "diario_de_pesquisa/etapa-583cz3ah7-411-nielsen-path-coherence-2026-12-17.md"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  nielsen-path-coherence:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python scripts/verify_stage583cz3ah7_411_nielsen_path_coherence.py
+      - run: |
+          python -m pip install pytest==9.2.0
+          pytest -q scripts/tests/test_stage583cz3ah7_411_nielsen_path_coherence.py

@@ -487,3 +487,8 @@ Arquivos:
 - `.github/workflows/verify-r1-peelability-certificate.yml`
 
 Foram preparados 11 testes: um caso positivo sintético e dez casos negativos (fronteira, interior, localidade, orientação, crossing suavizado, duplicação, conjunto final, identificação do alvo e portos). O verificador checa a consistência dos dados transcritos; não encontra monogons automaticamente, não reconstrói o embedding planar e não prova que a figura do artigo satisfaz as declarações de entrada. Portanto, a geometria do Lema 6.6 continua pendente.
+
+
+### Resultado da CI do verificador R1
+
+O workflow `Verify R1 peelability certificate consistency` executou com sucesso: run `50140936152`, job `154612874217`. O log confirma **11 testes executados, todos aprovados**. Isso homologa apenas o comportamento do verificador sobre certificados sintéticos; não valida a existência dos monogons no diagrama de Carmi–Cohen nem o Lema 6.6.

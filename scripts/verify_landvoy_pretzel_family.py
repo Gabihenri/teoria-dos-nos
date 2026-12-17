@@ -52,3 +52,5 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+
+# CI trigger: family audit files and workflow are committed.

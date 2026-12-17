@@ -68,6 +68,12 @@ class CrossingLineageTests(unittest.TestCase):
         data["crossing_lineage"][0] = None
         self.assertTrue(any("transition must be an object" in e for e in validate(data)))
 
+    def test_unhashable_stage_id_returns_error(self):
+        data = fixture()
+        data["stages"][0]["id"] = ["S0"]
+        self.assertTrue(any("non-empty string ID" in e for e in validate(data)))
+
+
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)

@@ -1,0 +1,27 @@
+name: Verify tangle disk planarity
+on:
+  push:
+    paths:
+      - 'scripts/verify_oriented_tangle_transcription.py'
+      - 'scripts/verify_tangle_disk_planarity.py'
+      - 'scripts/tests/test_tangle_disk_planarity.py'
+      - '.github/workflows/verify-tangle-disk-planarity.yml'
+  pull_request:
+    paths:
+      - 'scripts/verify_oriented_tangle_transcription.py'
+      - 'scripts/verify_tangle_disk_planarity.py'
+      - 'scripts/tests/test_tangle_disk_planarity.py'
+      - '.github/workflows/verify-tangle-disk-planarity.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Run disk planarity tests
+        run: python -m unittest scripts.tests.test_tangle_disk_planarity -v

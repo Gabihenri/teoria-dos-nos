@@ -30,17 +30,20 @@ def _crossing_fields_complete(crossing: object) -> bool:
     cyclic = crossing.get("cyclic_half_edges")
     oriented = crossing.get("oriented_half_edges")
     return (
-        crossing.get("id") not in (None, "", "UNASSIGNED")
+        isinstance(crossing.get("id"), str)
+        and crossing["id"].strip() not in ("", "UNASSIGNED")
         and crossing.get("sign") in ("+", "-")
         and isinstance(cyclic, list) and len(cyclic) == 4
         and all(isinstance(edge, str) and edge.strip() for edge in cyclic)
         and len(set(cyclic)) == 4
-        and crossing.get("over_strand") not in (None, "", "UNASSIGNED")
+        and isinstance(crossing.get("over_strand"), str)
+        and crossing["over_strand"].strip() not in ("", "UNASSIGNED")
         and isinstance(oriented, list) and len(oriented) == 4
         and all(isinstance(edge, str) and edge.strip() for edge in oriented)
         and len(set(oriented)) == 4
         and set(oriented) == set(cyclic)
-        and crossing.get("local_disk") not in (None, "", "UNASSIGNED")
+        and isinstance(crossing.get("local_disk"), str)
+        and crossing["local_disk"].strip() not in ("", "UNASSIGNED")
     )
 
 

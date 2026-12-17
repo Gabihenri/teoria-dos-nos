@@ -6,6 +6,8 @@ on:
       - "scripts/analyze_stage583cz3ah7_158_98set_obstruction.py"
       - "scripts/tests/test_stage583cz3ah7_158_98set_obstruction.py"
       - ".github/workflows/verify-stage583cz3ah7-158.yml"
+      - "diario_de_pesquisa/etapa-583cz3ah7-158-obstrucao-noventa-e-oito-elementos-2026-12-17.md"
+      - "diario_de_pesquisa/README.md"
   workflow_dispatch:
 permissions:
   contents: read

@@ -58,3 +58,8 @@ O cálculo principal terminou e publicou o artefato `ah475-signed-cut-decomposit
 ## Homologação
 
 **Homologada** na execução `50113357770`, concluída com sucesso. O cálculo confirmou a identidade nas 1.860.912 testemunhas, publicou o artefato `ah475-signed-cut-decomposition` e todos os testes unitários passaram.
+
+
+## Nota de revisão metodológica — 17/12/2026
+
+A identidade assinada foi confirmada em 1.860.912 comparações de cortes. Contudo, a auditoria AH.477 encontrou que parte das configurações não torna (T-f+g) uma árvore. Assim, a identidade permanece válida como comparação algébrica das duas partições utilizadas, mas sua interpretação como sensibilidade entre árvores deve ser restrita às configurações conectadas. A CI verde `50113357770` valida o código e a identidade tal como enumerada; não valida a classificação de todas as configurações como trocas de base.

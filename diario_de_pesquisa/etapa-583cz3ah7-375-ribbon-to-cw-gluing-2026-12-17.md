@@ -64,3 +64,11 @@ Arquivos:
 ## CI
 
 A primeira execução `50050037676` falhou por expectativa inadequada de contagem celular mínima; a discrepância foi diagnosticada e corrigida. A homologação desta etapa depende das novas execuções após a correção.
+
+
+## Homologação computacional
+
+- [Execução 50050117481](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50050117481) — sucesso após a correção da expectativa de contagem celular.
+- [Execução 50050169676](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50050169676) — sucesso, incluindo a execução do diário atualizado.
+- O verificador integrado e os testes da etapa passaram.
+- A execução inicial 50050037676 e a execução intermediária 50050102922 falharam devido à expectativa de contagem mínima incorreta; o ajuste preservou a subdivisão CW integral e foi confirmado nas execuções posteriores.

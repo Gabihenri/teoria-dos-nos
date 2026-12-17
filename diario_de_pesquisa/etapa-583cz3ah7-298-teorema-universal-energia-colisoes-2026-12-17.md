@@ -1,104 +1,118 @@
-# Etapa 583-CZ.3-AH.7.298 — teorema universal da energia de colisões
+# Etapa 583-CZ.3-AH.7.298 — auditoria da desigualdade de energia e censo C4 em 4×4
 
 **Data:** 17/12/2026  
 **Branch:** \`main\`
 
-## 1. Resultado principal
+## 1. Auditoria do argumento universal
 
-A desigualdade investigada nas etapas AH.7.296 e AH.7.297 não é uma conjectura específica de famílias conectadas, cobridoras ou com \(C_4\). Ela decorre de uma propriedade elementar de toda aplicação de união.
+A tentativa inicial de provar universalmente
+\[
+2E\geq3\Delta
+\]
+usava a afirmação de que, se \(\Phi(S)=\Phi(T)\), então \(S\cup T\) seria uma terceira subfamília distinta na mesma fibra. Isso é falso quando \(S\subset T\) ou \(T\subset S\): nesse caso a união de índices coincide com um dos dois.
 
-Seja \(\mathcal B=(B_1,\ldots,B_m)\) uma família qualquer de conjuntos e
+O contraexemplo mínimo com geradores não vazios é
 \[
-\Phi(S)=\bigcup_{i\in S}B_i,\qquad S\subseteq[m].
+B_1=\{1\},\qquad B_2=\{1,2\}.
 \]
-Para cada união \(Y\) na imagem, escreva
+As fibras da aplicação de união têm tamanhos
 \[
-n_Y=|\Phi^{-1}(Y)|.
+(1,1,2).
 \]
-Definimos
+Logo
 \[
-\mu=|\operatorname{Im}\Phi|,\quad
-\Delta=2^m-\mu,\quad
+\mu=3,\quad \Delta=4-3=1,\quad E=1,
+\]
+e
+\[
+2E-3\Delta=2-3=-1.
+\]
+Portanto, a desigualdade **não é universal**.
+
+## 2. Identidade algébrica correta
+
+Para qualquer aplicação de união, se \(n_Y=|\Phi^{-1}(Y)|\), então
+\[
+\Delta=2^m-\mu=\sum_Y(n_Y-1)
+\]
+e
+\[
 E=\sum_Y\binom{n_Y}{2}.
 \]
-
-**Lema das fibras sem cardinalidade dois.** Toda fibra de \(\Phi\) tem cardinalidade 1 ou pelo menos 3.
-
-**Prova.** Se \(S\ne T\) e \(\Phi(S)=\Phi(T)=Y\), então
+Segue a identidade exata
 \[
-\Phi(S\cup T)=\Phi(S)\cup\Phi(T)=Y.
-\]
-Além disso, \(S\cup T\) é distinto de \(S\) e de \(T\): como \(S\ne T\), pelo menos um dos dois contém um índice ausente do outro. Portanto a fibra contém os três elementos distintos \(S,T,S\cup T\). \(\square\)
-
-## 2. Identidade exata
-
-Como as fibras particionam o domínio,
-\[
-\Delta=\sum_Y(n_Y-1),
-\qquad
-E=\sum_Y\binom{n_Y}{2}.
-\]
-Consequentemente,
-\[
-\begin{aligned}
-2E-3\Delta
-&=\sum_Y\left[n_Y(n_Y-1)-3(n_Y-1)\right]\\
-&=\boxed{\sum_Y(n_Y-1)(n_Y-3)}.
-\end{aligned}
+\boxed{2E-3\Delta=\sum_Y(n_Y-1)(n_Y-3).}
 \]
 
-Pelo lema, \(n_Y\) é 1 ou \(n_Y\geq3\). Cada parcela é, portanto, não negativa. Concluímos o teorema:
+Essa identidade é válida sem hipóteses adicionais, mas não fixa o sinal: uma fibra de tamanho 2 contribui \(-1\), enquanto uma fibra de tamanho \(n\geq4\) contribui positivamente. Fibra de tamanho 3 contribui zero.
 
+Assim, a desigualdade auxiliar depende de um balanço global entre fibras duplas e fibras maiores. A prova inicialmente proposta não controla esse balanço.
+
+## 3. Censo ordenado 4×4 sob C4
+
+Para procurar uma estrutura que compense as fibras duplas, enumeramos todas as famílias **ordenadas** de quatro geradores não vazios sobre universo de quatro elementos. Cada gerador pode ser qualquer um dos 15 subconjuntos não vazios; o espaço bruto tem
 \[
-\boxed{2E\geq3(2^m-\mu).}
+15^4=50.625
 \]
+famílias.
 
-A igualdade ocorre se, e somente se, todas as fibras não unitárias têm cardinalidade exatamente 3.
+Retendo cobertura, conectividade do grafo de sobreposição e presença de \(C_4\), obtivemos:
 
-Não foram usadas hipóteses de conectividade, cobertura, não-vazio dos geradores, presença de \(C_4\), nem igualdade entre as dimensões dos dois lados da incidência. O resultado vale para qualquer família de conjuntos.
+| Quantidade | Resultado |
+|---|---:|
+| Famílias ordenadas candidatas | 50.625 |
+| Conectadas, cobridoras e com \(C_4\) | 30.613 |
+| Violações de \(2E\geq3\Delta\) | **0** |
+| Casos de igualdade | 144 |
+| Menor valor de \(2E-3\Delta\) | 0 |
 
-## 3. Consequência para AH.7.296 e AH.7.297
+Uma testemunha de igualdade tem máscaras
+\[
+(3,3,5,9),
+\]
+com tamanhos de fibras \((1,3,1,3,1,3,1,3)\), déficit \(\Delta=8\) e energia \(E=12\).
 
-A conjectura auxiliar testada por enumeração em 5×5 e 6×6 fica resolvida por uma prova geral muito mais forte quanto às hipóteses: é um teorema universal da aplicação de união.
+O censo 4×4 não é o censo de famílias não ordenadas da AH.7.293: aqui geradores repetidos e posições ordenadas são preservados, pois a aplicação \(\Phi\) depende dos índices.
 
-Os censos anteriores continuam válidos como resultados computacionais e como confirmação de implementação, mas deixam de ser evidência necessária para a desigualdade. Os 20 casos de igualdade em 5×5 e os 30 casos em 6×6 são coerentes com a caracterização: suas fibras não unitárias têm tamanho 3.
+## 4. Situação da conjectura auxiliar
 
-A energia não fornece, sozinha, uma cota absoluta para \(\Delta\), pois \(E\) pode crescer junto com o tamanho das fibras. Assim, a conjectura principal
+Os censos completos anteriores em 5×5 e 6×6 encontraram zero violações para famílias conectadas, cobridoras e com \(C_4\). O novo censo ordenado 4×4 também não encontra violações.
+
+Isso sustenta, mas não prova, a conjectura restrita:
+\[
+\boxed{
+\text{conectividade + cobertura + }C_4>0
+\Longrightarrow 2E\geq3(2^m-\mu).
+}
+\]
+O contraexemplo universal não satisfaz a condição \(C_4\), portanto não refuta essa versão restrita.
+
+A conjectura principal
 \[
 \mu\leq2^{m-1}
 \]
-para famílias conectadas, cobridoras e com \(C_4\) continua em aberto.
+permanece independente e em aberto. Mesmo uma prova da desigualdade de energia precisaria de uma estimativa adicional para produzir uma cota inferior absoluta sobre o déficit.
 
-## 4. Exemplos de igualdade e desigualdade estrita
+## 5. Implementação e testes
 
-- Dois geradores iguais \(B_1=B_2=\{x\}\): as fibras têm tamanhos \(1,3\), logo \(2E=3\Delta\).
-- Três geradores iguais \(B_1=B_2=B_3=\{x\}\): as fibras têm tamanhos \(1,7\), logo \(2E-3\Delta=21>0\).
-
-Esses exemplos também mostram por que a igualdade não pode ser presumida em toda família.
-
-## 5. Verificação computacional
-
-Foram adicionados:
 - \`scripts/verify_stage583cz3ah7_298_universal_collision_energy.py\`
 - \`scripts/tests/test_stage583cz3ah7_298_universal_collision_energy.py\`
 - \`.github/workflows/verify-stage583cz3ah7-298.yml\`
 
-A verificação enumera mapas de união pequenos, confirma a inexistência de fibras de tamanho 2 e verifica a identidade algébrica exata. Os testes são auxiliares de reprodutibilidade; a prova do teorema é o argumento de fechamento \(S,T\mapsto S\cup T\).
+O verificador:
+1. confirma a identidade \(2E-3\Delta=\sum_Y(n_Y-1)(n_Y-3)\) em 354 mapas pequenos;
+2. reproduz o contraexemplo universal com fibra dupla;
+3. enumera as 50.625 famílias ordenadas 4×4;
+4. confirma as 30.613 famílias conectadas, cobridoras e com \(C_4\), as 144 igualdades e nenhuma violação.
 
-## 6. Correção de classificação científica
+## 6. Estado científico corrigido
 
-A partir desta etapa, a afirmação \(2E\geq3\Delta\) deve ser classificada como **teorema provado**, e não como conjectura auxiliar. A investigação deve deixar de tentar prová-la ou ampliá-la por enumeração.
+**Provado:** identidade algébrica geral para \(2E-3\Delta\).
 
-A linha principal passa a exigir informação adicional sobre a estrutura das fibras, por exemplo:
-- quais tamanhos de fibras são possíveis sob conectividade e cobertura;
-- quantas fibras não unitárias existem;
-- como os geradores formam coberturas minimais de cada união;
-- quais configurações \(C_4\) impedem que o número de uniões ultrapasse \(2^{m-1}\).
+**Refutado:** desigualdade universal \(2E\geq3\Delta\), por contraexemplo com fibras \((1,1,2)\).
 
-## 7. Estado científico
+**Evidência computacional:** desigualdade restrita sobreviveu aos censos 4×4 ordenado, 5×5 e 6×6 sob as condições estruturais registradas.
 
-**Provado:** toda fibra não unitária da aplicação de união tem pelo menos três elementos; identidade \(2E-3\Delta=\sum_Y(n_Y-1)(n_Y-3)\); desigualdade universal \(2E\geq3\Delta\); caracterização da igualdade.
+**Conjectura auxiliar ainda aberta:** desigualdade de energia para famílias conectadas, cobridoras e com \(C_4\), em dimensão arbitrária.
 
-**Computacionalmente homologado antes desta prova:** censos 5×5 e 6×6 das famílias com \(C_4\).
-
-**Em aberto:** conjectura principal \(\mu\leq2^{m-1}\) sob as hipóteses estruturais do problema e classificação de seus casos de igualdade.
+**Conjectura principal ainda aberta:** \(\mu\leq2^{m-1}\) para famílias conectadas, cobridoras e com \(C_4\).

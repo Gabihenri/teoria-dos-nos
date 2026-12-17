@@ -39,7 +39,7 @@ def test_disconnected_ribbon_graph_rejected():
 
 def test_vertex_cycles_must_cover_each_dart_once():
     with pytest.raises(ValueError,match="overlap"):
-        M.analyze_ribbon_patch([("a","b"),("b","c")],[("a","c")])
+        M.analyze_ribbon_patch([("a","b"),("b","c")],[("a","b"),("c","d")])
 
 
 def test_empty_or_invalid_edge_pair_rejected():

@@ -250,3 +250,13 @@ Para cada movimento marcado como verificado, agora exige também identificadores
 Foram adicionados quatro testes adversariais: IDs de crossing duplicados, semiarcos repetidos, estruturas aninhadas malformadas e discos de suporte vazios. A fixture positiva de completude usa agora IDs e semiarcos distintos por estágio; um dos testes foi ajustado para introduzir efetivamente uma duplicação, e não repetir o valor já existente.
 
 **Limite importante:** isso continua sendo uma validação de consistência de dados. Não verifica a topologia do grafo planar, as rotações geométricas, a relação over/under em contexto, nem a validade dos movimentos Reidemeister. O status do template oficial permanece `template_untranscribed`; nenhum dado geométrico foi preenchido por suposição.
+
+
+### CI do endurecimento adversarial
+
+A CI dedicada executou o endurecimento do validador:
+- run `50159481996`, execução #11;
+- job `unit-tests`, conclusão `success`;
+- passos de regressão, bookkeeping do template e rejeição do template incompleto concluídos com sucesso.
+
+A suíte agora contém 22 testes: 15 de prontidão/transcrição e 7 de palavras residuais. A aprovação atesta as regras de validação automatizadas, não uma transcrição topológica real.

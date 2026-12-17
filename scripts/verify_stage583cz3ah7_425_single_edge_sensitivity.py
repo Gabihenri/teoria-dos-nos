@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """AH.7.425: one-edge +/-1 sensitivity of the finite weighted MST hierarchy."""
 import importlib.util
+from functools import lru_cache
 from itertools import combinations
 from pathlib import Path
 
@@ -50,18 +51,27 @@ def _cycle_score(vertices, weights, tree):
     return total
 
 
-def _enumerate(vertices, weights):
-    edges = [(a, b, w) for (a, b), w in sorted(weights.items())]
-    candidates = []
-    for chosen in combinations(edges, len(vertices) - 1):
-        if _is_tree(vertices, chosen):
-            tree = tuple(sorted((a, b) for a, b, _ in chosen))
-            candidates.append((sum(w for _, _, w in chosen), tree))
-    if not candidates:
+@lru_cache(maxsize=1)
+def _spanning_tree_edge_sets(vertices, edge_pairs):
+    """Enumerate the graph's spanning-tree edge sets once for all weight scenarios."""
+    trees = []
+    for chosen in combinations(edge_pairs, len(vertices) - 1):
+        if _is_tree(vertices, [(a, b, 1) for a, b in chosen]):
+            trees.append(tuple(chosen))
+    if not trees:
         raise AssertionError("no spanning tree found")
+    return tuple(trees)
+
+
+def _enumerate(vertices, weights):
+    edge_pairs = tuple(sorted(weights))
+    candidates = [
+        (sum(weights[edge] for edge in tree), tree)
+        for tree in _spanning_tree_edge_sets(tuple(vertices), edge_pairs)
+    ]
     minimum = min(cost for cost, _ in candidates)
     mst_trees = [tree for cost, tree in candidates if cost == minimum]
-    scored = [( _cycle_score(vertices, weights, tree), tree) for tree in mst_trees]
+    scored = [(_cycle_score(vertices, weights, tree), tree) for tree in mst_trees]
     secondary = min(score for score, _ in scored)
     winners = [tree for score, tree in scored if score == secondary]
     return {

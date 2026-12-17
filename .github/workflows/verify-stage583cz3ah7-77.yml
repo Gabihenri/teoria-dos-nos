@@ -1,0 +1,30 @@
+name: Verify Stage 583-CZ.3-AH.7.77 Septendecuple Obstruction
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/analyze_stage583cz3ah7_77_septendecuple_obstruction.py"
+      - "scripts/tests/test_stage583cz3ah7_77_septendecuple_obstruction.py"
+      - ".github/workflows/verify-stage583cz3ah7-77.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit-ah7-77:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run tests
+        run: python -m unittest discover -s scripts/tests -p "test_stage583cz3ah7_77_septendecuple_obstruction.py" -v
+      - name: Audit integer parameters through m=10
+        run: python scripts/analyze_stage583cz3ah7_77_septendecuple_obstruction.py --output artifacts/ah777-septendecuple-obstruction.json --min-m 9 --max-m 10
+      - name: Upload certificate
+        uses: actions/upload-artifact@v4
+        with:
+          name: ah777-septendecuple-obstruction
+          path: artifacts/ah777-septendecuple-obstruction.json
+          if-no-files-found: error

@@ -1,0 +1,24 @@
+name: Verify R1 peelability certificate consistency
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/verify_r1_peelability_certificate.py"
+      - "scripts/tests/test_r1_peelability_certificate.py"
+      - ".github/workflows/verify-r1-peelability-certificate.yml"
+  pull_request:
+    paths:
+      - "scripts/verify_r1_peelability_certificate.py"
+      - "scripts/tests/test_r1_peelability_certificate.py"
+      - ".github/workflows/verify-r1-peelability-certificate.yml"
+  workflow_dispatch:
+jobs:
+  consistency:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run R1 peelability certificate tests
+        run: python -m unittest scripts.tests.test_r1_peelability_certificate -v

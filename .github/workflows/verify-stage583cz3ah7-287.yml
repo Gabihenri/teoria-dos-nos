@@ -1,0 +1,31 @@
+name: Verify Stage 583-CZ.3-AH.7.287 Linear Threshold Proof
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/analyze_stage583cz3ah7_287_linear_threshold_proof.py"
+      - "scripts/tests/test_stage583cz3ah7_287_linear_threshold_proof.py"
+      - ".github/workflows/verify-stage583cz3ah7-287.yml"
+      - "diario_de_pesquisa/etapa-583cz3ah7-287-demonstracao-limiar-linear-2026-12-17.md"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  proof-audit-ah7-287:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run exact proof-audit tests
+        run: python -m unittest discover -s scripts/tests -p "test_stage583cz3ah7_287_linear_threshold_proof.py" -v
+      - name: Generate proof certificate
+        run: python scripts/analyze_stage583cz3ah7_287_linear_threshold_proof.py --output artifacts/ah7287-linear-threshold-proof.json
+      - name: Upload proof certificate
+        uses: actions/upload-artifact@v4
+        with:
+          name: ah7287-linear-threshold-proof
+          path: artifacts/ah7287-linear-threshold-proof.json
+          if-no-files-found: error

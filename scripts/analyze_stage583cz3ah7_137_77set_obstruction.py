@@ -18,14 +18,14 @@ def prefix(n: int, kmax: int) -> int:
 
 def generated_77sets_upper_bound(*counts: int) -> int:
     if len(counts) != SLOTS or min(counts) < 0:
-        raise ValueError("require seventy-five nonnegative counts for sizes 2..77")
+        raise ValueError("require seventy-six nonnegative counts for sizes 2..77")
     q = counts[0]
     a = sum(counts[:-1])
     return counts[-1] + prefix(a, 75) + C(q, 76)
 
 def missing_levels_lower_bound(m: int, *counts: int) -> int:
     if len(counts) != SLOTS or m < 1 or min(counts) < 0 or sum(counts) > m:
-        raise ValueError("require seventy-five nonnegative counts with sum<=m and m>=1")
+        raise ValueError("require seventy-six nonnegative counts with sum<=m and m>=1")
     q = counts[0]
     total = sum(C(m, k) for k in range(1, K + 1))
     total -= q + sum(counts[1:])
@@ -58,7 +58,7 @@ def singleton_upper_bound(m: int) -> int:
     return 3 * (1 << (m - 2))
 
 def universal_upper_bound(m: int) -> int:
-    if m < 225:
+    if m < 228:
         raise ValueError("AH.7.137 universal bound is established only for m>=225")
     return max(no_singleton_upper_bound(m), singleton_upper_bound(m))
 
@@ -98,8 +98,8 @@ def main():
       "seventy_seven_set_counting":"A minimal generating subfamily for a 77-set has at most 76 members. If it has 76, all generators are pairs sharing the unique remaining point, hence a star. N77 <= g77 + sum_{r=2}^{75} C(a,r) + C(q,76), a=sum(g2,...,g76), q=g2.",
       "deficit":"D77>=C(m,77)-sum_{r=2}^{75}(76-r)C(m,r).",
       "star_exception":"C(q,76), exactly choosing 76 leaves of the star.",
-      "improvement":"D77-D76=C(m,77)-C(m,76)-sum_{r=2}^{75}C(m,r). First positive at m=225; negative at m=224.",
-      "universal_bound":"mu <= max(2^m-D77,3*2^(m-2)) for m>=225.",
+      "improvement":"D77-D76=C(m,77)-C(m,76)-sum_{r=2}^{75}C(m,r). First positive at m=228; negative at m=227.",
+      "universal_bound":"mu <= max(2^m-D77,3*2^(m-2)) for m>=228.",
       "audit":rows,
       "scope":"structural combinatorial upper bound and finite integer-parameter audit; no sharpness claim"
     }

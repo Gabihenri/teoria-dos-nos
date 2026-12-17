@@ -12,7 +12,7 @@ def valid():
             OrientedArc("arc1", ("port", "N"), ("crossing", "a")),
             OrientedArc("arc2", ("crossing", "b"), ("port", "E")),
             OrientedArc("arc3", ("crossing", "c"), ("port", "S")),
-            OrientedArc("arc4", ("crossing", "d"), ("port", "W")),
+            OrientedArc("arc4", ("port", "W"), ("crossing", "d")),
         ),
     )
 

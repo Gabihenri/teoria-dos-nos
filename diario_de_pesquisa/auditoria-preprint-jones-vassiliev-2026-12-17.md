@@ -84,3 +84,12 @@ Na expressão fechada da família residual com L=2m+1, o único termo de maior e
 Para L=23, grau 51. Isso prova a lei geral **condicionada à recorrência**; não prova a identificação geométrica com o cubo residual do artigo.
 
 A suíte foi ampliada para todos os L ímpares de 1 a 101, verificando grau e coeficiente líder. Arquivo da demonstração: `fundamentals/demonstracao-grau-geral-familia-residual-carmi-cohen-2026-12-17.md`. Commits: prova `b9412efd2fefbaa5726fa9f31db5a5887c715e0f`; teste `a59576097e6e1314338a8d82d6066736ad29c200`. No momento da consulta, ainda não havia workflow run nem status check reportado para o commit de teste; não declarar CI aprovada.
+
+
+## 17/12/2026 — Decomposição da recorrência residual via skein
+
+Foi explicitado o passo local da recorrência fornecido pela revisão externa: (V_1=x^2+x^6-x^8), smoothing fixo (H=-x-x^5), e relação (x^{-2}V_+-x^2V_-=pV_0). Portanto (V_+=x^4V_-+x^2pV_0). Se a troca do crossing marcado cancela por RII até (K_{L-2}), então (V_L=x^4V_{L-2}+C(x)), com
+[
+x^2pH=x^2(x-x^{-1})(-x-x^5)=x^2-x^4+x^6-x^8.
+]
+A identidade foi incluída no script e teste unitário. A redução RII do diagrama trocado ainda não foi reconstruída independentemente; a auditoria externa alerta que a família depende de seed anti-paralelo marcado e não pode ser substituída por crossing arbitrário do braid usual.

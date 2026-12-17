@@ -21,7 +21,7 @@ def _triangle():
 
 def test_triangle_graph_has_one_stable_letter_and_torus_group():
     surfaces, edges = _triangle()
-    result = M.compare_graph(surfaces, edges, [0, 0, 0], [-1, -1, -1])
+    result = M.compare_graph(surfaces, edges, [0, 0, 0], [1, -1, -1])
     assert result["graph"]["cycle_rank"] == 1
     assert result["stable_letters"] == ["t1"]
     assert result["abelianized_rank"] == 2

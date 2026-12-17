@@ -130,3 +130,12 @@ Provou-se que a família tem grau p uniformemente limitado se, e somente se, (D_
 Para o smoothing específico (H=-x-x^5), (D_H=x^2+x^6-x^8-1\ne0), recuperando o crescimento (4m+3). O verificador agora aceita canal de smoothing genérico e inclui teste para o caso do unlink, no qual (R_m=1) para m=0,…,50. Isso fecha a classificação algébrica do mecanismo, não a identificação geométrica do diagrama marcado.
 
 A fonte externa de auditoria explicita o mesmo critério e também a identidade de dois clasps (V_{-+}+V_{+-}=x^{-4}V_{++}+x^4V_{--}-p^2V_{00}). Esta última mostra que quatro estados clasped com graus uniformemente limitados não podem recuperar uma família residual de grau não limitado com coeficientes fixos. Mantemos essa observação como resultado da auditoria externa até reproduzir independentemente os diagramas e as hipóteses geométricas. Fonte: Caleb Barnett, revisão de dependências de 03/11/2026.
+
+
+## 17/12/2026 — CI do critério de smoothing e releitura independente de G2/G4
+
+A execução 50137730192, job 154601683997, terminou com conclusão **success**. O log confirma a execução do verificador algébrico e sete testes unitários aprovados, incluindo o caso H=-(x+x^-1), para o qual a recorrência do anchor unknot permanece R_m=1. A CI certifica o cálculo algébrico, não a realização geométrica.
+
+Foi reaberto o PDF original arXiv:2606.22410v1 e inspecionadas as páginas impressas 45–47. G2, p.45, realmente descreve R3/R1 em cada extremidade e inserção de R2; p.46 mostra a sequência ilustrativa para L=3; p.47 apresenta G3/G4 e G5–G6. A leitura própria confirma o conteúdo textual e a existência das figuras, mas não reconstrói ainda os portos cíclicos e a orientação em cada frame. Assim, a alegação externa de mudança dos quatro clasp signs ainda não foi reproduzida independentemente. G4/C4 também permanece sem transcrição própria de portos. O registro detalhado está em fundamentals/leitura-direta-G2-e-limites-carmi-cohen-2026-12-17.md, seção 8.
+
+Referências primárias: PDF arXiv:2606.22410v1, pp. 45–47. Referência de auditoria externa: Caleb Barnett, revisão de G2 de 31/10/2026. Nenhum resultado desta etapa é contraexemplo à conjectura de detecção do unknot.

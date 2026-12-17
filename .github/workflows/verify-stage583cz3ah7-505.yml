@@ -1,0 +1,41 @@
+name: Verify Stage 583-CZ.3-AH.7.505 S3 Orbit Compression
+run-name: AH.7.505 lossless S3 orbit compression
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/verify_stage583cz3ah7_505_s3_orbit_compression.py"
+      - "scripts/tests/test_stage583cz3ah7_505_s3_orbit_compression.py"
+      - "scripts/verify_stage583cz3ah7_504_s3_boundary_census.py"
+      - ".github/workflows/verify-stage583cz3ah7-505.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  s3-orbit-compression:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify exact S3 orbit reconstruction and byte costs
+        run: python scripts/verify_stage583cz3ah7_505_s3_orbit_compression.py > result.json
+      - name: Publish result summary
+        run: |
+          python - <<'PY'
+          import json, os
+          d=json.load(open("result.json",encoding="utf-8"))
+          with open(os.environ["GITHUB_STEP_SUMMARY"],"a",encoding="utf-8") as f:
+              f.write("## AH.7.505 — lossless S3 orbit encoding\n")
+              for k in ("incidence_classes","s3_orbits","full_support_terms","stored_support_terms","support_term_reduction","full_json_bytes","orbit_json_bytes","full_gzip_bytes","orbit_gzip_bytes","exact_reconstruction"):
+                  f.write(f"- {k}: {d[k]}\n")
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ah505-s3-orbit-compression
+          path: result.json
+          if-no-files-found: error
+      - name: Run AH.505 unit tests
+        run: python scripts/tests/test_stage583cz3ah7_505_s3_orbit_compression.py -v

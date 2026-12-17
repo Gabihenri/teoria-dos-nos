@@ -97,6 +97,6 @@ def main():
     args.output.write_text(json.dumps(result,indent=2)+"\n")
     print(json.dumps({"audited_m":len(rows),
       "parameter_vectors":sum(x["parameter_vectors"] for x in rows),
-      "universal_bounds":[(m,universal_upper_bound(m)) for m in range(90,96)]}))
+      "universal_bounds":[(m,universal_upper_bound(m)) for m in range(93,96)]}))
 if __name__=="__main__":
     main()

@@ -1,7 +1,7 @@
 # Etapa 583-CZ.3-AH.7.71 — obstrução no nível das onze-elementos
 
 **Data:** 17/12/2026  
-**Estado:** LIMITE ESTRUTURAL DEMONSTRADO; AUDITORIA PARAMÉTRICA IMPLEMENTADA; CI PENDENTE.
+**Estado:** LIMITE ESTRUTURAL DEMONSTRADO; CI APROVADA.
 
 ## 1. Configuração
 
@@ -94,7 +94,7 @@ São limites superiores, não máximos atingidos.
 
 ## 7. Auditoria e ressalvas
 
-O script enumera os parâmetros inteiros q,t,u,v,w,x,y,z,r,s com soma ≤m. O workflow audita até m=14, isto é, 4.104.684 vetores no total para m=11,...,14. Os testes incluem as grades até m=12 e o limiar 29/30, além da monotonicidade até m=80.
+O script enumera os parâmetros inteiros q,t,u,v,w,x,y,z,r,s com soma ≤m. A CI aprovou a auditoria até m=14: 4.104.684 vetores no total (m=11: 352.716; m=12: 646.646; m=13: 1.144.066; m=14: 1.961.256). Run `49942920403`, conclusão `success`; artifact `17066430633`, SHA-256 `1fd62cdea61030951be16c3f2d0a3db054a744f880fdae0610930a0c524ab0f9`. Os testes incluem as grades até m=12 e o limiar 29/30, além da monotonicidade até m=80.
 
 Não há alegação de sharpness, classificação dos extremizadores ou prova de que ciclos sejam maximizadores.
 
@@ -105,4 +105,4 @@ Não há alegação de sharpness, classificação dos extremizadores ou prova de
 - `.github/workflows/verify-stage583cz3ah7-71.yml`
 - certificado: `artifacts/ah771-undecuple-obstruction.json`
 
-**Conclusão:** a estrutura da estrela de dez pares produz uma obstrução no décimo primeiro nível e melhora AH.7.70 exatamente a partir de m=30.
+**Conclusão:** a estrutura da estrela de dez pares produz uma obstrução no décimo primeiro nível e melhora AH.7.70 exatamente a partir de m=30. Homologação computacional concluída; a auditoria finita não substitui a demonstração estrutural.

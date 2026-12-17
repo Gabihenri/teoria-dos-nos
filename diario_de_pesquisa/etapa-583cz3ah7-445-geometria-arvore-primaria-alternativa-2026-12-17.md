@@ -61,3 +61,14 @@ Foi aplicada memoização em processo ao verificador AH.420 e ao seletor AH.421,
 Commits de implementação: `7f875d47a93d4a0d94b3c3232cefe4abd78aad25` (memoização) e `46aa731d1292285872bd2e94adb61ed1d8337b5c` (limite de execução).
 
 A execução original `50087993727` avançou do cálculo integral para os testes unitários; duas execuções com a otimização foram iniciadas pelos commits subsequentes (`50088660958` e `50088668252`). Nenhuma delas está homologada neste registro. O resultado científico permanece pendente até a conclusão integral e aprovação dos testes.
+
+
+## Otimização adicional da cadeia de dependências — 17/12/2026
+
+A inspeção estática da cadeia AH.445 → AH.429 → AH.428 → AH.427/AH.425 revelou que os módulos eram carregados em instâncias independentes. Assim, AH.420, AH.421 e os censos de perturbações podiam ser recalculados por caminhos transitivos distintos dentro do mesmo processo.
+
+A implementação AH.445 agora compartilha explicitamente as instâncias AH.420/AH.421 e injeta AH.425 compartilhada na AH.427 utilizada pela AH.428. Também aplica memoização aos resultados determinísticos de AH.425, AH.427, AH.428 e AH.429, além das verificações AH.420/AH.421 já memoizadas. O objetivo é evitar duplicação de cálculos idênticos sem alterar algoritmos, dados de entrada, critérios lexicográficos, resíduos ou regras de classificação.
+
+Commit: `568a7fb5c899118d861958681eafd75f3b677de0`.
+
+Esta alteração ainda precisa de validação integral pela CI. Não constitui, por si só, evidência de aceleração suficiente nem homologação dos resultados AH.445.

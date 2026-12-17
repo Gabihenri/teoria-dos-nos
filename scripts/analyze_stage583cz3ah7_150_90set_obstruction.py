@@ -18,14 +18,14 @@ def prefix(n: int, kmax: int) -> int:
 
 def generated_90sets_upper_bound(*counts: int) -> int:
     if len(counts) != SLOTS or min(counts) < 0:
-        raise ValueError("require eighty-eight nonnegative counts for sizes 2..89")
+        raise ValueError("require eighty-nine nonnegative counts for sizes 2..90")
     q = counts[0]
     a = sum(counts[:-1])
-    return counts[-1] + prefix(a, 87) + C(q, 89)
+    return counts[-1] + prefix(a, 88) + C(q, 89)
 
 def missing_levels_lower_bound(m: int, *counts: int) -> int:
     if len(counts) != SLOTS or m < 1 or min(counts) < 0 or sum(counts) > m:
-        raise ValueError("require eighty-eight nonnegative counts with sum<=m and m>=1")
+        raise ValueError("require eighty-nine nonnegative counts with sum<=m and m>=1")
     q = counts[0]
     total = sum(C(m, k) for k in range(1, K + 1))
     total -= sum(counts)
@@ -95,11 +95,11 @@ def main():
     rows=audit_parameters(args.min_m,args.max_m)
     result={
       "stage":"AH.7.150",
-      "ninety_set_counting":"A minimal generating subfamily for an 90-set has at most 89 members. If it has 89, all generators are pairs sharing the unique remaining point, hence a star. N90 <= g90 + sum_{r=2}^{87} C(a,r) + C(q,89), a=sum(g2,...,g89), q=g2.",
-      "deficit":"D90>=C(m,90)-sum_{r=2}^{87}(89-r)C(m,r).",
+      "ninety_set_counting":"A minimal generating subfamily for a 90-set has at most 89 members. If it has 89, all generators are pairs sharing the unique remaining point, hence a star. N90 <= g90 + sum_{r=2}^{88} C(a,r) + C(q,89), a=sum(g2,...,g89), q=g2.",
+      "deficit":"D90>=C(m,90)-sum_{r=2}^{88}(89-r)C(m,r).",
       "star_exception":"C(q,89), exactly choosing 89 leaves of the star.",
-      "improvement":"D90-D90=C(m,90)-C(m,89)-sum_{r=2}^{87}C(m,r). First positive at m=267; negative at m=266.",
-      "threshold_ratio":{"m263":"-3145162758564376033786025071737346934736292658650478731006676747/2356168331667116780024011212326685436580145690326859035873265938500","m264":"35737985913828583012587298601381943753981176571717995487155994741967/3725061740908597335787447029353421217768583246613947103846447049923840"},
+      "improvement":"D90-D89=C(m,90)-C(m,89)-sum_{r=2}^{87}C(m,r). First positive at m=267; negative at m=266.",
+      "threshold_ratio":{"m266":"-1133043315797737859597143162411656052683013311769287812238502737521/866921794961422837071623825612825159673056058863062740462461433539280","m267":"29095862736433341630490644267290407867788244441227063485714119383927/3061718618112462478611198935482860664959332322396778117909675148225740"},
       "universal_bound":"mu <= max(2^m-D90,3*2^(m-2)) for m>=267.",
       "audit":rows,
       "scope":"structural combinatorial upper bound and finite integer-parameter audit; no sharpness claim"

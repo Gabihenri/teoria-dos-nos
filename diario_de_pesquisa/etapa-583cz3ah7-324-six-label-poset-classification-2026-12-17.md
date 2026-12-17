@@ -43,3 +43,7 @@ A próxima investigação deve incorporar informação que o poset abstrato igno
 \]
 
 **Estado:** classificação abstrata demonstrada; realizabilidade de seis ou sete rótulos permanece em aberto.
+
+## 6. CI
+
+A execução GitHub Actions [50033560148](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50033560148) concluiu com sucesso. O passo de classificação exata e o passo de testes terminaram sem falhas; o job `exact-classification` ficou com conclusão `success`. A execução cobre o script e os testes desta etapa no commit que adicionou o workflow e o diário. As atualizações posteriores dos índices são documentais.

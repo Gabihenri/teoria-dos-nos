@@ -31,13 +31,13 @@ class TestExceptionScenarioAlignment(unittest.TestCase):
             {"edges": [[0, 1], [4, 5]], "deltas": [1, 1],
              "mst_cost_interaction": 0, "secondary_interaction": -6},
             {"edges": [[2, 3], [4, 5]], "deltas": [1, 1],
-             "mst_cost_interaction": 0, "secondary_interaction": 2},
-            {"edges": [[2, 3], [4, 5]], "deltas": [-1, -1],
              "mst_cost_interaction": 0, "secondary_interaction": 0},
+            {"edges": [[2, 3], [4, 5]], "deltas": [-1, -1],
+             "mst_cost_interaction": 0, "secondary_interaction": 2},
         ]
         result = compare_aligned_scenarios(pairing, records)
-        self.assertEqual(result["scenario_equal_count"], 0)
-        self.assertEqual(result["scenario_different_count"], 2)
+        self.assertEqual(result["scenario_equal_count"], 1)
+        self.assertEqual(result["scenario_different_count"], 1)
         rows = result["comparisons"][0]["scenarios"]
         self.assertEqual(rows[0]["exchanged_edge_delta"], -1)
         self.assertEqual(rows[1]["exchanged_edge_delta"], 1)

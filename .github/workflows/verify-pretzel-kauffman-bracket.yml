@@ -1,4 +1,4 @@
-name: Verify P(-3,5,7) Kauffman bracket
+name: Verify normalized Jones polynomial P(-3,5,7)
 
 on:
   push:
@@ -15,14 +15,14 @@ on:
   workflow_dispatch:
 
 jobs:
-  exact-bracket:
+  exact-bracket-and-jones:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Compute exact Laurent bracket
+      - name: Compute exact bracket and normalized Jones polynomial
         run: python scripts/verify_pretzel_kauffman_bracket.py
       - name: Unit tests
         run: python -m unittest scripts.tests.test_pretzel_kauffman_bracket -v

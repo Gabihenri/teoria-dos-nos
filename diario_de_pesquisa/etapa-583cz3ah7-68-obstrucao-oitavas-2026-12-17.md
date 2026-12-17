@@ -1,7 +1,7 @@
 # Etapa 583-CZ.3-AH.7.68 — obstrução no nível das oitavas
 
 **Data:** 17/12/2026  
-**Estado:** LIMITE ESTRUTURAL DEMONSTRADO; AUDITORIA PARAMÉTRICA IMPLEMENTADA; CI PENDENTE.
+**Estado:** LIMITE ESTRUTURAL DEMONSTRADO; AUDITORIA PARAMÉTRICA ATÉ m=25 APROVADA; CI APROVADA (run 49941855970).
 
 ## 1. Configuração
 
@@ -115,5 +115,7 @@ Não há alegação de sharpness, classificação dos extremizadores ou prova de
 - `scripts/tests/test_stage583cz3ah7_68_octuple_obstruction.py`
 - `.github/workflows/verify-stage583cz3ah7-68.yml`
 - certificado: `artifacts/ah768-octuple-obstruction.json`
+
+**CI:** run 49941855970 concluído com sucesso; testes e auditoria paramétrica até m=25 aprovados. Artifact `ah768-octuple-obstruction`, ID `17064108826`, SHA-256 `d041c3139a67648b505f48c01339c377ed22b9a43c1f12d12e13dc3627bcd226`.
 
 **Conclusão:** a classificação das subfamílias mínimas de sete geradores produz uma obstrução no oitavo nível e melhora o déficit anterior a partir de m=21.

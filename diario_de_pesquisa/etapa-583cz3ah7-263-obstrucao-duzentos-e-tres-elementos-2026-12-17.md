@@ -1,7 +1,7 @@
 # Etapa 583-CZ.3-AH.7.263 — obstrução no nível dos conjuntos de 203 elementos
 
 **Data:** 17/12/2026  
-**Estado:** implementação e auditoria exata preparadas; homologação computacional pendente; conclusão estrutural permanece condicional.
+**Estado:** homologada computacionalmente; conclusão estrutural permanece condicional.
 
 ## Diferença consecutiva
 
@@ -56,3 +56,14 @@ A CI verifica a implementação e a aritmética inteira codificada. Não prova a
 ## Homologação
 
 Aguardar CI, artefato, identificador da execução e digest SHA-256 antes de marcar a etapa como homologada.
+
+## Homologação computacional
+
+- Execução principal: [CI 50001167513](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50001167513): **completed / success**.
+- Execução de validação após o registro do diário e índice: [CI 50001173385](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50001173385): **completed / success**.
+- Cinco testes aprovados; certificado JSON gerado e artefato carregado nas duas execuções.
+- Artefatos: `ah7263-203set-obstruction`, IDs `17091136942` e `17090692847`.
+- SHA-256 da execução principal: `8988137425f9ef286f84be3c4ec6fe1f84d19a5fb190ff591a1727faf1d51b2a`.
+- SHA-256 da execução de validação: `10afe461beeb15b109fa4adace2a27810a69643e719ec6c828c851217eb69bd2`.
+
+A homologação certifica os testes e o cálculo exato implementado; não substitui a prova da extensão dos lemas estruturais.

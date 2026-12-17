@@ -12,7 +12,8 @@ def test_hall_slack_on_explicit_5x5_witness():
     result = MODULE.hall_slacks(fibres)
     assert result["D"] == 7
     assert result["P"] == 12
-    assert result["minimum_slack"] == 5
+    assert result["minimum_slack"] == 1
+    assert result["minimum_subsets"] == [96]
     assert result["tight_subset_count"] == 0
 
 

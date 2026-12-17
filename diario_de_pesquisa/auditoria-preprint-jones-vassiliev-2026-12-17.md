@@ -216,3 +216,12 @@ A revisão identificou duas lacunas na primeira versão do verificador: crossing
 Foram adicionados três testes negativos para reutilização de crossing, remoção indevida do residual e quantidade incorreta de portos. Isso amplia a verificação de consistência dos dados fornecidos, mas não verifica a geometria que originou os dados.
 
 A consulta ao GitHub não retornou execução CI nem status associado aos commits. A execução dos testes continua pendente; não registrar como homologado.
+
+
+## 17/12/2026 — Lema condicional: smoothing comuta com cancelamentos RII disjuntos
+
+Foi formalizado um lema elementar de tangles orientados: uma sequência de remoções RII suportadas em discos disjuntos do crossing residual comuta com o smoothing orientado nesse crossing, relativamente à fronteira.
+
+A prova usa apenas a localidade das isotopias RII: como cada movimento é identidade na vizinhança do disco de smoothing, aplicar o smoothing antes ou depois produz tangles equivalentes. Isso isola a primeira passagem usada em G7.
+
+A aplicação ao artigo de Carmi–Cohen é condicional: exige que G5–G6 forneçam cancelamentos RII reais, fixos, disjuntos do crossing residual e relativos à mesma fronteira orientada. O transporte posterior do smoothing através do bloco anti-paralelo ainda depende do Lema 6.6 e da geometria G4–G6. Portanto, não há homologação de G5–G7.

@@ -1,0 +1,49 @@
+# Etapa 583-CZ.3-AH.7.476 — redução a contagens brutas de fronteira
+
+**Data:** 17/12/2026  
+**Frente:** Teoria dos Nós  
+**Branch:** `main`
+
+## Pergunta
+
+A decomposição assinada AH.475 pode ser expressa diretamente por números de arestas do grafo, sem enumerar separadamente os acordes comuns?
+
+## Enunciado proposto
+
+Considere a troca (T'=T-f+g), mantendo (e) na árvore. Após remover (e) e (f), nomeie os componentes (U,W,B) de modo que:
+- (e) liga (U) a (B);
+- (f) liga (U) a (W);
+- (g) liga (W) a (B).
+
+Denote por (E(X,Y)) o conjunto de arestas do grafo auxiliar com uma ponta em (X) e outra em (Y). A identidade AH.475 implica:
+[
+Delta m=(|E(W,B)|-1)-(|E(U,W)|-1)
+=oxed{|E(W,B)|-|E(U,W)|}.
+]
+
+A subtração de uma unidade em cada termo decorre das arestas trocadas: (g) é o acorde antigo W-B e (f) é o acorde novo U-W. As demais arestas da árvore não atravessam esses pares de componentes.
+
+## Consequência estrutural
+
+O sinal é determinado pela comparação entre duas fronteiras bipartidas do grafo auxiliar:
+- positivo se a fronteira W-B tem mais arestas que U-W;
+- nulo se têm a mesma cardinalidade;
+- negativo se U-W tem mais arestas que W-B.
+
+Isso remove a necessidade de filtrar explicitamente o conjunto de acordes comuns. Ainda é necessário conhecer a partição induzida pela árvore e as duas contagens de fronteira.
+
+## Auditoria
+
+O verificador AH.476 reconta as arestas brutas entre W-B e U-W em cada testemunha, confirma a configuração das arestas da árvore e compara a diferença com a variação observada do funcional secundário.
+
+- Verificador: `scripts/verify_stage583cz3ah7_476_raw_boundary_sensitivity.py`
+- Testes: `scripts/tests/test_stage583cz3ah7_476_raw_boundary_sensitivity.py`
+- Workflow: `.github/workflows/verify-stage583cz3ah7-476.yml`
+
+## Limites epistemológicos
+
+A afirmação é combinatória, condicionada à troca e à rotulagem dos três componentes. Não é invariante topológico de nó ou enlace. O censo e os testes precisam passar antes da homologação.
+
+## Homologação
+
+Pendente de cálculo, artefato, testes e CI verde.

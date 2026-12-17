@@ -44,3 +44,8 @@ Pendente de cálculo, artefato, testes e CI verde.
 ## Correção de implementação
 
 A primeira execução da CI `50112482870` falhou na checagem de simetria do histograma triangular por uma conversão de tipo (`str` para `int`) no cálculo das chaves opostas. A lógica matemática e os dados de entrada não foram a causa. O verificador foi corrigido no commit `110c96aa329f5351237990c44e3f7efbd11c280d`; a reexecução após a correção ainda precisa ser concluída para homologação.
+
+
+## Homologação
+
+**Homologada** na execução `50113833993`, concluída com sucesso. O verificador corrigido classificou as 1.860.912 testemunhas em nove padrões de incidência; as nove classes contêm sinais negativo, nulo e positivo, e a classe triangular mantém histograma simétrico. Artefato `ah474-endpoint-incidence-patterns` publicado e testes unitários aprovados.

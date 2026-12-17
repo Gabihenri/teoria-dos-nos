@@ -1,7 +1,7 @@
 # Etapa 583-CZ.3-AH.7.75 — obstrução no nível dos conjuntos de quinze elementos
 
 **Data:** 17/12/2026  
-**Estado:** LIMITE ESTRUTURAL DEMONSTRADO; AUDITORIA PARAMÉTRICA IMPLEMENTADA; CI PENDENTE.
+**Estado:** HOMOLOGADA — CI concluída com sucesso.
 
 ## 1. Configuração
 
@@ -100,4 +100,4 @@ Não há alegação de sharpness, classificação dos extremizadores ou prova de
 - `.github/workflows/verify-stage583cz3ah7-75.yml`
 - certificado: `artifacts/ah775-quindecuple-obstruction.json`
 
-**Conclusão:** o caso excepcional de quatorze geradores é uma estrela de quatorze pares; a obstrução de nível quinze melhora AH.7.74 a partir de m=42. Homologação depende da CI.
+**Homologação CI:** workflow run `49944655429`, conclusão `success`; testes, auditoria paramétrica e upload aprovados. Foram auditados 14.115.100 vetores (m=11: 4.457.400; m=12: 9.657.700). Artefato `17067445731`, SHA-256 `2ff1ffb2dfb566082debb26b3af767591a6206a935fee03041934a2b60feece1`.\n\n**Conclusão:** o caso excepcional de quatorze geradores é uma estrela de quatorze pares; a obstrução de nível quinze melhora AH.7.74 a partir de m=42. Etapa homologada.

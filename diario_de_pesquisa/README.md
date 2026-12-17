@@ -1,4 +1,4 @@
-- [Etapa 583-CZ.3-AH.7.368 — certificado de colagem reversora de fronteiras ribbon — 17/12/2026](etapa-583cz3ah7-368-boundary-gluing-certificate-2026-12-17.md) — certificado topológico de colagem; CI pendente.
+- [Etapa 583-CZ.3-AH.7.368 — certificado de colagem reversora de fronteiras ribbon — 17/12/2026](etapa-583cz3ah7-368-boundary-gluing-certificate-2026-12-17.md) — certificado topológico de colagem; CI aprovada (9 testes).
 - [Etapa 583-CZ.3-AH.7.367 — patches ribbon e ciclos genuínos de fronteira — 17/12/2026](etapa-583cz3ah7-367-ribbon-patch-boundaries-2026-12-17.md) — modelo direto de patches ribbon; CI aprovada (7 testes).
 - [Etapa 583-CZ.3-AH.7.366 — reconstrução de mapa ribbon a partir de cellulação fechada — 17/12/2026](etapa-583cz3ah7-366-ribbon-reconstruction-2026-12-17.md) — reconstrução de rotações para a fixture esférica; CI aprovada (6 testes).
 - [Etapa 583-CZ.3-AH.7.365 — quociente explícito de cellulações na fronteira — 17/12/2026](etapa-583cz3ah7-365-cellulation-quotient-2026-12-17.md) — colagem celular com orientação das faces corrigida; CI pendente.

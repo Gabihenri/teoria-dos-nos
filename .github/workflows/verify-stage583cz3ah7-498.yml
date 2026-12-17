@@ -1,0 +1,44 @@
+name: Verify Stage 583-CZ.3-AH.7.498 Sparse Combinadic
+run-name: AH.7.498 sparse histogram combinadic ranking
+on:
+  push:
+    branches: [main]
+    paths:
+      - "fundamentals/protocol-sparse-combinadic-histograms.md"
+      - "scripts/verify_stage583cz3ah7_498_sparse_combinadic.py"
+      - "scripts/tests/test_stage583cz3ah7_498_sparse_combinadic.py"
+      - ".github/workflows/verify-stage583cz3ah7-498.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  sparse-combinadic:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify sparse histogram combinadic encoding
+        run: python scripts/verify_stage583cz3ah7_498_sparse_combinadic.py > result.json
+      - name: Publish result summary
+        run: |
+          python - <<'PY'
+          import json, os
+          d=json.load(open("result.json",encoding="utf-8"))
+          lines=["## AH.7.498 — sparse combinadic ranking",
+                 f"- Fixtures: {d['fixtures_checked']}",
+                 f"- Exhaustive histograms: {d['exhaustive_histograms_checked']}",
+                 f"- Exact reconstruction: {d['exact_reconstruction']}",
+                 f"- Scope: {d['scope']}"]
+          with open(os.environ["GITHUB_STEP_SUMMARY"],"a",encoding="utf-8") as f:
+              f.write("\n".join(lines)+"\n")
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ah498-sparse-combinadic
+          path: result.json
+          if-no-files-found: error
+      - name: Run AH.498 unit tests
+        run: python scripts/tests/test_stage583cz3ah7_498_sparse_combinadic.py -v

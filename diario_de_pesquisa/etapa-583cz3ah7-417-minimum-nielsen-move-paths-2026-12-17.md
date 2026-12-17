@@ -54,3 +54,17 @@ A soma cai em 192 movimentos, aproximadamente 44,2%, em relação ao transporte 
 **Interpretação:** no grafo finito ponderado, Dijkstra encontrou caminhos de custo mínimo e o replay confirmou que cada caminho leva exatamente à tupla-alvo; suas inversas também recuperam a origem. O resultado é ótimo somente entre caminhos compostos pelas 18 arestas certificadas. Não demonstra minimalidade entre todas as palavras em geradores Nielsen de `Aut(F5)`.
 
 Execução: https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50070432614
+
+## Auditoria corretiva do comparador da árvore
+
+Na revisão posterior à primeira homologação, foi detectado que a métrica inicialmente chamada de custo do caminho da árvore era, na realidade, o custo do passeio `origem → raiz → destino`. Esse passeio é válido, mas repete o prefixo comum das rotas raiz-vértice e pode ser mais caro que o caminho simples único da árvore geradora.
+
+O script foi corrigido para:
+1. obter as sequências de vértices dos dois caminhos enraizados;
+2. identificar e cancelar o prefixo comum até o ancestral comum mais baixo;
+3. reconstruir o caminho simples único na árvore;
+4. somar os pesos das arestas desse caminho e comparar com Dijkstra.
+
+Assim, os números anteriormente registrados de **434** e **36 melhorias** referem-se à comparação com o passeio via raiz e ficam **substituídos** pelos resultados da execução corretiva. A primeira CI continua provando os caminhos mínimos no grafo ponderado, mas a estatística comparativa deve ser lida somente após a nova CI.
+
+Código corretivo: commit `b52edb6`; testes ajustados: `fb86d70`; workflow corretivo: `9bbe11f`. Execução corretiva: https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50070840961. O script principal terminou com sucesso; a etapa de testes pytest ainda estava em andamento na última consulta.

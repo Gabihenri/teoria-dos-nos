@@ -34,3 +34,16 @@ Se aprovado, o resultado certifica o grupóide par dos oito objetos canônicos: 
 - `.github/workflows/verify-stage583cz3ah7-415.yml`
 
 Resultado e CI aguardando execução.
+
+## Resultado homologado
+
+Workflow `50069618609` concluído com sucesso:
+- Objetos (bases canônicas): **8**.
+- Transportes para todos os pares ordenados: **64/64**.
+- Transportes não identidade: **56**.
+- Verificações de ida e inversa: **64/64**.
+- Verificações de composição em todos os triplos: **512/512**.
+- Todas as composições coincidem com o transporte direto: sim.
+- Testes automatizados: **2 passed**.
+
+**Conclusão:** os oito objetos canônicos formam, no escopo da fixture e dos mapas certificados, um grupóide de transporte Nielsen equivalente ao grupóide par: para cada par ordenado há um transporte explícito, sua inversa é exata e a composição em qualquer objeto intermediário coincide com o transporte direto. Isso não identifica o grupóide com todo \\(\\mathrm{Aut}(F_5)\\) e não classifica bases não incluídas no conjunto finito.

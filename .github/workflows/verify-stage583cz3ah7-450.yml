@@ -1,0 +1,26 @@
+name: Verify Stage 583-CZ.3-AH.7.450 Common-Companion Pairing
+run-name: AH.7.450 certify common-companion pairing
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/verify_stage583cz3ah7_450_common_companion_pairing.py"
+      - "scripts/tests/test_stage583cz3ah7_450_common_companion_pairing.py"
+      - "scripts/verify_stage583cz3ah7_446_pair_class_transitions.py"
+      - ".github/workflows/verify-stage583cz3ah7-450.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  common-companion-pairing:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Certify common-companion pairing
+        run: python scripts/verify_stage583cz3ah7_450_common_companion_pairing.py
+      - name: Run common-companion pairing tests
+        run: python -m unittest scripts/tests/test_stage583cz3ah7_450_common_companion_pairing.py -v

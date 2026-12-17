@@ -31,3 +31,8 @@ Codificar em uma variável não significa comprimir: o número de coeficientes n
 - Testes: \`scripts/tests/test_stage583cz3ah7_492_lossless_radix_encoding.py\`
 - Workflow: \`.github/workflows/verify-stage583cz3ah7-492.yml\`
 - Estado: pendente de CI, artefato e testes.
+
+
+## Homologação
+
+**Homologada** na CI \`50123266757\`: [execução](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50123266757). Todos os steps, incluindo os três testes unitários, terminaram com sucesso. O artefato \`ah492-lossless-radix-encoding\` foi baixado e inspecionado: 828.696 trocas válidas, oito classes, 348 chaves de suporte, \(M_X=M_Y=9\), base radix \(B=10\), expoente máximo 93, decodificação exata e preservação das multiplicidades. Nenhuma colisão foi observada.

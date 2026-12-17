@@ -43,3 +43,12 @@ def test_face_walk_validation():
     a["faces"]=[[("ae0",1),("ae2",1),("ae1",1)]]
     with pytest.raises(ValueError,match="closed oriented walk"):
         M.validate_surface(a)
+
+
+def test_glued_face_boundary_orientation_is_reversed_on_second_patch():
+    a,b=M.square_disk("a"),M.square_disk("b")
+    r=M.glue_cellulations(a,b,a["boundary_cycles"][0],b["boundary_cycles"][0])
+    first=r["face_boundaries"][0]
+    second=r["face_boundaries"][1]
+    assert [sign for _,sign in first] == [1,1,1,1]
+    assert [sign for _,sign in second] == [-1,-1,-1,-1]

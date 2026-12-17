@@ -78,10 +78,11 @@ def _change_map(surface, source_tree, target_tree):
     return mapping
 
 
-def _based_cell_loop(surface, tree, cyclic_edges, start_vertex):
+def _based_cell_loop(surface, tree, cyclic_edges, start_vertex, connector_tree):
     root = min(surface["vertices"], key=repr)
     _generators, index = _basis(surface, tree)
-    connector = AH392._tree_path(surface, tree, root, start_vertex)
+    # Keep the geometric path from the global local-basepoint fixed while changing bases.
+    connector = AH392._tree_path(surface, connector_tree, root, start_vertex)
     walk = list(connector) + list(cyclic_edges)
     walk.extend((edge, -sign) for edge, sign in reversed(connector))
     return _path_image(walk, index)
@@ -132,13 +133,14 @@ def _audit_surface(surface, vertex_index):
                 f"surface {vertex_index}: A->B after B->A fails on generator {generator}"
             )
 
+    connector_tree = AH392.spanning_tree(surface, reverse=False)
     face_checks = []
     for face_index, face in enumerate(surface["faces"]):
         start_edge, start_sign = face[0]
         u, v = surface["edges"][start_edge]
         start_vertex = u if start_sign == 1 else v
-        word_a = _based_cell_loop(surface, tree_a, _face_walk(face), start_vertex)
-        word_b = _based_cell_loop(surface, tree_b, _face_walk(face), start_vertex)
+        word_a = _based_cell_loop(surface, tree_a, _face_walk(face), start_vertex, connector_tree)
+        word_b = _based_cell_loop(surface, tree_b, _face_walk(face), start_vertex, connector_tree)
         if _substitute(word_a, phi) != word_b:
             raise AssertionError(
                 f"surface {vertex_index}: face {face_index} not transported exactly"
@@ -149,8 +151,8 @@ def _audit_surface(surface, vertex_index):
     for boundary_index, component in enumerate(surface["boundary_components"]):
         walk = _boundary_walk(surface, component)
         start_vertex = component["vertices"][0]
-        word_a = _based_cell_loop(surface, tree_a, walk, start_vertex)
-        word_b = _based_cell_loop(surface, tree_b, walk, start_vertex)
+        word_a = _based_cell_loop(surface, tree_a, walk, start_vertex, connector_tree)
+        word_b = _based_cell_loop(surface, tree_b, walk, start_vertex, connector_tree)
         if _substitute(word_a, phi) != word_b:
             raise AssertionError(
                 f"surface {vertex_index}: boundary {boundary_index} not transported exactly"

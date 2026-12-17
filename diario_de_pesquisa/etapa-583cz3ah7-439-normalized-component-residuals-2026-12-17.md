@@ -35,7 +35,7 @@ Reutilizar os perfis exatos AH.7.435 e as transformações de suporte/incidênci
 
 ## Estado
 
-Implementação publicada; aguardando CI. Resultados numéricos e comparação entre componentes só serão registrados após execução integral.
+CI `50085382131` concluída com sucesso: cálculo integral e testes unitários aprovados. A etapa AH.7.439 está homologada quanto à execução e às verificações de conservação. Os valores calculados devem ser lidos no artefato de saída da execução; não foram transcritos neste diário nesta atualização.
 
 ## Escopo
 

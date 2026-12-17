@@ -1,0 +1,48 @@
+name: Verify Stage 583-CZ.3-AH.7.493 Fixed Width Key Cost
+run-name: AH.7.493 fixed-width key cost
+on:
+  push:
+    branches: [main]
+    paths:
+      - "fundamentals/proposition-fixed-width-radix-key-cost.md"
+      - "scripts/verify_stage583cz3ah7_493_fixed_width_key_cost.py"
+      - "scripts/tests/test_stage583cz3ah7_493_fixed_width_key_cost.py"
+      - "scripts/verify_stage583cz3ah7_492_lossless_radix_encoding.py"
+      - ".github/workflows/verify-stage583cz3ah7-493.yml"
+  workflow_dispatch:
+concurrency:
+  group: ah493-fixed-width-key-cost
+  cancel-in-progress: true
+permissions:
+  contents: read
+jobs:
+  key-cost:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Audit fixed-width key cost
+        run: python scripts/verify_stage583cz3ah7_493_fixed_width_key_cost.py > result.json
+      - name: Publish result summary
+        run: |
+          python - <<'PY'
+          import json, os
+          d=json.load(open("result.json",encoding="utf-8"))
+          lines=["## AH.7.493 — fixed-width key cost",
+                 f"- Bivariate key: {d['bivariate_fixed_width_bits_per_key']} bits",
+                 f"- Radix key: {d['radix_fixed_width_bits_per_key']} bits",
+                 f"- Saved payload: {d['total_saved_bits']} bits ({d['total_saved_bytes_equivalent']} bytes equivalent)",
+                 f"- Scope: {d['claim_scope']}"]
+          with open(os.environ["GITHUB_STEP_SUMMARY"],"a",encoding="utf-8") as f:
+              f.write("\n".join(lines)+"\n")
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ah493-fixed-width-key-cost
+          path: result.json
+          if-no-files-found: error
+      - name: Run AH.493 unit tests
+        run: python scripts/tests/test_stage583cz3ah7_493_fixed_width_key_cost.py -v

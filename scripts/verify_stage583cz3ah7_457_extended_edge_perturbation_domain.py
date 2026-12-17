@@ -40,6 +40,7 @@ def _complete_signature(rows):
 
 def verify():
     vertices, weights, baseline, selected_base = AH456._baseline()
+    records = AH456._precompute_tree_response(vertices, weights)
     by_edge = {}
     excluded = []
     scenario_count = 0
@@ -55,9 +56,9 @@ def verify():
                     "reason": "perturbed weight must remain strictly positive",
                 })
                 continue
-            changed = dict(weights)
-            changed[edge] = new_weight
-            result = AH425._enumerate(vertices, changed)
+            result = AH456._enumerate_perturbation(
+                vertices, weights, records, edge, delta
+            )
             winners = [tuple(tuple(pair) for pair in tree)
                        for tree in result["selected_trees"]]
             rows.append({

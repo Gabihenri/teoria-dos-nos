@@ -65,3 +65,10 @@ O verificador reenumera as fibras completas de 1024 subconjuntos, as partes exte
 ## 6. Limite e próximo problema
 
 A estrutura atual não reduz o máximo. O próximo passo útil é identificar hipóteses geométricas ou combinatórias independentes que excluam a realização simultânea de todos os subconjuntos não vazios de \(B_i\), sem simplesmente impor um limite de cardinalidade.
+
+
+## 7. Homologação CI
+
+A execução [50039437284](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50039437284) concluiu com sucesso. O verificador reenumerou as 1024 partes da família e confirmou a fibra inferior, a fibra superior, a totalidade dos geradores externos admissíveis, as testemunhas privadas, os sete vértices essenciais, a conectividade e a realização dos sete rótulos. Os quatro testes passaram.
+
+**AH.7.342 homologada pela CI.** A conclusão de sharpness decorre da cota geral e da testemunha explícita AH.7.335; a CI certifica a instância e as verificações implementadas.

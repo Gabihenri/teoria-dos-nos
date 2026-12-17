@@ -85,3 +85,11 @@ A suíte cobre contagens de células, palavras de incidência, mapas reversores 
 ## CI
 
 A homologação computacional depende das execuções do workflow AH.7.373. Não declarar homologação antes da aprovação das verificações e dos testes.
+
+
+## Homologação computacional
+
+- [Execução 50049312738](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50049312738) — sucesso.
+- [Execução 50049352276](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50049352276) — sucesso, após o registro do diário.
+- O verificador principal e a suíte de testes foram concluídos sem falhas nas duas execuções.
+- Escopo homologado: apresentação CW poligonal e reconstrução da fronteira nos exemplos disco, anel e toro; não equivale a uma prova automatizada de regularidade CW nem cobre ainda colagem arbitrária entre patches.

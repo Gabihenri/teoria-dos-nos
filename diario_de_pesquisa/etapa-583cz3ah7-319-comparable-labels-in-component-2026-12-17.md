@@ -150,3 +150,8 @@ Artefatos:
 A próxima etapa AH.7.320 deve estudar limites e construções para o número de rótulos numa componente em função de \(|B_i|\), começando pela busca de um poset residual de quatro ou mais elementos.
 
 A conjectura principal e \(P\ge D\) permanecem abertas.
+
+
+## 9. Homologação CI
+
+A execução **50031669941** concluiu com sucesso no commit do diário: busca determinística, recálculo do certificado exato e testes unitários aprovados. A execução anterior **50031627483** também passou após a inclusão do verificador independente e dos testes. O certificado da testemunha, portanto, foi validado por execução reproduzível no GitHub Actions.

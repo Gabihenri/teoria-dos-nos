@@ -97,3 +97,14 @@ A enumeração exaustiva certifica a afirmação finita 5×5; não prova a conje
 ## 7. Próximo problema
 
 Investigar se a obstrução (C_4) admite uma prova local geral: a partir de dois geradores que compartilham dois elementos, construir uma injeção ou emparelhamento entre covers mínimos que force perda quantitativa. Em paralelo, buscar uma caracterização adicional das famílias lineares que atingem igualdade, usando os perfis de grau e o posto cíclico das 16 classes.
+
+## 8. Homologação
+
+A revalidação da CI [50012945601](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50012945601) foi concluída com sucesso após a inclusão das verificações de linearidade e da obstrução não linear. O programa compilou, percorreu as 28.629.151 famílias candidatas, validou as identidades e publicou o certificado.
+
+- Artefato: `ah7289-exact-5x5-census`
+- ID: `17096717868`
+- SHA-256: `970c1ac07e2ed547f674d099eec80e6ede88c6149de1a5cde3d63d696f318acb`
+- Commit de código e workflow auditado: `b2c6925ce6bba9d52efee3e7131143210128e0cf`
+
+A aprovação da CI valida a execução e os invariantes codificados; a interpretação matemática permanece restrita ao universo finito 5×5.

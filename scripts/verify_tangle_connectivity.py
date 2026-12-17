@@ -24,18 +24,20 @@ def validate(data: object) -> list[str]:
 
     errors: list[str] = []
     crossing_ids = [c.get("id") for c in crossings if isinstance(c, dict)]
+    crossing_ids = [c.get("id") for c in crossings if isinstance(c, dict)]
     if len(crossing_ids) != len(crossings) or not all(
         isinstance(x, str) and x.strip() for x in crossing_ids
     ):
         errors.append("every crossing needs a non-empty string ID")
-    if len(crossing_ids) != len(set(crossing_ids)):
+    elif len(crossing_ids) != len(set(crossing_ids)):
         errors.append("crossing IDs must be unique")
+
     port_ids = [p.get("id") for p in ports if isinstance(p, dict)]
     if len(port_ids) != len(ports) or not all(
         isinstance(x, str) and x.strip() for x in port_ids
     ):
         errors.append("every boundary port needs a non-empty string ID")
-    if len(port_ids) != len(set(port_ids)):
+    elif len(port_ids) != len(set(port_ids)):
         errors.append("boundary port IDs must be unique")
     if errors:
         return errors

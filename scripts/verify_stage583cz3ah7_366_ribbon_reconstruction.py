@@ -5,6 +5,8 @@ Convention: darts are oriented edge incidences; alpha reverses a dart.
 The supplied oriented face walks define phi, and sigma = phi o alpha.
 """
 from collections import deque
+import importlib.util
+from pathlib import Path
 
 
 def permutation_cycles(p):
@@ -94,9 +96,11 @@ def square_disk(prefix):
 
 
 def sphere_from_two_squares():
-    from verify_stage583cz3ah7_365_cellulation_quotient import glue_cellulations
+    dep=Path(__file__).resolve().parent/"verify_stage583cz3ah7_365_cellulation_quotient.py"
+    spec=importlib.util.spec_from_file_location("ah7365_dependency",dep)
+    module=importlib.util.module_from_spec(spec); spec.loader.exec_module(module)
     a,b=square_disk("a"),square_disk("b")
-    q=glue_cellulations(a,b,a["boundary_cycles"][0],b["boundary_cycles"][0])
+    q=module.glue_cellulations(a,b,a["boundary_cycles"][0],b["boundary_cycles"][0])
     return reconstruct_ribbon_map(q["quotient_vertices"],q["quotient_edges"],q["face_boundaries"])
 
 

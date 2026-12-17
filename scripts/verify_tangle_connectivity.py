@@ -40,7 +40,7 @@ def validate(data: object) -> list[str]:
     if errors:
         return errors
 
-    expected_endpoints: set[tuple[str, str]] = set()
+    expected_endpoints: set[tuple[str, str, str]] = set()
     for crossing in crossings:
         cid = crossing["id"]
         darts = crossing.get("darts")
@@ -53,7 +53,7 @@ def validate(data: object) -> list[str]:
             errors.append(f"{cid}: exactly four distinct non-empty dart IDs are required")
             continue
         for dart in darts:
-            expected_endpoints.add(("crossing", f"{cid}:{dart}"))
+            expected_endpoints.add(("crossing", cid, dart))
         if not isinstance(strands, list) or len(strands) != 2:
             errors.append(f"{cid}: exactly two strand pairs are required")
         else:
@@ -75,9 +75,9 @@ def validate(data: object) -> list[str]:
     for port in ports:
         if port.get("orientation") not in ("IN", "OUT"):
             errors.append(f"{port['id']}: boundary orientation must be IN or OUT")
-        expected_endpoints.add(("boundary", port["id"]))
+        expected_endpoints.add(("boundary", port["id"], ""))
 
-    seen: dict[tuple[str, str], int] = {}
+    seen: dict[tuple[str, str, str], int] = {}
     arc_ids: set[str] = set()
     for arc in arcs:
         if not isinstance(arc, dict):
@@ -110,13 +110,13 @@ def validate(data: object) -> list[str]:
                 if not isinstance(cid, str) or not cid.strip() or not isinstance(did, str) or not did.strip():
                     errors.append(f"{aid}: crossing endpoint needs string crossing_id and dart_id")
                     continue
-                key = (kind, f"{cid}:{did}")
+                key = (kind, cid, did)
             elif kind == "boundary":
                 pid = endpoint.get("port_id")
                 if not isinstance(pid, str) or not pid.strip():
                     errors.append(f"{aid}: boundary endpoint needs a non-empty string port_id")
                     continue
-                key = (kind, pid)
+                key = (kind, pid, "")
                 declared_port = next((p for p in ports if p["id"] == endpoint.get("port_id")), None)
                 if declared_port is not None and flow != declared_port.get("orientation"):
                     errors.append(f"{aid}: boundary endpoint flow disagrees with port orientation")

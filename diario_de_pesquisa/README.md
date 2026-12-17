@@ -1,3 +1,4 @@
+- [Etapa 583-CZ.3-AH.7.365 — quociente explícito de cellulações na fronteira — 17/12/2026](etapa-583cz3ah7-365-cellulation-quotient-2026-12-17.md) — colagem celular com orientação das faces corrigida; CI pendente.
 - [Etapa 583-CZ.3-AH.7.364 — certificado de correspondência de fronteiras ribbon — 17/12/2026](etapa-583cz3ah7-364-ribbon-boundary-gluing-certificate-2026-12-17.md) — correspondência reversora e previsão de gênero; CI pendente.
 - [Etapa 583-CZ.3-AH.7.363 — ciclos genuínos de fronteira de mapas ribbon — 17/12/2026](etapa-583cz3ah7-363-ribbon-boundary-cycles-2026-12-17.md) — extração por φ=σα; CI pendente.
 - [Etapa 583-CZ.3-AH.7.362 — colagem por ciclos genuínos de fronteira — 17/12/2026](etapa-583cz3ah7-362-boundary-cycle-cellulation-2026-12-17.md) — procedimento cellulado com ciclos de fronteira explícitos; CI pendente.

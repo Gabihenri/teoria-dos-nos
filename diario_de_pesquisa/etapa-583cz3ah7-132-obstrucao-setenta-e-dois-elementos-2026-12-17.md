@@ -1,7 +1,7 @@
 # Etapa 583-CZ.3-AH.7.132 — obstrução no nível dos conjuntos de setenta e dois elementos
 
 **Data:** 17/12/2026  
-**Estado:** EM VERIFICAÇÃO — a homologação depende da execução CI dedicada.
+**Estado:** HOMOLOGADA — CI 49975241952 aprovada em 17/12/2026; artefato `ah7132-72set-obstruction` (ID 17080012530), SHA-256 `4fa5a7de0b6a34f3d1fd9b07f2357296c9e02c5f2befc0cba08c3c56f84e6771`.
 
 ## 1. Estrutura extrema
 
@@ -80,3 +80,15 @@ A etapa inclui analisador, sete testes, workflow dedicado e certificado JSON. O 
 ## 7. Escopo e ressalvas
 
 O resultado é uma obstrução combinatória e um limite superior. CI verde certifica testes, auditoria finita e geração do certificado; não prova atingibilidade, optimalidade ou novidade na literatura.
+
+
+## 8. Homologação
+
+A execução [49975241952](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49975241952) terminou com conclusão `success`:
+- sete testes aprovados;
+- auditoria exaustiva de 2.178 vetores viáveis (m=6: 462; m=7: 1.716);
+- geração e upload do certificado aprovados;
+- artefato ID `17080012530`, nome `ah7132-72set-obstruction`;
+- SHA-256 `4fa5a7de0b6a34f3d1fd9b07f2357296c9e02c5f2befc0cba08c3c56f84e6771`.
+
+A homologação confirma a implementação e a auditoria finita, não atingibilidade nem optimalidade do limite.

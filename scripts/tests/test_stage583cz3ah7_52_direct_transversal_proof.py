@@ -36,6 +36,8 @@ class AH752Tests(unittest.TestCase):
     def test_missing_common_vertex_not_singleton_transversal(self):
         edges=[ah.LEFT|ah.COMMON,ah.RIGHT|ah.COMMON]
         blockers=set(ah.minimal_transversals_bruteforce(edges,ah.ACTIVE))
-        self.assertNotIn(frozenset(("P20",)),blockers - {frozenset(("P20",))}) if False else self.assertIn(frozenset(("P20",)),blockers)
+        self.assertIn(frozenset(("P20",)),blockers)
+        self.assertIn(frozenset(("P24",)),blockers)
+        self.assertNotIn(frozenset(("P09",)),blockers)
 
 if __name__=="__main__": unittest.main()

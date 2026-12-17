@@ -1,0 +1,49 @@
+name: Verify Stage 583-CZ.3-AH.7.470 Cut Exchange Structure
+run-name: AH.7.470 derive slope changes from fundamental cuts
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/verify_stage583cz3ah7_470_cut_exchange_structure.py"
+      - "scripts/tests/test_stage583cz3ah7_470_cut_exchange_structure.py"
+      - "scripts/verify_stage583cz3ah7_468_basis_exchange_cut_sensitivity.py"
+      - "scripts/verify_stage583cz3ah7_466_secondary_lower_envelopes.py"
+      - "scripts/verify_stage583cz3ah7_456_all_edge_response_classes.py"
+      - ".github/workflows/verify-stage583cz3ah7-470.yml"
+  workflow_dispatch:
+concurrency:
+  group: ah470-cut-exchange-structure
+  cancel-in-progress: true
+permissions:
+  contents: read
+jobs:
+  cut-exchange:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Audit cut partitions and exchanged edges
+        run: python scripts/verify_stage583cz3ah7_470_cut_exchange_structure.py > result.json
+      - name: Publish result summary
+        run: |
+          python - <<'PY'
+          import json, os
+          d=json.load(open("result.json",encoding="utf-8"))
+          lines=["## AH.7.470 — cut exchange structure",
+                 f"- Secondary events: {d['event_count']}",
+                 f"- Slope drops equal cut-chord drops: {d['all_slope_drops_equal_cut_chord_drops']}"]
+          for e in d["events"]:
+              lines.append(f"- Edge {e['perturbed_edge']}: {e['left_slope']} → {e['right_slope']}; exchange {e['leaving_edge']} → {e['entering_edge']}")
+          with open(os.environ["GITHUB_STEP_SUMMARY"],"a",encoding="utf-8") as f:
+              f.write("\\n".join(lines)+"\\n")
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ah470-cut-exchange-structure
+          path: result.json
+          if-no-files-found: error
+      - name: Run AH.470 unit tests
+        run: python scripts/tests/test_stage583cz3ah7_470_cut_exchange_structure.py -v

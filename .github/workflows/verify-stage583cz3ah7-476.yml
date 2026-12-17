@@ -1,0 +1,50 @@
+name: Verify Stage 583-CZ.3-AH.7.476 Raw Boundary Sensitivity
+run-name: AH.7.476 raw boundary sensitivity census
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/verify_stage583cz3ah7_476_raw_boundary_sensitivity.py"
+      - "scripts/tests/test_stage583cz3ah7_476_raw_boundary_sensitivity.py"
+      - "scripts/verify_stage583cz3ah7_472_all_exchange_cut_updates.py"
+      - "scripts/verify_stage583cz3ah7_466_secondary_lower_envelopes.py"
+      - "scripts/verify_stage583cz3ah7_456_all_edge_response_classes.py"
+      - ".github/workflows/verify-stage583cz3ah7-476.yml"
+  workflow_dispatch:
+concurrency:
+  group: ah476-raw-boundary-sensitivity
+  cancel-in-progress: true
+permissions:
+  contents: read
+jobs:
+  raw-boundary:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify raw boundary identity on every exchange
+        run: python scripts/verify_stage583cz3ah7_476_raw_boundary_sensitivity.py > result.json
+      - name: Publish result summary
+        run: |
+          python - <<'PY'
+          import json, os
+          d=json.load(open("result.json",encoding="utf-8"))
+          lines=["## AH.7.476 — raw boundary sensitivity",
+                 f"- Spanning trees: {d['spanning_trees']}",
+                 f"- Exchange witnesses: {d['witnesses']}",
+                 f"- Distinct raw boundary profiles: {d['distinct_raw_boundary_profiles']}",
+                 f"- Sign counts: {d['sign_counts']}",
+                 f"- Exact identity checked on every witness: {d['all_witnesses_match_raw_boundary_identity']}"]
+          with open(os.environ["GITHUB_STEP_SUMMARY"],"a",encoding="utf-8") as f:
+              f.write("\n".join(lines)+"\n")
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ah476-raw-boundary-sensitivity
+          path: result.json
+          if-no-files-found: error
+      - name: Run AH.476 unit tests
+        run: python scripts/tests/test_stage583cz3ah7_476_raw_boundary_sensitivity.py -v

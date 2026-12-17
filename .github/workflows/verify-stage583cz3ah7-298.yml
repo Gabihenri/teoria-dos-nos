@@ -1,4 +1,4 @@
-name: Verify Stage 583-CZ.3-AH.7.298 Universal Collision Energy Theorem
+name: Verify Stage 583-CZ.3-AH.7.298 Collision Energy Audit
 on:
   push:
     branches: [main]
@@ -11,14 +11,14 @@ on:
 permissions:
   contents: read
 jobs:
-  theorem-check:
+  exact-audit:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Exhaustive finite checks
+      - name: Identity and exact 4x4 C4 census
         run: python scripts/verify_stage583cz3ah7_298_universal_collision_energy.py
       - name: Unit tests
         run: |

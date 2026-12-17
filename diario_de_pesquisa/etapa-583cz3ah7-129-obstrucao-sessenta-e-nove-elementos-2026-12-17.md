@@ -1,7 +1,7 @@
 # Etapa 583-CZ.3-AH.7.129 — obstrução no nível dos conjuntos de sessenta e nove elementos
 
 **Data:** 17/12/2026  
-**Estado:** EM HOMOLOGAÇÃO — aguardando CI.
+**Estado:** HOMOLOGADA — CI 49974622612 aprovada em 17/12/2026; artefato `ah7129-69set-obstruction` (ID 17080247022), SHA-256 `8e14b661ae7f71dd954f093e0987421f7f0c75a84e0b60d111440f45ee42bd07`.
 
 ## 1. Estrutura extrema
 
@@ -76,8 +76,20 @@ O vetor (g2,...,g69) tem 68 coordenadas inteiras não negativas, com soma ≤m. 
 
 ## 6. Arquivos e CI
 
-A etapa inclui analisador, testes automatizados, workflow dedicado e certificado JSON. O estado permanecerá EM HOMOLOGAÇÃO até a execução CI terminar com sucesso.
+A etapa inclui analisador, sete testes, workflow dedicado e certificado JSON. A execução CI homologatória terminou com sucesso.
 
 ## 7. Escopo e ressalvas
 
 O resultado pretendido é uma obstrução combinatória e um limite superior. A aprovação da CI confirma os testes, a enumeração paramétrica finita e a geração do certificado; não demonstra atingibilidade, optimalidade ou novidade na literatura.
+
+
+## 8. Homologação
+
+A execução [49974622612](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49974622612) terminou com conclusão `success`:
+- sete testes aprovados;
+- auditoria exaustiva de 2.178 vetores viáveis (m=6: 462; m=7: 1.716);
+- geração e upload do certificado aprovados;
+- artefato ID `17080247022`, nome `ah7129-69set-obstruction`;
+- SHA-256 `8e14b661ae7f71dd954f093e0987421f7f0c75a84e0b60d111440f45ee42bd07`.
+
+A auditoria local independente também reproduziu os totais e verificou que os mínimos encontrados superam os respectivos valores-alvo D69 nos dois parâmetros. A homologação não demonstra atingibilidade nem optimalidade.

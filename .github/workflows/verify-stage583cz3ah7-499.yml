@@ -48,3 +48,5 @@ jobs:
           if-no-files-found: error
       - name: Run AH.499 unit tests
         run: python scripts/tests/test_stage583cz3ah7_499_sparse_census.py -v
+
+# Re-run after canonical support ordering correction in AH.499.

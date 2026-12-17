@@ -14,7 +14,7 @@ def generated_14sets_upper_bound(q,t,u,v,w,x,y,z,r,s,h,i,j):
     counts=(q,t,u,v,w,x,y,z,r,s,h,i,j)
     if min(counts)<0:
         raise ValueError("generator counts must be nonnegative")
-    a=sum(counts)
+    a=sum(counts[:-1])
     return j + sum(C(a,r) for r in range(2,13)) + C(q,13)
 
 def missing_levels_lower_bound(m,*counts):

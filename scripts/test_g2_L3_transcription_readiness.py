@@ -85,7 +85,7 @@ class G2L3ReadinessTests(unittest.TestCase):
 
     def test_duplicate_crossing_ids_rejected_in_complete_mode(self):
         data = self._complete_fixture()
-        data["stages"][1]["crossings"][0]["id"] = "c1"
+        data["stages"][1]["crossings"][0]["id"] = "c0"
         errors = validate(data, require_complete=True)
         self.assertTrue(any("geometric certificate incomplete" in e for e in errors))
 

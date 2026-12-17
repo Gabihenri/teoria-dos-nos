@@ -67,3 +67,14 @@ Cinco testes cobrem:
 ## Próxima direção
 
 Generalizar de dois espaços para um grafo finito de superfícies e colagens, com uma árvore geradora do grafo subjacente. Cada aresta fora da árvore deve contribuir com um gerador estável. Comparar a apresentação resultante com o complexo CW quociente em grafos com ciclos independentes e em exemplos com três ou mais superfícies.
+
+
+## Homologação
+
+- [CI 50053470783](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50053470783) — sucesso.
+- Verificador principal aprovado.
+- Cinco testes automatizados aprovados.
+- Dupla colagem de anéis: um gerador estável, posto da abelianização racional 2, classificação de toro e assinaturas reduzidas coincidentes com a apresentação CW.
+- Colagem simples: nenhum gerador estável, posto 1 e assinaturas reduzidas coincidentes.
+
+**Estado:** AH.7.384 homologada nos fixtures de uma e duas componentes circulares para dois espaços conexos.

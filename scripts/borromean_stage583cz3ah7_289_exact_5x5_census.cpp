@@ -73,7 +73,8 @@ int cycle_mu(){
 int main(){
     uint64_t total=1;
     for(int i=0;i<M;i++) total*=FULL;
-    uint64_t admissible=0, maximizers=0, linear_families=0;
+    uint64_t admissible=0, maximizers=0, linear_families=0, nonlinear_families=0;
+    int nonlinear_max_mu=-1;
     map<int,uint64_t> linear_mu_histogram;
     int max_mu=-1;
     map<uint64_t,uint64_t> classes;
@@ -89,6 +90,9 @@ int main(){
         if(four_cycle_count(a)==0){
             ++linear_families;
             ++linear_mu_histogram[v];
+        } else {
+            ++nonlinear_families;
+            nonlinear_max_mu=max(nonlinear_max_mu,v);
         }
         if(v>max_mu){
             max_mu=v; maximizers=0; classes.clear();
@@ -108,6 +112,8 @@ int main(){
         <<"  \"cycle_is_extremal\": "<<(cycle_mu()==(int)max_mu?"true":"false")<<",\n"
         <<"  \"linear_families\": "<<linear_families<<",\n"
         <<"  \"linear_maximizers\": "<<linear_mu_histogram[max_mu]<<",\n"
+        <<"  \"nonlinear_families\": "<<nonlinear_families<<",\n"
+        <<"  \"nonlinear_maximum_mu\": "<<nonlinear_max_mu<<",\n"
         <<"  \"linear_mu_histogram\": {";
     bool first_hist=true;
     for(auto [v,count]:linear_mu_histogram){

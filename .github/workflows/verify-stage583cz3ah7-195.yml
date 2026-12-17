@@ -10,6 +10,7 @@ on:
       - "diario_de_pesquisa/README.md"
   workflow_dispatch:
 permissions:
+  # AH.7.195 certificate writer emits a valid JSON trailing newline.
   contents: read
 jobs:
   audit-ah7-195:

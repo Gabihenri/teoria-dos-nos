@@ -54,3 +54,7 @@ A primeira execução da CI `50112482870` falhou na checagem de simetria do hist
 ## Nota de revisão metodológica — 17/12/2026
 
 A CI verde confirma a execução do classificador, mas não corrige a hipótese de validade herdada da AH.473. Os nove padrões e suas frequências descrevem as 1.860.912 configurações históricas; como parte delas não produz uma árvore após (T-f+g), não constituem a distribuição de padrões das trocas de base válidas. A AH.477 audita a conectividade e a classificação válida será reavaliada.
+
+## Resultado da auditoria de conectividade AH.477
+
+A CI AH.477 (`50114566300`) classificou 828.696 das 1.860.912 configurações como trocas válidas. Os nove padrões de incidência aqui apresentados pertencem ao conjunto misto anterior; não devem ser citados como distribuição das trocas válidas até que a estratificação seja refeita com o filtro de conectividade.

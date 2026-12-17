@@ -15,7 +15,7 @@ O PDF está disponível em:
 
 - **Página impressa 23 (página PDF 23, índice zero 22):** contém um esquema em três painéis da remoção do crossing-semente, da abertura do disco e da inserção do bloco de twist anti-paralelo. A figura esclarece a operação global de plantio.
 - **Páginas impressas 39–40:** contêm a formulação de G0–G8 e a descrição textual da Proposition 5.12. A ausência de figuras locais nessas páginas não deve ser generalizada para a continuação da prova.
-- **G1, página impressa 39:** lista as doze faces controladas em termos dos estados dos quatro crossings de clasp e afirma que, após os cancelamentos locais prescritos pela máquina, os diagramas têm grau JVP limitado por \(B_{\rm host}+11\). A página não desenha as reduções individuais.
+- **G1, páginas impressas 41–42:** a página 41 apresenta os três tipos de redução; a página 42 mostra os diagramas esquemáticos reduzidos. Os tipos I e II usam um RII e uma sequência de R1; o tipo III usa dois RII e uma sequência de R1. O texto declara que o exterior permanece intacto. As figuras mostram os resultados esquemáticos, mas não todos os estados intermediários nem uma codificação PD completa.
 - **G4, página impressa 39:** identifica a face residual por double smoothing e afirma que ela é um twist anti-paralelo ordinário. A afirmação é textual; a página não fornece um filme de isotopia relativo à fronteira.
 
 ## 3. Consequência metodológica

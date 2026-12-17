@@ -87,3 +87,16 @@ Até que essa contagem seja demonstrada, a desigualdade geral permanece **conjec
 **Em aberto:** limite global \(\mu(G)\le2^{m-1}\) sob \(C_4\), para todo \(m\); tratamento de covers alternativos; extensão para \(m\ge7\).
 
 A CI desta etapa verifica o script e os testes, não prova a conjectura global.
+
+## 7. Histórico de CI e homologação
+
+As primeiras execuções expuseram dois defeitos no verificador, não no argumento:
+- Execuções \`50014442361\`, \`50014486600\` e \`50014491908\`: erro de sintaxe introduzido na expressão do intervalo Python ao restringir a enumeração a geradores não-unitários; também foram corrigidas as expectativas de contagem dos casos \(r=4,5\).
+- Execução \`50014540242\`: o caso de fronteira \(r=2\) foi tratado incorretamente pelo teste de privacidade (o único gerador é o próprio universo e todos os seus elementos são privados). O verificador passou a tratar \(r=2\) separadamente.
+
+A execução final [\`50014659297\`](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50014659297) foi concluída com sucesso:
+- auditoria exaustiva para \(r=2,3,4,5\);
+- contagens \(1,3,4,5\);
+- testes unitários aprovados.
+
+A homologação valida o verificador computacional do lema. A prova do lema está na Seção 2; a CI não valida nem demonstra a conjectura global \(C_4\Rightarrow\mu\le2^{m-1}\).

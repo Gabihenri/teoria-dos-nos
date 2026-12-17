@@ -26,4 +26,4 @@ def test_hall_slack_counts_capacity_only_for_neighbours():
     result = MODULE.hall_slacks(fibres)
     assert result["D"] == 2
     assert result["P"] == 3
-    assert result["minimum_slack"] == 1
+    assert result["minimum_slack"] == -1

@@ -243,3 +243,8 @@ Foi implementado um verificador de consistência para certificados ordenados de 
 A suíte contém 11 testes, um caso sintético positivo e dez negativos. Ela verifica condições estruturais como duas interseções na fronteira do disco, ausência de crossings/arcos interiores, não remoção do crossing suavizado, ausência de duplicações e igualdade do conjunto final de crossings com o alvo.
 
 Limite: o verificador não reconstrói o embedding planar nem detecta monogons nas figuras; os dados de entrada precisam ser justificados por transcrição geométrica independente. O CI foi configurado, mas sua execução ainda não foi consultada. O Lema 6.6 permanece não homologado.
+
+
+### CI do verificador R1
+
+O workflow `50140936152`, job `154612874217`, concluiu com sucesso. O log registra 11 testes aprovados. A homologação é de software e de consistência de certificados sintéticos, não da geometria dos diagramas nem do Lema 6.6.

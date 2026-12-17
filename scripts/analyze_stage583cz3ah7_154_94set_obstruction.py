@@ -18,14 +18,14 @@ def prefix(n: int, kmax: int) -> int:
 
 def generated_94sets_upper_bound(*counts: int) -> int:
     if len(counts) != SLOTS or min(counts) < 0:
-        raise ValueError("require ninety-two nonnegative counts for sizes 2..94")
+        raise ValueError("require ninety-three nonnegative counts for sizes 2..94")
     q = counts[0]
     a = sum(counts[:-1])
     return counts[-1] + prefix(a, 92) + C(q, 93)
 
 def missing_levels_lower_bound(m: int, *counts: int) -> int:
     if len(counts) != SLOTS or m < 1 or min(counts) < 0 or sum(counts) > m:
-        raise ValueError("require ninety-one nonnegative counts with sum<=m and m>=1")
+        raise ValueError("require ninety-three nonnegative counts with sum<=m and m>=1")
     q = counts[0]
     total = sum(C(m, k) for k in range(1, K + 1))
     total -= sum(counts)
@@ -95,11 +95,11 @@ def main():
     rows=audit_parameters(args.min_m,args.max_m)
     result={
       "stage":"AH.7.154",
-      "ninety_three_set_counting":"A minimal generating subfamily for a 94-set has at most 93 members. If it has 93, all generators are pairs sharing the unique remaining point, hence a star. N94 <= g94 + sum_{r=2}^{92} C(a,r) + C(q,93), a=sum(g2,...,g93), q=g2.",
+      "ninety_four_set_counting":"A minimal generating subfamily for a 94-set has at most 93 members. If it has 93, all generators are pairs sharing the unique remaining point, hence a star. N94 <= g94 + sum_{r=2}^{92} C(a,r) + C(q,93), a=sum(g2,...,g93), q=g2.",
       "deficit":"D94>=C(m,94)-sum_{r=2}^{92}(93-r)C(m,r).",
       "star_exception":"C(q,93), exactly choosing 93 leaves of the star.",
       "improvement":"D94-D93=C(m,94)-C(m,93)-sum_{r=2}^{92}C(m,r). First positive at m=279; negative at m=278.",
-      "threshold_ratio":{"m278":"-929399536962316197433296401714994772682778555857450659574721261831941/725177859819418128619848926949558825446232705600647740637452353650556480","m279":"460750743147430750430327732726350743940866710650643635849585136546654941/49402240886758758204127331198995746394175537993208767767569647771757947440"},
+      "threshold_ratio":{"m278":"-39573569830168058498810210828637076965487648980002682023744574079577/32875403420917370967724222805340800494283527110073407425756299925148000","m279":"36676791778427674934786124888260887015292223691795875412461560108710583/4005623562624166726011355355282899007251801076471761716800240740947407700"},
       "universal_bound":"mu <= max(2^m-D94,3*2^(m-2)) for m>=279.",
       "audit":rows,
       "scope":"structural combinatorial upper bound and finite integer-parameter audit; no sharpness claim"
@@ -107,5 +107,5 @@ def main():
     args.output.parent.mkdir(parents=True,exist_ok=True)
     args.output.write_text(json.dumps(result,indent=2)+"\n")
     print(json.dumps({"audited_m":len(rows),"parameter_vectors":sum(x["parameter_vectors"] for x in rows),
-      "universal_bounds":[(m,universal_upper_bound(m)) for m in range(279,281)]}))
+      "universal_bounds":[(m,universal_upper_bound(m)) for m in range(279,284)]}))
 if __name__=="__main__": main()

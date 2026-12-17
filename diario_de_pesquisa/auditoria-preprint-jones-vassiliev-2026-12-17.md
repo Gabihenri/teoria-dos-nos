@@ -46,3 +46,12 @@ CI `50135355763`: sucesso, enumeração dos 128 estados e quatro testes unitári
 **Limite:** nossa reprodução independente começa nos códigos PD já transcritos. Ainda não fizemos leitura independente dos portos nas figuras do PDF. A conclusão geométrica fica condicional a essa entrada. Não é contraexemplo à conjectura de Jones nem prova de que o teorema principal seja falso.
 
 Próximo passo: obter as figuras originais em resolução suficiente e conferir cada porto, ordem cíclica, cruzamento e orientação diretamente. Até isso ser feito, registrar G2 como falha condicional fortemente sustentada, não como refutação final.
+
+
+## 17/12/2026 — Leitura direta da figura G2 e correção do teto residual
+
+Obtido e consultado o PDF integral de Carmi–Cohen (62 páginas). A p. 45 impressa confirma: em cada extremidade, um R3 desliza o cruzamento residual sobre o fio do seed e um R1 o remove; depois de reduzir L para L−2, insere-se um par R2 de sinais (s,−s), restaurando L com um único sinal oposto. A p. 46 mostra L=3. Não foi identificada contradição interna nesta sequência textual. A objeção anterior baseada em PDs não derivados independentemente não refuta G2.
+
+Corrigida também a comparação de graus: o host para (B_{host}=3n+\ell-1) é o diagrama após suavizar o seed. A máquina tem \hat B = Bhost+11 e Lemma 5.8 inicializa residual apenas para (r>Bhost+13). Theorem 5.10 ainda exige vanishing do host até esse nível e (L>Bhost+13). Assim, 22 não é um teto universal; a comparação anterior com grau 51 não está estabelecida sem reconstruir o host e verificar as hipóteses. A objeção residual continua em aberto.
+
+Documento técnico: `fundamentals/leitura-direta-G2-e-limites-carmi-cohen-2026-12-17.md`.

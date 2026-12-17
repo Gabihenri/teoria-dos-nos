@@ -47,3 +47,12 @@ Se a enumeração for aprovada, cada relator é mínimo em sua própria órbita 
 **Teórico:** a passagem de ausência de movimentos decrescentes para minimalidade usa o teorema de Whitehead.
 
 **Aberto:** verificar se as duas palavras mínimas se relacionam por automorfismos de Whitehead de comprimento preservado e produzir uma sequência explícita de Nielsen/Whitehead. A busca de órbita pode ser grande; não se deve declarar equivalência por simples igualdade de comprimento ou de invariantes.
+
+
+## Resultado executado
+
+A CI [50056304590](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50056304590) foi concluída com sucesso. Para cada relator, foram enumerados 12.288 automorfismos de Whitehead de tipo II; o menor comprimento cíclico obtido foi 12 e não houve movimento decrescente. Os dois relatores são, portanto, mínimos em suas respectivas órbitas de \(\operatorname{Aut}(F_6)\), pelo critério de Whitehead.
+
+Cinco testes automatizados passaram. A primeira execução revelou dois defeitos de implementação (cobertura do alfabeto quando o subconjunto omitia a letra de maior índice e quebra de linha literal introduzida na correção); ambos foram corrigidos e a execução final ficou verde.
+
+**Limite mantido:** os dois relatores serem mínimos não prova que pertencem à mesma órbita. A busca por automorfismos de comprimento preservado e um certificado explícito continuam como problemas da etapa seguinte.

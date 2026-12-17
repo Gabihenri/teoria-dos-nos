@@ -14,7 +14,9 @@ class TestPairIncidenceSupport(unittest.TestCase):
         self.assertEqual(result["distinct_pairs"], 3)
         self.assertEqual(result["distinct_support_edges"], 6)
         self.assertEqual(result["support_graph_component_sizes"], [2, 2, 2])
-        self.assertEqual(result["edge_incidence_counts"][0]["pair_incidence"], 1)
+        counts = {tuple(row["edge"]): row["pair_incidence"] for row in result["edge_incidence_counts"]}
+        self.assertEqual(counts[(0, 1)], 2)
+        self.assertEqual(counts[(0, 2)], 1)
 
     def test_tree_and_chord_incidences_use_baseline_tree(self):
         profiles = [

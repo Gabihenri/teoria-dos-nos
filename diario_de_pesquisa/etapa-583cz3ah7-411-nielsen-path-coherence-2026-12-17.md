@@ -61,3 +61,5 @@ A validação consolidada `50068793624` executou com sucesso:
 - Testes automatizados do conjunto AH.411/AH.413: **5 passed**.
 
 **Conclusão:** a coerência combinatória das composições no DAG orientado foi verificada para os 82 caminhos examinados. Em cada transição, o levantamento AH.406 seguido do certificado AH.410 reproduz a base canônica da árvore de destino. O resultado é finito e restrito ao grafo estudado.
+
+A revalidação posterior `50069079814`, já com cache de execução por módulo nos testes, também concluiu com sucesso: verificador AH.411 aprovado e conjunto de testes aprovado. A otimização reduziu recálculos redundantes sem alterar os critérios matemáticos.

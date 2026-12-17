@@ -1,0 +1,26 @@
+name: Verify Stage 583-CZ.3-AH.7.313 Randomized Essential Graph Census
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/verify_stage583cz3ah7_313_randomized_essential_graph_census.py"
+      - "scripts/tests/test_stage583cz3ah7_313_randomized_essential_graph_census.py"
+      - ".github/workflows/verify-stage583cz3ah7-313.yml"
+      - "diario_de_pesquisa/etapa-583cz3ah7-313-randomized-essential-graph-census-2026-12-17.md"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  exact-witness-and-seeded-sample:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify witness and deterministic randomized sample
+        run: python scripts/verify_stage583cz3ah7_313_randomized_essential_graph_census.py
+      - name: Unit tests
+        run: |
+          python -m pip install pytest
+          pytest -q scripts/tests/test_stage583cz3ah7_313_randomized_essential_graph_census.py

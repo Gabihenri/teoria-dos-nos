@@ -1,4 +1,4 @@
-- **Livro-caixa G2 — tipos estritos:** multiplicidade agora exige inteiro real (não booleano) e campos id/type/from/to exigem strings não vazias; testes adversariais adicionados. CI run `50164223019` em execução na última consulta.
+- **Livro-caixa G2 — tipos estritos:** multiplicidade exige inteiro real (não booleano) e campos id/type/from/to exigem strings não vazias; testes adversariais aprovados na CI run `50164223019`, job `unit-tests`. Escopo estrutural.
 - **Prontidão G2 — IDs de estágio malformados:** validador rejeita IDs não-string antes de criar o mapa; teste aprovado na CI run `50163671948`, job `unit-tests`.
 - **Prontidão G2 — crossing IDs não-hashable:** verificação de unicidade valida tipo antes de usar `set`; teste adversarial aprovado na CI run `50163918799`, job `unit-tests`. Escopo estrutural, sem certificação geométrica.
 - **Conectividade de tangle — IDs malformados:** 14 testes aprovados na CI dedicada; runs #7 (`50162423711`) e #8 (`50163029596`), incluindo IDs não-hashable de crossing/porto. Escopo restrito à integridade estrutural; não certifica planarity nem movimentos G2.

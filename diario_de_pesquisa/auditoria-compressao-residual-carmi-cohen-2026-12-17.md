@@ -1,0 +1,47 @@
+# Diário — objeção algébrica à compressão residual de Carmi–Cohen
+
+**Data:** 17/12/2026  
+**Projeto:** Teoria dos Nós
+
+Foi localizada uma auditoria externa detalhada do preprint Carmi–Cohen v1. Ela distingue cuidadosamente a conjectura principal do pacote intermediário de compressão de grau.
+
+## Reprodução feita nesta pesquisa
+
+A auditoria fornece a recorrência residual
+[
+V_L=x^4V_{L-2}+x^2-x^4+x^6-x^8,
+quad V_1=x^2+x^6-x^8,
+]
+para L ímpar. Iterando:
+[
+V_L=x^{4m}(x^2+x^6-x^8)
+ +(x^2-x^4+x^6-x^8)sum_{j=0}^{m-1}x^{4j},
+quad L=2m+1.
+]
+
+Implementamos independentemente a mudança de base (x^2=px+1), (V=A(p)+xB(p)). Os resultados são:
+- L=1: grau p 7, coeficiente líder de B igual a -1;
+- L=3: grau p 11, coeficiente líder -1;
+- L=5: grau p 15, coeficiente líder -1;
+- L=23: grau p 51, coeficiente líder -1.
+
+A fórmula algébrica dá grau (2L+5). Portanto, o crescimento é ilimitado no comprimento L, caso a recorrência represente corretamente a família geométrica marcada.
+
+## Consequência condicional
+
+A auditoria externa argumenta que Proposition 5.12 + Theorem 5.6 + Lemma 5.8 imporiam, para um hospedeiro de três cruzamentos, teto residual uniforme 22. O estado L=23 teria grau 51. Isso seria incompatível com o pacote universal de compressão.
+
+**Limite:** não reproduzimos ainda a identificação diagramática da família anti-paralela, nem provamos que todas as hipóteses geométricas dos lemas estão satisfeitas. Assim, o resultado registrado é uma objeção condicional à cadeia intermediária, não refutação do teorema principal e não contraexemplo à conjectura de Jones.
+
+## Segunda objeção
+
+Outra auditoria externa alega que G2, em Proposition 5.12, muda os quatro clasp crossings e reorienta o componente fechado. Alega também certificado de bracket de 7 cruzamentos com spans incompatíveis. A reconstrução PD/figuras ainda não foi refeita por nós; manter como hipótese crítica pendente.
+
+## Arquivos
+- `fundamentals/auditoria-compressao-residual-carmi-cohen-2026.md`
+- `scripts/verify_carmi_cohen_residual_degree.py`
+- `scripts/tests/test_carmi_cohen_residual_degree.py`
+- workflow específico e este diário.
+
+## Próxima etapa
+Reconstruir os diagramas PD diretamente das figuras do artigo, validar portos, orientação, sinais de cruzamento e fechos. Só então testar o certificado de bracket e decidir se G2 falha. Até lá, manter status de preprint com alegação de solução sob auditoria.

@@ -1,7 +1,7 @@
 # Etapa 583-CZ.3-AH.7.82 — obstrução no nível dos conjuntos de vinte e dois elementos
 
 **Data:** 17/12/2026  
-**Estado:** LIMITE ESTRUTURAL FORMULADO; TESTES IMPLEMENTADOS; AUDITORIA PARAMÉTRICA E CI PENDENTES.
+**Estado:** HOMOLOGADA — CI concluída com sucesso.
 
 ## 1. Lema estrutural
 
@@ -83,7 +83,7 @@ O script enumera vetores inteiros não negativos (g2,...,g22) com soma ≤m. Par
 \]
 totalizando 1.480.050 vetores.
 
-A auditoria finita verifica a desigualdade agregada nos parâmetros examinados; não substitui a prova estrutural geral e não implica sharpness.
+A auditoria finita verifica a desigualdade agregada nos parâmetros examinados; não substitui a prova estrutural geral e não implica sharpness.\n\n**Homologação CI:** workflow run `49947199168`, conclusão `success`; seis testes, auditoria e upload aprovados. Foram auditados 1.480.050 vetores (m=6: 296.010; m=7: 1.184.040). Artefato `17067483959`, SHA-256 `51368702b85c10945ba35b150b8051bde3441a16cb6c0b29f0bbb4d695e76a1f`.
 
 ## 6. Arquivos
 
@@ -92,4 +92,4 @@ A auditoria finita verifica a desigualdade agregada nos parâmetros examinados; 
 - `.github/workflows/verify-stage583cz3ah7-82.yml`
 - Certificado: `artifacts/ah782-22set-obstruction.json`
 
-**Conclusão provisória:** o caso excepcional de 21 geradores é uma estrela de 21 pares; o novo déficit melhora AH.7.81 a partir de m=63. Homologação aguarda a CI.
+**Conclusão:** o caso excepcional de 21 geradores é uma estrela de 21 pares; o novo déficit melhora AH.7.81 a partir de m=63. Etapa homologada.

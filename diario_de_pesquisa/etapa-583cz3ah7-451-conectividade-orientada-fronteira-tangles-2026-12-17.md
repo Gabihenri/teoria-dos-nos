@@ -59,8 +59,9 @@ Esse é um teste discriminante: demonstra que a verificação anterior não conf
 
 ## CI
 
-Execução do workflow `Verify oriented tangle transcription`: **50168461109**.  
-No momento da redação, a execução estava queued; aprovação ainda não declarada.
+Execução inicial `50168461109`: falhou por erro de chave na implementação da travessia. O log foi inspecionado e a função corrigida para indexar a continuação pelo rótulo global do semiarco.  
+Execução corrigida `50168573766`: **success**, job `154710236498`. Os 14 testes passaram, incluindo os dois novos testes discriminantes de conectividade e preservação do pareamento na fronteira.  
+A aprovação homologa o verificador sobre os tangles sintéticos; não homologa a transcrição das figuras de Carmi–Cohen.
 
 ## Próximo passo
 

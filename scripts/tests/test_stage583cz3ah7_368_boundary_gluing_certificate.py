@@ -25,9 +25,9 @@ def test_disk_glued_to_disk_is_sphere_topologically():
     assert (r["genus"],r["boundary_components"],r["chi"])==(0,0,2)
 
 
-def test_annulus_glued_to_disk_remains_disk_topologically():
-    r=M.verify()["annulus_plus_disk"]
-    assert (r["genus"],r["boundary_components"],r["chi"])==(0,1,1)
+def test_annulus_glued_to_annulus_remains_annulus_topologically():
+    r=M.verify()["annulus_plus_annulus"]
+    assert (r["genus"],r["boundary_components"],r["chi"])==(0,2,0)
 
 
 def test_selected_cycle_must_belong_to_patch():

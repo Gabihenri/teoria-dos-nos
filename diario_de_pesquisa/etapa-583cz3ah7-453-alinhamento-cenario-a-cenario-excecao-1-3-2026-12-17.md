@@ -45,4 +45,13 @@ A etapa de cálculo da execução `50097695692` terminou com sucesso e produziu 
 
 A primeira execução falhou somente nos testes unitários: a função comparadora impunha globalmente 16 emparelhamentos, impedindo seu uso em uma fixture sintética de um emparelhamento. A validação de 16 emparelhamentos foi movida para `verify()`, onde pertence ao contrato dos dados completos; a função comparadora agora aceita subconjuntos para testes. Correção no commit `046198c76da121202d12391bc4815fb1a8e748c0`. A fixture foi também ajustada para testar uma igualdade e uma divergência.
 
-**Status: resultado numérico preliminar; CI integral ainda pendente.**
+
+## Homologação computacional — CI integral aprovada
+
+A execução final [50098715466](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50098715466), no commit `046198c76da121202d12391bc4815fb1a8e748c0`, concluiu com `status=completed` e `conclusion=success`.
+
+- O cálculo integral terminou com sucesso: 153 pares, 578 cenários, 16 emparelhamentos, 57 cenários coincidentes e 5 divergentes.
+- Os três testes unitários passaram: invariância à ordem de armazenamento das arestas, rejeição de par de arestas incompatível e alinhamento sintético com uma igualdade e uma divergência.
+- Na correspondência com aresta companheira `(1,3)), 3 dos 4 cenários coincidem. A única divergência ocorre na chave assinada `(-1,+1)): resíduo `(0,-6)` no lado da aresta `(0,1)` e `(0,2)` no lado da aresta `(2,3)`.
+
+**Status: homologada computacionalmente.** A homologação atesta a execução do verificador e dos testes para os registros AH.429 e a bijeção AH.450; não demonstra invariância universal, causalidade ou uma propriedade topológica geral. A exceção observada permanece real no conjunto finito examinado.

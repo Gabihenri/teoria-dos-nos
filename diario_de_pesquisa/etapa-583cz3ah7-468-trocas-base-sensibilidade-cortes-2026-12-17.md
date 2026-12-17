@@ -47,6 +47,10 @@ A identidade entre coeficiente e tamanho do corte é combinatória. A afirmaçã
 
 Nada disso constitui invariante topológico de nós ou enlaces.
 
+## Homologação CI
+
+**Homologada** na CI `50109708586`. O cálculo, o artefato e os três testes unitários passaram. A auditoria confirmou duas transições secundárias, ambas trocas de base de uma aresta, com a aresta perturbada preservada e coeficientes iguais às contagens dos cortes fundamentais.
+
 ## Homologação
 
-Pendente de cálculo integral e testes CI.
+**Homologada** na CI `50109708586`.

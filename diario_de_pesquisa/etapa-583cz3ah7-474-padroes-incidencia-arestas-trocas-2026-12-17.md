@@ -1,0 +1,41 @@
+# Etapa 583-CZ.3-AH.7.474 — padrões de incidência entre arestas nas trocas
+
+**Data:** 17/12/2026  
+**Frente:** Teoria dos Nós  
+**Branch:** `main`
+
+## Pergunta
+
+A interseção entre os extremos da aresta retida (e), da retirada (f) e da inserida (g) permite refinar a distribuição da variação
+\[
+\Delta m=m_T(e)-m_{T-f+g}(e)?
+\]
+
+## Definição de classe
+
+A assinatura de incidência é
+\[
+\bigl(|e\cap f|,|e\cap g|,|f\cap g|,|V(e)\cup V(f)\cup V(g)|\bigr),
+\]
+em que cada aresta é identificada pelo conjunto de seus extremos. Como as arestas são distintas num grafo simples, cada interseção tem cardinalidade 0 ou 1.
+
+## Resultado preliminar extraído do artefato AH.473
+
+A estratificação revelou nove padrões de incidência, que particionam as 1.860.912 testemunhas. O padrão triangular ((1,1,1,3)), em que as três arestas formam um triângulo, apresenta histograma simétrico em torno de zero e soma assinada nula. Isso não ocorre em todas as demais classes.
+
+Importante: todas as nove classes ainda contêm variações negativas, nulas e positivas. Portanto, a incidência simples dos extremos não determina sozinha o sinal da variação.
+
+## Método e artefatos
+
+O verificador reutiliza a enumeração AH.473 e agrega os histogramas por assinatura de incidência, verificando conservação exata do total:
+- Verificador: `scripts/verify_stage583cz3ah7_474_endpoint_incidence_patterns.py`
+- Testes: `scripts/tests/test_stage583cz3ah7_474_endpoint_incidence_patterns.py`
+- Workflow: `.github/workflows/verify-stage583cz3ah7-474.yml`
+
+## Limites epistemológicos
+
+Os resultados são um censo combinatório finito no grafo auxiliar. A simetria observada na classe triangular é uma propriedade desta contagem e não implica simetria topológica de nós ou enlaces, nem uma lei universal ou probabilística.
+
+## Homologação
+
+Pendente de cálculo, artefato, testes e CI verde.

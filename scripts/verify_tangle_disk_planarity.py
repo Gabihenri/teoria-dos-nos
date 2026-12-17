@@ -39,6 +39,7 @@ def validate_disk_planarity(tangle: OrientedTangle) -> list[str]:
     # Each arc contributes two darts, paired by alpha.
     alpha: dict[Dart, Dart] = {}
     dart_at_halfedge: dict[str, Dart] = {}
+    dart_at_port: dict[str, Dart] = {}
     vertex_of_dart: dict[Dart, Vertex] = {}
     edge_pairs: list[tuple[Dart, Dart]] = []
 
@@ -56,6 +57,7 @@ def validate_disk_planarity(tangle: OrientedTangle) -> list[str]:
                 dart_at_halfedge[identifier] = dart
             else:
                 vertex_of_dart[dart] = ("port", identifier)
+                dart_at_port[identifier] = dart
 
     # Add the oriented boundary cycle p_i -> p_(i+1).
     boundary_out: dict[str, Dart] = {}

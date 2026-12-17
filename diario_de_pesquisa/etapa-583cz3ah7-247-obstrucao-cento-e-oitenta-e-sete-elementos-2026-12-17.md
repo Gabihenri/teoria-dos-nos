@@ -1,7 +1,7 @@
 # Etapa 583-CZ.3-AH.7.247 — obstrução no nível dos conjuntos de 187 elementos
 
 **Data:** 17/12/2026  
-**Estado:** cálculo inteiro preparado; aguardando CI.
+**Estado:** homologada computacionalmente; conclusão matemática estrutural permanece condicional.
 
 ## Comparação dos déficits
 
@@ -38,3 +38,13 @@ Em \(m=558\), o limite calculado é
 ## Escopo
 
 Os testes e a CI verificam a aritmética inteira implementada e o certificado finito. Não demonstram a extensão dos lemas estruturais a \(k=187\), nem atingibilidade, optimalidade ou novidade. A conclusão combinatória permanece condicional.
+
+## Homologação computacional
+
+- Workflow: [execução 49997363252](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49997363252).
+- Job `audit-ah7-247`: `154115113291`, concluído com sucesso.
+- Cinco testes passaram; geração e upload do certificado aprovados.
+- Artefato: `ah7247-187set-obstruction`, ID `17090135211`.
+- SHA-256: `bf8cdda4f0405686b33e815c6b2e87a848ea3450993f41df848d64d0c7dc6334`.
+
+A homologação certifica a execução computacional descrita nesta etapa; não substitui a prova dos lemas estruturais.

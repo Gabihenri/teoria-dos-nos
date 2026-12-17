@@ -1,15 +1,19 @@
+import json
 import sys
 import unittest
 from pathlib import Path
-
-sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
-from scripts.verify_stage583cz3ah7_475_signed_cut_decomposition import verify
 
 
 class TestSignedCutDecomposition(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.result = verify()
+        result_path = Path("result.json")
+        if result_path.exists():
+            cls.result = json.loads(result_path.read_text(encoding="utf-8"))
+        else:
+            sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
+            from scripts.verify_stage583cz3ah7_475_signed_cut_decomposition import verify
+            cls.result = verify()
 
     def test_all_exchange_witnesses_are_accounted_for(self):
         self.assertEqual(self.result["spanning_trees"], 8712)

@@ -88,8 +88,6 @@ def compare_aligned_scenarios(pairing, residual_records):
             "scenarios": scenarios,
         })
 
-    if len(comparisons) != 16:
-        raise AssertionError("expected all 16 AH.450 matches")
     if any(x["scenario_count"] != x["aligned_scenario_count"] for x in comparisons):
         raise AssertionError("scenario alignment incomplete")
     return {
@@ -109,6 +107,8 @@ def verify():
     if residuals["valid_scenarios"] != pairing["scenario_count"]:
         raise AssertionError("AH.429/AH.450 scenario totals disagree")
     result = compare_aligned_scenarios(pairing, residuals["records"])
+    if result["matched_pair_count"] != 16:
+        raise AssertionError("expected all 16 AH.450 matches")
     if result["pair_count"] != 153 or result["scenario_count"] != 578:
         raise AssertionError("global pair/scenario conservation failed")
     exception = [x for x in result["comparisons"] if x["common_companion_edge"] == [1, 3]]

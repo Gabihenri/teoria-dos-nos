@@ -452,3 +452,6 @@ O teste foi corrigido para deslocar as duas tuplas em conjunto, preservando a as
 
 
 **CI canônica de Nielsen:** o workflow disparado pelo commit `8b03e47f723778a0ed25f054d172a1de77a98ef9` concluiu com sucesso na run `50166597084`, job `canonical-nielsen-cycles`. Os verificadores AH.7.411, AH.7.413 e AH.7.416 passaram; a suíte pytest de AH.7.411/AH.7.413 registrou 7 testes aprovados em 52,15 s. Esta homologação é independente do certificado geométrico G2.
+
+
+**Limite adicional do verificador planar auxiliar:** a auditoria do código confirmou que `verify_planar_rii_bigon.py` recebe os sinais dos cruzamentos como dados declarados e verifica apenas que sejam inteiros ±1 e opostos. O certificado não contém orientação de cada dart/aresta; portanto, o verificador não deriva os sinais a partir das orientações das duas strands, nem certifica fluxo orientado ao longo dos lados do bigon. O docstring foi corrigido para não sugerir essa capacidade. Para um certificado de RII orientado completo, ainda será necessário acrescentar dados de orientação de arestas e uma rotina que recalcule os sinais localmente. A fixture sintética atual continua útil apenas para a estrutura planar e o bookkeeping declarado.

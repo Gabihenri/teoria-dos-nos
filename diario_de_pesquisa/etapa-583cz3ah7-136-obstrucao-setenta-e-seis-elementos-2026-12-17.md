@@ -1,7 +1,7 @@
 # Etapa 583-CZ.3-AH.7.136 — obstrução no nível dos conjuntos de setenta e seis elementos
 
 **Data:** 17/12/2026  
-**Estado:** EM VERIFICAÇÃO — homologação condicionada à CI dedicada.
+**Estado:** HOMOLOGADA — CI 49975928256 aprovada em 17/12/2026; artefato `ah7136-76set-obstruction` (ID 17079174354), SHA-256 `4598831c05ea8f4c0b0017d396c28a14738fb2c548fd8706d49b3444c526fc7b`.
 
 ## 1. Estrutura extrema
 
@@ -76,3 +76,15 @@ Inclui analisador Python, sete testes, workflow dedicado e certificado JSON. A h
 ## 7. Escopo
 
 O resultado é uma obstrução combinatória e um limite superior. Não se afirma atingibilidade, optimalidade ou originalidade na literatura.
+
+
+## 8. Homologação
+
+A execução [49975928256](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49975928256) terminou com conclusão `success`:
+- sete testes aprovados;
+- auditoria exaustiva de 2.178 vetores viáveis (m=6: 462; m=7: 1.716);
+- geração e upload do certificado aprovados;
+- artefato ID `17079174354`, nome `ah7136-76set-obstruction`;
+- SHA-256 `4598831c05ea8f4c0b0017d396c28a14738fb2c548fd8706d49b3444c526fc7b`.
+
+A homologação certifica a implementação e a auditoria finita, não a atingibilidade nem a optimalidade do limite.

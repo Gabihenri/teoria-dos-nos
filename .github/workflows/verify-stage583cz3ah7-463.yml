@@ -1,0 +1,50 @@
+name: Verify Stage 583-CZ.3-AH.7.463 Continuous MST Stability Intervals
+run-name: AH.7.463 exact real perturbation stability intervals for all edges
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/verify_stage583cz3ah7_463_continuous_mst_stability_intervals.py"
+      - "scripts/tests/test_stage583cz3ah7_463_continuous_mst_stability_intervals.py"
+      - "scripts/verify_stage583cz3ah7_456_all_edge_response_classes.py"
+      - "scripts/verify_stage583cz3ah7_425_single_edge_sensitivity.py"
+      - ".github/workflows/verify-stage583cz3ah7-463.yml"
+  workflow_dispatch:
+concurrency:
+  group: ah463-continuous-mst-stability
+  cancel-in-progress: true
+permissions:
+  contents: read
+jobs:
+  continuous-mst-stability:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Compute exact real stability intervals
+        run: python scripts/verify_stage583cz3ah7_463_continuous_mst_stability_intervals.py > result.json
+      - name: Publish result summary
+        run: |
+          python - <<'PY'
+          import json, os
+          data = json.load(open("result.json", encoding="utf-8"))
+          lines = [
+              "## AH.7.463 — exact real MST stability intervals",
+              f"- Edges examined: {data['edge_count']}",
+              f"- Edges absent from every baseline MST: {len(data['edges_absent_from_all_baseline_msts'])}",
+              f"- Edges with positive additive interval: {len(data['edges_with_nontrivial_positive_additive_interval'])}",
+              f"- Positive additive edge set: {data['edges_with_nontrivial_positive_additive_interval']}",
+          ]
+          with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as out:
+              out.write("\\n".join(lines) + "\\n")
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ah463-continuous-mst-stability
+          path: result.json
+          if-no-files-found: error
+      - name: Run AH.463 unit tests
+        run: python -m unittest scripts/tests/test_stage583cz3ah7_463_continuous_mst_stability_intervals.py -v

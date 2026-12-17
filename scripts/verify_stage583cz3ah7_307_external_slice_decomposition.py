@@ -33,6 +33,8 @@ def connected(g):
 
 
 def cover_decomposition(g, y, lower, toggle, z):
+    if y & z != y:
+        return []
     m = len(g)
     internal_mask = lower | (1 << toggle)
     internal = [i for i in range(m) if internal_mask >> i & 1]

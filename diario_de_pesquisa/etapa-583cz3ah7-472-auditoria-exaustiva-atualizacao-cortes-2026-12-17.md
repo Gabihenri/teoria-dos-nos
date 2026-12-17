@@ -75,3 +75,7 @@ A demonstração abstrata é AH.471. AH.472 verifica exaustivamente o domínio d
 ## Nota de revisão metodológica — 17/12/2026
 
 Uma auditoria posterior identificou que o enumerador histórico não verificava a conectividade de (T-f+g) em cada orientação. Portanto, as 1.860.912 configurações descritas acima não podem, em conjunto, ser chamadas de trocas válidas de árvore. A etapa AH.477 classifica separadamente as candidatas conectadas e desconectadas; AH.476 restringe a identidade de fronteira ao subconjunto conectado. Até a conclusão dessa auditoria, a homologação computacional original permanece registrada, mas a interpretação de “todas as trocas válidas” fica suspensa.
+
+## Resultado da auditoria de conectividade AH.477
+
+A AH.477 foi homologada na CI `50114566300`. Das 1.860.912 configurações anteriormente chamadas de trocas, 828.696 produzem árvores geradoras e 1.032.216 produzem grafos desconectados. A condição exata é (T-f+g) ser árvore se, e somente se, (g) cruzar o corte fundamental de (f) em (T). Portanto, os resultados numéricos históricos AH.472 devem ser lidos como censo de configurações candidatas; a interpretação de todas como trocas válidas está corrigida.

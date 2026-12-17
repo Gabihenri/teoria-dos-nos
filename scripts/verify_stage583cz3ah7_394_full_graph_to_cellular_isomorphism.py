@@ -44,12 +44,13 @@ def _tagged_inverse(walk):
     return [(vertex, edge, -sign) for vertex, edge, sign in reversed(walk)]
 
 
-def _local_tree_path(surface, start, finish):
-    tree, _ = AH381._edge_word(surface, None)
+def _local_tree_path(surface, start, finish, tree=None):
+    if tree is None:
+        tree, _ = AH381._edge_word(surface, None)
     return AH392._tree_path(surface, tree, start, finish)
 
 
-def _graph_tree_and_routes(vertex_count, gluings):
+def _graph_tree_and_routes(vertex_count, gluings, tree_override=None):
     adjacency = [[] for _ in range(vertex_count)]
     for index, edge in enumerate(gluings):
         u, v = edge["left"], edge["right"]
@@ -100,7 +101,7 @@ def _mapped_boundary_vertex(gluing, from_vertex, surfaces, offset, degree):
 
 
 def _path_to_surface_vertex(target_space, target_vertex, surfaces, gluings,
-                            offsets, degrees, graph_routes):
+                            offsets, degrees, graph_routes, local_trees=None):
     """Lift a graph-tree route to tagged 1-skeleton paths in the vertex surfaces."""
     route = _graph_route(target_space, graph_routes[0], graph_routes[1])
     start_root = min(surfaces[0]["vertices"], key=repr)
@@ -116,7 +117,7 @@ def _path_to_surface_vertex(target_space, target_vertex, surfaces, gluings,
         else:
             component = surfaces[u]["boundary_components"][gluing["right_boundary"]]
         exit_vertex = component["vertices"][0]
-        local_path = _local_tree_path(surfaces[u], entry_vertex, exit_vertex)
+        local_path = _local_tree_path(surfaces[u], entry_vertex, exit_vertex, None if local_trees is None else local_trees[u])
         walk.extend((u, edge, sign) for edge, sign in local_path)
         mapped_vertex = _mapped_boundary_vertex(
             gluing, u, surfaces, offsets[edge_index], degrees[edge_index]
@@ -125,7 +126,7 @@ def _path_to_surface_vertex(target_space, target_vertex, surfaces, gluings,
         current_space = v
     if current_space != target_space:
         raise AssertionError("graph route ended in wrong vertex space")
-    local_path = _local_tree_path(surfaces[target_space], entry_vertex, target_vertex)
+    local_path = _local_tree_path(surfaces[target_space], entry_vertex, target_vertex, None if local_trees is None else local_trees[target_space])
     walk.extend((target_space, edge, sign) for edge, sign in local_path)
     return walk
 

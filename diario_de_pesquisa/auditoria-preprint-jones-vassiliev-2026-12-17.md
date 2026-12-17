@@ -111,3 +111,8 @@ A solução é (R_m=1+Dsum_{j=0}^{m-1}x^{4j}), com (D=x^2+x^6-x^8-1). Para m≥1
 O verificador e testes foram ampliados para m=1,…,50. A primeira execução da CI falhou por erro de sintaxe na importação de teste; a importação foi corrigida em `a65be397e7d4c15ee3bce4c41dc49d13f27bafc4`. Em seguida, o script principal foi atualizado para verificar m=1,…,50 (`e93d2f8d15a16fce88857c37970c8ca83869193f`). **Ainda não há execução de CI reportada para esses commits**, portanto não marcar como homologado.
 
 A família (R_m) é distinta da família (K_L) de trevo residual já estudada. Ambas são descritas pela mesma correção skein C, mas partem de âncoras e diagramas marcados diferentes. A geometria do crossing de unknotting e do seed anti-paralelo permanece baseada na descrição externa e requer reconstrução visual própria.
+
+
+## CI final da família anchor-unknot
+
+Após corrigir a importação de teste, o workflow `50137275919`, job `154600080331`, concluiu com sucesso. O script principal e a suíte unitária passaram, incluindo o grau (4m+3) e coeficiente líder −1 para (m=1,ldots,50), além da família residual anterior. A CI valida as identidades algébricas codificadas; não verifica a leitura do diagrama anti-paralelo nem a isotopia local do crossing marcado.

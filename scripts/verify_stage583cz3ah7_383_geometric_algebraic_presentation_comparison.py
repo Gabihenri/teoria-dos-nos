@@ -167,7 +167,7 @@ def verify():
             AH379._annulus("gan"), AH379._polygon("gcap", 4), 0
         ),
         "annulus_plus_annulus_one_boundary": (
-            AH379._annulus("gaa"), AH379._annulus("gab",) if False else AH379._annulus("gab"), 0
+            AH379._annulus("gaa"), AH379._annulus("gab"), 0
         ),
     }
     results = {}

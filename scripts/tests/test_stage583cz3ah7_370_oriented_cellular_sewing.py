@@ -40,7 +40,6 @@ def test_two_quadrilateral_disks_glue_to_sphere():
     a, b = square("a"), square("b")
     r = M.glue_cellulations(a, b, a["boundary_cycles"][0], b["boundary_cycles"][0])
     assert (r["vertices"], r["edges"], r["faces"]) == (4, 4, 2)
-    assert (r["boundary_components"], r["chi"], r["genus"]) if "chi" in r else True
     assert (r["boundary_components"], r["euler_characteristic"], r["genus"]) == (0, 2, 0)
 
 
@@ -118,3 +117,14 @@ def test_edge_orientation_factor_formula():
     data = {eb: factor for _, eb, _, _, factor in r["paired_edges"]}
     assert data["be0"] == 1
     assert data["be1"] == -1
+
+def test_disconnected_input_patch_rejected():
+    a = square("a")
+    extra = square("ax")
+    a["vertices"] += extra["vertices"]
+    a["edges"].update(extra["edges"])
+    a["faces"] += extra["faces"]
+    a["boundary_cycles"] += extra["boundary_cycles"]
+    b = square("b")
+    with pytest.raises(ValueError, match="input patch must be connected"):
+        M.glue_cellulations(a, b, a["boundary_cycles"][0], b["boundary_cycles"][0])

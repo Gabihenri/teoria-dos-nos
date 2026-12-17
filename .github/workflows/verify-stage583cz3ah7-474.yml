@@ -1,5 +1,5 @@
 name: Verify Stage 583-CZ.3-AH.7.474 Endpoint Incidence Patterns
-run-name: AH.7.474 endpoint-incidence classification
+run-name: AH.7.474 endpoint-incidence classification (integer symmetry fix)
 on:
   push:
     branches: [main]

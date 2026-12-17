@@ -1,0 +1,26 @@
+name: Verify Stage 583-CZ.3-AH.7.409 Symmetric Depth-Three Nielsen Search
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/verify_stage583cz3ah7_407_bounded_nielsen_search.py"
+      - "scripts/verify_stage583cz3ah7_408_asymmetric_nielsen_search.py"
+      - "scripts/verify_stage583cz3ah7_409_symmetric_depth3_nielsen_search.py"
+      - "scripts/tests/test_stage583cz3ah7_409_symmetric_depth3_nielsen_search.py"
+      - ".github/workflows/verify-stage583cz3ah7-409.yml"
+      - "diario_de_pesquisa/etapa-583cz3ah7-409-symmetric-depth3-nielsen-search-2026-12-17.md"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  symmetric-depth3-nielsen-search:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python scripts/verify_stage583cz3ah7_409_symmetric_depth3_nielsen_search.py
+      - run: |
+          python -m pip install pytest==9.2.0
+          pytest -q scripts/tests/test_stage583cz3ah7_409_symmetric_depth3_nielsen_search.py

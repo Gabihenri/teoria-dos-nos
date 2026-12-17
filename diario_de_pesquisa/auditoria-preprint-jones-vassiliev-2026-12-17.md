@@ -234,3 +234,12 @@ Foi isolada a afirmação geométrica usada no smoothing-slide do bloco anti-par
 Provou-se a implicação: a existência desse certificado garante isotopia entre o diagrama suavizado e o diagrama final, por composição finita de movimentos R1 locais. A prova é elementar e não depende de paridade do comprimento do twist.
 
 Limite essencial: não foi provado que o certificado existe para os diagramas de Carmi–Cohen. A afirmação de que os crossings restantes são nugatory não pode ser aceita apenas pela paridade ímpar; requer reconstrução planar, ordem de remoção e identificação do diagrama final. Portanto, o Lema 6.6 e sua aplicação no Lema 6.7 continuam pendentes de evidência geométrica.
+
+
+## 17/12/2026 — Verificador de peelabilidade R1
+
+Foi implementado um verificador de consistência para certificados ordenados de remoção de monogons R1 após smoothing. O certificado registra o crossing suavizado, a lista ordenada de crossings removidos, o arco de cada monogon, a fronteira do disco local, o conteúdo interior, a localidade do movimento, a preservação da orientação e a identificação do diagrama final com o host suavizado.
+
+A suíte contém 11 testes, um caso sintético positivo e dez negativos. Ela verifica condições estruturais como duas interseções na fronteira do disco, ausência de crossings/arcos interiores, não remoção do crossing suavizado, ausência de duplicações e igualdade do conjunto final de crossings com o alvo.
+
+Limite: o verificador não reconstrói o embedding planar nem detecta monogons nas figuras; os dados de entrada precisam ser justificados por transcrição geométrica independente. O CI foi configurado, mas sua execução ainda não foi consultada. O Lema 6.6 permanece não homologado.

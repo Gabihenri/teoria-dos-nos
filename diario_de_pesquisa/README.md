@@ -1,3 +1,4 @@
+- [Etapa 583-CZ.3-AH.7.372 — invariância topológica sob refinamentos comuns — 17/12/2026](etapa-583cz3ah7-372-subdivision-invariance-2026-12-17.md) — testa múltiplos comuns além do MMC mínimo; invariância de χ, fronteiras e gênero; CI aprovada (16 testes).
 - [Etapa 583-CZ.3-AH.7.371 — subdivisão combinatória comum de fronteiras — 17/12/2026](etapa-583cz3ah7-371-common-boundary-subdivision-2026-12-17.md) — `N=lcm(n,m)`; compatibiliza fronteiras de comprimentos distintos; CI aprovada (7 testes).
 - [Etapa 583-CZ.3-AH.7.370 — quociente celular com orientação de arestas explícita — 17/12/2026](etapa-583cz3ah7-370-oriented-cellular-sewing-2026-12-17.md) — costura reversora com fator de transporte `-s_A s_B`; CI aprovada (11 testes).
 - [Etapa 583-CZ.3-AH.7.368 — certificado de colagem reversora de fronteiras ribbon — 17/12/2026](etapa-583cz3ah7-368-boundary-gluing-certificate-2026-12-17.md) — certificado topológico de colagem; CI aprovada (9 testes).

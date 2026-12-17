@@ -68,19 +68,25 @@ def subdivide_selected_boundary(surface, selected_cycle, target_length):
     return result, result["boundary_cycles"][selected_index]
 
 
-def common_boundary_subdivision(A, cycle_a, B, cycle_b):
+def common_boundary_subdivision(A, cycle_a, B, cycle_b, target_length=None):
     validate_surface(A)
     validate_surface(B)
     if cycle_a not in A["boundary_cycles"] or cycle_b not in B["boundary_cycles"]:
         raise ValueError("selected cycles must be declared boundary components")
-    target = lcm(len(cycle_a), len(cycle_b))
+    minimal_target = lcm(len(cycle_a), len(cycle_b))
+    target = minimal_target if target_length is None else target_length
+    if (not isinstance(target, int) or target < minimal_target
+            or target % len(cycle_a) or target % len(cycle_b)):
+        raise ValueError("target length must be a common multiple of both boundary lengths")
     A2, ca2 = subdivide_selected_boundary(A, cycle_a, target)
     B2, cb2 = subdivide_selected_boundary(B, cycle_b, target)
     return A2, ca2, B2, cb2, target
 
 
-def glue_with_common_subdivision(A, cycle_a, B, cycle_b, offset=0):
-    A2, ca2, B2, cb2, target = common_boundary_subdivision(A, cycle_a, B, cycle_b)
+def glue_with_common_subdivision(A, cycle_a, B, cycle_b, offset=0, target_length=None):
+    A2, ca2, B2, cb2, target = common_boundary_subdivision(
+        A, cycle_a, B, cycle_b, target_length=target_length
+    )
     result = glue_cellulations(A2, B2, ca2, cb2, offset=offset)
     result["common_subdivision_length"] = target
     result["subdivision_factors"] = {

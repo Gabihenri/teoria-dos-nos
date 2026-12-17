@@ -30,4 +30,4 @@ A conclusão é sobre envelopes de escores secundários no problema de árvores 
 
 ## Homologação
 
-Pendente das CIs AH.466 e AH.467.
+**Homologada** na CI `50108313909`: execução do verificador, publicação do artefato e três testes unitários aprovados. Foram auditadas 18 arestas e dois eventos secundários, sem nenhuma violação de monotonicidade.

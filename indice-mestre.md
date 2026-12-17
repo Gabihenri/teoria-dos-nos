@@ -1,3 +1,4 @@
+- AH.7.468 — auditoria implementada: investigar se as duas transições secundárias são trocas de base de uma aresta e verificar a interpretação do coeficiente de sensibilidade como número de acordes que cruzam o corte fundamental; CI pendente.
 - AH.7.467 — lema demonstrado e auditoria computacional implementada para verificar que as inclinações ativas do envelope secundário são não crescentes; CI pendente.
 - AH.7.467 — lema matemático registrado: as inclinações ativas de um envelope inferior afim são não crescentes; aplicação computacional às 18 perturbações depende da auditoria AH.466.
 - AH.7.466 — cálculo exato encontrou duas transições secundárias (arestas (1,5) em δ=-6 e (4,6) em δ=-17/3); CI inicial identificou uma asserção de fronteira aberta incorreta, correção enviada e homologação pendente.

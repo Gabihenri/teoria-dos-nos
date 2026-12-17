@@ -47,6 +47,10 @@ class PlanarBigonVerifierTests(unittest.TestCase):
         cert = replace(cert, crossings=(replace(a, sign=True), b))
         self.assertTrue(any("integer +1 or -1" in e for e in validate_bigon(cert)))
 
+    def test_malformed_rotation_row_is_rejected_without_crashing(self):
+        cert = replace(build_fixture(), rotation=(("A", ("a1", "a2", "a3", "a4")), None))
+        self.assertTrue(any("rotation row" in e for e in validate_bigon(cert)))
+
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)

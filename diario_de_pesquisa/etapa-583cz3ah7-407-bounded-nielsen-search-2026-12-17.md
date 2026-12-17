@@ -27,3 +27,17 @@ Uma sequência encontrada é um certificado finito e verificável de equivalênc
 - `.github/workflows/verify-stage583cz3ah7-407.yml`
 
 CI aguardando execução. Nenhum resultado numérico é antecipado neste registro.
+
+## Resultado da primeira execução
+
+Workflow `50066470790`:
+- O verificador principal executou com sucesso.
+- A busca encontrou caminhos em **16 das 18 transições**.
+- As duas transições sem caminho no limite foram `1 → 5` e `5 → 6` (índices das árvores no grafo AH.402).
+- Foram explorados 130.936 estados somados nas buscas das 18 transições.
+- Os caminhos encontrados têm comprimento entre 0 e 4 e foram reaplicados nas tuplas para confirmar igualdade literal.
+- Os dois casos sem caminho não são provas de não-equivalência.
+
+A etapa de testes falhou inicialmente por uma expectativa incorreta no teste de identidade: a rotina explorava a bola de busca mesmo quando origem e destino eram idênticos. O código foi otimizado para reconhecer a identidade antes da expansão. A correção é técnica e não altera os caminhos encontrados nas demais transições.
+
+**CI da correção:** nova execução disparada pelo commit `f4e13e04e4040f9eb9eed7b4024a18c9fd03298d`; resultado final ainda pendente.

@@ -120,7 +120,9 @@ def validate(data: dict, require_complete: bool = False) -> list[str]:
             c.get("id") for c in stage_crossings
             if isinstance(c, dict) and c.get("id") not in (None, "", "UNASSIGNED")
         ]
-        if len(stage_ids) != len(set(stage_ids)):
+        if not all(isinstance(cid, str) and cid.strip() for cid in stage_ids):
+            crossing_structure_consistent = False
+        elif len(stage_ids) != len(set(stage_ids)):
             crossing_structure_consistent = False
 
         stage_half_edges = [

@@ -123,13 +123,19 @@ def validate(data: dict, require_complete: bool = False) -> list[str]:
         if isinstance(edge, str) and edge.strip()
     ]
     crossings_have_unique_ids = len(crossing_ids) == len(set(crossing_ids))
+    half_edge_records_well_formed = all(
+        isinstance(c, dict)
+        and isinstance(c.get("cyclic_half_edges"), list)
+        and isinstance(c.get("oriented_half_edges"), list)
+        and all(isinstance(edge, str) for edge in c["cyclic_half_edges"])
+        and all(isinstance(edge, str) for edge in c["oriented_half_edges"])
+        for c in crossings
+    )
     crossings_have_unique_half_edges = (
-        len(half_edges) == 2 * len(set(half_edges))
+        half_edge_records_well_formed
+        and len(half_edges) == 2 * len(set(half_edges))
         and all(
-            isinstance(c, dict)
-            and isinstance(c.get("cyclic_half_edges"), list)
-            and isinstance(c.get("oriented_half_edges"), list)
-            and set(c["cyclic_half_edges"]) == set(c["oriented_half_edges"])
+            set(c["cyclic_half_edges"]) == set(c["oriented_half_edges"])
             for c in crossings
         )
     )

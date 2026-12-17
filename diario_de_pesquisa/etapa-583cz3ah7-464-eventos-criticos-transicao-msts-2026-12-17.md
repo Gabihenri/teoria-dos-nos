@@ -63,4 +63,4 @@ Os eventos são transições da hierarquia de árvores geradoras mínimas do gra
 
 ## Homologação
 
-Pendente de cálculo integral e testes CI.
+**Homologada** na CI `50106886483`: cálculo integral, publicação do artefato e testes unitários aprovados.

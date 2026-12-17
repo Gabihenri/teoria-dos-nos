@@ -68,3 +68,12 @@ A suíte cobre discos, anel mais disco, colagem de duas fronteiras, deslocamento
 ## CI
 
 A homologação computacional depende da execução bem-sucedida do verificador e da suíte de testes do workflow AH.7.374. A CI não é usada como substituto da justificativa topológica geral acima.
+
+
+## Homologação computacional
+
+- [Execução 50049695471](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50049695471) — sucesso.
+- [Execução 50049741303](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50049741303) — sucesso, após o registro do diário.
+- O verificador principal e a suíte de testes passaram nas duas execuções.
+- A suíte contém 12 casos efetivos, incluindo os quatro deslocamentos cíclicos.
+- Escopo homologado: colagem celular de fronteiras circulares com subdivisões iguais e exemplos finitos descritos nesta etapa.

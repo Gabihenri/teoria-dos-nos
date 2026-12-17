@@ -139,3 +139,17 @@ Uma revisão externa de dependências afirma explicitamente que a objeção de g
 A CI `50135355763` continua válida apenas como certificação aritmética dos códigos PD submetidos. Não certifica a transcrição das figuras nem a geometria do movimento. A objeção ao limite uniforme residual continua separada e condicionada à identificação da família.
 
 Ver a correção detalhada em `fundamentals/correcao-auditoria-G2-carmi-cohen-2026-12-17.md`.
+
+## 10. Correção após leitura direta do PDF original (17/12/2026)
+
+Foi consultado o PDF integral de 62 páginas via cópia pública do arXiv. A p. 45 impressa apresenta G2 com dois R3 e dois R1, um em cada extremidade do bloco residual, reduzindo L para L−2; em seguida, insere-se um par R2 com sinais (s,−s), restaurando L e criando um estado não excepcional. A figura da p. 46 ilustra L=3. Não identificamos contradição interna na sequência textual de G2. A auditoria anterior baseada em três códigos PD sem derivação independente não refuta G2 e não deve ser usada como evidência geométrica.
+
+A leitura também exige corrigir a contabilidade do teto:
+- (B_{host}=3n+ell-1) para o host após o seed crossing ter sido suavizado;
+- (widehat B=B_{host}+11);
+- Lemma 5.8 inicializa o residual para (r>widehat B+2=B_{host}+13);
+- Theorem 5.10 exige ainda vanishing do host até (widehat B+2) e (L>widehat B+2).
+
+Logo, o número 22 não é um teto universal: depende de um valor específico de (B_{host}). Se o host é obtido suavizando um crossing do diagrama original, n diminui em um e o número de componentes aumenta em um, de modo que o cap cai em dois. A comparação anterior grau 51 > teto 22 foi insuficientemente justificada sem reconstruir o host suavizado e conferir as hipóteses do teorema.
+
+A objeção residual permanece aberta, mas não homologada. G2 permanece sob auditoria, sem falha demonstrada. Documento detalhado: `fundamentals/leitura-direta-G2-e-limites-carmi-cohen-2026-12-17.md`.

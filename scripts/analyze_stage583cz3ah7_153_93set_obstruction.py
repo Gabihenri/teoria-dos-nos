@@ -18,7 +18,7 @@ def prefix(n: int, kmax: int) -> int:
 
 def generated_93sets_upper_bound(*counts: int) -> int:
     if len(counts) != SLOTS or min(counts) < 0:
-        raise ValueError("require ninety-one nonnegative counts for sizes 2..93")
+        raise ValueError("require ninety-two nonnegative counts for sizes 2..93")
     q = counts[0]
     a = sum(counts[:-1])
     return counts[-1] + prefix(a, 91) + C(q, 92)
@@ -58,7 +58,7 @@ def singleton_upper_bound(m: int) -> int:
     return 3 * (1 << (m - 2))
 
 def universal_upper_bound(m: int) -> int:
-    if m < 273:
+    if m < 276:
         raise ValueError("AH.7.153 universal bound is established only for m>=276")
     return max(no_singleton_upper_bound(m), singleton_upper_bound(m))
 

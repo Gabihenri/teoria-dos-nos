@@ -228,3 +228,8 @@ A suíte agora contém 18 testes no total: 11 de prontidão/transcrição e 7 de
 A auditoria posterior identificou que o teste anterior aplicava a relação visual da figura L=3 a todos os comprimentos ímpares até 31. Isso extrapolava a evidência disponível: a figura diretamente inspecionada é apenas L=3. O teste foi corrigido para comparar as duas convenções somente em L=3 e para ambos os sinais.
 
 A identidade algébrica de reversão para palavras maiores continua verdadeira como operação sobre tuplas, mas não é apresentada como convenção geométrica confirmada pela figura. Para L>3, a orientação e a enumeração dos crossings permanecem pendentes de transcrição da construção geral.
+
+
+### CI após a correção de escopo
+
+A versão que restringe a comparação visual a L=3 passou na CI dedicada: run `50158950132`, job `unit-tests`, conclusão `success`. A correção não altera a contagem de testes; remove apenas a extrapolação indevida da evidência visual para L>3.

@@ -23,7 +23,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: python scripts/verify_stage583cz3ah7_427_two_edge_sensitivity.py
-      - run: |
-          python -m pip install pytest==9.2.0
-          pytest -q scripts/tests/test_stage583cz3ah7_427_two_edge_sensitivity.py
+      - name: Exhaustive two-edge sensitivity verification
+        run: python scripts/verify_stage583cz3ah7_427_two_edge_sensitivity.py
+      - name: Run dependency-free regression tests
+        run: python -m unittest scripts/tests/test_stage583cz3ah7_427_two_edge_sensitivity.py -v

@@ -244,7 +244,7 @@ def verify():
     result = compare_graph(surfaces, gluings, [0, 0, 0], [-1, -1, -1])
     assert result["graph"]["cycle_rank"] == 1
     assert len(result["stable_letters"]) == 1
-    assert result["surface_classification"] == {"type": "orientable", "genus": 1}
+    assert result["surface_classification"] == {"type": "orientable", "genus": 1}, result
     assert result["euler_characteristic"] == 0
     assert result["abelianized_rank"] == 2
     assert result["same_reduced_signature"], result

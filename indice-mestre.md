@@ -343,3 +343,6 @@ Cinco testes cobrem definição no bordo, identidade da diferença, limiar, prod
 - [Reinspeção visual G2 — 17/12/2026](fundamentals/leitura-direta-G2-e-limites-carmi-cohen-2026-12-17.md) — figuras das pp. 45–46 confirmam visualmente a sequência 2×R3, 2×R1 e R2 para G2; a transcrição combinatória dos quatro portos e a equivalência relativa à fronteira continuam pendentes. G2 permanece plausível, não refutado e não homologado geometricamente.
 
 - [Certificado combinatório de bigon para Reidemeister II](diario_de_pesquisa/certificado-combinatorio-bigon-reidemeister-II-2026-12-17.md) — novo verificador por rotação combinatória: checa face de duas arestas, strands, sinais e strand superior; seis testes aprovados na CI `50142168101` (job `154617123605`). Não substitui a transcrição independente das figuras G4–G6.
+
+
+- [Esquema de transcrição orientada de tangle — 17/12/2026](fundamentals/leitura-direta-G2-e-limites-carmi-cohen-2026-12-17.md) — verificador de quatro portos, rotação local, overstrand, sinais e arcos orientados; CI `50143254701` aprovada com 6 testes após correção de endpoint. Homologação restrita a dados sintéticos; diagramas G2/G4–G6 ainda não transcritos.

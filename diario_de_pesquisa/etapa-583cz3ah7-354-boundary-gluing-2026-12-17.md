@@ -30,4 +30,4 @@ A interface é genérica para este tipo de caminho com dois fios, mas não é ci
 - `scripts/tests/test_stage583cz3ah7_354_boundary_gluing.py`
 - `.github/workflows/verify-stage583cz3ah7-354.yml`
 
-**Estado:** CI pendente.
+**Correção de auditoria:** a primeira execução usou uma revisão anterior à correção da concatenação lista/tupla. O verificador foi corrigido em commit `740e079d221145e91a5e22bd366d813360fff4fc`; esta atualização do diário dispara nova validação sobre a versão corrigida.\n\n**Estado:** CI da revisão corrigida pendente.

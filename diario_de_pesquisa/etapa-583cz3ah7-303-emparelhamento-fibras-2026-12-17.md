@@ -131,3 +131,9 @@ Prioridades:
 4. tentar uma prova direta da condição de Hall sem enumerar todas as famílias.
 
 Até existir demonstração geral, a conjectura P≥D e a conjectura principal permanecem abertas.
+
+## 8. CI, correção e homologação
+
+A primeira execução falhou apenas na comparação da ordem das listas de uniões atribuídas a cada fibra grande: o emparelhamento estava completo, mas o certificado serializado preservava a ordem de augmentação. Canonicalizamos as listas em ordem crescente, sem alterar o algoritmo nem os resultados matemáticos.
+
+A execução final [50020464146](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50020464146) foi concluída com sucesso. Tanto o censo exato 5×5 quanto os três testes unitários passaram.

@@ -22,8 +22,8 @@ def test_full_cube_classification(result):
 def test_rigidity_up_to_coordinate_permutation(result):
     assert result["unique_missing_vertex"] == 7
     assert result["blocker_families"] == [
-        [1, 2, 4], [1, 4, 2], [2, 1, 4],
-        [2, 4, 1], [4, 1, 2], [4, 2, 1],
+        (1, 2, 4), (1, 4, 2), (2, 1, 4),
+        (2, 4, 1), (4, 1, 2), (4, 2, 1),
     ]
 
 

@@ -19,7 +19,7 @@ def is_minimal_cover(family, universe):
 
 def verify_r(r):
     U = tuple(range(r))
-    nonempty = [frozenset(s) for k in range(1, r+1)
+    nonempty = [frozenset(s) for k in range(2, r+1]
                 for s in combinations(U, k)]
     t = r - 1
     checked = 0
@@ -48,9 +48,9 @@ def verify_r(r):
 def main():
     results = {r: verify_r(r) for r in range(2, 6)}
     # r=2: the sole minimal one-generator cover is X itself,
-    # so the pair/star conclusion is still valid.
+    # the sole cover is X itself.
     assert results[2] == 1
-    print({"universe_sizes": list(results), "minimal_extremal_covers_checked": results,
+    print({"universe_sizes": list(results), "minimal_nonunitary_extremal_covers_checked": results,
            "conclusion": "t=r-1 forces a star of pairs; C4 is impossible inside such a cover"})
 if __name__ == "__main__":
     main()

@@ -1,3 +1,4 @@
+- [Etapa 583-CZ.3-AH.7.371 — subdivisão combinatória comum de fronteiras — 17/12/2026](etapa-583cz3ah7-371-common-boundary-subdivision-2026-12-17.md) — `N=lcm(n,m)`; compatibiliza fronteiras de comprimentos distintos; CI pendente.
 - [Etapa 583-CZ.3-AH.7.370 — quociente celular com orientação de arestas explícita — 17/12/2026](etapa-583cz3ah7-370-oriented-cellular-sewing-2026-12-17.md) — costura reversora com fator de transporte `-s_A s_B`; CI aprovada (11 testes).
 - [Etapa 583-CZ.3-AH.7.368 — certificado de colagem reversora de fronteiras ribbon — 17/12/2026](etapa-583cz3ah7-368-boundary-gluing-certificate-2026-12-17.md) — certificado topológico de colagem; CI aprovada (9 testes).
 - [Etapa 583-CZ.3-AH.7.367 — patches ribbon e ciclos genuínos de fronteira — 17/12/2026](etapa-583cz3ah7-367-ribbon-patch-boundaries-2026-12-17.md) — modelo direto de patches ribbon; CI aprovada (7 testes).

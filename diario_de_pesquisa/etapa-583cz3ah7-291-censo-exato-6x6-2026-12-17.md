@@ -158,3 +158,25 @@ Não se afirma fórmula geral para \(M(m,m)\), nem classificação dos maximizad
 - A CI também valida as somas das classes e a ausência de \(C_4\) em todos os representantes.
 
 A CI valida o programa e o censo finito; não substitui uma prova geral da conjectura \(C_4\).
+
+## 10. Auditoria bibliográfica preliminar
+
+Foram localizados dois trabalhos próximos sobre famílias union-free:
+
+- P. Frankl e Z. Füredi, “Union-free Hypergraphs and Probability Theory”, *European Journal of Combinatorics* 5(2), 1984, 127–131. DOI: https://doi.org/10.1016/S0195-6698(84)80025-6. O problema central proíbe quatro conjuntos distintos \(A,B,C,D\) com \(A\cup B=C\cup D\).
+- D. Coppersmith e J. B. Shearer, “New Bounds for Union-free Families of Sets”, *Electronic Journal of Combinatorics* 5(1), 1998, R39. DOI: https://doi.org/10.37236/1377. O trabalho estuda famílias weakly/strongly union-free e limites para o tamanho dessas famílias.
+
+Esses problemas são relacionados ao estudo de uniões, mas não coincidem com a função aqui usada: fixamos \(m\) geradores em um universo de \(m\) elementos, contamos todas as uniões de subfamílias e impomos conectividade do grafo de incidência. A condição \(C_4\) refere-se a dois geradores com interseção de tamanho pelo menos dois. Esta busca é apenas uma auditoria inicial; não autoriza alegação de novidade ou prioridade. A revisão bibliográfica deve continuar antes de qualquer afirmação de originalidade.
+
+## 11. Homologação
+
+A CI [50013900961](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50013900961) concluiu com sucesso:
+
+- compilação C++20 com avisos habilitados;
+- enumeração dos 109.453.344 multiconjuntos;
+- validação dos totais, máximos, classes, multiplicidades e obstrução \(C_4\);
+- publicação do certificado JSON.
+
+Artefato: \`ah7291-exact-6x6-census\`, ID \`17095709638\`. SHA-256 do artefato: \`faa39ef5b56564793ae6bfcf621e61dacba7f9effb8510fa876c28276074127f\`.
+
+A aprovação confirma o resultado computacional finito no escopo codificado. Não demonstra a conjectura \(C_4>0\Rightarrow\mu\le2^{m-1}\) para dimensões gerais.

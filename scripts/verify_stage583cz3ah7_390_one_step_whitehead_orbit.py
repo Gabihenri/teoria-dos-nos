@@ -80,7 +80,7 @@ def type_ii_whitehead(word, multiplier, subset):
 def _type_ii_neighbors(word):
     rank = max(abs(x) for x in word)
     alphabet = tuple(x for i in range(1, rank + 1) for x in (i, -i))
-    output = set()
+    output = {}
     checked = 0
     for multiplier in alphabet:
         optional = [x for x in alphabet if x not in (multiplier, -multiplier)]
@@ -90,20 +90,32 @@ def _type_ii_neighbors(word):
             moved = type_ii_whitehead(word, multiplier, subset)
             checked += 1
             if len(moved) == len(word):
-                output.add(cyclic_class(moved))
+                key = cyclic_class(moved)
+                output.setdefault(key, {
+                    "kind": "type_II",
+                    "multiplier": multiplier,
+                    "subset": sorted(subset),
+                    "image_word": list(moved),
+                })
     return output, checked
 
 
 def _type_i_neighbors(word):
     rank = max(abs(x) for x in word)
-    output = set()
+    output = {}
     checked = 0
     for perm in permutations(range(1, rank + 1)):
         for signs in product((-1, 1), repeat=rank):
             def image(letter):
                 return signs[abs(letter) - 1] * perm[abs(letter) - 1] * (1 if letter > 0 else -1)
             moved = tuple(image(x) for x in word)
-            output.add(cyclic_class(moved))
+            key = cyclic_class(moved)
+            output.setdefault(key, {
+                "kind": "type_I_signed_permutation",
+                "permutation": list(perm),
+                "signs": list(signs),
+                "image_word": list(moved),
+            })
             checked += 1
     return output, checked
 
@@ -126,9 +138,16 @@ def audit_pair():
     geo_i, geo_i_count = _type_i_neighbors(geometric)
     alg_i, alg_i_count = _type_i_neighbors(algebraic)
 
-    geo_all = geo_ii | geo_i
-    alg_all = alg_ii | alg_i
-    intersection = geo_all & alg_all
+    geo_all = dict(geo_ii)
+    geo_all.update({key: value for key, value in geo_i.items() if key not in geo_all})
+    alg_all = dict(alg_ii)
+    alg_all.update({key: value for key, value in alg_i.items() if key not in alg_all})
+    intersection = sorted(set(geo_all) & set(alg_all))
+    witnesses = [{
+        "common_cyclic_class": list(key),
+        "geometric_move": geo_all[key],
+        "graph_of_spaces_move": alg_all[key],
+    } for key in intersection]
     return {
         "rank": 6,
         "cyclic_length": 12,
@@ -138,12 +157,13 @@ def audit_pair():
         "graph_of_spaces_distinct_length_preserving_one_step_classes": len(alg_all),
         "common_one_step_classes": len(intersection),
         "one_step_connection_found": bool(intersection),
+        "two_move_witnesses": witnesses,
         "interpretation": (
-            "No common one-step cyclic-conjugacy class was found under a "
-            "length-preserving Whitehead type-II move or an arbitrary signed "
-            "permutation. This excludes only a direct one-move connection."
-            if not intersection else
-            "A common one-step class exists; inspect its explicit move certificates."
+            "A common cyclic-conjugacy class is reached from each relator by "
+            "one length-preserving Whitehead move. Reversing the move from the "
+            "algebraic relator gives a two-move path between the cyclic classes."
+            if intersection else
+            "No direct one-step connection was found; this does not exclude longer paths."
         ),
         "scope": "the two concrete cyclic relators generated in AH.7.387",
         "not_proved": [
@@ -158,6 +178,11 @@ def verify():
     result = audit_pair()
     assert result["type_ii_moves_checked_per_relator"] == 12288
     assert result["type_i_signed_permutations_checked_per_relator"] == 46080
+    if result["one_step_connection_found"]:
+        assert result["common_one_step_classes"] == len(result["two_move_witnesses"])
+        for witness in result["two_move_witnesses"]:
+            assert cyclic_class(witness["geometric_move"]["image_word"]) == tuple(witness["common_cyclic_class"])
+            assert cyclic_class(witness["graph_of_spaces_move"]["image_word"]) == tuple(witness["common_cyclic_class"])
     return result
 
 

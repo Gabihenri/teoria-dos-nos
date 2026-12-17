@@ -1,7 +1,7 @@
 # Etapa 583-CZ.3-AH.7.249 — obstrução no nível dos conjuntos de 189 elementos
 
 **Data:** 17/12/2026  
-**Estado:** cálculo inteiro preparado; aguardando CI.
+**Estado:** homologada computacionalmente; conclusão matemática estrutural permanece condicional.
 
 ## Comparação dos déficits
 
@@ -38,3 +38,13 @@ Em \(m=564\), o limite calculado é
 ## Escopo
 
 Os testes e a CI verificam a aritmética inteira implementada e o certificado finito. Não demonstram a extensão dos lemas estruturais a \(k=189\), nem atingibilidade, optimalidade ou novidade. A conclusão combinatória permanece condicional.
+
+## Homologação computacional
+
+- Workflow: [execução 49997709181](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49997709181).
+- Job `audit-ah7-249`: `154116219005`, concluído com sucesso.
+- Cinco testes passaram; geração e upload do certificado aprovados.
+- Artefato: `ah7249-189set-obstruction`, ID `17088943907`.
+- SHA-256: `e618d604d400dfa9281c39b40d9ee079ff29aea144adb59385ace8c5004de180`.
+
+A homologação certifica a execução computacional descrita nesta etapa; não substitui a prova dos lemas estruturais.

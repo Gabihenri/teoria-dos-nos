@@ -27,8 +27,11 @@ def verify_r(r):
         if not is_minimal_cover(fam, U):
             continue
         checked += 1
-        # The private point of each generator is the unique element
-        # absent from the union of all other generators.
+        # For r=2, the sole generator is X itself (the one-pair edge case).
+        if r == 2:
+            assert fam[0] == frozenset(U)
+            continue
+        # For r>=3, each generator has exactly one private point.
         private = []
         for i, B in enumerate(fam):
             others = set().union(*(fam[:i] + fam[i+1:]))

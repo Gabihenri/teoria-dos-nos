@@ -1,3 +1,4 @@
+- AH.7.503 — **em CI**: os totais das oito assinaturas dependem empiricamente apenas de `k=α+β+γ`; por assinatura: k=0: 50.352; k=1: 112.728; k=2: 124.248; k=3: 67.416. Explicação por simetria `S3` ainda conjectural.
 - AH.7.502 — **em CI**: limite informacional condicional para 183 multiplicidades independentes após quociente por reversão; hipótese de suporte conhecido e independência explicitada.
 - AH.7.501 — **homologada** na CI `50127268067`: reconstrução exata; 8→6 classes e 348→183 termos; JSON 3.781→2.474 B (−34,6%); gzip 1.266→915 B (−27,7%); testes aprovados; artefato `17151210766`.
 - AH.7.500 — **homologada** na CI `50126933174`: 8 assinaturas estruturais, 8 verificações de transposição e testes unitários aprovados; 828.696 trocas preservadas; artefato `17150890840`.

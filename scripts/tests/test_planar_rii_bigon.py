@@ -7,7 +7,7 @@ def cert(sign_b=-1, over_b="u", connect=True):
     edges=(("a0","b0"),("a1","b1"),("a2","x"),("a3","y"),("b2","z"),("b3","w"))
     if not connect:
         edges=(("a0","x"),("a1","b1"),("a2","b0"),("a3","y"),("b2","z"),("b3","w"))
-    rotation=(("A",a.cyclic_darts),("B",b.cyclic_darts),
+    rotation=(("A",a.cyclic_darts),("B",("b1","b0","b2","b3")),
               ("X",("x",)),("Y",("y",)),("Z",("z",)),("W",("w",)))
     return BigonCertificate(edges,(a,b),rotation)
 

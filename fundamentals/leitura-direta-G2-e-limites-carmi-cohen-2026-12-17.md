@@ -369,3 +369,25 @@ Commits:
 - verificador: `b16a300d68592ef69e9852ff21f75591b8659fd2`;
 - testes: `c1931e8433e83f84c410614244e33f70969cba2b`;
 - workflow: `d20ff4434a9bfdf55c2a5e587e9765253e8dd0c4`.
+
+
+## 15. Fortalecimento do verificador: disjunção dos cancelamentos e fronteira
+
+A primeira versão verificava cada par isoladamente, mas não impedia que um mesmo crossing fosse reutilizado em dois pares RII, nem que o crossing residual fosse simultaneamente removido. Isso seria uma inconsistência combinatória relevante para qualquer alegação de redução.
+
+A versão atual acrescenta `validate_state`, que exige:
+- assinatura da fronteira com exatamente quatro portos distintos;
+- dois ramos distintos no crossing residual;
+- sinal residual pertencente a {−1,+1};
+- disjunção dos conjuntos de crossings dos diferentes pares RII;
+- crossing residual fora de todos os pares removidos.
+
+Foram adicionados três testes negativos: reutilização de crossing em dois pares, crossing residual também removido e assinatura com número incorreto de portos.
+
+**Resultado:** o verificador agora detecta essas inconsistências internas adicionais. Ainda não demonstra que a transcrição planar corresponde à figura original. O campo “bigon vazio” continua sendo uma premissa de entrada que requer testemunho geométrico.
+
+Commits desta ampliação:
+- `44e72ce77200d8bdcc75f04a110f04a9d12268a6` — validação de disjunção e fronteira;
+- `62520a63a1534640109cd960eb06f7c71fc3861d` — três testes de regressão.
+
+A consulta ao estado do commit não retornou status ou execução Actions; portanto não declaro CI executada nem aprovada. O clone local também não pôde ser feito por indisponibilidade de resolução de `github.com` no ambiente de execução. A validação executável permanece pendente.

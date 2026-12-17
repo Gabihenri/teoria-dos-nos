@@ -1,0 +1,28 @@
+name: Verify Landvoy pretzel Jones specialization
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/verify_landvoy_pretzel_jones.py"
+      - "scripts/tests/test_landvoy_pretzel_jones.py"
+      - ".github/workflows/verify-landvoy-pretzel-jones.yml"
+  pull_request:
+    paths:
+      - "scripts/verify_landvoy_pretzel_jones.py"
+      - "scripts/tests/test_landvoy_pretzel_jones.py"
+      - ".github/workflows/verify-landvoy-pretzel-jones.yml"
+  workflow_dispatch:
+
+jobs:
+  exact-laurent-specialization:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run exact Laurent verifier
+        run: python scripts/verify_landvoy_pretzel_jones.py
+      - name: Run unit tests
+        run: python -m unittest scripts.tests.test_landvoy_pretzel_jones -v

@@ -1,0 +1,24 @@
+name: Verify AH.7.370 Orientation-Aware Cellular Sewing
+on:
+  push:
+    branches: [research/ah7-370-oriented-cellular-sewing]
+    paths:
+      - "scripts/verify_stage583cz3ah7_370_oriented_cellular_sewing.py"
+      - "scripts/tests/test_stage583cz3ah7_370_oriented_cellular_sewing.py"
+      - ".github/workflows/verify-ah7-370-oriented-cellular-sewing.yml"
+      - "diario_de_pesquisa/etapa-583cz3ah7-370-oriented-cellular-sewing-2026-12-17.md"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  oriented-cellular-sewing:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python scripts/verify_stage583cz3ah7_370_oriented_cellular_sewing.py
+      - run: |
+          python -m pip install pytest==9.2.0
+          pytest -q scripts/tests/test_stage583cz3ah7_370_oriented_cellular_sewing.py

@@ -35,3 +35,10 @@ A análise é um cruzamento determinístico entre duas classificações no mesmo
 ## Estado inicial
 
 Implementação publicada; aguardando execução integral e testes unitários pela CI dedicada. Nenhuma conclusão sobre a quantidade de pares que mudam de classe será afirmada antes da saída validada.
+
+
+## Primeiro ciclo de validação e correção
+
+A primeira CI (`50089924928`) executou o verificador, mas encontrou uma falha na asserção da matriz de transição: a implementação estava incrementando a matriz uma vez por cenário (578 observações), embora a matriz devesse contar cada par apenas uma vez (153 unidades). A falha foi de agregação/contabilidade, não do cálculo das classes ou dos resíduos.
+
+Correção publicada no commit `4e5e052081e7269205491d75b5e94364a8066bf2`: a transição agora é contabilizada no laço de pares únicos, após a agregação dos cenários de cada par. A nova execução integral e os testes unitários são necessários antes de qualquer conclusão científica.

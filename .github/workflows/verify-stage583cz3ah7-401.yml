@@ -1,4 +1,4 @@
-name: Verify Stage 583-CZ.3-AH.7.401 All Graph Tree Maps
+name: Verify Stage 583-CZ.3-AH.7.401 All Graph Tree Maps (Revalidation)
 on:
   push:
     branches: [main]

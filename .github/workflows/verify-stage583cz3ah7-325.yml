@@ -26,3 +26,5 @@ jobs:
           pytest -q scripts/tests/test_stage583cz3ah7_325_edge_transitions.py
 
 # Re-run after correcting the edge orientation in the verifier.
+
+# Include non-strict monotone transitions in the exact regression.

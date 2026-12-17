@@ -22,3 +22,8 @@ A contagem estrutural deve coincidir com os 183 escalares registrados por AH.501
 
 ## Limites
 Limite condicional para o modelo de representação com suporte conhecido. Não prova optimalidade para o arquivo concreto nem constitui invariante topológico.
+
+
+## Homologação final
+
+A CI `50127732619` concluiu com sucesso. O verificador confirmou 183 multiplicidades no modelo, decompostas em 96 coordenadas-orbita nas classes fixas e 87 coordenadas nos representantes dos pares. Os três testes unitários passaram. Artefato `17150646715`, SHA-256 `8dfe034b7d773b51566132f1999a3bf1b1445f5deb8bdc7c64c2bc3c192ddb98`. Homologação computacional concluída, mantendo explícita a hipótese condicional de independência.

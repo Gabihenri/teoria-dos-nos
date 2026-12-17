@@ -53,3 +53,14 @@ A comparação está limitada a colagens finitas de superfícies poligonais cone
 ## Próxima questão
 
 A colagem de duas superfícies ao longo de várias circunferências produz uma estrutura de grafo de espaços. O próximo passo é construir uma apresentação por grupoide ou por grafo de grupos, incluindo caminhos entre componentes da interseção, e compará-la com o complexo CW quociente.
+
+
+## Homologação
+
+- [CI 50053131318](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50053131318) — sucesso.
+- Verificador principal aprovado.
+- Cinco testes automatizados aprovados.
+- As três comparações geométrico–algébricas produziram assinaturas reduzidas coincidentes.
+- A CI anterior identificou que os geradores da apresentação celular são registros com campos, enquanto os da apresentação amalgamada são identificadores textuais. A normalização explícita para identificadores corrigiu a incompatibilidade sem alterar as palavras dos relatores.
+
+**Estado:** AH.7.383 homologada para os três fixtures e para a classe de eliminações de Tietze implementada. Não é um algoritmo geral de equivalência de apresentações.

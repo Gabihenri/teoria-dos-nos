@@ -1,0 +1,26 @@
+name: Verify Stage 583-CZ.3-AH.7.324 Six-Label Poset Classification
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/verify_stage583cz3ah7_324_six_label_posets.py"
+      - "scripts/tests/test_stage583cz3ah7_324_six_label_posets.py"
+      - ".github/workflows/verify-stage583cz3ah7-324.yml"
+      - "diario_de_pesquisa/etapa-583cz3ah7-324-six-label-poset-classification-2026-12-17.md"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  exact-classification:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run exact classification
+        run: python scripts/verify_stage583cz3ah7_324_six_label_posets.py
+      - name: Run tests
+        run: |
+          python -m pip install pytest
+          pytest -q scripts/tests/test_stage583cz3ah7_324_six_label_posets.py

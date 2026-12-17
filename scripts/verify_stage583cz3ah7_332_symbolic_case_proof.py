@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """AH.7.332 symbolic case proof for the three-by-three incidence lemma."""
 from itertools import product
+import importlib.util
+from pathlib import Path
 
 # Incidence masks on generators 1,2,3.
 ALLOWED_FOR_PAIR_12 = (1, 2, 3, 5, 6, 7)
@@ -44,10 +46,11 @@ def verify_symbolic_case_classification():
     assert 3 * fixed_pair_count == 90
 
     # Cross-check against the independent exhaustive classifier from AH.7.331.
-    from verify_stage583cz3ah7_331_incidence_classification import (
-        classify_incidence_triples,
-    )
-    previous = classify_incidence_triples()
+    prior_path = Path(__file__).resolve().parent / "verify_stage583cz3ah7_331_incidence_classification.py"
+    spec = importlib.util.spec_from_file_location("ah7331_prior", prior_path)
+    prior_module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(prior_module)
+    previous = prior_module.classify_incidence_triples()
     assert previous["assignments_with_exactly_six_essential_subsets"] == 90
     assert previous["maximum_distinct_residual_labels"] == 5
 

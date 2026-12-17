@@ -26,6 +26,25 @@ Diferentemente do nível primário, o envelope inferior pode ter vários vértic
 - Testes: `scripts/tests/test_stage583cz3ah7_466_secondary_lower_envelopes.py`
 - Workflow: `.github/workflows/verify-stage583cz3ah7-466.yml`
 
+## Resultado do artefato AH.466
+
+A enumeração exata encontrou **2 transições secundárias** em toda a instância, distribuídas por apenas duas das 18 arestas. As demais 16 arestas não apresentam mudança do minimizador secundário dentro de nenhum dos dois lados da transição primária.
+
+| Aresta perturbada | Transição primária | Evento secundário | Escores ativos antes → depois | Mínimo no empate |
+|---|---:|---:|---:|---:|
+| (1,5) | `-4` | `-6` | (148+5\delta\to142+4\delta) | (118) |
+| (4,6) | `-4` | (-17/3) | (148+7\delta\to131+4\delta) | (325/3) |
+
+Os dois eventos ocorrem no lado esquerdo da transição primária, onde as MSTs minimizantes contêm a aresta perturbada. Em cada evento, há uma árvore minimizadora imediatamente antes, uma imediatamente depois e exatamente duas no empate. A inclinação cai de 5 para 4 no primeiro evento e de 7 para 4 no segundo, em concordância com o lema de monotonicidade das inclinações.
+
+No lado direito, para as duas arestas, o envelope secundário é representado pela reta (124+\delta) em todo o intervalo ((-4,\infty)). Na instância inteira, não surgiram outros vértices do envelope secundário.
+
+O domínio de positividade foi respeitado: para ((1,5)), o lado esquerdo é ((-7,-4)); para ((4,6)), é ((-6,-4)). Assim, os dois eventos secundários pertencem a domínios de peso positivo.
+
+**Interpretação:** a camada primária tem uma única transição por aresta, mas a camada secundária pode ter transições adicionais antes dela. Nesta instância, isso ocorre somente para duas arestas e uma vez em cada caso. Resultado combinatório do grafo auxiliar, sem implicação topológica.
+
+**Estado:** cálculo e artefato concluídos; homologação aguardando o encerramento dos testes da CI `50107687109`.
+
 ## O que será medido
 
 Para cada aresta:

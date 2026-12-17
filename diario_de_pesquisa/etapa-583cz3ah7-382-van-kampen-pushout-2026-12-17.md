@@ -73,3 +73,14 @@ Também não há decisão geral do problema da palavra, simplificador de apresen
 ## Critério de homologação
 
 A CI deve aprovar o verificador e os testes. A homologação cobre a implementação e os fixtures finitos, não uma solução geral de equivalência de apresentações.
+
+
+## Homologação computacional
+
+- [Execução 50052721683](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50052721683) — sucesso após correção da redução dos caminhos na árvore geradora.
+- Verificador principal aprovado.
+- Cinco testes automatizados aprovados.
+- Casos: disco–disco, anel–disco e anel–anel, cada par unido por uma única componente circular.
+- A tentativa inicial revelou uma falha de implementação: o caminho da árvore geradora ainda era referenciado após a contração da árvore. A correção remove esses termos, pois são identidade na apresentação celular baseada na árvore.
+
+**Homologação limitada:** a implementação produz os pushouts apresentados e valida os casos e postos abelianos incluídos. A comparação algorítmica completa com apresentações extraídas dos quocientes CW e o tratamento de interseções desconexas permanecem trabalho futuro.

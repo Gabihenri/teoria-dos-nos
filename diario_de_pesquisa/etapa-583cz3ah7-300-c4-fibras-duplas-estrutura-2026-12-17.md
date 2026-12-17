@@ -85,7 +85,7 @@ A ausência de \(C_4\) inteiramente dentro de \(S\) em 4×4 também decorre do l
 
 A família de máscaras
 \[
-(B_1,\ldots,B_6)=(7,11,16,1,48,48)
+(B_1,\ldots,B_6)=(7,11,16,1,49,49)
 \]
 representa:
 \[
@@ -126,3 +126,7 @@ O verificador refaz o censo ordenado 4×4, classifica as incidências \(C_4\) po
 **Computacionalmente exato:** classificação de localização dos pares \(C_4\) em todas as 26.640 incidências de fibras duplas do censo 4×4; nenhuma incidência interna ao cover mínimo.
 
 **Em aberto:** estabelecer uma contagem global que evite cobrar repetidamente a mesma fibra superior; tratar os outros três tipos de localização de \(C_4\); provar \(P\geq D\) em dimensão arbitrária e, separadamente, a conjectura principal \(\mu\leq2^{m-1}\).
+
+## 7. CI e homologação
+
+A execução [\`50018730975\`](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50018730975) concluiu com sucesso. O censo 4×4, a testemunha conectada 6×6 e os testes unitários foram aprovados. A execução anterior falhou porque a primeira testemunha 6×6 não era conectada; ela foi substituída pela família de máscaras \((7,11,16,1,49,49)\), e a versão corrigida passou integralmente.

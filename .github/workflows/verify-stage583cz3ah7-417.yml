@@ -1,5 +1,5 @@
 name: Verify Stage 583-CZ.3-AH.7.417 Minimum Nielsen Move Paths
-run-name: AH.7.417 weighted shortest Nielsen transports — corrected simple-tree baseline
+run-name: AH.7.417 weighted shortest Nielsen transports — corrected simple-tree baseline — key fix
 on:
   push:
     branches: [main]

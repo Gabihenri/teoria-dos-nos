@@ -395,3 +395,12 @@ A inspeção do validador de prontidão revelou que a construção do mapa `by_i
 A validação agora exige que os quatro IDs de estágio sejam strings não vazias antes de verificar unicidade e construir o mapa. Foi acrescentado teste adversarial específico. Commits: `9a9fd95afd31b2d12a6222217c894d0596055eb2` (correção) e `bad89806b1a1a7209f487c62b36cd00c50cc3fd2` (teste).
 
 A consulta de workflows para o commit de teste ainda não retornou execução. Portanto, esta alteração está publicada, mas a CI permanece pendente. O escopo é robustez do validador de prontidão; não altera a transcrição geométrica nem certifica G2.
+
+
+## Nova auditoria adversarial — crossing ID não-hashable
+
+Após a correção dos IDs de estágio, a inspeção do mesmo validador encontrou uma segunda ocorrência do padrão: a unicidade dos `crossing.id` era calculada com `set(stage_ids)` antes de validar que os identificadores eram strings. Um JSON com `crossing.id` como lista poderia causar `TypeError`.
+
+A verificação agora só calcula unicidade quando todos os IDs presentes são strings não vazias; caso contrário, marca a estrutura de crossings como incompleta. Foi adicionado teste adversarial `test_unhashable_crossing_id_is_rejected_without_crashing`.
+
+Commits: `634c05c6b0f335dd719bcaf55d2b8c67e5ee6ed5` (correção) e `f695ee13a9d8dcce283ee5a6e410f3ec4f9ee1f0` (teste). A CI do novo commit ainda não foi localizada na consulta de workflows. A correção anterior dos IDs de estágio, em contraste, foi aprovada no run `50163671948`, job `unit-tests`, com os passos de regressão, bookkeeping e rejeição do template incompleto todos em sucesso.

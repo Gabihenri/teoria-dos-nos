@@ -36,6 +36,10 @@ O verificador falha explicitamente se a diferença simétrica, as partições ou
 
 O resultado é um certificado computacional finito e condicionado às duas árvores primárias já examinadas. A igualdade entre incidência e mudança de classe neste conjunto não estabelece causalidade, regra universal para outras árvores/grafos, nem invariância topológica. A AH.447 não recalcula resíduos nem amplia a família de árvores minimizadoras.
 
-## Estado
+## Resultado e homologação
 
-Implementação publicada; aguardando CI dedicada. Não homologar antes da execução integral e dos testes unitários aprovados.
+CI dedicada `50091261617` aprovada: execução integral do verificador e os quatro testes unitários concluíram com sucesso. O job `exchange-edge-incidence` terminou com `success`.
+
+O certificado confirma, para o conjunto finito examinado: diferença simétrica {(0,1),(2,3)}; 33 pares incidentes e 120 não incidentes; 32 mudanças de classe, todas incidentes; zero mudanças entre os não incidentes; e uma única exceção incidente estável, ((0,1),(2,3)), classificada como corda–árvore nas duas árvores. Foram preservados os 153 pares e 578 cenários.
+
+**AH.7.447 homologada.** A conclusão permanece restrita às duas árvores primárias mínimas examinadas; não estabelece causalidade, universalidade ou invariância topológica.

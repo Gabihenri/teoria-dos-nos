@@ -105,45 +105,53 @@ def validate(data: dict, require_complete: bool = False) -> list[str]:
         errors.append("move ledger must be M1=2R3, M2=2R1, M3=1R2 with consecutive stages")
 
     crossings: list[object] = []
+    crossing_structure_consistent = True
     for stage in stages:
         stage_crossings = stage.get("crossings", [])
         if not isinstance(stage_crossings, list):
             errors.append(f"{stage.get('id')}: crossings must be a list")
+            crossing_structure_consistent = False
             continue
         crossings.extend(stage_crossings)
-    crossing_ids = [
-        c.get("id") for c in crossings
-        if isinstance(c, dict) and c.get("id") not in (None, "", "UNASSIGNED")
-    ]
-    half_edges = [
-        edge
-        for c in crossings if isinstance(c, dict)
-        for field in ("cyclic_half_edges", "oriented_half_edges")
-        for edge in (c.get(field) if isinstance(c.get(field), list) else [])
-        if isinstance(edge, str) and edge.strip()
-    ]
-    crossings_have_unique_ids = len(crossing_ids) == len(set(crossing_ids))
-    half_edge_records_well_formed = all(
-        isinstance(c, dict)
-        and isinstance(c.get("cyclic_half_edges"), list)
-        and isinstance(c.get("oriented_half_edges"), list)
-        and all(isinstance(edge, str) for edge in c["cyclic_half_edges"])
-        and all(isinstance(edge, str) for edge in c["oriented_half_edges"])
-        for c in crossings
-    )
-    crossings_have_unique_half_edges = (
-        half_edge_records_well_formed
-        and len(half_edges) == 2 * len(set(half_edges))
-        and all(
-            set(c["cyclic_half_edges"]) == set(c["oriented_half_edges"])
-            for c in crossings
+        stage_ids = [
+            c.get("id") for c in stage_crossings
+            if isinstance(c, dict) and c.get("id") not in (None, "", "UNASSIGNED")
+        ]
+        if len(stage_ids) != len(set(stage_ids)):
+            crossing_structure_consistent = False
+
+        stage_half_edges = [
+            edge
+            for c in stage_crossings if isinstance(c, dict)
+            for field in ("cyclic_half_edges", "oriented_half_edges")
+            for edge in (c.get(field) if isinstance(c.get(field), list) else [])
+            if isinstance(edge, str) and edge.strip()
+        ]
+        stage_records_well_formed = all(
+            isinstance(c, dict)
+            and isinstance(c.get("cyclic_half_edges"), list)
+            and isinstance(c.get("oriented_half_edges"), list)
+            and all(isinstance(edge, str) and edge.strip()
+                    for edge in c["cyclic_half_edges"])
+            and all(isinstance(edge, str) and edge.strip()
+                    for edge in c["oriented_half_edges"])
+            for c in stage_crossings
         )
-    )
+        if not stage_records_well_formed:
+            crossing_structure_consistent = False
+        else:
+            if len(stage_half_edges) != 2 * len(set(stage_half_edges)):
+                crossing_structure_consistent = False
+            if not all(
+                set(c["cyclic_half_edges"]) == set(c["oriented_half_edges"])
+                for c in stage_crossings
+            ):
+                crossing_structure_consistent = False
+
     complete = (
         bool(crossings)
         and all(_crossing_fields_complete(c) for c in crossings)
-        and crossings_have_unique_ids
-        and crossings_have_unique_half_edges
+        and crossing_structure_consistent
     )
 
     moves_complete = bool(moves) and all(

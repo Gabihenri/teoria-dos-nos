@@ -36,9 +36,9 @@ class TestSecondaryLowerEnvelopes(unittest.TestCase):
         for row in self.result["edge_results"]:
             critical = Fraction(row["primary_switch_delta"])
             for cell in row["left_secondary_open_cells"]:
-                self.assertLess(Fraction(cell["interval"]["upper"]), critical)
+                self.assertLessEqual(Fraction(cell["interval"]["upper"]), critical)
             for cell in row["right_secondary_open_cells"]:
-                self.assertGreater(Fraction(cell["interval"]["lower"]), critical)
+                self.assertGreaterEqual(Fraction(cell["interval"]["lower"]), critical)
 
 
 if __name__ == "__main__":

@@ -100,7 +100,7 @@ def main():
       "stage":"AH.7.116",
       "fifty_six_set_counting":"A minimal generating subfamily for a 56-set has at most fifty-five members. If it has fifty-five, all generators are pairs sharing the unique remaining point, hence a star. N56 <= g56 + sum_{r=2}^{54} C(a,r) + C(q,55), a=sum(g2,...,g55), q=g2.",
       "deficit":"D56>=C(m,56)-sum_{r=2}^{54}(55-r)C(m,r).",
-      "improvement":"D56-D55=C(m,56)-C(m,55)-sum_{r=2}^{53}C(m,r). At m=164 the ratio [C(m,55)+sum_{r=2}^{53}C(m,r)]/C(m,56)=1598019527357298646709058191570560338526921/2141281571776580408677159351211369684899440<1? This ratio is below 1, hence the difference is positive; however direct exact deficit calculation gives negative at m=164. Corrected ratio check is represented by direct integer difference: D56-D55=-1107085783403063489131210785233317292481643 at m=164, and +7392128328595229167087403408821069781236790 at m=165. First threshold m=165.",
+      "improvement":"D56-D55=C(m,56)-C(m,55)-sum_{r=2}^{54}C(m,r). At m=164 the ratio [C(m,55)+sum_{r=2}^{54}C(m,r)]/C(m,56)=2148073509098071595727044079955132367675401/2141281571776580408677159351211369684899440>1, giving difference -1107085783403063489131210785233317292481643. At m=165 the ratio is 52095436591847935882715297045200267035977641/52834649424707458799424037386082374014101320<1, giving difference +7392128328595229167087403408821069781236790. First threshold m=165.",
       "universal_bound":"mu <= max(2^m-D56,3*2^(m-2)) for m>=165.",
       "audit":rows,
       "scope":"structural combinatorial upper bound and exhaustive integer-parameter audit; no sharpness claim"

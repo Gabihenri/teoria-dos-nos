@@ -1,0 +1,28 @@
+name: Verify Carmi-Cohen residual degree audit
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/verify_carmi_cohen_residual_degree.py"
+      - "scripts/tests/test_carmi_cohen_residual_degree.py"
+      - ".github/workflows/verify-carmi-cohen-residual-degree.yml"
+  pull_request:
+    paths:
+      - "scripts/verify_carmi_cohen_residual_degree.py"
+      - "scripts/tests/test_carmi_cohen_residual_degree.py"
+      - ".github/workflows/verify-carmi-cohen-residual-degree.yml"
+  workflow_dispatch:
+
+jobs:
+  exact-algebra:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Reproduce p-basis degrees
+        run: python scripts/verify_carmi_cohen_residual_degree.py
+      - name: Unit tests
+        run: python -m unittest scripts.tests.test_carmi_cohen_residual_degree -v

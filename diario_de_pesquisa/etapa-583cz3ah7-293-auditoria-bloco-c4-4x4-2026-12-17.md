@@ -71,3 +71,9 @@ Próxima tentativa: classificar as fibras de \(\Phi(S)=\bigcup_{i\in S}B_i\) por
 **Verificado computacionalmente:** censo 4×4 de famílias distintas, conectadas e cobridoras; máximo 8 entre famílias com \(C_4\); máximo 7 na subclasse com bloco local de quatro imagens distintas.
 
 **Em aberto:** prova geral de \(C_4>0\Rightarrow\mu\le2^{m-1}\), especialmente com geradores repetidos, e classificação das colisões cruzadas.
+
+## 7. CI e homologação
+
+A execução inicial \`50014932081\` foi disparada pelo commit que introduziu o workflow, antes da atualização das expectativas no script e no teste; por isso, executou a versão intermediária do censo. A revisão do log identificou a divergência de contagem total de famílias conectadas/cobridoras, e o código foi corrigido para \(1094\).
+
+A execução posterior [\`50015001012\`](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50015001012) foi concluída com sucesso no commit \`cf4c7cdf1d6bc38e30cf131c909fef146e21947f\`: censo exato e testes unitários aprovados. A CI valida a enumeração finita e o contraexemplo local, não a conjectura geral.

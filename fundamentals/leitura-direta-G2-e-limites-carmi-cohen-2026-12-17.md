@@ -517,3 +517,14 @@ A página impressa 46 foi inspecionada como imagem para o exemplo \(L=3\). A seq
 G2 continua **plausível e não refutado**, com a sequência local de movimentos confirmada visualmente em nível de figura. A questão que resta não é a mera presença dos movimentos, mas a equivalência relativa à fronteira e a identificação dos sinais/portos. O verificador RII/R1 continua sendo apenas um validador de certificados fornecidos; não pode preencher essas lacunas a partir da imagem.
 
 Fonte primária consultada: Carmi–Cohen, arXiv:2606.22410v1, p. 45–46 (PDF público de 62 páginas). A cópia consultada mantém a identificação v1 e a data de submissão de 21/06/2026.
+
+
+## 20. Formato de transcrição orientada de tangle e correção do verificador (17/12/2026)
+
+Foi criado `scripts/verify_oriented_tangle_transcription.py` com testes e workflow próprios. O esquema representa quatro portos em ordem cíclica, cada crossing com quatro semiarcos em ordem cíclica, par superior, sinal e arcos orientados que conectam portos a semiarcos ou semiarcos entre si.
+
+A primeira execução da CI (`50142016777`) falhou no caso sintético positivo: o formato declarado para endpoints de crossing não correspondia à normalização usada internamente. O log foi inspecionado; a falha era do verificador, não uma inconsistência do diagrama de Carmi–Cohen. A implementação foi corrigida para resolver rótulos globais de semiarcos à incidência (crossing, halfedge).
+
+A CI seguinte (`50143254701`), job `154620954927`, concluiu com sucesso: **6 testes aprovados**. Commit da correção: `c955ffeebb8ad24e87df09cbcb5eeaf50c7c70f5`.
+
+**Limite:** o esquema e a CI validam a consistência interna de uma transcrição fornecida. Não inferem ordem cíclica, portos, sinais, sobrecruzamentos nem orientação a partir da figura. Nenhuma transcrição real das páginas 45–47 foi preenchida. G2/G4–G6 permanecem sem homologação geométrica.

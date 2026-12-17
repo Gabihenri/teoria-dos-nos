@@ -1,0 +1,28 @@
+name: Verify Stage 583-CZ.3-AH.7.447 Exchange-Edge Incidence
+run-name: AH.7.447 certify class changes against MST symmetric difference
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/verify_stage583cz3ah7_447_exchange_edge_incidence.py"
+      - "scripts/tests/test_stage583cz3ah7_447_exchange_edge_incidence.py"
+      - "scripts/verify_stage583cz3ah7_446_pair_class_transitions.py"
+      - "scripts/verify_stage583cz3ah7_445_alternative_mst_geometry.py"
+      - "scripts/verify_stage583cz3ah7_429_interaction_residuals.py"
+      - ".github/workflows/verify-stage583cz3ah7-447.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  exchange-edge-incidence:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Certify exchange-edge incidence
+        run: python scripts/verify_stage583cz3ah7_447_exchange_edge_incidence.py
+      - name: Run exchange-edge incidence tests
+        run: python -m unittest scripts/tests/test_stage583cz3ah7_447_exchange_edge_incidence.py -v

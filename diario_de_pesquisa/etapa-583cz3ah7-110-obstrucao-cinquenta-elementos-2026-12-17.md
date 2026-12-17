@@ -1,7 +1,7 @@
 # Etapa 583-CZ.3-AH.7.110 — obstrução no nível dos conjuntos de cinquenta elementos
 
 **Data:** 17/12/2026  
-**Estado:** EM HOMOLOGAÇÃO — aguardando CI.
+**Estado:** HOMOLOGADA — CI concluída com sucesso.
 
 ## 1. Estrutura geradora
 
@@ -75,8 +75,20 @@ A enumeração é exaustiva nesses dois universos, não amostragem, e não subst
 
 ## 6. Arquivos
 
-Script, seis testes, workflow e certificado `artifacts/ah7110-50set-obstruction.json` associados à etapa. A homologação final será registrada somente após CI verde.
+Script, seis testes, workflow e certificado `artifacts/ah7110-50set-obstruction.json` associados à etapa. A homologação final foi registrada após CI verde.
 
 ## 7. Escopo e ressalvas
 
 A estimativa combinatória é um limite superior. A CI verifica a implementação, os testes e a enumeração finita; não substitui a prova estrutural geral nem demonstra que o limite seja atingível.
+
+
+## 8. Homologação
+
+A execução homologatória **49968998881** terminou com conclusão `success`:
+- seis testes aprovados;
+- auditoria exaustiva de 2.178 vetores viáveis (m=6: 462; m=7: 1.716);
+- geração e upload do certificado aprovados;
+- artefato ID `17077616430`, nome `ah7110-50set-obstruction`;
+- SHA-256 do arquivo ZIP do artefato: `004be21995d5f8a8ed33b5652c137be203c445a8da9b2ec37c32829f47a59c08`.
+
+**Conclusão:** AH.7.110 homologada. A CI confirma a implementação, os seis testes e a enumeração finita; não substitui a prova estrutural geral nem demonstra sharpness do limite.

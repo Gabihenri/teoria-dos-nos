@@ -43,6 +43,6 @@ def main():
       "scope":"exact integer arithmetic and threshold comparison only; no sharpness, optimality, or novelty claim"
     }
     a.output.parent.mkdir(parents=True,exist_ok=True)
-    a.output.write_text(json.dumps(result,indent=2)+"\\n")
+    a.output.write_text(json.dumps(result,indent=2)+"\n")
     print(json.dumps({"threshold":405,"deltas":values,"bound_at_405":result["bound_at_405"]}))
 if __name__=="__main__": main()

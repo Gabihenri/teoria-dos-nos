@@ -38,3 +38,22 @@ Em \(m=462\), o limite calculado é
 ## Auditoria e limites
 
 Cinco testes verificam as identidades de fronteira, a identidade da diferença, os sinais, o primeiro limiar, a monotonicidade e o limite condicional. A CI valida implementação e aritmética, não prova a extensão dos lemas estruturais a \(k=155\), atingibilidade, optimalidade ou novidade. A conclusão combinatória permanece condicional.
+
+
+## Registro de CI e correção
+
+A primeira execução (\`49991519685\`) falhou em um teste de identidade: o intervalo da soma na fórmula explícita da diferença terminava em \(r=152\), omitindo o termo \(r=153\). A definição de \(D_{155}\) inclui esse termo; a identidade correta é
+\[
+D_{155}-D_{154}=\binom m{155}-\binom m{154}-\sum_{r=2}^{153}\binom mr.
+\]
+O teste, o analisador e a expressão no diário foram corrigidos. A execução subsequente concluiu com sucesso:
+
+- Run: \`49991600184\`
+- Job: \`154096322428\`
+- Resultado: \`completed / success\`
+- Artefato: \`ah7215-155set-obstruction\` (ID \`17087690913\`)
+- SHA-256: \`e2537798dc02cf2d9841b98d000088146618b17f552826a383cd654258b384f8\`
+
+Os cinco testes passaram, o certificado JSON foi gerado e enviado. O escritor do JSON foi inspecionado e termina com uma única sequência de escape \`\\n\). A falha inicial e sua causa permanecem registradas para rastreabilidade.
+
+A homologação é computacional: não substitui prova dos lemas estruturais usados no limite, nem estabelece atingibilidade, optimalidade ou novidade.

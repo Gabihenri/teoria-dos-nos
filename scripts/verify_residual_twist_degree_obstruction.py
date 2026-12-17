@@ -93,8 +93,8 @@ def verify_anchored_operator_difference(m: int) -> bool:
 def verify_locked_operator_difference(m: int) -> bool:
     if m < 0:
         raise ValueError('m must be nonnegative')
-    observed = add_x(locked_state_growth_term(2 * m + 1),
-                     locked_state_growth_term(2 * m - 1), scale=-1) if m >= 1 else locked_state_difference(m)
+    observed = add_x(locked_state_growth_parameter(m + 1),
+                     locked_state_growth_parameter(m), scale=-1)
     return observed == locked_state_difference(m)
 def anchored_residual_polynomial(m: int) -> PolyX:
     """R_m for m>=0, with R_0=1 and R_(m+1)=x^4 R_m+p*x^2*H."""
@@ -106,12 +106,18 @@ def anchored_residual_polynomial(m: int) -> PolyX:
         value = add_x(shift_x(value, 4), forcing)
     return value
 
+def locked_state_growth_parameter(m: int) -> PolyX:
+    """Return -p^2 R_m for every m>=0, including the unknot anchor R_0=1."""
+    if m < 0:
+        raise ValueError('m must be nonnegative')
+    return shift_x(p_squared_times(anchored_residual_closed_form(m)), 0, scale=-1)
+
+
 def locked_state_growth_term(length: int) -> PolyX:
     """Return -p^2 R_m, where the residual block has odd length L=2m-1."""
     if length < 1 or length % 2 == 0:
         raise ValueError('length must be a positive odd integer')
-    m = (length + 1) // 2
-    return shift_x(p_squared_times(anchored_residual_polynomial(m)), 0, scale=-1)
+    return locked_state_growth_parameter((length + 1) // 2)
 
 def locked_state_growth_audit(length: int, direct_combination_cap: int = 18) -> dict:
     growth = locked_state_growth_term(length)

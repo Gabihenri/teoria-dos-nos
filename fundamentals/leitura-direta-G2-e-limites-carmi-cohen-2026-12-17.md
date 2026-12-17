@@ -234,3 +234,54 @@ A formulação antiga da seção 3, segundo a qual o host cap já incorporaria (
 - G4: transformação visual para twist anti-paralelo identificada; portos ainda pendentes.
 - G5–G6: mecanismo RII fixo descrito e visualmente compatível; correspondência crossing-a-crossing ainda pendente.
 - Nenhuma nova falha algébrica ou contraexemplo à detecção do unknot foi obtido.
+
+
+## 12. Reconstrução lógica refinada de G2 e G4–G6 (17/12/2026)
+
+A inspeção em resolução ampliada das pp. 45–47 e a conferência do texto das pp. 38–39 e 44–47 permitem decompor as alegações em subpassos verificáveis.
+
+### G2 — colapso excepcional
+
+Para (s\in\{+,-\}), o estado excepcional tem quatro clasps com sinal s e todos os L crossings de Z com sinal s.
+
+1. Como L≥3, os crossings extremos (z_L,z_R) são distintos.
+2. Na extremidade esquerda, o desenho indica um R3 que desloca (z_L) através do strand-semente; o kink resultante é removido por R1.
+3. A versão com sinais invertidos é invocada para s=−. O mesmo procedimento é repetido à direita, removendo (z_R).
+4. O bloco restante tem L−2 crossings, todos de sinal s.
+5. Insere-se um par R2 cancelável de sinais (s,−s). O bloco volta a ter L crossings, agora L−1 de sinal s e um de sinal −s, portanto deixa de ser extremo no cubo.
+
+**O que a figura efetivamente confirma:** a sequência gráfica R3→R1 em cada ponta e a inserção posterior de R2; o exemplo L=3 mostra a configuração inicial e a configuração não excepcional final.
+
+**O que ainda falta:** provar com portos numerados que cada R3 conserva a fronteira orientada, que o arco removido é realmente um kink R1, e que o R2 inserido tem os dois ramos e sinais de cancelamento compatíveis com a orientação. A afirmação de isotopia relativa a ∂Δs é mais forte do que a semelhança visual dos desenhos.
+
+### G4 — recuperação do twist ordinário
+
+A face ρ fixa y0=0 e yL+1=0, deixando os outros dois sinais dos clasps como especificados no artigo. O desenho da p.47 mostra que, após essas duas suavizações, o bloco Z fica entre os dois fios externos como twist anti-paralelo ordinário.
+
+A checagem correta não é apenas contar crossings: deve-se comparar o tangle orientado resultante com o twist padrão, mantendo fixos os quatro portos da região de plantio. O desenho fornece evidência visual da conectividade pretendida, mas não enumera os quatro portos nem prova explicitamente que a identificação é relativa à fronteira. Portanto G4 continua **visualmente compatível, não geometricamente homologado**.
+
+### G5–G6 — faces de sinal residual
+
+O artigo fixa um padrão de pareamento RII no diagrama. Em cada um dos estados Z+ e Z−:
+- cada par escolhido deve ter sinais opostos e cancelar por RII;
+- exatamente um crossing deve permanecer;
+- os diagramas reduzidos devem ser idênticos fora do sinal desse crossing;
+- o crossing remanescente deve ser positivo em Z+ e negativo em Z−.
+
+Se essas quatro condições forem verificadas, G5 dá a redução a um crossing efetivo e G6 identifica a face residual com um cubo genuíno de dimensão um. A afirmação D(ρ,Z◦) ≅ D exige ainda que o sinal sobrevivente coincida com o crossing-semente original.
+
+**Ponto metodológico:** verificar apenas que os pares têm sinais opostos não basta. Um movimento RII exige também a configuração geométrica dos dois arcos e a orientação local adequada; além disso, o mesmo pareamento deve funcionar nos dois estados. A figura da p.47 sugere esse padrão, mas a transcrição cruzamento-a-cruzamento ainda não foi concluída.
+
+### Consequência para G7 e para o Lema 6.7
+
+G7 só pode ser aplicado depois de G4–G6 fornecerem um twist anti-paralelo e um crossing efetivo bem definidos. O smoothing-slide do Lema 6.6 transporta o smoothing ao longo do twist, mas não corrige uma identificação errada dos portos nem um pareamento RII inválido. Assim, a ordem rigorosa de homologação é G4 → G5/G6 → G7 → Lema 6.7. G8 é uma consequência de suporte em discos disjuntos depois que cada máquina local tiver sido validada.
+
+### Veredito desta etapa
+
+- G2: sequência de movimentos e contabilidade L→L−2→L entendidas; portos/orientações ainda não certificados.
+- G4: conectividade do twist anti-paralelo visualmente identificada; equivalência relativa à fronteira pendente.
+- G5–G6: critério exato de redução a um crossing isolado formalizado; pareamento geométrico ainda pendente.
+- Nenhum novo cálculo de bracket foi feito, porque ainda não existe uma transcrição independente confiável dos tangles.
+- Nenhuma refutação do teorema de detecção do unknot foi obtida. A auditoria permanece focada na validade da construção geométrica usada pelo preprint.
+
+Fontes primárias: arXiv:2606.22410v1, Proposition 5.12 (pp.38–39), desenvolvimento de G2 (pp.44–45), G3–G7 (pp.46–47).

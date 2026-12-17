@@ -1,5 +1,5 @@
 name: Verify AH.7.371 Common Boundary Subdivision
-# Includes the import-path hardening and cleaned regression assertion.
+# Includes the no-op subdivision identity and connected collision regression.
 on:
   push:
     branches: [research/ah7-371-common-boundary-subdivision]

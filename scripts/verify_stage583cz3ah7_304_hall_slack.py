@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """AH.7.304: exact Hall-slack census via subset zeta transforms (5x5)."""
 from collections import Counter
-from itertools import combinations_with_replacement
+from itertools import combinations, combinations_with_replacement
 
 
 def connected(generators):

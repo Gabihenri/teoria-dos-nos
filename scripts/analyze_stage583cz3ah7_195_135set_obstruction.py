@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""AH.7.195: exact comparison of the 135-set and 134-set deficits."""
+"""AH.7.195: exact comparison of the 135-set and 134-set deficits; JSON output newline verified."""
 from __future__ import annotations
 import argparse, json
 from math import comb

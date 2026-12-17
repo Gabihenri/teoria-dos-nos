@@ -57,3 +57,30 @@ Distribuições completas:
 Leitura preliminar: a não separabilidade do perfil lexicográfico completo AH.7.428 é muito mais frequente do que a não aditividade destes dois observáveis escalares. Em 563 cenários, ambos os valores escalares são aditivos apesar de o perfil completo continuar não separável. Isso evidencia que custo e escore secundário, isoladamente, não identificam toda a estrutura das árvores minimizadoras e suas multiplicidades.
 
 A conclusão acima permanece limitada aos observáveis escalares definidos e ao conjunto finito de cenários. A homologação formal da AH.7.429 depende da CI própria.
+
+## Homologação e resultados reproduzidos pela CI
+
+CI principal: [50077508645](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50077508645) — concluída com sucesso. O cálculo exaustivo terminou e os quatro testes automatizados passaram (`Ran 4 tests ... OK`). A extração abaixo foi refeita diretamente dos 578 registros emitidos pelo próprio job aprovado.
+
+- Candidatos: 612; admissíveis: **578**; excluídos: **34**.
+- Resíduo do custo MST: (I_C=-1) em 1 cenário, (0) em 575 e (+1) em 2.
+- Resíduo do mínimo secundário: (-8) em 1, (-6) em 1, (-4) em 4, (-2) em 1, (-1) em 1, (0) em 564, (+2) em 4 e (+4) em 2.
+- Distribuição conjunta ((I_C,I_S)): ((0,0)): **563**; ((0,-4)): 2; ((0,+4)): 2; ((0,-6)): 1; ((0,+2)): 4; ((0,-8)): 1; ((+1,-4)): 2; ((-1,0)): 1; ((0,-2)): 1; ((0,-1)): 1.
+- Pelo menos um resíduo não nulo: **15/578 (2,60%)**, em **8 pares** distintos.
+- Os três cenários com (I_C\ne0) são: arestas (0,1)–(2,3) com deltas (−1,−1) e (+1,+1), ambos (I_C=+1,I_S=-4); e arestas (0,2)–(0,4), deltas (+1,−1), com (I_C=-1,I_S=0).
+
+Pares distintos com pelo menos um resíduo escalar não nulo:
+1. (0,1)–(0,2)
+2. (0,1)–(1,3)
+3. (0,1)–(2,3)
+4. (0,2)–(0,4)
+5. (0,2)–(1,3)
+6. (0,2)–(2,3)
+7. (1,3)–(2,3)
+8. (4,5)–(5,7)
+
+A leitura preliminar anterior fica agora confirmada pela CI: em **563** cenários, os dois observáveis escalares são aditivos, embora o perfil lexicográfico completo continue não separável segundo AH.7.428. A diferença decorre de informação estrutural do perfil completo que não é capturada pelos dois números escalares.
+
+## Conclusão limitada
+
+A AH.7.429 está homologada computacionalmente para o grafo finito e para as 578 perturbações admissíveis enumeradas. A conclusão é sobre resíduos discretos dos dois observáveis especificados; não é um teorema de aditividade geral, nem afirma que os perfis de árvores minimizadoras sejam aditivos quando os dois resíduos escalares são zero.

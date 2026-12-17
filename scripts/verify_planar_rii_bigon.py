@@ -8,7 +8,6 @@ certificate; it does not transcribe or infer data from a paper figure.
 """
 from __future__ import annotations
 from dataclasses import dataclass
-from collections import Counter
 
 @dataclass(frozen=True)
 class Crossing:
@@ -103,10 +102,22 @@ def validate_bigon(cert: BigonCertificate) -> list[str]:
     else:
         phi={d:sigma[edge_map[d]] for d in darts}
         faces=_cycles(phi)
-        bigon_faces=[f for f in faces if len(f)==2 and
-                     all(edge_map[d] in darts for d in f)]
+        vertex_by_dart={d:v for v,ds in cert.rotation for d in ds}
+        # A length-two face elsewhere in the map is irrelevant: its two
+        # boundary darts must be exactly the candidate A/B crossings, and
+        # each dart must run along one of the two A--B connecting edges.
+        bigon_faces=[
+            face for face in faces
+            if len(face)==2
+            and {vertex_by_dart.get(d) for d in face}=={a.vertex,b.vertex}
+            and all(
+                (vertex_by_dart.get(d)==a.vertex and edge_map[d] in b.cyclic_darts)
+                or (vertex_by_dart.get(d)==b.vertex and edge_map[d] in a.cyclic_darts)
+                for d in face
+            )
+        ]
         if not bigon_faces:
-            errors.append("rotation system contains no two-edge bigon face")
+            errors.append("rotation system contains no two-edge bigon face for the candidate crossings")
     return errors
 
 def require_valid_bigon(cert: BigonCertificate) -> None:

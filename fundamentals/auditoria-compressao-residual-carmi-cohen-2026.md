@@ -171,3 +171,24 @@ A revisão externa de Barnett afirma que, na sequência ilustrada para L=3, os q
 Nosso verificador reproduz a soma de estados dos três PDs. Ainda não derivamos independentemente os PDs das figuras, portanto a correspondência figura→PD permanece dependente da auditoria externa. A sequência textual R3/R1/R2 é plausível como movimento local sob as condições descritas, mas isso não basta se a figura final efetivamente altera sinais/orientação. G2 permanece uma objeção séria sob validação visual independente, não uma falha estabelecida diretamente por nós.
 
 A objeção residual ao cap 22 é uma linha distinta. A revisão externa afirma que ela atinge a conclusão universal do Lema 5.8 antes de qualquer hipótese posterior de âncora do Theorem 5.10. Ambas as linhas impedem, se confirmadas, que o argumento submetido seja aceito tal como está; nenhuma fornece contraexemplo à conjectura de detecção do unknot.
+
+## 13. Explicitação da origem skein da recorrência
+
+A auditoria externa especifica os dados locais da família marcada:
+[
+V_1=x^2+x^6-x^8,qquad H=-x-x^5,
+]
+com (H) o smoothing orientado fixo. Na convenção da fonte,
+[
+x^{-2}V_+-x^2V_-=pV_0
+quadLongrightarrowquad
+V_+=x^4V_-+x^2pV_0.
+]
+Se a troca do crossing marcado se reduz por RII ao residual de comprimento L−2, então (V_-=V_{L-2}), (V_0=H), e
+[
+x^2pH=x^2(x-x^{-1})(-x-x^5)
+=x^2-x^4+x^6-x^8=C(x).
+]
+Logo (V_L=x^4V_{L-2}+C(x)). A identidade Laurent foi adicionada ao verificador e a teste unitário.
+
+A parte algébrica da relação skein está agora reproduzida independentemente. A redução geométrica do diagrama trocado por RII, com preservação do tangle marcado e da orientação, ainda precisa de reconstrução própria. A revisão externa ressalta que a família deve ser definida por diagrama marcado explícito; um crossing arbitrário do braid padrão do trevo não é substituto.

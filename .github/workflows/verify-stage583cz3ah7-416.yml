@@ -1,0 +1,27 @@
+name: Verify Stage 583-CZ.3-AH.7.416 Minimal Nielsen Generators
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/verify_stage583cz3ah7_411_nielsen_path_coherence.py"
+      - "scripts/verify_stage583cz3ah7_414_rooted_nielsen_transport_atlas.py"
+      - "scripts/verify_stage583cz3ah7_416_minimal_nielsen_generators.py"
+      - "scripts/tests/test_stage583cz3ah7_416_minimal_nielsen_generators.py"
+      - ".github/workflows/verify-stage583cz3ah7-416.yml"
+      - "diario_de_pesquisa/etapa-583cz3ah7-416-minimal-nielsen-generators-2026-12-17.md"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  minimal-nielsen-generators:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python scripts/verify_stage583cz3ah7_416_minimal_nielsen_generators.py
+      - run: |
+          python -m pip install pytest==9.2.0
+          pytest -q scripts/tests/test_stage583cz3ah7_416_minimal_nielsen_generators.py

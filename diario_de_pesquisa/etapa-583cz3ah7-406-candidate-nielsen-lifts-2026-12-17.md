@@ -30,3 +30,16 @@ Uma fatoração em GL(5,Z) não determina unicamente um levantamento a Aut(F5). 
 - `.github/workflows/verify-stage583cz3ah7-406.yml`
 
 CI aguardando execução; homologação depende do workflow.
+
+## Resultado observado na CI
+
+Workflow `50066148427`: **success**. O verificador executou as 18 transições e os quatro testes passaram.
+
+- As 18 tuplas candidatas reproduzem exatamente as matrizes de abelianização das tuplas-alvo.
+- Houve igualdade livre completa em **2 das 18 transições**.
+- No total, **66 das 90 coordenadas** coincidiram palavra a palavra.
+- Nas outras 16 transições, a sequência determinística levantada a partir da fatoração matricial não reproduziu integralmente a tupla geométrica-alvo.
+
+Isto é um resultado informativo: a fatoração em matrizes não escolhe, por si só, o levantamento correto em (mathrm{Aut}(F_5)). As duas coincidências completas fornecem certificados explícitos para essas duas transições específicas; as demais permanecem sem certificado por este método. Não se conclui que sejam não equivalentes por Nielsen.
+
+A AH.7.405 também possui execução CI concluída com sucesso (workflow `50065922728`).

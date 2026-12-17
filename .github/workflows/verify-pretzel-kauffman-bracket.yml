@@ -1,0 +1,28 @@
+name: Verify P(-3,5,7) Kauffman bracket
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/verify_pretzel_kauffman_bracket.py"
+      - "scripts/tests/test_pretzel_kauffman_bracket.py"
+      - ".github/workflows/verify-pretzel-kauffman-bracket.yml"
+  pull_request:
+    paths:
+      - "scripts/verify_pretzel_kauffman_bracket.py"
+      - "scripts/tests/test_pretzel_kauffman_bracket.py"
+      - ".github/workflows/verify-pretzel-kauffman-bracket.yml"
+  workflow_dispatch:
+
+jobs:
+  exact-bracket:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Compute exact Laurent bracket
+        run: python scripts/verify_pretzel_kauffman_bracket.py
+      - name: Unit tests
+        run: python -m unittest scripts.tests.test_pretzel_kauffman_bracket -v

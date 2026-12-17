@@ -18,6 +18,25 @@ def valid():
         ),
     )
 
+def two_crossing_tangle():
+    return OrientedTangle(
+        "two-crossings",
+        ("N", "E", "S", "W"),
+        (
+            Crossing("c1", ("a", "b", "c", "d"), ("a", "c"), 1),
+            Crossing("c2", ("e", "f", "g", "h"), ("e", "g"), -1),
+        ),
+        (
+            OrientedArc("n_to_c1", ("port", "N"), ("crossing", "a")),
+            OrientedArc("c1_to_c2", ("crossing", "c"), ("crossing", "e")),
+            OrientedArc("c2_to_s", ("crossing", "g"), ("port", "S")),
+            OrientedArc("w_to_c1", ("port", "W"), ("crossing", "d")),
+            OrientedArc("c1_to_c2_other", ("crossing", "b"), ("crossing", "h")),
+            OrientedArc("c2_to_e", ("crossing", "f"), ("port", "E")),
+        ),
+    )
+
+
 class TestOrientedTangleTranscription(unittest.TestCase):
     def test_accepts_consistent_synthetic_tangle(self):
         self.assertEqual(validate_tangle(valid()), [])
@@ -60,6 +79,16 @@ class TestOrientedTangleTranscription(unittest.TestCase):
         errors = validate_tangle(bad)
         self.assertTrue(any("globally unique" in e for e in errors))
 
+
+    def test_boundary_connectivity_traces_through_multiple_crossings(self):
+        self.assertEqual(
+            validate_tangle(two_crossing_tangle()),
+            [],
+        )
+        self.assertEqual(
+            boundary_connectivity_signature(two_crossing_tangle()),
+            (("N", "S"), ("W", "E")),
+        )
 
     def test_boundary_signature_records_oriented_endpoints_in_cyclic_order(self):
         self.assertEqual(

@@ -34,6 +34,8 @@ def verify():
     provenance, vertex_provenance = AH393.quotient_edge_provenance(
         surfaces, gluings, offsets, degrees
     )
+    primal_tree = AH394.AH392.spanning_tree(quotient, reverse=False)
+    decomposition = AH394.AH392._tree_cotree_basis(quotient, primal_tree)
     trees = _all_graph_trees(len(surfaces), gluings)
     if len(trees) != 8:
         raise AssertionError(f"expected the eight AH.386 graph trees, got {len(trees)}")
@@ -42,7 +44,7 @@ def verify():
     for tree in trees:
         presentation, images = AH394._graph_presentation_map(
             surfaces, gluings, offsets, degrees, quotient,
-            provenance, vertex_provenance, quotient_result["edge_images"],
+            provenance, vertex_provenance, decomposition["edge_images"],
             graph_tree_override=tree,
         )
         failed = []

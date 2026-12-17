@@ -63,3 +63,8 @@ Cinco testes cobrem a varredura dos sinais, identidade normalizada, monotonicida
 
 ## Limites
 O certificado não é prova uniforme para todos os k e não demonstra qualquer extensão de lemas estruturais, atingibilidade, sharpness, optimalidade ou novidade.
+
+## CI AH.7.286
+- [Execução final](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50010122949) — sucesso; cinco testes, certificado gerado e enviado.
+- Artefato: `ah7286-threshold-conjecture` (ID `17095316334`); digest SHA-256: `e6f5e70c05eced663866a939df9579cf0a1bafa1f7ae504e505d177621ecf31c`.
+- Commit auditado: `08d272ce450311efde57797b09211d563553deec`.

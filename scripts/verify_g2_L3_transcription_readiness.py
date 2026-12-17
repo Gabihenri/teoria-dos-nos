@@ -33,8 +33,13 @@ def _crossing_fields_complete(crossing: object) -> bool:
         crossing.get("id") not in (None, "", "UNASSIGNED")
         and crossing.get("sign") in ("+", "-")
         and isinstance(cyclic, list) and len(cyclic) == 4
+        and all(isinstance(edge, str) and edge.strip() for edge in cyclic)
+        and len(set(cyclic)) == 4
         and crossing.get("over_strand") not in (None, "", "UNASSIGNED")
         and isinstance(oriented, list) and len(oriented) == 4
+        and all(isinstance(edge, str) and edge.strip() for edge in oriented)
+        and len(set(oriented)) == 4
+        and set(oriented) == set(cyclic)
         and crossing.get("local_disk") not in (None, "", "UNASSIGNED")
     )
 
@@ -106,13 +111,42 @@ def validate(data: dict, require_complete: bool = False) -> list[str]:
             errors.append(f"{stage.get('id')}: crossings must be a list")
             continue
         crossings.extend(stage_crossings)
-    complete = bool(crossings) and all(_crossing_fields_complete(c) for c in crossings)
+    crossing_ids = [
+        c.get("id") for c in crossings
+        if isinstance(c, dict) and c.get("id") not in (None, "", "UNASSIGNED")
+    ]
+    half_edges = [
+        edge
+        for c in crossings if isinstance(c, dict)
+        for field in ("cyclic_half_edges", "oriented_half_edges")
+        for edge in (c.get(field) if isinstance(c.get(field), list) else [])
+        if isinstance(edge, str) and edge.strip()
+    ]
+    crossings_have_unique_ids = len(crossing_ids) == len(set(crossing_ids))
+    crossings_have_unique_half_edges = (
+        len(half_edges) == 2 * len(set(half_edges))
+        and all(
+            isinstance(c, dict)
+            and isinstance(c.get("cyclic_half_edges"), list)
+            and isinstance(c.get("oriented_half_edges"), list)
+            and set(c["cyclic_half_edges"]) == set(c["oriented_half_edges"])
+            for c in crossings
+        )
+    )
+    complete = (
+        bool(crossings)
+        and all(_crossing_fields_complete(c) for c in crossings)
+        and crossings_have_unique_ids
+        and crossings_have_unique_half_edges
+    )
 
     moves_complete = bool(moves) and all(
         isinstance(m, dict)
         and m.get("verified") is True
         and isinstance(m.get("support_disks"), list)
         and len(m["support_disks"]) == m.get("multiplicity")
+        and all(isinstance(disk, str) and disk.strip() for disk in m["support_disks"])
+        and len(set(m["support_disks"])) == len(m["support_disks"])
         and m.get("boundary_fixed") is True
         for m in moves
     )

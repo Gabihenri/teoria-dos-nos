@@ -1,0 +1,90 @@
+#!/usr/bin/env python3
+"""Validate combinatorial consistency of a supplied oriented tangle transcription.
+
+This checks incidence/orientation bookkeeping only. It does NOT infer a planar
+embedding, crossing signs, or Reidemeister moves from a source figure.
+"""
+from __future__ import annotations
+from dataclasses import dataclass
+
+Endpoint = tuple[str, str]  # ("crossing_id", "halfedge_id") or ("port", "port_id")
+
+@dataclass(frozen=True)
+class Crossing:
+    crossing_id: str
+    cyclic_order: tuple[str, str, str, str]
+    over_pair: tuple[str, str]
+    sign: int
+
+@dataclass(frozen=True)
+class OrientedArc:
+    arc_id: str
+    source: Endpoint
+    target: Endpoint
+
+@dataclass(frozen=True)
+class OrientedTangle:
+    tangle_id: str
+    boundary_order: tuple[str, str, str, str]
+    crossings: tuple[Crossing, ...]
+    arcs: tuple[OrientedArc, ...]
+
+def validate_tangle(tangle: OrientedTangle) -> list[str]:
+    errors: list[str] = []
+    if not tangle.tangle_id:
+        errors.append("tangle id must be nonempty")
+    if len(tangle.boundary_order) != 4 or len(set(tangle.boundary_order)) != 4:
+        errors.append("boundary must list exactly four distinct ports in cyclic order")
+    crossing_ids = [c.crossing_id for c in tangle.crossings]
+    if any(not x for x in crossing_ids) or len(set(crossing_ids)) != len(crossing_ids):
+        errors.append("crossing ids must be nonempty and unique")
+    ports = set(tangle.boundary_order)
+    halfedges: set[Endpoint] = set()
+    for c in tangle.crossings:
+        if len(c.cyclic_order) != 4 or len(set(c.cyclic_order)) != 4:
+            errors.append(f"{c.crossing_id}: cyclic order must contain four distinct halfedges")
+        if len(c.over_pair) != 2 or len(set(c.over_pair)) != 2:
+            errors.append(f"{c.crossing_id}: overpair must contain two distinct halfedges")
+        elif not set(c.over_pair).issubset(set(c.cyclic_order)):
+            errors.append(f"{c.crossing_id}: overpair is not contained in cyclic order")
+        if c.sign not in (-1, 1):
+            errors.append(f"{c.crossing_id}: crossing sign must be +1 or -1")
+        for h in c.cyclic_order:
+            halfedges.add((c.crossing_id, h))
+    if len(halfedges) != 4 * len(tangle.crossings):
+        errors.append("crossing halfedge labels are not globally unique")
+    used: dict[Endpoint, int] = {}
+    arc_ids: set[str] = set()
+    for arc in tangle.arcs:
+        if not arc.arc_id or arc.arc_id in arc_ids:
+            errors.append("arc ids must be nonempty and unique")
+        arc_ids.add(arc.arc_id)
+        if arc.source == arc.target:
+            errors.append(f"{arc.arc_id}: source and target must differ")
+        for endpoint in (arc.source, arc.target):
+            kind, identifier = endpoint
+            if kind == "crossing":
+                if endpoint not in halfedges:
+                    errors.append(f"{arc.arc_id}: references unknown crossing halfedge {endpoint}")
+                used[endpoint] = used.get(endpoint, 0) + 1
+            elif kind == "port":
+                if identifier not in ports:
+                    errors.append(f"{arc.arc_id}: references unknown boundary port {identifier}")
+                used[endpoint] = used.get(endpoint, 0) + 1
+            else:
+                errors.append(f"{arc.arc_id}: endpoint kind must be crossing or port")
+    for h in halfedges:
+        if used.get(h, 0) != 1:
+            errors.append(f"crossing halfedge {h} must belong to exactly one oriented arc")
+    for p in ports:
+        if used.get(("port", p), 0) != 1:
+            errors.append(f"boundary port {p} must belong to exactly one oriented arc")
+    return errors
+
+def require_valid_tangle(tangle: OrientedTangle) -> None:
+    errors = validate_tangle(tangle)
+    if errors:
+        raise ValueError("; ".join(errors))
+
+if __name__ == "__main__":
+    print("Oriented tangle transcription checker ready; supply a transcription via the Python API.")

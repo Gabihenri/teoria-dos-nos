@@ -1,0 +1,27 @@
+name: Verify Stage 583-CZ.3-AH.7.453 Exception Scenario Alignment
+run-name: AH.7.453 align residuals by signed perturbation scenario
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/verify_stage583cz3ah7_453_exception_scenario_alignment.py"
+      - "scripts/tests/test_stage583cz3ah7_453_exception_scenario_alignment.py"
+      - "scripts/verify_stage583cz3ah7_450_common_companion_pairing.py"
+      - "scripts/verify_stage583cz3ah7_429_interaction_residuals.py"
+      - ".github/workflows/verify-stage583cz3ah7-453.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  exception-scenario-alignment:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Align exact residuals by signed perturbation scenario
+        run: python scripts/verify_stage583cz3ah7_453_exception_scenario_alignment.py
+      - name: Run AH.453 unit tests
+        run: python -m unittest scripts/tests/test_stage583cz3ah7_453_exception_scenario_alignment.py -v

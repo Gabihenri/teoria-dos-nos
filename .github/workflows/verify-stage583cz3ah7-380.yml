@@ -1,0 +1,28 @@
+name: Verify Stage 583-CZ.3-AH.7.380 Iterated Gluing
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/verify_stage583cz3ah7_374_boundary_cw_gluing.py"
+      - "scripts/verify_stage583cz3ah7_376_common_boundary_refinement.py"
+      - "scripts/verify_stage583cz3ah7_377_surface_classification.py"
+      - "scripts/verify_stage583cz3ah7_379_gluing_surface_classification.py"
+      - "scripts/verify_stage583cz3ah7_380_iterated_gluing.py"
+      - "scripts/tests/test_stage583cz3ah7_380_iterated_gluing.py"
+      - ".github/workflows/verify-stage583cz3ah7-380.yml"
+      - "diario_de_pesquisa/etapa-583cz3ah7-380-iterated-gluing-2026-12-17.md"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  iterated-gluing:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python scripts/verify_stage583cz3ah7_380_iterated_gluing.py
+      - run: |
+          python -m pip install pytest==9.2.0
+          pytest -q scripts/tests/test_stage583cz3ah7_380_iterated_gluing.py

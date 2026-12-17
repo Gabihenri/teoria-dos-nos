@@ -1,0 +1,44 @@
+# Etapa 583-CZ.3-AH.7.387 — grafo de posto ciclomático 3 com superfícies-vértice mistas
+
+**Data:** 17/12/2026  
+**Repositório:** `Gabihenri/teoria-dos-nos`  
+**Branch:** `main`
+
+## Pergunta
+
+A contagem de geradores estáveis por `E - V + 1`, verificada em AH.7.385–386, continua correta em um grafo com três ciclos independentes e tipos topológicos diferentes nos vértices?
+
+## Construção
+
+O grafo tem cinco vértices e sete arestas: um ciclo de comprimento cinco mais duas cordas. Sua sequência de graus é ((3,3,3,3,2)), compatível com as quantidades de fronteiras das superfícies-vértice.
+
+- Quatro vértices são pares de calças triangulados (gênero 0, três fronteiras cada).
+- Um vértice é um anel triangular (gênero 0, duas fronteiras).
+- As sete colagens consomem todas as 14 componentes de fronteira.
+
+Assim,
+[
+eta_1(G)=7-5+1=3.
+]
+A soma das características de Euler é (-4); como todas as fronteiras são pareadas, o quociente esperado é fechado. Se orientável, a equação (2-2g=-4) prevê gênero 3 e (operatorname{rank}H_1=6).
+
+## Implementação
+
+- `scripts/verify_stage583cz3ah7_387_rank_three_mixed_surface_graph.py`
+- `scripts/tests/test_stage583cz3ah7_387_rank_three_mixed_surface_graph.py`
+- `.github/workflows/verify-stage583cz3ah7-387.yml`
+
+O verificador reutiliza a construção triangulada de pares de calças de AH.7.386 e define um anel com duas fronteiras triangulares. Enumera as (2^7=128) atribuições de graus de mapa de fronteira para localizar uma realização orientável de gênero 3, depois compara a apresentação do grafo de espaços com a apresentação celular do quociente CW.
+
+## Critérios de aprovação
+
+1. Cinco vértices e sete arestas, com posto ciclomático 3.
+2. Três geradores estáveis.
+3. Quociente fechado orientável de gênero 3 e (chi=-4).
+4. Posto da abelianização racional igual a 6.
+5. Coincidência das assinaturas reduzidas algébrica e geométrica.
+6. Testes de rejeição para grafo desconexo e reutilização indevida de fronteira.
+
+## Estado epistemológico
+
+Os valores acima são previsões topológicas e critérios verificáveis para este fixture. A eventual aprovação computacional valida apenas este grafo misto concreto e as identificações explicitamente construídas. Não estabelece um teorema novo para todos os grafos finitos de superfícies, nem um algoritmo geral de equivalência de apresentações.

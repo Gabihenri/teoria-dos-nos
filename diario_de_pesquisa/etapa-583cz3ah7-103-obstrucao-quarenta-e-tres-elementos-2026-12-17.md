@@ -1,7 +1,7 @@
 # Etapa 583-CZ.3-AH.7.103 — obstrução no nível dos conjuntos de quarenta e três elementos
 
 **Data:** 17/12/2026  
-**Estado:** LIMITE ESTRUTURAL FORMULADO; IMPLEMENTAÇÃO E TESTES SUBMETIDOS À CI.
+**Estado:** HOMOLOGADA — CI concluída com sucesso.
 
 ## 1. Lema estrutural
 
@@ -80,3 +80,15 @@ A enumeração é exaustiva para os dois valores testados, não amostragem, e n�
 - Certificado: \`artifacts/ah7103-43set-obstruction.json\`
 
 **Conclusão provisória:** a exceção de 42 geradores é uma estrela de 42 pares; o déficit melhora AH.7.102 pela primeira vez em m=126. Homologação depende da CI.
+
+
+## 7. Homologação
+
+A execução homologatória **49966717624** terminou com conclusão \`success\`:
+- seis testes aprovados;
+- auditoria exaustiva de 2.178 vetores viáveis (m=6: 462; m=7: 1.716);
+- auditoria e upload do certificado aprovados;
+- artefato ID \`17076915765\`, nome \`ah7103-43set-obstruction\`;
+- SHA-256 \`8f14e2a50d377709c1e6057815dbd46798edfcd6cb214d0ef7cbac4e9571c97d\`.
+
+**Conclusão:** AH.7.103 homologada. A CI valida implementação, testes e enumeração finita; não substitui a prova estrutural geral nem demonstra sharpness do limite.

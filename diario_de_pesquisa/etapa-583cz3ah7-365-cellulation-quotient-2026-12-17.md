@@ -24,7 +24,7 @@ A cellulação quociente tem a característica de Euler da esfera.
 ## Limitações e auditoria
 - O código valida fechamentos de caminhadas, incidências e correspondência completa.
 - A operação é um quociente de cellulações, não uma reconstrução de (alpha,sigma) de um mapa ribbon.
-- A implementação mínima rejeita arestas que se tornem laços no quociente; uma versão geral deverá permitir loops e arestas paralelas.
+- A implementação mínima exige identificadores disjuntos entre patches e rejeita arestas que se tornem laços no quociente; uma versão geral deverá permitir loops e arestas paralelas.
 - A etapa não reconhece diagramas de nós nem calcula invariantes.
 - A colagem é orientada: a identificação dos extremos usa sentidos opostos nas duas fronteiras.
 

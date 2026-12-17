@@ -73,3 +73,11 @@ A hipótese de exatamente seis subconjuntos essenciais é crucial. A etapa não 
 O verificador `scripts/verify_stage583cz3ah7_332_symbolic_case_proof.py` confere a estrutura do par cobertor, as seis linhas de rótulos, a contagem por inclusão-exclusão e a concordância com a classificação AH.7.331. Três testes cobrem a tabela, a contagem e as duas configurações que atingem cinco rótulos.
 
 **Estado:** prova finita por seis casos registrada; CI pendente.
+
+## 7. CI, correção e homologação
+
+A primeira execução [50035695244](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50035695244) executou o verificador principal com sucesso, mas os testes revelaram que a importação do verificador AH.7.331 dependia do diretório de execução. A importação foi corrigida para carregar o arquivo irmão por caminho absoluto relativo a `__file__`.
+
+A execução posterior [50035723799](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50035723799) concluiu com sucesso: verificador e três testes passaram.
+
+**AH.7.332 homologada pela CI.**

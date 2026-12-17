@@ -51,3 +51,10 @@ Reconstruir os diagramas PD diretamente das figuras do artigo, validar portos, o
 Workflow `50134978477`: **success**. A rotina e os três testes unitários passaram. Foram reproduzidos graus 7, 11, 15 e 51 para L=1,3,5,23 e coeficiente líder de B igual a -1.
 
 A aprovação certifica somente a aritmética da recorrência fornecida. Não certifica que a recorrência decorre do diagrama geométrico do artigo nem que as hipóteses de Proposition 5.12 se aplicam.
+
+
+## Correção metodológica posterior — 17/12/2026
+
+A conclusão anterior de que G2 estaria refutado foi retirada. A CI do bracket valida somente os três códigos PD inseridos, não sua transcrição das figuras. O PDF integral foi lido: a p. 45 apresenta o argumento G2 (R3/R1 nas duas extremidades e inserção de um par R2 cancelável), e a p. 46 ilustra L=3. Ainda não derivamos PDs independentemente dessas figuras.
+
+A revisão externa de dependências também declara que a objeção do grau residual não dá veredito isolado sobre G2. Portanto G2 fica **sob auditoria**, sem conclusão de falha. Ver `fundamentals/correcao-auditoria-G2-carmi-cohen-2026-12-17.md`. A CI `50135355763` permanece uma verificação aritmética condicional aos PDs fornecidos.

@@ -151,8 +151,11 @@ def _tree_cotree_basis(complex_data, primal_tree):
         pos = positions[0]
         parent_sign = face[pos][1]
         before, after = face[:pos], face[pos+1:]
-        a = _reduce(letter for e, sign in before for letter in _oriented_image(e, sign, edge_images))
-        b = _reduce(letter for e, sign in after for letter in _oriented_image(e, sign, edge_images))
+        def recursive_oriented_image(candidate, sign):
+            value = image(candidate)
+            return value if sign == 1 else _inverse(value)
+        a = _reduce(letter for e, sign in before for letter in recursive_oriented_image(e, sign))
+        b = _reduce(letter for e, sign in after for letter in recursive_oriented_image(e, sign))
         if parent_sign == 1:
             value = _reduce(_inverse(a) + _inverse(b))
         else:

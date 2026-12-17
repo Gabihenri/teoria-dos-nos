@@ -1,0 +1,29 @@
+name: Verify Stage 583-CZ.3-AH.7.321 Four Residual Labels
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/verify_stage583cz3ah7_321_four_labels_search.py"
+      - "scripts/verify_stage583cz3ah7_321_exact_witness.py"
+      - "scripts/tests/test_stage583cz3ah7_321_exact_witness.py"
+      - ".github/workflows/verify-stage583cz3ah7-321.yml"
+      - "diario_de_pesquisa/etapa-583cz3ah7-321-four-residual-labels-2026-12-17.md"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  deterministic-search:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run bounded deterministic search
+        run: python scripts/verify_stage583cz3ah7_321_four_labels_search.py
+      - name: Verify exact witness independently
+        run: python scripts/verify_stage583cz3ah7_321_exact_witness.py
+      - name: Unit tests
+        run: |
+          python -m pip install pytest
+          pytest -q scripts/tests/test_stage583cz3ah7_321_exact_witness.py

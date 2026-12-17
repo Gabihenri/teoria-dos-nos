@@ -75,7 +75,7 @@ def audit(L,R,E):
     return {"left_size":m,"right_size":n,"edge_count":len(E),
       "component_count":len(comps),"minimal_vertex_cover_count":count,
       "minimal_covers":[sorted(x) for x in sorted(covers,key=lambda x:(len(x),tuple(sorted(x))))],
-      "minimum_vertex_cover_size":maximum_matching_size(L,R,E),
+      "minimum_vertex_cover_size":min(map(len,covers)),
       "maximum_matching_size":maximum_matching_size(L,R,E),
       "könig_verified_by_exact_cover_enumeration":min(map(len,covers))==maximum_matching_size(L,R,E),
       "component_cover_counts":component_counts,

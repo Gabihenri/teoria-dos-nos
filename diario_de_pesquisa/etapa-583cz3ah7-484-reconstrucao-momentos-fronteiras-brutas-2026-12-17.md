@@ -48,3 +48,12 @@ M_6=2.855.399.008,quad M_8=92.571.596.128.
 ## Estado
 
 Pendente de execução, artefato e CI verde. A fórmula binomial é demonstrada algebricamente; a reconstrução da instância e os números por classe ainda não estão homologados.
+
+
+## Homologação
+
+**Homologada** na CI `50118928876`: [execução](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50118928876). O cálculo, resumo, artefato e testes unitários terminaram com sucesso; o artefato foi baixado e inspecionado.
+
+A auditoria percorreu 828.696 trocas válidas e oito classes. Em cada classe, a expansão binomial dos momentos mistos das fronteiras brutas reproduziu exatamente os momentos pares calculados diretamente. No total, foram recuperados (M_2=6.371.488), (M_4=112.033.888), (M_6=2.855.399.008) e (M_8=92.571.596.128).
+
+A igualdade é combinatória e finita, relativa à instância auxiliar de árvores geradoras. Não constitui invariante topológico nem distribuição probabilística.

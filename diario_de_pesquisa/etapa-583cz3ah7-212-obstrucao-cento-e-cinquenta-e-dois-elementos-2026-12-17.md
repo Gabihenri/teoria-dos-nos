@@ -39,3 +39,8 @@ Em \(m=453\), o limite é
 ## Auditoria e limites
 
 O analisador e cinco testes auditam fronteiras, diferenças inteiras, limiar, monotonicidade e limite condicional. A CI verifica código e aritmética, não prova a extensão dos lemas estruturais a \(k=152\), atingibilidade, optimalidade ou novidade. A conclusão combinatória permanece condicional.
+
+
+## Diagnóstico da primeira execução de CI
+
+A primeira execução (\`49990779031\`) encontrou um erro no próprio teste de fronteira: o intervalo da soma de referência excluía indevidamente o termo \(r=150\). A implementação de \(D_{152}\) e os testes de diferenças, limiar, monotonicidade e limite passaram. O teste foi corrigido para incluir o extremo superior correto; a execução de CI precisa ser repetida antes de homologar esta etapa.

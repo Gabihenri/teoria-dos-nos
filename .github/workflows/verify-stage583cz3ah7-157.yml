@@ -1,4 +1,4 @@
-name: Verify Stage 583-CZ.3-AH.7.157 97-Set Obstruction (exact verification)
+name: Verify Stage 583-CZ.3-AH.7.157 97-Set Obstruction (final exact verification)
 on:
   push:
     branches: [main]

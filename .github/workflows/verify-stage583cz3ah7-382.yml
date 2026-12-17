@@ -1,0 +1,27 @@
+name: Verify Stage 583-CZ.3-AH.7.382 Van Kampen Pushout
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/verify_stage583cz3ah7_377_surface_classification.py"
+      - "scripts/verify_stage583cz3ah7_379_gluing_surface_classification.py"
+      - "scripts/verify_stage583cz3ah7_381_fundamental_group_presentations.py"
+      - "scripts/verify_stage583cz3ah7_382_van_kampen_pushout.py"
+      - "scripts/tests/test_stage583cz3ah7_382_van_kampen_pushout.py"
+      - ".github/workflows/verify-stage583cz3ah7-382.yml"
+      - "diario_de_pesquisa/etapa-583cz3ah7-382-van-kampen-pushout-2026-12-17.md"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  van-kampen:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python scripts/verify_stage583cz3ah7_382_van_kampen_pushout.py
+      - run: |
+          python -m pip install pytest==9.2.0
+          pytest -q scripts/tests/test_stage583cz3ah7_382_van_kampen_pushout.py

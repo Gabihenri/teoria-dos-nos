@@ -1,5 +1,5 @@
 - AH.7.482 — decomposição da função de Laurent por classes de incidência; previsão `P_(b,a,c,u)(z)=P_(a,b,c,u)(z⁻¹)`; auditoria computacional pendente.
-- AH.7.481 — função geradora de Laurent `P(z)=Σ H(d)z^d`; reciprocidade `P(z)=P(z⁻¹)` e momentos pares até ordem 8; auditoria independente pendente.
+- AH.7.481 — **homologada** na CI `50117556608`: função de Laurent recíproca `P(z)=P(z⁻¹)`, suporte [-8,8], `P(1)=828.696`; momentos pares até ordem 8 calculados exatamente.
 - AH.7.480 — **homologada** na CI `50116992230`: 828.696 trocas, 414.348 pares reversos, 8 classes; momentos ímpares de ordens 1, 3, 5 e 7 nulos globalmente e por classes reversas; histograma simétrico.
 - AH.7.471 — lema demonstrado para a atualização do corte fundamental sob troca de base; auditoria implementada nas duas transições secundárias, CI pendente.
 - AH.7.470 — **homologada** na CI `50109897578`: partições fundamentais e fronteiras de acordes verificadas nas duas trocas; quedas de inclinação 1 e 3 reproduzidas exatamente.

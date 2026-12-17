@@ -42,3 +42,31 @@ Implementação publicada; aguardando execução integral e testes unitários pe
 A primeira CI (`50089924928`) executou o verificador, mas encontrou uma falha na asserção da matriz de transição: a implementação estava incrementando a matriz uma vez por cenário (578 observações), embora a matriz devesse contar cada par apenas uma vez (153 unidades). A falha foi de agregação/contabilidade, não do cálculo das classes ou dos resíduos.
 
 Correção publicada no commit `4e5e052081e7269205491d75b5e94364a8066bf2`: a transição agora é contabilizada no laço de pares únicos, após a agregação dos cenários de cada par. A nova execução integral e os testes unitários são necessários antes de qualquer conclusão científica.
+
+
+## Resultado homologado — CI 50090271550
+
+A execução integral e os quatro testes unitários foram aprovados. Run: https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50090271550. Job: 154434270858. Commit validado: 4e5e052081e7269205491d75b5e94364a8066bf2.
+
+Conservação confirmada: 153 pares, 578 cenários e 15 cenários residuais não nulos. A matriz de transição par a par (linhas = árvore selecionada AH.421; colunas = árvore alternativa) foi:
+
+| Classe inicial → final | Pares |
+|---|---:|
+| Árvore–árvore → árvore–árvore | 15 |
+| Árvore–árvore → corda–árvore | 6 |
+| Corda–árvore → árvore–árvore | 6 |
+| Corda–árvore → corda–árvore | 61 |
+| Corda–árvore → corda–corda | 10 |
+| Corda–corda → corda–árvore | 10 |
+| Corda–corda → corda–corda | 45 |
+
+Assim, 32 pares mudaram de classe e 121 permaneceram na mesma classe. Não houve transições diretas árvore–árvore ↔ corda–corda. As marginais agregadas continuam iguais às AH.445, mas a matriz mostra que essa igualdade esconde reclassificações individuais: 12 pares passaram entre árvore–árvore e corda–árvore; 20 passaram entre corda–árvore e corda–corda.
+
+Os resíduos continuam sendo os mesmos registros fixos de AH.429; a classificação mudou, não os valores residuais. Esta conclusão é estritamente descritiva para as duas árvores primárias examinadas no grafo finito em estudo. Não demonstra invariância topológica, causalidade, probabilidade nem universalidade.
+
+### Homologação
+
+- Verificador: sucesso.
+- Testes unitários: 4/4 aprovados.
+- Conservação: 153 pares, 578 cenários, 15 cenários residuais.
+- AH.7.446 homologada.

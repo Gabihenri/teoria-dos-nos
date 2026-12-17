@@ -36,3 +36,21 @@ O experimento trata da invariância combinatória sob reindexação/isomorfismo 
 - `.github/workflows/verify-stage583cz3ah7-424.yml`
 
 Resultado aguardando CI.
+
+## Resultado homologado
+
+A CI **50073647645** concluiu com sucesso: **2 testes aprovados** (70,17 s).
+
+- 8 vértices e 18 arestas.
+- Todas as **40.320 permutações** dos rótulos foram examinadas.
+- Custo primário da MST invariável: **15**.
+- Número de MSTs primárias invariável: **2**.
+- Escores secundários invariáveis: **124 e 132**.
+- Mínimo secundário único invariável: **124**.
+- Equivariância da árvore selecionada verificada em **40.320/40.320** casos.
+
+### Interpretação
+
+A hierarquia lexicográfica é invariante sob reindexação dos vértices neste grafo ponderado finito. A árvore selecionada acompanha a permutação dos rótulos, sem depender da numeração escolhida. Isso confirma invariância por isomorfismo/reindexação do objeto combinatório estudado; não transforma o escore em invariante topológico de nós nem autoriza generalização para outros sistemas Nielsen.
+
+CI: https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50073647645

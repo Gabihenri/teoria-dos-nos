@@ -333,12 +333,29 @@ def _two_sided_isomorphism_certificate(original_generators, images, reduced):
             )
 
     expansions = _expand_tietze_eliminations(original_generators, reduced)
+    def map_cellular_word_to_survivors(word):
+        return _reduce_named(
+            item
+            for letter in word
+            for item in (
+                cellular_to_survivors[abs(letter)]
+                if letter > 0
+                else _inverse_named(cellular_to_survivors[abs(letter)])
+            )
+        )
+
     for name in original_generators:
         expanded_image = map_survivor_word_to_cellular(expansions[name])
         if expanded_image != images[name]:
             raise AssertionError(
                 f"Tietze expansion and geometric image disagree for {name}: "
                 f"{expanded_image} != {images[name]}"
+            )
+        reverse_composite = map_cellular_word_to_survivors(images[name])
+        if reverse_composite != expansions[name]:
+            raise AssertionError(
+                f"reverse composition disagrees with Tietze certificate for {name}: "
+                f"{reverse_composite} != {expansions[name]}"
             )
 
     # The reverse composite sends each original algebraic generator to the

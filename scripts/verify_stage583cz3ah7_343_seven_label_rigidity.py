@@ -56,7 +56,7 @@ def verify():
     edges = cube_edges(vertices)
     assert len(edges) == 9
     degrees = {v: sum(v in edge for edge in edges) for v in vertices}
-    assert sorted(degrees.values()) == [2, 2, 2, 2, 2, 3, 3]
+    assert sorted(degrees.values()) == [2, 2, 2, 3, 3, 3, 3]
 
     # Canonical realization: D_x={x}; labels are complements in {1,2,3}.
     canonical = (1, 2, 4)

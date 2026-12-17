@@ -411,3 +411,5 @@ Cinco testes cobrem definição no bordo, identidade da diferença, limiar, prod
 
 
 - [Esquema de transcrição orientada de tangle — 17/12/2026](fundamentals/leitura-direta-G2-e-limites-carmi-cohen-2026-12-17.md) — verificador de quatro portos, rotação local, overstrand, sinais e arcos orientados; CI `50143254701` aprovada com 6 testes após correção de endpoint. Homologação restrita a dados sintéticos; diagramas G2/G4–G6 ainda não transcritos.
+
+- [Etapa 583-CZ.3-AH.7.451 — conectividade orientada na fronteira de tangles](diario_de_pesquisa/etapa-583cz3ah7-451-conectividade-orientada-fronteira-tangles-2026-12-17.md) — **homologada na CI `50168573766` (14 testes)**: acrescentada assinatura de conectividade porto→porto, distinta da assinatura de orientação dos portos; teste discriminante demonstra que orientação igual não garante pareamento igual. Homologação restrita ao verificador e a tangles sintéticos; G2/G4–G7 continuam sem transcrição geométrica independente.

@@ -113,8 +113,24 @@ def build_directional_profiles(residual_records, geometry_result):
 
 
 def verify():
+    # AH.432.verify() re-runs AH.429 internally. Build the same geometry
+    # directly from the already-computed residual records to avoid duplicate
+    # exhaustive enumeration in this workflow.
     residuals = AH429.verify()
-    geometry = AH432.verify()
+    selected_pairs = {
+        normalize_pair(row["edges"])
+        for row in residuals["records"]
+        if row["mst_cost_interaction"] != 0 or row["secondary_interaction"] != 0
+    }
+    geometry = {
+        "pairs": [
+            {
+                "edges": [list(edge) for edge in pair],
+                **AH432.pair_geometry(pair),
+            }
+            for pair in sorted(selected_pairs)
+        ]
+    }
     return build_directional_profiles(residuals["records"], geometry)
 
 

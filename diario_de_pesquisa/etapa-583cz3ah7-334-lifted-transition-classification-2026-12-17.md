@@ -58,3 +58,9 @@ O verificador percorre:
 Três testes confirmam a unicidade do candidato, a contagem de essenciais e os dados das fibras.
 
 **Estado:** resultado computacional exato para a família AH.7.322; homologação CI pendente.
+
+## 6. CI e homologação
+
+A execução GitHub Actions [50036179725](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50036179725) concluiu com sucesso. O enumerador da família completa e os três testes automatizados passaram.
+
+**AH.7.334 homologada pela CI**, restrita à família concreta de dez geradores AH.7.322 e aos critérios de levantamento explicitados nesta etapa.

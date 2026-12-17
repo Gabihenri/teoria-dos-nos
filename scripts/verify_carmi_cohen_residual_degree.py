@@ -57,12 +57,31 @@ def to_p_basis(poly_x: dict[int, int]) -> Pair:
     return A, B
 
 
-def smoothing_correction() -> dict[int, int]:
-    """Compute x^2 * p * H for p=x-x^-1 and H=-x-x^5."""
+def anchor_twist_correction(smoothing: dict[int, int]) -> dict[int, int]:
+    """Return x^2*p*H for p=x-x^-1 and a Laurent smoothing H."""
     x2 = {2: 1}
     p = {1: 1, -1: -1}
-    smoothing = {1: -1, 5: -1}
     return mul(mul(x2, p), smoothing)
+
+
+def smoothing_correction() -> dict[int, int]:
+    """Correction for H=-x-x^5."""
+    return anchor_twist_correction({1: -1, 5: -1})
+
+
+def unlink_smoothing_correction() -> dict[int, int]:
+    """Correction for the two-component unlink smoothing H=-(x+x^-1)."""
+    return anchor_twist_correction({1: -1, -1: -1})
+
+
+def anchor_twist_residual(m: int, correction: dict[int, int]) -> dict[int, int]:
+    """Jones polynomial after m full twists on an anchor with V_0=1."""
+    if m < 0:
+        raise ValueError("m must be nonnegative")
+    result = {0: 1}
+    for _ in range(m):
+        result = add(shift(result, 4), correction)
+    return result
 
 
 def residual_polynomial(L: int) -> dict[int, int]:
@@ -92,13 +111,7 @@ def summary(L: int) -> dict[str, int]:
 
 def unknot_anchor_residual(m: int) -> dict[int, int]:
     """R_m for the crossing-flipped trefoil unknot anchor with m positive full twists."""
-    if m < 0:
-        raise ValueError("m must be nonnegative")
-    correction = smoothing_correction()
-    result = {0: 1}
-    for _ in range(m):
-        result = add(shift(result, 4), correction)
-    return result
+    return anchor_twist_residual(m, smoothing_correction())
 
 
 def unknot_anchor_summary(m: int) -> dict[str, int]:

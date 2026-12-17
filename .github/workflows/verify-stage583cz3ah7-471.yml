@@ -1,0 +1,51 @@
+name: Verify Stage 583-CZ.3-AH.7.471 Fundamental Cut Update Lemma
+run-name: AH.7.471 cut update lemma audit
+on:
+  push:
+    branches: [main]
+    paths:
+      - "fundamentals/lemma-atualizacao-corte-fundamental-troca-base.md"
+      - "scripts/verify_stage583cz3ah7_471_cut_update_lemma_audit.py"
+      - "scripts/tests/test_stage583cz3ah7_471_cut_update_lemma_audit.py"
+      - "scripts/verify_stage583cz3ah7_468_basis_exchange_cut_sensitivity.py"
+      - "scripts/verify_stage583cz3ah7_470_cut_exchange_structure.py"
+      - "scripts/verify_stage583cz3ah7_466_secondary_lower_envelopes.py"
+      - "scripts/verify_stage583cz3ah7_456_all_edge_response_classes.py"
+      - ".github/workflows/verify-stage583cz3ah7-471.yml"
+  workflow_dispatch:
+concurrency:
+  group: ah471-cut-update-lemma
+  cancel-in-progress: true
+permissions:
+  contents: read
+jobs:
+  cut-update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Audit cut-update lemma on active events
+        run: python scripts/verify_stage583cz3ah7_471_cut_update_lemma_audit.py > result.json
+      - name: Publish result summary
+        run: |
+          python - <<'PY'
+          import json, os
+          d=json.load(open("result.json",encoding="utf-8"))
+          lines=["## AH.7.471 — fundamental cut update lemma",
+                 f"- Active events: {d['event_count']}",
+                 f"- All exchange and cut conditions verified: {d['all_exchange_cut_conditions_verified']}"]
+          for e in d["events"]:
+              lines.append(f"- {e['perturbed_edge']} at {e['delta']}: slope drop {e['observed_slope_drop']}, other-chord boundary drop {e['other_chord_boundary_drop']}")
+          with open(os.environ["GITHUB_STEP_SUMMARY"],"a",encoding="utf-8") as f:
+              f.write("\\n".join(lines)+"\\n")
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ah471-cut-update-lemma
+          path: result.json
+          if-no-files-found: error
+      - name: Run AH.471 unit tests
+        run: python scripts/tests/test_stage583cz3ah7_471_cut_update_lemma_audit.py -v

@@ -1,0 +1,150 @@
+#!/usr/bin/env python3
+"""Validate connectivity/orientation of a supplied finite tangle diagram.
+
+This is a generic data-integrity checker. It does not transcribe G2 or prove
+planarity/isotopy. Every crossing dart and boundary port must occur at exactly
+one arc endpoint; oriented arcs must run from OUT to IN.
+"""
+from __future__ import annotations
+
+import argparse
+import json
+from pathlib import Path
+import sys
+
+
+def validate(data: object) -> list[str]:
+    if not isinstance(data, dict):
+        return ["document root must be an object"]
+    crossings = data.get("crossings")
+    ports = data.get("boundary_ports")
+    arcs = data.get("arcs")
+    if not isinstance(crossings, list) or not isinstance(ports, list) or not isinstance(arcs, list):
+        return ["crossings, boundary_ports, and arcs must be lists"]
+
+    errors: list[str] = []
+    crossing_ids = [c.get("id") for c in crossings if isinstance(c, dict)]
+    if len(crossing_ids) != len(crossings) or not all(
+        isinstance(x, str) and x.strip() for x in crossing_ids
+    ):
+        errors.append("every crossing needs a non-empty string ID")
+    if len(crossing_ids) != len(set(crossing_ids)):
+        errors.append("crossing IDs must be unique")
+    port_ids = [p.get("id") for p in ports if isinstance(p, dict)]
+    if len(port_ids) != len(ports) or not all(
+        isinstance(x, str) and x.strip() for x in port_ids
+    ):
+        errors.append("every boundary port needs a non-empty string ID")
+    if len(port_ids) != len(set(port_ids)):
+        errors.append("boundary port IDs must be unique")
+    if errors:
+        return errors
+
+    expected_endpoints: set[tuple[str, str]] = set()
+    for crossing in crossings:
+        cid = crossing["id"]
+        darts = crossing.get("darts")
+        strands = crossing.get("strands")
+        over = crossing.get("over_strand")
+        sign = crossing.get("sign")
+        if not isinstance(darts, list) or len(darts) != 4 or not all(
+            isinstance(d, str) and d.strip() for d in darts
+        ) or len(set(darts)) != 4:
+            errors.append(f"{cid}: exactly four distinct non-empty dart IDs are required")
+            continue
+        for dart in darts:
+            expected_endpoints.add(("crossing", f"{cid}:{dart}"))
+        if not isinstance(strands, list) or len(strands) != 2:
+            errors.append(f"{cid}: exactly two strand pairs are required")
+        else:
+            valid_pairs = all(
+                isinstance(pair, list) and len(pair) == 2
+                and all(isinstance(d, str) and d in darts for d in pair)
+                and pair[0] != pair[1]
+                for pair in strands
+            )
+            if not valid_pairs:
+                errors.append(f"{cid}: each strand must pair two distinct incident darts")
+            elif set(strands[0]) & set(strands[1]) or set(strands[0]) | set(strands[1]) != set(darts):
+                errors.append(f"{cid}: strand pairs must partition the four darts")
+            elif over not in strands:
+                errors.append(f"{cid}: over_strand must equal one of the two strand pairs")
+        if type(sign) is not int or sign not in (-1, 1):
+            errors.append(f"{cid}: sign must be integer +1 or -1")
+
+    for port in ports:
+        if port.get("orientation") not in ("IN", "OUT"):
+            errors.append(f"{port['id']}: boundary orientation must be IN or OUT")
+        expected_endpoints.add(("boundary", port["id"]))
+
+    seen: dict[tuple[str, str], int] = {}
+    arc_ids: set[str] = set()
+    for arc in arcs:
+        if not isinstance(arc, dict):
+            errors.append("every arc must be an object")
+            continue
+        aid = arc.get("id")
+        if not isinstance(aid, str) or not aid.strip() or aid in arc_ids:
+            errors.append("arc IDs must be unique non-empty strings")
+            continue
+        arc_ids.add(aid)
+        endpoints = arc.get("endpoints")
+        if not isinstance(endpoints, list) or len(endpoints) != 2:
+            errors.append(f"{aid}: arc must have exactly two endpoints")
+            continue
+        normalized = []
+        flows = []
+        for endpoint in endpoints:
+            if not isinstance(endpoint, dict):
+                errors.append(f"{aid}: endpoint must be an object")
+                continue
+            kind = endpoint.get("kind")
+            flow = endpoint.get("flow")
+            flows.append(flow)
+            if kind == "crossing":
+                key = (kind, f"{endpoint.get('crossing_id')}:{endpoint.get('dart_id')}")
+            elif kind == "boundary":
+                key = (kind, endpoint.get("port_id"))
+            else:
+                errors.append(f"{aid}: endpoint kind must be crossing or boundary")
+                continue
+            normalized.append(key)
+            if key not in expected_endpoints:
+                errors.append(f"{aid}: endpoint {key} is not declared")
+            seen[key] = seen.get(key, 0) + 1
+        if len(normalized) == 2 and normalized[0] == normalized[1]:
+            errors.append(f"{aid}: an arc cannot pair an endpoint with itself")
+        if len(flows) == 2 and set(flows) != {"IN", "OUT"}:
+            errors.append(f"{aid}: oriented arc must connect one OUT endpoint to one IN endpoint")
+
+    for endpoint in expected_endpoints:
+        count = seen.get(endpoint, 0)
+        if count != 1:
+            errors.append(f"endpoint {endpoint} occurs {count} times; expected exactly once")
+    for endpoint in seen:
+        if endpoint not in expected_endpoints:
+            errors.append(f"undeclared endpoint used: {endpoint}")
+    return errors
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser()
+    parser.add_argument("input")
+    args = parser.parse_args()
+    try:
+        data = json.loads(Path(args.input).read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError) as exc:
+        print(f"ERROR: cannot read JSON: {exc}")
+        return 2
+    errors = validate(data)
+    if errors:
+        for error in errors:
+            print(f"ERROR: {error}")
+        return 1
+    print("PASS: tangle connectivity and arc orientation are internally consistent")
+    print("INFO: connectivity only; planarity and Reidemeister isotopy are not certified")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

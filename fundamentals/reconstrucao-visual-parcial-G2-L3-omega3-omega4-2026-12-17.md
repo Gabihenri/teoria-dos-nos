@@ -335,3 +335,12 @@ O verificador agora exige:
 Foi criada scripts/test_planar_rii_bigon.py com testes para a fixture sintética positiva e casos adversariais: objeto não certificado, par de arestas incompleto, dart duplicado ou ausente na rotação, dart não-hashable, sinal booleano e linha de rotação malformada. Workflow dedicado criado em .github/workflows/test-planar-rii-bigon.yml, incluindo push e pull_request.
 
 **Limite epistemológico:** a fixture continua sintética e auxiliar. O endurecimento valida a consistência de um certificado planar fornecido; não extrai semiarcos da figura G2 de Carmi–Cohen e não prova que os movimentos da construção G2 estejam certificados. A CI dedicada ainda não teve resultado conclusivo observado nesta revisão.
+
+
+## Nova camada: conectividade e orientação do tangle
+
+Foi implementado `scripts/verify_tangle_connectivity.py`, um validador genérico para a transcrição futura de um tangle. Ele exige que cada semiarco incidente a crossing e cada porto da fronteira apareça exatamente uma vez como extremidade de arco; cada arco tem dois extremos, orientação OUT→IN, e a orientação local no porto deve coincidir com a orientação declarada da fronteira. Em cada crossing, quatro darts distintos são particionados em duas strands opostas, uma das quais é identificada como over-strand; o sinal deve ser inteiro +1 ou -1.
+
+A suíte `scripts/test_tangle_connectivity.py` contém 11 testes, incluindo cobertura ausente/duplicada, autoemparelhamento, orientação incompatível, partição incorreta das strands, sinal booleano e entradas aninhadas malformadas. O workflow `.github/workflows/test-tangle-connectivity.yml` executa essa suíte em push e pull_request.
+
+O verificador não recebe dados G2 ainda: o template oficial permanece sem crossings, darts, portos e arcos. A checagem confirma apenas integridade de conectividade e orientação quando uma transcrição for fornecida; não verifica planarity, alternância over/under ao longo das componentes, nem isotopia de Reidemeister. A execução CI deste workflow não apareceu na consulta de runs para os commits desta rodada, portanto o status permanece pendente de observação.

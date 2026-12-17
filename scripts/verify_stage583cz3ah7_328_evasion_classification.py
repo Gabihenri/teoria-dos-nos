@@ -45,7 +45,7 @@ def verify_evasion_classification():
     assert actual_blockers == {8: (10,), 9: (8, 9), 10: (8,)}
 
     actual_columns = tuple(
-        tuple(int(bool(BASE.LABELS[K] & (1 << (x - 1))) for K in vertices)
+        tuple(int(bool(BASE.LABELS[K] & (1 << (x - 1)))) for K in vertices)
         for x in BASE.elements(BASE.GENERATORS[toggle])
     )
     actual_rows = tuple(
@@ -87,7 +87,7 @@ def verify_evasion_classification():
             str(x): list(d) for x, d in actual_blockers.items()
         },
         "actual_incidence_matrix": [
-            [int(bool(BASE.LABELS[K] & (1 << (x - 1)))
+            [int(bool(BASE.LABELS[K] & (1 << (x - 1))))
              for x in BASE.elements(BASE.GENERATORS[toggle])]
             for K in vertices
         ],

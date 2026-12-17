@@ -83,11 +83,18 @@ class G2L3ReadinessTests(unittest.TestCase):
             move["support_disks"] = [f'{move["id"]}-disk-{i}' for i in range(move["multiplicity"])]
         return data
 
-    def test_duplicate_crossing_ids_rejected_in_complete_mode(self):
+    def test_duplicate_crossing_ids_within_stage_rejected(self):
         data = self._complete_fixture()
-        data["stages"][1]["crossings"][0]["id"] = "c0"
+        data["stages"][0]["crossings"].append(copy.deepcopy(data["stages"][0]["crossings"][0]))
         errors = validate(data, require_complete=True)
         self.assertTrue(any("geometric certificate incomplete" in e for e in errors))
+
+    def test_persistent_crossing_and_half_edge_ids_across_stages_allowed(self):
+        data = self._complete_fixture()
+        for stage in data["stages"][1:]:
+            stage["crossings"] = copy.deepcopy(data["stages"][0]["crossings"])
+        errors = validate(data, require_complete=True)
+        self.assertFalse(any("geometric certificate incomplete" in e for e in errors))
 
     def test_repeated_half_edge_rejected_in_complete_mode(self):
         data = self._complete_fixture()

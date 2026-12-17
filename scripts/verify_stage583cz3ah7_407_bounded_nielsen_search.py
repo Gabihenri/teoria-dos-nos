@@ -85,8 +85,10 @@ def _path_from_ball(parents, endpoint):
 
 
 def _bounded_nielsen_path(source, target, depth_each_side=2):
-    left = _bfs_ball(source, depth_each_side)
-    target_key = _key(target)
+    source_key, target_key = _key(source), _key(target)
+    if source_key == target_key:
+        return [], 1, 1
+    left = _bfs_ball(source_key, depth_each_side)
     if target_key in left:
         return _path_from_ball(left, target_key), len(left), 1
     right = _bfs_ball(target, depth_each_side)

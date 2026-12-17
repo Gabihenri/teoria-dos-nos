@@ -44,7 +44,7 @@ def maximal_independent_sets(L,R,E):
         for tup in itertools.combinations(V,k):
             I=frozenset(tup)
             if any(a in I and b in I for a,b in E): continue
-            if not any(I < J for J in result):
+            if not any(J < I for J in result):
                 result.append(I)
     return frozenset(result)
 

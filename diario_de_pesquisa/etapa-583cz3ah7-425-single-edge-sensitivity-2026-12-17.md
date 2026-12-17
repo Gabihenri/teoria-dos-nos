@@ -33,3 +33,9 @@ Perturbações discretas unitárias de uma única aresta não determinam um raio
 - `.github/workflows/verify-stage583cz3ah7-425.yml`
 
 Resultado aguardando CI.
+
+## Correção metodológica após a primeira execução
+
+A primeira execução identificou que reduzir em uma unidade uma aresta de peso 1 produziria peso zero, fora do domínio positivo definido para os comprimentos dos transportes Nielsen. O verificador foi corrigido para **excluir explicitamente** esses decrementos inválidos, registrando cada exclusão, e executar apenas cenários que preservam pesos estritamente positivos. O total passa a ser 36 menos o número de arestas de peso 1. Os aumentos +1 continuam válidos para todas as 18 arestas.
+
+A CI anterior falhou corretamente ao detectar essa condição de domínio; a falha não é resultado científico sobre a estabilidade da árvore. Nova execução pendente.

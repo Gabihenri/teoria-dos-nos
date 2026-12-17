@@ -18,8 +18,8 @@ class AH7100Tests(unittest.TestCase):
         self.assertEqual(ah.generated_40sets_upper_bound(*counts),1)
 
     def test_small_parameter_grid(self):
-        rows=ah.audit_parameters(1,1)
-        self.assertEqual(rows[0]["parameter_vectors"],40)
+        rows=ah.audit_parameters(2,2)
+        self.assertEqual(rows[0]["parameter_vectors"],3)
         self.assertGreaterEqual(rows[0]["minimum_missing_1_to_40"],rows[0]["target_D40"])
 
     def test_exact_improvement_threshold(self):

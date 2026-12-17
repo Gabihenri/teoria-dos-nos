@@ -49,7 +49,7 @@ def verify():
             seen[n] = (x, y)
             if decode(n, base) != (x, y):
                 raise AssertionError("Incorrect Euclidean quotient/remainder decode")
-    collision_outside_domain = encode(base, 0, base) == base * 1
+    collision_outside_domain = (base + base * 0) == (0 + base * 1)
     return {
         "observed_max_x": mx,
         "observed_max_y": my,

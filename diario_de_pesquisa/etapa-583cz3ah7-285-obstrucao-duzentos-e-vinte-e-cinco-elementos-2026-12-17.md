@@ -17,7 +17,7 @@ D_k(m)=\binom{m}{k}-\sum_{r=2}^{k-2}(k-1-r)\binom{m}{r}.
 \]
 \[
 \frac{\Delta_{225}(m)}{\binom{m}{224}}
-=\frac{m-224}{225}-\sum_{r=2}^{223}\frac{\binom{m}{r}}{\binom{m}{224}}.
+=\frac{m-449}{225}-\sum_{r=2}^{223}\frac{\binom{m}{r}}{\binom{m}{224}}.
 \]
 
 ## Resultado exato
@@ -38,7 +38,7 @@ O limite condicional em 672 é
 19595533242629369746529012278208547583438934642274806920022174023647428160388493752632068106681084828954898227740481325110122548455391543798063856272026980251459390101021106123785817690493398530343729600.
 \]
 
-A monotonicidade normalizada decorre da decomposição: o termo linear cresce estritamente e cada razão binomial de ordem inferior diminui estritamente para m≥225. A CI também verifica produtos cruzados inteiros em m=672,...,687.
+Correção algébrica: a normalização correta inclui o termo -1 proveniente de -C(m,224), portanto o primeiro termo é (m-449)/225, não (m-224)/225. A monotonicidade permanece válida. A monotonicidade normalizada decorre da decomposição: o termo linear cresce estritamente e cada razão binomial de ordem inferior diminui estritamente para m≥225. A CI também verifica produtos cruzados inteiros em m=672,...,687.
 
 ## Arquivos e testes
 - `scripts/analyze_stage583cz3ah7_285_225set_obstruction.py`

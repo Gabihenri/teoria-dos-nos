@@ -154,7 +154,7 @@ def _graph_presentation_map(surfaces, gluings, offsets, degrees, quotient,
         connector = _path_to_surface_vertex(
             vertex_index, local_root, surfaces, gluings, offsets, degrees, routes
         )
-        local_tree = local_trees[vertex_index] if local_trees is not None else AH381._edge_word(surface, None)[0]
+        local_tree, _ = AH381._edge_word(surface, None)
         for generator in local_presentation["generators"]:
             edge = generator["edge"]
             u, v = surface["edges"][edge]

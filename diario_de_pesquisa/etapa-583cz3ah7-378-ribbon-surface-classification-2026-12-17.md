@@ -61,3 +61,13 @@ A suíte cobre os três tipos topológicos de referência, rejeição de partiç
 ## Critério de homologação
 
 A etapa será homologada apenas após sucesso do verificador e de toda a suíte na CI. Uma execução bem-sucedida confirma os exemplos finitos cobertos, não a generalidade de todos os mapas ribbon.
+
+
+## Homologação computacional
+
+- [Execução 50051180823](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50051180823) — sucesso.
+- [Execução 50051208379](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50051208379) — sucesso, incluindo o diário e o índice atualizados.
+- O verificador principal classificou os três exemplos: disco, anel e toro com um disco removido.
+- Seis testes passaram, cobrindo os três casos, partição inválida de darts, desconexidade e verificação de consistência Euler.
+
+**Homologação limitada:** a integração está validada para os três espessamentos ribbon orientáveis de referência e para as condições de entrada testadas. A etapa não estende a classificação a bandas torcidas nem a todos os mapas ribbon abstratos.

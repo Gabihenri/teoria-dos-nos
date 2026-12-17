@@ -90,3 +90,32 @@ Na leitura independente da versão HTML oficial de arXiv:2606.22410v1, a subseç
 A versão HTML substitui os desenhos por marcadores [Uncaptioned image]; portanto, ela fortalece a confirmação textual, mas não acrescenta a informação gráfica necessária para preencher crossing IDs, rotações cíclicas ou filmes PD. A transcrição geométrica continua bloqueada pelo mesmo motivo, sem refutar G1.
 
 **Fonte:** https://arxiv.org/abs/2606.22410, versão HTML oficial, §5.6, linhas HTML 1242–1271.
+
+
+## 7. Reinspeção dos arquivos de imagem vinculados à versão HTML oficial
+
+**Correção importante da seção 6:** embora o texto extraído do HTML mostre os rótulos [Uncaptioned image], os links de imagem associados são acessíveis individualmente. A inspeção visual dos arquivos vinculados recuperou os desenhos esquemáticos reais. Portanto, a afirmação anterior de que a versão HTML não acrescentava informação gráfica era excessivamente forte.
+
+Imagens oficiais abertas:
+- G1_1.png: https://arxiv.org/html/2606.22410v1/G1_1.png — desenho do plantio local; exibe as quatro pernas orientadas, a região circular e os dois arcos internos associados à máquina.
+- G1_2.png: https://arxiv.org/html/2606.22410v1/G1_2.png — máquina plantada com as duas regiões de clasp e o bloco residual Z.
+- G1_3.png: https://arxiv.org/html/2606.22410v1/G1_3.png — configuração intermediária simplificada do plantio, com as pernas e a conexão interna na região circular.
+- G1_4.png: https://arxiv.org/html/2606.22410v1/G1_4.png — resultado esquemático do primeiro padrão de redução.
+- G1_5.png: https://arxiv.org/html/2606.22410v1/G1_5.png — resultado esquemático do segundo padrão.
+- G1_6a.png: https://arxiv.org/html/2606.22410v1/G1_6a.png — painel intermediário do terceiro padrão.
+- G1_6b.png: https://arxiv.org/html/2606.22410v1/G1_6b.png — resultado final esquemático do terceiro padrão, com um círculo isolado.
+
+### Leitura visual controlada
+
+A comparação das imagens com o texto da subseção 5.6 confirma a correspondência qualitativa:
+1. primeiro padrão: um RII e cadeia R1, com loop residual associado a um dos lados;
+2. segundo padrão: um RII e cadeia R1, com a disposição espelhada do loop;
+3. terceiro padrão: dois RII e cadeia R1, terminando no círculo isolado.
+
+Os desenhos permitem reconhecer a topologia esquemática dos resultados e distinguir as três classes. Eles não rotulam crossing IDs, não apresentam rotações cíclicas explícitas, não indicam em cada cruzamento os quatro semiarcos com sobre/baixo e não enumeram todos os estados intermediários da cadeia de R1. Logo, não bastam para fabricar um certificado PD ou validar automaticamente cada movimento.
+
+### Estado atualizado
+
+- **Avanço real:** os painéis originais vinculados ao HTML foram recuperados e inspecionados; o bloqueio de acesso às figuras foi removido.
+- **Ainda pendente:** transcrição combinatória independente de uma instância L=3, com convenções explícitas, e certificado relativo à fronteira para os movimentos RII/R1.
+- **Conclusão permitida:** os desenhos corroboram visualmente os três padrões descritos pelos autores. Não se declara, ainda, uma verificação independente completa de G1.

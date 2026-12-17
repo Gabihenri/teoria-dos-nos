@@ -30,9 +30,28 @@ A identidade literal das árvores selecionadas deve ser comparada com cuidado: s
 - Testes: `scripts/tests/test_stage583cz3ah7_458_weighted_automorphism_response_orbits.py`
 - Workflow: `.github/workflows/verify-stage583cz3ah7-458.yml`
 
+## Resultado do cálculo exato (artefato da CI)
+
+A enumeração de todas as (8! = 40,320) permutações encontrou:
+
+- **1 automorfismo ponderado**, a identidade;
+- **18 órbitas de arestas**, todas unitárias;
+- **15 classes numéricas** na assinatura AH.456;
+- **66 perturbações admissíveis** e 6 excluídas por peso não positivo.
+
+A classe numérica de quatro arestas
+[
+{(1,5),(1,6),(4,6),(5,6)}
+]
+é a união de quatro órbitas unitárias distintas. Portanto, a igualdade de resposta numérica observada nessas quatro arestas **não é explicada por automorfismos não triviais** do grafo ponderado: a instância tem grupo de automorfismos ponderados trivial.
+
+Esse achado é compatível com o lema AH.459: a implicação “mesma órbita (Rightarrow) mesma resposta” é verdadeira, mas, nesta instância, não agrupa arestas distintas. A recíproca não vale aqui: quatro arestas distintas têm a mesma assinatura numérica sem pertencer à mesma órbita.
+
+**Situação de validação:** o cálculo e o artefato JSON da CI `50104714656` foram concluídos; os testes unitários ainda estavam em execução na última consulta. Logo, os valores são resultados computacionais produzidos, mas a AH.458 ainda não está homologada.
+
 ## Estado
 
-**Implementação publicada; CI pendente.** Nenhuma contagem de automorfismos ou órbitas será afirmada antes da execução integral e dos testes.
+Implementação publicada; cálculo exato concluído e artefato produzido na CI `50104714656`; testes unitários ainda pendentes na última consulta. Não declarar homologação até CI verde.
 
 ## Limites
 

@@ -528,3 +528,49 @@ A primeira execução da CI (`50142016777`) falhou no caso sintético positivo: 
 A CI seguinte (`50143254701`), job `154620954927`, concluiu com sucesso: **6 testes aprovados**. Commit da correção: `c955ffeebb8ad24e87df09cbcb5eeaf50c7c70f5`.
 
 **Limite:** o esquema e a CI validam a consistência interna de uma transcrição fornecida. Não inferem ordem cíclica, portos, sinais, sobrecruzamentos nem orientação a partir da figura. Nenhuma transcrição real das páginas 45–47 foi preenchida. G2/G4–G6 permanecem sem homologação geométrica.
+
+
+## 11. Reauditoria comparativa das páginas 45–46 e do certificado externo (17/12/2026)
+
+**Fonte primária reaberta nesta sessão:** Carmi–Cohen, arXiv:2606.22410v1, PDF, páginas impressas 45–46 (páginas PDF 44–45). As duas páginas foram novamente abertas como imagens, além da leitura textual extraída do PDF.
+
+### 11.1 O que a fonte primária efetivamente afirma
+
+Na p. 45, o texto especifica o estado excepcional
+\[
+\Xi_s=([s,s;s,s];Z=\{s\}^{L}),
+\]
+afirma que os dois crossings residuais extremos são distintos para L≥3 e descreve R3 seguido de R1 em cada extremidade, preservando a fronteira do disco de plantio. Depois insere um par R2 de sinais (s,−s), mantendo os quatro sinais de clasp e convertendo o bloco residual em uma palavra não homogênea.
+
+Na p. 46, a ilustração L=3 apresenta três linhas: estado inicial, resultado após 2×R3 e 2×R1, e resultado após R2. A legenda final escreve o residual como (−s,s,s), enquanto o texto geral permite reindexação para (s,s,−s). Essa diferença de ordem, isoladamente, não é contradição: exige fixar a orientação do eixo e a convenção de enumeração.
+
+### 11.2 Comparação com a objeção de Barnett
+
+A auditoria externa de Caleb Barnett, datada de 31/10/2026, afirma que a figura final efetivamente desenhada altera os quatro clasp crossings e reverte as setas do componente fechado. Ela fornece três códigos PD: diagrama inicial, endpoint hipotético com clasps fixos e endpoint que afirma corresponder à figura final. Para esses códigos, apresenta brackets de Kauffman com spans 20, 4 e 20, respectivamente; o bracket do endpoint figurado é A^6 vezes o inicial.
+
+A consequência matemática condicional é forte: se os códigos PD realmente representam as figuras indicadas, o endpoint com clasps fixos não pode ser isotópico ao inicial, pois o span do bracket de Kauffman é invariante sob movimentos de Reidemeister. O fechamento usado é não orientado; uma isotopia relativa à fronteira orientada implicaria uma isotopia não orientada após esse fechamento. Logo, a discrepância seria suficiente para invalidar a isotopia relativa à fronteira alegada em G2.
+
+### 11.3 O que foi e o que não foi reproduzido nesta reauditoria
+
+- **Reproduzido diretamente da fonte:** texto e imagens das pp. 45–46, sequência declarada de movimentos, estado inicial e palavra residual final.
+- **Conferido como código do projeto:** o script `scripts/verify_carmi_cohen_g2_bracket.py` enumera exatamente os 128 estados dos três PDs fornecidos e reproduz os polinômios/span registrados na auditoria externa.
+- **Não reproduzido independentemente:** a leitura de cada porto, a ordem cíclica, os over/under e a conversão das cinco imagens da p. 46 em nossos próprios PDs. Os PDs existentes no script são explicitamente os códigos fornecidos pela auditoria externa; não são uma transcrição nossa.
+- **Não concluído:** a correspondência figura→PD e, portanto, a refutação geométrica independente de G2.
+
+### 11.4 Protocolo para a próxima etapa
+
+1. Fixar uma convenção gráfica única: orientação do plano, numeração dos quatro portos externos, orientação de cada strand e regra de sinal.
+2. Transcrever separadamente os cinco painéis \(\omega_1,\ldots,\omega_5\), sem consultar os PDs externos durante a primeira passagem.
+3. Registrar, em cada crossing, os quatro semiarcos na ordem cíclica e a relação over/under; rastrear cada arco entre crossings e portos.
+4. Verificar a planaridade e a consistência de incidências do PD obtido.
+5. Só então comparar a transcrição própria com os três PDs externos e calcular o bracket por uma segunda implementação independente.
+6. Se houver divergência, localizar o primeiro porto/ramo em que as leituras diferem; não ajustar a transcrição para forçar concordância com qualquer conclusão.
+7. Manter separadas as conclusões: (a) fidelidade da transcrição, (b) diferença de invariantes dos fechamentos, (c) consequência para a isotopia relativa à fronteira, (d) alcance lógico para a Proposição 5.12 e para o teorema principal.
+
+### 11.5 Estado atualizado
+
+**G2 permanece sob objeção séria e não homologado.** A fonte primária foi reaberta e a objeção externa foi comparada com o texto e a ilustração. O cálculo algébrico dos PDs externos é reproduzido pelo script do projeto, mas a transcrição geométrica independente continua pendente. Não declarar G2 validado; tampouco declarar a objeção como reconstrução própria concluída.
+
+**Referências consultadas nesta reauditoria**
+- Carmi, Avishy; Cohen, Eliahu. *On trivial Jones–Vassiliev polynomials*. arXiv:2606.22410v1 (21 jun. 2026), pp. 45–46. https://arxiv.org/pdf/2606.22410
+- Barnett, Caleb. *Jones unknot detection: a concrete failure in the claimed proof*. Auditoria de Carmi–Cohen v1, 31 out. 2026, seções 1–2. https://raw.githubusercontent.com/barnettcaleb1/jones-unknot-research/main/archive/outputs/jones-preprint-local-move-audit.txt

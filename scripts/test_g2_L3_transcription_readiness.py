@@ -120,6 +120,14 @@ class G2L3ReadinessTests(unittest.TestCase):
         data["stages"][1]["id"] = "S0"
         self.assertTrue(any("stage IDs must be unique" in e for e in validate(data)))
 
+    def test_unhashable_stage_id_is_rejected_without_crashing(self):
+        data = copy.deepcopy(self.base)
+        data["stages"][1]["id"] = ["S1"]
+        self.assertIn(
+            "every stage needs a non-empty string ID",
+            validate(data),
+        )
+
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)

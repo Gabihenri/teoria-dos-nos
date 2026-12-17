@@ -439,7 +439,9 @@ def verify():
         "tietze_survivors": reduced["generators"],
         "tietze_elimination_count": len(reduced["eliminations"]),
         "survivor_image_subgroup_graph": subgroup,
-        "survivor_images_generate_cellular_free_group": True,\n        "inverse_certificate": inverse_certificate,\n        "both_compositions_verified": inverse_certificate["both_compositions_verified"],
+        "survivor_images_generate_cellular_free_group": True,
+        "inverse_certificate": inverse_certificate,
+        "both_compositions_verified": inverse_certificate["both_compositions_verified"],
         "isomorphism_argument": (
             "The graph-of-spaces presentation reduces by explicit unit Tietze "
             "eliminations to F5. Its five surviving generators map to a generating "

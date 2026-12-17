@@ -1,3 +1,4 @@
+- [Etapa 583-CZ.3-AH.7.328 — classificação exaustiva dos vetores de evitação — 17/12/2026](etapa-583cz3ah7-328-evasion-vectors-2026-12-17.md) — classificação dos bloqueadores e limite abstrato de seis padrões.
 - [Etapa 583-CZ.3-AH.7.327 — matriz de incidência dos elementos residuais — 17/12/2026](etapa-583cz3ah7-327-incidence-matrix-2026-12-17.md) — matriz exata e fórmula dos vetores de evitação.
 - [Etapa 583-CZ.3-AH.7.326 — fechamento de ciclos e conservação elemento a elemento — 17/12/2026](etapa-583cz3ah7-326-cycle-closure-2026-12-17.md) — conservação cíclica por elemento e auditoria das duas faces quadradas e do ciclo externo.
 - [Etapa 583-CZ.3-AH.7.325 — identidade exata de transição nas arestas — 17/12/2026](etapa-583cz3ah7-325-edge-transition-lemma-2026-12-17.md) — lema local de remoção por gerador e auditoria das sete arestas da testemunha AH.7.322.

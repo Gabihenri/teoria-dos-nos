@@ -33,7 +33,7 @@ A soma entre classes deve recuperar 578 cenários válidos, 15 cenários com res
 
 ## Estado
 
-Implementação publicada; aguardando CI. Não registrar taxas numéricas nem conclusões comparativas antes da execução integral.
+CI `50085618580` concluída com sucesso; cálculo integral e teste unitário aprovados. Resultados: árvore–árvore, 6/72 cenários (8,33%); corda–árvore, 9/286 (3,15%); corda–corda, 0/220 (0%). Os 15 cenários residuais distribuem-se em 6 árvore–árvore e 9 corda–árvore. A classe árvore–árvore afeta 3/21 pares; corda–árvore, 5/77; corda–corda, 0/55. Canal primário: 3 cenários corda–árvore; canal secundário: 6 árvore–árvore e 8 corda–árvore (canais podem coexistir). Resultado descritivo, condicionado à árvore-base AH.421 e ao censo finito.
 
 ## Escopo
 

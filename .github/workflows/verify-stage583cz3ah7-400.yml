@@ -1,0 +1,26 @@
+name: Verify Stage 583-CZ.3-AH.7.400 Explicit Global Tietze Basis
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/verify_stage583cz3ah7_399_global_pants_compression.py"
+      - "scripts/verify_stage583cz3ah7_400_explicit_global_tietze_basis.py"
+      - "scripts/tests/test_stage583cz3ah7_400_explicit_global_tietze_basis.py"
+      - ".github/workflows/verify-stage583cz3ah7-400.yml"
+      - "diario_de_pesquisa/etapa-583cz3ah7-400-explicit-global-tietze-basis-2026-12-17.md"
+      - "indice-mestre.md"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  explicit-global-basis:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python scripts/verify_stage583cz3ah7_400_explicit_global_tietze_basis.py
+      - run: |
+          python -m pip install pytest==9.2.0
+          pytest -q scripts/tests/test_stage583cz3ah7_400_explicit_global_tietze_basis.py

@@ -65,8 +65,13 @@ def test_target_must_be_multiple_of_boundary_length():
 
 def test_boundary_edge_identifier_collision_is_rejected():
     a = M.square_disk("a")
-    a["vertices"].append("ae0__subvertex_1")
-    with pytest.raises(ValueError, match="vertex identifier collision"):
+    old_edge = a["edges"].pop("ae1")
+    a["edges"]["ae0__subedge_0"] = old_edge
+    a["faces"] = [[("ae0__subedge_0" if eid == "ae1" else eid, sign)
+                   for eid, sign in face] for face in a["faces"]]
+    a["boundary_cycles"] = [[("ae0__subedge_0" if eid == "ae1" else eid, sign)
+                             for eid, sign in cycle] for cycle in a["boundary_cycles"]]
+    with pytest.raises(ValueError, match="edge identifier collision"):
         M.subdivide_selected_boundary(a, a["boundary_cycles"][0], 8)
 
 

@@ -18,7 +18,7 @@ Com q=g2 e a=g2+...+g64:
 
 \[
 \boxed{D_{65}\ge\binom m{65}
--\sum_{r=2}^{63}(63-r)\binom mr.}
+-\sum_{r=2}^{63}(64-r)\binom mr.}
 \]
 
 ## 3. Comparação com AH.7.124

@@ -49,3 +49,9 @@ Cinco testes cobrem a definição no bordo, identidade da diferença, limiar, pr
 **Computacionalmente verificável:** sinais inteiros até o limiar, valor no limiar, limite numérico e produtos cruzados finitos.
 **Condicional:** μ(G)≤max{2^m−D216(m),3·2^(m−2)} depende dos lemas estruturais e de singleton herdados.
 **Em aberto:** extensão desses lemas, atingibilidade, sharpness, optimalidade e novidade. CI não substitui demonstração matemática.
+
+## Homologação CI
+
+- CI inicial: [50006330052](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50006330052) — sucesso; cinco testes aprovados; artefato 17093493418; SHA-256 do ZIP: `94c3b96951511990568904425553aca7ad4187031b84df77885935a23c6de060`.
+- CI após registro do diário: [50006335304](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50006335304) — sucesso; cinco testes aprovados; artefato 17092889600; SHA-256 do ZIP: `30f7f8dc63887cc08c20f934a51afbd6a2e7449fb2807b7808fb6429506b1109`.
+- Homologação computacional restrita aos cálculos e testes descritos; não demonstra extensão estrutural, atingibilidade, sharpness, optimalidade ou novidade.

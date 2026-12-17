@@ -100,13 +100,23 @@ def validate(data: object) -> list[str]:
                 continue
             kind = endpoint.get("kind")
             flow = endpoint.get("flow")
-            flows.append(flow)
-            if flow not in ("IN", "OUT"):
+            valid_flow = flow in ("IN", "OUT")
+            flows.append(flow if valid_flow else None)
+            if not valid_flow:
                 errors.append(f"{aid}: endpoint flow must be IN or OUT")
             if kind == "crossing":
-                key = (kind, f"{endpoint.get('crossing_id')}:{endpoint.get('dart_id')}")
+                cid = endpoint.get("crossing_id")
+                did = endpoint.get("dart_id")
+                if not isinstance(cid, str) or not cid.strip() or not isinstance(did, str) or not did.strip():
+                    errors.append(f"{aid}: crossing endpoint needs string crossing_id and dart_id")
+                    continue
+                key = (kind, f"{cid}:{did}")
             elif kind == "boundary":
-                key = (kind, endpoint.get("port_id"))
+                pid = endpoint.get("port_id")
+                if not isinstance(pid, str) or not pid.strip():
+                    errors.append(f"{aid}: boundary endpoint needs a non-empty string port_id")
+                    continue
+                key = (kind, pid)
                 declared_port = next((p for p in ports if p["id"] == endpoint.get("port_id")), None)
                 if declared_port is not None and flow != declared_port.get("orientation"):
                     errors.append(f"{aid}: boundary endpoint flow disagrees with port orientation")

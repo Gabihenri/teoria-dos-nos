@@ -1,0 +1,25 @@
+name: Verify oriented tangle transcription
+on:
+  push:
+    paths:
+      - 'scripts/verify_oriented_tangle_transcription.py'
+      - 'scripts/tests/test_oriented_tangle_transcription.py'
+      - '.github/workflows/verify-oriented-tangle-transcription.yml'
+  pull_request:
+    paths:
+      - 'scripts/verify_oriented_tangle_transcription.py'
+      - 'scripts/tests/test_oriented_tangle_transcription.py'
+      - '.github/workflows/verify-oriented-tangle-transcription.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Run transcription consistency tests
+        run: python -m unittest scripts.tests.test_oriented_tangle_transcription -v

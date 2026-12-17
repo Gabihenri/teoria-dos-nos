@@ -231,3 +231,5 @@ Cinco testes cobrem definição no bordo, identidade da diferença, limiar, prod
 - CI inicial: [50007757098](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50007757098) — sucesso; cinco testes aprovados; artefato 17093727752; SHA-256 do ZIP: `9196910886ad9125f30a1ac7c5e4f95ca9258c84646bc5dc3bc15a04b962ef02`.
 - A conferência final após o registro do diário será acrescentada após a execução correspondente.
 - Homologação computacional restrita aos cálculos e testes descritos; não demonstra extensão estrutural, atingibilidade, sharpness, optimalidade ou novidade.
+
+- [Etapa 583-CZ.3-AH.7.446 — transições individuais entre classes geométricas](diario_de_pesquisa/etapa-583cz3ah7-446-transicoes-individuais-entre-classes-geometricas-2026-12-17.md) — matriz de transição par a par entre as duas árvores primárias mínimas; implementação e validação CI pendentes.

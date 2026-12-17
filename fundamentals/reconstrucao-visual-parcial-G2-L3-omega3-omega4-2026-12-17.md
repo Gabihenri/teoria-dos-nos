@@ -421,3 +421,15 @@ Esta é uma verificação de tipagem e integridade do livro-caixa. Não valida a
 
 
 **Resultado da CI:** o run `50164223019` concluiu com sucesso no job `unit-tests`. Os passos de regressão G2, bookkeeping do template e rejeição do template incompleto passaram. A homologação é restrita à validação estrutural do livro-caixa.
+
+
+
+## Auditoria adicional — ordem cíclica do cruzamento versus sistema de rotações
+
+Foi identificada uma lacuna no verificador auxiliar de bigon RII: ele comparava o conjunto de quatro semiarcos de `Crossing.cyclic_darts` com os semiarcos incidentes no sistema de rotações, mas não comparava a ordem cíclica. Assim, um certificado poderia declarar uma ordem local incompatível com a rotação planar efetivamente usada no cálculo das faces. Como a identificação dos pares opostos de cada cruzamento depende dessa ordem, a validação anterior não garantia consistência entre os dois campos.
+
+Correção: `cyclic_darts` agora deve coincidir com a linha de rotação do vértice, admitindo apenas deslocamento cíclico (mesma orientação da superfície). Uma permutação que altera a ordem é rejeitada. Foram adicionados dois testes: rejeição de ordem incompatível e aceitação de deslocamento cíclico.
+
+Commits: correção `04a75e5dcdae803a14f1b4f44cc37bf198a9fac0`; testes `2bd52d2336b6b438ad9d4c63a1d95a2fcda7d2ba`. Na consulta após o commit, não havia workflow run associado e o status combinado não apresentava checks; portanto, **CI pendente/não confirmada**. A fixture continua sintética e não representa a figura G2.
+
+O validador agora garante consistência entre ordem local declarada e rotação usada para faces, mas ainda não certifica que o sistema de rotações fornecido corresponda a uma transcrição correta de uma figura publicada.

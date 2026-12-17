@@ -14,7 +14,7 @@ Ambos preservam validade da troca. Sobre a assinatura ((a,b,c)=(|e\cap f|,|e\cap
 ## Refinamento tridimensional
 Definimos (x=E(W,B)), (y=E(U,W)), (z=E(U,B)). Os mapas induzem:
 - (R(x,y,z)=(y,x,z));
-- (C(x,y,z)=(z,y,x)).
+- (C(x,y,z)=(y,z,x)).
 
 O verificador testa covariância exata dos histogramas tridimensionais para as oito classes. Isso é mais forte que comparar apenas os totais.
 
@@ -26,3 +26,8 @@ O verificador testa covariância exata dos histogramas tridimensionais para as o
 
 ## Estatuto e limites
 As fórmulas dos mapas são uma demonstração combinatória no espaço de testemunhas válidas; a igualdade dos histogramas tridimensionais no censo finito será verificada computacionalmente. Não é invariante de nós/links.
+
+
+## Auditoria e correção da rotação
+
+Na auditoria da AH.504 foi corrigida a transformação das coordenadas de fronteira associada a C. Para a nova orientação (U'=B, W'=U, B'=W), a fórmula correta é (C(x,y,z)=(y,z,x)), e não ((z,y,x)). O verificador e o protocolo foram atualizados antes da homologação. A CI deve reexecutar a covariância com a permutação corrigida.

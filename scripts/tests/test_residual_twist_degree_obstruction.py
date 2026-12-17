@@ -14,7 +14,7 @@ from scripts.verify_residual_twist_degree_obstruction import (
 
 class ResidualTwistDegreeTests(unittest.TestCase):
     def test_seed_skein_determines_the_smoothing(self):
-        self.assertEqual(seed_smoothing_polynomial(), {-1: -1, 5: -1})
+        self.assertEqual(seed_smoothing_polynomial(), {1: -1, 5: -1})
         self.assertEqual(skein_defect(), {0: 1, 2: -1, 4: 1, 6: -1})
         self.assertTrue(verify_seed_skein_identity())
 

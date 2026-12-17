@@ -58,3 +58,9 @@ Assim, AH.7.331 é um lema finito de incidência para o caso de três elementos 
 O script `scripts/verify_stage583cz3ah7_331_incidence_classification.py` percorre as 343 atribuições, seleciona as 90 com exatamente seis subconjuntos essenciais, calcula os rótulos diretamente e verifica a distribuição exata. Três testes verificam a contagem, o máximo e a recuperação da incidência AH.7.322.
 
 **Estado:** classificação finita exaustiva concluída; homologação CI pendente.
+
+## 7. CI e homologação
+
+A execução GitHub Actions [50035457970](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50035457970) concluiu com sucesso. O enumerador das 343 incidências e os três testes automatizados passaram.
+
+**AH.7.331 homologada pela CI**, dentro do escopo explicitado nesta etapa: classificação de incidência de três elementos residuais por três geradores, condicionada a seis subconjuntos essenciais.

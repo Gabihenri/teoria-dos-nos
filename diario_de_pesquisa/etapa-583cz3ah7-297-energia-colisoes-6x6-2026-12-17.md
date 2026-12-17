@@ -130,3 +130,11 @@ O programa C++ enumera cada multiconjunto exatamente uma vez por máscaras não 
 ## 8. CI e homologação
 
 A execução [\`50016695497\`](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50016695497) terminou com sucesso. A compilação C++20, a enumeração exaustiva completa, as verificações internas de totais/histograma/testemunhas e os testes Python foram aprovados. A homologação confirma o censo computacional 6×6; não prova a conjectura auxiliar para todo \(m\).
+
+## 9. Correção posterior — AH.7.298
+
+A desigualdade \(2E\geq3(2^m-\mu)\), registrada acima como conjectura auxiliar testada em 6×6, foi provada universalmente na AH.7.298. Para quaisquer \(S\ne T\) na mesma fibra, \(S\cup T\) é uma terceira subfamília na mesma fibra; portanto nenhuma fibra tem tamanho 2. A identidade
+\[
+2E-3\Delta=\sum_Y(n_Y-1)(n_Y-3)
+\]
+fornece a prova. O censo 6×6 continua válido e homologado como resultado computacional, mas não é necessário para essa desigualdade. A conjectura principal sobre \(\mu\leq2^{m-1}\) permanece aberta.

@@ -86,3 +86,47 @@ A fonte declara que (Z\in Q_Z) é arbitrário e que os padrões funcionam unifor
 - a relação de adjacência entre os crossings residuais e os clasps da máquina.
 
 Sem esses dados, a expressão “para todo (Z\in Q_Z)” pode ser citada como afirmação da fonte, mas não reprovada nem provada por nosso verificador combinatório atual.
+
+
+## 10. Definição precisa do bloco residual e dos estados travados (fonte §5.1.2–§5.1.3)
+
+A definição da máquina na fonte resolve parte da lacuna identificada acima. O bloco residual é um twist anti-paralelo de comprimento ímpar:
+[
+Z=\{z_1,\ldots,z_L\},\qquad L\ge3,\quad L\equiv1\pmod2,
+\qquad Q_Z=\{+,-\}^{Z}.
+]
+Todos os cruzamentos (z_i) são assumidos pairwise anti-parallel. Os quatro cruzamentos de clasp são
+[
+Y=\{y_0,y'_0,y_{L+1},y'_{L+1}\},\qquad Q_Y=\{+,-\}^{Y},
+]
+com cada par de clasp anti-parallel. O cubo assinado completo é (Q_{\mathcal M}=Q_Y\times Q_Z).
+
+A notação da fonte para os quatro estados travados é:
+[
+\begin{aligned}
+\mathcal M_{+-}&=[++;--],&
+\mathcal M_{-+}&=[--;++] ,\\
+\mathcal M_{++}&=[++;++],&
+\mathcal M_{--}&=[--;--].
+\end{aligned}
+]
+Aqui ([s_0s'_0;s_1s'_1]) significa exatamente
+((y_0,y'_0,y_{L+1},y'_{L+1})=(s_0,s'_0,s_1,s'_1)).
+
+Se (alpha_Z) e (omega_Z) denotam, respectivamente, os vértices residual totalmente negativo e totalmente positivo, o complemento do locus controlado tem oito combinações especiais:
+- seis estados algébrica e recursivamente escapáveis:
+  (mathcal M_{+-}\times\{\alpha_Z,\omega_Z\}),
+  (mathcal M_{-+}\times\{\alpha_Z,\omega_Z\}),
+  (mathcal M_{++}\times\{\omega_Z\}),
+  (mathcal M_{--}\times\{\alpha_Z\});
+- dois estados excepcionais tratados geometricamente:
+  (mathcal M_{++}\times\{\alpha_Z\}) e
+  (mathcal M_{--}\times\{\omega_Z\}).
+
+Portanto, os quatro estados travados do cubo de clasp não são quatro estados sem tratamento. Cada face residual deles é subdividida: seis combinações são resolvidas pelo argumento algébrico de escape e duas pelo colapso excepcional (C2), cuja geometria é tratada na Proposição 5.12(G2). Essa distinção é essencial para não confundir a redução direta dos doze estados com a prova de compressão de todo o cubo.
+
+## 11. Correção do escopo do contrato
+
+A redução geométrica direta (G1) aplica-se aos doze estados de (Y) em que pelo menos um dos dois clasps está em estado misto cancelável. O argumento global da máquina, porém, não termina aí: os quatro estados travados são tratados usando as hipóteses (C1)–(C3), os estados residuais extremos (alpha_Z,omega_Z) e a redução excepcional (G2). Assim, uma formalização completa da compressão (G_q(Q_{\mathcal M})) precisa combinar G1 com o escape algébrico e G2; não basta certificar três padrões RII/R1.
+
+A definição de (Q_Z) e a divisão entre seis estados escapáveis e dois excepcionais já estão agora explicitadas. Continua pendente a transcrição PD e a certificação geométrica dos discos de suporte dos movimentos, mas a quantificação sobre o bloco residual deixou de ser inteiramente opaca: sua estrutura combinatória é a de um twist anti-paralelo ímpar, com (L\ge3).

@@ -30,7 +30,7 @@ A árvore nova contém (e,g), e (f) cruza o corte ao remover (g); portanto a ima
 ]
 A árvore nova contém (g,e), e (f) cruza o corte ao remover (e); portanto a imagem é válida. Aplicar (C) três vezes retorna à testemunha inicial. As componentes tornam-se (U'=B,W'=U,B'=W), logo
 [
-(a,b,c)\mapsto(b,c,a),\qquad(x,y,z)\mapsto(z,y,x).
+(a,b,c)\mapsto(b,c,a),\qquad(x,y,z)\mapsto(y,z,x).
 ]
 
 A transposição (R) e o ciclo (C) geram (S_3). Consequentemente, as oito assinaturas se agrupam em quatro órbitas determinadas pelo peso (a+b+c), e os histogramas tridimensionais são covariantes sob as mesmas permutações de coordenadas. A igualdade dos totais AH.503 decorre dessa bijeção, não é apenas uma coincidência numérica.

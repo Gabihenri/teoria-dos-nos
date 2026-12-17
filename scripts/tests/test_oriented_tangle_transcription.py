@@ -1,6 +1,6 @@
 import unittest
 from scripts.verify_oriented_tangle_transcription import (
-    Crossing, OrientedArc, OrientedTangle, validate_tangle,
+    Crossing, OrientedArc, OrientedTangle, validate_tangle,\n    boundary_orientation_signature, relative_boundary_errors,
 )
 
 def valid():
@@ -58,7 +58,35 @@ class TestOrientedTangleTranscription(unittest.TestCase):
         errors = validate_tangle(bad)
         self.assertTrue(any("globally unique" in e for e in errors))
 
-    def test_rejects_invalid_sign(self):
+
+    def test_boundary_signature_records_oriented_endpoints_in_cyclic_order(self):
+        self.assertEqual(
+            boundary_orientation_signature(valid()),
+            (("N", "outgoing"), ("E", "incoming"), ("S", "incoming"), ("W", "outgoing")),
+        )
+
+    def test_relative_boundary_check_accepts_same_boundary_data(self):
+        initial = valid()
+        final = OrientedTangle(
+            "final",
+            initial.boundary_order,
+            initial.crossings,
+            initial.arcs,
+        )
+        self.assertEqual(relative_boundary_errors(initial, final), [])
+
+    def test_relative_boundary_check_rejects_reversed_endpoint_orientation(self):
+        initial = valid()
+        arcs = (
+            OrientedArc("arc1", ("crossing", "a"), ("port", "N")),
+            *initial.arcs[1:],
+        )
+        final = OrientedTangle(
+            "final", initial.boundary_order, initial.crossings, arcs
+        )
+        errors = relative_boundary_errors(initial, final)
+        self.assertTrue(any("boundary endpoint signature differs" in e for e in errors), errors)
+\n    def test_rejects_invalid_sign(self):
         t = valid()
         c = Crossing("c1", ("a", "b", "c", "d"), ("a", "c"), 0)
         bad = OrientedTangle(t.tangle_id, t.boundary_order, (c,), t.arcs)

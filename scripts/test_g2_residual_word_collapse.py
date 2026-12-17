@@ -27,6 +27,8 @@ class G2ResidualWordTests(unittest.TestCase):
         plus = G2Collapse("+", ("+",) * 9).verify()
         minus = G2Collapse("-", ("-",) *  nine).verify()
         self.assertEqual(plus["final_length"], minus["final_length"])
+        self.assertEqual(plus["residual_word"], "++++++++-")
+        self.assertEqual(minus["residual_word"], "--------+")
         self.assertEqual(plus["opposite_sign_count"], minus["opposite_sign_count"])
 
     def test_even_length_is_rejected(self):

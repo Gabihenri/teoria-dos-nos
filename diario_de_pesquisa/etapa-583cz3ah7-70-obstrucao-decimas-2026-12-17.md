@@ -110,6 +110,6 @@ Não há alegação de sharpness, classificação dos extremizadores ou prova de
 - `.github/workflows/verify-stage583cz3ah7-70.yml`
 - certificado: `artifacts/ah770-decuple-obstruction.json`
 
-**CI:** run 49942591276 concluído com sucesso; testes unitários e auditoria exaustiva dos parâmetros inteiros até m=14 aprovados. Foram auditados 2.002.000 vetores de parâmetros no total (incluindo m=10,...,14). Artifact `ah770-decuple-obstruction`, ID `17065576305`, SHA-256 `7016626b9f4ad92cf5a115eb43617f5a46d1e35b6a90b830248e8ebb49402618`.
+**CI:** run 49942591276 concluído com sucesso; testes unitários e auditoria exaustiva dos parâmetros inteiros até m=14 aprovados. Foram auditados 1.868.878 vetores de parâmetros no total (incluindo m=10,...,14). Artifact `ah770-decuple-obstruction`, ID `17065576305`, SHA-256 `7016626b9f4ad92cf5a115eb43617f5a46d1e35b6a90b830248e8ebb49402618`.
 
 **Conclusão:** a estrutura da estrela de nove pares produz uma obstrução no décimo nível e melhora AH.7.69 exatamente a partir de m=27.

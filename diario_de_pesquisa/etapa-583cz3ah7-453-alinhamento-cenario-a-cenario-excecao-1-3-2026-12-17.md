@@ -29,7 +29,9 @@ Arquivos:
 
 ## Estado computacional
 
-Implementação e testes sintéticos publicados. O workflow foi consultado e está ativo, mas nenhuma execução foi retornada para os commits publicados; não foi possível disparar manualmente o workflow com as ferramentas GitHub disponíveis nesta sessão.
+Implementação e testes sintéticos publicados. A primeira fixture de alinhamento tinha expectativa incorreta: as duas chaves assinadas do exemplo produzem duas divergências, não uma coincidência e uma divergência. A expectativa foi corrigida no commit `f2e124e89da36e381d754e8273a49b4f4e14679d`.
+
+A execução inicial `50097695692` permaneceu sem atualização de estado após o início do cálculo. Uma nova execução foi disparada pelo commit de correção: [50098167912](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50098167912), ainda em andamento na etapa de cálculo quando esta nota foi atualizada.
 
 **Status: pendente de CI.** Nenhuma conclusão sobre quais cenários explicam a exceção foi registrada. Não inferir alinhamento cenário a cenário a partir dos multiconjuntos da AH.452.
 

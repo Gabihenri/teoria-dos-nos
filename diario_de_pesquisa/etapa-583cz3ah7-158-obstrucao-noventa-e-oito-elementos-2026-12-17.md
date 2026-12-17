@@ -1,7 +1,7 @@
 # Etapa 583-CZ.3-AH.7.158 — obstrução no nível dos conjuntos de 98 elementos
 
 **Data:** 17/12/2026  
-**Estado:** EM VERIFICAÇÃO — derivação e testes locais preparados; homologação depende da CI.
+**Estado:** CI inicial aprovada; verificação repetida após correção de serialização pendente.
 
 ## Contagem geradora
 
@@ -47,3 +47,6 @@ Em (m=291), o limite calculado é:
 ## Escopo lógico
 
 A etapa estende a contagem estrutural e o limite superior para 98 elementos. A auditoria finita cobre somente (m=6,7); não demonstra atingibilidade, optimalidade ou novidade matemática. Estado final e certificado serão registrados após CI aprovada.
+
+- Primeira CI: [run 49981775059](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49981775059), `completed/success`; sete testes aprovados, auditoria paramétrica aprovada e artefato `ah7158-98set-obstruction` (ID `17082807414`, digest SHA-256 `787758ce41fb80200babca52f14a0924a44145f1776223e3dd10a7c5a9ee5f34`).
+- Correção posterior: serialização do certificado ajustada para terminar com newline real; esta revisão requer nova execução de CI antes da homologação definitiva.

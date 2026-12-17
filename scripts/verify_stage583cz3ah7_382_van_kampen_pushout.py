@@ -84,7 +84,7 @@ def based_boundary_words(complex_data, presentation, prefix):
                 raise ValueError("boundary edge does not follow its listed cycle")
             if edge in edge_to_generator:
                 loop.append((edge_to_generator[edge], sign))
-        based = _multiply(path, loop, _inverse(path))
+        based = _multiply(loop)
         result.append({
             "word": _rename_word(based, {g: f"{prefix}_{g}" for g in
                                         {item[0] for item in based}}),

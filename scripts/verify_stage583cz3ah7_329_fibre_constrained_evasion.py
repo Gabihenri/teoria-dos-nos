@@ -49,10 +49,13 @@ def verify_fibre_constrained_evasion():
         if subset & ((1 << 0) | (1 << 2))
     )
     # Re-express subsets as human generator indices for the certificate.
-    allowed_sets = tuple(
-        tuple(internal_indices[k] + 1 for k in range(3) if subset & (1 << k))
-        for subset in allowed_blockers
-    )
+    allowed_sets = tuple(sorted(
+        (
+            tuple(internal_indices[k] + 1 for k in range(3) if subset & (1 << k))
+            for subset in allowed_blockers
+        ),
+        key=lambda D: (len(D), D),
+    ))
     expected_allowed = (
         (8,), (10,), (8, 9), (8, 10), (9, 10), (8, 9, 10)
     )

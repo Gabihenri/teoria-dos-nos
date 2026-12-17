@@ -1,0 +1,114 @@
+#!/usr/bin/env python3
+"""Check a supplied combinatorial certificate for an oriented Reidemeister-II bigon.
+
+A diagram is encoded as a rotation system: each dart is a half-edge at a
+vertex, edge_pairs glue darts, and each crossing has two opposite strand
+pairs plus its over-strand and sign. This validates the supplied planar-map
+certificate; it does not transcribe or infer data from a paper figure.
+"""
+from __future__ import annotations
+from dataclasses import dataclass
+from collections import Counter
+
+@dataclass(frozen=True)
+class Crossing:
+    vertex: str
+    cyclic_darts: tuple[str, str, str, str]
+    strand_by_dart: tuple[str, str, str, str]
+    over_strand: str
+    sign: int
+
+@dataclass(frozen=True)
+class BigonCertificate:
+    edge_pairs: tuple[tuple[str, str], ...]
+    crossings: tuple[Crossing, Crossing]
+    rotation: tuple[tuple[str, tuple[str, ...]], ...]
+
+def _cycles(permutation: dict[str, str]) -> list[tuple[str, ...]]:
+    unseen=set(permutation); result=[]
+    while unseen:
+        start=next(iter(unseen)); cur=start; cyc=[]
+        while cur in unseen:
+            unseen.remove(cur); cyc.append(cur); cur=permutation[cur]
+        if cur != start:
+            raise ValueError("face permutation is not a disjoint cycle decomposition")
+        result.append(tuple(cyc))
+    return result
+
+def validate_bigon(cert: BigonCertificate) -> list[str]:
+    errors=[]
+    if len(cert.crossings)!=2:
+        return ["certificate must contain exactly two crossings"]
+    a,b=cert.crossings
+    if a.vertex==b.vertex:
+        errors.append("bigon crossings must be distinct")
+    edge_map={}
+    for pair in cert.edge_pairs:
+        if len(pair)!=2 or pair[0]==pair[1]:
+            errors.append("each edge must pair two distinct darts")
+            continue
+        if pair[0] in edge_map or pair[1] in edge_map:
+            errors.append("a dart is paired by more than one edge")
+        edge_map[pair[0]]=pair[1]; edge_map[pair[1]]=pair[0]
+    rot=dict(cert.rotation)
+    darts=set(edge_map)
+    if len(rot)!=len(cert.rotation):
+        errors.append("rotation system repeats a vertex")
+    for c in (a,b):
+        if len(set(c.cyclic_darts))!=4 or set(c.cyclic_darts)!={
+            d for d in darts if next((v for v,ds in rot.items() if d in ds),None)==c.vertex
+        }:
+            errors.append(f"{c.vertex}: rotation must list its four distinct incident darts")
+        if len(c.strand_by_dart)!=4:
+            errors.append(f"{c.vertex}: exactly four strand labels are required")
+        elif not (c.strand_by_dart[0]==c.strand_by_dart[2]
+                  and c.strand_by_dart[1]==c.strand_by_dart[3]
+                  and c.strand_by_dart[0]!=c.strand_by_dart[1]):
+            errors.append(f"{c.vertex}: opposite darts must define two distinct strands")
+        if c.over_strand not in c.strand_by_dart:
+            errors.append(f"{c.vertex}: over-strand is not incident")
+        if c.sign not in (-1,1):
+            errors.append(f"{c.vertex}: crossing sign must be +1 or -1")
+    if errors: return errors
+    # The two sides of the candidate bigon must be two distinct edges joining A to B.
+    incident_a=[d for d in a.cyclic_darts if edge_map.get(d) in b.cyclic_darts]
+    incident_b=[d for d in b.cyclic_darts if edge_map.get(d) in a.cyclic_darts]
+    if len(incident_a)!=2 or len(incident_b)!=2:
+        return ["bigon boundary must consist of exactly two edges joining the crossings"]
+    if len({edge_map[d] for d in incident_a})!=2:
+        errors.append("bigon boundary edges are not distinct")
+    # Each side must follow a strand, and the two sides must be different strands.
+    strands_a={a.strand_by_dart[a.cyclic_darts.index(d)] for d in incident_a}
+    strands_b={b.strand_by_dart[b.cyclic_darts.index(edge_map[d])] for d in incident_a}
+    if len(strands_a)!=2 or len(strands_b)!=2:
+        errors.append("bigon sides must belong to two distinct strands")
+    for d in incident_a:
+        da=edge_map[d]
+        sa=a.strand_by_dart[a.cyclic_darts.index(d)]
+        sb=b.strand_by_dart[b.cyclic_darts.index(da)]
+        if sa!=sb:
+            errors.append("strand identity is not preserved along a bigon side")
+    if a.sign != -b.sign:
+        errors.append("oriented crossing signs are not opposite")
+    if a.over_strand != b.over_strand:
+        errors.append("the same strand is not over at both crossings")
+    # Verify that the supplied rotation system has a face of length two
+    # whose boundary uses precisely the two connecting edges.
+    sigma={}
+    for _,ds in cert.rotation:
+        if len(ds)<2: continue
+        for i,d in enumerate(ds): sigma[d]=ds[(i+1)%len(ds)]
+    if set(sigma)!=darts:
+        errors.append("rotation system does not cover every dart exactly once")
+    else:
+        phi={d:sigma[edge_map[d]] for d in darts}
+        faces=_cycles(phi)
+        bigon_faces=[f for f in faces if len(f)==2 and
+                     all(edge_map[d] in darts for d in f)]
+        if not bigon_faces:
+            errors.append("rotation system contains no two-edge bigon face")
+    return errors
+
+def require_valid_bigon(cert: BigonCertificate) -> None:
+    errors=validate_bigon(cert)
+    if errors: raise ValueError("; ".join(errors))

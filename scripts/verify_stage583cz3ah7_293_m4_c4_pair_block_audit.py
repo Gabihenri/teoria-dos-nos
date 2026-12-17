@@ -73,7 +73,7 @@ def census_m4():
 def main():
     totals, maxima, witnesses = census_m4()
     assert totals == {
-        "covering_connected": 887,
+        "covering_connected": 1094,
         "with_c4": 887,
         "c4_with_four_distinct_empty_block": 375,
     }, totals

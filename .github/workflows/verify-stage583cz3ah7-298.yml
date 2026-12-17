@@ -1,0 +1,26 @@
+name: Verify Stage 583-CZ.3-AH.7.298 Universal Collision Energy Theorem
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/verify_stage583cz3ah7_298_universal_collision_energy.py"
+      - "scripts/tests/test_stage583cz3ah7_298_universal_collision_energy.py"
+      - ".github/workflows/verify-stage583cz3ah7-298.yml"
+      - "diario_de_pesquisa/etapa-583cz3ah7-298-teorema-universal-energia-colisoes-2026-12-17.md"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  theorem-check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Exhaustive finite checks
+        run: python scripts/verify_stage583cz3ah7_298_universal_collision_energy.py
+      - name: Unit tests
+        run: |
+          python -m pip install pytest
+          pytest -q scripts/tests/test_stage583cz3ah7_298_universal_collision_energy.py

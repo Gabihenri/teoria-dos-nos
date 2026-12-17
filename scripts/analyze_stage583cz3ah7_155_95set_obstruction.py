@@ -21,7 +21,7 @@ def generated_95sets_upper_bound(*counts: int) -> int:
         raise ValueError("require ninety-four nonnegative counts for sizes 2..94")
     q = counts[0]
     a = sum(counts[:-1])
-    return counts[-1] + prefix(a, 92) + C(q, 93)
+    return counts[-1] + prefix(a, 93) + C(q, 94)
 
 def missing_levels_lower_bound(m: int, *counts: int) -> int:
     if len(counts) != SLOTS or m < 1 or min(counts) < 0 or sum(counts) > m:
@@ -50,7 +50,7 @@ def deficit(k: int, m: int) -> int:
 def no_singleton_upper_bound(m: int) -> int:
     if m < 282:
         raise ValueError("AH.7.155 improvement is established only for m>=282")
-    return (1 << m) - deficit(94, m)
+    return (1 << m) - deficit(95, m)
 
 def singleton_upper_bound(m: int) -> int:
     if m < 2:
@@ -95,11 +95,11 @@ def main():
     rows=audit_parameters(args.min_m,args.max_m)
     result={
       "stage":"AH.7.155",
-      "ninety_five_set_counting":"A minimal generating subfamily for a 95-set has at most 93 members. If it has 93, all generators are pairs sharing the unique remaining point, hence a star. N95 <= g95 + sum_{r=2}^{93} C(a,r) + C(q,94), a=sum(g2,...,g94), q=g2.",
-      "deficit":"D95>=C(m,94)-sum_{r=2}^{92}(93-r)C(m,r).",
-      "star_exception":"C(q,94), exactly choosing 93 leaves of the star.",
-      "improvement":"D95-D94=C(m,94)-C(m,93)-sum_{r=2}^{92}C(m,r). First positive at m=282; negative at m=281.",
-      "threshold_ratio":{"m278":"-39573569830168058498810210828637076965487648980002682023744574079577/32875403420917370967724222805340800494283527110073407425756299925148000","m279":"36676791778427674934786124888260887015292223691795875412461560108710583/4005623562624166726011355355282899007251801076471761716800240740947407700"},
+      "ninety_five_set_counting":"A minimal generating subfamily for a 95-set has at most 94 members. If it has 94, all generators are pairs sharing the unique remaining point, hence a star. N95 <= g95 + sum_{r=2}^{93} C(a,r) + C(q,94), a=sum(g2,...,g94), q=g2.",
+      "deficit":"D95>=C(m,95)-sum_{r=2}^{93}(94-r)C(m,r).",
+      "star_exception":"C(q,94), exactly choosing 94 leaves of the star.",
+      "improvement":"D95-D94=C(m,95)-C(m,94)-sum_{r=2}^{93}C(m,r). Negative at m=280 and m=281; first positive at m=282.",
+      "threshold_ratio":{"m280":"-667533644736574021438819733807453839196923602095167206999055853822073769/57328933691503587764233307442927301075519226990128601615395217517875654400","m281":"-124915419194179237351982145157501144195038339235601680350520916915989003/105873595285115496758140543584115741502370185328543949757463748480592942400","m282":"54667020295978903340688186553010149647495957443550967777478846234527079/6024892315690156409201015697855037655870929727101078363758405220770297600"},
       "universal_bound":"mu <= max(2^m-D95,3*2^(m-2)) for m>=282.",
       "audit":rows,
       "scope":"structural combinatorial upper bound and finite integer-parameter audit; no sharpness claim"

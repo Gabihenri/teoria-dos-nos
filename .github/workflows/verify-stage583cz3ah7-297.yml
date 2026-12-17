@@ -1,0 +1,28 @@
+name: Verify Stage 583-CZ.3-AH.7.297 Exact 6x6 Collision Energy
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage583cz3ah7_297_exact_6x6_collision_energy.cpp"
+      - "scripts/tests/test_stage583cz3ah7_297_collision_energy.py"
+      - ".github/workflows/verify-stage583cz3ah7-297.yml"
+      - "diario_de_pesquisa/etapa-583cz3ah7-297-energia-colisoes-6x6-2026-12-17.md"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  exact-census:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Compile exact census
+        run: g++ -O3 -std=c++20 -Wall -Wextra -pedantic scripts/borromean_stage583cz3ah7_297_exact_6x6_collision_energy.cpp -o /tmp/ah7297
+      - name: Run exhaustive multiset census and internal certificates
+        run: /tmp/ah7297
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Unit tests
+        run: |
+          python -m pip install pytest
+          pytest -q scripts/tests/test_stage583cz3ah7_297_collision_energy.py

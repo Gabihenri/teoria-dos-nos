@@ -1,3 +1,4 @@
+- [Etapa 583-CZ.3-AH.7.131 — obstrução no nível dos conjuntos de setenta e um elementos](diario_de_pesquisa/etapa-583cz3ah7-131-obstrucao-setenta-e-um-elementos-2026-12-17.md) — famílias mínimas com 70 geradores são estrelas de 70 pares. Déficit D71≥C(m,71)−Σ(r=2..69)(70−r)C(m,r), melhorando AH.7.130 a partir de m=210. CI aprovada (run 49975064018), sete testes e 2.178 vetores auditados; artefato 17079263952, SHA-256 dd2e5df6c4803be65820575ef6217c77f230d47eb8043ec374c3ef5f6cc987bf. Limite superior, sem alegação de atingibilidade.
 # Nós, enlaces e estruturas combinatório-algébricas: fundamentos topológicos e auditoria computacional de uma construção associada aos Borromeanos
 
 **Autoria:** Leandro Sabino dos Santos  

@@ -53,3 +53,13 @@ A busca entre as 128 atribuições de orientação encontrou uma configuração 
 Isso não deve ser tratado como equivalência demonstrada. A discrepância aponta para uma limitação que merece investigação no transporte de caminhos de base e nas relações de arestas fora da árvore geradora quando há três ciclos independentes. O construtor AH.7.385 ainda não demonstra que incorpora corretamente todos os caminhos de conjugação necessários em grafos gerais.
 
 **Conclusão provisória:** a contagem (E-V+1=3), a classificação topológica e o posto da abelianização foram verificados neste fixture. A comparação exata das apresentações permanece **aberta**; a etapa não está homologada quanto à equivalência de grupos.
+
+
+## Validação automatizada
+
+- Cinco testes automatizados aprovados.
+- Verificador principal aprovado.
+- [CI 50055398293 — sucesso](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50055398293).
+- A CI valida a construção do fixture, a contagem de ciclos, os três geradores estáveis, os invariantes topológicos e o diagnóstico persistente da divergência entre relatores.
+
+A etapa permanece **parcialmente validada**: a CI verde certifica o comportamento do verificador e os invariantes acima, não a equivalência dos grupos apresentados. O problema de transporte dos caminhos de base segue como questão aberta para AH.7.388.

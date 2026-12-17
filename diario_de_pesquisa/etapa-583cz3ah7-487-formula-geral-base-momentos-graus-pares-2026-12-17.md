@@ -46,3 +46,8 @@ Pendente de CI e inspeção do artefato.
 ## Escopo
 
 Resultado de contagem para momentos mistos do censo finito de trocas de árvores geradoras no grafo auxiliar. Não é invariante de nó ou enlace nem distribuição probabilística.
+
+
+## Homologação
+
+**Homologada** na CI `50120813300`: [execução](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50120813300). Fórmulas verificadas para (n=2,4,6,8) e para (r=1,ldots,100); quatro testes unitários concluídos com sucesso. O artefato `ah487-general-even-degree-count` foi publicado e baixado. A homologação é da contagem combinatória condicional à identidade de transposição, não da validade da identidade em graus ainda não auditados.

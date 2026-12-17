@@ -1,0 +1,44 @@
+name: Verify Stage 583-CZ.3-AH.7.504 S3 Boundary Census
+run-name: AH.7.504 S3 covariance of three-boundary histograms
+on:
+  push:
+    branches: [main]
+    paths:
+      - "fundamentals/protocol-s3-three-boundary-census.md"
+      - "scripts/verify_stage583cz3ah7_504_s3_boundary_census.py"
+      - "scripts/tests/test_stage583cz3ah7_504_s3_boundary_census.py"
+      - ".github/workflows/verify-stage583cz3ah7-504.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  s3-covariance:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify S3 covariance of three-boundary histograms
+        run: python scripts/verify_stage583cz3ah7_504_s3_boundary_census.py > result.json
+      - name: Publish result summary
+        run: |
+          python - <<'PY'
+          import json, os
+          d=json.load(open("result.json",encoding="utf-8"))
+          with open(os.environ["GITHUB_STEP_SUMMARY"],"a",encoding="utf-8") as f:
+              f.write("## AH.7.504 — S3 covariance\n")
+              f.write(f"- Exchanges: {d['valid_directed_exchanges']:,}\n")
+              f.write(f"- Three-boundary support terms: {d['three_boundary_support_terms']:,}\n")
+              f.write(f"- Reversal checks: {d['reversal_covariance_checks']}\n")
+              f.write(f"- Cyclic checks: {d['cyclic_covariance_checks']}\n")
+              f.write(f"- Totals by Hamming weight: {d['totals_by_hamming_weight']}\n")
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ah504-s3-boundary-census
+          path: result.json
+          if-no-files-found: error
+      - name: Run AH.504 unit tests
+        run: python scripts/tests/test_stage583cz3ah7_504_s3_boundary_census.py -v

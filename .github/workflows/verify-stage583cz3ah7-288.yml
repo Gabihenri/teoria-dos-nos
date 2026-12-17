@@ -1,0 +1,31 @@
+name: Verify Stage 583-CZ.3-AH.7.288 Optimal Structural Deficit
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/analyze_stage583cz3ah7_288_optimal_structural_deficit.py"
+      - "scripts/tests/test_stage583cz3ah7_288_optimal_structural_deficit.py"
+      - ".github/workflows/verify-stage583cz3ah7-288.yml"
+      - "diario_de_pesquisa/etapa-583cz3ah7-288-deficit-estrutural-otimo-2026-12-17.md"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit-ah7-288:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run exact arithmetic tests
+        run: python -m unittest discover -s scripts/tests -p "test_stage583cz3ah7_288_optimal_structural_deficit.py" -v
+      - name: Generate optimal-level certificate
+        run: python scripts/analyze_stage583cz3ah7_288_optimal_structural_deficit.py --output artifacts/ah7288-optimal-structural-deficit.json --max-m 500
+      - name: Upload certificate
+        uses: actions/upload-artifact@v4
+        with:
+          name: ah7288-optimal-structural-deficit
+          path: artifacts/ah7288-optimal-structural-deficit.json
+          if-no-files-found: error

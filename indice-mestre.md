@@ -1,5 +1,5 @@
 - AH.7.470 — auditoria implementada para relacionar as trocas de base das transições secundárias com as mudanças nas partições e fronteiras dos cortes fundamentais; CI pendente.
-- AH.7.469 — lema demonstrado para o coeficiente de sensibilidade por corte fundamental; auditoria exaustiva implementada para todos os pares (árvore geradora, aresta); CI `50109238742` em execução.
+- AH.7.469 — **homologada** na CI `50109717630`: 8.712 árvores, 156.816 pares árvore-aresta, zero divergências na identidade do corte fundamental.
 - AH.7.468 — cálculo concluído: as duas transições secundárias são trocas de base por uma aresta, mantendo a aresta perturbada; as inclinações 5→4 e 7→4 coincidem com as cardinalidades dos cortes fundamentais. CI `50109229955` em execução.
 - AH.7.467 — **homologada** na CI `50108313909`: 18 arestas auditadas, dois eventos secundários e zero violações da monotonicidade das inclinações ativas.
 - AH.7.466 — cálculo exato encontrou duas transições secundárias (arestas (1,5) em δ=-6 e (4,6) em δ=-17/3); asserção de fronteira corrigida e workflow passou a executar testes diretamente; nova CI `50109393654` em fila.

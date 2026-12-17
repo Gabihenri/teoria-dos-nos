@@ -17,7 +17,7 @@ D_k(m)=\binom{m}{k}-\sum_{r=2}^{k-2}(k-1-r)\binom{m}{r}.
 \]
 \[
 \frac{\Delta_{224}(m)}{\binom{m}{223}}
-=\frac{m-223}{224}-\sum_{r=2}^{222}\frac{\binom{m}{r}}{\binom{m}{223}}.
+=\frac{m-447}{224}-\sum_{r=2}^{222}\frac{\binom{m}{r}}{\binom{m}{223}}.
 \]
 
 ## Resultado exato
@@ -35,7 +35,7 @@ O limite condicional em 669 é
 =2449441655328671218285701675579528306162808816812212134007452523696051566705335433013154422323842675030629470106190386117140676504542524959449872281762456297915598537299373396471520476257164838858335467.
 \]
 
-A monotonicidade normalizada foi auditada por produtos cruzados inteiros em m=669,...,684. A justificativa geral decorre da decomposição normalizada: o termo linear cresce e cada razão binomial de ordem inferior diminui.
+Correção algébrica: a normalização correta inclui o termo -1 proveniente de -C(m,223), portanto o primeiro termo é (m-447)/224, não (m-223)/224. A monotonicidade permanece válida. A monotonicidade normalizada foi auditada por produtos cruzados inteiros em m=669,...,684. A justificativa geral decorre da decomposição normalizada: o termo linear cresce e cada razão binomial de ordem inferior diminui.
 
 ## Arquivos e testes
 - `scripts/analyze_stage583cz3ah7_284_224set_obstruction.py`

@@ -55,3 +55,4 @@ Cinco testes cobrem a definição no bordo, identidade da diferença, limiar, pr
 - CI corrigida: [50005526008](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50005526008) — sucesso; cinco testes aprovados; artefato 17093081818; SHA-256 do ZIP: `a20f8ec6d3670886eefefa4bb55645b84f9de835e34e72b31f6ecbc35d184f21`.
 - Uma correção no terminador de linha do certificado JSON foi incorporada antes desta execução; o workflow final foi executado sobre o código corrigido.
 - Homologação computacional limitada às verificações descritas; não demonstra extensão estrutural, optimalidade, atingibilidade ou novidade.
+- CI final de registro: [50005601989](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50005601989) — sucesso; cinco testes aprovados; artefato 17092334195; SHA-256 do ZIP: `47832da5a4c44144d41418d785f1b6d31dd3e855ad6140d5c708bfe9493fdbc4`.

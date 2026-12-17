@@ -9,6 +9,7 @@ on:
       - ".github/workflows/verify-stage583cz3ah7-338.yml"
       - "diario_de_pesquisa/etapa-583cz3ah7-338-residual-external-cover-criterion-2026-12-17.md"
   workflow_dispatch:
+# AH.7.338: rerun after correcting the survivor-enumeration adapter.
 permissions:
   contents: read
 jobs:

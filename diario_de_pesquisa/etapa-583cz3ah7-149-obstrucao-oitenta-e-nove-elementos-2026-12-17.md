@@ -31,6 +31,18 @@ O valor é negativo em (m=263) e positivo em (m=264); portanto, o primeiro limia
 \]
 Os limites numéricos são calculados pelo script e armazenados no artefato CI. Não se afirma atingibilidade, sharpness ou optimalidade.
 
+## Homologação CI
+
+- Execução: [49978984100](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49978984100), conclusão `success`; job `audit-ah7-149` concluído com sucesso.
+- Sete testes aprovados; auditoria de 2.178 vetores ((m=6,7)).
+- Artefato `ah7149-89set-obstruction`, ID `17081369951`, digest SHA-256 `47f0660e976fc651df5daa003357a06ea0b73d3e6443c29551046a0e85447d57`.
+- Limites universais calculados para (m=264,…268):
+  - 264: `29642774768467300093777985127835039465654079058905462752287741127587145276846064`
+  - 265: `59285549546333690482892887587980538463471609325107974942937315068296317170852153`
+  - 266: `118571099122598416532129622332764934272178641295186610056455887675468682736569314`
+  - 267: `237142198313392821057264886183737805394265296979325243117555256125998724176830075`
+  - 268: `474284396763177618100541055403891484488346622736554532244397473802120165761019988`
+
 ## Auditoria reprodutível
 
 - Script: `scripts/analyze_stage583cz3ah7_149_89set_obstruction.py`.

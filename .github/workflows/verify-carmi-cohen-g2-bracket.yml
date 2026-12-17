@@ -1,0 +1,28 @@
+name: Verify Carmi-Cohen G2 bracket audit
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/verify_carmi_cohen_g2_bracket.py"
+      - "scripts/tests/test_carmi_cohen_g2_bracket.py"
+      - ".github/workflows/verify-carmi-cohen-g2-bracket.yml"
+  pull_request:
+    paths:
+      - "scripts/verify_carmi_cohen_g2_bracket.py"
+      - "scripts/tests/test_carmi_cohen_g2_bracket.py"
+      - ".github/workflows/verify-carmi-cohen-g2-bracket.yml"
+  workflow_dispatch:
+
+jobs:
+  exact-state-sum:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Enumerate all 128 smoothing states
+        run: python scripts/verify_carmi_cohen_g2_bracket.py
+      - name: Unit tests
+        run: python -m unittest scripts.tests.test_carmi_cohen_g2_bracket -v

@@ -90,7 +90,8 @@ def summary(L: int) -> dict[str, int]:
 
 
 def main() -> None:
-    assert smoothing_correction() == {2: 1, 4: -1, 6: 1, 8: -1}\n    expected = {1: 7, 3: 11, 5: 15, 23: 51}
+    assert smoothing_correction() == {2: 1, 4: -1, 6: 1, 8: -1}
+    expected = {1: 7, 3: 11, 5: 15, 23: 51}
     for L, degree in expected.items():
         result = summary(L)
         assert result["degree_p"] == degree, result

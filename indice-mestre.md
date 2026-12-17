@@ -1,3 +1,4 @@
+- AH.7.494 — comparação empírica JSON/CSV e gzip: preliminarmente radix economiza 338 B JSON, 18 B JSON gzip, 343 B CSV e 29 B CSV gzip frente à bivariada; Laurent menor, porém com perda de informação; CI `50124330545` com testes ainda em execução, não homologada.
 - AH.7.494 — comparação empírica de bytes JSON/CSV e gzip para representações bivariada, Laurent e radix; CI pendente.
 - AH.7.493 — **homologada** na CI `50123820044`: 8 bits por chave bivariada vs. 7 bits radix; economia ideal de 348 bits (43,5 bytes equivalentes), restrita ao payload de chaves.
 - AH.7.493 — custo ideal das chaves em largura fixa: 8 bits por par bivariado contra 7 bits por chave radix no suporte observado; economia de 348 bits (43,5 bytes equivalentes), sem alegar redução em arquivos/formatos; CI pendente.

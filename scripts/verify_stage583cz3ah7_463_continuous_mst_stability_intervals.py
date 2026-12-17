@@ -38,9 +38,11 @@ def verify():
             continue
 
         in_all = membership == {True}
-        lower_candidates = []
-        upper_candidates = []
-        constraints = []
+        lower = None
+        upper = None
+        lower_trees = []
+        upper_trees = []
+        constraints_count = 0
         for record in records:
             if _key(record) in base_family:
                 continue
@@ -49,14 +51,22 @@ def verify():
                 raise AssertionError("non-MST tree must have strictly positive baseline gap")
             indicator_difference = int(edge in record["tree"]) - int(in_all)
             if indicator_difference == 1:
-                lower_candidates.append(-gap)
-                constraints.append({"tree": [list(e) for e in record["tree"]], "gap": gap, "bound": -gap, "condition": "lower"})
+                constraints_count += 1
+                bound = -gap
+                if lower is None or bound > lower:
+                    lower = bound
+                    lower_trees = [record["tree"]]
+                elif bound == lower:
+                    lower_trees.append(record["tree"])
             elif indicator_difference == -1:
-                upper_candidates.append(gap)
-                constraints.append({"tree": [list(e) for e in record["tree"]], "gap": gap, "bound": gap, "condition": "upper"})
+                constraints_count += 1
+                bound = gap
+                if upper is None or bound < upper:
+                    upper = bound
+                    upper_trees = [record["tree"]]
+                elif bound == upper:
+                    upper_trees.append(record["tree"])
 
-        lower = max(lower_candidates) if lower_candidates else None
-        upper = min(upper_candidates) if upper_candidates else None
         if lower is not None and upper is not None and lower >= upper:
             raise AssertionError("empty stability interval contradicts delta=0 stability")
         positive_lower = max(x for x in (lower, -weights[edge]) if x is not None)
@@ -80,8 +90,8 @@ def verify():
             },
             "secondary_response_is_additive_delta": additive_secondary,
             "secondary_minimum_formula_on_interval": "124 + delta" if additive_secondary else None,
-            "constraints_count": len(constraints),
-            "critical_constraints": [item for item in constraints if (item["condition"] == "lower" and item["bound"] == lower) or (item["condition"] == "upper" and item["bound"] == upper)],
+            "constraints_count": constraints_count,
+            "critical_constraints": [{"side": "lower", "bound": lower, "trees": [[list(e) for e in tree] for tree in lower_trees]} if lower is not None else None, {"side": "upper", "bound": upper, "trees": [[list(e) for e in tree] for tree in upper_trees]} if upper is not None else None],
         })
 
     return {

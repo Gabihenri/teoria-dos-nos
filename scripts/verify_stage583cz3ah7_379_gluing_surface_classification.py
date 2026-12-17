@@ -39,6 +39,10 @@ class UnionFind:
 
 def quotient_surface_complex(left, right, boundary_pairs, offsets=None):
     """Build quotient cell data, retaining endpoint maps for AH.7.377."""
+    # Validate both operands as connected compact surfaces before gluing;
+    # otherwise an arbitrary 2-complex could be silently repaired by a cap.
+    left_classification = AH377.classify_surface(left)
+    right_classification = AH377.classify_surface(right)
     # Reuse the established CW validation, subdivision and Euler checks.
     refined_left, refined_right, targets = AH376.refine_paired_boundaries(
         left, right, boundary_pairs
@@ -138,6 +142,10 @@ def quotient_surface_complex(left, right, boundary_pairs, offsets=None):
     return {
         "complex": complex_data,
         "classification": classification,
+        "input_classifications": {
+            "left": left_classification["classification"],
+            "right": right_classification["classification"],
+        },
         "refinement": targets,
         "euler_before_gluing": {"left": chi_left, "right": chi_right},
         "euler_after_gluing": classification["counts"]["euler_characteristic"],

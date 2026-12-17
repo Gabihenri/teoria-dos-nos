@@ -31,7 +31,7 @@ A amplitude de exclusão é uma análise determinística de sensibilidade. Não 
 
 ## Estado
 
-Implementação publicada; aguardando CI. Resultados numéricos e conclusões sobre robustez serão registrados somente após execução integral.
+A execução integral do verificador passou na CI `50085956310`, mas um teste unitário revelou expectativa incorreta no fixture sintético (mínimo esperado 0 em vez de 0,5). O verificador do censo não falhou. A expectativa foi corrigida; nova CI disparada. A etapa permanece não homologada até os testes corrigidos passarem.
 
 ## Escopo
 

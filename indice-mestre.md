@@ -1,4 +1,5 @@
-- AH.7.497 — **homologada** na CI `50125565269`: limite inferior de `ceil(log2 N)` bits para códigos binários injetivos de comprimento fixo; codificação mista atinge o limite em caixas finitas; artefato `17148582777`.
+- AH.7.498 — ranking combinádico de histogramas esparsos: codificação reversível do suporte e das multiplicidades; verificador, testes e workflow registrados; CI pendente. Aplicação aos dados reais ainda não medida.
+- AH.7.497 — **homologada** na CI `50125565269`: limite inferior `ceil(log2 N)` para códigos binários injetivos de comprimento fixo; codificação mista atinge o limite em caixas finitas; artefato `17148582777`.
 - AH.7.496 — **homologada** na CI `50125314720`: codificação mista bijetiva em caixas finitas; verificador, testes e artefato `17150630147` aprovados.
 - AH.7.495 — **homologada** na CI `50125199968`: injetividade radix sob `0≤x<B`, aplicação ao censo AH.492, verificador, testes e artefato `17148817763` aprovados.
 - AH.7.494 — **homologada** na CI `50124330545`: comparação de 828.696 trocas válidas; radix economiza 338 B JSON, 18 B JSON gzip, 343 B CSV e 29 B CSV gzip frente à bivariada; Laurent menor, mas não preserva o par original.

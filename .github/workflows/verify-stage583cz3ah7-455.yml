@@ -1,0 +1,30 @@
+name: Verify Stage 583-CZ.3-AH.7.455 Isolated Edge Response Asymmetry
+run-name: AH.7.455 compare isolated edge response profiles
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/verify_stage583cz3ah7_455_isolated_edge_response_asymmetry.py"
+      - "scripts/tests/test_stage583cz3ah7_455_isolated_edge_response_asymmetry.py"
+      - "scripts/verify_stage583cz3ah7_425_single_edge_sensitivity.py"
+      - "scripts/verify_stage583cz3ah7_426_single_edge_sensitivity.py"
+      - ".github/workflows/verify-stage583cz3ah7-455.yml"
+  workflow_dispatch:
+concurrency:
+  group: ah455-isolated-edge-response-asymmetry
+  cancel-in-progress: true
+permissions:
+  contents: read
+jobs:
+  isolated-edge-response-asymmetry:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Compare exact isolated response profiles
+        run: python scripts/verify_stage583cz3ah7_455_isolated_edge_response_asymmetry.py
+      - name: Run AH.455 unit tests
+        run: python -m unittest scripts/tests/test_stage583cz3ah7_455_isolated_edge_response_asymmetry.py -v

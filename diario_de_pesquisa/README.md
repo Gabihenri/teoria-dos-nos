@@ -1,3 +1,4 @@
+- [Etapa 583-CZ.3-AH.7.362 — colagem por ciclos genuínos de fronteira — 17/12/2026](etapa-583cz3ah7-362-boundary-cycle-cellulation-2026-12-17.md) — procedimento cellulado com ciclos de fronteira explícitos; CI pendente.
 - [Etapa 583-CZ.3-AH.7.361 — colagem genuína por fronteiras e aditividade do gênero — 17/12/2026](etapa-583cz3ah7-361-boundary-gluing-euler-2026-12-17.md) — prova por característica de Euler; 400 casos computacionais de verificação; CI pendente.
 - [Etapa 583-CZ.3-AH.7.360 — dependência das rotações internas na planaridade — 17/12/2026](etapa-583cz3ah7-360-internal-rotation-dependence-2026-12-17.md) — contraexemplo e enumeração de 216 rotações internas; CI pendente.
 - [Etapa 583-CZ.3-AH.7.359 — critério anticíclíco de planaridade — 17/12/2026](etapa-583cz3ah7-359-anticyclic-planarity-2026-12-17.md) — critério provado para duas patches cíclicas de um vértice e verificação exaustiva n=2..7.

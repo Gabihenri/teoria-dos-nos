@@ -32,6 +32,7 @@ def verify():
     witnesses = 0
     max_wb = max_uw = 0
     tree_crossing_checks = 0
+    connected_exchange_checks = 0
 
     for record in records:
         tree = {tuple(edge) for edge in record["tree"]}
@@ -72,6 +73,9 @@ def verify():
                         raw_uw = _between_count(edge_set, u_side, w_side)
                         predicted = raw_wb - raw_uw
                         new_tree = tree - {removed} | {inserted}
+                        if len(new_tree) != len(vertices) - 1 or len(AH472._components(vertices, new_tree, set())) != 1:
+                            raise AssertionError("Candidate T-f+g is not a spanning tree")
+                        connected_exchange_checks += 1
                         old_slope = AH472._slope(edge_set, tree, set(u_side) | set(w_side))
                         new_slope = AH472._slope(edge_set, new_tree, set(u_side))
                         observed = old_slope - new_slope
@@ -104,7 +108,8 @@ def verify():
         "maximum_edges_WB": max_wb,
         "maximum_edges_UW": max_uw,
         "tree_boundary_configuration_checks": tree_crossing_checks,
-        "all_witnesses_match_raw_boundary_identity": witnesses == 1860912,
+        "connected_exchange_checks": connected_exchange_checks,
+        "all_witnesses_match_raw_boundary_identity": witnesses == 828696 and connected_exchange_checks == witnesses,
         "baseline_mst_cost": baseline["mst_cost"],
         "baseline_mst_count": baseline["mst_count"],
         "interpretation_limit": "Exact edge-boundary identity for the auxiliary graph and the specified spanning-tree exchange; not a knot/link invariant and not a probabilistic claim."

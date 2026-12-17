@@ -163,3 +163,11 @@ A objeção de grau de Barnett tem o escopo correto descrito em sua revisão: a 
 **Limite epistemológico:** nós reproduzimos a aritmética da recorrência e a mudança de base, mas a derivação geométrica da recorrência e a identificação do estado (K_{23}) como vértice all-positive do cubo residual ainda precisam ser refeitas independentemente a partir do diagrama marcado. Logo, temos uma objeção algébrica condicional séria, não uma refutação já homologada de toda a prova.
 
 A fonte externa de revisão identifica separadamente uma possível falha em G2 (mudança dos quatro clasp signs e reversão da orientação do componente fechado). Nosso verificador de bracket reproduz os polinômios para os PDs fornecidos por essa auditoria, mas ainda não derivamos independentemente esses PDs das figuras. Assim, G2 também permanece como objeção externa específica sob conferência, não como falha estabelecida por nossa reconstrução.
+
+## 12. Objeção externa específica a G2: discrepância texto–figura
+
+A revisão externa de Barnett afirma que, na sequência ilustrada para L=3, os quatro clasp crossings mudam de sinal e a orientação do componente fechado é revertida, embora o texto de G2 trate o endpoint como pertencente ao mesmo cubo com clasps fixos. A revisão apresenta três PDs e soma de estados: span 20 no inicial, span 4 no endpoint de clasps fixos e span 20 no endpoint desenhado (bracket multiplicado por (A^6)).
+
+Nosso verificador reproduz a soma de estados dos três PDs. Ainda não derivamos independentemente os PDs das figuras, portanto a correspondência figura→PD permanece dependente da auditoria externa. A sequência textual R3/R1/R2 é plausível como movimento local sob as condições descritas, mas isso não basta se a figura final efetivamente altera sinais/orientação. G2 permanece uma objeção séria sob validação visual independente, não uma falha estabelecida diretamente por nós.
+
+A objeção residual ao cap 22 é uma linha distinta. A revisão externa afirma que ela atinge a conclusão universal do Lema 5.8 antes de qualquer hipótese posterior de âncora do Theorem 5.10. Ambas as linhas impedem, se confirmadas, que o argumento submetido seja aceito tal como está; nenhuma fornece contraexemplo à conjectura de detecção do unknot.

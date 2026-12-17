@@ -52,3 +52,15 @@ Em \(m=525\), o limite calculado é
 ## Auditoria e limites
 
 Cinco testes cobrem identidades de fronteira, identidade da diferença, exaustão do intervalo anterior ao primeiro limiar, monotonicidade normalizada por aritmética inteira e limite condicional. A CI valida a implementação e a aritmética finita; não prova a extensão dos lemas estruturais a \(k=176\), nem atingibilidade, optimalidade ou novidade. A conclusão combinatória permanece condicional.
+
+
+## Registro de CI
+
+- Execução homologada: `49995836052`
+- Job: `154110140286`
+- Resultado: `completed / success`
+- Cinco testes aprovados; certificado JSON gerado e enviado.
+- Artefato: `ah7236-176set-obstruction` (ID `17088228612`)
+- SHA-256: `82f7fcf1b3ee45efaeef48961c2ca86982de7086a056fc4436d37f4ba82f59a1`
+
+A homologação valida o cálculo inteiro, os testes e o certificado computacional. Não demonstra a extensão dos lemas estruturais a \(k=176\), nem atingibilidade, optimalidade ou novidade.

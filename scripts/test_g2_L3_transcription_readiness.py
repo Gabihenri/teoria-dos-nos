@@ -68,16 +68,16 @@ class G2L3ReadinessTests(unittest.TestCase):
 
     def _complete_fixture(self):
         data = copy.deepcopy(self.base)
-        crossing = {
-            "id": "c1",
-            "sign": "+",
-            "cyclic_half_edges": ["a", "b", "c", "d"],
-            "over_strand": "a-c",
-            "oriented_half_edges": ["a", "b", "c", "d"],
-            "local_disk": "D1",
-        }
-        for stage in data["stages"]:
-            stage["crossings"] = [copy.deepcopy(crossing)]
+        for index, stage in enumerate(data["stages"]):
+            edges = [f"s{index}-{edge}" for edge in ("a", "b", "c", "d")]
+            stage["crossings"] = [{
+                "id": f"c{index}",
+                "sign": "+",
+                "cyclic_half_edges": edges,
+                "over_strand": f"s{index}-a-s{index}-c",
+                "oriented_half_edges": list(edges),
+                "local_disk": f"D{index}",
+            }]
         for move in data["move_certificates"]:
             move["verified"] = True
             move["support_disks"] = [f'{move["id"]}-disk-{i}' for i in range(move["multiplicity"])]

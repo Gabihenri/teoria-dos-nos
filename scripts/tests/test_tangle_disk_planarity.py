@@ -13,8 +13,8 @@ def planar_star():
         (Crossing("c1", ("a", "b", "c", "d"), ("a", "c"), 1),),
         (
             OrientedArc("n-a", ("port", "N"), ("crossing", "a")),
-            OrientedArc("b-e", ("crossing", "b"), ("port", "E")),
-            OrientedArc("s-c", ("port", "S"), ("crossing", "c")),
+            OrientedArc("e-b", ("port", "E"), ("crossing", "b")),
+            OrientedArc("c-s", ("crossing", "c"), ("port", "S")),
             OrientedArc("d-w", ("crossing", "d"), ("port", "W")),
         ),
     )

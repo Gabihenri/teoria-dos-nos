@@ -30,7 +30,11 @@ def pair_key(edges):
 
 
 def aligned_scenario_key(record, exchanged_edge, companion):
+    if len(record["edges"]) != len(record["deltas"]):
+        raise AssertionError("edge/delta arity mismatch in residual record")
     deltas = {edge(e): int(d) for e, d in zip(record["edges"], record["deltas"])}
+    if len(deltas) != len(record["edges"]):
+        raise AssertionError("duplicate edge in residual record")
     if set(deltas) != {exchanged_edge, companion}:
         raise AssertionError("scenario edges do not match the companion pairing")
     return deltas[exchanged_edge], deltas[companion]

@@ -116,3 +116,17 @@ A família (R_m) é distinta da família (K_L) de trevo residual já estudada. A
 ## CI final da família anchor-unknot
 
 Após corrigir a importação de teste, o workflow `50137275919`, job `154600080331`, concluiu com sucesso. O script principal e a suíte unitária passaram, incluindo o grau (4m+3) e coeficiente líder −1 para (m=1,ldots,50), além da família residual anterior. A CI valida as identidades algébricas codificadas; não verifica a leitura do diagrama anti-paralelo nem a isotopia local do crossing marcado.
+
+
+## 17/12/2026 — Critério necessário e suficiente para o canal de smoothing
+
+Generalizada a recorrência de twists sobre um anchor com (V_0=1). Para smoothing orientado (H(x)), defina (C_H=x^2pH), (D_H=x^4-1+C_H). Então
+[
+R_m=x^{4m}+C_Hsum_{j=0}^{m-1}x^{4j}
+=1+D_Hsum_{j=0}^{m-1}x^{4j}.
+]
+Provou-se que a família tem grau p uniformemente limitado se, e somente se, (D_H=0), equivalente a (H=-(x+x^{-1})), o Jones polynomial do unlink de duas componentes. Se (D_H\ne0), o termo líder de (D_Hx^{4(m-1)}) é único e seu expoente cresce quatro unidades por twist completo; portanto o grau p não é limitado.
+
+Para o smoothing específico (H=-x-x^5), (D_H=x^2+x^6-x^8-1\ne0), recuperando o crescimento (4m+3). O verificador agora aceita canal de smoothing genérico e inclui teste para o caso do unlink, no qual (R_m=1) para m=0,…,50. Isso fecha a classificação algébrica do mecanismo, não a identificação geométrica do diagrama marcado.
+
+A fonte externa de auditoria explicita o mesmo critério e também a identidade de dois clasps (V_{-+}+V_{+-}=x^{-4}V_{++}+x^4V_{--}-p^2V_{00}). Esta última mostra que quatro estados clasped com graus uniformemente limitados não podem recuperar uma família residual de grau não limitado com coeficientes fixos. Mantemos essa observação como resultado da auditoria externa até reproduzir independentemente os diagramas e as hipóteses geométricas. Fonte: Caleb Barnett, revisão de dependências de 03/11/2026.

@@ -13,6 +13,9 @@ on:
   workflow_dispatch:
 permissions:
   contents: read
+concurrency:
+  group: ah7411-canonical-${{ github.ref }}
+  cancel-in-progress: true
 jobs:
   canonical-nielsen-map-coherence:
     runs-on: ubuntu-latest

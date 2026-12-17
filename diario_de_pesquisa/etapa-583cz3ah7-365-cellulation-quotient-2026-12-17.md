@@ -35,4 +35,4 @@ A reconstrução do sistema de rotações a partir da cellulação quociente per
 - `scripts/tests/test_stage583cz3ah7_365_cellulation_quotient.py`
 - `.github/workflows/verify-stage583cz3ah7-365.yml`
 
-**Estado inicial:** CI pendente.
+**Auditoria de CI:** a primeira execução encontrou uma expectativa incorreta no teste de subdivisão desigual: o fixture usado não era um ciclo de fronteira declarado. O fixture foi corrigido para comparar uma fronteira quadrangular válida com uma triangular válida. Também foi acrescentado teste explícito da inversão dos sinais das arestas da segunda face após a identificação. Nova execução necessária para homologação.

@@ -37,3 +37,8 @@ Pendente de cálculo, artefato e CI verde. A redução é uma contagem estrutura
 ## Escopo
 
 A redução refere-se somente aos momentos mistos da enumeração finita de trocas de árvores geradoras no grafo auxiliar. Não é um invariante de nó ou enlace.
+
+
+## Homologação
+
+**Homologada** na CI `50120211845`: [execução](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50120211845). O cálculo, publicação do resumo, upload do artefato e três testes unitários concluíram com sucesso. O artefato `result.json` foi baixado e inspecionado: 192 posições totais, 104 representantes independentes e 88 reconstruíveis por reversão, redução de 45,833333%. A classificação contém quatro classes auto-reversas com 14 representantes cada e dois pares reversos com 24 representantes por par.

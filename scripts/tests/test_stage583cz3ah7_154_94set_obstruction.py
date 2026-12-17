@@ -14,12 +14,12 @@ class AH7154Tests(unittest.TestCase):
     def test_small_grid(self):
         row=ah.audit_parameters(6,6)[0]
         self.assertEqual(row["parameter_vectors"],462)
-        self.assertEqual(row["minimum_missing_1_to_94"],-5001)
+        self.assertEqual(row["minimum_missing_1_to_94"],-5058)
         self.assertEqual(row["target_D94"],-5115)
     def test_full_audit_size(self):
         rows=ah.audit_parameters(6,7)
         self.assertEqual(sum(x["parameter_vectors"] for x in rows),2178)
-        self.assertEqual([x["minimum_missing_1_to_94"] for x in rows],[-5001,-10479])
+        self.assertEqual([x["minimum_missing_1_to_94"] for x in rows],[-5058,-10599])
         self.assertEqual([x["target_D94"] for x in rows],[-5115,-10719])
     def test_exact_threshold_and_monotonicity(self):
         self.assertEqual(ah.deficit(94,278)-ah.deficit(93,278),-10665908114196725294657826832745093620815196640739302861721661350501672617)

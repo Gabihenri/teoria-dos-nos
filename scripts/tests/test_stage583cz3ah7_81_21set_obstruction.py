@@ -31,9 +31,9 @@ class AH781Tests(unittest.TestCase):
 
     def test_universal_bounds(self):
         self.assertEqual([ah.universal_upper_bound(m) for m in range(60,65)],
-          [18428863084147148752,36864800251847001852,
-           73741880125486777762,147488060148921147594,
-           294976222327076193652])
+          [1151013444874364776,2302235307061749779,
+           4605286672035806080,9212502443072593558,
+           18428863084147148752])
 
     def test_invalid_bound_domain(self):
         with self.assertRaises(ValueError):

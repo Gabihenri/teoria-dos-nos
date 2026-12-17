@@ -43,8 +43,8 @@ def enumerate_blockers(edges):
 def relation_delta(blocker):
     return sum(label in blocker for label in LEFT)-sum(label in blocker for label in RIGHT)
 
-def certify_k44(edges):
-    blockers=enumerate_blockers(edges)
+def certify_blocker_graph(blockers):
+    blockers=tuple(frozenset(b) for b in blockers)
     singletons=sorted(tuple(sorted(b)) for b in blockers if len(b)==1)
     pairs=sorted(tuple(sorted(b)) for b in blockers if len(b)==2)
     larger=[sorted(b) for b in blockers if len(b)>2]
@@ -56,7 +56,7 @@ def certify_k44(edges):
     for b in blockers:
         delta=relation_delta(b)
         delta_hist[str(delta)]=delta_hist.get(str(delta),0)+1
-    certificate={
+    return {
       "blocker_count":len(blockers),
       "blocker_size_histogram":{str(k):sum(len(b)==k for b in blockers) for k in sorted({len(b) for b in blockers})},
       "singleton_blockers":singletons,
@@ -74,7 +74,9 @@ def certify_k44(edges):
         set(singletons)=={("P20",),("P24",)} and len(blockers)==18 and
         all(v==4 for v in degree_left.values()) and all(v==4 for v in degree_right.values()))
     }
-    return certificate
+
+def certify_k44(edges):
+    return certify_blocker_graph(enumerate_blockers(edges))
 
 def compare_other_family(edges):
     blockers=enumerate_blockers(edges)

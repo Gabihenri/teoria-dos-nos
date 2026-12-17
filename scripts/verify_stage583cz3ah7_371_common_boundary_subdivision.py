@@ -6,6 +6,9 @@ For cycle lengths n and m, the least common target length is lcm(n,m).
 This is a combinatorial parametrization; it does not encode metric arclength.
 """
 from math import lcm
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 from verify_stage583cz3ah7_370_oriented_cellular_sewing import (
     glue_cellulations,
     validate_surface,

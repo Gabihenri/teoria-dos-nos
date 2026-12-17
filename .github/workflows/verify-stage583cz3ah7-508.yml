@@ -1,0 +1,31 @@
+name: Verify Stage 583-CZ.3-AH.7.508 Burnside Support Orbits
+run-name: AH.7.508 Burnside formula for stabilizer support orbits
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/verify_stage583cz3ah7_508_burnside_support_orbits.py"
+      - "scripts/tests/test_stage583cz3ah7_508_burnside_support_orbits.py"
+      - "scripts/verify_stage583cz3ah7_504_s3_boundary_census.py"
+      - ".github/workflows/verify-stage583cz3ah7-508.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  burnside-orbits:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify Burnside orbit counts against canonical enumeration
+        run: python scripts/verify_stage583cz3ah7_508_burnside_support_orbits.py > result.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ah508-burnside-support-orbits
+          path: result.json
+          if-no-files-found: error
+      - name: Run AH.508 unit tests
+        run: python scripts/tests/test_stage583cz3ah7_508_burnside_support_orbits.py -v

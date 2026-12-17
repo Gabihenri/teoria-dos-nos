@@ -1,0 +1,37 @@
+# Etapa 583-CZ.3-AH.7.446 — transições individuais entre classes geométricas
+
+Data: 17/12/2026  
+Frente: Teoria dos Nós  
+Repositório: `Gabihenri/teoria-dos-nos`  
+Branch: `main`
+
+## Pergunta
+
+A coincidência das distribuições agregadas observada na AH.445 significa que os mesmos pares individuais permanecem nas mesmas classes geométricas quando se troca a árvore primária de referência?
+
+## Hipótese operacional
+
+As marginais agregadas podem coincidir mesmo que alguns pares mudem de classe. A etapa constrói uma matriz de transição par a par entre a classificação relativa à árvore selecionada AH.421 e a classificação relativa à outra minimizadora primária certificada em AH.420.
+
+## Método
+
+1. Reutilizar os 578 registros residuais fixos de AH.429.
+2. Classificar cada um dos 153 pares pela árvore selecionada AH.421 e pela árvore primária alternativa AH.420.
+3. Construir matriz de transição entre árvore–árvore, corda–árvore e corda–corda, contando cada par uma única vez.
+4. Identificar explicitamente pares cuja classe muda e aqueles cuja classe permanece.
+5. Para cada par, conservar o número de cenários e a partição de resíduos nos quatro estados (nenhum, apenas primário, apenas secundário, ambos).
+6. Verificar conservação de 153 pares, 578 cenários e 15 cenários residuais não nulos.
+
+## Limites
+
+A análise é um cruzamento determinístico entre duas classificações no mesmo grafo finito. Não recalcula resíduos nem valores lexicográficos. Mudança ou estabilidade de classe não equivale a invariância topológica, causalidade, probabilidade ou universalidade.
+
+## Arquivos
+
+- Verificador: `scripts/verify_stage583cz3ah7_446_pair_class_transitions.py`
+- Testes: `scripts/tests/test_stage583cz3ah7_446_pair_class_transitions.py`
+- Workflow: `.github/workflows/verify-stage583cz3ah7-446.yml`
+
+## Estado inicial
+
+Implementação publicada; aguardando execução integral e testes unitários pela CI dedicada. Nenhuma conclusão sobre a quantidade de pares que mudam de classe será afirmada antes da saída validada.

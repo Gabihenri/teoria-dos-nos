@@ -40,3 +40,10 @@ Pendente de CI, inspeção do artefato e testes unitários.
 ## Escopo
 
 A proposição diz respeito às fronteiras de trocas válidas de árvores geradoras no grafo auxiliar. Não é invariante de nó ou enlace nem uma afirmação probabilística.
+
+
+## Homologação
+
+**Homologada** na CI `50121129013`: [execução](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50121129013). Cálculo, resumo, artefato e três testes unitários concluídos com sucesso. O artefato `result.json` foi baixado e inspecionado: 828.696 trocas direcionadas válidas, oito classes, preservação das três componentes e identidade estrutural (X_{reverso}=Y_{original}), (Y_{reverso}=X_{original}) em todos os casos.
+
+A demonstração estrutural implica a transposição dos momentos para todos os expoentes inteiros não negativos, sem restringir-se aos graus finitos previamente calculados. O escopo permanece o grafo auxiliar de árvores geradoras.

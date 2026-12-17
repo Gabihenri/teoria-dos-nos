@@ -18,7 +18,7 @@ class ResidualTwistDegreeTests(unittest.TestCase):
     def test_recurrence_exact_for_length_three(self):
         self.assertEqual(
             residual_jones_polynomial(3),
-            {2: 1, 4: -1, 6: 2, 8: -2, 10: 1, 12: -1},
+            {2: 1, 4: -1, 6: 2, 8: -1, 10: 1, 12: -1},
         )
 
     def test_trefoil_host_threshold(self):

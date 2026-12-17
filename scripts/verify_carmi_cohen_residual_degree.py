@@ -89,6 +89,30 @@ def summary(L: int) -> dict[str, int]:
     }
 
 
+
+def unknot_anchor_residual(m: int) -> dict[int, int]:
+    """R_m for the crossing-flipped trefoil unknot anchor with m positive full twists."""
+    if m < 0:
+        raise ValueError("m must be nonnegative")
+    correction = smoothing_correction()
+    result = {0: 1}
+    for _ in range(m):
+        result = add(shift(result, 4), correction)
+    return result
+
+
+def unknot_anchor_summary(m: int) -> dict[str, int]:
+    A, B = to_p_basis(unknot_anchor_residual(m))
+    degree = max(max(A, default=-1), max(B, default=-1))
+    return {
+        "m": m,
+        "degree_p": degree,
+        "b_leading": B.get(degree, 0),
+        "degree_A": max(A, default=-1),
+        "degree_B": max(B, default=-1),
+    }
+
+
 def main() -> None:
     assert smoothing_correction() == {2: 1, 4: -1, 6: 1, 8: -1}
     expected = {1: 7, 3: 11, 5: 15, 23: 51}

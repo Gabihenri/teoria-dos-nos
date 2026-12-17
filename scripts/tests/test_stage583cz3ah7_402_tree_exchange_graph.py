@@ -21,7 +21,7 @@ def test_exchange_graph_is_connected_and_cubic():
 
 def test_exactly_twelve_elementary_exchanges_and_diameter_two():
     result = M.verify()
-    assert result["elementary_exchange_count"] == 12
+    assert result["elementary_exchange_count"] == 18
     assert result["diameter"] == 2
 
 

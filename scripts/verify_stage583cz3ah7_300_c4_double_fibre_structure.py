@@ -122,8 +122,8 @@ def audit_4x4_locations():
 
 def structural_witness_6x6():
     # Universe {1,...,6}; masks:
-    # A={1,2,3}, B={1,2,4}, C={5}, I={1}, D=E={5,6}.
-    generators = (7, 11, 16, 1, 48, 48)
+    # A={1,2,3}, B={1,2,4}, C={5}, I={1}, D=E={1,5,6}.
+    generators = (7, 11, 16, 1, 49, 49)
     fibres = fibre_map(generators)
     top = (1 << 6) - 1
     y = 31
@@ -176,7 +176,7 @@ def main():
     assert witness["double_fibre_members"] == [7, 15]
     assert witness["C4_pairs_inside_minimal_cover"] == [(0, 1)]
     assert witness["top_fibre_size"] == 12
-    assert witness["P_minus_D"] == 321
+    assert witness["P_minus_D"] == 390
 
     print({
         "ordered_4x4_C4_location_audit": audit,

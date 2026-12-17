@@ -1,0 +1,89 @@
+# Auditoria crítica da compressão de grau no preprint Carmi–Cohen (v1)
+
+**Objeto:** Avishy Carmi e Eliahu Cohen, *On trivial Jones--Vassiliev polynomials*, arXiv:2606.22410v1.  
+**Estado:** objeção externa reproduzida no nível algébrico; identificação geométrica do diagrama ainda pendente; não é contraexemplo à conjectura de detecção do unknot.
+
+## 1. Escopo lógico
+
+Uma auditoria pública de Caleb Barnett, preparada em 03/11/2026, aponta uma incompatibilidade na cadeia intermediária que combina Proposition 5.12, Theorem 5.6 e Lemma 5.8 do manuscrito v1. O alvo é a alegação de que, para um hospedeiro de três cruzamentos fixo, o cubo ordinário de torções residuais teria grau Jones–Vassiliev uniformemente limitado, independentemente do comprimento ímpar (L).
+
+A auditoria não afirma que o teorema principal é falso. Afirma que o pacote intermediário, com a quantificação universal indicada, não pode ser correto se a família de torções residuais estiver identificada como descrita.
+
+## 2. Convenções e recorrência
+
+Usa-se a base livre (mathbb Z[p]{1,x}), com
+[
+p=x-x^{-1},qquad x^2=px+1,
+]
+e a forma única (V=A(p)+xB(p)). O grau (deg_p V) é o máximo dos graus de (A) e (B).
+
+A auditoria externa apresenta, para a família residual anti-paralela marcada no diagrama do trevo:
+[
+V_1=x^2+x^6-x^8,
+qquad C(x)=x^2-x^4+x^6-x^8,
+]
+e, para (L) ímpar,
+[
+V_L=x^4V_{L-2}+C(x).
+]
+Iterando, com (L=2m+1):
+[
+V_L=x^{4m}(x^2+x^6-x^8)
++C(x)sum_{j=0}^{m-1}x^{4j}.
+]
+
+O primeiro termo tem termo líder único (-x^{4m+8}=-x^{2L+6}). Os demais termos têm grau em (x) estritamente menor.
+
+## 3. Verificação algébrica independente nesta pesquisa
+
+Foi implementada uma conversão exata de potências de (x) para a base (1,x), usando apenas a relação (x^2=px+1), com coeficientes inteiros. Para (L=1,3,5,23), a rotina retorna:
+[
+deg_p V_L=7,11,15,51
+]
+respectivamente, e o coeficiente (b_{deg_p V_L}=-1) em cada caso.
+
+A expressão fechada dá, em geral, (deg_p V_L=2L+5), pois o termo (x^N), para (Ngeq1), tem coeficiente de (x) monômio líder de grau (N-1) na base (1,x), enquanto a parte escalar tem grau menor.
+
+Para (L=23):
+[
+deg_p V_{23}=51,qquad b_{51}=-1.
+]
+
+Esta reprodução confirma a aritmética da conversão e a consequência da recorrência. Não verifica, por si só, a leitura das figuras ou a identificação do diagrama geométrico.
+
+## 4. Conflito com o pacote intermediário alegado
+
+Segundo a análise de dependências externa:
+- o hospedeiro pré-plantio é o diagrama mínimo do trevo, com (n=3) cruzamentos e uma componente;
+- a estimativa ordinária de partida é (B_{host}=3n+ell-1=9);
+- o overhead alegado da máquina é 11, logo (widehat B=20);
+- Theorem 5.6 e Lemma 5.8 combinados implicariam um teto uniforme (22) para o cubo residual ordinário;
+- o estado extremo all-positive de comprimento (L=23) pertence ao cubo e, pela recorrência, tem grau 51.
+
+Se todas essas identificações e quantificações estiverem corretas, (51>22) contradiz a estimativa uniforme. O conflito é com o pacote intermediário universal, não com o resultado final isoladamente.
+
+## 5. Limites e pendências essenciais
+
+1. A recorrência algébrica foi reproduzida; a leitura independente do diagrama anti-paralelo marcado e dos seus portos ainda não foi concluída.
+2. A auditoria externa declara que não verificou independentemente a reconstrução geométrica do diagrama do trevo para a recorrência.
+3. Não se deve afirmar que Theorem 5.6 foi refutado com todas as hipóteses satisfeitas: é necessário estabelecer precisamente que a família pertence à classe geométrica e ao cubo quantificado.
+4. Uma segunda auditoria externa reporta possível falha de G2 em Proposition 5.12, envolvendo inversão dos quatro clasp crossings e orientação do componente fechado. Isso requer reconstrução própria do PD e soma de estados antes de qualquer conclusão.
+5. Não foi produzido nó não trivial com Jones igual a 1.
+6. Não foi provado que a conjectura de detecção do unknot é falsa.
+7. Não se conclui que nenhum argumento alternativo possa provar o teorema.
+
+## 6. Estado científico adotado
+
+- **Reproduzido:** recorrência de Laurent apresentada pela auditoria e conversão para a base (1,x), incluindo (L=23), (deg_p=51), (b_{51}=-1).
+- **Objeção condicional:** incompatibilidade com o teto residual uniforme 22, se a identificação geométrica e os quantificadores estiverem corretos.
+- **Pendente:** reconstrução diagramática independente e verificação das hipóteses geométricas de Proposition 5.12.
+- **Não demonstrado:** falsidade da conjectura de Jones; existência de contraexemplo; refutação isolada do teorema principal.
+- **Status do preprint:** alegação de solução sob auditoria crítica, não homologada neste projeto.
+
+## Fontes
+
+- Carmi–Cohen, arXiv:2606.22410v1, https://arxiv.org/abs/2606.22410.
+- Caleb Barnett, *Carmi–Cohen obstruction: exact claim and dependency review* (03/11/2026), https://raw.githubusercontent.com/barnettcaleb1/jones-unknot-research/main/archive/work/paper/carmi-cohen-obstruction/claim-review.md.
+- Caleb Barnett, *Jones unknot detection: a concrete failure in the claimed proof* (31/10/2026), https://raw.githubusercontent.com/barnettcaleb1/jones-unknot-research/main/archive/outputs/jones-preprint-local-move-audit.txt.
+
+As duas últimas são auditorias externas independentes no sentido de serem produzidas fora deste repositório, mas não equivalem a revisão por pares nem a confirmação por especialista independente.

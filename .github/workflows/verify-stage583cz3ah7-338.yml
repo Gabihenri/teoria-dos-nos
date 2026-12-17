@@ -1,0 +1,27 @@
+name: Verify Stage 583-CZ.3-AH.7.338 Residual External Cover Criterion
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/verify_stage583cz3ah7_338_residual_external_cover_criterion.py"
+      - "scripts/tests/test_stage583cz3ah7_338_residual_external_cover_criterion.py"
+      - "scripts/verify_stage583cz3ah7_337_upper_fibre_decomposition.py"
+      - ".github/workflows/verify-stage583cz3ah7-338.yml"
+      - "diario_de_pesquisa/etapa-583cz3ah7-338-residual-external-cover-criterion-2026-12-17.md"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  residual-cover-criterion:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify exact criterion and finite witnesses
+        run: python scripts/verify_stage583cz3ah7_338_residual_external_cover_criterion.py
+      - name: Run tests
+        run: |
+          python -m pip install pytest
+          pytest -q scripts/tests/test_stage583cz3ah7_338_residual_external_cover_criterion.py

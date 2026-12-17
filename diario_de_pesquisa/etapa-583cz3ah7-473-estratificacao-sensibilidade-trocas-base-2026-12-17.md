@@ -39,3 +39,8 @@ A estratificação é um censo finito de testemunhas combinatórias, não uma di
 A estratificação por aresta produz quatro assinaturas agregadas distintas em cada papel. Como aresta retida, por exemplo, `(0,1),(0,2),(1,3),(2,3)` compartilham a assinatura: 104.700 testemunhas; 48.158 variações negativas, 11.882 nulas e 44.660 positivas. Essa coincidência de perfil não prova simetria do grafo nem constitui critério determinístico.
 
 As assinaturas agregadas diferem conforme o papel da aresta. Portanto, a identidade da aresta isolada não determina a variação individual; a análise por tripla ordenada é necessária.
+
+
+## Nota de revisão metodológica — 17/12/2026
+
+A estratificação herdou a enumeração AH.472, que incluía configurações (T-f+g) desconectadas. Os histogramas e agregações acima descrevem o conjunto de comparações de cortes enumerado, mas não devem ser interpretados como censo exclusivo de trocas de base válidas. A classificação correta por conectividade está sendo refeita na AH.477; a futura estratificação válida deverá usar somente o subconjunto conectado.

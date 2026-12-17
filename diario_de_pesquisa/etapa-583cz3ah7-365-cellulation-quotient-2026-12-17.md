@@ -12,7 +12,7 @@ Cada aresta possui dois extremos. Faces e fronteiras são caminhadas orientadas,
 s_A(e_i)\sim t_B(f_{k-i}),\qquad
 t_A(e_i)\sim s_B(f_{k-i}).
 ]
-As arestas pareadas passam a uma única aresta quociente; as faces permanecem distintas; os ciclos não selecionados permanecem como fronteiras.
+As arestas pareadas passam a uma única aresta quociente; nas incidências da segunda cellulação, o sinal da aresta identificada é invertido relativamente à orientação representativa da primeira. As faces permanecem distintas; os ciclos não selecionados permanecem como fronteiras.
 
 ## Exemplo
 Duas cópias de um disco quadrangular são coladas pelas fronteiras:

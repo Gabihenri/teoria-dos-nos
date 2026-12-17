@@ -8,8 +8,8 @@ SPEC.loader.exec_module(MODULE)
 
 
 def test_upper_union_gets_a_pair_with_the_same_toggle():
-    # Masks (1,2,3,13,28): Y=13 has representatives 8 and 9.
-    generators = (1, 2, 3, 13, 28)
+    # Masks (1,2,3,13,21): Y=13 has representatives 8 and 9.
+    generators = (1, 2, 3, 13, 21)
     fibres = MODULE.fibres_of(generators)
     data = MODULE.double_fibre_data(fibres)
     assert data[13] == 0
@@ -25,7 +25,7 @@ def test_upper_union_gets_a_pair_with_the_same_toggle():
 
 
 def test_every_upper_fibre_contains_at_least_two_representations():
-    generators = (1, 2, 3, 13, 28)
+    generators = (1, 2, 3, 13, 21)
     fibres = MODULE.fibres_of(generators)
     data = MODULE.double_fibre_data(fibres)
     checks, nested = MODULE.verify_upper_cone(generators, fibres, data)

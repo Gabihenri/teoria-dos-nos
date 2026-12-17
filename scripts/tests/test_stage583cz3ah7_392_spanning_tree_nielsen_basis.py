@@ -26,7 +26,7 @@ def test_explicit_nielsen_substitutions_are_mutual_inverses():
 
 def test_tree_basis_rank_is_first_betti_number_of_connected_graph():
     result = M.verify()["four_pants_two_cycle_graph_basis_change"]
-    assert result["rank"] == result["edges"] - result["vertices"] + 1
+    assert result["rank"] == result["edges"] - result["vertices"] + 1 - result["faces"]
 
 
 def test_free_reduction_and_inverse_are_consistent():

@@ -165,6 +165,19 @@ def verify():
         "all_routes_agree_exactly": not ambiguous,
         "maximum_edges_in_route": max_path_edges,
         "pairs": pairs,
+        "edge_maps": [
+            {
+                "source_tree_index": pair[0],
+                "target_tree_index": pair[1],
+                "matrix_lift_moves": edge["matrix_lift_moves"],
+                "candidate_to_target_moves": edge["candidate_to_target_moves"],
+                "move_count": len(edge["path"]),
+                "source_words": [list(word) for word in edge["source_words"]],
+                "target_words": [list(word) for word in edge["target_words"]],
+                "path": edge["path"],
+            }
+            for pair, edge in sorted(edges.items())
+        ],
         "scope": (
             "Each edge map includes both stages: the AH.406 matrix-factorization lift "
             "from the canonical source-tree tuple to its candidate tuple, followed by "

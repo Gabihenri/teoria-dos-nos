@@ -28,7 +28,7 @@ Validar que as componentes formam uma partição exata das sete arestas de supor
 
 ## Estado
 
-Implementação publicada; aguardando CI. Não homologar antes da execução integral e dos testes.
+A primeira CI da versão otimizada falhou em uma asserção fixa incorreta para o total de resíduos primários; o cálculo chegou ao verificador, mas a etapa foi interrompida antes dos testes unitários. A asserção foi corrigida para verificar conservação diretamente contra os totais de AH.7.435, atribuindo cada cenário às duas arestas participantes. Correção publicada no commit `675f648`; aguardando nova CI. Não homologar antes da execução integral e dos testes.
 
 ## Escopo
 

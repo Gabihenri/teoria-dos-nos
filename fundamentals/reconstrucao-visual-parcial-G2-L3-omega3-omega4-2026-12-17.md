@@ -260,3 +260,17 @@ A CI dedicada executou o endurecimento do validador:
 - passos de regressão, bookkeeping do template e rejeição do template incompleto concluídos com sucesso.
 
 A suíte agora contém 22 testes: 15 de prontidão/transcrição e 7 de palavras residuais. A aprovação atesta as regras de validação automatizadas, não uma transcrição topológica real.
+
+
+## Correção de escopo: identidades persistentes entre estágios
+
+Uma revisão adicional do endurecimento anterior revelou uma condição excessiva: exigir unicidade global de IDs de crossing e semiarcos em todos os estágios impediria a identificação legítima de elementos que persistem de um diagrama ao seguinte. Os estágios S0–S3 são diagramas sucessivos; a mesma identidade pode, portanto, reaparecer entre estágios. A unicidade relevante é local a cada diagrama.
+
+O validador foi corrigido:
+- IDs de crossing devem ser únicos dentro de cada estágio;
+- identificadores de semiarcos/incidências devem ser consistentes e não duplicados dentro de cada estágio;
+- IDs e semiarcos persistentes podem reaparecer em estágios diferentes.
+
+Os testes agora cobrem tanto a rejeição de duplicatas dentro de um mesmo estágio quanto a aceitação de identidades persistentes entre estágios. Essa distinção evita confundir continuidade topológica com duplicação inválida.
+
+A alteração foi enviada ao branch `main`. A execução de CI correspondente ainda não foi confirmada; portanto, não declaro esta correção homologada. A validação continua estrutural e não certifica isotopia nem movimentos Reidemeister.

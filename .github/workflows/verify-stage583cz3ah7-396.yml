@@ -1,0 +1,30 @@
+name: Verify Stage 583-CZ.3-AH.7.396 Local Tree Transport
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/verify_stage583cz3ah7_381_fundamental_group_presentations.py"
+      - "scripts/verify_stage583cz3ah7_382_van_kampen_pushout.py"
+      - "scripts/verify_stage583cz3ah7_385_finite_graph_of_surfaces.py"
+      - "scripts/verify_stage583cz3ah7_386_two_cycle_graph_of_pants.py"
+      - "scripts/verify_stage583cz3ah7_392_spanning_tree_nielsen_basis.py"
+      - "scripts/verify_stage583cz3ah7_393_boundary_inclusion_transport.py"
+      - "scripts/verify_stage583cz3ah7_394_full_graph_to_cellular_isomorphism.py"
+      - "scripts/verify_stage583cz3ah7_396_local_tree_transport.py"
+      - "scripts/tests/test_stage583cz3ah7_396_local_tree_transport.py"
+      - ".github/workflows/verify-stage583cz3ah7-396.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  local-tree-transport:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python scripts/verify_stage583cz3ah7_396_local_tree_transport.py
+      - run: |
+          python -m pip install pytest==9.2.0
+          pytest -q scripts/tests/test_stage583cz3ah7_396_local_tree_transport.py

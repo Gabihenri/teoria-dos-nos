@@ -40,6 +40,8 @@ A AH.463 localizou o intervalo de estabilidade em torno de `delta=0`. A AH.464 e
 
 A conclusão é sobre a otimização de árvores geradoras no grafo auxiliar. Não descreve uma transformação de nó ou enlace, não prova equivalência topológica e não define invariante topológico.
 
-## Homologação
+## Resultado computacional e homologação
 
-Pendente de execução integral e testes CI.
+A enumeração exata confirmou 18 transições, uma por aresta, em grafo com 8 vértices e 18 arestas. Os valores críticos distintos são \(-4,-2,-1,0,1,2\). A maior família de MSTs no ponto crítico tem 8 árvores (aresta \((0,6)\)). Em todos os 18 casos, a família no ponto crítico é a união disjunta das famílias minimizantes dos dois lados.
+
+**Homologada** na CI `50107242658`: cálculo, artefato e testes unitários aprovados.

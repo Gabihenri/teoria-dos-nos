@@ -37,23 +37,23 @@ Resultado e CI aguardando execução.
 
 ## Resultado homologado
 
-A CI específica **50070432614** concluiu com sucesso. O script principal terminou sem erro e os testes reportaram **2 passed**.
+A CI inicial **50070432614** concluiu com sucesso para o cálculo de caminhos no grafo. Após correção da métrica de comparação com a árvore, a CI corretiva **50071133384** também concluiu com sucesso, com **2 passed in 26.90s**.
 
 Resultados do cálculo ponderado:
 - 8 objetos e 18 arestas não orientadas;
 - 56 pares ordenados distintos examinados;
 - 56 caminhos mínimos verificados;
 - 112 replays exatos, contando caminho e inversa;
-- 36 dos 56 pares ordenados melhoram estritamente o custo do caminho via raiz da AH.414;
+- 30 dos 56 pares ordenados melhoram estritamente o custo do caminho simples da árvore geradora AH.414;
 - soma dos custos mínimos: **242 movimentos**;
-- soma dos custos via árvore enraizada: **434 movimentos**;
+- soma dos custos dos caminhos simples da árvore geradora: **390 movimentos**;
 - maior custo mínimo entre os pares: **7 movimentos**.
 
-A soma cai em 192 movimentos, aproximadamente 44,2%, em relação ao transporte composto pela raiz e pela árvore. A simetria das arestas e inversas faz os 36 pares ordenados melhorados corresponderem a 18 pares não ordenados.
+A soma cai em 148 movimentos, aproximadamente 37,95%, em relação aos caminhos simples da árvore geradora. Pela simetria entre arestas e inversas, os 30 pares ordenados melhorados correspondem a 15 pares não ordenados.
 
 **Interpretação:** no grafo finito ponderado, Dijkstra encontrou caminhos de custo mínimo e o replay confirmou que cada caminho leva exatamente à tupla-alvo; suas inversas também recuperam a origem. O resultado é ótimo somente entre caminhos compostos pelas 18 arestas certificadas. Não demonstra minimalidade entre todas as palavras em geradores Nielsen de `Aut(F5)`.
 
-Execução: https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50070432614
+Execução corretiva: https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50071133384
 
 ## Auditoria corretiva do comparador da árvore
 
@@ -67,4 +67,18 @@ O script foi corrigido para:
 
 Assim, os números anteriormente registrados de **434** e **36 melhorias** referem-se à comparação com o passeio via raiz e ficam **substituídos** pelos resultados da execução corretiva. A primeira CI continua provando os caminhos mínimos no grafo ponderado, mas a estatística comparativa deve ser lida somente após a nova CI.
 
-Código corretivo: commit `b52edb6`; testes ajustados: `fb86d70`; workflow corretivo: `9bbe11f`. Execução corretiva: https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50070840961. O script principal terminou com sucesso; a etapa de testes pytest ainda estava em andamento na última consulta.
+Código corretivo do caminho simples: commits `b52edb6`, `5cfa5d0` e `b63d02c`. A execução intermediária `50070840961` detectou um erro de chave no teste; corrigido em `5cfa5d0`/`b63d02c`. A execução final `50071133384` passou integralmente: script principal e **2 testes**.
+
+
+### Resultado final após correção
+
+- CI `50071133384`: **success**.
+- Caminhos mínimos: 56/56.
+- Replays de ida e inversa: 112/112.
+- Custo mínimo total no grafo: 242 movimentos.
+- Custo total pelos caminhos simples da árvore geradora: 390 movimentos.
+- Pares ordenados com redução estrita: 30/56 (15 pares não ordenados).
+- Custo máximo de um transporte mínimo: 7 movimentos.
+- Testes: 2 aprovados em 26,90 s.
+
+Os valores 434 e 36 da comparação anterior foram substituídos: eram relativos ao passeio origem–raiz–destino, não ao caminho simples da árvore. A conclusão correta é que, no grafo ponderado de 18 arestas, os caminhos mínimos somam 242 movimentos, contra 390 nos caminhos simples da árvore; 15 dos 28 pares não ordenados apresentam redução estrita. Não se reivindica minimalidade global entre todas as sequências Nielsen de `Aut(F5)`.

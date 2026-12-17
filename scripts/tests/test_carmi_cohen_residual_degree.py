@@ -1,0 +1,27 @@
+import unittest
+
+from scripts.verify_carmi_cohen_residual_degree import residual_polynomial, summary
+
+
+class ResidualDegreeAuditTests(unittest.TestCase):
+    def test_reported_degrees_and_leading_coefficients(self):
+        for L, degree in ((1, 7), (3, 11), (5, 15), (23, 51)):
+            with self.subTest(L=L):
+                result = summary(L)
+                self.assertEqual(result["degree_p"], degree)
+                self.assertEqual(result["b_leading"], -1)
+
+    def test_general_degree_law_on_odd_samples(self):
+        for L in (1, 3, 5, 7, 9, 11, 23, 31):
+            with self.subTest(L=L):
+                self.assertEqual(summary(L)["degree_p"], 2 * L + 5)
+
+    def test_rejects_even_or_nonpositive_length(self):
+        for L in (-1, 0, 2, 4):
+            with self.subTest(L=L):
+                with self.assertRaises(ValueError):
+                    residual_polynomial(L)
+
+
+if __name__ == "__main__":
+    unittest.main()

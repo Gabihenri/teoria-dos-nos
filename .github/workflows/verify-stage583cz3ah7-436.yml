@@ -1,0 +1,31 @@
+name: Verify Stage 583-CZ.3-AH.7.436 Pair Incidence Support
+run-name: AH.7.436 incidence support of nonzero pairs
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/verify_stage583cz3ah7_425_single_edge_sensitivity.py"
+      - "scripts/verify_stage583cz3ah7_427_two_edge_sensitivity.py"
+      - "scripts/verify_stage583cz3ah7_428_pairwise_synergy.py"
+      - "scripts/verify_stage583cz3ah7_429_interaction_residuals.py"
+      - "scripts/verify_stage583cz3ah7_434_full_directional_census.py"
+      - "scripts/verify_stage583cz3ah7_435_nonzero_pair_decomposition.py"
+      - "scripts/verify_stage583cz3ah7_436_pair_incidence_support.py"
+      - "scripts/tests/test_stage583cz3ah7_436_pair_incidence_support.py"
+      - ".github/workflows/verify-stage583cz3ah7-436.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  pair-incidence-support:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Compute pair incidence support
+        run: python scripts/verify_stage583cz3ah7_436_pair_incidence_support.py
+      - name: Run incidence support tests
+        run: python -m unittest scripts/tests/test_stage583cz3ah7_436_pair_incidence_support.py -v

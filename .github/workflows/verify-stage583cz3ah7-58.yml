@@ -1,0 +1,30 @@
+name: Verify Stage 583-CZ.3-AH.7.58 Equality Case
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/analyze_stage583cz3ah7_58_equality_case.py"
+      - "scripts/tests/test_stage583cz3ah7_58_equality_case.py"
+      - ".github/workflows/verify-stage583cz3ah7-58.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit-ah7-58:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run unit tests
+        run: python -m unittest discover -s scripts/tests -p "test_stage583cz3ah7_58_equality_case.py" -v
+      - name: Exhaustive finite audit and constructions
+        run: python scripts/analyze_stage583cz3ah7_58_equality_case.py --output artifacts/ah758-equality-case.json --max-side 3
+      - name: Upload certificate
+        uses: actions/upload-artifact@v4
+        with:
+          name: ah758-equality-case
+          path: artifacts/ah758-equality-case.json
+          if-no-files-found: error

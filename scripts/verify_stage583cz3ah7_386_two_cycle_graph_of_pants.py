@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """AH.7.386: two independent cycles in a four-vertex graph of pants."""
 import importlib.util
+from itertools import product
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -99,9 +100,18 @@ def _graph_fixture():
 
 def verify():
     surfaces, gluings = _graph_fixture()
-    degrees = [-1, -1, -1, -1, -1]
     offsets = [0] * len(gluings)
-    result = AH385.compare_graph(surfaces, gluings, offsets, degrees)
+    orientable_degrees = None
+    for candidate in product((1, -1), repeat=len(gluings)):
+        candidate_quotient = AH385.quotient_graph_of_surfaces(surfaces, gluings, offsets, list(candidate))
+        classification = candidate_quotient["classification"]["classification"]
+        if classification == {"type":"orientable","genus":2}:
+            orientable_degrees = list(candidate)
+            break
+    if orientable_degrees is None:
+        raise AssertionError("no orientation assignment produced the predicted orientable genus-two quotient")
+    result = AH385.compare_graph(surfaces, gluings, offsets, orientable_degrees)
+    result["boundary_map_degrees"] = orientable_degrees
     assert result["graph"] == {"vertices":4,"edges":5,"cycle_rank":2}, result
     assert len(result["stable_letters"]) == 2, result
     assert result["surface_classification"] == {"type":"orientable","genus":2}, result

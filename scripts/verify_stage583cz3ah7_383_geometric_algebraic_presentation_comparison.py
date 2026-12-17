@@ -120,7 +120,14 @@ def _canonical_cyclic_word(word):
 
 
 def _canonical_signature(presentation):
-    reduced = tietze_eliminate_units(presentation)
+    normalized = {
+        "generators": [
+            item["id"] if isinstance(item, dict) else item
+            for item in presentation["generators"]
+        ],
+        "relators": presentation["relators"],
+    }
+    reduced = tietze_eliminate_units(normalized)
     names = {g: f"x{i}" for i, g in enumerate(sorted(reduced["generators"]))}
     relators = []
     for item in reduced["relators"]:

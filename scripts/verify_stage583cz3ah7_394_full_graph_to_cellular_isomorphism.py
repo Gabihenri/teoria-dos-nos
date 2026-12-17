@@ -154,17 +154,21 @@ def _graph_presentation_map(surfaces, gluings, offsets, degrees, quotient,
     routes = (parent, parent_edge)
     basepoint = min(surfaces[0]["vertices"], key=repr)
     presentation = AH385.graph_of_surfaces_presentation(
-        surfaces, gluings, degrees, tree_edges=graph_tree
+        surfaces, gluings, degrees, tree_edges=graph_tree, local_trees=local_trees
     )
     images = {}
 
     for vertex_index, surface in enumerate(surfaces):
-        local_presentation = AH381.cellular_fundamental_group(surface)
+        local_presentation = AH381.cellular_fundamental_group(
+            surface, None if local_trees is None else local_trees[vertex_index]
+        )
         local_root = local_presentation["basepoint"]
         connector = _path_to_surface_vertex(
             vertex_index, local_root, surfaces, gluings, offsets, degrees, routes, local_trees
         )
-        local_tree, _ = AH381._edge_word(surface, None)
+        local_tree = (None if local_trees is None else local_trees[vertex_index])
+        if local_tree is None:
+            local_tree, _ = AH381._edge_word(surface, None)
         for generator in local_presentation["generators"]:
             edge = generator["edge"]
             u, v = surface["edges"][edge]
@@ -188,10 +192,10 @@ def _graph_presentation_map(surfaces, gluings, offsets, degrees, quotient,
             gluing, left, surfaces, offsets[edge_index], degrees[edge_index]
         )
         p_left = _path_to_surface_vertex(
-            left, left_start, surfaces, gluings, offsets, degrees, routes
+            left, left_start, surfaces, gluings, offsets, degrees, routes, local_trees
         )
         p_right = _path_to_surface_vertex(
-            right, right_start, surfaces, gluings, offsets, degrees, routes
+            right, right_start, surfaces, gluings, offsets, degrees, routes, local_trees
         )
         # Convention in AH.385: t * left_boundary * t^-1 = right_boundary.
         stable_loop = p_right + _tagged_inverse(p_left)

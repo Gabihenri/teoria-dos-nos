@@ -126,6 +126,57 @@ def boundary_orientation_signature(tangle: OrientedTangle) -> tuple[tuple[str, s
     return tuple((port, by_port.get(port, "missing")) for port in tangle.boundary_order)
 
 
+def boundary_connectivity_signature(tangle: OrientedTangle) -> tuple[tuple[str, str], ...]:
+    """Trace oriented strands from outgoing boundary ports to incoming ports.
+
+    At each crossing, continuation follows the opposite halfedge on the same
+    strand. The result records the actual boundary pairing, not just endpoint
+    directions. This is still a combinatorial invariant of the supplied
+    transcription, not a proof of planar isotopy.
+    """
+    errors = validate_tangle(tangle)
+    if errors:
+        raise ValueError("invalid tangle: " + "; ".join(errors))
+
+    crossing_partner: dict[Endpoint, Endpoint] = {}
+    for crossing in tangle.crossings:
+        order = crossing.cyclic_order
+        for i, halfedge in enumerate(order):
+            opposite = order[(i + 2) % 4]
+            crossing_partner[(crossing.crossing_id, halfedge)] = (
+                crossing.crossing_id, opposite
+            )
+
+    outgoing: dict[Endpoint, OrientedArc] = {}
+    for arc in tangle.arcs:
+        outgoing[arc.source] = arc
+
+    signature: list[tuple[str, str]] = []
+    for start_port in tangle.boundary_order:
+        start = ("port", start_port)
+        if start not in outgoing:
+            continue  # incoming boundary port
+        current = outgoing[start]
+        visited: set[str] = set()
+        while True:
+            if current.arc_id in visited:
+                raise ValueError(
+                    f"oriented path from boundary port {start_port} enters a cycle"
+                )
+            visited.add(current.arc_id)
+            endpoint = current.target
+            if endpoint[0] == "port":
+                signature.append((start_port, endpoint[1]))
+                break
+            partner = crossing_partner[endpoint]
+            if partner not in outgoing:
+                raise ValueError(
+                    f"crossing continuation missing after {endpoint}"
+                )
+            current = outgoing[partner]
+    return tuple(signature)
+
+
 def relative_boundary_errors(
     initial: OrientedTangle, final: OrientedTangle
 ) -> list[str]:
@@ -147,6 +198,8 @@ def relative_boundary_errors(
         errors.append("cyclic boundary port order differs")
     if boundary_orientation_signature(initial) != boundary_orientation_signature(final):
         errors.append("oriented boundary endpoint signature differs")
+    if boundary_connectivity_signature(initial) != boundary_connectivity_signature(final):
+        errors.append("oriented boundary connectivity differs")
     return errors
 
 

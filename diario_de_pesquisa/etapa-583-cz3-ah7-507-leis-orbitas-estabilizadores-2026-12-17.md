@@ -11,7 +11,7 @@ Explicitar as leis dos tamanhos das órbitas usadas na AH.506, distinguindo os e
 Pelo teorema órbita-estabilizador, órbitas sob (S_3) têm tamanho 1, 3 ou 6, conforme a tripla tenha três, exatamente duas ou nenhuma igualdade entre coordenadas. Sob (C_2), as órbitas têm tamanho 1 ou 2, conforme as duas coordenadas trocadas coincidam ou não.
 
 ## Verificação
-O script testa as fórmulas em 256 pares (representante, tripla) de um domínio finito explícito. O estatuto final depende da execução da CI.
+A CI `50130366783` foi aprovada integralmente. Foram verificadas 256 triplas (64 por representante), cobrindo os quatro estabilizadores com ordens `[6,2,2,6]`. As leis previstas foram confirmadas em todos os casos. Artefato `17150932710`, SHA-256 `d293572dcc8f903edc5f44b18504a9154225b05602c67dbbf2aa6f09d7d154fe`.
 
 ## Escopo
 Identidade de ação de grupos finitos aplicada à codificação auxiliar do censo. Não é invariante topológico.

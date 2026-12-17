@@ -55,3 +55,12 @@ Obtido e consultado o PDF integral de Carmi–Cohen (62 páginas). A p. 45 impre
 Corrigida também a comparação de graus: o host para (B_{host}=3n+\ell-1) é o diagrama após suavizar o seed. A máquina tem \hat B = Bhost+11 e Lemma 5.8 inicializa residual apenas para (r>Bhost+13). Theorem 5.10 ainda exige vanishing do host até esse nível e (L>Bhost+13). Assim, 22 não é um teto universal; a comparação anterior com grau 51 não está estabelecida sem reconstruir o host e verificar as hipóteses. A objeção residual continua em aberto.
 
 Documento técnico: `fundamentals/leitura-direta-G2-e-limites-carmi-cohen-2026-12-17.md`.
+
+
+## Errata — Bhost conta o seed crossing (17/12/2026)
+
+Corrigida a interpretação registrada anteriormente. A seção 5.1.1 do PDF define (B_{host}) para o pre-planting host shadow **com o seed crossing ainda contado**. Portanto, para o trevo mínimo (n=3, ℓ=1), (B_{host}=9), (widehat B=20), e o Lema 5.8 implica vanishing residual para (r>22). A objeção externa de grau 51 em L=23 não pode ser descartada por reduzir n em um: isso foi erro nosso.
+
+A hipótese de vanishing do host no Theorem 5.10 é posterior e não é necessária para a objeção ao Lema 5.8. O que ainda exige confirmação independente é a identificação geométrica da recorrência residual com o vértice all-positive do cubo residual da máquina no host do trevo.
+
+A revisão externa também apresenta uma objeção específica a G2: a figura final aparentemente altera os quatro sinais de clasp e reverte a orientação do componente fechado. Nosso cálculo PD confirma apenas os polinômios dos códigos transcritos pela auditoria, não a transcrição em si. G2 segue sob conferência independente.

@@ -6,6 +6,9 @@ on:
     paths:
       - "scripts/verify_carmi_cohen_g2_bracket.py"
       - "scripts/tests/test_carmi_cohen_g2_bracket.py"
+      - "scripts/verify_carmi_cohen_g2_source_ports.py"
+      - "scripts/tests/test_carmi_cohen_g2_source_ports.py"
+      - "data/carmi_cohen_g2_external_port_transcription_L3.json"
       - ".github/workflows/verify-carmi-cohen-g2-bracket.yml"
   pull_request:
     paths:
@@ -25,4 +28,4 @@ jobs:
       - name: Enumerate all 128 smoothing states
         run: python scripts/verify_carmi_cohen_g2_bracket.py
       - name: Unit tests
-        run: python -m unittest scripts.tests.test_carmi_cohen_g2_bracket -v
+        run: python -m unittest scripts.tests.test_carmi_cohen_g2_bracket scripts.tests.test_carmi_cohen_g2_source_ports -v

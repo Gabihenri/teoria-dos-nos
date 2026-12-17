@@ -1,7 +1,7 @@
 # Etapa 583-CZ.3-AH.7.79 — obstrução no nível dos conjuntos de dezenove elementos
 
 **Data:** 17/12/2026  
-**Estado:** LIMITE ESTRUTURAL FORMULADO; TESTES IMPLEMENTADOS; AUDITORIA PARAMÉTRICA E CI PENDENTES.
+**Estado:** HOMOLOGADA — CI concluída com sucesso.
 
 ## 1. Configuração
 
@@ -88,7 +88,7 @@ O script enumera vetores inteiros não negativos (g2,...,g19) com soma ≤m e ve
 \]
 vetores.
 
-A auditoria finita não substitui o argumento estrutural geral; ela confere a implementação da contagem nos parâmetros examinados. Não há alegação de sharpness nem classificação de extremizadores.
+A auditoria finita não substitui o argumento estrutural geral; ela confere a implementação da contagem nos parâmetros examinados. Não há alegação de sharpness nem classificação de extremizadores.\n\n**Homologação CI:** workflow run `49946186093`, conclusão `success`; testes, auditoria e upload aprovados. Foram auditados 2.042.975 vetores (m=7: 480.700; m=8: 1.562.275). Artefato `17067348087`, SHA-256 `9d47ab72c3e771c2cd930d892fc716a4c4663616bb5cfe58ace5e61724dec9f0`.
 
 ## 7. Arquivos
 
@@ -97,4 +97,4 @@ A auditoria finita não substitui o argumento estrutural geral; ela confere a im
 - `.github/workflows/verify-stage583cz3ah7-79.yml`
 - certificado: `artifacts/ah779-nonodecuple-obstruction.json`
 
-**Conclusão provisória:** o caso excepcional de dezoito geradores é uma estrela de dezoito pares; a obstrução do nível 19 melhora AH.7.78 a partir de m=54. A homologação aguarda a CI.
+**Conclusão:** o caso excepcional de dezoito geradores é uma estrela de dezoito pares; a obstrução do nível 19 melhora AH.7.78 a partir de m=54. Etapa homologada.

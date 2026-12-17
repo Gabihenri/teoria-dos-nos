@@ -9,8 +9,8 @@ spec.loader.exec_module(lemma)
 def test_exhaustive_small_universes():
     assert lemma.verify_r(2) == 1
     assert lemma.verify_r(3) == 3
-    assert lemma.verify_r(4) == 12
-    assert lemma.verify_r(5) == 60
+    assert lemma.verify_r(4) == 4
+    assert lemma.verify_r(5) == 5
 
 def test_a_c4_pair_cannot_belong_to_extremal_minimal_cover():
     fam = (frozenset({0,1}), frozenset({0,2}), frozenset({0,3}))

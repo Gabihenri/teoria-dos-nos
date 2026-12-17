@@ -1,0 +1,26 @@
+name: Verify Stage 583-CZ.3-AH.7.346 External Type Compatibility
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/verify_stage583cz3ah7_346_external_type_compatibility.py"
+      - "scripts/tests/test_stage583cz3ah7_346_external_type_compatibility.py"
+      - ".github/workflows/verify-stage583cz3ah7-346.yml"
+      - "diario_de_pesquisa/etapa-583cz3ah7-346-external-type-compatibility-2026-12-17.md"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  external-type-compatibility:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify all twelve mutations
+        run: python scripts/verify_stage583cz3ah7_346_external_type_compatibility.py
+      - name: Run tests
+        run: |
+          python -m pip install pytest
+          pytest -q scripts/tests/test_stage583cz3ah7_346_external_type_compatibility.py

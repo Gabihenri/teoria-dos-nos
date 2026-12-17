@@ -1,3 +1,7 @@
+## Catálogo visual
+
+- [Catálogo visual](catalogo-visual/README.md) — inventário inicial, padrão de metadados, ferramentas e critérios de reprodução para diagramas de nós, tangles, grafos e figuras.
+
 - **Fixture legada do bigon planar corrigida:** ordem cíclica e rótulos dart→strand alinhados; caso de face não relacionada preservado. CI `50167953386`: 9 testes aprovados. Fixture sintética, não transcrição G2.
 - **Limite do verificador planar auxiliar:** sinais ±1 são declarados no certificado; o verificador não recebe orientação por dart e não recalcula sinais a partir do fluxo orientado. Não é ainda um certificado completo de RII orientado.
 - **CI canônica Nielsen AH.7.411/413/416:** run `50166597084` concluída com sucesso; três verificadores aprovados e 7 testes pytest aprovados. Não é certificação geométrica de G2.

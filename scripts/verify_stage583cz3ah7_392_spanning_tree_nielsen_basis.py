@@ -98,8 +98,9 @@ def _tree_cotree_basis(complex_data, primal_tree):
     for face_index, face in enumerate(faces):
         for edge, _sign in face:
             incidences[edge].append(face_index)
-    dual = {i: [] for i in range(len(faces))}
     outside = -1
+    dual = {i: [] for i in range(len(faces))}
+    dual[outside] = []
     for edge, incident_faces in incidences.items():
         if edge in primal_tree:
             continue

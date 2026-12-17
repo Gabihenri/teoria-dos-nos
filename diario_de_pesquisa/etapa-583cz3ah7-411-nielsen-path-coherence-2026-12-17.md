@@ -41,3 +41,9 @@ Somente esses mapas completos origem-canônica → alvo-canônico são então co
 A execução inicial `50067495885` falhou corretamente ao detectar incompatibilidade entre a tupla candidata intermediária e a base canônica da árvore seguinte. A implementação foi então corrigida para incluir, em cada aresta, o levantamento Nielsen da fatoração matricial AH.406 antes do certificado AH.410. Também foram normalizadas as chaves das árvores e incluída uma verificação explícita da orientação acíclica dos índices.
 
 A versão corrigida está no branch `main`, mas **ainda não há execução de CI confirmada para esse código corrigido**. Portanto, nenhuma conclusão de coerência de caminhos é homologada nesta etapa. A primeira falha permanece registrada como evidência de que a composição ingênua não era válida.
+
+## Auditoria adicional da implementação corrigida
+
+A execução consolidada posterior revelou um defeito de integração no verificador: a implementação consultava `candidate_words` dentro dos registros de transição da AH.404, mas esse campo pertence aos registros produzidos pela AH.406. A fonte foi corrigida para construir `candidate_by_pair` diretamente de `AH406.verify()["transitions"]`, e a comparação também exige que a tupla-alvo da AH.406 coincida com a base canônica da árvore-alvo. O resultado exporta agora os 18 mapas completos (`edge_maps`) para replay nos ciclos.
+
+A correção foi publicada no branch `main`. O teste adicional exige 18 mapas, cinco palavras por tupla e correspondência entre comprimento declarado e caminho. **A CI da versão corrigida ainda não foi confirmada**; não há homologação da AH.411.

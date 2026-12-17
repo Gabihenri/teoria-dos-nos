@@ -159,3 +159,12 @@ Formalizada a dependência de G7 no Lema 6.6: a identidade de smoothing-slide em
 Foi criado protocolo de transcrição portuária para G2/G4/G5–G7, com rótulos de portos, pareamento de arcos, setas, over/under, sinais, pares RII, strands de R3 e kinks R1. Bracket desigual em fechamento comum pode refutar isotopia relativa à fronteira; igualdade não a prova. Não reutilizar PD externo como se fosse reconstrução própria.
 
 Documento técnico: fundamentals/leitura-direta-G2-e-limites-carmi-cohen-2026-12-17.md, seção 10. Resultado: nenhuma falha algébrica nova identificada; pendência principal é a transcrição independente de G2/G4.
+
+
+## 17/12/2026 — Inspeção direta das figuras G2 e G4–G6; correção de B_host
+
+Inspecionadas visualmente as páginas impressas 45–47 do PDF original arXiv:2606.22410v1. G2 p.45 mostra R3 seguido de R1 em cada extremidade e posterior inserção de R2; p.46 ilustra o caso L=3. G4 p.47 mostra a suavização dos dois crossings não primados e a recuperação de um twist anti-paralelo ordinário. G5–G6 descrevem o pareamento RII fixo, com um crossing efetivo sobrevivente em cada estado Z+ e Z−. Os desenhos são compatíveis com a narrativa, mas ainda não foi produzida transcrição independente de portos, orientação e over/under; nenhum PD novo nem novo bracket foi calculado.
+
+**Correção contábil importante:** a definição da p.24 (Remark 5.7) usa a sombra host pré-plantio, com seed crossing contado: (B_{host}=3n+\ell-1). O seed é suavizado somente depois, para plantar a máquina, com (n_0=n-1), (\ell_0\leq\ell+1). Portanto, para o diagrama minimal do trevo (n=3, ℓ=1), (B_{host}=9) na definição. A frase anterior na seção 3 do documento técnico que atribuía (B_{host}) ao host já suavizado está retirada. A seção 11 do documento técnico contém a correção completa e a contabilidade do teto ambiental. Esta correção não decide sozinha a objeção externa de grau residual, que ainda requer identificação da mesma máquina e checagem das hipóteses do lema.
+
+Fontes primárias consultadas: PDF original, p.24 (definição do host cap), pp.45–47 (G2/G4–G6). Estado: evidência visual parcial confirmada; validação geométrica completa permanece aberta.

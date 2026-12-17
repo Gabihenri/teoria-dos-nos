@@ -20,3 +20,11 @@ Demonstração combinatória analítica registrada. CI e testes da implementaç�
 
 ## Limites
 A optimalidade vale somente para códigos binários injetivos de comprimento fixo para o domínio especificado. Não implica menor JSON/CSV, menor tamanho gzip, optimalidade de códigos variáveis, nem existência de redundância explorável entre coordenadas. Não se trata de invariante topológico.
+
+
+## Homologação computacional
+
+- Workflow: [50125565269](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50125565269) — concluído com sucesso.
+- Job `fixed-width-bound`: verificador, resumo, publicação do artefato e testes unitários concluídos com sucesso.
+- Artefato: `ah497-fixed-width-bound`, ID `17148582777`, SHA-256 `ec3bb83246648606ef94c512d7ed7c3e4b030d2f5fa5bfce4630f42be85d811b`.
+- Escopo da homologação: caixas finitas enumeradas e implementação do limite de largura fixa. A prova geral é o argumento de cardinalidade registrado acima.

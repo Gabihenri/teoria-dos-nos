@@ -41,3 +41,10 @@ V_1(t)=t^{-1}-t^{-2}+2t^{-3}-t^{-4}+t^{-5}-t^{-7}
 Span de (V_1): 11. Na convenção de link usada por Díaz–Manchón, (V=-(t^{-1/2}+t^{1/2})V_1), com span 12. Esta distinção de normalização resolve a aparente diferença entre os spans.
 
 **Estado:** cálculo exato do Jones completo concluído; verificação CI desta extensão em andamento.
+
+## Homologação da normalização
+
+- Workflow: `Verify normalized Jones polynomial P(-3,5,7)`
+- Run: `50133775284` — **success**.
+- Etapas de cálculo e testes unitários concluídas com sucesso.
+- A CI verifica o bracket, a divisão exata por (delta), o writhe (w=-9), o polinômio (V_1(t)) e seu span 11.

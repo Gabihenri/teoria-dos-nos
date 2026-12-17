@@ -36,7 +36,7 @@ Esta etapa não recalcula o resultado lexicográfico das perturbações nem subs
 
 ## Estado
 
-Implementação publicada. CI pendente. Nenhum resultado por classe será considerado homologado até o cálculo integral e os testes unitários passarem.
+Implementação e resultado científico homologados pelas execuções bem-sucedidas `50087993727`, `50088660958` e `50088668252`: cálculo integral e quatro testes unitários passaram. Uma otimização posterior de compartilhamento de dependências, commit `568a7fb5`, está sob validação separada na CI `50089372922`; essa validação adicional não invalida a homologação do cálculo anterior.
 
 ## Critério de conclusão
 
@@ -76,7 +76,7 @@ Esta alteração ainda precisa de validação integral pela CI. Não constitui, 
 
 ## Resultado integral da reclassificação — validação independente
 
-As execuções dos commits anteriores concluíram com sucesso o cálculo integral e os quatro testes unitários: CIs `50088668252` (commit `46aa731`) e `50088660958` (commit `7f875d47`). A execução original `50087993727` também concluiu com sucesso os mesmos passos. A CI da otimização de compartilhamento de dependências (`50089372922`, commit `568a7fb`) está em andamento neste registro.
+As execuções dos commits anteriores concluíram com sucesso o cálculo integral e os quatro testes unitários: CIs `50088668252` (commit `46aa731`) e `50088660958` (commit `7f875d47`). A execução original `50087993727` também concluiu com sucesso os mesmos passos. A CI da otimização de compartilhamento de dependências (`50089372922`, commit `568a7fb`) permanece em andamento; trata-se de validação operacional adicional, não de requisito para os resultados já homologados.
 
 A reclassificação produziu:
 
@@ -99,3 +99,8 @@ A reclassificação produziu:
 As contagens agregadas por classe são idênticas às obtidas sob AH.421: 21/77/55 pares, 72/286/220 cenários e a mesma partição dos canais (66/0/6/0; 277/1/6/2; 220/0/0/0). Portanto, **neste censo finito, as distribuições agregadas por classe persistem sob a árvore primária alternativa**.
 
 A conclusão é deliberadamente limitada: a igualdade das tabelas agregadas não prova que cada par individual conserve sua etiqueta geométrica, nem que essas frequências sejam invariantes para outras árvores, grafos ou sistemas. A etapa compara duas minimizadoras primárias específicas no mesmo grafo ponderado.
+
+
+## Homologação da AH.7.445
+
+**Homologada** quanto à reclassificação científica e aos testes: execução `50088668252` (commit `46aa731d1292285872bd2e94adb61ed1d8337b5c`), com cálculo integral aprovado e quatro testes aprovados. As execuções `50088660958` e `50087993727` também terminaram com sucesso. A otimização adicional de compartilhamento de módulos (`568a7fb5c899118d861958681eafd75f3b677de0`) segue em validação na execução `50089372922`; não se confunde com a homologação dos resultados da AH.7.445.

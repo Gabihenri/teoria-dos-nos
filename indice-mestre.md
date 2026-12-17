@@ -1,3 +1,4 @@
+- **Carmi–Cohen — critério de peelabilidade R1 após smoothing (17/12/2026):** provada a implicação entre certificado ordenado de monogons e equivalência do diagrama suavizado ao host; existência do certificado no bloco anti-paralelo permanece aberta. Ver seção 17 de `fundamentals/leitura-direta-G2-e-limites-carmi-cohen-2026-12-17.md`.
 
 - **Carmi–Cohen — lema condicional de comutação RII/smoothing (17/12/2026):** provado que remoções RII com suportes disjuntos do crossing residual comutam com o smoothing orientado, relativamente à fronteira. Aplicação a G7 é condicional a G5–G6 geométricos e ao transporte anti-paralelo do Lema 6.6. Ver seção 16 do documento técnico.
 

@@ -257,3 +257,10 @@ A cópia integral v1 do manuscrito de Carmi–Cohen foi reaberta em uma fonte p�
 **Conclusão limitada:** a sequência de tipos de movimento descrita em G2 está visualmente representada; portanto, não há base para alegar que esses movimentos estão ausentes ou que G2 foi refutado. Ainda não há transcrição combinatória completa da ordem cíclica dos semiarcos, dos quatro portos e dos segmentos orientados antes/depois. Assim, a equivalência de tangles relativa à fronteira e a manutenção exata dos clasp coordinates não estão homologadas. Nenhum PD foi inferido nesta etapa e nenhum código PD externo foi tratado como reconstrução própria.
 
 Documento técnico atualizado: fundamentals/leitura-direta-G2-e-limites-carmi-cohen-2026-12-17.md, seção 19. Commit: 94d1069c2b89159df44f4f6f36eeca091d8dcf0f. Sem novo workflow de CI: a alteração é registro documental, não alteração de código.
+
+
+## 17/12/2026 — Verificador de transcrição orientada
+
+Foi implementado um esquema explícito para transcrever tangles com quatro portos, cruzamentos, ordem cíclica, strand superior, sinal e arcos orientados. A primeira CI falhou no teste positivo por incompatibilidade entre a forma dos endpoints e a normalização interna. A causa foi identificada no log e corrigida em `c955ffe`. A execução posterior `50143254701`, job `154620954927`, passou com seis testes.
+
+A aprovação confirma apenas a consistência do esquema em dados sintéticos. Não há ainda transcrição independente das figuras originais; não se atribuem valores aos portos ou aos cruzamentos de G2/G4–G6 por inferência visual incompleta.

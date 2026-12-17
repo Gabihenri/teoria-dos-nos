@@ -1,0 +1,52 @@
+# Etapa 583-CZ.3-AH.7.280 — obstrução no nível dos conjuntos de 220 elementos
+
+**Data:** 17/12/2026  
+**Repositório:** `Gabihenri/teoria-dos-nos`  
+**Branch:** `main`
+
+## Objetivo
+Comparar os déficits consecutivos D220(m) e D219(m), determinar o primeiro limiar positivo e registrar auditoria por aritmética inteira exata.
+
+## Definições
+\[
+D_k(m)=\binom{m}{k}-\sum_{r=2}^{k-2}(k-1-r)\binom{m}{r}.
+\]
+\[
+\Delta_{220}(m)=D_{220}(m)-D_{219}(m)
+=\binom{m}{220}-\binom{m}{219}-\sum_{r=2}^{218}\binom{m}{r}.
+\]
+\[
+\frac{\Delta_{220}(m)}{\binom{m}{219}}
+=\frac{m-219}{220}-\sum_{r=2}^{218}\frac{\binom{m}{r}}{\binom{m}{219}}.
+\]
+
+## Resultado exato
+O primeiro limiar positivo é \(m=657\): a diferença é negativa para todo inteiro 220≤m≤656 e positiva em 657.
+
+\[
+\Delta_{220}(657)=115860462054719539448470562549045032530740329250311459811949757033860640929246417474295909737234539685929081579347111255257391612759774750961624182103391871119172548481380356560082
+\]
+\[
+D_{220}(657)=93050155756300302566580022835411382419184386914184191461122958370297776699900323928929450230134057122377919864246744535442129153377326600663020532484100890040456587671144616350517
+\]
+O limite condicional em 657 é
+\[
+\max\{2^{657}-D_{220}(657),3\cdot2^{655}\}
+=598008216632976371604685488946048281969825224066671864801691534791909603255252804033805227305090180182856754570296109032648670040993376873864843671121303457419544913473647757496805898455002233777355.
+\]
+
+A monotonicidade normalizada foi auditada por produtos cruzados inteiros em m=657,...,672.
+
+## Arquivos e testes
+- `scripts/analyze_stage583cz3ah7_280_220set_obstruction.py`
+- `scripts/tests/test_stage583cz3ah7_280_220set_obstruction.py`
+- `.github/workflows/verify-stage583cz3ah7-280.yml`
+- Certificado: `artifacts/ah7280-220set-obstruction.json`
+
+Cinco testes cobrem definição no bordo, identidade da diferença, limiar, produtos cruzados e domínio do limite condicional.
+
+## Escopo lógico
+**Algébrico:** identidade da diferença dos déficits.  
+**Computacionalmente verificável:** sinais inteiros até o limiar, valor no limiar, limite numérico e produtos cruzados finitos.  
+**Condicional:** μ(G)≤max{2^m−D220(m),3·2^(m−2)} depende dos lemas estruturais e de singleton herdados.  
+**Em aberto:** extensão desses lemas, atingibilidade, sharpness, optimalidade e novidade. CI não substitui demonstração matemática.

@@ -31,7 +31,7 @@ Assim, o bloqueio foi refinado:
 
 ## 4. Próxima ação legítima
 
-Prosseguir com uma reconstrução combinatória abstrata a partir da definição 5.4, da convenção de estados da seção 5.1.2 e da figura de plantio da página 23, mantendo os dados locais que não são determinados pelo texto como unknown. Separar claramente:
+Prosseguir com uma reconstrução combinatória a partir da definição 5.4, da convenção de estados da seção 5.1.2, do esquema de plantio da página 41 e dos três esquemas de redução da página 42, mantendo como unknown os dados locais não determinados pelas figuras. Separar claramente:
 1. o que decorre da definição formal;
 2. o que é legível na figura de plantio;
 3. o que seria uma hipótese adicional sobre o desenho local;

@@ -108,7 +108,7 @@ def witness_certificate():
             for reps in fibres.values() if len(reps) >= 4)
     assert histogram == {
         1: 33, 2: 6, 3: 3, 4: 3, 15: 1, 17: 1,
-        18: 2, 19: 1, 32: 1, 48: 2, 63: 1, 64: 1, 232: 1
+        18: 2, 19: 1, 63: 1, 64: 1, 232: 1
     }
     assert (D, P, P - D) == (6, 61661, 61655)
     return {

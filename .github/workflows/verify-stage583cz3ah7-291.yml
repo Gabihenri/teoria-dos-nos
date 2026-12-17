@@ -1,0 +1,54 @@
+name: Verify Stage 583-CZ.3-AH.7.291 Exact 6x6 Extremizer Census
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage583cz3ah7_291_exact_6x6_census.cpp"
+      - ".github/workflows/verify-stage583cz3ah7-291.yml"
+      - "diario_de_pesquisa/etapa-583cz3ah7-291-censo-exato-6x6-2026-12-17.md"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  census-ah7-291:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Compile exhaustive 6x6 census
+        run: g++ -O3 -std=c++20 -Wall -Wextra -pedantic scripts/borromean_stage583cz3ah7_291_exact_6x6_census.cpp -o /tmp/ah7291
+      - name: Enumerate all unordered 6x6 generator families
+        run: |
+          mkdir -p artifacts
+          /tmp/ah7291 | tee artifacts/ah7291-exact-6x6-census.json
+      - name: Validate exact certificate
+        run: |
+          python - <<'PY'
+          import json
+          p=json.load(open("artifacts/ah7291-exact-6x6-census.json"))
+          assert p["m"] == 6
+          assert p["candidate_multisets"] == 109453344
+          assert p["connected_multisets"] == 96221835
+          assert p["linear_connected_multisets"] == 430074
+          assert p["nonlinear_connected_multisets"] == 95791761
+          assert p["linear_connected_multisets"] + p["nonlinear_connected_multisets"] == p["connected_multisets"]
+          assert p["maximum_mu"] == 33
+          assert p["maximizing_multisets"] == 1398
+          assert p["maximizers_with_C4"] == 0
+          assert p["maximizer_isomorphism_classes"] == 19
+          assert sum(x["point_labelled_multisets"] for x in p["isomorphism_classes"]) == 1398
+          assert all(x["C4_count"] == 0 for x in p["isomorphism_classes"])
+          assert p["maximum_mu_among_C4_containing"] == 32
+          assert p["C4_containing_maximizing_multisets"] == 1251
+          assert p["cycle_C12_mu"] == 29
+          assert p["simple_extremal_witness_mu"] == 33
+          assert p["C4_containing_extremizer_example"]["mu"] == 32
+          assert p["C4_containing_extremizer_example"]["C4_count"] > 0
+          print({k:p[k] for k in ("candidate_multisets","connected_multisets","linear_connected_multisets","nonlinear_connected_multisets","maximum_mu","maximizing_multisets","maximizer_isomorphism_classes","maximum_mu_among_C4_containing","C4_containing_maximizing_multisets","cycle_C12_mu")})
+          PY
+      - name: Upload exact census
+        uses: actions/upload-artifact@v4
+        with:
+          name: ah7291-exact-6x6-census
+          path: artifacts/ah7291-exact-6x6-census.json
+          if-no-files-found: error

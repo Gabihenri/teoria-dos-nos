@@ -99,3 +99,35 @@ x^2(x-x^{-1})(-x-x^5)
 Isso recupera a recorrência usada nas seções anteriores.
 
 **Separação da evidência:** a manipulação skein e a identidade (x^2pH=C(x)) foram verificadas exatamente no código desta pesquisa. A identificação geométrica (V_-=V_{L-2}), isto é, que o diagrama após a troca do crossing realmente contém o par RII cancelável sem alterar o restante do tangle marcado, ainda depende da figura/descrição da família e precisa ser reconstruída independentemente. A auditoria externa recomenda que essa identificação seja explicitada em uma figura própria; substituir um crossing arbitrário do braid usual do trevo não basta.
+
+## 6. Família distinta: twists sobre o anchor unknot
+
+A auditoria externa também descreve uma segunda família, que não deve ser confundida com (K_L) das seções 1–3. Começa-se com o diagrama de trevo de três cruzamentos, troca-se o cruzamento de unknotting e obtém-se um diagrama do unknot. No cruzamento marcado, adicionam-se (m) twists completos positivos. O smoothing orientado fixo é (H=-x-x^5).
+
+Na convenção skein:
+[
+R_0=1,qquad R_{m+1}=x^4R_m+C(x),qquad C=x^2-x^4+x^6-x^8.
+]
+Resolvendo:
+[
+R_m=x^{4m}+Csum_{j=0}^{m-1}x^{4j}
+=1+Dsum_{j=0}^{m-1}x^{4j},
+]
+onde
+[
+D=x^4-1+C=x^2+x^6-x^8-1.
+]
+A fatoração
+[
+D=-(x^2-1)(x^6-1)
+]
+mostra também que (D
+e0).
+
+Para (mge1), o único monômio de maior expoente é (-x^{4m+4}), vindo de (D x^{4(m-1)}); os outros termos têm expoente no máximo (4m+2). Pela redução (x^N=A_N+xB_N), o termo (x^{4m+4}) produz coeficiente (x)-componente líder de grau (4m+3), com sinal −. Portanto:
+[
+oxed{deg_pR_m=4m+3,quad b_{4m+3}(R_m)=-1quad(mge1).}
+]
+A família tem grau não limitado apesar de (R_0=1), isto é, o anchor ser o unknot. Isso mostra que a condição de anchor Jones-trivial, isoladamente, não força o smoothing (H) a ser o smoothing do unlink nem produz um teto uniforme para essa família.
+
+**Separação geométrica:** a recorrência e a conclusão de grau são demonstradas algebricamente e testadas exatamente. A construção geométrica específica (cruzamento de unknotting, orientação anti-paralela e inserção de twists completos) ainda está apoiada na descrição/figura da auditoria externa; não a apresentamos como reconstrução visual independente concluída.

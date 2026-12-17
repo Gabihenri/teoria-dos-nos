@@ -76,7 +76,7 @@
 - [Etapa 583-CC — exportação esparsa do sistema acoplado de gauge](diario_de_pesquisa/etapa-583cc-exportacao-equacoes-esparsas-gauge-f5-2026-12-16.md) — homologada; CI 49709895701 aprovada; 1.629.156 linhas, 2.984.225 coeficientes não nulos; artefato auditado independentemente.
 
 
-- [Etapa 583-CA — auditoria de suficiência dos dados para propagação afim](diario_de_pesquisa/etapa-583ca-perfil-graduado-gauge-f5-2026-12-16.md) — confirmou os totais de 583-BZ, mas identificou ausência de linhas esparsas, RHS e mapa de colunas compartilhadas; não calcula posto nem consistência. CI pendente.
+- [Etapa 583-CA — auditoria de suficiência dos dados para propagação afim](diario_de_pesquisa/etapa-583ca-perfil-graduado-gauge-f5-2026-12-16.md) — confirmou os totais de 583-BZ, mas identificou ausência de linhas esparsas, RHS e mapa de colunas compartilhadas; não calcula posto nem consistência. CI `49950366892` aprovada; seis testes; 12.243.264 vetores auditados; artefato `17068393857`, digest SHA-256 ZIP `8f618b1fa7bb9c49b6fe460d792554353c35364bd0f7911f92b90aa47945c361`.
 
 - [Etapa 583-BZ — decomposição triangular por deslocamento do sistema global de gauge](diario_de_pesquisa/etapa-583bz-decomposicao-triangular-gauge-f5-2026-12-16.md) — 791.676 incógnitas; 1.629.156 equações; 711 incidências reais GN/NG; dependência estrita em grau menor; CI 49708397158 aprovada; artefato 16959155217.
 

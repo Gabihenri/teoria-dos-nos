@@ -468,3 +468,22 @@ Para cada estado e para cada crossing residual suavizado, a transcrição deve f
 6. identificação planar/orientada do diagrama final com o host suavizado, preservando os quatro portos.
 
 **Conclusão desta etapa:** a implicação “certificado de monogons R1 (Rightarrow) smoothing-slide” está demonstrada. A existência do certificado para o bloco anti-paralelo de Carmi–Cohen continua em aberto; não homologamos o Lema 6.6 nem a aplicação do Lema 6.7.
+
+
+## 18. Verificador de certificados de peelabilidade por Reidemeister I
+
+Foi implementado um verificador independente para a etapa R1 do smoothing-slide. O formato de entrada registra:
+- diagrama inicial e crossing suavizado;
+- lista ordenada dos crossings removidos;
+- para cada remoção, arco do monogon, número de interseções da fronteira do disco, crossings e arcos interiores;
+- declaração de movimento R1 local, invariância fora do disco e preservação da orientação;
+- diagrama final, diagrama-alvo (host suavizado), conjunto de crossings do alvo e assinatura orientada dos quatro portos.
+
+O verificador rejeita, entre outras inconsistências, discos cuja fronteira não tenha exatamente duas interseções com o diagrama, interiores contendo crossings/arcos adicionais, tentativa de remover o crossing já suavizado, remoção duplicada, conjunto final de crossings incorreto e ausência de identificação do diagrama final com o host.
+
+Arquivos:
+- `scripts/verify_r1_peelability_certificate.py`
+- `scripts/tests/test_r1_peelability_certificate.py`
+- `.github/workflows/verify-r1-peelability-certificate.yml`
+
+Foram preparados 11 testes: um caso positivo sintético e dez casos negativos (fronteira, interior, localidade, orientação, crossing suavizado, duplicação, conjunto final, identificação do alvo e portos). O verificador checa a consistência dos dados transcritos; não encontra monogons automaticamente, não reconstrói o embedding planar e não prova que a figura do artigo satisfaz as declarações de entrada. Portanto, a geometria do Lema 6.6 continua pendente.

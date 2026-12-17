@@ -13,6 +13,8 @@ on:
     paths:
       - "scripts/verify_g2_L3_transcription_readiness.py"
       - "scripts/test_g2_L3_transcription_readiness.py"
+      - "scripts/verify_g2_residual_word_collapse.py"
+      - "scripts/test_g2_residual_word_collapse.py"
       - "data/g2_L3_tangle_transcription.template.json"
       - ".github/workflows/test-g2-l3-readiness.yml"
 

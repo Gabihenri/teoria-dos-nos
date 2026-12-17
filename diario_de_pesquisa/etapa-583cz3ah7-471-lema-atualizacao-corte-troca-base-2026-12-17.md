@@ -29,3 +29,8 @@ A demonstração é geral sob as hipóteses declaradas. A verificação computac
 ## Homologação
 
 Pendente de cálculo integral e CI verde.
+
+
+## Homologação
+
+**Homologada** na execução `50110887140`, concluída com sucesso: auditoria dos dois eventos, publicação do artefato `ah471-cut-update-lemma` e testes unitários aprovados. A execução posterior `50113342378` está em andamento após otimização dos testes para reutilizar `result.json`; ela não invalida a aprovação já obtida.

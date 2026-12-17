@@ -1,0 +1,25 @@
+name: Recheck Stage 583-CZ.3-AH.7.316 Corrected Exact Certificate
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/verify_stage583cz3ah7_316_mixed_disconnected_graph.py"
+      - "scripts/tests/test_stage583cz3ah7_316_mixed_disconnected_graph.py"
+      - ".github/workflows/verify-stage583cz3ah7-316-corrected.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  exact-certificate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify corrected exact 10x10 certificate
+        run: python scripts/verify_stage583cz3ah7_316_mixed_disconnected_graph.py
+      - name: Unit tests
+        run: |
+          python -m pip install pytest
+          pytest -q scripts/tests/test_stage583cz3ah7_316_mixed_disconnected_graph.py

@@ -79,7 +79,7 @@ def _graph_tree_and_routes(vertex_count, gluings, tree_override=None):
                 queue.append(v)
     if len(parent) != vertex_count:
         raise ValueError("underlying graph must be connected")
-    if tree != allowed:
+    if tree_override is not None and tree != allowed:
         raise ValueError("graph tree override contains a cycle or is disconnected")
     return tree, parent, parent_edge
 

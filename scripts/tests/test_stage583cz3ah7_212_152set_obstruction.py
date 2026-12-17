@@ -4,8 +4,8 @@ SPEC=importlib.util.spec_from_file_location("ah7212",PATH)
 ah=importlib.util.module_from_spec(SPEC); SPEC.loader.exec_module(ah)
 class AH7212Tests(unittest.TestCase):
     def test_deficit_formula_boundaries(self):
-        self.assertEqual(ah.deficit(152,152),1-sum((151-r)*ah.C(152,r) for r in range(2,150)))
-        self.assertEqual(ah.deficit(152,151),-sum((151-r)*ah.C(151,r) for r in range(2,150)))
+        self.assertEqual(ah.deficit(152,152),1-sum((151-r)*ah.C(152,r) for r in range(2,151)))
+        self.assertEqual(ah.deficit(152,151),-sum((151-r)*ah.C(151,r) for r in range(2,151)))
     def test_delta_exact(self):
         expected=[
         -52927225849556359459257717587454414682897873138245113711573939939386441009057084721630348686646763261257505503768298672209,

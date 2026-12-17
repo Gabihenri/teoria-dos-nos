@@ -80,20 +80,28 @@ def validate_bigon(cert: BigonCertificate) -> list[str]:
     if len(rot)!=len(cert.rotation):
         errors.append("rotation system repeats a vertex")
     for c in (a,b):
+        if (not isinstance(c.cyclic_darts, tuple)
+                or len(c.cyclic_darts)!=4
+                or not all(isinstance(d, str) and d.strip() for d in c.cyclic_darts)):
+            errors.append(f"{c.vertex}: cyclic_darts must contain four non-empty string IDs")
+            continue
+        if (not isinstance(c.strand_by_dart, tuple)
+                or len(c.strand_by_dart)!=4
+                or not all(isinstance(s, str) and s.strip() for s in c.strand_by_dart)):
+            errors.append(f"{c.vertex}: strand_by_dart must contain four non-empty string labels")
+            continue
         if len(set(c.cyclic_darts))!=4 or set(c.cyclic_darts)!={
             d for d in darts if next((v for v,ds in rot.items() if d in ds),None)==c.vertex
         }:
             errors.append(f"{c.vertex}: rotation must list its four distinct incident darts")
-        if len(c.strand_by_dart)!=4:
-            errors.append(f"{c.vertex}: exactly four strand labels are required")
-        elif not (c.strand_by_dart[0]==c.strand_by_dart[2]
-                  and c.strand_by_dart[1]==c.strand_by_dart[3]
-                  and c.strand_by_dart[0]!=c.strand_by_dart[1]):
+        if not (c.strand_by_dart[0]==c.strand_by_dart[2]
+                and c.strand_by_dart[1]==c.strand_by_dart[3]
+                and c.strand_by_dart[0]!=c.strand_by_dart[1]):
             errors.append(f"{c.vertex}: opposite darts must define two distinct strands")
-        if c.over_strand not in c.strand_by_dart:
+        if not isinstance(c.over_strand, str) or c.over_strand not in c.strand_by_dart:
             errors.append(f"{c.vertex}: over-strand is not incident")
-        if c.sign not in (-1,1):
-            errors.append(f"{c.vertex}: crossing sign must be +1 or -1")
+        if type(c.sign) is not int or c.sign not in (-1,1):
+            errors.append(f"{c.vertex}: crossing sign must be integer +1 or -1")
     if errors: return errors
     # The two sides of the candidate bigon must be two distinct edges joining A to B.
     incident_a=[d for d in a.cyclic_darts if edge_map.get(d) in b.cyclic_darts]

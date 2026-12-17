@@ -1,3 +1,4 @@
+- [Etapa 583-CZ.3-AH.7.158 — obstrução no nível dos conjuntos de 98 elementos](etapa-583cz3ah7-158-obstrucao-noventa-e-oito-elementos-2026-12-17.md) — derivação estrutural e auditoria finita preparadas; CI pendente, sem alegação de atingibilidade ou optimalidade.
 - [Decisão do título oficial — Opção E](decisao-titulo-estudo-2026-12-16.md) — escolha de Leandro Sabino dos Santos em 16/12/2026; sem alegação de originalidade e sem renomear o repositório/chat.
 - [Propostas de nome para o estudo](propostas-de-nome-do-estudo-2026-12-16.md) — seis títulos candidatos, critérios, recomendação e limites terminológicos; decisão final registrada no documento acima.
 - [Marco de síntese — estado, literatura, conjecturas e fechamento](sintese-geral-estado-literatura-conjecturas-e-fechamento-2026-12-16.md) — resultados demonstrados, literatura KWZ/Lewark–Zibrowius, limites, conjecturas e critério de parada.

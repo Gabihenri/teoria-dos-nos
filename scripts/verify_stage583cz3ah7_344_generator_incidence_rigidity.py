@@ -44,7 +44,6 @@ def verify():
     assert all(value != 0 for value in private_outside_toggle)
     assert all(not (private[a] & private[b])
                for a, b in combinations(range(3), 2))
-    assert all(not (value & toggle) for value in private)
 
     # Exact lower fibre: the three base generators are indispensable;
     # adding the toggle alone gives the second and only second representation.

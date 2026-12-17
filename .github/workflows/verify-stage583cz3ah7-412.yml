@@ -1,0 +1,26 @@
+name: Verify Stage 583-CZ.3-AH.7.412 Exchange Graph Cycle Basis
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/verify_stage583cz3ah7_402_tree_exchange_graph.py"
+      - "scripts/verify_stage583cz3ah7_412_exchange_graph_cycle_basis.py"
+      - "scripts/tests/test_stage583cz3ah7_412_exchange_graph_cycle_basis.py"
+      - ".github/workflows/verify-stage583cz3ah7-412.yml"
+      - "diario_de_pesquisa/etapa-583cz3ah7-412-exchange-graph-cycle-basis-2026-12-17.md"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  exchange-graph-cycle-basis:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python scripts/verify_stage583cz3ah7_412_exchange_graph_cycle_basis.py
+      - run: |
+          python -m pip install pytest==9.2.0
+          pytest -q scripts/tests/test_stage583cz3ah7_412_exchange_graph_cycle_basis.py

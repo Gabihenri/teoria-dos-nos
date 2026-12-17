@@ -106,6 +106,16 @@ int main(){
         <<"  \"labelled_maximizers\": "<<maximizers<<",\n"
         <<"  \"cycle_C10_mu\": "<<cycle_mu()<<",\n"
         <<"  \"cycle_is_extremal\": "<<(cycle_mu()==(int)max_mu?"true":"false")<<",\n"
+        <<"  \"linear_families\": "<<linear_families<<",\n"
+        <<"  \"linear_maximizers\": "<<linear_mu_histogram[max_mu]<<",\n"
+        <<"  \"linear_mu_histogram\": {";
+    bool first_hist=true;
+    for(auto [v,count]:linear_mu_histogram){
+        if(!first_hist) cout<<",";
+        first_hist=false;
+        cout<<"\n    \""<<v<<"\": "<<count;
+    }
+    cout<<"\n  },\n"
         <<"  \"isomorphism_class_count\": "<<classes.size()<<",\n"
         <<"  \"isomorphism_classes\": [";
     bool first=true;
@@ -113,9 +123,15 @@ int main(){
         if(!first) cout<<",";
         first=false;
         Rows r=decode(code);
+        int edges=0, singletons=0;
+        for(int x:r){edges+=__builtin_popcount((unsigned)x);singletons+=(__builtin_popcount((unsigned)x)==1);}
         cout<<"\n    {\"canonical_generator_masks\":[";
         for(int i=0;i<M;i++){if(i)cout<<",";cout<<r[i];}
-        cout<<"],\"labelled_copies\":"<<count<<"}";
+        cout<<"],\"labelled_copies\":"<<count
+            <<",\"incidence_edges\":"<<edges
+            <<",\"singleton_generators\":"<<singletons
+            <<",\"cycle_rank\":"<<(edges-2*M+1)
+            <<",\"four_cycles\":"<<four_cycle_count(r)<<"}";
     }
     cout<<"\n  ]\n}\n";
 }

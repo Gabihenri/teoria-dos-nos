@@ -56,3 +56,14 @@ Próximo passo: estudar ciclos no grafo essencial. Ao percorrer um ciclo, as tra
 ## 6. Correção de orientação do certificado
 
 A primeira execução do workflow detectou uma inversão na orientação dos extremos no script de auditoria: o código havia chamado de rótulo maior aquele pertencente à cobertura que já continha o gerador alternado. A identidade algébrica implica o contrário. Corrigimos o verificador: o extremo cuja cobertura **não** contém (j) tem o rótulo maior; ao acrescentar (j), o resíduo diminui por (B_j). A falha foi do orientador do certificado, não do lema. A CI foi reacionada após a correção para validar essa alteração.
+
+## 7. Refinamento após auditoria
+
+A execução inicial `50033766760` falhou no verificador por duas condições excessivamente fortes, não por falha da identidade algébrica:
+
+1. A orientação dos extremos estava invertida; foi corrigida para que o vértice sem (j) carregue o rótulo maior.
+2. O verificador exigia inclusão estrita. Isso também era incorreto: duas coberturas adjacentes podem ter o mesmo rótulo quando (R(K)\cap B_j=\varnothing). Na testemunha AH.7.322, a aresta ((132,388)) é precisamente um caso de igualdade, com ambos os rótulos iguais a ({8\}).
+
+O verificador agora exige apenas (R(K')\subseteq R(K)) e confere a identidade exata (R(K)\setminus R(K')=R(K)\cap B_j), permitindo diferença vazia. O teste correspondente também foi ajustado para monotonicidade não estrita.
+
+**Situação da CI:** a execução inicial falhou; os commits corretivos foram registrados, mas não há execução CI associada aos commits corretivos retornada pela consulta ao GitHub. Portanto, a AH.7.325 ainda não está homologada pela CI. As sete identidades foram conferidas localmente com os dados exatos da testemunha; a homologação automatizada permanece pendente.

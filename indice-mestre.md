@@ -1,3 +1,4 @@
+- AH.7.491 — critério de não injetividade da projeção Laurent: fibra multivalorada permite perturbar o polinômio bivariado sem alterar `F(t,t⁻¹)`; testemunha na classe `(1,0,1,4)`, CI pendente.
 - AH.7.490 — **homologada** na CI `50122299693`: a projeção Laurent colapsa 348 pares de suporte em 120 diferenças; 88 fibras multivaloradas, máximo de cinco pares por fibra; artefato e três testes inspecionados.
 - AH.7.489 — **homologada** na CI `50121774573`: 828.696 trocas válidas, oito classes e 348 pares distintos no suporte bivariado; histogramas completos obedecem `F_reverso(z,w)=F_original(w,z)`.
 - AH.7.488 — **homologada** na CI `50121129013`: em 828.696 trocas válidas, preservação das três componentes e identidade estrutural `X_reverso=Y_original`, `Y_reverso=X_original`; transposição de momentos para todos os expoentes não negativos.

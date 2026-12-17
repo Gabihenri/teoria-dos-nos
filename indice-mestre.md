@@ -1,4 +1,4 @@
-- AH.7.482 — **homologada** na CI `50118073575`: oito classes de incidência; quatro auto-reversas e dois pares reversos; reciprocidade e recomposição global exatas.
+- AH.7.483 — decomposição exata dos momentos pares (ordens 2, 4, 6 e 8) pelas oito classes de incidência e auditoria das contribuições dos pares reversos; CI pendente.\n- AH.7.482 — **homologada** na CI `50118073575`: oito classes de incidência; quatro auto-reversas e dois pares reversos; reciprocidade e recomposição global exatas.
 - AH.7.481 — **homologada** na CI `50117556608`: função de Laurent recíproca `P(z)=P(z⁻¹)`, suporte [-8,8], `P(1)=828.696`; momentos pares até ordem 8 calculados exatamente.
 - AH.7.480 — **homologada** na CI `50116992230`: 828.696 trocas, 414.348 pares reversos, 8 classes; momentos ímpares de ordens 1, 3, 5 e 7 nulos globalmente e por classes reversas; histograma simétrico.
 - AH.7.471 — lema demonstrado para a atualização do corte fundamental sob troca de base; auditoria implementada nas duas transições secundárias, CI pendente.

@@ -32,6 +32,10 @@ A identidade exata AH.472 é reavaliada em cada testemunha, como controle indepe
 
 A estratificação é um censo finito de testemunhas combinatórias, não uma distribuição probabilística. As classes podem ter exposições distintas, e testemunhas diferentes podem compartilhar árvores, cortes ou arestas. Não inferir causalidade, universalidade ou propriedades topológicas de nós/enlaces.
 
-## Homologação
+## Resultados e homologação
 
-Pendente de cálculo, artefato, testes e CI verde.
+**Homologada** na CI `50111982957`: 8.712 árvores geradoras, 1.860.912 testemunhas e 4.896 triplas ordenadas distintas. As 18 arestas aparecem em cada papel (retida, retirada e inserida), e a identidade AH.472 foi revalidada em todas as testemunhas. Artefato `ah473-stratified-exchange-sensitivity` publicado; testes unitários aprovados.
+
+A estratificação por aresta produz quatro assinaturas agregadas distintas em cada papel. Como aresta retida, por exemplo, `(0,1),(0,2),(1,3),(2,3)` compartilham a assinatura: 104.700 testemunhas; 48.158 variações negativas, 11.882 nulas e 44.660 positivas. Essa coincidência de perfil não prova simetria do grafo nem constitui critério determinístico.
+
+As assinaturas agregadas diferem conforme o papel da aresta. Portanto, a identidade da aresta isolada não determina a variação individual; a análise por tripla ordenada é necessária.

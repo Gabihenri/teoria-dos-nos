@@ -64,3 +64,10 @@ Corrigida a interpretação registrada anteriormente. A seção 5.1.1 do PDF def
 A hipótese de vanishing do host no Theorem 5.10 é posterior e não é necessária para a objeção ao Lema 5.8. O que ainda exige confirmação independente é a identificação geométrica da recorrência residual com o vértice all-positive do cubo residual da máquina no host do trevo.
 
 A revisão externa também apresenta uma objeção específica a G2: a figura final aparentemente altera os quatro sinais de clasp e reverte a orientação do componente fechado. Nosso cálculo PD confirma apenas os polinômios dos códigos transcritos pela auditoria, não a transcrição em si. G2 segue sob conferência independente.
+
+
+## Evidência externa específica sobre G2 — discrepância entre texto e figura
+
+A auditoria externa de Barnett (31/10/2026) afirma que a figura L=3 termina com os quatro clasp crossings invertidos e a orientação do componente fechado revertida, contrariando a leitura de endpoint com clasps fixos no texto. Ela fornece PDs de três configurações e brackets com spans 20, 4 e 20; o último é (A^6) vezes o inicial. Nosso script reproduz as somas de estados para esses PDs, mas não repetimos independentemente a leitura dos portos nas figuras. Logo, a evidência é forte e específica, porém ainda depende da transcrição externa.
+
+Não validar G2 apenas com base na plausibilidade da sequência textual R3/R1/R2. A pergunta é se a figura representa o mesmo tangle orientado e os mesmos quatro sinais de clasp. A conclusão permanece condicional até reconstrução visual própria.

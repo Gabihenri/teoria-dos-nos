@@ -14,7 +14,7 @@ O PDF está disponível em:
 ## 2. Inspeção visual das páginas relevantes
 
 - **Página impressa 23 (página PDF 23, índice zero 22):** contém um esquema em três painéis da remoção do crossing-semente, da abertura do disco e da inserção do bloco de twist anti-paralelo. A figura esclarece a operação global de plantio.
-- **Páginas impressas 39–40 (páginas PDF 39–40, índices zero 38–39):** contêm a Proposition 5.12, incluindo G0–G8. A inspeção visual confirma que essas páginas são essencialmente textuais; não apresentam a sequência de diagramas locais de Reidemeister que permitiria transcrever crossing por crossing as reduções de G1.
+- **Páginas impressas 39–40:** contêm a formulação de G0–G8 e a descrição textual da Proposition 5.12. A ausência de figuras locais nessas páginas não deve ser generalizada para a continuação da prova.
 - **G1, página impressa 39:** lista as doze faces controladas em termos dos estados dos quatro crossings de clasp e afirma que, após os cancelamentos locais prescritos pela máquina, os diagramas têm grau JVP limitado por \(B_{\rm host}+11\). A página não desenha as reduções individuais.
 - **G4, página impressa 39:** identifica a face residual por double smoothing e afirma que ela é um twist anti-paralelo ordinário. A afirmação é textual; a página não fornece um filme de isotopia relativo à fronteira.
 
@@ -24,9 +24,10 @@ A imagem de plantio da página 23 não deve ser confundida com uma prova visual 
 
 Assim, o bloqueio foi refinado:
 
-- **Disponível:** PDF primário completo; esquema global de plantio; lista formal dos doze estados G1; formulação textual de G4.
-- **Não disponível na fonte consultada:** diagramas locais completos ou sequências ilustradas de Reidemeister para certificar as reduções G1, nem um filme geométrico explícito para G4.
-- **Não inferir:** um PD completo ou uma rotação planar apenas a partir da lista de sinais.
+- **Disponível:** PDF primário completo; esquema global de plantio; lista formal dos doze estados G1; três esquemas gráficos dos resultados de redução nas páginas 41–42; formulação textual de G4.
+- **Ainda não transcrito:** crossing IDs para L=3, quatro semiarcos e rotações cíclicas, convenções completas de over/under/sinais, diagramas intermediários após cada RII e sequência individual de R1 para cada atribuição de sinais em Z.
+- **Não disponível na fonte consultada:** um filme explícito de isotopia para G4.
+- **Não inferir:** um PD completo ou uma rotação planar apenas a partir dos esquemas reduzidos e da lista de sinais.
 
 ## 4. Próxima ação legítima
 
@@ -36,4 +37,4 @@ Prosseguir com uma reconstrução combinatória abstrata a partir da definição
 3. o que seria uma hipótese adicional sobre o desenho local;
 4. o que só pode ser certificado após obter ou construir uma isotopia explícita.
 
-A auditoria atual **não valida nem refuta** G1/G4; demonstra apenas que o PDF acessível não fornece, nessas páginas, a transcrição gráfica necessária para um certificado visual independente.
+A auditoria atual **não valida nem refuta** G1/G4. Ela confirma que a fonte contém diagramas esquemáticos dos três padrões G1, suficientes para orientar uma reconstrução, mas ainda não suficientes para um certificado combinatório completo sem transcrição independente dos detalhes locais.

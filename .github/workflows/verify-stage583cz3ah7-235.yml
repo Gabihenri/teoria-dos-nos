@@ -29,3 +29,5 @@ jobs:
           name: ah7235-175set-obstruction
           path: artifacts/ah7235-175set-obstruction.json
           if-no-files-found: error
+
+# Re-run trigger after correcting the independently checked bound constant.

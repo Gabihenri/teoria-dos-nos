@@ -1,0 +1,27 @@
+name: Verify Stage 583-CZ.3-AH.7.332 Symbolic Incidence Cases
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/verify_stage583cz3ah7_332_symbolic_case_proof.py"
+      - "scripts/tests/test_stage583cz3ah7_332_symbolic_case_proof.py"
+      - "scripts/verify_stage583cz3ah7_331_incidence_classification.py"
+      - ".github/workflows/verify-stage583cz3ah7-332.yml"
+      - "diario_de_pesquisa/etapa-583cz3ah7-332-symbolic-incidence-proof-2026-12-17.md"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  symbolic-incidence-proof:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify six symbolic cases
+        run: python scripts/verify_stage583cz3ah7_332_symbolic_case_proof.py
+      - name: Run tests
+        run: |
+          python -m pip install pytest
+          pytest -q scripts/tests/test_stage583cz3ah7_332_symbolic_case_proof.py

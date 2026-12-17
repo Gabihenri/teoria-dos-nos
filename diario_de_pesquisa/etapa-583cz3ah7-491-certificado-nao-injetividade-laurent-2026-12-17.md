@@ -31,3 +31,8 @@ Pendente de CI, artefato e testes unitários.
 ## Escopo
 
 Não injetividade da projeção em polinômios de coeficientes inteiros não negativos, certificada por dados de trocas de árvores geradoras do grafo auxiliar. Não é invariante topológico nem distribuição probabilística.
+
+
+## Homologação
+
+**Homologada** na CI \`50122885177\`: [execução](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50122885177). Verificador, resumo, artefato e três testes unitários concluíram com sucesso. O artefato \`ah491-laurent-noninjectivity-certificate\` foi baixado. A testemunha da classe \`(1,0,1,4)\), com os pares \`(2,2)\) e \`(3,3)\`, certifica a perturbação não trivial \(F'=F-z^2w^2+z^3w^3\), que mantém coeficientes não negativos e a mesma projeção Laurent. O censo confirma 88 fibras multivaloradas e máximo de cinco pares por fibra.

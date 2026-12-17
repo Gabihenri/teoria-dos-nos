@@ -85,3 +85,8 @@ A auditoria exaustiva testa a desigualdade agregada nos parâmetros finitos exam
 - Certificado: `artifacts/ah7100-40set-obstruction.json`
 
 **Conclusão provisória:** a exceção de 39 geradores é uma estrela de 39 pares; o déficit melhora AH.7.99 pela primeira vez em m=117. Homologação depende do resultado da CI.
+
+
+## 7. Histórico de validação
+
+A primeira execução da CI (`49961555544`) falhou em um teste de regressão por dois valores esperados digitados incorretamente na lista de limites universais; os outros cinco testes passaram. Os valores foram recalculados diretamente pela fórmula binomial exata, corrigidos no teste e na tabela deste diário. A segunda execução (`49962026254`) passou os seis testes e permanece em execução na auditoria exaustiva dos 61.669.740 vetores. A etapa não deve ser marcada como homologada até a conclusão bem-sucedida dessa auditoria e o upload do certificado.

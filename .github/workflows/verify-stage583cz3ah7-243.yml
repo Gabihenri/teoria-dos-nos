@@ -1,0 +1,31 @@
+name: Verify Stage 583-CZ.3-AH.7.243 183-Set Obstruction
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/analyze_stage583cz3ah7_243_183set_obstruction.py"
+      - "scripts/tests/test_stage583cz3ah7_243_183set_obstruction.py"
+      - ".github/workflows/verify-stage583cz3ah7-243.yml"
+      - "diario_de_pesquisa/etapa-583cz3ah7-243-obstrucao-cento-e-oitenta-e-tres-elementos-2026-12-17.md"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit-ah7-243:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run exact arithmetic tests
+        run: python -m unittest discover -s scripts/tests -p "test_stage583cz3ah7_243_183set_obstruction.py" -v
+      - name: Generate exact certificate
+        run: python scripts/analyze_stage583cz3ah7_243_183set_obstruction.py --output artifacts/ah7243-183set-obstruction.json
+      - name: Upload certificate
+        uses: actions/upload-artifact@v4
+        with:
+          name: ah7243-183set-obstruction
+          path: artifacts/ah7243-183set-obstruction.json
+          if-no-files-found: error

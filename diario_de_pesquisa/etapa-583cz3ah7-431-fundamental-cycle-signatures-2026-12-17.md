@@ -42,7 +42,7 @@ Resultado sobre os 578 cenários válidos e os 8 pares distintos com resíduos n
 - 3 pares contêm duas arestas da árvore-base e, por definição desta comparação, não possuem ciclo de corda associado;
 - não há pares de duas cordas entre os oito casos.
 
-Distribuição da sobreposição: tamanho 1 em 5 pares; tamanho 0 em 3 pares. Os pares mistos concentram 8 cenários com resíduo não nulo; os pares de duas arestas da árvore concentram 6? A contagem por pares no output é 2+2+1+2+2+2+1 = 12 para os mistos? A tabela por linha deve ser consultada; o total global homologado é 15 cenários. Não inferir taxa a partir da contagem por pares sem considerar deltas.
+Distribuição da sobreposição: tamanho 1 em 5 pares; tamanho 0 em 3 pares. A distribuição por cenário permanece registrada no verificador; esta etapa não usa a contagem de pares como substituta da contagem de cenários.
 
 **Conclusão limitada:** nos cinco pares mistos observados, a aresta da árvore perturbada está no caminho único que fecha o ciclo fundamental da corda. Isso é uma propriedade combinatória relativa à árvore AH.421, não um invariante topológico do nó/enlace, nem evidência causal ou teorema geral.
 

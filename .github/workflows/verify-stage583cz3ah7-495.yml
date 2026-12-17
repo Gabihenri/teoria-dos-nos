@@ -1,0 +1,50 @@
+name: Verify Stage 583-CZ.3-AH.7.495 Radix Domain
+run-name: AH.7.495 radix injectivity domain audit
+on:
+  push:
+    branches: [main]
+    paths:
+      - "fundamentals/protocol-radix-injectivity-domain.md"
+      - "scripts/verify_stage583cz3ah7_495_radix_domain.py"
+      - "scripts/tests/test_stage583cz3ah7_495_radix_domain.py"
+      - "scripts/verify_stage583cz3ah7_492_lossless_radix_encoding.py"
+      - ".github/workflows/verify-stage583cz3ah7-495.yml"
+  workflow_dispatch:
+concurrency:
+  group: ah495-radix-domain
+  cancel-in-progress: true
+permissions:
+  contents: read
+jobs:
+  radix-domain:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify radix domain and observed census
+        run: python scripts/verify_stage583cz3ah7_495_radix_domain.py > result.json
+      - name: Publish result summary
+        run: |
+          python - <<'PY'
+          import json, os
+          d=json.load(open("result.json",encoding="utf-8"))
+          lines=["## AH.7.495 — radix injectivity domain",
+                 f"- Observed bounds: x <= {d['observed_max_x']}, y <= {d['observed_max_y']}",
+                 f"- Base: {d['base']}",
+                 f"- Observed domain pairs: {d['observed_domain_pair_count']}",
+                 f"- Injective on observed rectangle: {d['observed_domain_injective']}",
+                 f"- Boundary collision without restriction: {d['boundary_collision_without_x_lt_base']}",
+                 f"- Scope: {d['scope']}"]
+          with open(os.environ["GITHUB_STEP_SUMMARY"],"a",encoding="utf-8") as f:
+              f.write("\n".join(lines)+"\n")
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ah495-radix-domain
+          path: result.json
+          if-no-files-found: error
+      - name: Run AH.495 unit tests
+        run: python scripts/tests/test_stage583cz3ah7_495_radix_domain.py -v

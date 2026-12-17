@@ -84,7 +84,7 @@ def capacitated_fibre_matching(fibres):
         "matched": True,
         "double_unions": doubles,
         "capacities": capacities,
-        "assignment": dict(sorted(assignment.items())),
+        "assignment": {union: sorted(values) for union, values in sorted(assignment.items())},
         "unmatched_union": None,
     }
 

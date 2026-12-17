@@ -72,3 +72,30 @@ A implementação AH.445 agora compartilha explicitamente as instâncias AH.420/
 Commit: `568a7fb5c899118d861958681eafd75f3b677de0`.
 
 Esta alteração ainda precisa de validação integral pela CI. Não constitui, por si só, evidência de aceleração suficiente nem homologação dos resultados AH.445.
+
+
+## Resultado integral da reclassificação — validação independente
+
+As execuções dos commits anteriores concluíram com sucesso o cálculo integral e os quatro testes unitários: CIs `50088668252` (commit `46aa731`) e `50088660958` (commit `7f875d47`). A execução original `50087993727` também concluiu com sucesso os mesmos passos. A CI da otimização de compartilhamento de dependências (`50089372922`, commit `568a7fb`) está em andamento neste registro.
+
+A reclassificação produziu:
+
+- Árvore selecionada AH.421: `(0,2), (1,3), (2,3), (2,4), (2,7), (4,5), (6,7)`.
+- Árvore primária alternativa: `(0,1), (0,2), (1,3), (2,4), (2,7), (4,5), (6,7)`.
+- Diferença simétrica: `{(0,1), (2,3)}`.
+- 612 cenários candidatos, 34 excluídos por positividade, 578 válidos; 153 pares distintos e 15 cenários residuais não nulos.
+
+### Tabulação pela árvore alternativa
+
+| Classe | Pares | Cenários | Nenhum | Só primário | Só secundário | Ambos | União residual | Pares afetados |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| Árvore–árvore | 21 | 72 | 66 | 0 | 6 | 0 | 6 | 3 |
+| Corda–árvore | 77 | 286 | 277 | 1 | 6 | 2 | 9 | 5 |
+| Corda–corda | 55 | 220 | 220 | 0 | 0 | 0 | 0 | 0 |
+| **Total** | **153** | **578** | **563** | **1** | **12** | **2** | **15** | **8** |
+
+### Comparação agregada com AH.440/AH.443
+
+As contagens agregadas por classe são idênticas às obtidas sob AH.421: 21/77/55 pares, 72/286/220 cenários e a mesma partição dos canais (66/0/6/0; 277/1/6/2; 220/0/0/0). Portanto, **neste censo finito, as distribuições agregadas por classe persistem sob a árvore primária alternativa**.
+
+A conclusão é deliberadamente limitada: a igualdade das tabelas agregadas não prova que cada par individual conserve sua etiqueta geométrica, nem que essas frequências sejam invariantes para outras árvores, grafos ou sistemas. A etapa compara duas minimizadoras primárias específicas no mesmo grafo ponderado.

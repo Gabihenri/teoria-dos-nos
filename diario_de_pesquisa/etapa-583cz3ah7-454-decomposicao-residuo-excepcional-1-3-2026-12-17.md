@@ -35,3 +35,8 @@ A decomposição é uma identidade aritmética exata dos termos registrados para
 ## Estado
 
 Implementação, testes e workflow publicados. A CI integral está em andamento; nenhum resultado da decomposição bruta é considerado homologado até o cálculo e todos os testes terminarem com sucesso.
+
+
+## Ajuste de desempenho durante a validação
+
+A auditoria do fluxo identificou que a primeira implementação chamava `AH428.verify()` e, em seguida, `AH429.verify()`; este último recalcula AH.428 internamente. Para evitar a duplicação integral do cálculo, a versão seguinte reutiliza uma única saída de AH.428 e aplica a função aritmética comum `AH429.interaction_residual` aos mesmos termos brutos. A igualdade reconstruída continua sendo conferida cenário a cenário. A workflow recebeu grupo de concorrência para cancelar execuções superadas em atualizações futuras. Execuções anteriores já iniciadas podem terminar independentemente; a homologação será atribuída somente à CI da versão final otimizada.

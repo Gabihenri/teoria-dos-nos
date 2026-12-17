@@ -21,7 +21,7 @@ def generated_92sets_upper_bound(*counts: int) -> int:
         raise ValueError("require ninety-one nonnegative counts for sizes 2..92")
     q = counts[0]
     a = sum(counts[:-1])
-    return counts[-1] + prefix(a, 90) + C(q, 90)
+    return counts[-1] + prefix(a, 90) + C(q, 91)
 
 def missing_levels_lower_bound(m: int, *counts: int) -> int:
     if len(counts) != SLOTS or m < 1 or min(counts) < 0 or sum(counts) > m:

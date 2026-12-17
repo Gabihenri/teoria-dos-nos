@@ -73,7 +73,7 @@ def _pair_of_pants(prefix):
         faces.append([directed_edge(triangle[k], triangle[(k+1)%3])
                       for k in range(3)])
 
-    complex_data = {"vertices": sorted(vertices, key=repr), "edges": edges, "faces": faces}
+    used_vertices = {vertex for endpoints in edges.values() for vertex in endpoints}\n    complex_data = {"vertices": sorted(used_vertices, key=repr), "edges": edges, "faces": faces}
     complex_data["boundary_components"] = AH379.derive_boundary_components(complex_data)
     if len(complex_data["boundary_components"]) != 3:
         raise AssertionError(f"pair-of-pants fixture has {len(complex_data['boundary_components'])} boundary components")

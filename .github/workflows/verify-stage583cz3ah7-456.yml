@@ -1,0 +1,29 @@
+name: Verify Stage 583-CZ.3-AH.7.456 All-Edge Response Classes
+run-name: AH.7.456 exhaustive all-edge response census
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/verify_stage583cz3ah7_456_all_edge_response_classes.py"
+      - "scripts/tests/test_stage583cz3ah7_456_all_edge_response_classes.py"
+      - "scripts/verify_stage583cz3ah7_425_single_edge_sensitivity.py"
+      - ".github/workflows/verify-stage583cz3ah7-456.yml"
+  workflow_dispatch:
+concurrency:
+  group: ah456-all-edge-response-classes
+  cancel-in-progress: true
+permissions:
+  contents: read
+jobs:
+  all-edge-response-classes:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Compute exact all-edge response classes
+        run: python scripts/verify_stage583cz3ah7_456_all_edge_response_classes.py
+      - name: Run AH.456 unit tests
+        run: python -m unittest scripts/tests/test_stage583cz3ah7_456_all_edge_response_classes.py -v

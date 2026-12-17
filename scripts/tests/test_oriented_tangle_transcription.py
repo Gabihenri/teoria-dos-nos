@@ -51,6 +51,13 @@ class TestOrientedTangleTranscription(unittest.TestCase):
         )
         bad = OrientedTangle(t.tangle_id, t.boundary_order, t.crossings, arcs)
         self.assertTrue(any("incoming and one outgoing" in e for e in validate_tangle(bad)))
+    def test_rejects_halfedge_labels_reused_between_crossings(self):
+        t = valid()
+        crossings = t.crossings + (Crossing("c2", ("a", "b", "c", "d"), ("a", "c"), -1),)
+        bad = OrientedTangle(t.tangle_id, t.boundary_order, crossings, t.arcs)
+        errors = validate_tangle(bad)
+        self.assertTrue(any("globally unique" in e for e in errors))
+
     def test_rejects_invalid_sign(self):
         t = valid()
         c = Crossing("c1", ("a", "b", "c", "d"), ("a", "c"), 0)

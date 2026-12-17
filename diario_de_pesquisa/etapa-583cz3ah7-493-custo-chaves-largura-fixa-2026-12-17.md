@@ -26,3 +26,8 @@ A conta não prediz o tamanho de arquivos JSON/CSV, registros de banco ou arquiv
 ## Estado
 
 Pendente de CI, inspeção do artefato e testes.
+
+
+## Homologação
+
+**Homologada** na CI \`50123820044\`: [execução](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50123820044). Todos os steps, incluindo os testes unitários, concluíram com sucesso. O artefato \`ah493-fixed-width-key-cost\` foi baixado e inspecionado. Confirma 8 bits por chave bivariada, 7 bits por chave radix e economia ideal total de 348 bits (43,5 bytes equivalentes), sem incluir multiplicidades ou metadados.

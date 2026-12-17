@@ -32,7 +32,7 @@ O resultado deve recuperar 578 cenários válidos, 15 cenários na união, 3 cen
 
 ## Estado
 
-Implementação publicada; aguardando CI. A interseção e os perfis detalhados serão registrados após a execução integral.
+CI `50086247442` aprovada: verificador integral e teste unitário concluídos com sucesso. Partição observada: 563 cenários sem resíduo, 1 somente primário, 12 somente secundário e 2 com ambos. Assim, |P|=3, |S|=14, |P∩S|=2 e |P∪S|=15. Taxas no censo: primário 3/578 (0,519%), secundário 14/578 (2,422%) e união 15/578 (2,595%). A interseção aparece em dois cenários do par de arestas (0,1)–(2,3). Etapa homologada quanto à execução e às invariantes verificadas.
 
 ## Escopo
 

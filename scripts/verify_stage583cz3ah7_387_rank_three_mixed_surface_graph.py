@@ -55,6 +55,28 @@ def _graph_fixture():
     return surfaces, gluings
 
 
+def _cyclic_relator_key(relator):
+    word = tuple(relator)
+    if not word:
+        return ()
+    inverse = tuple((name, -exponent) for name, exponent in reversed(word))
+    variants = []
+    for candidate in (word, inverse):
+        variants.extend(candidate[i:] + candidate[:i] for i in range(len(candidate)))
+    return min(variants)
+
+
+def _compare_relators_up_to_conjugacy(geometric, algebraic):
+    if geometric["generator_count"] != algebraic["generator_count"]:
+        return False
+    if geometric["relator_count"] != algebraic["relator_count"]:
+        return False
+    if geometric["abelianized_rank"] != algebraic["abelianized_rank"]:
+        return False
+    if geometric["relator_count"] != 1:
+        return geometric["relators"] == algebraic["relators"]
+    return _cyclic_relator_key(geometric["relators"][0]) == _cyclic_relator_key(algebraic["relators"][0])
+
 def verify():
     surfaces, gluings = _graph_fixture()
     offsets = [0] * len(gluings)
@@ -67,13 +89,14 @@ def verify():
     if orientation is None:
         raise AssertionError("no orientation assignment yields the predicted closed orientable genus-three surface")
     result = AH385.compare_graph(surfaces, gluings, offsets, orientation)
+    result["same_relator_up_to_conjugacy_and_inversion"] = _compare_relators_up_to_conjugacy(result["geometric"], result["graph_of_spaces"])
     result["boundary_map_degrees"] = orientation
     assert result["graph"] == {"vertices":5,"edges":7,"cycle_rank":3}, result
     assert len(result["stable_letters"]) == 3, result
     assert result["surface_classification"] == {"type":"orientable","genus":3}, result
     assert result["euler_characteristic"] == -4, result
     assert result["abelianized_rank"] == 6, result
-    assert result["same_reduced_signature"], result
+    assert result["same_relator_up_to_conjugacy_and_inversion"], result
     return {"mixed_five_vertex_graph":result,
             "status":"three stable letters and closed genus-three quotient verified",
             "scope":"four cubical pairs of pants and one triangular annulus, joined along seven boundary circles"}

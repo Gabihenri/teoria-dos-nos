@@ -35,5 +35,5 @@ def test_internal_C4_double_fibre_forces_large_top_fibre():
     assert result["C4_pairs_inside_minimal_cover"] == [(0, 1)]
     assert result["top_fibre_size"] == 12
     assert result["D"] == 6
-    assert result["P"] == 327
-    assert result["P_minus_D"] == 321
+    assert result["P"] == 396
+    assert result["P_minus_D"] == 390

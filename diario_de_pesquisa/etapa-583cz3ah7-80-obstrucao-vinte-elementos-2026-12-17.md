@@ -1,7 +1,7 @@
 # Etapa 583-CZ.3-AH.7.80 — obstrução no nível dos conjuntos de vinte elementos
 
 **Data:** 17/12/2026  
-**Estado:** LIMITE ESTRUTURAL FORMULADO; TESTES IMPLEMENTADOS; AUDITORIA PARAMÉTRICA E CI PENDENTES.
+**Estado:** HOMOLOGADA — CI concluída com sucesso.
 
 ## 1. Configuração
 
@@ -89,7 +89,7 @@ O script enumera vetores inteiros não negativos (g2,...,g20) com soma ≤m e ve
 \]
 vetores.
 
-A auditoria finita não substitui o argumento estrutural geral; ela confere a implementação da contagem nos parâmetros examinados. Não há alegação de sharpness nem classificação de extremizadores.
+A auditoria finita não substitui o argumento estrutural geral; ela confere a implementação da contagem nos parâmetros examinados. Não há alegação de sharpness nem classificação de extremizadores.\n\n**Homologação CI:** workflow run `49946509279`, conclusão `success`; seis testes, auditoria e upload aprovados. Foram auditados 834.900 vetores (m=6: 177.100; m=7: 657.800). Artefato `17066258834`, SHA-256 `475bcce89380fd6e67293213804ad18124b4a723db0b5daaca1bd955bf15cb3a`.
 
 ## 7. Arquivos
 
@@ -98,4 +98,4 @@ A auditoria finita não substitui o argumento estrutural geral; ela confere a im
 - `.github/workflows/verify-stage583cz3ah7-80.yml`
 - certificado: `artifacts/ah780-vigintuple-obstruction.json`
 
-**Conclusão provisória:** o caso excepcional de dezenove geradores é uma estrela de dezenove pares; a obstrução do nível 20 melhora AH.7.79 a partir de m=57. A homologação aguarda a CI.
+**Conclusão:** o caso excepcional de dezenove geradores é uma estrela de dezenove pares; a obstrução do nível 20 melhora AH.7.79 a partir de m=57. Etapa homologada.

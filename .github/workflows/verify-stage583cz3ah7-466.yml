@@ -43,4 +43,4 @@ jobs:
           path: result.json
           if-no-files-found: error
       - name: Run AH.466 unit tests
-        run: python -m unittest scripts/tests/test_stage583cz3ah7_466_secondary_lower_envelopes.py -v
+        run: python scripts/tests/test_stage583cz3ah7_466_secondary_lower_envelopes.py -v

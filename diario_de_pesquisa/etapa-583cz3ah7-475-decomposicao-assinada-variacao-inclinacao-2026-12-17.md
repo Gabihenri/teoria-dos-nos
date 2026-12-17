@@ -48,3 +48,8 @@ A identidade é uma propriedade exata de trocas de base no grafo auxiliar e do f
 ## Homologação
 
 Pendente de cálculo, artefato, testes e CI verde.
+
+
+## Resultado computacional preliminar
+
+O cálculo principal terminou e publicou o artefato `ah475-signed-cut-decomposition` na execução `50112964430`. Foram revalidadas as 1.860.912 testemunhas em 8.712 árvores, sem divergências. Surgiram **58 pares distintos** de contagens \((N_C(W,B),N_C(U,W))\), com máximos 8 em cada coordenada. A classificação do sinal resultou em 856.832 positivos, 741.600 negativos e 262.480 nulos; o histograma da diferença reproduz exatamente o censo AH.472. Testes unitários e conclusão da CI ainda pendentes.

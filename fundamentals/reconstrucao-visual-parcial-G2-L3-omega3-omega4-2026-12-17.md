@@ -363,3 +363,12 @@ Foi encontrada uma ambiguidade na chave interna usada para identificar uma extre
 A implementação foi corrigida para usar tuplas estruturadas de três campos (`kind`, `crossing_id`, `dart_id`), sem serialização ambígua. Foi acrescentado um teste adversarial que constrói precisamente essa colisão e exige a rejeição do semiarco ausente. Commits: `8616f333ad837c9ba21eeb09aaf997d95d7836c0` (correção) e `c9d039848e7ede45f2165471eaec0c5deba9a25b` (regressão).
 
 **Estado:** correção e teste publicados; CI específica para o commit de teste ainda não apareceu na consulta de runs. A alteração aumenta a segurança do bookkeeping de conectividade, mas não fornece qualquer dado geométrico novo para G2.
+
+
+## Auditoria adicional: IDs de crossing e de porto malformados
+
+Na revisão adversarial seguinte, identifiquei uma exceção não controlada: o validador calculava `set(crossing_ids)` e `set(port_ids)` mesmo depois de detectar identificadores que não eram strings. Um JSON com `id: []` poderia, portanto, provocar `TypeError` em vez de ser rejeitado como entrada inválida.
+
+A correção faz a verificação de unicidade somente depois de confirmar que todos os IDs são strings não vazias. Foram acrescentados dois testes para IDs de crossing e de porto não-hashable. Commits: `5c6003618b85b015efeffe7e83021b73e9b6628f` (correção) e `90d4dcdc05c48dbe1652ac1691ba49faa75062b6` (testes).
+
+A consulta de execuções associadas ao commit de teste ainda não retornou um workflow; por isso, os dois novos casos permanecem sem confirmação de CI. A mudança é uma proteção de robustez do validador e não altera o estado científico da reconstrução G2.

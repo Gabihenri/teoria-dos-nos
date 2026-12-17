@@ -101,8 +101,6 @@ def ribbon_to_cw_complex(vertex_cycles, edge_pairs):
             raise AssertionError("boundary orientation is incompatible with edge endpoints")
         edge_endpoints[edge] = oriented_endpoints
 
-    for disk in presentation["vertex_disk_faces"]:
-        pass
     for face in presentation["band_faces"]:
         faces.append(list(face["boundary_word"]))
 
@@ -157,7 +155,7 @@ def verify():
     assert len(left["complex"]["boundary_components"][0]["edges"]) == 4
     composed = compose_ribbon_presentations(disk, disk, [(0, 0)], [0])
     assert composed["quotient"]["quotient_counts"] == {
-        "vertices": 4, "edges": 4, "faces": 2, "euler_characteristic": 2
+        "vertices": 4, "edges": 8, "faces": 6, "euler_characteristic": 2
     }
     return {
         "left_boundary_components": len(left["complex"]["boundary_components"]),

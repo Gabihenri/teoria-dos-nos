@@ -35,3 +35,43 @@ O programa percorre todo o espaço finito de famílias. A CI valida a estrutura 
 ## 5. Limites
 
 Não se infere que os ciclos maximizem para m≥6. O resultado 5×5, qualquer que seja, deve ser interpretado como classificação finita exata e evidência para a conjectura, não como prova geral.
+
+## 6. Resultado do censo exaustivo
+
+A enumeração completa terminou com sucesso:
+
+- Famílias ordenadas não vazias consideradas: (31^5=28.629.151).
+- Famílias com incidência conectada: **23.679.901**.
+- Máximo exato: **(M(5,5)=17)**.
+- Maximizadores rotulados: **59.640**.
+- Classes de isomorfismo que preservam a bipartição: **16**.
+- Valor independente do ciclo C10: **17**.
+
+Portanto, C10 é extremizante em 5×5, mas **não é o único tipo de extremizador**. A classe do ciclo tem representante canônico de máscaras
+[
+[3,5,10,20,24]
+]
+e contém 1.440 realizações rotuladas. As outras 15 classes também atingem 17.
+
+### Estratificação por geradores unitários
+
+| Número de geradores unitários | Classes de isomorfismo | Maximizadores rotulados |
+|---:|---:|---:|
+| 0 | 5 | 15.240 |
+| 1 | 6 | 27.000 |
+| 2 | 3 | 14.400 |
+| 3 | 1 | 2.400 |
+| 4 | 1 | 600 |
+| **Total** | **16** | **59.640** |
+
+O resultado é especialmente relevante: maximizadores existem tanto na classe sem geradores unitários quanto na classe com geradores unitários. Logo, a separação de AH.7.288 por esses dois casos não permite classificar os extremizadores por si só.
+
+### Evidência e ressalva
+
+A [CI final 50012329460](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50012329460) concluiu com sucesso: compilação, enumeração, validação do certificado e upload do artefato. O JSON contém as 16 máscaras canônicas e suas multiplicidades.
+
+Artefato: `ah7289-exact-5x5-census`, ID `17095916774`, SHA-256 `e905ad47c4ead81f7b517ba4ea9f21e9028a3cc763d98c0677b34ea35ea7572c`.
+
+Uma execução preliminar falhou porque o máximo foi inicializado com sentinela inteira sem sinal em vez de −1; a inicialização foi corrigida antes da execução final. A CI final usa o código corrigido.
+
+**Conclusão exata:** (M(5,5)=17=mu(C_{10})), com 16 classes extremizantes. Isso confirma o valor conjecturado em dimensão 5, mas refuta a conjectura de unicidade do ciclo. Não prova (M(m,m)=mu(C_{2m})) para (mge6).

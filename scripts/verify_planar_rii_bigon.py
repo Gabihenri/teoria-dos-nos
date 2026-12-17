@@ -97,7 +97,7 @@ def validate_bigon(cert: BigonCertificate) -> list[str]:
     sigma={}
     for _,ds in cert.rotation:
         if len(ds)<2: continue
-        for i,d in enumerate(ds): sigma[d]=ds[(i+1)%len(ds)]
+        for i,d in enumerate(ds): sigma[d]=ds[(i-1)%len(ds)]
     if set(sigma)!=darts:
         errors.append("rotation system does not cover every dart exactly once")
     else:

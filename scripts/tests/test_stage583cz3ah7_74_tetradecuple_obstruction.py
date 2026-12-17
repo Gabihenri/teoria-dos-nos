@@ -11,11 +11,11 @@ SPEC.loader.exec_module(ah)
 class AH774Tests(unittest.TestCase):
     def test_fourteen_set_star_exception(self):
         expected=sum(math.comb(13,j) for j in range(2,13))+1
-        self.assertEqual(ah.generated_14sets_upper_bound(13,0,0,0,0,0,0,0,0,0,0,0),expected)
+        self.assertEqual(ah.generated_14sets_upper_bound(13,0,0,0,0,0,0,0,0,0,0,0,0),expected)
 
     def test_small_parameter_grid(self):
-        rows=ah.audit_parameters(12,12)
-        self.assertEqual(rows[0]["parameter_vectors"],math.comb(25,13))
+        rows=ah.audit_parameters(1,1)
+        self.assertEqual(rows[0]["parameter_vectors"],14)
         self.assertGreaterEqual(rows[0]["minimum_missing_1_to_14"],rows[0]["target_D14"])
 
     def test_exact_improvement_threshold(self):

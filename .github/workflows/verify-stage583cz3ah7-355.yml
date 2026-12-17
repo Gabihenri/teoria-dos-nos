@@ -1,0 +1,24 @@
+name: Verify Stage 583-CZ.3-AH.7.355 Endpoint Permutation Gluing
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/verify_stage583cz3ah7_355_endpoint_permutation_gluing.py"
+      - "scripts/tests/test_stage583cz3ah7_355_endpoint_permutation_gluing.py"
+      - ".github/workflows/verify-stage583cz3ah7-355.yml"
+      - "diario_de_pesquisa/etapa-583cz3ah7-355-endpoint-permutation-gluing-2026-12-17.md"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  endpoint-gluing:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python scripts/verify_stage583cz3ah7_355_endpoint_permutation_gluing.py
+      - run: |
+          python -m pip install pytest
+          pytest -q scripts/tests/test_stage583cz3ah7_355_endpoint_permutation_gluing.py

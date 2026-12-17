@@ -33,3 +33,10 @@ Assim, Jones distingue esse pretzel do unknot, enquanto Alexander não. Isso nã
 
 ## Limite
 O script verifica a especialização algébrica da prova publicada. Não calcula independentemente o polinômio de Jones completo por enumeração dos estados de Kauffman.
+
+## Homologação computacional
+
+- Workflow: `Verify Landvoy pretzel Jones specialization`
+- Run: `50132931705` — **success**.
+- Verificador de Laurent e quatro testes unitários passaram.
+- A CI valida a especialização algébrica da equação (5.4), incluindo a exceção (c=-1); não recalcula o Jones completo nem substitui a prova topológica da Proposição 5.1.

@@ -29,4 +29,4 @@ O cálculo principal da CI `50129934806` concluiu com sucesso e confirmou recons
 O payload inclui tags de formato, metadados de reconstrução e os estabilizadores explicitamente. Artefato `ah506-stabilizer-orbit-compression`, ID `17151298521`, SHA-256 do ZIP `6ca7766a9126dc51663cfdc7910fe03a5b32df471804a64e7b337ce68cb65c0e`; SHA-256 de `result.json` `b1d26d243c08910f34c5b9e357c80028294e7025d1a6b0120b062a9787fc1cb4`.
 
 ## Estatuto e limites
-Cálculo e reconstrução exata aprovados; homologação final aguarda conclusão dos testes unitários. Resultado restrito à codificação sem perdas do censo auxiliar finito de trocas em árvores geradoras; não é invariante topológico nem teorema universal de compressão.
+CI `50129934806` integralmente aprovada: cálculo, artefato e testes unitários. Homologação computacional concluída. Resultado restrito à codificação sem perdas do censo auxiliar finito de trocas em árvores geradoras; não é invariante topológico nem teorema universal de compressão.

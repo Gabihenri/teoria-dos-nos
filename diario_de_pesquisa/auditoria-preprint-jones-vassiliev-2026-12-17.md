@@ -168,3 +168,18 @@ Inspecionadas visualmente as páginas impressas 45–47 do PDF original arXiv:26
 **Correção contábil importante:** a definição da p.24 (Remark 5.7) usa a sombra host pré-plantio, com seed crossing contado: (B_{host}=3n+\ell-1). O seed é suavizado somente depois, para plantar a máquina, com (n_0=n-1), (\ell_0\leq\ell+1). Portanto, para o diagrama minimal do trevo (n=3, ℓ=1), (B_{host}=9) na definição. A frase anterior na seção 3 do documento técnico que atribuía (B_{host}) ao host já suavizado está retirada. A seção 11 do documento técnico contém a correção completa e a contabilidade do teto ambiental. Esta correção não decide sozinha a objeção externa de grau residual, que ainda requer identificação da mesma máquina e checagem das hipóteses do lema.
 
 Fontes primárias consultadas: PDF original, p.24 (definição do host cap), pp.45–47 (G2/G4–G6). Estado: evidência visual parcial confirmada; validação geométrica completa permanece aberta.
+
+
+## 17/12/2026 — Reconstrução lógica refinada de G2 e G4–G6
+
+A inspeção ampliada das pp.45–47, confrontada com o texto da Proposition 5.12 (pp.38–39) e sua prova (pp.44–47), permitiu decompor os blocos geométricos em subpassos verificáveis.
+
+**G2:** para o estado extremo com todos os sinais iguais a s, os crossings extremos zL,zR são distintos porque L≥3. O desenho indica R3 seguido de R1 em cada ponta, deixando L−2 crossings de sinal s; a inserção de um par R2 (s,−s) restaura L crossings, agora com L−1 sinais s e um sinal −s, portanto um estado não extremo. A contabilidade combinatória está clara. Falta provar por portos que os R3 são isotopias relativas à fronteira, que cada arco removido é um kink e que o par R2 é geometricamente cancelável com as orientações indicadas.
+
+**G4:** a suavização y0=0,yL+1=0 é desenhada como recuperação de um twist anti-paralelo ordinário entre os fios externos. A figura confirma a conectividade pretendida, mas não apresenta uma enumeração dos quatro portos que prove a equivalência relativa à fronteira. Estado: visualmente compatível, não homologado.
+
+**G5–G6:** formalizadas as condições necessárias para o pareamento fixo RII: sinais opostos em cada par, geometria local de dois arcos apropriada, mesmo pareamento nos estados Z+ e Z−, exatamente um crossing sobrevivente, e diagramas reduzidos diferindo apenas pelo sinal desse crossing. Só então se obtém uma face genuína de um crossing. A figura sugere o mecanismo, mas ainda não há tabela cruzamento-a-cruzamento dos pares.
+
+A ordem de dependência correta para a conclusão é G4 → G5/G6 → G7 → Lema 6.7; o smoothing-slide não substitui a validação dos portos nem dos cancelamentos RII. Nenhum novo bracket foi calculado, pois ainda não existe transcrição independente confiável. Nenhuma refutação do teorema de detecção do unknot foi obtida.
+
+Documento técnico: seção 12 de fundamentals/leitura-direta-G2-e-limites-carmi-cohen-2026-12-17.md. Fonte primária: arXiv:2606.22410v1, Proposition 5.12 e pp.44–47.

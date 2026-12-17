@@ -121,3 +121,8 @@ A leitura de Moser deve sempre ser feita respeitando a sua própria base perifé
 ## Polinômio de Jones e pretzels com Alexander trivial
 
 - R. A. Landvoy, “The Jones polynomial of pretzel knots and links”, *Topology and its Applications* 83 (1998), 135–147. DOI: [10.1016/S0166-8641(97)00100-4](https://doi.org/10.1016/S0166-8641(97)00100-4). [PDF](https://www.sciencedirect.com/science/article/pii/S0166864197001004/pdf). Especialmente introdução, p. 136, e Proposição 5.1, p. 145: a família (P(c,-2c-1,-2c+1)) tem Alexander trivial e Jones não trivial para (c) ímpar negativo menor que (-1). O caso (c=-3) é (P(-3,5,7)).
+
+
+## Bracket de Kauffman de diagramas pretzel
+
+- R. Díaz e P. M. G. Manchón, “Pretzel knots up to nine crossings”, arXiv:2011.09943 (2020), especialmente Seção 2, Teorema 1. Fórmula fechada para o bracket de Kauffman de (P(a_1,\ldots,a_n)), com a convenção (delta=-A^{-2}-A^2). [arXiv](https://arxiv.org/abs/2011.09943).

@@ -1,7 +1,7 @@
 # Etapa 583-CZ.3-AH.7.126 — obstrução no nível dos conjuntos de sessenta e seis elementos
 
 **Data:** 17/12/2026  
-**Estado:** EM HOMOLOGAÇÃO — aguardando CI.
+**Estado:** HOMOLOGADA — CI 49973571283 aprovada em 17/12/2026; artefato `ah7126-66set-obstruction` (ID 17079311848), SHA-256 `6a75496b93a7226b7380de588cdbe4a0014a95c808920e3acede5ea18155a738`.
 
 ## 1. Estrutura geradora
 
@@ -78,7 +78,7 @@ A enumeração é exaustiva nesses dois universos, não amostragem, e não subst
 
 ## 6. Arquivos
 
-Script, seis testes, workflow e certificado `artifacts/ah7126-66set-obstruction.json` associados à etapa. A homologação final será registrada somente após CI verde.
+Script, seis testes, workflow e certificado `artifacts/ah7126-66set-obstruction.json` associados à etapa. Homologação registrada após CI verde; a execução valida seis testes, a auditoria paramétrica e a geração do certificado.
 
 ## 7. Escopo e ressalvas
 

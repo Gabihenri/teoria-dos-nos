@@ -35,10 +35,13 @@ jobs:
           assert p["isomorphism_class_count"] == len(p["isomorphism_classes"])
           assert p["linear_families"] == 866065
           assert p["linear_maximizers"] == p["labelled_maximizers"] == 59640
+          assert p["nonlinear_families"] == 22813836
+          assert p["nonlinear_maximum_mu"] == 16
+          assert p["linear_families"] + p["nonlinear_families"] == p["connected_families"]
           assert sum(p["linear_mu_histogram"].values()) == p["linear_families"]
           assert all(x["four_cycles"] == 0 for x in p["isomorphism_classes"])
           assert all(0 <= x["cycle_rank"] <= 3 for x in p["isomorphism_classes"])
-          print({k:p[k] for k in ("connected_families","maximum_mu","labelled_maximizers","linear_families","linear_maximizers","cycle_C10_mu","cycle_is_extremal","isomorphism_class_count")})
+          print({k:p[k] for k in ("connected_families","maximum_mu","labelled_maximizers","linear_families","linear_maximizers","nonlinear_families","nonlinear_maximum_mu","cycle_C10_mu","cycle_is_extremal","isomorphism_class_count")})
           PY
       - name: Upload exact census
         uses: actions/upload-artifact@v4

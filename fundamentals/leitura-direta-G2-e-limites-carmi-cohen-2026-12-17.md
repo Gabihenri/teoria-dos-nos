@@ -346,3 +346,26 @@ As interrogações são campos deliberadamente não preenchidos; não são valor
 - Suspender se a figura não permitir decidir ordem cíclica, over/under, bigon vazio ou orientação. Não substituir a falta de dado por igualdade de bracket.
 
 **Resultado desta etapa:** foi especificado um certificado finito e auditável para os cancelamentos. Ainda não há transcrição suficiente das figuras para preencher a tabela; portanto G4–G6 permanecem não homologados. Esta formalização é um protocolo de verificação, não uma nova prova da Proposition 5.12.
+
+
+## 14. Verificador de consistência para certificados RII orientados
+
+Foi criado `scripts/verify_oriented_rii_certificate.py` e sua suíte `scripts/tests/test_oriented_rii_certificate.py`, com workflow dedicado `.github/workflows/verify-oriented-rii-certificate.yml`.
+
+O verificador recebe, para cada estado Z+ e Z−, pares de crossings, identificadores dos dois ramos, overstrand, sinais, confirmação de bigon vazio, preservação da fronteira, crossing residual, par de ramos residual e assinatura orientada dos quatro portos. Ele verifica:
+- dois crossings e dois ramos distintos por par;
+- overstrand pertencente ao par de ramos;
+- sinais opostos;
+- bigon vazio e preservação de fronteira declarados;
+- mesmo pareamento entre Z+ e Z−;
+- mesma identidade e mesmos ramos para o crossing residual;
+- sinais opostos no crossing residual e mesma assinatura orientada da fronteira.
+
+**Limite lógico:** o programa verifica a consistência interna dos dados fornecidos. Não deduz bigons vazios, ordem cíclica planar, over/under ou sinais a partir das figuras; esses campos continuam exigindo transcrição e prova geométrica independente. Portanto, um teste positivo futuro será um certificado de consistência dos dados, não uma prova autônoma de G4–G6.
+
+Quatro testes unitários foram preparados: caso consistente, bigon não certificado, pareamento divergente e fronteira incompatível. O workflow está ativo no GitHub, mas ainda não há execução CI confirmada nesta etapa.
+
+Commits:
+- verificador: `b16a300d68592ef69e9852ff21f75591b8659fd2`;
+- testes: `c1931e8433e83f84c410614244e33f70969cba2b`;
+- workflow: `d20ff4434a9bfdf55c2a5e587e9765253e8dd0c4`.

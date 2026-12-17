@@ -1,3 +1,4 @@
+- **Fixture legada do bigon planar corrigida:** ordem cíclica e rótulos dart→strand alinhados; caso de face não relacionada preservado. CI `50167953386`: 9 testes aprovados. Fixture sintética, não transcrição G2.
 - **Limite do verificador planar auxiliar:** sinais ±1 são declarados no certificado; o verificador não recebe orientação por dart e não recalcula sinais a partir do fluxo orientado. Não é ainda um certificado completo de RII orientado.
 - **CI canônica Nielsen AH.7.411/413/416:** run `50166597084` concluída com sucesso; três verificadores aprovados e 7 testes pytest aprovados. Não é certificação geométrica de G2.
 - **G2 readiness — metadados tipados:** validador endurecido para exigir `id`, `over_strand` e `local_disk` como strings não vazias; testes para whitespace, listas e inteiros. CI `50166597110`: 23 readiness + 7 palavra residual + 12 linhagem aprovados. Validação estrutural, não prova geométrica.

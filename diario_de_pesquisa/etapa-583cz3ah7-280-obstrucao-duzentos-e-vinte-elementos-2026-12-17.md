@@ -54,5 +54,6 @@ Cinco testes cobrem definição no bordo, identidade da diferença, limiar, prod
 ## Homologação CI
 
 - CI inicial: [50007757098](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50007757098) — sucesso; cinco testes aprovados; artefato 17093727752; SHA-256 do ZIP: `9196910886ad9125f30a1ac7c5e4f95ca9258c84646bc5dc3bc15a04b962ef02`.
-- A conferência final após o registro do diário será acrescentada após a execução correspondente.
+- CI após o primeiro registro do diário: [50007763085](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50007763085) — sucesso; cinco testes aprovados; artefato 17094890662; SHA-256 do ZIP: `3a37c0fd2cdef6b8277d8bf73c0c2e407269adc74064f3b8ccc7c36146802c1a`.
+- A execução final de registro, disparada por esta atualização do diário, será conferida e referenciada no índice mestre.
 - Homologação computacional restrita aos cálculos e testes descritos; não demonstra extensão estrutural, atingibilidade, sharpness, optimalidade ou novidade.

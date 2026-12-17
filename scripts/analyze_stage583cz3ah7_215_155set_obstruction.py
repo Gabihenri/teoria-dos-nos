@@ -34,7 +34,7 @@ def main():
     values=audit()
     result={
       "stage":"AH.7.215",
-      "formula":"D155-D154=C(m,155)-C(m,154)-sum_{r=2}^{152}C(m,r)",
+      "formula":"D155-D154=C(m,155)-C(m,154)-sum_{r=2}^{153}C(m,r)",
       "delta_459_to_465":values,
       "first_positive_threshold":462,
       "monotonicity":"After division by C(m,154), (m-154)/155 increases and every lower-binomial ratio C(m,r)/C(m,154), r<154, strictly decreases.",

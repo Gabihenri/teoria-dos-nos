@@ -27,3 +27,19 @@ O resultado, se aprovado, será uma base do espaço de ciclos do grafo combinat�
 - `.github/workflows/verify-stage583cz3ah7-412.yml`
 
 Resultado e CI aguardando execução.
+
+## Resultado homologado
+
+Workflow `50068084640` concluído com sucesso:
+- Vértices: 8.
+- Arestas: 18.
+- Arestas na árvore geradora: 7.
+- Ciclos fundamentais: **11**.
+- Dimensão esperada do espaço de ciclos: **11**.
+- Posto da matriz de incidência sobre GF(2): **11**.
+- Verificador: aprovado.
+- Testes automatizados: **2 aprovados**.
+
+Os 11 ciclos fundamentais foram construídos a partir das cordas `(1,6)`, `(2,3)`, `(2,4)`, `(3,5)`, `(3,7)`, `(4,5)`, `(4,6)`, `(4,7)`, `(5,6)`, `(5,7)` e `(6,7)`. A igualdade entre número de ciclos e posto 11 certifica que eles formam uma base do espaço de ciclos sobre GF(2).
+
+**Conclusão:** o grafo de trocas tem espaço de ciclos de dimensão 11. Esta é uma afirmação combinatória sobre o grafo; não é ainda uma relação de identidade entre automorfismos Nielsen.

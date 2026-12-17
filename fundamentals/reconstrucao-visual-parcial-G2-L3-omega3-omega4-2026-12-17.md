@@ -318,3 +318,20 @@ CI:
 - etapas de regressão, bookkeeping do template e rejeição do template incompleto: todas `success`.
 
 A suíte combinada executa 35 testes: 16 de prontidão/transcrição, 7 de contabilidade de palavras e 12 de linhagem. Isso valida as regras estruturais codificadas, não a reconstrução geométrica da figura nem a isotopia.
+
+
+## Auditoria da estrutura planar: endurecimento do validador auxiliar de bigon RII
+
+A revisão do scripts/verify_planar_rii_bigon.py encontrou uma lacuna de robustez: as anotações de tipo das dataclasses não impedem, em tempo de execução, que um certificado contenha pares de arestas, rotações ou listas de semiarcos malformados. Algumas entradas poderiam provocar exceções em vez de produzir um diagnóstico de validação.
+
+O verificador agora exige:
+- certificado e crossings dos tipos esperados;
+- IDs de vértices, arestas e semiarcos como strings não vazias;
+- pares de arestas com exatamente dois semiarcos distintos;
+- linhas de rotação bem formadas, vértices únicos e cada dart presente exatamente uma vez;
+- quatro semiarcos e quatro rótulos de strands válidos por crossing;
+- sinal estritamente inteiro +1 ou -1 (booleanos Python não são aceitos como inteiros).
+
+Foi criada scripts/test_planar_rii_bigon.py com testes para a fixture sintética positiva e casos adversariais: objeto não certificado, par de arestas incompleto, dart duplicado ou ausente na rotação, dart não-hashable, sinal booleano e linha de rotação malformada. Workflow dedicado criado em .github/workflows/test-planar-rii-bigon.yml, incluindo push e pull_request.
+
+**Limite epistemológico:** a fixture continua sintética e auxiliar. O endurecimento valida a consistência de um certificado planar fornecido; não extrai semiarcos da figura G2 de Carmi–Cohen e não prova que os movimentos da construção G2 estejam certificados. A CI dedicada ainda não teve resultado conclusivo observado nesta revisão.

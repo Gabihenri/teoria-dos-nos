@@ -446,3 +446,6 @@ O teste foi corrigido para deslocar as duas tuplas em conjunto, preservando a as
 
 
 **Homologação dos testes adversariais de ordem cíclica:** commit `55dd07c651cc500123231fbc07c883eb9374ea4f`; CI run `50166218124`, job `planar-certificate-tests`, sucesso. Foram executados 12 testes, incluindo aceitação de deslocamento cíclico consistente, rejeição de rótulos de strands desalinhados e rejeição da reversão da ordem cíclica. Escopo: verificador e fixture sintética; não certifica transcrição ou isotopia de G2.
+
+
+**Endurecimento da prontidão de transcrição:** a auditoria encontrou que `over_strand` e `local_disk` podiam ser valores não-string ou strings contendo apenas espaços e ainda passar pelo teste de presença. O validador agora exige IDs de crossing, rótulos de over-strand e identificadores de disco como strings não vazias após `strip()`. Foram adicionados testes adversariais para whitespace, listas e inteiros nos três campos. CI run `50166597110`, job `unit-tests`, sucesso: 23 testes de prontidão, 7 de contabilidade de palavras e 12 de linhagem, todos aprovados; também passaram a checagem do template e a rejeição do template incompleto em modo `--require-complete`. Isto valida apenas a qualidade estrutural dos dados de entrada, não a geometria de G2.

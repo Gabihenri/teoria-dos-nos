@@ -1,0 +1,28 @@
+name: Verify Stage 583-CZ.3-AH.7.448 Exchange Signature Decomposition
+run-name: AH.7.448 decompose transitions by exchanged-edge signature
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/verify_stage583cz3ah7_448_exchange_signature_decomposition.py"
+      - "scripts/tests/test_stage583cz3ah7_448_exchange_signature_decomposition.py"
+      - "scripts/verify_stage583cz3ah7_446_pair_class_transitions.py"
+      - "scripts/verify_stage583cz3ah7_445_alternative_mst_geometry.py"
+      - "scripts/verify_stage583cz3ah7_429_interaction_residuals.py"
+      - ".github/workflows/verify-stage583cz3ah7-448.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  exchange-signature-decomposition:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Decompose exchange-edge signatures
+        run: python scripts/verify_stage583cz3ah7_448_exchange_signature_decomposition.py
+      - name: Run exchange-signature tests
+        run: python -m unittest scripts/tests/test_stage583cz3ah7_448_exchange_signature_decomposition.py -v

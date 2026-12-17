@@ -27,6 +27,36 @@ Com (A\mid B) como corte de (T-e), e (U\mid(W\cup B)) como corte de (T'-e), as c
 
 Ambas contribuem com uma unidade e se cancelam na diferença. O restante da variação vem apenas dos outros acordes que cruzam um corte e não o outro.
 
+## Resultado computacional observado
+
+A execução integral enumerou **8.712 árvores geradoras** e **1.860.912 testemunhas ordenadas de troca válida**. Foram encontradas trocas envolvendo todas as 18 arestas como aresta retirada. Em todas as testemunhas, a identidade de atualização do corte foi satisfeita exatamente.
+
+Distribuição de \(m_T(e)-m_{T'}(e)\), isto é, inclinação antiga menos inclinação nova:
+
+| Variação | Ocorrências |
+|---:|---:|
+| -8 | 432 |
+| -7 | 4.320 |
+| -6 | 18.160 |
+| -5 | 54.896 |
+| -4 | 99.896 |
+| -3 | 142.800 |
+| -2 | 199.960 |
+| -1 | 221.136 |
+| 0 | 262.480 |
+| +1 | 205.280 |
+| +2 | 257.728 |
+| +3 | 216.000 |
+| +4 | 108.368 |
+| +5 | 53.056 |
+| +6 | 13.408 |
+| +7 | 2.560 |
+| +8 | 432 |
+
+A maior variação absoluta observada foi 8. A distribuição é assimétrica em vários valores, apesar da igualdade das frequências extremas em ±8. Isso é uma descrição do espaço enumerado, não uma lei probabilística: as testemunhas não foram amostradas aleatoriamente e podem compartilhar a mesma árvore ou corte.
+
+O custo primário da MST-base permanece 15, com duas árvores minimizadoras.
+
 ## Artefatos
 
 - Verificador: `scripts/verify_stage583cz3ah7_472_all_exchange_cut_updates.py`

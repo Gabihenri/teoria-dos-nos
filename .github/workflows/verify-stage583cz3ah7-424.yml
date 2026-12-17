@@ -1,0 +1,30 @@
+name: Verify Stage 583-CZ.3-AH.7.424 Relabeling Invariance
+run-name: AH.7.424 exhaust vertex relabelings
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/verify_stage583cz3ah7_411_nielsen_path_coherence.py"
+      - "scripts/verify_stage583cz3ah7_414_rooted_nielsen_transport_atlas.py"
+      - "scripts/verify_stage583cz3ah7_420_mst_cycle_profiles.py"
+      - "scripts/verify_stage583cz3ah7_421_lexicographic_mst_selection.py"
+      - "scripts/verify_stage583cz3ah7_424_relabeling_invariance.py"
+      - "scripts/tests/test_stage583cz3ah7_424_relabeling_invariance.py"
+      - ".github/workflows/verify-stage583cz3ah7-424.yml"
+      - "diario_de_pesquisa/etapa-583cz3ah7-424-relabeling-invariance-2026-12-17.md"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  relabeling-invariance:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python scripts/verify_stage583cz3ah7_424_relabeling_invariance.py
+      - run: |
+          python -m pip install pytest==9.2.0
+          pytest -q scripts/tests/test_stage583cz3ah7_424_relabeling_invariance.py

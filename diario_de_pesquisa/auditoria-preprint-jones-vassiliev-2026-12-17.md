@@ -248,3 +248,12 @@ Limite: o verificador não reconstrói o embedding planar nem detecta monogons n
 ### CI do verificador R1
 
 O workflow `50140936152`, job `154612874217`, concluiu com sucesso. O log registra 11 testes aprovados. A homologação é de software e de consistência de certificados sintéticos, não da geometria dos diagramas nem do Lema 6.6.
+
+
+## 17/12/2026 — Reinspeção visual independente das figuras G2
+
+A cópia integral v1 do manuscrito de Carmi–Cohen foi reaberta em uma fonte pública alternativa. A página impressa 45 foi inspecionada como imagem: aparecem os dois crossings terminais distintos, um R3 seguido de R1 em cada extremidade, e a inserção de um par R2 com sinais opostos. A página impressa 46 ilustra o caso L=3 e é compatível, em nível esquemático, com dois R3, dois R1 e um R2.
+
+**Conclusão limitada:** a sequência de tipos de movimento descrita em G2 está visualmente representada; portanto, não há base para alegar que esses movimentos estão ausentes ou que G2 foi refutado. Ainda não há transcrição combinatória completa da ordem cíclica dos semiarcos, dos quatro portos e dos segmentos orientados antes/depois. Assim, a equivalência de tangles relativa à fronteira e a manutenção exata dos clasp coordinates não estão homologadas. Nenhum PD foi inferido nesta etapa e nenhum código PD externo foi tratado como reconstrução própria.
+
+Documento técnico atualizado: fundamentals/leitura-direta-G2-e-limites-carmi-cohen-2026-12-17.md, seção 19. Commit: 94d1069c2b89159df44f4f6f36eeca091d8dcf0f. Sem novo workflow de CI: a alteração é registro documental, não alteração de código.

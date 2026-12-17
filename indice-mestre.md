@@ -1,3 +1,4 @@
+- **Bigon RII — ordem cíclica:** o verificador exige que `Crossing.cyclic_darts` concorde com a rotação do vértice até deslocamento cíclico; permutações incompatíveis são rejeitadas. Testes adicionados. Commits `04a75e5d` e `2bd52d23`; CI ainda não confirmada. Fixture sintética, não transcrição G2.
 - **Livro-caixa G2 — tipos estritos:** multiplicidade exige inteiro real (não booleano) e campos id/type/from/to exigem strings não vazias; testes adversariais aprovados na CI run `50164223019`, job `unit-tests`. Escopo estrutural.
 - **Prontidão G2 — IDs de estágio malformados:** validador rejeita IDs não-string antes de criar o mapa; teste aprovado na CI run `50163671948`, job `unit-tests`.
 - **Prontidão G2 — crossing IDs não-hashable:** verificação de unicidade valida tipo antes de usar `set`; teste adversarial aprovado na CI run `50163918799`, job `unit-tests`. Escopo estrutural, sem certificação geométrica.

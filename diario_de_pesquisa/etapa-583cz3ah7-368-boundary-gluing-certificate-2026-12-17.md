@@ -27,7 +27,7 @@ A igualdade de Euler decorre de (chi(S^1)=0); a colagem de duas superfícies con
 ## Casos verificados
 - Disco + disco: (g=0,b=0,chi=2) (esfera).
 - Anel + disco: (g=0,b=1,chi=1) (disco).
-- Todos os deslocamentos cíclicos foram testados como bijeções reversoras em ciclos de comprimento cinco.
+- Todos os deslocamentos cíclicos foram testados como bijeções reversoras em ciclos de comprimento cinco. O verificador exige comprimentos iguais: quando as subdivisões diferem, será necessário construir uma subdivisão comum antes da colagem.
 
 ## Limitação crucial
 Esta etapa certifica o pareamento de fronteira e a consequência topológica. **Ela não constrói o quociente combinatório dos darts nem reconstrói as permutações (alpha) e (sigma) do mapa ribbon colado.** Em particular, os contadores (V) e (E) retornados são apenas somas pré-quociente, não contagens do grafo quociente. Não se deve apresentar esta etapa como algoritmo completo de colagem de mapas ribbon.

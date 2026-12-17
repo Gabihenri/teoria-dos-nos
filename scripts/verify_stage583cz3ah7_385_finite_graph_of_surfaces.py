@@ -56,7 +56,7 @@ def _graph_tree(vertex_count, gluings):
     return tree_edges
 
 
-def graph_of_surfaces_presentation(surfaces, gluings, degrees=None, tree_edges=None):
+def graph_of_surfaces_presentation(surfaces, gluings, degrees=None, tree_edges=None, local_trees=None):
     """Presentation from vertex groups, edge maps, a maximal tree and stable letters.
 
     Each gluing record has left/right vertex indices and boundary component indices.
@@ -89,7 +89,14 @@ def graph_of_surfaces_presentation(surfaces, gluings, degrees=None, tree_edges=N
             parent[a] = b
         if len({find(i) for i in range(len(surfaces))}) != 1:
             raise ValueError("tree_edges is not connected")
-    presentations = [AH381.cellular_fundamental_group(s) for s in surfaces]
+    if local_trees is not None and len(local_trees) != len(surfaces):
+        raise ValueError("one local spanning tree is required per vertex surface")
+    presentations = [
+        AH381.cellular_fundamental_group(
+            surface, None if local_trees is None else local_trees[i]
+        )
+        for i, surface in enumerate(surfaces)
+    ]
     loops = [AH382.based_boundary_words(s, p, f"V{i}")
              for i, (s, p) in enumerate(zip(surfaces, presentations))]
     used = [set() for _ in surfaces]

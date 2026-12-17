@@ -134,15 +134,14 @@ def verify():
     comps = components(essential, edges)
     assert comps == (ESSENTIAL,)
 
-    # The four distinct labels form a strict inclusion chain:
-    # {2} < {9} < {2,9} < {2,3,9}.
-    distinct = sorted(set(labels.values()), key=lambda x: (x.bit_count(), x))
-    assert distinct == (2, 256, 258, 262)
-    assert all(
-        (distinct[i] & distinct[i + 1]) == distinct[i]
-        and distinct[i] != distinct[i + 1]
-        for i in range(len(distinct) - 1)
-    )
+    # The residual-label poset has four elements: {2} and {9}
+    # are incomparable; both lie below {2,9}, which lies below {2,3,9}.
+    distinct = set(labels.values())
+    assert distinct == {2, 256, 258, 262}
+    assert (2 & 256) == 0
+    assert (2 & 258) == 2
+    assert (256 & 258) == 256
+    assert (258 & 262) == 258
 
     return {
         "generators_as_sets": [elements(g) for g in GENERATORS],

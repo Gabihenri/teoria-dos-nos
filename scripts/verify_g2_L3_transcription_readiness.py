@@ -104,6 +104,14 @@ def validate(data: dict, require_complete: bool = False) -> list[str]:
             (m.get("id"), m.get("type"), m.get("multiplicity"), m.get("from"), m.get("to"))
             for m in moves
         ]
+        if any(type(m.get("multiplicity")) is not int for m in moves):
+            errors.append("move multiplicities must be integers; booleans are not accepted")
+        if any(
+            not all(isinstance(m.get(field), str) and m.get(field).strip()
+                    for field in ("id", "type", "from", "to"))
+            for m in moves
+        ):
+            errors.append("move id, type, from, and to fields must be non-empty strings")
     if normalized != EXPECTED_MOVES:
         errors.append("move ledger must be M1=2R3, M2=2R1, M3=1R2 with consecutive stages")
 

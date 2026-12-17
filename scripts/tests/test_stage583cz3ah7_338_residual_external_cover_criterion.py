@@ -50,4 +50,6 @@ def test_criterion_is_exact_not_merely_sufficient():
     data = MODULE.residual_external_cover_data(
         generators, internal, 0b110, upper
     )
-    assert data["residual_covers"] if "residual_covers" in data else data["residual_cover_subsets"]
+    assert data["residual_cover_subsets"] == (0b010, 0b110)
+    assert not data["criterion_holds"]
+    assert not data["fibre_external_parts_equal_slice"]

@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """AH.7.416: minimal tree generators for the finite Nielsen transport groupoid."""
+# Revalidated through the dedicated AH.7.416 workflow.
 import importlib.util
 from pathlib import Path
 

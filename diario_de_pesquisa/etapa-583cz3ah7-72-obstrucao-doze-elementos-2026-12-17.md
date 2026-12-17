@@ -1,7 +1,7 @@
 # Etapa 583-CZ.3-AH.7.72 — obstrução no nível dos conjuntos de doze elementos
 
 **Data:** 17/12/2026  
-**Estado:** LIMITE ESTRUTURAL FORMULADO; AUDITORIA PARAMÉTRICA IMPLEMENTADA; CI PENDENTE.
+**Estado:** LIMITE ESTRUTURAL DEMONSTRADO; CI APROVADA.
 
 ## 1. Configuração
 
@@ -101,4 +101,4 @@ Não há alegação de sharpness, classificação dos extremizadores ou prova de
 - `.github/workflows/verify-stage583cz3ah7-72.yml`
 - certificado: `artifacts/ah772-duodecuple-obstruction.json`
 
-**Conclusão provisória:** o caso excepcional de onze geradores é uma estrela de onze pares; a obstrução de nível 12 melhora o déficit anterior exatamente a partir de m=33. A homologação fica condicionada à CI.
+**Conclusão:** o caso excepcional de onze geradores é uma estrela de onze pares; a obstrução de nível 12 melhora o déficit anterior exatamente a partir de m=33. Homologação computacional concluída; a auditoria finita não substitui a demonstração estrutural.

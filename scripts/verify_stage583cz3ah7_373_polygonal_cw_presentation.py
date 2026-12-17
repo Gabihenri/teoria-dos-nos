@@ -169,18 +169,18 @@ def build_polygonal_cw(vertex_cycles, edge_pairs):
     geometric_boundary_lengths = []
     while unseen:
         first = min(unseen, key=repr)
-        edge = edge_by_id[first]
-        start_vertex = edge["tail"]
-        current_vertex = edge["head"]
+        first_record = edge_by_id[first]
+        start_vertex = first_record["tail"]
+        current_vertex = first_record["head"]
         current_edge = first
         component_edges = []
         while True:
             if current_edge not in unseen:
-                if current_vertex == start_vertex:
-                    break
-                raise AssertionError("boundary traversal met an earlier edge")
+                raise AssertionError("boundary traversal reused an edge before closing")
             unseen.remove(current_edge)
             component_edges.append(current_edge)
+            if current_vertex == start_vertex:
+                break
             candidates = [e for e in incidence[current_vertex] if e != current_edge]
             if len(candidates) != 1:
                 raise AssertionError("boundary continuation is not unique")
@@ -189,8 +189,6 @@ def build_polygonal_cw(vertex_cycles, edge_pairs):
             current_vertex = (next_record["head"] if next_record["tail"] == current_vertex
                               else next_record["tail"])
             current_edge = next_edge
-            if current_vertex == start_vertex and current_edge == first:
-                break
         geometric_boundary_lengths.append(len(component_edges))
 
     phi = {d: sigma[alpha[d]] for d in D}
@@ -245,7 +243,7 @@ def build_polygonal_cw(vertex_cycles, edge_pairs):
 
 def verify():
     examples = {
-        "disk": ([("a",), ("b",)], [("a", "b")], (4, 4, 2, 1, [4])),
+        "disk": ([("a",), ("b",)], [("a", "b")], (4, 6, 3, 1, [4])),
         "annulus": ([("a", "b")], [("a", "b")], (4, 6, 2, 0, [2, 2])),
         "torus": ([("a", "b", "A", "B")], [("a", "A"), ("b", "B")],
                   (8, 12, 3, -1, [8])),

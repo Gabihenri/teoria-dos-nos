@@ -19,9 +19,19 @@ Construir um grafo de suporte cuja vértice é cada aresta distinta que aparece 
 - Testes: `scripts/tests/test_stage583cz3ah7_436_pair_incidence_support.py`
 - Workflow: `.github/workflows/verify-stage583cz3ah7-436.yml`
 
+## Validação e correção do teste
+
+O cálculo integral executou com sucesso e retornou:
+- 8 pares distintos e 7 arestas de suporte;
+- incidências: (0,1)=3; (0,2)=4; (0,4)=1; (1,3)=3; (2,3)=3; (4,5)=1; (5,7)=1;
+- 11 incidências de arestas da árvore AH.421 e 5 de cordas;
+- componentes com 5 e 2 vértices; grau máximo 4.
+
+As duas primeiras execuções do workflow falharam apenas no primeiro teste sintético. A fixture tinha três pares, mas suas arestas distintas eram cinco, e a topologia era uma componente de tamanho 3 e outra de tamanho 2 — não seis vértices em três componentes de tamanho 2. Corrigi as duas expectativas no commit `e98c57f`. O segundo teste sintético já passara. A execução corrigida está pendente; não homologar até CI verde.
+
 ## Estado
 
-Implementação publicada; aguardando CI. Resultados calculados não serão homologados até a conclusão do workflow e dos dois testes.
+Verificador aprovado na etapa de cálculo, mas homologação global pendente da repetição dos testes com a fixture corrigida.
 
 ## Escopo
 

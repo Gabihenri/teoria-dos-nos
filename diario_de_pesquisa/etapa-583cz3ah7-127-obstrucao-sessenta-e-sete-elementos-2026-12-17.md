@@ -83,7 +83,7 @@ A auditoria usa exatamente o termo excepcional da estrela \(\binom{g_2}{66}\), s
 
 ## 6. Arquivos e homologação
 
-Script de análise, seis testes, workflow dedicado e certificado JSON serão associados a esta etapa. A homologação só será registrada após CI verde.
+Script de análise, sete testes, workflow dedicado e certificado JSON serão associados a esta etapa. A homologação só será registrada após CI verde.
 
 ## 7. Escopo e ressalvas
 

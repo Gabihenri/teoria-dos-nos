@@ -126,3 +126,7 @@ O programa C++ enumera cada multiconjunto exatamente uma vez por máscaras não 
 **Conjectura auxiliar reforçada:** \(C_4>0\Rightarrow 2E\geq3(2^m-\mu)\), agora testada integralmente para \(m=5,6\).
 
 **Em aberto:** prova geral da desigualdade auxiliar e demonstração da conjectura principal em dimensão arbitrária.
+
+## 8. CI e homologação
+
+A execução [\`50016695497\`](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50016695497) terminou com sucesso. A compilação C++20, a enumeração exaustiva completa, as verificações internas de totais/histograma/testemunhas e os testes Python foram aprovados. A homologação confirma o censo computacional 6×6; não prova a conjectura auxiliar para todo \(m\).

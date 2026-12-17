@@ -29,3 +29,9 @@ O retorno exato certifica ação trivial sobre as tuplas canônicas registradas 
 - `.github/workflows/verify-stage583cz3ah7-413.yml`
 
 Resultado e CI aguardando execução.
+
+## Primeira execução e correção de integração
+
+A primeira execução do workflow `50068489273` falhou antes de alcançar o teste dos ciclos. O traceback apontou `KeyError: 'candidate_words'` dentro da AH.411: o verificador lia esse campo no registro AH.404, embora os candidatos sejam produzidos pela AH.406. A AH.411 foi corrigida para obter os registros candidatos da saída `AH406.verify()` e validar explicitamente a coincidência das tuplas-alvo canônicas. Também foi acrescentado teste para a exportação dos 18 mapas completos.
+
+A falha não constitui evidência de holonomia não trivial; o teste de ciclos não chegou a ser executado. **A AH.413 permanece não homologada até uma execução posterior completar o verificador e os testes.**

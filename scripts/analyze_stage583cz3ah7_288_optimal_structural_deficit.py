@@ -18,6 +18,19 @@ def delta(k:int,m:int)->int:
         raise ValueError("require m>=k>=3")
     return deficit(k,m)-deficit(k-1,m)
 
+def deficit_sequence(m:int)->list[int]:
+    """Compute D_2,...,D_m in O(m) exact integer operations after binomial setup."""
+    if m<2: raise ValueError("require m>=2")
+    bins=[C(m,r) for r in range(m+1)]
+    values=[0]*(m+1)
+    values[2]=bins[2]
+    lower_sum=0
+    for k in range(3,m+1):
+        step=bins[k]-bins[k-1]-lower_sum
+        values[k]=values[k-1]+step
+        lower_sum += bins[k-1]
+    return values
+
 def optimal_level(m:int)->int:
     if m<3: raise ValueError("require m>=3")
     return (m+3)//3
@@ -41,7 +54,7 @@ def audit(max_m:int=500)->dict:
     rows=[]
     for m in range(3,max_m+1):
         k=optimal_level(m)
-        ds=[deficit(j,m) for j in range(2,m+1)]
+        ds=deficit_sequence(m)[2:]
         best=max(ds)
         winners=[j for j,d in enumerate(ds,start=2) if d==best]
         assert k in winners,(m,k,winners)
@@ -49,8 +62,9 @@ def audit(max_m:int=500)->dict:
         else: assert winners==[2,3]
         # Sign criterion inherited from AH.7.287, including the k=3 boundary.
         for j in range(3,m+1):
+            step=ds[j-2]-ds[j-3]
             expected=1 if m>=3*j-3 else (0 if (j==3 and m==5) else -1)
-            actual=(delta(j,m)>0)-(delta(j,m)<0)
+            actual=(step>0)-(step<0)
             assert actual==expected,(m,j,actual,expected)
         rows.append({"m":m,"k_star":k,"maximizing_levels":winners,
                      "D_star":best})

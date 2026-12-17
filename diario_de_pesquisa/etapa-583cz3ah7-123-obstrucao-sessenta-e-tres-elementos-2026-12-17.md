@@ -1,7 +1,7 @@
 # Etapa 583-CZ.3-AH.7.123 — obstrução no nível dos conjuntos de sessenta e três elementos
 
 **Data:** 17/12/2026  
-**Estado:** EM HOMOLOGAÇÃO — aguardando CI.
+**Estado:** HOMOLOGADA — CI concluída com sucesso.
 
 ## 1. Estrutura geradora
 
@@ -61,7 +61,7 @@ Para m≥186:
 | m | limite universal |
 |---:|---:|
 | 186 | 98.079.681.320.007.715.697.762.618.778.513.318.224.481.447.375.655.559.344 |
-| 187 | 196.159.366.701.700.174.681.292.710.035.976.511.888.801.731.772.414.476.4083 |
+| 187 | 196.159.366.701.700.174.681.292.710.035.976.511.888.017.317.724.144.764.083 |
 | 188 | 392.318.746.662.500.036.356.570.792.055.870.600.723.104.931.994.019.311.670 |
 | 189 | 784.637.523.684.725.636.617.105.247.495.037.689.239.933.622.128.344.931.993 |
 | 190 | 1.569.275.108.088.902.401.042.137.821.756.668.354.067.314.760.537.302.469.884 |
@@ -79,8 +79,20 @@ A enumeração é exaustiva nesses dois universos, não amostragem, e não subst
 
 ## 6. Arquivos
 
-Script, seis testes, workflow e certificado `artifacts/ah7123-63set-obstruction.json` associados à etapa. A homologação final será registrada somente após CI verde.
+Script, seis testes, workflow e certificado `artifacts/ah7123-63set-obstruction.json` associados à etapa. A homologação final foi registrada após CI verde.
 
 ## 7. Escopo e ressalvas
 
 A estimativa combinatória é um limite superior. A CI verifica a implementação, os testes e a enumeração finita; não substitui a prova estrutural geral nem demonstra que o limite seja atingível.
+
+
+## 8. Homologação
+
+A execução homologatória **49972585445** terminou com conclusão `success`:
+- seis testes concluídos com sucesso;
+- auditoria exaustiva de 2.178 vetores viáveis (m=6: 462; m=7: 1.716);
+- geração e upload do certificado aprovados;
+- artefato ID `17078482872`, nome `ah7123-63set-obstruction`;
+- digest SHA-256 do artefato: `544c0491b709e2aa0118ef1704b1b45058a6740d69d732b6e1987a13753a4434`.
+
+**Conclusão:** AH.7.123 homologada. A CI confirma implementação, testes e enumeração finita; não substitui a prova estrutural geral nem demonstra sharpness do limite.

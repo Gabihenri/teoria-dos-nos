@@ -221,3 +221,10 @@ A nova verificação de reversão da palavra passou na CI dedicada:
 - job `unit-tests`, conclusão `success`.
 
 A suíte agora contém 18 testes no total: 11 de prontidão/transcrição e 7 de palavras residuais/convenção de ordem. A CI confirma os testes e o bookkeeping automatizado; não confirma a interpretação geométrica da orientação do eixo.
+
+
+## Correção de escopo do teste de ordem
+
+A auditoria posterior identificou que o teste anterior aplicava a relação visual da figura L=3 a todos os comprimentos ímpares até 31. Isso extrapolava a evidência disponível: a figura diretamente inspecionada é apenas L=3. O teste foi corrigido para comparar as duas convenções somente em L=3 e para ambos os sinais.
+
+A identidade algébrica de reversão para palavras maiores continua verdadeira como operação sobre tuplas, mas não é apresentada como convenção geométrica confirmada pela figura. Para L>3, a orientação e a enumeração dos crossings permanecem pendentes de transcrição da construção geral.

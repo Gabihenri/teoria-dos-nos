@@ -1,3 +1,4 @@
+- [Etapa 583-CZ.3-AH.7.159 — obstrução no nível dos conjuntos de 99 elementos](etapa-583cz3ah7-159-obstrucao-noventa-e-nove-elementos-2026-12-17.md) — derivação e limiar candidato m=294; auditoria finita de 2.178 vetores submetida à CI, sem alegação de atingibilidade ou optimalidade.
 - [Etapa 583-CZ.3-AH.7.158 — obstrução no nível dos conjuntos de 98 elementos](etapa-583cz3ah7-158-obstrucao-noventa-e-oito-elementos-2026-12-17.md) — sete testes e auditoria de 2.178 vetores aprovados na CI inicial; serialização corrigida, aguardando reexecução para homologação definitiva.
 - [Decisão do título oficial — Opção E](decisao-titulo-estudo-2026-12-16.md) — escolha de Leandro Sabino dos Santos em 16/12/2026; sem alegação de originalidade e sem renomear o repositório/chat.
 - [Propostas de nome para o estudo](propostas-de-nome-do-estudo-2026-12-16.md) — seis títulos candidatos, critérios, recomendação e limites terminológicos; decisão final registrada no documento acima.

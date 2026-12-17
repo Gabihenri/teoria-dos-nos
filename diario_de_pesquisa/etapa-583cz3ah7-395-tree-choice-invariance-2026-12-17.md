@@ -51,3 +51,8 @@ CI [50061190584](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/500611
 CI de regressão AH.394 [50061190462](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50061190462): sucesso.
 
 Etapa homologada para a fixture AH.386 e para as oito árvores geradoras enumeradas.
+
+
+## CI final após diário e índice
+
+A execução final [50061307379](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50061307379) foi concluída com sucesso: verificador aprovado e cinco testes aprovados. A execução confirma as oito árvores geradoras e as oito reduções a (F_5). A regressão AH.394 também havia passado na execução [50061190462](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50061190462).

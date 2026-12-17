@@ -36,7 +36,7 @@ class TestOrientedTangleTranscription(unittest.TestCase):
         bad = OrientedTangle(t.tangle_id, t.boundary_order, (c,), t.arcs)
         self.assertTrue(any("overpair" in e for e in validate_tangle(bad)))
 
-    def test_rejects_invalid_sign(self):
+    def test_rejects_adjacent_overpair_halfedges(self):\n        t = valid()\n        c = Crossing("c1", ("a", "b", "c", "d"), ("a", "b"), 1)\n        bad = OrientedTangle(t.tangle_id, t.boundary_order, (c,), t.arcs)\n        self.assertTrue(any("opposite halfedges" in e for e in validate_tangle(bad)))\n    def test_rejects_invalid_sign(self):
         t = valid()
         c = Crossing("c1", ("a", "b", "c", "d"), ("a", "c"), 0)
         bad = OrientedTangle(t.tangle_id, t.boundary_order, (c,), t.arcs)

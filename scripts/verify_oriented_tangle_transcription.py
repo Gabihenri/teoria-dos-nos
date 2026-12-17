@@ -7,7 +7,7 @@ embedding, crossing signs, or Reidemeister moves from a source figure.
 from __future__ import annotations
 from dataclasses import dataclass
 
-Endpoint = tuple[str, str]  # ("crossing_id", "halfedge_id") or ("port", "port_id")
+Endpoint = tuple[str, str]  # ("crossing", "globally_unique_halfedge_id") or ("port", "port_id")
 
 @dataclass(frozen=True)
 class Crossing:

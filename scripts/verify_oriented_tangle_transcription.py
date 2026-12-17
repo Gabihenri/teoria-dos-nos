@@ -40,6 +40,7 @@ def validate_tangle(tangle: OrientedTangle) -> list[str]:
         errors.append("crossing ids must be nonempty and unique")
     ports = set(tangle.boundary_order)
     halfedges: set[Endpoint] = set()
+    halfedge_by_label: dict[str, Endpoint] = {}
     for c in tangle.crossings:
         if len(c.cyclic_order) != 4 or len(set(c.cyclic_order)) != 4:
             errors.append(f"{c.crossing_id}: cyclic order must contain four distinct halfedges")
@@ -50,6 +51,9 @@ def validate_tangle(tangle: OrientedTangle) -> list[str]:
         if c.sign not in (-1, 1):
             errors.append(f"{c.crossing_id}: crossing sign must be +1 or -1")
         for h in c.cyclic_order:
+            if h in halfedge_by_label:
+                errors.append(f"halfedge label {h} must be globally unique")
+            halfedge_by_label[h] = (c.crossing_id, h)
             halfedges.add((c.crossing_id, h))
     if len(halfedges) != 4 * len(tangle.crossings):
         errors.append("crossing halfedge labels are not globally unique")
@@ -64,9 +68,11 @@ def validate_tangle(tangle: OrientedTangle) -> list[str]:
         for endpoint in (arc.source, arc.target):
             kind, identifier = endpoint
             if kind == "crossing":
-                if endpoint not in halfedges:
-                    errors.append(f"{arc.arc_id}: references unknown crossing halfedge {endpoint}")
-                used[endpoint] = used.get(endpoint, 0) + 1
+                if identifier not in halfedge_by_label:
+                    errors.append(f"{arc.arc_id}: references unknown crossing halfedge {identifier}")
+                else:
+                    normalized = halfedge_by_label[identifier]
+                    used[normalized] = used.get(normalized, 0) + 1
             elif kind == "port":
                 if identifier not in ports:
                     errors.append(f"{arc.arc_id}: references unknown boundary port {identifier}")

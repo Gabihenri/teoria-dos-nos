@@ -72,3 +72,13 @@ Esta etapa produz a apresentação celular exata do espaço quociente e as palav
 A etapa considera superfícies compactas conexas, finitamente apresentadas por complexos CW poligonais. A escolha da árvore geradora não é canônica: apresentações distintas podem representar o mesmo grupo.
 
 AH.7.382 deverá construir, sob hipóteses explícitas, o produto livre amalgamado das apresentações dos operandos, identificando as palavras dos laços de fronteira segundo o mapa de colagem. O resultado deverá ser comparado com a apresentação extraída diretamente do complexo quociente.
+
+
+## Homologação computacional
+
+- [CI 50052239762](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50052239762) — sucesso na primeira execução completa do verificador e dos testes.
+- [CI 50052261488](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50052261488) — sucesso após correção da orientação das palavras de fronteira.
+- [CI 50052294577](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50052294577) — sucesso com o diário e o índice mestre presentes.
+- Cinco testes automatizados aprovados. O verificador também concluiu os cinco exemplos de referência.
+
+**Homologação limitada:** a CI valida a extração da apresentação celular e os cálculos racionais de (H_1) nos fixtures incluídos. Não valida um algoritmo geral de simplificação de grupos nem a construção completa de produtos livres amalgamados.

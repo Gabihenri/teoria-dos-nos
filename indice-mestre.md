@@ -1,3 +1,4 @@
+- **Contextualização histórica:** [história da Teoria dos Nós](literatura/contextualizacao-historica-teoria-dos-nos.md) — roteiro historiográfico inicial, com cronologia, fontes e protocolo de pesquisa para o futuro livro.
 ## Catálogo visual
 
 - [Catálogo visual](catalogo-visual/README.md) — inventário inicial, padrão de metadados, ferramentas e critérios de reprodução para diagramas de nós, tangles, grafos e figuras.

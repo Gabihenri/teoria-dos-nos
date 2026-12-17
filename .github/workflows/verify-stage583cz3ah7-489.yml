@@ -1,0 +1,48 @@
+name: Verify Stage 583-CZ.3-AH.7.489 Bivariate Boundary Generating Function
+run-name: AH.7.489 bivariate boundary generating function
+on:
+  push:
+    branches: [main]
+    paths:
+      - "fundamentals/proposition-bivariate-boundary-generating-function.md"
+      - "scripts/verify_stage583cz3ah7_489_bivariate_boundary_generating_function.py"
+      - "scripts/tests/test_stage583cz3ah7_489_bivariate_boundary_generating_function.py"
+      - "scripts/verify_stage583cz3ah7_488_structural_boundary_swap.py"
+      - ".github/workflows/verify-stage583cz3ah7-489.yml"
+  workflow_dispatch:
+concurrency:
+  group: ah489-bivariate-boundary-generating-function
+  cancel-in-progress: true
+permissions:
+  contents: read
+jobs:
+  bivariate-generating-function:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Audit bivariate boundary generating functions
+        run: python scripts/verify_stage583cz3ah7_489_bivariate_boundary_generating_function.py > result.json
+      - name: Publish result summary
+        run: |
+          python - <<'PY'
+          import json, os
+          d=json.load(open("result.json",encoding="utf-8"))
+          lines=["## AH.7.489 — bivariate boundary generating function",
+                 f"- Valid directed exchanges: {d['valid_directed_exchanges']}",
+                 f"- Incidence classes: {d['incidence_class_count']}",
+                 f"- Distinct joint boundary pairs: {d['distinct_joint_boundary_pairs_summed_over_classes']}",
+                 f"- Identity: {d['generating_identity']}"]
+          with open(os.environ["GITHUB_STEP_SUMMARY"],"a",encoding="utf-8") as f:
+              f.write("\n".join(lines)+"\n")
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ah489-bivariate-boundary-generating-function
+          path: result.json
+          if-no-files-found: error
+      - name: Run AH.489 unit tests
+        run: python scripts/tests/test_stage583cz3ah7_489_bivariate_boundary_generating_function.py -v

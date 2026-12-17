@@ -32,10 +32,18 @@ Arquivos:
 
 A decomposição é uma identidade aritmética exata dos termos registrados para uma correspondência finita. Ela pode localizar quais parcelas numéricas diferem, mas não identifica por si só mecanismo causal, interpretação topológica, nem lei estrutural universal. A conclusão dependerá da CI integral e ficará restrita ao censo AH.429, à bijeção AH.450 e às duas árvores examinadas.
 
-## Estado
+## Resultado e homologação computacional
 
-Implementação, testes e workflow publicados. A CI integral está em andamento; nenhum resultado da decomposição bruta é considerado homologado até o cálculo e todos os testes terminarem com sucesso.
+A execução integral AH.454 reconstruiu os quatro cenários assinados em cada lado e conferiu os resíduos com a definição de AH.429. Na chave excepcional (-1,+1), os termos são:
 
+- Par com aresta (0,1): valor conjunto 122; valor isolado da aresta perturbada 127; valor isolado da companheira (1,3) 125; base 124. Portanto, `122 - 127 - 125 + 124 = -6`.
+- Par com aresta (2,3): valor conjunto 122; valor isolado da aresta perturbada 119; valor isolado da companheira (1,3) 125; base 124. Portanto, `122 - 119 - 125 + 124 = +2`.
+
+Os outros três cenários alinhados têm resíduos iguais entre os lados. A diferença excepcional de oito unidades decorre, aritmeticamente, da diferença entre os valores isolados 127 e 119 da aresta perturbada; os termos conjunto, companheira e base coincidem neste cenário. Isso identifica a parcela numérica divergente, sem estabelecer mecanismo causal.
+
+**CI integral aprovada:** [run 50100370548](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50100370548), commit `9cca90a273a7e17f4a62aabf108bf9f87824251f`; cálculo principal e três testes unitários concluídos com sucesso. Uma execução posterior, acionada por atualização somente dos testes, permanece em andamento e será observada separadamente.
+
+**Estado: homologada computacionalmente**, restrita aos registros AH.428/AH.429 e à correspondência finita AH.450 com companheira (1,3). Não demonstra causalidade, propriedade topológica geral nem invariância universal.
 
 ## Ajuste de desempenho durante a validação
 

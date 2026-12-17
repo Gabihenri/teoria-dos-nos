@@ -39,7 +39,7 @@ def multiply_x(a: PolyX, b: PolyX) -> PolyX:
     return clean(out)
 
 def seed_smoothing_polynomial() -> PolyX:
-    return {-1: -1, 5: -1}
+    return {1: -1, 5: -1}
 
 def skein_defect() -> PolyX:
     return multiply_x({1: 1, -1: -1}, seed_smoothing_polynomial())

@@ -1,3 +1,4 @@
+- AH.7.501 — **em CI**: codificação lossless por órbitas de reversão; guarda triângulo superior nas classes fixas e um representante por par reverso; reconstrução exata e comparação real JSON/gzip.
 - AH.7.500 — **em CI**: classificação analítica das oito assinaturas por (α,β,γ)∈{0,1}³, união 6−α−β−γ; reversão troca α↔β. Verificador audita as oito classes e a transposição exata dos histogramas.
 - AH.7.499 — **homologada** nas CIs `50126231889` e `50126312286`: reconstrução exata de 828.696 trocas em 8 classes; ranking esparso reduz JSON de 3.443 para 1.344 B (−61,0%) e gzip de 1.248 para 904 B (−27,6%); artefato `17150126373`.
 - AH.7.498 — **homologada** na CI `50125918798`: ranking combinádico de histogramas esparsos, com 2.345 casos exaustivos de teste; artefato `17150270895`. Aplicação ao censo real em AH.499.

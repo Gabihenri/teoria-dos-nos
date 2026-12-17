@@ -172,3 +172,16 @@ Foram acrescentados cinco testes adversariais de entrada malformada. Foi criado 
 - uma checagem de que o template deliberadamente vazio é rejeitado em `--require-complete`.
 
 **Estado:** arquivos publicados; a execução CI correspondente ainda precisa ser observada. Mesmo se passar, o workflow valida robustez do software e bookkeeping, não a topologia dos diagramas nem a validade geométrica de R3/R1/R2.
+
+
+## Extensão algorítmica da contabilidade do colapso G2
+
+O verificador `scripts/verify_g2_residual_word_collapse.py` já cobria (L=3,5,7,9) e os dois sinais. Foi acrescentada uma suíte separada `scripts/test_g2_residual_word_collapse.py` para:
+- testar ambos os espelhamentos de sinal;
+- varrer todos os comprimentos ímpares de 3 a 31;
+- conferir as palavras finais explícitas para (L=9);
+- rejeitar comprimentos pares, comprimentos menores que 3 e entradas excepcionais não homogêneas.
+
+A CI dedicada foi ampliada para executar também essa suíte e para disparar em PRs que alterem o verificador/testes de palavras.
+
+**Interpretação matemática:** isso testa a consequência combinatória da construção descrita na Proposição 5.12(G2): retirar os dois crossings extremos deixa (L-2); a inserção do par RII restaura (L), com (L-1) sinais (s) e um sinal (-s). Não modela a posição planar, os fios, os over/under ou os discos de suporte; logo, não certifica R3/R1/R2.

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""AH.7.411: coherence of composed Nielsen certificates across the tree graph."""
+"""AH.7.411: coherence of full source-to-target Nielsen maps on the tree graph."""
 import importlib.util
 from collections import defaultdict
 from pathlib import Path
@@ -17,21 +17,90 @@ def _load(name, filename):
 AH410 = _load("ah7410", "verify_stage583cz3ah7_410_global_nielsen_certificates.py")
 AH407 = AH410.AH407
 AH406 = AH410.AH406
+AH405 = AH406.AH405
+AH404 = AH406.AH404
+
+
+def _matrix_lift_operations(reduction_operations):
+    """Translate the exact AH.406 inverse row-reduction lift into Nielsen moves."""
+    result = []
+    for operation in reversed(reduction_operations):
+        kind = operation["kind"]
+        if kind == "swap":
+            result.append({"kind": "swap", "i": operation["i"], "j": operation["j"]})
+        elif kind == "sign":
+            result.append({"kind": "invert", "i": operation["i"]})
+        else:
+            result.append({
+                "kind": "right_multiply",
+                "target": operation["target"],
+                "source": operation["source"],
+                "power": -operation["multiple"],
+            })
+    return result
 
 
 def verify():
-    base = AH406.verify()
+    base = AH404.verify()
+    graph = AH404.AH402.verify()
+    records = {
+        tuple(record["tree_edges"]): record
+        for record in AH404.AH401.verify()["tree_records"]
+    }
+    data = base["tree_abelianization_data"]
     certificates = AH410.verify()["certificates"]
+    transitions = {
+        (item["source_tree_index"], item["target_tree_index"]): item
+        for item in base["adjacent_transition_data"]
+    }
+    certificate_by_pair = {
+        (item["source_tree_index"], item["target_tree_index"]): item
+        for item in certificates
+    }
+
     edges = {}
     adjacency = defaultdict(list)
-    for transition, certificate in zip(base["transitions"], certificates):
-        pair = (transition["source_tree_index"], transition["target_tree_index"])
-        if pair in edges:
-            raise AssertionError(f"duplicate directed edge {pair}")
-        edges[pair] = (transition, certificate)
+    for pair, transition in transitions.items():
+        source_tree = tuple(graph["maximal_trees"][pair[0]])
+        target_tree = tuple(graph["maximal_trees"][pair[1]])
+        source_record, target_record = records[source_tree], records[target_tree]
+        source_names = source_record["survivor_names"]
+        target_names = target_record["survivor_names"]
+        source_words = [
+            tuple(source_record["survivor_cellular_images"][name])
+            for name in source_names
+        ]
+        target_words = [
+            tuple(target_record["survivor_cellular_images"][name])
+            for name in target_names
+        ]
+        source_matrix = data[str(list(source_tree))]["abelianization_matrix_rows"]
+        target_matrix = data[str(list(target_tree))]["abelianization_matrix_rows"]
+        relative = AH405._matmul(
+            target_matrix, AH405._inverse_unimodular(source_matrix)
+        )
+        reduction = AH405._factor_row_operations(relative)
+        lift_path = _matrix_lift_operations(reduction)
+        candidate = AH406._candidate_lift(source_words, reduction)
+        if AH407._key(candidate) != AH407._key(transition["candidate_words"]):
+            raise AssertionError(f"matrix lift does not reproduce AH.406 candidate on {pair}")
+        cert_path = certificate_by_pair[pair]["path"]
+        full_path = lift_path + cert_path
+        state = AH407._key(source_words)
+        for operation in full_path:
+            state = AH407._apply_move(state, operation)
+        if state != AH407._key(target_words):
+            raise AssertionError(f"full source-to-target replay failed on {pair}")
+        edges[pair] = {
+            "source_words": AH407._key(source_words),
+            "target_words": AH407._key(target_words),
+            "path": full_path,
+            "matrix_lift_moves": len(lift_path),
+            "candidate_to_target_moves": len(cert_path),
+        }
         adjacency[pair[0]].append(pair[1])
 
-    vertices = sorted({v for edge in edges for v in edge})
+    vertices = sorted({v for pair in edges for v in pair})
     path_counts = defaultdict(int)
     endpoint_states = defaultdict(set)
     paths_examined = 0
@@ -41,21 +110,19 @@ def verify():
     def walk(start, current, state, route):
         nonlocal paths_examined, edge_compositions_checked, max_path_edges
         for nxt in sorted(adjacency[current]):
-            transition, certificate = edges[(current, nxt)]
-            source_words = AH407._key(transition["candidate_words"])
-            target_words = AH407._key(transition["target_words"])
+            edge = edges[(current, nxt)]
             if state is None:
-                state = source_words
-            if state != source_words:
+                state = edge["source_words"]
+            if state != edge["source_words"]:
                 raise AssertionError(
-                    f"intermediate tuple mismatch before edge {current}->{nxt} "
+                    f"canonical basis mismatch before edge {current}->{nxt} "
                     f"along route {route}"
                 )
             next_state = state
-            for operation in certificate["path"]:
+            for operation in edge["path"]:
                 next_state = AH407._apply_move(next_state, operation)
-            if next_state != target_words:
-                raise AssertionError(f"edge replay failed on {current}->{nxt}")
+            if next_state != edge["target_words"]:
+                raise AssertionError(f"composed edge replay failed on {current}->{nxt}")
             edge_compositions_checked += 1
             next_route = route + [nxt]
             paths_examined += 1
@@ -80,7 +147,7 @@ def verify():
         {
             "source_tree_index": pair[0],
             "target_tree_index": pair[1],
-            "distinct_directed_paths": count,
+            "directed_paths": count,
             "unique_endpoint_tuple": len(endpoint_states[pair]) == 1,
         }
         for pair, count in sorted(path_counts.items())
@@ -88,19 +155,20 @@ def verify():
     return {
         "directed_edges": len(edges),
         "vertices": len(vertices),
+        "full_edge_maps_verified": len(edges),
         "composed_paths_examined": paths_examined,
         "edge_compositions_checked": edge_compositions_checked,
         "source_target_pairs_reached": len(pairs),
-        "pairs_with_multiple_routes": sum(x["distinct_directed_paths"] > 1 for x in pairs),
+        "pairs_with_multiple_routes": sum(x["directed_paths"] > 1 for x in pairs),
         "all_routes_agree_exactly": not ambiguous,
-        "maximum_number_of_edges_in_route": max_path_edges,
+        "maximum_edges_in_route": max_path_edges,
         "pairs": pairs,
         "scope": (
-            "Checks every directed path in the finite AH.406 transition DAG using the "
-            "AH.410 Nielsen certificates. Each edge must start at the exact intermediate "
-            "tuple produced by the preceding edge, and all routes with the same endpoints "
-            "must produce the same reduced free-word tuple. This is a finite coherence "
-            "check for the examined graph, not a classification of all presentations."
+            "Each edge map includes both stages: the AH.406 matrix-factorization lift "
+            "from the canonical source-tree tuple to its candidate tuple, followed by "
+            "the AH.410 Nielsen certificate from that candidate to the canonical target "
+            "tuple. All directed routes are composed and compared as reduced free-word "
+            "tuples. This is a finite coherence check for the examined graph only."
         ),
     }
 

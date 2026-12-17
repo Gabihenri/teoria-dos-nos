@@ -36,6 +36,27 @@ class TestTangleDiskPlanarity(unittest.TestCase):
         errors = validate_disk_planarity(bad)
         self.assertTrue(any("genus" in error for error in errors), errors)
 
+
+    def test_rejects_mirrored_crossing_rotation_with_fixed_boundary_orientation(self):
+        t = planar_star()
+        mirrored = Crossing(
+            "c1", ("a", "d", "c", "b"), ("a", "c"), 1
+        )
+        bad = OrientedTangle(t.tangle_id, t.boundary_order, (mirrored,), t.arcs)
+        errors = validate_disk_planarity(bad)
+        self.assertTrue(any("genus" in error for error in errors), errors)
+
+    def test_accepts_global_mirror_when_boundary_order_is_reversed_too(self):
+        t = planar_star()
+        mirrored = Crossing(
+            "c1", ("a", "d", "c", "b"), ("a", "c"), 1
+        )
+        reversed_boundary = tuple(reversed(t.boundary_order))
+        mirrored_tangle = OrientedTangle(
+            t.tangle_id, reversed_boundary, (mirrored,), t.arcs
+        )
+        self.assertEqual(validate_disk_planarity(mirrored_tangle), [])
+
     def test_requires_valid_oriented_transcription_first(self):
         t = planar_star()
         bad = OrientedTangle(t.tangle_id, ("N", "E", "S", "N"), t.crossings, t.arcs)

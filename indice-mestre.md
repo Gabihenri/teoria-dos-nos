@@ -1,4 +1,4 @@
-- AH.7.498 — ranking combinádico de histogramas esparsos: codificação reversível do suporte e das multiplicidades; verificador, testes e workflow registrados; CI pendente. Aplicação aos dados reais ainda não medida.
+- AH.7.498 — **homologada** na CI `50125918798`: ranking combinádico de histogramas esparsos, com 2.345 casos exaustivos de teste; artefato `17150270895`. Método aprovado; aplicação ao censo real e economia efetiva ainda não medidas.
 - AH.7.497 — **homologada** na CI `50125565269`: limite inferior `ceil(log2 N)` para códigos binários injetivos de comprimento fixo; codificação mista atinge o limite em caixas finitas; artefato `17148582777`.
 - AH.7.496 — **homologada** na CI `50125314720`: codificação mista bijetiva em caixas finitas; verificador, testes e artefato `17150630147` aprovados.
 - AH.7.495 — **homologada** na CI `50125199968`: injetividade radix sob `0≤x<B`, aplicação ao censo AH.492, verificador, testes e artefato `17148817763` aprovados.

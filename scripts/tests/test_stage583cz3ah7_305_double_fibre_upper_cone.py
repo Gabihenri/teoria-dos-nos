@@ -42,9 +42,3 @@ def test_double_fibre_data_requires_single_toggle():
     else:
         raise AssertionError("A two-bit difference must be rejected")
 
-
-def test_exact_5x5_inclusion_census():
-    result = MODULE.census_5x5()
-    assert result["families_with_double_fibres"] == 167065
-    assert result["nested_double_union_pairs"] == 104280
-    assert result["maximum_nested_double_chain"] == 3

@@ -24,7 +24,6 @@ def validate(data: object) -> list[str]:
 
     errors: list[str] = []
     crossing_ids = [c.get("id") for c in crossings if isinstance(c, dict)]
-    crossing_ids = [c.get("id") for c in crossings if isinstance(c, dict)]
     if len(crossing_ids) != len(crossings) or not all(
         isinstance(x, str) and x.strip() for x in crossing_ids
     ):

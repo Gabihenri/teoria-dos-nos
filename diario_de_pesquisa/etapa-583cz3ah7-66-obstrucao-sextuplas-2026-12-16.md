@@ -1,7 +1,7 @@
 # Etapa 583-CZ.3-AH.7.66 — obstrução no nível das sêxtuplas
 
 **Data:** 16/12/2026  
-**Estado:** LIMITE ESTRUTURAL DEMONSTRADO; AUDITORIA PARAMÉTRICA IMPLEMENTADA; CI PENDENTE.
+**Estado:** LIMITE ESTRUTURAL DEMONSTRADO; AUDITORIA PARAMÉTRICA EXECUTADA; CI APROVADA (run 49941313446).
 
 ## 1. Configuração
 
@@ -121,7 +121,7 @@ São limites superiores, não máximos atingidos.
 
 ## 7. Auditoria e ressalvas
 
-O script enumera todas as combinações inteiras não negativas q,t,u,v,w com soma ≤m, verificando a desigualdade de déficit. A rotina de auditoria do workflow vai até m=30; os testes unitários verificam a grade até m=14 e a comparação dos déficits até m=60.
+O script enumera todas as combinações inteiras não negativas q,t,u,v,w com soma ≤m, verificando a desigualdade de déficit. A rotina de auditoria do workflow foi executada até m=30; os testes unitários verificaram a grade até m=14 e a comparação dos déficits até m=60. A execução GitHub Actions 49941313446 terminou com conclusão success: os testes passaram, a auditoria paramétrica passou e o certificado `ah766-sextuple-obstruction` foi publicado (artifact 17063838733; SHA-256 `4fe33bef2644b5be834ba0165d703bb76a299ac443b81963c318e3578532679e`).
 
 Não há alegação de sharpness, classificação dos extremizadores ou prova de que os ciclos sejam maximizadores para m≥5.
 

@@ -212,3 +212,12 @@ Foi identificada e registrada uma diferença aparente de escrita entre duas repr
 Para (L=3), as palavras são reversas uma da outra. Isso é compatível com a leitura do mesmo twist a partir de extremidades opostas, mas **não autoriza** afirmar que a ordem linear é intrinsecamente irrelevante: é necessário fixar a orientação do eixo do twist/ordem dos crossings antes de comparar palavras para (L>3).
 
 Foi adicionado um teste de regressão que, para ambos os sinais e todo (L) ímpar de 3 a 31, verifica a relação de reversão entre a convenção algorítmica e a convenção de escrita da figura. O teste verifica a transformação de palavras sob reversão; não prova que as figuras completas sejam isotópicas nem fixa a orientação geométrica do eixo.
+
+
+### CI da auditoria de ordem
+
+A nova verificação de reversão da palavra passou na CI dedicada:
+- run `50158766138`, execução #5;
+- job `unit-tests`, conclusão `success`.
+
+A suíte agora contém 18 testes no total: 11 de prontidão/transcrição e 7 de palavras residuais/convenção de ordem. A CI confirma os testes e o bookkeeping automatizado; não confirma a interpretação geométrica da orientação do eixo.

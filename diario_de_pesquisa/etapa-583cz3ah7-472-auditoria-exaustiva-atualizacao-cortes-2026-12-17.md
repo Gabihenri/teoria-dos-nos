@@ -69,4 +69,4 @@ A demonstração abstrata é AH.471. AH.472 verifica exaustivamente o domínio d
 
 ## Homologação
 
-Pendente de cálculo integral, artefato e CI verde.
+**Homologada** na CI `50111315871`: cálculo integral concluído, artefato `ah472-all-exchange-cut-updates` publicado e três testes unitários aprovados. A auditoria confirmou as 1.860.912 testemunhas sem divergências.

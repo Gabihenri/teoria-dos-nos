@@ -35,3 +35,14 @@ Em cada etapa, comparar os quatro portos, a ordem cíclica e a assinatura de ent
 Não marcar G1 como certificado até que existam simultaneamente: imagem-fonte legível arquivada com proveniência; transcrição completa e revisável; mapa planar consistente; certificados dos bigons específicos; sequência RII/R1 com diagramas intermediários; comparação explícita dos quatro portos orientados; revisão independente figura→transcrição.
 
 **Bloqueio atual:** a imagem-fonte está localizada no PDF (páginas 41–42), mas ainda falta uma transcrição digital revisável e validada figura→dados para L=3. O próximo passo é converter os esquemas da fonte em registros explícitos, mantendo unknown nos detalhes não determinados; não inventar um PD.
+
+
+## 7. Limite da fonte para a instância L=3
+
+A reinspeção direta dos painéis oficiais G1_1–G1_6b estabeleceu que G1_2 representa a máquina genérica com o bloco residual Z opaco. O desenho não especifica a composição interna de Z nem uma expansão particular com três crossings. Logo, não existe base documental para atribuir crossing IDs ou rotações cíclicas a uma instância L=3 específica dos autores.
+
+O trabalho deve prosseguir em duas camadas:
+1. **Máquina genérica:** preservar Z como caixa opaca e transcrever apenas portas, clasps esquemáticos, orientações e afirmações explicitamente legíveis.
+2. **Exemplo auxiliar L=3:** somente se for útil, construir um Z concreto como exemplo independente, rotulado como construção nossa e não como transcrição da figura nem como prova da afirmação uniforme para todo Z.
+
+O protocolo de aceitação de G1 não pode ser relaxado. Uma construção auxiliar não substitui a prova para Z arbitrário.

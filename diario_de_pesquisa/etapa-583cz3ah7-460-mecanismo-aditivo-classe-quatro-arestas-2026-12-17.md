@@ -23,9 +23,19 @@ Se, para todas as perturbações admissíveis consideradas, a família completa 
 
 O verificador reconstrói todas as árvores geradoras e seus coeficientes de sensibilidade a partir da identidade exata AH.456. Para cada uma das quatro arestas e cada \(\delta\in\{-3,-2,-1,+1,+2,+3\}\), confere a família completa de MSTs, a exclusão da aresta de todas as MSTs, o coeficiente unitário e o deslocamento de todos os escores secundários.
 
-## Resultado esperado, ainda não homologado
+## Resultado exato produzido pelo cálculo
 
-A motivação é a resposta observada no artefato AH.457: custo MST 15, duas MSTs, escores secundários \(124+\delta\) e \(132+\delta\), com mínimo secundário \(124+\delta\) e multiplicidade 1. A AH.460 foi criada para verificar diretamente o mecanismo em vez de inferi-lo apenas a partir dos mínimos.
+Para cada uma das quatro arestas e para todos os seis incrementos admissíveis, o verificador confirmou:
+
+- a família completa de MSTs permanece exatamente a mesma;
+- as duas MSTs continuam com custo primário 15;
+- a aresta perturbada está ausente de ambas as MSTs;
+- os dois coeficientes de sensibilidade secundária são ([1,1]);
+- os dois escores secundários deslocam-se de ([124,132]) para ([124+\delta,132+\delta]).
+
+Logo, o mínimo secundário é exatamente (124+\delta), com multiplicidade 1, em todos os 24 casos (4 arestas × 6 incrementos). Esse cálculo fornece uma explicação combinatória precisa para a classe numérica comum.
+
+**Situação:** cálculo e artefato JSON concluídos na CI `50105518450`; os testes unitários ainda estavam em execução na última consulta. A etapa não está homologada até o encerramento verde da CI.
 
 ## Limites
 

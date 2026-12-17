@@ -1,3 +1,5 @@
+- AH.7.494 — comparação empírica de bytes JSON/CSV e gzip para representações bivariada, Laurent e radix; CI pendente.
+- AH.7.493 — custo ideal de chaves em largura fixa (CI em andamento na última consulta): comparação 8 bits bivariada vs. 7 bits radix, economia teórica de 348 bits; não extrapolar para formatos reais.
 - AH.7.493 — custo ideal das chaves em largura fixa: 8 bits por par bivariado contra 7 bits por chave radix no suporte observado; economia de 348 bits (43,5 bytes equivalentes), sem alegar redução em arquivos/formatos; CI pendente.
 - AH.7.492 — **homologada** na CI `50123266757`: 828.696 trocas válidas, 348 chaves, `B=10`, expoente máximo 93, decodificação e multiplicidades preservadas sem colisões; artefato inspecionado e testes aprovados.
 - AH.7.491 — **homologada** na CI `50122885177`: testemunha explícita de dois polinômios bivariados distintos com a mesma projeção Laurent; 88 fibras multivaloradas, máximo de cinco pares; artefato baixado e três testes aprovados.

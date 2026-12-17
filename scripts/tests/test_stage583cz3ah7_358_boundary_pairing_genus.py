@@ -15,7 +15,7 @@ def test_all_24_boundary_bijections_are_classified():
 
 def test_planar_matching_has_genus_zero():
     l=M.four_dart_patch("l"); r=M.four_dart_patch("r")
-    s=M.glue_two_four_dart_patches(l,r,list(zip(l["boundary"],r["boundary"])))
+    s=M.glue_two_four_dart_patches(l,r,list(zip(l["boundary"],list(reversed(r["boundary"])))))
     assert s["genus"]==0 and s["F_boundary"]==4
 
 

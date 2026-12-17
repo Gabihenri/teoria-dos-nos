@@ -1,0 +1,26 @@
+name: Verify Stage 583-CZ.3-AH.7.337 Upper Fibre Decomposition
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/verify_stage583cz3ah7_337_upper_fibre_decomposition.py"
+      - "scripts/tests/test_stage583cz3ah7_337_upper_fibre_decomposition.py"
+      - ".github/workflows/verify-stage583cz3ah7-337.yml"
+      - "diario_de_pesquisa/etapa-583cz3ah7-337-upper-fibre-decomposition-2026-12-17.md"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  exact-fibre-decomposition:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify upper fibre decomposition
+        run: python scripts/verify_stage583cz3ah7_337_upper_fibre_decomposition.py
+      - name: Run tests
+        run: |
+          python -m pip install pytest
+          pytest -q scripts/tests/test_stage583cz3ah7_337_upper_fibre_decomposition.py

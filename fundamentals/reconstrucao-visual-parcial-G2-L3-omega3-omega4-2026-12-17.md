@@ -93,3 +93,10 @@ A prancha é uma ilustração topológica, não um diagrama combinatório codifi
 ### Correção de rastreabilidade
 
 A referência visual primária agora é a prancha completa do PDF, página impressa 46, e não a suposição de que os arquivos `omega_1.png` e `omega_5.png` tenham sido inspecionados separadamente. Esta revisão substitui a pendência anterior de localizar tais arquivos para fins de compreender a sequência ilustrada; não substitui a transcrição combinatória ainda ausente.
+
+
+## Artefato de trabalho para transcrição combinatória
+
+Criado `data/g2_L3_tangle_transcription.template.json`. O arquivo fixa quatro estágios abstratos e três blocos de movimentos conforme a prancha, mas deixa vazios os crossings, semiarcos, incidências e discos de suporte. Campos não determinados pela imagem permanecem explicitamente como `UNASSIGNED`/listas vazias. Os campos `verified` permanecem falsos.
+
+O template impede que a sequência textual da fonte seja confundida com um certificado computacional. Para promovê-lo, será necessário transcrever a imersão planar e provar que cada suporte local contém exatamente o padrão de R3, R1 ou R2 correspondente, mantendo a fronteira fixa.

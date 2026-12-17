@@ -66,6 +66,48 @@ class G2L3ReadinessTests(unittest.TestCase):
         self.assertTrue(any("geometric certificate incomplete" in error
                             for error in validate(data, require_complete=True)))
 
+    def _complete_fixture(self):
+        data = copy.deepcopy(self.base)
+        crossing = {
+            "id": "c1",
+            "sign": "+",
+            "cyclic_half_edges": ["a", "b", "c", "d"],
+            "over_strand": "a-c",
+            "oriented_half_edges": ["a", "b", "c", "d"],
+            "local_disk": "D1",
+        }
+        for stage in data["stages"]:
+            stage["crossings"] = [copy.deepcopy(crossing)]
+        for move in data["move_certificates"]:
+            move["verified"] = True
+            move["support_disks"] = [f'{move["id"]}-disk-{i}' for i in range(move["multiplicity"])]
+        return data
+
+    def test_duplicate_crossing_ids_rejected_in_complete_mode(self):
+        data = self._complete_fixture()
+        data["stages"][1]["crossings"][0]["id"] = "c1"
+        errors = validate(data, require_complete=True)
+        self.assertTrue(any("geometric certificate incomplete" in e for e in errors))
+
+    def test_repeated_half_edge_rejected_in_complete_mode(self):
+        data = self._complete_fixture()
+        data["stages"][0]["crossings"][0]["cyclic_half_edges"] = ["a", "a", "c", "d"]
+        data["stages"][0]["crossings"][0]["oriented_half_edges"] = ["a", "a", "c", "d"]
+        errors = validate(data, require_complete=True)
+        self.assertTrue(any("geometric certificate incomplete" in e for e in errors))
+
+    def test_malformed_nested_half_edge_does_not_crash(self):
+        data = self._complete_fixture()
+        data["stages"][0]["crossings"][0]["cyclic_half_edges"] = [["nested"], "b", "c", "d"]
+        errors = validate(data, require_complete=True)
+        self.assertTrue(any("geometric certificate incomplete" in e for e in errors))
+
+    def test_empty_support_disk_identifier_rejected(self):
+        data = self._complete_fixture()
+        data["move_certificates"][0]["support_disks"] = ["" , ""]
+        errors = validate(data, require_complete=True)
+        self.assertTrue(any("geometric certificate incomplete" in e for e in errors))
+
     def test_duplicate_stage_id_is_rejected(self):
         data = copy.deepcopy(self.base)
         data["stages"][1]["id"] = "S0"

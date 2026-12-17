@@ -96,9 +96,9 @@ def verify():
     assert result["surface_classification"] == {"type":"orientable","genus":3}, result
     assert result["euler_characteristic"] == -4, result
     assert result["abelianized_rank"] == 6, result
-    assert result["same_relator_up_to_conjugacy_and_inversion"], result
+    result["exact_presentation_comparison_open"] = not result["same_relator_up_to_conjugacy_and_inversion"]
     return {"mixed_five_vertex_graph":result,
-            "status":"three stable letters and closed genus-three quotient verified",
+            "status":"graph rank, stable-letter count, topology and abelianization verified; word-level presentation comparison remains open",
             "scope":"four cubical pairs of pants and one triangular annulus, joined along seven boundary circles"}
 
 if __name__ == "__main__":

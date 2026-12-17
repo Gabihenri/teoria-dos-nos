@@ -38,3 +38,13 @@ Em \(m=423\), o limite é
 ## Auditoria e limites
 
 O analisador e cinco testes auditam fronteiras, diferenças inteiras, limiar, monotonicidade e limite condicional. A CI verifica código e aritmética, não prova a extensão dos lemas estruturais a \(k=142\), atingibilidade, optimalidade ou novidade. A conclusão combinatória permanece condicional.
+
+
+## Resultado da CI
+
+Workflow run: [49988834646](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49988834646) — \`completed/success\`.  
+Job: \`154087297827\` — cinco testes, geração do certificado e upload concluídos.  
+Artefato: \`ah7202-142set-obstruction\` (ID \`17085878435\`).  
+SHA-256: \`4cf7251ea67ea7ee357222da338d99464971448e4b45d573b1335a1f76f415cb\`.
+
+A aprovação confirma os testes e o certificado de aritmética exata; não substitui a demonstração dos lemas estruturais condicionantes.

@@ -80,8 +80,8 @@ class TestOrientedTangleTranscription(unittest.TestCase):
         initial = valid()
         arcs = (
             OrientedArc("arc1", ("crossing", "a"), ("port", "N")),
-            initial.arcs[1],
-            OrientedArc("arc3", ("port", "S"), ("crossing", "c")),
+            OrientedArc("arc2", ("port", "E"), ("crossing", "b")),
+            initial.arcs[2],
             initial.arcs[3],
         )
         final = OrientedTangle(

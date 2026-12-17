@@ -175,3 +175,11 @@ A conjectura AH.7.286 fica, portanto, promovida a teorema sobre a sequência de 
 - Certificado: `artifacts/ah7287-linear-threshold-proof.json`
 
 A CI audita identidades, casos-base, polinômios de positividade, desigualdade indutiva e exemplos exatos adicionais. A CI é verificação computacional auxiliar; a demonstração é o argumento analítico acima.
+
+## CI e homologação
+- Execuções iniciais `50010810466` e `50010818759` falharam em um teste de escopo textual: a asserção procurava a frase "all integers k>=3", enquanto o certificado usava "For every integer k>=3". Os outros sete testes passaram; o teste falho não indicou erro matemático.
+- A asserção foi corrigida no commit `cd5bcb358388360c55bcff18384db20dee304075`.
+- [CI final `50010880992`](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50010880992) — sucesso; oito testes, geração e upload do certificado.
+- Artefato: `ah7287-linear-threshold-proof`, ID `17095860604`.
+- SHA-256: `bb5ca442aa49479b21d6cd1f116290a11608cc2e81274e8f4a03c919893f4ac9`.
+- Commit auditado: `cd5bcb358388360c55bcff18384db20dee304075`.

@@ -14,8 +14,13 @@ def test_one_step_orbit_audit_is_bounded_and_reproducible():
     assert result["cyclic_length"] == 12
     assert result["type_ii_moves_checked_per_relator"] == 12288
     assert result["type_i_signed_permutations_checked_per_relator"] == 46080
-    assert result["common_one_step_classes"] == 0
-    assert not result["one_step_connection_found"]
+    assert result["common_one_step_classes"] == 7
+    assert result["one_step_connection_found"]
+    assert len(result["two_move_witnesses"]) == 7
+    for witness in result["two_move_witnesses"]:
+        common = tuple(witness["common_cyclic_class"])
+        assert M.cyclic_class(witness["geometric_move"]["image_word"]) == common
+        assert M.cyclic_class(witness["graph_of_spaces_move"]["image_word"]) == common
 
 
 def test_cyclic_class_identifies_rotation_and_inverse():

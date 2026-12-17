@@ -21,3 +21,23 @@ Este padrão permanece **conjectura/observação empírica** até prova algébri
 - `scripts/verify_landvoy_pretzel_family.py`
 - `scripts/tests/test_landvoy_pretzel_family.py`
 - `.github/workflows/verify-landvoy-pretzel-family.yml`
+
+## CI corrigida e homologada
+
+- Primeira execução `50134114776` falhou antes dos testes por importação do módulo auxiliar (`ModuleNotFoundError: scripts`). A falha foi de caminho de importação, não de matemática.
+- Corrigido o caminho do projeto em `verify_landvoy_pretzel_family.py`.
+- Execução final: `50134250795` — **success**.
+- Cálculo e cinco testes unitários passaram.
+
+Saídas registradas pela CI:
+| c | Pretzel | graus mínimos/máximos | span | Jones não trivial |
+|---:|---|---:|---:|---|
+| -3 | P(-3,5,7) | -12 a -1 | 11 | sim |
+| -5 | P(-5,9,11) | -20 a -1 | 19 | sim |
+| -7 | P(-7,13,15) | -28 a -1 | 27 | sim |
+| -9 | P(-9,17,19) | -36 a -1 | 35 | sim |
+| -11 | P(-11,21,23) | -44 a -1 | 43 | sim |
+
+A exceção (c=-1), (P(-1,1,3)), foi verificada separadamente e retornou (V_1(t)=1).
+
+A regularidade de span ( -4c-1) está confirmada apenas nesses cinco casos por cálculo; não foi elevada a teorema geral.

@@ -1,0 +1,26 @@
+name: Verify Stage 583-CZ.3-AH.7.327 Incidence Matrix
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/verify_stage583cz3ah7_327_incidence_matrix.py"
+      - "scripts/tests/test_stage583cz3ah7_327_incidence_matrix.py"
+      - ".github/workflows/verify-stage583cz3ah7-327.yml"
+      - "diario_de_pesquisa/etapa-583cz3ah7-327-incidence-matrix-2026-12-17.md"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  exact-incidence-audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify exact incidence matrix
+        run: python scripts/verify_stage583cz3ah7_327_incidence_matrix.py
+      - name: Run tests
+        run: |
+          python -m pip install pytest
+          pytest -q scripts/tests/test_stage583cz3ah7_327_incidence_matrix.py

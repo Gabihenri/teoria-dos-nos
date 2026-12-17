@@ -32,6 +32,17 @@ AH.468 examina os dois eventos secundários observados. AH.469 amplia a verifica
 
 A identidade pertence ao funcional combinatório sobre árvores geradoras do grafo auxiliar. Não constitui invariante topológico de nós ou enlaces.
 
+## Resultado homologado
+
+A CI `50109717630` concluiu com sucesso: **8.712 árvores geradoras** foram enumeradas, cobrindo 156.816 pares (árvore, aresta). A identidade por corte foi confirmada em todos os casos:
+- 60.984 casos com a aresta perturbada pertencente à árvore;
+- 95.832 casos com a aresta como acorde;
+- zero divergências entre o coeficiente obtido pelos caminhos fundamentais e a fórmula do corte.
+
+O maior coeficiente observado foi 11. A instância-base possui duas MSTs de custo 15.
+
+A execução inicial tinha falhado apenas na importação do módulo de testes; o caminho de importação foi corrigido e a nova execução passou com os testes unitários.
+
 ## Homologação
 
-Pendente de cálculo integral e testes CI.
+**Homologada** na CI `50109717630`; cálculo exato, artefato e testes unitários concluídos com sucesso.

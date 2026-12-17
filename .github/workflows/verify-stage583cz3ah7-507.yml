@@ -1,0 +1,29 @@
+name: Verify Stage 583-CZ.3-AH.7.507 Stabilizer Orbit Laws
+run-name: AH.7.507 exact orbit-size laws
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/verify_stage583cz3ah7_507_stabilizer_orbit_laws.py"
+      - "scripts/tests/test_stage583cz3ah7_507_stabilizer_orbit_laws.py"
+      - ".github/workflows/verify-stage583cz3ah7-507.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  orbit-laws:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify exact stabilizer orbit-size laws
+        run: python scripts/verify_stage583cz3ah7_507_stabilizer_orbit_laws.py > result.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ah507-stabilizer-orbit-laws
+          path: result.json
+          if-no-files-found: error
+      - name: Run AH.507 unit tests
+        run: python scripts/tests/test_stage583cz3ah7_507_stabilizer_orbit_laws.py -v

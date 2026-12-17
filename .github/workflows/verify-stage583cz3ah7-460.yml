@@ -1,0 +1,50 @@
+name: Verify Stage 583-CZ.3-AH.7.460 Four-Edge Additive Response
+run-name: AH.7.460 exact mechanism for the four-edge response class
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/verify_stage583cz3ah7_460_four_edge_additive_response.py"
+      - "scripts/tests/test_stage583cz3ah7_460_four_edge_additive_response.py"
+      - "scripts/verify_stage583cz3ah7_456_all_edge_response_classes.py"
+      - "scripts/verify_stage583cz3ah7_425_single_edge_sensitivity.py"
+      - ".github/workflows/verify-stage583cz3ah7-460.yml"
+  workflow_dispatch:
+concurrency:
+  group: ah460-four-edge-additive-response
+  cancel-in-progress: true
+permissions:
+  contents: read
+jobs:
+  four-edge-additive-response:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Compute exact four-edge mechanism
+        run: python scripts/verify_stage583cz3ah7_460_four_edge_additive_response.py > result.json
+      - name: Publish machine-readable result
+        run: |
+          python - <<'PY'
+          import json, os
+          data = json.load(open("result.json", encoding="utf-8"))
+          lines = [
+              "## AH.7.460 — four-edge additive response",
+              f"- Baseline MSTs: {data['baseline']['mst_count']}",
+              f"- Baseline secondary scores: {data['baseline']['all_secondary_scores']}",
+              f"- Target edges: {len(data['target_edges'])}",
+              f"- Common response: {data['common_response']['secondary_minimum_formula']}",
+          ]
+          with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as out:
+              out.write("\n".join(lines) + "\n")
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ah460-four-edge-response
+          path: result.json
+          if-no-files-found: error
+      - name: Run AH.460 unit tests
+        run: python -m unittest scripts/tests/test_stage583cz3ah7_460_four_edge_additive_response.py -v

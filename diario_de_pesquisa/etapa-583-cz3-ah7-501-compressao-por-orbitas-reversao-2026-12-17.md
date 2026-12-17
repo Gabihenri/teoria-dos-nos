@@ -36,3 +36,8 @@ A CI `50127268067` concluiu o verificador principal e publicou o artefato `ah501
 A redução é real para os esquemas e o censo testados, inclusive após incluir metadados. Não é uma afirmação universal de compressão.
 
 **Estado:** o verificador, resumo e upload do artefato terminaram com sucesso; o passo de testes unitários ainda estava em execução na última consulta. Homologação final aguarda o encerramento desse passo.
+
+
+## Homologação final
+
+A CI `50127268067` terminou com conclusão `success`: verificador, resumo, artefato e testes unitários aprovados. O artefato `17151210766` foi inspecionado e contém os resultados quantitativos acima. A etapa AH.501 está homologada.

@@ -126,3 +126,16 @@ A evidência agora é mais forte do que a objeção de grau isolada: há uma inc
 Formulação permitida: **“O certificado de bracket reproduzido detecta que o PD do endpoint fixo-clasp alegado não é equivalente ao PD inicial; se a transcrição das figuras estiver correta, G2 falha como isotopia relativa à fronteira.”**
 
 Formulações ainda não permitidas: “a conjectura de Jones é falsa”, “há um contraexemplo”, ou “o teorema principal foi refutado”.
+
+
+## 9. Correção metodológica posterior — G2 não está refutado nesta pesquisa
+
+A conclusão da seção 8 que sugeria falha de G2 está **retirada**. O verificador de 128 estados comprova os brackets dos três códigos PD fornecidos, mas a pesquisa não havia derivado independentemente esses códigos das figuras originais. O rótulo `ACTUAL_PICTURED_ENDPOINT` não estava justificado por uma reconstrução de portos e ordem cíclica a partir do PDF.
+
+O PDF integral foi posteriormente obtido. Na página impressa 45, G2 descreve dois movimentos R3 e dois R1, um em cada extremidade, seguidos da inserção de um par R2 cancelável ((s,-s)). A página impressa 46 ilustra o caso L=3. Essas figuras foram inspecionadas, mas ainda não foram convertidas em PDs independentes nesta pesquisa.
+
+Uma revisão externa de dependências afirma explicitamente que a objeção de grau residual não dá, por si só, veredito isolado sobre G2. Assim, a formulação válida é: **G2 permanece sob auditoria; a alegação anterior de sua falha foi prematura.**
+
+A CI `50135355763` continua válida apenas como certificação aritmética dos códigos PD submetidos. Não certifica a transcrição das figuras nem a geometria do movimento. A objeção ao limite uniforme residual continua separada e condicionada à identificação da família.
+
+Ver a correção detalhada em `fundamentals/correcao-auditoria-G2-carmi-cohen-2026-12-17.md`.

@@ -64,3 +64,16 @@ Não demonstra que o verificador cobre todos os casos topológicos possíveis, n
 ## 5. Próximo passo
 
 Construir fixtures negativas (sinal igual, strand superior trocada, bigon não facial e rotação não planar) para testar rejeição adversarial. Em paralelo, continuar a busca por dados geométricos suficientes para uma transcrição fiel de G1. A fixture auxiliar permanece isolada e não preenche os campos ausentes do registro L=3.
+
+
+## 6. Revisão adversarial da fixture
+
+O script `scripts/demo_auxiliary_rii_bigon.py` agora também testa três alterações inválidas e exige que o verificador as rejeite:
+
+1. **Sinais iguais:** muda o sinal de (B) para (+1), mantendo (A=+1).
+2. **Fio superior trocado:** muda o fio superior de (B) de (X) para (Y).
+3. **Bigon não facial:** mantém o mapa planar e a característica de Euler (2), mas altera a rotação de (B) para que as duas arestas candidatas não delimitem uma face de comprimento dois.
+
+As três verificações usam `validate_bigon` e procuram a rejeição específica correspondente. Isso testa diretamente que o critério não aceita apenas duas arestas entre os mesmos vértices nem se satisfaz com a planaridade global: a face candidata precisa ser o bigon correto.
+
+A execução do script é uma verificação local reproduzível; não há CI remota configurada/confirmada para este commit. A fixture continua sintética e independente de G1.

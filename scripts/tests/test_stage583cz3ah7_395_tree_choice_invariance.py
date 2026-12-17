@@ -7,24 +7,28 @@ M = importlib.util.module_from_spec(SPEC)
 SPEC.loader.exec_module(M)
 
 
-def test_all_graph_and_local_tree_choices_are_covered():
+def test_all_maximal_trees_of_the_gluing_graph_are_enumerated():
     result = M.verify()
     assert result["graph_spanning_tree_count"] >= 2
-    assert result["total_tree_choice_configurations"] == result["verified_configurations"]
-    assert result["total_tree_choice_configurations"] >= 2
+    assert result["verified_tree_configurations"] == result["graph_spanning_tree_count"]
 
 
-def test_every_choice_preserves_all_relations_and_generates_cellular_f5():
+def test_every_maximal_tree_presentation_reduces_to_free_group_rank_five():
     result = M.verify()
-    assert result["all_relators_vanish_in_every_configuration"]
-    assert result["surviving_generators_generate_cellular_F5_in_every_configuration"]
+    assert result["all_tree_presentations_reduce_to_F5"]
+    assert result["stable_letter_counts"] == [2]
+    assert result["tietze_eliminations"] == [113]
 
 
-def test_tietze_reduction_counts_are_invariant():
+def test_presentation_sizes_are_invariant_under_maximal_tree_choice():
     result = M.verify()
     assert result["original_presentation_generators"] == [118]
     assert result["original_presentation_relators"] == [113]
-    assert result["tietze_eliminations"] == [113]
+
+
+def test_canonical_full_map_and_inverse_remain_certified():
+    result = M.verify()
+    assert result["canonical_full_map_and_inverse_verified"]
 
 
 def test_quotient_surface_and_free_rank_remain_fixed():

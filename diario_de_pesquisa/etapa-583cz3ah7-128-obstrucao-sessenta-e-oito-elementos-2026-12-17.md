@@ -1,7 +1,7 @@
 # Etapa 583-CZ.3-AH.7.128 — obstrução no nível dos conjuntos de sessenta e oito elementos
 
 **Data:** 17/12/2026  
-**Estado:** EM HOMOLOGAÇÃO — aguardando CI.
+**Estado:** HOMOLOGADA — CI 49974420007 aprovada em 17/12/2026; artefato `ah7128-68set-obstruction` (ID 17079282626), SHA-256 `5d806ccaf9c846308f2961861bd4066ca38f7764f08fe8e878a7382951cb8f22`.
 
 ## 1. Estrutura extrema
 
@@ -48,7 +48,7 @@ Em m=201:
 \]
 e
 \[
-51.561.602.961.199.366.147.147.852.239.541.117.345.794.958.828.574.238>0.
+51.561.602.961.199.366.147.137.852.239.541.117.345.794.958.828.574.238>0.
 \]
 
 Cada razão \(\binom mr/\binom m{68}\), com r<68, decresce quando m cresce. Logo, o primeiro limiar é **m=201**.
@@ -76,8 +76,20 @@ O vetor (g2,...,g68) tem 67 coordenadas inteiras não negativas, com soma ≤m. 
 
 ## 6. Arquivos e CI
 
-A etapa inclui analisador, sete testes, workflow dedicado e certificado JSON. O estado permanecerá EM HOMOLOGAÇÃO até a execução CI terminar com sucesso.
+A etapa inclui analisador, sete testes, workflow dedicado e certificado JSON. A execução CI homologatória terminou com sucesso.
 
 ## 7. Escopo e ressalvas
 
 O resultado é uma obstrução combinatória e um limite superior. CI verde confirma os testes, a enumeração paramétrica indicada e a geração do certificado; não demonstra atingibilidade, optimalidade ou novidade na literatura.
+
+
+## 8. Homologação
+
+A execução [49974420007](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49974420007) terminou com conclusão `success`:
+- sete testes aprovados;
+- auditoria exaustiva de 2.178 vetores viáveis (m=6: 462; m=7: 1.716);
+- geração e upload do certificado aprovados;
+- artefato ID `17079282626`, nome `ah7128-68set-obstruction`;
+- SHA-256 `5d806ccaf9c846308f2961861bd4066ca38f7764f08fe8e878a7382951cb8f22`.
+
+A homologação confirma os testes e a auditoria finita descrita; não demonstra atingibilidade nem optimalidade do limite superior.

@@ -24,9 +24,12 @@ def validate(data: object) -> list[str]:
     stages = data.get("stages")
     if not isinstance(stages, list) or not all(isinstance(s, dict) for s in stages):
         return ["stages must be a list of objects"]
-    stage_map = {s.get("id"): s for s in stages}
-    if len(stage_map) != len(stages):
+    raw_stage_ids = [s.get("id") for s in stages]
+    if not all(isinstance(sid, str) and sid.strip() for sid in raw_stage_ids):
+        return ["every stage needs a non-empty string ID"]
+    if len(set(raw_stage_ids)) != len(raw_stage_ids):
         return ["stage IDs must be unique"]
+    stage_map = {s["id"]: s for s in stages}
     ids_by_stage: dict[str, set[str]] = {}
     errors: list[str] = []
     for sid, stage in stage_map.items():

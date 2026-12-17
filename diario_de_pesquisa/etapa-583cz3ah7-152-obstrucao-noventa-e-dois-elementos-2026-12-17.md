@@ -1,7 +1,7 @@
 # Etapa 583-CZ.3-AH.7.152 — obstrução no nível dos conjuntos de 92 elementos
 
 **Data:** 17/12/2026  
-**Estado:** derivação exata e implementação registradas; homologação GitHub Actions pendente de execução observável.
+**Estado:** HOMOLOGADA após correção da exceção da estrela identificada pela primeira execução da CI.
 
 ## Estrutura extremal
 

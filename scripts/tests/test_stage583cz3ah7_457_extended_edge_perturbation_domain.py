@@ -6,8 +6,12 @@ from scripts.verify_stage583cz3ah7_457_extended_edge_perturbation_domain import 
 
 
 class TestExtendedEdgePerturbationDomain(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.result = verify()
+
     def test_census_covers_all_edges_and_candidate_deltas(self):
-        result = verify()
+        result = self.result
         self.assertEqual(result["vertices"], 8)
         self.assertEqual(result["edges"], 18)
         self.assertEqual(len(result["edge_profiles"]), 18)
@@ -17,7 +21,7 @@ class TestExtendedEdgePerturbationDomain(unittest.TestCase):
         )
 
     def test_only_strictly_positive_perturbed_weights_are_admitted(self):
-        result = verify()
+        result = self.result
         self.assertEqual(tuple(result["deltas_requested"]), DELTAS)
         for edge in result["edge_profiles"]:
             self.assertEqual(
@@ -31,7 +35,7 @@ class TestExtendedEdgePerturbationDomain(unittest.TestCase):
             )
 
     def test_classifications_partition_all_edges(self):
-        result = verify()
+        result = self.result
         for key in ("numeric_response_classes", "complete_response_classes"):
             classes = result[key]
             self.assertEqual(sum(item["class_size"] for item in classes), 18)
@@ -40,7 +44,7 @@ class TestExtendedEdgePerturbationDomain(unittest.TestCase):
             )
 
     def test_baseline_reconstruction_remains_exact(self):
-        result = verify()
+        result = self.result
         self.assertEqual(result["baseline"]["mst_cost"], 15)
         self.assertEqual(result["baseline"]["mst_count"], 2)
         self.assertEqual(result["baseline"]["secondary_minimum"], 124)

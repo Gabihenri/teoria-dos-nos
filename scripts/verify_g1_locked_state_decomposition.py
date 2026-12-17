@@ -20,8 +20,8 @@ LOCKED = {
 EXTREME_PAIRS = {
     "M_+-": (ALPHA, OMEGA),
     "M_-+": (ALPHA, OMEGA),
-    "M_++": (OMEGA,),
-    "M_--": (ALPHA,),
+    "M_++": (ALPHA, OMEGA),
+    "M_--": (ALPHA, OMEGA),
 }
 EXCEPTIONAL = {
     ("M_++", ALPHA),

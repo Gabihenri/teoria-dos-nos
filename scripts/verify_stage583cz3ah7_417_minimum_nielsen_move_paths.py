@@ -67,6 +67,27 @@ def _recover_path(previous, source, target):
     return vertices, moves
 
 
+def _spanning_tree_route(rooted, edge_by_pair, source, target):
+    """Return the unique simple source-to-target path in the rooted BFS tree."""
+    source_vertices = rooted[source]["vertices"]
+    target_vertices = rooted[target]["vertices"]
+    common = 0
+    while (
+        common < min(len(source_vertices), len(target_vertices))
+        and source_vertices[common] == target_vertices[common]
+    ):
+        common += 1
+    if common == 0:
+        raise AssertionError("rooted paths do not share the declared root")
+    route_vertices = list(reversed(source_vertices[common - 1:]))
+    route_vertices.extend(target_vertices[common:])
+    operations = []
+    for a, b in zip(route_vertices, route_vertices[1:]):
+        edge = edge_by_pair[tuple(sorted((a, b)))]
+        operations.extend(AH414._oriented_path(edge, a, b))
+    return route_vertices, operations
+
+
 def verify():
     atlas = AH414.verify()
     coherence = AH411.verify()
@@ -108,14 +129,16 @@ def verify():
                 continue
             route_vertices, shortest_path = _recover_path(previous, source, target)
             shortest_cost = distances[target]
-            tree_path = _inverse_path(root_paths[source]) + root_paths[target]
+            tree_vertices, tree_path = _spanning_tree_route(
+                rooted, edge_by_pair, source, target
+            )
             tree_cost = len(tree_path)
             if _apply(bases[source], shortest_path) != bases[target]:
                 raise AssertionError(f"shortest route {source}->{target} misses target basis")
             if _apply(bases[target], _inverse_path(shortest_path)) != bases[source]:
                 raise AssertionError(f"shortest route inverse {target}->{source} fails")
             if shortest_cost > tree_cost:
-                raise AssertionError("shortest-path cost exceeds spanning-tree route cost")
+                raise AssertionError("shortest-path cost exceeds unique spanning-tree path cost")
             if shortest_cost < tree_cost:
                 improvement_count += 1
             tree_costs.append(tree_cost)
@@ -125,7 +148,8 @@ def verify():
                 "target": target,
                 "vertices": route_vertices,
                 "shortest_nielsen_moves": shortest_cost,
-                "rooted_tree_nielsen_moves": tree_cost,
+                "spanning_tree_vertices": tree_vertices,
+                "spanning_tree_path_nielsen_moves": tree_cost,
                 "improves_over_rooted_tree": shortest_cost < tree_cost,
                 "exact_forward_replay": True,
                 "exact_inverse_replay": True,
@@ -143,13 +167,15 @@ def verify():
         "maximum_shortest_move_cost": max(shortest_costs),
         "all_shortest_paths_exact": True,
         "all_inverse_paths_exact": True,
-        "all_shortest_costs_le_tree_costs": True,
+        "all_shortest_costs_le_spanning_tree_path_costs": True,
         "pair_results": all_pairs,
         "scope": (
             "Computes shortest paths in the finite undirected exchange graph with "
             "edge weights equal to the number of Nielsen moves in each certified "
-            "edge transport. Exact word replay verifies all 56 ordered nonidentity "
-            "pairs and inverses. This minimizes cost among paths in this graph, not "
+            "edge transport. Dijkstra is compared with the unique simple path in "
+            "the AH.414 spanning tree, with common root prefixes cancelled. Exact "
+            "word replay verifies all 56 ordered nonidentity pairs and inverses. "
+            "This minimizes cost among paths in this graph, not "
             "among all possible Nielsen sequences in Aut(F5)."
         ),
     }

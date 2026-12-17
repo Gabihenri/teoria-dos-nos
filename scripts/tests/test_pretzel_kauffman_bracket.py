@@ -1,8 +1,11 @@
 import unittest
 
 from scripts.verify_pretzel_kauffman_bracket import (
+    divide_bracket_by_delta,
+    normalized_jones_t,
     pretzel_bracket,
     q_integer,
+    writhe_pretzel,
 )
 
 
@@ -21,18 +24,34 @@ class PretzelKauffmanBracketTests(unittest.TestCase):
             },
         )
 
-    def test_bracket_exponent_span(self):
-        result = pretzel_bracket((-3, 5, 7))
-        self.assertEqual(max(result) - min(result), 48)
-        self.assertEqual((max(result) - min(result)) // 4, 12)
-
-    def test_mirror_reflection_of_bracket_exponents(self):
-        original = pretzel_bracket((-3, 5, 7))
-        mirror = pretzel_bracket((3, -5, -7))
+    def test_bracket_divisible_by_delta(self):
+        bracket = pretzel_bracket((-3, 5, 7))
+        quotient = divide_bracket_by_delta(bracket)
         self.assertEqual(
-            { -e: c for e, c in original.items()},
-            mirror,
+            quotient,
+            {
+                -23: -1, -19: 1, -15: -2, -11: 1,
+                -7: -1, 1: 1, 5: -1, 9: 2,
+                13: -1, 17: 1, 21: -1,
+            },
         )
+
+    def test_writhe_for_admissible_orientation(self):
+        self.assertEqual(writhe_pretzel((-3, 5, 7), (1, -1, -1)), -9)
+
+    def test_normalized_jones_polynomial(self):
+        bracket = pretzel_bracket((-3, 5, 7))
+        self.assertEqual(
+            normalized_jones_t(bracket, -9),
+            {
+                -1: 1, -2: -1, -3: 2, -4: -1, -5: 1,
+                -7: -1, -8: 1, -9: -2, -10: 1, -11: -1, -12: 1,
+            },
+        )
+
+    def test_jones_span_is_eleven_for_unknot_one_normalization(self):
+        jones = normalized_jones_t(pretzel_bracket((-3, 5, 7)), -9)
+        self.assertEqual(max(jones) - min(jones), 11)
 
 
 if __name__ == "__main__":

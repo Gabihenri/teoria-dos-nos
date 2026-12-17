@@ -134,3 +134,12 @@ O verificador enumera as coberturas internas, extrai as essenciais, calcula cada
 4. Testar se a estrutura do grafo essencial pode ser limitada por propriedades da ordem de inclusão, sem presumir que rótulos distintos correspondem a componentes distintas.
 
 A conjectura principal e a desigualdade \(P\ge D\) permanecem abertas.
+
+
+## 9. Auditoria da CI
+
+A primeira execução apontou uma inconsistência no verificador: a união de todos os geradores foi comparada com a união-alvo local Z=511. A família completa cobre o universo ambiente U=1023, enquanto Z é a união superior escolhida para a análise local. O teste foi corrigido para distinguir explicitamente U e Z.
+
+A execução corrigida **50031123823** terminou com sucesso: certificado exato e testes unitários aprovados.
+
+HEAD verificado no momento da validação: aa99f4069a13fb127b82fa9f4c55557477bb9997.

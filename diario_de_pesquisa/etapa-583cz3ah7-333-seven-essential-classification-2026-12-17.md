@@ -50,3 +50,9 @@ A questão central passa a ser determinar quais desses regimes podem ocorrer em 
 O script `scripts/verify_stage583cz3ah7_333_seven_essential_classification.py` enumera as 343 incidências, confirma as seis permutações unitárias e verifica os sete rótulos distintos. Três testes cobrem as contagens, os rótulos e a forma rígida das incidências.
 
 **Estado:** classificação finita registrada; CI pendente.
+
+## 6. CI e homologação
+
+A execução GitHub Actions [50035875766](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50035875766) concluiu com sucesso. O enumerador das 343 incidências e os três testes automatizados passaram.
+
+**AH.7.333 homologada pela CI**, no escopo da classificação de três elementos residuais por três geradores não redundantes.

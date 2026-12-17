@@ -63,3 +63,13 @@ O próximo problema é enriquecer a representação com uma decomposição celul
 A homologação depende da execução do workflow AH.7.371. O escopo de CI é a correção do adaptador combinatório de fronteira, não a reconstrução da superfície CW completa.
 
 **Estado epistemológico:** interface de fronteira combinatória construída; reconstrução CW do interior permanece aberta.
+
+
+## Homologação CI
+
+- Execução inicial: [50048611121](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50048611121) — sucesso.
+- Execução após o registro do diário: [50048649961](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50048649961) — sucesso.
+- Verificador principal executado sem erro; suíte específica com 8 testes.
+- Homologação limitada à extração e ao pareamento reversor do complexo CW de fronteira. A construção das 2-células internas permanece em aberto.
+
+**Estado:** homologada computacionalmente para o escopo declarado.

@@ -73,6 +73,24 @@ class CrossingLineageTests(unittest.TestCase):
         data["stages"][0]["id"] = ["S0"]
         self.assertTrue(any("non-empty string ID" in e for e in validate(data)))
 
+    def test_empty_diagrams_are_rejected(self):
+        data = fixture()
+        for stage in data["stages"]:
+            stage["crossings"] = []
+        self.assertTrue(any("expected" in e and "crossings" in e for e in validate(data)))
+
+    def test_unexpected_extra_stage_is_rejected(self):
+        data = fixture()
+        data["stages"].append({"id": "S4", "crossings": []})
+        self.assertTrue(any("exactly S0" in e for e in validate(data)))
+
+    def test_removed_crossing_identity_cannot_be_reused_by_r2(self):
+        data = fixture()
+        data["stages"][3]["crossings"] = [crossing("C"), crossing("L"), crossing("N2")]
+        data["crossing_lineage"][2]["introduced"] = ["L", "N2"]
+        self.assertTrue(any("introduced IDs must be new" in e for e in validate(data)))
+
+
 
 
 if __name__ == "__main__":

@@ -101,6 +101,30 @@ class G2L3ReadinessTests(unittest.TestCase):
             move["support_disks"] = [f'{move["id"]}-disk-{i}' for i in range(move["multiplicity"])]
         return data
 
+    def test_crossing_identifier_must_be_nonblank_string(self):
+        for invalid in (" ", ["crossing"], 7):
+            with self.subTest(invalid=invalid):
+                data = self._complete_fixture()
+                data["stages"][0]["crossings"][0]["id"] = invalid
+                errors = validate(data, require_complete=True)
+                self.assertTrue(any("geometric certificate incomplete" in e for e in errors))
+
+    def test_over_strand_must_be_nonblank_string(self):
+        for invalid in (" ", ["strand"], 7):
+            with self.subTest(invalid=invalid):
+                data = self._complete_fixture()
+                data["stages"][0]["crossings"][0]["over_strand"] = invalid
+                errors = validate(data, require_complete=True)
+                self.assertTrue(any("geometric certificate incomplete" in e for e in errors))
+
+    def test_local_disk_must_be_nonblank_string(self):
+        for invalid in (" ", ["disk"], 7):
+            with self.subTest(invalid=invalid):
+                data = self._complete_fixture()
+                data["stages"][0]["crossings"][0]["local_disk"] = invalid
+                errors = validate(data, require_complete=True)
+                self.assertTrue(any("geometric certificate incomplete" in e for e in errors))
+
     def test_duplicate_crossing_ids_within_stage_rejected(self):
         data = self._complete_fixture()
         data["stages"][0]["crossings"].append(copy.deepcopy(data["stages"][0]["crossings"][0]))

@@ -56,7 +56,9 @@ def _named_to_minimal(word, local_projections, stable_names):
             prefix, generator = name.split("_", 1)
             vertex = int(prefix[1:])
             local = local_projections[vertex][generator]
-            image = local if exponent > 0 else _inverse(local)
+            image = tuple((2 * vertex + abs(letter)) * (1 if letter > 0 else -1) for letter in local)
+            if exponent < 0:
+                image = _inverse(image)
             result.extend(image)
             continue
         result.extend(image if exponent > 0 else _inverse(image))

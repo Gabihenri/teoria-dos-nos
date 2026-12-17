@@ -91,15 +91,22 @@ def glue_cellulations(A,B,cycle_a,cycle_b,offset=0):
         u,v=(uf.find(x) for x in ends)
         if u==v: raise ValueError("quotient creates a loop edge; this minimal cellulation model disallows it")
         quotient_edges[rep]=(u,v)
-    def remap_face(face):
-        return [(edge_representative[eid],sign) for eid,sign in face]
-    faces=[remap_face(face) for face in A["faces"]+B["faces"]]
+    paired_b={eb for _,eb in edge_pairs}
+    def remap_face(face, from_b=False):
+        mapped=[]
+        for eid,sign in face:
+            if from_b and eid in paired_b:
+                sign=-sign
+            mapped.append((edge_representative[eid],sign))
+        return mapped
+    faces=[remap_face(face) for face in A["faces"]]
+    faces.extend(remap_face(face, from_b=True) for face in B["faces"])
     remaining=[]
     for idx,cycles in enumerate((A["boundary_cycles"],B["boundary_cycles"])):
         selected=cycle_a if idx==0 else cycle_b
         for cyc in cycles:
             if cyc!=selected:
-                remaining.append([(edge_representative[eid],sign) for eid,sign in cyc])
+                remaining.append([(edge_representative[eid],(-sign if idx==1 and eid in paired_b else sign)) for eid,sign in cyc])
     chi=len(vertices)-len(quotient_edges)+len(faces)
     return {"vertices":len(vertices),"edges":len(quotient_edges),"faces":len(faces),
             "boundary_components":len(remaining),"euler_characteristic":chi,

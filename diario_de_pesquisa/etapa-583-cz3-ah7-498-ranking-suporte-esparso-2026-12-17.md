@@ -20,3 +20,12 @@ Demonstração combinatória registrada. Implementação e CI pendentes. Não de
 
 ## Limites de interpretação
 O método codifica histogramas esparsos em um universo finito conhecido. Não é, por si, compressão prática, nem invariante topológico. O custo de descrever universo, classe, limites, \(s\), \(T\), ordem e versão do esquema pode eliminar eventual economia.
+
+
+## Homologação computacional
+
+- Workflow: [50125918798](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50125918798) — concluído com sucesso.
+- Job `sparse-combinadic`: verificador, resumo, publicação do artefato e testes unitários concluídos com sucesso.
+- Artefato: `ah498-sparse-combinadic`, ID `17150270895`, SHA-256 `7c9b9e35f0e74916ee59bed593870311792f18b0cab3dc4078ba2feda25a5277`.
+- O verificador percorreu 2.345 histogramas em casos exaustivos pequenos e confirmou reconstrução exata.
+- A homologação é do método e da implementação em universos finitos de teste. A aplicação ao censo real de trocas ainda não foi realizada; nenhuma economia efetiva de armazenamento foi reivindicada.

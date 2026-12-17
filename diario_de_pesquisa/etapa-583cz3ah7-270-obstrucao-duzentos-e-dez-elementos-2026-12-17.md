@@ -77,3 +77,9 @@ CI principal e validação aprovadas; após registro dos digests, aguardar CI fi
 - SHA-256 validação: `057e733e0ac4466c50664f75f8b3a8c40252ef5eac2f5fdb8bf2e1d4b86a83ec`.
 
 A homologação atesta os cálculos e testes implementados, não a extensão dos lemas estruturais.
+
+- CI final de registro: [50003674713](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50003674713), completed/success.
+- Artefato final `ah7270-210set-obstruction`: ID `17092174071`.
+- SHA-256 final do ZIP: `d3bc3437939e4c40d08a0de9aa73c97c1441c4d4cc00f95b675dcc3222331b31`.
+
+**Etapa AH.7.270 homologada computacionalmente.**

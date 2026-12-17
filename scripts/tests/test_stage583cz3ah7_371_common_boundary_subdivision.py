@@ -16,7 +16,6 @@ def test_square_and_triangle_use_minimal_common_subdivision():
     r = M.glue_with_common_subdivision(a, a["boundary_cycles"][0], b, b["boundary_cycles"][0])
     assert r["common_subdivision_length"] == 12
     assert r["subdivision_factors"] == {"A": 3, "B": 4}
-    assert (r["vertices"], r["edges"], r["faces"], r["chi"], r["genus"]) if "chi" in r else True
     assert (r["vertices"], r["edges"], r["faces"], r["boundary_components"],
             r["euler_characteristic"], r["genus"]) == (12, 12, 2, 0, 2, 0)
 

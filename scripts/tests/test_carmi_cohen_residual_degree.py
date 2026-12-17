@@ -1,6 +1,9 @@
 import unittest
 
-from scripts.verify_carmi_cohen_residual_degree import (\n    residual_polynomial, smoothing_correction, summary,\n    unknot_anchor_residual, unknot_anchor_summary,\n)
+from scripts.verify_carmi_cohen_residual_degree import (
+    residual_polynomial, smoothing_correction, summary,
+    unknot_anchor_residual, unknot_anchor_summary,
+)
 
 
 class ResidualDegreeAuditTests(unittest.TestCase):

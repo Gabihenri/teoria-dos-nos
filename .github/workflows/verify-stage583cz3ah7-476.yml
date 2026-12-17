@@ -12,7 +12,7 @@ on:
       - ".github/workflows/verify-stage583cz3ah7-476.yml"
   workflow_dispatch:
 concurrency:
-  group: ah476-raw-boundary-sensitivity
+  group: ah476-raw-boundary-sensitivity-v2
   cancel-in-progress: true
 permissions:
   contents: read

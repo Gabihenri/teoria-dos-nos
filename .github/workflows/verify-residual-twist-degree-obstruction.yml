@@ -5,11 +5,17 @@ on:
     paths:
       - "scripts/verify_residual_twist_degree_obstruction.py"
       - "scripts/tests/test_residual_twist_degree_obstruction.py"
+      - "scripts/verify_residual_twist_pd_fixtures.py"
+      - "scripts/tests/test_residual_twist_pd_fixtures.py"
+      - "data/residual_twist_trefoil_pd_external_checks.json"
       - ".github/workflows/verify-residual-twist-degree-obstruction.yml"
   pull_request:
     paths:
       - "scripts/verify_residual_twist_degree_obstruction.py"
       - "scripts/tests/test_residual_twist_degree_obstruction.py"
+      - "scripts/verify_residual_twist_pd_fixtures.py"
+      - "scripts/tests/test_residual_twist_pd_fixtures.py"
+      - "data/residual_twist_trefoil_pd_external_checks.json"
       - ".github/workflows/verify-residual-twist-degree-obstruction.yml"
 
 jobs:
@@ -20,5 +26,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Run exact arithmetic tests
+      - name: Run exact skein and degree tests
         run: python -m unittest scripts.tests.test_residual_twist_degree_obstruction -v
+      - name: Validate external PD fixtures
+        run: python -m unittest scripts.tests.test_residual_twist_pd_fixtures -v

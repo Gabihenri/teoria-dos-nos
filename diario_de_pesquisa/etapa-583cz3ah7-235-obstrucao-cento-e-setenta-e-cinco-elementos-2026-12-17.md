@@ -1,7 +1,7 @@
 # Etapa 583-CZ.3-AH.7.235 — obstrução no nível dos conjuntos de 175 elementos
 
 **Data:** 17/12/2026  
-**Estado:** cálculo inteiro independente preparado; aguardando CI.
+**Estado:** cálculo inteiro independente preparado; primeira execução da CI detectou constante incorreta no teste do limite; corrigida após conferência independente com `math.comb`.
 
 ## Comparação dos déficits
 
@@ -50,7 +50,7 @@ Sob validade dos lemas estruturais herdados (famílias geradoras mínimas, exce�
 
 Em \(m=522\), o limite calculado é
 \[
-1716199415032652009647183534210050725247528948790198896898527303997996376296570671649944620241640695988269822989557026516037317529553883580863521102103505367.
+13729595320261213231195426632158791364612377651442245397043275490148420003019448282916382185397548609369100410869750223975404226965919698929606252186803406224.
 \]
 
 ## Auditoria e limites

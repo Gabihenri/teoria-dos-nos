@@ -4,10 +4,15 @@ from __future__ import annotations
 import argparse
 import json
 from math import comb
+from functools import lru_cache
 from pathlib import Path
 
 def C(n,k):
     return comb(n,k) if n>=k else 0
+
+@lru_cache(maxsize=None)
+def binomial_prefix(n,kmax):
+    return sum(C(n,r) for r in range(2,kmax+1))
 
 def generated_14sets_upper_bound(q,t,u,v,w,x,y,z,r,s,h,i,j):
     """Upper bound for generated 14-sets; the 13-generator case is a star."""

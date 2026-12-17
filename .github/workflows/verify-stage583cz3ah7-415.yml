@@ -1,0 +1,32 @@
+name: Verify Stage 583-CZ.3-AH.7.415 Nielsen Transport Groupoid
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/verify_stage583cz3ah7_405_abelianized_nielsen_factorization.py"
+      - "scripts/verify_stage583cz3ah7_406_candidate_nielsen_lifts.py"
+      - "scripts/verify_stage583cz3ah7_407_bounded_nielsen_search.py"
+      - "scripts/verify_stage583cz3ah7_409_symmetric_depth3_nielsen_search.py"
+      - "scripts/verify_stage583cz3ah7_410_global_nielsen_certificates.py"
+      - "scripts/verify_stage583cz3ah7_411_nielsen_path_coherence.py"
+      - "scripts/verify_stage583cz3ah7_414_rooted_nielsen_transport_atlas.py"
+      - "scripts/verify_stage583cz3ah7_415_nielsen_transport_groupoid.py"
+      - "scripts/tests/test_stage583cz3ah7_415_nielsen_transport_groupoid.py"
+      - ".github/workflows/verify-stage583cz3ah7-415.yml"
+      - "diario_de_pesquisa/etapa-583cz3ah7-415-nielsen-transport-groupoid-2026-12-17.md"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  nielsen-transport-groupoid:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python scripts/verify_stage583cz3ah7_415_nielsen_transport_groupoid.py
+      - run: |
+          python -m pip install pytest==9.2.0
+          pytest -q scripts/tests/test_stage583cz3ah7_415_nielsen_transport_groupoid.py

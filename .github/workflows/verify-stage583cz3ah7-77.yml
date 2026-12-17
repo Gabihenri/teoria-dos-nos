@@ -7,7 +7,7 @@ on:
       - "scripts/tests/test_stage583cz3ah7_77_septendecuple_obstruction.py"
       - ".github/workflows/verify-stage583cz3ah7-77.yml"
   workflow_dispatch:
- # Re-run on source/test corrections to preserve a reproducible certificate.
+ # Re-run on source/test corrections to preserve a reproducible certificate.\n # Regression suite guards exact deficit and bound tables.
 permissions:
   contents: read
 jobs:

@@ -45,3 +45,9 @@ Outra auditoria externa alega que G2, em Proposition 5.12, muda os quatro clasp 
 
 ## Próxima etapa
 Reconstruir os diagramas PD diretamente das figuras do artigo, validar portos, orientação, sinais de cruzamento e fechos. Só então testar o certificado de bracket e decidir se G2 falha. Até lá, manter status de preprint com alegação de solução sob auditoria.
+
+## CI de reprodução algébrica
+
+Workflow `50134978477`: **success**. A rotina e os três testes unitários passaram. Foram reproduzidos graus 7, 11, 15 e 51 para L=1,3,5,23 e coeficiente líder de B igual a -1.
+
+A aprovação certifica somente a aritmética da recorrência fornecida. Não certifica que a recorrência decorre do diagrama geométrico do artigo nem que as hipóteses de Proposition 5.12 se aplicam.

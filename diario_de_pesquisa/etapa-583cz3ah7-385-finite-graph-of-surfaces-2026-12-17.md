@@ -78,3 +78,15 @@ Cinco testes cobrem:
 ## Próxima investigação
 
 Testar grafos com posto ciclomático maior que 1 e superfícies-vértice de tipos distintos. Em particular, construir um grafo com quatro vértices e cinco arestas para obter dois geradores estáveis, e verificar se o número de letras estáveis acompanha (eta_1(G)) e se a apresentação coincide com o quociente CW.
+
+
+## Homologação
+
+- [CI 50054011202](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50054011202) — sucesso.
+- Verificador principal aprovado.
+- Cinco testes automatizados aprovados.
+- Ciclo triangular com graus (+1, -1, -1): um gerador estável, superfície orientável de gênero 1, característica de Euler zero, posto da abelianização racional 2 e assinatura reduzida coincidente com a apresentação CW.
+- Cadeia de três anéis: grafo-árvore, nenhum gerador estável, superfície de gênero 0 com duas fronteiras e assinatura reduzida coincidente.
+- A variante com graus (-1, -1, -1) foi identificada como não orientável, com duas crosscaps; o resultado foi preservado como observação de orientação, não confundido com o caso toro.
+
+**Estado:** AH.7.385 homologada para os dois grafos de três vértices testados.

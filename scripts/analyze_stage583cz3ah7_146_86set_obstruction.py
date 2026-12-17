@@ -41,7 +41,7 @@ def missing_levels_lower_bound(m: int, *counts: int) -> int:
     if start <= K:
         prefix_term += sum(prefix(cumulative, k - 2) for k in range(start, K + 1))
     total -= prefix_term
-    total -= C(q, K - 1)  # exact star exception: choose 84 leaves
+    total -= C(q, K - 1)  # exact star exception: choose 85 leaves
     return total
 
 def deficit(k: int, m: int) -> int:
@@ -50,7 +50,7 @@ def deficit(k: int, m: int) -> int:
 def no_singleton_upper_bound(m: int) -> int:
     if m < 255:
         raise ValueError("AH.7.146 improvement is established only for m>=255")
-    return (1 << m) - deficit(85, m)
+    return (1 << m) - deficit(86, m)
 
 def singleton_upper_bound(m: int) -> int:
     if m < 2:
@@ -81,7 +81,7 @@ def audit_parameters(min_m: int=6, max_m: int=7):
                 vectors+=1
         target=deficit(K,m)
         assert minimum>=target,(m,minimum,target)
-        rows.append({"m":m,"parameter_vectors":vectors,"minimum_missing_1_to_85":minimum,"target_D86":target})
+        rows.append({"m":m,"parameter_vectors":vectors,"minimum_missing_1_to_86":minimum,"target_D86":target})
     return rows
 
 def main():
@@ -95,12 +95,12 @@ def main():
     rows=audit_parameters(args.min_m,args.max_m)
     result={
       "stage":"AH.7.146",
-      "eighty_five_set_counting":"A minimal generating subfamily for an 86-set has at most 84 members. If it has 84, all generators are pairs sharing the unique remaining point, hence a star. N86 <= g86 + sum_{r=2}^{83} C(a,r) + C(q,84), a=sum(g2,...,g85), q=g2.",
-      "deficit":"D85>=C(m,86)-sum_{r=2}^{83}(85-r)C(m,r).",
-      "star_exception":"C(q,84), exactly choosing 84 leaves of the star.",
-      "improvement":"D86-D85=C(m,86)-C(m,85)-sum_{r=2}^{83}C(m,r). First positive at m=255; negative at m=254.",
-      "threshold_ratio":{"m251":"158233243799206795642254145998338574529760275712688887801028719074/158008219348777467715066053599779620187373281650740273790960440775","m252":"8419471125827737107068492345070494716921304129536477942381827767296/8503460088622077330582992647869796719551242583511732485969143247625"},
-      "universal_bound":"mu <= max(2^m-D85,3*2^(m-2)) for m>=255.",
+      "eighty_five_set_counting":"A minimal generating subfamily for an 86-set has at most 85 members. If it has 85, all generators are pairs sharing the unique remaining point, hence a star. N86 <= g86 + sum_{r=2}^{84} C(a,r) + C(q,85), a=sum(g2,...,g85), q=g2.",
+      "deficit":"D86>=C(m,86)-sum_{r=2}^{84}(85-r)C(m,r).",
+      "star_exception":"C(q,85), exactly choosing 85 leaves of the star.",
+      "improvement":"D86-D85=C(m,86)-C(m,85)-sum_{r=2}^{84}C(m,r). First positive at m=255; negative at m=254.",
+      "threshold_ratio":{"m254":"158233243799206795642254145998338574529760275712688887801028719074/158008219348777467715066053599779620187373281650740273790960440775","m255":"8419471125827737107068492345070494716921304129536477942381827767296/8503460088622077330582992647869796719551242583511732485969143247625"},
+      "universal_bound":"mu <= max(2^m-D86,3*2^(m-2)) for m>=255.",
       "audit":rows,
       "scope":"structural combinatorial upper bound and finite integer-parameter audit; no sharpness claim"
     }

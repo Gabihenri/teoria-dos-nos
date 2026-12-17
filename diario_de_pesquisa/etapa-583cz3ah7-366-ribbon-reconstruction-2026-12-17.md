@@ -38,4 +38,7 @@ O algoritmo recupera quatro ciclos de rotação de vértices e dois ciclos de fa
 - `scripts/tests/test_stage583cz3ah7_366_ribbon_reconstruction.py`
 - `.github/workflows/verify-stage583cz3ah7-366.yml`
 
-**Estado inicial:** CI pendente.
+## CI e correções
+A primeira rodada expôs erros nos próprios testes (referência a helper inexistente e fixture de dart duplicado que não formava uma caminhada fechada). Os testes foram corrigidos. A execução `50046029342` concluiu com sucesso, mas naquele commit havia apenas três testes ativos; por isso, foram restaurados três testes negativos adicionais (lado de face ausente, caminhada não fechada e dart orientado duplicado). A homologação final depende da execução que inclui os seis testes.
+
+**Estado atual:** nova CI pendente após ampliação dos testes.

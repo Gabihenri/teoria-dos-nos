@@ -3,7 +3,7 @@ on:
   push:
     branches: [main]
     paths:
-      - "scripts/analyze_stage583cz3ah7_145_86set_obstruction.py"
+      - "scripts/analyze_stage583cz3ah7_146_86set_obstruction.py"
       - "scripts/tests/test_stage583cz3ah7_146_86set_obstruction.py"
       - ".github/workflows/verify-stage583cz3ah7-146.yml"
   workflow_dispatch:
@@ -21,10 +21,10 @@ jobs:
       - name: Run tests
         run: python -m unittest discover -s scripts/tests -p "test_stage583cz3ah7_146_86set_obstruction.py" -v
       - name: Audit feasible integer parameters through m=7
-        run: python scripts/analyze_stage583cz3ah7_145_86set_obstruction.py --output artifacts/ah7145-86set-obstruction.json --min-m 6 --max-m 7
+        run: python scripts/analyze_stage583cz3ah7_146_86set_obstruction.py --output artifacts/ah7146-86set-obstruction.json --min-m 6 --max-m 7
       - name: Upload certificate
         uses: actions/upload-artifact@v4
         with:
-          name: ah7145-86set-obstruction
-          path: artifacts/ah7145-86set-obstruction.json
+          name: ah7146-86set-obstruction
+          path: artifacts/ah7146-86set-obstruction.json
           if-no-files-found: error

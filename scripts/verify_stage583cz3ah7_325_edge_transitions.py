@@ -23,10 +23,12 @@ def verify_edge_transitions():
         assert j != toggle
         assert (a >> toggle) & 1 and (b >> toggle) & 1
 
+        # The vertex without j has the larger residual label; adding j
+        # produces the smaller residual label.
         if (a >> j) & 1:
-            upper_vertex, lower_vertex = a, b
-        else:
             upper_vertex, lower_vertex = b, a
+        else:
+            upper_vertex, lower_vertex = a, b
 
         upper_label = labels[upper_vertex]
         lower_label = labels[lower_vertex]

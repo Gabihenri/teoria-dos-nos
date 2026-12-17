@@ -63,3 +63,7 @@ O cálculo principal terminou e publicou o artefato `ah475-signed-cut-decomposit
 ## Nota de revisão metodológica — 17/12/2026
 
 A identidade assinada foi confirmada em 1.860.912 comparações de cortes. Contudo, a auditoria AH.477 encontrou que parte das configurações não torna (T-f+g) uma árvore. Assim, a identidade permanece válida como comparação algébrica das duas partições utilizadas, mas sua interpretação como sensibilidade entre árvores deve ser restrita às configurações conectadas. A CI verde `50113357770` valida o código e a identidade tal como enumerada; não valida a classificação de todas as configurações como trocas de base.
+
+## Resultado da auditoria de conectividade AH.477
+
+A CI AH.477 (`50114566300`) confirmou 828.696 trocas válidas e 1.032.216 candidatas desconectadas. A identidade assinada da AH.475 continua uma identidade algébrica para as partições comparadas, mas a interpretação como sensibilidade entre árvores é válida somente no subconjunto conectado. O censo válido e a redução a contagens brutas de fronteira são objeto da AH.476.

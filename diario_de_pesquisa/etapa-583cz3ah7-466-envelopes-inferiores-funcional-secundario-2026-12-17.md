@@ -45,6 +45,12 @@ O domínio de positividade foi respeitado: para ((1,5)), o lado esquerdo é ((-7
 
 **Estado:** cálculo e artefato concluídos; homologação aguardando o encerramento dos testes da CI `50107687109`.
 
+## Diagnóstico das execuções CI
+
+A primeira execução falhou em uma asserção que exigia desigualdade estrita na fronteira do intervalo aberto. A asserção foi corrigida para permitir que a fronteira coincida com o ponto crítico, sem incluir o extremo no intervalo.
+
+Na execução seguinte, o cálculo e o artefato passaram, mas o comando de descoberta do `unittest` falhou antes de carregar os testes (`AttributeError: module '__main__' has no attribute 'scripts'`). O workflow foi alterado para executar diretamente o arquivo de testes, cujo bloco `unittest.main()` é explícito. A homologação depende de uma execução nova com esse comando corrigido.
+
 ## O que será medido
 
 Para cada aresta:

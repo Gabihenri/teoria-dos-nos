@@ -75,9 +75,27 @@ def verify():
         outputs[name] = data
 
     ah337 = load_ah337_module()
-    examined, survivors = ah337.enumerate_class()
+    prior_summary = ah337.enumerate_class()
+    examined = prior_summary["families_examined"]
+    coordinates = tuple(
+        (generator_index, element_index)
+        for generator_index in range(ah337.MUTABLE_GENERATORS)
+        for element_index in range(ah337.ELEMENT_BITS)
+    )
+    survivors = []
+    from itertools import combinations
+    for radius in range(ah337.MAX_RADIUS + 1):
+        mutations_iter = ((),) if radius == 0 else combinations(coordinates, radius)
+        for mutations in mutations_iter:
+            candidate = list(ah337.BASE)
+            for generator_index, element_index in mutations:
+                candidate[generator_index] ^= 1 << element_index
+            inspected = ah337.inspect_family(tuple(candidate))
+            if inspected is not None:
+                survivors.append((tuple(candidate), inspected))
+    assert examined == 36051 and len(survivors) == 26
     local_counts = {"families_examined": examined, "survivors": len(survivors)}
-    for _, generators, _ in survivors:
+    for generators, _ in survivors:
         data = residual_external_cover_data(
             generators,
             ah337.INTERNAL,

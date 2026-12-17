@@ -5,18 +5,18 @@
 
 ## Enunciado
 
-Seja (G=(V,E,w)) um grafo finito conexo com pesos positivos. Para uma árvore geradora (T\subseteq E), defina
+Seja \\(G=(V,E,w)) um grafo finito conexo com pesos positivos. Para uma árvore geradora (T\subseteq E), defina
 [
 C_w(T)=\sum_{e\in T}w(e)
-]
+\\]
 e
 [
 Q_w(T)=\sum_{\{u,v\}\in E\setminus T}
 \left(w(\{u,v\})+d_{T,w}(u,v)\right),
-]
-onde (d_{T,w}(u,v)) é a soma dos pesos no único caminho de (u) a (v) em (T).
+\\]
+onde \\(d_{T,w}(u,v)\\) é a soma dos pesos no único caminho de \\(u\\) a \\(v\\) em \\(T\\).
 
-Considere a resposta lexicográfica em dois níveis: primeiro minimizam-se (C_w(T)); entre as árvores de custo primário mínimo, minimiza-se (Q_w(T)). A resposta numérica é a quádrupla formada pelo custo primário mínimo, número de árvores primariamente mínimas, mínimo secundário e número de minimizadores secundários.
+Considere a resposta lexicográfica em dois níveis: primeiro minimizam-se \\(C_w(T)\\); entre as árvores de custo primário mínimo, minimiza-se \\(Q_w(T)\\). A resposta numérica é a quádrupla formada pelo custo primário mínimo, número de árvores primariamente mínimas, mínimo secundário e número de minimizadores secundários.
 
 Se \(\varphi:V\to V\) é um automorfismo ponderado, isto é, uma bijeção que preserva adjacência e pesos, então, para toda aresta (e\in E) e todo inteiro \(\delta\) tal que \(w(e)+\delta>0\), as respostas numéricas das perturbações isoladas \((e,\delta)\) e \((\varphi(e),\delta)\) são iguais.
 
@@ -29,20 +29,20 @@ Fixe \(e\in E\) e \(\delta\) admissível. Denote por \(w_{e,\delta}\) o peso obt
 A aplicação induzida
 [
 T\longmapsto \varphi(T)=\{\varphi(f):f\in T\}
-]
+\\]
 é uma bijeção entre as árvores geradoras dos dois grafos perturbados. Para cada árvore (T), a preservação dos pesos implica
 [
 C_{w_{e,\delta}}(T)
 =C_{w_{\varphi(e),\delta}}(\varphi(T)).
-]
+\\]
 Assim, a bijeção preserva o custo primário e leva o conjunto completo de árvores primariamente mínimas de um problema ao do outro, preservando sua cardinalidade.
 
-Além disso, \(\varphi\) leva o caminho único de (u) a (v) em (T) ao caminho único de \(\varphi(u)\) a \(\varphi(v)\) em \(\varphi(T)\), com os mesmos pesos aresta a aresta. Portanto,
+Além disso, \(\varphi\) leva o caminho único de \\(u\\) a \\(v\\) em (T) ao caminho único de \(\varphi(u)\) a \(\varphi(v)\) em \(\varphi(T)\), com os mesmos pesos aresta a aresta. Portanto,
 [
 d_{T,w_{e,\delta}}(u,v)
 =d_{\varphi(T),w_{\varphi(e),\delta}}
 (\varphi(u),\varphi(v)).
-]
+\\]
 A soma que define (Q), tomada sobre as arestas fora da árvore, também é preservada termo a termo pela bijeção. Logo, os escores secundários correspondentes são iguais; seus mínimos e multiplicidades também coincidem. Isso prova a igualdade das quatro componentes da resposta numérica.
 
 Finalmente, como \(w(e)=w(\varphi(e))\), a condição de admissibilidade \(w(e)+\delta>0\) é idêntica para as duas arestas. A igualdade vale para cada \(\delta\) do domínio comum e, portanto, para a assinatura completa do perfil numérico. Aplicando o argumento a cada elemento do grupo, toda órbita fica contida em uma classe numérica. \(\square\)

@@ -12,6 +12,8 @@ on:
       - "scripts/verify_stage583cz3ah7_394_full_graph_to_cellular_isomorphism.py"
       - "scripts/verify_stage583cz3ah7_396_local_tree_transport.py"
       - "scripts/tests/test_stage583cz3ah7_396_local_tree_transport.py"
+      - "diario_de_pesquisa/etapa-583cz3ah7-396-local-tree-transport-2026-12-17.md"
+      - "indice-mestre.md"
       - ".github/workflows/verify-stage583cz3ah7-396.yml"
   workflow_dispatch:
 permissions:

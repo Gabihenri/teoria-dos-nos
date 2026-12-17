@@ -111,6 +111,6 @@ def analyze(manifest):
 def main():
     p=argparse.ArgumentParser();p.add_argument("--manifest",type=Path,required=True);p.add_argument("--output",type=Path,required=True);a=p.parse_args()
     result=analyze(load_manifest(a.manifest));a.output.parent.mkdir(parents=True,exist_ok=True)
-    a.output.write_text(json.dumps(result,indent=2,sort_keys=True)+"\\n")
+    a.output.write_text(json.dumps(result,indent=2,sort_keys=True)+"\n")
     print(json.dumps({t:{h:{"blockers":v["blocker_count"],"rank":v["rational_rank"],"nullity":v["nullity_in_class_space"],"singular_values":v["singular_values"],"zero_classes":v["zero_support_classes"]} for h,v in fam.items()} for t,fam in result["results_by_threshold"].items()},sort_keys=True))
 if __name__=="__main__": main()

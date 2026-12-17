@@ -64,3 +64,32 @@ quad\longrightarrow\quad
 Assim, o estado final tem um sinal oposto e dois sinais (s) para (L=3), conforme a descrição algébrica geral em G2.
 
 **Correção de rastreabilidade:** os resultados de imagem obtidos nesta inspeção correspondem a `omega_3.png` e `omega_4.png`; não se deve inferir que `omega_1.png` ou `omega_5.png` foram visualmente inspecionadas. A nota permanece parcial.
+
+
+## Revisão decisiva: prancha completa no PDF oficial, página impressa 46
+
+A figura completa de (L=3) foi inspecionada no PDF oficial arXiv:2606.22410v1, página impressa 46 (página PDF de índice 45). Essa prancha contém a sequência inteira em três linhas; portanto, a reconstrução não precisa depender de localizar arquivos raster nomeados `omega_1.png) etc. A nomenclatura anterior de arquivos individuais deve ser tratada apenas como referência de tentativa, não como identificação canônica dos estágios.
+
+### Leitura da prancha, em ordem
+
+1. **Superior esquerdo — estado inicial:** dois fios externos verticais orientados para cima, conectados pela região central de twist; (Z=(s,s,s)).
+2. **Superior direito — após (2\times R3):** duas regiões circuladas, uma em cada extremidade, mostram o deslocamento local dos crossings extremos através dos fios/ramo do seed. A região central entre as duas zonas permanece desenhada.
+3. **Centro esquerdo — entrada da etapa (2\times R1):** a configuração obtida após os R3 é repetida como origem da segunda transformação.
+4. **Centro direito — após (2\times R1):** as duas pequenas voltas locais das extremidades foram removidas; a parte central do twist e os fios externos permanecem.
+5. **Inferior esquerdo — entrada da etapa R2:** configuração imediatamente anterior à inserção do par cancelável.
+6. **Inferior direito — após R2:** o desenho final volta a exibir três crossings no bloco residual, com o estado rotulado (Z=(-s,s,s)).
+
+### O que a figura realmente permite concluir
+
+- A prancha confirma visualmente a ordem global (2R3\to2R1\to R2).
+- As duas zonas extremas são tratadas simetricamente nas duas primeiras etapas.
+- A transformação final insere um par cancelável e muda a palavra de sinais homogênea ((s,s,s)) para uma palavra com um sinal oposto ((-s,s,s)).
+- A legenda e o texto formal da Proposição 5.12 identificam os movimentos e a equivalência relativa à fronteira do disco de plantio.
+
+### O que continua fora do certificado
+
+A prancha é uma ilustração topológica, não um diagrama combinatório codificado. Não fornece IDs persistentes de crossings, lista de semiarcos, rotações cíclicas, Gauss code ou PD code. Assim, não é possível produzir honestamente um certificado mecânico de R3/R1/R2 apenas a partir da figura rasterizada. A próxima formalização deve codificar cada estágio como um tangle planar com fronteira fixa, incluindo a ordem dos pontos de interseção da fronteira e as relações over/under, e só então verificar cada movimento local.
+
+### Correção de rastreabilidade
+
+A referência visual primária agora é a prancha completa do PDF, página impressa 46, e não a suposição de que os arquivos `omega_1.png` e `omega_5.png` tenham sido inspecionados separadamente. Esta revisão substitui a pendência anterior de localizar tais arquivos para fins de compreender a sequência ilustrada; não substitui a transcrição combinatória ainda ausente.

@@ -1,0 +1,27 @@
+name: Verify Stage 583-CZ.3-AH.7.452 Exact Residual Value Pairing
+run-name: AH.7.452 compare exact residual-value multisets across companion matches
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/verify_stage583cz3ah7_452_exact_residual_value_pairing.py"
+      - "scripts/tests/test_stage583cz3ah7_452_exact_residual_value_pairing.py"
+      - "scripts/verify_stage583cz3ah7_450_common_companion_pairing.py"
+      - "scripts/verify_stage583cz3ah7_429_interaction_residuals.py"
+      - ".github/workflows/verify-stage583cz3ah7-452.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  exact-residual-value-pairing:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Compare exact joint residual-value multisets
+        run: python scripts/verify_stage583cz3ah7_452_exact_residual_value_pairing.py
+      - name: Run exact residual-value pairing tests
+        run: python -m unittest scripts/tests/test_stage583cz3ah7_452_exact_residual_value_pairing.py -v

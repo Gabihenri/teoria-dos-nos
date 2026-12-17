@@ -92,3 +92,5 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+
+# CI trigger: workflow definition is now present.

@@ -82,7 +82,10 @@ def quotient_edge_provenance(surfaces, gluings, offsets, degrees):
                 raise AssertionError("edge-class endpoint mismatch")
             representative[member] = (root, sign)
         representative[members[0]] = (root, 1)
-    return representative
+    vertex_provenance = {(i, vertex): vu.find((i, vertex))
+                         for i, surface in enumerate(surfaces)
+                         for vertex in surface["vertices"]}
+    return representative, vertex_provenance
 
 
 def _inverse(word):
@@ -109,12 +112,26 @@ def _translate_tagged_walk(walk, provenance, edge_images):
     return _reduce(result)
 
 
-def _boundary_walk(vertex_index, component, provenance, edge_images):
-    return _translate_tagged_walk(
-        [(vertex_index, edge, 1) for edge in component["edges"]],
-        provenance,
-        edge_images,
-    )
+def _boundary_walk(vertex_index, surface, component, provenance, edge_images):
+    walk = []
+    vertices, edges = component["vertices"], component["edges"]
+    for i, edge in enumerate(edges):
+        start, finish = vertices[i], vertices[(i + 1) % len(vertices)]
+        endpoints = surface["edges"][edge]
+        if endpoints == (start, finish):
+            sign = 1
+        elif endpoints == (finish, start):
+            sign = -1
+        else:
+            raise ValueError("boundary edge does not follow its source cycle")
+        walk.append((vertex_index, edge, sign))
+    return _translate_tagged_walk(walk, provenance, edge_images)
+
+
+def _translate_quotient_walk(walk, edge_images):
+    return _reduce(letter for edge, sign in walk
+                   for letter in (edge_images[edge] if sign == 1
+                                  else _inverse(edge_images[edge])))
 
 
 def _path_walk(vertex_index, surface, start, finish):
@@ -124,40 +141,15 @@ def _path_walk(vertex_index, surface, start, finish):
 
 
 def _based_boundary_word(vertex_index, surface, component, quotient, primal_tree,
-                         provenance, edge_images):
+                         vertex_provenance, provenance, edge_images):
     root = min(quotient["vertices"], key=repr)
     start = component["vertices"][0]
-    target = (vertex_index, start)
-    target_class = None
-    # Locate the quotient vertex represented by this tagged surface vertex.
-    # Reconstruct vertex classes from the provenance's edge endpoints.
-    # The tree path is computed in the quotient using the same tagged vertex key.
-    # AH.385 stores quotient vertices as union-find representatives.
-    # Derive that representative from an incident boundary edge endpoint.
-    for edge in component["edges"]:
-        qedge, _ = provenance[(vertex_index, edge)]
-        break
-    # Find the quotient vertex by matching the tagged vertex against quotient endpoints.
-    for qvertex in quotient["vertices"]:
-        if qvertex == target or qvertex == (vertex_index, start):
-            target_class = qvertex
-            break
-    if target_class is None:
-        # quotient vertex representatives are union-find roots; find via endpoint incidence
-        for qedge, ends in quotient["edges"].items():
-            for endpoint in ends:
-                if endpoint == target:
-                    target_class = endpoint
-                    break
-            if target_class is not None:
-                break
-    if target_class is None:
-        raise ValueError("could not resolve boundary start vertex in quotient")
+    target_class = vertex_provenance[(vertex_index, start)]
     connector = AH392._tree_path(quotient, primal_tree, root, target_class)
-    connector_word = _translate_tagged_walk(
-        [(0, edge, sign) for edge, sign in connector], provenance, edge_images
+    connector_word = _translate_quotient_walk(connector, edge_images)
+    boundary_word = _boundary_walk(
+        vertex_index, surface, component, provenance, edge_images
     )
-    boundary_word = _boundary_walk(vertex_index, component, provenance, edge_images)
     return _reduce(connector_word + boundary_word + _inverse(connector_word))
 
 
@@ -170,7 +162,7 @@ def verify():
     quotient = quotient_result["complex"]
     primal_tree = AH392.spanning_tree(quotient, reverse=False)
     decomposition = AH392._tree_cotree_basis(quotient, primal_tree)
-    provenance = quotient_edge_provenance(surfaces, gluings, offsets, degrees)
+    provenance, vertex_provenance = quotient_edge_provenance(surfaces, gluings, offsets, degrees)
 
     # Map each boundary cycle to the same global quotient basepoint. The two
     # sides of a gluing must represent the same based loop, with the supplied
@@ -181,7 +173,7 @@ def verify():
         right = surfaces[gluing["right"]]["boundary_components"][gluing["right_boundary"]]
         left_word = _based_boundary_word(
             gluing["left"], surfaces[gluing["left"]], left, quotient, primal_tree,
-            provenance, decomposition["edge_images"]
+            vertex_provenance, provenance, decomposition["edge_images"]
         )
         right_word = _based_boundary_word(
             gluing["right"], surfaces[gluing["right"]], right, quotient, primal_tree,

@@ -1,4 +1,6 @@
 
+- **Carmi–Cohen — lema condicional de comutação RII/smoothing (17/12/2026):** provado que remoções RII com suportes disjuntos do crossing residual comutam com o smoothing orientado, relativamente à fronteira. Aplicação a G7 é condicional a G5–G6 geométricos e ao transporte anti-paralelo do Lema 6.6. Ver seção 16 do documento técnico.
+
 - **Carmi–Cohen — reforço do verificador RII (17/12/2026):** adicionada validação de quatro portos distintos, disjunção dos crossings entre pares, exclusão do crossing residual dos pares removidos e sinal residual ±1; três testes negativos novos. Commits `44e72ce` e `62520a6`. CI não confirmada; G4–G6 continuam pendentes de geometria. Ver seção 15 do documento técnico.
 
 - **Carmi–Cohen — verificador de consistência RII orientado (17/12/2026):** criado `scripts/verify_oriented_rii_certificate.py`, quatro testes e workflow dedicado. Valida consistência de sinais, ramos, pareamento Z+/Z−, crossing residual e assinatura de fronteira; não reconstrói a geometria planar nem prova bigons. CI ainda não confirmada. Ver seção 14 de `fundamentals/leitura-direta-G2-e-limites-carmi-cohen-2026-12-17.md`.

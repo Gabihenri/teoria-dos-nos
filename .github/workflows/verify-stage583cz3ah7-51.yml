@@ -1,0 +1,36 @@
+name: Verify Stage 583-CZ.3-AH.7.51 K44 Certificate
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/analyze_stage583cz3ah7_51_k44_certificate.py"
+      - "scripts/tests/test_stage583cz3ah7_51_k44_certificate.py"
+      - "dados/ah735-significant-sextuple-manifest.json"
+      - ".github/workflows/verify-stage583cz3ah7-51.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit-ah7-51:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run synthetic controls
+        run: python -m unittest discover -s scripts/tests -p "test_stage583cz3ah7_51_k44_certificate.py" -v
+      - name: Verify source manifest
+        run: echo "c7e250ecbd08cb3ae2ee4b57ed90ebec10f652cec256b5e36942105724c1f595  dados/ah735-significant-sextuple-manifest.json" | sha256sum -c -
+      - name: Compute K4,4 certificate
+        run: |
+          mkdir -p artifacts
+          python scripts/analyze_stage583cz3ah7_51_k44_certificate.py --manifest dados/ah735-significant-sextuple-manifest.json --output artifacts/borromean_stage583cz3ah7_51_k44_certificate.json
+          sha256sum artifacts/borromean_stage583cz3ah7_51_k44_certificate.json > artifacts/borromean_stage583cz3ah7_51_k44_certificate.sha256
+      - name: Upload exact certificate
+        uses: actions/upload-artifact@v4
+        with:
+          name: borromean-stage583cz3ah7-51-k44-certificate
+          path: artifacts/borromean_stage583cz3ah7_51_k44_certificate.*
+          if-no-files-found: error

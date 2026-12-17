@@ -94,12 +94,19 @@ def verify():
         raise AssertionError("baseline disagrees with AH.421")
 
     scenarios = []
+    excluded_nonpositive = []
     for pair in sorted(weights):
         for delta in (-1, 1):
             changed = dict(weights)
             changed[pair] += delta
             if changed[pair] <= 0:
-                raise AssertionError("perturbation produced nonpositive edge weight")
+                excluded_nonpositive.append({
+                    "perturbed_edge": list(pair),
+                    "delta": delta,
+                    "baseline_weight": weights[pair],
+                    "reason": "weight must remain strictly positive",
+                })
+                continue
             result = _enumerate(vertices, changed)
             winners = [tuple(tuple(edge) for edge in tree) for tree in result["selected_trees"]]
             selected_unchanged = len(winners) == 1 and set(winners[0]) == selected_base
@@ -115,6 +122,8 @@ def verify():
         "vertices": len(vertices),
         "edges": len(weights),
         "perturbation_scenarios": len(scenarios),
+        "excluded_nonpositive_scenarios": excluded_nonpositive,
+        "excluded_scenario_count": len(excluded_nonpositive),
         "baseline": baseline,
         "scenarios": scenarios,
         "primary_cost_values": sorted({row["mst_cost"] for row in scenarios}),

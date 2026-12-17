@@ -78,3 +78,19 @@ Não identificamos contradição interna na sequência textual de G2 nesta leitu
 
 - Carmi–Cohen, arXiv:2606.22410v1, Proposition 5.12 (G0–G8), especialmente G2, pp. 44–47.
 - Carmi–Cohen, seções 5.1–5.6: compressão, Lemma 5.8 e Theorem 5.10.
+
+## 6. Errata sobre a definição de Bhost (17/12/2026)
+
+A seção 3 acima continha uma interpretação incorreta: o artigo define explicitamente (B_{host}) usando o pre-planting host shadow **com o seed crossing ainda contado** (seção 5.1.1, p. 25; linhas 1097–1114 no PDF). A frase de que o host usado em (B_{host}) já seria o diagrama após suavizar o seed está retirada.
+
+Para um diagrama mínimo de trevo com n=3 e ℓ=1:
+[
+B_{host}=3n+ell-1=9,qquad widehat B=B_{host}+11=20.
+]
+O Lema 5.8 afirma (G_r(Q_ho)) para (r>widehat B+2), isto é, para (r>22). Portanto, se a família residual de comprimento L=23, com grau JVP 51, for de fato o cubo residual (Q_ho) da máquina no host fixo do trevo, existe uma incompatibilidade direta com a consequência universal de Proposition 5.12 + Theorem 5.6 + Lemma 5.8.
+
+O argumento não depende de Theorem 5.10 nem de sua hipótese posterior de vanishing do host: a objeção atinge o Lema 5.8, que não exige âncora nem vanishing positivo do host, apenas (C1)–(C4) uniformemente.
+
+A objeção permanece **condicional à identificação geométrica** da família residual com o estado all-positive de (Q_ho). O cálculo algébrico da recorrência e a conversão para a base (1,x) foram reproduzidos no nosso verificador; a derivação da recorrência a partir do diagrama específico do trevo ainda precisa ser refeita diretamente por nós. A auditoria externa de Barnett fornece a recorrência, os valores iniciais e a identificação proposta, mas isso ainda é evidência externa, não derivação geométrica própria.
+
+A aritmética do limiar (22) está correta sob a definição do artigo. A correção anterior que reduzia (B_{host}) em dois foi incorreta.

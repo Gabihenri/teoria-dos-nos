@@ -47,11 +47,11 @@ A classe numérica de quatro arestas
 
 Esse achado é compatível com o lema AH.459: a implicação “mesma órbita (Rightarrow) mesma resposta” é verdadeira, mas, nesta instância, não agrupa arestas distintas. A recíproca não vale aqui: quatro arestas distintas têm a mesma assinatura numérica sem pertencer à mesma órbita.
 
-**Situação de validação:** o cálculo e o artefato JSON da CI `50104714656` foram concluídos; os testes unitários ainda estavam em execução na última consulta. Logo, os valores são resultados computacionais produzidos, mas a AH.458 ainda não está homologada.
+**Homologada computacionalmente** na CI `50104714656` (cálculo integral, artefato JSON e testes unitários aprovados). A instância possui grupo de automorfismos ponderados trivial; as 18 órbitas são unitárias. A classe de quatro arestas é formada por quatro órbitas distintas.
 
 ## Estado
 
-Implementação publicada; cálculo exato concluído e artefato produzido na CI `50104714656`; testes unitários ainda pendentes na última consulta. Não declarar homologação até CI verde.
+**Homologada computacionalmente** na CI `50104714656` (cálculo integral + testes aprovados).
 
 ## Limites
 

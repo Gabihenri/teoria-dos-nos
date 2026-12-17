@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""AH.7.456: exact discrete response census for every edge in the finite graph."""
+"""AH.7.456: exact discrete response census for every edge in the finite graph.\n\nThe admissible perturbation domain is recorded per edge and included in class keys.\n"""
 import importlib.util
 from collections import defaultdict
 from pathlib import Path

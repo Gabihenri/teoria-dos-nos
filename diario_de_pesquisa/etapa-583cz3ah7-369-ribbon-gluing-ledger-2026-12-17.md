@@ -59,4 +59,10 @@ Portanto, esta etapa entrega um livro combinatório de colagem e um certificado 
 - `scripts/tests/test_stage583cz3ah7_369_ribbon_gluing_ledger.py`
 - `.github/workflows/verify-stage583cz3ah7-369.yml`
 
-**Estado inicial:** implementação proposta; homologação condicionada à CI.
+## Homologação CI
+
+- Execução: [50047809957](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50047809957) — sucesso.
+- Verificador executado sem erro; suíte específica: **8 testes aprovados**.
+- Homologação restrita ao livro combinatório, à bijeção de costura e aos invariantes sob as hipóteses declaradas. Não homologa reconstrução de um único quociente ribbon.
+
+**Estado:** homologada para o escopo declarado.

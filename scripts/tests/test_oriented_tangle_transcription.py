@@ -1,6 +1,7 @@
 import unittest
 from scripts.verify_oriented_tangle_transcription import (
-    Crossing, OrientedArc, OrientedTangle, validate_tangle,\n    boundary_orientation_signature, relative_boundary_errors,
+    Crossing, OrientedArc, OrientedTangle, validate_tangle,
+    boundary_orientation_signature, relative_boundary_errors,
 )
 
 def valid():

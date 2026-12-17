@@ -404,3 +404,6 @@ Após a correção dos IDs de estágio, a inspeção do mesmo validador encontro
 A verificação agora só calcula unicidade quando todos os IDs presentes são strings não vazias; caso contrário, marca a estrutura de crossings como incompleta. Foi adicionado teste adversarial `test_unhashable_crossing_id_is_rejected_without_crashing`.
 
 Commits: `634c05c6b0f335dd719bcaf55d2b8c67e5ee6ed5` (correção) e `f695ee13a9d8dcce283ee5a6e410f3ec4f9ee1f0` (teste). A CI do novo commit ainda não foi localizada na consulta de workflows. A correção anterior dos IDs de estágio, em contraste, foi aprovada no run `50163671948`, job `unit-tests`, com os passos de regressão, bookkeeping e rejeição do template incompleto todos em sucesso.
+
+
+**Resultado posterior da CI:** o teste adversarial de crossing ID não-hashable foi aprovado no run `50163918799`, job `unit-tests`. Os passos `Run G2 L3 readiness regression tests`, `Check template bookkeeping` e `Confirm incomplete template is not certified` concluíram com sucesso. A aprovação cobre o validador de prontidão e o bookkeeping; não certifica movimentos geométricos.

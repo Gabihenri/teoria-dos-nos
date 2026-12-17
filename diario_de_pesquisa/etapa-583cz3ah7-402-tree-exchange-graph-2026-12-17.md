@@ -19,8 +19,8 @@ O verificador constrói o grafo de trocas, testa conectividade, graus, distânci
 
 Para o fixture AH.386, o resultado esperado é:
 - oito árvores geradoras;
-- doze trocas elementares não orientadas;
-- grau três em cada vértice do grafo de trocas;
+- dezoito trocas elementares não orientadas;
+- sequência de graus (4, 4, 4, 4, 5, 5, 5, 5);
 - grafo de trocas conexo;
 - diâmetro dois.
 

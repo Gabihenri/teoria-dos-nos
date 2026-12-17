@@ -144,3 +144,9 @@ O script enumera os multiconjuntos, constrói todas as fibras, identifica as fib
 **Conclusão metodológica:** não devemos tentar provar P≥D cobrando cada fibra dupla somente da fibra da união total. A energia pode estar distribuída por várias fibras grandes, como mostra a testemunha (1,3,5,9,19).
 
 Próximo passo AH.7.303: procurar uma decomposição local da energia P em blocos associados às fibras duplas, com controle de sobreposição entre blocos. A prioridade será compreender se as fibras múltiplas de tamanho quatro da testemunha podem ser associadas a grupos de fibras duplas sem dupla contagem.
+
+## 8. CI, correção e homologação
+
+A primeira execução falhou porque as asserções de totais por categoria não incluíam a categoria interna já auditada na AH.7.301. O código de enumeração havia contado corretamente as fibras internas, mas o dicionário esperado estava incompleto. Corrigimos as asserções do verificador e dos testes para incluir explicitamente 11.085 famílias e 12.150 incidências da categoria interna.
+
+A execução final [50019838144](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50019838144) concluiu com sucesso: censo exato e testes unitários aprovados. A execução [50019831932](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50019831932) passou pelo censo, mas sua etapa de testes usou a versão intermediária do teste; não é considerada homologação final.

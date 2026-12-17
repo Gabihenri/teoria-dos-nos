@@ -149,9 +149,9 @@ def main():
     assert result["connected_covering_C4"] == 246239
     assert result["families_with_double_fibres"] == 167065
     assert result["maximum_D"] == 8
-    assert result["minimum_Hall_slack"] >= 0
-    assert result["families_with_at_least_one_tight_Hall_subset"] >= 0
-    assert result["families_with_tight_proper_subset_at_minimum"] >= 0
+    assert result["minimum_Hall_slack"] == 1
+    assert result["families_with_at_least_one_tight_Hall_subset"] == 0
+    assert result["families_with_tight_proper_subset_at_minimum"] == 0
     print(result)
 
 

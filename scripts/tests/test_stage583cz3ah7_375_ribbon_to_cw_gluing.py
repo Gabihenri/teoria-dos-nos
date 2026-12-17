@@ -24,7 +24,7 @@ def test_ribbon_adapter_exports_all_cells_and_boundary_cycle():
 def test_two_ribbon_disks_compose_to_sphere():
     result = M.compose_ribbon_presentations(DISK, DISK, [(0, 0)], [0])
     assert result["quotient"]["quotient_counts"] == {
-        "vertices": 4, "edges": 4, "faces": 2, "euler_characteristic": 2
+        "vertices": 4, "edges": 8, "faces": 6, "euler_characteristic": 2
     }
 
 

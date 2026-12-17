@@ -77,8 +77,14 @@ def audit_parameters(min_m=6,max_m=7):
     for m in range(min_m,max_m+1):
         minimum=None
         vectors=0
+        # A generator on an m-point ground set cannot have size >m.
+        # Enumerate only feasible coordinates g2,...,gm and pad the
+        # remaining g_{m+1},...,g40 with zeros. This is exhaustive but
+        # removes impossible coordinates that caused a combinatorial blow-up.
+        slots=max(1,m-1)
         for total in range(m+1):
-            for counts in weak_compositions_bounded(total,39):
+            for feasible in weak_compositions_bounded(total,slots):
+                counts=feasible+(0,)*(39-slots)
                 value=missing_levels_lower_bound(m,*counts)
                 minimum=value if minimum is None else min(minimum,value)
                 vectors+=1

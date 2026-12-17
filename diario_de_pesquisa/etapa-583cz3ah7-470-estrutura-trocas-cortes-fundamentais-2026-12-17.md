@@ -26,6 +26,23 @@ O objeto relevante é a fronteira de corte, não a lista de caminhos fundamentai
 - Testes: `scripts/tests/test_stage583cz3ah7_470_cut_exchange_structure.py`
 - Workflow: `.github/workflows/verify-stage583cz3ah7-470.yml`
 
+## Resultado exato do cálculo
+
+O artefato AH.470 encontrou duas transições e confirmou que as partições fundamentais mudam em ambas. Em cada troca, a aresta que entra cruza o corte antigo, mas deixa de cruzar o novo; a aresta que sai faz o movimento inverso.
+
+| Evento | Aresta perturbada | Sai | Entra | Partição antiga | Partição nova | Inclinação |
+|---|---|---|---|---|---|---:|
+| `-6` | (1,5) | (4,5) | (2,3) | {0,2,4,5,6,7} | {1,3} | {0,1,2,3,4,6,7} | {5} | 5 → 4 |
+| `-17/3` | (4,6) | (6,7) | (2,7) | {0,1,2,3,4,5} | {6,7} | {0,1,2,3,4,5,7} | {6} | 7 → 4 |
+
+As cardinalidades das fronteiras de acordes caem, respectivamente, em 1 e 3, exatamente como as inclinações. O verificador conferiu essa igualdade nos dois eventos e publicou o artefato; os testes unitários ainda estavam em execução no último status consultado.
+
+## Interpretação estrutural
+
+A troca de base altera qual componente fica isolado após remover a aresta perturbada. O conjunto de acordes que atravessa o corte muda, e sua cardinalidade determina a nova inclinação. A aresta que entra e a que sai trocam seus papéis em relação às duas fronteiras; as demais arestas que passam a cruzar ou deixam de cruzar o corte explicam a diferença líquida.
+
+Esse padrão é uma descrição exata dos dois eventos desta instância. Uma regra geral para atualizações de cortes sob troca de base será formulada e provada separadamente, sem extrapolar os dois exemplos.
+
 ## Estado epistemológico
 
 A igualdade entre a inclinação e a cardinalidade dos acordes no corte é demonstrada em AH.469. AH.470 é uma auditoria específica das duas trocas de base observadas, para identificar se a diferença de inclinações pode ser lida diretamente na mudança da fronteira de corte. Não se presume uma regra universal para todas as trocas de árvore.

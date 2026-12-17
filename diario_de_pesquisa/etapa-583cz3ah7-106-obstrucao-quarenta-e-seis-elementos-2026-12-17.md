@@ -1,7 +1,7 @@
 # Etapa 583-CZ.3-AH.7.106 — obstrução no nível dos conjuntos de quarenta e seis elementos
 
 **Data:** 17/12/2026  
-**Estado:** FORMULAÇÃO E AUDITORIA COMPUTACIONAL SUBMETIDAS À CI.
+**Estado:** HOMOLOGADA — CI concluída com sucesso.
 
 ## 1. Estrutura geradora
 
@@ -72,3 +72,15 @@ A enumeração é exaustiva nesses dois universos, não amostragem, e não subst
 ## 6. Arquivos
 
 Script, testes, workflow e certificado \`artifacts/ah7106-46set-obstruction.json\` são associados a esta etapa. A homologação final será registrada após CI verde.
+
+
+## 7. Homologação
+
+A execução homologatória **49967715399** terminou com conclusão \`success\`:
+- seis testes aprovados;
+- auditoria exaustiva de 2.178 vetores viáveis (m=6: 462; m=7: 1.716);
+- auditoria e upload do certificado aprovados;
+- artefato ID \`17076699201\`, nome \`ah7106-46set-obstruction\`;
+- SHA-256 \`22560d22f16a28f779dd4fb7bf90bf4a2fffa7991c4a0b23d5b6a1aa59823695\`.
+
+**Conclusão:** AH.7.106 homologada. A CI valida implementação, testes e enumeração finita; não substitui a prova estrutural geral nem demonstra sharpness do limite.

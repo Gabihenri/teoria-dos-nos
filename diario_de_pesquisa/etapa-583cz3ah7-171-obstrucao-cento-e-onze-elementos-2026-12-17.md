@@ -1,7 +1,7 @@
 # Etapa 583-CZ.3-AH.7.171 — obstrução no nível dos conjuntos de 111 elementos
 
 **Data:** 17/12/2026  
-**Estado:** submetida à CI; conclusão algébrica exata, extensão combinatória condicional.
+**Estado:** CI 49983979981 aprovada; certificado computacional gerado. Conclusão algébrica exata, extensão combinatória condicional.
 
 ## Comparação dos déficits
 
@@ -49,3 +49,5 @@ Em (m=330), o lado direito é
 ## Limites lógicos
 
 A CI verifica código e aritmética inteira; não demonstra a extensão dos lemas estruturais a (k=111), nem atingibilidade, optimalidade ou novidade. A conclusão combinatória permanece condicional e exige auditoria matemática independente.
+
+- CI 1: [run 49983979981](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49983979981), `completed/success`; cinco testes, geração do certificado e upload aprovados. Artefato ID `17084820243`, SHA-256 `6df6dce287a58d6fc18d8fb4861ab98c20258ee4d9c6998da7b82ff463a4140f`.

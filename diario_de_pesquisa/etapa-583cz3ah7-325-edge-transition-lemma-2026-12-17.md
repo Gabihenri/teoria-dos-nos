@@ -52,3 +52,7 @@ A etapa inclui testes automatizados e workflow independente. O teste é uma audi
 **Em aberto:** se as identidades locais, combinadas com as fibras e a fatia externa única, impedem seis ou sete rótulos ou permitem uma construção.
 
 Próximo passo: estudar ciclos no grafo essencial. Ao percorrer um ciclo, as transições removem partes de geradores e precisam retornar ao rótulo inicial; essa condição de fechamento pode impor restrições de interseção e oferecer uma obstrução global.
+
+## 6. Correção de orientação do certificado
+
+A primeira execução do workflow detectou uma inversão na orientação dos extremos no script de auditoria: o código havia chamado de rótulo maior aquele pertencente à cobertura que já continha o gerador alternado. A identidade algébrica implica o contrário. Corrigimos o verificador: o extremo cuja cobertura **não** contém (j) tem o rótulo maior; ao acrescentar (j), o resíduo diminui por (B_j). A falha foi do orientador do certificado, não do lema. A CI foi reacionada após a correção para validar essa alteração.

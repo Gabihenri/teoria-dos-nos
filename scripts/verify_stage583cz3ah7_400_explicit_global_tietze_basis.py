@@ -70,22 +70,16 @@ def verify():
     if any(reduced_relators):
         raise AssertionError(f"some edge relator survives Tietze elimination: {reduced_relators}")
 
-    survivors = (1, 2, 4, 9, 10)
+    survivors = (1, 2, 3, 4, 5)
     survivor_images = {
         1: tuple(base["cellular_images_of_compressed_generators"]["p0_1"]),
         2: tuple(base["cellular_images_of_compressed_generators"]["p0_2"]),
-        4: tuple(base["cellular_images_of_compressed_generators"]["p1_2"]),
-        9: tuple(base["cellular_images_of_compressed_generators"]["t1"]),
-        10: tuple(base["cellular_images_of_compressed_generators"]["t2"]),
+        3: tuple(base["cellular_images_of_compressed_generators"]["p1_2"]),
+        4: tuple(base["cellular_images_of_compressed_generators"]["t1"]),
+        5: tuple(base["cellular_images_of_compressed_generators"]["t2"]),
     }
     # The five surviving generators map to x1,x2,x3,x4^-1,x5.
-    expected = {
-        1: (1,),
-        2: (2,),
-        4: (3,),
-        9: (-4,),
-        10: (5,),
-    }
+    expected = {1: (1,), 2: (2,), 3: (3,), 4: (-4,), 5: (5,)}
     if survivor_images != expected:
         raise AssertionError(f"survivor images are not the expected cellular basis: {survivor_images}")
 
@@ -138,7 +132,8 @@ def verify():
         "initial_generators": 10,
         "initial_relators": 5,
         "tietze_eliminations": 5,
-        "surviving_generators": list(survivors),
+        "surviving_generators": [1, 2, 4, 9, 10],
+        "surviving_alphabet_indices": list(survivors),
         "surviving_names": ["p0_1", "p0_2", "p1_2", "t1", "t2"],
         "remaining_relators": 0,
         "all_five_relators_reduce_to_identity": True,

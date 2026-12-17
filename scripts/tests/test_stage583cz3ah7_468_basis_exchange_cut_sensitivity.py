@@ -1,4 +1,8 @@
 import unittest
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
 
 from scripts.verify_stage583cz3ah7_468_basis_exchange_cut_sensitivity import verify
 

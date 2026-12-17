@@ -119,3 +119,36 @@ Os desenhos permitem reconhecer a topologia esquemática dos resultados e distin
 - **Avanço real:** os painéis originais vinculados ao HTML foram recuperados e inspecionados; o bloqueio de acesso às figuras foi removido.
 - **Ainda pendente:** transcrição combinatória independente de uma instância L=3, com convenções explícitas, e certificado relativo à fronteira para os movimentos RII/R1.
 - **Conclusão permitida:** os desenhos corroboram visualmente os três padrões descritos pelos autores. Não se declara, ainda, uma verificação independente completa de G1.
+
+
+## 8. Atlas visual dos painéis de entrada e do plantio
+
+A abertura direta dos arquivos G1_1, G1_2 e G1_3 permite refinar o registro visual, sem extrapolar para uma transcrição PD.
+
+### G1_1 — configuração local de quatro pernas
+
+- Há quatro extremidades orientadas por setas, duas na parte superior e duas na inferior.
+- As quatro pernas encontram a circunferência que delimita a região de plantio.
+- Dentro da circunferência, duas linhas diagonais terminam em pontas livres desenhadas; o painel não apresenta uma codificação de crossing por over/under nesses encontros com a circunferência.
+- A figura funciona como esquema de região e portas, não como diagrama de nó completo rotulado.
+
+### G1_2 — máquina plantada com estado residual Z
+
+- O painel mostra explicitamente as quatro pernas/portos, identificados por (y_0,y'_0,y_{L+1},y'_{L+1}).
+- Entre os dois clasps laterais há um bloco residual marcado (Z).
+- O desenho contém laços/clasps laterais e uma sequência de arcos centrais ondulados, com setas de orientação em vários trechos.
+- A topologia do bloco residual é intencionalmente abstrata: os cruzamentos internos de Z não são enumerados nem rotulados.
+- O traço manual dos clasps não determina sozinho, em cada encontro, qual ramo passa por cima; por isso não é legítimo extrair sinais de crossing ou rotações cíclicas apenas da imagem.
+
+### G1_3 — esquema de isolamento da região interna
+
+- O painel mostra quatro pernas orientadas que atravessam a circunferência delimitadora em quatro pontos.
+- Dentro da circunferência aparecem dois fios aproximadamente verticais e separados.
+- Não há crossings desenhados no interior nessa figura.
+- O painel esclarece a disposição das portas e a região de suporte, mas não fornece a sequência de movimentos que liga a máquina de G1_2 a esse esquema.
+
+### Consequência para a reconstrução L=3
+
+A imagem G1_2 é esquemática em (Z), não uma instância com três crossings identificados. A variável (L) pertence ao bloco residual e não há, nesse painel, uma expansão de (Z) para (L=3) com rótulos e informação over/under. Assim, o requisito “transcrever G1 para L=3” não pode ser satisfeito apenas renomeando cruzamentos visíveis: a fonte publicada não fornece essa instância específica.
+
+**Próximo passo tecnicamente válido:** separar (a) a transcrição fiel da máquina genérica com (Z) tratado como caixa opaca e (b) uma instância concreta (L=3), que exigiria uma definição explícita de (Z) ou uma construção própria claramente marcada como exemplo auxiliar, não como dado dos autores.

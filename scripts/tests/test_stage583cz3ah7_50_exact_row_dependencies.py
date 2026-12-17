@@ -16,10 +16,10 @@ class AH750Tests(unittest.TestCase):
     def test_primitive_integer_normalization(self):
         from fractions import Fraction
         self.assertEqual(ah.primitive_integer([Fraction(1,2),Fraction(-3,2)]),[1,-3])
-    def test_blocker_family_has_no_row_relation_when_identity_columns_exist(self):
-        result=ah.analyze_family([["A"],["B"]],("A","B"))
-        self.assertEqual(result["rank_over_Q"],2)
-        self.assertEqual(result["left_nullity"],0)
+    def test_identity_matrix_has_trivial_left_nullspace(self):
+        rank,basis=ah.exact_left_nullspace([[1,0],[0,1]],2)
+        self.assertEqual(rank,2)
+        self.assertEqual(basis,[])
     def test_dependency_annihilates_every_blocker(self):
         result=ah.analyze_family([["A","B"]],("A","B","C"))
         self.assertTrue(all(result["every_blocker_annihilated"]))

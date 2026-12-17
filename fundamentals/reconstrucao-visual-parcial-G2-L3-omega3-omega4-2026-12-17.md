@@ -160,3 +160,15 @@ A página 46 do PDF v1 foi reaberta em resolução de página inteira. A figura 
 A figura é um desenho esquemático de tangle. Mesmo com a leitura visual direta, não é possível atribuir de modo inequívoco IDs a cada crossing, ordenar ciclicamente os quatro semiarcos em cada vértice, nem codificar todos os over/under e portos de fronteira sem uma convenção explícita de coordenadas e uma leitura ampliada dos traços. Por isso, **nenhum Gauss code, PD code ou certificado de Reidemeister foi preenchido**. A contabilidade visual confirma os estados e a sequência anunciada pelo texto, mas não constitui uma verificação computacional da isotopia relativa à fronteira.
 
 Fonte primária: Carmi–Cohen, arXiv:2606.22410v1, figura de conversão para (L=3), página impressa 46 (PDF, página 46).
+
+
+## Endurecimento do validador e CI dedicada
+
+O validador foi endurecido para tratar entradas malformadas como erros de validação, sem exceções inesperadas: raiz JSON não-objeto, estágios não-objeto, ledger ausente/não-lista, lista de crossings malformada e crossings não-objeto. O modo completo também exige explicitamente listas para incidências e discos.
+
+Foram acrescentados cinco testes adversariais de entrada malformada. Foi criado o workflow dedicado `.github/workflows/test-g2-l3-readiness.yml`, acionado apenas quando arquivos do validador, teste, template ou próprio workflow mudam. Ele executa:
+- os testes unittest;
+- o modo normal do verificador;
+- uma checagem de que o template deliberadamente vazio é rejeitado em `--require-complete`.
+
+**Estado:** arquivos publicados; a execução CI correspondente ainda precisa ser observada. Mesmo se passar, o workflow valida robustez do software e bookkeeping, não a topologia dos diagramas nem a validade geométrica de R3/R1/R2.

@@ -1,7 +1,7 @@
 # Etapa 583-CZ.3-AH.7.137 — obstrução no nível dos conjuntos de setenta e sete elementos
 
 **Data:** 17/12/2026  
-**Estado:** HOMOLOGADA — CI 49976182123 aprovada em 17/12/2026; artefato `ah7137-77set-obstruction` (ID 17080309520), SHA-256 `20727354df8a7f3da92be3e2cd6bcbfd3f92bdfc6bba51cd14774ba85389e79d`.
+**Estado:** HOMOLOGADA — CI 49976279997 aprovada em 17/12/2026; artefato `ah7137-77set-obstruction` (ID 17079923283), SHA-256 `52e785374da8ba0b17d1e72354d0fc6ade59fecd94e608d9fddc5a3a304ade60`.
 
 ## 1. Estrutura extrema
 

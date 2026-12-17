@@ -131,3 +131,18 @@ Foi aberta diretamente a versão v1 do PDF do arXiv, sem usar os códigos PD da 
 A figura G4 na p. 47 também foi inspecionada. Ela representa a alegação de que suavizar um crossing em cada clasp produz o twist anti-paralelo ordinário. Ainda não foi feita uma reconstrução de portos independente para G4; portanto (C4) não está homologada por esta leitura.
 
 **Resultado desta etapa:** a leitura direta do PDF foi repetida e localizada por página, mas não altera o veredito prudente: G2 e G4 seguem sob auditoria geométrica. Não declarar G2 refutado nem validado até concluir a transcrição independente.
+
+
+## 9. Auditoria estrutural de G7, G8 e do proxy de smoothing (17/12/2026)
+
+A inspeção direta da p. 48 impressa (PDF, página 47) permite separar a prova do proxy em três passos.
+
+**G7 — redução do twist após smoothing.** O bloco Z tem comprimento ímpar L e cruzamentos consecutivos anti-paralelos. A identidade local de Lemma 6.6 afirma que, em um par adjacente, suavizar um cruzamento e manter o outro é isotópico relativamente à fronteira a manter o primeiro com o sinal transportado oposto e suavizar o segundo. Depois de suavizar um cruzamento de Z, essa identidade faz o cruzamento vizinho nugatório; uma isotopia R1 o remove. Repetindo ao longo do bloco, os L−1 cruzamentos restantes são eliminados como kinks. Como L−1 é par, a conectividade local das quatro extremidades é a mesma do smoothing do seed. Esta é a razão de paridade que sustenta G7; não é uma consequência apenas do número ímpar sem a hipótese anti-paralela e a orientação compatível.
+
+**G5–G6 — cruzamento efetivo.** A construção escolhe uma correspondência RII fixa entre os cruzamentos pareados. Nos estados Z+ e Z−, cada par tem sinais opostos e cancela, deixando um único crossing não pareado. O sinal desse crossing define o sinal do cruzamento efetivo. A prova do proxy depende de a mesma correspondência RII funcionar nos dois estados e de as isotopias serem relativas à fronteira do disco de plantio.
+
+**G8 — duas máquinas.** Se as duas regiões de plantio forem discos disjuntos e todas as isotopias/cancelamentos forem suportados no interior de cada disco, as operações comutam e não alteram o diagrama exterior. Isso justifica a independência geométrica das duas coordenadas efetivas, desde que as hipóteses de disjunção e de suporte local sejam mantidas.
+
+**Lema 6.7 — dependências exatas.** A prova escrita usa: (i) cancelamentos RII fixos de G5–G6 para produzir o crossing efetivo; (ii) a redução de G7 para transportar o smoothing até o seed; (iii) isotopias relativas à fronteira para comutar com qualquer smoothing exterior; (iv) disjunção dos discos para o caso de duas máquinas. A passagem algébrica é coerente com essas hipóteses. A questão ainda não resolvida é a certificação por portos orientados de que os diagramas desenhados satisfazem, em cada estado, exatamente essas hipóteses.
+
+**Veredito desta subauditoria:** não encontramos contradição algébrica em G7/G8 ou na dedução formal do Lema 6.7. Também não os homologamos geometricamente: falta transcrição independente dos diagramas de G5–G7, incluindo a orientação e a correspondência de cada par RII. A principal pendência permanece a verificação de G2 e a realização completa da máquina em G5–G7.

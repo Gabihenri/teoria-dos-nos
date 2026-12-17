@@ -139,3 +139,10 @@ A execução 50137730192, job 154601683997, terminou com conclusão **success**.
 Foi reaberto o PDF original arXiv:2606.22410v1 e inspecionadas as páginas impressas 45–47. G2, p.45, realmente descreve R3/R1 em cada extremidade e inserção de R2; p.46 mostra a sequência ilustrativa para L=3; p.47 apresenta G3/G4 e G5–G6. A leitura própria confirma o conteúdo textual e a existência das figuras, mas não reconstrói ainda os portos cíclicos e a orientação em cada frame. Assim, a alegação externa de mudança dos quatro clasp signs ainda não foi reproduzida independentemente. G4/C4 também permanece sem transcrição própria de portos. O registro detalhado está em fundamentals/leitura-direta-G2-e-limites-carmi-cohen-2026-12-17.md, seção 8.
 
 Referências primárias: PDF arXiv:2606.22410v1, pp. 45–47. Referência de auditoria externa: Caleb Barnett, revisão de G2 de 31/10/2026. Nenhum resultado desta etapa é contraexemplo à conjectura de detecção do unknot.
+
+
+## 17/12/2026 — Auditoria estrutural de G7/G8 e do Lema 6.7
+
+A leitura da p. 48 impressa e das fórmulas das pp. 48–49 permite explicitar as dependências do smoothing proxy. Em um twist de comprimento ímpar L, a suavização de um crossing residual, combinada com a identidade local anti-paralela (Lemma 6.6), torna o crossing adjacente nugatório; remoções R1 sucessivas eliminam os L−1 crossings restantes. A paridade L−1 par preserva a conectividade local do seed smoothing. G5–G6 fornecem o crossing efetivo por cancelamentos RII fixos; G8 garante que operações em discos disjuntos com suporte interior comutam.
+
+A dedução formal do Lema 6.7 é coerente se esses cancelamentos RII e isotopias relativas à fronteira forem válidos nos diagramas desenhados. Não identificamos contradição algébrica em G7/G8, mas não homologamos sua geometria: falta transcrição independente dos portos orientados e da correspondência de pares RII em G5–G7. Documento técnico: seção 9 de fundamentals/leitura-direta-G2-e-limites-carmi-cohen-2026-12-17.md.

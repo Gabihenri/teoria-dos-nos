@@ -38,6 +38,6 @@ Esta etapa certifica o pareamento de fronteira e a consequência topológica. **
 - `.github/workflows/verify-stage583cz3ah7-368.yml`
 
 ## Auditoria inicial da CI
-Foram corrigidos dois problemas de fixture/execução: o exemplo anel+disco tinha subdivisões de fronteira com comprimentos distintos e foi substituído por anel+anel; a importação do módulo AH.367 foi tornada independente do diretório de execução para permitir coleta dos testes. A CI corrigida precisa concluir antes da homologação.
+Foram corrigidos dois problemas de fixture/execução: o exemplo anel+disco tinha subdivisões de fronteira com comprimentos distintos e foi substituído por anel+anel; a importação do módulo AH.367 foi tornada independente do diretório de execução para permitir coleta dos testes. A execução corrigida `50047261748` concluiu com sucesso: 9 testes passaram. A suíte cobre ciclos reversores, shifts, bijeção, validação de fronteiras selecionadas e os casos disco+disco e anel+anel.
 
-**Estado atual:** CI pendente.
+**Estado:** homologada para o escopo declarado.

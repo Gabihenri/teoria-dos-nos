@@ -1,0 +1,49 @@
+name: Verify Stage 583-CZ.3-AH.7.490 Laurent Projection Information Loss
+run-name: AH.7.490 Laurent projection information loss
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/verify_stage583cz3ah7_490_laurent_projection_information_loss.py"
+      - "scripts/tests/test_stage583cz3ah7_490_laurent_projection_information_loss.py"
+      - "scripts/verify_stage583cz3ah7_489_bivariate_boundary_generating_function.py"
+      - "scripts/verify_stage583cz3ah7_488_structural_boundary_swap.py"
+      - ".github/workflows/verify-stage583cz3ah7-490.yml"
+  workflow_dispatch:
+concurrency:
+  group: ah490-laurent-projection-information-loss
+  cancel-in-progress: true
+permissions:
+  contents: read
+jobs:
+  projection-information:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Audit bivariate-to-Laurent projection
+        run: python scripts/verify_stage583cz3ah7_490_laurent_projection_information_loss.py > result.json
+      - name: Publish result summary
+        run: |
+          python - <<'PY'
+          import json, os
+          d=json.load(open("result.json",encoding="utf-8"))
+          lines=["## AH.7.490 — Laurent projection information loss",
+                 f"- Valid directed exchanges: {d['valid_directed_exchanges']}",
+                 f"- Joint pair support: {d['joint_pair_support_summed_over_classes']}",
+                 f"- Difference support: {d['difference_support_summed_over_classes']}",
+                 f"- Collision excess: {d['support_collision_excess']}",
+                 f"- Multi-pair fibers: {d['difference_fibers_with_multiple_joint_pairs']}"]
+          with open(os.environ["GITHUB_STEP_SUMMARY"],"a",encoding="utf-8") as f:
+              f.write("\n".join(lines)+"\n")
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ah490-laurent-projection-information-loss
+          path: result.json
+          if-no-files-found: error
+      - name: Run AH.490 unit tests
+        run: python scripts/tests/test_stage583cz3ah7_490_laurent_projection_information_loss.py -v

@@ -200,3 +200,15 @@ Na execução #4:
 **CI:** run `50158562734`, job `154674969891`, conclusão `success`.
 
 Total: **17 testes automatizados aprovados**. O resultado cobre validação de dados e contabilidade de sinais; não certifica a geometria dos movimentos de Reidemeister.
+
+
+## Auditoria da convenção de ordem da palavra residual
+
+Foi identificada e registrada uma diferença aparente de escrita entre duas representações que não deve ser confundida com divergência matemática:
+
+- o bookkeeping do verificador coloca o par RII no fim da palavra: (Z^{ne}_s=(s,\ldots,s,-s));
+- a figura final para (L=3) escreve a palavra como ((-s,s,s)).
+
+Para (L=3), as palavras são reversas uma da outra. Isso é compatível com a leitura do mesmo twist a partir de extremidades opostas, mas **não autoriza** afirmar que a ordem linear é intrinsecamente irrelevante: é necessário fixar a orientação do eixo do twist/ordem dos crossings antes de comparar palavras para (L>3).
+
+Foi adicionado um teste de regressão que, para ambos os sinais e todo (L) ímpar de 3 a 31, verifica a relação de reversão entre a convenção algorítmica e a convenção de escrita da figura. O teste verifica a transformação de palavras sob reversão; não prova que as figuras completas sejam isotópicas nem fixa a orientação geométrica do eixo.

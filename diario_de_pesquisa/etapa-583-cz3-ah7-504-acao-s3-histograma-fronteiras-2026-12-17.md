@@ -24,8 +24,11 @@ O verificador testa covariância exata dos histogramas tridimensionais para as o
 - Testes: `scripts/tests/test_stage583cz3ah7_504_s3_boundary_census.py`
 - Workflow: `.github/workflows/verify-stage583cz3ah7-504.yml`
 
+## Homologação computacional
+CI `50128910814` aprovada integralmente: construção do censo, resumo, upload do artefato e testes unitários. Foram verificadas 8 identidades de reversão e 8 identidades cíclicas, em 8 classes e 828.696 trocas direcionadas. O histograma tridimensional totalizou 962 termos de suporte. Artefato `ah504-s3-boundary-census`, ID `17150906962`, SHA-256 `b2a0f54bd3e5c353383c20eaeaf90047e8b3e7c3c3739eab4b471f1dfa847b91`.
+
 ## Estatuto e limites
-As fórmulas dos mapas são uma demonstração combinatória no espaço de testemunhas válidas; a igualdade dos histogramas tridimensionais no censo finito será verificada computacionalmente. Não é invariante de nós/links.
+A covariância é uma identidade combinatória no conjunto finito de testemunhas válidas do grafo auxiliar. A CI verifica exaustivamente o censo e as identidades; não substitui a demonstração bijetiva abstrata. Não é invariante de nós/links.
 
 
 ## Auditoria e correção da rotação

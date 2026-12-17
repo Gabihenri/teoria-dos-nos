@@ -69,7 +69,7 @@ def verify():
         # C: (T;e,f,g) -> (T-f+g;g,e,f), an order-three map.
         rotate_sig = (b, c, a, union_size)
         rotate_hist = Counter({
-            (z, y, x): count for (x, y, z), count in hist.items()
+            (y, z, x): count for (x, y, z), count in hist.items()
         })
         if rotate_hist != joint[rotate_sig]:
             raise AssertionError(f"Cyclic S3 covariance failed at {sig}")
@@ -93,7 +93,7 @@ def verify():
         "cyclic_covariance_checks": rotation_checks,
         "s3_generators": {
             "R": "(T;e,f,g) -> (T-f+g;e,g,f), signature (a,b,c)->(b,a,c), coordinates (x,y,z)->(y,x,z)",
-            "C": "(T;e,f,g) -> (T-f+g;g,e,f), signature (a,b,c)->(b,c,a), coordinates (x,y,z)->(z,y,x)"
+            "C": "(T;e,f,g) -> (T-f+g;g,e,f), signature (a,b,c)->(b,c,a), coordinates (x,y,z)->(y,z,x)"
         },
         "totals_by_hamming_weight": {str(k): observed[k] for k in sorted(observed)},
         "interpretation": "Exact S3 covariance of the full three-boundary histogram in the finite exchange census. The maps are reversible on valid directed exchanges.",

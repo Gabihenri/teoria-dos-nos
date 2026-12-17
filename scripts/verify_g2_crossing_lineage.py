@@ -11,6 +11,8 @@ import json
 from pathlib import Path
 import sys
 
+EXPECTED_STAGE_COUNTS = {"S0": 3, "S1": 3, "S2": 1, "S3": 3}
+
 EXPECTED = [
     ("M1", "R3", "S0", "S1", 2),
     ("M2", "R1", "S1", "S2", 2),
@@ -30,6 +32,8 @@ def validate(data: object) -> list[str]:
     if len(set(raw_stage_ids)) != len(raw_stage_ids):
         return ["stage IDs must be unique"]
     stage_map = {s["id"]: s for s in stages}
+    if set(stage_map) != set(EXPECTED_STAGE_COUNTS):
+        return ["stages must be exactly S0, S1, S2, and S3"]
     ids_by_stage: dict[str, set[str]] = {}
     errors: list[str] = []
     for sid, stage in stage_map.items():
@@ -45,6 +49,10 @@ def validate(data: object) -> list[str]:
             continue
         if len(ids) != len(set(ids)):
             errors.append(f"{sid}: crossing IDs must be unique within the stage")
+        if len(ids) != EXPECTED_STAGE_COUNTS[sid]:
+            errors.append(
+                f"{sid}: expected {EXPECTED_STAGE_COUNTS[sid]} crossings from the L=3 move ledger"
+            )
         ids_by_stage[sid] = set(ids)
 
     transitions = data.get("crossing_lineage")
@@ -92,6 +100,27 @@ def validate(data: object) -> list[str]:
             errors.append(f"{mid}: expected {multiplicity} removed and no introduced crossings")
         if kind == "R2" and (categories[1] or len(categories[2]) != 2 * multiplicity):
             errors.append(f"{mid}: expected {2 * multiplicity} introduced and no removed crossings")
+    # A removed crossing identity cannot be resurrected by a later move.
+    # An introduced identity must be new relative to every earlier stage.
+    for index, item in enumerate(transitions):
+        if not isinstance(item, dict):
+            continue
+        source = EXPECTED[index][2]
+        target = EXPECTED[index][3]
+        introduced = item.get("introduced")
+        removed = item.get("removed")
+        if not isinstance(introduced, list) or not isinstance(removed, list):
+            continue
+        prior_ids = set().union(
+            *(ids_by_stage.get(sid, set()) for sid in ("S0", "S1", "S2")[:index + 1])
+        )
+        if any(cid in prior_ids for cid in introduced if isinstance(cid, str)):
+            errors.append(f"{EXPECTED[index][0]}: introduced IDs must be new, not reused")
+        future_ids = set().union(
+            *(ids_by_stage.get(sid, set()) for sid in ("S1", "S2", "S3")[index + 1:])
+        )
+        if any(cid in future_ids for cid in removed if isinstance(cid, str)):
+            errors.append(f"{EXPECTED[index][0]}: removed IDs cannot reappear in later stages")
     return errors
 
 

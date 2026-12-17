@@ -19,7 +19,7 @@ class TestRawBoundarySensitivity(unittest.TestCase):
         self.assertEqual(self.result["spanning_trees"], 8712)
         self.assertEqual(self.result["witnesses"], 828696)
         self.assertEqual(self.result["tree_boundary_configuration_checks"], 828696)
-        self.assertEqual(self.result["connected_exchange_checks"], 828696)
+        self.assertEqual(self.result["fundamental_cut_crossing_checks"], 828696)
         self.assertTrue(self.result["all_witnesses_match_raw_boundary_identity"])
 
     def test_sign_counts_conserve_valid_witnesses(self):

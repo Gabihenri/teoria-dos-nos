@@ -1,0 +1,51 @@
+name: Verify Stage 583-CZ.3-AH.7.462 All-Edge Additive Mechanism
+run-name: AH.7.462 classify additive response on all 18 edges
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/verify_stage583cz3ah7_462_all_edge_additive_mechanism.py"
+      - "scripts/tests/test_stage583cz3ah7_462_all_edge_additive_mechanism.py"
+      - "scripts/verify_stage583cz3ah7_456_all_edge_response_classes.py"
+      - "scripts/verify_stage583cz3ah7_425_single_edge_sensitivity.py"
+      - ".github/workflows/verify-stage583cz3ah7-462.yml"
+  workflow_dispatch:
+concurrency:
+  group: ah462-all-edge-additive-mechanism
+  cancel-in-progress: true
+permissions:
+  contents: read
+jobs:
+  all-edge-additive-mechanism:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Compute exact all-edge mechanism census
+        run: python scripts/verify_stage583cz3ah7_462_all_edge_additive_mechanism.py > result.json
+      - name: Publish result summary
+        run: |
+          python - <<'PY'
+          import json, os
+          data = json.load(open("result.json", encoding="utf-8"))
+          lines = [
+              "## AH.7.462 — all-edge additive mechanism",
+              f"- Edges examined: {data['edge_count']}",
+              f"- Fully additive edges: {data['fully_additive_edge_count']}",
+              f"- Fully additive edge set: {data['fully_additive_edges']}",
+              f"- Partially additive edges: {len(data['partially_additive_edges'])}",
+              f"- No additive delta edges: {len(data['no_additive_delta_edges'])}",
+          ]
+          with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as out:
+              out.write("\\n".join(lines) + "\\n")
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ah462-all-edge-additive-mechanism
+          path: result.json
+          if-no-files-found: error
+      - name: Run AH.462 unit tests
+        run: python -m unittest scripts/tests/test_stage583cz3ah7_462_all_edge_additive_mechanism.py -v

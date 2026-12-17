@@ -1,5 +1,6 @@
-- AH.7.494 — comparação empírica JSON/CSV e gzip: preliminarmente radix economiza 338 B JSON, 18 B JSON gzip, 343 B CSV e 29 B CSV gzip frente à bivariada; Laurent menor, porém com perda de informação; CI `50124330545` com testes ainda em execução, não homologada.
-- AH.7.494 — comparação empírica de bytes JSON/CSV e gzip para representações bivariada, Laurent e radix; CI pendente.
+- AH.7.496 — codificação mista para vetores inteiros finitos com limites coordenados: teorema de bijeção por divisão euclidiana sucessiva; verificador, testes e workflow registrados; CI pendente.
+- AH.7.495 — condição exata de injetividade de `x+By`: demonstrada sob `0≤x<B`; verificador corrigido, testes e workflow registrados; CI pendente.
+- AH.7.494 — **homologada** na CI `50124330545`: comparação de 828.696 trocas válidas; radix economiza 338 B JSON, 18 B JSON gzip, 343 B CSV e 29 B CSV gzip frente à bivariada; Laurent menor, mas não preserva o par original.
 - AH.7.493 — **homologada** na CI `50123820044`: 8 bits por chave bivariada vs. 7 bits radix; economia ideal de 348 bits (43,5 bytes equivalentes), restrita ao payload de chaves.
 - AH.7.493 — custo ideal das chaves em largura fixa: 8 bits por par bivariado contra 7 bits por chave radix no suporte observado; economia de 348 bits (43,5 bytes equivalentes), sem alegar redução em arquivos/formatos; CI pendente.
 - AH.7.492 — **homologada** na CI `50123266757`: 828.696 trocas válidas, 348 chaves, `B=10`, expoente máximo 93, decodificação e multiplicidades preservadas sem colisões; artefato inspecionado e testes aprovados.

@@ -5,23 +5,29 @@ from scripts.verify_stage583cz3ah7_452_exact_residual_value_pairing import compa
 
 class TestExactResidualValuePairing(unittest.TestCase):
     def setUp(self):
+        matches = []
+        self.records = []
+        for i in range(16):
+            left = [[i, i + 1], [i + 1, i + 2]]
+            right = [[i + 1, i + 2], [i + 2, i + 3]]
+            matches.append({
+                "common_companion_edge": [i + 1, i + 2],
+                "edge_01_pair": left,
+                "edge_23_pair": right,
+                "scenario_count_each": 2,
+            })
+            left_values = [(0, 2), (1, 0)]
+            right_values = [(1, 0), (0, 2)]
+            for a, b in left_values:
+                self.records.append({"edges": left, "mst_cost_interaction": a, "secondary_interaction": b})
+            for a, b in right_values:
+                self.records.append({"edges": right, "mst_cost_interaction": a, "secondary_interaction": b})
         self.pairing = {
             "pair_count": 153,
             "scenario_count": 578,
             "matched_pair_count": 16,
-            "reciprocal_transition_pairing": [{
-                "common_companion_edge": [0, 2],
-                "edge_01_pair": [[0, 1], [0, 2]],
-                "edge_23_pair": [[0, 2], [2, 3]],
-                "scenario_count_each": 2,
-            }],
+            "reciprocal_transition_pairing": matches,
         }
-        self.records = [
-            {"edges": [[0, 1], [0, 2]], "mst_cost_interaction": 0, "secondary_interaction": 2},
-            {"edges": [[0, 1], [0, 2]], "mst_cost_interaction": 1, "secondary_interaction": 0},
-            {"edges": [[0, 2], [2, 3]], "mst_cost_interaction": 1, "secondary_interaction": 0},
-            {"edges": [[0, 2], [2, 3]], "mst_cost_interaction": 0, "secondary_interaction": 2},
-        ]
 
     def test_exact_joint_multiset_is_order_independent(self):
         result = compare_profiles(self.pairing, self.records)

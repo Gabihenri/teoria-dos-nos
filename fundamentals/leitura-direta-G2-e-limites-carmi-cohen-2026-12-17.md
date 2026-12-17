@@ -285,3 +285,64 @@ G7 só pode ser aplicado depois de G4–G6 fornecerem um twist anti-paralelo e u
 - Nenhuma refutação do teorema de detecção do unknot foi obtida. A auditoria permanece focada na validade da construção geométrica usada pelo preprint.
 
 Fontes primárias: arXiv:2606.22410v1, Proposition 5.12 (pp.38–39), desenvolvimento de G2 (pp.44–45), G3–G7 (pp.46–47).
+
+
+## 13. Certificado combinatório mínimo para G4–G6 (17/12/2026)
+
+Esta seção fixa o formato de evidência que será exigido antes de declarar G4–G6 homologados. Ela não preenche dados que ainda não foram extraídos das figuras.
+
+### 13.1 Tangle orientado com fronteira fixa
+
+Considere o disco de implantação D com quatro portos rotulados ciclicamente p0,p1,p2,p3. Uma transcrição deve conter:
+- lista de arcos orientados, cada um com extremos e sequência de crossings visitados;
+- para cada crossing c, os dois ramos, qual está over, a ordem cíclica dos quatro semiarcos e o sinal orientado ε(c)∈{+1,−1};
+- identificação dos segmentos de arco entre crossings;
+- indicação explícita das regiões bigonais vazias.
+
+A ordem cíclica local não pode ser inferida apenas da palavra de Gauss: deve vir do desenho planar ou de reconstrução planar independente. A orientação de cada ramo e a convenção de sinal devem ser declaradas uma vez e mantidas nos dois estados.
+
+### 13.2 Testemunho de um cancelamento RII
+
+Um par ci,cj só será aceito como RII se o registro demonstrar simultaneamente:
+1. os mesmos dois ramos locais participam dos dois crossings;
+2. esses ramos delimitam dois lados de um bigon sem crossings ou vértices adicionais;
+3. o mesmo ramo é over nos dois crossings;
+4. os sinais orientados são opostos: ε(ci)=−ε(cj);
+5. a remoção do bigon não altera os quatro portos externos nem a orientação dos fios.
+
+A condição 4 isolada não implica RII. A condição 3 também deve ser lida junto com a ordem dos ramos no bigon; sinais opostos sem bigon demonstrado não bastam.
+
+### 13.3 Comparação entre Z+ e Z−
+
+Para cada par RII, usar os mesmos identificadores de ramos e crossings nos dois estados. O certificado de G5 deve fornecer uma bijeção explícita dos pares cancelados em Z+ para os pares cancelados em Z−, preservando os ramos participantes e a posição relativa ao contorno.
+
+Depois dos cancelamentos, deve restar exatamente um crossing c* em cada estado. G6 exige:
+- mesma conectividade orientada fora do disco de c*;
+- mesmo par de fios em c*;
+- mesmos portos e mesmas orientações de fronteira;
+- sinais opostos de c* nos dois estados;
+- identificação documentada de c* com o seed crossing, se a conclusão usada for D(ρ,Z°) ≅ D.
+
+Se algum par RII muda entre Z+ e Z−, ou se o crossing remanescente não é o seed, a inferência de uma face de crossing genuína precisa ser reavaliada.
+
+### 13.4 Tabela de transcrição a preencher
+
+| Estado | Crossing/par | Ramos | Over | Sinal | Bigon vazio | Ação |
+|---|---|---|---|---|---|---|
+| Z+ | par 1: c?,c? | a?,b? | a?/b? | +/− | sim/não | RII / rejeitar |
+| Z+ | par 2: c?,c? | a?,b? | a?/b? | +/− | sim/não | RII / rejeitar |
+| Z+ | residual c* | a?,b? | a?/b? | +/− | — | manter |
+| Z− | par 1: c?,c? | a?,b? | a?/b? | +/− | sim/não | RII / rejeitar |
+| Z− | par 2: c?,c? | a?,b? | a?/b? | +/− | sim/não | RII / rejeitar |
+| Z− | residual c* | a?,b? | a?/b? | +/− | — | manter |
+
+As interrogações são campos deliberadamente não preenchidos; não são valores inferidos.
+
+### 13.5 Regra de decisão
+
+- Aceitar G4 somente após provar equivalência de tangles orientados relativa aos quatro portos.
+- Aceitar G5 somente se todos os pares RII passarem os cinco critérios em ambos os estados e houver bijeção do pareamento.
+- Aceitar G6 somente se a redução deixar exatamente o crossing seed, com o restante do tangle idêntico relativamente à fronteira.
+- Suspender se a figura não permitir decidir ordem cíclica, over/under, bigon vazio ou orientação. Não substituir a falta de dado por igualdade de bracket.
+
+**Resultado desta etapa:** foi especificado um certificado finito e auditável para os cancelamentos. Ainda não há transcrição suficiente das figuras para preencher a tabela; portanto G4–G6 permanecem não homologados. Esta formalização é um protocolo de verificação, não uma nova prova da Proposition 5.12.

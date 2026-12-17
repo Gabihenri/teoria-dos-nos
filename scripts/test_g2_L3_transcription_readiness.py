@@ -89,6 +89,12 @@ class G2L3ReadinessTests(unittest.TestCase):
         errors = validate(data, require_complete=True)
         self.assertTrue(any("geometric certificate incomplete" in e for e in errors))
 
+    def test_unhashable_crossing_id_is_rejected_without_crashing(self):
+        data = self._complete_fixture()
+        data["stages"][0]["crossings"][0]["id"] = ["crossing-A"]
+        errors = validate(data, require_complete=True)
+        self.assertTrue(any("geometric certificate incomplete" in e for e in errors))
+
     def test_persistent_crossing_and_half_edge_ids_across_stages_allowed(self):
         data = self._complete_fixture()
         for stage in data["stages"][1:]:

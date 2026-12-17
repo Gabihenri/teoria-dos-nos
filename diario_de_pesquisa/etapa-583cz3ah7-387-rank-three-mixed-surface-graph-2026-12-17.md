@@ -42,3 +42,14 @@ O verificador reutiliza a construção triangulada de pares de calças de AH.7.3
 ## Estado epistemológico
 
 Os valores acima são previsões topológicas e critérios verificáveis para este fixture. A eventual aprovação computacional valida apenas este grafo misto concreto e as identificações explicitamente construídas. Não estabelece um teorema novo para todos os grafos finitos de superfícies, nem um algoritmo geral de equivalência de apresentações.
+
+
+## Resultado da auditoria computacional
+
+A busca entre as 128 atribuições de orientação encontrou uma configuração com graus `[+1,+1,+1,+1,+1,+1,-1]` que produz uma superfície fechada orientável de gênero 3. O grafo tem posto ciclomático 3 e a apresentação algébrica contém exatamente três letras estáveis. O quociente tem `chi=-4`, e a abelianização racional tem posto 6.
+
+**Divergência importante:** as apresentações algébrica (grafo de espaços) e celular (quociente CW) não coincidem como palavras reduzidas. Também não coincidem após a normalização limitada por conjugação cíclica/inversão de um relator. Ambas têm seis geradores, um relator e posto abeliano 6, mas os relatores diferem.
+
+Isso não deve ser tratado como equivalência demonstrada. A discrepância aponta para uma limitação que merece investigação no transporte de caminhos de base e nas relações de arestas fora da árvore geradora quando há três ciclos independentes. O construtor AH.7.385 ainda não demonstra que incorpora corretamente todos os caminhos de conjugação necessários em grafos gerais.
+
+**Conclusão provisória:** a contagem (E-V+1=3), a classificação topológica e o posto da abelianização foram verificados neste fixture. A comparação exata das apresentações permanece **aberta**; a etapa não está homologada quanto à equivalência de grupos.

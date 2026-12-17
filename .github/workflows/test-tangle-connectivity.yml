@@ -1,0 +1,25 @@
+name: Test tangle connectivity verifier
+
+on:
+  push:
+    paths:
+      - "scripts/verify_tangle_connectivity.py"
+      - "scripts/test_tangle_connectivity.py"
+      - ".github/workflows/test-tangle-connectivity.yml"
+  pull_request:
+    paths:
+      - "scripts/verify_tangle_connectivity.py"
+      - "scripts/test_tangle_connectivity.py"
+      - ".github/workflows/test-tangle-connectivity.yml"
+
+jobs:
+  connectivity-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Run tangle connectivity regression tests
+        working-directory: scripts
+        run: python -m unittest test_tangle_connectivity.py -v

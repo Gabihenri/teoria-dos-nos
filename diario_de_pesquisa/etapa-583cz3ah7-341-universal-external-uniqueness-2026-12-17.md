@@ -87,3 +87,10 @@ A enumeração finita é uma auditoria independente do código. A prova geral é
 ## 7. Limites
 
 O teorema é uma caracterização geral de cobertura finita para o resíduo D. Não demonstra, por si só, que toda família geométrica admissível satisfaça \(A_Z=J\). Essa propriedade deve ser verificada ou derivada das hipóteses específicas do problema.
+
+
+## 7. Homologação CI
+
+A execução [50039176648](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50039176648) concluiu com sucesso. O verificador de caracterização exata e os quatro testes passaram. A enumeração exaustiva cobriu todas as famílias ordenadas de três conjuntos no universo residual de três elementos, todos os resíduos não vazios e todas as escolhas de parte externa designada que efetivamente cobrem o resíduo.
+
+**AH.7.341 homologada pela CI.** A CI valida a implementação e os casos finitos enumerados; a equivalência geral é sustentada pela demonstração matemática das seções 1–2.

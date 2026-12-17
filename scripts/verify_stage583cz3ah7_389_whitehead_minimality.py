@@ -55,7 +55,7 @@ def type_ii_whitehead(word, multiplier, subset):
     if multiplier not in subset or -multiplier in subset:
         raise ValueError("Whitehead subset must contain a and exclude a^-1")
     image = {}
-    for letter in range(-max(abs(x) for x in subset), max(abs(x) for x in subset) + 1):
+    alphabet_rank = max(max(abs(x) for x in subset), max(abs(x) for x in word))\n    for letter in range(-alphabet_rank, alphabet_rank + 1):
         if letter == 0:
             continue
         if letter == multiplier or letter == -multiplier:

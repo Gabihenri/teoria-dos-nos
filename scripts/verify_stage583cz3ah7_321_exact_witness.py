@@ -162,7 +162,7 @@ def verify():
             subset: elements(label) for subset, label in labels.items()
         },
         "distinct_residual_label_count": len(set(labels.values())),
-        "all_labels_form_strict_chain": True,
+        "residual_label_poset": "two incomparable singletons below {2,9} below {2,3,9}",
     }
 
 

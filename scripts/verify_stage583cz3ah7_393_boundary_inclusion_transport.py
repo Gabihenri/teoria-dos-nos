@@ -177,7 +177,7 @@ def verify():
         )
         right_word = _based_boundary_word(
             gluing["right"], surfaces[gluing["right"]], right, quotient, primal_tree,
-            provenance, decomposition["edge_images"]
+            vertex_provenance, provenance, decomposition["edge_images"]
         )
         adjusted_right = right_word if degree == 1 else _inverse(right_word)
         if left_word != adjusted_right:

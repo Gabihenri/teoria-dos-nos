@@ -58,3 +58,9 @@ Ela explicita quais dados locais precisam se compensar em ciclos e fornece uma a
 O script `scripts/verify_stage583cz3ah7_326_cycle_closure.py` importa o certificado exato AH.7.322, enumera ciclos simples do grafo essencial, calcula os balanços por elemento e verifica as duas faces quadradas. Os testes cobrem a enumeração dos ciclos, a conservação, a independência de caminho e a preservação da testemunha de cinco rótulos.
 
 **Estado:** lema de conservação demonstrado; auditoria computacional incluída; nenhuma obstrução para seis ou sete rótulos foi obtida.
+
+## 6. CI e homologação
+
+A execução GitHub Actions [50034185749](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50034185749) concluiu com sucesso. O passo de verificação exata e os quatro testes automatizados terminaram sem falhas. A execução foi disparada pelo commit `f3dcfcf2c8dad9f47ef73a73377ee645334bab7f`, que contém o script, os testes, o workflow e este diário; as atualizações posteriores dos índices são documentais.
+
+**AH.7.326 homologada pela CI.** A homologação refere-se à enumeração e à auditoria cíclica da testemunha AH.7.322, não a uma obstrução geral para seis ou sete rótulos.

@@ -47,15 +47,16 @@ def verify():
         histogram = joint[signature]
         if not histogram:
             raise AssertionError("Empty incidence class is outside this protocol")
-        entries = []
-        radix_terms = []
-        for (x, y), multiplicity in sorted(histogram.items()):
+        for (x, y), multiplicity in histogram.items():
             if not (0 <= x < base and 0 <= y < base):
                 raise AssertionError("Coordinate outside the certified 10x10 universe")
             max_x, max_y = max(max_x, x), max(max_y, y)
-            index = x + base * y
-            entries.append((index, multiplicity))
-            radix_terms.append([index, multiplicity])
+        # AH.498 requires the support indices in increasing universe order.
+        entries = sorted(
+            (x + base * y, multiplicity)
+            for (x, y), multiplicity in histogram.items()
+        )
+        radix_terms = [[index, multiplicity] for index, multiplicity in entries]
 
         encoded = AH498.encode_sparse_histogram(entries, universe_size)
         decoded = AH498.decode_sparse_histogram(encoded, universe_size)

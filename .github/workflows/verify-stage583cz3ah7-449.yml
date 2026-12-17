@@ -1,0 +1,27 @@
+name: Verify Stage 583-CZ.3-AH.7.449 Reciprocal Transition Flows
+run-name: AH.7.449 certify reciprocal transition flows
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/verify_stage583cz3ah7_449_reciprocal_transition_flows.py"
+      - "scripts/tests/test_stage583cz3ah7_449_reciprocal_transition_flows.py"
+      - "scripts/verify_stage583cz3ah7_448_exchange_signature_decomposition.py"
+      - "scripts/verify_stage583cz3ah7_446_pair_class_transitions.py"
+      - ".github/workflows/verify-stage583cz3ah7-449.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  reciprocal-transition-flows:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Certify reciprocal transition flows
+        run: python scripts/verify_stage583cz3ah7_449_reciprocal_transition_flows.py
+      - name: Run reciprocal-flow tests
+        run: python -m unittest scripts/tests/test_stage583cz3ah7_449_reciprocal_transition_flows.py -v

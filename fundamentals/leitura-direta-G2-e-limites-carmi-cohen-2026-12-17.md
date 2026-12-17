@@ -146,3 +146,46 @@ A inspeção direta da p. 48 impressa (PDF, página 47) permite separar a prova 
 **Lema 6.7 — dependências exatas.** A prova escrita usa: (i) cancelamentos RII fixos de G5–G6 para produzir o crossing efetivo; (ii) a redução de G7 para transportar o smoothing até o seed; (iii) isotopias relativas à fronteira para comutar com qualquer smoothing exterior; (iv) disjunção dos discos para o caso de duas máquinas. A passagem algébrica é coerente com essas hipóteses. A questão ainda não resolvida é a certificação por portos orientados de que os diagramas desenhados satisfazem, em cada estado, exatamente essas hipóteses.
 
 **Veredito desta subauditoria:** não encontramos contradição algébrica em G7/G8 ou na dedução formal do Lema 6.7. Também não os homologamos geometricamente: falta transcrição independente dos diagramas de G5–G7, incluindo a orientação e a correspondência de cada par RII. A principal pendência permanece a verificação de G2 e a realização completa da máquina em G5–G7.
+
+
+## 10. Auditoria formal das dependências de Proposition 5.12 (17/12/2026)
+
+A releitura linha a linha das pp. 38–48 do PDF v1 permite fixar a ordem lógica correta, sem confundir as hipóteses algébricas (C1)–(C4) com as realizações geométricas (G0)–(G8):
+
+| Bloco | Afirmação geométrica | Papel lógico | Estado da auditoria |
+|---|---|---|---|
+| G0 | Z é twist anti-paralelo; smoothing de um crossing torna os demais nugatórios | fornece grafo anti-paralelo e redução local | descrição textual e identidade local verificadas; diagrama ainda precisa de portos |
+| G1 | estados controlados têm reduções RII/R1 e teto Bhost+5 ou Bhost−1 | certifica overhead 11 | contas de cruzamentos/componentes conferidas; figuras locais pendentes |
+| G2 | estados excepcionais all-positive/all-negative colapsam por R3/R1 nas duas pontas; depois inserção de par R2 (s,−s) | remove os dois vértices excepcionais do cubo | sequência textual explícita; verificação independente de portos e sinais de clasp pendente |
+| G3 | cada clasp é anti-paralelo | permite aplicar a lei 31 | smoothing local descrito; portos pendentes |
+| G4 | suavizar um crossing em cada clasp recupera twist anti-paralelo ordinário | identifica Qρ | alegação explícita; transcrição independente ainda pendente |
+| G5–G6 | pareamento RII fixo deixa um crossing efetivo, com sinal ± | produz face de variação genuína de dimensão 1 | descrição explícita; correspondência de cada par RII ainda pendente |
+| G7 | smoothing do crossing efetivo é proxy do smoothing do seed | transfere smoothings à topologia do diagrama original | dedução por G0 + paridade ímpar é coerente; precisa validar portos/orientação da figura |
+| G8 | discos disjuntos e operações locais independentes | permite produto de duas faces | consequência formal da localidade, condicionada à realização local correta |
+
+### Checagem importante sobre B_host
+
+O PDF define explicitamente (B_{host}=3n+ell-1) para o host pré-plantio **com o seed crossing ainda contado** (p. 24 impressa). A máquina é plantada após suavizar o crossing, mas a contagem auxiliar compensa isso: os diagramas diretamente reduzidos têm (n_Ile n-1+2) e (ell_Ileell+2), dando (B_Ile B_{host}+5); no caso de smoothing residual, (n_{aux}le n-1+4), (ell_{aux}leell+3), dando (B_{aux}le B_{host}+12). Portanto não há contradição aritmética entre “seed smoothed before planting” e “seed still counted in B_host”: são a sombra original de referência e a sombra efetivamente reduzida, respectivamente. A folga +11 é exatamente usada porque (r>B_{host}+11) implica (r+1>B_{host}+12).
+
+### Dependência exata de G7
+
+O Lema 6.6 (p. 48 impressa) registra a identidade relativa à fronteira
+[
+D(a=0,b=\sigma)\cong D(a=-\sigma,b=0)
+]
+para crossings adjacentes anti-paralelos. Repetir essa identidade desliza o ponto de smoothing ao longo do twist, transportando os sinais. G7 usa ainda que L é ímpar para que a conectividade local das quatro pontas coincida com a do seed crossing. Assim, o argumento abstrato é coerente: a suavização de um crossing residual pode ser transportada até o seed, e os cruzamentos que ficam no caminho são removidos como kinks. A lacuna que resta é exclusivamente diagramática: conferir que as orientações e a ordem dos portos no desenho são as da hipótese anti-paralela em todos os pares adjacentes.
+
+### Protocolo de transcrição independente (sem reutilizar PD externo)
+
+Para cada frame relevante de G2, G4, G5–G7, a transcrição deverá registrar:
+1. quatro portos da fronteira do disco, numerados no sentido anti-horário a partir do porto superior esquerdo;
+2. pares de portos conectados por cada arco e orientação (seta de entrada/saída);
+3. para cada crossing, ordem cíclica dos quatro semiarcos, ramo over/under e sinal orientado;
+4. identificação dos quatro clasp coordinates (y_0,y'_0,y_{L+1},y'_{L+1}) e dos crossings (z_1,ldots,z_L);
+5. para cada RII, os dois crossings pareados, os dois ramos comuns e os sinais opostos;
+6. para R3, os três strands acompanhados antes/depois; para R1, o arco que forma o kink e o sentido do laço;
+7. comparação dos tangle endpoints com os mesmos portos e orientação, antes de qualquer fechamento.
+
+Um bracket de fechamento com valor diferente é certificado de não isotopia relativa à fronteira; igualdade de bracket é apenas condição necessária, não prova de isotopia. Usar pelo menos dois fechamentos independentes e preservar os dados orientados. Não importar os PDs da auditoria externa como se fossem transcrição própria.
+
+**Conclusão desta etapa:** a estrutura lógica e as estimativas de grau de Proposition 5.12 estão agora separadas das pendências visuais. Não foi encontrada falha algébrica nova. O gargalo é a transcrição portuária independente, sobretudo G2 e G4; só depois disso será legítimo homologar G5–G7 e o Lema 6.7.

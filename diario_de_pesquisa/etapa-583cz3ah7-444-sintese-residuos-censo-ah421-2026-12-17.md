@@ -56,7 +56,7 @@ AH.7.438 preserva a atribuição de cada cenário às duas arestas participantes
 
 ## Sensibilidade leave-one-pair-out — AH.7.441 (provisória)
 
-A execução integral anterior reportou taxa global de 2,595%, mínimo leave-one-pair-out de 2,091%, máximo de 2,613% e amplitude de 0,523 ponto percentual. Por classe, reportou:
+As duas CIs corrigidas `50087120314` e `50087172354` concluíram com sucesso, com cálculo integral e testes unitários aprovados. Ambas reproduziram taxa global de 2,595%, mínimo leave-one-pair-out de 2,091%, máximo de 2,613% e amplitude de 0,523 ponto percentual. Por classe:
 
 | Classe | Taxa integral | Mínimo LOO | Máximo LOO |
 |---|---:|---:|---:|
@@ -65,7 +65,7 @@ A execução integral anterior reportou taxa global de 2,595%, mínimo leave-one
 | Corda–corda | 0% | 0% | 0% |
 | Global | 2,595% | 2,091% | 2,613% |
 
-A amplitude é uma variação determinística sob exclusão de um par completo, não intervalo de confiança, bootstrap ou estimativa de incerteza amostral. Como a suíte unitária da primeira execução falhou por expectativa incorreta no fixture sintético, e as novas execuções ainda não concluíram, esses valores são provisórios e AH.7.441 não está homologada. A conclusão desta síntese deve ser revisada após CI verde.
+A amplitude é uma variação determinística sob exclusão de um par completo, não intervalo de confiança, bootstrap ou estimativa de incerteza amostral. A primeira execução falhou por uma expectativa incorreta no fixture sintético; após a correção, as duas execuções independentes passaram integralmente. Portanto, os resultados LOO estão validados para este censo e AH.7.441 está homologada.
 
 ## Conclusões que os dados sustentam
 
@@ -89,11 +89,11 @@ A amplitude é uma variação determinística sob exclusão de um par completo, 
 - AH.7.438 — CI `50085720199`, homologada.
 - AH.7.439 — CI `50085382131`, homologada.
 - AH.7.440 — CI `50085618580`, homologada.
-- AH.7.441 — cálculo integral executado, teste corrigido; novas CIs `50087172354` e `50087120314` ainda em andamento na última consulta. Não homologada.
+- AH.7.441 — homologada; CIs `50087120314` e `50087172354` aprovadas, incluindo cálculo integral e dois testes unitários.
 - AH.7.442 — CI `50086247442`, homologada.
 - AH.7.443 — CI `50086487319`, homologada.
 
-**Estado da AH.7.444:** síntese documental preliminar, limitada aos resultados homologados e aos números provisórios explicitamente identificados. A consolidação final depende da conclusão e aprovação da AH.7.441.
+**Estado da AH.7.444:** síntese consolidada das etapas AH.7.438–AH.7.443, com AH.7.441 agora homologada por duas execuções independentes.
 
 ## Escopo lógico
 

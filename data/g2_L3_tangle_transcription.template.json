@@ -1,0 +1,112 @@
+{
+  "schema_version": "1.0",
+  "status": "template_untranscribed",
+  "source": {
+    "work": "Carmi & Cohen, On trivial Jones–Vassiliev polynomials",
+    "arxiv": "2606.22410v1",
+    "printed_page": 46,
+    "figure": "G2 conversion illustration, L=3"
+  },
+  "conventions": {
+    "boundary_orientation": "UNSPECIFIED_PENDING_SOURCE_TRANSCRIPTION",
+    "crossing_sign_convention": "UNSPECIFIED_PENDING_SOURCE_TRANSCRIPTION",
+    "strand_orientation": "oriented",
+    "planar_embedding": "not yet encoded"
+  },
+  "stages": [
+    {
+      "id": "S0",
+      "label": "initial",
+      "twist_word": [
+        "s",
+        "s",
+        "s"
+      ],
+      "crossings": [],
+      "boundary_ports": []
+    },
+    {
+      "id": "S1",
+      "label": "after_two_R3",
+      "twist_word": [
+        "s",
+        "s",
+        "s"
+      ],
+      "crossings": [],
+      "boundary_ports": []
+    },
+    {
+      "id": "S2",
+      "label": "after_two_R1",
+      "twist_word": [
+        "s"
+      ],
+      "crossings": [],
+      "boundary_ports": []
+    },
+    {
+      "id": "S3",
+      "label": "after_R2",
+      "twist_word": [
+        "-s",
+        "s",
+        "s"
+      ],
+      "crossings": [],
+      "boundary_ports": []
+    }
+  ],
+  "crossing_record_template": {
+    "id": "UNASSIGNED",
+    "sign": "UNASSIGNED",
+    "cyclic_half_edges": [],
+    "over_strand": "UNASSIGNED",
+    "oriented_half_edges": [],
+    "local_disk": "UNASSIGNED"
+  },
+  "move_certificates": [
+    {
+      "id": "M1",
+      "type": "R3",
+      "multiplicity": 2,
+      "from": "S0",
+      "to": "S1",
+      "support_disks": [],
+      "boundary_fixed": true,
+      "verified": false
+    },
+    {
+      "id": "M2",
+      "type": "R1",
+      "multiplicity": 2,
+      "from": "S1",
+      "to": "S2",
+      "support_disks": [],
+      "boundary_fixed": true,
+      "verified": false
+    },
+    {
+      "id": "M3",
+      "type": "R2",
+      "multiplicity": 1,
+      "from": "S2",
+      "to": "S3",
+      "support_disks": [],
+      "boundary_fixed": true,
+      "verified": false
+    }
+  ],
+  "assertions": {
+    "L": 3,
+    "initial_word_homogeneous": true,
+    "final_word_has_exactly_one_opposite_sign": true,
+    "exterior_tangle_unchanged": false,
+    "note": "false means not yet machine-verified; do not interpret as a counterexample"
+  },
+  "limitations": [
+    "No crossing identifiers or half-edge incidences have been transcribed.",
+    "No Gauss or PD code is asserted.",
+    "The move list records the source's stated sequence, not a mechanically checked certificate."
+  ]
+}

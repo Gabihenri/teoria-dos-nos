@@ -1,0 +1,30 @@
+name: Verify Stage 583-CZ.3-AH.7.458 Weighted Automorphism Response Orbits
+run-name: AH.7.458 weighted automorphism and response orbit analysis
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/verify_stage583cz3ah7_458_weighted_automorphism_response_orbits.py"
+      - "scripts/tests/test_stage583cz3ah7_458_weighted_automorphism_response_orbits.py"
+      - "scripts/verify_stage583cz3ah7_456_all_edge_response_classes.py"
+      - "scripts/verify_stage583cz3ah7_425_single_edge_sensitivity.py"
+      - ".github/workflows/verify-stage583cz3ah7-458.yml"
+  workflow_dispatch:
+concurrency:
+  group: ah458-weighted-automorphism-response-orbits
+  cancel-in-progress: true
+permissions:
+  contents: read
+jobs:
+  weighted-automorphism-response-orbits:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Compute weighted automorphism orbits
+        run: python scripts/verify_stage583cz3ah7_458_weighted_automorphism_response_orbits.py
+      - name: Run AH.458 unit tests
+        run: python -m unittest scripts/tests/test_stage583cz3ah7_458_weighted_automorphism_response_orbits.py -v

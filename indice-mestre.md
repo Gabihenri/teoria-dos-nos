@@ -1,4 +1,4 @@
-- AH.7.504 — **em CI**: ação gerada por reversão involutiva e rotação de ordem 3 sobre testemunhas válidas; previsão de covariância S3 do histograma de três fronteiras (x,y,z) nas oito classes.
+- AH.7.504 — **revisada, CI em reexecução**: ação por reversão e rotação de ordem 3; corrigida a coordenada cíclica para `(x,y,z)→(y,z,x)` antes da homologação; covariância tridimensional ainda não confirmada.
 - AH.7.503 — **homologada** na CI `50128010414`: totais por assinatura iguais em cada peso `k=α+β+γ` (50.352; 112.728; 124.248; 67.416); 3 testes aprovados. Explicação combinatória via geradores S3 formalizada na AH.504, com covariância tridimensional em teste.
 - AH.7.502 — **homologada** na CI `50127732619`: 183 multiplicidades no modelo (96 órbitas fixas + 87 coordenadas de representantes); 3 testes aprovados; artefato `17150646715`. Limite informacional condicional a suporte conhecido e independência.
 - AH.7.501 — **homologada** na CI `50127268067`: reconstrução exata; 8→6 classes e 348→183 termos; JSON 3.781→2.474 B (−34,6%); gzip 1.266→915 B (−27,7%); testes aprovados; artefato `17151210766`.

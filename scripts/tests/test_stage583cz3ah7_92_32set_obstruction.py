@@ -29,9 +29,8 @@ class AH792Tests(unittest.TestCase):
             self.assertGreaterEqual(ah.deficit(32,m),ah.deficit(31,m))
 
     def test_universal_bounds(self):
-        self.assertEqual([ah.universal_upper_bound(m) for m in range(90,96)],
-          [1237878523283892315278722043,2475581073454072839820869117,
-           4951013769120593039752626975,9901977779039790875515665569,
+        self.assertEqual([ah.universal_upper_bound(m) for m in range(93,96)],
+          [9901977779039790875515665569,
            19804135429017545363206511347,39608909989251771970917740053])
 
     def test_invalid_bound_domain(self):

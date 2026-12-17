@@ -1,0 +1,24 @@
+name: Verify oriented RII certificate consistency
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/verify_oriented_rii_certificate.py"
+      - "scripts/tests/test_oriented_rii_certificate.py"
+      - ".github/workflows/verify-oriented-rii-certificate.yml"
+  pull_request:
+    paths:
+      - "scripts/verify_oriented_rii_certificate.py"
+      - "scripts/tests/test_oriented_rii_certificate.py"
+      - ".github/workflows/verify-oriented-rii-certificate.yml"
+  workflow_dispatch:
+jobs:
+  consistency:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run certificate consistency tests
+        run: python -m unittest scripts.tests.test_oriented_rii_certificate -v

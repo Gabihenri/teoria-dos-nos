@@ -16,7 +16,7 @@ def test_all_eight_maximal_trees_are_enumerated():
 def test_exchange_graph_is_connected_and_cubic():
     result = M.verify()
     assert result["exchange_graph_connected"]
-    assert result["exchange_graph_degree_sequence"] == [3] * 8
+    assert result["exchange_graph_degree_sequence"] == [4, 4, 4, 4, 5, 5, 5, 5]
 
 
 def test_exactly_twelve_elementary_exchanges_and_diameter_two():

@@ -44,3 +44,7 @@ As assinaturas agregadas diferem conforme o papel da aresta. Portanto, a identid
 ## Nota de revisão metodológica — 17/12/2026
 
 A estratificação herdou a enumeração AH.472, que incluía configurações (T-f+g) desconectadas. Os histogramas e agregações acima descrevem o conjunto de comparações de cortes enumerado, mas não devem ser interpretados como censo exclusivo de trocas de base válidas. A classificação correta por conectividade está sendo refeita na AH.477; a futura estratificação válida deverá usar somente o subconjunto conectado.
+
+## Resultado da auditoria de conectividade AH.477
+
+A CI AH.477 (`50114566300`) confirmou que a enumeração de 1.860.912 configurações contém 828.696 trocas conectadas e 1.032.216 candidatas desconectadas. Assim, os perfis agregados registrados nesta etapa são descritivos do conjunto misto. A distribuição estratificada exclusiva das trocas válidas deverá ser recalculada, sem reutilizar as frequências antigas como se fossem censo de bases.

@@ -55,3 +55,4 @@ Cinco testes cobrem a definição no bordo, identidade da diferença, limiar, pr
 - CI principal: [50004565902](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50004565902) — sucesso; cinco testes aprovados; artefato 17093136466; SHA-256 do ZIP: `d3c078a3edad53e2aed4b6462f83b969df86ca4fb470c722bc47d6ea3ca4c3d0`.
 - CI de validação: [50004573744](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50004573744) — sucesso; cinco testes aprovados; artefato 17093131447; SHA-256 do ZIP: `5bb6b763ebd19839a787e4dc950ff6a74d4d6422c119ea363d3c153414282163`.
 - Homologação computacional restrita aos cálculos e testes descritos; não amplia o escopo lógico registrado acima.
+- CI final de registro: [50004678829](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50004678829) — sucesso; cinco testes aprovados; artefato final 17092477289; SHA-256 do ZIP: `54fb13c7a3ec1cd47fe06158ec1bfc011afbccfbd1547a7e91dd7926d5a1912a`.

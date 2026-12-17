@@ -22,9 +22,8 @@ class G2Collapse:
             raise ValueError("exceptional input residual must be homogeneous")
 
     def apply_endpoint_removals(self):
-        # L >= 3 ensures the left and right endpoint crossings are distinct.
-        if self.residual[0] == self.residual[-1] and len(self.residual) == 1:
-            raise AssertionError("endpoint crossings must be distinct")
+        # __post_init__ enforces L >= 3, so indices 0 and -1
+        # identify two distinct endpoint crossings.
         return self.residual[1:-1]
 
     def restore_with_rii_pair(self):

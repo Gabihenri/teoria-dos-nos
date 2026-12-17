@@ -1,0 +1,80 @@
+# Leitura direta de G2 e correção dos limites de grau — Carmi–Cohen v1
+
+**Data:** 17/12/2026  
+**Fonte primária consultada:** Carmi–Cohen, arXiv:2606.22410v1, PDF integral de 62 páginas, especialmente pp. 38–47 (Proposition 5.12) e pp. 43–45 (prova de G2).
+
+## 1. G2: sequência que aparece na figura original
+
+Na p. 45 impressa (página PDF zero-indexada 44), os autores definem, para (sin{+,-}), o estado excepcional
+[
+Xi_s=([s,s;s,s];Z=(s,ldots,s)),
+]
+com todos os quatro clasp crossings e todos os L cruzamentos residuais com sinal s.
+
+A descrição textual e a figura dão a seguinte sequência, relativa à fronteira do disco de plantio:
+1. Escolher os cruzamentos residuais extremos (z_L,z_R), adjacentes aos clasps. A hipótese (Lge3) garante que são distintos.
+2. Na extremidade esquerda, deslizar (z_L) sobre o fio do seed por R3; em seguida removê-lo por R1.
+3. Aplicar a versão com sinais invertidos quando (s=-).
+4. Repetir a mesma sequência na extremidade direita, removendo (z_R).
+5. O bloco residual passa de comprimento L para L−2, mantendo sinal s nos cruzamentos restantes.
+6. Inserir dentro do disco do twist um par cancelável R2 com sinais ((s,-s)). A isotopia não muda, e o bloco retorna ao comprimento L com (L-1) cruzamentos de sinal s e um de sinal −s.
+7. O novo estado é não excepcional, pois o bloco já não é todo positivo nem todo negativo.
+
+A figura da p. 46 mostra o caso L=3. O ponto decisivo é que a prova usa dois movimentos locais nas extremidades, não uma alteração dos quatro clasp crossings. A auditoria anterior que atribuiu a G2 uma transformação PD com spans incompatíveis não pode ser considerada evidência sobre a figura original, pois seus PDs não foram derivados independentemente dela.
+
+## 2. O que a inspeção visual permite e o que não permite
+
+A figura original é compatível com a descrição textual R3–R1 em cada extremidade, seguida de R2. A leitura visual não basta para certificar todos os detalhes de orientação e ordem cíclica dos portos em um código PD. Não foi criado nesta etapa um PD independente completo da máquina; portanto não há novo cálculo de bracket da figura original.
+
+A conclusão correta permanece: **G2 não foi refutado nesta pesquisa**. A aritmética dos três PDs anteriores continua correta apenas para aqueles códigos, sem correspondência geométrica estabelecida.
+
+## 3. Correção do argumento sobre o teto uniforme
+
+A leitura direta das páginas 3–4 e 41–45 do PDF esclarece a cadeia quantitativa:
+- Para o host diagram após o seed crossing ter sido suavizado, o teto é (B_{host}=3n+ell-1), onde n e (ell) são os cruzamentos e componentes desse host suavizado.
+- A máquina tem overhead (kappa_{mach}=11), logo (widehat B=B_{host}+11).
+- Theorem 5.6 dá (G_q(Q_M)) para (q>widehat B).
+- Lemma 5.8 inicializa o cubo residual em (G_r(Q_ho)) para (r>widehat B+2=B_{host}+13).
+- Theorem 5.10 desce até q≥2 apenas com a hipótese adicional de vanishing do host até (widehat B+2) e comprimento residual (L>widehat B+2).
+
+A desigualdade da seção G1 é:
+[
+B_{aux}le B_{host}+12,qquad
+r>widehat B=B_{host}+11
+Longrightarrow r+1>B_{host}+12ge B_{aux}.
+]
+A aritmética dessa implicação é correta para r inteiro.
+
+**Correção importante:** o valor 22 não é um teto universal para todo residual twist. Ele só aparece após substituir um valor específico de (B_{host}), e a aplicação de Theorem 5.10 ainda exige as hipóteses de vanishing do host. A auditoria externa que usou (B_{host}=9) para um host de trevo deve justificar por que n e (ell) são os do diagrama host definido após suavizar o seed crossing; não se pode simplesmente usar o teto do diagrama original de trevo. Se o seed smoothing reduz n em um e aumenta (ell) em um, então (B_{host}) cai em dois, pois (3(n-1)+(ell+1)-1=(3n+ell-1)-2).
+
+Isso não elimina automaticamente toda possível objeção de grau: é necessário identificar o mesmo host suavizado, a mesma máquina, e verificar quais hipóteses estão sendo usadas. Mas invalida a comparação abreviada “grau 51 > teto 22” sem a contabilidade correta do host e sem checar as hipóteses do teorema invocado.
+
+## 4. Auditoria lógica da aplicação de G2
+
+A prova de G2 é uma implicação condicional:
+[
+G_{r+1}(Q_M),G_{r+2}(Q_M),quad r>widehat B
+Longrightarrow f_r(Xi_+)=f_r(Xi_-)=0.
+]
+A geometria R3/R1/R2 converte cada estado excepcional em um não excepcional. A conclusão de vanishing vem de (C1d), não diretamente do bracket.
+
+A checagem completa deve portanto manter separados:
+- correção geométrica da isotopia relativa à fronteira;
+- correção da classificação do estado após R2;
+- aplicação das hipóteses (G_{r+1},G_{r+2});
+- aplicação de (C1d).
+
+Não identificamos contradição interna na sequência textual de G2 nesta leitura. Isso não equivale a uma prova independente de toda a Proposition 5.12.
+
+## 5. Próximas verificações
+
+1. Derivar os quatro portos de cada cruzamento da figura da p. 45 e construir um tangle code com orientação.
+2. Verificar diretamente que R3 e R1 deixam fixos os quatro pontos de fronteira.
+3. Confirmar que o R2 inserido pode ser escolhido no interior do bloco sem alterar a ordem de conexão das extremidades.
+4. Auditar G7 (smoothing proxy) e G8 (localidade de duas máquinas), que são passos distintos e essenciais ao teorema principal.
+5. Recalcular (B_{host}) para o diagrama específico da objeção residual, após a suavização do seed, e checar as hipóteses de Theorem 5.10.
+
+## Referências
+
+- Carmi–Cohen, arXiv:2606.22410v1, Proposition 5.12 (G0–G8), especialmente G2, pp. 44–47.
+- Carmi–Cohen, seções 5.1–5.6: compressão, Lemma 5.8 e Theorem 5.10.

@@ -428,6 +428,7 @@ def verify():
             "vertices": len(quotient["vertices"]),
             "edges": len(quotient["edges"]),
             "faces": len(quotient["faces"]),
+            "boundary_components": len(quotient["boundary_components"]),
         },
         "cellular_basis_rank": len(decomposition["basis_edges"]),
         "graph_presentation_generator_count": len(graph_presentation["generators"]),

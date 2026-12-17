@@ -189,3 +189,48 @@ Para cada frame relevante de G2, G4, G5–G7, a transcrição deverá registrar:
 Um bracket de fechamento com valor diferente é certificado de não isotopia relativa à fronteira; igualdade de bracket é apenas condição necessária, não prova de isotopia. Usar pelo menos dois fechamentos independentes e preservar os dados orientados. Não importar os PDs da auditoria externa como se fossem transcrição própria.
 
 **Conclusão desta etapa:** a estrutura lógica e as estimativas de grau de Proposition 5.12 estão agora separadas das pendências visuais. Não foi encontrada falha algébrica nova. O gargalo é a transcrição portuária independente, sobretudo G2 e G4; só depois disso será legítimo homologar G5–G7 e o Lema 6.7.
+
+
+## 11. Inspeção visual das figuras G2 e G4–G6; correção de B_host (17/12/2026)
+
+### Evidência visual direta
+
+Foram abertas as páginas originais do PDF arXiv:2606.22410v1, impressas 45, 46 e 47 (índices PDF 44, 45 e 46).
+
+- **G2, p. 45:** o desenho apresenta o crossing residual extremo deslizado sobre o strand-semente por R3 e removido por R1. O texto especifica que o procedimento é repetido na extremidade oposta e que, em seguida, se insere um par R2 de sinais (s,−s). A figura confirma a sequência visual R3→R1 em cada ponta; não foi feita ainda uma codificação de tangle orientado que permita certificar cada porto.
+- **G2, p. 46:** para L=3, a figura mostra duas aplicações R3, duas aplicações R1 e a inserção final de R2. O estado inicial e o estado final estão desenhados com a mesma fronteira externa. A inspeção visual é compatível com a alegação de isotopia relativa à fronteira, mas não substitui uma prova local com portos numerados.
+- **G4, p. 47:** os dois crossings não primados dos clasps são suavizados. O desenho resultante mostra o bloco Z como twist anti-paralelo ordinário entre os dois fios externos. Isso confirma a leitura da construção pretendida; ainda falta certificar formalmente a ordem cíclica e as orientações em cada conexão.
+- **G5–G6, p. 47:** o texto fixa um padrão de pareamento RII; em Z+ e Z− cada par deve ter sinais opostos, restando um único crossing não pareado, cujo sinal é positivo ou negativo. A figura é consistente com esse mecanismo, mas ainda não identificamos e registramos individualmente todos os pares RII e seus quatro portos.
+
+**Limite da evidência:** nenhum PD novo foi derivado nesta etapa. Não se reutilizam os PDs da auditoria externa. Assim, não há novo cálculo de bracket nem veredito de falha/sucesso geométrico definitivo para G2–G6.
+
+### Correção explícita da seção 3 sobre B_host
+
+A seção 3 deste documento continha a frase incorreta de que (B_{host}) seria calculado para o host já suavizado. Essa frase fica **retirada**.
+
+A definição inequívoca está na p. 24 impressa, Remark 5.7: se a sombra host **pré-plantio** tem (n) crossings e (ell) componentes, então
+[
+B_{host}=3n+ell-1.
+]
+O seed crossing continua contado em (n). Só depois se suaviza o seed para plantar a máquina, com
+[
+n_0=n-1,qquad ell_0leq ell+1.
+]
+A máquina adiciona (L+4) crossings e no máximo uma componente fechada adicional; daí
+[
+n_M=n+L+3,qquad ell_Mleqell+2,
+]
+e o teto ambiental finito
+[
+A_Mleq 3(n+L+3)+(ell+2)-1.
+]
+A compressão usa (\widehat B=B_{host}+11), independente de L. Logo, para o host trevo de diagrama minimal com n=3 e ℓ=1, (B_{host}=9) antes da suavização; o smoothing não autoriza substituir retroativamente n e ℓ na definição de (B_{host}). A leitura externa que comparou grau residual com 22 ainda precisa identificar a mesma máquina e verificar todas as hipóteses do lema; esta correção contábil, isoladamente, não prova nem refuta a objeção residual.
+
+A formulação antiga da seção 3, segundo a qual o host cap já incorporaria (n-1) e (ell+1), é incompatível com a definição explícita da p. 24 e não deve ser reutilizada. A seção 10 e este esclarecimento prevalecem.
+
+### Estado da auditoria após a inspeção
+
+- G2: sequência visual confirmada como descrita; transcrição de portos/orientações e prova relativa à fronteira ainda pendentes.
+- G4: transformação visual para twist anti-paralelo identificada; portos ainda pendentes.
+- G5–G6: mecanismo RII fixo descrito e visualmente compatível; correspondência crossing-a-crossing ainda pendente.
+- Nenhuma nova falha algébrica ou contraexemplo à detecção do unknot foi obtido.

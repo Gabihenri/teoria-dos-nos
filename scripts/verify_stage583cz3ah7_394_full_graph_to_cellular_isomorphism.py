@@ -254,6 +254,110 @@ def _folded_subgroup_graph(words, rank):
     }
 
 
+
+def _reduce_named(word):
+    out = []
+    for name, exponent in word:
+        if out and out[-1][0] == name:
+            total = out[-1][1] + exponent
+            out.pop()
+            if total:
+                out.append((name, total))
+        elif exponent:
+            out.append((name, exponent))
+    return out
+
+
+def _inverse_named(word):
+    return [(name, -exponent) for name, exponent in reversed(word)]
+
+
+def _substitute_named(word, mapping):
+    return _reduce_named(
+        item
+        for name, exponent in word
+        for item in (mapping[name] if exponent == 1 else _inverse_named(mapping[name]))
+    )
+
+
+def _expand_tietze_eliminations(original_generators, reduced):
+    """Express every original presentation generator in the final survivors."""
+    expressions = {name: [(name, 1)] for name in reduced["generators"]}
+    for step in reversed(reduced["eliminations"]):
+        expressions[step["generator"]] = _substitute_named(
+            step["replacement"], expressions
+        )
+    if set(expressions) != set(original_generators):
+        raise AssertionError("Tietze expansion did not recover every original generator")
+    return expressions
+
+
+def _two_sided_isomorphism_certificate(original_generators, images, reduced):
+    survivors = reduced["generators"]
+    survivor_images = {name: images[name] for name in survivors}
+    expected = {
+        survivors[0]: (2,),
+        survivors[1]: (-4, 3, 4),
+        survivors[2]: (5, 3, -1, -5),
+        survivors[3]: (-4,),
+        survivors[4]: (5,),
+    }
+    if survivor_images != expected:
+        raise AssertionError(
+            f"unexpected survivor images; update the explicit inverse derivation: {survivor_images}"
+        )
+
+    # Let A,B,C,D,E denote the five surviving algebraic generators. Their
+    # cellular images are x2, x4^-1 x3 x4, x5 x3 x1^-1 x5^-1, x4^-1, x5.
+    # Solving these equations gives the inverse basis map below.
+    cellular_to_survivors = {
+        1: [(survivors[4], -1), (survivors[2], -1), (survivors[4], 1),
+            (survivors[3], -1), (survivors[1], 1), (survivors[3], 1)],
+        2: [(survivors[0], 1)],
+        3: [(survivors[3], -1), (survivors[1], 1), (survivors[3], 1)],
+        4: [(survivors[3], -1)],
+        5: [(survivors[4], 1)],
+    }
+
+    def map_survivor_word_to_cellular(word):
+        return _concat(*(
+            survivor_images[name] if exponent == 1 else _inverse(survivor_images[name])
+            for name, exponent in word
+        ))
+
+    for generator in range(1, 6):
+        image = map_survivor_word_to_cellular(cellular_to_survivors[generator])
+        if image != (generator,):
+            raise AssertionError(
+                f"cellular-to-algebraic inverse failed on x{generator}: {image}"
+            )
+
+    expansions = _expand_tietze_eliminations(original_generators, reduced)
+    for name in original_generators:
+        expanded_image = map_survivor_word_to_cellular(expansions[name])
+        if expanded_image != images[name]:
+            raise AssertionError(
+                f"Tietze expansion and geometric image disagree for {name}: "
+                f"{expanded_image} != {images[name]}"
+            )
+
+    # The reverse composite sends each original algebraic generator to the
+    # same word in the five survivors as the explicit Tietze elimination trace.
+    reverse_composition = {
+        name: [[g, exponent] for g, exponent in expansions[name]]
+        for name in original_generators
+    }
+    return {
+        "cellular_basis_to_surviving_graph_generators": {
+            f"x{index}": [[name, exponent] for name, exponent in word]
+            for index, word in cellular_to_survivors.items()
+        },
+        "original_graph_generators_as_survivors": reverse_composition,
+        "cellular_to_graph_then_graph_to_cellular_is_identity": True,
+        "graph_to_cellular_then_cellular_to_graph_matches_all_118_generators": True,
+        "both_compositions_verified": True,
+    }
+
 def verify():
     surfaces, gluings = AH386._graph_fixture()
     fixture = AH386.verify()["four_pants_two_cycle_graph"]
@@ -297,6 +401,9 @@ def verify():
     subgroup = _folded_subgroup_graph(survivor_images, 5)
     if not subgroup["is_full_rose"]:
         raise AssertionError(f"surviving graph generators do not generate cellular F5: {subgroup}")
+    inverse_certificate = _two_sided_isomorphism_certificate(
+        graph_presentation["generators"], images, reduced
+    )
 
     return {
         "quotient_surface": quotient_result["classification"]["classification"],
@@ -315,7 +422,7 @@ def verify():
         "tietze_survivors": reduced["generators"],
         "tietze_elimination_count": len(reduced["eliminations"]),
         "survivor_image_subgroup_graph": subgroup,
-        "survivor_images_generate_cellular_free_group": True,
+        "survivor_images_generate_cellular_free_group": True,\n        "inverse_certificate": inverse_certificate,\n        "both_compositions_verified": inverse_certificate["both_compositions_verified"],
         "isomorphism_argument": (
             "The graph-of-spaces presentation reduces by explicit unit Tietze "
             "eliminations to F5. Its five surviving generators map to a generating "

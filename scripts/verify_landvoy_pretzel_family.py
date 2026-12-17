@@ -6,6 +6,14 @@ nontriviality theorem remains Landvoy (1998), Proposition 5.1.
 """
 from __future__ import annotations
 
+import sys
+from pathlib import Path
+
+# Support both `python scripts/file.py` and package-style unittest imports.
+ROOT = Path(__file__).resolve().parents[1]
+if str(ROOT) not in sys.path:
+    sys.path.insert(0, str(ROOT))
+
 from scripts.verify_pretzel_kauffman_bracket import (
     normalized_jones_t,
     pretzel_bracket,

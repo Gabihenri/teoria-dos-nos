@@ -42,6 +42,11 @@ def _matrix_lift_operations(reduction_operations):
 
 def verify():
     base = AH404.verify()
+    lifted = AH406.verify()
+    candidate_by_pair = {
+        (item["source_tree_index"], item["target_tree_index"]): item
+        for item in lifted["transitions"]
+    }
     graph = AH404.AH402.verify()
     records = {
         tuple(record["tree_edges"]): record
@@ -82,8 +87,11 @@ def verify():
         reduction = AH405._factor_row_operations(relative)
         lift_path = _matrix_lift_operations(reduction)
         candidate = AH406._candidate_lift(source_words, reduction)
-        if AH407._key(candidate) != AH407._key(transition["candidate_words"]):
+        candidate_record = candidate_by_pair[pair]
+        if AH407._key(candidate) != AH407._key(candidate_record["candidate_words"]):
             raise AssertionError(f"matrix lift does not reproduce AH.406 candidate on {pair}")
+        if AH407._key(candidate_record["target_words"]) != AH407._key(target_words):
+            raise AssertionError(f"AH.406 target tuple disagrees with canonical tree basis on {pair}")
         cert_path = certificate_by_pair[pair]["path"]
         full_path = lift_path + cert_path
         state = AH407._key(source_words)

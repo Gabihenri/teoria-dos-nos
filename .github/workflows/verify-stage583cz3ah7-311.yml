@@ -1,0 +1,26 @@
+name: Verify Stage 583-CZ.3-AH.7.311 Six Generator Essential Cycle
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/verify_stage583cz3ah7_311_six_generator_essential_cycle.py"
+      - "scripts/tests/test_stage583cz3ah7_311_six_generator_essential_cycle.py"
+      - ".github/workflows/verify-stage583cz3ah7-311.yml"
+      - "diario_de_pesquisa/etapa-583cz3ah7-311-six-generator-essential-cycle-2026-12-17.md"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  exact-certificate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify exact six-generator witness
+        run: python scripts/verify_stage583cz3ah7_311_six_generator_essential_cycle.py
+      - name: Unit tests
+        run: |
+          python -m pip install pytest
+          pytest -q scripts/tests/test_stage583cz3ah7_311_six_generator_essential_cycle.py

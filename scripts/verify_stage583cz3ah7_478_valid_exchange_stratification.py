@@ -113,6 +113,9 @@ def verify():
         return [{"edge": list(edge), **_serial(bucket)}
                 for edge, bucket in sorted(data.items())]
 
+    global_hist = Counter()
+    for bucket in by_triple.values():
+        global_hist.update({int(k): n for k, n in bucket["histogram"].items()})
     incidence_rows = [
         {"signature_ef_eg_fg_union": list(key), **_serial(bucket)}
         for key, bucket in sorted(by_incidence.items())
@@ -133,12 +136,7 @@ def verify():
         "inserted_edge_profiles": edge_rows(by_inserted),
         "endpoint_incidence_pattern_count": len(incidence_rows),
         "endpoint_incidence_profiles": incidence_rows,
-        "global_delta_histogram": {
-            str(k): v for k, v in sorted(
-                Counter({int(k): n for b in by_triple.values()
-                         for k, n in b["histogram"].items()}).items()
-            )
-        },
+        "global_delta_histogram": {str(k): global_hist[k] for k in sorted(global_hist)},
         "maximum_absolute_delta": max_abs_delta,
         "baseline_mst_cost": baseline["mst_cost"],
         "baseline_mst_count": baseline["mst_count"],

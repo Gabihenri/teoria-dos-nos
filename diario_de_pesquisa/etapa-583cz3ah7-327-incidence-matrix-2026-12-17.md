@@ -58,3 +58,9 @@ Próximo alvo: classificar os vetores de evitação (v(D)=({\bf1}_{K\cap D=\varn
 O script `scripts/verify_stage583cz3ah7_327_incidence_matrix.py` reconstrói a matriz, calcula os conjuntos bloqueadores, verifica cada coluna, conta padrões distintos e preserva o certificado base. Três testes cobrem a matriz exata, os padrões e a não incidência da fatia externa sobre (B_i).
 
 **Estado:** matriz exata demonstrada para a testemunha; representação por conjuntos bloqueadores verificada; classificação geral em aberto.
+
+## 6. CI e homologação
+
+A execução GitHub Actions [50034403495](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50034403495) concluiu com sucesso. O verificador exato e os três testes automatizados passaram. A homologação cobre a matriz e a reconstrução por conjuntos bloqueadores da testemunha AH.7.322; não constitui classificação geral de todas as matrizes realizáveis.
+
+**AH.7.327 homologada pela CI.**

@@ -138,3 +138,7 @@ O script enumera os 324.632 multiconjuntos, calcula as fibras exatas, identifica
 **Computacionalmente exato:** censo 5×5 dos 324.632 multiconjuntos; 11.085 famílias na subclasse; 12.150 incidências; \(P_U-D_{\mathrm{int}}\geq14\) em todas elas.
 
 **Em aberto:** obter controle global que inclua as outras posições de \(C_4\), sem contar repetidamente uma mesma fibra grande; provar \(P\geq D\) e, separadamente, a conjectura principal \(\mu\leq2^{m-1}\) em dimensão arbitrária.
+
+## 7. CI e homologação
+
+A CI [\`50019193204\`](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50019193204) concluiu com sucesso: o censo exato 5×5 e os testes unitários passaram. A execução usou o commit \`940ae50f80e52ddcd268d5631634d973b84beea5\`, que já continha o verificador e os testes; os commits posteriores registraram o diário e o índice, sem alterar o código auditado.

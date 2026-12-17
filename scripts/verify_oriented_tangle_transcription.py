@@ -57,29 +57,7 @@ def validate_tangle(tangle: OrientedTangle) -> list[str]:
             halfedges.add((c.crossing_id, h))
     if len(halfedges) != 4 * len(tangle.crossings):
         errors.append("crossing halfedge labels are not globally unique")
-    used: dict[Endpoint, int] = {}
-    arc_ids: set[str] = set()
-    for arc in tangle.arcs:
-        if not arc.arc_id or arc.arc_id in arc_ids:
-            errors.append("arc ids must be nonempty and unique")
-        arc_ids.add(arc.arc_id)
-        if arc.source == arc.target:
-            errors.append(f"{arc.arc_id}: source and target must differ")
-        for endpoint in (arc.source, arc.target):
-            kind, identifier = endpoint
-            if kind == "crossing":
-                if identifier not in halfedge_by_label:
-                    errors.append(f"{arc.arc_id}: references unknown crossing halfedge {identifier}")
-                else:
-                    normalized = halfedge_by_label[identifier]
-                    used[normalized] = used.get(normalized, 0) + 1
-            elif kind == "port":
-                if identifier not in ports:
-                    errors.append(f"{arc.arc_id}: references unknown boundary port {identifier}")
-                used[endpoint] = used.get(endpoint, 0) + 1
-            else:
-                errors.append(f"{arc.arc_id}: endpoint kind must be crossing or port")
-    for h in halfedges:
+    used: dict[Endpoint, int] = {}\n    crossing_directions: dict[Endpoint, list[str]] = {}\n    arc_ids: set[str] = set()\n    for arc in tangle.arcs:\n        if not arc.arc_id or arc.arc_id in arc_ids:\n            errors.append("arc ids must be nonempty and unique")\n        arc_ids.add(arc.arc_id)\n        if arc.source == arc.target:\n            errors.append(f"{arc.arc_id}: source and target must differ")\n        for endpoint, direction in ((arc.source, "out"), (arc.target, "in")):\n            kind, identifier = endpoint\n            if kind == "crossing":\n                if identifier not in halfedge_by_label:\n                    errors.append(f"{arc.arc_id}: references unknown crossing halfedge {identifier}")\n                else:\n                    normalized = halfedge_by_label[identifier]\n                    used[normalized] = used.get(normalized, 0) + 1\n                    crossing_directions.setdefault(normalized, []).append(direction)\n            elif kind == "port":\n                if identifier not in ports:\n                    errors.append(f"{arc.arc_id}: references unknown boundary port {identifier}")\n                used[endpoint] = used.get(endpoint, 0) + 1\n            else:\n                errors.append(f"{arc.arc_id}: endpoint kind must be crossing or port")\n    for crossing in tangle.crossings:\n        if len(crossing.cyclic_order) == 4 and len(crossing.over_pair) == 2:\n            opposite_pairs = (\n                tuple(crossing.over_pair),\n                tuple(h for h in crossing.cyclic_order if h not in crossing.over_pair),\n            )\n            for strand in opposite_pairs:\n                directions = [\n                    d for h in strand\n                    for d in crossing_directions.get((crossing.crossing_id, h), [])\n                ]\n                if sorted(directions) != ["in", "out"]:\n                    errors.append(\n                        f"{crossing.crossing_id}: each strand must have one incoming and one outgoing halfedge"\n                    )\n    for h in halfedges:
         if used.get(h, 0) != 1:
             errors.append(f"crossing halfedge {h} must belong to exactly one oriented arc")
     for p in ports:

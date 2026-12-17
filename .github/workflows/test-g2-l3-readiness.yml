@@ -9,6 +9,8 @@ on:
       - "scripts/test_g2_crossing_lineage.py"
       - "scripts/verify_g2_residual_word_collapse.py"
       - "scripts/test_g2_residual_word_collapse.py"
+      - "scripts/verify_g2_crossing_lineage.py"
+      - "scripts/test_g2_crossing_lineage.py"
       - "data/g2_L3_tangle_transcription.template.json"
       - ".github/workflows/test-g2-l3-readiness.yml"
   pull_request:

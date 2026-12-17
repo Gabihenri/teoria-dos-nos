@@ -1,5 +1,5 @@
 - AH.7.501 — **em CI**: codificação lossless por órbitas de reversão; guarda triângulo superior nas classes fixas e um representante por par reverso; reconstrução exata e comparação real JSON/gzip.
-- AH.7.500 — verificador principal aprovado na CI `50126933174`: 8 assinaturas encontradas, 8 verificações de transposição aprovadas, 828.696 trocas preservadas; artefato `17150890840`. Testes unitários ainda em execução; homologação final pendente.
+- AH.7.500 — **homologada** na CI `50126933174`: 8 assinaturas estruturais, 8 verificações de transposição e testes unitários aprovados; 828.696 trocas preservadas; artefato `17150890840`.
 - AH.7.499 — **homologada** nas CIs `50126231889` e `50126312286`: reconstrução exata de 828.696 trocas em 8 classes; ranking esparso reduz JSON de 3.443 para 1.344 B (−61,0%) e gzip de 1.248 para 904 B (−27,6%); artefato `17150126373`.
 - AH.7.498 — **homologada** na CI `50125918798`: ranking combinádico de histogramas esparsos, com 2.345 casos exaustivos de teste; artefato `17150270895`. Aplicação ao censo real em AH.499.
 - AH.7.497 — **homologada** na CI `50125565269`: limite inferior `ceil(log2 N)` para códigos binários injetivos de comprimento fixo; codificação mista atinge o limite em caixas finitas; artefato `17148582777`.

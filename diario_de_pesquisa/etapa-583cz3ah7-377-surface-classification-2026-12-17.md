@@ -71,3 +71,13 @@ A implementação rejeita valores incompatíveis com as fórmulas. Não tenta cl
 ## Critério de homologação
 
 A etapa só será homologada após o verificador e a suíte completa passarem na CI. Os exemplos não substituem a validação local de cada entrada nem autorizam extrapolações para complexos que não satisfaçam as hipóteses.
+
+
+## Homologação computacional
+
+- [Execução 50050927100](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50050927100) — sucesso.
+- O verificador principal executou os quatro casos de referência: disco, esfera, toro e plano projetivo.
+- Nove testes passaram, incluindo garrafa de Klein, contradição de orientabilidade, aresta com incidência excessiva, desconexidade e passeio de face inválido.
+- A primeira execução de testes revelou uma expectativa incorreta no teste de vértice isolado: a verificação de conexidade ocorre antes da verificação de links. O teste foi corrigido para refletir a ordem real e a execução subsequente passou integralmente.
+
+**Homologação limitada:** a CI confirma os exemplos e invariantes cobertos; não prova que toda apresentação arbitrária de superfície será reconhecida. A validação continua conservadora e depende da fidelidade da estrutura de incidências.

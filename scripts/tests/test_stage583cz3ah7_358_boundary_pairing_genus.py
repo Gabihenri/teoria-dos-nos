@@ -21,7 +21,7 @@ def test_planar_matching_has_genus_zero():
 
 def test_nonplanar_matching_has_genus_one():
     l=M.four_dart_patch("l"); r=M.four_dart_patch("r")
-    matching=list(zip(l["boundary"],list(reversed(r["boundary"]))))
+    matching=list(zip(l["boundary"],r["boundary"]))
     s=M.glue_two_four_dart_patches(l,r,matching)
     assert s["genus"]==1 and s["F_boundary"]==2
 

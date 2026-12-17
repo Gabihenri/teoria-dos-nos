@@ -146,3 +146,16 @@ Referências primárias: PDF arXiv:2606.22410v1, pp. 45–47. Referência de aud
 A leitura da p. 48 impressa e das fórmulas das pp. 48–49 permite explicitar as dependências do smoothing proxy. Em um twist de comprimento ímpar L, a suavização de um crossing residual, combinada com a identidade local anti-paralela (Lemma 6.6), torna o crossing adjacente nugatório; remoções R1 sucessivas eliminam os L−1 crossings restantes. A paridade L−1 par preserva a conectividade local do seed smoothing. G5–G6 fornecem o crossing efetivo por cancelamentos RII fixos; G8 garante que operações em discos disjuntos com suporte interior comutam.
 
 A dedução formal do Lema 6.7 é coerente se esses cancelamentos RII e isotopias relativas à fronteira forem válidos nos diagramas desenhados. Não identificamos contradição algébrica em G7/G8, mas não homologamos sua geometria: falta transcrição independente dos portos orientados e da correspondência de pares RII em G5–G7. Documento técnico: seção 9 de fundamentals/leitura-direta-G2-e-limites-carmi-cohen-2026-12-17.md.
+
+
+## 17/12/2026 — Auditoria de dependências de Proposition 5.12
+
+Reorganizada a auditoria das condições (C1)–(C4) e realizações geométricas (G0)–(G8). A releitura das pp. 38–48 separa: G0/G3 (anti-paralelismo), G1 (contas do teto), G2 (colapso excepcional), G4 (recuperação do twist), G5–G6 (face de crossing efetivo), G7 (smoothing proxy) e G8 (localidade de duas máquinas).
+
+Conferida a definição de B_host na p. 24: o teto usa a sombra pré-plantio com o seed crossing contado, embora a máquina seja plantada depois de suavizá-lo. As estimativas n_I≤n−1+2, ℓ_I≤ℓ+2 e n_aux≤n−1+4, ℓ_aux≤ℓ+3 explicam, respectivamente, os overheads +5 e +12; logo r>B_host+11 é suficiente para r+1>B_aux. Não há contradição aritmética nessa convenção.
+
+Formalizada a dependência de G7 no Lema 6.6: a identidade de smoothing-slide em pares anti-paralelos transporta o smoothing ao longo do twist; a paridade ímpar preserva a conectividade das quatro pontas. A dedução é coerente sob a hipótese geométrica de anti-paralelismo, mas a transcrição de portos e orientações das figuras ainda não foi feita de modo independente.
+
+Foi criado protocolo de transcrição portuária para G2/G4/G5–G7, com rótulos de portos, pareamento de arcos, setas, over/under, sinais, pares RII, strands de R3 e kinks R1. Bracket desigual em fechamento comum pode refutar isotopia relativa à fronteira; igualdade não a prova. Não reutilizar PD externo como se fosse reconstrução própria.
+
+Documento técnico: fundamentals/leitura-direta-G2-e-limites-carmi-cohen-2026-12-17.md, seção 10. Resultado: nenhuma falha algébrica nova identificada; pendência principal é a transcrição independente de G2/G4.

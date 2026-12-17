@@ -1,0 +1,43 @@
+name: Verify Stage 583-CZ.3-AH.7.289 Exact 5x5 Extremizer Census
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/borromean_stage583cz3ah7_289_exact_5x5_census.cpp"
+      - ".github/workflows/verify-stage583cz3ah7-289.yml"
+      - "diario_de_pesquisa/etapa-583cz3ah7-289-censo-exato-5x5-2026-12-17.md"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  census-ah7-289:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Compile exhaustive census
+        run: g++ -O3 -std=c++20 -Wall -Wextra -pedantic scripts/borromean_stage583cz3ah7_289_exact_5x5_census.cpp -o /tmp/ah7289
+      - name: Enumerate all connected 5x5 families
+        run: |
+          mkdir -p artifacts
+          /tmp/ah7289 | tee artifacts/ah7289-exact-5x5-census.json
+      - name: Validate certificate structure
+        run: |
+          python - <<'PY'
+          import json
+          p=json.load(open("artifacts/ah7289-exact-5x5-census.json"))
+          assert p["m"] == 5
+          assert p["ordered_nonempty_families_total"] == 31**5
+          assert 0 < p["connected_families"] <= 31**5
+          assert p["maximum_mu"] >= p["cycle_C10_mu"]
+          assert p["labelled_maximizers"] > 0
+          assert sum(x["labelled_copies"] for x in p["isomorphism_classes"]) == p["labelled_maximizers"]
+          assert p["isomorphism_class_count"] == len(p["isomorphism_classes"])
+          print({k:p[k] for k in ("connected_families","maximum_mu","labelled_maximizers","cycle_C10_mu","cycle_is_extremal","isomorphism_class_count")})
+          PY
+      - name: Upload exact census
+        uses: actions/upload-artifact@v4
+        with:
+          name: ah7289-exact-5x5-census
+          path: artifacts/ah7289-exact-5x5-census.json
+          if-no-files-found: error

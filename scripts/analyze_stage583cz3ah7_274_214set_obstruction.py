@@ -47,7 +47,7 @@ def main() -> None:
         "scope": "exact integer arithmetic and finite implementation checks only; no proof of structural lemma extension, sharpness, optimality, attainability, or novelty"
     }
     args.output.parent.mkdir(parents=True, exist_ok=True)
-    args.output.write_text(json.dumps(result, indent=2) + "\\n", encoding="utf-8")
+    args.output.write_text(json.dumps(result, indent=2) + "\n", encoding="utf-8")
     print(json.dumps({"threshold": 639, "deltas": values, "bound_at_639": result["bound_at_639"]}))
 
 if __name__ == "__main__":

@@ -24,3 +24,5 @@ jobs:
         run: |
           python -m pip install pytest
           pytest -q scripts/tests/test_stage583cz3ah7_325_edge_transitions.py
+
+# Re-run after correcting the edge orientation in the verifier.

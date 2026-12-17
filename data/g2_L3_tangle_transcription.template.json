@@ -107,6 +107,8 @@
   "limitations": [
     "No crossing identifiers or half-edge incidences have been transcribed.",
     "No Gauss or PD code is asserted.",
-    "The move list records the source's stated sequence, not a mechanically checked certificate."
-  ]
+    "The move list records the source's stated sequence, not a mechanically checked certificate.",
+    "Crossing identity lineage is not transcribed; the separate lineage verifier checks bookkeeping only and cannot infer IDs from the illustration."
+  ],
+  "crossing_lineage": []
 }

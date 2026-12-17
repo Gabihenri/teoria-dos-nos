@@ -98,3 +98,16 @@ A identidade foi incluída no script e teste unitário. A redução RII do diagr
 ## CI da verificação skein + grau residual
 
 Após corrigir o literal de quebra de linha que causou uma falha sintática na primeira execução, a execução seguinte terminou com sucesso: workflow `50136822362`, job `154598493169`. Passaram tanto a execução do verificador como os testes unitários, incluindo a identidade exata (x^2pH=C(x)) e a lei do grau para todos os L ímpares de 1 a 101. A CI certifica a aritmética implementada, não a identificação geométrica do diagrama residual.
+
+
+## 17/12/2026 — Segunda família residual: twists sobre um anchor unknot
+
+Foi adicionada ao verificador a família distinta (R_m), descrita na auditoria externa: o crossing de unknotting do diagrama de trevo é trocado, produzindo um diagrama do unknot; no crossing marcado inserem-se m twists completos positivos. Com smoothing orientado (H=-x-x^5), a relação skein dá
+[
+R_0=1,qquad R_{m+1}=x^4R_m+C,quad C=x^2-x^4+x^6-x^8.
+]
+A solução é (R_m=1+Dsum_{j=0}^{m-1}x^{4j}), com (D=x^2+x^6-x^8-1). Para m≥1, o termo líder único é (-x^{4m+4}), portanto (deg_pR_m=4m+3) e (b_{4m+3}=-1). Isso mostra que o anchor (R_0=1), sozinho, não dá teto uniforme para essa família de smoothings.
+
+O verificador e testes foram ampliados para m=1,…,50. A primeira execução da CI falhou por erro de sintaxe na importação de teste; a importação foi corrigida em `a65be397e7d4c15ee3bce4c41dc49d13f27bafc4`. Em seguida, o script principal foi atualizado para verificar m=1,…,50 (`e93d2f8d15a16fce88857c37970c8ca83869193f`). **Ainda não há execução de CI reportada para esses commits**, portanto não marcar como homologado.
+
+A família (R_m) é distinta da família (K_L) de trevo residual já estudada. Ambas são descritas pela mesma correção skein C, mas partem de âncoras e diagramas marcados diferentes. A geometria do crossing de unknotting e do seed anti-paralelo permanece baseada na descrição externa e requer reconstrução visual própria.

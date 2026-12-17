@@ -71,3 +71,16 @@ A revisão externa também apresenta uma objeção específica a G2: a figura fi
 A auditoria externa de Barnett (31/10/2026) afirma que a figura L=3 termina com os quatro clasp crossings invertidos e a orientação do componente fechado revertida, contrariando a leitura de endpoint com clasps fixos no texto. Ela fornece PDs de três configurações e brackets com spans 20, 4 e 20; o último é (A^6) vezes o inicial. Nosso script reproduz as somas de estados para esses PDs, mas não repetimos independentemente a leitura dos portos nas figuras. Logo, a evidência é forte e específica, porém ainda depende da transcrição externa.
 
 Não validar G2 apenas com base na plausibilidade da sequência textual R3/R1/R2. A pergunta é se a figura representa o mesmo tangle orientado e os mesmos quatro sinais de clasp. A conclusão permanece condicional até reconstrução visual própria.
+
+
+## 17/12/2026 — Demonstração algébrica geral do grau residual
+
+Foi formalizada uma prova por indução da expansão (x^n=A_n(p)+xB_n(p)) na base (mathbb Z[p]{1,x}), usando (x^2=px+1). A recorrência (A_{n+1}=B_n), (B_{n+1}=A_n+pB_n) implica que (B_n) é mónico de grau (n-1) e (A_n) tem grau (n-2) para n≥2.
+
+Na expressão fechada da família residual com L=2m+1, o único termo de maior expoente é (-x^{4m+8}=-x^{2L+6}); todos os demais têm expoente ≤2L+4 no primeiro bloco e ≤2L+2 no bloco de correção. Portanto
+[
+\deg_p V_L=2L+5,\qquad b_{2L+5}=-1.
+]
+Para L=23, grau 51. Isso prova a lei geral **condicionada à recorrência**; não prova a identificação geométrica com o cubo residual do artigo.
+
+A suíte foi ampliada para todos os L ímpares de 1 a 101, verificando grau e coeficiente líder. Arquivo da demonstração: `fundamentals/demonstracao-grau-geral-familia-residual-carmi-cohen-2026-12-17.md`. Commits: prova `b9412efd2fefbaa5726fa9f31db5a5887c715e0f`; teste `a59576097e6e1314338a8d82d6066736ad29c200`. No momento da consulta, ainda não havia workflow run nem status check reportado para o commit de teste; não declarar CI aprovada.

@@ -38,3 +38,8 @@ Em \(m=537\), o limite calculado é
 ## Escopo
 
 Os testes e a CI validam a aritmética inteira implementada e o certificado finito. Não demonstram a extensão dos lemas estruturais a \(k=180\), nem atingibilidade, optimalidade ou novidade. A conclusão combinatória permanece condicional.
+
+
+## Homologação CI
+
+Execução [49996359236](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49996359236) — **success**. Job audit-ah7-240 (ID 154111869818), cinco testes aprovados e certificado ah7240-180set-obstruction (artifact ID 17089606090; SHA-256 6f2f7ac499f0b79b55647f82743327977e8782bfabbfeced271d11974c732380). A CI valida os testes e o certificado; a extensão dos lemas estruturais continua sendo uma obrigação de prova separada.

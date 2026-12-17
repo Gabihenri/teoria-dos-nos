@@ -57,7 +57,11 @@ class PlanarBigonVerifierTests(unittest.TestCase):
     def test_cyclic_shift_of_rotation_order_is_accepted(self):
         cert = build_fixture()
         a, b = cert.crossings
-        shifted = replace(a, cyclic_darts=("a2", "a3", "a4", "a1"))
+        shifted = replace(
+            a,
+            cyclic_darts=("a2", "a3", "a4", "a1"),
+            strand_by_dart=("Y", "X", "Y", "X"),
+        )
         cert = replace(cert, crossings=(shifted, b))
         self.assertEqual(validate_bigon(cert), [])
 

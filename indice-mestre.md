@@ -1,4 +1,4 @@
-- AH.7.490 — auditoria da projeção bivariada `F_s(z,w)` para Laurent `F_s(t,t⁻¹)`, quantificando colisões entre pares distintos com mesma diferença `X−Y`; CI pendente.
+- AH.7.490 — **homologada** na CI `50122299693`: a projeção Laurent colapsa 348 pares de suporte em 120 diferenças; 88 fibras multivaloradas, máximo de cinco pares por fibra; artefato e três testes inspecionados.
 - AH.7.489 — **homologada** na CI `50121774573`: 828.696 trocas válidas, oito classes e 348 pares distintos no suporte bivariado; histogramas completos obedecem `F_reverso(z,w)=F_original(w,z)`.
 - AH.7.488 — **homologada** na CI `50121129013`: em 828.696 trocas válidas, preservação das três componentes e identidade estrutural `X_reverso=Y_original`, `Y_reverso=X_original`; transposição de momentos para todos os expoentes não negativos.
 - AH.7.487 — **homologada** na CI `50120813300`: fórmulas `N_ind(n)=4n+6`, `N_red(n)=4n+2` verificadas para graus 2, 4, 6, 8 e somatórios até r=100; escopo condicional à transposição.

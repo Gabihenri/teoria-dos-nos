@@ -22,11 +22,17 @@ Como \(0\le x_1,x_2<B\), temos \(|x_1-x_2|<B\). O único múltiplo de \(B\) ness
 
 A hipótese é necessária para o domínio irrestrito: \((B,0)\) e \((0,1)\) colidem. Para um domínio finito limitado por \(x\le M_x\), a escolha \(B=M_x+1\) é suficiente.
 
-## Aplicação e verificação pendentes
+## Aplicação e verificação
 A aplicação aos dados deve confirmar que o censo completo preserva \(0\le x\le9\), \(0\le y\le9\), que a base é registrada no formato e que não há colisões entre classes após considerar a assinatura de classe. A prova abstrata não substitui essa conferência do artefato.
 
+## Homologação computacional
+
+- Workflow: [50125199968](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50125199968) — concluído com sucesso.
+- Job `radix-domain`: verificador, resumo, publicação do artefato e testes unitários concluídos com sucesso.
+- Artefato: `ah495-radix-domain`, ID `17148817763`, SHA-256 `192b4f536d0e51155d10ff048a208c1e30d75992d5387f0104bd6754893cad87`.
+
 ## Estado
-Proposição demonstrada analiticamente neste registro. Aplicação ao censo AH.492/AH.494 em auditoria complementar; não declarar homologação computacional desta etapa antes de CI e inspeção do artefato.
+Proposição demonstrada analiticamente e aplicação ao censo AH.492 verificada computacionalmente. Homologação restrita ao domínio e aos testes registrados; não implica invariância topológica ou compressão universal.
 
 ## Limites
 O resultado trata de codificação de pares inteiros. Não demonstra invariância topológica, equivalência de nós ou compressão universal. A economia de bytes AH.494 permanece específica aos esquemas e dados medidos.

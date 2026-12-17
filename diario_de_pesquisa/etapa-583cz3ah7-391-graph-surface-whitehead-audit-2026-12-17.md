@@ -40,3 +40,32 @@ Apresentações com múltiplos relatores não são tratadas pelo algoritmo de re
 ## Estado de validação
 
 A homologação depende da execução da CI AH.7.391. Os resultados numéricos finais serão registrados após a execução; até lá, esta etapa permanece em validação.
+
+
+## Resultado da execução
+
+A CI executou o verificador e os quatro testes com sucesso.
+
+### Ciclo triangular de três anéis (AH.385)
+
+- Apresentações reduzidas: posto 2, um relator cíclico de comprimento 4.
+- Enumeração por relator: 16 movimentos tipo II e 8 permutações assinadas tipo I.
+- Classes distintas alcançadas: 1 em cada lado; interseção: 1.
+- Certificado comum: classe `[-2,-1,2,1]`.
+- Movimento tipo II em ambos os lados: multiplicador (x_1), subconjunto ({x_1}), imagem `[-1,-2,1,2]`.
+
+Logo, as duas apresentações de (pi_1) para o ciclo triangular têm conexão explícita em dois movimentos, aqui com a mesma transformação tipo II em cada lado. A validação é específica às apresentações produzidas por AH.385.
+
+### Grafo de quatro pares de calças (AH.386)
+
+- As apresentações reduzidas têm zero relatores e posto livre 5.
+- A classificação identifica ambas como o grupo livre abstrato (F_5).
+- Não foi produzido certificado de Nielsen que transporte uma base concreta à outra; o diário não afirma essa equivalência de bases.
+
+### CI
+
+[Execução 50057385199](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50057385199) — sucesso; verificador e quatro testes aprovados.
+
+## Conclusão
+
+AH.7.391 estende o mecanismo de Whitehead para o caso de relator único e posto variável. O ciclo triangular de três anéis recebeu certificado explícito. O grafo de quatro pares de calças foi classificado como livre de posto 5, mas a transformação concreta entre bases permanece aberta. O algoritmo ainda não suporta apresentações com múltiplos relatores nem constitui um decisor geral para grafos de espaços.

@@ -225,3 +225,12 @@ Foi formalizado um lema elementar de tangles orientados: uma sequência de remo�
 A prova usa apenas a localidade das isotopias RII: como cada movimento é identidade na vizinhança do disco de smoothing, aplicar o smoothing antes ou depois produz tangles equivalentes. Isso isola a primeira passagem usada em G7.
 
 A aplicação ao artigo de Carmi–Cohen é condicional: exige que G5–G6 forneçam cancelamentos RII reais, fixos, disjuntos do crossing residual e relativos à mesma fronteira orientada. O transporte posterior do smoothing através do bloco anti-paralelo ainda depende do Lema 6.6 e da geometria G4–G6. Portanto, não há homologação de G5–G7.
+
+
+## 17/12/2026 — Critério de peelabilidade R1 após smoothing
+
+Foi isolada a afirmação geométrica usada no smoothing-slide do bloco anti-paralelo. Definiu-se um certificado finito de peelabilidade: após suavizar o crossing marcado, deve existir uma sequência ordenada de monogons, cada qual delimitado por um disco cujo interior não contém outros trechos do diagrama corrente; cada remoção é um movimento R1 suportado nesse disco; o diagrama final deve ser identificado com o host suavizado relativamente aos quatro portos.
+
+Provou-se a implicação: a existência desse certificado garante isotopia entre o diagrama suavizado e o diagrama final, por composição finita de movimentos R1 locais. A prova é elementar e não depende de paridade do comprimento do twist.
+
+Limite essencial: não foi provado que o certificado existe para os diagramas de Carmi–Cohen. A afirmação de que os crossings restantes são nugatory não pode ser aceita apenas pela paridade ímpar; requer reconstrução planar, ordem de remoção e identificação do diagrama final. Portanto, o Lema 6.6 e sua aplicação no Lema 6.7 continuam pendentes de evidência geométrica.

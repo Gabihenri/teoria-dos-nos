@@ -36,11 +36,11 @@ def certify_reversed_boundary_pairing(cycle_a, cycle_b, shift=0):
 
 def glue_surface_data(surface_a, surface_b, cycle_a, cycle_b, shift=0):
     """Glue one boundary circle of each connected orientable ribbon surface."""
-    cert=certify_reversed_boundary_pairing(cycle_a,cycle_b,shift)
     for surface,cycle,name in ((surface_a,cycle_a,"A"),(surface_b,cycle_b,"B")):
         actual={tuple(c) for c in surface["boundary_cycles"]}
         if tuple(cycle) not in actual:
             raise ValueError(f"selected cycle is not a boundary component of patch {name}")
+    cert=certify_reversed_boundary_pairing(cycle_a,cycle_b,shift)
     g1=surface_a["genus"]; g2=surface_b["genus"]
     b1=surface_a["boundary_components"]; b2=surface_b["boundary_components"]
     chi1=surface_a["euler_characteristic"]; chi2=surface_b["euler_characteristic"]

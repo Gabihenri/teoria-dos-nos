@@ -1,5 +1,5 @@
 - AH.7.488 — proposição estrutural `X_reverso=Y_original`, `Y_reverso=X_original`, explicando a transposição dos momentos para todos os expoentes inteiros não negativos; auditoria da instância e CI pendentes.
-- AH.7.487 — fórmula condicional para graus pares: `N_ind(n)=4n+6`, `N_red(n)=4n+2`; para graus 2 até 2r, `N_ind=4r²+10r`. CI pendente; extensão depende da identidade de transposição.
+- AH.7.487 — **homologada** na CI `50120813300`: fórmulas `N_ind(n)=4n+6`, `N_red(n)=4n+2` verificadas para graus 2, 4, 6, 8 e somatórios até r=100; escopo condicional à transposição.
 - AH.7.486 — **homologada** na CI `50120211845`: 192 posições de momentos mistos reduzidas a 104 representantes independentes; 88 reconstruíveis por reversão (45,833333%); artefato inspecionado e três testes aprovados.
 - AH.7.485 — **homologada** na CI `50119664357`: 192 igualdades de transposição dos momentos mistos nas oito classes; simetria interna nas quatro classes auto-reversas e transposição nos dois pares reversos.
 - AH.7.484 — **homologada** na CI `50118928876`: 828.696 trocas válidas, oito classes; expansão binomial dos momentos mistos das fronteiras brutas reproduz exatamente os momentos pares globais e por classe.

@@ -47,3 +47,17 @@ A versão corrigida está no branch `main`, mas **ainda não há execução de C
 A execução consolidada posterior revelou um defeito de integração no verificador: a implementação consultava `candidate_words` dentro dos registros de transição da AH.404, mas esse campo pertence aos registros produzidos pela AH.406. A fonte foi corrigida para construir `candidate_by_pair` diretamente de `AH406.verify()["transitions"]`, e a comparação também exige que a tupla-alvo da AH.406 coincida com a base canônica da árvore-alvo. O resultado exporta agora os 18 mapas completos (`edge_maps`) para replay nos ciclos.
 
 A correção foi publicada no branch `main`. O teste adicional exige 18 mapas, cinco palavras por tupla e correspondência entre comprimento declarado e caminho. **A CI da versão corrigida ainda não foi confirmada**; não há homologação da AH.411.
+
+## Resultado homologado
+
+A validação consolidada `50068793624` executou com sucesso:
+- Mapas canônicos completos: **18/18**.
+- Arestas verificadas por replay: 18.
+- Caminhos dirigidos compostos examinados: **82**.
+- Pares origem-destino alcançados: 25.
+- Pares com múltiplas rotas: 15.
+- Todas as rotas com mesmos extremos produziram exatamente a mesma tupla canônica reduzida: **sim**.
+- Maior rota: 6 arestas.
+- Testes automatizados do conjunto AH.411/AH.413: **5 passed**.
+
+**Conclusão:** a coerência combinatória das composições no DAG orientado foi verificada para os 82 caminhos examinados. Em cada transição, o levantamento AH.406 seguido do certificado AH.410 reproduz a base canônica da árvore de destino. O resultado é finito e restrito ao grafo estudado.

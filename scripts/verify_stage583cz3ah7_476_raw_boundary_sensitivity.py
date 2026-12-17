@@ -15,6 +15,13 @@ AH466 = AH472.AH466
 AH456 = AH466.AH456
 
 
+def _crosses_cut(edge, components):
+    a, b = edge
+    ai = next(i for i, part in enumerate(components) if a in part)
+    bi = next(i for i, part in enumerate(components) if b in part)
+    return ai != bi
+
+
 def _between_count(edges, left, right):
     return sum(
         1 for a, b in edges
@@ -32,7 +39,7 @@ def verify():
     witnesses = 0
     max_wb = max_uw = 0
     tree_crossing_checks = 0
-    connected_exchange_checks = 0
+    fundamental_cut_checks = 0
 
     for record in records:
         tree = {tuple(edge) for edge in record["tree"]}
@@ -45,6 +52,7 @@ def verify():
                 if len(parts) != 3 or len(fragments) != 2 or len(opposite) != 1:
                     raise AssertionError("Expected components U, W, B after deleting e and f")
                 b_side = opposite[0]
+                f_cut_parts = AH472._components(vertices, tree, {removed})
 
                 for w_side, u_side in ((fragments[0], fragments[1]),
                                        (fragments[1], fragments[0])):
@@ -73,9 +81,9 @@ def verify():
                         raw_uw = _between_count(edge_set, u_side, w_side)
                         predicted = raw_wb - raw_uw
                         new_tree = tree - {removed} | {inserted}
-                        if len(new_tree) != len(vertices) - 1 or len(AH472._components(vertices, new_tree, set())) != 1:
-                            raise AssertionError("Candidate T-f+g is not a spanning tree")
-                        connected_exchange_checks += 1
+                        if len(new_tree) != len(vertices) - 1 or not _crosses_cut(inserted, f_cut_parts):
+                            raise AssertionError("Candidate does not satisfy the fundamental-cut exchange criterion")
+                        fundamental_cut_checks += 1
                         old_slope = AH472._slope(edge_set, tree, set(u_side) | set(w_side))
                         new_slope = AH472._slope(edge_set, new_tree, set(u_side))
                         observed = old_slope - new_slope
@@ -108,8 +116,8 @@ def verify():
         "maximum_edges_WB": max_wb,
         "maximum_edges_UW": max_uw,
         "tree_boundary_configuration_checks": tree_crossing_checks,
-        "connected_exchange_checks": connected_exchange_checks,
-        "all_witnesses_match_raw_boundary_identity": witnesses == 828696 and connected_exchange_checks == witnesses,
+        "fundamental_cut_crossing_checks": fundamental_cut_checks,
+        "all_witnesses_match_raw_boundary_identity": witnesses == 828696 and fundamental_cut_checks == witnesses,
         "baseline_mst_cost": baseline["mst_cost"],
         "baseline_mst_count": baseline["mst_count"],
         "interpretation_limit": "Exact edge-boundary identity for the auxiliary graph and the specified spanning-tree exchange; not a knot/link invariant and not a probabilistic claim."

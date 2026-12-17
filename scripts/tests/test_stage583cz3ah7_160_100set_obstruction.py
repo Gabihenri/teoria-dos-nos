@@ -4,8 +4,8 @@ SPEC=importlib.util.spec_from_file_location("ah7160",PATH)
 ah=importlib.util.module_from_spec(SPEC); SPEC.loader.exec_module(ah)
 class AH7160Tests(unittest.TestCase):
     def test_deficit_formula(self):
-        self.assertEqual(ah.deficit(100,100),1)
-        self.assertEqual(ah.deficit(100,99),0)
+        self.assertEqual(ah.deficit(100,100),1-sum((99-r)*ah.C(100,r) for r in range(2,99)))
+        self.assertEqual(ah.deficit(100,99),-sum((99-r)*ah.C(99,r) for r in range(2,99)))
     def test_delta_exact(self):
         expected=[
         -7527584803957081986447635283725376264425127120552128157537795394331837447653381,

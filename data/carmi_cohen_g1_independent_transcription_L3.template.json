@@ -1,0 +1,68 @@
+{
+  "record_id": "carmi_cohen_g1_L3_independent_transcription",
+  "source": {
+    "work": "Carmi–Cohen, On trivial Jones–Vassiliev polynomials",
+    "version": "arXiv:2606.22410v1",
+    "section": "§5.6, Proposition 5.12, G1",
+    "figure_pages": "printed pp. 41–42",
+    "source_image_file": null,
+    "source_image_status": "not_attached_in_this_repository"
+  },
+  "transcription_status": "template_only_no_geometric_data_inferred",
+  "L": 3,
+  "convention": {
+    "boundary_order": [
+      "N",
+      "E",
+      "S",
+      "W"
+    ],
+    "boundary_order_status": "provisional_labeling_only_not_read_from_figure",
+    "crossing_cyclic_order": "counterclockwise",
+    "crossing_sign_convention": "unknown_until_explicitly_fixed_against_source",
+    "halfedge_ids": "globally_unique_strings"
+  },
+  "boundary_ports": [
+    {
+      "port": "N",
+      "incident_halfedge": null,
+      "orientation": "unknown"
+    },
+    {
+      "port": "E",
+      "incident_halfedge": null,
+      "orientation": "unknown"
+    },
+    {
+      "port": "S",
+      "incident_halfedge": null,
+      "orientation": "unknown"
+    },
+    {
+      "port": "W",
+      "incident_halfedge": null,
+      "orientation": "unknown"
+    }
+  ],
+  "crossings": [],
+  "arcs": [],
+  "candidate_RII_moves": [],
+  "candidate_RI_moves": [],
+  "intermediate_diagrams": [],
+  "boundary_comparison": {
+    "initial_signature": null,
+    "final_signature": null,
+    "relative_boundary_status": "not_testable_without_transcription"
+  },
+  "evidence_log": [],
+  "unresolved_items": [
+    "Exact number and identities of crossings in the L=3 G1 host diagram",
+    "Four globally unique halfedge labels and cyclic order at each crossing",
+    "Overstrand and crossing sign at each crossing",
+    "Arc incidence and orientation between crossings and boundary ports",
+    "Candidate RII crossing pairs and empty bigon disks",
+    "A complete admissible sequence of RII and R1 moves for each of the three G1 sign patterns",
+    "Pointwise preservation of all four oriented boundary ports during each move"
+  ],
+  "provenance_warning": "Do not populate this record from the G2 external transcription or from schematic captions. Every field must be grounded in the G1 source figure or a separately justified derivation."
+}

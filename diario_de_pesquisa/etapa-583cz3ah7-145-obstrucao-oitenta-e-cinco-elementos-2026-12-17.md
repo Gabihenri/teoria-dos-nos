@@ -1,7 +1,7 @@
 # Etapa 583-CZ.3-AH.7.145 — obstrução no nível dos conjuntos de oitenta e cinco elementos
 
 **Data:** 17/12/2026  
-**Estado:** EM HOMOLOGAÇÃO — aguardando CI concluída com sucesso e conferência do artefato.
+**Estado:** HOMOLOGADA — CI 49978008828 concluída com sucesso em 17/12/2026; artefato `ah7145-85set-obstruction` (ID 17082001304), SHA-256 `3fb28b3c66d6523981a3ec1b9b8fd542ff97030ea25121cf89aa1771159faeed`.
 
 ## 1. Estrutura extrema
 
@@ -69,6 +69,17 @@ São limites superiores, sem afirmação de atingibilidade.
 
 A auditoria percorre as composições viáveis de (g2,...,g85) para m=6 e m=7. Esperam-se 462 e 1.716 vetores, totalizando 2.178; a execução de CI verificará os valores e as desigualdades implementadas.
 
-## 6. Escopo
+## 6. Homologação computacional
+
+A execução [49978008828](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49978008828) terminou com conclusão `success`:
+- sete testes aprovados;
+- auditoria paramétrica m=6 e m=7 concluída, totalizando 2.178 vetores;
+- certificado JSON gerado e enviado;
+- artefato ID `17082001304`, nome `ah7145-85set-obstruction`;
+- SHA-256 `3fb28b3c66d6523981a3ec1b9b8fd542ff97030ea25121cf89aa1771159faeed`.
+
+A homologação certifica a implementação e a auditoria finita, não a atingibilidade nem a optimalidade do limite.
+
+## 7. Escopo
 
 O resultado é uma obstrução combinatória e um limite superior. Não se afirma atingibilidade, optimalidade ou originalidade na literatura.

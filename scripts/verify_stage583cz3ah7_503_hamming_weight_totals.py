@@ -40,3 +40,5 @@ def verify():
 if __name__ == "__main__":
     import json
     print(json.dumps(verify(), sort_keys=True))
+
+# Exact finite-census check; structural symmetry remains conjectural.

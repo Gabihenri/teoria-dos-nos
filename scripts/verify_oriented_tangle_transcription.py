@@ -48,7 +48,7 @@ def validate_tangle(tangle: OrientedTangle) -> list[str]:
             errors.append(f"{c.crossing_id}: overpair must contain two distinct halfedges")
         elif not set(c.over_pair).issubset(set(c.cyclic_order)):
             errors.append(f"{c.crossing_id}: overpair is not contained in cyclic order")
-        if c.sign not in (-1, 1):
+        if len(c.over_pair) == 2 and set(c.over_pair).issubset(set(c.cyclic_order)) and len(c.cyclic_order) == 4:\n            # At a transverse crossing, one strand occupies opposite positions.\n            positions = {halfedge: i for i, halfedge in enumerate(c.cyclic_order)}\n            i, j = (positions[h] for h in c.over_pair)\n            if (i - j) % 4 != 2:\n                errors.append(f"{c.crossing_id}: overpair must consist of opposite halfedges")\n        if c.sign not in (-1, 1):
             errors.append(f"{c.crossing_id}: crossing sign must be +1 or -1")
         for h in c.cyclic_order:
             if h in halfedge_by_label:

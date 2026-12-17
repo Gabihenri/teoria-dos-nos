@@ -7,7 +7,7 @@ TOGGLE = 3
 LOWER_BASE = 7
 LOWER_FIBRE = (7, 15)
 EXPECTED_INTERSECTIONS = (1, 2, 4)
-EXPECTED_PRIVATE = (8, 16, 32)
+EXPECTED_PRIVATE_OUTSIDE_TOGGLE = (8, 16, 32)
 
 
 def union_of(indices):
@@ -39,8 +39,9 @@ def verify():
         others = LOWER_BASE & ~(1 << index)
         private.append(GENERATORS[index] & ~union_of(others) & ((1 << 10) - 1))
     private = tuple(private)
-    assert private == EXPECTED_PRIVATE
-    assert all(value.bit_count() == 1 for value in private)
+    private_outside_toggle = tuple(value & ~toggle for value in private)
+    assert private_outside_toggle == EXPECTED_PRIVATE_OUTSIDE_TOGGLE
+    assert all(value != 0 for value in private_outside_toggle)
     assert all(not (private[a] & private[b])
                for a, b in combinations(range(3), 2))
     assert all(not (value & toggle) for value in private)
@@ -70,7 +71,7 @@ def verify():
         "internal_base_generators": [list(elements(GENERATORS[j])) for j in base_indices],
         "toggle_intersections": [list(elements(value)) for value in intersections],
         "toggle_intersections_partition": True,
-        "lower_fibre_private_witnesses": [list(elements(value)) for value in private],
+        "lower_fibre_private_witnesses": [list(elements(value)) for value in private_outside_toggle],
         "private_witnesses_outside_toggle": True,
         "exact_lower_fibre": list(fibres),
         "incidence_matrix_rows_toggle_elements_columns_base_generators": [

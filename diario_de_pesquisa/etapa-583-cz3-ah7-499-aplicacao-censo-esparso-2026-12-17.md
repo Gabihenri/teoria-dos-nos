@@ -20,3 +20,8 @@ Auditoria de aplicação registrada. Verificador, testes e CI pendentes. Não an
 
 ## Limites
 O resultado vale para o censo, a indexação, os metadados e os formatos explicitados. Não demonstra compressão universal nem invariância topológica.
+
+
+## Ajuste de ordenação do suporte
+
+A indexação \(i=x+10y\) ordena os pares por coordenada \(y\) primeiro e depois \(x\). Portanto, a lista de suporte precisa ser ordenada pelo índice linearizado, não pela ordem lexicográfica original de \((x,y)\). O verificador foi corrigido para construir `entries` e a referência radix na ordem crescente de índice. A CI iniciada na criação do workflow permanece em execução; a homologação aguarda execução concluída sobre o código corrigido.

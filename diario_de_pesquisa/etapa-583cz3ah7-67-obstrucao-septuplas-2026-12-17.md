@@ -1,7 +1,7 @@
 # Etapa 583-CZ.3-AH.7.67 — obstrução no nível das sétuplas
 
 **Data:** 17/12/2026  
-**Estado:** LIMITE ESTRUTURAL DEMONSTRADO; AUDITORIA PARAMÉTRICA IMPLEMENTADA; CI PENDENTE.
+**Estado:** LIMITE ESTRUTURAL DEMONSTRADO; AUDITORIA PARAMÉTRICA EXECUTADA; CI APROVADA (run 49941555592).
 
 ## 1. Configuração
 
@@ -98,7 +98,7 @@ São limites superiores, não máximos atingidos.
 
 ## 7. Auditoria e ressalvas
 
-O script enumera todos os parâmetros inteiros q,t,u,v,w,x com soma ≤m, verificando a desigualdade de déficit. O workflow auditará até m=25; os testes cobrem a grade até m=12 e a comparação dos déficits até m=80.
+O script enumera todos os parâmetros inteiros q,t,u,v,w,x com soma ≤m, verificando a desigualdade de déficit. O workflow executou a auditoria até m=25; os testes cobriram a grade até m=12 e a comparação dos déficits até m=80. A execução GitHub Actions 49941555592 terminou com conclusão success: testes, auditoria paramétrica e publicação do certificado aprovados. Artifact 17065445818; SHA-256 `fbf054c0aaf2eab132623b118903813016a122458621a4ea94ee673c55505ba6`.
 
 Não há alegação de sharpness, classificação dos extremizadores ou prova de que ciclos sejam maximizadores para m≥5.
 

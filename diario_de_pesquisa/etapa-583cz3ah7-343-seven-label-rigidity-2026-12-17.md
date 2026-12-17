@@ -85,3 +85,8 @@ A primeira execução [50039727874](https://github.com/Gabihenri/teoria-dos-nos/
 (2,2,2,3,3,3,3),
 \]
 não \((2,2,2,2,2,3,3)\). O grafo tem nove arestas: quatro vértices de grau 3 e três de grau 2. O script, os testes e este diário foram corrigidos; a CI seguinte deverá validar a versão corrigida.
+
+
+## 10. Segunda auditoria CI: ajuste do teste
+
+Na execução corrigida [50039809371](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50039809371), o verificador matemático passou. O teste falhou por comparar uma lista de tuplas retornada pelo classificador com uma lista de listas no valor esperado. A expectativa foi corrigida para preservar o tipo retornado; não houve alteração no teorema nem no algoritmo de classificação. A CI seguinte deve confirmar a homologação.

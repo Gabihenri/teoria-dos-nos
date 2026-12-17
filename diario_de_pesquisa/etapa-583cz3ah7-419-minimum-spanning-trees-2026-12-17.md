@@ -33,3 +33,42 @@ A otimização é combinatória e restrita ao grafo finito e aos pesos definidos
 - `.github/workflows/verify-stage583cz3ah7-419.yml`
 
 Resultado aguardando CI.
+
+## Resultado homologado
+
+A CI **50071957068** concluiu com sucesso. O script principal terminou sem erro e os testes reportaram **2 passed in 22.50s**.
+
+### Resultado da enumeração exaustiva
+
+- Subconjuntos de sete arestas examinados: **31.824/31.824**.
+- Árvores geradoras válidas: **8.712**.
+- Custo da árvore enraizada da AH.414: **23 movimentos**.
+- Custo mínimo de uma árvore geradora: **15 movimentos**.
+- Excesso de custo da árvore enraizada: **8 movimentos**.
+- Número de árvores geradoras mínimas: **2**.
+
+### Estrutura das árvores mínimas
+
+Seis arestas são obrigatórias em toda árvore mínima:
+
+- 0–2
+- 1–3
+- 2–4
+- 2–7
+- 4–5
+- 6–7
+
+A sétima aresta pode ser uma destas duas:
+
+- 0–1; ou
+- 2–3.
+
+Assim, a árvore mínima **não é única**, mas a ambiguidade está concentrada em uma única escolha entre duas arestas. As outras dez arestas do grafo não aparecem em nenhuma árvore mínima.
+
+### Interpretação
+
+A árvore enraizada usada no atlas AH.414 tem custo 23, enquanto a otimização combinatória reduz o custo para 15, uma economia de 8 movimentos (aproximadamente 34,8%). Portanto, a árvore canônica anterior não era mínima segundo os pesos dos certificados Nielsen existentes.
+
+O resultado é uma certificação exaustiva para este grafo finito de oito vértices e dezoito arestas. Não demonstra que os transportes das arestas são globalmente mínimos em movimentos Nielsen, nem que qualquer das duas árvores mínimas otimize estruturas fora deste grafo.
+
+Execução CI: https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50071957068

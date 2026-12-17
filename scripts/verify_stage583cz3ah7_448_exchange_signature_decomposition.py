@@ -56,9 +56,7 @@ def verify():
         raise AssertionError("class-change decomposition disagrees with AH.447")
     if changed_signatures["both"]:
         raise AssertionError("the pair containing both exchanged edges must remain class-preserving")
-    if sum(transition_by_signature.values(), Counter()) != Counter({
-        f'{a}->{b}': 1 for a, b in []
-    }) and sum(sum(c.values()) for c in transition_by_signature.values()) != 153:
+    if sum(sum(c.values()) for c in transition_by_signature.values()) != 153:
         raise AssertionError("transition decomposition does not conserve pairs")
 
     return {

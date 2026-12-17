@@ -37,4 +37,7 @@ Esta etapa certifica o pareamento de fronteira e a consequência topológica. **
 - `scripts/tests/test_stage583cz3ah7_368_boundary_gluing_certificate.py`
 - `.github/workflows/verify-stage583cz3ah7-368.yml`
 
-**Estado inicial:** CI pendente.
+## Auditoria inicial da CI
+Foram corrigidos dois problemas de fixture/execução: o exemplo anel+disco tinha subdivisões de fronteira com comprimentos distintos e foi substituído por anel+anel; a importação do módulo AH.367 foi tornada independente do diretório de execução para permitir coleta dos testes. A CI corrigida precisa concluir antes da homologação.
+
+**Estado atual:** CI pendente.

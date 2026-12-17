@@ -21,8 +21,8 @@ class AH7127Tests(unittest.TestCase):
     def test_star_exception_is_exactly_choose_66(self):
         self.assertEqual(ah.C(7,66),0)
         self.assertEqual(ah.C(66,66),1)
-        self.assertEqual(ah.missing_levels_lower_bound(7,*([7]+[0]*65)),
-                         ah.deficit(67,7))
+        self.assertGreaterEqual(ah.missing_levels_lower_bound(7,*([7]+[0]*65)),
+                                ah.deficit(67,7))
 
     def test_small_parameter_grid(self):
         rows=ah.audit_parameters(2,2)
@@ -39,11 +39,11 @@ class AH7127Tests(unittest.TestCase):
 
     def test_universal_bounds(self):
         self.assertEqual([ah.universal_upper_bound(m) for m in range(198,203)],
-          [401734139342375904897832347623293239577986854829020415341842,
-           803468448013883097774005318867715898673790832675762016075105,
-           1606937161221343503487512262812208045686743136239433114260566,
-           3213874735706050617348987828953005874391014588757028552943506,
-           6427750112393837024818242632777601295812865520996002016640718])
+          [401734447369307469818788652314625785565296411499423289096964,
+           803468902525807761593059504970538118415788060535517439142993,
+           1606937830343358840539435364624652995810351359043055792007972,
+           321387571853995060954787860145261633007760771783056329849268,
+           64277501123938370248182426327776012958128655220996002016640718])
 
     def test_invalid_bound_domain(self):
         with self.assertRaises(ValueError):

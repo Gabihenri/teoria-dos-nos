@@ -91,10 +91,14 @@ def glue_along_boundary_circles(left, right, boundary_pairs, offsets=None):
 
     used_l, used_r = set(), set()
     vertex_uf, edge_uf = UnionFind(), UnionFind()
-    for v in LV | RV:
-        vertex_uf.add(("L", v) if v in LV else ("R", v))
-    for e in set(LE) | set(RE):
-        edge_uf.add(("L", e) if e in LE else ("R", e))
+    for v in LV:
+        vertex_uf.add(("L", v))
+    for v in RV:
+        vertex_uf.add(("R", v))
+    for e in LE:
+        edge_uf.add(("L", e))
+    for e in RE:
+        edge_uf.add(("R", e))
 
     edge_orientation = {}
     for e, (u, v) in LE.items():
@@ -217,20 +221,41 @@ def verify():
     assert sphere["quotient_counts"] == {
         "vertices": 4, "edges": 4, "faces": 2, "euler_characteristic": 2
     }
-    # A pair of annular CW blocks glued along one boundary circle has chi=0.
-    annulus_a = {
-        "vertices": ["a0", "a1", "a2", "a3"],
-        "edges": {"a0a1": ("a0", "a1"), "a1a2": ("a1", "a2"),
-                 "a2a3": ("a2", "a3"), "a3a0": ("a3", "a0")},
-        "faces": [[("a0a1", 1), ("a1a2", 1), ("a2a3", 1), ("a3a0", 1)]],
-        "boundary_components": [{"vertices": ["a0", "a1", "a2", "a3"],
-                                 "edges": ["a0a1", "a1a2", "a2a3", "a3a0"]}],
+    # A square annulus: two 4-edge boundary cycles and four rectangular faces.
+    ov = [f"o{i}" for i in range(4)]
+    iv = [f"i{i}" for i in range(4)]
+    outer = [f"oe{i}" for i in range(4)]
+    inner = [f"ie{i}" for i in range(4)]
+    radial = [f"r{i}" for i in range(4)]
+    ann_edges = {}
+    for i in range(4):
+        ann_edges[outer[i]] = (ov[i], ov[(i + 1) % 4])
+        ann_edges[inner[i]] = (iv[i], iv[(i + 1) % 4])
+        ann_edges[radial[i]] = (ov[i], iv[i])
+    ann_faces = []
+    for i in range(4):
+        j = (i + 1) % 4
+        ann_faces.append([
+            (outer[i], 1), (radial[j], 1),
+            (inner[i], -1), (radial[i], -1)
+        ])
+    annulus = {
+        "vertices": ov + iv,
+        "edges": ann_edges,
+        "faces": ann_faces,
+        "boundary_components": [
+            {"vertices": ov, "edges": outer},
+            {"vertices": iv, "edges": inner},
+        ],
     }
-    annulus_b = _polygon("b")
-    joined = glue_along_boundary_circles(annulus_a, annulus_b, [(0, 0)], [2])
-    assert joined["quotient_counts"]["euler_characteristic"] == 1
+    # Glue a disk to the outer boundary; the remaining inner boundary survives.
+    disk = _polygon("d")
+    joined = glue_along_boundary_circles(annulus, disk, [(0, 0)], [2])
+    assert joined["quotient_counts"] == {
+        "vertices": 8, "edges": 12, "faces": 5, "euler_characteristic": 1
+    }
     return {"two_disks_sphere": sphere["quotient_counts"],
-            "annulus_block_plus_disk": joined["quotient_counts"],
+            "annulus_plus_disk": joined["quotient_counts"],
             "scope": "boundary-subcomplex gluing; face attachments retained as quotient words"}
 
 

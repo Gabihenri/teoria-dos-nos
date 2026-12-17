@@ -29,3 +29,14 @@ A CI também executa novamente os testes do certificado exato de cinco rótulos 
 
 **Em investigação.** A existência de seis ou sete rótulos permanece aberta até prova ou testemunha certificada. A conjectura principal e (P\geq D) continuam abertas.
 
+
+## Resultado da execução CI
+
+A execução GitHub Actions `50033329342` terminou com **success**. A busca determinística executou as 2.000 famílias previstas (semente 7323) e não encontrou testemunha com seis rótulos: `trial_of_first_witness=None`. A regressão do certificado AH.7.322 passou: **4 testes aprovados**.
+
+Interpretação rigorosa: este resultado é apenas negativo para a amostra determinística especificada. Não prova que seis rótulos sejam impossíveis, não altera o limite superior sete e não demonstra que cinco seja máximo. O intervalo matemático permanece:
+\[
+5\leq \max |\mathcal M(C)|\leq7.
+\]
+
+[Execução CI](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50033329342).

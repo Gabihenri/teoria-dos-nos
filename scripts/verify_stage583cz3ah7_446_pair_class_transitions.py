@@ -35,7 +35,6 @@ def verify():
         pair = AH445.normalize_pair(row["edges"])
         selected_class = AH445.pair_geometry(pair, selected)["type"]
         alternative_class = AH445.pair_geometry(pair, alternative)["type"]
-        transitions[(selected_class, alternative_class)] += 1
         item = by_pair[pair]
         item["scenario_count"] += 1
         p = row["mst_cost_interaction"] != 0
@@ -50,6 +49,7 @@ def verify():
     for pair in sorted(by_pair):
         a = AH445.pair_geometry(pair, selected)
         b = AH445.pair_geometry(pair, alternative)
+        transitions[(a["type"], b["type"])] += 1
         item = by_pair[pair]
         row = {
             "edges": [list(e) for e in pair],

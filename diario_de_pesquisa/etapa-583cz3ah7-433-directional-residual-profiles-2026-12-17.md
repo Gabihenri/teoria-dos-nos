@@ -54,7 +54,7 @@ Interpretação limitada:
 1. A distribuição observada não é uniforme entre as quatro direções: -+ e ++ têm cinco cenários não nulos cada, contra dois em -- e três em +-. A amostra é pequena e previamente condicionada aos oito pares com resíduos não nulos na AH.429; isso não é evidência de assimetria geral.
 2. A posição interna 1 coincide com o único grupo geométrico em que o resíduo do custo primário varia até +1; porém o grupo tem apenas quatro cenários. Não é uma lei geométrica.
 3. O resíduo secundário muda de sinal em várias classes geométricas. Comprimento/posição do ciclo não determinam isoladamente sinal ou magnitude.
-4.. A decomposição é exata para os 32 cenários selecionados e para a árvore-base AH.421. Não é invariante topológico, inferência causal ou resultado geral sobre grafos.
+4. A decomposição é exata para os 32 cenários selecionados e para a árvore-base AH.421. Não é invariante topológico, inferência causal ou resultado geral sobre grafos.
 
 **Homologação:** CI 50081110601 — sucesso; 4 testes aprovados.
 

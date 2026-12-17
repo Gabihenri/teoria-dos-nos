@@ -42,3 +42,10 @@ Momentos pares esperados: (M_2=6.371.488), (M_4=112.033.888), (M_6=2.855.399.008
 ## Estado
 
 Pendente de cálculo integral, artefato, testes e CI verde. Os coeficientes e momentos indicados são alvos extraídos do artefato homologado AH.478, a serem reproduzidos independentemente pelo novo verificador.
+
+
+## Resultado e homologação
+
+**Homologada** na CI `50117556608`: [execução](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50117556608). O cálculo integral, o artefato `ah481-reciprocal-generating-function` e os testes unitários passaram.
+
+O artefato confirmou (P(1)=828.696), suporte ([-8,8]), coeficientes recíprocos e a identidade (P(z)=P(z^{-1})). Os momentos ímpares de ordens 1, 3, 5 e 7 são nulos; os momentos pares são (M_2=6.371.488), (M_4=112.033.888), (M_6=2.855.399.008) e (M_8=92.571.596.128).

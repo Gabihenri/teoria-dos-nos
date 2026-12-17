@@ -1,0 +1,24 @@
+name: Verify residual twist degree obstruction
+
+on:
+  push:
+    paths:
+      - "scripts/verify_residual_twist_degree_obstruction.py"
+      - "scripts/tests/test_residual_twist_degree_obstruction.py"
+      - ".github/workflows/verify-residual-twist-degree-obstruction.yml"
+  pull_request:
+    paths:
+      - "scripts/verify_residual_twist_degree_obstruction.py"
+      - "scripts/tests/test_residual_twist_degree_obstruction.py"
+      - ".github/workflows/verify-residual-twist-degree-obstruction.yml"
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run exact arithmetic tests
+        run: python -m unittest scripts.tests.test_residual_twist_degree_obstruction -v

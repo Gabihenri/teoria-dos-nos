@@ -157,12 +157,10 @@ def glue_along_boundary_circles(left, right, boundary_pairs, offsets=None):
                 tagged = (side, eid)
                 root = edge_uf.find(tagged)
                 canonical = edge_classes[root][0]
-                same_orientation = (
-                    edge_orientation[tagged] == edge_orientation[canonical]
-                )
-                reverse_orientation = (
-                    edge_orientation[tagged] == edge_orientation[canonical][::-1]
-                )
+                tagged_ends = tuple(vertex_uf.find(x) for x in edge_orientation[tagged])
+                canonical_ends = tuple(vertex_uf.find(x) for x in edge_orientation[canonical])
+                same_orientation = tagged_ends == canonical_ends
+                reverse_orientation = tagged_ends == canonical_ends[::-1]
                 if not same_orientation and not reverse_orientation:
                     raise AssertionError("cannot orient quotient face edge")
                 rewritten.append((root, sign if same_orientation else -sign))

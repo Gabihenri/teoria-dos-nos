@@ -1,0 +1,49 @@
+name: Verify Stage 583-CZ.3-AH.7.469 Global Cut Sensitivity Formula
+run-name: AH.7.469 exhaustive cut sensitivity identity
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/verify_stage583cz3ah7_469_global_cut_sensitivity.py"
+      - "scripts/tests/test_stage583cz3ah7_469_global_cut_sensitivity.py"
+      - "scripts/verify_stage583cz3ah7_466_secondary_lower_envelopes.py"
+      - "scripts/verify_stage583cz3ah7_456_all_edge_response_classes.py"
+      - ".github/workflows/verify-stage583cz3ah7-469.yml"
+  workflow_dispatch:
+concurrency:
+  group: ah469-global-cut-sensitivity
+  cancel-in-progress: true
+permissions:
+  contents: read
+jobs:
+  cut-sensitivity:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Audit all tree-edge sensitivity coefficients
+        run: python scripts/verify_stage583cz3ah7_469_global_cut_sensitivity.py > result.json
+      - name: Publish result summary
+        run: |
+          python - <<'PY'
+          import json, os
+          d=json.load(open("result.json",encoding="utf-8"))
+          lines=["## AH.7.469 — global cut sensitivity identity",
+                 f"- Spanning trees: {d['spanning_tree_count']}",
+                 f"- Tree-edge cases: {d['tree_edge_cases']}",
+                 f"- Chord cases: {d['chord_cases']}",
+                 f"- Coefficient checks: {d['coefficient_checks']}",
+                 f"- Maximum coefficient: {d['maximum_coefficient']}"]
+          with open(os.environ["GITHUB_STEP_SUMMARY"],"a",encoding="utf-8") as f:
+              f.write("\\n".join(lines)+"\\n")
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ah469-global-cut-sensitivity
+          path: result.json
+          if-no-files-found: error
+      - name: Run AH.469 unit tests
+        run: python -m unittest scripts/tests/test_stage583cz3ah7_469_global_cut_sensitivity.py -v

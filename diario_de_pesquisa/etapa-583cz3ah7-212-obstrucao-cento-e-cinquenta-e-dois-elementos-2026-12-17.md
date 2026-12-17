@@ -44,3 +44,15 @@ O analisador e cinco testes auditam fronteiras, diferenças inteiras, limiar, mo
 ## Diagnóstico da primeira execução de CI
 
 A primeira execução (\`49990779031\`) encontrou um erro no próprio teste de fronteira: o intervalo da soma de referência excluía indevidamente o termo \(r=150\). A implementação de \(D_{152}\) e os testes de diferenças, limiar, monotonicidade e limite passaram. O teste foi corrigido para incluir o extremo superior correto; a execução de CI precisa ser repetida antes de homologar esta etapa.
+
+
+## Resultado da reexecução da CI
+
+Após a correção do extremo superior no teste de fronteira, a execução de repetição foi concluída com sucesso:
+
+- Workflow run: [49990917687](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49990917687) — \`completed/success\`.
+- Job: \`154094105627\` — cinco testes, geração do certificado e upload concluídos.
+- Artefato: \`ah7212-152set-obstruction\` (ID \`17087620086\`).
+- SHA-256: \`ec60359dac05568f8d57afc509d37def72a751ce20a9336f7a311e6e99e1b662\`.
+
+A primeira execução falhou exclusivamente no teste de fronteira com intervalo de soma incompleto; a implementação do déficit e os outros quatro testes passaram. A versão corrigida passou integralmente. A aprovação valida código e aritmética, não os lemas estruturais condicionantes.

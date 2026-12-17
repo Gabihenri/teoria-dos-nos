@@ -95,9 +95,9 @@ def main():
     rows=audit_parameters(args.min_m,args.max_m)
     result={
       "stage":"AH.7.149",
-      "eighty_nine_set_counting":"A minimal generating subfamily for an 89-set has at most 88 members. If it has 87, all generators are pairs sharing the unique remaining point, hence a star. N89 <= g88 + sum_{r=2}^{87} C(a,r) + C(q,87), a=sum(g2,...,g87), q=g2.",
-      "deficit":"D89>=C(m,88)-sum_{r=2}^{86}(87-r)C(m,r).",
-      "star_exception":"C(q,87), exactly choosing 88 leaves of the star.",
+      "eighty_nine_set_counting":"A minimal generating subfamily for an 89-set has at most 88 members. If it has 88, all generators are pairs sharing the unique remaining point, hence a star. N89 <= g89 + sum_{r=2}^{87} C(a,r) + C(q,88), a=sum(g2,...,g88), q=g2.",
+      "deficit":"D89>=C(m,89)-sum_{r=2}^{87}(88-r)C(m,r).",
+      "star_exception":"C(q,88), exactly choosing 88 leaves of the star.",
       "improvement":"D89-D88=C(m,89)-C(m,88)-sum_{r=2}^{87}C(m,r). First positive at m=264; negative at m=263.",
       "threshold_ratio":{"m263":"-3145162758564376033786025071737346934736292658650478731006676747/2356168331667116780024011212326685436580145689326859035873265938500","m264":"35737985913828583012587298601381943753981176571717995487155994741967/3725061740908597335787447029353421217768583246613947103846447049923840"},
       "universal_bound":"mu <= max(2^m-D89,3*2^(m-2)) for m>=264.",

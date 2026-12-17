@@ -36,19 +36,45 @@ def _cycles(permutation: dict[str, str]) -> list[tuple[str, ...]]:
 
 def validate_bigon(cert: BigonCertificate) -> list[str]:
     errors=[]
-    if len(cert.crossings)!=2:
+    if not isinstance(cert, BigonCertificate):
+        return ["certificate must be a BigonCertificate"]
+    if not isinstance(cert.crossings, tuple) or len(cert.crossings)!=2:
         return ["certificate must contain exactly two crossings"]
+    if not isinstance(cert.edge_pairs, tuple) or not isinstance(cert.rotation, tuple):
+        return ["edge_pairs and rotation must be tuples"]
     a,b=cert.crossings
+    if not all(isinstance(c, Crossing) for c in (a,b)):
+        return ["both crossing records must be Crossing instances"]
+    if not all(isinstance(c.vertex, str) and c.vertex.strip() for c in (a,b)):
+        return ["crossing vertex IDs must be non-empty strings"]
     if a.vertex==b.vertex:
         errors.append("bigon crossings must be distinct")
     edge_map={}
     for pair in cert.edge_pairs:
-        if len(pair)!=2 or pair[0]==pair[1]:
-            errors.append("each edge must pair two distinct darts")
+        if (not isinstance(pair, tuple) or len(pair)!=2
+                or not all(isinstance(d, str) and d.strip() for d in pair)
+                or pair[0]==pair[1]):
+            errors.append("each edge must pair two distinct non-empty string darts")
             continue
         if pair[0] in edge_map or pair[1] in edge_map:
             errors.append("a dart is paired by more than one edge")
+            continue
         edge_map[pair[0]]=pair[1]; edge_map[pair[1]]=pair[0]
+    if not all(isinstance(row, tuple) and len(row)==2 for row in cert.rotation):
+        return errors + ["each rotation row must be a (vertex, darts) tuple"]
+    if not all(isinstance(v, str) and v.strip() and isinstance(ds, tuple)
+               and all(isinstance(d, str) and d.strip() for d in ds)
+               for v,ds in cert.rotation):
+        return errors + ["rotation vertices and darts must be non-empty strings in tuples"]
+    if len({v for v,_ in cert.rotation}) != len(cert.rotation):
+        errors.append("rotation system repeats a vertex")
+    rotation_darts=[d for _,ds in cert.rotation for d in ds]
+    if len(rotation_darts)!=len(set(rotation_darts)):
+        errors.append("a dart occurs more than once in the rotation system")
+    if set(rotation_darts)!=set(edge_map):
+        errors.append("rotation system must contain every paired dart exactly once")
+    if errors:
+        return errors
     rot=dict(cert.rotation)
     darts=set(edge_map)
     if len(rot)!=len(cert.rotation):

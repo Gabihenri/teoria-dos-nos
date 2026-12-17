@@ -37,7 +37,7 @@ Também foi implementado um construtor do quociente CW, que identifica simultane
 
 ### Ciclo triangular de três anéis
 
-Três anéis são ligados em ciclo, usando as duas componentes de fronteira de cada anel uma única vez. O grafo tem três vértices e três arestas:
+Três anéis são ligados em ciclo, usando as duas componentes de fronteira de cada anel uma única vez. O grafo tem três vértices e três arestas. A orientação de cada mapa de fronteira é um dado geométrico independente: a configuração testada como toro usa graus `[+1, -1, -1]`. A escolha `[-1, -1, -1]` produz, neste modelo de ciclos parametrizados, uma superfície não orientável com duas crosscaps (a garrafa de Klein), não um toro. Essa distinção foi descoberta durante a auditoria da primeira execução e incorporada ao parâmetro `degrees` do quociente CW.
 [
 eta_1(G)=3-3+1=1.
 ]

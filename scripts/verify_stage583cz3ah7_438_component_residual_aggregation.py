@@ -66,15 +66,17 @@ def aggregate_by_component(edge_profiles, components):
 
 
 def verify():
-    support = AH436.verify()
-    incidence = AH437.verify()
+    # Reuse the expensive AH.7.435 source computation exactly once.
+    prior = AH436.AH435.verify()
+    support = AH436.support_structure(prior["profiles"])
+    edge_profiles = AH437.edge_residual_profiles(prior["profiles"])
     kind_by_edge = {
         tuple(row["edge"]): row["kind"]
         for row in support["edge_incidence_counts"]
     }
     enriched_profiles = [
         {**row, "kind": kind_by_edge[tuple(row["edge"])]}
-        for row in incidence["edge_profiles"]
+        for row in edge_profiles
     ]
     components = aggregate_by_component(
         enriched_profiles, support["support_graph_components"]
@@ -88,13 +90,13 @@ def verify():
     return {
         "component_count": len(components),
         "components": components,
-        "global_directional_incidence": dict(sorted(Counter({
+        "global_directional_incidence": {
             direction: sum(
                 row["directional_nonzero_incidence"].get(direction, 0)
                 for row in components
             )
             for direction in ("++", "+-", "-+", "--")
-        }).items())),
+        },
         "interpretation": (
             "Component aggregation of edge-attributed nonzero residual scenarios. "
             "Each scenario is counted once at each participating edge; totals are "
@@ -103,7 +105,6 @@ def verify():
             "the AH.421 baseline. Descriptive finite-sample result only."
         ),
     }
-
 
 if __name__ == "__main__":
     print(verify())

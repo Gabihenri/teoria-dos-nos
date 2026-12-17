@@ -55,9 +55,12 @@ def validate(data: dict, require_complete: bool = False) -> list[str]:
     if not all(isinstance(stage, dict) for stage in stages):
         return ["every stage must be a JSON object"]
 
-    by_id = {stage.get("id"): stage for stage in stages}
-    if len(by_id) != len(stages):
+    stage_ids = [stage.get("id") for stage in stages]
+    if not all(isinstance(sid, str) and sid.strip() for sid in stage_ids):
+        return ["every stage needs a non-empty string ID"]
+    if len(set(stage_ids)) != len(stage_ids):
         errors.append("stage IDs must be unique")
+    by_id = {stage["id"]: stage for stage in stages}
 
     sign = None
     for index, (sid, label, length) in enumerate(EXPECTED_STAGES):

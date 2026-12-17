@@ -30,3 +30,10 @@ O verificador reutiliza a reconstrução integral homologada AH.484 e testa toda
 ## Estado
 
 Pendente de execução, inspeção do artefato e CI verde. A simetria é uma consequência esperada da bijeção de reversão, mas sua realização nos momentos mistos calculados da instância ainda precisa de auditoria integral. O resultado, se confirmado, permanece no grafo auxiliar de árvores geradoras; não é invariante de nó ou enlace.
+
+
+## Homologação
+
+**Homologada** na CI `50119664357`: [execução](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50119664357). Cálculo integral, resumo, artefato e três testes unitários concluídos com sucesso; artefato baixado e inspecionado.
+
+Foram confirmadas 192 igualdades de transposição dos momentos mistos (graus totais 2, 4, 6 e 8), em 828.696 trocas válidas e oito classes. As quatro classes auto-reversas satisfazem simetria interna (S(p,q)=S(q,p)); os dois pares de classes reversas satisfazem a igualdade após transposição. Classes reversas têm cardinalidades iguais.

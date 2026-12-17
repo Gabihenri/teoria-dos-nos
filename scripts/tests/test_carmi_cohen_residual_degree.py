@@ -1,9 +1,24 @@
 import unittest
 
-from scripts.verify_carmi_cohen_residual_degree import residual_polynomial, smoothing_correction, summary
+from scripts.verify_carmi_cohen_residual_degree import (\n    residual_polynomial, smoothing_correction, summary,\n    unknot_anchor_residual, unknot_anchor_summary,\n)
 
 
 class ResidualDegreeAuditTests(unittest.TestCase):
+    def test_unknot_anchor_recurrence_and_unbounded_degree(self):
+        for m in range(0, 51):
+            with self.subTest(m=m):
+                result = unknot_anchor_summary(m)
+                if m == 0:
+                    self.assertEqual(result["degree_p"], 0)
+                    self.assertEqual(result["b_leading"], 0)
+                else:
+                    self.assertEqual(result["degree_p"], 4 * m + 3)
+                    self.assertEqual(result["b_leading"], -1)
+
+    def test_unknot_anchor_rejects_negative_twist_count(self):
+        with self.assertRaises(ValueError):
+            unknot_anchor_residual(-1)
+
     def test_skein_smoothing_term(self):
         self.assertEqual(
             smoothing_correction(),

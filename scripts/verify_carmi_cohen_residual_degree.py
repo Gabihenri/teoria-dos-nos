@@ -1,0 +1,94 @@
+#!/usr/bin/env python3
+"""Exact algebraic reproduction of the residual-twist degree obstruction.
+
+This verifies the Laurent recurrence reported in an external audit. It does
+not verify the geometric identification of the diagram in Carmi--Cohen v1.
+"""
+from __future__ import annotations
+
+
+def add(a: dict[int, int], b: dict[int, int]) -> dict[int, int]:
+    out = dict(a)
+    for k, v in b.items():
+        out[k] = out.get(k, 0) + v
+        if out[k] == 0:
+            del out[k]
+    return out
+
+
+def shift(a: dict[int, int], n: int) -> dict[int, int]:
+    return {k + n: v for k, v in a.items()}
+
+
+def mul(a: dict[int, int], b: dict[int, int]) -> dict[int, int]:
+    out: dict[int, int] = {}
+    for i, x in a.items():
+        for j, y in b.items():
+            out[i + j] = out.get(i + j, 0) + x * y
+    return {k: v for k, v in out.items() if v}
+
+
+Pair = tuple[dict[int, int], dict[int, int]]  # A(p) + x B(p)
+
+
+def pair_mul(a: Pair, b: Pair) -> Pair:
+    A, B = a
+    C, D = b
+    scalar = add(mul(A, C), mul(B, D))
+    xpart = add(add(mul(A, D), mul(B, C)), shift(mul(B, D), 1))
+    return scalar, xpart
+
+
+def x_power(n: int) -> Pair:
+    result: Pair = ({0: 1}, {})
+    x: Pair = ({}, {0: 1})
+    for _ in range(n):
+        result = pair_mul(result, x)
+    return result
+
+
+def to_p_basis(poly_x: dict[int, int]) -> Pair:
+    A: dict[int, int] = {}
+    B: dict[int, int] = {}
+    for exponent, coefficient in poly_x.items():
+        a, b = x_power(exponent)
+        A = add(A, {k: coefficient * v for k, v in a.items()})
+        B = add(B, {k: coefficient * v for k, v in b.items()})
+    return A, B
+
+
+def residual_polynomial(L: int) -> dict[int, int]:
+    if L < 1 or L % 2 == 0:
+        raise ValueError("L must be a positive odd integer")
+    m = (L - 1) // 2
+    base = {2: 1, 6: 1, 8: -1}
+    correction = {2: 1, 4: -1, 6: 1, 8: -1}
+    result = shift(base, 4 * m)
+    for j in range(m):
+        result = add(result, shift(correction, 4 * j))
+    return result
+
+
+def summary(L: int) -> dict[str, int]:
+    A, B = to_p_basis(residual_polynomial(L))
+    degree = max(max(A, default=-1), max(B, default=-1))
+    return {
+        "L": L,
+        "degree_p": degree,
+        "b_leading": B.get(degree, 0),
+        "degree_A": max(A, default=-1),
+        "degree_B": max(B, default=-1),
+    }
+
+
+def main() -> None:
+    expected = {1: 7, 3: 11, 5: 15, 23: 51}
+    for L, degree in expected.items():
+        result = summary(L)
+        assert result["degree_p"] == degree, result
+        assert result["b_leading"] == -1, result
+        print(result)
+
+
+if __name__ == "__main__":
+    main()

@@ -78,12 +78,22 @@ def cellular_fundamental_group(complex_data):
     boundary_words = []
     for component_index, component in enumerate(complex_data.get("boundary_components", [])):
         word = []
-        for edge in component["edges"]:
+        vertices = component["vertices"]
+        edges = component["edges"]
+        if len(vertices) != len(edges):
+            raise ValueError("boundary component must list one edge per cyclic vertex")
+        for i, edge in enumerate(edges):
+            start, end = vertices[i], vertices[(i + 1) % len(vertices)]
             u, v = complex_data["edges"][edge]
+            if (u, v) == (start, end):
+                sign = 1
+            elif (u, v) == (end, start):
+                sign = -1
+            else:
+                raise ValueError("boundary edge endpoints do not match its cyclic order")
             if edge in tree_edges:
                 continue
-            # Boundary component edge order follows its listed vertex cycle.
-            word.append((generator_index[edge], 1))
+            word.append((generator_index[edge], sign))
         boundary_words.append({
             "component": component_index,
             "word": _reduce_word(word),

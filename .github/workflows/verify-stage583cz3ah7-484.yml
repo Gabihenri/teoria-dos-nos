@@ -1,0 +1,50 @@
+name: Verify Stage 583-CZ.3-AH.7.484 Boundary Moment Reconstruction
+run-name: AH.7.484 raw-boundary mixed moment reconstruction
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/verify_stage583cz3ah7_484_boundary_moment_reconstruction.py"
+      - "scripts/tests/test_stage583cz3ah7_484_boundary_moment_reconstruction.py"
+      - "scripts/verify_stage583cz3ah7_478_valid_exchange_stratification.py"
+      - "scripts/verify_stage583cz3ah7_472_all_exchange_cut_updates.py"
+      - "scripts/verify_stage583cz3ah7_466_secondary_lower_envelopes.py"
+      - "scripts/verify_stage583cz3ah7_456_all_edge_response_classes.py"
+      - ".github/workflows/verify-stage583cz3ah7-484.yml"
+  workflow_dispatch:
+concurrency:
+  group: ah484-boundary-moments
+  cancel-in-progress: true
+permissions:
+  contents: read
+jobs:
+  boundary-moments:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Reconstruct even moments from raw boundary counts
+        run: python scripts/verify_stage583cz3ah7_484_boundary_moment_reconstruction.py > result.json
+      - name: Publish result summary
+        run: |
+          python - <<'PY'
+          import json, os
+          d=json.load(open("result.json",encoding="utf-8"))
+          lines=["## AH.7.484 — raw-boundary moment reconstruction",
+                 f"- Valid directed exchanges: {d['valid_directed_exchanges']}",
+                 f"- Incidence classes: {d['incidence_class_count']}",
+                 f"- Reconstructed moments: {d['global_even_moments_reconstructed']}",
+                 f"- Classwise binomial identities: {d['all_class_binomial_identities_verified']}"]
+          with open(os.environ["GITHUB_STEP_SUMMARY"],"a",encoding="utf-8") as f:
+              f.write("\n".join(lines)+"\n")
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ah484-boundary-moment-reconstruction
+          path: result.json
+          if-no-files-found: error
+      - name: Run AH.484 unit tests
+        run: python scripts/tests/test_stage583cz3ah7_484_boundary_moment_reconstruction.py -v

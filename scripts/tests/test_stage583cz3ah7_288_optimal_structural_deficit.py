@@ -3,7 +3,7 @@ P=pathlib.Path(__file__).parents[1]/"analyze_stage583cz3ah7_288_optimal_structur
 S=importlib.util.spec_from_file_location("ah7288",P);ah=importlib.util.module_from_spec(S);S.loader.exec_module(ah)
 class AH7288Tests(unittest.TestCase):
  def test_structural_level_counting_bound(self):
-  self.assertEqual(ah.generated_level_bound(10,6,3,2,5,3),2+ah.C(5,2)+ah.C(3,2))
+  self.assertEqual(ah.generated_level_bound(10,6,4,2,5,3),2+ah.C(5,2)+ah.C(3,3))
   with self.assertRaises(ValueError): ah.generated_level_bound(10,6,3,2,11,3)
  def test_deficit_difference_identity(self):
   for m in range(3,80):

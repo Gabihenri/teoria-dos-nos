@@ -34,24 +34,30 @@ def connected(g):
 
 def cover_decomposition(g, y, lower, toggle, z):
     m = len(g)
-    internal = lower | (1 << toggle)
-    external = ((1 << m) - 1) ^ internal
+    internal_mask = lower | (1 << toggle)
+    internal = [i for i in range(m) if internal_mask >> i & 1]
+    external = [i for i in range(m) if not (internal_mask >> i & 1)]
     x = z & ~y
     contributions = []
-    for j in range(1 << m):
-        if j & internal or j & ~external:
-            continue
-        if union_subset(tuple(g[k] & ~y for k in range(m)), j) != x:
+    for choice in range(1 << len(external)):
+        j = 0
+        ext_union = 0
+        for k, index in enumerate(external):
+            if choice >> k & 1:
+                j |= 1 << index
+                ext_union |= g[index] & ~y
+        if ext_union != x:
             continue
         q = 0
-        for k in range(1 << m):
-            if k & ~internal:
-                continue
-            if union_subset(g, k | j) == z:
+        for choice_internal in range(1 << len(internal)):
+            k_mask = 0
+            for t, index in enumerate(internal):
+                if choice_internal >> t & 1:
+                    k_mask |= 1 << index
+            if union_subset(g, k_mask | j) == z:
                 q += 1
         contributions.append((j, q))
     return contributions
-
 
 def audit():
     examined = admissible = families = incidences = 0

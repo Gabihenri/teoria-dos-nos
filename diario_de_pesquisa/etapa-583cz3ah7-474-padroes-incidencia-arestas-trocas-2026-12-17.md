@@ -39,3 +39,8 @@ Os resultados são um censo combinatório finito no grafo auxiliar. A simetria o
 ## Homologação
 
 Pendente de cálculo, artefato, testes e CI verde.
+
+
+## Correção de implementação
+
+A primeira execução da CI `50112482870` falhou na checagem de simetria do histograma triangular por uma conversão de tipo (`str` para `int`) no cálculo das chaves opostas. A lógica matemática e os dados de entrada não foram a causa. O verificador foi corrigido no commit `110c96aa329f5351237990c44e3f7efbd11c280d`; a reexecução após a correção ainda precisa ser concluída para homologação.

@@ -133,6 +133,7 @@ def quotient_surface_complex(left, right, boundary_pairs, offsets=None):
     }
     # AH.7.377 independently derives boundary circles from one-sided edges
     # and verifies links, connectedness and orientability.
+    complex_data["boundary_components"] = derive_boundary_components(complex_data)
     classification = AH377.classify_surface(complex_data)
     chi_left = len(left["vertices"]) - len(left["edges"]) + len(left["faces"])
     chi_right = len(right["vertices"]) - len(right["edges"]) + len(right["faces"])
@@ -156,6 +157,50 @@ def quotient_surface_complex(left, right, boundary_pairs, offsets=None):
         },
         "theorem_scope": "finite compact surfaces glued by orientation-reversing PL maps of boundary circles",
     }
+
+
+def derive_boundary_components(complex_data):
+    """Recover oriented cyclic boundary subcomplexes from one-sided face edges."""
+    from collections import defaultdict
+    incidence = {edge: 0 for edge in complex_data["edges"]}
+    for face in complex_data["faces"]:
+        for edge, _sign in face:
+            incidence[edge] += 1
+    boundary_edges = {edge for edge, count in incidence.items() if count == 1}
+    adjacency = defaultdict(list)
+    for edge in boundary_edges:
+        u, v = complex_data["edges"][edge]
+        adjacency[u].append(edge)
+        adjacency[v].append(edge)
+    if any(len(items) != 2 for items in adjacency.values()):
+        raise ValueError("quotient boundary is not a disjoint union of cycles")
+    unseen = set(boundary_edges)
+    components = []
+    while unseen:
+        first = min(unseen, key=repr)
+        start = complex_data["edges"][first][0]
+        current, previous_edge = start, None
+        vertices, edges = [], []
+        while True:
+            candidates = [edge for edge in adjacency[current]
+                         if edge != previous_edge and edge in unseen]
+            if not candidates:
+                if current == start:
+                    break
+                raise ValueError("boundary traversal ended before closing a cycle")
+            edge = min(candidates, key=repr)
+            u, v = complex_data["edges"][edge]
+            following = v if u == current else u
+            vertices.append(current)
+            edges.append(edge)
+            unseen.remove(edge)
+            previous_edge, current = edge, following
+            if current == start:
+                break
+        if len(vertices) != len(edges) or len(vertices) < 2:
+            raise ValueError("invalid boundary cycle recovered from quotient")
+        components.append({"vertices": vertices, "edges": edges})
+    return components
 
 
 def compose_ribbon_surfaces(left_ribbon, right_ribbon, boundary_pairs, offsets=None):

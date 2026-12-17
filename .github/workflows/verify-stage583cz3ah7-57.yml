@@ -1,0 +1,30 @@
+name: Verify Stage 583-CZ.3-AH.7.57 Extremal Cover Count
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/analyze_stage583cz3ah7_57_extremal_cover_count.py"
+      - "scripts/tests/test_stage583cz3ah7_57_extremal_cover_count.py"
+      - ".github/workflows/verify-stage583cz3ah7-57.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit-ah7-57:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run tests
+        run: python -m unittest discover -s scripts/tests -p "test_stage583cz3ah7_57_extremal_cover_count.py" -v
+      - name: Exhaustive connected bipartite census through 3 by 3
+        run: python scripts/analyze_stage583cz3ah7_57_extremal_cover_count.py --output artifacts/ah757-extremal-cover-count.json --max-side 3
+      - name: Upload exact census certificate
+        uses: actions/upload-artifact@v4
+        with:
+          name: ah757-extremal-cover-count
+          path: artifacts/ah757-extremal-cover-count.json
+          if-no-files-found: error

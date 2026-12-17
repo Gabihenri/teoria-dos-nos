@@ -284,3 +284,18 @@ A correção de unicidade local por estágio passou na CI dedicada:
 - regressões, bookkeeping e rejeição do template incompleto: todos os passos concluídos com sucesso.
 
 A suíte passa a totalizar **23 testes**: 16 de prontidão/transcrição e 7 de palavras residuais. A mudança foi importante porque evita rejeitar a persistência legítima de crossing IDs e semiarcos entre diagramas sucessivos.
+
+
+## Livro-caixa de identidade dos crossings entre estágios
+
+Foi criado um verificador separado, `scripts/verify_g2_crossing_lineage.py`, acompanhado por `scripts/test_g2_crossing_lineage.py`. A finalidade é formalizar, sem preencher dados que a figura não fornece, a contabilidade de identidade dos crossings nas transições S0→S1→S2→S3.
+
+O esquema exige que cada transição particione os crossings em três classes disjuntas: `persistent`, `removed` e `introduced`. As regras estruturais são: R3 preserva os crossings; os dois R1 removem dois crossings no total; um R2 introduz um par de crossings. As classes devem reconstruir exatamente os conjuntos de IDs dos estágios de origem e destino.
+
+O template oficial contém agora `crossing_lineage: []`, deliberadamente vazio. Nenhuma identidade foi inferida da prancha L=3.
+
+A suíte contém nove testes, incluindo partição exata, disjunção, contagens R1/R2, preservação em R3 e entradas malformadas. CI dedicada:
+- run `50160510978`, execução #17;
+- job `unit-tests`, conclusão `success`.
+
+**Escopo:** o livro-caixa verifica apenas consistência de identidades e contagens. Não verifica incidência planar, over/under, sinais, discos de suporte ou isotopia. A transcrição real continua pendente.

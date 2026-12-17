@@ -38,3 +38,15 @@ Em \(m=513\), o limite calculado é
 ## Auditoria e limites
 
 Cinco testes verificam as identidades de fronteira, a identidade da diferença, os sinais, o primeiro limiar, a monotonicidade e o limite condicional. A CI valida código e aritmética, não prova a extensão dos lemas estruturais a \(k=172\), atingibilidade, optimalidade ou novidade. A conclusão combinatória permanece condicional.
+
+
+## Registro de CI
+
+- Run: \`49995020247\`
+- Job: \`154107476000\`
+- Resultado: \`completed / success\`
+- Cinco testes aprovados; certificado JSON gerado e enviado.
+- Artefato: \`ah7232-172set-obstruction\` (ID \`17088910865\`)
+- SHA-256: \`efc526ca35f99b91806089d10b398ff161ea16cbb2b91998b48fdc69cf62cfdb\`
+
+A homologação é computacional: não prova a extensão dos lemas estruturais, atingibilidade, optimalidade ou novidade matemática.

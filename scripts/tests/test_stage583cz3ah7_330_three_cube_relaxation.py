@@ -1,6 +1,12 @@
-from scripts.verify_stage583cz3ah7_330_three_cube_relaxation import (
-    verify_three_cube_relaxation,
-)
+import importlib.util
+from pathlib import Path
+
+SCRIPT = Path(__file__).resolve().parents[1] / "verify_stage583cz3ah7_330_three_cube_relaxation.py"
+SPEC = importlib.util.spec_from_file_location("ah7330_three_cube", SCRIPT)
+MODULE = importlib.util.module_from_spec(SPEC)
+SPEC.loader.exec_module(MODULE)
+
+verify_three_cube_relaxation = MODULE.verify_three_cube_relaxation
 
 
 def test_exhaustive_pair_and_assignment_counts():

@@ -36,6 +36,6 @@ As árvores locais das superfícies-vértice continuam fixas nas escolhas canôn
 
 ## CI
 
-A homologação depende da execução do workflow AH.401 após a publicação deste diário e do índice. CI não substitui a demonstração matemática; certifica a execução reproduzível das verificações especificadas.
+A primeira execução encontrou um erro de integração no nome da saída da decomposição tree-cotree (`edge_images`); o script foi corrigido para obter a base pelo construtor AH.392, sem alterar a construção matemática. A homologação depende de nova execução do workflow AH.401. CI não substitui a demonstração matemática; certifica a execução reproduzível das verificações especificadas.
 
-**Status:** aguardando CI.
+**Status:** aguardando revalidação CI.

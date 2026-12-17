@@ -19,7 +19,7 @@ class TestCommonCompanionPairing(unittest.TestCase):
             a = item["edge_01_transition"].split("->")
             b = item["edge_23_transition"].split("->")
             self.assertEqual(a, list(reversed(b)))
-            self.assertEqual(item["scenario_count_each"], item["scenario_count_each"])
+            self.assertGreater(item["scenario_count_each"], 0)
 
     def test_pair_containing_both_exchange_edges_is_preserved(self):
         self.assertEqual(self.result["both_exchange_edges_pair_preserved"], [[0, 1], [2, 3]])

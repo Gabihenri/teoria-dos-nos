@@ -57,3 +57,8 @@ A primeira execução revelou que o teste ainda esperava as 1.860.912 configura�
 ## Resultado preliminar validado pela AH.477
 
 A auditoria independente AH.477 confirmou que o subconjunto de trocas efetivamente conectadas contém 828.696 testemunhas, com histograma simétrico: para cada (k=1,\ldots,8), as frequências de (+k) e (-k) coincidem; há 112.552 casos nulos. A AH.476 corrigida verifica explicitamente a conectividade de cada (T-f+g) e espera esse censo. A CI corrigida AH.476 ainda está pendente.
+
+
+## Homologação AH.476
+
+**Homologada** na CI `50115419896`: 828.696 trocas conectadas verificadas, 55 perfis distintos de fronteiras brutas, máximos de 9 arestas em cada par de componentes, 358.072 variações positivas, 358.072 negativas e 112.552 nulas. O histograma é exatamente simétrico: para cada (k=1,\ldots,8), as frequências de (+k) e (-k) são iguais. A identidade (Delta m=|E(W,B)|-|E(U,W)|) foi confirmada em todas as trocas válidas, com 828.696 verificações do critério de corte fundamental. Artefato `ah476-raw-boundary-sensitivity` publicado e testes unitários aprovados.

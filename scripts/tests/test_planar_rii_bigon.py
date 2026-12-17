@@ -50,6 +50,37 @@ class TestPlanarRIIBigon(unittest.TestCase):
             for e in validate_bigon(BigonCertificate(edges,c.crossings,rotation))
         ))
 
+
+    def test_rejects_duplicate_dart_in_rotation(self):
+        c=cert()
+        rotation=c.rotation+(("X_extra",("a0",)),)
+        self.assertTrue(any(
+            "occurs more than once" in e
+            for e in validate_bigon(BigonCertificate(c.edge_pairs,c.crossings,rotation))
+        ))
+
+    def test_rejects_nonplanar_disconnected_component(self):
+        c=cert()
+        k33_rotation=(
+            ("U0",("u00","u01","u02")),
+            ("U1",("u10","u11","u12")),
+            ("U2",("u20","u21","u22")),
+            ("V0",("v00","v01","v02")),
+            ("V1",("v10","v11","v12")),
+            ("V2",("v20","v21","v22")),
+        )
+        k33_edges=(
+            ("u00","v00"),("u01","v10"),("u02","v20"),
+            ("u10","v01"),("u11","v11"),("u12","v21"),
+            ("u20","v02"),("u21","v12"),("u22","v22"),
+        )
+        self.assertTrue(any(
+            "not a planar sphere embedding" in e
+            for e in validate_bigon(BigonCertificate(
+                c.edge_pairs+k33_edges,c.crossings,c.rotation+k33_rotation
+            ))
+        ))
+
     def test_rejects_duplicate_edge_dart(self):
         c=cert()
         edges=c.edge_pairs+(("a0","q"),)

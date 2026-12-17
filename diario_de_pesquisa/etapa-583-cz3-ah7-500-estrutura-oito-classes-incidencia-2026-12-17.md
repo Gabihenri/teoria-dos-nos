@@ -43,3 +43,8 @@ A classificação é analítica para o modelo de três componentes e três tipos
 Na CI `50126933174`, o verificador integral concluiu com sucesso: as oito assinaturas teóricas foram encontradas no censo, as oito verificações de transposição dos histogramas passaram e o total de 828.696 trocas foi preservado. O resumo e o artefato `ah500-eight-incidence-classes` (ID `17150890840`, SHA-256 `71b05cd9dea8175ee668b76379838b3186c698f77dc5fe368d78e52dab7ac3d0`) foram publicados.
 
 **Estado final ainda pendente:** o passo de testes unitários estava em execução na última consulta. Portanto, a verificação principal está aprovada, mas a homologação completa da etapa aguarda o encerramento dos testes.
+
+
+## Homologação final
+
+A execução `50126933174` terminou com conclusão `success`: verificador principal, publicação do resumo, upload do artefato e testes unitários concluídos com sucesso. Artefato `17150890840` (SHA-256 `71b05cd9dea8175ee668b76379838b3186c698f77dc5fe368d78e52dab7ac3d0`). A etapa AH.500 está homologada.

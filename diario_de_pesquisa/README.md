@@ -1,3 +1,4 @@
+- [Etapa 583-CZ.3-AH.7.354 — interface de colagem por fronteira — 17/12/2026](etapa-583cz3ah7-354-boundary-gluing-2026-12-17.md) — compõe patch local de dois fios com arcos exteriores fixos.
 - [Etapa 583-CZ.3-AH.7.353 — colagem global explícita R2 — 17/12/2026](etapa-583cz3ah7-353-r2-global-gluing-2026-12-17.md) — dois mapas globais explícitos, preservação de componentes de fio e verificação planar (V-E+F=2C).
 - [Etapa 583-CZ.3-AH.7.352 — patch canônico de Reidemeister III — 17/12/2026](etapa-583cz3ah7-352-reidemeister-iii-patch-2026-12-17.md) — reescrita local de três fios e três cruzamentos pairwise; escopo canônico, CI pendente.
 - [Etapa 583-CZ.3-AH.7.350 — detecção de candidatos a monógono R1 — 17/12/2026](etapa-583cz3ah7-350-r1-monogon-detection-2026-12-17.md) — detecta padrões de laço local em mapas planos válidos; não executa redução.

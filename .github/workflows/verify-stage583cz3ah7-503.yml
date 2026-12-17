@@ -41,3 +41,5 @@ jobs:
           if-no-files-found: error
       - name: Run AH.503 unit tests
         run: python scripts/tests/test_stage583cz3ah7_503_hamming_weight_totals.py -v
+
+# Trigger verification after workflow registration.

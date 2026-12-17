@@ -137,3 +137,26 @@ python -m unittest discover -s scripts -p 'test_g2_L3_transcription_readiness.py
 ```
 
 Os testes exercitam o validador de estrutura; não certificam movimentos topológicos.
+
+
+## Auditoria visual direta da figura L=3 (PDF, página impressa 46)
+
+A página 46 do PDF v1 foi reaberta em resolução de página inteira. A figura contém três transições, dispostas em três faixas, com duas vizinhanças locais destacadas em verde em cada etapa:
+
+- **Estado inicial, faixa superior à esquerda:** bloco de três cruzamentos do twist, rotulado (Z=(s,s,s)), com os quatro fios/portos externos verticais e as orientações indicadas por setas.
+- **Primeira transição, faixa superior:** rótulo (2\times R3). A figura destaca simultaneamente as duas extremidades do bloco; o estado do twist continua com três sinais (s).
+- **Segunda transição, faixa central:** rótulo (2\times R1). As duas vizinhanças extremas são novamente destacadas; o desenho à direita mostra apenas o cruzamento central residual, compatível com (L-2=1).
+- **Terceira transição, faixa inferior:** rótulo (R2). O desenho final à direita volta a ter três cruzamentos, agora com palavra (Z=(-s,s,s)), conforme a legenda impressa.
+
+### O que a figura permite registrar sem inferência adicional
+
+1. A ordem das operações é (2R3\to2R1\to R2).
+2. O primeiro estágio preserva a contagem 3; o segundo reduz a contagem para 1; o terceiro restaura a contagem para 3.
+3. A legenda final identifica exatamente um sinal oposto e dois sinais (s).
+4. As marcações verdes indicam as regiões locais relevantes para as operações; elas não fornecem, por si só, uma parametrização dos discos nem a identificação dos pontos de interseção da fronteira.
+
+### Limite da transcrição
+
+A figura é um desenho esquemático de tangle. Mesmo com a leitura visual direta, não é possível atribuir de modo inequívoco IDs a cada crossing, ordenar ciclicamente os quatro semiarcos em cada vértice, nem codificar todos os over/under e portos de fronteira sem uma convenção explícita de coordenadas e uma leitura ampliada dos traços. Por isso, **nenhum Gauss code, PD code ou certificado de Reidemeister foi preenchido**. A contabilidade visual confirma os estados e a sequência anunciada pelo texto, mas não constitui uma verificação computacional da isotopia relativa à fronteira.
+
+Fonte primária: Carmi–Cohen, arXiv:2606.22410v1, figura de conversão para (L=3), página impressa 46 (PDF, página 46).

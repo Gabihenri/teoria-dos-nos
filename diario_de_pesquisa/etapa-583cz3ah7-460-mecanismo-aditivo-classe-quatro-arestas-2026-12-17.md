@@ -35,7 +35,7 @@ Para cada uma das quatro arestas e para todos os seis incrementos admissíveis, 
 
 Logo, o mínimo secundário é exatamente (124+\delta), com multiplicidade 1, em todos os 24 casos (4 arestas × 6 incrementos). Esse cálculo fornece uma explicação combinatória precisa para a classe numérica comum.
 
-**Situação:** cálculo e artefato JSON concluídos na CI `50105518450`; os testes unitários ainda estavam em execução na última consulta. A etapa não está homologada até o encerramento verde da CI.
+**Homologada** na CI `50105518450`: cálculo integral, artefato JSON e testes unitários aprovados. O mecanismo aditivo está certificado para as quatro arestas e os seis incrementos admissíveis.
 
 ## Limites
 

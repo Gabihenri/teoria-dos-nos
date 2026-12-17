@@ -56,3 +56,10 @@ def test_glued_face_boundary_orientation_is_reversed_on_second_patch():
     second=r["face_boundaries"][1]
     assert [sign for _,sign in first] == [1,1,1,1]
     assert [sign for _,sign in second] == [-1,-1,-1,-1]
+
+
+def test_overlapping_vertex_identifiers_rejected():
+    a=M.square_disk("same")
+    b=M.square_disk("same")
+    with pytest.raises(ValueError,match="vertex identifiers must be disjoint"):
+        M.glue_cellulations(a,b,a["boundary_cycles"][0],b["boundary_cycles"][0])

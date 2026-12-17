@@ -1,0 +1,126 @@
+# Caderno narrativo de investigação — Teoria dos Nós
+## Reconstrução independente de G1/G2 e construção de verificadores topológicos
+
+**Data de registro:** 17/12/2026  
+**Projeto:** Teoria dos Nós — estudo matemático e reconstrução independente  
+**Repositório:** `Gabihenri/teoria-dos-nos`  
+**Natureza deste documento:** crônica científica de pesquisa, memória metodológica e base para futura obra de divulgação técnico-científica.
+
+---
+
+## 1. Por que registrar também a busca, e não apenas os resultados
+
+Uma pesquisa matemática não é feita somente de teoremas prontos. Ela também é feita de perguntas que resistem, definições que precisam ser refinadas, tentativas que revelam limites, verificadores que encontram erros e distinções que impedem uma conclusão prematura.
+
+Este caderno registra esse percurso. Seu propósito é preservar a lógica da investigação de modo que outra pessoa possa acompanhar não apenas o que foi obtido, mas por que cada etapa foi necessária, o que ela realmente demonstra e o que permanece em aberto. O texto poderá servir futuramente como matéria-prima de um livro sobre a busca matemática, em diálogo com os artigos técnicos e com a documentação do projeto.
+
+A narrativa não substitui as demonstrações, os códigos, os certificados nem os artigos originais. Sempre que houver diferença entre uma síntese narrativa e o registro técnico, prevalecem a fonte primária, a derivação formal e os testes reproduzíveis.
+
+## 2. O problema que orienta esta frente
+
+A investigação acompanha argumentos de teoria dos nós e tangles em que movimentos locais de Reidemeister e comparações relativas à fronteira desempenham papel central. O desafio não é apenas reconhecer visualmente que um diagrama parece transformar-se em outro. É construir uma descrição suficientemente precisa para que a transformação possa ser examinada de maneira independente.
+
+Uma figura pode sugerir a presença de movimentos R1, R2 ou R3. Porém, uma verificação mecânica exige mais informação: identificação dos crossings, semiarcos, incidências, ordem cíclica em cada vértice, orientação dos fios, relações over/under e regiões/discos que suportam os movimentos. Sem esses dados, a figura continua sendo evidência visual relevante, mas não se converte automaticamente em certificado combinatório ou geométrico.
+
+A pergunta metodológica que atravessa o trabalho é: **como passar de uma leitura visual plausível para uma reconstrução independente, explícita e auditável, sem inventar dados que a fonte não fornece?**
+
+## 3. A estratégia: separar camadas de evidência
+
+O trabalho passou a distinguir cuidadosamente camadas que poderiam ser confundidas:
+
+1. **Leitura da fonte:** o que está efetivamente desenhado ou afirmado no texto original.
+2. **Reconstrução combinatória:** quais estados, sinais, portos, crossings e relações podem ser formalizados a partir dessa leitura.
+3. **Validação estrutural:** se os dados fornecidos são completos, tipados, consistentes e internamente coerentes.
+4. **Verificação geométrica/topológica:** se os movimentos locais e a equivalência relativa à fronteira estão realmente certificados.
+5. **Conclusão matemática:** o que decorre das hipóteses e dos certificados, sem extrapolar o alcance deles.
+
+Essa separação tornou-se uma regra de pesquisa. Um teste aprovado pode validar o código ou a consistência de uma estrutura sintética; não prova, por si só, que a transcrição de uma figura publicada está correta nem que dois diagramas são isotópicos.
+
+## 4. G1: transformar uma classificação de estados em um contrato verificável
+
+Na reconstrução de G1, a investigação explicitou uma família de 16 estados de sinais, organizados segundo a ordem dos dados de fronteira. A análise combinatória separou 12 estados controlados em três classes e quatro estados bloqueados. Essa partição foi codificada e submetida a testes.
+
+O avanço é conceitual e metodológico: o conjunto de possibilidades deixa de ser uma descrição informal e passa a ter uma enumeração que pode ser revisada, reproduzida e confrontada com as hipóteses do argumento.
+
+Mas a partição é combinatória. Ela não certifica automaticamente os movimentos RII/R1, nem a isotopia. A máquina de redução e os limites de crossings precisam continuar ligados às condições geométricas efetivamente sustentadas pela fonte. Por isso, o projeto manteve explícita a distinção entre a classificação dos estados e a realização planar de cada redução.
+
+A inspeção das figuras G1 e a leitura do texto oficial ajudaram a identificar padrões de redução e limites distintos para as famílias. Ainda assim, os esquemas não fornecem todos os dados necessários para uma transcrição planar completa: IDs de crossings, rotações cíclicas completas, semiarcos e filmes intermediários não podem ser preenchidos por conjectura.
+
+## 5. G2, caso L=3: o cuidado de não confundir plausibilidade com certificação
+
+A reconstrução de G2 tornou-se um estudo de caso sobre disciplina epistemológica. A fonte visual sustenta uma sequência descrita como duas aplicações de R3, duas de R1 e uma de R2, com mudanças na contagem de crossings e na palavra residual. A leitura direta é importante, mas não resolve todos os detalhes de uma transcrição independente.
+
+O repositório passou a registrar exatamente o que a figura permite afirmar e o que ainda não permite codificar. O molde de transcrição permanece incompleto enquanto faltarem os dados geométricos essenciais. A ausência desses dados não refuta G2; apenas impede declarar a reconstrução homologada.
+
+Também foram construídos exemplos sintéticos de bigons e verificadores auxiliares para estudar ordem cíclica, strands, sinais e identificação do fio superior. Esses exemplos servem para testar o comportamento do verificador, inclusive diante de entradas adversariais. Eles não devem ser apresentados como se fossem a transcrição da figura G2.
+
+## 6. Um avanço recente: conectividade orientada dos portos
+
+A etapa AH.7.451 acrescentou uma assinatura de conectividade porto→porto, separada da simples orientação dos portos. Essa distinção é essencial: dois tangles podem ter os mesmos sentidos de orientação na fronteira e, ainda assim, conectar os portos de maneiras diferentes.
+
+Os testes discriminantes foram construídos para mostrar precisamente essa diferença e para acompanhar o percurso através de crossings. A etapa foi registrada como homologada em verificações automatizadas sobre tangles sintéticos. Seu alcance é o verificador e os dados de teste, não a transcrição geométrica de G2 ou dos demais diagramas da fonte.
+
+## 7. Outro avanço: componentes fechadas que a fronteira não enxerga
+
+A etapa AH.7.452 identificou uma limitação adicional da assinatura porto→porto. Uma componente fechada situada inteiramente no interior do disco não encontra a fronteira e, portanto, não aparece no pareamento dos portos.
+
+Foi implementada uma rotina para contar ciclos fechados formados por arcos que atravessam crossings. Um teste discriminante compara tangles sintéticos com a mesma assinatura de fronteira, mas com números diferentes de componentes fechadas. A CI registrada para a etapa executou 16 testes com sucesso.
+
+Esse avanço acrescenta uma condição necessária à comparação relativa à fronteira: além da conectividade dos portos, deve-se comparar a quantidade de componentes fechadas representadas no modelo.
+
+O próprio registro delimita o resultado:
+- círculos fechados sem crossings ainda não são representáveis no esquema atual;
+- contar componentes não classifica o tipo de nó ou enlace de cada componente;
+- igualdade da conectividade e da contagem não prova isotopia;
+- a etapa não transcreve os crossings da figura G2 nem certifica os movimentos R3, R1 e R2.
+
+A conclusão adequada é, portanto, precisa e modesta: o verificador agora detecta uma diferença que antes poderia passar despercebida, mas ainda não é um classificador completo de tangles.
+
+## 8. O que os testes estão ensinando sobre a própria matemática
+
+Os testes adversariais têm uma função que vai além de encontrar bugs. Eles obrigam a explicitar quais informações são invariantes, quais são convenções de representação e quais são condições necessárias para uma equivalência.
+
+A correção da ordem cíclica de um bigon, por exemplo, mostra que a mesma lista de elementos não basta se a rotação local estiver errada. A separação entre orientação e conectividade mostra que sentidos locais não determinam o pareamento global. A contagem de componentes fechadas mostra que a fronteira não descreve tudo o que existe no interior.
+
+Esses resultados metodológicos ajudam a evitar uma falha recorrente em reconstruções matemáticas: tratar uma representação parcial como se ela contivesse toda a informação topológica.
+
+## 9. Estado científico ao fim deste registro
+
+**Resultados demonstrados ou verificados no escopo declarado**
+- Partição combinatória dos 16 estados de G1, conforme as definições implementadas.
+- Verificações estruturais e adversariais de dados de tangles sintéticos.
+- Assinatura de conectividade orientada porto→porto.
+- Detecção de diferenças na contagem de componentes fechadas que contenham crossings.
+- Suítes de testes e execuções de CI indicadas nos registros de cada etapa.
+
+**Resultados ainda não estabelecidos**
+- Transcrição planar independente e completa de G2, caso L=3.
+- Certificação geométrica de todos os movimentos locais apresentados na fonte.
+- Representação explícita de círculos fechados sem crossings.
+- Classificação topológica das componentes fechadas.
+- Prova de isotopia relativa à fronteira a partir das assinaturas atualmente implementadas.
+
+G2 permanece plausível no quadro estudado, mas não homologado geometricamente. A investigação não deve converter ausência de certificado em refutação, nem testes estruturais em prova topológica.
+
+## 10. Próximas perguntas de pesquisa
+
+1. Como estender o modelo de dados para representar componentes fechadas sem crossings?
+2. Como enriquecer a assinatura de componentes para distinguir tipos de nós e enlaces, e não apenas sua quantidade?
+3. Como obter uma transcrição independente, completa e verificável dos diagramas G2?
+4. Como certificar os discos de suporte e a sequência de movimentos Reidemeister em cada transição?
+5. Quais invariantes adicionais são necessários para tornar as comparações mais fortes, sem confundir condições necessárias com suficientes?
+
+## 11. Como esta investigação poderá se tornar um livro
+
+Uma futura obra pode contar essa história em camadas: primeiro, apresentar nós, tangles e movimentos de Reidemeister; depois, mostrar como se lê uma figura matemática; em seguida, narrar a transformação de observações em dados combinatórios; por fim, acompanhar os testes, os contraexemplos, os limites e as perguntas ainda abertas.
+
+O leitor deve encontrar não uma história artificial de sucesso linear, mas uma investigação real: hipóteses que precisam ser delimitadas, resultados que ganham força quando são reproduzíveis e obstáculos que se tornam mais claros quando são formalizados. O rigor está justamente em contar também o que ainda não sabemos.
+
+## 12. Registros técnicos relacionados
+
+- Etapa AH.7.451 — conectividade orientada na fronteira de tangles: [registro no repositório](../diario_de_pesquisa/etapa-583cz3ah7-451-conectividade-orientada-fronteira-tangles-2026-12-17.md).
+- Etapa AH.7.452 — componentes fechadas em tangles orientados: [registro no repositório](../diario_de_pesquisa/etapa-583cz3ah7-452-componentes-fechadas-tangles-orientados-2026-12-17.md).
+- Reconstrução visual e limites de G2: [documento de leitura direta](leitura-direta-G2-e-limites-carmi-cohen-2026-12-17.md).
+- Índice mestre: [indice-mestre.md](../indice-mestre.md).
+
+**Nota editorial:** este caderno é uma síntese narrativa baseada nos registros técnicos existentes em 17/12/2026. Atualizações futuras devem acrescentar novos capítulos ou revisões datadas, preservando o histórico e distinguindo sempre resultado demonstrado, verificação computacional, conjectura e questão em aberto.

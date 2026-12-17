@@ -33,4 +33,4 @@ A covariância é uma identidade combinatória no conjunto finito de testemunhas
 
 ## Auditoria e correção da rotação
 
-Na auditoria da AH.504 foi corrigida a transformação das coordenadas de fronteira associada a C. Para a nova orientação (U'=B, W'=U, B'=W), a fórmula correta é (C(x,y,z)=(y,z,x)), e não ((z,y,x)). O verificador e o protocolo foram atualizados antes da homologação. A CI deve reexecutar a covariância com a permutação corrigida.
+Na auditoria da AH.504 foi corrigida a transformação das coordenadas de fronteira associada a C. Para a nova orientação (U'=B, W'=U, B'=W), a fórmula correta é (C(x,y,z)=(y,z,x)), e não ((y,z,x)). O verificador e o protocolo foram atualizados antes da homologação. A CI deve reexecutar a covariância com a permutação corrigida.

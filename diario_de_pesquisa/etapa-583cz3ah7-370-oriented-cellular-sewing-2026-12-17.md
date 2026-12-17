@@ -30,7 +30,7 @@ Duas cópias de um disco quadrangular coladas pela fronteira produzem:
 [
 V=4,quad E=4,quad F=2,quad b=0,quadchi=2,quad g=0.
 ]
-A implementação também testa mudanças arbitrárias na orientação-base de arestas, todos os deslocamentos cíclicos da costura e a sobrevivência de fronteiras não selecionadas.
+A implementação também testa mudanças arbitrárias na orientação-base de arestas, todos os deslocamentos cíclicos da costura, a sobrevivência de fronteiras não selecionadas e a conectividade das patches e do quociente.
 
 ## Limites
 
@@ -44,6 +44,6 @@ A implementação também testa mudanças arbitrárias na orientação-base de a
 
 - `scripts/verify_stage583cz3ah7_370_oriented_cellular_sewing.py`
 - `scripts/tests/test_stage583cz3ah7_370_oriented_cellular_sewing.py`
-- `.github/workflows/verify-stage583cz3ah7-370.yml`
+- `.github/workflows/verify-ah7-370-oriented-cellular-sewing.yml`
 
 **Estado:** implementação e testes submetidos; CI e revisão matemática pendentes.

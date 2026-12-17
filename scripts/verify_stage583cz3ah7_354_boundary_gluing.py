@@ -74,7 +74,7 @@ def glue_patch(patch, exterior):
         matches = [arc for arc in arcs if arc[0] == end and arc[-1] == start]
         if len(matches) != 1:
             raise ValueError(f"exterior does not uniquely close strand {name}")
-        closed_path = path + matches[0][1:]
+        closed_path = list(path) + list(matches[0][1:])
         result.append({"strand": name, "closed_path": closed_path})
     if len({tuple(x["closed_path"]) for x in result}) != 2:
         raise ValueError("gluing merged or duplicated the two strand records")

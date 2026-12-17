@@ -64,3 +64,13 @@ Os testes cobrem os três tipos de superfície, preservação da ordem cíclica,
 A homologação depende do workflow AH.7.372 e de seus testes. O escopo da CI é a integridade combinatória dos blocos e dos exemplos; a justificativa topológica é a construção padrão de espessamento ribbon e não é provada pela execução do código.
 
 **Estado:** decomposição disco–banda implementada; achatamento CW global e colagem geral entre patches permanecem abertos.
+
+
+## Homologação computacional
+
+- Execução inicial: [50048945295](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50048945295) — sucesso.
+- Execução após o registro no diário: [50048979521](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50048979521) — sucesso.
+- O verificador executou os três exemplos de referência; a suíte específica contém 8 testes aprovados.
+- A CI confirma a integridade dos dados de blocos e incidências para os exemplos. Não amplia o escopo topológico descrito acima.
+
+**Estado:** homologada computacionalmente para a decomposição por discos e bandas de mapas ribbon conexos orientáveis.

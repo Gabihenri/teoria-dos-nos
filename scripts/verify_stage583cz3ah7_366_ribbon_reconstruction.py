@@ -22,6 +22,11 @@ def permutation_cycles(p):
     return tuple(result)
 
 
+def dart_tail(d, edges):
+    u,v=edges[d[0]]
+    return u if d[1]==1 else v
+
+
 def reconstruct_ribbon_map(vertices, edges, face_boundaries):
     V=set(vertices)
     if len(V)!=len(vertices): raise ValueError("duplicate vertex identifiers")
@@ -51,9 +56,7 @@ def reconstruct_ribbon_map(vertices, edges, face_boundaries):
         raise ValueError("closed surface requires every oriented dart to occur in exactly one face")
     sigma={d:phi[alpha[d]] for d in darts}
     # A vertex rotation must send an outgoing dart to another dart leaving its head.
-    def tail(d):
-        u,v=edges[d[0]]
-        return u if d[1]==1 else v
+    def tail(d): return dart_tail(d, edges)
     def head(d):
         u,v=edges[d[0]]
         return v if d[1]==1 else u
@@ -82,7 +85,7 @@ def reconstruct_ribbon_map(vertices, edges, face_boundaries):
     genus=numerator//2
     return {"vertices":len(V),"edges":len(edges),"faces":len(face_cycles),
             "components":components,"euler_characteristic":chi,"genus":genus,
-            "alpha":alpha,"sigma":sigma,"phi":phi,
+            "alpha":alpha,"sigma":sigma,"phi":phi,"edge_endpoints":dict(edges),
             "vertex_rotations":[list(c) for c in vertex_rotations],
             "face_cycles":[list(c) for c in face_cycles],
             "ribbon_boundary_cycles":[list(c) for c in boundary_cycles]}

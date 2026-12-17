@@ -104,13 +104,7 @@ def _map_between(source_tree, target_tree, complex_data):
     mapping = {}
     for edge in source_edges:
         u, v = edges[edge]
-        loop = _tree_path(complex_data, source_tree, root, u)
-        loop.append((edge, 1))
-        loop.extend(_inverse(tuple(_signed_index for _signed_index in (
-            target_index.get(e, 0) * sign for e, sign in
-            _tree_path(complex_data, source_tree, root, v)
-        ))))
-        # Rebuild the loop path with source-tree edge labels, then read it in target basis.
+        # Read the source fundamental loop in the target tree basis.
         path = _tree_path(complex_data, source_tree, root, u)
         path.append((edge, 1))
         path.extend((e, -sign) for e, sign in reversed(

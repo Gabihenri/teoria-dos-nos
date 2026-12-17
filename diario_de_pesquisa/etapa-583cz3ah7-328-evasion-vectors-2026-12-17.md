@@ -44,3 +44,9 @@ A próxima etapa deve acoplar a enumeração de vetores às restrições de fibr
 O script `scripts/verify_stage583cz3ah7_328_evasion_classification.py` enumera os oito subconjuntos bloqueadores, reconstrói os três bloqueadores reais, percorre as 512 atribuições de três vetores e confirma o máximo de seis linhas distintas. Três testes cobrem a enumeração, a reconstrução da testemunha de cinco rótulos e a existência de padrões abstratos com seis linhas.
 
 **Estado:** classificação exaustiva concluída para o universo de três índices bloqueadores da testemunha; seis linhas abstratas possíveis; realizabilidade com restrições de fibra permanece em aberto.
+
+## 6. CI e homologação
+
+A execução GitHub Actions [50034632574](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50034632574) concluiu com sucesso. O enumerador exaustivo e os três testes automatizados passaram. A homologação confirma a classificação dos vetores no conjunto de seis coberturas da testemunha e o resultado abstrato de seis linhas; não homologa uma realização que satisfaça as restrições de fibra.
+
+**AH.7.328 homologada pela CI.**

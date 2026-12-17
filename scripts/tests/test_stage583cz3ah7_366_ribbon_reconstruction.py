@@ -27,3 +27,23 @@ def test_sigma_cycles_are_vertex_rotations():
     for cyc in r["vertex_rotations"]:
         assert len({M.dart_tail(d,r["edge_endpoints"]) for d in cyc})==1
 
+
+def test_missing_face_side_rejected():
+    edges={"e0":("v0","v1"),"e1":("v1","v2"),"e2":("v2","v3"),"e3":("v3","v0")}
+    one_face=[[("e0",1),("e1",1),("e2",1),("e3",1)]]
+    with pytest.raises(ValueError,match="every oriented dart"):
+        M.reconstruct_ribbon_map(["v0","v1","v2","v3"],edges,one_face)
+
+
+def test_nonclosed_face_walk_rejected():
+    edges={"e0":("v0","v1"),"e1":("v1","v2"),"e2":("v2","v0")}
+    with pytest.raises(ValueError,match="closed oriented walk"):
+        M.reconstruct_ribbon_map(["v0","v1","v2"],edges,
+                                  [[("e0",1),("e2",1),("e1",1)]])
+
+
+def test_duplicate_oriented_dart_rejected():
+    edges={"e0":("v0","v1"),"e1":("v1","v2"),"e2":("v2","v0")}
+    face=[("e0",1),("e1",1),("e2",1)]
+    with pytest.raises(ValueError,match="more than one face"):
+        M.reconstruct_ribbon_map(["v0","v1","v2"],edges,[face,face])

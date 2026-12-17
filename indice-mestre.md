@@ -232,4 +232,4 @@ Cinco testes cobrem definição no bordo, identidade da diferença, limiar, prod
 - A conferência final após o registro do diário será acrescentada após a execução correspondente.
 - Homologação computacional restrita aos cálculos e testes descritos; não demonstra extensão estrutural, atingibilidade, sharpness, optimalidade ou novidade.
 
-- [Etapa 583-CZ.3-AH.7.446 — transições individuais entre classes geométricas](diario_de_pesquisa/etapa-583cz3ah7-446-transicoes-individuais-entre-classes-geometricas-2026-12-17.md) — homologada (CI 50090271550): 32/153 pares mudam de classe; 121/153 permanecem; 578 cenários e 15 resíduos conservados.
+- [Etapa 583-CZ.3-AH.7.446 — transições individuais entre classes geométricas](diario_de_pesquisa/etapa-583cz3ah7-446-transicoes-individuais-entre-classes-geometricas-2026-12-17.md) — homologada (CI 50090271550): 32/153 pares mudam de classe; 121/153 permanecem; 578 cenários e 15 resíduos conservados. Auditoria complementar: as 32 reclassificações incidem em (0,1) ou (2,3), arestas da diferença simétrica das árvores; dos 33 pares incidentes, apenas ((0,1),(2,3)) preserva a classe.

@@ -1,7 +1,7 @@
 # Etapa 583-CZ.3-AH.7.122 — obstrução no nível dos conjuntos de sessenta e dois elementos
 
 **Data:** 17/12/2026  
-**Estado:** EM HOMOLOGAÇÃO — aguardando CI.
+**Estado:** HOMOLOGADA — CI concluída com sucesso.
 
 ## 1. Estrutura geradora
 
@@ -79,8 +79,20 @@ A enumeração é exaustiva nesses dois universos, não amostragem, e não subst
 
 ## 6. Arquivos
 
-Script, seis testes, workflow e certificado `artifacts/ah7122-62set-obstruction.json` associados à etapa. A homologação final será registrada somente após CI verde.
+Script, seis testes, workflow e certificado `artifacts/ah7122-62set-obstruction.json` associados à etapa. A homologação final foi registrada após CI verde.
 
 ## 7. Escopo e ressalvas
 
 A estimativa combinatória é um limite superior. A CI verifica a implementação, os testes e a enumeração finita; não substitui a prova estrutural geral nem demonstra que o limite seja atingível.
+
+
+## 8. Homologação
+
+A execução homologatória **49972319841** terminou com conclusão `success`:
+- seis testes concluídos com sucesso;
+- auditoria exaustiva de 2.178 vetores viáveis (m=6: 462; m=7: 1.716);
+- geração e upload do certificado aprovados;
+- artefato ID `17079191029`, nome `ah7122-62set-obstruction`;
+- SHA-256 do ZIP do artefato: `4001fe08c43a21fdd70fab864fd7752e522c7f0edf9448b5455454ddd6a419f2`.
+
+**Conclusão:** AH.7.122 homologada. A CI confirma implementação, testes e enumeração finita; não substitui a prova estrutural geral nem demonstra sharpness do limite.

@@ -65,7 +65,7 @@ O espectro é calculado numericamente a partir de \(MM^{\mathsf T}\); a afirmaç
 
 ## Interpretação
 
-1. A 0,01 bit, todas as seis? Não: as três famílias examinadas têm posto completo 13 no espaço das classes. Portanto, nenhuma direção linear de classe fica invisível à matriz de incidência.
+1. A 0,01 bit, as três famílias examinadas têm posto completo 13 no espaço das classes. Portanto, nenhuma direção linear de classe fica invisível à matriz de incidência.
 2. A 0,1 bit, o posto cai para 11 na família {1,4} e na união, e para 9 em {2,3}. Parte da perda vem de classes de suporte nulo; em {2,3}, há ainda uma dependência linear entre linhas não nulas.
 3. A coincidência entre os espectros de {1,4} e da união a 0,1 decorre da coincidência já observada entre suas famílias de blockers, não de uma nova lei espectral.
 4. P09–P23 apresenta correlação elevada no limiar 0,01 em todas as três famílias, mas essa associação é uma propriedade da incidência finita, não uma relação causal.

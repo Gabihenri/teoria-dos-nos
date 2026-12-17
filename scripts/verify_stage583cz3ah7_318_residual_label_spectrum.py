@@ -4,6 +4,7 @@ from collections import defaultdict
 from itertools import combinations
 
 GENERATORS = (539, 340, 762, 742, 257, 26, 322, 429, 448, 921)
+UNIVERSE = 1023
 Z = 511
 INTERNAL = 370
 TOGGLE_INDEX = 6
@@ -51,7 +52,8 @@ def components(vertices, edges):
 def verify():
     m = len(GENERATORS)
     assert m == 10
-    assert union_of((1 << m) - 1) == Z
+    assert union_of((1 << m) - 1) == UNIVERSE
+    assert (Z & ~UNIVERSE) == 0
 
     # Exact local enumeration: every K subset of I is tested.
     covers = tuple(

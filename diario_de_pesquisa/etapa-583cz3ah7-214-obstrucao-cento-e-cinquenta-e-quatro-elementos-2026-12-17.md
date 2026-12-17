@@ -38,3 +38,10 @@ Em \(m=459\), o limite é
 ## Auditoria e limites
 
 O analisador e cinco testes auditam fronteiras, diferenças inteiras, limiar, monotonicidade e limite condicional. A CI verifica código e aritmética, não prova a extensão dos lemas estruturais a \(k=154\), atingibilidade, optimalidade ou novidade. A conclusão combinatória permanece condicional.
+
+
+## Situação da CI
+
+Os arquivos de análise, testes e workflow foram enviados à branch \`main\), e o índice foi atualizado. Foram consultadas as execuções associadas aos commits que introduziram o workflow e sua versão de repetição; a API não retornou uma execução de Actions para esses commits. Portanto, **não há homologação de CI nem artefato remoto confirmado nesta etapa**. O resultado permanece como cálculo independente submetido à verificação automatizada pendente.
+
+A linha de gravação do certificado foi inspecionada e contém uma única sequência de escape \`\\n\`, que produz a quebra de linha final correta no JSON.

@@ -52,3 +52,8 @@ Pendente de cálculo, artefato, testes e CI verde.
 ## Correção após a primeira CI
 
 A primeira execução revelou que o teste ainda esperava as 1.860.912 configurações históricas, embora o verificador já selecionasse apenas as trocas conectadas. O teste foi corrigido para o censo de **828.696 trocas válidas**, com histograma simétrico entre valores positivos e negativos e 112.552 casos nulos. O verificador agora também checa explicitamente que cada (T-f+g) tem ( |V|-1 ) arestas e é conexo. A nova execução da CI está pendente.
+
+
+## Resultado preliminar validado pela AH.477
+
+A auditoria independente AH.477 confirmou que o subconjunto de trocas efetivamente conectadas contém 828.696 testemunhas, com histograma simétrico: para cada (k=1,\ldots,8), as frequências de (+k) e (-k) coincidem; há 112.552 casos nulos. A AH.476 corrigida verifica explicitamente a conectividade de cada (T-f+g) e espera esse censo. A CI corrigida AH.476 ainda está pendente.

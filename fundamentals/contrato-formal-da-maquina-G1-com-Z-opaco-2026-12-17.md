@@ -190,3 +190,15 @@ Esse é precisamente o conteúdo geométrico necessário para G2/C2. O colapso n
 - **Não é uma nova prova:** esta é uma decomposição auditável do argumento publicado, não uma demonstração independente completa da geometria da máquina.
 
 A fonte apresenta explicitamente a instância ilustrativa (L=3): dois R3, dois R1 e um R2 convertem o residual homogêneo em um residual não extremo de três crossings.
+
+
+## 14. Auditoria finita da palavra residual em G2
+
+Foi criado `scripts/verify_g2_residual_word_collapse.py`. Para os dois sinais (s\in\{+,-\}) e comprimentos ímpares (L\in\{3,5,7,9\}), o script verifica o livro-caixa combinatório descrito em G2:
+- remoção dos dois crossings extremos: comprimento (L-2);
+- inserção de dois crossings por RII: comprimento final (L);
+- palavra final contém (L-1) sinais (s) e exatamente um sinal (-s), logo deixa de ser homogênea/extrema.
+
+A execução documentada é `python scripts/verify_g2_residual_word_collapse.py`.
+
+**Limite deliberado:** o programa não modela diagramas, rotações, orientação de arcos, crossing IDs, discos de suporte ou isotopia. Ele verifica apenas a consistência combinatória da transformação da palavra de sinais. Não é certificado geométrico de G2.

@@ -183,3 +183,16 @@ A inspeção ampliada das pp.45–47, confrontada com o texto da Proposition 5.1
 A ordem de dependência correta para a conclusão é G4 → G5/G6 → G7 → Lema 6.7; o smoothing-slide não substitui a validação dos portos nem dos cancelamentos RII. Nenhum novo bracket foi calculado, pois ainda não existe transcrição independente confiável. Nenhuma refutação do teorema de detecção do unknot foi obtida.
 
 Documento técnico: seção 12 de fundamentals/leitura-direta-G2-e-limites-carmi-cohen-2026-12-17.md. Fonte primária: arXiv:2606.22410v1, Proposition 5.12 e pp.44–47.
+
+
+## 17/12/2026 — Certificado combinatório mínimo para G4–G6
+
+Foi definido um formato explícito para certificar os cancelamentos RII da máquina residual, sem preencher por inferência os dados que ainda não foram transcritos das figuras.
+
+O certificado exige tangle orientado com quatro portos fixos, ordem cíclica dos semiarcos em cada crossing, ramo over/under, sinal orientado, segmentos de arco e bigons vazios. Um par só é RII quando envolve os mesmos dois ramos, delimita bigon vazio, mantém o mesmo ramo over nos dois crossings, tem sinais opostos e pode ser removido sem alterar a fronteira orientada.
+
+Para comparar Z+ e Z−, os pares devem ter identificadores estáveis e uma bijeção que preserve os ramos. Após os cancelamentos, deve restar exatamente um crossing em cada estado; G6 exige que o restante do tangle seja idêntico relativamente à fronteira e que o crossing sobrevivente seja o seed crossing, com sinal invertido entre os estados.
+
+Foi incluída tabela de transcrição com campos ainda desconhecidos marcados explicitamente como “?”. Nenhum crossing foi inventado e nenhum PD externo foi reutilizado. A regra de decisão suspende a homologação se a figura não determinar portos, orientação, over/under ou bigon vazio.
+
+Documento técnico: seção 13 de fundamentals/leitura-direta-G2-e-limites-carmi-cohen-2026-12-17.md. Resultado: protocolo verificável definido; G4–G6 continuam não homologados até preenchimento independente da tabela.

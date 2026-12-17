@@ -4,6 +4,9 @@ on:
   push:
     branches: [main]
     paths:
+      - "scripts/verify_stage583cz3ah7_425_single_edge_sensitivity.py"
+      - "scripts/verify_stage583cz3ah7_427_two_edge_sensitivity.py"
+      - "scripts/verify_stage583cz3ah7_428_pairwise_synergy.py"
       - "scripts/verify_stage583cz3ah7_429_interaction_residuals.py"
       - "scripts/verify_stage583cz3ah7_432_cycle_position_profiles.py"
       - "scripts/verify_stage583cz3ah7_433_directional_residual_profiles.py"

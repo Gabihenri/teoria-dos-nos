@@ -17,7 +17,9 @@ AH456 = AH466.AH456
 
 def _crosses_components(edge, components):
     a, b = edge
-    return any(a in part for part in components) != any(b in part for part in components)
+    a_component = next(i for i, part in enumerate(components) if a in part)
+    b_component = next(i for i, part in enumerate(components) if b in part)
+    return a_component != b_component
 
 
 def verify():

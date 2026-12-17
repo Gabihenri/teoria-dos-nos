@@ -18,7 +18,7 @@ def prefix(n: int, kmax: int) -> int:
 
 def generated_92sets_upper_bound(*counts: int) -> int:
     if len(counts) != SLOTS or min(counts) < 0:
-        raise ValueError("require ninety-one nonnegative counts for sizes 2..91")
+        raise ValueError("require ninety-one nonnegative counts for sizes 2..92")
     q = counts[0]
     a = sum(counts[:-1])
     return counts[-1] + prefix(a, 90) + C(q, 90)
@@ -95,11 +95,11 @@ def main():
     rows=audit_parameters(args.min_m,args.max_m)
     result={
       "stage":"AH.7.152",
-      "ninety_two_set_counting":"A minimal generating subfamily for a 92-set has at most 90 members. If it has 90, all generators are pairs sharing the unique remaining point, hence a star. N92 <= g91 + sum_{r=2}^{90} C(a,r) + C(q,91), a=sum(g2,...,g91), q=g2.",
-      "deficit":"D92>=C(m,91)-sum_{r=2}^{90}(90-r)C(m,r).",
-      "star_exception":"C(q,91), exactly choosing 90 leaves of the star.",
-      "improvement":"D92-D91=C(m,91)-C(m,90)-sum_{r=2}^{90}C(m,r). First positive at m=273; negative at m=272.",
-      "threshold_ratio":{"m269":"-69636379176137975376530828454726512267075110551553751154296363100301/54405518785562804058749142610069314169439099951852663244485591879498160","m270":"243899472402818459108437017444834454532025962491085257164407504021/25908189533366474442971817480643079505537749378508541402972948560960"},
+      "ninety_two_set_counting":"A minimal generating subfamily for a 92-set has at most 90 members. If it has 90, all generators are pairs sharing the unique remaining point, hence a star. N92 <= g92 + sum_{r=2}^{90} C(a,r) + C(q,91), a=sum(g2,...,g91), q=g2.",
+      "deficit":"D92>=C(m,92)-sum_{r=2}^{90}(91-r)C(m,r).",
+      "star_exception":"C(q,91), exactly choosing 91 leaves of the star.",
+      "improvement":"D92-D91=C(m,92)-C(m,91)-sum_{r=2}^{90}C(m,r). First positive at m=273; negative at m=272.",
+      "threshold_ratio":{"m272":"-909199536962316197433296401714994772682778555857450659574721261831921/725177859819418128619848906939558825446232705600647740637452353650556480","m273":"460750743147430750430327732726350743920866710650643635849585136546654931/49402240886758758204127331198995746393175537991208767767569647771757937440"},
       "universal_bound":"mu <= max(2^m-D92,3*2^(m-2)) for m>=273.",
       "audit":rows,
       "scope":"structural combinatorial upper bound and finite integer-parameter audit; no sharpness claim"

@@ -36,3 +36,5 @@ jobs:
           name: borromean-stage583cz3ah7-49-incidence-spectrum
           path: artifacts/borromean_stage583cz3ah7_49_incidence_spectrum.*
           if-no-files-found: error
+
+# Triggered after verifier and tests were committed.

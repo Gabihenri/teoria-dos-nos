@@ -59,3 +59,8 @@ Cinco testes cobrem definição no bordo, identidade da diferença, limiar exaus
 - Commit auditado pela CI final: `6d3a4b511e6f2025a2aa878254c12b5038f6f597`.
 
 Homologação computacional restrita aos cálculos e testes descritos; não demonstra extensão estrutural, atingibilidade, sharpness, optimalidade ou novidade.
+
+## CI de correção da normalização
+- [Execução final](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50010044494) — sucesso; cinco testes, incluindo a identidade normalizada corrigida.
+- Artefato: `ah7284-224set-obstruction` (ID `17094049757`); digest SHA-256: `cde8f0271db4e0a81ea02e816d5e28fe83f700a08bed15e6b75eec4999be312c`.
+- Commit de teste/correção: `52f4cc22955d86836da039832d2d7650ab230afd`.

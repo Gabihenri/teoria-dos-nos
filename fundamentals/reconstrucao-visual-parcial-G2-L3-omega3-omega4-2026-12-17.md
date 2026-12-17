@@ -185,3 +185,18 @@ O verificador `scripts/verify_g2_residual_word_collapse.py` já cobria (L=3,5,7,
 A CI dedicada foi ampliada para executar também essa suíte e para disparar em PRs que alterem o verificador/testes de palavras.
 
 **Interpretação matemática:** isso testa a consequência combinatória da construção descrita na Proposição 5.12(G2): retirar os dois crossings extremos deixa (L-2); a inserção do par RII restaura (L), com (L-1) sinais (s) e um sinal (-s). Não modela a posição planar, os fios, os over/under ou os discos de suporte; logo, não certifica R3/R1/R2.
+
+
+## Resultado da CI ampliada — execução #4
+
+A primeira execução da suíte ampliada (#2) detectou um erro no próprio teste de espelhamento: um identificador textual `nine` havia permanecido em uma expressão Python, gerando `NameError`. O erro foi corrigido para o literal numérico `9`; não era uma falha do algoritmo de colapso.
+
+Na execução #4:
+- 11 testes de prontidão/transcrição passaram;
+- 6 testes de palavras residuais passaram;
+- a verificação do bookkeeping do template passou;
+- a checagem negativa confirmou que o template vazio continua rejeitado em modo completo.
+
+**CI:** run `50158562734`, job `154674969891`, conclusão `success`.
+
+Total: **17 testes automatizados aprovados**. O resultado cobre validação de dados e contabilidade de sinais; não certifica a geometria dos movimentos de Reidemeister.

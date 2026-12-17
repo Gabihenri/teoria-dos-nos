@@ -99,6 +99,26 @@ def validate_surface(surface):
     one_sided = {eid for eid, uses in incidence.items() if len(uses) == 1}
     if set(boundary_edge_occurrences) != one_sided:
         raise ValueError("declared boundary cycles must cover exactly the one-sided face edges")
+
+    # The patch is required to be a connected surface, not a disjoint union.
+    adjacency = {v: set() for v in vertex_set}
+    for u, v in edges.values():
+        adjacency[u].add(v)
+        adjacency[v].add(u)
+    unseen = set(vertex_set)
+    components = 0
+    while unseen:
+        components += 1
+        root = next(iter(unseen))
+        unseen.remove(root)
+        stack = [root]
+        while stack:
+            u = stack.pop()
+            for v in adjacency[u] & unseen:
+                unseen.remove(v)
+                stack.append(v)
+    if components != 1:
+        raise ValueError("input patch must be connected")
     return True
 
 
@@ -207,7 +227,9 @@ def glue_cellulations(A, B, cycle_a, cycle_b, offset=0):
         adjacency[u].add(v)
         adjacency[v].add(u)
     unseen = set(quotient_vertices)
+    components = 0
     while unseen:
+        components += 1
         root = next(iter(unseen))
         unseen.remove(root)
         stack = [root]
@@ -216,10 +238,8 @@ def glue_cellulations(A, B, cycle_a, cycle_b, offset=0):
             for v in adjacency[u] & unseen:
                 unseen.remove(v)
                 stack.append(v)
-    # A connected surface has a connected 1-skeleton; if multiple components
-    # exist, the single-genus output would be misleading.
-    if len(quotient_vertices) and not adjacency:
-        raise ValueError("quotient has no 1-skeleton")
+    if components != 1:
+        raise ValueError("quotient surface is disconnected")
 
     V, E, F = len(quotient_vertices), len(quotient_edges), len(quotient_faces)
     b = len(remaining_boundaries)

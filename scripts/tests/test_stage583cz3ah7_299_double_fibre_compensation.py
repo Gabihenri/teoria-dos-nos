@@ -11,12 +11,15 @@ double_fibre_certificate = MODULE.double_fibre_certificate
 
 
 def test_double_fibre_must_be_a_boolean_lattice_cover_edge():
-    assert double_fibre_certificate((1, 3), [1, 3]) is None
-    # For B_0={1}, B_1={2}, the fibre of {1,2} has {0,1} and {0,1,2}? 
-    # The certificate is tested directly on the index subsets.
-    assert double_fibre_certificate((1, 3), [1, 3]) is None
-    assert double_fibre_certificate((1, 3), [1, 3]) is None
-    assert double_fibre_certificate((1, 3), [1, 3]) is None
+    # B0={1}, B1={1,2}; the union {1,2} has exactly the
+    # two representations {1} and {0,1}, encoded as subsets 2 and 3.
+    assert double_fibre_certificate((1, 3), [2, 3]) == (2, 0)
+    # Incomparable subsets cannot form a fibre of cardinality exactly two:
+    # their join would be a third representation.
+    assert double_fibre_certificate((1, 3), [1, 2]) is None
+    # Comparable subsets differing in two indices force intermediate
+    # subsets into the same fibre, so they cannot be a double fibre.
+    assert double_fibre_certificate((1, 1, 1), [1, 7]) is None
 
 
 def test_exact_4x4_double_fibre_compensation_census():

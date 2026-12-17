@@ -6,7 +6,7 @@
 
 G1 e G2 são argumentos distintos da Proposition 5.12. A transcrição externa existente para G2 não pode ser reutilizada como se descrevesse G1. O molde de dados em `data/carmi_cohen_g1_independent_transcription_L3.template.json` é deliberadamente vazio quanto a crossings, arcos e movimentos.
 
-A figura de G1 nas páginas impressas 41–42 é esquemática. A reinspeção anterior identificou os três padrões pretendidos, mas não extraiu crossing IDs, rotações cíclicas, over/under, sinais, nem a ordem dos movimentos. Esses dados permanecem desconhecidos.
+A figura de G1 nas páginas impressas 41–42 contém os três padrões de redução; a página 42 desenha os resultados esquemáticos. A reinspeção confirma os números de movimentos anunciados no texto: um RII para os tipos I/II e dois RII para o tipo III, seguidos de kinks R1. Os desenhos ainda não foram transcritos em crossing IDs, rotações cíclicas, over/under e diagramas intermediários. Esses dados permanecem desconhecidos até a transcrição.
 
 ## 2. Convenção provisória
 
@@ -34,4 +34,4 @@ Em cada etapa, comparar os quatro portos, a ordem cíclica e a assinatura de ent
 
 Não marcar G1 como certificado até que existam simultaneamente: imagem-fonte legível arquivada com proveniência; transcrição completa e revisável; mapa planar consistente; certificados dos bigons específicos; sequência RII/R1 com diagramas intermediários; comparação explícita dos quatro portos orientados; revisão independente figura→transcrição.
 
-**Bloqueio atual:** falta a imagem-fonte legível incorporada ao material de trabalho. O próximo passo não é inventar um PD, mas obter a página original em resolução adequada e transcrevê-la crossing por crossing.
+**Bloqueio atual:** a imagem-fonte está localizada no PDF (páginas 41–42), mas ainda falta uma transcrição digital revisável e validada figura→dados para L=3. O próximo passo é converter os esquemas da fonte em registros explícitos, mantendo unknown nos detalhes não determinados; não inventar um PD.

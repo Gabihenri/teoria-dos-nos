@@ -55,3 +55,16 @@ Cinco testes cobrem:
 **Verificação computacional pretendida:** coincidência das assinaturas reduzidas algébrica e celular para o grafo concreto de quatro pares de calças.
 
 **Limites:** esta etapa não prova equivalência geral de apresentações, nem implementa um decisor geral de isomorfismo de grupos. O resultado fica restrito ao grafo finito, às superfícies cubicais construídas e às identificações circulares explicitamente verificadas.
+
+
+## Homologação
+
+- [CI 50054817140](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50054817140) — sucesso.
+- Verificador principal aprovado e cinco testes automatizados aprovados.
+- A busca exaustiva das 32 atribuições possíveis de graus de fronteira encontrou a configuração orientável com graus (+1, +1, +1, +1, +1), segundo as parametrizações cíclicas usadas pelo construtor.
+- Grafo: quatro vértices, cinco arestas, posto ciclomático 2 e exatamente dois geradores estáveis (`t1`, `t2`).
+- Quociente: superfície orientável de gênero 2, característica de Euler -4 e duas componentes de fronteira.
+- Posto da abelianização racional: 5.
+- As assinaturas reduzidas das apresentações algébrica e celular coincidiram nos invariantes comparados: cinco geradores, zero relatores após as eliminações unitárias e posto abeliano 5.
+
+**Estado:** AH.7.386 homologada para o grafo concreto de quatro pares de calças e cinco colagens. A busca das orientações foi limitada às 32 escolhas de sinais neste fixture.

@@ -61,4 +61,4 @@ Até que isso seja feito, qualquer conexão com invariantes de nós permanece um
 - `scripts/tests/test_stage583cz3ah7_348_plane_diagram_schema.py`
 - `.github/workflows/verify-stage583cz3ah7-348.yml`
 
-**Estado inicial:** esquema, exemplo e testes registrados; homologação CI pendente.
+**Homologação CI:** execução 50041308799 e execução 50041303124 concluídas com sucesso; job `plane-diagram-schema` aprovado em ambas. Homologação computacional restrita à validação do esquema e do exemplo descritos; não demonstra invariância por Reidemeister nem conexão com a trilha AH.

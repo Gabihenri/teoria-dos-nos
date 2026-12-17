@@ -14,12 +14,14 @@ def test_exact_5x5_noninternal_location_census():
     assert result["family_counts_by_category"] == {
         "cover_external": 151545,
         "external": 157395,
+        "internal": 11085,
         "redundant_cover": 87450,
         "redundant_external": 55760,
     }
     assert result["double_fibre_incidences_by_category"] == {
         "cover_external": 276360,
         "external": 280810,
+        "internal": 12150,
         "redundant_cover": 134920,
         "redundant_external": 81180,
     }

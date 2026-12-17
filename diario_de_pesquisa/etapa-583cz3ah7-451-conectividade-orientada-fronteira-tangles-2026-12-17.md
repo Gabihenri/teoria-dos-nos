@@ -60,9 +60,9 @@ Esse é um teste discriminante: demonstra que a verificação anterior não conf
 ## CI
 
 Execução inicial `50168461109`: falhou por erro de chave na implementação da travessia. O log foi inspecionado e a função corrigida para indexar a continuação pelo rótulo global do semiarco.  
-Execução corrigida `50168573766`: **success**, job `154710236498`. Os 14 testes passaram, incluindo os dois novos testes discriminantes de conectividade e preservação do pareamento na fronteira.  
+Execução corrigida `50168573766`: **success**, job `154710236498`. Os 14 testes iniciais passaram, incluindo os dois novos testes discriminantes de conectividade e preservação do pareamento na fronteira. Em seguida, foi acrescentado um caso sintético com dois crossings para verificar a travessia em cadeia; a CI `50168680709` concluiu com **success**, job `154710599181`, totalizando 15 testes aprovados.  
 A aprovação homologa o verificador sobre os tangles sintéticos; não homologa a transcrição das figuras de Carmi–Cohen.
 
 ## Próximo passo
 
-Após a CI, transcrever um diagrama sintético de dois crossings para testar componentes com mais de um crossing e, em seguida, preencher a transcrição real de G2 para L=3 diretamente das figuras das pp. 45–46 do PDF v1. O primeiro teste de conectividade não deve ser confundido com a transcrição da fonte primária.
+Com o caso sintético de dois crossings aprovado, preencher a transcrição real de G2 para L=3 diretamente das figuras das pp. 45–46 do PDF v1. O teste de conectividade em cadeia não deve ser confundido com a transcrição da fonte primária.

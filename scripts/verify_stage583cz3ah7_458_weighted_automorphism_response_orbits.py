@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """AH.7.458: compare weighted-graph automorphism edge orbits with AH.456 responses."""
+import json
 from collections import defaultdict
 from itertools import permutations
 from pathlib import Path
@@ -160,4 +161,4 @@ def verify():
 
 
 if __name__ == "__main__":
-    print(verify())
+    print(json.dumps(verify(), sort_keys=True))

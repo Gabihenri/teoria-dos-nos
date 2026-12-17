@@ -9,13 +9,13 @@ from pathlib import Path
 def C(n,k):
     return comb(n,k) if n>=k else 0
 
-def generated_14sets_upper_bound(q,t,u,v,w,x,y,z,r,s,h,i):
+def generated_14sets_upper_bound(q,t,u,v,w,x,y,z,r,s,h,i,j):
     """Upper bound for generated 14-sets; the 13-generator case is a star."""
-    counts=(q,t,u,v,w,x,y,z,r,s,h,i)
+    counts=(q,t,u,v,w,x,y,z,r,s,h,i,j)
     if min(counts)<0:
         raise ValueError("generator counts must be nonnegative")
     a=sum(counts)
-    return i + sum(C(a,j) for j in range(2,13)) + C(q,13)
+    return j + sum(C(a,r) for r in range(2,13)) + C(q,13)
 
 def missing_levels_lower_bound(m,*counts):
     """Lower bound on missing subsets in levels 1 through 14."""

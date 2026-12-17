@@ -1,0 +1,26 @@
+name: Explore Stage 583-CZ.3-AH.7.323 Six Residual Labels
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/verify_stage583cz3ah7_323_six_labels_search.py"
+      - "scripts/tests/test_stage583cz3ah7_322_exact_witness.py"
+      - ".github/workflows/explore-stage583cz3ah7-323.yml"
+      - "diario_de_pesquisa/etapa-583cz3ah7-323-search-six-residual-labels-2026-12-17.md"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  bounded-search:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run deterministic search for six labels
+        run: python scripts/verify_stage583cz3ah7_323_six_labels_search.py
+      - name: Regression test prior five-label certificate
+        run: |
+          python -m pip install pytest
+          pytest -q scripts/tests/test_stage583cz3ah7_322_exact_witness.py

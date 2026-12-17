@@ -36,11 +36,12 @@ class TestExactResidualValuePairing(unittest.TestCase):
         self.assertTrue(all(row["exact_joint_value_multiset_equal"] for row in result["comparisons"]))
 
     def test_detects_same_marginals_but_different_joint_values(self):
-        self.records[-1]["mst_cost_interaction"] = 3
+        self.records[-2]["mst_cost_interaction"] = 0
+        self.records[-1]["mst_cost_interaction"] = 1
         result = compare_profiles(self.pairing, self.records)
         self.assertEqual(result["exact_joint_value_multiset_equal_match_count"], 15)
-        self.assertFalse(result["comparisons"][0]["exact_joint_value_multiset_equal"])
-        self.assertTrue(all(row["exact_joint_value_multiset_equal"] for row in result["comparisons"][1:]))
+        self.assertTrue(all(row["exact_joint_value_multiset_equal"] for row in result["comparisons"][:-1]))
+        self.assertFalse(result["comparisons"][-1]["exact_joint_value_multiset_equal"])
 
     def test_preserves_multiplicity(self):
         self.records[3] = dict(self.records[2])

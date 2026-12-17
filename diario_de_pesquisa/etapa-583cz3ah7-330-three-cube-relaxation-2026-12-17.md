@@ -64,3 +64,9 @@ A próxima etapa deve incorporar simultaneamente as fibras completas e as incid�
 O script `scripts/verify_stage583cz3ah7_330_three_cube_relaxation.py` enumera os pares de famílias no cubo, todos os bloqueadores transversais e todas as atribuições ordenadas de três elementos. Três testes verificam as contagens, a distribuição e o contraexemplo explícito.
 
 **Estado:** classificação exaustiva da relaxação combinatória; seis rótulos continuam possíveis nesse modelo abstrato. Nenhuma conclusão nova sobre o máximo global é afirmada.
+
+## 6. CI e correção
+
+A execução inicial [50035155927](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50035155927) executou corretamente o enumerador (23.378 atribuições; máximo seis), mas falhou na coleta do pytest porque o teste importava `scripts` como pacote, embora o repositório não o exponha como pacote Python. O teste foi corrigido para carregar o verificador por caminho com `importlib.util`.
+
+A correção está registrada no commit `f1700c6e39c3ece2549e04261d8524e058144b0a`. **A CI após a correção ainda não foi observada; AH.7.330 permanece pendente de homologação.** O resultado matemático da enumeração foi produzido pelo script antes da etapa de testes, mas a etapa completa não está aprovada.

@@ -77,3 +77,16 @@ Esses itens devem permanecer pendentes ou ser derivados explicitamente a partir 
 - **Ainda não certificado:** transcrição PD detalhada para \(L=3\), sequência de estados intermediários e suporte geométrico ponto a ponto.
 - **Não concluído nesta etapa:** validação integral da prova de G1 ou da isotopia G4.
 
+
+## 6. Cruzamento com a versão HTML oficial do arXiv
+
+Na leitura independente da versão HTML oficial de arXiv:2606.22410v1, a subseção 5.6 confirma textualmente:
+- linhas HTML 1245–1247: os doze estados diretamente redutíveis, a existência de três tipos, a uniformidade em todo estado residual Z, e a sequência RII seguida de kinks R1;
+- linhas 1248–1258: Tipo I, um RII e cadeia R1; seed suavizado, no máximo dois crossings de clasp e no máximo um loop adicional;
+- linhas 1260–1267: Tipo III, dois RII; nenhum crossing de clasp permanece e no máximo um loop adicional;
+- linhas 1252 e 1257: o exterior permanece intacto nos tipos I e II; linha 1263 afirma o mesmo para o tipo III;
+- linhas 1267–1271: fechamento da estimativa uniforme do cap.
+
+A versão HTML substitui os desenhos por marcadores [Uncaptioned image]; portanto, ela fortalece a confirmação textual, mas não acrescenta a informação gráfica necessária para preencher crossing IDs, rotações cíclicas ou filmes PD. A transcrição geométrica continua bloqueada pelo mesmo motivo, sem refutar G1.
+
+**Fonte:** https://arxiv.org/abs/2606.22410, versão HTML oficial, §5.6, linhas HTML 1242–1271.

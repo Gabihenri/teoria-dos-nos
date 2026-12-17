@@ -1,0 +1,21 @@
+name: Verify planar Reidemeister-II bigon certificate
+on:
+  push:
+    paths:
+      - "scripts/verify_planar_rii_bigon.py"
+      - "scripts/tests/test_planar_rii_bigon.py"
+      - ".github/workflows/verify-planar-rii-bigon.yml"
+  pull_request:
+    paths:
+      - "scripts/verify_planar_rii_bigon.py"
+      - "scripts/tests/test_planar_rii_bigon.py"
+      - ".github/workflows/verify-planar-rii-bigon.yml"
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m unittest discover -s scripts/tests -p "test_planar_rii_bigon.py" -v

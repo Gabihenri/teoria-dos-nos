@@ -1,3 +1,4 @@
+- **CI canônica Nielsen AH.7.411/413/416:** run `50166597084` concluída com sucesso; três verificadores aprovados e 7 testes pytest aprovados. Não é certificação geométrica de G2.
 - **G2 readiness — metadados tipados:** validador endurecido para exigir `id`, `over_strand` e `local_disk` como strings não vazias; testes para whitespace, listas e inteiros. CI `50166597110`: 23 readiness + 7 palavra residual + 12 linhagem aprovados. Validação estrutural, não prova geométrica.
 - **Ordem cíclica do bigon RII — regressão adversarial:** commit `55dd07c6`, CI `50166218124`, job `planar-certificate-tests`, 12 testes aprovados; inclui rejeição de reversão cíclica e de rótulos de strands desalinhados. Fixture sintética, não transcrição G2.
 - **Bigon RII — ordem cíclica:** correção do teste de deslocamento cíclico homologada no commit `c4ab6310`, CI run `50164882586`, job `planar-certificate-tests`, sucesso. Validação restrita à fixture sintética; não é transcrição G2.

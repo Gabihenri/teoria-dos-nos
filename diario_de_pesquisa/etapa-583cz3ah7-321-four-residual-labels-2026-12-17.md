@@ -111,17 +111,12 @@ Logo, os quatro rótulos distintos realizados na mesma componente são:
 \[
 \boxed{\{2\},\ \{9\},\ \{2,9\},\ \{2,3,9\}.}
 \]
-Eles formam a cadeia estrita:
-\[
-\{2\}\subsetneq\{9\}\text{?}
-\]
-**Correção de ordem:** os dois conjuntos unitários \(\{2\}\) e \(\{9\}\) são incomparáveis. A relação correta é:
-\[
-\{2\}\subsetneq\{2,9\}\subsetneq\{2,3,9\},
-\qquad
-\{9\}\subsetneq\{2,9\}.
-\]
-Portanto, o poset realizado tem quatro elementos e forma um V invertido com duas folhas incomparáveis, um nível intermediário e um topo. Não é uma cadeia total.
+Os rótulos \\(\\{2\\}\\) e \\(\\{9\\}\\) são incomparáveis. Ambos estão contidos em \\(\\{2,9\\}\\), que está estritamente contido em \\(\\{2,3,9\\}\\):
+\\[
+\\{2\\},\\{9\\}\\subsetneq\\{2,9\\}
+\\subsetneq\\{2,3,9\\}.
+\\]
+Assim, o poset tem quatro elementos: duas folhas incomparáveis, um nível intermediário e um topo. Não é uma cadeia total.
 
 ## 6. Consequência para o limite AH.320
 

@@ -100,8 +100,8 @@ def graph_of_surfaces_presentation(surfaces, gluings, degrees=None):
         u, v = edge["left"], edge["right"]
         left_word = loops[u][edge["left_boundary"]]["word"]
         right_word = loops[v][edge["right_boundary"]]["word"]
-        left_word = AH382._rename_word(left_word, renames[u])
-        right_word = AH382._rename_word(right_word, renames[v])
+        # based_boundary_words already applies the same V{i}_ prefix used
+        # for the vertex presentation generators above.
         right_image = right_word if degree == 1 else AH382._inverse(right_word)
         stable = None
         if index in tree_edges:

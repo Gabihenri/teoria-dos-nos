@@ -3,6 +3,10 @@ on:
   push:
     branches: [main]
     paths:
+      - "scripts/verify_stage583cz3ah7_401_all_graph_tree_maps.py"
+      - "scripts/verify_stage583cz3ah7_402_tree_exchange_graph.py"
+      - "scripts/verify_stage583cz3ah7_404_abelianized_tree_transitions.py"
+      - "scripts/verify_stage583cz3ah7_405_abelianized_nielsen_factorization.py"
       - "scripts/verify_stage583cz3ah7_406_candidate_nielsen_lifts.py"
       - "scripts/verify_stage583cz3ah7_407_bounded_nielsen_search.py"
       - "scripts/verify_stage583cz3ah7_409_symmetric_depth3_nielsen_search.py"

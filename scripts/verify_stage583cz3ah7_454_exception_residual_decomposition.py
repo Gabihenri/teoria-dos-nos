@@ -55,7 +55,7 @@ def decompose(row, baseline_secondary, exchanged, companion):
     }
 
 def verify():
-    pair_result, residual_result = AH428.verify(), AH429.verify()
+    pair_result = AH428.verify()
     baseline = int(pair_result["baseline"]["secondary_minimum"])
     raw = {}
     for row in pair_result["records"]:
@@ -68,11 +68,17 @@ def verify():
             raise AssertionError("duplicate raw signed scenario")
         raw[edges][key] = row
     residuals = {}
-    for row in residual_result["records"]:
+    for row in pair_result["records"]:
         edges = pair_key(row["edges"])
         if edges in raw:
             exchanged = EDGE_01 if EDGE_01 in edges else EDGE_23
-            residuals[(edges, scenario_key(row, exchanged, COMPANION))] = int(row["secondary_interaction"])
+            key = scenario_key(row, exchanged, COMPANION)
+            residuals[(edges, key)] = AH429.interaction_residual(
+                int(row["pair_secondary_minimum"]),
+                int(row["isolated_a"]["secondary_minimum"]),
+                int(row["isolated_b"]["secondary_minimum"]),
+                baseline,
+            )
     left_key, right_key = pair_key([EDGE_01, COMPANION]), pair_key([EDGE_23, COMPANION])
     if len(raw.get(left_key, {})) != 4 or len(raw.get(right_key, {})) != 4:
         raise AssertionError("exceptional pair must expose four scenarios on each side")

@@ -21,3 +21,11 @@ Teorema demonstrado analiticamente neste registro. Verificação de implementaç
 
 ## Limites de interpretação
 A generalização é uma técnica de codificação de vetores inteiros finitos. Não implica compressão: o inteiro codificado pode exigir tantos ou mais bits que a representação original, dependendo dos limites e do formato. Não é, por si, um invariante de nó ou link.
+
+
+## Homologação computacional
+
+- Workflow: [50125314720](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50125314720) — concluído com sucesso.
+- Job `mixed-radix`: todas as etapas concluídas, incluindo verificador, publicação do resumo, upload do artefato e testes unitários.
+- Artefato: `ah496-mixed-radix`, ID `17150630147`, SHA-256 `ac397bcd557d5a12c5d846f7f600be5ef60af7ab878349173974482ec415f28c`.
+- Homologação restrita à implementação, aos casos finitos enumerados e aos testes definidos; a prova geral é analítica e não depende da CI.

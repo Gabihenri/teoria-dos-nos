@@ -165,3 +165,16 @@ O verificador enumera as 1024 representações, refaz todas as fibras, verifica 
 5. Procurar redução da testemunha 10×10 por simetrias e remoção de geradores/elementos.
 
 A conjectura de Hall/P≥D e a conjectura principal permanecem abertas.
+
+
+## 9. Auditoria da CI e correção
+
+A primeira execução do workflow encontrou uma falha no verificador: a lista esperada de arestas estava correta como conjunto, mas não estava na mesma ordem lexicográfica produzida pelo enumerador. Não era uma falha matemática da testemunha. A constante foi corrigida para:
+\[
+(66,82),(66,322),(82,338),(96,112),(322,338).
+\]
+O verificador foi executado novamente no commit 637d4ddb4a45afe8cb03479aa007de952e4132aa.
+
+**CI corrigida:** execução 50029427551, sucesso. Tanto a etapa de certificado exato quanto os testes unitários terminaram com sucesso.
+
+Workflow de rechecagem: .github/workflows/verify-stage583cz3ah7-316-corrected.yml.

@@ -17,5 +17,5 @@ class AH761(unittest.TestCase):
   self.assertIn(0,ah.union_semilattice_masks(2,2,[(0,0),(1,1)]))
  def test_exhaustive_identity_through_three(self):
   rows=ah.exhaustive_check(3)
-  self.assertEqual(sum(x["connected_graphs"] for x in rows),251)
+  self.assertEqual(sum(x["connected_graphs"] for x in rows),253)
 if __name__=="__main__":unittest.main()

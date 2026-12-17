@@ -35,3 +35,21 @@ Pendente de CI, inspeção do artefato e testes unitários.
 ## Escopo
 
 Estatística combinatória das trocas válidas de árvores geradoras no grafo auxiliar; não é invariante de nó ou enlace nem distribuição probabilística.
+
+
+## Resultado homologado
+
+**Homologada** na CI \`50122299693\`: [execução](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50122299693). O censo de 828.696 trocas válidas e oito classes confirmou:
+- 348 pares distintos no suporte conjunto, somados por classe;
+- 120 diferenças distintas no suporte projetado, somadas por classe;
+- excesso de 228 ocorrências de suporte colapsadas pela projeção;
+- 88 fibras (classe, diferença) contendo mais de um par distinto;
+- fibra máxima com cinco pares distintos.
+
+Exemplo concreto, na classe \`(1,0,1,4)\), a diferença zero recebe os pares \`(2,2),(3,3),(4,4),(5,5),(6,6)\`. A função de Laurent agrega esses cinco monômios em um único coeficiente de \(t^0\), perdendo a localização bivariada, embora preserve a multiplicidade total.
+
+O artefato \`ah490-laurent-projection-information-loss\` foi baixado e inspecionado; todos os três testes unitários passaram.
+
+## Conclusão
+
+A especialização de Laurent não é injetiva sobre os polinômios bivariados observados: ela preserva os totais por diferença \(d=X-Y\), mas não determina em geral a distribuição conjunta. Resultado estritamente combinatório do grafo auxiliar, sem interpretação como invariante topológico ou lei probabilística.

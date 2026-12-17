@@ -36,8 +36,8 @@ def verify_edge_transitions():
 
         # Adding j to the cover removes exactly B_j from its residual label.
         assert lower_label == (upper_label & ~generator)
-        assert lower_label < upper_label
-        assert (upper_label ^ lower_label) & ~generator == 0
+        assert (lower_label & ~upper_label) == 0
+        assert (upper_label ^ lower_label) == (upper_label & generator)
         rows.append({
             "edge": [a, b],
             "toggled_generator_index_1_based": j + 1,

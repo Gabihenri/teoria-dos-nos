@@ -31,6 +31,17 @@ class G2ResidualWordTests(unittest.TestCase):
         self.assertEqual(minus["residual_word"], "--------+")
         self.assertEqual(plus["opposite_sign_count"], minus["opposite_sign_count"])
 
+    def test_source_figure_order_is_reverse_of_append_order(self):
+        # The verifier appends the RII pair at the right end. The L=3
+        # source figure writes the same linear word from the opposite end.
+        for sign in ("+", "-"):
+            for length in range(3, 32, 2):
+                with self.subTest(sign=sign, length=length):
+                    result = G2Collapse(sign, (sign,) * length).verify()
+                    word = tuple(result["residual_word"])
+                    self.assertEqual(tuple(reversed(word)),
+                                     (("-" if sign == "+" else "+"),) + (sign,) * (length - 1))
+
     def test_even_length_is_rejected(self):
         with self.assertRaises(ValueError):
             G2Collapse("+", ("+",) * 4)

@@ -18,11 +18,28 @@ def _load(name, filename):
 AH429 = _load("ah7445_429", "verify_stage583cz3ah7_429_interaction_residuals.py")
 AH420 = _load("ah7445_420", "verify_stage583cz3ah7_420_mst_cycle_profiles.py")
 AH421 = _load("ah7445_421", "verify_stage583cz3ah7_421_lexicographic_mst_selection.py")
-# Share and memoize the expensive AH.420 profile computation across the AH.421
-# selector, the alternative-tree lookup, and the unit tests in this process.
+
+# Unify the dependency graph loaded transitively by AH.429 -> AH.428 ->
+# AH.425/AH.427. Without this wiring, the same AH.411/AH.414 inputs and the
+# same exhaustive perturbation censuses are recomputed by duplicate module
+# instances. The shared objects preserve the exact algorithms and outputs.
+AH428 = AH429.AH428
+AH428.AH425.AH420 = AH420
+AH428.AH425.AH421 = AH421
+AH428.AH427.AH425 = AH428.AH425
+AH428.AH427.AH420 = AH420
+AH428.AH427.AH421 = AH421
 AH421.AH420 = AH420
+
+# Memoize deterministic, expensive stages for the lifetime of this process.
+# In particular AH.425 and AH.427 are each consumed by AH.428, while AH.420
+# feeds both the selector and the alternative-tree lookup.
 AH420.verify = lru_cache(maxsize=1)(AH420.verify)
 AH421.verify = lru_cache(maxsize=1)(AH421.verify)
+AH428.AH425.verify = lru_cache(maxsize=1)(AH428.AH425.verify)
+AH428.AH427.verify = lru_cache(maxsize=1)(AH428.AH427.verify)
+AH428.verify = lru_cache(maxsize=1)(AH428.verify)
+AH429.verify = lru_cache(maxsize=1)(AH429.verify)
 VERTICES = tuple(range(8))
 
 

@@ -30,6 +30,76 @@ def _baseline():
     return vertices, weights, base, selected_base
 
 
+def _precompute_tree_response(vertices, weights):
+    """Precompute exact primary and secondary scores plus edge sensitivities.
+
+    Changing one edge weight by delta changes a tree cost by delta iff the
+    edge belongs to the tree. Its fundamental-cycle aggregate changes by
+    delta times the number of fundamental cycles containing that edge.
+    """
+    edge_pairs = tuple(sorted(weights))
+    trees = AH425._spanning_tree_edge_sets(tuple(vertices), edge_pairs)
+    records = []
+    for tree in trees:
+        tree_set = set(tree)
+        adjacency = {vertex: [] for vertex in vertices}
+        for a, b in tree:
+            weight = weights[(a, b)]
+            adjacency[a].append((b, weight))
+            adjacency[b].append((a, weight))
+        secondary = 0
+        coefficients = {edge: 0 for edge in edge_pairs}
+        for chord, chord_weight in weights.items():
+            if chord in tree_set:
+                continue
+            path, route_cost = AH420._tree_path(adjacency, chord[0], chord[1])
+            secondary += route_cost + chord_weight
+            coefficients[chord] += 1
+            for a, b in zip(path, path[1:]):
+                coefficients[tuple(sorted((a, b)))] += 1
+        records.append({
+            "tree": tree,
+            "primary": sum(weights[edge] for edge in tree),
+            "secondary": secondary,
+            "coefficients": coefficients,
+        })
+    return records
+
+
+def _enumerate_perturbation(vertices, weights, records, edge, delta):
+    changed_weight = weights[edge] + delta
+    candidates = [
+        (record["primary"] + (delta if edge in record["tree"] else 0), record)
+        for record in records
+    ]
+    minimum = min(cost for cost, _ in candidates)
+    mst_records = [record for cost, record in candidates if cost == minimum]
+    scored = [
+        (record["secondary"] + delta * record["coefficients"][edge], record)
+        for record in mst_records
+    ]
+    secondary = min(score for score, _ in scored)
+    winners = [record["tree"] for score, record in scored if score == secondary]
+
+    # Independent direct recomputation guards the sensitivity identity.
+    changed = dict(weights)
+    changed[edge] = changed_weight
+    for score, record in scored:
+        direct = AH425._cycle_score(vertices, changed, record["tree"])
+        if score != direct:
+            raise AssertionError(
+                f"secondary sensitivity mismatch for edge {edge}, delta {delta}"
+            )
+    return {
+        "mst_cost": minimum,
+        "mst_count": len(mst_records),
+        "secondary_minimum": secondary,
+        "secondary_minimizer_count": len(winners),
+        "selected_trees": [[list(pair) for pair in tree] for tree in winners],
+        "all_secondary_scores": sorted(score for score, _ in scored),
+    }
+
+
 def _tree_signature(row):
     return tuple(sorted(
         tuple(sorted(tuple(map(int, edge)) for edge in tree))

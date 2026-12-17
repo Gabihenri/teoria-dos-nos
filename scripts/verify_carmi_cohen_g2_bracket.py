@@ -148,3 +148,5 @@ def main() -> None:
 
 if __name__ == "__main__":
     main()
+
+# Audit status: arithmetic reproduced from the three supplied PD codes.

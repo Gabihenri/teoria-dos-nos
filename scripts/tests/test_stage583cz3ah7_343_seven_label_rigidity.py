@@ -35,4 +35,4 @@ def test_canonical_labels_are_all_nonempty_subsets(result):
 
 def test_essential_graph_is_punctured_three_cube(result):
     assert result["essential_graph_edge_count"] == 9
-    assert result["essential_graph_degree_sequence"] == [2, 2, 2, 2, 2, 3, 3]
+    assert result["essential_graph_degree_sequence"] == [2, 2, 2, 3, 3, 3, 3]

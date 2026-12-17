@@ -91,3 +91,7 @@ O verificador enumera todos os multiconjuntos de cinco geradores não vazios, ca
 **Identidade geral:** o déficit \(2^m-\mu\) é a soma dos excessos de cardinalidade das fibras não vazias.
 
 **Em aberto:** obter uma estimativa inferior estrutural para esse excesso a partir de \(C_4\), conectividade e cobertura, em dimensão arbitrária. Nenhuma prova geral foi estabelecida nesta etapa.
+
+## 7. CI e homologação
+
+A execução [\`50015863027\`](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50015863027) foi concluída com sucesso. O censo completo, o histograma de \(\mu\), a partição dos 315 extremizadores e os testes unitários foram aprovados. Isso homologa a reprodutibilidade computacional dos dados desta etapa, não a conjectura em dimensão arbitrária.

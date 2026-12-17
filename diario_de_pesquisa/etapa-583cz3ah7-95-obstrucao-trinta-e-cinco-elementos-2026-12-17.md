@@ -1,7 +1,7 @@
 # Etapa 583-CZ.3-AH.7.95 — obstrução no nível dos conjuntos de trinta e cinco elementos
 
 **Data:** 17/12/2026  
-**Estado:** LIMITE ESTRUTURAL FORMULADO; TESTES E AUDITORIA IMPLEMENTADOS; CI PENDENTE.
+**Estado:** HOMOLOGADA — CI concluída com sucesso.
 
 ## 1. Lema estrutural
 
@@ -102,4 +102,4 @@ A auditoria finita verifica a desigualdade agregada nos parâmetros examinados; 
 - `.github/workflows/verify-stage583cz3ah7-95.yml`
 - Certificado: `artifacts/ah795-35set-obstruction.json`
 
-**Conclusão provisória:** a exceção de 34 geradores é uma estrela de 34 pares; o déficit melhora AH.7.94 pela primeira vez em m=102. Homologação aguarda a CI.
+**Homologação CI:** workflow run `49954212644`, conclusão `success`; seis testes, auditoria paramétrica e upload aprovados. Foram auditados 26.320.320 vetores (m=6: 3.838.380; m=7: 22.481.940). Artefato `17071011677`, digest SHA-256 do pacote ZIP `d89f08d2c2ba51671e45619e52301a677807fffbaa20a8e4c8af273bdc802457`.\n\n**Conclusão:** a exceção de 34 geradores é uma estrela de 34 pares; o déficit melhora AH.7.94 pela primeira vez em m=102. Etapa homologada. Ressalva: a CI valida a implementação e a auditoria paramétrica finita, não substitui a prova estrutural geral nem demonstra sharpness.

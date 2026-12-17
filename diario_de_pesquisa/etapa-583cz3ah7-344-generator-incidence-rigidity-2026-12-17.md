@@ -42,13 +42,7 @@ A matriz de incidência (linhas = elementos de (B_4), colunas = (B_1,B_2,B_3)) �
 end{pmatrix}.
 ]
 
-A fibra inferior exata ({7,15}) fornece uma segunda propriedade independente: cada um dos três geradores da base é indispensável. Seus testemunhos privados são:
-[
-B_1\setminus(B_2cup B_3)={4},quad
-B_2\setminus(B_1cup B_3)={5},quad
-B_3\setminus(B_1cup B_2)={6}.
-]
-Na testemunha, esses três testemunhos são distintos e estão fora de (B_4). A condição geral de indispensabilidade garante testemunhos privados, mas não garante, sem hipótese adicional, que estejam fora de (B_i); essa propriedade exterior é apenas observada nesta família.
+A fibra inferior exata \\(\\{7,15\\}\\) fornece uma segunda propriedade independente: cada um dos três geradores da base é indispensável. Os conjuntos de elementos privados são, respectivamente, \\(\\{1,4\\},\\{2,5\\},\\{3,6\\}\\). Podemos escolher os testemunhos \\({4},{5},{6}\\), todos fora de \\(B_4\\). A condição geral de indispensabilidade garante testemunhos privados, mas não garante, sem hipótese adicional, que estejam fora de \\(B_i\\); essa propriedade exterior é observada nesta família.
 
 ## 4. Resultado
 
@@ -62,7 +56,7 @@ A tradução fornece um alvo concreto para uma obstrução futura: demonstrar qu
 
 ## 5. Verificação computacional
 
-O verificador recalcula as interseções, a partição de (B_4), a matriz de incidência, os testemunhos privados e a fibra inferior por enumeração dos (2^{10}=1024) subconjuntos de geradores. Quatro testes cobrem esses certificados.
+O verificador recalcula as interseções, a partição de (B_4), a matriz de incidência, os testemunhos privados escolhidos fora de \\(B_4\\) e a fibra inferior por enumeração dos (2^{10}=1024) subconjuntos de geradores. Quatro testes cobrem esses certificados.
 
 **Limite epistemológico:** o certificado confirma a estrutura da testemunha explícita. A implicação para famílias arbitrárias depende de a representação por três bloqueadores de AH.7.343 ser válida. Não se declara ainda uma obstrução geométrica nem uma classificação geral.
 

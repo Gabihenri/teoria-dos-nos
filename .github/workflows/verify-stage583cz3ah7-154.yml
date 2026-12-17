@@ -1,4 +1,4 @@
-name: Verify Stage 583-CZ.3-AH.7.154 94-Set Obstruction
+name: Verify Stage 583-CZ.3-AH.7.154 94-Set Obstruction (exact audit)
 on:
   push:
     branches: [main]

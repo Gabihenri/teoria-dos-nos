@@ -1,9 +1,15 @@
 import unittest
 
-from scripts.verify_carmi_cohen_residual_degree import residual_polynomial, summary
+from scripts.verify_carmi_cohen_residual_degree import residual_polynomial, smoothing_correction, summary
 
 
 class ResidualDegreeAuditTests(unittest.TestCase):
+    def test_skein_smoothing_term(self):
+        self.assertEqual(
+            smoothing_correction(),
+            {2: 1, 4: -1, 6: 1, 8: -1},
+        )
+
     def test_reported_degrees_and_leading_coefficients(self):
         for L, degree in ((1, 7), (3, 11), (5, 15), (23, 51)):
             with self.subTest(L=L):

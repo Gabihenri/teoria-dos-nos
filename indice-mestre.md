@@ -1,5 +1,5 @@
 - AH.7.493 — custo ideal das chaves em largura fixa: 8 bits por par bivariado contra 7 bits por chave radix no suporte observado; economia de 348 bits (43,5 bytes equivalentes), sem alegar redução em arquivos/formatos; CI pendente.
-- AH.7.492 — codificação univariada reversível por radix `F(q,q^B)`, com `B>max X`; decodificação por divisão euclidiana, sem colisões e sem redução garantida do número de coeficientes; CI pendente.
+- AH.7.492 — **homologada** na CI `50123266757`: 828.696 trocas válidas, 348 chaves, `B=10`, expoente máximo 93, decodificação e multiplicidades preservadas sem colisões; artefato inspecionado e testes aprovados.
 - AH.7.491 — **homologada** na CI `50122885177`: testemunha explícita de dois polinômios bivariados distintos com a mesma projeção Laurent; 88 fibras multivaloradas, máximo de cinco pares; artefato baixado e três testes aprovados.
 - AH.7.490 — **homologada** na CI `50122299693`: a projeção Laurent colapsa 348 pares de suporte em 120 diferenças; 88 fibras multivaloradas, máximo de cinco pares por fibra; artefato e três testes inspecionados.
 - AH.7.489 — **homologada** na CI `50121774573`: 828.696 trocas válidas, oito classes e 348 pares distintos no suporte bivariado; histogramas completos obedecem `F_reverso(z,w)=F_original(w,z)`.

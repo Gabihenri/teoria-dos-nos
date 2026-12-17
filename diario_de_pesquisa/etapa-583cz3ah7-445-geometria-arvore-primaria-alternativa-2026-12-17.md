@@ -76,7 +76,7 @@ Esta alteração ainda precisa de validação integral pela CI. Não constitui, 
 
 ## Resultado integral da reclassificação — validação independente
 
-As execuções dos commits anteriores concluíram com sucesso o cálculo integral e os quatro testes unitários: CIs `50088668252` (commit `46aa731`) e `50088660958` (commit `7f875d47`). A execução original `50087993727` também concluiu com sucesso os mesmos passos. A CI da otimização de compartilhamento de dependências (`50089372922`, commit `568a7fb`) permanece em andamento; trata-se de validação operacional adicional, não de requisito para os resultados já homologados.
+As execuções dos commits anteriores concluíram com sucesso o cálculo integral e os quatro testes unitários: CIs `50088668252` (commit `46aa731`) e `50088660958` (commit `7f875d47`). A execução original `50087993727` também concluiu com sucesso os mesmos passos. A CI da otimização de compartilhamento de dependências (`50089372922`, commit `568a7fb`) concluiu com sucesso; trata-se de validação operacional adicional, não de requisito para os resultados já homologados.
 
 A reclassificação produziu:
 
@@ -103,4 +103,4 @@ A conclusão é deliberadamente limitada: a igualdade das tabelas agregadas não
 
 ## Homologação da AH.7.445
 
-**Homologada** quanto à reclassificação científica e aos testes: execução `50088668252` (commit `46aa731d1292285872bd2e94adb61ed1d8337b5c`), com cálculo integral aprovado e quatro testes aprovados. As execuções `50088660958` e `50087993727` também terminaram com sucesso. A otimização adicional de compartilhamento de módulos (`568a7fb5c899118d861958681eafd75f3b677de0`) segue em validação na execução `50089372922`; não se confunde com a homologação dos resultados da AH.7.445.
+**Homologada** quanto à reclassificação científica e aos testes: execução `50088668252` (commit `46aa731d1292285872bd2e94adb61ed1d8337b5c`), com cálculo integral aprovado e quatro testes aprovados. As execuções `50088660958` e `50087993727` também terminaram com sucesso. A otimização adicional de compartilhamento de módulos (`568a7fb5c899118d861958681eafd75f3b677de0`) também foi validada com sucesso na execução `50089372922`, incluindo cálculo integral e testes unitários; não alterou a conclusão científica.

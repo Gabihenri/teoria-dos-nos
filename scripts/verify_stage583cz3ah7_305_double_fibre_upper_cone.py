@@ -17,6 +17,14 @@ def connected(generators):
     return seen == (1 << len(generators)) - 1
 
 
+def union_of_subset(generators, subset):
+    union = 0
+    for i, generator in enumerate(generators):
+        if subset >> i & 1:
+            union |= generator
+    return union
+
+
 def fibres_of(generators):
     fibres = {}
     for subset in range(1 << len(generators)):

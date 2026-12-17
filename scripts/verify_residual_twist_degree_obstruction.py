@@ -30,6 +30,31 @@ def shift_x(poly: PolyX, amount: int, scale: int = 1) -> PolyX:
                   for degree, coefficient in poly.items()})
 
 
+def multiply_x(a: PolyX, b: PolyX) -> PolyX:
+    out: PolyX = {}
+    for da, ca in a.items():
+        for db, cb in b.items():
+            degree = da + db
+            out[degree] = out.get(degree, 0) + ca * cb
+    return clean(out)
+
+def seed_smoothing_polynomial() -> PolyX:
+    return {-1: -1, 5: -1}
+
+def skein_defect() -> PolyX:
+    return multiply_x({1: 1, -1: -1}, seed_smoothing_polynomial())
+
+def verify_seed_skein_identity() -> bool:
+    lhs = add_x(shift_x({2: 1, 6: 1, 8: -1}, -2), {2: -1})
+    return lhs == skein_defect()
+
+def verify_residual_skein_identity(length: int) -> bool:
+    if length < 3 or length % 2 == 0:
+        raise ValueError('length must be an odd integer at least 3')
+    current = residual_jones_polynomial(length)
+    previous = residual_jones_polynomial(length - 2)
+    lhs = add_x(shift_x(current, -2), shift_x(previous, 2), scale=-1)
+    return lhs == skein_defect()
 def residual_jones_polynomial(length: int) -> PolyX:
     """Return V_L from V_1 and V_L=x^4 V_{L-2}+C for odd L."""
     if length < 1 or length % 2 == 0:

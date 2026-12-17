@@ -46,4 +46,4 @@ A implementação também testa mudanças arbitrárias na orientação-base de a
 - `scripts/tests/test_stage583cz3ah7_370_oriented_cellular_sewing.py`
 - `.github/workflows/verify-ah7-370-oriented-cellular-sewing.yml`
 
-**Estado:** implementação e testes submetidos; CI e revisão matemática pendentes.
+**CI homologada:** execução GitHub Actions `50187720740` concluída com sucesso; verificador principal aprovado e 11 testes passaram em 0,12 s. A homologação limita-se ao escopo computacional declarado; revisão matemática e integração à `main` continuam pendentes.

@@ -135,4 +135,27 @@ def verify():
 
 
 if __name__ == "__main__":
-    print(verify())
+    result = verify()
+    print({
+        "selected_pairs": result["selected_pairs"],
+        "valid_scenarios": result["valid_scenarios"],
+        "geometry_summaries": result["geometry_summaries"],
+        "pair_profiles": [
+            {
+                "edges": row["edges"],
+                "geometry": row["geometry"],
+                "valid_direction_scenarios": row["valid_direction_scenarios"],
+                "nonzero_direction_scenarios": row["nonzero_direction_scenarios"],
+                "directional_residuals": [
+                    {
+                        "direction": item["direction"],
+                        "mst_cost_interaction": item["mst_cost_interaction"],
+                        "secondary_interaction": item["secondary_interaction"],
+                    }
+                    for item in row["directional_scenarios"]
+                ],
+            }
+            for row in result["pair_profiles"]
+        ],
+        "scope": result["scope"],
+    })

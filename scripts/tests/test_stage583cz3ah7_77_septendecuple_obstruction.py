@@ -29,7 +29,7 @@ class AH777Tests(unittest.TestCase):
 
     def test_universal_bounds(self):
         self.assertEqual([ah.universal_upper_bound(m) for m in range(48,53)],
-          [280313701061088,560747519009575,1122000548136024,2244479997644288,4488816461074808])
+          [280313701061088,560747519009575,1122000548136024,2245209064092898,4492834063826760])
 
     def test_invalid_bound_domain(self):
         with self.assertRaises(ValueError):

@@ -48,3 +48,5 @@ Workflow consolidado `50068793624` concluído com sucesso. O verificador da AH.7
 **Conclusão:** para a base de ciclos fundamentais calculada na AH.412, a composição dos mapas canônicos de aresta, usando sequências inversas exatas quando a aresta é percorrida ao contrário, atua trivialmente sobre a tupla canônica inicial em todos os onze ciclos. Trata-se de uma certificação explícita de relações de ciclo para este grafo finito e estas bases; não é uma apresentação do grupo completo de automorfismos nem um teorema geral de grupos de classes de mapeamento.
 
 A execução de CI `50069079814` foi iniciada posteriormente para revalidar a otimização dos testes com cache por módulo; seu resultado ainda deve ser consultado separadamente.
+
+A revalidação posterior `50069079814` também passou com sucesso após a otimização de cache nos testes. O workflow específico AH.413 `50069079944` também concluiu com sucesso.

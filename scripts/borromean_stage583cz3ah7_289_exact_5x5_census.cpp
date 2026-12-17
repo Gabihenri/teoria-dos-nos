@@ -26,6 +26,14 @@ bool connected(const Rows& a){
     }
     return seen==FULL;
 }
+int four_cycle_count(const Rows& a){
+    int total=0;
+    for(int i=0;i<M;i++) for(int j=i+1;j<M;j++){
+        int n=__builtin_popcount((unsigned)(a[i]&a[j]));
+        total += n*(n-1)/2;
+    }
+    return total;
+}
 int union_count(const Rows& a){
     int unions[1<<M]; unions[0]=0;
     uint32_t seen=1u; // empty union is represented by bit zero
@@ -65,7 +73,9 @@ int cycle_mu(){
 int main(){
     uint64_t total=1;
     for(int i=0;i<M;i++) total*=FULL;
-    uint64_t admissible=0, maximizers=0; int max_mu=-1;
+    uint64_t admissible=0, maximizers=0, linear_families=0;
+    map<int,uint64_t> linear_mu_histogram;
+    int max_mu=-1;
     map<uint64_t,uint64_t> classes;
     Rows a{};
     for(a[0]=1;a[0]<=FULL;a[0]++)
@@ -76,6 +86,10 @@ int main(){
         if(!connected(a)) continue;
         ++admissible;
         int v=union_count(a);
+        if(four_cycle_count(a)==0){
+            ++linear_families;
+            ++linear_mu_histogram[v];
+        }
         if(v>max_mu){
             max_mu=v; maximizers=0; classes.clear();
         }

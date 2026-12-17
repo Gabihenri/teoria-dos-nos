@@ -68,8 +68,16 @@ def aggregate_by_component(edge_profiles, components):
 def verify():
     support = AH436.verify()
     incidence = AH437.verify()
+    kind_by_edge = {
+        tuple(row["edge"]): row["kind"]
+        for row in support["edge_incidence_counts"]
+    }
+    enriched_profiles = [
+        {**row, "kind": kind_by_edge[tuple(row["edge"])]}
+        for row in incidence["edge_profiles"]
+    ]
     components = aggregate_by_component(
-        incidence["edge_profiles"], support["support_graph_components"]
+        enriched_profiles, support["support_graph_components"]
     )
     if sum(row["nonzero_scenario_incidence"] for row in components) != 30:
         raise AssertionError("expected 30 edge-attributed scenario incidences")

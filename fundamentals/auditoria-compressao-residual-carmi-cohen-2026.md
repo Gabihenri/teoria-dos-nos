@@ -153,3 +153,13 @@ A leitura também exige corrigir a contabilidade do teto:
 Logo, o número 22 não é um teto universal: depende de um valor específico de (B_{host}). Se o host é obtido suavizando um crossing do diagrama original, n diminui em um e o número de componentes aumenta em um, de modo que o cap cai em dois. A comparação anterior grau 51 > teto 22 foi insuficientemente justificada sem reconstruir o host suavizado e conferir as hipóteses do teorema.
 
 A objeção residual permanece aberta, mas não homologada. G2 permanece sob auditoria, sem falha demonstrada. Documento detalhado: `fundamentals/leitura-direta-G2-e-limites-carmi-cohen-2026-12-17.md`.
+
+## 11. Errata: definição exata de Bhost e alcance da objeção residual
+
+A seção 10 continha uma correção incorreta ao afirmar que (B_{host}) era calculado após suavizar o seed. A seção 5.1.1 do manuscrito diz expressamente que o pre-planting host shadow conta o seed crossing. Assim, para o host trevo mínimo (n=3, ℓ=1), (B_{host}=9), (widehat B=20), e Lemma 5.8 dá o cap residual 22 (vanishing para (r>22)). Não se deve substituir n por n−1 neste cálculo.
+
+A objeção de grau de Barnett tem o escopo correto descrito em sua revisão: a combinação universal de Proposition 5.12, Theorem 5.6 e Lemma 5.8 prediz grau residual no máximo 22 para o cubo residual inteiro no host de três cruzamentos. O cálculo fornecido para a família marcada dá grau (2L+5), portanto 51 em L=23. A hipótese posterior de Theorem 5.10 sobre vanishing do host não é necessária para esta objeção, pois ela já atinge a conclusão do Lema 5.8.
+
+**Limite epistemológico:** nós reproduzimos a aritmética da recorrência e a mudança de base, mas a derivação geométrica da recorrência e a identificação do estado (K_{23}) como vértice all-positive do cubo residual ainda precisam ser refeitas independentemente a partir do diagrama marcado. Logo, temos uma objeção algébrica condicional séria, não uma refutação já homologada de toda a prova.
+
+A fonte externa de revisão identifica separadamente uma possível falha em G2 (mudança dos quatro clasp signs e reversão da orientação do componente fechado). Nosso verificador de bracket reproduz os polinômios para os PDs fornecidos por essa auditoria, mas ainda não derivamos independentemente esses PDs das figuras. Assim, G2 também permanece como objeção externa específica sob conferência, não como falha estabelecida por nossa reconstrução.

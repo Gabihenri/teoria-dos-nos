@@ -47,3 +47,8 @@ A afirmação é combinatória, condicionada à troca e à rotulagem dos três c
 ## Homologação
 
 Pendente de cálculo, artefato, testes e CI verde.
+
+
+## Correção após a primeira CI
+
+A primeira execução revelou que o teste ainda esperava as 1.860.912 configurações históricas, embora o verificador já selecionasse apenas as trocas conectadas. O teste foi corrigido para o censo de **828.696 trocas válidas**, com histograma simétrico entre valores positivos e negativos e 112.552 casos nulos. O verificador agora também checa explicitamente que cada (T-f+g) tem ( |V|-1 ) arestas e é conexo. A nova execução da CI está pendente.

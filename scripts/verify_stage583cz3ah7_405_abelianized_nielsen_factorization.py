@@ -55,28 +55,57 @@ def _factor_row_operations(matrix):
     a = [row[:] for row in matrix]
     n = len(a)
     operations = []
+
+    def swap_rows(i, j):
+        a[i], a[j] = a[j], a[i]
+        operations.append({"kind": "swap", "i": i, "j": j})
+
+    def add_row(target, source, multiple):
+        a[target] = [
+            x + multiple * y for x, y in zip(a[target], a[source])
+        ]
+        operations.append({
+            "kind": "add", "target": target,
+            "source": source, "multiple": multiple
+        })
+
     for col in range(n):
         pivot = next((r for r in range(col, n) if a[r][col] != 0), None)
         if pivot is None:
             raise ValueError("matrix is singular")
         if pivot != col:
-            a[col], a[pivot] = a[pivot], a[col]
-            operations.append({"kind": "swap", "i": col, "j": pivot})
+            swap_rows(col, pivot)
+
+        # Euclidean row operations produce gcd(entries in this column) in pivot.
+        changed = True
+        while changed:
+            changed = False
+            for row in range(col + 1, n):
+                if a[row][col] == 0:
+                    continue
+                quotient = a[row][col] // a[col][col]
+                add_row(row, col, -quotient)
+                if a[row][col] != 0:
+                    swap_rows(col, row)
+                    changed = True
+                    break
+
         if a[col][col] == -1:
             a[col] = [-x for x in a[col]]
             operations.append({"kind": "sign", "i": col})
         elif a[col][col] != 1:
-            raise AssertionError("unimodular reduction failed to obtain unit pivot")
+            raise AssertionError(
+                f"unimodular pivot should be ±1 after Euclidean reduction, got {a[col][col]}"
+            )
+
         for row in range(n):
             if row == col or a[row][col] == 0:
                 continue
-            q = a[row][col]
-            a[row] = [x - q * y for x, y in zip(a[row], a[col])]
-            operations.append({"kind": "add", "target": row, "source": col, "multiple": -q})
+            add_row(row, col, -a[row][col])
+
     if a != _identity(n):
         raise AssertionError(f"row reduction did not reach identity: {a}")
     return operations
-
 
 def _apply_row_operations(matrix, operations):
     a = [row[:] for row in matrix]

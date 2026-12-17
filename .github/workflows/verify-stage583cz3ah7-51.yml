@@ -34,3 +34,5 @@ jobs:
           name: borromean-stage583cz3ah7-51-k44-certificate
           path: artifacts/borromean_stage583cz3ah7_51_k44_certificate.*
           if-no-files-found: error
+
+# Trigger after strengthening the synthetic K4,4 certificate tests.

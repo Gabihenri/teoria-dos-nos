@@ -1,0 +1,47 @@
+name: Verify Stage 583-CZ.3-AH.7.487 General Even-Degree Moment Count
+run-name: AH.7.487 general even-degree moment count
+on:
+  push:
+    branches: [main]
+    paths:
+      - "fundamentals/proposition-general-even-degree-moment-basis.md"
+      - "scripts/verify_stage583cz3ah7_487_general_even_degree_count.py"
+      - "scripts/tests/test_stage583cz3ah7_487_general_even_degree_count.py"
+      - ".github/workflows/verify-stage583cz3ah7-487.yml"
+  workflow_dispatch:
+concurrency:
+  group: ah487-general-even-degree-count
+  cancel-in-progress: true
+permissions:
+  contents: read
+jobs:
+  verify-count:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify general even-degree formulas
+        run: python scripts/verify_stage583cz3ah7_487_general_even_degree_count.py > result.json
+      - name: Publish result summary
+        run: |
+          python - <<'PY'
+          import json, os
+          d=json.load(open("result.json",encoding="utf-8"))
+          c=d["cumulative_r4"]
+          lines=["## AH.7.487 — general even-degree count",
+                 f"- r=4 raw positions: {c['raw_positions']}",
+                 f"- independent representatives: {c['independent_positions']}",
+                 f"- reconstructed positions: {c['reconstructed_positions']}",
+                 "- Formula is conditional on mixed-moment transposition."]
+          with open(os.environ["GITHUB_STEP_SUMMARY"],"a",encoding="utf-8") as f:
+              f.write("\n".join(lines)+"\n")
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ah487-general-even-degree-count
+          path: result.json
+          if-no-files-found: error
+      - name: Run AH.487 unit tests
+        run: python scripts/tests/test_stage583cz3ah7_487_general_even_degree_count.py -v

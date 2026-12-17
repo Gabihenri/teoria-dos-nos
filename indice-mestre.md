@@ -1,4 +1,4 @@
-- AH.7.485 — transposição dos momentos mistos das fronteiras brutas sob a involução de reversão, nas oito classes e graus totais 2, 4, 6 e 8; CI pendente.
+- AH.7.485 — **homologada** na CI `50119664357`: 192 igualdades de transposição dos momentos mistos nas oito classes; simetria interna nas quatro classes auto-reversas e transposição nos dois pares reversos.
 - AH.7.484 — **homologada** na CI `50118928876`: 828.696 trocas válidas, oito classes; expansão binomial dos momentos mistos das fronteiras brutas reproduz exatamente os momentos pares globais e por classe.
 - AH.7.483 — **homologada** na CI `50118572718`: decomposição exata dos momentos pares (2, 4, 6, 8) pelas oito classes; pares reversos têm contribuições iguais; participações racionais exatas.
 - AH.7.482 — **homologada** na CI `50118073575`: oito classes de incidência; quatro auto-reversas e dois pares reversos; reciprocidade e recomposição global exatas.

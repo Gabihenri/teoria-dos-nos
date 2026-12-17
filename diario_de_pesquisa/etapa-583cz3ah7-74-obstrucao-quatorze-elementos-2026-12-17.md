@@ -1,7 +1,7 @@
 # Etapa 583-CZ.3-AH.7.74 — obstrução no nível dos conjuntos de quatorze elementos
 
 **Data:** 17/12/2026  
-**Estado:** LIMITE ESTRUTURAL DEMONSTRADO; AUDITORIA PARAMÉTRICA IMPLEMENTADA; CI PENDENTE.
+**Estado:** HOMOLOGADA — CI concluída com sucesso.
 
 ## 1. Configuração
 

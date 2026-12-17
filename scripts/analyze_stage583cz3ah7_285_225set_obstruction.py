@@ -32,7 +32,7 @@ def main() -> None:
     result={"stage":"AH.7.285","formula":"D225-D224=C(m,225)-C(m,224)-sum_{r=2}^{223}C(m,r)",
       "delta_669_to_675":values,"first_positive_threshold":672,
       "threshold_audit":"delta(m)<0 for every integer 225<=m<=671; delta(672)>0",
-      "normalization":"delta(m)/C(m,224)=(m-224)/225-sum_{r=2}^{223} C(m,r)/C(m,224)",
+      "normalization":"delta(m)/C(m,224)=(m-449)/225-sum_{r=2}^{223} C(m,r)/C(m,224)",
       "monotonicity":"The linear term strictly increases and every lower-binomial ratio strictly decreases for m>=225; hence the normalized difference is strictly increasing.",
       "monotonicity_cross_multiplication":"delta(m+1)*C(m,224)>delta(m)*C(m+1,224), checked for m=672,...,687",
       "conditional_bound":"mu <= max(2^m-D225,3*2^(m-2)) for m>=672, conditional on inherited structural and singleton lemmas.",

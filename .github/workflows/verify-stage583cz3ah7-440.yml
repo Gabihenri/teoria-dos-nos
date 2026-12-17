@@ -1,0 +1,27 @@
+name: Verify Stage 583-CZ.3-AH.7.440 Residual Rates by Pair Type
+run-name: AH.7.440 residual rates by pair geometry class
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/verify_stage583cz3ah7_429_interaction_residuals.py"
+      - "scripts/verify_stage583cz3ah7_434_full_directional_census.py"
+      - "scripts/verify_stage583cz3ah7_440_residual_rates_by_pair_type.py"
+      - "scripts/tests/test_stage583cz3ah7_440_residual_rates_by_pair_type.py"
+      - ".github/workflows/verify-stage583cz3ah7-440.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  pair-type-residual-rates:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Compute residual rates by pair type
+        run: python scripts/verify_stage583cz3ah7_440_residual_rates_by_pair_type.py
+      - name: Run pair-type residual tests
+        run: python -m unittest scripts/tests/test_stage583cz3ah7_440_residual_rates_by_pair_type.py -v

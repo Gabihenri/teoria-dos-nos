@@ -138,3 +138,7 @@ A desigualdade \(2E\geq3(2^m-\mu)\), registrada acima como conjectura auxiliar t
 2E-3\Delta=\sum_Y(n_Y-1)(n_Y-3)
 \]
 fornece a prova. O censo 6×6 continua válido e homologado como resultado computacional, mas não é necessário para essa desigualdade. A conjectura principal sobre \(\mu\leq2^{m-1}\) permanece aberta.
+
+## 10. Retificação da retificação — AH.7.298
+
+A nota corretiva anterior desta etapa continha uma prova inválida: \(S\cup T\) não é distinto de \(S,T\) quando as subfamílias são comparáveis por inclusão. A AH.7.298 foi reaberta e corrigida. A desigualdade \(2E\geq3\Delta\) **não é universal**; o contraexemplo \((B_1,B_2)=(\{1\},\{1,2\})\) tem fibras de tamanhos \(1,1,2\) e \(2E-3\Delta=-1\). A identidade geral correta é \(2E-3\Delta=\sum_Y(n_Y-1)(n_Y-3)\). A versão restrita a famílias conectadas, cobridoras e com \(C_4\) permanece conjectural, sustentada pelos censos 4×4, 5×5 e 6×6. Ver diário corrigido AH.7.298.

@@ -1,0 +1,26 @@
+name: Verify Stage 583-CZ.3-AH.7.296 Exact 5x5 Collision Energy
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/verify_stage583cz3ah7_296_m5_collision_energy.py"
+      - "scripts/tests/test_stage583cz3ah7_296_m5_collision_energy.py"
+      - ".github/workflows/verify-stage583cz3ah7-296.yml"
+      - "diario_de_pesquisa/etapa-583cz3ah7-296-energia-colisoes-fibras-5x5-2026-12-17.md"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  exact-census:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Exact collision-energy census
+        run: python scripts/verify_stage583cz3ah7_296_m5_collision_energy.py
+      - name: Unit tests
+        run: |
+          python -m pip install pytest
+          pytest -q scripts/tests/test_stage583cz3ah7_296_m5_collision_energy.py

@@ -391,3 +391,29 @@ Commits desta ampliação:
 - `62520a63a1534640109cd960eb06f7c71fc3861d` — três testes de regressão.
 
 A consulta ao estado do commit não retornou status ou execução Actions; portanto não declaro CI executada nem aprovada. O clone local também não pôde ser feito por indisponibilidade de resolução de `github.com` no ambiente de execução. A validação executável permanece pendente.
+
+
+## 16. Lema condicional de comutação: cancelamentos RII e smoothing
+
+É possível isolar uma parte de G7 sem assumir que as figuras de G4–G6 já foram validadas.
+
+**Lema.** Sejam (T,T') dois tangles orientados no mesmo disco, com a mesma fronteira orientada. Suponha que (T') é obtido de (T) por uma sequência finita de remoções RII cujos discos de suporte são disjuntos do disco local de um crossing (z) que permanece. Então a equivalência relativa à fronteira induz uma equivalência entre os smoothings orientados em (z):
+[
+operatorname{Sm}_z(T)simeq operatorname{Sm}_{z'}(T').
+]
+
+**Demonstração.** Cada remoção RII é uma isotopia relativa à fronteira, suportada em um disco (B_i). Como (B_i) é disjunto do disco (B_z) que contém (z), a isotopia é a identidade em uma vizinhança de (B_z). Portanto, a operação local de smoothing em (B_z) pode ser aplicada antes ou depois da isotopia, sem alterar a configuração local nem a orientação dos quatro semiarcos de (z). Compondo as isotopias, obtém-se a equivalência relativa à fronteira dos diagramas suavizados. (square)
+
+**Aplicação limitada a G5–G7.** Se G5–G6 forem certificados por cancelamentos RII fixos, disjuntos do crossing residual sobrevivente, o smoothing desse crossing efetivo pode ser transportado através dos cancelamentos sem ambiguidade local. Isso justifica somente a primeira passagem “smooth e depois desfaz RII” usada no argumento de G7.
+
+Ainda falta provar que, no bloco anti-paralelo original, o smoothing residual pode ser deslizado até o seed crossing por uma sequência válida de nugatory R1, com o sinal transportado corretamente (Lema 6.6). E, sobretudo, ainda falta demonstrar que os cancelamentos RII desenhados satisfazem as hipóteses do lema. Logo, o resultado é **condicional** e não homologa G5–G7.
+
+### Condições de falha que ficam explícitas
+
+O lema não se aplica se:
+- algum disco RII intersecta o disco do crossing suavizado;
+- o crossing residual é removido ou trocado durante o pareamento;
+- a equivalência não preserva a fronteira orientada;
+- a operação de smoothing usada nos dois lados não respeita a mesma orientação local.
+
+A utilidade é separar uma questão formal já resolvida (comutação de operações em suportes disjuntos) da questão geométrica ainda aberta (verificar os suportes e os portos na figura original).

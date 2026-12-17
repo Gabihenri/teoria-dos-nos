@@ -9,7 +9,7 @@
 
 O limite combinatório da AH.7.320 permite até sete rótulos residuais não vazios quando \(|B_i|=3\). A questão é se uma única componente conexa do grafo essencial pode realizar pelo menos quatro desses rótulos.
 
-**Resultado:** sim. Construímos uma testemunha exata 10×10 em que \(|B_i|=3\), uma única componente contém seis vértices essenciais e são realizados exatamente quatro rótulos distintos. Os quatro rótulos formam uma cadeia estrita por inclusão.
+**Resultado:** sim. Construímos uma testemunha exata 10×10 em que \(|B_i|=3\), uma única componente contém seis vértices essenciais e são realizados exatamente quatro rótulos distintos. Os rótulos têm duas folhas incomparáveis, um elemento intermediário e um topo; não formam uma cadeia total.
 
 ## 2. Família de conjuntos
 

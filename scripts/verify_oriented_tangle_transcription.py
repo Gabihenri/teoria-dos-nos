@@ -138,14 +138,13 @@ def boundary_connectivity_signature(tangle: OrientedTangle) -> tuple[tuple[str, 
     if errors:
         raise ValueError("invalid tangle: " + "; ".join(errors))
 
-    crossing_partner: dict[Endpoint, Endpoint] = {}
+    crossing_partner: dict[str, Endpoint] = {}
     for crossing in tangle.crossings:
         order = crossing.cyclic_order
         for i, halfedge in enumerate(order):
             opposite = order[(i + 2) % 4]
-            crossing_partner[(crossing.crossing_id, halfedge)] = (
-                crossing.crossing_id, opposite
-            )
+            # Arc endpoints refer to globally unique halfedge labels.
+            crossing_partner[halfedge] = ("crossing", opposite)
 
     outgoing: dict[Endpoint, OrientedArc] = {}
     for arc in tangle.arcs:
@@ -168,7 +167,7 @@ def boundary_connectivity_signature(tangle: OrientedTangle) -> tuple[tuple[str, 
             if endpoint[0] == "port":
                 signature.append((start_port, endpoint[1]))
                 break
-            partner = crossing_partner[endpoint]
+            partner = crossing_partner[endpoint[1]]
             if partner not in outgoing:
                 raise ValueError(
                     f"crossing continuation missing after {endpoint}"

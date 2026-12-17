@@ -1,5 +1,6 @@
 name: Verify Stage 583-CZ.3-AH.7.438 Component Residual Aggregation
 run-name: AH.7.438 component-level residual aggregation
+# Revalidation includes the corrected single-pass AH.7.435 dependency.
 on:
   push:
     branches: [main]

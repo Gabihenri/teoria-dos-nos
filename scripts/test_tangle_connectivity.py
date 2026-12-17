@@ -71,6 +71,16 @@ class TangleConnectivityTests(unittest.TestCase):
         data["arcs"][0] = None
         self.assertTrue(any("every arc must be an object" in e for e in validate(data)))
 
+    def test_unhashable_endpoint_identifier_is_rejected_without_crashing(self):
+        data = fixture()
+        data["arcs"][0]["endpoints"][1]["port_id"] = []
+        self.assertTrue(any("string port_id" in e for e in validate(data)))
+
+    def test_unhashable_flow_is_rejected_without_crashing(self):
+        data = fixture()
+        data["arcs"][0]["endpoints"][0]["flow"] = []
+        self.assertTrue(any("flow must be IN or OUT" in e for e in validate(data)))
+
 
 if __name__ == "__main__":
     unittest.main(verbosity=2)

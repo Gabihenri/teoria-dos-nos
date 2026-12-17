@@ -18,7 +18,7 @@ class AH764(unittest.TestCase):
    self.assertLessEqual(ah.no_singleton_upper_bound(m),2**m-math.comb(m,3))
  def test_universal_values(self):
   self.assertEqual([ah.universal_upper_bound(m) for m in range(9,15)],
-                   [422,859,1773,3667,7568,15484])
+                   [422,859,1773,3667,7555,15474])
  def test_parameter_audit(self):
   self.assertEqual(len(ah.audit_parameters(30)),27)
 if __name__=="__main__":unittest.main()

@@ -1,4 +1,7 @@
 import unittest
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from verify_planar_rii_bigon import Crossing, BigonCertificate, validate_bigon
 
 def cert(sign_b=-1, over_b="u", connect=True):

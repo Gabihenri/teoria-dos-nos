@@ -90,10 +90,17 @@ def validate_bigon(cert: BigonCertificate) -> list[str]:
                 or not all(isinstance(s, str) and s.strip() for s in c.strand_by_dart)):
             errors.append(f"{c.vertex}: strand_by_dart must contain four non-empty string labels")
             continue
-        if len(set(c.cyclic_darts))!=4 or set(c.cyclic_darts)!={
-            d for d in darts if next((v for v,ds in rot.items() if d in ds),None)==c.vertex
-        }:
+        rotation_order = rot.get(c.vertex, ())
+        if len(set(c.cyclic_darts)) != 4 or set(c.cyclic_darts) != set(rotation_order):
             errors.append(f"{c.vertex}: rotation must list its four distinct incident darts")
+        elif not any(
+            c.cyclic_darts == rotation_order[i:] + rotation_order[:i]
+            for i in range(4)
+        ):
+            errors.append(
+                f"{c.vertex}: cyclic_darts order must agree with the rotation system "
+                "up to cyclic shift"
+            )
         if not (c.strand_by_dart[0]==c.strand_by_dart[2]
                 and c.strand_by_dart[1]==c.strand_by_dart[3]
                 and c.strand_by_dart[0]!=c.strand_by_dart[1]):

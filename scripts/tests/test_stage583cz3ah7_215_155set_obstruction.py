@@ -19,5 +19,5 @@ class AH7215Tests(unittest.TestCase):
         with self.assertRaises(ValueError): ah.universal_bound(461)
     def test_delta_identity(self):
         for m in range(155,180):
-            self.assertEqual(ah.delta(m),ah.C(m,155)-ah.C(m,154)-sum(ah.C(m,r) for r in range(2,153)))
+            self.assertEqual(ah.delta(m),ah.C(m,155)-ah.C(m,154)-sum(ah.C(m,r) for r in range(2,154)))
 if __name__=="__main__": unittest.main()

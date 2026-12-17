@@ -36,3 +36,10 @@ O verificador AH.500 reconstrói o censo de AH.494, verifica a presença das oit
 ## Limites
 
 A classificação é analítica para o modelo de três componentes e três tipos de aresta. A ocorrência integral e a simetria dos histogramas são resultados computacionais do censo AH.494. Nada aqui estabelece invariante topológico de nós/links, universalidade além do modelo, nem novidade bibliográfica.
+
+
+## Resultado da execução principal
+
+Na CI `50126933174`, o verificador integral concluiu com sucesso: as oito assinaturas teóricas foram encontradas no censo, as oito verificações de transposição dos histogramas passaram e o total de 828.696 trocas foi preservado. O resumo e o artefato `ah500-eight-incidence-classes` (ID `17150890840`, SHA-256 `71b05cd9dea8175ee668b76379838b3186c698f77dc5fe368d78e52dab7ac3d0`) foram publicados.
+
+**Estado final ainda pendente:** o passo de testes unitários estava em execução na última consulta. Portanto, a verificação principal está aprovada, mas a homologação completa da etapa aguarda o encerramento dos testes.

@@ -42,3 +42,25 @@ A transcrição só será promovida a certificado quando `omega_1`, `omega_3`, `
 ## Conclusão provisória
 
 A comparação visual parcial sustenta a localização das duas simplificações R1 nas extremidades do desenho intermediário. Ela não é suficiente para reconstruir os crossing IDs ou certificar geometricamente G2. A sequência formal do artigo continua sendo a fonte da afirmação (2R3+2R1+R2); esta nota é uma inspeção visual auxiliar, não uma nova prova.
+
+
+## Aditamento após acesso direto às figuras oficiais (revisão)
+
+Em consulta posterior ao HTML oficial, as figuras `omega_3.png` e `omega_4.png` foram abertas diretamente. Esta inspeção permite corrigir e precisar a descrição visual anterior:
+
+- Em `omega_3`, as duas regiões verdes ainda contêm pequenas voltas locais junto aos dois fios verticais.
+- Em `omega_4`, essas voltas foram removidas: à esquerda resta uma pequena extremidade/curva de retorno sem o laço anterior; à direita a pequena volta superior desaparece.
+- A parte central do desenho permanece visualmente inalterada entre as duas figuras.
+- A legenda textual da fonte identifica precisamente esta transição como (2\times R1), depois da transição anterior (2\times R3).
+
+**Limite da leitura:** os desenhos são esquemáticos e não trazem identificadores de crossing nem uma codificação explícita dos quatro semiarcos. A comparação visual confirma a alteração local esperada para dois R1 no nível ilustrativo, mas não determina sozinha os discos de suporte nem uma prova combinatória formal dos movimentos.
+
+A fonte também mostra explicitamente que o estado inicial e o final da sequência são rotulados, respectivamente, por
+[
+([s,s;s,s];Z=(s,s,s))
+quad\longrightarrow\quad
+([s,s;s,s];Z=(-s,s,s)).
+]
+Assim, o estado final tem um sinal oposto e dois sinais (s) para (L=3), conforme a descrição algébrica geral em G2.
+
+**Correção de rastreabilidade:** os resultados de imagem obtidos nesta inspeção correspondem a `omega_3.png` e `omega_4.png`; não se deve inferir que `omega_1.png` ou `omega_5.png` foram visualmente inspecionadas. A nota permanece parcial.

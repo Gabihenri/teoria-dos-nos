@@ -28,3 +28,21 @@ Suspender a busca especulativa por nós não triviais com Jones igual a 1. A pr�
 - Korzun–Lanina–Sleptsov (2025/2026), estudo de tranças fechadas de quatro fios.
 
 Estado: descoberta bibliográfica registrada; prova ainda não auditada.
+
+
+## 17/12/2026 — Segunda verificação independente: certificado de bracket de G2
+
+Implementado um verificador exato dos três códigos PD de sete cruzamentos fornecidos pela auditoria externa. O código percorre os 128 estados de suavização, sem bibliotecas externas.
+
+Resultados:
+- PD inicial: span 20;
+- endpoint alegado com clasps fixos: span 4;
+- endpoint efetivamente desenhado na figura, segundo a transcrição auditada: span 20 e bracket igual a (A^6) vezes o inicial.
+
+CI `50135355763`: sucesso, enumeração dos 128 estados e quatro testes unitários aprovados.
+
+**Interpretação:** se os três códigos PD foram transcritos fielmente das figuras do preprint, o endpoint alegado em G2 não pode ser obtido por isotopia relativa à fronteira, pois o span do bracket difere. A figura final transcrita parece corresponder a outra transformação, que altera os quatro clasp crossings; seu bracket é compatível com fator monomial.
+
+**Limite:** nossa reprodução independente começa nos códigos PD já transcritos. Ainda não fizemos leitura independente dos portos nas figuras do PDF. A conclusão geométrica fica condicional a essa entrada. Não é contraexemplo à conjectura de Jones nem prova de que o teorema principal seja falso.
+
+Próximo passo: obter as figuras originais em resolução suficiente e conferir cada porto, ordem cíclica, cruzamento e orientação diretamente. Até isso ser feito, registrar G2 como falha condicional fortemente sustentada, não como refutação final.

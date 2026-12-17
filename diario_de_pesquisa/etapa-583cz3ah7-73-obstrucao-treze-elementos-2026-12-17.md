@@ -1,7 +1,7 @@
 # Etapa 583-CZ.3-AH.7.73 — obstrução no nível dos conjuntos de treze elementos
 
 **Data:** 17/12/2026  
-**Estado:** LIMITE ESTRUTURAL DEMONSTRADO; AUDITORIA PARAMÉTRICA IMPLEMENTADA; CI PENDENTE.
+**Estado:** HOMOLOGADA — CI concluída com sucesso.
 
 ## 1. Configuração
 
@@ -105,4 +105,4 @@ A auditoria finita verifica a desigualdade de contagem em todos os vetores exami
 - `.github/workflows/verify-stage583cz3ah7-73.yml`
 - certificado: `artifacts/ah773-tridecuple-obstruction.json`
 
-**Conclusão:** a estrela de doze pares é o caso excepcional no décimo terceiro nível; a nova obstrução melhora AH.7.72 exatamente a partir de m=36. A homologação depende da CI.
+**Conclusão:** a estrela de doze pares é o caso excepcional no décimo terceiro nível; a nova obstrução melhora AH.7.72 exatamente a partir de m=36. CI `49943825419` concluída com sucesso: testes, auditoria paramétrica até m=14 e upload do certificado aprovados. Foram auditados 14.858.000 vetores (5.200.300 em m=13 e 9.657.700 em m=14). Artifact `17066576318`, SHA-256 `710c618cb073e9a3dfc72c949305635b58be5d86337969230ca79891d9477668`.

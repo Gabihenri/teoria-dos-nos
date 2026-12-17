@@ -1,0 +1,30 @@
+name: Verify Stage 583-CZ.3-AH.7.55 Bipartite Minimal Covers
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/analyze_stage583cz3ah7_55_bipartite_minimal_covers.py"
+      - "scripts/tests/test_stage583cz3ah7_55_bipartite_minimal_covers.py"
+      - ".github/workflows/verify-stage583cz3ah7-55.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit-ah7-55:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run AH.7.55 tests
+        run: python -m unittest discover -s scripts/tests -p "test_stage583cz3ah7_55_bipartite_minimal_covers.py" -v
+      - name: Exhaustively enumerate connected bipartite graphs up to 3 by 3
+        run: python scripts/analyze_stage583cz3ah7_55_bipartite_minimal_covers.py --output artifacts/ah755-small-graph-enumeration.json --enumerate-max-side 3
+      - name: Upload enumeration certificate
+        uses: actions/upload-artifact@v4
+        with:
+          name: ah755-bipartite-cover-enumeration
+          path: artifacts/ah755-small-graph-enumeration.json
+          if-no-files-found: error

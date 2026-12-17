@@ -14,7 +14,8 @@ def load(name, filename):
 
 
 AH425 = load("ah7455_ah7425", "verify_stage583cz3ah7_425_single_edge_sensitivity.py")
-AH426 = load("ah7455_ah7426", "verify_stage583cz3ah7_426_single_edge_sensitivity.py")
+AH420 = AH425.AH420
+AH421 = AH425.AH421
 EDGE_01, EDGE_23 = (0, 1), (2, 3)
 
 
@@ -47,23 +48,48 @@ def compare_profiles(left, right):
     }
 
 
+def _baseline_weights():
+    coherence = AH420.AH411.verify()
+    atlas = AH420.AH414.verify()
+    vertices = sorted(item["tree_index"] for item in atlas["rooted_paths"])
+    weights = {}
+    for item in coherence["edge_maps"]:
+        a, b = item["source_tree_index"], item["target_tree_index"]
+        weights[tuple(sorted((a, b)))] = len(AH420.AH414._oriented_path(item, a, b))
+    baseline = AH425._enumerate(vertices, weights)
+    selected_base = {tuple(edge) for edge in AH421.verify()["selected_tree_edges"]}
+    if baseline["mst_cost"] != 15 or baseline["mst_count"] != 2:
+        raise AssertionError("baseline disagrees with AH.419")
+    if baseline["secondary_minimum"] != 124 or baseline["secondary_minimizer_count"] != 1:
+        raise AssertionError("baseline disagrees with AH.421")
+    return vertices, weights, baseline, selected_base
+
+
+def isolated_profile(vertices, weights, selected_base, edge, delta):
+    changed = dict(weights)
+    changed[edge] += delta
+    if changed[edge] <= 0:
+        raise AssertionError(f"nonpositive perturbed weight for edge {edge}, delta {delta}")
+    result = AH425._enumerate(vertices, changed)
+    winners = [tuple(tuple(item) for item in tree) for tree in result["selected_trees"]]
+    return {
+        "perturbed_edge": list(edge),
+        "delta": delta,
+        "new_weight": changed[edge],
+        **result,
+        "selected_baseline_tree_unchanged": (
+            len(winners) == 1 and set(winners[0]) == selected_base
+        ),
+    }
+
+
 def verify():
-    one = AH425.verify()
-    two = AH426.verify()
-    if one["baseline"] != two["baseline"]:
-        raise AssertionError("AH.425 and AH.426 baseline outcomes disagree")
-
-    profiles = {}
-    for delta, result in ((-1, one), (1, one), (-2, two), (2, two)):
-        for edge in (EDGE_01, EDGE_23):
-            matches = [
-                row for row in result["scenarios"]
-                if tuple(row["perturbed_edge"]) == edge and int(row["delta"]) == delta
-            ]
-            if len(matches) != 1:
-                raise AssertionError(f"expected one isolated profile for edge {edge}, delta {delta}; found {len(matches)}")
-            profiles[(edge, delta)] = matches[0]
-
+    vertices, weights, baseline, selected_base = _baseline_weights()
+    profiles = {
+        (edge, delta): isolated_profile(vertices, weights, selected_base, edge, delta)
+        for edge in (EDGE_01, EDGE_23)
+        for delta in (-2, -1, 1, 2)
+    }
     comparisons = []
     for delta in (-2, -1, 1, 2):
         left, right = profiles[(EDGE_01, delta)], profiles[(EDGE_23, delta)]
@@ -86,21 +112,24 @@ def verify():
                 "secondary_minimizer_count": right["secondary_minimizer_count"],
                 "selected_trees": right["selected_trees"],
             },
-            **{k: v for k, v in comparison.items() if k.startswith("equal_")},
+            **{key: value for key, value in comparison.items() if key.startswith("equal_")},
         })
-
     return {
+        "vertices": len(vertices),
+        "edges": len(weights),
         "edges_compared": [list(EDGE_01), list(EDGE_23)],
-        "baseline": one["baseline"],
+        "baseline": baseline,
         "common_deltas": [-2, -1, 1, 2],
         "comparisons": comparisons,
         "full_signature_equal_count": sum(row["equal_full_signature"] for row in comparisons),
         "full_signature_different_count": sum(not row["equal_full_signature"] for row in comparisons),
         "scope": (
-            "Finite comparison of isolated perturbation profiles for two named edges "
-            "under integer deltas -2,-1,+1,+2, using AH.425 and AH.426 enumerations. "
-            "Differences are descriptive for this weighted graph and do not establish "
-            "causality, edge-equivalence classes, or a topological invariant."
+            "Exact exhaustive spanning-tree enumeration for eight isolated perturbations "
+            "of two named edges in the finite weighted graph. The implementation reuses "
+            "AH.425's enumerator and reconstructs only the requested edge/delta profiles, "
+            "rather than rerunning every perturbation in AH.425 and AH.426. Differences "
+            "are descriptive and establish no causality, edge-equivalence class, or "
+            "topological invariant."
         ),
     }
 

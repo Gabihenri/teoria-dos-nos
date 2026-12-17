@@ -154,14 +154,14 @@ def _graph_presentation_map(surfaces, gluings, offsets, degrees, quotient,
         connector = _path_to_surface_vertex(
             vertex_index, local_root, surfaces, gluings, offsets, degrees, routes
         )
-        local_tree, _ = AH381._edge_word(surface, None)
+        local_tree = local_trees[vertex_index] if local_trees is not None else AH381._edge_word(surface, None)[0]
         for generator in local_presentation["generators"]:
             edge = generator["edge"]
             u, v = surface["edges"][edge]
-            loop = _local_tree_path(surface, local_root, u)
+            loop = _local_tree_path(surface, local_root, u, local_tree)
             loop.append((edge, 1))
             loop.extend((e, -sign) for e, sign in reversed(
-                _local_tree_path(surface, local_root, v)
+                _local_tree_path(surface, local_root, v, local_tree)
             ))
             tagged_loop = [(vertex_index, e, sign) for e, sign in loop]
             based_loop = connector + tagged_loop + _tagged_inverse(connector)

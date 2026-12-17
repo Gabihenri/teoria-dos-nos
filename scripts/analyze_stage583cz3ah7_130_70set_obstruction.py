@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""AH.7.130: 70-element obstruction for union-semilattice counting."""
+"""AH.7.130: 70-element obstruction for union-semilattice counting.
+Exact integer arithmetic; finite audit is a regression check, not the general proof."""
 from __future__ import annotations
 import argparse
 import json

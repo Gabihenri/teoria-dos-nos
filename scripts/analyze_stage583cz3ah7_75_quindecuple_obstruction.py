@@ -4,10 +4,15 @@ from __future__ import annotations
 import argparse
 import json
 from math import comb
+from functools import lru_cache
 from pathlib import Path
 
 def C(n,k):
     return comb(n,k) if n>=k else 0
+
+@lru_cache(maxsize=None)
+def binomial_prefix(n,kmax):
+    return sum(C(n,r) for r in range(2,kmax+1))
 
 def generated_15sets_upper_bound(q,t,u,v,w,x,y,z,r,s,h,i,j):
     """Upper bound for generated 15-sets; the 14-generator case is a star."""
@@ -23,10 +28,11 @@ def missing_levels_lower_bound(m,*counts):
         raise ValueError("require fourteen nonnegative counts with sum<=m and m>=1")
     q=counts[0]
     result=m+C(m,2)-q
+    a=0
     for k in range(3,16):
+        a += counts[k-3]
         gk=counts[k-2]
-        a=sum(counts[:k-2])
-        result += C(m,k)-gk-sum(C(a,r) for r in range(2,k-1))-C(q,k-1)
+        result += C(m,k)-gk-binomial_prefix(a,k-2)-C(q,k-1)
     return result
 
 def no_singleton_deficit(m):

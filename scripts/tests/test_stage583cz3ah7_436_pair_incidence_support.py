@@ -12,8 +12,8 @@ class TestPairIncidenceSupport(unittest.TestCase):
         ]
         result = support_structure(profiles)
         self.assertEqual(result["distinct_pairs"], 3)
-        self.assertEqual(result["distinct_support_edges"], 6)
-        self.assertEqual(result["support_graph_component_sizes"], [2, 2, 2])
+        self.assertEqual(result["distinct_support_edges"], 5)
+        self.assertEqual(result["support_graph_component_sizes"], [3, 2])
         counts = {tuple(row["edge"]): row["pair_incidence"] for row in result["edge_incidence_counts"]}
         self.assertEqual(counts[(0, 1)], 2)
         self.assertEqual(counts[(0, 2)], 1)

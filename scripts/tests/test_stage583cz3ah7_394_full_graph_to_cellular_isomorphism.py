@@ -14,16 +14,17 @@ def test_full_graph_of_spaces_relators_map_to_identity():
 
 def test_graph_presentation_reduces_to_free_group_rank_five():
     result = M.verify()
-    assert result["graph_presentation_generator_count"] == 10
-    assert result["graph_presentation_relator_count"] == 9
+    assert result["graph_presentation_generator_count"] == 118
+    assert result["graph_presentation_relator_count"] == 113
     assert len(result["tietze_survivors"]) == 5
-    assert result["tietze_elimination_count"] == 5
+    assert result["tietze_elimination_count"] == 113
 
 
 def test_surviving_generators_generate_cellular_free_group():
     result = M.verify()
     assert result["survivor_image_subgroup_graph"]["is_full_rose"]
     assert result["survivor_images_generate_cellular_free_group"]
+    assert result["both_compositions_verified"]
 
 
 def test_quotient_is_genus_two_with_two_boundary_components_and_rank_five():

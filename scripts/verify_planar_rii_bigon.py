@@ -1,10 +1,12 @@
 #!/usr/bin/env python3
-"""Check a supplied combinatorial certificate for an oriented Reidemeister-II bigon.
+"""Check a supplied combinatorial certificate for a planar RII bigon.
 
 A diagram is encoded as a rotation system: each dart is a half-edge at a
 vertex, edge_pairs glue darts, and each crossing has two opposite strand
-pairs plus its over-strand and sign. This validates the supplied planar-map
-certificate; it does not transcribe or infer data from a paper figure.
+pairs plus its declared over-strand and sign. This validates the supplied
+planar-map and bigon bookkeeping; it does not infer crossing signs from
+oriented edge directions, certify oriented strand flow, or transcribe a
+paper figure. A caller must supply independently justified oriented data.
 """
 from __future__ import annotations
 from dataclasses import dataclass

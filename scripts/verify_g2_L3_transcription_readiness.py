@@ -1,9 +1,8 @@
 #!/usr/bin/env python3
-"""Validate bookkeeping and readiness of the G2, L=3 tangle transcription.
+"""Validate bookkeeping/readiness for the G2, L=3 tangle transcription.
 
-Default mode checks the source-level stage/move ledger. --require-complete
-also requires an actual planar tangle transcription and therefore must fail
-for the intentionally blank template. This is NOT a Reidemeister-move prover.
+This checks the source-level stage/move ledger and completeness of fields.
+It does NOT prove planar isotopy or validate Reidemeister moves.
 """
 from __future__ import annotations
 
@@ -25,11 +24,31 @@ EXPECTED_MOVES = [
 ]
 
 
+def _crossing_fields_complete(crossing: object) -> bool:
+    if not isinstance(crossing, dict):
+        return False
+    cyclic = crossing.get("cyclic_half_edges")
+    oriented = crossing.get("oriented_half_edges")
+    return (
+        crossing.get("id") not in (None, "", "UNASSIGNED")
+        and crossing.get("sign") in ("+", "-")
+        and isinstance(cyclic, list) and len(cyclic) == 4
+        and crossing.get("over_strand") not in (None, "", "UNASSIGNED")
+        and isinstance(oriented, list) and len(oriented) == 4
+        and crossing.get("local_disk") not in (None, "", "UNASSIGNED")
+    )
+
+
 def validate(data: dict, require_complete: bool = False) -> list[str]:
     errors: list[str] = []
+    if not isinstance(data, dict):
+        return ["document root must be a JSON object"]
+
     stages = data.get("stages")
     if not isinstance(stages, list) or len(stages) != 4:
         return ["stages must contain exactly four entries"]
+    if not all(isinstance(stage, dict) for stage in stages):
+        return ["every stage must be a JSON object"]
 
     by_id = {stage.get("id"): stage for stage in stages}
     if len(by_id) != len(stages):
@@ -52,6 +71,8 @@ def validate(data: dict, require_complete: bool = False) -> list[str]:
                 errors.append("S0 must be homogeneous of length 3")
             else:
                 sign = word[0]
+        elif sign is None:
+            errors.append(f"{sid}: cannot validate without a valid S0")
         elif index == 1:
             if word != [sign] * 3:
                 errors.append("S1 must preserve the initial homogeneous word")
@@ -63,28 +84,35 @@ def validate(data: dict, require_complete: bool = False) -> list[str]:
             if word.count(opposite) != 1 or word.count(sign) != 2:
                 errors.append("S3 must contain exactly one opposite sign and two initial signs")
 
-    moves = data.get("move_certificates", [])
-    normalized = [
-        (m.get("id"), m.get("type"), m.get("multiplicity"), m.get("from"), m.get("to"))
-        for m in moves
-    ]
+    moves = data.get("move_certificates")
+    if not isinstance(moves, list):
+        errors.append("move_certificates must be a list")
+        moves = []
+    if not all(isinstance(move, dict) for move in moves):
+        errors.append("every move certificate must be a JSON object")
+        normalized = []
+    else:
+        normalized = [
+            (m.get("id"), m.get("type"), m.get("multiplicity"), m.get("from"), m.get("to"))
+            for m in moves
+        ]
     if normalized != EXPECTED_MOVES:
         errors.append("move ledger must be M1=2R3, M2=2R1, M3=1R2 with consecutive stages")
 
-    # The blank template is intentionally not a geometric certificate.
-    crossings = [c for stage in stages for c in stage.get("crossings", [])]
-    complete = bool(crossings) and all(
-        c.get("id") not in (None, "", "UNASSIGNED")
-        and c.get("sign") in ("+", "-")
-        and len(c.get("cyclic_half_edges", [])) == 4
-        and c.get("over_strand") not in (None, "", "UNASSIGNED")
-        and len(c.get("oriented_half_edges", [])) == 4
-        and c.get("local_disk") not in (None, "", "UNASSIGNED")
-        for c in crossings
-    )
-    moves_complete = all(
-        m.get("verified") is True
-        and len(m.get("support_disks", [])) == m.get("multiplicity")
+    crossings: list[object] = []
+    for stage in stages:
+        stage_crossings = stage.get("crossings", [])
+        if not isinstance(stage_crossings, list):
+            errors.append(f"{stage.get('id')}: crossings must be a list")
+            continue
+        crossings.extend(stage_crossings)
+    complete = bool(crossings) and all(_crossing_fields_complete(c) for c in crossings)
+
+    moves_complete = bool(moves) and all(
+        isinstance(m, dict)
+        and m.get("verified") is True
+        and isinstance(m.get("support_disks"), list)
+        and len(m["support_disks"]) == m.get("multiplicity")
         and m.get("boundary_fixed") is True
         for m in moves
     )
@@ -92,9 +120,6 @@ def validate(data: dict, require_complete: bool = False) -> list[str]:
         errors.append(
             "geometric certificate incomplete: crossing incidences and one support disk per move are required"
         )
-    if not require_complete and (complete and moves_complete):
-        # Even a filled ledger is not mathematically proven by this bookkeeping validator.
-        pass
     return errors
 
 
@@ -107,7 +132,11 @@ def main() -> int:
     )
     parser.add_argument("--require-complete", action="store_true")
     args = parser.parse_args()
-    data = json.loads(Path(args.template).read_text(encoding="utf-8"))
+    try:
+        data = json.loads(Path(args.template).read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError) as exc:
+        print(f"ERROR: cannot read valid JSON input: {exc}")
+        return 2
     errors = validate(data, args.require_complete)
     if errors:
         for error in errors:

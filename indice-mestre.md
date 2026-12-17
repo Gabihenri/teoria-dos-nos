@@ -1,3 +1,4 @@
+- AH.7.472 — auditoria implementada para todas as trocas de base de uma aresta nas 8.712 árvores geradoras; compara exatamente a variação da inclinação com a diferença das fronteiras de acordes comuns; CI pendente.
 - AH.7.471 — lema demonstrado para a atualização do corte fundamental sob troca de base; auditoria implementada nas duas transições secundárias, CI pendente.
 - AH.7.470 — **homologada** na CI `50109897578`: partições fundamentais e fronteiras de acordes verificadas nas duas trocas; quedas de inclinação 1 e 3 reproduzidas exatamente.
 - AH.7.469 — **homologada** na CI `50109717630`: 8.712 árvores, 156.816 pares árvore-aresta, zero divergências na identidade do corte fundamental.

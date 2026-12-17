@@ -12,6 +12,7 @@ class AH774Tests(unittest.TestCase):
     def test_fourteen_set_star_exception(self):
         expected=sum(math.comb(13,j) for j in range(2,13))+1
         self.assertEqual(ah.generated_14sets_upper_bound(13,0,0,0,0,0,0,0,0,0,0,0,0),expected)
+        self.assertEqual(ah.generated_14sets_upper_bound(0,0,0,0,0,0,0,0,0,0,0,0,1),1)
 
     def test_small_parameter_grid(self):
         rows=ah.audit_parameters(1,1)

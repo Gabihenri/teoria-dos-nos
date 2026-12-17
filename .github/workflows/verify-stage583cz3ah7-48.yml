@@ -34,3 +34,5 @@ jobs:
           name: borromean-stage583cz3ah7-48-blocker-structure
           path: artifacts/borromean_stage583cz3ah7_48_blocker_structure.*
           if-no-files-found: error
+
+# Recommitted after verifier and tests to trigger the audit workflow.

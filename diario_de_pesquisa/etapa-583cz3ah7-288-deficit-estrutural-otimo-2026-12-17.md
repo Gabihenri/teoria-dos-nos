@@ -88,3 +88,10 @@ A auditoria finita percorre m=3,...,500. O argumento estrutural e o teorema AH.7
 
 ## Ajuste de teste e revalidação
 A primeira execução detectou uma expectativa incorreta no teste auxiliar: o caso r=3 não possui o termo de uniões curtas (a soma t=2,...,r−2 é vazia); a exceção estrela é apenas C(q,2). O teste foi corrigido para r=4, onde os termos C(a,2) e C(q,3) aparecem. A falha era no fixture de teste, não no argumento estrutural. A revalidação da CI após esta correção permanece pendente.
+
+## Homologação CI
+- Execuções iniciais `50011593455` e `50011596370` falharam por expectativa incorreta no teste auxiliar de nível r=3; a correção do fixture foi registrada acima.
+- [Execução final `50011811218`](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50011811218) — sucesso; sete testes, geração e upload do certificado.
+- Artefato: `ah7288-optimal-structural-deficit` (ID `17095627469`); SHA-256: `0b6147695dbc9b685338cf27222d2f6d5eae765a942ec46ee86e45622e757345`.
+- Commit de código auditado: `d00b2dc5662e1e0159ee760146e50f188582949a`.
+- O verificador foi otimizado com recorrência exata para calcular toda a sequência D2,...,Dm em O(m) operações após montar os coeficientes binomiais; a identidade da recorrência foi conferida contra a definição direta.

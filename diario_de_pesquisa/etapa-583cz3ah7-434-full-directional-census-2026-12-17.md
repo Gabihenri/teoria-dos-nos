@@ -39,8 +39,8 @@ Censo:
 - Resíduos não nulos por direção: -- = 2; -+ = 5; +- = 3; ++ = 5.
 
 Localização geométrica:
-- **Corda–corda:** nenhum resíduo não nulo em 188 cenários; todos os intervalos primário/secundário são [0,0].
-- **Corda–árvore:** 9 cenários não nulos em 264; todos pertencem a ciclos fundamentais de comprimento 3 ou 4 cuja aresta de árvore está no ciclo. Casos fora do ciclo (e classes de comprimento 5) têm resíduos nulos.
+- **Corda–corda:** nenhum resíduo não nulo em 220 cenários; todos os intervalos primário/secundário são [0,0].
+- **Corda–árvore:** 9 cenários não nulos em 286; todos pertencem a ciclos fundamentais de comprimento 3 ou 4 cuja aresta de árvore está no ciclo. Casos fora do ciclo (e classes de comprimento 5) têm resíduos nulos.
 - **Árvore–árvore:** 6 cenários não nulos em 72; quatro na distância mínima 0 e dois na distância mínima 1. A classe de distância 2 (12 cenários) tem resíduos nulos.
 - Os três resíduos do custo primário permanecem localizados em classes corda–árvore: um na geometria ciclo 3/posição 0 e dois na geometria ciclo 4/posição 1. Os demais resíduos são apenas no escore secundário.
 - Intervalos secundários nas classes com ocorrência: corda–árvore ciclo 4/posição 0: [−4,+4]; ciclo 4/posição 1: [−8,0]; ciclo 4/posição 2: [−6,+2]; árvore–árvore distância 0: [−4,+4]; distância 1: [−2,+2].

@@ -27,7 +27,7 @@ A classificação das respostas por aresta obtida na AH.456 permanece estável q
 
 ## Estado de validação
 
-**Implementação publicada; CI pendente.** Os totais de cenários, exclusões e classes serão registrados somente após a execução integral e os testes automatizados.
+**Homologada computacionalmente** na CI `50104705563` (cálculo integral, publicação do artefato JSON e testes unitários aprovados). Resultado exato: 108 cenários candidatos, 93 admissíveis e 15 excluídos por peso não positivo. Permanecem 15 classes numéricas e 15 completas, com distribuição 14 unitárias e uma de tamanho 4: {(1,5),(1,6),(4,6),(5,6)}. A árvore selecionada-base é vencedora única em 66 dos 93 cenários. A distribuição das classes coincide com AH.456 no domínio ampliado; trata-se de estabilidade apenas para este censo discreto.
 
 ## Limites
 

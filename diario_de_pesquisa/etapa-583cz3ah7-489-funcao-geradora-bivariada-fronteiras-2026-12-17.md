@@ -40,3 +40,10 @@ Pendente de CI, inspeção do artefato e testes unitários.
 ## Escopo
 
 Funções geradoras finitas das trocas de árvores geradoras no grafo auxiliar. Não são invariantes de nó ou enlace nem distribuições probabilísticas.
+
+
+## Homologação
+
+**Homologada** na CI \`50121774573\`: [execução](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50121774573). A enumeração integral, resumo, publicação do artefato e três testes unitários terminaram com sucesso. O artefato \`result.json\` foi baixado e inspecionado: 828.696 trocas válidas, oito classes, 348 pares distintos de suporte bivariado somados sobre as classes, quatro classes auto-reversas e quatro direções de classes emparelhadas. Todos os histogramas bivariados transpõem exatamente entre classes reversas.
+
+A identidade \`F_reverso(z,w)=F_original(w,z)\` foi, assim, verificada no censo completo.

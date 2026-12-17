@@ -1,9 +1,15 @@
-from scripts.verify_stage583cz3ah7_298_universal_collision_energy import (
-    c4_census_4x4,
-    fibre_sizes,
-    small_identity_check,
-    statistics,
-)
+import importlib.util
+from pathlib import Path
+
+SCRIPT = Path(__file__).resolve().parents[1] / "verify_stage583cz3ah7_298_universal_collision_energy.py"
+SPEC = importlib.util.spec_from_file_location("ah7298_collision_energy", SCRIPT)
+MODULE = importlib.util.module_from_spec(SPEC)
+SPEC.loader.exec_module(MODULE)
+
+c4_census_4x4 = MODULE.c4_census_4x4
+fibre_sizes = MODULE.fibre_sizes
+small_identity_check = MODULE.small_identity_check
+statistics = MODULE.statistics
 
 
 def test_exact_identity_holds_for_small_union_maps():

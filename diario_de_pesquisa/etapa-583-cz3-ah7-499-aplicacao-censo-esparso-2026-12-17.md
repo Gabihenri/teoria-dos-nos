@@ -25,3 +25,17 @@ O resultado vale para o censo, a indexação, os metadados e os formatos explici
 ## Ajuste de ordenação do suporte
 
 A indexação \(i=x+10y\) ordena os pares por coordenada \(y\) primeiro e depois \(x\). Portanto, a lista de suporte precisa ser ordenada pelo índice linearizado, não pela ordem lexicográfica original de \((x,y)\). O verificador foi corrigido para construir `entries` e a referência radix na ordem crescente de índice. A CI iniciada na criação do workflow permanece em execução; a homologação aguarda execução concluída sobre o código corrigido.
+
+
+## Resultado preliminar da execução AH.499
+
+A etapa de cálculo do workflow `50126231889` concluiu com sucesso e publicou o artefato `ah499-sparse-census` (ID `17150126373`, SHA-256 `bfadc8b9939277ca9de7fa5e3e35ebfadcdfe5aa7fa727194f81889d436b345c`). O conteúdo do artefato foi inspecionado.
+
+| Medida | Radix AH.494 | Ranking esparso AH.498 |
+|---|---:|---:|
+| JSON compacto | 3.443 B | 1.344 B |
+| JSON gzip | 1.248 B | 904 B |
+
+Economia observada no esquema definido: **2.099 B (61,0%) em JSON** e **344 B (27,6%) em gzip**. A reconstrução foi exata nas oito classes; total de 828.696 trocas e suporte agregado de 348 termos foram preservados. A soma das larguras teóricas dos rankings foi 5.021 bits.
+
+**Estado da CI:** o cálculo, o resumo e a publicação do artefato passaram. O passo de testes unitários ainda estava em execução na última consulta; portanto, a etapa permanece preliminar, sem homologação final. A execução duplicada `50126312286` também completou o cálculo e publicou artefato.

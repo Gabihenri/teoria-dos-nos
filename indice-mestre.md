@@ -1,5 +1,5 @@
 - AH.7.490 — auditoria da projeção bivariada `F_s(z,w)` para Laurent `F_s(t,t⁻¹)`, quantificando colisões entre pares distintos com mesma diferença `X−Y`; CI pendente.
-- AH.7.489 — identidade da função geradora bivariada `F_reverso(z,w)=F_original(w,z)`, codificando a distribuição conjunta completa de fronteiras; auditoria dos histogramas bivariados e CI pendentes.
+- AH.7.489 — **homologada** na CI `50121774573`: 828.696 trocas válidas, oito classes e 348 pares distintos no suporte bivariado; histogramas completos obedecem `F_reverso(z,w)=F_original(w,z)`.
 - AH.7.488 — **homologada** na CI `50121129013`: em 828.696 trocas válidas, preservação das três componentes e identidade estrutural `X_reverso=Y_original`, `Y_reverso=X_original`; transposição de momentos para todos os expoentes não negativos.
 - AH.7.487 — **homologada** na CI `50120813300`: fórmulas `N_ind(n)=4n+6`, `N_red(n)=4n+2` verificadas para graus 2, 4, 6, 8 e somatórios até r=100; escopo condicional à transposição.
 - AH.7.486 — **homologada** na CI `50120211845`: 192 posições de momentos mistos reduzidas a 104 representantes independentes; 88 reconstruíveis por reversão (45,833333%); artefato inspecionado e três testes aprovados.

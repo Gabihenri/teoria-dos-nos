@@ -9,6 +9,9 @@ class AH7285Tests(unittest.TestCase):
  def test_exhaustive_first_positive_threshold(self):
   self.assertTrue(all(ah.delta(m)<0 for m in range(225,672))); self.assertGreater(ah.delta(672),0)
   self.assertEqual(min(m for m in range(225,2500) if ah.delta(m)>0),672)
+ def test_normalized_identity_includes_subtracted_one(self):
+  for m in range(225,245):
+   self.assertEqual(225*ah.delta(m),(m-449)*ah.C(m,224)-225*sum(ah.C(m,r) for r in range(2,224)))
  def test_normalized_monotonicity_exact_cross_products(self):
   for m in range(672,688): self.assertGreater(ah.delta(m+1)*ah.C(m,224),ah.delta(m)*ah.C(m+1,224))
  def test_conditional_bound_domain(self):

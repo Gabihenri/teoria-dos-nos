@@ -64,18 +64,14 @@ Observação: os números acima são limites superiores; não afirmam atingibili
 
 ## 5. Auditoria paramétrica
 
-O vetor de contagens é (g2,...,g40), com 39 coordenadas não negativas e soma ≤m. O número de vetores é:
-\[
-\binom{m+39}{39}.
-\]
-Para m=6 e m=7:
-\[
-\binom{45}{39}=8.145.060,\qquad
-\binom{46}{39}=53.524.680,
-\]
-totalizando 61.669.740 vetores.
+Como um gerador não unitário em um universo de m elementos tem tamanho no máximo m, as coordenadas g_{m+1},...,g_{40} são necessariamente nulas. A auditoria enumera, portanto, todas as coordenadas viáveis g2,...,gm, preenchendo as demais com zero. Isso é uma redução exata do espaço, não uma amostragem.
 
-A auditoria exaustiva testa a desigualdade agregada nos parâmetros finitos examinados. Ela não substitui o argumento estrutural geral e não demonstra sharpness.
+O número de vetores viáveis para cada m é \(\binom{2m-1}{m-1}\):
+- m=6: \(\binom{11}{5}=462\);
+- m=7: \(\binom{13}{6}=1.716\);
+- total: **2.178 vetores**.
+
+A primeira implementação enumerava também coordenadas impossíveis (geradores de tamanho maior que m), produzindo 61.669.740 vetores redundantes e uma execução longa. A versão homologada remove essas coordenadas impossíveis e mantém a enumeração exaustiva de todos os parâmetros realizáveis.
 
 ## 6. Arquivos
 
@@ -87,6 +83,17 @@ A auditoria exaustiva testa a desigualdade agregada nos parâmetros finitos exam
 **Conclusão provisória:** a exceção de 39 geradores é uma estrela de 39 pares; o déficit melhora AH.7.99 pela primeira vez em m=117. Homologação depende do resultado da CI.
 
 
-## 7. Histórico de validação
+## 7. Homologação e histórico de validação
 
-A primeira execução da CI (`49961555544`) falhou em um teste de regressão por dois valores esperados digitados incorretamente na lista de limites universais; os outros cinco testes passaram. Os valores foram recalculados diretamente pela fórmula binomial exata, corrigidos no teste e na tabela deste diário. A segunda execução (`49962026254`) passou os seis testes e permanece em execução na auditoria exaustiva dos 61.669.740 vetores. A etapa não deve ser marcada como homologada até a conclusão bem-sucedida dessa auditoria e o upload do certificado.
+A primeira execução (49961555544) falhou por dois valores esperados incorretos no teste numérico; os demais cinco testes passaram. A execução seguinte (49965295953) detectou que o teste de contagem ainda esperava o total antigo, antes da redução exata das coordenadas inviáveis. Ambos os pontos foram corrigidos.
+
+A execução homologatória **49965301675** terminou com sucesso:
+- seis testes aprovados;
+- auditoria exaustiva de 2.178 vetores viáveis (m=6: 462; m=7: 1.716);
+- upload do certificado aprovado;
+- artefato ID 17075439973, nome ah7100-40set-obstruction;
+- SHA-256 c08214a06e5d29a902fda80151e0638e28fb9d2b1af7d8ed6278ba46ce9c5b1a.
+
+A execução antiga 49962026254, que ainda enumera coordenadas inviáveis, não é usada como evidência de homologação. A homologação se apoia exclusivamente na execução limpa e bem-sucedida 49965301675.
+
+**Conclusão:** AH.7.100 homologada. A CI valida o código, os testes e a enumeração finita; não substitui a prova estrutural geral nem demonstra que o limite superior seja atingido.

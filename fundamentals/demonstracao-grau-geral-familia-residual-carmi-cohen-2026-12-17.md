@@ -131,3 +131,45 @@ Para (mge1), o único monômio de maior expoente é (-x^{4m+4}), vindo de (D x^{
 A família tem grau não limitado apesar de (R_0=1), isto é, o anchor ser o unknot. Isso mostra que a condição de anchor Jones-trivial, isoladamente, não força o smoothing (H) a ser o smoothing do unlink nem produz um teto uniforme para essa família.
 
 **Separação geométrica:** a recorrência e a conclusão de grau são demonstradas algebricamente e testadas exatamente. A construção geométrica específica (cruzamento de unknotting, orientação anti-paralela e inserção de twists completos) ainda está apoiada na descrição/figura da auditoria externa; não a apresentamos como reconstrução visual independente concluída.
+
+## 7. Critério geral: quando o smoothing permite grau uniformemente limitado?
+
+A família com anchor Jones-trivial admite uma formulação mais geral. Seja (H(x)) o Jones polynomial do smoothing orientado fixo, na mesma convenção, e ponha
+[
+C_H(x)=x^2pH(x),qquad p=x-x^{-1}.
+]
+A relação skein gera
+[
+R_0=1,qquad R_{m+1}=x^4R_m+C_H.
+]
+Iterando:
+[
+R_m=x^{4m}+C_Hsum_{j=0}^{m-1}x^{4j}
+=1+D_Hsum_{j=0}^{m-1}x^{4j},
+]
+onde
+[
+D_H=x^4-1+x^2pH.
+]
+
+**Proposição.** A família ({R_m}_{mge0}) tem grau (p) uniformemente limitado se, e somente se,
+[
+H(x)=-(x+x^{-1}),
+]
+isto é, se o smoothing tem o Jones polynomial do unlink de duas componentes.
+
+**Prova.** Se (D_H=0), então (R_m=1) para todo m. Como (x^2p=x(x^2-1)), a equação (D_H=0) equivale, no domínio (mathbb Z[x,x^{-1}]), a
+[
+H=rac{1-x^4}{x^2p}=-(x+x^{-1}).
+]
+Reciprocamente, esse H dá (D_H=0). Se (D_H
+e0), seja (d) o maior expoente de x em (D_H), com coeficiente não nulo. Em (D_Hsum_{j=0}^{m-1}x^{4j}), o termo de expoente (d+4(m-1)) vem unicamente do produto do termo líder de (D_H) por (x^{4(m-1)}); nenhum termo anterior alcança esse expoente. Logo o maior expoente cresce linearmente com m. A redução de (x^N), para N positivo, à base (1,x) tem grau (p) igual a N−1, com coeficiente líder não nulo; assim (deg_pR_m) é ilimitado. (square)
+
+Para (H=-x-x^5),
+[
+D_H=x^2+x^6-x^8-1=-(x^2-1)(x^6-1)
+e0,
+]
+e recuperamos (deg_pR_m=4m+3).
+
+Este critério identifica precisamente o canal que falta controlar na estratégia de compressão: não basta que o anchor seja o unknot; é necessário controlar o Jones polynomial do smoothing, e o único valor que elimina o crescimento nesta família é o do unlink de duas componentes.

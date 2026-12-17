@@ -21,4 +21,4 @@ def test_all_ordered_pairs_have_exact_minimum_graph_paths():
 def test_weighted_shortest_paths_never_exceed_rooted_tree_paths():
     assert RESULT["all_shortest_costs_le_spanning_tree_path_costs"]
     assert RESULT["sum_shortest_move_costs"] <= RESULT["spanning_tree_path_move_costs"]
-    assert 0 <= RESULT["pairs_improved_over_rooted_tree"] <= 56
+    assert 0 <= RESULT["pairs_improved_over_spanning_tree_path"] <= 56

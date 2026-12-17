@@ -1,0 +1,29 @@
+name: Verify Stage 583-CZ.3-AH.7.431 Fundamental Cycle Signatures
+run-name: AH.7.431 fundamental-cycle signatures of interaction pairs
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/verify_stage583cz3ah7_425_single_edge_sensitivity.py"
+      - "scripts/verify_stage583cz3ah7_427_two_edge_sensitivity.py"
+      - "scripts/verify_stage583cz3ah7_428_pairwise_synergy.py"
+      - "scripts/verify_stage583cz3ah7_429_interaction_residuals.py"
+      - "scripts/verify_stage583cz3ah7_431_fundamental_cycle_signatures.py"
+      - "scripts/tests/test_stage583cz3ah7_431_fundamental_cycle_signatures.py"
+      - ".github/workflows/verify-stage583cz3ah7-431.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  fundamental-cycles:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Analyze fundamental-cycle signatures
+        run: python scripts/verify_stage583cz3ah7_431_fundamental_cycle_signatures.py
+      - name: Run cycle-signature tests
+        run: python -m unittest scripts/tests/test_stage583cz3ah7_431_fundamental_cycle_signatures.py -v

@@ -1,7 +1,7 @@
 # Etapa 583-CZ.3-AH.7.161 — obstrução no nível dos conjuntos de 101 elementos
 
 **Data:** 17/12/2026  
-**Estado:** submetida à CI; escopo algébrico exato, com extensão combinatória condicional.
+**Estado:** CI 1 aprovada; certificado computacional gerado. Escopo algébrico exato, com extensão combinatória condicional.
 
 ## Comparação dos déficits
 
@@ -43,3 +43,5 @@ Em (m=300), o lado direito é:
 ## Limites lógicos
 
 A CI testa a álgebra e os valores numéricos. Não re-prova o lema estrutural para 101 elementos, não estabelece atingibilidade nem optimalidade e não reivindica novidade. A afirmação combinatória permanece condicional até auditoria independente do argumento estrutural.
+
+- CI 1: [run 49982504159](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/49982504159), `completed/success`; cinco testes, geração do certificado e upload aprovados. Artefato ID `17082643503`, SHA-256 `a4bedc295c1bd9e2326674f064d6a9f9a4fb478706ca125f088bae0a79fd084e`.

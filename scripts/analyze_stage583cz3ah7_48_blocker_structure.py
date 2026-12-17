@@ -101,6 +101,6 @@ def analyze(manifest):
 def main():
     p=argparse.ArgumentParser();p.add_argument("--manifest",type=Path,required=True);p.add_argument("--output",type=Path,required=True);a=p.parse_args()
     r=analyze(load_manifest(a.manifest));a.output.parent.mkdir(parents=True,exist_ok=True)
-    a.output.write_text(json.dumps(r,indent=2,sort_keys=True)+"\\n")
+    a.output.write_text(json.dumps(r,indent=2,sort_keys=True)+"\n")
     print(json.dumps({t:{h:{"edges":v["edge_count"],"blockers":v["blocker_count"],"support":v["class_frequency_in_blockers"],"intersections":v["pairwise_intersection_histogram"],"identical_support":v["identical_support_equivalence_classes"]} for h,v in f.items() if h!="cross_holonomy_blocker_overlap"}|{"overlap":f["cross_holonomy_blocker_overlap"]} for t,f in r["results_by_threshold"].items()},sort_keys=True))
 if __name__=="__main__": main()

@@ -51,8 +51,17 @@ def _local_tree_path(surface, start, finish, tree=None):
 
 
 def _graph_tree_and_routes(vertex_count, gluings, tree_override=None):
+    if tree_override is None:
+        allowed = set(range(len(gluings)))
+    else:
+        allowed = set(tree_override)
+        if len(allowed) != vertex_count - 1 or any(
+            not isinstance(i, int) or i < 0 or i >= len(gluings) for i in allowed
+        ):
+            raise ValueError("graph tree override must contain V-1 valid gluing indices")
     adjacency = [[] for _ in range(vertex_count)]
-    for index, edge in enumerate(gluings):
+    for index in sorted(allowed):
+        edge = gluings[index]
         u, v = edge["left"], edge["right"]
         adjacency[u].append((v, index))
         adjacency[v].append((u, index))
@@ -70,8 +79,9 @@ def _graph_tree_and_routes(vertex_count, gluings, tree_override=None):
                 queue.append(v)
     if len(parent) != vertex_count:
         raise ValueError("underlying graph must be connected")
+    if tree != allowed:
+        raise ValueError("graph tree override contains a cycle or is disconnected")
     return tree, parent, parent_edge
-
 
 def _graph_route(target, parent, parent_edge):
     route = []

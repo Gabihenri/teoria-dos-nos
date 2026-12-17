@@ -116,3 +116,7 @@ O verificador:
 **Conjectura auxiliar ainda aberta:** desigualdade de energia para famílias conectadas, cobridoras e com \(C_4\), em dimensão arbitrária.
 
 **Conjectura principal ainda aberta:** \(\mu\leq2^{m-1}\) para famílias conectadas, cobridoras e com \(C_4\).
+
+## 7. CI e homologação
+
+A execução [\`50017565878\`](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50017565878) terminou com sucesso. O verificador reproduziu o contraexemplo universal, a identidade algébrica e o censo ordenado 4×4; os quatro testes unitários foram aprovados. A CI homologa os cálculos finitos, não a conjectura restrita em dimensão arbitrária.

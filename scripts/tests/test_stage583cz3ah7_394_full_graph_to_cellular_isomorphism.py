@@ -31,3 +31,4 @@ def test_quotient_is_genus_two_with_two_boundary_components_and_rank_five():
     result = M.verify()
     assert result["quotient_surface"] == {"type": "orientable", "genus": 2}
     assert result["cellular_basis_rank"] == 5
+    assert result["quotient_counts"]["boundary_components"] == 2

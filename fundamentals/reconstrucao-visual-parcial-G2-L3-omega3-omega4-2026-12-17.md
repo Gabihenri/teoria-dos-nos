@@ -418,3 +418,6 @@ O validador agora exige `type(multiplicity) is int` para cada movimento e exige 
 Commits: `86b8b7a27981868eb5a1c1839bcf57819011d0ae` (correção) e `31065df0dfccdced3ed3e26902b9696ae9ca2274` (testes). CI: run `50164223019` estava em execução na última consulta; não registrar como aprovada até confirmação dos steps.
 
 Esta é uma verificação de tipagem e integridade do livro-caixa. Não valida a geometria dos discos de suporte nem a isotopia dos movimentos.
+
+
+**Resultado da CI:** o run `50164223019` concluiu com sucesso no job `unit-tests`. Os passos de regressão G2, bookkeeping do template e rejeição do template incompleto passaram. A homologação é restrita à validação estrutural do livro-caixa.

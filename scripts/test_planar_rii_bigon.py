@@ -70,5 +70,24 @@ class PlanarBigonVerifierTests(unittest.TestCase):
         self.assertTrue(any("rotation row" in e for e in validate_bigon(cert)))
 
 
+    def test_reversal_of_cyclic_order_is_rejected(self):
+        cert = build_fixture()
+        a, b = cert.crossings
+        reversed_order = replace(
+            a,
+            cyclic_darts=tuple(reversed(a.cyclic_darts)),
+            strand_by_dart=tuple(reversed(a.strand_by_dart)),
+        )
+        cert = replace(cert, crossings=(reversed_order, b))
+        self.assertTrue(any("cyclic_darts order" in e for e in validate_bigon(cert)))
+
+    def test_cyclic_shift_without_matching_strand_labels_is_rejected(self):
+        cert = build_fixture()
+        a, b = cert.crossings
+        shifted_only = replace(a, cyclic_darts=("a2", "a3", "a4", "a1"))
+        cert = replace(cert, crossings=(shifted_only, b))
+        self.assertTrue(any("opposite darts" in e for e in validate_bigon(cert)))
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)

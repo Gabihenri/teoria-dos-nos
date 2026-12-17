@@ -19,7 +19,7 @@ def is_minimal_cover(family, universe):
 
 def verify_r(r):
     U = tuple(range(r))
-    nonempty = [frozenset(s) for k in range(2, r+1]
+    nonempty = [frozenset(s) for k in range(2, r+1)
                 for s in combinations(U, k)]
     t = r - 1
     checked = 0

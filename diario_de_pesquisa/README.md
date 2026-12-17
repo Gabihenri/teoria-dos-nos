@@ -1,3 +1,4 @@
+- [Etapa 583-CZ.3-AH.7.326 — fechamento de ciclos e conservação elemento a elemento — 17/12/2026](etapa-583cz3ah7-326-cycle-closure-2026-12-17.md) — conservação cíclica por elemento e auditoria das duas faces quadradas e do ciclo externo.
 - [Etapa 583-CZ.3-AH.7.325 — identidade exata de transição nas arestas — 17/12/2026](etapa-583cz3ah7-325-edge-transition-lemma-2026-12-17.md) — lema local de remoção por gerador e auditoria das sete arestas da testemunha AH.7.322.
 - [Etapa 583-CZ.3-AH.7.324 — classificação dos posets de seis rótulos — 17/12/2026](etapa-583cz3ah7-324-six-label-poset-classification-2026-12-17.md) — classificação exata dos sete casos; omitir o máximo dá C6, omitir rótulo próprio deixa vértice universal.
 - [Etapa 583-CZ.3-AH.7.323 — busca por seis rótulos residuais — 17/12/2026](etapa-583cz3ah7-323-search-six-residual-labels-2026-12-17.md) — investigação computacional com semente fixa e regressão do certificado de cinco rótulos.

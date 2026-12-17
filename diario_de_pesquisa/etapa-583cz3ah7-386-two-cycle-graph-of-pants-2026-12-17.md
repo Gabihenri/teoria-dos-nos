@@ -10,7 +10,7 @@ Testar a regra de que, para um grafo conexo de espaços com (V) vértices e (E) 
 
 ## Modelo geométrico
 
-Cada vértice é uma superfície do tipo par de calças (esfera com três discos removidos), construída como complexo cubical planar: uma malha retangular de células quadradas com dois furos internos disjuntos. A construção recupera as três componentes de fronteira e valida o complexo pelo classificador independente de superfícies.
+Cada vértice é uma superfície do tipo par de calças (esfera com três discos removidos), construída como complexo cubical planar: uma malha retangular de células quadradas com dois furos internos disjuntos. A construção recupera as três componentes de fronteira triangulares, cada uma com três arestas e valida o complexo pelo classificador independente de superfícies.
 
 O grafo de incidência tem sequência de graus ((3,3,2,2)), quatro vértices e cinco arestas:
 [

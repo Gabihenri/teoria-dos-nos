@@ -1,4 +1,4 @@
-- AH.7.479 — **homologada** na CI `50116441921`: involução verificada nas 828.696 trocas (414.348 pares), 8 classes; 4 auto-reversas e 2 pares de classes reversas; histogramas refletidos exatamente.
+- AH.7.480 — cancelamento de observáveis ímpares sob reversão; soma de `φ(Δ)` nula para toda função ímpar; auditoria dos momentos 1, 3, 5 e 7 pendente.\n- AH.7.479 — **homologada** na CI `50116441921`: involução verificada nas 828.696 trocas (414.348 pares), 8 classes; 4 auto-reversas e 2 pares de classes reversas; histogramas refletidos exatamente.
 - AH.7.471 — lema demonstrado para a atualização do corte fundamental sob troca de base; auditoria implementada nas duas transições secundárias, CI pendente.
 - AH.7.470 — **homologada** na CI `50109897578`: partições fundamentais e fronteiras de acordes verificadas nas duas trocas; quedas de inclinação 1 e 3 reproduzidas exatamente.
 - AH.7.469 — **homologada** na CI `50109717630`: 8.712 árvores, 156.816 pares árvore-aresta, zero divergências na identidade do corte fundamental.

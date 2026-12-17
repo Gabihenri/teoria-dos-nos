@@ -1,0 +1,26 @@
+name: Verify Stage 583-CZ.3-AH.7.319 Comparable Residual Labels
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/verify_stage583cz3ah7_319_comparable_labels_in_component.py"
+      - "scripts/tests/test_stage583cz3ah7_319_comparable_labels_in_component.py"
+      - ".github/workflows/verify-stage583cz3ah7-319.yml"
+      - "diario_de_pesquisa/etapa-583cz3ah7-319-comparable-labels-in-component-2026-12-17.md"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  deterministic-search:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run deterministic search
+        run: python scripts/verify_stage583cz3ah7_319_comparable_labels_in_component.py
+      - name: Unit tests
+        run: |
+          python -m pip install pytest
+          pytest -q scripts/tests/test_stage583cz3ah7_319_comparable_labels_in_component.py

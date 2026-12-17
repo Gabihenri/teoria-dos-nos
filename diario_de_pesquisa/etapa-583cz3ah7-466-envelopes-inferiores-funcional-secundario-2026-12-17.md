@@ -64,6 +64,10 @@ Para cada aresta:
 
 O resultado é uma análise lexicográfica de árvores geradoras no grafo auxiliar. Não implica transformação de nós/enlaces, equivalência topológica, nem constitui invariante topológico.
 
+## Homologação CI
+
+**Homologada** na CI `50110522858`. O cálculo exato do envelope secundário, o artefato e os três testes unitários passaram. Permanecem confirmados os dois eventos secundários: ((1,5)) em (delta=-6) e ((4,6)) em (delta=-17/3).
+
 ## Homologação
 
-Pendente de cálculo integral, inspeção do artefato e testes CI.
+**Homologada** na CI `50110522858`.

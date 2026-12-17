@@ -105,5 +105,5 @@ def test_nonclosed_face_walk_is_rejected():
 def test_empty_vertex_link_is_rejected():
     data = polygon("x", 3)
     data["vertices"].append("isolated")
-    with pytest.raises(ValueError, match="empty link"):
+    with pytest.raises(ValueError, match="not connected"):
         M.classify_surface(data)

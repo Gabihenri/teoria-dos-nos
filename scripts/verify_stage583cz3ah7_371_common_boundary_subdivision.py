@@ -30,6 +30,10 @@ def subdivide_selected_boundary(surface, selected_cycle, target_length):
         "faces": [list(face) for face in surface["faces"]],
         "boundary_cycles": [list(cycle) for cycle in surface["boundary_cycles"]],
     }
+    selected_index = surface["boundary_cycles"].index(selected_cycle)
+    if factor == 1:
+        return result, result["boundary_cycles"][selected_index]
+
     split_map = {}
     for eid, _ in selected_cycle:
         if eid in split_map:
@@ -61,7 +65,6 @@ def subdivide_selected_boundary(surface, selected_cycle, target_length):
     result["faces"] = [rewrite_walk(face) for face in result["faces"]]
     result["boundary_cycles"] = [rewrite_walk(cycle) for cycle in result["boundary_cycles"]]
     validate_surface(result)
-    selected_index = surface["boundary_cycles"].index(selected_cycle)
     return result, result["boundary_cycles"][selected_index]
 
 

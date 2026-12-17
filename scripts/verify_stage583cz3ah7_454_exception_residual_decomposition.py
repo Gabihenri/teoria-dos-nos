@@ -31,10 +31,18 @@ def scenario_key(row, exchanged, companion):
         raise AssertionError("unexpected edge pair")
     return values[exchanged], values[companion]
 
-def decompose(row, baseline_secondary):
+def decompose(row, baseline_secondary, exchanged, companion):
     pair = int(row["pair_secondary_minimum"])
-    isolated_a = int(row["isolated_a"]["secondary_minimum"])
-    isolated_b = int(row["isolated_b"]["secondary_minimum"])
+    if len(row["edges"]) != 2 or len(row["deltas"]) != 2:
+        raise AssertionError("raw pair scenario must contain two edges and two deltas")
+    isolated_by_edge = {
+        edge(row["edges"][0]): row["isolated_a"],
+        edge(row["edges"][1]): row["isolated_b"],
+    }
+    if set(isolated_by_edge) != {exchanged, companion}:
+        raise AssertionError("isolated profiles do not match the two scenario edges")
+    isolated_a = int(isolated_by_edge[exchanged]["secondary_minimum"])
+    isolated_b = int(isolated_by_edge[companion]["secondary_minimum"])
     baseline = int(baseline_secondary)
     residual = pair - isolated_a - isolated_b + baseline
     return {
@@ -72,7 +80,7 @@ def verify():
         raise AssertionError("signed scenarios do not align")
     scenarios = []
     for key in sorted(raw[left_key]):
-        left, right = decompose(raw[left_key][key], baseline), decompose(raw[right_key][key], baseline)
+        left, right = decompose(raw[left_key][key], baseline, EDGE_01, COMPANION), decompose(raw[right_key][key], baseline, EDGE_23, COMPANION)
         for side, values in ((left_key, left), (right_key, right)):
             if values["reconstructed_secondary_interaction"] != residuals[(side, key)]:
                 raise AssertionError("raw decomposition disagrees with AH.429 residual")

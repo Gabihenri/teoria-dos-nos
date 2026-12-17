@@ -89,7 +89,8 @@ class TestOrientedTangleTranscription(unittest.TestCase):
         )
         errors = relative_boundary_errors(initial, final)
         self.assertTrue(any("boundary endpoint signature differs" in e for e in errors), errors)
-\n    def test_rejects_invalid_sign(self):
+
+    def test_rejects_invalid_sign(self):
         t = valid()
         c = Crossing("c1", ("a", "b", "c", "d"), ("a", "c"), 0)
         bad = OrientedTangle(t.tangle_id, t.boundary_order, (c,), t.arcs)

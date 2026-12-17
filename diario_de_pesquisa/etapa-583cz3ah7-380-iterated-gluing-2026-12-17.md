@@ -84,3 +84,13 @@ A implementação cobre superfícies compactas orientáveis representadas por ap
 ## Critério de homologação
 
 A homologação depende da aprovação do verificador e dos testes automatizados na CI. A aprovação atesta os casos finitos codificados, não a generalidade da associatividade topológica.
+
+
+## Homologação computacional
+
+- [Execução 50051897741](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50051897741) — sucesso na implementação e nos testes.
+- [Execução 50051936636](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50051936636) — sucesso após inclusão do diário e índice; verificador e suíte automatizada concluídos.
+- O verificador confirmou: toro pela colagem das duas fronteiras de dois anéis; mesmo tipo topológico nas duas parentizações de três anéis; invariância topológica sob reordenação de pares disjuntos.
+- Cinco testes automatizados aprovados.
+
+**Homologação limitada:** a etapa valida as instâncias finitas e a reconstrução de fronteiras implementada. A associatividade geral permanece apoiada no argumento de quociente comum sob compatibilidade dos mapas de identificação, não em extrapolação dos exemplos.

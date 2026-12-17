@@ -34,3 +34,23 @@ O ótimo é relativo aos caminhos no grafo finito de trocas e aos pesos dos mapa
 - `.github/workflows/verify-stage583cz3ah7-417.yml`
 
 Resultado e CI aguardando execução.
+
+## Resultado homologado
+
+A CI específica **50070432614** concluiu com sucesso. O script principal terminou sem erro e os testes reportaram **2 passed**.
+
+Resultados do cálculo ponderado:
+- 8 objetos e 18 arestas não orientadas;
+- 56 pares ordenados distintos examinados;
+- 56 caminhos mínimos verificados;
+- 112 replays exatos, contando caminho e inversa;
+- 36 dos 56 pares ordenados melhoram estritamente o custo do caminho via raiz da AH.414;
+- soma dos custos mínimos: **242 movimentos**;
+- soma dos custos via árvore enraizada: **434 movimentos**;
+- maior custo mínimo entre os pares: **7 movimentos**.
+
+A soma cai em 192 movimentos, aproximadamente 44,2%, em relação ao transporte composto pela raiz e pela árvore. A simetria das arestas e inversas faz os 36 pares ordenados melhorados corresponderem a 18 pares não ordenados.
+
+**Interpretação:** no grafo finito ponderado, Dijkstra encontrou caminhos de custo mínimo e o replay confirmou que cada caminho leva exatamente à tupla-alvo; suas inversas também recuperam a origem. O resultado é ótimo somente entre caminhos compostos pelas 18 arestas certificadas. Não demonstra minimalidade entre todas as palavras em geradores Nielsen de `Aut(F5)`.
+
+Execução: https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50070432614

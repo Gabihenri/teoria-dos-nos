@@ -1,4 +1,5 @@
-- AH.7.498 — **homologada** na CI `50125918798`: ranking combinádico de histogramas esparsos, com 2.345 casos exaustivos de teste; artefato `17150270895`. Método aprovado; aplicação ao censo real e economia efetiva ainda não medidas.
+- AH.7.499 — aplicação do ranking esparso ao censo AH.494: extração dos oito histogramas, reconstrução exata e comparação JSON/gzip com radix; verificador, testes e CI em execução; nenhum resultado de economia confirmado.
+- AH.7.498 — **homologada** na CI `50125918798`: ranking combinádico de histogramas esparsos, com 2.345 casos exaustivos de teste; artefato `17150270895`. Aplicação ao censo real em AH.499.
 - AH.7.497 — **homologada** na CI `50125565269`: limite inferior `ceil(log2 N)` para códigos binários injetivos de comprimento fixo; codificação mista atinge o limite em caixas finitas; artefato `17148582777`.
 - AH.7.496 — **homologada** na CI `50125314720`: codificação mista bijetiva em caixas finitas; verificador, testes e artefato `17150630147` aprovados.
 - AH.7.495 — **homologada** na CI `50125199968`: injetividade radix sob `0≤x<B`, aplicação ao censo AH.492, verificador, testes e artefato `17148817763` aprovados.

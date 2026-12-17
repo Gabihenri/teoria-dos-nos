@@ -29,3 +29,16 @@ A verificação consolida as 18 transições específicas geradas pelo procedime
 - `.github/workflows/verify-stage583cz3ah7-410.yml`
 
 Resultado numérico e CI aguardando execução.
+
+## Resultado e homologação
+
+Workflow `50067178355` concluído com sucesso.
+- Verificador global: aprovado.
+- Testes: **2 passed**.
+- Transições: 18/18.
+- Replay direto: 18/18.
+- Replay inverso: 18/18.
+- Comprimento máximo de caminho: 6 movimentos.
+- Total de movimentos nos 18 certificados: 48.
+
+**Conclusão homologada:** para cada uma das 18 transições específicas, há uma sequência explícita de movimentos Nielsen que leva a tupla candidata à tupla-alvo, e a sequência inversa recupera exatamente a origem. O resultado não estende automaticamente a equivalência a outras apresentações ou identificações topológicas.

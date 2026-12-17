@@ -1,0 +1,27 @@
+import importlib.util, pathlib, unittest
+PATH=pathlib.Path(__file__).parents[1]/"analyze_stage583cz3ah7_208_148set_obstruction.py"
+SPEC=importlib.util.spec_from_file_location("ah7208",PATH)
+ah=importlib.util.module_from_spec(SPEC); SPEC.loader.exec_module(ah)
+class AH7208Tests(unittest.TestCase):
+    def test_deficit_formula_boundaries(self):
+        self.assertEqual(ah.deficit(148,148),1-sum((147-r)*ah.C(148,r) for r in range(2,147)))
+        self.assertEqual(ah.deficit(148,147),-sum((147-r)*ah.C(147,r) for r in range(2,147)))
+    def test_delta_exact(self):
+        expected=[
+        -26549347860790338239424408355957680376664744785935623846934986718256450610951273903691996297743248393421229848847827600,
+        -20618793907648300680494440635523235201862872452562319605815203294081158621476370716346664974079147794763228942587105713,
+        -2172719606210812387077727579166626247304251986284585976956313183977289841344270904021037274739593651107876237249134010,
+        39652535221019707517280315211360769934125600680049318037358536851775997254276629777151975219217644232521899210878099090,
+        123303044875480747325996400792415562296985306012717126065988236923282571445518431139498000207132119999781450107132565289,
+        279567284157031102911000615997381561735496839578751832769505040190837880189576872178412559732508307013722293510767425826]
+        self.assertEqual([ah.delta(m) for m in range(438,444)],expected)
+    def test_first_positive_threshold(self):
+        self.assertTrue(all(ah.delta(m)<0 for m in (438,439,440)))
+        self.assertGreater(ah.delta(441),0)
+    def test_exact_normalized_monotonicity(self):
+        for m in range(441,454):
+            self.assertGreater(ah.delta(m+1)*ah.C(m,147),ah.delta(m)*ah.C(m+1,147))
+    def test_conditional_bound(self):
+        self.assertEqual(ah.universal_bound(441),5678427533559109442634479259704134998683685636311318620907158346960131860347876614379189975878386763464070479782241657298863452394722)
+        with self.assertRaises(ValueError): ah.universal_bound(440)
+if __name__=="__main__": unittest.main()

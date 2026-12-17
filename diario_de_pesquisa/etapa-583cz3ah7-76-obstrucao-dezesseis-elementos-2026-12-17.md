@@ -1,7 +1,7 @@
 # Etapa 583-CZ.3-AH.7.76 — obstrução no nível dos conjuntos de dezesseis elementos
 
 **Data:** 17/12/2026  
-**Estado:** LIMITE ESTRUTURAL DEMONSTRADO; TESTES IMPLEMENTADOS; AUDITORIA PARAMÉTRICA E CI PENDENTES.
+**Estado:** HOMOLOGADA — CI concluída com sucesso.
 
 ## 1. Configuração
 
@@ -83,7 +83,7 @@ O script enumera vetores inteiros não negativos (g2,...,g16) com soma ≤m e ve
 \]
 vetores.
 
-A auditoria finita não substitui o argumento estrutural geral; ela confere a implementação da contagem nos parâmetros examinados. Não há alegação de sharpness nem classificação de extremizadores.
+A auditoria finita não substitui o argumento estrutural geral; ela confere a implementação da contagem nos parâmetros examinados. Não há alegação de sharpness nem classificação de extremizadores.\n\n**Homologação CI:** workflow run `49945092682`, conclusão `success`; testes, auditoria e upload aprovados. Foram auditados 7.354.710 vetores (m=10: 2.042.975; m=11: 5.311.735). Artefato `17066444687`, SHA-256 `d7e183efc6c580c596daea171824141207215d8869b3c9737a28d247864cd0c7`.
 
 ## 7. Arquivos
 
@@ -92,4 +92,4 @@ A auditoria finita não substitui o argumento estrutural geral; ela confere a im
 - `.github/workflows/verify-stage583cz3ah7-76.yml`
 - certificado: `artifacts/ah776-sextodecuple-obstruction.json`
 
-**Conclusão:** o caso excepcional de quinze geradores é uma estrela de quinze pares; a obstrução do nível 16 melhora AH.7.75 a partir de m=45. A homologação aguarda a CI.
+**Conclusão:** o caso excepcional de quinze geradores é uma estrela de quinze pares; a obstrução do nível 16 melhora AH.7.75 a partir de m=45. Etapa homologada.

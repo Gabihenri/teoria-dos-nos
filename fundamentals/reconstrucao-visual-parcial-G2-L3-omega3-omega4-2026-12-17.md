@@ -443,3 +443,6 @@ O teste foi corrigido para deslocar as duas tuplas em conjunto, preservando a as
 
 
 **Homologação corretiva confirmada:** o commit `c4ab6310266c137fda73335d2d43d45e8db2dcb9` passou na CI run `50164882586`, job `planar-certificate-tests`; o step `Run planar RII verifier regression tests` concluiu com sucesso. O teste de deslocamento cíclico agora preserva simultaneamente a associação dart→strand. A suíte homologada cobre a fixture sintética do verificador, não uma transcrição de G2.
+
+
+**Homologação dos testes adversariais de ordem cíclica:** commit `55dd07c651cc500123231fbc07c883eb9374ea4f`; CI run `50166218124`, job `planar-certificate-tests`, sucesso. Foram executados 12 testes, incluindo aceitação de deslocamento cíclico consistente, rejeição de rótulos de strands desalinhados e rejeição da reversão da ordem cíclica. Escopo: verificador e fixture sintética; não certifica transcrição ou isotopia de G2.

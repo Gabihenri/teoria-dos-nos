@@ -52,6 +52,16 @@ Os números são propriedades do grafo ponderado finito e do critério lexicogr�
 - A CI duplicada 50075196106 não é necessária para a homologação; não substitui a execução principal.
 - A suíte foi posteriormente convertida para `unittest` e o workflow atualizado para eliminar a instalação externa de pytest. A validação da revisão de infraestrutura é acompanhada separadamente pela CI 50075961456.
 
+## Estrutura das interações com a árvore-base
+
+Classificando os 99 cenários afetados pelo número de arestas perturbadas que pertencem à árvore-base AH.421:
+
+- 21 cenários perturbam duas arestas da árvore-base;
+- 58 cenários perturbam uma aresta da árvore-base e uma aresta fora dela;
+- 20 cenários perturbam duas arestas fora da árvore-base.
+
+A instabilidade não se concentra apenas em perturbações das arestas escolhidas: 20 dos 99 cenários afetados envolvem exclusivamente arestas não pertencentes à árvore-base. Isso é compatível com trocas competitivas de arestas na árvore geradora mínima. O resultado é descritivo para esta enumeração, não um princípio geral sobre MSTs.
+
 ## Limites
 
 O experimento trata apenas de pares de arestas, com perturbações inteiras individuais de magnitude 1 em cada membro do par, no grafo ponderado finito certificado. Não cobre perturbações de três ou mais arestas, amplitudes arbitrárias, domínio contínuo, nem invariantes topológicos gerais. A CI valida a execução do algoritmo e os testes codificados; não transforma os resultados em teorema geral sobre grafos ou sobre grupos de tranças/nós.

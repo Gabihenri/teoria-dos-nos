@@ -1,0 +1,49 @@
+name: Verify Stage 583-CZ.3-AH.7.477 Exchange Validity Audit
+run-name: AH.7.477 valid versus disconnected exchange candidates
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/verify_stage583cz3ah7_477_exchange_validity_audit.py"
+      - "scripts/tests/test_stage583cz3ah7_477_exchange_validity_audit.py"
+      - "scripts/verify_stage583cz3ah7_472_all_exchange_cut_updates.py"
+      - "scripts/verify_stage583cz3ah7_466_secondary_lower_envelopes.py"
+      - "scripts/verify_stage583cz3ah7_456_all_edge_response_classes.py"
+      - ".github/workflows/verify-stage583cz3ah7-477.yml"
+  workflow_dispatch:
+concurrency:
+  group: ah477-exchange-validity-audit
+  cancel-in-progress: true
+permissions:
+  contents: read
+jobs:
+  exchange-validity:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Classify all candidate basis exchanges by connectivity
+        run: python scripts/verify_stage583cz3ah7_477_exchange_validity_audit.py > result.json
+      - name: Publish result summary
+        run: |
+          python - <<'PY'
+          import json, os
+          d=json.load(open("result.json",encoding="utf-8"))
+          lines=["## AH.7.477 — exchange validity audit",
+                 f"- Candidate configurations: {d['candidate_configurations']}",
+                 f"- Valid tree exchanges: {d['valid_tree_exchanges']}",
+                 f"- Disconnected candidates: {d['invalid_disconnected_candidates']}",
+                 f"- All candidates classified: {d['all_candidates_classified']}"]
+          with open(os.environ["GITHUB_STEP_SUMMARY"],"a",encoding="utf-8") as f:
+              f.write("\n".join(lines)+"\n")
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ah477-exchange-validity-audit
+          path: result.json
+          if-no-files-found: error
+      - name: Run AH.477 unit tests
+        run: python scripts/tests/test_stage583cz3ah7_477_exchange_validity_audit.py -v

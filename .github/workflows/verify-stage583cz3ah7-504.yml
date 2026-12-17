@@ -42,3 +42,5 @@ jobs:
           if-no-files-found: error
       - name: Run AH.504 unit tests
         run: python scripts/tests/test_stage583cz3ah7_504_s3_boundary_census.py -v
+
+# Re-run after coordinate-cycle regression test was added.

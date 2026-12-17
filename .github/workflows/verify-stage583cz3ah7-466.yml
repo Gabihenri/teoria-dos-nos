@@ -1,0 +1,46 @@
+name: Verify Stage 583-CZ.3-AH.7.466 Secondary Lower Envelopes
+run-name: AH.7.466 exact secondary lower envelopes
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/verify_stage583cz3ah7_466_secondary_lower_envelopes.py"
+      - "scripts/tests/test_stage583cz3ah7_466_secondary_lower_envelopes.py"
+      - "scripts/verify_stage583cz3ah7_456_all_edge_response_classes.py"
+      - ".github/workflows/verify-stage583cz3ah7-466.yml"
+  workflow_dispatch:
+concurrency:
+  group: ah466-secondary-envelope
+  cancel-in-progress: true
+permissions:
+  contents: read
+jobs:
+  secondary-envelope:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Compute exact secondary lower envelopes
+        run: python scripts/verify_stage583cz3ah7_466_secondary_lower_envelopes.py > result.json
+      - name: Publish result summary
+        run: |
+          python - <<'PY'
+          import json, os
+          d=json.load(open("result.json",encoding="utf-8"))
+          lines=["## AH.7.466 — secondary lower envelopes",
+                 f"- Edges examined: {d['edge_count']}",
+                 f"- Secondary switches: {d['total_secondary_switches']}",
+                 f"- Edges with secondary switches: {d['edges_with_secondary_switches']}"]
+          with open(os.environ["GITHUB_STEP_SUMMARY"],"a",encoding="utf-8") as f:
+              f.write("\\n".join(lines)+"\\n")
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ah466-secondary-lower-envelopes
+          path: result.json
+          if-no-files-found: error
+      - name: Run AH.466 unit tests
+        run: python -m unittest scripts/tests/test_stage583cz3ah7_466_secondary_lower_envelopes.py -v

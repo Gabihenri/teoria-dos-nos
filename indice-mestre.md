@@ -1,3 +1,4 @@
+- AH.7.502 — **em CI**: limite informacional condicional para 183 multiplicidades independentes após quociente por reversão; hipótese de suporte conhecido e independência explicitada.
 - AH.7.501 — **verificador aprovado; testes pendentes** na CI `50127268067`: reconstrução exata; 8→6 classes e 348→183 termos; JSON 3.781→2.474 B (−34,6%); gzip 1.266→915 B (−27,7%); artefato `17151210766`.
 - AH.7.500 — **homologada** na CI `50126933174`: 8 assinaturas estruturais, 8 verificações de transposição e testes unitários aprovados; 828.696 trocas preservadas; artefato `17150890840`.
 - AH.7.499 — **homologada** nas CIs `50126231889` e `50126312286`: reconstrução exata de 828.696 trocas em 8 classes; ranking esparso reduz JSON de 3.443 para 1.344 B (−61,0%) e gzip de 1.248 para 904 B (−27,6%); artefato `17150126373`.

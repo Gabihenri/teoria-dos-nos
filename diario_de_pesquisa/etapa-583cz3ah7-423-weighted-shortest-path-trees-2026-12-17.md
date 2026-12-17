@@ -34,3 +34,35 @@ Dijkstra minimiza distâncias da raiz individualmente, não a soma global das ar
 - `.github/workflows/verify-stage583cz3ah7-423.yml`
 
 Resultado aguardando CI.
+
+## Resultado homologado
+
+A CI **50073330543** concluiu com sucesso, com **2 testes aprovados** (9,53 s).
+
+### Resultados por raiz
+
+| Raiz | Custo da árvore | Escore dos 11 ciclos | Maior ciclo |
+|---:|---:|---:|---:|
+| 0 | 17 | 134 | 17 |
+| 1 | 19 | 144 | 21 |
+| 2 | **16** | **124** | **16** |
+| 3 | 18 | 142 | 19 |
+| 4 | 17 | 130 | 18 |
+| 5 | 31 | 154 | 21 |
+| 6 | 22 | 149 | 21 |
+| 7 | 18 | 129 | 19 |
+
+Foram produzidas **8 árvores distintas**. Os custos distintos são 16, 17, 18, 19, 22 e 31; os escores cíclicos distintos são 124, 129, 130, 134, 142, 144, 149 e 154.
+
+### Comparação com AH.419–421
+
+- A menor árvore de caminhos mínimos ponderados por raiz tem custo **16** (raiz 2), ainda acima do custo **15** da MST global certificada por enumeração exaustiva na AH.419.
+- A árvore da raiz 2 tem escore cíclico **124**, igual ao escore secundário da árvore selecionada lexicograficamente na AH.421.
+- Apesar da igualdade de escore, são árvores distintas: Dijkstra otimiza distâncias a partir da raiz; AH.421 seleciona entre as MSTs globais pelo escore secundário.
+- A raiz 2 também minimiza o maior custo individual de ciclo entre as árvores de caminhos mínimos encontradas (16). Isso é uma observação do conjunto de oito árvores, não uma otimização global sobre todas as árvores geradoras.
+
+### Conclusão
+
+A dependência da raiz persiste sob Dijkstra: as oito raízes geram oito árvores distintas. O melhor perfil observado (raiz 2) atinge o mesmo escore agregado de ciclos da árvore lexicográfica AH.421, mas não o mesmo custo primário da MST. Essa coincidência sugere uma comparação estrutural útil, sem identificar os dois critérios nem estabelecer uma nova invariância.
+
+CI: https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50073330543

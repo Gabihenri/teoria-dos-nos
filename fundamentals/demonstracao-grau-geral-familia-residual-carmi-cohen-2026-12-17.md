@@ -72,3 +72,30 @@ A demonstração acima fecha apenas a álgebra. As três premissas geométricas/
 ## 4. Verificação computacional
 
 O script `scripts/verify_carmi_cohen_residual_degree.py` realiza a conversão exata para a base (1,x). A suíte foi ampliada para todos os comprimentos ímpares de 1 a 101, além dos casos destacados L=23 e L=31. A prova geral, porém, é a indução algébrica das seções 1–2; a bateria computacional é uma checagem independente de implementação.
+
+## 5. Origem da correção da recorrência pela relação skein
+
+A revisão externa fornece também os dados locais para a relação skein na família marcada:
+[
+V_1=x^2+x^6-x^8,qquad H=-x-x^5,
+]
+onde H é o smoothing orientado fixo. Na convenção da fonte,
+[
+x^{-2}V_+-x^2V_-=pV_0.
+]
+Multiplicando por (x^2):
+[
+V_+=x^4V_-+x^2pV_0.
+]
+Se a troca do crossing marcado no diagrama residual é de fato reduzida por um RII ao diagrama de comprimento (L-2), então (V_-=V_{L-2}), e com (V_0=H):
+[
+V_L=x^4V_{L-2}+x^2pH.
+]
+O cálculo exato em Laurent polynomials dá
+[
+x^2(x-x^{-1})(-x-x^5)
+=x^2-x^4+x^6-x^8=C(x).
+]
+Isso recupera a recorrência usada nas seções anteriores.
+
+**Separação da evidência:** a manipulação skein e a identidade (x^2pH=C(x)) foram verificadas exatamente no código desta pesquisa. A identificação geométrica (V_-=V_{L-2}), isto é, que o diagrama após a troca do crossing realmente contém o par RII cancelável sem alterar o restante do tangle marcado, ainda depende da figura/descrição da família e precisa ser reconstruída independentemente. A auditoria externa recomenda que essa identificação seja explicitada em uma figura própria; substituir um crossing arbitrário do braid usual do trevo não basta.

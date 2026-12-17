@@ -55,7 +55,7 @@ A classificação foi obtida por enumeração integral das 2744 configurações 
 
 O grafo induzido em \(Q_3\setminus\{111\}\) tem nove arestas e sequência de graus:
 \[
-(2,2,2,2,2,3,3).
+(2,2,2,3,3,3,3).
 \]
 Ele é conexo. A testemunha AH.7.335 realiza exatamente essa estrutura após identificação dos vértices essenciais com os sete subconjuntos não vazios.
 
@@ -76,3 +76,12 @@ A hipótese de sete rótulos, portanto, força uma estrutura combinatória altam
 - \`scripts/verify_stage583cz3ah7_343_seven_label_rigidity.py\`
 - \`scripts/tests/test_stage583cz3ah7_343_seven_label_rigidity.py\`
 - \`.github/workflows/verify-stage583cz3ah7-343.yml\`
+
+
+## 9. Auditoria da primeira execução CI e correção
+
+A primeira execução [50039727874](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50039727874) falhou no verificador, antes dos testes. A classificação das 2744 configurações e a rigidez dos bloqueadores passaram; o erro estava apenas na sequência de graus registrada para \(Q_3\setminus\{111\}\). A sequência correta é:
+\[
+(2,2,2,3,3,3,3),
+\]
+não \((2,2,2,2,2,3,3)\). O grafo tem nove arestas: quatro vértices de grau 3 e três de grau 2. O script, os testes e este diário foram corrigidos; a CI seguinte deverá validar a versão corrigida.

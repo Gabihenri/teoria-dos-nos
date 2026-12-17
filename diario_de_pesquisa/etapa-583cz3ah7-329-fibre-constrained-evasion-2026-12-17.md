@@ -65,3 +65,9 @@ A conclusão é mais forte que a enumeração abstrata AH.7.328, mas seu escopo 
 O script `scripts/verify_stage583cz3ah7_329_fibre_constrained_evasion.py` importa o certificado AH.7.322, verifica as consequências das fibras, enumera as 216 atribuições e confirma a distribuição exata. Três testes cobrem o universo admissível, o máximo e a recuperação da testemunha original.
 
 **Estado:** obstrução finita demonstrada para o esqueleto AH.7.322; generalização para outros esqueletos permanece aberta.
+
+## 6. CI e homologação
+
+A execução GitHub Actions [50034894429](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/50034894429) concluiu com sucesso. O enumerador das 216 atribuições e os três testes automatizados passaram.
+
+**AH.7.329 homologada pela CI**, restrita ao esqueleto AH.7.322 e às consequências de fibra formalizadas nesta etapa.

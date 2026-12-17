@@ -81,9 +81,15 @@ def test_edge_with_three_face_sides_is_rejected():
 
 def test_disconnected_complex_is_rejected():
     data = {
-        "vertices": ["a", "b", "c", "d"],
-        "edges": {"e": ("a", "b"), "f": ("c", "d")},
-        "faces": [[("e", 1)], [("f", 1)]],
+        "vertices": ["a0", "a1", "a2", "b0", "b1", "b2"],
+        "edges": {
+            "a": ("a0", "a1"), "b": ("a1", "a2"), "c": ("a2", "a0"),
+            "d": ("b0", "b1"), "e": ("b1", "b2"), "f": ("b2", "b0"),
+        },
+        "faces": [
+            [("a", 1), ("b", 1), ("c", 1)],
+            [("d", 1), ("e", 1), ("f", 1)],
+        ],
     }
     with pytest.raises(ValueError, match="not connected"):
         M.classify_surface(data)

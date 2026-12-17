@@ -1,0 +1,29 @@
+name: Verify Stage 583-CZ.3-AH.7.430 Interaction Pair Structure
+run-name: AH.7.430 structural localization of scalar interaction pairs
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/verify_stage583cz3ah7_425_single_edge_sensitivity.py"
+      - "scripts/verify_stage583cz3ah7_427_two_edge_sensitivity.py"
+      - "scripts/verify_stage583cz3ah7_428_pairwise_synergy.py"
+      - "scripts/verify_stage583cz3ah7_429_interaction_residuals.py"
+      - "scripts/verify_stage583cz3ah7_430_interaction_pair_structure.py"
+      - "scripts/tests/test_stage583cz3ah7_430_interaction_pair_structure.py"
+      - ".github/workflows/verify-stage583cz3ah7-430.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  pair-structure:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Exhaustive structural localization
+        run: python scripts/verify_stage583cz3ah7_430_interaction_pair_structure.py
+      - name: Run structural classification tests
+        run: python -m unittest scripts/tests/test_stage583cz3ah7_430_interaction_pair_structure.py -v

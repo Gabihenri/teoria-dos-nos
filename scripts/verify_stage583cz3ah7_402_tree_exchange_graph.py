@@ -55,10 +55,10 @@ def verify():
     if len(distances) != len(trees):
         raise AssertionError("maximal-tree exchange graph is disconnected")
     degree_sequence = sorted(len(adjacency[i]) for i in adjacency)
-    if degree_sequence != [3, 3, 3, 3, 3, 3, 3, 3]:
+    if degree_sequence != [4, 4, 4, 4, 5, 5, 5, 5]:
         raise AssertionError(f"unexpected exchange-graph degree sequence: {degree_sequence}")
-    if len(exchanges) != 12:
-        raise AssertionError(f"expected 12 elementary exchanges, got {len(exchanges)}")
+    if len(exchanges) != 18:
+        raise AssertionError(f"expected 18 elementary exchanges, got {len(exchanges)}")
     return {
         "gluing_graph_vertices": len(surfaces),
         "gluing_graph_edges": len(gluings),

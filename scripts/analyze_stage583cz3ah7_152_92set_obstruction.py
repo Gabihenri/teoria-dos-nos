@@ -95,7 +95,7 @@ def main():
     rows=audit_parameters(args.min_m,args.max_m)
     result={
       "stage":"AH.7.152",
-      "ninety_two_set_counting":"A minimal generating subfamily for a 92-set has at most 90 members. If it has 90, all generators are pairs sharing the unique remaining point, hence a star. N92 <= g92 + sum_{r=2}^{90} C(a,r) + C(q,91), a=sum(g2,...,g91), q=g2.",
+      "ninety_two_set_counting":"A minimal generating subfamily for a 92-set has at most 91 members. If it has 91, all generators are pairs sharing the unique remaining point, hence a star. N92 <= g92 + sum_{r=2}^{90} C(a,r) + C(q,91), a=sum(g2,...,g91), q=g2.",
       "deficit":"D92>=C(m,92)-sum_{r=2}^{90}(91-r)C(m,r).",
       "star_exception":"C(q,91), exactly choosing 91 leaves of the star.",
       "improvement":"D92-D91=C(m,92)-C(m,91)-sum_{r=2}^{90}C(m,r). First positive at m=273; negative at m=272.",

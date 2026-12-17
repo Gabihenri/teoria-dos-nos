@@ -1,0 +1,26 @@
+name: Verify Stage 583-CZ.3-AH.7.343 Seven-Label Rigidity
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/verify_stage583cz3ah7_343_seven_label_rigidity.py"
+      - "scripts/tests/test_stage583cz3ah7_343_seven_label_rigidity.py"
+      - ".github/workflows/verify-stage583cz3ah7-343.yml"
+      - "diario_de_pesquisa/etapa-583cz3ah7-343-seven-label-rigidity-2026-12-17.md"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  seven-label-rigidity:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify exact three-cube classification
+        run: python scripts/verify_stage583cz3ah7_343_seven_label_rigidity.py
+      - name: Run tests
+        run: |
+          python -m pip install pytest
+          pytest -q scripts/tests/test_stage583cz3ah7_343_seven_label_rigidity.py

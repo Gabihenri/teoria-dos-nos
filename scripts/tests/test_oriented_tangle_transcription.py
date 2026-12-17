@@ -1,7 +1,8 @@
 import unittest
 from scripts.verify_oriented_tangle_transcription import (
     Crossing, OrientedArc, OrientedTangle, validate_tangle,
-    boundary_orientation_signature, relative_boundary_errors,
+    boundary_orientation_signature, boundary_connectivity_signature,
+    relative_boundary_errors,
 )
 
 def valid():
@@ -65,6 +66,30 @@ class TestOrientedTangleTranscription(unittest.TestCase):
             boundary_orientation_signature(valid()),
             (("N", "outgoing"), ("E", "incoming"), ("S", "incoming"), ("W", "outgoing")),
         )
+
+    def test_boundary_connectivity_traces_strand_pairing(self):
+        self.assertEqual(
+            boundary_connectivity_signature(valid()),
+            (("N", "S"), ("W", "E")),
+        )
+
+    def test_relative_boundary_check_rejects_changed_strand_pairing(self):
+        initial = valid()
+        changed_crossing = Crossing(
+            "c1", ("a", "c", "b", "d"), ("a", "b"), 1
+        )
+        final = OrientedTangle(
+            "final",
+            initial.boundary_order,
+            (changed_crossing,),
+            initial.arcs,
+        )
+        self.assertEqual(
+            boundary_orientation_signature(initial),
+            boundary_orientation_signature(final),
+        )
+        errors = relative_boundary_errors(initial, final)
+        self.assertTrue(any("boundary connectivity differs" in e for e in errors), errors)
 
     def test_relative_boundary_check_accepts_same_boundary_data(self):
         initial = valid()

@@ -57,6 +57,14 @@ def to_p_basis(poly_x: dict[int, int]) -> Pair:
     return A, B
 
 
+def smoothing_correction() -> dict[int, int]:
+    """Compute x^2 * p * H for p=x-x^-1 and H=-x-x^5."""
+    x2 = {2: 1}
+    p = {1: 1, -1: -1}
+    smoothing = {1: -1, 5: -1}
+    return mul(mul(x2, p), smoothing)
+
+
 def residual_polynomial(L: int) -> dict[int, int]:
     if L < 1 or L % 2 == 0:
         raise ValueError("L must be a positive odd integer")
@@ -82,7 +90,7 @@ def summary(L: int) -> dict[str, int]:
 
 
 def main() -> None:
-    expected = {1: 7, 3: 11, 5: 15, 23: 51}
+    assert smoothing_correction() == {2: 1, 4: -1, 6: 1, 8: -1}\n    expected = {1: 7, 3: 11, 5: 15, 23: 51}
     for L, degree in expected.items():
         result = summary(L)
         assert result["degree_p"] == degree, result

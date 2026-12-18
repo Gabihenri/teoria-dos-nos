@@ -220,3 +220,14 @@ Commit dos testes: `f19c542d8cf2daaf7e2433fa581dff2d592f1a63`. CI a consultar.
 ### Nota de correção e homologação AH.7.645
 
 A primeira execução revelou dois problemas nos próprios testes de mutação: (i) a reatribuição de porto podia levar o verificador a um `KeyError` durante a construção da adjacência, em vez de retornar erros de validação; (ii) o rewire inicial não preservava o emparelhamento perfeito dos darts, logo não isolava a incompatibilidade entre strands. Corrigimos ambos: `_inspect` agora interrompe a análise antes da travessia de caminhos quando rótulos locais já são inconsistentes, e o teste de rewire troca simultaneamente os parceiros de duas arestas, mantendo os 18 darts emparelhados exatamente uma vez. A execução `50203029318` concluiu compilação e os 33 testes com sucesso. Commits corretivos: verificador `204ec44e4c6e18c83eae8c85d5051f700935ea3f`; teste `4a560231989c5ff804aff1aa4eca01c30adbbdff`. AH.7.645 CI aprovada.
+
+
+## 16. AH.7.646 — enumeração de anexações porto–strand que preservam rótulos
+
+Foi acrescentado um teste de enumeração finita das anexações dos seis portos às seis extremidades terminais dos darts. A enumeração mantém cada porto ligado apenas a uma extremidade com o mesmo rótulo de strand e considera, independentemente para A, B e C, a permutação ou não dos dois portos de cada strand: `2^3 = 8` configurações.
+
+Para cada configuração, o teste reconstrói os pares de arestas, executa `_inspect` e, quando aceita, exige que `_boundary_order` retorne uma sequência contendo exatamente os seis portos. A configuração original (sem permutações) deve permanecer aceita. Assim, o teste não presume que toda troca de anexação seja inválida; mede quais candidatas passam pelas condições implementadas.
+
+**Limite:** esta é uma enumeração de oito anexações que preservam rótulos, não uma enumeração de todas as possíveis embeddings planares nem de todas as mutações de incidência. O teste ainda não conclui se uma configuração aceita altera a ordem cíclica da fronteira; essa classificação depende do resultado efetivo da execução e de uma comparação de ciclos entre candidatas.
+
+Commit do teste: `9faf10b09af712d7d01300a13929a65b91712eff`. GitHub Actions `50203175087` localizada e ainda em fila no momento do registro. CI pendente.

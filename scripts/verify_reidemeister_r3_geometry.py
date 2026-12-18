@@ -13,6 +13,8 @@ from fractions import Fraction
 from itertools import combinations
 from typing import TypeAlias
 
+from scripts.oriented_crossing import determinant_sign
+
 Q: TypeAlias = Fraction
 Point: TypeAlias = tuple[Q, Q]
 Path: TypeAlias = tuple[Point, ...]
@@ -73,10 +75,7 @@ def _pair_hits(p: Path,q: Path):
 
 
 def _det_sign(over: Path,oi: int,under: Path,ui: int) -> int:
-    a,b=over[oi],over[oi+1]
-    c,d=under[ui],under[ui+1]
-    det=(b[0]-a[0])*(d[1]-c[1])-(b[1]-a[1])*(d[0]-c[0])
-    return 1 if det>0 else -1 if det<0 else 0
+    return determinant_sign(over[oi], over[oi+1], under[ui], under[ui+1])
 
 
 def _inside(p: Point,r) -> bool:

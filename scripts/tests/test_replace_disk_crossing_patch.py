@@ -67,21 +67,21 @@ class TestReplaceDiskCrossingPatch(unittest.TestCase):
             (), ("a", "q"),
         )
         self.assertIsNone(result.tangle)
-        self.assertTrue(any("original patch is not" in e for e in result.errors), msg=repr(result.errors))
+        self.assertIn("original patch is not", " ".join(result.errors))
 
     def test_rejects_annular_replacement_patch(self):
         original = one_crossing()
         crossings, arcs = annular_patch()
         result = replace_disk_crossing_patch(original, ("c1",), crossings, arcs, ("a", "i"))
         self.assertIsNone(result.tangle)
-        self.assertTrue(any("replacement patch is not" in e for e in result.errors), msg=repr(result.errors))
+        self.assertIn("replacement patch is not", " ".join(result.errors))
 
     def test_rejects_different_attachment_counts(self):
         original = one_crossing()
         crossings, arcs = tree_patch()
         result = replace_disk_crossing_patch(original, ("c1",), crossings, arcs, ("a", "i"))
         self.assertIsNone(result.tangle)
-        self.assertTrue(any("different attachment counts" in e for e in result.errors))
+        self.assertIn("different attachment counts", " ".join(result.errors))
 
     def test_rejects_anchor_not_on_computed_boundaries(self):
         result = replace_disk_crossing_patch(
@@ -90,7 +90,7 @@ class TestReplaceDiskCrossingPatch(unittest.TestCase):
             (), ("missing", "e"),
         )
         self.assertIsNone(result.tangle)
-        self.assertTrue(any("attachment anchor" in e for e in result.errors))
+        self.assertIn("attachment anchor", " ".join(result.errors))
 
     def test_rejects_reused_internal_halfedge(self):
         crossings, _ = tree_patch()

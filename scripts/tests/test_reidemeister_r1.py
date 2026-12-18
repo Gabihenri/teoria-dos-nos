@@ -12,7 +12,9 @@ class TestCombinatorialR1CurlPattern(unittest.TestCase):
             over_pair=("a", "c"),
             loop_pair=("a", "b"),
             incoming_attachment="left-in",
+            incoming_halfedge="c",
             outgoing_attachment="right-out",
+            outgoing_halfedge="d",
             crossing_sign=1,
         )
 
@@ -23,7 +25,8 @@ class TestCombinatorialR1CurlPattern(unittest.TestCase):
         patch = self.valid_patch()
         patch = R1CurlPatch(
             patch.cyclic_order, patch.over_pair, ("a", "c"),
-            patch.incoming_attachment, patch.outgoing_attachment,
+            patch.incoming_attachment, patch.incoming_halfedge,
+            patch.outgoing_attachment, patch.outgoing_halfedge,
             patch.crossing_sign,
         )
         self.assertTrue(any("adjacent" in e for e in r1_curl_patch_errors(patch)))
@@ -37,11 +40,23 @@ class TestCombinatorialR1CurlPattern(unittest.TestCase):
         )
         self.assertTrue(any("over_pair must be opposite" in e for e in r1_curl_patch_errors(patch)))
 
+
+    def test_rejects_exterior_halfedge_not_attached_to_patch_boundary(self):
+        patch = self.valid_patch()
+        patch = R1CurlPatch(
+            patch.cyclic_order, patch.over_pair, patch.loop_pair,
+            patch.incoming_attachment, "a",
+            patch.outgoing_attachment, patch.outgoing_halfedge,
+            patch.crossing_sign,
+        )
+        self.assertTrue(any("non-loop halfedges" in e for e in r1_curl_patch_errors(patch)))
+
     def test_rejects_invalid_sign(self):
         patch = self.valid_patch()
         patch = R1CurlPatch(
             patch.cyclic_order, patch.over_pair, patch.loop_pair,
-            patch.incoming_attachment, patch.outgoing_attachment, 0,
+            patch.incoming_attachment, patch.incoming_halfedge,
+            patch.outgoing_attachment, patch.outgoing_halfedge, 0,
         )
         self.assertTrue(any("crossing sign" in e for e in r1_curl_patch_errors(patch)))
 

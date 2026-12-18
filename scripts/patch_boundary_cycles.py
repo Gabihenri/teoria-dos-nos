@@ -157,3 +157,129 @@ def patch_boundary_report(
         genus,
         is_disk,
     )
+
+def patch_boundary_report_from_patch(crossings, internal_arcs) -> PatchBoundaryReport:
+    """Compute the ribbon boundary of a replacement patch in isolation.
+
+    Every halfedge not paired by an internal arc is treated as a boundary
+    attachment. Unlike patch_boundary_report this routine needs no ambient
+    four-port tangle, so it works for any finite number of attachments.
+    Arc orientations are intentionally not inferred here.
+    """
+    crossings = tuple(crossings)
+    internal_arcs = tuple(internal_arcs)
+    if not crossings:
+        raise ValueError("replacement patch must contain at least one crossing")
+
+    crossing_ids = tuple(c.crossing_id for c in crossings)
+    if any(not cid for cid in crossing_ids) or len(set(crossing_ids)) != len(crossing_ids):
+        raise ValueError("replacement crossing IDs must be nonempty and unique")
+
+    crossing_for_halfedge = {}
+    sigma = {}
+    for crossing in crossings:
+        order = crossing.cyclic_order
+        if len(order) != 4 or len(set(order)) != 4:
+            raise ValueError(f"{crossing.crossing_id}: cyclic order must contain four distinct halfedges")
+        if len(crossing.over_pair) != 2 or not set(crossing.over_pair).issubset(set(order)):
+            raise ValueError(f"{crossing.crossing_id}: invalid overpair")
+        positions = {h: i for i, h in enumerate(order)}
+        i, j = (positions[h] for h in crossing.over_pair)
+        if (i - j) % 4 != 2:
+            raise ValueError(f"{crossing.crossing_id}: overpair must be opposite")
+        if crossing.sign not in (-1, 1):
+            raise ValueError(f"{crossing.crossing_id}: crossing sign must be +1 or -1")
+        for h in order:
+            if h in crossing_for_halfedge:
+                raise ValueError(f"replacement halfedge label {h} is not globally unique")
+            crossing_for_halfedge[h] = crossing.crossing_id
+        for index, halfedge in enumerate(order):
+            sigma[("h", halfedge)] = ("h", order[(index + 1) % 4])
+
+    used = set()
+    alpha = {}
+    adjacency = {cid: set() for cid in crossing_ids}
+    arc_ids = set()
+    for arc in internal_arcs:
+        if not arc.arc_id or arc.arc_id in arc_ids:
+            raise ValueError("replacement internal arc IDs must be nonempty and unique")
+        arc_ids.add(arc.arc_id)
+        if arc.source == arc.target:
+            raise ValueError(f"{arc.arc_id}: source and target must differ")
+        endpoints = (arc.source, arc.target)
+        if any(kind != "crossing" or label not in crossing_for_halfedge for kind, label in endpoints):
+            raise ValueError(f"{arc.arc_id}: internal arc endpoints must be replacement crossing halfedges")
+        labels = (arc.source[1], arc.target[1])
+        if any(label in used for label in labels):
+            raise ValueError("replacement halfedge is used by more than one internal arc")
+        used.update(labels)
+        left, right = (("h", label) for label in labels)
+        alpha[left], alpha[right] = right, left
+        left_id, right_id = (crossing_for_halfedge[label] for label in labels)
+        adjacency[left_id].add(right_id)
+        adjacency[right_id].add(left_id)
+
+    attachments = set(crossing_for_halfedge) - used
+    for halfedge in attachments:
+        boundary_dart = ("b", halfedge)
+        halfedge_dart = ("h", halfedge)
+        alpha[halfedge_dart] = boundary_dart
+        alpha[boundary_dart] = halfedge_dart
+        sigma[boundary_dart] = boundary_dart
+
+    unseen_crossings = set(crossing_ids)
+    components = 0
+    while unseen_crossings:
+        components += 1
+        root = unseen_crossings.pop()
+        stack = [root]
+        while stack:
+            current = stack.pop()
+            for neighbor in adjacency[current]:
+                if neighbor in unseen_crossings:
+                    unseen_crossings.remove(neighbor)
+                    stack.append(neighbor)
+
+    phi = {dart: sigma[alpha[dart]] for dart in alpha}
+    unseen_darts = set(phi)
+    cycles = []
+    while unseen_darts:
+        start = min(unseen_darts)
+        current = start
+        cycle = []
+        while current in unseen_darts:
+            unseen_darts.remove(current)
+            if current[0] == "b":
+                cycle.append(current[1])
+            current = phi[current]
+        if current != start:
+            raise ValueError("replacement ribbon permutations do not decompose into disjoint cycles")
+        cycles.append(tuple(cycle))
+
+    normalized = []
+    for cycle in cycles:
+        if not cycle:
+            normalized.append(())
+        else:
+            normalized.append(min(cycle[i:] + cycle[:i] for i in range(len(cycle))))
+    boundary_cycles = tuple(sorted(normalized))
+
+    vertices = len(crossings)
+    edges = len(internal_arcs)
+    euler_characteristic = vertices - edges
+    numerator = 2 * components - len(boundary_cycles) - euler_characteristic
+    if numerator < 0 or numerator % 2:
+        raise ValueError("replacement rotation submap has invalid orientable ribbon genus")
+    genus = numerator // 2
+    connected = components == 1
+    return PatchBoundaryReport(
+        crossing_ids,
+        boundary_cycles,
+        tuple(h for crossing in crossings for h in crossing.cyclic_order if h in attachments),
+        (),
+        tuple(arc.arc_id for arc in internal_arcs),
+        connected,
+        components,
+        genus,
+        connected and genus == 0 and len(boundary_cycles) == 1,
+    )

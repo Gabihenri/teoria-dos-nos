@@ -24,8 +24,8 @@ class R3BraidCertificate:
     disk: tuple[Q, Q, Q, Q]  # xmin, ymin, xmax, ymax
     before: tuple[tuple[str, Path], ...]
     after: tuple[tuple[str, Path], ...]
-    exterior_before: tuple[tuple[str, Path], ...]
-    exterior_after: tuple[tuple[str, Path], ...]
+    exterior_before: tuple[tuple[str, tuple[Path, ...]], ...]
+    exterior_after: tuple[tuple[str, tuple[Path, ...]], ...]
     over_pairs: tuple[tuple[Pair, str], ...]
 
 
@@ -109,6 +109,17 @@ def r3_braid_certificate_errors(cert: R3BraidCertificate) -> list[str]:
     if cert.exterior_before!=cert.exterior_after:
         errors.append("exterior diagram data changed across R3")
     for name in names:
+        if name not in ext0:
+            continue
+        pieces=ext0[name]
+        if len(pieces)!=2 or any(len(piece)!=2 for piece in pieces):
+            errors.append(f"exterior for strand {name} must contain two endpoint segments")
+            continue
+        if pieces[0][1]!=before[name][0] or pieces[1][0]!=before[name][-1]:
+            errors.append(f"exterior for strand {name} does not attach at its marked endpoints")
+        if _inside(pieces[0][0],cert.disk) or _inside(pieces[1][1],cert.disk):
+            errors.append(f"exterior for strand {name} enters disk interior")
+    for name in names:
         if name not in ext0 or name not in ext1:
             continue
         if len(before[name])<2 or len(after[name])<2:
@@ -119,8 +130,10 @@ def r3_braid_certificate_errors(cert: R3BraidCertificate) -> list[str]:
         for label,path in (("before",before[name]),("after",after[name])):
             if not _simple(path):
                 errors.append(f"{label} strand {name} is degenerate or self-intersecting")
-            if any(not _inside(p,cert.disk) for p in path):
-                errors.append(f"{label} strand {name} has a vertex outside disk interior")
+            if _inside(path[0],cert.disk) or _inside(path[-1],cert.disk):
+                errors.append(f"{label} strand {name} endpoints must lie on the disk boundary")
+            if any(not _inside(p,cert.disk) for p in path[1:-1]):
+                errors.append(f"{label} strand {name} has an interior vertex outside disk")
     expected_pairs={tuple(pair) for pair in combinations(names,2)}
     over_map={tuple(sorted(pair)):over for pair,over in cert.over_pairs}
     if set(over_map)!=expected_pairs or len(cert.over_pairs)!=3:

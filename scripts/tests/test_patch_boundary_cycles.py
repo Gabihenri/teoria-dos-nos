@@ -37,6 +37,24 @@ def two_crossing():
     )
 
 
+def with_closed_selected_component():
+    base = one_crossing()
+    closed_crossings = (
+        Crossing("c2", ("e", "f", "g", "h"), ("e", "g"), 1),
+        Crossing("c3", ("i", "j", "k", "l"), ("i", "k"), -1),
+    )
+    closed_arcs = (
+        OrientedArc("loop_a", ("crossing", "e"), ("crossing", "i")),
+        OrientedArc("loop_b", ("crossing", "k"), ("crossing", "g")),
+        OrientedArc("loop_c", ("crossing", "f"), ("crossing", "j")),
+        OrientedArc("loop_d", ("crossing", "l"), ("crossing", "h")),
+    )
+    return OrientedTangle(
+        "base-plus-closed", base.boundary_order,
+        base.crossings + closed_crossings, base.arcs + closed_arcs,
+    )
+
+
 class TestPatchBoundaryCycles(unittest.TestCase):
     def test_single_crossing_patch_has_one_boundary_cycle(self):
         report = patch_boundary_report(one_crossing(), ("c1",))
@@ -69,6 +87,14 @@ class TestPatchBoundaryCycles(unittest.TestCase):
         self.assertEqual(report.components, 1)
         self.assertEqual(report.boundary_cycles, (("a", "d"), ("f", "g")))
         self.assertEqual(report.genus, 0)
+        self.assertFalse(report.is_disk_neighborhood)
+
+    def test_counts_boundary_cycles_without_external_attachments(self):
+        report = patch_boundary_report(with_closed_selected_component(), ("c2", "c3"))
+        self.assertEqual(report.attachment_halfedges, ())
+        self.assertEqual(report.boundary_cycles, ((), ()))
+        self.assertEqual(report.components, 1)
+        self.assertEqual(report.genus, 1)
         self.assertFalse(report.is_disk_neighborhood)
 
     def test_rejects_duplicate_selected_crossings(self):

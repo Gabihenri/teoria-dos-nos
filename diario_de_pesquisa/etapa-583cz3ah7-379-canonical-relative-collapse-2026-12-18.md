@@ -65,4 +65,4 @@ Fixtures:
 
 O teorema é específico da triangulação AH.7.375. Não afirma que qualquer triangulação da mesma superfície, nem qualquer apresentação CW/ribbon, tenha a propriedade. A prova não depende de identificar o modelo com uma vizinhança derivada canônica: a sequência de colapsos é construída diretamente.
 
-**Estado:** primeiro CI encontrou inconsistência no fixture da árvore (número de dardos); fixture corrigido. Nova CI pendente.
+**Estado:** CI integral aprovada na execução 50190550391; verificador principal e cinco testes unittest passaram. A execução anterior 50190431359 falhou por fixture da árvore com número incorreto de dardos; o fixture foi corrigido e a nova execução passou.

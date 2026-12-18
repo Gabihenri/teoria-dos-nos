@@ -4,7 +4,7 @@ from scripts.verify_oriented_tangle_transcription import (
     boundary_orientation_signature, boundary_connectivity_signature,
     closed_component_count,
     relative_boundary_errors, diagram_data_signature, diagram_data_errors,
-    combinatorial_isomorphic,
+    combinatorial_isomorphic, ribbon_surface_invariants,
 )
 
 def valid():
@@ -37,6 +37,35 @@ def two_crossing_tangle():
             OrientedArc("c2_to_e", ("crossing", "f"), ("port", "E")),
         ),
     )
+
+
+def with_k5_ribbon_component():
+    base = valid()
+    base_crossing = Crossing("base", base.crossings[0].cyclic_order,
+                             base.crossings[0].over_pair, 1)
+    crossings = [base_crossing]
+    outgoing = {
+        v: [w for w in range(5) if w != v and (w - v) % 5 in (1, 2)]
+        for v in range(5)
+    }
+    orders = {}
+    for v in range(5):
+        incoming = [w for w in range(5) if w != v and w not in outgoing[v]]
+        order = tuple(f"h{v}_{w}" for w in outgoing[v] + incoming)
+        orders[v] = order
+        crossings.append(Crossing(f"K{v}", order, (order[0], order[2]), 1))
+
+    arcs = list(base.arcs)
+    for v in range(5):
+        for w in range(v + 1, 5):
+            if w in outgoing[v]:
+                source, target = f"h{v}_{w}", f"h{w}_{v}"
+            else:
+                source, target = f"h{w}_{v}", f"h{v}_{w}"
+            arcs.append(OrientedArc(f"k{v}_{w}", ("crossing", source),
+                                    ("crossing", target)))
+    return OrientedTangle("base-plus-K5", base.boundary_order,
+                          tuple(crossings), tuple(arcs))
 
 
 def with_two_closed_components():
@@ -263,6 +292,50 @@ class TestOrientedTangleTranscription(unittest.TestCase):
             initial.arcs,
         )
         self.assertFalse(combinatorial_isomorphic(initial, swapped_ports))
+
+    def test_ribbon_surface_invariants_for_tree_tangle(self):
+        data = ribbon_surface_invariants(valid())
+        self.assertEqual(data, {
+            "vertices": 5,
+            "edges": 4,
+            "boundary_cycles": 1,
+            "components": 1,
+            "euler_characteristic": 1,
+            "genus": 0,
+        })
+
+    def test_ribbon_surface_detects_positive_genus_rotation_system(self):
+        tangle = with_k5_ribbon_component()
+        self.assertEqual(validate_tangle(tangle), [])
+        data = ribbon_surface_invariants(tangle)
+        self.assertEqual(data["genus"], 2)
+        self.assertEqual(
+            data["euler_characteristic"],
+            2 * data["components"] - 2 * data["genus"] - data["boundary_cycles"],
+        )
+
+    def test_combinatorial_isomorphism_preserves_ribbon_surface_invariants(self):
+        initial = two_crossing_tangle()
+        renamed_crossings = tuple(
+            Crossing(f"renamed-{i}",
+                     tuple(f"new-{h}" for h in c.cyclic_order[1:] + c.cyclic_order[:1]),
+                     tuple(f"new-{h}" for h in c.over_pair), c.sign)
+            for i, c in enumerate(reversed(initial.crossings))
+        )
+        mapping = {h: f"new-{h}" for c in initial.crossings for h in c.cyclic_order}
+        renamed_arcs = tuple(
+            OrientedArc(f"edge-{i}",
+                        (kind_s, mapping[label_s] if kind_s == "crossing" else label_s),
+                        (kind_t, mapping[label_t] if kind_t == "crossing" else label_t))
+            for i, arc in enumerate(reversed(initial.arcs))
+            for kind_s, label_s in (arc.source,)
+            for kind_t, label_t in (arc.target,)
+        )
+        renamed = OrientedTangle("renamed", initial.boundary_order,
+                                 renamed_crossings, renamed_arcs)
+        self.assertTrue(combinatorial_isomorphic(initial, renamed))
+        self.assertEqual(ribbon_surface_invariants(initial),
+                         ribbon_surface_invariants(renamed))
 
     def test_closed_components_are_counted_and_compared(self):
         base = valid()

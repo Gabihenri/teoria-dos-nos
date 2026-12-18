@@ -261,6 +261,27 @@ def _forward_dart_at_crossings(state: RotationState, strand: str) -> dict[str, s
     return forward
 
 
+def _determinant_sign_from_cyclic_order(cyclic: tuple[str, ...],
+                                        forward_over: str,
+                                        forward_under: str) -> int:
+    """Return sign(det(t_over,t_under)) from four alternating CCW rays.
+
+    Preconditions: cyclic lists the four outgoing rays counterclockwise;
+    each strand occupies opposite positions; forward_over and forward_under
+    are the rays in the chosen positive directions of their strands.
+    """
+    if len(cyclic) != 4 or len(set(cyclic)) != 4:
+        raise ValueError("a transverse crossing needs four distinct cyclic rays")
+    if forward_over not in cyclic or forward_under not in cyclic:
+        raise ValueError("forward rays must belong to the cyclic crossing order")
+    i_over = cyclic.index(forward_over)
+    i_under = cyclic.index(forward_under)
+    delta = (i_under - i_over) % 4
+    if delta not in (1, 3):
+        raise ValueError("forward rays must belong to distinct transverse strands")
+    return 1 if delta == 1 else -1
+
+
 def _oriented_crossing_sign(state: RotationState, crossing: str,
                             over_strand: str) -> int:
     """Compute sign(det(t_over,t_under)) from CCW rotation and oriented paths.
@@ -279,13 +300,9 @@ def _oriented_crossing_sign(state: RotationState, crossing: str,
     if forward_over is None or forward_under is None:
         raise ValueError("cannot derive oriented tangent rays from port-to-port paths")
     cyclic = rot[crossing]
-    i_over = cyclic.index(forward_over)
-    i_under = cyclic.index(forward_under)
-    i_opposite = (i_over + 2) % 4
-    # Positive determinant iff the under tangent lies in the CCW open
-    # semicircle from the over tangent to its opposite ray.
-    ccw_interval = {(i_over + k) % 4 for k in (1,)}
-    return 1 if i_under in ccw_interval and i_opposite == (i_over + 2) % 4 else -1
+    # With alternating opposite rays, the determinant sign is fixed by
+    # whether the forward under-ray is the next or previous CCW ray.
+    return _determinant_sign_from_cyclic_order(cyclic, forward_over, forward_under)
 
 
 def validate_planar_r3(cert: PlanarR3Certificate) -> list[str]:

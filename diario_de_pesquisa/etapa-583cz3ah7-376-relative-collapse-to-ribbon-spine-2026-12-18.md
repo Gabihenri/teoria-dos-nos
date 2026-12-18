@@ -27,4 +27,4 @@ O conjunto desses caminhos deve formar um subcomplexo grafo homeomorfo ao grafo 
 
 A etapa trata os exemplos disco e anel e só poderá reivindicar um resultado geral se o algoritmo terminar para uma classe explicitamente caracterizada. Um certificado finito de colapsos demonstra a equivalência por colapso para a instância; não substitui uma prova de que todo espessamento ribbon admite a mesma sequência.
 
-**Estado:** implementação submetida; CI pendente.
+**Estado:** HOMOLOGADA na CI GitHub Actions `50189445653`. Verificador principal aprovado; suíte: 6 testes passaram em 0,14 s. Disco: 12 colapsos (triângulo–aresta) e 6 (aresta–vértice), espinha árvore com posto de ciclo 0. Anel: certificado reproduzido e posto de ciclo 1 preservado. O certificado é específico às instâncias e à triangulação AH.7.375.

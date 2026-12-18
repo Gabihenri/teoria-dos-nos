@@ -26,10 +26,13 @@ class CrossLayerTests(unittest.TestCase):
   with self.assertRaisesRegex(ValueError,"Duplicate unoriented"): certify(d)
  def test_nonplanar_rotation_system_rejected(self):
   d=copy.deepcopy(self.diagram)
-  # Reverse one local rotation while preserving the crossing decoration by reversing
-  # its cyclic_darts and consistently reindexing its over/under data.
-  c=d["crossings"][1]; old=c["cyclic_darts"]; c["cyclic_darts"]=[old[0],old[3],old[2],old[1]]
-  # This test is expected to fail local sign/decoration consistency or planarity.
-  with self.assertRaises(ValueError): certify(d)
+  c=d["crossings"][1]
+  c["cyclic_darts"]=["y0","y3","y2","y1"]
+  c["under_darts"]=["y3","y1"]
+  c["under_outgoing"]="y3"
+  c["sign"]=1
+  d["arcs"][2]["target"]["dart_id"]="y1"
+  d["arcs"][3]["source"]["dart_id"]="y3"
+  with self.assertRaisesRegex(ValueError,"not planar"): certify(d)
 
 if __name__=="__main__": unittest.main()

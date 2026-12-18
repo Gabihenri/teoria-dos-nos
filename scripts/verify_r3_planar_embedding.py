@@ -168,17 +168,20 @@ def _inspect(state: RotationState, label: str) -> tuple[list[str], list[tuple[st
         errors.append(f"{label}: rotation system is not a planar sphere embedding")
     port_darts = {rot[p][0] for p in state.port_ids}
     common_faces = [face for face in faces if port_darts <= set(face)]
-    if not common_faces:
-        errors.append(f"{label}: all six boundary port darts must lie on one common face")
+    if len(common_faces) != 1:
+        errors.append(
+            f"{label}: exactly one face must contain all six boundary port darts "
+            f"(found {len(common_faces)})"
+        )
     return errors, faces
 
 def _boundary_order(state: RotationState, faces: list[tuple[str, ...]]) -> tuple[str, ...] | None:
     port_dart_to_id = {dict(state.rotation)[p][0]: p for p in state.port_ids}
     port_darts = set(port_dart_to_id)
-    for face in faces:
-        if port_darts <= set(face):
-            return tuple(port_dart_to_id[d] for d in face if d in port_darts)
-    return None
+    candidates = [face for face in faces if port_darts <= set(face)]
+    if len(candidates) != 1:
+        return None
+    return tuple(port_dart_to_id[d] for d in candidates[0] if d in port_dart_to_id)
 
 def _crossing_order_along_strand(state: RotationState, strand: str) -> tuple[str, ...]:
     """Return crossing-pair labels along a strand from its +1 to -1 port.

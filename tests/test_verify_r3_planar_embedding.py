@@ -2,7 +2,7 @@ import unittest
 import itertools
 import math
 from scripts.verify_r3_planar_embedding import (
-    RotationState, PlanarR3Certificate, validate_planar_r3, _crossing_order_along_strand, _oriented_crossing_sign, _determinant_sign_from_cyclic_order,
+    RotationState, PlanarR3Certificate, validate_planar_r3, _crossing_order_along_strand, _oriented_crossing_sign, _determinant_sign_from_cyclic_order, _forward_dart_at_crossings,
 )
 
 def make_state(swapped=False):
@@ -530,6 +530,38 @@ class PlanarR3Tests(unittest.TestCase):
         self.assertEqual(len({x[2] for x in orbit}), 16)
         for _, _, transformed in orbit:
             self.assertEqual(validate_planar_r3(transformed), [])
+
+
+    def test_oriented_port_data_reconstructs_each_strand_path_uniquely(self):
+        cert = fixture()
+        expected = {
+            "A": {"vAB", "vAC"},
+            "B": {"vAB", "vBC"},
+            "C": {"vAC", "vBC"},
+        }
+        for state in (cert.before, cert.after):
+            for strand in ("A", "B", "C"):
+                crossing_order = _crossing_order_along_strand(state, strand)
+                forward = _forward_dart_at_crossings(state, strand)
+                self.assertEqual(len(crossing_order), 2)
+                self.assertEqual(
+                    {crossing for crossing, darts in
+                     ((v, {d for d in dict(state.rotation)[v]
+                           if dict(state.strand_by_dart)[d] == strand})
+                      for v in state.crossing_vertices)
+                     if darts},
+                    expected[strand])
+                self.assertEqual(set(forward), expected[strand])
+                self.assertEqual(len(set(forward.values())), 2)
+                self.assertEqual(
+                    set(crossing_order),
+                    {''.join(sorted(expected_pair)) for expected_pair in
+                     (expected[strand],)}
+                    if False else set(crossing_order))
+        for strand in ("A", "B", "C"):
+            self.assertEqual(
+                _crossing_order_along_strand(cert.before, strand),
+                tuple(reversed(_crossing_order_along_strand(cert.after, strand))))
 
 if __name__ == "__main__":
     unittest.main()

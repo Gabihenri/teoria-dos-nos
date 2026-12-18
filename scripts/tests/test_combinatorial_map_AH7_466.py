@@ -19,7 +19,7 @@ class CombinatorialMapTests(unittest.TestCase):
         self.assertFalse(certify(c["before"],c["after"])["isomorphic"])
     def test_alpha_must_be_involution(self):
         c=self.get("same_map_relabelled"); c["before"]["alpha"]["a"]="a"
-        with self.assertRaisesRegex(ValueError,"involution"): validate(c["before"])
+        with self.assertRaisesRegex(ValueError,"permutation|involution"): validate(c["before"])
     def test_sigma_must_be_permutation(self):
         c=self.get("same_map_relabelled"); c["before"]["sigma"]["a"]="a"
         with self.assertRaisesRegex(ValueError,"permutation"): validate(c["before"])

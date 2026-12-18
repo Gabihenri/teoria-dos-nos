@@ -1,3 +1,4 @@
+- [Etapa 583-CZ.3-AH.7.464 — incidência de faces na fronteira — 18/12/2026](etapa-583cz3ah7-464-boundary-face-incidence-2026-12-18.md) — comparação de partições de intervalos de fronteira e face externa distinguida.
 - [Etapa 583-CZ.3-AH.7.463 — preservação da ordem cíclica de fronteira — 18/12/2026](etapa-583cz3ah7-463-boundary-order-2026-12-18.md) — certificado de ordem orientada dos portos e emparelhamento terminal.
 - [Etapa 583-CZ.3-AH.7.462 — faces e critério de planaridade por sistemas de rotação — 18/12/2026](etapa-583cz3ah7-462-planar-embedding-faces-2026-12-18.md) — passeios de face, característica de Euler e teste de gênero zero.
 - [Etapa 583-CZ.3-AH.7.368 — certificado de colagem reversora de fronteiras ribbon — 17/12/2026](etapa-583cz3ah7-368-boundary-gluing-certificate-2026-12-17.md) — certificado topológico de colagem; CI aprovada (9 testes).

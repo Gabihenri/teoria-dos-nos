@@ -22,11 +22,32 @@ def planar_star():
     )
 
 
+def planar_tangle_with_closed_component():
+    base = planar_star()
+    crossings = base.crossings + (
+        Crossing("c2", ("e", "f", "g", "h"), ("e", "g"), 1),
+        Crossing("c3", ("i", "l", "k", "j"), ("i", "k"), -1),
+    )
+    arcs = base.arcs + (
+        OrientedArc("e-i", ("crossing", "e"), ("crossing", "i")),
+        OrientedArc("j-f", ("crossing", "j"), ("crossing", "f")),
+        OrientedArc("k-g", ("crossing", "k"), ("crossing", "g")),
+        OrientedArc("h-l", ("crossing", "h"), ("crossing", "l")),
+    )
+    return OrientedTangle("planar-with-closed-component",
+                          base.boundary_order, crossings, arcs)
+
+
 class TestTangleDiskPlanarity(unittest.TestCase):
     def test_accepts_planar_star_with_matching_boundary_order(self):
         tangle = planar_star()
         self.assertEqual(validate_disk_planarity(tangle), [])
         self.assertEqual(ribbon_surface_invariants(tangle)["genus"], 0)
+
+    def test_accepts_disconnected_planar_closed_component(self):
+        tangle = planar_tangle_with_closed_component()
+        self.assertEqual(ribbon_surface_invariants(tangle)["genus"], 0)
+        self.assertEqual(validate_disk_planarity(tangle), [])
 
     def test_rejects_positive_genus_ribbon_component(self):
         tangle = with_k5_ribbon_component()

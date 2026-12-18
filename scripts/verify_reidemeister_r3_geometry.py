@@ -84,6 +84,12 @@ def _inside(p: Point,r) -> bool:
     return x0<p[0]<x1 and y0<p[1]<y1
 
 
+def _on_boundary(p: Point,r) -> bool:
+    x0,y0,x1,y1=r
+    return ((p[0] in (x0,x1) and y0<=p[1]<=y1)
+            or (p[1] in (y0,y1) and x0<=p[0]<=x1)
+
+
 def _simple(path: Path) -> bool:
     if len(path)<2 or any(a==b for a,b in zip(path,path[1:])):
         return False
@@ -130,7 +136,7 @@ def r3_braid_certificate_errors(cert: R3BraidCertificate) -> list[str]:
         for label,path in (("before",before[name]),("after",after[name])):
             if not _simple(path):
                 errors.append(f"{label} strand {name} is degenerate or self-intersecting")
-            if _inside(path[0],cert.disk) or _inside(path[-1],cert.disk):
+            if not _on_boundary(path[0],cert.disk) or not _on_boundary(path[-1],cert.disk):
                 errors.append(f"{label} strand {name} endpoints must lie on the disk boundary")
             if any(not _inside(p,cert.disk) for p in path[1:-1]):
                 errors.append(f"{label} strand {name} has an interior vertex outside disk")

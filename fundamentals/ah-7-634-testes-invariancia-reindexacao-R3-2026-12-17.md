@@ -69,3 +69,23 @@ Para um crossing entre strands i e j, com orientações independentes, a revers�
 A reflexão do plano troca a orientação ambiente e, mantendo as orientações das strands, multiplica todos os sinais por -1. Esses são resultados algébricos da antissimetria do determinante e da mudança de orientação do plano; os testes verificam se a implementação completa respeita essas leis.
 
 **Limites:** os testes são sobre a fixture combinatória já definida; não validam a transcrição de uma figura externa. G2 continua não homologada nem refutada.
+
+## 7. AH.7.637 — composição das simetrias
+
+Foi acrescentado um teste de certificado completo para a composição entre reversões de orientação das strands e reflexão do plano.
+
+O teste percorre os oito subconjuntos `R ⊆ {A,B,C}` e verifica:
+
+- **Comutatividade:** reverter as strands de `R` e depois refletir produz exatamente o mesmo certificado que refletir e depois reverter `R`.
+- **Validade:** cada certificado composto é aceito por `validate_planar_r3`.
+- **Involução composta:** aplicar novamente a mesma reversão de `R` e a mesma reflexão recupera exatamente o certificado inicial.
+
+A lei resultante para cada crossing entre `i` e `j`, com `m∈{0,1}` indicando reflexão, é:
+
+`sign_(R,m)(i,j) = sign(i,j) × (-1)^(|{i,j}∩R| + m)`.
+
+Na fixture testada, as operações formam uma ação comutativa de `(Z/2Z)^4`: três geradores de reversão independentes e um gerador de reflexão. A afirmação é sobre a representação de sinais/orientações implementada no certificado; não classifica todas as simetrias geométricas de qualquer tangle.
+
+Commit do teste: `2349c037a07206236eaf88cfd4c3a6f3d7a1eb8f`.
+
+A consulta GitHub Actions para esse commit não retornou execução associada. Teste publicado, sem execução/CI confirmada. G2 continua não homologada nem refutada.

@@ -26,7 +26,10 @@ def validate(data):
     patch = data["page45_local_R3_patch"]
     assert patch["clockwise_label_order_in_image"] == ["2", "3", "4", "1"]
     assert patch["counterclockwise_label_order_in_image"] == ["2", "1", "4", "3"]
-    assert patch["not_inferred"]
+    assert set(patch["not_inferred"]) == {
+        "strand pairings at the ports", "crossing over-under data", "crossing signs",
+        "global crossing identities", "global cyclic orders",
+    }
 
 
 def main():

@@ -93,4 +93,4 @@ O verificador não constrói uma isotopia ambiente parametrizada, não decide eq
 
 A AH.7.665 constrói um candidato explícito de R3 com três strands, três crossings e coordenadas inteiras (portanto racionais), preservando attachments, exterior, pares de cruzamento, dados over/under e sinais.
 
-A homologação fica condicionada à CI e à inspeção de seus logs. A etapa seguinte deverá fazer auditoria cruzada R1/R2/R3: interface comum de patches, invariantes preservados e limitações comparadas. G2 continua sem homologação geométrica independente.
+A CI do workflow **Verify oriented tangle transcription #53** foi aprovada: execução `50207824521`, job `154844622094`, com `Ran 59 tests` e `OK`; job concluído com `success`. A suíte inclui rejeição de attachments fora da fronteira do disco. A etapa seguinte deverá fazer auditoria cruzada R1/R2/R3: interface comum de patches, invariantes preservados e limitações comparadas. G2 continua sem homologação geométrica independente.

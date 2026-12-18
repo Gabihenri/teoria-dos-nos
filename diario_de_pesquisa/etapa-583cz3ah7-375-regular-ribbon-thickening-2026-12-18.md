@@ -9,10 +9,10 @@ Construir uma representação simplicial regular da superfície espessada a part
 
 ## Construção
 
-- Cada disco de vértice é representado por um polígono com dois cantos por dardo, com um intervalo de anexação por dardo.
+- Cada disco de vértice é representado por um polígono com dois cantos por dardo e um ponto médio próprio em cada setor entre intervalos de anexação. Isso também trata valência um sem usar um 2-gono degenerado.
 - O disco é triangulado por uma estrela a partir de um vértice central.
 - Cada banda é um retângulo anexado aos dois intervalos dos dardos emparelhados; a identificação oposta dos extremos representa a banda não torcida compatível com a superfície orientável.
-- Cada retângulo é dividido em dois triângulos por uma diagonal.
+- Cada retângulo tem os dois lados longos subdivididos por pontos médios novos e é triangulado em leque por um centro próprio. A subdivisão impede que um lado da banda seja identificado com uma aresta de setor do disco, preservando caminhos de fronteira distintos.
 - As células simpliciais são armazenadas com vértices abstratos distintos, sem identificar os extremos de uma aresta dentro do mesmo simplex.
 
 ## Certificados

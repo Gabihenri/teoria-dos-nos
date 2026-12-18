@@ -1,0 +1,70 @@
+{
+  "source": {
+    "authors": ["Avishy Carmi", "Eliahu Cohen"],
+    "title": "On trivial Jones–Vassiliev polynomials",
+    "version": "arXiv:2606.22410v1",
+    "url": "https://arxiv.org/pdf/2606.22410",
+    "printed_page": 46,
+    "pdf_zero_based_page": 45
+  },
+  "figure_layout": {
+    "rows": 3,
+    "columns": 2,
+    "renderings": [
+      {"panel": "P1", "position": "top-left", "role": "initial_state", "word": ["s", "s", "s"]},
+      {"panel": "P2", "position": "top-right", "role": "after_two_R3", "word": ["s", "s", "s"]},
+      {"panel": "P3", "position": "middle-left", "role": "repeated_input_for_two_R1", "word": ["s", "s", "s"]},
+      {"panel": "P4", "position": "middle-right", "role": "after_two_R1", "word": ["s"]},
+      {"panel": "P5", "position": "bottom-left", "role": "repeated_input_for_R2", "word": ["s"]},
+      {"panel": "P6", "position": "bottom-right", "role": "after_R2", "word": ["-s", "s", "s"]}
+    ],
+    "unique_states": ["P1", "P2", "P4", "P6"],
+    "repeated_transition_inputs": ["P3", "P5"],
+    "state_count": 4,
+    "rendering_count": 6
+  },
+  "direct_visual_observations": {
+    "external_strands": {
+      "count": 2,
+      "positions": ["left", "right"],
+      "arrow_direction_in_image": ["up", "up"],
+      "confidence": "high"
+    },
+    "central_path": {
+      "connects_left_and_right_regions": true,
+      "contains_direction_arrows": true,
+      "qualitative_shape": "sinuous multi-lobed path",
+      "confidence": "high"
+    },
+    "local_change_regions": {
+      "after_two_R3": ["left end neighborhood", "right end neighborhood"],
+      "after_two_R1": ["left end neighborhood", "right end neighborhood"],
+      "after_R2": ["residual twist block"],
+      "confidence": "high"
+    }
+  },
+  "not_independently_observable_from_this_prancha_alone": [
+    "persistent crossing identifiers across panels",
+    "a complete four-half-edge cyclic order at each crossing",
+    "a complete incidence list joining all seven crossings",
+    "a machine-readable planar rotation system",
+    "a complete independent Gauss or PD code",
+    "a crossing-by-crossing over-under table under a fixed orientation convention",
+    "a formal support disk certificate for each individual Reidemeister move"
+  ],
+  "external_transcription_comparison": {
+    "fixture": "data/carmi_cohen_g2_external_port_transcription_L3.json",
+    "attribution": "Caleb Barnett, jones-unknot-research",
+    "repository_status": "imported_external_transcription",
+    "independent_visual_confirmation": false,
+    "policy": "Do not promote imported port incidences or over-under pairs to independently observed facts."
+  },
+  "epistemic_status": {
+    "panel_sequence_observed": true,
+    "state_repetition_observed": true,
+    "global_shadow_reconstructed": false,
+    "crossing_incidence_certified": false,
+    "pd_code_certified": false,
+    "relative_boundary_isotopy_certified": false
+  }
+}

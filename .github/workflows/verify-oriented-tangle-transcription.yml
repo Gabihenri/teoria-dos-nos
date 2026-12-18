@@ -16,6 +16,8 @@ on:
       - 'scripts/tests/test_reidemeister_r2_geometry.py'
       - 'scripts/verify_reidemeister_r3_geometry.py'
       - 'scripts/tests/test_reidemeister_r3_geometry.py'
+      - 'scripts/audit_reidemeister_geometry.py'
+      - 'scripts/tests/test_audit_reidemeister_geometry.py'
       - '.github/workflows/verify-oriented-tangle-transcription.yml'
   pull_request:
     paths:
@@ -40,4 +42,4 @@ jobs:
         with:
           python-version: '3.12'
       - name: Run transcription consistency tests
-        run: python -m unittest scripts.tests.test_oriented_tangle_transcription scripts.tests.test_reidemeister_candidates scripts.tests.test_reidemeister_patch scripts.tests.test_reidemeister_r1 scripts.tests.test_reidemeister_r1_geometry scripts.tests.test_reidemeister_r2_geometry scripts.tests.test_reidemeister_r3_geometry -v
+        run: python -m unittest scripts.tests.test_oriented_tangle_transcription scripts.tests.test_reidemeister_candidates scripts.tests.test_reidemeister_patch scripts.tests.test_reidemeister_r1 scripts.tests.test_reidemeister_r1_geometry scripts.tests.test_reidemeister_r2_geometry scripts.tests.test_reidemeister_r3_geometry scripts.tests.test_audit_reidemeister_geometry -v

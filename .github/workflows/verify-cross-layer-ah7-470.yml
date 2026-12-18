@@ -1,0 +1,19 @@
+name: Verify cross-layer planarity certificate AH.7.470
+on:
+  push:
+    branches: [research/ah7-470-cross-layer-planarity-certificate]
+    paths: ["data/cross_layer_planarity_fixtures_AH7_470.json","scripts/verify_cross_layer_AH7_470.py","scripts/tests/test_cross_layer_AH7_470.py",".github/workflows/verify-cross-layer-ah7-470.yml"]
+  pull_request:
+    paths: ["data/cross_layer_planarity_fixtures_AH7_470.json","scripts/verify_cross_layer_AH7_470.py","scripts/tests/test_cross_layer_AH7_470.py",".github/workflows/verify-cross-layer-ah7-470.yml"]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  cross-layer:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: python scripts/verify_cross_layer_AH7_470.py
+      - run: python -m unittest scripts.tests.test_cross_layer_AH7_470 -v

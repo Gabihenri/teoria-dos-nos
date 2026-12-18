@@ -2,7 +2,10 @@
 """Reconstruct oriented closed components and signed Gauss words."""
 import json
 from pathlib import Path
-from scripts.verify_oriented_crossing_AH7_468 import validate_crossing
+try:
+    from .verify_oriented_crossing_AH7_468 import validate_crossing
+except ImportError:  # direct script execution from the scripts directory
+    from verify_oriented_crossing_AH7_468 import validate_crossing
 
 FIXTURE=Path(__file__).resolve().parents[1]/"data"/"closed_diagram_fixtures_AH7_469.json"
 

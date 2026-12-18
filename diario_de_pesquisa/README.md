@@ -1,3 +1,4 @@
+- [Etapa 583-CZ.3-AH.7.470 — certificado de consistência entre camadas — 18/12/2026](etapa-583cz3ah7-470-cross-layer-planarity-2026-12-18.md) — integração entre rotação planar, decoração dos cruzamentos, arcos e palavras de Gauss.
 - [Etapa 583-CZ.3-AH.7.469 — reconstrução de diagramas fechados — 18/12/2026](etapa-583cz3ah7-469-closed-diagram-reconstruction-2026-12-18.md) — órbitas de componentes orientadas e palavras de Gauss assinadas.
 - [Etapa 583-CZ.3-AH.7.468 — decoração orientada dos cruzamentos — 18/12/2026](etapa-583cz3ah7-468-oriented-crossing-decoration-2026-12-18.md) — pares over/under, orientação local e sinal explícito.
 - [Etapa 583-CZ.3-AH.7.467 — extensão relativa à fronteira — 18/12/2026](etapa-583cz3ah7-467-relative-boundary-extension-2026-12-18.md) — aplicação do princípio de rotação a patches de disco com ciclo externo integralmente marcado.

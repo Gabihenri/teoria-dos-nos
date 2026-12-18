@@ -11,12 +11,15 @@ from collections import defaultdict
 from itertools import product
 from math import comb
 from pathlib import Path
+import sys
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT))
 
 from scripts.verify_carmi_cohen_g2_bracket import (
     INITIAL, CLAIMED_FIXED_CLASP, ACTUAL_PICTURED_ENDPOINT,
 )
 
-ROOT = Path(__file__).resolve().parents[1]
 FIXTURE = ROOT / "data" / "carmi_cohen_g2_external_port_transcription_L3.json"
 CROSSINGS = ["a", "b", "c", "d", "z0", "z1", "z2"]
 STATES = {

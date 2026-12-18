@@ -286,6 +286,74 @@ def diagram_data_errors(
     return errors
 
 
+def _canonical_diagram_encoding(tangle: OrientedTangle) -> tuple:
+    """Canonicalize a small labelled-boundary diagram under internal relabelling.
+
+    Boundary port names/order are fixed. Crossing IDs and halfedge labels are
+    forgotten. At each crossing, cyclic rotations (but not reversal) are
+    equivalent. This exhaustive canonicalizer is intended for small diagrams;
+    its worst-case search grows factorially in the number of crossings.
+    """
+    from itertools import permutations, product
+
+    errors = validate_tangle(tangle)
+    if errors:
+        raise ValueError("invalid tangle: " + "; ".join(errors))
+
+    crossings = tuple(tangle.crossings)
+    n = len(crossings)
+    if n == 0:
+        arcs = tuple(sorted((arc.source, arc.target) for arc in tangle.arcs))
+        return (tuple(tangle.boundary_order), (), arcs)
+
+    best = None
+    # Crossing order defines canonical crossing IDs. The cyclic shift at each
+    # crossing defines canonical halfedge positions 0..3.
+    for ordered_crossings in permutations(crossings):
+        for shifts in product(range(4), repeat=n):
+            endpoint_map: dict[Endpoint, Endpoint] = {}
+            crossing_records = []
+            for canonical_index, (crossing, shift) in enumerate(zip(ordered_crossings, shifts)):
+                rotated = crossing.cyclic_order[shift:] + crossing.cyclic_order[:shift]
+                for position, halfedge in enumerate(rotated):
+                    endpoint_map[("crossing", halfedge)] = (
+                        "crossing", f"c{canonical_index}:h{position}"
+                    )
+                over_positions = tuple(sorted(
+                    position for position, halfedge in enumerate(rotated)
+                    if halfedge in crossing.over_pair
+                ))
+                crossing_records.append((over_positions, crossing.sign))
+
+            arc_records = []
+            for arc in tangle.arcs:
+                source = endpoint_map.get(arc.source, arc.source)
+                target = endpoint_map.get(arc.target, arc.target)
+                arc_records.append((source, target))
+            candidate = (
+                tuple(tangle.boundary_order),
+                tuple(crossing_records),
+                tuple(sorted(arc_records)),
+            )
+            if best is None or candidate < best:
+                best = candidate
+    return best
+
+
+def combinatorial_isomorphic(
+    initial: OrientedTangle, final: OrientedTangle
+) -> bool:
+    """Decide isomorphism of encoded oriented diagrams for small instances.
+
+    The isomorphism fixes every named boundary port and its cyclic order,
+    preserves orientation of arcs, crossing signs, over/under pairing, and
+    orientation-preserving local rotations. Internal crossing and halfedge
+    labels, as well as arc IDs, may be renamed. This is not an isotopy or
+    Reidemeister-equivalence decision procedure.
+    """
+    return _canonical_diagram_encoding(initial) == _canonical_diagram_encoding(final)
+
+
 def relative_boundary_errors(
     initial: OrientedTangle, final: OrientedTangle
 ) -> list[str]:

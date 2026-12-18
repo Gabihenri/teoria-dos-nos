@@ -806,5 +806,60 @@ class PlanarR3Tests(unittest.TestCase):
                 after_order = _crossing_order_along_strand(after, strand)
                 self.assertEqual(after_order, tuple(reversed(before_order)))
 
+
+    def test_oriented_crossing_sign_compatibility_under_port_reattachments(self):
+        cert = fixture()
+
+        def reattach(state, choices):
+            rot = dict(state.rotation)
+            labels = dict(state.strand_by_dart)
+            endpoint_darts = {f"{p}d" for p in state.port_ids}
+            pairs = [pair for pair in state.edge_pairs
+                     if pair[0] not in endpoint_darts and pair[1] not in endpoint_darts]
+            current = {}
+            for d, e in state.edge_pairs:
+                if d in endpoint_darts:
+                    d, e = e, d
+                if e in endpoint_darts:
+                    current[d] = e[:-1]
+            for strand, swap in zip("ABC", choices):
+                darts = tuple(d for v in state.crossing_vertices for d in rot[v]
+                              if d.endswith("p") and labels[d] == strand)
+                ports = [current[d] for d in darts]
+                if swap:
+                    ports.reverse()
+                pairs.extend((d, f"{p}d") for d, p in zip(darts, ports))
+            return RotationState(
+                state.crossing_vertices, state.port_ids, state.strand_by_port,
+                state.direction_by_port, state.rotation, tuple(pairs),
+                state.strand_by_dart)
+
+        compatible = []
+        details = []
+        over = dict(cert.over_by_crossing)
+        for choices in itertools.product((0, 1), repeat=3):
+            before, after = (reattach(cert.before, choices),
+                             reattach(cert.after, choices))
+            try:
+                signs_before = {
+                    v: _oriented_crossing_sign(before, v, over[v])
+                    for v in before.crossing_vertices
+                }
+                signs_after = {
+                    v: _oriented_crossing_sign(after, v, over[v])
+                    for v in after.crossing_vertices
+                }
+            except (KeyError, ValueError):
+                details.append((choices, "undefined"))
+                continue
+            matches = signs_before == signs_after
+            details.append((choices, signs_before, signs_after, matches))
+            if matches:
+                compatible.append(choices)
+        print("AH.7.649 oriented sign compatibility:",
+              {"compatible": compatible, "details": details})
+        self.assertEqual(len(compatible) + sum(
+            item[1] == "undefined" for item in details), 8)
+
 if __name__ == "__main__":
     unittest.main()

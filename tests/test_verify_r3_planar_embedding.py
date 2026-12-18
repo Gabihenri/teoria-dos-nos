@@ -637,5 +637,36 @@ class PlanarR3Tests(unittest.TestCase):
             # selecting whichever face happens to occur first.
             self.assertIsNone(_boundary_order(state, faces + [candidates[0]]))
 
+
+    def test_port_reassignment_between_strands_is_rejected(self):
+        cert = fixture()
+        state = cert.before
+        labels = dict(state.strand_by_port)
+        labels["pA0"] = "B"
+        bad_state = RotationState(
+            state.crossing_vertices, state.port_ids,
+            tuple(labels.items()), state.direction_by_port,
+            state.rotation, state.edge_pairs, state.strand_by_dart)
+        errors, _ = _inspect(bad_state, "port-reassignment")
+        self.assertTrue(any("port dart strand label disagrees" in e
+                            or "requires exactly one incoming" in e
+                            or "strand must contain" in e for e in errors))
+
+    def test_edge_rewiring_across_strands_is_rejected(self):
+        cert = fixture()
+        state = cert.before
+        pairs = list(state.edge_pairs)
+        # Replace the A-endpoint edge by a cross-strand connection,
+        # retaining a matching with nine edges and 18 darts.
+        old = ("aABp", "pA0d")
+        pairs.remove(old)
+        pairs.append(("aABp", "pB0d"))
+        bad_state = RotationState(
+            state.crossing_vertices, state.port_ids, state.strand_by_port,
+            state.direction_by_port, state.rotation, tuple(pairs),
+            state.strand_by_dart)
+        errors, _ = _inspect(bad_state, "edge-rewiring")
+        self.assertTrue(any("different strand" in e for e in errors))
+
 if __name__ == "__main__":
     unittest.main()

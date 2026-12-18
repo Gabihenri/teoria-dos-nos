@@ -118,3 +118,23 @@ No caso G2 com L=3, permanece demonstrada apenas a compatibilidade no nível C. 
 ## 9. Próximo passo
 
 Auditar a redação exata de “after reindexing the residual coordinates” e as definições do cubo no artigo: determinar se a prova usa apenas uma renomeação do conjunto de crossings ou se depende implicitamente de uma identificação entre sombras. Em seguida, formalizar um pequeno verificador de reindexação combinatória que não emita qualquer certificação geométrica.
+
+
+## 10. Precisão após releitura da fonte primária
+
+A releitura do §5.6 exige uma distinção adicional importante. O artigo não apresenta apenas a frase “after reindexing”: imediatamente antes, afirma explicitamente
+\[
+D([s,s;s,s];Z=\{s\}^{L-2})\simeq
+D([s,s;s,s];Z=Z_s^{\mathrm{ne}})
+\]
+e declara que essa isotopia é relativa a \(\partial\Delta_s\) (linhas 2167–2178 do HTML oficial). Portanto, para a transformação **interna de G2**, a fonte reivindica uma isotopia relativa à fronteira entre os dois diagramas. A reindexação das coordenadas deve ser lida no contexto dessa identificação entre o twist residual e seu cubo de estados, não como uma alegação de que uma permutação arbitrária de crossings seja uma isotopia.
+
+Isso não resolve, porém, a questão diferente levantada em AH.7.621–AH.7.622: se a identificação dos crossings induzida pela construção G2 coincide com o emparelhamento geométrico fixado separadamente em G5. G5 escolhe um padrão R2 próprio (linhas 2219–2224); a fonte não declara que esse padrão seja a imagem geométrica do par R2 inserido em G2.
+
+Assim, a formulação correta é:
+- G2 **afirma** uma isotopia relativa à fronteira para a sua própria conversão excepcional;
+- a auditoria independente ainda não reconstruiu essa isotopia a partir dos painéis;
+- não está demonstrada a identificação do par R2 de G2 com o emparelhamento fixo de G5;
+- a objeção G2 continua sendo de certificação independente dos movimentos e da correspondência de coordenadas, não uma ausência de afirmação na fonte.
+
+Essa precisão restringe o alcance do veredito das seções 6–8: o nível geométrico é afirmado pelos autores para a conversão G2, mas permanece não certificado independentemente nesta auditoria. A comparação G2–G5 permanece sem identificação geométrica.

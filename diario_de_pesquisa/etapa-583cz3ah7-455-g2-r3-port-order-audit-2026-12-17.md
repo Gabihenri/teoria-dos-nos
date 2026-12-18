@@ -62,3 +62,8 @@ A verificação automatizada protege a consistência do ledger; não é uma prov
 Obter e arquivar um recorte de alta resolução da figura inicial completa da página 46. Em seguida, criar uma grade de candidatos a cruzamento com coordenadas relativas à imagem e rastrear os quatro ramos de cada candidato. Nenhum cruzamento receberá rótulo topológico definitivo até que a continuidade dos quatro ramos e o dado over/under possam ser vistos sem ambiguidade. Se a fonte não mostrar o over/under, a reconstrução será declarada insuficiente e deverá ser buscada uma versão vetorial ou uma figura complementar dos autores.
 
 **Estado epistemológico:** ordem visual dos quatro rótulos no patch local R3 registrada; diagrama global de sete cruzamentos continua sem reconstrução combinatória independente.
+
+
+## CI e correção de verificador
+
+A primeira execução (`50191418802`) detectou um erro no próprio verificador: a reversão da ordem cíclica estava comparando listas com pontos iniciais diferentes. Corrigimos a comparação mantendo o porto inicial fixo e invertendo apenas o sentido de percurso. A execução subsequente `50191468943` concluiu com sucesso; verificador e seis testes passaram. A execução concorrente `50191476045` também foi iniciada para o mesmo SHA, sem ser usada como base para esta declaração.

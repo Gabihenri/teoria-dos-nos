@@ -36,7 +36,7 @@ def replace_disk_crossing_patch(
             None,
             ("original patch is not a connected genus-zero ribbon disk "
              f"with one boundary cycle (components={old_report.components}, "
-             f"genus={old_report.genus}, boundary_cycles={len(old_report.boundary_cycles)})"),
+             f"genus={old_report.genus}, boundary_cycles={len(old_report.boundary_cycles)})",),
             False, False,
         )
 
@@ -50,7 +50,7 @@ def replace_disk_crossing_patch(
             None,
             ("replacement patch is not a connected genus-zero ribbon disk "
              f"with one boundary cycle (components={new_report.components}, "
-             f"genus={new_report.genus}, boundary_cycles={len(new_report.boundary_cycles)})"),
+             f"genus={new_report.genus}, boundary_cycles={len(new_report.boundary_cycles)})",),
             False, False,
         )
 

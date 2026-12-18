@@ -88,7 +88,10 @@ def _inspect(state: RotationState, label: str) -> tuple[list[str], list[tuple[st
         return errors, []
     if any(type(v) is not int or v not in (-1, 1) for v in port_direction.values()):
         errors.append(f"{label}: port directions must be +1 or -1")
-    for strand in ("A", "B", "C"):
+    strand_labels = tuple(dict.fromkeys(port_strand[p] for p in state.port_ids))
+    if len(strand_labels) != 3:
+        errors.append(f"{label}: exactly three distinct strand labels are required")
+    for strand in strand_labels:
         ps = [p for p in state.port_ids if port_strand[p] == strand]
         if len(ps) != 2 or sorted(port_direction[p] for p in ps) != [-1, 1]:
             errors.append(f"{label}/{strand}: requires exactly one incoming and one outgoing port")
@@ -108,7 +111,7 @@ def _inspect(state: RotationState, label: str) -> tuple[list[str], list[tuple[st
     for d, e in mate.items():
         if strand_map[d] != strand_map[e]:
             errors.append(f"{label}: edge joins darts with different strand labels")
-    for strand in ("A", "B", "C"):
+    for strand in strand_labels:
         strand_vertices = {v for v in vertices
                            if (v in state.port_ids and port_strand[v] == strand)
                            or (v in state.crossing_vertices
@@ -138,7 +141,7 @@ def _inspect(state: RotationState, label: str) -> tuple[list[str], list[tuple[st
         labels = {strand_map[d] for d in rot[v]}
         if len(labels) == 2:
             cross_strands.append(frozenset(labels))
-    expected = {frozenset(("A", "B")), frozenset(("A", "C")), frozenset(("B", "C"))}
+    expected = {frozenset(pair) for pair in __import__("itertools").combinations(strand_labels, 2)}
     if set(cross_strands) != expected or len(cross_strands) != 3:
         errors.append(f"{label}: the three crossings must represent AB, AC and BC exactly once")
     if errors:
@@ -308,8 +311,9 @@ def _oriented_crossing_sign(state: RotationState, crossing: str,
 def validate_planar_r3(cert: PlanarR3Certificate) -> list[str]:
     if not isinstance(cert, PlanarR3Certificate):
         return ["certificate must be a PlanarR3Certificate"]
-    if len(cert.height_order) != 3 or set(cert.height_order) != {"A", "B", "C"}:
-        return ["height_order must be a permutation of A, B, C"]
+    labels = set(dict(cert.before.strand_by_port).values())
+    if len(cert.height_order) != 3 or set(cert.height_order) != labels:
+        return ["height_order must contain each of the three strand labels exactly once"]
     errors1, faces_before = _inspect(cert.before, "before")
     errors2, faces_after = _inspect(cert.after, "after")
     errors = errors1 + errors2
@@ -332,7 +336,7 @@ def validate_planar_r3(cert: PlanarR3Certificate) -> list[str]:
     if dict(b.strand_by_dart) != dict(a.strand_by_dart):
         errors.append("before/after must preserve strand identity on corresponding darts")
     # R3 reverses the order of the two crossings along each oriented strand.
-    for strand in ("A", "B", "C"):
+    for strand in cert.height_order:
         order_b = _crossing_order_along_strand(b, strand)
         order_a = _crossing_order_along_strand(a, strand)
         if len(order_b) != 2 or len(order_a) != 2:

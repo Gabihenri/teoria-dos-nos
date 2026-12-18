@@ -320,3 +320,25 @@ A classificação associa, nesta enumeração, cada um dos quatro vetores realiz
 Limites: enumeração das oito reanexações pareadas, rotação local e dados de altura fixos. Não cobre outras rotações, ordens de altura, topologias de disco ou transcrições possíveis da figura de G2. Não demonstra isotopia relativa à fronteira nem a validade geométrica da figura original.
 
 CI aprovada: execução `50204093045`, compilação e 37 testes concluídos com sucesso.
+
+
+## 21. AH.7.651 — dependência dos sinais em relação à ordem de altura
+
+Foram examinadas as seis permutações de altura das strands (A,B,C). Para cada ordem, o over-strand de cada crossing foi recalculado como a strand mais alta entre as duas incidentes; em seguida, foram testadas as oito reanexações pareadas before/after. Cada candidato recebeu seu vetor de sinais calculado, e o certificado completo foi validado.
+
+A enumeração encontrou, para cada uma das seis ordens:
+- oito candidatos válidos;
+- quatro vetores de sinais, cada um realizado por duas anexações;
+- preservação do vetor de sinais entre before e after;
+- os dois candidatos que compartilham o vetor também compartilham a ordem cíclica de fronteira.
+
+A relação do produto dos sinais depende da paridade da permutação de altura. Para a ordem-base (A>B>C), o produto é (+1). Para uma permutação ímpar da ordem-base, é (-1); para uma permutação par, é (+1). Em notação:
+[
+arepsilon_{AB}arepsilon_{AC}arepsilon_{BC}
+=operatorname{sgn}(pi),
+]
+onde (pi) é a permutação que leva a ordem-base (A,B,C) à ordem de altura considerada, segundo a convenção de sinal usada no verificador.
+
+A primeira execução do teste falhou porque a asserção exigia produto (+1) para todas as ordens, extrapolando indevidamente o caso-base. A saída da enumeração mostrou a dependência pela paridade; a asserção foi corrigida para comparar com o sinal da permutação. A execução corrigida está em fila e ainda não foi homologada.
+
+**Limite:** resultado restrito à fixture, às seis ordens totais de altura e às oito reanexações definidas no teste. Não é uma classificação de todos os diagramas R3, nem estabelece correspondência com a figura de G2.

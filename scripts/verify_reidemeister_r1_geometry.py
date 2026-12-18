@@ -99,8 +99,8 @@ def _on_boundary(p: Point, r: Rect) -> bool:
 
 
 
-def _segment_intersects_rectangle(a: Point, b: Point, r: Rect) -> bool:
-    # Exact Liang-Barsky clipping; reports any closed-segment contact.
+def _segment_rectangle_interval(a: Point, b: Point, r: Rect):
+    # Exact Liang-Barsky clipping; returns the parameter interval in [0,1].
     xmin, ymin, xmax, ymax = r
     lo, hi = Q(0), Q(1)
     for p, q in ((-(b[0] - a[0]), a[0] - xmin),
@@ -109,7 +109,7 @@ def _segment_intersects_rectangle(a: Point, b: Point, r: Rect) -> bool:
                  (b[1] - a[1], ymax - a[1])):
         if p == 0:
             if q < 0:
-                return False
+                return None
             continue
         t = q / p
         if p < 0:
@@ -117,8 +117,8 @@ def _segment_intersects_rectangle(a: Point, b: Point, r: Rect) -> bool:
         else:
             hi = min(hi, t)
         if lo > hi:
-            return False
-    return lo <= hi
+            return None
+    return (lo, hi) if lo <= hi else None
 
 
 def _twice_signed_area(poly: tuple[Point, ...]) -> Q:
@@ -160,12 +160,13 @@ def r1_disk_certificate_errors(cert: R1DiskCertificate) -> list[str]:
             if p in (cert.incoming, cert.outgoing) or q in (cert.incoming, cert.outgoing):
                 port = p if p in (cert.incoming, cert.outgoing) else q
                 other = q if port == p else p
-                midpoint = ((port[0] + other[0]) / 2, (port[1] + other[1]) / 2)
-                if _inside_or_boundary(midpoint, cert.disk):
+                interval = _segment_rectangle_interval(p, q, cert.disk)
+                expected = (Q(1), Q(1)) if q == port else (Q(0), Q(0))
+                if interval != expected:
                     errors.append("exterior segment enters the move disk beyond its marked port")
                     break
             elif (_inside_or_boundary(p, cert.disk) or _inside_or_boundary(q, cert.disk)
-                  or _segment_intersects_rectangle(p, q, cert.disk)):
+                  or _segment_rectangle_interval(p, q, cert.disk) is not None):
                 errors.append("exterior segment intersects the move disk away from marked ports")
                 break
 

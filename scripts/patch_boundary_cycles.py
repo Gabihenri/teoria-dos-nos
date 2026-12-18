@@ -20,6 +20,7 @@ class PatchBoundaryReport:
     selected_crossing_ids: tuple[str, ...]
     boundary_cycles: tuple[tuple[str, ...], ...]
     attachment_halfedges: tuple[str, ...]
+    attachment_orientations: tuple[tuple[str, str], ...]
     internal_arc_ids: tuple[str, ...]
     connected: bool
     components: int
@@ -145,6 +146,7 @@ def patch_boundary_report(
         tuple(selected_crossing_ids),
         boundary_cycles,
         tuple(h for c in tangle.crossings if c.crossing_id in selected for h in c.cyclic_order if h in set(attachments)),
+        tuple((h, attachment_direction[h]) for c in tangle.crossings if c.crossing_id in selected for h in c.cyclic_order if h in set(attachments)),
         tuple(internal_arc_ids),
         connected,
         component_count,

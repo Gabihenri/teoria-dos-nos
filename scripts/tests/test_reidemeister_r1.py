@@ -35,7 +35,8 @@ class TestCombinatorialR1CurlPattern(unittest.TestCase):
         patch = self.valid_patch()
         patch = R1CurlPatch(
             patch.cyclic_order, ("a", "b"), patch.loop_pair,
-            patch.incoming_attachment, patch.outgoing_attachment,
+            patch.incoming_attachment, patch.incoming_halfedge,
+            patch.outgoing_attachment, patch.outgoing_halfedge,
             patch.crossing_sign,
         )
         self.assertTrue(any("over_pair must be opposite" in e for e in r1_curl_patch_errors(patch)))

@@ -1,0 +1,19 @@
+name: Verify combinatorial map AH.7.466
+on:
+  push:
+    branches: [research/ah7-466-combinatorial-map-isomorphism]
+    paths: ["data/combinatorial_map_fixtures_AH7_466.json","scripts/verify_combinatorial_map_AH7_466.py","scripts/tests/test_combinatorial_map_AH7_466.py",".github/workflows/verify-combinatorial-map-ah7-466.yml"]
+  pull_request:
+    paths: ["data/combinatorial_map_fixtures_AH7_466.json","scripts/verify_combinatorial_map_AH7_466.py","scripts/tests/test_combinatorial_map_AH7_466.py",".github/workflows/verify-combinatorial-map-ah7-466.yml"]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  map:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: python scripts/verify_combinatorial_map_AH7_466.py
+      - run: python -m unittest scripts.tests.test_combinatorial_map_AH7_466 -v

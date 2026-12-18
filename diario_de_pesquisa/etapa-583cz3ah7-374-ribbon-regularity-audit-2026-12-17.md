@@ -27,4 +27,4 @@ Não devemos alimentar automaticamente AH.7.370/AH.7.373 com toda saída ribbon 
 - tratar laços do grafo-espinha por uma decomposição celular apropriada, sem apagar a incidência original;
 - construir explicitamente 2-células ou uma triangulação antes de afirmar regularidade PL da superfície.
 
-**Estado:** verificador e testes submetidos; CI pendente.
+**CI homologada:** execução GitHub Actions `50188710851` concluída com sucesso; verificador principal aprovado e 8 testes passaram em 0,14 s. A homologação cobre apenas o grafo-espinha e os CW-círculos de fronteira; não certifica 2-células nem uma realização PL.

@@ -3,7 +3,7 @@ from scripts.verify_oriented_tangle_transcription import (
     Crossing, OrientedArc, OrientedTangle, validate_tangle,
     boundary_orientation_signature, boundary_connectivity_signature,
     closed_component_count,
-    relative_boundary_errors,
+    relative_boundary_errors, diagram_data_signature, diagram_data_errors,
 )
 
 def valid():
@@ -168,6 +168,46 @@ class TestOrientedTangleTranscription(unittest.TestCase):
         self.assertTrue(
             any("boundary connectivity differs" in e for e in errors), errors
         )
+
+    def test_diagram_data_signature_ignores_arc_ids_and_cyclic_start(self):
+        initial = valid()
+        crossing = Crossing("c1", ("c", "d", "a", "b"), ("a", "c"), 1)
+        renamed_arcs = tuple(
+            OrientedArc(f"renamed-{i}", arc.source, arc.target)
+            for i, arc in enumerate(initial.arcs)
+        )
+        equivalent_encoding = OrientedTangle(
+            "renamed-encoding", initial.boundary_order, (crossing,), renamed_arcs
+        )
+        self.assertEqual(
+            diagram_data_signature(initial),
+            diagram_data_signature(equivalent_encoding),
+        )
+        self.assertEqual(diagram_data_errors(initial, equivalent_encoding), [])
+
+    def test_diagram_data_comparator_detects_over_under_change(self):
+        initial = valid()
+        changed = Crossing("c1", ("a", "b", "c", "d"), ("b", "d"), 1)
+        final = OrientedTangle(
+            "changed-over-under", initial.boundary_order, (changed,), initial.arcs
+        )
+        self.assertEqual(
+            boundary_connectivity_signature(initial),
+            boundary_connectivity_signature(final),
+        )
+        errors = diagram_data_errors(initial, final)
+        self.assertTrue(
+            any("over/under assignment" in error for error in errors), errors
+        )
+
+    def test_diagram_data_comparator_does_not_identify_mirrored_rotation(self):
+        initial = valid()
+        mirrored = Crossing("c1", ("a", "d", "c", "b"), ("a", "c"), 1)
+        final = OrientedTangle(
+            "mirrored-rotation", initial.boundary_order, (mirrored,), initial.arcs
+        )
+        errors = diagram_data_errors(initial, final)
+        self.assertTrue(any("crossing rotation" in error for error in errors), errors)
 
     def test_closed_components_are_counted_and_compared(self):
         base = valid()

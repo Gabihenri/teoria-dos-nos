@@ -109,7 +109,6 @@ Isomorfismo combinatório, planaridade relativa ao disco e isotopia relativa à 
 
 ## CI
 
-- Planarity **#17**, execução \`50206009469\`, job \`154838532793\`: **8 testes aprovados** (\`Ran 8 tests\`, \`OK\`), incluindo a enumeração completa das 24 associações.
-- A documentação do verificador foi atualizada para declarar explicitamente que a face de fronteira é forçada pela construção. A execução final após essa atualização será registrada assim que concluída.
+- Planarity **#18**, execução \`50206055355\`, job \`154838694093\`: **8 testes aprovados** (\`Ran 8 tests\`, \`OK\`), incluindo a enumeração completa das 24 associações. Esta execução ocorreu após a atualização da documentação do verificador, que esclarece que a face de fronteira é forçada pela construção. A execução #17 também aprovou os mesmos 8 testes antes desse ajuste documental.
 
 G2 permanece sem homologação geométrica independente.

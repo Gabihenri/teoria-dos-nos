@@ -1,0 +1,49 @@
+{
+  "source": {
+    "authors": ["Avishy Carmi", "Eliahu Cohen"],
+    "title": "On trivial Jones–Vassiliev polynomials",
+    "version": "arXiv:2606.22410v1",
+    "date": "2026-06-21",
+    "printed_pages": [45, 46],
+    "pdf_zero_based_pages": [44, 45],
+    "figure_case": "G2, L=3"
+  },
+  "conventions": {
+    "s": ["+", "-"],
+    "clasp_coordinates": 4,
+    "residual_twist_length": 3,
+    "crossing_ids_assigned": false,
+    "planar_rotation_transcribed": false,
+    "over_under_transcribed": false,
+    "pd_code_assigned": false
+  },
+  "states": [
+    {"id": "A", "description": "exceptional initial state", "clasp_crossings": 4, "residual_crossings": 3, "total_crossings": 7},
+    {"id": "B", "description": "after two R3 moves", "clasp_crossings": 4, "residual_crossings": 3, "total_crossings": 7},
+    {"id": "C", "description": "after two R1 removals", "clasp_crossings": 4, "residual_crossings": 1, "total_crossings": 5},
+    {"id": "D", "description": "after insertion of one R2 pair", "clasp_crossings": 4, "residual_crossings": 3, "total_crossings": 7}
+  ],
+  "transitions": [
+    {"from": "A", "to": "B", "moves": ["R3", "R3"], "crossing_count_change": 0, "support": "two distinct end regions"},
+    {"from": "B", "to": "C", "moves": ["R1", "R1"], "crossing_count_change": -2, "support": "the two end regions after the R3 slides"},
+    {"from": "C", "to": "D", "moves": ["R2"], "crossing_count_change": 2, "support": "inside the residual twist disk"}
+  ],
+  "textual_claims": {
+    "end_crossings_distinct_when_L_at_least_3": true,
+    "left_end_R3_then_R1": true,
+    "right_end_uses_sign_reversed_version_when_s_is_negative": true,
+    "same_sequence_at_right_end": true,
+    "R2_signs": ["s", "-s"],
+    "final_residual_word": ["s", "s", "-s"],
+    "final_word_is_after_reindexing": true
+  },
+  "unresolved": [
+    "independent identification of the four boundary ports",
+    "cyclic order of the four halfedges at every crossing",
+    "over-under pair at every crossing",
+    "crossing signs derived from the oriented planar diagram",
+    "arc tracing between crossings and boundary ports",
+    "proof that the green support disks are disjoint and contain only the claimed local strands",
+    "independent planar diagram or PD code for states A through D"
+  ]
+}

@@ -256,3 +256,22 @@ Cada uma das quatro classes aparece duas vezes entre as oito escolhas de permuta
 **Limitações importantes:** (i) o universo examinado contém somente as oito permutações internas de portos por strand; (ii) `direction_by_port` foi mantido fixo, mas o verificador atual não certifica uma compatibilidade geométrica adicional entre essa orientação declarada e a anexação terminal; (iii) não se provou equivalência ou não equivalência por isotopia relativa à fronteira; (iv) nada disso demonstra que alguma configuração alternativa corresponda à figura de Carmi–Cohen ou valida G2. Trata-se de resultado combinatório sobre a fixture e o validador implementado.
 
 Commits de classificação: `d6a8a43a238909481594605d9e847880bec0ac56`; asserts de regressão `174c544c7bffdd0bad64f1c933a1948eb6208823`. CI aprovada: execução `50203483834`, compilação concluída e 34 testes aprovados.
+
+
+## 18. AH.7.648 — compatibilidade de orientação das strands na enumeração
+
+A enumeração AH.7.647 foi ampliada para as configurações `before` e `after`. Para cada uma das oito escolhas de troca interna dos portos por strand, o teste reconstrói as anexações relativamente à configuração de base e conserva `direction_by_port`.
+
+Em cada estado, o teste exige:
+- aceitação integral por `_inspect`;
+- existência de uma única face de fronteira contendo os seis portos;
+- existência de exatamente dois darts de avanço por strand, obtidos por `_forward_dart_at_crossings`, que parte do porto de direção +1;
+- inversão da ordem dos dois crossings ao percorrer cada strand entre `before` e `after`.
+
+Resultado: as oito escolhas passam nos dois estados. Portanto, a condição de orientação operacional atualmente implementada — percurso iniciado no porto +1, terminado no outro porto e com os dois crossings visitados — não reduz as oito anexações. A propriedade de reversão da ordem dos crossings também persiste nas oito escolhas pareadas.
+
+**Interpretação:** a multiplicidade das quatro classes de fronteira observada na etapa anterior não desaparece quando acrescentamos essa compatibilidade de orientação dos caminhos na fixture. A orientação local é efetivamente usada para determinar os darts de avanço, e não apenas armazenada como metadado.
+
+**Limite:** o teste certifica orientação combinatória dos caminhos, não coordenadas tangentes geométricas, compatibilidade de isotopia relativa à fronteira, nem correspondência com a figura publicada. A escolha pareada da mesma permutação relativa à base em `before` e `after` é uma convenção explícita do experimento, não uma classificação universal de todas as possíveis correspondências entre estados.
+
+CI aprovada: execução `50203699611`, compilação e testes concluídos com sucesso.

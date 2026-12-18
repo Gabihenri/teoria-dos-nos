@@ -60,4 +60,6 @@ def replace_disk_crossing_patch(
         replacement_internal_arcs=replacement_internal_arcs,
         attachment_map=tuple(zip(old_boundary_word, replacement_boundary_halfedges)),
     )
-    return replace_crossing_patch(tangle, replacement)
+    return replace_crossing_patch(
+        tangle, replacement, computed_interface_order=old_boundary_word
+    )

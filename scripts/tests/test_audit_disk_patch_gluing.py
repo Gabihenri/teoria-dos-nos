@@ -36,6 +36,10 @@ class TestDiskPatchGluingAudit(unittest.TestCase):
             ("n", "target", "a"), ("e", "source", "b"),
             ("s", "source", "c"), ("w", "target", "d"),
         ))
+        self.assertEqual(cert.mapped_exterior_incidence, (
+            ("n", "target", "e"), ("e", "source", "f"),
+            ("s", "source", "g"), ("w", "target", "h"),
+        ))
 
     def test_rejects_anchor_not_on_boundary(self):
         audit = audit_disk_patch_gluing(

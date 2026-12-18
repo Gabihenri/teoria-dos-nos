@@ -67,14 +67,14 @@ class TestReplaceDiskCrossingPatch(unittest.TestCase):
             (), ("a", "q"),
         )
         self.assertIsNone(result.tangle)
-        self.assertTrue(any("original patch is not" in e for e in result.errors))
+        self.assertTrue(any("original patch is not" in e for e in result.errors), msg=repr(result.errors))
 
     def test_rejects_annular_replacement_patch(self):
         original = one_crossing()
         crossings, arcs = annular_patch()
         result = replace_disk_crossing_patch(original, ("c1",), crossings, arcs, ("a", "i"))
         self.assertIsNone(result.tangle)
-        self.assertTrue(any("replacement patch is not" in e for e in result.errors))
+        self.assertTrue(any("replacement patch is not" in e for e in result.errors), msg=repr(result.errors))
 
     def test_rejects_different_attachment_counts(self):
         original = one_crossing()

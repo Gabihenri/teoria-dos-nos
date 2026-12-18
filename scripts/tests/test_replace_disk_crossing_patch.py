@@ -1,9 +1,9 @@
+
 import unittest
 
+from scripts.patch_boundary_cycles import patch_boundary_report_from_patch
 from scripts.replace_disk_crossing_patch import replace_disk_crossing_patch
-from scripts.verify_oriented_tangle_transcription import (
-    Crossing, OrientedArc, OrientedTangle, validate_tangle,
-)
+from scripts.verify_oriented_tangle_transcription import Crossing, OrientedArc, OrientedTangle, validate_tangle
 
 
 def one_crossing():
@@ -20,32 +20,30 @@ def one_crossing():
 
 
 def annular_patch():
-    return OrientedTangle(
-        "two", ("N", "E", "S", "W"),
-        (
-            Crossing("c1", ("a", "b", "c", "d"), ("a", "c"), 1),
-            Crossing("c2", ("e", "f", "g", "h"), ("e", "g"), -1),
-        ),
-        (
-            OrientedArc("n_to_c1", ("port", "N"), ("crossing", "a")),
-            OrientedArc("c1_to_c2", ("crossing", "c"), ("crossing", "e")),
-            OrientedArc("c2_to_s", ("crossing", "g"), ("port", "S")),
-            OrientedArc("w_to_c1", ("port", "W"), ("crossing", "d")),
-            OrientedArc("c1_to_c2_other", ("crossing", "b"), ("crossing", "h")),
-            OrientedArc("c2_to_e", ("crossing", "f"), ("port", "E")),
-        ),
+    return (
+        (Crossing("x", ("i", "j", "k", "l"), ("i", "k"), 1),
+         Crossing("y", ("m", "n", "o", "p"), ("m", "o"), -1)),
+        (OrientedArc("xy1", ("crossing", "k"), ("crossing", "m")),
+         OrientedArc("xy2", ("crossing", "j"), ("crossing", "p"))),
+    )
+
+
+def tree_patch():
+    return (
+        (Crossing("x", ("i", "j", "k", "l"), ("i", "k"), 1),
+         Crossing("y", ("m", "n", "o", "p"), ("m", "o"), -1)),
+        (OrientedArc("xy", ("crossing", "k"), ("crossing", "m")),),
     )
 
 
 class TestReplaceDiskCrossingPatch(unittest.TestCase):
-    def test_uses_computed_boundary_word_and_preserves_exterior(self):
+    def test_computes_both_boundaries_and_uses_anchor(self):
         original = one_crossing()
+        replacement_crossings = (Crossing("c2", ("e", "f", "g", "h"), ("e", "g"), -1),)
+        report = patch_boundary_report_from_patch(replacement_crossings, ())
+        self.assertEqual(report.boundary_cycles, (("e", "f", "g", "h"),))
         result = replace_disk_crossing_patch(
-            original,
-            ("c1",),
-            (Crossing("c2", ("e", "f", "g", "h"), ("e", "g"), -1),),
-            (),
-            ("e", "f", "g", "h"),
+            original, ("c1",), replacement_crossings, (), ("a", "e")
         )
         self.assertEqual(result.errors, ())
         self.assertIsNotNone(result.tangle)
@@ -62,38 +60,64 @@ class TestReplaceDiskCrossingPatch(unittest.TestCase):
             ),
         )
 
-    def test_rejects_annular_patch_before_splicing(self):
+    def test_rejects_annular_original_patch(self):
         result = replace_disk_crossing_patch(
-            annular_patch(),
-            ("c1", "c2"),
-            (Crossing("c3", ("i", "j", "k", "l"), ("i", "k"), 1),),
-            (),
-            ("i", "j", "k", "l"),
+            annular_tangle(), ("c1", "c2"),
+            (Crossing("z", ("q", "r", "s", "t"), ("q", "s"), 1),),
+            (), ("a", "q"),
         )
         self.assertIsNone(result.tangle)
-        self.assertTrue(any("not a connected genus-zero ribbon disk" in e for e in result.errors))
+        self.assertTrue(any("original patch is not" in e for e in result.errors))
 
-    def test_rejects_wrong_number_of_replacement_attachments(self):
-        result = replace_disk_crossing_patch(
-            one_crossing(),
-            ("c1",),
-            (Crossing("c2", ("e", "f", "g", "h"), ("e", "g"), -1),),
-            (),
-            ("e", "f", "g"),
-        )
+    def test_rejects_annular_replacement_patch(self):
+        original = one_crossing()
+        crossings, arcs = annular_patch()
+        result = replace_disk_crossing_patch(original, ("c1",), crossings, arcs, ("a", "i"))
         self.assertIsNone(result.tangle)
-        self.assertTrue(any("same number of attachments" in e for e in result.errors))
+        self.assertTrue(any("replacement patch is not" in e for e in result.errors))
 
-    def test_rejects_repeated_replacement_attachment(self):
+    def test_rejects_different_attachment_counts(self):
+        original = one_crossing()
+        crossings, arcs = tree_patch()
+        result = replace_disk_crossing_patch(original, ("c1",), crossings, arcs, ("a", "i"))
+        self.assertIsNone(result.tangle)
+        self.assertTrue(any("different attachment counts" in e for e in result.errors))
+
+    def test_rejects_anchor_not_on_computed_boundaries(self):
         result = replace_disk_crossing_patch(
-            one_crossing(),
-            ("c1",),
+            one_crossing(), ("c1",),
             (Crossing("c2", ("e", "f", "g", "h"), ("e", "g"), -1),),
-            (),
-            ("e", "f", "g", "e"),
+            (), ("missing", "e"),
         )
         self.assertIsNone(result.tangle)
-        self.assertTrue(any("must be distinct" in e for e in result.errors))
+        self.assertTrue(any("attachment anchor" in e for e in result.errors))
+
+    def test_rejects_reused_internal_halfedge(self):
+        crossings, _ = tree_patch()
+        invalid_arcs = (
+            OrientedArc("xy1", ("crossing", "k"), ("crossing", "m")),
+            OrientedArc("xy2", ("crossing", "k"), ("crossing", "n")),
+        )
+        with self.assertRaisesRegex(ValueError, "more than one internal arc"):
+            patch_boundary_report_from_patch(crossings, invalid_arcs)
+
+
+def annular_tangle():
+    return OrientedTangle(
+        "annular", ("N", "E", "S", "W"),
+        (
+            Crossing("c1", ("a", "b", "c", "d"), ("a", "c"), 1),
+            Crossing("c2", ("e", "f", "g", "h"), ("e", "g"), -1),
+        ),
+        (
+            OrientedArc("n", ("port", "N"), ("crossing", "a")),
+            OrientedArc("c1c2", ("crossing", "c"), ("crossing", "e")),
+            OrientedArc("s", ("crossing", "g"), ("port", "S")),
+            OrientedArc("w", ("port", "W"), ("crossing", "d")),
+            OrientedArc("other", ("crossing", "b"), ("crossing", "h")),
+            OrientedArc("e", ("crossing", "f"), ("port", "E")),
+        ),
+    )
 
 
 if __name__ == "__main__":

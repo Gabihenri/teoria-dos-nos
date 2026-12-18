@@ -623,5 +623,19 @@ class PlanarR3Tests(unittest.TestCase):
             self.assertTrue(same_cycle(tuple(reversed(original)), reflected))
             self.assertFalse(same_cycle(original, reflected))
 
+
+    def test_boundary_face_is_unique_and_ambiguous_input_is_rejected(self):
+        cert = fixture()
+        for state in (cert.before, cert.after):
+            errors, faces = _inspect(state, "uniqueness")
+            self.assertEqual(errors, [])
+            port_darts = {dict(state.rotation)[p][0] for p in state.port_ids}
+            candidates = [face for face in faces if port_darts <= set(face)]
+            self.assertEqual(len(candidates), 1)
+            self.assertIsNotNone(_boundary_order(state, faces))
+            # A duplicated candidate must not be silently resolved by
+            # selecting whichever face happens to occur first.
+            self.assertIsNone(_boundary_order(state, faces + [candidates[0]]))
+
 if __name__ == "__main__":
     unittest.main()

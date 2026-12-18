@@ -11,6 +11,8 @@ from dataclasses import dataclass
 from fractions import Fraction
 from typing import TypeAlias
 
+from scripts.oriented_crossing import determinant_sign
+
 Q: TypeAlias = Fraction
 Point: TypeAlias = tuple[Q, Q]
 Rect: TypeAlias = tuple[Q, Q, Q, Q]
@@ -207,7 +209,7 @@ def r1_crossing_determinant_sign(cert: R1DiskCertificate) -> int | None:
         return None
     i, j, _ = hits[0]
     over, under = (i, j) if cert.over_segment_index == i else (j, i)
-    a, b = cert.after_path[over], cert.after_path[over + 1]
-    c, d = cert.after_path[under], cert.after_path[under + 1]
-    det = (b[0] - a[0]) * (d[1] - c[1]) - (b[1] - a[1]) * (d[0] - c[0])
-    return 1 if det > 0 else -1 if det < 0 else 0
+    return determinant_sign(
+        cert.after_path[over], cert.after_path[over + 1],
+        cert.after_path[under], cert.after_path[under + 1],
+    )

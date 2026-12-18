@@ -186,3 +186,15 @@ Foi acrescentado teste que reflete a ordem cíclica local em cada vértice de cr
 
 Commit do teste: `336a05e20d288436f9453359f60584ed4f073f4f`.
 Status inicial: teste publicado; CI a consultar. G2 continua não homologada nem refutada.
+
+
+## 14. AH.7.644 — unicidade da face de fronteira
+
+A inspeção das faces da embedding planar da fixture encontrou exatamente uma face contendo os seis darts dos portos. A estrutura do cálculo de faces é uma decomposição em ciclos da permutação de faces; ainda assim, o verificador não deve depender da escolha arbitrária da primeira candidata.
+
+Foi endurecida a validação: `_inspect` agora exige exatamente uma face comum aos seis portos e reporta a quantidade encontrada; `_boundary_order` retorna uma ordem somente quando há uma única face candidata, retornando `None` em caso de zero ou múltiplas candidatas. O teste verifica a unicidade em `before` e `after` e injeta uma duplicata artificial para garantir que a função não selecione silenciosamente a primeira ocorrência.
+
+**Resultado:** unicidade confirmada na fixture e comportamento defensivo implementado para entradas ambíguas. A duplicação artificial testa a função de extração, não representa uma segunda face válida numa embedding planar regular. A unicidade decorre estruturalmente dos ciclos disjuntos da permutação de faces, desde que a lista de faces tenha sido gerada corretamente.
+
+Commits: verificador `fd6718a269335aad9b6ed3ea088f131c10624f41`; teste `44c943d40152c0c78f15f9c82a118bf0536f125c`.
+Status: alterações publicadas; CI a consultar. G2 continua não homologada nem refutada.

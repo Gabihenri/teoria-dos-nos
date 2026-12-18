@@ -1,0 +1,90 @@
+import unittest
+from scripts.verify_r3_planar_embedding import (
+    RotationState, PlanarR3Certificate, validate_planar_r3,
+)
+
+def make_state(swapped=False):
+    rotation = (
+        ("vAB", ("aAB", "bAB", "aABp", "bABp")),
+        # This cyclic orientation is chosen so all six leaves are incident
+        # to the same face in the planar embedding.
+        ("vAC", ("aAC", "cACp", "aACp", "cAC")),
+        ("vBC", ("bBC", "cBC", "bBCp", "cBCp")),
+        ("pA0", ("pA0d",)), ("pA1", ("pA1d",)),
+        ("pB0", ("pB0d",)), ("pB1", ("pB1d",)),
+        ("pC0", ("pC0d",)), ("pC1", ("pC1d",)),
+    )
+    pairs = [("aAB", "aAC"), ("bAB", "bBC"), ("cAC", "cBC")]
+    endpoint_edges = {
+        "A": [("aABp", "pA0d"), ("aACp", "pA1d")],
+        "B": [("bABp", "pB0d"), ("bBCp", "pB1d")],
+        "C": [("cACp", "pC0d"), ("cBCp", "pC1d")],
+    }
+    if swapped:
+        endpoint_edges = {
+            strand: [(dart, f"p{strand}{1-i}d")
+                     for i, (dart, _) in enumerate(edges)]
+            for strand, edges in endpoint_edges.items()
+        }
+    pairs.extend(edge for edges in endpoint_edges.values() for edge in edges)
+    strand_by_dart = {}
+    for dart in ("aAB", "aAC", "aABp", "aACp"): strand_by_dart[dart] = "A"
+    for dart in ("bAB", "bBC", "bABp", "bBCp"): strand_by_dart[dart] = "B"
+    for dart in ("cAC", "cBC", "cACp", "cBCp"): strand_by_dart[dart] = "C"
+    for strand in "ABC":
+        for i in range(2): strand_by_dart[f"p{strand}{i}d"] = strand
+    return RotationState(
+        ("vAB", "vAC", "vBC"),
+        ("pA0", "pA1", "pB0", "pB1", "pC0", "pC1"),
+        tuple((p, p[1]) for p in ("pA0", "pA1", "pB0", "pB1", "pC0", "pC1")),
+        tuple((p, 1 if p.endswith("0") else -1)
+              for p in ("pA0", "pA1", "pB0", "pB1", "pC0", "pC1")),
+        rotation, tuple(pairs), tuple(strand_by_dart.items())
+    )
+
+def fixture():
+    return PlanarR3Certificate(
+        make_state(False), make_state(True), ("A", "B", "C"),
+        (("vAB", "A"), ("vAC", "A"), ("vBC", "B")),
+        (("vAB", 1), ("vAC", 1), ("vBC", 1)),
+    )
+
+class PlanarR3Tests(unittest.TestCase):
+    def test_planar_fixture_before_and_after(self):
+        self.assertEqual(validate_planar_r3(fixture()), [])
+
+    def test_nonplanar_rotation_is_rejected(self):
+        cert = fixture()
+        state = cert.before
+        rotation = tuple(
+            (v, ("aAC", "cAC", "aACp", "cACp") if v == "vAC" else ds)
+            for v, ds in state.rotation
+        )
+        bad = PlanarR3Certificate(
+            RotationState(state.crossing_vertices, state.port_ids, state.strand_by_port,
+                          state.direction_by_port, rotation, state.edge_pairs, state.strand_by_dart),
+            cert.after, cert.height_order, cert.over_by_crossing, cert.sign_by_crossing)
+        self.assertTrue(any("planar sphere embedding" in e or "common face" in e
+                            for e in validate_planar_r3(bad)))
+
+    def test_wrong_strand_label_on_edge_is_rejected(self):
+        cert = fixture()
+        state = cert.before
+        labels = dict(state.strand_by_dart)
+        labels["aAB"] = "C"
+        bad_state = RotationState(state.crossing_vertices, state.port_ids, state.strand_by_port,
+                                  state.direction_by_port, state.rotation, state.edge_pairs,
+                                  tuple(labels.items()))
+        bad = PlanarR3Certificate(bad_state, cert.after, cert.height_order,
+                                  cert.over_by_crossing, cert.sign_by_crossing)
+        self.assertTrue(any("different strand" in e or "opposite cyclic" in e
+                            for e in validate_planar_r3(bad)))
+
+    def test_port_incidence_must_change_for_r3(self):
+        cert = fixture()
+        bad = PlanarR3Certificate(cert.before, cert.before, cert.height_order,
+                                  cert.over_by_crossing, cert.sign_by_crossing)
+        self.assertTrue(any("must change" in e for e in validate_planar_r3(bad)))
+
+if __name__ == "__main__":
+    unittest.main()

@@ -35,14 +35,17 @@ class TestReidemeisterCandidateFilter(unittest.TestCase):
         extra = OrientedTangle(
             "two-crossings",
             tangle.boundary_order,
-            tangle.crossings + (
+            (
+                Crossing("c1", ("a", "b", "c", "d"), ("a", "c"), 1),
                 Crossing("c2", ("e", "f", "g", "h"), ("e", "g"), -1),
             ),
-            tangle.arcs + (
-                OrientedArc("ne", ("port", "N"), ("crossing", "e")),
-                OrientedArc("ew", ("crossing", "f"), ("port", "E")),
-                OrientedArc("sw", ("crossing", "g"), ("port", "S")),
-                OrientedArc("wn", ("port", "W"), ("crossing", "h")),
+            (
+                OrientedArc("n_to_c1", ("port", "N"), ("crossing", "a")),
+                OrientedArc("c1_to_c2", ("crossing", "c"), ("crossing", "e")),
+                OrientedArc("c2_to_s", ("crossing", "g"), ("port", "S")),
+                OrientedArc("w_to_c1", ("port", "W"), ("crossing", "d")),
+                OrientedArc("c1_to_c2_other", ("crossing", "b"), ("crossing", "h")),
+                OrientedArc("c2_to_e", ("crossing", "f"), ("port", "E")),
             ),
         )
         errors = reidemeister_candidate_errors("R2", tangle, extra)

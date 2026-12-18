@@ -218,6 +218,76 @@ def _crossing_order_along_strand(state: RotationState, strand: str) -> tuple[str
     return tuple(order)
 
 
+def _forward_dart_at_crossings(state: RotationState, strand: str) -> dict[str, str]:
+    """Map each crossing on a strand to its dart pointing forward (+1 to -1)."""
+    rot = dict(state.rotation)
+    labels = dict(state.strand_by_dart)
+    port_strand = dict(state.strand_by_port)
+    port_direction = dict(state.direction_by_port)
+    vertex_of = {d: v for v, ds in rot.items() for d in ds}
+    mate = {d: e for e, d in state.edge_pairs}
+    mate.update({e: d for d, e in state.edge_pairs})
+    adjacency: dict[str, set[str]] = {}
+    for d, e in state.edge_pairs:
+        if labels[d] == strand:
+            u, v = vertex_of[d], vertex_of[e]
+            adjacency.setdefault(u, set()).add(v)
+            adjacency.setdefault(v, set()).add(u)
+    starts = [p for p in state.port_ids
+              if port_strand[p] == strand and port_direction[p] == 1]
+    if len(starts) != 1:
+        return {}
+    current = starts[0]
+    previous = None
+    forward: dict[str, str] = {}
+    visited = set()
+    while current not in visited:
+        visited.add(current)
+        neighbors = adjacency.get(current, set()) - ({previous} if previous else set())
+        if current in state.crossing_vertices:
+            if len(neighbors) != 1:
+                return {}
+            next_vertex = next(iter(neighbors))
+            candidates = [d for d in rot[current]
+                          if vertex_of[mate[d]] == next_vertex and labels[d] == strand]
+            if len(candidates) != 1:
+                return {}
+            forward[current] = candidates[0]
+        if len(neighbors) != 1:
+            break
+        previous, current = current, next(iter(neighbors))
+    if current not in state.port_ids or len(visited) != 4:
+        return {}
+    return forward
+
+
+def _oriented_crossing_sign(state: RotationState, crossing: str,
+                            over_strand: str) -> int:
+    """Compute sign(det(t_over,t_under)) from CCW rotation and oriented paths.
+
+    The rotation tuple at every crossing is assumed to list outgoing darts
+    counterclockwise in the positively oriented plane.
+    """
+    rot = dict(state.rotation)
+    labels = dict(state.strand_by_dart)
+    strands = {labels[d] for d in rot[crossing]}
+    if len(strands) != 2 or over_strand not in strands:
+        raise ValueError("crossing must contain two strands and a valid over-strand")
+    under_strand = next(iter(strands - {over_strand}))
+    forward_over = _forward_dart_at_crossings(state, over_strand).get(crossing)
+    forward_under = _forward_dart_at_crossings(state, under_strand).get(crossing)
+    if forward_over is None or forward_under is None:
+        raise ValueError("cannot derive oriented tangent rays from port-to-port paths")
+    cyclic = rot[crossing]
+    i_over = cyclic.index(forward_over)
+    i_under = cyclic.index(forward_under)
+    i_opposite = (i_over + 2) % 4
+    # Positive determinant iff the under tangent lies in the CCW open
+    # semicircle from the over tangent to its opposite ray.
+    ccw_interval = {(i_over + k) % 4 for k in (1,)}
+    return 1 if i_under in ccw_interval and i_opposite == (i_over + 2) % 4 else -1
+
+
 def validate_planar_r3(cert: PlanarR3Certificate) -> list[str]:
     if not isinstance(cert, PlanarR3Certificate):
         return ["certificate must be a PlanarR3Certificate"]
@@ -271,6 +341,20 @@ def validate_planar_r3(cert: PlanarR3Certificate) -> list[str]:
             expected_over = min(strands, key=lambda s: cert.height_order.index(s))
             if over.get(v) != expected_over:
                 errors.append(f"{state_name}/{v}: over-strand contradicts declared height order")
+            try:
+                computed = _oriented_crossing_sign(state, v, over.get(v))
+                if signs.get(v) != computed:
+                    errors.append(f"{state_name}/{v}: declared sign disagrees with the oriented determinant ({computed:+d})")
+            except (KeyError, ValueError):
+                errors.append(f"{state_name}/{v}: could not compute oriented crossing sign")
+    for v in b.crossing_vertices:
+        try:
+            sign_b = _oriented_crossing_sign(b, v, over.get(v))
+            sign_a = _oriented_crossing_sign(a, v, over.get(v))
+            if sign_b != sign_a:
+                errors.append(f"{v}: oriented crossing sign must be preserved by R3")
+        except (KeyError, ValueError):
+            pass
     return errors
 
 def require_valid_planar_r3(cert: PlanarR3Certificate) -> None:

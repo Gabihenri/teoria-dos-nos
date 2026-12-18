@@ -353,6 +353,56 @@ class PlanarR3Tests(unittest.TestCase):
                 transform_certificate(reversed_then_mirrored, selected, True),
                 cert)
 
+
+    def test_symmetry_orbit_and_stabilizer_of_full_certificate(self):
+        cert = fixture()
+        incidence = {"vAB": {"A", "B"}, "vAC": {"A", "C"}, "vBC": {"B", "C"}}
+
+        def act(source, mask, mirror):
+            selected = {("A", "B", "C")[i] for i in range(3) if mask & (1 << i)}
+
+            def state_action(state):
+                strand_of_port = dict(state.strand_by_port)
+                directions = tuple((p, -d if strand_of_port[p] in selected else d)
+                                   for p, d in state.direction_by_port)
+                rotation = tuple((v, tuple(reversed(ds))
+                                  if mirror and v in state.crossing_vertices else ds)
+                                 for v, ds in state.rotation)
+                return RotationState(state.crossing_vertices, state.port_ids,
+                                     state.strand_by_port, directions, rotation,
+                                     state.edge_pairs, state.strand_by_dart)
+
+            signs = tuple((v, sign * (-1 if mirror else 1) *
+                           (-1 if len(incidence[v] & selected) % 2 else 1))
+                          for v, sign in source.sign_by_crossing)
+            return PlanarR3Certificate(state_action(source.before),
+                                       state_action(source.after),
+                                       source.height_order, source.over_by_crossing,
+                                       signs)
+
+        orbit = {act(cert, mask, mirror)
+                 for mask in range(8) for mirror in (False, True)}
+        self.assertEqual(len(orbit), 16)
+        stabilizer = [(mask, mirror) for mask in range(8) for mirror in (False, True)
+                      if act(cert, mask, mirror) == cert]
+        self.assertEqual(stabilizer, [(0, False)])
+        self.assertTrue(all(validate_planar_r3(item) == [] for item in orbit))
+
+    def test_crossing_sign_vector_has_eight_classes_under_symmetry_action(self):
+        cert = fixture()
+        incidence = {"vAB": {"A", "B"}, "vAC": {"A", "C"}, "vBC": {"B", "C"}}
+        base = dict(cert.sign_by_crossing)
+        vectors = set()
+        for mask in range(8):
+            selected = {("A", "B", "C")[i] for i in range(3) if mask & (1 << i)}
+            for mirror in (False, True):
+                vector = tuple(base[v] * (-1 if mirror else 1) *
+                               (-1 if len(incidence[v] & selected) % 2 else 1)
+                               for v in ("vAB", "vAC", "vBC"))
+                vectors.add(vector)
+        self.assertEqual(len(vectors), 8)
+        self.assertEqual(len(vectors), 2 ** 3)
+
     def test_full_certificate_is_invariant_under_global_port_and_dart_relabeling(self):
         cert = fixture()
         strand_map = {"A": "omega", "B": "beta", "C": "alpha"}

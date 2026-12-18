@@ -1,6 +1,6 @@
 import unittest
 from scripts.verify_r3_planar_embedding import (
-    RotationState, PlanarR3Certificate, validate_planar_r3,
+    RotationState, PlanarR3Certificate, validate_planar_r3, _crossing_order_along_strand,
 )
 
 def make_state(swapped=False):
@@ -52,6 +52,15 @@ def fixture():
 class PlanarR3Tests(unittest.TestCase):
     def test_planar_fixture_before_and_after(self):
         self.assertEqual(validate_planar_r3(fixture()), [])
+
+    def test_crossing_order_is_derived_from_oriented_strand_paths(self):
+        cert = fixture()
+        self.assertEqual(_crossing_order_along_strand(cert.before, "A"), ("AB", "AC"))
+        self.assertEqual(_crossing_order_along_strand(cert.before, "B"), ("AB", "BC"))
+        self.assertEqual(_crossing_order_along_strand(cert.before, "C"), ("AC", "BC"))
+        self.assertEqual(_crossing_order_along_strand(cert.after, "A"), ("AC", "AB"))
+        self.assertEqual(_crossing_order_along_strand(cert.after, "B"), ("BC", "AB"))
+        self.assertEqual(_crossing_order_along_strand(cert.after, "C"), ("BC", "AC"))
 
     def test_nonplanar_rotation_is_rejected(self):
         cert = fixture()

@@ -1,0 +1,67 @@
+{
+  "audit_id": "AH.7.459",
+  "date": "2026-12-18",
+  "primary_work": {
+    "title": "On trivial Jones–Vassiliev polynomials",
+    "authors": ["Avishy Carmi", "Eliahu Cohen"],
+    "identifier": "arXiv:2606.22410v1",
+    "abstract_url": "https://arxiv.org/abs/2606.22410",
+    "pdf_url": "https://arxiv.org/pdf/2606.22410v1",
+    "full_text_url": "https://arxiv.org/abs/2606.22410",
+    "relevant_location": "Proposition 5.12, subsection 5.6, G2 Exceptional collapse; L=3 illustration immediately after the textual conversion argument",
+    "version_checked": "v1",
+    "version_note": "The source and full-text page inspected identify the work as arXiv:2606.22410v1; no later revision was established in this audit."
+  },
+  "source_package_audit": {
+    "official_arxiv_eprint_endpoint_attempted": [
+      "https://arxiv.org/e-print/2606.22410v1",
+      "https://export.arxiv.org/e-print/2606.22410v1",
+      "https://arxiv.org/src/2606.22410v1"
+    ],
+    "retrieval_result": "not retrieved in this environment; web access returned an internal/unavailable response for the source-package endpoints",
+    "source_archive_inventory": "unknown",
+    "tex_file_names": [],
+    "figure_file_names": [],
+    "vector_asset_found": false,
+    "author_confirmation_obtained": false,
+    "interpretation": "Failure to retrieve the source package is not evidence that no TeX or vector figure source exists."
+  },
+  "independent_public_metadata": {
+    "reported_submission_comment": "Main text (54 pages); Auxiliary Lemmas and Proofs (7 pages); Figures (17 panels).",
+    "metadata_source": "SciXplorer record for the arXiv e-print",
+    "metadata_url": "https://scixplorer.org/abs/2026arXiv260622410C/abstract?ads_compat=1&fromADS=true",
+    "status": "secondary catalog metadata; not an inventory of files inside the arXiv source archive"
+  },
+  "primary_full_text_observations": {
+    "proposition": "5.12",
+    "subsection": "5.6",
+    "g2_text_location": "full-text lines approximately 1313–1340 in the inspected arXiv HTML rendering",
+    "explicit_textual_facts": [
+      "The two end crossings z_L and z_R are distinct for L >= 3.",
+      "At each end, an R3 slide across the seed strand is followed by an R1 removal.",
+      "The procedure is repeated at the other end.",
+      "A canceling R2 pair with signs (s,-s) is inserted into the residual twist disk.",
+      "After reindexing, the residual word has L-1 entries of sign s and one entry of sign -s.",
+      "An L=3 conversion illustration follows."
+    ],
+    "illustration_rendering": "The HTML full-text rendering exposes the illustration as uncaptioned inline image elements; it does not expose a machine-readable crossing/port/over-under table in the inspected text."
+  },
+  "minimum_data_needed_for_independent_reconstruction": [
+    "Original vector drawing or source figure file at adequate resolution",
+    "Unambiguous correspondence between each depicted crossing and a stable crossing identifier",
+    "Four incident half-edges for every crossing",
+    "Cyclic order of the four half-edges at each crossing",
+    "Over/under designation for each crossing",
+    "Orientation direction on each strand segment",
+    "Endpoint pairing and boundary-gluing convention for the planting disk",
+    "Panel-to-panel correspondence of strands and crossings",
+    "Support disks and exact local Reidemeister move neighborhoods",
+    "Statement of whether each isotopy is relative to the planting disk boundary"
+  ],
+  "decision": {
+    "source_package_obtained": false,
+    "figure_to_external_pd_correspondence": "unresolved",
+    "barnett_objection": "neither confirmed nor refuted by this audit",
+    "next_evidence_target": "obtain source archive or direct author clarification on figure source and crossing/port data"
+  }
+}

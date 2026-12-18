@@ -100,6 +100,48 @@ class PlanarR3Tests(unittest.TestCase):
                 _oriented_crossing_sign(mirrored, crossing, over),
                 -_oriented_crossing_sign(state, crossing, over))
 
+    def test_reversing_two_strands_preserves_their_mutual_sign(self):
+        cert = fixture()
+        state = cert.before
+        directions = dict(state.direction_by_port)
+        for port in ("pA0", "pA1", "pB0", "pB1"):
+            directions[port] *= -1
+        reversed_state = RotationState(
+            state.crossing_vertices, state.port_ids, state.strand_by_port,
+            tuple(directions.items()), state.rotation, state.edge_pairs,
+            state.strand_by_dart)
+        original = {v: _oriented_crossing_sign(state, v, dict(cert.over_by_crossing)[v])
+                    for v in state.crossing_vertices}
+        changed = {v: _oriented_crossing_sign(reversed_state, v, dict(cert.over_by_crossing)[v])
+                   for v in state.crossing_vertices}
+        self.assertEqual(changed["vAB"], original["vAB"])
+        self.assertEqual(changed["vAC"], -original["vAC"])
+        self.assertEqual(changed["vBC"], -original["vBC"])
+
+    def test_reversing_all_strands_preserves_all_signs(self):
+        cert = fixture()
+        state = cert.before
+        directions = {p: -d for p, d in state.direction_by_port}
+        reversed_state = RotationState(
+            state.crossing_vertices, state.port_ids, state.strand_by_port,
+            tuple(directions.items()), state.rotation, state.edge_pairs,
+            state.strand_by_dart)
+        for crossing, over in cert.over_by_crossing:
+            self.assertEqual(
+                _oriented_crossing_sign(reversed_state, crossing, over),
+                _oriented_crossing_sign(state, crossing, over))
+
+    def test_swapping_over_and_under_reverses_sign(self):
+        cert = fixture()
+        state = cert.before
+        for crossing, over in cert.over_by_crossing:
+            strands = {dict(state.strand_by_dart)[d]
+                       for d in dict(state.rotation)[crossing]}
+            under = next(iter(strands - {over}))
+            self.assertEqual(
+                _oriented_crossing_sign(state, crossing, under),
+                -_oriented_crossing_sign(state, crossing, over))
+
     def test_nonplanar_rotation_is_rejected(self):
         cert = fixture()
         state = cert.before

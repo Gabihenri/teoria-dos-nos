@@ -198,3 +198,8 @@ Foi endurecida a validação: `_inspect` agora exige exatamente uma face comum a
 
 Commits: verificador `fd6718a269335aad9b6ed3ea088f131c10624f41`; teste `44c943d40152c0c78f15f9c82a118bf0536f125c`.
 Status: alterações publicadas; CI a consultar. G2 continua não homologada nem refutada.
+
+
+### Nota de homologação AH.7.644
+
+A primeira execução após a alteração do verificador falhou porque um teste preexistente de não-planaridade ainda procurava a mensagem antiga (`common face`), enquanto o validador passou a emitir a mensagem mais específica `exactly one face`. A regra matemática não falhou: o teste foi atualizado para aceitar a mensagem explícita de unicidade. Commit corretivo de teste: `475d016d9e7e680610c4f870ec057fd54a7e4e24`. A execução GitHub Actions `50202820409` concluiu compilação e todos os testes orientados R3 com sucesso. Portanto, AH.7.644 está CI aprovada após correção do contrato textual do teste.

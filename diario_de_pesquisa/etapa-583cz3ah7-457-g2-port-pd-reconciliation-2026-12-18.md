@@ -53,3 +53,10 @@ A compatibilidade interna reduz uma classe de erros de transcrição entre o led
 Retomar a fonte gráfica sem tratar o PD como verdade. Produzir uma folha de evidência local por crossing, documentando quais ramos são visualmente rastreáveis e quais relações over/under podem ser lidas com segurança. Se a figura raster não permitir separar os ramos, registrar indeterminação e buscar o vetor/original editável. A auditoria de consistência desta etapa não autoriza promover a objeção externa a refutação própria.
 
 **Estado epistemológico:** reconciliação externa ledger↔PD e bracket reproduzido por segundo algoritmo; correspondência independente figura↔ledger ainda aberta.
+
+
+## 7. Execução e correção do verificador
+
+A primeira execução GitHub Actions (`50192203745`) falhou antes de executar os testes porque o script chamado diretamente não encontrava o namespace `scripts` no `sys.path`. O caminho raiz do repositório foi então inserido explicitamente antes da importação do verificador de bracket existente (commit `9ccd5d3e851ad800f3f8cfaec329ae7a9cce76c6`).
+
+A reconciliação e a segunda soma de estados foram executadas em ambiente Python independente durante a auditoria: as rotações e os pares understrand coincidiram nos três estados; os brackets obtidos foram exatamente os três polinômios esperados, com spans 20, 20 e 4 conforme os estados. **A execução GitHub Actions sobre o commit corrigido ainda não apareceu no histórico consultado; portanto, a CI permanece pendente, não aprovada.**

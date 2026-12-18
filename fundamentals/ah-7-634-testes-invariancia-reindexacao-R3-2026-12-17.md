@@ -89,3 +89,16 @@ Na fixture testada, as operações formam uma ação comutativa de `(Z/2Z)^4`: t
 Commit do teste: `2349c037a07206236eaf88cfd4c3a6f3d7a1eb8f`.
 
 A consulta GitHub Actions para esse commit não retornou execução associada. Teste publicado, sem execução/CI confirmada. G2 continua não homologada nem refutada.
+
+## 8. AH.7.638 — órbita e estabilizador das simetrias
+
+Foram acrescentados dois testes combinatórios para a ação gerada pelas três reversões independentes de strands e pela reflexão do plano:
+
+1. **Órbita do certificado completo:** enumera os 16 elementos do grupo de transformações e verifica que a fixture tem órbita de cardinalidade 16 e estabilizador trivial. Cada elemento da órbita também deve ser aceito pelo validador.
+2. **Órbita do vetor de sinais:** projeta a ação nos três sinais dos crossings `AB`, `AC`, `BC` e verifica que aparecem os oito vetores possíveis de `{-1,+1}^3`.
+
+A diferença entre as duas órbitas é estrutural: o certificado completo retém as direções dos portos e a rotação local, distinguindo as 16 transformações; o vetor de sinais esquece essa informação e tem apenas oito imagens. Em particular, a reversão simultânea das três strands preserva os três sinais, embora altere as orientações registradas no certificado. Isso explica a perda de informação na projeção para sinais.
+
+Commit dos testes: `c2c36c7a79eca37417296954767227a50e8c9f64`.
+
+**Escopo:** classificação exata da ação finita sobre a fixture atual, não classificação de todos os certificados R3 possíveis nem de classes de isotopia de tangles. Os resultados são testes publicados; a execução CI deve ser consultada separadamente. G2 permanece não homologada nem refutada.

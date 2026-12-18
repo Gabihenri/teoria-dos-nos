@@ -115,3 +115,31 @@ Conclusão finita: para distinguir a transformação global de reversão nesta f
 Commits dos testes: `25db235d` e correção `a88a3afe`.
 
 **Status:** testes publicados. A execução de CI deve ser consultada; não se presume aprovação. Escopo restrito à fixture sintética. G2 continua não homologada nem refutada.
+
+
+## 10. AH.7.640 — identificabilidade pela assinatura conjunta de orientação e rotação
+
+Foi acrescentado um teste que enumera os 16 elementos da ação de simetria da fixture (três reversões independentes de strands e reflexão do plano) e compara três projeções:
+
+- direction_signature: orientações dos seis portos, antes e depois;
+- rotation_signature: ordens cíclicas locais dos crossings, antes e depois;
+- joint_signature: par ordenado dessas duas assinaturas.
+
+Resultados exatos na órbita finita testada:
+
+| Assinatura | Número de valores distintos |
+|---|---:|
+| Orientações dos portos | 8 |
+| Rotações locais | 2 |
+| Par conjunto | 16 |
+| Certificados completos | 16 |
+
+Assim, na órbita da fixture, a assinatura conjunta é injetiva: distingue os 16 elementos e identifica qual transformação do grupo foi aplicada. Cada certificado transformado continua aceito por validate_planar_r3.
+
+Interpretação: as orientações dos portos distinguem as oito escolhas de reversão das strands; a rotação local distingue a reflexão. Juntas, separam todas as 16 transformações. O vetor de sinais não foi necessário para identificar a transformação quando essas duas informações são mantidas, pois os sinais são recalculáveis pelo determinante a partir da orientação, rotação e escolha over/under.
+
+Qualificação: isto não demonstra minimalidade universal, nem que os campos são independentes em qualquer classe de certificados. É uma prova de identificabilidade finita para a ação especificada sobre a fixture atual. Incidências, caminhos, altura e over/under permanecem dados estruturais necessários para validar o certificado R3; o teste de órbita não os elimina.
+
+Commit do teste: 2b47762155652b0fd95e24230ff343c041fde3c2.
+
+Status: teste publicado; consultar execução CI separadamente. G2 continua não homologada nem refutada.

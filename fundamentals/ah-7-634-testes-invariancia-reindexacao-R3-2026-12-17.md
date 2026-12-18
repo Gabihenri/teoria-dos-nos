@@ -31,3 +31,20 @@ Próxima etapa:
 - auditar a invariância de `height_order` e os efeitos de permutações de orientação em certificados completos.
 
 G2 permanece **não homologada nem refutada**.
+
+## 5. AH.7.635 — renomeação integral de portos e darts
+
+Foi acrescentado um quinto teste que transforma simultaneamente:
+- labels das strands: A/B/C → omega/beta/alpha;
+- IDs dos crossings: vAB/vAC/vBC → cross_9/cross_2/cross_7;
+- IDs dos seis portos;
+- IDs dos 18 darts;
+- ordem de armazenamento dos crossings, portos, mapas, rotações e pares de arestas.
+
+A transformação preserva as rotações locais, a orientação dos portos, as incidências e a ordem de alturas. O teste exige que validate_planar_r3 aceite o certificado transformado completo.
+
+Commit do teste: 3f2f32a65abb587f75a252fca869543c781dc9d1.
+
+A consulta GitHub Actions por esse SHA não retornou execução associada. Portanto, este quinto teste está publicado, mas não executado/CI confirmada. A transformação foi especificada no teste; ainda não há resultado de execução que permita declarar a invariância empiricamente aprovada.
+
+**Limite:** renomear identificadores não é o mesmo que inverter a orientação de uma strand ou espelhar o plano. Essas operações alteram dados geométricos/orientados e exigem testes separados. G2 permanece não homologada nem refutada.

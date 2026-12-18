@@ -70,7 +70,12 @@ def marked_isomorphism(m1, m2):
         remaining2 = [x for x in d2 if x not in fixed.values()]
         for perm in permutations(remaining2):
             f = dict(fixed); f.update(zip(remaining1, perm))
-            if f[m1["external_face_dart"]] != m2["external_face_dart"]:
+            external_face_darts = set()
+            z = m2["external_face_dart"]
+            while z not in external_face_darts:
+                external_face_darts.add(z)
+                z = phi2[z]
+            if f[m1["external_face_dart"]] not in external_face_darts:
                 continue
             if all(f[a1[x]] == a2[f[x]] and f[s1[x]] == s2[f[x]] for x in d1):
                 return f

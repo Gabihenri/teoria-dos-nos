@@ -1,0 +1,28 @@
+name: Verify dual face adjacency AH.7.465
+on:
+  push:
+    branches: [research/ah7-465-dual-face-adjacency]
+    paths:
+      - "data/dual_face_adjacency_fixtures_AH7_465.json"
+      - "scripts/verify_dual_face_adjacency_AH7_465.py"
+      - "scripts/tests/test_dual_face_adjacency_AH7_465.py"
+      - ".github/workflows/verify-dual-face-adjacency-ah7-465.yml"
+  pull_request:
+    paths:
+      - "data/dual_face_adjacency_fixtures_AH7_465.json"
+      - "scripts/verify_dual_face_adjacency_AH7_465.py"
+      - "scripts/tests/test_dual_face_adjacency_AH7_465.py"
+      - ".github/workflows/verify-dual-face-adjacency-ah7-465.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  dual:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python scripts/verify_dual_face_adjacency_AH7_465.py
+      - run: python -m unittest scripts.tests.test_dual_face_adjacency_AH7_465 -v

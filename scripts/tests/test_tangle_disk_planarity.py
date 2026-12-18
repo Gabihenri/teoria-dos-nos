@@ -62,8 +62,11 @@ class TestTangleDiskPlanarity(unittest.TestCase):
         accepted = []
         for assignment in permutations(halfedges):
             arcs = tuple(
-                OrientedArc(f"{port}-{halfedge}",
-                            ("port", port), ("crossing", halfedge))
+                OrientedArc(
+                    f"{port}-{halfedge}",
+                    ("port", port) if halfedge in ("a", "b") else ("crossing", halfedge),
+                    ("crossing", halfedge) if halfedge in ("a", "b") else ("port", port),
+                )
                 for port, halfedge in zip(ports, assignment)
             )
             tangle = OrientedTangle(

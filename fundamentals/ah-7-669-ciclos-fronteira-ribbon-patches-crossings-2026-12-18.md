@@ -58,3 +58,8 @@ A sequência calculada é a ordem de incidência da fronteira ribbon, não uma c
 Ainda precisamos formalizar a relação entre a fronteira ribbon e a curva geométrica simples que delimita um disco no plano, incluindo a posição dos attachments e a compatibilidade com a fronteira marcada do tangle completo.
 
 **Classificação:** resultado combinatório exato para o sistema de rotação fornecido; critério de disco para a superfície ribbon; realização planar e equivalência de Reidemeister continuam condicionais/abertas.
+
+
+## Homologação CI
+
+A primeira execução #66 falhou por uma expectativa incorreta no teste de orientação do attachment c; a classificação correta é outward, pois o arco parte do crossing. Após a correção, a suíte combinada foi aprovada na CI **Verify oriented tangle transcription #70**, execução `50209092376`, job `154848853713`: `Ran 90 tests in 0.030s`, `OK`.

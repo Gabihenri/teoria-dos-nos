@@ -11,6 +11,8 @@ from dataclasses import dataclass
 from fractions import Fraction
 from typing import TypeAlias
 
+from scripts.oriented_crossing import determinant_sign
+
 Q: TypeAlias = Fraction
 Point: TypeAlias = tuple[Q, Q]
 Rect: TypeAlias = tuple[Q, Q, Q, Q]
@@ -134,10 +136,10 @@ def _pair_intersections(p: Path, q: Path):
 def _det_sign(p: Path, i: int, q: Path, j: int, over: str) -> int:
     over_path, under_path = (p, q) if over == "P" else (q, p)
     oi, ui = (i, j) if over == "P" else (j, i)
-    a, b = over_path[oi], over_path[oi + 1]
-    c, d = under_path[ui], under_path[ui + 1]
-    det = (b[0] - a[0]) * (d[1] - c[1]) - (b[1] - a[1]) * (d[0] - c[0])
-    return 1 if det > 0 else -1 if det < 0 else 0
+    return determinant_sign(
+        over_path[oi], over_path[oi + 1],
+        under_path[ui], under_path[ui + 1],
+    )
 
 
 def _twice_area(poly: tuple[Point, ...]) -> Q:

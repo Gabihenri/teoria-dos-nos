@@ -27,7 +27,7 @@ def _walk_vertices(surface, walk):
         if vertices and vertices[-1] != start:
             raise ValueError("cell boundary walk is not endpoint-contiguous")
         vertices.append(start)
-    if vertices[-1] != _oriented_endpoints(surface, walk[0])[0]:
+    if _oriented_endpoints(surface, walk[-1])[1] != _oriented_endpoints(surface, walk[0])[0]:
         raise ValueError("cell boundary walk is not closed")
     return vertices
 
@@ -135,16 +135,15 @@ def certify_common_refinement_maps(base, selected_cycle, length_a, length_b):
                 for i in range(source_factor):
                     chain.append(f"{eid}__subedge_{i}")
                 # Each source subedge is refined into q target subedges.
+                for i in range(1, source_factor):
+                    vertex_map[f"{eid}__subvertex_{i}"] = (
+                        f"{eid}__subvertex_{i * q}"
+                    )
                 for i in range(source_factor):
                     src_eid = f"{eid}__subedge_{i}"
                     edge_map[src_eid] = [
                         f"{eid}__subedge_{j}" for j in range(i * q, (i + 1) * q)
                     ]
-                    if q > 1:
-                        for j in range(1, q):
-                            vertex_map[f"{src_eid}__subvertex_{j}"] = (
-                                f"{eid}__subvertex_{i * q + j}"
-                            )
                 if target_factor != source_factor * q:
                     raise AssertionError("inconsistent common refinement factor")
             else:

@@ -108,6 +108,10 @@ def r3_braid_certificate_errors(cert: R3BraidCertificate) -> list[str]:
     before,after=_paths(cert.before),_paths(cert.after)
     ext0,ext1=_paths(cert.exterior_before),_paths(cert.exterior_after)
     names=("A","B","C")
+    if len(cert.before)!=3 or len(cert.after)!=3:
+        errors.append("before and after must each list exactly three strands")
+    if len(cert.exterior_before)!=3 or len(cert.exterior_after)!=3:
+        errors.append("each exterior record must list exactly three strands")
     if set(before)!=set(names) or set(after)!=set(names):
         return ["before and after must each contain exactly strands A, B, C"]
     if set(ext0)!=set(names) or set(ext1)!=set(names):

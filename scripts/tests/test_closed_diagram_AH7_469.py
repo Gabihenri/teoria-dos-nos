@@ -24,7 +24,7 @@ class ClosedDiagramTests(unittest.TestCase):
   d=copy.deepcopy(self.diagram); d["arcs"][1]["source"]=copy.deepcopy(d["arcs"][0]["source"])
   with self.assertRaisesRegex(ValueError,"reused"): reconstruct(d)
  def test_incoming_as_source_rejected(self):
-  d=copy.deepcopy(self.diagram); d["arcs"][0]["source"]["dart_id"]="x2"
+  d=copy.deepcopy(self.diagram); d["arcs"][0]["source"],d["arcs"][0]["target"]=d["arcs"][0]["target"],d["arcs"][0]["source"]
   with self.assertRaisesRegex(ValueError,"outgoing"): reconstruct(d)
  def test_wrong_local_sign_rejected(self):
   d=copy.deepcopy(self.diagram); d["crossings"][0]["sign"]=-1

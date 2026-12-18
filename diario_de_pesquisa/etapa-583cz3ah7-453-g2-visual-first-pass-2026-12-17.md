@@ -82,4 +82,6 @@ AH.7.454 deverá fixar uma convenção gráfica de orientação do plano e dos q
 
 Cada escolha ambígua deverá permanecer marcada como ambígua, sem ser completada por consulta aos PDs de Barnett. Só depois de validação independente será aplicado o verificador de tangle já existente.
 
+**CI:** execução `50190904911` aprovada; verificador principal e cinco testes `unittest` passaram. A aprovação cobre somente o ledger textual e a contagem de crossings.
+
 **Estado epistemológico:** ledger textual/visual e contagem de crossings verificados; reconstrução combinatória planar ainda não concluída; G2 continua sob objeção séria e não homologado.

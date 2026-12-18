@@ -14,9 +14,9 @@ def valid_certificate():
         p_end=(F(2), F(0)),
         q_start=(F(-2), F(-1)),
         q_end=(F(2), F(-1)),
-        before_p=((F(-2), F(0)), (F(0), F(0)), (F(2), F(0)),
+        before_p=((F(-2), F(0)), (F(0), F(0)), (F(2), F(0))),
         before_q=((F(-2), F(-1)), (F(2), F(-1))),
-        after_p=((F(-2), F(0)), (F(0), F(0)), (F(2), F(0)),
+        after_p=((F(-2), F(0)), (F(0), F(0)), (F(2), F(0))),
         after_q=(
             (F(-2), F(-1)), (F(-1), F(1)),
             (F(1), F(1)), (F(2), F(-1)),
@@ -85,7 +85,7 @@ class TestExactR2DiskGeometry(unittest.TestCase):
 
     def test_rejects_exterior_intrusion(self):
         cert = valid_certificate()
-        intrusion = ((F(-3), F(1)), (F(3), F(1)))
+        intrusion = ((F(-2), F(0)), (F(0), F(0)))
         ext = cert.exterior_before + (intrusion,)
         changed = R2DiskCertificate(
             cert.disk, cert.p_start, cert.p_end, cert.q_start, cert.q_end,

@@ -72,11 +72,12 @@ def triangulate_ribbon_patch(vertex_cycles, edge_pairs):
         vi, vj = dart_vertex[dart], dart_vertex[opposite]
         dl, dr = dart_ends[dart]
         ol, or_ = dart_ends[opposite]
-        # Rectangle boundary: dl--dr, dr--or_, or_--ol, ol--dl.
-        # Its diagonal is dr--ol.
-        edges.update((_edge(dr, or_), _edge(ol, dl), _edge(dr, ol)))
-        triangles.add(_triangle(dl, dr, ol))
-        triangles.add(_triangle(dr, or_, ol))
+        # Rectangle boundary: dl--dr (first attachment), dr--ol,
+        # ol--or_ (second attachment), or_--dl. Its diagonal is dr--or_.
+        # This reversed endpoint matching is the orientable band gluing.
+        edges.update((_edge(dr, ol), _edge(or_, dl), _edge(dr, or_)))
+        triangles.add(_triangle(dl, dr, or_))
+        triangles.add(_triangle(dr, ol, or_))
 
     # Recompute exact edge incidence from all triangles.
     incidence = Counter()

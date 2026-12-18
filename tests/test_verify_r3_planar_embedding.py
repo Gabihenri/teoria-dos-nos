@@ -1024,9 +1024,13 @@ class PlanarR3Tests(unittest.TestCase):
             self.assertEqual(len(by_sign), 4, msg=f"height={height}")
             self.assertEqual(sorted(len(v) for v in by_sign.values()),
                              [2, 2, 2, 2], msg=f"height={height}")
+            inversion_count = sum(
+                height[i] > height[j]
+                for i in range(3) for j in range(i + 1, 3))
+            expected_product = -1 if inversion_count % 2 else 1
             self.assertTrue(all(
-                a * b * c == 1 for a, b, c in by_sign),
-                msg=f"height={height}")
+                a * b * c == expected_product for a, b, c in by_sign),
+                msg=f"height={height}, expected product={expected_product}")
 
 if __name__ == "__main__":
     unittest.main()

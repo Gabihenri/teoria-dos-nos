@@ -34,4 +34,4 @@ O verificador exige:
 
 A triangulação explícita resolve a regularidade da superfície construída no modelo de discos e bandas. O colapso/retração desta triangulação ao grafo ribbon é topologicamente natural, mas o mapa de colapso não está ainda codificado como aplicação simplicial ou colapso elementar certificado. Também não se construiu ainda a comparação PL explícita com os quocientes celulares de AH.7.370–373.
 
-**Estado:** implementação e testes submetidos; CI pendente.
+**Estado:** implementação corrigida e submetida; execução final GitHub Actions 50189033117 está enfileirada. As duas execuções anteriores identificaram, respectivamente, uma identificação incorreta dos extremos da banda e uma diagonal que colapsava sobre uma aresta do disco; a construção foi corrigida para usar um vértice central novo e quatro triângulos por banda. A homologação permanece pendente.

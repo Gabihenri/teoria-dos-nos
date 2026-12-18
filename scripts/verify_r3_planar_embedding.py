@@ -105,12 +105,19 @@ def _inspect(state: RotationState, label: str) -> tuple[list[str], list[tuple[st
         labels = tuple(strand_map[d] for d in ds)
         if labels[0] != labels[2] or labels[1] != labels[3] or labels[0] == labels[1]:
             errors.append(f"{label}/{v}: opposite cyclic darts must be the two distinct crossing strands")
+    # Stop before constructing strand adjacency if local port/crossing
+    # labels are already inconsistent; malformed input must be rejected,
+    # never allowed to trigger a KeyError during deeper traversal.
+    if errors:
+        return errors, []
     # Edge endpoints must belong to the same strand. Also require each
     # strand's induced graph to be one connected path from its two ports
     # through its two crossing vertices; matching labels alone is insufficient.
     for d, e in mate.items():
         if strand_map[d] != strand_map[e]:
             errors.append(f"{label}: edge joins darts with different strand labels")
+    if errors:
+        return errors, []
     for strand in strand_labels:
         strand_vertices = {v for v in vertices
                            if (v in state.port_ids and port_strand[v] == strand)

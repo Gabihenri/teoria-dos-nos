@@ -733,6 +733,9 @@ class PlanarR3Tests(unittest.TestCase):
             if not any(same_unoriented_cycle(boundary, rep)
                        for rep in unoriented_representatives):
                 unoriented_representatives.append(boundary)
+        self.assertEqual(len(oriented_representatives), 4)
+        self.assertEqual(len(unoriented_representatives), 4)
+        self.assertEqual(len(accepted), 8)
         print("AH.7.647 attachment enumeration:",
               {"accepted": len(accepted), "rejected": rejected,
                "accepted_choices": [choices for choices, _ in accepted],

@@ -169,6 +169,12 @@ def validate_planar_r3(cert: PlanarR3Certificate) -> list[str]:
     signs = dict(cert.sign_by_crossing)
     if set(over) != set(b.crossing_vertices) or set(signs) != set(b.crossing_vertices):
         errors.append("each crossing needs declared over-strand and sign")
+    for v in b.crossing_vertices:
+        strands = {dict(b.strand_by_dart)[d] for d in dict(b.rotation)[v]}
+        if over.get(v) not in strands:
+            errors.append(f"{v}: declared over-strand is not incident to this crossing")
+        if type(signs.get(v)) is not int or signs.get(v) not in (-1, 1):
+            errors.append(f"{v}: crossing sign must be integer +1 or -1")
     for state_name, state in (("before", b), ("after", a)):
         rot = dict(state.rotation); labels = dict(state.strand_by_dart)
         for v in state.crossing_vertices:

@@ -225,7 +225,7 @@ def _forward_dart_at_crossings(state: RotationState, strand: str) -> dict[str, s
     port_strand = dict(state.strand_by_port)
     port_direction = dict(state.direction_by_port)
     vertex_of = {d: v for v, ds in rot.items() for d in ds}
-    mate = {d: e for e, d in state.edge_pairs}
+    mate = {d: e for d, e in state.edge_pairs}
     mate.update({e: d for d, e in state.edge_pairs})
     adjacency: dict[str, set[str]] = {}
     for d, e in state.edge_pairs:

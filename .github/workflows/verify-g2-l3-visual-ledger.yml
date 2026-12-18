@@ -1,0 +1,28 @@
+name: Verify G2 L3 source-grounded visual ledger
+on:
+  push:
+    branches: [research/ah7-453-g2-visual-first-pass]
+    paths:
+      - "data/g2_l3_visual_ledger.json"
+      - "scripts/verify_g2_l3_visual_ledger.py"
+      - "scripts/tests/test_g2_l3_visual_ledger.py"
+      - ".github/workflows/verify-g2-l3-visual-ledger.yml"
+  pull_request:
+    paths:
+      - "data/g2_l3_visual_ledger.json"
+      - "scripts/verify_g2_l3_visual_ledger.py"
+      - "scripts/tests/test_g2_l3_visual_ledger.py"
+      - ".github/workflows/verify-g2-l3-visual-ledger.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  visual-ledger:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python scripts/verify_g2_l3_visual_ledger.py
+      - run: python -m unittest scripts.tests.test_g2_l3_visual_ledger -v

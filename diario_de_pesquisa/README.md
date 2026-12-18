@@ -1,3 +1,4 @@
+- [Etapa 583-CZ.3-AH.7.465 — adjacência dual de faces — 18/12/2026](etapa-583cz3ah7-465-dual-face-adjacency-2026-12-18.md) — comparação de grafos duais marcados, preservando incidência de fronteira e multiplicidades.
 - [Etapa 583-CZ.3-AH.7.464 — incidência de faces na fronteira — 18/12/2026](etapa-583cz3ah7-464-boundary-face-incidence-2026-12-18.md) — comparação de partições de intervalos de fronteira e face externa distinguida.
 - [Etapa 583-CZ.3-AH.7.463 — preservação da ordem cíclica de fronteira — 18/12/2026](etapa-583cz3ah7-463-boundary-order-2026-12-18.md) — certificado de ordem orientada dos portos e emparelhamento terminal.
 - [Etapa 583-CZ.3-AH.7.462 — faces e critério de planaridade por sistemas de rotação — 18/12/2026](etapa-583cz3ah7-462-planar-embedding-faces-2026-12-18.md) — passeios de face, característica de Euler e teste de gênero zero.

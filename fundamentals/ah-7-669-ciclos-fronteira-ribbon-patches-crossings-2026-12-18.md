@@ -38,13 +38,16 @@ Isso é um certificado de disco na superfície orientável determinada pelo sist
 
 ## 4. Casos verificados
 
-Seis testes cobrem:
+Sete testes cobrem:
 1. um crossing isolado, com um ciclo de fronteira e vizinhança disco;
 2. seleção parcial de um tangle com dois crossings;
 3. submapa com dois crossings ligados por duas arestas internas, produzindo duas componentes de fronteira (vizinhança anular), gênero zero e não disco;
 4. seleção duplicada;
 5. crossing inexistente;
-6. tangle de entrada inválido.
+6. tangle de entrada inválido;
+7. componente fechada selecionada, sem attachments externos: suas duas fronteiras ribbon são contadas e o gênero correto é 1.
+
+O caso fechado também evita um erro de contagem: ciclos de fronteira sem attachments externos continuam sendo fronteiras da superfície ribbon e não podem ser descartados.
 
 O caso anular é importante: conectividade do grafo e gênero zero não bastam para concluir que o patch é um disco. É indispensável contar as componentes da fronteira.
 

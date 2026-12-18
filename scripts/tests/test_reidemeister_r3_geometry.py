@@ -60,6 +60,16 @@ class TestExactR3BraidGeometry(unittest.TestCase):
             cert.exterior_before,cert.exterior_after,cert.over_pairs)
         self.assertTrue(any("attachments changed" in e for e in r3_braid_certificate_errors(changed)))
 
+    def test_rejects_endpoint_not_on_boundary(self):
+        cert=certificate()
+        changed=R3BraidCertificate(
+            cert.disk,
+            tuple((n, ((F(-1),F(1)),)+p[1:]) if n=="A" else (n,p)
+                  for n,p in cert.before),
+            cert.after,cert.exterior_before,cert.exterior_after,cert.over_pairs)
+        self.assertTrue(any("endpoints must lie on the disk boundary"
+                            in e for e in r3_braid_certificate_errors(changed)))
+
     def test_rejects_missing_crossing(self):
         cert=certificate()
         changed=R3BraidCertificate(

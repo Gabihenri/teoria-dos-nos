@@ -1,0 +1,28 @@
+name: Verify G2 reconstruction protocol
+on:
+  push:
+    branches: [research/ah7-460-g2-reconstruction-protocol]
+    paths:
+      - "data/g2_reconstruction_template_L3.json"
+      - "scripts/verify_g2_reconstruction_template_AH7_460.py"
+      - "scripts/tests/test_g2_reconstruction_template_AH7_460.py"
+      - ".github/workflows/verify-g2-reconstruction-protocol-ah7-460.yml"
+  pull_request:
+    paths:
+      - "data/g2_reconstruction_template_L3.json"
+      - "scripts/verify_g2_reconstruction_template_AH7_460.py"
+      - "scripts/tests/test_g2_reconstruction_template_AH7_460.py"
+      - ".github/workflows/verify-g2-reconstruction-protocol-ah7-460.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  protocol:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python scripts/verify_g2_reconstruction_template_AH7_460.py
+      - run: python -m unittest scripts.tests.test_g2_reconstruction_template_AH7_460 -v

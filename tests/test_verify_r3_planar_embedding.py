@@ -234,7 +234,7 @@ class PlanarR3Tests(unittest.TestCase):
             RotationState(state.crossing_vertices, state.port_ids, state.strand_by_port,
                           state.direction_by_port, rotation, state.edge_pairs, state.strand_by_dart),
             cert.after, cert.height_order, cert.over_by_crossing, cert.sign_by_crossing)
-        self.assertTrue(any("planar sphere embedding" in e or "common face" in e
+        self.assertTrue(any("planar sphere embedding" in e or "common face" in e or "exactly one face" in e
                             for e in validate_planar_r3(bad)))
 
     def test_wrong_strand_label_on_edge_is_rejected(self):

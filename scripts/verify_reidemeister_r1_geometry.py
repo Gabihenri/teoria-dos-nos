@@ -66,6 +66,10 @@ def _self_intersections(path: tuple[Point, ...]):
     for i in range(len(path) - 1):
         if path[i] == path[i + 1]:
             return None
+        if i + 2 < len(path) and _cross(path[i], path[i + 1], path[i + 2]) == 0:
+            if (_on_segment(path[i], path[i + 1], path[i + 2])
+                or _on_segment(path[i + 1], path[i + 2], path[i])):
+                return None
         for j in range(i + 2, len(path) - 1):
             kind = _intersection_kind(path[i], path[i + 1], path[j], path[j + 1])
             if kind == "proper":
@@ -92,6 +96,29 @@ def _on_boundary(p: Point, r: Rect) -> bool:
     return (p[0] in (xmin, xmax) and ymin <= p[1] <= ymax) or (
         p[1] in (ymin, ymax) and xmin <= p[0] <= xmax
     )
+
+
+
+def _segment_intersects_rectangle(a: Point, b: Point, r: Rect) -> bool:
+    # Exact Liang-Barsky clipping; reports any closed-segment contact.
+    xmin, ymin, xmax, ymax = r
+    lo, hi = Q(0), Q(1)
+    for p, q in ((-(b[0] - a[0]), a[0] - xmin),
+                 (b[0] - a[0], xmax - a[0]),
+                 (-(b[1] - a[1]), a[1] - ymin),
+                 (b[1] - a[1], ymax - a[1])):
+        if p == 0:
+            if q < 0:
+                return False
+            continue
+        t = q / p
+        if p < 0:
+            lo = max(lo, t)
+        else:
+            hi = min(hi, t)
+        if lo > hi:
+            return False
+    return lo <= hi
 
 
 def _twice_signed_area(poly: tuple[Point, ...]) -> Q:
@@ -124,12 +151,22 @@ def r1_disk_certificate_errors(cert: R1DiskCertificate) -> list[str]:
         if len(component) < 2:
             errors.append("exterior components must contain at least one segment")
             continue
-        for p in component:
-            if not _inside_or_boundary(p, cert.disk):
-                continue
-            # Exterior may meet the disk only at one of the two marked ports.
-            if p not in (cert.incoming, cert.outgoing):
+        for k, (p, q) in enumerate(zip(component, component[1:])):
+            if _strictly_inside(p, cert.disk) or _strictly_inside(q, cert.disk):
                 errors.append("exterior vertex enters the interior of the move disk")
+                break
+            # A segment incident to a marked port must leave the convex disk
+            # immediately; an unrelated segment must not touch the disk.
+            if p in (cert.incoming, cert.outgoing) or q in (cert.incoming, cert.outgoing):
+                port = p if p in (cert.incoming, cert.outgoing) else q
+                other = q if port == p else p
+                midpoint = ((port[0] + other[0]) / 2, (port[1] + other[1]) / 2)
+                if _inside_or_boundary(midpoint, cert.disk):
+                    errors.append("exterior segment enters the move disk beyond its marked port")
+                    break
+            elif (_inside_or_boundary(p, cert.disk) or _inside_or_boundary(q, cert.disk)
+                  or _segment_intersects_rectangle(p, q, cert.disk)):
+                errors.append("exterior segment intersects the move disk away from marked ports")
                 break
 
     before_hits = _self_intersections(cert.before_path)

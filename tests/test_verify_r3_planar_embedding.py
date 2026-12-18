@@ -710,5 +710,21 @@ class PlanarR3Tests(unittest.TestCase):
         # The original attachment is among the enumerated configurations.
         self.assertTrue(any(choices == (0, 0, 0) for choices, _ in accepted))
 
+        def same_oriented_cycle(x, y):
+            return len(x) == len(y) and any(
+                x == y[i:] + y[:i] for i in range(len(y)))
+
+        original = next(boundary for choices, boundary in accepted
+                        if choices == (0, 0, 0))
+        distinct_oriented = [
+            choices for choices, boundary in accepted
+            if not same_oriented_cycle(original, boundary)
+        ]
+        print("AH.7.647 attachment enumeration:",
+              {"accepted": len(accepted), "rejected": rejected,
+               "accepted_choices": [choices for choices, _ in accepted],
+               "distinct_oriented_cycles": distinct_oriented,
+               "boundaries": [(choices, boundary) for choices, boundary in accepted]})
+
 if __name__ == "__main__":
     unittest.main()

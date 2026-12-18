@@ -16,13 +16,13 @@ class RelativeBoundaryTests(unittest.TestCase):
   p=self.pair()["before"]; p["boundary_labels"][1]=p["boundary_labels"][0]
   with self.assertRaisesRegex(ValueError,"unique label"): validate(p)
  def test_connectedness_required(self):
-  p=self.pair()["before"]; p["sigma"]["30"]="30"; p["sigma"]["31"]="31"; p["sigma"]["32"]="32"
+  p=self.pair()["before"]; p["darts"] += ["x","y"]; p["alpha"].update({"x":"y","y":"x"}); p["sigma"].update({"x":"y","y":"x"})
   with self.assertRaises(ValueError): validate(p)
  def test_fixed_point_free_alpha_required(self):
   p=self.pair()["before"]; p["alpha"]["01"]="01"
   with self.assertRaisesRegex(ValueError,"permutation|involution"): validate(p)
  def test_wrong_euler_characteristic_rejected(self):
-  p=self.pair()["before"]; p["sigma"]["30"]="31"
+  p=self.pair()["before"]; p["sigma"]["30"]="32"; p["sigma"]["32"]="31"; p["sigma"]["31"]="30"
   with self.assertRaises(ValueError): validate(p)
 
 if __name__=="__main__": unittest.main()

@@ -22,7 +22,7 @@
     {
       "name": "same_partition_but_outer_face_changed",
       "before": {"ports":["a","b","c","d"],"strands":[["a","c"],["b","d"]],"faces":["out","in"],"boundary_face_by_interval":["out","in","in","out"],"external_face":"out"},
-      "after": {"ports":["a","b","c","d"],"strands":[["a","c"],["b","d"]],"faces":["out","in"],"boundary_face_by_interval":["in","out","out","in"],"external_face":"in"},
+      "after": {"ports":["a","b","c","d"],"strands":[["a","c"],["b","d"]],"faces":["out","in"],"boundary_face_by_interval":["out","in","in","out"],"external_face":"in"},
       "expected": false
     },
     {

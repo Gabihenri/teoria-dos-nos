@@ -104,6 +104,13 @@ def _self_errors(path: Path, label: str) -> list[str]:
     for i, (a, b) in enumerate(zip(path, path[1:])):
         if a == b:
             errors.append(f"{label} has a zero-length segment")
+        if i + 2 < len(path):
+            nxt = path[i + 2]
+            cross = _cross(a, b, nxt)
+            dot = (b[0] - a[0]) * (nxt[0] - b[0]) + (b[1] - a[1]) * (nxt[1] - b[1])
+            if cross == 0 and dot < 0:
+                errors.append(f"{label} has an adjacent collinear backtrack")
+                return errors
         for j in range(i + 2, len(path) - 1):
             kind = _intersection_kind(a, b, path[j], path[j + 1])
             if kind != "none":

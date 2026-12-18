@@ -1,0 +1,24 @@
+name: Verify AH.7.379 Canonical Relative Collapse
+on:
+  push:
+    branches: [research/ah7-379-canonical-collapse-scheme]
+    paths:
+      - "scripts/verify_stage583cz3ah7_367_ribbon_patch_boundaries.py"
+      - "scripts/verify_stage583cz3ah7_375_regular_ribbon_thickening.py"
+      - "scripts/verify_stage583cz3ah7_376_relative_collapse_to_ribbon_spine.py"
+      - "scripts/verify_stage583cz3ah7_379_canonical_relative_collapse.py"
+      - "scripts/tests/test_stage583cz3ah7_379_canonical_relative_collapse.py"
+      - ".github/workflows/verify-ah7-379-canonical-relative-collapse.yml"
+      - "diario_de_pesquisa/etapa-583cz3ah7-379-canonical-relative-collapse-2026-12-18.md"
+permissions:
+  contents: read
+jobs:
+  canonical-collapse:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python scripts/verify_stage583cz3ah7_379_canonical_relative_collapse.py
+      - run: python -m unittest discover -s scripts/tests -p "test_stage583cz3ah7_379_canonical_relative_collapse.py" -v

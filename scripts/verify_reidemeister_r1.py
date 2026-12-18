@@ -14,7 +14,9 @@ class R1CurlPatch:
     over_pair: tuple[str, str]
     loop_pair: tuple[str, str]
     incoming_attachment: str
+    incoming_halfedge: str
     outgoing_attachment: str
+    outgoing_halfedge: str
     crossing_sign: int
 
 
@@ -46,11 +48,14 @@ def r1_curl_patch_errors(patch: R1CurlPatch) -> list[str]:
 
     if patch.incoming_attachment == patch.outgoing_attachment:
         errors.append("R1 patch attachments must be distinct")
+    if not patch.incoming_attachment or not patch.outgoing_attachment:
+        errors.append("both oriented exterior attachments must be named")
     remaining = set(order) - set(patch.loop_pair)
-    if len(remaining) == 2:
-        # The two non-loop halfedges are the ends attached to the exterior.
-        if not patch.incoming_attachment or not patch.outgoing_attachment:
-            errors.append("both oriented exterior attachments must be named")
+    exterior_halfedges = {patch.incoming_halfedge, patch.outgoing_halfedge}
+    if len(exterior_halfedges) != 2:
+        errors.append("incoming and outgoing exterior halfedges must be distinct")
+    elif exterior_halfedges != remaining:
+        errors.append("exterior halfedges must be exactly the two non-loop halfedges")
     if patch.crossing_sign not in (-1, 1):
         errors.append("crossing sign must be +1 or -1")
     return errors

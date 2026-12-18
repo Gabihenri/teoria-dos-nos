@@ -1,0 +1,28 @@
+name: Verify oriented boundary preservation AH.7.463
+on:
+  push:
+    branches: [research/ah7-463-boundary-order-certificate]
+    paths:
+      - "data/boundary_order_fixtures_AH7_463.json"
+      - "scripts/verify_boundary_order_AH7_463.py"
+      - "scripts/tests/test_boundary_order_AH7_463.py"
+      - ".github/workflows/verify-boundary-order-ah7-463.yml"
+  pull_request:
+    paths:
+      - "data/boundary_order_fixtures_AH7_463.json"
+      - "scripts/verify_boundary_order_AH7_463.py"
+      - "scripts/tests/test_boundary_order_AH7_463.py"
+      - ".github/workflows/verify-boundary-order-ah7-463.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  boundary:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python scripts/verify_boundary_order_AH7_463.py
+      - run: python -m unittest scripts.tests.test_boundary_order_AH7_463 -v

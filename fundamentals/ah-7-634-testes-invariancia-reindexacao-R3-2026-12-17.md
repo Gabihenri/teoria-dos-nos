@@ -203,3 +203,15 @@ Status: alterações publicadas; CI a consultar. G2 continua não homologada nem
 ### Nota de homologação AH.7.644
 
 A primeira execução após a alteração do verificador falhou porque um teste preexistente de não-planaridade ainda procurava a mensagem antiga (`common face`), enquanto o validador passou a emitir a mensagem mais específica `exactly one face`. A regra matemática não falhou: o teste foi atualizado para aceitar a mensagem explícita de unicidade. Commit corretivo de teste: `475d016d9e7e680610c4f870ec057fd54a7e4e24`. A execução GitHub Actions `50202820409` concluiu compilação e todos os testes orientados R3 com sucesso. Portanto, AH.7.644 está CI aprovada após correção do contrato textual do teste.
+
+
+## 15. AH.7.645 — mutações de incidência de portos e arestas
+
+Foram adicionados dois testes de mutação sobre a fixture:
+
+1. **Atribuição de porto a outra strand:** altera o rótulo de `pA0` de A para B, sem mudar dart, arestas ou rotação. `_inspect` deve rejeitar a inconsistência entre o rótulo do porto e o dart incidente (e/ou a estrutura de dois portos por strand).
+2. **Rewire entre strands:** substitui a aresta `(aABp, pA0d)` por `(aABp, pB0d)`, mantendo nove pares e a cobertura de darts, mas conectando rótulos de strands diferentes. `_inspect` deve rejeitar explicitamente aresta entre strands distintas.
+
+**Interpretação:** os testes isolam duas camadas de integridade: associação porto–strand e compatibilidade de rótulos nas arestas. Não afirmam que qualquer mutação de incidência que preserve o número de arestas altera a planaridade; aqui as mutações são inválidas antes da análise de faces por violarem a estrutura das strands. Ainda não foi estabelecida uma classificação exaustiva das mutações que preservam planaridade e mudam a ordem cíclica da fronteira.
+
+Commit dos testes: `f19c542d8cf2daaf7e2433fa581dff2d592f1a63`. CI a consultar.

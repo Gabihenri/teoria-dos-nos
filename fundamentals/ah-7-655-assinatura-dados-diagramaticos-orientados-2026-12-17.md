@@ -49,8 +49,8 @@ A implementação desta etapa alcança apenas o primeiro nível. Ela não decide
 
 ## CI e estado
 
-A alteração do verificador disparou os workflows de transcrição orientada e de planarity de tangles. Execuções iniciadas:
-- transcrição orientada: `50205040670`;
-- planarity: `50205040674`.
+A alteração disparou os workflows de transcrição orientada e de planarity:
+- transcrição orientada #27, execução `50205050429`, job `154835373338`: **success**, 20 testes aprovados, incluindo os três novos testes;
+- planarity #10, execução `50205040674`, job `154835339254`: **success**, 5 testes aprovados.
 
-O status final será incorporado ao índice mestre após a conclusão. G2 continua sem homologação geométrica independente.
+A execução #26 (`50205040670`) também passou, mas foi disparada antes da inclusão dos três novos testes; a homologação da alteração completa é a execução #27. G2 continua sem homologação geométrica independente.

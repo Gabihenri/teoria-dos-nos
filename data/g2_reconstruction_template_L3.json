@@ -1,0 +1,13 @@
+{
+  "protocol": "AH.7.460",
+  "source": {"work":"Carmi–Cohen, On trivial Jones–Vassiliev polynomials","arxiv_version":"2606.22410v1","panel_source_file":null,"panel_id":null,"region_description":null},
+  "status": "not_started",
+  "independent_transcription_frozen": false,
+  "crossings": [],
+  "edges": [],
+  "endpoints": [],
+  "panel_correspondences": [],
+  "reidemeister_moves": [],
+  "external_comparison": {"performed":false,"external_ledger_used_to_fill_missing_data":false,"notes":null},
+  "certification": {"combinatorial_consistency":false,"planarity":false,"ambient_isotopy":false,"relative_boundary_isotopy":false}
+}

@@ -28,8 +28,11 @@ class R3CertificateTests(unittest.TestCase):
 
     def test_cyclic_over_under_is_rejected(self):
         cert = fixture()
-        bad = replace(cert.before.crossings[2], over="C")
-        before = replace(cert.before, crossings=cert.before.crossings[:2] + (bad,))
+        # A>B, B>C, C>A is a genuine cyclic over/under relation.
+        ab = cert.before.crossings[0]
+        ac = replace(cert.before.crossings[1], over="C")
+        bc = replace(cert.before.crossings[2], over="B")
+        before = replace(cert.before, crossings=(ab, ac, bc))
         self.assertTrue(any("total height order" in e for e in
                             validate_r3(replace(cert, before=before))))
 

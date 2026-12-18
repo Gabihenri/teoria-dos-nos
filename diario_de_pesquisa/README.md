@@ -1,3 +1,4 @@
+- [Etapa 583-CZ.3-AH.7.379 — esquema canônico de colapso relativo — 18/12/2026](etapa-583cz3ah7-379-canonical-relative-collapse-2026-12-18.md) — sequência explícita local para a triangulação AH.7.375; CI pendente.
 - [Etapa 583-CZ.3-AH.7.378 — auditoria exaustiva de colapsabilidade em tamanho pequeno — 18/12/2026](etapa-583cz3ah7-378-exhaustive-collapse-audit-2026-12-18.md) — enumeração de sistemas ribbon conexos com até três arestas; CI pendente.
 - [Etapa 583-CZ.3-AH.7.377 — extensão a bouquets e grafos theta — 18/12/2026](etapa-583cz3ah7-377-multivertex-collapse-cases-2026-12-18.md) — bouquet e theta com posto de ciclo 2; HOMOLOGADA — CI 50189579420, 9 testes aprovados.
 - [Etapa 583-CZ.3-AH.7.376 — colapso simplicial relativo ao grafo ribbon — 18/12/2026](etapa-583cz3ah7-376-relative-collapse-to-ribbon-spine-2026-12-18.md) — sequência de colapsos elementares reproduzida; HOMOLOGADA — CI 50189445653, 6 testes aprovados.

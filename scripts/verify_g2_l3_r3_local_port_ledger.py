@@ -23,7 +23,7 @@ def verify(data=None):
     clockwise = order["clockwise_in_image"]
     if clockwise != ["2", "3", "4", "1"]:
         raise AssertionError("clockwise image boundary order must be 2,3,4,1")
-    if order["counterclockwise_in_image"] != list(reversed(clockwise)):
+    if order["counterclockwise_in_image"] != [clockwise[0], *reversed(clockwise[1:])]:
         raise AssertionError("counterclockwise order must reverse clockwise order")
     patch = data["r3_patch"]
     if patch["crossings_before"] != 3 or patch["crossings_after"] != 3:

@@ -39,7 +39,7 @@ Foram acrescentados testes para:
 - espelhamento da rotação: inverte os três sinais;
 - troca over/under em um crossing: inverte somente o sinal daquele crossing.
 
-Os testes foram escritos, mas **não executados**. A consulta a execuções de GitHub Actions para o commit de testes não retornou workflow de evento `push`. Nenhuma aprovação de CI é reivindicada.
+Os testes foram escritos, mas **não executados**. A consulta retornou uma execução de Actions (`Verify AH.7.411-413 Canonical Nielsen Cycles`, run 50200948535), que é de outro conjunto de verificadores e não executa estes testes R3. Portanto, não há execução nem aprovação de CI para AH.7.631.
 
 ## 4. Hipóteses e limites
 

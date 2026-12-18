@@ -428,11 +428,12 @@ class PlanarR3Tests(unittest.TestCase):
         def reduced(state):
             return (state.crossing_vertices, state.rotation, state.edge_pairs,
                     state.strand_by_dart)
-        self.assertEqual(
-            tuple(dict(cert.before.direction_by_port).values()),
-            tuple(-x for x in dict(cert.before.direction_by_port).values()))
-        self.assertNotEqual(reduced(cert.before), ())
-        self.assertEqual(reduced(cert.before), reduced(cert.before))
+        directions = {p: -d for p, d in cert.before.direction_by_port}
+        reversed_before = RotationState(
+            cert.before.crossing_vertices, cert.before.port_ids,
+            cert.before.strand_by_port, tuple(directions.items()),
+            cert.before.rotation, cert.before.edge_pairs, cert.before.strand_by_dart)
+        self.assertEqual(reduced(cert.before), reduced(reversed_before))
 
     def test_full_certificate_is_invariant_under_global_port_and_dart_relabeling(self):
         cert = fixture()

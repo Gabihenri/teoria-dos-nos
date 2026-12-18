@@ -271,6 +271,51 @@ class PlanarR3Tests(unittest.TestCase):
 
 
 
+
+    def test_full_certificate_orientation_reversal_obeys_incidence_parity(self):
+        cert = fixture()
+        strands = ("A", "B", "C")
+        base_signs = dict(cert.sign_by_crossing)
+        incidence = {"vAB": {"A", "B"}, "vAC": {"A", "C"}, "vBC": {"B", "C"}}
+
+        def reverse_state(state, selected):
+            directions = tuple((p, -d if s in selected else d)
+                               for p, d in state.direction_by_port
+                               for s in [dict(state.strand_by_port)[p]])
+            return RotationState(state.crossing_vertices, state.port_ids,
+                                 state.strand_by_port, directions, state.rotation,
+                                 state.edge_pairs, state.strand_by_dart)
+
+        for mask in range(8):
+            selected = {strands[i] for i in range(3) if mask & (1 << i)}
+            before = reverse_state(cert.before, selected)
+            after = reverse_state(cert.after, selected)
+            over = dict(cert.over_by_crossing)
+            signs = tuple((v, base_signs[v] * (-1 if len(incidence[v] & selected) % 2 else 1))
+                          for v in cert.before.crossing_vertices)
+            transformed = PlanarR3Certificate(before, after, cert.height_order,
+                                               cert.over_by_crossing, signs)
+            self.assertEqual(validate_planar_r3(transformed), [], msg=f"reversed={selected}")
+            for v in cert.before.crossing_vertices:
+                expected = base_signs[v] * (-1 if len(incidence[v] & selected) % 2 else 1)
+                self.assertEqual(dict(signs)[v], expected)
+
+    def test_full_certificate_mirror_reverses_all_crossing_signs(self):
+        cert = fixture()
+
+        def mirror_state(state):
+            rotation = tuple((v, tuple(reversed(ds)) if v in state.crossing_vertices else ds)
+                             for v, ds in state.rotation)
+            return RotationState(state.crossing_vertices, state.port_ids,
+                                 state.strand_by_port, state.direction_by_port,
+                                 rotation, state.edge_pairs, state.strand_by_dart)
+
+        mirrored = PlanarR3Certificate(
+            mirror_state(cert.before), mirror_state(cert.after), cert.height_order,
+            cert.over_by_crossing,
+            tuple((v, -sign) for v, sign in cert.sign_by_crossing))
+        self.assertEqual(validate_planar_r3(mirrored), [])
+
     def test_full_certificate_is_invariant_under_global_port_and_dart_relabeling(self):
         cert = fixture()
         strand_map = {"A": "omega", "B": "beta", "C": "alpha"}

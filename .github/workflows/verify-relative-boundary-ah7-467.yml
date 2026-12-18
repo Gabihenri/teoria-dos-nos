@@ -1,0 +1,19 @@
+name: Verify relative boundary extension AH.7.467
+on:
+  push:
+    branches: [research/ah7-467-relative-boundary-extension]
+    paths: ["data/relative_boundary_fixtures_AH7_467.json","scripts/verify_relative_boundary_AH7_467.py","scripts/tests/test_relative_boundary_AH7_467.py",".github/workflows/verify-relative-boundary-ah7-467.yml"]
+  pull_request:
+    paths: ["data/relative_boundary_fixtures_AH7_467.json","scripts/verify_relative_boundary_AH7_467.py","scripts/tests/test_relative_boundary_AH7_467.py",".github/workflows/verify-relative-boundary-ah7-467.yml"]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  relative:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: python scripts/verify_relative_boundary_AH7_467.py
+      - run: python -m unittest scripts.tests.test_relative_boundary_AH7_467 -v

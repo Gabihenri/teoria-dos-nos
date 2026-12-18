@@ -56,6 +56,10 @@ def _state_errors(state: State, label: str, expected_strands: set[str]) -> list[
     counts = {s: sum(p.strand == s for p in state.ports) for s in expected_strands}
     if any(n != 2 for n in counts.values()):
         errors.append(f"{label}: each of the three strands must meet the boundary twice")
+    for strand in expected_strands:
+        directions = [p.direction for p in state.ports if p.strand == strand]
+        if len(directions) == 2 and sorted(directions) != [-1, 1]:
+            errors.append(f"{label}/{strand}: one incoming and one outgoing boundary port are required")
     if not isinstance(state.crossing_order_by_strand, tuple) or len(state.crossing_order_by_strand) != 3:
         errors.append(f"{label}: crossing order must be supplied for all three strands")
         return errors
@@ -127,7 +131,7 @@ def validate_r3(cert: R3Certificate) -> list[str]:
     after_by_pair = {frozenset(c.strands): c for c in cert.after.crossings}
     if set(before_by_pair) == set(after_by_pair):
         before_id_to_pair = {c.id: pair for pair, c in before_by_pair.items()}
-        after_id_by_pair = {pair: c.id for pair, c in after_by_pair.items()}
+        after_id_to_pair = {c.id: pair for pair, c in after_by_pair.items()}
         for pair, old in before_by_pair.items():
             new = after_by_pair[pair]
             if old.over != new.over:
@@ -141,10 +145,7 @@ def validate_r3(cert: R3Certificate) -> list[str]:
             new_sequence = after_order.get(strand, ())
             if len(old_sequence) == 2 and len(new_sequence) == 2:
                 old_pairs = tuple(before_id_to_pair.get(cid) for cid in old_sequence)
-                new_pairs = tuple(frozenset(next(
-                    pair for pair, target_id in after_id_by_pair.items()
-                    if target_id == cid
-                )) if cid in after_id_by_pair.values() else None for cid in new_sequence)
+                new_pairs = tuple(after_id_to_pair.get(cid) for cid in new_sequence)
                 if any(pair is None for pair in old_pairs + new_pairs):
                     errors.append(f"strand {strand}: crossing-order correspondence is incomplete")
                 elif new_pairs != tuple(reversed(old_pairs)):

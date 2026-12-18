@@ -1,0 +1,35 @@
+{
+  "fixtures_are_synthetic": true,
+  "cases": [
+    {
+      "name": "same_face_partition_and_outer_face",
+      "before": {"ports":["a","b","c","d"],"strands":[["a","c"],["b","d"]],"faces":["out","f1","f2"],"boundary_face_by_interval":["out","f1","f2","out"],"external_face":"out"},
+      "after": {"ports":["a","b","c","d"],"strands":[["a","c"],["b","d"]],"faces":["outside","x","y"],"boundary_face_by_interval":["outside","x","y","outside"],"external_face":"outside"},
+      "expected": true
+    },
+    {
+      "name": "cyclic_shift_preserves_interval_incidence",
+      "before": {"ports":["a","b","c","d"],"strands":[["a","c"],["b","d"]],"faces":["out","f1"],"boundary_face_by_interval":["out","f1","f1","out"],"external_face":"out"},
+      "after": {"ports":["c","d","a","b"],"strands":[["b","d"],["a","c"]],"faces":["outside","inside"],"boundary_face_by_interval":["inside","outside","outside","inside"],"external_face":"outside"},
+      "expected": true
+    },
+    {
+      "name": "changed_boundary_face_partition",
+      "before": {"ports":["a","b","c","d"],"strands":[["a","c"],["b","d"]],"faces":["out","f1","f2"],"boundary_face_by_interval":["out","f1","f2","out"],"external_face":"out"},
+      "after": {"ports":["a","b","c","d"],"strands":[["a","c"],["b","d"]],"faces":["out","f1","f2"],"boundary_face_by_interval":["out","out","f1","f2"],"external_face":"out"},
+      "expected": false
+    },
+    {
+      "name": "same_partition_but_outer_face_changed",
+      "before": {"ports":["a","b","c","d"],"strands":[["a","c"],["b","d"]],"faces":["out","in"],"boundary_face_by_interval":["out","in","in","out"],"external_face":"out"},
+      "after": {"ports":["a","b","c","d"],"strands":[["a","c"],["b","d"]],"faces":["out","in"],"boundary_face_by_interval":["in","out","out","in"],"external_face":"in"},
+      "expected": false
+    },
+    {
+      "name": "extra_interior_face_detected",
+      "before": {"ports":["a","b","c","d"],"strands":[["a","c"],["b","d"]],"faces":["out","in"],"boundary_face_by_interval":["out","in","in","out"],"external_face":"out"},
+      "after": {"ports":["a","b","c","d"],"strands":[["a","c"],["b","d"]],"faces":["out","in","hidden"],"boundary_face_by_interval":["out","in","in","out"],"external_face":"out"},
+      "expected": false
+    }
+  ]
+}

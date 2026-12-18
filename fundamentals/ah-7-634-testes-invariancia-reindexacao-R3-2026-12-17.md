@@ -102,3 +102,16 @@ A diferença entre as duas órbitas é estrutural: o certificado completo retém
 Commit dos testes: `c2c36c7a79eca37417296954767227a50e8c9f64`.
 
 **Escopo:** classificação exata da ação finita sobre a fixture atual, não classificação de todos os certificados R3 possíveis nem de classes de isotopia de tangles. Os resultados são testes publicados; a execução CI deve ser consultada separadamente. G2 permanece não homologada nem refutada.
+
+## 9. AH.7.639 — perda de informação na projeção para descritores reduzidos
+
+Dois testes foram acrescentados para tornar explícita a insuficiência do vetor de sinais e de um descritor que omite as orientações dos portos:
+
+- **Mesmo vetor de sinais, certificados distintos:** a reversão simultânea das três strands em `before` e `after` produz certificado diferente do original, mantém `sign_by_crossing` idêntico e continua sendo aceito pelo validador.
+- **Descritor sem orientações:** ao projetar o estado para `(crossing_vertices, rotation, edge_pairs, strand_by_dart)`, os estados original e globalmente revertido coincidem. Logo, essa projeção também não distingue os dois certificados.
+
+Conclusão finita: para distinguir a transformação global de reversão nesta fixture, o descritor precisa reter informação de orientação equivalente a `direction_by_port` (ou um dado derivado que a recupere). O vetor de sinais, isoladamente, não basta. Não se afirma minimalidade absoluta desse campo entre todas as codificações possíveis.
+
+Commits dos testes: `25db235d` e correção `a88a3afe`.
+
+**Status:** testes publicados. A execução de CI deve ser consultada; não se presume aprovação. Escopo restrito à fixture sintética. G2 continua não homologada nem refutada.

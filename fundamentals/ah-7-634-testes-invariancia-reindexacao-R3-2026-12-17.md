@@ -176,3 +176,13 @@ O teste exige que a face externa continue identificável, que a sequência de po
 
 Commit do teste: `8bcf02b66e36d04df9c382c958c0695a9fc48320`.
 Status: teste publicado; CI a consultar. G2 continua não homologada nem refutada.
+
+
+## 13. AH.7.643 — reflexão e orientação cíclica da fronteira
+
+Foi acrescentado teste que reflete a ordem cíclica local em cada vértice de crossing, mantendo fixos os IDs dos darts, as incidências, os portos, as arestas e os rótulos de strands. Na fixture, a extração da face comum dos seis portos produz a sequência inversa da original, até rotação cíclica. O teste também confirma que a sequência refletida não é equivalente à original por mera rotação cíclica.
+
+**Conclusão delimitada:** a orientação cíclica da fronteira muda sob reflexão do plano, enquanto a ordem cíclica não orientada (identificada também sob reversão) é preservada. Resultado verificado apenas para a fixture e para a operação combinatória de reflexão implementada. O teste não demonstra equivalência topológica relativa à fronteira entre diagramas, nem identifica a reflexão da figura publicada.
+
+Commit do teste: `336a05e20d288436f9453359f60584ed4f073f4f`.
+Status inicial: teste publicado; CI a consultar. G2 continua não homologada nem refutada.

@@ -46,7 +46,11 @@ def triangulate_ribbon_patch(vertex_cycles, edge_pairs):
     def node(vi, dart, side):
         return ("corner", vi, dart, side)
 
-    # Triangulate every vertex disc as a fan from a distinct center.
+    # Triangulate each vertex disc as a polygonal fan. Every dart
+    # interval has endpoints L_d,R_d; the intervening boundary sector gets
+    # its own midpoint, including the valence-one case (a genuine triangle
+    # rather than a degenerate 2-gon).
+    sector_midpoints = {}
     for vi, cycle in enumerate(sigma_cycles):
         center = ("center", vi)
         vertices.add(center)
@@ -54,31 +58,36 @@ def triangulate_ribbon_patch(vertex_cycles, edge_pairs):
             left, right = node(vi, dart, "L"), node(vi, dart, "R")
             dart_ends[dart] = (left, right)
             vertices.update((left, right))
-        for i, dart in enumerate(cycle):
-            nxt = cycle[(i + 1) % len(cycle)]
+            sector_mid = ("sector_mid", vi, dart)
+            sector_midpoints[dart] = sector_mid
+            vertices.add(sector_mid)
+        boundary_cycle = []
+        for dart in cycle:
             left, right = dart_ends[dart]
-            next_left, _ = dart_ends[nxt]
-            edges.update((_edge(left, right), _edge(right, next_left),
-                          _edge(center, left), _edge(center, right),
-                          _edge(center, next_left)))
-            triangles.add(_triangle(center, left, right))
-            triangles.add(_triangle(center, right, next_left))
+            boundary_cycle.extend((left, right, sector_midpoints[dart]))
+        for i, corner in enumerate(boundary_cycle):
+            nxt = boundary_cycle[(i + 1) % len(boundary_cycle)]
+            edges.add(_edge(corner, nxt))
+            edges.add(_edge(center, corner))
+            triangles.add(_triangle(center, corner, nxt))
 
-    # Each band is a rectangle. Its attaching intervals are the dart
-    # edges; its two long sides are new boundary edges. A fresh center
-    # vertex and four triangles avoid choosing a diagonal that could
-    # coincide with an existing boundary edge in a loop-band case.
+    # Each band is a rectangle attached along dart intervals. Its two long
+    # sides are subdivided at fresh midpoints. This is essential: otherwise
+    # a long side can coincide with a sector edge of a vertex disc, which
+    # would collapse parallel edges and change the boundary topology.
     for dart, opposite in alpha.items():
         if repr(dart) > repr(opposite):
             continue
-        vi, vj = dart_vertex[dart], dart_vertex[opposite]
         dl, dr = dart_ends[dart]
         ol, or_ = dart_ends[opposite]
+        side_mid_1 = ("band_side_mid", dart, opposite, 0)
+        side_mid_2 = ("band_side_mid", dart, opposite, 1)
+        vertices.update((side_mid_1, side_mid_2))
         band_center = ("band_center", dart, opposite)
         vertices.add(band_center)
-        rectangle_cycle = (dl, dr, ol, or_)
+        rectangle_cycle = (dl, dr, side_mid_1, ol, or_, side_mid_2)
         for i, corner in enumerate(rectangle_cycle):
-            nxt = rectangle_cycle[(i + 1) % 4]
+            nxt = rectangle_cycle[(i + 1) % len(rectangle_cycle)]
             edges.add(_edge(corner, nxt))
             edges.add(_edge(band_center, corner))
             triangles.add(_triangle(band_center, corner, nxt))

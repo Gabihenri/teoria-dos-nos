@@ -1,4 +1,5 @@
 import unittest
+from itertools import permutations
 
 from scripts.verify_oriented_tangle_transcription import (
     Crossing, OrientedArc, OrientedTangle,
@@ -54,6 +55,33 @@ class TestTangleDiskPlanarity(unittest.TestCase):
         self.assertEqual(ribbon_surface_invariants(tangle)["genus"], 2)
         errors = validate_disk_planarity(tangle)
         self.assertTrue(any("genus 2" in error for error in errors), errors)
+
+    def test_exhaustive_four_port_assignments_match_cyclic_order(self):
+        ports = ("N", "E", "S", "W")
+        halfedges = ("a", "b", "c", "d")
+        accepted = []
+        for assignment in permutations(halfedges):
+            arcs = tuple(
+                OrientedArc(f"{port}-{halfedge}",
+                            ("port", port), ("crossing", halfedge))
+                for port, halfedge in zip(ports, assignment)
+            )
+            tangle = OrientedTangle(
+                "four-port-permutation",
+                ports,
+                (Crossing("c1", halfedges, ("a", "c"), 1),),
+                arcs,
+            )
+            if validate_disk_planarity(tangle) == []:
+                accepted.append(assignment)
+
+        # The four cyclic shifts preserve the oriented rotation; the other
+        # twenty assignments change the cyclic order relative to the disk.
+        expected = {
+            halfedges[i:] + halfedges[:i] for i in range(4)
+        }
+        self.assertEqual(set(accepted), expected)
+        self.assertEqual(len(accepted), 4)
 
     def test_rejects_rotation_incompatible_with_fixed_boundary_order(self):
         t = planar_star()

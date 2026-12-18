@@ -143,3 +143,20 @@ Qualificação: isto não demonstra minimalidade universal, nem que os campos s�
 Commit do teste: 2b47762155652b0fd95e24230ff343c041fde3c2.
 
 Status: teste publicado; consultar execução CI separadamente. G2 continua não homologada nem refutada.
+
+
+## 11. AH.7.641 — reconstrução dos caminhos orientados a partir dos portos
+
+Foi acrescentado teste sobre a fixture para verificar a reconstrução de cada strand a partir dos dados de fronteira e da rotação combinatória, tanto em `before` quanto em `after`:
+
+- cada uma das três strands tem exatamente dois crossings na ordem orientada;
+- o mapa `_forward_dart_at_crossings` encontra exatamente um dart forward em cada um desses crossings;
+- os dois darts forward são distintos;
+- os pares de crossings obtidos são os esperados para cada strand;
+- a ordem dos dois crossings em cada strand é invertida entre `before` e `after`, conforme a condição R3 já codificada no validador.
+
+Este teste verifica a reconstrução dos caminhos **dentro da estrutura combinatória fornecida**. Não reconstrói coordenadas euclidianas, não determina a geometria dos arcos da figura original e não prova isotopia relativa à fronteira. Também não prova unicidade global de embeddings fora da fixture: a conclusão é local ao modelo finito e aos dados fornecidos.
+
+Commits dos testes: `ec499ee51f81c39a9708f8a3e042b7405a5569d7` (primeira versão) e `beaa7fad7c56613dab130eda544727b87b32113b` (assertivas refinadas).
+
+Status: teste publicado; CI a consultar. G2 continua não homologada nem refutada.

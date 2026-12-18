@@ -19,7 +19,7 @@ A codificação canônica:
 - preserva o par over/under, o sinal de cada crossing e a orientação dos arcos;
 - ignora os IDs nominais dos arcos.
 
-A busca é exaustiva: para (n) crossings, considera permutações dos crossings e quatro escolhas de início cíclico por crossing. O custo cresce como (n!4^n), antes do custo de comparar os arcos. Portanto, é um decisor exato para instâncias pequenas, não uma solução escalável para diagramas grandes. Uma futura otimização deverá usar refinamento de partições e backtracking com poda.
+A busca é exaustiva: para \(n\) crossings, considera permutações dos crossings e quatro escolhas de início cíclico por crossing. O custo cresce como \(n!4^n\), antes do custo de comparar os arcos. Portanto, é um decisor exato para instâncias pequenas, não uma solução escalável para diagramas grandes. Uma futura otimização deverá usar refinamento de partições e backtracking com poda.
 
 ## Testes discriminantes adicionados
 

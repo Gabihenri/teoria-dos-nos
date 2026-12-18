@@ -121,15 +121,19 @@ def patch_boundary_report(
             current = phi[current]
         if current != start:
             raise ValueError("patch ribbon permutations do not decompose into disjoint cycles")
-        if cycle:
-            cycles.append(tuple(cycle))
+        # Keep boundary components with no external attachments: a closed
+        # selected component still contributes a ribbon boundary cycle.
+        cycles.append(tuple(cycle))
 
     # Deterministic cycle ordering without changing the cyclic order within
     # any component: rotate each cycle to its lexicographically least label.
     normalized_cycles = []
     for cycle in cycles:
-        rotations = tuple(cycle[i:] + cycle[:i] for i in range(len(cycle)))
-        normalized_cycles.append(min(rotations))
+        if not cycle:
+            normalized_cycles.append(())
+        else:
+            rotations = tuple(cycle[i:] + cycle[:i] for i in range(len(cycle)))
+            normalized_cycles.append(min(rotations))
     boundary_cycles = tuple(sorted(normalized_cycles))
 
     vertices = len(selected)

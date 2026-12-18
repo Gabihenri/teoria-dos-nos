@@ -1078,5 +1078,30 @@ class PlanarR3Tests(unittest.TestCase):
                 self.assertEqual(products[0][1], products[1][1],
                                  msg=f"before/after height={height}, reversed={sorted(reversed_labels)}")
 
+
+    def test_abstract_k3_sign_product_identity_exhaustively(self):
+        # Abstract edge-sign law: swapping over/under at one crossing
+        # negates that crossing sign; reversing either incident strand
+        # also negates it. No planar fixture data enter this enumeration.
+        edges = (("A", "B"), ("A", "C"), ("B", "C"))
+        for base_signs in itertools.product((-1, 1), repeat=3):
+            for height in itertools.permutations("ABC"):
+                rank = {strand: i for i, strand in enumerate(height)}
+                inversions = sum(
+                    height[i] > height[j]
+                    for i in range(3) for j in range(i + 1, 3))
+                permutation_sign = -1 if inversions % 2 else 1
+                for mask in itertools.product((-1, 1), repeat=3):
+                    orientation = dict(zip("ABC", mask))
+                    resulting = []
+                    for (u, v), base in zip(edges, base_signs):
+                        swap_height = -1 if rank[u] > rank[v] else 1
+                        resulting.append(
+                            base * swap_height * orientation[u] * orientation[v])
+                    self.assertEqual(
+                        resulting[0] * resulting[1] * resulting[2],
+                        base_signs[0] * base_signs[1] * base_signs[2]
+                        * permutation_sign)
+
 if __name__ == "__main__":
     unittest.main()

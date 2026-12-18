@@ -94,4 +94,10 @@ Somente após isso poderemos produzir certificados verificáveis de sequências 
 
 A AH.7.660 estabelece o quadro teórico relativo à fronteira e implementa uma primeira camada de rejeição de candidatos impossíveis. O projeto não afirma ainda reconhecer movimentos de Reidemeister nem decidir equivalência entre tangles. A etapa seguinte deve construir os certificados locais sem ultrapassar os dados disponíveis.
 
+
+## CI
+
+- Workflow de transcrição orientada **#35**, execução `50206361356`, job `154839703270`: **30 testes aprovados** (`Ran 30 tests`, `OK`), incluindo os três testes do filtro de candidatos de Reidemeister.
+- A primeira execução #34 identificou uma expectativa incorreta em uma asserção do teste R2; a asserção foi corrigida para verificar a rejeição pela variação do número de crossings. A execução #35 confirmou a correção.
+
 G2 permanece sem homologação geométrica independente.

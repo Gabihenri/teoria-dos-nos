@@ -28,11 +28,9 @@ class CrossLayerTests(unittest.TestCase):
   d=copy.deepcopy(self.diagram)
   c=d["crossings"][1]
   c["cyclic_darts"]=["y0","y3","y2","y1"]
-  c["under_darts"]=["y3","y1"]
+  c["under_darts"]=["y1","y3"]
   c["under_outgoing"]="y3"
   c["sign"]=1
-  d["arcs"][2]["target"]["dart_id"]="y1"
-  d["arcs"][3]["source"]["dart_id"]="y3"
   with self.assertRaisesRegex(ValueError,"not planar"): certify(d)
 
 if __name__=="__main__": unittest.main()

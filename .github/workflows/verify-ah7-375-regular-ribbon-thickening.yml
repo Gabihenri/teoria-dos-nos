@@ -1,5 +1,5 @@
 name: Verify AH.7.375 Regular Ribbon Thickening
-# Re-run after using a center-fan triangulation for each band rectangle.
+# Re-run after correcting band side pairing against the vertex-disc boundary arcs.
 on:
   push:
     branches: [research/ah7-375-regular-ribbon-thickening]

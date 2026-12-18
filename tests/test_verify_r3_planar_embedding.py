@@ -270,6 +270,34 @@ class PlanarR3Tests(unittest.TestCase):
         self.assertTrue(any("one connected path" in e for e in validate_planar_r3(bad)))
 
 
+
+    def test_full_certificate_is_invariant_under_global_port_and_dart_relabeling(self):
+        cert = fixture()
+        strand_map = {"A": "omega", "B": "beta", "C": "alpha"}
+        crossing_map = {"vAB": "cross_9", "vAC": "cross_2", "vBC": "cross_7"}
+        port_map = {p: f"boundary_{i}" for i, p in enumerate(cert.before.port_ids)}
+        dart_ids = [d for _, ds in cert.before.rotation for d in ds]
+        dart_map = {d: f"halfedge_{17-i}" for i, d in enumerate(dart_ids)}
+
+        def rename_state(state):
+            return RotationState(
+                tuple(crossing_map[v] for v in reversed(state.crossing_vertices)),
+                tuple(port_map[p] for p in reversed(state.port_ids)),
+                tuple((port_map[p], strand_map[s]) for p, s in reversed(state.strand_by_port)),
+                tuple((port_map[p], direction) for p, direction in reversed(state.direction_by_port)),
+                tuple((crossing_map.get(v, port_map.get(v, v)),
+                       tuple(dart_map[d] for d in ds))
+                      for v, ds in reversed(state.rotation)),
+                tuple((dart_map[e], dart_map[d]) for d, e in reversed(state.edge_pairs)),
+                tuple((dart_map[d], strand_map[s]) for d, s in reversed(state.strand_by_dart)))
+
+        transformed = PlanarR3Certificate(
+            rename_state(cert.before), rename_state(cert.after),
+            tuple(strand_map[s] for s in cert.height_order),
+            tuple((crossing_map[v], strand_map[s]) for v, s in cert.over_by_crossing),
+            tuple((crossing_map[v], sign) for v, sign in cert.sign_by_crossing))
+        self.assertEqual(validate_planar_r3(transformed), [])
+
     def test_full_validator_accepts_consistent_arbitrary_strand_and_crossing_labels(self):
         cert = fixture()
         strand_map = {"A": "X", "B": "Y", "C": "Z"}

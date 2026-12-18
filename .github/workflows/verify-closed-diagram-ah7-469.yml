@@ -1,0 +1,19 @@
+name: Verify closed diagram reconstruction AH.7.469
+on:
+  push:
+    branches: [research/ah7-469-closed-diagram-reconstruction]
+    paths: ["data/closed_diagram_fixtures_AH7_469.json","scripts/verify_closed_diagram_AH7_469.py","scripts/tests/test_closed_diagram_AH7_469.py",".github/workflows/verify-closed-diagram-ah7-469.yml"]
+  pull_request:
+    paths: ["data/closed_diagram_fixtures_AH7_469.json","scripts/verify_closed_diagram_AH7_469.py","scripts/tests/test_closed_diagram_AH7_469.py",".github/workflows/verify-closed-diagram-ah7-469.yml"]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  reconstruction:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: python scripts/verify_closed_diagram_AH7_469.py
+      - run: python -m unittest scripts.tests.test_closed_diagram_AH7_469 -v

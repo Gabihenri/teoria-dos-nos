@@ -236,3 +236,23 @@ Commit do teste: `9faf10b09af712d7d01300a13929a65b91712eff`. GitHub Actions `502
 ### Homologação AH.7.646
 
 A execução GitHub Actions `50203175087` concluiu compilação e os 34 testes com sucesso. A enumeração finita passou: as oito configurações foram processadas, a configuração original permaneceu aceita e toda configuração aceita produziu uma ordem de fronteira única com os seis portos. O teste atual não registra no relatório quantas das sete configurações permutadas foram aceitas; portanto, não afirmamos ainda se há ciclos de fronteira distintos entre as configurações aceitas. AH.7.646 CI aprovada, com classificação combinatória da enumeração ainda parcial.
+
+
+## 17. AH.7.647 — classificação dos ciclos de fronteira na enumeração
+
+A enumeração foi refinada para comparar as sequências de portos até rotação cíclica, primeiro preservando a orientação e depois identificando também uma sequência com sua reversa.
+
+Resultado observado na execução de CI:
+- configurações enumeradas: 8;
+- aceitas por `_inspect`: 8;
+- rejeitadas: 0;
+- classes de ciclos orientados, módulo rotação: 4;
+- classes não orientadas, módulo rotação e reversão: 4.
+
+Cada uma das quatro classes aparece duas vezes entre as oito escolhas de permutação. Como o número de classes não orientadas também é quatro, nenhuma identificação adicional entre classes distintas foi produzida pela reversão. Portanto, neste conjunto finito, existem quatro ordens cíclicas de fronteira genuinamente distintas mesmo quando se ignora a orientação da sequência.
+
+**Interpretação delimitada:** a planaridade, a conectividade, os rótulos de strand e a existência de uma face comum aos seis portos, conforme implementados em `_inspect`, não determinam uma ordem única de fronteira para esta fixture. O resultado mostra dependência da escolha de anexação porto–dardo terminal.
+
+**Limitações importantes:** (i) o universo examinado contém somente as oito permutações internas de portos por strand; (ii) `direction_by_port` foi mantido fixo, mas o verificador atual não certifica uma compatibilidade geométrica adicional entre essa orientação declarada e a anexação terminal; (iii) não se provou equivalência ou não equivalência por isotopia relativa à fronteira; (iv) nada disso demonstra que alguma configuração alternativa corresponda à figura de Carmi–Cohen ou valida G2. Trata-se de resultado combinatório sobre a fixture e o validador implementado.
+
+Commits de classificação: `d6a8a43a238909481594605d9e847880bec0ac56`; asserts de regressão `174c544c7bffdd0bad64f1c933a1948eb6208823`. CI da classificação pendente no momento da redação.

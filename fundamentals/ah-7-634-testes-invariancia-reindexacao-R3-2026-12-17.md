@@ -231,3 +231,8 @@ Para cada configuração, o teste reconstrói os pares de arestas, executa `_ins
 **Limite:** esta é uma enumeração de oito anexações que preservam rótulos, não uma enumeração de todas as possíveis embeddings planares nem de todas as mutações de incidência. O teste ainda não conclui se uma configuração aceita altera a ordem cíclica da fronteira; essa classificação depende do resultado efetivo da execução e de uma comparação de ciclos entre candidatas.
 
 Commit do teste: `9faf10b09af712d7d01300a13929a65b91712eff`. GitHub Actions `50203175087` localizada e ainda em fila no momento do registro. CI pendente.
+
+
+### Homologação AH.7.646
+
+A execução GitHub Actions `50203175087` concluiu compilação e os 34 testes com sucesso. A enumeração finita passou: as oito configurações foram processadas, a configuração original permaneceu aceita e toda configuração aceita produziu uma ordem de fronteira única com os seis portos. O teste atual não registra no relatório quantas das sete configurações permutadas foram aceitas; portanto, não afirmamos ainda se há ciclos de fronteira distintos entre as configurações aceitas. AH.7.646 CI aprovada, com classificação combinatória da enumeração ainda parcial.

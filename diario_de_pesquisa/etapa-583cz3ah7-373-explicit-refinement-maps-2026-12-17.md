@@ -37,4 +37,4 @@ Não reconstrói ainda ((D,\alpha,\sigma)), nem estabelece equivalência de diag
 - `scripts/tests/test_stage583cz3ah7_373_explicit_refinement_maps.py`
 - `.github/workflows/verify-ah7-373-explicit-refinement-maps.yml`
 
-**Estado:** implementação e testes submetidos; CI pendente.
+**CI homologada:** execução GitHub Actions `50188478165` concluída com sucesso; verificador principal aprovado e 13 testes passaram em 0,14 s. A homologação é computacional e limitada aos morfismos combinatórios e fixtures declarados; revisão matemática e integração continuam pendentes.

@@ -177,6 +177,47 @@ def _boundary_order(state: RotationState, faces: list[tuple[str, ...]]) -> tuple
             return tuple(port_dart_to_id[d] for d in face if d in port_darts)
     return None
 
+def _crossing_order_along_strand(state: RotationState, strand: str) -> tuple[str, ...]:
+    """Return crossing-pair labels along a strand from its +1 to -1 port.
+
+    Port convention: +1 is the initial endpoint and -1 the terminal
+    endpoint in the chosen orientation of each strand.
+    """
+    rot = dict(state.rotation)
+    labels = dict(state.strand_by_dart)
+    port_strand = dict(state.strand_by_port)
+    port_direction = dict(state.direction_by_port)
+    vertex_of = {d: v for v, ds in rot.items() for d in ds}
+    adjacency: dict[str, set[str]] = {}
+    for d, e in state.edge_pairs:
+        if labels[d] == strand:
+            u, v = vertex_of[d], vertex_of[e]
+            adjacency.setdefault(u, set()).add(v)
+            adjacency.setdefault(v, set()).add(u)
+    starts = [p for p in state.port_ids
+              if port_strand[p] == strand and port_direction[p] == 1]
+    if len(starts) != 1:
+        return ()
+    current = starts[0]
+    previous = None
+    visited = set()
+    order = []
+    while current not in visited:
+        visited.add(current)
+        if current in state.crossing_vertices:
+            crossing_strands = {labels[d] for d in rot[current]}
+            if len(crossing_strands) != 2:
+                return ()
+            order.append("".join(sorted(crossing_strands)))
+        neighbors = adjacency.get(current, set()) - ({previous} if previous else set())
+        if len(neighbors) != 1:
+            break
+        previous, current = current, next(iter(neighbors))
+    if current not in state.port_ids or len(visited) != 4:
+        return ()
+    return tuple(order)
+
+
 def validate_planar_r3(cert: PlanarR3Certificate) -> list[str]:
     if not isinstance(cert, PlanarR3Certificate):
         return ["certificate must be a PlanarR3Certificate"]
@@ -203,6 +244,14 @@ def validate_planar_r3(cert: PlanarR3Certificate) -> list[str]:
         errors.append("before/after must preserve each port's strand and orientation")
     if dict(b.strand_by_dart) != dict(a.strand_by_dart):
         errors.append("before/after must preserve strand identity on corresponding darts")
+    # R3 reverses the order of the two crossings along each oriented strand.
+    for strand in ("A", "B", "C"):
+        order_b = _crossing_order_along_strand(b, strand)
+        order_a = _crossing_order_along_strand(a, strand)
+        if len(order_b) != 2 or len(order_a) != 2:
+            errors.append(f"{strand}: could not derive the two-crossing order from the oriented port-to-port path")
+        elif order_b != tuple(reversed(order_a)):
+            errors.append(f"{strand}: R3 must reverse the order of its two crossings along the oriented strand")
     if set(b.edge_pairs) == set(a.edge_pairs):
         errors.append("R3 fixture must change the local edge-to-port incidence, not be an identical map")
     over = dict(cert.over_by_crossing)

@@ -293,6 +293,7 @@ def _canonical_diagram_encoding(tangle: OrientedTangle) -> tuple:
     forgotten. At each crossing, cyclic rotations (but not reversal) are
     equivalent. This exhaustive canonicalizer is intended for small diagrams;
     its worst-case search grows factorially in the number of crossings.
+    The caller should reserve this exact search for small, audited instances.
     """
     from itertools import permutations, product
 

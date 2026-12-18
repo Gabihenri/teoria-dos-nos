@@ -56,3 +56,5 @@ class G2ExternalPDReconciliationTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+# CI rerun marker after direct-execution import-path correction.

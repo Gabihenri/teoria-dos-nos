@@ -48,3 +48,24 @@ Commit do teste: 3f2f32a65abb587f75a252fca869543c781dc9d1.
 A consulta GitHub Actions por esse SHA não retornou execução associada. Portanto, este quinto teste está publicado, mas não executado/CI confirmada. A transformação foi especificada no teste; ainda não há resultado de execução que permita declarar a invariância empiricamente aprovada.
 
 **Limite:** renomear identificadores não é o mesmo que inverter a orientação de uma strand ou espelhar o plano. Essas operações alteram dados geométricos/orientados e exigem testes separados. G2 permanece não homologada nem refutada.
+
+## 6. AH.7.636 — simetrias de orientação no certificado completo
+
+Foram acrescentados dois testes de nível de certificado:
+
+1. **Reversão de orientação de strands.** O teste percorre os oito subconjuntos de {A,B,C}, incluindo nenhuma reversão e a reversão simultânea das três. Em cada strand selecionada, troca os sinais +1/-1 dos seus dois portos, tanto em `before` como em `after`. Para cada crossing, a previsão é multiplicar o sinal por -1 se exatamente uma das duas strands incidentes foi invertida; caso contrário, o sinal permanece. A tabela de sinais transformada é submetida ao validador completo.
+2. **Reflexão do plano.** O teste inverte a ordem cíclica dos quatro darts em cada crossing, em `before` e `after`, e troca o sinal declarado de todos os crossings. O certificado refletido é submetido ao validador completo.
+
+Commit dos testes: `caca874f8c75cdcac510811a33a3c5360d87420d`.
+
+A consulta de GitHub Actions para esse commit não retornou execução associada. Os testes estão publicados, mas não executados/CI confirmada. Nenhuma conclusão empírica de aprovação é declarada nesta etapa.
+
+### Regra matemática testada
+
+Para um crossing entre strands i e j, com orientações independentes, a reversão de uma única tangente troca o sinal do determinante; reverter ambas mantém o sinal. Assim, para um conjunto R de strands invertidas:
+
+`sign_R(i,j) = sign(i,j) × (-1)^(|{i,j} ∩ R|)`.
+
+A reflexão do plano troca a orientação ambiente e, mantendo as orientações das strands, multiplica todos os sinais por -1. Esses são resultados algébricos da antissimetria do determinante e da mudança de orientação do plano; os testes verificam se a implementação completa respeita essas leis.
+
+**Limites:** os testes são sobre a fixture combinatória já definida; não validam a transcrição de uma figura externa. G2 continua não homologada nem refutada.

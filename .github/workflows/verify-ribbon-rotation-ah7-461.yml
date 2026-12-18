@@ -1,0 +1,28 @@
+name: Verify ribbon rotation systems AH.7.461
+on:
+  push:
+    branches: [research/ah7-461-ribbon-rotation-verifier]
+    paths:
+      - "data/ribbon_rotation_fixtures_AH7_461.json"
+      - "scripts/verify_ribbon_rotation_AH7_461.py"
+      - "scripts/tests/test_ribbon_rotation_AH7_461.py"
+      - ".github/workflows/verify-ribbon-rotation-ah7-461.yml"
+  pull_request:
+    paths:
+      - "data/ribbon_rotation_fixtures_AH7_461.json"
+      - "scripts/verify_ribbon_rotation_AH7_461.py"
+      - "scripts/tests/test_ribbon_rotation_AH7_461.py"
+      - ".github/workflows/verify-ribbon-rotation-ah7-461.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  ribbon:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python scripts/verify_ribbon_rotation_AH7_461.py
+      - run: python -m unittest scripts.tests.test_ribbon_rotation_AH7_461 -v

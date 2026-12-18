@@ -1,6 +1,6 @@
 import unittest
 from scripts.verify_r3_planar_embedding import (
-    RotationState, PlanarR3Certificate, validate_planar_r3, _crossing_order_along_strand,
+    RotationState, PlanarR3Certificate, validate_planar_r3, _crossing_order_along_strand, _oriented_crossing_sign,
 )
 
 def make_state(swapped=False):
@@ -61,6 +61,44 @@ class PlanarR3Tests(unittest.TestCase):
         self.assertEqual(_crossing_order_along_strand(cert.after, "A"), ("AC", "AB"))
         self.assertEqual(_crossing_order_along_strand(cert.after, "B"), ("BC", "AB"))
         self.assertEqual(_crossing_order_along_strand(cert.after, "C"), ("BC", "AC"))
+
+    def test_oriented_determinant_signs_are_computed_as_positive(self):
+        cert = fixture()
+        for state in (cert.before, cert.after):
+            for crossing, over in cert.over_by_crossing:
+                self.assertEqual(_oriented_crossing_sign(state, crossing, over), 1)
+
+    def test_reversing_one_strand_flips_its_two_crossing_signs(self):
+        cert = fixture()
+        state = cert.before
+        directions = dict(state.direction_by_port)
+        directions["pA0"] *= -1
+        directions["pA1"] *= -1
+        reversed_state = RotationState(
+            state.crossing_vertices, state.port_ids, state.strand_by_port,
+            tuple(directions.items()), state.rotation, state.edge_pairs,
+            state.strand_by_dart)
+        original = {v: _oriented_crossing_sign(state, v, dict(cert.over_by_crossing)[v])
+                    for v in state.crossing_vertices}
+        changed = {v: _oriented_crossing_sign(reversed_state, v, dict(cert.over_by_crossing)[v])
+                   for v in state.crossing_vertices}
+        self.assertEqual(changed["vAB"], -original["vAB"])
+        self.assertEqual(changed["vAC"], -original["vAC"])
+        self.assertEqual(changed["vBC"], original["vBC"])
+
+    def test_mirroring_rotation_reverses_all_crossing_signs(self):
+        cert = fixture()
+        state = cert.before
+        mirrored_rotation = tuple((v, tuple(reversed(ds)) if v in state.crossing_vertices else ds)
+                                  for v, ds in state.rotation)
+        mirrored = RotationState(
+            state.crossing_vertices, state.port_ids, state.strand_by_port,
+            state.direction_by_port, mirrored_rotation, state.edge_pairs,
+            state.strand_by_dart)
+        for crossing, over in cert.over_by_crossing:
+            self.assertEqual(
+                _oriented_crossing_sign(mirrored, crossing, over),
+                -_oriented_crossing_sign(state, crossing, over))
 
     def test_nonplanar_rotation_is_rejected(self):
         cert = fixture()

@@ -88,6 +88,6 @@ A implementação atual exige que a mesma strand seja over nos dois crossings. I
 
 A AH.7.664 fornece uma realização geométrica racional do bigon R2, com dois crossings próprios de sinais opostos, exterior preservado e quatro attachments identificados.
 
-A homologação depende da execução e inspeção dos logs da CI. A próxima etapa poderá unificar as estruturas R1/R2 e iniciar a construção geométrica de R3.
+A CI do workflow **Verify oriented tangle transcription #48** foi aprovada: execução `50207436036`, job `154843308058`, com `Ran 53 tests` e `OK`; job concluído com `success`. A suíte inclui um teste que rejeita retrocesso colinear em segmentos adjacentes. A próxima etapa poderá unificar as estruturas R1/R2 e iniciar a construção geométrica de R3.
 
 G2 permanece sem homologação geométrica independente.

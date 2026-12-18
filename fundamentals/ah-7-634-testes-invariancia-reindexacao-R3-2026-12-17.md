@@ -215,3 +215,8 @@ Foram adicionados dois testes de mutação sobre a fixture:
 **Interpretação:** os testes isolam duas camadas de integridade: associação porto–strand e compatibilidade de rótulos nas arestas. Não afirmam que qualquer mutação de incidência que preserve o número de arestas altera a planaridade; aqui as mutações são inválidas antes da análise de faces por violarem a estrutura das strands. Ainda não foi estabelecida uma classificação exaustiva das mutações que preservam planaridade e mudam a ordem cíclica da fronteira.
 
 Commit dos testes: `f19c542d8cf2daaf7e2433fa581dff2d592f1a63`. CI a consultar.
+
+
+### Nota de correção e homologação AH.7.645
+
+A primeira execução revelou dois problemas nos próprios testes de mutação: (i) a reatribuição de porto podia levar o verificador a um `KeyError` durante a construção da adjacência, em vez de retornar erros de validação; (ii) o rewire inicial não preservava o emparelhamento perfeito dos darts, logo não isolava a incompatibilidade entre strands. Corrigimos ambos: `_inspect` agora interrompe a análise antes da travessia de caminhos quando rótulos locais já são inconsistentes, e o teste de rewire troca simultaneamente os parceiros de duas arestas, mantendo os 18 darts emparelhados exatamente uma vez. A execução `50203029318` concluiu compilação e os 33 testes com sucesso. Commits corretivos: verificador `204ec44e4c6e18c83eae8c85d5051f700935ea3f`; teste `4a560231989c5ff804aff1aa4eca01c30adbbdff`. AH.7.645 CI aprovada.

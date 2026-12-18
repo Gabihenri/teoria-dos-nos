@@ -316,6 +316,43 @@ class PlanarR3Tests(unittest.TestCase):
             tuple((v, -sign) for v, sign in cert.sign_by_crossing))
         self.assertEqual(validate_planar_r3(mirrored), [])
 
+
+    def test_orientation_reversal_and_mirror_form_commuting_involutions(self):
+        cert = fixture()
+        incidence = {"vAB": {"A", "B"}, "vAC": {"A", "C"}, "vBC": {"B", "C"}}
+
+        def transform(state, selected, mirror):
+            directions = tuple((p, -d if dict(state.strand_by_port)[p] in selected else d)
+                               for p, d in state.direction_by_port)
+            rotation = tuple((v, tuple(reversed(ds))
+                              if mirror and v in state.crossing_vertices else ds)
+                             for v, ds in state.rotation)
+            return RotationState(state.crossing_vertices, state.port_ids,
+                                 state.strand_by_port, directions, rotation,
+                                 state.edge_pairs, state.strand_by_dart)
+
+        def transform_certificate(source, selected, mirror):
+            factor = -1 if mirror else 1
+            signs = tuple((v, sign * factor *
+                           (-1 if len(incidence[v] & selected) % 2 else 1))
+                          for v, sign in source.sign_by_crossing)
+            return PlanarR3Certificate(
+                transform(source.before, selected, mirror),
+                transform(source.after, selected, mirror),
+                source.height_order, source.over_by_crossing, signs)
+
+        for mask in range(8):
+            selected = {("A", "B", "C")[i] for i in range(3) if mask & (1 << i)}
+            reversed_then_mirrored = transform_certificate(
+                transform_certificate(cert, selected, False), set(), True)
+            mirrored_then_reversed = transform_certificate(
+                transform_certificate(cert, set(), True), selected, False)
+            self.assertEqual(reversed_then_mirrored, mirrored_then_reversed)
+            self.assertEqual(validate_planar_r3(reversed_then_mirrored), [])
+            self.assertEqual(
+                transform_certificate(reversed_then_mirrored, selected, True),
+                cert)
+
     def test_full_certificate_is_invariant_under_global_port_and_dart_relabeling(self):
         cert = fixture()
         strand_map = {"A": "omega", "B": "beta", "C": "alpha"}

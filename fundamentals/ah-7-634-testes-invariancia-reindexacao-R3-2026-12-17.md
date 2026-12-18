@@ -275,3 +275,20 @@ Resultado: as oito escolhas passam nos dois estados. Portanto, a condição de o
 **Limite:** o teste certifica orientação combinatória dos caminhos, não coordenadas tangentes geométricas, compatibilidade de isotopia relativa à fronteira, nem correspondência com a figura publicada. A escolha pareada da mesma permutação relativa à base em `before` e `after` é uma convenção explícita do experimento, não uma classificação universal de todas as possíveis correspondências entre estados.
 
 CI aprovada: execução `50203699611`, compilação e testes concluídos com sucesso.
+
+
+## 19. AH.7.649 — compatibilidade dos sinais orientados de crossing
+
+A enumeração AH.7.648 foi estendida para comparar, em cada uma das oito anexações pareadas, os sinais orientados calculados por `_oriented_crossing_sign` nos estados `before` e `after`, usando os caminhos orientados e a strand declarada como over em cada crossing.
+
+Resultado:
+- nas 8/8 anexações, o vetor de sinais calculado em `before` coincide com o vetor calculado em `after`; portanto, a preservação dos sinais entre os dois estados, isoladamente, não reduz o conjunto;
+- a fixture original declara o vetor `(+1,+1,+1)`; somente as escolhas `(0,0,0)` e `(1,1,1)` reproduzem esse vetor nos três crossings;
+- para essas duas escolhas, `validate_planar_r3` retorna lista vazia: ambas satisfazem o certificado completo implementado, inclusive a ordem de fronteira comum before/after;
+- as duas escolhas produzem a mesma classe de fronteira (de fato, a mesma sequência da fixture até rotação). Assim, sob a exigência adicional do vetor declarado `(+,+,+)`, restam duas escolhas de anexação, mas apenas uma classe de ordem de fronteira.
+
+As outras seis escolhas preservam os sinais entre `before` e `after`, mas alteram o vetor de sinais em crossings individuais e são rejeitadas quando comparadas com o vetor declarado pela fixture. Não se deve confundir preservação entre estados com compatibilidade com os sinais absolutos declarados.
+
+**Conclusão delimitada:** na enumeração de oito anexações pareadas, exigir simultaneamente os sinais orientados declarados reduz oito configurações a duas, que pertencem à mesma classe de fronteira. Isso não prova unicidade fora dessa família finita, nem valida a transcrição da figura publicada.
+
+CI aprovada: execução `50203912613`, compilação e 36 testes concluídos com sucesso.

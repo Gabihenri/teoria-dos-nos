@@ -8,6 +8,8 @@ on:
       - 'scripts/tests/test_reidemeister_candidates.py'
       - 'scripts/verify_reidemeister_patch.py'
       - 'scripts/tests/test_reidemeister_patch.py'
+      - 'scripts/verify_reidemeister_r1.py'
+      - 'scripts/tests/test_reidemeister_r1.py'
       - '.github/workflows/verify-oriented-tangle-transcription.yml'
   pull_request:
     paths:
@@ -26,4 +28,4 @@ jobs:
         with:
           python-version: '3.12'
       - name: Run transcription consistency tests
-        run: python -m unittest scripts.tests.test_oriented_tangle_transcription scripts.tests.test_reidemeister_candidates scripts.tests.test_reidemeister_patch -v
+        run: python -m unittest scripts.tests.test_oriented_tangle_transcription scripts.tests.test_reidemeister_candidates scripts.tests.test_reidemeister_patch scripts.tests.test_reidemeister_r1 -v

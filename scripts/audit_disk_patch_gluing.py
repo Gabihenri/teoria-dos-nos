@@ -13,6 +13,7 @@ class DiskPatchGluingCertificate:
     new_boundary_cycle: tuple[str, ...]
     attachment_map: tuple[tuple[str, str], ...]
     exterior_incidence: tuple[tuple[str, str, str], ...]
+    mapped_exterior_incidence: tuple[tuple[str, str, str], ...]
     orientation_preserving_cyclic_match: bool
     directed_exterior_incidence_preserved: bool
 
@@ -72,10 +73,6 @@ def audit_disk_patch_gluing(
     if len(mapping) != len(old_cycle) or len(set(mapping.values())) != len(new_cycle):
         return DiskPatchGluingAudit(None, ("boundary correspondence is not bijective",))
 
-    selected = set(selected_crossing_ids)
-    crossing_by_halfedge = {
-        h: c.crossing_id for c in tangle.crossings for h in c.cyclic_order
-    }
     old_boundary_set = set(old_cycle)
     exterior_incidence = []
     for arc in tangle.arcs:
@@ -103,6 +100,6 @@ def audit_disk_patch_gluing(
     )
     certificate = DiskPatchGluingCertificate(
         old_cycle, new_cycle, attachment_map, tuple(exterior_incidence),
-        True, len(directed) == len(exterior_incidence),
+        directed, True, len(directed) == len(exterior_incidence),
     )
     return DiskPatchGluingAudit(certificate, ())

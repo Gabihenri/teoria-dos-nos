@@ -42,6 +42,7 @@ class TestPatchBoundaryCycles(unittest.TestCase):
         report = patch_boundary_report(one_crossing(), ("c1",))
         self.assertEqual(report.boundary_cycles, (("a", "b", "c", "d"),))
         self.assertEqual(report.attachment_halfedges, ("a", "b", "c", "d"))
+        self.assertEqual(report.attachment_orientations, (("a", "inward"), ("b", "outward"), ("c", "inward"), ("d", "inward")))
         self.assertEqual(report.internal_arc_ids, ())
         self.assertTrue(report.connected)
         self.assertEqual(report.components, 1)
@@ -66,7 +67,9 @@ class TestPatchBoundaryCycles(unittest.TestCase):
             len(report.attachment_halfedges),
         )
         self.assertEqual(report.components, 1)
-        self.assertGreaterEqual(report.genus, 0)
+        self.assertEqual(report.boundary_cycles, (("a", "d"), ("f", "g")))
+        self.assertEqual(report.genus, 0)
+        self.assertFalse(report.is_disk_neighborhood)
 
     def test_rejects_duplicate_selected_crossings(self):
         with self.assertRaisesRegex(ValueError, "distinct"):

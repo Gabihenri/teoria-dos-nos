@@ -484,5 +484,52 @@ class PlanarR3Tests(unittest.TestCase):
             tuple((crossing_map[v], sign) for v, sign in cert.sign_by_crossing))
         self.assertEqual(validate_planar_r3(renamed), [])
 
+
+    def test_joint_direction_and_rotation_signature_identifies_symmetry_orbit(self):
+        cert = fixture()
+        incidence = {"vAB": {"A", "B"}, "vAC": {"A", "C"}, "vBC": {"B", "C"}}
+
+        def act(mask, mirror):
+            selected = {("A", "B", "C")[i] for i in range(3) if mask & (1 << i)}
+
+            def state_action(state):
+                directions = tuple(
+                    (p, -d if dict(state.strand_by_port)[p] in selected else d)
+                    for p, d in state.direction_by_port)
+                rotation = tuple(
+                    (v, tuple(reversed(ds)) if mirror and v in state.crossing_vertices else ds)
+                    for v, ds in state.rotation)
+                return RotationState(state.crossing_vertices, state.port_ids,
+                                     state.strand_by_port, directions, rotation,
+                                     state.edge_pairs, state.strand_by_dart)
+
+            signs = tuple((v, sign * (-1 if mirror else 1) *
+                           (-1 if len(incidence[v] & selected) % 2 else 1))
+                          for v, sign in cert.sign_by_crossing)
+            return PlanarR3Certificate(state_action(cert.before), state_action(cert.after),
+                                       cert.height_order, cert.over_by_crossing, signs)
+
+        orbit = [(mask, mirror, act(mask, mirror))
+                 for mask in range(8) for mirror in (False, True)]
+
+        def direction_signature(item):
+            transformed = item[2]
+            return (transformed.before.direction_by_port,
+                    transformed.after.direction_by_port)
+
+        def rotation_signature(item):
+            transformed = item[2]
+            return (transformed.before.rotation, transformed.after.rotation)
+
+        def joint_signature(item):
+            return (direction_signature(item), rotation_signature(item))
+
+        self.assertEqual(len({direction_signature(x) for x in orbit}), 8)
+        self.assertEqual(len({rotation_signature(x) for x in orbit}), 2)
+        self.assertEqual(len({joint_signature(x) for x in orbit}), 16)
+        self.assertEqual(len({x[2] for x in orbit}), 16)
+        for _, _, transformed in orbit:
+            self.assertEqual(validate_planar_r3(transformed), [])
+
 if __name__ == "__main__":
     unittest.main()

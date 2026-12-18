@@ -46,4 +46,4 @@ O argumento de invariância por reversão é combinatório, condicionado a cada 
 
 A identidade completa foi testada na fixture finita, não em todos os diagramas R3 possíveis. Ela não reconstrói a ordem de altura nem os sentidos das strands a partir da figura publicada, não certifica isotopia relativa à fronteira e não valida geometricamente G2.
 
-**Status:** teste publicado; execução específica da workflow R3 ainda não localizada. CI pendente. G2 permanece não homologada nem refutada.
+**Homologação CI:** execução `50204546581`, job `verify-r3`: compilação concluída e 39 testes aprovados, incluindo a nova enumeração. O teste confirma o resultado na fixture e no universo finito descrito; não amplia o escopo matemático indicado acima. G2 permanece não homologada nem refutada.

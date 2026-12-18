@@ -62,19 +62,8 @@ def replace_crossing_patch(
         return PatchReplacementResult(None, tuple(errors), False, False)
 
     selected_set = set(selected)
-    old_interface = tuple(
-        halfedge
-        for crossing in tangle.crossings if crossing.crossing_id in selected_set
-        for halfedge in crossing.cyclic_order
-        if sum(
-            1 for arc in tangle.arcs
-            if (arc.source == ("crossing", halfedge))
-            or (arc.target == ("crossing", halfedge))
-        ) == 1
-    )
-    # The transcription validator guarantees exactly one incident arc per
-    # halfedge. A halfedge is an interface attachment iff its arc's other
-    # endpoint is outside the selected crossing set (including a port).
+    # A halfedge is an interface attachment iff its unique incident arc
+    # has its other endpoint outside the selected crossing set.
     def endpoint_selected(endpoint):
         return endpoint[0] == "crossing" and endpoint[1] in {
             h for cid in selected_set for h in crossing_by_id[cid].cyclic_order
@@ -136,8 +125,8 @@ def replace_crossing_patch(
     if retained_arc_ids.intersection(internal_new_ids):
         errors.append("replacement internal arc IDs collide with retained arc IDs")
     for arc in replacement.replacement_internal_arcs:
-        if not endpoint_selected_new(arc.source, new_crossing_ids, new_halfedges) or not endpoint_selected_new(
-            arc.target, new_crossing_ids, new_halfedges
+        if not endpoint_selected_new(arc.source, new_halfedges) or not endpoint_selected_new(
+            arc.target, new_halfedges
         ):
             errors.append(f"{arc.arc_id}: replacement internal arcs must stay inside the replacement patch")
 
@@ -186,11 +175,5 @@ def replace_crossing_patch(
     )
 
 
-def endpoint_selected_new(endpoint, crossing_ids, halfedge_labels):
-    return (
-        endpoint[0] == "crossing"
-        and endpoint[1] in halfedge_labels
-        and any(endpoint[1] in c.cyclic_order for c in ())
-    ) if False else (
-        endpoint[0] == "crossing" and endpoint[1] in halfedge_labels
-    )
+def endpoint_selected_new(endpoint, halfedge_labels):
+    return endpoint[0] == "crossing" and endpoint[1] in halfedge_labels

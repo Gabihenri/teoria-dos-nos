@@ -3,7 +3,8 @@ from scripts.verify_oriented_tangle_transcription import (
     Crossing, OrientedArc, OrientedTangle, validate_tangle,
     boundary_orientation_signature, boundary_connectivity_signature,
     closed_component_count,
-    relative_boundary_errors, diagram_data_signature, diagram_data_errors,\n    combinatorial_isomorphic,
+    relative_boundary_errors, diagram_data_signature, diagram_data_errors,
+    combinatorial_isomorphic,
 )
 
 def valid():

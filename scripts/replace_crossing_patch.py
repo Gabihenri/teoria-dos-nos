@@ -69,7 +69,7 @@ def replace_crossing_patch(
             h for cid in selected_set for h in crossing_by_id[cid].cyclic_order
         }
 
-    old_interface = []
+    interface_halfedges = set()
     internal_arc_ids = set()
     exterior_arcs = []
     for arc in tangle.arcs:
@@ -78,10 +78,16 @@ def replace_crossing_patch(
             internal_arc_ids.add(arc.arc_id)
         elif source_in or target_in:
             inside = arc.source if source_in else arc.target
-            old_interface.append(inside[1])
+            interface_halfedges.add(inside[1])
             exterior_arcs.append(arc)
         else:
             exterior_arcs.append(arc)
+    old_interface = tuple(
+        halfedge
+        for crossing in tangle.crossings if crossing.crossing_id in selected_set
+        for halfedge in crossing.cyclic_order
+        if halfedge in interface_halfedges
+    )
 
     attachment_map = replacement.attachment_map
     old_keys = tuple(old for old, _ in attachment_map)

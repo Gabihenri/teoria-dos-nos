@@ -102,10 +102,35 @@ def _inspect(state: RotationState, label: str) -> tuple[list[str], list[tuple[st
         labels = tuple(strand_map[d] for d in ds)
         if labels[0] != labels[2] or labels[1] != labels[3] or labels[0] == labels[1]:
             errors.append(f"{label}/{v}: opposite cyclic darts must be the two distinct crossing strands")
-    # Edge endpoints must belong to the same strand.
+    # Edge endpoints must belong to the same strand. Also require each
+    # strand's induced graph to be one connected path from its two ports
+    # through its two crossing vertices; matching labels alone is insufficient.
     for d, e in mate.items():
         if strand_map[d] != strand_map[e]:
             errors.append(f"{label}: edge joins darts with different strand labels")
+    for strand in ("A", "B", "C"):
+        strand_vertices = {v for v in vertices
+                           if (v in state.port_ids and port_strand[v] == strand)
+                           or (v in state.crossing_vertices
+                               and any(strand_map[d] == strand for d in rot[v]))}
+        strand_adj = {v: set() for v in strand_vertices}
+        for d, e in mate.items():
+            if strand_map[d] == strand:
+                u, w = vertex_of[d], vertex_of[e]
+                strand_adj[u].add(w); strand_adj[w].add(u)
+        if len(strand_vertices) != 4:
+            errors.append(f"{label}/{strand}: strand must contain two crossings and two ports")
+            continue
+        if any(len(neighbors) != (1 if v in state.port_ids else 2)
+               for v, neighbors in strand_adj.items()):
+            errors.append(f"{label}/{strand}: strand incidence must be a path with two port endpoints")
+        reached = set(); todo = [next(iter(strand_vertices))]
+        while todo:
+            v = todo.pop()
+            if v in reached: continue
+            reached.add(v); todo.extend(strand_adj[v] - reached)
+        if reached != strand_vertices:
+            errors.append(f"{label}/{strand}: strand must be one connected path, not disjoint pieces")
     # Every crossing pair occurs exactly once, and each strand has a path
     # through its two crossings joining its two boundary ports.
     cross_strands = []

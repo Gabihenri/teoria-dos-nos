@@ -220,6 +220,72 @@ def closed_component_count(tangle: OrientedTangle) -> int:
     return count
 
 
+def diagram_data_signature(tangle: OrientedTangle) -> tuple:
+    """Encode the supplied oriented diagram data, ignoring arc IDs and cyclic start points.
+
+    Crossing IDs and halfedge labels are treated as fixed transcription labels.
+    At each crossing, cyclic rotations are identified, but reversal is not:
+    reversal changes the orientation of the local rotation system. This is an
+    exact-data signature, not a canonical graph-isomorphism or isotopy invariant.
+    """
+    errors = validate_tangle(tangle)
+    if errors:
+        raise ValueError("invalid tangle: " + "; ".join(errors))
+
+    crossing_records = []
+    for crossing in tangle.crossings:
+        order = crossing.cyclic_order
+        cyclic_rotations = tuple(order[i:] + order[:i] for i in range(4))
+        normalized_rotation = min(cyclic_rotations)
+        crossing_records.append((
+            crossing.crossing_id,
+            normalized_rotation,
+            tuple(sorted(crossing.over_pair)),
+            crossing.sign,
+        ))
+
+    arc_records = tuple(sorted((arc.source, arc.target) for arc in tangle.arcs))
+    return (
+        tuple(tangle.boundary_order),
+        tuple(sorted(crossing_records)),
+        arc_records,
+    )
+
+
+def diagram_data_errors(
+    initial: OrientedTangle, final: OrientedTangle
+) -> list[str]:
+    """Compare complete encoded diagram data with fixed crossing/halfedge labels.
+
+    Equality is stronger than matching boundary signatures, but it is not a
+    Reidemeister-equivalence or isotopy decision procedure. Arc IDs and the
+    choice of first element in each cyclic rotation are intentionally ignored.
+    """
+    errors: list[str] = []
+    for label, tangle in (("initial", initial), ("final", final)):
+        validation = validate_tangle(tangle)
+        if validation:
+            errors.append(f"{label} tangle is invalid: " + "; ".join(validation))
+    if errors:
+        return errors
+
+    if initial.boundary_order != final.boundary_order:
+        errors.append("cyclic boundary port order differs")
+
+    initial_crossings = {
+        record[0]: record[1:] for record in diagram_data_signature(initial)[1]
+    }
+    final_crossings = {
+        record[0]: record[1:] for record in diagram_data_signature(final)[1]
+    }
+    if initial_crossings != final_crossings:
+        errors.append("crossing rotation, over/under assignment, or sign data differs")
+
+    if diagram_data_signature(initial)[2] != diagram_data_signature(final)[2]:
+        errors.append("oriented arc incidence differs")
+    return errors
+
+
 def relative_boundary_errors(
     initial: OrientedTangle, final: OrientedTangle
 ) -> list[str]:

@@ -144,13 +144,21 @@ def _inspect(state: RotationState, label: str) -> tuple[list[str], list[tuple[st
         errors.append(f"{label}: all six boundary port darts must lie on one common face")
     return errors, faces
 
+def _boundary_order(state: RotationState, faces: list[tuple[str, ...]]) -> tuple[str, ...] | None:
+    port_dart_to_id = {dict(state.rotation)[p][0]: p for p in state.port_ids}
+    port_darts = set(port_dart_to_id)
+    for face in faces:
+        if port_darts <= set(face):
+            return tuple(port_dart_to_id[d] for d in face if d in port_darts)
+    return None
+
 def validate_planar_r3(cert: PlanarR3Certificate) -> list[str]:
     if not isinstance(cert, PlanarR3Certificate):
         return ["certificate must be a PlanarR3Certificate"]
     if len(cert.height_order) != 3 or set(cert.height_order) != {"A", "B", "C"}:
         return ["height_order must be a permutation of A, B, C"]
-    errors1, _ = _inspect(cert.before, "before")
-    errors2, _ = _inspect(cert.after, "after")
+    errors1, faces_before = _inspect(cert.before, "before")
+    errors2, faces_after = _inspect(cert.after, "after")
     errors = errors1 + errors2
     if errors: return errors
     for label, state in (("before", cert.before), ("after", cert.after)):
@@ -159,6 +167,13 @@ def validate_planar_r3(cert: PlanarR3Certificate) -> list[str]:
     b, a = cert.before, cert.after
     if b.port_ids != a.port_ids:
         errors.append("before/after must preserve the six boundary port identities and cyclic order")
+    order_before = _boundary_order(b, faces_before)
+    order_after = _boundary_order(a, faces_after)
+    if order_before is not None and order_after is not None:
+        def cyclically_equal(x, y):
+            return len(x) == len(y) and any(x == y[i:] + y[:i] for i in range(len(y)))
+        if not cyclically_equal(order_before, order_after):
+            errors.append("before/after change the oriented cyclic order of boundary ports")
     if dict(b.strand_by_port) != dict(a.strand_by_port) or dict(b.direction_by_port) != dict(a.direction_by_port):
         errors.append("before/after must preserve each port's strand and orientation")
     if dict(b.strand_by_dart) != dict(a.strand_by_dart):

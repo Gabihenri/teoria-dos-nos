@@ -28,6 +28,8 @@ class Crossing:
 class State:
     ports: tuple[Port, ...]
     crossings: tuple[Crossing, ...]
+    # For each strand, the two crossing IDs encountered in oriented order.
+    crossing_order_by_strand: tuple[tuple[str, tuple[str, str]], ...]
 
 @dataclass(frozen=True)
 class R3Certificate:
@@ -54,6 +56,13 @@ def _state_errors(state: State, label: str, expected_strands: set[str]) -> list[
     counts = {s: sum(p.strand == s for p in state.ports) for s in expected_strands}
     if any(n != 2 for n in counts.values()):
         errors.append(f"{label}: each of the three strands must meet the boundary twice")
+    if not isinstance(state.crossing_order_by_strand, tuple) or len(state.crossing_order_by_strand) != 3:
+        errors.append(f"{label}: crossing order must be supplied for all three strands")
+        return errors
+    order_keys = [row[0] for row in state.crossing_order_by_strand
+                  if isinstance(row, tuple) and len(row) == 2]
+    if len(order_keys) != 3 or set(order_keys) != expected_strands:
+        errors.append(f"{label}: crossing order must name each strand exactly once")
     crossing_ids = [c.id for c in state.crossings]
     if any(not isinstance(x, str) or not x.strip() for x in crossing_ids):
         errors.append(f"{label}: crossing IDs must be non-empty strings")
@@ -77,6 +86,16 @@ def _state_errors(state: State, label: str, expected_strands: set[str]) -> list[
             errors.append(f"{label}/{c.id}: sign must be integer +1 or -1")
     if observed != {frozenset(p) for p in combinations(expected_strands, 2)}:
         errors.append(f"{label}: each pair of the three strands must cross exactly once")
+    if len(crossing_ids) == 3 and len(set(crossing_ids)) == 3:
+        by_id = {crossing.id: crossing for crossing in state.crossings}
+        for strand, sequence in state.crossing_order_by_strand:
+            if (not isinstance(sequence, tuple) or len(sequence) != 2
+                    or any(cid not in by_id for cid in sequence)
+                    or len(set(sequence)) != 2):
+                errors.append(f"{label}/{strand}: order must contain its two distinct incident crossing IDs")
+                continue
+            if any(strand not in by_id[cid].strands for cid in sequence):
+                errors.append(f"{label}/{strand}: order contains a crossing not incident to this strand")
     return errors
 
 def validate_r3(cert: R3Certificate) -> list[str]:
@@ -107,12 +126,29 @@ def validate_r3(cert: R3Certificate) -> list[str]:
     before_by_pair = {frozenset(c.strands): c for c in cert.before.crossings}
     after_by_pair = {frozenset(c.strands): c for c in cert.after.crossings}
     if set(before_by_pair) == set(after_by_pair):
+        before_id_to_pair = {c.id: pair for pair, c in before_by_pair.items()}
+        after_id_by_pair = {pair: c.id for pair, c in after_by_pair.items()}
         for pair, old in before_by_pair.items():
             new = after_by_pair[pair]
             if old.over != new.over:
                 errors.append(f"crossing pair {sorted(pair)} changes over/under relation")
             if old.sign != new.sign:
                 errors.append(f"crossing pair {sorted(pair)} changes oriented sign")
+        before_order = dict(cert.before.crossing_order_by_strand)
+        after_order = dict(cert.after.crossing_order_by_strand)
+        for strand in strands:
+            old_sequence = before_order.get(strand, ())
+            new_sequence = after_order.get(strand, ())
+            if len(old_sequence) == 2 and len(new_sequence) == 2:
+                old_pairs = tuple(before_id_to_pair.get(cid) for cid in old_sequence)
+                new_pairs = tuple(frozenset(next(
+                    pair for pair, target_id in after_id_by_pair.items()
+                    if target_id == cid
+                )) if cid in after_id_by_pair.values() else None for cid in new_sequence)
+                if any(pair is None for pair in old_pairs + new_pairs):
+                    errors.append(f"strand {strand}: crossing-order correspondence is incomplete")
+                elif new_pairs != tuple(reversed(old_pairs)):
+                    errors.append(f"strand {strand}: R3 must reverse the order of its two crossings")
     return errors
 
 def require_valid_r3(cert: R3Certificate) -> None:

@@ -1,0 +1,62 @@
+{
+  "source": {
+    "authors": ["Avishy Carmi", "Eliahu Cohen"],
+    "title": "On trivial Jones–Vassiliev polynomials",
+    "version": "arXiv:2606.22410v1",
+    "printed_page": 45,
+    "pdf_zero_based_page": 44,
+    "figure": "local R3 support in the G2 exceptional-collapse discussion"
+  },
+  "scope": "one local Reidemeister-III disk only; not the complete L=3 initial shadow",
+  "image_coordinate_convention": {
+    "origin": "upper-left of the displayed page image",
+    "x_direction": "right",
+    "y_direction": "down",
+    "orientation_status": "screen-coordinate convention only; not asserted to be the oriented plane convention of the mathematical diagram"
+  },
+  "local_disk_ports": [
+    {"label": "1", "visual_position": "lower-left", "confidence": "high"},
+    {"label": "2", "visual_position": "upper-left", "confidence": "high"},
+    {"label": "3", "visual_position": "upper-right", "confidence": "high"},
+    {"label": "4", "visual_position": "lower-right", "confidence": "high"}
+  ],
+  "cyclic_order": {
+    "clockwise_in_image": ["2", "3", "4", "1"],
+    "counterclockwise_in_image": ["2", "1", "4", "3"],
+    "status": "visual boundary order of the four numbered ports in the local R3 illustration",
+    "does_not_imply": [
+      "which pair of ports belongs to each strand without tracing the full curves",
+      "over-under information",
+      "crossing signs",
+      "global port correspondence in the L=3 initial diagram"
+    ]
+  },
+  "r3_patch": {
+    "crossings_before": 3,
+    "crossings_after": 3,
+    "crossing_count_delta": 0,
+    "move_label_in_source": "R3",
+    "support": "green circular disk",
+    "port_order_preserved": true,
+    "strand_pairing_transcribed": false,
+    "over_under_transcribed": false,
+    "crossing_signs_transcribed": false,
+    "local_rotation_system_transcribed": false
+  },
+  "global_L3_shadow": {
+    "crossing_count_expected": 7,
+    "anonymous_crossing_slots": ["C1", "C2", "C3", "C4", "C5", "C6", "C7"],
+    "coordinates_assigned": false,
+    "incidence_assigned": false,
+    "port_connectivity_assigned": false,
+    "over_under_assigned": false,
+    "pd_code_assigned": false,
+    "status": "not reconstructed from this local R3 figure"
+  },
+  "next_required_evidence": [
+    "high-resolution crop of the complete initial L=3 diagram on printed page 46",
+    "unambiguous trace of every branch through each of the seven apparent crossings",
+    "independent over-under determination at every crossing",
+    "boundary-port convention for the entire planting disk"
+  ]
+}

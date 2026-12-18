@@ -1,0 +1,24 @@
+{
+  "convention": "phi = sigma o alpha",
+  "fixtures_are_synthetic": true,
+  "systems": [
+    {
+      "name": "single_edge_disk",
+      "vertices": {"u":["d1"],"v":["d2"]},
+      "edges": [["d1","d2"]],
+      "expected": {"components":1,"boundary_cycles":1,"genus_by_component":[0]}
+    },
+    {
+      "name": "planar_theta",
+      "vertices": {"u":["a","b","c"],"v":["A","C","B"]},
+      "edges": [["a","A"],["b","B"],["c","C"]],
+      "expected": {"components":1,"boundary_cycles":3,"genus_by_component":[0]}
+    },
+    {
+      "name": "two_loop_torus_rosette",
+      "vertices": {"v":["a","b","A","B"]},
+      "edges": [["a","A"],["b","B"]],
+      "expected": {"components":1,"boundary_cycles":1,"genus_by_component":[1]}
+    }
+  ]
+}

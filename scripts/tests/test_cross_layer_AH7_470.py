@@ -23,7 +23,7 @@ class CrossLayerTests(unittest.TestCase):
   d=copy.deepcopy(self.diagram); d["arcs"][1]["id"]="e5"
   d["arcs"][1]["source"]=copy.deepcopy(d["arcs"][0]["target"])
   d["arcs"][1]["target"]=copy.deepcopy(d["arcs"][0]["source"])
-  with self.assertRaisesRegex(ValueError,"Duplicate unoriented"): certify(d)
+  with self.assertRaisesRegex(ValueError,"endpoint reused"): certify(d)
  def test_nonplanar_rotation_system_rejected(self):
   d=copy.deepcopy(self.diagram)
   c=d["crossings"][1]

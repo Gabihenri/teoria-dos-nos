@@ -743,5 +743,68 @@ class PlanarR3Tests(unittest.TestCase):
                "distinct_unoriented_cycles": len(unoriented_representatives),
                "boundaries": [(choices, boundary) for choices, boundary in accepted]})
 
+
+    def test_oriented_attachment_enumeration_preserves_reversed_R3_paths(self):
+        cert = fixture()
+
+        def reattach(state, choices):
+            rot = dict(state.rotation)
+            labels = dict(state.strand_by_dart)
+            ports_by_strand = {
+                strand: tuple(p for p in state.port_ids
+                              if dict(state.strand_by_port)[p] == strand)
+                for strand in "ABC"
+            }
+            terminal_darts = {
+                strand: tuple(d for v in state.crossing_vertices
+                              for d in rot[v]
+                              if d.endswith("p") and labels[d] == strand)
+                for strand in "ABC"
+            }
+            endpoint_darts = {f"{p}d" for p in state.port_ids}
+            pairs = [pair for pair in state.edge_pairs
+                     if not (pair[0] in endpoint_darts or pair[1] in endpoint_darts)]
+            current = {}
+            for d, e in state.edge_pairs:
+                if d in endpoint_darts:
+                    d, e = e, d
+                if e in endpoint_darts:
+                    current[d] = e[:-1]
+            for strand, swap in zip("ABC", choices):
+                ports = [current[d] for d in terminal_darts[strand]]
+                if swap:
+                    ports.reverse()
+                pairs.extend((d, f"{p}d")
+                             for d, p in zip(terminal_darts[strand], ports))
+            return RotationState(
+                state.crossing_vertices, state.port_ids, state.strand_by_port,
+                state.direction_by_port, state.rotation, tuple(pairs),
+                state.strand_by_dart)
+
+        reverse_crossing = {
+            "A": (("AB", "AC"), ("AC", "AB")),
+            "B": (("AB", "BC"), ("BC", "AB")),
+            "C": (("AC", "BC"), ("BC", "AC")),
+        }
+        for choices in itertools.product((0, 1), repeat=3):
+            before = reattach(cert.before, choices)
+            after = reattach(cert.after, choices)
+            for label, state in (("before", before), ("after", after)):
+                errors, faces = _inspect(state, f"oriented-{label}-{choices}")
+                self.assertEqual(errors, [])
+                self.assertIsNotNone(_boundary_order(state, faces))
+                for strand in "ABC":
+                    forward = _forward_dart_at_crossings(state, strand)
+                    self.assertEqual(len(forward), 2)
+                    self.assertEqual(
+                        set(forward),
+                        {v for v in state.crossing_vertices
+                         if strand in {dict(state.strand_by_dart)[d]
+                                       for d in dict(state.rotation)[v]}})
+            for strand in "ABC":
+                before_order = _crossing_order_along_strand(before, strand)
+                after_order = _crossing_order_along_strand(after, strand)
+                self.assertEqual(after_order, tuple(reversed(before_order)))
+
 if __name__ == "__main__":
     unittest.main()

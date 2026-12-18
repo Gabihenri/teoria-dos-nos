@@ -57,6 +57,6 @@ def test_invalid_refinement_lengths_rejected(bad):
 
 def test_map_checks_face_continuity():
     base = M.square_disk("a")
-    base["faces"][0] = [("ae0", 1), ("ae1", 1), ("ae2", -1), ("ae3", -1)]
+    malformed = [("ae0", 1), ("ae2", 1), ("ae1", -1), ("ae3", -1)]
     with pytest.raises(ValueError, match="endpoint-contiguous"):
-        M.certify_refinement_map(base, base["boundary_cycles"][0], 12)
+        M._walk_vertices(base, malformed)

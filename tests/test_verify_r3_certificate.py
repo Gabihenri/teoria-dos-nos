@@ -14,12 +14,14 @@ def fixture():
         Crossing("xAB", ("A", "B"), "A", 1),
         Crossing("xAC", ("A", "C"), "A", 1),
         Crossing("xBC", ("B", "C"), "B", 1),
-    ))
+    ), (("A", ("xAB", "xAC")), ("B", ("xAB", "xBC")),
+        ("C", ("xAC", "xBC"))))
     after = State(ports, (
         Crossing("yBC", ("B", "C"), "B", 1),
         Crossing("yAB", ("A", "B"), "A", 1),
         Crossing("yAC", ("A", "C"), "A", 1),
-    ))
+    ), (("A", ("yAC", "yAB")), ("B", ("yBC", "yAB")),
+        ("C", ("yBC", "yAC"))))
     return R3Certificate(before, after, ("A", "B", "C"))
 
 class R3CertificateTests(unittest.TestCase):
@@ -50,6 +52,14 @@ class R3CertificateTests(unittest.TestCase):
         after = replace(cert.after, crossings=(crossings[0], bad, crossings[2]))
         self.assertTrue(any("changes oriented sign" in e for e in
                             validate_r3(replace(cert, after=after))))
+
+    def test_non_reversed_strandwise_order_is_rejected(self):
+        cert = fixture()
+        orders = cert.after.crossing_order_by_strand
+        bad_after = replace(cert.after, crossing_order_by_strand=(
+            ("A", ("yAB", "yAC")), orders[1], orders[2]))
+        errors = validate_r3(replace(cert, after=bad_after))
+        self.assertTrue(any("must reverse the order" in e for e in errors))
 
     def test_missing_pairwise_crossing_is_rejected(self):
         cert = fixture()

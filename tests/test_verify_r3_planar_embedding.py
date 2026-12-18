@@ -720,10 +720,24 @@ class PlanarR3Tests(unittest.TestCase):
             choices for choices, boundary in accepted
             if not same_oriented_cycle(original, boundary)
         ]
+        def same_unoriented_cycle(x, y):
+            return (same_oriented_cycle(x, y)
+                    or same_oriented_cycle(tuple(reversed(x)), y))
+
+        oriented_representatives = []
+        unoriented_representatives = []
+        for _, boundary in accepted:
+            if not any(same_oriented_cycle(boundary, rep)
+                       for rep in oriented_representatives):
+                oriented_representatives.append(boundary)
+            if not any(same_unoriented_cycle(boundary, rep)
+                       for rep in unoriented_representatives):
+                unoriented_representatives.append(boundary)
         print("AH.7.647 attachment enumeration:",
               {"accepted": len(accepted), "rejected": rejected,
                "accepted_choices": [choices for choices, _ in accepted],
-               "distinct_oriented_cycles": distinct_oriented,
+               "distinct_oriented_cycles": len(oriented_representatives),
+               "distinct_unoriented_cycles": len(unoriented_representatives),
                "boundaries": [(choices, boundary) for choices, boundary in accepted]})
 
 if __name__ == "__main__":

@@ -54,3 +54,8 @@ A verificação automatizada não valida geometria, incidências ou isotopia.
 A próxima etapa não deve tentar inferir um PD diretamente do raster. Deve confrontar, cruzamento por cruzamento, a transcrição externa com a figura original, exigindo evidência visual local para cada incidência. Onde o traço não distinguir o ramo contínuo ou o over/under, registrar a célula como indeterminada. O objetivo é classificar a transcrição importada em: corroborada visualmente, incompatível com a figura ou não decidível pela fonte disponível.
 
 **Estado epistemológico:** sequência de painéis e quatro estados observados diretamente; transcrição combinatória independente e equivalência relativa à fronteira ainda não demonstradas.
+
+
+## CI
+
+Execução GitHub Actions `50191720343` concluída com `success`. O verificador de observabilidade e os seis testes `unittest` passaram. A CI valida a consistência do inventário dos painéis e preserva os limites epistemológicos; não certifica o shadow ou a isotopia.

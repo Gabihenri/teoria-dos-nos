@@ -1,6 +1,8 @@
 import unittest
+import itertools
+import math
 from scripts.verify_r3_planar_embedding import (
-    RotationState, PlanarR3Certificate, validate_planar_r3, _crossing_order_along_strand, _oriented_crossing_sign,
+    RotationState, PlanarR3Certificate, validate_planar_r3, _crossing_order_along_strand, _oriented_crossing_sign, _determinant_sign_from_cyclic_order,
 )
 
 def make_state(swapped=False):
@@ -61,6 +63,33 @@ class PlanarR3Tests(unittest.TestCase):
         self.assertEqual(_crossing_order_along_strand(cert.after, "A"), ("AC", "AB"))
         self.assertEqual(_crossing_order_along_strand(cert.after, "B"), ("BC", "AB"))
         self.assertEqual(_crossing_order_along_strand(cert.after, "C"), ("BC", "AC"))
+
+
+    def test_cyclic_sign_rule_matches_explicit_determinants_exhaustively(self):
+        rays = ("O+", "O-", "U+", "U-")
+        cyclic_orders = []
+        for order in itertools.permutations(rays):
+            if ((order.index("O-") - order.index("O+")) % 4 == 2
+                    and (order.index("U-") - order.index("U+")) % 4 == 2):
+                cyclic_orders.append(order)
+        self.assertEqual(len(cyclic_orders), 8)
+        checked = 0
+        for order in cyclic_orders:
+            angles = {ray: 2 * math.pi * i / 4 for i, ray in enumerate(order)}
+            for forward_over in ("O+", "O-"):
+                for forward_under in ("U+", "U-"):
+                    expected = math.sin(angles[forward_under] - angles[forward_over])
+                    determinant_sign = 1 if expected > 0 else -1
+                    computed = _determinant_sign_from_cyclic_order(
+                        order, forward_over, forward_under)
+                    self.assertEqual(computed, determinant_sign)
+                    checked += 1
+        self.assertEqual(checked, 32)
+
+    def test_cyclic_sign_rule_rejects_nontransverse_forward_rays(self):
+        with self.assertRaises(ValueError):
+            _determinant_sign_from_cyclic_order(
+                ("O+", "U+", "O-", "U-"), "O+", "O-")
 
     def test_oriented_determinant_signs_are_computed_as_positive(self):
         cert = fixture()

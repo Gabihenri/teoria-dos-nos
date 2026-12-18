@@ -1,3 +1,4 @@
+- [Etapa 583-CZ.3-AH.7.468 — decoração orientada dos cruzamentos — 18/12/2026](etapa-583cz3ah7-468-oriented-crossing-decoration-2026-12-18.md) — pares over/under, orientação local e sinal explícito.
 - [Etapa 583-CZ.3-AH.7.467 — extensão relativa à fronteira — 18/12/2026](etapa-583cz3ah7-467-relative-boundary-extension-2026-12-18.md) — aplicação do princípio de rotação a patches de disco com ciclo externo integralmente marcado.
 - [Etapa 583-CZ.3-AH.7.466 — isomorfismo de mapas combinatórios — 18/12/2026](etapa-583cz3ah7-466-combinatorial-map-isomorphism-2026-12-18.md) — darts, involução de arestas, rotação de vértices e faces derivadas.
 - [Etapa 583-CZ.3-AH.7.465 — adjacência dual de faces — 18/12/2026](etapa-583cz3ah7-465-dual-face-adjacency-2026-12-18.md) — comparação de grafos duais marcados, preservando incidência de fronteira e multiplicidades.

@@ -1,0 +1,19 @@
+name: Verify oriented crossing decoration AH.7.468
+on:
+  push:
+    branches: [research/ah7-468-oriented-crossing-decoration]
+    paths: ["data/oriented_crossing_fixtures_AH7_468.json","scripts/verify_oriented_crossing_AH7_468.py","scripts/tests/test_oriented_crossing_AH7_468.py",".github/workflows/verify-oriented-crossing-ah7-468.yml"]
+  pull_request:
+    paths: ["data/oriented_crossing_fixtures_AH7_468.json","scripts/verify_oriented_crossing_AH7_468.py","scripts/tests/test_oriented_crossing_AH7_468.py",".github/workflows/verify-oriented-crossing-ah7-468.yml"]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  crossing:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: python scripts/verify_oriented_crossing_AH7_468.py
+      - run: python -m unittest scripts.tests.test_oriented_crossing_AH7_468 -v

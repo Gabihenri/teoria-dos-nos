@@ -53,7 +53,7 @@ O workflow \`verify-oriented-tangle-transcription.yml\` foi atualizado para exec
 
 **Não estabelecido por esta interface:** uma noção universal de sinal de crossing independente de convenção; equivalência de qualquer par de diagramas; detecção automática de patches em diagramas arbitrários; construção de isotopia ambiente parametrizada; suficiência global de uma sequência de certificados locais.
 
-A interface é uma camada de auditoria e normalização de relatórios. Ela não prova que as convenções de sinais dos três módulos sejam invariantes sob todas as reorientações/reflexões, nem converte coordenadas de uma imagem em certificado.
+A interface é uma camada de auditoria e normalização de relatórios. A inspeção dos três módulos confirma que todos calculam o sinal como `sgn(det(v_over, v_under))`, com as tangentes tomadas no sentido de percurso das strands. A convenção algébrica é compatível nos três verificadores; isso não significa invariância sob reversão isolada da orientação de uma strand ou reflexão do plano. Ela não prova que as convenções de sinais dos três módulos sejam invariantes sob todas as reorientações/reflexões, nem converte coordenadas de uma imagem em certificado.
 
 ## 6. Estado da pesquisa
 

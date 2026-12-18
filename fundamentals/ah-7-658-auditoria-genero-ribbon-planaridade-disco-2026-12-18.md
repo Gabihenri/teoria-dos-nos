@@ -31,7 +31,8 @@ A suíte \`scripts/tests/test_tangle_disk_planarity.py\` foi ampliada:
 
 - a estrela planar é aceita pelo verificador relativo ao disco e tem gênero zero no cálculo ribbon original;
 - a fixture com uma componente fechada \(K_5\), cuja rotação produz gênero ribbon 2, é rejeitada pelo verificador de planaridade no disco;
-- os quatro testes anteriores continuam cobrindo ordem de fronteira, reflexão local, espelhamento global e validação prévia.
+- uma componente fechada planar e desconexa, formada por dois crossings e quatro arcos paralelos, é aceita junto com o tangle da fronteira;
+- os testes anteriores continuam cobrindo ordem de fronteira, reflexão local, espelhamento global e validação prévia.
 
 O teste de \(K_5\) não é apresentado como um novo resultado sobre nós: é uma fixture combinatória de obstrução de gênero para auditar a implementação.
 

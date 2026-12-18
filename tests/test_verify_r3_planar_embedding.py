@@ -957,5 +957,76 @@ class PlanarR3Tests(unittest.TestCase):
         self.assertEqual(sorted(len(v) for v in by_sign.values()), [2, 2, 2, 2])
         self.assertTrue(all(len(v) == 1 for v in boundary_by_sign.values()))
 
+
+    def test_all_height_orders_against_attachment_sign_classification(self):
+        base = fixture()
+
+        def reattach(state, choices):
+            rot = dict(state.rotation)
+            labels = dict(state.strand_by_dart)
+            endpoint_darts = {f"{p}d" for p in state.port_ids}
+            pairs = [pair for pair in state.edge_pairs
+                     if pair[0] not in endpoint_darts and pair[1] not in endpoint_darts]
+            current = {}
+            for d, e in state.edge_pairs:
+                if d in endpoint_darts:
+                    d, e = e, d
+                if e in endpoint_darts:
+                    current[d] = e[:-1]
+            for strand, swap in zip("ABC", choices):
+                darts = tuple(d for v in state.crossing_vertices for d in rot[v]
+                              if d.endswith("p") and labels[d] == strand)
+                ports = [current[d] for d in darts]
+                if swap:
+                    ports.reverse()
+                pairs.extend((d, f"{p}d") for d, p in zip(darts, ports))
+            return RotationState(
+                state.crossing_vertices, state.port_ids, state.strand_by_port,
+                state.direction_by_port, state.rotation, tuple(pairs),
+                state.strand_by_dart)
+
+        def canonical_cycle(cycle):
+            seq = tuple(cycle)
+            return min(seq[i:] + seq[:i] for i in range(len(seq)))
+
+        results = {}
+        for height in itertools.permutations("ABC"):
+            height_rank = {strand: i for i, strand in enumerate(height)}
+            over = tuple(
+                (v, min({dict(base.before.strand_by_dart)[d]
+                         for d in dict(base.before.rotation)[v]},
+                        key=height_rank.get))
+                for v in base.before.crossing_vertices)
+            by_sign = {}
+            for choices in itertools.product((0, 1), repeat=3):
+                before = reattach(base.before, choices)
+                after = reattach(base.after, choices)
+                signs_b = {
+                    v: _oriented_crossing_sign(before, v, dict(over)[v])
+                    for v in before.crossing_vertices}
+                signs_a = {
+                    v: _oriented_crossing_sign(after, v, dict(over)[v])
+                    for v in after.crossing_vertices}
+                self.assertEqual(signs_b, signs_a,
+                                 msg=f"height={height}, choices={choices}")
+                sign_vector = tuple(signs_b[v] for v in ("vAB", "vAC", "vBC"))
+                candidate = PlanarR3Certificate(
+                    before, after, tuple(height), over,
+                    tuple((v, signs_b[v]) for v in ("vAB", "vAC", "vBC")))
+                errors = validate_planar_r3(candidate)
+                self.assertEqual(errors, [],
+                                 msg=f"height={height}, choices={choices}: {errors}")
+                by_sign.setdefault(sign_vector, []).append(choices)
+            results[height] = by_sign
+        print("AH.7.651 height-order classification:", results)
+        self.assertEqual(len(results), 6)
+        for height, by_sign in results.items():
+            self.assertEqual(len(by_sign), 4, msg=f"height={height}")
+            self.assertEqual(sorted(len(v) for v in by_sign.values()),
+                             [2, 2, 2, 2], msg=f"height={height}")
+            self.assertTrue(all(
+                a * b * c == 1 for a, b, c in by_sign),
+                msg=f"height={height}")
+
 if __name__ == "__main__":
     unittest.main()

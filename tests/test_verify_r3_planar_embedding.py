@@ -86,5 +86,18 @@ class PlanarR3Tests(unittest.TestCase):
                                   cert.over_by_crossing, cert.sign_by_crossing)
         self.assertTrue(any("must change" in e for e in validate_planar_r3(bad)))
 
+    def test_each_strand_must_be_one_connected_path(self):
+        cert = fixture()
+        state = cert.before
+        pairs = [pair for pair in state.edge_pairs
+                 if not set(pair) <= {"aAB", "aAC", "aABp", "aACp", "pA0d", "pA1d"}]
+        pairs.extend((("aAB", "aABp"), ("aAC", "aACp"), ("pA0d", "pA1d")))
+        bad_state = RotationState(
+            state.crossing_vertices, state.port_ids, state.strand_by_port,
+            state.direction_by_port, state.rotation, tuple(pairs), state.strand_by_dart)
+        bad = PlanarR3Certificate(bad_state, cert.after, cert.height_order,
+                                  cert.over_by_crossing, cert.sign_by_crossing)
+        self.assertTrue(any("one connected path" in e for e in validate_planar_r3(bad)))
+
 if __name__ == "__main__":
     unittest.main()

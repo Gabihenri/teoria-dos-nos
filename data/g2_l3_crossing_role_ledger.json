@@ -1,0 +1,44 @@
+{
+  "source": {
+    "authors": ["Avishy Carmi", "Eliahu Cohen"],
+    "title": "On trivial Jones–Vassiliev polynomials",
+    "version": "arXiv:2606.22410v1",
+    "printed_pages": [45, 46],
+    "pdf_zero_based_pages": [44, 45],
+    "figure": "G2 exceptional collapse, L=3"
+  },
+  "parameters": {"L": 3, "s": ["+", "-"]},
+  "initial_crossings": {
+    "clasp": ["y0", "y0_prime", "y4", "y4_prime"],
+    "residual": ["z1", "z2", "z3"],
+    "signs": {"y0": "s", "y0_prime": "s", "y4": "s", "y4_prime": "s", "z1": "s", "z2": "s", "z3": "s"}
+  },
+  "moves": [
+    {"id": "M1", "type": "R3", "crossing": "z1", "location": "left residual end", "delta_crossings": 0, "role": "slide z1 across the left seed strand"},
+    {"id": "M2", "type": "R3", "crossing": "z3", "location": "right residual end", "delta_crossings": 0, "role": "slide z3 across the right seed strand"},
+    {"id": "M3", "type": "R1", "crossing": "z1", "location": "left end after M1", "delta_crossings": -1, "role": "remove the left terminal residual crossing"},
+    {"id": "M4", "type": "R1", "crossing": "z3", "location": "right end after M2", "delta_crossings": -1, "role": "remove the right terminal residual crossing"},
+    {"id": "M5", "type": "R2", "crossings": ["r_s", "r_minus_s"], "location": "residual twist disk", "delta_crossings": 2, "signs": ["s", "-s"], "role": "insert a canceling pair"}
+  ],
+  "states": [
+    {"id": "A", "after": [], "clasp_count": 4, "residual_count": 3, "total": 7, "residual_survivors": ["z1", "z2", "z3"]},
+    {"id": "B", "after": ["M1", "M2"], "clasp_count": 4, "residual_count": 3, "total": 7, "residual_survivors": ["z1", "z2", "z3"]},
+    {"id": "C", "after": ["M1", "M2", "M3", "M4"], "clasp_count": 4, "residual_count": 1, "total": 5, "residual_survivors": ["z2"]},
+    {"id": "D", "after": ["M1", "M2", "M3", "M4", "M5"], "clasp_count": 4, "residual_count": 3, "total": 7, "residual_survivors": ["z2", "r_s", "r_minus_s"]}
+  ],
+  "reindexing_audit": {
+    "textual_word": ["s", "s", "-s"],
+    "figure_word_L3": ["-s", "s", "s"],
+    "figure_word_is_reverse_of_textual_word": true,
+    "coordinate_direction_identified": false,
+    "interpretation": "The two printed orders are related by reversal of the three-entry list. This is consistent with opposite indexing directions, but the source excerpt does not explicitly identify which end is index 1 in both renderings."
+  },
+  "not_transcribed": [
+    "cyclic order of half-edges at each of the seven initial crossings",
+    "over-under pairs at each crossing",
+    "oriented arc connectivity between crossings and the four boundary ports",
+    "planar rotation system",
+    "PD code",
+    "explicit local disk embeddings for each R3, R1, and R2 support"
+  ]
+}

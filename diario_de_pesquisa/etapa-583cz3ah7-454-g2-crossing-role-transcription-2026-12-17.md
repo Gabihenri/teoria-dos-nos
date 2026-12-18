@@ -78,4 +78,6 @@ Assim, a etapa não certifica que o desenho inicial é o shadow de um mapa plana
 
 Fixar uma orientação do disco de plantio e um sentido (z_1\to z_3). A partir da imagem de alta resolução, desenhar cada um dos sete cruzamentos com quatro semiarcos rotulados e registrar a conectividade entre os cruzamentos e os portos. Se algum encontro não permitir decidir qual ramo passa por cima, mantê-lo como variável não determinada. Somente depois da transcrição do shadow e dos dados over/under construir o mapa planar decorado e gerar PD independente.
 
+**CI:** execução GitHub Actions `50191183938` concluída com `success`; verificador principal e seis testes `unittest` passaram.
+
 **Estado epistemológico:** papéis dos cruzamentos e contagem dos movimentos formalizados; ordem cíclica, over/under, shadow completo e PD continuam não certificados.

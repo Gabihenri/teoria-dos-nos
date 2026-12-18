@@ -1,0 +1,50 @@
+{
+  "source": {
+    "title": "On trivial Jones–Vassiliev polynomials",
+    "authors": ["Avishy Carmi", "Eliahu Cohen"],
+    "arxiv": "2606.22410v1",
+    "url": "https://arxiv.org/pdf/2606.22410v1",
+    "printed_pages": [45, 46],
+    "pdf_zero_based_pages": [44, 45],
+    "inspection": "direct visual inspection of the rendered source PDF pages"
+  },
+  "coordinate_convention": {
+    "image_size_reference": [1088, 1408],
+    "origin": "top-left",
+    "units": "normalized fractions of page width and height",
+    "precision": "coarse region bounds, not crossing-center coordinates",
+    "warning": "bounds are visual crops for locating regions only; they do not encode topology"
+  },
+  "page46_panels": [
+    {"id":"P1","row":1,"column":1,"role":"initial state","region":[0.11,0.15,0.44,0.34],"residual_label":"(s,s,s)","clasp_label":"[s,s;s,s]","visible_features":["two outer near-vertical strands with upward arrows","central three-crossing twist-like wave","left and right green circular support regions"],"crossing_ids_assigned":false},
+    {"id":"P2","row":1,"column":2,"role":"after two R3 moves","region":[0.52,0.15,0.42,0.34],"residual_label":"not repeated below panel","visible_features":["two outer near-vertical strands with upward arrows","central three-crossing twist-like wave","two green circular support regions at clasp neighborhoods"],"crossing_ids_assigned":false},
+    {"id":"P3","row":2,"column":1,"role":"input state for two R1 moves; repeats P2","region":[0.12,0.39,0.42,0.20],"residual_label":"not separately printed","visible_features":["same local drawing as P2 at source resolution","two green support regions"],"crossing_ids_assigned":false},
+    {"id":"P4","row":2,"column":2,"role":"after two R1 moves","region":[0.52,0.39,0.42,0.20],"residual_label":"one residual crossing remains in reduced central twist","visible_features":["left and right local curls simplified","central twist-like wave remains","two green support regions"],"crossing_ids_assigned":false},
+    {"id":"P5","row":3,"column":1,"role":"input state for R2 move; repeats P4","region":[0.12,0.59,0.42,0.22],"residual_label":"not separately printed","visible_features":["same local drawing as P4 at source resolution","two green support regions"],"crossing_ids_assigned":false},
+    {"id":"P6","row":3,"column":2,"role":"after R2 insertion","region":[0.50,0.59,0.45,0.24],"residual_label":"(-s,s,s)","clasp_label":"[s,s;s,s]","visible_features":["two outer near-vertical strands with upward arrows","restored three-crossing residual twist-like wave","no green support circles"],"crossing_ids_assigned":false}
+  ],
+  "page45_local_R3_patch": {
+    "region": [0.08,0.32,0.48,0.24],
+    "ports": [
+      {"label":"1","visual_location":"lower-left"},
+      {"label":"2","visual_location":"upper-left"},
+      {"label":"3","visual_location":"upper-right"},
+      {"label":"4","visual_location":"lower-right"}
+    ],
+    "clockwise_label_order_in_image": ["2","3","4","1"],
+    "counterclockwise_label_order_in_image": ["2","1","4","3"],
+    "scope": "labels around the boundary of the illustrated local R3 patch only",
+    "not_inferred": ["strand pairings at the ports","crossing over-under data","crossing signs","global crossing identities","global cyclic orders"]
+  },
+  "visual_conclusions": {
+    "panel_sequence": ["P1","P2","P3","P4","P5","P6"],
+    "moves": ["2xR3","2xR1","R2"],
+    "distinct_panel_states": 4,
+    "repeated_transition_inputs": ["P3 repeats P2","P5 repeats P4"],
+    "source_text_residual_words": ["(s,s,s)","(s)","(-s,s,s)"],
+    "source_figure_independently_transcribed_as_PD": false,
+    "planarity_certificate": false,
+    "over_under_readable_as_machine_data": false,
+    "crossing_center_coordinates_recorded": false
+  }
+}

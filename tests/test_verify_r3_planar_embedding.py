@@ -668,5 +668,47 @@ class PlanarR3Tests(unittest.TestCase):
         errors, _ = _inspect(bad_state, "edge-rewiring")
         self.assertTrue(any("different strand" in e for e in errors))
 
+
+    def test_enumerate_strand_preserving_port_attachments(self):
+        cert = fixture()
+        state = cert.before
+        base_pairs = [pair for pair in state.edge_pairs
+                      if not any(d.startswith("p") and d.endswith("d") for d in pair)]
+        terminal_darts = ("aABp", "aACp", "bABp", "bBCp", "cACp", "cBCp")
+        ports_by_strand = {
+            strand: tuple(p for p, label in state.strand_by_port if label == strand)
+            for strand in "ABC"
+        }
+        dart_by_strand = {
+            strand: tuple(d for d in terminal_darts
+                          if dict(state.strand_by_dart)[d] == strand)
+            for strand in "ABC"
+        }
+        accepted = []
+        rejected = 0
+        for choices in itertools.product((0, 1), repeat=3):
+            pairs = list(base_pairs)
+            for strand, swap in zip("ABC", choices):
+                ports = ports_by_strand[strand]
+                darts = dart_by_strand[strand]
+                assigned = ports[::-1] if swap else ports
+                pairs.extend((dart, f"{port}d") for dart, port in zip(darts, assigned))
+            candidate = RotationState(
+                state.crossing_vertices, state.port_ids, state.strand_by_port,
+                state.direction_by_port, state.rotation, tuple(pairs),
+                state.strand_by_dart)
+            errors, faces = _inspect(candidate, "attachment-enumeration")
+            if errors:
+                rejected += 1
+                continue
+            boundary = _boundary_order(candidate, faces)
+            self.assertIsNotNone(boundary)
+            self.assertEqual(set(boundary), set(candidate.port_ids))
+            accepted.append((choices, boundary))
+        self.assertEqual(len(accepted) + rejected, 8)
+        self.assertGreaterEqual(len(accepted), 1)
+        # The original attachment is among the enumerated configurations.
+        self.assertTrue(any(choices == (0, 0, 0) for choices, _ in accepted))
+
 if __name__ == "__main__":
     unittest.main()

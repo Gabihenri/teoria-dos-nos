@@ -339,6 +339,6 @@ A relação do produto dos sinais depende da paridade da permutação de altura.
 ]
 onde (pi) é a permutação que leva a ordem-base (A,B,C) à ordem de altura considerada, segundo a convenção de sinal usada no verificador.
 
-A primeira execução do teste falhou porque a asserção exigia produto (+1) para todas as ordens, extrapolando indevidamente o caso-base. A saída da enumeração mostrou a dependência pela paridade; a asserção foi corrigida para comparar com o sinal da permutação. A execução corrigida está em fila e ainda não foi homologada.
+A primeira execução do teste falhou porque a asserção exigia produto (+1) para todas as ordens, extrapolando indevidamente o caso-base. A saída da enumeração mostrou a dependência pela paridade; a asserção foi corrigida para comparar com o sinal da permutação. A execução corrigida foi homologada na CI `50204546581` (job `verify-r3`), com compilação e 39 testes aprovados.
 
 **Limite:** resultado restrito à fixture, às seis ordens totais de altura e às oito reanexações definidas no teste. Não é uma classificação de todos os diagramas R3, nem estabelece correspondência com a figura de G2.

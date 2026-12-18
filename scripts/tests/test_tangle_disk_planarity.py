@@ -4,6 +4,8 @@ from scripts.verify_oriented_tangle_transcription import (
     Crossing, OrientedArc, OrientedTangle,
 )
 from scripts.verify_tangle_disk_planarity import validate_disk_planarity
+from scripts.verify_oriented_tangle_transcription import ribbon_surface_invariants
+from scripts.tests.test_oriented_tangle_transcription import with_k5_ribbon_component
 
 
 def planar_star():
@@ -22,7 +24,15 @@ def planar_star():
 
 class TestTangleDiskPlanarity(unittest.TestCase):
     def test_accepts_planar_star_with_matching_boundary_order(self):
-        self.assertEqual(validate_disk_planarity(planar_star()), [])
+        tangle = planar_star()
+        self.assertEqual(validate_disk_planarity(tangle), [])
+        self.assertEqual(ribbon_surface_invariants(tangle)["genus"], 0)
+
+    def test_rejects_positive_genus_ribbon_component(self):
+        tangle = with_k5_ribbon_component()
+        self.assertEqual(ribbon_surface_invariants(tangle)["genus"], 2)
+        errors = validate_disk_planarity(tangle)
+        self.assertTrue(any("genus 2" in error for error in errors), errors)
 
     def test_rejects_rotation_incompatible_with_fixed_boundary_order(self):
         t = planar_star()

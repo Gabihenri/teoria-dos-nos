@@ -1,0 +1,25 @@
+name: Verify AH.7.373 Explicit Refinement Maps
+on:
+  push:
+    branches: [research/ah7-373-explicit-refinement-maps]
+    paths:
+      - "scripts/verify_stage583cz3ah7_370_oriented_cellular_sewing.py"
+      - "scripts/verify_stage583cz3ah7_371_common_boundary_subdivision.py"
+      - "scripts/verify_stage583cz3ah7_373_explicit_refinement_maps.py"
+      - "scripts/tests/test_stage583cz3ah7_373_explicit_refinement_maps.py"
+      - ".github/workflows/verify-ah7-373-explicit-refinement-maps.yml"
+      - "diario_de_pesquisa/etapa-583cz3ah7-373-explicit-refinement-maps-2026-12-17.md"
+permissions:
+  contents: read
+jobs:
+  explicit-refinement-maps:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python scripts/verify_stage583cz3ah7_373_explicit_refinement_maps.py
+      - run: |
+          python -m pip install pytest==9.2.0
+          pytest -q scripts/tests/test_stage583cz3ah7_373_explicit_refinement_maps.py

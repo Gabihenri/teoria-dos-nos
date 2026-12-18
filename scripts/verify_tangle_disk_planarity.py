@@ -25,7 +25,9 @@ def validate_disk_planarity(tangle: OrientedTangle) -> list[str]:
     At each port, choose the rotation (incoming boundary dart, outgoing
     boundary dart, tangle dart), so the boundary cycle is a distinguished face.
     For each connected component of the resulting orientable ribbon graph,
-    compute g=(2-V+E-F)/2 from the dart permutations.
+    compute g=(2-V+E-F)/2 from the dart permutations. The chosen port
+    rotations force the prescribed boundary cycle to be a face: this is a
+    construction invariant, not an additional independent planarity test.
     """
     base_errors = validate_tangle(tangle)
     if base_errors:
@@ -154,8 +156,10 @@ def validate_disk_planarity(tangle: OrientedTangle) -> list[str]:
                 f"component {root} has genus {genus}; disk-planar realization requires genus 0"
             )
 
-    # The prescribed boundary must itself be one complete face.
-    # A face cycle traverses one dart per boundary edge, not both darts.
+    # Consistency check for a face that is forced by the construction:
+    # phi(boundary_out[i]) = boundary_out[i+1]. A face cycle traverses
+    # one dart per boundary edge, not both darts. This check catches coding
+    # inconsistencies; it is not an independent obstruction on valid input.
     # With the chosen rotations, these are the darts directed along the
     # prescribed counter-clockwise boundary cycle.
     boundary_face_darts = set(boundary_out.values())

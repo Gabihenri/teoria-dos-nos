@@ -658,9 +658,9 @@ class PlanarR3Tests(unittest.TestCase):
         pairs = list(state.edge_pairs)
         # Replace the A-endpoint edge by a cross-strand connection,
         # retaining a matching with nine edges and 18 darts.
-        old = ("aABp", "pA0d")
-        pairs.remove(old)
-        pairs.append(("aABp", "pB0d"))
+        pairs.remove(("aABp", "pA0d"))
+        pairs.remove(("bABp", "pB0d"))
+        pairs.extend((("aABp", "pB0d"), ("bABp", "pA0d")))
         bad_state = RotationState(
             state.crossing_vertices, state.port_ids, state.strand_by_port,
             state.direction_by_port, state.rotation, tuple(pairs),

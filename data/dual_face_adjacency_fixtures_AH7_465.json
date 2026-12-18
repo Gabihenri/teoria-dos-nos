@@ -1,0 +1,35 @@
+{
+  "fixtures_are_synthetic": true,
+  "cases": [
+    {
+      "name": "same_dual_under_face_renaming",
+      "before": {"ports":["a","b","c","d"],"strands":[["a","c"],["b","d"]],"faces":["out","f1","f2","f3","hidden"],"boundary_face_by_interval":["f1","f2","f3","f1"],"external_face":"out","internal_edges":[["f1","f2"],["f2","f3"],["f3","hidden"],["hidden","f1"]]},
+      "after": {"ports":["a","b","c","d"],"strands":[["a","c"],["b","d"]],"faces":["outside","x","y","z","h"],"boundary_face_by_interval":["x","y","z","x"],"external_face":"outside","internal_edges":[["y","x"],["z","y"],["h","z"],["x","h"]]},
+      "expected": true
+    },
+    {
+      "name": "changed_internal_dual_adjacency",
+      "before": {"ports":["a","b","c","d"],"strands":[["a","c"],["b","d"]],"faces":["out","f1","f2","f3","hidden"],"boundary_face_by_interval":["f1","f2","f3","f1"],"external_face":"out","internal_edges":[["f1","f2"],["f2","f3"],["f3","hidden"],["hidden","f1"]]},
+      "after": {"ports":["a","b","c","d"],"strands":[["a","c"],["b","d"]],"faces":["out","f1","f2","f3","hidden"],"boundary_face_by_interval":["f1","f2","f3","f1"],"external_face":"out","internal_edges":[["f1","f3"],["f2","f3"],["f3","hidden"],["hidden","f1"]]},
+      "expected": false
+    },
+    {
+      "name": "parallel_dual_edges_are_counted",
+      "before": {"ports":["a","b","c","d"],"strands":[["a","c"],["b","d"]],"faces":["out","x","y"],"boundary_face_by_interval":["x","y","x","y"],"external_face":"out","internal_edges":[["x","y"],["x","y"]]},
+      "after": {"ports":["a","b","c","d"],"strands":[["a","c"],["b","d"]],"faces":["outside","u","v"],"boundary_face_by_interval":["u","v","u","v"],"external_face":"outside","internal_edges":[["u","v"],["u","v"]]},
+      "expected": true
+    },
+    {
+      "name": "different_multiplicity_rejected",
+      "before": {"ports":["a","b","c","d"],"strands":[["a","c"],["b","d"]],"faces":["out","x","y"],"boundary_face_by_interval":["x","y","x","y"],"external_face":"out","internal_edges":[["x","y"],["x","y"]]},
+      "after": {"ports":["a","b","c","d"],"strands":[["a","c"],["b","d"]],"faces":["outside","u","v"],"boundary_face_by_interval":["u","v","u","v"],"external_face":"outside","internal_edges":[["u","v"]]},
+      "expected": false
+    },
+    {
+      "name": "boundary_face_change_rejected",
+      "before": {"ports":["a","b","c","d"],"strands":[["a","c"],["b","d"]],"faces":["out","x","y"],"boundary_face_by_interval":["x","y","x","y"],"external_face":"out","internal_edges":[["x","y"]]},
+      "after": {"ports":["a","b","c","d"],"strands":[["a","c"],["b","d"]],"faces":["outside","u","v"],"boundary_face_by_interval":["u","u","v","v"],"external_face":"outside","internal_edges":[["u","v"]]},
+      "expected": false
+    }
+  ]
+}

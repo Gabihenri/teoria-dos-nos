@@ -160,3 +160,19 @@ Este teste verifica a reconstrução dos caminhos **dentro da estrutura combinat
 Commits dos testes: `ec499ee51f81c39a9708f8a3e042b7405a5569d7` (primeira versão) e `beaa7fad7c56613dab130eda544727b87b32113b` (assertivas refinadas).
 
 Status: teste publicado; CI a consultar. G2 continua não homologada nem refutada.
+
+
+## 12. AH.7.642 — invariância da ordem cíclica da fronteira sob reindexação
+
+Foi acrescentado teste que extrai a face comum dos seis portos por `_inspect` e `_boundary_order`, e então altera apenas a representação/ordem de armazenamento:
+
+- reverte a ordem das listas de crossings, portos, mapas e pares de arestas;
+- faz uma rotação cíclica dos quatro darts em cada crossing, sem reflexão;
+- preserva as incidências e a orientação combinatória subjacentes.
+
+O teste exige que a face externa continue identificável, que a sequência de portos permaneça a mesma até rotação cíclica (não reflexão) e que contenha exatamente os seis portos. A comparação é feita por equivalência cíclica orientada, não por igualdade literal de tuplas.
+
+**Escopo:** invariância da extração da fronteira sob mudanças de armazenamento na fixture. Não é uma reconstrução independente da face a partir de dados geométricos, nem prova que a fronteira desenhada no artigo coincide com a fixture. Também não prova isotopia relativa à fronteira.
+
+Commit do teste: `8bcf02b66e36d04df9c382c958c0695a9fc48320`.
+Status: teste publicado; CI a consultar. G2 continua não homologada nem refutada.

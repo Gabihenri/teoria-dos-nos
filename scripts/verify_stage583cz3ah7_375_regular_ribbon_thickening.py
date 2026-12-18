@@ -76,7 +76,7 @@ def triangulate_ribbon_patch(vertex_cycles, edge_pairs):
         ol, or_ = dart_ends[opposite]
         band_center = ("band_center", dart, opposite)
         vertices.add(band_center)
-        rectangle_cycle = (dl, dr, or_, ol)
+        rectangle_cycle = (dl, dr, ol, or_)
         for i, corner in enumerate(rectangle_cycle):
             nxt = rectangle_cycle[(i + 1) % 4]
             edges.add(_edge(corner, nxt))

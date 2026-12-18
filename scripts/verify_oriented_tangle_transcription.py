@@ -355,6 +355,94 @@ def combinatorial_isomorphic(
     return _canonical_diagram_encoding(initial) == _canonical_diagram_encoding(final)
 
 
+def ribbon_surface_invariants(tangle: OrientedTangle) -> dict[str, int]:
+    """Compute invariants of the orientable ribbon surface thickening the map.
+
+    Crossing rotations give the vertex permutation sigma; each oriented arc
+    gives an unoriented edge involution alpha on its two endpoint-darts.
+    Boundary cycles are cycles of sigma composed with alpha. The thickened
+    surface deformation-retracts to the graph, so chi = V-E and
+    chi = 2*c - 2*g - b. This is a genus invariant of the supplied rotation
+    system, not a certificate of an embedding in a disk with the prescribed
+    outer boundary order.
+    """
+    errors = validate_tangle(tangle)
+    if errors:
+        raise ValueError("invalid tangle: " + "; ".join(errors))
+
+    crossing_by_halfedge: dict[str, str] = {}
+    sigma: dict[Endpoint, Endpoint] = {}
+    vertices: set[tuple[str, str]] = set()
+    for crossing in tangle.crossings:
+        vertex = ("crossing", crossing.crossing_id)
+        vertices.add(vertex)
+        order = crossing.cyclic_order
+        for i, halfedge in enumerate(order):
+            crossing_by_halfedge[halfedge] = crossing.crossing_id
+            sigma[("crossing", halfedge)] = ("crossing", order[(i + 1) % 4])
+    for port in tangle.boundary_order:
+        vertex = ("port", port)
+        vertices.add(vertex)
+        dart = ("port", port)
+        sigma[dart] = dart
+
+    alpha: dict[Endpoint, Endpoint] = {}
+    parent = {vertex: vertex for vertex in vertices}
+
+    def find(vertex):
+        while parent[vertex] != vertex:
+            parent[vertex] = parent[parent[vertex]]
+            vertex = parent[vertex]
+        return vertex
+
+    def union(left, right):
+        left_root, right_root = find(left), find(right)
+        if left_root != right_root:
+            parent[right_root] = left_root
+
+    def endpoint_vertex(endpoint: Endpoint) -> tuple[str, str]:
+        kind, label = endpoint
+        if kind == "port":
+            return ("port", label)
+        return ("crossing", crossing_by_halfedge[label])
+
+    for arc in tangle.arcs:
+        alpha[arc.source] = arc.target
+        alpha[arc.target] = arc.source
+        union(endpoint_vertex(arc.source), endpoint_vertex(arc.target))
+
+    # phi = sigma o alpha. Every endpoint-dart belongs to exactly one cycle.
+    phi = {dart: sigma[alpha[dart]] for dart in alpha}
+    unseen = set(phi)
+    boundary_cycles = 0
+    while unseen:
+        boundary_cycles += 1
+        start = next(iter(unseen))
+        current = start
+        while current in unseen:
+            unseen.remove(current)
+            current = phi[current]
+        if current != start:
+            raise ValueError("rotation/edge permutations do not form disjoint cycles")
+
+    vertex_count = len(vertices)
+    edge_count = len(tangle.arcs)
+    component_count = len({find(vertex) for vertex in vertices})
+    euler_characteristic = vertex_count - edge_count
+    genus_numerator = 2 * component_count - boundary_cycles - euler_characteristic
+    if genus_numerator < 0 or genus_numerator % 2:
+        raise ValueError("rotation system does not yield a valid orientable ribbon-surface genus")
+    genus = genus_numerator // 2
+    return {
+        "vertices": vertex_count,
+        "edges": edge_count,
+        "boundary_cycles": boundary_cycles,
+        "components": component_count,
+        "euler_characteristic": euler_characteristic,
+        "genus": genus,
+    }
+
+
 def relative_boundary_errors(
     initial: OrientedTangle, final: OrientedTangle
 ) -> list[str]:

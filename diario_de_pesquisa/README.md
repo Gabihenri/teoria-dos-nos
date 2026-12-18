@@ -1,3 +1,4 @@
+- [Etapa 583-CZ.3-AH.7.374 — auditoria de regularidade das patches ribbon — 17/12/2026](etapa-583cz3ah7-374-ribbon-regularity-audit-2026-12-17.md) — distingue regularidade do grafo-espinha e das fronteiras; CI pendente.
 - [Etapa 583-CZ.3-AH.7.373 — mapas explícitos entre refinamentos de fronteira — 17/12/2026](etapa-583cz3ah7-373-explicit-refinement-maps-2026-12-17.md) — morfismos por caminhos de arestas para refinamento comum; CI aprovada (13 testes).
 - [Etapa 583-CZ.3-AH.7.372 — invariância topológica sob refinamentos comuns — 17/12/2026](etapa-583cz3ah7-372-subdivision-invariance-2026-12-17.md) — testa múltiplos comuns além do MMC mínimo; invariância de χ, fronteiras e gênero; CI aprovada (16 testes).
 - [Etapa 583-CZ.3-AH.7.371 — subdivisão combinatória comum de fronteiras — 17/12/2026](etapa-583cz3ah7-371-common-boundary-subdivision-2026-12-17.md) — `N=lcm(n,m)`; compatibiliza fronteiras de comprimentos distintos; CI aprovada (7 testes).

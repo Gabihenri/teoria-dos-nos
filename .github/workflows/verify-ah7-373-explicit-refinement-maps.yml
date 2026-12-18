@@ -1,4 +1,5 @@
 name: Verify AH.7.373 Explicit Refinement Maps
+# Trigger after the vertex-map and boundary-continuity corrections.
 on:
   push:
     branches: [research/ah7-373-explicit-refinement-maps]

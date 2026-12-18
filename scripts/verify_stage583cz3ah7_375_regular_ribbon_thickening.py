@@ -64,20 +64,24 @@ def triangulate_ribbon_patch(vertex_cycles, edge_pairs):
             triangles.add(_triangle(center, left, right))
             triangles.add(_triangle(center, right, next_left))
 
-    # Each edge band is a rectangle. The attaching interval at the opposite
-    # end is reversed, as required for an orientable untwisted band.
+    # Each band is a rectangle. Its attaching intervals are the dart
+    # edges; its two long sides are new boundary edges. A fresh center
+    # vertex and four triangles avoid choosing a diagonal that could
+    # coincide with an existing boundary edge in a loop-band case.
     for dart, opposite in alpha.items():
         if repr(dart) > repr(opposite):
             continue
         vi, vj = dart_vertex[dart], dart_vertex[opposite]
         dl, dr = dart_ends[dart]
         ol, or_ = dart_ends[opposite]
-        # Rectangle boundary: dl--dr (first attachment), dr--ol,
-        # ol--or_ (second attachment), or_--dl. Its diagonal is dr--or_.
-        # This reversed endpoint matching is the orientable band gluing.
-        edges.update((_edge(dr, ol), _edge(or_, dl), _edge(dr, or_)))
-        triangles.add(_triangle(dl, dr, or_))
-        triangles.add(_triangle(dr, ol, or_))
+        band_center = ("band_center", dart, opposite)
+        vertices.add(band_center)
+        rectangle_cycle = (dl, dr, or_, ol)
+        for i, corner in enumerate(rectangle_cycle):
+            nxt = rectangle_cycle[(i + 1) % 4]
+            edges.add(_edge(corner, nxt))
+            edges.add(_edge(band_center, corner))
+            triangles.add(_triangle(band_center, corner, nxt))
 
     # Recompute exact edge incidence from all triangles.
     incidence = Counter()

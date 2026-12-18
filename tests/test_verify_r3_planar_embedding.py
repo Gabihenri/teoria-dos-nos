@@ -2,7 +2,7 @@ import unittest
 import itertools
 import math
 from scripts.verify_r3_planar_embedding import (
-    RotationState, PlanarR3Certificate, validate_planar_r3, _crossing_order_along_strand, _oriented_crossing_sign, _determinant_sign_from_cyclic_order, _forward_dart_at_crossings,
+    RotationState, PlanarR3Certificate, validate_planar_r3, _crossing_order_along_strand, _oriented_crossing_sign, _determinant_sign_from_cyclic_order, _forward_dart_at_crossings, _inspect, _boundary_order,
 )
 
 def make_state(swapped=False):
@@ -556,6 +556,39 @@ class PlanarR3Tests(unittest.TestCase):
             self.assertEqual(
                 _crossing_order_along_strand(cert.before, strand),
                 tuple(reversed(_crossing_order_along_strand(cert.after, strand))))
+
+
+    def test_boundary_port_cycle_is_independent_of_storage_order(self):
+        cert = fixture()
+
+        def boundary(state):
+            errors, faces = _inspect(state, "test")
+            self.assertEqual(errors, [])
+            return _boundary_order(state, faces)
+
+        def permute_storage(state):
+            return RotationState(
+                tuple(reversed(state.crossing_vertices)),
+                tuple(reversed(state.port_ids)),
+                tuple(reversed(state.strand_by_port)),
+                tuple(reversed(state.direction_by_port)),
+                tuple((v, tuple(ds[1:] + ds[:1]) if len(ds) == 4 else ds)
+                      for v, ds in reversed(state.rotation)),
+                tuple(reversed(state.edge_pairs)),
+                tuple(reversed(state.strand_by_dart)))
+
+        for state in (cert.before, cert.after):
+            original = boundary(state)
+            permuted = boundary(permute_storage(state))
+            self.assertIsNotNone(original)
+            self.assertIsNotNone(permuted)
+
+            def same_oriented_cycle(x, y):
+                return len(x) == len(y) and any(
+                    x == y[i:] + y[:i] for i in range(len(y)))
+
+            self.assertTrue(same_oriented_cycle(original, permuted))
+            self.assertEqual(set(original), set(state.port_ids))
 
 if __name__ == "__main__":
     unittest.main()

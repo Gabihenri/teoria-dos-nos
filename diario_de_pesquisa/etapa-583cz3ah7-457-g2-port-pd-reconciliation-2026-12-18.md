@@ -60,3 +60,8 @@ Retomar a fonte gráfica sem tratar o PD como verdade. Produzir uma folha de evi
 A primeira execução GitHub Actions (`50192203745`) falhou antes de executar os testes porque o script chamado diretamente não encontrava o namespace `scripts` no `sys.path`. O caminho raiz do repositório foi então inserido explicitamente antes da importação do verificador de bracket existente (commit `9ccd5d3e851ad800f3f8cfaec329ae7a9cce76c6`).
 
 A reconciliação e a segunda soma de estados foram executadas em ambiente Python independente durante a auditoria: as rotações e os pares understrand coincidiram nos três estados; os brackets obtidos foram exatamente os três polinômios esperados, com spans 20, 20 e 4 conforme os estados. **A execução GitHub Actions sobre o commit corrigido ainda não apareceu no histórico consultado; portanto, a CI permanece pendente, não aprovada.**
+
+
+## 8. CI final aprovada
+
+A execução corrigida `50192471435`, no commit `7da1f906e7078f8fb6104aa32fa2926468891596`, concluiu com `success`: verificador e sete testes passaram. A execução anterior `50192363720` identificou um segundo defeito, agora corrigido: o módulo de teste importava o nome de arquivo errado (`verify_g2_l3_external_pd_reconciliation` em vez de `verify_g2_external_pd_reconciliation`). O histórico preserva ambas as falhas e suas correções. A CI aprova a reconciliação computacional, não a leitura independente da figura.

@@ -25,4 +25,4 @@ Testar a construção de espinha e o certificado de colapso relativo de AH.7.376
 
 A extensão cobre duas famílias adicionais finitas. Não constitui classificação de todos os sistemas de rotação nem prova universal de colapsabilidade relativa. Os exemplos precisam passar na CI antes de serem considerados certificados.
 
-**Estado:** ampliação de testes submetida; CI pendente.
+**Estado:** HOMOLOGADA na CI GitHub Actions `50189579420`. Verificador principal aprovado; suíte: 9 testes passaram em 0,30 s. Bouquet com dois laços e grafo theta preservaram posto de ciclo 2, com sequência de colapsos reproduzida.

@@ -1,0 +1,10 @@
+{
+  "fixtures_are_synthetic": true,
+  "cases": [
+    {"name":"positive_local_crossing","crossing":{"id":"x1","cyclic_darts":["a","b","c","d"],"over_darts":["a","c"],"under_darts":["b","d"],"over_outgoing":"a","under_outgoing":"b","sign":1},"expected":true},
+    {"name":"negative_local_crossing","crossing":{"id":"x2","cyclic_darts":["a","b","c","d"],"over_darts":["a","c"],"under_darts":["b","d"],"over_outgoing":"a","under_outgoing":"d","sign":-1},"expected":true},
+    {"name":"wrong_declared_sign","crossing":{"id":"x3","cyclic_darts":["a","b","c","d"],"over_darts":["a","c"],"under_darts":["b","d"],"over_outgoing":"a","under_outgoing":"b","sign":-1},"expected":false},
+    {"name":"non_opposite_strands","crossing":{"id":"x4","cyclic_darts":["a","b","c","d"],"over_darts":["a","b"],"under_darts":["c","d"],"over_outgoing":"a","under_outgoing":"c","sign":1},"expected":false},
+    {"name":"over_under_partition_failure","crossing":{"id":"x5","cyclic_darts":["a","b","c","d"],"over_darts":["a","c"],"under_darts":["b","c"],"over_outgoing":"a","under_outgoing":"b","sign":1},"expected":false}
+  ]
+}

@@ -39,8 +39,8 @@
           "y3"
         ],
         "over_outgoing": "y0",
-        "under_outgoing": "y1",
-        "sign": 1
+        "under_outgoing": "y3",
+        "sign": -1
       }
     ],
     "arcs": [
@@ -74,14 +74,14 @@
         },
         "target": {
           "crossing_id": "Y",
-          "dart_id": "y3"
+          "dart_id": "y1"
         }
       },
       {
         "id": "e4",
         "source": {
           "crossing_id": "Y",
-          "dart_id": "y1"
+          "dart_id": "y3"
         },
         "target": {
           "crossing_id": "X",

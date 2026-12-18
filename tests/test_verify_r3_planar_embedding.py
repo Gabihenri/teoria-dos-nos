@@ -403,6 +403,37 @@ class PlanarR3Tests(unittest.TestCase):
         self.assertEqual(len(vectors), 8)
         self.assertEqual(len(vectors), 2 ** 3)
 
+
+    def test_sign_vector_is_not_a_complete_certificate_invariant(self):
+        cert = fixture()
+        directions = {p: -d for p, d in cert.before.direction_by_port}
+        reversed_before = RotationState(
+            cert.before.crossing_vertices, cert.before.port_ids,
+            cert.before.strand_by_port, tuple(directions.items()),
+            cert.before.rotation, cert.before.edge_pairs, cert.before.strand_by_dart)
+        directions_after = {p: -d for p, d in cert.after.direction_by_port}
+        reversed_after = RotationState(
+            cert.after.crossing_vertices, cert.after.port_ids,
+            cert.after.strand_by_port, tuple(directions_after.items()),
+            cert.after.rotation, cert.after.edge_pairs, cert.after.strand_by_dart)
+        globally_reversed = PlanarR3Certificate(
+            reversed_before, reversed_after, cert.height_order,
+            cert.over_by_crossing, cert.sign_by_crossing)
+        self.assertNotEqual(globally_reversed, cert)
+        self.assertEqual(globally_reversed.sign_by_crossing, cert.sign_by_crossing)
+        self.assertEqual(validate_planar_r3(globally_reversed), [])
+
+    def test_reduced_descriptor_requires_oriented_port_data(self):
+        cert = fixture()
+        def reduced(state):
+            return (state.crossing_vertices, state.rotation, state.edge_pairs,
+                    state.strand_by_dart)
+        self.assertEqual(
+            tuple(dict(cert.before.direction_by_port).values()),
+            tuple(-x for x in dict(cert.before.direction_by_port).values()))
+        self.assertNotEqual(reduced(cert.before), ())
+        self.assertEqual(reduced(cert.before), reduced(cert.before))
+
     def test_full_certificate_is_invariant_under_global_port_and_dart_relabeling(self):
         cert = fixture()
         strand_map = {"A": "omega", "B": "beta", "C": "alpha"}

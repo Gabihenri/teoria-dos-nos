@@ -292,3 +292,31 @@ As outras seis escolhas preservam os sinais entre `before` e `after`, mas altera
 **Conclusão delimitada:** na enumeração de oito anexações pareadas, exigir simultaneamente os sinais orientados declarados reduz oito configurações a duas, que pertencem à mesma classe de fronteira. Isso não prova unicidade fora dessa família finita, nem valida a transcrição da figura publicada.
 
 CI aprovada: execução `50203912613`, compilação e 36 testes concluídos com sucesso.
+
+
+## 20. AH.7.650 — classificação dos vetores de sinais realizáveis
+
+A enumeração foi generalizada: em cada uma das oito escolhas de anexação, calculou-se o vetor de sinais orientados `(vAB,vAC,vBC)), atribuiu-se esse vetor ao certificado e executou-se `validate_planar_r3`.
+
+Resultado exato na família finita testada:
+
+| Vetor `(AB, AC, BC)` | Anexações | Certificados válidos | Ordem de fronteira |
+|---|---:|---:|---|
+| `(+,+,+)` | 2 | 2 | `A0,B0,C0,A1,B1,C1` |
+| `(+,-,-)` | 2 | 2 | `A0,B0,C1,A1,B1,C0` |
+| `(-,+,-)` | 2 | 2 | `A0,B1,C0,A1,B0,C1` |
+| `(-,-,+)` | 2 | 2 | `A0,B1,C1,A1,B0,C0` |
+
+As sequências estão escritas até rotação cíclica. Os oito candidatos passaram pelo certificado completo quando cada candidato recebeu seu próprio vetor calculado; em cada linha, as duas escolhas de anexação têm a mesma ordem de fronteira.
+
+**Restrição de paridade observada e explicada nesta família:** somente vetores com produto dos três sinais igual a (+1) aparecem:
+[
+arepsilon_{AB}arepsilon_{AC}arepsilon_{BC}=+1.
+]
+A partir da configuração-base ((+,+,+)), inverter a anexação de uma strand troca os sinais exatamente nos dois crossings incidentes a ela. Cada inversão, portanto, preserva o produto dos três sinais. As três escolhas binárias geram precisamente os quatro vetores da tabela, cada um duas vezes. Esta é uma derivação para a fixture e para a regra de reanexação implementada, não um teorema sobre quaisquer diagramas de Reidemeister III.
+
+A classificação associa, nesta enumeração, cada um dos quatro vetores realizáveis a uma única classe de fronteira orientada (e também não orientada). Assim, sinais e fronteira não são parâmetros independentes nesta família.
+
+Limites: enumeração das oito reanexações pareadas, rotação local e dados de altura fixos. Não cobre outras rotações, ordens de altura, topologias de disco ou transcrições possíveis da figura de G2. Não demonstra isotopia relativa à fronteira nem a validade geométrica da figura original.
+
+CI aprovada: execução `50204093045`, compilação e 37 testes concluídos com sucesso.

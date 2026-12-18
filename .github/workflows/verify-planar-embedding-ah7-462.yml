@@ -1,0 +1,28 @@
+name: Verify planar embedding and face walks AH.7.462
+on:
+  push:
+    branches: [research/ah7-462-planar-embedding-faces]
+    paths:
+      - "data/planar_embedding_fixtures_AH7_462.json"
+      - "scripts/verify_planar_embedding_AH7_462.py"
+      - "scripts/tests/test_planar_embedding_AH7_462.py"
+      - ".github/workflows/verify-planar-embedding-ah7-462.yml"
+  pull_request:
+    paths:
+      - "data/planar_embedding_fixtures_AH7_462.json"
+      - "scripts/verify_planar_embedding_AH7_462.py"
+      - "scripts/tests/test_planar_embedding_AH7_462.py"
+      - ".github/workflows/verify-planar-embedding-ah7-462.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  planar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python scripts/verify_planar_embedding_AH7_462.py
+      - run: python -m unittest scripts.tests.test_planar_embedding_AH7_462 -v

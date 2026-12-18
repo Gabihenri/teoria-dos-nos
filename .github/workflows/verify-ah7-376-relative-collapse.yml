@@ -1,0 +1,25 @@
+name: Verify AH.7.376 Relative Collapse
+on:
+  push:
+    branches: [research/ah7-376-relative-collapse-to-ribbon-spine]
+    paths:
+      - "scripts/verify_stage583cz3ah7_367_ribbon_patch_boundaries.py"
+      - "scripts/verify_stage583cz3ah7_375_regular_ribbon_thickening.py"
+      - "scripts/verify_stage583cz3ah7_376_relative_collapse_to_ribbon_spine.py"
+      - "scripts/tests/test_stage583cz3ah7_376_relative_collapse_to_ribbon_spine.py"
+      - ".github/workflows/verify-ah7-376-relative-collapse.yml"
+      - "diario_de_pesquisa/etapa-583cz3ah7-376-relative-collapse-to-ribbon-spine-2026-12-18.md"
+permissions:
+  contents: read
+jobs:
+  relative-collapse:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python scripts/verify_stage583cz3ah7_376_relative_collapse_to_ribbon_spine.py
+      - run: |
+          python -m pip install pytest==9.2.0
+          pytest -q scripts/tests/test_stage583cz3ah7_376_relative_collapse_to_ribbon_spine.py

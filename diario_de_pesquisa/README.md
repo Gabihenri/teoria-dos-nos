@@ -1,3 +1,4 @@
+- [Etapa 583-CZ.3-AH.7.376 — colapso simplicial relativo ao grafo ribbon — 18/12/2026](etapa-583cz3ah7-376-relative-collapse-to-ribbon-spine-2026-12-18.md) — sequência de colapsos elementares e reprodução do certificado; CI pendente.
 - [Etapa 583-CZ.3-AH.7.375 — triangulação regular do espessamento ribbon — 18/12/2026](etapa-583cz3ah7-375-regular-ribbon-thickening-2026-12-18.md) — discos de vértices e bandas triangulados por leques; HOMOLOGADA — CI 50189281221, 8 testes aprovados.
 - [Etapa 583-CZ.3-AH.7.374 — auditoria de regularidade das patches ribbon — 17/12/2026](etapa-583cz3ah7-374-ribbon-regularity-audit-2026-12-17.md) — distingue regularidade do grafo-espinha e das fronteiras; CI aprovada (8 testes).
 - [Etapa 583-CZ.3-AH.7.373 — mapas explícitos entre refinamentos de fronteira — 17/12/2026](etapa-583cz3ah7-373-explicit-refinement-maps-2026-12-17.md) — morfismos por caminhos de arestas para refinamento comum; CI aprovada (13 testes).

@@ -1,0 +1,28 @@
+name: Verify G2 L3 crossing-role ledger
+on:
+  push:
+    branches: [research/ah7-454-g2-crossing-role-transcription]
+    paths:
+      - "data/g2_l3_crossing_role_ledger.json"
+      - "scripts/verify_g2_l3_crossing_role_ledger.py"
+      - "scripts/tests/test_g2_l3_crossing_role_ledger.py"
+      - ".github/workflows/verify-g2-l3-crossing-role-ledger.yml"
+  pull_request:
+    paths:
+      - "data/g2_l3_crossing_role_ledger.json"
+      - "scripts/verify_g2_l3_crossing_role_ledger.py"
+      - "scripts/tests/test_g2_l3_crossing_role_ledger.py"
+      - ".github/workflows/verify-g2-l3-crossing-role-ledger.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  crossing-role-ledger:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python scripts/verify_g2_l3_crossing_role_ledger.py
+      - run: python -m unittest scripts.tests.test_g2_l3_crossing_role_ledger -v

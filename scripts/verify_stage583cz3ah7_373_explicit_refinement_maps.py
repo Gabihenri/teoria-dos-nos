@@ -22,12 +22,17 @@ def _walk_vertices(surface, walk):
     if not walk:
         raise ValueError("cell boundary walk cannot be empty")
     vertices = []
+    first_start = None
+    previous_end = None
     for dart in walk:
         start, end = _oriented_endpoints(surface, dart)
-        if vertices and vertices[-1] != start:
+        if previous_end is not None and previous_end != start:
             raise ValueError("cell boundary walk is not endpoint-contiguous")
+        if first_start is None:
+            first_start = start
         vertices.append(start)
-    if _oriented_endpoints(surface, walk[-1])[1] != _oriented_endpoints(surface, walk[0])[0]:
+        previous_end = end
+    if previous_end != first_start:
         raise ValueError("cell boundary walk is not closed")
     return vertices
 

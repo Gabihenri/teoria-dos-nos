@@ -47,3 +47,8 @@ O verificador não certifica planaridade, isotopia ou a correspondência figura�
 ## 6. Próxima etapa AH.7.459
 
 Não continuar tentando extrair crossing IDs de um raster esquemático sem suporte. A próxima via de maior valor é uma auditoria documental da proveniência: obter a versão-fonte vetorial/TeX da figura ou confirmação dos autores sobre os diagramas intermediários e o mapa de crossings. Em paralelo, formalizar qual dado mínimo de embedding permitiria decidir se o ledger externo corresponde ao desenho. Não promover a objeção a refutação enquanto a correspondência não for confirmada.
+
+
+## 7. CI e correção adversarial
+
+A primeira execução (`50192785676`) passou no verificador principal, mas falhou em um teste adversarial: o validador ainda aceitava a remoção da proibição explícita de inferir identidades globais a partir dos portos locais. Corrigimos o verificador para exigir exatamente a lista completa de inferências proibidas. A execução seguinte (`50192807359`) concluiu com sucesso; a execução mais recente sobre o HEAD documental (`50192822160`) também concluiu com sucesso. Cinco testes passaram. A CI valida a integridade do inventário e suas barreiras de inferência, não a geometria dos diagramas.

@@ -40,6 +40,8 @@ def validate_family_parameter(lam: float) -> list[str]:
         return errors
     if len(set(pos.values())) != 3:
         errors.append("the three pairwise projected crossings must be distinct")
+    if not all(-1.0 < pos[pair] < 1.0 for pair in ("AC", "BC")):
+        errors.append("AC and BC crossings must lie in the interior of the parameter interval")
     if lam > 0 and not (pos["AB"] < pos["AC"] < pos["BC"]):
         errors.append("for lambda>0 the crossing order must be AB, AC, BC")
     if lam < 0 and not (pos["BC"] < pos["AC"] < pos["AB"]):
@@ -51,9 +53,10 @@ def validate_family_parameter(lam: float) -> list[str]:
             errors.append("AC crossing is not transverse")
         if pair == "BC" and abs(slope_c - 1.0) < 1e-12:
             errors.append("BC crossing is not transverse")
-    if any(abs(y) > 3.0 for strand in endpoint_coordinates().values()
-           for _, y in strand):
-        errors.append("an endpoint lies outside the fixed rectangular disk")
+    # For every x in [-1,1], |2x-lambda(1-x^2)| <= 2+|lambda| < 9/4 < 3.
+    # A and B also stay strictly within the same vertical bounds.
+    if 2.0 + abs(lam) >= 3.0:
+        errors.append("the projected arcs must remain inside the fixed rectangle")
     return errors
 
 

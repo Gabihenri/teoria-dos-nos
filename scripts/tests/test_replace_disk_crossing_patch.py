@@ -81,7 +81,7 @@ class TestReplaceDiskCrossingPatch(unittest.TestCase):
         crossings, arcs = tree_patch()
         result = replace_disk_crossing_patch(original, ("c1",), crossings, arcs, ("a", "i"))
         self.assertIsNone(result.tangle)
-        self.assertIn("different attachment counts", " ".join(result.errors))
+        self.assertIn("boundary attachment counts differ", " ".join(result.errors))
 
     def test_rejects_anchor_not_on_computed_boundaries(self):
         result = replace_disk_crossing_patch(
@@ -90,7 +90,7 @@ class TestReplaceDiskCrossingPatch(unittest.TestCase):
             (), ("missing", "e"),
         )
         self.assertIsNone(result.tangle)
-        self.assertIn("attachment anchor", " ".join(result.errors))
+        self.assertIn("anchor is not on both computed boundary cycles", " ".join(result.errors))
 
     def test_rejects_reused_internal_halfedge(self):
         crossings, _ = tree_patch()

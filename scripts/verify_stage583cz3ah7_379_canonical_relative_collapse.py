@@ -224,7 +224,7 @@ def fixtures():
                                 [("a","b"),("c","d"),("e","f")]),
         "theta_four_edges": ([( "a","b","c","d"),("e","f","g","h")],
                              [("a","e"),("b","f"),("c","g"),("d","h")]),
-        "high_valence_tree": ([( "a","b","c","d","e"),("f",),("g",),("h",),("i",)],
+        "high_valence_tree": ([( "a","b","c","d"),("f",),("g",),("h",),("i",)],
                               [("a","f"),("b","g"),("c","h"),("d","i")]),
         "bridge_with_loop": ([( "a","b","c"),("d",)], [("a","d"),("b","c")]),
         "genus_one_torus_with_one_boundary": ([( "a","b","c","d")],

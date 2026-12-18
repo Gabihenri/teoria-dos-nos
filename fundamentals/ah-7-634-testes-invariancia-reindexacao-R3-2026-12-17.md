@@ -255,4 +255,4 @@ Cada uma das quatro classes aparece duas vezes entre as oito escolhas de permuta
 
 **Limitações importantes:** (i) o universo examinado contém somente as oito permutações internas de portos por strand; (ii) `direction_by_port` foi mantido fixo, mas o verificador atual não certifica uma compatibilidade geométrica adicional entre essa orientação declarada e a anexação terminal; (iii) não se provou equivalência ou não equivalência por isotopia relativa à fronteira; (iv) nada disso demonstra que alguma configuração alternativa corresponda à figura de Carmi–Cohen ou valida G2. Trata-se de resultado combinatório sobre a fixture e o validador implementado.
 
-Commits de classificação: `d6a8a43a238909481594605d9e847880bec0ac56`; asserts de regressão `174c544c7bffdd0bad64f1c933a1948eb6208823`. CI da classificação pendente no momento da redação.
+Commits de classificação: `d6a8a43a238909481594605d9e847880bec0ac56`; asserts de regressão `174c544c7bffdd0bad64f1c933a1948eb6208823`. CI aprovada: execução `50203483834`, compilação concluída e 34 testes aprovados.

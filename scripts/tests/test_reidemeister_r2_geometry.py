@@ -3,6 +3,8 @@ from fractions import Fraction as F
 
 from scripts.verify_reidemeister_r2_geometry import (
     R2DiskCertificate,
+    r2_crossing_determinant_signs,
+    r2_disk_certificate_crossings,
     r2_disk_certificate_errors,
 )
 
@@ -41,6 +43,8 @@ class TestExactR2DiskGeometry(unittest.TestCase):
     def test_accepts_rational_r2_bigon(self):
         cert = valid_certificate()
         self.assertEqual(r2_disk_certificate_errors(cert), [])
+        self.assertEqual(r2_disk_certificate_crossings(cert), ((F(-3, 2), F(0)), (F(3, 2), F(0))))
+        self.assertEqual(r2_crossing_determinant_signs(cert), (1, -1))
 
     def test_rejects_mutual_crossing_before_move(self):
         cert = valid_certificate()

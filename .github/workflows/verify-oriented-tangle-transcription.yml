@@ -4,6 +4,10 @@ on:
     paths:
       - 'scripts/verify_oriented_tangle_transcription.py'
       - 'scripts/tests/test_oriented_tangle_transcription.py'
+      - 'scripts/patch_boundary_cycles.py'
+      - 'scripts/tests/test_patch_boundary_cycles.py'
+      - 'scripts/replace_crossing_patch.py'
+      - 'scripts/tests/test_replace_crossing_patch.py'
       - 'scripts/verify_reidemeister_candidates.py'
       - 'scripts/tests/test_reidemeister_candidates.py'
       - 'scripts/verify_reidemeister_patch.py'
@@ -12,6 +16,8 @@ on:
       - 'scripts/tests/test_reidemeister_r1.py'
       - 'scripts/oriented_crossing.py'
       - 'scripts/tests/test_oriented_crossing.py'
+      - 'scripts/patch_boundary_cycles.py'
+      - 'scripts/tests/test_patch_boundary_cycles.py'
       - 'scripts/replace_crossing_patch.py'
       - 'scripts/tests/test_replace_crossing_patch.py'
       - 'scripts/verify_reidemeister_r1_geometry.py'
@@ -48,4 +54,4 @@ jobs:
         with:
           python-version: '3.12'
       - name: Run transcription consistency tests
-        run: python -m unittest scripts.tests.test_oriented_tangle_transcription scripts.tests.test_reidemeister_candidates scripts.tests.test_reidemeister_patch scripts.tests.test_reidemeister_r1 scripts.tests.test_reidemeister_r1_geometry scripts.tests.test_reidemeister_r2_geometry scripts.tests.test_reidemeister_r3_geometry scripts.tests.test_audit_reidemeister_geometry scripts.tests.test_oriented_crossing scripts.tests.test_replace_crossing_patch -v
+        run: python -m unittest scripts.tests.test_oriented_tangle_transcription scripts.tests.test_reidemeister_candidates scripts.tests.test_reidemeister_patch scripts.tests.test_reidemeister_r1 scripts.tests.test_reidemeister_r1_geometry scripts.tests.test_reidemeister_r2_geometry scripts.tests.test_reidemeister_r3_geometry scripts.tests.test_audit_reidemeister_geometry scripts.tests.test_oriented_crossing scripts.tests.test_replace_crossing_patch scripts.tests.test_patch_boundary_cycles -v

@@ -87,7 +87,7 @@ def _inside(p: Point,r) -> bool:
 def _on_boundary(p: Point,r) -> bool:
     x0,y0,x1,y1=r
     return ((p[0] in (x0,x1) and y0<=p[1]<=y1)
-            or (p[1] in (y0,y1) and x0<=p[0]<=x1)
+            or (p[1] in (y0,y1) and x0<=p[0]<=x1))
 
 
 def _simple(path: Path) -> bool:

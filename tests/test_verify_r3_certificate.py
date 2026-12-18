@@ -1,0 +1,58 @@
+import unittest
+from dataclasses import replace
+from scripts.verify_r3_certificate import (
+    Port, Crossing, State, R3Certificate, validate_r3,
+)
+
+def fixture():
+    ports = (
+        Port("p0", "A", 1), Port("p1", "B", 1),
+        Port("p2", "C", 1), Port("p3", "A", -1),
+        Port("p4", "B", -1), Port("p5", "C", -1),
+    )
+    before = State(ports, (
+        Crossing("xAB", ("A", "B"), "A", 1),
+        Crossing("xAC", ("A", "C"), "A", 1),
+        Crossing("xBC", ("B", "C"), "B", 1),
+    ))
+    after = State(ports, (
+        Crossing("yBC", ("B", "C"), "B", 1),
+        Crossing("yAB", ("A", "B"), "A", 1),
+        Crossing("yAC", ("A", "C"), "A", 1),
+    ))
+    return R3Certificate(before, after, ("A", "B", "C"))
+
+class R3CertificateTests(unittest.TestCase):
+    def test_valid_abstract_fixture(self):
+        self.assertEqual(validate_r3(fixture()), [])
+
+    def test_cyclic_over_under_is_rejected(self):
+        cert = fixture()
+        bad = replace(cert.before.crossings[2], over="C")
+        before = replace(cert.before, crossings=cert.before.crossings[:2] + (bad,))
+        self.assertTrue(any("total height order" in e for e in
+                            validate_r3(replace(cert, before=before))))
+
+    def test_boundary_orientation_change_is_rejected(self):
+        cert = fixture()
+        ports = cert.after.ports[:-1] + (Port("p5", "C", 1),)
+        after = replace(cert.after, ports=ports)
+        self.assertTrue(any("oriented boundary ports" in e for e in
+                            validate_r3(replace(cert, after=after))))
+
+    def test_wrong_crossing_correspondence_sign_is_rejected(self):
+        cert = fixture()
+        crossings = cert.after.crossings
+        bad = replace(crossings[1], sign=-1)
+        after = replace(cert.after, crossings=(crossings[0], bad, crossings[2]))
+        self.assertTrue(any("changes oriented sign" in e for e in
+                            validate_r3(replace(cert, after=after))))
+
+    def test_missing_pairwise_crossing_is_rejected(self):
+        cert = fixture()
+        before = replace(cert.before, crossings=cert.before.crossings[:2])
+        self.assertTrue(any("exactly three crossings" in e for e in
+                            validate_r3(replace(cert, before=before))))
+
+if __name__ == "__main__":
+    unittest.main()

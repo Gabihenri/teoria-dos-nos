@@ -1,7 +1,7 @@
 # AH.7.659 — suficiência do critério de planaridade relativa ao disco
 
 **Data:** 18/12/2026  
-**Branch:** \`main\`
+**Branch:** `main`
 
 ## Teorema
 
@@ -77,7 +77,7 @@ Conclui-se a suficiência.
 
 ## Consequência computacional
 
-O verificador \`validate_disk_planarity\` calcula, para cada componente conexa do mapa aumentado,
+O verificador `validate_disk_planarity` calcula, para cada componente conexa do mapa aumentado,
 \[
 g_C=\frac{2-V_C+E_C-F_C}{2}.
 \]
@@ -109,6 +109,6 @@ Isomorfismo combinatório, planaridade relativa ao disco e isotopia relativa à 
 
 ## CI
 
-- Planarity **#18**, execução \`50206055355\`, job \`154838694093\`: **8 testes aprovados** (\`Ran 8 tests\`, \`OK\`), incluindo a enumeração completa das 24 associações. Esta execução ocorreu após a atualização da documentação do verificador, que esclarece que a face de fronteira é forçada pela construção. A execução #17 também aprovou os mesmos 8 testes antes desse ajuste documental.
+- Planarity **#18**, execução `50206055355`, job `154838694093`: **8 testes aprovados** (`Ran 8 tests`, `OK`), incluindo a enumeração completa das 24 associações. Esta execução ocorreu após a atualização da documentação do verificador, que esclarece que a face de fronteira é forçada pela construção. A execução #17 também aprovou os mesmos 8 testes antes desse ajuste documental.
 
 G2 permanece sem homologação geométrica independente.

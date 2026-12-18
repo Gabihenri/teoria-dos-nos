@@ -74,6 +74,19 @@ class TestExactR1DiskGeometry(unittest.TestCase):
         self.assertTrue(any("strictly inside disk" in e
                             for e in r1_disk_certificate_errors(changed)))
 
+
+    def test_rejects_exterior_segment_crossing_disk_without_port(self):
+        cert = valid_certificate()
+        intrusion = ((F(-2), F(0)), (F(3), F(2)))
+        changed_exterior = cert.exterior_before + (intrusion,)
+        changed = R1DiskCertificate(
+            cert.disk, cert.incoming, cert.outgoing, cert.before_path,
+            cert.after_path, changed_exterior, changed_exterior,
+            cert.over_segment_index,
+        )
+        self.assertTrue(any("exterior segment intersects the move disk" in e
+                            for e in r1_disk_certificate_errors(changed)))
+
     def test_rejects_wrong_over_segment(self):
         cert = valid_certificate()
         changed = R1DiskCertificate(

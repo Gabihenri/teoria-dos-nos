@@ -102,4 +102,4 @@ O lema é uma demonstração algébrica sob as duas leis locais explicitadas. El
 
 Para aplicar o lema a uma convenção externa, é necessário traduzir explicitamente a definição de sinal e conferir as duas leis locais. A validação topológica do movimento R3 continua sendo uma etapa distinta.
 
-**Status:** lema algébrico demonstrado sob hipóteses declaradas; teste abstrato acrescentado; CI a verificar. Não constitui homologação de G2.
+**Homologação CI:** workflow R3 #35, execução `50204713359`; compilação aprovada e 40 testes concluídos com `OK`, incluindo o teste abstrato de 384 combinações. O resultado computacional verifica a identidade codificada; a demonstração acima é algébrica e condicionada às hipóteses locais. Não constitui homologação de G2.

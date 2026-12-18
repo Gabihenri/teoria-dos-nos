@@ -1,6 +1,6 @@
 import unittest
 
-from scripts.verify_g2_l3_external_pd_reconciliation import (
+from scripts.verify_g2_external_pd_reconciliation import (
     ACTUAL_PICTURED_ENDPOINT,
     CLAIMED_FIXED_CLASP,
     INITIAL,

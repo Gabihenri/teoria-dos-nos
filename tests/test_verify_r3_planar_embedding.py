@@ -1032,5 +1032,51 @@ class PlanarR3Tests(unittest.TestCase):
                 a * b * c == expected_product for a, b, c in by_sign),
                 msg=f"height={height}, expected product={expected_product}")
 
+
+    def test_height_parity_product_is_invariant_under_all_strand_reversals(self):
+        cert = fixture()
+
+        def reverse_strands(state, reversed_labels):
+            directions = dict(state.direction_by_port)
+            for port in state.port_ids:
+                strand = dict(state.strand_by_port)[port]
+                if strand in reversed_labels:
+                    directions[port] *= -1
+            return RotationState(
+                state.crossing_vertices, state.port_ids, state.strand_by_port,
+                tuple(directions.items()), state.rotation, state.edge_pairs,
+                state.strand_by_dart)
+
+        for height in itertools.permutations("ABC"):
+            rank = {strand: i for i, strand in enumerate(height)}
+            inversion_count = sum(
+                height[i] > height[j]
+                for i in range(3) for j in range(i + 1, 3))
+            expected_product = -1 if inversion_count % 2 else 1
+            for mask in itertools.product((0, 1), repeat=3):
+                reversed_labels = {
+                    strand for strand, reverse in zip("ABC", mask) if reverse}
+                products = []
+                for original_state in (cert.before, cert.after):
+                    state = reverse_strands(original_state, reversed_labels)
+                    product = 1
+                    signs = {}
+                    for crossing in state.crossing_vertices:
+                        incident = {
+                            dict(state.strand_by_dart)[d]
+                            for d in dict(state.rotation)[crossing]
+                        }
+                        over = min(incident, key=rank.get)
+                        signs[crossing] = _oriented_crossing_sign(
+                            state, crossing, over)
+                        product *= signs[crossing]
+                    products.append((product, signs))
+                self.assertEqual(products[0][0], expected_product,
+                                 msg=f"height={height}, reversed={sorted(reversed_labels)}")
+                self.assertEqual(products[1][0], expected_product,
+                                 msg=f"after height={height}, reversed={sorted(reversed_labels)}")
+                self.assertEqual(products[0][1], products[1][1],
+                                 msg=f"before/after height={height}, reversed={sorted(reversed_labels)}")
+
 if __name__ == "__main__":
     unittest.main()

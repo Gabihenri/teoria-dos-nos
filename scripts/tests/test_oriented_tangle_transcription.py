@@ -141,6 +141,34 @@ class TestOrientedTangleTranscription(unittest.TestCase):
         errors = relative_boundary_errors(initial, final)
         self.assertTrue(any("boundary connectivity differs" in e for e in errors), errors)
 
+    def test_crossing_signs_alone_do_not_determine_relative_boundary_class(self):
+        initial = valid()
+        changed_crossing = Crossing(
+            "c1", ("a", "c", "b", "d"), ("a", "b"), 1
+        )
+        final = OrientedTangle(
+            "same-sign-different-connectivity",
+            initial.boundary_order,
+            (changed_crossing,),
+            initial.arcs,
+        )
+
+        initial_signs = tuple(c.sign for c in initial.crossings)
+        final_signs = tuple(c.sign for c in final.crossings)
+        self.assertEqual(initial_signs, final_signs)
+        self.assertEqual(
+            boundary_orientation_signature(initial),
+            boundary_orientation_signature(final),
+        )
+        self.assertNotEqual(
+            boundary_connectivity_signature(initial),
+            boundary_connectivity_signature(final),
+        )
+        errors = relative_boundary_errors(initial, final)
+        self.assertTrue(
+            any("boundary connectivity differs" in e for e in errors), errors
+        )
+
     def test_closed_components_are_counted_and_compared(self):
         base = valid()
         augmented = with_two_closed_components()

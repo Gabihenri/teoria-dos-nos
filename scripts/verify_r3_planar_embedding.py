@@ -1,0 +1,184 @@
+#!/usr/bin/env python3
+"""Validate a supplied rotation-system certificate for a local R3 diagram.
+
+The checker validates a combinatorial embedding (not pixels). Crossings are
+4-valent vertices with alternating opposite strand darts; six boundary ports
+are 1-valent vertices. Edge pairings glue the 18 darts. The connected map
+must be planar and all six port darts must lie on one common face, used as
+the boundary face. It also checks strand paths and before/after port identity.
+
+This is a structural certificate only: it does not prove that a source figure
+has this transcription, nor that the embedding is supported in a geometric
+disk in the original argument.
+"""
+from __future__ import annotations
+from dataclasses import dataclass
+
+@dataclass(frozen=True)
+class RotationState:
+    crossing_vertices: tuple[str, str, str]
+    port_ids: tuple[str, str, str, str, str, str]
+    strand_by_port: tuple[tuple[str, str], ...]
+    direction_by_port: tuple[tuple[str, int], ...]
+    rotation: tuple[tuple[str, tuple[str, ...]], ...]
+    edge_pairs: tuple[tuple[str, str], ...]
+    strand_by_dart: tuple[tuple[str, str], ...]
+
+@dataclass(frozen=True)
+class PlanarR3Certificate:
+    before: RotationState
+    after: RotationState
+    height_order: tuple[str, str, str]
+    over_by_crossing: tuple[tuple[str, str], ...]
+    sign_by_crossing: tuple[tuple[str, int], ...]
+
+def _cycles(perm: dict[str, str]) -> list[tuple[str, ...]]:
+    unseen = set(perm)
+    out = []
+    while unseen:
+        start = next(iter(unseen)); cur = start; cyc = []
+        while cur in unseen:
+            unseen.remove(cur); cyc.append(cur); cur = perm[cur]
+        if cur != start:
+            raise ValueError("face permutation is not a disjoint cycle decomposition")
+        out.append(tuple(cyc))
+    return out
+
+def _inspect(state: RotationState, label: str) -> tuple[list[str], list[tuple[str, ...]]]:
+    errors: list[str] = []
+    if len(state.crossing_vertices) != 3 or len(set(state.crossing_vertices)) != 3:
+        return [f"{label}: exactly three distinct crossing vertices are required"], []
+    if len(state.port_ids) != 6 or len(set(state.port_ids)) != 6:
+        return [f"{label}: exactly six distinct boundary port IDs are required"], []
+    vertices = set(state.crossing_vertices) | set(state.port_ids)
+    if len(vertices) != 9:
+        return [f"{label}: crossing and port vertex IDs must be disjoint"], []
+    rot = dict(state.rotation)
+    if len(rot) != len(state.rotation) or set(rot) != vertices:
+        errors.append(f"{label}: rotation must define every crossing and port vertex exactly once")
+        return errors, []
+    if any(not isinstance(ds, tuple) or len(ds) != (4 if v in state.crossing_vertices else 1)
+           for v, ds in rot.items()):
+        errors.append(f"{label}: crossing vertices need degree 4 and port vertices degree 1")
+        return errors, []
+    all_darts = [d for ds in rot.values() for d in ds]
+    if len(all_darts) != 18 or len(set(all_darts)) != 18:
+        errors.append(f"{label}: rotation must contain 18 distinct darts")
+        return errors, []
+    pairs = state.edge_pairs
+    mate: dict[str, str] = {}
+    if len(pairs) != 9:
+        errors.append(f"{label}: exactly nine graph edges are required")
+    for pair in pairs:
+        if len(pair) != 2 or pair[0] == pair[1] or pair[0] in mate or pair[1] in mate:
+            errors.append(f"{label}: edge pairs must pair distinct darts exactly once")
+            continue
+        mate[pair[0]] = pair[1]; mate[pair[1]] = pair[0]
+    if set(mate) != set(all_darts):
+        errors.append(f"{label}: edge pairing must cover every rotation dart exactly once")
+        return errors, []
+    strand_map = dict(state.strand_by_dart)
+    if len(strand_map) != len(state.strand_by_dart) or set(strand_map) != set(all_darts):
+        errors.append(f"{label}: every dart must have exactly one strand label")
+        return errors, []
+    port_strand = dict(state.strand_by_port)
+    port_direction = dict(state.direction_by_port)
+    if set(port_strand) != set(state.port_ids) or set(port_direction) != set(state.port_ids):
+        errors.append(f"{label}: each port needs a strand and an orientation")
+        return errors, []
+    if any(type(v) is not int or v not in (-1, 1) for v in port_direction.values()):
+        errors.append(f"{label}: port directions must be +1 or -1")
+    for strand in ("A", "B", "C"):
+        ps = [p for p in state.port_ids if port_strand[p] == strand]
+        if len(ps) != 2 or sorted(port_direction[p] for p in ps) != [-1, 1]:
+            errors.append(f"{label}/{strand}: requires exactly one incoming and one outgoing port")
+    vertex_of = {d: v for v, ds in rot.items() for d in ds}
+    for p in state.port_ids:
+        d = rot[p][0]
+        if strand_map[d] != port_strand[p]:
+            errors.append(f"{label}/{p}: port dart strand label disagrees with its port")
+    for v in state.crossing_vertices:
+        ds = rot[v]
+        labels = tuple(strand_map[d] for d in ds)
+        if labels[0] != labels[2] or labels[1] != labels[3] or labels[0] == labels[1]:
+            errors.append(f"{label}/{v}: opposite cyclic darts must be the two distinct crossing strands")
+    # Edge endpoints must belong to the same strand.
+    for d, e in mate.items():
+        if strand_map[d] != strand_map[e]:
+            errors.append(f"{label}: edge joins darts with different strand labels")
+    # Every crossing pair occurs exactly once, and each strand has a path
+    # through its two crossings joining its two boundary ports.
+    cross_strands = []
+    for v in state.crossing_vertices:
+        labels = {strand_map[d] for d in rot[v]}
+        if len(labels) == 2:
+            cross_strands.append(frozenset(labels))
+    expected = {frozenset(("A", "B")), frozenset(("A", "C")), frozenset(("B", "C"))}
+    if set(cross_strands) != expected or len(cross_strands) != 3:
+        errors.append(f"{label}: the three crossings must represent AB, AC and BC exactly once")
+    if errors:
+        return errors, []
+    sigma = {}
+    for v, ds in rot.items():
+        for i, d in enumerate(ds):
+            sigma[d] = ds[(i - 1) % len(ds)]
+    phi = {d: sigma[mate[d]] for d in mate}
+    faces = _cycles(phi)
+    # Connectivity and Euler characteristic for the sphere embedding.
+    adjacency = {v: set() for v in vertices}
+    for d, e in mate.items():
+        a, b = vertex_of[d], vertex_of[e]
+        adjacency[a].add(b); adjacency[b].add(a)
+    seen = set(); stack = [next(iter(vertices))]
+    while stack:
+        v = stack.pop()
+        if v in seen: continue
+        seen.add(v); stack.extend(adjacency[v] - seen)
+    if seen != vertices:
+        errors.append(f"{label}: rotation graph must be connected")
+    if len(vertices) - len(pairs) + len(faces) != 2:
+        errors.append(f"{label}: rotation system is not a planar sphere embedding")
+    port_darts = {rot[p][0] for p in state.port_ids}
+    common_faces = [face for face in faces if port_darts <= set(face)]
+    if not common_faces:
+        errors.append(f"{label}: all six boundary port darts must lie on one common face")
+    return errors, faces
+
+def validate_planar_r3(cert: PlanarR3Certificate) -> list[str]:
+    if not isinstance(cert, PlanarR3Certificate):
+        return ["certificate must be a PlanarR3Certificate"]
+    if len(cert.height_order) != 3 or set(cert.height_order) != {"A", "B", "C"}:
+        return ["height_order must be a permutation of A, B, C"]
+    errors1, _ = _inspect(cert.before, "before")
+    errors2, _ = _inspect(cert.after, "after")
+    errors = errors1 + errors2
+    if errors: return errors
+    for label, state in (("before", cert.before), ("after", cert.after)):
+        if set(state.crossing_vertices) != set(cert.before.crossing_vertices):
+            errors.append(f"{label}: crossing vertex identities must correspond")
+    b, a = cert.before, cert.after
+    if b.port_ids != a.port_ids:
+        errors.append("before/after must preserve the six boundary port identities and cyclic order")
+    if dict(b.strand_by_port) != dict(a.strand_by_port) or dict(b.direction_by_port) != dict(a.direction_by_port):
+        errors.append("before/after must preserve each port's strand and orientation")
+    if dict(b.strand_by_dart) != dict(a.strand_by_dart):
+        errors.append("before/after must preserve strand identity on corresponding darts")
+    if set(b.edge_pairs) == set(a.edge_pairs):
+        errors.append("R3 fixture must change the local edge-to-port incidence, not be an identical map")
+    over = dict(cert.over_by_crossing)
+    signs = dict(cert.sign_by_crossing)
+    if set(over) != set(b.crossing_vertices) or set(signs) != set(b.crossing_vertices):
+        errors.append("each crossing needs declared over-strand and sign")
+    for state_name, state in (("before", b), ("after", a)):
+        rot = dict(state.rotation); labels = dict(state.strand_by_dart)
+        for v in state.crossing_vertices:
+            strands = {labels[d] for d in rot[v]}
+            expected_over = min(strands, key=lambda s: cert.height_order.index(s))
+            if over.get(v) != expected_over:
+                errors.append(f"{state_name}/{v}: over-strand contradicts declared height order")
+    return errors
+
+def require_valid_planar_r3(cert: PlanarR3Certificate) -> None:
+    errors = validate_planar_r3(cert)
+    if errors:
+        raise ValueError("; ".join(errors))

@@ -1,5 +1,5 @@
 name: Verify AH.7.375 Regular Ribbon Thickening
-# Re-run after correcting band side pairing against the vertex-disc boundary arcs.
+# Re-run after subdividing disc sectors and band sides to retain distinct boundary paths.
 on:
   push:
     branches: [research/ah7-375-regular-ribbon-thickening]

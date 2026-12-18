@@ -1,0 +1,15 @@
+{
+  "fixtures_are_synthetic": true,
+  "diagram": {
+    "crossings": [
+      {"id":"X","cyclic_darts":["x0","x1","x2","x3"],"over_darts":["x0","x2"],"under_darts":["x1","x3"],"over_outgoing":"x0","under_outgoing":"x1","sign":1},
+      {"id":"Y","cyclic_darts":["y0","y1","y2","y3"],"over_darts":["y0","y2"],"under_darts":["y1","y3"],"over_outgoing":"y0","under_outgoing":"y1","sign":1}
+    ],
+    "arcs": [
+      {"id":"e1","source":{"crossing_id":"X","dart_id":"x0"},"target":{"crossing_id":"Y","dart_id":"y2"}},
+      {"id":"e2","source":{"crossing_id":"Y","dart_id":"y0"},"target":{"crossing_id":"X","dart_id":"x2"}},
+      {"id":"e3","source":{"crossing_id":"X","dart_id":"x1"},"target":{"crossing_id":"Y","dart_id":"y3"}},
+      {"id":"e4","source":{"crossing_id":"Y","dart_id":"y1"},"target":{"crossing_id":"X","dart_id":"x3"}}
+    ]
+  }
+}

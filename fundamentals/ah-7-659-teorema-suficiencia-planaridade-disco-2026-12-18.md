@@ -69,7 +69,7 @@ Suponha que todas as componentes conexas do mapa aumentado tenham gênero zero. 
 
 A componente que contém o ciclo dos quatro portos possui, pelo Lema 1, uma face cuja fronteira é exatamente o ciclo marcado \(p_1p_2p_3p_4p_1\). Remova o interior dessa face na esfera. O restante da esfera é um disco fechado, e a componente com os portos fica embutida nesse disco com a ordem de fronteira prescrita.
 
-As demais componentes são fechadas e desconexas do ciclo de portos. Como cada uma tem gênero zero, pode ser embutida em uma pequena sub-região de disco. Escolhendo subdiscos mutuamente disjuntos dentro da face de fronteira antes de removê-la (ou, equivalentemente, dentro do disco resultante), colocamos todas essas componentes sem interseções e sem alterar suas rotações. Isso produz a realização conjunta no disco.
+As demais componentes são fechadas e desconexas do ciclo de portos. Como cada uma tem gênero zero, admite uma realização esférica. A componente que contém o ciclo de fronteira tem pelo menos uma face no lado interno desse ciclo, pois o ciclo é simples e separa a esfera; escolhemos uma dessas faces, que é um disco aberto no embedding celular. Colocamos nela a realização de cada componente fechada, dentro de pequenos subdiscos mutuamente disjuntos. Isso não altera as rotações da componente de fronteira nem as rotações internas das componentes fechadas. O resultado é uma realização conjunta no disco.
 
 Conclui-se a suficiência.
 

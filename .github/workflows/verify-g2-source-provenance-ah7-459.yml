@@ -1,0 +1,28 @@
+name: Verify G2 source provenance audit
+on:
+  push:
+    branches: [research/ah7-459-g2-source-provenance]
+    paths:
+      - "data/g2_source_provenance_AH7_459.json"
+      - "scripts/verify_g2_source_provenance_AH7_459.py"
+      - "scripts/tests/test_g2_source_provenance_AH7_459.py"
+      - ".github/workflows/verify-g2-source-provenance-ah7-459.yml"
+  pull_request:
+    paths:
+      - "data/g2_source_provenance_AH7_459.json"
+      - "scripts/verify_g2_source_provenance_AH7_459.py"
+      - "scripts/tests/test_g2_source_provenance_AH7_459.py"
+      - ".github/workflows/verify-g2-source-provenance-ah7-459.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  provenance:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python scripts/verify_g2_source_provenance_AH7_459.py
+      - run: python -m unittest scripts.tests.test_g2_source_provenance_AH7_459 -v

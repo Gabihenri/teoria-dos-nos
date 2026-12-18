@@ -91,6 +91,58 @@ class PlanarR3Tests(unittest.TestCase):
             _determinant_sign_from_cyclic_order(
                 ("O+", "U+", "O-", "U-"), "O+", "O-")
 
+
+    def test_cyclic_rotation_of_each_vertex_order_preserves_signs(self):
+        cert = fixture()
+        state = cert.before
+        for crossing, over in cert.over_by_crossing:
+            expected = _oriented_crossing_sign(state, crossing, over)
+            original_rotation = dict(state.rotation)
+            for shift in range(4):
+                rotated = tuple(
+                    (v, ds[shift:] + ds[:shift] if v == crossing else ds)
+                    for v, ds in state.rotation)
+                changed = RotationState(
+                    state.crossing_vertices, state.port_ids, state.strand_by_port,
+                    state.direction_by_port, rotated, state.edge_pairs,
+                    state.strand_by_dart)
+                self.assertEqual(_oriented_crossing_sign(changed, crossing, over), expected)
+
+    def test_permuting_record_order_does_not_change_local_sign(self):
+        cert = fixture()
+        state = cert.before
+        expected = {v: _oriented_crossing_sign(state, v, dict(cert.over_by_crossing)[v])
+                    for v in state.crossing_vertices}
+        permuted = RotationState(
+            tuple(reversed(state.crossing_vertices)),
+            tuple(reversed(state.port_ids)),
+            tuple(reversed(state.strand_by_port)),
+            tuple(reversed(state.direction_by_port)),
+            tuple(reversed(state.rotation)),
+            tuple(reversed(state.edge_pairs)),
+            tuple(reversed(state.strand_by_dart)))
+        for crossing, over in cert.over_by_crossing:
+            self.assertEqual(_oriented_crossing_sign(permuted, crossing, over), expected[crossing])
+
+    def test_renaming_strands_and_crossings_preserves_local_sign(self):
+        cert = fixture()
+        state = cert.before
+        strand_map = {"A": "X", "B": "Y", "C": "Z"}
+        crossing_map = {"vAB": "qXY", "vAC": "qXZ", "vBC": "qYZ"}
+        renamed = RotationState(
+            tuple(crossing_map[v] for v in state.crossing_vertices),
+            state.port_ids,
+            tuple((p, strand_map[s]) for p, s in state.strand_by_port),
+            state.direction_by_port,
+            tuple((crossing_map.get(v, v), ds) for v, ds in state.rotation),
+            state.edge_pairs,
+            tuple((d, strand_map[s]) for d, s in state.strand_by_dart))
+        over_map = {crossing_map[v]: strand_map[s] for v, s in cert.over_by_crossing}
+        for old, new in crossing_map.items():
+            self.assertEqual(
+                _oriented_crossing_sign(renamed, new, over_map[new]),
+                _oriented_crossing_sign(state, old, dict(cert.over_by_crossing)[old]))
+
     def test_oriented_determinant_signs_are_computed_as_positive(self):
         cert = fixture()
         for state in (cert.before, cert.after):

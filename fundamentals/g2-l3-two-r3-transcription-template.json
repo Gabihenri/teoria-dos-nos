@@ -1,0 +1,114 @@
+{
+  "schema_version": "g2-l3-two-r3-transcription-v1",
+  "case": {
+    "source": "Carmi-Cohen, arXiv:2606.22410v1, section 5 (G2)",
+    "L": 3,
+    "sign_parameter": null,
+    "allowed_sign_parameter_values": ["+", "-"],
+    "evidence_status": "incomplete",
+    "independent_certificate": false
+  },
+  "shared_structure": {
+    "seed_strand_id": "sigma",
+    "left_extreme_crossing_id": "z_L",
+    "right_extreme_crossing_id": "z_R",
+    "extreme_crossings_distinct": true,
+    "extreme_crossings_distinct_evidence": "textual assertion for L>=3",
+    "implantation_boundary_is_fixed": true,
+    "boundary_isotopy_evidence": "asserted_by_source_not_independently_verified"
+  },
+  "local_moves": [
+    {
+      "side": "left",
+      "disk_id": "Delta_L",
+      "seed_strand_id": "sigma",
+      "distinguished_extreme_crossing_id": "z_L",
+      "r3": {
+        "before": {
+          "ports": null,
+          "cyclic_port_order": null,
+          "strand_paths": null,
+          "crossings": null,
+          "over_under": null,
+          "oriented_signs": null,
+          "rotation_system": null
+        },
+        "after": {
+          "ports": null,
+          "cyclic_port_order": null,
+          "strand_paths": null,
+          "crossings": null,
+          "over_under": null,
+          "oriented_signs": null,
+          "rotation_system": null
+        },
+        "port_correspondence_before_after": null,
+        "no_additional_arcs_or_crossings_in_disk": null,
+        "source_figure_transcription_confidence": "unknown"
+      },
+      "following_r1": {
+        "removed_crossing_id": "z_L",
+        "removal_verified_independently": false
+      }
+    },
+    {
+      "side": "right",
+      "disk_id": "Delta_R",
+      "seed_strand_id": "sigma",
+      "distinguished_extreme_crossing_id": "z_R",
+      "r3": {
+        "before": {
+          "ports": null,
+          "cyclic_port_order": null,
+          "strand_paths": null,
+          "crossings": null,
+          "over_under": null,
+          "oriented_signs": null,
+          "rotation_system": null
+        },
+        "after": {
+          "ports": null,
+          "cyclic_port_order": null,
+          "strand_paths": null,
+          "crossings": null,
+          "over_under": null,
+          "oriented_signs": null,
+          "rotation_system": null
+        },
+        "port_correspondence_before_after": null,
+        "no_additional_arcs_or_crossings_in_disk": null,
+        "source_figure_transcription_confidence": "unknown"
+      },
+      "following_r1": {
+        "removed_crossing_id": "z_R",
+        "removal_verified_independently": false
+      }
+    }
+  ],
+  "residual_state": {
+    "crossing_count_after_two_r3_and_two_r1": 1,
+    "remaining_crossing_sign": null,
+    "r2_insertion": {
+      "disk_id": "Delta_residual",
+      "inserted_pair_signs": null,
+      "pair_is_cancelable": null,
+      "independently_verified": false
+    },
+    "final_crossing_count": 3,
+    "final_sign_sequence_in_source_order": null,
+    "expected_sign_multiset": null
+  },
+  "audit": {
+    "textual_claims_separated_from_visual_observations": true,
+    "unknown_fields_must_remain_null_until_evidenced": true,
+    "certificate_status": "not_submittable",
+    "blockers": [
+      "six ports and cyclic order are not independently transcribed",
+      "before/after port correspondence is unknown",
+      "over/under data are incomplete",
+      "oriented crossing signs are unknown",
+      "absence of additional arcs/crossings in each local disk is unverified",
+      "source-figure-to-transcription correspondence is unverified"
+    ]
+  }
+}

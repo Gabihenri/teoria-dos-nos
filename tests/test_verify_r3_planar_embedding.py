@@ -835,8 +835,10 @@ class PlanarR3Tests(unittest.TestCase):
                 state.strand_by_dart)
 
         compatible = []
+        certificate_valid = []
         details = []
         over = dict(cert.over_by_crossing)
+        declared_signs = dict(cert.sign_by_crossing)
         for choices in itertools.product((0, 1), repeat=3):
             before, after = (reattach(cert.before, choices),
                              reattach(cert.after, choices))
@@ -853,13 +855,27 @@ class PlanarR3Tests(unittest.TestCase):
                 details.append((choices, "undefined"))
                 continue
             matches = signs_before == signs_after
-            details.append((choices, signs_before, signs_after, matches))
+            declared_match = signs_before == declared_signs
+            candidate = PlanarR3Certificate(
+                before, after, cert.height_order,
+                cert.over_by_crossing, cert.sign_by_crossing)
+            certificate_errors = validate_planar_r3(candidate)
+            if not certificate_errors:
+                certificate_valid.append(choices)
+            details.append((choices, signs_before, signs_after, matches,
+                            declared_match, certificate_errors))
             if matches:
                 compatible.append(choices)
         print("AH.7.649 oriented sign compatibility:",
-              {"compatible": compatible, "details": details})
+              {"same_before_after": compatible,
+               "declared_sign_match": [x[0] for x in details
+                                       if len(x) > 4 and x[4]],
+               "full_certificate_valid": certificate_valid,
+               "details": details})
         self.assertEqual(len(compatible) + sum(
             item[1] == "undefined" for item in details), 8)
+        self.assertEqual(len(certificate_valid), 2)
+        self.assertEqual(set(certificate_valid), {(0, 0, 0), (1, 1, 1)})
 
 if __name__ == "__main__":
     unittest.main()

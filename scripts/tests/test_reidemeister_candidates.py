@@ -50,7 +50,7 @@ class TestReidemeisterCandidateFilter(unittest.TestCase):
         )
         errors = reidemeister_candidate_errors("R2", tangle, extra)
         self.assertTrue(errors)
-        self.assertTrue(any("invalid" in error for error in errors))
+        self.assertTrue(any("crossing-count change" in error for error in errors), errors)
 
     def test_unknown_move_type_is_rejected(self):
         tangle = one_crossing()

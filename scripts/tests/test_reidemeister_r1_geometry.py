@@ -54,7 +54,7 @@ class TestExactR1DiskGeometry(unittest.TestCase):
 
     def test_rejects_second_crossing(self):
         cert = valid_certificate()
-        path = cert.after_path + ((F(0), F(3)),)
+        path = cert.after_path[:-1] + ((F(0), F(3, 2)), cert.outgoing)
         changed = R1DiskCertificate(
             cert.disk, cert.incoming, cert.outgoing, cert.before_path,
             path, cert.exterior_before, cert.exterior_after,

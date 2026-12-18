@@ -46,3 +46,20 @@ def test_loop_is_not_collapsed_away():
 def test_invalid_ribbon_input_rejected():
     with pytest.raises(ValueError):
         M.certify_relative_collapse([("a",)], [("a", "a")])
+
+
+def test_bouquet_with_two_loops_preserves_cycle_rank():
+    result = M.certify_relative_collapse(*M.bouquet_fixture())
+    assert result["certificate_replayed"]
+    assert result["spine"]["cycle_rank"] == 2
+
+
+def test_theta_graph_preserves_two_independent_cycles():
+    result = M.certify_relative_collapse(*M.theta_fixture())
+    assert result["certificate_replayed"]
+    assert result["spine"]["cycle_rank"] == 2
+
+
+def test_all_four_graph_families_pass_the_verifier():
+    results = M.verify()
+    assert set(results) == {"disk", "annulus", "bouquet_two_loops", "theta_graph"}

@@ -180,13 +180,32 @@ def annulus_fixture():
     return [("a", "b")], [("a", "b")]
 
 
+def bouquet_fixture():
+    # One vertex with two loop edges.
+    return [("a", "b", "c", "d")], [("a", "b"), ("c", "d")]
+
+
+def theta_fixture():
+    # Two vertices joined by three parallel edges.
+    return [("a", "b", "c"), ("d", "e", "f")], [
+        ("a", "d"), ("b", "e"), ("c", "f")
+    ]
+
+
 def verify():
-    disk = certify_relative_collapse(*disk_fixture())
-    annulus = certify_relative_collapse(*annulus_fixture())
-    assert disk["certificate_replayed"] and annulus["certificate_replayed"]
-    assert disk["spine"]["cycle_rank"] == 0
-    assert annulus["spine"]["cycle_rank"] == 1
-    return {"disk": disk, "annulus": annulus}
+    fixtures = {
+        "disk": (disk_fixture(), 0),
+        "annulus": (annulus_fixture(), 1),
+        "bouquet_two_loops": (bouquet_fixture(), 2),
+        "theta_graph": (theta_fixture(), 2),
+    }
+    results = {}
+    for name, (fixture, expected_rank) in fixtures.items():
+        result = certify_relative_collapse(*fixture)
+        assert result["certificate_replayed"]
+        assert result["spine"]["cycle_rank"] == expected_rank
+        results[name] = result
+    return results
 
 
 if __name__ == "__main__":

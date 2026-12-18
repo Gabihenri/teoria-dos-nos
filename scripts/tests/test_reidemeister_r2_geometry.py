@@ -14,9 +14,9 @@ def valid_certificate():
         p_end=(F(2), F(0)),
         q_start=(F(-2), F(-1)),
         q_end=(F(2), F(-1)),
-        before_p=((F(-2), F(0)), (F(2), F(0))),
+        before_p=((F(-2), F(0)), (F(0), F(0)), (F(2), F(0)),
         before_q=((F(-2), F(-1)), (F(2), F(-1))),
-        after_p=((F(-2), F(0)), (F(2), F(0))),
+        after_p=((F(-2), F(0)), (F(0), F(0)), (F(2), F(0)),
         after_q=(
             (F(-2), F(-1)), (F(-1), F(1)),
             (F(1), F(1)), (F(2), F(-1)),
@@ -73,11 +73,9 @@ class TestExactR2DiskGeometry(unittest.TestCase):
         self.assertTrue(any("exactly two proper crossings" in e
                             for e in r2_disk_certificate_errors(changed)))
 
-    def test_rejects_same_determinant_signs(self):
+    def test_rejects_invalid_over_strand_label(self):
         cert = valid_certificate()
-        # Reverse the Q polyline: the two determinant signs then agree
-        # relative to the same fixed over-strand P only if orientation data
-        # are changed consistently; this fixture instead selects Q as over.
+        # The over-strand selector is a required, typed part of the certificate.
         changed = R2DiskCertificate(
             cert.disk, cert.p_start, cert.p_end, cert.q_start, cert.q_end,
             cert.before_p, cert.before_q, cert.after_p, cert.after_q,

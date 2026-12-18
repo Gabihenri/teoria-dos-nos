@@ -3,7 +3,7 @@ from scripts.verify_oriented_tangle_transcription import (
     Crossing, OrientedArc, OrientedTangle, validate_tangle,
     boundary_orientation_signature, boundary_connectivity_signature,
     closed_component_count,
-    relative_boundary_errors, diagram_data_signature, diagram_data_errors,
+    relative_boundary_errors, diagram_data_signature, diagram_data_errors,\n    combinatorial_isomorphic,
 )
 
 def valid():
@@ -208,6 +208,60 @@ class TestOrientedTangleTranscription(unittest.TestCase):
         )
         errors = diagram_data_errors(initial, final)
         self.assertTrue(any("crossing rotation" in error for error in errors), errors)
+
+    def test_combinatorial_isomorphism_allows_internal_renaming(self):
+        initial = two_crossing_tangle()
+        crossing_names = {"c1": "X", "c2": "Y"}
+        halfedge_names = {
+            "a": "u1", "b": "u2", "c": "u3", "d": "u4",
+            "e": "v1", "f": "v2", "g": "v3", "h": "v4",
+        }
+        renamed_crossings = tuple(
+            Crossing(
+                crossing_names[c.crossing_id],
+                tuple(halfedge_names[h] for h in c.cyclic_order[2:] + c.cyclic_order[:2]),
+                tuple(halfedge_names[h] for h in c.over_pair),
+                c.sign,
+            )
+            for c in reversed(initial.crossings)
+        )
+        def rename_endpoint(endpoint):
+            kind, label = endpoint
+            return (kind, halfedge_names[label] if kind == "crossing" else label)
+        renamed_arcs = tuple(
+            OrientedArc(
+                f"renamed-{i}",
+                rename_endpoint(arc.source),
+                rename_endpoint(arc.target),
+            )
+            for i, arc in enumerate(reversed(initial.arcs))
+        )
+        renamed = OrientedTangle(
+            "renamed",
+            initial.boundary_order,
+            renamed_crossings,
+            renamed_arcs,
+        )
+        self.assertEqual(validate_tangle(renamed), [])
+        self.assertTrue(combinatorial_isomorphic(initial, renamed))
+
+    def test_combinatorial_isomorphism_rejects_reflection(self):
+        initial = valid()
+        reflected = Crossing("other", ("a", "d", "c", "b"), ("a", "c"), 1)
+        final = OrientedTangle(
+            "reflected", initial.boundary_order, (reflected,), initial.arcs
+        )
+        self.assertFalse(combinatorial_isomorphic(initial, final))
+
+    def test_combinatorial_isomorphism_fixes_boundary_labels(self):
+        initial = valid()
+        swapped_ports = OrientedTangle(
+            "swapped-ports",
+            ("E", "N", "S", "W"),
+            initial.crossings,
+            initial.arcs,
+        )
+        self.assertFalse(combinatorial_isomorphic(initial, swapped_ports))
 
     def test_closed_components_are_counted_and_compared(self):
         base = valid()

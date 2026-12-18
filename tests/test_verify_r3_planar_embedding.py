@@ -877,5 +877,85 @@ class PlanarR3Tests(unittest.TestCase):
         self.assertEqual(len(certificate_valid), 2)
         self.assertEqual(set(certificate_valid), {(0, 0, 0), (1, 1, 1)})
 
+
+    def test_all_realizable_oriented_sign_vectors_and_boundary_classes(self):
+        cert = fixture()
+
+        def reattach(state, choices):
+            rot = dict(state.rotation)
+            labels = dict(state.strand_by_dart)
+            endpoint_darts = {f"{p}d" for p in state.port_ids}
+            pairs = [pair for pair in state.edge_pairs
+                     if pair[0] not in endpoint_darts and pair[1] not in endpoint_darts]
+            current = {}
+            for d, e in state.edge_pairs:
+                if d in endpoint_darts:
+                    d, e = e, d
+                if e in endpoint_darts:
+                    current[d] = e[:-1]
+            for strand, swap in zip("ABC", choices):
+                darts = tuple(d for v in state.crossing_vertices for d in rot[v]
+                              if d.endswith("p") and labels[d] == strand)
+                ports = [current[d] for d in darts]
+                if swap:
+                    ports.reverse()
+                pairs.extend((d, f"{p}d") for d, p in zip(darts, ports))
+            return RotationState(
+                state.crossing_vertices, state.port_ids, state.strand_by_port,
+                state.direction_by_port, state.rotation, tuple(pairs),
+                state.strand_by_dart)
+
+        def canonical_cycle(cycle, unoriented=False):
+            variants = []
+            seqs = [tuple(cycle)]
+            if unoriented:
+                seqs.append(tuple(reversed(cycle)))
+            for seq in seqs:
+                variants.extend(seq[i:] + seq[:i] for i in range(len(seq)))
+            return min(variants)
+
+        by_sign = {}
+        boundary_by_sign = {}
+        all_valid = []
+        over = dict(cert.over_by_crossing)
+        for choices in itertools.product((0, 1), repeat=3):
+            before = reattach(cert.before, choices)
+            after = reattach(cert.after, choices)
+            signs_before = {
+                v: _oriented_crossing_sign(before, v, over[v])
+                for v in before.crossing_vertices
+            }
+            signs_after = {
+                v: _oriented_crossing_sign(after, v, over[v])
+                for v in after.crossing_vertices
+            }
+            self.assertEqual(signs_before, signs_after)
+            sign_vector = tuple(signs_before[v] for v in ("vAB", "vAC", "vBC"))
+            candidate = PlanarR3Certificate(
+                before, after, cert.height_order, cert.over_by_crossing,
+                tuple((v, signs_before[v]) for v in ("vAB", "vAC", "vBC")))
+            errors = validate_planar_r3(candidate)
+            self.assertEqual(errors, [], msg=f"{choices}: {errors}")
+            all_valid.append(choices)
+            by_sign.setdefault(sign_vector, []).append(choices)
+            errors_b, faces_b = _inspect(before, "all-signs-before")
+            errors_a, faces_a = _inspect(after, "all-signs-after")
+            self.assertEqual(errors_b + errors_a, [])
+            ob = _boundary_order(before, faces_b)
+            oa = _boundary_order(after, faces_a)
+            self.assertIsNotNone(ob)
+            self.assertIsNotNone(oa)
+            self.assertEqual(canonical_cycle(ob), canonical_cycle(oa))
+            boundary_by_sign.setdefault(sign_vector, set()).add(
+                canonical_cycle(ob, unoriented=True))
+        print("AH.7.650 all sign vectors:",
+              {"valid": all_valid, "by_sign": by_sign,
+               "boundary_classes_by_sign": {
+                   k: sorted(v) for k, v in boundary_by_sign.items()}})
+        self.assertEqual(len(all_valid), 8)
+        self.assertEqual(len(by_sign), 4)
+        self.assertEqual(sorted(len(v) for v in by_sign.values()), [2, 2, 2, 2])
+        self.assertTrue(all(len(v) == 1 for v in boundary_by_sign.values()))
+
 if __name__ == "__main__":
     unittest.main()

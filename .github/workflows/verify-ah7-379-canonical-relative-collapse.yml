@@ -1,4 +1,4 @@
-name: Verify AH.7.379 Canonical Relative Collapse
+name: Verify AH.7.379 Canonical Relative Collapse (replay)
 on:
   push:
     branches: [research/ah7-379-canonical-collapse-scheme]

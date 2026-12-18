@@ -590,5 +590,38 @@ class PlanarR3Tests(unittest.TestCase):
             self.assertTrue(same_oriented_cycle(original, permuted))
             self.assertEqual(set(original), set(state.port_ids))
 
+
+    def test_reflection_reverses_oriented_boundary_cycle(self):
+        cert = fixture()
+
+        def reflect(state):
+            return RotationState(
+                state.crossing_vertices,
+                state.port_ids,
+                state.strand_by_port,
+                state.direction_by_port,
+                tuple((v, (ds[0], ds[3], ds[2], ds[1]) if len(ds) == 4 else ds)
+                      for v, ds in state.rotation),
+                state.edge_pairs,
+                state.strand_by_dart)
+
+        def boundary(state):
+            errors, faces = _inspect(state, "reflection")
+            self.assertEqual(errors, [])
+            order = _boundary_order(state, faces)
+            self.assertIsNotNone(order)
+            self.assertEqual(set(order), set(state.port_ids))
+            return order
+
+        def same_cycle(x, y):
+            return len(x) == len(y) and any(
+                x == y[i:] + y[:i] for i in range(len(y)))
+
+        for state in (cert.before, cert.after):
+            original = boundary(state)
+            reflected = boundary(reflect(state))
+            self.assertTrue(same_cycle(tuple(reversed(original)), reflected))
+            self.assertFalse(same_cycle(original, reflected))
+
 if __name__ == "__main__":
     unittest.main()

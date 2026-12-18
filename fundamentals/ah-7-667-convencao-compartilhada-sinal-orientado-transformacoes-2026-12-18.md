@@ -70,4 +70,4 @@ A etapa não altera os certificados geométricos específicos, não produz isoto
 
 ## CI
 
-A suíte compartilhada foi incorporada ao workflow \`verify-oriented-tangle-transcription.yml\`, incluindo os paths de push/pull request e a execução dos oito testes novos. Homologação aguardando a conclusão da execução acionada pelo commit do workflow.
+A suíte compartilhada foi incorporada ao workflow \`verify-oriented-tangle-transcription.yml\`, incluindo os paths de push/pull request e a execução dos oito testes novos. **CI aprovada:** workflow **Verify oriented tangle transcription #58**, execução `50208251923`, job `154846026269`; log confirma `Ran 72 tests` e `OK`, job concluído com `success`.

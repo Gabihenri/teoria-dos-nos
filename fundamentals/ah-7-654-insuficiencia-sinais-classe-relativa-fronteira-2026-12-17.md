@@ -59,7 +59,7 @@ Os itens 1–5 são dados combinatórios/diagramáticos. O teste de planarity ve
 ## Estado da homologação
 
 - Commit do teste: `f737bdb5ac819b195dd0c75e2f15d0de3bb003b1`.
-- CI específica de transcrição orientada: execução acionada pelo push; resultado a consultar.
+- CI específica de transcrição orientada: workflow #25, execução `50204930390`, job `verify` (`154834966228`): **success**, 17 testes aprovados, incluindo o novo teste discriminante.
 - Nenhuma conclusão nova sobre G2: a figura não foi transcrita independentemente nesta etapa; G2 continua sem homologação geométrica.
 
 ## Próximo problema

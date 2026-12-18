@@ -1,0 +1,29 @@
+{
+  "fixtures_are_synthetic": true,
+  "cases": [
+    {
+      "name": "r3_boundary_preserved",
+      "before": {"ports":["a0","b0","c0","a1","b1","c1"],"strands":[["a0","a1"],["b0","b1"],["c0","c1"]]},
+      "after": {"ports":["a0","b0","c0","a1","b1","c1"],"strands":[["a0","a1"],["b0","b1"],["c0","c1"]]},
+      "expected": true
+    },
+    {
+      "name": "cyclic_shift_is_same_boundary_order",
+      "before": {"ports":["p","q","r","s"],"strands":[["p","r"],["q","s"]]},
+      "after": {"ports":["r","s","p","q"],"strands":[["q","s"],["p","r"]]},
+      "expected": true
+    },
+    {
+      "name": "changed_terminal_matching",
+      "before": {"ports":["p","q","r","s"],"strands":[["p","r"],["q","s"]]},
+      "after": {"ports":["p","q","r","s"],"strands":[["p","q"],["r","s"]]},
+      "expected": false
+    },
+    {
+      "name": "reversed_boundary_orientation",
+      "before": {"ports":["p","q","r","s"],"strands":[["p","r"],["q","s"]]},
+      "after": {"ports":["p","s","r","q"],"strands":[["p","r"],["q","s"]]},
+      "expected": false
+    }
+  ]
+}

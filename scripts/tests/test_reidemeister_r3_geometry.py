@@ -22,11 +22,11 @@ def certificate():
         ("B", ((F(0),F(0)),(F(1),F(2)),(F(1),F(4)),(F(0),F(6)))),
         ("C", ((F(1),F(0)),(F(0),F(2)),(F(-1),F(4)),(F(-1),F(6)))),
     )
-    ext0 = tuple((name, ((path[0][0],F(-1)),path[0],
-                         (path[-1]),(path[-1][0],F(7))))
+    ext0 = tuple((name, (((path[0][0],F(-1)),path[0]),
+                         (path[-1],(path[-1][0],F(7)))))
                  for name,path in before)
-    ext1 = tuple((name, ((path[0][0],F(-1)),path[0],
-                         (path[-1]),(path[-1][0],F(7))))
+    ext1 = tuple((name, (((path[0][0],F(-1)),path[0]),
+                         (path[-1],(path[-1][0],F(7)))))
                  for name,path in after)
     # The exterior extensions are the same vertical rays for each labelled
     # strand because all three endpoints are fixed at the top and bottom.

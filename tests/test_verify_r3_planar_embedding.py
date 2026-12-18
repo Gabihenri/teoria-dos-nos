@@ -534,30 +534,24 @@ class PlanarR3Tests(unittest.TestCase):
 
     def test_oriented_port_data_reconstructs_each_strand_path_uniquely(self):
         cert = fixture()
-        expected = {
+        expected_crossings = {
             "A": {"vAB", "vAC"},
             "B": {"vAB", "vBC"},
             "C": {"vAC", "vBC"},
+        }
+        expected_pairs = {
+            "A": {"AB", "AC"},
+            "B": {"AB", "BC"},
+            "C": {"AC", "BC"},
         }
         for state in (cert.before, cert.after):
             for strand in ("A", "B", "C"):
                 crossing_order = _crossing_order_along_strand(state, strand)
                 forward = _forward_dart_at_crossings(state, strand)
                 self.assertEqual(len(crossing_order), 2)
-                self.assertEqual(
-                    {crossing for crossing, darts in
-                     ((v, {d for d in dict(state.rotation)[v]
-                           if dict(state.strand_by_dart)[d] == strand})
-                      for v in state.crossing_vertices)
-                     if darts},
-                    expected[strand])
-                self.assertEqual(set(forward), expected[strand])
+                self.assertEqual(set(crossing_order), expected_pairs[strand])
+                self.assertEqual(set(forward), expected_crossings[strand])
                 self.assertEqual(len(set(forward.values())), 2)
-                self.assertEqual(
-                    set(crossing_order),
-                    {''.join(sorted(expected_pair)) for expected_pair in
-                     (expected[strand],)}
-                    if False else set(crossing_order))
         for strand in ("A", "B", "C"):
             self.assertEqual(
                 _crossing_order_along_strand(cert.before, strand),

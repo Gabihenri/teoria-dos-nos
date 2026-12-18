@@ -220,3 +220,19 @@ def r2_disk_certificate_errors(cert: R2DiskCertificate) -> list[str]:
             if len(bigon) < 3 or _twice_area(bigon) == 0:
                 errors.append("R2 bigon must have nonzero signed area")
     return errors
+
+
+def r2_disk_certificate_crossings(cert: R2DiskCertificate) -> tuple[Point, ...]:
+    hits = _pair_intersections(cert.after_p, cert.after_q)
+    if hits is None or len(hits) != 2:
+        return ()
+    return tuple(item[2] for item in sorted(hits, key=lambda item: item[0]))
+
+
+def r2_crossing_determinant_signs(cert: R2DiskCertificate) -> tuple[int, ...]:
+    hits = _pair_intersections(cert.after_p, cert.after_q)
+    if hits is None or len(hits) != 2 or cert.over_strand not in {"P", "Q"}:
+        return ()
+    ordered = sorted(hits, key=lambda item: item[0])
+    return tuple(_det_sign(cert.after_p, i, cert.after_q, j, cert.over_strand)
+                 for i, j, _ in ordered)

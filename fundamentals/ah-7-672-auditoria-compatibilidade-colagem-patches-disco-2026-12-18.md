@@ -41,7 +41,7 @@ Três testes novos verificam:
 - rejeição de âncora fora da fronteira;
 - rejeição de incompatibilidade no número de attachments.
 
-A suíte combinada passou a incluir o novo módulo. A primeira execução #80 encontrou duas expectativas de mensagens antigas nos testes AH.671; os diagnósticos passaram a vir do auditor unificado. As expectativas foram atualizadas. A CI da revisão corrigida está em execução.
+A suíte combinada passou a incluir o novo módulo. A primeira execução #80 encontrou duas expectativas de mensagens antigas nos testes AH.671; os diagnósticos passaram a vir do auditor unificado. As expectativas foram atualizadas. A revisão corrigida foi aprovada na CI **Verify oriented tangle transcription #83**, execução `50209921379`, job `154851615508`: `Ran 95 tests in 0.022s`, `OK`.
 
 ## Interpretação matemática
 

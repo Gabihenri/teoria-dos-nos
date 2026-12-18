@@ -1,0 +1,61 @@
+{
+  "schema_version": "g2-residual-r2-transcription-v1",
+  "source": "Carmi-Cohen, arXiv:2606.22410v1, section 5 (G2)",
+  "status": "incomplete",
+  "residual_diagram": {
+    "boundary_fixed": false,
+    "boundary_evidence": null,
+    "participating_strands": [
+      null,
+      null
+    ],
+    "strand_ids_distinct": null,
+    "crossings": [
+      {
+        "id": "r2_a",
+        "sign": null,
+        "over_strand": null,
+        "under_strand": null,
+        "transverse": null
+      },
+      {
+        "id": "r2_b",
+        "sign": null,
+        "over_strand": null,
+        "under_strand": null,
+        "transverse": null
+      }
+    ],
+    "same_pair_of_strands": null,
+    "crossing_order_on_first_strand": null,
+    "crossing_order_on_second_strand": null,
+    "bigon": {
+      "exists": null,
+      "boundary_subarcs": null,
+      "interior_empty": null,
+      "orientation_compatible": null
+    },
+    "no_other_crossings_in_disk": null,
+    "endpoint_correspondence_before_after": null,
+    "outside_disk_unchanged": null,
+    "insertion_sites_in_fixed_shadow": null,
+    "shadow_coordinates": null
+  },
+  "evidence": {
+    "source_figure": null,
+    "independent_transcription": null,
+    "image_to_graph_correspondence": null
+  },
+  "audit": {
+    "unknown_fields_must_remain_null": true,
+    "certificate_status": "not_submittable",
+    "blockers": [
+      "participating arcs/strands are not independently identified",
+      "two crossings are not independently transcribed",
+      "opposite oriented crossing signs are not recalculated",
+      "empty bigon and its boundary are not established",
+      "fixed boundary and outside-disk invariance are not established",
+      "identification with two sites in the fixed residual shadow is unknown"
+    ]
+  }
+}

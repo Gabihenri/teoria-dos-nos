@@ -35,6 +35,7 @@ class PatchReplacementResult:
 def replace_crossing_patch(
     tangle: OrientedTangle,
     replacement: CrossingPatchReplacement,
+    computed_interface_order: tuple[str, ...] | None = None,
 ) -> PatchReplacementResult:
     """Replace selected crossing vertices while retaining the exterior graph.
 
@@ -92,8 +93,16 @@ def replace_crossing_patch(
     attachment_map = replacement.attachment_map
     old_keys = tuple(old for old, _ in attachment_map)
     new_values = tuple(new for _, new in attachment_map)
-    if old_keys != tuple(old_interface):
-        errors.append("attachment map keys must match the ordered patch interface exactly")
+    if computed_interface_order is None:
+        if old_keys != tuple(old_interface):
+            errors.append("attachment map keys must match the ordered patch interface exactly")
+    else:
+        if (
+            len(computed_interface_order) != len(old_interface)
+            or set(computed_interface_order) != set(old_interface)
+            or old_keys != computed_interface_order
+        ):
+            errors.append("computed interface word must be an exact ordering of the patch attachments")
     if len(set(old_keys)) != len(old_keys):
         errors.append("attachment map contains repeated old halfedges")
     if len(set(new_values)) != len(new_values):

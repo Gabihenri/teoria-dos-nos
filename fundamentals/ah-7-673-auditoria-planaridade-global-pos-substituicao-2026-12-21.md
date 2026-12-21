@@ -44,4 +44,4 @@ Se o auditor aceita, isso certifica que o sistema de rotações fornecido para o
 
 ## CI
 
-Execução de integração após inclusão dos novos testes: aguardando conclusão.
+CI **Verify oriented tangle transcription #85**, execução `50918841426`, job `157182140277`: `Ran 106 tests in 0.046s`, `OK`. A primeira execução revelou que a fixture K5 nomeia o crossing externo `base`, e não `c1`; corrigimos a seleção e a reexecução passou.

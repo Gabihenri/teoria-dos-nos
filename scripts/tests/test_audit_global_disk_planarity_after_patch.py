@@ -19,7 +19,7 @@ class TestGlobalPatchPlanarityAudit(unittest.TestCase):
 
     def test_rejects_nonplanar_exterior_component_after_valid_local_gluing(self):
         result = audit_global_disk_planarity_after_patch(
-            with_k5_ribbon_component(), ("c1",), self.replacement(), (), ("a", "e")
+            with_k5_ribbon_component(), ("base",), self.replacement(), (), ("a", "e")
         )
         self.assertIsNotNone(result.candidate_tangle)
         self.assertFalse(result.combinatorial_errors)

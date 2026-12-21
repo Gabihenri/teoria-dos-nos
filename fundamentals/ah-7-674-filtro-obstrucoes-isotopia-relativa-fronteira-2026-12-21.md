@@ -36,3 +36,7 @@ O campo `conclusive_isotopy_certificate` permanece sempre falso. Nenhum caminho 
 AH.674 não resolve isotopia ambiente. O passo seguinte deve introduzir um certificado geométrico de movimento: por exemplo, uma isotopia PL explícita em 3D, com exterior fixo, ou uma sequência de patches R1/R2/R3 cujas famílias intermediárias sejam verificadas contra degenerações e colisões. Verificar apenas os estados inicial e final não basta.
 
 **Classificação:** filtro computacional de obstruções necessárias; nenhuma prova positiva de isotopia. G2 permanece sem homologação.
+
+## CI
+
+CI **Verify oriented tangle transcription #86**, execução `50923055996`, job `157196300794`: `Ran 109 tests in 0.023s`, `OK`, conclusão `success`.

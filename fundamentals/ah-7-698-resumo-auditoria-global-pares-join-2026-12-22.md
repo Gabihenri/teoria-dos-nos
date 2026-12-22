@@ -34,4 +34,4 @@ Esta etapa fornece uma saída agregada e rastreável; não altera automaticament
 
 ## CI
 
-Pendente de execução e inspeção dos logs.
+CI **Verify oriented tangle transcription**, execução `51071793924`, job `157693994856`: `Ran 170 tests in 9.168s`, `OK`, conclusão `success`.

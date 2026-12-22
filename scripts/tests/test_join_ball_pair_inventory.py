@@ -2,7 +2,7 @@ import unittest
 from fractions import Fraction as F
 from scripts.verify_join_ball_arc_map import JoinBallMapCertificate
 from scripts.verify_join_ball_geometric_anchors import JoinBallGeometricAnchorCertificate
-from scripts.audit_join_ball_pair_inventory import audit_join_ball_pair_inventory, summarize_join_ball_pair_inventory, _disjoint_pair_certified, _strict_separating_axis
+from scripts.audit_join_ball_pair_inventory import audit_join_ball_pair_inventory, summarize_join_ball_pair_inventory, _disjoint_pair_certified, _strict_separating_axis, verify_separation_witness
 
 class TestJoinBallPairInventory(unittest.TestCase):
     def certificate(self):

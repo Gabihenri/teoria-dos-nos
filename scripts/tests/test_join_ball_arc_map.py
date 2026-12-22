@@ -6,7 +6,7 @@ class TestJoinBallArcMap(unittest.TestCase):
         # Source path is a six-vertex subdivision of a straight arc;
         # target path is an abstract six-vertex polygonal arc.
         source=(0,1,2,3,4,5)
-        target=(10,11,12,13,14,15)
+        target=(0,11,12,13,14,5)
         circle=(20,21,22)
         mapping=target+circle
         return JoinBallMapCertificate(source,target,circle,mapping)

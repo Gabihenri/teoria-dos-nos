@@ -20,6 +20,7 @@ class PairRecord:
     intersection_status: str = "not-computed"
     witness: tuple[Fraction,Fraction,Fraction] | None = None
     intersection_vertices: tuple[tuple[Fraction,Fraction,Fraction],...] = ()
+    separation_gap: Fraction | None = None
 
 @dataclass(frozen=True)
 class ComplexPairInventory:
@@ -90,6 +91,14 @@ def _strict_separating_axis(left,right,points):
             return tuple(Fraction(x) for x in axis),Fraction(gap)
     return None
 
+def verify_separation_witness(left,right,points,normal,claimed_gap):
+    if normal is None or claimed_gap is None or tuple(normal)==(0,0,0):
+        return False
+    A=[points[v] for v in left]; B=[points[v] for v in right]
+    pa=[_dot(p,normal) for p in A]; pb=[_dot(p,normal) for p in B]
+    actual=max(min(pb)-max(pa),min(pa)-max(pb))
+    return actual>0 and actual==claimed_gap
+
 def _disjoint_pair_certified(sat_disjoint: bool, exact_intersects: bool) -> bool:
     return sat_disjoint and not exact_intersects
 
@@ -126,7 +135,7 @@ def _inventory(tets,points):
                 reason="SAT and exact barycentric infeasibility agree: disjointness certified"
             else:
                 reason="exact barycentric infeasibility found, but no strict SAT axis; conservative unresolved classification"
-            records.append(PairRecord(left,right,shared,"disjoint",ok,separator[0] if separator else None,reason,status,exact.witness))
+            records.append(PairRecord(left,right,shared,"disjoint",ok,separator[0] if separator else None,reason,status,exact.witness,(),separator[1] if separator else None))
         else:
             records.append(PairRecord(left,right,shared,"disjoint",False,None,"duplicate tetrahedron or invalid shared-vertex count"))
     return ComplexPairInventory(tuple(records))

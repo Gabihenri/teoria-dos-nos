@@ -2,6 +2,8 @@ name: Verify oriented tangle transcription
 on:
   push:
     paths:
+      - 'scripts/verify_pl_ball_map.py'
+      - 'scripts/tests/test_pl_ball_map.py'
       - 'scripts/verify_spatial_elementary_shear_isotopy.py'
       - 'scripts/tests/test_spatial_elementary_shear_isotopy.py'
       - 'scripts/verify_spatial_shear_isotopy.py'
@@ -45,6 +47,8 @@ on:
       - '.github/workflows/verify-oriented-tangle-transcription.yml'
   pull_request:
     paths:
+      - 'scripts/verify_pl_ball_map.py'
+      - 'scripts/tests/test_pl_ball_map.py'
       - 'scripts/verify_spatial_elementary_shear_isotopy.py'
       - 'scripts/tests/test_spatial_elementary_shear_isotopy.py'
       - 'scripts/verify_spatial_shear_isotopy.py'
@@ -92,4 +96,4 @@ jobs:
         with:
           python-version: '3.12'
       - name: Run transcription consistency tests
-        run: python -m unittest scripts.tests.test_oriented_tangle_transcription scripts.tests.test_reidemeister_candidates scripts.tests.test_reidemeister_patch scripts.tests.test_reidemeister_r1 scripts.tests.test_reidemeister_r1_geometry scripts.tests.test_reidemeister_r2_geometry scripts.tests.test_reidemeister_r3_geometry scripts.tests.test_audit_reidemeister_geometry scripts.tests.test_oriented_crossing scripts.tests.test_replace_crossing_patch scripts.tests.test_patch_boundary_cycles scripts.tests.test_replace_disk_crossing_patch scripts.tests.test_audit_disk_patch_gluing scripts.tests.test_tangle_disk_planarity scripts.tests.test_audit_global_disk_planarity_after_patch scripts.tests.test_audit_relative_isotopy_obstructions scripts.tests.test_spatial_polygonal_embedding scripts.tests.test_spatial_shear_isotopy scripts.tests.test_spatial_elementary_shear_isotopy -v
+        run: python -m unittest scripts.tests.test_oriented_tangle_transcription scripts.tests.test_reidemeister_candidates scripts.tests.test_reidemeister_patch scripts.tests.test_reidemeister_r1 scripts.tests.test_reidemeister_r1_geometry scripts.tests.test_reidemeister_r2_geometry scripts.tests.test_reidemeister_r3_geometry scripts.tests.test_audit_reidemeister_geometry scripts.tests.test_oriented_crossing scripts.tests.test_replace_crossing_patch scripts.tests.test_patch_boundary_cycles scripts.tests.test_replace_disk_crossing_patch scripts.tests.test_audit_disk_patch_gluing scripts.tests.test_tangle_disk_planarity scripts.tests.test_audit_global_disk_planarity_after_patch scripts.tests.test_audit_relative_isotopy_obstructions scripts.tests.test_spatial_polygonal_embedding scripts.tests.test_spatial_shear_isotopy scripts.tests.test_spatial_elementary_shear_isotopy scripts.tests.test_pl_ball_map -v

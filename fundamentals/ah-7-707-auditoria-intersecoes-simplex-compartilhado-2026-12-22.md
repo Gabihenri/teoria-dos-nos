@@ -34,4 +34,4 @@ A etapa usa a enumeração baricêntrica exata existente. A prova de completude 
 
 ## CI
 
-Pendente de execução e inspeção dos logs.
+CI Verify oriented tangle transcription, execução 51076533769, job 157710302698: Ran 191 tests in 46.998s, OK, conclusão success.

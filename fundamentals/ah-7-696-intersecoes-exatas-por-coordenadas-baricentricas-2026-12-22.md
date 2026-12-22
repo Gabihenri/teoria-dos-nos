@@ -32,4 +32,4 @@ A etapa resolve a interseção geométrica de pares disjuntos combinatoriamente.
 
 ## CI
 
-Pendente de execução e inspeção dos logs.
+CI **Verify oriented tangle transcription**, execução `51070945623`, job `157691066676`: `Ran 166 tests in 0.325s`, `OK`, conclusão `success`. A execução anterior falhou porque a fixture de tangência não compartilhava o ponto indicado; a fixture foi corrigida para compartilhar a origem, e a execução seguinte passou.

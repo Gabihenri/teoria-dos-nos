@@ -40,7 +40,7 @@ def audit_piecewise_monotone_arc(vertices: tuple[Vector3,...], blocks: tuple[Mon
         if len(block.direction)!=3 or any(not isinstance(x,Fraction) for x in block.direction):
             errors.append(f"block {index}: direction must be a rational 3-vector")
             continue
-        if block.direction==(F(0),F(0),F(0)):
+        if block.direction==(Q(0),Q(0),Q(0)):
             errors.append(f"block {index}: direction must be nonzero")
             continue
         for j in range(block.first_segment-1,block.last_segment):

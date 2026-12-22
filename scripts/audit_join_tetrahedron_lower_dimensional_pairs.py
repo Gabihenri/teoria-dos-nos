@@ -62,17 +62,17 @@ def _disjoint_sat(left,right,points):
             if n!=(0,0,0): axes.append(n)
     return any(_strictly_separated_on_axis(A,B,n) for n in axes)
 
-def _fm_feasible(inequalities):
-    """Exact Fourier-Motzkin feasibility for rational a.x >= b in R^3."""
+def _fm_solution(inequalities):
     current=[tuple(Fraction(x) for x in row) for row in inequalities]
+    levels=[]
     while current and len(current[0])>1:
         positive=[]; negative=[]; zero=[]
         for row in current:
-            coeff=row[0]
-            rest=row[1:]
+            coeff=row[0]; rest=row[1:]
             if coeff>0: positive.append((coeff,rest))
             elif coeff<0: negative.append((coeff,rest))
             else: zero.append(rest)
+        levels.append((positive,negative))
         nxt=list(zero)
         for p,up in positive:
             for n,un in negative:
@@ -82,14 +82,35 @@ def _fm_feasible(inequalities):
             coeffs=row[:-1]; rhs=row[-1]
             first=next((x for x in coeffs if x),None)
             if first is None:
-                if rhs>0: return False
+                if rhs>0: return None
                 continue
             scale=abs(first)
             key=tuple(x/scale for x in coeffs)+(rhs/scale,)
             normalized[key]=key
         current=list(normalized.values())
-    return all(row[-1]<=0 for row in current)
+    if any(row[-1]>0 for row in current): return None
+    solution=[]
+    for positive,negative in reversed(levels):
+        lower=[]; upper=[]
+        for coeff,rest in positive:
+            value=(rest[-1]-sum(rest[i]*solution[i] for i in range(len(solution))))/coeff
+            lower.append(value)
+        for coeff,rest in negative:
+            value=(rest[-1]-sum(rest[i]*solution[i] for i in range(len(solution))))/coeff
+            upper.append(value)
+        lo=max(lower) if lower else None
+        hi=min(upper) if upper else None
+        if lo is not None and hi is not None:
+            if lo>hi: return None
+            x=(lo+hi)/2
+        elif lo is not None: x=lo
+        elif hi is not None: x=hi
+        else: x=Fraction(0)
+        solution.insert(0,x)
+    return tuple(solution)
 
+def _fm_feasible(inequalities):
+    return _fm_solution(inequalities) is not None
 
 def _separated_through_feature(left,right,shared,points):
     base=points[shared[0]]

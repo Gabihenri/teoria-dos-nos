@@ -38,4 +38,4 @@ Os planos separadores para arestas e vértices são critérios suficientes, não
 
 ## CI
 
-Pendente de execução e inspeção dos logs.
+CI **Verify oriented tangle transcription**, execução `51068662544`, job `157683266414`: `Ran 155 tests in 0.408s`, `OK`, conclusão `success`. A primeira integração revelou um erro de identificação de coordenadas no ramo de face compartilhada; corrigimos os dois acessos e repetimos a CI com sucesso.

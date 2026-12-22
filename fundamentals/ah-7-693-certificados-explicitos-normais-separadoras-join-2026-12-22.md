@@ -29,4 +29,4 @@ Esta etapa produz certificados explícitos para pares com aresta ou vértice com
 
 ## CI
 
-Pendente de execução e inspeção dos logs.
+CI **Verify oriented tangle transcription**, execução `51069699548`, job `157686852491`: `Ran 159 tests in 0.199s`, `OK`, conclusão `success`. A primeira execução dos novos testes identificou que variáveis livres podiam ser omitidas na retro-substituição; corrigimos a reconstrução para preservar coordenadas não restringidas e a execução seguinte passou.

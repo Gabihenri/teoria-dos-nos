@@ -2,7 +2,7 @@ import unittest
 from fractions import Fraction as F
 from scripts.verify_join_ball_arc_map import JoinBallMapCertificate
 from scripts.verify_join_ball_geometric_anchors import JoinBallGeometricAnchorCertificate
-from scripts.audit_join_ball_pair_inventory import audit_join_ball_pair_inventory, summarize_join_ball_pair_inventory, _disjoint_pair_certified, _strict_separating_axis, verify_separation_witness
+from scripts.audit_join_ball_pair_inventory import audit_join_ball_pair_inventory, summarize_join_ball_pair_inventory, _disjoint_pair_certified, _strict_separating_axis, verify_separation_witness, audit_separation_witness_coverage
 
 class TestJoinBallPairInventory(unittest.TestCase):
     def certificate(self):
@@ -86,5 +86,18 @@ class TestJoinBallPairInventory(unittest.TestCase):
         pa=[sum(points[v][k]*axis[k] for k in range(3)) for v in left]
         pb=[sum(points[v][k]*axis[k] for k in range(3)) for v in right]
         self.assertTrue(max(pa)<min(pb) or max(pb)<min(pa))
+
+
+    def test_every_certified_disjoint_pair_has_recomputable_axis_and_margin(self):
+        cert=self.certificate()
+        coverage=audit_separation_witness_coverage(cert)
+        self.assertTrue(coverage.complete,coverage.errors)
+        report=audit_join_ball_pair_inventory(cert)
+        for inv in (report.source,report.target):
+            for record in inv.records:
+                if record.kind=="disjoint" and record.certified:
+                    self.assertIsNotNone(record.normal)
+                    self.assertIsNotNone(record.separation_gap)
+                    self.assertGreater(record.separation_gap,0)
 
 if __name__=='__main__': unittest.main()

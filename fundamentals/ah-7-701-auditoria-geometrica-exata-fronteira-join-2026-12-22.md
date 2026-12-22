@@ -34,4 +34,4 @@ A auditoria cobre a superfície de fronteira triangular. Mesmo que a fronteira s
 
 ## CI
 
-Pendente de execução e inspeção dos logs.
+CI **Verify oriented tangle transcription**, execução `51073364567`, job `157699386828`: `Ran 176 tests in 9.147s`, `OK`, conclusão `success`. A execução anterior falhou por uma fixture de degenerescência que não compartilhava o vértice de fronteira esperado; a fixture foi corrigida e a execução seguinte passou.

@@ -51,4 +51,4 @@ A AH.690 não prova que a união é uma 3-bola embutida, não prova isotopia amb
 
 ## CI
 
-Pendente de execução e inspeção dos logs.
+CI **Verify oriented tangle transcription**, execução `51068002657`, job `157681000085`: `Ran 153 tests in 0.040s`, `OK`, conclusão `success`. A primeira execução revelou duas falhas nos casos de separação; os candidatos de normal foram ampliados e a execução subsequente passou.

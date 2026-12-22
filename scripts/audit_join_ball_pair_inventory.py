@@ -140,6 +140,41 @@ def _inventory(tets,points):
             records.append(PairRecord(left,right,shared,"disjoint",False,None,"duplicate tetrahedron or invalid shared-vertex count"))
     return ComplexPairInventory(tuple(records))
 
+
+@dataclass(frozen=True)
+class SeparationWitnessCoverage:
+    errors: tuple[str,...]
+    source_checked: int
+    target_checked: int
+    @property
+    def complete(self):
+        return not self.errors
+
+def audit_separation_witness_coverage(cert):
+    anchors=audit_join_ball_geometric_anchors(cert)
+    if not anchors.certified_anchor_compatibility:
+        return SeparationWitnessCoverage(("invalid geometric anchors",),0,0)
+    c=cert.combinatorial
+    st,sp=_build(c.source_path,c.circle_vertices,cert.source_path_points,cert.circle_points)
+    tt,tp=_build(c.target_path,c.circle_vertices,cert.target_path_points,cert.circle_points)
+    errors=[]
+    checked=[]
+    for label,tets,points in (("source",st,sp),("target",tt,tp)):
+        inventory=_inventory(tets,points)
+        count=0
+        for r in inventory.records:
+            if r.kind!="disjoint" or not r.certified:
+                continue
+            if r.normal is None or r.separation_gap is None:
+                errors.append(f"{label}: certified disjoint pair {r.left}/{r.right} lacks a stored SAT witness")
+                continue
+            if not verify_separation_witness(r.left,r.right,points,r.normal,r.separation_gap):
+                errors.append(f"{label}: stored SAT witness failed independent recomputation for {r.left}/{r.right}")
+                continue
+            count+=1
+        checked.append(count)
+    return SeparationWitnessCoverage(tuple(errors),checked[0],checked[1])
+
 def audit_join_ball_pair_inventory(cert):
     anchors=audit_join_ball_geometric_anchors(cert)
     empty=ComplexPairInventory(())

@@ -2,7 +2,7 @@ import unittest
 from fractions import Fraction as F
 from scripts.verify_join_ball_arc_map import JoinBallMapCertificate
 from scripts.verify_join_ball_geometric_anchors import JoinBallGeometricAnchorCertificate
-from scripts.audit_join_ball_pair_inventory import audit_join_ball_pair_inventory, summarize_join_ball_pair_inventory, _disjoint_pair_certified
+from scripts.audit_join_ball_pair_inventory import audit_join_ball_pair_inventory, summarize_join_ball_pair_inventory, _disjoint_pair_certified, _strict_separating_axis
 
 class TestJoinBallPairInventory(unittest.TestCase):
     def certificate(self):
@@ -70,4 +70,20 @@ class TestJoinBallPairInventory(unittest.TestCase):
         self.assertFalse(_disjoint_pair_certified(False,True))
         self.assertTrue(_disjoint_pair_certified(True,False))
 
-if __name__=='__main__': unittest.main()
+
+    def test_strict_separator_returns_exact_positive_gap(self):
+        left=(0,1,2,3); right=(4,5,6,7)
+        points={
+            0:(F(0),F(0),F(0)),1:(F(1),F(0),F(0)),
+            2:(F(0),F(1),F(0)),3:(F(0),F(0),F(1)),
+            4:(F(3),F(0),F(0)),5:(F(4),F(0),F(0)),
+            6:(F(3),F(1),F(0)),7:(F(3),F(0),F(1)),
+        }
+        result=_strict_separating_axis(left,right,points)
+        self.assertIsNotNone(result)
+        axis,gap=result
+        self.assertGreater(gap,0)
+        pa=[sum(points[v][k]*axis[k] for k in range(3)) for v in left]
+        pb=[sum(points[v][k]*axis[k] for k in range(3)) for v in right]
+        self.assertTrue(max(pa)<min(pb) or max(pb)<min(pa))
+\nif __name__=='__main__': unittest.main()

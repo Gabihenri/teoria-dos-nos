@@ -17,7 +17,7 @@ class BoundaryGeometrySideAudit:
     degenerate_triangles: tuple[tuple[int,int,int],...]
     pair_intersection_errors: tuple[tuple[tuple[int,int,int],tuple[int,int,int],str],...]
     @property
-    certified_embedded_boundary(self):
+    def certified_embedded_boundary(self):
         return not self.degenerate_triangles and not self.pair_intersection_errors
 
 @dataclass(frozen=True)
@@ -26,7 +26,7 @@ class JoinBallBoundaryGeometryAudit:
     source: BoundaryGeometrySideAudit
     target: BoundaryGeometrySideAudit
     @property
-    both_boundaries_embedded(self):
+    def both_boundaries_embedded(self):
         return not self.errors and self.source.certified_embedded_boundary and self.target.certified_embedded_boundary
 
 def _intersection_vertices(left,right):

@@ -73,6 +73,9 @@ def _sat_axis_margins(left,right,points):
         margins.append(max(min(pb)-max(pa),min(pa)-max(pb)))
     return tuple(margins)
 
+def _disjoint_pair_certified(sat_disjoint: bool, exact_intersects: bool) -> bool:
+    return sat_disjoint and not exact_intersects
+
 def _inventory(tets,points):
     records=[]
     for left,right in combinations(tets,2):
@@ -96,7 +99,7 @@ def _inventory(tets,points):
             sat_disjoint=any(gap>0 for gap in margins)
             exact=exact_tetrahedron_intersection([points[v] for v in left],[points[v] for v in right])
             status="intersecting" if exact.intersects else "disjoint"
-            ok=sat_disjoint and not exact.intersects
+            ok=_disjoint_pair_certified(sat_disjoint,exact.intersects)
             if exact.intersects and sat_disjoint:
                 reason="CONTRADICTION: SAT reports strict separation but exact barycentric system has an intersection witness"
             elif exact.intersects:

@@ -45,4 +45,4 @@ Dois embeddings espaciais racionais com endpoints comuns, verificados independen
 
 ## CI
 
-CI pendente de execução e inspeção dos logs.
+CI **Verify oriented tangle transcription #97**, execução `51065727503`, job `157673210650`: `Ran 138 tests in 0.045s`, `OK`, conclusão `success`.

@@ -29,4 +29,13 @@ class TestJoinBallGeometricRealization(unittest.TestCase):
         self.assertFalse(report.all_pair_intersections_certified)
         self.assertFalse(report.certified_embedded_3ball)
 
-if __name__=='__main__': unittest.main()
+
+    def test_degenerate_tetrahedra_errors_are_preserved_in_aggregate(self):
+        cert=self.certificate()
+        collinear=((F(1),F(0),F(0)),(F(2),F(0),F(0)),(F(3),F(0),F(0)))
+        bad=JoinBallGeometricAnchorCertificate(cert.combinatorial,cert.source_path_points,cert.target_path_points,collinear)
+        report=audit_join_ball_geometric_realization(bad)
+        self.assertFalse(report.tetrahedra_nondegenerate)
+        self.assertTrue(any("degenerate tetrahedron" in e for e in report.errors))
+        self.assertFalse(report.certified_embedded_3ball)
+\nif __name__=='__main__': unittest.main()

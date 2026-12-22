@@ -2,7 +2,7 @@ import unittest
 from fractions import Fraction as F
 from scripts.verify_join_ball_arc_map import JoinBallMapCertificate
 from scripts.verify_join_ball_geometric_anchors import JoinBallGeometricAnchorCertificate
-from scripts.audit_join_ball_pair_inventory import audit_join_ball_pair_inventory
+from scripts.audit_join_ball_pair_inventory import audit_join_ball_pair_inventory, summarize_join_ball_pair_inventory
 
 class TestJoinBallPairInventory(unittest.TestCase):
     def certificate(self):
@@ -51,5 +51,16 @@ class TestJoinBallPairInventory(unittest.TestCase):
             if record.certified:
                 self.assertTrue(record.intersection_vertices)
                 self.assertTrue(all(record.intersection_status=='intersecting' for _ in (0,)))
+
+
+    def test_global_summary_accounts_for_all_210_pairs(self):
+        report=audit_join_ball_pair_inventory(self.certificate())
+        summary=summarize_join_ball_pair_inventory(report)
+        self.assertEqual(summary["source"].total,105)
+        self.assertEqual(summary["target"].total,105)
+        self.assertEqual(sum(n for _,n in summary["source"].by_kind),105)
+        self.assertEqual(sum(n for _,n in summary["target"].by_kind),105)
+        self.assertEqual(sum(n for _,n in summary["source"].certified_by_kind)+len(summary["source"].unresolved_pairs),105)
+        self.assertEqual(sum(n for _,n in summary["target"].certified_by_kind)+len(summary["target"].unresolved_pairs),105)
 
 if __name__=='__main__': unittest.main()

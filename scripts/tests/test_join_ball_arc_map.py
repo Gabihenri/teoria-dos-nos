@@ -17,6 +17,8 @@ class TestJoinBallArcMap(unittest.TestCase):
         self.assertEqual(report.tetrahedra_checked,15)
         self.assertEqual(report.boundary_vertices_fixed,5)
         self.assertEqual(report.path_edges_checked,5)
+        self.assertEqual(report.boundary_triangles_checked,6)
+        self.assertEqual(report.interior_triangles_checked,27)
 
     def test_wrong_path_order_is_rejected(self):
         cert=self.certificate()

@@ -33,4 +33,4 @@ A testemunha SAT certifica disjunção somente quando a aritmética e a constru�
 
 ## CI
 
-Pendente de execução e inspeção dos logs.
+CI **Verify oriented tangle transcription**, execução `51074839247`, job `157704463816`: `Ran 189 tests in 25.895s`, `OK`, conclusão `success`.

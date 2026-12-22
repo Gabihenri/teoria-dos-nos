@@ -9,7 +9,7 @@ class SharedSimplexIntersectionAudit:
     errors: tuple[str,...]
     checked_by_kind: tuple[tuple[str,int],...]
     @property
-    complete(self):
+    def complete(self):
         return not self.errors
 
 def audit_shared_simplex_intersections(cert):

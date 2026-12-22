@@ -69,7 +69,7 @@ def _fm_feasible(inequalities):
         positive=[]; negative=[]; zero=[]
         for row in current:
             coeff=row[variable]
-            rest=row[:variable]+row[variable+1:3]+(row[3],)
+            rest=row[:variable]+row[variable+1:-1]+(row[-1],)
             if coeff>0: positive.append((coeff,rest))
             elif coeff<0: negative.append((coeff,rest))
             else: zero.append(rest)
@@ -90,7 +90,7 @@ def _fm_feasible(inequalities):
             key=tuple(x/scale for x in coeffs)+(rhs/scale,)
             normalized[key]=key
         current=list(normalized.values())
-    return all(row[3]<=0 for row in current)
+    return all(row[-1]<=0 for row in current)
 
 def _separated_through_feature(left,right,shared,points):
     base=points[shared[0]]

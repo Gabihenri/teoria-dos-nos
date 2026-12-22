@@ -4,9 +4,12 @@ from dataclasses import dataclass
 from fractions import Fraction
 from itertools import combinations
 from scripts.verify_join_ball_geometric_anchors import JoinBallGeometricAnchorCertificate, audit_join_ball_geometric_anchors
-from scripts.audit_join_ball_boundary_surface import _audit
+from scripts.audit_join_ball_boundary_surface import _audit as _audit_surface
 from scripts.audit_tetrahedron_exact_barycentric_intersection import _solve_square, exact_point_in_simplex
-from scripts.verify_join_ball_tetrahedra import _sub, _cross
+from scripts.verify_join_ball_tetrahedra import _sub
+
+def _cross(a,b):
+    return (a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0])
 
 @dataclass(frozen=True)
 class BoundaryGeometrySideAudit:
@@ -45,7 +48,7 @@ def _intersection_vertices(left,right):
     return tuple(sorted(points))
 
 def _audit(path,circle,path_points,circle_points):
-    topo=_audit(path,circle)
+    topo=_audit_surface(path,circle)
     labels={path[0]:path_points[0],path[-1]:path_points[-1]}
     labels.update(dict(zip(circle,circle_points)))
     triangles=topo.triangles
@@ -57,11 +60,15 @@ def _audit(path,circle,path_points,circle_points):
     for left,right in combinations(triangles,2):
         shared=tuple(sorted(set(left)&set(right)))
         points=_intersection_vertices([labels[v] for v in left],[labels[v] for v in right])
+        if not shared:
+            if points:
+                errors.append((left,right,"geometric intersection exists for combinatorially disjoint triangles"))
+            continue
         if not points:
-            errors.append((left,right,"intersection feasibility inconclusive or empty"))
+            errors.append((left,right,"expected shared simplex is absent from geometric intersection"))
             continue
         simplex=[labels[v] for v in shared]
-        if not shared or any(exact_point_in_simplex(p,simplex) is None for p in points):
+        if any(exact_point_in_simplex(p,simplex) is None for p in points):
             errors.append((left,right,"geometric intersection exceeds the shared simplex"))
     return BoundaryGeometrySideAudit(len(triangles),tuple(degenerate),tuple(errors))
 

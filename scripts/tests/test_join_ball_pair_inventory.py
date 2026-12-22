@@ -1,0 +1,39 @@
+import unittest
+from fractions import Fraction as F
+from scripts.verify_join_ball_arc_map import JoinBallMapCertificate
+from scripts.verify_join_ball_geometric_anchors import JoinBallGeometricAnchorCertificate
+from scripts.audit_join_ball_pair_inventory import audit_join_ball_pair_inventory
+
+class TestJoinBallPairInventory(unittest.TestCase):
+    def certificate(self):
+        source=(0,1,2,3,4,5); target=(0,11,12,13,14,5); circle=(20,21,22)
+        comb=JoinBallMapCertificate(source,target,circle,target+circle)
+        a=(F(-1,2),F(3,2),F(0)); b=(F(5,2),F(1),F(2))
+        src=tuple(tuple(a[k]+F(i,5)*(b[k]-a[k]) for k in range(3)) for i in range(6))
+        dst=(a,(F(0),F(2),F(1)),(F(2),F(0),F(1)),(F(0),F(0),F(0)),(F(2),F(2),F(-1)),b)
+        circle_pts=((F(0),F(0),F(4)),(F(1),F(2),F(5)),(F(-2),F(1),F(6)))
+        return JoinBallGeometricAnchorCertificate(comb,src,dst,circle_pts)
+
+    def test_complete_pair_counts_are_105_per_complex(self):
+        report=audit_join_ball_pair_inventory(self.certificate())
+        self.assertEqual(len(report.source.records),105)
+        self.assertEqual(len(report.target.records),105)
+        for inventory in (report.source,report.target):
+            self.assertEqual(sum(inventory.counts.values()),105)
+            self.assertEqual(set(inventory.counts),{'face','edge','vertex','disjoint'})
+
+    def test_every_emitted_normal_is_directly_verified(self):
+        report=audit_join_ball_pair_inventory(self.certificate())
+        for inventory in (report.source,report.target):
+            for record in inventory.records:
+                if record.normal is not None:
+                    self.assertTrue(record.certified,record.reason)
+                    self.assertTrue(all(isinstance(x,F) for x in record.normal))
+
+    def test_unresolved_pairs_are_not_promoted(self):
+        report=audit_join_ball_pair_inventory(self.certificate())
+        self.assertGreater(len(report.source.unresolved),0)
+        self.assertGreater(len(report.target.unresolved),0)
+        self.assertFalse(report.all_pairs_certified)
+
+if __name__=='__main__': unittest.main()

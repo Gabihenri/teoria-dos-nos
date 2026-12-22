@@ -25,7 +25,7 @@ class JoinBallGlobalOrientationAudit:
     source: ComplexOrientationAudit
     target: ComplexOrientationAudit
     @property
-    coherent(self):
+    def coherent(self):
         return not self.errors and self.source.coherent and self.target.coherent
 
 def _parity_to_sorted(values):

@@ -33,4 +33,4 @@ Este diagnóstico classifica o comportamento dos intervalos projetados, mas não
 
 ## CI
 
-Pendente de execução e inspeção dos logs.
+CI **Verify oriented tangle transcription**, execução `51070447183`, job `157689377416`: `Ran 163 tests in 0.554s`, `OK`, conclusão `success`.

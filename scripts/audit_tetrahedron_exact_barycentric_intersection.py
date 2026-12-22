@@ -1,0 +1,46 @@
+"""Exact rational feasibility of intersections of two tetrahedra."""
+from __future__ import annotations
+from dataclasses import dataclass
+from fractions import Fraction
+from itertools import combinations
+
+@dataclass(frozen=True)
+class BarycentricIntersectionCertificate:
+    intersects: bool
+    left_weights: tuple[Fraction,...] | None
+    right_weights: tuple[Fraction,...] | None
+    witness: tuple[Fraction,Fraction,Fraction] | None
+    basis_columns: tuple[int,...] | None
+
+def _solve_square(matrix,rhs):
+    n=len(rhs); a=[[Fraction(x) for x in matrix[i]]+[Fraction(rhs[i])] for i in range(n)]
+    for col in range(n):
+        pivot=next((r for r in range(col,n) if a[r][col]),None)
+        if pivot is None: return None
+        a[col],a[pivot]=a[pivot],a[col]
+        scale=a[col][col]; a[col]=[x/scale for x in a[col]]
+        for r in range(n):
+            if r==col: continue
+            factor=a[r][col]
+            if factor: a[r]=[a[r][k]-factor*a[col][k] for k in range(n+1)]
+    return tuple(a[i][-1] for i in range(n))
+
+def exact_tetrahedron_intersection(left,right):
+    """BFS enumeration for lambda,mu >=0, sum(lambda)=sum(mu)=1, Pλ=Qμ."""
+    if len(left)!=4 or len(right)!=4: raise ValueError("each tetrahedron needs four vertices")
+    columns=[]
+    for p in left: columns.append((Fraction(p[0]),Fraction(p[1]),Fraction(p[2]),Fraction(1),Fraction(0)))
+    for q in right: columns.append((-Fraction(q[0]),-Fraction(q[1]),-Fraction(q[2]),Fraction(0),Fraction(1)))
+    rhs=(Fraction(0),Fraction(0),Fraction(0),Fraction(1),Fraction(1))
+    for basis in combinations(range(8),5):
+        matrix=[[columns[j][i] for j in basis] for i in range(5)]
+        solution=_solve_square(matrix,rhs)
+        if solution is None or any(x<0 for x in solution): continue
+        weights=[Fraction(0)]*8
+        for j,x in zip(basis,solution): weights[j]=x
+        lam=tuple(weights[:4]); mu=tuple(weights[4:])
+        witness=tuple(sum(lam[i]*left[i][k] for i in range(4)) for k in range(3))
+        other=tuple(sum(mu[i]*right[i][k] for i in range(4)) for k in range(3))
+        if witness==other:
+            return BarycentricIntersectionCertificate(True,lam,mu,witness,tuple(basis))
+    return BarycentricIntersectionCertificate(False,None,None,None,None)

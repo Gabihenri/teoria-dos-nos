@@ -1,0 +1,41 @@
+"""Conservative aggregate audit for a geometric join-ball realization."""
+from __future__ import annotations
+from dataclasses import dataclass
+from scripts.verify_join_ball_geometric_anchors import JoinBallGeometricAnchorCertificate, audit_join_ball_geometric_anchors
+from scripts.verify_join_ball_tetrahedra import audit_join_ball_tetrahedra
+from scripts.audit_join_ball_pair_inventory import audit_join_ball_pair_inventory, summarize_join_ball_pair_inventory
+from scripts.audit_join_ball_global_orientation import audit_join_ball_global_orientation
+from scripts.audit_join_ball_boundary_geometry import audit_join_ball_boundary_geometry
+
+@dataclass(frozen=True)
+class JoinBallGeometricRealizationAudit:
+    errors: tuple[str,...]
+    anchor_compatibility: bool
+    tetrahedra_nondegenerate: bool
+    all_pair_intersections_certified: bool
+    global_orientation_coherent: bool
+    boundary_geometrically_embedded: bool
+    pair_summary: dict
+    @property
+    def certified_embedded_3ball(self) -> bool:
+        return (not self.errors and self.anchor_compatibility and self.tetrahedra_nondegenerate
+                and self.all_pair_intersections_certified and self.global_orientation_coherent
+                and self.boundary_geometrically_embedded)
+
+def audit_join_ball_geometric_realization(cert: JoinBallGeometricAnchorCertificate):
+    anchors=audit_join_ball_geometric_anchors(cert)
+    if not anchors.certified_anchor_compatibility:
+        return JoinBallGeometricRealizationAudit(("invalid geometric anchors",),False,False,False,False,False,{})
+    volume=audit_join_ball_tetrahedra(cert)
+    pairs=audit_join_ball_pair_inventory(cert)
+    orientation=audit_join_ball_global_orientation(cert)
+    boundary=audit_join_ball_boundary_geometry(cert)
+    return JoinBallGeometricRealizationAudit(
+        tuple(pairs.errors)+tuple(orientation.errors)+tuple(boundary.errors),
+        anchors.certified_anchor_compatibility,
+        volume.all_tetrahedra_nondegenerate,
+        pairs.all_pairs_certified,
+        orientation.coherent,
+        boundary.both_boundaries_embedded,
+        summarize_join_ball_pair_inventory(pairs),
+    )

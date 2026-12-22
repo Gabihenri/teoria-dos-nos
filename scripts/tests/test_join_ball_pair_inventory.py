@@ -30,6 +30,12 @@ class TestJoinBallPairInventory(unittest.TestCase):
                     self.assertTrue(record.certified,record.reason)
                     self.assertTrue(all(isinstance(x,F) for x in record.normal))
 
+    def test_unresolved_disjoint_pairs_report_projection_diagnostics(self):
+        report=audit_join_ball_pair_inventory(self.certificate())
+        unresolved=[r for r in report.source.unresolved+report.target.unresolved if r.kind=='disjoint']
+        for record in unresolved:
+            self.assertIn('zero-margin axes',record.reason)
+            self.assertIn('overlapping axes',record.reason)
     def test_unresolved_pairs_are_not_promoted(self):
         report=audit_join_ball_pair_inventory(self.certificate())
         self.assertGreater(len(report.source.unresolved),0)

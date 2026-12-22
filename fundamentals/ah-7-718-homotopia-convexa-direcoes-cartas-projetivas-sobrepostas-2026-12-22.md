@@ -69,4 +69,4 @@ Não se trata de isotopia ambiente do arco: não foram construídos planos trans
 
 ## CI
 
-Pendente de execução e inspeção dos logs.
+CI Verify oriented tangle transcription, execução 51082454992, job 157730885649: Ran 214 tests in 32.168s, OK, conclusão success.

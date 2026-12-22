@@ -1,6 +1,6 @@
 import unittest
 from fractions import Fraction as F
-from scripts.audit_join_tetrahedron_lower_dimensional_pairs import audit_lower_dimensional_tetrahedron_pairs, _fm_feasible
+from scripts.audit_join_tetrahedron_lower_dimensional_pairs import audit_lower_dimensional_tetrahedron_pairs, _fm_feasible, _fm_solution
 
 class TestLowerDimensionalTetrahedronPairs(unittest.TestCase):
     def test_shared_edge_strict_separator(self):
@@ -31,6 +31,11 @@ class TestLowerDimensionalTetrahedronPairs(unittest.TestCase):
         self.assertTrue(_fm_feasible(((F(1),F(0),F(0),F(1)),(F(0),F(1),F(0),F(1)),(F(0),F(0),F(1),F(1)))))
         self.assertFalse(_fm_feasible(((F(1),F(0),F(0),F(1)),(F(-1),F(0),F(0),F(1)))))
 
+    def test_fourier_motzkin_returns_verifiable_rational_solution(self):
+        system=((F(1),F(0),F(0),F(1)),(F(0),F(1),F(0),F(1)),(F(0),F(0),F(1),F(1)))
+        solution=_fm_solution(system)
+        self.assertIsNotNone(solution)
+        self.assertTrue(all(sum(row[i]*solution[i] for i in range(3))>=row[3] for row in system))
     def test_touching_without_strict_certificate_is_inconclusive(self):
         pts={0:(F(0),F(0),F(0)),1:(F(1),F(0),F(0)),2:(F(0),F(1),F(0)),3:(F(0),F(0),F(1)),
              4:(F(1),F(1),F(1)),5:(F(2),F(1),F(1)),6:(F(1),F(2),F(1))}

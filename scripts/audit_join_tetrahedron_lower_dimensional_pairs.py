@@ -89,7 +89,7 @@ def _fm_solution(inequalities):
             normalized[key]=key
         current=list(normalized.values())
     if any(row[-1]>0 for row in current): return None
-    solution=[]
+    solution=[Fraction(0)]*(3-len(levels))
     for positive,negative in reversed(levels):
         lower=[]; upper=[]
         for coeff,rest in positive:

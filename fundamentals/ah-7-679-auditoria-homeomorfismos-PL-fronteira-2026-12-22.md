@@ -34,3 +34,7 @@ O auditor não decide se um complexo arbitrário é uma 3-bola, não verifica so
 ## Testes
 
 Cinco testes cobrem identidade válida, movimento de vértice de fronteira, reversão de orientação, tetraedro alvo ausente e mapa de vértices não bijetivo.
+
+## CI
+
+CI **Verify oriented tangle transcription #90**, execução `51064110019`, job `157667651998`: `Ran 128 tests in 0.053s`, `OK`, conclusão `success`.

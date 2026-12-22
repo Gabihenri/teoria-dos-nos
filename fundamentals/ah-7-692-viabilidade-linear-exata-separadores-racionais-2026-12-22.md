@@ -36,4 +36,4 @@ Esta etapa melhora os certificados de pares com aresta ou vértice comum. Não s
 
 ## CI
 
-Pendente de execução e inspeção dos logs.
+CI **Verify oriented tangle transcription**, execução `51069154512`, job `157684950909`: `Ran 156 tests in 0.131s`, `OK`, conclusão `success`. A primeira execução revelou um erro na indexação durante a eliminação sucessiva; o algoritmo foi corrigido para eliminar sempre a primeira variável restante e a suíte passou.

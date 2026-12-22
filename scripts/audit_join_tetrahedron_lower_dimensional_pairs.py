@@ -112,13 +112,10 @@ def _fm_solution(inequalities):
 def _fm_feasible(inequalities):
     return _fm_solution(inequalities) is not None
 
-def _separated_through_feature(left,right,shared,points):
+def _separator_normal(left,right,shared,points):
     base=points[shared[0]]
     left_vectors=[_subv(points[v],base) for v in left if v not in shared]
     right_vectors=[_subv(points[v],base) for v in right if v not in shared]
-    # Seek n with n.v >= 1 on one side and n.w <= -1 on the other.
-    # Homogeneity makes the normalization to 1 harmless whenever strict
-    # separation exists. For an edge, additionally impose n.edge = 0.
     for orientation in (1,-1):
         inequalities=[]
         for v in left_vectors:
@@ -129,9 +126,30 @@ def _separated_through_feature(left,right,shared,points):
             edge=_subv(points[shared[1]],base)
             inequalities.append(tuple(edge)+(Fraction(0),))
             inequalities.append(tuple(-x for x in edge)+(Fraction(0),))
-        if _fm_feasible(inequalities):
-            return True
-    return False
+        solution=_fm_solution(inequalities)
+        if solution is not None:
+            return tuple(orientation*x for x in solution)
+    return None
+
+def _separated_through_feature(left,right,shared,points):
+    return _separator_normal(left,right,shared,points) is not None
+
+@dataclass(frozen=True)
+class FeatureSeparationCertificate:
+    left_tetrahedron: tuple[int,int,int,int]
+    right_tetrahedron: tuple[int,int,int,int]
+    shared_vertices: tuple[int,...]
+    normal: tuple[Fraction,Fraction,Fraction]
+
+def collect_feature_separation_certificates(tetrahedra,points):
+    certificates=[]
+    for left,right in combinations(tetrahedra,2):
+        shared=tuple(v for v in left if v in right)
+        if len(shared) in (1,2):
+            normal=_separator_normal(left,right,shared,points)
+            if normal is not None:
+                certificates.append(FeatureSeparationCertificate(left,right,shared,normal))
+    return tuple(certificates)
 
 def audit_lower_dimensional_tetrahedron_pairs(
     tetrahedra: tuple[Tet,...], points: dict[int,Point3]

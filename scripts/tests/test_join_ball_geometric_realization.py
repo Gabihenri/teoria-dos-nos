@@ -38,4 +38,5 @@ class TestJoinBallGeometricRealization(unittest.TestCase):
         self.assertFalse(report.tetrahedra_nondegenerate)
         self.assertTrue(any("degenerate tetrahedron" in e for e in report.errors))
         self.assertFalse(report.certified_embedded_3ball)
-\nif __name__=='__main__': unittest.main()
+
+if __name__=='__main__': unittest.main()

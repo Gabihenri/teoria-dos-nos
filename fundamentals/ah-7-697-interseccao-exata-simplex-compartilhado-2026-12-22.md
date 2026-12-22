@@ -31,4 +31,4 @@ A etapa não demonstra isotopia ambiente do movimento R1 e não homologa G2.
 
 ## CI
 
-Pendente de execução e inspeção dos logs.
+CI **Verify oriented tangle transcription**, execução `51071471284`, job `157692870293`: `Ran 169 tests in 8.987s`, `OK`, conclusão `success`.

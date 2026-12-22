@@ -120,3 +120,33 @@ def audit_join_ball_pair_inventory(cert):
     errors=volume.errors
     return JoinBallPairInventory(errors,_inventory(st,sp),_inventory(tt,tp),
         all(volume.source_signed_determinants),all(volume.target_signed_determinants))
+@dataclass(frozen=True)
+class PairInventorySummary:
+    total: int
+    by_kind: tuple[tuple[str,int],...]
+    certified_by_kind: tuple[tuple[str,int],...]
+    unresolved_pairs: tuple[tuple[tuple[int,...],tuple[int,...],str,str],...]
+    intersecting_disjoint_pairs: tuple[tuple[tuple[int,...],tuple[int,...],tuple[Fraction,Fraction,Fraction]],...]
+
+def summarize_pair_inventory(inventory: ComplexPairInventory) -> PairInventorySummary:
+    kinds=("face","edge","vertex","disjoint")
+    unresolved=tuple((r.left,r.right,r.kind,r.reason) for r in inventory.records if not r.certified)
+    intersecting=tuple((r.left,r.right,r.witness) for r in inventory.records
+                       if r.kind=="disjoint" and r.intersection_status=="intersecting" and r.witness is not None)
+    return PairInventorySummary(
+        len(inventory.records),
+        tuple((k,sum(r.kind==k for r in inventory.records)) for k in kinds),
+        tuple((k,sum(r.kind==k and r.certified for r in inventory.records)) for k in kinds),
+        unresolved,
+        intersecting,
+    )
+
+def summarize_join_ball_pair_inventory(report: JoinBallPairInventory):
+    return {
+        "errors": report.errors,
+        "source": summarize_pair_inventory(report.source),
+        "target": summarize_pair_inventory(report.target),
+        "source_nondegenerate": report.source_nondegenerate,
+        "target_nondegenerate": report.target_nondegenerate,
+        "all_pairs_certified": report.all_pairs_certified,
+    }

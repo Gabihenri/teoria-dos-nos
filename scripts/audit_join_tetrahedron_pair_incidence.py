@@ -69,14 +69,14 @@ def audit_join_tetrahedron_pairs(
     source_points.update(zip(cert.combinatorial.circle_vertices,cert.circle_points))
     target_points=dict(zip(cert.combinatorial.target_path,cert.target_path_points))
     target_points.update(zip(cert.combinatorial.circle_vertices,cert.circle_points))
-    totals=[0,0,0,0,0,0]
+    totals=[0,0,0,0,0]
     for points,path in ((source_points,cert.combinatorial.source_path),
                         (target_points,cert.combinatorial.target_path)):
         result=_audit(points,path,cert.combinatorial.circle_vertices)
         totals=[a+b for a,b in zip(totals,result[1:])]
     errors=[]
+    if totals[3]:
+        errors.append(f"{totals[3]} tetrahedron pairs remain inconclusive")
     if totals[4]:
-        errors.append(f"{totals[4]} tetrahedron pairs remain inconclusive")
-    if totals[5]:
-        errors.append(f"{totals[5]} shared-face pairs overlap on the same side")
-    return TetrahedronPairAudit(tuple(errors),totals[0],totals[1],totals[2],totals[3],totals[4]+totals[5])
+        errors.append(f"{totals[4]} shared-face pairs overlap on the same side")
+    return TetrahedronPairAudit(tuple(errors),totals[0],totals[1],totals[2],totals[3],totals[4])

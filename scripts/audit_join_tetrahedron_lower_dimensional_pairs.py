@@ -79,6 +79,8 @@ def _separated_through_feature(left,right,shared,points):
             if n!=(0,0,0): axes.append(n)
     # A strict feasible normal can lie between extreme candidate rays;
     # include pairwise sums to sample interiors of the exact polyhedral cone.
+    aggregate=tuple(sum(v[i] for v in left_vectors)-sum(v[i] for v in right_vectors) for i in range(3))
+    if aggregate!=(0,0,0): axes.append(aggregate)
     boundary_axes=list(axes)
     for a,b in combinations(boundary_axes,2):
         candidate=tuple(a[i]+b[i] for i in range(3))

@@ -42,4 +42,14 @@ class TestJoinBallPairInventory(unittest.TestCase):
         self.assertGreater(len(report.target.unresolved),0)
         self.assertFalse(report.all_pairs_certified)
 
+
+    def test_shared_face_edge_vertex_pairs_are_checked_by_exact_extreme_points(self):
+        report=audit_join_ball_pair_inventory(self.certificate())
+        shared=[r for inv in (report.source,report.target) for r in inv.records if r.kind in ('face','edge','vertex')]
+        self.assertTrue(shared)
+        for record in shared:
+            if record.certified:
+                self.assertTrue(record.intersection_vertices)
+                self.assertTrue(all(record.intersection_status=='intersecting' for _ in (0,)))
+
 if __name__=='__main__': unittest.main()

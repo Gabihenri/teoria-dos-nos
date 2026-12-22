@@ -41,3 +41,7 @@ O certificado resolve a ambiguidade over/under no crossing projetado. **Não cer
 ## Classificação
 
 Levantamento espacial racional local do crossing de R1, com separação vertical estrita. Evidência geométrica exata e limitada ao crossing; isotopia ambiente e embedding global permanecem questões abertas.
+
+## CI
+
+CI **Verify oriented tangle transcription #95**, execução `51065021243`, job `157670755973`: `Ran 133 tests in 0.032s`, `OK`, conclusão `success`.

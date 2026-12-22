@@ -45,4 +45,4 @@ A coerência de orientação e a incidência correta são condições necessári
 
 ## CI
 
-Pendente de execução e inspeção dos logs.
+CI **Verify oriented tangle transcription**, execução `51072244283`, job `157695541045`: `Ran 172 tests in 10.827s`, `OK`, conclusão `success`.

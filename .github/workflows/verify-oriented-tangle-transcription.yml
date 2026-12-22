@@ -56,6 +56,8 @@ on:
   pull_request:
     paths:
       - 'scripts/verify_pl_ball_map.py'
+      - 'scripts/verify_join_ball_arc_map.py'
+      - 'scripts/tests/test_join_ball_arc_map.py'
       - 'scripts/verify_r1_spatial_lift.py'
       - 'scripts/verify_r1_spatial_embedding.py'
       - 'scripts/tests/test_r1_spatial_embedding.py'

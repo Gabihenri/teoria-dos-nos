@@ -18,7 +18,6 @@ class TestJoinBallGlobalOrientation(unittest.TestCase):
         report=audit_join_ball_global_orientation(self.certificate())
         for item in (report.source,report.target):
             self.assertEqual(item.tetrahedra_checked,15)
-            self.assertEqual(item.interior_faces_checked+item.boundary_faces_checked*0, item.interior_faces_checked)
             self.assertEqual(item.interior_faces_checked+item.boundary_faces_checked,33)
             self.assertEqual(item.boundary_faces_checked,6)
             self.assertFalse(item.invalid_incidence_faces)

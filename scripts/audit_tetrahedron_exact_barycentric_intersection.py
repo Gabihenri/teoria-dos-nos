@@ -72,3 +72,20 @@ def exact_intersection_extreme_points(left,right):
         if p==q:
             points[p]=(lam,mu)
     return tuple(sorted(points))
+
+def exact_point_in_simplex(point,vertices):
+    """Return exact barycentric weights if point belongs to simplex, else None."""
+    m=len(vertices)
+    if not 1<=m<=4:
+        raise ValueError("simplex needs between one and four vertices")
+    cols=[(Fraction(v[0]),Fraction(v[1]),Fraction(v[2]),Fraction(1)) for v in vertices]
+    target=(Fraction(point[0]),Fraction(point[1]),Fraction(point[2]),Fraction(1))
+    for rows in combinations(range(4),m):
+        matrix=[[cols[j][i] for j in range(m)] for i in rows]
+        rhs=[target[i] for i in rows]
+        weights=_solve_square(matrix,rhs)
+        if weights is None or any(x<0 for x in weights):
+            continue
+        if all(sum(weights[j]*cols[j][i] for j in range(m))==target[i] for i in range(4)):
+            return tuple(weights)
+    return None

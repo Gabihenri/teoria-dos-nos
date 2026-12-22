@@ -6,6 +6,7 @@ from fractions import Fraction
 from scripts.verify_join_ball_geometric_anchors import JoinBallGeometricAnchorCertificate, audit_join_ball_geometric_anchors
 from scripts.audit_join_tetrahedron_lower_dimensional_pairs import _separator_normal, _disjoint_sat, _subv, _dot, _face_normals, _edges, _cross
 from scripts.verify_join_ball_tetrahedra import _sub, _det, audit_join_ball_tetrahedra
+from scripts.audit_tetrahedron_exact_barycentric_intersection import exact_tetrahedron_intersection
 
 @dataclass(frozen=True)
 class PairRecord:
@@ -16,6 +17,8 @@ class PairRecord:
     certified: bool
     normal: tuple[Fraction,Fraction,Fraction] | None = None
     reason: str = ""
+    intersection_status: str = "not-computed"
+    witness: tuple[Fraction,Fraction,Fraction] | None = None
 
 @dataclass(frozen=True)
 class ComplexPairInventory:
@@ -97,7 +100,13 @@ def _inventory(tets,points):
                 zero=sum(gap==0 for gap in margins)
                 overlap=sum(gap<0 for gap in margins)
                 reason=f"no strict separator: {zero} zero-margin axes, {overlap} overlapping axes; SAT does not certify disjointness"
-            records.append(PairRecord(left,right,shared,"disjoint",ok,None,reason))
+            exact=exact_tetrahedron_intersection([points[v] for v in left],[points[v] for v in right])
+            status="intersecting" if exact.intersects else "disjoint"
+            if exact.intersects and not ok:
+                reason += "; exact barycentric witness proves intersection"
+            elif not exact.intersects and not ok:
+                reason += "; exact barycentric feasibility proves disjointness"
+            records.append(PairRecord(left,right,shared,"disjoint",ok or not exact.intersects,None,reason,status,exact.witness))
         else:
             records.append(PairRecord(left,right,shared,"disjoint",False,None,"duplicate tetrahedron or invalid shared-vertex count"))
     return ComplexPairInventory(tuple(records))

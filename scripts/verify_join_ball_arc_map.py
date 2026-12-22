@@ -1,10 +1,9 @@
 """Combinatorial PL 3-ball model: interval join a triangulated circle.
 
 The join of a path interval P with a 3-cycle C is a triangulated 3-ball.
-Its boundary is the suspension of C over the two endpoints of P.
-A simplicial isomorphism fixing those boundary vertices pointwise is a
-combinatorial PL homeomorphism relative to the boundary. This module does
-not certify a geometric realization of a particular spatial arc in R^3.
+The audit checks tetrahedral incidence and the exact boundary triangles,
+as well as a simplicial map carrying the marked path and fixing the boundary.
+It remains an abstract combinatorial certificate, not a geometric R1 model.
 """
 from __future__ import annotations
 from dataclasses import dataclass
@@ -23,6 +22,8 @@ class JoinBallMapAudit:
     tetrahedra_checked: int
     boundary_vertices_fixed: int
     path_edges_checked: int
+    boundary_triangles_checked: int = 0
+    interior_triangles_checked: int = 0
 
     @property
     def certified_combinatorial_pl_homeomorphism(self) -> bool:
@@ -35,6 +36,39 @@ def _facets(path, circle):
         frozenset((a,b,c,d))
         for a,b in edges for c,d in circle_edges
     }
+
+def _face_incidence(tetrahedra):
+    incidence={}
+    for tet in tetrahedra:
+        for face in combinations(tet,3):
+            key=frozenset(face)
+            incidence[key]=incidence.get(key,0)+1
+    return incidence
+
+def _boundary_triangles(path,circle):
+    return {
+        frozenset((endpoint,a,b))
+        for endpoint in (path[0],path[-1])
+        for a,b in ((circle[0],circle[1]),(circle[1],circle[2]),(circle[2],circle[0]))
+    }
+
+def _audit_ball_complex(path,circle,label):
+    errors=[]
+    tetrahedra=tuple(_facets(path,circle))
+    if len(tetrahedra)!=(len(path)-1)*3:
+        errors.append(f"{label}: duplicate or missing tetrahedra")
+    incidence=_face_incidence(tetrahedra)
+    expected=_boundary_triangles(path,circle)
+    actual={face for face,count in incidence.items() if count==1}
+    if actual!=expected:
+        errors.append(f"{label}: boundary triangles do not equal the prescribed suspension")
+    if any(count not in (1,2) for count in incidence.values()):
+        errors.append(f"{label}: a triangular face has invalid incidence")
+    if any(count==2 and face in expected for face,count in incidence.items()):
+        errors.append(f"{label}: a prescribed boundary triangle is incident to two tetrahedra")
+    if any(count==1 and face not in expected for face,count in incidence.items()):
+        errors.append(f"{label}: an unexpected boundary triangle was found")
+    return errors,tetrahedra,len(actual),sum(count==2 for count in incidence.values())
 
 def audit_join_ball_map(cert: JoinBallMapCertificate) -> JoinBallMapAudit:
     errors=[]
@@ -63,13 +97,24 @@ def audit_join_ball_map(cert: JoinBallMapCertificate) -> JoinBallMapAudit:
     fixed=sum(mapping[v]==v for v in boundary)
     if fixed!=len(boundary):
         errors.append("boundary vertices are not all fixed pointwise")
-    source_facets=_facets(cert.source_path,cert.circle_vertices)
-    target_facets=_facets(cert.target_path,cert.circle_vertices)
+    source_errors,source_facets,source_boundary,source_interior=_audit_ball_complex(
+        cert.source_path,cert.circle_vertices,"source"
+    )
+    target_errors,target_facets,target_boundary,target_interior=_audit_ball_complex(
+        cert.target_path,cert.circle_vertices,"target"
+    )
+    errors.extend(source_errors+target_errors)
     mapped_facets={frozenset(mapping[v] for v in facet) for facet in source_facets}
-    if mapped_facets!=target_facets:
+    if mapped_facets!=set(target_facets):
         errors.append("join tetrahedra are not mapped bijectively")
+    mapped_boundary={frozenset(mapping[v] for v in face)
+                     for face in _boundary_triangles(cert.source_path,cert.circle_vertices)}
+    if mapped_boundary!=_boundary_triangles(cert.target_path,cert.circle_vertices):
+        errors.append("boundary triangles are not mapped bijectively")
     edge_checks=0
     for a,b in zip(cert.source_path,cert.source_path[1:]):
         if mapping[a] in cert.target_path and mapping[b] in cert.target_path:
             edge_checks+=1
-    return JoinBallMapAudit(tuple(errors),len(mapped_facets),fixed,edge_checks)
+    return JoinBallMapAudit(tuple(errors),len(mapped_facets),fixed,edge_checks,
+                            min(source_boundary,target_boundary),
+                            min(source_interior,target_interior))

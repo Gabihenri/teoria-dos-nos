@@ -38,7 +38,7 @@ class JoinBallPairInventory:
     source_nondegenerate: bool
     target_nondegenerate: bool
     @property
-    all_pairs_certified(self):
+    def all_pairs_certified(self):
         return not self.errors and not self.source.unresolved and not self.target.unresolved and self.source_nondegenerate and self.target_nondegenerate
 
 def _build(path,circle,path_points,circle_points):

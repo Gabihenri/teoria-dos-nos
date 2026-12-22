@@ -62,33 +62,54 @@ def _disjoint_sat(left,right,points):
             if n!=(0,0,0): axes.append(n)
     return any(_strictly_separated_on_axis(A,B,n) for n in axes)
 
+def _fm_feasible(inequalities):
+    """Exact Fourier-Motzkin feasibility for rational a.x >= b in R^3."""
+    current=[tuple(Fraction(x) for x in row) for row in inequalities]
+    for variable in range(3):
+        positive=[]; negative=[]; zero=[]
+        for row in current:
+            coeff=row[variable]
+            rest=row[:variable]+row[variable+1:3]+(row[3],)
+            if coeff>0: positive.append((coeff,rest))
+            elif coeff<0: negative.append((coeff,rest))
+            else: zero.append(rest)
+        nxt=list(zero)
+        for p,up in positive:
+            for n,un in negative:
+                # (-n)*up + p*un eliminates the current variable.
+                nxt.append(tuple((-n)*up[k]+p*un[k] for k in range(3)))
+        # Normalize positive multiples and remove duplicates.
+        normalized={}
+        for row in nxt:
+            coeffs=row[:-1]; rhs=row[-1]
+            first=next((x for x in coeffs if x),None)
+            if first is None:
+                if rhs>0: return False
+                continue
+            scale=abs(first)
+            key=tuple(x/scale for x in coeffs)+(rhs/scale,)
+            normalized[key]=key
+        current=list(normalized.values())
+    return all(row[3]<=0 for row in current)
+
 def _separated_through_feature(left,right,shared,points):
     base=points[shared[0]]
     left_vectors=[_subv(points[v],base) for v in left if v not in shared]
     right_vectors=[_subv(points[v],base) for v in right if v not in shared]
-    all_vectors=left_vectors+right_vectors
-    axes=[]
-    if len(shared)==2:
-        edge=_subv(points[shared[1]],base)
-        for v in all_vectors:
-            n=_cross(edge,v)
-            if n!=(0,0,0): axes.append(n)
-    elif len(shared)==1:
-        for a,b in combinations(all_vectors,2):
-            n=_cross(a,b)
-            if n!=(0,0,0): axes.append(n)
-    # A strict feasible normal can lie between extreme candidate rays;
-    # include pairwise sums to sample interiors of the exact polyhedral cone.
-    aggregate=tuple(sum(v[i] for v in left_vectors)-sum(v[i] for v in right_vectors) for i in range(3))
-    if aggregate!=(0,0,0): axes.append(aggregate)
-    boundary_axes=list(axes)
-    for a,b in combinations(boundary_axes,2):
-        candidate=tuple(a[i]+b[i] for i in range(3))
-        if candidate!=(0,0,0): axes.append(candidate)
-    for n in axes:
-        L=[_dot(v,n) for v in left_vectors]
-        R=[_dot(v,n) for v in right_vectors]
-        if (all(x>0 for x in L) and all(x<0 for x in R)) or (all(x<0 for x in L) and all(x>0 for x in R)):
+    # Seek n with n.v >= 1 on one side and n.w <= -1 on the other.
+    # Homogeneity makes the normalization to 1 harmless whenever strict
+    # separation exists. For an edge, additionally impose n.edge = 0.
+    for orientation in (1,-1):
+        inequalities=[]
+        for v in left_vectors:
+            inequalities.append(tuple(orientation*x for x in v)+(Fraction(1),))
+        for v in right_vectors:
+            inequalities.append(tuple(-orientation*x for x in v)+(Fraction(1),))
+        if len(shared)==2:
+            edge=_subv(points[shared[1]],base)
+            inequalities.append(tuple(edge)+(Fraction(0),))
+            inequalities.append(tuple(-x for x in edge)+(Fraction(0),))
+        if _fm_feasible(inequalities):
             return True
     return False
 

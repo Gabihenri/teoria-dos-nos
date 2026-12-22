@@ -49,3 +49,7 @@ Este é um exemplo efetivo de homeomorfismo PL de uma 3-bola fixando sua frontei
 ## Classificação
 
 Homeomorfismo PL relativo à fronteira demonstrado para o exemplo explícito. A isotopia ambiente decorre do princípio de Alexander AH.678. O teste computacional audita o mapa simplicial e seus dados geométricos, sob a triangulação explícita descrita acima.
+
+## CI
+
+CI **Verify oriented tangle transcription #91**, execução `51064367279`, job `157668534246`: `Ran 129 tests in 0.074s`, `OK`, conclusão `success`.

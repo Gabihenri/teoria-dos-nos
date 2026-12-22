@@ -43,3 +43,7 @@ Cinco testes cobrem:
 5. retrocesso colinear adjacente.
 
 **Classificação:** certificado parcial e conservador de separação espacial para instâncias racionais. Não é certificado de isotopia ambiente. G2 permanece sem homologação.
+
+## CI
+
+CI **Verify oriented tangle transcription #87**, execução `51062968534`, job `157663760995`: `Ran 114 tests in 0.027s`, `OK`, conclusão `success`.

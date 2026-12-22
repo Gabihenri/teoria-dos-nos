@@ -32,4 +32,4 @@ A aprovação de todos os testes de software verifica o comportamento do auditor
 
 ## CI
 
-Pendente de execução e inspeção dos logs.
+CI **Verify oriented tangle transcription**, execução `51073703216`, job `157700569956`: `Ran 178 tests in 19.067s`, `OK`, conclusão `success`.

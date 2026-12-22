@@ -37,6 +37,19 @@ def _path_graph(vertices,edges):
     deg=Counter(v for e in edges for v in e)
     return sum(deg[v]==1 for v in vertices)==2 and all(deg[v] in (1,2) for v in vertices)
 
+def _surface_vertex_links_are_manifold(link_triangles,boundary_vertices):
+    for v in {x for tri in link_triangles for x in tri}:
+        lv=set(); le=set()
+        for tri in link_triangles:
+            if v in tri:
+                rest=tuple(sorted(tri-{v}))
+                lv.update(rest)
+                if len(rest)==2: le.add(frozenset(rest))
+        if v in boundary_vertices:
+            if not _path_graph(lv,le): return False
+        else:
+            if not _cycle_graph(lv,le): return False
+    return True
 def audit_join_ball_vertex_edge_links(path_vertices,circle_vertices):
     errors=[]
     if len(path_vertices)!=6 or len(set(path_vertices))!=6:
@@ -62,9 +75,11 @@ def audit_join_ball_vertex_edge_links(path_vertices,circle_vertices):
         chi=len(link_vertices)-len(link_edges)+len(link_triangles)
         is_boundary_vertex=(v in (path_vertices[0],path_vertices[-1]) or v in circle_vertices)
         if not _connected(link_vertices,link_edges): errors.append(f"vertex {v}: link is disconnected")
+        boundary_vertices={x for e in boundary_edges for x in e}
+        if not _surface_vertex_links_are_manifold(link_triangles,boundary_vertices):
+            errors.append(f"vertex {v}: link has a nonmanifold vertex link")
         if is_boundary_vertex:
             deg=Counter(x for e in boundary_edges for x in e)
-            boundary_vertices={x for e in boundary_edges for x in e}
             if chi!=1 or not boundary_edges or not _cycle_graph(boundary_vertices,boundary_edges):
                 errors.append(f"vertex {v}: link is not a triangulated disk by Euler/boundary-cycle tests")
             else: vertex_disks+=1

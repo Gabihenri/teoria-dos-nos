@@ -35,4 +35,4 @@ O verificador confirma a testemunha de separação apresentada; não prova sozin
 
 ## CI
 
-Pendente de execução e inspeção dos logs.
+CI Verify oriented tangle transcription, execução 51075239586, job 157705841987: Ran 189 tests in 26.119s, OK, conclusão success.

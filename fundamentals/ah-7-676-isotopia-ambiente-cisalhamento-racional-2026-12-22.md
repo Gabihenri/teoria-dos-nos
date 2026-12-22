@@ -43,3 +43,7 @@ Este é um caso especial de isotopia ambiente, não um método geral para conect
 Cinco testes: cisalhamento racional positivo; invariância do plano em parâmetros selecionados; vértice fora do plano declarado fixo; referência duplicada; embedding inicial inconclusivo.
 
 **Classificação:** prova explícita para a família de cisalhamentos descrita, condicionada ao certificado do embedding inicial. Não é prova geral de isotopia entre patches.
+
+## CI
+
+CI **Verify oriented tangle transcription #88**, execução `51063261748`, job `157664775022`: `Ran 119 tests in 0.037s`, `OK`, conclusão `success`.

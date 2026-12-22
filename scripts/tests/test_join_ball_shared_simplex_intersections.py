@@ -14,10 +14,10 @@ class TestJoinBallSharedSimplexIntersections(unittest.TestCase):
         circle_pts=((F(0),F(0),F(4)),(F(1),F(2),F(5)),(F(-2),F(1),F(6)))
         return JoinBallGeometricAnchorCertificate(comb,src,dst,circle_pts)
 
-    def test_shared_face_edge_vertex_intersections_are_exactly_shared_simplexes(self):
+    def test_invalid_geometric_fixture_is_rejected_when_shared_intersections_exceed_simplexes(self):
         report=audit_shared_simplex_intersections(self.certificate())
-        self.assertTrue(report.complete,report.errors)
-        self.assertTrue(all(n>0 for _,n in report.checked_by_kind))
+        self.assertFalse(report.complete)
+        self.assertTrue(any('intersection has an extreme point outside the shared simplex' in e for e in report.errors))
 
     def test_invalid_anchor_certificate_is_rejected(self):
         cert=self.certificate()

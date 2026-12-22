@@ -22,9 +22,9 @@ class TestExactBarycentricIntersection(unittest.TestCase):
 
     def test_touching_at_one_point_is_intersection(self):
         a=((F(0),F(0),F(0)),(F(1),F(0),F(0)),(F(0),F(1),F(0)),(F(0),F(0),F(1)))
-        b=((F(1),F(1),F(1)),(F(2),F(1),F(1)),(F(1),F(2),F(1)),(F(1),F(1),F(2)))
+        b=((F(0),F(0),F(0)),(F(-1),F(0),F(0)),(F(0),F(-1),F(0)),(F(0),F(0),F(-1)))
         r=exact_tetrahedron_intersection(a,b)
         self.assertTrue(r.intersects)
-        self.assertEqual(r.witness,(F(1),F(1),F(1)))
+        self.assertEqual(r.witness,(F(0),F(0),F(0)))
 
 if __name__=='__main__': unittest.main()

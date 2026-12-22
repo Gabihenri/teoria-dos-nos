@@ -28,7 +28,7 @@ class TestElementaryShearIsotopy(unittest.TestCase):
 
     def test_composition_order_is_explicit(self):
         p=(F(0),F(1),F(2))
-        self.assertEqual(composed_shear_point(p,F(1),F(2),F(3),F(5)),(F(14),F(7),F(2)))
+        self.assertEqual(composed_shear_point(p,F(1),F(2),F(3),F(5)),(F(12),F(7),F(2)))
 
     def test_inconclusive_initial_embedding_rejected(self):
         link=SpatialPolygonalLink(

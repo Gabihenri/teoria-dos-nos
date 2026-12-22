@@ -35,3 +35,10 @@ A etapa usa a enumeração baricêntrica exata existente. A prova de completude 
 ## CI
 
 CI Verify oriented tangle transcription, execução 51076533769, job 157710302698: Ran 191 tests in 46.998s, OK, conclusão success.
+
+
+## Revisão crítica posterior
+
+A execução ampliada da CI 51078045898 incluiu pela primeira vez o teste dedicado desta auditoria. O teste positivo falhou: a geometria usada como fixture produz pares cuja interseção tem extremos fora do simplex compartilhado. Portanto, a fixture não é um embedding geométrico do complexo combinatório.
+
+A falha foi preservada como descoberta, e o teste foi alterado para exigir que a auditoria rejeite explicitamente essa configuração inválida. A AH.707 não deve ser interpretada como certificação positiva da realização concreta. A existência de uma realização espacial PL injetiva permanece em aberto. A aprovação anterior de 191 testes não executava este módulo dedicado e não valida essa alegação.

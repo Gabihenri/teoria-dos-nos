@@ -96,13 +96,15 @@ def _inventory(tets,points):
             sat_disjoint=any(gap>0 for gap in margins)
             exact=exact_tetrahedron_intersection([points[v] for v in left],[points[v] for v in right])
             status="intersecting" if exact.intersects else "disjoint"
-            ok=sat_disjoint or not exact.intersects
-            if exact.intersects and not sat_disjoint:
+            ok=sat_disjoint and not exact.intersects
+            if exact.intersects and sat_disjoint:
+                reason="CONTRADICTION: SAT reports strict separation but exact barycentric system has an intersection witness"
+            elif exact.intersects:
                 reason="exact barycentric witness proves geometric intersection"
-            elif not exact.intersects:
-                reason="exact barycentric infeasibility proves disjointness"
+            elif sat_disjoint:
+                reason="SAT and exact barycentric infeasibility agree: disjointness certified"
             else:
-                reason="strict SAT separation and barycentric test disagree"
+                reason="exact barycentric infeasibility found, but no strict SAT axis; conservative unresolved classification"
             records.append(PairRecord(left,right,shared,"disjoint",ok,None,reason,status,exact.witness))
         else:
             records.append(PairRecord(left,right,shared,"disjoint",False,None,"duplicate tetrahedron or invalid shared-vertex count"))

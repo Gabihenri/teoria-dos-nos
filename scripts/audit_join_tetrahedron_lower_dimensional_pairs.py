@@ -77,6 +77,12 @@ def _separated_through_feature(left,right,shared,points):
         for a,b in combinations(all_vectors,2):
             n=_cross(a,b)
             if n!=(0,0,0): axes.append(n)
+    # A strict feasible normal can lie between extreme candidate rays;
+    # include pairwise sums to sample interiors of the exact polyhedral cone.
+    boundary_axes=list(axes)
+    for a,b in combinations(boundary_axes,2):
+        candidate=tuple(a[i]+b[i] for i in range(3))
+        if candidate!=(0,0,0): axes.append(candidate)
     for n in axes:
         L=[_dot(v,n) for v in left_vectors]
         R=[_dot(v,n) for v in right_vectors]

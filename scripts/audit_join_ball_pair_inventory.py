@@ -6,7 +6,7 @@ from fractions import Fraction
 from scripts.verify_join_ball_geometric_anchors import JoinBallGeometricAnchorCertificate, audit_join_ball_geometric_anchors
 from scripts.audit_join_tetrahedron_lower_dimensional_pairs import _separator_normal, _disjoint_sat, _subv, _dot, _face_normals, _edges, _cross
 from scripts.verify_join_ball_tetrahedra import _sub, _det, audit_join_ball_tetrahedra
-from scripts.audit_tetrahedron_exact_barycentric_intersection import exact_tetrahedron_intersection
+from scripts.audit_tetrahedron_exact_barycentric_intersection import exact_tetrahedron_intersection, exact_intersection_extreme_points, exact_point_in_simplex
 
 @dataclass(frozen=True)
 class PairRecord:
@@ -19,6 +19,7 @@ class PairRecord:
     reason: str = ""
     intersection_status: str = "not-computed"
     witness: tuple[Fraction,Fraction,Fraction] | None = None
+    intersection_vertices: tuple[tuple[Fraction,Fraction,Fraction],...] = ()
 
 @dataclass(frozen=True)
 class ComplexPairInventory:
@@ -76,37 +77,33 @@ def _inventory(tets,points):
     records=[]
     for left,right in combinations(tets,2):
         shared=tuple(v for v in left if v in right)
-        if len(shared)==3:
-            ok=_face_pair(left,right,shared,points)
-            records.append(PairRecord(left,right,shared,"face",ok,None,"opposite sides of shared face" if ok else "face-side test inconclusive or same-side"))
-        elif len(shared) in (1,2):
-            normal=_separator_normal(left,right,shared,points)
-            kind="edge" if len(shared)==2 else "vertex"
-            if normal is None:
-                records.append(PairRecord(left,right,shared,kind,False,None,"no strict rational separator found"))
-            else:
-                base=points[shared[0]]
-                lv=[_dot(normal,_subv(points[v],base)) for v in left if v not in shared]
-                rv=[_dot(normal,_subv(points[v],base)) for v in right if v not in shared]
-                orthogonal=(len(shared)!=2 or _dot(normal,_subv(points[shared[1]],base))==0)
-                ok=orthogonal and (all(x>0 for x in lv) and all(x<0 for x in rv) or all(x<0 for x in lv) and all(x>0 for x in rv))
-                records.append(PairRecord(left,right,shared,kind,ok,normal,"normal independently satisfies strict inequalities" if ok else "reconstructed normal failed direct verification"))
+        if len(shared) in (1,2,3):
+            kind={1:"vertex",2:"edge",3:"face"}[len(shared)]
+            left_points=[points[v] for v in left]
+            right_points=[points[v] for v in right]
+            extremes=exact_intersection_extreme_points(left_points,right_points)
+            shared_simplex=[points[v] for v in shared]
+            memberships=[exact_point_in_simplex(p,shared_simplex) for p in extremes]
+            ok=bool(extremes) and all(w is not None for w in memberships)
+            reason=("exact intersection equals the shared simplex" if ok else
+                    "intersection has an extreme point outside the shared simplex" if extremes else
+                    "intersection feasibility/extreme-point enumeration inconclusive")
+            records.append(PairRecord(left,right,shared,kind,ok,None,reason,
+                                      "intersecting" if extremes else "disjoint",
+                                      extremes[0] if extremes else None,tuple(extremes)))
         elif len(shared)==0:
             margins=_sat_axis_margins(left,right,points)
-            ok=any(gap>0 for gap in margins)
-            if ok:
-                reason="strict SAT separation certified"
-            else:
-                zero=sum(gap==0 for gap in margins)
-                overlap=sum(gap<0 for gap in margins)
-                reason=f"no strict separator: {zero} zero-margin axes, {overlap} overlapping axes; SAT does not certify disjointness"
+            sat_disjoint=any(gap>0 for gap in margins)
             exact=exact_tetrahedron_intersection([points[v] for v in left],[points[v] for v in right])
             status="intersecting" if exact.intersects else "disjoint"
-            if exact.intersects and not ok:
-                reason += "; exact barycentric witness proves intersection"
-            elif not exact.intersects and not ok:
-                reason += "; exact barycentric feasibility proves disjointness"
-            records.append(PairRecord(left,right,shared,"disjoint",ok or not exact.intersects,None,reason,status,exact.witness))
+            ok=sat_disjoint or not exact.intersects
+            if exact.intersects and not sat_disjoint:
+                reason="exact barycentric witness proves geometric intersection"
+            elif not exact.intersects:
+                reason="exact barycentric infeasibility proves disjointness"
+            else:
+                reason="strict SAT separation and barycentric test disagree"
+            records.append(PairRecord(left,right,shared,"disjoint",ok,None,reason,status,exact.witness))
         else:
             records.append(PairRecord(left,right,shared,"disjoint",False,None,"duplicate tetrahedron or invalid shared-vertex count"))
     return ComplexPairInventory(tuple(records))

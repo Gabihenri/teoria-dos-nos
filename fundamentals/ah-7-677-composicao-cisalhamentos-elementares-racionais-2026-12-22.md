@@ -38,3 +38,7 @@ Não é uma isotopia localmente suportada: pontos fora do eixo podem ser movidos
 ## Testes
 
 Quatro testes cobrem composição, eixo fixo, ordem de composição e rejeição de embedding inicial inconclusivo.
+
+## CI
+
+CI **Verify oriented tangle transcription #89**, execução `51063553329`, job `157665792630`: `Ran 123 tests in 0.043s`, `OK`, conclusão `success`.

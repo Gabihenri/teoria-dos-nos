@@ -50,6 +50,8 @@ on:
   pull_request:
     paths:
       - 'scripts/verify_pl_ball_map.py'
+      - 'scripts/verify_r1_spatial_lift.py'
+      - 'scripts/tests/test_r1_spatial_lift.py'
       - 'scripts/tests/test_pl_ball_map.py'
       - 'scripts/verify_spatial_elementary_shear_isotopy.py'
       - 'scripts/tests/test_spatial_elementary_shear_isotopy.py'

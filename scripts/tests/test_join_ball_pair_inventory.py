@@ -69,4 +69,5 @@ class TestJoinBallPairInventory(unittest.TestCase):
         self.assertFalse(_disjoint_pair_certified(False,False))
         self.assertFalse(_disjoint_pair_certified(False,True))
         self.assertTrue(_disjoint_pair_certified(True,False))
-\nif __name__=='__main__': unittest.main()
+
+if __name__=='__main__': unittest.main()

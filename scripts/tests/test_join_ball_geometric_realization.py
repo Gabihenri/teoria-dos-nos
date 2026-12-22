@@ -22,6 +22,7 @@ class TestJoinBallGeometricRealization(unittest.TestCase):
         self.assertIsInstance(report.global_orientation_coherent,bool)
         self.assertIsInstance(report.boundary_geometrically_embedded,bool)
         self.assertTrue(report.separation_witnesses_complete)
+        self.assertIsInstance(report.shared_simplex_intersections_complete,bool)
         self.assertEqual(report.pair_summary['source'].total,105)
         self.assertEqual(report.pair_summary['target'].total,105)
 

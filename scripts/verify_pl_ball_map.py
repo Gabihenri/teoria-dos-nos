@@ -22,6 +22,8 @@ class PLBallMapCertificate:
     target_tetrahedra: tuple[Tetrahedron,...]
     vertex_map: tuple[int,...]
     boundary_vertices: tuple[int,...]
+    source_arcs: tuple[tuple[int,...],...] = ()
+    target_arcs: tuple[tuple[int,...],...] = ()
 
 @dataclass(frozen=True)
 class PLBallMapAudit:
@@ -29,6 +31,7 @@ class PLBallMapAudit:
     mapped_tetrahedra: int
     boundary_vertices_fixed: int
     orientation_checks: int
+    marked_arcs_checked: int = 0
 
     @property
     def certified_relative_pl_homeomorphism(self) -> bool:
@@ -104,4 +107,32 @@ def audit_pl_ball_map(cert: PLBallMapCertificate) -> PLBallMapAudit:
             mapped+=1
         if mapped_set != target_set:
             errors.append("simplicial map is not onto target tetrahedra")
-    return PLBallMapAudit(tuple(errors),mapped,fixed,orientations)
+    if len(cert.source_arcs) != len(cert.target_arcs):
+        errors.append("source and target marked arc counts differ")
+    arc_checks = 0
+    source_edges = {tuple(sorted((a,b))) for tet in cert.source_tetrahedra
+                    for i,a in enumerate(tet) for b in tet[i+1:]}
+    target_edges = {tuple(sorted((a,b))) for tet in cert.target_tetrahedra
+                    for i,a in enumerate(tet) for b in tet[i+1:]}
+    for index, (source_arc, target_arc) in enumerate(zip(cert.source_arcs, cert.target_arcs)):
+        if len(source_arc) < 2 or len(target_arc) < 2:
+            errors.append(f"marked arc {index} has fewer than two vertices")
+            continue
+        if len(set(source_arc)) != len(source_arc) or len(set(target_arc)) != len(target_arc):
+            errors.append(f"marked arc {index} repeats a vertex")
+            continue
+        if any(v < 0 or v >= ns for v in source_arc) or any(v < 0 or v >= nt for v in target_arc):
+            errors.append(f"marked arc {index} has an out-of-range vertex")
+            continue
+        if any(tuple(sorted(edge)) not in source_edges for edge in zip(source_arc,source_arc[1:])):
+            errors.append(f"source marked arc {index} is not in the source 1-skeleton")
+            continue
+        if any(tuple(sorted(edge)) not in target_edges for edge in zip(target_arc,target_arc[1:])):
+            errors.append(f"target marked arc {index} is not in the target 1-skeleton")
+            continue
+        image = tuple(cert.vertex_map[v] for v in source_arc)
+        if image != target_arc:
+            errors.append(f"marked arc {index} is not mapped to its target path")
+            continue
+        arc_checks += 1
+    return PLBallMapAudit(tuple(errors),mapped,fixed,orientations,arc_checks)

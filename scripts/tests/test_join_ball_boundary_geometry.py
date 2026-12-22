@@ -22,7 +22,7 @@ class TestJoinBallBoundaryGeometry(unittest.TestCase):
 
     def test_degenerate_boundary_triangle_is_rejected(self):
         cert=self.certificate()
-        flat=((F(1),F(0),F(0)),(F(2),F(0),F(0)),(F(3),F(0),F(0)))
+        flat=((F(0),F(0),F(-1)),(F(1),F(0),F(0)),(F(2),F(0),F(0)))
         bad=JoinBallGeometricAnchorCertificate(cert.combinatorial,cert.source_path_points,cert.target_path_points,flat)
         report=audit_join_ball_boundary_geometry(bad)
         self.assertFalse(report.both_boundaries_embedded)

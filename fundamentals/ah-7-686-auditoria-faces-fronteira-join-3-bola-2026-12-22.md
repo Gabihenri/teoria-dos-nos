@@ -51,4 +51,4 @@ Auditoria combinatória de incidências e fronteira para o modelo de 3-bola da A
 
 ## CI
 
-CI pendente de execução e inspeção dos logs.
+CI **Verify oriented tangle transcription #102**, execução `51066486999`, job `157675808057`: `Ran 142 tests in 0.043s`, `OK`, conclusão `success`.

@@ -4,7 +4,7 @@ from dataclasses import dataclass
 from itertools import combinations
 from fractions import Fraction
 from scripts.verify_join_ball_geometric_anchors import JoinBallGeometricAnchorCertificate, audit_join_ball_geometric_anchors
-from scripts.audit_join_tetrahedron_lower_dimensional_pairs import _separator_normal, _disjoint_sat, _subv, _dot
+from scripts.audit_join_tetrahedron_lower_dimensional_pairs import _separator_normal, _disjoint_sat, _subv, _dot, _face_normals, _edges, _cross
 from scripts.verify_join_ball_tetrahedra import _sub, _det, audit_join_ball_tetrahedra
 
 @dataclass(frozen=True)
@@ -53,6 +53,22 @@ def _face_pair(left,right,shared,points):
     sr=_det(_sub(points[dr],a),_sub(b,a),_sub(c,a))
     return sl*sr<0
 
+
+def _sat_axis_margins(left,right,points):
+    A=[points[v] for v in left]; B=[points[v] for v in right]
+    axes=_face_normals(left,points)+_face_normals(right,points)
+    for a,b in _edges(left):
+        u=_subv(points[b],points[a])
+        for c,d in _edges(right):
+            v=_subv(points[d],points[c])
+            n=_cross(u,v)
+            if n!=(0,0,0): axes.append(n)
+    margins=[]
+    for axis in axes:
+        pa=[_dot(p,axis) for p in A]; pb=[_dot(p,axis) for p in B]
+        margins.append(max(min(pb)-max(pa),min(pa)-max(pb)))
+    return tuple(margins)
+
 def _inventory(tets,points):
     records=[]
     for left,right in combinations(tets,2):
@@ -73,8 +89,15 @@ def _inventory(tets,points):
                 ok=orthogonal and (all(x>0 for x in lv) and all(x<0 for x in rv) or all(x<0 for x in lv) and all(x>0 for x in rv))
                 records.append(PairRecord(left,right,shared,kind,ok,normal,"normal independently satisfies strict inequalities" if ok else "reconstructed normal failed direct verification"))
         elif len(shared)==0:
-            ok=_disjoint_sat(left,right,points)
-            records.append(PairRecord(left,right,shared,"disjoint",ok,None,"strict SAT axis found" if ok else "no strict SAT axis found"))
+            margins=_sat_axis_margins(left,right,points)
+            ok=any(gap>0 for gap in margins)
+            if ok:
+                reason="strict SAT separation certified"
+            else:
+                zero=sum(gap==0 for gap in margins)
+                overlap=sum(gap<0 for gap in margins)
+                reason=f"no strict separator: {zero} zero-margin axes, {overlap} overlapping axes; SAT does not certify disjointness"
+            records.append(PairRecord(left,right,shared,"disjoint",ok,None,reason))
         else:
             records.append(PairRecord(left,right,shared,"disjoint",False,None,"duplicate tetrahedron or invalid shared-vertex count"))
     return ComplexPairInventory(tuple(records))

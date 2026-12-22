@@ -42,5 +42,21 @@ class TestPLBallMap(unittest.TestCase):
         report=audit_pl_ball_map(cert)
         self.assertFalse(report.certified_relative_pl_homeomorphism)
 
+
+    def test_explicit_tetrahedral_ball_subdivision_moves_only_interior_vertex(self):
+        boundary=self.tetra()
+        source=boundary+((F(1,4),F(1,4),F(1,4)),)
+        target=boundary+((F(1,5),F(1,5),F(1,5)),)
+        cells=((0,1,2,4),(0,1,3,4),(0,2,3,4),(1,2,3,4))
+        cert=PLBallMapCertificate(
+            source,target,cells,cells,(0,1,2,3,4),(0,1,2,3)
+        )
+        report=audit_pl_ball_map(cert)
+        self.assertTrue(report.certified_relative_pl_homeomorphism,report.errors)
+        self.assertEqual(report.mapped_tetrahedra,4)
+        self.assertEqual(report.boundary_vertices_fixed,4)
+        self.assertEqual(report.orientation_checks,4)
+        self.assertNotEqual(source[4],target[4])
+
 if __name__=="__main__":
     unittest.main()

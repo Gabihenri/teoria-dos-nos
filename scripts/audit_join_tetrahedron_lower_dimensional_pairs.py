@@ -65,20 +65,18 @@ def _disjoint_sat(left,right,points):
 def _fm_feasible(inequalities):
     """Exact Fourier-Motzkin feasibility for rational a.x >= b in R^3."""
     current=[tuple(Fraction(x) for x in row) for row in inequalities]
-    for variable in range(3):
+    while current and len(current[0])>1:
         positive=[]; negative=[]; zero=[]
         for row in current:
-            coeff=row[variable]
-            rest=row[:variable]+row[variable+1:-1]+(row[-1],)
+            coeff=row[0]
+            rest=row[1:]
             if coeff>0: positive.append((coeff,rest))
             elif coeff<0: negative.append((coeff,rest))
             else: zero.append(rest)
         nxt=list(zero)
         for p,up in positive:
             for n,un in negative:
-                # (-n)*up + p*un eliminates the current variable.
-                nxt.append(tuple((-n)*up[k]+p*un[k] for k in range(3)))
-        # Normalize positive multiples and remove duplicates.
+                nxt.append(tuple((-n)*up[k]+p*un[k] for k in range(len(up))))
         normalized={}
         for row in nxt:
             coeffs=row[:-1]; rhs=row[-1]
@@ -91,6 +89,7 @@ def _fm_feasible(inequalities):
             normalized[key]=key
         current=list(normalized.values())
     return all(row[-1]<=0 for row in current)
+
 
 def _separated_through_feature(left,right,shared,points):
     base=points[shared[0]]

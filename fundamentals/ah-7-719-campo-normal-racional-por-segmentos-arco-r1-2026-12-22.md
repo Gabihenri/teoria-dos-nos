@@ -74,4 +74,4 @@ Isso **não** constrói ainda uma trivialização normal PL completa em uma vizi
 
 ## CI
 
-Pendente de execução e inspeção dos logs.
+CI Verify oriented tangle transcription, execução 51083121002, job 157733163702: 217 testes, OK, success.

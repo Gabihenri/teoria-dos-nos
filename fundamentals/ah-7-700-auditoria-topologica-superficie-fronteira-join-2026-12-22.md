@@ -45,4 +45,4 @@ O resultado é combinatório. Não demonstra que a aplicação geométrica das f
 
 ## CI
 
-Pendente de execução e inspeção dos logs.
+CI **Verify oriented tangle transcription**, execução `51072597515`, job `157696755173`: `Ran 174 tests in 15.058s`, `OK`, conclusão `success`.

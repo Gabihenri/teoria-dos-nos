@@ -73,6 +73,23 @@ def _sat_axis_margins(left,right,points):
         margins.append(max(min(pb)-max(pa),min(pa)-max(pb)))
     return tuple(margins)
 
+def _strict_separating_axis(left,right,points):
+    """Return an exact SAT axis and positive projection gap, or None."""
+    A=[points[v] for v in left]; B=[points[v] for v in right]
+    axes=_face_normals(left,points)+_face_normals(right,points)
+    for a,b in _edges(left):
+        u=_subv(points[b],points[a])
+        for c,d in _edges(right):
+            v=_subv(points[d],points[c])
+            n=_cross(u,v)
+            if n!=(0,0,0): axes.append(n)
+    for axis in axes:
+        pa=[_dot(p,axis) for p in A]; pb=[_dot(p,axis) for p in B]
+        gap=max(min(pb)-max(pa),min(pa)-max(pb))
+        if gap>0:
+            return tuple(Fraction(x) for x in axis),Fraction(gap)
+    return None
+
 def _disjoint_pair_certified(sat_disjoint: bool, exact_intersects: bool) -> bool:
     return sat_disjoint and not exact_intersects
 
@@ -96,7 +113,8 @@ def _inventory(tets,points):
                                       extremes[0] if extremes else None,tuple(extremes)))
         elif len(shared)==0:
             margins=_sat_axis_margins(left,right,points)
-            sat_disjoint=any(gap>0 for gap in margins)
+            separator=_strict_separating_axis(left,right,points)
+            sat_disjoint=separator is not None
             exact=exact_tetrahedron_intersection([points[v] for v in left],[points[v] for v in right])
             status="intersecting" if exact.intersects else "disjoint"
             ok=_disjoint_pair_certified(sat_disjoint,exact.intersects)
@@ -108,7 +126,7 @@ def _inventory(tets,points):
                 reason="SAT and exact barycentric infeasibility agree: disjointness certified"
             else:
                 reason="exact barycentric infeasibility found, but no strict SAT axis; conservative unresolved classification"
-            records.append(PairRecord(left,right,shared,"disjoint",ok,None,reason,status,exact.witness))
+            records.append(PairRecord(left,right,shared,"disjoint",ok,separator[0] if separator else None,reason,status,exact.witness))
         else:
             records.append(PairRecord(left,right,shared,"disjoint",False,None,"duplicate tetrahedron or invalid shared-vertex count"))
     return ComplexPairInventory(tuple(records))

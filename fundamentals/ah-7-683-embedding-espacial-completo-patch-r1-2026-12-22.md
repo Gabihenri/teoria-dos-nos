@@ -56,4 +56,4 @@ Portanto, esta etapa certifica **o embedding espacial do patch posterior**, não
 
 ## CI
 
-CI pendente de execução e inspeção integral dos logs.
+CI **Verify oriented tangle transcription #96**, execução `51065374959`, job `157671985717`: `Ran 135 tests in 0.034s`, `OK`, conclusão `success`.

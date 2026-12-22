@@ -41,4 +41,4 @@ Mesmo que todos os pares que compartilham uma face sejam certificados, os pares 
 
 ## CI
 
-Pendente de execução e inspeção dos logs.
+CI **Verify oriented tangle transcription**, execução `51067436965`, job `157679061413`: `Ran 149 tests in 0.040s`, `OK`, conclusão `success`.

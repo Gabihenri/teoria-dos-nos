@@ -35,4 +35,4 @@ A realização geométrica do join e a isotopia ambiente do patch R1 permanecem 
 
 ## CI
 
-Pendente de execução e inspeção dos logs.
+CI **Verify oriented tangle transcription**, execução `51067113312`, job `157677943454`: `Ran 147 tests in 0.054s`, `OK`, conclusão `success`.

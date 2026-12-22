@@ -44,3 +44,31 @@ def exact_tetrahedron_intersection(left,right):
         if witness==other:
             return BarycentricIntersectionCertificate(True,lam,mu,witness,tuple(basis))
     return BarycentricIntersectionCertificate(False,None,None,None,None)
+
+def exact_intersection_extreme_points(left,right):
+    """Enumerate exact intersection vertices via all feasible basic solutions."""
+    if len(left)!=4 or len(right)!=4:
+        raise ValueError("each tetrahedron needs four vertices")
+    columns=[]
+    for p in left:
+        columns.append((Fraction(p[0]),Fraction(p[1]),Fraction(p[2]),Fraction(1),Fraction(0)))
+    for q in right:
+        columns.append((-Fraction(q[0]),-Fraction(q[1]),-Fraction(q[2]),Fraction(0),Fraction(1)))
+    rhs=(Fraction(0),Fraction(0),Fraction(0),Fraction(1),Fraction(1))
+    points={}
+    for basis in combinations(range(8),5):
+        matrix=[[columns[j][i] for j in basis] for i in range(5)]
+        solution=_solve_square(matrix,rhs)
+        if solution is None or any(x<0 for x in solution):
+            continue
+        weights=[Fraction(0)]*8
+        for j,x in zip(basis,solution):
+            weights[j]=x
+        lam=tuple(weights[:4]); mu=tuple(weights[4:])
+        if sum(lam)!=1 or sum(mu)!=1:
+            continue
+        p=tuple(sum(lam[i]*left[i][k] for i in range(4)) for k in range(3))
+        q=tuple(sum(mu[i]*right[i][k] for i in range(4)) for k in range(3))
+        if p==q:
+            points[p]=(lam,mu)
+    return tuple(sorted(points))

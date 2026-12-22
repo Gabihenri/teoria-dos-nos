@@ -49,4 +49,4 @@ A sobreposição das cartas é uma propriedade da projeção unidimensional do a
 
 ## CI
 
-Pendente de execução e inspeção dos logs.
+CI Verify oriented tangle transcription, execução 51082095047, job 157729620326: Ran 211 tests in 53.830s, OK, conclusão success.

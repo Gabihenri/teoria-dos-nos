@@ -41,4 +41,4 @@ A regra reduz o risco de falso positivo por discordância entre certificados, ma
 
 ## CI
 
-Pendente de execução e inspeção dos logs.
+CI **Verify oriented tangle transcription**, execução `51074373179`, job `157702875381`: `Ran 187 tests in 33.599s`, `OK`, conclusão `success`.

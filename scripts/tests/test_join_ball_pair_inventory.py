@@ -86,4 +86,5 @@ class TestJoinBallPairInventory(unittest.TestCase):
         pa=[sum(points[v][k]*axis[k] for k in range(3)) for v in left]
         pb=[sum(points[v][k]*axis[k] for k in range(3)) for v in right]
         self.assertTrue(max(pa)<min(pb) or max(pb)<min(pa))
-\nif __name__=='__main__': unittest.main()
+
+if __name__=='__main__': unittest.main()

@@ -6,6 +6,7 @@ from scripts.verify_join_ball_tetrahedra import audit_join_ball_tetrahedra
 from scripts.audit_join_ball_pair_inventory import audit_join_ball_pair_inventory, summarize_join_ball_pair_inventory, audit_separation_witness_coverage
 from scripts.audit_join_ball_global_orientation import audit_join_ball_global_orientation
 from scripts.audit_join_ball_boundary_geometry import audit_join_ball_boundary_geometry
+from scripts.audit_join_ball_shared_simplex_intersections import audit_shared_simplex_intersections
 
 @dataclass(frozen=True)
 class JoinBallGeometricRealizationAudit:
@@ -16,29 +17,32 @@ class JoinBallGeometricRealizationAudit:
     global_orientation_coherent: bool
     boundary_geometrically_embedded: bool
     separation_witnesses_complete: bool
+    shared_simplex_intersections_complete: bool
     pair_summary: dict
     @property
     def certified_embedded_3ball(self) -> bool:
         return (not self.errors and self.anchor_compatibility and self.tetrahedra_nondegenerate
                 and self.all_pair_intersections_certified and self.global_orientation_coherent
-                and self.boundary_geometrically_embedded and self.separation_witnesses_complete)
+                and self.boundary_geometrically_embedded and self.separation_witnesses_complete and self.shared_simplex_intersections_complete)
 
 def audit_join_ball_geometric_realization(cert: JoinBallGeometricAnchorCertificate):
     anchors=audit_join_ball_geometric_anchors(cert)
     if not anchors.certified_anchor_compatibility:
-        return JoinBallGeometricRealizationAudit(("invalid geometric anchors",),False,False,False,False,False,False,{})
+        return JoinBallGeometricRealizationAudit(("invalid geometric anchors",),False,False,False,False,False,False,False,{})
     volume=audit_join_ball_tetrahedra(cert)
     pairs=audit_join_ball_pair_inventory(cert)
     orientation=audit_join_ball_global_orientation(cert)
     boundary=audit_join_ball_boundary_geometry(cert)
     witness_coverage=audit_separation_witness_coverage(cert)
+    shared_intersections=audit_shared_simplex_intersections(cert)
     return JoinBallGeometricRealizationAudit(
-        tuple(volume.errors)+tuple(pairs.errors)+tuple(orientation.errors)+tuple(boundary.errors)+tuple(witness_coverage.errors),
+        tuple(volume.errors)+tuple(pairs.errors)+tuple(orientation.errors)+tuple(boundary.errors)+tuple(witness_coverage.errors)+tuple(shared_intersections.errors),
         anchors.certified_anchor_compatibility,
         volume.all_tetrahedra_nondegenerate,
         pairs.all_pairs_certified,
         orientation.coherent,
         boundary.both_boundaries_embedded,
         witness_coverage.complete,
+        shared_intersections.complete,
         summarize_join_ball_pair_inventory(pairs),
     )

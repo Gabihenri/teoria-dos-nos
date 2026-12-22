@@ -34,4 +34,4 @@ Os critérios de separação estrita são suficientes. A ausência de um certifi
 
 ## CI
 
-Pendente de execução e inspeção dos logs.
+CI **Verify oriented tangle transcription**, execução `51070131763`, job `157688297322`: `Ran 162 tests in 0.485s`, `OK`, conclusão `success`. A primeira execução falhou por declaração sintática incorreta da propriedade `all_pairs_certified`; a declaração foi corrigida e a execução seguinte passou.

@@ -105,7 +105,7 @@ def audit_lower_dimensional_tetrahedron_pairs(
             a,b,c=(points[v] for v in shared)
             dl=next(v for v in left if v not in shared)
             dr=next(v for v in right if v not in shared)
-            sl=_det(_sub(points[dl],a),_sub(points[b],a),_sub(points[c],a))
+            sl=_det(_sub(points[dl],a),_sub(b,a),_sub(c,a))
             sr=_det(_sub(points[dr],a),_sub(points[b],a),_sub(points[c],a))
             if sl*sr<0: continue
             inconclusive+=1; errors.append("shared-face pair not strictly opposite"); continue

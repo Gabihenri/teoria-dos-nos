@@ -21,6 +21,8 @@ on:
       - 'scripts/audit_join_ball_boundary_geometry.py'
       - 'scripts/audit_join_ball_shared_simplex_intersections.py'
       - 'scripts/tests/test_join_ball_shared_simplex_intersections.py'
+      - 'scripts/audit_join_ball_triangulation_structure.py'
+      - 'scripts/tests/test_join_ball_triangulation_structure.py'
       - 'scripts/audit_join_ball_geometric_realization.py'
       - 'scripts/audit_join_ball_pair_inventory.py'
       - 'scripts/tests/test_join_ball_pair_inventory.py'

@@ -2,7 +2,7 @@ import unittest
 from fractions import Fraction as F
 from scripts.verify_join_ball_arc_map import JoinBallMapCertificate
 from scripts.verify_join_ball_geometric_anchors import JoinBallGeometricAnchorCertificate
-from scripts.audit_join_ball_pair_inventory import audit_join_ball_pair_inventory, summarize_join_ball_pair_inventory
+from scripts.audit_join_ball_pair_inventory import audit_join_ball_pair_inventory, summarize_join_ball_pair_inventory, _disjoint_pair_certified
 
 class TestJoinBallPairInventory(unittest.TestCase):
     def certificate(self):
@@ -63,4 +63,10 @@ class TestJoinBallPairInventory(unittest.TestCase):
         self.assertEqual(sum(n for _,n in summary["source"].certified_by_kind)+len(summary["source"].unresolved_pairs),105)
         self.assertEqual(sum(n for _,n in summary["target"].certified_by_kind)+len(summary["target"].unresolved_pairs),105)
 
-if __name__=='__main__': unittest.main()
+
+    def test_sat_and_barycentric_disagreement_is_never_certified(self):
+        self.assertFalse(_disjoint_pair_certified(True,True))
+        self.assertFalse(_disjoint_pair_certified(False,False))
+        self.assertFalse(_disjoint_pair_certified(False,True))
+        self.assertTrue(_disjoint_pair_certified(True,False))
+\nif __name__=='__main__': unittest.main()

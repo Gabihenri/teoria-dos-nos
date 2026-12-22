@@ -31,7 +31,7 @@ def audit_join_ball_geometric_realization(cert: JoinBallGeometricAnchorCertifica
     orientation=audit_join_ball_global_orientation(cert)
     boundary=audit_join_ball_boundary_geometry(cert)
     return JoinBallGeometricRealizationAudit(
-        tuple(pairs.errors)+tuple(orientation.errors)+tuple(boundary.errors),
+        tuple(volume.errors)+tuple(pairs.errors)+tuple(orientation.errors)+tuple(boundary.errors),
         anchors.certified_anchor_compatibility,
         volume.all_tetrahedra_nondegenerate,
         pairs.all_pairs_certified,

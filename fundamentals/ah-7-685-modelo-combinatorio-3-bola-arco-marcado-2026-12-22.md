@@ -56,4 +56,4 @@ Homeomorfismo PL combinatório relativo à fronteira para um par abstrato de arc
 
 ## CI
 
-CI pendente de execução e inspeção dos logs.
+CI **Verify oriented tangle transcription #100**, execução `51066221430`, job `157674895120`: `Ran 142 tests in 0.043s`, `OK`, conclusão `success`. A primeira execução falhou porque o fixture movia os extremos da fronteira; a fixture foi corrigida para manter os dois endpoints fixos e a CI foi repetida com sucesso.

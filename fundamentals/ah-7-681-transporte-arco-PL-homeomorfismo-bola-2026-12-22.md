@@ -44,3 +44,7 @@ A hipótese de que as duas subdivisões são triangulações da mesma 3-bola é 
 ## Classificação
 
 Homeomorfismo PL relativo à fronteira com transporte de arco próprio, demonstrado no exemplo racional. Isotopia ambiente segue da AH.678. Não reivindica realização de Reidemeister I.
+
+## CI
+
+CI **Verify oriented tangle transcription #93**, execução `51064674103`, job `157669584966`: `Ran 130 tests in 0.050s`, `OK`, conclusão `success`.

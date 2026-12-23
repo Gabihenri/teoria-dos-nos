@@ -45,7 +45,7 @@ n_i\cdot d_i=0,qquad i=1,\ldots,5.
 
 As normas quadradas são:
 [
-\left(\frac13,\ 1,\ \frac45,\ \frac89,\ \frac{25}{41}\right),
+\left(\frac13,\ 1,\ \frac45,\ \frac89,\ \frac{5}{41}\right),
 ]
 todas estritamente positivas.
 

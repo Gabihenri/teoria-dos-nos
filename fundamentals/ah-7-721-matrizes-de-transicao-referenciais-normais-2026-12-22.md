@@ -50,4 +50,4 @@ A matriz (T_{i+1\leftarrow i}) é uma mudança de coordenadas entre bases de (ma
 
 ## CI
 
-Pendente de execução e inspeção dos logs.
+CI Verify oriented tangle transcription, execução 51083886491, job 157735837201: 222 testes, OK, success.

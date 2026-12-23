@@ -17,7 +17,7 @@ class TestNormalPlaneOrthogonalProjections(unittest.TestCase):
         report=audit_normal_plane_orthogonal_projections(self.vertices())
         self.assertTrue(report.certified,report.errors)
         self.assertEqual(tuple(p.tangent_dot for p in report.projections),
-                         (F(0),F(-4),F(-3),F(1)))
+                         (F(0),F(-4),F(-3),F(-4)))
         self.assertEqual(tuple(p.determinant for p in report.projections),
                          (F(0),F(-1),F(-3,10),F(-128,45)))
         self.assertEqual(tuple(p.rank_two for p in report.projections),

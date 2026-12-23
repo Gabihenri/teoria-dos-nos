@@ -34,13 +34,13 @@ As normas quadradas dos tangentes são:
 ]
 As normas quadradas dos primeiros vetores normais, AH.719, são:
 [
-\left(\frac13,1,\frac45,\frac89,\frac{25}{41}\right).
+\left(\frac13,1,\frac45,\frac89,\frac5{41}\right).
 ]
 Consequentemente, os determinantes orientados são:
 [
 \det(d_i,n_i,m_i)
 =\|d_i\|^2\|n_i\|^2
-=\left(\frac12,8,4,8,\frac{25}{4}\right),
+=\left(\frac12,8,4,8,\frac54\right),
 ]
 todos estritamente positivos.
 

@@ -132,3 +132,5 @@
 - [Etapa AH.7.514-C15 — cociclos explícitos de \(H^1(M;\mathbb F_2)\) — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-514-c15-explicit-mod2-cocycles-2026-12-31.md) — bases de caracteres e representantes cociclo para os produtos cup.
 
 - [Etapa AH.7.515-C15 — testemunhas de meia-relação para a 2-torção — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-515-c15-half-relator-torsion-2026-12-31.md) — certificados inteiros \(B_ic=2z\) para os geradores de torção em \(H_1\).
+
+- [Etapa AH.7.516-C15 — ciclos bar explícitos da parcela Tor e avaliações cup — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-516-c15-bar-tor-cycles-2026-12-31.md) — realiza as meias-relações em cadeias bar e avalia os cociclos.

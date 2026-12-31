@@ -617,3 +617,8 @@ A AH.7.473 aplica o teorema dos coeficientes universais à estrutura integral de
 As imagens das reduções integrais têm dimensões \(2\) em grau um e \(4,3,3\) em grau dois. Os Bocksteins de \(H^1(-;\mathbb F_2)\) e \(H^2(-;\mathbb F_2)\) têm imagem \(T_i\), respectivamente em \(H^2(-;\mathbb Z)\) e \(H^3(-;\mathbb Z)\).
 
 A componente torsional de \(x_1\smile x_2\) é detectável pela redução módulo dois, porque \(T_i\) injeta em \(H^2(-;\mathbb F_2)\) pela sequência universal. Entretanto, as dimensões não determinam o produto \(\bar x_1\smile\bar x_2\). É necessária uma computação de cociclos ou de um modelo celular para obter essa multiplicação. Verificador: \`verificadores/ah7473_c15_bockstein_mod2_dimensions.py\`.
+
+
+## 30.43. Mapa completo \(H^1\otimes H^1\to H^2\) (AH.7.474-C15)
+
+As etapas AH.7.471–472 determinam que \(x_1^2=x_2^2=0\) e que \(z_i=x_1\smile x_2\) tem projeção livre primitiva, logo ordem infinita. Pela comutatividade graduada, \(x_2\smile x_1=-z_i\). Assim, a imagem do mapa cup em grau (1,1) é \(\mathbb Z z_i\cong\mathbb Z\), e o núcleo é gerado por \(x_1\otimes x_1\), \(x_1\otimes x_2+x_2\otimes x_1\) e \(x_2\otimes x_2\). Permanece desconhecida apenas a componente de \(z_i\) no subgrupo \(T_i\). Verificador: \`verificadores/ah7474_c15_cup_map_structure.py\`.

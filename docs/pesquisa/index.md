@@ -54,3 +54,5 @@ Os capítulos são sínteses orientadoras. Não declaram que todos os registros 
 - [AH.7.432 — não trivialidade e infinitude da torção residual em Wh(C15](../diario_de_pesquisa/etapa-583cz3ah7-432-nao-trivialidade-infinitude-whitehead-c15-2026-12-31.md) — demonstra a ordem infinita da classe residual usando o determinante e o teorema de Higman.
 
 - [AH.7.433 — posto de Wh(C15) e suporte ciclotômico da torção residual](../diario_de_pesquisa/etapa-583cz3ah7-433-posto-e-suporte-ciclotomico-whitehead-c15-2026-12-31.md) — determina o posto 4 e localiza a contribuição residual no componente de condutor 15.
+
+- [AH.7.434 — relação exata entre unidades circulares e base candidata C15](../diario_de_pesquisa/etapa-583cz3ah7-434-relacao-unidades-circulares-base-candidata-c15-2026-12-31.md) — reduz os geradores a três por uma identidade multiplicativa exata; independência integral ainda pendente.

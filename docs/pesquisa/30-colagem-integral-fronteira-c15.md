@@ -750,3 +750,19 @@ Módulo \(2A\), com \(A=\mathbb Z^2\oplus(\mathbb Z/2)^r\), uma classe é \((x,e
 ## 30.63. Sobre-rede de índice dois na órbita livre-acoplada (AH.7.495-C15)
 
 Na órbita livre-acoplada, uma mudança unimodular de base leva a classe a \((1,0,0,\ldots,0)\). A extensão pode ser apresentada por \(2z=e_1\). Na parte livre, a inclusão da rede inicial na rede total tem matriz \(J=\left(\begin{smallmatrix}2&0\\0&1\end{smallmatrix}\right)\), determinante \(2\) e forma normal de Smith \((1,2)\). Portanto, a rede inicial tem índice dois na rede total, enquanto a torção \((\mathbb Z/2)^r\) é preservada. Trata-se da forma normal abstrata, não da identificação geométrica da inclusão. Verificador: \`verificadores/ah7495_c15_index_two_overlattice.py\`.
+
+
+## 30.64. Reconstrução integral de \(H_2\) (AH.7.496–497-C15)
+
+A seção \(s(1)=1,s(h)=g\) da extensão cristalográfica tem cociclo normalizado \(f(h,h)=a\). No complexo bar normalizado, o cap-produto com \(f\) envia o gerador de \(H_3(C_2;\mathbb Z)\) representado por \([h|h|h]\) à classe \(a[h]\in H_1(C_2;L)\). Como \([a]\) tem ordem exatamente dois nos três modelos, \(d_2:E^2_{3,0}\to E^2_{1,1}\) é injetiva. Assim \(E^3_{3,0}=0\), eliminando a possível \(d_3\) para \(E^3_{0,2}\).
+
+A filtração final em grau dois é
+\[
+0\to E^\infty_{0,2}\to H_2(M_i;\mathbb Z)\to E^\infty_{1,1}\to0,
+\]
+com \(E^\infty_{0,2}=E^3_{0,2}\), \(E^\infty_{1,1}=\mathbb Z/2\) em M1 e zero em M2/M3. Em M1, dualidade integral e UCT exigem \(\operatorname{Tor}H_2=\operatorname{Tor}H_1=(\mathbb Z/2)^2\). Como \(E^\infty_{0,2}\) já tem essa torção, a extensão deve ser livre-acoplada (AH.492), com inclusão de índice dois na parte livre. Em M2/M3 não há extensão adicional. Portanto:
+\[
+H_2(M_1;\mathbb Z)\cong\mathbb Z^2\oplus(\mathbb Z/2)^2,\qquad
+H_2(M_2;\mathbb Z)\cong H_2(M_3;\mathbb Z)\cong\mathbb Z^2\oplus\mathbb Z/2.
+\]
+A classe geométrica concreta da sobre-rede de M1 não foi escolhida; o tipo abstrato da extensão está determinado. Verificadores: \`ah7496_c15_chain_level_d2.py\`, \`ah7497_c15_reconstruct_h2.py\`.

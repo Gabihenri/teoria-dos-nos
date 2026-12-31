@@ -1264,3 +1264,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa AH.7.491-C15 — abelianização independente da apresentação afim — 31/12/2026](etapa-583cz3ah7-491-c15-affine-abelianization-2026-12-31.md) — verificação independente de \(H_1\) por forma normal de Smith.
 
 - [Etapa AH.7.492-C15 — classificação algébrica da extensão final de \(H_2\) — 31/12/2026](etapa-583cz3ah7-492-c15-h2-extension-classification-2026-12-31.md) — restrição da torção à classe da extensão.
+
+- [Etapa AH.7.494-C15 — ação matricial explícita de automorfismos nas extensões — 31/12/2026](etapa-583cz3ah7-494-c15-explicit-aut-action-2026-12-31.md) — prova computacional da ação de \(P,Q,C\).

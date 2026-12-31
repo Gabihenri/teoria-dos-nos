@@ -483,3 +483,18 @@ A auditoria do alvo de \(d_2^{1,2}:E_2^{1,2}\to E_2^{3,1}\) corrige uma simplifi
 H^3(C_2,T_i^*)=\ker(I+H_i^T)/(H_i^T-I)T_i^*
 \]
 dá \((\mathbb Z/2)^2\) para \(M_1\) e \(\mathbb Z/2\) para \(M_2,M_3\). Portanto o valor de \(d_2^{1,2}\) não é determinado por anulação do alvo e permanece em aberto. Verificador: \`verificadores/ah7461_c15_d2_21_d12.py\`.
+
+## 30.31. \(d_2^{1,2}\) por produto cup e contração (AH.7.462-C15)
+
+A classe de extensão \(a_i=r_i^2\in H^2(C_2,T_i)\) determina o diferencial por produto cup, seguido da contração equivariante \(\Lambda^2T_i^*\otimes T_i\to T_i^*\):
+\[
+d_2^{1,2}([f])=[\iota_{a_i}f]\in
+\ker(I+H_i^T)/(H_i^T-I)T_i^*.
+\]
+Aqui \(f\in\ker(I+\Lambda^2H_i^T)\) representa uma classe de \(H^1(C_2,\Lambda^2T_i^*)\). A verificação integral confirma que as relações \((\Lambda^2H_i^T-I)T_i^*\) são enviadas à rede de cobordos do alvo, de modo que a aplicação desce aos quocientes.
+
+Os grupos são \(E_2^{1,2}=(\mathbb Z/2)^4\), \(E_2^{3,1}=(\mathbb Z/2)^2\) para \(M_1\), e \(E_2^{1,2}=E_2^{3,1}=\mathbb Z/2\) para \(M_2,M_3\). As contrações dos geradores da rede anti-invariante geram todo o alvo em cada caso. Portanto \(d_2^{1,2}\) é sobrejetivo nas três variedades e
+\[
+E_3^{3,1}=0.
+\]
+A etapa fecha o diferencial que permanecia aberto na AH.7.461-C15; não determina todos os diferenciais nem as extensões aditivas finais. Verificador: \`verificadores/ah7462_c15_d2_12_contraction.py\`.

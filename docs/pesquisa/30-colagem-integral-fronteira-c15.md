@@ -786,3 +786,14 @@ Além disso, para \(x,y\in H^1(M_i;\mathbb Z)\), AH.472 dá \(x^2=y^2=0\). Como 
 Sq^1(\rho x\smile\rho y)=0.
 \]
 Assim, o Bockstein mod dois do produto é nulo. Isso é compatível com a existência do levantamento integral \(x\smile y\), mas não determina sua componente torsional. Verificador de paridade: \`verificadores/ah7499_c15_cup_mod2_parity.py\`.
+
+
+## 30.67. UCT homológica e as classes adicionais módulo dois (AH.7.500-C15)
+
+A sequência universal de coeficientes para homologia é
+\[
+0\to H_2(M_i;\mathbb Z)\otimes\mathbb F_2
+\to H_2(M_i;\mathbb F_2)
+\to \operatorname{Tor}_1(H_1(M_i;\mathbb Z),\mathbb F_2)\to0.
+\]
+As dimensões resultantes são 6 em M1 e 4 em M2/M3. A imagem da redução de ciclos integrais tem dimensão 4 em M1 e 3 em M2/M3; o quociente adicional tem dimensões 2 e 1, respectivamente. Portanto, os seis ciclos bar integrais da AH.484, mesmo se gerassem toda a imagem integral, não cobririam a contribuição \(\operatorname{Tor}(H_1,\mathbb F_2)\). Para determinar o produto cup global, é necessário construir representantes explícitos dessa contribuição adicional e avaliá-los. Verificador: \`verificadores/ah7500_c15_uct_homology_mod2.py\`.

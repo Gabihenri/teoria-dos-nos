@@ -65,3 +65,32 @@ assert minkowski_bound == sp.Rational(2904, 625)
 assert minkowski_bound < 5
 # Inertness of 2 and 3 excludes prime ideals of norms 2, 3, and 4.
 print("OK: K+ degree-5 Minkowski bound and inertness checks; h(K+)=1")
+
+# Exact circular-unit basis comparison in Q(zeta_11)^+.
+# epsilon_a = (zeta^(6a)-zeta^(-6a))/(zeta^6-zeta^(-6)), since 2^{-1}=6 mod 11.
+eps = []
+den = t**6 - t**5
+den_inv = sp.invert(red_O(den), Phi, t)
+for a in range(2, 6):
+    num = t**((6*a) % 11) - t**((-6*a) % 11)
+    eps.append(red_O(num * den_inv))
+alphas4 = [t**k + t**(11-k) for k in range(1, 5)]
+eps_exponents = [(-1,0,1,0), (0,1,-1,0), (0,0,0,-1), (0,-1,0,1)]
+for alpha, exponents in zip(alphas4, eps_exponents):
+    rhs_unit = sp.Integer(1)
+    for unit, exponent in zip(eps, exponents):
+        unit_inv = sp.invert(red_O(unit), Phi, t)
+        rhs_unit = red_O(rhs_unit * (red_O(unit)**exponent if exponent >= 0 else unit_inv**(-exponent)))
+    assert red_O(alpha + rhs_unit) == 0  # alpha = - monomial in epsilons
+
+M = sp.Matrix([
+    [-1, 0, 0, 0],
+    [ 0, 1, 0,-1],
+    [ 1,-1, 0, 0],
+    [ 0, 0,-1, 1],
+])
+assert M.det() == 1
+# Torion alpha coordinates (2,1,1,1) transformed by M.
+eps_coordinates = list(M * sp.Matrix([2,1,1,1]))
+assert eps_coordinates == [-2, 1, -1, 0]
+print("OK: exact circular-unit identities and unimodular basis change in C11")

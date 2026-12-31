@@ -16,3 +16,5 @@ Simulações fornecem evidência e ajudam a encontrar padrões ou contraexemplos
 - certificado_independencia_unidades.py: usa intervalos racionais e uma série com resto explícito para certificar a independência multiplicativa de duas unidades em Q(zeta_7)^+; não determina o índice do subgrupo.
 
 - `indice_unidades_ciclotomicas.py`: verifica identidades no anel inteiro do campo cúbico e a ação de Galois que transporta o par fundamental clássico para `(-beta,-alpha)`; a fundamentalidade é importada da referência Cohen.
+
+- `determinante_bass_c7.py`: verifica identidades exatas das normas relativas das duas unidades de Bass em `Z[a]/(f)` e calcula determinantes de reticulados; não calcula `SK1` nem o índice global em `Wh(C7)`.

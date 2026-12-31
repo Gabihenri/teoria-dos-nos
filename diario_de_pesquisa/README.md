@@ -1113,3 +1113,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - Verificador [torcao_whitehead_lens_15.py](../simulacoes/torcao_whitehead_lens_15.py) — checagens exatas em Z[C15] para os mapas candidatos a=1 e a=4; script criado, execução local ainda não homologada.
 
 - [Etapa 583-CZ.3-AH.7.406 — componentes ciclotômicas e normas da unidade residual em C15 — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-406-componentes-ciclotomicas-torcao-c15-2026-12-31.md) — avalia (F_3^{(4)}) nas componentes de condutores 3, 5 e 15; obtém normas exatas iguais a 1. As coordenadas integrais em Wh(C15) permanecem em aberto.
+
+- [Etapa 583-CZ.3-AH.7.407 — quadrado de colagem integral de Z[C15] — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-407-colagem-integral-anel-grupo-c15-2026-12-31.md) — descreve R como árvore de pullbacks: colagem {1,5} sobre Z/5, {3,15} sobre (Z/5)^2 e dos blocos sobre (Z/3)^5. Estrutura integral demonstrada; cálculo de K1/Wh(C15) permanece aberto.

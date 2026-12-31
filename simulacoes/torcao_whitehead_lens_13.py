@@ -91,3 +91,6 @@ unit_part = red_O(eps[0]**2 * sp.invert(eps[2], Phi, t))
 assert red_O(F3_O - t**6*unit_part) == 0
 # Torsion is [F3]^{-1}; coordinates in epsilon basis are (-2,0,1,0,0).
 print("OK: exact C13 circular-unit identities, unimodular basis, and torsion coordinates")
+
+v_eps = sp.Matrix([-2, 0, 1, 0, 0])
+assert list(M13.inv() * v_eps) == [2, 1, 1, 1, 1]

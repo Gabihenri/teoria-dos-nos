@@ -181,3 +181,6 @@
 
 
 - [Etapa AH.7.533-C15 — derivação exata das restrições afins — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-533-c15-exact-affine-relation-system-2026-12-31.md) — correção da lei de grupo e substituição das contagens anteriores.
+
+
+- [Etapa AH.7.534-C15 — representantes canônicos e estabilizadores — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-534-c15-canonical-orbit-representatives-2026-12-31.md).

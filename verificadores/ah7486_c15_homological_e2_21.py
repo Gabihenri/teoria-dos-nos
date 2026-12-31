@@ -27,7 +27,7 @@ def gcd(a,b):
 def main():
     for name,d in DATA.items():
         H,K,Q=d["H"],d["K"],d["Q"]
-        N=subI(H,1); D=subI(H,-1)
+        N=subI(H,1); D=tuple(tuple(H[i][j]-(1 if i==j else 0) for j in range(4)) for i in range(4))
         # K is an integral basis of ker(I+H), verified by direct substitution
         # plus the explicit two independent equations defining that kernel.
         assert mm(N,K)==((0,0),(0,0),(0,0),(0,0))

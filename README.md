@@ -184,3 +184,6 @@ A publicação acompanha o repositório científico e organiza uma possível obr
 **AH.7.496-C15 (31/12/2026):** o cociclo de fator f(h,h)=a e o cap-produto da sequência LHS identificam d2:H3(C2;Z)→H1(C2;L) com o envio do gerador a [a]≠0. Assim E3(3,0)=0.
 
 **AH.7.497-C15 (31/12/2026):** reconstrução da homologia integral em grau dois: H2(M1)=Z²⊕(Z/2)² e H2(M2)=H2(M3)=Z²⊕Z/2. Em M1, Poincaré/UCT força a extensão livre-acoplada. Verificadores: verificadores/ah7496_c15_chain_level_d2.py e verificadores/ah7497_c15_reconstruct_h2.py.
+
+
+**AH.7.498-C15 (31/12/2026):** UCT dá dim H²(M1;F₂)=6 e dim H²(M2;F₂)=dim H²(M3;F₂)=4. A redução módulo dois é injetiva na 2-torção integral de H²; o produto cup módulo dois ainda é necessário para identificar a componente torsional de x₁ cup x₂. Verificador: verificadores/ah7498_c15_mod2_torsion_detection.py.

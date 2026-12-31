@@ -1,0 +1,25 @@
+name: Verify AH.7.439-C15 root-of-unity lift obstruction
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "verificadores/ah7439_c15_root_twist_lifts.py"
+      - ".github/workflows/verify-stage583cz3ah7-439-c15.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  exact-crt-enumeration:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Enumerate exact root-of-unity twists
+        run: python verificadores/ah7439_c15_root_twist_lifts.py

@@ -59,8 +59,8 @@ def self_test():
     A2=(F(4450,10000), F(4451,10000))
     A3=(F(18019,10000), F(18020,10000))
     assert poly_f(A1[0]) < 0 < poly_f(A1[1])
-    assert poly_g(A2[0]) > 0 > poly_g(A2[1])
-    assert poly_g(A3[0]) < 0 < poly_g(A3[1])
+    assert poly_g(A2[0]) < 0 < poly_g(A2[1])
+    assert poly_g(A3[0]) > 0 > poly_g(A3[1])
     L1, L2, L3 = log_interval(*A1), log_interval(*A2), log_interval(*A3)
     D = interval_sub(interval_mul(L1,L3), interval_mul(L2,L2))
     assert D[1] < 0, "Interval did not certify a negative determinant"

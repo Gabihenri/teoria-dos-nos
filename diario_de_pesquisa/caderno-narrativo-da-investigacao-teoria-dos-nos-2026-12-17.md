@@ -702,3 +702,8 @@ A AH.507 distingue dois tipos de caracteres que não devem ser confundidos. Os c
 ## 86. A operação \(Sq^1\) é controlada pela torção (31/12/2026)
 
 A AH.508 identifica \(Sq^1\) com a redução do Bockstein integral. Seus postos em graus um e dois são 2 em M1 e 1 em M2/M3, seguindo exatamente a dimensão da 2-torção. O núcleo em grau um é a imagem das duas classes integrais de \(H^1\). O cálculo não fornece as matrizes completas de Steenrod nem o anel módulo dois.
+
+
+## 87. A operação \(Sq^2\) anula-se nos três modelos (31/12/2026)
+
+A AH.509 usa a fórmula de Wu: como os três modelos são orientáveis e spin, \(v_2=0\), então \(Sq^2\) tem avaliação nula em toda classe de grau dois. A dualidade módulo dois força a própria classe em \(H^4\) a ser zero. Nos demais graus, a instabilidade ou a dimensão quatro já anulam a operação. Isso não resolve o anel cup completo.

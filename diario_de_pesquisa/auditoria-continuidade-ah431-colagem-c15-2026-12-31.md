@@ -86,3 +86,12 @@ O workflow “Publicar site no GitHub Pages” concluiu com sucesso no run 53030
 **AH.7.431 não está homologada na redação atual.** Aceita-se o pareamento de \(\mu_{30}\) como lema; corrige-se a ordem da imagem combinada para 40. A imagem total \(\operatorname{im}\Delta\) contém o subgrupo de ordem 80 gerado por \(1+t\) e \(-1\); a inclusão superior e, portanto, a ordem exata da fronteira continuam sob auditoria.
 
 Próxima ação: terminar a lista completa dos geradores de Sinnott, simplificar algebricamente as razões do divisor 5 antes de reduzi-las, calcular todas as imagens em \(D=\mathbb F_{25}\) e \(C_0\), e então corrigir/homologar AH.7.431 ou rebaixá-la a lema parcial. Nenhuma nova demonstração de coordenadas de Whitehead deve preceder essa reconciliação.
+
+
+## 10. Reconciliação documental executada após a auditoria
+
+Sem apagar os registros anteriores, foram anexadas notas de correção aos arquivos AH.7.428 (correção das reduções), AH.7.430 (ordem da imagem real) e AH.7.431 (pareamento de μ₃₀ válido, conclusão de ordem 80 corrigida); AH.7.433 recebeu nota limitando a afirmação de suporte a projeções racionais. O capítulo 30, o sumário editorial, o README raiz, o diário e o índice-mestre foram atualizados para separar: (i) não trivialidade e infinitude de F provadas; (ii) posto 4; (iii) fronteira externa com ordem ainda 1 ou 2; (iv) coordenadas integrais e comparação de multiplicadores em aberto.
+
+Durante esta auditoria surgiram commits concorrentes AH.7.434 e AH.7.435. AH.7.434 contém uma relação multiplicativa exata entre unidades e propõe uma base candidata; AH.7.435 certifica intervalarmente independência multiplicativa. Esses arquivos não foram objeto da auditoria matemática AH.7.431 e não foram usados para sustentar a conclusão sobre a fronteira. A independência de três unidades e o posto completo não provam índice 1; a família continua candidata até o índice ser determinado.
+
+O workflow mais recente após as correções documentais está enfileirado no run 53031799601, para o commit 85cee41eb22ef75730c5af0548a1fdfe724a896b. A URL pública continua sem leitura independente neste ambiente; portanto o deploy atual não será declarado confirmado até a página ser aberta e seu conteúdo comparado com esse commit.

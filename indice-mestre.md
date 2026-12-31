@@ -21,3 +21,5 @@
 - [Etapa AH.7.459-C15 — anulação estrutural de \(d_2^{1,1}\) — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-459-c15-d2-11-zero-2026-12-31.md) — como \(H^3(C_2;\mathbb Z)=0\), o diferencial \(d_2^{1,1}\) é nulo nos três casos e \(E_3^{1,1}=E_2^{1,1}\). O diferencial \(d_2^{0,2}\) permanece em aberto. Verificador: verificadores/ah7459_c15_d2_11_zero.py.
 
 - [Etapa AH.7.460-C15 — diferencial \(d_2^{0,2}\) por contração — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-460-c15-d2-02-contraction-2026-12-31.md) — o diferencial é contração com a classe da extensão: tem imagem \(\mathbb Z/2\) em \(M_1\), com núcleo de índice dois, e é nulo em \(M_2,M_3\). Verificador: verificadores/ah7460_c15_d2_02_contraction.py.
+
+- [Etapa AH.7.461-C15 — \(d_2^{2,1}\) e alvo de \(d_2^{1,2}\) — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-461-c15-d2-21-d12-2026-12-31.md) — \(d_2^{2,1}\) é sobrejetivo nos três casos; \(E_2^{3,1}\) é não nulo: \((\mathbb Z/2)^2\) em \(M_1\) e \(\mathbb Z/2\) em \(M_2,M_3\). O valor de \(d_2^{1,2}\) permanece aberto.

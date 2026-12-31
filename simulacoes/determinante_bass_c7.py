@@ -7,7 +7,7 @@ Calculations take place in Z[a]/(a^3+a^2-2a-1). They verify
 The determinant computations are integer arithmetic. This does not compute
 SK1 or the global integral image of K1(Z[C7]).
 """
-MOD = (-1, 2, -1)  # a^3 = 1 + 2a - a^2
+MOD = (1, 2, -1)  # a^3 = 1 + 2a - a^2
 
 def mul(x, y):
     z=[0]*(len(x)+len(y)-1)

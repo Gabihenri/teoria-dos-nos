@@ -536,3 +536,25 @@ Para coeficientes triviais, a resolução periódica de \(C_2\) tem diferenciais
 ## 30.36. Auditoria de \(E_3^{3,2}\) e anulação de \(d_3^{0,4}\) (AH.7.467-C15)
 
 A AH.7.464 calculou a imagem entrante \(d_2^{1,3}\), mas o cokernel dessa aplicação não é, por si só, \(E_3^{3,2}\): é necessário considerar também o núcleo do diferencial de saída \(d_2^{3,2}\). Pela periodicidade de dois da cohomologia de \(C_2\), \(d_2^{3,2}\) é identificado com \(d_2^{1,2}\), que é sobrejetivo. As ordens exatas de \(E_2^{3,2}\) e \(E_2^{5,1}\) dão núcleos de ordens \(4,2,2\), iguais às ordens das imagens entrantes da AH.7.464. Como \(d_2^2=0\), a imagem entrante está contida no núcleo; a igualdade das ordens prova que coincidem. Portanto \(E_3^{3,2}=0\) e \(d_3^{0,4}=0\). Verificador: \`verificadores/ah7467_c15_d2_32_periodicity.py\`.
+
+
+## 30.37. Compilação integral de \(E_3\) até grau total quatro (AH.7.468-C15)
+
+A AH.7.468 calculou por forma normal de Smith os mapas adicionais \(d_2^{0,2}\), \(d_2^{2,2}\) e \(d_2^{2,3}\), verificando também que as relações integrais das fontes são enviadas a cobordos nos alvos. A compilação de todos os bidegraus \(p+q\leq4\) corrige duas leituras anteriores que consideravam apenas a imagem entrante: \(E_3^{2,2}=0\) e \(E_3^{2,3}=0\) nos três modelos. Em geral, a página correta exige simultaneamente o núcleo do diferencial de saída e o quociente pela imagem do diferencial de entrada.
+
+Os únicos termos não nulos nessa faixa são:
+\[
+\begin{array}{c|ccc}
+(p,q)&M_1&M_2&M_3\\\hline
+(0,0)&\mathbb Z&\mathbb Z&\mathbb Z\\
+(0,1)&\mathbb Z^2&\mathbb Z^2&\mathbb Z^2\\
+(0,2)&\mathbb Z^2&\mathbb Z^2&\mathbb Z^2\\
+(1,1)&(\mathbb Z/2)^2&\mathbb Z/2&\mathbb Z/2\\
+(0,3)&\mathbb Z^2&\mathbb Z^2&\mathbb Z^2\\
+(1,2)&(\mathbb Z/2)^2&\mathbb Z/2&\mathbb Z/2\\
+(0,4)&2\mathbb Z&2\mathbb Z&2\mathbb Z
+\end{array}
+\]
+Nos termos livres, os índices dos núcleos em suas redes invariantes são: \((0,1)\), índice dois em todos; \((0,2)\), índices \(2,1,1\); \((0,3)\), índices \(2,1,1\); e \((0,4)\), subgrupo \(2\mathbb Z\) em todos. Como grupos abstratos, \(2\mathbb Z\cong\mathbb Z\).
+
+A página \(E_3\) não é ainda \(H^*(M_i;\mathbb Z)\). Diferenciais posteriores que saem de termos desta faixa para graus superiores, extensões aditivas e produtos integrais continuam a exigir análise. Verificador: \`verificadores/ah7468_c15_e3_total_degree_le4.py\`.

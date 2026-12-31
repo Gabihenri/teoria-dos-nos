@@ -85,4 +85,3 @@
 
 - [Etapa AH.7.490-C15 — restrições de Poincaré na sequência homológica — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-490-c15-poincare-spectral-constraints-2026-12-31.md) — comparação entre torção de (H_1), (H^2) e (E^3_{0,2}); mapas espectrais continuam em aberto.
 
-- [Etapa AH.7.490-C15 — restrições de Poincaré na sequência homológica — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-490-c15-poincare-spectral-constraints-2026-12-31.md) — comparação entre torção de \(H_1\), \(H^2\) e \(E^3_{0,2}\).

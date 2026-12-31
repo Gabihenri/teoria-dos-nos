@@ -652,3 +652,8 @@ Em M1, a extensão tem necessariamente acoplamento à parte livre; sua classe ge
 ## 76. A redução módulo dois detecta a torção do produto cup (31/12/2026)
 
 A AH.498 mostra que a redução \(H^2(M_i;\mathbb Z)[2]\to H^2(M_i;\mathbb F_2)\) é injetiva. Portanto, a componente torsional do produto de dois geradores de \(H^1\) não pode desaparecer na redução. As dimensões de UCT são 6 em M1 e 4 em M2/M3. O produto módulo dois ainda precisa ser calculado; a dimensão, sozinha, não determina a componente.
+
+
+## 77. Paridade das avaliações e Bockstein do produto cup (31/12/2026)
+
+A AH.499 observa que as seis avaliações bar genuínas da AH.484 são pares em cada modelo. A redução dessas avaliações é zero, mas não se conclui que a classe global módulo dois desapareça, porque a geração de \(H_2\) por esses ciclos não foi demonstrada. Em paralelo, os quadrados integrais de \(H^1\) são nulos; pela fórmula de Cartan, \(Sq^1(\bar x\bar y)=0\). O produto não apresenta obstrução de Bockstein, mas sua componente torsional integral permanece sem identificação.

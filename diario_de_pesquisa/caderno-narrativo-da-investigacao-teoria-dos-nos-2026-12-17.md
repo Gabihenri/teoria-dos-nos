@@ -797,3 +797,8 @@ A etapa anterior havia produzido cociclos globais; agora certificamos que as sua
 ## 31/12/2026 — AH.7.526-C15: a parte que falta em H²
 
 A comparação com a UCT cohomológica tornou a lacuna dimensional transparente. As classes de Bockstein já detectadas ocupam toda a parcela Ext: duas dimensões em M1 e uma em cada M2 e M3. O restante de H² tem dimensões quatro, três e três e corresponde à parcela Hom(H₂ integral, F₂). Assim, a próxima busca não deve insistir em obter mais classes da mesma origem: precisa produzir cociclos que detectem funcionais sobre a homologia integral. A contabilidade está fechada; a construção explícita desses representantes ainda não.
+
+
+## 31/12/2026 — AH.7.527-C15: medir o alcance dos produtos cup
+
+Em vez de declarar que os produtos de caracteres resolvem a parte restante de H², a etapa mede exatamente o que essa família consegue detectar nos ciclos bar já construídos. O resultado deve ser lido como um limite inferior do espaço de funcionais observado, condicionado ao conjunto de ciclos e caracteres usado. Para avançar, será necessário ampliar a família de cociclos e fechar a questão da suficiência dos ciclos. O objetivo é transformar a dimensão UCT em representantes verificáveis, sem confundir posto de uma matriz parcial com uma prova de geração.

@@ -1,0 +1,26 @@
+name: Verify AH.7.466-C15 structural d3 targets
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "verificadores/ah7466_c15_d3_zero_targets.py"
+      - "verificadores/ah7462_c15_d2_12_contraction.py"
+      - ".github/workflows/verify-stage583cz3ah7-466-c15.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  structural-zero-targets:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Install exact algebra dependency
+        run: python -m pip install sympy
+      - name: Verify d3 zero targets
+        run: python verificadores/ah7466_c15_d3_zero_targets.py

@@ -514,7 +514,7 @@ O diferencial
 \[
 d_2^{1,3}:H^1(C_2,\Lambda^3T_i^*)\to H^3(C_2,\Lambda^2T_i^*)
 \]
-é induzido pelo produto cup com a classe de extensão \(a_i\), seguido de contração. Os grupos fonte e alvo são, respectivamente, \((\mathbb Z/2)^2\to(\mathbb Z/2)^4\) em \(M_1\) e \(\mathbb Z/2\to(\mathbb Z/2)^2\) em \(M_2,M_3\). As imagens dos geradores, em coordenadas Smith do alvo, são \((0,0,0,1),(1,0,0,0)\) em \(M_1\); \((0,0,0,0),(0,0,1,0)\) em \(M_2\); e \((0,0,0,1),(0,0,0,0)\) em \(M_3\). O mapa é bem definido e injetivo nos três casos. Consequentemente \(E_3^{1,3}=0\) e \(E_3^{3,2}\cong(\mathbb Z/2)^2,\mathbb Z/2,\mathbb Z/2\), respectivamente. Verificador: \`verificadores/ah7464_c15_d2_13_contraction.py\`.
+é induzido pelo produto cup com a classe de extensão \(a_i\), seguido de contração. Os grupos fonte e alvo são, respectivamente, \((\mathbb Z/2)^2\to(\mathbb Z/2)^4\) em \(M_1\) e \(\mathbb Z/2\to(\mathbb Z/2)^2\) em \(M_2,M_3\). As imagens dos geradores, em coordenadas Smith do alvo, são \((0,0,0,1),(1,0,0,0)\) em \(M_1\); \((0,0,0,0),(0,0,1,0)\) em \(M_2\); e \((0,0,0,1),(0,0,0,0)\) em \(M_3\). O mapa é bem definido e injetivo nos três casos, logo \(E_3^{1,3}=0\). O cokernel entrante em \(E_2^{3,2}\) não basta para determinar \(E_3^{3,2}\); a saída \(d_2^{3,2}\) foi calculada na AH.7.467 e resulta em \(E_3^{3,2}=0\) nos três modelos. Verificador: \`verificadores/ah7464_c15_d2_13_contraction.py\`.
 
 ## 30.34. Diferencial \(d_2^{0,4}\) (AH.7.465-C15)
 

@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Exact C15 Whitehead action of t -> t^4 and torsion cocycle checks."""
+# AH.7.449-C15: exact polynomial and integer verification.
 
 PHI15 = (1, -1, 0, 1, -1, 1, 0, -1, 1)
 

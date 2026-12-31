@@ -507,3 +507,11 @@ d_2^{0,3}(\omega)=[\iota_{a_i}\omega]\in
 (\Lambda^2T_i^*)^{C_2}/(I+\Lambda^2H_i^T)\Lambda^2T_i^*.
 \]
 As bases integrais de \(E_2^{0,3}\cong\mathbb Z^2\) são \((e_{124},e_{123})\) em \(M_1\) e \((e_{124},e_{134})\) em \(M_2,M_3\), com \(e_{ijk}=e_i^*\wedge e_j^*\wedge e_k^*\). O alvo é \((\mathbb Z/2)^2\) em \(M_1\) e zero em \(M_2,M_3\). Em \(M_1\), as contrações dos dois geradores são \(0\) e \(e_{12}\), sendo a segunda classe não nula de ordem dois. Logo a imagem é \(\mathbb Z/2\) e o núcleo tem índice dois. Em \(M_2,M_3\), \(d_2^{0,3}=0\). Assim \(E_3^{2,2}\cong\mathbb Z/2\) apenas em \(M_1\). Verificador: \`verificadores/ah7463_c15_d2_03_contraction.py\`.
+
+## 30.33. Diferencial \(d_2^{1,3}\) (AH.7.464-C15)
+
+O diferencial
+\[
+d_2^{1,3}:H^1(C_2,\Lambda^3T_i^*)\to H^3(C_2,\Lambda^2T_i^*)
+\]
+é induzido pelo produto cup com a classe de extensão \(a_i\), seguido de contração. Os grupos fonte e alvo são, respectivamente, \((\mathbb Z/2)^2\to(\mathbb Z/2)^4\) em \(M_1\) e \(\mathbb Z/2\to(\mathbb Z/2)^2\) em \(M_2,M_3\). As imagens dos geradores, em coordenadas Smith do alvo, são \((0,0,0,1),(1,0,0,0)\) em \(M_1\); \((0,0,0,0),(0,0,1,0)\) em \(M_2\); e \((0,0,0,1),(0,0,0,0)\) em \(M_3\). O mapa é bem definido e injetivo nos três casos. Consequentemente \(E_3^{1,3}=0\) e \(E_3^{3,2}\cong(\mathbb Z/2)^2,\mathbb Z/2,\mathbb Z/2\), respectivamente. Verificador: \`verificadores/ah7464_c15_d2_13_contraction.py\`.

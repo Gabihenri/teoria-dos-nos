@@ -732,3 +732,8 @@ Como \(E^\infty_{0,2}\) é o primeiro subgrupo da filtração de \(H_2\), sua to
 ## 30.59. Abelianização independente da apresentação afim (AH.7.491-C15)
 
 A abelianização da apresentação \(\langle T(e_j),g\mid gT(v)g^{-1}=T(H_iv),\,g^2=T(a_i)\rangle\) é o cokernel da matriz \(5\times5\) com bloco superior esquerdo \(H_i-I\), última coluna \(-a_i\) nas quatro primeiras linhas e entrada final \(2\). As formas normais de Smith são \((1,2,2)\) em M1 e \((1,1,2)\) em M2/M3. Portanto \(H_1(M_1)\cong\mathbb Z^2\oplus(\mathbb Z/2)^2\) e \(H_1(M_2)\cong H_1(M_3)\cong\mathbb Z^2\oplus\mathbb Z/2\). O cálculo confirma independentemente a torção usada na auditoria de Poincaré. Verificador: \`verificadores/ah7491_c15_affine_abelianization.py\`.
+
+
+## 30.60. Classificação algébrica da extensão final de \(H_2\) (AH.7.492-C15)
+
+Se a filtração produzir \(0\to A\to H_2\to\mathbb Z/2\to0\), com \(A=\mathbb Z^2\oplus(\mathbb Z/2)^r\), então \(\operatorname{Ext}^1(\mathbb Z/2,A)=A/2A\). Representando a classe por \(\alpha=(p,q,\epsilon_1,\ldots,\epsilon_r)\), a apresentação do grupo médio inclui \(2z=\alpha\). A enumeração por Smith de todas as \(2^{2+r}\) classes, para \(r=1,2\), mostra que a torção do grupo médio permanece exatamente \((\mathbb Z/2)^r\) se e somente se \((p,q)\neq(0,0)\). Se a projeção livre é nula, surge torção adicional ou um fator \(\mathbb Z/4\). Assim, a dualidade/UCT exige projeção não nula na parte livre sempre que o quociente \(E^\infty_{1,1}\cong\mathbb Z/2\) sobreviver e o subgrupo \(A\) já tiver a torção esperada. Isso classifica possibilidades abstratas, não determina a classe geométrica efetiva. Verificador: \`verificadores/ah7492_c15_h2_extension_classification.py\`.

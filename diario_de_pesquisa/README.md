@@ -1293,3 +1293,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa AH.7.507-C15 — torsor das estruturas spin — 31/12/2026](etapa-583cz3ah7-507-c15-spin-torsor-2026-12-31.md) — enumeração de \(H^1(M;\mathbb F_2)\) e ação livre/transitiva.
 
 - [Etapa AH.7.508-C15 — postos de \(Sq^1\) — 31/12/2026](etapa-583cz3ah7-508-c15-sq1-bockstein-2026-12-31.md) — cálculo por sequência de Bockstein.
+
+- [Etapa AH.7.509-C15 — anulação global de \(Sq^2\) — 31/12/2026](etapa-583cz3ah7-509-c15-sq2-wu-2026-12-31.md) — aplicação da fórmula de Wu aos três modelos spin.

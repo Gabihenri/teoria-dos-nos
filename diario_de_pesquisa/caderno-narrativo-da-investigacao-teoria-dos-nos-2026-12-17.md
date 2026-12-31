@@ -543,3 +543,8 @@ Isso ainda não fornece as coordenadas da classe em \(H^2\). Para chegar à parc
 ## 55. A restrição ao toro não enxerga a parcela torsional (31/12/2026)
 
 A AH.7.477-C15 esclarece por que a forma alternada \(x\wedge y\), embora determine a parcela livre do produto, não resolve a componente torsional. O recobrimento toroidal tem cohomologia de grau dois livre; toda torção do quociente desaparece quando puxada ao recobrimento. A investigação precisa, portanto, preservar a informação da extensão afim. Essa constatação evita insistir em cálculos no toro que, por princípio, não poderiam distinguir os levantamentos torsionais.
+
+
+## 56. A filtração mostra exatamente onde está a ambiguidade (31/12/2026)
+
+A AH.7.478-C15 organiza a informação já obtida em uma sequência exata: a torção de \(H^2\) é o núcleo da restrição ao recobrimento toroidal, enquanto o quociente é a parte livre de posto dois. A sequência se cinde como grupo abeliano, mas essa cisão não vem escolhida pela sequência espectral. Assim, a projeção livre de \(x_1\smile x_2\) não seleciona um representante único entre os levantamentos que diferem por torção. O próximo cálculo precisa construir essa escolha por meio de cochains celulares integrais, sem atribuir coordenadas torsionais por conveniência.

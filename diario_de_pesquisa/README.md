@@ -1111,3 +1111,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa 583-CZ.3-AH.7.405 — construção dos mapas celulares candidatos para L(15,1) → L(15,1) — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-405-construcao-mapas-lens15-multiplicadores-2026-12-31.md) — constrói os representantes a=1 e a=4; verifica as equações de cadeia, augmentações e unidades integrais residuais. A comparação das classes em Wh(C15) e a extração completa da torção permanecem abertas.
 
 - Verificador [torcao_whitehead_lens_15.py](../simulacoes/torcao_whitehead_lens_15.py) — checagens exatas em Z[C15] para os mapas candidatos a=1 e a=4; script criado, execução local ainda não homologada.
+
+- [Etapa 583-CZ.3-AH.7.406 — componentes ciclotômicas e normas da unidade residual em C15 — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-406-componentes-ciclotomicas-torcao-c15-2026-12-31.md) — avalia (F_3^{(4)}) nas componentes de condutores 3, 5 e 15; obtém normas exatas iguais a 1. As coordenadas integrais em Wh(C15) permanecem em aberto.

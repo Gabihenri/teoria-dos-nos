@@ -1,0 +1,20 @@
+name: Verify AH.7.530-C15 central lift gauge quotient
+on:
+  push:
+    branches: [main]
+    paths:
+      - "verificadores/ah7530_c15_central_lift_gauge_quotient.py"
+      - ".github/workflows/verify-stage583cz3ah7-530-c15.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  gauge-quotient:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Verify lift-change action and quotient
+        run: python verificadores/ah7530_c15_central_lift_gauge_quotient.py

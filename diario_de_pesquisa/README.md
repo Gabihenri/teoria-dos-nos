@@ -1073,3 +1073,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 
 
 - [Etapa 583-CZ.3-AH.7.395 — Correção da análise integral do cone e estado da torção de Whitehead — 31/12/2026](etapa-583cz3ah7-395-correcao-cone-whitehead-lens-2026-12-31.md) — corrige a congruência do capítulo 21, demonstra a identificação local de ker(d₂) com J e retira a inferência inválida sobre projetividade; exatidão global, construção geométrica e torção permanecem abertas.
+
+- [Etapa 583-CZ.3-AH.7.396 — Cisão e contratibilidade do cone candidato sobre Z[C7] — 31/12/2026](etapa-583cz3ah7-396-cisao-e-contratilidade-cone-c7-2026-12-31.md) — demonstra o lema de cisão: exatidão integral de complexo finito de módulos livres, com diferencial final sobrejetiva e termo inferior projetivo, implica contratibilidade R-linear; aplicação ao cone permanece condicional à certificação integral completa e à realização geométrica.

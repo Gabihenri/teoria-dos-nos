@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Exact integral basis and residual Whitehead coordinates for C15."""
+# AH.7.446-C15: stdlib-only, exact rational and integer arithmetic.
 from fractions import Fraction
 
 DS = (1, 3, 5, 15)

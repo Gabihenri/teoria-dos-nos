@@ -73,3 +73,8 @@ O cálculo determina \(d_2^{0,3}\) e a parte correspondente de \(E_3\). Não det
 **Demonstrado:** bases integrais de \(E_2^{0,3}\); grupos \(E_2^{2,2}\); contrações; imagem e núcleo de \(d_2^{0,3}\).
 
 **Em aberto:** demais diferenciais, extensões aditivas e produtos cup integrais.
+
+
+## Errata AH.7.468-C15
+
+A etapa calculou corretamente a imagem de \(d_2^{0,3}\), mas a afirmação \(E_3^{2,2}\cong\mathbb Z/2\) em \(M_1\) considerava apenas o cokernel da entrada. A AH.7.468 calculou a saída \(d_2^{2,2}\): seu núcleo tem ordem dois em \(M_1\), exatamente a ordem da imagem entrante; pela identidade \(d_2^2=0\), os subgrupos coincidem. Portanto \(E_3^{2,2}=0\) nos três modelos.

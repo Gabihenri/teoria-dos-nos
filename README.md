@@ -229,3 +229,6 @@ A publicação acompanha o repositório científico e organiza uma possível obr
 
 
 **AH.7.511-C15 (31/12/2026):** a redução módulo dois de x₁∪x₂ tem coordenada livre (1,0) nos três modelos; em M1 também componente torsional reduzida (0,1), nula em M2/M3. O produto é não nulo em H²(F₂), mas os produtos com classes não integrais de H¹(F₂) permanecem em aberto. Verificador: verificadores/ah7511_c15_reduce_integral_cup_mod2.py.
+
+
+**AH.7.512-C15 (31/12/2026):** o mapa [u]↦u²=Sq¹(u) é injetivo em H¹(F₂)/imagem da redução integral: dimensão/posto 2 em M1 e 1 em M2/M3. Produtos mistos entre classes adicionais seguem em aberto. Verificador: verificadores/ah7512_c15_extra_h1_squares.py.

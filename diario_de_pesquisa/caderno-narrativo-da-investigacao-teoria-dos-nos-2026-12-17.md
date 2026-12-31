@@ -604,12 +604,11 @@ A AH.488 identifica a diferencial \(d_2\) como cap com a classe de extensão afi
 
 A AH.489 calculou quocientes condicionais sob a hipótese de que d₂:E²₃,₀→E²₁,₁ envia o gerador à classe afim. A identificação da diferencial não foi demonstrada em nível de cadeias. A dualidade integral e UCT não a confirmam nem a refutam sem resolver a filtração e a extensão final. Portanto, não se afirma que E³₃,₀=0, nem que d₃ desaparece.
 
-A AH.489 usa a classe afim não nula para calcular \(d_2:E^2_{3,0}\to E^2_{1,1}\). Como o gerador de \(H_3(C_2;\mathbb Z)\cong\mathbb Z/2\) vai à classe de extensão, a aplicação é injetiva. Isso força \(E^3_{3,0}=0\), portanto não há \(d_3\) entrando em \(E^3_{0,2}\). O termo \(E^\infty_{0,2}\) fica estabilizado. A reconstrução total de \(H_2\) ainda tem uma extensão não resolvida em M1; M2/M3 não têm esse quociente adicional.
-
+A AH.489 registra apenas a hipótese de que \(d_2:E^2_{3,0}\to E^2_{1,1}\) envia o gerador à classe afim. Como não há derivação em cadeias, a injetividade não está demonstrada. Logo, \(E^3_{3,0}\) e a possível \(d_3\) continuam em aberto.
 
 ## 68. Poincaré como restrição, não como cálculo de diferenciais (31/12/2026)
 
-A AH.490 compara a torção de (H_1), obtida independentemente por abelianização, com a torção exigida em (H_2) por UCT e dualidade. Os tipos coincidem com a torção do termo candidato (E^3_{0,2}), mas isso não determina (E^\infty): uma diferencial posterior pode reduzir esse termo e a extensão final pode absorver um quociente finito na rede livre. Assim, a dualidade não calcula (d_3) nem decide a hipótese condicional AH.489.
+A AH.490 compara a torção de \(H_1\), obtida independentemente por abelianização, com a torção exigida em \(H_2\) por UCT e dualidade. Os tipos coincidem com a torção do termo candidato \(E^3_{0,2}\), mas isso não determina \(E^\infty\): uma diferencial posterior pode reduzir esse termo e a extensão final pode absorver um quociente finito na rede livre. Assim, a dualidade não calcula \(d_3\) nem decide a hipótese condicional AH.489.
 
 ## 69. A abelianização confirma a torção de \(H_1\) (31/12/2026)
 

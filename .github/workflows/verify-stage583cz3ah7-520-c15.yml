@@ -1,0 +1,24 @@
+name: Verify AH.7.520 independent Tor cup cross-audit
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "verificadores/ah7520_c15_crossaudit_tor_cup.py"
+      - "verificadores/ah7501_c15_tor_bar_cup.py"
+      - ".github/workflows/verify-stage583cz3ah7-520-c15.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  tor-crossaudit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Cross-audit independent Tor cycles and cup matrices
+        run: python verificadores/ah7520_c15_crossaudit_tor_cup.py

@@ -1295,3 +1295,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa AH.7.508-C15 — postos de \(Sq^1\) — 31/12/2026](etapa-583cz3ah7-508-c15-sq1-bockstein-2026-12-31.md) — cálculo por sequência de Bockstein.
 
 - [Etapa AH.7.509-C15 — anulação global de \(Sq^2\) — 31/12/2026](etapa-583cz3ah7-509-c15-sq2-wu-2026-12-31.md) — aplicação da fórmula de Wu aos três modelos spin.
+
+- [Etapa AH.7.510-C15 — relações de Adem — 31/12/2026](etapa-583cz3ah7-510-c15-adem-relations-2026-12-31.md) — fechamento das operações positivas de Steenrod nos modelos de dimensão quatro.

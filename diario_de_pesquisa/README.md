@@ -1197,3 +1197,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa AH.7.460-C15 — diferencial \(d_2^{0,2}\) por contração — 31/12/2026](etapa-583cz3ah7-460-c15-d2-02-contraction-2026-12-31.md) — calcula as redes invariantes de bivetores e a contração com a classe de extensão; \(d_2^{0,2}\) tem imagem \(\mathbb Z/2\) em \(M_1\) e é nulo em \(M_2,M_3\). Verificador: verificadores/ah7460_c15_d2_02_contraction.py.
 
 - [Etapa AH.7.461-C15 — \(d_2^{2,1}\) e alvo de \(d_2^{1,2}\) — 31/12/2026](etapa-583cz3ah7-461-c15-d2-21-d12-2026-12-31.md) — \(d_2^{2,1}\) é sobrejetivo nas três variedades; calcula-se \(E_2^{3,1}\) não nulo e mantém-se \(d_2^{1,2}\) em aberto.
+
+- [Etapa AH.7.462-C15 — \(d_2^{1,2}\) por cup-contração — 31/12/2026](etapa-583cz3ah7-462-c15-d2-12-contraction-2026-12-31.md) — calcula a contração com a classe de extensão, verifica a boa definição nos quocientes e prova a sobrejetividade em \(M_1,M_2,M_3\).

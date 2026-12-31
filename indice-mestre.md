@@ -163,3 +163,6 @@
 
 
 - [Etapa AH.7.527-C15 — subespaço explícito gerado por produtos cup de caracteres — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-527-c15-explicit-cup-product-subspace-2026-12-31.md) — matriz de pareamento e limites de geração.
+
+
+- [Etapa AH.7.528-C15 — escopo e limite da família de produtos cup — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-528-c15-cup-product-scope-audit-2026-12-31.md) — auditoria da identidade de cociclo e dos postos 5/2/2.

@@ -123,3 +123,22 @@ A etapa AH.7.430 isolou a contribuição das unidades circulares reais compatív
 Com os geradores da parte real compatível \((-1,y^{30})\) e \((1,y^5)\), as potências \(y^{30},y^5,y^{32},y^{20}\) geram \(\langle y\rangle\), pois \(\gcd(40,30,5,32,20)=1\). Também se obtém separadamente o fator \(\mathbb F_3^\times\). A imagem combinada tem, portanto, ordem 80 e coincide com o subgrupo já determinado na AH.7.428. Esta seção esclarece a diferença entre a imagem da parte real (16) e a imagem combinada (80), sem alterar o resultado anterior.
 
 A conclusão sobre a contenção superior continua apoiada na análise de todos os geradores circulares da AH.7.428; a AH.7.431 explicita a compatibilidade da parte \(\mu_{30}\), não substitui essa análise. A classe de \(F_3^{(4)}\) em \(\operatorname{Wh}(C_{15})\) permanece em aberto.
+
+
+## 30.10. Não trivialidade e ordem infinita da torção residual
+
+A unidade residual construída na AH.7.405 tem a expressão
+\[
+F_3^{(4)}=t+2t^2+3t^3+2t^4+t^5-t^7-t^8-t^9-t^{10}-t^{11}-t^{12}-t^{13}-t^{14},
+\]
+e augmentation 1. Seu inverso integral está registrado naquela etapa. Como possui vários coeficientes não nulos, não é nenhuma das unidades triviais \(\pm t^j\).
+
+O anel \(R=\mathbb Z[C_{15}]\) é comutativo; portanto o determinante define \(K_1(R)\to R^\times\). Se a classe de \(F_3^{(4)}\) fosse trivial em \(\operatorname{Wh}(C_{15})\), o determinante obrigaria \(F_3^{(4)}=\pm t^j\), o que é falso. Mais ainda, se sua classe tivesse ordem finita, alguma potência seria igual a uma unidade trivial em \(K_1(R)\), e o determinante faria uma potência de \(F_3^{(4)}\) ser \(\pm t^j\). Assim \(F_3^{(4)}\) teria ordem finita como unidade.
+
+Pelo teorema de Higman para grupos abelianos finitos, toda unidade de ordem finita em \(\mathbb Z[C_{15}]\) é trivial. Contradição. Logo
+\[
+\boxed{[F_3^{(4)}]^{-1}\text{ tem ordem infinita em }\operatorname{Wh}(C_{15}).}
+\]
+A etapa AH.7.432 estabelece, portanto, a não trivialidade e a infinitude da torção residual do mapa candidato. Ainda não fornece suas coordenadas numa base integral explícita de \(\operatorname{Wh}(C_{15})\), nem encerra a comparação de todos os mapas geométricos admissíveis.
+
+**Referência:** G. Higman, “The Units of Group-Rings”, *Proceedings of the London Mathematical Society* (2) 46 (1940), 231–248, Teorema 3, https://webhomes.maths.ed.ac.uk/~v1ranick/papers/higman.pdf.

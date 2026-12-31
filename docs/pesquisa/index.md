@@ -50,3 +50,5 @@ Esta seção integra os estudos de topologia de nós e enlaces em dimensão trê
 Os capítulos são sínteses orientadoras. Não declaram que todos os registros AH foram auditados como teoremas. A expansão preserva ressalvas e histórico.
 
 - [31/12/2026 — AH.7.431: compatibilidade de μ₃₀ e imagem residual C15](../diario_de_pesquisa/etapa-583cz3ah7-431-compatibilidade-mu30-imagem-residual-c15-2026-12-31.md) — detalha a contribuição das raízes da unidade à imagem externa.
+
+- [AH.7.432 — não trivialidade e infinitude da torção residual em Wh(C15](../diario_de_pesquisa/etapa-583cz3ah7-432-nao-trivialidade-infinitude-whitehead-c15-2026-12-31.md) — demonstra a ordem infinita da classe residual usando o determinante e o teorema de Higman.

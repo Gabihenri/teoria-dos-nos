@@ -13,7 +13,7 @@ def mv(H,v):
 def dot(x,v): return sum(i*j for i,j in zip(x,v))
 def mul(H,a,g,h):
     v,e=g; w,d=h
-    Hw=mv(H,w)
+    Hw=mv(H,w) if e else w
     return (tuple(v[i]+Hw[i]+(a[i] if e and d else 0) for i in range(4)),(e+d)%2)
 def phi(x,p,g):
     v,e=g

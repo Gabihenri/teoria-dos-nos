@@ -221,3 +221,12 @@ A narrativa deve, contudo, manter a fronteira entre a componente ciclotômica e 
 A etapa AH.7.436 deu um passo concreto entre as unidades do campo real e o anel integral de grupo. A unidade circular η₄ pode ser escrita como produto de dois polinômios de Laurent, com augmentation 16. Subtraindo a norma de grupo N=1+t+⋯+t¹⁴, obtém-se U₄=η₄−N, de augmentation 1. A identidade F₃^(4)=t³U₄ vale em Z[C₁₅], não apenas nos componentes ciclotômicos. Como t³ é uma unidade trivial no grupo de Whitehead, a classe residual é [U₄] e a torção é [U₄]⁻¹.
 
 Essa identificação é uma ponte integral exata, mas ainda não é uma coordenada numa base de Wh(C₁₅). As outras direções da base real precisam de levantamentos compatíveis e a colagem integral precisa ser analisada antes de anunciar uma base de Whitehead.
+
+
+## 20. A colagem integral impede a separação pura das outras direções (31/12/2026)
+
+A AH.7.438-C15 transforma a ressalva sobre a decomposição racional em um cálculo explícito. O mapa que leva um polinômio de grau menor que 15 aos seus restos nos fatores ciclotômicos tem determinante 3⁵·5³. Portanto, embora a decomposição em componentes seja um isomorfismo sobre os racionais, ela não preserva a rede integral de coeficientes como produto direto.
+
+O teste de interpolação fornece uma diferença concreta entre as três direções da base real. A direção η₄ já tinha o levantamento unitário U₄=η₄−N no próprio anel de grupo. Para tentar isolar η₂ no fator de condutor 15, deixando os demais fatores em 1, o único polinômio racional tem denominador 3. Para isolar u₅ no fator de condutor 5, deixando os demais fatores em 1, o denominador necessário é 15. Logo esses dois alvos puros não vêm de elementos integrais de Z[C₁₅].
+
+A conclusão é deliberadamente limitada: os levantamentos puros não existem com aqueles valores exatos, mas ainda podem existir após ajustes por raízes da unidade compatíveis. O próximo trabalho é enumerar esses ajustes e determinar a rede integral efetivamente permitida pela colagem. Não se conclui que η₂ ou u₅ estejam ausentes do grupo de Whitehead, nem que a base integral completa de Wh(C₁₅) esteja determinada.

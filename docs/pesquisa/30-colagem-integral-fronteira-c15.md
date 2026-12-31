@@ -1124,3 +1124,10 @@ Os resultados anteriores de AH.529–532 que dependiam da lei defeituosa ou da e
 A enumeração lexicográfica dos parâmetros \((c_{12},c_{13},c_{14},c_{23},c_{24},c_{34},b_1,b_2,b_3,b_4,q)\) fornece 64 representantes em M1 e 16 em cada um de M2 e M3. Os tamanhos das órbitas são, respectivamente, 2, 4 e 4; os estabilizadores têm ordens 8, 4 e 4. Em todos os casos, \(|\mathcal O|\,|\operatorname{Stab}|=16\), como verificado exaustivamente pelo verificador AH.534.
 
 Esses representantes são canônicos apenas relativamente à ação de mudanças dos levantamentos dos geradores e à ordem lexicográfica escolhida. Não são ainda representantes de classes de \(H^2\), nem se provou que a ação capture todas as equivalências entre extensões centrais. A construção de cociclos bar globais continua sendo o próximo passo.
+
+
+## 30.103 — AH.7.536-C15: identidade de cociclo por associatividade
+
+A identidade de 2-cociclo do fator de seção decorre da associatividade da extensão de classe dois, desde que a ação \(\varphi\) respeite as relações internas, satisfaça \(\varphi^2=\operatorname{Inn}(t^a)\) e fixe \(t^a\). A etapa registra o argumento estrutural e mantém a conclusão condicional: não há classificação completa de \(H^2\), nem determinação da classe de Whitehead em C15.
+
+Registro detalhado: [AH.7.536-C15](../../diario_de_pesquisa/etapa-583cz3ah7-536-c15-identidade-cociclo-associatividade-extensao-2026-12-31.md).

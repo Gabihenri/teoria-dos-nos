@@ -1223,3 +1223,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa AH.7.472-C15 — anulação dos quadrados de classes de grau um — 31/12/2026](etapa-583cz3ah7-472-c15-h1-squares-zero-2026-12-31.md) — prova \(x^2=0\) para toda classe integral de grau um nos três modelos.
 
 - [Etapa AH.7.473-C15 — diagnóstico de Bockstein módulo dois — 31/12/2026](etapa-583cz3ah7-473-c15-bockstein-mod2-2026-12-31.md) — dimensões mod 2 e imagens de Bockstein determinadas pelo teorema dos coeficientes universais.
+
+- [Etapa AH.7.474-C15 — mapa cup em grau (1,1) — 31/12/2026](etapa-583cz3ah7-474-c15-cup-map-structure-2026-12-31.md) — imagem e núcleo do mapa bilinear em grau (1,1).

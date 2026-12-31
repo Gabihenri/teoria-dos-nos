@@ -26,6 +26,7 @@ Esta seção integra os estudos de topologia de nós e enlaces em dimensão trê
 - [Torção de Reidemeister dos espaços lens](20-torcao-reidemeister-espacos-lens.md)
 - [Equivalência homotópica e simples](21-equivalencia-homotopica-simples-whitehead.md)
 - [Grupo de Whitehead de C7](22-grupo-whitehead-c7.md)
+- [Unidades de Bass e caracteres de C7](23-avaliacoes-bass-c7.md)
 
 ## Corpus técnico
 

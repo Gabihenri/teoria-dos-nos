@@ -52,3 +52,16 @@ reconstructed = (
 assert reconstructed == (2, 1, 1, 1)
 
 print("OK: exact C11 chain map, cyclotomic identity, residual condition, and lattice coordinates")
+
+# Real subfield K+ = Q(zeta_11 + zeta_11^(-1)): Minkowski class-number check.
+x = sp.symbols("x")
+minpoly_real = x**5 + x**4 - 4*x**3 - 3*x**2 + 3*x + 1
+assert sp.Poly(minpoly_real, x, modulus=2).is_irreducible
+assert sp.Poly(minpoly_real, x, modulus=3).is_irreducible
+discriminant_real = 11**4
+minkowski_bound = sp.Rational(sp.factorial(5), 5**5) * 121
+assert discriminant_real == 14641
+assert minkowski_bound == sp.Rational(2904, 625)
+assert minkowski_bound < 5
+# Inertness of 2 and 3 excludes prime ideals of norms 2, 3, and 4.
+print("OK: K+ degree-5 Minkowski bound and inertness checks; h(K+)=1")

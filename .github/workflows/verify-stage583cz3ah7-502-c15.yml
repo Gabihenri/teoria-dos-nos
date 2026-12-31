@@ -1,0 +1,23 @@
+name: Verify AH.7.502 complete H1 cup map
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "verificadores/ah7502_c15_complete_h1_cup_map.py"
+      - ".github/workflows/verify-stage583cz3ah7-502-c15.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  complete-h1-cup-map:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Verify complete integral H1 cup map
+        run: python verificadores/ah7502_c15_complete_h1_cup_map.py

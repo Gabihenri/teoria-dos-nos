@@ -198,3 +198,10 @@ A AH.7.436 fecha uma etapa que vinha desde a lista de unidades circulares. A def
 Com o índice de Sinnott igual a 1, o grupo circular coincide com o grupo completo de unidades do campo real. A independência das três unidades restantes já tinha sido certificada por intervalos na AH.7.435. Assim, η₂, η₄ e u₅ formam uma base integral módulo as unidades de torção ±1.
 
 Esse fechamento resolve a base de unidades do campo real, não a base integral do grupo de Whitehead do anel de grupo. A passagem entre essas estruturas ainda precisa respeitar as colagens integrais; por isso, as coordenadas da torção residual em Wh(C₁₅) permanecem abertas. A narrativa mantém essa distinção para não transformar uma base de unidades em uma afirmação mais ampla que ainda não foi demonstrada.
+
+
+## 17. Da base candidata à base integral das unidades reais (31/12/2026)
+
+A etapa AH.7.435 concluiu a certificação que faltava na etapa anterior. A relação algébrica AH.7.434 já permitia eliminar η₇; agora, a matriz de logaritmos das três unidades restantes foi avaliada com intervalos rigorosos, usando isoladores racionais das quatro raízes reais do polinômio mínimo. O determinante ficou inteiramente negativo, afastado de zero.
+
+Com o índice de Sinnott igual a 1 e a lista completa de geradores circulares dos divisores 5 e 15, a independência e o posto de Dirichlet permitem afirmar que η₂, η₄ e u₅ formam uma base integral de E(K⁺)/{±1}. Isso fecha a base do grupo de unidades reais, mas não a base integral do grupo de Whitehead: as colagens dos componentes do anel de grupo continuam a impor congruências adicionais. A narrativa deve preservar essa diferença.

@@ -1,0 +1,23 @@
+name: Verify AH.7.444-C15 full K1(B) image
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "verificadores/ah7444_c15_full_k1b_image.py"
+      - ".github/workflows/verify-stage583cz3ah7-444-c15.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  full-image:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Verify finite-field image bounds
+        run: python verificadores/ah7444_c15_full_k1b_image.py

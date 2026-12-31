@@ -56,6 +56,8 @@ jobs:
           test -s site/pesquisa/20-torcao-reidemeister-espacos-lens/index.html
           test -s site/pesquisa/21-equivalencia-homotopica-simples-whitehead/index.html
           test -s site/pesquisa/22-grupo-whitehead-c7/index.html
+          test -s site/pesquisa/23-avaliacoes-bass-c7/index.html
+          test -s site/simulacoes/avaliacoes_bass_c7.py
           test -s site/simulacoes/whitehead_c7.py
           test -s site/simulacoes/equivalencia_lens.py
           test -s site/simulacoes/torcao_reidemeister_lens.py
@@ -86,6 +88,7 @@ jobs:
           python simulacoes/torcao_reidemeister_lens.py --self-test
           python simulacoes/equivalencia_lens.py --self-test
           python simulacoes/whitehead_c7.py
+          python simulacoes/avaliacoes_bass_c7.py
           test -d site/diario_de_pesquisa
           test -d site/fundamentos
           test -d site/fundamentals

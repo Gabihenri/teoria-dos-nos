@@ -797,3 +797,10 @@ A sequência universal de coeficientes para homologia é
 \to \operatorname{Tor}_1(H_1(M_i;\mathbb Z),\mathbb F_2)\to0.
 \]
 As dimensões resultantes são 6 em M1 e 4 em M2/M3. A imagem da redução de ciclos integrais tem dimensão 4 em M1 e 3 em M2/M3; o quociente adicional tem dimensões 2 e 1, respectivamente. Portanto, os seis ciclos bar integrais da AH.484, mesmo se gerassem toda a imagem integral, não cobririam a contribuição \(\operatorname{Tor}(H_1,\mathbb F_2)\). Para determinar o produto cup global, é necessário construir representantes explícitos dessa contribuição adicional e avaliá-los. Verificador: \`verificadores/ah7500_c15_uct_homology_mod2.py\`.
+
+
+## 30.68. Representantes Tor e componente torsional do produto cup (AH.7.501-C15)
+
+A contribuição \(\operatorname{Tor}(H_1(M_i;\mathbb Z),\mathbb F_2)\) foi representada por cadeias bar explícitas. Para \(q\) com \(Hq\equiv q\pmod2\), toma-se \(z=(q-Hq)/2\). Os representantes são: M1, \(q=e_1,e_2\); M2, \(q=e_4\); M3, \(q=e_1+e_4\). As classes \(z\) formam bases da 2-torção de \(H_1\), e a construção bar fornece cadeias \(B_q\) com \(\partial B_q=2\sum_i z_i[T(e_i)]\). Logo \(\bar B_q\) representa os geradores adicionais da UCT em \(H_2(M_i;\mathbb F_2)\).
+
+A avaliação do cociclo \(c(u,v)=\varphi(u)\psi(v)\) nesses representantes é M1: \(0,3\); M2: \(0\); M3: \(-24\). Todos os valores são pares. Pelo pareamento UCT entre \(\operatorname{Ext}(H_1,\mathbb Z)\) e a contribuição \(\operatorname{Tor}(H_1,\mathbb F_2)\), isso identifica como nula a componente torsional de \(x_1\smile x_2\) nos três modelos. Com a projeção livre primitiva já calculada em AH.471, o produto é puramente livre. Os demais produtos ainda precisam ser determinados. Verificador: \`verificadores/ah7501_c15_tor_bar_cup.py\`.

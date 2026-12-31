@@ -272,3 +272,20 @@ A matriz integral de avaliação tem determinante (30375=3^5\cdot5^3). A enumera
 Logo as direções puras (eta_2) e (u_5) não admitem levantamento integral nem após qualquer escolha independente de raízes da unidade. A enumeração é mais ampla que as escolhas necessariamente compatíveis com os quadrados de Milnor; a ausência de soluções nessa família ampliada é, portanto, uma obstrução suficiente.
 
 Isso não exclui levantamentos de combinações mistas (\eta_2^a\eta_4^b u_5^c), nem determina o sub-reticulado global de unidades. Também não converte automaticamente um elemento integral em unidade: a inversibilidade de cada levantamento misto terá de ser verificada. O verificador reproduzível é `verificadores/ah7439_c15_root_twist_lifts.py`; a execução local passou, mas a CI remota específica ainda precisa concluir.
+
+
+## 30.18. Forma de Smith da avaliação e obstrução a levantamentos puros
+
+A etapa AH.7.438-C15 calcula a forma normal de Smith do mapa integral de avaliação
+\[
+\mathcal E:\mathbb Z[t]/(t^{15}-1)\longrightarrow\bigoplus_{d\mid15}\mathbb Z[t]/(\Phi_d(t)).
+\]
+Na base das potências, \(\det M=30375=3^5 5^3\), e os fatores invariantes são
+\[
+1^{\times10},\;3,3,15,15,15.
+\]
+Logo o cokernel é \((\mathbb Z/3)^2\oplus(\mathbb Z/15)^3\). A avaliação é racionalmente invertível, mas não integralmente unimodular.
+
+A enumeração exata de todos os 3600 ajustes independentes por raízes \(\pm\zeta_d^k\) não encontrou levantamento integral para os alvos puros \((1,1,1,\eta_2)\) e \((1,1,u_5,1)\). Para \(\eta_2\), os denominadores mínimos foram 3 em 300 casos e 15 em 3300; para \(u_5\), foram 15 em todos os casos. Como a família testada permite mais ajustes que os compatíveis com as colagens, a ausência de soluções é uma obstrução suficiente para esses levantamentos puros.
+
+O resultado não exclui levantamentos de combinações mistas \(\eta_2^a\eta_4^b u_5^c\), nem prova que um levantamento integral seja unidade. O problema seguinte é determinar o sub-reticulado de expoentes que admite levantamento e, depois, testar a inversibilidade dos levantamentos. O cokernel da avaliação não deve ser identificado com \(\operatorname{Wh}(C_{15})\).

@@ -1329,3 +1329,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [AH.7.539-C15 — construção por sistema de fatores e associatividade](etapa-583cz3ah7-539-c15-construcao-sistema-fatores-associatividade-2026-12-31.md) — construção estrutural da extensão por \(C_2\), condicional ao ansatz de classe dois.
 
 - [AH.7.540-C15 — mudança de seção e transformação do sistema de fatores](etapa-583cz3ah7-540-c15-mudanca-secao-transformacao-sistema-fatores-2026-12-31.md) — fórmula não abeliana de transformação e ressalvas de classificação.
+
+- [AH.7.541-C15 — estabilizador da seção normalizada](etapa-583cz3ah7-541-c15-estabilizador-secao-normalizada-2026-12-31.md) — critério estrutural e comparação com mudanças de levantamento.

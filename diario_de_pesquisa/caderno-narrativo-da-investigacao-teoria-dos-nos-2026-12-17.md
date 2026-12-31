@@ -350,3 +350,14 @@ A identidade de cociclo \(\tau_{gh}=\tau_g+M_g\tau_h\) foi verificada exatamente
 ## 24. A segunda experiência composta: C21 (31/12/2026)
 
 Depois de C15, o caso C21 testa se a distinção por torção era apenas um acidente do primeiro exemplo. As raízes de a²=1 módulo 21 são 1, 8, 13 e 20. Para a=8, o fator residual F₃=(1+t+…+t⁷)²−3N tem determinante circulante 1 e inverso integral explícito. A torção é [F₃]⁻¹; Higman mostra que sua classe tem ordem infinita, pois a unidade normalizada não é ±tʲ. A inversão dá a mesma torção para 13. A identidade e seu par 20 têm torção zero. Assim, C21 reproduz a distinção entre as duas órbitas de sinal. Ainda não temos uma base integral de Wh(C21), nem uma generalização universal.
+
+
+## 30. A torção geométrica é um cobordo, mas a cohomologia conserva uma classe de ordem dois (31/12/2026)
+
+A AH.7.450-C15 estudou a ação do grupo \(G=\{1,4,11,14\}\) sobre a rede integral de Whitehead obtida na AH.7.446-C15. O grupo é \(C_2\times C_2\), e a ação fatoriza pelo quociente que envia 4 e 11 à involução \(M_4\), deixando 1 e 14 com a identidade.
+
+Um cociclo é determinado por seu valor \(x\) no multiplicador 4. A condição de cociclo exige \((I+M_4)x=0\). O reticulado inteiro anti-invariante tem base \(p_0=(1,0,-1,0)\) e \(q_0=(0,2,0,-3)\). Os cobordos formam o sub-reticulado gerado por \(2p_0\) e \(q_0\). Daí surge \(H^1(G,\operatorname{Wh}(C_{15}))\cong\mathbb Z/2\).
+
+A torção geométrica \(v=(0,-2,0,3)\) é \(-q_0\), e satisfaz \(v=(I-M_4)w\), com \(w=(0,-1,0,0)\). Logo seu cociclo é cohomologicamente trivial, embora \(v\) continue sendo uma torção individual não nula e de ordem infinita na rede. A classe cohomológica não trivial é a paridade da direção \(p_0\). Ainda não se demonstrou que essa classe abstrata seja realizada por uma família geométrica de autoequivalências.
+
+O cálculo foi reproduzido por aritmética inteira exata, inclusive as 16 identidades de cociclo. A distinção entre um elemento de Whitehead não nulo e a classe de um cociclo em \(H^1\) evita uma conclusão equivocada: o cancelamento cohomológico não apaga a torção geométrica individual.

@@ -57,7 +57,7 @@ Como esses índices são diferentes, as três representações de holonomia não
 
 ## 3. Por que isso distingue os grupos
 
-Em cada grupo \(E_i\), \(T_i\) é o único subgrupo abeliano normal maximal. De fato, \(T_i\) é abeliano e normal; qualquer elemento fora de \(T_i\) induz a involução não trivial \(H_i\) por conjugação sobre \(T_i\), logo não pode pertencer a um subgrupo abeliano que contenha todo \(T_i\). Assim, \(T_i\) é característico.
+Em cada grupo \(E_i\), \(T_i\) é o único subgrupo abeliano normal maximal. Para justificar a característica, suponha que um subgrupo normal abeliano \(A\) contenha \(g\notin T_i\). A conjugação por \(g\) induz \(H_i\ne I\) em \(T_i\). Para todo \(t\in T_i\), o comutador \([g,t]\) pertence a \(A\cap T_i\) por normalidade. Como \(A\) é abeliano, esse comutador deve ser fixado por \(H_i\); mas \([g,t]\) pertence à imagem de \(H_i-I\), na qual \(H_i\) age como \(-I\). Como \(T_i\) não tem torção, segue que \((H_i-I)t=0\) para todo \(t\), contradizendo \(H_i\ne I\). Logo todo subgrupo abeliano normal está contido em \(T_i\), que é característico.
 
 Qualquer isomorfismo abstrato \(E_i\to E_j\) teria de preservar esses subgrupos característicos e induzir uma equivalência integral entre as ações de holonomia. Como os índices \(1,2,6\) são distintos, isso é impossível.
 

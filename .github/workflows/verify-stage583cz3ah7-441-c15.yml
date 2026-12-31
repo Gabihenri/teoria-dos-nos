@@ -1,0 +1,23 @@
+name: Verify AH.7.441-C15 root-twisted mixed-unit lattice
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "verificadores/ah7441_c15_root_twisted_mixed_lattice.py"
+      - ".github/workflows/verify-stage583cz3ah7-441-c15.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  exact-root-twists:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Verify exact root-twisted lattice
+        run: python verificadores/ah7441_c15_root_twisted_mixed_lattice.py

@@ -1319,3 +1319,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa AH.7.519-C15 — modelo bar global — 31/12/2026](etapa-583cz3ah7-519-c15-bieberbach-bar-model-2026-12-31.md) — identificação asférica via grupos de Bieberbach.
 
 - [Etapa AH.7.520-C15 — auditoria cruzada dos ciclos Tor — 31/12/2026](etapa-583cz3ah7-520-c15-tor-cup-crossaudit-2026-12-31.md) — concordância entrada a entrada das matrizes cup.
+
+- [AH.7.536-C15 — identidade de cociclo por associatividade da extensão](etapa-583cz3ah7-536-c15-identidade-cociclo-associatividade-extensao-2026-12-31.md) — lema estrutural condicional para o fator de seção; limitações e obrigações de verificação explícitas.

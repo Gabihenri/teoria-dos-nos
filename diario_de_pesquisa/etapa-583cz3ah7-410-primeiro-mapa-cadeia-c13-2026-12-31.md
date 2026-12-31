@@ -46,7 +46,7 @@ F_3=(1+t)F_2+N,
 \]
 obtemos
 \[
-F_3=1+t^2-t^4+t^6-t^8+t^{10}-t^{12}
+F_3=1-t^2+t^4-t^6+t^8-t^{10}+t^{12}
 \]
 (igualdade em \(R\); a forma polinomial reduzida do verificador é \(t^{12}-t^{10}+t^8-t^6+t^4-t^2+1\), a mesma expressão).
 

@@ -1,0 +1,23 @@
+name: Verify AH.7.453-C15 torsion-free extensions
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "verificadores/ah7453_c15_extension_torsion.py"
+      - ".github/workflows/verify-stage583cz3ah7-453-c15.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  exact-torsion-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Verify torsion-free extension classes
+        run: python verificadores/ah7453_c15_extension_torsion.py

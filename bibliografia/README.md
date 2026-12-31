@@ -148,3 +148,11 @@ A leitura de Moser deve sempre ser feita respeitando a sua própria base perifé
 - L. C. Washington, *Introduction to Cyclotomic Fields*, 2nd ed., Graduate Texts in Mathematics 83, Springer, 1997. Referência padrão para unidades ciclotômicas, unidades reais, índice de Sinnott e índice de unidades de Hasse em extensões ciclotômicas. DOI: [10.1007/978-1-4612-1934-7](https://doi.org/10.1007/978-1-4612-1934-7).
 
 **Escopo da conferência:** a Remark 4.2 de Khan foi consultada diretamente e sustenta a passagem de unidades para \(\operatorname{Wh}(C_{15})\) usada na AH.7.446-C15. As identidades polinomiais específicas de \(C_{15}\), a geração da rede de unidades e as coordenadas \((0,2,0,-3)\) são verificadas independentemente pelos arquivos do repositório; não são afirmações retiradas do artigo de Khan.
+
+
+## Classificação homotópica e homeomorfismos de espaços lens — AH.7.447–448-C15
+
+- Wolfgang Lück, *A Basic Introduction to Surgery Theory*, lecture notes, especialmente Theorem 2.31(1) (injetividade da classificação por multiplicador e grau para mapas entre espaços lens) e Theorem 2.37 (classificação de homeomorfismos por isomorfismo das representações ortogonais). [PDF das notas](https://www.math.uni-bonn.de/people/lueck/data/ictp.pdf).
+- T. A. Chapman, “Topological invariance of Whitehead torsion”, *American Journal of Mathematics* **96** (1974), 488–497. Resultado usado: homeomorfismos entre complexos CW finitos induzem equivalências simples.
+
+**Escopo:** as referências sustentam a passagem de quatro multiplicadores a quatro classes homotópicas e a restrição \(a\equiv\pm1\pmod{15}\) para auto-homeomorfismos de \(L(15;1,1)\). A torção específica é calculada nas AH.7.446–447-C15.

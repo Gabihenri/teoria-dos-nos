@@ -13,12 +13,12 @@ Se a projeção livre é zero, a ação de \(GL_r(\mathbb F_2)\) tem duas órbit
 
 ## 2. Contagem das órbitas
 
-Para \(r=1\), há \(8\) classes:
-- órbita livre-acoplada: \(4\) classes;
-- órbita torsional-acoplada: \(1\) classe;
-- órbita cindida: \(1\) classe? 
+O total de classes é \(2^{2+r}\). Os três tamanhos de órbita são:
+- projeção livre não nula: \(3\cdot2^r\);
+- projeção livre nula e componente torsional não nula: \(2^r-1\);
+- classe nula: \(1\).
 
-**Correção de contagem:** as classes com projeção livre nula são \(2^r\), não \(2^r+1\). Assim, para \(r=1\), há 4 classes na órbita livre-acoplada, 1 torsional-acoplada e 1 cindida, total 6; para \(r=2\), há 12, 3 e 1, total 16. A lista inicial deve incluir todas as combinações livres: o tamanho da órbita livre é \(3\cdot2^r\), e os tamanhos restantes são \(2^r-1\) e \(1\), somando \(2^{r+2}\).
+Para \(r=1\), os tamanhos são \(6,1,1\), totalizando \(8\). Para \(r=2\), são \(12,3,1\), totalizando \(16\). O verificador enumera as classes e confirma os três tipos de grupo médio.
 
 ## 3. Conclusão
 

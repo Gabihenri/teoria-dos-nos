@@ -34,3 +34,30 @@ Essas matrizes são representantes de cochain-level da obstrução de levantamen
 **Em aberto:** transportar as obstruções para uma base global de \(H^2(M_i;\mathbb F_2)\) por uma resolução celular/bar comparada.
 
 Verificador: \`verificadores/ah7518_c15_bockstein_relator_obstruction.py\`.
+
+
+## 4. Matrizes explícitas obtidas
+
+Na ordem de caracteres da AH.514, as matrizes de obstrução (linhas = caracteres; colunas = quatro reladores de conjugação e o relator quadrático) são:
+
+\[
+M1:\begin{pmatrix}
+0&0&0&0&1\\
+0&0&0&0&0\\
+1&0&0&0&0\\
+0&1&0&0&0
+\end{pmatrix},\quad
+M2:\begin{pmatrix}
+1&0&0&0&0\\
+0&0&0&0&1\\
+0&0&0&1&0
+\end{pmatrix},
+\]
+\[
+M3:\begin{pmatrix}
+1&0&0&1&0\\
+1&0&0&1&1\\
+0&0&0&1&0
+\end{pmatrix}.
+\]
+As linhas são os valores \(\Delta_j/2\bmod2\). Elas mostram explicitamente quais reladores detectam o levantamento de cada caráter. Não se interpreta o posto dessas matrizes como posto global de \(Sq^1\): isso exigiria a comparação com o complexo celular completo e as relações entre 2-células.

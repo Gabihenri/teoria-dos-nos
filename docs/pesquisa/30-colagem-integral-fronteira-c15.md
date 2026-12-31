@@ -933,3 +933,14 @@ Isso restringe o Bockstein do produto misto, mas não determina sua classe em \(
 ## Correção de escopo — AH.7.513 (31/12/2026)
 
 O quociente \(W_i=H^1(F_2)/\operatorname{im}H^1(\mathbb Z)\) é útil para contar direções adicionais e para o mapa de quadrados, mas o produto cup **não desce automaticamente** a um mapa \(W_i\otimes W_i\to H^2(F_2)\): trocar um representante \(u\) por \(u+\alpha\), com \(\alpha\) integral reduzida, altera o produto com \(v\) pelo termo \(\alpha v\), ainda não calculado. Portanto, a afirmação “um único produto misto independente em M1” deve ser lida apenas para um par fixado de representantes complementares, não como um invariante canônico do quociente. Os produtos entre classes adicionais e classes integrais reduzidas também permanecem em aberto. As identidades de simetria, polarização e Cartan continuam válidas para representantes escolhidos. O verificador testa somente essas restrições formais e a contagem dos pares, não avalia um cociclo cup real.
+
+
+## 30.81. Representantes explícitos de \(H^1(M_i;\mathbb F_2)\) e cociclos cup (AH.7.514-C15)
+
+Na forma normal \((v,\epsilon)\), os caracteres são \(\chi(v,\epsilon)=\mu(v)+\epsilon e\), com \(\mu H_i=\mu\) e \(\mu(a_i)=0\). Bases escolhidas, com o último valor sendo \(\chi(g)\):
+
+- M1: \(X=(0,0,0,0;1)\), \(Y=(0,1,0,1;0)\), \(U=(1,0,0,0;0)\), \(V=(0,1,0,0;0)\).
+- M2: \(X=(1,0,0,0;0)\), \(Y=(0,0,0,0;1)\), \(U=(0,0,0,1;0)\).
+- M3: \(X=(1,0,0,1;0)\), \(Y=(1,0,0,1;1)\), \(U=(0,0,0,1;0)\).
+
+Cada par \(\chi,\psi\) define o cociclo normalizado \(c_{\chi,\psi}(g,h)=\chi(g)\psi(h)\), que representa o produto cup. As identidades de grupo e de cociclo foram verificadas em amostras determinísticas de formas normais; a identidade geral decorre da aditividade dos caracteres. Ainda não foram calculadas avaliações numa base de \(H_2(M_i;\mathbb F_2)\), portanto a tabela de multiplicação completa não está determinada. Verificador: \`verificadores/ah7514_c15_explicit_mod2_cocycles.py\`.

@@ -1229,3 +1229,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa AH.7.475-C15 — cociclo explícito do produto de grau um — 31/12/2026](etapa-583cz3ah7-475-c15-cup-cocycle-2026-12-31.md) — representantes explícitos em cochains de grupo.
 
 - [Etapa AH.7.476-C15 — cociclo cup na lei de grupo completa — 31/12/2026](etapa-583cz3ah7-476-c15-full-group-cup-cocycle-2026-12-31.md) — lei de grupo, homomorfismos e auditoria da identidade de cociclo.
+
+- [Etapa AH.7.477-C15 — restrição ao toro e invisibilidade da torção — 31/12/2026](etapa-583cz3ah7-477-c15-translation-restriction-2026-12-31.md) — delimita o que a restrição ao recobrimento toroidal determina e o que ela necessariamente perde.

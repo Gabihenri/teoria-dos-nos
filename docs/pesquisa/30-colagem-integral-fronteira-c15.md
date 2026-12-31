@@ -859,3 +859,16 @@ A assinatura é \((1,1)\). A paridade de \(m_i\), que distingue forma par de ím
 A representação de holonomia afim envia \(T(v)\mapsto I\) e \(g\mapsto H_i\in SO(4)\), onde \(H_i^2=I\) e seus autovalores são \((-1,-1,+1,+1)\). Uma elevação \(\widetilde H_i\in\operatorname{Spin}(4)\) satisfaz \(\widetilde H_i^2=-1\). A etapa enumera caracteres \(\lambda:\mathbb Z^4\to\mathbb F_2\) invariantes por \(H_i\) e com \(\lambda(a_i)=1\). Definindo \(T(v)\mapsto(-1)^{\lambda(v)}\), as relações de conjugação e \(g^2=T(a_i)\) são preservadas, pois \(\widetilde H_i^2=-1=(-1)^{\lambda(a_i)}\). Existem 8 caracteres em M1 e 4 em M2/M3; com as duas escolhas de elevação de \(H_i\), obtêm-se 16, 8 e 8 estruturas spin.
 
 Logo \(w_2(M_i)=0\). Pela fórmula de Wu, a forma de interseção é par. Com a normalização AH.505, \(m_i\) é par e a forma par unimodular indefinida de posto dois é equivalente à forma hiperbólica \(\left(\begin{smallmatrix}0&1\\1&0\end{smallmatrix}\right)\). Verificador: \`verificadores/ah7506_c15_spin_lifts.py\`.
+
+
+## 30.74. Estruturas spin como torsor de \(H^1(M_i;\mathbb F_2)\) (AH.7.507-C15)
+
+É importante distinguir os caracteres usados para construir levantamentos spin daqueles que descrevem diferenças entre levantamentos. Para um caráter \(\chi:\Gamma_i\to\mathbb F_2\), escrevendo \(\mu(v)=\chi(T(v))\) e \(\epsilon=\chi(g)\), as relações exigem
+\[
+\mu H_i=\mu,\qquad \mu(a_i)=0,\qquad \epsilon\in\mathbb F_2.
+\]
+Assim \(H^1(M_i;\mathbb F_2)\) tem dimensão 4 em M1 e 3 em M2/M3. Já os levantamentos spin de AH.506 usam caracteres invariantes \(\lambda\) com \(\lambda(a_i)=1\), mais o sinal da elevação de \(g\). A diferença de dois tais levantamentos é precisamente um caráter \((\mu,\epsilon)\) com \(\mu(a_i)=0\).
+
+A enumeração exata dá 8 caracteres \(\lambda\) e 8 caracteres \(\mu\) em M1; 4 e 4 em M2/M3. Incluindo o sinal de \(g\), há 16, 8 e 8 estruturas spin. A adição de \(H^1(M_i;\mathbb F_2)\) atua livre e transitivamente nesse conjunto. Portanto, o conjunto das estruturas spin é um torsor, sem origem canônica.
+
+Não foram calculados invariantes quadráticos adicionais associados às estruturas spin. Verificador: \`verificadores/ah7507_c15_spin_torsor.py\`.

@@ -141,3 +141,5 @@ A publicação acompanha o repositório científico e organiza uma possível obr
 **AH.7.477-C15 (31/12/2026):** a restrição do cociclo cup ao subgrupo de translações recupera \(x\wedge y\), isto é, a parcela livre, mas não detecta a torção porque \(H^2(T^4;\mathbb Z)\) é livre. A componente torsional exige resolução integral que retenha \(g^2=T(a_i)\). Verificador: verificadores/ah7477_c15_translation_restriction.py.
 
 **AH.7.478-C15 (31/12/2026):** a filtração de Cartan–Leray fornece \(0\to T_i\to H^2(M_i;\mathbb Z)\to\mathbb Z^2\to0\). A sequência cinde abstratamente, mas não canonicamente; a projeção livre do produto cup não determina sua parcela torsional. Verificador: verificadores/ah7478_c15_cl_filtration_degree2.py.
+
+**AH.7.479-C15 (31/12/2026):** a restrição do produto cup ao subgrupo afim \(\langle g\rangle\cong\mathbb Z\) é zero nos três modelos; a relação \(g^2=T(a_i)\), isoladamente, não detecta a componente torsional global.

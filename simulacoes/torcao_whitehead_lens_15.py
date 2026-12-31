@@ -41,7 +41,22 @@ assert component_values[3] == 1
 assert component_values[5] == t**3
 assert component_norms == {3: 1, 5: 1, 15: 1}
 
-print("OK: C15 chain/unit identities and cyclotomic component norms")
+
+# Integral pullback/gluing checks for the factorization
+# t^15 - 1 = (t^5 - 1) * Phi_3 * Phi_15.
+phi1 = sp.cyclotomic_poly(1, t)
+phi3 = sp.cyclotomic_poly(3, t)
+phi5 = sp.cyclotomic_poly(5, t)
+phi15 = sp.cyclotomic_poly(15, t)
+block_b = sp.expand(phi3 * phi15)
+
+assert sp.rem(block_b, t**5 - 1, t) == 3
+assert sp.resultant(t**5 - 1, block_b, t) == 3**5
+assert sp.resultant(phi1, phi5, t) == 5
+assert sp.rem(phi15, phi3, t) == -5*t
+assert sp.resultant(phi3, phi15, t) == 5**2
+
+print("OK: C15 chain/unit, cyclotomic norms, and integral pullback checks")
 print("Phi_3 component:", component_values[3])
 print("Phi_5 component:", component_values[5])
 print("Phi_15 component:", component_values[15])

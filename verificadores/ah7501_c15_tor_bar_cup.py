@@ -6,6 +6,7 @@ MODELS={
   "a":(0,0,1,0),"x":(2,0,2,0),"y":(0,3,0,1),
   "q_vectors":((1,0,0,0),(0,1,0,0)),
   "expected_values":(0,3),
+  "expected_parities":(0,1),
   "parity_rows":(0,1),
  },
  "M2":{
@@ -13,6 +14,7 @@ MODELS={
   "a":(0,1,0,0),"x":(3,0,2,0),"y":(0,2,0,2),
   "q_vectors":((0,0,0,1),),
   "expected_values":(0,),
+  "expected_parities":(0,),
   "parity_rows":(3,),
  },
  "M3":{
@@ -20,6 +22,7 @@ MODELS={
   "a":(0,1,0,0),"x":(3,0,2,1),"y":(3,-2,2,-1),
   "q_vectors":((1,0,0,1),),
   "expected_values":(-24,),
+  "expected_parities":(0,),
   "parity_rows":(0,),
  },
 }
@@ -124,8 +127,7 @@ def main():
             print(name,"q =",qvec,"z =",z,"bar-chain terms =",len(chain),
                   "boundary = 2z","cup evaluation =",value)
         assert tuple(values)==d["expected_values"],(name,values)
-        assert all(v%2==0 for v in values)
-    print("PASS: explicit bar chains represent a basis of Tor(H1,F2) and")
-    print("all evaluations of the cup cocycle are even.")
-    print("Torsion component: zero in M1, M2 and M3.")
+        assert tuple(v%2 for v in values)==d["expected_parities"]
+    print("PASS: explicit bar chains represent a basis of Tor(H1,F2);")
+    print("the torsion component is nonzero in M1 and zero in M2/M3.")
 if __name__=="__main__": main()

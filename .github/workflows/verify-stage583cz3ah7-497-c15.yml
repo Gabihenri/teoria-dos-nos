@@ -1,0 +1,23 @@
+name: Verify AH.7.497 reconstruction of H2
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "verificadores/ah7497_c15_reconstruct_h2.py"
+      - ".github/workflows/verify-stage583cz3ah7-497-c15.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  reconstruct-h2:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Verify E-infinity filtration and H2 torsion constraints
+        run: python verificadores/ah7497_c15_reconstruct_h2.py

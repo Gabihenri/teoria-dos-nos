@@ -843,3 +843,12 @@ x_1\smile z=(x_1^2)\smile x_2=0,\qquad
 x_2\smile z=-x_1\smile(x_2^2)=0.
 \]
 Isso vale nos três modelos, inclusive para a componente torsional de \(z\) em M1. A conclusão cobre apenas a classe específica \(z\); os produtos com o outro gerador livre de \(H^2\) e com os geradores torsionais independentes permanecem em aberto. Verificador: \`verificadores/ah7504_c15_h1_cup_z_vanish.py\`.
+
+
+## 30.72. Forma de interseção: normalização unimodular (AH.7.505-C15)
+
+Como \(M_i\) é fechada, conexa e orientável de dimensão quatro, a forma de interseção no reticulado livre \(L_i=H^2(M_i;\mathbb Z)/\operatorname{Tor}\) é simétrica e unimodular. A classe \(\bar z\), projeção livre de \(z=x_1x_2\), é primitiva e isotrópica: \(z^2=0\) por AH.504. Portanto existe \(w\in L_i\) com \(\bar z\cdot w=1\); a dupla \((\bar z,w)\) é base integral, pois sua matriz de Gram tem determinante \(-1\). Assim,
+\[
+Q_i=\begin{pmatrix}0&1\\1&m_i\end{pmatrix},\quad m_i\in\mathbb Z.
+\]
+A assinatura é \((1,1)\). A paridade de \(m_i\), que distingue forma par de ímpar, não foi calculada. A torção não participa da forma inteira com valores em \(H^4\cong\mathbb Z\). Verificador: \`verificadores/ah7505_c15_intersection_form_constraints.py\`.

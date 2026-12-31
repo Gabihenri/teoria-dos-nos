@@ -1201,3 +1201,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa AH.7.462-C15 — \(d_2^{1,2}\) por cup-contração — 31/12/2026](etapa-583cz3ah7-462-c15-d2-12-contraction-2026-12-31.md) — calcula a contração com a classe de extensão, verifica a boa definição nos quocientes e prova a sobrejetividade em \(M_1,M_2,M_3\).
 
 - [Etapa AH.7.463-C15 — diferencial \(d_2^{0,3}\) — 31/12/2026](etapa-583cz3ah7-463-c15-d2-03-contraction-2026-12-31.md) — calcula a contração em grau três, a imagem e o núcleo nos três modelos.
+
+- [Etapa AH.7.464-C15 — diferencial \(d_2^{1,3}\) — 31/12/2026](etapa-583cz3ah7-464-c15-d2-13-contraction-2026-12-31.md) — boa definição, injetividade e cokernel via forma normal de Smith.

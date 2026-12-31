@@ -1,0 +1,25 @@
+name: Verify AH.7.526-C15 cohomological UCT Bockstein audit
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "verificadores/ah7526_c15_cohomology_uct_bockstein_exact_sequence.py"
+      - "verificadores/ah7525_c15_bockstein_class_independence.py"
+      - "verificadores/ah7500_c15_uct_homology_mod2.py"
+      - ".github/workflows/verify-stage583cz3ah7-526-c15.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  cohomology-uct:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Reconcile Bockstein image and UCT dimensions
+        run: python verificadores/ah7526_c15_cohomology_uct_bockstein_exact_sequence.py

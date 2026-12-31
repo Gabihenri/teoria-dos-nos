@@ -747,3 +747,8 @@ A AH.516 transforma os certificados \(B_ic=2z\) em cadeias bar explícitas: os r
 ## 95. As avaliações Tor produzem matrizes cup simétricas (31/12/2026)
 
 A AH.516 registra as matrizes de avaliação de todos os pares da base de \(H^1(F_2)\) nos ciclos Tor. Elas são simétricas, conforme a comutatividade graduada em característica dois, e exibem produtos não nulos na contribuição Tor. A tabela global ainda depende de uma base completa e independente de \(H_2(F_2)\).
+
+
+## 96. O emparelhamento de grau um não detecta toda a homologia (31/12/2026)
+
+A AH.517 combina os ciclos de comutadores e Tor e calcula o posto das avaliações de todos os produtos de duas classes de grau um. Os postos são 5, 2 e 2, inferiores às dimensões 6, 4 e 4 de \(H_2(F_2)\). A limitação é estrutural: há direções que não são detectadas por produtos \(H^1\smile H^1\). A próxima busca deve produzir cociclos de grau dois ou operações adicionais, sem confundir posto de avaliação com dimensão do espaço de ciclos.

@@ -806,3 +806,19 @@ A contribuição \(\operatorname{Tor}(H_1(M_i;\mathbb Z),\mathbb F_2)\) foi repr
 A avaliação do cociclo \(c(u,v)=\varphi(u)\psi(v)\) nesses representantes é M1: \(0,3\); M2: \(0\); M3: \(-24\). As paridades são M1 \((0,1)\), M2 \((0)\), M3 \((0)\). Pelo pareamento UCT natural, a componente torsional integral de \(x_1\smile x_2\) é não nula em M1 e nula em M2/M3. Em M1, ela é detectada no segundo gerador Tor da base escolhida. A projeção livre permanece a de AH.471. Verificador: \`verificadores/ah7501_c15_tor_bar_cup.py\`.
 
 **Estado:** componente torsional de \(x_1\smile x_2\) determinada; os demais produtos ainda precisam ser calculados.
+
+
+## 30.69. Mapa cup integral completo em grau (1,1) (AH.7.502-C15)
+
+Com base \((x_1,x_2)\) de \(H^1(M_i;\mathbb Z)\cong\mathbb Z^2\), os quadrados são nulos e \(x_2x_1=-x_1x_2\). As coordenadas de \(x_1x_2\), combinando a projeção livre de AH.471 e a componente torsional dual de AH.501, são:
+- M1: livre \((1,6)\), torção \((0,1)\in(\mathbb Z/2)^2\);
+- M2: livre \((-1,6)\), torção \(0\in\mathbb Z/2\);
+- M3: livre \((1,-6)\), torção \(0\in\mathbb Z/2\).
+
+Assim, para \(u=ax_1+bx_2\) e \(v=cx_1+dx_2\),
+\[
+u\smile v=(ad-bc)(x_1\smile x_2).
+\]
+O mapa \(H^1\otimes H^1\to H^2\) tem imagem infinita cíclica, pois a projeção livre de \(x_1x_2\) é primitiva e não nula. Seu núcleo é gerado por \(x_1\otimes x_1\), \(x_1\otimes x_2+x_2\otimes x_1\) e \(x_2\otimes x_2\). A componente torsional de M1 é expressa na base dual à base Tor de AH.501. Verificador: \`verificadores/ah7502_c15_complete_h1_cup_map.py\`.
+
+**Limite:** estão determinados todos os produtos de dois elementos de \(H^1\); produtos envolvendo graus superiores permanecem em aberto.

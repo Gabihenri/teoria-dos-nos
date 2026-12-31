@@ -288,3 +288,6 @@ O quociente \(W_i=H^1(F_2)/\operatorname{im}H^1(\mathbb Z)\) é útil para conta
 
 
 **AH.7.528-C15 (31/12/2026):** auditada a família completa de produtos cup ordenados da base de caracteres registrada. A identidade de cociclo foi verificada e os postos de avaliação 5/2/2 foram reproduzidos. A diferença numérica frente à UCT não prova classes ausentes: a suficiência dos ciclos e a geração por essa família não estão demonstradas. [Etapa AH.528](diario_de_pesquisa/etapa-583cz3ah7-528-c15-cup-product-scope-audit-2026-12-31.md).
+
+
+**AH.7.529-C15 (31/12/2026):** formulado um ansatz de levantamentos centrais de classe dois com 11 parâmetros sobre F2. As restrições de conjugação dupla e preservação da forma de comutadores têm postos 3/4/4, deixando espaços de soluções de dimensões 8/7/7. Esses espaços ainda não foram quocientados por mudanças de levantamento e não são identificados com H². [Etapa AH.529](diario_de_pesquisa/etapa-583cz3ah7-529-c15-class2-central-lift-constraints-2026-12-31.md).

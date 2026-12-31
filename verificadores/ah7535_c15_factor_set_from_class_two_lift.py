@@ -34,7 +34,7 @@ def main():
         H,a=d["H"],d["a"]
         # Choose one lexicographically least valid tuple; the trivial tuple is
         # always valid and is enough to test the factor-set construction path.
-        p=next(p for p in product((0,1),repeat=11) if audit.valid(H,a,p))
+        candidates=[p for p in product((0,1),repeat=11) if audit.valid(H,a,p)]\n        p=next((p for p in candidates if any(factor(H,a,p,g,h) for g in elements for h in elements)),None)\n        assert p is not None, "no nontrivial factor-set representative found"
         assert audit.valid(H,a,p)
         for g in elements:
             assert factor(H,a,p,g,( (0,0,0,0),0))==0

@@ -1281,3 +1281,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa AH.7.501-C15 — representantes Tor e avaliação cup — 31/12/2026](etapa-583cz3ah7-501-c15-tor-bar-cup-2026-12-31.md) — cálculo explícito das classes adicionais módulo dois.
 
 - [Etapa AH.7.502-C15 — mapa cup integral completo em grau (1,1) — 31/12/2026](etapa-583cz3ah7-502-c15-complete-h1-cup-map-2026-12-31.md) — consolidação do produto cup dos geradores de grau um.
+
+- [Etapa AH.7.503-C15 — restrições estruturais do produto \(H^1\times H^2\to H^3\) — 31/12/2026](etapa-583cz3ah7-503-c15-h1-h2-structural-constraints-2026-12-31.md) — separa o que decorre dos grupos aditivos do que exige cálculo em cadeias.

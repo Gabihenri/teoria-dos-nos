@@ -78,3 +78,5 @@
 - [Etapa AH.7.486-C15 — termo \(E^2_{2,1}\) da sequência homológica — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-486-c15-homological-e2-21-2026-12-31.md) — cálculo de \(H_2(C_2;H_1(T^4;\mathbb Z))\).
 
 - [Etapa AH.7.487-C15 — classe integral da extensão afim — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-487-c15-affine-extension-class-2026-12-31.md) — cálculo de \(H^2(C_2;\mathbb Z^4)\) e da classe afim de ordem dois.
+
+- [Etapa AH.7.488-C15 — diferencial homológica por cap com a classe afim — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-488-c15-homological-d2-affine-cap-2026-12-31.md) — fórmula \(d_2([u])=[a_i\wedge u]\), matrizes e cokernels; possível \(d_3\) ainda será auditada.

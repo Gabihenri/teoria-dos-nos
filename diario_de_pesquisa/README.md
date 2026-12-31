@@ -1253,3 +1253,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa AH.7.486-C15 — termo \(E^2_{2,1}\) da sequência homológica — 31/12/2026](etapa-583cz3ah7-486-c15-homological-e2-21-2026-12-31.md) — cálculo integral do termo de origem da diferencial \(d_2\).
 
 - [Etapa AH.7.487-C15 — classe integral da extensão afim — 31/12/2026](etapa-583cz3ah7-487-c15-affine-extension-class-2026-12-31.md) — classe de extensão cristalográfica não trivial de ordem dois.
+
+- [Etapa AH.7.488-C15 — diferencial homológica por cap com a classe afim — 31/12/2026](etapa-583cz3ah7-488-c15-homological-d2-affine-cap-2026-12-31.md) — cálculo integral de \(d_2\) e do cokernel.

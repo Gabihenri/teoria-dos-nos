@@ -1138,3 +1138,10 @@ Registro detalhado: [AH.7.536-C15](../../diario_de_pesquisa/etapa-583cz3ah7-536-
 A matriz \(H\) é unimodular e satisfaz \(H^2=I\); também fixa o vetor \(a\). A preservação dos seis comutadores nos geradores, verificada para os parâmetros do ansatz, estende a atribuição \(t_j\mapsto z^{b_j}t^{He_j}\) a um automorfismo de \(N_c\). Isso fecha a camada de automorfismo, mas não a compatibilidade completa da relação \(s^2=z^qt^a\) nem a classificação de \(H^2\).
 
 Registro detalhado: [AH.7.537-C15](../../diario_de_pesquisa/etapa-583cz3ah7-537-c15-automorfismo-integral-extensao-global-2026-12-31.md).
+
+
+## 30.105 — AH.7.538-C15: ação quadrada e invariância de \(s^2\)
+
+Para cada parâmetro que satisfaz o predicado relacional completo de AH.531, verifica-se \(\varphi^2(t_j)=t^at_jt^{-a}\) nos quatro geradores, além de \(\varphi(z)=z\) e \(\varphi(t^a)=t^a\). Como os dois lados da identidade de ação quadrada são homomorfismos, a igualdade nos geradores estende-se a todo \(N_c\). Em particular, \(\varphi\) fixa \(z^qt^a\), como exige a relação \(s^2=z^qt^a\).
+
+A auditoria AH.537 foi corrigida após o CI mostrar que sua primeira versão testava parâmetros fora do conjunto admissível. Detalhes e limites: [AH.7.538-C15](../../diario_de_pesquisa/etapa-583cz3ah7-538-c15-acao-quadrada-invariancia-elemento-quadrado-2026-12-31.md).

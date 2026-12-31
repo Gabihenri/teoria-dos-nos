@@ -1,0 +1,23 @@
+name: Verify AH.7.515 half-relator torsion witnesses
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "verificadores/ah7515_c15_half_relator_torsion.py"
+      - ".github/workflows/verify-stage583cz3ah7-515-c15.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  half-relator-torsion:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Verify exact half-relator witnesses
+        run: python verificadores/ah7515_c15_half_relator_torsion.py

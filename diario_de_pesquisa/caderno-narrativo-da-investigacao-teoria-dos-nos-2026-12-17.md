@@ -531,3 +531,10 @@ Com os quadrados de classes de grau um anulados e a anticomutatividade graduada,
 ## 53. Do homomorfismo ao cociclo (31/12/2026)
 
 A AH.7.475-C15 explicita os representantes do produto de dois geradores de \(H^1\). A relação \(g^2=T(a_i)\) fixa o valor de cada homomorfismo no levantamento \(g\), informação que não pode ser descartada ao escrever os cociclos. A fórmula \(c(u,v)=\varphi(u)\psi(v)\) dá um representante concreto. O desafio restante é converter esse representante numa classe do complexo finito que calcula \(H^2\), distinguindo a parcela livre já conhecida da parcela torsional.
+
+
+## 54. Da tabela de geradores ao cociclo global (31/12/2026)
+
+A AH.7.476-C15 elimina uma limitação importante da etapa anterior: a fórmula do produto cup não fica restrita aos valores numa lista de geradores. Na forma normal \(T(v)g^\epsilon\), os homomorfismos de grau um são escritos explicitamente e o produto \(c(g,h)=\varphi(g)\psi(h)\) define um cociclo em todo o grupo cristalográfico. A identidade é consequência algébrica da aditividade. A auditoria computacional confirma a lei de grupo e o cociclo em uma amostra ampla de formas normais.
+
+Isso ainda não fornece as coordenadas da classe em \(H^2\). Para chegar à parcela torsional, é indispensável comparar o cociclo com cobordos em uma resolução integral ou em um complexo celular que calcule a cohomologia da variedade.

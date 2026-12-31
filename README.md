@@ -243,3 +243,6 @@ O quociente \(W_i=H^1(F_2)/\operatorname{im}H^1(\mathbb Z)\) é útil para conta
 
 
 **AH.7.514-C15 (31/12/2026):** bases explícitas de H¹(Mᵢ;F₂) construídas por caracteres da extensão afim; cada par fornece cociclo cup normalizado c(g,h)=χ(g)ψ(h). Avaliações em H₂(F₂) e tabela completa de multiplicação permanecem pendentes. Verificador: verificadores/ah7514_c15_explicit_mod2_cocycles.py.
+
+
+**AH.7.515-C15 (31/12/2026):** certificados inteiros Bᵢc=2z para dois geradores de 2-torção em H₁(M1) e um em M2/M3. A realização das meias-relações em complexo celular/bar do espaço e a avaliação cup permanecem pendentes. Verificador: verificadores/ah7515_c15_half_relator_torsion.py.

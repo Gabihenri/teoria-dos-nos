@@ -1260,3 +1260,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 
 - [Etapa AH.7.490-C15 — restrições de Poincaré na sequência homológica — 31/12/2026](etapa-583cz3ah7-490-c15-poincare-spectral-constraints-2026-12-31.md) — restrições necessárias sobre a torção e a filtração.
 
+
+- [Etapa AH.7.491-C15 — abelianização independente da apresentação afim — 31/12/2026](etapa-583cz3ah7-491-c15-affine-abelianization-2026-12-31.md) — verificação independente de \(H_1\) por forma normal de Smith.

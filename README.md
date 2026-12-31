@@ -167,3 +167,6 @@ A publicação acompanha o repositório científico e organiza uma possível obr
 **AH.7.489-C15 (31/12/2026):** a identificação de (d_2:E^2_{3,0}	o E^2_{1,1}) com a classe afim é apenas condicional e não está homologada.
 
 **AH.7.490-C15 (31/12/2026):** a dualidade integral e UCT impõem torção ((mathbb Z/2)^2) em M1 e (mathbb Z/2) em M2/M3 para (H_2). A comparação restringe os diferenciais, mas não os calcula.
+
+
+**AH.7.491-C15 (31/12/2026):** abelianização independente da apresentação cristalográfica: (H_1(M_1)=\mathbb Z^2\oplus(\mathbb Z/2)^2) e (H_1(M_2)=H_1(M_3)=\mathbb Z^2\oplus\mathbb Z/2). Verificador: `verificadores/ah7491_c15_affine_abelianization.py`.

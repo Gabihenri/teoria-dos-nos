@@ -601,3 +601,19 @@ O resultado é apenas a projeção para \(H^2/T_i\cong E_\infty^{0,2}\). A poss�
 A AH.7.472 prova que todo \(x\in H^1(M_i;\mathbb Z)\) satisfaz \(x^2=0\). A redução \(\bar x\in H^1(M_i;\mathbb Z/2)\) levanta a coeficientes \(\mathbb Z/4\), de modo que \(Sq^1(\bar x)=0\); como \(Sq^1\) coincide com o quadrado para classes de grau um, a redução de \(x^2\) é zero. Logo \(x^2\in2H^2\). Por comutatividade graduada, \(2x^2=0\). Como \(H^2\cong\mathbb Z^2\oplus T_i\) e \(T_i\) tem expoente dois, \(2H^2\cap H^2[2]=0\), forçando \(x^2=0\).
 
 Assim, todos os quadrados de classes de grau um são nulos nos três modelos. Isso não determina a componente torsional do produto cruzado \(x_1\smile x_2\), cuja projeção livre foi calculada na AH.7.471. Verificador: \`verificadores/ah7472_c15_h1_squares_zero.py\`.
+
+
+## 30.42. Diagnóstico de Bockstein da torção em \(H^2\) (AH.7.473-C15)
+
+A AH.7.473 aplica o teorema dos coeficientes universais à estrutura integral determinada na AH.7.470. Com \(T_1=(\mathbb Z/2)^2\) e \(T_2=T_3=\mathbb Z/2\), as dimensões de cohomologia módulo dois são:
+\[
+\begin{array}{c|ccc}
+&M_1&M_2&M_3\\\hline
+\dim H^1(-;\mathbb F_2)&4&3&3\\
+\dim H^2(-;\mathbb F_2)&6&4&4\\
+\dim H^3(-;\mathbb F_2)&4&3&3
+\end{array}
+\]
+As imagens das reduções integrais têm dimensões \(2\) em grau um e \(4,3,3\) em grau dois. Os Bocksteins de \(H^1(-;\mathbb F_2)\) e \(H^2(-;\mathbb F_2)\) têm imagem \(T_i\), respectivamente em \(H^2(-;\mathbb Z)\) e \(H^3(-;\mathbb Z)\).
+
+A componente torsional de \(x_1\smile x_2\) é detectável pela redução módulo dois, porque \(T_i\) injeta em \(H^2(-;\mathbb F_2)\) pela sequência universal. Entretanto, as dimensões não determinam o produto \(\bar x_1\smile\bar x_2\). É necessária uma computação de cociclos ou de um modelo celular para obter essa multiplicação. Verificador: \`verificadores/ah7473_c15_bockstein_mod2_dimensions.py\`.

@@ -81,6 +81,6 @@ Isto é compatível com (H^1(M_i;mathbb Z)congmathbb Z^2) somente após consider
 
 O cálculo acima determina (d_2^{0,1}), mas não todos os diferenciais (d_2^{p,q}), nem os diferenciais posteriores, extensões aditivas ou produtos cup integrais. A sequência é multiplicativa, porém não se extrapola a fórmula em grau um para todos os termos sem verificar compatibilidade e representantes.
 
-**Demonstrado:** a transgressão (d_2^{0,1}) é o emparelhamento com (a_i) módulo 2; é sobrejetiva nos três casos; seu núcleo tem posto um; (E_3^{2,0}=0).
+**Demonstrado:** a transgressão (d_2^{0,1}) é o emparelhamento com (a_i) módulo 2; é sobrejetiva nos três casos; seu núcleo tem posto dois e índice dois; (E_3^{2,0}=0).
 
 **Em aberto:** demais diferenciais, extensões e anel integral. Não se faz alegação de originalidade ou prioridade.

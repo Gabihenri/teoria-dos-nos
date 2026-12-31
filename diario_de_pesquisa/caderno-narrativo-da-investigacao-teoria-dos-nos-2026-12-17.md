@@ -268,3 +268,12 @@ A AH.7.442-C15 conectou o reticulado ajustado da etapa anterior ao pullback de M
 Na redução externa, o mesmo elemento também se torna 1 em (\mathbb F_{81}). Os ajustes por raízes da unidade deixam apenas o subgrupo (H_\mu=\langle(-1,-1),(1,x)\rangle), de ordem 10. A etapa 422 já havia mostrado que esse mesmo subgrupo é levantado pelas unidades −1 e t do bloco A. Assim, o reticulado ajustado é compatível com a colagem interna, mas sua contribuição conhecida não aumenta a imagem externa de \(\Delta\).
 
 A conclusão evita um salto indevido: ainda não conhecemos a imagem completa de (K_1(B)). É necessário controlar as demais unidades de \(\mathbb Z[\zeta_{15}]\) e suas reduções simultâneas em \(\mathbb F_{25}\) e \(\mathbb F_{81}\). O resultado atual é uma descrição exata de um subgrupo, não o fechamento da fronteira.
+
+
+## 25. Auditoria de uma raiz que faltava na base real (31/12/2026)
+
+A AH.7.443-C15 encontrou uma falha de geração na conclusão anterior sobre as unidades reais. As unidades η₂ e η₄ não eram geradores primitivos: são quadrados de unidades reais ciclotômicas normalizadas. Definindo ξₐ=ζ₃₀^(1−a)(1−ζ₁₅ᵃ)/(1−ζ₁₅), temos ξ₂²=η₂, ξ₄²=η₄ e ξ₇²=η₇. Em coordenadas no gerador θ=ζ₁₅+ζ₁₅⁻¹, essas unidades têm expressões polinomiais inteiras explícitas.
+
+A relação corrigida ξ₄u₅²=ξ₂ξ₇ reduz a lista completa de geradores reais a ξ₂, ξ₄ e u₅. O determinante intervalar de independência já certificado para η₂,η₄,u₅ continua útil: ao substituir as duas primeiras colunas por suas metades, o determinante é dividido por quatro, mas permanece estritamente negativo. Com o índice de Sinnott 1, a base integral correta é (ξ₂,ξ₄,u₅).
+
+Isso altera uma afirmação anterior: o subgrupo gerado por (η₂,η₄,u₅) tem índice 4, e não 1. A fatoração integral da unidade residual permanece válida, mas η₄ tem coordenada 2 na direção ξ₄. A lição metodológica é importante: independência de posto completo não basta para provar que um conjunto é uma base integral; é indispensável controlar o índice e os geradores normalizados completos.

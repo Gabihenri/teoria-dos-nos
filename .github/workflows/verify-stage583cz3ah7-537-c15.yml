@@ -16,5 +16,5 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.x"
-      - name: Verify integral automorphism
+      - name: Execute integral automorphism audit
         run: python verificadores/ah7537_c15_integral_automorphism_global_extension.py

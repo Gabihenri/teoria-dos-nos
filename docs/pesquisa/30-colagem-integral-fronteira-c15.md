@@ -721,3 +721,10 @@ pois \(H_i a_i=a_i\). O verificador calcula os cokernels por Smith: \(E^3_{0,2}\
 ## 30.57. Auditoria condicional da linha \(q=0\) (AH.7.489-C15)
 
 A hipótese de que \(d_2:E^2_{3,0}\to E^2_{1,1}\) envia o gerador à classe afim \([a_i]\) produz os quocientes registrados no diário. Contudo, a identificação da diferencial não foi derivada em nível de cadeias e permanece condicional. Em particular, não se declara \(E^3_{3,0}=0\), nem se elimina \(d_3\). A dualidade integral de Poincaré e o teorema dos coeficientes universais impõem as restrições de torção detalhadas na AH.490. Verificador: \`verificadores/ah7489_c15_d2_killing_e3_30.py\`.
+
+
+## 30.58. Restrições de Poincaré sobre a filtração homológica (AH.7.490-C15)
+
+Como \(M_i\) são variedades fechadas orientáveis de dimensão quatro, \(H_2(M_i;\mathbb Z)\cong H^2(M_i;\mathbb Z)\). Pelo teorema dos coeficientes universais, \(\operatorname{Tor}H^2(M_i;\mathbb Z)\cong\operatorname{Tor}H_1(M_i;\mathbb Z)\). Com os grupos anteriormente registrados, a torção esperada em \(H_2\) é \((\mathbb Z/2)^2\) em M1 e \(\mathbb Z/2\) em M2/M3. O termo \(E^3_{0,2}\) calculado em AH.488 tem precisamente esses subgrupos de torção, após corrigir a lista completa de Smith de M3 para \((1,1,1,2)\).
+
+Como \(E^\infty_{0,2}\) é o primeiro subgrupo da filtração de \(H_2\), sua torção não pode ser reduzida por uma diferencial posterior sem contrariar a ordem exigida por dualidade. Tampouco \(E^\infty_{1,1}\) pode acrescentar torção. Isso exclui, em M1, a hipótese simples de AH.489 em que o gerador de \(E^2_{3,0}\) é enviado à classe afim e deixa um \(\mathbb Z/2\) em \(E^3_{1,1}\), salvo se houver correção em termos espectrais anteriores. As restrições não substituem a derivação de \(d_2,d_3\) por cadeias. Verificador: \`verificadores/ah7490_c15_poincare_spectral_constraints.py\`.

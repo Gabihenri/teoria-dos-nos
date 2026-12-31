@@ -51,7 +51,7 @@ Em M1, \(d_2\) elimina dois dos quatro fatores de ordem dois de \(E^2_{0,2}\); e
 
 ## 4. Limite espectral
 
-Este é o termo \(E^3_{0,2}\), após a diferencial \(d_2\). Como não há diferenciais posteriores entrando em coluna \(p=0\), ele permanece como \(E^\infty_{0,2}\). Ainda assim, \(E^\infty_{0,2}\) é apenas um quociente associado à filtração de \(H_2(M_i;\mathbb Z)\); não é, isoladamente, o grupo total. Os termos \(E^\infty_{1,1}\) e \(E^\infty_{2,0}\), bem como possíveis extensões, precisam ser incorporados para reconstruir \(H_2\).
+Este é o termo \(E^3_{0,2}\), após a diferencial \(d_2\). Uma diferencial posterior ainda pode atingir esse termo: especificamente, \(d_3:E^3_{3,0}\to E^3_{0,2}\). Portanto, o cokernel calculado é apenas \(E^3_{0,2}\), e não se declara ainda que ele sobreviva até \(E^\infty\). Mesmo depois de estabilizado, será apenas um quociente associado à filtração de \(H_2(M_i;\mathbb Z)\), não o grupo total. Os termos \(E^\infty_{1,1}\) e \(E^\infty_{2,0}\), bem como possíveis extensões, precisam ser incorporados para reconstruir \(H_2\).
 
 **Demonstrado:** fórmula de \(d_2\) via cap com a classe afim, boa definição integral, matrizes e cokernels.
 

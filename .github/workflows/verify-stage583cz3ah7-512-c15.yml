@@ -1,0 +1,23 @@
+name: Verify AH.7.512 squares of extra H1 classes
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "verificadores/ah7512_c15_extra_h1_squares.py"
+      - ".github/workflows/verify-stage583cz3ah7-512-c15.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  extra-h1-squares:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Verify injectivity of square map on quotient
+        run: python verificadores/ah7512_c15_extra_h1_squares.py

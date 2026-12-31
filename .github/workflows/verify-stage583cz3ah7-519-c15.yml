@@ -1,0 +1,23 @@
+name: Verify AH.7.519 Bieberbach bar model
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "verificadores/ah7519_c15_bieberbach_bar_model.py"
+      - ".github/workflows/verify-stage583cz3ah7-519-c15.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  affine-extension:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Verify affine extension identities
+        run: python verificadores/ah7519_c15_bieberbach_bar_model.py

@@ -558,3 +558,8 @@ Na AH.7.479, a relação \(g^2=T(a_i)\) foi isolada e examinada. Ela gera apenas
 ## 58. Uma segunda direção fixa torna o produto visível (31/12/2026)
 
 A AH.7.480 acrescenta ao gerador afim uma direção de translação fixa independente. O subgrupo resultante é \(\mathbb Z^2\), e o produto cup é avaliado por um determinante. Os valores \(1,-2,2\) mostram que o produto não desaparece nessas restrições. O caso M3 também exigiu corrigir o sinal da avaliação da segunda classe no gerador afim: \(q=-1\). A componente torsional global, contudo, ainda não está identificada.
+
+
+## 59. A rede fixa completa distingue os modelos (31/12/2026)
+
+A AH.7.481 substitui a escolha de uma única segunda direção pelo estudo da rede integral completa de vetores fixos da holonomia. O funcional obtido tem imagem \(\mathbb Z\) em M1 e \(2\mathbb Z\) em M2 e M3. Essa diferença é uma informação aritmética intrínseca às restrições calculadas. Ainda não identifica a componente torsional global, mas restringe a forma que qualquer cálculo integral completo deverá assumir.

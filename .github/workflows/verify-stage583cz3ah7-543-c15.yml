@@ -16,5 +16,5 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.x"
-      - name: Verify exact stabilizer residue reduction
+      - name: Execute exact section stabilizer reduction
         run: python verificadores/ah7543_c15_exact_section_stabilizer.py

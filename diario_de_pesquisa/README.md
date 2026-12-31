@@ -1,3 +1,4 @@
+- [Etapa 583-CZ.3-AH.7.410 — primeiro mapa de cadeia para C13 — 31/12/2026](etapa-583cz3ah7-410-primeiro-mapa-cadeia-c13-2026-12-31.md) — identidades exatas e unidade residual (F_3); base integral de Wh(C13) ainda em aberto.
 - [Etapa 583-CZ.3-AH.7.409 — correção da transformação de coordenadas em C11 — 31/12/2026](etapa-583cz3ah7-409-correcao-coordenadas-torcao-c11-2026-12-31.md) — correção pontual do vetor na base circular; sem reexecução de etapas anteriores.
 - [Etapa 583-CZ.3-AH.7.408 — base integral de unidades circulares em C11 — 31/12/2026](etapa-583cz3ah7-408-base-integral-unidades-circulares-c11-2026-12-31.md) — mudança unimodular de unidades circulares; coordenadas integrais da torção fixadas.
 - [Etapa 583-CZ.3-AH.7.407 — número de classes do subcampo real de Q(ζ₁₁) — 31/12/2026](etapa-583cz3ah7-407-numero-classes-corpo-real-c11-2026-12-31.md) — prova h(K⁺)=1 por Minkowski; índice do subgrupo gerado pelos αₖ permanece em aberto.

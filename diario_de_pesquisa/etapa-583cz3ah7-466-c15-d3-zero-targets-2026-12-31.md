@@ -6,7 +6,7 @@
 
 ## 1. Alvos
 
-Os diferenciais de ordem três inicialmente destacados são
+Estudamos
 \[
 d_3^{0,2}:E_3^{0,2}\longrightarrow E_3^{3,0},
 \qquad
@@ -15,15 +15,15 @@ d_3^{0,3}:E_3^{0,3}\longrightarrow E_3^{3,1}.
 
 ## 2. Primeiro alvo
 
-Para coeficientes triviais \(\mathbb Z\), a resolução periódica de \(C_2\) tem diferenciais cochain alternados \(0\) e multiplicação por \(2\). Consequentemente,
+Na resolução periódica de \(C_2\), com coeficientes triviais \(\mathbb Z\), os diferenciais cochain alternam entre \(0\) e multiplicação por \(2\):
 \[
-H^3(C_2;\mathbb Z)=\ker(0)/2\mathbb Z=0.
+\delta^0=0,\quad\delta^1=2,\quad\delta^2=0,\quad\delta^3=2.
 \]
-Como não há diferencial entrante que possa criar um grupo não nulo a partir de zero,
+Logo
 \[
-E_3^{3,0}=0.
+H^3(C_2;\mathbb Z)=\ker(2)/\operatorname{im}(0)=0.
 \]
-Logo \(d_3^{0,2}=0\), independentemente da descrição explícita de seu domínio.
+Assim \(E_2^{3,0}=0\), e necessariamente \(E_3^{3,0}=0\). Portanto \(d_3^{0,2}=0\).
 
 ## 3. Segundo alvo
 
@@ -31,19 +31,23 @@ A AH.7.462-C15 calculou integralmente
 \[
 d_2^{1,2}:E_2^{1,2}\longrightarrow E_2^{3,1}
 \]
-e provou sua sobrejetividade nos três modelos. Não há diferencial \(d_2\) saindo de \(E_2^{3,1}\) para outro termo da mesma linha que altere esse cokernel na página \(E_3\). Assim,
+e provou sua sobrejetividade nos três modelos. O diferencial seguinte saindo de \(E_2^{3,1}\) tem alvo \(E_2^{5,0}=H^5(C_2;\mathbb Z)=0\). Consequentemente
 \[
 E_3^{3,1}=\operatorname{coker}d_2^{1,2}=0.
 \]
 Portanto \(d_3^{0,3}=0\) também por nulidade do alvo.
 
-## 4. Conclusão
+## 4. Conclusão e limites
 
 \[
 \boxed{d_3^{0,2}=d_3^{0,3}=0\quad(M_1,M_2,M_3).}
 \]
-Essas anulações são estruturais: não dependem de uma fórmula especulativa de contração para \(d_3\). Elas não resolvem \(d_3^{0,4}:E_3^{0,4}\to E_3^{3,2}\), cujo alvo pode ser não nulo, nem os diferenciais posteriores ou extensões aditivas.
+As anulações são estruturais e não dependem de extrapolar a fórmula de contração de \(d_2\) para \(d_3\). Elas não resolvem
+\[
+d_3^{0,4}:E_3^{0,4}\longrightarrow E_3^{3,2},
+\]
+cujo alvo pode ser não nulo, nem os diferenciais superiores ou extensões aditivas.
 
-**Demonstrado:** nulidade de \(E_3^{3,0}\) e \(E_3^{3,1}\), logo nulidade dos dois diferenciais indicados.
+**Demonstrado:** nulidade de \(E_3^{3,0}\) e \(E_3^{3,1}\), e dos dois diferenciais indicados.
 
 **Em aberto:** \(d_3^{0,4}\), diferenciais superiores e extensões aditivas.

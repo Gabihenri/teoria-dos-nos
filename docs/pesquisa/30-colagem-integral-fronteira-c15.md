@@ -664,3 +664,6 @@ E_1^{ab}\cong\mathbb Z^2\oplus(\mathbb Z/2)^2,\qquad
 E_2^{ab}\cong E_3^{ab}\cong\mathbb Z^2\oplus\mathbb Z/2.
 \]
 Assim, a abelianização distingue \(E_1\) dos demais; o índice integral \(d(H)\) também separa \(E_2\) e \(E_3\). A não isomorfia dos grupos fundamentais implica que as três variedades planas correspondentes não são difeomorfas. Isso não fornece uma classificação afim completa nem uma relação com \(L(15,1)\). Verificador: \`verificadores/ah7454_c15_bieberbach_distinction.py\`.
+
+
+**Justificativa da característica de \(T\).** Se \(A\) fosse um subgrupo abeliano normal contendo \(g\notin T\), então, para todo \(t\in T\), o comutador \([g,t]\) pertenceria a \(A\cap T\). Por normalidade, isso vale para todos os \(t\); por comutatividade de \(A\), cada \([g,t]\) teria de ser fixado pela holonomia \(H\). Entretanto, \([g,t]\in(H-I)T\), e \(H\) age como \(-I\) nessa imagem. Como \(T\) é livre de torção, isso forçaria \(H=I\), contradição. Portanto todo subgrupo abeliano normal está contido em \(T\), que é característico. Essa propriedade justifica a passagem de não conjugação integral das holonomias para não isomorfia abstrata dos grupos.

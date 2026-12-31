@@ -73,3 +73,8 @@ Não houve execução de CI remota.
 ## 7. Encadeamento editorial
 
 Atualiza o capítulo 30: a família \((\eta_2,\eta_4,u_5)\) deixa de ser apenas candidata e passa a ser base integral de \(E(K^+)/\{\pm1\}\). O capítulo deve continuar distinguindo esse resultado da base integral de \(\operatorname{Wh}(C_{15})\), ainda não construída.
+
+
+## Nota de correção — AH.7.443-C15
+
+A certificação intervalar desta etapa prova corretamente a independência multiplicativa de ((\eta_2,\eta_4,u_5)), mas não prova que essa família gere o grupo completo. A conclusão de base integral foi supersedida pela AH.7.443-C15: as unidades circulares reais normalizadas são ((\xi_2,\xi_4,u_5)), com (\xi_2^2=\eta_2) e (\xi_4^2=\eta_4). O determinante logarítmico da família corrigida é um quarto do determinante anterior e continua estritamente negativo. A família antiga tem índice 4 no grupo completo.

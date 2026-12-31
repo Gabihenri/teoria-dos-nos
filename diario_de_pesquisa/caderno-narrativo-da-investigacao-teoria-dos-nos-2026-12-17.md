@@ -548,3 +548,8 @@ A AH.7.477-C15 esclarece por que a forma alternada \(x\wedge y\), embora determi
 ## 56. A filtração mostra exatamente onde está a ambiguidade (31/12/2026)
 
 A AH.7.478-C15 organiza a informação já obtida em uma sequência exata: a torção de \(H^2\) é o núcleo da restrição ao recobrimento toroidal, enquanto o quociente é a parte livre de posto dois. A sequência se cinde como grupo abeliano, mas essa cisão não vem escolhida pela sequência espectral. Assim, a projeção livre de \(x_1\smile x_2\) não seleciona um representante único entre os levantamentos que diferem por torção. O próximo cálculo precisa construir essa escolha por meio de cochains celulares integrais, sem atribuir coordenadas torsionais por conveniência.
+
+
+## 57. A relação afim isolada não detecta o produto (31/12/2026)
+
+Na AH.7.479, a relação \(g^2=T(a_i)\) foi isolada e examinada. Ela gera apenas um subgrupo cíclico infinito, não duas direções independentes. Além disso, em cada modelo uma das classes de grau um se anula nesse subgrupo. O produto cup, portanto, restringe-se a zero. O resultado delimita o que a relação afim pode oferecer: para encontrar a componente torsional, será indispensável combinar essa relação com as demais direções de translação no cálculo global.

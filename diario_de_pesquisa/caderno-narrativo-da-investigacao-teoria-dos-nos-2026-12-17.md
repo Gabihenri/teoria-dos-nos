@@ -313,3 +313,8 @@ Com \(SK_1(\mathbb Z[C_{15}])=0\) e a torção das unidades igual a \(\{\pm C_{1
 O inverso tem coordenadas \((0,-2,0,3)\). O resultado confirma a infinitude da classe e dá uma representação aritmética precisa para as próximas comparações entre multiplicadores.
 
 A investigação não está inteiramente encerrada: falta comparar todos os multiplicadores admissíveis e interpretar geometricamente as coordenadas. Mas a base integral e as coordenadas da classe residual, antes abertas, estão agora determinadas.
+
+
+## 21. Duas órbitas, duas torções (31/12/2026)
+
+A comparação AH.7.447-C15 fecha o teste que motivou a entrada no primeiro módulo composto. Em (L(15,1)), os quatro multiplicadores de grau (+1) são (1,4,11,14). A simetria de inversão agrupa (1) com (14), e (4) com (11). Mas as duas órbitas não são equivalentes do ponto de vista da torção: a primeira tem torção nula, representada pela identidade; a segunda tem coordenadas ((0,-2,0,3)) na base integral de Whitehead construída na AH.7.446. A diferença é uma classe de ordem infinita. Assim, a torção distingue precisamente as duas órbitas admissíveis neste caso composto.

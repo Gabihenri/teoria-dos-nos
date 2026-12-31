@@ -59,3 +59,6 @@ A publicação acompanha o repositório científico e organiza uma possível obr
 
 
 **Atualização C15 (31/12/2026):** AH.7.442-C15 mostra que o subgrupo de K₁(B) proveniente do reticulado ajustado AH.7.441-C15 tem imagem externa Hμ de ordem 10, já contida na imagem de K₁(A); portanto não amplia im(Δ). A imagem completa de K₁(B), a fronteira externa e as coordenadas da torção em Wh(C₁₅) permanecem sob investigação. Verificador: verificadores/ah7442_c15_internal_pullback_image.py.
+
+
+**Atualização AH.7.445-C15 (31/12/2026):** os reticulados das etapas AH.7.440–441 foram reexpressos na base real integral corrigida (ξ₂,ξ₄,u₅). Na subfamília com expoentes pares A,B, a condição é C+A≡0 (mod 8), e o subreticulado certificado tem índice 32 na rede corrigida. Expoentes ímpares de ξ₂ ou ξ₄ ainda não foram classificados; este índice não é o índice total de levantamentos. Registro: [AH.7.445-C15](diario_de_pesquisa/etapa-583cz3ah7-445-c15-reticulado-na-base-real-corrigida-2026-12-31.md).

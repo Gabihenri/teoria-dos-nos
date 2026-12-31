@@ -306,3 +306,5 @@ O quociente \(W_i=H^1(F_2)/\operatorname{im}H^1(\mathbb Z)\) é útil para conta
 
 
 **AH.7.534-C15 (31/12/2026):** foram extraídos representantes lexicográficos canônicos das órbitas corrigidas e verificada a identidade órbita-estabilizador. M1: 64 representantes, órbitas de tamanho 2 e estabilizadores de ordem 8; M2/M3: 16 representantes cada, órbitas de tamanho 4 e estabilizadores de ordem 4. [Relatório AH.534](diario_de_pesquisa/etapa-583cz3ah7-534-c15-canonical-orbit-representatives-2026-12-31.md).
+
+**Atualização AH.7.536-C15 (31/12/2026):** foi isolado o lema estrutural: sob as condições de compatibilidade da ação \(\varphi\), da relação \(s^2=z^qt^a\) e da forma normal, a associatividade da extensão implica a identidade de 2-cociclo do fator de seção. A conclusão é condicional; não homologa a enumeração de AH.535 nem determina a classe de Whitehead em C15.

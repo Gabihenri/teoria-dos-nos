@@ -46,3 +46,5 @@
 - [Etapa AH.7.471-C15 — produto cup dos geradores livres de \(H^1\) — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-471-c15-cup-h1-h1-2026-12-31.md) — calcula por redes integrais a projeção de \(x_1\smile x_2\) em \(E_\infty^{0,2}\), com coordenadas \((1,6),(-1,6),(1,-6)\) para \(M_1,M_2,M_3\). A projeção é primitiva; a componente torsional e os quadrados permanecem em aberto. Verificador: verificadores/ah7471_c15_cup_h1_h1.py.
 
 - [Etapa AH.7.472-C15 — anulação dos quadrados de classes de grau um — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-472-c15-h1-squares-zero-2026-12-31.md) — usa \(Sq^1\), redução módulo dois e o expoente da torção de \(H^2\) para provar \(x^2=0\) para todo \(x\in H^1(M_i;\mathbb Z)\). A componente torsional de \(x_1\smile x_2\) permanece em aberto.
+
+- [Etapa AH.7.473-C15 — diagnóstico de Bockstein módulo dois — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-473-c15-bockstein-mod2-2026-12-31.md) — determina dimensões de \(H^1,H^2,H^3\) com coeficientes \(\mathbb F_2\) e as imagens dos Bocksteins; delimita a informação necessária para identificar a componente torsional de \(x_1\smile x_2\).

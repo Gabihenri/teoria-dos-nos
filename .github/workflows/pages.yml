@@ -57,6 +57,8 @@ jobs:
           test -s site/pesquisa/21-equivalencia-homotopica-simples-whitehead/index.html
           test -s site/pesquisa/22-grupo-whitehead-c7/index.html
           test -s site/pesquisa/23-avaliacoes-bass-c7/index.html
+          test -s site/pesquisa/24-unidades-ciclotomicas-reais/index.html
+          test -s site/simulacoes/unidades_ciclotomicas_reais.py
           test -s site/simulacoes/avaliacoes_bass_c7.py
           test -s site/simulacoes/whitehead_c7.py
           test -s site/simulacoes/equivalencia_lens.py
@@ -89,6 +91,7 @@ jobs:
           python simulacoes/equivalencia_lens.py --self-test
           python simulacoes/whitehead_c7.py
           python simulacoes/avaliacoes_bass_c7.py
+          python simulacoes/unidades_ciclotomicas_reais.py
           test -d site/diario_de_pesquisa
           test -d site/fundamentos
           test -d site/fundamentals

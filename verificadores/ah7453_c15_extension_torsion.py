@@ -91,26 +91,20 @@ def main():
     # holonomy matrices in the indicated Z-bases.
     examples = {
         "0011": (
-            ((-1, 0, 0, 0),
+            (-1, 0, 0, 0),
              (0, -1, 0, 0),
              (2, 0, 1, 0),
              (0, 6, 0, 1)),
-            # Basis (e1,e2,e3,S), with e4=2S.
-        ),
         "1101": (
-            ((-1, 0, 0, 0),
+            (-1, 0, 0, 0),
              (0, 1, 0, 2),
              (3, 0, 1, 0),
              (0, 0, 0, -1)),
-            # Basis (e2,e3,e4,S), with e1=2S-e3.
-        ),
         "1111": (
-            ((-1, 0, 0, 0),
+            (-1, 0, 0, 0),
              (0, 1, 0, 2),
              (3, 0, 1, 1),
              (0, 0, 0, -1)),
-            # Basis (e2,e3,e4,S), with e1=2S-e3-e4.
-        ),
     }
     for key, H in examples.items():
         assert mat_mul(H, H) == I, key

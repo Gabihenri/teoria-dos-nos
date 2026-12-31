@@ -164,4 +164,4 @@ A publicação acompanha o repositório científico e organiza uma possível obr
 
 **AH.7.488-C15 (31/12/2026):** a diferencial homológica \(d_2\) é calculada por cap com a classe afim, \([u]\mapsto[a_i\wedge u]\). O cokernel tem tipo \(\mathbb Z^2\oplus(\mathbb Z/2)^2\) em M1 e \(\mathbb Z^2\oplus\mathbb Z/2\) em M2/M3. A possível \(d_3:E^3_{3,0}\to E^3_{0,2}\) ainda precisa ser verificada.
 
-**AH.7.489-C15 (31/12/2026):** \(d_2:E^2_{3,0}\to E^2_{1,1}\) envia o gerador à classe afim não nula; logo \(E^3_{3,0}=0\) e \(E^\infty_{0,2}=E^3_{0,2}\). \(E^3_{1,1}\) é \(\mathbb Z/2\) em M1 e zero em M2/M3. A extensão final de \(H_2\) em M1 permanece aberta.
+**AH.7.489-C15 (31/12/2026):** auditoria condicional de d₂:E²₃,₀→E²₁,₁. Os quocientes por <[aᵢ]> foram calculados, mas a identificação da diferencial não está homologada devido a uma discrepância preliminar com a dualidade integral de Poincaré. d₃ permanece em aberto.

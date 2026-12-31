@@ -417,7 +417,7 @@ e tem índice 16 em \(\mathbb Z^3\). Para cada resíduo, os 30 ajustes admissív
 \]
 Os três geradores têm levantamentos unitários explícitos \(P_1,P_2,P_3\) e inversos integrais; além disso, \(P_2^2P_3^{-1}=U_4=\eta_4-N\).
 
-O reticulado AH.7.441-C15 é a interseção de \(L_{\rm real}\) com a sub-rede de coordenadas pares \((a,b)\) correspondente à família \((\eta_2,\eta_4,u_5)\). Essa interseção tem índice 2 em \(L_{\rm real}\). O índice 8 da AH.7.441 é relativo à família antiga; o índice 16 desta seção é relativo à base integral real completa. A direção não real \(\lambda=1-\zeta_{15}\) e as coordenadas globais em \(\operatorname{Wh}(C_{15})\) continuam fora do escopo.
+O reticulado AH.7.441-C15 é a interseção de \(L_{\rm real}\) com a sub-rede de coordenadas pares \((a,b)\) correspondente à família \((\eta_2,\eta_4,u_5)\). Essa interseção tem índice 2 em \(L_{\rm real}\). O índice 8 da AH.7.441 é relativo à família antiga; o índice 16 desta seção é relativo à base integral real completa. A direção não real \(\lambda=1-\zeta_{15}\) foi incorporada à classificação global na AH.7.446-C15; as coordenadas em \(\operatorname{Wh}(C_{15})\) estão na seção 30.27.
 
 
 ## 30.27. Base integral de Whitehead e coordenadas da unidade residual

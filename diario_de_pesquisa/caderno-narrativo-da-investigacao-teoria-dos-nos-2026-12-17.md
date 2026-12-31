@@ -782,3 +782,8 @@ A auditoria seguinte reuniu seis ciclos de comutadores e os ciclos Tor já const
 ## 31/12/2026 — AH.7.523-C15: onde o pareamento cup se anula
 
 A redução exata das matrizes de avaliação revelou quais ciclos selecionados não recebem avaliação de nenhum dos produtos testados. Em M1, isso ocorre nas linhas dos ciclos (0,2), (1,2) e (2,3); em M2 e M3, nas linhas (0,1), (0,2), (1,2), (1,3) e (2,3). O núcleo das combinações de produtos também foi calculado. A distinção metodológica é essencial: estes são fatos sobre matrizes finitas de avaliação, não ainda sobre classes globais de homologia ou cohomologia. O próximo trabalho deve construir cociclos globais de grau dois e verificar cobordos no complexo bar, sem converter a deficiência de posto em uma alegação não demonstrada.
+
+
+## 31/12/2026 — AH.7.524-C15: cociclos globais de Bockstein
+
+A passagem das avaliações finitas para o complexo bar global produziu uma fórmula explícita: levantar cada caráter binário para 0 ou 1 e medir a falha desse levantamento em ser aditivo. Dividindo essa falha por dois, obtém-se um cociclo inteiro. Sua redução módulo dois é exatamente o quadrado cup do caráter. A fórmula é global por uma identidade de cobordo, não por extrapolação de amostras. As avaliações nos ciclos Tor confirmaram a detecção de AH.521. O resultado constrói representantes concretos da imagem de Sq¹, mas deixa claro que ainda faltam classes para explicar toda a dimensão de H²(F₂). O caminho seguinte deve buscar classes não reduzíveis a Bocksteins de caracteres e a produtos de grau um.

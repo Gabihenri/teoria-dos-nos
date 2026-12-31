@@ -425,6 +425,6 @@ Esse modelo permite usar a sequência espectral de Cartan–Leray. A página \(E
 
 ## 37. A primeira transgressão integral (31/12/2026)
 
-Na AH.7.458-C15, a sequência de Cartan–Leray deixou de ser apenas uma página de grupos calculados por Smith. O quadrado do levantamento afim do gerador da holonomia é uma translação (a_i), e essa classe de extensão controla a transgressão de grau um: cada covetor invariável (lambda) envia-se em (lambda(a_i)\bmod2). Em cada uma das três variedades, esse mapa atinge a classe não nula de (H^2(C_2;\mathbb Z)). Assim, (d_2^{0,1}) é sobrejetivo, o termo (E_3^{2,0}) desaparece e resta um núcleo livre de posto um em (E_3^{0,1}).
+Na AH.7.458-C15, a sequência de Cartan–Leray deixou de ser apenas uma página de grupos calculados por Smith. O quadrado do levantamento afim do gerador da holonomia é uma translação \(a_i\), e essa classe de extensão controla a transgressão de grau um: cada covetor invariável \(\lambda\) envia-se em \(\lambda(a_i)\bmod2\). Em cada uma das três variedades, esse mapa atinge a classe não nula de \(H^2(C_2;\mathbb Z)\). Assim, \(d_2^{0,1}\) é sobrejetivo, o termo \(E_3^{2,0}\) desaparece e resta em \(E_3^{0,1}\) um sub-reticulado de índice dois e posto dois.
 
 O cálculo identifica uma primeira obstrução integral concreta, mas não resolve a sequência espectral inteira. Não foram determinados todos os diferenciais, as extensões aditivas nem os produtos cup de torção. A meta do anel integral permanece aberta.

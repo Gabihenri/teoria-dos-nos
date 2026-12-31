@@ -72,3 +72,5 @@
 - [Etapa AH.7.484-C15
 
 **Correção de auditoria:** Versão corrigida: seis ciclos bar genuínos de comutadores, com avaliações exatas; os caminhos de conjugação e quadrado foram excluídos por não serem ciclos isoladamente.
+
+- [Etapa AH.7.485-C15 — coinvariantes integrais de \(H_2(T^4)\) — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-485-c15-h2-torus-coinvariants-2026-12-31.md) — SNF de \(I-\Lambda^2H_i\) e descida do funcional cup.

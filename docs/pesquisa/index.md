@@ -1,0 +1,31 @@
+# Pesquisa matemática avançada
+
+Esta seção é a camada de leitura científica integrada do projeto. Ela não substitui o caderno cronológico nem os arquivos técnicos: seleciona problemas, fixa convenções, explicita dependências e conecta resultados a demonstrações e certificados.
+
+## Programa matemático
+
+O núcleo é a teoria topológica de nós e enlaces em dimensão três. O trabalho articula quatro níveis que precisam permanecer distintos:
+
+1. **Topologia dos embeddings:** classificação por isotopia ambiente, arcos próprios, enlaces e tangles.
+2. **Combinatória dos diagramas:** projeções regulares, cruzamentos, movimentos de Reidemeister e codificações.
+3. **Estruturas algébricas:** grupos de tranças, ações sobre espaços de configurações e multicurvas, estabilizadores e invariantes.
+4. **Geometria e auditoria computacional:** construções PL explícitas, coordenadas racionais, matrizes, certificados e testes independentes.
+
+A passagem de um nível ao seguinte exige um teorema ou uma construção explicitamente verificada. Um cálculo matricial não prova isotopia; uma triangulação abstrata não certifica automaticamente o embedding espacial concreto; uma CI aprovada certifica apenas as propriedades efetivamente testadas.
+
+## Percurso de leitura
+
+- [Programa e método matemático](01-programa-e-metodo.md): linguagem, hierarquia de afirmações e padrão de demonstração.
+- [Estudo de caso AH.7.722](02-estudo-de-caso-ah-722.md): exemplo de cálculo exato, interpretação geométrica e limite lógico de uma conclusão.
+
+## Corpus técnico
+
+- [Fundamentos](../fundamentos/README.md): definições e resultados estruturantes, incluindo duas abordagens ao teorema de Reidemeister.
+- [Fundamentals e registros AH](../fundamentals/): desenvolvimento técnico avançado e registros numerados.
+- [Índice-mestre](../indice-mestre.md): sequência cronológica e ligações para os registros individuais.
+- [Bibliografia](../bibliografia/README.md): fontes e ressalvas de auditoria.
+- [Problemas abertos](../problemas_abertos/README.md): questões candidatas, sem alegação automática de originalidade.
+
+## Estado editorial
+
+Esta camada está em implantação. Os capítulos abaixo são sínteses orientadoras e não declaram que todos os registros AH foram auditados como teoremas. A expansão será feita por módulos, preservando as ressalvas e o histórico do repositório.

@@ -1,0 +1,23 @@
+name: Verify AH.7.489 d2 kills E3 3,0
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "verificadores/ah7489_c15_d2_killing_e3_30.py"
+      - ".github/workflows/verify-stage583cz3ah7-489-c15.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  d2-kills-e3-30:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Verify d2 image and quotient
+        run: python verificadores/ah7489_c15_d2_killing_e3_30.py

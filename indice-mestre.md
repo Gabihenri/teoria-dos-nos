@@ -166,3 +166,6 @@
 
 
 - [Etapa AH.7.528-C15 — escopo e limite da família de produtos cup — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-528-c15-cup-product-scope-audit-2026-12-31.md) — auditoria da identidade de cociclo e dos postos 5/2/2.
+
+
+- [Etapa AH.7.529-C15 — restrições de consistência para levantamentos centrais de classe dois — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-529-c15-class2-central-lift-constraints-2026-12-31.md) — sistema linear necessário e dimensões 8/7/7 do ansatz.

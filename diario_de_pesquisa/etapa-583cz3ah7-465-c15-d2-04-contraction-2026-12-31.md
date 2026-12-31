@@ -65,3 +65,8 @@ Este cálculo fecha apenas \(d_2^{0,4}\). Não determina diferenciais \(d_r\) po
 **Demonstrado:** invariância do volume, grupos-alvo, contração, imagem, núcleo e cokernel por Smith integral.
 
 **Em aberto:** diferenciais posteriores e extensões aditivas.
+
+
+## Errata AH.7.468-C15
+
+A etapa calculou corretamente a imagem de \(d_2^{0,4}\) e o núcleo \(E_3^{0,4}\cong 2\mathbb Z\). A afirmação anterior sobre \(E_3^{2,3}\) considerava apenas a imagem entrante. A AH.7.468 calculou também \(d_2^{2,3}\) e mostrou que seu núcleo tem ordem dois em cada modelo, igual à imagem entrante de \(d_2^{0,4}\). Como \(d_2^2=0\), os subgrupos coincidem e \(E_3^{2,3}=0\) nos três modelos.

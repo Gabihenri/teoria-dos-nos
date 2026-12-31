@@ -1,0 +1,23 @@
+name: Verify AH.7.478 Cartan-Leray filtration
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "verificadores/ah7478_c15_cl_filtration_degree2.py"
+      - ".github/workflows/verify-stage583cz3ah7-478-c15.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  cl-filtration:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Verify degree-two filtration
+        run: python verificadores/ah7478_c15_cl_filtration_degree2.py

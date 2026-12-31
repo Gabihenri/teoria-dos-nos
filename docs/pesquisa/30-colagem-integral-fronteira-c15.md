@@ -1131,3 +1131,10 @@ Esses representantes são canônicos apenas relativamente à ação de mudanças
 A identidade de 2-cociclo do fator de seção decorre da associatividade da extensão de classe dois, desde que a ação \(\varphi\) respeite as relações internas, satisfaça \(\varphi^2=\operatorname{Inn}(t^a)\) e fixe \(t^a\). A etapa registra o argumento estrutural e mantém a conclusão condicional: não há classificação completa de \(H^2\), nem determinação da classe de Whitehead em C15.
 
 Registro detalhado: [AH.7.536-C15](../../diario_de_pesquisa/etapa-583cz3ah7-536-c15-identidade-cociclo-associatividade-extensao-2026-12-31.md).
+
+
+## 30.104 — AH.7.537-C15: automorfismo integral do grupo de classe dois
+
+A matriz \(H\) é unimodular e satisfaz \(H^2=I\); também fixa o vetor \(a\). A preservação dos seis comutadores nos geradores, verificada para os parâmetros do ansatz, estende a atribuição \(t_j\mapsto z^{b_j}t^{He_j}\) a um automorfismo de \(N_c\). Isso fecha a camada de automorfismo, mas não a compatibilidade completa da relação \(s^2=z^qt^a\) nem a classificação de \(H^2\).
+
+Registro detalhado: [AH.7.537-C15](../../diario_de_pesquisa/etapa-583cz3ah7-537-c15-automorfismo-integral-extensao-global-2026-12-31.md).

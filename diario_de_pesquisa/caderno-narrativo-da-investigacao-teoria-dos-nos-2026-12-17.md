@@ -291,3 +291,12 @@ O módulo de colagem P_(1,1−x) é, assim, o representante efetivo do elemento 
 ## 20. Corrigir a régua antes de medir o reticulado (31/12/2026)
 
 A auditoria AH.7.443-C15 mostrou que as unidades η₂ e η₄ usadas nos primeiros cálculos eram quadrados de geradores reais primitivos: η₂=ξ₂² e η₄=ξ₄². Por isso, a etapa AH.7.445-C15 reescreveu o resultado da classificação com raízes da unidade na base correta (ξ₂,ξ₄,u₅). A condição antiga c+2a≡0 (mod 8), quando A=2a e B=2b, torna-se C+A≡0 (mod 8), com A e B pares. O subreticulado assim certificado tem índice 32 na rede integral corrigida. O ponto editorial essencial é não chamar esse índice de índice total: os casos com expoentes ímpares de ξ₂ ou ξ₄ ainda não foram classificados.
+
+
+## 27. A rede de levantamentos na base real corrigida (31/12/2026)
+
+A AH.7.445-C15 levou a classificação das combinações mistas da família antiga para a base integral correta das unidades reais. Com \((\xi_2,\xi_4,u_5)\), os períodos conhecidos reduzem o problema a 128 resíduos; todos os 3600 ajustes de raízes em cada resíduo foram testados, totalizando 460800 alvos.
+
+A condição exata é \(a\) par e \(c+a-4b\) divisível por 8. O reticulado tem base \((2,0,-2),(0,1,4),(0,0,8)\) e índice 16. O segundo gerador é especialmente informativo: uma potência ímpar de \(\xi_4\), que não levanta isoladamente, passa a levantar quando acompanhada de \(u_5^4\) e do sinal correto no fator de condutor 15. Os três geradores e seus inversos foram verificados como unidades de \(\mathbb Z[C_{15}]\).
+
+A rede antiga da AH.7.441 é uma sub-rede de índice 2. A distinção entre índices relativos à família antiga e à base integral real completa agora está explícita. A direção não real \(\lambda\), as colagens globais e as coordenadas da torção em \(\operatorname{Wh}(C_{15})\) continuam abertas.

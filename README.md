@@ -1,3 +1,5 @@
+**Atualização AH.7.452-C15 (31/12/2026):** as quatro classes de H²(G,Wh(C₁₅)) foram representadas por extensões abstratas explícitas de G por Wh(C₁₅). Isso não demonstra realização por variedades ou autoequivalências lens. Verificador: verificadores/ah7452_c15_h2_extensions.py.
+
 **Atualização AH.7.451-C15 (31/12/2026):** para a ação do grupo G={1,4,11,14} em Wh(C₁₅), foram calculados H⁰≅Z², H¹≅Z/2, H²≅(Z/2)⁴ e coinvariantes Z²⊕Z/2. A realização geométrica das classes de H² permanece aberta. Verificador: verificadores/ah7451_c15_whitehead_cohomology.py.
 
 **Atualização AH.7.450-C15 (31/12/2026):** calcula-se H¹(G,Wh(C₁₅))≅Z/2 para G={1,4,11,14}. O cociclo geométrico v=(0,−2,0,3) é um cobordo integral, pois v=(I−M₄)(0,−1,0,0); isso não anula a torção individual. Verificador: verificadores/ah7450_c15_whitehead_h1.py.

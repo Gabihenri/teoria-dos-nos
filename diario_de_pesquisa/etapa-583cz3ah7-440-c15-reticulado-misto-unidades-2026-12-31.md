@@ -68,12 +68,12 @@ Isso reduz a determinação completa do subgrupo no plano ((a,c)) a 32 casos, n�
 
 Os inversos integrais usados na certificação têm, na base (1,t,\ldots,t^{14}), os vetores de coeficientes:
 [
-\begin{aligned}
-P_{-4,0}:&\ (36545,-35746,33385,-29565,24453,-18272,11293,-3820,\\
-&\qquad -3820,11293,-18272,24453,-29565,33385,-35746),\\
-P_{0,-8}:&\ (13,-2,5,-10,-2,-6,4,5,5,4,-6,-2,-10,5,-2),\\
-P_{-2,-4}:&\ (479,-468,437,-387,320,-239,148,-50,-50,148,-239,320,-387,437,-468).
-\end{aligned}
+egin{aligned}
+P_{-4,0}:& (36545,-35746,33385,-29565,24453,-18272,11293,-3820,\
+&qquad -3820,11293,-18272,24453,-29565,33385,-35746),\
+P_{0,-8}:& (13,-2,5,-10,-2,-6,4,5,5,4,-6,-2,-10,5,-2),\
+P_{-2,-4}:& (479,-468,437,-387,320,-239,148,-50,-50,148,-239,320,-387,437,-468).
+end{aligned}
 ]
 A multiplicação cíclica de cada par de vetores de expoentes opostos é exatamente ((1,0,\ldots,0)), não apenas uma igualdade de avaliações nos fatores ciclotômicos.
 

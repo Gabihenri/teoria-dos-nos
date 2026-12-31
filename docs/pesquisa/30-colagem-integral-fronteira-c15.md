@@ -191,3 +191,12 @@ E(K^+)=\{\pm1\}\times\langle\eta_2,\eta_4,u_5\rangle,
 e \((\eta_2,\eta_4,u_5)\) é uma base integral de \(E(K^+)/\{\pm1\}\).
 
 Este resultado é sobre as unidades do campo real. Não identifica automaticamente uma base de \(\operatorname{Wh}(C_{15})\), pois a passagem do anel de grupo integral aos componentes ciclotômicos envolve colagens e unidades do componente trivial. Assim, a base de unidades está homologada, mas as coordenadas inteiras de \([F_3^{(4)}]^{-1}\) em \(\operatorname{Wh}(C_{15})\) continuam em aberto.
+
+
+## 30.13. Certificação da base de unidades reais
+
+A etapa AH.7.435 certificou por aritmética intervalar que o determinante da matriz de logaritmos de \((\eta_2,\eta_4,u_5)\) pertence a um intervalo estritamente negativo, de modo que as três unidades são multiplicativamente independentes. Junto ao índice de Sinnott 1 (AH.7.429), à lista completa dos geradores circulares (AH.7.430) e à identidade \(\eta_4u_5^4=\eta_2\eta_7\) (AH.7.434), isso prova que
+\[
+E(K^+)/\{\pm1\}=\langle\eta_2,\eta_4,u_5\rangle\cong\mathbb Z^3.
+\]
+A família é, portanto, uma base integral do grupo de unidades reais módulo a torção. O resultado não é ainda uma base integral de \(\operatorname{Wh}(C_{15})\): as congruências de colagem dos componentes e as raízes da unidade ainda precisam ser incorporadas para identificar o reticulado integral de Whitehead. A fronteira externa permanece com ordem 1 ou 2 até a inclusão superior da aplicação \(\Delta\) ser demonstrada.

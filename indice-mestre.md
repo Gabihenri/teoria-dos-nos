@@ -175,3 +175,6 @@
 
 
 - [Etapa AH.7.531-C15 — auditoria exata das relações levantadas de classe dois — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-531-c15-full-class2-relation-audit-2026-12-31.md) — enumeração exaustiva: 16, 8 e 8 tuplas sobreviventes.
+
+
+- [Etapa AH.7.532-C15 — órbitas de equivalência das apresentações sobreviventes — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-532-c15-survivor-gauge-orbits-2026-12-31.md) — 8, 2 e 2 órbitas nos modelos M1, M2 e M3.

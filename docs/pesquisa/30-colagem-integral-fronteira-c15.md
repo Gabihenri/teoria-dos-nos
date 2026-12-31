@@ -685,3 +685,8 @@ Na base integral \(B_i=(a_i,b_i)\) da rede fixa, o funcional da AH.481 tem coord
 ## 30.51. Invisibilidade da torção sob restrições a subgrupos de posto dois (AH.7.483-C15)
 
 Toda restrição \(H^2(M_i;\mathbb Z)\to H^2(B\mathbb Z^2;\mathbb Z)\cong\mathbb Z\) anula a torção, pois qualquer homomorfismo de um grupo de torção para \(\mathbb Z\) é nulo. Portanto, os ideais-imagem \(\mathbb Z,2\mathbb Z,2\mathbb Z\) das AH.480–482 informam a parte livre e não identificam a componente torsional do produto cup. Refinar apenas essas restrições não resolve a ambiguidade: será necessário um cálculo global de cochains/cobordos ou um alvo com torção. Verificador: \`verificadores/ah7483_c15_torsion_invisibility_restrictions.py\`.
+
+
+## 30.52. Avaliação do cociclo em 2-ciclos de relações (AH.7.484-C15)
+
+Para cada palavra de relação \(r=s_1\cdots s_m=1\), o ciclo bar \(C_r=\sum_k[p_{k-1}\mid s_k]\), com \(p_k=s_1\cdots s_k\), satisfaz \(\partial C_r=0\). Avaliando \(c(u,v)=\varphi(u)\psi(v)\), obtêm-se os valores de seis comutadores, quatro relações de conjugação e da relação quadrática, registrados na tabela da etapa AH.484. Esses valores são avaliações exatas em ciclos explícitos, mas ainda não são coordenadas em uma base de \(H_2\): faltam as relações impostas por 3-cadeias. Verificador: \`verificadores/ah7484_c15_relator_cycle_cup.py\`.

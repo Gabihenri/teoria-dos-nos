@@ -1307,3 +1307,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa AH.7.514-C15 — cociclos explícitos módulo dois — 31/12/2026](etapa-583cz3ah7-514-c15-explicit-mod2-cocycles-2026-12-31.md) — representantes de todos os produtos de geradores de grau um.
 
 - [Etapa AH.7.515-C15 — testemunhas de meia-relação — 31/12/2026](etapa-583cz3ah7-515-c15-half-relator-torsion-2026-12-31.md) — dados explícitos para as parcelas \(\mathbb Z/2\) de \(H_1\).
+
+- [Etapa AH.7.516-C15 — ciclos bar da parcela Tor — 31/12/2026](etapa-583cz3ah7-516-c15-bar-tor-cycles-2026-12-31.md) — cadeias explícitas com fronteira \(2z\) e avaliações cup.

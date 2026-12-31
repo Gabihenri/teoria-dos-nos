@@ -138,3 +138,5 @@
 - [Etapa AH.7.517-C15 — posto conjunto do emparelhamento cup — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-517-c15-joint-cup-pairing-rank-2026-12-31.md) — postos 5, 2, 2; o emparelhamento de produtos de grau um não detecta todas as dimensões UCT.
 
 - [Etapa AH.7.518-C15 — obstruções de Bockstein nos reladores afins — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-518-c15-bockstein-relator-obstruction-2026-12-31.md) — matrizes explícitas cochain-level para os cinco reladores da apresentação.
+
+- [Etapa AH.7.519-C15 — identificação global do modelo bar por Bieberbach — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-519-c15-bieberbach-bar-model-2026-12-31.md) — \(M_i\) é \(K(\Gamma_i,1)\); o bar calcula a cohomologia global.

@@ -19,3 +19,5 @@
 - [Etapa AH.7.458-C15 — transgressão de grau um em Cartan–Leray — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-458-c15-transgressao-grau1-2026-12-31.md) — calcula (d_2^{0,1}(lambda)=lambda(a_i)\bmod2), mostra que é sobrejetivo nos três quocientes afins e determina núcleos de posto dois e índice dois. Os demais diferenciais e o anel integral permanecem em aberto. Verificador: verificadores/ah7458_c15_transgressao_grau1.py.
 
 - [Etapa AH.7.459-C15 — anulação estrutural de \(d_2^{1,1}\) — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-459-c15-d2-11-zero-2026-12-31.md) — como \(H^3(C_2;\mathbb Z)=0\), o diferencial \(d_2^{1,1}\) é nulo nos três casos e \(E_3^{1,1}=E_2^{1,1}\). O diferencial \(d_2^{0,2}\) permanece em aberto. Verificador: verificadores/ah7459_c15_d2_11_zero.py.
+
+- [Etapa AH.7.460-C15 — diferencial \(d_2^{0,2}\) por contração — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-460-c15-d2-02-contraction-2026-12-31.md) — o diferencial é contração com a classe da extensão: tem imagem \(\mathbb Z/2\) em \(M_1\), com núcleo de índice dois, e é nulo em \(M_2,M_3\). Verificador: verificadores/ah7460_c15_d2_02_contraction.py.

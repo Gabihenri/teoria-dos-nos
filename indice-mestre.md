@@ -122,3 +122,5 @@
 - [Etapa AH.7.509-C15 — anulação global de \(Sq^2\) pela fórmula de Wu — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-509-c15-sq2-wu-2026-12-31.md) — instabilidade e \(v_2=0\) implicam \(Sq^2=0\).
 
 - [Etapa AH.7.510-C15 — relações de Adem e operações de Steenrod — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-510-c15-adem-relations-2026-12-31.md) — \(Sq^1Sq^1=0\), \(Sq^3=0\) e redução das operações possíveis a \(Sq^1\).
+
+- [Etapa AH.7.511-C15 — redução módulo dois do produto integral — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-511-c15-reduce-integral-cup-mod2-2026-12-31.md) — coordenadas de \(\bar x_1\smile\bar x_2\) nos três modelos.

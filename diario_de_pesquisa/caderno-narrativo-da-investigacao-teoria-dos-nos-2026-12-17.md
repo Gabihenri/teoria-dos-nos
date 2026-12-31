@@ -500,3 +500,10 @@ Com isso, os alvos de \(d_3^{0,4}\) e \(d_4^{0,4}\) são nulos. O alvo de \(d_5^
 A AH.7.470-C15 transforma a estabilização da sequência de Cartan–Leray em grupos de cohomologia integral. Os únicos termos de torção que sobrevivem nas filtrações de graus dois e três são os mesmos módulos \(T_i\): \((\mathbb Z/2)^2\) para o primeiro modelo e \(\mathbb Z/2\) para os outros dois. Como os quocientes livres são \(\mathbb Z^2\), as extensões se cindem como grupos abelianos, embora a cisão não seja canônica.
 
 O resultado determina \(H^0\) a \(H^4\) como grupos: \(H^1\) tem posto dois; \(H^2\) e \(H^3\) têm posto dois e a torção indicada; \(H^4\) é infinito cíclico. A distinção entre estrutura aditiva e multiplicativa permanece essencial: os grupos estão determinados, mas os produtos cup integrais, sobretudo os que envolvem torção, ainda não foram calculados.
+
+
+## 50. O primeiro produto cup integral é calculado no quociente livre (31/12/2026)
+
+A AH.7.471-C15 calcula o produto dos dois geradores livres de \(H^1\) nas redes integrais invariantes. A transgressão de grau dois tem alvo finito, de modo que seu núcleo não é obtido impondo contração literalmente nula: é necessário exigir que a contração pertença à rede de cobordos. Com essa distinção, as coordenadas do produto na base de \(E_\infty^{0,2}\) são \((1,6)\), \((-1,6)\) e \((1,-6)\) nos três modelos. Em todos, a projeção livre é primitiva.
+
+A etapa não fecha ainda o produto integral em \(H^2\), porque esse grupo contém torção. Também não determina os quadrados dos geradores de grau um, que podem ser classes de ordem dois. A próxima análise precisa isolar precisamente essas parcelas torsionais antes de declarar o anel integral.

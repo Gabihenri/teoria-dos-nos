@@ -1,0 +1,23 @@
+name: Verify AH.7.474 cup map structure
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "verificadores/ah7474_c15_cup_map_structure.py"
+      - ".github/workflows/verify-stage583cz3ah7-474-c15.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  cup-map:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Verify cup map structure
+        run: python verificadores/ah7474_c15_cup_map_structure.py

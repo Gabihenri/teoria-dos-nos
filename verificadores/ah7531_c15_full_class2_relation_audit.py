@@ -14,7 +14,7 @@ def scale(v,n): return tuple(n*x for x in v)
 
 def f(v,w,c):
     # Canonical normal form t_0^v0 ... t_3^v3 and [t_i,t_j]=z^cij.
-    return sum(v[i]*w[j]*c[k] for k,(i,j) in enumerate(base.PAIRS) if i>j)%2
+    return sum(v[j]*w[i]*c[k] for k,(i,j) in enumerate(base.PAIRS))%2
 
 def mul(x,y,c):
     v,k=x;w,l=y

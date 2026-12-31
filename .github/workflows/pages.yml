@@ -54,6 +54,8 @@ jobs:
           test -s site/pesquisa/18-preenchimentos-excepcionais-trevo/index.html
           test -s site/pesquisa/19-classificacao-espacos-lens/index.html
           test -s site/pesquisa/20-torcao-reidemeister-espacos-lens/index.html
+          test -s site/pesquisa/21-equivalencia-homotopica-simples-whitehead/index.html
+          test -s site/simulacoes/equivalencia_lens.py
           test -s site/simulacoes/torcao_reidemeister_lens.py
           test -s site/simulacoes/classificacao_lens.py
           test -s site/simulacoes/nos_toroidais_3d.py
@@ -80,6 +82,7 @@ jobs:
           python simulacoes/preenchimentos_excepcionais_trevo.py
           python simulacoes/classificacao_lens.py --self-test
           python simulacoes/torcao_reidemeister_lens.py --self-test
+          python simulacoes/equivalencia_lens.py --self-test
           test -d site/diario_de_pesquisa
           test -d site/fundamentos
           test -d site/fundamentals

@@ -470,3 +470,7 @@ O resultado comum é o desaparecimento de \(E_3^{1,3}\). Os cokernels, porém, n
 Na AH.7.465-C15, a classe de volume de grau quatro foi submetida à transgressão \(d_2^{0,4}\). A orientação comum dos três modelos, expressa por \(\det H_i=1\), faz com que \(E_2^{0,4}\) seja infinito cíclico. A contração com a classe da extensão afim produz, nos três casos, uma classe não nula de ordem dois.
 
 Os alvos, contudo, têm tamanhos diferentes: \(E_2^{2,3}\) é \((\mathbb Z/2)^2\) em \(M_1\) e \(\mathbb Z/2\) em \(M_2,M_3\). O diferencial tem imagem de ordem dois em todos. Assim, o núcleo é \(2\mathbb Z\), e o cokernel conserva uma cópia de \(\mathbb Z/2\) apenas em \(M_1\). Essa é uma informação da página \(E_3\), não ainda uma descrição da cohomologia integral final: diferenciais posteriores e extensões aditivas continuam em aberto.
+
+## 45. Dois diferenciais de ordem três se anulam por razões estruturais (31/12/2026)
+
+A AH.7.466-C15 evita uma extrapolação indevida da fórmula de contração: para \(d_3\), não basta repetir a expressão usada em \(d_2\). Em vez disso, foram examinados os alvos. A cohomologia de \(C_2\) com coeficientes triviais dá \(H^3(C_2;\mathbb Z)=0\), anulando \(E_3^{3,0}\). O cálculo anterior AH.7.462 mostrou que \(d_2^{1,2}\) é sobrejetivo em cada variedade, eliminando \(E_2^{3,1}\) na página seguinte. Assim, \(d_3^{0,2}\) e \(d_3^{0,3}\) são nulos nos três modelos. A investigação ainda precisa enfrentar \(d_3^{0,4}\), cujo alvo não foi eliminado por esses argumentos.

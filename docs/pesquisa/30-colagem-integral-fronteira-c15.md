@@ -567,3 +567,21 @@ Assim \(d_4^{0,4}\) tem alvo nulo; \(d_3^{0,4}\) já havia sido anulado pela AH.
 H^4(M_1;\mathbb Z)\cong H^4(M_2;\mathbb Z)\cong H^4(M_3;\mathbb Z)\cong\mathbb Z.
 \]
 A conclusão é compatível com a orientabilidade das variedades e foi obtida pela sequência de Cartan–Leray. Verificador: \`verificadores/ah7469_c15_top_degree_h4.py\`.
+
+
+## 30.39. Grupos abelianos de cohomologia integral (AH.7.470-C15)
+
+As etapas AH.7.468–469 estabilizam todos os termos da sequência de Cartan–Leray que contribuem nos graus totais de zero a quatro. Os termos sobreviventes em graus um a quatro são \(E_\infty^{0,1}\cong\mathbb Z^2\), \(E_\infty^{0,2}\cong\mathbb Z^2\), \(E_\infty^{1,1}\cong T_i\), \(E_\infty^{0,3}\cong\mathbb Z^2\), \(E_\infty^{1,2}\cong T_i\) e \(E_\infty^{0,4}\cong\mathbb Z\), onde \(T_1=(\mathbb Z/2)^2\) e \(T_2=T_3=\mathbb Z/2\). Todos os demais termos nesses graus são nulos.
+
+As filtrações de \(H^2\) e \(H^3\) produzem extensões de \(T_i\) por \(\mathbb Z^2\). Como o quociente é livre, as extensões se cindem como grupos abelianos, sem escolha canônica. Portanto:
+\[
+\begin{array}{c|ccc}
+&M_1&M_2&M_3\\\hline
+H^0&\mathbb Z&\mathbb Z&\mathbb Z\\
+H^1&\mathbb Z^2&\mathbb Z^2&\mathbb Z^2\\
+H^2&\mathbb Z^2\oplus(\mathbb Z/2)^2&\mathbb Z^2\oplus\mathbb Z/2&\mathbb Z^2\oplus\mathbb Z/2\\
+H^3&\mathbb Z^2\oplus(\mathbb Z/2)^2&\mathbb Z^2\oplus\mathbb Z/2&\mathbb Z^2\oplus\mathbb Z/2\\
+H^4&\mathbb Z&\mathbb Z&\mathbb Z
+\end{array}
+\]
+Esta é a estrutura aditiva integral, não o anel: os produtos cup envolvendo classes de torção e os quadrados de classes de grau dois permanecem por calcular. Verificador: \`verificadores/ah7470_c15_additive_cohomology.py\`.

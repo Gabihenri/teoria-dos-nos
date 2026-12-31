@@ -9,7 +9,7 @@ A teoria algébrica de \(K\)-grupos fornece uma linguagem para estudar como mód
 
 O caso de ordem 15 é o primeiro caso composto que surge nesta família depois dos exemplos de ordem prima. Ele exige cuidado adicional: a decomposição racional do anel de grupo em componentes ciclotômicas não é uma decomposição integral em produto direto. As congruências de colagem são parte essencial do problema.
 
-Este capítulo organiza o percurso das etapas AH.7.405–433 e a auditoria de continuidade subsequente. Não afirma originalidade, prioridade ou completude da literatura; é uma exposição encadeada dos cálculos documentados e das questões que ainda precisam ser resolvidas.
+Este capítulo organiza o percurso das etapas AH.7.405–444-C15 e as auditorias de continuidade subsequentes. Não afirma originalidade, prioridade ou completude da literatura; é uma exposição encadeada dos cálculos documentados e das questões que ainda precisam ser resolvidas.
 
 ## 30.2. O mapa celular e a unidade residual
 

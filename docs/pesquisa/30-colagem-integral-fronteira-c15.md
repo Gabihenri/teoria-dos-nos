@@ -383,3 +383,17 @@ A inclusão inversa vem das unidades \(1+t\) e \(-1\), cujas imagens \((2,y)\) e
 Como \(|K_1(C_0)|=160\), a fronteira externa tem imagem de ordem exatamente 2. O coset de \((1,1-x)\) é não trivial, e a classe de colagem \([P_{(1,1-x)}]-[R]\) da AH.7.429 é o elemento não nulo de ordem 2 em \(K_0(R)\).
 
 Este fechamento resolve a fronteira externa, mas não a classe residual de Whitehead. A construção de uma base integral de \(\operatorname{Wh}(C_{15})\), as coordenadas de \([F_3^{(4)}]^{-1}\) e a comparação dos multiplicadores continuam abertas.
+
+
+## 30.20. Reticulado transportado para a base integral corrigida
+
+A AH.7.443-C15 substituiu a família antiga \((\eta_2,\eta_4,u_5)\) pela base integral \((\xi_2,\xi_4,u_5)\), com \(\eta_2=\xi_2^2\) e \(\eta_4=\xi_4^2\). A condição da AH.7.441-C15 para levantamentos ajustados, \(c+2a\equiv0\pmod8\), transforma-se, na subfamília \(A=2a\), \(B=2b\), em
+\[
+A\equiv B\equiv0\pmod2,\qquad C+A\equiv0\pmod8.
+\]
+O subreticulado certificado na base corrigida é, portanto,
+\[
+L_{\rm even}=\langle(2,0,6),(0,2,0),(0,0,8)\rangle,
+\qquad [\mathbb Z^3:L_{\rm even}]=32.
+\]
+Os três geradores têm levantamentos unitários herdados das etapas AH.7.436, AH.7.440 e AH.7.441. Este é o índice do subreticulado correspondente à subfamília de expoentes pares nas direções \(\xi_2,\xi_4\), não o índice do reticulado completo na base corrigida. Os casos com expoente ímpar em qualquer dessas direções permanecem por classificar.

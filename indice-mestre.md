@@ -624,3 +624,5 @@ Cinco testes cobrem definição no bordo, identidade da diferença, limiar, prod
 - [Etapa 583-CZ.3-AH.7.436 — normalização integral de η₄ e fatoração da torção residual — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-436-normalizacao-eta4-fatoracao-integral-torcao-c15-2026-12-31.md) — prova em Z[C₁₅] a identidade F=t³(η₄−N); logo a torção é [η₄−N]⁻¹ em Wh(C₁₅). É um representante normalizado explícito, não coordenada em base de Whitehead.
 
 - [AH.7.438-C15 — forma de Smith da avaliação ciclotômica e obstrução aos levantamentos puros — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-438-c15-smith-e-obstrucao-levantamentos-puros-2026-12-31.md) — det M=30375 e coker(E)≅(Z/3)²⊕(Z/15)³; enumera 3600 ajustes por raízes para η₂ e u₅ e não encontra levantamento integral puro. Combinações mistas permanecem abertas.
+
+- [AH.7.439-C15 — levantamentos integrais explícitos de combinações mistas — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-439-c15-levantamentos-mistos-explicitos-2026-12-31.md) — constrói unidades de R com imagens (η₄), (η₂⁴) e (η₂²u₅⁴); os expoentes geram subreticulado de índice 16 em Z³. Não prova base de Wh(C₁₅).

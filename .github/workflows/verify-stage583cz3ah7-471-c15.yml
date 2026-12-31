@@ -1,0 +1,25 @@
+name: Verify AH.7.471 integral cup product in degree one
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "verificadores/ah7471_c15_cup_h1_h1.py"
+      - ".github/workflows/verify-stage583cz3ah7-471-c15.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  cup-h1-h1:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Install exact algebra dependency
+        run: python -m pip install sympy
+      - name: Verify H1 cup H1
+        run: python verificadores/ah7471_c15_cup_h1_h1.py

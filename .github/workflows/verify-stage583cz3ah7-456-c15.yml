@@ -1,0 +1,23 @@
+name: Verify AH.7.456-C15 rational cohomology ring
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "verificadores/ah7456_c15_rational_cohomology_ring.py"
+      - ".github/workflows/verify-stage583cz3ah7-456-c15.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  exact-ring:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Verify rational cohomology ring
+        run: python verificadores/ah7456_c15_rational_cohomology_ring.py

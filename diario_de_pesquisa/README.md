@@ -1275,3 +1275,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa AH.7.498-C15 — detecção módulo dois da componente torsional do produto cup — 31/12/2026](etapa-583cz3ah7-498-c15-mod2-torsion-detection-2026-12-31.md) — separação da componente livre e torsional via redução.
 
 - [Etapa AH.7.499-C15 — paridade das avaliações bar e Bockstein — 31/12/2026](etapa-583cz3ah7-499-c15-cup-mod2-parity-2026-12-31.md) — paridade das seis avaliações e limite da conclusão global.
+
+- [Etapa AH.7.500-C15 — decomposição UCT de \(H_2(M_i;\mathbb F_2)\) — 31/12/2026](etapa-583cz3ah7-500-c15-uct-homology-mod2-2026-12-31.md) — dimensões e limitação dos ciclos integrais.

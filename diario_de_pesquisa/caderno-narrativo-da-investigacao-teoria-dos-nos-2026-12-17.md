@@ -610,3 +610,8 @@ A AH.489 usa a classe afim não nula para calcular \(d_2:E^2_{3,0}\to E^2_{1,1}\
 ## 68. A dualidade restringe a filtragem homológica (31/12/2026)
 
 A AH.490 confronta a sequência espectral com a dualidade integral de Poincaré. A torção de \(H_2\) precisa coincidir com a de \(H^2\), que pelo teorema dos coeficientes universais coincide com a torção de \(H_1\). O termo \(E^3_{0,2}\) já contém a ordem torsional exigida nos três modelos. Portanto, uma diferencial posterior não pode reduzi-la, e o quociente \(E^\infty_{1,1}\) não pode acrescentar torção. Em M1, isso contradiz a hipótese não demonstrada de AH.489 se ela deixar uma classe adicional de ordem dois. A etapa não calcula os mapas espectrais; estabelece restrições necessárias para a auditoria por cadeias.
+
+
+## 69. A abelianização confirma a torção de \(H_1\) (31/12/2026)
+
+A AH.491 recalcula \(H_1\) diretamente da apresentação cristalográfica. As relações de conjugação dão o bloco \(H_i-I\), e a relação afim \(g^2=T(a_i)\) fornece a última coluna. A forma normal de Smith confirma \(\mathbb Z^2\oplus(\mathbb Z/2)^2\) em M1 e \(\mathbb Z^2\oplus\mathbb Z/2\) em M2/M3. Essa auditoria independente reforça a base usada pela dualidade de Poincaré, mas não substitui a construção das diferenciais da sequência espectral.

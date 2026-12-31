@@ -792,3 +792,8 @@ A passagem das avaliações finitas para o complexo bar global produziu uma fór
 ## 31/12/2026 — AH.7.525-C15: as classes de Bockstein não são apenas fórmulas
 
 A etapa anterior havia produzido cociclos globais; agora certificamos que as suas reduções módulo dois realmente representam classes não nulas e independentes nas direções detectadas pelos ciclos Tor explícitos. A identidade \(2b_\\chi=\\delta\\tilde\\chi\) explica a origem do caráter de 2-tor da classe integral, enquanto as avaliações não nulas impedem que a redução seja um cobordo. Os postos obtidos são 2, 1 e 1 para M1, M2 e M3. Ainda não sabemos se essas classes completam o grupo de cohomologia: as direções restantes exigem representantes próprios, vindos da filtragem de Cartan–Leray. A investigação mantém, assim, separadas a existência de classes e a prova de que elas formam uma base.
+
+
+## 31/12/2026 — AH.7.526-C15: a parte que falta em H²
+
+A comparação com a UCT cohomológica tornou a lacuna dimensional transparente. As classes de Bockstein já detectadas ocupam toda a parcela Ext: duas dimensões em M1 e uma em cada M2 e M3. O restante de H² tem dimensões quatro, três e três e corresponde à parcela Hom(H₂ integral, F₂). Assim, a próxima busca não deve insistir em obter mais classes da mesma origem: precisa produzir cociclos que detectem funcionais sobre a homologia integral. A contabilidade está fechada; a construção explícita desses representantes ainda não.

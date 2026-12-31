@@ -553,3 +553,8 @@ A AH.7.478-C15 organiza a informação já obtida em uma sequência exata: a tor
 ## 57. A relação afim isolada não detecta o produto (31/12/2026)
 
 Na AH.7.479, a relação \(g^2=T(a_i)\) foi isolada e examinada. Ela gera apenas um subgrupo cíclico infinito, não duas direções independentes. Além disso, em cada modelo uma das classes de grau um se anula nesse subgrupo. O produto cup, portanto, restringe-se a zero. O resultado delimita o que a relação afim pode oferecer: para encontrar a componente torsional, será indispensável combinar essa relação com as demais direções de translação no cálculo global.
+
+
+## 58. Uma segunda direção fixa torna o produto visível (31/12/2026)
+
+A AH.7.480 acrescenta ao gerador afim uma direção de translação fixa independente. O subgrupo resultante é \(\mathbb Z^2\), e o produto cup é avaliado por um determinante. Os valores \(1,-2,2\) mostram que o produto não desaparece nessas restrições. O caso M3 também exigiu corrigir o sinal da avaliação da segunda classe no gerador afim: \(q=-1\). A componente torsional global, contudo, ainda não está identificada.

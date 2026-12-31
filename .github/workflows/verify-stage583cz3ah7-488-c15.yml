@@ -1,0 +1,23 @@
+name: Verify AH.7.488 homological d2 affine cap
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "verificadores/ah7488_c15_homological_d2_affine_cap.py"
+      - ".github/workflows/verify-stage583cz3ah7-488-c15.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  homological-d2-affine-cap:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Verify integral affine cap differential
+        run: python verificadores/ah7488_c15_homological_d2_affine_cap.py

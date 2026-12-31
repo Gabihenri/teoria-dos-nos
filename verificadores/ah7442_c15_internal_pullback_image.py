@@ -74,8 +74,8 @@ def main():
     assert pow25(s, 3) == one25 and s != one25
     eta2_25 = add25((2,), add25(s, inv25(s)))
     eta4_25 = mul25(
-        add25(add25(one25, s), s2),
-        add25(add25(one25, inv25(s)), inv25(s2)),
+        add25(add25(add25(one25, s), s2), pow25(s, 3)),
+        add25(add25(add25(one25, inv25(s)), inv25(s2)), inv25(pow25(s, 3))),
     )
     u5_25 = add25(
         one25,

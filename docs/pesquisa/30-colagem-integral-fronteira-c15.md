@@ -142,3 +142,16 @@ Pelo teorema de Higman para grupos abelianos finitos, toda unidade de ordem fini
 A etapa AH.7.432 estabelece, portanto, a não trivialidade e a infinitude da torção residual do mapa candidato. Ainda não fornece suas coordenadas numa base integral explícita de \(\operatorname{Wh}(C_{15})\), nem encerra a comparação de todos os mapas geométricos admissíveis.
 
 **Referência:** G. Higman, “The Units of Group-Rings”, *Proceedings of the London Mathematical Society* (2) 46 (1940), 231–248, Teorema 3, https://webhomes.maths.ed.ac.uk/~v1ranick/papers/higman.pdf.
+
+
+## 30.11. Posto do grupo de Whitehead e suporte da classe residual
+
+Pela fórmula de Bass, \(\operatorname{rank}\operatorname{Wh}(C_{15})=r(C_{15})-q(C_{15})=8-4=4\). Para grupos cíclicos finitos, o grupo de Whitehead é livre de torção; portanto \(\operatorname{Wh}(C_{15})\cong\mathbb Z^4\).
+
+A unidade residual \(F=F_3^{(4)}\) satisfaz, para \(d=3,5,15\), \(F(\zeta_d)=F_1(\zeta_d)^2\). As avaliações exatas dão \(F(\zeta_3)=1\) e \(F(\zeta_5)=\zeta_5^3\), uma raiz da unidade. Assim, após o quociente por unidades triviais, a contribuição não trivial está no componente de condutor 15.
+
+Nas quatro classes de embeddings representadas por \(k=1,2,4,7\), o vetor de logaritmos é definido por \(2\log|1+\zeta_{15}^k+\zeta_{15}^{2k}+\zeta_{15}^{3k}|\). A avaliação numérica fornece aproximadamente \((2.547555038879108,1.788192414233886,-2.547555038879108,-1.788192414233886)\), cuja soma é zero. Esses valores localizam a classe no espaço real de dimensão 3 do campo real de condutor 15, mas não são coordenadas inteiras.
+
+Portanto, a busca de coordenadas pode ser concentrada no reticulado integral de unidades do componente de condutor 15. A direção livre proveniente do condutor 5 tem coordenada zero para esta classe. Permanecem em aberto a construção de uma base integral explícita, sua matriz de regulador e as três coordenadas inteiras da torção.
+
+**Referências:** W. Lück, *The Projective Class Group and the Whitehead Group*, Remark 5.19, https://webhomes.maths.ed.ac.uk/~v1ranick/papers/owsem.pdf; *A Basic Introduction to Surgery Theory*, Example 8.8, https://webhomes.maths.ed.ac.uk/~v1ranick/books/surgery.pdf.

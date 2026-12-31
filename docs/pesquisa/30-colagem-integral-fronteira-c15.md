@@ -987,3 +987,18 @@ Todas são simétricas. Elas mostram que produtos cup não nulos são detectados
 Combinando seis ciclos de comutadores bar e os ciclos Tor da AH.516, avaliamos todos os produtos de pares de caracteres da base AH.514. A eliminação gaussiana sobre \(\mathbb F_2\) dá postos 5, 2 e 2 para M1, M2 e M3. As dimensões UCT de \(H_2(F_2)\) são 6, 4 e 4. Logo, os produtos \(H^1\smile H^1\) não separam todas as dimensões: há direções que não são detectadas por esse emparelhamento. Linhas de avaliação nulas não provam que os ciclos correspondentes sejam nulos; podem representar classes não detectadas por produtos de grau um.
 
 **Conclusão:** a AH.517 não fornece uma base completa de \(H_2(F_2)\). É necessário construir cociclos de grau dois independentes ou usar operações adicionais para detectar as dimensões restantes. Verificador: \`verificadores/ah7517_c15_joint_cup_pairing_rank.py\`.
+
+
+## 30.85. Obstruções explícitas de Bockstein nos reladores (AH.7.518-C15)
+
+Para cada caráter \(\chi=(\mu,e)\in H^1(\Gamma_i;\mathbb F_2)\), levantamos os valores dos geradores para \(0,1\in\mathbb Z\). Nos reladores de conjugação e no relator quadrático, as somas são \(\Delta_j=\mu(e_j)-\mu(H_ie_j)\) e \(\Delta_5=2e-\mu(a_i)\). Todas são pares; \(\Delta_j/2\bmod2\) fornece a obstrução de Bockstein no 2-esqueleto da apresentação.
+
+Na ordem AH.514, as matrizes obtidas são
+\[
+M1:\begin{pmatrix}0&0&0&0&1\\0&0&0&0&0\\1&0&0&0&0\\0&1&0&0&0\end{pmatrix},\quad
+M2:\begin{pmatrix}1&0&0&0&0\\0&0&0&0&1\\0&0&0&1&0\end{pmatrix},
+\]
+\[
+M3:\begin{pmatrix}1&0&0&1&0\\1&0&0&1&1\\0&0&0&1&0\end{pmatrix}.
+\]
+Essas matrizes são dados cochain-level nos reladores, não coordenadas globais de \(Sq^1\) em uma base de \(H^2\). A identificação global requer um complexo celular/bar completo e o mapa de comparação. Verificador: \`verificadores/ah7518_c15_bockstein_relator_obstruction.py\`.

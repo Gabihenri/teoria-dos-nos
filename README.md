@@ -279,3 +279,6 @@ O quociente \(W_i=H^1(F_2)/\operatorname{im}H^1(\mathbb Z)\) é útil para conta
 
 
 **AH.7.525-C15 (31/12/2026):** certificou-se a identidade cochain-level \(2b_\\chi=\\delta\\tilde\\chi\) e a não trivialidade/independência das reduções módulo dois detectadas nos ciclos UCT-Tor: posto 2 em M1 e posto 1 em M2/M3. Isso não prova geração de todo \(H^2(\\Gamma;\\mathbb F_2)\). [Etapa AH.525](diario_de_pesquisa/etapa-583cz3ah7-525-c15-bockstein-class-independence-2026-12-31.md).
+
+
+**AH.7.526-C15 (31/12/2026):** a UCT cohomológica mostra que a imagem de Bockstein certificada em AH.525 satura o termo \(\\operatorname{Ext}(H_1,\\mathbb F_2)\), de dimensões 2, 1 e 1. O quociente restante tem dimensões 4, 3 e 3 e é identificado pela UCT com \(\\operatorname{Hom}(H_2,\\mathbb F_2)\). Ainda faltam representantes explícitos de cociclos para esse quociente. [Etapa AH.526](diario_de_pesquisa/etapa-583cz3ah7-526-c15-cohomology-uct-bockstein-exact-sequence-2026-12-31.md).

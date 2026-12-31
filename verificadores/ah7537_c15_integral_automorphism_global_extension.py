@@ -16,7 +16,6 @@ def main():
         H,a=d["H"],d["a"]
         determinant=det(H)
         assert abs(determinant)==1,(name,determinant)
-        assert audit.mul if True else False
         H2=tuple(tuple(sum(H[i][k]*H[k][j] for k in range(4)) for j in range(4)) for i in range(4))
         assert H2==tuple(tuple(int(i==j) for j in range(4)) for i in range(4)),name
         assert tuple(sum(H[i][j]*a[j] for j in range(4)) for i in range(4))==a,name

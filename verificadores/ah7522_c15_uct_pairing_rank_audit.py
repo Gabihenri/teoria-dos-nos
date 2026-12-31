@@ -46,7 +46,7 @@ def main():
         assert rank <= expected
         assert len(rows) == 6 + len(data["torsion"])
 
-    print("PASS: exact rank audit of six explicit cycles against UCT dimensions.")
+    print("PASS: exact rank audit of six commutator cycles plus UCT-Tor cycles against UCT dimensions.")
     print("No full H2 basis is asserted unless the pairing rank reaches the UCT dimension.")
     uct.main()
 

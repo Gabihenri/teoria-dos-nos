@@ -258,3 +258,6 @@ O quociente \(W_i=H^1(F_2)/\operatorname{im}H^1(\mathbb Z)\) é útil para conta
 
 
 **AH.7.518-C15 (31/12/2026):** foram calculadas matrizes explícitas de obstrução de Bockstein para os cinco reladores afins, na base de caracteres de AH.514. São dados no 2-esqueleto da apresentação; não substituem a identificação global de \(Sq^1\).
+
+
+**AH.7.519-C15 (31/12/2026):** os três quocientes afins são \(K(\Gamma_i,1)\) por sua estrutura de Bieberbach. O complexo bar normalizado calcula a cohomologia global e o produto cup; ainda falta uma base certificada de \(H_2(M_i;\mathbb F_2)\).

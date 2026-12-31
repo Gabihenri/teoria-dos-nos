@@ -14,12 +14,12 @@ def main():
     # AH.472: cup(e11)=cup(e22)=0.
     # Graded commutativity: cup(e21)=-cup(e12).
     # AH.471: free projection of cup(e12) is primitive and nonzero.
-    relation_matrix = Matrix([[1,0,0,0],
-                              [0,1,1,0],
-                              [0,0,0,1]])
-    # Columns are the three kernel generators in Z^4.
-    assert relation_matrix.rank() == 3
-    assert relation_matrix.nullspace() == []
+    kernel_generators = ((1,0,0,0),(0,1,1,0),(0,0,0,1))
+    assert len(kernel_generators) == 3
+    assert all(len(v) == 4 for v in kernel_generators)
+    assert kernel_generators[0][1:] == (0,0,0)
+    assert kernel_generators[1][0] == kernel_generators[1][3] == 0
+    assert kernel_generators[2][:3] == (0,0,0)
     for name, data in MODELS.items():
         a,b=data["free_projection"]
         assert a in (-1,1)

@@ -89,3 +89,5 @@
 - [Etapa AH.7.491-C15 — abelianização independente da apresentação afim — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-491-c15-affine-abelianization-2026-12-31.md) — SNF da apresentação cristalográfica com a relação \(2g=T(a_i)\).
 
 - [Etapa AH.7.492-C15 — classificação algébrica da extensão final de \(H_2\) — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-492-c15-h2-extension-classification-2026-12-31.md) — enumeração Smith das classes em \(\operatorname{Ext}^1(\mathbb Z/2,A)\).
+
+- [Etapa AH.7.494-C15 — ação matricial explícita de automorfismos nas extensões — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-494-c15-explicit-aut-action-2026-12-31.md) — ação em blocos e enumeração das três órbitas.

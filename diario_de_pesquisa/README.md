@@ -1107,3 +1107,7 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa 583-CZ.3-AH.7.403 — Cálculo da torção Whitehead da equivalência L(7,1) → L(7,2) — 31/12/2026](etapa-583cz3ah7-403-calculo-torcao-whitehead-lens7-2026-12-31.md) — reduz o cone Davis–Kirk por três cancelamentos unitários ao complexo elementar com diferencial F₃; obtém τ(f)=α²β, coordenadas (2,1) na base (η₁,η₂) de Wh(C₇); verificações exatas executadas localmente.
 
 - [Etapa 583-CZ.3-AH.7.404 — Segundo multiplicador admissível e invariância da classe calculada — 31/12/2026](etapa-583cz3ah7-404-segundo-multiplicador-lens-torcao-2026-12-31.md) — estuda a escolha a=5, constrói F₁ e F₃, verifica as equações de cadeia e encontra a mesma classe τ=α²β, coordenadas (2,1), que no caso a=2. Generalização permanece aberta.
+
+- [Etapa 583-CZ.3-AH.7.405 — construção dos mapas celulares candidatos para L(15,1) → L(15,1) — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-405-construcao-mapas-lens15-multiplicadores-2026-12-31.md) — constrói os representantes a=1 e a=4; verifica as equações de cadeia, augmentações e unidades integrais residuais. A comparação das classes em Wh(C15) e a extração completa da torção permanecem abertas.
+
+- Verificador [torcao_whitehead_lens_15.py](../simulacoes/torcao_whitehead_lens_15.py) — checagens exatas em Z[C15] para os mapas candidatos a=1 e a=4; script criado, execução local ainda não homologada.

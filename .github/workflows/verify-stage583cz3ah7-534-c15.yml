@@ -1,0 +1,20 @@
+name: Verify AH.7.534-C15 canonical orbit representatives
+on:
+  push:
+    branches: [main]
+    paths:
+      - "verificadores/ah7534_c15_canonical_orbit_representatives.py"
+      - ".github/workflows/verify-stage583cz3ah7-534-c15.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  canonical-representatives:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Verify canonical representatives and stabilizers
+        run: python verificadores/ah7534_c15_canonical_orbit_representatives.py

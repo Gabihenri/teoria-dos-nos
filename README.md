@@ -66,3 +66,6 @@ A publicação acompanha o repositório científico e organiza uma possível obr
 
 
 **Atualização AH.7.445-C15 (31/12/2026):** os reticulados das etapas AH.7.440–441 foram reexpressos na base real integral corrigida (ξ₂,ξ₄,u₅). Na subfamília com expoentes pares A,B, a condição é C+A≡0 (mod 8), e o subreticulado certificado tem índice 32 na rede corrigida. Expoentes ímpares de ξ₂ ou ξ₄ ainda não foram classificados; este índice não é o índice total de levantamentos. Registro: [AH.7.445-C15](diario_de_pesquisa/etapa-583cz3ah7-445-c15-reticulado-na-base-real-corrigida-2026-12-31.md).
+
+
+**Atualização AH.7.447-C15 (31/12/2026):** comparação das quatro autoaplicações de grau +1 de L(15,1): τ₁=τ₁₄=0 e τ₄=τ₁₁=(0,−2,0,3) na base integral de Wh(C₁₅). As órbitas {1,14} e {4,11} têm torções distintas. [Registro AH.7.447-C15](diario_de_pesquisa/etapa-583cz3ah7-447-c15-comparacao-torcoes-multiplicadores-2026-12-31.md).

@@ -609,7 +609,7 @@ A AH.489 usa a classe afim não nula para calcular \(d_2:E^2_{3,0}\to E^2_{1,1}\
 
 ## 68. Poincaré como restrição, não como cálculo de diferenciais (31/12/2026)
 
-A AH.490 compara a torção de (H_1), obtida independentemente por abelianização, com a torção exigida em (H_2) por UCT e dualidade. Os tipos coincidem com a torção do termo candidato (E^3_{0,2}), mas isso não determina (E^infty): uma diferencial posterior pode reduzir esse termo e a extensão final pode absorver um quociente finito na rede livre. Assim, a dualidade fornece uma condição de consistência, não uma prova de anulação de (d_3), nem uma refutação automática da hipótese condicional AH.489.
+A AH.490 compara a torção de (H_1), obtida independentemente por abelianização, com a torção exigida em (H_2) por UCT e dualidade. Os tipos coincidem com a torção do termo candidato (E^3_{0,2}), mas isso não determina (E^\infty): uma diferencial posterior pode reduzir esse termo e a extensão final pode absorver um quociente finito na rede livre. Assim, a dualidade não calcula (d_3) nem decide a hipótese condicional AH.489.
 
 ## 69. A abelianização confirma a torção de \(H_1\) (31/12/2026)
 
@@ -619,3 +619,8 @@ A AH.491 recalcula \(H_1\) diretamente da apresentação cristalográfica. As re
 ## 70. A extensão final precisa acoplar-se à parte livre (31/12/2026)
 
 A AH.492 classifica por Smith as extensões de \(\mathbb Z/2\) por \(\mathbb Z^2\oplus(\mathbb Z/2)^r\). A torção total permanece igual à torção do subgrupo inicial precisamente quando a classe de extensão tem projeção não nula na parte livre módulo dois. Essa é uma restrição útil imposta pela dualidade e UCT, mas ainda não identifica a classe efetivamente realizada pela variedade.
+
+
+## 71. Órbitas das extensões finais (31/12/2026)
+
+A AH.493 classifica as classes de \(\operatorname{Ext}^1(\mathbb Z/2,A)\) sob automorfismos de \(A=\mathbb Z^2\oplus(\mathbb Z/2)^r\). Há três tipos: acoplamento à parte livre, acoplamento apenas à torção e extensão cindida. A contagem é \(6,1,1\) para \(r=1\) e \(12,3,1\) para \(r=2\). A classificação descreve os grupos médios abstratos, mas ainda não determina a extensão geométrica realizada por cada quociente afim.

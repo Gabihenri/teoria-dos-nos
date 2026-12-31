@@ -96,3 +96,5 @@ A publicação acompanha o repositório científico e organiza uma possível obr
 
 **AH.7.456-C15 (31/12/2026):** o anel de cohomologia racional das três variedades planas é Λ_Q(x,y) ⊗ Q[z]/(z²), com graus 1,1,2. Os três anéis racionais são isomorfos; o anel integral completo permanece em aberto. Verificador: verificadores/ah7456_c15_rational_cohomology_ring.py.
 
+**AH.7.457-C15 (31/12/2026):** as três variedades foram descritas como quocientes livres de T⁴ por involuções afins; a página E2 de Cartan–Leray foi calculada exatamente. Diferenciais e anel integral permanecem em aberto. Verificador: verificadores/ah7457_c15_cartan_leray_e2.py.
+

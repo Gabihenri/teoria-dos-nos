@@ -536,3 +536,28 @@ v=(I-M)(0,-1,0,0),
 sua classe em \(H^1\) é zero. Isso não anula a torção individual \(v\), que permanece um elemento não nulo de ordem infinita no reticulado de Whitehead; apenas mostra que o cociclo da família de multiplicadores é um cobordo. A classe não trivial de \(H^1\) é representada por \(p_0\), cuja paridade não pode ser obtida de \((I-M)L\).
 
 O resultado é restrito ao grupo e à representação explicitados. A realização geométrica da classe cohomológica não trivial não foi demonstrada. Verificador: \`verificadores/ah7450_c15_whitehead_h1.py\`.
+
+
+## 30.20. Invariantes, coinvariantes e cohomologia em grau dois
+
+A AH.7.451-C15 amplia o cálculo cohomológico da AH.7.450-C15 para a ação de \(G=\{1,4,11,14\}\) em \(L=\operatorname{Wh}(C_{15})\cong\mathbb Z^4\). Com \(M=M_4=M_{11}\), os invariantes são
+\[
+L^G=\ker(M-I)=\langle e_3,e_4\rangle\cong\mathbb Z^2.
+\]
+A imagem de \(M-I\) é \(\langle2p,q\rangle\), onde \(p=(1,0,-1,0)\), \(q=(0,2,0,-3)\) geram um sub-reticulado primitivo. Logo os coinvariantes são
+\[
+L_G=L/(M-I)L\cong\mathbb Z^2\oplus\mathbb Z/2.
+\]
+
+Para \(H^2\), a resolução periódica tensorial de \(C_2\times C_2\) produz 2-cociclos parametrizados por seis inteiros \((m,n,a_3,a_4,c_3,c_4)\). Os cobordos eliminam integralmente \(n,c_4\) e as paridades de \(m,a_3,a_4,c_3\) permanecem independentes. Assim
+\[
+\boxed{H^2(G,L)\cong(\mathbb Z/2)^4.}
+\]
+Em conjunto com AH.7.450-C15:
+\[
+H^0(G,L)\cong\mathbb Z^2,\quad
+H^1(G,L)\cong\mathbb Z/2,\quad
+H^2(G,L)\cong(\mathbb Z/2)^4,\quad
+L_G\cong\mathbb Z^2\oplus\mathbb Z/2.
+\]
+Esses são resultados algébricos da representação calculada; não provam a realização geométrica das classes de cohomologia. Verificador: \`verificadores/ah7451_c15_whitehead_cohomology.py\`.

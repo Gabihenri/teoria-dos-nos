@@ -145,3 +145,5 @@ A publicação acompanha o repositório científico e organiza uma possível obr
 **AH.7.479-C15 (31/12/2026):** a restrição do produto cup ao subgrupo afim \(\langle g\rangle\cong\mathbb Z\) é zero nos três modelos; a relação \(g^2=T(a_i)\), isoladamente, não detecta a componente torsional global.
 
 **AH.7.480-C15 (31/12/2026):** o produto cup restringe-se a subgrupos abelianos de posto dois com avaliações M1 \(1\), M2 \(-2\), M3 \(2\). A etapa também corrige \(q=-1\) no modelo M3 da AH.479.
+
+**AH.7.481-C15 (31/12/2026):** na rede integral completa de vetores fixos, o funcional de restrição do cup tem coordenadas (0,1), (0,−2), (0,2) em M1, M2, M3. As imagens são \(\mathbb Z,2\mathbb Z,2\mathbb Z\); a componente torsional global permanece aberta.

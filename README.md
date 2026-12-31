@@ -173,3 +173,6 @@ A publicação acompanha o repositório científico e organiza uma possível obr
 
 
 **AH.7.493-C15 (31/12/2026):** as classes de extensões sob \(\operatorname{Aut}(A)\) dividem-se em três órbitas: acoplamento à parte livre, acoplamento apenas à torção e extensão cindida. Os tamanhos são \(6,1,1\) para \(r=1\) e \(12,3,1\) para \(r=2\). A CI 53048711636 foi aprovada. A classe geométrica efetiva continua em aberto.
+
+
+**AH.7.494-C15 (31/12/2026):** ação matricial explícita \((x,e)\mapsto(Px,Qe+Cx)\) de \(GL_2(\mathbb F_2)\), \(GL_r(\mathbb F_2)\) e \(M_{r\times2}(\mathbb F_2)\) sobre as classes de extensão. Enumeração das órbitas confirmará os tamanhos AH.493; classe geométrica efetiva ainda aberta.

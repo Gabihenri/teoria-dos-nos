@@ -1,0 +1,23 @@
+name: Verify AH.7.477 translation restriction
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "verificadores/ah7477_c15_translation_restriction.py"
+      - ".github/workflows/verify-stage583cz3ah7-477-c15.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  translation-restriction:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Verify translation restriction
+        run: python verificadores/ah7477_c15_translation_restriction.py

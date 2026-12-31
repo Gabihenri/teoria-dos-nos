@@ -686,3 +686,13 @@ H_1(M_1;\mathbb Z)=\mathbb Z^2\oplus(\mathbb Z/2)^2,\quad
 H_1(M_2;\mathbb Z)=H_1(M_3;\mathbb Z)=\mathbb Z^2\oplus\mathbb Z/2.
 \]
 A dualidade de Poincaré e o teorema dos coeficientes universais dão \(H_0=H_4=\mathbb Z\), \(H_3=\mathbb Z^2\) e \(H_2=\mathbb Z^2\oplus\operatorname{Tor}H_1\). Os grupos de cohomologia como grupos abelianos são \(H^0=H^4=\mathbb Z\), \(H^1=\mathbb Z^2\) e \(H^2=H^3=\mathbb Z^2\oplus\operatorname{Tor}H_1\). Os produtos cup e o anel de cohomologia não foram calculados. A torção integral distingue a primeira variedade das outras duas; a segunda e a terceira continuam separadas pelo índice integral de holonomia \(1,2,6\) da AH.7.454-C15. Verificador: \`verificadores/ah7455_c15_flat_manifold_topology.py\`.
+
+
+## 30.25. Anel de cohomologia racional (AH.7.456-C15)
+
+As três variedades planas têm holonomia efetiva \(C_2\), com duas direções fixas e duas anti-fixas. A cohomologia racional é o subanel de invariantes da álgebra exterior dos covetores da rede de translações. Escolhendo \(x,y\) nas direções fixas e \(u,v\) nas anti-fixas, os invariantes são gerados por \(x,y,z=u\wedge v\), com \(|x|=|y|=1\), \(|z|=2\) e \(z^2=0\). Assim,
+\[
+H^*(M_i;\mathbb Q)\cong
+\Lambda_{\mathbb Q}(x,y)\otimes\mathbb Q[z]/(z^2).
+\]
+Uma base graduada é \(1\); \(x,y\); \(xy,z\); \(xz,yz\); \(xyz\). Os três anéis racionais são isomorfos. O cálculo não determina produtos envolvendo torção nem o anel integral completo; estes permanecem abertos. Verificador: \`verificadores/ah7456_c15_rational_cohomology_ring.py\`.

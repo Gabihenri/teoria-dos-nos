@@ -170,3 +170,8 @@ A nova direção é \(g_2=(0,1,4)\): permite um expoente ímpar de \(\xi_4\), de
 - **Em aberto:** a direção não real \(\lambda\), o reticulado completo de unidades de \(\mathcal O_{15}\), as colagens globais que determinam a imagem de \(K_1(R)\), e as coordenadas de \([F_3^{(4)}]^{-1}\) numa base integral de \(\operatorname{Wh}(C_{15})\).
 
 Não se faz alegação de originalidade ou prioridade.
+
+
+## Nota de continuidade — AH.7.446-C15
+
+A ressalva desta etapa sobre as coordenadas de Whitehead foi superada pela AH.7.446-C15, que combinou o reticulado real aqui determinado com o pullback externo e a unidade \(\lambda\), construiu uma base integral \((V_1,V_2,V_3,V_4)\) de \(\operatorname{Wh}(C_{15})\) e obteve \([F_3^{(4)}]=(0,2,0,-3)\). O resultado AH.7.445 continua válido para a subfamília real normalizada e é um dos insumos da classificação global.

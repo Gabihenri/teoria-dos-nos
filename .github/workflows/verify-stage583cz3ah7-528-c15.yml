@@ -1,0 +1,25 @@
+name: Verify AH.7.528-C15 cup-product scope audit
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "verificadores/ah7528_c15_cup_product_scope_audit.py"
+      - "verificadores/ah7527_c15_explicit_cup_product_subspace.py"
+      - "verificadores/ah7516_c15_bar_tor_cycles.py"
+      - ".github/workflows/verify-stage583cz3ah7-528-c15.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  scope-audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Verify cup-product scope and rank gaps
+        run: python verificadores/ah7528_c15_cup_product_scope_audit.py

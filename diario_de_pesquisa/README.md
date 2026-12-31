@@ -1070,3 +1070,6 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - CI AC concluída e certificado inspecionado: run 49768698463, artifact 16983948438, SHA-256 219e8a71957b06802b22c3d0866ed6b36674a3db9ecd0dc25d3d00bb4d734b04. 25/25 assinaturas com par C8 único; 35.294 componentes reconciliados. Homologação computacional, não prova universal.
 
 - Contraexemplo: em um C8 bipartido isolado com sete rótulos 1 e um rótulo 2 em F5*, o único ciclo tem holonomia 2, logo C8_{1,4}=0 e C8_{2,3}=1. A dominância não vale para grafos rotulados arbitrários; requer hipóteses específicas da matriz.
+
+
+- [Etapa 583-CZ.3-AH.7.395 — Correção da análise integral do cone e estado da torção de Whitehead — 31/12/2026](etapa-583cz3ah7-395-correcao-cone-whitehead-lens-2026-12-31.md) — corrige a congruência do capítulo 21, demonstra a identificação local de ker(d₂) com J e retira a inferência inválida sobre projetividade; exatidão global, construção geométrica e torção permanecem abertas.

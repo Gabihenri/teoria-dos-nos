@@ -110,3 +110,5 @@
 - [Etapa AH.7.503-C15 — restrições estruturais para \(H^1\times H^2\to H^3\) — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-503-c15-h1-h2-structural-constraints-2026-12-31.md) — determina destinos e restrições de expoente, sem inventar matrizes cup.
 
 - [Etapa AH.7.504-C15 — anulação dos produtos com \(z=x_1\smile x_2\) — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-504-c15-h1-cup-z-vanish-2026-12-31.md) — consequência de associatividade e quadrados nulos.
+
+- [Etapa AH.7.505-C15 — forma de interseção e dualidade de Poincaré — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-505-c15-intersection-form-constraints-2026-12-31.md) — forma livre unimodular com vetor isotrópico primitivo.

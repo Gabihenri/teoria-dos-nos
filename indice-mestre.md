@@ -157,3 +157,6 @@
 
 
 - [Etapa AH.7.525-C15 — não trivialidade e independência das classes de Bockstein — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-525-c15-bockstein-class-independence-2026-12-31.md) — identidade \(2b_\\chi=\\delta\\tilde\\chi\), avaliações não nulas e postos 2, 1, 1.
+
+
+- [Etapa AH.7.526-C15 — saturação do termo Ext pela imagem de Bockstein — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-526-c15-cohomology-uct-bockstein-exact-sequence-2026-12-31.md) — UCT cohomológica, dimensões Ext 2/1/1 e Hom 4/3/3.

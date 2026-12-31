@@ -1174,3 +1174,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [AH.7.445-C15 — reticulado de levantamentos na base real corrigida — 31/12/2026](etapa-583cz3ah7-445-c15-reticulado-na-base-real-corrigida-2026-12-31.md) — corrige a expressão do reticulado ajustado para a base integral (ξ₂,ξ₄,u₅): subreticulado par de índice 32; expoentes ímpares ainda não classificados.
 
 - [Etapa AH.7.447-C15 — comparação das torções nas duas órbitas de multiplicadores — 31/12/2026](etapa-583cz3ah7-447-c15-comparacao-torcoes-multiplicadores-2026-12-31.md) — τ₁=τ₁₄=0; τ₄=τ₁₁=(0,−2,0,3); distinção das duas órbitas admissíveis.
+
+- [Etapa AH.7.448-C15 — significado topológico da torção nas autoequivalências de L(15,1) — 31/12/2026](etapa-583cz3ah7-448-c15-significado-topologico-torcao-homotopia-simplicidade-2026-12-31.md) — interpreta a torção como obstrução à simplicidade: órbita {1,14} simples/homeomórfica; órbita {4,11} não simples e sem representante homeomorfismo.

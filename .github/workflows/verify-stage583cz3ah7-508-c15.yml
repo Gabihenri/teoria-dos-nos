@@ -1,0 +1,23 @@
+name: Verify AH.7.508 Sq1 Bockstein ranks
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "verificadores/ah7508_c15_sq1_bockstein.py"
+      - ".github/workflows/verify-stage583cz3ah7-508-c15.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  sq1-bockstein:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Verify Sq1 ranks from Bockstein data
+        run: python verificadores/ah7508_c15_sq1_bockstein.py

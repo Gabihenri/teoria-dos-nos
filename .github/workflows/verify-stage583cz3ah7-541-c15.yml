@@ -16,5 +16,5 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.x"
-      - name: Verify fixed-section stabilizer
+      - name: Execute fixed-section stabilizer audit
         run: python verificadores/ah7541_c15_fixed_section_stabilizer.py

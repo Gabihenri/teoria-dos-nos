@@ -134,8 +134,8 @@ def finite_field(modulus, prime):
 def verify_residues():
     add25, mul25, pow25, one25 = finite_field((1, 1, 1), 5)
     s = (0, 1)
-    zeta30_d = (4, 4)  # -s^2
-    xi2_d = mul25((4, 1), add25(one25, s))  # -s(1+s)=1
+    zeta30_d = (1, 1)  # -s^2
+    xi2_d = mul25((0, 4), add25(one25, s))  # -s(1+s)=1
     xi4_d = mul25((4, 0), add25(add25(add25(one25, s), pow25(s, 2)), pow25(s, 3)))
     u5_d = add25(one25, add25(pow25(s, 3), pow25(s, 3)))
     assert zeta30_d == (4, 4)

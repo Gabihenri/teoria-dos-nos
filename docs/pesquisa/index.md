@@ -31,6 +31,8 @@ A passagem de um nível ao seguinte exige um teorema ou uma construção explici
 - [Cálculo independente por Fox](14-calculo-fox-trevo.md): apresentação Wirtinger, derivadas de Fox, ideal de Alexander e auditoria cruzada com a matriz de Seifert.
 - [Estrutura do grupo do trevo](15-estrutura-grupo-trevo.md): forma \(a^2=b^3\), elemento central infinito, quociente \(C_2*C_3\) e abelianização.
 
+- [Periferia do complemento do trevo](16-periferia-complemento-trevo.md): meridiano, longitude preferida, fibra regular e inclinações de Dehn.
+
 ## Corpus técnico
 
 - [Fundamentos](../fundamentos/README.md): definições e resultados estruturantes, incluindo duas abordagens ao teorema de Reidemeister.

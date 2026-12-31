@@ -1153,3 +1153,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa 583-CZ.3-AH.7.436 — base integral das unidades reais em condutor 15 — 31/12/2026](etapa-583cz3ah7-436-base-integral-unidades-reais-c15-2026-12-31.md) — a lista completa de Sinnott reduz-se a −1,η₂,η₄,u₅; com índice 1 e independência intervalar, as três unidades formam base integral módulo torção. As coordenadas em Wh(C₁₅) permanecem abertas.
 
 - [Etapa 583-CZ.3-AH.7.435 — certificação intervalar da base de unidades reais de condutor 15 — 31/12/2026](etapa-583cz3ah7-435-certificacao-intervalar-base-unidades-reais-c15-2026-12-31.md) — determinante logarítmico certificado em intervalo estritamente negativo; (η₂,η₄,u₅) é base de E(K⁺)/{±1}. A colagem integral para Wh(C₁₅) continua pendente.
+
+- [Etapa 583-CZ.3-AH.7.437 — fatoração ciclotômica da unidade residual e identificação da direção real — 31/12/2026](etapa-583cz3ah7-437-fatoracao-ciclotomica-torcao-c15-2026-12-31.md) — identidade exata F(ζ₁₅)=ζ₁₅³η₄; avaliações nos condutores 3 e 5 são raízes da unidade. Coordenada real (0,1,0) apenas no componente de condutor 15; colagens globais ainda pendentes.

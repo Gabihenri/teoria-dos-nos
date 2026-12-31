@@ -74,7 +74,7 @@ Assim, a obstrução às direções puras não elimina as combinações mistas: 
 \[
 (0,1,0),\quad(4,0,0),\quad(2,0,4)
 \]
-tem índice 8 em \(\mathbb Z^3\), pois o determinante da matriz formada por esses vetores é de valor absoluto 16? **Correção de cálculo:** no plano \((a,c)\), os vetores \((4,0)\) e \((2,4)\) têm determinante 16; incluindo a direção independente \(b\), o índice é 16. Portanto, o subgrupo explícito demonstrado tem índice 16 no reticulado de expoentes \(\mathbb Z^3\).
+tem índice 16 em \(\mathbb Z^3\): o determinante da matriz com esses vetores como colunas tem valor absoluto 16. Portanto, demonstramos um subreticulado de índice 16 de combinações com levantamentos unitários.
 
 Não afirmamos que este subgrupo seja o conjunto completo de combinações que admitem levantamento. Tampouco afirmamos que as três classes formem uma base de \(\operatorname{Wh}(C_{15})\): é necessário calcular suas relações globais, o quociente por unidades triviais e o índice no grupo de Whitehead.
 

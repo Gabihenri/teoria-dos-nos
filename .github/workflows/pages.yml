@@ -41,6 +41,8 @@ jobs:
           test -s site/pesquisa/05-no-trivial-e-enlace-de-hopf/index.html
           test -s site/pesquisa/06-poder-de-distincao-e-limites-dos-invariantes/index.html
           test -s site/pesquisa/07-cirurgias-dehn-trevo-geometria-seifert/index.html
+          test -s site/pesquisa/08-nos-toroidais-parametrizacao-superficies-seifert/index.html
+          test -s site/simulacoes/nos_toroidais_3d.py
           test -s site/simulacoes/trevo_toroidal_3d.py
           test -d site/diario_de_pesquisa
           test -d site/fundamentos

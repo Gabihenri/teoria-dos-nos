@@ -314,3 +314,5 @@ O quociente \(W_i=H^1(F_2)/\operatorname{im}H^1(\mathbb Z)\) é útil para conta
 **Atualização AH.7.538-C15 (31/12/2026):** auditadas a ação quadrada \(\varphi^2=\operatorname{Inn}(t^a)\) e a invariância de \(z^qt^a\) para os parâmetros que satisfazem o predicado relacional completo de AH.531. A auditoria anterior AH.537 foi corrigida para não incluir parâmetros incompatíveis.
 
 **Atualização AH.7.539-C15 (31/12/2026):** formulada a construção da extensão por \(C_2\) com fator normalizado \(\alpha(1,1)=u=z^qt^a\). A associatividade para elementos arbitrários decorre das identidades \(\varphi^2=\operatorname{Inn}(u)\) e \(\varphi(u)=u\), verificadas nos parâmetros admissíveis do ansatz.
+
+**Atualização AH.7.540-C15 (31/12/2026):** derivada a transformação não abeliana por mudança de seção: \(u'=x\varphi(x)u\) e \(\varphi'=\operatorname{Inn}(x)\circ\varphi\). O núcleo \(N_c\) é não abeliano; portanto, as órbitas de mudanças de levantamento não são automaticamente classes de \(H^2\) ordinário.

@@ -506,7 +506,7 @@ A contração com a classe de extensão \(a_i=r_i^2\) fornece
 d_2^{0,3}(\omega)=[\iota_{a_i}\omega]\in
 (\Lambda^2T_i^*)^{C_2}/(I+\Lambda^2H_i^T)\Lambda^2T_i^*.
 \]
-As bases integrais de \(E_2^{0,3}\cong\mathbb Z^2\) são \((e_{124},e_{123})\) em \(M_1\) e \((e_{124},e_{134})\) em \(M_2,M_3\), com \(e_{ijk}=e_i^*\wedge e_j^*\wedge e_k^*\). O alvo é \((\mathbb Z/2)^2\) em \(M_1\) e zero em \(M_2,M_3\). Em \(M_1\), as contrações dos dois geradores são \(0\) e \(e_{12}\), sendo a segunda classe não nula de ordem dois. Logo a imagem é \(\mathbb Z/2\) e o núcleo tem índice dois. Em \(M_2,M_3\), \(d_2^{0,3}=0\). Assim \(E_3^{2,2}\cong\mathbb Z/2\) apenas em \(M_1\). Verificador: \`verificadores/ah7463_c15_d2_03_contraction.py\`.
+As bases integrais de \(E_2^{0,3}\cong\mathbb Z^2\) são \((e_{124},e_{123})\) em \(M_1\) e \((e_{124},e_{134})\) em \(M_2,M_3\), com \(e_{ijk}=e_i^*\wedge e_j^*\wedge e_k^*\). O alvo é \((\mathbb Z/2)^2\) em \(M_1\) e zero em \(M_2,M_3\). Em \(M_1\), as contrações dos dois geradores são \(0\) e \(e_{12}\), sendo a segunda classe não nula de ordem dois. Logo a imagem é \(\mathbb Z/2\) e o núcleo tem índice dois. Em \(M_2,M_3\), \(d_2^{0,3}=0\). O cokernel entrante tem ordem dois em \(M_1\), mas a saída \(d_2^{2,2}\) também precisa ser considerada; a AH.7.468 conclui \(E_3^{2,2}=0\) nos três modelos. Verificador: \`verificadores/ah7463_c15_d2_03_contraction.py\`.
 
 ## 30.33. Diferencial \(d_2^{1,3}\) (AH.7.464-C15)
 

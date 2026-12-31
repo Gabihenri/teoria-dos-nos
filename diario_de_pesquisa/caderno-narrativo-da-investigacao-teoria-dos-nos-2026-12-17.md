@@ -379,3 +379,12 @@ A AH.7.452-C15 transforma as classes abstratas de \(H^2(G,\operatorname{Wh}(C_{1
 As condições de compatibilidade reduzem-se a três equações integrais envolvendo \(M\) e os vetores \(A,B,C\). A família de soluções tem seis parâmetros; mudanças dos levantamentos removem as partes não essenciais, deixando quatro paridades independentes. Cada uma das quatro classes geradoras tem, assim, uma apresentação de extensão compatível.
 
 A realização demonstrada é algébrica, no sentido da classificação de extensões por \(H^2\). Não se deve confundi-la com uma realização topológica: ainda não há uma variedade, um espaço lens ou uma família de autoequivalências construída a partir dessas extensões. A fronteira entre classificação algébrica e realização geométrica permanece explícita.
+
+
+## 33. Três classes de extensão levam a grupos de Bieberbach (31/12/2026)
+
+A AH.7.453-C15 testou as dezesseis classes de \(H^2(G,\operatorname{Wh}(C_{15}))\) quanto à presença de elementos de ordem finita. Como o quociente \(G=C_2\times C_2\) tem três subgrupos cíclicos de ordem dois, bastou examinar os quadrados dos levantamentos de \(r,s,rs\) módulo as imagens de norma correspondentes.
+
+O resultado exato é que somente três classes são livres de torção: os parâmetros de paridade \((m,a_3,a_4,c_3)\) são \((0,0,1,1)\), \((1,1,0,1)\) e \((1,1,1,1)\). As outras treze possuem um elemento de ordem dois. Em cada classe livre de torção, o subgrupo \(T=\langle L,S\rangle\) é abeliano, normal, maximal e isomorfo a \(\mathbb Z^4\), com índice dois. A ação do quociente \(C_2\) é fiel. Portanto, são grupos de Bieberbach de dimensão quatro e grupos fundamentais de variedades compactas planas.
+
+A descoberta fornece uma realização geométrica das extensões como grupos fundamentais de variedades planas, mas não identifica essas variedades com \(L(15,1)\), nem constrói autoequivalências lens. Além disso, as três classes em \(H^2(G,L)\) ainda precisam ser comparadas sob isomorfismos abstratos e equivalências afins; não se conclui que correspondam a três variedades não difeomorfas.

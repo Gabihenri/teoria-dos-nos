@@ -14,9 +14,9 @@ Defina
 \[
 a=xyx,\qquad b=xy.
 \]
-Pela relação de trança \(xyx=yxy\), temos
+Pela relação de trança \(xyx=yxy\), substituímos o segundo fator de \(a^2\):
 \[
-a^2=(xyx)(xyx)=(yxy)(xyx)=xyxyxy=b^3.
+a^2=(xyx)(xyx)=(xyx)(yxy)=xyxyxy=b^3.
 \]
 A transformação é reversível. De fato,
 \[

@@ -114,3 +114,5 @@
 - [Etapa AH.7.505-C15 — forma de interseção e dualidade de Poincaré — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-505-c15-intersection-form-constraints-2026-12-31.md) — forma livre unimodular com vetor isotrópico primitivo.
 
 - [Etapa AH.7.506-C15 — levantamento Spin e forma de interseção par — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-506-c15-spin-lifts-2026-12-31.md) — demonstração de \(w_2=0\), contagem de estruturas spin e forma hiperbólica.
+
+- [Etapa AH.7.507-C15 — estruturas spin como torsor de \(H^1(M;\mathbb F_2)\) — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-507-c15-spin-torsor-2026-12-31.md) — separação entre caracteres de levantamento e diferenças de spin.

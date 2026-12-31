@@ -944,3 +944,13 @@ Na forma normal \((v,\epsilon)\), os caracteres são \(\chi(v,\epsilon)=\mu(v)+\
 - M3: \(X=(1,0,0,1;0)\), \(Y=(1,0,0,1;1)\), \(U=(0,0,0,1;0)\).
 
 Cada par \(\chi,\psi\) define o cociclo normalizado \(c_{\chi,\psi}(g,h)=\chi(g)\psi(h)\), que representa o produto cup. As identidades de grupo e de cociclo foram verificadas em amostras determinísticas de formas normais; a identidade geral decorre da aditividade dos caracteres. Ainda não foram calculadas avaliações numa base de \(H_2(M_i;\mathbb F_2)\), portanto a tabela de multiplicação completa não está determinada. Verificador: \`verificadores/ah7514_c15_explicit_mod2_cocycles.py\`.
+
+
+## 30.82. Testemunhas de meia-relação para a 2-torção de \(H_1\) (AH.7.515-C15)
+
+Na matriz de relações abelianizadas \(B_i=[H_i-I\mid -a_i;0\cdots0\ 2]\), foram encontradas testemunhas inteiras \(B_ic=2z\):
+- M1: \(c=e_1\), \(z=(-1,0,1,0,0)\); \(c=e_2\), \(z=(0,-1,0,3,0)\).
+- M2: \(c=e_4\), \(z=(0,1,0,-1,0)\).
+- M3: \(c=e_1+e_4\), \(z=(-1,1,2,-1,0)\).
+
+A forma de Smith de AH.491 identifica essas classes com os geradores das parcelas de 2-torção de \(H_1\). As identidades \(B_ic=2z\) são verificadas exatamente. Em um complexo celular efetivo, \(\partial c=2z\) faria de \(c\bmod2\) um ciclo representando a parcela \(\operatorname{Tor}(H_1,\mathbb F_2)\) da UCT. Contudo, as testemunhas foram produzidas na apresentação abelianizada; falta construir o mapa de comparação para um complexo celular/bar de \(M_i\). Não são ainda ciclos geométricos certificados e nenhum produto cup foi avaliado neles. Verificador: \`verificadores/ah7515_c15_half_relator_torsion.py\`.

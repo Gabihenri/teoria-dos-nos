@@ -49,3 +49,45 @@ assert minkowski_bound_squared < 100
 # for q=5 it is 2. No prime ideal has norm <= 9, so no nontrivial
 # integral ideal has norm <= B_M. Hence h(K+) = 1.
 print("OK: K+ degree-6 Minkowski certificate; h(K+)=1")
+
+
+# Exact circular-unit coordinates in Q(zeta_13)^+.
+# epsilon_a = (zeta^(7a)-zeta^(-7a))/(zeta^7-zeta^(-7)), a=2,...,6.
+Phi = sp.cyclotomic_poly(13, t)
+def red_O(x):
+    return sp.rem(sp.expand(x), Phi, t)
+
+eps = []
+den = red_O(t**7 - t**6)
+den_inv = sp.invert(den, Phi, t)
+for a in range(2, 7):
+    num = t**((7*a) % 13) - t**((-7*a) % 13)
+    eps.append(red_O(num * den_inv))
+
+alpha_exponents = [
+    (-1, 0, 1, 0, 0),
+    ( 0, 0,-1, 1, 0),
+    ( 0, 0, 0, 0,-1),
+    ( 0, 1, 0,-1, 0),
+    ( 0,-1, 0, 0, 1),
+]
+for k, exponents in enumerate(alpha_exponents, start=1):
+    rhs = sp.Integer(1)
+    for unit, exponent in zip(eps, exponents):
+        unit_inv = sp.invert(unit, Phi, t)
+        rhs = red_O(rhs * (unit**exponent if exponent >= 0 else unit_inv**(-exponent)))
+    alpha = red_O(t**k + t**(13-k))
+    sign = -1 if k in (2,3,4) else 1
+    assert red_O(alpha - sign*rhs) == 0
+
+# alpha_6 = epsilon_2.
+assert red_O(t**6 + t**7 - eps[0]) == 0
+M13 = sp.Matrix.hstack(*[sp.Matrix(v) for v in alpha_exponents])
+assert M13.det() == -1
+
+# F3(zeta_13) = zeta_13^6 * epsilon_2^2 * epsilon_4^(-1).
+F3_O = red_O(1 - t**2 + t**4 - t**6 + t**8 - t**10 + t**12)
+unit_part = red_O(eps[0]**2 * sp.invert(eps[2], Phi, t))
+assert red_O(F3_O - t**6*unit_part) == 0
+# Torsion is [F3]^{-1}; coordinates in epsilon basis are (-2,0,1,0,0).
+print("OK: exact C13 circular-unit identities, unimodular basis, and torsion coordinates")

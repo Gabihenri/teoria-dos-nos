@@ -1,0 +1,23 @@
+name: Verify AH.7.499 cup mod-2 parity
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "verificadores/ah7499_c15_cup_mod2_parity.py"
+      - ".github/workflows/verify-stage583cz3ah7-499-c15.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  cup-mod2-parity:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Verify parity on genuine bar cycles
+        run: python verificadores/ah7499_c15_cup_mod2_parity.py

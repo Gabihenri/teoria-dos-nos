@@ -37,7 +37,8 @@ def relator_cycle_value(H,a,x,y,p,q,word):
 def main():
     for name,d in DATA.items():
         H,a,x,y=d["H"],d["a"],d["x"],d["y"]
-        assert mv(H,a)==a and mv(H,mv(H,(1,0,0,0)))==(1,0,0,0) or True
+        assert mv(H,a)==a
+        assert all(mv(H,mv(H,tuple(1 if i==j else 0 for i in range(4))))==tuple(1 if i==j else 0 for i in range(4)) for j in range(4))
         p,q=dot(x,a)//2,dot(y,a)//2
         assert dot(x,a)%2==dot(y,a)%2==0
         t=[((1 if i==j else 0 for i in range(4)),0) for j in range(4)]

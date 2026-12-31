@@ -134,3 +134,8 @@ O resultado classifica completamente, para a família de unidades \(\eta_2^a\eta
 - **CI remota:** workflow específico adicionado; a aprovação deve ser confirmada no GitHub Actions antes de homologar a execução remota.
 
 Não se faz alegação de originalidade ou prioridade.
+
+
+## Nota de escopo — AH.7.445-C15
+
+A classificação desta etapa é exata para a família \((\eta_2,\eta_4,u_5)\), que não é a base integral completa de \(E(K^+)/\{\pm1\}\). A AH.7.443-C15 corrigiu a base para \((\xi_2,\xi_4,u_5)\), e a AH.7.445-C15 estendeu a enumeração a essa base: o reticulado antigo é a sub-rede de índice 2 da rede de levantamentos completa na base real corrigida.

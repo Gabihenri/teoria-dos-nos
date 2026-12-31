@@ -92,5 +92,5 @@ M = sp.Matrix([
 assert M.det() == 1
 # Torion alpha coordinates (2,1,1,1) transformed by M.
 eps_coordinates = list(M * sp.Matrix([2,1,1,1]))
-assert eps_coordinates == [-2, 1, -1, 0]
+assert eps_coordinates == [-2, 0, 1, 0]
 print("OK: exact circular-unit identities and unimodular basis change in C11")

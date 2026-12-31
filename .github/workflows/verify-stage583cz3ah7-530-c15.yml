@@ -16,5 +16,5 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.x"
-      - name: Verify lift-change action and quotient
+      - name: Run lift-change action and quotient
         run: python verificadores/ah7530_c15_central_lift_gauge_quotient.py

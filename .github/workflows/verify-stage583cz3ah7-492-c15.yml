@@ -1,0 +1,23 @@
+name: Verify AH.7.492 H2 extension classification
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "verificadores/ah7492_c15_h2_extension_classification.py"
+      - ".github/workflows/verify-stage583cz3ah7-492-c15.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  h2-extension:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Verify all extension classes by Smith normal form
+        run: python verificadores/ah7492_c15_h2_extension_classification.py

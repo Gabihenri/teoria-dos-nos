@@ -34,13 +34,22 @@ def main():
         n=11; equations=[]
         for j in range(4):
             row=[0]*n
-            # b(e_j)+b(H e_j)+c(a,e_j)=0 over F2.
+            # Conjugation twice: b(e_j)+b(H e_j)+c(a,e_j)=0 over F2.
             row[6+j]^=1
             for k in range(4):
                 row[6+k]^=H[k][j]&1
             for idx,(u,v) in enumerate(PAIRS):
                 if u==j: row[idx]^=a[v]&1
                 if v==j: row[idx]^=a[u]&1
+            equations.append(row)
+        # The induced action on translations preserves the commutator form:
+        # c(H e_i,H e_j)=c(e_i,e_j).
+        for i,j in PAIRS:
+            row=[0]*n
+            for idx,(u,v) in enumerate(PAIRS):
+                coeff=(H[u][i]*H[v][j]+H[v][i]*H[u][j]
+                       +int(u==i and v==j)+int(v==i and u==j))&1
+                row[idx]^=coeff
             equations.append(row)
         rank=rank_f2(equations)
         solutions=2**(n-rank)
@@ -49,7 +58,7 @@ def main():
         print(name,"number of normalized class-two lift parameter tuples =",solutions)
         # q is unconstrained by conjugation-twice equations; explicitly confirm.
         assert all(row[10]==0 for row in equations)
-    print("PASS: derived conjugation-twice constraints for the stated class-two central-lift ansatz.")
+    print("PASS: conjugation-twice and commutator-form invariance constraints for the class-two ansatz.")
     print("These are presentation-level consistency parameters, not yet H^2 classes modulo coboundaries.")
     print("No completeness claim for arbitrary central extensions and no Whitehead conclusion.")
 

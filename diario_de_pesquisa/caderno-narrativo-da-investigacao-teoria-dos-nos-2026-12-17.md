@@ -474,3 +474,8 @@ Os alvos, contudo, têm tamanhos diferentes: \(E_2^{2,3}\) é \((\mathbb Z/2)^2\
 ## 45. Dois diferenciais de ordem três se anulam por razões estruturais (31/12/2026)
 
 A AH.7.466-C15 evita uma extrapolação indevida da fórmula de contração: para \(d_3\), não basta repetir a expressão usada em \(d_2\). Em vez disso, foram examinados os alvos. A cohomologia de \(C_2\) com coeficientes triviais dá \(H^3(C_2;\mathbb Z)=0\), anulando \(E_3^{3,0}\). O cálculo anterior AH.7.462 mostrou que \(d_2^{1,2}\) é sobrejetivo em cada variedade, eliminando \(E_2^{3,1}\) na página seguinte. Assim, \(d_3^{0,2}\) e \(d_3^{0,3}\) são nulos nos três modelos. A investigação ainda precisa enfrentar \(d_3^{0,4}\), cujo alvo não foi eliminado por esses argumentos.
+
+
+## 46. Auditoria da saída corrige o termo \(E_3^{3,2}\) (31/12/2026)
+
+A AH.7.467-C15 identificou uma omissão importante na leitura da página espectral: a AH.7.464 havia calculado o cokernel do diferencial que chega a \(E_2^{3,2}\), mas não o núcleo do diferencial que sai desse termo. A periodicidade de dois da cohomologia de \(C_2\) identifica a aplicação \(d_2^{3,2}\) com a mesma contração integral já verificada em \(d_2^{1,2}\). Como esta é sobrejetiva nos três modelos, \(E_3^{3,2}\) é zero em todos. A consequência adicional é a anulação de \(d_3^{0,4}\), agora por nulidade do alvo. O registro anterior da AH.7.464 foi preservado como cálculo do cokernel entrante, mas sua interpretação como termo completo de \(E_3\) foi corrigida.

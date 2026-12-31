@@ -205,3 +205,6 @@ A publicação acompanha o repositório científico e organiza uma possível obr
 
 
 **AH.7.503-C15 (31/12/2026):** foram estabelecidas as restrições estruturais de H¹×H²→H³. Produtos com a torção de H² são torsionais em H³ e têm expoente divisor de dois; as matrizes concretas seguem em aberto até haver cociclos de grau dois e avaliações em cadeias de grau três. Verificador: verificadores/ah7503_c15_h1_h2_structural_constraints.py.
+
+
+**AH.7.504-C15 (31/12/2026):** para z=x₁∪x₂, associatividade e x₁²=x₂²=0 dão x₁∪z=x₂∪z=0 nos três modelos. Isso não determina produtos com o outro gerador livre ou com os geradores torsionais independentes. Verificador: verificadores/ah7504_c15_h1_cup_z_vanish.py.

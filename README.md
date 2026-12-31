@@ -135,3 +135,5 @@ A publicação acompanha o repositório científico e organiza uma possível obr
 **AH.7.474-C15 (31/12/2026):** o mapa \(H^1\otimes H^1\to H^2\) tem imagem cíclica infinita gerada por \(x_1\smile x_2\); seu núcleo é gerado pelos dois quadrados tensoriais e pela soma simétrica. A componente torsional do gerador permanece em aberto. Verificador: verificadores/ah7474_c15_cup_map_structure.py.
 
 **AH.7.475-C15 (31/12/2026):** representantes explícitos de \(x_1\smile x_2\) como cociclos de grupo \(c(u,v)=\varphi(u)\psi(v)\), com \(\varphi(g)=x_1(a)/2\), \(\psi(g)=x_2(a)/2\). A redução do cociclo a coordenadas integrais de \(H^2\), necessária para obter a componente torsional, permanece aberta.
+
+**AH.7.476-C15 (31/12/2026):** a fórmula \(c(g,h)=\varphi(g)\psi(h)\) é explicitada na forma normal do grupo cristalográfico e satisfaz a identidade de 2-cociclo em todos os pares; verificador audita 74.088 triplas por modelo. A redução da classe a coordenadas integrais e torsionais continua aberta.

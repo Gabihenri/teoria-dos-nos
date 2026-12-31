@@ -16,5 +16,5 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.x"
-      - name: Execute normalized factor-set verification
+      - name: Run corrected normalized factor-set verification
         run: python verificadores/ah7535_c15_factor_set_from_class_two_lift.py

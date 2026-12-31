@@ -1,0 +1,26 @@
+name: Verify AH.7.467-C15 differential d2(3,2)
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "verificadores/ah7467_c15_d2_32_periodicity.py"
+      - "verificadores/ah7462_c15_d2_12_contraction.py"
+      - ".github/workflows/verify-stage583cz3ah7-467-c15.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  periodic-differential:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Install exact algebra dependency
+        run: python -m pip install sympy
+      - name: Verify periodic d2 contraction
+        run: python verificadores/ah7467_c15_d2_32_periodicity.py

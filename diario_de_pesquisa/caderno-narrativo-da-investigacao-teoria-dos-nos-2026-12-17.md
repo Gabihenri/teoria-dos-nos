@@ -583,3 +583,8 @@ A AH.7.483 estabelece que qualquer homomorfismo de um grupo de torção para \(\
 ## 63. Coinvariantes de grau dois e cautela espectral (31/12/2026)
 
 A AH.7.485 calcula a ação induzida da involução em \(H_2(T^4;\mathbb Z)\). A forma normal de Smith mostra uma parte livre de posto dois e torção de expoente dois: quatro fatores em M1, dois em M2 e M3. O funcional cup dos ciclos de comutadores anula as relações de coinvariância e, portanto, desce a esse quociente. Mas o resultado é apenas o termo \(E^2_{0,2}\) da sequência espectral homológica. Diferenciais e extensões ainda precisam ser determinados antes de concluir algo sobre \(H_2\) do quociente.
+
+
+## 64. O termo de origem da diferencial homológica (31/12/2026)
+
+A AH.7.486 calcula \(E^2_{2,1}\), o grupo que pode alimentar a diferencial para os coinvariantes de \(H_2(T^4)\). M1 fornece dois fatores de ordem dois; M2 e M3, um fator cada. O cálculo depende da ação linear, enquanto a extensão afim ainda deverá entrar na determinação da diferencial. Esta separação impede atribuir à parte afim efeitos antes de construir o mapa espectral correspondente.

@@ -1,7 +1,7 @@
 # Capítulo 30 — A colagem integral de \(\mathbb Z[C_{15}]\) e a fronteira externa
 
 **Parte III — Torção de Whitehead e espaços lens**  
-**Estado editorial:** capítulo de síntese em desenvolvimento. A classe residual do representante \(F_3^{(4)}\) foi provada não trivial e de ordem infinita (AH.7.432); o posto de \(\operatorname{Wh}(C_{15})\) é 4 (AH.7.433). A fronteira externa foi determinada: sua imagem tem ordem 2 (AH.7.444-C15). Permanecem abertas as coordenadas integrais da torção de Whitehead e a comparação completa dos multiplicadores.
+**Estado editorial:** capítulo de síntese em desenvolvimento. A classe residual de \(F_3^{(4)}\) é não trivial e de ordem infinita; sua coordenada integral na base \((V_1,V_2,V_3,V_4)\) é \((0,2,0,-3)\) (AH.7.446-C15). A comparação dos multiplicadores admissíveis, a simplicidade e a homeomorfia foram analisadas nas AH.7.447–448-C15. A fronteira externa tem imagem de ordem 2 (AH.7.444-C15). As etapas AH.7.449–453-C15 calcularam a ação automórfica, a cohomologia baixa e as extensões associadas; exatamente três classes de \(H^2\) geram grupos de Bieberbach de dimensão quatro. Permanecem abertas a classificação dessas três extensões até isomorfismo/equivalência afim e sua eventual relação com \(L(15,1)\).
 
 ## 30.1. Contexto histórico e matemático
 
@@ -615,3 +615,36 @@ As outras treze contêm elementos de ordem dois.
 Em cada uma das três extensões, \(T=\langle L,S\rangle\) é abeliano, normal e de índice dois. Como \(2S=C\) e \(C\notin2L\), temos \(T\cong\mathbb Z^4\). É maximal abeliano, pois a conjugação por \(R\) é não trivial, e o quociente \(E/T\cong C_2\) age fielmente. Portanto as três extensões são grupos de Bieberbach de dimensão quatro e grupos fundamentais de variedades compactas planas. A rede original \(L\) tem índice dois em \(T\); o holonomia efetivo é \(C_2\), não o quociente original \(C_2\times C_2\).
 
 Isso é uma realização por grupos fundamentais de variedades planas, não uma realização pelo espaço lens \(L(15,1)\) nem por autoequivalências desse espaço. As três classes também não foram classificadas até isomorfismo abstrato ou equivalência afim. Verificador: \`verificadores/ah7453_c15_extension_torsion.py\`.
+
+
+## 30.23. Estado consolidado da investigação C15 (31/12/2026)
+
+**Nota de leitura cronológica.** As seções 30.1–30.17 preservam etapas históricas da pesquisa. Algumas registram corretamente o estado provisório daquele momento, mas suas frases de pendência foram superadas por etapas posteriores. Em caso de conflito, prevalece esta seção consolidada e os registros técnicos AH.7.432–453-C15.
+
+### Resultados concluídos
+
+1. A unidade residual de \(F_3^{(4)}\) é não trivial e tem ordem infinita em \(\operatorname{Wh}(C_{15})\) (AH.7.432).
+2. O posto de \(\operatorname{Wh}(C_{15})\) é 4 (AH.7.433).
+3. A base integral \((V_1,V_2,V_3,V_4)\) foi construída e a coordenada da torção é \((0,2,0,-3)\) (AH.7.446-C15).
+4. A comparação dos quatro multiplicadores de grau \(+1\) e a interpretação em termos de homotopia, simplicidade e homeomorfia foram concluídas (AH.7.447–448-C15).
+5. A ação de multiplicadores sobre a base de Whitehead foi explicitada e seu cociclo verificado (AH.7.449-C15).
+6. A cohomologia baixa foi calculada:
+\[
+H^0(G,L)\cong\mathbb Z^2,\quad
+H^1(G,L)\cong\mathbb Z/2,\quad
+H^2(G,L)\cong(\mathbb Z/2)^4,\quad
+L_G\cong\mathbb Z^2\oplus\mathbb Z/2.
+\]
+(AH.7.450–451-C15.)
+7. As quatro classes de \(H^2\) foram representadas por extensões abstratas; exatamente três são livres de torção e dão grupos de Bieberbach de dimensão quatro, com holonomia efetiva \(C_2\) (AH.7.452–453-C15).
+
+### Questões abertas
+
+- Classificar as três extensões sem torção até isomorfismo abstrato e equivalência afim; classes distintas em \(H^2(G,L)\) não garantem grupos não isomorfos.
+- Determinar as variedades planas de dimensão quatro correspondentes e comparar seus invariantes topológicos.
+- Investigar se há alguma relação geométrica ou algébrica dessas variedades com \(L(15,1)\); não foi construída tal relação.
+- Não foi demonstrado que as classes abstratas de cohomologia não triviais sejam torções de autoequivalências de espaços lens.
+
+### Referência sobre grupos de Bieberbach
+
+C. Cid e T. Schulz, “Computation of Five- and Six-Dimensional Bieberbach Groups”, *Experimental Mathematics* 10 (2001), 109–118. A definição de grupos cristalográficos e de Bieberbach aparece na introdução; o Lema 3.1 fornece o critério de ausência de torção por restrição às classes de subgrupos cíclicos de ordem prima. Texto: https://emis.de/ft/51901

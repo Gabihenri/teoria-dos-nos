@@ -128,3 +128,8 @@ O verificador \`verificadores/ah7442_c15_internal_pullback_image.py\` usa soment
 A imagem completa de \(K_1(B)\) exige controlar todas as unidades de \(\mathbb Z[\zeta_{15}]\) sujeitas à compatibilidade em \(D\), e não apenas a base de unidades reais e as raízes da unidade. A etapa seguinte deve combinar a descrição estrutural da AH.7.426 com a base integral de unidades reais da AH.7.436, identificar o núcleo da redução em \(\mathbb F_{25}^\times\) e calcular sua imagem em \(\mathbb F_{81}^\times\).
 
 A classe de \(F_3^{(4)}\) permanece não trivial e de ordem infinita em \(\operatorname{Wh}(C_{15})\), conforme AH.7.432. Esta etapa não determina suas coordenadas integrais.
+
+
+## Nota de escopo — AH.7.443–445-C15
+
+O subgrupo analisado aqui é gerado pela família antiga \((\eta_2,\eta_4,u_5)\) e suas raízes compatíveis. A AH.7.443-C15 mostrou que essa família tem índice 4 no grupo de unidades reais; a AH.7.445-C15 determinou o reticulado maior de levantamentos na base \((\xi_2,\xi_4,u_5)\). A conclusão desta etapa — que o subgrupo antigo reduz a \(H_\mu\) e não amplia sozinho \(\operatorname{im}\Delta\) — permanece correta, mas não descreve toda a contribuição das unidades reais. A unidade \(\xi_2\) e a direção \(\xi_4u_5^4\) devem ser incluídas ao estudar a imagem completa.

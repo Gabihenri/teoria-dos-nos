@@ -21,7 +21,7 @@ jobs:
         with:
           python-version: "3.x"
       - name: Instalar gerador editorial
-        run: pip install mkdocs-material mkdocs-awesome-pages-plugin
+        run: pip install mkdocs-material
       - name: Preparar acervo editorial
         run: |
           mkdir -p docs
@@ -33,6 +33,11 @@ jobs:
         run: |
           test -s site/index.html
           test -s site/search/search_index.json
+          test -s site/pesquisa/index.html
+          test -s site/pesquisa/01-programa-e-metodo/index.html
+          test -s site/pesquisa/02-estudo-de-caso-ah-722/index.html
+          test -s site/pesquisa/03-teorema-reidemeister-demonstracao-auditada/index.html
+          test -s site/pesquisa/04-movimentos-reidemeister-modelos-locais/index.html
           test -d site/diario_de_pesquisa
           test -d site/fundamentos
           test -d site/fundamentals

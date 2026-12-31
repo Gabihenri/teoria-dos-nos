@@ -178,3 +178,6 @@
 
 
 - [Etapa AH.7.532-C15 — órbitas de equivalência das apresentações sobreviventes — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-532-c15-survivor-gauge-orbits-2026-12-31.md) — 8, 2 e 2 órbitas nos modelos M1, M2 e M3.
+
+
+- [Etapa AH.7.533-C15 — derivação exata das restrições afins — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-533-c15-exact-affine-relation-system-2026-12-31.md) — correção da lei de grupo e substituição das contagens anteriores.

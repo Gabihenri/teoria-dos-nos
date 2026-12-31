@@ -36,3 +36,5 @@
 
 
 - [Etapa AH.7.467-C15 — auditoria de \(d_2^{3,2}\) — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-467-c15-d2-32-periodicity-2026-12-31.md) — periodicidade identifica \(d_2^{3,2}\) com a contração sobrejetiva de AH.7.462; a comparação entre núcleo de saída e imagem entrante, usando \(d_2^2=0\), dá \(E_3^{3,2}=0\) e \(d_3^{0,4}=0\). Corrige a interpretação do cokernel na AH.7.464. Verificador: verificadores/ah7467_c15_d2_32_periodicity.py.
+
+- [Etapa AH.7.468-C15 — compilação integral da página \(E_3\) até grau total quatro — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-468-c15-e3-total-degree-le4-2026-12-31.md) — calcula \(d_2^{0,2}\), \(d_2^{2,2}\), \(d_2^{2,3}\) por Smith e compila todos os termos \(E_3^{p,q}\) com \(p+q\leq4\). Corrige os termos \(E_3^{2,2}\) e \(E_3^{2,3}\), que são nulos nos três modelos após considerar também os diferenciais de saída. Verificador: verificadores/ah7468_c15_e3_total_degree_le4.py.

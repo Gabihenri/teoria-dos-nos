@@ -108,11 +108,11 @@ A publicação acompanha o repositório científico e organiza uma possível obr
 
 **AH.7.462-C15 (31/12/2026):** \(d_2^{1,2}\) foi calculado por produto cup com a classe de extensão e contração equivariante. É sobrejetivo nas três variedades, logo \(E_3^{3,1}=0\). Verificador: verificadores/ah7462_c15_d2_12_contraction.py.
 
-**AH.7.463-C15 (31/12/2026):** \(d_2^{0,3}\) tem imagem \(\mathbb Z/2\) em \(M_1\), com núcleo de índice dois, e é nulo em \(M_2,M_3\). O termo \(E_3^{2,2}\) conserva uma classe \(\mathbb Z/2\) apenas em \(M_1\). Verificador: verificadores/ah7463_c15_d2_03_contraction.py.
+**AH.7.463-C15 (31/12/2026):** \(d_2^{0,3}\) tem imagem \(\mathbb Z/2\) em \(M_1\), com núcleo de índice dois, e é nulo em \(M_2,M_3\). A AH.7.468 calcula também a saída \(d_2^{2,2}\), concluindo \(E_3^{2,2}=0\) nos três modelos. Verificador: verificadores/ah7463_c15_d2_03_contraction.py.
 
 **AH.7.464-C15 (31/12/2026):** o diferencial \(d_2^{1,3}\) é injetivo nos três modelos e \(E_3^{1,3}=0\). A auditoria AH.7.467 corrigiu o termo de destino: \(E_3^{3,2}=0\) nos três modelos após considerar também \(d_2^{3,2}\). Verificador: verificadores/ah7464_c15_d2_13_contraction.py.
 
-**AH.7.465-C15 (31/12/2026):** \(d_2^{0,4}\) tem imagem \(\mathbb Z/2\) nos três modelos. O cokernel entrante tem uma classe de ordem dois em (M_1), mas a AH.7.468 calcula a saída e conclui (E_3^{2,3}=0) nos três modelos; \(E_3^{0,4}\cong\mathbb Z\). Verificador: verificadores/ah7465_c15_d2_04_contraction.py.
+**AH.7.465-C15 (31/12/2026):** \(d_2^{0,4}\) tem imagem \(\mathbb Z/2\) nos três modelos e núcleo \(2\mathbb Z\), logo \(E_3^{0,4}\cong\mathbb Z\). A AH.7.468 calcula a saída \(d_2^{2,3}\) e conclui \(E_3^{2,3}=0\) nos três modelos. Verificador: verificadores/ah7465_c15_d2_04_contraction.py.
 
 **AH.7.466-C15 (31/12/2026):** \(d_3^{0,2}=d_3^{0,3}=0\) nos três modelos, pois \(E_3^{3,0}=E_3^{3,1}=0\). O diferencial \(d_3^{0,4}\) permanece em aberto. Verificador: verificadores/ah7466_c15_d3_zero_targets.py.
 

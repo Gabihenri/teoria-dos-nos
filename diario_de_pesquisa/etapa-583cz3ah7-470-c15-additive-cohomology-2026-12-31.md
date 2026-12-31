@@ -39,6 +39,7 @@ Como o quociente \(\mathbb Z^2\) é livre, ambas as extensões se cindem como gr
 \[
 \boxed{
 \begin{aligned}
+H^0(M_i;\mathbb Z)&\cong\mathbb Z,\\
 H^1(M_i;\mathbb Z)&\cong\mathbb Z^2,\\
 H^2(M_i;\mathbb Z)&\cong\mathbb Z^2\oplus T_i,\\
 H^3(M_i;\mathbb Z)&\cong\mathbb Z^2\oplus T_i,\\
@@ -48,8 +49,9 @@ H^4(M_i;\mathbb Z)&\cong\mathbb Z.
 
 Explicitamente:
 \[
-\begin{array}{c|cccc}
+\begin{array}{c|ccc}
 &M_1&M_2&M_3\\\hline
+H^0&\mathbb Z&\mathbb Z&\mathbb Z\\
 H^1&\mathbb Z^2&\mathbb Z^2&\mathbb Z^2\\
 H^2&\mathbb Z^2\oplus(\mathbb Z/2)^2&\mathbb Z^2\oplus\mathbb Z/2&\mathbb Z^2\oplus\mathbb Z/2\\
 H^3&\mathbb Z^2\oplus(\mathbb Z/2)^2&\mathbb Z^2\oplus\mathbb Z/2&\mathbb Z^2\oplus\mathbb Z/2\\

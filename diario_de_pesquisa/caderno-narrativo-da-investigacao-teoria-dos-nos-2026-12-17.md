@@ -239,3 +239,12 @@ A AH.7.439-C15 respondeu à pergunta deixada pela etapa anterior: talvez a falha
 Para cada tupla, o mapa de avaliação racional fornece um único polinômio de grau menor que 15. A matriz desse mapa tem determinante 3⁵·5³, e os coeficientes foram calculados com frações exatas. Nenhuma das 3600 escolhas produziu coeficientes inteiros para o alvo de η₂ isolado; o mesmo ocorreu com o alvo de u₅ isolado. A conclusão não depende, assim, de um ajuste de torção omitido: os dois vetores puros continuam fora da rede integral.
 
 A obstrução tem um alcance delimitado. Ela não impede que produtos mistos das três unidades reais tenham levantamentos integrais, e tampouco decide quais desses levantamentos são unidades do anel de grupo. A próxima pergunta passa a ser aritmética de reticulados: encontrar as combinações de expoentes que satisfazem simultaneamente a integralidade e, depois, testar a inversibilidade. A direção η₄ permanece como o levantamento unitário já construído. A classe de Whitehead não está ainda coordenatizada por uma base integral global.
+
+
+## 22. As direções obstruídas encontram uma combinação integral (31/12/2026)
+
+A AH.7.440-C15 mostrou que a falha dos levantamentos puros não impede todos os produtos mistos. O primeiro levantamento unitário não trivial encontrado para as direções η₂ e u₅ corresponde a η₂²u₅⁴. Seu representante tem coeficientes inteiros e seu inverso também; a multiplicação cíclica no anel Z[C₁₅] dá exatamente 1.
+
+A redução a um número finito de casos não veio de uma janela arbitrária de busca. Os levantamentos de η₂⁴ e u₅⁸, junto com seus inversos, são unidades integrais. Assim, basta examinar os resíduos de a módulo 4 e c módulo 8. Nos 32 casos, só passam (0,0) e (2,4). O reticulado normalizado das duas direções é, portanto, gerado por (4,0) e (2,4), com índice 16. A direção η₄ é independente nessa normalização porque já possui seu levantamento unitário U₄.
+
+O resultado oferece uma descrição integral concreta, mas não fecha a questão de Whitehead: ainda é necessário admitir e classificar os ajustes de raízes da unidade em alvos mistos, relacionar o reticulado à imagem completa de K₁ e transportar a unidade residual para coordenadas numa base integral de Wh(C₁₅). O passo seguinte será conectar essa rede às colagens internas de Milnor, sem confundir o reticulado normalizado com a imagem global total.

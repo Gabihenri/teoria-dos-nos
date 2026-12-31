@@ -434,3 +434,9 @@ O cálculo identifica uma primeira obstrução integral concreta, mas não resol
 A AH.7.459-C15 examinou o termo \(E_2^{1,1}\) da sequência de Cartan–Leray. O seu diferencial \(d_2^{1,1}\) tem como alvo \(H^3(C_2;\mathbb Z)\), que é zero para o módulo trivial dos inteiros. A resolução periódica do grupo cíclico de ordem dois mostra diretamente essa anulação. Portanto, sem depender de escolhas de bases ou cálculos numéricos, \(d_2^{1,1}=0\) nas três variedades.
 
 É uma conclusão estrutural, mas limitada: não determina o diferencial \(d_2^{0,2}\), nem as extensões ou os produtos cup integrais. O próximo passo precisa tratar a ação em grau dois e a compatibilidade multiplicativa com a transgressão de grau um.
+
+## 39. A transgressão de grau dois distingue a primeira variedade (31/12/2026)
+
+A AH.7.460-C15 levou a classe de extensão afim um grau adiante. Em grau dois, o diferencial \(d_2^{0,2}\) é a contração dos bivetores invariantes com a translação \(a_i=r_i^2\), tomada depois no quociente por normas do módulo dual. A aritmética integral mostra uma diferença nítida: em \(M_1\), uma das duas classes invariantes produz o covetor \((0,3,0,1)\), que não é uma norma e representa a classe não nula de ordem dois. Em \(M_2\) e \(M_3\), os covetores produzidos são normas e desaparecem no alvo.
+
+Assim, a imagem de \(d_2^{0,2}\) é \(\mathbb Z/2\) no primeiro caso e zero nos outros dois. Essa diferença é uma informação adicional da sequência espectral integral, além das diferenças já encontradas nos grupos de homologia. Ainda não foram determinados todos os diferenciais, as extensões finais ou os produtos cup integrais.

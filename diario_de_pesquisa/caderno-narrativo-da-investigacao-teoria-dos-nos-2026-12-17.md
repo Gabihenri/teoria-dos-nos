@@ -742,3 +742,8 @@ A AH.515 encontra vetores \(c\) e \(z\) com \(B_ic=2z\), dois em M1 e um em M2/M
 ## 94. As meias-relações são realizadas no complexo bar (31/12/2026)
 
 A AH.516 transforma os certificados \(B_ic=2z\) em cadeias bar explícitas: os reladores de conjugação e do quadrado são preenchidos por 2-cadeias normalizadas, com correções para decompor translações e inversos nos geradores canônicos. A combinação tem fronteira \(2z\), logo reduz a um ciclo módulo dois da contribuição Tor. Os cociclos cup da AH.514 são avaliados nesses ciclos; ainda falta consolidar independência e geração junto aos ciclos integrais para declarar a tabela global.
+
+
+## 95. As avaliações Tor produzem matrizes cup simétricas (31/12/2026)
+
+A AH.516 registra as matrizes de avaliação de todos os pares da base de \(H^1(F_2)\) nos ciclos Tor. Elas são simétricas, conforme a comutatividade graduada em característica dois, e exibem produtos não nulos na contribuição Tor. A tabela global ainda depende de uma base completa e independente de \(H_2(F_2)\).

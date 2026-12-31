@@ -648,3 +648,19 @@ L_G\cong\mathbb Z^2\oplus\mathbb Z/2.
 ### Referência sobre grupos de Bieberbach
 
 C. Cid e T. Schulz, “Computation of Five- and Six-Dimensional Bieberbach Groups”, *Experimental Mathematics* 10 (2001), 109–118. A definição de grupos cristalográficos e de Bieberbach aparece na introdução; o Lema 3.1 fornece o critério de ausência de torção por restrição às classes de subgrupos cíclicos de ordem prima. Texto: https://emis.de/ft/51901
+
+
+## 30.24. As três extensões de Bieberbach são não isomorfas
+
+A AH.7.454-C15 distingue as três extensões sem torção da seção 30.22. Para cada involução de holonomia \(H\) no reticulado de translações \(T\cong\mathbb Z^4\), considera-se
+\[
+d(H)=[T:\ker(H-I)+\ker(H+I)].
+\]
+O índice é invariante por conjugação integral. Nas três extensões, os valores são, respectivamente, \(1,2,6\). Como o subgrupo de translações é característico em cada grupo de Bieberbach, um isomorfismo abstrato induziria conjugação integral das ações de holonomia. Logo os três grupos são dois a dois não isomorfos.
+
+Os centros têm posto dois. As abelianizações são:
+\[
+E_1^{ab}\cong\mathbb Z^2\oplus(\mathbb Z/2)^2,\qquad
+E_2^{ab}\cong E_3^{ab}\cong\mathbb Z^2\oplus\mathbb Z/2.
+\]
+Assim, a abelianização distingue \(E_1\) dos demais; o índice integral \(d(H)\) também separa \(E_2\) e \(E_3\). A não isomorfia dos grupos fundamentais implica que as três variedades planas correspondentes não são difeomorfas. Isso não fornece uma classificação afim completa nem uma relação com \(L(15,1)\). Verificador: \`verificadores/ah7454_c15_bieberbach_distinction.py\`.

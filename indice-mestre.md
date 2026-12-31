@@ -169,3 +169,6 @@
 
 
 - [Etapa AH.7.529-C15 — restrições de consistência para levantamentos centrais de classe dois — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-529-c15-class2-central-lift-constraints-2026-12-31.md) — sistema linear necessário e dimensões 8/7/7 do ansatz.
+
+
+- [Etapa AH.7.530-C15 — quociente por mudanças dos levantamentos — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-530-c15-central-lift-gauge-quotient-2026-12-31.md) — ação de equivalência e dimensões 7/5/5 do quociente do ansatz.

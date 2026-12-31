@@ -1101,3 +1101,10 @@ Essas dimensões dizem respeito somente ao ansatz de classe dois implementado; n
 A lei de grupo de classe dois foi implementada na forma normal \(t_1^{v_1}\cdots t_4^{v_4}z^k\), com \([t_i,t_j]=z^{c_{ij}}\). Para cada uma das 2.048 tuplas \((c,b,q)\in\mathbb F_2^{11}\), o verificador testa a preservação dos comutadores pela aplicação \(\varphi(t_j)=z^{b_j}t^{He_j}\), a identidade \(\varphi^2(t_j)=t^a t_jt^{-a}\) e a compatibilidade \(\varphi(t^a)=t^a\). Passam 16 tuplas em M1 e 8 em M2 e M3.
 
 A última condição explicita a compatibilidade de \(s\) com \(s^2=z^qt^a\), ausente da auditoria linear anterior. As contagens são de tuplas do ansatz que satisfazem as relações verificadas; não são dimensões de \(H^2\) nem classificações completas de extensões. A classe de Whitehead em C15 permanece não determinada.
+
+
+## 30.99. Órbitas de equivalência das apresentações sobreviventes (AH.7.532-C15)
+
+Aplicando todas as mudanças \(u\in\mathbb F_2^4\) dos levantamentos das translações às tuplas que passaram pela auditoria AH.531, obtêm-se 8 órbitas de tamanho 2 em M1, e 2 órbitas de tamanho 4 em cada um de M2 e M3. As órbitas permanecem dentro do conjunto de tuplas válidas e particionam-no integralmente.
+
+As contagens são relativas à ação de equivalência específica do ansatz de classe dois. Não são dimensões de \(H^2\), nem classificam todas as extensões centrais possíveis; equivalências mais gerais ainda não foram excluídas. Faltam cociclos bar globais para representantes e comparação rigorosa com a UCT. A classe de Whitehead em C15 permanece não determinada.

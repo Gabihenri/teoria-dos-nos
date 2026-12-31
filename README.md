@@ -92,3 +92,5 @@ A publicação acompanha o repositório científico e organiza uma possível obr
 
 
 **Atualização AH.7.450-C21 (31/12/2026):** no caso L(21,1), as órbitas de multiplicadores {1,20} e {8,13} têm torções distintas. A primeira tem torção zero; a segunda tem torção [F₃]⁻¹, não nula e de ordem infinita em Wh(C₂₁), com F₃=(1+t+…+t⁷)²−3N. Foi construído inverso integral explícito e verificado det(M_F₃)=1. Ainda não há base integral de Wh(C₂₁). Ver [capítulo 32](docs/pesquisa/32-torcao-whitehead-autoequivalencias-lens-c21.md) e [registro AH.7.450](diario_de_pesquisa/etapa-583cz3ah7-450-c21-comparacao-torcoes-2026-12-31.md).
+**AH.7.455-C15 (31/12/2026):** as três variedades planas compactas são orientáveis, têm números de Betti (1,2,2,2,1) e característica de Euler zero. A homologia integral foi determinada por dualidade de Poincaré e UCT; os produtos cup ainda não foram calculados. Verificador: verificadores/ah7455_c15_flat_manifold_topology.py.
+

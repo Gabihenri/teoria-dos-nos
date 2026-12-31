@@ -1,0 +1,21 @@
+name: Verify AH.7.538-C15 square action
+on:
+  push:
+    branches: [main]
+    paths:
+      - "verificadores/ah7538_c15_square_action_fixed_square.py"
+      - "verificadores/ah7537_c15_integral_automorphism_global_extension.py"
+      - ".github/workflows/verify-stage583cz3ah7-538-c15.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  square-action:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Verify square action and fixed square
+        run: python verificadores/ah7538_c15_square_action_fixed_square.py

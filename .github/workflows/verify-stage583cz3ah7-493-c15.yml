@@ -1,0 +1,23 @@
+name: Verify AH.7.493 extension automorphism orbits
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "verificadores/ah7493_c15_extension_aut_orbits.py"
+      - ".github/workflows/verify-stage583cz3ah7-493-c15.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  extension-orbits:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Verify extension orbit classification
+        run: python verificadores/ah7493_c15_extension_aut_orbits.py

@@ -43,10 +43,25 @@ def main():
     for name, data in bar.MODELS.items():
         H, a = data["H"], data["a"]
         chars = data["chars"]
+        rels = [bar.relation_chain(H, a, "translation", j) for j in range(4)]
+        rels.append(bar.relation_chain(H, a, "square"))
         rows = []
-        for qvec in data["q_vectors"]:
-            z, cycle = bar.build_tor_chain(H, a, qvec)
-            assert bar.boundary(H, a, cycle) == bar.expected_boundary(z)
+        for coefficients, z in data["torsion"]:
+            cycle = {}
+            for j, coefficient in enumerate(coefficients):
+                if coefficient:
+                    bar.chain_add(cycle, rels[j], coefficient)
+
+            boundary = bar.boundary(H, a, cycle)
+            expected_boundary = {}
+            for j, coefficient in enumerate(z[:4]):
+                if coefficient:
+                    expected_boundary[bar.basis_T(j)] = 2 * coefficient
+            if z[4]:
+                expected_boundary[(bar.ZERO, 1)] = 2 * z[4]
+            assert boundary == expected_boundary, (name, boundary, expected_boundary)
+            assert all(coefficient % 2 == 0 for coefficient in boundary.values())
+
             # Frobenius in degree one: Sq^1(chi) = chi cup chi = chi^2.
             rows.append(tuple(bar.eval_cup(cycle, chi, chi) for chi in chars))
 

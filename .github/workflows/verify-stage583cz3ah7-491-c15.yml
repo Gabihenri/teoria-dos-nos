@@ -1,0 +1,23 @@
+name: Verify AH.7.491 affine abelianization
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "verificadores/ah7491_c15_affine_abelianization.py"
+      - ".github/workflows/verify-stage583cz3ah7-491-c15.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  affine-abelianization:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Verify abelianization by Smith normal form
+        run: python verificadores/ah7491_c15_affine_abelianization.py

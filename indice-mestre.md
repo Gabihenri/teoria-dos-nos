@@ -69,4 +69,6 @@
 
 - [Etapa AH.7.483-C15 — invisibilidade da torção sob restrições — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-483-c15-torsion-invisibility-restrictions-2026-12-31.md) — prova que restrições a \(B\mathbb Z^2\) anulam a torção de \(H^2\).
 
-- [Etapa AH.7.484-C15 — avaliação do cociclo em 2-ciclos de relações — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-484-c15-relator-cycle-cup-2026-12-31.md) — avaliações exatas do cociclo global em ciclos bar de comutação, conjugação e quadrado.
+- [Etapa AH.7.484-C15
+
+**Correção de auditoria:** Versão corrigida: seis ciclos bar genuínos de comutadores, com avaliações exatas; os caminhos de conjugação e quadrado foram excluídos por não serem ciclos isoladamente.

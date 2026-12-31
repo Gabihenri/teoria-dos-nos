@@ -1287,3 +1287,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa AH.7.504-C15 — anulação de \(H^1\smile z\) — 31/12/2026](etapa-583cz3ah7-504-c15-h1-cup-z-vanish-2026-12-31.md) — produtos com a classe \(z=x_1\smile x_2\).
 
 - [Etapa AH.7.505-C15 — restrições da forma de interseção — 31/12/2026](etapa-583cz3ah7-505-c15-intersection-form-constraints-2026-12-31.md) — normalização \(Q=\left(\begin{smallmatrix}0&1\\1&m\end{smallmatrix}\right)\).
+
+- [Etapa AH.7.506-C15 — levantamentos Spin e forma par — 31/12/2026](etapa-583cz3ah7-506-c15-spin-lifts-2026-12-31.md) — caracteres invariantes e paridade da forma de interseção.

@@ -1,0 +1,25 @@
+name: Verify AH.7.523-C15 restricted cup pairing kernels
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "verificadores/ah7523_c15_cup_pairing_kernels.py"
+      - "verificadores/ah7516_c15_bar_tor_cycles.py"
+      - "verificadores/ah7517_c15_joint_cup_pairing_rank.py"
+      - ".github/workflows/verify-stage583cz3ah7-523-c15.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  pairing-kernels:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Compute exact left and right kernels over F2
+        run: python verificadores/ah7523_c15_cup_pairing_kernels.py

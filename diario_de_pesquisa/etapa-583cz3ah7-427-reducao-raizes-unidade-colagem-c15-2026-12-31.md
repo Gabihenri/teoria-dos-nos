@@ -17,7 +17,7 @@ Seja \(s\) a imagem de \(\zeta_3\) em \(D\). A compatibilidade do quadrado inter
 \]
 Assim, o fator de raiz da unidade \(\mu_{30}\) não cria obstrução adicional de compatibilidade em \(D\): cada imagem de \(\zeta_{15}^{k}(-1)^e\) pode ser igualada pela unidade \(s^k(-1)^e\) da componente \(\mathcal O_3\).
 
-Já a unidade real \(u_5=1+t^3+t^{-3}\), cuja redução em \(D\) é 3, não pertence a esse subgrupo de ordem 6 quando tomada com expoente ímpar: \(\langle -1,s\rangle\cap\mathbb F_5^{\times}=\{\pm1\}\), enquanto 3 e 2 não são \(\pm1\) em \(\mathbb F_5\). Logo, para o produto \(\zeta_{15}^{k}(-1)^e u_5^n\prod\eta_j^{m_j}\) satisfazer a colagem, é necessário que \(n\) seja par. As unidades \(\eta_j\) reduzem a 1 em \(D\), como registrado na etapa AH.7.430.
+Já a unidade real \(u_5=1+t^3+t^{-3}\), cuja redução em \(D\) é 3, não pertence a esse subgrupo de ordem 6 quando tomada com expoente ímpar: \(\langle -1,s\rangle\cap\mathbb F_5^{\times}=\{\pm1\}\), enquanto 3 e 2 não são \(\pm1\) em \(\mathbb F_5\). Logo, para o produto \(\zeta_{15}^{k}(-1)^e u_5^n\prod\eta_j^{m_j}\) satisfazer a colagem, é necessário que \(n\) seja par. As unidades \(\eta_j\) reduzem a 1 em \(D\), como indicado pelos cálculos anteriores das reduções ciclotômicas.
 
 ## 3. Redução em \(\mathbb F_{81}\): cálculo exato
 

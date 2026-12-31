@@ -650,3 +650,13 @@ Para covetores invariantes \(x,y\), com \(p=x(a)/2\) e \(q=y(a)/2\), os homomorf
 ## 30.45. Restrição ao toro e invisibilidade da torção (AH.7.477-C15)
 
 A restrição do cociclo \(c(g,h)=\varphi(g)\psi(h)\) ao subgrupo de translações \(N=\mathbb Z^4\) é \(c(v,w)=x(v)y(w)\). Sua antissimetrização representa \(x\wedge y\in H^2(T^4;\mathbb Z)\cong\mathbb Z^6\), recuperando a parcela livre identificada na AH.471. Como \(H^2(T^4;\mathbb Z)\) é livre, toda classe torsional de \(H^2(M_i;\mathbb Z)\) se anula sob essa restrição. Portanto, a componente torsional exige um cálculo que retenha a extensão afim \(g^2=T(a_i)\); cálculos apenas no toro não podem resolvê-la. Verificador: \`verificadores/ah7477_c15_translation_restriction.py\`.
+
+
+## 30.46. Filtração de Cartan–Leray em grau dois (AH.7.478-C15)
+
+A filtração da sequência espectral, após as diferenciais homologadas nas AH.457–470, fornece
+\[
+0\longrightarrow T_i\longrightarrow H^2(M_i;\mathbb Z)
+\xrightarrow{\mathrm{res}}\mathbb Z^2\longrightarrow0,
+\]
+com \(T_1=(\mathbb Z/2)^2\) e \(T_2=T_3=\mathbb Z/2\). A sequência cinde abstratamente porque o quociente é livre, mas não possui cisão canônica determinada pelos dados associados graduados. Portanto, conhecer a projeção livre primitiva de \(x_1\smile x_2\) não determina seu levantamento torsional. A etapa explicita a ambiguidade que o cálculo celular deverá resolver. Verificador: \`verificadores/ah7478_c15_cl_filtration_degree2.py\`.

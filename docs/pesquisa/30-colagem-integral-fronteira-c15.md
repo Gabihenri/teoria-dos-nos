@@ -1,7 +1,7 @@
 # Capítulo 30 — A colagem integral de \(\mathbb Z[C_{15}]\) e a fronteira externa
 
 **Parte III — Torção de Whitehead e espaços lens**  
-**Estado editorial:** capítulo de síntese em desenvolvimento. A fronteira externa está determinada; a classe residual em \(\operatorname{Wh}(C_{15})\) permanece em aberto.
+**Estado editorial:** capítulo de síntese em desenvolvimento. A classe residual do representante \(F_3^{(4)}\) foi provada não trivial e de ordem infinita (AH.7.432); o posto de \(\operatorname{Wh}(C_{15})\) é 4 (AH.7.433). A ordem exata da fronteira externa permanece sob auditoria após correção das reduções ciclotômicas; coordenadas integrais e comparação completa dos multiplicadores seguem abertas.
 
 ## 30.1. Contexto histórico e matemático
 
@@ -9,7 +9,7 @@ A teoria algébrica de \(K\)-grupos fornece uma linguagem para estudar como mód
 
 O caso de ordem 15 é o primeiro caso composto que surge nesta família depois dos exemplos de ordem prima. Ele exige cuidado adicional: a decomposição racional do anel de grupo em componentes ciclotômicas não é uma decomposição integral em produto direto. As congruências de colagem são parte essencial do problema.
 
-Este capítulo organiza o percurso das etapas AH.7.405–429. Não afirma originalidade, prioridade ou completude da literatura; é uma exposição encadeada dos cálculos documentados e das questões que ainda precisam ser resolvidas.
+Este capítulo organiza o percurso das etapas AH.7.405–433 e a auditoria de continuidade subsequente. Não afirma originalidade, prioridade ou completude da literatura; é uma exposição encadeada dos cálculos documentados e das questões que ainda precisam ser resolvidas.
 
 ## 30.2. O mapa celular e a unidade residual
 
@@ -53,7 +53,7 @@ as identidades exatas incluem
 \operatorname{ord}(1-x)=80,\quad
 y^{32}=x.
 \]
-A compatibilidade da colagem interna em \(\mathbb F_{25}\) restringe os geradores circulares compatíveis. Usando a fórmula de índice de Sinnott e o cálculo \(h^+=1\) para o subcampo real de condutor 15, a etapa AH.7.428 conclui que as unidades compatíveis dos blocos têm segunda coordenada em \(\langle y\rangle\).
+A AH.7.428 propõe a inclusão superior da imagem em \(\mathbb F_3^\times\times\langle y\rangle\), usando geradores completos das unidades compatíveis. A auditoria encontrou lacuna na explicitação das reduções dos geradores do divisor 5; essa inclusão superior ainda não está homologada.
 
 A unidade \(1+t\in B\), juntamente com \(-1\), fornece as imagens \((2,y)\) e \((2,-1)\). Como \(y^{20}=-1\), essas imagens geram
 \[
@@ -61,7 +61,7 @@ A unidade \(1+t\in B\), juntamente com \(-1\), fornece as imagens \((2,y)\) e \(
 =\mathbb F_3^\times\times\langle y\rangle,
 \qquad |\operatorname{im}\Delta|=80.
 \]
-O alvo tem ordem 160. Portanto,
+O alvo tem ordem 160. A inclusão inferior de ordem 80 mostra apenas que \(|\operatorname{im}\partial|\) divide 2; a ordem exata é 1 ou 2 até a inclusão superior ser certificada.
 \[
 \operatorname{im}\partial\cong C_2.
 \]
@@ -86,17 +86,17 @@ A classe
 \[
 [P_u]-[R]\in K_0(R)
 \]
-é o elemento não nulo da imagem da fronteira e tem ordem exatamente 2. Assim, a etapa AH.7.429 transforma a informação abstrata de ordem 2 em um representante explícito de módulo.
+é um representante condicional do elemento não nulo: a afirmação depende de provar que \(1-x\notin\operatorname{im}\Delta\), o que requer a inclusão superior ainda sob auditoria. A classe em \(K_0(R)\) não é a torção em \(\operatorname{Wh}(C_{15})\).
 
 ## 30.6. O que ainda não foi demonstrado
 
-O resultado sobre a fronteira externa não determina a classe de \(F_3^{(4)}\) em \(\operatorname{Wh}(C_{15})\). Permanecem abertas:
+A AH.7.432 prova que a classe de \(F_3^{(4)}\) é não trivial e de ordem infinita em \(\operatorname{Wh}(C_{15})\), por argumento independente da fronteira. Permanecem abertas:
 1. a análise das colagens internas que definem os blocos \(A\) e \(B\);
 2. a identificação precisa das classes em \(K_1(A)\) e \(K_1(B)\) associadas à unidade residual;
 3. o acompanhamento dessas classes através das sequências de Mayer–Vietoris internas;
-4. a passagem final a \(\operatorname{Wh}(C_{15})\), quocientando as unidades triviais \(\{\pm t^j\}\).
+4. a construção de uma base integral explícita e a obtenção das coordenadas inteiras da torção, além da comparação dos multiplicadores admissíveis.
 
-Nenhuma conclusão de trivialidade ou não trivialidade da torção residual é afirmada neste capítulo.
+A não trivialidade e a infinitude da classe residual do representante \(a=4\) estão demonstradas na AH.7.432; as coordenadas e a comparação completa dos mapas permanecem abertas.
 
 ## 30.7. Fontes e leitura complementar
 
@@ -120,9 +120,9 @@ Os registros técnicos e seus limites prevalecem sobre esta síntese editorial.
 
 A etapa AH.7.430 isolou a contribuição das unidades circulares reais compatíveis. A auditoria de continuidade corrigiu as reduções: essa imagem tem ordem 8, não 16. A etapa AH.7.431 completou o pareamento da parte de raízes da unidade: \(\zeta_{15}\mapsto s\) em \(\mathbb F_{25}\) pode ser pareada com \(s\in\mu_6\), e \(\zeta_{15}\mapsto x=y^{32}\) em \(\mathbb F_{81}\). Assim, todo elemento de \(\mu_{30}\) é compatível, e sua imagem é gerada por \((1,y^{32})\) e \((-1,-1)\).
 
-Com os geradores da parte real compatível \((-1,y^{30})\) e \((1,y^5)\), as potências \(y^{30},y^5,y^{32},y^{20}\) geram \(\langle y\rangle\), pois \(\gcd(40,30,5,32,20)=1\). Também se obtém separadamente o fator \(\mathbb F_3^\times\). A imagem combinada tem, portanto, ordem 80 e coincide com o subgrupo já determinado na AH.7.428. Esta seção esclarece a diferença entre a imagem da parte real (16) e a imagem combinada (80), sem alterar o resultado anterior.
+Com as reduções corrigidas, os expoentes relevantes são \(30,10,32,20\), que geram \(\langle y^2\rangle\), não \(\langle y\rangle\). A imagem gerada apenas pela parte real compatível e por \(\mu_{30}\) tem ordem 40. A unidade \(1+t\), separadamente, fornece a inclusão inferior de ordem 80 para \(\operatorname{im}\Delta\). A inclusão superior necessária para determinar a fronteira segue em auditoria.
 
-A conclusão sobre a contenção superior continua apoiada na análise de todos os geradores circulares da AH.7.428; a AH.7.431 explicita a compatibilidade da parte \(\mu_{30}\), não substitui essa análise. A classe de \(F_3^{(4)}\) em \(\operatorname{Wh}(C_{15})\) permanece em aberto.
+A AH.7.431 é aceita apenas como lema de compatibilidade de \(\mu_{30}\); sua conclusão de ordem 80 para a soma “unidades reais + raízes” foi corrigida. A inclusão superior de AH.7.428 requer completar as reduções de todos os geradores, em especial as razões do divisor 5. A classe de \(F_3^{(4)}\) já foi provada não trivial e de ordem infinita na AH.7.432.
 
 
 ## 30.10. Não trivialidade e ordem infinita da torção residual

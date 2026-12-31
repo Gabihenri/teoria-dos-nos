@@ -122,6 +122,6 @@ Assim, neste caso, a torção de Whitehead funciona como obstrução efetiva à 
 - AH.7.417–418 — realização geométrica da inversão e classificação por multiplicador e grau.
 - AH.7.446-C15 — base integral de (operatorname{Wh}(C_{15})).
 - AH.7.447-C15 — comparação das torções das quatro autoaplicações.
-- F. T. Farrell? Não se acrescenta referência secundária não verificada; a simplicidade de homeomorfismos é atribuída a Chapman, conforme a referência citada por Lück no Teorema 2.1(5).
+- T. A. Chapman, resultado de que homeomorfismos entre complexos CW finitos são equivalências simples, citado por Lück no Teorema 2.1(5).
 
 **Classificação:** argumento dedutivo a partir dos teoremas de classificação citados e dos cálculos já certificados nas etapas anteriores. Não houve nova execução de CI nesta etapa. Não se faz alegação de originalidade ou prioridade.

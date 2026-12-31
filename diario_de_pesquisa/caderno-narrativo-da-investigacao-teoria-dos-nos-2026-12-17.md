@@ -575,6 +575,6 @@ A AH.7.482 calcula núcleo e conúcleo do funcional da AH.481. O núcleo é a di
 A AH.7.483 estabelece que qualquer homomorfismo de um grupo de torção para \(\mathbb Z\) é nulo. Assim, as restrições a subgrupos de posto dois, embora úteis para a parte livre, são estruturalmente incapazes de revelar a componente torsional de \(H^2\). A investigação muda de estratégia: em vez de acumular novas restrições com alvo livre, deverá construir cochains globais no quociente afim ou uma resolução com informação torsional.
 
 
-## 62. O cociclo global é avaliado em ciclos de relações (31/12/2026)
+## 62. O cociclo global é avaliado em ciclos de relações
 
-Na AH.7.484, o cociclo explícito de AH.476 foi avaliado em ciclos bar associados às relações de comutação, conjugação e à relação quadrática do grupo cristalográfico. Surgem inteiros concretos em cada modelo. Esse é um avanço sobre as restrições a subgrupos: agora avaliamos o representante global em ciclos construídos a partir da apresentação. Ainda falta calcular as relações de 3-cadeias e identificar uma base de homologia; por isso, não atribuímos ainda coordenadas torsionais ao produto.
+**Correção de auditoria:** A auditoria da AH.484 refinou a construção: palavras de relação não geram automaticamente ciclos bar. Apenas os seis comutadores, após corrigir os termos inversos, deram ciclos genuínos usados no cálculo. As avaliações M3 foram corrigidas. A investigação preserva a ressalva: ainda não há base de (H_2) nem coordenadas torsionais globais.

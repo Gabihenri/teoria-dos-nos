@@ -527,3 +527,7 @@ As redes invariantes de \(\Lambda^3T_i^*\) têm bases \((e_{123},e_{124})\) em \
 E_3^{2,3}\cong\mathbb Z/2,\ 0,\ 0
 \]
 para \(M_1,M_2,M_3\). O domínio \(E_3^{0,4}\cong\mathbb Z\). Verificador: \`verificadores/ah7465_c15_d2_04_contraction.py\`.
+
+## 30.35. Anulação estrutural de \(d_3^{0,2}\) e \(d_3^{0,3}\) (AH.7.466-C15)
+
+Para coeficientes triviais, a resolução periódica de \(C_2\) tem diferenciais cochain \(0,2,0,2,\ldots\). Logo \(H^3(C_2;\mathbb Z)=\ker(2)/\operatorname{im}(0)=0\), de modo que \(E_3^{3,0}=0\) e \(d_3^{0,2}=0\). Além disso, a AH.7.462-C15 provou que \(d_2^{1,2}:E_2^{1,2}\to E_2^{3,1}\) é sobrejetivo nos três modelos; como \(E_2^{5,0}=H^5(C_2;\mathbb Z)=0\), segue \(E_3^{3,1}=0\). Portanto \(d_3^{0,3}=0\). Não se extrapola a fórmula de contração de \(d_2\) para diferenciais de ordem três. Permanece em aberto \(d_3^{0,4}:E_3^{0,4}\to E_3^{3,2}\). Verificador: \`verificadores/ah7466_c15_d3_zero_targets.py\`.

@@ -680,3 +680,8 @@ A rede fixa integral \(\Lambda_i^+=\ker(H_i-I)\cap\mathbb Z^4\) tem bases \(e_3,
 ## 30.50. Núcleo e conúcleo do funcional de restrição (AH.7.482-C15)
 
 Na base integral \(B_i=(a_i,b_i)\) da rede fixa, o funcional da AH.481 tem coordenadas \((0,1),(0,-2),(0,2)\). Seu núcleo é \(\mathbb Z a_i\) em todos os modelos; as imagens são \(\mathbb Z,2\mathbb Z,2\mathbb Z\), e os conúcleos, respectivamente, \(0,\mathbb Z/2,\mathbb Z/2\). O fator dois é uma obstrução à sobrejetividade do funcional na rede fixa, não uma identificação automática com a torção de \(H^2\). Verificador: \`verificadores/ah7482_c15_restriction_kernel_cokernel.py\`.
+
+
+## 30.51. Invisibilidade da torção sob restrições a subgrupos de posto dois (AH.7.483-C15)
+
+Toda restrição \(H^2(M_i;\mathbb Z)\to H^2(B\mathbb Z^2;\mathbb Z)\cong\mathbb Z\) anula a torção, pois qualquer homomorfismo de um grupo de torção para \(\mathbb Z\) é nulo. Portanto, os ideais-imagem \(\mathbb Z,2\mathbb Z,2\mathbb Z\) das AH.480–482 informam a parte livre e não identificam a componente torsional do produto cup. Refinar apenas essas restrições não resolve a ambiguidade: será necessário um cálculo global de cochains/cobordos ou um alvo com torção. Verificador: \`verificadores/ah7483_c15_torsion_invisibility_restrictions.py\`.

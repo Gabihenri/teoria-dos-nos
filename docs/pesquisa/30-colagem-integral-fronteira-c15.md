@@ -364,3 +364,20 @@ H_\mu=\langle(-1,-1),(1,x)\rangle
 de ordem 10. Mas \(H_\mu\) já é a imagem das unidades \(-1,t\in A\). Logo o subgrupo de \(K_1(B)\) construído pelo reticulado AH.7.441-C15 não amplia a imagem de \(\Delta\) no quadrado externo.
 
 Esta conclusão não calcula a imagem completa de \(K_1(B)\): unidades fora do subgrupo estudado ainda podem ampliar \(\operatorname{im}\Delta\). O verificador finito é \`verificadores/ah7442_c15_internal_pullback_image.py\`.
+
+
+## 30.19. Levantamentos integrais de combinações mistas
+
+A etapa AH.7.439-C15 constrói três unidades explícitas em \(R=\mathbb Z[C_{15}]\) cujas avaliações ciclotômicas são, respectivamente, \((1,1,1,\eta_4)\), \((1,1,1,\eta_2^4)\) e \((1,1,u_5^4,\eta_2^2)\). Os polinômios são \(P_4=\eta_4-N\),
+\[
+\begin{aligned}
+P_{20}={}&47+37t+16t^2-4t^3-18t^4-23t^5-19t^6-12t^7-12t^8\\
+&-19t^9-23t^{10}-18t^{11}-4t^{12}+16t^{13}+37t^{14},
+\end{aligned}
+\]
+\[
+P_{24}=5+2t+t^2-2t^4-t^5-2t^6-2t^9-t^{10}-2t^{11}+t^{13}+2t^{14}.
+\]
+Para cada um, a inversa do alvo ciclotômico também tem levantamento com coeficientes inteiros; logo os três polinômios são unidades de \(R\). Os vetores de expoentes \((0,1,0),(4,0,0),(2,0,4)\), na base \((\eta_2,\eta_4,u_5)\), geram subreticulado de índice 16 em \(\mathbb Z^3\).
+
+Este é um resultado construtivo: a obstrução aos levantamentos puros de \(\eta_2\) e \(u_5\) não impede combinações mistas. Não se conclui que o subreticulado seja maximal, nem que as classes correspondentes formem uma base de \(\operatorname{Wh}(C_{15})\). Ainda é necessário calcular relações módulo \(\pm t^j\), determinar o subgrupo completo de levantamentos e seu índice no grupo de Whitehead.

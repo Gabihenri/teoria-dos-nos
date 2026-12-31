@@ -1317,3 +1317,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa AH.7.518-C15 — obstruções de Bockstein nos reladores — 31/12/2026](etapa-583cz3ah7-518-c15-bockstein-relator-obstruction-2026-12-31.md) — matrizes de levantamento dos caracteres módulo dois.
 
 - [Etapa AH.7.519-C15 — modelo bar global — 31/12/2026](etapa-583cz3ah7-519-c15-bieberbach-bar-model-2026-12-31.md) — identificação asférica via grupos de Bieberbach.
+
+- [Etapa AH.7.520-C15 — auditoria cruzada dos ciclos Tor — 31/12/2026](etapa-583cz3ah7-520-c15-tor-cup-crossaudit-2026-12-31.md) — concordância entrada a entrada das matrizes cup.

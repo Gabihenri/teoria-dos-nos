@@ -493,3 +493,10 @@ Dois termos que pareciam conservar torção quando se olhava apenas para a image
 A AH.7.469-C15 fechou o último possível caminho de saída para a classe de volume. A periodicidade de dois identifica \(d_2^{4,1}\) com o diferencial sobrejetivo já estudado em grau anterior. A imagem entrante de \(d_2^{2,2}\) e o núcleo de \(d_2^{4,1}\) têm as mesmas ordens, e a identidade \(d_2^2=0\) fornece a inclusão; assim \(E_3^{4,1}=0\).
 
 Com isso, os alvos de \(d_3^{0,4}\) e \(d_4^{0,4}\) são nulos. O alvo de \(d_5^{0,4}\) também é nulo pela cohomologia de \(C_2\) com coeficientes triviais, e para ordens maiores não há bidegrau de destino. Como não existem diferenciais entrando na coluna \(p=0\), a classe \(2\mathbb Z\) de \(E_3^{0,4}\) sobrevive até \(E_\infty\). Os demais termos de grau total quatro já são nulos. Portanto \(H^4(M_i;\mathbb Z)\cong\mathbb Z\) para os três quocientes afins. A investigação agora pode concentrar-se nas extensões integrais de graus um a três e nos produtos cup.
+
+
+## 49. A estrutura aditiva integral é determinada (31/12/2026)
+
+A AH.7.470-C15 transforma a estabilização da sequência de Cartan–Leray em grupos de cohomologia integral. Os únicos termos de torção que sobrevivem nas filtrações de graus dois e três são os mesmos módulos \(T_i\): \((\mathbb Z/2)^2\) para o primeiro modelo e \(\mathbb Z/2\) para os outros dois. Como os quocientes livres são \(\mathbb Z^2\), as extensões se cindem como grupos abelianos, embora a cisão não seja canônica.
+
+O resultado determina \(H^0\) a \(H^4\) como grupos: \(H^1\) tem posto dois; \(H^2\) e \(H^3\) têm posto dois e a torção indicada; \(H^4\) é infinito cíclico. A distinção entre estrutura aditiva e multiplicativa permanece essencial: os grupos estão determinados, mas os produtos cup integrais, sobretudo os que envolvem torção, ainda não foram calculados.

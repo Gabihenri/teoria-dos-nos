@@ -261,3 +261,6 @@ O quociente \(W_i=H^1(F_2)/\operatorname{im}H^1(\mathbb Z)\) é útil para conta
 
 
 **AH.7.519-C15 (31/12/2026):** os três quocientes afins são \(K(\Gamma_i,1)\) por sua estrutura de Bieberbach. O complexo bar normalizado calcula a cohomologia global e o produto cup; ainda falta uma base certificada de \(H_2(M_i;\mathbb F_2)\).
+
+
+**AH.7.520-C15 (31/12/2026):** auditoria independente recompõe os ciclos Tor da AH.501 e confirma as 50 entradas das matrizes de avaliação cup da AH.516. A geração total de \(H_2(F_2)\) permanece em aberto.

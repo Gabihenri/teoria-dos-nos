@@ -98,3 +98,4 @@ A publicação acompanha o repositório científico e organiza uma possível obr
 
 **AH.7.457-C15 (31/12/2026):** as três variedades foram descritas como quocientes livres de T⁴ por involuções afins; a página E2 de Cartan–Leray foi calculada exatamente. Diferenciais e anel integral permanecem em aberto. Verificador: verificadores/ah7457_c15_cartan_leray_e2.py.
 
+**AH.7.458-C15 (31/12/2026):** o diferencial (d_2^{0,1}) da sequência de Cartan–Leray foi calculado pelo emparelhamento dos covetores invariantes com o vetor de extensão (a_i) módulo 2. É sobrejetivo nos três exemplos; (E_3^{2,0}=0) e (E_3^{0,1}\cong\mathbb Z). Os demais diferenciais e o anel integral permanecem em aberto. Verificador: verificadores/ah7458_c15_transgressao_grau1.py.

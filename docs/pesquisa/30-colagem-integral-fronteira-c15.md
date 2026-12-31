@@ -211,3 +211,18 @@ F_3^{(4)}(\zeta)=\zeta^3\eta_4.
 Nos componentes de condutores 3 e 5, as avaliações são \(F_3^{(4)}(\zeta_3)=1\) e \(F_3^{(4)}(\zeta_5)=\zeta_5^3\). Logo, a parte real não torsional da avaliação aparece apenas no componente de condutor 15 e corresponde a \(\eta_4\).
 
 Na base integral \((\eta_2,\eta_4,u_5)\) de \(E(K^+)/\{\pm1\}\), a coordenada dessa unidade real é \((0,1,0)\). Esta não é ainda a coordenada de \([F_3^{(4)}]\) em \(\operatorname{Wh}(C_{15})\): a avaliação componente a componente não basta para garantir integralidade no anel de grupo, pois permanecem as congruências de colagem entre os fatores ciclotômicos. A raiz \(\zeta^3\) deve igualmente ser considerada dentro do quociente global por unidades triviais.
+
+
+## 30.14. Normalização integral da unidade η₄
+
+A etapa AH.7.436 estabelece uma identidade no próprio anel \(R=\mathbb Z[C_{15}]\). A unidade circular \(\eta_4\) admite a expressão de Laurent
+\[
+\eta_4=(1+t+t^2+t^3)(1+t^{-1}+t^{-2}+t^{-3}),
+\]
+cuja augmentation é 16. Com \(N=1+t+\cdots+t^{14}\), a unidade \(U_4=\eta_4-N\) tem augmentation 1. Como \((1+t+t^2+t^3)^2=t^3\eta_4\) e \(t^3N=N\), a unidade residual da AH.7.405 satisfaz exatamente
+\[
+\boxed{F_3^{(4)}=t^3U_4=t^3(\eta_4-N).}
+\]
+Consequentemente, \([F_3^{(4)}]=[U_4]\) em \(\operatorname{Wh}(C_{15})\), e a torção é \([U_4]^{-1}\). Trata-se de uma identificação integral de representantes, não apenas de igualdade de avaliações ciclotômicas.
+
+O resultado não fornece uma coordenada numa base integral de \(\operatorname{Wh}(C_{15})\). Em particular, não se deve chamar \([U_4]\) de “uma coordenada unitária” antes de construir os levantamentos compatíveis das demais direções e provar que eles formam uma base. A AH.7.436 apenas fornece um representante normalizado explícito da classe residual.

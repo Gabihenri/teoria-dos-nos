@@ -75,7 +75,7 @@ Logo, na base circular ordenada \((\varepsilon_2,\varepsilon_3,\varepsilon_4,\va
 
 Na base \((\alpha_1,\ldots,\alpha_5)\), resolvendo \(M_{13}v_\alpha=v_\varepsilon\), obtém-se
 \[
-\boxed{v_\alpha=(-2,-1,0,-1,-1)}.
+\boxed{v_\alpha=(2,1,1,1,1)}.
 \]
 
 ## 4. Comparação dos três primos

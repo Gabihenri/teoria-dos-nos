@@ -31,3 +31,5 @@
 - [Etapa AH.7.464-C15 — diferencial \(d_2^{1,3}\) — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-464-c15-d2-13-contraction-2026-12-31.md) — diferencial injetivo nos três modelos; \(E_3^{1,3}=0\); cokernels calculados exatamente.
 
 - [Etapa AH.7.465-C15 — diferencial \(d_2^{0,4}\) — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-465-c15-d2-04-contraction-2026-12-31.md) — imagem \(\mathbb Z/2\) nos três modelos; \(E_3^{2,3}\) é \(\mathbb Z/2\) em \(M_1\) e nulo em \(M_2,M_3\). Verificador: verificadores/ah7465_c15_d2_04_contraction.py.
+
+- [Etapa AH.7.466-C15 — anulação estrutural de \(d_3^{0,2}\) e \(d_3^{0,3}\) — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-466-c15-d3-zero-targets-2026-12-31.md) — os dois diferenciais se anulam por nulidade dos alvos \(E_3^{3,0}\) e \(E_3^{3,1}\); \(d_3^{0,4}\) permanece aberto. Verificador: verificadores/ah7466_c15_d3_zero_targets.py.

@@ -130,3 +130,5 @@
 - [Etapa AH.7.513-C15 — polarização e produtos mistos de classes adicionais — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-513-c15-mixed-extra-h1-constraints-2026-12-31.md) — identifica o único produto misto adicional em M1 e a restrição de Cartan.
 
 - [Etapa AH.7.514-C15 — cociclos explícitos de \(H^1(M;\mathbb F_2)\) — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-514-c15-explicit-mod2-cocycles-2026-12-31.md) — bases de caracteres e representantes cociclo para os produtos cup.
+
+- [Etapa AH.7.515-C15 — testemunhas de meia-relação para a 2-torção — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-515-c15-half-relator-torsion-2026-12-31.md) — certificados inteiros \(B_ic=2z\) para os geradores de torção em \(H_1\).

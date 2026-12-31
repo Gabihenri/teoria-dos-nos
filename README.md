@@ -176,3 +176,6 @@ A publicação acompanha o repositório científico e organiza uma possível obr
 
 
 **AH.7.494-C15 (31/12/2026):** ação matricial explícita \((x,e)\mapsto(Px,Qe+Cx)\) de \(GL_2(\mathbb F_2)\), \(GL_r(\mathbb F_2)\) e \(M_{r\times2}(\mathbb F_2)\) sobre as classes de extensão. Enumeração das órbitas confirmará os tamanhos AH.493; classe geométrica efetiva ainda aberta.
+
+
+**AH.7.495-C15 (31/12/2026):** na órbita livre-acoplada, a inclusão da rede livre inicial na rede livre total tem forma normal de Smith (1,2), índice dois; a torção é preservada. Verificador: verificadores/ah7495_c15_index_two_overlattice.py.

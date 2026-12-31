@@ -1,0 +1,23 @@
+name: Verify AH.7.485 H2 torus coinvariants
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "verificadores/ah7485_c15_h2_torus_coinvariants.py"
+      - ".github/workflows/verify-stage583cz3ah7-485-c15.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  h2-torus-coinvariants:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Verify integral H2 coinvariants
+        run: python verificadores/ah7485_c15_h2_torus_coinvariants.py

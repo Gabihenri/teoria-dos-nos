@@ -412,3 +412,25 @@ Assim, a base integral correta de \(E(K^+)/\{\pm1\}\) é
 e o subgrupo antigo \(\langle\eta_2,\eta_4,u_5\rangle\) tem índice 4, pois \(\eta_2=\xi_2^2\) e \(\eta_4=\xi_4^2\). Consequentemente, a coordenada real de \(\eta_4\) na base corrigida é \((0,2,0)\), não \((0,1,0)\).
 
 A fatoração integral \(F_3^{(4)}=t^3(\eta_4-N)\) não muda. O que muda é sua interpretação no grupo das unidades reais: a componente \(\eta_4\) ocupa duas vezes a direção \(\xi_4\). Nenhuma dessas coordenadas é ainda, por si só, uma coordenada integral em \(\operatorname{Wh}(C_{15})\). Os cálculos AH.7.438–442 continuam válidos para a família específica \(\eta_2^a\eta_4^b u_5^c\), mas não devem ser apresentados como classificação de todas as unidades reais.
+
+
+## 30.23. Fechamento da imagem externa e da fronteira de Milnor
+
+A AH.7.444-C15 completa a inclusão superior que faltava na auditoria AH.7.431. Com a base real corrigida \((\xi_2,\xi_4,u_5)\) e \(\lambda=1-\zeta_{15}\), o grupo de unidades de \(\mathcal O_{15}\) é gerado por \(\mu_{30}\), essas três unidades reais e \(\lambda\). A compatibilidade em \(D=\mathbb F_{25}\) impõe
+\[
+e+2c\equiv0\pmod4
+\]
+para o expoente \(e\) de \(\lambda\) e o expoente \(c\) de \(u_5\). Em particular, \(e\) é par. Como \((1-x)^2=y^{37}\) e \(y=1+x\) tem ordem 40, toda unidade compatível reduz na componente \(\mathbb F_{81}\) a uma potência de \(y\). O mesmo controle vale para o bloco \(A\).
+
+Logo
+\[
+\operatorname{im}\Delta\subseteq\mathbb F_3^\times\times\langle y\rangle.
+\]
+A inclusão inversa vem das unidades \(1+t\) e \(-1\), cujas imagens \((2,y)\) e \((2,-1)\) geram todo o produto, pois \(\gcd(21,40)=1\). Portanto
+\[
+\boxed{\operatorname{im}\Delta=\mathbb F_3^\times\times\langle y\rangle,\quad
+|\operatorname{im}\Delta|=80.}
+\]
+Como \(|K_1(C_0)|=160\), a fronteira externa tem imagem de ordem exatamente 2. O coset de \((1,1-x)\) é não trivial, e a classe de colagem \([P_{(1,1-x)}]-[R]\) da AH.7.429 é o elemento não nulo de ordem 2 em \(K_0(R)\).
+
+Este fechamento resolve a fronteira externa, mas não a classe residual de Whitehead. A construção de uma base integral de \(\operatorname{Wh}(C_{15})\), as coordenadas de \([F_3^{(4)}]^{-1}\) e a comparação dos multiplicadores continuam abertas.

@@ -812,3 +812,8 @@ A auditoria confirmou a identidade de cociclo dos produtos de caracteres e repro
 ## 31/12/2026 — AH.7.529-C15: levantamentos centrais de classe dois
 
 A investigação passou da busca genérica por novos cociclos a um modelo explícito de levantamento central. As condições de conjugação dupla e invariância dos comutadores produziram sistemas lineares de postos 3, 4 e 4. O espaço bruto de parâmetros tem dimensões 8, 7 e 7, mas ainda não é cohomologia: mudanças na escolha dos levantamentos podem identificar parâmetros distintos, e outras relações precisam ser verificadas. A etapa seguinte será calcular esse quociente antes de interpretar os parâmetros como classes.
+
+
+## 31/12/2026 — AH.7.530-C15: equivalência de levantamentos
+
+A escolha dos geradores levantados não é única. A ação das mudanças \(t_i\mapsto z^{u_i}t_i\) foi calculada sobre os parâmetros de classe dois e mostrou postos 1, 2 e 2 nos modelos M1, M2 e M3. Ao quocientar os espaços lineares de soluções de AH.529, restam dimensões 7, 5 e 5. São dimensões de um modelo de apresentação ainda incompleto, não de cohomologia. O trabalho seguinte deve testar as relações restantes e produzir cociclos globais antes de qualquer interpretação cohomológica.

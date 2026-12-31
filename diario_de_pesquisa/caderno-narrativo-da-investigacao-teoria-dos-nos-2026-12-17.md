@@ -440,3 +440,9 @@ A AH.7.459-C15 examinou o termo \(E_2^{1,1}\) da sequência de Cartan–Leray. O
 A AH.7.460-C15 levou a classe de extensão afim um grau adiante. Em grau dois, o diferencial \(d_2^{0,2}\) é a contração dos bivetores invariantes com a translação \(a_i=r_i^2\), tomada depois no quociente por normas do módulo dual. A aritmética integral mostra uma diferença nítida: em \(M_1\), uma das duas classes invariantes produz o covetor \((0,3,0,1)\), que não é uma norma e representa a classe não nula de ordem dois. Em \(M_2\) e \(M_3\), os covetores produzidos são normas e desaparecem no alvo.
 
 Assim, a imagem de \(d_2^{0,2}\) é \(\mathbb Z/2\) no primeiro caso e zero nos outros dois. Essa diferença é uma informação adicional da sequência espectral integral, além das diferenças já encontradas nos grupos de homologia. Ainda não foram determinados todos os diferenciais, as extensões finais ou os produtos cup integrais.
+
+## 40. A multiplicatividade fecha um diferencial, mas não o seguinte (31/12/2026)
+
+Na AH.7.461-C15, a estrutura multiplicativa da sequência de Cartan–Leray transforma a transgressão de grau um em informação para \(d_2^{2,1}\): a avaliação do covetor na classe de extensão produz o gerador de \(H^4(C_2;\mathbb Z)\). O mapa é sobrejetivo nas três variedades, embora o tamanho do núcleo dependa do caso.
+
+A auditoria também impediu uma conclusão precipitada. O alvo de \(d_2^{1,2}\) não desaparece: ele é \((\mathbb Z/2)^2\) em \(M_1\) e \(\mathbb Z/2\) em \(M_2,M_3\). Assim, o diferencial seguinte precisa de cálculo próprio. O avanço reforça a distinção entre uma consequência estrutural demonstrada e uma questão que ainda exige representantes explícitos.

@@ -143,3 +143,5 @@ A publicação acompanha o repositório científico e organiza uma possível obr
 **AH.7.478-C15 (31/12/2026):** a filtração de Cartan–Leray fornece \(0\to T_i\to H^2(M_i;\mathbb Z)\to\mathbb Z^2\to0\). A sequência cinde abstratamente, mas não canonicamente; a projeção livre do produto cup não determina sua parcela torsional. Verificador: verificadores/ah7478_c15_cl_filtration_degree2.py.
 
 **AH.7.479-C15 (31/12/2026):** a restrição do produto cup ao subgrupo afim \(\langle g\rangle\cong\mathbb Z\) é zero nos três modelos; a relação \(g^2=T(a_i)\), isoladamente, não detecta a componente torsional global.
+
+**AH.7.480-C15 (31/12/2026):** o produto cup restringe-se a subgrupos abelianos de posto dois com avaliações M1 \(1\), M2 \(-2\), M3 \(2\). A etapa também corrige \(q=-1\) no modelo M3 da AH.479.

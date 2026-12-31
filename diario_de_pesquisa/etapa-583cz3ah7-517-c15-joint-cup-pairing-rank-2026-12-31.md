@@ -24,3 +24,16 @@ O posto da matriz de emparelhamento mede quantas combinações dos ciclos são s
 Esta etapa não pressupõe o resultado: o posto é calculado e comparado com as dimensões UCT, com conclusão condicional ao valor obtido.
 
 Verificador: \`verificadores/ah7517_c15_joint_cup_pairing_rank.py\`.
+
+
+## 4. Resultado do posto conjunto (execução CI 53054292319)
+
+A eliminação gaussiana em \(\mathbb F_2\) produziu:
+\[
+\operatorname{rank}P_{M1}=5,\qquad
+\operatorname{rank}P_{M2}=2,\qquad
+\operatorname{rank}P_{M3}=2.
+\]
+As dimensões UCT de \(H_2(F_2)\) são \(6,4,4\), respectivamente. Portanto, os produtos de duas classes de grau um detectam subespaços de dimensões 5, 2 e 2 no espaço dual dos ciclos testados, mas **não** separam todas as dimensões de \(H_2(F_2)\). Em particular, o posto não é a dimensão do subespaço de ciclos gerado, e os ciclos com linhas nulas podem ser não triviais, apenas invisíveis aos produtos \(H^1\smile H^1\).
+
+A conclusão correta é que o emparelhamento cup de grau um não basta para certificar uma base de \(H_2(F_2)\). Faltam classes/cociclos de grau dois ou operações adicionais para detectar as direções restantes. Este é um resultado negativo informativo, não uma falha da CI.

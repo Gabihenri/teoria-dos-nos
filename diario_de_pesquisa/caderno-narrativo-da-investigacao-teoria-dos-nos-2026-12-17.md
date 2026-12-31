@@ -446,3 +446,9 @@ Assim, a imagem de \(d_2^{0,2}\) é \(\mathbb Z/2\) no primeiro caso e zero nos 
 Na AH.7.461-C15, a estrutura multiplicativa da sequência de Cartan–Leray transforma a transgressão de grau um em informação para \(d_2^{2,1}\): a avaliação do covetor na classe de extensão produz o gerador de \(H^4(C_2;\mathbb Z)\). O mapa é sobrejetivo nas três variedades, embora o tamanho do núcleo dependa do caso.
 
 A auditoria também impediu uma conclusão precipitada. O alvo de \(d_2^{1,2}\) não desaparece: ele é \((\mathbb Z/2)^2\) em \(M_1\) e \(\mathbb Z/2\) em \(M_2,M_3\). Assim, o diferencial seguinte precisa de cálculo próprio. O avanço reforça a distinção entre uma consequência estrutural demonstrada e uma questão que ainda exige representantes explícitos.
+
+## 41. O diferencial de grau misto elimina os alvos de torção (31/12/2026)
+
+A AH.7.462-C15 retomou os grupos \(E_2^{3,1}\), que haviam sido calculados na etapa anterior e não podiam ser descartados por simples anulação. O produto cup com a classe de extensão, combinado à contração entre bivetores duais e translações, fornece representantes explícitos para \(d_2^{1,2}\).
+
+A checagem das redes integrais mostra que a aplicação é bem definida nos quocientes e que as imagens geram todo o alvo nos três modelos. Assim, \(d_2^{1,2}\) é sobrejetivo em cada variedade e \(E_3^{3,1}=0\). A conclusão é precisa, mas local: outros termos da sequência espectral e as extensões aditivas ainda precisam ser acompanhados antes de reconstruir a cohomologia integral final.

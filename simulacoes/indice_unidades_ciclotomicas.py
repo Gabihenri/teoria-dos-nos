@@ -16,7 +16,7 @@ def trim(v):
 
 def add(x,y):
     n=max(len(x),len(y))
-    return trim([(x[i] if i<len(x) else 0)+(y[i] if i<len(y) else 0) for i in range(n)])
+    return tuple(trim([(x[i] if i<len(x) else 0)+(y[i] if i<len(y) else 0) for i in range(n)]))
 
 def mul(x,y):
     z=[0]*(len(x)+len(y)-1)

@@ -713,3 +713,22 @@ E_2^{p,q}=H^p(C_2,\Lambda^qT_i^*)\Longrightarrow H^{p+q}(M_i;\mathbb Z).
 A página \(E_2\) foi calculada por Smith. Para \(M_1\), os grupos \(p>0\) par/ímpar, em \(q=0,\dots,4\), são respectivamente \((C_2,0)\), \((C_2^2,C_2^2)\), \((C_2^2,C_2^4)\), \((C_2^2,C_2^2)\), \((C_2,0)\). Para \(M_2,M_3\), são \((C_2,0)\), \((C_2,C_2)\), \((0,C_2^2)\), \((C_2,C_2)\), \((C_2,0)\), onde \(C_2=\mathbb Z/2\). Os postos de \(E_2^{0,q}\) são \(1,2,2,2,1\).
 
 Esta é apenas a página \(E_2\). Diferenciais, extensões e produtos cup integrais ainda precisam ser calculados; não se declara obtido o anel integral. Verificador: \`verificadores/ah7457_c15_cartan_leray_e2.py\`.
+
+## 30.27. Transgressão de grau um na sequência de Cartan–Leray (AH.7.458-C15)
+
+A extensão (1	o T_i	oGamma_i	o C_2	o1) é representada pelo vetor (a_i=r_i^2), com (r_i(x)=H_ix+a_i/2). Para cada covetor invariável (lambdain(T_i^*)^{C_2}), o diferencial transgressivo é
+[
+d_2^{0,1}(lambda)=lambda(a_i)pmod2in H^2(C_2;mathbb Z)congmathbb Z/2.
+]
+A fórmula é independente do levantamento, pois trocar (a_i) por (a_i+(I+H_i)b) altera o emparelhamento por (2lambda(b)).
+
+Bases integrais invariantes e valores:
+[
+egin{array}{c|cc|cc}
+ &lambda_1&lambda_2&d_2(lambda_1)&d_2(lambda_2)\ hline
+M_1&(1,0,1,0)&(0,3,0,1)&1&0\
+M_2&(3,0,2,0)&(0,1,0,1)&0&1\
+M_3&(3,-1,2,0)&(0,1,0,1)&1&1
+end{array}
+]
+Logo (d_2^{0,1}) é sobrejetivo nos três casos; (E_3^{2,0}=0) e (E_3^{0,1}congmathbb Z). Os núcleos são gerados, respectivamente, por ((0,3,0,1)), ((3,0,2,0)) e ((3,0,2,1)). A etapa determina apenas esse diferencial, não os demais diferenciais nem os produtos cup integrais. Verificador: `verificadores/ah7458_c15_transgressao_grau1.py`.

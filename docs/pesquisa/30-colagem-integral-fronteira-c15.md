@@ -1173,3 +1173,10 @@ Detalhes: [AH.7.541-C15](../../diario_de_pesquisa/etapa-583cz3ah7-541-c15-estabi
 A condição vetorial (I+H)v=0 tem núcleos inteiros de posto dois. Bases: M1 {(-1,0,1,0),(0,-1,0,3)}; M2 {(2,0,-3,0),(0,-1,0,1)}; M3 {(-2,0,3,0),(-1,-3,0,3)}. Isso restringe a parte vetorial de x no estabilizador, mas ainda não impõe a centralidade em N_c nem a equação da coordenada central.
 
 Detalhes: [AH.7.542-C15](../../diario_de_pesquisa/etapa-583cz3ah7-542-c15-nucleo-inteiro-identidade-mais-H-2026-12-31.md).
+
+
+## 30.110 — AH.7.543-C15: redução exata do estabilizador
+
+Com v=m b_1+n b_2 na base integral de AH.542, centralidade e a coordenada central de x phi(x)=1 dependem apenas de (m,n) módulo 2. Assim, há quatro resíduos por parâmetro admissível a verificar. O resultado permanece restrito ao ansatz de classe dois; não classifica extensões gerais nem identifica automaticamente classes de H².
+
+Detalhes: [AH.7.543-C15](../../diario_de_pesquisa/etapa-583cz3ah7-543-c15-reducao-exata-estabilizador-secao-2026-12-31.md).

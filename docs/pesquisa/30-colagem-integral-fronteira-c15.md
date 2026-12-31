@@ -1041,3 +1041,14 @@ Foram avaliados todos os produtos ordenados de caracteres da base de (H^1(M_i;\m
 A redução exata em \(\mathbb F_2\) das matrizes AH.522 deu, para M1, M2 e M3, respectivamente, dimensões dos núcleos à esquerda 3, 5 e 5, e dos núcleos à direita 11, 7 e 7. As bases à esquerda são coordenadas unitárias associadas a linhas de avaliação nula: em M1, ciclos de comutadores (0,2), (1,2), (2,3); em M2/M3, (0,1), (0,2), (1,2), (1,3), (2,3). O núcleo à direita reúne combinações dos produtos ordenados de classes de grau um que se anulam nos ciclos selecionados.
 
 **Ressalva:** são núcleos das matrizes restritas, não identificações com \(H_2\), com o núcleo do produto cup global ou com classes globais de \(H^2\). Sem um teorema de geração dos ciclos, não se pode fazer essa passagem. A construção de cociclos globais adicionais de grau dois permanece em aberto; a classe de Whitehead em C15 continua não determinada. Verificador: \`verificadores/ah7523_c15_cup_pairing_kernels.py\`.
+
+
+## 30.91. Cociclos globais de Bockstein no complexo bar (AH.7.524-C15)
+
+Para cada caráter \(\\chi:\\Gamma\\to\\mathbb F_2\), tomando o levantamento binário \(\\tilde\\chi:\\Gamma\\to\\{0,1\\}\), define-se
+\[
+ b_\\chi(g,h)=\\frac{\\tilde\\chi(g)+\\tilde\\chi(h)-\\tilde\\chi(gh)}2.
+\]
+O numerador é par; a identidade de cobordo implica \(\\delta b_\\chi=0\) em cochains inteiras. Módulo dois, \(b_\\chi(g,h)=\\chi(g)\\chi(h)\), de modo que sua redução é o cociclo \(\\chi\\smile\\chi=Sq^1(\\chi)\). As avaliações nos ciclos UCT-Tor recuperam as matrizes diagonais da AH.521: M1 tem linhas (0,0,1,0) e (0,0,0,1); M2/M3 têm (0,0,1).
+
+**Limite:** são representantes globais da imagem de \(Sq^1\), não cociclos adicionais independentes que completem \(H^2(\\Gamma;\\mathbb F_2)\). A construção não identifica o quociente completo cociclos/cobordos e não determina a classe de Whitehead. Verificador: \`verificadores/ah7524_c15_integral_bockstein_bar_cocycles.py\`.

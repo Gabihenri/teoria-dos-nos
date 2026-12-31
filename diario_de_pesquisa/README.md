@@ -1199,3 +1199,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa AH.7.461-C15 — \(d_2^{2,1}\) e alvo de \(d_2^{1,2}\) — 31/12/2026](etapa-583cz3ah7-461-c15-d2-21-d12-2026-12-31.md) — \(d_2^{2,1}\) é sobrejetivo nas três variedades; calcula-se \(E_2^{3,1}\) não nulo e mantém-se \(d_2^{1,2}\) em aberto.
 
 - [Etapa AH.7.462-C15 — \(d_2^{1,2}\) por cup-contração — 31/12/2026](etapa-583cz3ah7-462-c15-d2-12-contraction-2026-12-31.md) — calcula a contração com a classe de extensão, verifica a boa definição nos quocientes e prova a sobrejetividade em \(M_1,M_2,M_3\).
+
+- [Etapa AH.7.463-C15 — diferencial \(d_2^{0,3}\) — 31/12/2026](etapa-583cz3ah7-463-c15-d2-03-contraction-2026-12-31.md) — calcula a contração em grau três, a imagem e o núcleo nos três modelos.

@@ -21,5 +21,5 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.x"
-      - name: Reconcile Bockstein image and UCT dimensions
+      - name: Run exact cohomological UCT decomposition
         run: python verificadores/ah7526_c15_cohomology_uct_bockstein_exact_sequence.py

@@ -662,3 +662,8 @@ A AH.499 observa que as seis avaliações bar genuínas da AH.484 são pares em 
 ## 78. A contribuição Tor que falta aos ciclos integrais (31/12/2026)
 
 A AH.500 esclarece por que os seis ciclos bar da AH.484 não bastam para decidir o produto módulo dois. A UCT acrescenta \(\operatorname{Tor}(H_1,\mathbb F_2)\): duas dimensões em M1 e uma em M2/M3. Essas classes não são reduções de ciclos integrais. O próximo cálculo precisa construir representantes de cadeias com fronteira duas vezes um ciclo de torção de \(H_1\), e então avaliar o cociclo cup neles.
+
+
+## 79. As classes Tor são representadas por cadeias bar explícitas (31/12/2026)
+
+A AH.501 constrói cadeias bar \(B_q\) com fronteira \(2z\), representando os geradores da contribuição UCT que faltavam. As avaliações do produto cup são \(0,3\) em M1, \(0\) em M2 e \(-24\) em M3. Todas são pares. A componente torsional de \(x_1\smile x_2\) é, portanto, nula nos três modelos. Em M1, as duas classes Tor foram avaliadas separadamente, e ambas deram paridade zero.

@@ -1,0 +1,20 @@
+name: Verify AH.7.542-C15 integral kernel
+on:
+  push:
+    branches: [main]
+    paths:
+      - "verificadores/ah7542_c15_integral_kernel_I_plus_H.py"
+      - ".github/workflows/verify-stage583cz3ah7-542-c15.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  integral-kernel:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Verify exact integral kernels
+        run: python verificadores/ah7542_c15_integral_kernel_I_plus_H.py

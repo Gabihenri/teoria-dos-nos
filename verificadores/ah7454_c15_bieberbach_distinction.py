@@ -132,10 +132,11 @@ def main():
         assert matmul(H, H) == I, key
         plus = d["plus"]
         minus = d["minus"]
-        P, N = transpose_columns(plus), transpose_columns(minus)
-        for col in plus:
+        P, N = plus, minus
+        for j in range(2):
+            col = tuple(P[i][j] for i in range(4))
             assert matvec(H, col) == col, (key, "fixed")
-        for col in minus:
+            col = tuple(N[i][j] for i in range(4))
             assert matvec(H, col) == tuple(-x for x in col), (key, "anti-fixed")
         basis = tuple(tuple(P[i][j] for j in range(2)) + tuple(N[i][j] for j in range(2))
                       for i in range(4))

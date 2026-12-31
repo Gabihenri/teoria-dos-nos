@@ -30,13 +30,13 @@ class TestNormalPlaneObliqueProjections(unittest.TestCase):
 
     def test_direction_in_source_normal_plane_is_rejected(self):
         directions=list(self.directions())
-        directions[0]=(F(0),F(1),F(-1))
+        directions[0]=(F(1),F(-1),F(0))
         report=audit_normal_plane_oblique_projections(self.vertices(),tuple(directions))
         self.assertFalse(report.certified)
 
     def test_direction_parallel_to_target_plane_is_rejected(self):
         directions=list(self.directions())
-        directions[0]=(F(0),F(1),F(-1,2))
+        directions[0]=(F(1),F(1),F(0))
         report=audit_normal_plane_oblique_projections(self.vertices(),tuple(directions))
         self.assertFalse(report.certified)
 

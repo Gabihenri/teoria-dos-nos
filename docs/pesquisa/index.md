@@ -19,6 +19,7 @@ A passagem de um nível ao seguinte exige um teorema ou uma construção explici
 - [Estudo de caso AH.7.722](02-estudo-de-caso-ah-722.md): exemplo de cálculo exato, interpretação geométrica e limite lógico de uma conclusão.
 - [Teorema de Reidemeister: demonstração e auditoria](03-teorema-reidemeister-demonstracao-auditada.md): equivalência entre isotopia ambiente e movimentos locais, com dependências e ressalvas.
 - [Movimentos de Reidemeister: modelos locais](04-movimentos-reidemeister-modelos-locais.md): análise separada dos tipos I, II e III, admissibilidade dos dados de cruzamento e consequências.
+- [Nó trivial e enlace de Hopf](05-no-trivial-e-enlace-de-hopf.md): exemplos fundamentais, número de ligação, grupo fundamental e cálculos de Alexander e Jones sob convenções declaradas.
 
 ## Corpus técnico
 

@@ -76,3 +76,5 @@
 - [Etapa AH.7.485-C15 — coinvariantes integrais de \(H_2(T^4)\) — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-485-c15-h2-torus-coinvariants-2026-12-31.md) — SNF de \(I-\Lambda^2H_i\) e descida do funcional cup.
 
 - [Etapa AH.7.486-C15 — termo \(E^2_{2,1}\) da sequência homológica — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-486-c15-homological-e2-21-2026-12-31.md) — cálculo de \(H_2(C_2;H_1(T^4;\mathbb Z))\).
+
+- [Etapa AH.7.487-C15 — classe integral da extensão afim — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-487-c15-affine-extension-class-2026-12-31.md) — cálculo de \(H^2(C_2;\mathbb Z^4)\) e da classe afim de ordem dois.

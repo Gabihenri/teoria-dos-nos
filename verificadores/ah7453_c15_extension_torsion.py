@@ -112,7 +112,7 @@ def main():
             # Basis (e2,e3,e4,S), with e1=2S-e3-e4.
         ),
     }
-    for key, (H, _description) in examples.items():
+    for key, H in examples.items():
         assert mat_mul(H, H) == I, key
         assert H != I, key
         assert rank_over_q(mat_sub(H, I)) == 2, key

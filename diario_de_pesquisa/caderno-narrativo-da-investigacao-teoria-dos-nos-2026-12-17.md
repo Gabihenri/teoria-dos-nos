@@ -682,3 +682,8 @@ A AH.503 estabelece que os produtos de uma classe livre de grau um com uma class
 ## 82. Os produtos com \(z=x_1x_2\) anulam-se por associatividade (31/12/2026)
 
 A AH.504 conclui \(x_1z=x_2z=0\) porque \(x_1^2=x_2^2=0\). Isso inclui a classe \(z\) com componente torsional em M1. A conclusão não deve ser extrapolada ao outro gerador livre de \(H^2\) nem aos geradores torsionais independentes.
+
+
+## 83. A forma de interseção possui um vetor isotrópico primitivo (31/12/2026)
+
+A AH.505 combina a primitividade da projeção livre de \(z=x_1x_2\) com \(z^2=0\) e dualidade de Poincaré. Em uma base integral adequada, a forma de interseção fica \(\left(\begin{smallmatrix}0&1\\1&m_i\end{smallmatrix}\right)\), de determinante \(-1\) e assinatura \((1,1)\). Ainda não sabemos se \(m_i\) é par ou ímpar; essa distinção não pode ser preenchida por conjectura.

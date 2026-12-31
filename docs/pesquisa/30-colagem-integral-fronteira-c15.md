@@ -879,3 +879,8 @@ Não foram calculados invariantes quadráticos adicionais associados às estrutu
 Para a sequência \(0\to\mathbb Z\xrightarrow{2}\mathbb Z\to\mathbb F_2\to0\), vale \(Sq^1=\rho_2\beta\). Pelos Bocksteins da AH.473, as imagens de \(\beta:H^1(F_2)\to H^2(\mathbb Z)\) e \(\beta:H^2(F_2)\to H^3(\mathbb Z)\) são as 2-torções dos grupos de chegada. A redução módulo dois é injetiva nessas subtorções, logo ambos os \(Sq^1\) têm posto \(r_i\), com \(r_1=2\), \(r_2=r_3=1\).
 
 Assim, \(Sq^1:H^1\to H^2\) tem núcleos de dimensão 2 em todos os modelos; \(Sq^1:H^2\to H^3\) tem núcleos de dimensões 4, 3 e 3. O primeiro núcleo coincide com a imagem de \(H^1(\mathbb Z)\to H^1(\mathbb F_2)\), de dimensão dois. O cálculo não determina matrizes em bases explícitas, \(Sq^2\), nem o anel cup completo módulo dois. Verificador: \`verificadores/ah7508_c15_sq1_bockstein.py\`.
+
+
+## 30.76. Anulação global de \(Sq^2\) pela fórmula de Wu (AH.7.509-C15)
+
+Pela instabilidade, \(Sq^2\) é zero em graus menores que dois. Em dimensão quatro, os alvos para graus três e quatro são nulos. Resta \(Sq^2:H^2(M_i;\mathbb F_2)\to H^4(M_i;\mathbb F_2)\). A fórmula de Wu dá \(\langle Sq^2(u),[M_i]\rangle=\langle v_2u,[M_i]\rangle\), e \(v_2=w_2+w_1^2=0\), pois os modelos são orientáveis e spin (AH.506). Como \(H^4(M_i;\mathbb F_2)\cong\mathbb F_2\) é detectado pela avaliação na classe fundamental, segue \(Sq^2(u)=0\) para todo \(u\). Portanto \(Sq^2\) é identicamente nula em todos os graus nos três modelos. Isso não determina o anel cup completo nem invariantes quadráticos refinados. Verificador: \`verificadores/ah7509_c15_sq2_wu.py\`.

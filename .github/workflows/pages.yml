@@ -49,7 +49,9 @@ jobs:
           test -s site/pesquisa/13-genero-minimo-trevo-alexander/index.html
           test -s site/pesquisa/14-calculo-fox-trevo/index.html
           test -s site/pesquisa/15-estrutura-grupo-trevo/index.html
-          test -s site/pesquisa/16-periferia-complemento-trevo/index.html\n          test -s site/pesquisa/17-geometria-cirurgias-trevo/index.html
+          test -s site/pesquisa/16-periferia-complemento-trevo/index.html
+          test -s site/pesquisa/17-geometria-cirurgias-trevo/index.html
+          test -s site/pesquisa/18-preenchimentos-excepcionais-trevo/index.html
           test -s site/simulacoes/nos_toroidais_3d.py
           test -s site/simulacoes/trevo_toroidal_3d.py
           test -s site/simulacoes/superficie_seifert_trevo.py
@@ -59,7 +61,9 @@ jobs:
           test -s site/simulacoes/certificado_genero_trevo.py
           test -s site/simulacoes/certificado_fox_trevo.py
           test -s site/simulacoes/estrutura_grupo_trevo.py
-          test -s site/simulacoes/periferia_trevo.py\n          test -s site/simulacoes/geometria_cirurgias_trevo.py
+          test -s site/simulacoes/periferia_trevo.py
+          test -s site/simulacoes/geometria_cirurgias_trevo.py
+          test -s site/simulacoes/preenchimentos_excepcionais_trevo.py
           python simulacoes/superficie_seifert_trevo.py
           python simulacoes/malha_toro_perfurado.py
           python simulacoes/triangulacao_ribbon_trevo.py
@@ -67,7 +71,9 @@ jobs:
           python simulacoes/certificado_genero_trevo.py
           python simulacoes/certificado_fox_trevo.py
           python simulacoes/estrutura_grupo_trevo.py
-          python simulacoes/periferia_trevo.py\n          python simulacoes/geometria_cirurgias_trevo.py
+          python simulacoes/periferia_trevo.py
+          python simulacoes/geometria_cirurgias_trevo.py
+          python simulacoes/preenchimentos_excepcionais_trevo.py
           test -d site/diario_de_pesquisa
           test -d site/fundamentos
           test -d site/fundamentals

@@ -1303,3 +1303,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa AH.7.512-C15 — quadrados das classes adicionais de \(H^1(F_2)\) — 31/12/2026](etapa-583cz3ah7-512-c15-extra-h1-squares-2026-12-31.md) — classes não integrais detectadas por \(u^2=Sq^1(u)\).
 
 - [Etapa AH.7.513-C15 — restrições para produtos mistos — 31/12/2026](etapa-583cz3ah7-513-c15-mixed-extra-h1-constraints-2026-12-31.md) — polarização e identidade de Cartan.
+
+- [Etapa AH.7.514-C15 — cociclos explícitos módulo dois — 31/12/2026](etapa-583cz3ah7-514-c15-explicit-mod2-cocycles-2026-12-31.md) — representantes de todos os produtos de geradores de grau um.

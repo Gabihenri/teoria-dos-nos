@@ -18,3 +18,5 @@ Simulações fornecem evidência e ajudam a encontrar padrões ou contraexemplos
 - `indice_unidades_ciclotomicas.py`: verifica identidades no anel inteiro do campo cúbico e a ação de Galois que transporta o par fundamental clássico para `(-beta,-alpha)`; a fundamentalidade é importada da referência Cohen.
 
 - `determinante_bass_c7.py`: verifica identidades exatas das normas relativas das duas unidades de Bass em `Z[a]/(f)` e calcula determinantes de reticulados; não calcula `SK1` nem o índice global em `Wh(C7)`.
+
+- `quadrado_milnor_c7.py`: verifica aumentos e congruências residuais das duas unidades de Bass e a estrutura de `F_7^*`; não calcula `K_1(O)`, `SK_1(O)` nem o índice em `Wh(C7)`.

@@ -361,3 +361,12 @@ Um cociclo é determinado por seu valor \(x\) no multiplicador 4. A condição d
 A torção geométrica \(v=(0,-2,0,3)\) é \(-q_0\), e satisfaz \(v=(I-M_4)w\), com \(w=(0,-1,0,0)\). Logo seu cociclo é cohomologicamente trivial, embora \(v\) continue sendo uma torção individual não nula e de ordem infinita na rede. A classe cohomológica não trivial é a paridade da direção \(p_0\). Ainda não se demonstrou que essa classe abstrata seja realizada por uma família geométrica de autoequivalências.
 
 O cálculo foi reproduzido por aritmética inteira exata, inclusive as 16 identidades de cociclo. A distinção entre um elemento de Whitehead não nulo e a classe de um cociclo em \(H^1\) evita uma conclusão equivocada: o cancelamento cohomológico não apaga a torção geométrica individual.
+
+
+## 31. O retrato cohomológico de grau baixo da ação em Whitehead (31/12/2026)
+
+A AH.7.451-C15 completa parte do retrato algébrico iniciado com a matriz \(M_4\). Além da classe de ordem dois em \(H^1\), o cálculo da resolução periódica tensorial de \(C_2\times C_2\) fornece \(H^2\cong(\mathbb Z/2)^4\). Os invariantes da rede são duas direções livres, geradas por \(e_3,e_4\), e os coinvariantes são \(\mathbb Z^2\oplus\mathbb Z/2\).
+
+O cálculo de \(H^2\) é inteiramente integral. Os cociclos de grau dois são descritos por seis parâmetros inteiros; os cobordos removem dois parâmetros e as paridades de quatro outros sobrevivem independentemente. Isso identifica quatro classes abstratas de ordem dois. O verificador constrói os diferenciais do complexo total e confirma \(d^2=0\), além das parametrizações e das imagens.
+
+A interpretação deve permanecer contida: essas classes pertencem à cohomologia do grupo de multiplicadores com coeficientes no reticulado de Whitehead. Não são, sem construção adicional, torções de autoequivalências nem obstruções geométricas realizadas. A próxima investigação deverá estudar se existe algum mecanismo topológico que realize essas classes, ou se há restrições geométricas que as excluam.

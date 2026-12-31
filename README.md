@@ -246,3 +246,6 @@ O quociente \(W_i=H^1(F_2)/\operatorname{im}H^1(\mathbb Z)\) é útil para conta
 
 
 **AH.7.515-C15 (31/12/2026):** certificados inteiros Bᵢc=2z para dois geradores de 2-torção em H₁(M1) e um em M2/M3. A realização das meias-relações em complexo celular/bar do espaço e a avaliação cup permanecem pendentes. Verificador: verificadores/ah7515_c15_half_relator_torsion.py.
+
+
+**AH.7.516-C15 (31/12/2026):** construção explícita no bar normalizado de ciclos módulo dois para a contribuição Tor de H₂(F₂), a partir de cadeias com fronteira 2z; avaliação dos cociclos cup da AH.514 nesses ciclos. A geração global e a tabela completa ainda requerem combinar com ciclos integrais e verificar independência. Verificador: verificadores/ah7516_c15_bar_tor_cycles.py.

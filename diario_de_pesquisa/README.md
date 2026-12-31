@@ -1271,3 +1271,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 
 - [Etapa AH.7.496-C15 — cálculo em cadeias de \(d_2\) — 31/12/2026](etapa-583cz3ah7-496-c15-chain-level-d2-2026-12-31.md) — identificação da diferencial pela classe de extensão.
 - [Etapa AH.7.497-C15 — reconstrução de \(H_2\) — 31/12/2026](etapa-583cz3ah7-497-c15-reconstruct-h2-2026-12-31.md) — conclusão da filtração homológica em grau dois.
+
+- [Etapa AH.7.498-C15 — detecção módulo dois da componente torsional do produto cup — 31/12/2026](etapa-583cz3ah7-498-c15-mod2-torsion-detection-2026-12-31.md) — separação da componente livre e torsional via redução.

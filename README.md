@@ -137,3 +137,5 @@ A publicação acompanha o repositório científico e organiza uma possível obr
 **AH.7.475-C15 (31/12/2026):** representantes explícitos de \(x_1\smile x_2\) como cociclos de grupo \(c(u,v)=\varphi(u)\psi(v)\), com \(\varphi(g)=x_1(a)/2\), \(\psi(g)=x_2(a)/2\). A redução do cociclo a coordenadas integrais de \(H^2\), necessária para obter a componente torsional, permanece aberta.
 
 **AH.7.476-C15 (31/12/2026):** a fórmula \(c(g,h)=\varphi(g)\psi(h)\) é explicitada na forma normal do grupo cristalográfico e satisfaz a identidade de 2-cociclo em todos os pares; verificador audita 74.088 triplas por modelo. A redução da classe a coordenadas integrais e torsionais continua aberta.
+
+**AH.7.477-C15 (31/12/2026):** a restrição do cociclo cup ao subgrupo de translações recupera \(x\wedge y\), isto é, a parcela livre, mas não detecta a torção porque \(H^2(T^4;\mathbb Z)\) é livre. A componente torsional exige resolução integral que retenha \(g^2=T(a_i)\). Verificador: verificadores/ah7477_c15_translation_restriction.py.

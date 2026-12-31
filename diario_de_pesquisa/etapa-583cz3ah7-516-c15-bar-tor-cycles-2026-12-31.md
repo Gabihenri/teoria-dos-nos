@@ -44,3 +44,30 @@ O verificador também avalia, módulo dois, os cociclos \(c_{\chi,\psi}(g,h)=\ch
 **Demonstrado:** cadeias bar integrais explícitas com fronteira \(2z\), ciclos módulo dois da parcela Tor e avaliações dos cociclos cup nesses representantes.
 
 Verificador: \`verificadores/ah7516_c15_bar_tor_cycles.py\`.
+
+
+## 5. Matrizes de avaliação Tor (base ordenada de \(H^1\))
+
+As saídas foram congeladas como asserções no verificador. Linhas e colunas seguem a ordem de caracteres listada na AH.514.
+
+Para M1, sobre os dois ciclos Tor:
+\[
+P_{M1}^{(1)}=
+\begin{pmatrix}
+0&0&1&0\\0&0&0&0\\1&0&1&0\\0&0&0&0
+\end{pmatrix},\qquad
+P_{M1}^{(2)}=
+\begin{pmatrix}
+0&1&0&1\\1&0&0&1\\0&0&0&0\\1&1&0&1
+\end{pmatrix}.
+\]
+Para M2:
+\[
+P_{M2}=\begin{pmatrix}0&0&0\\0&0&1\\0&1&1\end{pmatrix}.
+\]
+Para M3:
+\[
+P_{M3}=\begin{pmatrix}0&0&1\\0&0&0\\1&0&1\end{pmatrix}.
+\]
+As quatro matrizes são simétricas, como esperado para produtos de classes de grau um com coeficientes em \(\mathbb F_2\). Os valores não nulos demonstram que os cociclos de cup detectam a contribuição Tor; em M1, os dois ciclos dão matrizes distintas. As matrizes são avaliações nos ciclos Tor explicitamente construídos, não uma tabela completa do anel: ainda é necessário combinar com uma base verificada da imagem \(H_2(\mathbb Z)\otimes\mathbb F_2\) e provar a geração de \(H_2(\mathbb F_2)\).
+

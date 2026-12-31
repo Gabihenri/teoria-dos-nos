@@ -1,0 +1,63 @@
+site_name: "Teoria dos Nós — Estudos Matemáticos"
+site_description: "Publicação científica digital: fundamentos, demonstrações, fontes, dados, diagramas, verificadores e diário de pesquisa."
+site_author: "Leandro Sabino dos Santos"
+site_url: "https://gabihenri.github.io/teoria-dos-nos/"
+repo_url: "https://github.com/Gabihenri/teoria-dos-nos"
+repo_name: "Gabihenri/teoria-dos-nos"
+docs_dir: "."
+site_dir: "site"
+use_directory_urls: true
+strict: false
+
+theme:
+  name: material
+  language: pt
+  features:
+    - navigation.sections
+    - navigation.indexes
+    - navigation.path
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - content.tabs.link
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: teal
+
+plugins:
+  - search:
+      lang: pt
+  - awesome-pages
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - def_list
+  - footnotes
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.arithmatex:
+      generic: true
+  - pymdownx.details
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+
+extra_javascript:
+  - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
+
+exclude_docs: |
+  /site/
+  /.git/
+  /.github/
+  /__pycache__/
+  **/__pycache__/**
+  **/*.pyc
+  /index.html
+  /catalogo.json

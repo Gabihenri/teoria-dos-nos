@@ -20,6 +20,7 @@ A passagem de um nível ao seguinte exige um teorema ou uma construção explici
 - [Teorema de Reidemeister: demonstração e auditoria](03-teorema-reidemeister-demonstracao-auditada.md): equivalência entre isotopia ambiente e movimentos locais, com dependências e ressalvas.
 - [Movimentos de Reidemeister: modelos locais](04-movimentos-reidemeister-modelos-locais.md): análise separada dos tipos I, II e III, admissibilidade dos dados de cruzamento e consequências.
 - [Nó trivial e enlace de Hopf](05-no-trivial-e-enlace-de-hopf.md): exemplos fundamentais, número de ligação, grupo fundamental e cálculos de Alexander e Jones sob convenções declaradas.
+- [Poder de distinção e limites dos invariantes](06-poder-de-distincao-e-limites-dos-invariantes.md): comparação entre Hopf, Borromeu, unlink e um exemplo de pretzel; limites lógicos de Alexander, Jones, Milnor e grupo fundamental.
 
 ## Corpus técnico
 

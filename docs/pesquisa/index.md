@@ -35,7 +35,9 @@ A passagem de um nível ao seguinte exige um teorema ou uma construção explici
 
 - [Geometria das cirurgias no trevo](17-geometria-cirurgias-trevo.md): distinção entre geometria da base orbifold e geometria tridimensional da variedade preenchida.
 
-- [Preenchimentos excepcionais do trevo](18-preenchimentos-excepcionais-trevo.md): critério lens de Moser, cirurgia paralela à fibra, grupo e homologia dos preenchimentos.\n\n## Corpus técnico
+- [Preenchimentos excepcionais do trevo](18-preenchimentos-excepcionais-trevo.md): critério lens de Moser, cirurgia paralela à fibra, grupo e homologia dos preenchimentos.
+
+## Corpus técnico
 
 - [Fundamentos](../fundamentos/README.md): definições e resultados estruturantes, incluindo duas abordagens ao teorema de Reidemeister.
 - [Fundamentals e registros AH](../fundamentals/): desenvolvimento técnico avançado e registros numerados.

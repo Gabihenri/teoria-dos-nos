@@ -388,3 +388,12 @@ A AH.7.453-C15 testou as dezesseis classes de \(H^2(G,\operatorname{Wh}(C_{15}))
 O resultado exato é que somente três classes são livres de torção: os parâmetros de paridade \((m,a_3,a_4,c_3)\) são \((0,0,1,1)\), \((1,1,0,1)\) e \((1,1,1,1)\). As outras treze possuem um elemento de ordem dois. Em cada classe livre de torção, o subgrupo \(T=\langle L,S\rangle\) é abeliano, normal, maximal e isomorfo a \(\mathbb Z^4\), com índice dois. A ação do quociente \(C_2\) é fiel. Portanto, são grupos de Bieberbach de dimensão quatro e grupos fundamentais de variedades compactas planas.
 
 A descoberta fornece uma realização geométrica das extensões como grupos fundamentais de variedades planas, mas não identifica essas variedades com \(L(15,1)\), nem constrói autoequivalências lens. Além disso, as três classes em \(H^2(G,L)\) ainda precisam ser comparadas sob isomorfismos abstratos e equivalências afins; não se conclui que correspondam a três variedades não difeomorfas.
+
+
+## 34. Três grupos de Bieberbach, três tipos integrais de holonomia (31/12/2026)
+
+A AH.7.454-C15 responde à pergunta que ficou aberta na etapa anterior: as três classes livres de torção não são apenas classes cohomológicas diferentes; elas dão grupos abstratos dois a dois não isomorfos.
+
+O argumento usa o reticulado característico de translações \(T\cong\mathbb Z^4\). Para a involução de holonomia \(H\), comparamos os reticulados de vetores fixos e anti-fixos. O índice \([T:T^++T^-]\) vale 1, 2 e 6 nos três casos. Como um isomorfismo dos grupos de Bieberbach preservaria o subgrupo de translações e conjugaria integralmente as ações de holonomia, esses índices distintos impedem qualquer isomorfismo entre os grupos.
+
+A abelianização também separa a primeira extensão das outras duas, mas não separa o segundo e o terceiro casos; o índice integral de holonomia conclui a distinção. Portanto, as três extensões dão três variedades compactas planas não difeomorfas. A classificação afim completa e qualquer relação com o espaço lens \(L(15,1)\) continuam questões abertas.

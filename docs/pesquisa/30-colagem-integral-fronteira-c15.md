@@ -1152,3 +1152,10 @@ A auditoria AH.537 foi corrigida após o CI mostrar que sua primeira versão tes
 Com \(u=z^qt^a\), toma-se \(\alpha(1,1)=u\) e \(\alpha(e,d)=1\) nos outros três pares de \(C_2\). A lei \((n,e)(m,d)=(n\varphi^e(m)\alpha(e,d),e+d)\) é associativa quando \(\varphi^2=\operatorname{Inn}(u)\) e \(\varphi(u)=u\). Essas condições foram verificadas para os parâmetros admissíveis de AH.531; a identidade em todos os elementos segue do argumento de homomorfismos e da redução dos oito casos do quociente. A construção permanece condicionada ao ansatz C15 e não conclui a classificação de \(H^2\) ou a classe de Whitehead.
 
 Detalhes: [AH.7.539-C15](../../diario_de_pesquisa/etapa-583cz3ah7-539-c15-construcao-sistema-fatores-associatividade-2026-12-31.md).
+
+
+## 30.107 — AH.7.540-C15: mudança de seção
+
+Para uma nova seção \(s'=xs\), o fator do quadrado transforma-se em \(u'=x\varphi(x)u\), e a ação passa a \(\varphi'=\operatorname{Inn}(x)\circ\varphi\). As identidades \((\varphi')^2=\operatorname{Inn}(u')\) e \(\varphi'(u')=u'\) seguem algebricamente das condições anteriores. Como o núcleo \(N_c\) é não abeliano, essa transformação não deve ser identificada sem argumento adicional com um cobordo de cohomologia ordinária \(H^2(G;A)\).
+
+Detalhes: [AH.7.540-C15](../../diario_de_pesquisa/etapa-583cz3ah7-540-c15-mudanca-secao-transformacao-sistema-fatores-2026-12-31.md).

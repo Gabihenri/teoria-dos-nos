@@ -587,3 +587,31 @@ C=(m,2n,a_3,a_4).
 Mudanças dos levantamentos removem \(n,c_4\) e as partes pares de \(m,a_3,a_4,c_3\). As quatro paridades restantes dão representantes independentes de uma base de \(H^2\).
 
 A realização aqui demonstrada é **como extensões abstratas de grupos**. Não se provou que tais extensões sejam grupos fundamentais de variedades ou que sejam realizadas por autoequivalências de \(L(15,1)\). Verificador: \`verificadores/ah7452_c15_h2_extensions.py\`.
+
+
+## 30.22. Quais classes de extensão são livres de torção?
+
+A AH.7.453-C15 aplica o critério de restrição de \(H^2\) aos três subgrupos cíclicos de ordem dois de \(G=C_2\times C_2\). Com os parâmetros da AH.7.452-C15,
+\[
+A=(0,0,c_3,c_4),\quad
+B=(-m,-2n,m,3n),\quad
+C=(m,2n,a_3,a_4),
+\]
+os quadrados dos levantamentos de \(r,s,rs\) são, respectivamente, \(A,C,A+B+C\). A imagem
+\[
+(I+M)L=2\mathbb Z e_3\oplus\mathbb Z e_4
+\]
+leva às condições
+\[
+c_3=1,\quad m\equiv a_3\pmod2,\quad
+(m,a_3,a_4)\ne(0,0,0)\pmod2.
+\]
+Exatamente três das 16 classes são livres de torção:
+\[
+(0,0,1,1),\quad(1,1,0,1),\quad(1,1,1,1).
+\]
+As outras treze contêm elementos de ordem dois.
+
+Em cada uma das três extensões, \(T=\langle L,S\rangle\) é abeliano, normal e de índice dois. Como \(2S=C\) e \(C\notin2L\), temos \(T\cong\mathbb Z^4\). É maximal abeliano, pois a conjugação por \(R\) é não trivial, e o quociente \(E/T\cong C_2\) age fielmente. Portanto as três extensões são grupos de Bieberbach de dimensão quatro e grupos fundamentais de variedades compactas planas. A rede original \(L\) tem índice dois em \(T\); o holonomia efetivo é \(C_2\), não o quociente original \(C_2\times C_2\).
+
+Isso é uma realização por grupos fundamentais de variedades planas, não uma realização pelo espaço lens \(L(15,1)\) nem por autoequivalências desse espaço. As três classes também não foram classificadas até isomorfismo abstrato ou equivalência afim. Verificador: \`verificadores/ah7453_c15_extension_torsion.py\`.

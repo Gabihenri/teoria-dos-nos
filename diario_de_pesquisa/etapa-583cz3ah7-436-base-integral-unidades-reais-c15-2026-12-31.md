@@ -90,3 +90,8 @@ Em particular, não se pode ler diretamente as coordenadas de \(F_3^{(4)}\) em \
 ## 8. Encadeamento editorial
 
 Atualiza o capítulo 30: a família \((\eta_2,\eta_4,u_5)\) deixa de ser apenas candidata e passa a ser base integral do grupo de unidades reais módulo \(\{\pm1\}\). A ressalva entre unidades do campo real e coordenadas integrais em \(\operatorname{Wh}(C_{15})\) deve permanecer explícita. Sem alegação de originalidade ou prioridade.
+
+
+## Nota de auditoria e correção — AH.7.443-C15
+
+A afirmação de que ((\eta_2,\eta_4,u_5)) é base integral de (E(K^+)/\{\pm1\}) estava incorreta. A lista de geradores circulares reais deve usar as unidades normalizadas (\xi_a=\zeta_{30}^{1-a}(1-\zeta_{15}^a)/(1-\zeta_{15})), para (a=2,4,7). Elas satisfazem (\xi_2^2=\eta_2), (\xi_4^2=\eta_4), (\xi_7^2=\eta_7), e (\xi_4u_5^2=\xi_2\xi_7). A base integral corrigida é ((\xi_2,\xi_4,u_5)); a família antiga tem índice 4. A aplicação do índice de Sinnott permanece válida para o grupo circular completo, mas a geração por (-1,\eta_2,\eta_4,u_5\) não era a lista completa. Ver AH.7.443-C15.

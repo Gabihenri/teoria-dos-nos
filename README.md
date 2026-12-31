@@ -118,3 +118,6 @@ A publicação acompanha o repositório científico e organiza uma possível obr
 
 
 **AH.7.467-C15 (31/12/2026):** por periodicidade, \(d_2^{3,2}\) é sobrejetivo; a igualdade entre o núcleo e a imagem entrante, provada por ordens e por \(d_2^2=0\), dá \(E_3^{3,2}=0\) e \(d_3^{0,4}=0\). A etapa corrige a leitura anterior do cokernel de \(d_2^{1,3}\) como se fosse \(E_3^{3,2}\). Verificador: verificadores/ah7467_c15_d2_32_periodicity.py.
+
+
+**AH.7.468-C15 (31/12/2026):** foram calculados exatamente \(d_2^{0,2}\), \(d_2^{2,2}\) e \(d_2^{2,3}\), com verificação das relações integrais. A página \(E_3\) foi compilada até grau total quatro. Em particular, \(E_3^{2,2}=E_3^{2,3}=0\) nos três modelos, pois imagem entrante e núcleo de saída coincidem. A cohomologia integral final ainda depende de diferenciais posteriores e extensões. Verificador: verificadores/ah7468_c15_e3_total_degree_le4.py.

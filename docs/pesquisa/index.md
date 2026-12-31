@@ -17,6 +17,8 @@ A passagem de um nível ao seguinte exige um teorema ou uma construção explici
 
 - [Programa e método matemático](01-programa-e-metodo.md): linguagem, hierarquia de afirmações e padrão de demonstração.
 - [Estudo de caso AH.7.722](02-estudo-de-caso-ah-722.md): exemplo de cálculo exato, interpretação geométrica e limite lógico de uma conclusão.
+- [Teorema de Reidemeister: demonstração e auditoria](03-teorema-reidemeister-demonstracao-auditada.md): equivalência entre isotopia ambiente e movimentos locais, com dependências e ressalvas.
+- [Movimentos de Reidemeister: modelos locais](04-movimentos-reidemeister-modelos-locais.md): análise separada dos tipos I, II e III, admissibilidade dos dados de cruzamento e consequências.
 
 ## Corpus técnico
 
@@ -28,4 +30,4 @@ A passagem de um nível ao seguinte exige um teorema ou uma construção explici
 
 ## Estado editorial
 
-Esta camada está em implantação. Os capítulos abaixo são sínteses orientadoras e não declaram que todos os registros AH foram auditados como teoremas. A expansão será feita por módulos, preservando as ressalvas e o histórico do repositório.
+Esta camada está em implantação. Os capítulos são sínteses orientadoras e não declaram que todos os registros AH foram auditados como teoremas. A expansão será feita por módulos, preservando as ressalvas e o histórico do repositório.

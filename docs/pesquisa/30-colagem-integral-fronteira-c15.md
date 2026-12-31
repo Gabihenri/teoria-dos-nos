@@ -446,3 +446,25 @@ O diferencial
 d_2^{1,1}:E_2^{1,1}\longrightarrow E_2^{3,0}=H^3(C_2;\mathbb Z)
 \]
 tem alvo nulo. Para o módulo trivial \(\mathbb Z\), a resolução periódica de \(C_2\) produz a sequência de co cadeias com diferenciais alternados \(0,2,0,2,\ldots\), de modo que \(H^{2k+1}(C_2;\mathbb Z)=0\) e \(H^{2k}(C_2;\mathbb Z)=\mathbb Z/2\) para \(k\ge1\). Portanto \(H^3(C_2;\mathbb Z)=0\), e \(d_2^{1,1}=0\) para as três variedades. Assim \(E_3^{1,1}=E_2^{1,1}\). Isso não determina \(d_2^{0,2}:E_2^{0,2}\to E_2^{2,1}\), que permanece como próximo alvo substantivo. Verificador: \`verificadores/ah7459_c15_d2_11_zero.py\`.
+
+## 30.29. Diferencial \(d_2^{0,2}\) por contração com a classe de extensão (AH.7.460-C15)
+
+A extensão \(1\to T_i\to\Gamma_i\to C_2\to1\) tem classe \(a_i=r_i^2\). Para um bivetor cohomológico invariante \(\omega\in(\Lambda^2T_i^*)^{C_2}\), o diferencial é a contração
+\[
+d_2^{0,2}(\omega)=[\iota_{a_i}\omega]\in
+(T_i^*)^{C_2}/(I+H_i^T)T_i^*=H^2(C_2,T_i^*).
+\]
+Com a base exterior ordenada \(e_1^*\wedge e_2^*,e_1^*\wedge e_3^*,e_1^*\wedge e_4^*,e_2^*\wedge e_3^*,e_2^*\wedge e_4^*,e_3^*\wedge e_4^*\), bases integrais dos invariantes são:
+\[
+\begin{aligned}
+M_1:\;&e_1^*\wedge e_3^*-3e_2^*\wedge e_3^*+e_3^*\wedge e_4^*,\quad e_1^*\wedge e_2^*;\\
+M_2:\;&-3e_1^*\wedge e_2^*+2e_2^*\wedge e_3^*-2e_3^*\wedge e_4^*,\quad e_1^*\wedge e_3^*;\\
+M_3:\;&-3e_1^*\wedge e_2^*+2e_2^*\wedge e_3^*+e_2^*\wedge e_4^*-2e_3^*\wedge e_4^*,\quad e_1^*\wedge e_3^*.
+\end{aligned}
+\]
+As contrações dos primeiros geradores são, respectivamente, \((0,3,0,1)\), \((3,0,2,0)\) e \((3,0,2,1)\); as dos segundos são zero. O primeiro covetor não pertence à rede de normas \((I+H_1^T)T_1^*\), e representa a classe não nula de ordem dois em \(H^2(C_2,T_1^*)\). Já os covetores dos casos \(M_2,M_3\) são normas:
+\[
+(3,0,2,0)=(I+H_2^T)(0,0,1,0),\quad
+(3,0,2,1)=(I+H_3^T)(0,0,1,0).
+\]
+Portanto \(d_2^{0,2}\) tem imagem \(\mathbb Z/2\) e núcleo de índice dois em \(M_1\), enquanto é nulo em \(M_2,M_3\). Verificador: \`verificadores/ah7460_c15_d2_02_contraction.py\`.

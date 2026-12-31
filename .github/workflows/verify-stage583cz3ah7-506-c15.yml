@@ -1,0 +1,23 @@
+name: Verify AH.7.506 Spin lifts and even intersection forms
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "verificadores/ah7506_c15_spin_lifts.py"
+      - ".github/workflows/verify-stage583cz3ah7-506-c15.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  spin-lifts:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Verify affine Spin lifts
+        run: python verificadores/ah7506_c15_spin_lifts.py

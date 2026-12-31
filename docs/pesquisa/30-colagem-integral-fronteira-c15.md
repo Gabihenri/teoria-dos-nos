@@ -893,3 +893,17 @@ As relações de Adem relevantes em característica dois dão
 Sq^1Sq^1=0,\qquad Sq^1Sq^2=Sq^3,
 \]
 com coeficientes binomiais \(\binom01=0\) e \(\binom11=1\). Como AH.509 provou \(Sq^2=0\) em todos os graus, segue \(Sq^3=0\) pela segunda relação. Para \(k\ge4\), \(Sq^k\) anula-se por instabilidade em graus menores que \(k\), e por dimensão nos graus \(n\ge k\), pois \(n+k>4\). Portanto, entre operações positivas, apenas \(Sq^1\) pode ser não nula; seus postos são os de AH.508. Isso não determina o anel cup módulo dois. Verificador: \`verificadores/ah7510_c15_adem_relations.py\`.
+
+
+## 30.78. Redução módulo dois do produto integral \(x_1x_2\) (AH.7.511-C15)
+
+A redução de coeficientes é multiplicativa:
+\[
+\rho_2(x_1)\smile\rho_2(x_2)=\rho_2(x_1\smile x_2).
+\]
+Pela sequência \(0\to H^2(\mathbb Z)/2\to H^2(\mathbb F_2)\xrightarrow{\beta}H^3(\mathbb Z)[2]\to0\), essa redução é injetiva sobre \(H^2(\mathbb Z)/2\). Reduzindo as coordenadas integrais de AH.502:
+- M1: coordenadas livres \((1,6)\mapsto(1,0)\), componente torsional \((0,1)\mapsto(0,1)\);
+- M2: livres \((-1,6)\mapsto(1,0)\), componente torsional zero;
+- M3: livres \((1,-6)\mapsto(1,0)\), componente torsional zero.
+
+Logo \(\bar x_1\bar x_2\ne0\) em \(H^2(M_i;\mathbb F_2)\) nos três modelos. M1 conserva também a componente proveniente da redução da classe integral torsional. Isso não determina produtos com as classes adicionais de \(H^1(\mathbb F_2)\) que não levantam integralmente, portanto o mapa completo \(H^1(\mathbb F_2)\otimes H^1(\mathbb F_2)\to H^2(\mathbb F_2)\) segue em aberto. O resultado é compatível com AH.499: \(Sq^1(\bar x_1\bar x_2)=0\) porque a classe é redução de uma classe integral. Verificador: \`verificadores/ah7511_c15_reduce_integral_cup_mod2.py\`.

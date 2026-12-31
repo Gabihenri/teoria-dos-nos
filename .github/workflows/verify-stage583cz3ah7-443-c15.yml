@@ -1,0 +1,23 @@
+name: Verify AH.7.443-C15 corrected real-unit basis
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "verificadores/ah7443_c15_corrected_real_unit_basis.py"
+      - ".github/workflows/verify-stage583cz3ah7-443-c15.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  exact-unit-basis:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Verify exact real-unit identities and norms
+        run: python verificadores/ah7443_c15_corrected_real_unit_basis.py

@@ -1,3 +1,5 @@
+**Atualização AH.7.450-C15 (31/12/2026):** calcula-se H¹(G,Wh(C₁₅))≅Z/2 para G={1,4,11,14}. O cociclo geométrico v=(0,−2,0,3) é um cobordo integral, pois v=(I−M₄)(0,−1,0,0); isso não anula a torção individual. Verificador: verificadores/ah7450_c15_whitehead_h1.py.
+
 **Atualização AH.7.449-C15 (31/12/2026):** a ação de t↦t⁴ na base integral de Wh(C₁₅) tem matriz M₄=[[-1,0,0,0],[0,-1,0,0],[2,0,1,0],[0,3,0,1]], com M₄²=I e M₄τ₄=−τ₄. A fórmula de cociclo da torção foi verificada nos 16 pares do grupo {1,4,11,14}. Verificador: verificadores/ah7449_c15_whitehead_automorphism_cocycle.py.
 
 **Atualização AH.7.446-C15 (31/12/2026):** foi construída uma base integral explícita (V₁,V₂,V₃,V₄) de Wh(C₁₅), com quatro unidades de Z[C₁₅] e seus inversos verificados. A unidade residual satisfaz U₄=V₂²V₄⁻³; logo [F₃⁽⁴⁾]=(0,2,0,−3) e o inverso tem coordenadas (0,−2,0,3). A comparação dos demais multiplicadores e a interpretação geométrica continuam abertas. Verificador: verificadores/ah7446_c15_whitehead_integral_basis.py.

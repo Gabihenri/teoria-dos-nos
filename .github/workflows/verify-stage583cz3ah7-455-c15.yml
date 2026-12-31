@@ -1,0 +1,23 @@
+name: Verify AH.7.455-C15 flat manifold topology
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "verificadores/ah7455_c15_flat_manifold_topology.py"
+      - ".github/workflows/verify-stage583cz3ah7-455-c15.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  exact-topology:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Verify orientation, Betti numbers and homology consequences
+        run: python verificadores/ah7455_c15_flat_manifold_topology.py

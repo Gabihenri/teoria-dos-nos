@@ -468,3 +468,18 @@ As contrações dos primeiros geradores são, respectivamente, \((0,3,0,1)\), \(
 (3,0,2,1)=(I+H_3^T)(0,0,1,0).
 \]
 Portanto \(d_2^{0,2}\) tem imagem \(\mathbb Z/2\) e núcleo de índice dois em \(M_1\), enquanto é nulo em \(M_2,M_3\). Verificador: \`verificadores/ah7460_c15_d2_02_contraction.py\`.
+
+## 30.30. \(d_2^{2,1}\) e o alvo não nulo de \(d_2^{1,2}\) (AH.7.461-C15)
+
+A multiplicatividade da sequência espectral, com \(u\) gerador de \(H^2(C_2;\mathbb Z)\), dá
+\[
+d_2^{2,1}(u\lambda)=u\,d_2^{0,1}(\lambda)
+=\lambda(a_i)u^2\in H^4(C_2;\mathbb Z)\cong\mathbb Z/2.
+\]
+A avaliação nos covetores invariantes da AH.7.458 é não nula em cada variedade: valores \((1,0)\) para \(M_1\), \((0,1)\) para \(M_2\) e \((1,1)\) para \(M_3\). Logo \(d_2^{2,1}\) é sobrejetivo nos três casos. Como \(E_2^{2,1}\) é \((\mathbb Z/2)^2\) em \(M_1\) e \(\mathbb Z/2\) em \(M_2,M_3\), os núcleos têm ordens \(2,1,1\), respectivamente, e \(E_3^{4,0}=0\).
+
+A auditoria do alvo de \(d_2^{1,2}:E_2^{1,2}\to E_2^{3,1}\) corrige uma simplificação indevida: \(E_2^{3,1}\) não é nulo. O cálculo
+\[
+H^3(C_2,T_i^*)=\ker(I+H_i^T)/(H_i^T-I)T_i^*
+\]
+dá \((\mathbb Z/2)^2\) para \(M_1\) e \(\mathbb Z/2\) para \(M_2,M_3\). Portanto o valor de \(d_2^{1,2}\) não é determinado por anulação do alvo e permanece em aberto. Verificador: \`verificadores/ah7461_c15_d2_21_d12.py\`.

@@ -142,3 +142,6 @@
 - [Etapa AH.7.519-C15 — identificação global do modelo bar por Bieberbach — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-519-c15-bieberbach-bar-model-2026-12-31.md) — \(M_i\) é \(K(\Gamma_i,1)\); o bar calcula a cohomologia global.
 
 - [Etapa AH.7.520-C15 — auditoria cruzada independente dos ciclos Tor — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-520-c15-tor-cup-crossaudit-2026-12-31.md) — duas construções bar concordam em 50 avaliações cup.
+
+
+- [Etapa AH.7.521-C15 — detecção da imagem de Frobenius nos ciclos Tor da UCT — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-521-c15-frobenius-tor-detection-2026-12-31.md) — matrizes de avaliação dos quadrados \(\chi^2=Sq^1(\chi)\) nos ciclos Tor, com postos 2, 1 e 1; prova da igualdade entre o núcleo das avaliações e o núcleo global de \(Sq^1\). Não certifica a geração de todo \(H_2(M_i;\mathbb F_2)\). Verificador: verificadores/ah7521_c15_frobenius_tor_detection.py.

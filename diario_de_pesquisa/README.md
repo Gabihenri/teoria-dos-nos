@@ -1259,3 +1259,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa AH.7.489-C15 — auditoria condicional da linha q=0 — 31/12/2026](etapa-583cz3ah7-489-c15-d2-killing-e3-30-2026-12-31.md) — hipótese da diferencial não homologada.
 
 - [Etapa AH.7.490-C15 — restrições de Poincaré na sequência homológica — 31/12/2026](etapa-583cz3ah7-490-c15-poincare-spectral-constraints-2026-12-31.md) — restrições necessárias sobre a torção e a filtração.
+
+- [Etapa AH.7.490-C15 — restrições de Poincaré na sequência homológica — 31/12/2026](etapa-583cz3ah7-490-c15-poincare-spectral-constraints-2026-12-31.md) — restrições de dualidade e auditoria dos diferenciais.

@@ -1080,3 +1080,10 @@ O posto mede apenas o subespaço detectado por essa família de cociclos nos cic
 A família de cociclos \(c_{\\alpha,\\beta}(g,h)=\\alpha(g)\\beta(h)\), para caracteres de grau um, satisfaz a identidade de cociclo pela homomorfia de \(\\alpha\) e \(\\beta\). A auditoria AH.528 percorre todos os pares ordenados da base de caracteres registrada e reproduz os postos de avaliação 5, 2 e 2 nos ciclos conhecidos.
 
 A diferença em relação às dimensões UCT 6, 4 e 4 não mede automaticamente classes ausentes em \(H^2\): os ciclos não foram provados completos e a família cup é restrita. Não se conclui geração nem se afirma construção de classes de extensões centrais. O passo seguinte é formalizar a apresentação de \(\\Gamma\) e estudar os levantamentos centrais das relações.
+
+
+## 30.96. Levantamentos centrais de classe dois (AH.7.529-C15)
+
+Na apresentação \(\\Gamma=\\langle t_1,\\ldots,t_4,s\\mid [t_i,t_j]=1,\ s t_j s^{-1}=t^{H e_j},\ s^2=t^a\\rangle\), considera-se o ansatz de núcleo \(C_2=\\langle z\\rangle\) com parâmetros \([t_i,t_j]=z^{c_{ij}}\), \(s t_j s^{-1}=z^{b_j}t^{H e_j}\) e \(s^2=z^q t^a\). A consistência exige \(b_j+b(H e_j)+c(a,e_j)=0\) e a invariância \(c(H e_i,H e_j)=c(e_i,e_j)\). O sistema sobre F2 tem postos 3,4,4 nos modelos M1,M2,M3, deixando dimensões 8,7,7 no espaço bruto de parâmetros.
+
+Esses espaços são apenas soluções de condições necessárias do ansatz: ainda faltam relações completas, equivalência sob mudanças de levantamento e construção de cociclos bar. Não são dimensões de \(H^2\) nem classificações de extensões. A classe de Whitehead em C15 permanece não determinada.

@@ -697,3 +697,8 @@ A AH.506 constrói levantamentos explícitos da holonomia linear para Spin(4). O
 ## 85. As estruturas spin formam um torsor (31/12/2026)
 
 A AH.507 distingue dois tipos de caracteres que não devem ser confundidos. Os caracteres que parametrizam diferenças entre estruturas spin satisfazem \(\mu(a)=0\); os caracteres usados para construir um levantamento de referência satisfazem \(\lambda(a)=1\). A diferença entre dois levantamentos cai no primeiro conjunto. A enumeração confirma que \(H^1(M;\mathbb F_2)\) age livre e transitivamente sobre as estruturas spin: 16 estruturas em M1 e 8 em M2/M3. Não há uma estrutura-base canônica, e invariantes quadráticos adicionais continuam por calcular.
+
+
+## 86. A operação \(Sq^1\) é controlada pela torção (31/12/2026)
+
+A AH.508 identifica \(Sq^1\) com a redução do Bockstein integral. Seus postos em graus um e dois são 2 em M1 e 1 em M2/M3, seguindo exatamente a dimensão da 2-torção. O núcleo em grau um é a imagem das duas classes integrais de \(H^1\). O cálculo não fornece as matrizes completas de Steenrod nem o anel módulo dois.

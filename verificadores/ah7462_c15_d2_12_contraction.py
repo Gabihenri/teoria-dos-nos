@@ -58,7 +58,7 @@ def contraction(a, coeffs, pairs):
     return out
 
 def subgroup_order(diagonal, U, generators):
-    moduli=[abs(int(diagonal[i,i])) for i in range(len(diagonal))]
+    moduli=[abs(int(diagonal[i,i])) for i in range(min(diagonal.rows,diagonal.cols))]
     assert all(m > 0 for m in moduli)
     residues=[]
     for z in generators:

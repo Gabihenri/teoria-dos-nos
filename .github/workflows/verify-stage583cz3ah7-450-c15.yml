@@ -1,0 +1,23 @@
+name: Verify AH.7.450-C15 Whitehead H1
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "verificadores/ah7450_c15_whitehead_h1.py"
+      - ".github/workflows/verify-stage583cz3ah7-450-c15.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  exact-cohomology:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Verify integral H1 calculation
+        run: python verificadores/ah7450_c15_whitehead_h1.py

@@ -29,6 +29,7 @@ Esta seção integra os estudos de topologia de nós e enlaces em dimensão trê
 - [Unidades de Bass e caracteres de C7](23-avaliacoes-bass-c7.md)
 - [Subcampo ciclotômico real e unidades](24-unidades-ciclotomicas-reais.md)
 - [Independência multiplicativa de unidades](25-independencia-unidades-ciclotomicas.md)
+- [Índice e base fundamental de unidades](26-indice-unidades-ciclotomicas.md)
 
 ## Corpus técnico
 

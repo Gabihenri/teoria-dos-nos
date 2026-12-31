@@ -59,6 +59,8 @@ jobs:
           test -s site/pesquisa/23-avaliacoes-bass-c7/index.html
           test -s site/pesquisa/24-unidades-ciclotomicas-reais/index.html
           test -s site/pesquisa/25-independencia-unidades-ciclotomicas/index.html
+          test -s site/pesquisa/26-indice-unidades-ciclotomicas/index.html
+          test -s site/simulacoes/indice_unidades_ciclotomicas.py
           test -s site/simulacoes/certificado_independencia_unidades.py
           test -s site/simulacoes/unidades_ciclotomicas_reais.py
           test -s site/simulacoes/avaliacoes_bass_c7.py
@@ -95,6 +97,7 @@ jobs:
           python simulacoes/avaliacoes_bass_c7.py
           python simulacoes/unidades_ciclotomicas_reais.py
           python simulacoes/certificado_independencia_unidades.py
+          python simulacoes/indice_unidades_ciclotomicas.py
           test -d site/diario_de_pesquisa
           test -d site/fundamentos
           test -d site/fundamentals

@@ -232,3 +232,6 @@ A publicação acompanha o repositório científico e organiza uma possível obr
 
 
 **AH.7.512-C15 (31/12/2026):** o mapa [u]↦u²=Sq¹(u) é injetivo em H¹(F₂)/imagem da redução integral: dimensão/posto 2 em M1 e 1 em M2/M3. Produtos mistos entre classes adicionais seguem em aberto. Verificador: verificadores/ah7512_c15_extra_h1_squares.py.
+
+
+**AH.7.513-C15 (31/12/2026):** polarização mostra um único produto misto independente entre classes adicionais em M1; nenhum em M2/M3 (dimensão adicional 1). Cartan dá Sq¹(u₁u₂)=u₁²u₂+u₁u₂², mas o valor do produto misto de M1 permanece aberto. Verificador: verificadores/ah7513_c15_mixed_extra_h1_constraints.py.

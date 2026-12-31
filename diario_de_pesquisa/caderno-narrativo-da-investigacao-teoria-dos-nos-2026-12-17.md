@@ -727,3 +727,8 @@ A AH.512 usa a identidade \(u^2=Sq^1(u)\) em grau um. Como o núcleo de \(Sq^1\)
 ## 91. O produto misto não é recuperado pelos quadrados (31/12/2026)
 
 A AH.513 mostra que M1 possui um único produto misto independente entre as duas direções adicionais de \(H^1(\mathbb F_2)\). A polarização em característica dois elimina a informação mista dos quadrados; Cartan fornece apenas \(Sq^1(u_1u_2)=u_1^2u_2+u_1u_2^2\). Em M2 e M3 o quociente adicional tem dimensão um, sem par distinto. O valor do produto de M1 continua em aberto.
+
+
+## 92. Representantes cociclo para todos os produtos de grau um (31/12/2026)
+
+A AH.514 constrói bases explícitas de caracteres \(\Gamma_i\to\mathbb F_2\), incluindo as classes que não levantam integralmente. Cada par fornece o cociclo normalizado \(c(g,h)=\chi(g)\psi(h)\). Isso coloca todos os produtos de grau um em representantes concretos, embora a avaliação em uma base de \(H_2(F_2)\) — necessária para obter a tabela de multiplicação — permaneça pendente.

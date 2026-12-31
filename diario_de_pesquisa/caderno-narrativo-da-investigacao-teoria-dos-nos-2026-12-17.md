@@ -277,3 +277,12 @@ A AH.7.443-C15 encontrou uma falha de geração na conclusão anterior sobre as 
 A relação corrigida ξ₄u₅²=ξ₂ξ₇ reduz a lista completa de geradores reais a ξ₂, ξ₄ e u₅. O determinante intervalar de independência já certificado para η₂,η₄,u₅ continua útil: ao substituir as duas primeiras colunas por suas metades, o determinante é dividido por quatro, mas permanece estritamente negativo. Com o índice de Sinnott 1, a base integral correta é (ξ₂,ξ₄,u₅).
 
 Isso altera uma afirmação anterior: o subgrupo gerado por (η₂,η₄,u₅) tem índice 4, e não 1. A fatoração integral da unidade residual permanece válida, mas η₄ tem coordenada 2 na direção ξ₄. A lição metodológica é importante: independência de posto completo não basta para provar que um conjunto é uma base integral; é indispensável controlar o índice e os geradores normalizados completos.
+
+
+## 26. A fronteira externa é finalmente determinada (31/12/2026)
+
+A AH.7.444-C15 completou a classificação da imagem externa de K₁. A correção da base real na etapa anterior foi essencial: a unidade ciclotômica λ=1−ζ₁₅ precisa ser incluída junto com as raízes da unidade e a base real normalizada. A compatibilidade no corpo residual F₂₅ força o expoente de λ a ser par; no fator F₈₁, isso coloca todas as reduções compatíveis dentro de ⟨y⟩.
+
+A inclusão inversa já tinha representantes concretos: 1+t e −1 produzem (2,y) e (2,−1), que geram F₃××⟨y⟩, de ordem 80. A nova inclusão superior prova que não há elementos adicionais. Portanto a imagem de Δ tem ordem 80 e a fronteira externa tem imagem C₂.
+
+O módulo de colagem P_(1,1−x) é, assim, o representante efetivo do elemento não nulo em K₀(R). Mas este resultado não deve ser confundido com a torção residual em Wh(C₁₅): são classes em grupos K diferentes, e as coordenadas integrais da torção de Whitehead continuam por construir.

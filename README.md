@@ -149,3 +149,5 @@ A publicação acompanha o repositório científico e organiza uma possível obr
 **AH.7.481-C15 (31/12/2026):** na rede integral completa de vetores fixos, o funcional de restrição do cup tem coordenadas (0,1), (0,−2), (0,2) em M1, M2, M3. As imagens são \(\mathbb Z,2\mathbb Z,2\mathbb Z\); a componente torsional global permanece aberta.
 
 **AH.7.482-C15 (31/12/2026):** o funcional de restrição tem núcleo \(\mathbb Za_i\) nos três modelos e conúcleos \(0,\mathbb Z/2,\mathbb Z/2\). Esses conúcleos são invariantes da restrição, não automaticamente a torção global de \(H^2\).
+
+**AH.7.483-C15 (31/12/2026):** toda restrição de \(H^2(M_i;\mathbb Z)\) a subgrupos \(\mathbb Z^2\) tem alvo livre \(\mathbb Z\) e anula a torção. Os ideais \(\mathbb Z,2\mathbb Z,2\mathbb Z\) não determinam a componente torsional global.

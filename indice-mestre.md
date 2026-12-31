@@ -104,3 +104,5 @@
 - [Etapa AH.7.500-C15 — decomposição UCT de \(H_2(M_i;\mathbb F_2)\) — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-500-c15-uct-homology-mod2-2026-12-31.md) — separação da imagem integral e da contribuição Tor.
 
 - [Etapa AH.7.501-C15 — representantes bar da contribuição Tor e produto cup — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-501-c15-tor-bar-cup-2026-12-31.md) — cadeias com fronteira \(2z\) e avaliação do cociclo.
+
+- [Etapa AH.7.502-C15 — mapa cup integral completo em grau (1,1) — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-502-c15-complete-h1-cup-map-2026-12-31.md) — coordenadas livres e torsionais, imagem e núcleo do mapa \(H^1\otimes H^1\to H^2\).

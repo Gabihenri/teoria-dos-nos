@@ -341,3 +341,26 @@ e também tem índice 8 em \(\mathbb Z^3\).
 Os quatro representantes canônicos, usando o sinal \((-1)^a\) no componente de condutor 15, e seus inversos são explicitados na AH.7.441-C15. A multiplicação cíclica confirma que cada par é exatamente 1 em \(R=\mathbb Z[C_{15}]\); assim, os levantamentos são unidades. Os outros ajustes admissíveis diferem por \(\epsilon t^k\).
 
 A conclusão classifica a família de unidades reais considerada e seus ajustes por raízes da unidade. Não identifica automaticamente esse reticulado com a imagem completa de \(K_1(R)\), não determina as colagens internas de Milnor e não fornece as coordenadas integrais da torção residual em \(\operatorname{Wh}(C_{15})\). Essas questões permanecem abertas.
+
+
+## 30.21. Contribuição do reticulado ajustado à imagem de \(K_1(B)\)
+
+A AH.7.442-C15 mostra que, para todo expoente admissível \(c+2a\equiv0\pmod8\), a unidade
+\[
+V=(-1)^a\eta_2^a\eta_4^b u_5^c
+\]
+reduz a 1 no anel interno \(D=\mathbb F_{25}\), pois \(\bar\eta_2=\bar\eta_4=1\), \(\bar u_5=3\) e \(3^2=-1\). Assim o par \((1,V)\) define unidade no pullback \(B=\mathbb Z[\zeta_3]\times_D\mathbb Z[\zeta_{15}]\).
+
+Na componente externa \(\mathbb F_{81}\), com \(y=1+x\) de ordem 40, as reduções corrigidas \(\eta_2=y^{10}\), \(\eta_4=1\), \(u_5=y^{15}\) dão
+\[
+\bar V=y^{20a+10a+15c}=y^{15(2a+c)}=1.
+\]
+Portanto a parte normalizada do reticulado está no núcleo da redução externa de \(K_1(B)\).
+
+Os ajustes admissíveis por raízes da unidade correspondem a pares \((\epsilon\zeta_3^k,\epsilon\zeta_{15}^kV)\), que reduzem externamente a \((\epsilon,\epsilon x^k)\). Sua imagem é
+\[
+H_\mu=\langle(-1,-1),(1,x)\rangle
+\]
+de ordem 10. Mas \(H_\mu\) já é a imagem das unidades \(-1,t\in A\). Logo o subgrupo de \(K_1(B)\) construído pelo reticulado AH.7.441-C15 não amplia a imagem de \(\Delta\) no quadrado externo.
+
+Esta conclusão não calcula a imagem completa de \(K_1(B)\): unidades fora do subgrupo estudado ainda podem ampliar \(\operatorname{im}\Delta\). O verificador finito é \`verificadores/ah7442_c15_internal_pullback_image.py\`.

@@ -289,3 +289,26 @@ Logo o cokernel é \((\mathbb Z/3)^2\oplus(\mathbb Z/15)^3\). A avaliação é r
 A enumeração exata de todos os 3600 ajustes independentes por raízes \(\pm\zeta_d^k\) não encontrou levantamento integral para os alvos puros \((1,1,1,\eta_2)\) e \((1,1,u_5,1)\). Para \(\eta_2\), os denominadores mínimos foram 3 em 300 casos e 15 em 3300; para \(u_5\), foram 15 em todos os casos. Como a família testada permite mais ajustes que os compatíveis com as colagens, a ausência de soluções é uma obstrução suficiente para esses levantamentos puros.
 
 O resultado não exclui levantamentos de combinações mistas \(\eta_2^a\eta_4^b u_5^c\), nem prova que um levantamento integral seja unidade. O problema seguinte é determinar o sub-reticulado de expoentes que admite levantamento e, depois, testar a inversibilidade dos levantamentos. O cokernel da avaliação não deve ser identificado com \(\operatorname{Wh}(C_{15})\).
+
+
+## 30.18. Reticulado normalizado de levantamentos mistos
+
+A AH.7.440-C15 considera o alvo normalizado
+\[
+(1,1,1,\eta_2^a\eta_4^b u_5^c)
+\]
+nos componentes de condutores (1,3,5,15). A matriz de avaliação tem determinante (3^5\cdot5^3), e cada alvo possui um único representante racional de grau menor que 15.
+
+Os levantamentos de (eta_2^4), (u_5^8) e seus inversos são integrais e multiplicam-se a 1 em (R=\mathbb Z[C_{15}]). Isso reduz a análise dos expoentes ((a,c)) a 32 resíduos, com (a\pmod4) e (c\pmod8). A enumeração exata encontra apenas ((0,0)) e ((2,4)). O segundo resíduo tem o levantamento unitário (P_{2,4}) explicitado na AH.7.440-C15, cujo inverso também é integral.
+
+Logo o reticulado no plano ((a,c)) é
+\[
+\langle(4,0),(2,4)\rangle,
+\]
+de índice 16 em (\mathbb Z^2). A direção (eta_4) tem o levantamento unitário (U_4=\eta_4-N), de modo que o reticulado de expoentes normalizados ((a,b,c)) é
+\[
+\boxed{\langle(4,0,0),(2,0,4),(0,1,0)\rangle,}
+\]
+também de índice 16 em (\mathbb Z^3).
+
+A conclusão vale para a normalização com os três primeiros componentes iguais a 1. Não classifica ainda os alvos após ajustes independentes por raízes da unidade em combinações mistas. Tampouco identifica automaticamente esse reticulado com a imagem completa de (K_1(R)) ou fornece as coordenadas da torção residual em uma base de (\operatorname{Wh}(C_{15})). O verificador exato é `verificadores/ah7440_c15_mixed_unit_lattice.py`.

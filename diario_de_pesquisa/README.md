@@ -1321,3 +1321,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa AH.7.520-C15 — auditoria cruzada dos ciclos Tor — 31/12/2026](etapa-583cz3ah7-520-c15-tor-cup-crossaudit-2026-12-31.md) — concordância entrada a entrada das matrizes cup.
 
 - [AH.7.536-C15 — identidade de cociclo por associatividade da extensão](etapa-583cz3ah7-536-c15-identidade-cociclo-associatividade-extensao-2026-12-31.md) — lema estrutural condicional para o fator de seção; limitações e obrigações de verificação explícitas.
+
+- [AH.7.537-C15 — automorfismo integral e extensão global](etapa-583cz3ah7-537-c15-automorfismo-integral-extensao-global-2026-12-31.md) — auditoria exata de \(H\) e das relações de comutador; automorfismo do grupo de classe dois.

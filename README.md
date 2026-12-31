@@ -105,3 +105,5 @@ A publicação acompanha o repositório científico e organiza uma possível obr
 **AH.7.460-C15 (31/12/2026):** o diferencial \(d_2^{0,2}\) foi calculado por contração com a classe de extensão afim. Sua imagem é \(\mathbb Z/2\) em \(M_1\), com núcleo de índice dois, e é nulo em \(M_2,M_3\). Diferenciais restantes e o anel integral permanecem em aberto. Verificador: verificadores/ah7460_c15_d2_02_contraction.py.
 
 **AH.7.461-C15 (31/12/2026):** a multiplicatividade dá \(d_2^{2,1}\) sobrejetivo nas três variedades. A auditoria integral encontra \(E_2^{3,1}\cong(\mathbb Z/2)^2\) em \(M_1\) e \(\mathbb Z/2\) em \(M_2,M_3\); portanto \(d_2^{1,2}\) continua em aberto. Verificador: verificadores/ah7461_c15_d2_21_d12.py.
+
+**AH.7.462-C15 (31/12/2026):** \(d_2^{1,2}\) foi calculado por produto cup com a classe de extensão e contração equivariante. É sobrejetivo nas três variedades, logo \(E_3^{3,1}=0\). Verificador: verificadores/ah7462_c15_d2_12_contraction.py.

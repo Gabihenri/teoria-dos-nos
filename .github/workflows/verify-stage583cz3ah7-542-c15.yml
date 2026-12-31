@@ -16,5 +16,5 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.x"
-      - name: Verify exact integral kernels
+      - name: Execute exact integral-kernel audit
         run: python verificadores/ah7542_c15_integral_kernel_I_plus_H.py

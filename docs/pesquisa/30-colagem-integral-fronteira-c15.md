@@ -561,3 +561,29 @@ H^2(G,L)\cong(\mathbb Z/2)^4,\quad
 L_G\cong\mathbb Z^2\oplus\mathbb Z/2.
 \]
 Esses são resultados algébricos da representação calculada; não provam a realização geométrica das classes de cohomologia. Verificador: \`verificadores/ah7451_c15_whitehead_cohomology.py\`.
+
+
+## 30.21. Representantes de extensão para as classes de \(H^2\)
+
+A AH.7.452-C15 dá representantes explícitos das quatro classes de \(H^2(G,L)\cong(\mathbb Z/2)^4\) como extensões abstratas
+\[
+1\to L\to E\to G\to1,
+\]
+com a ação de \(G\) em \(L\) fixada na AH.7.449-C15. Para levantamentos \(R,S\) de \(r=4,s=14\), escrevemos
+\[
+R\ell R^{-1}=M\ell,\quad S\ell S^{-1}=\ell,\quad
+R^2=A,\quad S^2=C,\quad RSR^{-1}=BS.
+\]
+As condições de compatibilidade são
+\[
+(M-I)A=0,\quad(I+M)B=0,\quad(M-I)C=2B.
+\]
+A família integral é parametrizada por
+\[
+A=(0,0,c_3,c_4),\quad
+B=(-m,-2n,m,3n),\quad
+C=(m,2n,a_3,a_4).
+\]
+Mudanças dos levantamentos removem \(n,c_4\) e as partes pares de \(m,a_3,a_4,c_3\). As quatro paridades restantes dão representantes independentes de uma base de \(H^2\).
+
+A realização aqui demonstrada é **como extensões abstratas de grupos**. Não se provou que tais extensões sejam grupos fundamentais de variedades ou que sejam realizadas por autoequivalências de \(L(15,1)\). Verificador: \`verificadores/ah7452_c15_h2_extensions.py\`.

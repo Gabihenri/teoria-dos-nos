@@ -1,4 +1,5 @@
 name: Publicar site no GitHub Pages
+# Final editorial rebuild after AH.7.443-C15 and AH.7.444-C15.
 on:
   push:
     branches: [main]

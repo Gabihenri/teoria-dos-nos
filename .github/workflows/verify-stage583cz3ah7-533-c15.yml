@@ -16,5 +16,5 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.x"
-      - name: Derive and verify exact affine constraints
+      - name: Execute exact affine-constraint derivation
         run: python verificadores/ah7533_c15_exact_affine_relation_system.py

@@ -1,4 +1,4 @@
-# Etapa 583-CZ.3-AH.7.416 — involução padrão e inversão do gerador em Wh(C_p)
+# Etapa 583-CZ.3-AH.7.417 — realização geométrica da inversão em espaços lens
 
 **Data:** 31/12/2026  
 **Repositório:** `Gabihenri/teoria-dos-nos`  

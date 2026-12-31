@@ -118,3 +118,5 @@
 - [Etapa AH.7.507-C15 — estruturas spin como torsor de \(H^1(M;\mathbb F_2)\) — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-507-c15-spin-torsor-2026-12-31.md) — separação entre caracteres de levantamento e diferenças de spin.
 
 - [Etapa AH.7.508-C15 — postos de \(Sq^1\) via Bockstein — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-508-c15-sq1-bockstein-2026-12-31.md) — postos e dimensões dos núcleos em graus um e dois.
+
+- [Etapa AH.7.509-C15 — anulação global de \(Sq^2\) pela fórmula de Wu — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-509-c15-sq2-wu-2026-12-31.md) — instabilidade e \(v_2=0\) implicam \(Sq^2=0\).

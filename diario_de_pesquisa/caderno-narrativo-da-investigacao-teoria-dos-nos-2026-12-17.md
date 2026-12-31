@@ -464,3 +464,9 @@ Em \(M_1\), uma das duas classes invariantes contrai para uma classe não nula d
 Na AH.7.464-C15, a investigação passou da transgressão de invariantes de grau três para a cohomologia de grupo em grau um com coeficientes em \(\Lambda^3T^*\). A contração com a classe de extensão produziu uma aplicação bem definida e injetiva em todos os três modelos.
 
 O resultado comum é o desaparecimento de \(E_3^{1,3}\). Os cokernels, porém, não são iguais: \(M_1\) conserva \((\mathbb Z/2)^2\) em \(E_3^{3,2}\), ao passo que \(M_2\) e \(M_3\) conservam cada um uma cópia de \(\mathbb Z/2\). A comparação reforça a necessidade de acompanhar as classes torsionais por bidegrau, sem confundir a página \(E_3\) com a cohomologia integral final. A estabilização e as extensões aditivas permanecem por resolver.
+
+## 44. A classe de volume transgride em todos os modelos (31/12/2026)
+
+Na AH.7.465-C15, a classe de volume de grau quatro foi submetida à transgressão \(d_2^{0,4}\). A orientação comum dos três modelos, expressa por \(\det H_i=1\), faz com que \(E_2^{0,4}\) seja infinito cíclico. A contração com a classe da extensão afim produz, nos três casos, uma classe não nula de ordem dois.
+
+Os alvos, contudo, têm tamanhos diferentes: \(E_2^{2,3}\) é \((\mathbb Z/2)^2\) em \(M_1\) e \(\mathbb Z/2\) em \(M_2,M_3\). O diferencial tem imagem de ordem dois em todos. Assim, o núcleo é \(2\mathbb Z\), e o cokernel conserva uma cópia de \(\mathbb Z/2\) apenas em \(M_1\). Essa é uma informação da página \(E_3\), não ainda uma descrição da cohomologia integral final: diferenciais posteriores e extensões aditivas continuam em aberto.

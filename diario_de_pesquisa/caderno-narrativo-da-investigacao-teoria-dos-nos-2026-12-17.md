@@ -623,3 +623,8 @@ A AH.492 classifica por Smith as extensões de \(\mathbb Z/2\) por \(\mathbb Z^2
 ## 71. Órbitas das extensões finais (31/12/2026)
 
 A AH.493 classifica as classes de \(\operatorname{Ext}^1(\mathbb Z/2,A)\) sob automorfismos de \(A=\mathbb Z^2\oplus(\mathbb Z/2)^r\). Há três tipos: acoplamento à parte livre, acoplamento apenas à torção e extensão cindida. A contagem é \(6,1,1\) para \(r=1\) e \(12,3,1\) para \(r=2\). A classificação descreve os grupos médios abstratos, mas ainda não determina a extensão geométrica realizada por cada quociente afim.
+
+
+## 72. Ação explícita de automorfismos nas classes de extensão (31/12/2026)
+
+A AH.494 substitui a classificação por rótulos por uma ação matricial concreta em \(\mathbb F_2^2\oplus\mathbb F_2^r\). O bloco inferior esquerdo \(C\) permite ajustar a componente de torção sempre que a projeção livre é não nula. Quando essa projeção é zero, resta a distinção entre vetor de torção nulo e não nulo. A enumeração confirma as órbitas abstratas, mas não revela qual delas é realizada geometricamente.

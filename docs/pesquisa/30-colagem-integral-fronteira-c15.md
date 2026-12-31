@@ -57,13 +57,13 @@ A AH.7.428 propõe a inclusão superior da imagem em \(\mathbb F_3^\times\times\
 
 A unidade \(1+t\in B\), juntamente com \(-1\), fornece as imagens \((2,y)\) e \((2,-1)\). Como \(y^{20}=-1\), essas imagens geram
 \[
-\operatorname{im}\Delta
+\mathbb F_3^\times\times\langle y\rangle\subseteq\operatorname{im}\Delta,
 =\mathbb F_3^\times\times\langle y\rangle,
-\qquad |\operatorname{im}\Delta|=80.
+\qquad |\mathbb F_3^\times\times\langle y\rangle|=80.
 \]
-O alvo tem ordem 160. A inclusão inferior de ordem 80 mostra apenas que \(|\operatorname{im}\partial|\) divide 2; a ordem exata é 1 ou 2 até a inclusão superior ser certificada.
+O alvo tem ordem 160. A inclusão inferior de ordem 80 mostra apenas que a imagem da fronteira tem ordem 1 ou 2; a ordem exata depende da inclusão superior ainda sob auditoria.
 \[
-\operatorname{im}\partial\cong C_2.
+\operatorname{im}\partial\text{ tem ordem }1\text{ ou }2\text{ até a inclusão superior ser certificada.}
 \]
 
 **Ressalva epistemológica:** esta conclusão depende da identificação correta do grupo de unidades circulares usado com o grupo completo de unidades e da descrição de todos os geradores e suas reduções. O verificador Python confirma as identidades finitas de corpos residuais, mas não substitui a prova teórica do teorema de índice nem da geração por unidades circulares. Não houve CI remota para a etapa AH.7.428.

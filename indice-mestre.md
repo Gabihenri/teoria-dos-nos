@@ -148,3 +148,6 @@
 
 
 - [Etapa AH.7.522-C15 — auditoria do pareamento cup em relação às dimensões UCT — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-522-c15-uct-pairing-rank-audit-2026-12-31.md) — postos 5, 2 e 2 para as matrizes de avaliação de (H^1\smile H^1), abaixo das dimensões UCT 6, 4 e 4; confirma lacuna na separação das classes de grau dois, sem identificar ainda os cociclos adicionais.
+
+
+- [Etapa AH.7.523-C15 — núcleos exatos do pareamento cup restrito — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-523-c15-cup-pairing-kernels-2026-12-31.md) — núcleos à esquerda/direita com dimensões (3,11), (5,7), (5,7); linhas de avaliação nula identificadas sem extrapolação para a cohomologia global.

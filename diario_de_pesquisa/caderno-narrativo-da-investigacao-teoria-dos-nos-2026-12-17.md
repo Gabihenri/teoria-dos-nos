@@ -164,3 +164,10 @@ Depois da prova de infinitude da AH.7.432, a etapa AH.7.433 forneceu o mapa estr
 A contribuição está concentrada no componente de condutor 15. O vetor logarítmico nas quatro embeddings conjugadas foi calculado numericamente e é não nulo, com soma zero, como esperado para a norma absoluta de uma unidade. A leitura editorial deve separar esse vetor real de coordenadas inteiras: ele localiza a direção aritmética, mas não determina a posição da unidade no reticulado integral.
 
 A etapa seguinte pode, assim, concentrar a construção de uma base integral nas unidades do campo real de condutor 15, mantendo a direção do condutor 5 explicitamente nula para a torção considerada. O objetivo não é apenas obter um conjunto de unidades independentes, mas certificar índice 1 para que se possa falar em base integral.
+
+
+## 16. A redução dos geradores circulares em condutor 15 (31/12/2026)
+
+A etapa AH.7.434 encontrou uma relação multiplicativa exata entre os quatro geradores circulares usados na descrição do campo real de condutor 15. Ao escrever tudo no gerador θ=ζ₁₅+ζ₁₅⁻¹, a unidade η₂ torna-se θ+2, η₄ torna-se θ³+2θ², η₇ torna-se 6θ³+5θ²−15θ−3, e a unidade de condutor 5 torna-se θ³−3θ+1. A identidade η₄u₅⁴=η₂η₇ elimina a redundância e deixa três geradores candidatos.
+
+A matriz de logaritmos absolutos das três unidades tem determinante numericamente não nulo, aproximadamente −4,6618207773. Isso aponta para independência, mas ainda não é certificado por aritmética intervalar. A futura exposição não deve chamar a família de base integral até que essa certificação e a identificação do grupo circular completo sejam concluídas. A relação algébrica, por outro lado, é exata.

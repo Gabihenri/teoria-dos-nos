@@ -1268,3 +1268,6 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa AH.7.494-C15 — ação matricial explícita de automorfismos nas extensões — 31/12/2026](etapa-583cz3ah7-494-c15-explicit-aut-action-2026-12-31.md) — prova computacional da ação de \(P,Q,C\).
 
 - [Etapa AH.7.495-C15 — sobre-rede de índice dois na extensão livre-acoplada — 31/12/2026](etapa-583cz3ah7-495-c15-index-two-overlattice-2026-12-31.md) — normalização da inclusão das redes livres.
+
+- [Etapa AH.7.496-C15 — cálculo em cadeias de \(d_2\) — 31/12/2026](etapa-583cz3ah7-496-c15-chain-level-d2-2026-12-31.md) — identificação da diferencial pela classe de extensão.
+- [Etapa AH.7.497-C15 — reconstrução de \(H_2\) — 31/12/2026](etapa-583cz3ah7-497-c15-reconstruct-h2-2026-12-31.md) — conclusão da filtração homológica em grau dois.

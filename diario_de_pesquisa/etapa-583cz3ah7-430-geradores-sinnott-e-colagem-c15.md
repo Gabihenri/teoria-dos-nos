@@ -94,3 +94,12 @@ Nenhum script do repositório foi executado ou alterado nesta etapa. Nenhuma CI 
 - R. Washington, *Introduction to Cyclotomic Fields*, seção sobre unidades circulares.
 - W. Sinnott, teorema de índice para unidades circulares; a definição por normas sobre divisores do condutor é reproduzida em https://www.avcr.cz/export/sites/avcr.cz/cs/veda-a-vyzkum/.content/dsc/dsc-teze/kucera_teze_dsc.pdf.
 - R. Sharifi, *Iwasawa Theory*, Teorema 4.3.4 (fórmula de índice para o subcampo real máximo): https://math.ucla.edu/~sharifi/notes/iwasawa-ch04.html.
+
+
+## Nota de auditoria posterior — 31/12/2026
+
+As reduções de \(\eta_2,\eta_4,\eta_7\) usadas nesta etapa devem ser substituídas pelas identidades auditadas:
+\[
+\eta_2=\eta_7=y^{10},\qquad \eta_4=1.
+\]
+Logo \(\langle\eta_2,\eta_4,\eta_7\rangle\) tem imagem de ordem 4, não 8. Com \(u_5^2\mapsto y^{30}\), a imagem das unidades reais compatíveis descritas aqui tem ordem 8, não 16. A compatibilidade que força o expoente de \(u_5\) a ser par permanece válida. Esta nota não altera a inclusão inferior de ordem 80 produzida pela unidade separada \(1+t\), nem prova a inclusão superior da imagem total. Ver auditoria AH.7.431.

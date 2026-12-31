@@ -19,5 +19,5 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.x"
-      - name: Verify class-two central-lift constraints
+      - name: Run class-two central-lift consistency audit
         run: python verificadores/ah7529_c15_class2_central_lift_constraints.py

@@ -509,3 +509,30 @@ Assim, a torção satisfaz a fórmula de cociclo
 \tau_{gh}=\tau_g+M_g\tau_h
 \]
 para todos os 16 pares do grupo de multiplicadores \(\{1,4,11,14\}\). Em particular, a torção não nula de \(a=4\) cancela com sua imagem pela ação de \(4\), como exige \(4^2\equiv1\pmod{15}\). O verificador exato é \`verificadores/ah7449_c15_whitehead_automorphism_cocycle.py\`.
+
+
+## 30.19. Cohomologia do cociclo de Whitehead
+
+A AH.7.450-C15 calcula a cohomologia do grupo \(G=\{1,4,11,14\}\cong C_2\times C_2\) com coeficientes no reticulado \(L=\operatorname{Wh}(C_{15})\cong\mathbb Z^4\), usando a ação \(M_4=M_{11}=M\), \(M_1=M_{14}=I\) da AH.7.449-C15.
+
+Escrevendo \(r=4\), \(s=14\), um 1-cociclo é determinado por \(x=c(r)\) e \(y=c(s)\). As relações do grupo dão \((I+M)x=0\) e \(2y=0\); como \(L\) é livre de torção, \(y=0\). O núcleo integral é
+\[
+L^-=\ker(I+M)=\langle p_0,q_0\rangle,\quad
+p_0=(1,0,-1,0),\quad q_0=(0,2,0,-3).
+\]
+A imagem dos cobordos é
+\[
+(I-M)L=\langle2p_0,q_0\rangle.
+\]
+Portanto
+\[
+\boxed{H^1(G,L)\cong L^-/(I-M)L\cong\mathbb Z/2.}
+\]
+
+O cociclo geométrico documentado tem \(v=(0,-2,0,3)=-q_0\). Como
+\[
+v=(I-M)(0,-1,0,0),
+\]
+sua classe em \(H^1\) é zero. Isso não anula a torção individual \(v\), que permanece um elemento não nulo de ordem infinita no reticulado de Whitehead; apenas mostra que o cociclo da família de multiplicadores é um cobordo. A classe não trivial de \(H^1\) é representada por \(p_0\), cuja paridade não pode ser obtida de \((I-M)L\).
+
+O resultado é restrito ao grupo e à representação explicitados. A realização geométrica da classe cohomológica não trivial não foi demonstrada. Verificador: \`verificadores/ah7450_c15_whitehead_h1.py\`.

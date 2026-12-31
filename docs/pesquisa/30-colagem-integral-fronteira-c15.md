@@ -438,3 +438,11 @@ M_3&(3,-1,2,0)&(0,1,0,1)&1&1
 \end{array}
 \]
 Logo \(d_2^{0,1}\) é sobrejetivo nos três casos; \(E_3^{2,0}=0\) e \(E_3^{0,1}\cong\mathbb Z^2\). O núcleo é um sub-reticulado de índice dois em \(E_2^{0,1}\). Bases integrais do núcleo, em coordenadas da base invariável, são \((2\lambda_1,\lambda_2)\) para \(M_1\), \((\lambda_1,2\lambda_2)\) para \(M_2\) e \((\lambda_1+\lambda_2,\lambda_1-\lambda_2)\) para \(M_3\). A etapa determina apenas esse diferencial, não os demais diferenciais nem os produtos cup integrais. Verificador: \`verificadores/ah7458_c15_transgressao_grau1.py\`.
+
+## 30.28. Anulação estrutural de \(d_2^{1,1}\) (AH.7.459-C15)
+
+O diferencial
+\[
+d_2^{1,1}:E_2^{1,1}\longrightarrow E_2^{3,0}=H^3(C_2;\mathbb Z)
+\]
+tem alvo nulo. Para o módulo trivial \(\mathbb Z\), a resolução periódica de \(C_2\) produz a sequência de co cadeias com diferenciais alternados \(0,2,0,2,\ldots\), de modo que \(H^{2k+1}(C_2;\mathbb Z)=0\) e \(H^{2k}(C_2;\mathbb Z)=\mathbb Z/2\) para \(k\ge1\). Portanto \(H^3(C_2;\mathbb Z)=0\), e \(d_2^{1,1}=0\) para as três variedades. Assim \(E_3^{1,1}=E_2^{1,1}\). Isso não determina \(d_2^{0,2}:E_2^{0,2}\to E_2^{2,1}\), que permanece como próximo alvo substantivo. Verificador: \`verificadores/ah7459_c15_d2_11_zero.py\`.

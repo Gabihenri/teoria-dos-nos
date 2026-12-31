@@ -64,3 +64,5 @@ Os capítulos são sínteses orientadoras. Não declaram que todos os registros 
 - [AH.7.436 — base integral das unidades reais em condutor 15](../diario_de_pesquisa/etapa-583cz3ah7-436-base-integral-unidades-reais-c15-2026-12-31.md) — homologa (η₂,η₄,u₅) como base integral de E(K⁺)/{±1}; distingue esse resultado das coordenadas em Wh(C₁₅).
 
 - [AH.7.435 — certificação intervalar da base de unidades reais em C15](../diario_de_pesquisa/etapa-583cz3ah7-435-certificacao-intervalar-base-unidades-reais-c15-2026-12-31.md) — homologa (η₂,η₄,u₅) como base de E(K⁺)/{±1}; não identifica ainda uma base de Wh(C₁₅).
+
+- [AH.7.437 — fatoração ciclotômica da unidade residual C15](../diario_de_pesquisa/etapa-583cz3ah7-437-fatoracao-ciclotomica-torcao-c15-2026-12-31.md) — identifica a unidade real η₄ no componente de condutor 15, sem confundir essa coordenada com a classe global em Wh(C₁₅).

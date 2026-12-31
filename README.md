@@ -217,3 +217,6 @@ A publicação acompanha o repositório científico e organiza uma possível obr
 
 
 **AH.7.507-C15 (31/12/2026):** as estruturas spin formam torsor sob H¹(M;F₂), com dimensões 4,3,3 e contagens 16,8,8. Caracteres λ(a)=1 constroem levantamentos; diferenças entre levantamentos são caracteres μ(a)=0. Invariantes quadráticos adicionais permanecem abertos. Verificador: verificadores/ah7507_c15_spin_torsor.py.
+
+
+**AH.7.508-C15 (31/12/2026):** Sq¹=ρ₂β. Postos de Sq¹ em H¹→H² e H²→H³ são 2 em M1 e 1 em M2/M3. Núcleos: dimensões 2 em H¹ nos três modelos; 4,3,3 em H². Matrizes explícitas e Sq² continuam em aberto. Verificador: verificadores/ah7508_c15_sq1_bockstein.py.

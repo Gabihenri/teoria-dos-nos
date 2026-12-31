@@ -677,3 +677,8 @@ A AH.502 reúne os quadrados nulos, a anticomutatividade e a componente torsiona
 ## 81. O produto de graus um e dois: restrições e lacunas (31/12/2026)
 
 A AH.503 estabelece que os produtos de uma classe livre de grau um com uma classe torsional de grau dois são torsionais de grau três e têm expoente divisor de dois. Mas os grupos aditivos não determinam as matrizes da multiplicação. A investigação registra explicitamente essa lacuna: será preciso obter cociclos de grau dois e avaliar produtos em cadeias de grau três, sem deduzir coeficientes apenas por analogia.
+
+
+## 82. Os produtos com \(z=x_1x_2\) anulam-se por associatividade (31/12/2026)
+
+A AH.504 conclui \(x_1z=x_2z=0\) porque \(x_1^2=x_2^2=0\). Isso inclui a classe \(z\) com componente torsional em M1. A conclusão não deve ser extrapolada ao outro gerador livre de \(H^2\) nem aos geradores torsionais independentes.

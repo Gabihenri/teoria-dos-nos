@@ -777,3 +777,8 @@ Depois da auditoria cruzada AH.520, a etapa AH.521 não tenta completar à forç
 ## 31/12/2026 — AH.7.522-C15: os produtos de grau um não bastam para separar H2
 
 A auditoria seguinte reuniu seis ciclos de comutadores e os ciclos Tor já construídos. A matriz de avaliações dos produtos de classes de grau um teve posto 5 em M1 e posto 2 em M2 e M3. As dimensões UCT de H2 com coeficientes em F2 são 6, 4 e 4. Portanto, há uma diferença de posto que não pode ser ignorada. O resultado não aponta automaticamente quais classes faltam: mostra que as avaliações por produtos H1 cup H1 ainda não separam toda a dimensão esperada. O trabalho passa a exigir cociclos globais adicionais de grau dois e cálculo explícito do quociente entre cociclos e cobordos. A classe de Whitehead continua fora do alcance desta conclusão.
+
+
+## 31/12/2026 — AH.7.523-C15: onde o pareamento cup se anula
+
+A redução exata das matrizes de avaliação revelou quais ciclos selecionados não recebem avaliação de nenhum dos produtos testados. Em M1, isso ocorre nas linhas dos ciclos (0,2), (1,2) e (2,3); em M2 e M3, nas linhas (0,1), (0,2), (1,2), (1,3) e (2,3). O núcleo das combinações de produtos também foi calculado. A distinção metodológica é essencial: estes são fatos sobre matrizes finitas de avaliação, não ainda sobre classes globais de homologia ou cohomologia. O próximo trabalho deve construir cociclos globais de grau dois e verificar cobordos no complexo bar, sem converter a deficiência de posto em uma alegação não demonstrada.

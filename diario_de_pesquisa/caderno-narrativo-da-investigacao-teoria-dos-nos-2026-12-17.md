@@ -802,3 +802,8 @@ A comparação com a UCT cohomológica tornou a lacuna dimensional transparente.
 ## 31/12/2026 — AH.7.527-C15: medir o alcance dos produtos cup
 
 Em vez de declarar que os produtos de caracteres resolvem a parte restante de H², a etapa mede exatamente o que essa família consegue detectar nos ciclos bar já construídos. O resultado deve ser lido como um limite inferior do espaço de funcionais observado, condicionado ao conjunto de ciclos e caracteres usado. Para avançar, será necessário ampliar a família de cociclos e fechar a questão da suficiência dos ciclos. O objetivo é transformar a dimensão UCT em representantes verificáveis, sem confundir posto de uma matriz parcial com uma prova de geração.
+
+
+## 31/12/2026 — AH.7.528-C15: delimitar antes de ampliar
+
+A auditoria confirmou a identidade de cociclo dos produtos de caracteres e reproduziu os postos anteriores. O cuidado decisivo foi não interpretar a diferença para as dimensões UCT como prova de classes faltantes: os ciclos e a família de cociclos ainda são restritos. O próximo movimento será trabalhar diretamente com a apresentação do grupo e os levantamentos centrais das relações, exigindo consistência global antes de chamar qualquer solução de classe de cohomologia.

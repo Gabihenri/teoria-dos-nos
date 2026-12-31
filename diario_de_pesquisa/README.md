@@ -1255,3 +1255,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa AH.7.487-C15 — classe integral da extensão afim — 31/12/2026](etapa-583cz3ah7-487-c15-affine-extension-class-2026-12-31.md) — classe de extensão cristalográfica não trivial de ordem dois.
 
 - [Etapa AH.7.488-C15 — diferencial homológica por cap com a classe afim — 31/12/2026](etapa-583cz3ah7-488-c15-homological-d2-affine-cap-2026-12-31.md) — cálculo integral de \(d_2\) e do cokernel.
+
+- [Etapa AH.7.489-C15 — eliminação de \(E^3_{3,0}\) — 31/12/2026](etapa-583cz3ah7-489-c15-d2-killing-e3-30-2026-12-31.md) — estabilização do termo \(E_{0,2}\) e quociente \(E^3_{1,1}\).

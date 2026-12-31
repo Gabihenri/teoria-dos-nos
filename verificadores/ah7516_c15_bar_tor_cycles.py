@@ -114,7 +114,7 @@ def main():
                 target[(ZERO,1)]=2
             assert b==target,(name,j,b,target)
         print(name,": four conjugation and one square relator chains verified.")
-        for c,z in d["torsion"]:
+        for torsion_index,(c,z) in enumerate(d["torsion"]):
             C={}
             for j,n in enumerate(c):
                 if n: chain_add(C,rels[j],n)
@@ -126,6 +126,7 @@ def main():
             assert b==target,(name,b,target)
             assert all(n%2==0 for n in b.values())
             vals=tuple(eval_cup(C,alpha,beta) for alpha in d["chars"] for beta in d["chars"])
+            assert vals==d["expected"][torsion_index],(name,torsion_index,vals,d["expected"][torsion_index])
             print(name,": Tor cycle from c =",c,"; boundary=2z verified.")
             print(name,": cup evaluation matrix flattened (row-major) =",vals)
     print("PASS: explicit integral normalized-bar chains have boundary 2z.")

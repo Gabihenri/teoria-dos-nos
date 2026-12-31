@@ -120,3 +120,5 @@
 - [Etapa AH.7.508-C15 — postos de \(Sq^1\) via Bockstein — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-508-c15-sq1-bockstein-2026-12-31.md) — postos e dimensões dos núcleos em graus um e dois.
 
 - [Etapa AH.7.509-C15 — anulação global de \(Sq^2\) pela fórmula de Wu — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-509-c15-sq2-wu-2026-12-31.md) — instabilidade e \(v_2=0\) implicam \(Sq^2=0\).
+
+- [Etapa AH.7.510-C15 — relações de Adem e operações de Steenrod — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-510-c15-adem-relations-2026-12-31.md) — \(Sq^1Sq^1=0\), \(Sq^3=0\) e redução das operações possíveis a \(Sq^1\).

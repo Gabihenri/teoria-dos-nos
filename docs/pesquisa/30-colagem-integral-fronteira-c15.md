@@ -1166,3 +1166,10 @@ Detalhes: [AH.7.540-C15](../../diario_de_pesquisa/etapa-583cz3ah7-540-c15-mudanc
 A mudança \(s'=xs\) preserva simultaneamente a ação \(\varphi\) e o fator \(u\) se, e somente se, \(x\in Z(N_c)\) e \(x\varphi(x)=1\). Essa condição caracteriza o estabilizador da seção. Ela é distinta da ação de AH.530, que altera levantamentos dos geradores internos \(t_i\mapsto z^{r_i}t_i\); não se identificam suas órbitas sem uma demonstração de correspondência.
 
 Detalhes: [AH.7.541-C15](../../diario_de_pesquisa/etapa-583cz3ah7-541-c15-estabilizador-secao-normalizada-2026-12-31.md).
+
+
+## 30.109 — AH.7.542-C15: núcleo inteiro de I+H
+
+A condição vetorial (I+H)v=0 tem núcleos inteiros de posto dois. Bases: M1 {(-1,0,1,0),(0,-1,0,3)}; M2 {(2,0,-3,0),(0,-1,0,1)}; M3 {(-2,0,3,0),(-1,-3,0,3)}. Isso restringe a parte vetorial de x no estabilizador, mas ainda não impõe a centralidade em N_c nem a equação da coordenada central.
+
+Detalhes: [AH.7.542-C15](../../diario_de_pesquisa/etapa-583cz3ah7-542-c15-nucleo-inteiro-identidade-mais-H-2026-12-31.md).

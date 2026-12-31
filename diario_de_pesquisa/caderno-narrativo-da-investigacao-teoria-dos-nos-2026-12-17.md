@@ -323,3 +323,8 @@ A comparação AH.7.447-C15 fecha o teste que motivou a entrada no primeiro mód
 ## 22. Homotopia, simplicidade e homeomorfismo em C15 (31/12/2026)
 
 A AH.7.448-C15 interpreta a diferença algébrica das torções. As quatro autoequivalências de grau +1 de L(15;1,1) são quatro classes homotópicas distintas, pelos dados (multiplicador, grau). A inversão agrupa-as em {1,14} e {4,11}. A classificação de homeomorfismos por representações permite apenas a=±1 para uma auto-homeomorfia deste lens space. Assim, {1,14} contém homeomorfismos e tem torção zero; {4,11} não contém homeomorfismos e tem torção não nula (0,−2,0,3). A torção é aqui a obstrução que impede a classe de homotopia de ser simples. Não se extrapola este critério para outros espaços lens.
+
+
+## 23. Da experiência C15 à contagem geral de órbitas (31/12/2026)
+
+A AH.7.449 separa o que é aritmético do que é topológico. Para qualquer ordem ímpar n, cada fator primo-potência oferece duas raízes locais de a²=1; o teorema chinês dos restos combina as escolhas. A inversão global identifica cada configuração de sinais com a oposta, produzindo 2^(ω(n)−1) órbitas. Em C15, ω(15)=2 e surgem exatamente duas órbitas, como já calculado. Mas a contagem não diz se suas torções serão diferentes em outro n. Essa distinção deve ser calculada e demonstrada caso a caso, começando pelo candidato C21.

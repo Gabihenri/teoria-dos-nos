@@ -26,4 +26,4 @@
 
 - [Etapa AH.7.462-C15 — \(d_2^{1,2}\) por cup-contração — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-462-c15-d2-12-contraction-2026-12-31.md) — o diferencial é sobrejetivo nos três casos e elimina \(E_2^{3,1}\), dando \(E_3^{3,1}=0\). Verificador: verificadores/ah7462_c15_d2_12_contraction.py.
 
-- [Etapa AH.7.463-C15 — diferencial \(d_2^{0,3}\) — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-463-c15-d2-03-contraction-2026-12-31.md) — imagem \(\mathbb Z/2\) em \(M_1\), diferencial nulo em \(M_2,M_3\); \(E_3^{2,2}\conserva\mathbb Z/2\) em \(M_1\). Verificador: verificadores/ah7463_c15_d2_03_contraction.py.
+- [Etapa AH.7.463-C15 — diferencial \(d_2^{0,3}\) — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-463-c15-d2-03-contraction-2026-12-31.md) — imagem \(\mathbb Z/2\) em \(M_1\), diferencial nulo em \(M_2,M_3\); \(E_3^{2,2} conserva \mathbb Z/2\) em \(M_1\). Verificador: verificadores/ah7463_c15_d2_03_contraction.py.

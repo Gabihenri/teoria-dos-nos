@@ -131,3 +131,5 @@ A publicação acompanha o repositório científico e organiza uma possível obr
 **AH.7.472-C15 (31/12/2026):** todos os quadrados de classes de \(H^1(M_i;\mathbb Z)\) são nulos. A prova usa \(Sq^1\), a redução módulo dois e o fato de \(H^2=\mathbb Z^2\oplus T_i\) não possuir 4-torção. A componente torsional de \(x_1\smile x_2\) continua em aberto. Verificador: verificadores/ah7472_c15_h1_squares_zero.py.
 
 **AH.7.473-C15 (31/12/2026):** pelo teorema dos coeficientes universais, \(\dim H^1,H^2,H^3(-;\mathbb F_2)\) são \((4,6,4)\) em M1 e \((3,4,3)\) em M2/M3. As imagens dos Bocksteins identificam os subgrupos \(T_i\) de 2-torção. O produto módulo dois ainda precisa ser calculado para determinar a componente torsional de \(x_1\smile x_2\). Verificador: verificadores/ah7473_c15_bockstein_mod2_dimensions.py.
+
+**AH.7.474-C15 (31/12/2026):** o mapa \(H^1\otimes H^1\to H^2\) tem imagem cíclica infinita gerada por \(x_1\smile x_2\); seu núcleo é gerado pelos dois quadrados tensoriais e pela soma simétrica. A componente torsional do gerador permanece em aberto. Verificador: verificadores/ah7474_c15_cup_map_structure.py.

@@ -1217,3 +1217,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa AH.7.469-C15 — estabilização do termo superior e \(H^4\) — 31/12/2026](etapa-583cz3ah7-469-c15-top-degree-h4-2026-12-31.md) — prova \(E_3^{4,1}=0\), elimina todos os diferenciais que poderiam sair de \(E_3^{0,4}\) e conclui \(H^4(M_i;\mathbb Z)\cong\mathbb Z\) nos três modelos.
 
 - [Etapa AH.7.470-C15 — grupos abelianos de cohomologia integral — 31/12/2026](etapa-583cz3ah7-470-c15-additive-cohomology-2026-12-31.md) — determina os grupos \(H^0\) a \(H^4\) dos três modelos, com extensões aditivas cindidas; produtos cup integrais continuam em aberto.
+
+- [Etapa AH.7.471-C15 — produto cup dos geradores livres de \(H^1\) — 31/12/2026](etapa-583cz3ah7-471-c15-cup-h1-h1-2026-12-31.md) — projeção do produto em \(E_\infty^{0,2}\) calculada por Smith/Hermite; componente torsional e quadrados ainda abertos.

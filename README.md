@@ -159,3 +159,5 @@ A publicação acompanha o repositório científico e organiza uma possível obr
 **AH.7.485-C15 (31/12/2026):** os coinvariantes \(H_0(C_2;H_2(T^4;\mathbb Z))\) são \(\mathbb Z^2\oplus(\mathbb Z/2)^4\) em M1 e \(\mathbb Z^2\oplus(\mathbb Z/2)^2\) em M2/M3. Não confundir esse termo \(E^2_{0,2}\) com o \(H_2\) total do quociente.
 
 **AH.7.486-C15 (31/12/2026):** \(E^2_{2,1}=H_2(C_2;\mathbb Z^4)\) é \((\mathbb Z/2)^2\) em M1 e \(\mathbb Z/2\) em M2/M3. A diferencial \(d_2\) para os coinvariantes de \(H_2(T^4)\) ainda está em aberto.
+
+**AH.7.487-C15 (31/12/2026):** a classe da extensão afim é não nula e tem ordem exatamente dois nos três modelos. Os grupos \(H^2(C_2;\mathbb Z^4)\) são \((\mathbb Z/2)^2,\mathbb Z/2,\mathbb Z/2\). A diferencial homológica \(d_2\) ainda não foi calculada.

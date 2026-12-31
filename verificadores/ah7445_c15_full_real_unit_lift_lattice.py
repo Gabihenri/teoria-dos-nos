@@ -150,7 +150,7 @@ def canonical_lift(a, b, c, powers2, powers4, powers5):
     sign = (-1) ** (a // 2 + b)
     target15 = mul(
         mul(powers2[a], powers4[b], PHI[15]),
-        powers5[c],
+        power(U5, c, PHI[15], U5_INV),
         PHI[15],
     )
     target = [1] + [1, 0] + [1, 0, 0, 0] + [

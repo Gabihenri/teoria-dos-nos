@@ -190,3 +190,6 @@ A publicação acompanha o repositório científico e organiza uma possível obr
 
 
 **AH.7.499-C15 (31/12/2026):** as seis avaliações bar genuínas do produto cup são pares em M1, M2 e M3; pela fórmula de Cartan e pelos quadrados nulos de H¹, Sq¹(ρx∪ρy)=0. Isso não determina a componente torsional global. Verificador: verificadores/ah7499_c15_cup_mod2_parity.py.
+
+
+**AH.7.500-C15 (31/12/2026):** UCT homológica decompõe H₂(M;F₂) em imagem da redução integral e contribuição Tor(H₁,F₂): dimensões 4+2=6 em M1 e 3+1=4 em M2/M3. Os seis ciclos bar integrais não cobrem a contribuição Tor; são necessários representantes adicionais para avaliar o produto cup global. Verificador: verificadores/ah7500_c15_uct_homology_mod2.py.

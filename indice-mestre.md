@@ -58,3 +58,5 @@
 - [Etapa AH.7.477-C15 — restrição ao toro e invisibilidade da torção — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-477-c15-translation-restriction-2026-12-31.md) — mostra que a restrição recupera \(x\wedge y\), mas necessariamente elimina a componente torsional; identifica a informação de extensão que falta.
 
 - [Etapa AH.7.478-C15 — filtração de Cartan–Leray em grau dois — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-478-c15-cl-filtration-degree2-2026-12-31.md) — explicita a sequência exata \(0\to T_i\to H^2\to\mathbb Z^2\to0\), sua cisão abstrata não canônica e a ambiguidade do levantamento do produto cup.
+
+- [Etapa AH.7.479-C15 — restrição ao subgrupo afim cíclico — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-479-c15-affine-subgroup-restriction-2026-12-31.md) — identifica \(\langle g,T(a_i)\rangle=\langle g\rangle\cong\mathbb Z\) e prova que o produto cup se restringe a zero.

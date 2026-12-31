@@ -34,7 +34,7 @@ B_3=\begin{pmatrix}
 -1&0\\0&0\\0&0\\0&1\\-3&-2\\0&0
 \end{pmatrix}.
 \]
-A verificação integral confirma que (B_iQ_i) pertence à imagem de (I-Lambda^2H_i): explicitamente, (B_iQ_i=-(I-Lambda^2H_i)X_i), onde a coluna (j) de (X_i) é (a_iwedge e_j). Assim, o mapa desce ao grupo (E^2_{2,1}).
+A verificação integral confirma que \(B_iQ_i\) pertence à imagem de \(I-\Lambda^2H_i\): explicitamente, \(B_iQ_i=-(I-\Lambda^2H_i)X_i\), onde a coluna \(j\) de \(X_i\) é \(a_i\wedge e_j\). Assim, o mapa desce ao grupo \(E^2_{2,1}\).
 
 ## 3. Cokernels
 

@@ -672,3 +672,8 @@ A AH.501 constrói cadeias bar \(B_q\) com fronteira \(2z\), representando os ge
 ## 80. O mapa cup de grau (1,1) está determinado (31/12/2026)
 
 A AH.502 reúne os quadrados nulos, a anticomutatividade e a componente torsional detectada na AH.501. Para \(u=ax_1+bx_2\) e \(v=cx_1+dx_2\), o produto é \((ad-bc)x_1x_2\). A imagem é infinita cíclica nos três modelos. A diferença entre M1 e M2/M3 está no componente torsional de \(x_1x_2\): não nulo em M1 e nulo nos outros. Permanecem por calcular os produtos envolvendo graus superiores.
+
+
+## 81. O produto de graus um e dois: restrições e lacunas (31/12/2026)
+
+A AH.503 estabelece que os produtos de uma classe livre de grau um com uma classe torsional de grau dois são torsionais de grau três e têm expoente divisor de dois. Mas os grupos aditivos não determinam as matrizes da multiplicação. A investigação registra explicitamente essa lacuna: será preciso obter cociclos de grau dois e avaliar produtos em cadeias de grau três, sem deduzir coeficientes apenas por analogia.

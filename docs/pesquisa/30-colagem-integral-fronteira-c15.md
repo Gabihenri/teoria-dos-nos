@@ -449,3 +449,15 @@ O fator \(t^3\) é torsão e desaparece em \(\operatorname{Wh}(C_{15})\). Portan
 [F_3^{(4)}]^{-1}=(0,-2,0,3).}
 \]
 A não trivialidade e a infinitude da classe, antes provadas em AH.7.432, recebem agora coordenadas integrais explícitas. A comparação de todos os multiplicadores admissíveis e a interpretação geométrica permanecem como tarefas posteriores.
+
+
+## 30.21. Comparação das torções nas duas órbitas de multiplicadores
+
+Para as autoaplicações de grau (+1) de (L(15,1)), a congruência (a^2equiv1pmod{15}) fornece (a=1,4,11,14), em órbitas ({1,14}) e ({4,11}). A AH.7.447-C15 combina a classificação por multiplicador e grau (AH.7.418), a simetria de inversão (AH.7.417) e a base integral de Whitehead (AH.7.446-C15).
+
+O representante (a=1) é a identidade, logo tem torção zero. O representante (a=4) tem torção ([F_3^{(4)}]^{-1}), cujas coordenadas na base (([V_1],[V_2],[V_3],[V_4])) são ((0,-2,0,3)). Os multiplicadores opostos têm a mesma torção. Portanto
+\[
+\tau_1=\tau_{14}=(0,0,0,0),\qquad
+\tau_4=\tau_{11}=(0,-2,0,3).
+\]
+As duas órbitas de sinal são distinguidas por uma classe de ordem infinita. O resultado é específico das autoaplicações de grau (+1) de (L(15,1)), não uma fórmula geral para ordens compostas.

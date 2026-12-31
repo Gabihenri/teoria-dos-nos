@@ -82,7 +82,7 @@ A classe
 
 ## 30.6. O que ainda não foi demonstrado
 
-A AH.7.432 prova que a classe de \(F_3^{(4)}\) é não trivial e de ordem infinita em \(\operatorname{Wh}(C_{15})\), por argumento independente da fronteira. Permanecem abertas:
+A AH.7.432 prova que a classe de \(F_3^{(4)}\) é não trivial e de ordem infinita em \(\operatorname{Wh}(C_{15})\), por argumento independente da fronteira. A AH.7.446-C15 constrói uma base integral e dá as coordenadas \((0,2,0,-3)\) para essa classe. Permanecem abertas:
 1. a análise das colagens internas que definem os blocos \(A\) e \(B\);
 2. a identificação precisa das classes em \(K_1(A)\) e \(K_1(B)\) associadas à unidade residual;
 3. o acompanhamento dessas classes através das sequências de Mayer–Vietoris internas;

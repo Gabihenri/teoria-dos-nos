@@ -1,0 +1,24 @@
+name: Verify AH.7.525-C15 Bockstein class independence
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "verificadores/ah7525_c15_bockstein_class_independence.py"
+      - "verificadores/ah7516_c15_bar_tor_cycles.py"
+      - ".github/workflows/verify-stage583cz3ah7-525-c15.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  bockstein-independence:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Verify nonzero and independent classes
+        run: python verificadores/ah7525_c15_bockstein_class_independence.py

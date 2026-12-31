@@ -214,3 +214,10 @@ Na AH.7.437, a unidade residual do multiplicador 4 foi avaliada diretamente na c
 Isso conecta o cálculo celular à base integral das unidades reais homologada na AH.7.436. Depois de retirar a raiz da unidade, a parte real corresponde à segunda unidade da base, com coordenadas (0,1,0). As avaliações em condutores 3 e 5 são raízes da unidade e não introduzem outra direção livre.
 
 A narrativa deve, contudo, manter a fronteira entre a componente ciclotômica e o anel de grupo inteiro. A coordenada (0,1,0) é uma coordenada local no grupo de unidades reais do componente de condutor 15, não uma coordenada já provada em Wh(C₁₅). A colagem integral entre componentes continua sendo a próxima barreira matemática.
+
+
+## 18. A torção recebe um representante normalizado no próprio anel de grupo (31/12/2026)
+
+A etapa AH.7.436 deu um passo concreto entre as unidades do campo real e o anel integral de grupo. A unidade circular η₄ pode ser escrita como produto de dois polinômios de Laurent, com augmentation 16. Subtraindo a norma de grupo N=1+t+⋯+t¹⁴, obtém-se U₄=η₄−N, de augmentation 1. A identidade F₃^(4)=t³U₄ vale em Z[C₁₅], não apenas nos componentes ciclotômicos. Como t³ é uma unidade trivial no grupo de Whitehead, a classe residual é [U₄] e a torção é [U₄]⁻¹.
+
+Essa identificação é uma ponte integral exata, mas ainda não é uma coordenada numa base de Wh(C₁₅). As outras direções da base real precisam de levantamentos compatíveis e a colagem integral precisa ser analisada antes de anunciar uma base de Whitehead.

@@ -775,3 +775,14 @@ Como \(H^2(M_i;\mathbb Z)=\mathbb Z^2\oplus T_i\), com \(T_1=(\mathbb Z/2)^2\) e
 0\to H^2(M_i;\mathbb Z)/2\to H^2(M_i;\mathbb F_2)\xrightarrow{\beta}H^3(M_i;\mathbb Z)[2]\to0.
 \]
 Assim, \(\dim_{\mathbb F_2}H^2(M_1;\mathbb F_2)=6\) e \(\dim H^2(M_2;\mathbb F_2)=\dim H^2(M_3;\mathbb F_2)=4\). A redução módulo dois é injetiva sobre \(H^2(M_i;\mathbb Z)[2]\), pois seu núcleo é \(2H^2\), que não intersecta a 2-torção não trivial quando não há 4-torção. Portanto a componente torsional de \(x_1\smile x_2\), se não nula, será detectada na redução. Ainda é necessário calcular o produto \(\bar x_1\smile\bar x_2\) para identificá-la. Verificador: \`verificadores/ah7498_c15_mod2_torsion_detection.py\`.
+
+
+## 30.66. Paridade das avaliações bar e Bockstein do produto (AH.7.499-C15)
+
+Nas seis classes de comutadores que são ciclos bar genuínos (AH.484), as avaliações integrais do cociclo cup são pares em todos os modelos: M1 \((6,0,2,-6,0,2)\), M2 \((6,0,6,-4,0,4)\), M3 \((-6,0,-6,4,2,-4)\). Logo essas seis avaliações reduzem a zero em \(\mathbb F_2\). Isso não prova que a classe global módulo dois seja nula, pois não se demonstrou que os ciclos listados geram \(H_2(M_i;\mathbb F_2)\).
+
+Além disso, para \(x,y\in H^1(M_i;\mathbb Z)\), AH.472 dá \(x^2=y^2=0\). Como \(Sq^1(\rho x)=\rho(x^2)\), \(Sq^1(\rho y)=\rho(y^2)\), a fórmula de Cartan implica
+\[
+Sq^1(\rho x\smile\rho y)=0.
+\]
+Assim, o Bockstein mod dois do produto é nulo. Isso é compatível com a existência do levantamento integral \(x\smile y\), mas não determina sua componente torsional. Verificador de paridade: \`verificadores/ah7499_c15_cup_mod2_parity.py\`.

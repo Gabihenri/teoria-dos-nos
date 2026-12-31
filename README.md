@@ -110,7 +110,7 @@ A publicação acompanha o repositório científico e organiza uma possível obr
 
 **AH.7.463-C15 (31/12/2026):** \(d_2^{0,3}\) tem imagem \(\mathbb Z/2\) em \(M_1\), com núcleo de índice dois, e é nulo em \(M_2,M_3\). O termo \(E_3^{2,2}\) conserva uma classe \(\mathbb Z/2\) apenas em \(M_1\). Verificador: verificadores/ah7463_c15_d2_03_contraction.py.
 
-**AH.7.464-C15 (31/12/2026):** o diferencial \(d_2^{1,3}\) é injetivo nos três modelos. Assim \(E_3^{1,3}=0\), enquanto \(E_3^{3,2}\) é \((\mathbb Z/2)^2\) em \(M_1\) e \(\mathbb Z/2\) em \(M_2,M_3\). Verificador: verificadores/ah7464_c15_d2_13_contraction.py.
+**AH.7.464-C15 (31/12/2026):** o diferencial \(d_2^{1,3}\) é injetivo nos três modelos e \(E_3^{1,3}=0\). A auditoria AH.7.467 corrigiu o termo de destino: \(E_3^{3,2}=0\) nos três modelos após considerar também \(d_2^{3,2}\). Verificador: verificadores/ah7464_c15_d2_13_contraction.py.
 
 **AH.7.465-C15 (31/12/2026):** \(d_2^{0,4}\) tem imagem \(\mathbb Z/2\) nos três modelos. O termo \(E_3^{2,3}\) é \(\mathbb Z/2\) em \(M_1\) e zero em \(M_2,M_3\); \(E_3^{0,4}\cong\mathbb Z\). Verificador: verificadores/ah7465_c15_d2_04_contraction.py.
 

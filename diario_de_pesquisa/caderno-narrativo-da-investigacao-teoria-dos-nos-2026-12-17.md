@@ -772,3 +772,8 @@ A AH.520 recompõe os ciclos Tor pela construção AH.501 e recalcula todos os p
 ## 31/12/2026 — AH.7.521-C15: a operação de Frobenius vista nos ciclos Tor
 
 Depois da auditoria cruzada AH.520, a etapa AH.521 não tenta completar à força a homologia de grau dois. O foco é mais delimitado: verificar onde os quadrados das classes de grau um aparecem nos ciclos Tor que já foram construídos. As avaliações dão posto 2 no primeiro modelo e posto 1 nos outros dois, exatamente os postos globais de (Sq^1). Isso permite identificar a imagem de (Sq^1) por esses ciclos, sem confundir essa detecção com uma base de todo (H_2(M_i;mathbb F_2)). A torção de Whitehead continua uma questão distinta e não resolvida.
+
+
+## 31/12/2026 — AH.7.522-C15: os produtos de grau um não bastam para separar H2
+
+A auditoria seguinte reuniu seis ciclos de comutadores e os ciclos Tor já construídos. A matriz de avaliações dos produtos de classes de grau um teve posto 5 em M1 e posto 2 em M2 e M3. As dimensões UCT de H2 com coeficientes em F2 são 6, 4 e 4. Portanto, há uma diferença de posto que não pode ser ignorada. O resultado não aponta automaticamente quais classes faltam: mostra que as avaliações por produtos H1 cup H1 ainda não separam toda a dimensão esperada. O trabalho passa a exigir cociclos globais adicionais de grau dois e cálculo explícito do quociente entre cociclos e cobordos. A classe de Whitehead continua fora do alcance desta conclusão.

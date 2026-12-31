@@ -1066,3 +1066,10 @@ Para cada caráter \(\\chi\), o cociclo integral \(b_\\chi\) de AH.524 satisfaz 
 A sequência exata curta \(0\\to\\operatorname{Ext}(H_1(X;\\mathbb Z),\\mathbb F_2)\\to H^2(X;\\mathbb F_2)\\to\\operatorname{Hom}(H_2(X;\\mathbb Z),\\mathbb F_2)\\to0\) decompõe as dimensões: M1 tem Ext de dimensão 2 e Hom de dimensão 4; M2/M3 têm Ext de dimensão 1 e Hom de dimensão 3. Os postos de Bockstein certificados em AH.525 (2,1,1) saturam a parcela Ext. Portanto, o quociente restante de \(H^2\) tem dimensões 4,3,3 e corresponde pela UCT à parcela Hom.
 
 **Ressalva:** ainda não foram construídos cociclos bar explícitos para uma base desse quociente Hom, nem identificados representantes de Cartan–Leray com cada funcional. A classe de Whitehead em C15 continua não determinada. Verificador: \`verificadores/ah7526_c15_cohomology_uct_bockstein_exact_sequence.py\`.
+
+
+## 30.94. Subespaço detectado por produtos cup de caracteres (AH.7.527-C15)
+
+Para caracteres \(\\alpha,\\beta:G\\to\\mathbb F_2\), o produto \((\\alpha\\smile\\beta)(g,h)=\\alpha(g)\\beta(h)\) é um 2-cociclo normalizado. A etapa AH.527 avalia todos os produtos ordenados dos caracteres disponíveis sobre os ciclos bar comutadores e Tor construídos anteriormente e calcula o posto da matriz sobre \(\\mathbb F_2\).
+
+O posto mede apenas o subespaço detectado por essa família de cociclos nos ciclos testados. Não certifica geração do termo Hom da UCT, nem completude dos ciclos. A identificação de representantes gerais exige ampliar os cociclos e provar a suficiência homológica dos ciclos. A classe de Whitehead em C15 permanece não determinada.

@@ -822,3 +822,14 @@ u\smile v=(ad-bc)(x_1\smile x_2).
 O mapa \(H^1\otimes H^1\to H^2\) tem imagem infinita cíclica, pois a projeção livre de \(x_1x_2\) é primitiva e não nula. Seu núcleo é gerado por \(x_1\otimes x_1\), \(x_1\otimes x_2+x_2\otimes x_1\) e \(x_2\otimes x_2\). A componente torsional de M1 é expressa na base dual à base Tor de AH.501. Verificador: \`verificadores/ah7502_c15_complete_h1_cup_map.py\`.
 
 **Limite:** estão determinados todos os produtos de dois elementos de \(H^1\); produtos envolvendo graus superiores permanecem em aberto.
+
+
+## 30.70. Restrições estruturais para \(H^1\times H^2\to H^3\) (AH.7.503-C15)
+
+Nos três modelos, \(H^1\cong\mathbb Z^2\), \(H^2\cong\mathbb Z^2\oplus T_i\) e \(H^3\cong\mathbb Z^2\oplus T_i\), onde \(T_1=(\mathbb Z/2)^2\) e \(T_2=T_3=\mathbb Z/2\). Se \(\tau\in\operatorname{Tor}H^2\), então \(2\tau=0\), e para qualquer \(\alpha\in H^1\):
+\[
+2(\alpha\smile\tau)=\alpha\smile(2\tau)=0.
+\]
+Portanto, o produto de \(H^1\) com a torção de \(H^2\) cai na torção de \(H^3\) e é bilinear sobre \(\mathbb F_2\). Para a parte livre, cada gerador de \(H^1\) induz uma matriz inteira \(2\times2\) entre as partes livres de \(H^2\) e \(H^3\), além de possíveis resíduos torsionais quando o segundo argumento é livre.
+
+Os dados aditivos não determinam essas matrizes. A etapa não atribui valores numéricos sem cociclos de grau dois e avaliações em cadeias de grau três. Verificador: \`verificadores/ah7503_c15_h1_h2_structural_constraints.py\`.

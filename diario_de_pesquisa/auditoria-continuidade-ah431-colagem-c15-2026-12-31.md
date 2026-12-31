@@ -95,3 +95,14 @@ Sem apagar os registros anteriores, foram anexadas notas de correção aos arqui
 Durante esta auditoria surgiram commits concorrentes AH.7.434 e AH.7.435. AH.7.434 contém uma relação multiplicativa exata entre unidades e propõe uma base candidata; AH.7.435 certifica intervalarmente independência multiplicativa. Esses arquivos não foram objeto da auditoria matemática AH.7.431 e não foram usados para sustentar a conclusão sobre a fronteira. A independência de três unidades e o posto completo não provam índice 1; a família continua candidata até o índice ser determinado.
 
 O workflow mais recente após as correções documentais está enfileirado no run 53031799601, para o commit 85cee41eb22ef75730c5af0548a1fdfe724a896b. A URL pública continua sem leitura independente neste ambiente; portanto o deploy atual não será declarado confirmado até a página ser aberta e seu conteúdo comparado com esse commit.
+
+
+## 11. Fechamento posterior da auditoria — AH.7.443–444-C15
+
+A AH.7.443-C15 corrigiu a base integral das unidades reais: a base é ((\xi_2,\xi_4,u_5)), enquanto ((\eta_2,\eta_4,u_5)) tem índice 4. A AH.7.444-C15 completou a inclusão superior da imagem externa usando também (lambda=1-\zeta_{15}), com a condição de compatibilidade (e+2c\equiv0\pmod4). O expoente (e) de (lambda) é par, de modo que a redução externa pertence a (langle y\rangle). Com a inclusão inferior já dada por (1+t) e (-1), resulta
+[
+\operatorname{im}\Delta=\mathbb F_3^\times\times\langle y\rangle,
+\quad |\operatorname{im}\Delta|=80,
+\quad |\operatorname{im}\partial|=2.
+]
+Assim, a dicotomia da auditoria anterior está resolvida: a fronteira externa tem imagem (C_2), e o módulo de colagem (P_{(1,1-x)}) representa o elemento não nulo de (K_0(R)). Isso não resolve a classe residual em (operatorname{Wh}(C_{15})), nem suas coordenadas integrais.

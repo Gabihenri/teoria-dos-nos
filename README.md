@@ -164,9 +164,9 @@ A publicação acompanha o repositório científico e organiza uma possível obr
 
 **AH.7.488-C15 (31/12/2026):** a diferencial homológica \(d_2\) é calculada por cap com a classe afim, \([u]\mapsto[a_i\wedge u]\). O cokernel tem tipo \(\mathbb Z^2\oplus(\mathbb Z/2)^2\) em M1 e \(\mathbb Z^2\oplus\mathbb Z/2\) em M2/M3. A possível \(d_3:E^3_{3,0}\to E^3_{0,2}\) ainda precisa ser verificada.
 
-**AH.7.489-C15 (31/12/2026):** a identificação de (d_2:E^2_{3,0}	o E^2_{1,1}) com a classe afim é apenas condicional e não está homologada.
+**AH.7.489-C15 (31/12/2026):** a identificação de (d_2:E^2_{3,0}\to E^2_{1,1}) com a classe afim é condicional e não está homologada.
 
-**AH.7.490-C15 (31/12/2026):** a dualidade integral e UCT impõem torção ((mathbb Z/2)^2) em M1 e (mathbb Z/2) em M2/M3 para (H_2). A comparação restringe os diferenciais, mas não os calcula.
+**AH.7.490-C15 (31/12/2026):** dualidade integral e UCT exigem torção ((\mathbb Z/2)^2) em M1 e (mathbb Z/2) em M2/M3 para (H_2). A comparação restringe os diferenciais, mas não os calcula.
 
 
 **AH.7.491-C15 (31/12/2026):** abelianização independente da apresentação cristalográfica: (H_1(M_1)=\mathbb Z^2\oplus(\mathbb Z/2)^2) e (H_1(M_2)=H_1(M_3)=\mathbb Z^2\oplus\mathbb Z/2). Verificador: `verificadores/ah7491_c15_affine_abelianization.py`.

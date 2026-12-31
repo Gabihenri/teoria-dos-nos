@@ -563,3 +563,8 @@ A AH.7.480 acrescenta ao gerador afim uma direção de translação fixa indepen
 ## 59. A rede fixa completa distingue os modelos (31/12/2026)
 
 A AH.7.481 substitui a escolha de uma única segunda direção pelo estudo da rede integral completa de vetores fixos da holonomia. O funcional obtido tem imagem \(\mathbb Z\) em M1 e \(2\mathbb Z\) em M2 e M3. Essa diferença é uma informação aritmética intrínseca às restrições calculadas. Ainda não identifica a componente torsional global, mas restringe a forma que qualquer cálculo integral completo deverá assumir.
+
+
+## 60. O fator dois aparece no conúcleo da restrição (31/12/2026)
+
+A AH.7.482 calcula núcleo e conúcleo do funcional da AH.481. O núcleo é a direção \(a_i\) em todos os modelos. O conúcleo é trivial em M1 e \(\mathbb Z/2\) em M2 e M3. Esse fator dois é real no mapa de restrição, mas ainda não pode ser chamado de componente torsional do produto cup global. A distinção entre esses objetos é mantida como requisito de rigor.

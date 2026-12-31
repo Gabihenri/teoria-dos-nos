@@ -618,7 +618,7 @@ Cinco testes cobrem definição no bordo, identidade da diferença, limiar, prod
 
 - [Etapa 583-CZ.3-AH.7.436 — base integral das unidades reais em condutor 15 — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-436-base-integral-unidades-reais-c15-2026-12-31.md) — a conclusão de que (η₂,η₄,u₅) era base foi corrigida pela AH.7.443-C15: η₂=ξ₂² e η₄=ξ₄²; a base integral correta é (ξ₂,ξ₄,u₅), e a família antiga tem índice 4.
 
-- [Etapa 583-CZ.3-AH.7.435 — certificação intervalar da base de unidades reais de condutor 15 — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-435-certificacao-intervalar-base-unidades-reais-c15-2026-12-31.md) — certifica det L<0 para (η₂,η₄,u₅); com Sinnott índice 1 e a relação AH.7.434, conclui que a família é base de E(K⁺)/{±1}. Não é ainda base integral de Wh(C₁₅).
+- [Etapa 583-CZ.3-AH.7.435 — certificação intervalar da base de unidades reais de condutor 15 — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-435-certificacao-intervalar-base-unidades-reais-c15-2026-12-31.md) — certifica a independência de (η₂,η₄,u₅); a afirmação de base foi corrigida pela AH.7.443-C15, que identifica (ξ₂,ξ₄,u₅) como base integral e índice 4 para a família antiga. Não é ainda base integral de Wh(C₁₅).
 
 - [Etapa 583-CZ.3-AH.7.437 — fatoração ciclotômica da unidade residual e identificação da direção real — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-437-fatoracao-ciclotomica-torcao-c15-2026-12-31.md) — demonstra F(ζ₁₅)=ζ₁₅³η₄, F(ζ₃)=1 e F(ζ₅)=ζ₅³. O fator real tem coordenadas (0,1,0) na base de E(K⁺)/{±1}; isso ainda não são coordenadas globais em Wh(C₁₅).
 

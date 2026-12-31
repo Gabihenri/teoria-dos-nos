@@ -55,4 +55,4 @@ cujo alvo pode ser não nulo, nem os diferenciais superiores ou extensões aditi
 
 ## Complemento AH.7.467-C15 — terceiro alvo
 
-A etapa AH.7.467 calculou a saída \(d_2^{3,2}:E_2^{3,2}\to E_2^{5,1}\), que é sobrejetiva por periodicidade e pelo cálculo de \(d_2^{1,2}\). Assim \(E_3^{3,2}=0\) e também \(d_3^{0,4}=0\) por nulidade do alvo. A lacuna de saída que impedia essa conclusão foi fechada; a AH.7.466, isoladamente, não havia determinado esse alvo.
+A AH.7.467 calculou a saída \(d_2^{3,2}:E_2^{3,2}\to E_2^{5,1}\), sobrejetiva por periodicidade. A nulidade de \(E_3^{3,2}\), porém, exige também comparar o núcleo com a imagem entrante. As ordens são iguais e \(d_2^2=0\) dá a inclusão; logo \(E_3^{3,2}=0\) e \(d_3^{0,4}=0\).

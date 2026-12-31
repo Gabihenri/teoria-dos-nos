@@ -1,0 +1,20 @@
+name: Verify AH.7.532-C15 survivor gauge orbits
+on:
+  push:
+    branches: [main]
+    paths:
+      - "verificadores/ah7532_c15_survivor_gauge_orbits.py"
+      - ".github/workflows/verify-stage583cz3ah7-532-c15.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  orbit-enumeration:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Enumerate survivor equivalence orbits
+        run: python verificadores/ah7532_c15_survivor_gauge_orbits.py

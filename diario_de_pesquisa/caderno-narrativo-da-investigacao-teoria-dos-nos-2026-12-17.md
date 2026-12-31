@@ -345,3 +345,8 @@ M_4=
 é involutiva e envia \(\tau_4=(0,-2,0,3)\) em \(-\tau_4\). Isso explica como a classe de homotopia do multiplicador 4 pode ter ordem dois e, ainda assim, possuir torção de ordem infinita: na composição, a segunda parcela é transportada pela ação e cancela a primeira.
 
 A identidade de cociclo \(\tau_{gh}=\tau_g+M_g\tau_h\) foi verificada exatamente para todos os 16 pares do grupo \(\{1,4,11,14\}\). O resultado conecta a classificação das autoequivalências, a base integral e a estrutura algébrica da ação no grupo de Whitehead.
+
+
+## 24. A segunda experiência composta: C21 (31/12/2026)
+
+Depois de C15, o caso C21 testa se a distinção por torção era apenas um acidente do primeiro exemplo. As raízes de a²=1 módulo 21 são 1, 8, 13 e 20. Para a=8, o fator residual F₃=(1+t+…+t⁷)²−3N tem determinante circulante 1 e inverso integral explícito. A torção é [F₃]⁻¹; Higman mostra que sua classe tem ordem infinita, pois a unidade normalizada não é ±tʲ. A inversão dá a mesma torção para 13. A identidade e seu par 20 têm torção zero. Assim, C21 reproduz a distinção entre as duas órbitas de sinal. Ainda não temos uma base integral de Wh(C21), nem uma generalização universal.

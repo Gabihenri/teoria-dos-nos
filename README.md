@@ -240,3 +240,6 @@ A publicação acompanha o repositório científico e organiza uma possível obr
 ## Correção de escopo — AH.7.513 (31/12/2026)
 
 O quociente \(W_i=H^1(F_2)/\operatorname{im}H^1(\mathbb Z)\) é útil para contar direções adicionais e para o mapa de quadrados, mas o produto cup **não desce automaticamente** a um mapa \(W_i\otimes W_i\to H^2(F_2)\): trocar um representante \(u\) por \(u+\alpha\), com \(\alpha\) integral reduzida, altera o produto com \(v\) pelo termo \(\alpha v\), ainda não calculado. Portanto, a afirmação “um único produto misto independente em M1” deve ser lida apenas para um par fixado de representantes complementares, não como um invariante canônico do quociente. Os produtos entre classes adicionais e classes integrais reduzidas também permanecem em aberto. As identidades de simetria, polarização e Cartan continuam válidas para representantes escolhidos. O verificador testa somente essas restrições formais e a contagem dos pares, não avalia um cociclo cup real.
+
+
+**AH.7.514-C15 (31/12/2026):** bases explícitas de H¹(Mᵢ;F₂) construídas por caracteres da extensão afim; cada par fornece cociclo cup normalizado c(g,h)=χ(g)ψ(h). Avaliações em H₂(F₂) e tabela completa de multiplicação permanecem pendentes. Verificador: verificadores/ah7514_c15_explicit_mod2_cocycles.py.

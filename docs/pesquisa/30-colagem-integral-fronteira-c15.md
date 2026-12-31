@@ -155,3 +155,19 @@ Nas quatro classes de embeddings representadas por \(k=1,2,4,7\), o vetor de log
 Portanto, a busca de coordenadas pode ser concentrada no reticulado integral de unidades do componente de condutor 15. A direção livre proveniente do condutor 5 tem coordenada zero para esta classe. Permanecem em aberto a construção de uma base integral explícita, sua matriz de regulador e as três coordenadas inteiras da torção.
 
 **Referências:** W. Lück, *The Projective Class Group and the Whitehead Group*, Remark 5.19, https://webhomes.maths.ed.ac.uk/~v1ranick/papers/owsem.pdf; *A Basic Introduction to Surgery Theory*, Example 8.8, https://webhomes.maths.ed.ac.uk/~v1ranick/books/surgery.pdf.
+
+
+## 30.12. Redução dos geradores circulares a três candidatos
+
+Ponha \(\theta=\zeta_{15}+\zeta_{15}^{-1}\), com polinômio mínimo \(q(X)=X^4-X^3-4X^2+4X+1\). As unidades circulares das etapas AH.7.429–430 admitem as expressões exatas
+\[
+\eta_2=\theta+2,\quad \eta_4=\theta^3+2\theta^2,\quad
+\eta_7=6\theta^3+5\theta^2-15\theta-3,
+\]
+e a unidade de condutor 5 é \(u_5=\theta^3-3\theta+1\). A redução módulo \(q(\theta)\) prova
+\[
+\boxed{\eta_4u_5^4=\eta_2\eta_7.}
+\]
+Portanto, os quatro geradores são redundantes e o subgrupo que geram também é gerado por \((\eta_2,\eta_4,u_5)\).
+
+A matriz logarítmica dessas três unidades tem determinante numericamente próximo de \(-4.6618207772966844\), indicando independência. Ainda não foi produzida certificação intervalar do sinal nem a prova formal de que essa família constitui uma base integral do grupo completo de unidades. Por isso, o capítulo a denomina **base candidata**, e nenhuma coordenada integral da torção é anunciada nesta etapa.

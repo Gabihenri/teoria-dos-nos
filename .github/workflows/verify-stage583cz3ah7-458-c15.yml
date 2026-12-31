@@ -1,0 +1,25 @@
+name: Verify AH.7.458-C15 degree-one transgression
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "verificadores/ah7458_c15_transgressao_grau1.py"
+      - ".github/workflows/verify-stage583cz3ah7-458-c15.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  exact-transgression:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Install exact algebra dependency
+        run: python -m pip install sympy
+      - name: Verify invariant covectors and transgression
+        run: python verificadores/ah7458_c15_transgressao_grau1.py

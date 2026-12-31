@@ -205,3 +205,12 @@ Esse fechamento resolve a base de unidades do campo real, não a base integral d
 A etapa AH.7.435 concluiu a certificação que faltava na etapa anterior. A relação algébrica AH.7.434 já permitia eliminar η₇; agora, a matriz de logaritmos das três unidades restantes foi avaliada com intervalos rigorosos, usando isoladores racionais das quatro raízes reais do polinômio mínimo. O determinante ficou inteiramente negativo, afastado de zero.
 
 Com o índice de Sinnott igual a 1 e a lista completa de geradores circulares dos divisores 5 e 15, a independência e o posto de Dirichlet permitem afirmar que η₂, η₄ e u₅ formam uma base integral de E(K⁺)/{±1}. Isso fecha a base do grupo de unidades reais, mas não a base integral do grupo de Whitehead: as colagens dos componentes do anel de grupo continuam a impor congruências adicionais. A narrativa deve preservar essa diferença.
+
+
+## 19. A unidade residual encontra a base real (31/12/2026)
+
+Na AH.7.437, a unidade residual do multiplicador 4 foi avaliada diretamente na componente de condutor 15. A soma geométrica que define F₃^(4) é o quadrado de (1−ζ⁴)/(1−ζ), enquanto η₄ é o produto dessa expressão pela sua conjugada. A diferença entre as duas expressões é precisamente o fator ζ³: F₃^(4)(ζ₁₅)=ζ₁₅³η₄.
+
+Isso conecta o cálculo celular à base integral das unidades reais homologada na AH.7.436. Depois de retirar a raiz da unidade, a parte real corresponde à segunda unidade da base, com coordenadas (0,1,0). As avaliações em condutores 3 e 5 são raízes da unidade e não introduzem outra direção livre.
+
+A narrativa deve, contudo, manter a fronteira entre a componente ciclotômica e o anel de grupo inteiro. A coordenada (0,1,0) é uma coordenada local no grupo de unidades reais do componente de condutor 15, não uma coordenada já provada em Wh(C₁₅). A colagem integral entre componentes continua sendo a próxima barreira matemática.

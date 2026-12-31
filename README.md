@@ -155,3 +155,5 @@ A publicação acompanha o repositório científico e organiza uma possível obr
 **AH.7.484-C15
 
 **Correção de auditoria:** Versão corrigida: AH.484 avalia o cociclo em seis ciclos bar genuínos de comutadores por modelo. As avaliações M3 foram corrigidas; faltam relações de 3-cadeias para obter coordenadas em (H^2).
+
+**AH.7.485-C15 (31/12/2026):** os coinvariantes \(H_0(C_2;H_2(T^4;\mathbb Z))\) são \(\mathbb Z^2\oplus(\mathbb Z/2)^4\) em M1 e \(\mathbb Z^2\oplus(\mathbb Z/2)^2\) em M2/M3. Não confundir esse termo \(E^2_{0,2}\) com o \(H_2\) total do quociente.

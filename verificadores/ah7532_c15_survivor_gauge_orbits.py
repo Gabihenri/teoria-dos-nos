@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""AH.7.532-C15: orbit enumeration of AH.531 survivors under lift changes."""
+"""AH.7.532-C15: orbit enumeration rerun against corrected AH.531 group law."""
 import importlib.util
 from itertools import product
 from pathlib import Path

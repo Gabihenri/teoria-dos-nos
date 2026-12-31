@@ -822,3 +822,8 @@ A escolha dos geradores levantados não é única. A ação das mudanças \(t_i\
 ## 31/12/2026 — AH.7.531-C15: auditoria integral das relações
 
 A enumeração exaustiva das 2.048 escolhas binárias por modelo introduziu a lei de grupo de classe dois e verificou diretamente as relações de conjugação, os comutadores e a compatibilidade de \(s\) com seu quadrado. Sobreviveram 16 tuplas em M1 e 8 em cada um de M2 e M3. A etapa não converte essas tuplas em classes de cohomologia: ainda será necessário quocientar por equivalência e construir cociclos bar globais.
+
+
+## 31/12/2026 — AH.7.532-C15: órbitas de equivalência
+
+As apresentações que sobreviveram à auditoria AH.531 foram agrupadas sob todas as mudanças dos levantamentos das translações. Restam oito órbitas em M1 e duas em cada um de M2 e M3. A partição foi verificada exatamente. O resultado é uma classificação dentro da ação de equivalência implementada, não uma classificação cohomológica geral. O próximo passo é construir cociclos bar para representantes das órbitas.

@@ -12,3 +12,5 @@ Simulações fornecem evidência e ajudam a encontrar padrões ou contraexemplos
 - `avaliacoes_bass_c7.py`: avalia unidades de Bass nos caracteres complexos de `C7`; identidades exatas são acompanhadas de diagnósticos numéricos, sem alegar base integral ou torção de uma aplicação.
 
 - `unidades_ciclotomicas_reais.py`: verifica identidades polinomiais no subcampo real de `Q(zeta_7)` e apresenta um diagnóstico numérico do mapa logarítmico; não declara base fundamental de unidades.
+
+- certificado_independencia_unidades.py: usa intervalos racionais e uma série com resto explícito para certificar a independência multiplicativa de duas unidades em Q(zeta_7)^+; não determina o índice do subgrupo.

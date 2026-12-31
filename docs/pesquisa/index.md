@@ -28,6 +28,7 @@ Esta seção integra os estudos de topologia de nós e enlaces em dimensão trê
 - [Grupo de Whitehead de C7](22-grupo-whitehead-c7.md)
 - [Unidades de Bass e caracteres de C7](23-avaliacoes-bass-c7.md)
 - [Subcampo ciclotômico real e unidades](24-unidades-ciclotomicas-reais.md)
+- [Independência multiplicativa de unidades](25-independencia-unidades-ciclotomicas.md)
 
 ## Corpus técnico
 

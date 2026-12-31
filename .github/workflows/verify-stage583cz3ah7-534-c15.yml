@@ -16,5 +16,5 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.x"
-      - name: Verify canonical representatives and stabilizers
+      - name: Execute canonical representative and stabilizer checks
         run: python verificadores/ah7534_c15_canonical_orbit_representatives.py

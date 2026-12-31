@@ -397,3 +397,25 @@ L_{\rm even}=\langle(2,0,6),(0,2,0),(0,0,8)\rangle,
 \qquad [\mathbb Z^3:L_{\rm even}]=32.
 \]
 Os três geradores têm levantamentos unitários herdados das etapas AH.7.436, AH.7.440 e AH.7.441. Este é o índice do subreticulado correspondente à subfamília de expoentes pares nas direções \(\xi_2,\xi_4\), não o índice do reticulado completo na base corrigida. Os casos com expoente ímpar em qualquer dessas direções permanecem por classificar.
+
+
+## 30.25. Reticulado de levantamentos na base real integral corrigida
+
+A AH.7.445-C15 amplia a classificação da família antiga \((\eta_2,\eta_4,u_5)\) para a base integral real corrigida \((\xi_2,\xi_4,u_5)\). Como \(\xi_2^8=\eta_2^4\), \(\xi_4^2=\eta_4\) e \(u_5^8\) já têm levantamentos unitários, basta examinar \(128\) resíduos de expoentes e \(3600\) ajustes de raízes por resíduo: \(460800\) alvos.
+
+Os únicos resíduos admissíveis são os oito listados na AH.7.445-C15. A condição equivalente é
+\[
+a\equiv0\pmod2,\qquad c+a-4b\equiv0\pmod8.
+\]
+O reticulado é
+\[
+\boxed{L_{\rm real}=\langle(2,0,-2),(0,1,4),(0,0,8)\rangle}
+\]
+e tem índice 16 em \(\mathbb Z^3\). Para cada resíduo, os 30 ajustes admissíveis são
+\[
+(\epsilon,\epsilon\zeta_3^k,\epsilon\zeta_5^k,
+\epsilon(-1)^{a/2+b}\zeta_{15}^k).
+\]
+Os três geradores têm levantamentos unitários explícitos \(P_1,P_2,P_3\) e inversos integrais; além disso, \(P_2^2P_3^{-1}=U_4=\eta_4-N\).
+
+O reticulado AH.7.441-C15 é a interseção de \(L_{\rm real}\) com a sub-rede de coordenadas pares \((a,b)\) correspondente à família \((\eta_2,\eta_4,u_5)\). Essa interseção tem índice 2 em \(L_{\rm real}\). O índice 8 da AH.7.441 é relativo à família antiga; o índice 16 desta seção é relativo à base integral real completa. A direção não real \(\lambda=1-\zeta_{15}\) e as coordenadas globais em \(\operatorname{Wh}(C_{15})\) continuam fora do escopo.

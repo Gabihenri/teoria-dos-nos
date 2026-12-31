@@ -521,3 +521,8 @@ O produto cruzado entre os dois geradores ainda pode ter uma componente torsiona
 A AH.7.473-C15 transforma a dúvida sobre a parcela torsional de \(x_1\smile x_2\) em uma tarefa concreta. O teorema dos coeficientes universais determina as dimensões dos grupos módulo dois e mostra que os subgrupos \(T_i\) aparecem como imagens dos Bocksteins. A redução de \(H^2\) integral é injetiva após quocientar por \(2H^2\), de modo que a componente torsional pode ser distinguida na cohomologia módulo dois.
 
 Ainda não calculamos o produto de cociclos \(\bar x_1\smile\bar x_2\). As dimensões e a exatidão não substituem essa multiplicação. A etapa seguinte precisa construir um modelo celular ou resolver explicitamente os cociclos do grupo cristalográfico.
+
+
+## 53. O mapa cup em grau (1,1) (31/12/2026)
+
+Com os quadrados de classes de grau um anulados e a anticomutatividade graduada, o mapa \(H^1\otimes H^1\to H^2\) reduz-se a um único gerador \(z=x_1\smile x_2\). A projeção livre primitiva encontrada anteriormente garante que esse gerador tem ordem infinita. Assim, o mapa inteiro tem imagem \(\mathbb Z\) e núcleo explícito. Resta identificar a componente de \(z\) na torção de \(H^2\), distinção que a estrutura aditiva, sozinha, não fornece.

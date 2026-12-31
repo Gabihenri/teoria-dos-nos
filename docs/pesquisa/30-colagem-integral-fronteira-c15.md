@@ -963,3 +963,20 @@ No bar normalizado de \(\Gamma_i\), \(\partial[g|h]=[h]-[gh]+[g]\). Para cada el
 Para cada certificado \(B_ic=2z\) da AH.515, a combinação correspondente de cadeias bar \(C_i(c)\) satisfaz \(\partial C_i(c)=2z\) no subgrupo de 1-cadeias gerado por \([T(e_j)]\) e \([g]\). Portanto \(C_i(c)\bmod2\) é um ciclo bar de grau dois. O verificador avalia os cociclos \(c_{\chi,\psi}(g,h)=\chi(g)\psi(h)\) da AH.514 nesses ciclos, registrando os vetores de avaliação.
 
 A identificação dessas classes com a parcela UCT Tor usa a comparação entre o complexo bar e a apresentação do grupo: a cadeia construída realiza a meia-relação cujo \(H_1\)-ciclo \(z\) é o gerador de 2-torção da forma de Smith. As avaliações Tor são complementares às seis avaliações em ciclos integrais da AH.484/AH.499; não se afirma ainda que a soma desses conjuntos forneça toda a tabela cup sem uma auditoria de independência/geração de \(H_2(F_2)\). Verificador: \`verificadores/ah7516_c15_bar_tor_cycles.py\`.
+
+
+### 30.83.1. Matrizes das avaliações Tor
+
+Na ordem de bases de \(H^1(F_2)\) da AH.514, as matrizes das avaliações dos produtos cup nos ciclos Tor são:
+\[
+M1:\quad
+\begin{pmatrix}0&0&1&0\\0&0&0&0\\1&0&1&0\\0&0&0&0\end{pmatrix},
+\quad
+\begin{pmatrix}0&1&0&1\\1&0&0&1\\0&0&0&0\\1&1&0&1\end{pmatrix};
+\]
+\[
+M2:\quad\begin{pmatrix}0&0&0\\0&0&1\\0&1&1\end{pmatrix},
+\qquad
+M3:\quad\begin{pmatrix}0&0&1\\0&0&0\\1&0&1\end{pmatrix}.
+\]
+Todas são simétricas. Elas mostram que produtos cup não nulos são detectados na contribuição Tor, mas não determinam sozinhas o anel completo: ainda falta combinar com uma base demonstrada da imagem integral de \(H_2\) e verificar a geração total.

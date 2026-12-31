@@ -1241,3 +1241,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa AH.7.481-C15 — funcional de restrição na rede fixa completa — 31/12/2026](etapa-583cz3ah7-481-c15-full-fixed-lattice-cup-2026-12-31.md) — cálculo da imagem integral do funcional cup.
 
 - [Etapa AH.7.482-C15 — núcleo e conúcleo do funcional de restrição — 31/12/2026](etapa-583cz3ah7-482-c15-restriction-kernel-cokernel-2026-12-31.md) — cálculo integral do núcleo e conúcleo.
+
+- [Etapa AH.7.483-C15 — invisibilidade da torção sob restrições — 31/12/2026](etapa-583cz3ah7-483-c15-torsion-invisibility-restrictions-2026-12-31.md) — lema de invisibilidade para alvos livres.

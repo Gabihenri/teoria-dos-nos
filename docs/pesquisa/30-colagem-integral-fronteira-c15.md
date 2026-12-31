@@ -200,3 +200,14 @@ A etapa AH.7.435 certificou por aritmética intervalar que o determinante da mat
 E(K^+)/\{\pm1\}=\langle\eta_2,\eta_4,u_5\rangle\cong\mathbb Z^3.
 \]
 A família é, portanto, uma base integral do grupo de unidades reais módulo a torção. O resultado não é ainda uma base integral de \(\operatorname{Wh}(C_{15})\): as congruências de colagem dos componentes e as raízes da unidade ainda precisam ser incorporadas para identificar o reticulado integral de Whitehead. A fronteira externa permanece com ordem 1 ou 2 até a inclusão superior da aplicação \(\Delta\) ser demonstrada.
+
+
+## 30.15. Fatoração ciclotômica da unidade residual
+
+A AH.7.437 identifica a avaliação da unidade residual no componente de condutor 15. Para \(\zeta=\zeta_{15}\), a soma geométrica \(1+\zeta+\zeta^2+\zeta^3=(1-\zeta^4)/(1-\zeta)\) e a definição de \(\eta_4\) dão a identidade exata
+\[
+F_3^{(4)}(\zeta)=\zeta^3\eta_4.
+\]
+Nos componentes de condutores 3 e 5, as avaliações são \(F_3^{(4)}(\zeta_3)=1\) e \(F_3^{(4)}(\zeta_5)=\zeta_5^3\). Logo, a parte real não torsional da avaliação aparece apenas no componente de condutor 15 e corresponde a \(\eta_4\).
+
+Na base integral \((\eta_2,\eta_4,u_5)\) de \(E(K^+)/\{\pm1\}\), a coordenada dessa unidade real é \((0,1,0)\). Esta não é ainda a coordenada de \([F_3^{(4)}]\) em \(\operatorname{Wh}(C_{15})\): a avaliação componente a componente não basta para garantir integralidade no anel de grupo, pois permanecem as congruências de colagem entre os fatores ciclotômicos. A raiz \(\zeta^3\) deve igualmente ser considerada dentro do quociente global por unidades triviais.

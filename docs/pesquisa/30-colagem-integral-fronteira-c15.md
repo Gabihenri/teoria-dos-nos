@@ -852,3 +852,10 @@ Como \(M_i\) é fechada, conexa e orientável de dimensão quatro, a forma de in
 Q_i=\begin{pmatrix}0&1\\1&m_i\end{pmatrix},\quad m_i\in\mathbb Z.
 \]
 A assinatura é \((1,1)\). A paridade de \(m_i\), que distingue forma par de ímpar, não foi calculada. A torção não participa da forma inteira com valores em \(H^4\cong\mathbb Z\). Verificador: \`verificadores/ah7505_c15_intersection_form_constraints.py\`.
+
+
+## 30.73. Levantamentos Spin e forma de interseção par (AH.7.506-C15)
+
+A representação de holonomia afim envia \(T(v)\mapsto I\) e \(g\mapsto H_i\in SO(4)\), onde \(H_i^2=I\) e seus autovalores são \((-1,-1,+1,+1)\). Uma elevação \(\widetilde H_i\in\operatorname{Spin}(4)\) satisfaz \(\widetilde H_i^2=-1\). A etapa enumera caracteres \(\lambda:\mathbb Z^4\to\mathbb F_2\) invariantes por \(H_i\) e com \(\lambda(a_i)=1\). Definindo \(T(v)\mapsto(-1)^{\lambda(v)}\), as relações de conjugação e \(g^2=T(a_i)\) são preservadas, pois \(\widetilde H_i^2=-1=(-1)^{\lambda(a_i)}\). Existem 8 caracteres em M1 e 4 em M2/M3; com as duas escolhas de elevação de \(H_i\), obtêm-se 16, 8 e 8 estruturas spin.
+
+Logo \(w_2(M_i)=0\). Pela fórmula de Wu, a forma de interseção é par. Com a normalização AH.505, \(m_i\) é par e a forma par unimodular indefinida de posto dois é equivalente à forma hiperbólica \(\left(\begin{smallmatrix}0&1\\1&0\end{smallmatrix}\right)\). Verificador: \`verificadores/ah7506_c15_spin_lifts.py\`.

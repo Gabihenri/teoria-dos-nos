@@ -1117,3 +1117,10 @@ A auditoria identificou que o termo de multiplicação usado anteriormente não 
 A avaliação direta das relações completas, incluindo a multiplicação ordenada das imagens dos geradores, produziu sistemas afins exatos de posto 4, 5 e 5 em M1, M2 e M3. As dimensões correspondentes são 7, 6 e 6, com 128, 64 e 64 tuplas válidas. A afinidade e a equivalência entre o sistema extraído e a auditoria direta foram verificadas em todas as 2048 tuplas de cada modelo.
 
 Os resultados anteriores de AH.529–532 que dependiam da lei defeituosa ou da equação linear incompleta ficam substituídos. Com a lei corrigida, AH.532 fornece 64, 16 e 16 órbitas, respectivamente. Isso continua sendo uma classificação apenas dentro do ansatz e da ação de mudança dos levantamentos; não são classes de \(H^2\). A classe de Whitehead em C15 permanece não determinada.
+
+
+## 30.101. Representantes canônicos das órbitas corrigidas (AH.7.534-C15)
+
+A enumeração lexicográfica dos parâmetros \((c_{12},c_{13},c_{14},c_{23},c_{24},c_{34},b_1,b_2,b_3,b_4,q)\) fornece 64 representantes em M1 e 16 em cada um de M2 e M3. Os tamanhos das órbitas são, respectivamente, 2, 4 e 4; os estabilizadores têm ordens 8, 4 e 4. Em todos os casos, \(|\mathcal O|\,|\operatorname{Stab}|=16\), como verificado exaustivamente pelo verificador AH.534.
+
+Esses representantes são canônicos apenas relativamente à ação de mudanças dos levantamentos dos geradores e à ordem lexicográfica escolhida. Não são ainda representantes de classes de \(H^2\), nem se provou que a ação capture todas as equivalências entre extensões centrais. A construção de cociclos bar globais continua sendo o próximo passo.

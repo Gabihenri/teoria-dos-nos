@@ -124,3 +124,16 @@ O leitor deve encontrar não uma história artificial de sucesso linear, mas uma
 - Índice mestre: [indice-mestre.md](../indice-mestre.md).
 
 **Nota editorial:** este caderno é uma síntese narrativa baseada nos registros técnicos existentes em 17/12/2026. Atualizações futuras devem acrescentar novos capítulos ou revisões datadas, preservando o histórico e distinguindo sempre resultado demonstrado, verificação computacional, conjectura e questão em aberto.
+
+
+## 12. A passagem ao caso composto C15: da colagem ao módulo de fronteira (31/12/2026)
+
+A linha de investigação dos espaços lens levou o estudo além dos exemplos de ordem prima. Em C15, a decomposição racional do anel de grupo não bastava: os fatores ciclotômicos continuam ligados por congruências integrais. A reconstrução dos quadrados de Milnor tornou visível que a informação dos blocos precisa ser compatibilizada nos corpos finitos de resíduo.
+
+O trabalho AH.7.405–428 acompanhou mapas celulares candidatos, unidades residuais e suas reduções. Uma etapa decisiva foi distinguir o cálculo de normas da determinação de uma classe de Whitehead: norma igual a 1 não decide trivialidade. Outra foi impor as condições de colagem antes de usar unidades circulares como geradores de imagens residuais. A conclusão registrada para a colagem externa é que a imagem de Δ tem índice 2 em K₁(C₀), deixando uma fronteira de ordem 2.
+
+Na etapa AH.7.429, essa fronteira deixou de ser apenas uma ordem abstrata. O coset não trivial foi representado por u=(1,1−x), e a construção de Milnor forneceu o módulo Pᵤ. A diferença [Pᵤ]−[R] é o elemento não nulo do núcleo da aplicação para os dois blocos, com ordem 2.
+
+Este é um marco parcial, não o encerramento do cálculo. O módulo de fronteira pertence a K₀(R); ele não é a torção residual F₃^(4) em Wh(C₁₅). As colagens internas e o acompanhamento da unidade residual continuam pendentes. A narrativa preserva essa diferença para que a futura exposição não transforme uma obstrução identificada em uma conclusão que ainda não foi provada.
+
+**Fontes de controle:** diários técnicos AH.7.405–429, sequência de Mayer–Vietoris para quadrados de Milnor, teorema de índice de Sinnott e referências bibliográficas associadas. Os documentos técnicos, e não esta narrativa, contêm as hipóteses e os detalhes algébricos completos.

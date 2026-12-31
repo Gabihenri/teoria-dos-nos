@@ -1164,3 +1164,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa 583-CZ.3-AH.7.436 — normalização integral de η₄ e fatoração da torção residual — 31/12/2026](etapa-583cz3ah7-436-normalizacao-eta4-fatoracao-integral-torcao-c15-2026-12-31.md) — identidade integral F=t³(η₄−N), com U₄=η₄−N unidade de augmentation 1; a classe residual é [U₄]⁻¹. Base integral de Wh(C₁₅) continua pendente.
 
 - [AH.7.438-C15 — forma de Smith da avaliação ciclotômica e obstrução aos levantamentos puros — 31/12/2026](etapa-583cz3ah7-438-c15-smith-e-obstrucao-levantamentos-puros-2026-12-31.md) — cokernel da avaliação integral tem invariantes 3,3,15,15,15; nenhum dos 3600 ajustes de raízes produz levantamento integral puro de η₂ ou u₅. Não exclui combinações mistas.
+
+- [AH.7.439-C15 — levantamentos integrais explícitos de combinações mistas — 31/12/2026](etapa-583cz3ah7-439-c15-levantamentos-mistos-explicitos-2026-12-31.md) — três unidades globais explícitas levantam η₄, η₂⁴ e η₂²u₅⁴; subreticulado de expoentes de índice 16. A caracterização completa e o índice em Wh(C₁₅) permanecem abertos.

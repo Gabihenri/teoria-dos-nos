@@ -588,3 +588,8 @@ A AH.7.485 calcula a ação induzida da involução em \(H_2(T^4;\mathbb Z)\). A
 ## 64. O termo de origem da diferencial homológica (31/12/2026)
 
 A AH.7.486 calcula \(E^2_{2,1}\), o grupo que pode alimentar a diferencial para os coinvariantes de \(H_2(T^4)\). M1 fornece dois fatores de ordem dois; M2 e M3, um fator cada. O cálculo depende da ação linear, enquanto a extensão afim ainda deverá entrar na determinação da diferencial. Esta separação impede atribuir à parte afim efeitos antes de construir o mapa espectral correspondente.
+
+
+## 65. A extensão afim tem classe de ordem dois (31/12/2026)
+
+A AH.7.487 calcula o grupo \(H^2(C_2;\mathbb Z^4)\) e identifica nele a classe representada pelo vetor de translação \(a_i\). Nos três modelos, a classe é não nula e tem ordem exatamente dois. O resultado confirma que a parte afim não pode ser descartada na sequência espectral. Ainda não fornece a diferencial homológica: o próximo trabalho deve construir o pareamento que transporta essa classe para \(E^2_{0,2}\).

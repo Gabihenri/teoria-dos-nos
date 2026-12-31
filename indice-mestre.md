@@ -5,3 +5,5 @@
 - [AH.7.448-C15 — significado topológico da torção nas autoequivalências de L(15,1) — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-448-c15-significado-topologico-torcao-homotopia-simplicidade-2026-12-31.md) — separa quatro classes homotópicas em duas órbitas de sinal; {1,14} contém homeomorfismos e tem torção zero, enquanto {4,11} não contém homeomorfismos e tem torção (0,−2,0,3), não simples e de ordem infinita.
 
 - [AH.7.449 — órbitas aritméticas dos multiplicadores em ordem ímpar — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-449-orbitas-aritmeticas-multiplicadores-ordem-impar-2026-12-31.md) — prova que, para n ímpar, há 2^ω(n) raízes de a²≡1 (mod n) e 2^(ω(n)−1) órbitas sob a↔−a. A contagem não afirma distinção topológica por torção. Exposição: capítulo 31.
+
+- [AH.7.450-C21 — comparação topológica das órbitas de multiplicadores — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-450-c21-comparacao-torcoes-2026-12-31.md) — para L(21,1), τ₁=τ₂₀=0 e τ₈=τ₁₃=[F₃]⁻¹, classe de ordem infinita em Wh(C₂₁). Unidade residual e inverso integral verificados por aritmética exata. Exposição: capítulo 32.

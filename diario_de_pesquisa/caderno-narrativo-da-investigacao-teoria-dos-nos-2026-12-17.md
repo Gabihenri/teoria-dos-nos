@@ -757,3 +757,8 @@ A AH.517 combina os ciclos de comutadores e Tor e calcula o posto das avaliaçõ
 ## 97. Matrizes cochain-level de Bockstein nos reladores (31/12/2026)
 
 A AH.518 levanta os caracteres módulo dois da AH.514 para valores inteiros 0 e 1 e calcula as obstruções nos cinco reladores afins. As matrizes resultantes localizam quais relações impedem o levantamento como cociclo integral. Elas são dados do 2-esqueleto da apresentação, ainda não coordenadas globais de \(Sq^1\); a comparação celular completa permanece necessária.
+
+
+## 98. O complexo bar é um modelo global (31/12/2026)
+
+A AH.519 usa a estrutura de Bieberbach dos quocientes afins para identificar \(M_i\) com \(K(\Gamma_i,1)\). O complexo bar normalizado não é apenas um recurso algébrico local: calcula a cohomologia global e o produto cup. A lacuna remanescente é a geração de \(H_2(F_2)\) por uma família certificada de ciclos, não uma comparação entre modelos.

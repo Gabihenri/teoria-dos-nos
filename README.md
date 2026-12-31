@@ -170,3 +170,6 @@ A publicação acompanha o repositório científico e organiza uma possível obr
 
 
 **AH.7.491-C15 (31/12/2026):** abelianização independente da apresentação cristalográfica: (H_1(M_1)=\mathbb Z^2\oplus(\mathbb Z/2)^2) e (H_1(M_2)=H_1(M_3)=\mathbb Z^2\oplus\mathbb Z/2). Verificador: `verificadores/ah7491_c15_affine_abelianization.py`.
+
+
+**AH.7.493-C15 (31/12/2026):** as classes de extensões sob \(\operatorname{Aut}(A)\) dividem-se em três órbitas: acoplamento à parte livre, acoplamento apenas à torção e extensão cindida. Os tamanhos são \(6,1,1\) para \(r=1\) e \(12,3,1\) para \(r=2\). A CI 53048711636 foi aprovada. A classe geométrica efetiva continua em aberto.

@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """AH.7.523-C15: exact left/right kernels of the restricted cup evaluation matrices."""
+# The kernels are invariants of this finite evaluation matrix, not global H^2 classes.
 import importlib.util
 from pathlib import Path
 

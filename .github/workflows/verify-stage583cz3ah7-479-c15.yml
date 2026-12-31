@@ -1,0 +1,23 @@
+name: Verify AH.7.479 affine subgroup restriction
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "verificadores/ah7479_c15_affine_subgroup_restriction.py"
+      - ".github/workflows/verify-stage583cz3ah7-479-c15.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  affine-restriction:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Verify cyclic affine subgroup restriction
+        run: python verificadores/ah7479_c15_affine_subgroup_restriction.py

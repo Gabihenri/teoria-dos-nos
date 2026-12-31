@@ -645,3 +645,8 @@ Na forma normal \((v,\epsilon)=T(v)g^\epsilon\), a multiplicação é
 (v+H^\epsilon w+\epsilon\delta a,\epsilon+\delta\bmod2).
 \]
 Para covetores invariantes \(x,y\), com \(p=x(a)/2\) e \(q=y(a)/2\), os homomorfismos são \(\varphi(v,\epsilon)=x(v)+\epsilon p\) e \(\psi(v,\epsilon)=y(v)+\epsilon q\). O produto cup é representado em todos os pares de elementos por \(c(g,h)=\varphi(g)\psi(h)\). A identidade de cociclo decorre da aditividade dos dois homomorfismos. O verificador audita a lei de grupo e essa identidade em 74.088 triplas de formas normais por modelo. Isso não calcula ainda a classe módulo cobordos nem a componente torsional. Verificador: \`verificadores/ah7476_c15_full_group_cup_cocycle.py\`.
+
+
+## 30.45. Restrição ao toro e invisibilidade da torção (AH.7.477-C15)
+
+A restrição do cociclo \(c(g,h)=\varphi(g)\psi(h)\) ao subgrupo de translações \(N=\mathbb Z^4\) é \(c(v,w)=x(v)y(w)\). Sua antissimetrização representa \(x\wedge y\in H^2(T^4;\mathbb Z)\cong\mathbb Z^6\), recuperando a parcela livre identificada na AH.471. Como \(H^2(T^4;\mathbb Z)\) é livre, toda classe torsional de \(H^2(M_i;\mathbb Z)\) se anula sob essa restrição. Portanto, a componente torsional exige um cálculo que retenha a extensão afim \(g^2=T(a_i)\); cálculos apenas no toro não podem resolvê-la. Verificador: \`verificadores/ah7477_c15_translation_restriction.py\`.

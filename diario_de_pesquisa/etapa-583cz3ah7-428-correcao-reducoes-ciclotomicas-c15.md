@@ -53,3 +53,16 @@ A conclusão correta permanece: o subgrupo de ordem 80 conhecido na imagem de \(
 Os três elementos não foram demonstrados como sistema fundamental de unidades de \(\mathbb Q(\zeta_{15})\). A relação das suas reduções não determina o índice do grupo ciclotômico no grupo completo de unidades, nem a imagem total de \(K_1(B)\). Não se conclui a classe de \(F_3^{(4)}\) em \(\operatorname{Wh}(C_{15})\).
 
 **Estado:** correção aritmética exata; sem execução de script do repositório e sem CI remota.
+
+
+## Nota de auditoria posterior — 31/12/2026
+
+A correção desta etapa também continha erro. Recalculando diretamente a definição
+\[
+\eta_a=\frac{2-x^a-x^{-a}}{2-x-x^{-1}}
+\]
+em \(\mathbb F_3[x]/(\Phi_5(x))\), obtém-se
+\[
+\eta_2=\eta_7=1+2x^2+2x^3=y^{10},\qquad \eta_4=1.
+\]
+Em particular, \(\eta_4=1\) porque \(4\equiv-1\pmod5\). A imagem da família é \(\langle y^{10}\rangle\), de ordem 4. Os valores \(y^{35},y^{25},y^{35}\) e a ordem 8 acima ficam formalmente corrigidos; o registro original é preservado como histórico. Ver [auditoria de continuidade AH.7.431](auditoria-continuidade-ah431-colagem-c15-2026-12-31.md).

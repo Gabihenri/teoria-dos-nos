@@ -1233,3 +1233,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa AH.7.477-C15 — restrição ao toro e invisibilidade da torção — 31/12/2026](etapa-583cz3ah7-477-c15-translation-restriction-2026-12-31.md) — delimita o que a restrição ao recobrimento toroidal determina e o que ela necessariamente perde.
 
 - [Etapa AH.7.478-C15 — filtração de Cartan–Leray em grau dois — 31/12/2026](etapa-583cz3ah7-478-c15-cl-filtration-degree2-2026-12-31.md) — sequência exata e ambiguidade de levantamento na filtração de grau dois.
+
+- [Etapa AH.7.479-C15 — restrição ao subgrupo afim cíclico — 31/12/2026](etapa-583cz3ah7-479-c15-affine-subgroup-restriction-2026-12-31.md) — cálculo da restrição do cup ao subgrupo gerado por \(g\).

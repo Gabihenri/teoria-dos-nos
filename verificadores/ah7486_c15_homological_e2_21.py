@@ -22,7 +22,7 @@ def subI(H,sign):
     return tuple(tuple((1 if i==j else 0)+sign*H[i][j] for j in range(4)) for i in range(4))
 def det2(a,b,c,d): return a*d-b*c
 def gcd(a,b):
-    while b:a,b=b%a,a%b
+    while b:a,b=b,a%b
     return abs(a)
 def main():
     for name,d in DATA.items():

@@ -16,5 +16,5 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.x"
-      - name: Enumerate survivor equivalence orbits
+      - name: Run survivor equivalence orbit enumeration
         run: python verificadores/ah7532_c15_survivor_gauge_orbits.py

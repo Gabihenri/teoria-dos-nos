@@ -42,3 +42,15 @@ Este repositório documenta definições, resultados, demonstrações, experimen
 ## Licenciamento
 
 Textos, diagramas e tabelas são disponibilizados sob [CC BY 4.0](LICENSE-CC-BY-4.0). Códigos-fonte e verificadores são disponibilizados sob [MIT](LICENSE-MIT).
+
+
+## Estado atual e estrutura editorial (31/12/2026)
+
+A publicação acompanha o repositório científico e organiza uma possível obra em capítulos numerados e encadeados. Os capítulos 1–29 constituem a sequência editorial inicial; o capítulo 30 inicia a exposição da colagem integral de Z[C15] e da fronteira externa. Os documentos de fundamentals/ e fundamentos/ permanecem como corpus técnico, não como substitutos dos capítulos.
+
+- [Publicação científica](https://gabihenri.github.io/teoria-dos-nos/) — versão pública; cada capítulo sintetiza os registros técnicos e explicita limites.
+- [Capítulo 30 — Colagem integral e fronteira externa em C15](docs/pesquisa/30-colagem-integral-fronteira-c15.md).
+- [Índice-mestre](indice-mestre.md) — sumário técnico global e mapa dos registros.
+- [Caderno narrativo](diario_de_pesquisa/caderno-narrativo-da-investigacao-teoria-dos-nos-2026-12-17.md) — memória histórica e metodológica, sem substituir demonstrações.
+
+**Último resultado técnico desta frente:** AH.7.429 identifica o elemento não nulo da fronteira externa como [P_(1,1-x)]-[R] em K0(Z[C15]), de ordem 2. A classe da unidade residual F3^(4) em Wh(C15) ainda não foi determinada. A publicação diferencia resultados demonstrados, verificações computacionais e pendências; não há alegação de originalidade ou prioridade.

@@ -20,5 +20,5 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.x"
-      - name: Verify nonzero and independent classes
+      - name: Run exact Bockstein nontriviality and independence audit
         run: python verificadores/ah7525_c15_bockstein_class_independence.py

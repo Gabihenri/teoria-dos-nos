@@ -689,4 +689,4 @@ Toda restrição \(H^2(M_i;\mathbb Z)\to H^2(B\mathbb Z^2;\mathbb Z)\cong\mathbb
 
 ## 30.52. Avaliação do cociclo em 2-ciclos de relações (AH.7.484-C15)
 
-Para cada palavra de relação \(r=s_1\cdots s_m=1\), o ciclo bar \(C_r=\sum_k[p_{k-1}\mid s_k]\), com \(p_k=s_1\cdots s_k\), satisfaz \(\partial C_r=0\). Avaliando \(c(u,v)=\varphi(u)\psi(v)\), obtêm-se os valores de seis comutadores, quatro relações de conjugação e da relação quadrática, registrados na tabela da etapa AH.484. Esses valores são avaliações exatas em ciclos explícitos, mas ainda não são coordenadas em uma base de \(H_2\): faltam as relações impostas por 3-cadeias. Verificador: \`verificadores/ah7484_c15_relator_cycle_cup.py\`.
+**Correção de auditoria:** A etapa anterior descrevia indevidamente caminhos de conjugação e quadrado como ciclos. A versão corrigida restringe-se aos seis ciclos bar genuínos de comutadores, com correções explícitas para os termos inversos. Na ordem (12),(13),(14),(23),(24),(34), as avaliações são M1 ((6,0,2,-6,0,2)), M2 ((6,0,6,-4,0,4)), M3 ((-6,0,-6,4,2,-4)). Ainda faltam as relações de 3-cadeias e uma base integral de (H_2).

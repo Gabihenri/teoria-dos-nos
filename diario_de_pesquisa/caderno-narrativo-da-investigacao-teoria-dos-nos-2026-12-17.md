@@ -422,3 +422,9 @@ Portanto, os três exemplos têm o mesmo anel racional. A informação de torç�
 A AH.7.457-C15 encontrou uma descrição explícita das três variedades como quocientes livres de um toro \(T^4\) por involuções afins. A aplicação é \(f_i([x])=[H_ix+a_i/2]\), com \(f_i^2=1\), e a condição \(a_i\notin(I+H_i)T_i\) impede pontos fixos.
 
 Esse modelo permite usar a sequência espectral de Cartan–Leray. A página \(E_2^{p,q}=H^p(C_2,H^q(T^4;\mathbb Z))\) foi calculada exatamente por formas de Smith. O resultado mostra diferenças integrais entre a primeira variedade e as outras duas já na ação sobre a cohomologia do toro. A página \(E_2\), porém, não é a resposta final: diferenciais, extensões e produtos cup permanecem em aberto. A investigação não declara ainda o anel de cohomologia integral.
+
+## 37. A primeira transgressão integral (31/12/2026)
+
+Na AH.7.458-C15, a sequência de Cartan–Leray deixou de ser apenas uma página de grupos calculados por Smith. O quadrado do levantamento afim do gerador da holonomia é uma translação (a_i), e essa classe de extensão controla a transgressão de grau um: cada covetor invariável (lambda) envia-se em (lambda(a_i)\bmod2). Em cada uma das três variedades, esse mapa atinge a classe não nula de (H^2(C_2;\mathbb Z)). Assim, (d_2^{0,1}) é sobrejetivo, o termo (E_3^{2,0}) desaparece e resta um núcleo livre de posto um em (E_3^{0,1}).
+
+O cálculo identifica uma primeira obstrução integral concreta, mas não resolve a sequência espectral inteira. Não foram determinados todos os diferenciais, as extensões aditivas nem os produtos cup de torção. A meta do anel integral permanece aberta.

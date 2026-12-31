@@ -710,3 +710,8 @@ O grupo classificador é \(\ker(H_i-I)/\operatorname{im}(I+H_i)\). Em bases inte
 ## 30.56. Diferencial \(d_2\) homológica por cap com a classe afim (AH.7.488-C15)
 
 A diferencial \(d_2:H_2(C_2;L)\to H_0(C_2;\Lambda^2L)\) é dada por \([u]\mapsto[a_i\wedge u]\), onde \(a_i\) representa a classe de extensão afim. A boa definição decorre de \(H_i a_i=a_i\) e da relação \(a_i\wedge(H_i-I)v=(I-\Lambda^2H_i)(a_i\wedge v)\). As matrizes integrais \(B_i\) e os cokernels calculados constam do diário AH.488: \(E^3_{0,2}\cong\mathbb Z^2\oplus(\mathbb Z/2)^2\) em M1 e \(\mathbb Z^2\oplus\mathbb Z/2\) em M2/M3. **Ressalva:** ainda é necessário verificar a possível diferencial \(d_3:E^3_{3,0}\to E^3_{0,2}\); não se declara ainda que esse termo seja \(E^\infty_{0,2}\). Verificador: \`verificadores/ah7488_c15_homological_d2_affine_cap.py\`.
+
+
+## 30.57. Eliminação de \(E^3_{3,0}\) e estabilização de \(E_{0,2}\) (AH.7.489-C15)
+
+A diferencial \(d_2:E^2_{3,0}=H_3(C_2;\mathbb Z)\to E^2_{1,1}=H_1(C_2;L)\) envia o gerador de \(\mathbb Z/2\) à classe de extensão \(e=[a_i]\). Como AH.487 mostra que \(e\neq0\), a aplicação é injetiva. Portanto \(E^3_{3,0}=0\), eliminando a única origem possível de \(d_3:E^3_{3,0}\to E^3_{0,2}\), e \(E^\infty_{0,2}=E^3_{0,2}\). Também \(E^3_{1,1}\) é \(\mathbb Z/2\) em M1 e zero em M2/M3. Assim, M2/M3 têm \(H_2\cong E^3_{0,2}\); M1 ainda exige resolver a extensão final por \(\mathbb Z/2\). Verificador: \`verificadores/ah7489_c15_d2_killing_e3_30.py\`.

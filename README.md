@@ -264,3 +264,6 @@ O quociente \(W_i=H^1(F_2)/\operatorname{im}H^1(\mathbb Z)\) é útil para conta
 
 
 **AH.7.520-C15 (31/12/2026):** auditoria independente recompõe os ciclos Tor da AH.501 e confirma as 50 entradas das matrizes de avaliação cup da AH.516. A geração total de \(H_2(F_2)\) permanece em aberto.
+
+
+**AH.7.521-C15 (31/12/2026):** as avaliações dos quadrados \(\chi^2=Sq^1(\chi)\) nos ciclos Tor da UCT têm matrizes de postos 2, 1 e 1 em M1, M2 e M3. Esses postos coincidem com os postos globais de \(Sq^1\) (AH.508); como \(\ker Sq^1\subseteq\ker E_i\), os núcleos coincidem. Assim, os ciclos Tor detectam injetivamente a imagem de \(Sq^1\), sem certificar a geração de todo \(H_2(M_i;\mathbb F_2)\). Verificador: `verificadores/ah7521_c15_frobenius_tor_detection.py`.

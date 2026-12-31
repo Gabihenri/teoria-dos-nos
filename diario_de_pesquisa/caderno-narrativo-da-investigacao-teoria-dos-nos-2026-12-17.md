@@ -722,3 +722,8 @@ A AH.511 reduz as coordenadas do produto \(x_1x_2\) já determinado integralment
 ## 90. Os quadrados detectam as classes adicionais módulo dois (31/12/2026)
 
 A AH.512 usa a identidade \(u^2=Sq^1(u)\) em grau um. Como o núcleo de \(Sq^1\) coincide com a imagem das classes integrais, o quadrado induz uma aplicação injetiva no quociente: duas direções em M1 e uma em M2/M3. Os produtos mistos entre direções distintas ainda não são determinados, pois a polarização do quadrado em característica dois não os detecta.
+
+
+## 91. O produto misto não é recuperado pelos quadrados (31/12/2026)
+
+A AH.513 mostra que M1 possui um único produto misto independente entre as duas direções adicionais de \(H^1(\mathbb F_2)\). A polarização em característica dois elimina a informação mista dos quadrados; Cartan fornece apenas \(Sq^1(u_1u_2)=u_1^2u_2+u_1u_2^2\). Em M2 e M3 o quociente adicional tem dimensão um, sem par distinto. O valor do produto de M1 continua em aberto.

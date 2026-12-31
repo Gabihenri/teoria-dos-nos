@@ -415,3 +415,10 @@ A AH.7.456-C15 avançou dos números de Betti para a estrutura multiplicativa ra
 H^*(M_i;\mathbb Q)\cong\Lambda_{\mathbb Q}(x,y)\otimes\mathbb Q[z]/(z^2).
 \]
 Portanto, os três exemplos têm o mesmo anel racional. A informação de torção é apagada ao passar para \(\mathbb Q\), e o anel integral completo não foi calculado. Permanecem abertos os produtos cup envolvendo classes de torção, bem como as operações cohomológicas integrais.
+
+
+## 36. O modelo afim abre o cálculo integral (31/12/2026)
+
+A AH.7.457-C15 encontrou uma descrição explícita das três variedades como quocientes livres de um toro \(T^4\) por involuções afins. A aplicação é \(f_i([x])=[H_ix+a_i/2]\), com \(f_i^2=1\), e a condição \(a_i\notin(I+H_i)T_i\) impede pontos fixos.
+
+Esse modelo permite usar a sequência espectral de Cartan–Leray. A página \(E_2^{p,q}=H^p(C_2,H^q(T^4;\mathbb Z))\) foi calculada exatamente por formas de Smith. O resultado mostra diferenças integrais entre a primeira variedade e as outras duas já na ação sobre a cohomologia do toro. A página \(E_2\), porém, não é a resposta final: diferenciais, extensões e produtos cup permanecem em aberto. A investigação não declara ainda o anel de cohomologia integral.

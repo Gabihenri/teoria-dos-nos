@@ -1231,3 +1231,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa AH.7.476-C15 — cociclo cup na lei de grupo completa — 31/12/2026](etapa-583cz3ah7-476-c15-full-group-cup-cocycle-2026-12-31.md) — lei de grupo, homomorfismos e auditoria da identidade de cociclo.
 
 - [Etapa AH.7.477-C15 — restrição ao toro e invisibilidade da torção — 31/12/2026](etapa-583cz3ah7-477-c15-translation-restriction-2026-12-31.md) — delimita o que a restrição ao recobrimento toroidal determina e o que ela necessariamente perde.
+
+- [Etapa AH.7.478-C15 — filtração de Cartan–Leray em grau dois — 31/12/2026](etapa-583cz3ah7-478-c15-cl-filtration-degree2-2026-12-31.md) — sequência exata e ambiguidade de levantamento na filtração de grau dois.

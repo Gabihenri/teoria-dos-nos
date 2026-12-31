@@ -1094,3 +1094,10 @@ Esses espaços são apenas soluções de condições necessárias do ansatz: ain
 As mudanças \(t_i\mapsto z^{u_i}t_i\) e \(s\mapsto z^rs\) preservam \(c_{ij}\) e transformam \(b_j\mapsto b_j+u_j+(H^Tu)_j\), \(q\mapsto q+a\cdot u\). A matriz dessa ação tem postos 1, 2 e 2 em M1, M2 e M3. O quociente do espaço de parâmetros restrito pelas condições necessárias de AH.529 tem dimensões 7, 5 e 5, respectivamente.
 
 Essas dimensões dizem respeito somente ao ansatz de classe dois implementado; não são dimensões de \(H^2(\Gamma;\mathbb F_2)\) e não estabelecem uma classificação completa de extensões. Permanecem pendentes a verificação de todas as relações, a suficiência do ansatz e a construção de cociclos bar globais. A classe de Whitehead em C15 não foi determinada.
+
+
+## 30.98. Auditoria exata das relações levantadas (AH.7.531-C15)
+
+A lei de grupo de classe dois foi implementada na forma normal \(t_1^{v_1}\cdots t_4^{v_4}z^k\), com \([t_i,t_j]=z^{c_{ij}}\). Para cada uma das 2.048 tuplas \((c,b,q)\in\mathbb F_2^{11}\), o verificador testa a preservação dos comutadores pela aplicação \(\varphi(t_j)=z^{b_j}t^{He_j}\), a identidade \(\varphi^2(t_j)=t^a t_jt^{-a}\) e a compatibilidade \(\varphi(t^a)=t^a\). Passam 16 tuplas em M1 e 8 em M2 e M3.
+
+A última condição explicita a compatibilidade de \(s\) com \(s^2=z^qt^a\), ausente da auditoria linear anterior. As contagens são de tuplas do ansatz que satisfazem as relações verificadas; não são dimensões de \(H^2\) nem classificações completas de extensões. A classe de Whitehead em C15 permanece não determinada.

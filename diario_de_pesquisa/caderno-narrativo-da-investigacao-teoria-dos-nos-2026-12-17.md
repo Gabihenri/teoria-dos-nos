@@ -707,3 +707,8 @@ A AH.508 identifica \(Sq^1\) com a redução do Bockstein integral. Seus postos 
 ## 87. A operação \(Sq^2\) anula-se nos três modelos (31/12/2026)
 
 A AH.509 usa a fórmula de Wu: como os três modelos são orientáveis e spin, \(v_2=0\), então \(Sq^2\) tem avaliação nula em toda classe de grau dois. A dualidade módulo dois força a própria classe em \(H^4\) a ser zero. Nos demais graus, a instabilidade ou a dimensão quatro já anulam a operação. Isso não resolve o anel cup completo.
+
+
+## 88. As relações de Adem deixam apenas \(Sq^1\) potencialmente não nula (31/12/2026)
+
+A AH.510 combina \(Sq^2=0\) com as relações \(Sq^1Sq^1=0\) e \(Sq^1Sq^2=Sq^3\). Assim \(Sq^3=0\); as operações de índice quatro ou maior desaparecem por instabilidade e dimensão. A única operação positiva que pode continuar não nula é \(Sq^1\), já controlada em posto pelo Bockstein. Isso ainda não reconstrói o anel cup módulo dois.

@@ -657,3 +657,8 @@ A AH.498 mostra que a redução \(H^2(M_i;\mathbb Z)[2]\to H^2(M_i;\mathbb F_2)\
 ## 77. Paridade das avaliações e Bockstein do produto cup (31/12/2026)
 
 A AH.499 observa que as seis avaliações bar genuínas da AH.484 são pares em cada modelo. A redução dessas avaliações é zero, mas não se conclui que a classe global módulo dois desapareça, porque a geração de \(H_2\) por esses ciclos não foi demonstrada. Em paralelo, os quadrados integrais de \(H^1\) são nulos; pela fórmula de Cartan, \(Sq^1(\bar x\bar y)=0\). O produto não apresenta obstrução de Bockstein, mas sua componente torsional integral permanece sem identificação.
+
+
+## 78. A contribuição Tor que falta aos ciclos integrais (31/12/2026)
+
+A AH.500 esclarece por que os seis ciclos bar da AH.484 não bastam para decidir o produto módulo dois. A UCT acrescenta \(\operatorname{Tor}(H_1,\mathbb F_2)\): duas dimensões em M1 e uma em M2/M3. Essas classes não são reduções de ciclos integrais. O próximo cálculo precisa construir representantes de cadeias com fronteira duas vezes um ciclo de torção de \(H_1\), e então avaliar o cociclo cup neles.

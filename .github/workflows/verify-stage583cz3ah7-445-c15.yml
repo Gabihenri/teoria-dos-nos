@@ -1,0 +1,23 @@
+name: Verify AH.7.445-C15 full real-unit lift lattice
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "verificadores/ah7445_c15_full_real_unit_lift_lattice.py"
+      - ".github/workflows/verify-stage583cz3ah7-445-c15.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  exact-real-lattice:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Verify exact real-unit lift lattice
+        run: python verificadores/ah7445_c15_full_real_unit_lift_lattice.py

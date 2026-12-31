@@ -752,3 +752,8 @@ A AH.516 registra as matrizes de avaliação de todos os pares da base de \(H^1(
 ## 96. O emparelhamento de grau um não detecta toda a homologia (31/12/2026)
 
 A AH.517 combina os ciclos de comutadores e Tor e calcula o posto das avaliações de todos os produtos de duas classes de grau um. Os postos são 5, 2 e 2, inferiores às dimensões 6, 4 e 4 de \(H_2(F_2)\). A limitação é estrutural: há direções que não são detectadas por produtos \(H^1\smile H^1\). A próxima busca deve produzir cociclos de grau dois ou operações adicionais, sem confundir posto de avaliação com dimensão do espaço de ciclos.
+
+
+## 97. Matrizes cochain-level de Bockstein nos reladores (31/12/2026)
+
+A AH.518 levanta os caracteres módulo dois da AH.514 para valores inteiros 0 e 1 e calcula as obstruções nos cinco reladores afins. As matrizes resultantes localizam quais relações impedem o levantamento como cociclo integral. Elas são dados do 2-esqueleto da apresentação, ainda não coordenadas globais de \(Sq^1\); a comparação celular completa permanece necessária.

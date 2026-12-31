@@ -252,3 +252,6 @@ O quociente \(W_i=H^1(F_2)/\operatorname{im}H^1(\mathbb Z)\) é útil para conta
 
 
 **Complemento AH.516:** as avaliações dos cociclos nos ciclos Tor produzem matrizes simétricas: M1 possui duas matrizes \(4\times4\), M2 e M3 uma matriz \(3\times3\) cada. Isso detecta produtos não nulos na parcela Tor, sem ainda completar o anel global.
+
+
+**AH.7.517-C15 (31/12/2026):** o posto conjunto das avaliações cup de grau um nos ciclos bar e Tor é 5 em M1 e 2 em M2/M3, abaixo das dimensões UCT 6, 4 e 4. O emparelhamento \(H^1\smile H^1\) não detecta toda a homologia de grau dois; a tabela global permanece aberta.

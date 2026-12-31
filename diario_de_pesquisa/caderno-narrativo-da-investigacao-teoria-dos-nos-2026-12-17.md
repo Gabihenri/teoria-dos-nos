@@ -171,3 +171,10 @@ A etapa seguinte pode, assim, concentrar a construção de uma base integral nas
 A etapa AH.7.434 encontrou uma relação multiplicativa exata entre os quatro geradores circulares usados na descrição do campo real de condutor 15. Ao escrever tudo no gerador θ=ζ₁₅+ζ₁₅⁻¹, a unidade η₂ torna-se θ+2, η₄ torna-se θ³+2θ², η₇ torna-se 6θ³+5θ²−15θ−3, e a unidade de condutor 5 torna-se θ³−3θ+1. A identidade η₄u₅⁴=η₂η₇ elimina a redundância e deixa três geradores candidatos.
 
 A matriz de logaritmos absolutos das três unidades tem determinante numericamente não nulo, aproximadamente −4,6618207773. Isso aponta para independência, mas ainda não é certificado por aritmética intervalar. A futura exposição não deve chamar a família de base integral até que essa certificação e a identificação do grupo circular completo sejam concluídas. A relação algébrica, por outro lado, é exata.
+
+
+## 17. Da evidência numérica à independência certificada (31/12/2026)
+
+A etapa AH.7.435 fecha uma lacuna metodológica da etapa anterior. A família (η₂,η₄,u₅) não é apenas numericamente independente: os quatro embeddings reais foram isolados por intervalos racionais e o determinante da matriz logarítmica, avaliado com aritmética intervalar, ficou estritamente negativo. Isso demonstra independência multiplicativa e que o subgrupo gerado tem posto três.
+
+O resultado ainda não autoriza chamar a família de base integral. Um subgrupo de posto completo pode ter índice finito maior que um no grupo de unidades. A etapa seguinte deve determinar esse índice, reconciliando a lista explícita de unidades com a definição exata do grupo circular usada na fórmula de Sinnott. A distinção entre independência, posto completo e geração integral permanece central para a confiabilidade das coordenadas futuras.

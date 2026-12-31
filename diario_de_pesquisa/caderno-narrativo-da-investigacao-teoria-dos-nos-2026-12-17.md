@@ -687,3 +687,8 @@ A AH.504 conclui \(x_1z=x_2z=0\) porque \(x_1^2=x_2^2=0\). Isso inclui a classe 
 ## 83. A forma de interseção possui um vetor isotrópico primitivo (31/12/2026)
 
 A AH.505 combina a primitividade da projeção livre de \(z=x_1x_2\) com \(z^2=0\) e dualidade de Poincaré. Em uma base integral adequada, a forma de interseção fica \(\left(\begin{smallmatrix}0&1\\1&m_i\end{smallmatrix}\right)\), de determinante \(-1\) e assinatura \((1,1)\). Ainda não sabemos se \(m_i\) é par ou ímpar; essa distinção não pode ser preenchida por conjectura.
+
+
+## 84. Os três modelos admitem estrutura spin (31/12/2026)
+
+A AH.506 constrói levantamentos explícitos da holonomia linear para Spin(4). O caráter de translações \(\lambda\), invariante por \(H_i\) e com \(\lambda(a_i)=1\), absorve o sinal \(-1\) do quadrado da elevação da involução. Assim \(w_2=0\) nos três modelos. A fórmula de Wu força as formas de interseção a serem pares; como são unimodulares, indefinidas e de posto dois, são hiperbólicas. A contagem de estruturas spin é 16 em M1 e 8 em M2/M3.

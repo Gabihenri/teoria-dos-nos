@@ -628,3 +628,8 @@ A AH.493 classifica as classes de \(\operatorname{Ext}^1(\mathbb Z/2,A)\) sob au
 ## 72. Ação explícita de automorfismos nas classes de extensão (31/12/2026)
 
 A AH.494 substitui a classificação por rótulos por uma ação matricial concreta em \(\mathbb F_2^2\oplus\mathbb F_2^r\). O bloco inferior esquerdo \(C\) permite ajustar a componente de torção sempre que a projeção livre é não nula. Quando essa projeção é zero, resta a distinção entre vetor de torção nulo e não nulo. A enumeração confirma as órbitas abstratas, mas não revela qual delas é realizada geometricamente.
+
+
+## 73. A rede inicial tem índice dois na rede livre total (31/12/2026)
+
+A AH.495 coloca a extensão livre-acoplada em forma normal: a relação \(2z=e_1\) faz a rede livre inicial ter índice dois na rede livre total. A torção permanece inalterada. Esse é o formato que a inclusão geométrica terá de reproduzir se o quociente \(E^\infty_{1,1}\cong\mathbb Z/2\) sobreviver e a extensão for do tipo exigido pela dualidade.

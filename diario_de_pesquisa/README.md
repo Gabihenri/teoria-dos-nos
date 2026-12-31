@@ -1283,3 +1283,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa AH.7.502-C15 — mapa cup integral completo em grau (1,1) — 31/12/2026](etapa-583cz3ah7-502-c15-complete-h1-cup-map-2026-12-31.md) — consolidação do produto cup dos geradores de grau um.
 
 - [Etapa AH.7.503-C15 — restrições estruturais do produto \(H^1\times H^2\to H^3\) — 31/12/2026](etapa-583cz3ah7-503-c15-h1-h2-structural-constraints-2026-12-31.md) — separa o que decorre dos grupos aditivos do que exige cálculo em cadeias.
+
+- [Etapa AH.7.504-C15 — anulação de \(H^1\smile z\) — 31/12/2026](etapa-583cz3ah7-504-c15-h1-cup-z-vanish-2026-12-31.md) — produtos com a classe \(z=x_1\smile x_2\).

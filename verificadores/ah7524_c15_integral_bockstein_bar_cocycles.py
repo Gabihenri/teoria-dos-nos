@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """AH.7.524-C15: integral-lift Bockstein cocycles on the full normal-form group."""
+# Canonical lifts make the cocycle identity an exact integer coboundary cancellation.
 import importlib.util
 from pathlib import Path
 

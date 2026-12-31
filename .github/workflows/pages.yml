@@ -52,6 +52,8 @@ jobs:
           test -s site/pesquisa/16-periferia-complemento-trevo/index.html
           test -s site/pesquisa/17-geometria-cirurgias-trevo/index.html
           test -s site/pesquisa/18-preenchimentos-excepcionais-trevo/index.html
+          test -s site/pesquisa/19-classificacao-espacos-lens/index.html
+          test -s site/simulacoes/classificacao_lens.py
           test -s site/simulacoes/nos_toroidais_3d.py
           test -s site/simulacoes/trevo_toroidal_3d.py
           test -s site/simulacoes/superficie_seifert_trevo.py
@@ -74,6 +76,7 @@ jobs:
           python simulacoes/periferia_trevo.py
           python simulacoes/geometria_cirurgias_trevo.py
           python simulacoes/preenchimentos_excepcionais_trevo.py
+          python simulacoes/classificacao_lens.py --self-test
           test -d site/diario_de_pesquisa
           test -d site/fundamentos
           test -d site/fundamentals

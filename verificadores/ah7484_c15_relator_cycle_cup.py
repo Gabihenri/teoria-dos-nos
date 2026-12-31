@@ -41,8 +41,7 @@ def main():
         assert all(mv(H,mv(H,tuple(1 if i==j else 0 for i in range(4))))==tuple(1 if i==j else 0 for i in range(4)) for j in range(4))
         p,q=dot(x,a)//2,dot(y,a)//2
         assert dot(x,a)%2==dot(y,a)%2==0
-        t=[((1 if i==j else 0 for i in range(4)),0) for j in range(4)]
-        t=[(tuple(v),e) for v,e in t]
+        t=[(tuple(1 if i==j else 0 for i in range(4)),0) for j in range(4)]
         ti=[inv(H,a,z) for z in t]
         g=((0,0,0,0),1); gi=inv(H,a,g)
         comm=[]; conj=[]

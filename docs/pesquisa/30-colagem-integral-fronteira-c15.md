@@ -670,3 +670,8 @@ O gerador afim \(g\) satisfaz \(g^2=T(a_i)\), de modo que \(\langle g,T(a_i)\ran
 ## 30.48. Restrição a subgrupo fixo de posto dois (AH.7.480-C15)
 
 Escolhendo \(b_i\) independente de \(a_i\) na rede fixa de \(H_i\), o subgrupo \(\langle g,T(b_i)\rangle\) é \(\mathbb Z^2\). A avaliação do produto cup na base ordenada \((g,T(b_i))\) é \(p\,y(b_i)-q\,x(b_i)\), com \(p=x(a_i)/2\), \(q=y(a_i)/2\). Os valores exatos são M1: \(1\), M2: \(-2\), M3: \(2\). A etapa corrige também o sinal de \(q\) em M3 na AH.479: \(q=-1\), não \(+1\). As restrições são detectáveis, mas não determinam isoladamente a componente torsional global. Verificador: \`verificadores/ah7480_c15_rank2_subgroup_cup.py\`.
+
+
+## 30.49. Funcional de restrição na rede fixa completa (AH.7.481-C15)
+
+A rede fixa integral \(\Lambda_i^+=\ker(H_i-I)\cap\mathbb Z^4\) tem bases \(e_3,e_4\) em M1 e \(e_2,e_3\) em M2/M3. O funcional \(\ell_i(b)=p\,y(b)-q\,x(b)\), com \(p=x(a_i)/2,q=y(a_i)/2\), representa a avaliação do cup em \((g,T(b))\). Suas coordenadas são \((0,1),(0,-2),(0,2)\), respectivamente. Assim, sua imagem é \(\mathbb Z\) em M1 e \(2\mathbb Z\) em M2/M3. Isso não determina a componente torsional global. Verificador: \`verificadores/ah7481_c15_full_fixed_lattice_cup.py\`.

@@ -82,7 +82,7 @@ O verificador \`simulacoes/torcao_whitehead_lens_11.py\` verifica por aritmétic
 - as quatro identidades entre \(\alpha_k\) e \(\varepsilon_a\);
 - a matriz inteira de mudança;
 - \(\det M=1\);
-- a transformação da torção para coordenadas \((-2,1,-1,0)\).
+- a transformação da torção para coordenadas \((-2,0,1,0)\).
 
 Não foi executada CI remota. A afirmação de que os \(\varepsilon_a\) são geradores circulares padrão e a aplicação do teorema de índice são entradas teóricas, explicitamente separadas das verificações computacionais.
 
@@ -93,7 +93,7 @@ Não foi executada CI remota. A afirmação de que os \(\varepsilon_a\) são ger
 - Mudança entre \(\varepsilon_a\) e \(\alpha_k\): identidades algébricas exatas.
 - Determinante da mudança: 1, cálculo inteiro exato.
 - Base integral de unidades reais e de \(\operatorname{Wh}(C_{11})\): estabelecida.
-- Coordenadas da torção: \((2,1,1,1)\) na base \(\alpha\), ou \((-2,1,-1,0)\) na base \(\varepsilon\).
+- Coordenadas da torção: \((2,1,1,1)\) na base \(\alpha\), ou \((-2,0,1,0)\) na base \(\varepsilon\).
 
 ## Referências
 

@@ -578,3 +578,8 @@ A AH.7.483 estabelece que qualquer homomorfismo de um grupo de torção para \(\
 ## 62. O cociclo global é avaliado em ciclos de relações
 
 **Correção de auditoria:** A auditoria da AH.484 refinou a construção: palavras de relação não geram automaticamente ciclos bar. Apenas os seis comutadores, após corrigir os termos inversos, deram ciclos genuínos usados no cálculo. As avaliações M3 foram corrigidas. A investigação preserva a ressalva: ainda não há base de (H_2) nem coordenadas torsionais globais.
+
+
+## 63. Coinvariantes de grau dois e cautela espectral (31/12/2026)
+
+A AH.7.485 calcula a ação induzida da involução em \(H_2(T^4;\mathbb Z)\). A forma normal de Smith mostra uma parte livre de posto dois e torção de expoente dois: quatro fatores em M1, dois em M2 e M3. O funcional cup dos ciclos de comutadores anula as relações de coinvariância e, portanto, desce a esse quociente. Mas o resultado é apenas o termo \(E^2_{0,2}\) da sequência espectral homológica. Diferenciais e extensões ainda precisam ser determinados antes de concluir algo sobre \(H_2\) do quociente.

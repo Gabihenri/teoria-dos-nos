@@ -64,3 +64,5 @@
 - [Etapa AH.7.480-C15 — restrição do produto cup a subgrupo de posto dois — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-480-c15-rank2-subgroup-cup-2026-12-31.md) — avaliações exatas \(1,-2,2\) em subgrupos abelianos de posto dois; corrige o sinal M3 em AH.479.
 
 - [Etapa AH.7.481-C15 — funcional de restrição na rede fixa completa — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-481-c15-full-fixed-lattice-cup-2026-12-31.md) — imagem \(\mathbb Z\) em M1 e \(2\mathbb Z\) em M2/M3.
+
+- [Etapa AH.7.482-C15 — núcleo e conúcleo do funcional de restrição — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-482-c15-restriction-kernel-cokernel-2026-12-31.md) — núcleo \(\mathbb Za_i\) e conúcleos \(0,\mathbb Z/2,\mathbb Z/2\).

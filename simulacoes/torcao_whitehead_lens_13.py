@@ -102,10 +102,10 @@ F1_alt = t**12 + t**8 + t**7 + t**4 + t**3 + 1
 F3_alt = -t**11 + t**9 + t**8 - t**6 + t**4 - t**2 + 1
 F3_alt_inv = t**12 - t**11 + t**10 - t**9 + t**8 - t**7 + t**6 + t**3 - t**2 + t - 1
 assert (10 * 11**2 - 1) % 13 == 0
-assert red_R((t**4 - 1) * F1_alt - (t**11 - 1)) == 0
-assert red_R((t - 1) * F3_alt - (t**11 - 1) * F1_alt) == 0
+assert red((t**4 - 1) * F1_alt - (t**11 - 1)) == 0
+assert red((t - 1) * F3_alt - (t**11 - 1) * F1_alt) == 0
 assert F3_alt.subs(t, 1) == 1
-assert red_R(F3_alt * F3_alt_inv) == 1
+assert red(F3_alt * F3_alt_inv) == 1
 # The two residual units differ by a deck transformation, hence define
 # the same Whitehead class after quotienting by the trivial root of unity.
 assert red_O(F3_alt - t**9 * F3) == 0

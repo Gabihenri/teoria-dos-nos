@@ -1323,3 +1323,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [AH.7.536-C15 — identidade de cociclo por associatividade da extensão](etapa-583cz3ah7-536-c15-identidade-cociclo-associatividade-extensao-2026-12-31.md) — lema estrutural condicional para o fator de seção; limitações e obrigações de verificação explícitas.
 
 - [AH.7.537-C15 — automorfismo integral e extensão global](etapa-583cz3ah7-537-c15-automorfismo-integral-extensao-global-2026-12-31.md) — auditoria exata de \(H\) e das relações de comutador; automorfismo do grupo de classe dois.
+
+- [AH.7.538-C15 — ação quadrada e invariância do elemento de quadrado](etapa-583cz3ah7-538-c15-acao-quadrada-invariancia-elemento-quadrado-2026-12-31.md) — verificação exata das condições de compatibilidade da relação \(s^2=z^qt^a\).

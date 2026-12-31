@@ -220,3 +220,6 @@ A publicação acompanha o repositório científico e organiza uma possível obr
 
 
 **AH.7.508-C15 (31/12/2026):** Sq¹=ρ₂β. Postos de Sq¹ em H¹→H² e H²→H³ são 2 em M1 e 1 em M2/M3. Núcleos: dimensões 2 em H¹ nos três modelos; 4,3,3 em H². Matrizes explícitas e Sq² continuam em aberto. Verificador: verificadores/ah7508_c15_sq1_bockstein.py.
+
+
+**AH.7.509-C15 (31/12/2026):** a fórmula de Wu e v₂=w₂+w₁²=0 implicam Sq²=0 em todos os graus nos três modelos spin de dimensão quatro. Isso não determina o anel cup completo módulo dois. Verificador: verificadores/ah7509_c15_sq2_wu.py.

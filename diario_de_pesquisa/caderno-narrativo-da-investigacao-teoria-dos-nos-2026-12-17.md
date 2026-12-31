@@ -538,3 +538,8 @@ A AH.7.475-C15 explicita os representantes do produto de dois geradores de \(H^1
 A AH.7.476-C15 elimina uma limitação importante da etapa anterior: a fórmula do produto cup não fica restrita aos valores numa lista de geradores. Na forma normal \(T(v)g^\epsilon\), os homomorfismos de grau um são escritos explicitamente e o produto \(c(g,h)=\varphi(g)\psi(h)\) define um cociclo em todo o grupo cristalográfico. A identidade é consequência algébrica da aditividade. A auditoria computacional confirma a lei de grupo e o cociclo em uma amostra ampla de formas normais.
 
 Isso ainda não fornece as coordenadas da classe em \(H^2\). Para chegar à parcela torsional, é indispensável comparar o cociclo com cobordos em uma resolução integral ou em um complexo celular que calcule a cohomologia da variedade.
+
+
+## 55. A restrição ao toro não enxerga a parcela torsional (31/12/2026)
+
+A AH.7.477-C15 esclarece por que a forma alternada \(x\wedge y\), embora determine a parcela livre do produto, não resolve a componente torsional. O recobrimento toroidal tem cohomologia de grau dois livre; toda torção do quociente desaparece quando puxada ao recobrimento. A investigação precisa, portanto, preservar a informação da extensão afim. Essa constatação evita insistir em cálculos no toro que, por princípio, não poderiam distinguir os levantamentos torsionais.

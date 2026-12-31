@@ -524,9 +524,7 @@ d_2^{0,4}(e_{1234})=[-a_4e_{123}+a_3e_{124}-a_2e_{134}+a_1e_{234}].
 \]
 As redes invariantes de \(\Lambda^3T_i^*\) têm bases \((e_{123},e_{124})\) em \(M_1\) e \((e_{124},e_{134})\) em \(M_2,M_3\). As apresentações integrais por normas têm formas de Smith \((2,2)\) para \(M_1\) e \((1,2)\) para \(M_2,M_3\). Logo \(E_2^{2,3}\cong(\mathbb Z/2)^2,\mathbb Z/2,\mathbb Z/2\), respectivamente. A classe de contração tem coordenadas \((0,1)\), \((0,-1)\), \((0,-1)\) e é não nula de ordem dois em cada alvo. Assim a imagem é \(\mathbb Z/2\) nos três casos, o núcleo é \(2\mathbb Z\), e
 \[
-E_3^{2,3}\cong\mathbb Z/2,\ 0,\ 0
-\]
-para \(M_1,M_2,M_3\). O domínio \(E_3^{0,4}\cong\mathbb Z\). Verificador: \`verificadores/ah7465_c15_d2_04_contraction.py\`.
+O núcleo da transgressão é \(2\mathbb Z\), portanto \(E_3^{0,4}\cong\mathbb Z\). A AH.7.468 calcula também a saída \(d_2^{2,3}\) e conclui \(E_3^{2,3}=0\) nos três modelos. Verificador: \`verificadores/ah7465_c15_d2_04_contraction.py\`.
 
 ## 30.35. Anulação estrutural de \(d_3^{0,2}\) e \(d_3^{0,3}\) (AH.7.466-C15)
 

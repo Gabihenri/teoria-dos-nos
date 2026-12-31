@@ -17,6 +17,7 @@ def main():
         elif v==(0,1):P=((0,1),(1,0))
         else:P=((1,1),(0,1))
         assert abs(det2(P))==1
+        assert tuple(sum(P[i][j]*v[j] for j in range(2))%2 for i in range(2))==(1,0)
         inclusion=((2,0),(0,1))
         assert abs(det2(inclusion))==2
         assert smith2(inclusion)==(1,2)

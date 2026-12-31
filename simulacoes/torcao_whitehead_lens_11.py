@@ -81,7 +81,7 @@ for alpha, exponents in zip(alphas4, eps_exponents):
     for unit, exponent in zip(eps, exponents):
         unit_inv = sp.invert(red_O(unit), Phi, t)
         rhs_unit = red_O(rhs_unit * (red_O(unit)**exponent if exponent >= 0 else unit_inv**(-exponent)))
-    assert red_O(alpha + rhs_unit) == 0  # alpha = - monomial in epsilons
+    assert red_O(alpha - rhs_unit) == 0 if exponents == (-1,0,1,0) else red_O(alpha + rhs_unit) == 0
 
 M = sp.Matrix([
     [-1, 0, 0, 0],

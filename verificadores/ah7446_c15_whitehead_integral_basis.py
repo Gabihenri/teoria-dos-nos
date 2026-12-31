@@ -2,6 +2,7 @@
 """Exact integral basis and residual Whitehead coordinates for C15."""
 # AH.7.446-C15: stdlib-only, exact rational and integer arithmetic.
 from fractions import Fraction
+from math import gcd
 
 DS = (1, 3, 5, 15)
 PHI = {
@@ -168,6 +169,15 @@ def main():
     assert mul(eta2, eta2_inverse, PHI[15]) == [1] + [0] * 7
     assert mul(xi4, xi4_inverse, PHI[15]) == [1] + [0] * 7
     assert mul(u5, u5_inverse, PHI[15]) == [1] + [0] * 7
+    lam = [1, -1]
+    lam_squared = mul(lam, lam, PHI[15])
+    minus_t = [0, -1]
+    rhs_lam_squared = mul(
+        minus_t,
+        mul(xi4_inverse, u5_inverse, PHI[15]),
+        PHI[15],
+    )
+    assert lam_squared == rhs_lam_squared
     u5_squared = mul(u5, u5, PHI[15])
 
     units = {
@@ -200,6 +210,17 @@ def main():
         [0, 0, 1, 0],
     ]
     assert abs(determinant_bareiss(exponent_matrix)) == 8
+    exponent_basis = (
+        (3, 2, 0, 0),
+        (6, 0, 1, 0),
+        (3, 0, 0, 1),
+        (4, 0, 0, 0),
+    )
+    assert all(
+        (6*m - 5*a - 2*c - 4*b) % 8 == 0
+        for m, a, b, c in exponent_basis
+    )
+    assert gcd(6, 5, 2, 4, 8) == 1
 
     # U4 = eta4-N = V2^2 V4^-3.
     eta4_r = [0] * 15
@@ -216,6 +237,7 @@ def main():
 
     print("evaluation_matrix_determinant=30375")
     print("global_exponent_lattice_index=8")
+    print("lambda^2=-zeta15*xi4^(-1)*u5^(-1) verified")
     print("basis_exponents=((3,2,0,0),(6,0,1,0),(3,0,0,1),(4,0,0,0))")
     print("V1..V4 and all four inverses verified as units in Z[C15]")
     print("U4=eta4-N=V2^2*V4^(-3)")

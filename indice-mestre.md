@@ -96,3 +96,5 @@
 
 - [Etapa AH.7.496-C15 — cálculo em cadeias de \(d_2:E^2_{3,0}\to E^2_{1,1}\) — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-496-c15-chain-level-d2-2026-12-31.md) — cociclo de fator e cap-produto.
 - [Etapa AH.7.497-C15 — reconstrução de \(H_2\) a partir de \(E^\infty\) — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-497-c15-reconstruct-h2-2026-12-31.md) — filtração, dualidade e tipos abstratos de \(H_2\).
+
+- [Etapa AH.7.498-C15 — detecção módulo dois da componente torsional do produto cup — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-498-c15-mod2-torsion-detection-2026-12-31.md) — UCT, redução e critério de detecção.

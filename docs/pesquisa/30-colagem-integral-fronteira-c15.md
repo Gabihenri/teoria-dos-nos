@@ -291,7 +291,7 @@ A enumeração exata de todos os 3600 ajustes independentes por raízes \(\pm\ze
 O resultado não exclui levantamentos de combinações mistas \(\eta_2^a\eta_4^b u_5^c\), nem prova que um levantamento integral seja unidade. O problema seguinte é determinar o sub-reticulado de expoentes que admite levantamento e, depois, testar a inversibilidade dos levantamentos. O cokernel da avaliação não deve ser identificado com \(\operatorname{Wh}(C_{15})\).
 
 
-## 30.18. Reticulado normalizado de levantamentos mistos
+## 30.19. Reticulado normalizado de levantamentos mistos
 
 A AH.7.440-C15 considera o alvo normalizado
 \[
@@ -312,3 +312,32 @@ de índice 16 em (\mathbb Z^2). A direção (eta_4) tem o levantamento unitário
 também de índice 16 em (\mathbb Z^3).
 
 A conclusão vale para a normalização com os três primeiros componentes iguais a 1. Não classifica ainda os alvos após ajustes independentes por raízes da unidade em combinações mistas. Tampouco identifica automaticamente esse reticulado com a imagem completa de (K_1(R)) ou fornece as coordenadas da torção residual em uma base de (\operatorname{Wh}(C_{15})). O verificador exato é `verificadores/ah7440_c15_mixed_unit_lattice.py`.
+
+
+## 30.20. Ajustes por raízes da unidade em combinações mistas
+
+A AH.7.441-C15 classifica os alvos obtidos de \(\eta_2^a\eta_4^b u_5^c\) após ajustes independentes por raízes da unidade nos quatro componentes ciclotômicos. Como os levantamentos de \(\eta_2^4\), \(u_5^8\) e \(\eta_4\) são unidades integrais, basta examinar os 32 resíduos \((a\bmod4,c\bmod8)\), com 3600 ajustes por resíduo: 115200 alvos no total.
+
+A enumeração racional exata encontra somente
+\[
+(a,c)\equiv(0,0),(1,6),(2,4),(3,2)\pmod{(4,8)}.
+\]
+Para cada resíduo, exatamente 30 ajustes funcionam. Eles são precisamente
+\[
+\left(\epsilon,\epsilon\zeta_3^k,\epsilon\zeta_5^k,
+\epsilon(-1)^a\zeta_{15}^k\right),
+\qquad \epsilon\in\{\pm1\},\quad k\pmod{15}.
+\]
+A condição equivalente nos expoentes é \(c+2a\equiv0\pmod8\). Portanto o reticulado ajustado em \((a,c)\) é
+\[
+\langle(1,6),(0,8)\rangle
+\]
+e tem índice 8 em \(\mathbb Z^2\). Com a direção independente \(\eta_4\), o reticulado em \((a,b,c)\) é
+\[
+\boxed{\langle(1,0,6),(0,1,0),(0,0,8)\rangle}
+\]
+e também tem índice 8 em \(\mathbb Z^3\).
+
+Os quatro representantes canônicos, usando o sinal \((-1)^a\) no componente de condutor 15, e seus inversos são explicitados na AH.7.441-C15. A multiplicação cíclica confirma que cada par é exatamente 1 em \(R=\mathbb Z[C_{15}]\); assim, os levantamentos são unidades. Os outros ajustes admissíveis diferem por \(\epsilon t^k\).
+
+A conclusão classifica a família de unidades reais considerada e seus ajustes por raízes da unidade. Não identifica automaticamente esse reticulado com a imagem completa de \(K_1(R)\), não determina as colagens internas de Milnor e não fornece as coordenadas integrais da torção residual em \(\operatorname{Wh}(C_{15})\). Essas questões permanecem abertas.

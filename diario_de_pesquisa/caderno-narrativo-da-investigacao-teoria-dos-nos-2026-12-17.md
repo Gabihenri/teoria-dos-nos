@@ -300,3 +300,16 @@ A AH.7.445-C15 levou a classificação das combinações mistas da família anti
 A condição exata é \(a\) par e \(c+a-4b\) divisível por 8. O reticulado tem base \((2,0,-2),(0,1,4),(0,0,8)\) e índice 16. O segundo gerador é especialmente informativo: uma potência ímpar de \(\xi_4\), que não levanta isoladamente, passa a levantar quando acompanhada de \(u_5^4\) e do sinal correto no fator de condutor 15. Os três geradores e seus inversos foram verificados como unidades de \(\mathbb Z[C_{15}]\).
 
 A rede antiga da AH.7.441 é uma sub-rede de índice 2. A distinção entre índices relativos à família antiga e à base integral real completa agora está explícita. A direção não real \(\lambda\), as colagens globais e as coordenadas da torção em \(\operatorname{Wh}(C_{15})\) continuam abertas.
+
+
+## 28. A unidade residual ganha coordenadas integrais (31/12/2026)
+
+A AH.7.446-C15 concluiu uma etapa importante da investigação: a base integral de Whitehead para \(C_{15}\) foi construída diretamente a partir do pullback \(R=A\times_{C_0}B\). A condição de colagem reduz-se a uma congruência de expoentes módulo 8, e quatro unidades explícitas \(V_1,V_2,V_3,V_4\), com inversos também explícitos, realizam uma base do reticulado completo.
+
+Com \(SK_1(\mathbb Z[C_{15}])=0\) e a torção das unidades igual a \(\{\pm C_{15}\}\), essa base de unidades passa a ser uma base integral de \(\operatorname{Wh}(C_{15})\). A identidade \(U_4=V_2^2V_4^{-3}\) transforma a unidade residual em um vetor concreto:
+\[
+[F_3^{(4)}]=(0,2,0,-3).
+\]
+O inverso tem coordenadas \((0,-2,0,3)\). O resultado confirma a infinitude da classe e dá uma representação aritmética precisa para as próximas comparações entre multiplicadores.
+
+A investigação não está inteiramente encerrada: falta comparar todos os multiplicadores admissíveis e interpretar geometricamente as coordenadas. Mas a base integral e as coordenadas da classe residual, antes abertas, estão agora determinadas.

@@ -556,3 +556,14 @@ Os únicos termos não nulos nessa faixa são:
 Nos termos livres, os índices dos núcleos em suas redes invariantes são: \((0,1)\), índice dois em todos; \((0,2)\), índices \(2,1,1\); \((0,3)\), índices \(2,1,1\); e \((0,4)\), subgrupo \(2\mathbb Z\) em todos. Como grupos abstratos, \(2\mathbb Z\cong\mathbb Z\).
 
 A página \(E_3\) não é ainda \(H^*(M_i;\mathbb Z)\). Diferenciais posteriores que saem de termos desta faixa para graus superiores, extensões aditivas e produtos integrais continuam a exigir análise. Verificador: \`verificadores/ah7468_c15_e3_total_degree_le4.py\`.
+
+
+## 30.38. Estabilização do termo superior e \(H^4\) (AH.7.469-C15)
+
+A AH.7.468 mostrou que o único termo não nulo de grau total quatro em \(E_3\) é \(E_3^{0,4}=2\mathbb Z\cong\mathbb Z\). Para verificar sua sobrevivência, a AH.7.469 usa a periodicidade de dois para identificar \(d_2^{4,1}\) com o mapa sobrejetivo \(d_2^{2,1}\). Os núcleos de \(d_2^{4,1}\) têm ordens \(2,1,1\), iguais às ordens das imagens de \(d_2^{2,2}\) calculadas na AH.7.468. Como \(d_2^2=0\), a imagem está contida no núcleo e, por igualdade das ordens, coincide com ele. Logo \(E_3^{4,1}=0\).
+
+Assim \(d_4^{0,4}\) tem alvo nulo; \(d_3^{0,4}\) já havia sido anulado pela AH.7.467, e \(d_5^{0,4}\) tem alvo \(E_5^{5,0}=0\), pois \(H^5(C_2;\mathbb Z)=0\). Para \(r\geq6\), não há bidegrau de destino. Não existem diferenciais entrando em \(E_r^{0,4}\). Portanto \(E_\infty^{0,4}=2\mathbb Z\cong\mathbb Z\). Como os demais termos de grau total quatro são nulos, a filtração de \(H^4\) tem um único quociente graduado não nulo:
+\[
+H^4(M_1;\mathbb Z)\cong H^4(M_2;\mathbb Z)\cong H^4(M_3;\mathbb Z)\cong\mathbb Z.
+\]
+A conclusão é compatível com a orientabilidade das variedades e foi obtida pela sequência de Cartan–Leray. Verificador: \`verificadores/ah7469_c15_top_degree_h4.py\`.

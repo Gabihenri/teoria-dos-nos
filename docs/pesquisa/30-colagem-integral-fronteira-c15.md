@@ -1002,3 +1002,10 @@ M2:\begin{pmatrix}1&0&0&0&0\\0&0&0&0&1\\0&0&0&1&0\end{pmatrix},
 M3:\begin{pmatrix}1&0&0&1&0\\1&0&0&1&1\\0&0&0&1&0\end{pmatrix}.
 \]
 Essas matrizes são dados cochain-level nos reladores, não coordenadas globais de \(Sq^1\) em uma base de \(H^2\). A identificação global requer um complexo celular/bar completo e o mapa de comparação. Verificador: \`verificadores/ah7518_c15_bockstein_relator_obstruction.py\`.
+
+
+## 30.86. Identificação global do modelo bar via Bieberbach (AH.7.519-C15)
+
+A AH.457 fornece os quocientes livres afins \(M_i=T^4/\langle f_i\rangle\). O levantamento \(g(x)=H_ix+a_i/2\) gera, com as translações inteiras, o grupo cristalográfico \(\Gamma_i\), com \(g^2=T(a_i)\). A liberdade da ação no toro implica liberdade da ação levantada em \(\mathbb R^4\); a rede \(\mathbb Z^4\) tem índice finito, de modo que a ação é discreta e cocompacta. Portanto \(M_i=\mathbb R^4/\Gamma_i\) é asférico e \(K(\Gamma_i,1)\).
+
+Consequentemente, o complexo bar normalizado calcula a cohomologia global \(H^*(M_i;A)\) e seu cup, para \(A=\mathbb Z,\mathbb F_2\). Isso elimina a necessidade de comparar o bar com um complexo celular separado. Permanece, porém, a necessidade de certificar uma base geradora de \(H_2(\Gamma_i;\mathbb F_2)\): as famílias finitas de ciclos testadas na AH.517 não atingiram os postos dimensionais esperados. Verificador: \`verificadores/ah7519_c15_bieberbach_bar_model.py\`.

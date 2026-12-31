@@ -267,3 +267,6 @@ O quociente \(W_i=H^1(F_2)/\operatorname{im}H^1(\mathbb Z)\) é útil para conta
 
 
 **AH.7.521-C15 (31/12/2026):** as avaliações dos quadrados \(\chi^2=Sq^1(\chi)\) nos ciclos Tor da UCT têm matrizes de postos 2, 1 e 1 em M1, M2 e M3. Esses postos coincidem com os postos globais de \(Sq^1\) (AH.508); como \(\ker Sq^1\subseteq\ker E_i\), os núcleos coincidem. Assim, os ciclos Tor detectam injetivamente a imagem de \(Sq^1\), sem certificar a geração de todo \(H_2(M_i;\mathbb F_2)\). Verificador: `verificadores/ah7521_c15_frobenius_tor_detection.py`.
+
+
+**AH.7.522-C15 (31/12/2026):** a auditoria do pareamento dos produtos (H^1\smile H^1) nos seis ciclos de comutadores e nos ciclos Tor produziu postos 5, 2 e 2 para M1, M2 e M3, abaixo das dimensões UCT 6, 4 e 4. O cálculo não identifica, por si só, classes globais adicionais; a construção de cociclos independentes de grau dois continua em aberto. [Etapa AH.522](diario_de_pesquisa/etapa-583cz3ah7-522-c15-uct-pairing-rank-audit-2026-12-31.md).

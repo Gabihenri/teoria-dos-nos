@@ -622,3 +622,16 @@ A componente torsional de \(x_1\smile x_2\) é detectável pela redução módul
 ## 30.43. Mapa completo \(H^1\otimes H^1\to H^2\) (AH.7.474-C15)
 
 As etapas AH.7.471–472 determinam que \(x_1^2=x_2^2=0\) e que \(z_i=x_1\smile x_2\) tem projeção livre primitiva, logo ordem infinita. Pela comutatividade graduada, \(x_2\smile x_1=-z_i\). Assim, a imagem do mapa cup em grau (1,1) é \(\mathbb Z z_i\cong\mathbb Z\), e o núcleo é gerado por \(x_1\otimes x_1\), \(x_1\otimes x_2+x_2\otimes x_1\) e \(x_2\otimes x_2\). Permanece desconhecida apenas a componente de \(z_i\) no subgrupo \(T_i\). Verificador: \`verificadores/ah7474_c15_cup_map_structure.py\`.
+
+
+## 30.43. Representante explícito do produto cup (AH.7.475-C15)
+
+A AH.7.475 explicita os homomorfismos \(\varphi,\psi:\Gamma_i\to\mathbb Z\) que representam os dois geradores livres de \(H^1\). Na extensão cristalográfica \(g^2=T(a_i)\), o valor em \(g\) é forçado a ser \(x(a_i)/2\), e não pode ser arbitrariamente posto igual a zero. Os vetores completos nos geradores \((T_1,T_2,T_3,T_4,g)\) são:
+\[
+M_1:\ (2,0,2,0,1),\ (0,3,0,1,0);
+\quad M_2:\ (3,0,2,0,0),\ (0,2,0,2,1);
+\]
+\[
+M_3:\ (3,0,2,1,1),\ (3,-2,2,-1,1).
+\]
+O produto é representado pelo cociclo de grupo \(c(u,v)=\varphi(u)\psi(v)\). A etapa verifica exatamente seus valores nos pares de geradores. Ainda falta reduzir esse cociclo por cobordos num complexo finito equivalente para extrair a componente em \(T_i\). Verificador: \`verificadores/ah7475_c15_explicit_cup_cocycle.py\`.

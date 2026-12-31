@@ -737,3 +737,8 @@ A AH.514 constrói bases explícitas de caracteres \(\Gamma_i\to\mathbb F_2\), i
 ## 93. Meias-relações identificam os geradores de 2-torção (31/12/2026)
 
 A AH.515 encontra vetores \(c\) e \(z\) com \(B_ic=2z\), dois em M1 e um em M2/M3. Eles certificam as relações de ordem dois na abelianização. A passagem para ciclos de \(H_2(M_i;\mathbb F_2)\) exige ainda realizar essas cadeias no complexo celular/bar do espaço e comparar com a UCT; por isso os produtos cup não foram avaliados nesta etapa.
+
+
+## 94. As meias-relações são realizadas no complexo bar (31/12/2026)
+
+A AH.516 transforma os certificados \(B_ic=2z\) em cadeias bar explícitas: os reladores de conjugação e do quadrado são preenchidos por 2-cadeias normalizadas, com correções para decompor translações e inversos nos geradores canônicos. A combinação tem fronteira \(2z\), logo reduz a um ciclo módulo dois da contribuição Tor. Os cociclos cup da AH.514 são avaliados nesses ciclos; ainda falta consolidar independência e geração junto aos ciclos integrais para declarar a tabela global.

@@ -1027,3 +1027,10 @@ A_{M_3}=\begin{pmatrix}0&0&1\end{pmatrix}.
 Os postos são 2, 1 e 1, iguais aos postos globais de \(Sq^1\) em AH.508. Seja \(E_i\) o mapa de avaliação nos ciclos Tor. Como \(\ker Sq^1\subseteq\ker E_i\) e os dois mapas têm o mesmo posto, seus núcleos coincidem. Logo as avaliações Tor detectam injetivamente a imagem de \(Sq^1\), identificando as classes quadráticas de grau um que não levantam integralmente.
 
 **Limite:** isso detecta a imagem de \(Sq^1\), mas não gera todo \(H_2(M_i;\mathbb F_2)\), nem completa o anel cup. Não altera a classificação da torção de Whitehead, que permanece aberta. Verificador: \`verificadores/ah7521_c15_frobenius_tor_detection.py\`.
+
+
+## 30.89. Auditoria do pareamento cup e dimensões UCT (AH.7.522-C15)
+
+Foram avaliados todos os produtos ordenados de caracteres da base de (H^1(M_i;\mathbb F_2)) nos seis ciclos de comutadores e nos ciclos Tor bar explícitos. As matrizes têm dimensões 8×16, 7×9 e 7×9, com postos 5, 2 e 2, respectivamente. A UCT dá dimensões 6, 4 e 4 para (H_2(M_i;\mathbb F_2)). Assim, o subespaço de avaliações obtido a partir de (H^1\smile H^1) não alcança essas dimensões. A deficiência é 1 em M1 e 2 em M2/M3.
+
+**Interpretação restrita:** o posto calculado é o posto da matriz de avaliações dos produtos de grau um nos ciclos listados. Não constitui uma base de (H_2), não identifica representantes globais faltantes e não prova, isoladamente, independência homológica de todos os ciclos. Permanecem em aberto a construção de cociclos globais adicionais de grau dois e a determinação do anel cohomológico completo. A torção de Whitehead em C15 permanece não determinada. Verificador: \`verificadores/ah7522_c15_uct_pairing_rank_audit.py\`.

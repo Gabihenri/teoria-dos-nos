@@ -318,3 +318,8 @@ A investigação não está inteiramente encerrada: falta comparar todos os mult
 ## 21. Duas órbitas, duas torções (31/12/2026)
 
 A comparação AH.7.447-C15 fecha o teste que motivou a entrada no primeiro módulo composto. Em (L(15,1)), os quatro multiplicadores de grau (+1) são (1,4,11,14). A simetria de inversão agrupa (1) com (14), e (4) com (11). Mas as duas órbitas não são equivalentes do ponto de vista da torção: a primeira tem torção nula, representada pela identidade; a segunda tem coordenadas ((0,-2,0,3)) na base integral de Whitehead construída na AH.7.446. A diferença é uma classe de ordem infinita. Assim, a torção distingue precisamente as duas órbitas admissíveis neste caso composto.
+
+
+## 22. Homotopia, simplicidade e homeomorfismo em C15 (31/12/2026)
+
+A AH.7.448-C15 interpreta a diferença algébrica das torções. As quatro autoequivalências de grau +1 de L(15;1,1) são quatro classes homotópicas distintas, pelos dados (multiplicador, grau). A inversão agrupa-as em {1,14} e {4,11}. A classificação de homeomorfismos por representações permite apenas a=±1 para uma auto-homeomorfia deste lens space. Assim, {1,14} contém homeomorfismos e tem torção zero; {4,11} não contém homeomorfismos e tem torção não nula (0,−2,0,3). A torção é aqui a obstrução que impede a classe de homotopia de ser simples. Não se extrapola este critério para outros espaços lens.

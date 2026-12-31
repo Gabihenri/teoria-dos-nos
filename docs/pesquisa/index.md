@@ -26,6 +26,7 @@ A passagem de um nível ao seguinte exige um teorema ou uma construção explici
 - [Superfície de Seifert do trevo: modelo ribbon](09-superficie-seifert-trevo-modelo-ribbon.md): dois discos e três bandas, permutações ribbon, fronteira única, característica de Euler e gênero um, com limites explícitos da representação abstrata.
 - [Malha triangulada de gênero um](10-malha-triangulada-superficie-genero-um.md): triangulação verificável de um toro perfurado, auditoria de V-E+F, orientabilidade e uma fronteira; sem identificação indevida com o trevo espacial.
 - [Triangulação do modelo ribbon](11-triangulacao-ribbon-superficie-seifert.md): quociente de dois hexágonos e três retângulos, triangulação de 17 vértices, 42 arestas e 24 faces; fronteira única e gênero um.
+- [Do fecho da trança à superfície de Seifert do trevo](12-fecho-tranca-superficie-seifert-trevo.md): certificado diagramático para o fecho de σ₁³, sinais dos cruzamentos, suavização de Seifert e distinção entre identificação diagramática e realização PL coordenada.
 
 ## Corpus técnico
 

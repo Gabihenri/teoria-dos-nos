@@ -29,7 +29,21 @@ theme:
 plugins:
   - search:
       lang: pt
-  - awesome-pages
+
+nav:
+  - Início: index.md
+  - Pesquisa matemática:
+      - Visão geral: pesquisa/index.md
+      - Programa e método: pesquisa/01-programa-e-metodo.md
+      - Estudo de caso AH.7.722: pesquisa/02-estudo-de-caso-ah-722.md
+      - Teorema de Reidemeister: pesquisa/03-teorema-reidemeister-demonstracao-auditada.md
+  - Fundamentos: fundamentos/README.md
+  - Fundamentos avançados: indice-mestre.md
+  - Bibliografia: bibliografia/README.md
+  - Diário de pesquisa: diario_de_pesquisa/README.md
+  - Problemas abertos: problemas_abertos/README.md
+  - Simulações: simulacoes/README.md
+  - Verificadores: verificadores/README.md
 
 markdown_extensions:
   - admonition

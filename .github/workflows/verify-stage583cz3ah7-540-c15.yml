@@ -1,0 +1,20 @@
+name: Verify AH.7.540-C15 section change
+on:
+  push:
+    branches: [main]
+    paths:
+      - "verificadores/ah7540_c15_section_change_coboundary.py"
+      - ".github/workflows/verify-stage583cz3ah7-540-c15.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  section-change:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Verify section-change identities
+        run: python verificadores/ah7540_c15_section_change_coboundary.py

@@ -105,7 +105,7 @@ B=
 \]
 sob a identificação da unidade ciclotômica módulo raízes da unidade com a unidade real correspondente. Essa identificação é válida para o campo ciclotômico de primo condutor \(7\), cujo índice de unidades de Hasse é \(1\).
 
-Portanto, as duas unidades de Bass exibidas geram, no reticulado real de unidades associado aos caracteres, um subgrupo de índice \(18\), enquanto suas normas relativas geram um subgrupo de índice \(72\) no reticulado completo de unidades reais.
+Portanto, as duas unidades de Bass exibidas geram um subgrupo de índice \(18\) no grupo completo \(E^+\) de unidades reais, enquanto suas normas relativas geram um subgrupo de índice \(72\) no reticulado das normas relativas. O capítulo 29 mostra que a condição residual do quadrado de Milnor restringe \(\operatorname{Wh}(C_7)\) ao subgrupo \(E_0\subset E^+\) de índice \(3\); assim, o índice dessas duas classes no grupo de Whitehead é \(18/3=6\).
 
 **Limite importante:** este cálculo não prova que as duas classes de Bass gerem todo \(\operatorname{Wh}(C_7)\). A identificação integral entre o determinante de \(K_1(\mathbb Z[C_7])\), a imagem do anel de grupo e o reticulado de unidades requer controlar o índice da ordem \(\mathbb Z[C_7]\) na ordem maximal e o núcleo de \(K_1\) (incluindo \(SK_1\)). O resultado seguro aqui é o cálculo exato das imagens e dos índices dos subgrupos que elas geram no reticulado real identificado.
 

@@ -62,8 +62,10 @@ jobs:
           test -s site/pesquisa/26-indice-unidades-ciclotomicas/index.html
           test -s site/pesquisa/27-determinante-bass-c7/index.html
           test -s site/pesquisa/28-quadrado-milnor-c7/index.html
+          test -s site/pesquisa/29-indice-bass-whitehead-c7/index.html
           test -s site/simulacoes/determinante_bass_c7.py
           test -s site/simulacoes/quadrado_milnor_c7.py
+          test -s site/simulacoes/indice_whitehead_bass_c7.py
           test -s site/simulacoes/indice_unidades_ciclotomicas.py
           test -s site/simulacoes/certificado_independencia_unidades.py
           test -s site/simulacoes/unidades_ciclotomicas_reais.py
@@ -104,6 +106,7 @@ jobs:
           python simulacoes/indice_unidades_ciclotomicas.py
           python simulacoes/determinante_bass_c7.py
           python simulacoes/quadrado_milnor_c7.py
+          python simulacoes/indice_whitehead_bass_c7.py
           test -d site/diario_de_pesquisa
           test -d site/fundamentos
           test -d site/fundamentals

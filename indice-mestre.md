@@ -145,3 +145,6 @@
 
 
 - [Etapa AH.7.521-C15 — detecção da imagem de Frobenius nos ciclos Tor da UCT — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-521-c15-frobenius-tor-detection-2026-12-31.md) — matrizes de avaliação dos quadrados \(\chi^2=Sq^1(\chi)\) nos ciclos Tor, com postos 2, 1 e 1; prova da igualdade entre o núcleo das avaliações e o núcleo global de \(Sq^1\). Não certifica a geração de todo \(H_2(M_i;\mathbb F_2)\). Verificador: verificadores/ah7521_c15_frobenius_tor_detection.py.
+
+
+- [Etapa AH.7.522-C15 — auditoria do pareamento cup em relação às dimensões UCT — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-522-c15-uct-pairing-rank-audit-2026-12-31.md) — postos 5, 2 e 2 para as matrizes de avaliação de (H^1\smile H^1), abaixo das dimensões UCT 6, 4 e 4; confirma lacuna na separação das classes de grau dois, sem identificar ainda os cociclos adicionais.

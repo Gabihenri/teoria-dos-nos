@@ -1309,3 +1309,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa AH.7.515-C15 — testemunhas de meia-relação — 31/12/2026](etapa-583cz3ah7-515-c15-half-relator-torsion-2026-12-31.md) — dados explícitos para as parcelas \(\mathbb Z/2\) de \(H_1\).
 
 - [Etapa AH.7.516-C15 — ciclos bar da parcela Tor — 31/12/2026](etapa-583cz3ah7-516-c15-bar-tor-cycles-2026-12-31.md) — cadeias explícitas com fronteira \(2z\) e avaliações cup.
+
+- Complemento AH.516: matrizes explícitas de avaliação cup nos ciclos Tor, registradas na etapa principal e no capítulo 30.

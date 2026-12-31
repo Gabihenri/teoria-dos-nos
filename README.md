@@ -294,3 +294,6 @@ O quociente \(W_i=H^1(F_2)/\operatorname{im}H^1(\mathbb Z)\) é útil para conta
 
 
 **AH.7.530-C15 (31/12/2026):** no ansatz central de classe dois, a ação das mudanças de levantamento tem postos 1, 2 e 2 em M1, M2 e M3. Os quocientes do espaço linear restrito têm dimensões 7, 5 e 5. Esses valores classificam somente o ansatz e não são dimensões de H². [Etapa AH.530](diario_de_pesquisa/etapa-583cz3ah7-530-c15-central-lift-gauge-quotient-2026-12-31.md).
+
+
+**AH.7.531-C15 (31/12/2026):** auditoria exaustiva da lei de grupo de classe dois sobre as 2.048 tuplas binárias por modelo, verificando preservação dos comutadores, conjugação dupla e \(\varphi(t^a)=t^a\). Sobreviveram 16 tuplas em M1 e 8 em M2/M3. São apresentações do ansatz que passam nas relações implementadas, não classes de H². [Etapa AH.531](diario_de_pesquisa/etapa-583cz3ah7-531-c15-full-class2-relation-audit-2026-12-31.md).

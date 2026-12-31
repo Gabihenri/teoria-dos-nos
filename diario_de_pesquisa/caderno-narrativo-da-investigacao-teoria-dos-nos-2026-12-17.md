@@ -230,3 +230,12 @@ A AH.7.438-C15 transforma a ressalva sobre a decomposição racional em um cálc
 O teste de interpolação fornece uma diferença concreta entre as três direções da base real. A direção η₄ já tinha o levantamento unitário U₄=η₄−N no próprio anel de grupo. Para tentar isolar η₂ no fator de condutor 15, deixando os demais fatores em 1, o único polinômio racional tem denominador 3. Para isolar u₅ no fator de condutor 5, deixando os demais fatores em 1, o denominador necessário é 15. Logo esses dois alvos puros não vêm de elementos integrais de Z[C₁₅].
 
 A conclusão é deliberadamente limitada: os levantamentos puros não existem com aqueles valores exatos, mas ainda podem existir após ajustes por raízes da unidade compatíveis. O próximo trabalho é enumerar esses ajustes e determinar a rede integral efetivamente permitida pela colagem. Não se conclui que η₂ ou u₅ estejam ausentes do grupo de Whitehead, nem que a base integral completa de Wh(C₁₅) esteja determinada.
+
+
+## 21. As raízes da unidade não removem a obstrução (31/12/2026)
+
+A AH.7.439-C15 respondeu à pergunta deixada pela etapa anterior: talvez a falha dos levantamentos puros de η₂ e u₅ viesse apenas de uma escolha particular de sinais ou de raízes da unidade nos outros componentes. O teste percorreu todas as possibilidades. Nos fatores de condutores 1, 3, 5 e 15, os grupos de raízes da unidade têm ordens 2, 6, 10 e 30; são, portanto, 3600 tuplas independentes.
+
+Para cada tupla, o mapa de avaliação racional fornece um único polinômio de grau menor que 15. A matriz desse mapa tem determinante 3⁵·5³, e os coeficientes foram calculados com frações exatas. Nenhuma das 3600 escolhas produziu coeficientes inteiros para o alvo de η₂ isolado; o mesmo ocorreu com o alvo de u₅ isolado. A conclusão não depende, assim, de um ajuste de torção omitido: os dois vetores puros continuam fora da rede integral.
+
+A obstrução tem um alcance delimitado. Ela não impede que produtos mistos das três unidades reais tenham levantamentos integrais, e tampouco decide quais desses levantamentos são unidades do anel de grupo. A próxima pergunta passa a ser aritmética de reticulados: encontrar as combinações de expoentes que satisfazem simultaneamente a integralidade e, depois, testar a inversibilidade. A direção η₄ permanece como o levantamento unitário já construído. A classe de Whitehead não está ainda coordenatizada por uma base integral global.

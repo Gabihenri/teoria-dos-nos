@@ -1213,3 +1213,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 
 
 - [Etapa AH.7.468-C15 — compilação integral da página \(E_3\) até grau total quatro — 31/12/2026](etapa-583cz3ah7-468-c15-e3-total-degree-le4-2026-12-31.md) — calcula os mapas adicionais \(d_2^{0,2}\), \(d_2^{2,2}\), \(d_2^{2,3}\), verifica a boa definição integral e compila os termos \(E_3\) até grau total quatro. Corrige \(E_3^{2,2}\) e \(E_3^{2,3}\) para zero nos três modelos.
+
+- [Etapa AH.7.469-C15 — estabilização do termo superior e \(H^4\) — 31/12/2026](etapa-583cz3ah7-469-c15-top-degree-h4-2026-12-31.md) — prova \(E_3^{4,1}=0\), elimina todos os diferenciais que poderiam sair de \(E_3^{0,4}\) e conclui \(H^4(M_i;\mathbb Z)\cong\mathbb Z\) nos três modelos.

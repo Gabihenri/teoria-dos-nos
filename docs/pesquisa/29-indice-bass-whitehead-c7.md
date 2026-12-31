@@ -38,25 +38,19 @@ A identificação usa o quadrado de Milnor do capítulo 28, o teorema de \(SK_1\
 
 ## 2. Unidades do corpo ciclotômico
 
-O corpo \(K=\mathbb Q(\zeta_7)\) é totalmente imaginário e \(K^+\) é seu subcampo real. As raízes da unidade em \(K\) são
+As raízes da unidade em \(K=\mathbb Q(\zeta_7)\) formam
 \[
 \mu(K)=\langle-\zeta_7\rangle\cong C_{14}.
 \]
-Mostramos que
+O índice de unidades de Hasse é
 \[
-O^\times=\mu(K)\,E^+.
+Q_K=[O^\times:\mu(K)E^+].
 \]
-
-De fato, para \(v\in O^\times\), o quociente \(v/\bar v\) é uma unidade algébrica. Para todo embedding \(\sigma:K\hookrightarrow\mathbb C\), como \(K/\mathbb Q\) é abeliano, \(\sigma\) comuta com a conjugação complexa e
+Pelo teorema de Hasse para campos ciclotômicos de condutor potência de um primo ímpar, \(Q_K=1\). Em particular, para o condutor primo \(7\),
 \[
-\left|\sigma(v/\bar v)\right|
-=\left|\frac{\sigma(v)}{\overline{\sigma(v)}}\right|=1.
+O^\times=\mu(K)E^+.
 \]
-Pelo teorema de Kronecker, \(v/\bar v\) é uma raiz da unidade. Como \(\mu(K)=\langle\zeta_7,-1\rangle\) e \(2\) é invertível módulo \(7\), existe \(j\) tal que
-\[
-(v/\bar v)=\zeta_7^{2j}.
-\]
-Então \(v\zeta_7^{-j}\) é fixado pela conjugação, portanto pertence a \(E^+\). Isso prova \(O^\times=\mu(K)E^+\). A interseção \(\mu(K)\cap E^+=\{\pm1\}\), como esperado.
+A condição de condutor primo é essencial nesta aplicação; não se deve generalizar a igualdade a todo campo abeliano imaginário, pois o índice de Hasse pode ser \(2\) em outros casos.
 
 ## 3. Redução na única componente residual
 
@@ -198,5 +192,5 @@ Este resultado identifica o índice do subgrupo gerado pelas duas unidades escol
 - H. Bass, J. Milnor e J.-P. Serre, “The solution of the congruence subgroup problem for \(SL_n\) (\(n\ge3\)) and \(Sp_{2n}\) (\(n\ge2\))”, *Publications Mathématiques de l'IHÉS* 33 (1967), 59–137.
 - H. Bass, *Algebraic K-Theory*, W. A. Benjamin, 1968.
 - C. Weibel, *The K-book: An Introduction to Algebraic K-theory*, Graduate Studies in Mathematics 145, AMS, 2013.
-- L. C. Washington, *Introduction to Cyclotomic Fields*, 2nd ed., Springer, 1997.
+- H. Hasse, *Über die Klassenzahl abelscher Zahlkörper*, Akademie-Verlag, 1952, Satz 23 (índice de unidades de Hasse para condutor potência de primo ímpar).\n- L. C. Washington, *Introduction to Cyclotomic Fields*, 2nd ed., Springer, 1997.
 - S. Lang, *Algebraic Number Theory*, 2nd ed., Springer, 1994 (teorema de Kronecker para unidades).

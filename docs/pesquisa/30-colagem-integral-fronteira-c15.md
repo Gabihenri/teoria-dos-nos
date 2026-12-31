@@ -665,3 +665,8 @@ com \(T_1=(\mathbb Z/2)^2\) e \(T_2=T_3=\mathbb Z/2\). A sequência cinde abstra
 ## 30.47. Restrição ao subgrupo afim cíclico (AH.7.479-C15)
 
 O gerador afim \(g\) satisfaz \(g^2=T(a_i)\), de modo que \(\langle g,T(a_i)\rangle=\langle g\rangle\cong\mathbb Z\), e não \(\mathbb Z^2\). Para os representantes de \(H^1\) usados em AH.476, os valores são \(p=x(a_i)/2,q=y(a_i)/2\): M1 \((1,0)\), M2 e M3 \((0,1)\). Assim, uma das duas homomorfias se anula no subgrupo cíclico e o produto cup restringe-se a zero. Independentemente disso, \(H^2(\mathbb Z;\mathbb Z)=0\). O cálculo confirma que a relação afim isolada não detecta a componente torsional global. Verificador: \`verificadores/ah7479_c15_affine_subgroup_restriction.py\`.
+
+
+## 30.48. Restrição a subgrupo fixo de posto dois (AH.7.480-C15)
+
+Escolhendo \(b_i\) independente de \(a_i\) na rede fixa de \(H_i\), o subgrupo \(\langle g,T(b_i)\rangle\) é \(\mathbb Z^2\). A avaliação do produto cup na base ordenada \((g,T(b_i))\) é \(p\,y(b_i)-q\,x(b_i)\), com \(p=x(a_i)/2\), \(q=y(a_i)/2\). Os valores exatos são M1: \(1\), M2: \(-2\), M3: \(2\). A etapa corrige também o sinal de \(q\) em M3 na AH.479: \(q=-1\), não \(+1\). As restrições são detectáveis, mas não determinam isoladamente a componente torsional global. Verificador: \`verificadores/ah7480_c15_rank2_subgroup_cup.py\`.

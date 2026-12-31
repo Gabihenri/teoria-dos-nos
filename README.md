@@ -202,3 +202,6 @@ A publicação acompanha o repositório científico e organiza uma possível obr
 
 
 **AH.7.502-C15 (31/12/2026):** mapa cup integral completo em grau (1,1). Para u=ax₁+bx₂ e v=cx₁+dx₂, u∪v=(ad−bc)x₁∪x₂. A imagem é Z; núcleo gerado por x₁⊗x₁, x₁⊗x₂+x₂⊗x₁ e x₂⊗x₂. A classe x₁∪x₂ tem componente torsional (0,1) em M1 e zero em M2/M3, além das projeções livres previamente calculadas. Verificador: verificadores/ah7502_c15_complete_h1_cup_map.py.
+
+
+**AH.7.503-C15 (31/12/2026):** foram estabelecidas as restrições estruturais de H¹×H²→H³. Produtos com a torção de H² são torsionais em H³ e têm expoente divisor de dois; as matrizes concretas seguem em aberto até haver cociclos de grau dois e avaliações em cadeias de grau três. Verificador: verificadores/ah7503_c15_h1_h2_structural_constraints.py.

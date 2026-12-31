@@ -884,3 +884,12 @@ Assim, \(Sq^1:H^1\to H^2\) tem núcleos de dimensão 2 em todos os modelos; \(Sq
 ## 30.76. Anulação global de \(Sq^2\) pela fórmula de Wu (AH.7.509-C15)
 
 Pela instabilidade, \(Sq^2\) é zero em graus menores que dois. Em dimensão quatro, os alvos para graus três e quatro são nulos. Resta \(Sq^2:H^2(M_i;\mathbb F_2)\to H^4(M_i;\mathbb F_2)\). A fórmula de Wu dá \(\langle Sq^2(u),[M_i]\rangle=\langle v_2u,[M_i]\rangle\), e \(v_2=w_2+w_1^2=0\), pois os modelos são orientáveis e spin (AH.506). Como \(H^4(M_i;\mathbb F_2)\cong\mathbb F_2\) é detectado pela avaliação na classe fundamental, segue \(Sq^2(u)=0\) para todo \(u\). Portanto \(Sq^2\) é identicamente nula em todos os graus nos três modelos. Isso não determina o anel cup completo nem invariantes quadráticos refinados. Verificador: \`verificadores/ah7509_c15_sq2_wu.py\`.
+
+
+## 30.77. Relações de Adem e operações restantes (AH.7.510-C15)
+
+As relações de Adem relevantes em característica dois dão
+\[
+Sq^1Sq^1=0,\qquad Sq^1Sq^2=Sq^3,
+\]
+com coeficientes binomiais \(\binom01=0\) e \(\binom11=1\). Como AH.509 provou \(Sq^2=0\) em todos os graus, segue \(Sq^3=0\) pela segunda relação. Para \(k\ge4\), \(Sq^k\) anula-se por instabilidade em graus menores que \(k\), e por dimensão nos graus \(n\ge k\), pois \(n+k>4\). Portanto, entre operações positivas, apenas \(Sq^1\) pode ser não nula; seus postos são os de AH.508. Isso não determina o anel cup módulo dois. Verificador: \`verificadores/ah7510_c15_adem_relations.py\`.

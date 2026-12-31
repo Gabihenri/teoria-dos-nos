@@ -370,3 +370,12 @@ A AH.7.451-C15 completa parte do retrato algébrico iniciado com a matriz \(M_4\
 O cálculo de \(H^2\) é inteiramente integral. Os cociclos de grau dois são descritos por seis parâmetros inteiros; os cobordos removem dois parâmetros e as paridades de quatro outros sobrevivem independentemente. Isso identifica quatro classes abstratas de ordem dois. O verificador constrói os diferenciais do complexo total e confirma \(d^2=0\), além das parametrizações e das imagens.
 
 A interpretação deve permanecer contida: essas classes pertencem à cohomologia do grupo de multiplicadores com coeficientes no reticulado de Whitehead. Não são, sem construção adicional, torções de autoequivalências nem obstruções geométricas realizadas. A próxima investigação deverá estudar se existe algum mecanismo topológico que realize essas classes, ou se há restrições geométricas que as excluam.
+
+
+## 32. As quatro classes de \(H^2\) ganham representantes de extensão (31/12/2026)
+
+A AH.7.452-C15 transforma as classes abstratas de \(H^2(G,\operatorname{Wh}(C_{15}))\) em dados explícitos de extensões de grupos. Para cada classe escolhem-se levantamentos \(R,S\) dos dois geradores do grupo de multiplicadores, e registram-se seus quadrados e a relação de conjugação entre eles.
+
+As condições de compatibilidade reduzem-se a três equações integrais envolvendo \(M\) e os vetores \(A,B,C\). A família de soluções tem seis parâmetros; mudanças dos levantamentos removem as partes não essenciais, deixando quatro paridades independentes. Cada uma das quatro classes geradoras tem, assim, uma apresentação de extensão compatível.
+
+A realização demonstrada é algébrica, no sentido da classificação de extensões por \(H^2\). Não se deve confundi-la com uma realização topológica: ainda não há uma variedade, um espaço lens ou uma família de autoequivalências construída a partir dessas extensões. A fronteira entre classificação algébrica e realização geométrica permanece explícita.

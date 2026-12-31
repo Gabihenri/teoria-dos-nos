@@ -23,7 +23,9 @@ Esta seção integra os estudos de topologia de nós e enlaces em dimensão trê
 - [Geometria das cirurgias no trevo](17-geometria-cirurgias-trevo.md)
 - [Preenchimentos excepcionais do trevo](18-preenchimentos-excepcionais-trevo.md)
 - [Classificação dos espaços lens](19-classificacao-espacos-lens.md)
+- [Torção de Reidemeister dos espaços lens](20-torcao-reidemeister-espacos-lens.md)
 - [Equivalência homotópica e simples](21-equivalencia-homotopica-simples-whitehead.md)
+- [Grupo de Whitehead de C7](22-grupo-whitehead-c7.md)
 
 ## Corpus técnico
 

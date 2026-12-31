@@ -134,3 +134,5 @@
 - [Etapa AH.7.515-C15 — testemunhas de meia-relação para a 2-torção — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-515-c15-half-relator-torsion-2026-12-31.md) — certificados inteiros \(B_ic=2z\) para os geradores de torção em \(H_1\).
 
 - [Etapa AH.7.516-C15 — ciclos bar explícitos da parcela Tor e avaliações cup — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-516-c15-bar-tor-cycles-2026-12-31.md) — realiza as meias-relações em cadeias bar e avalia os cociclos.
+
+- [Etapa AH.7.517-C15 — posto conjunto do emparelhamento cup — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-517-c15-joint-cup-pairing-rank-2026-12-31.md) — postos 5, 2, 2; o emparelhamento de produtos de grau um não detecta todas as dimensões UCT.

@@ -139,3 +139,5 @@ A publicação acompanha o repositório científico e organiza uma possível obr
 **AH.7.476-C15 (31/12/2026):** a fórmula \(c(g,h)=\varphi(g)\psi(h)\) é explicitada na forma normal do grupo cristalográfico e satisfaz a identidade de 2-cociclo em todos os pares; verificador audita 74.088 triplas por modelo. A redução da classe a coordenadas integrais e torsionais continua aberta.
 
 **AH.7.477-C15 (31/12/2026):** a restrição do cociclo cup ao subgrupo de translações recupera \(x\wedge y\), isto é, a parcela livre, mas não detecta a torção porque \(H^2(T^4;\mathbb Z)\) é livre. A componente torsional exige resolução integral que retenha \(g^2=T(a_i)\). Verificador: verificadores/ah7477_c15_translation_restriction.py.
+
+**AH.7.478-C15 (31/12/2026):** a filtração de Cartan–Leray fornece \(0\to T_i\to H^2(M_i;\mathbb Z)\to\mathbb Z^2\to0\). A sequência cinde abstratamente, mas não canonicamente; a projeção livre do produto cup não determina sua parcela torsional. Verificador: verificadores/ah7478_c15_cl_filtration_degree2.py.

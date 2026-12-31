@@ -6,9 +6,9 @@ from pathlib import Path
 spec=importlib.util.spec_from_file_location("audit",Path("verificadores/ah7531_c15_full_class2_relation_audit.py"))
 audit=importlib.util.module_from_spec(spec);spec.loader.exec_module(audit)
 
-def base_mul(H,a,g,h):
+def mv(H,w):\n    return tuple(sum(H[i][j]*w[j] for j in range(4)) for i in range(4))\n\ndef base_mul(H,a,g,h):
     v,e=g;w,d=h
-    Hw=audit.base.mv(H,w) if e else w
+    Hw=mv(H,w) if e else w
     shift=a if e and d else (0,0,0,0)
     return (tuple(v[i]+Hw[i]+shift[i] for i in range(4)),(e+d)%2)
 

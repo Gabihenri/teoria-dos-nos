@@ -189,3 +189,12 @@ O pareamento de μ₃₀ com μ₆ na colagem interna permanece correto. O que c
 A auditoria não altera a prova AH.7.432 de que a classe do representante F₃^(4) é não trivial e de ordem infinita: essa prova usa o determinante e o teorema de Higman, independentemente da fronteira externa. Também preserva o cálculo do posto 4 em AH.7.433, mas restringe sua linguagem: avaliações triviais em componentes racionais não autorizam atribuir coordenadas nulas numa base integral que ainda não foi construída.
 
 O episódio foi registrado sem apagar os textos históricos. A narrativa editorial passa a apresentar a correção de erros como parte explícita do percurso matemático, mantendo separados o que foi demonstrado, o que foi recalculado e o que ainda depende de completar a classificação dos geradores de Sinnott.
+
+
+## 18. A base integral do campo real de condutor 15 (31/12/2026)
+
+A AH.7.436 fecha uma etapa que vinha desde a lista de unidades circulares. A definição de Sinnott inclui as contribuições de todos os divisores do condutor: o divisor 5 fornece u₅, o divisor 15 fornece η₂, η₄ e η₇, e o divisor 3 não acrescenta posto livre. A identidade η₄u₅⁴=η₂η₇ permite eliminar η₇ sem perder nenhum gerador.
+
+Com o índice de Sinnott igual a 1, o grupo circular coincide com o grupo completo de unidades do campo real. A independência das três unidades restantes já tinha sido certificada por intervalos na AH.7.435. Assim, η₂, η₄ e u₅ formam uma base integral módulo as unidades de torção ±1.
+
+Esse fechamento resolve a base de unidades do campo real, não a base integral do grupo de Whitehead do anel de grupo. A passagem entre essas estruturas ainda precisa respeitar as colagens integrais; por isso, as coordenadas da torção residual em Wh(C₁₅) permanecem abertas. A narrativa mantém essa distinção para não transformar uma base de unidades em uma afirmação mais ampla que ainda não foi demonstrada.

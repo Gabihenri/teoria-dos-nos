@@ -1159,3 +1159,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa 583-CZ.3-AH.7.437 — fatoração ciclotômica da unidade residual e identificação da direção real — 31/12/2026](etapa-583cz3ah7-437-fatoracao-ciclotomica-torcao-c15-2026-12-31.md) — identidade exata F(ζ₁₅)=ζ₁₅³η₄; avaliações nos condutores 3 e 5 são raízes da unidade. Coordenada real (0,1,0) apenas no componente de condutor 15; colagens globais ainda pendentes.
 
 - [Etapa 583-CZ.3-AH.7.436 — normalização integral de η₄ e fatoração da torção residual — 31/12/2026](etapa-583cz3ah7-436-normalizacao-eta4-fatoracao-integral-torcao-c15-2026-12-31.md) — identidade integral F=t³(η₄−N), com U₄=η₄−N unidade de augmentation 1; a classe residual é [U₄]⁻¹. Base integral de Wh(C₁₅) continua pendente.
+
+- [AH.7.438-C15 — forma de Smith da avaliação ciclotômica e obstrução aos levantamentos puros — 31/12/2026](etapa-583cz3ah7-438-c15-smith-e-obstrucao-levantamentos-puros-2026-12-31.md) — cokernel da avaliação integral tem invariantes 3,3,15,15,15; nenhum dos 3600 ajustes de raízes produz levantamento integral puro de η₂ ou u₅. Não exclui combinações mistas.

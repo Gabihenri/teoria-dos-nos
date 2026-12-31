@@ -41,9 +41,11 @@ def mul_mod(a, b, modulus):
     return rem(product_poly, modulus)
 
 
-def power_mod(a, exponent, modulus):
+def power_mod(a, exponent, modulus, inverse_base=None):
     if exponent < 0:
-        raise ValueError("negative powers are supplied through verified inverses")
+        if inverse_base is None:
+            raise ValueError("negative power requires an exact inverse")
+        a, exponent = inverse_base, -exponent
     result = [1]
     for _ in range(exponent):
         result = mul_mod(result, a, modulus)
@@ -130,11 +132,13 @@ def main():
 
     eta2 = [2, 1] + [0] * 12 + [1]
     u5 = [1, 0, 0, 1] + [0] * 8 + [1]
+    eta2_inverse = [4, -8, 9, -6, 2, 3, -5, 3]
+    u5_inverse = [0, 0, -1, 1, 0, 0, 0, -1]
 
     def lift(a, c):
         target15 = mul_mod(
-            power_mod(eta2, a, PHI[15]),
-            power_mod(u5, c, PHI[15]),
+            power_mod(eta2, a, PHI[15], eta2_inverse),
+            power_mod(u5, c, PHI[15], u5_inverse),
             PHI[15],
         )
         target = [1] + [1, 0] + [1, 0, 0, 0] + target15

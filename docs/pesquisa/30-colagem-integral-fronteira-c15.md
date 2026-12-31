@@ -721,6 +721,3 @@ pois \(H_i a_i=a_i\). O verificador calcula os cokernels por Smith: \(E^3_{0,2}\
 ## 30.57. Auditoria condicional da linha \(q=0\) (AH.7.489-C15)
 
 A hipótese de que \(d_2:E^2_{3,0}\to E^2_{1,1}\) envia o gerador à classe afim \([a_i]\) produz os quocientes registrados no diário. Contudo, a identificação da diferencial não foi derivada em nível de cadeias e permanece condicional. Em particular, não se declara \(E^3_{3,0}=0\), nem se elimina \(d_3\). A dualidade integral de Poincaré e o teorema dos coeficientes universais impõem as restrições de torção detalhadas na AH.490. Verificador: \`verificadores/ah7489_c15_d2_killing_e3_30.py\`.
-
-
-A diferencial \(d_2:E^2_{3,0}=H_3(C_2;\mathbb Z)\to E^2_{1,1}=H_1(C_2;L)\) envia o gerador de \(\mathbb Z/2\) à classe de extensão \(e=[a_i]\). Como AH.487 mostra que \(e\neq0\), a aplicação é injetiva. Portanto \(E^3_{3,0}=0\), eliminando a única origem possível de \(d_3:E^3_{3,0}\to E^3_{0,2}\), e \(E^\infty_{0,2}=E^3_{0,2}\). Também \(E^3_{1,1}\) é \(\mathbb Z/2\) em M1 e zero em M2/M3. Assim, M2/M3 têm \(H_2\cong E^3_{0,2}\); M1 ainda exige resolver a extensão final por \(\mathbb Z/2\). Verificador: \`verificadores/ah7489_c15_d2_killing_e3_30.py\`.

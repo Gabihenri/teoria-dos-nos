@@ -146,3 +146,12 @@ A sequência AH.7.430–431 tornou explícita uma distinção que importa para a
 A etapa AH.7.431 mostra que o pareamento é direto: a raiz ζ₁₅ reduz a s em F₂₅ e a x=y³² em F₈₁, podendo ser acompanhada pela raiz s da componente μ₆. Combinada com as unidades reais, essa contribuição gera a imagem F₃××⟨y⟩, de ordem 80, já identificada na AH.7.428. O passo não muda a conclusão da fronteira externa; esclarece como a parte de raízes se encaixa no grupo de geradores.
 
 A investigação ainda não chegou à classe de Whitehead da unidade residual F₃^(4). O elemento de ordem 2 identificado na fronteira é uma classe em K₀(R), representada por um módulo de colagem; não se deve confundi-lo com a torção procurada em Wh(C₁₅). A continuação precisa acompanhar a unidade residual pelas colagens internas e só então passar ao quociente por unidades triviais.
+
+
+## 14. A torção residual deixa de ser uma possibilidade de trivialidade (31/12/2026)
+
+A etapa AH.7.432 trouxe uma mudança de estatuto para o caso C15. Até aqui, a unidade residual F₃^(4) tinha sido construída e reconhecida como unidade integral, mas sua classe em Wh(C₁₅) ainda não tinha sido decidida. A observação decisiva foi que o anel Z[C₁₅] é comutativo: o determinante em K₁ detecta a própria unidade representada por uma matriz 1×1.
+
+A expressão de F₃^(4) tem vários coeficientes não nulos, logo não é uma unidade trivial ±tʲ. Se sua classe no grupo de Whitehead tivesse ordem finita, alguma potência seria uma unidade trivial; o determinante transformaria isso numa potência de F₃^(4) igual a ±tʲ, tornando F₃^(4) uma unidade de ordem finita. O teorema clássico de Higman exclui essa possibilidade para unidades de ordem finita em anéis de grupo integrais de grupos abelianos finitos, salvo as unidades triviais.
+
+Concluímos, portanto, que a classe residual e sua inversa têm ordem infinita em Wh(C₁₅). É um avanço substantivo, mas não é ainda uma coordenatização: não conhecemos nesta etapa o vetor da torção numa base integral explícita. A diferença entre provar infinitude e calcular coordenadas deve permanecer clara na futura exposição.

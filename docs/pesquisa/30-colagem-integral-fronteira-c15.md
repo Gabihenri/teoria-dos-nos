@@ -1009,3 +1009,8 @@ Essas matrizes são dados cochain-level nos reladores, não coordenadas globais 
 A AH.457 fornece os quocientes livres afins \(M_i=T^4/\langle f_i\rangle\). O levantamento \(g(x)=H_ix+a_i/2\) gera, com as translações inteiras, o grupo cristalográfico \(\Gamma_i\), com \(g^2=T(a_i)\). A liberdade da ação no toro implica liberdade da ação levantada em \(\mathbb R^4\); a rede \(\mathbb Z^4\) tem índice finito, de modo que a ação é discreta e cocompacta. Portanto \(M_i=\mathbb R^4/\Gamma_i\) é asférico e \(K(\Gamma_i,1)\).
 
 Consequentemente, o complexo bar normalizado calcula a cohomologia global \(H^*(M_i;A)\) e seu cup, para \(A=\mathbb Z,\mathbb F_2\). Isso elimina a necessidade de comparar o bar com um complexo celular separado. Permanece, porém, a necessidade de certificar uma base geradora de \(H_2(\Gamma_i;\mathbb F_2)\): as famílias finitas de ciclos testadas na AH.517 não atingiram os postos dimensionais esperados. Verificador: \`verificadores/ah7519_c15_bieberbach_bar_model.py\`.
+
+
+## 30.87. Auditoria cruzada independente dos ciclos Tor (AH.7.520-C15)
+
+As construções bar AH.501 e AH.516, desenvolvidas por procedimentos distintos, foram comparadas. Reutilizamos as cadeias AH.501 e avaliamos todos os pares dos caracteres da base AH.514. As 50 entradas (32 em M1, 9 em M2 e 9 em M3) coincidem exatamente com as matrizes AH.516. Isso confirma independentemente as avaliações cup nos ciclos Tor selecionados. Não prova que esses ciclos gerem todo \(H_2(F_2)\); a geração permanece uma questão de homologia, não resolvida pela concordância das avaliações.

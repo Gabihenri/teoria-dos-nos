@@ -35,20 +35,27 @@ Logo \(\overline{B_q}\) é um ciclo em \(C_2(\Gamma_i;\mathbb F_2)\) que represe
 
 ## 3. Avaliação do cociclo cup
 
-Para \(c(u,v)=\varphi(u)\psi(v)\), a avaliação exata nas cadeias construídas é:
+Para \(c(u,v)=\varphi(u)\psi(v)\), a avaliação integral nas cadeias construídas é:
 - M1: \(0,3\);
 - M2: \(0\);
 - M3: \(-24\).
 
-Todas são pares. Portanto, o produto reduzido tem avaliação zero em toda a contribuição Tor. Sob o pareamento UCT natural, essa avaliação detecta a componente \(\operatorname{Ext}(H_1,\mathbb Z)\cong\operatorname{Tor}H^2\). Conclui-se que a componente torsional integral de \(x_1\smile x_2\) é nula nos três modelos.
+As paridades são, portanto:
+- M1: \((0,1)\);
+- M2: \((0)\);
+- M3: \((0)\).
 
-A projeção livre já era primitiva e não nula por AH.471. Assim, o produto cup integral é puramente livre, com projeções livres previamente calculadas:
-\[
-M1:(1,6),\quad M2:(-1,6),\quad M3:(1,-6).
-\]
+Pelo pareamento UCT natural entre \(\operatorname{Ext}(H_1,\mathbb Z)\) e a contribuição \(\operatorname{Tor}(H_1,\mathbb F_2)\), isso mostra que a componente torsional integral de \(x_1\smile x_2\) é **não nula em M1** e **nula em M2 e M3**. Em M1, relativamente à base Tor escolhida, o produto avalia zero no primeiro gerador e um no segundo.
 
-## 4. Estado e ressalva
+A projeção livre já era primitiva e não nula por AH.471. Assim, o produto integral tem:
+- M1: componente livre \((1,6)\) e componente torsional não nula;
+- M2: componente livre \((-1,6)\) e componente torsional nula;
+- M3: componente livre \((1,-6)\) e componente torsional nula.
 
-**Demonstrado:** representantes bar explícitos da contribuição Tor; fronteiras \(2z\); avaliações integrais; componente torsional nula do produto \(x_1\smile x_2\).
+## 4. Correção de auditoria
+
+A primeira versão do verificador continha uma asserção incorreta de que todas as avaliações deveriam ser pares. A execução CI falhou exatamente no valor \(3\) de M1. A falha revelou a componente torsional não nula, em vez de invalidar a construção bar. O verificador foi corrigido para testar as paridades \((0,1)\), \((0)\), \((0)\). A conclusão anterior de AH.501 — torção nula nos três modelos — fica revogada.
+
+**Demonstrado após a correção:** representantes bar explícitos; fronteiras \(2z\); avaliação do cociclo; componente torsional não nula em M1 e nula em M2/M3.
 
 **Ainda em aberto:** os demais produtos de geradores e a reconstrução completa dos anéis integrais \(H^*(M_i;\mathbb Z)\).

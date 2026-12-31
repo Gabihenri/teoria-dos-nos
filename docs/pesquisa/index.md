@@ -33,7 +33,9 @@ A passagem de um nível ao seguinte exige um teorema ou uma construção explici
 
 - [Periferia do complemento do trevo](16-periferia-complemento-trevo.md): meridiano, longitude preferida, fibra regular e inclinações de Dehn.
 
-- [Geometria das cirurgias no trevo](17-geometria-cirurgias-trevo.md): distinção entre geometria da base orbifold e geometria tridimensional da variedade preenchida.\n\n## Corpus técnico
+- [Geometria das cirurgias no trevo](17-geometria-cirurgias-trevo.md): distinção entre geometria da base orbifold e geometria tridimensional da variedade preenchida.
+
+## Corpus técnico
 
 - [Fundamentos](../fundamentos/README.md): definições e resultados estruturantes, incluindo duas abordagens ao teorema de Reidemeister.
 - [Fundamentals e registros AH](../fundamentals/): desenvolvimento técnico avançado e registros numerados.

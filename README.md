@@ -163,3 +163,5 @@ A publicação acompanha o repositório científico e organiza uma possível obr
 **AH.7.487-C15 (31/12/2026):** a classe da extensão afim é não nula e tem ordem exatamente dois nos três modelos. Os grupos \(H^2(C_2;\mathbb Z^4)\) são \((\mathbb Z/2)^2,\mathbb Z/2,\mathbb Z/2\). A diferencial homológica \(d_2\) ainda não foi calculada.
 
 **AH.7.488-C15 (31/12/2026):** a diferencial homológica \(d_2\) é calculada por cap com a classe afim, \([u]\mapsto[a_i\wedge u]\). O cokernel tem tipo \(\mathbb Z^2\oplus(\mathbb Z/2)^2\) em M1 e \(\mathbb Z^2\oplus\mathbb Z/2\) em M2/M3. A possível \(d_3:E^3_{3,0}\to E^3_{0,2}\) ainda precisa ser verificada.
+
+**AH.7.489-C15 (31/12/2026):** \(d_2:E^2_{3,0}\to E^2_{1,1}\) envia o gerador à classe afim não nula; logo \(E^3_{3,0}=0\) e \(E^\infty_{0,2}=E^3_{0,2}\). \(E^3_{1,1}\) é \(\mathbb Z/2\) em M1 e zero em M2/M3. A extensão final de \(H_2\) em M1 permanece aberta.

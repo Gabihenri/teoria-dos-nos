@@ -1034,3 +1034,10 @@ Os postos são 2, 1 e 1, iguais aos postos globais de \(Sq^1\) em AH.508. Seja \
 Foram avaliados todos os produtos ordenados de caracteres da base de (H^1(M_i;\mathbb F_2)) nos seis ciclos de comutadores e nos ciclos Tor bar explícitos. As matrizes têm dimensões 8×16, 7×9 e 7×9, com postos 5, 2 e 2, respectivamente. A UCT dá dimensões 6, 4 e 4 para (H_2(M_i;\mathbb F_2)). Assim, o subespaço de avaliações obtido a partir de (H^1\smile H^1) não alcança essas dimensões. A deficiência é 1 em M1 e 2 em M2/M3.
 
 **Interpretação restrita:** o posto calculado é o posto da matriz de avaliações dos produtos de grau um nos ciclos listados. Não constitui uma base de (H_2), não identifica representantes globais faltantes e não prova, isoladamente, independência homológica de todos os ciclos. Permanecem em aberto a construção de cociclos globais adicionais de grau dois e a determinação do anel cohomológico completo. A torção de Whitehead em C15 permanece não determinada. Verificador: \`verificadores/ah7522_c15_uct_pairing_rank_audit.py\`.
+
+
+## 30.90. Núcleos exatos do pareamento cup restrito (AH.7.523-C15)
+
+A redução exata em \(\mathbb F_2\) das matrizes AH.522 deu, para M1, M2 e M3, respectivamente, dimensões dos núcleos à esquerda 3, 5 e 5, e dos núcleos à direita 11, 7 e 7. As bases à esquerda são coordenadas unitárias associadas a linhas de avaliação nula: em M1, ciclos de comutadores (0,2), (1,2), (2,3); em M2/M3, (0,1), (0,2), (1,2), (1,3), (2,3). O núcleo à direita reúne combinações dos produtos ordenados de classes de grau um que se anulam nos ciclos selecionados.
+
+**Ressalva:** são núcleos das matrizes restritas, não identificações com \(H_2\), com o núcleo do produto cup global ou com classes globais de \(H^2\). Sem um teorema de geração dos ciclos, não se pode fazer essa passagem. A construção de cociclos globais adicionais de grau dois permanece em aberto; a classe de Whitehead em C15 continua não determinada. Verificador: \`verificadores/ah7523_c15_cup_pairing_kernels.py\`.

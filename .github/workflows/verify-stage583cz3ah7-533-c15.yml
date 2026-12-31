@@ -1,0 +1,20 @@
+name: Verify AH.7.533-C15 exact affine relation system
+on:
+  push:
+    branches: [main]
+    paths:
+      - "verificadores/ah7533_c15_exact_affine_relation_system.py"
+      - ".github/workflows/verify-stage583cz3ah7-533-c15.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  exact-affine-system:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Derive and verify exact affine constraints
+        run: python verificadores/ah7533_c15_exact_affine_relation_system.py

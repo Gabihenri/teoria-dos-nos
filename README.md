@@ -223,3 +223,6 @@ A publicação acompanha o repositório científico e organiza uma possível obr
 
 
 **AH.7.509-C15 (31/12/2026):** a fórmula de Wu e v₂=w₂+w₁²=0 implicam Sq²=0 em todos os graus nos três modelos spin de dimensão quatro. Isso não determina o anel cup completo módulo dois. Verificador: verificadores/ah7509_c15_sq2_wu.py.
+
+
+**AH.7.510-C15 (31/12/2026):** relações de Adem dão Sq¹Sq¹=0 e Sq¹Sq²=Sq³. Como Sq²=0, Sq³=0; por instabilidade/dimensão, Sqᵏ=0 para k≥2. Apenas Sq¹ pode ser não nula, com postos determinados em AH.508. O anel cup módulo dois ainda não está completo. Verificador: verificadores/ah7510_c15_adem_relations.py.

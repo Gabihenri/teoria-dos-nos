@@ -50,3 +50,5 @@
 - [Etapa AH.7.473-C15 — diagnóstico de Bockstein módulo dois — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-473-c15-bockstein-mod2-2026-12-31.md) — determina dimensões de \(H^1,H^2,H^3\) com coeficientes \(\mathbb F_2\) e as imagens dos Bocksteins; delimita a informação necessária para identificar a componente torsional de \(x_1\smile x_2\).
 
 - [Etapa AH.7.474-C15 — mapa cup em grau (1,1) — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-474-c15-cup-map-structure-2026-12-31.md) — determina a imagem cíclica infinita e o núcleo do mapa \(H^1\otimes H^1\to H^2\), mantendo explícita a componente torsional ainda desconhecida.
+
+- [Etapa AH.7.475-C15 — cociclo explícito do produto de grau um — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-475-c15-cup-cocycle-2026-12-31.md) — constrói representantes cociclos usando os valores dos homomorfismos nos geradores cristalográficos, incluindo o valor não necessariamente nulo no levantamento \(g\).

@@ -515,3 +515,15 @@ O diferencial
 d_2^{1,3}:H^1(C_2,\Lambda^3T_i^*)\to H^3(C_2,\Lambda^2T_i^*)
 \]
 é induzido pelo produto cup com a classe de extensão \(a_i\), seguido de contração. Os grupos fonte e alvo são, respectivamente, \((\mathbb Z/2)^2\to(\mathbb Z/2)^4\) em \(M_1\) e \(\mathbb Z/2\to(\mathbb Z/2)^2\) em \(M_2,M_3\). As imagens dos geradores, em coordenadas Smith do alvo, são \((0,0,0,1),(1,0,0,0)\) em \(M_1\); \((0,0,0,0),(0,0,1,0)\) em \(M_2\); e \((0,0,0,1),(0,0,0,0)\) em \(M_3\). O mapa é bem definido e injetivo nos três casos. Consequentemente \(E_3^{1,3}=0\) e \(E_3^{3,2}\cong(\mathbb Z/2)^2,\mathbb Z/2,\mathbb Z/2\), respectivamente. Verificador: \`verificadores/ah7464_c15_d2_13_contraction.py\`.
+
+## 30.34. Diferencial \(d_2^{0,4}\) (AH.7.465-C15)
+
+Como \(\det H_i=1\), a classe de volume \(e_{1234}\) gera \(E_2^{0,4}\cong\mathbb Z\). O diferencial \(d_2^{0,4}\) é a contração com a classe de extensão:
+\[
+d_2^{0,4}(e_{1234})=[-a_4e_{123}+a_3e_{124}-a_2e_{134}+a_1e_{234}].
+\]
+As redes invariantes de \(\Lambda^3T_i^*\) têm bases \((e_{123},e_{124})\) em \(M_1\) e \((e_{124},e_{134})\) em \(M_2,M_3\). As apresentações integrais por normas têm formas de Smith \((2,2)\) para \(M_1\) e \((1,2)\) para \(M_2,M_3\). Logo \(E_2^{2,3}\cong(\mathbb Z/2)^2,\mathbb Z/2,\mathbb Z/2\), respectivamente. A classe de contração tem coordenadas \((0,1)\), \((0,-1)\), \((0,-1)\) e é não nula de ordem dois em cada alvo. Assim a imagem é \(\mathbb Z/2\) nos três casos, o núcleo é \(2\mathbb Z\), e
+\[
+E_3^{2,3}\cong\mathbb Z/2,\ 0,\ 0
+\]
+para \(M_1,M_2,M_3\). O domínio \(E_3^{0,4}\cong\mathbb Z\). Verificador: \`verificadores/ah7465_c15_d2_04_contraction.py\`.

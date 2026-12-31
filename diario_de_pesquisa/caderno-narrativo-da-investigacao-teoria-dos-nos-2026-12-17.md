@@ -178,3 +178,14 @@ A matriz de logaritmos absolutos das três unidades tem determinante numericamen
 A etapa AH.7.435 fecha uma lacuna metodológica da etapa anterior. A família (η₂,η₄,u₅) não é apenas numericamente independente: os quatro embeddings reais foram isolados por intervalos racionais e o determinante da matriz logarítmica, avaliado com aritmética intervalar, ficou estritamente negativo. Isso demonstra independência multiplicativa e que o subgrupo gerado tem posto três.
 
 O resultado ainda não autoriza chamar a família de base integral. Um subgrupo de posto completo pode ter índice finito maior que um no grupo de unidades. A etapa seguinte deve determinar esse índice, reconciliando a lista explícita de unidades com a definição exata do grupo circular usada na fórmula de Sinnott. A distinção entre independência, posto completo e geração integral permanece central para a confiabilidade das coordenadas futuras.
+
+
+## 16. Auditoria de continuidade da colagem C15: corrigir é parte do método (31/12/2026)
+
+A auditoria AH.7.431 mostrou por que uma cadeia de resultados não pode ser tratada como uma sequência de confirmações automáticas. A correção AH.7.428 havia substituído os valores das unidades reais ciclotômicas, mas a recomputação direta em F₈₁ mostrou que os valores originais da AH.7.427 estavam certos: η₂=η₇=y¹⁰ e η₄=1. A correção posterior estava errada. Esse erro propagou-se à imagem atribuída às unidades reais na AH.7.430 e à soma com μ₃₀ na AH.7.431.
+
+O pareamento de μ₃₀ com μ₆ na colagem interna permanece correto. O que cai é a ordem atribuída ao subgrupo gerado pelas unidades reais compatíveis e pelas raízes: com os expoentes corretos, sua ordem é 40, não 80. A unidade 1+t, que pertence ao bloco B e é um gerador separado, ainda fornece junto com −1 uma inclusão inferior de ordem 80 para a imagem total Δ. Mas uma inclusão inferior não substitui a prova de que nenhuma outra unidade compatível amplia a imagem. A ordem da fronteira externa fica, por ora, entre 1 e 2.
+
+A auditoria não altera a prova AH.7.432 de que a classe do representante F₃^(4) é não trivial e de ordem infinita: essa prova usa o determinante e o teorema de Higman, independentemente da fronteira externa. Também preserva o cálculo do posto 4 em AH.7.433, mas restringe sua linguagem: avaliações triviais em componentes racionais não autorizam atribuir coordenadas nulas numa base integral que ainda não foi construída.
+
+O episódio foi registrado sem apagar os textos históricos. A narrativa editorial passa a apresentar a correção de erros como parte explícita do percurso matemático, mantendo separados o que foi demonstrado, o que foi recalculado e o que ainda depende de completar a classificação dos geradores de Sinnott.

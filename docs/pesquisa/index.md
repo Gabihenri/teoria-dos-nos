@@ -75,3 +75,5 @@ Os capítulos são sínteses orientadoras. Não declaram que todos os registros 
 ## Capítulo 31 — Órbitas aritméticas dos multiplicadores em ordens ímpares
 
 [31. Órbitas aritméticas dos multiplicadores em ordens ímpares](31-orbitas-aritmeticas-multiplicadores-ordem-impar.md) — demonstra a contagem de raízes de a²≡1 (mod n) e das órbitas sob a↔−a. O resultado é aritmético; a distinção por torção de Whitehead permanece dependente de cada caso.
+
+- [32. Torção de Whitehead das autoequivalências de L(21,1)](32-torcao-whitehead-autoequivalencias-lens-c21.md) — calcula a unidade residual do multiplicador 8, certifica seu inverso integral e distingue as duas órbitas de multiplicadores por torção.

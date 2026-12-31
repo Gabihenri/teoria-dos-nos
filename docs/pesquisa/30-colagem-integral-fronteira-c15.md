@@ -226,3 +226,25 @@ cuja augmentation é 16. Com \(N=1+t+\cdots+t^{14}\), a unidade \(U_4=\eta_4-N\)
 Consequentemente, \([F_3^{(4)}]=[U_4]\) em \(\operatorname{Wh}(C_{15})\), e a torção é \([U_4]^{-1}\). Trata-se de uma identificação integral de representantes, não apenas de igualdade de avaliações ciclotômicas.
 
 O resultado não fornece uma coordenada numa base integral de \(\operatorname{Wh}(C_{15})\). Em particular, não se deve chamar \([U_4]\) de “uma coordenada unitária” antes de construir os levantamentos compatíveis das demais direções e provar que eles formam uma base. A AH.7.436 apenas fornece um representante normalizado explícito da classe residual.
+
+
+## 30.16. Levantamento integral da direção \(\eta_4\)
+
+A AH.7.438-C15 normaliza a unidade residual por uma unidade trivial do anel de grupo. Com
+\[
+F=F_3^{(4)},\qquad G=t^{-3}F,
+\]
+temos \(G\in\mathbb Z[C_{15}]^\times\), pois tanto \(F\) quanto \(t\) são unidades integrais. As avaliações já calculadas nas quatro componentes dão
+\[
+F(1)=1,\quad F(\zeta_3)=1,\quad
+F(\zeta_5)=\zeta_5^3,\quad
+F(\zeta_{15})=\zeta_{15}^3\eta_4.
+\]
+Multiplicando cada componente por \(\zeta_d^{-3}\), obtemos
+\[
+\boxed{(G(1),G(\zeta_3),G(\zeta_5),G(\zeta_{15}))
+=(1,1,1,\eta_4).}
+\]
+Portanto, a direção \(\eta_4\) possui um levantamento integral explícito com componentes triviais nos condutores 1, 3 e 5. A classe de \(G\) em \(\operatorname{Wh}(C_{15})\) coincide com a de \(F\), porque \(t^{-3}\) é uma unidade trivial no quociente de Whitehead.
+
+O resultado não constrói uma base integral completa de \(\operatorname{Wh}(C_{15})\): ainda faltam levantamentos controlados para as outras direções e a determinação do índice do reticulado global. A avaliação componente a componente não pode ser promovida a uma identificação integral geral sem essas verificações. A classe residual continua não trivial e de ordem infinita (AH.7.432), mas suas coordenadas integrais completas permanecem em aberto.

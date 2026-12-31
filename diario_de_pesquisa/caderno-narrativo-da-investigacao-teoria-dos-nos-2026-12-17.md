@@ -514,3 +514,10 @@ A etapa não fecha ainda o produto integral em \(H^2\), porque esse grupo conté
 A AH.7.472-C15 elimina uma das ambiguidades multiplicativas: nenhum gerador integral de \(H^1\), nem qualquer combinação linear deles, tem quadrado não nulo. O argumento passa pela redução módulo dois: a classe reduzida levanta a coeficientes módulo quatro, anulando \(Sq^1\); em grau um, essa operação é o próprio quadrado. A estrutura de \(H^2\), com torção apenas de expoente dois e parte livre, então elimina a possibilidade de um quadrado oculto em \(2H^2\).
 
 O produto cruzado entre os dois geradores ainda pode ter uma componente torsional que não é detectada pela projeção livre de AH.7.471. A investigação continua, portanto, sem declarar completo o anel integral.
+
+
+## 52. O Bockstein delimita a ambiguidade torsional (31/12/2026)
+
+A AH.7.473-C15 transforma a dúvida sobre a parcela torsional de \(x_1\smile x_2\) em uma tarefa concreta. O teorema dos coeficientes universais determina as dimensões dos grupos módulo dois e mostra que os subgrupos \(T_i\) aparecem como imagens dos Bocksteins. A redução de \(H^2\) integral é injetiva após quocientar por \(2H^2\), de modo que a componente torsional pode ser distinguida na cohomologia módulo dois.
+
+Ainda não calculamos o produto de cociclos \(\bar x_1\smile\bar x_2\). As dimensões e a exatidão não substituem essa multiplicação. A etapa seguinte precisa construir um modelo celular ou resolver explicitamente os cociclos do grupo cristalográfico.

@@ -147,3 +147,5 @@ A publicação acompanha o repositório científico e organiza uma possível obr
 **AH.7.480-C15 (31/12/2026):** o produto cup restringe-se a subgrupos abelianos de posto dois com avaliações M1 \(1\), M2 \(-2\), M3 \(2\). A etapa também corrige \(q=-1\) no modelo M3 da AH.479.
 
 **AH.7.481-C15 (31/12/2026):** na rede integral completa de vetores fixos, o funcional de restrição do cup tem coordenadas (0,1), (0,−2), (0,2) em M1, M2, M3. As imagens são \(\mathbb Z,2\mathbb Z,2\mathbb Z\); a componente torsional global permanece aberta.
+
+**AH.7.482-C15 (31/12/2026):** o funcional de restrição tem núcleo \(\mathbb Za_i\) nos três modelos e conúcleos \(0,\mathbb Z/2,\mathbb Z/2\). Esses conúcleos são invariantes da restrição, não automaticamente a torção global de \(H^2\).

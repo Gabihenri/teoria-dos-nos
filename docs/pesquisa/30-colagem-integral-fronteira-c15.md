@@ -363,7 +363,20 @@ Para cada um, a inversa do alvo ciclotômico também tem levantamento com coefic
 Este é um resultado construtivo: a obstrução aos levantamentos puros de \(\eta_2\) e \(u_5\) não impede combinações mistas. Não se conclui que o subreticulado seja maximal, nem que as classes correspondentes formem uma base de \(\operatorname{Wh}(C_{15})\). Ainda é necessário calcular relações módulo \(\pm t^j\), determinar o subgrupo completo de levantamentos e seu índice no grupo de Whitehead.
 
 
-## 30.24. Fechamento da imagem externa e da fronteira de Milnor
+## 30.24. Reticulado antigo transportado para a base integral corrigida
+
+A AH.7.443-C15 substituiu a família antiga \((\eta_2,\eta_4,u_5)\) pela base integral \((\xi_2,\xi_4,u_5)\), com \(\eta_2=\xi_2^2\) e \(\eta_4=\xi_4^2\). A condição da AH.7.441-C15 para levantamentos ajustados, \(c+2a\equiv0\pmod8\), transforma-se, na subfamília \(A=2a\), \(B=2b\), em
+\[
+A\equiv B\equiv0\pmod2,\qquad C+A\equiv0\pmod8.
+\]
+O subreticulado certificado na base corrigida é, portanto,
+\[
+L_{\rm even}=\langle(2,0,6),(0,2,0),(0,0,8)\rangle,
+\qquad [\mathbb Z^3:L_{\rm even}]=32.
+\]
+Os três geradores têm levantamentos unitários herdados das etapas AH.7.436, AH.7.440 e AH.7.441. Este é o índice do subreticulado correspondente à subfamília de expoentes pares nas direções \(\xi_2,\xi_4\), não o índice do reticulado completo na base corrigida. A AH.7.445-C15 completou a classificação das direções ímpares: o reticulado antigo (L_{\rm even}) tem índice 2 no reticulado completo (L_{\rm real}), de índice 16. Assim, o índice 32 aqui calculado é relativo à subfamília antiga, não à base real completa.
+
+## 30.25. Fechamento da imagem externa e da fronteira de Milnor
 
 A AH.7.444-C15 completa a inclusão superior que faltava na auditoria AH.7.431. Com a base real corrigida \((\xi_2,\xi_4,u_5)\) e \(\lambda=1-\zeta_{15}\), o grupo de unidades de \(\mathcal O_{15}\) é gerado por \(\mu_{30}\), essas três unidades reais e \(\lambda\). A compatibilidade em \(D=\mathbb F_{25}\) impõe
 \[
@@ -385,21 +398,7 @@ Como \(|K_1(C_0)|=160\), a fronteira externa tem imagem de ordem exatamente 2. O
 Este fechamento resolve a fronteira externa, mas não a classe residual de Whitehead. A construção de uma base integral de \(\operatorname{Wh}(C_{15})\), as coordenadas de \([F_3^{(4)}]^{-1}\) e a comparação dos multiplicadores continuam abertas.
 
 
-## 30.20. Reticulado transportado para a base integral corrigida
-
-A AH.7.443-C15 substituiu a família antiga \((\eta_2,\eta_4,u_5)\) pela base integral \((\xi_2,\xi_4,u_5)\), com \(\eta_2=\xi_2^2\) e \(\eta_4=\xi_4^2\). A condição da AH.7.441-C15 para levantamentos ajustados, \(c+2a\equiv0\pmod8\), transforma-se, na subfamília \(A=2a\), \(B=2b\), em
-\[
-A\equiv B\equiv0\pmod2,\qquad C+A\equiv0\pmod8.
-\]
-O subreticulado certificado na base corrigida é, portanto,
-\[
-L_{\rm even}=\langle(2,0,6),(0,2,0),(0,0,8)\rangle,
-\qquad [\mathbb Z^3:L_{\rm even}]=32.
-\]
-Os três geradores têm levantamentos unitários herdados das etapas AH.7.436, AH.7.440 e AH.7.441. Este é o índice do subreticulado correspondente à subfamília de expoentes pares nas direções \(\xi_2,\xi_4\), não o índice do reticulado completo na base corrigida. Os casos com expoente ímpar em qualquer dessas direções permanecem por classificar.
-
-
-## 30.25. Reticulado de levantamentos na base real integral corrigida
+## 30.26. Reticulado de levantamentos na base real integral corrigida
 
 A AH.7.445-C15 amplia a classificação da família antiga \((\eta_2,\eta_4,u_5)\) para a base integral real corrigida \((\xi_2,\xi_4,u_5)\). Como \(\xi_2^8=\eta_2^4\), \(\xi_4^2=\eta_4\) e \(u_5^8\) já têm levantamentos unitários, basta examinar \(128\) resíduos de expoentes e \(3600\) ajustes de raízes por resíduo: \(460800\) alvos.
 

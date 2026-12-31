@@ -56,7 +56,20 @@ assert sp.resultant(phi1, phi5, t) == 5
 assert sp.rem(phi15, phi3, t) == -5*t
 assert sp.resultant(phi3, phi15, t) == 5**2
 
-print("OK: C15 chain/unit, cyclotomic norms, and integral pullback checks")
+
+# Finite residue-field factorizations for the Milnor-square K1 terms.
+phi5_mod3 = sp.Poly(sp.cyclotomic_poly(5, t), t, modulus=3)
+phi3_mod5 = sp.Poly(sp.cyclotomic_poly(3, t), t, modulus=5)
+assert phi5_mod3.is_irreducible
+assert phi3_mod5.is_irreducible
+assert sp.factor_list(t**5 - 1, modulus=3)[1] == [
+    (t - 1, 1), (t**4 + t**3 + t**2 + t + 1, 1)
+]
+assert sp.factor_list(t**2 + t + 1, modulus=5)[1] == [
+    (t**2 + t + 1, 1)
+]
+
+print("OK: C15 pullback, finite residue-field factorization, and K1-order checks")
 print("Phi_3 component:", component_values[3])
 print("Phi_5 component:", component_values[5])
 print("Phi_15 component:", component_values[15])

@@ -1059,3 +1059,10 @@ O numerador é par; a identidade de cobordo implica \(\\delta b_\\chi=0\) em coc
 Para cada caráter \(\\chi\), o cociclo integral \(b_\\chi\) de AH.524 satisfaz a identidade cochain-level \(2b_\\chi=\\delta\\tilde\\chi\). Sua classe integral é, portanto, anulada por 2. A redução módulo dois é \(\\chi\\smile\\chi\). As avaliações nos ciclos UCT-Tor de AH.516 dão matrizes de posto 2 (M1), 1 (M2) e 1 (M3), com linhas não nulas. Como avaliações de cociclos em ciclos se anulam para cobordos, esses valores certificam não trivialidade e independência das classes detectadas.
 
 **Ressalva:** a conclusão vale para as classes detectadas pelos ciclos construídos; não prova que esses ciclos gerem todo \(H_2(\\Gamma;\\mathbb F_2)\), nem que as classes de Bockstein gerem todo \(H^2\). A identificação dos representantes associados às demais direções de Cartan–Leray permanece em aberto. A classe de Whitehead em C15 continua não determinada. Verificador: \`verificadores/ah7525_c15_bockstein_class_independence.py\`.
+
+
+## 30.93. UCT cohomológica e saturação do termo Ext (AH.7.526-C15)
+
+A sequência exata curta \(0\\to\\operatorname{Ext}(H_1(X;\\mathbb Z),\\mathbb F_2)\\to H^2(X;\\mathbb F_2)\\to\\operatorname{Hom}(H_2(X;\\mathbb Z),\\mathbb F_2)\\to0\) decompõe as dimensões: M1 tem Ext de dimensão 2 e Hom de dimensão 4; M2/M3 têm Ext de dimensão 1 e Hom de dimensão 3. Os postos de Bockstein certificados em AH.525 (2,1,1) saturam a parcela Ext. Portanto, o quociente restante de \(H^2\) tem dimensões 4,3,3 e corresponde pela UCT à parcela Hom.
+
+**Ressalva:** ainda não foram construídos cociclos bar explícitos para uma base desse quociente Hom, nem identificados representantes de Cartan–Leray com cada funcional. A classe de Whitehead em C15 continua não determinada. Verificador: \`verificadores/ah7526_c15_cohomology_uct_bockstein_exact_sequence.py\`.

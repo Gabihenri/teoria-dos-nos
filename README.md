@@ -214,3 +214,6 @@ A publicação acompanha o repositório científico e organiza uma possível obr
 
 
 **AH.7.506-C15 (31/12/2026):** levantamento explícito da holonomia para Spin(4) nos três modelos; w₂=0. As formas de interseção são pares e, por unimodularidade indefinida de posto dois, hiperbólicas. Número de estruturas spin: M1=16; M2=M3=8. Verificador: verificadores/ah7506_c15_spin_lifts.py.
+
+
+**AH.7.507-C15 (31/12/2026):** as estruturas spin formam torsor sob H¹(M;F₂), com dimensões 4,3,3 e contagens 16,8,8. Caracteres λ(a)=1 constroem levantamentos; diferenças entre levantamentos são caracteres μ(a)=0. Invariantes quadráticos adicionais permanecem abertos. Verificador: verificadores/ah7507_c15_spin_torsor.py.

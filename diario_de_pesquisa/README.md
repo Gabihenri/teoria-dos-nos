@@ -1235,3 +1235,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa AH.7.478-C15 — filtração de Cartan–Leray em grau dois — 31/12/2026](etapa-583cz3ah7-478-c15-cl-filtration-degree2-2026-12-31.md) — sequência exata e ambiguidade de levantamento na filtração de grau dois.
 
 - [Etapa AH.7.479-C15 — restrição ao subgrupo afim cíclico — 31/12/2026](etapa-583cz3ah7-479-c15-affine-subgroup-restriction-2026-12-31.md) — cálculo da restrição do cup ao subgrupo gerado por \(g\).
+
+- [Etapa AH.7.480-C15 — restrição do produto cup a subgrupo de posto dois — 31/12/2026](etapa-583cz3ah7-480-c15-rank2-subgroup-cup-2026-12-31.md) — cálculo determinantal em subgrupos abelianos de posto dois.

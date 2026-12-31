@@ -20,3 +20,5 @@ Simulações fornecem evidência e ajudam a encontrar padrões ou contraexemplos
 - `determinante_bass_c7.py`: verifica identidades exatas das normas relativas das duas unidades de Bass em `Z[a]/(f)` e calcula determinantes de reticulados; não calcula `SK1` nem o índice global em `Wh(C7)`.
 
 - `quadrado_milnor_c7.py`: verifica aumentos e congruências residuais das duas unidades de Bass e a estrutura de `F_7^*`; não calcula `K_1(O)`, `SK_1(O)` nem o índice em `Wh(C7)`.
+
+- `indice_whitehead_bass_c7.py`: verifica a condição residual em `F_7`, a base do sub-reticulado compatível e o índice 6 das duas unidades de Bass, assumindo os teoremas de K-teoria citados no capítulo 29.

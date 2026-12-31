@@ -458,3 +458,9 @@ A checagem das redes integrais mostra que a aplicação é bem definida nos quoc
 A AH.7.463-C15 levou a contração com a classe de extensão ao terceiro grau exterior. O cálculo integral encontrou \(E_2^{0,3}\cong\mathbb Z^2\) nas três variedades, mas os alvos são diferentes: \(M_1\) possui \(E_2^{2,2}\cong(\mathbb Z/2)^2\), enquanto os alvos de \(M_2\) e \(M_3\) são nulos.
 
 Em \(M_1\), uma das duas classes invariantes contrai para uma classe não nula de ordem dois, enquanto a outra tem contração zero. O diferencial tem, portanto, imagem \(\mathbb Z/2\) e núcleo de índice dois. Em \(M_2\) e \(M_3\), ele se anula por ausência de alvo. A página \(E_3\) conserva uma classe de torção em \(E_3^{2,2}\) somente no primeiro modelo. O resultado ainda é parcial: a sequência espectral precisa ser acompanhada até a estabilização e suas extensões aditivas resolvidas.
+
+## 43. A transgressão seguinte é injetiva nos três modelos (31/12/2026)
+
+Na AH.7.464-C15, a investigação passou da transgressão de invariantes de grau três para a cohomologia de grupo em grau um com coeficientes em \(\Lambda^3T^*\). A contração com a classe de extensão produziu uma aplicação bem definida e injetiva em todos os três modelos.
+
+O resultado comum é o desaparecimento de \(E_3^{1,3}\). Os cokernels, porém, não são iguais: \(M_1\) conserva \((\mathbb Z/2)^2\) em \(E_3^{3,2}\), ao passo que \(M_2\) e \(M_3\) conservam cada um uma cópia de \(\mathbb Z/2\). A comparação reforça a necessidade de acompanhar as classes torsionais por bidegrau, sem confundir a página \(E_3\) com a cohomologia integral final. A estabilização e as extensões aditivas permanecem por resolver.

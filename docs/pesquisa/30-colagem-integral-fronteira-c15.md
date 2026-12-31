@@ -917,3 +917,14 @@ H^1(M_i;\mathbb F_2)/\operatorname{im}H^1(M_i;\mathbb Z)\otimes\mathbb F_2
 \longrightarrow H^2(M_i;\mathbb F_2),\quad [u]\mapsto u^2
 \]
 é bem definido e injetivo. As dimensões do domínio e os postos são 2 em M1 e 1 em M2/M3. Portanto, as classes adicionais não integrais são detectadas por seus quadrados. Isso não determina produtos mistos \(u v\) entre classes adicionais distintas, pois em característica dois \((u+v)^2=u^2+v^2\). Verificador: \`verificadores/ah7512_c15_extra_h1_squares.py\`.
+
+
+## 30.80. Produtos mistos das classes adicionais: polarização e Cartan (AH.7.513-C15)
+
+Seja \(W_i=H^1(M_i;\mathbb F_2)/\operatorname{im}(H^1(M_i;\mathbb Z)\otimes\mathbb F_2)\). Temos \(\dim W_1=2\) e \(\dim W_2=\dim W_3=1\). Em característica dois, o produto de classes de grau um é simétrico, e \((u+v)^2=u^2+v^2\); portanto, os quadrados determinados em AH.512 não determinam produtos mistos. Há um único par de geradores distintos em M1, cujo produto \(u_1u_2\) permanece desconhecido; em M2/M3 não há pares distintos no quociente \(W_i\).
+
+A fórmula de Cartan impõe
+\[
+Sq^1(u_1u_2)=u_1^2u_2+u_1u_2^2.
+\]
+Isso restringe o Bockstein do produto misto, mas não determina sua classe em \(H^2(M_1;\mathbb F_2)\), pois os produtos de grau três do lado direito ainda não foram calculados. Também permanecem sem cálculo os produtos entre classes adicionais e reduções integrais. Verificador: \`verificadores/ah7513_c15_mixed_extra_h1_constraints.py\`.

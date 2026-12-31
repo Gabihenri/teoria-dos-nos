@@ -16,7 +16,7 @@ E^2_{0,2}=H_0(C_2;\Lambda^2L)
 \]
 Aqui \(u\in\ker(I+H)\). A fórmula é bem definida no quociente: se \(u\) muda por \((H-I)v\), então
 \[
-a\wedge(H-I)v=(I-\Lambda^2H)(a\wedge v)
+a\wedge(H-I)v=(\Lambda^2H-I)(a\wedge v)=-(I-\Lambda^2H)(a\wedge v)
 \]
 porque \(Ha=a\). Além disso, \(Hu=-u\), de modo que \(a\wedge u\) representa uma classe de ordem no máximo dois nos coinvariantes.
 
@@ -34,7 +34,7 @@ B_3=\begin{pmatrix}
 -1&0\\0&0\\0&0\\0&1\\-3&-2\\0&0
 \end{pmatrix}.
 \]
-A verificação integral confirma \( (I-\Lambda^2H_i)B_iQ_i=0\), portanto os mapas descem ao grupo \(E^2_{2,1}\).
+A verificação integral confirma que (B_iQ_i) pertence à imagem de (I-Lambda^2H_i): explicitamente, (B_iQ_i=-(I-Lambda^2H_i)X_i), onde a coluna (j) de (X_i) é (a_iwedge e_j). Assim, o mapa desce ao grupo (E^2_{2,1}).
 
 ## 3. Cokernels
 

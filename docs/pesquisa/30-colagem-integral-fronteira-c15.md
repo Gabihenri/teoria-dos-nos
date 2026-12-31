@@ -660,3 +660,8 @@ A filtração da sequência espectral, após as diferenciais homologadas nas AH.
 \xrightarrow{\mathrm{res}}\mathbb Z^2\longrightarrow0,
 \]
 com \(T_1=(\mathbb Z/2)^2\) e \(T_2=T_3=\mathbb Z/2\). A sequência cinde abstratamente porque o quociente é livre, mas não possui cisão canônica determinada pelos dados associados graduados. Portanto, conhecer a projeção livre primitiva de \(x_1\smile x_2\) não determina seu levantamento torsional. A etapa explicita a ambiguidade que o cálculo celular deverá resolver. Verificador: \`verificadores/ah7478_c15_cl_filtration_degree2.py\`.
+
+
+## 30.47. Restrição ao subgrupo afim cíclico (AH.7.479-C15)
+
+O gerador afim \(g\) satisfaz \(g^2=T(a_i)\), de modo que \(\langle g,T(a_i)\rangle=\langle g\rangle\cong\mathbb Z\), e não \(\mathbb Z^2\). Para os representantes de \(H^1\) usados em AH.476, os valores são \(p=x(a_i)/2,q=y(a_i)/2\): M1 \((1,0)\), M2 e M3 \((0,1)\). Assim, uma das duas homomorfias se anula no subgrupo cíclico e o produto cup restringe-se a zero. Independentemente disso, \(H^2(\mathbb Z;\mathbb Z)=0\). O cálculo confirma que a relação afim isolada não detecta a componente torsional global. Verificador: \`verificadores/ah7479_c15_affine_subgroup_restriction.py\`.

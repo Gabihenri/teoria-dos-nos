@@ -196,3 +196,6 @@ A publicação acompanha o repositório científico e organiza uma possível obr
 
 
 **AH.7.501-C15 (31/12/2026):** cadeias bar explícitas representam a contribuição Tor de H₂(M;F₂), com fronteira 2z. Avaliações do cociclo cup: M1 (0,3), M2 (0), M3 (-24), todas pares. A componente torsional integral de x₁∪x₂ é nula nos três modelos; a projeção livre permanece a de AH.471. Verificador: verificadores/ah7501_c15_tor_bar_cup.py.
+
+
+**AH.7.501-C15 (31/12/2026):** cadeias bar explícitas representam a contribuição Tor de H₂(M;F₂), com fronteira 2z. Avaliações do cociclo cup: M1 (0,3), M2 (0), M3 (-24), com paridades (0,1), (0), (0). A componente torsional integral de x₁∪x₂ é não nula em M1 e nula em M2/M3. A primeira CI detectou uma asserção de paridade incorreta; o verificador e a conclusão foram corrigidos. Verificador: verificadores/ah7501_c15_tor_bar_cup.py.

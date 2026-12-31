@@ -259,3 +259,12 @@ A enumeração encontrou quatro resíduos: (0,0), (1,6), (2,4) e (3,2). O padrã
 A novidade metodológica é que os resíduos (1,6) e (3,2), ausentes no levantamento normalizado sem torção, passam a admitir levantamentos após uma mudança de sinal apenas no componente de condutor 15. Os quatro representantes canônicos e seus inversos foram multiplicados exatamente no anel Z[C₁₅], confirmando que são unidades.
 
 O resultado ainda não identifica a rede com a imagem completa de K₁ nem fornece coordenadas integrais da classe residual em Wh(C₁₅). A etapa seguinte deverá levar essa classificação às colagens internas de Milnor e à comparação com os mapas de K-grupos.
+
+
+## 24. O reticulado misto atravessa a colagem interna, mas não amplia a imagem externa (31/12/2026)
+
+A AH.7.442-C15 conectou o reticulado ajustado da etapa anterior ao pullback de Milnor que define o bloco B. Para cada expoente admissível, a unidade (V=(-1)^a\eta_2^a\eta_4^b u_5^c) reduz a 1 em (D=\mathbb F_{25}). Isso permite pareá-la com a unidade 1 na componente de condutor 3, produzindo uma unidade real do pullback interno.
+
+Na redução externa, o mesmo elemento também se torna 1 em (\mathbb F_{81}). Os ajustes por raízes da unidade deixam apenas o subgrupo (H_\mu=\langle(-1,-1),(1,x)\rangle), de ordem 10. A etapa 422 já havia mostrado que esse mesmo subgrupo é levantado pelas unidades −1 e t do bloco A. Assim, o reticulado ajustado é compatível com a colagem interna, mas sua contribuição conhecida não aumenta a imagem externa de \(\Delta\).
+
+A conclusão evita um salto indevido: ainda não conhecemos a imagem completa de (K_1(B)). É necessário controlar as demais unidades de \(\mathbb Z[\zeta_{15}]\) e suas reduções simultâneas em \(\mathbb F_{25}\) e \(\mathbb F_{81}\). O resultado atual é uma descrição exata de um subgrupo, não o fechamento da fronteira.

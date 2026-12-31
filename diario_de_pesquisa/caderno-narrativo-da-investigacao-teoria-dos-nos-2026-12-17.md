@@ -328,3 +328,20 @@ A AH.7.448-C15 interpreta a diferença algébrica das torções. As quatro autoe
 ## 23. Da experiência C15 à contagem geral de órbitas (31/12/2026)
 
 A AH.7.449 separa o que é aritmético do que é topológico. Para qualquer ordem ímpar n, cada fator primo-potência oferece duas raízes locais de a²=1; o teorema chinês dos restos combina as escolhas. A inversão global identifica cada configuração de sinais com a oposta, produzindo 2^(ω(n)−1) órbitas. Em C15, ω(15)=2 e surgem exatamente duas órbitas, como já calculado. Mas a contagem não diz se suas torções serão diferentes em outro n. Essa distinção deve ser calculada e demonstrada caso a caso, começando pelo candidato C21.
+
+
+## 29. A ação de \(C_{15}\) explica o cancelamento da torção (31/12/2026)
+
+A AH.7.449-C15 calculou a ação do automorfismo \(t\mapsto t^4\) sobre a base integral de Whitehead. A matriz
+\[
+M_4=
+\begin{pmatrix}
+-1&0&0&0\\
+0&-1&0&0\\
+2&0&1&0\\
+0&3&0&1
+\end{pmatrix}
+\]
+é involutiva e envia \(\tau_4=(0,-2,0,3)\) em \(-\tau_4\). Isso explica como a classe de homotopia do multiplicador 4 pode ter ordem dois e, ainda assim, possuir torção de ordem infinita: na composição, a segunda parcela é transportada pela ação e cancela a primeira.
+
+A identidade de cociclo \(\tau_{gh}=\tau_g+M_g\tau_h\) foi verificada exatamente para todos os 16 pares do grupo \(\{1,4,11,14\}\). O resultado conecta a classificação das autoequivalências, a base integral e a estrutura algébrica da ação no grupo de Whitehead.

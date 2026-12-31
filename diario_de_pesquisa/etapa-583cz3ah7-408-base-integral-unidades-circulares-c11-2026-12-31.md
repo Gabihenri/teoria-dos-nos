@@ -22,7 +22,7 @@ onde os expoentes \(1/2\) são interpretados módulo 11 (isto é, \(1/2\equiv6\p
 
 Com \(\alpha_k=\zeta^k+\zeta^{-k}\), identidades exatas em \(\mathbb Z[\zeta]\) dão:
 \[
-\alpha_1=-\varepsilon_2\varepsilon_4^{-1},
+\alpha_1=\varepsilon_2^{-1}\varepsilon_4,
 \]
 \[
 \alpha_2=-\varepsilon_3\varepsilon_4^{-1},

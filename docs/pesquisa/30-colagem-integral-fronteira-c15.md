@@ -70,11 +70,11 @@ O alvo tem ordem 160. Portanto,
 
 ## 30.5. O elemento não nulo da fronteira
 
-A etapa AH.7.429 escolheu
+A etapa AH.7.429 propôs
 \[
 u=(1,1-x)\in\mathbb F_3^\times\times\mathbb F_{81}^\times.
 \]
-Como \(1-x\) tem ordem 80 e não pertence a \(\langle y\rangle\), esse elemento representa o coset não trivial do quociente
+Se a inclusão superior \(\operatorname{im}\Delta\subseteq\mathbb F_3^\times\times\langle y\rangle\) for completada, como proposto em AH.7.428, então \(1-x\) representa o coset não trivial do quociente
 \[
 C_0^\times/\operatorname{im}\Delta\cong C_2.
 \]
@@ -118,7 +118,7 @@ Os registros técnicos e seus limites prevalecem sobre esta síntese editorial.
 
 ## 30.9. Compatibilidade das raízes da unidade e imagem combinada
 
-A etapa AH.7.430 isolou a contribuição das unidades circulares reais compatíveis, cuja imagem tem ordem 16. A etapa AH.7.431 completou o pareamento da parte de raízes da unidade: \(\zeta_{15}\mapsto s\) em \(\mathbb F_{25}\) pode ser pareada com \(s\in\mu_6\), e \(\zeta_{15}\mapsto x=y^{32}\) em \(\mathbb F_{81}\). Assim, todo elemento de \(\mu_{30}\) é compatível, e sua imagem é gerada por \((1,y^{32})\) e \((-1,-1)\).
+A etapa AH.7.430 isolou a contribuição das unidades circulares reais compatíveis. A auditoria de continuidade corrigiu as reduções: essa imagem tem ordem 8, não 16. A etapa AH.7.431 completou o pareamento da parte de raízes da unidade: \(\zeta_{15}\mapsto s\) em \(\mathbb F_{25}\) pode ser pareada com \(s\in\mu_6\), e \(\zeta_{15}\mapsto x=y^{32}\) em \(\mathbb F_{81}\). Assim, todo elemento de \(\mu_{30}\) é compatível, e sua imagem é gerada por \((1,y^{32})\) e \((-1,-1)\).
 
 Com os geradores da parte real compatível \((-1,y^{30})\) e \((1,y^5)\), as potências \(y^{30},y^5,y^{32},y^{20}\) geram \(\langle y\rangle\), pois \(\gcd(40,30,5,32,20)=1\). Também se obtém separadamente o fator \(\mathbb F_3^\times\). A imagem combinada tem, portanto, ordem 80 e coincide com o subgrupo já determinado na AH.7.428. Esta seção esclarece a diferença entre a imagem da parte real (16) e a imagem combinada (80), sem alterar o resultado anterior.
 

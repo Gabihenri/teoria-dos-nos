@@ -1,0 +1,23 @@
+name: Verify AH.7.504 associativity cup constraints
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "verificadores/ah7504_c15_h1_cup_z_vanish.py"
+      - ".github/workflows/verify-stage583cz3ah7-504-c15.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  h1-cup-z:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Verify associativity and graded-commutativity constraints
+        run: python verificadores/ah7504_c15_h1_cup_z_vanish.py

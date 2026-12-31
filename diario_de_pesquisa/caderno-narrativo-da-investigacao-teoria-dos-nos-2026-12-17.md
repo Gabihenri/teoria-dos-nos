@@ -397,3 +397,12 @@ A AH.7.454-C15 responde à pergunta que ficou aberta na etapa anterior: as três
 O argumento usa o reticulado característico de translações \(T\cong\mathbb Z^4\). Para a involução de holonomia \(H\), comparamos os reticulados de vetores fixos e anti-fixos. O índice \([T:T^++T^-]\) vale 1, 2 e 6 nos três casos. Como um isomorfismo dos grupos de Bieberbach preservaria o subgrupo de translações e conjugaria integralmente as ações de holonomia, esses índices distintos impedem qualquer isomorfismo entre os grupos.
 
 A abelianização também separa a primeira extensão das outras duas, mas não separa o segundo e o terceiro casos; o índice integral de holonomia conclui a distinção. Portanto, as três extensões dão três variedades compactas planas não difeomorfas. A classificação afim completa e qualquer relação com o espaço lens \(L(15,1)\) continuam questões abertas.
+
+
+## 34. A topologia integral das três variedades planas (31/12/2026)
+
+A AH.7.455-C15 mostrou que as três variedades compactas planas associadas aos grupos de Bieberbach não isomorfos são orientáveis e têm os mesmos números de Betti: \((1,2,2,2,1)\). O cálculo vem da ação da holonomia efetiva sobre as potências exteriores do reticulado de translações. A característica de Euler é zero.
+
+A homologia integral distingue a primeira variedade das outras duas: a primeira tem torção \((\mathbb Z/2)^2\) em \(H_1\) e \(H_2\), enquanto as outras têm \(\mathbb Z/2\). As variedades segunda e terceira não são separadas por esses grupos de homologia; a distinção anterior por índice integral de holonomia continua necessária.
+
+A dualidade de Poincaré e o teorema dos coeficientes universais determinam os grupos de homologia e cohomologia, mas não os produtos cup. O anel de cohomologia integral, as classes características e as estruturas afins permanecem questões em aberto. Não foi estabelecida relação com o espaço lens \(L(15,1)\).

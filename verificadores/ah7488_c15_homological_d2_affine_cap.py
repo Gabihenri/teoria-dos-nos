@@ -73,8 +73,10 @@ def main():
         B=tuple(tuple(wedge(a,tuple(K[i][j] for i in range(4)))[r]
                       for j in range(2)) for r in range(6))
         assert smith(R)==d["coinv_snf"]
-        # The map is well-defined on ker(I+H)/im(H-I): R B Q = 0.
-        assert mm(mm(R,B),Q)==tuple(tuple(0 for _ in range(4)) for _ in range(6))
+        # The map is well-defined modulo im(R): BQ = -R*(a wedge e_j).
+        X=tuple(tuple(-wedge(a,tuple(1 if k==j else 0 for k in range(4)))[i]
+                       for j in range(4)) for i in range(6))
+        assert mm(R,X)==mm(B,Q)
         C=tuple(tuple(R[i][j] for j in range(6))+tuple(B[i][j] for j in range(2))
                 for i in range(6))
         quotient_snf=smith(C)

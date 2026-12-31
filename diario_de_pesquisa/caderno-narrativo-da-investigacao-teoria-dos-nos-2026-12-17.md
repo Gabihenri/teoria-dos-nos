@@ -605,3 +605,8 @@ A AH.488 identifica a diferencial \(d_2\) como cap com a classe de extensão afi
 A AH.489 calculou os quocientes que surgiriam se d₂:E²₃,₀→E²₁,₁ enviasse o gerador à classe afim. A identificação da diferencial, porém, não foi demonstrada em nível de cadeias e parece produzir uma discrepância com a dualidade integral de Poincaré. A etapa foi reclassificada como condicional: não se afirma que E³₃,₀=0, nem que d₃ desaparece. A próxima auditoria deve resolver a discrepância antes de avançar.
 
 A AH.489 usa a classe afim não nula para calcular \(d_2:E^2_{3,0}\to E^2_{1,1}\). Como o gerador de \(H_3(C_2;\mathbb Z)\cong\mathbb Z/2\) vai à classe de extensão, a aplicação é injetiva. Isso força \(E^3_{3,0}=0\), portanto não há \(d_3\) entrando em \(E^3_{0,2}\). O termo \(E^\infty_{0,2}\) fica estabilizado. A reconstrução total de \(H_2\) ainda tem uma extensão não resolvida em M1; M2/M3 não têm esse quociente adicional.
+
+
+## 68. A dualidade restringe a filtragem homológica (31/12/2026)
+
+A AH.490 confronta a sequência espectral com a dualidade integral de Poincaré. A torção de \(H_2\) precisa coincidir com a de \(H^2\), que pelo teorema dos coeficientes universais coincide com a torção de \(H_1\). O termo \(E^3_{0,2}\) já contém a ordem torsional exigida nos três modelos. Portanto, uma diferencial posterior não pode reduzi-la, e o quociente \(E^\infty_{1,1}\) não pode acrescentar torção. Em M1, isso contradiz a hipótese não demonstrada de AH.489 se ela deixar uma classe adicional de ordem dois. A etapa não calcula os mapas espectrais; estabelece restrições necessárias para a auditoria por cadeias.

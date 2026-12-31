@@ -151,3 +151,5 @@ A publicação acompanha o repositório científico e organiza uma possível obr
 **AH.7.482-C15 (31/12/2026):** o funcional de restrição tem núcleo \(\mathbb Za_i\) nos três modelos e conúcleos \(0,\mathbb Z/2,\mathbb Z/2\). Esses conúcleos são invariantes da restrição, não automaticamente a torção global de \(H^2\).
 
 **AH.7.483-C15 (31/12/2026):** toda restrição de \(H^2(M_i;\mathbb Z)\) a subgrupos \(\mathbb Z^2\) tem alvo livre \(\mathbb Z\) e anula a torção. Os ideais \(\mathbb Z,2\mathbb Z,2\mathbb Z\) não determinam a componente torsional global.
+
+**AH.7.484-C15 (31/12/2026):** o cociclo global foi avaliado em 11 ciclos bar de relações por modelo (comutadores, conjugações e relação quadrática). Os valores são exatos; ainda não são coordenadas em \(H^2\), pois falta determinar relações de 3-cadeias.

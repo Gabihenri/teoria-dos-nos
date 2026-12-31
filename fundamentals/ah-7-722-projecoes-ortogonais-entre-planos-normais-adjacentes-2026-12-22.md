@@ -64,4 +64,4 @@ Não foi construído tubo PL, não foi provada isotopia ambiente R1 e G2 permane
 
 ## CI
 
-Pendente de execução e inspeção dos logs.
+CI Verify oriented tangle transcription, execução 51214721802, job 158189792882: 224 testes, OK, success.

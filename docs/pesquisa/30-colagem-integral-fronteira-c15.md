@@ -872,3 +872,10 @@ Assim \(H^1(M_i;\mathbb F_2)\) tem dimensão 4 em M1 e 3 em M2/M3. Já os levant
 A enumeração exata dá 8 caracteres \(\lambda\) e 8 caracteres \(\mu\) em M1; 4 e 4 em M2/M3. Incluindo o sinal de \(g\), há 16, 8 e 8 estruturas spin. A adição de \(H^1(M_i;\mathbb F_2)\) atua livre e transitivamente nesse conjunto. Portanto, o conjunto das estruturas spin é um torsor, sem origem canônica.
 
 Não foram calculados invariantes quadráticos adicionais associados às estruturas spin. Verificador: \`verificadores/ah7507_c15_spin_torsor.py\`.
+
+
+## 30.75. Postos de \(Sq^1\) determinados pelo Bockstein (AH.7.508-C15)
+
+Para a sequência \(0\to\mathbb Z\xrightarrow{2}\mathbb Z\to\mathbb F_2\to0\), vale \(Sq^1=\rho_2\beta\). Pelos Bocksteins da AH.473, as imagens de \(\beta:H^1(F_2)\to H^2(\mathbb Z)\) e \(\beta:H^2(F_2)\to H^3(\mathbb Z)\) são as 2-torções dos grupos de chegada. A redução módulo dois é injetiva nessas subtorções, logo ambos os \(Sq^1\) têm posto \(r_i\), com \(r_1=2\), \(r_2=r_3=1\).
+
+Assim, \(Sq^1:H^1\to H^2\) tem núcleos de dimensão 2 em todos os modelos; \(Sq^1:H^2\to H^3\) tem núcleos de dimensões 4, 3 e 3. O primeiro núcleo coincide com a imagem de \(H^1(\mathbb Z)\to H^1(\mathbb F_2)\), de dimensão dois. O cálculo não determina matrizes em bases explícitas, \(Sq^2\), nem o anel cup completo módulo dois. Verificador: \`verificadores/ah7508_c15_sq1_bockstein.py\`.

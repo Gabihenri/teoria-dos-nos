@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Exact torsion test and Bieberbach reduction for the C15 H2 extensions."""
 from itertools import product
+from fractions import Fraction
 
 M = (
     (-1, 0, 0, 0),
@@ -41,11 +42,11 @@ def is_even_vector(v):
 
 
 def rank_over_q(a):
-    a = [list(map(float, row)) for row in a]
+    a = [[Fraction(x) for x in row] for row in a]
     rows, cols = len(a), len(a[0])
     r = 0
     for c in range(cols):
-        pivot = next((i for i in range(r, rows) if abs(a[i][c]) > 1e-9), None)
+        pivot = next((i for i in range(r, rows) if a[i][c] != 0), None)
         if pivot is None:
             continue
         a[r], a[pivot] = a[pivot], a[r]
@@ -91,9 +92,9 @@ def main():
     examples = {
         "0011": (
             ((-1, 0, 0, 0),
-             (0, -1, 0, 6),
+             (0, -1, 0, 0),
              (2, 0, 1, 0),
-             (0, 0, 0, 1)),
+             (0, 6, 0, 1)),
             # Basis (e1,e2,e3,S), with e4=2S.
         ),
         "1101": (

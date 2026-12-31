@@ -1,0 +1,23 @@
+name: Verify AH.7.495 index-two overlattice
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "verificadores/ah7495_c15_index_two_overlattice.py"
+      - ".github/workflows/verify-stage583cz3ah7-495-c15.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  index-two-overlattice:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Verify normal form of free-coupled extensions
+        run: python verificadores/ah7495_c15_index_two_overlattice.py

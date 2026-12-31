@@ -712,3 +712,8 @@ A AH.509 usa a fórmula de Wu: como os três modelos são orientáveis e spin, \
 ## 88. As relações de Adem deixam apenas \(Sq^1\) potencialmente não nula (31/12/2026)
 
 A AH.510 combina \(Sq^2=0\) com as relações \(Sq^1Sq^1=0\) e \(Sq^1Sq^2=Sq^3\). Assim \(Sq^3=0\); as operações de índice quatro ou maior desaparecem por instabilidade e dimensão. A única operação positiva que pode continuar não nula é \(Sq^1\), já controlada em posto pelo Bockstein. Isso ainda não reconstrói o anel cup módulo dois.
+
+
+## 89. O produto integral sobrevive à redução módulo dois (31/12/2026)
+
+A AH.511 reduz as coordenadas do produto \(x_1x_2\) já determinado integralmente. A classe \(\bar x_1\bar x_2\) é não nula nos três modelos por sua coordenada livre \((1,0)\); em M1 conserva também a componente reduzida da torção integral. O cálculo não alcança os produtos com as classes de \(H^1(\mathbb F_2)\) que não possuem levantamento integral, de modo que o anel módulo dois continua incompleto.

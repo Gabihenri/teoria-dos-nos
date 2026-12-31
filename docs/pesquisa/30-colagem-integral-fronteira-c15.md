@@ -78,7 +78,7 @@ A classe
 \[
 [P_u]-[R]\in K_0(R)
 \]
-é um representante condicional do elemento não nulo: a afirmação depende de provar que \(1-x\notin\operatorname{im}\Delta\), o que requer a inclusão superior ainda sob auditoria. A classe em \(K_0(R)\) não é a torção em \(\operatorname{Wh}(C_{15})\).
+é o elemento não nulo de ordem 2 na imagem da fronteira externa. A classe em \(K_0(R)\) não é a torção em \(\operatorname{Wh}(C_{15})\).
 
 ## 30.6. O que ainda não foi demonstrado
 

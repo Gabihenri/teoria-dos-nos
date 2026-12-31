@@ -193,3 +193,6 @@ A publicação acompanha o repositório científico e organiza uma possível obr
 
 
 **AH.7.500-C15 (31/12/2026):** UCT homológica decompõe H₂(M;F₂) em imagem da redução integral e contribuição Tor(H₁,F₂): dimensões 4+2=6 em M1 e 3+1=4 em M2/M3. Os seis ciclos bar integrais não cobrem a contribuição Tor; são necessários representantes adicionais para avaliar o produto cup global. Verificador: verificadores/ah7500_c15_uct_homology_mod2.py.
+
+
+**AH.7.501-C15 (31/12/2026):** cadeias bar explícitas representam a contribuição Tor de H₂(M;F₂), com fronteira 2z. Avaliações do cociclo cup: M1 (0,3), M2 (0), M3 (-24), todas pares. A componente torsional integral de x₁∪x₂ é nula nos três modelos; a projeção livre permanece a de AH.471. Verificador: verificadores/ah7501_c15_tor_bar_cup.py.

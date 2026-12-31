@@ -91,3 +91,8 @@ Atualiza o capítulo 30 com a identificação da componente de condutor 15 da un
 - Definições e unidades \(\eta_a\): AH.7.430 e AH.7.434.
 - Base integral de \(E(K^+)/\{\pm1\}\): AH.7.436.
 - Unidade residual e avaliações ciclotômicas: AH.7.405–406 e AH.7.433.
+
+
+## Nota de correção das coordenadas reais — AH.7.443-C15
+
+A unidade real (\eta_4) não é um elemento primitivo da base integral de unidades reais: (\eta_4=\xi_4^2). Na base corrigida ((\xi_2,\xi_4,u_5)), sua coordenada é ((0,2,0)), não ((0,1,0)). A fatoração integral (F_3^{(4)}=t^3(\eta_4-N)) permanece exata; apenas a interpretação da coordenada no grupo real é corrigida. Isso não fornece, por si só, coordenadas em (\operatorname{Wh}(C_{15})).

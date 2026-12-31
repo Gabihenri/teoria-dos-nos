@@ -286,3 +286,8 @@ A AH.7.444-C15 completou a classificação da imagem externa de K₁. A correç�
 A inclusão inversa já tinha representantes concretos: 1+t e −1 produzem (2,y) e (2,−1), que geram F₃××⟨y⟩, de ordem 80. A nova inclusão superior prova que não há elementos adicionais. Portanto a imagem de Δ tem ordem 80 e a fronteira externa tem imagem C₂.
 
 O módulo de colagem P_(1,1−x) é, assim, o representante efetivo do elemento não nulo em K₀(R). Mas este resultado não deve ser confundido com a torção residual em Wh(C₁₅): são classes em grupos K diferentes, e as coordenadas integrais da torção de Whitehead continuam por construir.
+
+
+## 20. Corrigir a régua antes de medir o reticulado (31/12/2026)
+
+A auditoria AH.7.443-C15 mostrou que as unidades η₂ e η₄ usadas nos primeiros cálculos eram quadrados de geradores reais primitivos: η₂=ξ₂² e η₄=ξ₄². Por isso, a etapa AH.7.445-C15 reescreveu o resultado da classificação com raízes da unidade na base correta (ξ₂,ξ₄,u₅). A condição antiga c+2a≡0 (mod 8), quando A=2a e B=2b, torna-se C+A≡0 (mod 8), com A e B pares. O subreticulado assim certificado tem índice 32 na rede integral corrigida. O ponto editorial essencial é não chamar esse índice de índice total: os casos com expoentes ímpares de ξ₂ ou ξ₄ ainda não foram classificados.

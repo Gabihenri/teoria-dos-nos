@@ -9,7 +9,7 @@ A teoria algébrica de \(K\)-grupos fornece uma linguagem para estudar como mód
 
 O caso de ordem 15 é o primeiro caso composto que surge nesta família depois dos exemplos de ordem prima. Ele exige cuidado adicional: a decomposição racional do anel de grupo em componentes ciclotômicas não é uma decomposição integral em produto direto. As congruências de colagem são parte essencial do problema.
 
-Este capítulo organiza o percurso das etapas AH.7.405–446-C15 e as auditorias de continuidade subsequentes. Não afirma originalidade, prioridade ou completude da literatura; é uma exposição encadeada dos cálculos documentados e das questões que ainda precisam ser resolvidas.
+Este capítulo organiza o percurso das etapas AH.7.405–449-C15 e as auditorias de continuidade subsequentes. Não afirma originalidade, prioridade ou completude da literatura; é uma exposição encadeada dos cálculos documentados e das questões que ainda precisam ser resolvidas.
 
 ## 30.2. O mapa celular e a unidade residual
 
@@ -476,3 +476,36 @@ As torções são
 \]
 Como homeomorfismos entre complexos CW finitos são equivalências simples, a torção não nula da segunda órbita impede que suas classes tenham representante homeomorfismo ou, mais geralmente, representante simples. Neste caso, a torção de Whitehead detecta a diferença entre as duas órbitas no nível da simplicidade. Não se afirma que ela classifique todas as autoequivalências de espaços lens em geral.
 
+
+
+## 30.30. Ação dos multiplicadores e cociclo da torção
+
+A AH.7.449-C15 calcula a ação de \(\sigma_4:t\mapsto t^4\) na base integral de Whitehead:
+\[
+M_4=
+\begin{pmatrix}
+-1&0&0&0\\
+0&-1&0&0\\
+2&0&1&0\\
+0&3&0&1
+\end{pmatrix},
+\qquad M_4^2=I.
+\]
+As identidades em \(R\) são
+\[
+\sigma_4(V_1)=V_1^{-1}V_3^2,\quad
+\sigma_4(V_2)=V_2^{-1}V_4^3,\quad
+\sigma_4(V_3)=V_3,\quad
+\sigma_4(V_4)=V_4.
+\]
+A inversão \(t\mapsto t^{-1}\) fixa os quatro \(V_i\), de modo que \(M_1=M_{14}=I\) e \(M_{11}=M_4\).
+
+Para \(v=\tau_4=\tau_{11}=(0,-2,0,3)\), verifica-se
+\[
+M_4v=-v.
+\]
+Assim, a torção satisfaz a fórmula de cociclo
+\[
+\tau_{gh}=\tau_g+M_g\tau_h
+\]
+para todos os 16 pares do grupo de multiplicadores \(\{1,4,11,14\}\). Em particular, a torção não nula de \(a=4\) cancela com sua imagem pela ação de \(4\), como exige \(4^2\equiv1\pmod{15}\). O verificador exato é \`verificadores/ah7449_c15_whitehead_automorphism_cocycle.py\`.

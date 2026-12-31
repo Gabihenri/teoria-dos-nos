@@ -1,67 +1,50 @@
-# Etapa 583-CZ.3-AH.7.467-C15 — auditoria do diferencial de saída \(d_2^{3,2}\)
+# Etapa 583-CZ.3-AH.7.467-C15 — igualdade entre imagem entrante e núcleo de saída
 
 **Data:** 31/12/2026  
 **Sequência:** Cartan–Leray \(E_r^{p,q}=H^p(C_2,\Lambda^qT_i^*)\)  
 **Verificador:** \`verificadores/ah7467_c15_d2_32_periodicity.py\`
 
-## 1. Correção necessária
+## 1. Diferencial de saída e periodicidade
 
-A AH.7.464 calculou o cokernel da aplicação entrante
+A AH.7.464 calculou
 \[
-d_2^{1,3}:E_2^{1,3}\to E_2^{3,2},
+d_2^{1,3}:E_2^{1,3}\longrightarrow E_2^{3,2}
 \]
-mas chamou esse cokernel de \(E_3^{3,2}\) sem calcular o diferencial de saída
+e provou que sua imagem tem ordem \(4,2,2\) em \(M_1,M_2,M_3\), respectivamente. Para determinar \(E_3^{3,2}\), também é necessário considerar
 \[
-d_2^{3,2}:E_2^{3,2}\to E_2^{5,1}.
+d_2^{3,2}:E_2^{3,2}\longrightarrow E_2^{5,1}.
 \]
-Isso é insuficiente: por definição,
-\[
-E_3^{3,2}=\ker(d_2^{3,2})/\operatorname{im}(d_2^{1,3}).
-\]
-A presente etapa fecha essa lacuna e corrige a interpretação anterior.
+A periodicidade de dois para a cohomologia de \(C_2\), compatível com o produto cup e a contração equivariante, identifica essa aplicação com a mesma matriz de \(d_2^{1,2}\) calculada na AH.7.462. Logo \(d_2^{3,2}\) é sobrejetiva.
 
-## 2. Periodicidade e fórmula
+## 2. Núcleos e imagens
 
-A resolução periódica de \(C_2\) induz isomorfismos naturais de periodicidade em graus positivos:
+As ordens dos grupos, calculadas por Smith, são:
 \[
-H^3(C_2,\Lambda^2T_i^*)\cong H^1(C_2,\Lambda^2T_i^*),
-\quad
-H^5(C_2,T_i^*)\cong H^3(C_2,T_i^*).
+\begin{array}{c|c|c|c|c}
+&|E_2^{3,2}|&|E_2^{5,1}|&
+|\ker d_2^{3,2}|&|\operatorname{im}d_2^{1,3}|\\\hline
+M_1&16&4&4&4\\
+M_2&4&2&2&2\\
+M_3&4&2&2&2
+\end{array}
 \]
-O operador de periodicidade é compatível com o produto cup pelo elemento de extensão e com a contração equivariante. Sob essas identificações, \(d_2^{3,2}\) é representado pela mesma matriz integral de contração de \(d_2^{1,2}\):
+A sobrejetividade fornece \(|\ker d_2^{3,2}|=|E_2^{3,2}|/|E_2^{5,1}|\). Além disso, a identidade \(d_2\circ d_2=0\) da sequência espectral garante
 \[
-[f]\longmapsto[\iota_{a_i}f].
+\operatorname{im}d_2^{1,3}\subseteq\ker d_2^{3,2}.
 \]
-A AH.7.462 verificou diretamente a boa definição e a sobrejetividade dessa matriz nos três modelos por formas normais de Smith.
-
-## 3. Resultado
-
-Consequentemente,
+Como os dois subgrupos finitos têm a mesma ordem em cada modelo, eles são iguais. Portanto
 \[
-d_2^{3,2}:E_2^{3,2}\longrightarrow E_2^{5,1}
+\boxed{E_3^{3,2}=\ker d_2^{3,2}/\operatorname{im}d_2^{1,3}=0.}
 \]
-é sobrejetivo em \(M_1,M_2,M_3\). Logo
-\[
-\boxed{E_3^{3,2}=0}
-\]
-nos três modelos. O cokernel calculado na AH.7.464 era apenas o quociente pela imagem entrante, não o termo \(E_3\) completo.
 
-## 4. Consequência para \(d_3^{0,4}\)
+## 3. Consequência
 
-Agora o alvo do diferencial
+O alvo de
 \[
 d_3^{0,4}:E_3^{0,4}\to E_3^{3,2}
 \]
-é nulo. Portanto
-\[
-\boxed{d_3^{0,4}=0}
-\]
-nos três modelos, por nulidade estrutural do alvo. Não é necessário nem correto inferir uma fórmula secundária de contração para esse \(d_3\).
+é nulo. Assim \(d_3^{0,4}=0\) nos três modelos. A conclusão depende da igualdade entre imagem entrante e núcleo de saída, e não apenas da sobrejetividade do mapa de saída.
 
-## 5. Correção editorial
+**Demonstrado:** sobrejetividade de \(d_2^{3,2}\), igualdade entre imagem entrante e núcleo de saída por comparação exata de ordens e \(E_3^{3,2}=0\).
 
-As afirmações anteriores de que \(E_3^{3,2}\) seria \((\mathbb Z/2)^2\) em \(M_1\) e \(\mathbb Z/2\) em \(M_2,M_3\) devem ser lidas como cokernels da aplicação entrante \(d_2^{1,3}\), antes de impor a condição de núcleo da aplicação de saída. O termo correto da página \(E_3\) é zero nos três modelos.
-
-**Demonstrado:** sobrejetividade de \(d_2^{3,2}\) por periodicidade e verificação integral de \(d_2^{1,2}\); \(E_3^{3,2}=0\); \(d_3^{0,4}=0\).
-
-**Em aberto:** outros termos e diferenciais da sequência, estabilização completa e extensões aditivas. Não se afirma que a cohomologia integral final esteja determinada.
+**Em aberto:** outros termos e diferenciais da sequência, estabilização completa e extensões aditivas.

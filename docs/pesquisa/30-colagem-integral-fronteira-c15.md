@@ -696,3 +696,20 @@ H^*(M_i;\mathbb Q)\cong
 \Lambda_{\mathbb Q}(x,y)\otimes\mathbb Q[z]/(z^2).
 \]
 Uma base graduada é \(1\); \(x,y\); \(xy,z\); \(xz,yz\); \(xyz\). Os três anéis racionais são isomorfos. O cálculo não determina produtos envolvendo torção nem o anel integral completo; estes permanecem abertos. Verificador: \`verificadores/ah7456_c15_rational_cohomology_ring.py\`.
+
+
+## 30.26. Modelo afim livre e sequência espectral integral (AH.7.457-C15)
+
+Cada variedade \(M_i\) é descrita como quociente do toro \(T_i\otimes\mathbb R/T_i\) pela involução afim livre
+\[
+f_i([x])=[H_ix+a_i/2],
+\]
+onde \(H_i^2=I\), \(H_ia_i=a_i\) e \(a_i\notin(I+H_i)T_i\). Temos \(f_i^2=1\); a condição de ausência de pontos fixos decorre de que um ponto fixo implicaria \(a_i\in(I+H_i)T_i\).
+
+A sequência de Cartan–Leray tem
+\[
+E_2^{p,q}=H^p(C_2,\Lambda^qT_i^*)\Longrightarrow H^{p+q}(M_i;\mathbb Z).
+\]
+A página \(E_2\) foi calculada por Smith. Para \(M_1\), os grupos \(p>0\) par/ímpar, em \(q=0,\dots,4\), são respectivamente \((C_2,0)\), \((C_2^2,C_2^2)\), \((C_2^2,C_2^4)\), \((C_2^2,C_2^2)\), \((C_2,0)\). Para \(M_2,M_3\), são \((C_2,0)\), \((C_2,C_2)\), \((0,C_2^2)\), \((C_2,C_2)\), \((C_2,0)\), onde \(C_2=\mathbb Z/2\). Os postos de \(E_2^{0,q}\) são \(1,2,2,2,1\).
+
+Esta é apenas a página \(E_2\). Diferenciais, extensões e produtos cup integrais ainda precisam ser calculados; não se declara obtido o anel integral. Verificador: \`verificadores/ah7457_c15_cartan_leray_e2.py\`.

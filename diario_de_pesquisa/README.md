@@ -1313,3 +1313,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - Complemento AH.516: matrizes explícitas de avaliação cup nos ciclos Tor, registradas na etapa principal e no capítulo 30.
 
 - [Etapa AH.7.517-C15 — posto do emparelhamento cup — 31/12/2026](etapa-583cz3ah7-517-c15-joint-cup-pairing-rank-2026-12-31.md) — postos 5, 2, 2 e identificação das direções não detectadas.
+
+- [Etapa AH.7.518-C15 — obstruções de Bockstein nos reladores — 31/12/2026](etapa-583cz3ah7-518-c15-bockstein-relator-obstruction-2026-12-31.md) — matrizes de levantamento dos caracteres módulo dois.

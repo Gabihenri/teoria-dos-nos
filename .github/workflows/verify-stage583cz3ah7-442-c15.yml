@@ -1,0 +1,23 @@
+name: Verify AH.7.442-C15 internal pullback image
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "verificadores/ah7442_c15_internal_pullback_image.py"
+      - ".github/workflows/verify-stage583cz3ah7-442-c15.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  pullback-image:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Verify exact finite-field reductions
+        run: python verificadores/ah7442_c15_internal_pullback_image.py

@@ -1,3 +1,5 @@
+- [Etapa 583-CZ.3-AH.7.415 — segundo multiplicador admissível e invariância da classe em C11 e C13](diario_de_pesquisa/etapa-583cz3ah7-415-multiplicadores-admissiveis-c11-c13-2026-12-31.md) — enumera (a=\pm2) nos dois casos e constrói mapas para (a=-2); os representantes residuais diferem dos de (a=2) por (\zeta_{11}^7) e (\zeta_{13}^9), logo as classes coincidem. Sem CI remota.
+
 - [Etapa 583-CZ.3-AH.7.414 — comparação controlada das torções em C7, C11 e C13](diario_de_pesquisa/etapa-583cz3ah7-414-comparacao-c7-c11-c13-torcoes-2026-12-31.md) — consolida postos e coordenadas com as bases explicitadas; identifica padrão em C11/C13, mas C7 usa outra base e não autoriza fórmula geral. Próxima lacuna: dependência em multiplicadores admissíveis nos casos C11/C13.
 
 - [Etapa 583-CZ.3-AH.7.413 — auditoria exata das identidades circulares em C11](etapa-583cz3ah7-413-auditoria-identidades-unidades-circulares-c11-2026-12-31.md) — corrige a primeira identidade da etapa 408 e confirma as quatro relações por redução ciclotômica exata; det M=1 e coordenadas da torção (−2,0,1,0) na base circular. Não houve execução integral do script nem CI remota.

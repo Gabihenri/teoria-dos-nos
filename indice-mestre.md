@@ -154,3 +154,6 @@
 
 
 - [Etapa AH.7.524-C15 — cociclos globais de Bockstein no complexo bar — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-524-c15-integral-bockstein-bar-cocycles-2026-12-31.md) — construção explícita dos cociclos integrais globais \(b_\\chi\), redução \(Sq^1=\\chi\\smile\\chi\) e avaliação nos ciclos Tor.
+
+
+- [Etapa AH.7.525-C15 — não trivialidade e independência das classes de Bockstein — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-525-c15-bockstein-class-independence-2026-12-31.md) — identidade \(2b_\\chi=\\delta\\tilde\\chi\), avaliações não nulas e postos 2, 1, 1.

@@ -1172,3 +1172,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [AH.7.439-C15 — levantamentos integrais explícitos de combinações mistas — 31/12/2026](etapa-583cz3ah7-439-c15-levantamentos-mistos-explicitos-2026-12-31.md) — três unidades globais explícitas levantam η₄, η₂⁴ e η₂²u₅⁴; subreticulado de expoentes de índice 16. A caracterização completa e o índice em Wh(C₁₅) permanecem abertos.
 
 - [AH.7.445-C15 — reticulado de levantamentos na base real corrigida — 31/12/2026](etapa-583cz3ah7-445-c15-reticulado-na-base-real-corrigida-2026-12-31.md) — corrige a expressão do reticulado ajustado para a base integral (ξ₂,ξ₄,u₅): subreticulado par de índice 32; expoentes ímpares ainda não classificados.
+
+- [Etapa AH.7.447-C15 — comparação das torções nas duas órbitas de multiplicadores — 31/12/2026](etapa-583cz3ah7-447-c15-comparacao-torcoes-multiplicadores-2026-12-31.md) — τ₁=τ₁₄=0; τ₄=τ₁₁=(0,−2,0,3); distinção das duas órbitas admissíveis.

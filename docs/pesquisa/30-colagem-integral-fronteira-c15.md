@@ -695,3 +695,8 @@ Toda restrição \(H^2(M_i;\mathbb Z)\to H^2(B\mathbb Z^2;\mathbb Z)\cong\mathbb
 ## 30.53. Coinvariantes de \(H_2(T^4;\mathbb Z)\) (AH.7.485-C15)
 
 A ação linear \(H_i\) induz \(\Lambda^2H_i\) na base dos seis produtos \(e_j\wedge e_k\). O cokernel de \(I-\Lambda^2H_i\), calculado por divisores determinantes, é \(\mathbb Z^2\oplus(\mathbb Z/2)^4\) em M1 e \(\mathbb Z^2\oplus(\mathbb Z/2)^2\) em M2/M3. O funcional \(x\wedge y\), com coordenadas iguais às avaliações da AH.484, anula a rede de relações e desce aos coinvariantes. Esse é o termo \(E^2_{0,2}\), não o \(H_2\) total do quociente; diferenciais e extensões permanecem por calcular. Verificador: \`verificadores/ah7485_c15_h2_torus_coinvariants.py\`.
+
+
+## 30.54. Termo \(E^2_{2,1}\) da sequência homológica (AH.7.486-C15)
+
+A resolução periódica de \(C_2\) identifica \(E^2_{2,1}=H_2(C_2;\mathbb Z^4)=\ker(I+H_i)/\operatorname{im}(H_i-I)\). O cálculo integral fornece \((\mathbb Z/2)^2\) em M1 e \(\mathbb Z/2\) em M2/M3. O vetor afim \(a_i\) não altera esse termo inicial, mas participa da extensão e pode afetar \(d_2:E^2_{2,1}\to E^2_{0,2}\). A diferencial ainda não foi calculada. Verificador: \`verificadores/ah7486_c15_homological_e2_21.py\`.

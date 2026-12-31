@@ -182,15 +182,6 @@ E(K^+)/\{\pm1\}=\langle\xi_2,\xi_4,u_5\rangle\cong\mathbb Z^3.
 \]
 A família antiga \((\eta_2,\eta_4,u_5)\) tem índice 4, não 1. Esta base é do grupo de unidades reais, não de \(\operatorname{Wh}(C_{15})\).
 
-## 30.13. Certificação da base de unidades reais
-
-A AH.7.435 certificou a independência multiplicativa de \((\eta_2,\eta_4,u_5)\), mas essa família não é uma base integral. A AH.7.443-C15 introduziu as unidades reais normalizadas \(\xi_a=\zeta_{30}^{1-a}(1-\zeta_{15}^a)/(1-\zeta_{15})\), com \(\xi_2^2=\eta_2\), \(\xi_4^2=\eta_4\), e a relação \(\xi_4u_5^2=\xi_2\xi_7\). A lista completa de unidades circulares reais reduz-se a \(-1,\xi_2,\xi_4,u_5\). O determinante logarítmico corrigido é um quarto do anterior e continua estritamente negativo. Portanto
-\[
-E(K^+)/\{\pm1\}=\langle\xi_2,\xi_4,u_5\rangle\cong\mathbb Z^3.
-\]
-A família antiga \((\eta_2,\eta_4,u_5)\) tem índice 4. Essa base real não é ainda uma base integral de \(\operatorname{Wh}(C_{15})\); as coordenadas globais da torção continuam abertas.
-
-
 ## 30.15. Fatoração ciclotômica da unidade residual
 
 A AH.7.437 identifica a avaliação da unidade residual no componente de condutor 15. Para \(\zeta=\zeta_{15}\), a soma geométrica \(1+\zeta+\zeta^2+\zeta^3=(1-\zeta^4)/(1-\zeta)\) e a definição de \(\eta_4\) dão a identidade exata
@@ -202,7 +193,7 @@ Nos componentes de condutores 3 e 5, as avaliações são \(F_3^{(4)}(\zeta_3)=1
 Na base integral corrigida \((\xi_2,\xi_4,u_5)\) de \(E(K^+)/\{\pm1\}\), a coordenada da unidade real \(\eta_4\) é \((0,2,0)\), pois \(\eta_4=\xi_4^2\). Esta não é ainda a coordenada de \([F_3^{(4)}]\) em \(\operatorname{Wh}(C_{15})\): a avaliação componente a componente não basta para garantir integralidade no anel de grupo, pois permanecem as congruências de colagem entre os fatores ciclotômicos. A raiz \(\zeta^3\) deve igualmente ser considerada dentro do quociente global por unidades triviais.
 
 
-## 30.14. Normalização integral da unidade η₄
+## 30.16. Normalização integral da unidade η₄
 
 A etapa AH.7.436 estabelece uma identidade no próprio anel \(R=\mathbb Z[C_{15}]\). A unidade circular \(\eta_4\) admite a expressão de Laurent
 \[
@@ -217,7 +208,7 @@ Consequentemente, \([F_3^{(4)}]=[U_4]\) em \(\operatorname{Wh}(C_{15})\), e a to
 O resultado não fornece uma coordenada numa base integral de \(\operatorname{Wh}(C_{15})\). Em particular, não se deve chamar \([U_4]\) de “uma coordenada unitária” antes de construir os levantamentos compatíveis das demais direções e provar que eles formam uma base. A AH.7.436 apenas fornece um representante normalizado explícito da classe residual.
 
 
-## 30.16. Obstrução CRT aos levantamentos puros das direções reais
+## 30.17. Obstrução CRT aos levantamentos puros das direções reais
 
 A AH.7.438-C15 considera o mapa de avaliação racional
 \[
@@ -250,7 +241,7 @@ A direção \(\eta_4\) é diferente: \(U_4=\eta_4-N\) tem coeficientes inteiros,
 A obstrução não exclui levantamentos após ajustes por raízes da unidade compatíveis, nem mostra que \(\eta_2\) ou \(u_5\) não pertençam à imagem global de \(\operatorname{Wh}(C_{15})\). A etapa seguinte deve enumerar esses ajustes de torção e testar a integralidade dos alvos ajustados. A base integral completa de \(\operatorname{Wh}(C_{15})\) e as coordenadas globais da torção permanecem em aberto.
 
 
-## 30.17. Obstrução após todos os ajustes por raízes da unidade
+## 30.18. Obstrução após todos os ajustes por raízes da unidade
 
 A AH.7.439-C15 amplia o teste da seção anterior. Em cada componente de condutor (d=1,3,5,15), todas as raízes da unidade são (pmzeta_d^k), com (0\le k<d). Há (2\cdot6\cdot10\cdot30=3600) escolhas independentes. Para cada tupla, o mapa de avaliação racional determina um único polinômio de grau menor que 15; ele pertence a (R=\mathbb Z[C_{15}]) exatamente quando todos os coeficientes são inteiros.
 
@@ -263,7 +254,7 @@ Logo as direções puras (eta_2) e (u_5) não admitem levantamento integral nem 
 Isso não exclui levantamentos de combinações mistas (\eta_2^a\eta_4^b u_5^c), nem determina o sub-reticulado global de unidades. Também não converte automaticamente um elemento integral em unidade: a inversibilidade de cada levantamento misto terá de ser verificada. O verificador reproduzível é `verificadores/ah7439_c15_root_twist_lifts.py`; a execução local passou, mas a CI remota específica ainda precisa concluir.
 
 
-## 30.18. Forma de Smith da avaliação e obstrução a levantamentos puros
+## 30.19. Forma de Smith da avaliação e obstrução a levantamentos puros
 
 A etapa AH.7.438-C15 calcula a forma normal de Smith do mapa integral de avaliação
 \[
@@ -280,7 +271,7 @@ A enumeração exata de todos os 3600 ajustes independentes por raízes \(\pm\ze
 O resultado não exclui levantamentos de combinações mistas \(\eta_2^a\eta_4^b u_5^c\), nem prova que um levantamento integral seja unidade. O problema seguinte é determinar o sub-reticulado de expoentes que admite levantamento e, depois, testar a inversibilidade dos levantamentos. O cokernel da avaliação não deve ser identificado com \(\operatorname{Wh}(C_{15})\).
 
 
-## 30.19. Reticulado normalizado de levantamentos mistos
+## 30.20. Reticulado normalizado de levantamentos mistos
 
 A AH.7.440-C15 considera o alvo normalizado
 \[
@@ -303,7 +294,7 @@ também de índice 16 em (\mathbb Z^3).
 A conclusão vale para a normalização com os três primeiros componentes iguais a 1. Não classifica ainda os alvos após ajustes independentes por raízes da unidade em combinações mistas. Tampouco identifica automaticamente esse reticulado com a imagem completa de (K_1(R)) ou fornece as coordenadas da torção residual em uma base de (\operatorname{Wh}(C_{15})). O verificador exato é `verificadores/ah7440_c15_mixed_unit_lattice.py`.
 
 
-## 30.20. Ajustes por raízes da unidade em combinações mistas
+## 30.21. Ajustes por raízes da unidade em combinações mistas
 
 A AH.7.441-C15 classifica os alvos obtidos de \(\eta_2^a\eta_4^b u_5^c\) após ajustes independentes por raízes da unidade nos quatro componentes ciclotômicos. Como os levantamentos de \(\eta_2^4\), \(u_5^8\) e \(\eta_4\) são unidades integrais, basta examinar os 32 resíduos \((a\bmod4,c\bmod8)\), com 3600 ajustes por resíduo: 115200 alvos no total.
 
@@ -332,7 +323,7 @@ Os quatro representantes canônicos, usando o sinal \((-1)^a\) no componente de 
 A conclusão classifica a família de unidades reais considerada e seus ajustes por raízes da unidade. Não identifica automaticamente esse reticulado com a imagem completa de \(K_1(R)\), não determina as colagens internas de Milnor e não fornece as coordenadas integrais da torção residual em \(\operatorname{Wh}(C_{15})\). Essas questões permanecem abertas.
 
 
-## 30.21. Contribuição do reticulado ajustado à imagem de \(K_1(B)\)
+## 30.22. Contribuição do reticulado ajustado à imagem de \(K_1(B)\)
 
 A AH.7.442-C15 mostra que, para todo expoente admissível \(c+2a\equiv0\pmod8\), a unidade
 \[
@@ -355,7 +346,7 @@ de ordem 10. Mas \(H_\mu\) já é a imagem das unidades \(-1,t\in A\). Logo o su
 Esta conclusão não calcula a imagem completa de \(K_1(B)\): unidades fora do subgrupo estudado ainda podem ampliar \(\operatorname{im}\Delta\). O verificador finito é \`verificadores/ah7442_c15_internal_pullback_image.py\`.
 
 
-## 30.19. Levantamentos integrais de combinações mistas
+## 30.23. Levantamentos integrais de combinações mistas
 
 A etapa AH.7.439-C15 constrói três unidades explícitas em \(R=\mathbb Z[C_{15}]\) cujas avaliações ciclotômicas são, respectivamente, \((1,1,1,\eta_4)\), \((1,1,1,\eta_2^4)\) e \((1,1,u_5^4,\eta_2^2)\). Os polinômios são \(P_4=\eta_4-N\),
 \[
@@ -372,279 +363,7 @@ Para cada um, a inversa do alvo ciclotômico também tem levantamento com coefic
 Este é um resultado construtivo: a obstrução aos levantamentos puros de \(\eta_2\) e \(u_5\) não impede combinações mistas. Não se conclui que o subreticulado seja maximal, nem que as classes correspondentes formem uma base de \(\operatorname{Wh}(C_{15})\). Ainda é necessário calcular relações módulo \(\pm t^j\), determinar o subgrupo completo de levantamentos e seu índice no grupo de Whitehead.
 
 
-## 30.22. Correção da base integral das unidades reais
-
-A auditoria AH.7.443-C15 corrige uma afirmação anterior deste capítulo. As unidades
-\[
-\eta_a=\frac{(1-\zeta_{15}^a)(1-\zeta_{15}^{-a})}
-{(1-\zeta_{15})(1-\zeta_{15}^{-1})}
-\]
-são quadrados de unidades reais ciclotômicas normalizadas
-\[
-\xi_a=\zeta_{30}^{1-a}\frac{1-\zeta_{15}^a}{1-\zeta_{15}},
-\qquad \xi_a^2=\eta_a.
-\]
-As expressões em \(\theta=\zeta_{15}+\zeta_{15}^{-1}\) são
-\[
-\begin{aligned}
-\xi_2&=\theta^3+\theta^2-3\theta-2,\\
-\xi_4&=2\theta^3+\theta^2-6\theta-1,\\
-\xi_7&=\theta^3+\theta^2-2\theta-1.
-\end{aligned}
-\]
-A identidade exata é \(\xi_4u_5^2=\xi_2\xi_7\). Com a lista completa de geradores circulares reais e o índice de Sinnott 1, o grupo real é gerado por \(-1,\xi_2,\xi_4,u_5\). A independência das três unidades decorre da certificação intervalar AH.7.435: o determinante logarítmico de \((\xi_2,\xi_4,u_5)\) é um quarto do determinante de \((\eta_2,\eta_4,u_5)\), permanecendo estritamente negativo.
-
-Assim, a base integral correta de \(E(K^+)/\{\pm1\}\) é
-\[
-\boxed{(\xi_2,\xi_4,u_5),}
-\]
-e o subgrupo antigo \(\langle\eta_2,\eta_4,u_5\rangle\) tem índice 4, pois \(\eta_2=\xi_2^2\) e \(\eta_4=\xi_4^2\). Consequentemente, a coordenada real de \(\eta_4\) na base corrigida é \((0,2,0)\), não \((0,1,0)\).
-
-A fatoração integral \(F_3^{(4)}=t^3(\eta_4-N)\) não muda. O que muda é sua interpretação no grupo das unidades reais: a componente \(\eta_4\) ocupa duas vezes a direção \(\xi_4\). Nenhuma dessas coordenadas é ainda, por si só, uma coordenada integral em \(\operatorname{Wh}(C_{15})\). Os cálculos AH.7.438–442 continuam válidos para a família específica \(\eta_2^a\eta_4^b u_5^c\), mas não devem ser apresentados como classificação de todas as unidades reais.
-
-
-## 30.23. Fechamento da imagem externa e da fronteira de Milnor
-
-A AH.7.444-C15 completa a inclusão superior que faltava na auditoria AH.7.431. Com a base real corrigida \((\xi_2,\xi_4,u_5)\) e \(\lambda=1-\zeta_{15}\), o grupo de unidades de \(\mathcal O_{15}\) é gerado por \(\mu_{30}\), essas três unidades reais e \(\lambda\). A compatibilidade em \(D=\mathbb F_{25}\) impõe
-\[
-e+2c\equiv0\pmod4
-\]
-para o expoente \(e\) de \(\lambda\) e o expoente \(c\) de \(u_5\). Em particular, \(e\) é par. Como \((1-x)^2=y^{37}\) e \(y=1+x\) tem ordem 40, toda unidade compatível reduz na componente \(\mathbb F_{81}\) a uma potência de \(y\). O mesmo controle vale para o bloco \(A\).
-
-Logo
-\[
-\operatorname{im}\Delta\subseteq\mathbb F_3^\times\times\langle y\rangle.
-\]
-A inclusão inversa vem das unidades \(1+t\) e \(-1\), cujas imagens \((2,y)\) e \((2,-1)\) geram todo o produto, pois \(\gcd(21,40)=1\). Portanto
-\[
-\boxed{\operatorname{im}\Delta=\mathbb F_3^\times\times\langle y\rangle,\quad
-|\operatorname{im}\Delta|=80.}
-\]
-Como \(|K_1(C_0)|=160\), a fronteira externa tem imagem de ordem exatamente 2. O coset de \((1,1-x)\) é não trivial, e a classe de colagem \([P_{(1,1-x)}]-[R]\) da AH.7.429 é o elemento não nulo de ordem 2 em \(K_0(R)\).
-
-Este fechamento resolve a fronteira externa, mas não a classe residual de Whitehead. A construção de uma base integral de \(\operatorname{Wh}(C_{15})\), as coordenadas de \([F_3^{(4)}]^{-1}\) e a comparação dos multiplicadores continuam abertas.
-## 30.13. Certificação da base de unidades reais
-
-A AH.7.435 certificou a independência multiplicativa de \((\eta_2,\eta_4,u_5)\), mas essa família não é uma base integral. A AH.7.443-C15 introduziu as unidades reais normalizadas \(\xi_a=\zeta_{30}^{1-a}(1-\zeta_{15}^a)/(1-\zeta_{15})\), com \(\xi_2^2=\eta_2\), \(\xi_4^2=\eta_4\), e a relação \(\xi_4u_5^2=\xi_2\xi_7\). A lista completa de unidades circulares reais reduz-se a \(-1,\xi_2,\xi_4,u_5\). O determinante logarítmico corrigido é um quarto do anterior e continua estritamente negativo. Portanto
-\[
-E(K^+)/\{\pm1\}=\langle\xi_2,\xi_4,u_5\rangle\cong\mathbb Z^3.
-\]
-A família antiga \((\eta_2,\eta_4,u_5)\) tem índice 4. Essa base real não é ainda uma base integral de \(\operatorname{Wh}(C_{15})\); as coordenadas globais da torção continuam abertas.
-
-
-## 30.15. Fatoração ciclotômica da unidade residual
-
-A AH.7.437 identifica a avaliação da unidade residual no componente de condutor 15. Para \(\zeta=\zeta_{15}\), a soma geométrica \(1+\zeta+\zeta^2+\zeta^3=(1-\zeta^4)/(1-\zeta)\) e a definição de \(\eta_4\) dão a identidade exata
-\[
-F_3^{(4)}(\zeta)=\zeta^3\eta_4.
-\]
-Nos componentes de condutores 3 e 5, as avaliações são \(F_3^{(4)}(\zeta_3)=1\) e \(F_3^{(4)}(\zeta_5)=\zeta_5^3\). Logo, a parte real não torsional da avaliação aparece apenas no componente de condutor 15 e corresponde a \(\eta_4\).
-
-Na base integral corrigida \((\xi_2,\xi_4,u_5)\) de \(E(K^+)/\{\pm1\}\), a coordenada da unidade real \(\eta_4\) é \((0,2,0)\), pois \(\eta_4=\xi_4^2\). Esta não é ainda a coordenada de \([F_3^{(4)}]\) em \(\operatorname{Wh}(C_{15})\): a avaliação componente a componente não basta para garantir integralidade no anel de grupo, pois permanecem as congruências de colagem entre os fatores ciclotômicos. A raiz \(\zeta^3\) deve igualmente ser considerada dentro do quociente global por unidades triviais.
-
-
-## 30.14. Normalização integral da unidade η₄
-
-A etapa AH.7.436 estabelece uma identidade no próprio anel \(R=\mathbb Z[C_{15}]\). A unidade circular \(\eta_4\) admite a expressão de Laurent
-\[
-\eta_4=(1+t+t^2+t^3)(1+t^{-1}+t^{-2}+t^{-3}),
-\]
-cuja augmentation é 16. Com \(N=1+t+\cdots+t^{14}\), a unidade \(U_4=\eta_4-N\) tem augmentation 1. Como \((1+t+t^2+t^3)^2=t^3\eta_4\) e \(t^3N=N\), a unidade residual da AH.7.405 satisfaz exatamente
-\[
-\boxed{F_3^{(4)}=t^3U_4=t^3(\eta_4-N).}
-\]
-Consequentemente, \([F_3^{(4)}]=[U_4]\) em \(\operatorname{Wh}(C_{15})\), e a torção é \([U_4]^{-1}\). Trata-se de uma identificação integral de representantes, não apenas de igualdade de avaliações ciclotômicas.
-
-O resultado não fornece uma coordenada numa base integral de \(\operatorname{Wh}(C_{15})\). Em particular, não se deve chamar \([U_4]\) de “uma coordenada unitária” antes de construir os levantamentos compatíveis das demais direções e provar que eles formam uma base. A AH.7.436 apenas fornece um representante normalizado explícito da classe residual.
-
-
-## 30.16. Obstrução CRT aos levantamentos puros das direções reais
-
-A AH.7.438-C15 considera o mapa de avaliação racional
-\[
-\mathbb Q[t]/(t^{15}-1)\longrightarrow
-\mathbb Q[t]/(\Phi_1)\times\mathbb Q[t]/(\Phi_3)\times
-\mathbb Q[t]/(\Phi_5)\times\mathbb Q[t]/(\Phi_{15}).
-\]
-Na base de potências em cada fator, a matriz inteira que leva os coeficientes de um polinômio de grau menor que 15 aos restos ciclotômicos tem determinante
-\[
-\det M=30375=3^5 5^3.
-\]
-O mapa é invertível sobre \(\mathbb Q\), mas não é uma mudança de base unimodular sobre \(\mathbb Z\).
-
-Para isolar a direção \(\eta_2=2+t+t^{-1}\) no fator de condutor 15, com valores 1 nos outros fatores, a solução racional única é
-\[
-P_{\eta_2}(t)=
-\frac{5+2t-t^4-t^5-t^6-t^9-t^{10}-t^{11}+2t^{14}}{3}.
-\]
-Para isolar \(u_5=1+t^3+t^{-3}\) no fator de condutor 5, com valores 1 nos demais fatores, a solução racional única tem denominador 15:
-\[
-\begin{aligned}
-P_{u_5}(t)=\frac1{15}(&13-2t+3t^2+3t^3-2t^4-2t^5-2t^6\\
-&+3t^7+3t^8-2t^9-2t^{10}-2t^{11}+3t^{12}+3t^{13}-2t^{14}).
-\end{aligned}
-\]
-Como \(R=\mathbb Z[t]/(t^{15}-1)\) tem base integral \(1,t,\ldots,t^{14}\), esses representantes racionais únicos provam que não há levantamentos integrais com os alvos puros \((1,1,1,\eta_2)\) e \((1,1,u_5,1)\).
-
-A direção \(\eta_4\) é diferente: \(U_4=\eta_4-N\) tem coeficientes inteiros, avaliações \((1,1,1,\eta_4)\), e é unidade, pois \(U_4=t^{-3}F_3^{(4)}\). Portanto, uma direção da base real possui levantamento integral puro, enquanto as duas outras não o possuem com os valores exatos acima.
-
-A obstrução não exclui levantamentos após ajustes por raízes da unidade compatíveis, nem mostra que \(\eta_2\) ou \(u_5\) não pertençam à imagem global de \(\operatorname{Wh}(C_{15})\). A etapa seguinte deve enumerar esses ajustes de torção e testar a integralidade dos alvos ajustados. A base integral completa de \(\operatorname{Wh}(C_{15})\) e as coordenadas globais da torção permanecem em aberto.
-
-
-## 30.17. Obstrução após todos os ajustes por raízes da unidade
-
-A AH.7.439-C15 amplia o teste da seção anterior. Em cada componente de condutor (d=1,3,5,15), todas as raízes da unidade são (pmzeta_d^k), com (0\le k<d). Há (2\cdot6\cdot10\cdot30=3600) escolhas independentes. Para cada tupla, o mapa de avaliação racional determina um único polinômio de grau menor que 15; ele pertence a (R=\mathbb Z[C_{15}]) exatamente quando todos os coeficientes são inteiros.
-
-A matriz integral de avaliação tem determinante (30375=3^5\cdot5^3). A enumeração exata, com aritmética racional, dá:
-- alvo ((1,1,1,\eta_2)), ajustado por raízes em todos os fatores: 3600 casos, nenhum levantamento integral; denominadores mínimos 3 em 300 casos e 15 em 3300;
-- alvo ((1,1,u_5,1)), ajustado da mesma forma: 3600 casos, nenhum levantamento integral; denominador mínimo 15 em todos os casos.
-
-Logo as direções puras (eta_2) e (u_5) não admitem levantamento integral nem após qualquer escolha independente de raízes da unidade. A enumeração é mais ampla que as escolhas necessariamente compatíveis com os quadrados de Milnor; a ausência de soluções nessa família ampliada é, portanto, uma obstrução suficiente.
-
-Isso não exclui levantamentos de combinações mistas (\eta_2^a\eta_4^b u_5^c), nem determina o sub-reticulado global de unidades. Também não converte automaticamente um elemento integral em unidade: a inversibilidade de cada levantamento misto terá de ser verificada. O verificador reproduzível é `verificadores/ah7439_c15_root_twist_lifts.py`; a execução local passou, mas a CI remota específica ainda precisa concluir.
-
-
-## 30.18. Forma de Smith da avaliação e obstrução a levantamentos puros
-
-A etapa AH.7.438-C15 calcula a forma normal de Smith do mapa integral de avaliação
-\[
-\mathcal E:\mathbb Z[t]/(t^{15}-1)\longrightarrow\bigoplus_{d\mid15}\mathbb Z[t]/(\Phi_d(t)).
-\]
-Na base das potências, \(\det M=30375=3^5 5^3\), e os fatores invariantes são
-\[
-1^{\times10},\;3,3,15,15,15.
-\]
-Logo o cokernel é \((\mathbb Z/3)^2\oplus(\mathbb Z/15)^3\). A avaliação é racionalmente invertível, mas não integralmente unimodular.
-
-A enumeração exata de todos os 3600 ajustes independentes por raízes \(\pm\zeta_d^k\) não encontrou levantamento integral para os alvos puros \((1,1,1,\eta_2)\) e \((1,1,u_5,1)\). Para \(\eta_2\), os denominadores mínimos foram 3 em 300 casos e 15 em 3300; para \(u_5\), foram 15 em todos os casos. Como a família testada permite mais ajustes que os compatíveis com as colagens, a ausência de soluções é uma obstrução suficiente para esses levantamentos puros.
-
-O resultado não exclui levantamentos de combinações mistas \(\eta_2^a\eta_4^b u_5^c\), nem prova que um levantamento integral seja unidade. O problema seguinte é determinar o sub-reticulado de expoentes que admite levantamento e, depois, testar a inversibilidade dos levantamentos. O cokernel da avaliação não deve ser identificado com \(\operatorname{Wh}(C_{15})\).
-
-
-## 30.19. Reticulado normalizado de levantamentos mistos
-
-A AH.7.440-C15 considera o alvo normalizado
-\[
-(1,1,1,\eta_2^a\eta_4^b u_5^c)
-\]
-nos componentes de condutores (1,3,5,15). A matriz de avaliação tem determinante (3^5\cdot5^3), e cada alvo possui um único representante racional de grau menor que 15.
-
-Os levantamentos de (eta_2^4), (u_5^8) e seus inversos são integrais e multiplicam-se a 1 em (R=\mathbb Z[C_{15}]). Isso reduz a análise dos expoentes ((a,c)) a 32 resíduos, com (a\pmod4) e (c\pmod8). A enumeração exata encontra apenas ((0,0)) e ((2,4)). O segundo resíduo tem o levantamento unitário (P_{2,4}) explicitado na AH.7.440-C15, cujo inverso também é integral.
-
-Logo o reticulado no plano ((a,c)) é
-\[
-\langle(4,0),(2,4)\rangle,
-\]
-de índice 16 em (\mathbb Z^2). A direção (eta_4) tem o levantamento unitário (U_4=\eta_4-N), de modo que o reticulado de expoentes normalizados ((a,b,c)) é
-\[
-\boxed{\langle(4,0,0),(2,0,4),(0,1,0)\rangle,}
-\]
-também de índice 16 em (\mathbb Z^3).
-
-A conclusão vale para a normalização com os três primeiros componentes iguais a 1. Não classifica ainda os alvos após ajustes independentes por raízes da unidade em combinações mistas. Tampouco identifica automaticamente esse reticulado com a imagem completa de (K_1(R)) ou fornece as coordenadas da torção residual em uma base de (\operatorname{Wh}(C_{15})). O verificador exato é `verificadores/ah7440_c15_mixed_unit_lattice.py`.
-
-
-## 30.20. Ajustes por raízes da unidade em combinações mistas
-
-A AH.7.441-C15 classifica os alvos obtidos de \(\eta_2^a\eta_4^b u_5^c\) após ajustes independentes por raízes da unidade nos quatro componentes ciclotômicos. Como os levantamentos de \(\eta_2^4\), \(u_5^8\) e \(\eta_4\) são unidades integrais, basta examinar os 32 resíduos \((a\bmod4,c\bmod8)\), com 3600 ajustes por resíduo: 115200 alvos no total.
-
-A enumeração racional exata encontra somente
-\[
-(a,c)\equiv(0,0),(1,6),(2,4),(3,2)\pmod{(4,8)}.
-\]
-Para cada resíduo, exatamente 30 ajustes funcionam. Eles são precisamente
-\[
-\left(\epsilon,\epsilon\zeta_3^k,\epsilon\zeta_5^k,
-\epsilon(-1)^a\zeta_{15}^k\right),
-\qquad \epsilon\in\{\pm1\},\quad k\pmod{15}.
-\]
-A condição equivalente nos expoentes é \(c+2a\equiv0\pmod8\). Portanto o reticulado ajustado em \((a,c)\) é
-\[
-\langle(1,6),(0,8)\rangle
-\]
-e tem índice 8 em \(\mathbb Z^2\). Com a direção independente \(\eta_4\), o reticulado em \((a,b,c)\) é
-\[
-\boxed{\langle(1,0,6),(0,1,0),(0,0,8)\rangle}
-\]
-e também tem índice 8 em \(\mathbb Z^3\).
-
-Os quatro representantes canônicos, usando o sinal \((-1)^a\) no componente de condutor 15, e seus inversos são explicitados na AH.7.441-C15. A multiplicação cíclica confirma que cada par é exatamente 1 em \(R=\mathbb Z[C_{15}]\); assim, os levantamentos são unidades. Os outros ajustes admissíveis diferem por \(\epsilon t^k\).
-
-A conclusão classifica a família de unidades reais considerada e seus ajustes por raízes da unidade. Não identifica automaticamente esse reticulado com a imagem completa de \(K_1(R)\), não determina as colagens internas de Milnor e não fornece as coordenadas integrais da torção residual em \(\operatorname{Wh}(C_{15})\). Essas questões permanecem abertas.
-
-
-## 30.21. Contribuição do reticulado ajustado à imagem de \(K_1(B)\)
-
-A AH.7.442-C15 mostra que, para todo expoente admissível \(c+2a\equiv0\pmod8\), a unidade
-\[
-V=(-1)^a\eta_2^a\eta_4^b u_5^c
-\]
-reduz a 1 no anel interno \(D=\mathbb F_{25}\), pois \(\bar\eta_2=\bar\eta_4=1\), \(\bar u_5=3\) e \(3^2=-1\). Assim o par \((1,V)\) define unidade no pullback \(B=\mathbb Z[\zeta_3]\times_D\mathbb Z[\zeta_{15}]\).
-
-Na componente externa \(\mathbb F_{81}\), com \(y=1+x\) de ordem 40, as reduções corrigidas \(\eta_2=y^{10}\), \(\eta_4=1\), \(u_5=y^{15}\) dão
-\[
-\bar V=y^{20a+10a+15c}=y^{15(2a+c)}=1.
-\]
-Portanto a parte normalizada do reticulado está no núcleo da redução externa de \(K_1(B)\).
-
-Os ajustes admissíveis por raízes da unidade correspondem a pares \((\epsilon\zeta_3^k,\epsilon\zeta_{15}^kV)\), que reduzem externamente a \((\epsilon,\epsilon x^k)\). Sua imagem é
-\[
-H_\mu=\langle(-1,-1),(1,x)\rangle
-\]
-de ordem 10. Mas \(H_\mu\) já é a imagem das unidades \(-1,t\in A\). Logo o subgrupo de \(K_1(B)\) construído pelo reticulado AH.7.441-C15 não amplia a imagem de \(\Delta\) no quadrado externo.
-
-Esta conclusão não calcula a imagem completa de \(K_1(B)\): unidades fora do subgrupo estudado ainda podem ampliar \(\operatorname{im}\Delta\). O verificador finito é \`verificadores/ah7442_c15_internal_pullback_image.py\`.
-
-
-## 30.19. Levantamentos integrais de combinações mistas
-
-A etapa AH.7.439-C15 constrói três unidades explícitas em \(R=\mathbb Z[C_{15}]\) cujas avaliações ciclotômicas são, respectivamente, \((1,1,1,\eta_4)\), \((1,1,1,\eta_2^4)\) e \((1,1,u_5^4,\eta_2^2)\). Os polinômios são \(P_4=\eta_4-N\),
-\[
-\begin{aligned}
-P_{20}={}&47+37t+16t^2-4t^3-18t^4-23t^5-19t^6-12t^7-12t^8\\
-&-19t^9-23t^{10}-18t^{11}-4t^{12}+16t^{13}+37t^{14},
-\end{aligned}
-\]
-\[
-P_{24}=5+2t+t^2-2t^4-t^5-2t^6-2t^9-t^{10}-2t^{11}+t^{13}+2t^{14}.
-\]
-Para cada um, a inversa do alvo ciclotômico também tem levantamento com coeficientes inteiros; logo os três polinômios são unidades de \(R\). Os vetores de expoentes \((0,1,0),(4,0,0),(2,0,4)\), na base \((\eta_2,\eta_4,u_5)\), geram subreticulado de índice 16 em \(\mathbb Z^3\).
-
-Este é um resultado construtivo: a obstrução aos levantamentos puros de \(\eta_2\) e \(u_5\) não impede combinações mistas. Não se conclui que o subreticulado seja maximal, nem que as classes correspondentes formem uma base de \(\operatorname{Wh}(C_{15})\). Ainda é necessário calcular relações módulo \(\pm t^j\), determinar o subgrupo completo de levantamentos e seu índice no grupo de Whitehead.
-
-
-## 30.22. Correção da base integral das unidades reais
-
-A auditoria AH.7.443-C15 corrige uma afirmação anterior deste capítulo. As unidades
-\[
-\eta_a=\frac{(1-\zeta_{15}^a)(1-\zeta_{15}^{-a})}
-{(1-\zeta_{15})(1-\zeta_{15}^{-1})}
-\]
-são quadrados de unidades reais ciclotômicas normalizadas
-\[
-\xi_a=\zeta_{30}^{1-a}\frac{1-\zeta_{15}^a}{1-\zeta_{15}},
-\qquad \xi_a^2=\eta_a.
-\]
-As expressões em \(\theta=\zeta_{15}+\zeta_{15}^{-1}\) são
-\[
-\begin{aligned}
-\xi_2&=\theta^3+\theta^2-3\theta-2,\\
-\xi_4&=2\theta^3+\theta^2-6\theta-1,\\
-\xi_7&=\theta^3+\theta^2-2\theta-1.
-\end{aligned}
-\]
-A identidade exata é \(\xi_4u_5^2=\xi_2\xi_7\). Com a lista completa de geradores circulares reais e o índice de Sinnott 1, o grupo real é gerado por \(-1,\xi_2,\xi_4,u_5\). A independência das três unidades decorre da certificação intervalar AH.7.435: o determinante logarítmico de \((\xi_2,\xi_4,u_5)\) é um quarto do determinante de \((\eta_2,\eta_4,u_5)\), permanecendo estritamente negativo.
-
-Assim, a base integral correta de \(E(K^+)/\{\pm1\}\) é
-\[
-\boxed{(\xi_2,\xi_4,u_5),}
-\]
-e o subgrupo antigo \(\langle\eta_2,\eta_4,u_5\rangle\) tem índice 4, pois \(\eta_2=\xi_2^2\) e \(\eta_4=\xi_4^2\). Consequentemente, a coordenada real de \(\eta_4\) na base corrigida é \((0,2,0)\), não \((0,1,0)\).
-
-A fatoração integral \(F_3^{(4)}=t^3(\eta_4-N)\) não muda. O que muda é sua interpretação no grupo das unidades reais: a componente \(\eta_4\) ocupa duas vezes a direção \(\xi_4\). Nenhuma dessas coordenadas é ainda, por si só, uma coordenada integral em \(\operatorname{Wh}(C_{15})\). Os cálculos AH.7.438–442 continuam válidos para a família específica \(\eta_2^a\eta_4^b u_5^c\), mas não devem ser apresentados como classificação de todas as unidades reais.
-
-
-## 30.23. Fechamento da imagem externa e da fronteira de Milnor
+## 30.24. Fechamento da imagem externa e da fronteira de Milnor
 
 A AH.7.444-C15 completa a inclusão superior que faltava na auditoria AH.7.431. Com a base real corrigida \((\xi_2,\xi_4,u_5)\) e \(\lambda=1-\zeta_{15}\), o grupo de unidades de \(\mathcal O_{15}\) é gerado por \(\mu_{30}\), essas três unidades reais e \(\lambda\). A compatibilidade em \(D=\mathbb F_{25}\) impõe
 \[

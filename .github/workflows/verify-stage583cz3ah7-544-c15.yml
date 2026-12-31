@@ -1,0 +1,20 @@
+name: Verify AH.7.544-C15 stabilizer subgroups
+on:
+  push:
+    branches: [main]
+    paths:
+      - "verificadores/ah7544_c15_stabilizer_subgroups.py"
+      - ".github/workflows/verify-stage583cz3ah7-544-c15.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  stabilizer-subgroups:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Verify stabilizer subgroups
+        run: python verificadores/ah7544_c15_stabilizer_subgroups.py

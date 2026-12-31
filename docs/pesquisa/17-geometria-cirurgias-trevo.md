@@ -32,9 +32,12 @@ Na convenção registrada no capítulo 7 e nas auditorias das Etapas 557–558,
 \[
 |e|=\frac{|P|}{6\Delta},\qquad \Delta>0.
 \]
-Para \(1\leq\Delta\leq5\), temos \(e\ne0\): se P fosse zero, a primitividade daria \(|Q|=1\), logo \(\Delta=6\), contradição.
+Para \(1\leq\Delta\leq5\), temos \(e
+e0\): se P fosse zero, a primitividade daria \(|Q|=1\), logo \(\Delta=6\), contradição.
 
-Para \(\Delta=6\), \(e=0\) equivale a \(P=0\), e a primitividade dá \((P,Q)=(0,\pm1)\), a longitude preferida ou sua orientação oposta. Nos demais casos com \(\Delta=6\), \(e\ne0\). Para \(\Delta\geq7\), também necessariamente \(e\ne0\).
+Para \(\Delta=6\), \(e=0\) equivale a \(P=0\), e a primitividade dá \((P,Q)=(0,\pm1)\), a longitude preferida ou sua orientação oposta. Nos demais casos com \(\Delta=6\), \(e
+e0\). Para \(\Delta\geq7\), também necessariamente \(e
+e0\).
 
 ## 4. Geometria tridimensional
 
@@ -42,10 +45,14 @@ Pela classificação geométrica clássica das variedades fechadas orientáveis 
 
 | Distância | Base orbifold | Euler racional | Geometria 3D |
 |---:|---|---|---|
-| \(1\leq\Delta\leq5\) | Esférica | \(e\ne0\) | Esférica \(S^3\) |
+| \(1\leq\Delta\leq5\) | Esférica | \(e
+e0\) | Esférica \(S^3\) |
 | \(\Delta=6, P=0\) | Euclidiana | \(e=0\) | Euclidiana \(E^3\) |
-| \(\Delta=6, P\ne0\) | Euclidiana | \(e\ne0\) | Nil |
-| \(\Delta\geq7\) | Hiperbólica | \(e\ne0\) | \(\widetilde{\mathrm{SL}}_2(\mathbb R)\) |
+| \(\Delta=6, P
+e0\) | Euclidiana | \(e
+e0\) | Nil |
+| \(\Delta\geq7\) | Hiperbólica | \(e
+e0\) | \(\widetilde{\mathrm{SL}}_2(\mathbb R)\) |
 
 A base hiperbólica não implica geometria \(\mathbb H^3\) para a variedade total. Aqui a geometria Seifert é \(\widetilde{\mathrm{SL}}_2(\mathbb R)\).
 
@@ -69,7 +76,7 @@ flowchart TD
  A["Inclinação primitiva Pμ + Qλ"] --> B["Δ = |P − 6Q|"]
  B --> C{"Δ"}
  C -->|"0"| D["Caso paralelo à fibra; analisar separadamente"]
- C -->|"1 a 5"| E["χorb > 0, e ≠ 0: S³"]
+ C -->|"1 a 5"| E["χorb > 0, e ≠ 0: geometria esférica"]
  C -->|"6"| F{"P = 0?"}
  F -->|"Sim"| G["χorb = 0, e = 0: E³"]
  F -->|"Não"| H["χorb = 0, e ≠ 0: Nil"]

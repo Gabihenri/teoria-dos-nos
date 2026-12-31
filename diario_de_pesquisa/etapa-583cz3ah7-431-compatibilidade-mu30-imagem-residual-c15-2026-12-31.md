@@ -88,3 +88,12 @@ Esta etapa **não** calcula a classe da unidade residual \(F_3^{(4)}\) em \(K_1(
 ## 7. Encadeamento editorial
 
 O resultado complementa o capítulo 30, seção sobre a imagem externa. A exposição deve distinguir a imagem do subgrupo circular real (ordem 16) da imagem combinada com \(\mu_{30}\) (ordem 80). Não há alegação de originalidade ou prioridade.
+
+
+## Nota de auditoria de consistência — 31/12/2026
+
+O pareamento de \(\mu_{30}\) com \(\mu_6\) em \(\mathbb F_{25}\) está correto. A conclusão da seção 3, porém, depende dos expoentes errados de AH.7.428/AH.7.430. Com \(\eta_2=\eta_7=y^{10}\), \(\eta_4=1\), e os expoentes \(30,10,32,20\), o subgrupo gerado pelas unidades reais compatíveis e por \(\mu_{30}\) tem ordem 40:
+\[
+\mathbb F_3^\times\times\langle y^2\rangle.
+\]
+Não tem ordem 80. A unidade \(1+t\), não incluída nessa soma, junto com \(-1\), fornece separadamente a inclusão inferior de ordem 80 para a imagem total \(\operatorname{im}\Delta\). Portanto esta etapa é aceita apenas como lema de compatibilidade de \(\mu_{30}\); sua conclusão de imagem combinada está corrigida e AH.7.431 não está homologada em sua forma original. Ver auditoria AH.7.431.

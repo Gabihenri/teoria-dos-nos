@@ -44,7 +44,7 @@ def main():
         print(name, "rank =", rank, "; UCT dim H2(F2) =", expected)
         print(name, "rank deficiency =", expected - rank)
         assert rank <= expected
-        assert len(rows) == 4 + len(data["torsion"])
+        assert len(rows) == 6 + len(data["torsion"])
 
     print("PASS: exact rank audit of six explicit cycles against UCT dimensions.")
     print("No full H2 basis is asserted unless the pairing rank reaches the UCT dimension.")

@@ -259,3 +259,16 @@ Como \(R=\mathbb Z[t]/(t^{15}-1)\) tem base integral \(1,t,\ldots,t^{14}\), esse
 A direção \(\eta_4\) é diferente: \(U_4=\eta_4-N\) tem coeficientes inteiros, avaliações \((1,1,1,\eta_4)\), e é unidade, pois \(U_4=t^{-3}F_3^{(4)}\). Portanto, uma direção da base real possui levantamento integral puro, enquanto as duas outras não o possuem com os valores exatos acima.
 
 A obstrução não exclui levantamentos após ajustes por raízes da unidade compatíveis, nem mostra que \(\eta_2\) ou \(u_5\) não pertençam à imagem global de \(\operatorname{Wh}(C_{15})\). A etapa seguinte deve enumerar esses ajustes de torção e testar a integralidade dos alvos ajustados. A base integral completa de \(\operatorname{Wh}(C_{15})\) e as coordenadas globais da torção permanecem em aberto.
+
+
+## 30.17. Obstrução após todos os ajustes por raízes da unidade
+
+A AH.7.439-C15 amplia o teste da seção anterior. Em cada componente de condutor (d=1,3,5,15), todas as raízes da unidade são (pmzeta_d^k), com (0\le k<d). Há (2\cdot6\cdot10\cdot30=3600) escolhas independentes. Para cada tupla, o mapa de avaliação racional determina um único polinômio de grau menor que 15; ele pertence a (R=\mathbb Z[C_{15}]) exatamente quando todos os coeficientes são inteiros.
+
+A matriz integral de avaliação tem determinante (30375=3^5\cdot5^3). A enumeração exata, com aritmética racional, dá:
+- alvo ((1,1,1,\eta_2)), ajustado por raízes em todos os fatores: 3600 casos, nenhum levantamento integral; denominadores mínimos 3 em 300 casos e 15 em 3300;
+- alvo ((1,1,u_5,1)), ajustado da mesma forma: 3600 casos, nenhum levantamento integral; denominador mínimo 15 em todos os casos.
+
+Logo as direções puras (eta_2) e (u_5) não admitem levantamento integral nem após qualquer escolha independente de raízes da unidade. A enumeração é mais ampla que as escolhas necessariamente compatíveis com os quadrados de Milnor; a ausência de soluções nessa família ampliada é, portanto, uma obstrução suficiente.
+
+Isso não exclui levantamentos de combinações mistas (\eta_2^a\eta_4^b u_5^c), nem determina o sub-reticulado global de unidades. Também não converte automaticamente um elemento integral em unidade: a inversibilidade de cada levantamento misto terá de ser verificada. O verificador reproduzível é `verificadores/ah7439_c15_root_twist_lifts.py`; a execução local passou, mas a CI remota específica ainda precisa concluir.

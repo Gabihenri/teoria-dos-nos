@@ -46,8 +46,8 @@ Todas satisfazem \(H_i^2=I\). Bases integrais explícitas para os reticulados fi
 | Classe | Base de \(T^+\) | Base de \(T^-\) | \(d(H)\) |
 |---|---|---|---:|
 | \(0011\) | \(e_3,S\) | \((-1,0,1,0),(0,-1,0,3)\) | 1 |
-| \(1101\) | \(e_2,e_3\) | \((-2,0,3,0),(0,-1,0,1)\) | 2 |
-| \(1111\) | \(e_2,e_3\) | \((-2,0,3,0),(-1,-3,0,3)\) | 6 |
+| \(1101\) | \(e_3,e_4\) | \((-2,0,3,0),(0,-1,0,1)\) | 2 |
+| \(1111\) | \(e_3,e_4\) | \((-2,0,3,0),(-1,-3,0,3)\) | 6 |
 
 Os determinantes das matrizes formadas concatenando as bases fixas e anti-fixas têm valores absolutos \(1,2,6\). Portanto,
 \[

@@ -406,3 +406,12 @@ A AH.7.455-C15 mostrou que as três variedades compactas planas associadas aos g
 A homologia integral distingue a primeira variedade das outras duas: a primeira tem torção \((\mathbb Z/2)^2\) em \(H_1\) e \(H_2\), enquanto as outras têm \(\mathbb Z/2\). As variedades segunda e terceira não são separadas por esses grupos de homologia; a distinção anterior por índice integral de holonomia continua necessária.
 
 A dualidade de Poincaré e o teorema dos coeficientes universais determinam os grupos de homologia e cohomologia, mas não os produtos cup. O anel de cohomologia integral, as classes características e as estruturas afins permanecem questões em aberto. Não foi estabelecida relação com o espaço lens \(L(15,1)\).
+
+
+## 35. O anel racional não distingue as três variedades (31/12/2026)
+
+A AH.7.456-C15 avançou dos números de Betti para a estrutura multiplicativa racional. As três variedades planas têm holonomia efetiva de ordem dois, com duas direções fixas e duas anti-fixas. A álgebra exterior de covetores tem como invariantes os geradores \(x,y\) de grau um e \(z=u\wedge v\) de grau dois. O anel é
+\[
+H^*(M_i;\mathbb Q)\cong\Lambda_{\mathbb Q}(x,y)\otimes\mathbb Q[z]/(z^2).
+\]
+Portanto, os três exemplos têm o mesmo anel racional. A informação de torção é apagada ao passar para \(\mathbb Q\), e o anel integral completo não foi calculado. Permanecem abertos os produtos cup envolvendo classes de torção, bem como as operações cohomológicas integrais.

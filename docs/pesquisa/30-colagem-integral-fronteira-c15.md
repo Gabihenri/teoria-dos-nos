@@ -980,3 +980,10 @@ M2:\quad\begin{pmatrix}0&0&0\\0&0&1\\0&1&1\end{pmatrix},
 M3:\quad\begin{pmatrix}0&0&1\\0&0&0\\1&0&1\end{pmatrix}.
 \]
 Todas são simétricas. Elas mostram que produtos cup não nulos são detectados na contribuição Tor, mas não determinam sozinhas o anel completo: ainda falta combinar com uma base demonstrada da imagem integral de \(H_2\) e verificar a geração total.
+
+
+## 30.84. Posto conjunto do emparelhamento cup de grau um (AH.7.517-C15)
+
+Combinando seis ciclos de comutadores bar e os ciclos Tor da AH.516, avaliamos todos os produtos de pares de caracteres da base AH.514. A eliminação gaussiana sobre \(\mathbb F_2\) dá postos 5, 2 e 2 para M1, M2 e M3. As dimensões UCT de \(H_2(F_2)\) são 6, 4 e 4. Logo, os produtos \(H^1\smile H^1\) não separam todas as dimensões: há direções que não são detectadas por esse emparelhamento. Linhas de avaliação nulas não provam que os ciclos correspondentes sejam nulos; podem representar classes não detectadas por produtos de grau um.
+
+**Conclusão:** a AH.517 não fornece uma base completa de \(H_2(F_2)\). É necessário construir cociclos de grau dois independentes ou usar operações adicionais para detectar as dimensões restantes. Verificador: \`verificadores/ah7517_c15_joint_cup_pairing_rank.py\`.

@@ -690,3 +690,8 @@ Toda restrição \(H^2(M_i;\mathbb Z)\to H^2(B\mathbb Z^2;\mathbb Z)\cong\mathbb
 ## 30.52. Avaliação do cociclo em 2-ciclos de relações (AH.7.484-C15)
 
 **Correção de auditoria:** A etapa anterior descrevia indevidamente caminhos de conjugação e quadrado como ciclos. A versão corrigida restringe-se aos seis ciclos bar genuínos de comutadores, com correções explícitas para os termos inversos. Na ordem (12),(13),(14),(23),(24),(34), as avaliações são M1 ((6,0,2,-6,0,2)), M2 ((6,0,6,-4,0,4)), M3 ((-6,0,-6,4,2,-4)). Ainda faltam as relações de 3-cadeias e uma base integral de (H_2).
+
+
+## 30.53. Coinvariantes de \(H_2(T^4;\mathbb Z)\) (AH.7.485-C15)
+
+A ação linear \(H_i\) induz \(\Lambda^2H_i\) na base dos seis produtos \(e_j\wedge e_k\). O cokernel de \(I-\Lambda^2H_i\), calculado por divisores determinantes, é \(\mathbb Z^2\oplus(\mathbb Z/2)^4\) em M1 e \(\mathbb Z^2\oplus(\mathbb Z/2)^2\) em M2/M3. O funcional \(x\wedge y\), com coordenadas iguais às avaliações da AH.484, anula a rede de relações e desce aos coinvariantes. Esse é o termo \(E^2_{0,2}\), não o \(H_2\) total do quociente; diferenciais e extensões permanecem por calcular. Verificador: \`verificadores/ah7485_c15_h2_torus_coinvariants.py\`.

@@ -10,3 +10,5 @@ Simulações fornecem evidência e ajudam a encontrar padrões ou contraexemplos
 - `whitehead_c7.py`: verifica aritmética exata das unidades de Bass selecionadas e o posto teórico de `Wh(C7)`; não calcula a torção de uma equivalência homotópica.
 
 - `avaliacoes_bass_c7.py`: avalia unidades de Bass nos caracteres complexos de `C7`; identidades exatas são acompanhadas de diagnósticos numéricos, sem alegar base integral ou torção de uma aplicação.
+
+- `unidades_ciclotomicas_reais.py`: verifica identidades polinomiais no subcampo real de `Q(zeta_7)` e apresenta um diagnóstico numérico do mapa logarítmico; não declara base fundamental de unidades.

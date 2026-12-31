@@ -507,3 +507,10 @@ O resultado determina \(H^0\) a \(H^4\) como grupos: \(H^1\) tem posto dois; \(H
 A AH.7.471-C15 calcula o produto dos dois geradores livres de \(H^1\) nas redes integrais invariantes. A transgressão de grau dois tem alvo finito, de modo que seu núcleo não é obtido impondo contração literalmente nula: é necessário exigir que a contração pertença à rede de cobordos. Com essa distinção, as coordenadas do produto na base de \(E_\infty^{0,2}\) são \((1,6)\), \((-1,6)\) e \((1,-6)\) nos três modelos. Em todos, a projeção livre é primitiva.
 
 A etapa não fecha ainda o produto integral em \(H^2\), porque esse grupo contém torção. Também não determina os quadrados dos geradores de grau um, que podem ser classes de ordem dois. A próxima análise precisa isolar precisamente essas parcelas torsionais antes de declarar o anel integral.
+
+
+## 51. Os quadrados de grau um desaparecem (31/12/2026)
+
+A AH.7.472-C15 elimina uma das ambiguidades multiplicativas: nenhum gerador integral de \(H^1\), nem qualquer combinação linear deles, tem quadrado não nulo. O argumento passa pela redução módulo dois: a classe reduzida levanta a coeficientes módulo quatro, anulando \(Sq^1\); em grau um, essa operação é o próprio quadrado. A estrutura de \(H^2\), com torção apenas de expoente dois e parte livre, então elimina a possibilidade de um quadrado oculto em \(2H^2\).
+
+O produto cruzado entre os dois geradores ainda pode ter uma componente torsional que não é detectada pela projeção livre de AH.7.471. A investigação continua, portanto, sem declarar completo o anel integral.

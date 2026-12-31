@@ -152,4 +152,6 @@ A publicação acompanha o repositório científico e organiza uma possível obr
 
 **AH.7.483-C15 (31/12/2026):** toda restrição de \(H^2(M_i;\mathbb Z)\) a subgrupos \(\mathbb Z^2\) tem alvo livre \(\mathbb Z\) e anula a torção. Os ideais \(\mathbb Z,2\mathbb Z,2\mathbb Z\) não determinam a componente torsional global.
 
-**AH.7.484-C15 (31/12/2026):** o cociclo global foi avaliado em 11 ciclos bar de relações por modelo (comutadores, conjugações e relação quadrática). Os valores são exatos; ainda não são coordenadas em \(H^2\), pois falta determinar relações de 3-cadeias.
+**AH.7.484-C15
+
+**Correção de auditoria:** Versão corrigida: AH.484 avalia o cociclo em seis ciclos bar genuínos de comutadores por modelo. As avaliações M3 foram corrigidas; faltam relações de 3-cadeias para obter coordenadas em (H^2).

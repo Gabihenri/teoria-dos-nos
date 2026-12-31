@@ -155,3 +155,12 @@ A etapa AH.7.432 trouxe uma mudança de estatuto para o caso C15. Até aqui, a u
 A expressão de F₃^(4) tem vários coeficientes não nulos, logo não é uma unidade trivial ±tʲ. Se sua classe no grupo de Whitehead tivesse ordem finita, alguma potência seria uma unidade trivial; o determinante transformaria isso numa potência de F₃^(4) igual a ±tʲ, tornando F₃^(4) uma unidade de ordem finita. O teorema clássico de Higman exclui essa possibilidade para unidades de ordem finita em anéis de grupo integrais de grupos abelianos finitos, salvo as unidades triviais.
 
 Concluímos, portanto, que a classe residual e sua inversa têm ordem infinita em Wh(C₁₅). É um avanço substantivo, mas não é ainda uma coordenatização: não conhecemos nesta etapa o vetor da torção numa base integral explícita. A diferença entre provar infinitude e calcular coordenadas deve permanecer clara na futura exposição.
+
+
+## 15. O posto global e o componente que carrega a torção (31/12/2026)
+
+Depois da prova de infinitude da AH.7.432, a etapa AH.7.433 forneceu o mapa estrutural que faltava para organizar a busca de coordenadas. O grupo de Whitehead de C15 tem posto quatro. As avaliações da unidade residual nas componentes de ordens 3 e 5 são, respectivamente, 1 e uma raiz da unidade; portanto, depois de eliminar as unidades triviais, a classe não recebe contribuição dessas duas componentes.
+
+A contribuição está concentrada no componente de condutor 15. O vetor logarítmico nas quatro embeddings conjugadas foi calculado numericamente e é não nulo, com soma zero, como esperado para a norma absoluta de uma unidade. A leitura editorial deve separar esse vetor real de coordenadas inteiras: ele localiza a direção aritmética, mas não determina a posição da unidade no reticulado integral.
+
+A etapa seguinte pode, assim, concentrar a construção de uma base integral nas unidades do campo real de condutor 15, mantendo a direção do condutor 5 explicitamente nula para a torção considerada. O objetivo não é apenas obter um conjunto de unidades independentes, mas certificar índice 1 para que se possa falar em base integral.

@@ -526,3 +526,8 @@ Ainda não calculamos o produto de cociclos \(\bar x_1\smile\bar x_2\). As dimen
 ## 53. O mapa cup em grau (1,1) (31/12/2026)
 
 Com os quadrados de classes de grau um anulados e a anticomutatividade graduada, o mapa \(H^1\otimes H^1\to H^2\) reduz-se a um único gerador \(z=x_1\smile x_2\). A projeção livre primitiva encontrada anteriormente garante que esse gerador tem ordem infinita. Assim, o mapa inteiro tem imagem \(\mathbb Z\) e núcleo explícito. Resta identificar a componente de \(z\) na torção de \(H^2\), distinção que a estrutura aditiva, sozinha, não fornece.
+
+
+## 53. Do homomorfismo ao cociclo (31/12/2026)
+
+A AH.7.475-C15 explicita os representantes do produto de dois geradores de \(H^1\). A relação \(g^2=T(a_i)\) fixa o valor de cada homomorfismo no levantamento \(g\), informação que não pode ser descartada ao escrever os cociclos. A fórmula \(c(u,v)=\varphi(u)\psi(v)\) dá um representante concreto. O desafio restante é converter esse representante numa classe do complexo finito que calcula \(H^2\), distinguindo a parcela livre já conhecida da parcela torsional.

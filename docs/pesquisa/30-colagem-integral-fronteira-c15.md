@@ -1108,3 +1108,12 @@ A última condição explicita a compatibilidade de \(s\) com \(s^2=z^qt^a\), au
 Aplicando todas as mudanças \(u\in\mathbb F_2^4\) dos levantamentos das translações às tuplas que passaram pela auditoria AH.531, obtêm-se 8 órbitas de tamanho 2 em M1, e 2 órbitas de tamanho 4 em cada um de M2 e M3. As órbitas permanecem dentro do conjunto de tuplas válidas e particionam-no integralmente.
 
 As contagens são relativas à ação de equivalência específica do ansatz de classe dois. Não são dimensões de \(H^2\), nem classificam todas as extensões centrais possíveis; equivalências mais gerais ainda não foram excluídas. Faltam cociclos bar globais para representantes e comparação rigorosa com a UCT. A classe de Whitehead em C15 permanece não determinada.
+
+
+## 30.100. Correção da lei de grupo e das restrições do ansatz (AH.7.533-C15)
+
+A auditoria identificou que o termo de multiplicação usado anteriormente não codificava os comutadores: a condição de índice tinha sinal incompatível com a enumeração dos pares \(i<j\). Com a forma normal \(t_1^{v_1}\cdots t_4^{v_4}z^k\) e a convenção \([t_i,t_j]=z^{c_{ij}}\), a forma bilinear correta é \(f_c(v,w)=\sum_{i<j}v_jw_i c_{ij}\pmod2\).
+
+A avaliação direta das relações completas, incluindo a multiplicação ordenada das imagens dos geradores, produziu sistemas afins exatos de posto 4, 5 e 5 em M1, M2 e M3. As dimensões correspondentes são 7, 6 e 6, com 128, 64 e 64 tuplas válidas. A afinidade e a equivalência entre o sistema extraído e a auditoria direta foram verificadas em todas as 2048 tuplas de cada modelo.
+
+Os resultados anteriores de AH.529–532 que dependiam da lei defeituosa ou da equação linear incompleta ficam substituídos. Com a lei corrigida, AH.532 fornece 64, 16 e 16 órbitas, respectivamente. Isso continua sendo uma classificação apenas dentro do ansatz e da ação de mudança dos levantamentos; não são classes de \(H^2\). A classe de Whitehead em C15 permanece não determinada.

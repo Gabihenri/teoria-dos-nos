@@ -1244,4 +1244,6 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 
 - [Etapa AH.7.483-C15 — invisibilidade da torção sob restrições — 31/12/2026](etapa-583cz3ah7-483-c15-torsion-invisibility-restrictions-2026-12-31.md) — lema de invisibilidade para alvos livres.
 
-- [Etapa AH.7.484-C15 — avaliação do cociclo em 2-ciclos de relações — 31/12/2026](etapa-583cz3ah7-484-c15-relator-cycle-cup-2026-12-31.md) — avaliação bar explícita do cociclo global.
+- [Etapa AH.7.484-C15
+
+**Correção de auditoria:** Versão corrigida: seis ciclos bar genuínos de comutadores, com correções para os termos inversos.

@@ -45,6 +45,18 @@ beta_inv = t**5 + t**4 + t**3 + t**2
 rhs = red_O(t**3 * alpha_inv**2 * beta_inv)
 assert red_O(F3 - rhs) == 0
 
-print("OK: chain-map equations, unit inverse, cancellation, and Wh(C7) coordinates")
+
+# Second admissible fundamental-group multiplier a=5 (a=-2 mod 7).
+# Here the domain differential is t^5-1, not t^2-1.
+F1_alt = sum(t**(4*j) for j in range(10))
+F1_alt = red_R(F1_alt)
+F3_alt = red_R((1 + t + t**2 + t**3 + t**4) * F1_alt - 7*N)
+F3_alt_inv = t**6 + t**3 - t**2 + t - 1
+assert red_R((t**4 - 1) * F1_alt - (t**5 - 1)) == 0
+assert red_R((t - 1) * F3_alt - (t**5 - 1) * F1_alt) == 0
+assert red_R(F3_alt * F3_alt_inv) == 1
+assert red_O(F3_alt - t**6 * alpha_inv**2 * beta_inv) == 0
+
+print("OK: both admissible multipliers a=2 and a=5; exact chain maps and same Wh(C7) class")
 print("F3 inverse in Z[C7]:", F3_inv)
 print("F3(zeta7) = zeta7^3 * alpha^(-2) * beta^(-1)")

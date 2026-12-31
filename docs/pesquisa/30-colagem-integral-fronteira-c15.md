@@ -1014,3 +1014,16 @@ Consequentemente, o complexo bar normalizado calcula a cohomologia global \(H^*(
 ## 30.87. Auditoria cruzada independente dos ciclos Tor (AH.7.520-C15)
 
 As construções bar AH.501 e AH.516, desenvolvidas por procedimentos distintos, foram comparadas. Reutilizamos as cadeias AH.501 e avaliamos todos os pares dos caracteres da base AH.514. As 50 entradas (32 em M1, 9 em M2 e 9 em M3) coincidem exatamente com as matrizes AH.516. Isso confirma independentemente as avaliações cup nos ciclos Tor selecionados. Não prova que esses ciclos gerem todo \(H_2(F_2)\); a geração permanece uma questão de homologia, não resolvida pela concordância das avaliações.
+
+
+## 30.88. Detecção da imagem de Frobenius nos ciclos Tor da UCT (AH.7.521-C15)
+
+Para cada caráter \(\chi\in H^1(M_i;\mathbb F_2)\), o quadrado de Frobenius coincide com \(Sq^1(\chi)\). Avaliamos o cociclo \(c_{\chi,\chi}(g,h)=\chi(g)\chi(h)\) nos ciclos Tor explícitos da AH.516. As matrizes, com linhas indexadas pelos ciclos Tor e colunas pelos caracteres AH.514, são
+\[
+A_{M_1}=\begin{pmatrix}0&0&1&0\\0&0&0&1\end{pmatrix},\qquad
+A_{M_2}=\begin{pmatrix}0&0&1\end{pmatrix},\qquad
+A_{M_3}=\begin{pmatrix}0&0&1\end{pmatrix}.
+\]
+Os postos são 2, 1 e 1, iguais aos postos globais de \(Sq^1\) em AH.508. Seja \(E_i\) o mapa de avaliação nos ciclos Tor. Como \(\ker Sq^1\subseteq\ker E_i\) e os dois mapas têm o mesmo posto, seus núcleos coincidem. Logo as avaliações Tor detectam injetivamente a imagem de \(Sq^1\), identificando as classes quadráticas de grau um que não levantam integralmente.
+
+**Limite:** isso detecta a imagem de \(Sq^1\), mas não gera todo \(H_2(M_i;\mathbb F_2)\), nem completa o anel cup. Não altera a classificação da torção de Whitehead, que permanece aberta. Verificador: \`verificadores/ah7521_c15_frobenius_tor_detection.py\`.

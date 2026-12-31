@@ -1052,3 +1052,10 @@ Para cada caráter \(\\chi:\\Gamma\\to\\mathbb F_2\), tomando o levantamento bin
 O numerador é par; a identidade de cobordo implica \(\\delta b_\\chi=0\) em cochains inteiras. Módulo dois, \(b_\\chi(g,h)=\\chi(g)\\chi(h)\), de modo que sua redução é o cociclo \(\\chi\\smile\\chi=Sq^1(\\chi)\). As avaliações nos ciclos UCT-Tor recuperam as matrizes diagonais da AH.521: M1 tem linhas (0,0,1,0) e (0,0,0,1); M2/M3 têm (0,0,1).
 
 **Limite:** são representantes globais da imagem de \(Sq^1\), não cociclos adicionais independentes que completem \(H^2(\\Gamma;\\mathbb F_2)\). A construção não identifica o quociente completo cociclos/cobordos e não determina a classe de Whitehead. Verificador: \`verificadores/ah7524_c15_integral_bockstein_bar_cocycles.py\`.
+
+
+## 30.92. Não trivialidade e independência das classes de Bockstein (AH.7.525-C15)
+
+Para cada caráter \(\\chi\), o cociclo integral \(b_\\chi\) de AH.524 satisfaz a identidade cochain-level \(2b_\\chi=\\delta\\tilde\\chi\). Sua classe integral é, portanto, anulada por 2. A redução módulo dois é \(\\chi\\smile\\chi\). As avaliações nos ciclos UCT-Tor de AH.516 dão matrizes de posto 2 (M1), 1 (M2) e 1 (M3), com linhas não nulas. Como avaliações de cociclos em ciclos se anulam para cobordos, esses valores certificam não trivialidade e independência das classes detectadas.
+
+**Ressalva:** a conclusão vale para as classes detectadas pelos ciclos construídos; não prova que esses ciclos gerem todo \(H_2(\\Gamma;\\mathbb F_2)\), nem que as classes de Bockstein gerem todo \(H^2\). A identificação dos representantes associados às demais direções de Cartan–Leray permanece em aberto. A classe de Whitehead em C15 continua não determinada. Verificador: \`verificadores/ah7525_c15_bockstein_class_independence.py\`.

@@ -1,0 +1,23 @@
+name: Verify AH.7.503 structural constraints for H1 x H2
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "verificadores/ah7503_c15_h1_h2_structural_constraints.py"
+      - ".github/workflows/verify-stage583cz3ah7-503-c15.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  h1-h2-structural:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Verify universal cup-product constraints
+        run: python verificadores/ah7503_c15_h1_h2_structural_constraints.py

@@ -291,3 +291,6 @@ O quociente \(W_i=H^1(F_2)/\operatorname{im}H^1(\mathbb Z)\) é útil para conta
 
 
 **AH.7.529-C15 (31/12/2026):** formulado um ansatz de levantamentos centrais de classe dois com 11 parâmetros sobre F2. As restrições de conjugação dupla e preservação da forma de comutadores têm postos 3/4/4, deixando espaços de soluções de dimensões 8/7/7. Esses espaços ainda não foram quocientados por mudanças de levantamento e não são identificados com H². [Etapa AH.529](diario_de_pesquisa/etapa-583cz3ah7-529-c15-class2-central-lift-constraints-2026-12-31.md).
+
+
+**AH.7.530-C15 (31/12/2026):** no ansatz central de classe dois, a ação das mudanças de levantamento tem postos 1, 2 e 2 em M1, M2 e M3. Os quocientes do espaço linear restrito têm dimensões 7, 5 e 5. Esses valores classificam somente o ansatz e não são dimensões de H². [Etapa AH.530](diario_de_pesquisa/etapa-583cz3ah7-530-c15-central-lift-gauge-quotient-2026-12-31.md).

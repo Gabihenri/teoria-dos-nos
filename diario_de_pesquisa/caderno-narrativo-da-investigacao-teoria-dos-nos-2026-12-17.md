@@ -667,3 +667,8 @@ A AH.500 esclarece por que os seis ciclos bar da AH.484 não bastam para decidir
 ## 79. As classes Tor são representadas por cadeias bar explícitas (31/12/2026)
 
 A AH.501 constrói cadeias bar \(B_q\) com fronteira \(2z\), representando os geradores da contribuição UCT que faltavam. As avaliações do produto cup são \(0,3\) em M1, \(0\) em M2 e \(-24\) em M3. A paridade é \((0,1)\) em M1 e zero nos outros modelos. Portanto, a componente torsional de \(x_1\smile x_2\) é não nula em M1 e nula em M2/M3. A primeira versão do verificador continha uma asserção errada de paridade uniforme; a CI a detectou, e a conclusão documental foi corrigida.
+
+
+## 80. O mapa cup de grau (1,1) está determinado (31/12/2026)
+
+A AH.502 reúne os quadrados nulos, a anticomutatividade e a componente torsional detectada na AH.501. Para \(u=ax_1+bx_2\) e \(v=cx_1+dx_2\), o produto é \((ad-bc)x_1x_2\). A imagem é infinita cíclica nos três modelos. A diferença entre M1 e M2/M3 está no componente torsional de \(x_1x_2\): não nulo em M1 e nulo nos outros. Permanecem por calcular os produtos envolvendo graus superiores.

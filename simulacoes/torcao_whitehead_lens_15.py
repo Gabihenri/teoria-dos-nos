@@ -1,23 +1,22 @@
 #!/usr/bin/env python3
-"""Exact group-ring checks for candidate maps L(15,1) -> L(15,1)."""
+"""Exact group-ring and cyclotomic-component checks for L(15,1)."""
 import sympy as sp
 
 t = sp.symbols("t")
 rel = t**15 - 1
 N = sum(t**i for i in range(15))
 
-def red(x):
-    return sp.rem(sp.expand(x), rel, t)
+def red(x, modulus=rel):
+    return sp.rem(sp.expand(x), modulus, t)
 
 roots = [a for a in range(15) if (a*a - 1) % 15 == 0]
 assert roots == [1, 4, 11, 14]
 
 F1_a1 = 1
 F3_a1 = 1
-assert red((t - 1)*F1_a1 - (t**1 - 1)) == 0
-assert red((t - 1)*F3_a1 - (t**1 - 1)*F1_a1) == 0
-assert red(F3_a1*1) == 1
-assert F3_a1.subs(t, 1) == 1
+assert red((t - 1)*F1_a1 - (t - 1)) == 0
+assert red((t - 1)*F3_a1 - (t - 1)*F1_a1) == 0
+assert red(F3_a1) == 1
 
 F1_a4 = 1 + t + t**2 + t**3
 F3_a4 = red(F1_a4**2 - N)
@@ -26,6 +25,24 @@ F3_a4_inv = (2*t - t**2 - t**3 + t**4 + t**5 - t**6 - t**7
 assert red((t - 1)*F1_a4 - (t**4 - 1)) == 0
 assert red((t - 1)*F3_a4 - (t**4 - 1)*F1_a4) == 0
 assert red(F3_a4*F3_a4_inv) == 1
-assert sp.expand(F3_a4.subs(t, 1)) == 1
+assert red(F3_a4.subs(t, 1) - 1) == 0
 
-print("OK: admissible multipliers and exact chain/unit identities for a=1,4")
+# Rational Wedderburn/cyclotomic components for divisors 3, 5, 15.
+component_values = {}
+component_norms = {}
+for conductor in (3, 5, 15):
+    phi = sp.cyclotomic_poly(conductor, t)
+    value = red(F3_a4, phi)
+    component_values[conductor] = value
+    component_norms[conductor] = sp.resultant(phi, value, t)
+    assert component_norms[conductor] in (1, -1)
+
+assert component_values[3] == 1
+assert component_values[5] == t**3
+assert component_norms == {3: 1, 5: 1, 15: 1}
+
+print("OK: C15 chain/unit identities and cyclotomic component norms")
+print("Phi_3 component:", component_values[3])
+print("Phi_5 component:", component_values[5])
+print("Phi_15 component:", component_values[15])
+print("Norms:", component_norms)

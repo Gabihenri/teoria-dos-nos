@@ -297,3 +297,6 @@ O quociente \(W_i=H^1(F_2)/\operatorname{im}H^1(\mathbb Z)\) é útil para conta
 
 
 **AH.7.531-C15 (31/12/2026):** auditoria exaustiva da lei de grupo de classe dois sobre as 2.048 tuplas binárias por modelo, verificando preservação dos comutadores, conjugação dupla e \(\varphi(t^a)=t^a\). Sobreviveram 16 tuplas em M1 e 8 em M2/M3. São apresentações do ansatz que passam nas relações implementadas, não classes de H². [Etapa AH.531](diario_de_pesquisa/etapa-583cz3ah7-531-c15-full-class2-relation-audit-2026-12-31.md).
+
+
+**AH.7.532-C15 (31/12/2026):** as tuplas válidas da auditoria AH.531 foram particionadas pelas mudanças de levantamento: M1 tem 8 órbitas de tamanho 2; M2 e M3 têm 2 órbitas de tamanho 4 cada. São órbitas no ansatz auditado, não classes de H² nem classificação completa de extensões. [Etapa AH.532](diario_de_pesquisa/etapa-583cz3ah7-532-c15-survivor-gauge-orbits-2026-12-31.md).

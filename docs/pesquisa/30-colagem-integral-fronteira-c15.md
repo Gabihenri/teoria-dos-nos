@@ -1145,3 +1145,10 @@ Registro detalhado: [AH.7.537-C15](../../diario_de_pesquisa/etapa-583cz3ah7-537-
 Para cada parâmetro que satisfaz o predicado relacional completo de AH.531, verifica-se \(\varphi^2(t_j)=t^at_jt^{-a}\) nos quatro geradores, além de \(\varphi(z)=z\) e \(\varphi(t^a)=t^a\). Como os dois lados da identidade de ação quadrada são homomorfismos, a igualdade nos geradores estende-se a todo \(N_c\). Em particular, \(\varphi\) fixa \(z^qt^a\), como exige a relação \(s^2=z^qt^a\).
 
 A auditoria AH.537 foi corrigida após o CI mostrar que sua primeira versão testava parâmetros fora do conjunto admissível. Detalhes e limites: [AH.7.538-C15](../../diario_de_pesquisa/etapa-583cz3ah7-538-c15-acao-quadrada-invariancia-elemento-quadrado-2026-12-31.md).
+
+
+## 30.106 — AH.7.539-C15: construção da extensão por sistema de fatores
+
+Com \(u=z^qt^a\), toma-se \(\alpha(1,1)=u\) e \(\alpha(e,d)=1\) nos outros três pares de \(C_2\). A lei \((n,e)(m,d)=(n\varphi^e(m)\alpha(e,d),e+d)\) é associativa quando \(\varphi^2=\operatorname{Inn}(u)\) e \(\varphi(u)=u\). Essas condições foram verificadas para os parâmetros admissíveis de AH.531; a identidade em todos os elementos segue do argumento de homomorfismos e da redução dos oito casos do quociente. A construção permanece condicionada ao ansatz C15 e não conclui a classificação de \(H^2\) ou a classe de Whitehead.
+
+Detalhes: [AH.7.539-C15](../../diario_de_pesquisa/etapa-583cz3ah7-539-c15-construcao-sistema-fatores-associatividade-2026-12-31.md).

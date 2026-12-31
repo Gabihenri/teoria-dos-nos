@@ -675,3 +675,8 @@ Escolhendo \(b_i\) independente de \(a_i\) na rede fixa de \(H_i\), o subgrupo \
 ## 30.49. Funcional de restrição na rede fixa completa (AH.7.481-C15)
 
 A rede fixa integral \(\Lambda_i^+=\ker(H_i-I)\cap\mathbb Z^4\) tem bases \(e_3,e_4\) em M1 e \(e_2,e_3\) em M2/M3. O funcional \(\ell_i(b)=p\,y(b)-q\,x(b)\), com \(p=x(a_i)/2,q=y(a_i)/2\), representa a avaliação do cup em \((g,T(b))\). Suas coordenadas são \((0,1),(0,-2),(0,2)\), respectivamente. Assim, sua imagem é \(\mathbb Z\) em M1 e \(2\mathbb Z\) em M2/M3. Isso não determina a componente torsional global. Verificador: \`verificadores/ah7481_c15_full_fixed_lattice_cup.py\`.
+
+
+## 30.50. Núcleo e conúcleo do funcional de restrição (AH.7.482-C15)
+
+Na base integral \(B_i=(a_i,b_i)\) da rede fixa, o funcional da AH.481 tem coordenadas \((0,1),(0,-2),(0,2)\). Seu núcleo é \(\mathbb Z a_i\) em todos os modelos; as imagens são \(\mathbb Z,2\mathbb Z,2\mathbb Z\), e os conúcleos, respectivamente, \(0,\mathbb Z/2,\mathbb Z/2\). O fator dois é uma obstrução à sobrejetividade do funcional na rede fixa, não uma identificação automática com a torção de \(H^2\). Verificador: \`verificadores/ah7482_c15_restriction_kernel_cokernel.py\`.

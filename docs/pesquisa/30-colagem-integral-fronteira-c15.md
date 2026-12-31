@@ -585,3 +585,12 @@ H^4&\mathbb Z&\mathbb Z&\mathbb Z
 \end{array}
 \]
 Esta é a estrutura aditiva integral, não o anel: os produtos cup envolvendo classes de torção e os quadrados de classes de grau dois permanecem por calcular. Verificador: \`verificadores/ah7470_c15_additive_cohomology.py\`.
+
+
+## 30.40. Produto cup dos geradores livres de \(H^1\) (AH.7.471-C15)
+
+Para os pares de geradores de \(H^1\) determinados na AH.7.458, a AH.7.471 calcula o produto exterior na rede invariante \(\Lambda^2T_i^*\) e impõe a condição de estar no núcleo integral de \(d_2^{0,2}\), isto é, que a contração pertença à rede de cobordos \((I+H_i^T)T_i^*\). A condição é resolvida por Smith e Hermite, não por anulação da contração como vetor integral.
+
+Nas bases integrais obtidas para \(E_\infty^{0,2}\), as coordenadas da projeção de \(x_1\smile x_2\) são \((1,6)\), \((-1,6)\) e \((1,-6)\), para \(M_1,M_2,M_3\), respectivamente. Em particular, essa projeção é primitiva em cada rede livre de grau dois e gera a linha exterior racional, compatível com a AH.7.456.
+
+O resultado é apenas a projeção para \(H^2/T_i\cong E_\infty^{0,2}\). A possível componente em \(T_i\), bem como os quadrados \(x_1^2,x_2^2\), não foi determinada. Em grau um, a anticomutatividade graduada não permite descartar esses quadrados, pois eles podem ser 2-torção. Verificador: \`verificadores/ah7471_c15_cup_h1_h1.py\`.

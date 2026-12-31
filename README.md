@@ -52,10 +52,11 @@ Textos, diagramas e tabelas são disponibilizados sob [CC BY 4.0](LICENSE-CC-BY-
 
 ## Estado atual e estrutura editorial (31/12/2026)
 
-A publicação acompanha o repositório científico e organiza uma possível obra em capítulos numerados e encadeados. Os capítulos 1–29 constituem a sequência editorial inicial; o capítulo 30 inicia a exposição da colagem integral de Z[C15] e da fronteira externa. Os documentos de fundamentals/ e fundamentos/ permanecem como corpus técnico, não como substitutos dos capítulos.
+A publicação acompanha o repositório científico e organiza uma possível obra em capítulos numerados e encadeados. Os capítulos 1–29 constituem a sequência editorial inicial; o capítulo 30 desenvolve a colagem integral de Z[C15], a torção e a distinção entre homotopia e simplicidade; o capítulo 31 inicia a generalização aritmética das órbitas de multiplicadores em ordens ímpares. Os documentos de fundamentals/ e fundamentos/ permanecem como corpus técnico, não como substitutos dos capítulos.
 
 - [Publicação científica](https://gabihenri.github.io/teoria-dos-nos/) — versão pública; cada capítulo sintetiza os registros técnicos e explicita limites.
 - [Capítulo 30 — Colagem integral e fronteira externa em C15](docs/pesquisa/30-colagem-integral-fronteira-c15.md).
+- [Capítulo 31 — Órbitas aritméticas dos multiplicadores em ordens ímpares](docs/pesquisa/31-orbitas-aritmeticas-multiplicadores-ordem-impar.md).
 - [Índice-mestre](indice-mestre.md) — sumário técnico global e mapa dos registros.
 - [Caderno narrativo](diario_de_pesquisa/caderno-narrativo-da-investigacao-teoria-dos-nos-2026-12-17.md) — memória histórica e metodológica, sem substituir demonstrações.
 
@@ -72,3 +73,6 @@ A publicação acompanha o repositório científico e organiza uma possível obr
 
 
 **Atualização AH.7.448-C15 (31/12/2026):** as quatro classes homotópicas de autoequivalências de grau +1 de L(15;1,1) se agrupam em {1,14} e {4,11}. A classificação por representações permite homeomorfismos somente para a=±1. Assim, a primeira órbita tem torção zero e contém homeomorfismos; a segunda tem torção (0,−2,0,3), é não simples e não contém representante homeomorfismo. Ver [AH.7.448-C15](diario_de_pesquisa/etapa-583cz3ah7-448-c15-significado-topologico-torcao-homotopia-simplicidade-2026-12-31.md).
+
+
+**Atualização AH.7.449 (31/12/2026):** para todo n ímpar maior que 1, a congruência a²≡1 (mod n) tem 2^ω(n) soluções e 2^(ω(n)−1) órbitas sob a↔−a. Trata-se de um teorema aritmético; não implica que as órbitas sejam distinguidas por torção de Whitehead. O próximo caso composto proposto para análise topológica é n=21. Exposição: [capítulo 31](docs/pesquisa/31-orbitas-aritmeticas-multiplicadores-ordem-impar.md) e [registro AH.7.449](diario_de_pesquisa/etapa-583cz3ah7-449-orbitas-aritmeticas-multiplicadores-ordem-impar-2026-12-31.md).

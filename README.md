@@ -208,3 +208,6 @@ A publicação acompanha o repositório científico e organiza uma possível obr
 
 
 **AH.7.504-C15 (31/12/2026):** para z=x₁∪x₂, associatividade e x₁²=x₂²=0 dão x₁∪z=x₂∪z=0 nos três modelos. Isso não determina produtos com o outro gerador livre ou com os geradores torsionais independentes. Verificador: verificadores/ah7504_c15_h1_cup_z_vanish.py.
+
+
+**AH.7.505-C15 (31/12/2026):** dualidade de Poincaré e a classe primitiva isotrópica z̄ implicam que a forma de interseção livre é equivalente a [[0,1],[1,m_i]], unimodular, assinatura (1,1). A paridade de m_i permanece em aberto. Verificador: verificadores/ah7505_c15_intersection_form_constraints.py.

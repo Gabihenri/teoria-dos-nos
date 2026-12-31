@@ -121,3 +121,8 @@ Não houve CI remota nesta etapa.
 ## 8. Encadeamento editorial
 
 Atualiza o capítulo 30: a classe residual não só tem ordem infinita, mas está concentrada no componente ciclotômico de condutor 15; o posto total do grupo de Whitehead é 4, dos quais três graus livres estão associados ao campo real de condutor 15 e um ao de condutor 5. As coordenadas integrais continuam explicitamente pendentes.
+
+
+## Nota de precisão integral — auditoria de continuidade 31/12/2026
+
+As avaliações \(F(\zeta_3)=1\) e \(F(\zeta_5)=\zeta_5^3\) mostram que as projeções da classe para os componentes racionais de condutores 3 e 5 são triviais após quociente por raízes da unidade. Isso não autoriza, sem uma decomposição integral certificada da ordem \(\mathbb Z[C_{15}]\), afirmar que a coordenada numa “direção integral de condutor 5” é zero em uma base integral arbitrária. A formulação segura é a trivialidade das projeções racionais nessas componentes; as coordenadas integrais dependem da colagem e permanecem em aberto.

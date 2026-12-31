@@ -9,7 +9,7 @@ A teoria algébrica de \(K\)-grupos fornece uma linguagem para estudar como mód
 
 O caso de ordem 15 é o primeiro caso composto que surge nesta família depois dos exemplos de ordem prima. Ele exige cuidado adicional: a decomposição racional do anel de grupo em componentes ciclotômicas não é uma decomposição integral em produto direto. As congruências de colagem são parte essencial do problema.
 
-Este capítulo organiza o percurso das etapas AH.7.405–444-C15 e as auditorias de continuidade subsequentes. Não afirma originalidade, prioridade ou completude da literatura; é uma exposição encadeada dos cálculos documentados e das questões que ainda precisam ser resolvidas.
+Este capítulo organiza o percurso das etapas AH.7.405–446-C15 e as auditorias de continuidade subsequentes. Não afirma originalidade, prioridade ou completude da literatura; é uma exposição encadeada dos cálculos documentados e das questões que ainda precisam ser resolvidas.
 
 ## 30.2. O mapa celular e a unidade residual
 
@@ -418,3 +418,34 @@ e tem índice 16 em \(\mathbb Z^3\). Para cada resíduo, os 30 ajustes admissív
 Os três geradores têm levantamentos unitários explícitos \(P_1,P_2,P_3\) e inversos integrais; além disso, \(P_2^2P_3^{-1}=U_4=\eta_4-N\).
 
 O reticulado AH.7.441-C15 é a interseção de \(L_{\rm real}\) com a sub-rede de coordenadas pares \((a,b)\) correspondente à família \((\eta_2,\eta_4,u_5)\). Essa interseção tem índice 2 em \(L_{\rm real}\). O índice 8 da AH.7.441 é relativo à família antiga; o índice 16 desta seção é relativo à base integral real completa. A direção não real \(\lambda=1-\zeta_{15}\) e as coordenadas globais em \(\operatorname{Wh}(C_{15})\) continuam fora do escopo.
+
+
+## 30.27. Base integral de Whitehead e coordenadas da unidade residual
+
+A AH.7.446-C15 determina o grupo de unidades do pullback \(R=A\times_{C_0}B\) por uma congruência de expoentes. Se \(\alpha=(-1,\varphi^2)\in A^\times\) e
+\[
+\beta_1=(1,\xi_2),\quad
+\beta_2=(-1,\xi_4),\quad
+\beta_3=(-1,u_5^2)\in B^\times,
+\]
+a condição de colagem é
+\[
+6m-5a-2c-4b\equiv0\pmod8
+\]
+para \(\alpha^m\beta_1^a\beta_2^b\beta_3^c\). O reticulado tem índice 8 e base
+\[
+(3,2,0,0),\ (6,0,1,0),\ (3,0,0,1),\ (4,0,0,0).
+\]
+Os quatro levantamentos integrais \(V_1,\ldots,V_4\) e seus inversos estão listados na AH.7.446-C15 e verificados por multiplicação cíclica exata. Como \(SK_1(\mathbb Z[C_{15}])=0\) e a torção das unidades é \(\{\pm C_{15}\}\), suas classes formam uma base integral de \(\operatorname{Wh}(C_{15})\).
+
+A unidade residual satisfaz
+\[
+U_4=\eta_4-N=V_2^2V_4^{-3},\qquad
+F_3^{(4)}=t^3U_4.
+\]
+O fator \(t^3\) é torsão e desaparece em \(\operatorname{Wh}(C_{15})\). Portanto, na base \(([V_1],[V_2],[V_3],[V_4])\),
+\[
+\boxed{[F_3^{(4)}]=(0,2,0,-3),\quad
+[F_3^{(4)}]^{-1}=(0,-2,0,3).}
+\]
+A não trivialidade e a infinitude da classe, antes provadas em AH.7.432, recebem agora coordenadas integrais explícitas. A comparação de todos os multiplicadores admissíveis e a interpretação geométrica permanecem como tarefas posteriores.

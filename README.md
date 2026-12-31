@@ -310,3 +310,5 @@ O quociente \(W_i=H^1(F_2)/\operatorname{im}H^1(\mathbb Z)\) é útil para conta
 **Atualização AH.7.536-C15 (31/12/2026):** foi isolado o lema estrutural: sob as condições de compatibilidade da ação \(\varphi\), da relação \(s^2=z^qt^a\) e da forma normal, a associatividade da extensão implica a identidade de 2-cociclo do fator de seção. A conclusão é condicional; não homologa a enumeração de AH.535 nem determina a classe de Whitehead em C15.
 
 **Atualização AH.7.537-C15 (31/12/2026):** verificada a unimodularidade de \(H\), a identidade \(H^2=I\), a invariância de \(a\) e a preservação dos seis comutadores para todos os parâmetros binários do ansatz. Isso estabelece o automorfismo \(\varphi\) de \(N_c\), mas não conclui por si só a compatibilidade da relação de quadrado de \(s\), a classificação de \(H^2\) ou a classe de Whitehead.
+
+**Atualização AH.7.538-C15 (31/12/2026):** auditadas a ação quadrada \(\varphi^2=\operatorname{Inn}(t^a)\) e a invariância de \(z^qt^a\) para os parâmetros que satisfazem o predicado relacional completo de AH.531. A auditoria anterior AH.537 foi corrigida para não incluir parâmetros incompatíveis.

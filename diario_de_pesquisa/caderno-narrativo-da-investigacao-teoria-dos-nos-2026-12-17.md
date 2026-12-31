@@ -452,3 +452,9 @@ A auditoria também impediu uma conclusão precipitada. O alvo de \(d_2^{1,2}\) 
 A AH.7.462-C15 retomou os grupos \(E_2^{3,1}\), que haviam sido calculados na etapa anterior e não podiam ser descartados por simples anulação. O produto cup com a classe de extensão, combinado à contração entre bivetores duais e translações, fornece representantes explícitos para \(d_2^{1,2}\).
 
 A checagem das redes integrais mostra que a aplicação é bem definida nos quocientes e que as imagens geram todo o alvo nos três modelos. Assim, \(d_2^{1,2}\) é sobrejetivo em cada variedade e \(E_3^{3,1}=0\). A conclusão é precisa, mas local: outros termos da sequência espectral e as extensões aditivas ainda precisam ser acompanhados antes de reconstruir a cohomologia integral final.
+
+## 42. A transgressão de grau três deixa uma classe residual apenas em \(M_1\) (31/12/2026)
+
+A AH.7.463-C15 levou a contração com a classe de extensão ao terceiro grau exterior. O cálculo integral encontrou \(E_2^{0,3}\cong\mathbb Z^2\) nas três variedades, mas os alvos são diferentes: \(M_1\) possui \(E_2^{2,2}\cong(\mathbb Z/2)^2\), enquanto os alvos de \(M_2\) e \(M_3\) são nulos.
+
+Em \(M_1\), uma das duas classes invariantes contrai para uma classe não nula de ordem dois, enquanto a outra tem contração zero. O diferencial tem, portanto, imagem \(\mathbb Z/2\) e núcleo de índice dois. Em \(M_2\) e \(M_3\), ele se anula por ausência de alvo. A página \(E_3\) conserva uma classe de torção em \(E_3^{2,2}\) somente no primeiro modelo. O resultado ainda é parcial: a sequência espectral precisa ser acompanhada até a estabilização e suas extensões aditivas resolvidas.

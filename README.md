@@ -303,3 +303,6 @@ O quociente \(W_i=H^1(F_2)/\operatorname{im}H^1(\mathbb Z)\) é útil para conta
 
 
 **Correção AH.7.533-C15 (31/12/2026):** a lei de grupo de classe dois foi corrigida e as restrições completas foram extraídas diretamente das relações. Resultados substitutos: M1 128 tuplas válidas; M2 e M3 64 cada. As órbitas AH.532 recalculadas são 64, 16 e 16. Os valores anteriores de AH.529–532 ficam substituídos; estes resultados permanecem restritos ao ansatz. [Relatório AH.533](diario_de_pesquisa/etapa-583cz3ah7-533-c15-exact-affine-relation-system-2026-12-31.md).
+
+
+**AH.7.534-C15 (31/12/2026):** foram extraídos representantes lexicográficos canônicos das órbitas corrigidas e verificada a identidade órbita-estabilizador. M1: 64 representantes, órbitas de tamanho 2 e estabilizadores de ordem 8; M2/M3: 16 representantes cada, órbitas de tamanho 4 e estabilizadores de ordem 4. [Relatório AH.534](diario_de_pesquisa/etapa-583cz3ah7-534-c15-canonical-orbit-representatives-2026-12-31.md).

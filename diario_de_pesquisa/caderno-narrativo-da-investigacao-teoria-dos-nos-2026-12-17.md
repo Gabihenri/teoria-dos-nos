@@ -692,3 +692,8 @@ A AH.505 combina a primitividade da projeção livre de \(z=x_1x_2\) com \(z^2=0
 ## 84. Os três modelos admitem estrutura spin (31/12/2026)
 
 A AH.506 constrói levantamentos explícitos da holonomia linear para Spin(4). O caráter de translações \(\lambda\), invariante por \(H_i\) e com \(\lambda(a_i)=1\), absorve o sinal \(-1\) do quadrado da elevação da involução. Assim \(w_2=0\) nos três modelos. A fórmula de Wu força as formas de interseção a serem pares; como são unimodulares, indefinidas e de posto dois, são hiperbólicas. A contagem de estruturas spin é 16 em M1 e 8 em M2/M3.
+
+
+## 85. As estruturas spin formam um torsor (31/12/2026)
+
+A AH.507 distingue dois tipos de caracteres que não devem ser confundidos. Os caracteres que parametrizam diferenças entre estruturas spin satisfazem \(\mu(a)=0\); os caracteres usados para construir um levantamento de referência satisfazem \(\lambda(a)=1\). A diferença entre dois levantamentos cai no primeiro conjunto. A enumeração confirma que \(H^1(M;\mathbb F_2)\) age livre e transitivamente sobre as estruturas spin: 16 estruturas em M1 e 8 em M2/M3. Não há uma estrutura-base canônica, e invariantes quadráticos adicionais continuam por calcular.

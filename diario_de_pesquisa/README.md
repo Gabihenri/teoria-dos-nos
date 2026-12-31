@@ -1191,3 +1191,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa AH.7.457-C15 — modelo afim livre e página E2 de Cartan–Leray — 31/12/2026](etapa-583cz3ah7-457-c15-cartan-leray-cohomologia-integral-2026-12-31.md) — involuções afins livres em T⁴ e página E2 de Cartan–Leray calculada exatamente. Produtos cup integrais em aberto. Verificador: verificadores/ah7457_c15_cartan_leray_e2.py.
 
 - [Etapa AH.7.458-C15 — transgressão de grau um em Cartan–Leray — 31/12/2026](etapa-583cz3ah7-458-c15-transgressao-grau1-2026-12-31.md) — (d_2^{0,1}) é o emparelhamento com a classe de extensão (a_i) módulo 2; é sobrejetivo nos três casos e seu núcleo tem posto dois e índice dois. Verificador: verificadores/ah7458_c15_transgressao_grau1.py.
+
+- [Etapa AH.7.459-C15 — anulação estrutural de \(d_2^{1,1}\) — 31/12/2026](etapa-583cz3ah7-459-c15-d2-11-zero-2026-12-31.md) — o alvo \(E_2^{3,0}=H^3(C_2;\mathbb Z)\) é nulo; logo \(d_2^{1,1}=0\) e \(E_3^{1,1}=E_2^{1,1}\). Verificador: verificadores/ah7459_c15_d2_11_zero.py.

@@ -628,3 +628,5 @@ Cinco testes cobrem definição no bordo, identidade da diferença, limiar, prod
 - [AH.7.438-C15 — forma de Smith da avaliação ciclotômica e obstrução aos levantamentos puros — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-438-c15-smith-e-obstrucao-levantamentos-puros-2026-12-31.md) — det M=30375 e coker(E)≅(Z/3)²⊕(Z/15)³; enumera 3600 ajustes por raízes para η₂ e u₅ e não encontra levantamento integral puro. Combinações mistas permanecem abertas.
 
 - [AH.7.439-C15 — levantamentos integrais explícitos de combinações mistas — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-439-c15-levantamentos-mistos-explicitos-2026-12-31.md) — constrói unidades de R com imagens (η₄), (η₂⁴) e (η₂²u₅⁴); os expoentes geram subreticulado de índice 16 em Z³. Não prova base de Wh(C₁₅).
+
+- [AH.7.445-C15 — reticulado de levantamentos na base real corrigida — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-445-c15-reticulado-na-base-real-corrigida-2026-12-31.md) — traduz a condição AH.7.441, c+2a≡0 (mod 8), usando η₂=ξ₂² e η₄=ξ₄²: no subreticulado com expoentes A,B pares, C+A≡0 (mod 8), índice 32 na base (ξ₂,ξ₄,u₅). Não classifica A ou B ímpares.

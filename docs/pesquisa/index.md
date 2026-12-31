@@ -68,3 +68,5 @@ Os capítulos são sínteses orientadoras. Não declaram que todos os registros 
 - [AH.7.437 — fatoração ciclotômica da unidade residual C15](../diario_de_pesquisa/etapa-583cz3ah7-437-fatoracao-ciclotomica-torcao-c15-2026-12-31.md) — identifica a unidade real η₄ no componente de condutor 15, sem confundir essa coordenada com a classe global em Wh(C₁₅).
 
 - [AH.7.436 — normalização integral de η₄ e fatoração da torção residual](../diario_de_pesquisa/etapa-583cz3ah7-436-normalizacao-eta4-fatoracao-integral-torcao-c15-2026-12-31.md) — identifica a torção com a classe da unidade normalizada η₄−N, sem alegar coordenadas numa base de Whitehead.
+
+- [AH.7.438-C15 — forma de Smith e obstrução a levantamentos puros](../diario_de_pesquisa/etapa-583cz3ah7-438-c15-smith-e-obstrucao-levantamentos-puros-2026-12-31.md) — descreve o cokernel da avaliação integral e a ausência de levantamentos puros de η₂ e u₅ após todos os ajustes por raízes.

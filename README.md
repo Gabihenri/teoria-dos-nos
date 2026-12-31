@@ -59,6 +59,7 @@ A publicação acompanha o repositório científico e organiza uma possível obr
 - [Publicação científica](https://gabihenri.github.io/teoria-dos-nos/) — versão pública; cada capítulo sintetiza os registros técnicos e explicita limites.
 - [Capítulo 30 — Colagem integral e fronteira externa em C15](docs/pesquisa/30-colagem-integral-fronteira-c15.md).
 - [Capítulo 31 — Órbitas aritméticas dos multiplicadores em ordens ímpares](docs/pesquisa/31-orbitas-aritmeticas-multiplicadores-ordem-impar.md).
+- [Capítulo 32 — Torção de Whitehead das autoequivalências de L(21,1)](docs/pesquisa/32-torcao-whitehead-autoequivalencias-lens-c21.md).
 - [Índice-mestre](indice-mestre.md) — sumário técnico global e mapa dos registros.
 - [Caderno narrativo](diario_de_pesquisa/caderno-narrativo-da-investigacao-teoria-dos-nos-2026-12-17.md) — memória histórica e metodológica, sem substituir demonstrações.
 
@@ -78,3 +79,6 @@ A publicação acompanha o repositório científico e organiza uma possível obr
 
 
 **Atualização AH.7.449 (31/12/2026):** para todo n ímpar maior que 1, a congruência a²≡1 (mod n) tem 2^ω(n) soluções e 2^(ω(n)−1) órbitas sob a↔−a. Trata-se de um teorema aritmético; não implica que as órbitas sejam distinguidas por torção de Whitehead. O próximo caso composto proposto para análise topológica é n=21. Exposição: [capítulo 31](docs/pesquisa/31-orbitas-aritmeticas-multiplicadores-ordem-impar.md) e [registro AH.7.449](diario_de_pesquisa/etapa-583cz3ah7-449-orbitas-aritmeticas-multiplicadores-ordem-impar-2026-12-31.md).
+
+
+**Atualização AH.7.450-C21 (31/12/2026):** no caso L(21,1), as órbitas de multiplicadores {1,20} e {8,13} têm torções distintas. A primeira tem torção zero; a segunda tem torção [F₃]⁻¹, não nula e de ordem infinita em Wh(C₂₁), com F₃=(1+t+…+t⁷)²−3N. Foi construído inverso integral explícito e verificado det(M_F₃)=1. Ainda não há base integral de Wh(C₂₁). Ver [capítulo 32](docs/pesquisa/32-torcao-whitehead-autoequivalencias-lens-c21.md) e [registro AH.7.450](diario_de_pesquisa/etapa-583cz3ah7-450-c21-comparacao-torcoes-2026-12-31.md).

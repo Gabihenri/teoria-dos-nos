@@ -1,0 +1,23 @@
+name: Verify AH.7.511 reduction of integral cup modulo two
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "verificadores/ah7511_c15_reduce_integral_cup_mod2.py"
+      - ".github/workflows/verify-stage583cz3ah7-511-c15.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  reduce-cup-mod2:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Verify mod-2 reduction coordinates
+        run: python verificadores/ah7511_c15_reduce_integral_cup_mod2.py

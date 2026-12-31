@@ -635,3 +635,13 @@ M_1:\ (2,0,2,0,1),\ (0,3,0,1,0);
 M_3:\ (3,0,2,1,1),\ (3,-2,2,-1,1).
 \]
 O produto é representado pelo cociclo de grupo \(c(u,v)=\varphi(u)\psi(v)\). A etapa verifica exatamente seus valores nos pares de geradores. Ainda falta reduzir esse cociclo por cobordos num complexo finito equivalente para extrair a componente em \(T_i\). Verificador: \`verificadores/ah7475_c15_explicit_cup_cocycle.py\`.
+
+
+## 30.44. Cociclo cup na lei de grupo completa (AH.7.476-C15)
+
+Na forma normal \((v,\epsilon)=T(v)g^\epsilon\), a multiplicação é
+\[
+(v,\epsilon)(w,\delta)=
+(v+H^\epsilon w+\epsilon\delta a,\epsilon+\delta\bmod2).
+\]
+Para covetores invariantes \(x,y\), com \(p=x(a)/2\) e \(q=y(a)/2\), os homomorfismos são \(\varphi(v,\epsilon)=x(v)+\epsilon p\) e \(\psi(v,\epsilon)=y(v)+\epsilon q\). O produto cup é representado em todos os pares de elementos por \(c(g,h)=\varphi(g)\psi(h)\). A identidade de cociclo decorre da aditividade dos dois homomorfismos. O verificador audita a lei de grupo e essa identidade em 74.088 triplas de formas normais por modelo. Isso não calcula ainda a classe módulo cobordos nem a componente torsional. Verificador: \`verificadores/ah7476_c15_full_group_cup_cocycle.py\`.

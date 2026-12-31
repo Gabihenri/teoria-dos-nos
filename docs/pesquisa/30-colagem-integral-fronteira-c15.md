@@ -1180,3 +1180,10 @@ Detalhes: [AH.7.542-C15](../../diario_de_pesquisa/etapa-583cz3ah7-542-c15-nucleo
 Com v=m b_1+n b_2 na base integral de AH.542, centralidade e a coordenada central de x phi(x)=1 dependem apenas de (m,n) módulo 2. Assim, há quatro resíduos por parâmetro admissível a verificar. O resultado permanece restrito ao ansatz de classe dois; não classifica extensões gerais nem identifica automaticamente classes de H².
 
 Detalhes: [AH.7.543-C15](../../diario_de_pesquisa/etapa-583cz3ah7-543-c15-reducao-exata-estabilizador-secao-2026-12-31.md).
+
+
+## 30.111 — AH.7.544-C15: subgrupos do estabilizador
+
+As soluções de x em Z(N_c) com x phi(x)=1 formam um subgrupo do centro. Sua projeção na rede integral de AH.542 depende apenas dos resíduos em F2² e também forma um subgrupo. A ação de mudanças de levantamento AH.530 deve ser interpretada como transporte entre apresentações, não como identificação automática dos estabilizadores ponto a ponto.
+
+Detalhes: [AH.7.544-C15](../../diario_de_pesquisa/etapa-583cz3ah7-544-c15-subgrupos-estabilizador-levantamentos-2026-12-31.md).

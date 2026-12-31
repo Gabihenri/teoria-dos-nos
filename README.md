@@ -1,3 +1,5 @@
+**Atualização AH.7.454-C15 (31/12/2026):** as três extensões sem torção da etapa anterior foram provadas dois a dois não isomorfas, por índices integrais de holonomia 1, 2 e 6. Isso distingue os grupos abstratos e as variedades planas correspondentes, sem estabelecer relação com L(15,1). Verificador: verificadores/ah7454_c15_bieberbach_distinction.py.
+
 **Atualização AH.7.453-C15 (31/12/2026):** exatamente três das 16 classes de extensão de H² são livres de torção e definem grupos de Bieberbach de dimensão quatro, com holonomia efetiva C₂. Isso realiza variedades planas, não autoequivalências de L(15,1). Verificador: verificadores/ah7453_c15_extension_torsion.py.
 
 **Atualização AH.7.452-C15 (31/12/2026):** as quatro classes de H²(G,Wh(C₁₅)) foram representadas por extensões abstratas explícitas de G por Wh(C₁₅). Isso não demonstra realização por variedades ou autoequivalências lens. Verificador: verificadores/ah7452_c15_h2_extensions.py.

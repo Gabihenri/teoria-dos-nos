@@ -153,7 +153,7 @@ As colunas de \(B\) nas coordenadas \((\eta_1,\eta_2)\) são
 B_0=
 \begin{pmatrix}
 -3&0\\
--1&-2
+-2&-2
 \end{pmatrix},
 \qquad |\det B_0|=6.
 \]
@@ -192,5 +192,6 @@ Este resultado identifica o índice do subgrupo gerado pelas duas unidades escol
 - H. Bass, J. Milnor e J.-P. Serre, “The solution of the congruence subgroup problem for \(SL_n\) (\(n\ge3\)) and \(Sp_{2n}\) (\(n\ge2\))”, *Publications Mathématiques de l'IHÉS* 33 (1967), 59–137.
 - H. Bass, *Algebraic K-Theory*, W. A. Benjamin, 1968.
 - C. Weibel, *The K-book: An Introduction to Algebraic K-theory*, Graduate Studies in Mathematics 145, AMS, 2013.
-- H. Hasse, *Über die Klassenzahl abelscher Zahlkörper*, Akademie-Verlag, 1952, Satz 23 (índice de unidades de Hasse para condutor potência de primo ímpar).\n- L. C. Washington, *Introduction to Cyclotomic Fields*, 2nd ed., Springer, 1997.
+- H. Hasse, *Über die Klassenzahl abelscher Zahlkörper*, Akademie-Verlag, 1952, Satz 23 (índice de unidades de Hasse para condutor potência de primo ímpar).
+- L. C. Washington, *Introduction to Cyclotomic Fields*, 2nd ed., Springer, 1997.
 - S. Lang, *Algebraic Number Theory*, 2nd ed., Springer, 1994 (teorema de Kronecker para unidades).

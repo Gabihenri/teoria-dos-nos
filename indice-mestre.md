@@ -26,7 +26,7 @@
 
 - [Etapa AH.7.462-C15 — \(d_2^{1,2}\) por cup-contração — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-462-c15-d2-12-contraction-2026-12-31.md) — o diferencial é sobrejetivo nos três casos e elimina \(E_2^{3,1}\), dando \(E_3^{3,1}=0\). Verificador: verificadores/ah7462_c15_d2_12_contraction.py.
 
-- [Etapa AH.7.463-C15 — diferencial \(d_2^{0,3}\) — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-463-c15-d2-03-contraction-2026-12-31.md) — imagem \(\mathbb Z/2\) em \(M_1\), diferencial nulo em \(M_2,M_3\); \(E_3^{2,2} conserva \mathbb Z/2\) em \(M_1\). Verificador: verificadores/ah7463_c15_d2_03_contraction.py.
+- [Etapa AH.7.463-C15 — diferencial \(d_2^{0,3}\) — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-463-c15-d2-03-contraction-2026-12-31.md) — imagem \(\mathbb Z/2\) em \(M_1\), diferencial nulo em \(M_2,M_3\); \(a saída de (d_2^{2,2}), calculada na AH.7.468, elimina a classe entrante e dá (E_3^{2,2}=0) nos três modelos. Verificador: verificadores/ah7463_c15_d2_03_contraction.py.
 
 - [Etapa AH.7.464-C15 — diferencial \(d_2^{1,3}\) — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-464-c15-d2-13-contraction-2026-12-31.md) — diferencial injetivo nos três modelos; \(E_3^{1,3}=0\); cokernel entrante de \(d_2^{1,3}\) calculado, mas a saída \(d_2^{3,2}\) foi fechada apenas na AH.7.467, que conclui \(E_3^{3,2}=0\).
 

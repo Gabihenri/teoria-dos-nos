@@ -6,7 +6,7 @@ cited in chapter 26. This script verifies only exact algebraic identities
 and the automorphism action; it does not independently prove fundamentality.
 """
 # Elements are coefficient tuples for 1, a, a^2 in Z[a]/(a^3+a^2-2a-1).
-MOD = ( -1, 2, -1 )  # a^3 = 1 + 2a - a^2
+MOD = ( 1, 2, -1 )  # a^3 = 1 + 2a - a^2
 
 def trim(v):
     v=list(v)
@@ -36,8 +36,7 @@ def sigma(x):
     # sigma(a)=b=a^2-2
     a=(0,1,0)
     b=(-2,0,1)
-    a2=mul(a,a)
-    return add(add((x[0],0,0), tuple(c*v for c,v in zip(x[1:], (0,0,0)))), (0,0,0)) if False else add(add((x[0],0,0), mul((x[1],0,0), b)), mul((x[2],0,0), mul(b,b)))
+    return add(add((x[0],0,0), mul((x[1],), b)), mul((x[2],), mul(b,b)))
 
 def scale(c,x):
     return tuple(c*v for v in x)

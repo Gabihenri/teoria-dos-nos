@@ -31,6 +31,7 @@ Esta seção integra os estudos de topologia de nós e enlaces em dimensão trê
 - [Independência multiplicativa de unidades](25-independencia-unidades-ciclotomicas.md)
 - [Índice e base fundamental de unidades](26-indice-unidades-ciclotomicas.md)
 - [Determinante das unidades de Bass em C7](27-determinante-bass-c7.md)
+- [Quadrado de Milnor ciclotômico de C7](28-quadrado-milnor-c7.md)
 
 ## Corpus técnico
 

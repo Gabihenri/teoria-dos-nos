@@ -187,3 +187,6 @@ A publicação acompanha o repositório científico e organiza uma possível obr
 
 
 **AH.7.498-C15 (31/12/2026):** UCT dá dim H²(M1;F₂)=6 e dim H²(M2;F₂)=dim H²(M3;F₂)=4. A redução módulo dois é injetiva na 2-torção integral de H²; o produto cup módulo dois ainda é necessário para identificar a componente torsional de x₁ cup x₂. Verificador: verificadores/ah7498_c15_mod2_torsion_detection.py.
+
+
+**AH.7.499-C15 (31/12/2026):** as seis avaliações bar genuínas do produto cup são pares em M1, M2 e M3; pela fórmula de Cartan e pelos quadrados nulos de H¹, Sq¹(ρx∪ρy)=0. Isso não determina a componente torsional global. Verificador: verificadores/ah7499_c15_cup_mod2_parity.py.

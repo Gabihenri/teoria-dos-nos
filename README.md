@@ -316,3 +316,5 @@ O quociente \(W_i=H^1(F_2)/\operatorname{im}H^1(\mathbb Z)\) é útil para conta
 **Atualização AH.7.539-C15 (31/12/2026):** formulada a construção da extensão por \(C_2\) com fator normalizado \(\alpha(1,1)=u=z^qt^a\). A associatividade para elementos arbitrários decorre das identidades \(\varphi^2=\operatorname{Inn}(u)\) e \(\varphi(u)=u\), verificadas nos parâmetros admissíveis do ansatz.
 
 **Atualização AH.7.540-C15 (31/12/2026):** derivada a transformação não abeliana por mudança de seção: \(u'=x\varphi(x)u\) e \(\varphi'=\operatorname{Inn}(x)\circ\varphi\). O núcleo \(N_c\) é não abeliano; portanto, as órbitas de mudanças de levantamento não são automaticamente classes de \(H^2\) ordinário.
+
+**Atualização AH.7.541-C15 (31/12/2026):** o estabilizador da seção que preserva simultaneamente a ação \(\varphi\) e o fator \(u\) é \(\{x\in Z(N_c):x\varphi(x)=1\}\). Ele não deve ser confundido com a ação de mudanças de levantamento de geradores de AH.530.

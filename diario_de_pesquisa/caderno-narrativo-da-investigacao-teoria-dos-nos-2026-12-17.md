@@ -787,3 +787,8 @@ A redução exata das matrizes de avaliação revelou quais ciclos selecionados 
 ## 31/12/2026 — AH.7.524-C15: cociclos globais de Bockstein
 
 A passagem das avaliações finitas para o complexo bar global produziu uma fórmula explícita: levantar cada caráter binário para 0 ou 1 e medir a falha desse levantamento em ser aditivo. Dividindo essa falha por dois, obtém-se um cociclo inteiro. Sua redução módulo dois é exatamente o quadrado cup do caráter. A fórmula é global por uma identidade de cobordo, não por extrapolação de amostras. As avaliações nos ciclos Tor confirmaram a detecção de AH.521. O resultado constrói representantes concretos da imagem de Sq¹, mas deixa claro que ainda faltam classes para explicar toda a dimensão de H²(F₂). O caminho seguinte deve buscar classes não reduzíveis a Bocksteins de caracteres e a produtos de grau um.
+
+
+## 31/12/2026 — AH.7.525-C15: as classes de Bockstein não são apenas fórmulas
+
+A etapa anterior havia produzido cociclos globais; agora certificamos que as suas reduções módulo dois realmente representam classes não nulas e independentes nas direções detectadas pelos ciclos Tor explícitos. A identidade \(2b_\\chi=\\delta\\tilde\\chi\) explica a origem do caráter de 2-tor da classe integral, enquanto as avaliações não nulas impedem que a redução seja um cobordo. Os postos obtidos são 2, 1 e 1 para M1, M2 e M3. Ainda não sabemos se essas classes completam o grupo de cohomologia: as direções restantes exigem representantes próprios, vindos da filtragem de Cartan–Leray. A investigação mantém, assim, separadas a existência de classes e a prova de que elas formam uma base.

@@ -705,3 +705,8 @@ A resolução periódica de \(C_2\) identifica \(E^2_{2,1}=H_2(C_2;\mathbb Z^4)=
 ## 30.55. Classe da extensão afim em \(H^2(C_2;\mathbb Z^4)\) (AH.7.487-C15)
 
 O grupo classificador é \(\ker(H_i-I)/\operatorname{im}(I+H_i)\). Em bases integrais das redes fixas, as matrizes de relações são \(Q_1=\left(\begin{smallmatrix}2&0&2&0\\0&6&0&2\end{smallmatrix}\right)\), \(Q_2=\left(\begin{smallmatrix}0&2&0&2\\3&0&2&0\end{smallmatrix}\right)\), \(Q_3=\left(\begin{smallmatrix}0&2&0&2\\3&0&2&1\end{smallmatrix}\right)\). Os grupos são \((\mathbb Z/2)^2,\mathbb Z/2,\mathbb Z/2\), respectivamente. Em cada caso, \(a_i\) tem coordenadas \((1,0)\), não pertence à imagem de \(Q_i\), mas o dobro pertence. Logo, a classe afim tem ordem exatamente dois. A fórmula da diferencial homológica \(d_2\) ainda não foi estabelecida. Verificador: \`verificadores/ah7487_c15_affine_extension_class.py\`.
+
+
+## 30.56. Diferencial \(d_2\) homológica por cap com a classe afim (AH.7.488-C15)
+
+A diferencial \(d_2:H_2(C_2;L)\to H_0(C_2;\Lambda^2L)\) é dada por \([u]\mapsto[a_i\wedge u]\), onde \(a_i\) representa a classe de extensão afim. A boa definição decorre de \(H_i a_i=a_i\) e da relação \(a_i\wedge(H_i-I)v=(I-\Lambda^2H_i)(a_i\wedge v)\). As matrizes integrais \(B_i\) e os cokernels calculados constam do diário AH.488: \(E^3_{0,2}\cong\mathbb Z^2\oplus(\mathbb Z/2)^2\) em M1 e \(\mathbb Z^2\oplus\mathbb Z/2\) em M2/M3. **Ressalva:** ainda é necessário verificar a possível diferencial \(d_3:E^3_{3,0}\to E^3_{0,2}\); não se declara ainda que esse termo seja \(E^\infty_{0,2}\). Verificador: \`verificadores/ah7488_c15_homological_d2_affine_cap.py\`.

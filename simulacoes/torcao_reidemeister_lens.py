@@ -81,7 +81,7 @@ def torsion_spectrum(p, q):
                   for n in range(1, p) if gcd(n, p) == 1)
 
 def self_test():
-    assert cyclotomic(7) == [-1, -1, -1, -1, -1, -1, 1]
+    assert cyclotomic(7) == [1, 1, 1, 1, 1, 1, 1]
     assert pow(2, -1, 7) == 4
     assert torsion_spectrum(7, 1) != torsion_spectrum(7, 2)
     assert torsion_spectrum(7, 2) == torsion_spectrum(7, 4)

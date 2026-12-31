@@ -1285,3 +1285,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa AH.7.503-C15 — restrições estruturais do produto \(H^1\times H^2\to H^3\) — 31/12/2026](etapa-583cz3ah7-503-c15-h1-h2-structural-constraints-2026-12-31.md) — separa o que decorre dos grupos aditivos do que exige cálculo em cadeias.
 
 - [Etapa AH.7.504-C15 — anulação de \(H^1\smile z\) — 31/12/2026](etapa-583cz3ah7-504-c15-h1-cup-z-vanish-2026-12-31.md) — produtos com a classe \(z=x_1\smile x_2\).
+
+- [Etapa AH.7.505-C15 — restrições da forma de interseção — 31/12/2026](etapa-583cz3ah7-505-c15-intersection-form-constraints-2026-12-31.md) — normalização \(Q=\left(\begin{smallmatrix}0&1\\1&m\end{smallmatrix}\right)\).

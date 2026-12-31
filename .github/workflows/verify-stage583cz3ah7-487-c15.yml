@@ -1,0 +1,23 @@
+name: Verify AH.7.487 affine extension class
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "verificadores/ah7487_c15_affine_extension_class.py"
+      - ".github/workflows/verify-stage583cz3ah7-487-c15.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  affine-extension-class:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Verify affine extension class
+        run: python verificadores/ah7487_c15_affine_extension_class.py

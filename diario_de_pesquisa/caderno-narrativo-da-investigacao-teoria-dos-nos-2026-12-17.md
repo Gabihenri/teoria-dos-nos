@@ -647,3 +647,8 @@ H_2(M_1)=\mathbb Z^2\oplus(\mathbb Z/2)^2,\qquad
 H_2(M_2)=H_2(M_3)=\mathbb Z^2\oplus\mathbb Z/2.
 \]
 Em M1, a extensão tem necessariamente acoplamento à parte livre; sua classe geométrica específica ainda não foi identificada.
+
+
+## 76. A redução módulo dois detecta a torção do produto cup (31/12/2026)
+
+A AH.498 mostra que a redução \(H^2(M_i;\mathbb Z)[2]\to H^2(M_i;\mathbb F_2)\) é injetiva. Portanto, a componente torsional do produto de dois geradores de \(H^1\) não pode desaparecer na redução. As dimensões de UCT são 6 em M1 e 4 em M2/M3. O produto módulo dois ainda precisa ser calculado; a dimensão, sozinha, não determina a componente.

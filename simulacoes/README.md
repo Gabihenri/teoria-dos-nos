@@ -14,3 +14,5 @@ Simulações fornecem evidência e ajudam a encontrar padrões ou contraexemplos
 - `unidades_ciclotomicas_reais.py`: verifica identidades polinomiais no subcampo real de `Q(zeta_7)` e apresenta um diagnóstico numérico do mapa logarítmico; não declara base fundamental de unidades.
 
 - certificado_independencia_unidades.py: usa intervalos racionais e uma série com resto explícito para certificar a independência multiplicativa de duas unidades em Q(zeta_7)^+; não determina o índice do subgrupo.
+
+- `determinante_bass_c7.py`: verifica identidades exatas das normas relativas das duas unidades de Bass em `Z[a]/(f)` e calcula determinantes de reticulados; não calcula `SK1` nem o índice global em `Wh(C7)`.

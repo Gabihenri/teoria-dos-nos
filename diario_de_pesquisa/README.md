@@ -1210,3 +1210,6 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 
 
 - [Etapa AH.7.467-C15 — auditoria de \(d_2^{3,2}\) — 31/12/2026](etapa-583cz3ah7-467-c15-d2-32-periodicity-2026-12-31.md) — fecha a saída de \(E_2^{3,2}\), corrige \(E_3^{3,2}\) para zero e conclui \(d_3^{0,4}=0\).
+
+
+- [Etapa AH.7.468-C15 — compilação integral da página \(E_3\) até grau total quatro — 31/12/2026](etapa-583cz3ah7-468-c15-e3-total-degree-le4-2026-12-31.md) — calcula os mapas adicionais \(d_2^{0,2}\), \(d_2^{2,2}\), \(d_2^{2,3}\), verifica a boa definição integral e compila os termos \(E_3\) até grau total quatro. Corrige \(E_3^{2,2}\) e \(E_3^{2,3}\) para zero nos três modelos.

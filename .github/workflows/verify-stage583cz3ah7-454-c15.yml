@@ -1,0 +1,23 @@
+name: Verify AH.7.454-C15 Bieberbach group distinctions
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "verificadores/ah7454_c15_bieberbach_distinction.py"
+      - ".github/workflows/verify-stage583cz3ah7-454-c15.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  exact-integral-invariants:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Verify integral holonomy and abelianization invariants
+        run: python verificadores/ah7454_c15_bieberbach_distinction.py

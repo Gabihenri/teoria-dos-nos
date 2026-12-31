@@ -27,6 +27,7 @@ A passagem de um nível ao seguinte exige um teorema ou uma construção explici
 - [Malha triangulada de gênero um](10-malha-triangulada-superficie-genero-um.md): triangulação verificável de um toro perfurado, auditoria de V-E+F, orientabilidade e uma fronteira; sem identificação indevida com o trevo espacial.
 - [Triangulação do modelo ribbon](11-triangulacao-ribbon-superficie-seifert.md): quociente de dois hexágonos e três retângulos, triangulação de 17 vértices, 42 arestas e 24 faces; fronteira única e gênero um.
 - [Do fecho da trança à superfície de Seifert do trevo](12-fecho-tranca-superficie-seifert-trevo.md): certificado diagramático para o fecho de σ₁³, sinais dos cruzamentos, suavização de Seifert e distinção entre identificação diagramática e realização PL coordenada.
+- [Gênero mínimo do trevo: superfície de Seifert e cota de Alexander](13-genero-minimo-trevo-alexander.md): matriz de Seifert, cálculo exato de Δ(t), cota inferior pelo span e prova de que o gênero mínimo é um.
 
 ## Corpus técnico
 

@@ -66,3 +66,5 @@
 - [Etapa AH.7.481-C15 — funcional de restrição na rede fixa completa — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-481-c15-full-fixed-lattice-cup-2026-12-31.md) — imagem \(\mathbb Z\) em M1 e \(2\mathbb Z\) em M2/M3.
 
 - [Etapa AH.7.482-C15 — núcleo e conúcleo do funcional de restrição — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-482-c15-restriction-kernel-cokernel-2026-12-31.md) — núcleo \(\mathbb Za_i\) e conúcleos \(0,\mathbb Z/2,\mathbb Z/2\).
+
+- [Etapa AH.7.483-C15 — invisibilidade da torção sob restrições — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-483-c15-torsion-invisibility-restrictions-2026-12-31.md) — prova que restrições a \(B\mathbb Z^2\) anulam a torção de \(H^2\).

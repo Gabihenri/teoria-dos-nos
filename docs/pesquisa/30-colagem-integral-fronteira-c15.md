@@ -171,3 +171,10 @@ e a unidade de condutor 5 é \(u_5=\theta^3-3\theta+1\). A redução módulo \(q
 Portanto, os quatro geradores são redundantes e o subgrupo que geram também é gerado por \((\eta_2,\eta_4,u_5)\).
 
 A matriz logarítmica dessas três unidades tem determinante numericamente próximo de \(-4.6618207772966844\), indicando independência. Ainda não foi produzida certificação intervalar do sinal nem a prova formal de que essa família constitui uma base integral do grupo completo de unidades. Por isso, o capítulo a denomina **base candidata**, e nenhuma coordenada integral da torção é anunciada nesta etapa.
+
+
+## 30.13. Certificação intervalar da independência das unidades candidatas
+
+A etapa AH.7.435 substituiu a evidência decimal da AH.7.434 por uma certificação intervalar. As quatro raízes reais de \(q(X)=X^4-X^3-4X^2+4X+1\) foram isoladas em intervalos racionais disjuntos, cada qual contendo uma única raiz simples. Avaliando por intervalos a matriz de logaritmos de \((\eta_2,\eta_4,u_5)\) nas três primeiras embeddings, obteve-se um intervalo estritamente negativo para o determinante, contido aproximadamente em \((-4.661820777296685,-4.661820777296684)\). Logo as três unidades são multiplicativamente independentes e geram um subgrupo de posto 3.
+
+Isso não prova que o subgrupo tenha índice 1 no grupo completo de unidades. A designação correta permanece **família independente de posto completo / base candidata**. A determinação do índice e as coordenadas integrais da torção residual continuam pendentes. O verificador é \`verificadores/ah7435_c15_logdet_interval.py\`; as asserções locais passaram, sem CI remota.

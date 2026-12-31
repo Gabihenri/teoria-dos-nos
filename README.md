@@ -320,3 +320,5 @@ O quociente \(W_i=H^1(F_2)/\operatorname{im}H^1(\mathbb Z)\) é útil para conta
 **Atualização AH.7.541-C15 (31/12/2026):** o estabilizador da seção que preserva simultaneamente a ação \(\varphi\) e o fator \(u\) é \(\{x\in Z(N_c):x\varphi(x)=1\}\). Ele não deve ser confundido com a ação de mudanças de levantamento de geradores de AH.530.
 
 **Atualização AH.7.542-C15 (31/12/2026):** foram calculadas bases inteiras completas de ker(I+H): M1 = <(-1,0,1,0),(0,-1,0,3)>; M2 = <(2,0,-3,0),(0,-1,0,1)>; M3 = <(-2,0,3,0),(-1,-3,0,3)>. A condição central restante ainda precisa ser imposta.
+
+**Atualização AH.7.543-C15 (31/12/2026):** o estabilizador da seção foi reduzido, dentro do ansatz de classe dois, a quatro resíduos (m,n) módulo 2 em cada rede integral de AH.542. A classificação fora do ansatz permanece em aberto.

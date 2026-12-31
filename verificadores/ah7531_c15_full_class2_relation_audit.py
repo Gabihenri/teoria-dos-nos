@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """AH.7.531-C15: exact relation audit for the class-two central-lift ansatz."""
+# Reproducible exhaustive enumeration over all 2^11 binary parameter tuples.
 import importlib.util
 from pathlib import Path
 spec=importlib.util.spec_from_file_location("ah7529",Path("verificadores/ah7529_c15_class2_central_lift_constraints.py"))

@@ -1,3 +1,5 @@
+**Atualização AH.7.451-C15 (31/12/2026):** para a ação do grupo G={1,4,11,14} em Wh(C₁₅), foram calculados H⁰≅Z², H¹≅Z/2, H²≅(Z/2)⁴ e coinvariantes Z²⊕Z/2. A realização geométrica das classes de H² permanece aberta. Verificador: verificadores/ah7451_c15_whitehead_cohomology.py.
+
 **Atualização AH.7.450-C15 (31/12/2026):** calcula-se H¹(G,Wh(C₁₅))≅Z/2 para G={1,4,11,14}. O cociclo geométrico v=(0,−2,0,3) é um cobordo integral, pois v=(I−M₄)(0,−1,0,0); isso não anula a torção individual. Verificador: verificadores/ah7450_c15_whitehead_h1.py.
 
 **Atualização AH.7.449-C15 (31/12/2026):** a ação de t↦t⁴ na base integral de Wh(C₁₅) tem matriz M₄=[[-1,0,0,0],[0,-1,0,0],[2,0,1,0],[0,3,0,1]], com M₄²=I e M₄τ₄=−τ₄. A fórmula de cociclo da torção foi verificada nos 16 pares do grupo {1,4,11,14}. Verificador: verificadores/ah7449_c15_whitehead_automorphism_cocycle.py.

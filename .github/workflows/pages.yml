@@ -22,6 +22,11 @@ jobs:
           python-version: "3.x"
       - name: Instalar gerador editorial
         run: pip install mkdocs-material mkdocs-awesome-pages-plugin
+      - name: Preparar acervo editorial
+        run: |
+          mkdir -p docs
+          cp README.md docs/index.md
+          rsync -a --exclude=".git/" --exclude=".github/" --exclude="site/" --exclude="docs/" --exclude="__pycache__/" --exclude="*.pyc" ./ docs/
       - name: Construir publicação
         run: mkdocs build --clean
       - name: Verificar páginas essenciais

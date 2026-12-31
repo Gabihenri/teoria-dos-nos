@@ -4,7 +4,7 @@ site_author: "Leandro Sabino dos Santos"
 site_url: "https://gabihenri.github.io/teoria-dos-nos/"
 repo_url: "https://github.com/Gabihenri/teoria-dos-nos"
 repo_name: "Gabihenri/teoria-dos-nos"
-docs_dir: "."
+docs_dir: "docs"
 site_dir: "site"
 use_directory_urls: true
 strict: false

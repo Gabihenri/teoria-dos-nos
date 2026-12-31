@@ -1,48 +1,29 @@
-# Etapa 583-CZ.3-AH.7.490-C15 — restrições de Poincaré sobre a sequência homológica
+# Etapa 583-CZ.3-AH.7.490-C15 — comparação com Poincaré e ressalva sobre extensões
 
 **Data:** 31/12/2026  
 **Verificador:** \`verificadores/ah7490_c15_poincare_spectral_constraints.py\`
 
-## 1. Dados de dualidade integral
+## 1. Torção exigida por dualidade e UCT
 
-Os três modelos são variedades fechadas, orientáveis e de dimensão quatro. A dualidade integral de Poincaré fornece
+Para as variedades fechadas orientáveis de dimensão quatro:
 \[
-H_2(M_i;\mathbb Z)\cong H^2(M_i;\mathbb Z).
-\]
-Pelo teorema dos coeficientes universais,
-\[
+H_2(M_i;\mathbb Z)\cong H^2(M_i;\mathbb Z),
+\qquad
 \operatorname{Tor}H^2(M_i;\mathbb Z)
 \cong\operatorname{Tor}H_1(M_i;\mathbb Z).
 \]
-Usando os grupos já registrados nas etapas de classificação e de cohomologia aditiva:
-\[
-\operatorname{Tor}H_2(M_1)= (\mathbb Z/2)^2,\quad
-\operatorname{Tor}H_2(M_2)=\operatorname{Tor}H_2(M_3)=\mathbb Z/2.
-\]
+Com a abelianização registrada, os tipos de torção exigidos são \((\mathbb Z/2)^2\) em M1 e \(\mathbb Z/2\) em M2/M3.
 
-## 2. Comparação com AH.488
+## 2. Comparação com \(E^3_{0,2}\)
 
-A forma normal de Smith corrigida de AH.488 dá:
-\[
-E^3_{0,2}\cong
-\begin{cases}
-\mathbb Z^2\oplus(\mathbb Z/2)^2,&M1,\\
-\mathbb Z^2\oplus\mathbb Z/2,&M2,\\
-\mathbb Z^2\oplus\mathbb Z/2,&M3.
-\end{cases}
-\]
-O subgrupo de torção desse termo já tem exatamente a ordem exigida por Poincaré. Como \(E^\infty_{0,2}\) é um subgrupo filtrado de \(H_2\), uma diferencial posterior não pode quotientar esse subgrupo por uma classe de torção não nula sem violar a ordem de torção determinada por dualidade. Além disso, o quociente \(E^\infty_{1,1}\) não pode acrescentar torção a \(H_2\).
+O cokernel candidato calculado em AH.488 tem subgrupos de torção com os mesmos tipos abstratos. Isso é uma comparação numérica entre uma página espectral ainda sujeita a diferenciais e a torção do grupo total.
 
-## 3. Diagnóstico da hipótese AH.489
+## 3. Correção lógica importante
 
-A hipótese de que \(d_2:E^2_{3,0}\to E^2_{1,1}\) envia o gerador à classe afim não nula deixa \(E^3_{1,1}\cong\mathbb Z/2\) em M1. Se essa classe sobrevivesse, a extensão filtrada acrescentaria torção além da permitida por Poincaré. A hipótese, portanto, não pode ser aceita sem uma diferencial posterior ou uma correção em um dos termos anteriores. Em M2/M3, a mesma hipótese zeraria \(E^3_{1,1}\), mas a identificação da diferencial continua sem demonstração em cadeias.
+Não se pode concluir que \(d_3\) seja zero apenas porque \(E^3_{0,2}\) tem a mesma ordem de torção que \(H_2\). O termo \(E^\infty_{0,2}\) é um subgrupo da filtração de \(H_2\), mas uma diferencial posterior pode reduzir sua torção; o quociente \(E^\infty_{1,1}\) pode então participar da extensão final. Uma extensão de um grupo com parte livre por um quociente finito pode absorver esse quociente na rede livre, sem acrescentar torção ao grupo total. Portanto, nem a igualdade das ordens nem Poincaré/UCT determinam isoladamente \(d_2,d_3\) ou a extensão.
 
-**Conclusão rigorosa:** a dualidade fornece restrições necessárias; não calcula por si só os mapas espectrais. A fórmula da AH.489 não está homologada e deve permanecer condicional. A AH.488 tem de ser revalidada com a correção dos invariantes de Smith, especialmente M3.
+Também não há, por esse argumento, contradição necessária na hipótese condicional da AH.489. Ela continua sem prova em nível de cadeias, mas a dualidade não a refuta por si só.
 
-## 4. Em aberto
+**Demonstrado:** os tipos de torção de \(H_1\) por abelianização, os tipos exigidos em \(H_2\) por UCT/dualidade e a comparação com o termo candidato \(E^3_{0,2}\).
 
-1. Derivar \(d_2:E^2_{3,0}\to E^2_{1,1}\) por resolução explícita.
-2. Determinar \(d_3:E^3_{3,0}\to E^3_{0,2}\) em nível de cadeias.
-3. Reconciliar a filtragem espectral com a dualidade integral, sem usar Poincaré como substituto de cálculo diferencial.
-
-**Demonstrado nesta etapa:** as restrições de torção impostas por UCT e dualidade, e sua comparação com os grupos registrados. Não se declara calculada a homologia integral total.
+**Em aberto:** diferenciais espectrais e extensão final. O verificador confirma apenas a comparação de tipos, não os mapas.

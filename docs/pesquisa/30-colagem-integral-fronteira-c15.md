@@ -1073,3 +1073,10 @@ A sequência exata curta \(0\\to\\operatorname{Ext}(H_1(X;\\mathbb Z),\\mathbb F
 Para caracteres \(\\alpha,\\beta:G\\to\\mathbb F_2\), o produto \((\\alpha\\smile\\beta)(g,h)=\\alpha(g)\\beta(h)\) é um 2-cociclo normalizado. A etapa AH.527 avalia todos os produtos ordenados dos caracteres disponíveis sobre os ciclos bar comutadores e Tor construídos anteriormente e calcula o posto da matriz sobre \(\\mathbb F_2\).
 
 O posto mede apenas o subespaço detectado por essa família de cociclos nos ciclos testados. Não certifica geração do termo Hom da UCT, nem completude dos ciclos. A identificação de representantes gerais exige ampliar os cociclos e provar a suficiência homológica dos ciclos. A classe de Whitehead em C15 permanece não determinada.
+
+
+## 30.95. Escopo da família de produtos cup (AH.7.528-C15)
+
+A família de cociclos \(c_{\\alpha,\\beta}(g,h)=\\alpha(g)\\beta(h)\), para caracteres de grau um, satisfaz a identidade de cociclo pela homomorfia de \(\\alpha\) e \(\\beta\). A auditoria AH.528 percorre todos os pares ordenados da base de caracteres registrada e reproduz os postos de avaliação 5, 2 e 2 nos ciclos conhecidos.
+
+A diferença em relação às dimensões UCT 6, 4 e 4 não mede automaticamente classes ausentes em \(H^2\): os ciclos não foram provados completos e a família cup é restrita. Não se conclui geração nem se afirma construção de classes de extensões centrais. O passo seguinte é formalizar a apresentação de \(\\Gamma\) e estudar os levantamentos centrais das relações.

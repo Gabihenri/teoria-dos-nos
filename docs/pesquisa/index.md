@@ -60,3 +60,5 @@ Os capítulos são sínteses orientadoras. Não declaram que todos os registros 
 - [AH.7.434 — relação exata entre unidades circulares e base candidata C15](../diario_de_pesquisa/etapa-583cz3ah7-434-relacao-unidades-circulares-base-candidata-c15-2026-12-31.md) — reduz os geradores a três por uma identidade multiplicativa exata; independência integral ainda pendente.
 
 - [AH.7.435 — certificação intervalar da independência das unidades C15](../diario_de_pesquisa/etapa-583cz3ah7-435-certificacao-intervalar-independencia-unidades-c15-2026-12-31.md) — prova independência multiplicativa das três unidades candidatas; não prova índice 1.
+
+- [AH.7.436 — base integral das unidades reais em condutor 15](../diario_de_pesquisa/etapa-583cz3ah7-436-base-integral-unidades-reais-c15-2026-12-31.md) — homologa (η₂,η₄,u₅) como base integral de E(K⁺)/{±1}; distingue esse resultado das coordenadas em Wh(C₁₅).

@@ -248,3 +248,14 @@ A AH.7.440-C15 mostrou que a falha dos levantamentos puros não impede todos os 
 A redução a um número finito de casos não veio de uma janela arbitrária de busca. Os levantamentos de η₂⁴ e u₅⁸, junto com seus inversos, são unidades integrais. Assim, basta examinar os resíduos de a módulo 4 e c módulo 8. Nos 32 casos, só passam (0,0) e (2,4). O reticulado normalizado das duas direções é, portanto, gerado por (4,0) e (2,4), com índice 16. A direção η₄ é independente nessa normalização porque já possui seu levantamento unitário U₄.
 
 O resultado oferece uma descrição integral concreta, mas não fecha a questão de Whitehead: ainda é necessário admitir e classificar os ajustes de raízes da unidade em alvos mistos, relacionar o reticulado à imagem completa de K₁ e transportar a unidade residual para coordenadas numa base integral de Wh(C₁₅). O passo seguinte será conectar essa rede às colagens internas de Milnor, sem confundir o reticulado normalizado com a imagem global total.
+
+
+## 23. A obstrução muda de índice quando se permitem torções (31/12/2026)
+
+A AH.7.441-C15 estendeu a análise das combinações mistas aos ajustes independentes por raízes da unidade em cada componente ciclotômico. A redução finita continuou rigorosa: os levantamentos unitários de η₂⁴ e u₅⁸ permitem trabalhar com 32 resíduos de expoentes; para cada um, foram examinadas as 3600 escolhas possíveis de raízes nos quatro componentes. No total, 115200 alvos foram resolvidos por aritmética racional exata.
+
+A enumeração encontrou quatro resíduos: (0,0), (1,6), (2,4) e (3,2). O padrão dos ajustes também foi identificado: para a coordenada a par, o sinal é comum aos quatro componentes; para a coordenada a ímpar, o componente de condutor 15 recebe o sinal oposto aos três primeiros. Em todos os casos, as potências das raízes são compatíveis com uma mesma potência de t. Assim, a condição passa a ser c+2a congruente a zero módulo 8, e o índice cai de 16 para 8.
+
+A novidade metodológica é que os resíduos (1,6) e (3,2), ausentes no levantamento normalizado sem torção, passam a admitir levantamentos após uma mudança de sinal apenas no componente de condutor 15. Os quatro representantes canônicos e seus inversos foram multiplicados exatamente no anel Z[C₁₅], confirmando que são unidades.
+
+O resultado ainda não identifica a rede com a imagem completa de K₁ nem fornece coordenadas integrais da classe residual em Wh(C₁₅). A etapa seguinte deverá levar essa classificação às colagens internas de Milnor e à comparação com os mapas de K-grupos.

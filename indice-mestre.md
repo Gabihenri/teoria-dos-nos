@@ -81,4 +81,4 @@
 
 - [Etapa AH.7.488-C15 — diferencial homológica por cap com a classe afim — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-488-c15-homological-d2-affine-cap-2026-12-31.md) — fórmula \(d_2([u])=[a_i\wedge u]\), matrizes e cokernels; possível \(d_3\) ainda será auditada.
 
-- [Etapa AH.7.489-C15 — eliminação de \(E^3_{3,0}\) — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-489-c15-d2-killing-e3-30-2026-12-31.md) — \(d_2\) é injetiva em \(E^2_{3,0}\), estabilizando \(E_{0,2}\).
+- [Etapa AH.7.489-C15 — auditoria condicional da linha q=0 — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-489-c15-d2-killing-e3-30-2026-12-31.md) — quocientes condicionais; diferencial ainda não homologada.

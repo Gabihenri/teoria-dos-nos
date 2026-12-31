@@ -832,3 +832,8 @@ As apresentações que sobreviveram à auditoria AH.531 foram agrupadas sob toda
 ## 31/12/2026 — AH.7.533-C15: correção algébrica
 
 A revisão da lei de grupo revelou que o termo bilinear anterior anulava todos os comutadores por uma condição de índice impossível. Corrigida a convenção, a auditoria direta também mostrou que a equação linear anterior omitia termos cruzados ao aplicar a ação duas vezes. O novo sistema afim foi derivado das relações completas e conferido exaustivamente: 128 soluções em M1 e 64 em M2 e M3. As órbitas recalculadas são 64, 16 e 16. As contagens antigas ficam substituídas. A investigação continua no âmbito do ansatz, sem conclusão sobre a classe de Whitehead.
+
+
+## 31/12/2026 — AH.7.534-C15: representantes e estabilizadores
+
+A partição corrigida das apresentações foi explicitada por representantes lexicográficos. A identidade órbita-estabilizador foi confirmada em todos os modelos: 64 representantes em M1, 16 em M2 e 16 em M3. A etapa organiza o espaço de parâmetros, mas não identifica ainda classes cohomológicas. O próximo objetivo é construir cociclos bar globais para esses representantes.

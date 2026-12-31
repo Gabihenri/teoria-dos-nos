@@ -24,7 +24,8 @@ A passagem de um nível ao seguinte exige um teorema ou uma construção explici
 - [Cirurgias de Dehn e geometria de Seifert](07-cirurgias-dehn-trevo-geometria-seifert.md): inclinação periférica, distância à fibra, Euler orbifold, tabela de regimes e modelo espacial 3D do trevo.
 - [Nós toroidais: parametrização e superfícies de Seifert](08-nos-toroidais-parametrizacao-superficies-seifert.md): parametrização 3D de T(p,q), fecho de tranças, cálculo de Euler e gênero.
 - [Superfície de Seifert do trevo: modelo ribbon](09-superficie-seifert-trevo-modelo-ribbon.md): dois discos e três bandas, permutações ribbon, fronteira única, característica de Euler e gênero um, com limites explícitos da representação abstrata.
-- [Malha triangulada de gênero um](10-malha-triangulada-superficie-genero-um.md): triangulação verificável de um toro perfurado, auditoria de (V-E+F), orientabilidade e uma fronteira; sem identificação indevida com o trevo espacial.
+- [Malha triangulada de gênero um](10-malha-triangulada-superficie-genero-um.md): triangulação verificável de um toro perfurado, auditoria de V-E+F, orientabilidade e uma fronteira; sem identificação indevida com o trevo espacial.
+- [Triangulação do modelo ribbon](11-triangulacao-ribbon-superficie-seifert.md): quociente de dois hexágonos e três retângulos, triangulação de 17 vértices, 42 arestas e 24 faces; fronteira única e gênero um.
 
 ## Corpus técnico
 

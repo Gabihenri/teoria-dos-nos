@@ -98,3 +98,5 @@
 - [Etapa AH.7.497-C15 — reconstrução de \(H_2\) a partir de \(E^\infty\) — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-497-c15-reconstruct-h2-2026-12-31.md) — filtração, dualidade e tipos abstratos de \(H_2\).
 
 - [Etapa AH.7.498-C15 — detecção módulo dois da componente torsional do produto cup — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-498-c15-mod2-torsion-detection-2026-12-31.md) — UCT, redução e critério de detecção.
+
+- [Etapa AH.7.499-C15 — paridade das avaliações bar e Bockstein do produto — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-499-c15-cup-mod2-parity-2026-12-31.md) — avaliações em ciclos genuínos e anulação de \(Sq^1\).

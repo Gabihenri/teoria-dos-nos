@@ -54,7 +54,6 @@ extra_javascript:
 
 exclude_docs: |
   /site/
-  /docs/
   /.git/
   /.github/
   /__pycache__/

@@ -1,0 +1,20 @@
+name: Verify AH.7.535-C15 factor set
+on:
+  push:
+    branches: [main]
+    paths:
+      - "verificadores/ah7535_c15_factor_set_from_class_two_lift.py"
+      - ".github/workflows/verify-stage583cz3ah7-535-c15.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  factor-set:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Verify normalized factor set
+        run: python verificadores/ah7535_c15_factor_set_from_class_two_lift.py

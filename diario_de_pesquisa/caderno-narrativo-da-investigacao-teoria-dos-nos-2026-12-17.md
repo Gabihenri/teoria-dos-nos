@@ -633,3 +633,17 @@ A AH.494 substitui a classificação por rótulos por uma ação matricial concr
 ## 73. A rede inicial tem índice dois na rede livre total (31/12/2026)
 
 A AH.495 coloca a extensão livre-acoplada em forma normal: a relação \(2z=e_1\) faz a rede livre inicial ter índice dois na rede livre total. A torção permanece inalterada. Esse é o formato que a inclusão geométrica terá de reproduzir se o quociente \(E^\infty_{1,1}\cong\mathbb Z/2\) sobreviver e a extensão for do tipo exigido pela dualidade.
+
+
+## 74. A diferencial \(d_2\) é identificada pelo cociclo de fator (31/12/2026)
+
+A AH.496 resolve a ressalva da AH.489. Para a seção normalizada \(s(1)=1,s(h)=g\), o único valor não nulo do cociclo de fator é \(f(h,h)=a\). O cap-produto na sequência LHS envia o gerador de \(H_3(C_2;\mathbb Z)\) à classe \([a]\in H_1(C_2;L)\), não nula de ordem dois. Logo \(d_2\) é injetiva nos três modelos e \(E^3_{3,0}=0\).
+
+## 75. A homologia integral \(H_2\) é reconstruída (31/12/2026)
+
+A AH.497 combina \(E^\infty_{0,2}=E^3_{0,2}\), \(E^\infty_{1,1}=\mathbb Z/2\) em M1 e zero em M2/M3 com dualidade integral e UCT. Obtém:
+\[
+H_2(M_1)=\mathbb Z^2\oplus(\mathbb Z/2)^2,\qquad
+H_2(M_2)=H_2(M_3)=\mathbb Z^2\oplus\mathbb Z/2.
+\]
+Em M1, a extensão tem necessariamente acoplamento à parte livre; sua classe geométrica específica ainda não foi identificada.

@@ -101,3 +101,5 @@ A publicação acompanha o repositório científico e organiza uma possível obr
 **AH.7.458-C15 (31/12/2026):** o diferencial \(d_2^{0,1}\) da sequência de Cartan–Leray foi calculado pelo emparelhamento dos covetores invariantes com o vetor de extensão \(a_i\) módulo 2. É sobrejetivo nos três exemplos; \(E_3^{2,0}=0\) e \(E_3^{0,1}\cong\mathbb Z^2\), com núcleo de índice dois. Os demais diferenciais e o anel integral permanecem em aberto. Verificador: verificadores/ah7458_c15_transgressao_grau1.py.
 
 **AH.7.459-C15 (31/12/2026):** \(H^3(C_2;\mathbb Z)=0\), portanto o diferencial \(d_2^{1,1}\) da sequência de Cartan–Leray é nulo nos três casos e \(E_3^{1,1}=E_2^{1,1}\). O diferencial \(d_2^{0,2}\) e o anel integral permanecem em aberto. Verificador: verificadores/ah7459_c15_d2_11_zero.py.
+
+**AH.7.460-C15 (31/12/2026):** o diferencial \(d_2^{0,2}\) foi calculado por contração com a classe de extensão afim. Sua imagem é \(\mathbb Z/2\) em \(M_1\), com núcleo de índice dois, e é nulo em \(M_2,M_3\). Diferenciais restantes e o anel integral permanecem em aberto. Verificador: verificadores/ah7460_c15_d2_02_contraction.py.

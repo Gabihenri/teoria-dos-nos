@@ -700,3 +700,8 @@ A ação linear \(H_i\) induz \(\Lambda^2H_i\) na base dos seis produtos \(e_j\w
 ## 30.54. Termo \(E^2_{2,1}\) da sequência homológica (AH.7.486-C15)
 
 A resolução periódica de \(C_2\) identifica \(E^2_{2,1}=H_2(C_2;\mathbb Z^4)=\ker(I+H_i)/\operatorname{im}(H_i-I)\). O cálculo integral fornece \((\mathbb Z/2)^2\) em M1 e \(\mathbb Z/2\) em M2/M3. O vetor afim \(a_i\) não altera esse termo inicial, mas participa da extensão e pode afetar \(d_2:E^2_{2,1}\to E^2_{0,2}\). A diferencial ainda não foi calculada. Verificador: \`verificadores/ah7486_c15_homological_e2_21.py\`.
+
+
+## 30.55. Classe da extensão afim em \(H^2(C_2;\mathbb Z^4)\) (AH.7.487-C15)
+
+O grupo classificador é \(\ker(H_i-I)/\operatorname{im}(I+H_i)\). Em bases integrais das redes fixas, as matrizes de relações são \(Q_1=\left(\begin{smallmatrix}2&0&2&0\\0&6&0&2\end{smallmatrix}\right)\), \(Q_2=\left(\begin{smallmatrix}0&2&0&2\\3&0&2&0\end{smallmatrix}\right)\), \(Q_3=\left(\begin{smallmatrix}0&2&0&2\\3&0&2&1\end{smallmatrix}\right)\). Os grupos são \((\mathbb Z/2)^2,\mathbb Z/2,\mathbb Z/2\), respectivamente. Em cada caso, \(a_i\) tem coordenadas \((1,0)\), não pertence à imagem de \(Q_i\), mas o dobro pertence. Logo, a classe afim tem ordem exatamente dois. A fórmula da diferencial homológica \(d_2\) ainda não foi estabelecida. Verificador: \`verificadores/ah7487_c15_affine_extension_class.py\`.

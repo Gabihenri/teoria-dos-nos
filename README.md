@@ -161,3 +161,5 @@ A publicação acompanha o repositório científico e organiza uma possível obr
 **AH.7.486-C15 (31/12/2026):** \(E^2_{2,1}=H_2(C_2;\mathbb Z^4)\) é \((\mathbb Z/2)^2\) em M1 e \(\mathbb Z/2\) em M2/M3. A diferencial \(d_2\) para os coinvariantes de \(H_2(T^4)\) ainda está em aberto.
 
 **AH.7.487-C15 (31/12/2026):** a classe da extensão afim é não nula e tem ordem exatamente dois nos três modelos. Os grupos \(H^2(C_2;\mathbb Z^4)\) são \((\mathbb Z/2)^2,\mathbb Z/2,\mathbb Z/2\). A diferencial homológica \(d_2\) ainda não foi calculada.
+
+**AH.7.488-C15 (31/12/2026):** a diferencial homológica \(d_2\) é calculada por cap com a classe afim, \([u]\mapsto[a_i\wedge u]\). O cokernel tem tipo \(\mathbb Z^2\oplus(\mathbb Z/2)^2\) em M1 e \(\mathbb Z^2\oplus\mathbb Z/2\) em M2/M3. A possível \(d_3:E^3_{3,0}\to E^3_{0,2}\) ainda precisa ser verificada.

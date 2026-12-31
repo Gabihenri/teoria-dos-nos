@@ -1,0 +1,24 @@
+name: Verify AH.7.524-C15 integral Bockstein bar cocycles
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "verificadores/ah7524_c15_integral_bockstein_bar_cocycles.py"
+      - "verificadores/ah7516_c15_bar_tor_cycles.py"
+      - ".github/workflows/verify-stage583cz3ah7-524-c15.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  bockstein-cocycles:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Verify integral Bockstein cocycles
+        run: python verificadores/ah7524_c15_integral_bockstein_bar_cocycles.py

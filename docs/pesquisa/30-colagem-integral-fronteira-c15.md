@@ -667,3 +667,22 @@ Assim, a abelianização distingue \(E_1\) dos demais; o índice integral \(d(H)
 
 
 **Justificativa da característica de \(T\).** Se \(A\) fosse um subgrupo abeliano normal contendo \(g\notin T\), então, para todo \(t\in T\), o comutador \([g,t]\) pertenceria a \(A\cap T\). Por normalidade, isso vale para todos os \(t\); por comutatividade de \(A\), cada \([g,t]\) teria de ser fixado pela holonomia \(H\). Entretanto, \([g,t]\in(H-I)T\), e \(H\) age como \(-I\) nessa imagem. Como \(T\) é livre de torção, isso forçaria \(H=I\), contradição. Portanto todo subgrupo abeliano normal está contido em \(T\), que é característico. Essa propriedade justifica a passagem de não conjugação integral das holonomias para não isomorfia abstrata dos grupos.
+
+
+## 30.24. Topologia das três variedades planas (AH.7.455-C15)
+
+As três matrizes de holonomia efetiva \(H_i\) têm determinante \(+1\); logo as variedades compactas planas são orientáveis. Cada involução tem autovalores \(+1,+1,-1,-1\). Como
+\[
+b_k=\dim_{\mathbb Q}\ker(\Lambda^kH_i-I),
+\]
+obtemos, para \(i=1,2,3\),
+\[
+(b_0,b_1,b_2,b_3,b_4)=(1,2,2,2,1),\qquad \chi=0.
+\]
+
+Pela AH.7.454-C15,
+\[
+H_1(M_1;\mathbb Z)=\mathbb Z^2\oplus(\mathbb Z/2)^2,\quad
+H_1(M_2;\mathbb Z)=H_1(M_3;\mathbb Z)=\mathbb Z^2\oplus\mathbb Z/2.
+\]
+A dualidade de Poincaré e o teorema dos coeficientes universais dão \(H_0=H_4=\mathbb Z\), \(H_3=\mathbb Z^2\) e \(H_2=\mathbb Z^2\oplus\operatorname{Tor}H_1\). Os grupos de cohomologia como grupos abelianos são \(H^0=H^4=\mathbb Z\), \(H^1=\mathbb Z^2\) e \(H^2=H^3=\mathbb Z^2\oplus\operatorname{Tor}H_1\). Os produtos cup e o anel de cohomologia não foram calculados. A torção integral distingue a primeira variedade das outras duas; a segunda e a terceira continuam separadas pelo índice integral de holonomia \(1,2,6\) da AH.7.454-C15. Verificador: \`verificadores/ah7455_c15_flat_manifold_topology.py\`.

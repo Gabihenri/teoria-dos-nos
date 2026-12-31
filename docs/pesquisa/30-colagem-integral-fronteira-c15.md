@@ -745,3 +745,8 @@ Para \(A=\mathbb Z^2\oplus(\mathbb Z/2)^r\), as classes em \(\operatorname{Ext}^
 ## 30.62. Ação matricial explícita dos automorfismos nas extensões (AH.7.494-C15)
 
 Módulo \(2A\), com \(A=\mathbb Z^2\oplus(\mathbb Z/2)^r\), uma classe é \((x,e)\in\mathbb F_2^2\oplus\mathbb F_2^r\). Os automorfismos induzidos relevantes têm forma em blocos \(\left(\begin{smallmatrix}P&0\\C&Q\end{smallmatrix}\right)\), com \(P\in GL_2(\mathbb F_2)\), \(Q\in GL_r(\mathbb F_2)\) e \(C\in M_{r\times2}(\mathbb F_2)\), agindo por \((x,e)\mapsto(Px,Qe+Cx)\). Se \(x\neq0\), a ação transitiva de \(P\) e a liberdade de \(C\) dão uma órbita de tamanho \(3\cdot2^r\). Se \(x=0\), restam as duas órbitas de \(GL_r\) em \(e\): zero e não zero. Isso prova os tamanhos \(6,1,1\) para \(r=1\) e \(12,3,1\) para \(r=2\). Verificador: \`verificadores/ah7494_c15_explicit_aut_action.py\`. A classe geométrica realizada segue em aberto.
+
+
+## 30.63. Sobre-rede de índice dois na órbita livre-acoplada (AH.7.495-C15)
+
+Na órbita livre-acoplada, uma mudança unimodular de base leva a classe a \((1,0,0,\ldots,0)\). A extensão pode ser apresentada por \(2z=e_1\). Na parte livre, a inclusão da rede inicial na rede total tem matriz \(J=\left(\begin{smallmatrix}2&0\\0&1\end{smallmatrix}\right)\), determinante \(2\) e forma normal de Smith \((1,2)\). Portanto, a rede inicial tem índice dois na rede total, enquanto a torção \((\mathbb Z/2)^r\) é preservada. Trata-se da forma normal abstrata, não da identificação geométrica da inclusão. Verificador: \`verificadores/ah7495_c15_index_two_overlattice.py\`.

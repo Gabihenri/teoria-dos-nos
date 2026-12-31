@@ -5,6 +5,7 @@ nav:
       - pesquisa/index.md
       - pesquisa/01-programa-e-metodo.md
       - pesquisa/02-estudo-de-caso-ah-722.md
+      - pesquisa/03-teorema-reidemeister-demonstracao-auditada.md
   - Fundamentos: fundamentos/
   - Fundamentos avançados: fundamentals/
   - Bibliografia: bibliografia/

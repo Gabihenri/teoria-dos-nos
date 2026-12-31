@@ -479,3 +479,10 @@ A AH.7.466-C15 evita uma extrapolação indevida da fórmula de contração: par
 ## 46. Auditoria da saída corrige o termo \(E_3^{3,2}\) (31/12/2026)
 
 A AH.7.467-C15 identificou uma omissão importante na leitura da página espectral: a AH.7.464 havia calculado o cokernel do diferencial que chega a \(E_2^{3,2}\), mas não o núcleo do diferencial que sai desse termo. A periodicidade de dois identifica \(d_2^{3,2}\) com a contração integral já verificada em \(d_2^{1,2}\), que é sobrejetiva. Para concluir que \(E_3^{3,2}=0\), foi necessário ainda comparar o núcleo dessa saída com a imagem entrante de \(d_2^{1,3}\): as ordens coincidem, e a identidade \(d_2^2=0\) dá a inclusão. Assim os subgrupos são iguais, e então \(d_3^{0,4}=0\) por nulidade do alvo. O registro anterior da AH.7.464 foi preservado como cálculo do cokernel entrante, mas sua interpretação como termo completo de \(E_3\) foi corrigida.
+
+
+## 47. A página \(E_3\) é compilada até grau total quatro (31/12/2026)
+
+A AH.7.468-C15 reúne os diferenciais de segunda ordem que ainda faltavam para fechar a página \(E_3\) na faixa de graus totais até quatro. O trabalho não se limitou a tomar cokernels: para cada bidegrau, foi necessário calcular simultaneamente o núcleo do mapa de saída e o quociente pela imagem do mapa de entrada. As novas contrações \(d_2^{0,2}\), \(d_2^{2,2}\) e \(d_2^{2,3}\) foram verificadas sobre redes integrais por forma normal de Smith, incluindo as relações dos quocientes.
+
+Dois termos que pareciam conservar torção quando se olhava apenas para a imagem entrante desaparecem após considerar também o mapa de saída: \(E_3^{2,2}=E_3^{2,3}=0\) nos três modelos. A tabela completa até grau total quatro deixa apenas os termos livres em \(p=0\), além dos grupos \((\mathbb Z/2)^2\) ou \(\mathbb Z/2\) em \((1,1)\) e \((1,2)\). Isso ainda não é a cohomologia integral final: diferenciais posteriores, extensões aditivas e produtos cup integrais permanecem em aberto.

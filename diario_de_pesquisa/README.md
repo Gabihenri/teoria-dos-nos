@@ -1179,3 +1179,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa AH.7.448-C15 — significado topológico da torção nas autoequivalências de L(15,1) — 31/12/2026](etapa-583cz3ah7-448-c15-significado-topologico-torcao-homotopia-simplicidade-2026-12-31.md) — interpreta a torção como obstrução à simplicidade: órbita {1,14} simples/homeomórfica; órbita {4,11} não simples e sem representante homeomorfismo.
 
 - [Etapa AH.7.449 — órbitas aritméticas dos multiplicadores em ordem ímpar — 31/12/2026](etapa-583cz3ah7-449-orbitas-aritmeticas-multiplicadores-ordem-impar-2026-12-31.md) — teorema demonstrado por fatoração em primos e teorema chinês dos restos: 2^ω(n) raízes e 2^(ω(n)−1) órbitas de sinal. Próximo caso topológico proposto: n=21.
+
+- [Etapa AH.7.450-C21 — comparação topológica das órbitas de multiplicadores — 31/12/2026](etapa-583cz3ah7-450-c21-comparacao-torcoes-2026-12-31.md) — constrói F₃=(1+…+t⁷)²−3N, prova F₃G=1 e det(M_F₃)=1; τ₈=τ₁₃=[F₃]⁻¹ é não nula e de ordem infinita por Higman. τ₁=τ₂₀=0. Verificador: verificadores/ah7450_c21_torsion_unit.py.

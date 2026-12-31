@@ -58,3 +58,8 @@ Isto não determina ainda o grupo de cohomologia total: diferenciais posteriores
 **Demonstrado:** grupos fonte e alvo, boa definição, injetividade e cokernel de \(d_2^{1,3}\).
 
 **Em aberto:** demais diferenciais, estabilização e extensões aditivas.
+
+
+## Errata AH.7.467-C15 — correção do termo \(E_3^{3,2}\)
+
+A tabela de cokernels acima descreve apenas \(E_2^{3,2}/\operatorname{im}d_2^{1,3}\), não o termo \(E_3^{3,2}\) completo. Faltava calcular a saída \(d_2^{3,2}:E_2^{3,2}\to E_2^{5,1}\). Pela periodicidade de 2 em cohomologia de \(C_2\), esse mapa tem a mesma matriz de contração de \(d_2^{1,2}\), que é sobrejetiva nos três modelos (AH.7.462 e AH.7.467). Portanto o termo correto é \(E_3^{3,2}=0\) em \(M_1,M_2,M_3\). A afirmação anterior de cokernel não deve ser interpretada como valor final de \(E_3^{3,2}\).

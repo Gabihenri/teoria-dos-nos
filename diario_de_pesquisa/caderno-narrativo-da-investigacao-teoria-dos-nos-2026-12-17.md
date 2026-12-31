@@ -593,3 +593,8 @@ A AH.7.486 calcula \(E^2_{2,1}\), o grupo que pode alimentar a diferencial para 
 ## 65. A extensão afim tem classe de ordem dois (31/12/2026)
 
 A AH.7.487 calcula o grupo \(H^2(C_2;\mathbb Z^4)\) e identifica nele a classe representada pelo vetor de translação \(a_i\). Nos três modelos, a classe é não nula e tem ordem exatamente dois. O resultado confirma que a parte afim não pode ser descartada na sequência espectral. Ainda não fornece a diferencial homológica: o próximo trabalho deve construir o pareamento que transporta essa classe para \(E^2_{0,2}\).
+
+
+## 66. A classe afim atua na diferencial homológica (31/12/2026)
+
+A AH.488 identifica a diferencial \(d_2\) como cap com a classe de extensão afim e produto exterior: \(u\mapsto a_i\wedge u\). Os cálculos integrais reduzem a torção dos coinvariantes de grau dois. Uma auditoria espectral adicional é necessária antes de tratar o cokernel como termo de página infinita: a diferencial \(d_3\) com origem em \(E^3_{3,0}\) pode, em princípio, atingir \(E^3_{0,2}\). A investigação mantém essa ressalva explícita.

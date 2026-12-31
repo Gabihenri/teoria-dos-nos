@@ -51,3 +51,8 @@ cujo alvo pode ser não nulo, nem os diferenciais superiores ou extensões aditi
 **Demonstrado:** nulidade de \(E_3^{3,0}\) e \(E_3^{3,1}\), e dos dois diferenciais indicados.
 
 **Em aberto:** \(d_3^{0,4}\), diferenciais superiores e extensões aditivas.
+
+
+## Complemento AH.7.467-C15 — terceiro alvo
+
+A etapa AH.7.467 calculou a saída \(d_2^{3,2}:E_2^{3,2}\to E_2^{5,1}\), que é sobrejetiva por periodicidade e pelo cálculo de \(d_2^{1,2}\). Assim \(E_3^{3,2}=0\) e também \(d_3^{0,4}=0\) por nulidade do alvo. A lacuna de saída que impedia essa conclusão foi fechada; a AH.7.466, isoladamente, não havia determinado esse alvo.

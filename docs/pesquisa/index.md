@@ -33,6 +33,7 @@ Esta seção integra os estudos de topologia de nós e enlaces em dimensão trê
 - [Determinante das unidades de Bass em C7](27-determinante-bass-c7.md)
 - [Quadrado de Milnor ciclotômico de C7](28-quadrado-milnor-c7.md)
 - [Índice das unidades de Bass em Wh(C7)](29-indice-bass-whitehead-c7.md)
+- [30. Colagem integral e fronteira externa em C15](30-colagem-integral-fronteira-c15.md) — síntese da construção de \(\mathbb Z[C_{15}]\), imagem da colagem externa e representante explícito da classe de fronteira; a torção residual em \(\operatorname{Wh}(C_{15})\) permanece em aberto.
 
 ## Corpus técnico
 

@@ -32,7 +32,7 @@ def main() -> None:
     assert a2 == "xyxxyx"
     assert b3 == "xyxyxy"
     # Rewrite the initial xyx in a^2 as yxy, obtaining b^3.
-    rewritten_a2 = mul_word("yxy", "xyx")
+    rewritten_a2 = mul_word("xyx", "yxy")
     assert rewritten_a2 == b3
 
     # Abelianization: [a]=3m, [b]=2m, [z]=6m.

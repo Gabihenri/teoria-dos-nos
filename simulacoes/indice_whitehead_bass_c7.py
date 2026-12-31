@@ -27,7 +27,7 @@ def main():
     assert abs(det2(bass_Eplus)) == 18
 
     # Express Bass columns in E0 basis (eta1=alpha*beta^-1, eta2=beta^3).
-    bass_E0 = ((-3, 0), (-1, -2))
+    bass_E0 = ((-3, 0), (-2, -2))
     assert abs(det2(bass_E0)) == 6
     assert 18 // 3 == 6
 

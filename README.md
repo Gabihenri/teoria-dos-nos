@@ -276,3 +276,6 @@ O quociente \(W_i=H^1(F_2)/\operatorname{im}H^1(\mathbb Z)\) é útil para conta
 
 
 **AH.7.524-C15 (31/12/2026):** foram construídos cociclos inteiros globais de Bockstein \(b_\\chi(g,h)=(\\tilde\\chi(g)+\\tilde\\chi(h)-\\tilde\\chi(gh))/2\), cuja redução módulo dois coincide com \(\\chi\\smile\\chi=Sq^1(\\chi)\). As avaliações nos ciclos UCT-Tor reproduzem AH.521. São representantes explícitos da imagem de \(Sq^1\), não novos geradores que completem \(H^2\). [Etapa AH.524](diario_de_pesquisa/etapa-583cz3ah7-524-c15-integral-bockstein-bar-cocycles-2026-12-31.md).
+
+
+**AH.7.525-C15 (31/12/2026):** certificou-se a identidade cochain-level \(2b_\\chi=\\delta\\tilde\\chi\) e a não trivialidade/independência das reduções módulo dois detectadas nos ciclos UCT-Tor: posto 2 em M1 e posto 1 em M2/M3. Isso não prova geração de todo \(H^2(\\Gamma;\\mathbb F_2)\). [Etapa AH.525](diario_de_pesquisa/etapa-583cz3ah7-525-c15-bockstein-class-independence-2026-12-31.md).

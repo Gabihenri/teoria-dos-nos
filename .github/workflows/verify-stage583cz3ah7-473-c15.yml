@@ -1,0 +1,23 @@
+name: Verify AH.7.473 Bockstein dimensions mod 2
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "verificadores/ah7473_c15_bockstein_mod2_dimensions.py"
+      - ".github/workflows/verify-stage583cz3ah7-473-c15.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  bockstein:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Verify universal coefficient dimensions
+        run: python verificadores/ah7473_c15_bockstein_mod2_dimensions.py

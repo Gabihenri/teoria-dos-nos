@@ -1,0 +1,27 @@
+name: Verify AH.7.469 top-degree Cartan-Leray term
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "verificadores/ah7469_c15_top_degree_h4.py"
+      - "verificadores/ah7461_c15_d2_21_d12.py"
+      - "verificadores/ah7468_c15_e3_total_degree_le4.py"
+      - ".github/workflows/verify-stage583cz3ah7-469-c15.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  top-degree:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Install exact algebra dependency
+        run: python -m pip install sympy
+      - name: Verify top-degree stabilization and H4
+        run: python verificadores/ah7469_c15_top_degree_h4.py

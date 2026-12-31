@@ -106,3 +106,14 @@ A AH.7.443-C15 corrigiu a base integral das unidades reais: a base é ((\xi_2,\x
 \quad |\operatorname{im}\partial|=2.
 ]
 Assim, a dicotomia da auditoria anterior está resolvida: a fronteira externa tem imagem (C_2), e o módulo de colagem (P_{(1,1-x)}) representa o elemento não nulo de (K_0(R)). Isso não resolve a classe residual em (operatorname{Wh}(C_{15})), nem suas coordenadas integrais.
+
+
+## 12. Fechamento da base integral — AH.7.446-C15
+
+A AH.7.446-C15 concluiu a passagem do reticulado de unidades para o grupo de Whitehead. A estrutura do pullback \(R=A\times_{C_0}B\) dá a congruência \(6m-5a-2c-4b\equiv0\pmod8\), cujo reticulado tem base \((3,2,0,0),(6,0,1,0),(3,0,0,1),(4,0,0,0)\). Quatro unidades \(V_1,\ldots,V_4\), com inversos integrais explícitos, realizam essa base.
+
+Pelo teorema de Bass–Milnor–Serre, \(SK_1(\mathbb Z[C_{15}])=0\), e pelo teorema de Higman a torção das unidades é \(\{\pm C_{15}\}\). Portanto as classes \([V_i]\) formam uma base integral de \(\operatorname{Wh}(C_{15})\). A unidade residual tem a identidade \(U_4=V_2^2V_4^{-3}\), de modo que
+\[
+[F_3^{(4)}]=(0,2,0,-3),\qquad [F_3^{(4)}]^{-1}=(0,-2,0,3).
+\]
+A lacuna das coordenadas integrais foi fechada. Permanecem a comparação dos demais multiplicadores admissíveis e a interpretação geométrica dessas coordenadas.

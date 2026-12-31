@@ -766,3 +766,12 @@ H_2(M_1;\mathbb Z)\cong\mathbb Z^2\oplus(\mathbb Z/2)^2,\qquad
 H_2(M_2;\mathbb Z)\cong H_2(M_3;\mathbb Z)\cong\mathbb Z^2\oplus\mathbb Z/2.
 \]
 A classe geométrica concreta da sobre-rede de M1 não foi escolhida; o tipo abstrato da extensão está determinado. Verificadores: \`ah7496_c15_chain_level_d2.py\`, \`ah7497_c15_reconstruct_h2.py\`.
+
+
+## 30.65. Detecção módulo dois da componente torsional do produto cup (AH.7.498-C15)
+
+Como \(H^2(M_i;\mathbb Z)=\mathbb Z^2\oplus T_i\), com \(T_1=(\mathbb Z/2)^2\) e \(T_2=T_3=\mathbb Z/2\), e \(\operatorname{Tor}H^3(M_i;\mathbb Z)\cong T_i\), a sequência de coeficientes fornece
+\[
+0\to H^2(M_i;\mathbb Z)/2\to H^2(M_i;\mathbb F_2)\xrightarrow{\beta}H^3(M_i;\mathbb Z)[2]\to0.
+\]
+Assim, \(\dim_{\mathbb F_2}H^2(M_1;\mathbb F_2)=6\) e \(\dim H^2(M_2;\mathbb F_2)=\dim H^2(M_3;\mathbb F_2)=4\). A redução módulo dois é injetiva sobre \(H^2(M_i;\mathbb Z)[2]\), pois seu núcleo é \(2H^2\), que não intersecta a 2-torção não trivial quando não há 4-torção. Portanto a componente torsional de \(x_1\smile x_2\), se não nula, será detectada na redução. Ainda é necessário calcular o produto \(\bar x_1\smile\bar x_2\) para identificá-la. Verificador: \`verificadores/ah7498_c15_mod2_torsion_detection.py\`.

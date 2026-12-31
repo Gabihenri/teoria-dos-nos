@@ -172,3 +172,6 @@
 
 
 - [Etapa AH.7.530-C15 — quociente por mudanças dos levantamentos — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-530-c15-central-lift-gauge-quotient-2026-12-31.md) — ação de equivalência e dimensões 7/5/5 do quociente do ansatz.
+
+
+- [Etapa AH.7.531-C15 — auditoria exata das relações levantadas de classe dois — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-531-c15-full-class2-relation-audit-2026-12-31.md) — enumeração exaustiva: 16, 8 e 8 tuplas sobreviventes.

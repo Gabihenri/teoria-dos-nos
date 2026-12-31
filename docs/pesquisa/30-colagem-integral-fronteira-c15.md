@@ -1159,3 +1159,10 @@ Detalhes: [AH.7.539-C15](../../diario_de_pesquisa/etapa-583cz3ah7-539-c15-constr
 Para uma nova seção \(s'=xs\), o fator do quadrado transforma-se em \(u'=x\varphi(x)u\), e a ação passa a \(\varphi'=\operatorname{Inn}(x)\circ\varphi\). As identidades \((\varphi')^2=\operatorname{Inn}(u')\) e \(\varphi'(u')=u'\) seguem algebricamente das condições anteriores. Como o núcleo \(N_c\) é não abeliano, essa transformação não deve ser identificada sem argumento adicional com um cobordo de cohomologia ordinária \(H^2(G;A)\).
 
 Detalhes: [AH.7.540-C15](../../diario_de_pesquisa/etapa-583cz3ah7-540-c15-mudanca-secao-transformacao-sistema-fatores-2026-12-31.md).
+
+
+## 30.108 — AH.7.541-C15: estabilizador da seção normalizada
+
+A mudança \(s'=xs\) preserva simultaneamente a ação \(\varphi\) e o fator \(u\) se, e somente se, \(x\in Z(N_c)\) e \(x\varphi(x)=1\). Essa condição caracteriza o estabilizador da seção. Ela é distinta da ação de AH.530, que altera levantamentos dos geradores internos \(t_i\mapsto z^{r_i}t_i\); não se identificam suas órbitas sem uma demonstração de correspondência.
+
+Detalhes: [AH.7.541-C15](../../diario_de_pesquisa/etapa-583cz3ah7-541-c15-estabilizador-secao-normalizada-2026-12-31.md).

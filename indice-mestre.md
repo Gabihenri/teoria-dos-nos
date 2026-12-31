@@ -33,3 +33,6 @@
 - [Etapa AH.7.465-C15 — diferencial \(d_2^{0,4}\) — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-465-c15-d2-04-contraction-2026-12-31.md) — imagem \(\mathbb Z/2\) nos três modelos; \(E_3^{2,3}\) é \(\mathbb Z/2\) em \(M_1\) e nulo em \(M_2,M_3\). Verificador: verificadores/ah7465_c15_d2_04_contraction.py.
 
 - [Etapa AH.7.466-C15 — anulação estrutural de \(d_3^{0,2}\) e \(d_3^{0,3}\) — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-466-c15-d3-zero-targets-2026-12-31.md) — os dois diferenciais se anulam por nulidade dos alvos \(E_3^{3,0}\) e \(E_3^{3,1}\); \(d_3^{0,4}\) permanece aberto. Verificador: verificadores/ah7466_c15_d3_zero_targets.py.
+
+
+- [Etapa AH.7.467-C15 — auditoria de \(d_2^{3,2}\) — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-467-c15-d2-32-periodicity-2026-12-31.md) — periodicidade identifica \(d_2^{3,2}\) com a contração sobrejetiva de AH.7.462; \(E_3^{3,2}=0\) e \(d_3^{0,4}=0\). Corrige a interpretação do cokernel na AH.7.464. Verificador: verificadores/ah7467_c15_d2_32_periodicity.py.

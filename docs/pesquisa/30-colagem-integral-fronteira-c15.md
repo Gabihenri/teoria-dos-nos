@@ -178,3 +178,16 @@ A matriz logarítmica dessas três unidades tem determinante numericamente próx
 A etapa AH.7.435 substituiu a evidência decimal da AH.7.434 por uma certificação intervalar. As quatro raízes reais de \(q(X)=X^4-X^3-4X^2+4X+1\) foram isoladas em intervalos racionais disjuntos, cada qual contendo uma única raiz simples. Avaliando por intervalos a matriz de logaritmos de \((\eta_2,\eta_4,u_5)\) nas três primeiras embeddings, obteve-se um intervalo estritamente negativo para o determinante, contido aproximadamente em \((-4.661820777296685,-4.661820777296684)\). Logo as três unidades são multiplicativamente independentes e geram um subgrupo de posto 3.
 
 Isso não prova que o subgrupo tenha índice 1 no grupo completo de unidades. A designação correta permanece **família independente de posto completo / base candidata**. A determinação do índice e as coordenadas integrais da torção residual continuam pendentes. O verificador é \`verificadores/ah7435_c15_logdet_interval.py\`; as asserções locais passaram, sem CI remota.
+
+
+## 30.14. Base integral das unidades reais do campo de condutor 15
+
+A AH.7.436 fecha o índice da família construída nas seções anteriores. Pela definição de Sinnott, as unidades circulares reais para o condutor 15 são geradas por \(-1\), pela unidade \(u_5\) proveniente do divisor 5 e pelas unidades \(\eta_2,\eta_4,\eta_7\) provenientes do divisor 15; o divisor 3 não acrescenta posto livre. A relação exata \(\eta_4u_5^4=\eta_2\eta_7\) elimina \(\eta_7\), de modo que o grupo circular é gerado por \(-1,\eta_2,\eta_4,u_5\).
+
+Como o índice de Sinnott é 1 para este campo (AH.7.429), o grupo circular coincide com o grupo completo de unidades de \(K^+\). A independência multiplicativa de \(\eta_2,\eta_4,u_5\) foi certificada por intervalo na AH.7.435. Portanto
+\[
+E(K^+)=\{\pm1\}\times\langle\eta_2,\eta_4,u_5\rangle,
+\]
+e \((\eta_2,\eta_4,u_5)\) é uma base integral de \(E(K^+)/\{\pm1\}\).
+
+Este resultado é sobre as unidades do campo real. Não identifica automaticamente uma base de \(\operatorname{Wh}(C_{15})\), pois a passagem do anel de grupo integral aos componentes ciclotômicos envolve colagens e unidades do componente trivial. Assim, a base de unidades está homologada, mas as coordenadas inteiras de \([F_3^{(4)}]^{-1}\) em \(\operatorname{Wh}(C_{15})\) continuam em aberto.

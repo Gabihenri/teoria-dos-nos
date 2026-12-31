@@ -807,3 +807,8 @@ Em vez de declarar que os produtos de caracteres resolvem a parte restante de H�
 ## 31/12/2026 — AH.7.528-C15: delimitar antes de ampliar
 
 A auditoria confirmou a identidade de cociclo dos produtos de caracteres e reproduziu os postos anteriores. O cuidado decisivo foi não interpretar a diferença para as dimensões UCT como prova de classes faltantes: os ciclos e a família de cociclos ainda são restritos. O próximo movimento será trabalhar diretamente com a apresentação do grupo e os levantamentos centrais das relações, exigindo consistência global antes de chamar qualquer solução de classe de cohomologia.
+
+
+## 31/12/2026 — AH.7.529-C15: levantamentos centrais de classe dois
+
+A investigação passou da busca genérica por novos cociclos a um modelo explícito de levantamento central. As condições de conjugação dupla e invariância dos comutadores produziram sistemas lineares de postos 3, 4 e 4. O espaço bruto de parâmetros tem dimensões 8, 7 e 7, mas ainda não é cohomologia: mudanças na escolha dos levantamentos podem identificar parâmetros distintos, e outras relações precisam ser verificadas. A etapa seguinte será calcular esse quociente antes de interpretar os parâmetros como classes.

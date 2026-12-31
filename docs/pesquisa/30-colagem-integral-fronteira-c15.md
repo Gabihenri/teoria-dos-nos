@@ -118,7 +118,7 @@ Os registros técnicos e seus limites prevalecem sobre esta síntese editorial.
 
 ## 30.9. Compatibilidade das raízes da unidade e imagem combinada
 
-A etapa AH.7.430 isolou a contribuição das unidades circulares reais compatíveis. A auditoria de continuidade corrigiu as reduções: essa imagem tem ordem 8, não 16. A etapa AH.7.431 completou o pareamento da parte de raízes da unidade: \(\zeta_{15}\mapsto s\) em \(\mathbb F_{25}\) pode ser pareada com \(s\in\mu_6\), e \(\zeta_{15}\mapsto x=y^{32}\) em \(\mathbb F_{81}\). Assim, todo elemento de \(\mu_{30}\) é compatível, e sua imagem é gerada por \((1,y^{32})\) e \((-1,-1)\).
+A etapa AH.7.430 isolou a contribuição das unidades circulares reais compatíveis. A auditoria corrigiu as reduções: essa imagem tem ordem 8, não 16. A etapa AH.7.431 demonstra corretamente o pareamento de \(\mu_{30}\) com \(\mu_6\), mas a soma de unidades reais e raízes tem ordem 40, não 80.
 
 Com as reduções corrigidas, os expoentes relevantes são \(30,10,32,20\), que geram \(\langle y^2\rangle\), não \(\langle y\rangle\). A imagem gerada apenas pela parte real compatível e por \(\mu_{30}\) tem ordem 40. A unidade \(1+t\), separadamente, fornece a inclusão inferior de ordem 80 para \(\operatorname{im}\Delta\). A inclusão superior necessária para determinar a fronteira segue em auditoria.
 

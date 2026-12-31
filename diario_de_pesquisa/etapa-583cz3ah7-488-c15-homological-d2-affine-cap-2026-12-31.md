@@ -5,7 +5,7 @@
 
 ## 1. Fórmula da diferencial
 
-Na sequência espectral homológica de Lyndon–Hochschild–Serre/Cartan–Leray para a extensão cristalográfica, a diferencial
+Na sequência espectral homológica de Lyndon–Hochschild–Serre/Cartan–Leray para a extensão cristalográfica, a fórmula candidata para a diferencial
 \[
 d_2:E^2_{2,1}=H_2(C_2;L)\longrightarrow
 E^2_{0,2}=H_0(C_2;\Lambda^2L)

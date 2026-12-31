@@ -598,3 +598,8 @@ A AH.7.487 calcula o grupo \(H^2(C_2;\mathbb Z^4)\) e identifica nele a classe r
 ## 66. A classe afim atua na diferencial homológica (31/12/2026)
 
 A AH.488 identifica a diferencial \(d_2\) como cap com a classe de extensão afim e produto exterior: \(u\mapsto a_i\wedge u\). Os cálculos integrais reduzem a torção dos coinvariantes de grau dois. Uma auditoria espectral adicional é necessária antes de tratar o cokernel como termo de página infinita: a diferencial \(d_3\) com origem em \(E^3_{3,0}\) pode, em princípio, atingir \(E^3_{0,2}\). A investigação mantém essa ressalva explícita.
+
+
+## 67. A diferencial elimina a origem possível de \(d_3\) (31/12/2026)
+
+A AH.489 usa a classe afim não nula para calcular \(d_2:E^2_{3,0}\to E^2_{1,1}\). Como o gerador de \(H_3(C_2;\mathbb Z)\cong\mathbb Z/2\) vai à classe de extensão, a aplicação é injetiva. Isso força \(E^3_{3,0}=0\), portanto não há \(d_3\) entrando em \(E^3_{0,2}\). O termo \(E^\infty_{0,2}\) fica estabilizado. A reconstrução total de \(H_2\) ainda tem uma extensão não resolvida em M1; M2/M3 não têm esse quociente adicional.

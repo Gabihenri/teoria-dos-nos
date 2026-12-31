@@ -594,3 +594,10 @@ Para os pares de geradores de \(H^1\) determinados na AH.7.458, a AH.7.471 calcu
 Nas bases integrais obtidas para \(E_\infty^{0,2}\), as coordenadas da projeção de \(x_1\smile x_2\) são \((1,6)\), \((-1,6)\) e \((1,-6)\), para \(M_1,M_2,M_3\), respectivamente. Em particular, essa projeção é primitiva em cada rede livre de grau dois e gera a linha exterior racional, compatível com a AH.7.456.
 
 O resultado é apenas a projeção para \(H^2/T_i\cong E_\infty^{0,2}\). A possível componente em \(T_i\), bem como os quadrados \(x_1^2,x_2^2\), não foi determinada. Em grau um, a anticomutatividade graduada não permite descartar esses quadrados, pois eles podem ser 2-torção. Verificador: \`verificadores/ah7471_c15_cup_h1_h1.py\`.
+
+
+## 30.41. Quadrados de classes de \(H^1\) (AH.7.472-C15)
+
+A AH.7.472 prova que todo \(x\in H^1(M_i;\mathbb Z)\) satisfaz \(x^2=0\). A redução \(\bar x\in H^1(M_i;\mathbb Z/2)\) levanta a coeficientes \(\mathbb Z/4\), de modo que \(Sq^1(\bar x)=0\); como \(Sq^1\) coincide com o quadrado para classes de grau um, a redução de \(x^2\) é zero. Logo \(x^2\in2H^2\). Por comutatividade graduada, \(2x^2=0\). Como \(H^2\cong\mathbb Z^2\oplus T_i\) e \(T_i\) tem expoente dois, \(2H^2\cap H^2[2]=0\), forçando \(x^2=0\).
+
+Assim, todos os quadrados de classes de grau um são nulos nos três modelos. Isso não determina a componente torsional do produto cruzado \(x_1\smile x_2\), cuja projeção livre foi calculada na AH.7.471. Verificador: \`verificadores/ah7472_c15_h1_squares_zero.py\`.

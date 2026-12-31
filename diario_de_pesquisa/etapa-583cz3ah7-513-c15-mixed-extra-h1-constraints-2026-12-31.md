@@ -43,3 +43,8 @@ Assim, em M1 o Bockstein do produto misto é determinado pelos produtos de grau 
 **Em aberto:** o valor de \(u_1u_2\in H^2(M_1;\mathbb F_2)\), bem como produtos entre classes adicionais e classes integrais reduzidas. Nenhum valor é inferido apenas das operações \(Sq^1\).
 
 Verificador: \`verificadores/ah7513_c15_mixed_extra_h1_constraints.py\`.
+
+
+## Correção de escopo — AH.7.513 (31/12/2026)
+
+O quociente \(W_i=H^1(F_2)/\operatorname{im}H^1(\mathbb Z)\) é útil para contar direções adicionais e para o mapa de quadrados, mas o produto cup **não desce automaticamente** a um mapa \(W_i\otimes W_i\to H^2(F_2)\): trocar um representante \(u\) por \(u+\alpha\), com \(\alpha\) integral reduzida, altera o produto com \(v\) pelo termo \(\alpha v\), ainda não calculado. Portanto, a afirmação “um único produto misto independente em M1” deve ser lida apenas para um par fixado de representantes complementares, não como um invariante canônico do quociente. Os produtos entre classes adicionais e classes integrais reduzidas também permanecem em aberto. As identidades de simetria, polarização e Cartan continuam válidas para representantes escolhidos. O verificador testa somente essas restrições formais e a contagem dos pares, não avalia um cociclo cup real.

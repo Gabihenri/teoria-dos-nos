@@ -1176,3 +1176,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa AH.7.447-C15 — comparação das torções nas duas órbitas de multiplicadores — 31/12/2026](etapa-583cz3ah7-447-c15-comparacao-torcoes-multiplicadores-2026-12-31.md) — τ₁=τ₁₄=0; τ₄=τ₁₁=(0,−2,0,3); distinção das duas órbitas admissíveis.
 
 - [Etapa AH.7.448-C15 — significado topológico da torção nas autoequivalências de L(15,1) — 31/12/2026](etapa-583cz3ah7-448-c15-significado-topologico-torcao-homotopia-simplicidade-2026-12-31.md) — interpreta a torção como obstrução à simplicidade: órbita {1,14} simples/homeomórfica; órbita {4,11} não simples e sem representante homeomorfismo.
+
+- [Etapa AH.7.449 — órbitas aritméticas dos multiplicadores em ordem ímpar — 31/12/2026](etapa-583cz3ah7-449-orbitas-aritmeticas-multiplicadores-ordem-impar-2026-12-31.md) — teorema demonstrado por fatoração em primos e teorema chinês dos restos: 2^ω(n) raízes e 2^(ω(n)−1) órbitas de sinal. Próximo caso topológico proposto: n=21.

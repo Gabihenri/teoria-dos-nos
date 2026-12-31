@@ -827,3 +827,8 @@ A enumeração exaustiva das 2.048 escolhas binárias por modelo introduziu a le
 ## 31/12/2026 — AH.7.532-C15: órbitas de equivalência
 
 As apresentações que sobreviveram à auditoria AH.531 foram agrupadas sob todas as mudanças dos levantamentos das translações. Restam oito órbitas em M1 e duas em cada um de M2 e M3. A partição foi verificada exatamente. O resultado é uma classificação dentro da ação de equivalência implementada, não uma classificação cohomológica geral. O próximo passo é construir cociclos bar para representantes das órbitas.
+
+
+## 31/12/2026 — AH.7.533-C15: correção algébrica
+
+A revisão da lei de grupo revelou que o termo bilinear anterior anulava todos os comutadores por uma condição de índice impossível. Corrigida a convenção, a auditoria direta também mostrou que a equação linear anterior omitia termos cruzados ao aplicar a ação duas vezes. O novo sistema afim foi derivado das relações completas e conferido exaustivamente: 128 soluções em M1 e 64 em M2 e M3. As órbitas recalculadas são 64, 16 e 16. As contagens antigas ficam substituídas. A investigação continua no âmbito do ansatz, sem conclusão sobre a classe de Whitehead.

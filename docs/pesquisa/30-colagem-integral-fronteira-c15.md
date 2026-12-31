@@ -833,3 +833,13 @@ Nos três modelos, \(H^1\cong\mathbb Z^2\), \(H^2\cong\mathbb Z^2\oplus T_i\) e 
 Portanto, o produto de \(H^1\) com a torção de \(H^2\) cai na torção de \(H^3\) e é bilinear sobre \(\mathbb F_2\). Para a parte livre, cada gerador de \(H^1\) induz uma matriz inteira \(2\times2\) entre as partes livres de \(H^2\) e \(H^3\), além de possíveis resíduos torsionais quando o segundo argumento é livre.
 
 Os dados aditivos não determinam essas matrizes. A etapa não atribui valores numéricos sem cociclos de grau dois e avaliações em cadeias de grau três. Verificador: \`verificadores/ah7503_c15_h1_h2_structural_constraints.py\`.
+
+
+## 30.71. Anulação de \(H^1\smile z\) para \(z=x_1\smile x_2\) (AH.7.504-C15)
+
+Defina \(z=x_1\smile x_2\in H^2(M_i;\mathbb Z)\). Como AH.472 prova \(x_1^2=x_2^2=0\), associatividade e anticomutatividade dão
+\[
+x_1\smile z=(x_1^2)\smile x_2=0,\qquad
+x_2\smile z=-x_1\smile(x_2^2)=0.
+\]
+Isso vale nos três modelos, inclusive para a componente torsional de \(z\) em M1. A conclusão cobre apenas a classe específica \(z\); os produtos com o outro gerador livre de \(H^2\) e com os geradores torsionais independentes permanecem em aberto. Verificador: \`verificadores/ah7504_c15_h1_cup_z_vanish.py\`.

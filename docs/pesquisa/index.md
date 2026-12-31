@@ -62,3 +62,5 @@ Os capítulos são sínteses orientadoras. Não declaram que todos os registros 
 - [AH.7.435 — certificação intervalar da independência das unidades C15](../diario_de_pesquisa/etapa-583cz3ah7-435-certificacao-intervalar-independencia-unidades-c15-2026-12-31.md) — prova independência multiplicativa das três unidades candidatas; não prova índice 1.
 
 - [AH.7.436 — base integral das unidades reais em condutor 15](../diario_de_pesquisa/etapa-583cz3ah7-436-base-integral-unidades-reais-c15-2026-12-31.md) — homologa (η₂,η₄,u₅) como base integral de E(K⁺)/{±1}; distingue esse resultado das coordenadas em Wh(C₁₅).
+
+- [AH.7.435 — certificação intervalar da base de unidades reais em C15](../diario_de_pesquisa/etapa-583cz3ah7-435-certificacao-intervalar-base-unidades-reais-c15-2026-12-31.md) — homologa (η₂,η₄,u₅) como base de E(K⁺)/{±1}; não identifica ainda uma base de Wh(C₁₅).

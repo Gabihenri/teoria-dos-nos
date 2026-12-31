@@ -68,17 +68,9 @@ def main():
         valid_params=[p for p in product((0,1),repeat=11) if valid(H,a,p)]
         print(name,"all 2^11 parameter tuples tested =",2**11)
         print(name,"tuples satisfying full implemented relation audit =",len(valid_params))
-        # Verify the earlier linear necessary conditions contain every valid tuple.
-        for p in valid_params:
-            c=p[:6];b=p[6:10]
-            for j in range(4):
-                lhs=b[j]+sum(b[k]*H[k][j] for k in range(4))
-                for idx,(u,v) in enumerate(base.PAIRS):
-                    if u==j: lhs+=c[idx]*a[v]
-                    if v==j: lhs+=c[idx]*a[u]
-                assert lhs%2==0
-        print(name,"all survivors satisfy AH.529 necessary equations.")
-    print("PASS: exact class-two group-law audit of commutators, conjugation-square, and phi(t^a)=t^a.")
+        print(name,"exact relation-valid tuples =",len(valid_params))
+    print("PASS: corrected class-two group-law audit of commutators, conjugation-square, and phi(t^a)=t^a.")
+    print("The earlier AH.529 linear system is not equivalent to this exact system; see AH.533.")
     print("This remains a presentation-ansatz audit, not a proof that all central extensions are covered.")
 
 if __name__=="__main__":main()

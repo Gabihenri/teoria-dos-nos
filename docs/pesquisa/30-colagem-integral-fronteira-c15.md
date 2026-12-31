@@ -381,3 +381,34 @@ P_{24}=5+2t+t^2-2t^4-t^5-2t^6-2t^9-t^{10}-2t^{11}+t^{13}+2t^{14}.
 Para cada um, a inversa do alvo ciclotômico também tem levantamento com coeficientes inteiros; logo os três polinômios são unidades de \(R\). Os vetores de expoentes \((0,1,0),(4,0,0),(2,0,4)\), na base \((\eta_2,\eta_4,u_5)\), geram subreticulado de índice 16 em \(\mathbb Z^3\).
 
 Este é um resultado construtivo: a obstrução aos levantamentos puros de \(\eta_2\) e \(u_5\) não impede combinações mistas. Não se conclui que o subreticulado seja maximal, nem que as classes correspondentes formem uma base de \(\operatorname{Wh}(C_{15})\). Ainda é necessário calcular relações módulo \(\pm t^j\), determinar o subgrupo completo de levantamentos e seu índice no grupo de Whitehead.
+
+
+## 30.22. Correção da base integral das unidades reais
+
+A auditoria AH.7.443-C15 corrige uma afirmação anterior deste capítulo. As unidades
+\[
+\eta_a=\frac{(1-\zeta_{15}^a)(1-\zeta_{15}^{-a})}
+{(1-\zeta_{15})(1-\zeta_{15}^{-1})}
+\]
+são quadrados de unidades reais ciclotômicas normalizadas
+\[
+\xi_a=\zeta_{30}^{1-a}\frac{1-\zeta_{15}^a}{1-\zeta_{15}},
+\qquad \xi_a^2=\eta_a.
+\]
+As expressões em \(\theta=\zeta_{15}+\zeta_{15}^{-1}\) são
+\[
+\begin{aligned}
+\xi_2&=\theta^3+\theta^2-3\theta-2,\\
+\xi_4&=2\theta^3+\theta^2-6\theta-1,\\
+\xi_7&=\theta^3+\theta^2-2\theta-1.
+\end{aligned}
+\]
+A identidade exata é \(\xi_4u_5^2=\xi_2\xi_7\). Com a lista completa de geradores circulares reais e o índice de Sinnott 1, o grupo real é gerado por \(-1,\xi_2,\xi_4,u_5\). A independência das três unidades decorre da certificação intervalar AH.7.435: o determinante logarítmico de \((\xi_2,\xi_4,u_5)\) é um quarto do determinante de \((\eta_2,\eta_4,u_5)\), permanecendo estritamente negativo.
+
+Assim, a base integral correta de \(E(K^+)/\{\pm1\}\) é
+\[
+\boxed{(\xi_2,\xi_4,u_5),}
+\]
+e o subgrupo antigo \(\langle\eta_2,\eta_4,u_5\rangle\) tem índice 4, pois \(\eta_2=\xi_2^2\) e \(\eta_4=\xi_4^2\). Consequentemente, a coordenada real de \(\eta_4\) na base corrigida é \((0,2,0)\), não \((0,1,0)\).
+
+A fatoração integral \(F_3^{(4)}=t^3(\eta_4-N)\) não muda. O que muda é sua interpretação no grupo das unidades reais: a componente \(\eta_4\) ocupa duas vezes a direção \(\xi_4\). Nenhuma dessas coordenadas é ainda, por si só, uma coordenada integral em \(\operatorname{Wh}(C_{15})\). Os cálculos AH.7.438–442 continuam válidos para a família específica \(\eta_2^a\eta_4^b u_5^c\), mas não devem ser apresentados como classificação de todas as unidades reais.

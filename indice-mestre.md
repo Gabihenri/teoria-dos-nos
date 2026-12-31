@@ -151,3 +151,6 @@
 
 
 - [Etapa AH.7.523-C15 — núcleos exatos do pareamento cup restrito — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-523-c15-cup-pairing-kernels-2026-12-31.md) — núcleos à esquerda/direita com dimensões (3,11), (5,7), (5,7); linhas de avaliação nula identificadas sem extrapolação para a cohomologia global.
+
+
+- [Etapa AH.7.524-C15 — cociclos globais de Bockstein no complexo bar — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-524-c15-integral-bockstein-bar-cocycles-2026-12-31.md) — construção explícita dos cociclos integrais globais \(b_\\chi\), redução \(Sq^1=\\chi\\smile\\chi\) e avaliação nos ciclos Tor.

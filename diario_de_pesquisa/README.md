@@ -1331,3 +1331,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [AH.7.540-C15 — mudança de seção e transformação do sistema de fatores](etapa-583cz3ah7-540-c15-mudanca-secao-transformacao-sistema-fatores-2026-12-31.md) — fórmula não abeliana de transformação e ressalvas de classificação.
 
 - [AH.7.541-C15 — estabilizador da seção normalizada](etapa-583cz3ah7-541-c15-estabilizador-secao-normalizada-2026-12-31.md) — critério estrutural e comparação com mudanças de levantamento.
+
+- [AH.7.542-C15 — núcleo inteiro de I+H](etapa-583cz3ah7-542-c15-nucleo-inteiro-identidade-mais-H-2026-12-31.md) — bases integrais completas para os três modelos.

@@ -1,0 +1,23 @@
+name: Verify AH.7.501 Tor bar cycles and cup evaluations
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "verificadores/ah7501_c15_tor_bar_cup.py"
+      - ".github/workflows/verify-stage583cz3ah7-501-c15.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  tor-bar-cup:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Verify explicit Tor bar cycles and cup evaluations
+        run: python verificadores/ah7501_c15_tor_bar_cup.py

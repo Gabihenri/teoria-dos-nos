@@ -767,3 +767,8 @@ A AH.519 usa a estrutura de Bieberbach dos quocientes afins para identificar \(M
 ## 99. Duas construções independentes confirmam as avaliações Tor (31/12/2026)
 
 A AH.520 recompõe os ciclos Tor pela construção AH.501 e recalcula todos os produtos dos caracteres AH.514. As 50 entradas coincidem com as matrizes AH.516. A verificação cruzada fortalece a confiança nos valores, mas não substitui a prova de geração de \(H_2(F_2)\).
+
+
+## 31/12/2026 — AH.7.521-C15: a operação de Frobenius vista nos ciclos Tor
+
+Depois da auditoria cruzada AH.520, a etapa AH.521 não tenta completar à força a homologia de grau dois. O foco é mais delimitado: verificar onde os quadrados das classes de grau um aparecem nos ciclos Tor que já foram construídos. As avaliações dão posto 2 no primeiro modelo e posto 1 nos outros dois, exatamente os postos globais de (Sq^1). Isso permite identificar a imagem de (Sq^1) por esses ciclos, sem confundir essa detecção com uma base de todo (H_2(M_i;mathbb F_2)). A torção de Whitehead continua uma questão distinta e não resolvida.

@@ -1279,3 +1279,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa AH.7.500-C15 — decomposição UCT de \(H_2(M_i;\mathbb F_2)\) — 31/12/2026](etapa-583cz3ah7-500-c15-uct-homology-mod2-2026-12-31.md) — dimensões e limitação dos ciclos integrais.
 
 - [Etapa AH.7.501-C15 — representantes Tor e avaliação cup — 31/12/2026](etapa-583cz3ah7-501-c15-tor-bar-cup-2026-12-31.md) — cálculo explícito das classes adicionais módulo dois.
+
+- [Etapa AH.7.502-C15 — mapa cup integral completo em grau (1,1) — 31/12/2026](etapa-583cz3ah7-502-c15-complete-h1-cup-map-2026-12-31.md) — consolidação do produto cup dos geradores de grau um.

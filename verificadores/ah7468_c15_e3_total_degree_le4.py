@@ -61,11 +61,28 @@ def subgroup_order(D,U,gens):
         S.update(tuple((x[i]+g[i])%mods[i] for i in range(len(mods))) for x in old)
     return len(S),residues
 
+def in_column_lattice(A,b):
+    D0,_,_=smith_normal_decomp(A,domain=ZZ)
+    D1,_,_=smith_normal_decomp(A.row_join(b),domain=ZZ)
+    r0=sum(D0[i,i]!=0 for i in range(min(D0.rows,D0.cols)))
+    r1=sum(D1[i,i]!=0 for i in range(min(D1.rows,D1.cols)))
+    if r0!=r1: return False
+    p0=1; p1=1
+    for i in range(r0):
+        p0*=abs(int(D0[i,i])); p1*=abs(int(D1[i,i]))
+    return p0==p1
+
 def induced_even(H,a,k):
     W,ix=exterior(H.T,k); Wt,ixt=exterior(H.T,k-1)
     Ks=kernel(W-eye(W.rows)); Kt=kernel(Wt-eye(Wt.rows))
     Xs,Ds,Us,Vs,ds=quotient(Ks,eye(W.rows)+W)
     Xt,Dt,Ut,Vt,dt=quotient(Kt,eye(Wt.rows)+Wt)
+    # Verify that every source coboundary relation maps to a target coboundary.
+    for j in range(Xs.cols):
+        rel=Ks*Xs[:,j]
+        c=contraction(a,rel,ix,k)
+        z=coordinates(Kt,c)
+        assert in_column_lattice(Xt,z), ("map not well-defined",k,j)
     Sinv=Us.inv(); gens=[]
     for j,d in enumerate(ds):
         if d>1:

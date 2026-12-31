@@ -954,3 +954,12 @@ Na matriz de relações abelianizadas \(B_i=[H_i-I\mid -a_i;0\cdots0\ 2]\), fora
 - M3: \(c=e_1+e_4\), \(z=(-1,1,2,-1,0)\).
 
 A forma de Smith de AH.491 identifica essas classes com os geradores das parcelas de 2-torção de \(H_1\). As identidades \(B_ic=2z\) são verificadas exatamente. Em um complexo celular efetivo, \(\partial c=2z\) faria de \(c\bmod2\) um ciclo representando a parcela \(\operatorname{Tor}(H_1,\mathbb F_2)\) da UCT. Contudo, as testemunhas foram produzidas na apresentação abelianizada; falta construir o mapa de comparação para um complexo celular/bar de \(M_i\). Não são ainda ciclos geométricos certificados e nenhum produto cup foi avaliado neles. Verificador: \`verificadores/ah7515_c15_half_relator_torsion.py\`.
+
+
+## 30.83. Realização bar das classes Tor e avaliação cup (AH.7.516-C15)
+
+No bar normalizado de \(\Gamma_i\), \(\partial[g|h]=[h]-[gh]+[g]\). Para cada elemento \(x=T(v)g^\epsilon\), a cadeia de caminho corrigida \(E(x)\) satisfaz \(\partial E(x)=[x]-\sum v_j[T(e_j)]-\epsilon[g]\). Aplicando-a aos reladores quadrático \(g^2T(-a_i)\) e de conjugação \(gT(e_j)g^{-1}T(-H_ie_j)\), construímos cadeias que realizam as colunas da matriz \(B_i\) da AH.491.
+
+Para cada certificado \(B_ic=2z\) da AH.515, a combinação correspondente de cadeias bar \(C_i(c)\) satisfaz \(\partial C_i(c)=2z\) no subgrupo de 1-cadeias gerado por \([T(e_j)]\) e \([g]\). Portanto \(C_i(c)\bmod2\) é um ciclo bar de grau dois. O verificador avalia os cociclos \(c_{\chi,\psi}(g,h)=\chi(g)\psi(h)\) da AH.514 nesses ciclos, registrando os vetores de avaliação.
+
+A identificação dessas classes com a parcela UCT Tor usa a comparação entre o complexo bar e a apresentação do grupo: a cadeia construída realiza a meia-relação cujo \(H_1\)-ciclo \(z\) é o gerador de 2-torção da forma de Smith. As avaliações Tor são complementares às seis avaliações em ciclos integrais da AH.484/AH.499; não se afirma ainda que a soma desses conjuntos forneça toda a tabela cup sem uma auditoria de independência/geração de \(H_2(F_2)\). Verificador: \`verificadores/ah7516_c15_bar_tor_cycles.py\`.

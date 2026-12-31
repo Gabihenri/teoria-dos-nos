@@ -32,8 +32,8 @@ def field(modulus, prime):
 
     def add(a, b):
         return reduce([
-            (a[i] if i < degree else 0)
-            + (b[i] if i < degree else 0)
+            (a[i] if i < len(a) else 0)
+            + (b[i] if i < len(b) else 0)
             for i in range(degree)
         ])
 
@@ -83,7 +83,7 @@ def main():
     )
     assert eta2_25 == one25
     assert eta4_25 == one25
-    assert u5_25 == (3,)
+    assert u5_25 == (3, 0)
 
     # C0's F_81 factor = F_3[x]/Phi_5(x), y=1+x.
     _, add81, _, mul81, pow81, inv81, zero81, one81 = field(

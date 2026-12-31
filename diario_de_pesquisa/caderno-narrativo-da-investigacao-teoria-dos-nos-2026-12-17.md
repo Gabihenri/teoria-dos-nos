@@ -614,3 +614,8 @@ A AH.490 compara a torção de (H_1), obtida independentemente por abelianizaç�
 ## 69. A abelianização confirma a torção de \(H_1\) (31/12/2026)
 
 A AH.491 recalcula \(H_1\) diretamente da apresentação cristalográfica. As relações de conjugação dão o bloco \(H_i-I\), e a relação afim \(g^2=T(a_i)\) fornece a última coluna. A forma normal de Smith confirma \(\mathbb Z^2\oplus(\mathbb Z/2)^2\) em M1 e \(\mathbb Z^2\oplus\mathbb Z/2\) em M2/M3. Essa auditoria independente reforça a base usada pela dualidade de Poincaré, mas não substitui a construção das diferenciais da sequência espectral.
+
+
+## 70. A extensão final precisa acoplar-se à parte livre (31/12/2026)
+
+A AH.492 classifica por Smith as extensões de \(\mathbb Z/2\) por \(\mathbb Z^2\oplus(\mathbb Z/2)^r\). A torção total permanece igual à torção do subgrupo inicial precisamente quando a classe de extensão tem projeção não nula na parte livre módulo dois. Essa é uma restrição útil imposta pela dualidade e UCT, mas ainda não identifica a classe efetivamente realizada pela variedade.

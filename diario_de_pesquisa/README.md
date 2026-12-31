@@ -1207,3 +1207,6 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa AH.7.465-C15 — diferencial \(d_2^{0,4}\) — 31/12/2026](etapa-583cz3ah7-465-c15-d2-04-contraction-2026-12-31.md) — calcula a transgressão da classe de volume, os alvos e os cokernels integrais.
 
 - [Etapa AH.7.466-C15 — anulação estrutural de \(d_3^{0,2}\) e \(d_3^{0,3}\) — 31/12/2026](etapa-583cz3ah7-466-c15-d3-zero-targets-2026-12-31.md) — demonstra a nulidade dos dois alvos por cohomologia de \(C_2\) e pelo cálculo de \(d_2^{1,2}\).
+
+
+- [Etapa AH.7.467-C15 — auditoria de \(d_2^{3,2}\) — 31/12/2026](etapa-583cz3ah7-467-c15-d2-32-periodicity-2026-12-31.md) — fecha a saída de \(E_2^{3,2}\), corrige \(E_3^{3,2}\) para zero e conclui \(d_3^{0,4}=0\).

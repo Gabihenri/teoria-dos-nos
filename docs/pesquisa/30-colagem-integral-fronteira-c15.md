@@ -228,23 +228,34 @@ Consequentemente, \([F_3^{(4)}]=[U_4]\) em \(\operatorname{Wh}(C_{15})\), e a to
 O resultado não fornece uma coordenada numa base integral de \(\operatorname{Wh}(C_{15})\). Em particular, não se deve chamar \([U_4]\) de “uma coordenada unitária” antes de construir os levantamentos compatíveis das demais direções e provar que eles formam uma base. A AH.7.436 apenas fornece um representante normalizado explícito da classe residual.
 
 
-## 30.16. Levantamento integral da direção \(\eta_4\)
+## 30.16. Obstrução CRT aos levantamentos puros das direções reais
 
-A AH.7.438-C15 normaliza a unidade residual por uma unidade trivial do anel de grupo. Com
+A AH.7.438-C15 considera o mapa de avaliação racional
 \[
-F=F_3^{(4)},\qquad G=t^{-3}F,
+\mathbb Q[t]/(t^{15}-1)\longrightarrow
+\mathbb Q[t]/(\Phi_1)\times\mathbb Q[t]/(\Phi_3)\times
+\mathbb Q[t]/(\Phi_5)\times\mathbb Q[t]/(\Phi_{15}).
 \]
-temos \(G\in\mathbb Z[C_{15}]^\times\), pois tanto \(F\) quanto \(t\) são unidades integrais. As avaliações já calculadas nas quatro componentes dão
+Na base de potências em cada fator, a matriz inteira que leva os coeficientes de um polinômio de grau menor que 15 aos restos ciclotômicos tem determinante
 \[
-F(1)=1,\quad F(\zeta_3)=1,\quad
-F(\zeta_5)=\zeta_5^3,\quad
-F(\zeta_{15})=\zeta_{15}^3\eta_4.
+\det M=30375=3^5 5^3.
 \]
-Multiplicando cada componente por \(\zeta_d^{-3}\), obtemos
-\[
-\boxed{(G(1),G(\zeta_3),G(\zeta_5),G(\zeta_{15}))
-=(1,1,1,\eta_4).}
-\]
-Portanto, a direção \(\eta_4\) possui um levantamento integral explícito com componentes triviais nos condutores 1, 3 e 5. A classe de \(G\) em \(\operatorname{Wh}(C_{15})\) coincide com a de \(F\), porque \(t^{-3}\) é uma unidade trivial no quociente de Whitehead.
+O mapa é invertível sobre \(\mathbb Q\), mas não é uma mudança de base unimodular sobre \(\mathbb Z\).
 
-O resultado não constrói uma base integral completa de \(\operatorname{Wh}(C_{15})\): ainda faltam levantamentos controlados para as outras direções e a determinação do índice do reticulado global. A avaliação componente a componente não pode ser promovida a uma identificação integral geral sem essas verificações. A classe residual continua não trivial e de ordem infinita (AH.7.432), mas suas coordenadas integrais completas permanecem em aberto.
+Para isolar a direção \(\eta_2=2+t+t^{-1}\) no fator de condutor 15, com valores 1 nos outros fatores, a solução racional única é
+\[
+P_{\eta_2}(t)=
+\frac{5+2t-t^4-t^5-t^6-t^9-t^{10}-t^{11}+2t^{14}}{3}.
+\]
+Para isolar \(u_5=1+t^3+t^{-3}\) no fator de condutor 5, com valores 1 nos demais fatores, a solução racional única tem denominador 15:
+\[
+\begin{aligned}
+P_{u_5}(t)=\frac1{15}(&13-2t+3t^2+3t^3-2t^4-2t^5-2t^6\\
+&+3t^7+3t^8-2t^9-2t^{10}-2t^{11}+3t^{12}+3t^{13}-2t^{14}).
+\end{aligned}
+\]
+Como \(R=\mathbb Z[t]/(t^{15}-1)\) tem base integral \(1,t,\ldots,t^{14}\), esses representantes racionais únicos provam que não há levantamentos integrais com os alvos puros \((1,1,1,\eta_2)\) e \((1,1,u_5,1)\).
+
+A direção \(\eta_4\) é diferente: \(U_4=\eta_4-N\) tem coeficientes inteiros, avaliações \((1,1,1,\eta_4)\), e é unidade, pois \(U_4=t^{-3}F_3^{(4)}\). Portanto, uma direção da base real possui levantamento integral puro, enquanto as duas outras não o possuem com os valores exatos acima.
+
+A obstrução não exclui levantamentos após ajustes por raízes da unidade compatíveis, nem mostra que \(\eta_2\) ou \(u_5\) não pertençam à imagem global de \(\operatorname{Wh}(C_{15})\). A etapa seguinte deve enumerar esses ajustes de torção e testar a integralidade dos alvos ajustados. A base integral completa de \(\operatorname{Wh}(C_{15})\) e as coordenadas globais da torção permanecem em aberto.

@@ -137,3 +137,12 @@ Na etapa AH.7.429, essa fronteira deixou de ser apenas uma ordem abstrata. O cos
 Este é um marco parcial, não o encerramento do cálculo. O módulo de fronteira pertence a K₀(R); ele não é a torção residual F₃^(4) em Wh(C₁₅). As colagens internas e o acompanhamento da unidade residual continuam pendentes. A narrativa preserva essa diferença para que a futura exposição não transforme uma obstrução identificada em uma conclusão que ainda não foi provada.
 
 **Fontes de controle:** diários técnicos AH.7.405–429, sequência de Mayer–Vietoris para quadrados de Milnor, teorema de índice de Sinnott e referências bibliográficas associadas. Os documentos técnicos, e não esta narrativa, contêm as hipóteses e os detalhes algébricos completos.
+
+
+## 13. A contribuição das raízes da unidade na colagem C15 (31/12/2026)
+
+A sequência AH.7.430–431 tornou explícita uma distinção que importa para a leitura do caso composto. As unidades circulares reais compatíveis, consideradas sozinhas, fornecem uma imagem de ordem 16. Isso não é ainda a imagem de todas as unidades do bloco: o fator de raízes da unidade μ₃₀ também precisa ser pareado com μ₆ na colagem interna.
+
+A etapa AH.7.431 mostra que o pareamento é direto: a raiz ζ₁₅ reduz a s em F₂₅ e a x=y³² em F₈₁, podendo ser acompanhada pela raiz s da componente μ₆. Combinada com as unidades reais, essa contribuição gera a imagem F₃××⟨y⟩, de ordem 80, já identificada na AH.7.428. O passo não muda a conclusão da fronteira externa; esclarece como a parte de raízes se encaixa no grupo de geradores.
+
+A investigação ainda não chegou à classe de Whitehead da unidade residual F₃^(4). O elemento de ordem 2 identificado na fronteira é uma classe em K₀(R), representada por um módulo de colagem; não se deve confundi-lo com a torção procurada em Wh(C₁₅). A continuação precisa acompanhar a unidade residual pelas colagens internas e só então passar ao quociente por unidades triviais.

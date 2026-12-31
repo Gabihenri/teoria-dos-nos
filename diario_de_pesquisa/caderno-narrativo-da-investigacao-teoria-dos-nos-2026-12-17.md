@@ -817,3 +817,8 @@ A investigação passou da busca genérica por novos cociclos a um modelo explí
 ## 31/12/2026 — AH.7.530-C15: equivalência de levantamentos
 
 A escolha dos geradores levantados não é única. A ação das mudanças \(t_i\mapsto z^{u_i}t_i\) foi calculada sobre os parâmetros de classe dois e mostrou postos 1, 2 e 2 nos modelos M1, M2 e M3. Ao quocientar os espaços lineares de soluções de AH.529, restam dimensões 7, 5 e 5. São dimensões de um modelo de apresentação ainda incompleto, não de cohomologia. O trabalho seguinte deve testar as relações restantes e produzir cociclos globais antes de qualquer interpretação cohomológica.
+
+
+## 31/12/2026 — AH.7.531-C15: auditoria integral das relações
+
+A enumeração exaustiva das 2.048 escolhas binárias por modelo introduziu a lei de grupo de classe dois e verificou diretamente as relações de conjugação, os comutadores e a compatibilidade de \(s\) com seu quadrado. Sobreviveram 16 tuplas em M1 e 8 em cada um de M2 e M3. A etapa não converte essas tuplas em classes de cohomologia: ainda será necessário quocientar por equivalência e construir cociclos bar globais.

@@ -211,3 +211,6 @@ A publicação acompanha o repositório científico e organiza uma possível obr
 
 
 **AH.7.505-C15 (31/12/2026):** dualidade de Poincaré e a classe primitiva isotrópica z̄ implicam que a forma de interseção livre é equivalente a [[0,1],[1,m_i]], unimodular, assinatura (1,1). A paridade de m_i permanece em aberto. Verificador: verificadores/ah7505_c15_intersection_form_constraints.py.
+
+
+**AH.7.506-C15 (31/12/2026):** levantamento explícito da holonomia para Spin(4) nos três modelos; w₂=0. As formas de interseção são pares e, por unimodularidade indefinida de posto dois, hiperbólicas. Número de estruturas spin: M1=16; M2=M3=8. Verificador: verificadores/ah7506_c15_spin_lifts.py.

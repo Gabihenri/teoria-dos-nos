@@ -270,3 +270,6 @@ O quociente \(W_i=H^1(F_2)/\operatorname{im}H^1(\mathbb Z)\) é útil para conta
 
 
 **AH.7.522-C15 (31/12/2026):** a auditoria do pareamento dos produtos (H^1\smile H^1) nos seis ciclos de comutadores e nos ciclos Tor produziu postos 5, 2 e 2 para M1, M2 e M3, abaixo das dimensões UCT 6, 4 e 4. O cálculo não identifica, por si só, classes globais adicionais; a construção de cociclos independentes de grau dois continua em aberto. [Etapa AH.522](diario_de_pesquisa/etapa-583cz3ah7-522-c15-uct-pairing-rank-audit-2026-12-31.md).
+
+
+**AH.7.523-C15 (31/12/2026):** a redução exata das matrizes restritas de avaliação cup deu núcleos à esquerda de dimensões 3, 5 e 5 e núcleos à direita de dimensões 11, 7 e 7, para M1, M2 e M3. As linhas nulas foram localizadas, mas esses núcleos não são identificados com grupos globais sem teorema de geração dos ciclos. [Etapa AH.523](diario_de_pesquisa/etapa-583cz3ah7-523-c15-cup-pairing-kernels-2026-12-31.md).

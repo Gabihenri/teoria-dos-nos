@@ -1311,3 +1311,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa AH.7.516-C15 — ciclos bar da parcela Tor — 31/12/2026](etapa-583cz3ah7-516-c15-bar-tor-cycles-2026-12-31.md) — cadeias explícitas com fronteira \(2z\) e avaliações cup.
 
 - Complemento AH.516: matrizes explícitas de avaliação cup nos ciclos Tor, registradas na etapa principal e no capítulo 30.
+
+- [Etapa AH.7.517-C15 — posto do emparelhamento cup — 31/12/2026](etapa-583cz3ah7-517-c15-joint-cup-pairing-rank-2026-12-31.md) — postos 5, 2, 2 e identificação das direções não detectadas.

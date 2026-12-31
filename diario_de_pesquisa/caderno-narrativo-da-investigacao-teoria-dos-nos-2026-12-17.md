@@ -762,3 +762,8 @@ A AH.518 levanta os caracteres módulo dois da AH.514 para valores inteiros 0 e 
 ## 98. O complexo bar é um modelo global (31/12/2026)
 
 A AH.519 usa a estrutura de Bieberbach dos quocientes afins para identificar \(M_i\) com \(K(\Gamma_i,1)\). O complexo bar normalizado não é apenas um recurso algébrico local: calcula a cohomologia global e o produto cup. A lacuna remanescente é a geração de \(H_2(F_2)\) por uma família certificada de ciclos, não uma comparação entre modelos.
+
+
+## 99. Duas construções independentes confirmam as avaliações Tor (31/12/2026)
+
+A AH.520 recompõe os ciclos Tor pela construção AH.501 e recalcula todos os produtos dos caracteres AH.514. As 50 entradas coincidem com as matrizes AH.516. A verificação cruzada fortalece a confiança nos valores, mas não substitui a prova de geração de \(H_2(F_2)\).

@@ -117,4 +117,4 @@ A publicação acompanha o repositório científico e organiza uma possível obr
 **AH.7.466-C15 (31/12/2026):** \(d_3^{0,2}=d_3^{0,3}=0\) nos três modelos, pois \(E_3^{3,0}=E_3^{3,1}=0\). O diferencial \(d_3^{0,4}\) permanece em aberto. Verificador: verificadores/ah7466_c15_d3_zero_targets.py.
 
 
-**AH.7.467-C15 (31/12/2026):** por periodicidade, \(d_2^{3,2}\) é sobrejetivo nos três modelos; logo \(E_3^{3,2}=0\) e \(d_3^{0,4}=0\). A etapa corrige a leitura anterior do cokernel de \(d_2^{1,3}\) como se fosse \(E_3^{3,2}\). Verificador: verificadores/ah7467_c15_d2_32_periodicity.py.
+**AH.7.467-C15 (31/12/2026):** por periodicidade, \(d_2^{3,2}\) é sobrejetivo; a igualdade entre o núcleo e a imagem entrante, provada por ordens e por \(d_2^2=0\), dá \(E_3^{3,2}=0\) e \(d_3^{0,4}=0\). A etapa corrige a leitura anterior do cokernel de \(d_2^{1,3}\) como se fosse \(E_3^{3,2}\). Verificador: verificadores/ah7467_c15_d2_32_periodicity.py.

@@ -463,7 +463,7 @@ Em \(M_1\), uma das duas classes invariantes contrai para uma classe não nula d
 
 Na AH.7.464-C15, a investigação passou da transgressão de invariantes de grau três para a cohomologia de grupo em grau um com coeficientes em \(\Lambda^3T^*\). A contração com a classe de extensão produziu uma aplicação bem definida e injetiva em todos os três modelos.
 
-O resultado comum é o desaparecimento de \(E_3^{1,3}\). Os cokernels, porém, não são iguais: \(M_1\) conserva \((\mathbb Z/2)^2\) em \(E_3^{3,2}\), ao passo que \(M_2\) e \(M_3\) conservam cada um uma cópia de \(\mathbb Z/2\). A comparação reforça a necessidade de acompanhar as classes torsionais por bidegrau, sem confundir a página \(E_3\) com a cohomologia integral final. A estabilização e as extensões aditivas permanecem por resolver.
+O resultado comum é o desaparecimento de \(E_3^{1,3}\). Os cokernels da aplicação entrante foram inicialmente calculados, mas ainda não incorporavam a aplicação de saída \(d_2^{3,2}\). A auditoria AH.7.467 concluiu que \(E_3^{3,2}=0\) nos três modelos. A comparação reforça a necessidade de acompanhar as classes torsionais por bidegrau, sem confundir a página \(E_3\) com a cohomologia integral final. A estabilização e as extensões aditivas permanecem por resolver.
 
 ## 44. A classe de volume transgride em todos os modelos (31/12/2026)
 

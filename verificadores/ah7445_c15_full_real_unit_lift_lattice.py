@@ -236,7 +236,7 @@ def main():
         }
         assert set(twists) == expected_twists
 
-    g1 = canonical_lift(2, 0, 6, powers2, powers4, powers5)
+    g1 = canonical_lift(2, 0, -2, powers2, powers4, powers5)
     g2 = canonical_lift(0, 1, 4, powers2, powers4, powers5)
     g3 = canonical_lift(0, 0, 8, powers2, powers4, powers5)
 
@@ -254,7 +254,7 @@ def main():
     print("twist_sign_in_Phi15=(-1)^(a/2+b); powers are diagonal t^k")
     print("basis=((2,0,-2),(0,1,4),(0,0,8)); index=16")
     print("old_eta_lattice_has_index_2_in_corrected_lift_lattice")
-    print("g1=(-xi2^2*u5^6), g2=(-xi4*u5^4), g3=(u5^8): unit lifts and inverses verified")
+    print("g1=(-xi2^2*u5^(-2)), g2=(-xi4*u5^4), g3=(u5^8): unit lifts and inverses verified")
     print("g2^2/g3=U4=eta4-N verified")
     print("PASS: exact root-twisted lift lattice in the corrected real-unit basis.")
 

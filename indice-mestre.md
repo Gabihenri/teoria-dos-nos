@@ -160,3 +160,6 @@
 
 
 - [Etapa AH.7.526-C15 — saturação do termo Ext pela imagem de Bockstein — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-526-c15-cohomology-uct-bockstein-exact-sequence-2026-12-31.md) — UCT cohomológica, dimensões Ext 2/1/1 e Hom 4/3/3.
+
+
+- [Etapa AH.7.527-C15 — subespaço explícito gerado por produtos cup de caracteres — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-527-c15-explicit-cup-product-subspace-2026-12-31.md) — matriz de pareamento e limites de geração.

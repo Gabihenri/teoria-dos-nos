@@ -1,0 +1,23 @@
+name: Verify AH.7.483 torsion invisibility
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "verificadores/ah7483_c15_torsion_invisibility_restrictions.py"
+      - ".github/workflows/verify-stage583cz3ah7-483-c15.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  torsion-invisibility:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Verify torsion invisibility lemma
+        run: python verificadores/ah7483_c15_torsion_invisibility_restrictions.py

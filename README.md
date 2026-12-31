@@ -113,3 +113,5 @@ A publicação acompanha o repositório científico e organiza uma possível obr
 **AH.7.464-C15 (31/12/2026):** o diferencial \(d_2^{1,3}\) é injetivo nos três modelos. Assim \(E_3^{1,3}=0\), enquanto \(E_3^{3,2}\) é \((\mathbb Z/2)^2\) em \(M_1\) e \(\mathbb Z/2\) em \(M_2,M_3\). Verificador: verificadores/ah7464_c15_d2_13_contraction.py.
 
 **AH.7.465-C15 (31/12/2026):** \(d_2^{0,4}\) tem imagem \(\mathbb Z/2\) nos três modelos. O termo \(E_3^{2,3}\) é \(\mathbb Z/2\) em \(M_1\) e zero em \(M_2,M_3\); \(E_3^{0,4}\cong\mathbb Z\). Verificador: verificadores/ah7465_c15_d2_04_contraction.py.
+
+**AH.7.466-C15 (31/12/2026):** \(d_3^{0,2}=d_3^{0,3}=0\) nos três modelos, pois \(E_3^{3,0}=E_3^{3,1}=0\). O diferencial \(d_3^{0,4}\) permanece em aberto. Verificador: verificadores/ah7466_c15_d3_zero_targets.py.

@@ -1,0 +1,23 @@
+name: Verify AH.7.440-C15 mixed-unit lift lattice
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "verificadores/ah7440_c15_mixed_unit_lattice.py"
+      - ".github/workflows/verify-stage583cz3ah7-440-c15.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  exact-lattice:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Verify exact mixed-unit lattice
+        run: python verificadores/ah7440_c15_mixed_unit_lattice.py

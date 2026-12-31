@@ -740,3 +740,8 @@ Se a filtração produzir \(0\to A\to H_2\to\mathbb Z/2\to0\), com \(A=\mathbb Z
 ## 30.61. Órbitas das extensões sob automorfismos (AH.7.493-C15)
 
 Para \(A=\mathbb Z^2\oplus(\mathbb Z/2)^r\), as classes em \(\operatorname{Ext}^1(\mathbb Z/2,A)\cong A/2A\) dividem-se em três órbitas sob \(\operatorname{Aut}(A)\): (i) projeção livre não nula, com tamanho \(3\cdot2^r\), cujo grupo médio é \(\mathbb Z^2\oplus(\mathbb Z/2)^r\); (ii) projeção livre nula e componente torsional não nula, com tamanho \(2^r-1\), cujo grupo médio é \(\mathbb Z^2\oplus\mathbb Z/4\oplus(\mathbb Z/2)^{r-1}\); (iii) classe nula, com tamanho um, cujo grupo médio é \(\mathbb Z^2\oplus(\mathbb Z/2)^{r+1}\). Para \(r=1\), os tamanhos são \(6,1,1\); para \(r=2\), \(12,3,1\). A classificação é abstrata e não identifica a classe geométrica realizada. Verificador: \`verificadores/ah7493_c15_extension_aut_orbits.py\`.
+
+
+## 30.62. Ação matricial explícita dos automorfismos nas extensões (AH.7.494-C15)
+
+Módulo \(2A\), com \(A=\mathbb Z^2\oplus(\mathbb Z/2)^r\), uma classe é \((x,e)\in\mathbb F_2^2\oplus\mathbb F_2^r\). Os automorfismos induzidos relevantes têm forma em blocos \(\left(\begin{smallmatrix}P&0\\C&Q\end{smallmatrix}\right)\), com \(P\in GL_2(\mathbb F_2)\), \(Q\in GL_r(\mathbb F_2)\) e \(C\in M_{r\times2}(\mathbb F_2)\), agindo por \((x,e)\mapsto(Px,Qe+Cx)\). Se \(x\neq0\), a ação transitiva de \(P\) e a liberdade de \(C\) dão uma órbita de tamanho \(3\cdot2^r\). Se \(x=0\), restam as duas órbitas de \(GL_r\) em \(e\): zero e não zero. Isso prova os tamanhos \(6,1,1\) para \(r=1\) e \(12,3,1\) para \(r=2\). Verificador: \`verificadores/ah7494_c15_explicit_aut_action.py\`. A classe geométrica realizada segue em aberto.

@@ -717,3 +717,8 @@ A AH.510 combina \(Sq^2=0\) com as relações \(Sq^1Sq^1=0\) e \(Sq^1Sq^2=Sq^3\)
 ## 89. O produto integral sobrevive à redução módulo dois (31/12/2026)
 
 A AH.511 reduz as coordenadas do produto \(x_1x_2\) já determinado integralmente. A classe \(\bar x_1\bar x_2\) é não nula nos três modelos por sua coordenada livre \((1,0)\); em M1 conserva também a componente reduzida da torção integral. O cálculo não alcança os produtos com as classes de \(H^1(\mathbb F_2)\) que não possuem levantamento integral, de modo que o anel módulo dois continua incompleto.
+
+
+## 90. Os quadrados detectam as classes adicionais módulo dois (31/12/2026)
+
+A AH.512 usa a identidade \(u^2=Sq^1(u)\) em grau um. Como o núcleo de \(Sq^1\) coincide com a imagem das classes integrais, o quadrado induz uma aplicação injetiva no quociente: duas direções em M1 e uma em M2/M3. Os produtos mistos entre direções distintas ainda não são determinados, pois a polarização do quadrado em característica dois não os detecta.

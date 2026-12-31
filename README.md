@@ -273,3 +273,6 @@ O quociente \(W_i=H^1(F_2)/\operatorname{im}H^1(\mathbb Z)\) é útil para conta
 
 
 **AH.7.523-C15 (31/12/2026):** a redução exata das matrizes restritas de avaliação cup deu núcleos à esquerda de dimensões 3, 5 e 5 e núcleos à direita de dimensões 11, 7 e 7, para M1, M2 e M3. As linhas nulas foram localizadas, mas esses núcleos não são identificados com grupos globais sem teorema de geração dos ciclos. [Etapa AH.523](diario_de_pesquisa/etapa-583cz3ah7-523-c15-cup-pairing-kernels-2026-12-31.md).
+
+
+**AH.7.524-C15 (31/12/2026):** foram construídos cociclos inteiros globais de Bockstein \(b_\\chi(g,h)=(\\tilde\\chi(g)+\\tilde\\chi(h)-\\tilde\\chi(gh))/2\), cuja redução módulo dois coincide com \(\\chi\\smile\\chi=Sq^1(\\chi)\). As avaliações nos ciclos UCT-Tor reproduzem AH.521. São representantes explícitos da imagem de \(Sq^1\), não novos geradores que completem \(H^2\). [Etapa AH.524](diario_de_pesquisa/etapa-583cz3ah7-524-c15-integral-bockstein-bar-cocycles-2026-12-31.md).

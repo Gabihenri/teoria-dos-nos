@@ -1,7 +1,7 @@
 # Capítulo 30 — A colagem integral de \(\mathbb Z[C_{15}]\) e a fronteira externa
 
 **Parte III — Torção de Whitehead e espaços lens**  
-**Estado editorial:** capítulo de síntese em desenvolvimento. A classe residual do representante \(F_3^{(4)}\) foi provada não trivial e de ordem infinita (AH.7.432); o posto de \(\operatorname{Wh}(C_{15})\) é 4 (AH.7.433). A ordem exata da fronteira externa permanece sob auditoria após correção das reduções ciclotômicas; coordenadas integrais e comparação completa dos multiplicadores seguem abertas.
+**Estado editorial:** capítulo de síntese em desenvolvimento. A classe residual do representante \(F_3^{(4)}\) foi provada não trivial e de ordem infinita (AH.7.432); o posto de \(\operatorname{Wh}(C_{15})\) é 4 (AH.7.433). A fronteira externa foi determinada: sua imagem tem ordem 2 (AH.7.444-C15). Permanecem abertas as coordenadas integrais da torção de Whitehead e a comparação completa dos multiplicadores.
 
 ## 30.1. Contexto histórico e matemático
 
@@ -53,20 +53,12 @@ as identidades exatas incluem
 \operatorname{ord}(1-x)=80,\quad
 y^{32}=x.
 \]
-A AH.7.428 propõe a inclusão superior da imagem em \(\mathbb F_3^\times\times\langle y\rangle\), usando geradores completos das unidades compatíveis. A auditoria encontrou lacuna na explicitação das reduções dos geradores do divisor 5; essa inclusão superior ainda não está homologada.
-
-A unidade \(1+t\in B\), juntamente com \(-1\), fornece as imagens \((2,y)\) e \((2,-1)\). Como \(y^{20}=-1\), essas imagens geram
+A AH.7.428 propôs a inclusão superior da imagem em \(\mathbb F_3^\times\times\langle y\rangle\). A auditoria AH.7.431 identificou uma lacuna na exposição das reduções; a AH.7.443-C15 corrigiu a base de unidades reais e a AH.7.444-C15 completou a prova com a unidade \(\lambda=1-\zeta_{15}\). O resultado atual é
 \[
-\mathbb F_3^\times\times\langle y\rangle\subseteq\operatorname{im}\Delta,
-=\mathbb F_3^\times\times\langle y\rangle,
-\qquad |\mathbb F_3^\times\times\langle y\rangle|=80.
+\operatorname{im}\Delta=\mathbb F_3^\times\times\langle y\rangle,
+\qquad |\operatorname{im}\Delta|=80,
 \]
-O alvo tem ordem 160. A inclusão inferior de ordem 80 mostra apenas que a imagem da fronteira tem ordem 1 ou 2; a ordem exata depende da inclusão superior ainda sob auditoria.
-\[
-\operatorname{im}\partial\text{ tem ordem }1\text{ ou }2\text{ até a inclusão superior ser certificada.}
-\]
-
-**Ressalva epistemológica:** esta conclusão depende da identificação correta do grupo de unidades circulares usado com o grupo completo de unidades e da descrição de todos os geradores e suas reduções. O verificador Python confirma as identidades finitas de corpos residuais, mas não substitui a prova teórica do teorema de índice nem da geração por unidades circulares. Não houve CI remota para a etapa AH.7.428.
+e, portanto, \(|\operatorname{im}\partial|=2\). A enumeração de raízes e unidades reais das etapas AH.7.430–443 não deve ser confundida com a imagem completa; o controle da unidade \(\lambda\) é necessário para fechar a inclusão superior.
 
 ## 30.5. O elemento não nulo da fronteira
 
@@ -74,7 +66,7 @@ A etapa AH.7.429 propôs
 \[
 u=(1,1-x)\in\mathbb F_3^\times\times\mathbb F_{81}^\times.
 \]
-Se a inclusão superior \(\operatorname{im}\Delta\subseteq\mathbb F_3^\times\times\langle y\rangle\) for completada, como proposto em AH.7.428, então \(1-x\) representa o coset não trivial do quociente
+Como a AH.7.444-C15 prova \(\operatorname{im}\Delta=\mathbb F_3^\times\times\langle y\rangle\), o elemento \(1-x\), de ordem 80, representa o coset não trivial do quociente
 \[
 C_0^\times/\operatorname{im}\Delta\cong C_2.
 \]
@@ -195,11 +187,11 @@ Este resultado é sobre as unidades do campo real. Não identifica automaticamen
 
 ## 30.13. Certificação da base de unidades reais
 
-A etapa AH.7.435 certificou por aritmética intervalar que o determinante da matriz de logaritmos de \((\eta_2,\eta_4,u_5)\) pertence a um intervalo estritamente negativo, de modo que as três unidades são multiplicativamente independentes. Junto ao índice de Sinnott 1 (AH.7.429), à lista completa dos geradores circulares (AH.7.430) e à identidade \(\eta_4u_5^4=\eta_2\eta_7\) (AH.7.434), isso prova que
+A AH.7.435 certificou a independência multiplicativa de \((\eta_2,\eta_4,u_5)\), mas essa família não é uma base integral. A AH.7.443-C15 introduziu as unidades reais normalizadas \(\xi_a=\zeta_{30}^{1-a}(1-\zeta_{15}^a)/(1-\zeta_{15})\), com \(\xi_2^2=\eta_2\), \(\xi_4^2=\eta_4\), e a relação \(\xi_4u_5^2=\xi_2\xi_7\). A lista completa de unidades circulares reais reduz-se a \(-1,\xi_2,\xi_4,u_5\). O determinante logarítmico corrigido é um quarto do anterior e continua estritamente negativo. Portanto
 \[
-E(K^+)/\{\pm1\}=\langle\eta_2,\eta_4,u_5\rangle\cong\mathbb Z^3.
+E(K^+)/\{\pm1\}=\langle\xi_2,\xi_4,u_5\rangle\cong\mathbb Z^3.
 \]
-A família é, portanto, uma base integral do grupo de unidades reais módulo a torção. O resultado não é ainda uma base integral de \(\operatorname{Wh}(C_{15})\): as congruências de colagem dos componentes e as raízes da unidade ainda precisam ser incorporadas para identificar o reticulado integral de Whitehead. A fronteira externa permanece com ordem 1 ou 2 até a inclusão superior da aplicação \(\Delta\) ser demonstrada.
+A família antiga \((\eta_2,\eta_4,u_5)\) tem índice 4. Essa base real não é ainda uma base integral de \(\operatorname{Wh}(C_{15})\); as coordenadas globais da torção continuam abertas.
 
 
 ## 30.15. Fatoração ciclotômica da unidade residual
@@ -210,7 +202,7 @@ F_3^{(4)}(\zeta)=\zeta^3\eta_4.
 \]
 Nos componentes de condutores 3 e 5, as avaliações são \(F_3^{(4)}(\zeta_3)=1\) e \(F_3^{(4)}(\zeta_5)=\zeta_5^3\). Logo, a parte real não torsional da avaliação aparece apenas no componente de condutor 15 e corresponde a \(\eta_4\).
 
-Na base integral \((\eta_2,\eta_4,u_5)\) de \(E(K^+)/\{\pm1\}\), a coordenada dessa unidade real é \((0,1,0)\). Esta não é ainda a coordenada de \([F_3^{(4)}]\) em \(\operatorname{Wh}(C_{15})\): a avaliação componente a componente não basta para garantir integralidade no anel de grupo, pois permanecem as congruências de colagem entre os fatores ciclotômicos. A raiz \(\zeta^3\) deve igualmente ser considerada dentro do quociente global por unidades triviais.
+Na base integral corrigida \((\xi_2,\xi_4,u_5)\) de \(E(K^+)/\{\pm1\}\), a coordenada da unidade real \(\eta_4\) é \((0,2,0)\), pois \(\eta_4=\xi_4^2\). Esta não é ainda a coordenada de \([F_3^{(4)}]\) em \(\operatorname{Wh}(C_{15})\): a avaliação componente a componente não basta para garantir integralidade no anel de grupo, pois permanecem as congruências de colagem entre os fatores ciclotômicos. A raiz \(\zeta^3\) deve igualmente ser considerada dentro do quociente global por unidades triviais.
 
 
 ## 30.14. Normalização integral da unidade η₄

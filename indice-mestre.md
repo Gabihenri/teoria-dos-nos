@@ -52,3 +52,5 @@
 - [Etapa AH.7.474-C15 — mapa cup em grau (1,1) — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-474-c15-cup-map-structure-2026-12-31.md) — determina a imagem cíclica infinita e o núcleo do mapa \(H^1\otimes H^1\to H^2\), mantendo explícita a componente torsional ainda desconhecida.
 
 - [Etapa AH.7.475-C15 — cociclo explícito do produto de grau um — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-475-c15-cup-cocycle-2026-12-31.md) — constrói representantes cociclos usando os valores dos homomorfismos nos geradores cristalográficos, incluindo o valor não necessariamente nulo no levantamento \(g\).
+
+- [Etapa AH.7.476-C15 — cociclo cup na lei de grupo completa — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-476-c15-full-group-cup-cocycle-2026-12-31.md) — estende a fórmula do produto cup a todos os pares de elementos dos grupos cristalográficos e audita a identidade de cociclo.

@@ -121,3 +121,5 @@ A publicação acompanha o repositório científico e organiza uma possível obr
 
 
 **AH.7.468-C15 (31/12/2026):** foram calculados exatamente \(d_2^{0,2}\), \(d_2^{2,2}\) e \(d_2^{2,3}\), com verificação das relações integrais. A página \(E_3\) foi compilada até grau total quatro. Em particular, \(E_3^{2,2}=E_3^{2,3}=0\) nos três modelos, pois imagem entrante e núcleo de saída coincidem. A cohomologia integral final ainda depende de diferenciais posteriores e extensões. Verificador: verificadores/ah7468_c15_e3_total_degree_le4.py.
+
+**AH.7.469-C15 (31/12/2026):** \(E_3^{4,1}=0\) por periodicidade e igualdade entre núcleo de saída e imagem entrante. Os diferenciais \(d_3,d_4,d_5\) que poderiam sair de \(E_3^{0,4}\) têm alvos nulos; não há diferenciais posteriores possíveis. Logo \(E_\infty^{0,4}=2\mathbb Z\cong\mathbb Z\) e \(H^4(M_i;\mathbb Z)\cong\mathbb Z\) nos três modelos. Verificador: verificadores/ah7469_c15_top_degree_h4.py.

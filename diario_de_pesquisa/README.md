@@ -1203,3 +1203,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa AH.7.463-C15 — diferencial \(d_2^{0,3}\) — 31/12/2026](etapa-583cz3ah7-463-c15-d2-03-contraction-2026-12-31.md) — calcula a contração em grau três, a imagem e o núcleo nos três modelos.
 
 - [Etapa AH.7.464-C15 — diferencial \(d_2^{1,3}\) — 31/12/2026](etapa-583cz3ah7-464-c15-d2-13-contraction-2026-12-31.md) — boa definição, injetividade e cokernel via forma normal de Smith.
+
+- [Etapa AH.7.465-C15 — diferencial \(d_2^{0,4}\) — 31/12/2026](etapa-583cz3ah7-465-c15-d2-04-contraction-2026-12-31.md) — calcula a transgressão da classe de volume, os alvos e os cokernels integrais.

@@ -666,4 +666,4 @@ A AH.500 esclarece por que os seis ciclos bar da AH.484 não bastam para decidir
 
 ## 79. As classes Tor são representadas por cadeias bar explícitas (31/12/2026)
 
-A AH.501 constrói cadeias bar \(B_q\) com fronteira \(2z\), representando os geradores da contribuição UCT que faltavam. As avaliações do produto cup são \(0,3\) em M1, \(0\) em M2 e \(-24\) em M3. Todas são pares. A componente torsional de \(x_1\smile x_2\) é, portanto, nula nos três modelos. Em M1, as duas classes Tor foram avaliadas separadamente, e ambas deram paridade zero.
+A AH.501 constrói cadeias bar \(B_q\) com fronteira \(2z\), representando os geradores da contribuição UCT que faltavam. As avaliações do produto cup são \(0,3\) em M1, \(0\) em M2 e \(-24\) em M3. A paridade é \((0,1)\) em M1 e zero nos outros modelos. Portanto, a componente torsional de \(x_1\smile x_2\) é não nula em M1 e nula em M2/M3. A primeira versão do verificador continha uma asserção errada de paridade uniforme; a CI a detectou, e a conclusão documental foi corrigida.

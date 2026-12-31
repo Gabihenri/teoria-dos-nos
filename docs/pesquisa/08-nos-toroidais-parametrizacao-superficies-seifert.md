@@ -114,7 +114,6 @@ flowchart TD
 
 ## Referências
 
-- J. M. Van Buskirk, “A class of positive knots and their genus”, referências clássicas sobre nós toroidais e gênero.
 - D. Rolfsen, *Knots and Links*, Publish or Perish, 1976.
 - C. C. Adams, *The Knot Book*, American Mathematical Society, 2004.
 - J. S. Birman, *Braids, Links, and Mapping Class Groups*, Princeton University Press, 1974.

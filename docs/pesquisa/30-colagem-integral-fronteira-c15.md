@@ -1087,3 +1087,10 @@ A diferença em relação às dimensões UCT 6, 4 e 4 não mede automaticamente 
 Na apresentação \(\\Gamma=\\langle t_1,\\ldots,t_4,s\\mid [t_i,t_j]=1,\ s t_j s^{-1}=t^{H e_j},\ s^2=t^a\\rangle\), considera-se o ansatz de núcleo \(C_2=\\langle z\\rangle\) com parâmetros \([t_i,t_j]=z^{c_{ij}}\), \(s t_j s^{-1}=z^{b_j}t^{H e_j}\) e \(s^2=z^q t^a\). A consistência exige \(b_j+b(H e_j)+c(a,e_j)=0\) e a invariância \(c(H e_i,H e_j)=c(e_i,e_j)\). O sistema sobre F2 tem postos 3,4,4 nos modelos M1,M2,M3, deixando dimensões 8,7,7 no espaço bruto de parâmetros.
 
 Esses espaços são apenas soluções de condições necessárias do ansatz: ainda faltam relações completas, equivalência sob mudanças de levantamento e construção de cociclos bar. Não são dimensões de \(H^2\) nem classificações de extensões. A classe de Whitehead em C15 permanece não determinada.
+
+
+## 30.97. Equivalência dos levantamentos centrais (AH.7.530-C15)
+
+As mudanças \(t_i\mapsto z^{u_i}t_i\) e \(s\mapsto z^rs\) preservam \(c_{ij}\) e transformam \(b_j\mapsto b_j+u_j+(H^Tu)_j\), \(q\mapsto q+a\cdot u\). A matriz dessa ação tem postos 1, 2 e 2 em M1, M2 e M3. O quociente do espaço de parâmetros restrito pelas condições necessárias de AH.529 tem dimensões 7, 5 e 5, respectivamente.
+
+Essas dimensões dizem respeito somente ao ansatz de classe dois implementado; não são dimensões de \(H^2(\Gamma;\mathbb F_2)\) e não estabelecem uma classificação completa de extensões. Permanecem pendentes a verificação de todas as relações, a suficiência do ansatz e a construção de cociclos bar globais. A classe de Whitehead em C15 não foi determinada.

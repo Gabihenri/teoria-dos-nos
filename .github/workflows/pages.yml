@@ -63,6 +63,7 @@ jobs:
           test -s site/pesquisa/27-determinante-bass-c7/index.html
           test -s site/pesquisa/28-quadrado-milnor-c7/index.html
           test -s site/pesquisa/29-indice-bass-whitehead-c7/index.html
+          test -s site/pesquisa/30-colagem-integral-fronteira-c15/index.html
           test -s site/simulacoes/determinante_bass_c7.py
           test -s site/simulacoes/quadrado_milnor_c7.py
           test -s site/simulacoes/indice_whitehead_bass_c7.py

@@ -907,3 +907,13 @@ Pela sequência \(0\to H^2(\mathbb Z)/2\to H^2(\mathbb F_2)\xrightarrow{\beta}H^
 - M3: livres \((1,-6)\mapsto(1,0)\), componente torsional zero.
 
 Logo \(\bar x_1\bar x_2\ne0\) em \(H^2(M_i;\mathbb F_2)\) nos três modelos. M1 conserva também a componente proveniente da redução da classe integral torsional. Isso não determina produtos com as classes adicionais de \(H^1(\mathbb F_2)\) que não levantam integralmente, portanto o mapa completo \(H^1(\mathbb F_2)\otimes H^1(\mathbb F_2)\to H^2(\mathbb F_2)\) segue em aberto. O resultado é compatível com AH.499: \(Sq^1(\bar x_1\bar x_2)=0\) porque a classe é redução de uma classe integral. Verificador: \`verificadores/ah7511_c15_reduce_integral_cup_mod2.py\`.
+
+
+## 30.79. Quadrados das classes adicionais de \(H^1(\mathbb F_2)\) (AH.7.512-C15)
+
+A imagem da redução \(H^1(M_i;\mathbb Z)\otimes\mathbb F_2\to H^1(M_i;\mathbb F_2)\) tem dimensão dois. AH.508 mostra que o núcleo de \(Sq^1:H^1(F_2)\to H^2(F_2)\) também tem dimensão dois e coincide com essa imagem. Pela identidade instável \(Sq^1(u)=u^2\) para \(u\) de grau um, o mapa
+\[
+H^1(M_i;\mathbb F_2)/\operatorname{im}H^1(M_i;\mathbb Z)\otimes\mathbb F_2
+\longrightarrow H^2(M_i;\mathbb F_2),\quad [u]\mapsto u^2
+\]
+é bem definido e injetivo. As dimensões do domínio e os postos são 2 em M1 e 1 em M2/M3. Portanto, as classes adicionais não integrais são detectadas por seus quadrados. Isso não determina produtos mistos \(u v\) entre classes adicionais distintas, pois em característica dois \((u+v)^2=u^2+v^2\). Verificador: \`verificadores/ah7512_c15_extra_h1_squares.py\`.

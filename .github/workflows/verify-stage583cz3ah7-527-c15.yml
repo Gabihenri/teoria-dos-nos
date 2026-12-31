@@ -20,5 +20,5 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.x"
-      - name: Compute explicit cup-product subspace
+      - name: Verify explicit cup-product subspace over F2
         run: python verificadores/ah7527_c15_explicit_cup_product_subspace.py

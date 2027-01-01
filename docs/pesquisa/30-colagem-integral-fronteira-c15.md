@@ -1854,3 +1854,9 @@ Na enumeração das 15 árvores geradoras do quociente, as 75 incidências totai
 ### 30.213 — AH.7.707-C15: perfis de graus das árvores geradoras
 
 As 15 árvores geradoras distribuem-se em três perfis de graus globais: (2,2,2,2,1,1), 8 ocorrências; (3,2,2,1,1,1), 6; e (3,3,1,1,1,1), 1. A classificação refinada pela bipartição fornece quatro perfis com multiplicidades 1,3,3,8. Todos são preservados pelo automorfismo de AH.703. CI 53112305866 aprovada. Resultado combinatório finito.
+
+
+
+### 30.214 — AH.7.708-C15: diâmetro e centro das árvores geradoras
+
+Nas 15 árvores geradoras do quociente, os diâmetros distribuem-se como 1 árvore de diâmetro 3, 6 de diâmetro 4 e 8 de diâmetro 5. Os centros têm cardinalidade 1 em 6 árvores e cardinalidade 2 em 9. A classificação diâmetro-centro é compatível com a ação do automorfismo de AH.703. CI 53112416491 aprovada. São propriedades métricas do grafo finito.

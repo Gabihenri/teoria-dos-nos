@@ -2968,3 +2968,23 @@ O cálculo continua restrito ao módulo residual finito.
 
 Diário: `diario_de_pesquisa/etapa-583cz3ah7-774-c15-cohomologia-modulo-residual-completo-2027-01-01.md`.
 CI: pendente.
+
+### 30.280 — AH.7.775-C15: extensões centrais de S3 por C2
+
+Como \(H^2(S_3,\mathbb F_2)\cong\mathbb F_2\), há duas classes
+de extensões centrais com ação trivial. A classe nula é
+\(C_2\times S_3\). A classe não nula é o pullback
+\[
+E=\{(g,t)\in S_3\times C_4:
+t\bmod2=\operatorname{sgn}(g)\},
+\]
+uma extensão de ordem 12, com núcleo central C2 e sem seção.
+Ela admite a apresentação \(C_3\rtimes C_4\), com C4 agindo
+por inversão em C3. O verificador testa as duas extensões, suas
+projeções, o núcleo e a obstrução explícita à seção.
+
+Esta classificação é do coeficiente trivial C2; não classifica a
+extensão integral original.
+
+Diário: `diario_de_pesquisa/etapa-583cz3ah7-775-c15-extensoes-centrais-s3-c2-2027-01-01.md`.
+CI: pendente.

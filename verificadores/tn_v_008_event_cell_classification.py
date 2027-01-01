@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""AH.7.836: exact rational-cell classification for the candidate PL movie.
+"""AH.7.836: exact rational-cell (CI-triggered revision) classification for the candidate PL movie.
 
 The event polynomials from all segment pairs are isolated over Q. Their
 isolating intervals are merged into event clusters. One rational sample is

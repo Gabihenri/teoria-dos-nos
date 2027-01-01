@@ -1601,3 +1601,8 @@ A ação afim transporta a direção primitiva \(d\) para \(Hd=cD\), com fator r
 ## 30.166. Involutividade nos dados finitos de segmentos (AH.7.599-C15)
 
 A transformação afim é aplicada aos extremos e à direção primitiva dos segmentos enumerados. O verificador procura os registros-alvo módulo \(\mathbb Z^4\), testa bijetividade e involutividade da permutação, e verifica diretamente o retorno dos extremos após duas aplicações. A conclusão é restrita à enumeração finita, sem alegar completude do 1-esqueleto toroidal. CI pendente.
+
+
+## 30.167. Auditoria da cadeia de dependências (AH.7.600-C15)
+
+Os logs de AH.594 e AH.595 revelaram falha de importação: AH.594 referenciava um caminho inexistente de AH.583 em vez do verificador AH.593. O caminho foi corrigido. Uma auditoria estática com AST verifica sintaxe e existência das dependências locais literais de AH.594–599. Isso não valida os algoritmos matemáticos nem altera as falhas históricas; novas execuções são necessárias. CI pendente.

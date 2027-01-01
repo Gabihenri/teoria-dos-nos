@@ -601,3 +601,6 @@ Pesquisa C15: AH.7.704 homologada por CI — o quociente possui exatamente 15 á
 
 
 Pesquisa C15: AH.7.705 homologada por CI — as 15 árvores geradoras formam 9 órbitas sob o grupo de automorfismos: 3 fixas e 6 pares.
+
+
+Pesquisa C15: AH.7.706 homologada por CI — na família das 15 árvores geradoras, C0-S2 ocorre em 9 árvores e cada uma das demais seis arestas em 11.

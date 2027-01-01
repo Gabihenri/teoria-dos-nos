@@ -2646,3 +2646,24 @@ A cisão da extensão final permanece **não decidida**.
 Verificador: `verificadores/ah7756_c15_quotient_presentations.py`.
 CI: run 53126081781 pendente no momento do registro.
 Diário: `diario_de_pesquisa/etapa-583cz3ah7-756-c15-apresentacoes-quociente-finito-2027-01-01.md`.
+
+### 30.262 — AH.7.757-C15: fator de extensão em quociente finito de classe 2
+
+Constrói-se o grupo finito \(V\times Z\), com
+\(V=\mathbb F_2^3\), \(Z=\mathbb F_2^4\), e lei
+\((u,z)(v,w)=(u+v,z+w+f(u,v))\), escolhendo \(f\) de modo
+que os quadrados e comutadores reproduzam os dados \(q\) e
+\(\beta\). Para cada elemento \((A,B)\in G\), o verificador
+procura uma ação central \(C\) compatível e constrói uma correção
+quadrática \(h\), testando a preservação da multiplicação em todos
+os elementos do grupo finito.
+
+Depois, compara os levantamentos canônicos de \(g,h\) com o de
+\(gh\), obtendo o fator de extensão da seção escolhida. Defeitos
+não triviais não provam não cisão, pois outra seção pode alterar o
+fator. O modelo finito tampouco decide a extensão integral de
+\(\operatorname{Aut}(N_v)\).
+
+Verificador: `verificadores/ah7757_c15_finite_extension_factor_set.py`.
+CI: run 53126211141 pendente no momento do registro.
+Diário: `diario_de_pesquisa/etapa-583cz3ah7-757-c15-fator-extensao-finito-classe2-2027-01-01.md`.

@@ -1864,3 +1864,7 @@ Nas 15 árvores geradoras do quociente, os diâmetros distribuem-se como 1 árvo
 ### 30.215 — AH.7.709-C15: distribuição das distâncias entre pares nas árvores geradoras
 
 Nas 15 árvores geradoras do quociente, os 225 pares não ordenados de vértices produzem o histograma agregado de distâncias: 75 a distância 1, 68 a distância 2, 52 a distância 3, 22 a distância 4 e 8 a distância 5. Os histogramas por árvore dividem-se em três classes, com multiplicidades 8, 6 e 1. A distribuição é equivarante sob o automorfismo de AH.703. CI 53113081738 aprovada. São dados métricos combinatórios do quociente finito.
+
+### 30.216 — AH.7.710-C15: perfis de distância por órbitas de pares
+
+A involução de AH.703 divide os 15 pares não ordenados em nove órbitas (três unitárias e seis de tamanho dois). Em cada órbita, os pares têm o mesmo histograma de distância ao longo das 15 árvores geradoras. Os perfis distintos são: (2:13,4:2); (1:11,3:3,5:1); (1:9,3:6); (2:8,4:7); e (3:14,5:1), distribuídos pelas nove órbitas conforme o diário AH.7.710. As 225 observações são cobertas integralmente. CI 53113860011 aprovada. Resultado métrico-combinatório do quociente finito.

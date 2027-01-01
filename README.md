@@ -36,7 +36,7 @@ Este repositório documenta definições, resultados, demonstrações, experimen
 
 ## Mapa de navegação
 
-- [Livro — Volume I: proposta, capítulos 1–43, checklist e inventário visual](docs/livro-volume-I/index.md) — frente editorial prioritária, separada dos registros científicos AH.
+- [Livro — Volume I: proposta, capítulos 1–43, checklist e inventário visual](docs/livro-volume-I/index.md) — frente editorial prioritária, separada dos registros científicos AH. Dossiê inicial homologado por CI 53157504247; Pages run 53157503881 concluído com sucesso.
 
 - [Registro da decisão de título](diario_de_pesquisa/decisao-titulo-estudo-2026-12-16.md) — Opção E escolhida pelo autor em 16/12/2026; o nome do repositório e do chat permanece inalterado.
 - [Propostas de nome para o estudo](diario_de_pesquisa/propostas-de-nome-do-estudo-2026-12-16.md) — histórico das opções consideradas.

@@ -2934,3 +2934,20 @@ O resultado não se transfere automaticamente à extensão integral
 
 Diário: `diario_de_pesquisa/etapa-583cz3ah7-772-c15-complementos-extensao-s4-v4-2027-01-01.md`.
 CI: pendente.
+
+### 30.278 — AH.7.773-C15: cohomologia de S3 no módulo natural
+
+Para \(V\cong\mathbb F_2^2\) natural de
+\(S_3\cong GL(2,\mathbb F_2)\), um subgrupo normal C3 age sem
+vetores fixos não nulos. Como 3 é invertível em F2,
+\(H^q(C_3,V)=0\) para q>0 e \(V^{C_3}=0\). A sequência espectral
+de Lyndon–Hochschild–Serre para C3 ⋊ C2 dá
+\[
+H^n(S_3,V)=0\quad(n\ge0).
+\]
+Em particular, H1 e H2 se anulam. Isso explica a cisão da extensão
+finita auxiliar por V4 e a conjugação única dos complementos; não
+implica cisão da extensão integral original.
+
+Diário: `diario_de_pesquisa/etapa-583cz3ah7-773-c15-cohomologia-s3-modulo-natural-2027-01-01.md`.
+CI: pendente.

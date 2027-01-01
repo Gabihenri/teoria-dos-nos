@@ -1490,3 +1490,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa editorial 013 — auditoria geométrica derivada dos SVGs e refinamento RII (01/01/2027)](etapa-editorial-livro-volume-I-013-auditoria-svg-ri-rII-rIII-2027-01-01.md) — interseções e lacunas calculadas a partir dos caminhos vetoriais; PDF/EPS regenerados.
 
 - [Etapa editorial 014 — modelo espacial explícito de Reidemeister III (01/01/2027)](etapa-editorial-livro-volume-I-014-modelo-espacial-explicito-reidemeister-III-2027-01-01.md) — isotopia ambiente explícita no modelo normal-form e limites da correspondência com o SVG.
+
+- [Etapa editorial 015 — Reidemeister III com suporte compacto e fronteira fixa (01/01/2027)](etapa-editorial-livro-volume-I-015-reidemeister-III-suporte-compacto-fronteira-fixa-2027-01-01.md) — campo suave compacto-suportado, fluxo relativo à fronteira e realização no sub-tangle central.

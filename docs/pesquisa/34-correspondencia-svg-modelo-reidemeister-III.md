@@ -478,7 +478,7 @@ CI AH.865 (`53198455288`): **success**. Foram verificados 76 vértices no conjun
 
 ## 34.35. AH.866 — ressalva sobre os extremos da forma normal
 
-A AH.866 verifica que a transformação ambiente da forma normal não fixa os extremos de C quando o fio é truncado em (x=\pm1/2): ambos se deslocam por ((0,t,0)), enquanto os extremos de A e B permanecem fixos. CI `53198725567`: **success**. Portanto, não se deve usar a AH.862 como prova de isotopia relativa aos seis extremos. A isotopia relativa à fronteira certificada na AH.858 continua válida para a candidata PL específica, mas ainda não foi identificada com a forma normal do Capítulo 33.
+A AH.866 verifica que a transformação ambiente da forma normal não fixa os extremos de C quando o fio é truncado em (x=\pm1/2): ambos se deslocam por ((0,t,0)), enquanto os extremos de A e B permanecem fixos. CI `53198725567`: **success**. Portanto, não se deve usar a AH.862 como prova de isotopia relativa aos seis extremos. **Atualização posterior:** AH.867 corrigiu a forma normal para fixar os seis extremos; AH.882–883 estabeleceram a ponte ambiente entre os painéis SVG e essa forma normal corrigida, por isotopias de arcos em faixas de altura disjuntas.
 
 
 ## 34.36. AH.867 — correção de fronteira da forma normal

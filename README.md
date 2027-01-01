@@ -888,3 +888,6 @@ Nos casos não triviais, a ação em C₀/Γ(2) tem núcleo V₄ e imagem S₃, 
 
 
 **AH.7.852 — CI aprovada (`53195167228`):** auditoria exata de 169 pares de segmentos não adjacentes, 59 raízes isoladas e 283 células temporais abertas. Zero cruzamentos próprios nas células e zero interseções nos diagramas extremos. Em conjunto com AH.851, o inventário atual não apresenta auto-interseções dos fios; isso não prova a exaustividade global nem a isotopia ambiente.
+
+
+**AH.7.853 — CI aprovada (`53195393518`):** separação algébrica certificada de 59 raízes distintas e cobertura de 228 células temporais abertas para pares de segmentos não adjacentes do mesmo fio. Zero cruzamentos próprios e zero orientações persistentemente nulas. O resultado fortalece a auditoria de auto-interseção individual, sem resolver eventos entre fios nem isotopia ambiente.

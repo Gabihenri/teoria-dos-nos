@@ -1,0 +1,18 @@
+name: AH.7.710-C15 pair-orbit distance profiles
+on:
+  push:
+    branches: [main]
+    paths:
+      - "verificadores/ah7710_c15_pair_orbit_distances.py"
+      - ".github/workflows/ah7710-c15-pair-orbit-distances.yml"
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify pair-orbit distance profiles
+        run: python verificadores/ah7710_c15_pair_orbit_distances.py

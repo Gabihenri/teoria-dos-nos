@@ -26,7 +26,7 @@ assert subgroup(tuple(P|Q))==set(S4)
 # The canonical map from the amalgam A*_C B onto S4 is surjective.
 # A and B inject into S4 and intersect exactly in C=V4.
 assert len(P)==8 and len(Q)==8 and len(V4)==4
-assert len(set(P)|set(Q))==16
+assert len(set(P)|set(Q))==12
 # Bass-Serre: kernel intersects every conjugate of A or B trivially;
 # every finite subgroup of an amalgam is conjugate into a vertex group.
 # Hence kernel is torsion-free and therefore free.

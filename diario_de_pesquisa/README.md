@@ -1420,3 +1420,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa AH.7.586-C15 — incidência extremos-segmentos — 01/01/2027](etapa-583cz3ah7-586-c15-incidencia-extremos-segmentos-2027-01-01.md) — relação de incidência e invariância afim.
 
 - [Etapa AH.7.587-C15 — germes tangentes e continuidade — 01/01/2027](etapa-583cz3ah7-587-c15-germes-tangentes-continuidade-2027-01-01.md) — auditoria de direções tangentes racionais.
+
+- [Etapa AH.7.588-C15 — assinaturas de incidência nos extremos — 01/01/2027](etapa-583cz3ah7-588-c15-assinaturas-incidencia-extremos-2027-01-01.md) — auditoria racional de incidência.

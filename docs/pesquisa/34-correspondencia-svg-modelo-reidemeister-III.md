@@ -456,3 +456,12 @@ A AH.863 reforça a comparação da AH.859: além da ordem dos cruzamentos, calc
 CI AH.863 (`53198033894`): **success**. As seis aplicações têm inclinações positivas em todos os trechos. Isso certifica a compatibilidade de parametrização de cada arco isoladamente e nos dois painéis.
 
 **Limite:** não existe, por esta etapa, um mapa planar único que realize simultaneamente as três correspondências. A AH.861 impede precisamente a equivalência planar rotulada desse tipo. A correspondência paramétrica individual não é uma conjugação ambiente global.
+
+
+## 34.33. AH.864 — compatibilidade tridimensional do esqueleto dos cruzamentos
+
+A AH.864 verifica se as reparametrizações individuais da AH.863 são compatíveis nos pontos de cruzamento compartilhados por dois fios. Para cada par AB, AC e BC, nos painéis Before e After, os dois ramos são enviados à mesma coordenada projetada da forma normal, mas permanecem em alturas distintas. Os seis eventos preservam a ordem estrita A>B>C.
+
+CI AH.864 (`53198252575`): **success**. Coordenadas projetadas Before: AB ((0,0)), AC ((1/4,0)), BC ((1/8,1/8)). After: AB ((0,0)), AC ((-1/4,0)), BC ((-1/8,-1/8)). As alturas correspondentes são, respectivamente, 2/1, 2/0 e 1/0 em ambos os painéis.
+
+**Limite:** a compatibilidade é certificada somente no esqueleto finito de cruzamentos. Não demonstra que as reparametrizações se estendam a um mapa comum dos três arcos, não constrói um homeomorfismo do disco e não fornece uma conjugação ambiente relativa aos seis extremos. A isotopia da AH.858 continua sendo uma conclusão para a candidata PL específica, sem identificação global automática com a forma normal.

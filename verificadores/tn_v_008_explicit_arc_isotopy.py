@@ -3,6 +3,7 @@
 from pathlib import Path
 import importlib.util
 import sympy as sp
+import xml.etree.ElementTree as ET
 
 ROOT=Path(__file__).resolve().parents[1]
 BRIDGE=ROOT/"verificadores"/"tn_v_008_normal_form_endpoint_bridge.py"
@@ -119,14 +120,18 @@ def verify_convex_reference(poly):
     assert all(v==signs[0] and v!=0 for v in signs),signs
 
 def main():
-    states=comb.inv.states_on_common_disk()
-    src=tuple((sp.Rational(p[0].numerator,p[0].denominator),sp.Rational(p[1].numerator,p[1].denominator)) for p in bridge.transport.MODEL)
-    tgt=bridge.target_boundary(src)
+    transport=bridge.transport
+    root=ET.parse(transport.SVG).getroot()
+    model=tuple((sp.Rational(p[0].numerator,p[0].denominator),sp.Rational(p[1].numerator,p[1].denominator)) for p in transport.MODEL)
+    src=model;tgt=bridge.target_boundary(src)
     total_triangles=0
     for panel in ("before","after"):
         targets=bridge.target_paths(panel)
+        poly=tuple((sp.Rational(x),sp.Rational(y)) for x,y in transport.POLYGONS[panel])
+        center=tuple(sp.Rational(x) for x in transport.CENTERS[panel])
         for name in ("A","B","C"):
-            source=tuple(simp(p) for p in states[panel][name])
+            raw=transport.parse_path(root,f"riii-{panel}-{name}")
+            source=tuple(simp(p) for p in transport.transport_path(raw,poly,center,model))
             target=tuple(simp(p) for p in bridge.split_map_path(targets[name],src,tgt))
             n=max(len(source)-1,len(target)-1)
             S=resample(source,n);T=resample(target,n)

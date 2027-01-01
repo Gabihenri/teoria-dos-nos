@@ -1488,3 +1488,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa editorial 012 — correção estrutural do RI, variante espelhada e legendas PT/EN (01/01/2027)](etapa-editorial-livro-volume-I-012-correcao-RI-variante-espelhada-legendas-2027-01-01.md) — caminho único, sobrepassante contínuo, lacuna estreita, único autocruzamento amostrado; TN-V-009 espelhado.
 
 - [Etapa editorial 013 — auditoria geométrica derivada dos SVGs e refinamento RII (01/01/2027)](etapa-editorial-livro-volume-I-013-auditoria-svg-ri-rII-rIII-2027-01-01.md) — interseções e lacunas calculadas a partir dos caminhos vetoriais; PDF/EPS regenerados.
+
+- [Etapa editorial 014 — modelo espacial explícito de Reidemeister III (01/01/2027)](etapa-editorial-livro-volume-I-014-modelo-espacial-explicito-reidemeister-III-2027-01-01.md) — isotopia ambiente explícita no modelo normal-form e limites da correspondência com o SVG.

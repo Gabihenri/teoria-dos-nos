@@ -82,3 +82,7 @@ A alteração é de layout e clareza gráfica; não modifica a configuração de
 - A ferramenta de navegação externa não conseguiu abrir a URL pública nesta sessão (erro interno); portanto, não posso declarar inspeção visual independente pós-correção. O sucesso do Pages e os testes do artefato confirmam que a versão corrigida foi construída e publicada, mas a inspeção no navegador precisa ser feita por uma sessão que consiga acessar a URL.
 
 A correção preservou os quatro extremos, os dois cruzamentos transversais, o ramo horizontal como sobrepassante nos dois cruzamentos e os sinais opostos sob as orientações declaradas. A figura permanece pendente de aprovação matemática/editorial independente.
+
+A execução efetiva foi confirmada:
+- CI editorial **53165073515**, job **164634133072**, etapa “Verify editorial dossier”: sucesso.
+- Pages **53165073540**: sucesso, incluindo a construção do site, os testes de presença e de coordenadas do SVG TN-V-007 e a publicação.

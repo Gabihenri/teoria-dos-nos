@@ -234,3 +234,5 @@
 - [Etapa AH.7.575-C15 — posto e núcleo de \(Sq^1\) — 01/01/2027](diario_de_pesquisa/etapa-583cz3ah7-575-c15-sq1-rank-kernel-2027-01-01.md) — postos 2/1/1 e núcleos 4/3/3; matriz explícita ainda aberta. CI pendente.
 
 - [Etapa AH.7.576-C15 — auditoria de suficiência do complexo bar para coordenadas de \(Sq^1\) — 01/01/2027](diario_de_pesquisa/etapa-583cz3ah7-576-c15-auditoria-complexo-bar-sq1-2027-01-01.md) — lacuna identificada: faltam 3-ciclos e comparação de cadeias em grau três.
+
+- [Etapa AH.7.577-C15 — auditoria exata das dimensões de \(Sq^1\) — 01/01/2027](diario_de_pesquisa/etapa-583cz3ah7-577-c15-auditoria-exata-sq1-2027-01-01.md) — dedução por sequência exata; coordenadas da matriz permanecem abertas. CI pendente.

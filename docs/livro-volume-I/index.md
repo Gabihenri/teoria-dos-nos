@@ -16,7 +16,7 @@
 
 | Frente | Estado auditado |
 |---|---|
-| Corpus de capítulos | 33 documentos numerados existentes, de 01 a 33, em docs/pesquisa |
+| Corpus de capítulos | 34 documentos numerados existentes, de 01 a 34, em docs/pesquisa |
 | Capítulos 33–43 | Planejamento editorial proposto; ainda sem arquivos de capítulo |
 | Proposta em inglês | Rascunho inicial; campos do formulário Springer mapeados, dados do autor pendentes |
 | Matriz de capítulos 1–43 | Criada; estados e lacunas explicitados |

@@ -344,3 +344,5 @@ O quociente \(W_i=H^1(F_2)/\operatorname{im}H^1(\mathbb Z)\) é útil para conta
 **AH.7.553-C15 (31/12/2026):** iniciado o transporte dos parâmetros centrais \((c,b,q)\) entre M2 e M3 pela matriz unimodular de AH.552. A etapa permanece em verificação até a conclusão da CI; não se antecipa equivalência das extensões completas.
 
 **AH.7.554-C15 (31/12/2026):** registrada a naturalidade algébrica das mudanças de seção sob a isomorfia M2–M3, condicionada à isomorfia de grupos e ao transporte de AH.553. CI ainda pendente; não se amplia o resultado para além do ansatz de classe dois.
+
+**AH.7.555-C15 (31/12/2026):** deduzida a transformação dos levantamentos centrais sob a conjugação M2–M3: \(r_2=P^Tr_3\pmod2\). A fórmula é estrutural; a execução computacional específica permanece pendente.

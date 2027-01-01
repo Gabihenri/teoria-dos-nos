@@ -16,3 +16,5 @@ jobs:
           python-version: '3.x'
       - name: Verify residual conjugation action
         run: python verificadores/ah7762_c15_residue_conjugation_action.py
+
+# AH.764: audit invariant complement and residual module splitting.

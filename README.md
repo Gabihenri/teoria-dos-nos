@@ -502,3 +502,8 @@ A programação dinâmica exata sobre componentes conexas certificou `α(G_t)=43
 ## Atualização editorial — AH.7.681-C15 (01/01/2027)
 
 A análise exata de dominação obteve `γ(G_t)=40` para o grafo transportado e `γ(G_s)=10` para o padrão. As componentes não triviais têm número de dominação 2, com 24 e 21 conjuntos dominantes mínimos; os vértices isolados explicam a diferença entre os valores globais. A CI [53097455561](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/53097455561) passou. São invariantes dos grafos finitos construídos, sem conclusão topológica global; a classe pertinente de torção de Whitehead permanece não determinada. Consulte o [registro AH.7.681-C15](diario_de_pesquisa/etapa-583cz3ah7-681-c15-invariantes-dominacao-grafos-2027-01-01.md) e a [seção 30.187](docs/pesquisa/30-colagem-integral-fronteira-c15.md).
+
+
+## Atualização editorial — AH.7.682-C15 (01/01/2027)
+
+A auditoria exata de conectividade por vértices encontrou conectividade 3 nas duas componentes não triviais dos grafos de adjacência, com exatamente um corte mínimo de três vértices em cada. A CI [53097936512](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/53097936512) passou. O resultado descreve apenas os grafos finitos da construção, sem conclusão sobre conectividade topológica ou equivalência de nós. Consulte o [registro AH.7.682-C15](diario_de_pesquisa/etapa-583cz3ah7-682-c15-conectividade-vertices-grafos-2027-01-01.md) e a [seção 30.188](docs/pesquisa/30-colagem-integral-fronteira-c15.md).

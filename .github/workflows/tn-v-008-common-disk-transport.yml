@@ -1,0 +1,24 @@
+name: Verify AH.7.833 exact transport to common PL disk
+on:
+  push:
+    branches: [main]
+    paths:
+      - "diagramas/reidemeister-III.svg"
+      - "verificadores/tn_v_008_common_disk_transport.py"
+      - "diario_de_pesquisa/etapa-583cz3ah7-833-tn-v-008-transporte-pl-disco-comum-2027-01-01.md"
+      - ".github/workflows/tn-v-008-common-disk-transport.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Compile exact verifier
+        run: python -m py_compile verificadores/tn_v_008_common_disk_transport.py
+      - name: Verify exact common-disk transport
+        run: python verificadores/tn_v_008_common_disk_transport.py

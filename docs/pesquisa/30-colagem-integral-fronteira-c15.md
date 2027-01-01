@@ -3372,3 +3372,41 @@ Aut(N_v). Os modelos auxiliares não foram identificados com
 a colagem topológica original C15; Wh(C15) permanece em aberto.
 
 Diário: diario_de_pesquisa/etapa-583cz3ah7-792-c15-acao-residual-c0-secoes-s4-2027-01-01.md.
+
+### 30.298 — AH.7.793-C15: trivialidade da ação de Gamma(2) nas oito órbitas
+
+A AH.792 obteve, por amostragem integral, uma ação de C0 nas
+oito órbitas de seções sob H, com imagem candidata V4. Nesta
+etapa isolamos a parte congruencial Gamma(2)≤GL(2,Z).
+
+Foram testados os quatro geradores padrão
+\[
+-I,\quad
+\begin{pmatrix}1&2\\0&1\end{pmatrix},\quad
+\begin{pmatrix}1&0\\2&1\end{pmatrix},\quad
+\begin{pmatrix}-1&0\\0&1\end{pmatrix}.
+\]
+Em cada um dos 21 casos (M1, k=1,…,8; M2/M3, k=2,…,8),
+cada gerador fixa individualmente as oito órbitas de H. Como
+eles geram Gamma(2), a ação de Gamma(2) no conjunto de oito
+classes é trivial. Assim, a ação de C0 nesse conjunto fatora
+por C0/Gamma(2).
+
+Combinando com a enumeração dos oito resíduos da AH.792, a
+imagem residual é V4≅C2×C2, com núcleo de ordem 2:
+\[
+C_0/\Gamma(2)\cong C_2^3\longrightarrow V_4,
+\qquad |\ker|=2.
+\]
+
+CI: run 53137462110 concluído com sucesso (job verify,
+etapa Verify Gamma(2) action on section H-orbits).
+
+**Escopo:** a conclusão refere-se à ação no conjunto das oito
+órbitas de seções módulo H. Não classifica a ação de C0 sobre
+cada seção individual, nem as classes de conjugação sob o núcleo
+integral completo K ou todo Aut(N_v). A colagem topológica
+original C15 não foi identificada com M1–M3; Wh(C15) permanece
+em aberto.
+
+Diário: diario_de_pesquisa/etapa-583cz3ah7-793-c15-acao-gamma2-orbitas-secoes-s4-2027-01-01.md.

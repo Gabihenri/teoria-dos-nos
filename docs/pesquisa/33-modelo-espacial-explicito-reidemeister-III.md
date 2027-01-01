@@ -253,3 +253,12 @@ CI AH.876 (`53202330164`): **success**, certificando esse diagnóstico negativo.
 A AH.877 substitui o hexágono inadequado de seis extremos por envoltórias convexas calculadas a partir de todos os vértices dos três caminhos do SVG. A envoltória do painel Before tem 5 vértices; a do After, 4. Os seis extremos marcados pertencem à fronteira em ambos os painéis, e todos os segmentos dos três fios estão contidos nas respectivas envoltórias.
 
 CI AH.877 (`53202654133`): **success**. A convexidade garante que cada segmento cujos extremos pertencem à envoltória fica integralmente contido nela. O resultado fornece domínios poligonais que cobrem os traços completos, mas não constrói ainda um homeomorfismo que identifique os dois domínios nem uma isotopia relativa à fronteira.
+
+
+## 33.23. AH.878 — grafo planar exato dos traços completos
+
+A AH.878 converte cada diagrama em um grafo planar finito, mantendo os vértices das poligonais e inserindo os três cruzamentos exatos como vértices de grau 4. Cada segmento é subdividido em todos os pontos marcados que incidem nele.
+
+Nos dois painéis, a CI `53202953739` (success) certificou 15 vértices, 15 arestas, sequência de graus (1^6,2^6,4^3), conectividade e (F=2), com (V-E+F=2). As coordenadas dos três cruzamentos foram calculadas racionalmente. Os dois diagramas possuem, portanto, o mesmo perfil de grafo planar abstrato.
+
+**Limite:** igualdade de contagens e sequência de graus não substitui um isomorfismo de grafos com rótulos, ordem dos fios e dados de cruzamento. Não prova homeomorfismo marcado dos discos nem isotopia ambiente tridimensional.

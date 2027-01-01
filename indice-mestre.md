@@ -482,3 +482,5 @@
 - **AH.7.724-C15** — composição da simetria local com a involução global: ordem 2 em 5 árvores, 4 em 2 e 6 em 8; simetrias coincidem no suporte em 2 árvores. CI 53118370626 aprovada. Diário: `diario_de_pesquisa/etapa-583cz3ah7-724-c15-composicao-simetria-local-global-2027-01-01.md`.
 
 - **AH.7.725-C15** — componentes não triviais dos grafos de adjacência: transportada (10 vértices, 30 arestas, posto do ciclo 21) e padrão (23 vértices, 156 arestas, posto 134); ambas sem pontes/articulações e com 1 bloco biconexo. Sob as 384 isometrias assinadas, cada componente tem 384 imagens distintas e estabilizador trivial. CI 53119847704 aprovada. Diário: `diario_de_pesquisa/etapa-583cz3ah7-725-c15-orbitas-componentes-grafo-384-isometrias-2027-01-01.md`.
+
+- **AH.7.726-C15** — conjugação afim integral dos modelos M2/M3: matriz (P\in GL(4,\mathbb Z)) com (PH_2=H_3P) e (Pa_2=a_3); induz isomorfismo explícito dos grupos cristalográficos e homeomorfia dos quocientes afins. Verificação aritmética local aprovada; CI dedicada ainda pendente, portanto sem homologação CI. Diário: `diario_de_pesquisa/etapa-583cz3ah7-726-c15-conjugacao-afim-bieberbach-m2-m3-2027-01-01.md`.

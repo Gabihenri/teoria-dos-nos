@@ -1,0 +1,20 @@
+name: Verify AH.7.545-C15 stabilizer transport
+on:
+  push:
+    branches: [main]
+    paths:
+      - "verificadores/ah7545_c15_stabilizer_transport_lift.py"
+      - ".github/workflows/verify-stage583cz3ah7-545-c15.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  transport:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Verify stabilizer transport
+        run: python verificadores/ah7545_c15_stabilizer_transport_lift.py

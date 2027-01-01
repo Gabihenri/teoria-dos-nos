@@ -4503,3 +4503,14 @@ seções enumeradas na janela |Uᵢⱼ|≤2. Não classifica
 seções fora da janela nem determina Wh(C15).
 
 Diários: AH.827, AH.828 e AH.829 em diario_de_pesquisa/.
+
+
+## 30.336 — Estado científico e limite da colagem original C15 (01/01/2027)
+
+Esta nota de reconciliação não amplia os resultados algébricos das seções 30.1–30.335. O conteúdo técnico do capítulo permanece atualizado até a seção 30.335/AH.829, com as buscas e distribuições explicitamente limitadas às janelas indicadas em cada resultado.
+
+**Questão topológica não resolvida:** a identificação da colagem integral original C15 com os modelos algébricos auxiliares ainda não foi demonstrada. Em particular, a torção de Whitehead (mathrm{Wh}(C15)) associada à colagem original permanece em aberto. As testemunhas de seções D8 e as distribuições de classes em M2/M3, (k=1), dentro da janela (|U_{ij}|leq2), são resultados de modelos auxiliares e buscas finitas; não classificam todas as seções e não determinam a torção da colagem original.
+
+Não se deve inferir equivalência topológica a partir de conjugação matricial, congruência residual, existência de seções auxiliares ou igualdade de perfis combinatórios. Uma conclusão sobre (mathrm{Wh}(C15)) exigirá identificar os complexos celulares e os mapas geométricos da colagem original, construir a aplicação correspondente e calcular sua classe de torção com as bases e convenções explicitadas.
+
+**Estado editorial:** capítulo técnico extenso, em desenvolvimento e não liberado para submissão. A organização final deverá separar os resultados algébricos demonstrados, as enumerações com janela limitada, as correções/erratas e a questão topológica em aberto.

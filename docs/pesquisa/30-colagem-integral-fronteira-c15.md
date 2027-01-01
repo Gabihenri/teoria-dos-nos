@@ -1735,3 +1735,9 @@ A conclusão é estritamente combinatória: a estrutura dos separadores distingu
 A busca exata sobre as componentes não triviais encontrou conectividade por arestas igual a 3 em ambos os grafos, com exatamente um corte mínimo em cada. No grafo transportado, a componente analisada tem 10 vértices e 30 arestas, e o corte produz componentes de tamanhos 1 e 9. No grafo padrão, são 23 vértices e 156 arestas, com componentes residuais de tamanhos 1 e 22. A CI [53098751375](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/53098751375) passou.
 
 A coincidência do valor 3 com a conectividade por vértices não identifica os grafos nem estabelece equivalência topológica. Os cortes são propriedades combinatórias das componentes finitas analisadas; a questão topológica de C15 e a classe de Whitehead pertinente continuam abertas. Ver [registro AH.7.684-C15](../diario_de_pesquisa/etapa-583cz3ah7-684-c15-conectividade-arestas-2027-01-01.md).
+
+## 30.191 — AH.7.685-C15: vizinhança do vértice isolado
+
+A auditoria confirmou que o único corte mínimo de três arestas em cada componente não trivial é exatamente a estrela de um vértice de grau 3. No grafo transportado, a remoção isola o vértice de chave `((0,1,0,2),0)), deixando os outros 9 vértices conectados. No padrão, isola `((1,-1/3,2/3,-2/3),-2)), deixando os outros 22 conectados. As três chaves de vizinhos e as arestas exatas constam no log da CI [53099422558](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/53099422558), aprovada.
+
+Assim, a conectividade por arestas 3 é realizada por uma estrela local em ambos os grafos. O achado permanece combinatório e não resolve equivalência topológica nem a classe de Whitehead. Ver [registro AH.7.685-C15](../diario_de_pesquisa/etapa-583cz3ah7-685-c15-vizinhanca-vertice-isolado-2027-01-01.md).

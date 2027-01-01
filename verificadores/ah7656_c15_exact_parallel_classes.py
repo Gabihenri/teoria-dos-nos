@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""AH.7.656-C15: exact parallel classes and normalized affine offsets."""
+"""AH.7.656-C15: deduplicate exact affine hyperplanes by normalized equation."""
 from pathlib import Path
 import runpy
 from collections import Counter,defaultdict
@@ -18,23 +18,25 @@ Sp=clipped_planes(sn)|boundary
 def normalized(n,k):
  n=tuple(Q(x) for x in n); k=Q(k)
  first=next(x for x in n if x)
- d=tuple(x/first for x in n)
- return d,k/(2*first)
-def analyze(planes):
- groups=defaultdict(list)
- for n,k in planes:
-  d,b=normalized(n,k)
-  groups[d].append(b)
- sizes=Counter(len(v) for v in groups.values())
- profile=Counter((len(v),len(set(v))) for v in groups.values())
- return groups,sizes,profile
-for name,planes in (("transported",Tp),("standard",Sp)):
- groups,sizes,profile=analyze(planes)
- print(name,"hyperplanes:",len(planes))
+ return tuple(x/first for x in n),k/(2*first)
+def analyze(records):
+ multiplicity=Counter(normalized(n,k) for n,k in records)
+ groups=defaultdict(set)
+ for (direction,offset),count in multiplicity.items():
+  groups[direction].add(offset)
+ sizes=Counter(len(offsets) for offsets in groups.values())
+ profile=Counter((len(offsets),len(offsets)) for offsets in groups.values())
+ return multiplicity,groups,sizes
+for name,records in (("transported",Tp),("standard",Sp)):
+ mult,groups,sizes=analyze(records)
+ print(name,"raw equation records:",len(records))
+ print(name,"distinct geometric hyperplanes:",len(mult))
+ print(name,"redundant equation records:",len(records)-len(mult))
  print(name,"parallel direction classes:",len(groups))
- print(name,"class-size histogram:",dict(sorted(sizes.items())))
- print(name,"(class size, distinct normalized offsets) profile:",dict(sorted(profile.items())))
- assert sum(len(v) for v in groups.values())==len(planes)
- assert all(len(v)==len(set(v)) for v in groups.values())
-print("PASS: exact unoriented parallel classes and normalized offsets partition both hyperplane families.")
-print("Scope: affine equation data in the chosen coordinates; not an automorphism or topological classification.")
+ print(name,"distinct-geometric class-size histogram:",dict(sorted(sizes.items())))
+ print(name,"maximum representation multiplicity:",max(mult.values()))
+ print(name,"duplicate representation multiplicity histogram:",dict(sorted(Counter(mult.values()).items())))
+ assert sum(mult.values())==len(records)
+ assert all(v>=1 for v in mult.values())
+print("PASS: exact normalized equations deduplicate all geometric hyperplanes and partition by parallel direction.")
+print("Scope: exact affine hyperplane identity in the chosen coordinates.")

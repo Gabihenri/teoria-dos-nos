@@ -1187,3 +1187,10 @@ Detalhes: [AH.7.543-C15](../../diario_de_pesquisa/etapa-583cz3ah7-543-c15-reduca
 As soluções de x em Z(N_c) com x phi(x)=1 formam um subgrupo do centro. Sua projeção na rede integral de AH.542 depende apenas dos resíduos em F2² e também forma um subgrupo. A ação de mudanças de levantamento AH.530 deve ser interpretada como transporte entre apresentações, não como identificação automática dos estabilizadores ponto a ponto.
 
 Detalhes: [AH.7.544-C15](../../diario_de_pesquisa/etapa-583cz3ah7-544-c15-subgrupos-estabilizador-levantamentos-2026-12-31.md).
+
+
+## 30.112 — AH.7.545-C15: transporte do estabilizador
+
+A mudança t'_i=z^{r_i}t_i induz F_r(v,k)=(v,k+<r,v>) em coordenadas internas, com F_r^{-1}=F_r. Assim, o estabilizador é transportado por F_r^{-1}; sua projeção vetorial é preservada, embora a coordenada central dependa da apresentação. A mudança externa s'=z^e s é trivial em (phi,u), pois z²=1 e phi(z)=z.
+
+Detalhes: [AH.7.545-C15](../../diario_de_pesquisa/etapa-583cz3ah7-545-c15-transporte-estabilizador-mudanca-levantamento-2026-12-31.md).

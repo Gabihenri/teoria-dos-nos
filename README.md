@@ -744,3 +744,4 @@ Nos casos não triviais, a ação em C₀/Γ(2) tem núcleo V₄ e imagem S₃, 
 - AH.7.776-C15: duas classes em H²(S3,R), extensão cindida de ordem 48 e não cindida de ordem 48, CI `53130068484` aprovada.
 - AH.7.777-C15: classe não nula detectada em cada C2 de reflexão e nula em C3; CI `53130168252` aprovada.
 - AH.7.778-C15: restrição a C2 de reflexão, índice 3, injeta em H²(S3,F2); CI `53130314016` aprovada.
+- AH.7.779-C15: cisão da extensão residual equivale à cisão da restrição a qualquer C2 de reflexão; CI `53130443639` aprovada.

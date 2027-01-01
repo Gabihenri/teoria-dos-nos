@@ -68,7 +68,7 @@ def candidate_states():
     return states
 
 
-def point_at(p0,p1,u,tau):
+def point_at(p0,p1,tau):
     return tr.add(p0,tr.mul(tau,tr.sub(p1,p0)))
 
 

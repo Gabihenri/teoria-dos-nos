@@ -1,0 +1,25 @@
+name: Verify AH.7.625-C15 finite quotient endpoint reconstruction
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'verificadores/ah7625_c15_quotient_endpoint_reconstruction.py'
+      - 'verificadores/ah7611_c15_component_endpoint_incidence.py'
+      - 'verificadores/ah7610_c15_maximal_interval_components.py'
+      - 'verificadores/ah7596_c15_support_class_interval_unions.py'
+      - 'verificadores/ah7594_c15_support_line_translation_quotient.py'
+      - 'verificadores/ah7583_c15_torus_edge_quotient.py'
+      - '.github/workflows/ah7625-c15-quotient-endpoint-reconstruction.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  quotient-endpoint-reconstruction:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Verify exact reconstruction of endpoint incidence multiset
+        run: python verificadores/ah7625_c15_quotient_endpoint_reconstruction.py

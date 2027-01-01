@@ -1,0 +1,25 @@
+name: Run AH.7.563-C15 corrected-kernel stabilizer recomputation
+on:
+  push:
+    branches: [main]
+    paths:
+      - "verificadores/ah7563_c15_corrected_kernel_stabilizer_recomputation.py"
+      - "verificadores/ah7547_c15_realized_stabilizer_subgroups.py"
+      - "verificadores/ah7548_c15_integrated_kernel_stabilizer_audit.py"
+      - "verificadores/ah7557_c15_recompute_stabilizers_saturated_kernel.py"
+      - "verificadores/ah7558_c15_stabilizer_transport_m2_m3.py"
+      - "verificadores/ah7562_c15_corrected_central_ordering_audit.py"
+      - ".github/workflows/verify-stage583cz3ah7-563-c15.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  recomputation:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - run: python -m pip install sympy
+      - run: python verificadores/ah7563_c15_corrected_kernel_stabilizer_recomputation.py

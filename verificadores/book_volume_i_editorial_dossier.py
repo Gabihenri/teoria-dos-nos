@@ -25,7 +25,14 @@ assert rows == set(range(1, 44)), f"chapter map must explicitly cover 1–43; go
 proposal = (BOOK / "proposal-en.md").read_text(encoding="utf-8")
 for n in range(1, 44):
     assert re.search(rf"(?m)^{n}\.\s+\*\*", proposal), f"proposal synopsis missing chapter {n}"
-assert "not yet written" in proposal.lower(), "planned chapters must be labelled as not written"\naudit = (BOOK / "audit-capitulos-01-06.md").read_text(encoding="utf-8")\nfor n in range(1, 7):\n    assert f"Capítulo {n} —" in audit, f"editorial audit missing chapter {n}"\nassert "não pronta" in audit.lower() or "não liberado" in audit.lower(), "audit must not falsely certify sample readiness"\nch4_en = ROOT / "manuscrito" / "en" / "ch04-reidemeister-moves-draft.md"\nassert ch4_en.is_file() and ch4_en.stat().st_size > 5000, "missing English working translation of chapter 4"\nassert "working English translation" in ch4_en.read_text(encoding="utf-8").lower(), "English draft must be labelled as unreviewed"
+assert "not yet written" in proposal.lower(), "planned chapters must be labelled as not written
+audit = (BOOK / "audit-capitulos-01-06.md").read_text(encoding="utf-8")
+for n in range(1, 7):
+    assert f"Capítulo {n} —" in audit, f"editorial audit missing chapter {n}"
+assert "não pronta" in audit.lower() or "não liberado" in audit.lower(), "audit must not falsely certify sample readiness"
+ch4_en = ROOT / "manuscrito" / "en" / "ch04-reidemeister-moves-draft.md"
+assert ch4_en.is_file() and ch4_en.stat().st_size > 5000, "missing English working translation of chapter 4"
+assert "working English translation" in ch4_en.read_text(encoding="utf-8").lower(), "English draft must be labelled as unreviewed"
 
 visuals = (BOOK / "visual-inventory.md").read_text(encoding="utf-8")
 for path in [
@@ -47,7 +54,8 @@ mkdocs = (ROOT / "mkdocs.yml").read_text(encoding="utf-8")
 assert "Livro — Volume I:" in mkdocs and "livro-volume-I/index.md" in mkdocs
 pages = (ROOT / ".github" / "workflows" / "pages.yml").read_text(encoding="utf-8")
 assert "site/livro-volume-I/index.html" in pages
-assert "site/livro-volume-I/proposal-en/index.html" in pages\nassert "site/livro-volume-I/audit-capitulos-01-06/index.html" in pages
+assert "site/livro-volume-I/proposal-en/index.html" in pages
+assert "site/livro-volume-I/audit-capitulos-01-06/index.html" in pages
 readme = (ROOT / "README.md").read_text(encoding="utf-8")
 assert "docs/livro-volume-I/index.md" in readme
 master = (ROOT / "indice-mestre.md").read_text(encoding="utf-8")

@@ -1,7 +1,7 @@
 # AH.7.784-C15 — pré-imagens e colagem por produto amalgamado
 
 **Data:** 2027-01-01  
-**Estado:** verificador criado; CI pendente.
+**Estado:** homologada por CI dedicada (run `53131378709`; job `verify`, etapa `Verify preimage and amalgam lemma`, sucesso).
 
 Seja \(\pi:E\twoheadrightarrow S_4\) qualquer extensão, com
 núcleo K. Para dois Sylow 2 distintos P,Q, AH.782 dá

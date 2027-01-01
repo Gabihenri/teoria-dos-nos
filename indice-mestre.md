@@ -407,3 +407,6 @@
 
 
 - **AH.7.694-C15 — Núcleo de incidência sem pontes:** homologada; após remoção das quatro pontes do padrão, os núcleos transportado (9 vértices, 18 arestas) e padrão (18 vértices, 34 arestas) são conexos e sem pontes, com perfis de graus distintos. CI 53104453207 aprovada. [Registro](diario_de_pesquisa/etapa-583cz3ah7-694-c15-nucleo-incidencia-sem-pontes-2027-01-01.md).
+
+
+- **AH.7.695-C15 — Pontos de articulação dos núcleos:** homologada; zero pontos de articulação nos núcleos transportado e padrão, ambos biconexos. CI 53104832955 aprovada. [Registro](diario_de_pesquisa/etapa-583cz3ah7-695-c15-pontos-articulacao-nucleos-incidencia-2027-01-01.md).

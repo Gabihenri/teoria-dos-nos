@@ -793,7 +793,7 @@ Nos casos não triviais, a ação em C₀/Γ(2) tem núcleo V₄ e imagem S₃, 
 - AH.7.818-C15: CI 53148045662 aprovada; 64 conjugações cruzadas explícitas M2–M3, quatro componentes de 4+4 pares. As quatro órbitas enumeradas correspondem uma a uma; não implica equivalência dos grupos completos.
 - AH.7.819-C15: CI 53148739876 aprovada; mapas quadráticos M2→M3 verificados em k=1,2,3, produzindo isomorfismos dos grupos finitos de classe dois de ordem 128. Não estabelece isomorfia integral dos grupos completos.
 - AH.7.820-C15: CI 53149127162 aprovada; fibras dos levantamentos quadráticos M2→M3 uniformes: k=1, 1 escolha central por isometria; k=2,3, 8 escolhas. Não prova levantamento integral.
-- AH.7.821-C15: busca ampliada inclui todas as 4096 correções lineares de cada levantamento; CI 53150165543 pendente. Nenhuma conclusão sobre seção finita ou cisão integral até homologação.
+- AH.7.821-C15: auditoria da tentativa restrita aos cochains quadráticos canônicos; CI 53150165543 concluída com sucesso. A busca restrita não decide existência de seção. A formulação com correções lineares independentes e a conclusão para os quocientes finitos pertencem à AH.7.822.
 - AH.7.822-C15: CI 53151225976 aprovada; seções globais encontradas para os quocientes finitos de classe dois M2/M3, k=1,2,3. A cisão integral continua em aberto.
 - AH.7.823-C15: C₀→C₀/Γ(2) cindida explicitamente e homologada (CI 53151906362); a extensão integral total permanece sem decisão.
 - AH.7.824-C15: CI 53152377342 aprovada. Auditoria da fibra de reflexão D8: 512 pares satisfazem apenas SRSR=1, mas nenhum levantamento nessa fibra satisfaz R⁴=1 ou S²=1; as 512 soluções não são seções D8. AH.802–AH.806 corrigidas quanto ao escopo.

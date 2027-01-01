@@ -121,3 +121,9 @@ A próxima etapa deve explorar uma pergunta matemática distinta e não apenas r
 
 - [AH.7.680-C15 — número de independência e conjuntos máximos](../diario_de_pesquisa/etapa-583cz3ah7-680-c15-numero-independencia-conjuntos-maximos-2027-01-01.md) — `α(G_t)=43` e `α(G_s)=15`; cada grafo tem um único conjunto independente máximo, com CI aprovada.
 - [Capítulo 30, seção 30.186](30-colagem-integral-fronteira-c15.md) — resultados e limites.
+
+
+## Atualização AH.7.681-C15 — número de dominação
+
+- [AH.7.681-C15 — invariantes de dominação dos grafos de adjacência](../diario_de_pesquisa/etapa-583cz3ah7-681-c15-invariantes-dominacao-grafos-2027-01-01.md) — `γ(G_t)=40` e `γ(G_s)=10`, com 24 e 21 conjuntos dominantes mínimos, respectivamente; CI aprovada.
+- [Capítulo 30, seção 30.187](30-colagem-integral-fronteira-c15.md) — resultados e limites de interpretação.

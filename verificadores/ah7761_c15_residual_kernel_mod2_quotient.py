@@ -23,11 +23,11 @@ def main():
             qvals=[q((1,0,0)),q((0,1,0)),q((0,0,1))]
             W=[v[2:] for v in qvals]
             r=rank2(W)
-            Us=[U for U in GL2 if all(ah.mv(U,w)==w for w in W)]
+            Us=[U for U in GL2 if all(ah.ah.mv(U,w)==w for w in W)]
             Fs=[]
             for bits in product(range(2),repeat=4):
                 F=((bits[0],bits[1]),(bits[2],bits[3]))
-                if all(ah.mv(F,w)==(0,0) for w in W):Fs.append(F)
+                if all(ah.ah.mv(F,w)==(0,0) for w in W):Fs.append(F)
             image_size=len(Us)*len(Fs)
             if r==1:
                 assert len(Us)==2 and len(Fs)==4 and image_size==8

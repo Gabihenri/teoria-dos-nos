@@ -3082,3 +3082,15 @@ classifica a restrição da extensão integral com núcleo C0.
 
 Diário: `diario_de_pesquisa/etapa-583cz3ah7-781-c15-sylow2-imagem-quociente-residual-2027-01-01.md`.
 CI: pendente.
+
+### 30.287 — AH.7.782-C15: interseções dos Sylow 2 e geração de S4
+
+Os três Sylow D8 de S4 têm interseção par a par exatamente V4;
+quaisquer dois distintos geram S4. No quociente S4/V4≅S3,
+as duas imagens são reflexões distintas e geram S3. A união dos
+três Sylow tem 20 elementos e não é subgrupo. Uma futura colagem
+de dados locais deve controlar compatibilidade nos V4 comuns;
+a enumeração finita não decide a cisão integral.
+
+Diário: `diario_de_pesquisa/etapa-583cz3ah7-782-c15-intersecoes-sylow2-geracao-s4-2027-01-01.md`.
+CI: pendente.

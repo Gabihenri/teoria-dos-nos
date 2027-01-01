@@ -33,7 +33,7 @@ def pairs_for(name):
  R=lifts(r,4);S=lifts(s,2)
  sections=[(x,y) for x in R for y in S if base.identity(base.compose(base.compose(base.compose(y,x),y),x))]
  assert len(sections)==1024
- return sorted({(prev.prev.prev.prev.center_free_matrix(x),prev.prev.prev.prev.center_free_matrix(y)) for x,y in sections})
+ return sorted({(prev.prev.prev.prev.prev.center_free_matrix(x),prev.prev.prev.prev.prev.center_free_matrix(y)) for x,y in sections})
 def main():
  BOUND=8
  Xs=[]

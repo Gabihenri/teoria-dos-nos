@@ -37,7 +37,9 @@ Move I replaces, inside a disk, a simple arc by an arc containing a small curl w
 
 Move II replaces two disjoint arcs in the disk by two arcs that intersect transversely at two points, or removes that configuration. The two crossings must have over/under data compatible with two spatial branches that remain disjoint.
 
-There are two usual geometric variants, related by reflection or by interchanging the upper and lower roles. The essential condition is not the appearance of the planar trace alone, but whether the two branches can be lifted to disjoint arcs in \(B\). In the convention shown in Figure 4.1, both components are oriented from left to right, and the horizontal branch is the overpass at both crossings. The lower branch crosses the horizontal projection in opposite transverse directions at the two points, so the crossing signs are opposite.\n\n**Figure 4.1 (type-II move).** [Vector diagram](../../diagramas/reidemeister-II.svg): two arcs with no crossings and the configuration with two transverse crossings and explicit over/under data. The drawing is a working schematic. Its left-panel heading and right-panel endpoint arrowheads were repositioned in the latest visual correction; independent mathematical review is still required.
+There are two usual geometric variants, related by reflection or by interchanging the upper and lower roles. The essential condition is not the appearance of the planar trace alone, but whether the two branches can be lifted to disjoint arcs in \(B\). In the convention shown in Figure 4.1, both components are oriented from left to right, and the horizontal branch is the overpass at both crossings. The lower branch crosses the horizontal projection in opposite transverse directions at the two points, so the crossing signs are opposite.
+
+**Figure 4.1 (type-II move).** [Vector diagram](../../diagramas/reidemeister-II.svg): two arcs with no crossings and the configuration with two transverse crossings and explicit over/under data. The drawing is a working schematic. Its left-panel heading and right-panel endpoint arrowheads were repositioned in the latest visual correction; independent mathematical review is still required.
 
 **Lemma 4.1 (Local preservation under Move II).** An admissible type-II move preserves link type.
 
@@ -51,7 +53,9 @@ Move III involves three branches, each pair of which participates in a crossing.
 
 Admissibility requires a coherent height ordering of the three branches. In particular, the branch passing through the crossing region must remain above or below the other two in a way compatible with a spatial realization. A drawing with contradictory height data does not represent a type-III move of link diagrams.
 
-**Figure 5.1 (type-III move).** [Vector diagram](../../diagramas/reidemeister-III.svg): three strands A, B, and C with the total height order A above B above C in both states. Gaps mark the underpasses. The triple point occurs only in the intermediate critical projection. The latest visual correction separates the endpoint arrowheads in both panels while retaining the crossing configuration and height order. This is a working figure and still requires independent mathematical review.\n\n**Lemma 5.1 (Local preservation under Move III).** An admissible type-III move preserves link type.
+**Figure 5.1 (type-III move).** [Vector diagram](../../diagramas/reidemeister-III.svg): three strands A, B, and C with the total height order A above B above C in both states. Gaps mark the underpasses. The triple point occurs only in the intermediate critical projection. The latest visual correction separates the endpoint arrowheads in both panels while retaining the crossing configuration and height order. This is a working figure and requires independent mathematical review before publication.
+
+**Lemma 5.1 (Local preservation under Move III).** An admissible type-III move preserves link type.
 
 **Proof.** Choose a ball \(B\) containing the three involved segments and no other part of the link. The initial spatial configuration can be continuously deformed to the final configuration by moving the designated branch, without allowing intersections among the spatial branches. The triple crossing occurs only in the critical projection; it is not a triple point of the link in \(\mathbb R^3\). The deformation is relative to the boundary of the ball and, extended by the identity outside the ball, defines an ambient isotopy. \(\square\)
 
@@ -80,7 +84,7 @@ These conditions explain why crossing data cannot be omitted.
 
 The converse is the global part of the Reidemeister theorem. It does not follow from the three local lemmas: one must show that an ambient isotopy can be put in general position with respect to the projection, so that the resulting movie of diagrams passes through only finitely many local events of types I, II, and III.
 
-## Figure plan (not yet approved)\n\nA dedicated working vector figure for type I is now available at diagramas/reidemeister-I.svg. It shows the simple arc, the one-crossing curl, the over/under convention, and a reversible local arrow. It is not yet approved: the spatial realization, both curl-sign variants, caption, and alternative text require independent mathematical review. Types II and III still require dedicated figures with complete height data. The combined SVG remains an unapproved overview.\n\n## 8. Comparison Table
+## 8. Comparison Table
 
 | Move | Local configuration | Change in crossing count | Event in a generic movie |
 |---|---|---:|---|

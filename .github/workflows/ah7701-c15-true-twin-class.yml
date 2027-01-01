@@ -1,0 +1,19 @@
+name: AH.7.701-C15 true-twin class
+on:
+  push:
+    branches: [main]
+    paths:
+      - "verificadores/ah7701_c15_true_twin_class.py"
+      - ".github/workflows/ah7701-c15-true-twin-class.yml"
+      - "verificadores/ah7676_c15_independent_cramer_adjacency_audit.py"
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify true-twin class
+        run: python verificadores/ah7701_c15_true_twin_class.py

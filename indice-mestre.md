@@ -537,3 +537,6 @@
 
 
 - **AH.7.742-C15** — ação do normalizador: \([N(B_v),N(B_v)]\cong C_2^2\), central; \(Z(N(B_v))=Z(Q_k)\), \(N(B_v)/Z\cong C_2^3\). CI dedicada pendente.
+
+- **AH.7.741-C15** — normalizadores dos maximais: `N(B_v)/B_v ≅ C2²`, índice `2^(2k−2)`. CI `53124269685` aprovada.
+- **AH.7.742-C15** — ação do normalizador e comutadores: derivado central `C2²`, centro `Z(Q_k)`, quociente por esse centro `C2³`. CI `53124357446` aprovada.

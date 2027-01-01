@@ -1,7 +1,7 @@
 # AH.7.631-C15 — invariância do grafo de candidatos sob uma família ampliada de GL(4,Q)
 
 **Data:** 01/01/2027  
-**Estado:** implementação registrada; aguardando CI.
+**Estado:** homologada computacionalmente após CI aprovada (run `53075105182`, job `164351470465`).
 
 ## Questão
 
@@ -22,5 +22,5 @@ As transformações atuam somente nos vetores tangentes, mantendo fixos os rótu
 ## Classificação
 
 **Demonstrável algebricamente:** preservação da proporcionalidade e do sinal do fator por qualquer transformação linear invertível do mesmo espaço vetorial.
-**Em verificação computacional:** igualdade exata das assinaturas dos grafos para a família racional explícita.
+**Verificado computacionalmente:** igualdade exata das assinaturas dos grafos para a família racional explícita; 3 modelos, 9.024 germes e 21 comparações modelo-mapa (CI `53075105182`).
 **Em aberto:** compatibilidade com transformações induzidas no quociente e com a estrutura topológica global.

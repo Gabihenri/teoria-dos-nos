@@ -595,4 +595,4 @@
 - **AH.7.788-C15** — gerador explícito do núcleo: (ba)³, a=(2 3)∈A\V₄, b=(1 2)∈B\V₄; CI pendente.
 - **Auditoria AH.7.734-C15** — CI `53132800493` aprovada; a execução anterior `53123518903` falhou.
 - **AH.7.760-C15** — redução estrutural sem workflow/CI própria; não homologada por CI.
-- **AH.7.789-C15** — levantamentos integrais nos modelos auxiliares; CI `53134667625` aprovada; cubo canônico é twist não trivial em H e a amostra de C0 altera o defeito; cisão global permanece aberta.
+- **AH.7.789-C15** — levantamentos integrais nos modelos auxiliares; CI `53135206283` aprovada; cubo canônico é twist não trivial em H e a amostra de C0 altera o defeito; cisão global permanece aberta.

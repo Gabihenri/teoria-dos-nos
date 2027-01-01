@@ -13,7 +13,7 @@ V=list(product(range(2),repeat=3))
 def affine_pair(p):
     pts=((0,0),(1,0),(0,1),(1,1))
     q=pts[p[0]]; f1=pts[p[1]]; f2=pts[p[2]]
-    P=((f1[0]^q[0],f2[0]^q[0]),(f1[1]^q[1],f2[1]^1^q[1]))
+    P=((f1[0]^q[0],f2[0]^q[0]),(f1[1]^q[1],f2[1]^q[1]))
     A=((P[0][0],P[0][1],q[0]),(P[1][0],P[1][1],q[1]),(0,0,1))
     return A,P
 def compose(L,R): return lambda x:L(R(x))

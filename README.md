@@ -595,3 +595,6 @@ Pesquisa C15: AH.7.702 homologada por CI — quociente pelas três classes de g�
 
 
 Pesquisa C15: AH.7.703 homologada por CI — grupo de automorfismos bipartição-preservante do quociente de ordem 2, com quatro órbitas de vértices e quatro de arestas.
+
+
+Pesquisa C15: AH.7.704 homologada por CI — o quociente possui exatamente 15 árvores geradoras, pelo cofator laplaciano calculado com Bareiss.

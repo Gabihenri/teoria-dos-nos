@@ -476,3 +476,5 @@
 - **AH.7.721-C15** — ação da involução nas 15 árvores: nove órbitas (3 unitárias, 6 duplas); estabilizadores de ordem 2 em três árvores e triviais nas outras doze. Quatro classes de assinatura de maximizadores. CI 53117678410 aprovada. Diário: `diario_de_pesquisa/etapa-583cz3ah7-721-c15-orbitas-estabilizadores-maximizadores-2027-01-01.md`.
 
 - **AH.7.722-C15** — subgrafo das arestas de carga máxima: K2 em 9 árvores e caminho P3 em 6; conexo e acíclico em todos os casos. CI 53117893364 aprovada. Diário: `diario_de_pesquisa/etapa-583cz3ah7-722-c15-subgrafo-arestas-carga-maxima-2027-01-01.md`.
+
+- **AH.7.723-C15** — simetrias internas dos subgrafos maximizadores: grupo de ordem 2 em todas as nove órbitas; oito árvores K2 (9,6), uma K2 (9,7) e seis P3 (8,8). CI 53118134417 aprovada. Diário: `diario_de_pesquisa/etapa-583cz3ah7-723-c15-simetrias-internas-subgrafos-maximizadores-2027-01-01.md`.

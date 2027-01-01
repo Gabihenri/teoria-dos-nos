@@ -1,0 +1,21 @@
+name: Verify AH.7.609-C15 lift-compatible concatenation
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'verificadores/ah7609_c15_lift_compatible_concatenation.py'
+      - 'verificadores/ah7583_c15_torus_edge_quotient.py'
+      - '.github/workflows/ah7609-c15-lift-compatible-concatenation.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  lift-compatible-concatenation:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Classify exact lift-compatible endpoint germs
+        run: python verificadores/ah7609_c15_lift_compatible_concatenation.py

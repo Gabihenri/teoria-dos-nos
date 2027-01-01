@@ -87,4 +87,4 @@ Verificador: \`verificadores/ah7568_c15_h2_bar_pairing.py\`.
 
 ## Homologação
 
-Pendente da CI AH.568. A homologação computacional depende da aprovação do pareamento, das coordenadas de cup e das identidades de Bockstein.
+**Homologada computacionalmente:** CI `53065195684`, job `164319451651`, concluída com `success` no commit `ee46f9ff2f035b34a28f2705d2031d2e5e2223eb`. O log confirma: posto do pareamento bar 6/4/4; coordenadas de (x_1\smile x_2) iguais a ([b_3]+[b_1]), (0), (0); classes (Sq^1) adicionais ([b_0],[b_1]) em M1 e ([b_3]) em M2/M3; avaliações Tor ((0,1),(0),(0)). A mesma CI executou com sucesso as regressões corrigidas AH.471, AH.474, AH.502 e AH.511.

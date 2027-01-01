@@ -7,6 +7,8 @@ ROOT=Path(__file__).resolve().parents[1]
 SRC=ROOT/"verificadores"/"tn_v_008_event_classification.py"
 spec=importlib.util.spec_from_file_location("ah837",SRC)
 ah=importlib.util.module_from_spec(spec);spec.loader.exec_module(ah)
+incspec=importlib.util.spec_from_file_location("ah839",ROOT/"verificadores"/"tn_v_008_finite_segment_incidence.py")
+inc=importlib.util.module_from_spec(incspec);incspec.loader.exec_module(inc)
 def main():
  s=ah.states();records=[]
  for an,bn in (("A","B"),("A","C"),("B","C")):
@@ -28,8 +30,7 @@ def main():
              (2,"A0",a0[i],a1[i],(b0[j],b0[j+1]),(b1[j],b1[j+1])),
              (3,"A1",a0[i+1],a1[i+1],(b0[j],b0[j+1]),(b1[j],b1[j+1])))
       for ix,label,p0,p1,q0,q1 in tests:
-       if sg[ix]==0 and all(ah.sign_at_root(p,iv,ah.poly((p0[c][0]-q0[0][c],(p1[c]-p0[c])-(q1[0][c]-q0[0][c]),0)).mul(
-         ah.poly((p0[c][0]-q0[1][c],(p1[c]-p0[c])-(q1[1][c]-q0[1][c]),0))))<=0 for c in (0,1)):
+       if sg[ix]==0 and inc.point_on_segment_at_root(p0,p1,q0,q1,p,iv):
         endpoint_hits.append(label)
       if proper:kind="proper-intersection"
       elif endpoint_hits:kind="endpoint-contact"

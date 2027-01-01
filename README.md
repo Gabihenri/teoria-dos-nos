@@ -398,3 +398,5 @@ O quociente \(W_i=H^1(F_2)/\operatorname{im}H^1(\mathbb Z)\) é útil para conta
 **AH.7.580-C15 (01/01/2027):** construído um arranjo periódico racional de hiperplanos que contém a família coordenada e sua imagem afim, sendo invariante sob (f(x)=Hx+a/2). O verificador confirma as identidades e a invariância das classes de hiperplanos. Ainda não enumera células nem matrizes de fronteira. CI pendente.
 
 **AH.7.581-C15 (01/01/2027):** enumeração exata do 0-esqueleto do arranjo toroidal invariante. Foram obtidos 192 vértices racionais em M1, 96 em M2 e 128 em M3; a involução afim permuta os vértices. A CI está pendente. A enumeração de arestas e faces ainda não foi realizada.
+
+**AH.7.582-C15 (01/01/2027):** implementada enumeração racional dos estratos unidimensionais no cubo fundamental, por interseções de triplas de hiperplanos e cortes ordenados. A CI está pendente; os segmentos ainda não foram colados no toro.

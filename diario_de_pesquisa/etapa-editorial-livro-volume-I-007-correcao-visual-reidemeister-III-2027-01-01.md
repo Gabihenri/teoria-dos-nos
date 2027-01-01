@@ -43,3 +43,14 @@ Os testes automatizados verificam coordenadas declaradas, existência e metadado
 ## 5. Pesquisa
 
 A prioridade permanece no livro. A pesquisa de Teoria dos Nós continua preservada; a identificação da colagem C15 e Wh(C15) permanece em aberto.
+
+## 6. Homologação e publicação
+
+- CI editorial run **53167613237**, job **164642129706**, etapa “Verify editorial dossier”: sucesso.
+- GitHub Pages run **53167613462**, job **164642130950**: sucesso; construção, testes de páginas, validação das coordenadas corrigidas do TN-V-008, artefato e publicação concluídos.
+- A tentativa de abrir diretamente a URL pública do SVG nesta sessão retornou erro interno de acesso. Assim, a publicação é confirmada pelo workflow e seus testes, mas não afirmo inspeção visual independente pós-correção.
+- A correção de layout não altera os pontos de cruzamento declarados. A aprovação matemática continua pendente.
+
+## 7. Confirmação do autor sobre TN-V-007
+
+O autor confirmou que abriu a URL pública do Reidemeister II corrigido e verificou diretamente que o rótulo Before está livre e os extremos direitos estão separados. O inventário foi atualizado para registrar essa confirmação. TN-V-007 continua pendente de revisão matemática independente, embora a correção visual esteja validada.

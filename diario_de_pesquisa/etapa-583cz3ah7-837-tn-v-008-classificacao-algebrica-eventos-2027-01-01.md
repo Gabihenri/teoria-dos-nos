@@ -34,3 +34,8 @@ AH.838: agrupar eventos simultâneos por igualdade algébrica exata, reconstruir
 ## Retificação metodológica após CI — 01/01/2027
 
 A CI `53192304982` terminou com sucesso e classificou 214 registros de raízes. A inspeção do próprio critério revelou uma ressalva essencial: como cada registro é construído a partir da raiz de um dos quatro determinantes, esse determinante necessariamente zera no instante considerado. Logo, a presença de um zero não prova contato colinear ou tangência dos segmentos finitos. O rótulo foi corrigido para `orientation-zero-event-needs-finite-segment-test`. A saída da CI anterior não deve ser interpretada como 214 contatos geométricos. A classificação de incidência efetiva permanece pendente e será tratada na AH.839.
+
+
+## 6. CI da retificação confirmada — 01/01/2027
+
+A execução `53192620454` (run #3) terminou com **success**. Foram reclassificados 214 registros, todos rotulados `orientation-zero-event-needs-finite-segment-test`. O resultado confirma a retificação metodológica: raízes de determinantes são eventos candidatos, não contatos geométricos automaticamente.

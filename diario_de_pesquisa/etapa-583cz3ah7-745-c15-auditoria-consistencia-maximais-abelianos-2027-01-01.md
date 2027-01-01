@@ -1,7 +1,7 @@
 # AH.7.745-C15 — auditoria de consistência das etapas AH.738–AH.739
 
 **Data:** 2027-01-01  
-**Estado:** correção documental consolidada; CI dedicada pendente.
+**Estado:** homologada por CI dedicada (run `53124640496`; job `verify` e etapa de verificação concluídos com sucesso).
 
 A auditoria identificou que o capítulo 30 ainda continha, nas seções
 30.244–30.245, frases antigas incompatíveis com a errata já registrada.

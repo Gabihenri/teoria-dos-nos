@@ -1,0 +1,17 @@
+name: AH.7.738-C15 maximal abelian subgroups
+on:
+  push:
+    paths:
+      - 'verificadores/ah7738_c15_maximal_abelian_subgroups.py'
+      - '.github/workflows/ah7738-c15-maximal-abelian-subgroups.yml'
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Verify maximal abelian subgroup structure
+        run: python verificadores/ah7738_c15_maximal_abelian_subgroups.py

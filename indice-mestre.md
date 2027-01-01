@@ -581,3 +581,4 @@
 - **AH.7.774-C15** — cohomologia do módulo residual completo: Hⁿ(S₃,R) ≅ F₂ para todo n≥0, contribuição apenas da reta trivial; CI `53129547762` homologada.
 - **AH.7.775-C15** — duas classes em H²(S₃,F₂): extensão cindida C₂×S₃ e pullback não cindido C₃ ⋊ C₄; CI pendente.
 - **AH.7.776-C15** — H²(S₃,R) ≅ F₂: duas classes de extensões, uma cindida (ordem 24) e outra não cindida (ordem 48); CI pendente.
+- **AH.7.777-C15** — classe não nula detectada em cada C₂ de reflexão e nula em C₃; CI pendente.

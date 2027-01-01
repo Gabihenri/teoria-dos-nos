@@ -1741,3 +1741,9 @@ A coincidência do valor 3 com a conectividade por vértices não identifica os 
 A auditoria confirmou que o único corte mínimo de três arestas em cada componente não trivial é exatamente a estrela de um vértice de grau 3. No grafo transportado, a remoção isola o vértice de chave `((0,1,0,2),0)), deixando os outros 9 vértices conectados. No padrão, isola `((1,-1/3,2/3,-2/3),-2)), deixando os outros 22 conectados. As três chaves de vizinhos e as arestas exatas constam no log da CI [53099422558](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/53099422558), aprovada.
 
 Assim, a conectividade por arestas 3 é realizada por uma estrela local em ambos os grafos. O achado permanece combinatório e não resolve equivalência topológica nem a classe de Whitehead. Ver [registro AH.7.685-C15](../diario_de_pesquisa/etapa-583cz3ah7-685-c15-vizinhanca-vertice-isolado-2027-01-01.md).
+
+## 30.192 — AH.7.686-C15: relação entre cortes mínimos
+
+A CI [53100070476](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/53100070476) certificou conectividade mínima 3 por vértices e por arestas, com um único corte de cada tipo em ambos os grafos. O vértice isolado pelo corte de arestas não pertence ao separador mínimo por vértices; entretanto, o separador coincide exatamente com os três vizinhos desse vértice. A igualdade decorre da inclusão certificada e da cardinalidade 3 de ambos os conjuntos.
+
+O resultado é uma relação combinatória entre cortes dos grafos finitos, sem implicação topológica global. Ver [registro AH.7.686-C15](../diario_de_pesquisa/etapa-583cz3ah7-686-c15-relacao-cortes-vertices-arestas-2027-01-01.md).

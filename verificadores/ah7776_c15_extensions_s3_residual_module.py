@@ -35,7 +35,7 @@ def m0(x,y):
     v,g,z=x; w,h,q=y
     return (vadd(v,mv(rho[g],w)),smul(g,h),(z+q)%2)
 id0=(zero,one,0)
-assert len(E0)==24
+assert len(E0)==48
 assert all(m0(m0(x,y),z)==m0(x,m0(y,z)) for x,y,z in product(E0,repeat=3))
 assert all(m0(id0,x)==x and m0(x,id0)==x for x in E0)
 assert all(any(m0(x,y)==id0 and m0(y,x)==id0 for y in E0) for x in E0)
@@ -75,7 +75,8 @@ assert all(m1(central,x)==m1(x,central) for x in E1)
 for g in S3:
     lift=(zero,g,g[1])
     for b in basis:
-        conjugate=m1(m1(lift,b), (zero, g, (-g[1])%4))
+        gi=((-1)**g[1]*(-g[0])%3,g[1])
+        conjugate=m1(m1(lift,b), (zero, gi, (-g[1])%4))
         expected=(mv(rho[g],b[0]),one,0)
         assert conjugate==expected
 

@@ -373,4 +373,4 @@ O quociente \(W_i=H^1(F_2)/\operatorname{im}H^1(\mathbb Z)\) é útil para conta
 
 **AH.7.568-C15 (01/01/2027):** o pareamento entre a base de \(H^2\) por extensões centrais e ciclos bar globais tem posto completo 6/4/4. As coordenadas de \(x_1\smile x_2\) são \([b_3]+[b_1]\) em M1 e zero em M2/M3; \(Sq^1\) das classes adicionais de \(H^1(\mathbb F_2)\) identifica as reduções das classes torsionais de \(H^2(\mathbb Z)\). Corrige a imagem da norma no cálculo de AH.471. Homologada por CI `53065195684`.
 
-**AH.7.569-C15 (01/01/2027):** tabela completa de \(H^1(M_i;\mathbb F_2)\otimes H^1(M_i;\mathbb F_2)\to H^2(M_i;\mathbb F_2)\). Em M1, o produto das duas classes adicionais é \(u_1u_2=[c_{01}]\ne0\), e a imagem cup tem dimensão 6 (todo \(H^2\)); em M2/M3 a imagem tem dimensão 2. CI específica pendente.
+**AH.7.569-C15 (01/01/2027):** tabela completa de \(H^1(M_i;\mathbb F_2)\otimes H^1(M_i;\mathbb F_2)\to H^2(M_i;\mathbb F_2)\). Em M1, o produto das duas classes adicionais é \(u_1u_2=[c_{01}]\ne0\), e a imagem cup tem dimensão 6 (todo \(H^2\)); em M2/M3 a imagem tem dimensão 2. homologada por CI `53065582941`.

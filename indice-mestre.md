@@ -1,3 +1,4 @@
+- [Etapa AH.7.563-C15 — recomputação dos padrões de estabilizadores com kernel corrigido — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-563-c15-recomputacao-padroes-estabilizadores-kernel-corrigido-2026-12-31.md).
 - [Etapa AH.7.562-C15 — correção do termo central de ordenação no transporte M2–M3 — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-562-c15-correcao-termo-central-ordenacao-transporte-m2-m3-2026-12-31.md).
 - [Etapa AH.7.561-C15 — regressão consolidada da naturalidade M2–M3 — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-561-c15-regressao-consolidada-naturalidade-m2-m3-2026-12-31.md).
 - [Etapa AH.7.560-C15 — transporte integral bidirecional M2–M3 — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-560-c15-transporte-integral-bidirecional-m2-m3-2026-12-31.md) — certifica separadamente a equivalência em \(GL(4,\mathbb Z)\) e o transporte da base-kernel.

@@ -563,3 +563,4 @@
 - **AH.7.757-C15** — fator de extensão calculado em modelo finito de classe 2; defeitos da seção canônica não decidem cisão. CI pendente.
 - **AH.7.758-C15** — critério de cobordo para levantamentos individuais; não decide a existência de seção global. CI pendente.
 - **AH.7.759-C15** — equações de composição e teste de compatibilidade par a par para a seção global; cisão ainda não decidida. CI pendente.
+- **AH.7.760-C15** — decomposição da obstrução de cisão em extensão quociente por H e obstrução residual em H; conclusão ainda aberta.

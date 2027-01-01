@@ -577,5 +577,5 @@
 - **AH.7.770-C15** — fatoração da ação residual: S₄/V₄ ≅ S₃; representação em R inflada do quociente; CI `53128818032` homologada.
 - **AH.7.771-C15** — Hom_{S₃}(V₄,R) ≅ F₂: somente mapa nulo e identificação com o plano natural; CI `53128966689` homologada.
 - **AH.7.772-C15** — complementos da extensão finita S₄ por V₄: enumeração de complementos e ação conjugada de V₄; CI pendente.
-- **AH.7.773-C15** — Hⁿ(S₃,V_nat)=0 para todo n≥0, por LHS e ação sem fixos de C₃; CI pendente.
+- **AH.7.773-C15** — Hⁿ(S₃,V_nat)=0 para todo n≥0, por LHS e ação sem fixos de C₃; CI `53129404788` homologada.
 - **AH.7.774-C15** — cohomologia do módulo residual completo: Hⁿ(S₃,R) ≅ F₂ para todo n≥0, contribuição apenas da reta trivial; CI pendente.

@@ -14,12 +14,12 @@ A CI histórica `53150165543` foi consultada diretamente. O job `verify` termino
 
 ## Correção de escopo
 
-A formulação que inclui correções lineares independentes foi tratada na AH.7.822, com sistema afim sobre \\(\mathbb F_2\\) e verificação simultânea das relações das apresentações finitas. A conclusão de existência de seções nos quocientes finitos estudados pertence à AH.7.822, não à busca quadrática restrita da AH.7.821.
+A formulação que inclui correções lineares independentes foi tratada na AH.7.822, com sistema afim sobre \(\mathbb F_2\) e verificação simultânea das relações das apresentações finitas. A conclusão de existência de seções nos quocientes finitos estudados pertence à AH.7.822, não à busca quadrática restrita da AH.7.821.
 
 ## Limites
 
 - Não se conclui cisão da extensão integral total.
 - Não se identifica M2/M3 com a colagem topológica original C15.
-- Não se conclui nada sobre a determinação de \\(Wh(C_{15})\\).
+- Não se conclui nada sobre a determinação de \(Wh(C_{15})\).
 
 A seção 30.326 preserva a tentativa e a correção de escopo; esta nota apenas torna o registro histórico localizável.

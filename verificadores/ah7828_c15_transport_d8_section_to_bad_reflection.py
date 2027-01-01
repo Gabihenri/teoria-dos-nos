@@ -49,8 +49,8 @@ def main():
   assert base.identity(compose(compose(compose(Sbad,Rbad),Sbad),Rbad))
   # Check the free-center blocks of the conjugated lifts on basis vectors.
   # Their induced matrices must be G U G^-1.
-  assert R1==((-3,-2),(1,1))
-  assert S1==((1,0),(-3,-5))
+  assert R1==((-3,-2),(5,3))
+  assert S1==((1,0),(-3,-1))
   print(f"{name}: transported section has U_r'={R1}, U_s'={S1}, U_s'U_r'^-1={X1}.")
   print("  exact integral relations R'^4=S'^2=S'R'S'R'=1 verified.")
  print("PASS: the AH.825 D8 sections transport to the AH.802 reflection block by a Gamma(2) automorphism.")

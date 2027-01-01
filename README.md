@@ -865,3 +865,6 @@ Nos casos não triviais, a ação em C₀/Γ(2) tem núcleo V₄ e imagem S₃, 
 
 
 **AH.7.846 — CI aprovada (`53194068459`):** os 108 clusters de instantes algébricos envolvem, cada um, apenas um tipo de par de fios. O resultado descreve o ledger de determinantes, não certifica ausência de incidências geométricas globais nem isotopia.
+
+
+**AH.7.847 — reconciliação global/segmentos finitos TN-V-008:** reexecuta o ledger de instantes globais e a auditoria de interseções finitas. A etapa verifica concordância dos certificados existentes, sem alegar exaustividade ou isotopia. CI pendente.

@@ -42,7 +42,7 @@
 
 O conteúdo existente foi publicado no repositório e no portal científico sob licenças declaradas no próprio projeto. Antes de qualquer submissão, a editora deverá ser informada dessa disponibilidade pública e da licença CC BY 4.0. Não se presume que o contrato editorial aceitará exclusividade, cessão ou licenciamento incompatível com direitos já concedidos.
 
-A pesquisa AH permanece em frente científica independente. Em particular, a identificação da colagem geométrica original C15 com os modelos algébricos auxiliares e a questão da torção de Whitehead associada a C15 continuam em aberto. Resultados de cálculos em anéis ou grupos auxiliares não serão apresentados como resolução topológica da colagem.
+A pesquisa AH permanece em frente científica independente. Em particular, a identificação da colagem geométrica original C15 com os modelos algébricos auxiliares e a questão de Whitehead torsion Wh(C15) associada à colagem original continua em aberto. Resultados de cálculos em anéis ou grupos auxiliares não serão apresentados como resolução topológica da colagem.
 
 ## Editoria e fontes oficiais
 

@@ -1285,3 +1285,10 @@ Detalhes: [AH.7.557-C15](../../diario_de_pesquisa/etapa-583cz3ah7-557-c15-recomp
 A base saturada corrigida de M3 é a imagem pela matriz unimodular \(P\) da base de M2. AH.558 testa se o transporte de AH.553 preserva exatamente os subgrupos coordenados de \(\mathbb F_2^2\), e não apenas suas cardinalidades. A conclusão permanece restrita ao ansatz finito de classe dois.
 
 Detalhes: [AH.7.558-C15](../../diario_de_pesquisa/etapa-583cz3ah7-558-c15-covariancia-estabilizadores-transporte-m2-m3-2026-12-31.md).
+
+
+## 30.126 — AH.7.559-C15: auditoria integrada do transporte M2–M3
+
+A falha histórica da CI AH.554 ocorreu em uma revisão anterior à correção de AH.553. AH.559 reexecuta a cadeia de transporte, mudança de seção, levantamento central, base integral e estabilizadores usando as versões atuais dos verificadores. A homologação depende da CI integrada.
+
+Detalhes: [AH.7.559-C15](../../diario_de_pesquisa/etapa-583cz3ah7-559-c15-auditoria-integrada-transporte-m2-m3-2026-12-31.md).

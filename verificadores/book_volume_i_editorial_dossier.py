@@ -36,7 +36,8 @@ ch4_en = ROOT / "manuscrito" / "en" / "ch04-reidemeister-moves-draft.md"
 assert ch4_en.is_file() and ch4_en.stat().st_size > 5000, "missing English working translation of chapter 4"
 assert "working english translation" in ch4_en.read_text(encoding="utf-8").lower(), "English draft must be labelled as unreviewed"
 
-visuals = (BOOK / "visual-inventory.md").read_text(encoding="utf-8")\nassert "não aprovado para publicação" in visuals.lower(), "Reidemeister SVG must remain marked not approved until reviewed"
+visuals = (BOOK / "visual-inventory.md").read_text(encoding="utf-8")
+assert "não aprovado para publicação" in visuals.lower(), "Reidemeister SVG must remain marked not approved until reviewed"
 for path in [
     "diagramas/reidemeister-moves.svg",
     "diagramas/unknot-reidemeister-I.svg",
@@ -66,7 +67,7 @@ assert "Frente editorial prioritária — Livro, Volume I" in master
 
 print("PASS: 8 editorial dossier files exist and are non-empty, including the chapter 1–6 audit.")
 print("PASS: chapter 4 English working translation exists and is explicitly marked unreviewed.")
-print("PASS: 32 current chapter documents verified; chapter map and proposal cover 1–43.")
-print("PASS: 5 known SVG assets exist and contain title/description metadata.")
+print("PASS: current chapter documents verified; chapter map and proposal cover 1–43.")
+print("PASS: five known SVG assets exist; Reidemeister SVG remains explicitly unapproved.")
 print("PASS: MkDocs navigation, Pages deployment checks, README and master index include the book dossier.")
 print("LIMIT: checks are structural only; they do not validate mathematical correctness, translation quality, publisher acceptance, rights clearance or external peer review.")

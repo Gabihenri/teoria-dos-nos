@@ -4270,3 +4270,43 @@ dependentes AH.803–AH.806. Wh(C15) e a identificação
 topológica com a colagem original permanecem em aberto.
 
 Diário: diario_de_pesquisa/etapa-583cz3ah7-824-c15-auditoria-relacoes-d8-fibra-reflexao-2027-01-01.md.
+
+### 30.329 — AH.7.825-C15: testemunhas integrais explícitas para D8
+
+Foram extraídas testemunhas explícitas para os casos
+M2/M3, k=1. Em M2:
+\[
+U_r=\begin{pmatrix}-1&-2\\1&1\end{pmatrix},\
+\tau_r=(0,0,1,0,0,0),\quad
+U_s=\begin{pmatrix}-1&0\\1&1\end{pmatrix},\
+\tau_s=(0,0,1,0,0,0).
+\]
+Em M3, as mesmas matrizes U_r,U_s, com
+\[
+\tau_r=(0,0,0,1,0,0),\quad
+\tau_s=(0,1,0,0,0,1).
+\]
+Em ambos os modelos, os levantamentos integrais
+satisfazem exatamente R⁴=S²=SRSR=1. CI 53153103918
+aprovada; job 164596544386 e etapa de verificação
+concluídos com sucesso.
+
+A AH.824 havia descartado apenas a fibra específica
+AH.802, que não satisfazia as relações individuais.
+As testemunhas desta etapa usam outros blocos livres,
+portanto não há contradição.
+
+**Síntese da cisão nos modelos auxiliares:** AH.790
+construiu seções integrais S4 para M1, k=1,…,8 e
+M2/M3, k=2,…,8; AH.825 constrói seções D8 para M2/M3,
+k=1. Assim, a extensão integral de automorfismos cinde
+em todos os modelos M1–M3 e níveis k=1,…,8 efetivamente
+codificados e cobertos por esses verificadores.
+
+**Limite:** isso não identifica os grupos auxiliares
+com o grupo da colagem topológica original C15. Não
+determina Wh(C15) nem resolve a classe de Whitehead
+do problema topológico original. A contagem global de
+todas as seções também permanece não classificada.
+
+Diário: diario_de_pesquisa/etapa-583cz3ah7-825-c15-testemunhas-explicitas-secao-d8-2027-01-01.md.

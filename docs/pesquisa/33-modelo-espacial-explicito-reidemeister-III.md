@@ -275,7 +275,7 @@ Verificador: `verificadores/tn_v_008_uniform_spatial_separation.py`. Diário: [A
 
 ## 33.25. AH.882 — identificação ambiente dos diagramas extremos do SVG
 
-A AH.882 fornece uma ponte que não exige um mapa planar comum para os três fios. Um mapa PL preservador de orientação leva o disco retangular que contém os representantes PL extremos da forma normal ao disco comum de AH.833, preservando exatamente os seis extremos marcados. A CI `53216484984` verifica os 18 triângulos de leque, as razões de determinantes positivas, os cruzamentos algébricos e a correspondência dos extremos.
+A AH.882 fornece uma ponte que não exige um mapa planar comum para os três fios. Um mapa PL preservador de orientação leva o disco retangular que contém os representantes PL extremos da forma normal ao disco comum de AH.833, preservando exatamente os seis extremos marcados. A CI `53217136637` verifica os 18 triângulos de leque, as razões de determinantes positivas, os cruzamentos algébricos e a correspondência dos extremos.
 
 Depois do transporte, cada arco do painel SVG e o arco-alvo correspondente são arcos PL próprios do mesmo disco, com os mesmos extremos. O teorema PL de isotopia de arcos no disco fornece, para cada fio, uma isotopia fixa na fronteira. Como os fios são levantados em três níveis distintos, as isotopias podem ser estendidas em faixas verticais disjuntas e combinadas numa isotopia ambiente do tangle que fixa a fronteira do cilindro e os seis extremos. A transformação varia com a altura, razão pela qual não contradiz a obstrução planar AH.861.
 
@@ -290,7 +290,7 @@ A AH.883 compõe a ponte de extremos AH.882 com a isotopia ambiente da forma nor
 
 `F_t(x,y,z)=(x,y+t(1-4x²)(z-1)(z-2)/2,z)`
 
-possui jacobiano 1, inversa explícita e fixa os seis extremos. A CI `53216800952` verifica que, para `t=±1/4`, os dois cruzamentos de C na forma corrigida coincidem com os marcos algébricos do representante PL AH.871, e que o arco analítico é simples e tem os mesmos extremos. A isotopia de arcos no disco relaciona o representante PL ao arco analítico; como os fios têm alturas distintas, as isotopias podem ser estendidas em faixas disjuntas.
+possui jacobiano 1, inversa explícita e fixa os seis extremos. A CI `53217136631` verifica que, para `t=±1/4`, os dois cruzamentos de C na forma corrigida coincidem com os marcos algébricos do representante PL AH.871, e que o arco analítico é simples e tem os mesmos extremos. A isotopia de arcos no disco relaciona o representante PL ao arco analítico; como os fios têm alturas distintas, as isotopias podem ser estendidas em faixas disjuntas.
 
 Obtém-se a fatoração SVG Before → normal-form PL Before → normal-form corrigida Before → normal-form corrigida After → normal-form PL After → SVG After. A composição é uma isotopia ambiente relativa aos seis extremos, através da forma normal corrigida. O resultado não é uma conjugação ponto a ponto nem uma fórmula única explícita para a isotopia composta; a ponte de arcos é garantida pelo teorema PL.
 

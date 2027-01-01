@@ -1,0 +1,18 @@
+name: AH.7.713-C15 eccentricity and center profiles
+on:
+  push:
+    branches: [main]
+    paths:
+      - "verificadores/ah7713_c15_eccentricity_profiles.py"
+      - ".github/workflows/ah7713-c15-eccentricity-profiles.yml"
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify eccentricity and center profiles
+        run: python verificadores/ah7713_c15_eccentricity_profiles.py

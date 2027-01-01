@@ -1546,3 +1546,8 @@ Os germes tangentes exteriores dos segmentos são reduzidos a vetores inteiros p
 ## 30.155. Assinaturas de incidência nos extremos (AH.7.588-C15)
 
 Para cada classe de extremo, registram-se as famílias de hiperplanos incidentes e calcula-se o posto racional das normais. Posto pelo menos quatro identifica candidatos a vértices genuínos, sem equivaler a uma classificação CW completa. A invariância afim das classes de extremos é testada. CI pendente.
+
+
+## 30.156. Compatibilidade entre incidência e germes tangentes (AH.7.589-C15)
+
+Cruza-se cada germe tangente com as normais dos hiperplanos ativos que o anulam. O posto racional fornece um teste local de compatibilidade, sem demonstrar maximalidade de arestas nem estrutura CW completa. CI pendente.

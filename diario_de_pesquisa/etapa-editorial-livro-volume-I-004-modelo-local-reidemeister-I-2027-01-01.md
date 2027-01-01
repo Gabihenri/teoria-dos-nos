@@ -15,7 +15,7 @@ Iniciar a substituição do SVG combinado por modelos locais individuais, começ
 - ID do inventário: TN-V-006
 - Formato: SVG vetorial, 1200×520
 - Dois painéis: arco simples sem cruzamentos e arco com uma volta e um cruzamento.
-- O ramo horizontal é desenhado como sobrepassante; o ramo vertical da volta tem uma interrupção branca indicando o subpassante.
+- A figura representa uma única curva imersa com um ponto duplo transversal. O primeiro ramo diagonal é o sobrepassante; o segundo ramo diagonal tem uma interrupção branca indicando o subpassante.
 - Uma seta dupla indica que a operação local é reversível.
 - Foram adicionados legenda de trabalho e textos alternativos PT/EN ao inventário visual.
 

@@ -373,3 +373,6 @@
 
 
 - **AH.7.679-C15 — Número cromático exato dos grafos de adjacência:** homologada computacionalmente; `χ(G_t)=5` e `χ(G_s)=7`, com limites inferior e superior coincidentes e CI 53096680174 aprovada. [Registro](diario_de_pesquisa/etapa-583cz3ah7-679-c15-numero-cromatico-exato-2027-01-01.md).
+
+
+- **AH.7.680-C15 — Número de independência e conjuntos independentes máximos:** homologada computacionalmente; `α(G_t)=43` e `α(G_s)=15`, com exatamente um conjunto independente máximo em cada grafo. CI 53097100171 aprovada. [Registro](diario_de_pesquisa/etapa-583cz3ah7-680-c15-numero-independencia-conjuntos-maximos-2027-01-01.md).

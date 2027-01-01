@@ -352,3 +352,6 @@
 
 
 - [Etapa AH.7.652-C15 — estabilizador afim exato dos vértices comuns — 01/01/2027](diario_de_pesquisa/etapa-583cz3ah7-652-c15-estabilizador-afim-exato-vertices-comuns-2027-01-01.md) — enumeração exata por centroide e métrica de covariância: o estabilizador afim do conjunto finito de 67 vértices é trivial; sem conclusão sobre equivalência topológica global.
+
+
+- [Etapa AH.7.660-C15 — fingerprints de incidência e vizinhanças após deduplicação geométrica — 01/01/2027](diario_de_pesquisa/etapa-583cz3ah7-660-c15-fingerprints-vizinhanças-deduplicadas-2027-01-01.md) — os 67 vértices comuns têm fingerprints bilaterais unitários; após deduplicação, as classes de vizinhança completas dos hiperplanos têm histogramas transportado {1: 18, 38: 1} e padrão {1: 28, 8: 1}. Corrige a interpretação geométrica das etapas AH.653–AH.655; não classifica automorfismos completos nem equivalência topológica. CI 53084366824 aprovada.

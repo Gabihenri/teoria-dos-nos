@@ -1333,6 +1333,6 @@ Detalhes: [AH.7.564-C15](../../diario_de_pesquisa/etapa-583cz3ah7-564-c15-orbita
 
 A ação finita de mudança dos levantamentos é dada por \(b'=b+(I+H^T)u\) e \(q'=q+a^Tu\), com \(u\in\mathbb F_2^4\). Seu estabilizador em cada tupla é o núcleo do mapa linear \(\Delta_{H,a}(u)=((I+H^T)u,a^Tu)\). O cálculo exato dá dimensão 3 para M1 e dimensão 2 para M2 e M3. Assim, os tamanhos das órbitas são respectivamente 2, 4 e 4; combinados com as 128, 64 e 64 tuplas admissíveis, explicam as 64, 16 e 16 órbitas da AH.564.
 
-O resultado é uma classificação da ação de mudança de levantamento no ansatz finito implementado. Não identifica órbitas com classes de \(H^2\), não prova que o ansatz esgote as extensões centrais e não determina a torção de Whitehead. A CI específica AH.565 permanece necessária para homologação computacional.
+O resultado é uma classificação da ação de mudança de levantamento no ansatz finito implementado. Não identifica órbitas com classes de \(H^2\), não prova que o ansatz esgote as extensões centrais e não determina a torção de Whitehead. A CI `53063154828` aprovou o verificador exato; AH.565 está homologada computacionalmente no escopo finito.
 
 Detalhes: [AH.7.565-C15](../../diario_de_pesquisa/etapa-583cz3ah7-565-c15-nucleo-acao-gauge-2026-12-31.md).

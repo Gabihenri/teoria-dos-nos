@@ -1,0 +1,17 @@
+name: AH.7.730-C15 abstract non-isomorphism M1-M3
+on:
+  push:
+    paths:
+      - 'verificadores/ah7730_c15_abstract_nonisomorphism_m1_m3.py'
+      - '.github/workflows/ah7730-c15-abstract-nonisomorphism-m1-m3.yml'
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Verify Bieberbach extension and intertwiner obstruction
+        run: python verificadores/ah7730_c15_abstract_nonisomorphism_m1_m3.py

@@ -1,0 +1,20 @@
+name: Run AH.7.557-C15 recompute stabilizers
+on:
+  push:
+    branches: [main]
+    paths:
+      - "verificadores/ah7557_c15_recompute_stabilizers_saturated_kernel.py"
+      - ".github/workflows/verify-stage583cz3ah7-557-c15.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  recompute:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Recompute stabilizer patterns
+        run: python verificadores/ah7557_c15_recompute_stabilizers_saturated_kernel.py

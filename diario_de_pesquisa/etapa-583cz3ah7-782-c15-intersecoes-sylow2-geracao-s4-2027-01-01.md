@@ -8,7 +8,7 @@ Cada par distinto tem interseção exatamente V4, e qualquer par
 distinto gera S4. No quociente S4/V4≅S3, as imagens são dois
 subgrupos de reflexão distintos, que geram S3.
 
-A união dos três Sylow tem 20 elementos e não é subgrupo. Isso
+A união dos três Sylow tem 16 elementos e não é subgrupo. Isso
 evita uma interpretação incorreta de que as três restrições
 poderiam ser coladas apenas pela união dos seus elementos.
 O padrão de interseções indica que uma análise local-global

@@ -699,3 +699,7 @@ A prioridade imediata é preparar o Livro, Volume I de Teoria dos Nós. Dossiê 
 
 
 - **AH.7.831 — TN-V-008:** correspondência PL explícita entre discos abstratos com seis pontos marcados, preservando a ordem cíclica (R_B,R_A,R_C,L_B,L_A,L_C). O leque de seis triângulos tem determinantes positivos e define uma homeomorfia PL orientada. A realização dos discos nos extremos reais do SVG, a interpolação dos fios e a isotopia ambiente permanecem abertas. Verificador: `verificadores/tn_v_008_marked_boundary_pl_map.py`; diário AH.7.831.
+
+- **AH.7.839 — TN-V-008:** CI `53192749270` aprovada; 214 raízes testadas, zero incidências de extremo em segmento finito. Resultado limitado à classe testada.
+- **AH.7.840 — TN-V-008:** CI `53192885161` aprovada; grafo de incidências vazio, sem prova global de ausência de interseções.
+- **AH.7.841 — TN-V-008:** auditoria completa dos quatro sinais de orientação por raiz implementada; CI `53193050732` pendente. Não homologada.

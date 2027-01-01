@@ -129,8 +129,9 @@ def crossings(paths, pair):
             hit=segment_intersection(p,p2,q,q2)
             if hit is not None:
                 point,t,u=hit
-                if 0 < t < 1 and 0 < u < 1:
-                    found.append((point,i,j))
+                # Include endpoint hits: a crossing may coincide with a
+                # fan-subdivision vertex. Deduplicate by exact point below.
+                found.append((point,i,j))
     # Deduplicate a crossing represented at a shared polyline vertex.
     unique={}
     for point,i,j in found: unique[point]=(i,j)

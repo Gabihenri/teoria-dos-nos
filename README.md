@@ -426,3 +426,5 @@ O quociente \(W_i=H^1(F_2)/\operatorname{im}H^1(\mathbb Z)\) é útil para conta
 **AH.7.594-C15 (01/01/2027):** adicionada auditoria pareada de suportes de retas módulo translações inteiras, com comparação racional dos intervalos transladados; CI pendente.
 
 **AH.7.595-C15 (01/01/2027):** adicionada auditoria dos axiomas reflexivo, simétrico e transitivo para a equivalência de suportes transladados no conjunto finito enumerado; CI pendente.
+
+**AH.7.596-C15 (31/12/2026):** adicionada união exata dos intervalos racionais em cada classe de suporte transladado, registrando componentes e lacunas; CI pendente.

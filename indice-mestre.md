@@ -543,3 +543,6 @@
 
 
 - **AH.7.743-C15** — \(\operatorname{Inn}(N_v)\cong C_2^3\), deduzido de \(N_v/Z(N_v)\). CI dedicada pendente.
+
+
+- **AH.7.744-C15** — torção do centro \(C_2^2\) característica; quociente livre \(\mathbb Z^2\); parâmetros necessários de \(Aut(Z(N_v))\). CI dedicada pendente.

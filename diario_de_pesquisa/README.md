@@ -1446,3 +1446,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa AH.7.599-C15 — involutividade nos dados finitos de segmentos — 31/12/2026](etapa-583cz3ah7-599-c15-involutividade-segmentos-toro-2026-12-31.md) — teste exato de involutividade.
 
 - [Etapa AH.7.600-C15 — auditoria da cadeia de dependências — 01/01/2027](etapa-583cz3ah7-600-c15-auditoria-cadeia-dependencias-2027-01-01.md) — integridade sintática e caminhos locais AH.594–599.
+
+- [Etapa AH.7.601-C15 — independência da ordem de enumeração das classes de suporte — 01/01/2027](etapa-583cz3ah7-601-c15-independencia-ordem-classes-suporte-2027-01-01.md) — auditoria de classes sem dependência dos índices.

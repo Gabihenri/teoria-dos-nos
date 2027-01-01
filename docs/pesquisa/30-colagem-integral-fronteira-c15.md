@@ -2148,3 +2148,33 @@ fórmula geral segue da inclusão em base adaptada. Escopo: somente M1–M3;
 não identifica a colagem original C15 nem resolve \(Wh(C_{15})\).
 Verificador: `verificadores/ah7735_c15_nilpotent_quotient_centers.py`.
 Diário: `diario_de_pesquisa/etapa-583cz3ah7-735-c15-centros-quocientes-nilpotentes-2027-01-01.md`.
+
+
+
+### 30.242 — AH.7.736-C15: centralizadores em \(Q_k\)
+
+Seja \(Q_k=\Gamma/(2^kD)\), \(A_k=\Lambda/(2^kD)\) e
+\(L_k=\{w\in\Lambda:(H-I)w\in2^kD\}\). Para translações,
+\[
+C_{Q_k}(t_v)=
+\begin{cases}
+Q_k,&v\in L_k,\\
+A_k,&v\notin L_k.
+\end{cases}
+\]
+Para qualquer elemento na classe de holonomia, \(x=t_vg\), a lei
+de multiplicação fornece
+\[
+\boxed{C_{Q_k}(x)=L_k\sqcup(v+L_k)g
+=\langle L_k,x\rangle.}
+\]
+Esse centralizador é abeliano, pois cada elemento de \(L_k\) comuta
+com \(x\), e as translações comutam entre si. Assim, a análise
+identifica explicitamente os centralizadores de todos os elementos
+dos dois tipos de classe. Não fornece ainda uma classificação completa
+dos subgrupos abelianos maximais.
+
+CI dedicada a confirmar. Escopo: apenas M1–M3; não identifica a colagem
+original C15 nem resolve \(Wh(C_{15})\). Verificador:
+`verificadores/ah7736_c15_nilpotent_quotient_centralizers.py`.
+Diário: `diario_de_pesquisa/etapa-583cz3ah7-736-c15-centralizadores-quocientes-nilpotentes-2027-01-01.md`.

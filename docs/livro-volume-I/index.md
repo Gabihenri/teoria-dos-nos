@@ -79,3 +79,5 @@ A pesquisa AH permanece em frente científica independente. Em particular, a ide
 - [Etapa editorial 016 — auditoria da correspondência SVG/modelo](../../diario_de_pesquisa/etapa-editorial-livro-volume-I-016-correspondencia-svg-reidemeister-III-2027-01-01.md)
 
 - [Etapa editorial 017 — auditoria de consistência do TN-V-008](../../diario_de_pesquisa/etapa-editorial-livro-volume-I-017-auditoria-consistencia-tn-v-008-2027-01-01.md) — limpeza de asserção duplicada e sincronização do inventário.
+
+- [Etapa editorial 018 — restauração da prova compactamente suportada de Reidemeister III](../../diario_de_pesquisa/etapa-editorial-livro-volume-I-018-restauracao-prova-suporte-compacto-rIII-2027-01-01.md)

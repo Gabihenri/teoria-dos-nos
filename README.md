@@ -392,3 +392,5 @@ O quociente \(W_i=H^1(F_2)/\operatorname{im}H^1(\mathbb Z)\) é útil para conta
 **AH.7.577-C15 (01/01/2027):** auditoria independente da dedução dimensional de \(Sq^1\). Confirma, a partir da sequência exata de coeficientes e dos grupos integrais AH.470, postos 2/1/1 e núcleos 4/3/3. É um resultado teórico dimensional, não uma matriz explícita. CI pendente.
 
 **AH.7.578-C15 (01/01/2027):** auditoria estrutural da extensão (1\to\mathbb Z^4\to\Gamma\to C_2\to1) e da página (E_2) de Lyndon–Hochschild–Serre. Delimita os dados necessários para um modelo finito até grau quatro; não afirma ter construído resolução, nem calcula (H_3(\mathbb F_2)) ou a matriz de (Sq^1). CI pendente.
+
+**AH.7.579-C15 (01/01/2027):** verificada uma grade racional finita invariante para a involução afim no toro, com 16 vértices por modelo em (N=2). O refinamento poliédrico comum com sua imagem fornece caminho para uma triangulação simplicial equivariante finita; a etapa ainda não produz as matrizes de fronteira nem o complexo bar comparado. CI pendente.

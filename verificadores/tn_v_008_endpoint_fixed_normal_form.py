@@ -21,8 +21,8 @@ def main():
     jac=sp.Matrix([x,y+shift,z]).jacobian((x,y,z))
     assert sp.factor(jac.det())==1
     inverse=(x,y-shift,z)
-    assert sp.simplify((y+shift)-shift)==inverse[1]
     assert sp.simplify((y-shift)+shift)==y
+    assert sp.simplify((y+shift)-shift)==y
 
     # All six marked endpoints are fixed: A/B by psi(1)=psi(0)=0,
     # C by phi(±1/2)=0.

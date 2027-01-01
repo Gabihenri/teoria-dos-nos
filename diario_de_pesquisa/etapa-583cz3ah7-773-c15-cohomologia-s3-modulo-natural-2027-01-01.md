@@ -1,7 +1,7 @@
 # AH.7.773-C15 — cohomologia da ação natural de S3 em V4
 
 **Data:** 2027-01-01  
-**Estado:** verificador reforçado; CI pendente.
+**Estado:** homologada por CI dedicada (run `53129404788`; job `verify`, etapa `Verify cohomology hypotheses`, sucesso).
 
 Considere o módulo natural \(V\cong\mathbb F_2^2\) para
 \(S_3\cong GL(2,\mathbb F_2)\). Escreva

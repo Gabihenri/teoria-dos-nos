@@ -479,3 +479,12 @@ CI AH.865 (`53198455288`): **success**. Foram verificados 76 vértices no conjun
 ## 34.35. AH.866 — ressalva sobre os extremos da forma normal
 
 A AH.866 verifica que a transformação ambiente da forma normal não fixa os extremos de C quando o fio é truncado em (x=\pm1/2): ambos se deslocam por ((0,t,0)), enquanto os extremos de A e B permanecem fixos. CI `53198725567`: **success**. Portanto, não se deve usar a AH.862 como prova de isotopia relativa aos seis extremos. A isotopia relativa à fronteira certificada na AH.858 continua válida para a candidata PL específica, mas ainda não foi identificada com a forma normal do Capítulo 33.
+
+
+## 34.36. AH.867 — correção de fronteira da forma normal
+
+A AH.867 constrói um cisalhamento ambiente dependente de x que corrige a falha da AH.866. O fator (1-4x^2) anula o deslocamento nos extremos (x=\pm1/2), e o fator (z(z-1)/2) o anula nos níveis de A e B. Assim, os seis extremos marcados ficam fixos para todo t. O jacobiano é 1 e a inversa é explícita.
+
+CI AH.867 (`53199263544`): **success**. Para (t=-1/4), (x_{AC}=1/2-\sqrt2/2) e (x_{BC}=1-\sqrt5/2); para (t=1/4), (x_{AC}=-1/2+\sqrt2/2) e (x_{BC}=-1+\sqrt5/2). Em ambos os painéis, os três cruzamentos projetados são distintos e interiores quando apropriado.
+
+**Limite:** a correção altera a parametrização geométrica da forma normal. Não foi demonstrado que esta família corrigida seja a mesma candidata PL construída na AH.858 ou a realização SVG TN-V-008. A ponte geométrica permanece em aberto.

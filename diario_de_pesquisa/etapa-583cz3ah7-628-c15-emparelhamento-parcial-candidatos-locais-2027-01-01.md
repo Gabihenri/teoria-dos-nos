@@ -1,7 +1,7 @@
 # AH.7.628-C15 — estrutura de emparelhamento dos candidatos locais
 
 **Data:** 01/01/2027  
-**Estado:** implementação registrada; CI pendente.
+**Estado:** homologada computacionalmente após CI 53074175658 (success), no escopo finito declarado.
 
 ## Questão
 

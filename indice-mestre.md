@@ -583,3 +583,4 @@
 - **AH.7.776-C15** — H²(S₃,R) ≅ F₂: duas classes de extensões, uma cindida (ordem 24) e outra não cindida (ordem 48); CI pendente.
 - **AH.7.777-C15** — classe não nula detectada em cada C₂ de reflexão e nula em C₃; CI pendente.
 - **AH.7.778-C15** — restrição a C₂ de reflexão, índice 3, injeta em H²(S₃,F₂) por transferência; CI pendente.
+- **AH.7.779-C15** — critério local-global: a cisão da extensão residual equivale à cisão da restrição a qualquer C₂ de reflexão; CI pendente.

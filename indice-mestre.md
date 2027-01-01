@@ -584,3 +584,4 @@
 - **AH.7.777-C15** — classe não nula detectada em cada C₂ de reflexão e nula em C₃; CI pendente.
 - **AH.7.778-C15** — restrição a C₂ de reflexão, índice 3, injeta em H²(S₃,F₂) por transferência; CI pendente.
 - **AH.7.779-C15** — critério local-global: a cisão da extensão residual equivale à cisão da restrição a qualquer C₂ de reflexão; CI pendente.
+- **AH.7.780-C15** — S₄ tem três Sylow-2 D₈ conjugados de índice 3; restrição detecta apenas parte 2-primária em contexto de módulo; C₀ exige extensão não abeliana; CI pendente.

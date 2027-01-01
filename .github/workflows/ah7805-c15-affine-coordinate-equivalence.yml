@@ -1,0 +1,18 @@
+name: AH.7.805-C15 affine coordinate equivalence
+on:
+  push:
+    paths:
+      - 'verificadores/ah7805_c15_affine_coordinate_equivalence.py'
+      - 'diario_de_pesquisa/etapa-583cz3ah7-805-c15-equivalencia-afim-coordenadas-torcoes-2027-01-01.md'
+      - '.github/workflows/ah7805-c15-affine-coordinate-equivalence.yml'
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Verify affine coordinate equivalence
+        run: python verificadores/ah7805_c15_affine_coordinate_equivalence.py

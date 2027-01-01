@@ -3633,3 +3633,30 @@ com a colagem topológica original C15 e sem determinação
 de Wh(C15).
 
 Diário: diario_de_pesquisa/etapa-583cz3ah7-798-c15-parametrizacao-levantamentos-integrais-d8-2027-01-01.md.
+
+### 30.304 — AH.7.799-C15: equações acopladas das seções D8
+
+Nos casos M2/M3, k=1, foram combinados os levantamentos
+individuais dos geradores r,s e impostas as relações
+\[
+R^4=1,\qquad S^2=1,\qquad SRSR=1.
+\]
+A última condição equivale a SRS=R⁻¹ quando S²=1.
+
+Na janela integral |U_ij|≤2, o verificador encontrou em cada
+modelo 256 levantamentos R com R⁴=1, 64 levantamentos S com
+S²=1 e 1024 pares que satisfazem também a relação acoplada.
+Portanto, 1024 seções foram verificadas em cada modelo dentro
+da janela pesquisada.
+
+CI: run 53140327813 concluído com sucesso, job verify e etapa
+Verify coupled D8 section equations.
+
+**Limite:** os cosets integrais de AH.798 são infinitos. A
+busca finita não prova que todos os pares integrais sejam
+representados na janela |U_ij|≤2. Assim, 1024 não é uma
+contagem global de seções e não decide a cisão da extensão.
+Wh(C15) permanece em aberto; não há identificação dos modelos
+auxiliares com a colagem topológica original.
+
+Diário: diario_de_pesquisa/etapa-583cz3ah7-799-c15-equacoes-acopladas-secoes-d8-2027-01-01.md.

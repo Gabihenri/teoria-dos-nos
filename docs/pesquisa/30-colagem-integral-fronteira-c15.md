@@ -2541,3 +2541,29 @@ O núcleo integral é infinito em todos os casos, contendo \(\Gamma(2)\).
 
 Verificador: `verificadores/ah7752_c15_automorphism_kernel.py`.
 Diário: `diario_de_pesquisa/etapa-583cz3ah7-752-c15-nucleo-automorfismos-2027-01-01.md`.
+
+### 30.258 — AH.7.753-C15: módulo das torções centrais
+
+Para \(V=N_v/Z(N_v)\) e \(T=[N_v,N_v]\cong C_2^2\),
+os deslocamentos dos levantamentos por elementos de \(T\)
+fornecem \(H=\operatorname{Hom}(V,T)\cong C_2^6\).
+Se \((A,B)\) é a ação induzida em \((V,T)\), a conjugação
+em \(H\) é \((g\cdot\varphi)(u)=B\varphi(A^{-1}u)\).
+
+A enumeração de 64 mapas verifica a ação e fornece:
+- para \(G\cong S_4\): órbitas de tamanhos 1, 3, 4, 6 (duas),
+  8 e 12 (três); somente o mapa zero é fixo;
+- para \(G\cong D_8\): tamanhos 1 (duas), 2 (três), 4 (dez)
+  e 8 (duas); dois mapas são fixos.
+
+As extensões corretas são
+\(1\to H\to K\to C_0\to1\) e
+\(1\to K\to\operatorname{Aut}(N_v)\to G\to1\),
+onde \(C_0\) é a imagem integral do núcleo em \(\operatorname{Aut}(Z)\).
+Sua redução módulo 2 tem ordem 8 para M1 em todo \(k\) e
+para M2/M3 em \(k\ge2\), e ordem 1 para M2/M3 em \(k=1\).
+Não se afirma cisão de nenhuma extensão.
+
+Verificador: `verificadores/ah7753_c15_automorphism_extension_module.py`.
+CI: `53125665519` (job `verify` e etapa de verificação aprovados).
+Diário: `diario_de_pesquisa/etapa-583cz3ah7-753-c15-extensao-modulo-automorfismos-2027-01-01.md`.

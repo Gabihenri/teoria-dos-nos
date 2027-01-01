@@ -4044,44 +4044,44 @@ decide a cisão integral; Wh(C15) permanece em aberto.
 
 Diário: diario_de_pesquisa/etapa-583cz3ah7-814-c15-estabilizadores-gamma2-pares-2027-01-01.md.
 
-### 30.320 — AH.7.815-C15: órbitas de congruência para Γ(2)
+### 30.320 — AH.7.815-C15: órbitas de congruência para Γ(2) — versão corrigida
 
-A imagem gerada de Γ(2) tem ordem 8 módulo 4 e ordem
-64 módulo 8. Em cada modelo M2/M3, k=1, os 1024
-levantamentos enumerados produzem 16 pares ordenados
-distintos de matrizes no quociente livre do centro.
-Em ambos os módulos, a ação modular de Γ(2) apresenta
-8 órbitas, todas de tamanho 2, tanto em M2 quanto em M3.
-CI 53146329599 aprovada.
+A primeira versão considerava somente a componente de
+determinante +1 e omitia a componente de determinante −1
+de Γ(2)⊂GL(2,Z). A auditoria incluiu diag(−1,1), além
+de −I, E12(2) e E21(2), gerando a imagem completa nos
+módulos considerados.
 
-Pares em órbitas modulares distintas não podem ser
-conjugados por Γ(2) integral. Portanto, a coleção contém
-pelo menos 8 classes integrais distintas em cada modelo.
-Pares na mesma órbita modular podem ou não ser integralmente
-conjugados; a congruência não é suficiente. Para os 16
-pares distintos enumerados, o número de órbitas integrais
-fica entre 8 e 16. A coincidência dos resultados módulo 4
-e 8 não exclui novas separações em níveis superiores.
+As imagens de Γ(2) têm ordem 16 módulo 4 e 128 módulo 8.
+Em cada modelo M2/M3, k=1, os 16 pares ordenados distintos
+são divididos em 4 órbitas modulares de tamanho 4 nos
+dois níveis. CI 53146889088 aprovada.
 
-**Limite:** resultado restrito à coleção finita de M2/M3,
-k=1. Não classifica todas as seções nem resolve a cisão
-integral. Wh(C15) permanece em aberto.
+Órbitas modulares distintas impedem conjugação integral
+por Γ(2), dando pelo menos 4 classes integrais distintas
+na coleção de 16 pares. Pares no mesmo bloco modular não
+estão provados conjugados integralmente; o número de
+órbitas integrais está entre 4 e 16.
+
+**Limite:** resultado restrito aos 16 pares distintos
+enumerados em M2/M3, k=1. Não classifica todas as seções
+nem resolve a cisão integral. Wh(C15) permanece em aberto.
 
 Diário: diario_de_pesquisa/etapa-583cz3ah7-815-c15-orbitas-congruencia-gamma2-2027-01-01.md.
 
-### 30.321 — AH.7.816-C15: níveis de congruência 16 e 32
+### 30.321 — AH.7.816-C15: níveis de congruência 16 e 32 — versão corrigida
 
-A imagem gerada de Γ(2) tem ordem 512 módulo 16 e
-4096 módulo 32. Para os 16 pares distintos de M2/M3,
-k=1, a partição em órbitas modulares permanece com
-8 órbitas de tamanho 2 nos módulos 16 e 32, exatamente
-como nos níveis 4 e 8. CI 53146557264 aprovada.
+Com a componente de determinante −1 incluída, as imagens
+de Γ(2) têm ordem 1024 módulo 16 e 8192 módulo 32. Para
+os 16 pares distintos de M2/M3, k=1, a partição modular
+é de 4 órbitas de tamanho 4 nos dois níveis, coincidindo
+com os resultados corrigidos dos módulos 4 e 8.
+CI 53146988637 aprovada.
 
-Logo, há pelo menos 8 classes de conjugação integral
-por Γ(2) na coleção enumerada. A coincidência das
-partições nos quatro níveis testados não prova estabilização
-em todos os níveis nem conjugação integral entre pares
-no mesmo bloco modular.
+Há, portanto, pelo menos 4 classes de conjugação integral
+por Γ(2) na coleção enumerada. A coincidência nos quatro
+níveis não prova estabilização em todos os níveis nem
+conjugação integral entre pares no mesmo bloco modular.
 
 **Limite:** resultado restrito aos 16 pares distintos
 enumerados em M2/M3, k=1. Não classifica todas as órbitas,

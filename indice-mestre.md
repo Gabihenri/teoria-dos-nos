@@ -410,3 +410,6 @@
 
 
 - **AH.7.695-C15 — Pontos de articulação dos núcleos:** homologada; zero pontos de articulação nos núcleos transportado e padrão, ambos biconexos. CI 53104832955 aprovada. [Registro](diario_de_pesquisa/etapa-583cz3ah7-695-c15-pontos-articulacao-nucleos-incidencia-2027-01-01.md).
+
+
+- **AH.7.696-C15 — Conectividade por vértices:** homologada; conectividade 3 no núcleo transportado e 2 no padrão; dois cortes mínimos de tamanho 2 no padrão. CI 53105789289 aprovada. [Registro](diario_de_pesquisa/etapa-583cz3ah7-696-c15-conectividade-vertices-nucleos-2027-01-01.md).

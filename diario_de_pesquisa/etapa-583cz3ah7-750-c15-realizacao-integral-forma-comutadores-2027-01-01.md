@@ -1,7 +1,7 @@
 # AH.7.750-C15 — realização integral da forma de comutadores
 
 **Data:** 2027-01-01  
-**Estado:** demonstração matricial registrada; CI pendente.
+**Estado:** homologada por CI dedicada (run `53125116836`; job `verify` e etapa de verificação concluídos com sucesso).
 
 Esta etapa audita a passagem feita na AH.746 entre a forma abstrata
 e os grupos integrais M1–M3.

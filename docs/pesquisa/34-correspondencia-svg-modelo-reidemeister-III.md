@@ -204,3 +204,6 @@ Diário: [AH.7.838 — agrupamento exato de instantes algébricos simultâneos](
 
 
 **Resultado computacional AH.836:** CI `53192411352` (run #3) aprovada. Foram testadas 217 amostras racionais nas células complementares; todas preservaram um cruzamento próprio por par (AB, AC, BC). A execução também reportou 1.576 polinômios, 214 intervalos isolados e 108 agrupamentos. Isso não classifica os instantes algébricos nem certifica isotopia.
+
+
+**Retificação AH.837:** a CI `53192304982` classificou 214 raízes de determinantes, mas um determinante nulo apenas indica alinhamento de um ponto com a reta suporte do segmento; não garante que o ponto esteja no segmento finito. O verificador foi corrigido para rotular esses casos como candidatos que exigem teste de incidência finita. Não se afirma que os 214 registros sejam contatos geométricos.

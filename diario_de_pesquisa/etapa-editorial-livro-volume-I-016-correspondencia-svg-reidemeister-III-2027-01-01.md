@@ -20,8 +20,8 @@ After:
 
 Ordens:
 - A: AB, AC → AC, AB.
-- B: AB, BC → AB, BC? **Correção de leitura paramétrica:** a sequência dos vértices de B deve ser conferida pelo índice de segmento e parâmetro de interseção; os eventos são ordenados ao longo da orientação, não pela ordem de listagem dos pares.
-- C: BC, AC → AC, BC.
+- B: BC antes de AB (a interseção B–C está no primeiro segmento de B e A–B no segundo).
+- C: AC antes de BC.
 
 A relação de alturas permanece A>B>C em ambos os painéis.
 

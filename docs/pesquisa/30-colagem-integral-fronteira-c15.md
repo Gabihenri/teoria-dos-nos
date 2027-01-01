@@ -1753,3 +1753,9 @@ O resultado é uma relação combinatória entre cortes dos grafos finitos, sem 
 A CI [53100415493](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/53100415493) certificou que a remoção do separador (a vizinhança do vértice isolado) produz componentes de tamanhos 1+6 no grafo transportado e 1+19 no padrão. O separador induz uma aresta no primeiro e um triângulo no segundo. As incidências de cada vértice do separador com a componente maior são [6,6,6] no transportado e [10,12,16] no padrão.
 
 Esses dados refinam a estrutura combinatória dos grafos finitos e não constituem conclusão topológica sobre C15. Ver [registro AH.7.687-C15](../diario_de_pesquisa/etapa-583cz3ah7-687-c15-decomposicao-vizinhanca-isolado-2027-01-01.md).
+
+## 30.194 — AH.7.688-C15: perfil de graus e interface do separador
+
+A CI [53101150870](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/53101150870) verificou individualmente a identidade (d_G(v)=d_L(v)+d_S(v)+1) para os três vértices do separador mínimo. No grafo transportado, os graus totais são [7,8,8], as incidências com a componente maior [6,6,6] e o separador induz uma aresta; os perfis por vértice ((d_G,d_L,d_S)) são [(8,6,1),(8,6,1),(7,6,0)]. No grafo padrão, os graus são [13,15,19], as incidências [10,12,16] e o separador induz um triângulo; os perfis são [(13,10,2),(15,12,2),(19,16,2)].
+
+O termo adicional 1 representa a adjacência ao vértice isolado. O resultado é uma decomposição exata dos graus nos grafos finitos, sem conclusão sobre equivalência topológica ou a classe de Whitehead. Ver [registro AH.7.688-C15](../diario_de_pesquisa/etapa-583cz3ah7-688-c15-perfil-interface-separador-2027-01-01.md).

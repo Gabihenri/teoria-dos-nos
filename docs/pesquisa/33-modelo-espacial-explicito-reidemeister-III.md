@@ -235,3 +235,14 @@ A AH.875 constrói a transição de fronteira que faltava entre as duas cartas i
 Em ambas as cartas, os polígonos são fracamente convexos e cada triângulo do leque centrado no centroide tem determinante estritamente negativo. As razões entre determinantes dos triângulos correspondentes são estritamente positivas. CI AH.875 (`53201799320`): **success**. Os centros e determinantes foram calculados exatamente, sem aproximação numérica.
 
 Assim, existe uma transição PL de discos marcada e orientada entre a carta bruta do SVG e a carta do disco comum. **Limite:** a compatibilidade dos seis pontos de fronteira não demonstra que a transição leve os traços interiores completos dos três fios aos caminhos transportados. Tampouco fornece extensão ambiente tridimensional.
+
+
+## 33.21. AH.876 — resultado negativo para o mapa de leque de seis extremos
+
+A AH.876 testa se o mapa de discos construído a partir dos seis extremos em AH.873/AH.875 também transporta os traços interiores completos. A resposta é negativa para esse mapa específico.
+
+No painel Before, as falhas exatas de inclusão dos traços (imagem do mapa não contida no traço AH.871 / traço AH.871 não contido na imagem) são A (3/15), B (5/9), C (7/10). No painel After, os traços completos saem do hexágono de seis extremos: A contém ((920,370)), B contém ((920,190)), C contém ((920,430)), pontos nos quais o mapa de leque não está definido.
+
+CI AH.876 (`53202330164`): **success**, certificando esse diagnóstico negativo. Logo, a compatibilidade de fronteira de AH.875 não se estende automaticamente aos traços completos. O hexágono de seis extremos não é um domínio adequado para o mapa de leque que se pretendia usar.
+
+**Ressalva:** isso refuta a construção específica de seis pontos, não a existência de outro homeomorfismo de discos, de uma triangulação comum mais rica ou de uma isotopia ambiente tridimensional.

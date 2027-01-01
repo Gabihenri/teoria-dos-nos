@@ -169,14 +169,34 @@ def main():
    assert set(normalizer)==set(image)
    # Enumerate every linear endomorphism (including singular maps)
    # and its commutant/idempotents, not just invertible automorphisms.
+   basis=None
+   for b0,b1,b2 in product(range(8),repeat=3):
+    if e in (b0,b1,b2) or len({b0,b1,b2})<3: continue
+    generated={e,b0,b1,b2,
+               R.index(mm(R[b0],R[b1])),
+               R.index(mm(R[b0],R[b2])),
+               R.index(mm(R[b1],R[b2])),
+               R.index(mm(mm(R[b0],R[b1]),R[b2]))}
+    if len(generated)==8:
+     basis=(b0,b1,b2); break
+   assert basis is not None
+   coord={}
+   for bits in range(8):
+    x=e
+    for j in range(3):
+     if (bits>>j)&1: x=R.index(mm(R[x],R[basis[j]]))
+    coord[x]=bits
+   assert len(coord)==8
    endos=[]
    for cols in product(range(8),repeat=3):
-    def apply_linear(v):
-     out=e
+    images=[]
+    for x in R:
+     bits=coord[R.index(x)]
+     y=e
      for j in range(3):
-      if (v>>j)&1: out=R.index(mm(out,R[cols[j]]))
-     return out
-    endos.append(tuple(apply_linear(v) for v in range(8)))
+      if (bits>>j)&1: y=R.index(mm(R[y],R[cols[j]]))
+     images.append(y)
+    endos.append(tuple(images))
    commutant=[T for T in endos
               if all(T[a[i]]==a[T[i]] for a in image for i in range(8))]
    assert len(commutant)==4,(name,k,len(commutant))

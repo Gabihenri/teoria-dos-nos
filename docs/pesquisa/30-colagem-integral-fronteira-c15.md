@@ -2387,3 +2387,24 @@ permanecem em aberto.
 
 Verificador: `verificadores/ah7746_c15_normalizer_commutator_pairing.py`.
 Diário: `diario_de_pesquisa/etapa-583cz3ah7-746-c15-forma-comutadores-normalizador-2027-01-01.md`.
+
+
+### 30.252 — AH.7.747-C15: auditoria dos quadrados dos levantamentos
+
+**Ressalva estrutural:** a ordem oito e a comutatividade de
+\(N_v/Z(N_v)\), por si sós, não implicam que esse quociente seja
+\(C_2^3\). As possibilidades abelianas de ordem oito são
+\(C_8\), \(C_4\times C_2\) e \(C_2^3\). A classificação exige
+calcular os quadrados dos levantamentos em
+\(Z(N_v)/2Z(N_v)\), com representantes integrais explícitos.
+Consequentemente, as identificações anteriores
+\(N_v/Z(N_v)\cong C_2^3\), \(\operatorname{Inn}(N_v)\cong C_2^3\)
+e a tabela explícita de \(\beta\) ficam provisórias até essa
+verificação. Permanece válida a identidade geral
+\(\operatorname{Inn}(N_v)\cong N_v/Z(N_v)\).
+A forma de comutadores precisa ser recalculada após determinar os
+quadrados. Não há alteração nos resultados independentes sobre
+maximais abelianos, órbitas e índices já corrigidos.
+
+Verificador de auditoria: `verificadores/ah7747_c15_lift_square_audit.py`.
+Diário: `diario_de_pesquisa/etapa-583cz3ah7-747-c15-auditoria-quadrados-levantamentos-2027-01-01.md`.

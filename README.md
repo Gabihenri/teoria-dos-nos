@@ -448,3 +448,5 @@ O quociente \(W_i=H^1(F_2)/\operatorname{im}H^1(\mathbb Z)\) é útil para conta
 **AH.7.605-C15 (01/01/2027):** adicionada auditoria da invariância da equivalência de suportes sob reversão individual ou simultânea das orientações dos segmentos; CI pendente.
 
 **AH.7.606-C15 (01/01/2027):** separados os níveis de classes de suportes, segmentos não orientados (incluindo deslocamento levantado módulo sinal) e componentes de uniões finitas de intervalos; CI pendente.
+
+**AH.7.607-C15 (01/01/2027):** adicionada enumeração de adjacências colineares candidatas entre pedaços incidentes em classes de extremos na fronteira do cubo, preservando slots de incidência e sem concatenar automaticamente; CI pendente.

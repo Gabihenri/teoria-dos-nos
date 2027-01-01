@@ -2918,3 +2918,19 @@ A conclusão diz respeito somente aos módulos residuais finitos.
 
 Diário: `diario_de_pesquisa/etapa-583cz3ah7-771-c15-hom-equivariantes-v4-r-2027-01-01.md`.
 CI: pendente.
+
+### 30.277 — AH.7.772-C15: complementos da extensão finita S4 por V4
+
+Para a extensão auxiliar \(1\to V_4\to S_4\to S_3\to1\),
+a enumeração procura todos os subgrupos de ordem seis que intersectam
+V4 trivialmente e projetam isomorficamente sobre S3. A previsão é
+que existam exatamente quatro complementos, conjugados transitivamente
+por V4, com estabilizador trivial. Isso demonstra que a extensão
+finita é cindida e corresponde à classe nula em
+\(H^2(S_3,V_4)\) para a ação natural.
+
+O resultado não se transfere automaticamente à extensão integral
+\(1\to C_0\to E\to S_4\to1\), nem à ação em \(\Gamma(2)\).
+
+Diário: `diario_de_pesquisa/etapa-583cz3ah7-772-c15-complementos-extensao-s4-v4-2027-01-01.md`.
+CI: pendente.

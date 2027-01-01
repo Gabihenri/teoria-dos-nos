@@ -39,13 +39,13 @@ def candidates(q,A,B):
     return xor(ah.bilinear_f(q,ah.mv(A,u),ah.mv(A,v)),
                C(ah.bilinear_f(q,u,v)))
    if any(delta(e,e)!=(0,0,0,0) for e in E):continue
-   if any(delta(ah.E[i],ah.E[j])!=delta(ah.E[j],ah.E[i])
+   if any(delta(E[i],E[j])!=delta(E[j],E[i])
           for i in range(3) for j in range(3)):continue
    def h(u):
     out=(0,0,0,0)
     for i in range(3):
      for j in range(i+1,3):
-      if u[i] and u[j]:out=xor(out,delta(ah.E[i],ah.E[j]))
+      if u[i] and u[j]:out=xor(out,delta(E[i],E[j]))
     return out
    out.append((A,C,h))
  return out

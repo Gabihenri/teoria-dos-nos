@@ -1,3 +1,4 @@
+- [AH.7.838 — agrupamento exato de instantes algébricos simultâneos](etapa-583cz3ah7-838-tn-v-008-agrupamento-eventos-simultaneos-2027-01-01.md) — igualdade de raízes certificada por fator comum e intervalos isolantes; incidência geométrica ainda pendente.
 - [AH.7.837 — classificação algébrica dos eventos de segmentos](etapa-583cz3ah7-837-tn-v-008-classificacao-algebrica-eventos-2027-01-01.md) — classificação exata local implementada; compatibilidade simultânea pendente.
 - [AH.7.836 — classificação exata dos intervalos entre eventos](etapa-583cz3ah7-836-tn-v-008-classificacao-celulas-eventos-2027-01-01.md) — teste racional por células implementado; eventos algébricos ainda não classificados.
 - [AH.7.835 — isolamento exato das raízes dos eventos da candidata PL](etapa-583cz3ah7-835-tn-v-008-isolamento-raizes-eventos-2027-01-01.md) — isolamento algébrico exato em andamento; classificação dos eventos pendente.

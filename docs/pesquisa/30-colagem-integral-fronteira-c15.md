@@ -1940,3 +1940,23 @@ P=\begin{pmatrix}1&0&0&1\\-3&1&-2&0\\-3&0&-1&-2\\0&0&0&1\end{pmatrix}
 tem determinante \(-1\), inversa inteira e satisfaz \(PH_2=H_3P\) e \(Pa_2=a_3\). Portanto \(P g_2=g_3P\) e P transporta bijetivamente a rede \(\mathbb Z^4\). A aplicação \(t_z\mapsto t_{Pz}\), \(g_2\mapsto g_3\) preserva as relações cristalográficas e, com a inversa induzida por \(P^{-1}\), fornece isomorfismo explícito \(\Gamma_2\cong\Gamma_3\). Assim, os quocientes afins \(\mathbb R^4/\Gamma_2\) e \(\mathbb R^4/\Gamma_3\) são homeomorfos por transformação afim.
 
 A checagem aritmética exata local passou. A CI dedicada ainda não tem execução observável no GitHub Actions; por isso esta etapa permanece **verificada localmente, aguardando homologação CI**. O resultado diz respeito somente aos modelos M2 e M3 codificados e não calcula \(Wh(C_{15})\), nem resolve por si só a identificação do par celular/fronteira da colagem original. Diário: `diario_de_pesquisa/etapa-583cz3ah7-726-c15-conjugacao-afim-bieberbach-m2-m3-2027-01-01.md`.
+
+
+### 30.233 — AH.7.727-C15: obstrução à conjugação integral com origem fixa entre M1 e M2
+
+Para os modelos afins codificados por \(H_1,a_1\) e \(H_2,a_2\), o sistema linear \(PH_1=H_2P\), \(Pa_1=a_2\), resolvido sobre \(\mathbb Q\), tem a família completa
+\[
+P=\begin{pmatrix}
+-2v&2r-2w&0&0\\
+1-s&-t+3u&1&u\\
+3v&3w&0&r\\
+s&t&0&0
+\end{pmatrix}.
+\]
+A integridade exige os parâmetros indicados como \(u,v,w,r,s,t\) inteiros, e o determinante é
+\[
+\det(P)=-2r(rs-sw+tv),
+\]
+sempre par. Portanto não existe \(P\in GL(4,\mathbb Z)\) satisfazendo essas equações: M1 e M2 não são conjugados por uma transformação linear integral que preserve a origem e os levantamentos escolhidos.
+
+O escopo é restrito: não exclui conjugação afim com translação não nula no toro, conjugação M1–M3, nem isomorfismo abstrato dos grupos. A CI dedicada aguarda execução; não declarar homologação. Diário: `diario_de_pesquisa/etapa-583cz3ah7-727-c15-obstrucao-conjugacao-integral-m1-m2-origem-fixa-2027-01-01.md`.

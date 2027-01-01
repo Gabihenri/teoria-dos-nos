@@ -1,7 +1,7 @@
 # AH.7.884 — Isotopia explícita por gráficos entre os arcos PL e a forma corrigida
 
 **Data:** 01/01/2027  
-**Estado:** homologada no escopo declarado; CI final `53218298563` (em execução no momento do registro; a homologação depende do resultado final).  
+**Estado:** homologada no escopo declarado; CI final `53218298563` concluída com sucesso.  
 **Pré-requisito:** AH.882, reexecutada no mesmo workflow.
 
 ## Objetivo
@@ -29,7 +29,7 @@ O verificador `verificadores/tn_v_008_explicit_graph_arc_isotopy.py` reexecuta A
 - A e B permanecem fixos e se cruzam unicamente na origem; em `x=0`, g e f têm o mesmo sinal estritamente não nulo, impedindo que C_s passe pela origem;
 - os extremos e os dois cruzamentos marcados permanecem fixos durante a isotopia.
 
-Resultados de CI: AH.882 reexecutada e aprovada; os painéis Before/After passaram; a isotopia de gráficos não cria cruzamentos adicionais e preserva os três cruzamentos identificados.
+Resultados de CI `53218298563` (success): AH.882 reexecutada e aprovada; os painéis Before/After passaram; as diferenças `f`, `f-x`, `g` e `g-x` foram verificadas estritamente decrescentes nos intervalos apropriados; a isotopia de gráficos não cria cruzamentos adicionais e preserva os três cruzamentos identificados.
 
 ## Consequência e limites
 

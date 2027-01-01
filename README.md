@@ -726,3 +726,7 @@ A análise separa a cisão em duas questões: a extensão quociente por H e o le
 ### AH.7.762-C15 — ação residual por conjugação
 
 A imagem da ação em C₀/Γ(2) é S₃ nos casos não triviais dos modelos codificados, homologada por CI (run 53127179729). A ação sobre o subgrupo infinito Γ(2) permanece aberta. Ver capítulo 30, seção 30.267.
+
+### AH.7.763-C15 — núcleo V₄ da ação residual
+
+Nos casos não triviais, a ação em C₀/Γ(2) tem núcleo V₄ e imagem S₃, com verificação CI aprovada (run 53127275346). Isso não determina a ação no subgrupo infinito Γ(2). Ver capítulo 30, seção 30.268.

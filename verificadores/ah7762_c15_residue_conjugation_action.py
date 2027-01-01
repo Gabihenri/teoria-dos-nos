@@ -105,8 +105,15 @@ def main():
    assert all(mulg(x,y)==mulg(y,x) for x in kernel for y in kernel)
    def invg(g): return (inv2(g[0]),inv2(g[1]))
    assert all(mulg(mulg(g,x),invg(g)) in kernel for g in G for x in kernel)
+   remaining=set(range(8)); orbit_sizes=[]
+   while remaining:
+    seed=min(remaining)
+    orbit={a[seed] for a in image}
+    orbit_sizes.append(len(orbit)); remaining-=orbit
+   fixed=sum(all(a[i]==i for a in image) for i in range(8))
    print(f"{name}, k={k}: |G|=24; image S3; kernel V4; "
-         f"order distribution={orders}; lift-choice independent.")
+         f"order distribution={orders}; module orbits={sorted(orbit_sizes)}; "
+         f"common fixed elements={fixed}; lift-choice independent.")
  print("PASS: conjugation on C0/Gamma(2) is well-defined and exhaustively checked.")
  print("No conclusion is drawn about conjugation on the infinite subgroup Gamma(2).")
 if __name__=="__main__": main()

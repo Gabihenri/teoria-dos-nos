@@ -396,3 +396,5 @@ O quociente \(W_i=H^1(F_2)/\operatorname{im}H^1(\mathbb Z)\) é útil para conta
 **AH.7.579-C15 (01/01/2027):** verificada uma grade racional finita invariante para a involução afim no toro, com 16 vértices por modelo em (N=2). O refinamento poliédrico comum com sua imagem fornece caminho para uma triangulação simplicial equivariante finita; a etapa ainda não produz as matrizes de fronteira nem o complexo bar comparado. CI pendente.
 
 **AH.7.580-C15 (01/01/2027):** construído um arranjo periódico racional de hiperplanos que contém a família coordenada e sua imagem afim, sendo invariante sob (f(x)=Hx+a/2). O verificador confirma as identidades e a invariância das classes de hiperplanos. Ainda não enumera células nem matrizes de fronteira. CI pendente.
+
+**AH.7.581-C15 (01/01/2027):** enumeração exata do 0-esqueleto do arranjo toroidal invariante. Foram obtidos 192 vértices racionais em M1, 96 em M2 e 128 em M3; a involução afim permuta os vértices. A CI está pendente. A enumeração de arestas e faces ainda não foi realizada.

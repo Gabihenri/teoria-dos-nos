@@ -28,7 +28,6 @@ def rank_f2(A):
     r = 0
     for j in range(len(M[0])):
         p = next((i for i in range(r, len(M)) if M[i][j]), None)
-                 if r < len(M) else None)
         if p is None:
             continue
         M[r], M[p] = M[p], M[r]

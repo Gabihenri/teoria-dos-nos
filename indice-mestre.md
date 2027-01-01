@@ -706,3 +706,7 @@ A prioridade imediata é preparar o Livro, Volume I de Teoria dos Nós. Dossiê 
 
 - **AH.7.841 — TN-V-008:** verificador de auditoria de interseção finita implementado; CI `53193050732` ainda na fila, sem resultado homologado.
 - **AH.7.842 — TN-V-008:** deduplicação por instante algébrico e auditoria de colinearidade persistente implementadas; CI `53193236660` na fila.
+
+- **AH.7.841 — TN-V-008:** CI `53193050732` aprovada; 214 raízes em 130 chaves, zero interseções próprias e zero contatos de extremos; 214 eventos sem interseção finita.
+- **AH.7.842 — TN-V-008:** deduplicação algébrica implementada; CI `53193236660` em execução na última consulta.
+- **AH.7.843 — TN-V-008:** análise por projeção de pares persistentemente colineares implementada; CI `53193372882` na fila.

@@ -1,0 +1,23 @@
+name: Verify AH.7.678-C15 clique structure
+on:
+  push:
+    branches: [main]
+    paths:
+      - "verificadores/ah7678_c15_clique_structure.py"
+      - "verificadores/ah7676_c15_independent_cramer_adjacency_audit.py"
+      - "verificadores/ah7658_c15_geometric_hyperplane_dedup_audit.py"
+      - "verificadores/ah7640_c15_compare_rank4_vertices.py"
+      - ".github/workflows/ah7678-c15-clique-structure.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Recompute graphs and certify maximal cliques
+        run: python verificadores/ah7678_c15_clique_structure.py

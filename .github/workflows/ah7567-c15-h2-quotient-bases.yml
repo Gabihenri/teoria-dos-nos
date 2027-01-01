@@ -1,0 +1,24 @@
+name: Verify AH.7.567-C15 explicit H2 quotient bases
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'verificadores/ah7567_c15_h2_quotient_bases.py'
+      - 'verificadores/ah7531_c15_full_class2_relation_audit.py'
+      - 'verificadores/ah7529_c15_class2_central_lift_constraints.py'
+      - 'verificadores/ah7473_c15_bockstein_mod2_dimensions.py'
+      - '.github/workflows/ah7567-c15-h2-quotient-bases.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  explicit-h2-quotient-bases:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Verify exact F2 equations and quotient bases
+        run: python verificadores/ah7567_c15_h2_quotient_bases.py

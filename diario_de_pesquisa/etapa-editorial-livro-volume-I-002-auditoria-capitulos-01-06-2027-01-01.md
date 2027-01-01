@@ -76,3 +76,13 @@ A inspeção direta do SVG combinado diagramas/reidemeister-moves.svg mostrou qu
 A versão fortalecida do verificador passou no run **53160670071**, job **164620283069**. A checagem inclui agora a condição de que o SVG combinado de Reidemeister permaneça explicitamente marcado como não aprovado até revisão matemática.
 
 O site foi reconstruído e publicado no run **53160670039**, job **164620376912**, com sucesso. O build, a verificação de páginas essenciais e a etapa de publicação passaram. A página editorial da auditoria dos capítulos 1–6 está incluída na publicação.
+
+
+## Etapa editorial 003 — auditoria da tradução inglesa
+
+Foi criada a nota docs/livro-volume-I/ch04-translation-audit.md. A revisão confirma consistência terminológica geral, mas registra três limites matemáticos importantes:
+- os lemas locais I–III ainda são argumentos esquemáticos, sem modelos coordenados explícitos nem referência precisa para a isotopia local;
+- o novo diagrama de RII deve mostrar sinais opostos e a mesma ordem de altura da mesma dupla de ramos nos dois cruzamentos;
+- o diagrama RIII deve mostrar os três cruzamentos e a ordem total de altura coerente.
+
+A grafia bibliográfica do título de Reidemeister foi corrigida para *Knotentheorie*, mas os dados editoriais e páginas ainda precisam ser conferidos no exemplar realmente consultado. A tradução permanece não liberada.

@@ -740,3 +740,4 @@ Nos casos não triviais, a ação em C₀/Γ(2) tem núcleo V₄ e imagem S₃, 
 - AH.7.772-C15: quatro complementos de V4 em S4, conjugação simplesmente transitiva por V4; CI `53129378325` aprovada.
 - AH.7.773-C15: H^n(S3,V_nat)=0 para todo n≥0, CI `53129404788` aprovada.
 - AH.7.774-C15: H^n(S3,R) ≅ F2 para todo n≥0, contribuição da reta trivial; CI `53129547762` aprovada.
+- AH.7.775-C15: duas classes em H²(S3,F2), split C2×S3 e não split C3 ⋊ C4; CI `53129788297` aprovada.

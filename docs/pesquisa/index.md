@@ -150,3 +150,8 @@ A próxima etapa deve explorar uma pergunta matemática distinta e não apenas r
 
 - [AH.7.686-C15 — relação entre cortes mínimos de vértices e arestas](../diario_de_pesquisa/etapa-583cz3ah7-686-c15-relacao-cortes-vertices-arestas-2027-01-01.md) — separador mínimo por vértices igual à vizinhança do vértice isolado pelo corte mínimo por arestas; CI aprovada.
 - [Capítulo 30, seção 30.192](30-colagem-integral-fronteira-c15.md) — resultado e limites de interpretação.
+
+## Atualização AH.7.687-C15 — decomposição pela vizinhança
+
+- [AH.7.687-C15 — decomposição pela vizinhança do vértice isolado](../diario_de_pesquisa/etapa-583cz3ah7-687-c15-decomposicao-vizinhanca-isolado-2027-01-01.md) — componentes residuais 1+6 e 1+19; separador induz uma aresta e um triângulo; CI aprovada.
+- [Capítulo 30, seção 30.193](30-colagem-integral-fronteira-c15.md) — resultados e limites de interpretação.

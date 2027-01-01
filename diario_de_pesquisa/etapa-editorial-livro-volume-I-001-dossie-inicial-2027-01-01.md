@@ -68,3 +68,14 @@ A abertura direta da URL pública por esta interface de navegação retornou err
 - Verificador e workflow: verificadores/book_volume_i_editorial_dossier.py e .github/workflows/book-volume-i-editorial-dossier.yml.
 - Catálogo visual: catalogo-visual/README.md.
 
+## Auditoria do formulário Springer Nature
+
+O formulário oficial foi consultado diretamente. Confirma os campos de nome, e-mail, ORCID recomendado, instituição/departamento, cidade/país, biografia e CV, título provisório, originalidade, tipo de obra, extensão, contagem de figuras em preto e branco e em cores, material suplementar eletrônico, data prevista de entrega, sumário detalhado, descrição de até 3.000 caracteres, 5–20 palavras-chave, 3–5 unique selling points (até 120 caracteres cada), público, concorrentes e acesso aberto.
+
+O formulário pede consideração exclusiva e informa que o editor pode consultar colegas e/ou um ou mais consultores externos. Também orienta que os campos sejam preenchidos no idioma do livro e que não sejam incluídos hyperlinks no formulário, exceto o e-mail. O dossiê interno mantém links de fontes para auditoria; esses links devem ser removidos ao transcrever para o formulário.
+
+A proposta foi ampliada com 13 palavras-chave e descrição em inglês. Permanecem pendentes os dados pessoais/profissionais de cadastro, extensão, número final de figuras, material suplementar e data de entrega. O título principal é longo; uma alternativa curta com 47 caracteres foi incluída para decisão do autor.
+
+## Revisão de direitos
+
+O formulário Springer pergunta sobre originalidade. O dossiê explicita que o corpus público não é inteiramente inédito e que o repositório declara CC BY 4.0 para textos, diagramas e tabelas, salvo indicação contrária. A editora deverá avaliar a compatibilidade entre essa licença, a disponibilidade pública e os direitos solicitados no contrato. Nenhuma exclusividade ou cessão foi prometida.

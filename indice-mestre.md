@@ -723,3 +723,5 @@ A prioridade imediata é preparar o Livro, Volume I de Teoria dos Nós. Dossiê 
 - **AH.7.845 — reconciliação dos livros de eventos:** verificador e CI criados. Distingue 108 instantes algébricos globais de 214 grupos locais par-segmentos/instante; reconcilia 214 registros brutos e zero pares persistentemente colineares. CI própria pendente.
 
 - **AH.7.846 — livro global de eventos simultâneos:** verificador e CI criados. Agrupa registros de determinantes por instante algébrico e identifica os tipos de pares de fios envolvidos. A interpretação geométrica permanece condicionada aos testes de segmentos finitos; CI pendente.
+
+- **AH.7.845 — homologada:** CI `53193945115` aprovada. Reconciliados 214 registros brutos, 108 instantes globais e 214 grupos locais par-segmentos/instante; 106 instantes com múltiplos registros-fonte, máximo dois; zero pares persistentemente colineares.

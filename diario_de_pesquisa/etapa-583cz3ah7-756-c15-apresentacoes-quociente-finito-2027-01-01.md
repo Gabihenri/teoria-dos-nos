@@ -1,7 +1,7 @@
 # AH.7.756-C15 — apresentações explícitas do quociente finito
 
 **Data:** 2027-01-01  
-**Estado:** implementação e CI dedicada em andamento.
+**Estado:** homologada por CI dedicada (run `53126081781`; job `verify` e etapa `Verify quotient presentations` concluídos com sucesso).
 
 A AH.755 mostrou que o quociente finito G precisa ser estudado por
 geradores e relações antes de testar a cisão da extensão total.

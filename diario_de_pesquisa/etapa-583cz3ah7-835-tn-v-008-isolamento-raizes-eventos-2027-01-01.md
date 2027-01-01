@@ -34,3 +34,8 @@ Mesmo uma classificação completa desta candidata não provará inexistência d
 ## 5. Próxima etapa
 
 AH.836: classificar os eventos isolados, verificar simultaneidade e testar interseção de segmentos nos intervalos algébricos. Produzir certificado de ausência de cruzamentos extras ou documentar a primeira falha concreta da candidata.
+
+
+## 6. Resultado da CI
+
+A execução GitHub Actions 53192014121 concluiu com sucesso. O verificador encontrou 1.576 polinômios de evento, todos de grau no máximo 2, e 214 raízes reais em 0<t<1, contadas com multiplicidade. Os intervalos isolantes apresentados pelo SymPy foram não racionais para as 214 raízes reportadas. O resultado confirma o isolamento algébrico implementado, mas não classifica os eventos como cruzamentos efetivos ou proibidos.

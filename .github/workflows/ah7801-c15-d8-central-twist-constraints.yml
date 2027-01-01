@@ -1,0 +1,18 @@
+name: AH.7.801-C15 central twist constraints
+on:
+  push:
+    paths:
+      - 'verificadores/ah7801_c15_d8_central_twist_constraints.py'
+      - 'diario_de_pesquisa/etapa-583cz3ah7-801-c15-restricoes-torcoes-centrais-d8-2027-01-01.md'
+      - '.github/workflows/ah7801-c15-d8-central-twist-constraints.yml'
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Verify central twist constraints
+        run: python verificadores/ah7801_c15_d8_central_twist_constraints.py

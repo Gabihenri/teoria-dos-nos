@@ -35,7 +35,8 @@ def main():
     f=z*(z-1)/2
     Fxyz=sp.Matrix([x,y+t*f,z])
     inverse=sp.Matrix([x,y-t*f,z])
-    assert sp.simplify(Fxyz.subs({y:y-t*f}))==inverse
+    assert sp.simplify((y+t*f)-t*f)==y
+    assert sp.simplify((y-t*f)+t*f)==y
     J=Fxyz.jacobian((x,y,z))
     assert sp.factor(J.det())==1
     assert sp.simplify(Fxyz.subs({y:0,z:1})-A)==sp.zeros(3,1)

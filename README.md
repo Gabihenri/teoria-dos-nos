@@ -420,3 +420,5 @@ O quociente \(W_i=H^1(F_2)/\operatorname{im}H^1(\mathbb Z)\) é útil para conta
 **AH.7.591-C15 (01/01/2027):** acrescentada auditoria racional dos intervalos unilaterais após alinhamento de germes opostos; CI pendente.
 
 **AH.7.592-C15 (01/01/2027):** adicionada comparação racional de intervalos de germes na mesma direção, com classificação de igualdade e inclusão; CI pendente.
+
+**AH.7.593-C15 (01/01/2027):** adicionada comparação exata de suportes de retas levantadas e intervalos no cubo fundamental; CI pendente.

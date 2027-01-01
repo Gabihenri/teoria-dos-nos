@@ -531,3 +531,6 @@
 - **AH.7.738-C15 (corrigida)** — subgrupos abelianos maximais: CI `53124100950` aprovada; contagem `1+2^(2k)`, com `B_v` normal somente para k=1.
 - **AH.7.739-C15 (corrigida)** — quociente central generalizado diedral e interseções: CI `53124105804` aprovada.
 - **AH.7.740-C15** — quatro órbitas de conjugação dos `B_v`, cada uma de tamanho `2^(2k-2)`: CI `53124168408` aprovada.
+
+
+- **AH.7.741-C15** — normalizadores dos maximais \(B_v\): \(N(B_v)/B_v\cong C_2^2\), índice \([Q_k:N(B_v)]=2^{2k-2}\), em acordo com AH.740. CI dedicada pendente.

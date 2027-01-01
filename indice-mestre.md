@@ -368,3 +368,5 @@
 
 
 - [Etapa AH.7.663-C15 — certificados racionais de separação estrita do domínio — 01/01/2027](diario_de_pesquisa/etapa-583cz3ah7-663-c15-certificados-separacao-estrita-2027-01-01.md) — 38 hiperplanos transportados sem incidência ficam 36 acima e 2 abaixo do cubo; 8 hiperplanos padrão ficam acima. Margem absoluta mínima 1/2. CI 53085175476 aprovada.
+
+- **AH.7.678-C15 — Estrutura de cliques maximais dos grafos de adjacência:** homologada computacionalmente; CI 53095979546 aprovada. [Registro](diario_de_pesquisa/etapa-583cz3ah7-678-c15-estrutura-cliques-2027-01-01.md).

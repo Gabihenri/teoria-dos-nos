@@ -573,3 +573,4 @@
 - **AH.7.766-C15** — centralizador da ação residual de S₃ em GL(R): trivial; CI `53127938713` homologada.
 - **AH.7.767-C15** — normalizador da ação residual de S₃ em GL(R): coincide com a imagem S₃, ordem 6; CI `53128168444` homologada.
 - **AH.7.768-C15** — anel de endomorfismos equivariantes do módulo residual: F₂ × F₂; dois projetores não triviais; CI `53128336351` homologada.
+- **AH.7.769-C15** — estabilizador dos fatores residuais: GL(1,2) × GL(2,2) ≅ S₃; automorfismos S₃-equivariantes apenas identidade; CI pendente.

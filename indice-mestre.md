@@ -1,3 +1,4 @@
+- **AH.7.837 — retificação:** a CI `53192304982` passou para 214 raízes, mas zero de determinante é apenas candidato de alinhamento com a reta suporte, não contato nos segmentos finitos. O rótulo foi corrigido; nova CI `53192620454` pendente.
 - **AH.7.836 — TN-V-008:** CI `53192411352` aprovada; 217 amostras racionais em células complementares preservaram um cruzamento próprio por par. Resultado pontual, não certificado de isotopia.
 - **AH.7.838 — TN-V-008:** agrupador exato de instantes algébricos simultâneos implementado; CI e interpretação geométrica pendentes.
 - **AH.7.837 — TN-V-008:** implementada classificação exata local de eventos algébricos por sinais racionais certificados; compatibilidade global e CI pendentes.

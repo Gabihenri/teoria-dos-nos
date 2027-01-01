@@ -659,3 +659,8 @@ Pesquisa C15: AH.7.728 — obstrução à conjugação afim completa M1–M2: to
 
 
 Pesquisa C15: AH.7.729 — obstrução exata à conjugação afim completa M1–M3: todo intertwiner integral tem determinante par, impossibilitando a parte linear em GL(4,Z), independentemente da translação. CI dedicada a confirmar.
+
+
+
+
+Pesquisa C15: AH.7.730 — não isomorfismo abstrato dos grupos de Bieberbach M1 e M3: a característica do reticulado de translações exigiria intertwiner unimodular, impossível pela obstrução de determinante par de AH.729. CI dedicada a confirmar.

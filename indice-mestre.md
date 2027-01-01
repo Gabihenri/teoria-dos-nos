@@ -604,3 +604,4 @@
 - **AH.7.795-C15** — a ação de G=Aut(N)/K≅S4 nas duas classes de seções sob K é trivial nos 21 casos enumerados; ambas permanecem distintas sob Aut(N). CI 53138208326 aprovada. Casos D8 (M2/M3, k=1) não incluídos.
 - **AH.7.796-C15** — M2/M3, k=1 (quociente D8): busca integral limitada |Uij|≤2 encontrou 1024 seções e 32 órbitas H de tamanho 32 em cada modelo. CI 53138938435 aprovada; não é classificação exaustiva.
 - **AH.7.796-C15** — nos casos D8 M2/M3, k=1, busca limitada a |Uij|≤2 encontrou 1024 seções e 32 órbitas H de tamanho 32 em cada modelo. CI 53139003975 aprovada. Não é classificação exaustiva; U fora da faixa ainda pode acrescentar casos.
+- **AH.7.797-C15** — em M2/M3, k=1, a ação dos geradores de Gamma(2) leva parte das 32 órbitas H para fora da amostra limitada AH.796: 32/32, 16/32, 0/32 e 32/32 imagens internas. CI 53139246898 aprovada. A amostra D8 não é fechada nem exaustiva.

@@ -56,6 +56,8 @@ riii_svg = (ROOT / "diagramas" / "reidemeister-III.svg").read_text(encoding="utf
 assert "M735 330 C820 330 875 295 915 270" in ri_svg
 assert "C895 250 895 250 915 270" in ri_svg
 assert "M900 255 L930 285" in ri_svg
+assert 'M735 330 C820 330 875 295 915 270 C955 245 970 170 900 150 C820 130 820 215 875 240 C895 250 895 250 915 270 C955 310 1005 330 1095 330" marker-end="url(#end)"' in ri_svg
+assert 'M735 330 C820 330 875 295 915 270 C955 245 970 170 900 150" marker-end="url(#end)"' not in ri_svg
 assert "M860 210 C900 210 900 390 940 390" in rii_svg
 assert "C1240 390 1240 210 1300 210" in rii_svg
 assert "M860 300 C1000 300 1140 300 1260 300" in rii_svg

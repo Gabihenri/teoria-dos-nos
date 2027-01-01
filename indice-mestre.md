@@ -650,6 +650,7 @@ A prioridade imediata é preparar o Livro, Volume I de Teoria dos Nós. Dossiê 
 - [Inventário visual](docs/livro-volume-I/visual-inventory.md) — SVGs existentes e recursos ainda necessários.
 - [Padrão de manuscrito](docs/livro-volume-I/manuscript-standard.md) — estrutura LaTeX, figuras, tabelas, equações, referências e índice.
 - [Decisões pendentes do autor](docs/livro-volume-I/author-decisions.md).
-- [Auditoria editorial dos capítulos 1–6](docs/livro-volume-I/audit-capitulos-01-06.md) — identifica pontos fortes, lacunas, riscos e ordem recomendada de preparação das primeiras amostras.
+- [Auditoria editorial dos capítulos 1–6](docs/livro-volume-I/audit-capitulos-01-06.md)
+- [Figura vetorial de trabalho do movimento I (TN-V-006)](diagramas/reidemeister-I.svg) — criada; não aprovada até revisão matemática. — identifica pontos fortes, lacunas, riscos e ordem recomendada de preparação das primeiras amostras.
 
 **Ressalva C15:** a identificação da colagem geométrica original com os modelos algébricos auxiliares e a questão da torção de Whitehead associada a C15 permanecem em aberto. Nenhuma síntese editorial deve apresentar a torção C15 como resolvida.

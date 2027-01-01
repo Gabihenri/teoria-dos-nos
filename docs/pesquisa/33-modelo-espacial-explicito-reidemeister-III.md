@@ -143,3 +143,16 @@ CI AH.863 (`53198033894`): **success**. As seis reparametrizações PL foram ver
 ## 33.11. Retificação de fronteira — AH.866
 
 A transformação (F_t(x,y,z)=(x,y+t z(z-1)/2,z)) fixa A e B, mas, na versão compacta (x\in[-1/2,1/2]), desloca os dois extremos de C por ((0,t,0)). CI AH.866 (`53198725567`) confirma essa conta exatamente. Assim, a transformação fornece isotopia ambiente da configuração não marcada, mas **não** uma isotopia relativa aos seis extremos marcados. Uma correção de fronteira adicional seria necessária para obter essa conclusão no modelo compacto. A isotopia relativa aos extremos da AH.858 pertence à candidata PL específica e permanece logicamente separada.
+
+
+## 33.12. AH.867 — forma normal com fronteira marcada fixa
+
+A ressalva da AH.866 é resolvida para uma nova família, modificando o cisalhamento por um fator que se anula nos extremos horizontais:
+\[
+\widetilde F_t(x,y,z)=\left(x,y+t(1-4x^2)\frac{z(z-1)}2,z\right).
+\]
+O fator (1-4x^2) zera em (x=\pm1/2), enquanto (z(z-1)/2) zera nos níveis de A e B. Logo, os seis extremos marcados permanecem fixos. A transformação tem jacobiano 1 e inversa obtida subtraindo o mesmo termo; portanto, fornece uma isotopia ambiente da nova família relativa aos seis extremos.
+
+O fio C passa a ser (C_t(x)=(x,-x+t(1-4x^2),-1)). Os cruzamentos projetados são (x_{AB}=0), (x_{AC}) raiz de (x=t(1-4x^2)) e (x_{BC}) raiz de (2x=t(1-4x^2)). CI AH.867 (`53199263544`) verificou exatamente, para (t=\pm1/4), as raízes interiores (x_{AC}=\pm(\sqrt2-1)/2) com sinal de t e (x_{BC}=\pm(\sqrt5-2)/2) com sinal de t, além da fixação dos seis extremos.
+
+**Limite:** esta é uma forma normal corrigida, diferente da família linear anterior. Não está identificada ponto a ponto com as poligonais do SVG TN-V-008 nem com a candidata PL da AH.858. A etapa verifica os dois valores (t=\pm1/4), não uma classificação completa de todos os eventos para todo (t\in[-1/4,1/4]).

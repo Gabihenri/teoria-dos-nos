@@ -19,3 +19,14 @@ Os cruzamentos projetados satisfazem (x_{AB}=0), (x_{AC}=t(1-4x_{AC}^2)) e (2x_{
 **Limite:** esta família corrigida fixa a fronteira, mas altera as coordenadas dos cruzamentos em relação à forma normal linear anterior. A etapa não identifica a família corrigida com o SVG TN-V-008 nem com a candidata PL da AH.858. A unicidade das raízes é verificada para os dois parâmetros dos painéis, não ainda como um teorema global para todo o intervalo temporal.
 
 Verificador: `verificadores/tn_v_008_endpoint_fixed_normal_form.py`. Workflow: `.github/workflows/tn-v-008-endpoint-fixed-normal-form.yml`.
+
+
+## Resultado da CI — 01/01/2027
+
+CI AH.867 `53199263544`: **success**. A transformação corrigida
+\[
+\widetilde F_t(x,y,z)=\left(x,y+t(1-4x^2)\frac{z(z-1)}2,z\right)
+\]
+fixa os seis extremos marcados. Seu jacobiano é identicamente 1 e a inversa é explícita. A imagem de C é (C_t(x)=(x,-x+t(1-4x^2),-1)). Para (t=-1/4), os cruzamentos têm (x_{AB}=0), (x_{AC}=1/2-\sqrt2/2), (x_{BC}=1-\sqrt5/2). Para (t=1/4), têm (x_{AB}=0), (x_{AC}=-1/2+\sqrt2/2), (x_{BC}=-1+\sqrt5/2). Em ambos os painéis, os três valores são distintos e os dois cruzamentos AC e BC são interiores ao intervalo.
+
+A CI certifica uma família ambiente com fronteira marcada fixa e os dois painéis amostrados. A correção altera as coordenadas dos cruzamentos em relação à forma normal linear da AH.862; a identificação com a candidata PL do SVG permanece aberta.

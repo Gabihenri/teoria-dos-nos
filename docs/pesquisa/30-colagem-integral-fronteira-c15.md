@@ -1892,3 +1892,7 @@ Nas 75 observações aresta-árvore, a carga geodésica (produto dos tamanhos da
 ### 30.222 — AH.7.716-C15: carga geodésica dos vértices
 
 A carga de um vértice conta pares cujos caminhos geodésicos passam por ele. Nas 15 árvores, C0 e S2 têm perfil (0:3, 4:4, 6:4, 7:1, 8:3), soma 71 por vértice; C1, C2, S0 e S1 têm (0:8, 4:5, 6:2), soma 32 por vértice. A soma global é 270. Os perfis respeitam a involução. CI 53116076663 aprovada.
+
+### 30.223 — AH.7.717-C15: identidade entre cargas geodésicas de arestas e vértices
+
+Em cada árvore geradora, a soma das cargas das arestas é o índice de Wiener W; a soma das cargas dos vértices internos é W−15, pois cada um dos 15 pares contribui com d−1 vértices internos. Portanto, a diferença é exatamente 15 em todas as 15 árvores. As distribuições são W=(29:1, 31:6, 35:8) e soma de cargas de vértices=(14:1, 16:6, 20:8). Totais globais 495, 270 e diferença 225. CI 53116687271 aprovada.

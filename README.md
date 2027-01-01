@@ -362,3 +362,5 @@ O quociente \(W_i=H^1(F_2)/\operatorname{im}H^1(\mathbb Z)\) é útil para conta
 **AH.7.562-C15 (31/12/2026):** corrigida a computação do termo central no transporte M2–M3: a imagem de uma palavra ordenada deve ser calculada como produto ordenado das imagens dos geradores, incluindo os termos de comutação. CI de regressão pendente.
 
 **AH.7.563-C15 (31/12/2026):** recomputação dos padrões detalhados de estabilizadores de AH.547–548 usando a base saturada corrigida, sem impor previamente a realização dos cinco subgrupos abstratos. CI pendente.
+
+**AH.7.563-C15:** homologada computacionalmente (CI `53062568293`): cinco padrões de estabilizadores em M1, M2 e M3; 4096 verificações de invariância sob mudanças centrais; transporte M2–M3 aprovado no ansatz finito. **AH.7.564-C15:** auditoria de órbitas de gauge em andamento.

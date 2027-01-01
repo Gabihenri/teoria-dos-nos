@@ -593,3 +593,6 @@
 - **AH.7.786-C15** — grafo quociente de Bass–Serre é um ciclo de seis arestas; Betti₁=1; gerador do núcleo corresponde ao ciclo; CI pendente.
 - **AH.7.787-C15** — árvore geradora com 5 arestas identifica uma única corda, geradora do núcleo cíclico; CI pendente.
 - **AH.7.788-C15** — gerador explícito do núcleo: (ba)³, a=(2 3)∈A\V₄, b=(1 2)∈B\V₄; CI pendente.
+- **Auditoria AH.7.734-C15** — CI `53132800493` aprovada; a execução anterior `53123518903` falhou.
+- **AH.7.760-C15** — redução estrutural sem workflow/CI própria; não homologada por CI.
+- **AH.7.789-C15** — levantamento finito e defeito central de (ba)³; execução CI em auditoria.

@@ -2178,3 +2178,23 @@ CI dedicada a confirmar. Escopo: apenas M1–M3; não identifica a colagem
 original C15 nem resolve \(Wh(C_{15})\). Verificador:
 `verificadores/ah7736_c15_nilpotent_quotient_centralizers.py`.
 Diário: `diario_de_pesquisa/etapa-583cz3ah7-736-c15-centralizadores-quocientes-nilpotentes-2027-01-01.md`.
+
+
+
+### 30.243 — AH.7.737-C15: classes de conjugação em \(Q_k\)
+
+Para \(Q_k=\Gamma/(2^kD)\), \(D=(H-I)\Lambda\), a classe de
+uma translação é \(\{t_v,t_{Hv}\}\), com tamanho 1 quando
+\((H-I)v\in2^kD\), e 2 caso contrário. Para \(x=t_vg\),
+\[
+\operatorname{Cl}(x)=\{t_{v+d}g:d\in D/2^kD\},
+\qquad |\operatorname{Cl}(x)|=2^{2k},
+\]
+pois a conjugação por translações percorre exatamente \(D\), e
+\(D\) tem posto 2. A conjugação por \(g\) não amplia essa órbita,
+já que \((H-I)v\in D\). Resultado para os três modelos codificados;
+não constitui identificação topológica da colagem C15 nem resolve
+\(Wh(C_{15})\).
+
+Verificador: `verificadores/ah7737_c15_nilpotent_quotient_conjugacy_classes.py`.
+Diário: `diario_de_pesquisa/etapa-583cz3ah7-737-c15-classes-conjugacao-quocientes-nilpotentes-2027-01-01.md`.

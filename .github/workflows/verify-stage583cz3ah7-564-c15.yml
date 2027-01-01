@@ -1,0 +1,23 @@
+name: Run AH.7.564-C15 gauge orbit-stabilizer regression
+on:
+  push:
+    branches: [main]
+    paths:
+      - "verificadores/ah7564_c15_gauge_orbit_stabilizer_regression.py"
+      - "verificadores/ah7532_c15_survivor_gauge_orbits.py"
+      - "verificadores/ah7557_c15_recompute_stabilizers_saturated_kernel.py"
+      - "verificadores/ah7558_c15_stabilizer_transport_m2_m3.py"
+      - ".github/workflows/verify-stage583cz3ah7-564-c15.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  regression:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - run: python -m pip install sympy
+      - run: python verificadores/ah7564_c15_gauge_orbit_stabilizer_regression.py

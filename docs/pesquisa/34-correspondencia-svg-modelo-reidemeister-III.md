@@ -207,3 +207,14 @@ Diário: [AH.7.838 — agrupamento exato de instantes algébricos simultâneos](
 
 
 **Retificação AH.837:** a CI `53192304982` classificou 214 raízes de determinantes, mas um determinante nulo apenas indica alinhamento de um ponto com a reta suporte do segmento; não garante que o ponto esteja no segmento finito. O verificador foi corrigido para rotular esses casos como candidatos que exigem teste de incidência finita. Não se afirma que os 214 registros sejam contatos geométricos.
+
+
+## 34.16. AH.7.839 — incidência em segmentos finitos
+
+A AH.7.839 refina os eventos de orientação: quando um extremo está alinhado com a reta suporte do segmento oposto, testa-se exatamente se ele está entre os dois extremos móveis desse segmento. Para cada coordenada, a condição é expressa pelo sinal não positivo do produto das diferenças em relação aos extremos. Os sinais no instante algébrico são certificados por máximo divisor comum e avaliação intervalar racional.
+
+Verificador: `verificadores/tn_v_008_finite_segment_incidence.py`.
+
+**Limite:** a incidência é registrada por raiz e par de segmentos. Ainda são necessárias deduplicação por ponto/instante, classificação dos contatos e compatibilidade global entre as três poligonais. Não é certificado de isotopia.
+
+Diário: [AH.7.839 — incidência de segmentos finitos em instantes algébricos](../diario_de_pesquisa/etapa-583cz3ah7-839-tn-v-008-incidencia-segmentos-finitos-2027-01-01.md).

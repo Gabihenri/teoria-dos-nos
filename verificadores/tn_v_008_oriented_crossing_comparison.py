@@ -62,6 +62,7 @@ def svg_pair_signs(paths):
 
 
 def normal_pair_signs(t):
+    x=sp.symbols("x", real=True)
     tangents={
       "A":(sp.Integer(1),sp.Integer(0)),
       "B":(sp.Integer(1),sp.Integer(1)),

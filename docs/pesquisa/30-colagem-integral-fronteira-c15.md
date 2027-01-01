@@ -2987,4 +2987,4 @@ Esta classificação é do coeficiente trivial C2; não classifica a
 extensão integral original.
 
 Diário: `diario_de_pesquisa/etapa-583cz3ah7-775-c15-extensoes-centrais-s3-c2-2027-01-01.md`.
-CI: pendente.
+CI: run `53129788297` concluído com sucesso (job `verify`, etapa `Verify central extensions of S3 by C2`).

@@ -177,3 +177,16 @@ Diário: [AH.7.836 — classificação exata dos intervalos entre eventos](../di
 
 
 **Resultado computacional AH.835:** CI 53192014121 aprovada; 1.576 polinômios de evento, grau máximo 2, e 214 raízes em 0<t<1 contadas com multiplicidade. A contagem não é uma contagem de cruzamentos proibidos; a classificação geométrica continua pendente.
+
+
+## 34.14. AH.7.837 — classificação algébrica dos eventos de segmentos
+
+A AH.7.837 avalia os quatro determinantes de orientação de cada par de segmentos no mesmo instante algébrico. Zeros compartilhados são detectados por máximo divisor comum; sinais não nulos são certificados por avaliação intervalar racional com refinamento.
+
+Os registros distinguem interseção própria no instante do evento, contato colinear/tangencial e ausência de interseção entre os segmentos finitos. A categoria colinear/tangencial é conservadora e não separa ainda tangência de sobreposição colinear.
+
+Verificador: `verificadores/tn_v_008_event_classification.py`.
+
+**Limite:** o agrupamento global de eventos simultâneos, a compatibilidade do grafo completo de incidência e o levantamento que preserva A>B>C ainda precisam ser certificados. A CI desta etapa deve ser consultada antes de homologar os resultados.
+
+Diário: [AH.7.837 — classificação algébrica dos eventos de segmentos](../diario_de_pesquisa/etapa-583cz3ah7-837-tn-v-008-classificacao-algebrica-eventos-2027-01-01.md).

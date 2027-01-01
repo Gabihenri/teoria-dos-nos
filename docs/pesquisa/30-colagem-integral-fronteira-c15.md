@@ -2900,7 +2900,7 @@ de S3 ao longo desse quociente. Assim, V4 age trivialmente em R.
 O resultado permanece restrito ao módulo residual finito.
 
 Diário: `diario_de_pesquisa/etapa-583cz3ah7-770-c15-fatoracao-representacao-s4-v4-2027-01-01.md`.
-CI: pendente.
+CI: run `53128818032` concluído com sucesso (job `verify`, etapa `Verify residual representation factorization`).
 
 ### 30.276 — AH.7.771-C15: homomorfismos equivariantes de V4 em R
 

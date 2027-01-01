@@ -180,3 +180,8 @@ A próxima etapa deve explorar uma pergunta matemática distinta e não apenas r
 
 - [AH.7.692-C15 — grafo bipartido de incidência](../diario_de_pesquisa/etapa-583cz3ah7-692-c15-grafo-bipartido-incidencia-2027-01-01.md) — conectividade, graus e pontes certificados.
 - [Capítulo 30, seção 30.198](30-colagem-integral-fronteira-c15.md) — resultados e limites.
+
+## Atualização AH.7.693-C15 — classificação das pontes
+
+- [AH.7.693-C15 — classificação das pontes de incidência](../diario_de_pesquisa/etapa-583cz3ah7-693-c15-classificacao-pontes-incidencia-2027-01-01.md) — quatro pontes pendentes no padrão; nenhuma no transportado.
+- [Capítulo 30, seção 30.199](30-colagem-integral-fronteira-c15.md) — decomposição após remoção das pontes.

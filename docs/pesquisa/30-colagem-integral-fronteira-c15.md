@@ -1194,3 +1194,10 @@ Detalhes: [AH.7.544-C15](../../diario_de_pesquisa/etapa-583cz3ah7-544-c15-subgru
 A mudança t'_i=z^{r_i}t_i induz F_r(v,k)=(v,k+<r,v>) em coordenadas internas, com F_r^{-1}=F_r. Assim, o estabilizador é transportado por F_r^{-1}; sua projeção vetorial é preservada, embora a coordenada central dependa da apresentação. A mudança externa s'=z^e s é trivial em (phi,u), pois z²=1 e phi(z)=z.
 
 Detalhes: [AH.7.545-C15](../../diario_de_pesquisa/etapa-583cz3ah7-545-c15-transporte-estabilizador-mudanca-levantamento-2026-12-31.md).
+
+
+## 30.113 — AH.7.546-C15: órbitas dos estabilizadores
+
+Sob F_r(v,k)=(v,k+<r,v>), as duas coordenadas centrais de cada resíduo vetorial aceito são permutadas. Como ambas pertencem ao estabilizador, o conjunto é invariável sob todas as 16 mudanças r em F2^4. A invariância é do subconjunto, não de cada representante individual, e permanece restrita ao ansatz de classe dois.
+
+Detalhes: [AH.7.546-C15](../../diario_de_pesquisa/etapa-583cz3ah7-546-c15-orbitas-estabilizadores-mudancas-levantamento-2026-12-31.md).

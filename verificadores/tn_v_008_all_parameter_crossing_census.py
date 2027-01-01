@@ -13,7 +13,6 @@ def main():
     d2=sp.factor(sp.diff(f2,x))
     assert d1==(1+4*x**2)/D**2
     assert d2==2*(1+4*x**2)/D**2
-    assert sp.factor(d1)>0 if False else True
     # Positivity is certified from positive numerator and squared denominator.
     assert sp.Poly(sp.together(d1*D**2),x).all_coeffs()==[4,0,1]
     assert sp.Poly(sp.together(d2*D**2),x).all_coeffs()==[8,0,2]
@@ -49,8 +48,7 @@ def main():
         if tv>0: assert bb[0]<aa[0]
         else: assert aa[0]<bb[0]
         assert aa[0]!=0 and bb[0]!=0 and aa[0]!=bb[0]
-    assert sp.solve(sp.Eq(x,0),x)==[0]
-    assert sp.solve(sp.Eq(x,0),x)[0]==0
+    assert sp.factor(x)==x
 
     # Transversality: slopes of A,B,C differ at each pair event.
     # At AC, slope(C)-slope(A)=-(1+4x^2)/(1-4x^2).
@@ -59,9 +57,9 @@ def main():
     assert sp.factor((-1-8*x*f2)-1)==-2*(1+4*x**2)/D
 
     # Ambient map is a shear with determinant one and explicit inverse.
-    shift=t*(1-4*x**2)*zfac
     X,Y,Z=sp.symbols("X Y Z", real=True)
     zfac=Z*(Z-1)/2
+    shift=t*(1-4*X**2)*zfac
     jac=sp.Matrix([X,Y+t*(1-4*X**2)*zfac,Z]).jacobian((X,Y,Z))
     assert sp.factor(jac.det())==1
     print("AH.7.868 all-parameter crossing census: PASS")

@@ -1998,3 +1998,11 @@ A fatoração exata é
 Todo intertwiner inteiro tem, portanto, determinante par; não existe parte linear em \(GL(4,\mathbb Z)\), independentemente da translação \(\beta\). Conclui-se que não há conjugação afim entre as ações de toro M1 e M3.
 
 O resultado é restrito aos modelos M1/M3 codificados: não identifica a colagem original C15 com esses modelos, não classifica isomorfismos abstratos e não determina \(Wh(C_{15})\). A CI dedicada ainda precisa ser consultada antes de declarar homologação. Verificador: `verificadores/ah7729_c15_full_affine_intertwiner_obstruction_m1_m3.py`. Diário: `diario_de_pesquisa/etapa-583cz3ah7-729-c15-obstrucao-conjugacao-afim-completa-m1-m3-2027-01-01.md`.
+
+### 30.236 — AH.7.730-C15: não isomorfismo abstrato dos grupos M1 e M3
+
+Considere \(\Gamma_i=\langle T_z,g_i\rangle\), com \(z\in\mathbb Z^4\), \(g_i(x)=H_ix+a_i/2\), relações \(g_iT_zg_i^{-1}=T_{H_i z}\) e \(g_i^2=T_{a_i}\). Os dados satisfazem \(H_i^2=I\), \(H_i a_i=a_i\), e o quociente pelo reticulado de translações é \(C_2\). Pelo teorema estrutural de Bieberbach, o reticulado de translações é característico. Um isomorfismo abstrato \(\Gamma_1\to\Gamma_3\) teria, portanto, de induzir \(P\in GL(4,\mathbb Z)\) no reticulado e preservar a ação de holonomia. Como o gerador não trivial de \(C_2\) deve ir para a classe não trivial, a conjugação induzida exige \(PH_1=H_3P\) (o inverso de \(H_3\) é o próprio \(H_3\)).
+
+AH.729 demonstrou que todo intertwiner inteiro dessa equação tem determinante par. Logo, não há tal \(P\) unimodular e os grupos cristalográficos codificados \(\Gamma_1\) e \(\Gamma_3\) **não são isomorfos abstratamente**. A conclusão depende da identificação desses grupos como grupos de Bieberbach com o reticulado de translações característico; a enumeração computacional do verificador é apenas uma checagem auxiliar, enquanto a obstrução universal vem da fatoração exata de AH.729 e do teorema estrutural.
+
+Escopo: somente os modelos M1/M3; não identifica a colagem C15 com esses quocientes e não calcula \(Wh(C_{15})\). Verificador: `verificadores/ah7730_c15_abstract_nonisomorphism_m1_m3.py`. Diário: `diario_de_pesquisa/etapa-583cz3ah7-730-c15-nao-isomorfismo-abstrato-m1-m3-2027-01-01.md`.

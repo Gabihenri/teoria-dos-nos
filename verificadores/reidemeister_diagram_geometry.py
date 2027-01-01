@@ -78,7 +78,41 @@ ri_over_tangent = (120.0, -75.0)
 ri_under_tangent = (60.0, 60.0)
 assert cross(ri_over_tangent, ri_under_tangent) == 11700.0
 assert len([p for p in ri_paths.values() if p.attrib.get("class") == "curve"]) >= 2
-print("RI: one connected immersed path; one repeated crossing; continuous overpass bridge; narrow underpass-only gap; true endpoint arrow.")
+
+# Sample the five cubic pieces in parameter order and count every
+# non-adjacent polyline self-intersection, including endpoint-to-endpoint
+# coincidences at the two visits to the declared double point.
+ri_cubics = [
+    ((735,330),(820,330),(875,295),(915,270)),
+    ((915,270),(955,245),(970,170),(900,150)),
+    ((900,150),(820,130),(820,215),(875,240)),
+    ((875,240),(895,250),(895,250),(915,270)),
+    ((915,270),(955,310),(1005,330),(1095,330)),
+]
+ri_polyline = []
+for cubic in ri_cubics:
+    samples = []
+    for step in range(101):
+        t = step / 100
+        u = 1 - t
+        point = tuple(
+            u**3*cubic[0][i] + 3*u**2*t*cubic[1][i]
+            + 3*u*t**2*cubic[2][i] + t**3*cubic[3][i]
+            for i in range(2)
+        )
+        samples.append(point)
+    ri_polyline.extend(samples if not ri_polyline else samples[1:])
+ri_self_intersections = set()
+for i in range(len(ri_polyline)-1):
+    for j in range(i+2, len(ri_polyline)-1):
+        point = segment_intersection(ri_polyline[i], ri_polyline[i+1],
+                                     ri_polyline[j], ri_polyline[j+1])
+        if point is not None:
+            ri_self_intersections.add((round(point[0], 2), round(point[1], 2)))
+assert ri_self_intersections == {(915.0, 270.0)}, (
+    f"RI must have exactly one self-crossing at (915,270), found {ri_self_intersections}"
+)
+print("RI: one connected immersed path; exactly one geometric self-crossing; continuous overpass; narrow underpass-only gap; true endpoint arrow.")
 # Mirroring reverses the planar orientation, hence the crossing sign, while
 # preserving one connected arc and the over/under relation.
 mirror_root = ET.fromstring(ri_mirror_svg)

@@ -32,6 +32,14 @@ plugins:
 
 nav:
   - Início: index.md
+  - Livro — Volume I:
+      - Visão geral: livro-volume-I/index.md
+      - Proposta editorial (EN): livro-volume-I/proposal-en.md
+      - Capítulos 1–43: livro-volume-I/chapter-map-pt.md
+      - Checklist de submissão: livro-volume-I/submission-checklist.md
+      - Inventário visual: livro-volume-I/visual-inventory.md
+      - Padrão do manuscrito: livro-volume-I/manuscript-standard.md
+      - Decisões do autor: livro-volume-I/author-decisions.md
   - Pesquisa matemática:
       - Visão geral: pesquisa/index.md
       - Programa e método: pesquisa/01-programa-e-metodo.md

@@ -1,30 +1,37 @@
 # AH.7.807-C15 — ação de C0 sobre os twists centrais
 
 **Data:** 2027-01-01  
-**Estado:** verificador e workflow criados; CI pendente.
+**Estado:** homologada por CI dedicada; run 53142937358, job verify, etapa Verify C0 action on central twists.
 
-## Pergunta
+## Resultado
 
-O fator integral C0 do núcleo K=H×C0, identificado em AH.754,
-pode introduzir transformações lineares adicionais no módulo
-de twists centrais H=Hom(V,T)≅F₂⁶?
+Para todos os modelos M1–M3 e k=1,…,8, o verificador
+reconstruiu W e os resíduos C0 mod 2:
+- dim W=1: |C0 mod 2|=8 (M1 para todo k; M2/M3 para k≥2);
+- dim W=2: |C0 mod 2|=1 (M2/M3 para k=1).
 
-## Resultado estrutural esperado
+Em todos os casos, os 64 elementos de
+H=Hom(V,T)≅F₂⁶ permanecem fixos. Isso decorre da definição
+de C0: ele age trivialmente em V e T, de modo que
+(c·φ)(v)=c_T φ(c_V⁻¹v)=φ(v).
 
-Por definição, C0 atua trivialmente em V e em T. A ação
-induzida sobre H é
-\[
-(c\cdot\phi)(v)=c_T\phi(c_V^{-1}v)=\phi(v).
-\]
-Logo, C0 fixa cada um dos 64 twists. O verificador reconstrói
-as classes residuais C0 mod 2 para cada modelo e k=1,…,8,
-confere seus tamanhos (8 quando dim W=1; 1 quando dim W=2)
-e verifica a identidade da ação em todo H.
+CI 53142937358: sucesso; 24 casos modelo/nível verificados,
+incluindo os tamanhos dos resíduos e a fixação de todos os
+64 twists.
+
+## Consequência
+
+C0 não acrescenta novas transformações lineares ao módulo
+H. Portanto, a obstrução da AH.806 continua válida para
+a ação induzida em H por elementos do núcleo K=H×C0:
+a parte C0, por si só, não transforma os mapas abstratos
+F,G da AH.805 em elementos da ação natural de Isom(β).
 
 ## Limites
 
-Isso determina a ação de C0 sobre H, não a conjugação de C0
-sobre levantamentos escolhidos de elementos de G nem sobre
-seções completas. A estrutura de K como produto direto não
-decide a cisão de 1→K→Aut(N)→G→1. O escopo segue sendo
-os normalizadores canônicos dos modelos codificados.
+A ação trivial sobre H não determina a conjugação de C0
+sobre levantamentos escolhidos de elementos de G ou sobre
+seções completas. Não decide se a extensão integral
+1→K→Aut(N)→G→1 cinde. Escopo: normalizadores canônicos
+dos modelos codificados; não é resultado topológico sobre
+a colagem original. Wh(C15) permanece em aberto.

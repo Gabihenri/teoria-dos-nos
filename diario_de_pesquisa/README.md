@@ -1347,3 +1347,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [AH.7.548-C15 — auditoria integrada dos núcleos e estabilizadores](etapa-583cz3ah7-548-c15-auditoria-integrada-nucleos-estabilizadores-2026-12-31.md) — verificação cruzada AH.542–AH.547.
 
 - [AH.7.549-C15 — invariância por mudança de base do núcleo](etapa-583cz3ah7-549-c15-invariancia-base-nucleo-2026-12-31.md) — teste de reparametrização integral.
+
+- [AH.7.550-C15 — equivalência integral entre os modelos](etapa-583cz3ah7-550-c15-equivalencia-integral-modelos-2026-12-31.md) — invariantes e intertwiners de (H,a).

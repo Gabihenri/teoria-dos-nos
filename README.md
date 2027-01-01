@@ -900,3 +900,6 @@ Nos casos não triviais, a ação em C₀/Γ(2) tem núcleo V₄ e imagem S₃, 
 
 
 **AH.7.856 — agrupamento algébrico homologado:** a CI `53196252523` agrupou os eventos de 394 pares de segmentos em 108 instantes algébricos globais. Cinco instantes apresentaram contatos finitos, com 10 incidências segmentares reduzidas a 5 pontos geométricos únicos (3 A–C, 2 B–C). Em cada ponto, duas incidências representam a mesma passagem por vértice PL. Isso explica parte das mudanças segmentares da AH.854, mas não certifica a preservação do diagrama em todo o intervalo.
+
+
+**AH.7.857 — censo das células abertas:** CI `53196507539` aprovada. As 108 raízes globais delimitam 109 células; em uma amostra racional de cada célula, os três pares de fios têm exatamente um ponto geométrico de cruzamento, com uma incidência segmentar por par. A conclusão é restrita às amostras exatas, não à constância em toda a célula, à informação over/under ou à isotopia ambiente.

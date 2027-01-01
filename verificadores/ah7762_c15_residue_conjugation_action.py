@@ -155,9 +155,24 @@ def main():
    centralizer=[p0 for p0 in autos
                 if all(p0[a[i]]==a[p0[i]] for a in image for i in range(8))]
    assert len(centralizer)==1,(name,k,len(centralizer))
+   # Normalizer: p^-1 S3 p = S3 as permutation groups on R.
+   def pinv(p0):
+    z=[0]*8
+    for i,j in enumerate(p0): z[j]=i
+    return tuple(z)
+   normalizer=[]
+   for p0 in autos:
+    pi=pinv(p0)
+    conjugate={tuple(p0[a[pi[i]]] for i in range(8)) for a in image}
+    if conjugate==image: normalizer.append(p0)
+   assert len(normalizer)==6,(name,k,len(normalizer))
+   assert set(normalizer)==set(image)
+   # Normalizer must preserve the unique fixed line and unique invariant plane.
+   assert all({p0[x] for x in fixed}==fixed for p0 in normalizer)
+   assert all({p0[x] for x in plane}==plane for p0 in normalizer)
    print(f"{name}, k={k}: |G|=24; image S3; kernel V4; "
-         f"invariant subspaces 0:1, 1:1, 2:1, 3:1; "
-         f"Aut(R)=GL(3,2) order 168; centralizer order 1.")
+         f"Aut(R)=GL(3,2) order 168; centralizer order 1; "
+         f"normalizer order 6 and equals image S3.")
  print("PASS: conjugation on C0/Gamma(2) is well-defined and exhaustively checked.")
  print("No conclusion is drawn about conjugation on the infinite subgroup Gamma(2).")
 if __name__=="__main__": main()

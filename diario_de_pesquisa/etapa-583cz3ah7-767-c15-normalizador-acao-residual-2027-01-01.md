@@ -1,7 +1,7 @@
 # AH.7.767-C15 — normalizador da ação residual
 
 **Data:** 2027-01-01  
-**Estado:** verificação CI pendente.
+**Estado:** homologada por CI dedicada (run `53128168444`; job `verify`, etapa `Verify residual action normalizer`, sucesso).
 
 Nos casos não triviais, a representação residual é
 \[

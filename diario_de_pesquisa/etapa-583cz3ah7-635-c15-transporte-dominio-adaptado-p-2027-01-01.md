@@ -1,7 +1,7 @@
 # AH.7.635-C15 — transporte exato para o domínio fundamental adaptado por P
 
 **Data:** 01/01/2027  
-**Estado:** implementação registrada; aguardando CI.
+**Estado:** homologada computacionalmente após CI `53076302690` (job `164355363236`, sucesso).
 
 ## Objetivo
 
@@ -23,6 +23,6 @@ Este verificador não é uma enumeração independente de todos os segmentos de 
 
 **Demonstrado algebricamente:** P induz conjugação afim entre os modelos no toro.
 
-**Em verificação computacional:** transporte exato da família finita de M2 e preservação das assinaturas de germes no domínio P-adaptado.
+**Verificado computacionalmente:** transporte exato de 1.086 segmentos e 2.172 germes; 96 classes de vértices transportadas bijetivamente; assinaturas preservadas (25.100 pares não colineares, 3.530 de raios opostos e 2.444 de mesmo raio), conforme CI `53076302690`.
 
 **Em aberto:** enumeração independente de M3 dentro de P([0,1]^4), comparação de completude e análise dos dados de colagem.

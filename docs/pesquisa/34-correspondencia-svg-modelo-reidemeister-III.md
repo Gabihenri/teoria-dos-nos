@@ -375,3 +375,14 @@ A CI `53195393518` foi aprovada: 169 pares de segmentos; 59 registros de raízes
 O resultado é uma auditoria de simplicidade individual dos fios. Não demonstra que a configuração dos três fios preserve exatamente os cruzamentos mútuos em todos os instantes, nem prova isotopia ambiente. Esses problemas permanecem como próximos alvos da pesquisa.
 
 Verificador: `verificadores/tn_v_008_root_separation_coverage.py`. Diário: [AH.7.853](../diario_de_pesquisa/etapa-583cz3ah7-853-tn-v-008-separacao-raizes-cobertura-celulas-2027-01-01.md).
+
+
+## 34.32. AH.854 — diagnóstico preliminar dos cruzamentos entre fios
+
+A primeira auditoria algébrica entre fios distintos examinou 394 pares de segmentos, 214 raízes algébricas e 692 verificações em células adjacentes. A execução corrigida identificou 14 incidências extremo-segmento e 16 mudanças do indicador de cruzamento por par de segmentos, sem segmentos degenerados. Como um cruzamento pode passar por um vértice da subdivisão PL e trocar de segmento representante, essas mudanças locais não podem ser interpretadas isoladamente como criação ou desaparecimento de cruzamento.
+
+A contagem estrita por pares de segmentos nos extremos foi A–B: 1→1, A–C: 0→1 e B–C: 1→1. A discrepância A–C pode envolver incidência em vértice, mas isso precisa ser verificado por uma contagem geométrica de pontos únicos, com deduplicação de segmentos adjacentes. A AH.854, portanto, **não está homologada** e não demonstra preservação dos cruzamentos projetados.
+
+A correspondência entre determinantes e extremos usada na rotina de incidência foi corrigida; a AH.851 foi reexecutada com sucesso na CI `53195883348`, mantendo seus 59 eventos sem contatos extremo-segmento. Essa correção não elimina a pendência inter-fios da AH.854.
+
+Próxima tarefa: agrupar eventos algébricos simultâneos e reconstruir, para cada par de fios, os pontos de interseção geométricos únicos em (t=0,1) e nos instantes críticos. Só então será possível distinguir passagem por vértice de alteração real da configuração.

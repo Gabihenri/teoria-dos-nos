@@ -1,7 +1,9 @@
 # AH.7.759-C15 — equações de composição para uma seção global
 
 **Data:** 2027-01-01  
-**Estado:** primeira execução falhou por referência incorreta à base canônica (`ah.E` em vez de `E`); corrigido em commit `acb1bbec6bbe60ade7fef6fc12936fbd26f02182`. Nova execução `53126693609` em andamento.
+**Estado:** primeira execução falhou por referê
+
+AH.7.759-C15: verificador homologado por CI dedicada (run `53126693609`; job `verify` e etapa `Verify pairwise section equations` concluídos com sucesso). O resultado certifica a enumeração de compatibilidade par a par; não prova existência de seção global.ncia incorreta à base canônica (`ah.E` em vez de `E`); corrigido em commit `acb1bbec6bbe60ade7fef6fc12936fbd26f02182`. Nova execução `53126693609` em andamento.
 
 Para cada \(g=(A_g,B_g)\in G\), a AH.758 constrói candidatos
 \(s(g)=(A_g,C_g,h_g)\) que levantam individualmente o automorfismo.

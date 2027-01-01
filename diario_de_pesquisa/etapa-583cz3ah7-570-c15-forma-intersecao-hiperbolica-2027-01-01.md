@@ -43,4 +43,4 @@ O resultado determina a forma de interseção no reticulado livre, não os parea
 
 ## Homologação
 
-Pendente da CI AH.570.
+**Homologada computacionalmente:** CI `53065890430` (job `164321694806`) concluiu com `success` no commit `982e4f11b5e3a17a3e8c0637af30796649a510b8`. O verificador confirmou, nos três modelos, a paridade de (m_i) e a mudança integral de base para (U=\left(\begin{smallmatrix}0&1\\1&0\end{smallmatrix}\right)).

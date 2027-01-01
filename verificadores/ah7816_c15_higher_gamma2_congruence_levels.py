@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""AH.7.816-C15: higher-level congruence separation of Gamma(2) pair orbits."""
+"""AH.7.816-C15: higher-level congruence separation of full GL Gamma(2) pair orbits."""
 import importlib.util
 from pathlib import Path
 from itertools import product

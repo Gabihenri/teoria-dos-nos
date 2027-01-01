@@ -3256,6 +3256,6 @@ c=u_b alpha_b(u_a) e alpha_g(u)=g~u g~^{-1}, então
 \]
 A fórmula vale sem supor que C0 seja abeliano.
 
-CI: run 53134544210 concluído com sucesso (job verify, etapa Verify lift defect in finite model). O verificador confirma a apresentação integral dos modelos auxiliares e os levantamentos construídos. Isso não identifica M1–M3 com a colagem topológica original C15. Além disso, a e b são apenas um transpositor em cada fator D8; não foram construídas seções completas dos fatores nem verificadas todas as relações internas e de amalgamação. Portanto a cisão da extensão integral global continua sem decisão, e a classe de Whitehead do problema original C15 permanece em aberto.
+CI: run 53134667625 concluído com sucesso (job verify, etapa Verify exact integral lifts and cube defect). O verificador confirma a apresentação integral dos modelos auxiliares e os levantamentos construídos. Isso não identifica M1–M3 com a colagem topológica original C15. Além disso, a e b são apenas um transpositor em cada fator D8; não foram construídas seções completas dos fatores nem verificadas todas as relações internas e de amalgamação. Portanto a cisão da extensão integral global continua sem decisão, e a classe de Whitehead do problema original C15 permanece em aberto.
 
 Diário: diario_de_pesquisa/etapa-583cz3ah7-789-c15-levantamentos-defeito-palavra-ba-cubo-2027-01-01.md.

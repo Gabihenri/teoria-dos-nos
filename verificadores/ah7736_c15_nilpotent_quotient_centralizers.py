@@ -22,6 +22,8 @@ def main():
  for name,H in MODELS.items():
   K=sub(H,I); D=cols(K)
   assert len(D)==2 and all(len(row)==2 for row in D)
+  assert mm(H,H)==I
+  assert mm(H,K)==tuple(tuple(-x for x in row) for row in K)
   assert mm(H,K)==tuple(tuple(-x for x in row) for row in K)
   # For x=t_v g, commutation with t_w is equivalent to (H-I)w=0 mod N.
   # Commutation with t_w g is equivalent to (H-I)(w-v)=0 mod N.

@@ -1,0 +1,18 @@
+name: AH.7.824-C15 full D8 reflection-fiber audit
+on:
+  push:
+    paths:
+      - 'verificadores/ah7824_c15_audit_d8_full_relations_reflection_fiber.py'
+      - 'diario_de_pesquisa/etapa-583cz3ah7-824-c15-auditoria-relacoes-d8-fibra-reflexao-2027-01-01.md'
+      - '.github/workflows/ah7824-c15-d8-full-relation-audit.yml'
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Verify full D8 reflection-fiber relations
+        run: python verificadores/ah7824_c15_audit_d8_full_relations_reflection_fiber.py

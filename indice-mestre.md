@@ -277,7 +277,7 @@
 
 - [Etapa AH.7.571-C15 — classificação abstrata do pareamento de ligação torsional — 01/01/2027](diario_de_pesquisa/etapa-583cz3ah7-571-c15-pareamento-ligacao-torsional-2027-01-01.md) — determina o tipo abstrato perfeito entre \(\operatorname{Tor}H^2\) e \(\operatorname{Tor}H^3\), de postos 2/1/1; a base dual explícita em \(H^3\) permanece aberta. CI `53124705096` aprovada.
 
-- [Etapa AH.7.572-C15 — cociclos integrais de Bockstein em grau três — 01/01/2027](diario_de_pesquisa/etapa-583cz3ah7-572-c15-bockstein-integral-grau3-2027-01-01.md) — constrói \(B_f=\delta\widetilde f/2\) para cada classe da base AH.567; imagem e independência em \(H^3(\mathbb Z)\) permanecem abertas. CI pendente.
+- [Etapa AH.7.572-C15 — cociclos integrais de Bockstein em grau três — 01/01/2027](diario_de_pesquisa/etapa-583cz3ah7-572-c15-bockstein-integral-grau3-2027-01-01.md) — constrói \(B_f=\delta\widetilde f/2\) para cada classe da base AH.567; imagem e independência em \(H^3(\mathbb Z)\) permanecem abertas. CI `53124998772` aprovada.
 
 - [Etapa AH.7.573-C15 — postos exatos do Bockstein de grau dois pela UCT — 01/01/2027](diario_de_pesquisa/etapa-583cz3ah7-573-c15-bockstein-uct-ranks-2027-01-01.md) — dimensões do núcleo e imagem determinadas; coordenadas explícitas ainda abertas. CI pendente.
 

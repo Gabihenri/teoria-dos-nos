@@ -1723,3 +1723,9 @@ A enumeração exata por cardinalidade, aplicada separadamente às componentes c
 ## 30.188. Conectividade por vértices das componentes não triviais (AH.7.682-C15)
 
 A enumeração exata de conjuntos separadores certifica conectividade por vértices igual a 3 para ambas as componentes não triviais: a transportada, com 10 vértices, e a padrão, com 23. Em cada caso existe exatamente um corte mínimo de três vértices, cuja remoção foi verificada como desconectante. A reconstrução independente reproduziu os grafos completos de 48 vértices/30 arestas e 31 vértices/156 arestas. A CI [53097936512](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/53097936512) passou. O resultado é restrito às componentes dos grafos finitos; não mede a conectividade do espaço topológico de colagem nem do nó e não resolve a classe de Whitehead pertinente a C15. Ver [registro AH.7.682-C15](../diario_de_pesquisa/etapa-583cz3ah7-682-c15-conectividade-vertices-grafos-2027-01-01.md).
+
+## 30.189 — AH.7.683-C15: estrutura dos separadores mínimos
+
+A auditoria exaustiva identificou separador mínimo único de três vértices em cada componente não trivial. No grafo transportado, o separador induz uma aresta e a remoção produz componentes residuais de tamanhos 1 e 6; cada vértice do separador conecta-se a ambas, com contagens [1,6]. No grafo padrão, o separador induz um triângulo e a remoção produz componentes de tamanhos 1 e 19; as contagens de incidência são [1,10], [1,12] e [1,16]. A execução CI 53098534025 foi aprovada.
+
+A conclusão é estritamente combinatória: a estrutura dos separadores distingue os grafos finitos considerados, mas não estabelece equivalência nem não equivalência topológica e não determina a torção de Whitehead.

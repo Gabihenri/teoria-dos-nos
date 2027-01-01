@@ -829,3 +829,5 @@ Nos casos não triviais, a ação em C₀/Γ(2) tem núcleo V₄ e imagem S₃, 
 **AH.7.836 — TN-V-008:** teste exato das células racionais entre eventos adicionado; instantes algébricos e levantamento espacial continuam pendentes. Consulte [Capítulo 34, seção 34.13](docs/pesquisa/34-correspondencia-svg-modelo-reidemeister-III.md).
 
 **AH.7.837 — TN-V-008:** classificador algébrico de eventos de segmentos adicionado; a conclusão sobre isotopia continua em aberto. Consulte [Capítulo 34, seção 34.14](docs/pesquisa/34-correspondencia-svg-modelo-reidemeister-III.md).
+
+**AH.7.838 — TN-V-008:** agrupamento algébrico exato de eventos simultâneos implementado, sem alegação de isotopia concluída.

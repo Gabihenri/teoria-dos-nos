@@ -1517,3 +1517,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [AH.7.830 — auditoria dos extremos e da interpolação poligonal do TN-V-008](etapa-583cz3ah7-830-tn-v-008-auditoria-extremos-interpolacao-poligonal-2027-01-01.md) — análise racional dos extremos, ordem de fronteira, cruzamentos e obstrução ao alinhamento por uma única transformação afim; a interpolação PL relativa aos extremos permanece não demonstrada.
 
 - [AH.7.831 — correspondência PL explícita da fronteira marcada do TN-V-008](etapa-583cz3ah7-831-tn-v-008-correspondencia-pl-fronteira-marcada-2027-01-01.md) — homeomorfia PL entre discos abstratos com seis pontos marcados; sem interpolação das poligonais SVG.
+
+- [AH.7.841 — auditoria de interseção finita nos eventos algébricos](etapa-583cz3ah7-841-tn-v-008-auditoria-eventos-interseccao-finita-2027-01-01.md) — classifica os quatro sinais de orientação e testa interseção própria/contato finito; CI pendente.

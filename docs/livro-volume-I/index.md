@@ -37,7 +37,7 @@
 - [Inventário de recursos visuais](visual-inventory.md)
 - [Padrão de formatação do manuscrito](manuscript-standard.md)
 - [Lacunas e decisões do autor](author-decisions.md)\n- [Auditoria editorial dos capítulos 1–6](audit-capitulos-01-06.md)
-- [Auditoria da tradução inglesa do capítulo 4](ch04-translation-audit.md)\n- Figuras vetoriais de trabalho dos movimentos I, II e III: diagramas/reidemeister-I.svg (TN-V-006), diagramas/reidemeister-II.svg (TN-V-007; correção visual homologada) e diagramas/reidemeister-III.svg (TN-V-008). Nenhuma figura está liberada sem revisão matemática independente. — terminologia, escopo e pendências matemáticas; ainda não liberada como amostra.\n- Tradução de trabalho do capítulo 4: manuscrito/en/ch04-reidemeister-moves-draft.md (não final; requer revisão).
+- [Auditoria da tradução inglesa do capítulo 4](ch04-translation-audit.md)\n- Figuras vetoriais de trabalho dos movimentos I, II e III: diagramas/reidemeister-I.svg (TN-V-006), diagramas/reidemeister-II.svg (TN-V-007; correção visual homologada por CI e Pages (inspeção visual externa pendente)) e diagramas/reidemeister-III.svg (TN-V-008). Nenhuma figura está liberada sem revisão matemática independente. — terminologia, escopo e pendências matemáticas; ainda não liberada como amostra.\n- Tradução de trabalho do capítulo 4: manuscrito/en/ch04-reidemeister-moves-draft.md (não final; requer revisão).
 
 ## Regra de integridade editorial
 

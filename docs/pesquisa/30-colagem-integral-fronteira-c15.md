@@ -2729,3 +2729,16 @@ extensão integral de \(\operatorname{Aut}(N_v)\), nem permite
 transferir automaticamente resultados de quocientes finitos.
 
 Diário: `diario_de_pesquisa/etapa-583cz3ah7-760-c15-decomposicao-obstrucao-cisao-2027-01-01.md`.
+
+### 30.266 — AH.7.761-C15: quociente residual módulo 2
+
+Para \(C_0=\{(F,U):U|_W=I,\ F|_W=0\}\), a redução módulo 2
+tem imagem \(C_2^3\) quando \(\dim W=1\), com núcleo \(\Gamma(2)\);
+quando \(\dim W=2\), \(C_0=\Gamma(2)\) e a imagem é trivial.
+Assim, a redução finita não elimina o subgrupo de congruência infinito
+nos casos de dimensão um. A extensão integral com núcleo \(C_0\)
+permanece não decidida.
+
+Verificador: `verificadores/ah7761_c15_residual_kernel_mod2_quotient.py`.
+Diário: `diario_de_pesquisa/etapa-583cz3ah7-761-c15-quociente-residual-mod2-2027-01-01.md`.
+CI: pendente.

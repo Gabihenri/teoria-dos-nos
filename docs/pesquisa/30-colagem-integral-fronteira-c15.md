@@ -4161,3 +4161,23 @@ a cisão integral e não determina Wh(C15). Não identifica
 os modelos codificados com a colagem original.
 
 Diário: diario_de_pesquisa/etapa-583cz3ah7-819-c15-levantamentos-quadraticos-cruzados-2027-01-01.md.
+
+### 30.325 — AH.7.820-C15: fibras dos levantamentos quadráticos
+
+Para M2→M3, a aplicação que esquece a transformação
+central (U,F) e conserva a isometria (A,B) tem fibras
+uniformes: em k=1, 8 isometrias e exatamente 1 par (U,F)
+compatível por isometria; em k=2 e k=3, 24 isometrias
+e exatamente 8 pares (U,F) por isometria. Totais:
+8, 192 e 192 mapas compatíveis, respectivamente.
+Todas as transformações centrais são invertíveis em F₂⁴.
+
+CI 53149127162 aprovada. A multiplicidade é uniforme
+entre as isometrias em cada nível.
+
+**Limite:** isso classifica as fibras finitas da condição
+quadrática, mas não demonstra levantamento integral
+para reticulados ou grupos N_v completos. Não decide
+a cisão integral nem determina Wh(C15).
+
+Diário: diario_de_pesquisa/etapa-583cz3ah7-820-c15-fibras-levantamentos-quadraticos-2027-01-01.md.

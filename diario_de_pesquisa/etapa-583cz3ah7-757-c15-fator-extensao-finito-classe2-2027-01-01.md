@@ -1,7 +1,7 @@
 # AH.7.757-C15 — fator de extensão em um quociente de classe 2
 
 **Data:** 2027-01-01  
-**Estado:** verificador e CI dedicados criados; execução pendente.
+****Estado:** homologada por CI dedicada corrigida (run `53126284709`; job `verify` e etapa `Verify finite extension factor set` concluídos com sucesso). A primeira execução falhou por captura tardia de variáveis na closure e foi corrigida.ndente.
 
 Foi construído um modelo finito explícito de classe 2 com elementos
 \((u,z)\in V\times Z\), onde \(V=\mathbb F_2^3\) e

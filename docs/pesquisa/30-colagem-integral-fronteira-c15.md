@@ -4232,3 +4232,41 @@ Não identifica os modelos com a colagem original C15
 nem determina Wh(C15).
 
 Diário: diario_de_pesquisa/etapa-583cz3ah7-823-c15-cisao-integral-quociente-residual-2027-01-01.md.
+
+### 30.328 — AH.7.824-C15: errata das fibras de twists AH.802–AH.806
+
+A auditoria das relações completas de D8 corrigiu a
+interpretação das seções 30.307–30.311. Para a reflexão
+X=[[3,2],[-4,-3]], U_r=T e U_s=XT⁻¹, em M2/M3, k=1,
+os 4096 pares de twists haviam sido filtrados somente
+pela relação SRSR=1. A AH.824 verificou separadamente
+as ordens dos levantamentos e encontrou:
+
+- levantamentos R com R⁴=1: zero nos dois modelos;
+- levantamentos S com S²=1: zero nos dois modelos;
+- pares que satisfazem apenas SRSR=1: 512 em cada modelo;
+- seções D8 completas nessa fibra: zero em cada modelo.
+
+Assim, os conjuntos afins e as comparações AH.803–AH.806
+continuam corretos como cálculos sobre a equação isolada
+SRSR=1, mas não podem ser interpretados como famílias
+de seções D8. Ficam retiradas as afirmações anteriores
+de que essa fibra específica produzia 512 seções ou
+que a equivalência afim comparava famílias de seções.
+
+A AH.799 permanece um resultado separado: sua busca
+limitada |Uᵢⱼ|≤2 filtrou R⁴=1, S²=1 e SRSR=1 e encontrou
+1024 seções explícitas por modelo. Isso prova existência
+de seções nos modelos auxiliares M2/M3, k=1, mas não
+classifica todas as seções nem remove o limite da busca
+para a contagem total.
+
+CI da auditoria: 53152377342 aprovada.
+
+**Limite:** a errata não refuta a cisão da extensão auxiliar
+D8, pois há testemunhas separadas na AH.799. Corrige
+apenas a fibra particular AH.802 e as interpretações
+dependentes AH.803–AH.806. Wh(C15) e a identificação
+topológica com a colagem original permanecem em aberto.
+
+Diário: diario_de_pesquisa/etapa-583cz3ah7-824-c15-auditoria-relacoes-d8-fibra-reflexao-2027-01-01.md.

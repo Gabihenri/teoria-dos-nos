@@ -81,10 +81,10 @@ Esta auditoria não afirma que os movimentos matemáticos estejam incorretos; af
 ## 7. Ficha editorial provisória — TN-V-006\
 \
 - **Arquivo:** diagramas/reidemeister-I.svg\
-- **Legenda de trabalho (PT):** Movimento de Reidemeister I: um arco simples e um arco com uma volta que introduz exatamente um cruzamento. O ramo horizontal passa por cima do ramo vertical da volta; a transformação é local e reversível.\
+- **Legenda de trabalho (PT):** Movimento de Reidemeister I: um arco simples e um arco com uma volta que introduz exatamente um cruzamento. O primeiro ramo diagonal passa por cima do segundo ramo diagonal; a transformação é local e reversível.\
 - **Working caption (EN):** Reidemeister move I: a simple arc and an arc with a curl introducing exactly one crossing. The horizontal branch passes over the vertical branch of the curl; the local move is reversible.\
-- **Alt text (PT):** Dois painéis mostram, à esquerda, um arco simples sem cruzamentos e, à direita, o mesmo arco com uma volta e um cruzamento. No cruzamento, o ramo horizontal é o sobrepassante e o ramo vertical da volta é interrompido para indicar que passa por baixo. Uma seta dupla indica a operação local reversível.\
-- **Alt text (EN):** Two panels show a simple arc with no crossings on the left and the arc with a curl and one crossing on the right. At the crossing, the horizontal branch is the overpass and the vertical loop branch is interrupted to indicate the underpass. A double arrow indicates the reversible local move.\
+- **Alt text (PT):** Dois painéis mostram, à esquerda, um arco simples sem cruzamentos e, à direita, o mesmo arco com uma volta e um cruzamento. No cruzamento, o primeiro ramo diagonal é o sobrepassante e o segundo ramo diagonal é interrompido para indicar que passa por baixo. Uma seta dupla indica a operação local reversível.\
+- **Alt text (EN):** Two panels show a simple arc with no crossings on the left and the arc with a curl and one crossing on the right. At the crossing, the first diagonal branch is the overpass and the second diagonal branch is interrupted to indicate the underpass. A double arrow indicates the reversible local move.\
 - **Autoria/proveniência:** desenho vetorial original para este projeto; confirmar autoria e licença final antes da submissão.\
 - **Resolução/formato:** SVG vetorial; arquivo de produção EPS/PDF ainda não gerado.\
 - **Revisão matemática:** pendente; o desenho esquemático precisa ser cotejado com uma realização espacial e com as duas variantes de sinal do curl.\

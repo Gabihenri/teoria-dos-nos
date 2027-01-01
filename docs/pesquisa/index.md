@@ -197,3 +197,9 @@ A próxima etapa deve explorar uma pergunta matemática distinta e não apenas r
 
 - [AH.7.695-C15 — pontos de articulação dos núcleos](../diario_de_pesquisa/etapa-583cz3ah7-695-c15-pontos-articulacao-nucleos-incidencia-2027-01-01.md) — ambos os núcleos biconexos, sem pontos de articulação.
 - [Capítulo 30, seção 30.201](30-colagem-integral-fronteira-c15.md) — resultados e limites.
+
+
+## Atualização AH.7.696-C15 — conectividade por vértices
+
+- [AH.7.696-C15 — conectividade por vértices dos núcleos](../diario_de_pesquisa/etapa-583cz3ah7-696-c15-conectividade-vertices-nucleos-2027-01-01.md) — conectividade 3 no transportado e 2 no padrão.
+- [Capítulo 30, seção 30.202](30-colagem-integral-fronteira-c15.md) — resultados e limites.

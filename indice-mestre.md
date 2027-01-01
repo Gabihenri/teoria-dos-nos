@@ -612,3 +612,4 @@
 - **AH.7.801-C15** — CI 53141033606 aprovada. Para U_r=U_s=T (X=I), todos os 4096 pares de twists τ_r,τ_s∈F₂⁶ foram testados em M2/M3, k=1; nenhum satisfaz SRSR=1. Obstrução apenas nessa fibra, não global.
 - **AH.7.802-C15** — CI 53141364070 aprovada. Para X=[[3,2],[-4,-3]], U_r=T e U_s=X T⁻¹, foram encontrados 512/4096 pares de twists válidos em cada M2/M3, formando subespaços afins de dimensão 9 em F₂¹². Resultado apenas nessa fibra.
 - **AH.7.803-C15** — CI 53141627443 aprovada. Para a fibra da AH.802, A₂ e A₃ têm dimensão 9 e 512 elementos; direções distintas com soma F₂¹², interseção afim de dimensão 6; ambas projetam sobre F₂⁶ em τ_r e τ_s.
+- **AH.7.804-C15** — CI 53141878404 aprovada. A interseção afim comum A₂∩A₃ é c+W, dim W=6, 64 pontos; base explícita e seis equações independentes em F₂¹² registradas no capítulo 30. Resultado coordenado e restrito à fibra AH.802.

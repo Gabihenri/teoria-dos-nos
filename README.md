@@ -394,3 +394,5 @@ O quociente \(W_i=H^1(F_2)/\operatorname{im}H^1(\mathbb Z)\) é útil para conta
 **AH.7.578-C15 (01/01/2027):** auditoria estrutural da extensão (1\to\mathbb Z^4\to\Gamma\to C_2\to1) e da página (E_2) de Lyndon–Hochschild–Serre. Delimita os dados necessários para um modelo finito até grau quatro; não afirma ter construído resolução, nem calcula (H_3(\mathbb F_2)) ou a matriz de (Sq^1). CI pendente.
 
 **AH.7.579-C15 (01/01/2027):** verificada uma grade racional finita invariante para a involução afim no toro, com 16 vértices por modelo em (N=2). O refinamento poliédrico comum com sua imagem fornece caminho para uma triangulação simplicial equivariante finita; a etapa ainda não produz as matrizes de fronteira nem o complexo bar comparado. CI pendente.
+
+**AH.7.580-C15 (01/01/2027):** construído um arranjo periódico racional de hiperplanos que contém a família coordenada e sua imagem afim, sendo invariante sob (f(x)=Hx+a/2). O verificador confirma as identidades e a invariância das classes de hiperplanos. Ainda não enumera células nem matrizes de fronteira. CI pendente.

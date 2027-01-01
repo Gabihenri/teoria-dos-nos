@@ -17,6 +17,20 @@ def sign_at_rational(poly,t):
     return 1 if v>0 else -1 if v<0 else 0
 
 
+def closed_segment_hit(a,b,c,d):
+    def orient(p,q,r):
+        return (q[0]-p[0])*(r[1]-p[1])-(q[1]-p[1])*(r[0]-p[0])
+    def on(p,q,r):
+        return min(p[0],q[0])<=r[0]<=max(p[0],q[0]) and min(p[1],q[1])<=r[1]<=max(p[1],q[1])
+    o1,o2,o3,o4=orient(a,b,c),orient(a,b,d),orient(c,d,a),orient(c,d,b)
+    if o1==0 and on(a,b,c): return True
+    if o2==0 and on(a,b,d): return True
+    if o3==0 and on(c,d,a): return True
+    if o4==0 and on(c,d,b): return True
+    return ((o1>0 and o2<0 or o1<0 and o2>0)
+            and (o3>0 and o4<0 or o3<0 and o4>0))
+
+
 def shared_root(p, q, a, b):
     if a>b: return False
     g=sp.gcd(p,q)
@@ -131,7 +145,7 @@ def main():
                     pts=[]
                     for P,Q in ((A0,A1),(B0,B1),(C0,C1),(D0,D1)):
                         pts.append(tuple(P[k]+t*(Q[k]-P[k]) for k in range(2)))
-                    if inc.closed_segment_hit(*pts): endpoint_hits+=1
+                    if closed_segment_hit(*pts): endpoint_hits+=1
     print("AH.7.853 root separation and open-cell coverage: PASS")
     print("Nonadjacent same-strand segment pairs:",pairs)
     print("Root records before algebraic deduplication:",root_records)

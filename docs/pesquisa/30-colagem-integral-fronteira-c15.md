@@ -1511,3 +1511,8 @@ No recobrimento (mathbb R^4), a família (x_i=k/2) e sua imagem por (f(x)=Hx+a/2
 ## 30.148. Vértices exatos do arranjo (AH.7.581-C15)
 
 A enumeração de interseções de quatro hiperplanos com normais independentes, resolvida sobre ℚ, produz 192 vértices no toro para M1, 96 para M2 e 128 para M3. A involução afim permuta exatamente esses conjuntos. O resultado é somente o 0-esqueleto; incidências de arestas e faces e o complexo de cadeias continuam em aberto. CI pendente.
+
+
+## 30.149. Estratos unidimensionais no cubo fundamental (AH.7.582-C15)
+
+Foi implementado um enumerador exato dos segmentos consecutivos determinados por retas de interseção de triplas de hiperplanos. A contagem é feita no cubo fechado e deduplicada por extremos racionais. Ainda não há colagem das faces opostas, portanto não se interpreta o resultado como contagem de arestas no toro. CI pendente.

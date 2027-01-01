@@ -564,3 +564,14 @@ A AH.875 fecha a compatibilidade de cartas na fronteira. O hexágono de origem �
 A auditoria exata confirma convexidade fraca no mesmo sentido e seis triângulos de leque não degenerados em cada carta. Todas as razões de determinantes afins correspondentes são positivas. CI AH.875 (`53201799320`): **success**. Portanto, a correspondência dos seis vértices se estende a um homeomorfismo PL de discos, preservando orientação e rótulos.
 
 **Limite:** a transição certificada é de discos/fronteiras. Ainda falta verificar que o mapa escolhido transporta os traços interiores completos dos três fios de modo compatível com AH.871 e AH.874, e não há extensão ambiente 3D demonstrada.
+
+
+## 34.45. AH.876 — auditoria dos traços interiores completos
+
+A AH.876 compara os traços completos dos três fios após aplicar o mapa em leque de seis extremos com os caminhos transportados ao disco comum em AH.871. A igualdade é testada nas duas inclusões, com aritmética racional exata.
+
+No Before, a imagem do mapa e o traço de referência não coincidem em nenhum dos fios: A apresenta 3 e 15 segmentos falhos nas duas direções; B, 5 e 9; C, 7 e 10. No After, os três traços saem do hexágono dos seis extremos, nos pontos A ((920,370)), B ((920,190)) e C ((920,430)). Assim, o mapa em leque nem sequer está definido em todos os pontos necessários.
+
+CI AH.876 (`53202330164`): **success** para o certificado negativo. A fronteira marcada de AH.875 está compatível nos seis extremos, mas não fornece o mapa dos traços interiores completos. O resultado invalida o uso desse leque de seis pontos como ponte entre as duas realizações.
+
+**Escopo:** não é uma obstrução topológica geral nem prova de inexistência de extensão ambiente. O próximo modelo deverá usar uma região que contenha os caminhos completos e uma triangulação comum adaptada aos seus vértices e segmentos.

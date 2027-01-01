@@ -719,3 +719,5 @@ A prioridade imediata é preparar o Livro, Volume I de Teoria dos Nós. Dossiê 
 - **AH.7.844 — síntese reproduzível de eventos TN-V-008:** verificador e workflow criados. Reexecuta AH.841, AH.836 e AH.843 e reconcilia 214 registros sem interseção finita, 217 células racionais aprovadas e zero pares persistentemente colineares. **CI própria ainda não localizada/concluída; não homologar até sucesso.**
 
 - **AH.7.844 — homologada:** CI `53193746538` aprovada. Reexecução consistente de AH.841/AH.836/AH.843: 214 registros sem interseção finita, 217 células racionais aprovadas, zero pares persistentemente colineares. Auditoria de consistência, não prova de isotopia.
+
+- **AH.7.845 — reconciliação dos livros de eventos:** verificador e CI criados. Distingue 108 instantes algébricos globais de 214 grupos locais par-segmentos/instante; reconcilia 214 registros brutos e zero pares persistentemente colineares. CI própria pendente.

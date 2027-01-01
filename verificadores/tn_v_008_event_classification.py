@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""AH.7.837 exact algebraic event classifier."""
+"""AH.7.837 exact algebraic (CI-triggered revision) event classifier."""
 from fractions import Fraction as Q
 from pathlib import Path
 import importlib.util

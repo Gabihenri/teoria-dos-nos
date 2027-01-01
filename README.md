@@ -767,3 +767,4 @@ Nos casos não triviais, a ação em C₀/Γ(2) tem núcleo V₄ e imagem S₃, 
 - AH.7.797-C15: CI 53139365441 aprovada; a busca D8 limitada da AH.796 não é invariante por Gamma(2) (gerador superior: 16/32 imagens dentro; inferior: 0/32). A classificação global permanece aberta.
 - AH.7.798-C15: CI 53139932105 aprovada; levantamentos individuais D8 parametrizados por cosets integrais U≡[[1,0],[1,1]] mod 2 e τ∈F₂⁶. Classificação de seções completas ainda aberta.
 - AH.7.799-C15: CI 53140327813 aprovada; 1024 seções D8 verificadas em cada modelo M2/M3, k=1, dentro da janela |Uij|≤2. Classificação integral global e cisão continuam abertas.
+- AH.7.800-C15: CI 53140688176 aprovada; classificação exata das involuções no bloco livre do D8. A relação completa nos blocos finitos/twists ainda não foi resolvida.

@@ -3068,3 +3068,17 @@ Gamma(2). A extensão integral requer análise não abeliana própria.
 
 Diário: `diario_de_pesquisa/etapa-583cz3ah7-780-c15-sylow2-restricao-integral-limites-2027-01-01.md`.
 CI: run `53130649026` concluído com sucesso (job `verify`, etapa `Verify Sylow-2 restriction framework`).
+
+### 30.286 — AH.7.781-C15: imagem dos Sylow 2 no quociente residual
+
+Para o quociente \(S_4\to S_3\) de núcleo V4, cada Sylow
+\(D_8\) contém V4 e sua imagem é um C2 de reflexão. Os três
+Sylow distintos produzem os três C2 distintos de S3. Assim, a
+classe residual não nula continua detectada na restrição a cada
+Sylow D8, por meio do quociente C2.
+
+Isso permanece uma conclusão da extensão finita residual; não
+classifica a restrição da extensão integral com núcleo C0.
+
+Diário: `diario_de_pesquisa/etapa-583cz3ah7-781-c15-sylow2-imagem-quociente-residual-2027-01-01.md`.
+CI: pendente.

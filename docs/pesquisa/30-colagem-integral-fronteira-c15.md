@@ -3843,3 +3843,29 @@ outras fibras e não decide a cisão integral. Wh(C15)
 permanece em aberto.
 
 Diário: diario_de_pesquisa/etapa-583cz3ah7-805-c15-equivalencia-afim-coordenadas-torcoes-2027-01-01.md.
+
+### 30.311 — AH.7.806-C15: teste da ação admissível em Hom(V,T)
+
+Identificamos cada bloco de seis twists com
+H=Hom(V,T)≅M₂×₃(F₂). A ação estrutural de um par
+(A,B)∈Isom(β) é φ↦BφA⁻¹; a imagem tem 24 elementos.
+Os mapas F,G da equivalência abstrata AH.805 não pertencem
+a essa imagem. Além disso, testando independentemente
+todas as 24 ações em cada fator, nenhum dos 576 pares
+leva a fibra afim A₂ exatamente à fibra A₃.
+
+CI: run 53142626535 concluído com sucesso; foram verificados
+os 24 mapas e os 576 pares admissíveis.
+
+**Interpretação:** a equivalência afim abstrata de AH.805
+não decorre da ação natural de Isom(β) sobre Hom(V,T), nem
+mesmo com escolhas independentes para os dois fatores.
+
+**Limite:** a análise cobre somente essa imagem finita
+da ação. Não classifica todas as automorfias integrais
+dos normalizadores nem transformações estruturais mais
+amplas. Não prova inexistência de qualquer equivalência
+admissível, não decide a cisão integral e não estabelece
+equivalência topológica. Wh(C15) permanece em aberto.
+
+Diário: diario_de_pesquisa/etapa-583cz3ah7-806-c15-acao-admissivel-torcoes-hom-v-t-2027-01-01.md.

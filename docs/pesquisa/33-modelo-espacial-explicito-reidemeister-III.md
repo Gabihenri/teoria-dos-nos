@@ -114,3 +114,16 @@ A auditoria exata AH.859 compara a forma normal de 33.1–33.3 com os caminhos p
 Portanto, a sequência temporal gráfica do SVG é inversa ao sentido crescente do parâmetro \(t\) escolhido em 33.1–33.3. A diferença é apenas de orientação do parâmetro na comparação combinatória; os rótulos dos fios e a informação over/under coincidem.
 
 A CI AH.859 (`53196999467`) verifica essas ordens por aritmética racional exata. A conclusão estabelece a mesma classe combinatória de diagramas e o mesmo padrão de sobrepassagem. **Não** constrói uma conjugação ambiente ponto a ponto entre as duas realizações, nem um mapa específico de fronteira fixa que transporte a parametrização normal-form para cada poligonal do SVG. A isotopia ambiente da candidata PL é a conclusão independente da AH.858; a isotopia do modelo normal-form é a construção analítica de 33.2 e 33.5.
+
+
+## 33.9. AH.862 — certificação exata do evento triplo da projeção
+
+A AH.862 verifica simbolicamente as abscissas dos cruzamentos projetados:
+\[
+x_{AB}=0,\qquad x_{AC}=t,\qquad x_{BC}=t/2.
+\]
+Para (t\ne0), os três valores são distintos; em (t=0), todos coincidem em (x=0), e os três traços projetados passam por ((0,0)). No espaço, os pontos correspondentes são ((0,0,1)), ((0,0,0)) e ((0,0,-1)), que são distintos. Portanto, o ponto triplo é um evento da projeção, não uma interseção espacial dos fios.
+
+A CI AH.862 (`53197831267`) também verifica a transformação (F_t(x,y,z)=(x,y+t z(z-1)/2,z)): seu jacobiano tem determinante 1, a inversa é explícita, A e B são fixados e (C_0) é levado exatamente a (C_t). Isso complementa a demonstração analítica de 33.2 com um certificado simbólico reproduzível.
+
+**Escopo:** a conclusão é do modelo normal-form deste capítulo. Não identifica ponto a ponto o modelo com as seis poligonais SVG TN-V-008; a AH.861 já mostrou por que uma equivalência planar rotulada não é a ponte correta.

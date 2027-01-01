@@ -2988,3 +2988,23 @@ extensão integral original.
 
 Diário: `diario_de_pesquisa/etapa-583cz3ah7-775-c15-extensoes-centrais-s3-c2-2027-01-01.md`.
 CI: run `53129788297` concluído com sucesso (job `verify`, etapa `Verify central extensions of S3 by C2`).
+
+### 30.281 — AH.7.776-C15: extensões de S3 pelo módulo residual R
+
+Como \(R=\mathbb F_2\oplus V_{nat}\) e
+\(H^2(S_3,V_{nat})=0\), resulta
+\[
+H^2(S_3,R)\cong H^2(S_3,\mathbb F_2)\cong\mathbb F_2.
+\]
+Há duas classes de extensões com a ação residual: a cindida
+\(R\rtimes S_3\), de ordem 24, e a não cindida obtida de
+\(V_{nat}\rtimes E_c\), onde E_c é a extensão central não cindida
+de AH.775 e age em V_nat pela projeção em S3. A segunda tem ordem
+48 e núcleo R. Não admite seção, pois uma seção induziria uma seção
+para E_c→S3 após quocientar V_nat.
+
+O verificador testa as duas construções, a ação no núcleo e a
+obstrução à seção. O resultado permanece no nível finito residual.
+
+Diário: `diario_de_pesquisa/etapa-583cz3ah7-776-c15-extensoes-s3-modulo-residual-2027-01-01.md`.
+CI: pendente.

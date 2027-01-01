@@ -1,32 +1,46 @@
 # AH.7.797-C15 — ação de Gamma(2) na amostra de seções D8
 
 **Data:** 2027-01-01  
-**Estado:** verificador e workflow criados; CI pendente.
+**Estado:** homologada por CI dedicada; run 53139246898, job 164552994922, etapa Verify Gamma2 action on bounded D8 sample.
 
-## Objetivo
+## Resultado
 
-A AH.796 encontrou, por busca limitada, 32 órbitas sob H
-nos casos M2/M3, k=1, em que G≅D8. Nesta etapa testamos
-os quatro geradores padrão de Gamma(2) sobre representantes
-dessas órbitas.
+A amostra da AH.796 **não é invariante** sob a ação de Gamma(2).
+Nos dois casos M2/M3, k=1, os quatro geradores padrão produzem:
 
-## Procedimento
+| Gerador U | Imagens dentro da amostra (de 32) |
+|---|---:|
+| -I | 32 |
+| [[1,2],[0,1]] | 16 |
+| [[1,0],[2,1]] | 0 |
+| diag(-1,1) | 32 |
 
-Para cada gerador U de Gamma(2), construímos o levantamento
-integral C com parte linear identidade em V, bloco central
-U e F=0. Calculamos C s C⁻¹ para os dois geradores de cada
-seção D8 e verificamos se a seção conjugada permanece na
-lista finita construída pela busca AH.796.
+O padrão é idêntico em M2 e M3. Portanto, alguns geradores levam
+representantes das 32 órbitas H observadas a seções que não
+estão na lista finita construída com |U_ij|≤2. Isso confirma
+que a busca AH.796 não pode ser tratada como classificação
+exaustiva nem como conjunto fechado sob o núcleo integral.
 
-Se alguma imagem sair da lista, isso será registrado como
-falha de fechamento da amostra, não como falha matemática
-da ação integral. A busca limitada não autoriza inferir
-uma ação global sobre todas as seções.
+## Interpretação
 
-## Escopo e limites
+A saída da amostra não é falha da ação de Gamma(2), nem prova
+de que existam novas classes integrais distintas: a seção
+conjugada pode ser equivalente a uma seção já observada por
+uma transformação H que não foi representada na busca finita,
+ou pode pertencer a uma classe nova. É necessário ampliar a
+parametrização dos levantamentos ou construir invariantes
+que classifiquem as órbitas sem depender de um limite arbitrário
+sobre entradas de U.
 
-A análise é somente sobre as 32 órbitas observadas na amostra
-limitada |U_ij|≤2. Mesmo que todos os geradores preservem
-a amostra, isso não prova que a lista seja exaustiva. A
-classificação completa D8 e a ação de todo Aut(N) permanecem
-em aberto.
+## CI
+
+Run 53139246898 concluído com sucesso. A etapa verificou os
+quatro geradores em ambos os modelos, com 32 representantes
+de órbitas H por modelo.
+
+## Limites
+
+Não se classificou a ação completa de Gamma(2) no conjunto
+exaustivo de seções D8. A cisão integral e Wh(C15) continuam
+em aberto; M2/M3 seguem sendo modelos auxiliares, não uma
+identificação demonstrada com a colagem topológica original.

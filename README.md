@@ -760,3 +760,4 @@ Nos casos não triviais, a ação em C₀/Γ(2) tem núcleo V₄ e imagem S₃, 
 - AH.7.792-C15: CI 53137238678 aprovada; amostra de 144 elementos integrais de C0 por caso de posto um induz imagem V4 nas oito órbitas de H. Resultado amostral; ação integral completa de C0 ainda não classificada.
 - AH.7.793-C15: CI 53137462110 aprovada; Gamma(2) age trivialmente nas oito órbitas H; ação residual C0/Gamma(2) tem imagem V4 e núcleo de ordem 2.
 - AH.7.794-C15: CI 53137692349 aprovada; V4 tem duas órbitas livres de tamanho 4 nas oito classes H; exatamente duas classes de seções sob conjugação por K nos modelos auxiliares estudados.
+- AH.7.795-C15: CI 53138208326 aprovada; nos 21 casos S4, as duas classes de seções sob K permanecem distintas e fixas sob a ação de todo Aut(N). Casos D8 ainda pendentes.

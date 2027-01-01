@@ -1396,3 +1396,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa AH.7.574-C15 — redução do Bockstein integral e \(Sq^1\) — 01/01/2027](etapa-583cz3ah7-574-c15-bockstein-sq1-2027-01-01.md) — equivalência dos núcleos; matriz explícita pendente.
 
 - [Etapa AH.7.575-C15 — posto e núcleo de \(Sq^1\) — 01/01/2027](etapa-583cz3ah7-575-c15-sq1-rank-kernel-2027-01-01.md) — dimensões determinadas; matriz na base AH.567 em aberto. CI pendente.
+
+- [Etapa AH.7.576-C15 — auditoria de suficiência do complexo bar para coordenadas de \(Sq^1\) — 01/01/2027](etapa-583cz3ah7-576-c15-auditoria-complexo-bar-sq1-2027-01-01.md) — especificação do modelo de cadeias necessário.

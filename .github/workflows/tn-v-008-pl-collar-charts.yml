@@ -1,0 +1,24 @@
+name: Verify AH.7.832 TN-V-008 PL collar charts
+on:
+  push:
+    branches: [main]
+    paths:
+      - "diagramas/reidemeister-III.svg"
+      - "verificadores/tn_v_008_pl_collar_charts.py"
+      - "diario_de_pesquisa/etapa-583cz3ah7-832-tn-v-008-cartas-pl-colares-2027-01-01.md"
+      - ".github/workflows/tn-v-008-pl-collar-charts.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Compile exact verifier
+        run: python -m py_compile verificadores/tn_v_008_pl_collar_charts.py
+      - name: Verify exact PL collar charts
+        run: python verificadores/tn_v_008_pl_collar_charts.py

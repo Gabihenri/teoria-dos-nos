@@ -1,0 +1,17 @@
+name: AH.7.740-C15 conjugation orbits of maximal abelian subgroups
+on:
+  push:
+    paths:
+      - 'verificadores/ah7740_c15_maximal_abelian_conjugacy_orbits.py'
+      - '.github/workflows/ah7740-c15-maximal-abelian-conjugacy-orbits.yml'
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Verify conjugacy orbit counts
+        run: python verificadores/ah7740_c15_maximal_abelian_conjugacy_orbits.py

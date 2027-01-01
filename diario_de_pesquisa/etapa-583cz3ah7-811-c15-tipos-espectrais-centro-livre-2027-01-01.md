@@ -1,32 +1,38 @@
 # AH.7.811-C15 — tipos espectrais das ações no centro livre
 
 **Data:** 2027-01-01  
-**Estado:** verificador e workflow criados; CI pendente.
+**Estado:** homologada por CI dedicada; run 53144499659, job verify, etapa Verify free-center spectral types.
 
-## Objetivo
+## Resultado
 
-Refinar as assinaturas conjuntas da AH.810 classificando
-as matrizes U_r e U_s segundo o tipo espectral real
-determinado por traço, determinante e discriminante
-Δ=tr(U)^2−4 det(U).
+Para cada par de matrizes (U_r,U_s) associado às 1024
+seções enumeradas em M2/M3, k=1, classificamos os tipos
+espectrais por determinante e discriminante exatos.
 
-## Convenção
+Em ambos os modelos:
+- 512 pares têm tipo (elíptica, reflexão);
+- 512 pares têm tipo (reflexão, reflexão).
 
-Para det=1: Δ<0 elíptica; Δ=0 parabólica (se ±I,
-escalar); Δ>0 hiperbólica.
-Para det=−1: tr=0 é reflexão com autovalores ±1;
-tr≠0 é hiperbólica com reversão de orientação.
+Não apareceram pares com U_s hiperbólica, nem matrizes
+parabólicas na coleção examinada. Para det(U)=−1 e
+tr(U)=0, os autovalores são +1 e −1, justificando o rótulo
+reflexão. Para det(U)=1 e discriminante negativo, o tipo
+é elíptico.
 
-## Método
+CI 53144499659: sucesso; 2048 pares de matrizes
+(1024 por modelo) classificados por aritmética inteira.
 
-Reconstruir as 1024 seções de M2 e M3, k=1, extrair
-as matrizes no quociente livre do centro e contar os
-pares de tipos (tipo de U_r, tipo de U_s). A classificação
-é exata, com aritmética inteira.
+## Interpretação
+
+A classificação espectral real reduz as três assinaturas
+conjuntas da AH.810 a dois padrões espectrais. Logo, a
+terceira distinção da AH.810 não é distinguida pelo tipo
+espectral individual do par. A mesma distribuição ocorre
+em M2 e M3.
 
 ## Limites
 
-Tipo espectral é invariante sob conjugação real, mas é
-muito mais grosseiro que conjugação integral simultânea.
-Não classifica órbitas de Γ(2), não resolve a cisão integral
-e não determina Wh(C15).
+Tipo espectral é invariante sob conjugação real e é
+grosseiro; não classifica conjugação simultânea integral
+por Γ(2). O resultado cobre somente as seções enumeradas
+em M2/M3, k=1, e não decide cisão integral nem Wh(C15).

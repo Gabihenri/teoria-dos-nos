@@ -4115,3 +4115,26 @@ as seções, todos os níveis ou Aut(N_v), não decide a
 cisão integral e não determina Wh(C15).
 
 Diário: diario_de_pesquisa/etapa-583cz3ah7-817-c15-conjugacao-integral-limitada-gamma2-2027-01-01.md.
+
+### 30.323 — AH.7.818-C15: conjugação integral cruzada M2–M3
+
+Na busca com 500 conjugadores X∈Γ(2), entradas em
+[-12,12], foram encontradas 64 conjugações explícitas
+entre os 16 pares de M2 e os 16 de M3. Cada par de um
+modelo é conjugado a exatamente quatro pares do outro.
+O grafo bipartido tem quatro componentes conexas, cada
+uma com quatro pares de M2 e quatro de M3. Cada aresta
+tem testemunha X unimodular, X≡I (mod 2).
+
+CI 53148045662 aprovada. As quatro órbitas integrais
+identificadas em M2 correspondem uma a uma às quatro
+órbitas de M3 no conjunto enumerado. Isso estabelece
+conjugação cruzada dos pares de matrizes, não equivalência
+dos grupos N_v completos nem identificação com a colagem
+topológica original.
+
+**Limite:** resultado restrito aos 16 pares enumerados
+por modelo, k=1. Não decide a cisão integral e não
+determina Wh(C15).
+
+Diário: diario_de_pesquisa/etapa-583cz3ah7-818-c15-conjugacao-cruzada-m2-m3-2027-01-01.md.

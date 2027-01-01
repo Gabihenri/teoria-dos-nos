@@ -65,3 +65,8 @@ A CI dedicada foi homologada no run **53160179992**, job **164618752635**, com s
 As execuções anteriores falharam por defeitos de sintaxe no próprio verificador e por uma comparação sensível a maiúsculas/minúsculas. Esses problemas foram corrigidos; não eram falhas dos capítulos. O verificador agora passou.
 
 A publicação Pages do commit final 228ed42a66a84de48a3fad4dd0d37e86fa634d32 está em execução no run 53160179853; não registrar como publicada até o término com sucesso.
+
+
+## Auditoria do SVG Reidemeister
+
+A inspeção direta do SVG combinado diagramas/reidemeister-moves.svg mostrou que ele não deve ser aprovado para produção ainda. O painel RI não separa claramente os estados; os painéis RII e RIII precisam de verificação de todas as lacunas de sobre/baixo e da ordem de altura. O inventário visual agora registra a não aprovação e recomenda três figuras vetoriais separadas, revisadas matematicamente. Isso é uma pendência do desenho, não uma objeção aos movimentos clássicos.

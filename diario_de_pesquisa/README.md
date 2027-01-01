@@ -1341,3 +1341,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [AH.7.545-C15 — transporte do estabilizador](etapa-583cz3ah7-545-c15-transporte-estabilizador-mudanca-levantamento-2026-12-31.md) — transporte por mudanças de levantamento dos geradores internos.
 
 - [AH.7.546-C15 — órbitas dos estabilizadores](etapa-583cz3ah7-546-c15-orbitas-estabilizadores-mudancas-levantamento-2026-12-31.md) — invariância dos subconjuntos sob as 16 mudanças de levantamento.
+
+- [AH.7.547-C15 — padrões de subgrupos realizados](etapa-583cz3ah7-547-c15-padroes-subgrupos-realizados-2026-12-31.md) — auditoria de padrões por modelo e tupla admissível.

@@ -9,7 +9,7 @@ def load(stem,file):
 prev=load("ah810","ah7810_c15_joint_free_center_invariants.py")
 d8=prev.d8;base=prev.base;ah=prev.ah;ext=prev.ext
 def spectral_type(A):
- t=prev.trace(A);d=prev.det(A);disc=t*t-4*d
+ t=prev.prev.trace(A);d=prev.prev.det(A);disc=t*t-4*d
  if d==1:
   if disc<0:return "elliptic"
   if disc==0:

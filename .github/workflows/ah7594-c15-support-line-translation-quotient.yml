@@ -1,0 +1,20 @@
+name: Verify AH.7.594-C15 support-line translation quotient
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'verificadores/ah7594_c15_support_line_translation_quotient.py'
+      - '.github/workflows/ah7594-c15-support-line-translation-quotient.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  translation-quotient:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Verify translated support-line equivalence
+        run: python verificadores/ah7594_c15_support_line_translation_quotient.py

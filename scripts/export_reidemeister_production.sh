@@ -14,4 +14,10 @@ for roman in I II III; do
   test -s "$OUT/reidemeister-${roman}.eps"
 done
 
-printf 'PASS: exported PDF and EPS production files for Reidemeister I, II and III.\n'
+source="$ROOT/diagramas/reidemeister-I-mirror.svg"
+test -s "$source"
+inkscape "$source" --export-area-page --export-text-to-path --export-type=pdf --export-filename="$OUT/reidemeister-I-mirror.pdf"
+inkscape "$source" --export-area-page --export-text-to-path --export-type=eps --export-filename="$OUT/reidemeister-I-mirror.eps"
+test -s "$OUT/reidemeister-I-mirror.pdf"
+test -s "$OUT/reidemeister-I-mirror.eps"
+printf 'PASS: exported PDF and EPS for Reidemeister I, mirrored I, II and III.\n'

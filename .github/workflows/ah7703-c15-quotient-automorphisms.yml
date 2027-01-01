@@ -1,0 +1,20 @@
+name: AH.7.703-C15 quotient automorphisms
+on:
+  push:
+    branches: [main]
+    paths:
+      - "verificadores/ah7703_c15_quotient_automorphisms.py"
+      - "verificadores/ah7702_c15_twin_quotient.py"
+      - "verificadores/ah7676_c15_independent_cramer_adjacency_audit.py"
+      - ".github/workflows/ah7703-c15-quotient-automorphisms.yml"
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify quotient automorphisms
+        run: python verificadores/ah7703_c15_quotient_automorphisms.py

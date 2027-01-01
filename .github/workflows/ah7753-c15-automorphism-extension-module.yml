@@ -1,0 +1,18 @@
+name: AH.7.753-C15 automorphism extension module
+on:
+  push:
+    paths:
+      - 'verificadores/ah7753_c15_automorphism_extension_module.py'
+      - 'verificadores/ah7751_c15_liftable_pairing_isometries.py'
+      - '.github/workflows/ah7753-c15-automorphism-extension-module.yml'
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Verify automorphism extension module
+        run: python verificadores/ah7753_c15_automorphism_extension_module.py

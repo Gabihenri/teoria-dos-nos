@@ -485,3 +485,5 @@ O certificado é finito e combinatório; não resolve equivalência topológica 
 ## Atualização editorial — AH.7.677-C15 (01/01/2027)
 
 A análise dos grafos de adjacência identificou 34 triângulos na família transportada e 465 na padrão. As transitividades globais são aproximadamente 0,61818 e 0,65740, respectivamente. A CI `53095673426` aprovou as verificações de contagem e incidência. Esses invariantes distinguem os grafos finitos examinados, sem concluir equivalência ou não-equivalência topológica global. Consulte o [registro AH.7.677-C15](diario_de_pesquisa/etapa-583cz3ah7-677-c15-triangulos-mistura-graus-grafos-2027-01-01.md) e a [seção 30.183](docs/pesquisa/30-colagem-integral-fronteira-c15.md).
+
+- AH.7.678-C15: enumeração e certificação da estrutura de cliques maximais dos grafos de adjacência; CI aprovada. Consulte o [registro de pesquisa](diario_de_pesquisa/etapa-583cz3ah7-678-c15-estrutura-cliques-2027-01-01.md) e o [capítulo 30](docs/pesquisa/30-colagem-integral-fronteira-c15.md).

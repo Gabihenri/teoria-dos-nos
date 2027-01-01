@@ -2786,3 +2786,20 @@ inferida apenas de tamanhos de órbita.
 
 Diário: `diario_de_pesquisa/etapa-583cz3ah7-764-c15-orbitas-modulo-residual-s3-2027-01-01.md`.
 CI: pendente.
+
+### 30.269 — AH.7.764-C15: decomposição do módulo residual
+
+Nos casos não triviais, a ação de \(S_3\) sobre
+\(R=C_0/\Gamma(2)\cong(\mathbb F_2)^3\) tem órbitas de tamanhos
+\(1,1,3,3\) e subespaço fixo de dimensão um. A auditoria ampliada
+procura um complemento invariante de dimensão dois e verifica que a
+ação nele tem imagem de ordem seis. Se confirmada pela CI, isso dá
+\[
+R\cong\mathbf 1\oplus V_{\mathrm{nat}},
+\]
+com \(V_{\mathrm{nat}}\cong\mathbb F_2^2\) a representação natural
+de \(S_3\cong GL(2,\mathbb F_2)\). O resultado é sobre o quociente
+residual finito; não classifica a ação em \(\Gamma(2)\).
+
+Diário: `diario_de_pesquisa/etapa-583cz3ah7-764-c15-decomposicao-modulo-residual-2027-01-01.md`.
+CI: pendente.

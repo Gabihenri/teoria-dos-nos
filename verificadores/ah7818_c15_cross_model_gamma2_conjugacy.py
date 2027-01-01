@@ -31,6 +31,20 @@ def main():
   assert prev.det(X) in (1,-1)
   assert X[0][0]%2==1 and X[0][1]%2==0 and X[1][0]%2==0 and X[1][1]%2==1
   assert prev.conjugate(X,M2[i])==M3[j]
+ graph={("M2",i):set() for i in range(16)}
+ graph.update({("M3",j):set() for j in range(16)})
+ for i,j,_ in edges:
+  graph[("M2",i)].add(("M3",j));graph[("M3",j)].add(("M2",i))
+ unseen=set(graph);components=[]
+ while unseen:
+  root=min(unseen);comp={root};stack=[root];unseen.remove(root)
+  while stack:
+   v=stack.pop()
+   for w in graph[v]&unseen:unseen.remove(w);comp.add(w);stack.append(w)
+  components.append(comp)
+ sizes=sorted((sum(v[0]=="M2" for v in comp),sum(v[0]=="M3" for v in comp)) for comp in components)
+ print(f"bipartite connected components (M2,M3)={sizes}")
+ assert all(a==b and a>0 for a,b in sizes)
  print("PASS: every reported cross-model edge has an explicit unimodular witness X≡I mod 2.")
  print("LIMIT: no edge found in the bounded box is not a proof of no cross-model integral conjugacy.")
 if __name__=="__main__":main()

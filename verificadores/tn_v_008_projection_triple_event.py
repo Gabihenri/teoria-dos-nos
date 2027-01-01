@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """AH.7.862: exact certification of the Reidemeister-III projection event.
 
-All identities are symbolic over the rationals.
+All identities are symbolic over the rationals; the inverse is checked by composition.
 """
 import sympy as sp
 

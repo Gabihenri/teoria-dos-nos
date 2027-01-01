@@ -1,0 +1,20 @@
+name: Verify AH.7.579-C15 invariant grid criterion
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'verificadores/ah7579_c15_invariant_grid.py'
+      - '.github/workflows/ah7579-c15-invariant-grid.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  invariant-grid:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Verify rational invariant grid
+        run: python verificadores/ah7579_c15_invariant_grid.py

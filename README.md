@@ -749,3 +749,4 @@ Nos casos não triviais, a ação em C₀/Γ(2) tem núcleo V₄ e imagem S₃, 
 - AH.7.783-C15: ação de S4 sobre V4 tem imagem GL(2,2)≅S3; restrições locais compatíveis; CI `53131275927` aprovada.
 - AH.7.784-C15: pré-imagens dos Sylow intersectam em π⁻¹(V4) e geram E; colagem exige anular núcleo do amalgamado; CI `53131378709` aprovada.
 - AH.7.786-C15: grafo quociente Bass–Serre é ciclo de seis arestas, Betti₁=1; CI `53131631733` aprovada.
+- AH.7.785-C15: ker(D8 *_V4 D8 → S4) ≅ Z; cisão equivale a anular o gerador; CI `53131677995` aprovada.

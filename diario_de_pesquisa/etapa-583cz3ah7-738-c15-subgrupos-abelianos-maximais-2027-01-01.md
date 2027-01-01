@@ -1,53 +1,33 @@
 # AH.7.738-C15 — subgrupos abelianos maximais de \(Q_k\)
 
 **Data:** 2027-01-01  
-**Estado:** demonstração estrutural registrada; CI dedicada pendente.
+**Estado:** resultado corrigido; CI anterior falhou e a versão corrigida aguarda CI.
 
-Escreva \(Q_k=\Gamma/N\), \(N=2^kD\), \(A_k=\Lambda/N\) e
+Seja \(Q_k=\Gamma/(2^kD)\), \(N=2^kD\),
 \[
-L_k=\{w\in\Lambda:(H-I)w\in N\}.
+L_k=\{w\in\Lambda:(H-I)w\in N\},\qquad Z=L_k/N.
 \]
-Como \(D=(H-I)\Lambda\) tem posto 2 e \(H-I\) induz
-\(\Lambda/L_k\cong D/2^kD\), temos
+Pela AH.736, para \(x=t_vg\), \(C_{Q_k}(x)=
+(L_k/N)\sqcup((v+L_k)g/N)=B_v\). Esse subgrupo é abeliano
+e auto-centralizador. O subgrupo de translações \(A_k=\Lambda/N\)
+também é abeliano e auto-centralizador: nenhum elemento com holonomia
+centraliza todas as translações, pois isso exigiria \(D\subseteq N\).
+
+Como \(\Lambda/L_k\cong D/N\cong(C_{2^k})^2\), existem
+\(2^{2k}\) classes \(v+L_k\). Logo os maximais abelianos são
+exatamente \(A_k\) e os \(B_v\), totalizando
 \[
-[\Lambda:L_k]=2^{2k}.
+\boxed{1+2^{2k}}.
 \]
-Além disso \(D\subseteq L_k\), pois \((H-I)D=-2D\subseteq2^kD\)
-para \(k\ge1\).
 
-Há dois tipos de subgrupos abelianos maximais:
+**Correção importante:** \((H-I)D=-2D\). Portanto \(D\subseteq L_k\)
+somente quando \(k=1\), e não para todo \(k\). Assim, \(A_k\)
+é normal para todo \(k\), mas \(B_v\) é normal somente para \(k=1\).
+Para \(k\ge2\), conjugação por translações pode mover \(B_v\)
+para outro membro da família. A maximalidade e a contagem não são
+afetadas.
 
-1. O subgrupo de translações \(A_k\). Ele é auto-centralizador:
-nenhum elemento com holonomia centraliza todas as translações, pois
-isso exigiria \(D\subseteq2^kD\), falso.
-2. Para cada classe \(v+L_k\in\Lambda/L_k\), o subgrupo
-\[
-B_v=L_k/N\;\sqcup\;(v+L_k)g/N
-=\langle L_k/N,t_vgN\rangle.
-\]
-Pela AH.736, \(B_v=C_{Q_k}(t_vg)\), logo é abeliano e
-auto-centralizador. Qualquer subgrupo abeliano que contenha um
-elemento com holonomia está contido nesse centralizador; portanto
-os \(B_v\) são precisamente os maximais abelianos desse tipo.
-
-Duas classes \(v+L_k\) diferentes produzem subgrupos diferentes.
-Assim, existem exatamente
-\[
-\boxed{1+2^{2k}}
-\]
-subgrupos abelianos maximais: \(A_k\) e os \(2^{2k}\) subgrupos
-\(B_v\).
-
-Todos são normais. Para \(B_v\), conjugação por translação altera
-\(v\) por um elemento de \(D\subseteq L_k\); conjugação por \(g\)
-substitui \(v\) por \(Hv\), e \(Hv-v\in D\subseteq L_k\).
-O subgrupo \(A_k\) é normal por construção.
-
-O resultado vale para M1, M2 e M3 e todo \(k\ge1\). A CI testa as
-identidades matriciais e a estrutura de reticulado para \(k=1,\ldots,8\);
-a contagem geral decorre da prova de índice acima.
-
-## Limites
-
-Não se afirma que os três modelos sejam a própria colagem C15.
-Não há conclusão sobre \(Wh(C_{15})\) nem sobre equivalência topológica.
+A primeira CI falhou justamente por testar incorretamente
+\(-2D\subseteq2^kD\) para todo k. O verificador foi corrigido para
+registrar a condição exata. Escopo: modelos codificados M1–M3; sem
+identificação da colagem C15 nem conclusão sobre \(Wh(C_{15})\).

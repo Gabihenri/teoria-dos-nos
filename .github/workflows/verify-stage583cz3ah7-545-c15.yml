@@ -16,5 +16,5 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.x"
-      - name: Verify stabilizer transport
+      - name: Execute stabilizer transport audit
         run: python verificadores/ah7545_c15_stabilizer_transport_lift.py

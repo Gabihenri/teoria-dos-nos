@@ -1462,3 +1462,7 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa AH.7.607-C15 — incidência e adjacência sob colagem da fronteira — 01/01/2027](etapa-583cz3ah7-607-c15-adjacencia-colagem-fronteira-2027-01-01.md) — incidências com slots e adjacências colineares candidatas.
 
 - [Etapa AH.7.608-C15 — invariância afim da adjacência de fronteira — 01/01/2027](etapa-583cz3ah7-608-c15-invariancia-afim-adjacencia-fronteira-2027-01-01.md) — ação afim na relação de adjacência.
+
+## Frente editorial — Livro, Volume I
+
+- [Etapa editorial 002 — auditoria dos capítulos 1–6 (01/01/2027)](etapa-editorial-livro-volume-I-002-auditoria-capitulos-01-06-2027-01-01.md) — diagnóstico individual, riscos matemáticos/bibliográficos, candidatos a amostra e pendências editoriais.

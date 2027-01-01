@@ -30,7 +30,7 @@ def main():
             assert r==expected,(name,k,free,r)
             GL2=ah.GL2
             Uok=[U for U in GL2 if all(matvec(U,v)==v for v in free)]
-            Fok=[F for F in product(range(16)) if all(
+            Fok=[F for F in range(16) if all(
                 matvec(((F&1,(F>>1)&1),((F>>2)&1,(F>>3)&1)),v)==(0,0)
                 for v in free)]
             expected_residue=1 if r==2 else 8

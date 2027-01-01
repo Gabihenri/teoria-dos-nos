@@ -1215,3 +1215,10 @@ Detalhes: [AH.7.547-C15](../../diario_de_pesquisa/etapa-583cz3ah7-547-c15-padroe
 A enumeração reproduzida de parâmetros admissíveis no ansatz de classe dois encontra os cinco subgrupos de F2² em M1, M2 e M3. As frequências são 88 para o trivial, 12 para cada um dos três subgrupos de ordem dois e 4 para o grupo inteiro em M1; em M2 e M3 são 24, 12 para cada linha e 4 para o grupo inteiro. São contagens de parâmetros do ansatz, não classes de extensões nem classes de cohomologia.
 
 Detalhes e limites: [AH.7.548-C15](../../diario_de_pesquisa/etapa-583cz3ah7-548-c15-auditoria-integrada-nucleos-estabilizadores-2026-12-31.md).
+
+
+## 30.116 — AH.7.549-C15: invariância por mudança de base
+
+Uma mudança unimodular da base do reticulado ker_Z(I+H) transporta os subgrupos projetados por um automorfismo de F2². Assim, cardinalidade e tipo abstrato são invariantes, enquanto os nomes coordenados das três linhas de ordem dois não são. O teste computacional considera seis representantes de GL(2,F2) em cada tupla admissível.
+
+Detalhes: [AH.7.549-C15](../../diario_de_pesquisa/etapa-583cz3ah7-549-c15-invariancia-base-nucleo-2026-12-31.md).

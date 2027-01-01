@@ -218,3 +218,14 @@ Verificador: `verificadores/tn_v_008_finite_segment_incidence.py`.
 **Limite:** a incidência é registrada por raiz e par de segmentos. Ainda são necessárias deduplicação por ponto/instante, classificação dos contatos e compatibilidade global entre as três poligonais. Não é certificado de isotopia.
 
 Diário: [AH.7.839 — incidência de segmentos finitos em instantes algébricos](../diario_de_pesquisa/etapa-583cz3ah7-839-tn-v-008-incidencia-segmentos-finitos-2027-01-01.md).
+
+
+## 34.17. AH.7.840 — grafo global de incidências finitas
+
+A AH.7.840 combina o isolamento e agrupamento algébrico de eventos com o teste de inclusão de extremos em segmentos finitos. Os registros são agrupados por igualdade exata do instante algébrico e classificados como endpoint-endpoint ou endpoint-interior.
+
+Verificador: `verificadores/tn_v_008_global_incidence_graph.py`.
+
+**Limite:** o grafo cobre incidências detectadas por extremos alinhados; não demonstra exaustividade dos eventos interior-interior nem ausência de eventos não registrados. Compatibilidade topológica global, ordem de alturas e isotopia ambiente permanecem em aberto. Homologação depende da CI AH.840.
+
+Diário: [AH.7.840 — grafo global de incidências finitas](../diario_de_pesquisa/etapa-583cz3ah7-840-tn-v-008-grafo-global-incidencias-2027-01-01.md).

@@ -114,7 +114,11 @@ def main():
   assert len(all_actions)==4 and orders=={1:1,2:3},(name,k,len(all_actions),orders)
   kernel_res=[res for res,acts in actions_by_residue.items() if next(iter(acts))==identity]
   assert len(kernel_res)==2,(name,k,"residual action kernel size",len(kernel_res))
-  print(f"{name}, k={k}: |C0/Gamma(2)|=8; sampled integral elements={len(Us)*len(Fs)}; image=C2xC2 (4 permutations); kernel size=2; lift-dependent residues=0.")
+  unseen=set(range(8));orbit_sizes=[]
+  while unseen:
+   seed=min(unseen);orb={a[seed] for a in all_actions}
+   orbit_sizes.append(len(orb));unseen-=orb
+  print(f"{name}, k={k}: |C0/Gamma(2)|=8; sampled integral elements={len(Us)*len(Fs)}; image=C2xC2; kernel size=2; V4-orbit sizes={sorted(orbit_sizes)}; perms={sorted(all_actions)}.")
 
  print("PASS: integral C0 conjugation actions computed on the eight H-orbits.")
  print("CONCLUSION: in all 21 cases the residual action factors through C0/Gamma(2), with image C2 x C2 and kernel of order 2.")

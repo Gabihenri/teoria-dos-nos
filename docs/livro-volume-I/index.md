@@ -151,3 +151,8 @@ Foi preparado um [rascunho de síntese das seções 30.27–30.104](capitulo-30-
 ## Síntese de extensões centrais e estabilizadores — rascunho
 
 Foi preparado um [rascunho de síntese das seções 30.105–30.134](capitulo-30-sintese-extensoes-centrais-estabilizadores-rascunho.md). O texto organiza a construção por sistema de fatores, mudanças de seção, estabilizadores, transporte M2–M3 e a classificação de extensões centrais por (C_2) com ação trivial. Mantém a não canonicidade das bases e os limites quanto à colagem original C15.
+
+
+## Síntese de pareamentos, Bockstein e modelo finito — rascunho
+
+Foi preparado um [rascunho de síntese das seções 30.135–30.175](capitulo-30-sintese-pareamentos-bockstein-modelo-finito-rascunho.md). O texto distingue AH.568–570 homologadas, resultados dimensionais de AH.573–575, CI pendentes AH.571–577 e as verificações finitas AH.578–608, sem afirmar completude CW nem identificar os modelos (M_i) com a colagem original C15.

@@ -92,3 +92,8 @@ Foi criada [audit-capitulo-30-pt.md](audit-capitulo-30-pt.md), com diagnóstico 
 ## Síntese algébrica do Capítulo 30 — rascunho
 
 Foi preparado um [rascunho de síntese algébrica](capitulo-30-sintese-algebrica-rascunho.md) para as seções 30.1–30.26. Ele distingue o cálculo da fronteira externa em (K_0(R)), o resultado sobre a classe do representante (F_3^{(4)}) em (operatorname{Wh}(C_{15})), os reticulados de levantamentos estudados e a questão ainda aberta de identificar a colagem geométrica original C15 com o modelo algébrico. O rascunho depende de revisão matemática e não está liberado para submissão.
+
+
+### Capítulo 30 — síntese de Cartan–Leray e cohomologia
+
+Rascunho de leitura das seções 30.27–30.104: [síntese de Cartan–Leray e cohomologia](capitulo-30-sintese-cartan-leray-cohomologia-rascunho.md). Inclui as correções de escopo AH.517/522, a conclusão AH.568–569, a derivação por cadeias AH.496–497 e a correção do ansatz AH.533. Exige revisão matemática independente; não está liberado para submissão.

@@ -537,3 +537,12 @@ CI AH.871 (`53200695244`): **success**. Todas as inclinações dos mapas de inte
 A AH.872 compara exatamente as coordenadas dos extremos marcados do SVG transportado e da forma normal corrigida. Os rótulos A_L, A_R, B_L, B_R, C_L e C_R são preservados, mas as coordenadas numéricas diferem nas duas cartas. Por exemplo, A vai de ((-50,87)) a ((17,-98)) na carta do SVG, enquanto a carta normalizada usa ((-1/2,0)) e ((1/2,0)). O mesmo ocorre com B e C.
 
 CI AH.872 (`53200945349`): **success**. Portanto, não se pode assumir que a aplicação de fronteira seja a identidade nas coordenadas atuais. É necessário compor com uma aplicação PL que leve os seis pontos marcados aos seus correspondentes. Isso não é uma obstrução a uma equivalência; é uma condição de construção que precisa ser incluída explicitamente. A AH.831 oferece um mapa de discos abstratos, ainda sem compatibilidade demonstrada com todos os fios e com uma extensão ambiente 3D.
+
+
+## 34.42. AH.873 — mapa PL da fronteira a partir dos seis extremos reais
+
+A AH.873 constrói o mapa de fronteira usando os seis pontos do próprio SVG, não vértices abstratos escolhidos previamente. A ordem cíclica marcada é (R_B,R_A,R_C,L_B,L_A,L_C), e o alvo é o hexágono normalizado da forma normal corrigida.
+
+A fronteira Before contém três pontos marcados consecutivos colineares. Isso não impede o mapa: a triangulação em leque a partir do centroide possui seis triângulos não degenerados. A auditoria exata verifica giros não positivos, área estritamente negativa de cada triângulo e razões positivas entre determinantes fonte/alvo. No After, os seis triângulos também são estritamente orientados. CI AH.873 (`53201235076`): **success**.
+
+O resultado é um homeomorfismo PL dos discos marcados, com correspondência explícita dos seis extremos reais. Ainda não demonstra que os três fios completos sejam levados aos fios-alvo, nem que o mapa se estenda a um homeomorfismo ambiente 3D compatível com AH.871.

@@ -85,12 +85,18 @@ def component_endpoints(group):
                 # Determine which original endpoint realizes the extremum.
                 I = interval(p, q, d)
                 translated = shift_interval(I, z, d)
+                p_parameter = dot(p, d) / dot(d, d)
+                q_parameter = dot(q, d) / dot(d, d)
                 if value == translated[0]:
+                    use_p = p_parameter <= q_parameter
+                else:
+                    use_p = p_parameter >= q_parameter
+                if use_p:
                     point = tuple(Q(p[i]) + z[i] for i in range(4))
-                    slot = 0 if dot(p, d) <= dot(q, d) else 1
+                    slot = 0
                 else:
                     point = tuple(Q(q[i]) + z[i] for i in range(4))
-                    slot = 1 if dot(p, d) <= dot(q, d) else 0
+                    slot = 1
                 endpoints.append({
                     "component": component_id,
                     "side": side,

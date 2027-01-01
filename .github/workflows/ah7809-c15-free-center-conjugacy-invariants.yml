@@ -1,0 +1,18 @@
+name: AH.7.809-C15 free-center conjugacy invariants
+on:
+  push:
+    paths:
+      - 'verificadores/ah7809_c15_free_center_conjugacy_invariants.py'
+      - 'diario_de_pesquisa/etapa-583cz3ah7-809-c15-invariantes-conjugacao-centro-livre-2027-01-01.md'
+      - '.github/workflows/ah7809-c15-free-center-conjugacy-invariants.yml'
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Verify free-center conjugacy invariants
+        run: python verificadores/ah7809_c15_free_center_conjugacy_invariants.py

@@ -811,3 +811,6 @@ Nos casos não triviais, a ação em C₀/Γ(2) tem núcleo V₄ e imagem S₃, 
 **Atualização editorial 017:** foi removida do verificador geométrico uma asserção duplicada que ainda referenciava a antiga coordenada de B–C After no TN-V-008. O inventário do Volume I foi sincronizado para 34 capítulos. A revisão permanece limitada à auditoria planar; não declara provada a isotopia direta entre os painéis SVG.
 
 **Atualização editorial 018:** foi corrigida a inconsistência entre as seções 33.5 e 33.7: o Capítulo 33 agora contém integralmente a construção do campo compacto-suportado e a prova de fixação da fronteira, sem alegar que isso já identifica a isotopia com os caminhos específicos do TN-V-008.
+
+
+**AH.7.830 — TN-V-008:** auditoria racional exata dos extremos e dos cruzamentos. A ordem dos extremos é preservada, mas não há alinhamento afim global nem interpolação poligonal relativa aos extremos demonstrada. A isotopia normal-form do Capítulo 33 continua distinta da identificação com os caminhos SVG. Ver [Capítulo 34, seção 34.7](docs/pesquisa/34-correspondencia-svg-modelo-reidemeister-III.md) e [diário AH.7.830](diario_de_pesquisa/etapa-583cz3ah7-830-tn-v-008-auditoria-extremos-interpolacao-poligonal-2027-01-01.md).

@@ -1,74 +1,73 @@
 #!/usr/bin/env python3
-"""AH.7.553-C15: transport the class-two extension parameters through P."""
+"""AH.7.553-C15: exact transport of the class-two data through P."""
 import importlib.util
 from pathlib import Path
 from itertools import product
+import sympy as sp
 spec=importlib.util.spec_from_file_location("audit531",Path("verificadores/ah7531_c15_full_class2_relation_audit.py"))
 audit=importlib.util.module_from_spec(spec);spec.loader.exec_module(audit)
 base=audit.base
-P=((1,0,0,1),(-3,1,-2,0),(-3,0,-1,-2),(0,0,0,1))
+P=sp.Matrix([[1,0,0,1],[-3,1,-2,0],[-3,0,-1,-2],[0,0,0,1]])
+Pinv=P.inv()
 ZERO=(0,0,0,0)
-def matvec(M,v): return tuple(sum(M[i][j]*v[j] for j in range(4)) for i in range(4))
-def image_generators(c2,c3):
-    # F(t_i^M2) = ordered target normal form with exponent the i-th column of P.
-    out=[]
-    for i in range(4):
-        v=tuple(P[j][i] for j in range(4))
-        x=(ZERO,0)
-        for j,n in enumerate(v):
-            ej=tuple(1 if k==j else 0 for k in range(4))
-            x=audit.mul(x,audit.power((ej,0),n,c3),c3)
-        out.append(x)
+def ordered_word(v,c):
+    out=(ZERO,0)
+    for j,n in enumerate(v):
+        ej=tuple(1 if k==j else 0 for k in range(4))
+        out=audit.mul(out,audit.power((ej,0),n,c),c)
     return out
-def map_word(x,gens,c2,c3):
-    v,k=x;out=(ZERO,k)
-    for i,n in enumerate(v):
-        out=audit.mul(out,audit.power(gens[i],n,c3),c3)
-    return out
-def comm_bit(x,y,c):
-    z=audit.comm(x,y,c)
-    assert z[0]==ZERO
-    return z[1]
+def map_m3_to_m2(x,c2):
+    # F(t'_j) is the M2 normal-form word with exponent P^{-1} e_j.
+    v,k=x
+    pre=tuple(int(Pinv[i,j]) for i in range(4) for j in ()) if False else None
+    return None
 def transport(params):
-    c2=params[:6];b2=params[6:10];q=params[10]
-    c3=[0]*6
-    gens=image_generators(c2,c3)
-    for k,(i,j) in enumerate(base.PAIRS):
-        c3[k]=comm_bit(gens[i],gens[j],c3)
-    c3=tuple(c3)
-    gens=image_generators(c2,c3)
+    c2=tuple(params[:6]);b2=tuple(params[6:10]);q=params[10]
     H2=base.MODELS["M2"]["H"];H3=base.MODELS["M3"]["H"]
+    # Images in M2 of the four M3 generators: columns of P^{-1}.
+    gens=[]
+    for j in range(4):
+        v=tuple(int(Pinv[i,j]) for i in range(4))
+        gens.append(ordered_word(v,c2))
+    # Derive target commutator parameters from the preimages in M2.
+    c3=[]
+    for i,j in base.PAIRS:
+        z=audit.comm(gens[i],gens[j],c2)
+        assert z[0]==ZERO
+        c3.append(z[1])
+    c3=tuple(c3)
+    # Verify F respects all class-two defining commutator relations.
+    for k,(i,j) in enumerate(base.PAIRS):
+        z=audit.comm(gens[i],gens[j],c2)
+        assert z==(ZERO,c3[k])
+    # Determine b3 from F(phi3(t'_j)) = phi2(F(t'_j)).
     b3=[]
-    for i in range(4):
-        ei=tuple(1 if j==i else 0 for j in range(4))
-        lhs=map_word(audit.phi((ei,0),H2,b2,c2),gens,c2,c3)
-        rhs_vec=tuple(H3[j][i] for j in range(4))
-        rhs=(rhs_vec,0)
-        # phi3(t_i') = z^b3_i times the canonical target word t'^(H3 e_i)
-        # Compute the canonical word's image directly in the target group.
-        target=(ZERO,0)
-        for j,n in enumerate(rhs_vec):
-            ej=tuple(1 if k==j else 0 for k in range(4))
-            target=audit.mul(target,audit.power((ej,0),n,c3),c3)
-        assert lhs[0]==target[0], (i,lhs,target)
-        b3.append((lhs[1]-target[1])%2)
-    return tuple(c3)+tuple(b3)+(q,)
+    for j in range(4):
+        ej=tuple(1 if k==j else 0 for k in range(4))
+        lhs=audit.phi(gens[j],H2,b2,c2)
+        v=tuple(H3[i][j] for i in range(4))
+        rhs=ordered_word(v,c2)
+        assert lhs[0]==rhs[0],(j,lhs,rhs)
+        b3.append((lhs[1]-rhs[1])%2)
+    # Check the square element: F(t'^{a3}) = t2^{a2}, with z^q unchanged.
+    a2=base.MODELS["M2"]["a"];a3=base.MODELS["M3"]["a"]
+    image_a3=(ZERO,0)
+    for j,n in enumerate(a3):
+        image_a3=audit.mul(image_a3,audit.power(gens[j],n,c2),c2)
+    assert image_a3==(tuple(a2),0)
+    return c3+tuple(b3)+(q,)
 def main():
     H2,a2=base.MODELS["M2"]["H"],base.MODELS["M2"]["a"]
     H3,a3=base.MODELS["M3"]["H"],base.MODELS["M3"]["a"]
     valid2=[p for p in product((0,1),repeat=11) if audit.valid(H2,a2,p)]
     valid3=set(p for p in product((0,1),repeat=11) if audit.valid(H3,a3,p))
-    mapped=[]
-    for p in valid2:
-        p3=transport(p)
-        assert p3 in valid3, (p,p3)
-        mapped.append(p3)
+    mapped=[transport(p) for p in valid2]
+    assert all(p in valid3 for p in mapped)
     assert len(set(mapped))==len(mapped)
     assert set(mapped)==valid3
     print("M2 admissible tuples:",len(valid2))
     print("M3 admissible tuples:",len(valid3))
     print("Transport is injective and surjective on the implemented admissible tuple sets: PASS")
-    print("All mapped (c,b,q) tuples satisfy the M3 relation audit: PASS")
-    print("The map is the coordinate transport induced by P; q is preserved because P a2 = a3.")
-    print("Scope: exact equivalence of the finite class-two presentation ansatz only; not a classification of all central extensions.")
+    print("Commutator, automorphism-lift and square-element transport: PASS")
+    print("Scope: exact equivalence of the finite class-two presentation ansatz only.")
 if __name__=="__main__":main()

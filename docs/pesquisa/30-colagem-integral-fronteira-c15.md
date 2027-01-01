@@ -1229,3 +1229,10 @@ Detalhes: [AH.7.549-C15](../../diario_de_pesquisa/etapa-583cz3ah7-549-c15-invari
 A comparação de M1, M2 e M3 passa a considerar pares (H,a). Uma equivalência exige P em GL(4,Z), P H1=H2 P e P a1=a2. Polinômios característicos, formas de Smith e espaços de intertwiners fornecem diagnósticos; somente uma testemunha unimodular positiva prova equivalência. Busca limitada negativa não prova distinção.
 
 Detalhes: [AH.7.550-C15](../../diario_de_pesquisa/etapa-583cz3ah7-550-c15-equivalencia-integral-modelos-2026-12-31.md).
+
+
+## 30.118 — AH.7.551-C15: obstrução módulo 2
+
+Qualquer equivalência integral P em GL(4,Z) entre os pares (H,a) induz uma equivalência invertível módulo 2. A enumeração exata sobre F2 não encontra solução invertível para M1–M2 nem M1–M3, excluindo essas equivalências integrais. Para M2–M3 existe solução invertível módulo 2, o que não prova equivalência integral.
+
+Detalhes: [AH.7.551-C15](../../diario_de_pesquisa/etapa-583cz3ah7-551-c15-obstrucao-equivalencia-integral-mod2-2026-12-31.md).

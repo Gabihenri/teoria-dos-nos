@@ -1,27 +1,34 @@
 # AH.7.820-C15 — fibras dos levantamentos quadráticos finitos
 
 **Data:** 2027-01-01  
-**Estado:** verificador e workflow criados; CI pendente.
+**Estado:** homologada por CI dedicada; run 53149127162, job 164584072904, etapa Verify quadratic lift fibers. Run 53149119105 também aprovado.
 
-## Objetivo
+## Resultado
 
-Refinar a AH.819 distinguindo o número de isometrias de
-emparelhamento (A,B) do número de transformações centrais
-(U,F) compatíveis com os dados quadráticos para cada
-isometria.
+Para M2→M3, a aplicação que esquece (U,F) e conserva
+a isometria (A,B) tem fibras uniformes:
 
-## Método
+| k | Isometrias (A,B) | Pares compatíveis (U,F) por isometria | Total |
+|---|---:|---:|---:|
+| 1 | 8 | 1 | 8 |
+| 2 | 24 | 8 | 192 |
+| 3 | 24 | 8 | 192 |
 
-Para M2→M3 e k=1,2,3, enumerar todas as 24 isometrias
-(A,B) de β, todas as U∈GL(2,F₂) e todas as 16 matrizes
-F∈M₂(F₂). Registrar as fibras da aplicação que esquece
-(U,F) e conserva (A,B). Verificar invertibilidade de
-cada transformação central C.
+Todas as transformações centrais C foram verificadas
+invertíveis em F₂⁴. CI 53149127162 aprovada.
+
+## Interpretação
+
+Em k=1, cada isometria de emparelhamento admite uma
+única transformação central compatível com q na forma
+considerada. Em k=2 e k=3, cada uma admite exatamente
+oito escolhas centrais compatíveis. A multiplicidade
+não varia entre as 24 isometrias em cada nível.
 
 ## Limites
 
-A contagem das fibras classifica os levantamentos nos
-quocientes finitos de classe dois. Não prova que as
-transformações centrais possuam representantes integrais
-compatíveis com os reticulados completos, nem resolve
-a cisão da extensão integral ou Wh(C15).
+A uniformidade descreve apenas as fibras finitas da
+condição quadrática. Não prova que as oito escolhas
+centrais (ou a escolha única em k=1) levantem a
+automorfismos integrais dos reticulados e grupos N_v.
+Não decide cisão integral, nem determina Wh(C15).

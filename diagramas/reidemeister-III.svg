@@ -40,8 +40,8 @@
 
 <!-- RIGHT PANEL: A has moved across the projected B-C crossing; height order is unchanged. -->
 <!-- C is drawn first; its underpasses are at A-C and B-C. -->
-<path class="strand" d="M920 430 L1130 315 M1150 305 L1260 365 M1280 375 L1360 430" marker-end="url(#strand-arrow)"/>
-<path class="under-gap" d="M1130 315 L1150 305 M1240 360 L1260 370"/>
+<path class="strand" d="M920 430 L1020 375 M1040 365 L1130 315 M1150 305 L1360 190" marker-end="url(#strand-arrow)"/>
+<path class="under-gap" d="M1020 375 L1040 365 M1130 315 L1150 305"/>
 <!-- B passes over C, but under A. -->
 <path class="strand" d="M920 190 L1240 365 M1260 375 L1360 430" marker-end="url(#strand-arrow)"/>
 <path class="under-gap" d="M1240 365 L1260 375"/>

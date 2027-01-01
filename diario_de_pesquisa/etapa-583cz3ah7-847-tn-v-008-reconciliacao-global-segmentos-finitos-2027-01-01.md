@@ -29,3 +29,8 @@ A distinção é essencial: zeros de orientação detectam alinhamentos com reta
 - Workflow: `.github/workflows/tn-v-008-global-finite-event-reconciliation.yml`
 
 **Homologação:** condicionada à CI própria.
+
+
+## Resultado homologado da CI — 01/01/2027
+
+Workflow AH.847, run `53194250454`: **success**. O verificador reexecutou os dois certificados-fonte e confirmou 214 registros em 108 clusters globais, nenhum cluster com tipos distintos de pares de fios, e 214/214 registros sem interseção de segmentos finitos, em 130 chaves de pares. O resultado é uma reconciliação entre inventários existentes; não prova exaustividade temporal nem isotopia.

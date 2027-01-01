@@ -464,3 +464,5 @@
 - **AH.7.715-C15** — carga geodésica das arestas: 5 (38 ocorrências), 8 (28), 9 (9); soma 495. CI 53116008437 aprovada. Diário: `diario_de_pesquisa/etapa-583cz3ah7-715-c15-carga-geodesica-arestas-2027-01-01.md`.
 
 - **AH.7.716-C15** — carga geodésica dos vértices: C0/S2 (0:3, 4:4, 6:4, 7:1, 8:3); C1/C2/S0/S1 (0:8, 4:5, 6:2); soma global 270. CI 53116076663 aprovada. Diário: `diario_de_pesquisa/etapa-583cz3ah7-716-c15-carga-geodesica-vertices-2027-01-01.md`.
+
+- **AH.7.717-C15** — identidade por árvore: soma das cargas das arestas menos soma das cargas dos vértices internos = 15; totais globais 495−270=225. CI 53116687271 aprovada. Diário: `diario_de_pesquisa/etapa-583cz3ah7-717-c15-identidade-cargas-arestas-vertices-2027-01-01.md`.

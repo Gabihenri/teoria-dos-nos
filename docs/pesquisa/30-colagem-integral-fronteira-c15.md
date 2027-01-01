@@ -1412,3 +1412,14 @@ u&b_3+c_{03}&c_{03}&b_3
 Os postos das imagens são 6, 2 e 2. Logo, em M1 o mapa cup de grau (1,1) é sobrejetivo em \(H^2(M_1;\mathbb F_2)\); em M2/M3 sua imagem é \(\langle[b_3],[c_{03}]\rangle\). A tabela é relativa às bases escolhidas e não torna canônica a multiplicação no quociente \(W_i\).
 
 Verificador: \`verificadores/ah7569_c15_complete_mod2_h1_cup_table.py\`. CI `53065582941` aprovada; AH.569 homologada computacionalmente.
+
+
+## 30.137. Normalização integral da forma de interseção livre (AH.7.570-C15)
+
+AH.505 fornece uma base \((\bar z,w)\) do reticulado livre com matriz \(\left(\begin{smallmatrix}0&1\\1&m_i\end{smallmatrix}\right)\). Como AH.506 demonstra que \(M_i\) é spin, a fórmula de Wu dá \(\langle x^2,[M_i]\rangle=0\pmod2\) para todo \(x\in H^2(M_i;\mathbb F_2)\). Em particular, \(m_i\) é par. Escrevendo \(m_i=2k_i\) e tomando \(w'=w-k_i\bar z\), obtém-se \((w')^2=0\) e \(\bar z\cdot w'=1\). Portanto, a forma integral livre é isométrica à forma hiperbólica
+\[
+U=\begin{pmatrix}0&1\\1&0\end{pmatrix}
+\]
+em M1, M2 e M3. O resultado não determina os pareamentos de ligação torsionais nem o anel cohomológico integral completo.
+
+Verificador: \`verificadores/ah7570_c15_hyperbolic_intersection_form.py\`. CI AH.570 pendente.

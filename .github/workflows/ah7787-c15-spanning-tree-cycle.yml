@@ -1,0 +1,18 @@
+name: AH.7.787-C15 spanning tree cycle generator
+on:
+  push:
+    paths:
+      - 'verificadores/ah7787_c15_spanning_tree_cycle_generator.py'
+      - 'diario_de_pesquisa/etapa-583cz3ah7-787-c15-arvore-geradora-gerador-ciclo-2027-01-01.md'
+      - '.github/workflows/ah7787-c15-spanning-tree-cycle.yml'
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Verify spanning tree cycle generator
+        run: python verificadores/ah7787_c15_spanning_tree_cycle_generator.py

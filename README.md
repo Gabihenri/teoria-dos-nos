@@ -689,3 +689,6 @@ Pesquisa C15 — AH.7.737: classes de conjugação dos elementos dos quocientes 
 
 
 Pesquisa C15 — AH.7.738: classificação dos subgrupos abelianos maximais dos quocientes nilpotentes M1–M3.
+
+
+Pesquisa C15 — AH.7.739: quociente pelo centro e interseções dos subgrupos abelianos maximais.

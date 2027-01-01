@@ -34,7 +34,8 @@ for n in range(1, 7):
 assert "não pronta" in audit.lower() or "não liberado" in audit.lower(), "audit must not falsely certify sample readiness"
 ch4_en = ROOT / "manuscrito" / "en" / "ch04-reidemeister-moves-draft.md"
 assert ch4_en.is_file() and ch4_en.stat().st_size > 5000, "missing English working translation of chapter 4"
-assert "working english translation" in ch4_en.read_text(encoding="utf-8").lower(), "English draft must be labelled as unreviewed"\nassert "*Knotentheorie*" in ch4_en.read_text(encoding="utf-8"), "Reidemeister title spelling not corrected"
+assert "working english translation" in ch4_en.read_text(encoding="utf-8").lower(), "English draft must be labelled as unreviewed"
+assert "*Knotentheorie*" in ch4_en.read_text(encoding="utf-8"), "Reidemeister title spelling not corrected"
 
 visuals = (BOOK / "visual-inventory.md").read_text(encoding="utf-8")
 assert "não aprovado para publicação" in visuals.lower(), "Reidemeister SVG must remain marked not approved until reviewed"

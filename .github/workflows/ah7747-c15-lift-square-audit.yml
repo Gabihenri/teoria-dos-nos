@@ -1,0 +1,17 @@
+name: AH.7.747-C15 lift-square audit
+on:
+  push:
+    paths:
+      - 'verificadores/ah7747_c15_lift_square_audit.py'
+      - '.github/workflows/ah7747-c15-lift-square-audit.yml'
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Audit order-eight abelian quotient possibilities
+        run: python verificadores/ah7747_c15_lift_square_audit.py

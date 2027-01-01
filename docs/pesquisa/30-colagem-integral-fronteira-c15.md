@@ -2709,3 +2709,23 @@ permanece não decidida.
 Verificador: `verificadores/ah7759_c15_pairwise_section_equations.py`.
 CI: run 53126586773 pendente.
 Diário: `diario_de_pesquisa/etapa-583cz3ah7-759-c15-equacoes-composicao-secao-global-2027-01-01.md`.
+
+### 30.265 — AH.7.760-C15: decomposição em duas obstruções de cisão
+
+No escopo dos normalizadores canônicos dos modelos codificados M1–M3,
+as AH.753–AH.754 descrevem o núcleo como \(K\cong H\times C_0\),
+com \(H=\operatorname{Hom}(V,T)\cong C_2^6\) e ação trivial de
+\(C_0\) sobre \(H\). O quociente por \(H\) produz a extensão
+\[
+1\to C_0\to E/H\to G\to1.
+\]
+Uma seção da extensão original induz necessariamente uma seção desta
+extensão quociente. A recíproca exige ainda levantar uma seção do
+quociente através do núcleo abeliano \(H\), o que conduz a uma
+obstrução de 2-cociclo com a ação induzida.
+
+A cisão permanece não decidida. A descrição não classifica toda a
+extensão integral de \(\operatorname{Aut}(N_v)\), nem permite
+transferir automaticamente resultados de quocientes finitos.
+
+Diário: `diario_de_pesquisa/etapa-583cz3ah7-760-c15-decomposicao-obstrucao-cisao-2027-01-01.md`.

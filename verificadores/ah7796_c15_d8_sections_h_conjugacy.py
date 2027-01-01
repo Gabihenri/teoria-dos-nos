@@ -114,12 +114,15 @@ def main():
    A,B=g;out=[]
    for U,F,_ in ext.center_candidates(qmod,A,B):
     B2,U2,F2=transform_center_candidate(name,k,B,U,F)
+    diffs=[]
+    for i in range(3):
+     e=tuple(int(j==i) for j in range(3));Ae=base.matvec(A,e,2)
+     diffs.append(base.zsub(base.center_map(B2,F2,U2,qs[i]),base.q_int(qs,Ae)))
+    if not all(d[:2]==(0,0) and d[2]%2==0 and d[3]%2==0 for d in diffs):
+     print(f"  integral obstruction for {name}, k={k}, quotient element: B={B2}, U={U2}, F={F2}, diffs={diffs}")
+     continue
     for tau in taus:
-     try:
-      L=base.exact_lift(qs,A,B2,U2,F2,tau)
-     except AssertionError:
-      # A finite mod-2 center candidate need not admit this integral lift.
-      continue
+     L=base.exact_lift(qs,A,B2,U2,F2,tau)
      if base.identity(base.power(L,n)):out.append(L)
    return out
   R=lifts(r,4);S=lifts(s,2)

@@ -19,3 +19,8 @@ A análise é feita por células abertas com amostras racionais; os próprios in
 ## Próxima etapa
 
 AH.844: classificar os próprios instantes algébricos de transição e tratar colapsos de segmentos e escolhas alternativas de projeção, para fechar os casos de fronteira da análise unidimensional.
+
+
+## Contexto após AH.842
+
+A CI AH.842 (`53193236660`) foi aprovada e encontrou zero pares com polinômios de orientação identicamente nulos. Assim, para os dados atuais, o laço de análise por projeção da AH.843 é vazio: a etapa funciona como verificação de contingência e não produz células de projeção. A CI AH.843 (`53193372882`) permanece em execução; até sua conclusão, o verificador não é homologado. A ausência de candidatos é relativa à parametrização e ao conjunto de segmentos examinados, não uma prova global de ausência de colinearidade em qualquer isotopia.

@@ -15,3 +15,10 @@ A rotina também verifica se algum dos dois segmentos se degenera no instante. D
 **Limite:** a auditoria cobre os instantes-raiz da lista atual de polinômios de orientação. Não substitui uma prova de exaustividade da lista de eventos nem, isoladamente, certifica a ausência de interseções em todos os tempos ou uma isotopia ambiente.
 
 Verificador: `verificadores/tn_v_008_self_intersection_event_incidence.py`. Workflow: `.github/workflows/tn-v-008-self-intersection-event-incidence.yml`.
+
+
+## Resultado homologado da CI — 01/01/2027
+
+Workflow AH.851, run `53194987674`: **success**. Foram classificados exatamente 59 registros par-evento. Resultado: zero cruzamentos próprios, zero incidências de extremo em segmento oposto, zero candidatos a sobreposição colinear e zero segmentos degenerados. Todas as desigualdades de parâmetro foram decididas exatamente nos instantes algébricos isolados.
+
+A conclusão vale para os eventos da lista atual de raízes dos polinômios de orientação. A exaustividade global da lista e a certificação de toda a trajetória continuam sendo obrigações separadas.

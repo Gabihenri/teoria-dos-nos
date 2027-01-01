@@ -2,7 +2,7 @@
 """AH.7.762-C15 — induced conjugation on C0/Gamma(2) residue."""
 import importlib.util
 from pathlib import Path
-from itertools import product, permutations
+from itertools import product, permutations, combinations
 
 spec=importlib.util.spec_from_file_location(
  "ah751",Path(__file__).with_name("ah7751_c15_liftable_pairing_isometries.py"))
@@ -156,6 +156,34 @@ def main():
     coset={mulg(g,x) for x in kernel}
     assert coset==fibers[a]
    assert set(fibers)==image
+   # Enumerate complements H to V4 in G: |H|=6, H∩V4=1,
+   # and the quotient map H -> G/V4 is bijective.
+   complements_G=[]
+   for tail in combinations([g for g in G if g!=identity_pair],5):
+    Hsub={identity_pair,*tail}
+    if any(mulg(a,b) not in Hsub for a in Hsub for b in Hsub):
+     continue
+    if len(Hsub.intersection(kernel))!=1: continue
+    if len({actions[G.index(h)] for h in Hsub})!=6: continue
+    complements_G.append(Hsub)
+   assert len(complements_G)==4,(name,k,len(complements_G))
+   # V4 acts transitively by conjugation on the four complements;
+   # the stabilizer in V4 is trivial.
+   def conj(g,h):
+    return mulg(mulg(g,h),invg(g))
+   v4_orbits=[]
+   unseen=set(range(4))
+   while unseen:
+    i=min(unseen); Hsub=complements_G[i]
+    orb=set()
+    for v in kernel:
+     conjugate={conj(v,h) for h in Hsub}
+     assert conjugate in complements_G
+     orb.add(complements_G.index(conjugate))
+    v4_orbits.append(len(orb)); unseen-=orb
+   assert v4_orbits==[4],(name,k,v4_orbits)
+   assert all(sum(conj(v,h)==h for h in Hsub for h in Hsub)==len(Hsub)
+              for v in kernel if v!=identity_pair)==False
    remaining=set(range(8)); orbit_sizes=[]
    while remaining:
     seed=min(remaining)

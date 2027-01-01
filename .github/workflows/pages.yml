@@ -1,5 +1,5 @@
 name: Publicar site no GitHub Pages
-# Rebuild editorial HEAD after AH.7.572-586 Bockstein, Sq1 and torus incidence stages
+# Rebuild editorial HEAD after AH.7.572-587 Bockstein, Sq1 and tangent germ stages
 # Final editorial rebuild after AH.7.443-C15 through AH.7.446-C15.
 on:
   push:

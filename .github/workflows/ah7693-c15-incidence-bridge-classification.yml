@@ -1,0 +1,22 @@
+name: AH.7.693-C15 incidence bridge classification
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'verificadores/ah7693_c15_incidence_bridge_classification.py'
+      - 'verificadores/ah7676_c15_independent_cramer_adjacency_audit.py'
+      - 'verificadores/ah7658_c15_geometric_hyperplane_dedup_audit.py'
+      - '.github/workflows/ah7693-c15-incidence-bridge-classification.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Classify incidence bridges
+        run: python verificadores/ah7693_c15_incidence_bridge_classification.py

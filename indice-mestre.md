@@ -439,3 +439,6 @@
 
 
 - **AH.7.705-C15** — órbitas das 15 árvores geradoras: 3 árvores fixas e 6 órbitas de tamanho 2; total de 9 órbitas. CI 53111589944 aprovada. Diário: `diario_de_pesquisa/etapa-583cz3ah7-705-c15-orbitas-arvores-geradoras-2027-01-01.md`.
+
+
+- **AH.7.706-C15** — participação de arestas nas 15 árvores geradoras: C0-S2 aparece em 9; as outras seis arestas em 11. CI 53111673253 aprovada. Diário: `diario_de_pesquisa/etapa-583cz3ah7-706-c15-participacao-arestas-arvores-geradoras-2027-01-01.md`.

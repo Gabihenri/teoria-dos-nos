@@ -1250,3 +1250,10 @@ Detalhes: [AH.7.552-C15](../../diario_de_pesquisa/etapa-583cz3ah7-552-c15-conjug
 A matriz unimodular de AH.552 induz um transporte candidato dos parâmetros \((c,b,q)\): os comutadores são recalculados nas imagens dos geradores, os termos \(b\) são obtidos comparando as imagens de \(\varphi(t_i)\) com a forma normal determinada por \(H_{M3}\), e \(q\) é preservado porque \(Pa_{M2}=a_{M3}\). O verificador testa exaustivamente a correspondência entre os conjuntos de tuplas aceitas por AH.531. A conclusão está pendente da CI e, mesmo aprovada, será limitada ao ansatz implementado.
 
 Detalhes: [AH.7.553-C15](../../diario_de_pesquisa/etapa-583cz3ah7-553-c15-transporte-parametros-centrais-m2-m3-2026-12-31.md).
+
+
+## 30.121 — AH.7.554-C15: naturalidade das mudanças de seção
+
+Se \(F:N_3\to N_2\) é isomorfismo com \(F\varphi_3=\varphi_2F\) e \(F(u_3)=u_2\), então a mudança \(\varphi_3'=\operatorname{Inn}(x)\varphi_3\), \(u_3'=x\varphi_3(x)u_3\) é transportada por \(F\) para a mesma mudança com elemento \(F(x)\). A identidade decorre da propriedade homomórfica e do intertwining. O verificador inclui testes finitos de regressão; a CI ainda precisa confirmar a implementação.
+
+Detalhes: [AH.7.554-C15](../../diario_de_pesquisa/etapa-583cz3ah7-554-c15-naturalidade-mudancas-secao-m2-m3-2026-12-31.md).

@@ -4,6 +4,7 @@ on:
     paths:
       - 'docs/livro-volume-I/**'
       - 'verificadores/book_volume_i_editorial_dossier.py'
+      - 'verificadores/reidemeister_diagram_geometry.py'
       - '.github/workflows/book-volume-i-editorial-dossier.yml'
       - 'mkdocs.yml'
       - 'README.md'
@@ -22,3 +23,5 @@ jobs:
           python-version: '3.x'
       - name: Verify editorial dossier
         run: python verificadores/book_volume_i_editorial_dossier.py
+      - name: Audit Reidemeister crossing geometry
+        run: python verificadores/reidemeister_diagram_geometry.py

@@ -1,0 +1,17 @@
+name: Verify AH.7.657 exact hyperplane intersection graphs
+on:
+  push:
+    paths:
+      - "verificadores/ah7657_c15_exact_hyperplane_intersection_graphs.py"
+      - ".github/workflows/ah7657-c15-exact-hyperplane-intersection-graphs.yml"
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Build exact in-domain intersection graphs
+        run: python verificadores/ah7657_c15_exact_hyperplane_intersection_graphs.py

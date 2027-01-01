@@ -518,3 +518,6 @@
 
 
 - **AH.7.738-C15** — subgrupos abelianos maximais dos quocientes \(Q_k\): exatamente \(1+2^{2k}\), todos normais e auto-centralizadores. CI dedicada pendente.
+
+
+- **AH.7.739-C15** — interseções dos maximais abelianos e quociente central: \(Q_k/Z\cong C_{2^k}^2\times C_2\); maximais distintos intersectam-se exatamente em \(Z\). CI dedicada pendente.

@@ -1979,3 +1979,22 @@ Seu determinante é
 \det P=2(-Ac+bt-3cu)(qu-st+sw),
 \]
 sempre par. Assim, nenhum intertwiner é unimodular e não há conjugação afim entre as ações de toro M1 e M2, mesmo permitindo translação \(\beta\). Isso não classifica isomorfismos abstratos dos grupos nem identifica C15 com esses modelos. CI dedicada pendente. Diário: `diario_de_pesquisa/etapa-583cz3ah7-728-c15-obstrucao-conjugacao-afim-completa-m1-m2-2027-01-01.md`.
+
+### 30.235 — AH.7.729-C15: obstrução à conjugação afim completa M1–M3
+
+Para \(F(x)=Px+\beta\) conjugando as ações de toro dos modelos M1 e M3, a parte linear deve satisfazer \(PH_1=H_3P\), com \(P\in GL(4,\mathbb Z)\). A solução inteira completa do sistema pode ser parametrizada por \(a,b,c,d,r,s,g,h\in\mathbb Z\), definindo \(e=2c-2a-3r\) e \(f=6d-2b-3s\):
+\[
+P=\begin{pmatrix}
+r&s&0&0\\
+g-e&3h-f&g&h\\
+a&b&c&d\\
+e&f&0&0
+\end{pmatrix}.
+\]
+A fatoração exata é
+\[
+\det P=2(ch-dg)(-as+br+cs-3dr).
+\]
+Todo intertwiner inteiro tem, portanto, determinante par; não existe parte linear em \(GL(4,\mathbb Z)\), independentemente da translação \(\beta\). Conclui-se que não há conjugação afim entre as ações de toro M1 e M3.
+
+O resultado é restrito aos modelos M1/M3 codificados: não identifica a colagem original C15 com esses modelos, não classifica isomorfismos abstratos e não determina \(Wh(C_{15})\). A CI dedicada ainda precisa ser consultada antes de declarar homologação. Verificador: `verificadores/ah7729_c15_full_affine_intertwiner_obstruction_m1_m3.py`. Diário: `diario_de_pesquisa/etapa-583cz3ah7-729-c15-obstrucao-conjugacao-afim-completa-m1-m3-2027-01-01.md`.

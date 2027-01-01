@@ -3093,7 +3093,7 @@ de dados locais deve controlar compatibilidade nos V4 comuns;
 a enumeração finita não decide a cisão integral.
 
 Diário: `diario_de_pesquisa/etapa-583cz3ah7-782-c15-intersecoes-sylow2-geracao-s4-2027-01-01.md`.
-CI: pendente.
+CI: run `53131378709` concluído com sucesso (job `verify`, etapa `Verify preimage and amalgam lemma`).
 
 ### 30.288 — AH.7.783-C15: compatibilidade das ações locais sobre V4
 

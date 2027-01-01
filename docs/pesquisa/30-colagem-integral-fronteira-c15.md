@@ -2950,7 +2950,7 @@ finita auxiliar por V4 e a conjugação única dos complementos; não
 implica cisão da extensão integral original.
 
 Diário: `diario_de_pesquisa/etapa-583cz3ah7-773-c15-cohomologia-s3-modulo-natural-2027-01-01.md`.
-CI: pendente.
+CI: run `53129404788` concluído com sucesso (job `verify`, etapa `Verify cohomology hypotheses`).
 
 ### 30.279 — AH.7.774-C15: cohomologia do módulo residual completo
 

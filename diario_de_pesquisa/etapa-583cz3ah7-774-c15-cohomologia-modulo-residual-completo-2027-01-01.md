@@ -1,7 +1,7 @@
 # AH.7.774-C15 — cohomologia do módulo residual completo
 
 **Data:** 2027-01-01  
-**Estado:** verificador ampliado; CI pendente.
+**Estado:** homologada por CI dedicada (run `53129547762`; job `verify`, etapa `Verify full residual module cohomology hypotheses`, sucesso).
 
 A decomposição residual é \(R=L\oplus V\), com L trivial
 unidimensional e V natural bidimensional. Pela AH.773,

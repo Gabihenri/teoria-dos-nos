@@ -21,6 +21,7 @@ As coordenadas abaixo são as poligonais efetivamente armazenadas nos atributos 
 Ordem dos eventos ao longo dos caminhos, considerando o parâmetro de cada poligonal:
 - A: AB antes de AC.
 - B: AB antes de BC.
+- C: BC antes de AC.
 
 ## 34.3. Cruzamentos After
 
@@ -32,7 +33,7 @@ Ordem dos eventos ao longo dos caminhos, considerando o parâmetro de cada polig
 
 Ordem dos eventos:
 - A: AC antes de AB.
-- B: AB antes de BC.
+- B: BC antes de AB.
 - C: AC antes de BC.
 
 As ordens são invertidas ao longo de cada fio, como exigido pelo movimento III. A regra de sobrepassagem é a mesma nos dois painéis: A está acima de B e C; B está acima de C.

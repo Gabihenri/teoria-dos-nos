@@ -1,0 +1,17 @@
+name: Verify AH.7.646 boundary-signature partition
+on:
+  push:
+    paths:
+      - "verificadores/ah7646_c15_boundary_signature_gap_partition.py"
+      - ".github/workflows/ah7646-c15-boundary-signature-gap-partition.yml"
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Partition common vertices by exact boundary signature
+        run: python verificadores/ah7646_c15_boundary_signature_gap_partition.py

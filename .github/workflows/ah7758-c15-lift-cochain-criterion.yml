@@ -1,0 +1,19 @@
+name: AH.7.758-C15 lift cochain criterion
+on:
+  push:
+    paths:
+      - 'verificadores/ah7758_c15_lift_cochain_criterion.py'
+      - 'verificadores/ah7757_c15_finite_extension_factor_set.py'
+      - 'verificadores/ah7751_c15_liftable_pairing_isometries.py'
+      - '.github/workflows/ah7758-c15-lift-cochain-criterion.yml'
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Verify cochain criterion
+        run: python verificadores/ah7758_c15_lift_cochain_criterion.py

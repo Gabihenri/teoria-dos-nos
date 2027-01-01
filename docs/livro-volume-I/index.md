@@ -51,4 +51,4 @@ A pesquisa AH permanece em frente científica independente. Em particular, a ide
 - ISBN: [International ISBN Agency — assignment](https://www.isbn-international.org/content/isbn-assignment).
 - DOI: [Crossref — content registration](https://www.crossref.org/services/content-registration/).
 
-**Registro:** etapa editorial inicial Livro Volume I, 01/01/2027. A CI desta etapa valida a presença e a consistência documental do pacote; não representa revisão científica externa nem aprovação de editora.
+**Registro:** etapa editorial inicial homologada por CI 53157504247 (job 164610335983). O site foi reconstruído e publicado com sucesso pelo Pages run 53157503881; a verificação interna confirmou as páginas e os arquivos gerados. A abertura externa direta da página não pôde ser confirmada por esta interface. A CI valida a consistência documental, não representa revisão científica externa nem aprovação de editora.

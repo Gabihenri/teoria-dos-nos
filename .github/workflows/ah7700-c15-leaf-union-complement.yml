@@ -1,0 +1,19 @@
+name: AH.7.700-C15 complement of minimum-cut leaf sets
+on:
+  push:
+    branches: [main]
+    paths:
+      - "verificadores/ah7700_c15_leaf_union_complement.py"
+      - ".github/workflows/ah7700-c15-leaf-union-complement.yml"
+      - "verificadores/ah7676_c15_independent_cramer_adjacency_audit.py"
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify complement of isolated-label union
+        run: python verificadores/ah7700_c15_leaf_union_complement.py

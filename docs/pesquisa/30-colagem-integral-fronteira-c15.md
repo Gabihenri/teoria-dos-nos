@@ -3019,7 +3019,7 @@ na coordenada central C2. Logo a restrição a C3 cinde e a restrição
 a cada C2 de reflexão não cinde.
 
 Diário: `diario_de_pesquisa/etapa-583cz3ah7-777-c15-restricao-cohomologica-c2-c3-2027-01-01.md`.
-CI: pendente.
+CI: run `53130168252` concluído com sucesso (job `verify`, etapa `Verify restriction to C2 and C3`).
 
 ### 30.283 — AH.7.778-C15: detecção por restrição a subgrupo de índice ímpar
 

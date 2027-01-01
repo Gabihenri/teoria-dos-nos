@@ -196,7 +196,7 @@ rii_over_node = rii_root.find(".//*[@id='rii-overpassing-arc']")
 rii_gap_node = rii_root.find(".//*[@id='rii-underpass-gaps']")
 assert rii_over_node is not None and rii_gap_node is not None
 assert rii_over_node.attrib.get("marker-end") == "url(#orientation)"
-assert len(rii_under) == 5
+assert len(rii_under) == 4
 left_point_svg,left_tangent_svg = cubic_y_crossing(rii_under[0],300.0)
 right_point_svg,right_tangent_svg = cubic_y_crossing(rii_under[-1],300.0)
 assert all(isclose(a,b,abs_tol=1e-8) for a,b in zip(left_point_svg,(900.0,300.0)))

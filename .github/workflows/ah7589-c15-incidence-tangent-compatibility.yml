@@ -1,0 +1,20 @@
+name: Verify AH.7.589-C15 incidence-tangent compatibility
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'verificadores/ah7589_c15_incidence_tangent_compatibility.py'
+      - '.github/workflows/ah7589-c15-incidence-tangent-compatibility.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  compatibility:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Audit incidence and tangent compatibility
+        run: python verificadores/ah7589_c15_incidence_tangent_compatibility.py

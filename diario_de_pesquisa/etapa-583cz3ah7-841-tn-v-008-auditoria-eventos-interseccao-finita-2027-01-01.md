@@ -19,3 +19,8 @@ Os registros são por determinante-fonte e podem repetir o mesmo instante algéb
 ## Próxima etapa
 
 AH.842: deduplicar os eventos geométricos por instante e par de segmentos e provar a exaustividade da lista de eventos, incluindo casos degenerados e colinearidade persistente.
+
+
+## Resultado da CI — 01/01/2027
+
+Workflow `Verify AH.7.841 exact finite-segment event audit`, run `53193050732`: **success**. O log registra 214 raízes, distribuídas por 130 chaves de pares de segmentos, com 0 interseções próprias, 0 contatos de extremos e 214 eventos sem interseção dos segmentos finitos. Isso vale para as raízes candidatas isoladas pelo método atual; não prova exaustividade da lista.

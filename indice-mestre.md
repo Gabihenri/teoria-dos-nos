@@ -534,3 +534,6 @@
 
 
 - **AH.7.741-C15** — normalizadores dos maximais \(B_v\): \(N(B_v)/B_v\cong C_2^2\), índice \([Q_k:N(B_v)]=2^{2k-2}\), em acordo com AH.740. CI dedicada pendente.
+
+
+- **AH.7.742-C15** — ação do normalizador: \([N(B_v),N(B_v)]\cong C_2^2\), central; \(Z(N(B_v))=Z(Q_k)\), \(N(B_v)/Z\cong C_2^3\). CI dedicada pendente.

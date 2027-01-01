@@ -497,3 +497,8 @@ A análise cromática exata dos grafos de adjacência encontrou `χ(G_t)=5` para
 ## Atualização editorial — AH.7.680-C15 (01/01/2027)
 
 A programação dinâmica exata sobre componentes conexas certificou `α(G_t)=43` para o grafo transportado e `α(G_s)=15` para o padrão. Cada um possui exatamente um conjunto independente máximo; as testemunhas foram verificadas. A CI [53097100171](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/53097100171) passou. Os resultados são combinatórios e restritos aos grafos finitos construídos, sem conclusão topológica global. A classe pertinente de torção de Whitehead em C15 permanece não determinada. Consulte o [registro AH.7.680-C15](diario_de_pesquisa/etapa-583cz3ah7-680-c15-numero-independencia-conjuntos-maximos-2027-01-01.md) e a [seção 30.186](docs/pesquisa/30-colagem-integral-fronteira-c15.md).
+
+
+## Atualização editorial — AH.7.681-C15 (01/01/2027)
+
+A análise exata de dominação obteve `γ(G_t)=40` para o grafo transportado e `γ(G_s)=10` para o padrão. As componentes não triviais têm número de dominação 2, com 24 e 21 conjuntos dominantes mínimos; os vértices isolados explicam a diferença entre os valores globais. A CI [53097455561](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/53097455561) passou. São invariantes dos grafos finitos construídos, sem conclusão topológica global; a classe pertinente de torção de Whitehead permanece não determinada. Consulte o [registro AH.7.681-C15](diario_de_pesquisa/etapa-583cz3ah7-681-c15-invariantes-dominacao-grafos-2027-01-01.md) e a [seção 30.187](docs/pesquisa/30-colagem-integral-fronteira-c15.md).

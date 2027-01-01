@@ -654,3 +654,8 @@ Pesquisa C15: AH.7.727 — obstrução exata à conjugação linear integral com
 
 
 Pesquisa C15: AH.7.728 — obstrução à conjugação afim completa M1–M2: todo intertwiner linear integral tem determinante par, impossibilitando a parte linear em GL(4,Z), independentemente da translação. CI pendente.
+
+
+
+
+Pesquisa C15: AH.7.729 — obstrução exata à conjugação afim completa M1–M3: todo intertwiner integral tem determinante par, impossibilitando a parte linear em GL(4,Z), independentemente da translação. CI dedicada a confirmar.

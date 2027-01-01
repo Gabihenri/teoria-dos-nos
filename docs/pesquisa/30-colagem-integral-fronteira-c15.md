@@ -2842,7 +2842,7 @@ normalizador por conjugação e testa a igualdade com a imagem residual.
 O resultado é apenas sobre o módulo finito R.
 
 Diário: `diario_de_pesquisa/etapa-583cz3ah7-767-c15-normalizador-acao-residual-2027-01-01.md`.
-CI: pendente.
+CI: run `53128168444` concluído com sucesso (job `verify`, etapa `Verify residual action normalizer`).
 
 ### 30.273 — AH.7.768-C15: anel de endomorfismos equivariantes
 

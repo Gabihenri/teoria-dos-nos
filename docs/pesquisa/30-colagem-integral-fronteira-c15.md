@@ -1939,7 +1939,7 @@ P=\begin{pmatrix}1&0&0&1\\-3&1&-2&0\\-3&0&-1&-2\\0&0&0&1\end{pmatrix}
 \]
 tem determinante \(-1\), inversa inteira e satisfaz \(PH_2=H_3P\) e \(Pa_2=a_3\). Portanto \(P g_2=g_3P\) e P transporta bijetivamente a rede \(\mathbb Z^4\). A aplicação \(t_z\mapsto t_{Pz}\), \(g_2\mapsto g_3\) preserva as relações cristalográficas e, com a inversa induzida por \(P^{-1}\), fornece isomorfismo explícito \(\Gamma_2\cong\Gamma_3\). Assim, os quocientes afins \(\mathbb R^4/\Gamma_2\) e \(\mathbb R^4/\Gamma_3\) são homeomorfos por transformação afim.
 
-A checagem aritmética exata local passou. A CI dedicada ainda não tem execução observável no GitHub Actions; por isso esta etapa permanece **verificada localmente, aguardando homologação CI**. O resultado diz respeito somente aos modelos M2 e M3 codificados e não calcula \(Wh(C_{15})\), nem resolve por si só a identificação do par celular/fronteira da colagem original. Diário: `diario_de_pesquisa/etapa-583cz3ah7-726-c15-conjugacao-afim-bieberbach-m2-m3-2027-01-01.md`.
+A CI dedicada foi aprovada nas execuções 53120392596 e 53120415614 (jobs `verify` concluídos com sucesso). Etapa homologada por CI. O resultado diz respeito somente aos modelos M2 e M3 codificados e não calcula \\(Wh(C_{15})\\), nem resolve por si só a identificação do par celular/fronteira da colagem original. O resultado diz respeito somente aos modelos M2 e M3 codificados e não calcula \(Wh(C_{15})\), nem resolve por si só a identificação do par celular/fronteira da colagem original. Diário: `diario_de_pesquisa/etapa-583cz3ah7-726-c15-conjugacao-afim-bieberbach-m2-m3-2027-01-01.md`.
 
 
 ### 30.233 — AH.7.727-C15: obstrução à conjugação integral com origem fixa entre M1 e M2
@@ -1959,7 +1959,7 @@ A integridade exige os parâmetros indicados como \(u,v,w,r,s,t\) inteiros, e o 
 \]
 sempre par. Portanto não existe \(P\in GL(4,\mathbb Z)\) satisfazendo essas equações: M1 e M2 não são conjugados por uma transformação linear integral que preserve a origem e os levantamentos escolhidos.
 
-O escopo é restrito: não exclui conjugação afim com translação não nula no toro, conjugação M1–M3, nem isomorfismo abstrato dos grupos. A CI dedicada aguarda execução; não declarar homologação. Diário: `diario_de_pesquisa/etapa-583cz3ah7-727-c15-obstrucao-conjugacao-integral-m1-m2-origem-fixa-2027-01-01.md`.
+O escopo é restrito: não exclui conjugação afim com translação não nula no toro, conjugação M1–M3, nem isomorfismo abstrato dos grupos. A CI dedicada 53120896972 foi concluída com sucesso (job `verify` aprovado). Etapa homologada por CI. Diário: `diario_de_pesquisa/etapa-583cz3ah7-727-c15-obstrucao-conjugacao-integral-m1-m2-origem-fixa-2027-01-01.md`.
 
 
 ### 30.234 — AH.7.728-C15: obstrução à conjugação afim completa M1–M2
@@ -1978,7 +1978,7 @@ Seu determinante é
 \[
 \det P=2(-Ac+bt-3cu)(qu-st+sw),
 \]
-sempre par. Assim, nenhum intertwiner é unimodular e não há conjugação afim entre as ações de toro M1 e M2, mesmo permitindo translação \(\beta\). Isso não classifica isomorfismos abstratos dos grupos nem identifica C15 com esses modelos. CI dedicada pendente. Diário: `diario_de_pesquisa/etapa-583cz3ah7-728-c15-obstrucao-conjugacao-afim-completa-m1-m2-2027-01-01.md`.
+sempre par. Assim, nenhum intertwiner é unimodular e não há conjugação afim entre as ações de toro M1 e M2, mesmo permitindo translação \(\beta\). Isso não classifica isomorfismos abstratos dos grupos nem identifica C15 com esses modelos. A CI dedicada 53121520432 foi concluída com sucesso (job `verify` aprovado); etapa homologada por CI. Diário: `diario_de_pesquisa/etapa-583cz3ah7-728-c15-obstrucao-conjugacao-afim-completa-m1-m2-2027-01-01.md`.
 
 ### 30.235 — AH.7.729-C15: obstrução à conjugação afim completa M1–M3
 
@@ -2006,3 +2006,31 @@ Considere \(\Gamma_i=\langle T_z,g_i\rangle\), com \(z\in\mathbb Z^4\), \(g_i(x)
 AH.729 demonstrou que todo intertwiner inteiro dessa equação tem determinante par. Logo, não há tal \(P\) unimodular e os grupos cristalográficos codificados \(\Gamma_1\) e \(\Gamma_3\) **não são isomorfos abstratamente**. A conclusão depende da identificação desses grupos como grupos de Bieberbach com o reticulado de translações característico; a enumeração computacional do verificador é apenas uma checagem auxiliar, enquanto a obstrução universal vem da fatoração exata de AH.729 e do teorema estrutural.
 
 Escopo: somente os modelos M1/M3; não identifica a colagem C15 com esses quocientes e não calcula \(Wh(C_{15})\). Verificador: `verificadores/ah7730_c15_abstract_nonisomorphism_m1_m3.py`. Diário: `diario_de_pesquisa/etapa-583cz3ah7-730-c15-nao-isomorfismo-abstrato-m1-m3-2027-01-01.md`.
+
+
+### 30.237 — AH.7.731-C15: centro, derivado, abelianização e subgrupos característicos de M1–M3
+
+Para cada grupo \(\Gamma_i=\langle\mathbb Z^4,g_i\rangle\), valem
+\[
+Z(\Gamma_i)=\ker(H_i-I)\cap\mathbb Z^4,\qquad
+[\Gamma_i,\Gamma_i]=(H_i-I)\mathbb Z^4.
+\]
+Os centros são \(Z(\Gamma_1)=\langle e_3,e_4\rangle\cong\mathbb Z^2\) e
+\(Z(\Gamma_2)=Z(\Gamma_3)=\langle e_2,e_3\rangle\cong\mathbb Z^2\).
+Os subgrupos derivados são, respectivamente,
+\[
+[\Gamma_1,\Gamma_1]=\langle-2e_1+2e_3,-2e_2+6e_4\rangle,
+\]
+\[
+[\Gamma_2,\Gamma_2]=\langle-2e_1+3e_3,2e_2-2e_4\rangle,
+\quad
+[\Gamma_3,\Gamma_3]=\langle-2e_1+3e_3,2e_2+e_3-2e_4\rangle.
+\]
+Todos têm posto 2. A forma normal de Smith das relações de abelianização fornece
+\[
+\Gamma_1^{ab}\cong\mathbb Z^2\oplus C_2\oplus C_2,\qquad
+\Gamma_2^{ab}\cong\Gamma_3^{ab}\cong\mathbb Z^2\oplus C_2.
+\]
+Logo M1 não é isomorfo abstratamente a M2 nem a M3. A coincidência dos invariantes de M2 e M3 é compatível com a conjugação explícita de AH.726, mas não seria, isoladamente, prova de isomorfismo. O reticulado de translações, o centro e o subgrupo derivado são característicos; centro e derivado têm interseção trivial e sua soma tem índice 4 no reticulado em cada modelo.
+
+CI dedicada AH.731 a confirmar. Os resultados são apenas dos grupos-modelo M1–M3: não identificam a colagem original C15 e não resolvem \(Wh(C_{15})\). Verificador: `verificadores/ah7731_c15_algebraic_invariants_m1_m2_m3.py`. Diário: `diario_de_pesquisa/etapa-583cz3ah7-731-c15-invariantes-algebricos-m1-m2-m3-2027-01-01.md`.

@@ -305,3 +305,12 @@ Verificador: `verificadores/tn_v_008_global_simultaneous_event_ledger.py`. Diár
 
 
 **Resultado AH.846:** CI `53194068459` concluída com sucesso. Foram confirmados 214 registros brutos, 108 instantes globais, 106 clusters múltiplos e máximo de dois registros por cluster. Os 108 clusters envolvem exatamente um tipo de par de fios cada; não há cluster com registros de mais de um tipo entre AB, AC e BC. Esta conclusão é sobre simultaneidade de zeros de determinantes e não implica, por si, ausência de incidências geométricas cruzadas entre fios.
+
+
+## 34.25. AH.847 — reconciliação entre eventos globais e segmentos finitos
+
+A AH.847 cruza os resultados da AH.846 e da AH.841. O ledger global contém 214 registros em 108 instantes algébricos; nenhum cluster reúne mais de um tipo de par de fios. A auditoria de segmentos finitos classifica os 214 registros como sem interseção finita, distribuídos por 130 chaves de pares de segmentos. A rotina exige concordância explícita desses resultados.
+
+**Limite:** esta é uma síntese dos inventários atuais. Não prova exaustividade dos eventos, ausência de interseções em tempos não inventariados, isotopia planar relativa à fronteira ou isotopia ambiente. CI AH.847 pendente.
+
+Verificador: `verificadores/tn_v_008_global_finite_event_reconciliation.py`. Diário: [AH.7.847](../diario_de_pesquisa/etapa-583cz3ah7-847-tn-v-008-reconciliacao-global-segmentos-finitos-2027-01-01.md).

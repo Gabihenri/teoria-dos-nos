@@ -1767,3 +1767,7 @@ A CI [53101959265](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/5310
 ## 30.196 — AH.7.690-C15: sobreposição par a par das vizinhanças
 
 A CI [53102843821](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/53102843821) verificou as interseções entre os conjuntos de vizinhos na componente maior. No grafo transportado, os três conjuntos têm tamanho 6 e coincidem integralmente: interseções [6,6,6], uniões [6,6,6] e união global de 6 vértices. No padrão, os tamanhos são [10,12,16], as interseções [4,10,9], as uniões [18,16,19] e a união global contém 19 vértices. A diferença é estritamente combinatória; não determina equivalência topológica. Ver [registro AH.7.690-C15](../diario_de_pesquisa/etapa-583cz3ah7-690-c15-sobreposicao-vizinhancas-separador-2027-01-01.md).
+
+## 30.197 — AH.7.691-C15: multiplicidade de incidência
+
+A CI [53103177338](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/53103177338) certificou os perfis de multiplicidade dos vértices da componente maior em relação aos três vértices do separador. No grafo transportado, o perfil (multiplicidades 0,1,2,3) é [0,0,0,6]: todos os seis vértices são vizinhos dos três vértices do separador, e a interseção tripla tem tamanho 6. No padrão, o perfil é [0,4,11,4], com interseção tripla de tamanho 4 e união de tamanho 19. As somas ponderadas são 18 e 38 incidências, respectivamente. Resultado combinatório sem inferência topológica. Ver [registro AH.7.691-C15](../diario_de_pesquisa/etapa-583cz3ah7-691-c15-multiplicidade-incidencia-separador-2027-01-01.md).

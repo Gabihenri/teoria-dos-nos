@@ -3534,3 +3534,36 @@ permanece dentro da amostra; depois buscar uma parametrização
 integral exaustiva.
 
 Diário: diario_de_pesquisa/etapa-583cz3ah7-796-c15-secoes-d8-conjugacao-h-2027-01-01.md.
+
+### 30.302 — AH.7.797-C15: a ação de Gamma(2) escapa da amostra D8 limitada
+
+A AH.796 produziu uma amostra de 32 órbitas sob H nos casos
+M2/M3, k=1, usando levantamentos com entradas |U_ij|≤2.
+Nesta etapa testamos quatro geradores padrão de Gamma(2)
+sobre representantes das 32 órbitas.
+
+Em ambos os modelos, os números de imagens que permanecem
+dentro da amostra, dentre 32, foram:
+\[
+-I:32,\quad
+\begin{pmatrix}1&2\\0&1\end{pmatrix}:16,\quad
+\begin{pmatrix}1&0\\2&1\end{pmatrix}:0,\quad
+\begin{pmatrix}-1&0\\0&1\end{pmatrix}:32.
+\]
+Logo, a amostra finita da AH.796 não é invariante sob
+Gamma(2). A CI 53139246898 concluiu com sucesso e verificou
+os quatro geradores em M2 e M3.
+
+A saída da amostra não demonstra a existência de classes
+integrais novas: as imagens podem ser equivalentes às seções
+amostradas por transformações H não capturadas na lista, ou
+podem representar classes adicionais. O que fica demonstrado
+é que a busca limitada não pode sustentar uma classificação
+exaustiva nem uma ação fechada sobre suas 32 órbitas.
+
+Próximo passo: substituir a busca limitada por uma
+parametrização integral exaustiva ou por invariantes que
+classifiquem as órbitas sem limitar arbitrariamente as entradas
+de U. A cisão integral e Wh(C15) permanecem em aberto.
+
+Diário: diario_de_pesquisa/etapa-583cz3ah7-797-c15-gamma2-secoes-d8-amostra-2027-01-01.md.

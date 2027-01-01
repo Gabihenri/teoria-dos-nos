@@ -16,3 +16,8 @@ O verificador:
 **Escopo:** fornece um domínio poligonal convexo que contém os três traços completos e mantém os seis extremos na fronteira. Não constrói ainda uma triangulação comum, não define a correspondência entre os dois painéis e não prova isotopia nem extensão ambiente 3D.
 
 Verificador: `verificadores/tn_v_008_full_trace_convex_enclosure.py`. Workflow: `.github/workflows/tn-v-008-full-trace-convex-enclosure.yml`.
+
+
+## Resultado da CI — 01/01/2027
+
+CI `53202654133`: **success**. O painel Before contém 13 vértices de fios e sua envoltória convexa tem 5 vértices; o painel After contém 12 vértices de fios e sua envoltória tem 4 vértices. Em ambos os painéis, os seis extremos rotulados pertencem à fronteira. Todos os segmentos estão no domínio convexo. A conclusão é limitada à existência de domínios convexos que cobrem os caminhos completos.

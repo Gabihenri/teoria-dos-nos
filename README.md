@@ -388,3 +388,5 @@ O quociente \(W_i=H^1(F_2)/\operatorname{im}H^1(\mathbb Z)\) é útil para conta
 **AH.7.575-C15 (01/01/2027):** UCT e \(\rho_2\beta_2=Sq^1\) determinam \(\operatorname{rank}Sq^1=2,1,1\) e \(\dim\ker Sq^1=4,3,3\) em M1/M2/M3. A matriz na base AH.567 e uma base explícita do núcleo continuam abertas. CI pendente.
 
 **AH.7.576-C15 (01/01/2027):** auditoria metodológica: os verificadores atuais fornecem cociclos de grau três e ciclos de grau dois, mas não uma base de \(H_3(M;\mathbb F_2)\). Portanto, ainda não determinam as entradas da matriz de \(Sq^1\). AH.577 deverá construir um modelo finito de cadeias até grau quatro com comparação bar certificada. AH.575 está homologada.
+
+**AH.7.577-C15 (01/01/2027):** auditoria independente da dedução dimensional de \(Sq^1\). Confirma, a partir da sequência exata de coeficientes e dos grupos integrais AH.470, postos 2/1/1 e núcleos 4/3/3. É um resultado teórico dimensional, não uma matriz explícita. CI pendente.

@@ -3720,3 +3720,37 @@ permanecem possíveis. A etapa seguinte testa uma reflexão
 integral explícita identificada em AH.800.
 
 Diário: diario_de_pesquisa/etapa-583cz3ah7-801-c15-restricoes-torcoes-centrais-d8-2027-01-01.md.
+
+### 30.307 — AH.7.802-C15: fibra afim de twists sobre uma reflexão integral
+
+Foi testada a reflexão
+\[
+X=\begin{pmatrix}3&2\\-4&-3\end{pmatrix},\quad
+U_r=\begin{pmatrix}1&0\\1&1\end{pmatrix},\quad
+U_s=\begin{pmatrix}1&2\\-1&-3\end{pmatrix},
+\]
+com U_sU_r=X. Para cada modelo M2/M3, k=1, foram
+enumerados os 4096 pares de twists centrais
+(τ_r,τ_s)∈F₂¹² e testada a relação SRSR=1.
+
+Em ambos os modelos há exatamente 512 pares válidos. O
+conjunto é um subespaço afim de dimensão 9 em F₂¹².
+As origens afins são distintas nas coordenadas usadas:
+M2 tem origem (0,0,0,0,0,0,0,0,0,1,0,0), enquanto M3
+tem origem zero. O verificador também calculou bases de
+nove vetores para os subespaços de diferenças; as bases
+não coincidem coordenada a coordenada.
+
+CI: run 53141364070 concluído com sucesso.
+
+**Interpretação:** a reflexão da AH.800 admite completamento
+por twists, ao contrário da fibra X=I da AH.801. Isso
+produz seções explícitas nos grupos auxiliares para esta
+escolha particular de blocos livres.
+
+**Limite:** não foram classificadas todas as reflexões,
+todos os U_r nem todas as seções integrais. Não há decisão
+sobre a cisão global da extensão associada à colagem original.
+Wh(C15) permanece em aberto.
+
+Diário: diario_de_pesquisa/etapa-583cz3ah7-802-c15-reflexao-obstrucao-torcoes-d8-2027-01-01.md.

@@ -45,7 +45,7 @@ Entre os 67 vértices comuns:
 - 9 têm multiplicidades iguais;
 - 1 tem multiplicidade menor no scaffold transportado.
 
-As diferenças absolutas são 0 em 9 casos, 1 em 17, 2 em 25 e 3 em 16. O maior desvio observado é 3. Os totais por estrato são 3, 12, 25, 20 e 7, respectivamente.
+**Correção posterior por AH.648:** os valores assinados por estrato foram recomputados independentemente. A distribuição absoluta correta é 0 em 9 casos, 1 em 18 casos (17 com Δ=+1 e um com Δ=−1), 2 em 25 casos e 3 em 15 casos. Portanto, a contagem anterior de 17 casos com |Δ|=1 e 16 com |Δ|=3 estava incorreta. O maior desvio observado continua sendo 3. Os totais por estrato permanecem 3, 12, 25, 20 e 7, respectivamente.
 
 ## Interpretação e limites
 

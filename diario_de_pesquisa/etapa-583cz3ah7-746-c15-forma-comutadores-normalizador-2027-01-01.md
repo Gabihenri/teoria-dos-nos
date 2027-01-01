@@ -1,7 +1,7 @@
 # AH.7.746-C15 — forma de comutadores do normalizador
 
 **Data:** 2027-01-01  
-**Estado:** estrutura da forma de comutadores deduzida; CI dedicada pendente.
+**Estado:** homologada por CI dedicada (run `53124705096`; job `verify` e etapa de verificação concluídos com sucesso).
 
 Defina \(V=N_v/Z(N_v)\cong\mathbb F_2^3\) e
 \(T=[N_v,N_v]\cong C_2^2\). Como \(N_v\) tem classe 2,

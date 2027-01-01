@@ -284,3 +284,5 @@
 - [Etapa AH.7.600-C15 — auditoria da cadeia de dependências — 01/01/2027](diario_de_pesquisa/etapa-583cz3ah7-600-c15-auditoria-cadeia-dependencias-2027-01-01.md) — correção do caminho de AH.594 e verificação estática das dependências.
 
 - [Etapa AH.7.601-C15 — independência da ordem de enumeração das classes de suporte — 01/01/2027](diario_de_pesquisa/etapa-583cz3ah7-601-c15-independencia-ordem-classes-suporte-2027-01-01.md) — comparação de partições sob quatro ordens determinísticas.
+
+- [Etapa AH.7.602-C15 — independência da escolha do representante de suporte — 01/01/2027](diario_de_pesquisa/etapa-583cz3ah7-602-c15-independencia-representante-suporte-2027-01-01.md) — comparação racional das uniões para todas as âncoras da classe.

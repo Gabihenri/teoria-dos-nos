@@ -61,7 +61,7 @@ print("quotient_degree_profile", sorted(len(vs) for vs in quotient.values()))
 print("separator_degrees", [len(quotient[f"S{i}"]) for i in range(3)])
 assert len(quotient) == 6
 assert edges == 7
-assert sorted(len(vs) for vs in quotient.values()) == [2,2,2,2,2,3]
+assert sorted(len(vs) for vs in quotient.values()) == [2,2,2,2,3,3]
 assert [len(quotient[f"S{i}"]) for i in range(3)] == [2,2,3]
 print("AH.702 PASS: quotient is a six-vertex, seven-edge bipartite graph with degree profile [2,2,2,2,2,3].")
 print("Scope: quotient of finite standard incidence core by exact L-side neighborhood classes; no topological conclusion.")

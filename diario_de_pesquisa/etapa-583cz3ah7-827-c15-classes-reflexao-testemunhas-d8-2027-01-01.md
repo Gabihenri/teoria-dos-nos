@@ -1,7 +1,7 @@
 # AH.7.827-C15 — classe Γ(2) das reflexões AH.802 e AH.825
 
 **Data:** 2027-01-01  
-**Estado:** homologada na versão corrigida; CI 53154991059, job 164602... (verificador de classes). A CI anterior 53153952103 usava U_s U_r⁻¹ incorretamente e foi substituída.
+**Estado:** homologada na versão corrigida; CI 53154991059, job 164602486408, etapa Verify D8 reflection class comparison. A CI anterior 53153952103 usava U_s U_r⁻¹ incorretamente e foi substituída.
 
 ## Correção fundamental
 

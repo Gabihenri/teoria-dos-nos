@@ -30,7 +30,8 @@ A página oficial da [AMS | MAA Press](https://maa.org/maa-press/) informa que p
 | Item | Estado | Ação |
 |---|---|---|
 | Capítulos 1–34 | Existem como Markdown | Revisar matematicamente, reescrever em inglês e padronizar; os capítulos 33–34 são fontes técnicas em desenvolvimento, não capítulos prontos. |
-| Capítulos 33–34 | Parcial | Fontes técnicas existentes; adaptar à arquitetura editorial, completar correspondência TN-V-008 e obter revisão externa. |\n| Capítulos 35–43 | Falta | Escrever conforme a matriz aprovada; ainda não existem arquivos-fonte. |
+| Capítulos 33–34 | Parcial | Fontes técnicas existentes; adaptar à arquitetura editorial, completar correspondência TN-V-008 e obter revisão externa. |
+| Capítulos 35–43 | Falta | Escrever conforme a matriz aprovada; ainda não existem arquivos-fonte. |
 | Ordem e numeração | Parcial | Há documentos 01–34; decidir o papel do capítulo 2 e a condensação do capítulo 30. |
 | Resumo de cada capítulo | Falta | Preparar abstract de até 200 palavras para a versão Springer, que os recomenda fortemente. |
 | Título, sumário e front matter | Falta | Preparar title page, contents, lista de figuras/tabelas e dados de autor. |

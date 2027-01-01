@@ -40,3 +40,14 @@ a execução terminar com logs e conclusão de sucesso.
 Mesmo uma seção (ou obstrução) nos quocientes finitos de
 classe dois não decide automaticamente a cisão integral
 1→K→Aut(N_v)→G→1. Wh(C15) permanece não calculado.
+
+
+## Encerramento metodológico — substituída pela AH.822
+
+A busca bruta da AH.821 não foi usada para concluir sobre
+existência ou inexistência de seção. As execuções antigas
+permaneceram pendentes por tempo excessivo. A AH.822
+substituiu esse método por um sistema afim exato que
+considera simultaneamente todas as correções lineares e
+foi homologado no run 53151225976. Resultado correto:
+existem seções para os quocientes finitos examinados.

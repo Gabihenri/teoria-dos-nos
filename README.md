@@ -126,7 +126,7 @@ A publicação acompanha o repositório científico e organiza uma possível obr
 
 **AH.7.470-C15 (31/12/2026):** a sequência de Cartan–Leray determina os grupos abelianos integrais: \(H^1=\mathbb Z^2\), \(H^2=H^3=\mathbb Z^2\oplus T_i\) e \(H^4=\mathbb Z\), com \(T_1=(\mathbb Z/2)^2\) e \(T_2=T_3=\mathbb Z/2\); \(H^0=\mathbb Z\). As extensões aditivas se cindem porque o quociente é livre. O anel de cohomologia integral permanece em aberto. Verificador: verificadores/ah7470_c15_additive_cohomology.py.
 
-**AH.7.471-C15 (31/12/2026):** o produto dos dois geradores livres de \(H^1\) foi calculado em \(E_\infty^{0,2}\), com coordenadas \((1,6)\), \((-1,6)\) e \((1,-6)\) nos modelos \(M_1,M_2,M_3\). A projeção é primitiva em todos. A possível componente de torção e os quadrados dos geradores de \(H^1\) ainda não foram determinados. Verificador: verificadores/ah7471_c15_cup_h1_h1.py.
+**AH.7.471-C15 (31/12/2026; corrigida em AH.568):** usando a imagem da norma \((I+H^T)\mathbb Z^4\) no alvo de \(d_2^{0,2}\), as projeções de \(x_1\smile x_2\) são \((1,6)\), \((-2,6)\), \((2,-6)\) em \(M_1,M_2,M_3\). A projeção é primitiva apenas em M1; em M2/M3 é duas vezes uma classe primitiva. Verificador: verificadores/ah7471_c15_cup_h1_h1.py.
 
 **AH.7.472-C15 (31/12/2026):** todos os quadrados de classes de \(H^1(M_i;\mathbb Z)\) são nulos. A prova usa \(Sq^1\), a redução módulo dois e o fato de \(H^2=\mathbb Z^2\oplus T_i\) não possuir 4-torção. A componente torsional de \(x_1\smile x_2\) continua em aberto. Verificador: verificadores/ah7472_c15_h1_squares_zero.py.
 

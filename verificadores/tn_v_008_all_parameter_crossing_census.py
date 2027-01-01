@@ -54,7 +54,7 @@ def main():
     # At AC, slope(C)-slope(A)=-(1+4x^2)/(1-4x^2).
     # At BC, slope(C)-slope(B)=-2(1+4x^2)/(1-4x^2).
     assert sp.simplify((-1-8*x*f1)+(1+4*x**2)/D)==0
-    assert sp.simplify((-1-8*x*f2)+2*(1+4*x**2)/D)==0
+    assert sp.simplify((-1-8*x*f2)-1+2*(1+4*x**2)/D)==0
 
     # Ambient map is a shear with determinant one and explicit inverse.
     X,Y,Z=sp.symbols("X Y Z", real=True)

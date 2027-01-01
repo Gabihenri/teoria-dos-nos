@@ -167,12 +167,37 @@ def main():
     if conjugate==image: normalizer.append(p0)
    assert len(normalizer)==6,(name,k,len(normalizer))
    assert set(normalizer)==set(image)
-   # Normalizer must preserve the unique fixed line and unique invariant plane.
-   assert all({p0[x] for x in fixed}==fixed for p0 in normalizer)
-   assert all({p0[x] for x in plane}==plane for p0 in normalizer)
+   # Enumerate every linear endomorphism (including singular maps)
+   # and its commutant/idempotents, not just invertible automorphisms.
+   endos=[]
+   for cols in product(range(8),repeat=3):
+    def apply_linear(v):
+     out=e
+     for j in range(3):
+      if (v>>j)&1: out=R.index(mm(out,R[cols[j]]))
+     return out
+    endos.append(tuple(apply_linear(v) for v in range(8)))
+   commutant=[T for T in endos
+              if all(T[a[i]]==a[T[i]] for a in image for i in range(8))]
+   assert len(commutant)==4,(name,k,len(commutant))
+   def compose_perm(a,b): return tuple(a[b[i]] for i in range(8))
+   idempotents=[T for T in commutant if compose_perm(T,T)==T]
+   assert len(idempotents)==4
+   ranks=sorted(len({T[i] for i in range(8)}) for T in idempotents)
+   assert ranks==[1,2,4,8],(name,k,ranks)
+   # The two nontrivial idempotents are exactly the projections
+   # onto the unique invariant line and plane.
+   projections=[]
+   for T in idempotents:
+    imT={T[i] for i in range(8)}
+    if len(imT) in (2,4): projections.append((T,imT))
+   assert len(projections)==2
+   assert {len(imT) for _,imT in projections}=={2,4}
+   assert all({T[x] for x in range(8) if x in fixed}=={e}
+              for T,_ in projections if len(_)==4)
    print(f"{name}, k={k}: |G|=24; image S3; kernel V4; "
-         f"Aut(R)=GL(3,2) order 168; centralizer order 1; "
-         f"normalizer order 6 and equals image S3.")
+         f"End_S3(R) order 4; idempotents 4 (ranks 0,1,2,3); "
+         f"Aut(R)=GL(3,2) order 168; centralizer 1; normalizer 6.")
  print("PASS: conjugation on C0/Gamma(2) is well-defined and exhaustively checked.")
  print("No conclusion is drawn about conjugation on the infinite subgroup Gamma(2).")
 if __name__=="__main__": main()

@@ -576,3 +576,4 @@
 - **AH.7.769-C15** — estabilizador dos fatores residuais: GL(1,2) × GL(2,2) ≅ S₃; automorfismos S₃-equivariantes apenas identidade; CI `53128590367` homologada.
 - **AH.7.770-C15** — fatoração da ação residual: S₄/V₄ ≅ S₃; representação em R inflada do quociente; CI `53128818032` homologada.
 - **AH.7.771-C15** — Hom_{S₃}(V₄,R) ≅ F₂: somente mapa nulo e identificação com o plano natural; CI pendente.
+- **AH.7.772-C15** — complementos da extensão finita S₄ por V₄: enumeração de complementos e ação conjugada de V₄; CI pendente.

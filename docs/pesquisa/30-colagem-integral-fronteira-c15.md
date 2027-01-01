@@ -1868,3 +1868,7 @@ Nas 15 árvores geradoras do quociente, os 225 pares não ordenados de vértices
 ### 30.216 — AH.7.710-C15: perfis de distância por órbitas de pares
 
 A involução de AH.703 divide os 15 pares não ordenados em nove órbitas (três unitárias e seis de tamanho dois). Em cada órbita, os pares têm o mesmo histograma de distância ao longo das 15 árvores geradoras. Os perfis distintos são: (2:13,4:2); (1:11,3:3,5:1); (1:9,3:6); (2:8,4:7); e (3:14,5:1), distribuídos pelas nove órbitas conforme o diário AH.7.710. As 225 observações são cobertas integralmente. CI 53113860011 aprovada. Resultado métrico-combinatório do quociente finito.
+
+### 30.217 — AH.7.711-C15: índice de Wiener das árvores geradoras
+
+O índice de Wiener, soma das distâncias dos 15 pares em cada árvore geradora, assume os valores 29 (uma árvore), 31 (seis) e 35 (oito). A soma dos 15 índices é 495 e a média é 33; 495 coincide com o total agregado de distâncias de AH.709. O automorfismo de AH.703 preserva o índice. CI 53114227339 aprovada. Invariante métrico-combinatório das árvores do quociente finito.

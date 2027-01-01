@@ -228,7 +228,7 @@ A publicação acompanha o repositório científico e organiza uma possível obr
 **AH.7.510-C15 (31/12/2026):** relações de Adem dão Sq¹Sq¹=0 e Sq¹Sq²=Sq³. Como Sq²=0, Sq³=0; por instabilidade/dimensão, Sqᵏ=0 para k≥2. Apenas Sq¹ pode ser não nula, com postos determinados em AH.508. O anel cup módulo dois ainda não está completo. Verificador: verificadores/ah7510_c15_adem_relations.py.
 
 
-**AH.7.511-C15 (31/12/2026):** a redução módulo dois de x₁∪x₂ tem coordenada livre (1,0) nos três modelos; em M1 também componente torsional reduzida (0,1), nula em M2/M3. O produto é não nulo em H²(F₂), mas os produtos com classes não integrais de H¹(F₂) permanecem em aberto. Verificador: verificadores/ah7511_c15_reduce_integral_cup_mod2.py.
+**AH.7.511-C15 (31/12/2026; corrigida em AH.568):** a redução módulo dois de \(x_1\smile x_2\) é não nula apenas em M1, onde tem coordenadas livres \((1,0)\) e torsionais \((0,1)\); em M2/M3 é zero, pois as projeções livres corrigidas são pares e a componente torsional é nula. Verificador: verificadores/ah7511_c15_reduce_integral_cup_mod2.py.
 
 
 **AH.7.512-C15 (31/12/2026):** o mapa [u]↦u²=Sq¹(u) é injetivo em H¹(F₂)/imagem da redução integral: dimensão/posto 2 em M1 e 1 em M2/M3. Produtos mistos entre classes adicionais seguem em aberto. Verificador: verificadores/ah7512_c15_extra_h1_squares.py.

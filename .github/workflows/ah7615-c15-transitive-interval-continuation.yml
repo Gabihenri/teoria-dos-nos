@@ -1,0 +1,24 @@
+name: Verify AH.7.615-C15 transitive interval continuation
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'verificadores/ah7615_c15_transitive_interval_continuation.py'
+      - 'verificadores/ah7610_c15_maximal_interval_components.py'
+      - 'verificadores/ah7596_c15_support_class_interval_unions.py'
+      - 'verificadores/ah7594_c15_support_line_translation_quotient.py'
+      - 'verificadores/ah7583_c15_torus_edge_quotient.py'
+      - '.github/workflows/ah7615-c15-transitive-interval-continuation.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  transitive-interval-continuation:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Compare interval-contact graph components with maximal unions
+        run: python verificadores/ah7615_c15_transitive_interval_continuation.py

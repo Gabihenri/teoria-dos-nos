@@ -246,3 +246,5 @@
 - [Etapa AH.7.581-C15 — vértices exatos do arranjo — 01/01/2027](diario_de_pesquisa/etapa-583cz3ah7-581-c15-vertices-arranjo-exato-2027-01-01.md) — enumeração racional e invariância do 0-esqueleto. CI pendente.
 
 - [Etapa AH.7.582-C15 — estratos unidimensionais — 01/01/2027](diario_de_pesquisa/etapa-583cz3ah7-582-c15-estratos-unidimensionais-2027-01-01.md) — enumeração racional de segmentos no cubo; colagem toroidal pendente.
+
+- [Etapa AH.7.583-C15 — quociente toroidal das arestas — 01/01/2027](diario_de_pesquisa/etapa-583cz3ah7-583-c15-quociente-arestas-toro-2027-01-01.md) — descritores de segmentos e teste de invariância afim; CI pendente.

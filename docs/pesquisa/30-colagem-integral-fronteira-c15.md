@@ -2066,3 +2066,30 @@ Escopo: somente os modelos de Bieberbach M1–M3; não identifica a colagem
 original C15 e não determina \(Wh(C_{15})\). Verificador:
 `verificadores/ah7732_c15_lattice_inclusion_invariants.py`. Diário:
 `diario_de_pesquisa/etapa-583cz3ah7-732-c15-inclusoes-reticulado-centro-derivado-2027-01-01.md`.
+
+
+
+### 30.239 — AH.7.733-C15: série central inferior dos modelos M1–M3
+
+Para \(D_i=[\Gamma_i,\Gamma_i,]=(H_i-I)\Lambda\), a identidade
+\[
+H_i(H_i-I)=-(H_i-I)
+\]
+mostra que a holonomia age por inversão sobre \(D_i\). Como
+\(D_i\cong\mathbb Z^2\), segue que
+\[
+\gamma_2(\Gamma_i)=D_i,\qquad
+\gamma_3(\Gamma_i)=2D_i,\qquad
+\gamma_n(\Gamma_i)=2^{n-2}D_i\quad(n\ge2).
+\]
+Assim, \(\gamma_n/\gamma_{n+1}\cong C_2\oplus C_2\) para todo
+\(n\ge2\), a série central inferior não termina e os grupos não são
+nilpotentes. Sua interseção é trivial, pois \(D_i\) é livre de posto 2;
+portanto os grupos são residualmente nilpotentes. A série derivada termina
+em \(\Gamma_i''=1\), logo são metabelianos. O perfil da série central
+inferior é igual nos três modelos e não os distingue.
+
+CI dedicada a confirmar. Escopo: apenas os grupos-modelo M1–M3; não
+identifica a colagem original C15 e não resolve \(Wh(C_{15})\).
+Verificador: `verificadores/ah7733_c15_lower_central_series.py`. Diário:
+`diario_de_pesquisa/etapa-583cz3ah7-733-c15-serie-central-inferior-m1-m2-m3-2027-01-01.md`.

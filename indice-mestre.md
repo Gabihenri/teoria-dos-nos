@@ -609,3 +609,4 @@
 - **AH.7.798-C15** — CI 53139932105 aprovada. Em M2/M3, k=1, cada levantamento individual dos geradores D8 é parametrizado por U∈GL(2,Z) numa classe fixa U≡[[1,0],[1,1]] (mod 2) e τ∈F₂⁶; B depende do modelo/gerador e F=0. As relações simultâneas dos pares continuam por resolver.
 - **AH.7.799-C15** — CI 53140327813 aprovada. Em M2/M3, k=1, busca |Uij|≤2: 256 levantamentos R, 64 levantamentos S e 1024 pares satisfazendo R⁴=S²=SRSR=1 em cada modelo. Contagem restrita à janela; não é total global nem decide cisão.
 - **AH.7.800-C15** — CI 53140688176 aprovada. A relação D8 no bloco livre equivale a X=U_sU_r∈GL(2,Z), X²=I, X≡I mod 2; X=±I ou reflexões [[a,b],[c,−a]] com a ímpar, b,c pares e a²+bc=1. Blocos finitos e twists ainda pendentes.
+- **AH.7.801-C15** — CI 53141033606 aprovada. Para U_r=U_s=T (X=I), todos os 4096 pares de twists τ_r,τ_s∈F₂⁶ foram testados em M2/M3, k=1; nenhum satisfaz SRSR=1. Obstrução apenas nessa fibra, não global.

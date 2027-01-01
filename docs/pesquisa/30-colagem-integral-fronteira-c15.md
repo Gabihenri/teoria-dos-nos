@@ -2823,4 +2823,4 @@ diretamente o centralizador da imagem residual. O resultado se refere
 apenas ao quociente finito R, não à ação sobre Γ(2) ou C0.
 
 Diário: `diario_de_pesquisa/etapa-583cz3ah7-766-c15-centralizador-acao-residual-2027-01-01.md`.
-CI: pendente.
+CI: run `53127938713` concluído com sucesso (job `verify`, etapa `Verify residual conjugation action`).

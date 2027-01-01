@@ -2,7 +2,7 @@
 
 **Data:** 2027-01-01  
 **Frente:** fundamentos topológicos / Livro Volume I.  
-**Resultado:** lema local demonstrado por isotopia ambiente explícita; CI em andamento no momento do registro.
+**Resultado:** lema local demonstrado por isotopia ambiente explícita; CI do verificador aprovada (run 53179215034).
 
 ## Construção
 
@@ -30,7 +30,7 @@ As interseções projetadas têm abscissas x_AB=0, x_AC=t e x_BC=t/2. A ordem é
 ## Implementação
 
 - Verificador: `verificadores/reidemeister_III_spatial_isotopy.py`.
-- Workflow: `.github/workflows/reidemeister-iii-spatial-isotopy.yml`.
+- Workflow: `.github/workflows/reidemeister-iii-spatial-isotopy.yml`; execução **53179215034** concluída com sucesso.
 - Capítulo: `docs/pesquisa/33-modelo-espacial-explicito-reidemeister-III.md`.
 
 O verificador usa Fractions para evitar tolerâncias numéricas na ordem dos cruzamentos e nas alturas. O texto contém a demonstração explícita da isotopia e de sua inversa.

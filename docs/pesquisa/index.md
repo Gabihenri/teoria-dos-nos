@@ -269,3 +269,5 @@ A próxima etapa deve explorar uma pergunta matemática distinta e não apenas r
 - AH.7.713-C15 — excentricidades, raio e centros das árvores geradoras (CI aprovada): `30-colagem-integral-fronteira-c15.md`.
 
 - AH.7.714-C15 — unicidade dos caminhos geodésicos nas árvores geradoras (CI aprovada): `30-colagem-integral-fronteira-c15.md`.
+
+- AH.7.715-C15 — carga geodésica das arestas nas árvores geradoras (CI aprovada): `30-colagem-integral-fronteira-c15.md`.

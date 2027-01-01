@@ -678,3 +678,6 @@ A prioridade imediata é preparar o Livro, Volume I de Teoria dos Nós. Dossiê 
 - A cisão integral continua sem decisão; a identificação da colagem C15 com os modelos auxiliares e a classe Wh(C15) continuam em aberto.
 
 - [Retomada editorial 019 — reconciliação do Volume I e capítulo 30](diario_de_pesquisa/etapa-editorial-retomada-ciclo-019-reconciliacao-capitulo30-inventario-2027-01-01.md) — 34 capítulos existentes, 35–43 planejados; AH.745 em 30.250-A; numeração histórica preservada; capítulo 30 atualizado até 30.335/AH.829.
+
+
+- **AH.7.830 — TN-V-008:** auditoria exata dos seis extremos e dos cruzamentos poligonais. A ordem dos extremos é preservada (esquerda B–A–C; direita C–A–B), mas não existe alinhamento por uma única transformação afim (postos 6/7). A extensão PL da fronteira e a interpolação poligonal relativa aos extremos permanecem não demonstradas. Verificador: `verificadores/tn_v_008_endpoint_interpolation_audit.py`; diário AH.7.830.

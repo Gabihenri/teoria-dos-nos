@@ -1339,3 +1339,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [AH.7.544-C15 — subgrupos do estabilizador](etapa-583cz3ah7-544-c15-subgrupos-estabilizador-levantamentos-2026-12-31.md) — estrutura algébrica e distinção entre estabilização e transporte.
 
 - [AH.7.545-C15 — transporte do estabilizador](etapa-583cz3ah7-545-c15-transporte-estabilizador-mudanca-levantamento-2026-12-31.md) — transporte por mudanças de levantamento dos geradores internos.
+
+- [AH.7.546-C15 — órbitas dos estabilizadores](etapa-583cz3ah7-546-c15-orbitas-estabilizadores-mudancas-levantamento-2026-12-31.md) — invariância dos subconjuntos sob as 16 mudanças de levantamento.

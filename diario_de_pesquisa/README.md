@@ -1523,3 +1523,14 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [AH.7.842 — deduplicação de eventos e auditoria de colinearidade persistente](etapa-583cz3ah7-842-tn-v-008-deduplicacao-colinearidade-2027-01-01.md) — agrupamento algébrico por par de segmentos/instante e sinalização de polinômios de orientação identicamente nulos; CI pendente.
 
 - [AH.7.843 — partição por projeção dos pares persistentemente colineares](etapa-583cz3ah7-843-tn-v-008-projecao-colinearidade-persistente-2027-01-01.md) — comparação exata dos intervalos projetados em células racionais; CI `53193372882` na fila.
+
+
+## Continuidade TN-V-008 — AH.848–879 (01/01/2027)
+
+- [AH.854 — auditoria inter-fios não homologada](etapa-583cz3ah7-854-tn-v-008-auditoria-cruzamentos-entre-fios-2027-01-01.md) — CI falhou; não apresentar como certificado positivo.
+- [AH.855 — censo geométrico dos extremos](etapa-583cz3ah7-855-tn-v-008-censo-cruzamentos-extremos-2027-01-01.md) — contagem por pontos geométricos únicos nos dois painéis.
+- [AH.856 — agrupamento de eventos por ponto algébrico](etapa-583cz3ah7-856-tn-v-008-agrupamento-eventos-pontos-2027-01-01.md) — 108 instantes e cinco pontos de contato únicos; não certifica constância global.
+- [AH.878 — grafo planar dos traços completos](etapa-583cz3ah7-878-tn-v-008-grafo-planar-tracos-completos-2027-01-01.md) — 15 vértices, 15 arestas e sequência de graus idêntica nos dois painéis.
+- [AH.879 — isomorfismo combinatório marcado](etapa-583cz3ah7-879-tn-v-008-isomorfismo-grafo-marcado-2027-01-01.md) — certificado negativo para isomorfismo planar que preserve extremos, fios, identidades dos cruzamentos e orientação L→R.
+
+**Limite vigente:** o leque de seis extremos foi refutado como ponte para os fios completos (AH.876), sem provar inexistência de outro homeomorfismo. Ainda não há correspondência PL global dos traços completos nem isotopia relativa à fronteira para o TN-V-008. A isotopia AH.858 pertence a uma candidata PL não identificada com o SVG.

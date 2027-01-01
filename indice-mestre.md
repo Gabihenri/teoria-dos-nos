@@ -503,3 +503,6 @@
 
 
 - **AH.7.734-C15** — quocientes \(Q_k=\Gamma/2^kD\): classe nilpotente exata \(k+1\), camadas centrais sucessivas \(C_2^2\), derivado \(D/2^kD\cong C_{2^k}^2\); torsão de \(\Lambda/2^kD\) distingue M1 de M2/M3. CI dedicada a confirmar. Diário: `diario_de_pesquisa/etapa-583cz3ah7-734-c15-quocientes-nilpotentes-camadas-2027-01-01.md`.
+
+
+- **AH.7.735-C15** — centros dos quocientes \(Q_k=\Gamma/2^kD\): \(Z(Q_k)\cong\mathbb Z^2\oplus C_2^2\), para M1–M3 e todo \(k\ge1\); nenhum elemento com componente de holonomia é central. CI dedicada a confirmar. Diário: `diario_de_pesquisa/etapa-583cz3ah7-735-c15-centros-quocientes-nilpotentes-2027-01-01.md`.

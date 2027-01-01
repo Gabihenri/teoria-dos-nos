@@ -35,7 +35,6 @@ def verify_nested(old, new):
     for lo, hi in old:
         owners = [(a, b) for a, b in new if a <= lo and hi <= b]
         assert len(owners) == 1, ("old component split or lost under refinement", (lo, hi), owners)
-    assert len(new) <= len(old), ("adding intervals increased component count", old, new)
 
 
 def main():
@@ -67,8 +66,8 @@ def main():
         total_component_drops += model_drops
         print(f"{name}: {len(segments)} segments; {len(groups)} support classes; {model_refinements} nested refinement comparisons; {model_drops} component mergers.")
     print(f"PASS: {total_classes} support classes; {total_refinements} nested comparisons; {total_component_drops} component-count drops.")
-    print("PASS: under nested addition of intervals, existing components are never split and component count never increases.")
-    print("Scope: this is monotonicity for prefixes of the enumerated finite families, not stabilization at a complete/global edge set.")
+    print("PASS: under nested addition of intervals, each pre-existing component remains contained in exactly one later component; new disjoint components may appear and existing components may merge.")
+    print("Scope: this certifies non-splitting of pre-existing components for prefixes of the enumerated finite families; it does not assert non-increase of component count or global stabilization.")
 
 
 if __name__ == "__main__":

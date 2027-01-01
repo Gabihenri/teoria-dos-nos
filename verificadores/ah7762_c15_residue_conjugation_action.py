@@ -2,7 +2,7 @@
 """AH.7.762-C15 — induced conjugation on C0/Gamma(2) residue."""
 import importlib.util
 from pathlib import Path
-from itertools import product
+from itertools import product, permutations
 
 spec=importlib.util.spec_from_file_location(
  "ah751",Path(__file__).with_name("ah7751_c15_liftable_pairing_isometries.py"))
@@ -142,9 +142,22 @@ def main():
    assert len(stable_planes)==1
    plane=set(next(iter(stable_planes)))
    assert fixed.intersection(plane)=={e}
+   # Compute Aut(R) as permutations preserving its elementary-abelian
+   # group law, then its centralizer of the S3 image.
+   autos=[]
+   others=[i for i in range(8) if i!=e]
+   for tail in permutations(others):
+    perm=(e,)+tail
+    if all(perm[R.index(mm(R[a],R[b]))]==R.index(mm(R[perm[a]],R[perm[b]]))
+           for a in range(8) for b in range(8)):
+     autos.append(perm)
+   assert len(autos)==168
+   centralizer=[p0 for p0 in autos
+                if all(p0[a[i]]==a[p0[i]] for a in image for i in range(8))]
+   assert len(centralizer)==1,(name,k,len(centralizer))
    print(f"{name}, k={k}: |G|=24; image S3; kernel V4; "
-         f"orbits={sorted(orbit_sizes)}; invariant subspaces by dimension "
-         f"0:1, 1:1, 2:1, 3:1; module = 1 + natural 2D.")
+         f"invariant subspaces 0:1, 1:1, 2:1, 3:1; "
+         f"Aut(R)=GL(3,2) order 168; centralizer order 1.")
  print("PASS: conjugation on C0/Gamma(2) is well-defined and exhaustively checked.")
  print("No conclusion is drawn about conjugation on the infinite subgroup Gamma(2).")
 if __name__=="__main__": main()

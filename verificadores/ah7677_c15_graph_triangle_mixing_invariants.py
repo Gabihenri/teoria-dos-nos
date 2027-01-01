@@ -52,7 +52,7 @@ def analyze(name, adj):
     print(name, "edge_degree_pair_histogram", dict(sorted(edge_degree_pairs.items())))
     print(name, "wedges", wedge_count, "closed_wedges", closed_wedges,
           "transitivity", format(transitivity, ".12g"))
-    assert sum(triangle_degrees.values()) == 3 * len(triangles)
+    assert sum(k * v for k, v in triangle_degrees.items()) == 3 * len(triangles)
     assert sum(edge_degree_pairs.values()) == sum(map(len, adj.values())) // 2
     print(name, "AH.677 PASS")
 

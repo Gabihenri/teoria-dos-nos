@@ -932,7 +932,7 @@ A fórmula de Cartan continua impondo \(Sq^1(u_1u_2)=u_1^2u_2+u_1u_2^2\), agora 
 
 ## Correção de escopo — AH.7.513 (31/12/2026)
 
-O quociente \(W_i=H^1(F_2)/\operatorname{im}H^1(\mathbb Z)\) é útil para contar direções adicionais e para o mapa de quadrados, mas o produto cup **não desce automaticamente** a um mapa \(W_i\otimes W_i\to H^2(F_2)\): trocar um representante \(u\) por \(u+\alpha\), com \(\alpha\) integral reduzida, altera o produto com \(v\) pelo termo \(\alpha v\), ainda não calculado. Portanto, a afirmação “um único produto misto independente em M1” deve ser lida apenas para um par fixado de representantes complementares, não como um invariante canônico do quociente. Os produtos entre classes adicionais e classes integrais reduzidas também permanecem em aberto. As identidades de simetria, polarização e Cartan continuam válidas para representantes escolhidos. O verificador testa somente essas restrições formais e a contagem dos pares, não avalia um cociclo cup real.
+O quociente \\(W_i=H^1(F_2)/\\operatorname{im}H^1(\\mathbb Z)\\) continua útil para contar direções adicionais, mas o produto cup não desce automaticamente a um mapa canônico no quociente: trocar representantes por classes integrais reduzidas altera os produtos. A AH.569 resolve, contudo, todos os produtos para as bases complementares concretas escolhidas em AH.514, incluindo os produtos entre classes adicionais e reduções integrais. Assim, a tabela é completa para essas bases, sem reivindicar naturalidade no quociente.
 
 
 ## 30.81. Representantes explícitos de \(H^1(M_i;\mathbb F_2)\) e cociclos cup (AH.7.514-C15)

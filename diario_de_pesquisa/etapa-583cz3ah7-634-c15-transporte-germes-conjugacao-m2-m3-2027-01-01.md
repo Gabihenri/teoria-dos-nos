@@ -1,7 +1,7 @@
 # AH.7.634-C15 — transporte dos germes locais pela conjugação afim M2–M3
 
 **Data:** 01/01/2027  
-**Estado:** implementação registrada; aguardando CI.
+**Estado:** auditoria homologada computacionalmente após CI `53076116884` aprovada; a hipótese de invariância da enumeração cúbica foi rejeitada.
 
 ## Questão
 
@@ -31,6 +31,13 @@ A auditoria usa a enumeração finita de segmentos de AH.583 e as assinaturas de
 
 **Demonstrado algebricamente, retomado de AH.552:** a conjugação unimodular dos pares `(H,a)` induz conjugação das aplicações afins no toro.
 
-**Em verificação computacional:** compatibilidade das assinaturas finitas de pares de germes sob a aplicação induzida.
+**Verificado computacionalmente (resultado negativo para a enumeração bruta):** a CI `53076116884` reproduziu a discrepância entre a família de segmentos recortada no cubo padrão de M2 e a família recortada no cubo padrão de M3 após transporte por P.
 
-**Em aberto:** transporte da estrutura local completa, dos parâmetros centrais e dos dados de colagem/topologia global.
+**Conclusão:** a conjugação afim entre os toros é preservada, mas a enumeração de AH.583 recortada no cubo padrão não é equivariante sob P. P não preserva esse cubo; as listas de segmentos recortados são dados dependentes do domínio fundamental escolhido.
+
+**Em aberto:** reconstruir a comparação num domínio fundamental transportado por P (paralelepípedo) ou por uma decomposição poliédrica comum; só então comparar estruturas locais completas, parâmetros centrais e dados de colagem/topologia global.
+
+
+## Homologação e números reproduzidos
+
+A CI `53076116884`, job `affine-germ-transport` (`164354796595`), terminou com sucesso. O log confirma `det(P)=-1`, `P H_M2=H_M3 P` e `P a_M2=a_M3`. A enumeração padrão contém 1.086 segmentos/2.172 germes em M2 e 1.422 segmentos/2.844 germes em M3. Após transportar os registros de M2 por P, as contagens de pares são 25.100 não colineares, 3.530 raios opostos e 2.444 mesmo raio; a enumeração independente de M3 produz 38.188, 4.330 e 2.908, respectivamente. A discrepância é reproduzida exatamente e não é interpretada como obstrução topológica.

@@ -1320,3 +1320,10 @@ Detalhes: [AH.7.562-C15](../../diario_de_pesquisa/etapa-583cz3ah7-562-c15-correc
 AH.563 reexecuta os verificadores AH.547–548 com a base saturada corrigida, remove a exigência prévia de cinco padrões por modelo e registra somente o que for efetivamente encontrado. A CI inclui as regressões AH.557, AH.558 e AH.562.
 
 Detalhes: [AH.7.563-C15](../../diario_de_pesquisa/etapa-583cz3ah7-563-c15-recomputacao-padroes-estabilizadores-kernel-corrigido-2026-12-31.md).
+
+
+## 30.131 — AH.7.564-C15: órbitas de gauge e estabilizadores
+
+A etapa confronta as órbitas de gauge de AH.532 com os estabilizadores recomputados usando kernels saturados, reutilizando as regressões AH.557–558. A análise permanece restrita ao ansatz finito de classe dois.
+
+Detalhes: [AH.7.564-C15](../../diario_de_pesquisa/etapa-583cz3ah7-564-c15-orbitas-gauge-estabilizadores-2026-12-31.md).

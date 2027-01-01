@@ -610,3 +610,4 @@
 - **AH.7.799-C15** — CI 53140327813 aprovada. Em M2/M3, k=1, busca |Uij|≤2: 256 levantamentos R, 64 levantamentos S e 1024 pares satisfazendo R⁴=S²=SRSR=1 em cada modelo. Contagem restrita à janela; não é total global nem decide cisão.
 - **AH.7.800-C15** — CI 53140688176 aprovada. A relação D8 no bloco livre equivale a X=U_sU_r∈GL(2,Z), X²=I, X≡I mod 2; X=±I ou reflexões [[a,b],[c,−a]] com a ímpar, b,c pares e a²+bc=1. Blocos finitos e twists ainda pendentes.
 - **AH.7.801-C15** — CI 53141033606 aprovada. Para U_r=U_s=T (X=I), todos os 4096 pares de twists τ_r,τ_s∈F₂⁶ foram testados em M2/M3, k=1; nenhum satisfaz SRSR=1. Obstrução apenas nessa fibra, não global.
+- **AH.7.802-C15** — CI 53141364070 aprovada. Para X=[[3,2],[-4,-3]], U_r=T e U_s=X T⁻¹, foram encontrados 512/4096 pares de twists válidos em cada M2/M3, formando subespaços afins de dimensão 9 em F₂¹². Resultado apenas nessa fibra.

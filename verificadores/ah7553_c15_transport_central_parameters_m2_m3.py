@@ -45,7 +45,7 @@ def transport(params):
     for j in range(4):
         ej=tuple(1 if k==j else 0 for k in range(4))
         lhs=audit.phi(gens[j],H2,b2,c2)
-        v=tuple(H3[i][j] for i in range(4))
+        v=tuple(sum(int(Pinv[i,k])*H3[k][j] for k in range(4)) for i in range(4))
         rhs=ordered_word(v,c2)
         assert lhs[0]==rhs[0],(j,lhs,rhs)
         b3.append((lhs[1]-rhs[1])%2)

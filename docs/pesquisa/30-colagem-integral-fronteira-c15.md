@@ -1292,3 +1292,10 @@ Detalhes: [AH.7.558-C15](../../diario_de_pesquisa/etapa-583cz3ah7-558-c15-covari
 A falha histórica da CI AH.554 ocorreu em uma revisão anterior à correção de AH.553. AH.559 reexecuta a cadeia de transporte, mudança de seção, levantamento central, base integral e estabilizadores usando as versões atuais dos verificadores. A homologação depende da CI integrada.
 
 Detalhes: [AH.7.559-C15](../../diario_de_pesquisa/etapa-583cz3ah7-559-c15-auditoria-integrada-transporte-m2-m3-2026-12-31.md).
+
+
+## 30.127 — AH.7.560-C15: transporte integral bidirecional
+
+AH.560 verifica separadamente que a matriz \(P\) é unimodular, que suas identidades de entrelaçamento valem nos dois sentidos e que a base saturada corrigida de M3 é a imagem da base de M2. Isso não substitui a validação do transporte dos parâmetros centrais.
+
+Detalhes: [AH.7.560-C15](../../diario_de_pesquisa/etapa-583cz3ah7-560-c15-transporte-integral-bidirecional-m2-m3-2026-12-31.md).

@@ -1,0 +1,23 @@
+name: Verify AH.7.675-C15 adjacency graphs under cube isometries
+on:
+  push:
+    branches: [main]
+    paths:
+      - "verificadores/ah7675_c15_adjacency_graph_isometry_orbits.py"
+      - "verificadores/ah7657_c15_exact_hyperplane_intersection_graphs.py"
+      - "verificadores/ah7658_c15_geometric_hyperplane_dedup_audit.py"
+      - "verificadores/ah7640_c15_compare_rank4_vertices.py"
+      - ".github/workflows/ah7675-c15-adjacency-graph-isometry-orbits.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Recompute exact adjacency graphs and all cube-isometry images
+        run: python verificadores/ah7675_c15_adjacency_graph_isometry_orbits.py

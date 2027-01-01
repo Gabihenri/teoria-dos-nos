@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""AH.7.834: exact semialgebraic reduction of a fixed-endpoint PL movie.
+"""AH.7.834: exact semialgebraic reduction (CI-triggered revision) of a fixed-endpoint PL movie.
 
 The two AH.833 polygonal states are given a common rational subdivision on
 each strand. Corresponding subdivision vertices are linearly interpolated

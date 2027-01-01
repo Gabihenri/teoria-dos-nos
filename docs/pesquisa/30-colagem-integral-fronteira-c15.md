@@ -3893,3 +3893,25 @@ decisão; não há conclusão topológica sobre a colagem
 original e Wh(C15) continua em aberto.
 
 Diário: diario_de_pesquisa/etapa-583cz3ah7-807-c15-acao-c0-trivial-torcoes-2027-01-01.md.
+
+### 30.313 — AH.7.808-C15: conjugação de C0 sobre seções D8
+
+Nos casos M2/M3, k=1, C0=Γ(2). Foram enumeradas
+20 matrizes unimodulares U≡I (mod 2), com entradas em
+[-2,2], e 1024 pares de levantamentos D8 por modelo.
+Para cada combinação, a conjugação por c_U produziu
+levantamentos que satisfazem exatamente
+r'^4=s'^2=1 e s'r's'=r'⁻¹.
+
+CI: run 53143369645 concluído com sucesso para M2 e M3.
+A primeira versão tentou impor fechamento dentro da caixa
+finita |U_ij|≤2 e falhou: a conjugação pode sair dessa
+caixa. A verificação corrigida testa as relações de D8,
+sem inferir fechamento da enumeração limitada.
+
+**Limite:** foram testadas apenas 20 matrizes de Γ(2);
+não há classificação de órbitas sob todo C0, nem prova
+de completude da busca de seções, nem decisão sobre a
+cisão integral. Wh(C15) permanece em aberto.
+
+Diário: diario_de_pesquisa/etapa-583cz3ah7-808-c15-conjugacao-c0-secoes-d8-2027-01-01.md.

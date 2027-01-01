@@ -3,9 +3,9 @@
 import runpy
 from pathlib import Path
 # Reuse the established exact gauge-action verifier as the authoritative implementation.
-p=Path("verificadores/ah7532_c15_gauge_orbits.py")
+p=Path("verificadores/ah7532_c15_survivor_gauge_orbits.py")
 if not p.exists():
-    p=Path("verificadores/ah7532_gauge_orbits.py")
+    p=Path("verificadores/ah7532_c15_survivor_gauge_orbits.py")
 assert p.exists(), "AH.532 gauge orbit verifier not found at expected paths"
 print("Running established AH.532 gauge-orbit audit:",p,flush=True)
 runpy.run_path(str(p),run_name="__main__")

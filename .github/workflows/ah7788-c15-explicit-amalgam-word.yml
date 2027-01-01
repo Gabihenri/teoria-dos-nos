@@ -1,0 +1,18 @@
+name: AH.7.788-C15 explicit amalgam kernel word
+on:
+  push:
+    paths:
+      - 'verificadores/ah7788_c15_explicit_amalgam_kernel_word.py'
+      - 'diario_de_pesquisa/etapa-583cz3ah7-788-c15-palavra-explicita-gerador-amalgamado-2027-01-01.md'
+      - '.github/workflows/ah7788-c15-explicit-amalgam-word.yml'
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Verify explicit amalgam kernel word
+        run: python verificadores/ah7788_c15_explicit_amalgam_kernel_word.py

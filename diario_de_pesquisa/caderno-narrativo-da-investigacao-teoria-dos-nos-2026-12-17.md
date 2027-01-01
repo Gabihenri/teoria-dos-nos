@@ -905,3 +905,8 @@ A AH.573 separa duas perguntas que não devem ser confundidas. A primeira é dim
 ## 01/01/2027 — O Bockstein visto por \(Sq^1\)
 
 A etapa AH.574 oferece uma mudança de linguagem sem mudar o conteúdo: para localizar o núcleo do Bockstein integral, basta localizar o núcleo de \(Sq^1\), porque a redução do Bockstein é exatamente essa operação e a torção integral de grau três tem apenas ordem dois. Ainda não sabemos as coordenadas da matriz de \(Sq^1\) na base escolhida. A pesquisa ganhou uma equivalência precisa, não uma base que ainda não foi calculada.
+
+
+## 01/01/2027 — O tamanho do núcleo não é sua descrição
+
+AH.575 fecha uma questão dimensional: o núcleo de \(Sq^1\) tem dimensão quatro em M1 e três em M2/M3. Mas conhecer o tamanho de um espaço não é conhecer seus vetores. Ainda não identificamos quais combinações dos geradores AH.567 pertencem ao núcleo. A etapa seguinte precisa de um modelo de cocadeias com comparação rigorosa ao complexo bar, não de uma matriz arbitrária ajustada para reproduzir os postos.

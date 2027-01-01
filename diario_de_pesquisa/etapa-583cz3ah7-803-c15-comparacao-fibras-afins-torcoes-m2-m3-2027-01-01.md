@@ -1,25 +1,38 @@
 # AH.7.803-C15 — comparação das fibras afins de twists M2/M3
 
 **Data:** 2027-01-01  
-**Estado:** verificador e workflow criados; CI pendente.
+**Estado:** homologada por CI dedicada; run 53141627443, job verify, etapa Verify affine twist fiber comparison.
 
-## Objetivo
+## Resultado
 
-Comparar os dois subespaços afins de dimensão 9 encontrados
-em AH.802 para a mesma reflexão X e o mesmo U_r=T. Embora
-ambos tenham 512 pontos, isso não implica que sejam iguais
-nem que tenham a mesma projeção em cada conjunto de seis
-parâmetros.
+Para a reflexão X e U_r=T fixados em AH.802, os conjuntos
+válidos de twists são subespaços afins A₂,A₃⊂F₂¹² com:
+- |A₂|=|A₃|=512, dimensão afim 9;
+- direções V₂,V₃ distintas (V₂≠V₃);
+- dim(V₂+V₃)=12, logo V₂+V₃=F₂¹²;
+- |A₂∩A₃|=64=2⁶, interseção afim de dimensão 6;
+- as projeções de cada V_i sobre os blocos τ_r e τ_s têm
+  dimensão 6 (ambas são sobrejetivas em cada fator F₂⁶).
 
-## Método
+Origens afins:
+- M2: (0,0,0,0,0,0,0,0,0,1,0,0);
+- M3: (0,0,0,0,0,0,0,0,0,0,0,0).
 
-Recalcular exatamente os conjuntos de soluções em F₂¹²,
-determinar uma origem afim para cada modelo, comparar os
-subespaços de diferenças, calcular a interseção dos conjuntos
-afins e as dimensões das projeções sobre τ_r e τ_s.
+CI 53141627443: sucesso. As dimensões e interseção foram
+calculadas por enumeração exata dos conjuntos de 4096 pares.
+
+## Interpretação
+
+As fibras têm a mesma cardinalidade e projeções completas
+em cada conjunto de seis coordenadas, mas não são o mesmo
+subespaço afim. Suas direções geram todo F₂¹² e se intersectam
+em dimensão 6. Isso evidencia uma diferença estrutural entre
+as condições de levantamento nos modelos M2 e M3, mesmo
+para os mesmos blocos livres.
 
 ## Limites
 
-A comparação permanece restrita à reflexão e ao U_r fixados
-em AH.802. Não classifica outras fibras nem decide a cisão
-global da extensão.
+Tudo permanece restrito à reflexão e U_r escolhidos em AH.802.
+Não se generaliza para outras reflexões, outros U_r, ou todas
+as seções integrais. A cisão global e Wh(C15) permanecem
+sem decisão.

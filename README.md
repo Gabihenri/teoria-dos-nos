@@ -574,3 +574,8 @@ A CI [53106120451](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/5310
 ## Atualização editorial — AH.7.698-C15 (01/01/2027)
 
 A CI [53106444989](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/53106444989) homologou os perfis de folhas dos dois cortes mínimos do núcleo padrão: {S0,S2} deixa seis componentes unitárias e um bloco de tamanho 10; {S1,S2} deixa cinco componentes unitárias e um bloco de tamanho 11. Resultado combinatório, sem conclusão topológica. Consulte o [registro AH.7.698-C15](diario_de_pesquisa/etapa-583cz3ah7-698-c15-perfis-folhas-cortes-minimos-2027-01-01.md) e a [seção 30.204](docs/pesquisa/30-colagem-integral-fronteira-c15.md).
+
+
+## Atualização editorial — AH.7.699-C15 (01/01/2027)
+
+A CI [53107101645](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/53107101645) confirmou que os dois cortes mínimos do núcleo padrão isolam conjuntos disjuntos: seis vértices no corte {S0,S2} e cinco no corte {S1,S2}. A união contém 11 vértices. Resultado combinatório, sem conclusão topológica. Consulte o [registro AH.7.699-C15](diario_de_pesquisa/etapa-583cz3ah7-699-c15-sobreposicao-conjuntos-folhas-cortes-2027-01-01.md) e a [seção 30.205](docs/pesquisa/30-colagem-integral-fronteira-c15.md).

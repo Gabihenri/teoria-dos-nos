@@ -825,3 +825,5 @@ Nos casos não triviais, a ação em C₀/Γ(2) tem núcleo V₄ e imagem S₃, 
 **AH.7.834 — TN-V-008:** formulada uma candidata PL de extremos fixos e reduzida a análise dos cruzamentos a um conjunto finito de polinômios de evento de grau no máximo dois. Ainda não há prova de isotopia. Consulte o [Capítulo 34, seção 34.11](docs/pesquisa/34-correspondencia-svg-modelo-reidemeister-III.md) e o [diário AH.7.834](diario_de_pesquisa/etapa-583cz3ah7-834-tn-v-008-reducao-semialgebrica-2027-01-01.md).
 
 **AH.7.835 — TN-V-008:** rotina de isolamento exato das raízes dos eventos da candidata PL adicionada; a classificação das raízes ainda não certifica uma isotopia. Consulte [Capítulo 34, seção 34.12](docs/pesquisa/34-correspondencia-svg-modelo-reidemeister-III.md).
+
+**AH.7.836 — TN-V-008:** teste exato das células racionais entre eventos adicionado; instantes algébricos e levantamento espacial continuam pendentes. Consulte [Capítulo 34, seção 34.13](docs/pesquisa/34-correspondencia-svg-modelo-reidemeister-III.md).

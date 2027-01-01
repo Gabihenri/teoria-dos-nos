@@ -1,3 +1,4 @@
+- **AH.7.836 — TN-V-008:** implementado teste exato por amostras racionais das células entre eventos; não constitui ainda certificado de isotopia.
 - **AH.7.835 — TN-V-008:** adicionada rotina de isolamento exato das raízes dos polinômios de evento da candidata PL; classificação geométrica e homologação da CI pendentes.
 - **AH.7.834 — TN-V-008:** formulada candidata PL com extremos fixos no disco-modelo comum e reduzidos os eventos de cruzamento a polinômios racionais de grau ≤2. Classificação de raízes e certificação de isotopia pendentes. Verificador: verificadores/tn_v_008_semialgebraic_candidate.py.
 - **AH.7.833 — TN-V-008:** transporte PL exato das seis poligonais para um disco-modelo comum, com subdivisão em todas as mudanças de triângulo e coordenadas baricêntricas racionais. Um cruzamento por par em cada estado transportado; isotopia intermediária ainda aberta. Verificador: verificadores/tn_v_008_common_disk_transport.py.

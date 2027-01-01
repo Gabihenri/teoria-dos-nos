@@ -17,7 +17,10 @@ def torus_point(p):
 def segment_key(s):
  p,q,d,I=s
  ends=tuple(sorted((torus_point(p),torus_point(q))))
- return (ends,tuple(d))
+ displacement=tuple(q[i]-p[i] for i in range(4))
+ reverse=tuple(-x for x in displacement)
+ unoriented_displacement=min(displacement,reverse)
+ return (ends,tuple(d),unoriented_displacement)
 
 def normalized_interval(anchor,seg):
  ap,aq,ad,_=anchor
@@ -63,9 +66,6 @@ def main():
      I=normalized_interval(anchor,s)
      hits=sum(1 for lo,hi in components if lo<=I[0] and I[1]<=hi)
      assert hits==1,(name,gi,key,I,components,hits)
-   # Every component is covered by the union of the finite segment intervals by construction.
-   for lo,hi in components:
-    assert any(a0<=lo and hi<=b0 for a0,b0 in components)
   print(f"{name}: {len(records)} records; {len(support_groups)} support classes; "
         f"{total_segment_classes} unoriented segment classes; {total_components} interval components; "
         f"largest support class {max_component_size} records.")

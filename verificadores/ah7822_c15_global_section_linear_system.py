@@ -38,7 +38,7 @@ def generators(G):
    if gp_order(s)==2 and gp_order(t)==3 and gp_order(gp_mul(s,t))==4 and len(closure([s,t]))==24:return "S4",s,t
  raise AssertionError
 def linear_h(h0,bits):
- L=tuple(tuple(bits[4*i+j] for j in range(3)) for i in range(4))
+ L=tuple(tuple(bits[3*i+j] for j in range(3)) for i in range(4))
  def h(u):
   a=h0(u)
   return tuple(a[i] ^ (sum(L[i][j]*u[j] for j in range(3))%2) for i in range(4))

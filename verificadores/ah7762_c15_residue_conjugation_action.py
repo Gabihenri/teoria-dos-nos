@@ -1,0 +1,88 @@
+#!/usr/bin/env python3
+"""AH.7.762-C15 — induced conjugation on C0/Gamma(2) residue."""
+import importlib.util
+from pathlib import Path
+from itertools import product
+
+spec=importlib.util.spec_from_file_location(
+ "ah751",Path(__file__).with_name("ah7751_c15_liftable_pairing_isometries.py"))
+ah=importlib.util.module_from_spec(spec); spec.loader.exec_module(ah)
+
+def mm(A,B):
+ n=len(A); m=len(B[0])
+ return tuple(tuple(sum(A[i][r]*B[r][j] for r in range(len(B)))%2
+                    for j in range(m)) for i in range(n))
+def add(A,B):
+ return tuple(tuple((x+y)%2 for x,y in zip(r,s)) for r,s in zip(A,B))
+def inv2(A):
+ n=len(A); aug=[list(A[i])+[int(i==j) for j in range(n)] for i in range(n)]
+ for c in range(n):
+  p=next(i for i in range(c,n) if aug[i][c])
+  aug[c],aug[p]=aug[p],aug[c]
+  for i in range(n):
+   if i!=c and aug[i][c]:
+    aug[i]=[x^y for x,y in zip(aug[i],aug[c])]
+ return tuple(tuple(row[n:]) for row in aug)
+def block(B,F,U):
+ return tuple(tuple((B if i<2 else ((0,0),(0,0)))[i if i<2 else 0][j]
+                    if False else 0 for j in range(4)) for i in range(4))
+def make_block(B,F,U):
+ return tuple(tuple(
+  (B[i][j] if i<2 and j<2 else
+   F[i][j-2] if i<2 and j>=2 else
+   U[i-2][j-2] if i>=2 and j>=2 else 0)
+  for j in range(4)) for i in range(4))
+def rankW(ws):
+ nz=[w for w in ws if w!=(0,0)]
+ if not nz:return 0
+ w=nz[0]
+ return 1 if all((w[0]*v[1]-w[1]*v[0])%2==0 for v in nz) else 2
+def main():
+ for name in ah.MODELS:
+  for k in range(1,9):
+   q=ah.split_data(name,k)
+   qvals=[q((1,0,0)),q((0,1,0)),q((0,0,1))]
+   W=[v[2:] for v in qvals]; rank=rankW(W)
+   if rank==2:
+    print(f"{name}, k={k}: C0/Gamma(2) trivial; induced residue action trivial.")
+    continue
+   # All residue elements of C0: U fixes W and F annihilates W.
+   Us=[U for U in ah.GL2 if all(ah.mv(U,w)==w for w in W)]
+   Fs=[]
+   for bits in product(range(2),repeat=4):
+    F=((bits[0],bits[1]),(bits[2],bits[3]))
+    if all(ah.mv(F,w)==(0,0) for w in W): Fs.append(F)
+   R=[make_block(((1,0),(0,1)),F,U) for U in Us for F in Fs]
+   assert len(R)==8
+   G=ah.liftable(name,k)
+   actions=[]
+   for A,B in G:
+    centers=[]
+    for U in ah.GL2:
+     for bits in product(range(2),repeat=4):
+      F=((bits[0],bits[1]),(bits[2],bits[3]))
+      def C(z,U=U,F=F,B=B):
+       t=z[:2];f=z[2:]
+       bt=ah.mv(B,t);ff=ah.mv(F,f);uf=ah.mv(U,f)
+       return (bt[0]^ff[0],bt[1]^ff[1],uf[0],uf[1])
+      if all(q(ah.mv(A,u))==C(q(u)) for u in ah.VEC):
+       centers.append(make_block(B,F,U))
+    assert centers
+    # Each admissible center lift induces a permutation of the eight residue elements.
+    perms=set()
+    for C in centers:
+     Ci=inv2(C); perm=[]
+     for X in R:
+      Y=mm(mm(C,X),Ci)
+      assert Y in R
+      perm.append(R.index(Y))
+     perms.add(tuple(perm))
+    # Distinct lifts differ by C0; its residue is abelian, so the
+    # induced conjugation on C0/Gamma(2) must be independent.
+    assert len(perms)==1,(name,k,A,B,len(perms))
+    actions.append(next(iter(perms)))
+   print(f"{name}, k={k}: |G|={len(G)}; residue action maps={len(set(actions))}; "
+         f"all lift choices induce same action.")
+ print("PASS: conjugation on C0/Gamma(2) is well-defined and exhaustively checked.")
+ print("No conclusion is drawn about conjugation on the infinite subgroup Gamma(2).")
+if __name__=="__main__": main()

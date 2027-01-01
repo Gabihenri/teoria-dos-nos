@@ -3701,3 +3701,22 @@ todas as seções D8 e não decide a cisão da extensão integral.
 Wh(C15) permanece em aberto.
 
 Diário: diario_de_pesquisa/etapa-583cz3ah7-800-c15-reducao-involucao-bloco-centro-livre-d8-2027-01-01.md.
+
+### 30.306 — AH.7.801-C15: obstrução dos twists para X=I
+
+Fixamos os blocos livres U_r=U_s=T, com
+T=[[1,0],[1,1]], logo X=U_sU_r=I. Para cada um dos modelos
+M2/M3, k=1, foram construídos os 64 levantamentos de r e os
+64 de s, variando os twists τ_r,τ_s∈F₂⁶. A enumeração exata
+dos 4096 pares não encontrou nenhum que satisfaça SRSR=1.
+
+Assim, na fibra específica U_r=U_s=T, a relação completa
+não pode ser reparada por twists centrais. CI: run 53141033606
+concluído com sucesso.
+
+**Limite:** isso não é uma obstrução global à existência de
+seções. Outras involuções X=U_sU_r e outros valores de U_r
+permanecem possíveis. A etapa seguinte testa uma reflexão
+integral explícita identificada em AH.800.
+
+Diário: diario_de_pesquisa/etapa-583cz3ah7-801-c15-restricoes-torcoes-centrais-d8-2027-01-01.md.

@@ -9,7 +9,7 @@ required = [
     "index.md", "proposal-en.md", "chapter-map-pt.md",
     "submission-checklist.md", "visual-inventory.md",
     "manuscript-standard.md", "author-decisions.md",
-    "audit-capitulos-01-06.md", "ch04-translation-audit.md",
+    "audit-capitulos-01-06.md", "ch04-translation-audit.md", "production-exports.md",
 ]
 for name in required:
     p = BOOK / name

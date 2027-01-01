@@ -1,0 +1,18 @@
+name: AH.7.795-C15 full Aut action on S4 section classes
+on:
+  push:
+    paths:
+      - 'verificadores/ah7795_c15_full_aut_action_on_s4_sections.py'
+      - 'diario_de_pesquisa/etapa-583cz3ah7-795-c15-acao-aut-completo-classes-secoes-2027-01-01.md'
+      - '.github/workflows/ah7795-c15-full-aut-action-s4-sections.yml'
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Verify full Aut action on two K-orbits
+        run: python verificadores/ah7795_c15_full_aut_action_on_s4_sections.py

@@ -546,3 +546,5 @@
 
 
 - **AH.7.744-C15** — torção do centro \(C_2^2\) característica; quociente livre \(\mathbb Z^2\); parâmetros necessários de \(Aut(Z(N_v))\). CI dedicada pendente.
+
+- **AH.7.745-C15** — auditoria e consolidação das correções AH.738–739: normalidade apenas em k=1, quociente generalized dihedral e quatro órbitas dos B_v. CI dedicada pendente.

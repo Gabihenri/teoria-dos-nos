@@ -794,3 +794,4 @@ Nos casos não triviais, a ação em C₀/Γ(2) tem núcleo V₄ e imagem S₃, 
 - AH.7.821-C15: busca ampliada inclui todas as 4096 correções lineares de cada levantamento; CI 53150165543 pendente. Nenhuma conclusão sobre seção finita ou cisão integral até homologação.
 - AH.7.822-C15: CI 53151225976 aprovada; seções globais encontradas para os quocientes finitos de classe dois M2/M3, k=1,2,3. A cisão integral continua em aberto.
 - AH.7.823-C15: C₀→C₀/Γ(2) cindida explicitamente e homologada (CI 53151906362); a extensão integral total permanece sem decisão.
+- AH.7.824-C15: CI 53152377342 aprovada. Auditoria da fibra de reflexão D8: 512 pares satisfazem apenas SRSR=1, mas nenhum levantamento nessa fibra satisfaz R⁴=1 ou S²=1; as 512 soluções não são seções D8. AH.802–AH.806 corrigidas quanto ao escopo.

@@ -1,7 +1,7 @@
 # AH.7.769-C15 — automorfismos que preservam os fatores residuais
 
 **Data:** 2027-01-01  
-**Estado:** verificador reforçado; CI pendente.
+**Estado:** homologada por CI corrigida (run `53128590367`; job `verify`, etapa `Verify factor-preserving residual automorphisms`, sucesso). A execução anterior falhou por ordenação da codificação de conjugação; a correção foi validada.
 
 Considere \(R=L\oplus P\), onde L é a reta trivial e P o plano
 natural simples de \(S_3\). Como L e P são os únicos submódulos

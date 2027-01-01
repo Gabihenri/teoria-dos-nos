@@ -57,7 +57,8 @@ def main():
     for name,(H,Z) in MODELS.items():
         K=tuple(tuple(H[i][j]-I[i][j] for j in range(4)) for i in range(4))
         D=tuple(tuple(K[i][j] for j in range(4) if any(K[r][j] for r in range(4))) for i in range(4))
-        DZ=tuple(tuple(D[i][j] for j in range(2))+tuple(Z[i][j] for j in range(2)) for i in range(4))
+        Zcols=tuple(tuple(Z[j][i] for j in range(2)) for i in range(4))
+        DZ=tuple(tuple(D[i][j] for j in range(2))+tuple(Zcols[i][j] for j in range(2)) for i in range(4))
         d_inv,_=invariants(D,2)
         dz_inv,index=invariants(DZ,4)
         assert d_inv==expected[name][0],(name,d_inv)

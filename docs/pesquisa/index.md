@@ -160,3 +160,8 @@ A próxima etapa deve explorar uma pergunta matemática distinta e não apenas r
 
 - [AH.7.688-C15 — perfil de graus e interface do separador](../diario_de_pesquisa/etapa-583cz3ah7-688-c15-perfil-interface-separador-2027-01-01.md) — identidade de decomposição dos graus verificada individualmente nos dois grafos; CI aprovada.
 - [Capítulo 30, seção 30.194](30-colagem-integral-fronteira-c15.md) — perfis locais e limites de interpretação.
+
+## Atualização AH.7.689-C15 — incidência rotulada
+
+- [AH.7.689-C15 — incidência rotulada do separador](../diario_de_pesquisa/etapa-583cz3ah7-689-c15-incidencia-rotulada-separador-2027-01-01.md) — listas exatas de vizinhos certificadas por CI.
+- [Capítulo 30, seção 30.195](30-colagem-integral-fronteira-c15.md) — síntese dos perfis e limites.

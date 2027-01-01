@@ -47,6 +47,8 @@ def main():
    scaled=tuple(tuple((2**k)*x for x in row) for row in D)
    expected=tuple((2**k)*x for x in base[name])
    assert snf(scaled,2)==expected
+   # Audit the exact scale law against the unscaled Smith invariants.
+   assert tuple(x//(2**k) for x in snf(scaled,2))==base[name]
    # D/2^kD is always (Z/2^k)^2.
    assert 2**(2*k)==(2**k)**2
    print(f"{name}, k={k}: D/2^{k}D ~= C_{2**k} x C_{2**k}; order={2**(2*k)}")

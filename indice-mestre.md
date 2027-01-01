@@ -732,3 +732,5 @@ A prioridade imediata é preparar o Livro, Volume I de Teoria dos Nós. Dossiê 
 
 - **AH.7.847 — homologada:** CI `53194250454` aprovada. Reconciliação dos 214 registros em 108 clusters globais com 214/214 sem interseção finita, em 130 chaves de pares. Sem prova de exaustividade ou isotopia.
 - **AH.7.848 — em verificação:** construção exata de um homeomorfismo PL da fronteira do retângulo que alinha os seis extremos marcados, preservando a ordem cíclica. A extensão por leque triangulado é auxiliar; não interpola os fios internos nem prova isotopia.
+
+- **AH.7.848 — homologada:** CI `53194447272` aprovada. Alinhamento PL explícito dos seis extremos marcados, com ordem cíclica preservada e 10 triângulos de área positiva em cada triangulação. O resultado é apenas uma extensão PL da correspondência de fronteira; a isotopia interior permanece aberta.

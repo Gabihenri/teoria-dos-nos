@@ -2802,4 +2802,4 @@ de \(S_3\cong GL(2,\mathbb F_2)\). O resultado é sobre o quociente
 residual finito; não classifica a ação em \(\Gamma(2)\).
 
 Diário: `diario_de_pesquisa/etapa-583cz3ah7-764-c15-decomposicao-modulo-residual-2027-01-01.md`.
-CI: pendente.
+CI: run `53127696699` concluído com sucesso (job `verify` e etapa `Verify residual module decomposition`).

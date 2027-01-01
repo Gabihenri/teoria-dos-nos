@@ -1,4 +1,4 @@
-name: Execute AH.7.550-C15 integral model equivalence diagnostics
+name: Run AH.7.550-C15 integral model equivalence diagnostics
 on:
   push:
     branches: [main]

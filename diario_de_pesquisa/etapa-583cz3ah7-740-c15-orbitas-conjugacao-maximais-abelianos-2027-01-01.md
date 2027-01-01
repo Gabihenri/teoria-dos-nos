@@ -1,7 +1,7 @@
 # AH.7.740-C15 — órbitas de conjugação dos maximais abelianos
 
 **Data:** 2027-01-01  
-**Estado:** dedução algébrica registrada; CI dedicada pendente.
+**Estado:** homologada por CI dedicada (run `53124168408`; job `verify` e etapa de verificação concluídos com sucesso).
 
 Os subgrupos maximais são \(A_k\) e \(B_v\), parametrizados por
 \(v+L_k\in\Lambda/L_k\cong D/2^kD\). A conjugação por translações

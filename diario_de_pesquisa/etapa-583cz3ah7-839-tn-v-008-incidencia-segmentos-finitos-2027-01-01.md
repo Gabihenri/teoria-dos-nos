@@ -25,3 +25,8 @@ O relatório é por registro de raiz e par de segmentos. Ainda é necessário de
 ## Próxima etapa
 
 AH.840: deduplicar incidências algébricas por ponto e instante, classificar contatos endpoint-endpoint, endpoint-interior e colinearidade persistente, e produzir o grafo global de eventos críticos.
+
+
+## Resultado da CI — 01/01/2027
+
+Workflow `Verify AH.7.839 finite-segment incidence`, run `53192749270`: **success**. O log registra 214 raízes algébricas, zero registros com incidência de extremo em segmento finito e 214 sem incidência finita. Portanto, nenhuma das raízes testadas produziu contato do tipo extremo-em-segmento. Isso não classifica, por si só, interseções interior-interior nem prova exaustividade dos eventos.

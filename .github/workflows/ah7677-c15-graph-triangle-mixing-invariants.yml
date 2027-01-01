@@ -1,0 +1,23 @@
+name: Verify AH.7.677-C15 new graph invariants
+on:
+  push:
+    branches: [main]
+    paths:
+      - "verificadores/ah7677_c15_graph_triangle_mixing_invariants.py"
+      - "verificadores/ah7676_c15_independent_cramer_adjacency_audit.py"
+      - "verificadores/ah7658_c15_geometric_hyperplane_dedup_audit.py"
+      - "verificadores/ah7640_c15_compare_rank4_vertices.py"
+      - ".github/workflows/ah7677-c15-graph-triangle-mixing-invariants.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Recompute certified graphs and analyze triangles and degree mixing
+        run: python verificadores/ah7677_c15_graph_triangle_mixing_invariants.py

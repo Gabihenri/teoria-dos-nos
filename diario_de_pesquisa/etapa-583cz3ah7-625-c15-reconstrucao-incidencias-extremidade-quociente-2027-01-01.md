@@ -1,7 +1,7 @@
 # AH.7.625-C15 — reconstrução de incidências de extremidade no quociente finito
 
 **Data:** 01/01/2027  
-**Estado:** implementação registrada; CI pendente.
+**Estado:** homologada computacionalmente após CI 53073904739 (success), no escopo finito declarado.
 
 ## Questão
 

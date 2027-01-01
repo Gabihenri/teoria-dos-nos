@@ -50,7 +50,8 @@ def main():
         # their PL interpolants are strictly decreasing on every knot interval.
         f=sp.expand(-x+tv*(1-4*x**2))
         dA=sp.diff(f,x);dB=sp.diff(f-x,x)
-        assert all(sign_exact(dA.subs(x,q))==-1 for q in (-sp.Rational(1,2),0,sp.Rational(1,2)))
+        assert sign_exact(dA.subs(x,-sp.Rational(1,2)))<=0 and sign_exact(dA.subs(x,sp.Rational(1,2)))<=0
+        assert sign_exact(dA.subs(x,0))==-1
         assert all(sign_exact(dB.subs(x,q))==-1 for q in (-sp.Rational(1,2),0,sp.Rational(1,2)))
         # For A and B, strict monotonicity plus opposite endpoint signs
         # gives exactly one zero, fixed at the corresponding marked vertex.

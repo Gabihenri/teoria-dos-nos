@@ -1747,3 +1747,9 @@ Assim, a conectividade por arestas 3 é realizada por uma estrela local em ambos
 A CI [53100070476](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/53100070476) certificou conectividade mínima 3 por vértices e por arestas, com um único corte de cada tipo em ambos os grafos. O vértice isolado pelo corte de arestas não pertence ao separador mínimo por vértices; entretanto, o separador coincide exatamente com os três vizinhos desse vértice. A igualdade decorre da inclusão certificada e da cardinalidade 3 de ambos os conjuntos.
 
 O resultado é uma relação combinatória entre cortes dos grafos finitos, sem implicação topológica global. Ver [registro AH.7.686-C15](../diario_de_pesquisa/etapa-583cz3ah7-686-c15-relacao-cortes-vertices-arestas-2027-01-01.md).
+
+## 30.193 — AH.7.687-C15: decomposição induzida pela vizinhança do isolado
+
+A CI [53100415493](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/53100415493) certificou que a remoção do separador (a vizinhança do vértice isolado) produz componentes de tamanhos 1+6 no grafo transportado e 1+19 no padrão. O separador induz uma aresta no primeiro e um triângulo no segundo. As incidências de cada vértice do separador com a componente maior são [6,6,6] no transportado e [10,12,16] no padrão.
+
+Esses dados refinam a estrutura combinatória dos grafos finitos e não constituem conclusão topológica sobre C15. Ver [registro AH.7.687-C15](../diario_de_pesquisa/etapa-583cz3ah7-687-c15-decomposicao-vizinhanca-isolado-2027-01-01.md).

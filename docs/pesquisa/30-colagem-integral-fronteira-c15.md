@@ -2344,3 +2344,24 @@ da colagem original C15 e sem conclusão sobre \(Wh(C_{15})\).
 
 Verificador: `verificadores/ah7743_c15_inner_automorphism_quotient.py`.
 Diário: `diario_de_pesquisa/etapa-583cz3ah7-743-c15-automorfismos-internos-normalizador-2027-01-01.md`.
+
+
+
+### 30.250 — AH.7.744-C15: centro característico e automorfismos induzidos
+
+Como \(Z(N_v)\cong\mathbb Z^2\oplus C_2^2\), seu subgrupo de
+torção \(T\cong C_2^2\) é característico. Também é característico
+o quociente livre \(Z(N_v)/T\cong\mathbb Z^2\). Em uma decomposição
+escolhida, os automorfismos do centro têm forma
+\[
+(z,t)\mapsto(Uz,Fz+Vt),
+\]
+com \(U\in GL(2,\mathbb Z)\), \(V\in GL(2,\mathbb F_2)\) e
+\(F\in M_2(\mathbb F_2)\). Assim \(|GL(2,\mathbb F_2)|=6\)
+e existem 16 escolhas para F. São restrições/descrição de
+\(Aut(Z(N_v))\); não se afirma que todos esses automorfismos
+se estendam ao normalizador. \(Aut(N_v)\) e \(Out(N_v)\)
+permanecem por determinar.
+
+Verificador: `verificadores/ah7744_c15_characteristic_center_automorphisms.py`.
+Diário: `diario_de_pesquisa/etapa-583cz3ah7-744-c15-centro-caracteristico-automorfismos-2027-01-01.md`.

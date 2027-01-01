@@ -46,7 +46,7 @@ Do not upgrade these paragraphs to “complete proofs” without closing this po
 
 ### 3.2 Move I
 
-The phrase “two mirror-image variants” should be checked against the chosen orientation and crossing-sign conventions. The move has the two curl signs; the figure must display a genuine one-crossing curl with one branch explicitly overpassing. The current combined SVG does not meet that standard. A dedicated type-I SVG has since been drafted; its strand pairing and crossing data are still under review.
+The phrase “two mirror-image variants” should be checked against the chosen orientation and crossing-sign conventions. The move has the two curl signs; the figure must display a genuine one-crossing curl with one branch explicitly overpassing. The current combined SVG does not meet that standard. A dedicated type-I SVG exists; its strand pairing and crossing data are still under review.
 
 ### 3.3 Move II
 
@@ -81,7 +81,7 @@ No page numbers have been invented.
 
 ## 6. Release decision
 
-**Not released as a sample.** The translation is a useful working draft, but the chapter still requires:
+**Not released as a sample.** The English draft has also undergone a formatting pass that converted accidental literal `\\n` sequences into paragraph breaks and moved the figure-production plan out of the manuscript body. The translation is a useful working draft, but the chapter still requires:
 1. explicit/cited local isotopy arguments;
 2. replacement Reidemeister figures with complete height data;
 3. bibliographic verification;

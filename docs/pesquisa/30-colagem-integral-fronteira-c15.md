@@ -3567,3 +3567,33 @@ classifiquem as órbitas sem limitar arbitrariamente as entradas
 de U. A cisão integral e Wh(C15) permanecem em aberto.
 
 Diário: diario_de_pesquisa/etapa-583cz3ah7-797-c15-gamma2-secoes-d8-amostra-2027-01-01.md.
+
+### 30.302 — AH.7.797-C15: a busca D8 limitada não é invariante por Gamma(2)
+
+A AH.796 encontrou 32 órbitas sob H em cada um dos modelos
+M2/M3, k=1, usando matrizes integrais U com entradas em [-2,2].
+Nesta etapa, a ação dos quatro geradores padrão de Gamma(2)
+foi calculada sobre essas 32 órbitas.
+
+Em ambos os modelos:
+- -I preserva as 32 órbitas enumeradas;
+- o gerador superior [[1,2],[0,1]] mantém 16 imagens dentro
+  da busca e envia 16 para fora;
+- o gerador inferior [[1,0],[2,1]] envia as 32 imagens para
+  fora da busca;
+- diag(-1,1) preserva as 32 órbitas enumeradas.
+
+CI: run 53139365441 concluído com sucesso. A conclusão não é
+uma classificação da ação total de Gamma(2): a busca limitada
+não é invariante e, portanto, não contém todas as imagens
+necessárias para calcular as órbitas integrais.
+
+A próxima tarefa é parametrizar as soluções integrais para
+levantamentos D8 ou construir um fecho adaptativo sob Gamma(2).
+Até lá, as 32 órbitas da AH.796 são somente órbitas da busca
+finita, não classes globais de seções.
+
+**Escopo:** modelos auxiliares M2/M3, k=1. Não há conclusão
+sobre a colagem topológica original C15 nem sobre Wh(C15).
+
+Diário: diario_de_pesquisa/etapa-583cz3ah7-797-c15-acao-gamma2-secoes-d8-2027-01-01.md.

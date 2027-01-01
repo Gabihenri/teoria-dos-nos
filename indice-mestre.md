@@ -402,3 +402,5 @@
 - **AH.7.691-C15 — Multiplicidade de incidência:** homologada; perfil (0,1,2,3) = [0,0,0,6] no transportado e [0,4,11,4] no padrão; interseções triplas de tamanhos 6 e 4. CI 53103177338 aprovada. [Registro](diario_de_pesquisa/etapa-583cz3ah7-691-c15-multiplicidade-incidencia-separador-2027-01-01.md).
 
 - **AH.7.692-C15 — Grafo bipartido de incidência:** homologada; transportado: 9 vértices, 18 arestas, conexo e sem pontes; padrão: 22 vértices, 38 arestas, conexo e com quatro pontes. CI 53103507727 aprovada. [Registro](diario_de_pesquisa/etapa-583cz3ah7-692-c15-grafo-bipartido-incidencia-2027-01-01.md).
+
+- **AH.7.693-C15 — Classificação das pontes de incidência:** homologada; quatro pontes pendentes no padrão, produzindo componentes [1,1,1,1,18]; nenhuma ponte no transportado. CI 53103810808 aprovada. [Registro](diario_de_pesquisa/etapa-583cz3ah7-693-c15-classificacao-pontes-incidencia-2027-01-01.md).

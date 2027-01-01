@@ -1342,6 +1342,6 @@ Detalhes: [AH.7.565-C15](../../diario_de_pesquisa/etapa-583cz3ah7-565-c15-nucleo
 
 AH.566 fecha a lacuna entre as apresentações de classe dois e a cohomologia: toda extensão central de \(\Gamma_i\) por \(C_2\) produz os parâmetros \((c,b,q)\), e toda tupla que satisfaz as relações auditadas constrói uma extensão. Isomorfismos de extensões sobre a identidade do núcleo e do quociente são exatamente as mudanças de levantamento já descritas pela ação de gauge. Portanto as órbitas são bijetivas a \(H^2(\Gamma_i;\mathbb F_2)\). Como \(M_i\) é \(K(\Gamma_i,1)\), as dimensões independentes de AH.473 são 6, 4 e 4; os números de classes são 64, 16 e 16, iguais às contagens anteriores.
 
-O resultado vale para extensões centrais por \(C_2\) com ação trivial no núcleo. Não se estende automaticamente a outros núcleos e não determina \(\operatorname{Wh}(C_{15})\). A prova estrutural está registrada; a CI AH.566 ainda deve confirmar a enumeração e a concordância independente.
+O resultado vale para extensões centrais por \(C_2\) com ação trivial no núcleo. Não se estende automaticamente a outros núcleos e não determina \(\operatorname{Wh}(C_{15})\). A prova estrutural está registrada e a CI `53063565681` aprovou a enumeração e a concordância independente.
 
 Detalhes: [AH.7.566-C15](../../diario_de_pesquisa/etapa-583cz3ah7-566-c15-extensoes-centrais-cohomologia-2026-12-31.md).

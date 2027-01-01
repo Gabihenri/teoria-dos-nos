@@ -1476,3 +1476,8 @@ A redução módulo dois do Bockstein integral coincide com \(Sq^1\) em grau doi
 \rho_2\circ\beta_2=Sq^1:H^2(M;\mathbb F_2)\to H^3(M;\mathbb F_2).
 \]
 Como \(H^3(M;\mathbb Z)\cong\mathbb Z^2\oplus(\mathbb Z/2)^r\), a redução é injetiva no subgrupo de elementos anulados por 2. Segue que \(\ker\beta_2=\ker Sq^1\). Isso reformula o cálculo das coordenadas do núcleo como o cálculo da matriz de \(Sq^1\) na base AH.567, ainda não realizado. Verificador: \`verificadores/ah7574_c15_bockstein_sq1_identity.py\`. CI pendente.
+
+
+## 30.142. Posto e núcleo de \(Sq^1\) (AH.7.575-C15)
+
+Da identidade \(\rho_2\beta_2=Sq^1\) e da injetividade da redução em \(H^3(M;\mathbb Z)[2]\), obtêm-se postos 2,1,1 e dimensões de núcleo 4,3,3 em M1/M2/M3. A UCT fornece as dimensões de partida 6,4,4. O resultado é dimensional: a matriz de \(Sq^1\) na base AH.567, as coordenadas do núcleo e representantes explícitos da imagem permanecem por calcular. Verificador: \`verificadores/ah7575_c15_sq1_rank_kernel_dimensions.py\`. CI pendente.

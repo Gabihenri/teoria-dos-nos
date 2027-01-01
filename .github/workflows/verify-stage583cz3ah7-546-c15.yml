@@ -1,4 +1,4 @@
-name: Verify AH.7.546-C15 stabilizer lift orbits
+name: Execute AH.7.546-C15 stabilizer lift orbits
 on:
   push:
     branches: [main]

@@ -7,7 +7,6 @@ ambient-isotopy theorem or of a complete parametrized movie.
 """
 from math import isclose
 from pathlib import Path
-import re
 import xml.etree.ElementTree as ET
 
 

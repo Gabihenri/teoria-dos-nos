@@ -97,4 +97,4 @@ Esta conclusão substitui as ressalvas provisórias de AH.529–565 quanto à id
 
 ## Homologação
 
-Pendente da CI específica AH.566. A prova estrutural é independente da CI; a homologação computacional depende da execução do verificador de contagens e da comparação com AH.473.
+**Homologada:** CI `53063565681` (job `164314111946`) concluída com `success` no commit `1d0eb630d4f570534fac2abd7dc7b0052f3a6be9`. O log confirmou 128, 64 e 64 apresentações válidas, quocientadas em 64, 16 e 16 órbitas; as dimensões independentes de (H^2) foram 6, 4 e 4. A prova estrutural da bijeção é dada nas seções 2–4; a CI confirma a enumeração finita e a concordância numérica.

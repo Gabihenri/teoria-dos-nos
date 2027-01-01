@@ -517,3 +517,7 @@ A conectividade por arestas foi certificada como 3 nas duas componentes não tri
 ## Atualização editorial — AH.7.685-C15 (01/01/2027)
 
 A CI [53099422558](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/53099422558) confirmou que, em cada componente não trivial, o corte mínimo único de três arestas coincide com a estrela de um vértice de grau 3. O resultado é combinatório e não determina equivalência topológica. Consulte o [registro AH.7.685-C15](diario_de_pesquisa/etapa-583cz3ah7-685-c15-vizinhanca-vertice-isolado-2027-01-01.md) e a [seção 30.191](docs/pesquisa/30-colagem-integral-fronteira-c15.md).
+
+## Atualização editorial — AH.7.686-C15 (01/01/2027)
+
+A CI [53100070476](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/53100070476) certificou que, nos dois grafos, o separador mínimo único por vértices é exatamente a vizinhança do vértice isolado pelo corte mínimo por arestas. Resultado estritamente combinatório. Consulte o [registro AH.7.686-C15](diario_de_pesquisa/etapa-583cz3ah7-686-c15-relacao-cortes-vertices-arestas-2027-01-01.md) e a [seção 30.192](docs/pesquisa/30-colagem-integral-fronteira-c15.md).

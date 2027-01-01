@@ -8,7 +8,7 @@
 | TN-V-002 | diagramas/unknot-reidemeister-I.svg | 1100×420 | Diagrama mínimo do nó trivial e uma torção removível por RI. | Vetorial existente; revisar cruzamento e sequência do movimento. |
 | TN-V-003 | diagramas/hopf-link.svg | 1100×470 | Enlace de Hopf positivo, duas componentes, dois cruzamentos e linking number +1. | Vetorial existente; descrição desc mistura espanhol e português; revisar orientação e sobre/baixo. |
 | TN-V-004 | diagramas/hopf-group-comparison.svg | 1100×440 | Comparação esquemática de π₁ do complemento de Hopf e unlink de duas componentes. | Vetorial existente; revisar representação visual dos complementos e rótulos algébricos. |
-| TN-V-005 | figuras/base-meridiana-esfera-puncturada.svg | 900×720 | Esquema próprio de base meridiana na esfera com quatro punctures. | Vetorial técnico; pertence ao acervo de pesquisa avançada. Inclusão no Volume I não decidida. |
+| TN-V-005 | figuras/base-meridiana-esfera-puncturada.svg | 900×720 | Esquema próprio de base meridiana na esfera com quatro punctures. | Vetorial técnico; pertence ao acervo de pesquisa avançada. Inclusão no Volume I não decidida. |\n| TN-V-006 | diagramas/reidemeister-I.svg | 1200×520 | Dois estados de um arco: arco simples e arco com uma volta e um cruzamento, indicando ramo horizontal sobre e ramo da volta sob. | Novo SVG dedicado; geometria transversal corrigida no segundo commit; revisão matemática independente ainda pendente. |
 
 Não foram localizados PNG, TIFF, EPS ou PDF de produção entre os arquivos de imagem do repositório. Os SVGs são fontes vetoriais editáveis, mas ainda não estão no formato final exigido pela orientação Springer consultada.
 
@@ -16,7 +16,7 @@ Não foram localizados PNG, TIFF, EPS ou PDF de produção entre os arquivos de 
 
 | Recurso | Situação | Próxima ação |
 |---|---|---|
-| Reidemeister I, II e III | Existe um SVG combinado | Produzir, se necessário, painéis individuais com legendas e texto alternativo. |
+| Reidemeister I | Novo SVG dedicado diagramas/reidemeister-I.svg | Conferir a realização espacial, os dois sinais possíveis de curl e a isotopia relativa à fronteira; criar caption/alt EN/PT finais. |\n| Reidemeister II | Existe apenas no SVG combinado | Produzir figura dedicada com os dois cruzamentos de sinais opostos e ordem de altura coerente. |\n| Reidemeister III | Existe apenas no SVG combinado | Produzir figura dedicada com três cruzamentos e ordem total de altura coerente. |
 | Nó trivial | Existe | Criar sequência visual mais clara entre diagrama com torção e diagrama mínimo, mantendo a informação de cruzamento. |
 | Enlace de Hopf | Existe | Verificar orientação de componentes, sinais dos cruzamentos e linking number; criar versões com componentes identificadas K₁/K₂. |
 | Trevo T(2,3) | Não localizado como arquivo vetorial dedicado | Criar diagrama orientado, com cruzamentos numerados e convenção explícita. |
@@ -60,7 +60,7 @@ Cada figura deve registrar: ID, capítulo, número, título, descrição, alt te
 
 O inventário é inicial e baseado nos arquivos vetoriais localizados. Não afirma que todos os esquemas embutidos nos documentos Markdown foram catalogados. A CI verifica a presença dos arquivos conhecidos e seus metadados SVG básicos; não verifica a correção topológica dos desenhos.
 
-## 7. Auditoria visual específica do diagrama combinado de Reidemeister
+## 8. Auditoria visual específica do diagrama combinado de Reidemeister
 
 O arquivo diagramas/reidemeister-moves.svg existe e contém três painéis, mas a inspeção do SVG-fonte identificou pendências que impedem sua aprovação editorial:
 
@@ -73,3 +73,4 @@ O arquivo diagramas/reidemeister-moves.svg existe e contém três painéis, mas 
 **Decisão editorial:** TN-V-001 é mantido como fonte de trabalho, mas fica marcado como **não aprovado para publicação**. Criar três figuras separadas (RI, RII e RIII), cada uma com dois estados, seta de transformação, arcos sobre/baixo explícitos e alt text bilíngue. A aprovação dependerá de revisão matemática do diagrama, não apenas de inspeção visual.
 
 Esta auditoria não afirma que os movimentos matemáticos estejam incorretos; afirma que o arquivo gráfico atual não documenta com precisão suficiente todos os dados necessários para a produção editorial.
+\\n\\n## 7. Ficha editorial provisória — TN-V-006\\n\\n- **Arquivo:** diagramas/reidemeister-I.svg\\n- **Legenda de trabalho (PT):** Movimento de Reidemeister I: um arco simples e um arco com uma volta que introduz exatamente um cruzamento. O ramo horizontal passa por cima do ramo vertical da volta; a transformação é local e reversível.\\n- **Working caption (EN):** Reidemeister move I: a simple arc and an arc with a curl introducing exactly one crossing. The horizontal branch passes over the vertical branch of the curl; the local move is reversible.\\n- **Alt text (PT):** Dois painéis mostram, à esquerda, um arco simples sem cruzamentos e, à direita, o mesmo arco com uma volta e um cruzamento. No cruzamento, o ramo horizontal é o sobrepassante e o ramo vertical da volta é interrompido para indicar que passa por baixo. Uma seta dupla indica a operação local reversível.\\n- **Alt text (EN):** Two panels show a simple arc with no crossings on the left and the arc with a curl and one crossing on the right. At the crossing, the horizontal branch is the overpass and the vertical loop branch is interrupted to indicate the underpass. A double arrow indicates the reversible local move.\\n- **Autoria/proveniência:** desenho vetorial original para este projeto; confirmar autoria e licença final antes da submissão.\\n- **Resolução/formato:** SVG vetorial; arquivo de produção EPS/PDF ainda não gerado.\\n- **Revisão matemática:** pendente; o desenho esquemático precisa ser cotejado com uma realização espacial e com as duas variantes de sinal do curl.\\n- **Estado:** não aprovado para publicação.\\n

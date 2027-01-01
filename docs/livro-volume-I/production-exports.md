@@ -22,7 +22,7 @@ bash scripts/export_reidemeister_production.sh
 
 O workflow .github/workflows/reidemeister-production-exports.yml instala Inkscape, exporta os seis arquivos, verifica assinaturas PDF/EPS e os publica como artefato do GitHub Actions por 90 dias. Os binários não são mantidos no histórico Git para evitar commits de arquivos gerados; o SVG permanece a fonte versionada.
 
-## Primeira exportação gerada\n\nA execução do workflow **53168250141** concluiu com sucesso. O artefato `volume-i-reidemeister-production-pdf-eps` (ID `18413212777`) contém os seis arquivos PDF/EPS exportados e validados. O artefato fica disponível até **2027-04-01** na página da execução: https://github.com/Gabihenri/teoria-dos-nos/actions/runs/53168250141.\n\n## Estado editorial
+## Primeira exportação gerada\n\nA primeira execução foi substituída após revisão visual do PDF de RI. A execução atualizada **53172942217** concluiu com sucesso, gerando o artefato `volume-i-reidemeister-production-pdf-eps` (ID **18415062483**), com os seis arquivos PDF/EPS regenerados e validados. O PDF de RI foi renderizado e inspecionado; a seta de orientação agora está na extremidade verdadeira do arco. O artefato fica disponível até **2027-04-01** na página da execução: https://github.com/Gabihenri/teoria-dos-nos/actions/runs/53172942217.\n\n## Estado editorial
 
 A exportação técnica não equivale a aprovação editorial. Antes da submissão:
 1. revisar matematicamente os três SVGs e as seis exportações;

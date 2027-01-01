@@ -1,0 +1,17 @@
+name: AH.7.743-C15 inner automorphism quotient
+on:
+  push:
+    paths:
+      - 'verificadores/ah7743_c15_inner_automorphism_quotient.py'
+      - '.github/workflows/ah7743-c15-inner-automorphism-quotient.yml'
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Verify involution and inner quotient invariants
+        run: python verificadores/ah7743_c15_inner_automorphism_quotient.py

@@ -2843,3 +2843,20 @@ O resultado é apenas sobre o módulo finito R.
 
 Diário: `diario_de_pesquisa/etapa-583cz3ah7-767-c15-normalizador-acao-residual-2027-01-01.md`.
 CI: pendente.
+
+### 30.273 — AH.7.768-C15: anel de endomorfismos equivariantes
+
+Para \(R=\mathbf1\oplus V_{nat}\), os dois fatores são simples e
+não isomorfos como módulos de \(S_3\). Portanto os homomorfismos
+cruzados são nulos e
+\[
+\operatorname{End}_{S_3}(R)\cong\mathbb F_2\times\mathbb F_2.
+\]
+Há exatamente quatro idempotentes, correspondentes a zero, identidade
+e às duas projeções canônicas sobre a reta trivial e o plano natural.
+A decomposição em componentes isótipas é, assim, intrinsecamente
+determinada pela ação residual. O verificador enumera todos os
+endomorfismos lineares de R e testa a equivariança e a idempotência.
+
+Diário: `diario_de_pesquisa/etapa-583cz3ah7-768-c15-endomorfismos-projetores-residuais-2027-01-01.md`.
+CI: pendente.

@@ -170,3 +170,8 @@ A próxima etapa deve explorar uma pergunta matemática distinta e não apenas r
 
 - [AH.7.690-C15 — sobreposição par a par das vizinhanças](../diario_de_pesquisa/etapa-583cz3ah7-690-c15-sobreposicao-vizinhancas-separador-2027-01-01.md) — interseções e uniões certificadas por CI.
 - [Capítulo 30, seção 30.196](30-colagem-integral-fronteira-c15.md) — comparação das sobreposições e limites.
+
+## Atualização AH.7.691-C15 — multiplicidade de incidência
+
+- [AH.7.691-C15 — multiplicidade de incidência do separador](../diario_de_pesquisa/etapa-583cz3ah7-691-c15-multiplicidade-incidencia-separador-2027-01-01.md) — perfil de multiplicidade e interseção tripla certificados.
+- [Capítulo 30, seção 30.197](30-colagem-integral-fronteira-c15.md) — resultados e limites de interpretação.

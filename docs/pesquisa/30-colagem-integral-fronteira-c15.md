@@ -1626,3 +1626,8 @@ Para cada classe finita de suportes, o verificador troca a âncora por todos os 
 ## 30.171. Reversão de orientação e normalização do levantamento (AH.7.604-C15)
 
 A parametrização (s_d(x)=\langle x,d\rangle/\langle d,d\rangle) satisfaz (s_{-d}=-s_d); intervalos transformam-se por ([a,b]\mapsto[-b,-a]). A troca da âncora por (p+w), (w\in\mathbb Z^4), cancela na normalização entre o deslocamento de alinhamento e a origem do parâmetro. O verificador compara exatamente as uniões racionais para múltiplas translações e âncoras, além da reflexão por reversão. CI pendente; escopo restrito à enumeração finita.
+
+
+## 30.172. Compatibilidade da equivalência de suportes com reversão (AH.7.605-C15)
+
+Cada segmento orientado é substituído por seu reverso, trocando os extremos, a direção \(d\mapsto-d\) e o intervalo \([a,b]\mapsto[-b,-a]\). O verificador testa que a relação de equivalência módulo translações inteiras permanece inalterada ao reverter qualquer dos dois registros, e compara a relação não orientada com a canônica de AH.595. O escopo é a família finita de AH.583; CI pendente.

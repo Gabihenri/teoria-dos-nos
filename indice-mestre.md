@@ -390,3 +390,5 @@
 - **AH.7.685-C15 — Vizinhança do vértice isolado:** homologada; o único corte mínimo de três arestas coincide com a estrela de um vértice de grau 3 em cada grafo. CI 53099422558 aprovada. [Registro](diario_de_pesquisa/etapa-583cz3ah7-685-c15-vizinhanca-vertice-isolado-2027-01-01.md).
 
 - **AH.7.686-C15 — Relação entre cortes mínimos de vértices e arestas:** homologada; em ambos os grafos, o separador mínimo único por vértices coincide com a vizinhança do vértice isolado pelo corte mínimo por arestas. CI 53100070476 aprovada. [Registro](diario_de_pesquisa/etapa-583cz3ah7-686-c15-relacao-cortes-vertices-arestas-2027-01-01.md).
+
+- **AH.7.687-C15 — Decomposição pela vizinhança do vértice isolado:** homologada; componentes residuais 1+6 e 1+19; separador induz uma aresta e um triângulo, respectivamente; incidências com a componente maior [6,6,6] e [10,12,16]. CI 53100415493 aprovada. [Registro](diario_de_pesquisa/etapa-583cz3ah7-687-c15-decomposicao-vizinhanca-isolado-2027-01-01.md).

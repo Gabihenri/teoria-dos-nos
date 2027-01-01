@@ -25,15 +25,15 @@ O autor confirmou visualmente no site público que a correção de layout deixou
 
 ## 3. Reidemeister III — TN-V-008
 
-A auditoria computacional usa uma aproximação poligonal dos ramos, preenchendo apenas as pequenas lacunas gráficas para recuperar o traço subjacente. As interseções calculadas são:
+A auditoria computacional usa os vértices efetivos dos caminhos lineares do SVG, preenchendo apenas as pequenas lacunas gráficas pelos seus extremos para recuperar o traço subjacente. As coordenadas abaixo são as interseções calculadas dessas poligonais, não pontos arredondados escolhidos a priori. As interseções calculadas são:
 
 | Estado | Par | Ponto aproximado |
 |---|---|---:|
 | Before | A-B | (230,250) |
-| Before | B-C | (340,310) |
+| Before | B-C | (340.299,309.851) |
 | Before | A-C | (450,250) |
 | After | A-C | (1030,370) |
-| After | B-C | (1140,310) |
+| After | B-C | (1139.213,309.882) |
 | After | A-B | (1250,370) |
 
 Em cada estado, cada par de ramos tem exatamente uma interseção transversal. A ordem dos cruzamentos ao longo de cada ramo é invertida:

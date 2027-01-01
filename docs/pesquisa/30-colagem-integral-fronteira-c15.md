@@ -3123,3 +3123,20 @@ são uma obstrução independente a verificar.
 
 Diário: `diario_de_pesquisa/etapa-583cz3ah7-784-c15-preimagens-amalgam-colagem-local-2027-01-01.md`.
 CI: pendente.
+
+### 30.290 — AH.7.785-C15: núcleo cíclico do amalgamado D8 *_V4 D8
+
+Para dois Sylow distintos A,B de S4, com interseção C=V4,
+o mapa natural \(A*_C B\twoheadrightarrow S4\) é sobrejetivo.
+Seu núcleo N é livre de torção por Bass–Serre, pois intersecta
+trivialmente os conjugados dos fatores finitos. A característica
+de Euler é \(1/8+1/8-1/4=0\); como o índice de N é 24,
+\(\chi(N)=0\), e o posto livre é 1. Portanto \(N\cong Z\).
+
+Seções locais coincidentes em V4 descem a uma seção global
+exatamente quando a imagem do gerador de N é a identidade.
+A colagem global tem, assim, uma única relação adicional a
+verificar. Seu valor na extensão integral permanece desconhecido.
+
+Diário: `diario_de_pesquisa/etapa-583cz3ah7-785-c15-nucleo-amalgamado-ciclico-2027-01-01.md`.
+CI: pendente.

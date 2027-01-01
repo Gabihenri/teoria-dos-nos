@@ -92,3 +92,11 @@ A próxima etapa indicada é AH.7.675-C15: recálculo independente dos invariant
 
 - [AH.7.675-C15 — invariantes e imagens sob as 384 isometrias](../diario_de_pesquisa/etapa-583cz3ah7-675-c15-invariantes-grafo-adjacencia-isometrias-2027-01-01.md) — corrige a fronteira e a contagem de arestas da AH.657; os resultados são finitos e não constituem classificação topológica global.
 - [Capítulo 30, seção 30.181](30-colagem-integral-fronteira-c15.md) — síntese dos resultados e das ressalvas.
+
+
+## Atualização AH.7.676-C15 — auditoria independente
+
+- [AH.7.676-C15 — auditoria independente por determinantes de Cramer](../diario_de_pesquisa/etapa-583cz3ah7-676-c15-auditoria-independente-cramer-2027-01-01.md) — reproduz os dois grafos da AH.675, seus histogramas de graus e multiplicidades de testemunhos por método independente, com CI aprovada.
+- [Capítulo 30, seção 30.182](30-colagem-integral-fronteira-c15.md) — síntese e limites do certificado independente.
+
+A próxima etapa deve explorar uma pergunta matemática distinta e não apenas repetir os mesmos invariantes por outra implementação. A classe de torção de Whitehead pertinente a C15 permanece não determinada.

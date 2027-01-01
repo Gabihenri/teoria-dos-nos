@@ -290,3 +290,12 @@ A AH.838 conta 108 instantes algébricos globais distintos entre 214 registros d
 **Limite:** a reconciliação não prova exaustividade do inventário, não acrescenta uma classificação geométrica independente e não demonstra isotopia relativa à fronteira nem isotopia ambiente. A CI AH.845 deve ser aprovada antes da homologação.
 
 Verificador: `verificadores/tn_v_008_event_ledger_reconciliation.py`. Diário: [AH.7.845](../diario_de_pesquisa/etapa-583cz3ah7-845-tn-v-008-reconciliacao-livros-eventos-2027-01-01.md).
+
+
+## 34.24. AH.846 — livro global de eventos simultâneos
+
+A AH.846 agrupa registros de determinantes pela igualdade exata do instante algébrico, preservando a identificação do tipo de par de fios (AB, AC ou BC) e dos segmentos de origem. A etapa distingue a coincidência temporal de registros de uma incidência geométrica: determinante nulo indica alinhamento das retas-suporte, não necessariamente contato entre segmentos finitos. A rotina verifica 214 registros, 108 instantes globais, 106 clusters múltiplos e máximo de dois registros por cluster, em concordância com AH.838.
+
+**Limite:** a consolidação não prova contato ou cruzamento múltiplo, exaustividade da lista de eventos ou isotopia. A classificação de incidência finita continua sendo uma verificação separada. CI AH.846 pendente.
+
+Verificador: `verificadores/tn_v_008_global_simultaneous_event_ledger.py`. Diário: [AH.7.846](../diario_de_pesquisa/etapa-583cz3ah7-846-tn-v-008-livro-global-eventos-simultaneos-2027-01-01.md).

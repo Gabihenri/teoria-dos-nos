@@ -28,3 +28,8 @@ Verificador: `verificadores/tn_v_008_event_synthesis_audit.py`.
 Workflow: `.github/workflows/tn-v-008-event-synthesis.yml`.
 
 **Homologação:** somente após CI concluída com `success`. Até lá, AH.844 permanece pendente.
+
+
+## Resultado homologado da CI — 01/01/2027
+
+Workflow AH.844, run `53193746538`: **success**. A execução recompilou e reexecutou os três verificadores componentes. O log confirmou 214 registros de eventos sem interseção finita, 217 células racionais com um cruzamento próprio por par e zero pares persistentemente colineares. A síntese passou como auditoria de consistência. Não acrescenta prova independente de exaustividade, não classifica novamente os instantes algébricos e não certifica isotopia planar ou ambiente.

@@ -562,3 +562,4 @@
 - **AH.7.756-C15** — apresentações explícitas de `G`: `S4` nos regimes de ordem 24 e `D8` no regime de ordem 8; cisão da extensão total ainda não decidida.
 - **AH.7.757-C15** — fator de extensão calculado em modelo finito de classe 2; defeitos da seção canônica não decidem cisão. CI pendente.
 - **AH.7.758-C15** — critério de cobordo para levantamentos individuais; não decide a existência de seção global. CI pendente.
+- **AH.7.759-C15** — equações de composição e teste de compatibilidade par a par para a seção global; cisão ainda não decidida. CI pendente.

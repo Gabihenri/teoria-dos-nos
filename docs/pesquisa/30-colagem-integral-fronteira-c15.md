@@ -3961,3 +3961,21 @@ significam necessariamente três órbitas. A busca permanece
 delimitada e não decide a cisão integral nem Wh(C15).
 
 Diário: diario_de_pesquisa/etapa-583cz3ah7-810-c15-invariantes-conjuntos-centro-livre-2027-01-01.md.
+
+### 30.316 — AH.7.811-C15: tipos espectrais no centro livre
+
+A classificação exata por determinante e discriminante das
+matrizes (U_r,U_s) nas 1024 seções enumeradas de M2/M3,
+k=1, produziu em ambos os modelos dois padrões:
+512 pares (elíptica, reflexão) e 512 pares
+(reflexão, reflexão). Não apareceram casos parabólicos
+ou hiperbólicos na coleção. CI 53144499659 aprovada,
+com 2048 pares classificados.
+
+A classificação espectral real reduz as três assinaturas
+conjuntas da AH.810 a dois padrões. Ela não é completa
+para conjugação simultânea integral por Γ(2), e não
+classifica as órbitas. A cisão integral continua sem
+decisão; Wh(C15) permanece em aberto.
+
+Diário: diario_de_pesquisa/etapa-583cz3ah7-811-c15-tipos-espectrais-centro-livre-2027-01-01.md.

@@ -21,3 +21,8 @@ O agrupamento não substitui a classificação geométrica dos segmentos, a reco
 ## Próxima etapa
 
 AH.839: combinar os grupos algébricos com os sinais certificados da AH.837 e com os parâmetros exatos de interseção dos segmentos, distinguindo simultaneidade algébrica de incidência geométrica efetiva.
+
+
+## 5. Resultado CI confirmado — 01/01/2027
+
+A CI `53192503364` (run #1) terminou com **success**. Foram agrupados 214 registros de raízes em 108 instantes algébricos distintos; 106 grupos contêm dois registros, e nenhum grupo contém mais de dois. Isso confirma a igualdade algébrica conforme o critério implementado, mas não estabelece incidência geométrica efetiva.

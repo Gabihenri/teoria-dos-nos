@@ -75,7 +75,7 @@ Os seis arquivos existem, mas nenhum deve ser marcado como pronto para submissã
 ### Capítulo 4 — Movimentos de Reidemeister
 
 **Arquivo-fonte:** docs/pesquisa/04-movimentos-reidemeister-modelos-locais.md  
-**Estado:** fonte PT existente; tradução de trabalho EN criada em manuscrito/en/ch04-reidemeister-moves-draft.md. Ainda não é amostra pronta: revisão matemática, bibliográfica, linguística e visual pendente.
+**Estado:** fonte PT existente; tradução de trabalho EN em manuscrito/en/ch04-reidemeister-moves-draft.md. A formatação foi limpa e as notas de produção foram retiradas do corpo do manuscrito. Ainda não é amostra pronta: revisão matemática, bibliográfica, linguística e visual pendente.
 
 **Pontos fortes**
 - Define diagramas regulares e dados de sobre/baixo.
@@ -97,7 +97,7 @@ Os seis arquivos existem, mas nenhum deve ser marcado como pronto para submissã
 ### Capítulo 5 — Nó trivial e enlace de Hopf
 
 **Arquivo-fonte:** docs/pesquisa/05-no-trivial-e-enlace-de-hopf.md  
-**Estado:** existe; candidato a amostra junto ao capítulo 4, após auditoria de convenções.
+**Estado:** fonte PT existente; tradução de trabalho EN criada em manuscrito/en/ch05-unknot-hopf-link-draft.md. Candidato a amostra junto ao capítulo 4, mas ainda não liberado.
 
 **Pontos fortes**
 - Define o unknot e o Hopf positivo.
@@ -107,13 +107,13 @@ Os seis arquivos existem, mas nenhum deve ser marcado como pronto para submissã
 - Declara as convenções de Jones e Alexander e limita o escopo dos verificadores.
 
 **Pendências críticas**
-1. Verificar o sinal do linking number em relação ao desenho SVG e à orientação efetiva das componentes.
+1. Verificar o sinal do linking number em relação ao desenho SVG e à orientação efetiva das componentes. O SVG atual não contém setas de orientação e as lacunas brancas são recobertas pelos traços pretos desenhados em seguida; portanto, não certifica o sinal nem a relação sobre/baixo.
 2. Verificar que o SVG de Hopf representa exatamente o fecho positivo de σ₁² sob a convenção declarada.
 3. Confirmar a convenção de variável e normalização de Jones para Hopf positivo e unlink de duas componentes em uma fonte padrão.
 4. Completar a demonstração celular do módulo de Alexander multivariável e identificar precisamente o anel e a noção de ordem adotados.
 5. Explicar com clareza a diferença entre exterior e complemento aberto ao escrever π₁(S³\\H).
 6. Completar dados bibliográficos de Rolfsen e Adams.
-7. Corrigir o alt text do SVG Hopf para um idioma consistente e descrever orientação/sobrecruzamento.
+7. Corrigir o SVG Hopf: setas de orientação, lacunas de sobre/baixo realmente visíveis, legenda e alt text em idioma consistente.
 8. Verificar se a tabela compara invariantes sob normalizações compatíveis.
 
 **Risco:** moderado. As identidades são plausíveis e internamente coerentes, mas a orientação do desenho e a normalização polinomial precisam de cotejo externo.
@@ -142,7 +142,7 @@ Os seis arquivos existem, mas nenhum deve ser marcado como pronto para submissã
 ## 3. Ordem recomendada de produção
 
 1. **Capítulo 4:** revisão matemática e visual; primeira amostra inglesa.
-2. **Capítulo 5:** revisão de orientação, linking number, Alexander e Jones; segunda amostra inglesa.
+2. **Capítulo 5:** tradução inglesa criada; revisar orientação, linking number, Alexander e Jones, corrigir o SVG Hopf e obter cotejo bibliográfico antes de liberar a segunda amostra.
 3. **Capítulo 1:** converter protocolo em introdução didática e decidir sua posição.
 4. **Capítulo 6:** consolidar como capítulo de síntese dos invariantes.
 5. **Capítulo 3:** revisão especializada da prova suave/PL; só depois preparar versão inglesa.

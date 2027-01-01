@@ -63,6 +63,11 @@ jobs:
           test -s site/diagramas/reidemeister-III.svg
           grep -Fq 'consistent spatial height order A above B above C' site/diagramas/reidemeister-III.svg
           grep -Fq 'triple point occurs only in the intermediate projection' site/diagramas/reidemeister-III.svg
+          grep -Fq 'M120 430 L330 315 M350 305 L440 255 M460 245 L600 165' site/diagramas/reidemeister-III.svg
+          grep -Fq 'M120 250 L450 250 L600 275' site/diagramas/reidemeister-III.svg
+          grep -Fq 'M920 430 L1020 375 M1040 365 L1130 315 M1150 305 L1400 155' site/diagramas/reidemeister-III.svg
+          grep -Fq 'M920 190 L1240 365 M1260 375 L1400 470' site/diagramas/reidemeister-III.svg
+          grep -Fq 'M920 370 L1400 370' site/diagramas/reidemeister-III.svg
           test -s site/livro-volume-I/manuscript-standard/index.html
           test -s site/livro-volume-I/author-decisions/index.html
           test -s site/livro-volume-I/audit-capitulos-01-06/index.html

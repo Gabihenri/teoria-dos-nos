@@ -326,3 +326,12 @@ Verificador: `verificadores/tn_v_008_endpoint_relative_boundary_map.py`. Diário
 
 
 **Resultado AH.848:** CI `53194447272` concluída com sucesso. Os seis extremos marcados foram alinhados; as duas subdivisões de fronteira preservam a ordem cíclica, e os dez triângulos de cada leque têm áreas orientadas positivas. Está certificado um homeomorfismo PL auxiliar do retângulo que estende a correspondência da fronteira. A construção não fornece isotopia dos fios internos nem prova isotopia planar/ambiente.
+
+
+## 34.27. AH.849 — auto-interseções de um mesmo fio na candidata linear
+
+A auditoria entre fios distintos não basta para garantir que cada componente permaneça um arco simples. A AH.849 enumera pares de segmentos não adjacentes pertencentes ao mesmo fio na candidata de interpolação linear com subdivisão comum. Para cada par, constrói os quatro determinantes de orientação exatos e isola os eventos em (0<t<1). Nas células complementares, testa a interseção dos segmentos finitos em amostras racionais.
+
+A CI `53194618353` foi aprovada: 169 pares de segmentos móveis não adjacentes, 34 intervalos distintos de eventos e 67 amostras racionais, sem auto-interseção própria nas amostras. Isso não classifica os instantes algébricos críticos. Logo, não se conclui simplicidade dos fios para todo (t), nem isotopia. O passo seguinte é decidir exatamente a incidência nos eventos algébricos e integrar a conclusão com o certificado entre fios distintos.
+
+Verificador: `verificadores/tn_v_008_self_intersection_event_inventory.py`. Diário: [AH.7.849](../diario_de_pesquisa/etapa-583cz3ah7-849-tn-v-008-inventario-auto-interseccoes-fios-2027-01-01.md).

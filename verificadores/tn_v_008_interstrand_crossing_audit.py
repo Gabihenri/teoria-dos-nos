@@ -136,8 +136,11 @@ def main():
                     signs=tuple(prev.sign_at_root(z,source,root_interval) for z in polys)
                     at_root=strict_cross(signs)
                     if at_root: crossings_at_roots+=1
-                    tests=((signs[0],dot(A,C,D)),(signs[1],dot(B,C,D)),
-                           (signs[2],dot(C,A,B)),(signs[3],dot(D,A,B)))
+                    # Orientation-to-point correspondence:
+                    # orient(C,D,A) tests A on CD; orient(C,D,B) tests B on CD;
+                    # orient(A,B,C) tests C on AB; orient(A,B,D) tests D on AB.
+                    tests=((signs[2],dot(A,C,D)),(signs[3],dot(B,C,D)),
+                           (signs[0],dot(C,A,B)),(signs[1],dot(D,A,B)))
                     hit_labels=[]
                     for label,(orient,dp) in zip(("A_on_CD","B_on_CD","C_on_AB","D_on_AB"),tests):
                         if orient==0 and prev.sign_at_root(dp,source,root_interval)<=0:

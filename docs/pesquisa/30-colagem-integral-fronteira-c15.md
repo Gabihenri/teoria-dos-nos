@@ -1454,3 +1454,16 @@ de modo que \(B_f\) é um cociclo integral normalizado de grau três e represent
 AH.572 constrói seis fórmulas em M1 e quatro em M2/M3, uma para cada vetor da base de \(H^2(-;\mathbb F_2)\). A construção é explícita ao nível de cocadeias globais. Ainda não identifica quais combinações são não nulas ou independentes em \(H^3(-;\mathbb Z)\): isso requer avaliar em ciclos integrais de grau três ou obter um complexo de cadeias com redução Smith/Hermite. Portanto, não se deve confundir a existência de representantes cociclos com uma base da torção de \(H^3\).
 
 Verificador: \`verificadores/ah7572_c15_integral_bockstein_3cocycles.py\`. CI AH.572 pendente.
+
+
+## 30.140. Postos exatos do Bockstein de grau dois (AH.7.573-C15)
+
+A sequência \(0\to\mathbb Z\xrightarrow{2}\mathbb Z\to\mathbb F_2\to0\) fornece
+\[
+H^2(M;\mathbb Z)\to H^2(M;\mathbb F_2)
+\xrightarrow{\beta_2}H^3(M;\mathbb Z)
+\xrightarrow{2}H^3(M;\mathbb Z).
+\]
+Consequentemente, \(\ker\beta_2\) é exatamente a imagem da redução integral, e \(\operatorname{im}\beta_2=H^3(M;\mathbb Z)[2]\). Usando os grupos aditivos estabelecidos em AH.470, obtêm-se os postos (M1/M2/M3): \(\dim H^2(M;\mathbb F_2)=6/4/4\), \(\dim\ker\beta_2=4/3/3\) e \(\dim\operatorname{im}\beta_2=2/1/1\).
+
+Isso fixa o tamanho do núcleo e da imagem, mas não identifica suas coordenadas na base de cociclos AH.567. Tampouco substitui a avaliação em ciclos integrais explícitos. Verificador: \`verificadores/ah7573_c15_degree2_bockstein_uct_ranks.py\`. CI pendente.

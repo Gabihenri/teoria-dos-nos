@@ -129,3 +129,22 @@ O verificador confirma os seis extremos comuns e um cruzamento geométrico por p
 Verificador: verificadores/tn_v_008_common_disk_transport.py.
 
 Diário: [AH.7.833 — transporte PL exato das seis poligonais ao disco-modelo comum](../diario_de_pesquisa/etapa-583cz3ah7-833-tn-v-008-transporte-pl-disco-comum-2027-01-01.md).
+
+
+## 34.11. AH.7.834 — candidata PL de extremos fixos e redução semialgébrica
+
+A AH.7.834 constrói, para cada fio, uma subdivisão racional comum das poligonais Before e After transportadas pela AH.833. Os vértices de cada caminho recebem parâmetros \(k/m\); toma-se a união das duas partições e avaliam-se ambas as poligonais nos mesmos parâmetros.
+
+A candidata de deformação é
+\[
+H_i(t)=(1-t)P_i^-+tP_i^+,\qquad 0\leq t\leq1,
+\]
+com extensão linear entre vértices consecutivos. Os seis extremos permanecem fixos no disco-modelo.
+
+Para cada par de segmentos de fios distintos, os quatro determinantes de orientação relevantes são polinômios racionais de grau no máximo dois em \(t\). A análise de todos os seus zeros reduz a verificação da candidata a um conjunto finito de eventos algébricos.
+
+**Conclusão desta etapa:** foi construída uma candidata explícita com extremos fixos e uma redução semialgébrica exata. Ainda não foi demonstrado que ela seja uma isotopia. A classificação dos eventos, o controle dos intervalos entre raízes e a preservação do padrão de cruzamentos permanecem pendentes. Uma falha da candidata linear não provaria inexistência de outra isotopia.
+
+Verificador: verificadores/tn_v_008_semialgebraic_candidate.py.
+
+Diário: [AH.7.834 — redução semialgébrica da interpolação PL com extremos fixos](../diario_de_pesquisa/etapa-583cz3ah7-834-tn-v-008-reducao-semialgebrica-2027-01-01.md).

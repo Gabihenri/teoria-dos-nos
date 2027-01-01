@@ -1,0 +1,18 @@
+name: AH.7.711-C15 Wiener index distribution
+on:
+  push:
+    branches: [main]
+    paths:
+      - "verificadores/ah7711_c15_wiener_index.py"
+      - ".github/workflows/ah7711-c15-wiener-index.yml"
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify Wiener index distribution
+        run: python verificadores/ah7711_c15_wiener_index.py

@@ -2,7 +2,7 @@
 
 **Data:** 01/01/2027  
 **Escopo:** somente Teoria dos Nós / Livro Volume I.  
-**Estado:** demonstração analítica registrada; verificador atualizado e CI disparada, ainda aguardando resultado no momento da criação deste registro.
+**Estado:** demonstração analítica registrada; verificador atualizado e CI aprovada (run 53180242000).
 
 ## Construção
 
@@ -42,4 +42,4 @@ Como o campo é autônomo, F_t^{-1}=F_{−t}. Isso fornece uma isotopia ambiente
 
 - Capítulo: `docs/pesquisa/33-modelo-espacial-explicito-reidemeister-III.md`.
 - Verificador: `verificadores/reidemeister_III_spatial_isotopy.py`.
-- Workflow: `.github/workflows/reidemeister-iii-spatial-isotopy.yml`.
+- Workflow: `.github/workflows/reidemeister-iii-spatial-isotopy.yml`; CI compactamente suportada **53180242000**, sucesso.

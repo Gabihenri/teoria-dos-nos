@@ -598,3 +598,6 @@ Pesquisa C15: AH.7.703 homologada por CI — grupo de automorfismos bipartição
 
 
 Pesquisa C15: AH.7.704 homologada por CI — o quociente possui exatamente 15 árvores geradoras, pelo cofator laplaciano calculado com Bareiss.
+
+
+Pesquisa C15: AH.7.705 homologada por CI — as 15 árvores geradoras formam 9 órbitas sob o grupo de automorfismos: 3 fixas e 6 pares.

@@ -24,13 +24,13 @@
 <rect x="675" y="85" width="480" height="360" rx="16" class="panel"/>
 <text x="285" y="130" text-anchor="middle" class="heading">Before</text>
 <text x="915" y="130" text-anchor="middle" class="heading">After</text>
-<path class="curve" d="M105 270 C205 270 355 270 465 270" marker-end="url(#end)"/>
+<path class="curve" d="M105 270 C205 270 355 270 465 270"/>
 <text x="285" y="365" text-anchor="middle" class="label">one embedded arc</text>
 <text x="285" y="392" text-anchor="middle" class="small">zero crossings</text>
-<!-- The loop branch is drawn first and interrupted at the crossing. -->
+<!-- One continuous immersed arc; the underpassing branch is interrupted at the crossing. -->
 <path class="curve" d="M735 330 C820 330 875 295 915 270 C955 245 970 170 900 150 C820 130 820 215 875 240 C895 250 895 250 915 270 C955 310 1005 330 1095 330"/>
 <path class="gap" d="M900 255 L930 285"/>
-<!-- Horizontal branch is the overpassing branch at the unique crossing. -->
+<!-- The first diagonal branch is overpassing at the unique crossing. -->
 <path class="curve" d="M735 330 C820 330 875 295 915 270 C955 245 970 170 900 150" marker-end="url(#end)"/>
 <text x="915" y="415" text-anchor="middle" class="label">one continuous arc, one self-crossing</text>
 <path class="arrow" d="M545 255 L650 255" marker-end="url(#arrow)"/>

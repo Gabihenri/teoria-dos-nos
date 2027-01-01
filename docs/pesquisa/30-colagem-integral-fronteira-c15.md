@@ -1571,3 +1571,8 @@ Comparam-se pares de germes com mesma classe-base e mesma direção, após alinh
 ## 30.160. Suportes afins e relações entre intervalos (AH.7.593-C15)
 
 Os segmentos no cubo fundamental são agrupados por suporte de reta levantada, descrito por direção inteira primitiva e intercepto racional. Seus intervalos são comparados por igualdade, inclusão, sobreposição parcial, contato ou disjunção. O teste não identifica retas apenas transladadas por \(\mathbb Z^4\), nem classifica globalmente as arestas do toro. CI pendente.
+
+
+## 30.161. Equivalência de suportes por translações inteiras (AH.7.594-C15)
+
+Para pares de segmentos com a mesma direção primitiva, procura-se uma translação inteira que alinhe os suportes levantados. A busca reduz a ambiguidade paralela módulo a direção primitiva e compara os intervalos após o deslocamento parametrizado correto. O teste ainda é pareado; não consolida classes transitivas nem arestas maximais. CI pendente.

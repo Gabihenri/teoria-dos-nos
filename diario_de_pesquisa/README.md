@@ -1343,3 +1343,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [AH.7.546-C15 — órbitas dos estabilizadores](etapa-583cz3ah7-546-c15-orbitas-estabilizadores-mudancas-levantamento-2026-12-31.md) — invariância dos subconjuntos sob as 16 mudanças de levantamento.
 
 - [AH.7.547-C15 — padrões de subgrupos realizados](etapa-583cz3ah7-547-c15-padroes-subgrupos-realizados-2026-12-31.md) — auditoria de padrões por modelo e tupla admissível.
+
+- [AH.7.548-C15 — auditoria integrada dos núcleos e estabilizadores](etapa-583cz3ah7-548-c15-auditoria-integrada-nucleos-estabilizadores-2026-12-31.md) — verificação cruzada AH.542–AH.547.

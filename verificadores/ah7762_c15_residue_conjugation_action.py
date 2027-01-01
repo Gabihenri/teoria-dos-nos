@@ -128,7 +128,7 @@ def main():
    # The induced S3 action on a complement is faithful, hence the natural
    # two-dimensional F2 representation (S3 ~= GL(2,F2)).
    H=complements[0]
-   restricted={tuple(sorted(perm[x] for x in sorted(H))) for perm in image}
+   restricted={tuple(sorted(H).index(perm[x]) for x in sorted(H)) for perm in image}
    assert len(restricted)==6
    print(f"{name}, k={k}: |G|=24; image S3; kernel V4; "
          f"orbits={sorted(orbit_sizes)}; fixed subspace dim=1; "

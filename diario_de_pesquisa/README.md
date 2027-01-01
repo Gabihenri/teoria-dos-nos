@@ -1349,3 +1349,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [AH.7.549-C15 — invariância por mudança de base do núcleo](etapa-583cz3ah7-549-c15-invariancia-base-nucleo-2026-12-31.md) — teste de reparametrização integral.
 
 - [AH.7.550-C15 — equivalência integral entre os modelos](etapa-583cz3ah7-550-c15-equivalencia-integral-modelos-2026-12-31.md) — invariantes e intertwiners de (H,a).
+
+- [AH.7.551-C15 — obstrução de equivalência integral módulo 2](etapa-583cz3ah7-551-c15-obstrucao-equivalencia-integral-mod2-2026-12-31.md) — comparação exata dos sistemas de intertwiners sobre F2.

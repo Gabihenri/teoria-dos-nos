@@ -520,7 +520,7 @@
 - **AH.7.738-C15** — subgrupos abelianos maximais dos quocientes \(Q_k\): exatamente \(1+2^{2k}\), todos normais e auto-centralizadores. CI `53124457420` aprovada.
 
 
-- **AH.7.739-C15** — interseções dos maximais abelianos e quociente central: \(Q_k/Z\cong C_{2^k}^2\times C_2\); maximais distintos intersectam-se exatamente em \(Z\). CI dedicada pendente.
+- **AH.7.739-C15** — interseções dos maximais abelianos e quociente central: \(Q_k/Z\cong C_{2^k}^2\times C_2\); maximais distintos intersectam-se exatamente em \(Z\). CI `53124538108` aprovada.
 
 
 - **Errata AH.738–739:** corrigida a inclusão indevida \(D\subseteq L_k\) para todo k. O quociente central é generalizado diedral \(\operatorname{Dih}(C_{2^k}^2)\); os \(B_v\) só são normais para k=1. Contagem e interseções dos maximais permanecem válidas. Verificadores corrigidos, CI pendente.

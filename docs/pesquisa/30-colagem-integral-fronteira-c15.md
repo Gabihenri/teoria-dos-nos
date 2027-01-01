@@ -2951,3 +2951,20 @@ implica cisão da extensão integral original.
 
 Diário: `diario_de_pesquisa/etapa-583cz3ah7-773-c15-cohomologia-s3-modulo-natural-2027-01-01.md`.
 CI: pendente.
+
+### 30.279 — AH.7.774-C15: cohomologia do módulo residual completo
+
+Para \(R=L\oplus V_{nat}\), a AH.773 dá
+\(H^n(S_3,V_{nat})=0\). O fator trivial L≅F2 satisfaz
+\(H^n(S_3,F_2)\cong H^n(C_2,F_2)\cong F_2\), usando
+\(S_3=C_3\rtimes C_2\) e a invertibilidade de 3 em F2.
+Logo
+\[
+H^n(S_3,R)\cong F_2\quad(n\ge0).
+\]
+Em particular, H1 e H2 são unidimensionais e provêm exclusivamente
+da reta trivial; o plano natural é cohomologicamente acíclico.
+O cálculo continua restrito ao módulo residual finito.
+
+Diário: `diario_de_pesquisa/etapa-583cz3ah7-774-c15-cohomologia-modulo-residual-completo-2027-01-01.md`.
+CI: pendente.

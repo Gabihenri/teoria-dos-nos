@@ -1,0 +1,23 @@
+name: Run AH.7.558-C15 stabilizer transport
+on:
+  push:
+    branches: [main]
+    paths:
+      - "verificadores/ah7558_c15_stabilizer_transport_m2_m3.py"
+      - "verificadores/ah7553_c15_transport_central_parameters_m2_m3.py"
+      - "verificadores/ah7544_c15_stabilizer_subgroups.py"
+      - ".github/workflows/verify-stage583cz3ah7-558-c15.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  transport:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - run: python -m pip install sympy
+      - name: Verify stabilizer transport
+        run: python verificadores/ah7558_c15_stabilizer_transport_m2_m3.py

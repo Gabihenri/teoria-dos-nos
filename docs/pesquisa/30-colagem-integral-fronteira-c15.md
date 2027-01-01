@@ -4088,3 +4088,30 @@ enumerados em M2/M3, k=1. Não classifica todas as órbitas,
 não decide a cisão integral e não determina Wh(C15).
 
 Diário: diario_de_pesquisa/etapa-583cz3ah7-816-c15-niveis-congruencia-superiores-gamma2-2027-01-01.md.
+
+### 30.322 — AH.7.817-C15: conjugação integral na coleção finita
+
+Foram enumeradas 244 matrizes X∈GL(2,Z), com entradas
+em [-8,8] e X≡I (mod 2), e testada a conjugação
+simultânea exata dos pares (A,B). Em M2 e M3, os 16
+pares distintos se agrupam em quatro componentes de
+quatro elementos; cada conexão dentro de um componente
+tem testemunha integral explícita X.
+
+A AH.815 corrigida distingue os quatro blocos por órbitas
+modulares distintas módulo 4. Portanto, os quatro pares
+de cada bloco são integralmente conjugados entre si,
+enquanto pares de blocos diferentes não podem ser
+conjugados por Γ(2). A coleção finita tem exatamente
+quatro órbitas integrais em cada modelo.
+
+CI 53147648524 aprovada. O limite da busca de entradas
+[-8,8] não é usado para provar não conjugação entre
+blocos; essa separação vem do invariante módulo 4.
+
+**Limite:** classificação exata apenas dos 16 pares
+distintos enumerados em M2/M3, k=1. Não classifica todas
+as seções, todos os níveis ou Aut(N_v), não decide a
+cisão integral e não determina Wh(C15).
+
+Diário: diario_de_pesquisa/etapa-583cz3ah7-817-c15-conjugacao-integral-limitada-gamma2-2027-01-01.md.

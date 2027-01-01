@@ -386,3 +386,10 @@ A contagem estrita por pares de segmentos nos extremos foi A–B: 1→1, A–C: 
 A correspondência entre determinantes e extremos usada na rotina de incidência foi corrigida; a AH.851 foi reexecutada com sucesso na CI `53195883348`, mantendo seus 59 eventos sem contatos extremo-segmento. Essa correção não elimina a pendência inter-fios da AH.854.
 
 Próxima tarefa: agrupar eventos algébricos simultâneos e reconstruir, para cada par de fios, os pontos de interseção geométricos únicos em (t=0,1) e nos instantes críticos. Só então será possível distinguir passagem por vértice de alteração real da configuração.
+
+
+## 34.33. AH.855 — cruzamentos geométricos nos extremos
+
+A CI `53196100980` homologou o censo geométrico exato nos dois diagramas extremos. Para cada par A–B, A–C e B–C, foi encontrado exatamente um ponto de interseção geométrico único. No diagrama inicial, o cruzamento A–C coincide com um vértice PL e é representado por dois pares de segmentos adjacentes; contar apenas interseções próprias de interiores de segmentos o omite. Assim, a diferença A–C = 0→1 registrada na auditoria AH.854 era um artefato da unidade de contagem nos extremos, não evidência de mudança no número geométrico de cruzamentos.
+
+A AH.855 não classifica todos os instantes intermediários. A AH.854 permanece não homologada até que as incidências simultâneas sejam agrupadas por ponto geométrico algébrico e se demonstre que os cruzamentos são apenas transferidos entre segmentos representantes. Alturas (over/under), colisões espaciais e extensão ambiente também continuam por verificar.

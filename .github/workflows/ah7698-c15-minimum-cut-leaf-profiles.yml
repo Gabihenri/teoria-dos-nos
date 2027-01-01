@@ -1,0 +1,22 @@
+name: AH.7.698-C15 leaf profiles of minimum cuts
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'verificadores/ah7698_c15_minimum_cut_leaf_profiles.py'
+      - 'verificadores/ah7676_c15_independent_cramer_adjacency_audit.py'
+      - 'verificadores/ah7658_c15_geometric_hyperplane_dedup_audit.py'
+      - '.github/workflows/ah7698-c15-minimum-cut-leaf-profiles.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Verify minimum-cut leaf profiles
+        run: python verificadores/ah7698_c15_minimum_cut_leaf_profiles.py

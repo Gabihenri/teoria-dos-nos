@@ -26,3 +26,8 @@ A deduplicação é por par de segmentos e instante, não uma prova de exaustivi
 ## Próxima etapa
 
 AH.843: análise unidimensional exata dos intervalos de colinearidade persistente, com projeções racionais e partição por eventos de coincidência/ordem dos extremos.
+
+
+## Estado da CI — 01/01/2027
+
+Workflow `Verify AH.7.842 deduplicated finite-segment events`, run `53193236660`: **em execução** na última consulta. Nenhum resultado numérico da AH.842 está homologado ainda.

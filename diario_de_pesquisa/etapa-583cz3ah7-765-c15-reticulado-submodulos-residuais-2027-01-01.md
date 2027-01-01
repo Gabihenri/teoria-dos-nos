@@ -1,7 +1,7 @@
 # AH.7.765-C15 — reticulado de submódulos invariantes
 
 **Data:** 2027-01-01  
-**Estado:** verificador reforçado; CI pendente.
+**Estado:** homologada por CI dedicada (run `53127794025`; job `verify` e etapa `Verify residual module decomposition` concluídos com sucesso).
 
 A partir da decomposição \(R\cong\mathbf1\oplus V_{nat}\) da AH.764,
 a etapa enumera todos os subgrupos aditivos de R que são invariantes

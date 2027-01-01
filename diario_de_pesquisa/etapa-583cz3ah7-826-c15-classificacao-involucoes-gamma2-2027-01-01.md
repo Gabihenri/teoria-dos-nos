@@ -1,62 +1,55 @@
 # AH.7.826-C15 — classificação das involuções integrais de Γ(2)
 
 **Data:** 2027-01-01  
-**Estado:** verificador e workflow criados; CI pendente.
+**Estado:** homologada por CI dedicada; run 53153712735, job 164598485320, etapa Verify Gamma(2) involution classification.
 
 ## Enunciado
 
-Classificar as matrizes X∈GL(2,Z) que satisfazem
-X²=I e X≡I (mod 2), pois elas parametrizam o bloco livre
-da relação D8 por X=U_s U_r.
+Classificar X∈GL(2,Z) com X²=I e X≡I (mod 2),
+pois tais matrizes surgem como X=U_s U_r⁻¹ nas relações D8.
 
 ## Prova
 
-Se X≠±I, seus autoespaços racionais para +1 e −1 são
-retas distintas. Escolha vetores primitivos p,q∈Z² nesses
-autoespaços e ponha P=(p q), d=det(P)≠0. Então
-X=P diag(1,−1) P⁻¹ e
+Se X≠±I, os autoespaços racionais de autovalores +1 e −1
+são retas distintas. Escolha vetores primitivos p,q∈Z²
+nessas retas e ponha P=(p q), d=det(P)≠0. Então
+X=P diag(1,−1)P⁻¹ e
 \[
-X-I=-2q\ell,\qquad
-\ell(v)=\frac{\det(p,v)}{d}.
+X-I=-2q\ell,\qquad \ell(v)=\frac{\det(p,v)}{d}.
 \]
-Como X≡I (mod 2), a matriz qℓ tem entradas inteiras.
-Como q é primitivo, os coeficientes de ℓ são inteiros.
-Como p é primitivo, gcd(p₁,p₂)=1; logo d divide ambos
-p₁ e p₂ e necessariamente |d|=1. Assim P∈GL(2,Z).
+Como X≡I (mod 2), qℓ tem entradas inteiras. Como q é
+primitivo, ℓ tem coeficientes inteiros. Como p é primitivo,
+gcd(p₁,p₂)=1; portanto d divide p₁ e p₂, logo |d|=1.
+Assim P∈GL(2,Z).
 
-Reciprocamente, para qualquer P∈GL(2,Z),
-X=P diag(1,−1)P⁻¹ é uma involução integral e
-X≡I (mod 2).
+Reciprocamente, todo P∈GL(2,Z) produz
+X=P diag(1,−1)P⁻¹∈Γ(2).
 
 ## Classes de conjugação
 
-Duas reflexões X(P₁),X(P₂) são conjugadas por Γ(2)
-se e somente se P₂P₁⁻¹≡I (mod 2), isto é,
-P₁≡P₂ (mod 2), pois o centralizador de
-diag(1,−1) em GL(2,Z) é formado pelas matrizes diagonais
-com entradas ±1, todas congruentes à identidade módulo 2.
-Portanto as classes de conjugação Γ(2) das reflexões
-não centrais são parametrizadas por GL(2,F₂), de ordem 6.
+X(P₁) e X(P₂) são conjugadas por Γ(2) se e somente se
+P₁≡P₂ (mod 2): a necessidade segue porque o centralizador
+de diag(1,−1) em GL(2,Z) é diagonal com entradas ±1,
+congruente à identidade módulo 2; a suficiência usa
+G=P₂P₁⁻¹∈Γ(2).
 
-Além delas existem as duas involuções centrais I e −I,
-cada uma formando sua própria classe. Assim, Γ(2) contém
-exatamente oito classes de conjugação de involuções:
-seis reflexões e duas centrais.
+Logo as reflexões não centrais têm exatamente seis classes,
+indexadas por GL(2,F₂). Além delas, I e −I são as duas
+involuções centrais. Portanto há exatamente oito classes
+de conjugação de involuções em Γ(2).
 
-## Verificação computacional
+## Verificação
 
-O verificador constrói seis representantes, comprova que
-suas reduções são os seis elementos de GL(2,F₂), e examina
-todas as involuções não centrais em uma caixa de entradas
-[-20,20], recuperando uma base própria unimodular.
+CI construiu seis representantes integrais, comprovou que
+suas reduções percorrem GL(2,F₂), e examinou 186 involuções
+não centrais com entradas em [-20,20]. Todas admitiram
+base própria unimodular, em concordância com a prova.
 
 ## Limites
 
-A classificação reduz a família de blocos livres U_sU_r
-a seis classes não centrais sob conjugação simultânea Γ(2),
-mais I e −I. Ainda é necessário estudar como as condições
-dos twists centrais se transformam entre essas classes e
-se cada classe admite uma seção D8 completa. Não classifica
-todas as seções de Aut(N_v), nem identifica os modelos
-auxiliares com a colagem topológica original C15, nem
-determina Wh(C15).
+A classificação reduz a família de blocos X a seis classes
+não centrais sob conjugação por Γ(2), mais I e −I. Ainda é
+necessário acompanhar as condições dos twists centrais e
+as relações completas D8 em cada classe. Não classifica
+todas as seções de Aut(N_v), não identifica os modelos
+auxiliares com a colagem original C15 e não determina Wh(C15).

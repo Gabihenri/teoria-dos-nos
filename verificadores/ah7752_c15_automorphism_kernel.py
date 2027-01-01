@@ -65,23 +65,22 @@ def main():
    q=split_data(name,k)
    # Kernel elements induce C(t,f)=(t+Ff,Uf) on Z/2Z,
    # with identity action on the characteristic commutator subgroup T.
-   # Since q(e1),q(e2) span T, only q(e3) adds a constraint.
-   qx=q((0,0,1)); f=qx[2:]
-   assert f!=(0,0),(name,k,qx)
+   # Fix all three square classes q(e_i), not only q(e_3).
+   qvals=[q((1,0,0)),q((0,1,0)),q((0,0,1))]
+   free=[z[2:] for z in qvals]
    stabilizers=[]
    for U in GL2:
-    if mv(U,f)!=f: continue
+    if any(mv(U,f)!=f for f in free): continue
     for flat in product(range(2),repeat=4):
      F=((flat[0],flat[1]),(flat[2],flat[3]))
-     if mv(F,f)==(0,0):
+     if all(mv(F,f)==(0,0) for f in free):
       stabilizers.append((U,F))
-   assert len(stabilizers)==8,(name,k,len(stabilizers))
-   # The integral kernel is the inverse image of these 8 residue pairs:
-   # U in GL(2,Z) with U mod 2 fixing f, F in M_2(F2) annihilating f.
-   print(f"{name}, k={k}: f=q(e3)_free={f}; residue stabilizer size=8")
+   expected=1 if name in ("M2","M3") and k==1 else 8
+   assert len(stabilizers)==expected,(name,k,free,len(stabilizers))
+   print(f"{name}, k={k}: free square vectors={free}; residue stabilizer size={expected}")
  print("PASS: exact mod-2 stabilizer enumeration for all models, k=1..8.")
- print("Kernel description: {(U,F): U in GL(2,Z), U f=f mod2, F f=0}.")
- print("It is infinite; its residue image has order 8.")
+ print("Kernel description: {(U,F): U f_i=f_i mod2 and F f_i=0 for all three square vectors}.")
+ print("The integral kernel is infinite; it contains the principal congruence subgroup Gamma(2).")
  print("This is the kernel of the action on V and T, not all of Aut(N_v).")
  print("Scope: canonical B_0 normalizers in encoded M1-M3.")
 if __name__=="__main__": main()

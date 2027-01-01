@@ -1,0 +1,17 @@
+name: Verify AH.7.644 exact multiplicity-gap distribution
+on:
+  push:
+    paths:
+      - "verificadores/ah7644_c15_multiplicity_gap_by_boundary.py"
+      - ".github/workflows/ah7644-c15-multiplicity-gap-by-boundary.yml"
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Compute exact multiplicity gaps by boundary stratum
+        run: python verificadores/ah7644_c15_multiplicity_gap_by_boundary.py

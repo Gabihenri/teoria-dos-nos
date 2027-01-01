@@ -1,7 +1,7 @@
 # AH.7.627-C15 — classificação de candidatos locais de continuação
 
 **Data:** 01/01/2027  
-**Estado:** implementação registrada; CI pendente.
+**Estado:** homologada computacionalmente após CI 53074079215 (success), no escopo finito declarado.
 
 ## Questão
 

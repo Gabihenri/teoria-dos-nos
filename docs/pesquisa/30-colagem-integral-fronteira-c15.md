@@ -1916,3 +1916,7 @@ A involução atua nas 15 árvores geradoras com nove órbitas: três unitárias
 ### 30.228 — AH.7.722-C15: subgrafo das arestas de carga máxima
 
 O subgrafo formado pelas arestas de carga geodésica máxima tem duas formas nas 15 árvores: uma aresta isolada (2 vértices, 1 aresta, graus (1,1)) em nove árvores; ou um caminho de comprimento 2 (3 vértices, 2 arestas, graus (1,1,2)) em seis. Ambos são conexos e acíclicos. No primeiro caso, os dois extremos são vértices maximizadores; no segundo, o vértice central é o único maximizador. A soma das incidências máximas é sempre 2. CI 53117893364 aprovada.
+
+### 30.229 — AH.7.723-C15: simetrias internas dos subgrafos maximizadores
+
+Em todas as nove órbitas globais, o subgrafo de arestas máximas, com vértices máximos marcados, tem grupo de automorfismos de ordem 2. Quatro órbitas duplas correspondem a K2 com cargas máximas (9,6); uma órbita unitária a K2 com (9,7); e quatro órbitas (duas unitárias e duas duplas) a P3 com (8,8). Em K2, a involução interna troca os extremos marcados; em P3, troca as folhas e fixa o centro marcado. Em termos de árvores: oito K2 (9,6), uma K2 (9,7) e seis P3 (8,8). CI 53118134417 aprovada.

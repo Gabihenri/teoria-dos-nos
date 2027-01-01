@@ -1,7 +1,7 @@
 # AH.7.771-C15 — homomorfismos equivariantes V4 → R
 
 **Data:** 2027-01-01  
-**Estado:** verificador ampliado; CI pendente.
+**Estado:** homologada por CI dedicada (run `53128966689`; job `verify`, etapa `Verify equivariant maps V4 to R`, sucesso).
 
 Nos casos não triviais, o núcleo da ação residual é \(V_4\triangleleft
 S_4\), e o quociente atua por \(S_3\). A etapa considera V4 como

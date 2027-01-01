@@ -46,8 +46,6 @@ def make_lift(q,A,C):
  def h(u):
   out=(0,0,0,0)
   for i in range(3):
-   if u[i]: out=xor(out,C(q(tuple(int(r==i) for r in range(3)))))
-  for i in range(3):
    for j in range(i+1,3):
     if u[i] and u[j]: out=xor(out,delta(tuple(int(r==i) for r in range(3)),tuple(int(r==j) for r in range(3))))
   return out

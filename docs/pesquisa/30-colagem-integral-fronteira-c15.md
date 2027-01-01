@@ -1566,3 +1566,8 @@ Após alinhar por translação inteira dois germes opostos, os intervalos unilat
 ## 30.159. Auditoria de sobreposição na mesma direção (AH.7.592-C15)
 
 Comparam-se pares de germes com mesma classe-base e mesma direção, após alinhamento por translação inteira. Os intervalos \\(0,L\\) e \\(0,M\\) são classificados por igualdade ou inclusão. Isso identifica candidatos a sobreposição local, mas não prova identidade global de segmentos nem autoriza deduplicação. CI pendente.
+
+
+## 30.160. Suportes afins e relações entre intervalos (AH.7.593-C15)
+
+Os segmentos no cubo fundamental são agrupados por suporte de reta levantada, descrito por direção inteira primitiva e intercepto racional. Seus intervalos são comparados por igualdade, inclusão, sobreposição parcial, contato ou disjunção. O teste não identifica retas apenas transladadas por \(\mathbb Z^4\), nem classifica globalmente as arestas do toro. CI pendente.

@@ -9,6 +9,7 @@ on:
 permissions:
   contents: read
 jobs:
+  # Re-run after exact denominator cancellation fix.
   verify:
     runs-on: ubuntu-latest
     steps:

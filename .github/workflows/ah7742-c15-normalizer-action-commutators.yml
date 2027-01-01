@@ -1,0 +1,17 @@
+name: AH.7.742-C15 normalizer action and commutators
+on:
+  push:
+    paths:
+      - 'verificadores/ah7742_c15_normalizer_action_commutators.py'
+      - '.github/workflows/ah7742-c15-normalizer-action-commutators.yml'
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Verify normalizer action and commutator layers
+        run: python verificadores/ah7742_c15_normalizer_action_commutators.py

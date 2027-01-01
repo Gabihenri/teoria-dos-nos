@@ -3105,7 +3105,7 @@ de uma ação global única. Isso não determina os cociclos da
 extensão não abeliana com núcleo C0.
 
 Diário: `diario_de_pesquisa/etapa-583cz3ah7-783-c15-compatibilidade-conjugacao-v4-comum-2027-01-01.md`.
-CI: pendente.
+CI: run `53131631733` concluído com sucesso (job `verify`, etapa `Verify Bass-Serre six-cycle`).
 
 ### 30.289 — AH.7.784-C15: pré-imagens e obstrução de colagem amalgamada
 

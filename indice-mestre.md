@@ -220,3 +220,5 @@
 - [Etapa AH.7.568-C15 — pareamento global de \(H^2\), bases de extensão e coordenadas UCT/Bockstein — 01/01/2027](diario_de_pesquisa/etapa-583cz3ah7-568-c15-pareamento-global-h2-uct-bockstein-2027-01-01.md) — ciclos bar geram \(H_2(-;\mathbb F_2)\) por pareamento de posto completo; identifica \(x_1\smile x_2\) e \(Sq^1\) na base AH.567; corrige a rede-norma de AH.471. Homologada por CI `53065195684`.
 
 - [Etapa AH.7.569-C15 — tabela completa do produto cup módulo dois em grau (1,1) — 01/01/2027](diario_de_pesquisa/etapa-583cz3ah7-569-c15-tabela-completa-cup-mod2-2027-01-01.md) — determina todas as entradas das tabelas de multiplicação; em M1 \(u_1u_2=[c_{01}]\ne0\), imagem cup de dimensão 6; em M2/M3 imagem de dimensão 2. homologada por CI `53065582941`.
+
+- [Etapa AH.7.570-C15 — normalização integral da forma de interseção livre — 01/01/2027](diario_de_pesquisa/etapa-583cz3ah7-570-c15-forma-intersecao-hiperbolica-2027-01-01.md) — prova que a forma livre é isométrica à forma hiperbólica \(U\) nos três modelos, usando spin e Wu; CI pendente.

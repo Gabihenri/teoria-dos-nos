@@ -167,3 +167,17 @@ Como (f_2=2f_1), a ordem dos eventos é (x_{AC}<x_{BC}<0) para (t<0), e (0<x_{BC
 CI AH.868 (`53199919302`): **success**. O certificado cobre todo o intervalo por monotonicidade e limites, não por amostragem finita. A transformação ambiente da AH.867 permanece relativa aos seis extremos e tem jacobiano 1.
 
 **Limite:** resultado estabelecido para a família corrigida. A identificação dessa família com o SVG TN-V-008 e com a candidata PL da AH.858 continua em aberto.
+
+
+## 33.14. AH.869 — sinais orientados dos cruzamentos
+
+A AH.869 complementa a correspondência combinatória da AH.859 com os sinais orientados dos cruzamentos. Orientando cada fio do extremo marcado esquerdo para o direito e fixando a ordem dos pares AB, AC e BC, calcula-se o sinal de (\det(v_a,v_b)) a partir dos vetores tangentes projetados.
+
+Nos dois painéis, SVG e forma normal corrigida têm os mesmos sinais:
+- AB: (+1);
+- AC: (-1);
+- BC: (-1).
+
+A auditoria dos caminhos poligonais testa os germes de entrada e saída nos cruzamentos que caem em vértices e exige que o sinal seja não nulo e independente da escolha do segmento incidente. A hierarquia de alturas também coincide: A>B>C. CI AH.869 (`53200252729`): **success**.
+
+Com AH.859 (ordem dos eventos e sobrepassagem) e AH.868 (ordem durante todo o movimento da forma normal corrigida), a AH.869 estabelece concordância combinatória orientada dos dois diagramas extremos. **Não** constrói uma conjugação ambiente ponto a ponto nem uma isotopia entre o SVG e a família corrigida. A ponte geométrica continua sendo uma questão separada.

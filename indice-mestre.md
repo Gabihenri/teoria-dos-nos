@@ -448,3 +448,5 @@
 
 
 - **AH.7.708-C15** — diâmetros das 15 árvores geradoras: 1 com diâmetro 3, 6 com diâmetro 4 e 8 com diâmetro 5; centros de tamanho 1 em 6 árvores e 2 em 9. CI 53112416491 aprovada. Diário: `diario_de_pesquisa/etapa-583cz3ah7-708-c15-diametro-centro-arvores-geradoras-2027-01-01.md`.
+
+- **AH.7.709-C15** — distâncias entre pares nas 15 árvores geradoras: histograma agregado (75, 68, 52, 22, 8) para distâncias 1 a 5; três perfis de árvore, com multiplicidades 8, 6 e 1. CI 53113081738 aprovada. Diário: `diario_de_pesquisa/etapa-583cz3ah7-709-c15-distancias-pares-arvores-geradoras-2027-01-01.md`.

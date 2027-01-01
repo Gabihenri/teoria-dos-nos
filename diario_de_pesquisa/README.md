@@ -1460,3 +1460,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa AH.7.606-C15 — separação entre suportes, segmentos e componentes de intervalos — 01/01/2027](etapa-583cz3ah7-606-c15-suportes-segmentos-componentes-intervalos-2027-01-01.md) — identidade não orientada com deslocamento levantado.
 
 - [Etapa AH.7.607-C15 — incidência e adjacência sob colagem da fronteira — 01/01/2027](etapa-583cz3ah7-607-c15-adjacencia-colagem-fronteira-2027-01-01.md) — incidências com slots e adjacências colineares candidatas.
+
+- [Etapa AH.7.608-C15 — invariância afim da adjacência de fronteira — 01/01/2027](etapa-583cz3ah7-608-c15-invariancia-afim-adjacencia-fronteira-2027-01-01.md) — ação afim na relação de adjacência.

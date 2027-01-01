@@ -433,3 +433,6 @@
 
 
 - **AH.7.703-C15** — automorfismos do quociente: grupo bipartição-preservante de ordem 2; quatro órbitas de vértices e quatro de arestas. CI 53110078548 aprovada. Diário: `diario_de_pesquisa/etapa-583cz3ah7-703-c15-automorfismos-quociente-2027-01-01.md`.
+
+
+- **AH.7.704-C15** — Teorema da Árvore de Kirchhoff: o quociente tem exatamente 15 árvores geradoras, por determinante laplaciano exato (Bareiss). CI 53110837351 aprovada. Diário: `diario_de_pesquisa/etapa-583cz3ah7-704-c15-arvores-geradoras-quociente-2027-01-01.md`.

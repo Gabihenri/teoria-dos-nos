@@ -977,3 +977,8 @@ Foi criado o [rascunho de síntese de Cartan–Leray e cohomologia](docs/livro-v
 ### Capítulo 30 — extensões centrais e estabilizadores
 
 Novo [rascunho de síntese das seções 30.105–30.134](docs/livro-volume-I/capitulo-30-sintese-extensoes-centrais-estabilizadores-rascunho.md), cobrindo sistemas de fatores, mudanças de seção, estabilizadores, transporte entre M2 e M3 e classificação por (H^2(-;\mathbb F_2)) no escopo de extensões centrais por (C_2) com ação trivial.
+
+
+### Capítulo 30 — pareamentos, Bockstein e modelo finito
+
+Novo [rascunho de síntese das seções 30.135–30.175](docs/livro-volume-I/capitulo-30-sintese-pareamentos-bockstein-modelo-finito-rascunho.md), com separação explícita entre resultados homologados, conclusões dimensionais, CI pendentes e verificações geométricas finitas.

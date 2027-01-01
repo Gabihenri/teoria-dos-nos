@@ -24,3 +24,8 @@ Um mesmo instante pode reunir registros de mais de um par de fios, mas isso não
 - Workflow: `.github/workflows/tn-v-008-global-simultaneous-event-ledger.yml`
 
 **Homologação:** condicionada ao sucesso da CI.
+
+
+## Resultado homologado da CI — 01/01/2027
+
+Workflow AH.846, run `53194068459`: **success**. Foram confirmados 214 registros brutos, 108 instantes algébricos distintos, 106 clusters com múltiplos registros, máximo de dois registros por cluster. Nenhum dos 108 clusters reúne mais de um tipo de par de fios: 108 clusters envolvem exatamente um tipo de par. Isso é uma propriedade do ledger de determinantes; não equivale a uma prova de ausência de incidências geométricas entre os três fios.

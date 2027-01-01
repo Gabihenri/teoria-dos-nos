@@ -408,3 +408,5 @@ O quociente \(W_i=H^1(F_2)/\operatorname{im}H^1(\mathbb Z)\) é útil para conta
 **AH.7.585-C15 (01/01/2027):** implementada a identificação exata dos extremos dos segmentos módulo \(\mathbb Z^4\), com testes de cobertura dos vértices, invariância afim e involutividade. CI pendente; a colagem de segmentos ainda não foi feita.
 
 **AH.7.586-C15 (01/01/2027):** construída a relação de incidência entre classes toroidais de extremos e descritores de segmentos, preservando incidências duplas em laços e testando invariância afim. CI pendente.
+
+**AH.7.587-C15 (01/01/2027):** construída a análise exata dos germes tangentes nos extremos toroidais; pares de direções opostas são marcados como candidatos a continuidade, sem concatenação automática. CI pendente.

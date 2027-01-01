@@ -147,3 +147,8 @@ A Springer informa que, para material de terceiros, o autor deve obter permissõ
 | Hyperlinks in form | Atenção | O formulário pede que não sejam incluídos hyperlinks, exceto o endereço de e-mail. A proposta interna contém links de verificação; removê-los ao copiar para o formulário. |
 
 **Ponto contratual específico da Springer OA:** a política oficial informa que, em livros OA sob CC BY, o autor retém o copyright e normalmente concede à Springer Nature direitos não exclusivos; sob CC BY-NC-ND, a concessão usualmente envolve direitos comerciais e derivados exclusivos. Isso deve ser comparado com a licença CC BY 4.0 já declarada no repositório e discutido antes de assinar. A política também descreve o BPC/CPC e informa que não oferece waiver por necessidade financeira; a opção não OA continua disponível para títulos Springer/Palgrave quando não há financiamento. Fonte: [Springer Nature — Book policies](https://www.springernature.com/gp/open-science/policies/book-policies).
+
+
+## Atualização de estado — 01/01/2027
+
+A existência dos arquivos dos capítulos 33–34 não equivale à liberação editorial. Para o capítulo 34, AH.841 (`53193050732`), AH.842 (`53193236660`) e AH.843 (`53193372882`) têm CI aprovada. Os resultados são certificados computacionais locais da candidata PL; não estabelecem isotopia ambiente nem completam a prova geométrica do movimento Reidemeister III. Manter os capítulos 33–34 como **parciais / não liberados**, até revisão matemática externa, consolidação de fontes, redação editorial e fechamento explícito das lacunas.

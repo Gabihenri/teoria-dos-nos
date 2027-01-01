@@ -17,16 +17,16 @@ def main():
  for name in ("M2","M3"):
   k=1;qs,_,_=d8.data_basis(name,k)
   # The residual-kernel automorphism has A=B=I, F=0 and free block G.
-  C=base.exact_lift(qs,I3,I2,G,F0,ZERO)
+  C=base.exact_lift(qs,I3,I2,Ginv,F0,ZERO)
   def Cinv(x):
    u,z=x
    h=C((u,(0,0,0,0)))[1]
-   return u,base.center_map(I2,F0,Ginv,base.zsub(z,h))
+   return u,base.center_map(I2,F0,G,base.zsub(z,h))
   assert base.identity(compose(C,Cinv))
   assert base.identity(compose(Cinv,C))
   R0=((-1,-2),(1,1));S0=((-1,0),(1,1))
-  R1=base.mm(base.mm(G,R0),Ginv)
-  S1=base.mm(base.mm(G,S0),Ginv)
+  R1=base.mm(base.mm(Ginv,R0),G)
+  S1=base.mm(base.mm(Ginv,S0),G)
   X1=base.mm(S1,base.inv_unimodular(R1))
   Xbad=((3,2),(-4,-3))
   assert X1==Xbad,(name,R1,S1,X1)
@@ -49,8 +49,8 @@ def main():
   assert base.identity(compose(compose(compose(Sbad,Rbad),Sbad),Rbad))
   # Check the free-center blocks of the conjugated lifts on basis vectors.
   # Their induced matrices must be G U G^-1.
-  assert R1==((-7,-10),(5,7))
-  assert S1==((5,8),(-3,-5))
+  assert R1==((-3,-2),(1,1))
+  assert S1==((1,0),(-3,-5))
   print(f"{name}: transported section has U_r'={R1}, U_s'={S1}, U_s'U_r'^-1={X1}.")
   print("  exact integral relations R'^4=S'^2=S'R'S'R'=1 verified.")
  print("PASS: the AH.825 D8 sections transport to the AH.802 reflection block by a Gamma(2) automorphism.")

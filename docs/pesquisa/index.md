@@ -115,3 +115,9 @@ A próxima etapa deve explorar uma pergunta matemática distinta e não apenas r
 
 - [AH.7.679-C15 — número cromático exato dos grafos de adjacência](../diario_de_pesquisa/etapa-583cz3ah7-679-c15-numero-cromatico-exato-2027-01-01.md) — `χ(G_t)=5` e `χ(G_s)=7`; os limites por clique e coloração coincidem, com CI aprovada.
 - [Capítulo 30, seção 30.185](30-colagem-integral-fronteira-c15.md) — resultado e limites de interpretação.
+
+
+## Atualização AH.7.680-C15 — conjuntos independentes máximos
+
+- [AH.7.680-C15 — número de independência e conjuntos máximos](../diario_de_pesquisa/etapa-583cz3ah7-680-c15-numero-independencia-conjuntos-maximos-2027-01-01.md) — `α(G_t)=43` e `α(G_s)=15`; cada grafo tem um único conjunto independente máximo, com CI aprovada.
+- [Capítulo 30, seção 30.186](30-colagem-integral-fronteira-c15.md) — resultados e limites.

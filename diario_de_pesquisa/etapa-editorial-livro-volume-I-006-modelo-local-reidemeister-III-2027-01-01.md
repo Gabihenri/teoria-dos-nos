@@ -60,3 +60,7 @@ A CI valida a presença do arquivo e suas declarações textuais, não a correç
 ## 6. Pesquisa AH
 
 A frente científica permanece preservada e independente. A próxima referência AH é AH.830. A identificação da colagem C15 e Wh(C15) continuam em aberto.
+
+## 7. Homologação e publicação
+
+A CI editorial e o Pages desta etapa serão executados após a integração final do diário, dos índices e das verificações específicas do SVG TN-V-008. O estado permanece pendente até a consulta dos resultados efetivos dos workflows.

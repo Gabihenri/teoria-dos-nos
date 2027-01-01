@@ -1351,6 +1351,6 @@ Detalhes: [AH.7.566-C15](../../diario_de_pesquisa/etapa-583cz3ah7-566-c15-extens
 
 A AH.567 transforma a classificação de AH.566 em coordenadas lineares. Na ordem \((c_{01},c_{02},c_{03},c_{12},c_{13},c_{23},b_0,b_1,b_2,b_3,q)\), as tuplas válidas são subespaços de dimensões 7, 6 e 6. As imagens de gauge têm postos 1, 2 e 2, logo os quocientes têm dimensões 6, 4 e 4. Uma escolha de bases é: M1 \([b_3],[b_1],[b_0],[c_{13}],[c_{02}],[c_{01}]\); M2 \([b_3],[c_{03}],[c_{02}+b_2],[c_{01}+b_2]\); M3 \([b_3],[c_{03}],[c_{02}+c_{23}+b_2],[c_{01}+c_{13}+b_2]\). Pela AH.566, essas são bases de \(H^2(\Gamma_i;\mathbb F_2)\).
 
-As bases são escolhas de complemento e não são canônicas. A comparação com a decomposição da UCT/Bockstein e com geradores geométricos ainda está em aberto. CI AH.567 pendente.
+As bases são escolhas de complemento e não são canônicas. A comparação com a decomposição da UCT/Bockstein e com geradores geométricos ainda está em aberto. CI `53063813698` aprovada; AH.567 homologada computacionalmente.
 
 Detalhes: [AH.7.567-C15](../../diario_de_pesquisa/etapa-583cz3ah7-567-c15-bases-explicitas-h2-2026-12-31.md).

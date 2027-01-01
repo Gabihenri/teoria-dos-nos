@@ -1,7 +1,7 @@
 # AH.7.751-C15 — isometrias da forma que preservam os dados de levantamento
 
 **Data:** 2027-01-01  
-**Estado:** classificação exata registrada; CI pendente.
+**Estado:** homologada por CI dedicada (run `53125365720`; job `verify` e etapa de verificação concluídos com sucesso).
 
 Para o normalizador canônico N_0=N_Q(B_0), ponha
 Z=Z(N_0)=L_k/N e V=N_0/Z≅F₂³. A extensão central é determinada

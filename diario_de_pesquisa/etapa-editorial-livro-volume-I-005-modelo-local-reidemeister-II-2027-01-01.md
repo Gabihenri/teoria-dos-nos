@@ -86,3 +86,6 @@ A correção preservou os quatro extremos, os dois cruzamentos transversais, o r
 A execução efetiva foi confirmada:
 - CI editorial **53165073515**, job **164634133072**, etapa “Verify editorial dossier”: sucesso.
 - Pages **53165073540**: sucesso, incluindo a construção do site, os testes de presença e de coordenadas do SVG TN-V-007 e a publicação.
+
+
+A publicação consolidada posterior também foi confirmada no Pages run **53166127691**, que inclui a versão TN-V-007 corrigida, os testes de layout do SVG e o novo dossiê do movimento III. A tentativa de abrir a URL pública exata do SVG nesta sessão retornou erro interno; não declaro inspeção visual independente.

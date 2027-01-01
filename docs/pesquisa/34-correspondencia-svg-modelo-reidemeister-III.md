@@ -67,3 +67,16 @@ A prova espacial compactamente suportada do Capítulo 33 e esta auditoria do SVG
 ## 34.6. Verificação reproduzível
 
 O verificador `verificadores/reidemeister_diagram_geometry.py` lê os caminhos do SVG. A coordenada corrigida B–C After é registrada no teste. A CI deste commit deve ser observada antes de declarar homologação desta revisão.
+
+
+## 34.7. AH.7.830 — auditoria dos extremos e da interpolação poligonal
+
+A AH.7.830 audita os extremos e os cruzamentos dos seis caminhos publicados no TN-V-008, usando aritmética racional exata. Após transladar o painel After 800 unidades para a esquerda, a ordem dos extremos é preservada: B–A–C no lado esquerdo e C–A–B no lado direito. Entretanto, os seis pares de extremos não podem ser alinhados por uma única transformação afim: o sistema racional tem posto 6 na matriz dos coeficientes e posto 7 na matriz aumentada.
+
+A condição de ordem é compatível com uma correspondência PL monótona da fronteira, mas a extensão dessa correspondência ao disco ainda não foi construída. A auditoria confirma também um cruzamento único por par em cada painel, com as coordenadas racionais registradas no diário. Não há ainda parametrização comum, interpolação poligonal com extremos fixos nem prova de ausência de cruzamentos extras em todos os parâmetros intermediários.
+
+**Conclusão:** compatibilidade combinatória com o padrão de Reidemeister III; interpolação PL relativa aos extremos ainda não demonstrada. A realização normal-form do Capítulo 33 não é identificada automaticamente com os caminhos específicos do SVG.
+
+Verificador: `verificadores/tn_v_008_endpoint_interpolation_audit.py`.
+
+Diário: [AH.7.830 — auditoria formal dos extremos e da interpolação poligonal](../diario_de_pesquisa/etapa-583cz3ah7-830-tn-v-008-auditoria-extremos-interpolacao-poligonal-2027-01-01.md).

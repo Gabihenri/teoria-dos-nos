@@ -632,3 +632,5 @@ Pesquisa C15: AH.7.717 homologada por CI — em cada árvore, soma das cargas da
 Pesquisa C15: AH.7.718 homologada por CI — cargas geodésicas máximas das arestas e suas multiplicidades classificadas nas 15 árvores.
 
 Pesquisa C15: AH.7.719 homologada por CI — cargas geodésicas máximas dos vértices e multiplicidades classificadas nas 15 árvores.
+
+Pesquisa C15: AH.7.720 homologada por CI — incidência entre maximizadores de carga geodésica classificada nas 15 árvores, com exatamente duas incidências por árvore.

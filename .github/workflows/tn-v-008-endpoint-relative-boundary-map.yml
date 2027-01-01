@@ -1,0 +1,26 @@
+name: Verify AH.7.848 TN-V-008 endpoint-relative PL boundary alignment
+on:
+  push:
+    branches: [main]
+    paths:
+      - "verificadores/tn_v_008_endpoint_relative_boundary_map.py"
+      - "verificadores/tn_v_008_endpoint_interpolation_audit.py"
+      - "diagramas/reidemeister-III.svg"
+      - ".github/workflows/tn-v-008-endpoint-relative-boundary-map.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Compile exact boundary-map verifier
+        run: python -m py_compile verificadores/tn_v_008_endpoint_relative_boundary_map.py
+      - name: Verify endpoint-relative PL boundary alignment
+        run: python verificadores/tn_v_008_endpoint_relative_boundary_map.py
+      - name: Re-run SVG endpoint and crossing audit
+        run: python verificadores/tn_v_008_endpoint_interpolation_audit.py

@@ -624,3 +624,5 @@ Pesquisa C15: AH.7.713 homologada por CI — perfis de excentricidade, raios e c
 Pesquisa C15: AH.7.714 homologada por CI — todos os 225 pares-árvore têm exatamente um caminho geodésico.
 
 Pesquisa C15: AH.7.715 homologada por CI — cargas geodésicas das arestas nas 15 árvores geradoras, soma global 495.
+
+Pesquisa C15: AH.7.716 homologada por CI — perfis de carga geodésica dos vértices nas 15 árvores geradoras, soma global 270.

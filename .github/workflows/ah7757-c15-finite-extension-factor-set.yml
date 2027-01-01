@@ -1,0 +1,18 @@
+name: AH.7.757-C15 finite extension factor set
+on:
+  push:
+    paths:
+      - 'verificadores/ah7757_c15_finite_extension_factor_set.py'
+      - 'verificadores/ah7751_c15_liftable_pairing_isometries.py'
+      - '.github/workflows/ah7757-c15-finite-extension-factor-set.yml'
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Verify finite extension factor set
+        run: python verificadores/ah7757_c15_finite_extension_factor_set.py

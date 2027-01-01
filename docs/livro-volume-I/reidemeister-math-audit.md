@@ -15,11 +15,11 @@ A lacuna branca identifica o ramo subpassante; o redesenho do primeiro ramo iden
 
 O ramo horizontal é o sobrepassante nos dois cruzamentos. O ramo inferior é uma curva de Bézier cúbica em cada aproximação.
 
-- Cruzamento esquerdo: ponto (900,300), parâmetro t=1/2 no primeiro arco cúbico; tangente do subpassante proporcional a (60,270).
-- Cruzamento direito: ponto (1242.5,300), parâmetro t=1/2 no segundo arco cúbico; tangente do subpassante proporcional a (75,-270).
+- Cruzamento esquerdo: ponto (905,300), parâmetro t=1/2 no primeiro arco cúbico; tangente do subpassante igual a (60,270).
+- Cruzamento direito: ponto (1237.5,300), parâmetro t=1/2 no segundo arco cúbico; tangente do subpassante igual a (75,-270).
 - Tangente do sobrepassante: (1,0) nos dois pontos.
 
-Os determinantes orientados são +270 e −270, portanto os sinais são opostos para a convenção de orientação indicada. Os dois cruzamentos são transversais. As lacunas estão centradas nos dois pontos e o arco horizontal permanece contínuo por cima.
+Os determinantes orientados são +270 e −270, portanto os sinais são opostos para a convenção de orientação indicada. A versão anterior desta auditoria registrava coordenadas aproximadas incorretas (900 e 1242,5); foram recalculadas diretamente nas curvas de Bézier do SVG e corrigidas para 905 e 1237,5. Os dois cruzamentos são transversais. As lacunas estão centradas nos dois pontos e o arco horizontal permanece contínuo por cima.
 
 O autor confirmou visualmente no site público que a correção de layout deixou o rótulo Before livre e separou os extremos direitos.
 

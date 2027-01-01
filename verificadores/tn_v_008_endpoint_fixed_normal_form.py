@@ -57,7 +57,7 @@ def main():
         print("t=",tv,"x_AB=0","x_AC=",rac,"x_BC=",rbc)
 
     # The height function is unchanged: z_A=1,z_B=0,z_C=-1 after shift
-    (three distinct fixed levels).
+    # Three distinct fixed levels.
     assert 1>0>-1
     print("AH.7.867 endpoint-fixed boundary correction: PASS")
     print("All six marked endpoints are fixed for every t.")

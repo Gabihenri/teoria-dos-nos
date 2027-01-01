@@ -6,6 +6,7 @@ on:
       - 'verificadores/ah7595_c15_support_equivalence_axioms.py'
       - '.github/workflows/ah7595-c15-support-equivalence-axioms.yml'
   workflow_dispatch:
+ # Audit-trigger refresh: this workflow file change requests a fresh run for the current verifier.
 permissions:
   contents: read
 jobs:

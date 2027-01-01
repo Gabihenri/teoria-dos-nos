@@ -107,7 +107,7 @@ The table summarizes the event types; it does not replace the classification of 
 
 ## References
 
-- K. Reidemeister, *Knotentheorie*, Ergebnisse der Mathematik und ihrer Grenzgebiete, Springer, 1932. The exact bibliographic data and pagination must be checked against the edition actually consulted.
+- K. Reidemeister, *Knotentheorie*, Ergebnisse der Mathematik und ihrer Grenzgebiete, Springer, 1932. The edition, publication details, and pagination must be checked against the copy actually consulted.
 - C. C. Adams, *The Knot Book: An Elementary Introduction to the Mathematical Theory of Knots*. The edition and relevant chapter must be specified.
 - A. Kawauchi, *A Survey of Knot Theory*, Birkhäuser, 1996, Appendix A.
 

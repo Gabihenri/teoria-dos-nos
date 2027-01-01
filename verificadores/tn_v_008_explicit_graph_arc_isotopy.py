@@ -19,6 +19,13 @@ def sign_exact(v):
     if v.is_negative:return -1
     raise AssertionError(("sign undecided",v))
 
+def graph_y(path,x0):
+    for p,q in zip(path,path[1:]):
+        if p[0]<=x0<=q[0]:
+            u=sp.simplify((x0-p[0])/(q[0]-p[0]))
+            return sp.simplify(p[1]+u*(q[1]-p[1]))
+    raise AssertionError(("x outside graph",x0,path))
+
 def main():
     print("PREREQUISITE AH.882 — endpoint PL bridge")
     runpy.run_path(str(BRIDGE),run_name="__main__")
@@ -54,12 +61,19 @@ def main():
             assert all(vals[i]*vals[i+1]>=0 for i in range(len(vals)-1))
             assert all(not (vals[i]==0 and vals[i+1]==0) for i in range(len(vals)-1))
             print(panel,label,"unique crossing for every s in [0,1] at x=",landmark[0])
-        # A and B are fixed, so AB remains the unique crossing at the origin.
-        assert paths["A"][1]==(0,0) and paths["B"][1]==(0,0)
-        # The moving C graph stays strictly away from y=0 at x=0.
-        y0=sp.simplify((1-s)*tv+s*tv)
-        assert y0==tv and y0!=0
-        print(panel,"AB remains at (0,0); C(0) has fixed nonzero ordinate",tv)
+        # A and B are fixed; their unique intersection remains the origin.
+        ab_hits=set()
+        for p,q in zip(paths["A"],paths["A"][1:]):
+            for r,u in zip(paths["B"],paths["B"][1:]):
+                h=bridge.segment_cross(p,q,r,u)
+                if h is not None:ab_hits.add(tuple(map(sp.simplify,h)))
+        assert ab_hits=={(sp.Integer(0),sp.Integer(0))},(panel,ab_hits)
+        # At x=0 the PL and analytic C graphs have the same strict sign,
+        # so their convex interpolation never meets AB at the origin.
+        y_pl=graph_y(c,sp.Integer(0))
+        y_an=sp.simplify(tv)
+        assert sign_exact(y_pl)==sign_exact(y_an)!=0,(panel,y_pl,y_an)
+        print(panel,"AB remains uniquely at (0,0); C_s(0) stays strictly on one side:",y_pl,y_an)
         print(panel,"explicit PL graph isotopy: endpoints and AC/BC landmarks fixed; no extra pairwise crossings.")
     print("AH.7.884 explicit graph-arc isotopy: PASS")
     print("For each panel, C_s(x)=(1-s) C_PL(x)+s C_analytic(x) on the common x-knot partition.")

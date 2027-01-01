@@ -107,3 +107,5 @@ A próxima etapa deve explorar uma pergunta matemática distinta e não apenas r
 - [AH.7.677-C15 — triângulos e mistura de graus](../diario_de_pesquisa/etapa-583cz3ah7-677-c15-triangulos-mistura-graus-grafos-2027-01-01.md) — 34 e 465 triângulos; transitividade global aproximada 0,61818 e 0,65740 nas famílias transportada e padrão.
 - [Capítulo 30, seção 30.183](30-colagem-integral-fronteira-c15.md) — resultados e limites de interpretação.
 
+
+- [AH.7.678-C15 — Estrutura de cliques maximais dos grafos de adjacência](../../diario_de_pesquisa/etapa-583cz3ah7-678-c15-estrutura-cliques-2027-01-01.md) — CI aprovada; distinção combinatória finita, sem conclusão topológica.

@@ -1,7 +1,7 @@
 # AH.7.630-C15 — invariância sob mudanças lineares racionais de coordenadas
 
 **Data:** 01/01/2027  
-**Estado:** implementação registrada; CI pendente.
+**Estado:** homologada computacionalmente após CI aprovada (run `53074847241`, job `164350639636`).
 
 ## Questão
 
@@ -21,6 +21,6 @@ O teste não cobre mudanças não lineares, não verifica a ação sobre o espa�
 
 ## Classificação
 
-**Em verificação computacional:** invariância sob a família finita de mapas lineares racionais invertíveis especificada.  
+**Verificado computacionalmente:** invariância sob a família finita de mapas lineares racionais invertíveis especificada (CI `53074847241`).  
 **Demonstrável algebricamente:** preservação da relação de proporcionalidade e do sinal do fator por qualquer transformação linear invertível, desde que aplicada aos vetores no mesmo espaço.  
 **Em aberto:** compatibilidade com transformações induzidas no quociente e com equivalências topológicas globais.

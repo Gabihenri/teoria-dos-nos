@@ -909,3 +909,8 @@ Nos casos não triviais, a ação em C₀/Γ(2) tem núcleo V₄ e imagem S₃, 
 
 
 **AH.7.859 — ponte combinatória Capítulo 33 / TN-V-008:** CI `53196999467` aprovada. O painel Before do SVG corresponde à forma normal em `t=+1/4`, e o painel After em `t=-1/4`, com a mesma ordem de cruzamentos por fio e a mesma relação over/under A>B>C. A sequência temporal do SVG é inversa à convenção do parâmetro no Capítulo 33. A correspondência é combinatória, não uma conjugação ambiente ponto a ponto.
+
+
+**Resultado CI AH.7.860:** execução `53197323811` concluída com sucesso. Nos painéis Before e After, os três cruzamentos rotulados AB, AC e BC têm sistemas locais de rotação cíclica compatíveis com os do modelo normal-form do Capítulo 33, por comparação exata das quatro semirretas incidentes. A comparação preserva a orientação do plano (admite apenas rotação cíclica, não reversão). Isso confirma a equivalência combinatória local das vizinhanças de cruzamento, em complemento à ordem dos cruzamentos e aos dados over/under certificados em AH.859.
+
+**Limite:** a verificação local não constrói um homeomorfismo PL global do disco que identifique simultaneamente os seis caminhos, nem uma isotopia relativa à fronteira. Portanto, a correspondência geométrica global entre o SVG e a forma normal continua pendente.

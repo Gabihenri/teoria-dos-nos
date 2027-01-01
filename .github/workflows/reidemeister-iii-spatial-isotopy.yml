@@ -1,0 +1,20 @@
+name: Verify Reidemeister III spatial normal form
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "verificadores/reidemeister_III_spatial_isotopy.py"
+      - ".github/workflows/reidemeister-iii-spatial-isotopy.yml"
+  workflow_dispatch:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify exact spatial normal form
+        run: python verificadores/reidemeister_III_spatial_isotopy.py

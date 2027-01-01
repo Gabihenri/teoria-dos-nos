@@ -1561,3 +1561,8 @@ Pares de germes opostos na mesma classe toroidal são alinhados por diferenças 
 ## 30.158. Auditoria dos intervalos após alinhamento (AH.7.591-C15)
 
 Após alinhar por translação inteira dois germes opostos, os intervalos unilaterais têm parâmetros racionais positivos e interiores disjuntos localmente. Pares na mesma direção são registrados como possíveis sobreposições. Isso não demonstra maximalidade global nem estrutura CW completa. CI pendente.
+
+
+## 30.159. Auditoria de sobreposição na mesma direção (AH.7.592-C15)
+
+Comparam-se pares de germes com mesma classe-base e mesma direção, após alinhamento por translação inteira. Os intervalos \\(0,L\\) e \\(0,M\\) são classificados por igualdade ou inclusão. Isso identifica candidatos a sobreposição local, mas não prova identidade global de segmentos nem autoriza deduplicação. CI pendente.

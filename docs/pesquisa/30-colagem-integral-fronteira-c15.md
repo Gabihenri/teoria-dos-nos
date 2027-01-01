@@ -1872,3 +1872,7 @@ A involução de AH.703 divide os 15 pares não ordenados em nove órbitas (trê
 ### 30.217 — AH.7.711-C15: índice de Wiener das árvores geradoras
 
 O índice de Wiener, soma das distâncias dos 15 pares em cada árvore geradora, assume os valores 29 (uma árvore), 31 (seis) e 35 (oito). A soma dos 15 índices é 495 e a média é 33; 495 coincide com o total agregado de distâncias de AH.709. O automorfismo de AH.703 preserva o índice. CI 53114227339 aprovada. Invariante métrico-combinatório das árvores do quociente finito.
+
+### 30.218 — AH.7.712-C15: transmissões dos vértices nas árvores geradoras
+
+A transmissão de um vértice é a soma das distâncias aos outros cinco vértices em cada árvore. C0 e S2 têm o mesmo perfil: valores 7, 9, 11 e 15 com frequências 4, 6, 3 e 2 (média 29/3). C1, C2, S0 e S1 têm perfil 9, 11, 13 e 15 com frequências 4, 5, 3 e 3 (média 35/3). As igualdades entre vértices trocados pela involução foram verificadas. CI 53114880063 aprovada. Resultado métrico-combinatório finito.

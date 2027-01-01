@@ -146,3 +146,8 @@ Foi preparado um [rascunho de síntese algébrica](capitulo-30-sintese-algebrica
 ## Síntese de Cartan–Leray e cohomologia — rascunho
 
 Foi preparado um [rascunho de síntese das seções 30.27–30.104](capitulo-30-sintese-cartan-leray-cohomologia-rascunho.md). Ele organiza os diferenciais da sequência espectral, a cohomologia integral aditiva, os produtos cup, Bockstein/UCT, ciclos bar, reconstrução de (H_2), estruturas spin e a auditoria das extensões centrais. Mantém os limites dos modelos auxiliares e não identifica esses resultados com a colagem original C15.
+
+
+## Síntese de extensões centrais e estabilizadores — rascunho
+
+Foi preparado um [rascunho de síntese das seções 30.105–30.134](capitulo-30-sintese-extensoes-centrais-estabilizadores-rascunho.md). O texto organiza a construção por sistema de fatores, mudanças de seção, estabilizadores, transporte M2–M3 e a classificação de extensões centrais por (C_2) com ação trivial. Mantém a não canonicidade das bases e os limites quanto à colagem original C15.

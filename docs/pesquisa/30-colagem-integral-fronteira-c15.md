@@ -3337,3 +3337,38 @@ auxiliares M1–M3 e aos valores de k enumerados; não identifica
 a colagem original C15 e não determina Wh(C15).
 
 Diário: diario_de_pesquisa/etapa-583cz3ah7-791-c15-orbitas-secoes-s4-conjugacao-h-2027-01-01.md.
+
+### 30.297 — AH.7.792-C15: ação amostrada de C0 sobre as órbitas de seções
+
+A AH.791 encontrou oito órbitas de seções de S4 sob
+H=Hom(V,T)≅C2^6. Nesta etapa, construímos levantamentos
+integrais de representantes de C0 e calculamos a conjugação
+sobre essas oito classes.
+
+Para cada caso de posto um, foram testados 144 elementos
+integrais, formados por matrizes U∈GL(2,Z) com coeficientes
+em [-2,2] e todos os F admissíveis, cobrindo os oito resíduos
+(U mod 2,F). Em cada resíduo, os representantes integrais
+amostrados produziram a mesma permutação das oito órbitas.
+A amostra induziu quatro permutações, formando V4≅C2×C2,
+e dois dos oito resíduos agiram trivialmente. O padrão foi
+verificado em M1, k=1,…,8 e M2/M3, k=2,…,8.
+
+A construção dos levantamentos usa
+z_i(C)=(C(q_i)-q_i)/2 e x_i↦x_i z_i(C). A conjugação
+C L C⁻¹ foi calculada nos sete geradores integrais e depois
+reduzida à órbita de H da seção resultante.
+
+CI: run 53137238678 concluído com sucesso (job verify,
+etapa Verify residual C0 action on section orbits).
+
+**Limite:** a faixa de coeficientes [-2,2] é uma amostra finita,
+não uma prova para todo GL(2,Z) ou todo C0. Assim, ainda não
+se demonstrou que a ação integral completa fatora por
+C0/Gamma(2), nem que sua imagem total seja V4. A ação de
+Gamma(2) inteira permanece aberta. Também não se classificou
+a conjugação pelo núcleo integral completo K ou por todo
+Aut(N_v). Os modelos auxiliares não foram identificados com
+a colagem topológica original C15; Wh(C15) permanece em aberto.
+
+Diário: diario_de_pesquisa/etapa-583cz3ah7-792-c15-acao-residual-c0-secoes-s4-2027-01-01.md.

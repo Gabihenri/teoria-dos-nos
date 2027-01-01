@@ -1,0 +1,21 @@
+name: Verify AH.7.577-C15 exact-sequence Sq1 audit
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'verificadores/ah7577_c15_exact_sequence_sq1_audit.py'
+      - 'verificadores/ah7470_c15_additive_cohomology.py'
+      - '.github/workflows/ah7577-c15-exact-sequence-sq1-audit.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  exact-sequence:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Audit exact-sequence dimensions
+        run: python verificadores/ah7577_c15_exact_sequence_sq1_audit.py

@@ -1876,3 +1876,7 @@ O índice de Wiener, soma das distâncias dos 15 pares em cada árvore geradora,
 ### 30.218 — AH.7.712-C15: transmissões dos vértices nas árvores geradoras
 
 A transmissão de um vértice é a soma das distâncias aos outros cinco vértices em cada árvore. C0 e S2 têm o mesmo perfil: valores 7, 9, 11 e 15 com frequências 4, 6, 3 e 2 (média 29/3). C1, C2, S0 e S1 têm perfil 9, 11, 13 e 15 com frequências 4, 5, 3 e 3 (média 35/3). As igualdades entre vértices trocados pela involução foram verificadas. CI 53114880063 aprovada. Resultado métrico-combinatório finito.
+
+### 30.219 — AH.7.713-C15: excentricidades, raio e centros
+
+Nas 15 árvores geradoras, o raio é 2 em sete árvores e 3 em oito. Os perfis não ordenados de excentricidades são (2,2,3,3,3,3), uma ocorrência; (2,3,3,3,4,4), seis; e (3,3,4,4,5,5), oito. Os centros e as frequências foram enumerados, e a ação de AH.703 preserva raio e transporta centros e excentricidades equivariantemente. CI 53114969674 aprovada. São propriedades métricas do grafo finito.

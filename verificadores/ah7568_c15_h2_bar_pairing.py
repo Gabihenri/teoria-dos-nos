@@ -198,6 +198,8 @@ def main():
             for j, beta in enumerate(chars):
                 y = [cup_value(C, alpha, beta) for C in cycles]
                 cup_coords[(i,j)] = solve_unique(pairing, y)
+        for i in range(len(chars)):
+            for j in range(len(chars)):
                 assert cup_coords[(i,j)] == cup_coords[(j,i)]
         assert cup_coords[(0,1)] == EXPECTED_CUP[name]
         assert cup_coords[(0,0)] == (0,) * expected_dim

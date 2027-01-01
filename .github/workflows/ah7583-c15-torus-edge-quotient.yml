@@ -1,0 +1,20 @@
+name: Verify AH.7.583-C15 torus edge quotient
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'verificadores/ah7583_c15_torus_edge_quotient.py'
+      - '.github/workflows/ah7583-c15-torus-edge-quotient.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  quotient:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Verify translation quotient and affine invariance
+        run: python verificadores/ah7583_c15_torus_edge_quotient.py

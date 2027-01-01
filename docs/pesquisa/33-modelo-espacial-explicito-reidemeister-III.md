@@ -282,3 +282,16 @@ Depois do transporte, cada arco do painel SVG e o arco-alvo correspondente são 
 **Escopo:** a identificação é por isotopia ambiente, não por igualdade nem conjugação ponto a ponto das parametrizações. O alvo é o representante PL dos dados extremos da forma normal usado em AH.871; a relação com a curva analítica corrigida de AH.867 é uma equivalência de arcos, não uma identificação geométrica literal.
 
 Verificador: `verificadores/tn_v_008_normal_form_endpoint_bridge.py`. Diário: [AH.7.882](../diario_de_pesquisa/etapa-583cz3ah7-882-ponte-pl-alturas-separadas-forma-normal-2027-01-01.md).
+
+
+## 33.26. AH.883 — fatoração da isotopia do SVG pela forma normal corrigida
+
+A AH.883 compõe a ponte de extremos AH.882 com a isotopia ambiente da forma normal corrigida AH.867. Depois de transladar os níveis espaciais para `z_A=2`, `z_B=1`, `z_C=0`, a transformação
+
+`F_t(x,y,z)=(x,y+t(1-4x²)(z-1)(z-2)/2,z)`
+
+possui jacobiano 1, inversa explícita e fixa os seis extremos. A CI `53216800952` verifica que, para `t=±1/4`, os dois cruzamentos de C na forma corrigida coincidem com os marcos algébricos do representante PL AH.871, e que o arco analítico é simples e tem os mesmos extremos. A isotopia de arcos no disco relaciona o representante PL ao arco analítico; como os fios têm alturas distintas, as isotopias podem ser estendidas em faixas disjuntas.
+
+Obtém-se a fatoração SVG Before → normal-form PL Before → normal-form corrigida Before → normal-form corrigida After → normal-form PL After → SVG After. A composição é uma isotopia ambiente relativa aos seis extremos, através da forma normal corrigida. O resultado não é uma conjugação ponto a ponto nem uma fórmula única explícita para a isotopia composta; a ponte de arcos é garantida pelo teorema PL.
+
+Verificador: `verificadores/tn_v_008_composite_normal_form_isotopy.py`. Diário: [AH.7.883](../diario_de_pesquisa/etapa-583cz3ah7-883-composicao-isotopia-forma-normal-2027-01-01.md).

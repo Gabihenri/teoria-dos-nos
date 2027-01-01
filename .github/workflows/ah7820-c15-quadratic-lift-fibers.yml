@@ -1,0 +1,18 @@
+name: AH.7.820-C15 quadratic lift fibers
+on:
+  push:
+    paths:
+      - 'verificadores/ah7820_c15_quadratic_lift_fibers.py'
+      - 'diario_de_pesquisa/etapa-583cz3ah7-820-c15-fibras-levantamentos-quadraticos-2027-01-01.md'
+      - '.github/workflows/ah7820-c15-quadratic-lift-fibers.yml'
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Verify quadratic lift fibers
+        run: python verificadores/ah7820_c15_quadratic_lift_fibers.py

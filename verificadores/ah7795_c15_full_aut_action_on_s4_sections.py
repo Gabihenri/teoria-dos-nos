@@ -121,9 +121,10 @@ def main():
    ai=base.inv_unimodular(U)
    Finv=tuple(tuple((-sum(F[i][r]*ai[r][j] for r in range(2)))%2 for j in range(2)) for i in range(2))
    def ainv_center(z):return base.center_map(I2,Finv,ai,z)
+   Ainv=ah.inv(A)
    def ainv(x):
-    u,z=x;h=a((u,(0,0,0,0)))[1]
-    return u,ainv_center(base.zsub(z,h))
+    u,z=x;u0=base.matvec(Ainv,u,2);h=a((u0,(0,0,0,0)))[1]
+    return u0,ainv_center(base.zsub(z,h))
    assert base.identity(compose(a,ainv)) and base.identity(compose(ainv,a))
    perm=[]
    for S in class_reps:

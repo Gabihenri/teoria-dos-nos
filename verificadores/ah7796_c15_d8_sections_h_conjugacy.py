@@ -39,7 +39,11 @@ def main():
    A,B=g;out=[]
    for U,F,_ in ext.center_candidates(qmod,A,B):
     for tau in taus:
-     L=base.exact_lift(qs,A,B,U,F,tau)
+     try:
+      L=base.exact_lift(qs,A,B,U,F,tau)
+     except AssertionError:
+      # A finite mod-2 center candidate need not admit this integral lift.
+      continue
      if base.identity(base.power(L,n)):out.append(L)
    return out
   R=lifts(r,4);S=lifts(s,2)

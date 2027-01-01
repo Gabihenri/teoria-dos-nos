@@ -105,6 +105,49 @@ def main():
    assert all(mulg(x,y)==mulg(y,x) for x in kernel for y in kernel)
    def invg(g): return (inv2(g[0]),inv2(g[1]))
    assert all(mulg(mulg(g,x),invg(g)) in kernel for g in G for x in kernel)
+   # Identify V4 with F2^2 and compute its conjugation representation.
+   v4_basis=next((a,b) for a in kernel for b in kernel
+                 if a!=identity_pair and b!=identity_pair and a!=b
+                 and mulg(a,b) in kernel and mulg(a,b)!=identity_pair)
+   v4_third=mulg(v4_basis[0],v4_basis[1])
+   v4_coords={identity_pair:(0,0),v4_basis[0]:(1,0),
+              v4_basis[1]:(0,1),v4_third:(1,1)}
+   v4_action={}
+   for g in G:
+    gi=invg(g)
+    cols=[]
+    for b in v4_basis:
+     image_b=mulg(mulg(g,b),gi)
+     assert image_b in v4_coords
+     cols.append(v4_coords[image_b])
+    v4_action[g]=tuple(tuple(cols[j][i] for j in range(2)) for i in range(2))
+   assert len({v4_action[g] for g in G})==6
+   # Enumerate all linear maps f: V4 -> R and impose S4-equivariance.
+   e0=R.index(make_block(((1,0),(0,1)),((0,0),(0,0)),((1,0),(0,1))))
+   def radd(a,b): return R.index(mm(R[a],R[b]))
+   equivariant_maps=[]
+   for c1,c2 in product(range(8),repeat=2):
+    def fmap(v):
+     a,b=v
+     out=e0
+     if a: out=radd(out,c1)
+     if b: out=radd(out,c2)
+     return out
+    good=True
+    for g in G:
+     M=v4_action[g]; act=actions[G.index(g)]
+     for v in ((0,0),(1,0),(0,1),(1,1)):
+      gv=((M[0][0]*v[0]+M[0][1]*v[1])%2,
+          (M[1][0]*v[0]+M[1][1]*v[1])%2)
+      if fmap(gv)!=act[fmap(v)]:
+       good=False; break
+     if not good: break
+    if good: equivariant_maps.append((c1,c2))
+   assert len(equivariant_maps)==2,(name,k,equivariant_maps)
+   assert equivariant_maps[0]==(e0,e0)
+   # The unique nonzero map is an isomorphism onto the natural plane.
+   nonzero=next((a,b) for a,b in equivariant_maps if (a,b)!=(e0,e0))
+   assert len({e0,nonzero[0],nonzero[1],radd(nonzero[0],nonzero[1])})==4
    # The action homomorphism has exactly six fibers, each a coset of V4.
    fibers={}
    for g,a in zip(G,actions): fibers.setdefault(a,set()).add(g)

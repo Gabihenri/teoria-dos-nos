@@ -1,0 +1,21 @@
+name: Run AH.7.556-C15 kernel basis transport audit
+on:
+  push:
+    branches: [main]
+    paths:
+      - "verificadores/ah7542_c15_integral_kernel_I_plus_H.py"
+      - "verificadores/ah7544_c15_stabilizer_subgroups.py"
+      - ".github/workflows/verify-stage583cz3ah7-556-c15.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  kernel-transport:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Verify integral kernel bases
+        run: python verificadores/ah7542_c15_integral_kernel_I_plus_H.py

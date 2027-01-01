@@ -182,8 +182,9 @@ def main():
      orb.add(complements_G.index(conjugate))
     v4_orbits.append(len(orb)); unseen-=orb
    assert v4_orbits==[4],(name,k,v4_orbits)
-   assert all(sum(conj(v,h)==h for h in Hsub for h in Hsub)==len(Hsub)
-              for v in kernel if v!=identity_pair)==False
+   for Hsub in complements_G:
+    stabilizer=[v for v in kernel if {conj(v,h) for h in Hsub}==Hsub]
+    assert stabilizer==[identity_pair]
    remaining=set(range(8)); orbit_sizes=[]
    while remaining:
     seed=min(remaining)

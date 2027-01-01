@@ -1357,3 +1357,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [AH.7.553-C15 — transporte dos parâmetros centrais entre M2 e M3](etapa-583cz3ah7-553-c15-transporte-parametros-centrais-m2-m3-2026-12-31.md) — verificação exaustiva no ansatz de classe dois, aguardando CI.
 
 - [AH.7.554-C15 — naturalidade das mudanças de seção sob a conjugação M2–M3](etapa-583cz3ah7-554-c15-naturalidade-mudancas-secao-m2-m3-2026-12-31.md) — lema estrutural e testes finitos de regressão.
+
+- [AH.7.555-C15 — covariância das mudanças de levantamento central](etapa-583cz3ah7-555-c15-covariancia-levantamentos-centrais-m2-m3-2026-12-31.md) — transporte dos 16 vetores de levantamento em \(\mathbb F_2^4\).

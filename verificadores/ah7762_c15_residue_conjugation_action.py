@@ -167,6 +167,20 @@ def main():
     if conjugate==image: normalizer.append(p0)
    assert len(normalizer)==6,(name,k,len(normalizer))
    assert set(normalizer)==set(image)
+   # Automorphisms preserving the unique invariant line and plane.
+   stabilizer=[]
+   for p0 in autos:
+    if {p0[x] for x in fixed}==fixed and {p0[x] for x in plane}==plane:
+     stabilizer.append(p0)
+   assert len(stabilizer)==6 and set(stabilizer)==set(normalizer)
+   # The normalizer action by conjugation on the residual S3 image
+   # is the full automorphism group of S3 (order six).
+   conjugation_maps=set()
+   for p0 in normalizer:
+    pi=pinv(p0)
+    conjugation_maps.add(tuple(sorted(
+     tuple(p0[a[pi[i]]] for i in range(8)) for a in image)))
+   assert len(conjugation_maps)==6
    # Enumerate every linear endomorphism (including singular maps)
    # and its commutant/idempotents, not just invertible automorphisms.
    basis=None
@@ -200,9 +214,14 @@ def main():
    commutant=[T for T in endos
               if all(T[a[i]]==a[T[i]] for a in image for i in range(8))]
    assert len(commutant)==4,(name,k,len(commutant))
+   invertible_commutant=[T for T in commutant if len(set(T))==8]
+   assert invertible_commutant==[tuple(range(8))]
    def compose_perm(a,b): return tuple(a[b[i]] for i in range(8))
    idempotents=[T for T in commutant if compose_perm(T,T)==T]
    assert len(idempotents)==4
+   # Directly verify the two block-preserving automorphism factors:
+   # GL(1,2) x GL(2,2), of order 1*6.
+   assert len(stabilizer)==len(normalizer)==6
    ranks=sorted(len({T[i] for i in range(8)}) for T in idempotents)
    assert ranks==[1,2,4,8],(name,k,ranks)
    # The two nontrivial idempotents are exactly the projections
@@ -217,7 +236,8 @@ def main():
               for T,_ in projections if len(_)==4)
    print(f"{name}, k={k}: |G|=24; image S3; kernel V4; "
          f"End_S3(R) order 4; idempotents 4 (ranks 0,1,2,3); "
-         f"Aut(R)=GL(3,2) order 168; centralizer 1; normalizer 6.")
+         f"Aut(R)=GL(3,2) order 168; block stabilizer 6; "
+         f"centralizer 1; normalizer 6; Aut(S3) induced order 6.")
  print("PASS: conjugation on C0/Gamma(2) is well-defined and exhaustively checked.")
  print("No conclusion is drawn about conjugation on the infinite subgroup Gamma(2).")
 if __name__=="__main__": main()

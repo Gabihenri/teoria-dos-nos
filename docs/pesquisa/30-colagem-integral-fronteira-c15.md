@@ -3140,3 +3140,16 @@ verificar. Seu valor na extensão integral permanece desconhecido.
 
 Diário: `diario_de_pesquisa/etapa-583cz3ah7-785-c15-nucleo-amalgamado-ciclico-2027-01-01.md`.
 CI: pendente.
+
+### 30.291 — AH.7.786-C15: ciclo de seis arestas no quociente de Bass–Serre
+
+O quociente da árvore de Bass–Serre pelo núcleo N de
+\(D_8*_{V_4}D_8\twoheadrightarrow S_4\) tem três vértices
+de cada tipo e seis arestas, indexadas por S4/V4. Cada vértice
+tem grau dois e o grafo é conexo; portanto é um ciclo de seis
+arestas. Seu primeiro Betti é 1, correspondendo ao gerador de
+N≅Z. O ciclo descreve o gerador até inversão/conjugação, mas
+sua imagem na extensão integral ainda não foi calculada.
+
+Diário: `diario_de_pesquisa/etapa-583cz3ah7-786-c15-grafo-bass-serre-ciclo-seis-arestas-2027-01-01.md`.
+CI: pendente.

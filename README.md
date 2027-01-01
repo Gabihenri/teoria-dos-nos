@@ -692,3 +692,6 @@ Pesquisa C15 — AH.7.738: classificação dos subgrupos abelianos maximais dos 
 
 
 Pesquisa C15 — AH.7.739: quociente pelo centro e interseções dos subgrupos abelianos maximais.
+
+
+Correção AH.738–739: quociente central generalizado diedral; normalidade dos subgrupos de holonomia somente em k=1.

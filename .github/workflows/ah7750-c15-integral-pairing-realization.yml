@@ -1,0 +1,17 @@
+name: AH.7.750-C15 integral realization of commutator pairing
+on:
+  push:
+    paths:
+      - 'verificadores/ah7750_c15_integral_pairing_realization.py'
+      - '.github/workflows/ah7750-c15-integral-pairing-realization.yml'
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Verify integral pairing realization
+        run: python verificadores/ah7750_c15_integral_pairing_realization.py

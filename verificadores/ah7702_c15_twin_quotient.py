@@ -65,3 +65,5 @@ assert sorted(len(vs) for vs in quotient.values()) == [2,2,2,2,2,3]
 assert [len(quotient[f"S{i}"]) for i in range(3)] == [2,2,3]
 print("AH.702 PASS: quotient is a six-vertex, seven-edge bipartite graph with degree profile [2,2,2,2,2,3].")
 print("Scope: quotient of finite standard incidence core by exact L-side neighborhood classes; no topological conclusion.")
+
+# Trigger CI for the quotient classification.

@@ -50,7 +50,9 @@ for path in [
     p = ROOT / path
     assert p.is_file(), f"visual asset missing: {path}"
     svg = p.read_text(encoding="utf-8")
-    assert "<svg" in svg and "<title" in svg and "<desc" in svg, f"SVG accessibility metadata incomplete: {path}"\n    if path == "diagramas/reidemeister-I.svg":\n        assert "one continuous immersed arc" in svg and "transverse self-crossing" in svg, "RI SVG must encode a single immersed arc with a transverse double point"
+    assert "<svg" in svg and "<title" in svg and "<desc" in svg, f"SVG accessibility metadata incomplete: {path}"
+    if path == "diagramas/reidemeister-I.svg":
+        assert "one continuous immersed arc" in svg and "transverse self-crossing" in svg, "RI SVG must encode a single immersed arc with a transverse double point"
 
 index = (BOOK / "index.md").read_text(encoding="utf-8")
 assert "Wh(C15)" in index and "em aberto" in index.lower()

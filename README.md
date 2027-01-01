@@ -607,3 +607,6 @@ Pesquisa C15: AH.7.706 homologada por CI — na família das 15 árvores gerador
 
 
 Pesquisa C15: AH.7.707 homologada por CI — classificação dos perfis de graus das 15 árvores geradoras em três perfis globais, com multiplicidades 8, 6 e 1.
+
+
+Pesquisa C15: AH.7.708 homologada por CI — distribuição dos diâmetros das árvores geradoras: 1 árvore com diâmetro 3, 6 com diâmetro 4 e 8 com diâmetro 5.

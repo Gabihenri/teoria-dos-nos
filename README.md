@@ -835,3 +835,5 @@ Nos casos não triviais, a ação em C₀/Γ(2) tem núcleo V₄ e imagem S₃, 
 **AH.7.839 — TN-V-008:** teste algébrico exato de incidência nos segmentos finitos implementado; isotopia continua em aberto.
 
 **AH.7.840 — TN-V-008:** grafo global de incidências finitas implementado; isotopia ainda não certificada.
+
+**AH.7.841 — TN-V-008:** auditoria exata de interseção de segmentos finitos em cada raiz candidata implementada; CI pendente. Nenhuma conclusão de isotopia.

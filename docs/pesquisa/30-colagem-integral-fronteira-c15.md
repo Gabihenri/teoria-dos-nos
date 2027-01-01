@@ -2803,3 +2803,17 @@ residual finito; não classifica a ação em \(\Gamma(2)\).
 
 Diário: `diario_de_pesquisa/etapa-583cz3ah7-764-c15-decomposicao-modulo-residual-2027-01-01.md`.
 CI: run `53127696699` concluído com sucesso (job `verify` e etapa `Verify residual module decomposition`).
+
+### 30.270 — AH.7.765-C15: reticulado de submódulos invariantes
+
+A auditoria enumera os subgrupos aditivos invariantes sob a ação
+residual de \(S_3\). Nos casos não triviais, há exatamente um
+submódulo próprio de dimensão um (a reta fixa) e um de dimensão dois
+(o complemento natural), com interseção trivial e soma igual a R.
+O reticulado de submódulos invariantes tem, portanto, quatro elementos:
+0, a reta fixa, o plano natural e R. Isso confirma a decomposição
+\(R\cong\mathbf1\oplus V_{nat}\) e exclui submódulos próprios
+invariantes adicionais.
+
+Diário: `diario_de_pesquisa/etapa-583cz3ah7-765-c15-reticulado-submodulos-residuais-2027-01-01.md`.
+CI: pendente.

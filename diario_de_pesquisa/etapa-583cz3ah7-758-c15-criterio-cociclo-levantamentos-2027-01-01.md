@@ -1,7 +1,7 @@
 # AH.7.758-C15 — critério de cociclo para levantamentos individuais
 
 **Data:** 2027-01-01  
-**Estado:** verificador e CI dedicados criados; homologação pendente.
+**Estado:** homologada por CI dedicada (run `53126441268`; job `verify` e etapa `Verify cochain criterion` concluídos com sucesso).
 
 Para um par \((A,B)\in G\) e uma transformação central compatível
 \(C\), define-se

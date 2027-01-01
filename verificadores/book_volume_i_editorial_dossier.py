@@ -42,6 +42,7 @@ assert "não aprovado para publicação" in visuals.lower(), "Reidemeister SVG m
 for path in [
     "diagramas/reidemeister-moves.svg",
     "diagramas/reidemeister-I.svg",
+    "diagramas/reidemeister-II.svg",
     "diagramas/unknot-reidemeister-I.svg",
     "diagramas/hopf-link.svg",
     "diagramas/hopf-group-comparison.svg",
@@ -53,6 +54,8 @@ for path in [
     assert "<svg" in svg and "<title" in svg and "<desc" in svg, f"SVG accessibility metadata incomplete: {path}"
     if path == "diagramas/reidemeister-I.svg":
         assert "one continuous immersed arc" in svg and "transverse self-crossing" in svg, "RI SVG must encode a single immersed arc with a transverse double point"
+    if path == "diagramas/reidemeister-II.svg":
+        assert "two transverse crossings" in svg and "crossing signs are opposite" in svg, "RII SVG must document two transverse crossings with opposite signs"
 
 index = (BOOK / "index.md").read_text(encoding="utf-8")
 assert "Wh(C15)" in index and "em aberto" in index.lower()
@@ -72,6 +75,6 @@ assert "Frente editorial prioritária — Livro, Volume I" in master
 print("PASS: 9 editorial dossier files exist and are non-empty, including the chapter 1–6 and chapter 4 translation audits.")
 print("PASS: chapter 4 English working translation exists and is explicitly marked unreviewed.")
 print("PASS: current chapter documents verified; chapter map and proposal cover 1–43.")
-print("PASS: six known SVG assets exist; dedicated RI figure describes a single immersed arc with one transverse double point.")
+print("PASS: seven known SVG assets exist; dedicated RI and RII figures include their declared crossing data.")
 print("PASS: MkDocs navigation, Pages deployment checks, README and master index include the book dossier.")
 print("LIMIT: checks are structural only; they do not validate mathematical correctness, translation quality, publisher acceptance, rights clearance or external peer review.")

@@ -814,3 +814,6 @@ Nos casos não triviais, a ação em C₀/Γ(2) tem núcleo V₄ e imagem S₃, 
 
 
 **AH.7.830 — TN-V-008:** auditoria racional exata dos extremos e dos cruzamentos; CI dedicada `53189842166` aprovada para os certificados aritméticos. A ordem dos extremos é preservada, mas não há alinhamento afim global nem interpolação poligonal relativa aos extremos demonstrada. A isotopia normal-form do Capítulo 33 continua distinta da identificação com os caminhos SVG. Ver [Capítulo 34, seção 34.7](docs/pesquisa/34-correspondencia-svg-modelo-reidemeister-III.md) e [diário AH.7.830](diario_de_pesquisa/etapa-583cz3ah7-830-tn-v-008-auditoria-extremos-interpolacao-poligonal-2027-01-01.md).
+
+
+**AH.7.831 — TN-V-008:** construída e certificada uma correspondência PL entre discos abstratos com seis extremos marcados, preservando a ordem cíclica. Isso não é ainda uma interpolação das poligonais SVG nem uma isotopia ambiente. Ver [Capítulo 34, seção 34.8](docs/pesquisa/34-correspondencia-svg-modelo-reidemeister-III.md) e [diário AH.7.831](diario_de_pesquisa/etapa-583cz3ah7-831-tn-v-008-correspondencia-pl-fronteira-marcada-2027-01-01.md).

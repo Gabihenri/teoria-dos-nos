@@ -1,4 +1,4 @@
-name: AH.7.789-C15 lift defect finite model
+name: AH.7.789-C15 exact integral lift defect
 on:
   push:
     paths:
@@ -14,5 +14,5 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.x'
-      - name: Verify lift defect in finite model
+      - name: Verify exact integral lifts and cube defect
         run: python verificadores/ah7789_c15_integral_lift_defect_finite_model.py

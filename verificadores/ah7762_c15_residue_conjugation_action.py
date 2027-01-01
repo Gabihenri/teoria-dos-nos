@@ -130,10 +130,21 @@ def main():
    H=complements[0]
    restricted={tuple(sorted(H).index(perm[x]) for x in sorted(H)) for perm in image}
    assert len(restricted)==6
+   stable_lines={frozenset((e,x)) for x in range(8) if x!=e
+                 and all(perm[x]==x for perm in image)}
+   stable_planes=set()
+   for a in range(8):
+    for b in range(a+1,8):
+     H0={e,a,b,R.index(mm(R[a],R[b]))}
+     if len(H0)==4 and all({perm[x] for x in H0}==H0 for perm in image):
+      stable_planes.add(frozenset(H0))
+   assert stable_lines=={frozenset(fixed)}
+   assert len(stable_planes)==1
+   plane=set(next(iter(stable_planes)))
+   assert fixed.intersection(plane)=={e}
    print(f"{name}, k={k}: |G|=24; image S3; kernel V4; "
-         f"orbits={sorted(orbit_sizes)}; fixed subspace dim=1; "
-         f"invariant complement dim=2; module = 1 + natural 2D; "
-         f"complements={len(complements)}.")
+         f"orbits={sorted(orbit_sizes)}; invariant subspaces by dimension "
+         f"0:1, 1:1, 2:1, 3:1; module = 1 + natural 2D.")
  print("PASS: conjugation on C0/Gamma(2) is well-defined and exhaustively checked.")
  print("No conclusion is drawn about conjugation on the infinite subgroup Gamma(2).")
 if __name__=="__main__": main()

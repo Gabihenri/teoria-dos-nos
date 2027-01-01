@@ -1,7 +1,7 @@
 # AH.7.878 — extração exata do grafo planar dos traços completos
 
 **Data:** 01/01/2027  
-**Estado:** verificador e CI adicionados; homologação pendente.
+**Estado:** homologada no escopo da extração combinatória; CI `53202953739` (success).
 
 A AH.877 encontrou domínios convexos que cobrem todos os caminhos. A AH.878 passa a codificar os próprios traços como grafos planares finitos: cada vértice original de cada poligonal é mantido, cada cruzamento geométrico entre fios é calculado exatamente e inserido como vértice, e cada segmento é subdividido em todos os pontos marcados que nele incidem.
 

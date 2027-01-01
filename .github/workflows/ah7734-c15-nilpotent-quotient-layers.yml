@@ -1,0 +1,17 @@
+name: AH.7.734-C15 nilpotent quotient layers
+on:
+  push:
+    paths:
+      - 'verificadores/ah7734_c15_nilpotent_quotient_layers.py'
+      - '.github/workflows/ah7734-c15-nilpotent-quotient-layers.yml'
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Verify quotient lattice layers
+        run: python verificadores/ah7734_c15_nilpotent_quotient_layers.py

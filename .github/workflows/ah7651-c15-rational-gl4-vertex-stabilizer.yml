@@ -1,0 +1,17 @@
+name: Verify AH.7.651 rational GL4 finite-vertex stabilizer
+on:
+  push:
+    paths:
+      - "verificadores/ah7651_c15_rational_gl4_vertex_stabilizer.py"
+      - ".github/workflows/ah7651-c15-rational-gl4-vertex-stabilizer.yml"
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Test rational maps on common vertices
+        run: python verificadores/ah7651_c15_rational_gl4_vertex_stabilizer.py

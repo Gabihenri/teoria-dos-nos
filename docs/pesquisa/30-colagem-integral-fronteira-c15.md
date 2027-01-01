@@ -1908,3 +1908,7 @@ A carga máxima dos vértices é 6 em oito árvores (dois vértices máximos), 7
 ### 30.226 — AH.7.720-C15: incidência entre maximizadores de carga geodésica
 
 A classificação conjunta (máximo de carga de aresta, máximo de carga de vértice, número de arestas maximizadoras, número de vértices maximizadores) é (8,8,2,1) em seis árvores, (9,6,1,2) em oito e (9,7,1,2) em uma. Em todas as 15 árvores há exatamente duas incidências entre arestas e vértices maximizadores: as duas arestas máximas incidem no único vértice máximo, ou a única aresta máxima incide nos dois vértices máximos. CI 53117435588 aprovada.
+
+### 30.227 — AH.7.721-C15: órbitas e estabilizadores das árvores com maximizadores
+
+A involução atua nas 15 árvores geradoras com nove órbitas: três unitárias e seis de tamanho dois. Assim, três árvores têm estabilizador de ordem 2 e doze têm estabilizador trivial. As assinaturas (tamanho da órbita, carga máxima de aresta, carga máxima de vértice, número de arestas máximas, número de vértices máximos, incidências máximas) ocorrem com multiplicidades: (1,8,8,2,1,2):2; (1,9,7,1,2,2):1; (2,8,8,2,1,2):2; (2,9,6,1,2,2):4. CI 53117678410 aprovada.

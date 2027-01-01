@@ -241,13 +241,11 @@ def main():
         print(f"  sampled integral C0 changes: local {c0_sample_local}/400; "
               f"w=1 {c0_sample_word}/400; both {c0_sample_both}/400; "
               f"distinct defects={len(distinct)}.")
-        if name=="M1" and k==1:
-            print("  canonical w images on x1,x2,x3:",
-                  defect[:3])
-            assert defect[0]==((1,0,0),(0,1,0,0))
-            assert defect[1]==((0,1,0),(1,1,0,0))
-            assert defect[2]==((0,0,1),(0,0,0,0))
-            assert all(defect[i]==GEN[i] for i in range(3,7))
+        print("  canonical w images on x1,x2,x3:", defect[:3])
+        assert defect[0]==((1,0,0),(0,1,0,0))
+        assert defect[1]==((0,1,0),(1,1,0,0))
+        assert defect[2]==((0,0,1),(0,0,0,0))
+        assert all(defect[i]==GEN[i] for i in range(3,7))
     print("PASS: exact integral center lattice, integral lifts, squares, commutators and cube.")
     print("LIMIT: calculations concern the encoded auxiliary N_v models and a finite sample")
     print("of C0; they do not identify the original C15 or decide the full extension split.")

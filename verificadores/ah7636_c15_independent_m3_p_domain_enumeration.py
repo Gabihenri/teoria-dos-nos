@@ -28,16 +28,20 @@ def mv(A,v):return tuple(sum(A[i][j]*v[j] for j in range(4)) for i in range(4))
 def canonical_edge(p,q):return (p,q) if p<q else (q,p)
 
 def families_for(H):
- dirs={tuple(int(i==j) for i in range(4)) for j in range(4)}
+ dirs={tuple(int(i==j) for j in range(4)) for j in range(4)}
  dirs.update(tuple(row) for row in H)
  canon=lambda n:min(tuple(n),tuple(-v for v in n))
  dirs={canon(n) for n in dirs}
  out=[]
  for n in sorted(dirs):
-  s=sum(abs(v) for v in n)
-  out.append((n,range(-2*s,2*s+1)))
+  # Exact level range over P([0,1]^4), not the smaller standard cube.
+  coeff=tuple(sum(Q(n[i])*P[i][j] for i in range(4)) for j in range(4))
+  lo=sum(min(Q(0),x) for x in coeff)
+  hi=sum(max(Q(0),x) for x in coeff)
+  kmin=(2*lo).__floor__()
+  kmax=(2*hi).__ceil__()
+  out.append((n,range(kmin,kmax+1)))
  return out
-
 def enumerate_in_parallelepiped(H):
  fam=families_for(H)
  planes=[(n,k) for n,ks in fam for k in ks]

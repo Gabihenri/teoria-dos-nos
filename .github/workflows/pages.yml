@@ -54,6 +54,9 @@ jobs:
           test -s site/livro-volume-I/visual-inventory/index.html
           test -s site/diagramas/reidemeister-I.svg
           grep -Fq 'one continuous immersed arc' site/diagramas/reidemeister-I.svg
+          test -s site/diagramas/reidemeister-II.svg
+          grep -Fq 'two transverse crossings' site/diagramas/reidemeister-II.svg
+          grep -Fq 'crossing signs are opposite' site/diagramas/reidemeister-II.svg
           test -s site/livro-volume-I/manuscript-standard/index.html
           test -s site/livro-volume-I/author-decisions/index.html
           test -s site/livro-volume-I/audit-capitulos-01-06/index.html

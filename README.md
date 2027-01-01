@@ -525,3 +525,7 @@ A CI [53100070476](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/5310
 ## Atualização editorial — AH.7.687-C15 (01/01/2027)
 
 A CI [53100415493](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/53100415493) certificou as decomposições residuais 1+6 e 1+19 após a remoção da vizinhança do vértice isolado. O separador induz uma aresta no grafo transportado e um triângulo no padrão. Resultado combinatório, sem conclusão topológica. Consulte o [registro AH.7.687-C15](diario_de_pesquisa/etapa-583cz3ah7-687-c15-decomposicao-vizinhanca-isolado-2027-01-01.md) e a [seção 30.193](docs/pesquisa/30-colagem-integral-fronteira-c15.md).
+
+## Atualização editorial — AH.7.688-C15 (01/01/2027)
+
+A CI [53101150870](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/53101150870) homologou a decomposição dos graus dos vértices do separador: grau total = incidência com a componente maior + grau interno no separador + adjacência ao vértice isolado. Os perfis diferem entre o grafo transportado e o padrão, mantendo o resultado no âmbito combinatório. Consulte o [registro AH.7.688-C15](diario_de_pesquisa/etapa-583cz3ah7-688-c15-perfil-interface-separador-2027-01-01.md) e a [seção 30.194](docs/pesquisa/30-colagem-integral-fronteira-c15.md).

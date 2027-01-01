@@ -363,6 +363,6 @@ O quociente \(W_i=H^1(F_2)/\operatorname{im}H^1(\mathbb Z)\) é útil para conta
 
 **AH.7.563-C15 (31/12/2026):** recomputação dos padrões detalhados de estabilizadores de AH.547–548 usando a base saturada corrigida, sem impor previamente a realização dos cinco subgrupos abstratos. CI pendente.
 
-**AH.7.563-C15:** homologada computacionalmente (CI `53062568293`): cinco padrões de estabilizadores em M1, M2 e M3; 4096 verificações de invariância sob mudanças centrais; transporte M2–M3 aprovado no ansatz finito. **AH.7.564-C15:** auditoria de órbitas de gauge em andamento.
+**AH.7.563-C15:** homologada computacionalmente (CI `53062568293`): cinco padrões de estabilizadores em M1, M2 e M3; 4096 verificações de invariância sob mudanças centrais; transporte M2–M3 aprovado no ansatz finito. **AH.7.564-C15:** homologada computacionalmente no escopo finito (CI `53062857853`): a regressão de órbitas, estabilizadores e transporte foi aprovada. Isso não classifica todas as extensões centrais nem resolve `Wh(C15)`.
 
 **AH.7.565-C15 (31/12/2026):** a ação de mudança de levantamento tem núcleo de dimensão 3 em M1 e dimensão 2 em M2/M3; pelo teorema órbita-estabilizador, isso explica as 64, 16 e 16 órbitas já enumeradas no ansatz finito. A prova estrutural e o verificador exato foram registrados; homologação depende da CI AH.565. Isso não identifica as órbitas com classes de \(H^2\), não prova completude do ansatz e não resolve \(\operatorname{Wh}(C_{15})\).

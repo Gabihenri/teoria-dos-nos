@@ -817,3 +817,5 @@ Nos casos não triviais, a ação em C₀/Γ(2) tem núcleo V₄ e imagem S₃, 
 
 
 **AH.7.831 — TN-V-008:** construída e certificada uma correspondência PL entre discos abstratos com seis extremos marcados, preservando a ordem cíclica. Isso não é ainda uma interpolação das poligonais SVG nem uma isotopia ambiente. Ver [Capítulo 34, seção 34.8](docs/pesquisa/34-correspondencia-svg-modelo-reidemeister-III.md) e [diário AH.7.831](diario_de_pesquisa/etapa-583cz3ah7-831-tn-v-008-correspondencia-pl-fronteira-marcada-2027-01-01.md).
+
+**AH.7.832 — TN-V-008:** construídos colares poligonais concretos nos dois painéis e cartas PL para um disco-modelo comum, com seis extremos marcados e contenção exata dos fios. Isso ainda não é uma isotopia entre as poligonais. Ver [Capítulo 34, seção 34.9](docs/pesquisa/34-correspondencia-svg-modelo-reidemeister-III.md) e [diário AH.7.832](diario_de_pesquisa/etapa-583cz3ah7-832-tn-v-008-cartas-pl-colares-2027-01-01.md).

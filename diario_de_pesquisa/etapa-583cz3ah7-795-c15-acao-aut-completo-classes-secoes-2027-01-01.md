@@ -1,36 +1,48 @@
 # AH.7.795-C15 — ação de Aut(N) nas duas classes de seções
 
 **Data:** 2027-01-01  
-**Estado:** verificador e workflow criados; CI pendente.
+**Estado:** homologada por CI dedicada; run 53138208326, job verify, etapa Verify full Aut action on two K-orbits.
 
-## Questão
+## Resultado
 
-AH.794 classificou duas órbitas sob o núcleo integral K=H×C0
-no conjunto de seções S4. Nesta etapa calculamos a ação do
-quociente completo G=Aut(N)/K sobre essas duas classes.
+A ação induzida pelo quociente completo G=Aut(N)/K≅S4
+nas duas classes de seções sob conjugação por K é trivial,
+nos 21 casos cobertos:
+M1, k=1,…,8; M2/M3, k=2,…,8.
 
-## Ação induzida
-
-Para g∈G e um levantamento a_g∈Aut(N), a ação sobre uma seção
-s é normalizada por
+Para cada um dos 24 elementos g∈G, escolhemos um levantamento
+integral a_g e calculamos a seção normalizada
 \[
 s^{a_g}(h)=a_g\,s(g^{-1}hg)\,a_g^{-1}.
 \]
-A pré-composição por conjugação interna g^{-1}hg é necessária
-para que a seção resultante continue induzindo a identidade
-no quociente G.
+As duas classes de K permaneceram individualmente fixas.
+A CI verificou a ação para todos os 24 elementos em cada caso.
 
-A escolha do levantamento a_g não deve alterar a classe
-K-conjugada, pois dois levantamentos do mesmo g diferem por K.
-O verificador escolhe um levantamento integral explícito para
-cada um dos 24 elementos de G≅S4, calcula a imagem dos três
-geradores de Coxeter e reduz a seção resultante às duas classes
-de AH.794.
+Consequentemente, as duas classes encontradas na AH.794
+permanecem distintas mesmo sob a ação de todo Aut(N) nos
+modelos auxiliares estudados. Não há identificação adicional
+entre elas por automorfismos externos ao núcleo K.
 
-## Escopo
+## Método
 
-A análise cobre M1, k=1,…,8 e M2/M3, k=2,…,8, os casos em
-que G≅S4 e as 512 seções foram enumeradas. Não inclui M2/M3,
-k=1, em que o grupo de imagem é D8 e a apresentação de seção
-precisa ser tratada separadamente. O resultado não se transfere
-automaticamente à colagem topológica original C15.
+O verificador reconstrói as 512 seções, suas oito órbitas H e
+as duas órbitas K. Para cada g∈S4, calcula a conjugação por um
+levantamento explícito e pré-compõe a seção por a conjugação
+interna h↦g⁻¹hg, preservando a projeção identidade no quociente.
+A seção resultante é localizada entre as 512 enumeradas e
+reduzida à sua classe K.
+
+A escolha de levantamento não altera a classe K, pois dois
+levantamentos do mesmo elemento de G diferem por K.
+CI 53138208326: sucesso.
+
+## Limites
+
+O resultado vale para as apresentações auxiliares e para os
+casos com G≅S4 enumerados. Não cobre M2/M3, k=1, cujo grupo
+de imagem é D8 e exige uma enumeração própria de seções.
+Não identifica M1–M3 com a colagem topológica original C15,
+nem resolve Wh(C15) ou a cisão da extensão topológica original.
+
+Verificador: verificadores/ah7795_c15_full_aut_action_on_s4_sections.py.
+Workflow: .github/workflows/ah7795-c15-full-aut-action-s4-sections.yml.

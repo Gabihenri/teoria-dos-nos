@@ -906,3 +906,6 @@ Nos casos não triviais, a ação em C₀/Γ(2) tem núcleo V₄ e imagem S₃, 
 
 
 **AH.7.858 — levantamento espacial homologado:** CI `53196742957` (success). A execução revalidou a ausência de auto-interseções nos pares não adjacentes e classificou os eventos algébricos de auto-incidência; auditou ainda 32 pares adjacentes e 28 instantes de colinearidade, sem retorno, sobreposição ou degeneração. Com alturas constantes `z_A=2`, `z_B=1`, `z_C=0`, a ordem A>B>C é estrita em todo o parâmetro. A candidata PL levantada é uma família de embeddings do tangle com extremos fixos e admite extensão ambiente relativa aos extremos. A conclusão limita-se à candidata explicitamente construída.
+
+
+**AH.7.859 — ponte combinatória Capítulo 33 / TN-V-008:** CI `53196999467` aprovada. O painel Before do SVG corresponde à forma normal em `t=+1/4`, e o painel After em `t=-1/4`, com a mesma ordem de cruzamentos por fio e a mesma relação over/under A>B>C. A sequência temporal do SVG é inversa à convenção do parâmetro no Capítulo 33. A correspondência é combinatória, não uma conjugação ambiente ponto a ponto.

@@ -57,3 +57,10 @@ Durante a revisão do próprio SVG, foi detectado e corrigido um defeito importa
 O verificador agora exige que a descrição SVG identifique uma única curva imersa e um ponto duplo transversal. Isso é uma checagem estrutural da declaração do desenho, não uma prova de que a parametrização gráfica é um modelo topológico correto. A revisão matemática independente continua obrigatória.
 
 A ponta de seta que aparecia indevidamente no ramo sobrepassante também foi removida; a seta de transformação entre os painéis permanece.
+
+## 9. Verificação final após a correção da conectividade
+
+- CI editorial run **53163234092**: sucesso, incluindo a checagem estrutural do SVG TN-V-006 e sua descrição de curva imersa única com ponto duplo transversal.
+- Pages run **53163234094**: sucesso; build, páginas essenciais, verificação do arquivo SVG publicado, configuração, artefato e deploy concluídos.
+- A inspeção direta via navegador externo das URLs públicas do inventário e do SVG retornou erro interno. Não declaro confirmação visual independente; o que está confirmado é a publicação pelo workflow e os testes do artefato.
+- O último commit de documentação deste diário foi posterior ao deploy acima; um rebuild de Pages para esse commit pode ainda estar na fila. O SVG e o verificador já estavam incluídos no commit publicado pelo run 53163234094.

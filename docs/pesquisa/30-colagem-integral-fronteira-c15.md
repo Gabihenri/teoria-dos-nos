@@ -3410,3 +3410,41 @@ original C15 não foi identificada com M1–M3; Wh(C15) permanece
 em aberto.
 
 Diário: diario_de_pesquisa/etapa-583cz3ah7-793-c15-acao-gamma2-orbitas-secoes-s4-2027-01-01.md.
+
+### 30.299 — AH.7.794-C15: duas órbitas livres de V4 nas classes de seções
+
+A ação residual identificada nas AH.792–AH.793 é
+V4≅C2×C2 sobre o conjunto das oito órbitas de seções sob H.
+A AH.794 calcula a decomposição desse conjunto sob V4:
+\[
+8=4+4.
+\]
+Há exatamente duas órbitas, cada uma com quatro elementos.
+As três permutações não triviais são involuções sem pontos fixos
+e comutam. Portanto, V4 age livremente e cada uma das duas
+órbitas é um torsor para V4.
+
+Na rotulagem do verificador, as quatro permutações são
+\[
+\begin{aligned}
+&(),\\
+&(0\ 2)(1\ 3)(4\ 6)(5\ 7),\\
+&(0\ 5)(1\ 4)(2\ 7)(3\ 6),\\
+&(0\ 7)(1\ 6)(2\ 5)(3\ 4).
+\end{aligned}
+\]
+A CI 53137692349 concluiu com sucesso e verificou o padrão
+em M1, k=1,…,8 e M2/M3, k=2,…,8.
+
+Como AH.793 demonstrou que Gamma(2) age trivialmente nas oito
+classes módulo H, e a imagem de C0/Gamma(2) é V4, as oito
+classes módulo H se agrupam em exatamente duas órbitas sob C0.
+Equivalentemente, no conjunto de seções da apresentação de S4,
+há exatamente duas classes de conjugação pelo núcleo integral
+K=H×C0 nos modelos auxiliares e parâmetros cobertos.
+
+**Escopo:** isso não classifica a conjugação por todo Aut(N_v)
+nem resolve a identificação do objeto topológico original C15
+com M1–M3. Wh(C15) permanece em aberto.
+
+Diário: diario_de_pesquisa/etapa-583cz3ah7-794-c15-orbitas-v4-classes-secoes-2027-01-01.md.

@@ -1,0 +1,20 @@
+name: Execute AH.7.551-C15 mod-2 equivalence obstruction
+on:
+  push:
+    branches: [main]
+    paths:
+      - "verificadores/ah7551_c15_mod2_integral_equivalence_obstruction.py"
+      - ".github/workflows/verify-stage583cz3ah7-551-c15.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  mod2-obstruction:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Verify mod-2 obstruction
+        run: python verificadores/ah7551_c15_mod2_integral_equivalence_obstruction.py

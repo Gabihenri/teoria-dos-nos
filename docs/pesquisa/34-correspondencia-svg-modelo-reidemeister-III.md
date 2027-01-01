@@ -242,3 +242,16 @@ Verificador: `verificadores/tn_v_008_finite_segment_event_audit.py`.
 **Estado:** CI `53193050732` na fila. Até a conclusão, nenhum resultado numérico da AH.841 é homologado. Mesmo após a CI, a lista de raízes candidata ainda requer prova de exaustividade e tratamento de colinearidade persistente. Não se afirma isotopia ambiente.
 
 Diário: [AH.7.841 — auditoria de interseção finita em todos os eventos algébricos](../diario_de_pesquisa/etapa-583cz3ah7-841-tn-v-008-auditoria-eventos-interseccao-finita-2027-01-01.md).
+
+
+## 34.19. AH.7.842 — deduplicação e colinearidade persistente
+
+A AH.842 agrupa registros de raízes que pertencem ao mesmo par de segmentos e ao mesmo instante algébrico, evitando contar repetidamente um único evento por causa de determinantes-fonte distintos. Os quatro polinômios de orientação são também examinados quanto à nulidade idêntica, que representa um caso não discreto e não pode ser descartado como se fosse uma lista vazia de raízes.
+
+O verificador distingue interseção própria, contato de extremo e evento apenas da reta-suporte. Registra separadamente pares com um ou mais polinômios identicamente nulos e pares em que os quatro o são.
+
+Verificador: `verificadores/tn_v_008_deduplicated_event_audit.py`.
+
+**Estado:** CI AH.842 `53193236660` na fila. Os números finais ainda não estão homologados. A análise da sobreposição ao longo de intervalos colineares e a prova de exaustividade dos eventos permanecem abertas; nenhuma isotopia é afirmada.
+
+Diário: [AH.7.842 — deduplicação de eventos e auditoria de colinearidade persistente](../diario_de_pesquisa/etapa-583cz3ah7-842-tn-v-008-deduplicacao-colinearidade-2027-01-01.md).

@@ -12,3 +12,10 @@ A verificação usa a forma normal (A(x)=(x,0,2)), (B(x)=(x,x,1)), (C_t(x)=(x,-x
 **Limite essencial:** a AH.864 verifica somente o esqueleto finito dos seis eventos de cruzamento e sua compatibilidade tridimensional. Não estende as correspondências a todos os pontos dos arcos, não constrói um mapa comum do disco e não prova conjugação ambiente relativa aos extremos. A diferença entre correspondência de eventos e correspondência geométrica global deve permanecer explícita.
 
 Verificador: `verificadores/tn_v_008_coherent_lifted_event_skeleton.py`. Workflow: `.github/workflows/tn-v-008-coherent-lifted-event-skeleton.yml`.
+
+
+## Resultado da CI — 01/01/2027
+
+CI AH.864 `53198252575`: **success**. Foram conferidos os seis eventos dos dois painéis. Before: AB em ((0,0)), alturas 2/1; AC em ((1/4,0)), alturas 2/0; BC em ((1/8,1/8)), alturas 1/0. After: AB em ((0,0)), alturas 2/1; AC em ((-1/4,0)), alturas 2/0; BC em ((-1/8,-1/8)), alturas 1/0. Em cada par, os dois ramos chegam à mesma coordenada projetada, com alturas distintas e na ordem A>B>C.
+
+O certificado confirma compatibilidade tridimensional do esqueleto dos cruzamentos. Não estende a correspondência ao interior completo dos arcos nem produz conjugação ambiente global.

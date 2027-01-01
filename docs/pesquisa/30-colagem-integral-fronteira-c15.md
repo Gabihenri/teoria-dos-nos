@@ -2454,3 +2454,33 @@ centrais de levantamento continuam necessários.
 
 Verificador: `verificadores/ah7749_c15_pairing_isometry_group.py`.
 Diário: `diario_de_pesquisa/etapa-583cz3ah7-749-c15-isometrias-forma-comutadores-2027-01-01.md`.
+
+### 30.255 — AH.7.750-C15: realização integral da forma de comutadores
+
+A forma \(\beta\) usada em AH.746 é realizada diretamente pelas
+matrizes integrais dos três modelos. Para \(K=H-I\), a imagem
+\(D=K\mathbb Z^4\) tem base nas colunas ativas: índices (0,1)
+em M1 e (0,3) em M2/M3. A aplicação \(\phi\) tal que
+\(Kv=D\phi(v)\) é \((v_1,v_2)\) em M1 e \((v_1,v_4)\)
+em M2/M3.
+
+Escolhendo \(u_1=e_1\) e \(u_2=e_2\) em M1, ou
+\(u_1=e_1\) e \(u_2=e_4\) em M2/M3, e tomando
+\(y_i=t_{2^{k-1}u_i}\), \(x=t_vg\), obtemos
+\[
+[y_1,x]=2^{k-1}D_1,\quad
+[y_2,x]=2^{k-1}D_2,\quad [y_1,y_2]=1
+\]
+módulo \(2^kD\). Portanto a forma efetiva é
+\[
+\beta((a,b,c),(a',b',c'))=(ac'+ca',bc'+cb').
+\]
+Isto confirma que a classificação AH.749, de ordem 24 e tipo
+\(AGL(2,2)\cong S_4\), aplica-se aos três modelos codificados.
+
+A conclusão não afirma que todas as 24 isometrias se levantem a
+automorfismos de \(N_v\); esse problema depende dos dados centrais
+da extensão.
+
+Verificador: `verificadores/ah7750_c15_integral_pairing_realization.py`.
+Diário: `diario_de_pesquisa/etapa-583cz3ah7-750-c15-realizacao-integral-forma-comutadores-2027-01-01.md`.

@@ -3304,3 +3304,36 @@ CI: run 53135972412 concluído com sucesso (job verify, etapa Verify full S4 Cox
 **Escopo:** a cisão demonstrada é a da extensão dos grupos auxiliares codificados M1–M3. Não se conclui que a colagem topológica original C15 esteja identificada com algum desses modelos. A cisão de qualquer extensão diretamente associada ao complexo original continua condicionada a essa identificação. A classe de Whitehead Wh(C15) permanece em aberto.
 
 Diário: diario_de_pesquisa/etapa-583cz3ah7-790-c15-relacoes-coxeter-s4-levantamentos-2027-01-01.md.
+
+### 30.296 — AH.7.791-C15: órbitas das seções de S4 por conjugação de H
+
+Na AH.790 foram construídas 512 seções da apresentação de
+Coxeter de S4 em cada modelo auxiliar e valor de k considerado.
+Nesta etapa, calculamos a ação simultânea por conjugação do
+subgrupo H=Hom(V,T)≅C2^6 sobre essas triplas de levantamentos.
+
+Em cada um dos 21 casos (M1, k=1,…,8; M2/M3, k=2,…,8),
+o conjunto das 512 seções se decompõe em exatamente oito órbitas,
+todas com cardinalidade 64:
+\[
+512=8\cdot64.
+\]
+Logo a ação de H é livre em cada seção, pois cada estabilizador
+é trivial, e cada órbita é um torsor para H. O conjunto de seções
+módulo conjugação por H tem exatamente oito classes.
+
+A CI 53136421356 concluiu com sucesso, job verify, etapa
+Verify H-conjugacy orbits of S4 sections. O verificador constrói
+as 512 seções, aplica todos os 64 elementos de H a cada tripla,
+confirma que a ação fecha no conjunto e calcula a partição em
+órbitas.
+
+**Limite:** essa classificação considera apenas H. O núcleo
+integral completo também contém C0, infinito; sua ação não foi
+classificada. Portanto, as oito órbitas não são necessariamente
+as classes de conjugação sob o núcleo integral completo ou sob
+todo Aut(N_v). O resultado continua restrito aos modelos
+auxiliares M1–M3 e aos valores de k enumerados; não identifica
+a colagem original C15 e não determina Wh(C15).
+
+Diário: diario_de_pesquisa/etapa-583cz3ah7-791-c15-orbitas-secoes-s4-conjugacao-h-2027-01-01.md.

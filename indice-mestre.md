@@ -1,5 +1,5 @@
 - [Etapa AH.7.565-C15 — núcleo da ação de mudança de levantamento e estabilizadores de gauge — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-565-c15-nucleo-acao-gauge-2026-12-31.md) — determina os núcleos exatos da ação finita: dimensão 3 em M1 e dimensão 2 em M2/M3; explica as contagens 64, 16 e 16 de órbitas. CI específica pendente.
-- [Etapa AH.7.564-C15 — auditoria de órbitas de gauge e estabilizadores — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-564-c15-orbitas-gauge-estabilizadores-2026-12-31.md).
+- [Etapa AH.7.564-C15 — auditoria de órbitas de gauge e estabilizadores — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-564-c15-orbitas-gauge-estabilizadores-2026-12-31.md) — homologada computacionalmente no ansatz finito (CI `53062857853`).
 - [Etapa AH.7.563-C15 — recomputação dos padrões de estabilizadores com kernel corrigido — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-563-c15-recomputacao-padroes-estabilizadores-kernel-corrigido-2026-12-31.md).
 - [Etapa AH.7.562-C15 — correção do termo central de ordenação no transporte M2–M3 — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-562-c15-correcao-termo-central-ordenacao-transporte-m2-m3-2026-12-31.md).
 - [Etapa AH.7.561-C15 — regressão consolidada da naturalidade M2–M3 — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-561-c15-regressao-consolidada-naturalidade-m2-m3-2026-12-31.md).

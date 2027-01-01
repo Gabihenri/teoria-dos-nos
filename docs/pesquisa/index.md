@@ -127,3 +127,9 @@ A próxima etapa deve explorar uma pergunta matemática distinta e não apenas r
 
 - [AH.7.681-C15 — invariantes de dominação dos grafos de adjacência](../diario_de_pesquisa/etapa-583cz3ah7-681-c15-invariantes-dominacao-grafos-2027-01-01.md) — `γ(G_t)=40` e `γ(G_s)=10`, com 24 e 21 conjuntos dominantes mínimos, respectivamente; CI aprovada.
 - [Capítulo 30, seção 30.187](30-colagem-integral-fronteira-c15.md) — resultados e limites de interpretação.
+
+
+## Atualização AH.7.682-C15 — conectividade por vértices
+
+- [AH.7.682-C15 — conectividade por vértices das componentes não triviais](../diario_de_pesquisa/etapa-583cz3ah7-682-c15-conectividade-vertices-grafos-2027-01-01.md) — conectividade 3 em ambas, com um único corte mínimo de três vértices em cada; CI aprovada.
+- [Capítulo 30, seção 30.188](30-colagem-integral-fronteira-c15.md) — resultado e limites de interpretação.

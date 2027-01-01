@@ -1606,3 +1606,8 @@ A transformação afim é aplicada aos extremos e à direção primitiva dos seg
 ## 30.167. Auditoria da cadeia de dependências (AH.7.600-C15)
 
 Os logs de AH.594 e AH.595 revelaram falha de importação: AH.594 referenciava um caminho inexistente de AH.583 em vez do verificador AH.593. O caminho foi corrigido. Uma auditoria estática com AST verifica sintaxe e existência das dependências locais literais de AH.594–599. Isso não valida os algoritmos matemáticos nem altera as falhas históricas; novas execuções são necessárias. CI pendente.
+
+
+## 30.168. Independência da ordem de enumeração das classes de suporte (AH.7.601-C15)
+
+A partição dos segmentos finitos em classes de suportes é reconstruída em quatro ordens determinísticas e comparada como conjunto de conjuntos de chaves geométricas canônicas. Também se verifica que a relação binária coincide com a pertença à mesma classe. O teste é restrito aos registros finitos de AH.583 e não demonstra completude global no toro. CI pendente.

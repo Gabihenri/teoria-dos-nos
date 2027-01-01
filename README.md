@@ -473,3 +473,10 @@ Consulte o [Capítulo 30 atualizado](docs/pesquisa/30-colagem-integral-fronteira
 A AH.7.675 recalculou os grafos de adjacência das famílias transportada e padrão e suas imagens sob as 384 isometrias assinadas. A auditoria corrigiu dois erros da AH.657: a contagem de arestas e a identificação das faces do cubo. Com a fronteira geométrica correta, os grafos têm respectivamente 48 nós/30 arestas e 31 nós/156 arestas; cada um possui 384 imagens distintas e estabilizador trivial. A convenção antiga é preservada apenas como histórico (48/27 e 28/110 nós/arestas). A CI `53093932108` foi aprovada.
 
 O resultado é estritamente finito e combinatório; não demonstra equivalência ou não-equivalência topológica global nem resolve a classe de Whitehead pertinente a C15. Consulte o [registro AH.7.675-C15](diario_de_pesquisa/etapa-583cz3ah7-675-c15-invariantes-grafo-adjacencia-isometrias-2027-01-01.md), o [capítulo 30, seção 30.181](docs/pesquisa/30-colagem-integral-fronteira-c15.md) e o [índice-mestre](indice-mestre.md).
+
+
+## Atualização editorial — AH.7.676-C15 (01/01/2027)
+
+A auditoria independente por determinantes racionais de Cramer reproduziu os grafos da AH.675: transportado 48 nós/30 arestas e padrão 31/156, com coincidência integral dos histogramas de graus e das multiplicidades dos testemunhos. A CI `53094927376` foi aprovada. A primeira execução identificou e corrigiu uma conversão inadequada do lado direito duplicado dos hiperplanos; o resultado final passou sem alterar os dados geométricos da etapa anterior.
+
+O certificado é finito e combinatório; não resolve equivalência topológica global nem a classe de Whitehead pertinente a C15. Consulte o [registro AH.7.676-C15](diario_de_pesquisa/etapa-583cz3ah7-676-c15-auditoria-independente-cramer-2027-01-01.md), o [capítulo 30, seção 30.182](docs/pesquisa/30-colagem-integral-fronteira-c15.md) e o [índice-mestre](indice-mestre.md).

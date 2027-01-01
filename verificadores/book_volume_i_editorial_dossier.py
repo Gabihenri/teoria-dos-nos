@@ -62,6 +62,8 @@ for path in [
     if path == "diagramas/reidemeister-III.svg":
         assert "consistent spatial height order A above B above C" in svg, "RIII SVG must state a consistent total height order"
         assert "triple point occurs only in the intermediate projection" in svg, "RIII SVG must distinguish projected triple point from spatial link"
+        assert "M120 430 L330 315 M350 305 L440 255 M460 245 L600 165" in svg and "M120 250 L450 250 L600 275" in svg, "RIII Before panel endpoints must be separated"
+        assert "M920 430 L1020 375 M1040 365 L1130 315 M1150 305 L1400 155" in svg and "M920 190 L1240 365 M1260 375 L1400 470" in svg and "M920 370 L1400 370" in svg, "RIII After panel endpoints must be separated while preserving the horizontal overstrand"
 
 index = (BOOK / "index.md").read_text(encoding="utf-8")
 assert "Wh(C15)" in index and "em aberto" in index.lower()
@@ -81,6 +83,6 @@ assert "Frente editorial prioritária — Livro, Volume I" in master
 print("PASS: 9 editorial dossier files exist and are non-empty, including the chapter 1–6 and chapter 4 translation audits.")
 print("PASS: chapter 4 English working translation exists and is explicitly marked unreviewed.")
 print("PASS: current chapter documents verified; chapter map and proposal cover 1–43.")
-print("PASS: eight known SVG assets exist; RI/RII/RIII declarations and corrected RII layout are checked.")
+print("PASS: eight known SVG assets exist; RI/RII/RIII declarations, corrected RII layout, and separated RIII endpoints are checked.")
 print("PASS: MkDocs navigation, Pages deployment checks, README and master index include the book dossier.")
 print("LIMIT: checks are structural only; they do not validate mathematical correctness, translation quality, publisher acceptance, rights clearance or external peer review.")

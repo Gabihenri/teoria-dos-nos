@@ -305,7 +305,7 @@
 
 - [Etapa AH.7.585-C15 — classes toroidais dos extremos — 01/01/2027](diario_de_pesquisa/etapa-583cz3ah7-585-c15-classes-extremos-toro-2027-01-01.md) — quociente dos extremos por translações inteiras; segmentos ainda não colados.
 
-- [Etapa AH.7.586-C15 — incidência extremos-segmentos — 01/01/2027](diario_de_pesquisa/etapa-583cz3ah7-586-c15-incidencia-extremos-segmentos-2027-01-01.md) — grafo de incidência dos descritores no toro; CI pendente.
+- [Etapa AH.7.586-C15 — incidência extremos-segmentos — 01/01/2027](diario_de_pesquisa/etapa-583cz3ah7-586-c15-incidencia-extremos-segmentos-2027-01-01.md) — grafo de incidência dos descritores no toro; CI `53131631733` homologada.
 
 - [Etapa AH.7.587-C15 — germes tangentes e continuidade — 01/01/2027](diario_de_pesquisa/etapa-583cz3ah7-587-c15-germes-tangentes-continuidade-2027-01-01.md) — candidatos a concatenação colinear e invariância afim.
 

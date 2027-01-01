@@ -1,0 +1,20 @@
+name: Verify AH.7.602-C15 representative independence
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'verificadores/ah7602_c15_representative_independence.py'
+      - '.github/workflows/ah7602-c15-representative-independence.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  representative-independence:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Compare exact normalized interval unions for every representative
+        run: python verificadores/ah7602_c15_representative_independence.py

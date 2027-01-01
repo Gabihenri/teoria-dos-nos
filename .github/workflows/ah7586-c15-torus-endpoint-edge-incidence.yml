@@ -1,0 +1,20 @@
+name: Verify AH.7.586-C15 torus endpoint-edge incidence
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'verificadores/ah7586_c15_torus_endpoint_edge_incidence.py'
+      - '.github/workflows/ah7586-c15-torus-endpoint-edge-incidence.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  incidence:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Verify endpoint-edge incidence relation
+        run: python verificadores/ah7586_c15_torus_endpoint_edge_incidence.py

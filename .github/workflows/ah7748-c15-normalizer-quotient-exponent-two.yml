@@ -1,0 +1,17 @@
+name: AH.7.748-C15 exponent-two normalizer quotient
+on:
+  push:
+    paths:
+      - 'verificadores/ah7748_c15_normalizer_quotient_exponent_two.py'
+      - '.github/workflows/ah7748-c15-normalizer-quotient-exponent-two.yml'
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Verify exponent-two normalizer quotient
+        run: python verificadores/ah7748_c15_normalizer_quotient_exponent_two.py

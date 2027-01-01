@@ -1,7 +1,9 @@
 # AH.7.761-C15 — quociente residual módulo 2
 
 **Data:** 2027-01-01  
-**Estado:** verificador e CI criados; execução pendente.
+**Estado:** verificador e CI criados; execução pe
+
+AH.7.761-C15: homologada por CI dedicada corrigida (run `53127058557`; job `verify` e etapa `Verify residual kernel mod-2 quotient` concluídos com sucesso). As duas execuções anteriores falharam por referências incorretas ao módulo importado e foram corrigidas.ndente.
 
 ## Resultado estrutural
 

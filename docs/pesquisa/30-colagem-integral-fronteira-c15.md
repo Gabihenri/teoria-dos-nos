@@ -1299,3 +1299,10 @@ Detalhes: [AH.7.559-C15](../../diario_de_pesquisa/etapa-583cz3ah7-559-c15-audito
 AH.560 verifica separadamente que a matriz \(P\) é unimodular, que suas identidades de entrelaçamento valem nos dois sentidos e que a base saturada corrigida de M3 é a imagem da base de M2. Isso não substitui a validação do transporte dos parâmetros centrais.
 
 Detalhes: [AH.7.560-C15](../../diario_de_pesquisa/etapa-583cz3ah7-560-c15-transporte-integral-bidirecional-m2-m3-2026-12-31.md).
+
+
+## 30.128 — AH.7.561-C15: regressão consolidada da naturalidade
+
+A etapa reúne os verificadores de transporte dos parâmetros centrais, naturalidade da mudança de seção, covariância dos levantamentos centrais e equivalência integral bidirecional. Os testes finitos são regressões computacionais e não ampliam o escopo matemático para uma classificação completa de extensões.
+
+Detalhes: [AH.7.561-C15](../../diario_de_pesquisa/etapa-583cz3ah7-561-c15-regressao-consolidada-naturalidade-m2-m3-2026-12-31.md).

@@ -140,4 +140,9 @@ A auditoria estrutural do capítulo técnico, com inventário, riscos de leitura
 
 ## Síntese algébrica do Capítulo 30 — rascunho
 
-Foi preparado um [rascunho de síntese algébrica](capitulo-30-sintese-algebrica-rascunho.md) para as seções 30.1–30.26. Ele distingue o cálculo da fronteira externa em (K_0(R)), o resultado sobre a classe do representante (F_3^{(4)}) em (operatorname{Wh}(C_{15})), os reticulados de levantamentos estudados e a questão ainda aberta de identificar a colagem geométrica original C15 com o modelo algébrico. O rascunho depende de revisão matemática e não está liberado para submissão.
+Foi preparado um [rascunho de síntese algébrica](capitulo-30-sintese-algebrica-rascunho.md) para as seções 30.1–30.26. Ele distingue o cálculo da fronteira externa em \\(K_0(R)\\), o resultado sobre a classe do representante \\(F_3^{(4)}\\) em \\(\\operatorname{Wh}(C_{15})\\), os reticulados de levantamentos estudados e a questão ainda aberta de identificar a colagem geométrica original C15 com o modelo algébrico. O rascunho depende de revisão matemática e não está liberado para submissão.
+
+
+## Síntese de Cartan–Leray e cohomologia — rascunho
+
+Foi preparado um [rascunho de síntese das seções 30.27–30.104](capitulo-30-sintese-cartan-leray-cohomologia-rascunho.md). Ele organiza os diferenciais da sequência espectral, a cohomologia integral aditiva, os produtos cup, Bockstein/UCT, ciclos bar, reconstrução de (H_2), estruturas spin e a auditoria das extensões centrais. Mantém os limites dos modelos auxiliares e não identifica esses resultados com a colagem original C15.

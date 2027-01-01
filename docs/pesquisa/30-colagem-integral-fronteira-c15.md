@@ -1830,3 +1830,9 @@ A contração das três classes L com vizinhanças idênticas (tamanhos 4, 5 e 6
 ### 30.209 — AH.7.703-C15: automorfismos do quociente
 
 A enumeração exata dos automorfismos que preservam a bipartição do quociente AH.702 encontrou grupo de ordem 2. As órbitas de vértices são {C0}, {S2}, {C1,C2} e {S0,S1}; as órbitas de arestas são {C0-S2}, {C0-S0,C0-S1}, {C1-S1,C2-S0} e {C1-S2,C2-S2}. A simetria não trivial troca S0↔S1 e C1↔C2, fixando C0 e S2. CI 53110078548 aprovada. Resultado estritamente combinatório.
+
+
+
+### 30.210 — AH.7.704-C15: árvores geradoras do quociente
+
+Aplicando o Teorema da Árvore de Kirchhoff ao grafo quociente AH.702, o determinante de um cofator da matriz laplaciana foi calculado por eliminação de Bareiss, com aritmética inteira exata. O resultado é **15 árvores geradoras** para o quociente de 6 vértices e 7 arestas. CI 53110837351 aprovada. É um invariante combinatório do quociente finito, não uma conclusão topológica.

@@ -30,9 +30,9 @@ def main():
   hist={}
   for x,y in sections:
    A=prev.prev.prev.prev.center_free_matrix(x);B=prev.prev.prev.prev.center_free_matrix(y)
-   sig=prev.sig(A,B);dim=4-prev.rank_q(prev.comm_eq_rows(A,B))
+   sig=prev.prev.sig(A,B);dim=4-prev.prev.rank_q(prev.prev.comm_eq_rows(A,B))
    if dim==2:
-    assert B==A or B==prev.neg(A)
+    assert B==A or B==prev.prev.neg(A)
     in_gamma2=(mod2(A)==I)
     # C_GL2Z={±I,±A}; intersect with Gamma(2).
     stab=4 if in_gamma2 else 2

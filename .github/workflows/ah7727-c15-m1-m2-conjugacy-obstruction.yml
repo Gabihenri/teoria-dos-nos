@@ -1,0 +1,19 @@
+name: AH.7.727-C15 M1-M2 origin-preserving conjugacy obstruction
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'verificadores/ah7727_c15_m1_m2_origin_preserving_conjugacy_obstruction.py'
+      - '.github/workflows/ah7727-c15-m1-m2-conjugacy-obstruction.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python verificadores/ah7727_c15_m1_m2_origin_preserving_conjugacy_obstruction.py

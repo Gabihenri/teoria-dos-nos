@@ -1,7 +1,7 @@
 # AH.7.785-C15 — núcleo cíclico do produto amalgamado
 
 **Data:** 2027-01-01  
-**Estado:** verificador criado; CI pendente.
+**Estado:** homologada por CI corrigida (run `53131677995`; job `verify`, etapa `Verify cyclic amalgam kernel`, sucesso). A primeira execução continha uma cardinalidade incorreta para a união de dois fatores; corrigida de 16 para 12.
 
 Escolha dois Sylow distintos A,B de S4. Temos
 \(A\cong B\cong D_8\), \(C=A\cap B=V_4\), e

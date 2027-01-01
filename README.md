@@ -853,3 +853,6 @@ Nos casos não triviais, a ação em C₀/Γ(2) tem núcleo V₄ e imagem S₃, 
 
 
 **AH.7.844 — CI aprovada (`53193746538`):** a síntese reexecutou os verificadores de eventos finitos, células racionais e colinearidade persistente, confirmando os invariantes esperados. Isotopia ambiente permanece sem certificação.
+
+
+**AH.7.845 — reconciliação de eventos TN-V-008:** compara o ledger global de instantes algébricos com o ledger local por par de segmentos. A distinção entre 108 instantes e 214 grupos locais é explicitada; CI própria pendente.

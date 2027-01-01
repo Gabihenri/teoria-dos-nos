@@ -84,8 +84,10 @@ def solve(rows,rhs,n):
     a[i]=[u^v for u,v in zip(a[i],a[r])]
   piv.append(c);r+=1
  for row in a:
-  if not any(row[:n]) and row[n]:return False
- return True
+  if not any(row[:n]) and row[n]:return None
+ sol=[0]*n
+ for i,col in enumerate(piv):sol[col]=a[i][n]
+ return tuple(sol)
 def main():
  for name in ("M2","M3"):
   for k in (1,2,3):
@@ -112,9 +114,21 @@ def main():
      for i,val in enumerate(base):
       rows.append(tuple(cols[j][i] for j in range(24)));rhs.append(val)
      tested+=1
-     if solve(rows,rhs,24):found=True;break
+     sol=solve(rows,rhs,24)
+     if sol is not None:
+      found=True
+      witness=(A1,C1,h01,A2,C2,h02,sol)
+      break
     if found:break
    print(f"{name}, k={k}: quotient={kind}; center-map pairs tested={tested}; global-section solution={found}")
+   if found:
+    A1,C1,h01,A2,C2,h02,sol=witness
+    L1=tuple(tuple(sol[4*i+j] for j in range(3)) for i in range(4))
+    L2=tuple(tuple(sol[12+4*i+j] for j in range(3)) for i in range(4))
+    x=lift(A1,C1,linear_h(h01,sol[:12]))
+    y=lift(A2,C2,linear_h(h02,sol[12:]))
+    assert outputs(kind,x,y)==(0,)*36
+    print(f"  witness linear corrections L1={L1}; L2={L2}")
  print("PASS: affine GF(2) systems exhaust all linear cochain corrections for each generator center-map pair.")
  print("LIMIT: finite quotient only; no conclusion on integral Aut(N_v) splitting.")
 if __name__=="__main__":main()

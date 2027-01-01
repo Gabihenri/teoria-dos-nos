@@ -1,0 +1,27 @@
+name: Verify AH.7.836 rational event cells
+on:
+  push:
+    branches: [main]
+    paths:
+      - "verificadores/tn_v_008_common_disk_transport.py"
+      - "verificadores/tn_v_008_event_root_isolation.py"
+      - "verificadores/tn_v_008_event_cell_classification.py"
+      - "diario_de_pesquisa/etapa-583cz3ah7-836-tn-v-008-classificacao-celulas-eventos-2027-01-01.md"
+      - ".github/workflows/tn-v-008-event-cell-classification.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  classify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Install exact algebra dependency
+        run: python -m pip install sympy
+      - name: Compile verifier
+        run: python -m py_compile verificadores/tn_v_008_event_cell_classification.py
+      - name: Classify rational event cells
+        run: python verificadores/tn_v_008_event_cell_classification.py

@@ -1789,3 +1789,8 @@ A CI [53104453207](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/5310
 ## 30.201 — AH.7.695-C15: pontos de articulação dos núcleos
 
 A CI [53104832955](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/53104832955) confirmou zero pontos de articulação em ambos os núcleos de incidência sem pontes. Portanto, os dois grafos são biconexos: a remoção de qualquer vértice individual não os desconecta. Isso, somado à ausência de pontes já certificada, descreve robustez combinatória sob remoção única de vértice ou aresta; não informa a conectividade por remoções múltiplas nem estabelece equivalência topológica. Ver [registro AH.7.695-C15](../diario_de_pesquisa/etapa-583cz3ah7-695-c15-pontos-articulacao-nucleos-incidencia-2027-01-01.md).
+
+
+## 30.202 — AH.7.696-C15: conectividade por vértices
+
+A CI [53105789289](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/53105789289) confirmou conectividade por vértices 3 no núcleo transportado e 2 no núcleo padrão. No transportado, foi encontrado um corte mínimo de três vértices (o lado separador), cuja remoção deixa seis componentes unitárias. No padrão, foram encontrados dois cortes mínimos de tamanho 2; a testemunha S0,S2 deixa componentes de tamanhos [1,1,1,1,1,1,10]. A diferença é combinatória e não determina equivalência topológica. Ver [registro AH.7.696-C15](../diario_de_pesquisa/etapa-583cz3ah7-696-c15-conectividade-vertices-nucleos-2027-01-01.md).

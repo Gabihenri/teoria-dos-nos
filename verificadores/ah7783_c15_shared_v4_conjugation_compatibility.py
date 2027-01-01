@@ -51,7 +51,7 @@ for P in sylow:
  assert V4<=P
  reps=[g for g in P if g not in V4]
  matrices={conjugation_matrix(g) for g in reps}
- assert len(matrices)==2
+ assert len(matrices)==1
  assert I not in matrices
  nontrivial=next(iter(matrices))
  assert mm(nontrivial,nontrivial)==I

@@ -772,3 +772,4 @@ Nos casos não triviais, a ação em C₀/Γ(2) tem núcleo V₄ e imagem S₃, 
 - AH.7.802-C15: CI 53141364070 aprovada; a reflexão explícita admite 512 pares de twists válidos em cada M2/M3 (fibra afim dimensão 9). Classificação global e cisão continuam abertas.
 - AH.7.803-C15: CI 53141627443 aprovada; comparação exata das fibras afins M2/M3: 512 pontos cada, direções distintas que geram F₂¹² e interseção de 64 pontos. Resultado restrito à fibra escolhida.
 - AH.7.804-C15: CI 53141878404 aprovada; interseção afim M2/M3 explicitada por base de dimensão 6 e seis equações lineares independentes. Escopo restrito à fibra da AH.802.
+- AH.7.805-C15: CI 53142206795 aprovada; fibras de twists M2/M3 equivalentes por transformação afim abstrata GL(6,2)×GL(6,2). Não implica equivalência de grupos nem topológica.

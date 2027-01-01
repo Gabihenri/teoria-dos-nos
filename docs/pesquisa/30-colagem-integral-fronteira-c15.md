@@ -1611,3 +1611,8 @@ Os logs de AH.594 e AH.595 revelaram falha de importação: AH.594 referenciava 
 ## 30.168. Independência da ordem de enumeração das classes de suporte (AH.7.601-C15)
 
 A partição dos segmentos finitos em classes de suportes é reconstruída em quatro ordens determinísticas e comparada como conjunto de conjuntos de chaves geométricas canônicas. Também se verifica que a relação binária coincide com a pertença à mesma classe. O teste é restrito aos registros finitos de AH.583 e não demonstra completude global no toro. CI pendente.
+
+
+## 30.169. Independência da escolha do representante de suporte (AH.7.602-C15)
+
+Para cada classe finita de suportes transladados, cada segmento é usado sucessivamente como âncora. Os intervalos são alinhados e normalizados relativamente à coordenada da âncora; as uniões são comparadas exatamente em \(\mathbb Q\). A igualdade para todas as escolhas verifica independência da representação dentro da família enumerada, sem provar completude global do 1-esqueleto toroidal. CI pendente.

@@ -17,9 +17,9 @@ def rank2(vectors):
 def main():
     GL2=ah.ah.GL2
     I=((1,0),(0,1))
-    for name in ah.MODELS:
+    for name in ah.ah.MODELS:
         for k in range(1,9):
-            q=ah.split_data(name,k)
+            q=ah.ah.split_data(name,k)
             qvals=[q((1,0,0)),q((0,1,0)),q((0,0,1))]
             W=[v[2:] for v in qvals]
             r=rank2(W)

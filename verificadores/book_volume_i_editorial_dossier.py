@@ -8,7 +8,7 @@ BOOK = ROOT / "docs" / "livro-volume-I"
 required = [
     "index.md", "proposal-en.md", "chapter-map-pt.md",
     "submission-checklist.md", "visual-inventory.md",
-    "manuscript-standard.md", "author-decisions.md",
+    "manuscript-standard.md", "author-decisions.md", "audit-capitulos-01-06.md",
 ]
 for name in required:
     p = BOOK / name
@@ -25,7 +25,7 @@ assert rows == set(range(1, 44)), f"chapter map must explicitly cover 1–43; go
 proposal = (BOOK / "proposal-en.md").read_text(encoding="utf-8")
 for n in range(1, 44):
     assert re.search(rf"(?m)^{n}\.\s+\*\*", proposal), f"proposal synopsis missing chapter {n}"
-assert "not yet written" in proposal.lower(), "planned chapters must be labelled as not written"
+assert "not yet written" in proposal.lower(), "planned chapters must be labelled as not written"\naudit = (BOOK / "audit-capitulos-01-06.md").read_text(encoding="utf-8")\nfor n in range(1, 7):\n    assert f"Capítulo {n} —" in audit, f"editorial audit missing chapter {n}"\nassert "não pronta" in audit.lower() or "não liberado" in audit.lower(), "audit must not falsely certify sample readiness"
 
 visuals = (BOOK / "visual-inventory.md").read_text(encoding="utf-8")
 for path in [
@@ -47,13 +47,13 @@ mkdocs = (ROOT / "mkdocs.yml").read_text(encoding="utf-8")
 assert "Livro — Volume I:" in mkdocs and "livro-volume-I/index.md" in mkdocs
 pages = (ROOT / ".github" / "workflows" / "pages.yml").read_text(encoding="utf-8")
 assert "site/livro-volume-I/index.html" in pages
-assert "site/livro-volume-I/proposal-en/index.html" in pages
+assert "site/livro-volume-I/proposal-en/index.html" in pages\nassert "site/livro-volume-I/audit-capitulos-01-06/index.html" in pages
 readme = (ROOT / "README.md").read_text(encoding="utf-8")
 assert "docs/livro-volume-I/index.md" in readme
 master = (ROOT / "indice-mestre.md").read_text(encoding="utf-8")
 assert "Frente editorial prioritária — Livro, Volume I" in master
 
-print("PASS: 7 editorial dossier files exist and are non-empty.")
+print("PASS: 8 editorial dossier files exist and are non-empty, including the chapter 1–6 audit.")
 print("PASS: 32 current chapter documents verified; chapter map and proposal cover 1–43.")
 print("PASS: 5 known SVG assets exist and contain title/description metadata.")
 print("PASS: MkDocs navigation, Pages deployment checks, README and master index include the book dossier.")

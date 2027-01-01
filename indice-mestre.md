@@ -388,3 +388,5 @@
 - **AH.7.684-C15 — Conectividade por arestas:** homologada computacionalmente; conectividade 3 em ambas as componentes não triviais, com um único corte mínimo em cada (decomposições 1+9 e 1+22). CI 53098751375 aprovada. [Registro](diario_de_pesquisa/etapa-583cz3ah7-684-c15-conectividade-arestas-2027-01-01.md).
 
 - **AH.7.685-C15 — Vizinhança do vértice isolado:** homologada; o único corte mínimo de três arestas coincide com a estrela de um vértice de grau 3 em cada grafo. CI 53099422558 aprovada. [Registro](diario_de_pesquisa/etapa-583cz3ah7-685-c15-vizinhanca-vertice-isolado-2027-01-01.md).
+
+- **AH.7.686-C15 — Relação entre cortes mínimos de vértices e arestas:** homologada; em ambos os grafos, o separador mínimo único por vértices coincide com a vizinhança do vértice isolado pelo corte mínimo por arestas. CI 53100070476 aprovada. [Registro](diario_de_pesquisa/etapa-583cz3ah7-686-c15-relacao-cortes-vertices-arestas-2027-01-01.md).

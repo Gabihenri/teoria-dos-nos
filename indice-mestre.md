@@ -252,3 +252,5 @@
 - [Etapa AH.7.584-C15 — auditoria dos extremos — 01/01/2027](diario_de_pesquisa/etapa-583cz3ah7-584-c15-auditoria-extremos-incidencias-2027-01-01.md) — separação entre vértices do arranjo e cortes do domínio fundamental.
 
 - [Etapa AH.7.585-C15 — classes toroidais dos extremos — 01/01/2027](diario_de_pesquisa/etapa-583cz3ah7-585-c15-classes-extremos-toro-2027-01-01.md) — quociente dos extremos por translações inteiras; segmentos ainda não colados.
+
+- [Etapa AH.7.586-C15 — incidência extremos-segmentos — 01/01/2027](diario_de_pesquisa/etapa-583cz3ah7-586-c15-incidencia-extremos-segmentos-2027-01-01.md) — grafo de incidência dos descritores no toro; CI pendente.

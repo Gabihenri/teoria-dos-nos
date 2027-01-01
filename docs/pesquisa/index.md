@@ -209,3 +209,9 @@ A próxima etapa deve explorar uma pergunta matemática distinta e não apenas r
 
 - [AH.7.697-C15 — classificação dos cortes mínimos de vértices](../diario_de_pesquisa/etapa-583cz3ah7-697-c15-classificacao-cortes-minimos-vertices-2027-01-01.md) — dois cortes de tamanho 2, com componentes residuais classificados.
 - [Capítulo 30, seção 30.203](30-colagem-integral-fronteira-c15.md) — resultados e limites.
+
+
+## Atualização AH.7.698-C15 — perfis de folhas dos cortes mínimos
+
+- [AH.7.698-C15 — perfis de folhas dos cortes mínimos](../diario_de_pesquisa/etapa-583cz3ah7-698-c15-perfis-folhas-cortes-minimos-2027-01-01.md) — seis folhas e bloco 10 no corte {S0,S2}; cinco folhas e bloco 11 no corte {S1,S2}.
+- [Capítulo 30, seção 30.204](30-colagem-integral-fronteira-c15.md) — resultados e limites.

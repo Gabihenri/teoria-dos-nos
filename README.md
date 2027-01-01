@@ -342,3 +342,5 @@ O quociente \(W_i=H^1(F_2)/\operatorname{im}H^1(\mathbb Z)\) é útil para conta
 **Atualização AH.7.552-C15 (31/12/2026):** foi encontrada uma matriz unimodular explícita de determinante -1 que conjuga (H_M2,a_M2) a (H_M3,a_M3). Isso demonstra equivalência dos pares distinguidos, mas não ainda dos dados completos das extensões centrais. O verificador de AH.550 também foi corrigido: sua busca anterior omitia uma solução particular do sistema afim.
 
 **AH.7.553-C15 (31/12/2026):** iniciado o transporte dos parâmetros centrais \((c,b,q)\) entre M2 e M3 pela matriz unimodular de AH.552. A etapa permanece em verificação até a conclusão da CI; não se antecipa equivalência das extensões completas.
+
+**AH.7.554-C15 (31/12/2026):** registrada a naturalidade algébrica das mudanças de seção sob a isomorfia M2–M3, condicionada à isomorfia de grupos e ao transporte de AH.553. CI ainda pendente; não se amplia o resultado para além do ansatz de classe dois.

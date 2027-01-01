@@ -1,29 +1,36 @@
 # AH.7.816-C15 — níveis de congruência superiores de Γ(2)
 
 **Data:** 2027-01-01  
-**Estado:** verificador e workflow criados; CI pendente.
+**Estado:** homologada por CI dedicada; run 53146557264, job verify, etapa Verify higher Gamma(2) congruence levels.
 
-## Objetivo
+## Resultado
 
-Refinar as oito órbitas modulares AH.815 elevando a redução
-de módulo 4 e 8 para módulos 16 e 32.
+A imagem gerada de Γ(2) tem:
+- ordem 512 módulo 16;
+- ordem 4096 módulo 32.
 
-## Método
+Em M2 e M3, k=1, os 16 pares distintos obtidos pela
+enumeração permanecem divididos em exatamente 8 órbitas
+sob as imagens modulares de Γ(2), tanto módulo 16 quanto
+módulo 32. Cada órbita contém exatamente 2 dos 16 pares.
 
-Gerar as imagens finitas de Γ(2) por −I, E12(2), E21(2)
-nos módulos 16 e 32. Recalcular as órbitas de conjugação
-simultânea dos 16 pares de matrizes distintos enumerados
-em M2/M3, k=1.
+Assim, a partição modular observada nos níveis 4 e 8
+permanece igual nos níveis 16 e 32, nos dois modelos.
 
-## Interpretação
+CI 53146557264 aprovada.
 
-Se dois pares se separam em qualquer nível de congruência,
-não podem ser conjugados por Γ(2) integral. Se permanecem
-na mesma órbita modular, isso continua sendo apenas uma
-condição necessária, não uma equivalência integral.
+## Consequência rigorosa
+
+Os oito blocos modulares distintos fornecem pelo menos
+8 classes de conjugação integral distintas por Γ(2)
+entre os 16 pares enumerados. A coincidência entre níveis
+4, 8, 16 e 32 não demonstra que a partição estabilizou
+em todos os níveis. Pares dentro do mesmo bloco modular
+não estão provados conjugados integralmente.
 
 ## Limites
 
-A análise cobre a coleção finita de 16 pares e os níveis
-16 e 32. Não prova estabilidade em todos os níveis nem
-classifica as órbitas integrais completas.
+O resultado cobre apenas os 16 pares distintos da busca
+finita em M2/M3, k=1. Não classifica as órbitas integrais
+completas, não decide a cisão integral e não determina
+Wh(C15).

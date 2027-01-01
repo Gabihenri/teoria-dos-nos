@@ -2757,3 +2757,19 @@ Para todos os casos não triviais examinados, a imagem da ação tem ordem 6 e d
 Verificador: `verificadores/ah7762_c15_residue_conjugation_action.py`.
 Diário: `diario_de_pesquisa/etapa-583cz3ah7-762-c15-acao-conjugacao-quociente-residual-2027-01-01.md`.
 CI: run `53127179729` concluído com sucesso (job `verify` e etapa `Verify residual conjugation action`).
+
+### 30.268 — AH.7.763-C15: núcleo da ação residual
+
+Nos casos não triviais, AH.756 e AH.762 identificam \(G\cong S_4\)
+e a imagem da ação em \(C_0/\Gamma(2)\) com \(S_3\). O núcleo tem
+ordem quatro e, sendo normal em \(S_4\), é o subgrupo de Klein
+\(V_4\). Assim, a ação residual fatoriza por \(S_4/V_4\cong S_3\).
+O verificador reforçado testa diretamente a ordem, o expoente, a
+comutatividade e a normalidade do núcleo. Para M2/M3 com k=1, o
+quociente residual é trivial.
+
+Isso não determina a ação sobre o subgrupo infinito \(\Gamma(2)\)
+e não decide a cisão da extensão integral.
+
+Diário: `diario_de_pesquisa/etapa-583cz3ah7-763-c15-nucleo-acao-residual-v4-2027-01-01.md`.
+CI: pendente.

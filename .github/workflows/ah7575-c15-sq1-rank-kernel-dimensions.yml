@@ -1,0 +1,21 @@
+name: Verify AH.7.575-C15 Sq1 rank and kernel dimensions
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'verificadores/ah7575_c15_sq1_rank_kernel_dimensions.py'
+      - 'verificadores/ah7470_c15_additive_cohomology.py'
+      - '.github/workflows/ah7575-c15-sq1-rank-kernel-dimensions.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  dimensions:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Verify Sq1 ranks and kernels
+        run: python verificadores/ah7575_c15_sq1_rank_kernel_dimensions.py

@@ -3081,7 +3081,7 @@ Isso permanece uma conclusão da extensão finita residual; não
 classifica a restrição da extensão integral com núcleo C0.
 
 Diário: `diario_de_pesquisa/etapa-583cz3ah7-781-c15-sylow2-imagem-quociente-residual-2027-01-01.md`.
-CI: pendente.
+CI: run `53131275927` concluído com sucesso (job `verify`, etapa `Verify shared V4 conjugation compatibility`).
 
 ### 30.287 — AH.7.782-C15: interseções dos Sylow 2 e geração de S4
 

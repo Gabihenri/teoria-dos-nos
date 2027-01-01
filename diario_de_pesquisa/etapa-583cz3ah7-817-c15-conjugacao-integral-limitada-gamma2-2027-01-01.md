@@ -1,33 +1,38 @@
-# AH.7.817-C15 — busca limitada de conjugação integral por Γ(2)
+# AH.7.817-C15 — conjugação integral por Γ(2) na coleção finita
 
 **Data:** 2027-01-01  
-**Estado:** verificador e workflow criados; CI pendente.
+**Estado:** homologada por CI dedicada; run 53147648524, job verify, etapa Verify bounded integral Gamma(2) conjugacy.
 
-## Objetivo
+## Resultado
 
-Testar explicitamente conjugadores integrais entre os
-16 pares distintos de matrizes encontrados em cada modelo
-M2/M3, k=1, respeitando X≡I (mod 2).
+Enumeraram-se as 244 matrizes X∈GL(2,Z) com entradas
+em [-8,8] e X≡I (mod 2). Para cada par de matrizes,
+testou-se a conjugação simultânea exata
+X A X⁻¹=A', X B X⁻¹=B'.
 
-## Método
+Em cada modelo M2 e M3, os 16 pares distintos dividem-se
+em exatamente 4 componentes, cada uma com 4 pares.
+Todas as fusões dentro de cada componente possuem
+testemunhas explícitas X, unimodulares, congruentes à
+identidade módulo 2.
 
-Enumerar todas as matrizes 2×2 com entradas no intervalo
-[-8,8], determinante ±1 e congruência X≡I (mod 2).
-Para cada X, testar simultaneamente X A X⁻¹=A' e
-X B X⁻¹=B'. Construir componentes conexas da relação
-de conjugação testemunhada.
+A AH.815 corrigida mostrou que há 4 órbitas distintas
+módulo 4 sob a imagem completa de Γ(2). Pares em blocos
+modulares diferentes não podem ser conjugados integralmente.
+Como AH.817 fornece conjugadores integrais explícitos
+conectando os quatro pares dentro de cada bloco, conclui-se
+que a coleção finita possui exatamente 4 órbitas integrais
+sob Γ(2), em cada modelo M2/M3.
 
-## Interpretação
-
-Cada fusão encontrada é uma conjugação integral real,
-pois o verificador apresenta um X unimodular explícito.
-A ausência de conjugador dentro da caixa [-8,8]^4 não
-prova não conjugação: pode haver testemunha com entradas
-maiores.
+CI 53147648524 aprovada. Busca: 244 conjugadores.
 
 ## Limites
 
-Busca limitada a entradas de módulo ≤8, à coleção de
-16 pares por modelo e ao quociente livre do centro.
-Não classifica órbitas integrais completas nem decide
-cisão da extensão ou Wh(C15).
+A classificação é exata para os 16 pares distintos
+produzidos pela enumeração de seções, não para todas as
+seções possíveis nem para todos os níveis k. A caixa
+[-8,8]^4 não prova ausência de conjugadores maiores entre
+blocos; a separação entre os quatro blocos vem do invariante
+modular completo módulo 4. Não classifica o espaço inteiro
+de automorfismos de N_v, não decide a cisão integral e
+não determina Wh(C15).

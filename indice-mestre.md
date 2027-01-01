@@ -456,3 +456,5 @@
 - **AH.7.711-C15** — índices de Wiener das 15 árvores geradoras: W=29 (1), W=31 (6), W=35 (8); soma 495 e média 33. CI 53114227339 aprovada. Diário: `diario_de_pesquisa/etapa-583cz3ah7-711-c15-indice-wiener-arvores-geradoras-2027-01-01.md`.
 
 - **AH.7.712-C15** — transmissões dos vértices: C0/S2 têm perfil (7:4, 9:6, 11:3, 15:2); C1/C2/S0/S1 têm (9:4, 11:5, 13:3, 15:3). CI 53114880063 aprovada. Diário: `diario_de_pesquisa/etapa-583cz3ah7-712-c15-transmissao-vertices-arvores-geradoras-2027-01-01.md`.
+
+- **AH.7.713-C15** — raio 2 em 7 árvores e raio 3 em 8; perfis de excentricidades (2,2,3,3,3,3), (2,3,3,3,4,4), (3,3,4,4,5,5), com multiplicidades 1, 6 e 8. CI 53114969674 aprovada. Diário: `diario_de_pesquisa/etapa-583cz3ah7-713-c15-excentricidade-raio-centros-2027-01-01.md`.

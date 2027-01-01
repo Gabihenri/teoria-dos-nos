@@ -962,3 +962,8 @@ Nos casos não triviais, a ação em C₀/Γ(2) tem núcleo V₄ e imagem S₃, 
 ## Volume I — auditoria editorial do Capítulo 30
 
 A auditoria estrutural do Capítulo 30 foi registrada em [docs/livro-volume-I/audit-capitulo-30-pt.md](docs/livro-volume-I/audit-capitulo-30-pt.md). O cabeçalho do capítulo técnico e a notação da seção 30.336 foram reconciliados com o estado até AH.829. O capítulo continua em desenvolvimento: modelos auxiliares e enumerações finitas não identificam a colagem original C15, e \\(\\mathrm{Wh}(C15)\\) permanece em aberto.
+
+
+### Capítulo 30 — síntese algébrica em revisão
+
+Foi criado o [rascunho de síntese algébrica](docs/livro-volume-I/capitulo-30-sintese-algebrica-rascunho.md), separando a fronteira externa em (K_0), a classe residual do representante em (operatorname{Wh}(C_{15})), os levantamentos integrais parciais e a lacuna topológica da colagem original. É material para revisão matemática, não texto liberado para submissão.

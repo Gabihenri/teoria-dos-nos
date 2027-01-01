@@ -1414,3 +1414,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa AH.7.583-C15 — quociente toroidal das arestas — 01/01/2027](etapa-583cz3ah7-583-c15-quociente-arestas-toro-2027-01-01.md) — identificação por translações inteiras e vetor de deslocamento.
 
 - [Etapa AH.7.584-C15 — auditoria dos extremos — 01/01/2027](etapa-583cz3ah7-584-c15-auditoria-extremos-incidencias-2027-01-01.md) — auditoria racional dos extremos dos segmentos.
+
+- [Etapa AH.7.585-C15 — classes toroidais dos extremos — 01/01/2027](etapa-583cz3ah7-585-c15-classes-extremos-toro-2027-01-01.md) — classes racionais módulo \(\mathbb Z^4\).

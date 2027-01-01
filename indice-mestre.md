@@ -575,3 +575,4 @@
 - **AH.7.768-C15** — anel de endomorfismos equivariantes do módulo residual: F₂ × F₂; dois projetores não triviais; CI `53128336351` homologada.
 - **AH.7.769-C15** — estabilizador dos fatores residuais: GL(1,2) × GL(2,2) ≅ S₃; automorfismos S₃-equivariantes apenas identidade; CI `53128590367` homologada.
 - **AH.7.770-C15** — fatoração da ação residual: S₄/V₄ ≅ S₃; representação em R inflada do quociente; CI pendente.
+- **AH.7.771-C15** — Hom_{S₃}(V₄,R) ≅ F₂: somente mapa nulo e identificação com o plano natural; CI pendente.

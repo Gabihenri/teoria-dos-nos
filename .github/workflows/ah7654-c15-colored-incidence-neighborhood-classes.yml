@@ -1,0 +1,17 @@
+name: Verify AH.7.654 colored incidence neighborhood classes
+on:
+  push:
+    paths:
+      - "verificadores/ah7654_c15_colored_incidence_neighborhood_classes.py"
+      - ".github/workflows/ah7654-c15-colored-incidence-neighborhood-classes.yml"
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Classify exact plane neighborhoods
+        run: python verificadores/ah7654_c15_colored_incidence_neighborhood_classes.py

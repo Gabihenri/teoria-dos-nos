@@ -667,3 +667,5 @@ A prioridade imediata é preparar o Livro, Volume I de Teoria dos Nós. Dossiê 
 - **TN-V-008 — correspondência geométrica:** [Capítulo 34](docs/pesquisa/34-correspondencia-svg-modelo-reidemeister-III.md). Coordenadas recalculadas diretamente dos caminhos SVG; correção de B–C After para (76360/67,20780/67). A correspondência por isotopia direta com o modelo normal-form ainda não está demonstrada.
 
 - **Volume I — auditoria TN-V-008, etapa 017:** verificador limpo de referência antiga duplicada para B–C After; coordenada preservada em (76360/67, 20780/67); inventário editorial sincronizado em 34 capítulos. A CI deve confirmar a execução final.
+
+- **Livro Volume I — Etapa Editorial 018:** Capítulo 33, seção 33.5, agora contém a construção explícita do campo vetorial suave compacto-suportado e a prova relativa à fronteira do bloco K. A correspondência direta com os poligonais do TN-V-008 permanece em aberto.

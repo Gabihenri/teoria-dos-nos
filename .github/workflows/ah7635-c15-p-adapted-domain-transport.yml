@@ -1,0 +1,24 @@
+name: Verify AH.7.635-C15 P-adapted M2 domain transport
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'verificadores/ah7635_c15_p_adapted_domain_transport.py'
+      - 'verificadores/ah7529_c15_class2_central_lift_constraints.py'
+      - 'verificadores/ah7626_c15_local_quotient_germ_reconstruction.py'
+      - 'verificadores/ah7611_c15_component_endpoint_incidence.py'
+      - 'verificadores/ah7613_c15_local_germ_orientation.py'
+      - '.github/workflows/ah7635-c15-p-adapted-domain-transport.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  p-adapted-domain:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Verify P-adapted domain transport
+        run: python verificadores/ah7635_c15_p_adapted_domain_transport.py

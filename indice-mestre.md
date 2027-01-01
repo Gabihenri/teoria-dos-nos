@@ -506,3 +506,6 @@
 
 
 - **AH.7.735-C15** — centros dos quocientes \(Q_k=\Gamma/2^kD\): \(Z(Q_k)\cong\mathbb Z^2\oplus C_2^2\), para M1–M3 e todo \(k\ge1\); nenhum elemento com componente de holonomia é central. CI dedicada a confirmar. Diário: `diario_de_pesquisa/etapa-583cz3ah7-735-c15-centros-quocientes-nilpotentes-2027-01-01.md`.
+
+
+- **AH.7.736-C15** — centralizadores em \(Q_k\): para translações, o centralizador é todo \(Q_k\) ou o subgrupo de translações; para \(t_vg\), é \(L_k\sqcup(v+L_k)g\), abeliano. CI dedicada a confirmar. Diário: `diario_de_pesquisa/etapa-583cz3ah7-736-c15-centralizadores-quocientes-nilpotentes-2027-01-01.md`.

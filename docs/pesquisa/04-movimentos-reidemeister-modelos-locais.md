@@ -48,7 +48,7 @@ O movimento III envolve três ramos, cada par dos quais participa de um cruzamen
 
 A admissibilidade exige que os três ramos tenham uma ordem de altura coerente. Em particular, o ramo que passa pela região do cruzamento deve permanecer acima ou abaixo dos outros dois de maneira compatível com a realização espacial. Um desenho com alturas contraditórias não representa um movimento III de diagramas de enlaces.
 
-**Lema 5.1 (preservação local no tipo III).** Um movimento III admissível preserva o tipo de enlace.
+**Figura 5.1 (movimento III).** [Diagrama vetorial](../../diagramas/reidemeister-III.svg): três ramos A, B e C com ordem total de altura A acima de B acima de C nos dois estados. As lacunas indicam os subpassantes. O ponto triplo aparece somente na projeção crítica intermediária. O desenho é provisório e aguarda revisão matemática independente.\n\n**Lema 5.1 (preservação local no tipo III).** Um movimento III admissível preserva o tipo de enlace.
 
 **Demonstração.** Escolha uma bola \(B\) que contenha os três segmentos envolvidos e nenhum outro trecho do enlace. A configuração espacial inicial pode ser deformada continuamente para a configuração final deslocando o ramo designado, sem permitir interseção entre os ramos espaciais. O cruzamento triplo ocorre apenas na projeção crítica intermediária; não é um ponto triplo do enlace em \(\mathbb R^3\). A deformação é relativa à fronteira da bola e, estendida pela identidade fora dela, define uma isotopia ambiente. \(\square\)
 

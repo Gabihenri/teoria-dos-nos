@@ -869,3 +869,10 @@ As classes \(Sq^1\) das classes adicionais de \(H^1(\mathbb F_2)\) aparecem como
 A AH.569 resolveu o último produto que a etapa AH.568 havia deixado em aberto: o produto das duas classes adicionais \(u_1,u_2\) em M1. O cálculo dá \(u_1u_2=[c_{01}]\), uma classe não nula da base explícita de \(H^2(M_1;\mathbb F_2)\). Ao mesmo tempo, o pareamento completo permite escrever todas as entradas das tabelas de multiplicação de grau (1,1), incluindo os produtos entre classes integrais reduzidas e classes adicionais.
 
 O posto da imagem cup é 6 em M1, portanto todo \(H^2(M_1;\mathbb F_2)\) é gerado por produtos de classes de grau um. Em M2 e M3, a imagem tem dimensão 2 e é gerada por \([b_3]\) e \([c_{03}]\). Assim, a multiplicação em grau (1,1) está fechada para as bases escolhidas. A ressalva de AH.513 continua conceitualmente correta: não se obtém automaticamente um produto canônico no quociente por classes integrais; o resultado é uma tabela completa para representantes complementares fixados.
+
+
+## 01/01/2027 — a tabela cup completa e a última direção de M1
+
+Depois de completar o pareamento bar, a AH.569 calculou o produto das duas classes adicionais \(u_1,u_2\) em M1. O resultado \(u_1u_2=[c_{01}]\) é não nulo e fornece a sexta direção independente da imagem cup. A tabela completa de \(H^1(\mathbb F_2)\otimes H^1(\mathbb F_2)\to H^2(\mathbb F_2)\) foi então registrada para as bases escolhidas nos três modelos.
+
+A imagem do produto cup tem dimensão 6 em M1, cobrindo todo \(H^2(M_1;\mathbb F_2)\), e dimensão 2 em M2/M3. O resultado fecha a multiplicação em grau (1,1), mas não torna canônico o produto no quociente das classes adicionais: a tabela depende dos representantes complementares fixados. Permanecem em aberto os produtos de graus superiores e a torção de Whitehead.

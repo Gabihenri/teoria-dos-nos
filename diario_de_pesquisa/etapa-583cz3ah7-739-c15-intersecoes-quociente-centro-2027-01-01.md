@@ -1,7 +1,7 @@
 # AH.7.739-C15 — interseções e quociente central
 
 **Data:** 2027-01-01  
-**Estado:** resultado corrigido; CI anterior aprovada apenas para a versão anterior, a nova correção aguarda CI.
+**Estado:** versão corrigida homologada por CI dedicada (run `53124105804`; job `verify` e etapa de verificação concluídos com sucesso).
 
 Seja \(Z=Z(Q_k)=L_k/N\), \(N=2^kD\).
 A identificação \(\Lambda/L_k\cong D/N\cong(C_{2^k})^2\)

@@ -3094,3 +3094,15 @@ a enumeração finita não decide a cisão integral.
 
 Diário: `diario_de_pesquisa/etapa-583cz3ah7-782-c15-intersecoes-sylow2-geracao-s4-2027-01-01.md`.
 CI: pendente.
+
+### 30.288 — AH.7.783-C15: compatibilidade das ações locais sobre V4
+
+A ação de conjugação de S4 sobre V4 tem núcleo V4 e imagem
+\(GL(2,2)\cong S3\). Cada Sylow D8 induz uma das três involuções
+não triviais da imagem; quaisquer duas geram GL(2,2). Portanto
+as ações locais sobre o V4 compartilhado são restrições compatíveis
+de uma ação global única. Isso não determina os cociclos da
+extensão não abeliana com núcleo C0.
+
+Diário: `diario_de_pesquisa/etapa-583cz3ah7-783-c15-compatibilidade-conjugacao-v4-comum-2027-01-01.md`.
+CI: pendente.

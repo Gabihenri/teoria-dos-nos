@@ -145,3 +145,8 @@ A próxima etapa deve explorar uma pergunta matemática distinta e não apenas r
 
 - [AH.7.685-C15 — vizinhança do vértice isolado](../diario_de_pesquisa/etapa-583cz3ah7-685-c15-vizinhanca-vertice-isolado-2027-01-01.md) — corte mínimo por arestas igual à estrela de um vértice de grau 3 em cada grafo; CI aprovada.
 - [Capítulo 30, seção 30.191](30-colagem-integral-fronteira-c15.md) — resultado e limites de interpretação.
+
+## Atualização AH.7.686-C15 — relação entre cortes mínimos
+
+- [AH.7.686-C15 — relação entre cortes mínimos de vértices e arestas](../diario_de_pesquisa/etapa-583cz3ah7-686-c15-relacao-cortes-vertices-arestas-2027-01-01.md) — separador mínimo por vértices igual à vizinhança do vértice isolado pelo corte mínimo por arestas; CI aprovada.
+- [Capítulo 30, seção 30.192](30-colagem-integral-fronteira-c15.md) — resultado e limites de interpretação.

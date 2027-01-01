@@ -5,7 +5,7 @@
 
 ## 1. Reidemeister I — TN-V-006
 
-O SVG codifica uma única curva imersa com uma única autointerseção declarada. As derivadas das duas cúbicas que chegam ao ponto repetido (915,270) são (120,-75) e (60,60). Seu determinante é 11700, não nulo. Portanto, o cruzamento é transversal no modelo local. O verificador agora deriva esses vetores diretamente das cúbicas do SVG.
+O SVG codifica uma única curva imersa com uma única autointerseção declarada. As derivadas das duas cúbicas que chegam ao ponto repetido (915,270) são (120,-75) e (60,60). Seu determinante é 11700, não nulo. Portanto, o cruzamento é transversal no modelo local. O verificador agora deriva esses vetores diretamente das cúbicas do SVG. A revisão das exportações de produção também detectou e corrigiu a posição da seta de orientação: ela agora está na extremidade real do arco completo, e não no fim do redesenho parcial do sobrepassante.
 
 A lacuna branca identifica o ramo subpassante; o redesenho do primeiro ramo identifica o sobrepassante. A figura mostra uma das variantes de curl. A variante espelhada/sinal oposto não está apresentada em painel separado e deve ser acrescentada se a exposição do capítulo exigir as duas possibilidades.
 

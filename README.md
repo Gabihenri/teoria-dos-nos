@@ -695,3 +695,6 @@ Pesquisa C15 — AH.7.739: quociente pelo centro e interseções dos subgrupos a
 
 
 Correção AH.738–739: quociente central generalizado diedral; normalidade dos subgrupos de holonomia somente em k=1.
+
+
+Pesquisa C15 — AH.7.740: órbitas de conjugação dos subgrupos abelianos maximais em M1–M3.

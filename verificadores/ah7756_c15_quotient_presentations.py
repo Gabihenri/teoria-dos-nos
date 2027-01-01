@@ -11,8 +11,10 @@ ah=importlib.util.module_from_spec(spec); spec.loader.exec_module(ah)
 ID=(ah.ident(3),ah.ident(2)) if hasattr(ah,"ident") else (
  tuple(tuple(int(i==j) for j in range(3)) for i in range(3)),
  tuple(tuple(int(i==j) for j in range(2)) for i in range(2)))
+def mm(A,B):
+    return tuple(tuple(sum(A[i][r]*B[r][j] for r in range(len(B)))%2 for j in range(len(B[0]))) for i in range(len(A)))
 def mul(x,y):
-    return ah.mm(x[0],y[0]),ah.mm(x[1],y[1])
+    return mm(x[0],y[0]),mm(x[1],y[1])
 def power(x,n):
     z=ID
     for _ in range(n): z=mul(z,x)

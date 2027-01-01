@@ -3,6 +3,7 @@ on:
   push:
     paths:
       - 'diagramas/reidemeister-I.svg'
+      - 'diagramas/reidemeister-I-mirror.svg'
       - 'diagramas/reidemeister-II.svg'
       - 'diagramas/reidemeister-III.svg'
       - 'scripts/export_reidemeister_production.sh'
@@ -21,7 +22,7 @@ jobs:
         run: bash scripts/export_reidemeister_production.sh
       - name: Validate PDF and EPS files
         run: |
-          for name in I II III; do
+          for name in I I-mirror II III; do
             test -s "diagramas/producao/reidemeister-${name}.pdf"
             test -s "diagramas/producao/reidemeister-${name}.eps"
             head -c 5 "diagramas/producao/reidemeister-${name}.pdf" | grep -q '%PDF-'

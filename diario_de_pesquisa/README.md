@@ -1467,4 +1467,4 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 
 - [Etapa editorial 002 — auditoria dos capítulos 1–6 (01/01/2027)](etapa-editorial-livro-volume-I-002-auditoria-capitulos-01-06-2027-01-01.md) — diagnóstico individual, riscos matemáticos/bibliográficos, candidatos a amostra e pendências editoriais.
 
-- [Etapa editorial 004 — modelo local de Reidemeister I (01/01/2027)](etapa-editorial-livro-volume-I-004-modelo-local-reidemeister-I-2027-01-01.md) — figura vetorial TN-V-006 criada; CI 53162319564 e Pages 53162319542 aprovadas; revisão matemática pendente.
+- [Etapa editorial 004 — modelo local de Reidemeister I (01/01/2027)](etapa-editorial-livro-volume-I-004-modelo-local-reidemeister-I-2027-01-01.md) — figura vetorial TN-V-006 criada; CI 53162319564 e Pages 53162319542 aprovadas; revisão matemática pendente; auditoria de conectividade corrigiu o pareamento inicial dos ramos.

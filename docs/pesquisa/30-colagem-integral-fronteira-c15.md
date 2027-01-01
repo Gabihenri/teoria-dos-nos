@@ -2484,3 +2484,41 @@ da extensão.
 
 Verificador: `verificadores/ah7750_c15_integral_pairing_realization.py`.
 Diário: `diario_de_pesquisa/etapa-583cz3ah7-750-c15-realizacao-integral-forma-comutadores-2027-01-01.md`.
+
+### 30.256 — AH.7.751-C15: isometrias levantáveis da forma de comutadores
+
+Para o normalizador canônico \(N_0=N_{Q_k}(B_0)\), a extensão
+central é controlada pela forma de comutadores
+\(\beta:\Lambda^2V\to T\) e pela aplicação de quadrados
+\(q:V\to Z/2Z\). Uma isometria \((A,B)\) de \(\beta\)
+levanta precisamente quando existe uma automorfia do centro que
+induz \(B\) em \(T\) e satisfaz \(q(Au)=Cq(u)\).
+
+Na decomposição \(Z/2Z=T\oplus\mathbb F_2^2\), a ação induzida
+por uma automorfia do centro tem forma
+\[
+(t,f)\longmapsto (Bt+Ff,Uf),
+\quad U,B\in GL(2,\mathbb F_2),\quad
+F\in M_2(\mathbb F_2).
+\]
+A enumeração dos 24 pares de isometrias de \(\beta\), com os
+dados integrais de quadrados, fornece:
+\[
+\begin{array}{c|c|c}
+\text{Modelo}&k&\text{imagem levantável em }\operatorname{Isom}(\beta)\\
+M1&k\ge1&S_4\ (24)\\
+M2,M3&k=1&D_8\ (8)\\
+M2,M3&k\ge2&S_4\ (24)
+\end{array}
+\]
+Nos casos de ordem oito, a distribuição dos elementos é
+1 de ordem 1, 5 de ordem 2 e 2 de ordem 4, identificando \(D_8\).
+
+A mudança em M2/M3 entre \(k=1\) e \(k\ge2\) é causada pela
+paridade dos vetores \(2^{k-1}D_i\) nas coordenadas integrais
+do centro. A conclusão classifica a imagem de \(\operatorname{Aut}(N_0)\)
+na isometria de \(\beta\), não o grupo completo de automorfismos,
+que também contém automorfismos centrais triviais no quociente.
+
+Verificador: `verificadores/ah7751_c15_liftable_pairing_isometries.py`.
+Diário: `diario_de_pesquisa/etapa-583cz3ah7-751-c15-isometrias-levantaveis-normalizador-2027-01-01.md`.

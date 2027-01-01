@@ -1,0 +1,17 @@
+name: Verify AH.7.643 boundary-multiplicity cross-tab
+on:
+  push:
+    paths:
+      - "verificadores/ah7643_c15_boundary_multiplicity_crosstab.py"
+      - ".github/workflows/ah7643-c15-boundary-multiplicity-crosstab.yml"
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Cross-tabulate exact boundary and multiplicity data
+        run: python verificadores/ah7643_c15_boundary_multiplicity_crosstab.py

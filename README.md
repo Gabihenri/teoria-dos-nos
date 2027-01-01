@@ -434,3 +434,5 @@ O quociente \(W_i=H^1(F_2)/\operatorname{im}H^1(\mathbb Z)\) é útil para conta
 **AH.7.598-C15 (31/12/2026):** implementado transporte afim explícito das uniões normalizadas de intervalos, com fator de reparametrização e comparação racional dos extremos; CI pendente.
 
 **AH.7.599-C15 (31/12/2026):** adicionada auditoria da involutividade da ação afim nos registros finitos de segmentos, com retorno dos extremos módulo Z⁴ e permutação involutiva; CI pendente.
+
+**AH.7.600-C15 (01/01/2027):** corrigido o caminho de importação quebrado em AH.594 e adicionada auditoria estática da sintaxe e das dependências locais AH.594–599; CI pendente.

@@ -191,3 +191,9 @@ A próxima etapa deve explorar uma pergunta matemática distinta e não apenas r
 
 - [AH.7.694-C15 — núcleo de incidência sem pontes](../diario_de_pesquisa/etapa-583cz3ah7-694-c15-nucleo-incidencia-sem-pontes-2027-01-01.md) — ordem, tamanho, perfis de graus e ausência de pontes certificados por CI.
 - [Capítulo 30, seção 30.200](30-colagem-integral-fronteira-c15.md) — resultados e limites interpretativos.
+
+
+## Atualização AH.7.695-C15 — pontos de articulação
+
+- [AH.7.695-C15 — pontos de articulação dos núcleos](../diario_de_pesquisa/etapa-583cz3ah7-695-c15-pontos-articulacao-nucleos-incidencia-2027-01-01.md) — ambos os núcleos biconexos, sem pontos de articulação.
+- [Capítulo 30, seção 30.201](30-colagem-integral-fronteira-c15.md) — resultados e limites.

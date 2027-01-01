@@ -1,0 +1,17 @@
+name: Verify AH.7.639 exact clipped hyperplane comparison
+on:
+  push:
+    paths:
+      - "verificadores/ah7639_c15_compare_clipped_hyperplanes.py"
+      - ".github/workflows/ah7639-c15-compare-clipped-hyperplanes.yml"
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Exact clipped hyperplane comparison
+        run: python verificadores/ah7639_c15_compare_clipped_hyperplanes.py

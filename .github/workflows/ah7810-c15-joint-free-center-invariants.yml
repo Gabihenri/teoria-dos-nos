@@ -1,0 +1,18 @@
+name: AH.7.810-C15 joint free-center invariants
+on:
+  push:
+    paths:
+      - 'verificadores/ah7810_c15_joint_free_center_invariants.py'
+      - 'diario_de_pesquisa/etapa-583cz3ah7-810-c15-invariantes-conjuntos-centro-livre-2027-01-01.md'
+      - '.github/workflows/ah7810-c15-joint-free-center-invariants.yml'
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Verify joint free-center invariants
+        run: python verificadores/ah7810_c15_joint_free_center_invariants.py

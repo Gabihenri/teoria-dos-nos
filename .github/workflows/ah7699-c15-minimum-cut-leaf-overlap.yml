@@ -1,0 +1,19 @@
+name: AH.7.699-C15 minimum-cut leaf-set overlap
+on:
+  push:
+    branches: [main]
+    paths:
+      - "verificadores/ah7699_c15_minimum_cut_leaf_overlap.py"
+      - ".github/workflows/ah7699-c15-minimum-cut-leaf-overlap.yml"
+      - "verificadores/ah7676_c15_independent_cramer_adjacency_audit.py"
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify disjoint isolated-label sets
+        run: python verificadores/ah7699_c15_minimum_cut_leaf_overlap.py

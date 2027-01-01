@@ -3508,3 +3508,29 @@ pendentes. Não se transfere o resultado à colagem topológica
 original C15.
 
 Diário: diario_de_pesquisa/etapa-583cz3ah7-796-c15-secoes-d8-conjugacao-h-2027-01-01.md.
+
+### 30.301 — AH.7.796-C15: busca limitada de seções D8 nos casos excepcionais
+
+Nos casos M2/M3, k=1, o quociente finito é D8, não S4.
+Foram escolhidos geradores r,s com ordens 4 e 2 e relação
+srs=r⁻¹. A busca integral limitada a matrizes U∈GL(2,Z)
+com entradas em [-2,2] encontrou, em cada modelo:
+256 levantamentos R com R⁴=1, 64 levantamentos S com S²=1
+e 1024 pares que satisfazem SRSR=1. Esses pares se repartem
+em 32 órbitas sob H, todas de tamanho 32.
+
+CI 53139003975 concluída com sucesso, job verify. A execução
+anterior 53138938435 também foi concluída com sucesso.
+
+**Ressalva decisiva:** como a busca de U foi limitada a
+[-2,2], as contagens 1024 e 32 não são classificações
+exaustivas de todas as seções integrais. Matrizes fora dessa
+faixa podem gerar seções ou classes adicionais. O resultado
+é uma classificação da busca limitada, não do conjunto total.
+
+Próximo passo: testar a estabilidade das 32 órbitas observadas
+sob os geradores de C0=Gamma(2), acompanhando se a conjugação
+permanece dentro da amostra; depois buscar uma parametrização
+integral exaustiva.
+
+Diário: diario_de_pesquisa/etapa-583cz3ah7-796-c15-secoes-d8-conjugacao-h-2027-01-01.md.

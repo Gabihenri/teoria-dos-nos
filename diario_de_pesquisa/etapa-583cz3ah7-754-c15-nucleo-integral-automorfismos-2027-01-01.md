@@ -1,7 +1,7 @@
 # AH.7.754-C15 — estrutura integral do núcleo de automorfismos
 
 **Data:** 2027-01-01  
-**Estado:** CI pendente.
+**Estado:** homologada por CI dedicada corrigida (run `53125836411`; job `verify` e etapa de verificação concluídos com sucesso). A primeira execução falhou por erro na enumeração das matrizes F; o iterador foi corrigido e a execução seguinte passou.
 
 Seja C₀ a imagem integral, no centro, do núcleo de
 Aut(N_v)→G, onde G é a imagem levantável da AH.751.

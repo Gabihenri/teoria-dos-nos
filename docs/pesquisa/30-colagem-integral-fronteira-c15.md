@@ -1077,9 +1077,9 @@ O posto mede apenas o subespaço detectado por essa família de cociclos nos cic
 
 ## 30.95. Escopo da família de produtos cup (AH.7.528-C15)
 
-A família de cociclos \(c_{\\alpha,\\beta}(g,h)=\\alpha(g)\\beta(h)\), para caracteres de grau um, satisfaz a identidade de cociclo pela homomorfia de \(\\alpha\) e \(\\beta\). A auditoria AH.528 percorre todos os pares ordenados da base de caracteres registrada e reproduz os postos de avaliação 5, 2 e 2 nos ciclos conhecidos.
+A família de cociclos \(c_{\alpha,\beta}(g,h)=\alpha(g)\beta(h)\), para caracteres de grau um, satisfaz a identidade de cociclo pela homomorfia de \(\alpha\) e \(\beta\). A auditoria AH.528 reproduziu os postos 5, 2 e 2 na família inicial de ciclos, mas esses ciclos não eram completos. AH.568 acrescentou ciclos mistos do reticulado invariante e provou geração por pareamento de posto total 6, 4 e 4; AH.569 calculou então a tabela cup completa em grau (1,1).
 
-A diferença em relação às dimensões UCT 6, 4 e 4 não mede automaticamente classes ausentes em \(H^2\): os ciclos não foram provados completos e a família cup é restrita. Não se conclui geração nem se afirma construção de classes de extensões centrais. O passo seguinte é formalizar a apresentação de \(\\Gamma\) e estudar os levantamentos centrais das relações.
+Portanto, o posto 5 de M1 em AH.528 era um limite inferior da família inicial, não o posto da imagem cup completa. A tabela completa tem postos 6, 2 e 2 nos modelos M1, M2 e M3. A ressalva de escopo de AH.528 é preservada historicamente, mas a lacuna de geração foi fechada por AH.568–569.
 
 
 ## 30.96. Levantamentos centrais de classe dois (AH.7.529-C15)

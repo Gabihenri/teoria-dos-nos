@@ -3262,3 +3262,45 @@ A fórmula vale sem supor que C0 seja abeliano.
 CI: run 53135206283 concluído com sucesso (job verify, etapa Verify exact integral lifts and cube defect). O verificador confirma a apresentação integral dos modelos auxiliares e os levantamentos construídos. Isso não identifica M1–M3 com a colagem topológica original C15. Além disso, a e b são apenas um transpositor em cada fator D8; não foram construídas seções completas dos fatores nem verificadas todas as relações internas e de amalgamação. Portanto a cisão da extensão integral global continua sem decisão, e a classe de Whitehead do problema original C15 permanece em aberto.
 
 Diário: diario_de_pesquisa/etapa-583cz3ah7-789-c15-levantamentos-defeito-palavra-ba-cubo-2027-01-01.md.
+
+### 30.295 — AH.7.790-C15: relações de Coxeter e seção integral de S4
+
+Para avançar além do teste de dois transpositores da AH.789,
+consideramos os geradores de Coxeter
+\[
+S_4=\langle s_1,s_2,s_3\mid
+s_i^2=1,\ (s_1s_2)^3=(s_2s_3)^3=1,\ s_1s_3=s_3s_1\rangle,
+\]
+com s1=(12), s2=(23), s3=(34). Construímos levantamentos
+integrais dos três geradores para os modelos auxiliares M1–M3.
+
+Para M1, em todos os valores 1≤k≤8, e para M2/M3, em
+2≤k≤8, cada gerador possui 16 levantamentos involutivos entre
+as escolhas enumeradas. Em cada um dos 21 casos, as contagens
+são:
+\[
+\begin{array}{c|c}
+\text{relação}&\text{pares que a satisfazem}\\
+(s_1s_2)^3=1&128/256\\
+(s_2s_3)^3=1&128/256\\
+s_1s_3=s_3s_1&128/256
+\end{array}
+\]
+Há exatamente 512 triplas simultâneas que satisfazem toda a
+apresentação de Coxeter em cada caso. Como as imagens no
+quociente são os geradores s1,s2,s3 de S4, cada tripla define
+uma seção S4→Aut(N_v). Portanto, a extensão integral de
+automorfismos sobre o quociente finito S4 cinde para os modelos
+auxiliares e os valores de k acima.
+
+A primeira versão do verificador continha uma comparação
+incorreta para a relação distante: comparava s1s3 e s3s1
+separadamente com a identidade. A condição foi corrigida para
+comparar os dois produtos entre si. A CI final abaixo executou
+a versão corrigida; a execução anterior não é usada como prova.
+
+CI: run 53135972412 concluído com sucesso (job verify, etapa Verify full S4 Coxeter lift relations). O verificador cobre 21 casos e testa todas as relações de Coxeter nas triplas enumeradas.
+
+**Escopo:** a cisão demonstrada é a da extensão dos grupos auxiliares codificados M1–M3. Não se conclui que a colagem topológica original C15 esteja identificada com algum desses modelos. A cisão de qualquer extensão diretamente associada ao complexo original continua condicionada a essa identificação. A classe de Whitehead Wh(C15) permanece em aberto.
+
+Diário: diario_de_pesquisa/etapa-583cz3ah7-790-c15-relacoes-coxeter-s4-levantamentos-2027-01-01.md.

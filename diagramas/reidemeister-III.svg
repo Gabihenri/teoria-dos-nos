@@ -46,7 +46,7 @@
 <path class="strand" d="M920 190 L1240 365 M1260 375 L1400 470" marker-end="url(#strand-arrow)"/>
 <path class="under-gap" d="M1240 365 L1260 375"/>
 <!-- A passes over both B and C. -->
-<path class="strand" d="M920 370 L1400 330" marker-end="url(#strand-arrow)"/>
+<path class="strand" d="M920 370 L1400 370" marker-end="url(#strand-arrow)"/>
 <text x="1150" y="505" text-anchor="middle" class="label">same three pairwise crossings</text>
 <text x="1150" y="535" text-anchor="middle" class="small">same height order: A above B above C</text>
 

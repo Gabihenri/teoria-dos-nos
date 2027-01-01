@@ -1824,3 +1824,9 @@ A CI [53108840111](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/5310
 ### 30.208 — AH.7.702-C15: quociente pelas classes de gêmeos verdadeiros
 
 A contração das três classes L com vizinhanças idênticas (tamanhos 4, 5 e 6) produz um quociente bipartido com 6 vértices e 7 arestas. As classes C0, C1 e C2 têm vizinhanças {S0,S1,S2}, {S1,S2} e {S0,S2}, respectivamente. O perfil de graus é [2,2,2,2,3,3], com graus [2,2,3] no separador e [3,2,2] nas classes. CI 53109740797 aprovada. Trata-se de resultado combinatório finito, sem conclusão topológica.
+
+
+
+### 30.209 — AH.7.703-C15: automorfismos do quociente
+
+A enumeração exata dos automorfismos que preservam a bipartição do quociente AH.702 encontrou grupo de ordem 2. As órbitas de vértices são {C0}, {S2}, {C1,C2} e {S0,S1}; as órbitas de arestas são {C0-S2}, {C0-S0,C0-S1}, {C1-S1,C2-S0} e {C1-S2,C2-S2}. A simetria não trivial troca S0↔S1 e C1↔C2, fixando C0 e S2. CI 53110078548 aprovada. Resultado estritamente combinatório.

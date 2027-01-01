@@ -14,3 +14,8 @@ Tomando os segmentos de parâmetro (x\in[-1/2,1/2]), os extremos de A e B perman
 **Consequência:** a transformação é uma isotopia ambiente da configuração não marcada, mas não é relativa aos seis extremos marcados. A AH.862 não deve ser citada como prova de isotopia relativa à fronteira para o tangle compacto. A candidata PL da AH.858, que mantém os seis extremos fixos, é uma construção separada e não foi invalidada por esta observação.
 
 Verificador: `verificadores/tn_v_008_normal_form_boundary_motion.py`. Workflow: `.github/workflows/tn-v-008-normal-form-boundary-motion.yml`.
+
+
+## Resultado da CI — 01/01/2027
+
+CI AH.866 `53198725567`: **success**. A conta exata confirma deslocamento nulo nos quatro extremos de A e B e deslocamento ((0,t,0)) em ambos os extremos de C. Portanto, para (t\ne0), a transformação não é identidade na fronteira marcada de seis pontos. A primeira execução falhou por coerção numérica em ponto flutuante no próprio verificador; o código foi corrigido para usar racionais exatos e a execução posterior passou. O resultado matemático é a retificação de escopo descrita acima.

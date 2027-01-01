@@ -1,0 +1,18 @@
+name: AH.7.778-C15 odd-index restriction detection
+on:
+  push:
+    paths:
+      - 'verificadores/ah7778_c15_odd_index_restriction_detection.py'
+      - 'diario_de_pesquisa/etapa-583cz3ah7-778-c15-deteccao-restricao-indice-impar-2027-01-01.md'
+      - '.github/workflows/ah7778-c15-odd-index-restriction.yml'
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Verify odd-index restriction detection
+        run: python verificadores/ah7778_c15_odd_index_restriction_detection.py

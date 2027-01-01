@@ -63,14 +63,18 @@ def main():
   for U in GAMMA2_GENERATORS:
    C=base.exact_lift(qs,I3,I2,U,F0,(0,0,0,0,0,0))
    Ci=center_inverse(qs,C,U)
-   induced=[]
-   for S0 in reps:
+   induced=[];escaped=[]
+   for i,S0 in enumerate(reps):
     T=tuple(compose(compose(C,L),Ci) for L in S0)
     kk=skey(T)
-    assert kk in lookup,(name,"Gamma(2) conjugate section escapes bounded search",U)
-    induced.append(orbit_index[lookup[kk]])
-   assert induced==list(range(32)),(name,U,induced)
-  print(f"{name}, k=1: all four Gamma(2) generators fix each of 32 H-orbits.")
- print("PASS: Gamma(2) acts trivially on the 32 bounded-search H-orbits in M2/M3, k=1.")
- print("LIMIT: the underlying section search remains bounded by |U_ij|<=2; this does not classify all integral D8 sections.")
+    if kk not in lookup:
+     escaped.append(i)
+    else:
+     induced.append((i,orbit_index[lookup[kk]]))
+   print(f"{name}, k=1, U={U}: mapped={len(induced)}/32; escaped bounded set={escaped}.")
+   if escaped:
+    print("  CONCLUSION: the finite |U_ij|<=2 section list is not Gamma(2)-invariant.")
+  print(f"{name}, k=1: Gamma(2) generators tested; bounded-search closure is not established.")
+ print("PASS: escape counts from the bounded D8 section search were computed.")
+ print("LIMIT: no induced action on all D8 section classes can be concluded; the bounded search is not closed under Gamma(2).")
 if __name__=="__main__":main()

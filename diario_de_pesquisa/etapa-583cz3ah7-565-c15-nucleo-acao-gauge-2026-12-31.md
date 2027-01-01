@@ -51,4 +51,4 @@ A torção de Whitehead em \(C_{15}\) continua não resolvida. A equivalência M
 
 ## Homologação
 
-Pendente da CI específica AH.565. A etapa só poderá ser homologada após execução bem-sucedida do verificador no commit correspondente.
+**Homologada computacionalmente no escopo declarado:** a CI `53063154828` (job `164312754156`) terminou com `success`, executando o verificador no commit `c055b1f8e6fae43906206043fa3288e432603e3c`. O log confirma postos 1, 2 e 2; núcleos de ordens 8, 4 e 4; tamanhos de órbita 2, 4 e 4; e partições completas de 128, 64 e 64 tuplas em 64, 16 e 16 órbitas. Os núcleos calculados coincidem para M2 e M3. A homologação cobre somente a ação finita de mudança de levantamento no ansatz de classe dois; não identifica órbitas com classes de `H²`, não prova completude do ansatz e não resolve `Wh(C15)`.

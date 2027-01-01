@@ -1,0 +1,20 @@
+name: Verify AH.7.601-C15 order independence of support classes
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'verificadores/ah7601_c15_support_class_order_independence.py'
+      - '.github/workflows/ah7601-c15-support-class-order-independence.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  order-independence:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Verify partition independence from enumeration order
+        run: python verificadores/ah7601_c15_support_class_order_independence.py

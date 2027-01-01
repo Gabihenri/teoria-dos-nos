@@ -707,3 +707,6 @@ Pesquisa C15 — AH.7.742: ação dos normalizadores e estrutura dos subgrupos d
 
 
 Pesquisa C15 — AH.7.743: grupo de automorfismos internos dos normalizadores, isomorfo a C2³.
+
+
+Pesquisa C15 — AH.7.744: subgrupo de torção característico no centro dos normalizadores e restrições para seus automorfismos.

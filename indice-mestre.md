@@ -641,7 +641,7 @@
 
 ## Frente editorial prioritária — Livro, Volume I
 
-A prioridade imediata é preparar o Livro, Volume I de Teoria dos Nós. Esta frente editorial não substitui nem mistura os registros AH, que permanecem como pesquisa científica independente.
+A prioridade imediata é preparar o Livro, Volume I de Teoria dos Nós. Dossiê inicial homologado por CI 53157504247; publicação Pages concluída em 53157503881, com build e testes internos das páginas editoriais aprovados. Esta frente editorial não substitui nem mistura os registros AH, que permanecem como pesquisa científica independente.
 
 - [Dossiê editorial do Livro — Volume I](docs/livro-volume-I/index.md) — plano aprovado: Springer Nature primeiro, AMS em segunda tentativa; inglês como edição principal, português complementar; digital e impresso; revisão científica externa solicitada; ISBN/DOI e acesso aberto conforme direitos e contrato.
 - [Proposta editorial em inglês](docs/livro-volume-I/proposal-en.md) — título provisório, resumo, público, comparáveis e sinopse dos 43 capítulos.

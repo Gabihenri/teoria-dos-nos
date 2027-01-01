@@ -1,0 +1,42 @@
+# Etapa editorial Livro Volume I — 004: primeiro modelo local de Reidemeister I
+
+**Data:** 2027-01-01  
+**Prioridade:** Livro — Volume I de Teoria dos Nós.  
+**Repositório:** Gabihenri/teoria-dos-nos, branch main.  
+**Estado:** figura vetorial de trabalho criada; revisão matemática independente pendente; CI e Pages desta etapa pendentes.
+
+## 1. Objetivo
+
+Iniciar a substituição do SVG combinado por modelos locais individuais, começando pelo movimento de Reidemeister I. O objetivo é explicitar os dois estados, o cruzamento único e a convenção de sobre/baixo.
+
+## 2. Artefato criado
+
+- Arquivo: diagramas/reidemeister-I.svg
+- ID do inventário: TN-V-006
+- Formato: SVG vetorial, 1200×520
+- Dois painéis: arco simples sem cruzamentos e arco com uma volta e um cruzamento.
+- O ramo horizontal é desenhado como sobrepassante; o ramo vertical da volta tem uma interrupção branca indicando o subpassante.
+- Uma seta dupla indica que a operação local é reversível.
+- Foram adicionados legenda de trabalho e textos alternativos PT/EN ao inventário visual.
+
+A geometria foi ajustada para que o ramo vertical e o ramo horizontal se encontrem transversalmente no cruzamento. O desenho continua esquemático: deve ser cotejado com uma realização espacial e com as duas variantes de sinal do curl antes da aprovação.
+
+## 3. Limites
+
+A figura não está aprovada para publicação. A CI verifica presença do SVG e metadados de acessibilidade, não a correção topológica do desenho. O SVG combinado TN-V-001 permanece não aprovado. Os movimentos II e III ainda precisam de arquivos dedicados com dados de altura completos.
+
+## 4. Integração editorial
+
+- docs/livro-volume-I/visual-inventory.md recebeu TN-V-006, legenda e alt text.
+- manuscrito/en/ch04-reidemeister-moves-draft.md recebeu atualização de estado.
+- docs/livro-volume-I/index.md referencia a figura e mantém a ressalva de não aprovação.
+- verificadores/book_volume_i_editorial_dossier.py passou a incluir o novo arquivo no inventário estrutural.
+- mkdocs.yml já inclui a auditoria de tradução e a página do inventário visual.
+
+## 5. Próxima ação
+
+Antes de desenhar RII, revisar o modelo RI com parametrização espacial explícita e conferir os sinais dos dois curls sob uma convenção de orientação declarada. Em seguida, criar diagramas/reidemeister-II.svg com os dois cruzamentos de sinais opostos e a mesma ordem de altura da mesma dupla de ramos.
+
+## 6. Pesquisa AH
+
+A frente AH continua independente, com próxima etapa AH.830. A colagem C15 e Wh(C15) permanecem em aberto. Nenhum resultado editorial altera essas questões científicas.

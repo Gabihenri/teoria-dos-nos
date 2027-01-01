@@ -379,3 +379,6 @@
 
 
 - **AH.7.681-C15 — Número de dominação dos grafos de adjacência:** homologada computacionalmente; `γ(G_t)=40` com 24 conjuntos dominantes mínimos e `γ(G_s)=10` com 21. CI 53097455561 aprovada. [Registro](diario_de_pesquisa/etapa-583cz3ah7-681-c15-invariantes-dominacao-grafos-2027-01-01.md).
+
+
+- **AH.7.682-C15 — Conectividade por vértices:** homologada computacionalmente; ambas as componentes não triviais têm conectividade 3 e exatamente um corte mínimo de três vértices. CI 53097936512 aprovada. [Registro](diario_de_pesquisa/etapa-583cz3ah7-682-c15-conectividade-vertices-grafos-2027-01-01.md).

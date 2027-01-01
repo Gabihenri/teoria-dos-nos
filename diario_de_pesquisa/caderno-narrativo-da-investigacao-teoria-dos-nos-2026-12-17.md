@@ -837,3 +837,12 @@ A revisão da lei de grupo revelou que o termo bilinear anterior anulava todos o
 ## 31/12/2026 — AH.7.534-C15: representantes e estabilizadores
 
 A partição corrigida das apresentações foi explicitada por representantes lexicográficos. A identidade órbita-estabilizador foi confirmada em todos os modelos: 64 representantes em M1, 16 em M2 e 16 em M3. A etapa organiza o espaço de parâmetros, mas não identifica ainda classes cohomológicas. O próximo objetivo é construir cociclos bar globais para esses representantes.
+
+
+## 31/12/2026 — das órbitas de levantamento à cohomologia das extensões centrais
+
+A sequência AH.562–566 ilustra uma mudança importante de nível lógico. Primeiro, uma correção do termo central de ordenação restabeleceu o transporte entre M2 e M3. Em seguida, a base integral saturada de M3 permitiu recomputar estabilizadores e órbitas sem depender do sub-reticulado antigo. A AH.564 confirmou por CI as contagens no ansatz finito, e AH.565 identificou os núcleos da ação de mudança de levantamento: dimensão três em M1 e dimensão dois em M2/M3.
+
+O passo conceitual decisivo veio na AH.566. A partir da apresentação dos grupos de Bieberbach \(\Gamma_i\), mostrou-se que qualquer extensão central por \(C_2\) fornece os onze parâmetros \((c,b,q)\); reciprocamente, as relações auditadas permitem construir o grupo de extensão com forma normal. A equivalência de extensões corresponde exatamente às mudanças de levantamento dos geradores. Assim, as órbitas não são apenas uma classificação interna do ansatz: são as classes de \(H^2(\Gamma_i;\mathbb F_2)\) para extensões centrais por \(C_2\) com ação trivial.
+
+A concordância independente é precisa: \(H^2\) tem dimensões 6, 4 e 4, produzindo 64, 16 e 16 classes, exatamente os números das órbitas. A conclusão amplia o que se sabe sobre as extensões por \(C_2\), mas não resolve a torção de Whitehead em \(C_{15}\), nem classifica extensões com outros núcleos. A distinção entre esses problemas deve permanecer explícita nas exposições futuras.

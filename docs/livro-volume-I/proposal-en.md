@@ -1,0 +1,179 @@
+# Book Proposal — Volume I
+
+**Working proposal.** Prepared as an editorial draft for discussion with Springer Nature first. It has not been submitted and must not be sent to another publisher while Springer Nature is considering it, unless the first publisher explicitly releases the proposal or confirms otherwise.
+
+## 1. Working title
+
+**Knots and Links: Topological Foundations, Classical Invariants, and Whitehead Torsion**
+
+**Subtitle:** A Geometric and Algebraic Route from Reidemeister Moves to Lens Spaces
+
+**Portuguese companion title (provisional):** *Nós e Enlaces: Fundamentos Topológicos, Invariantes Clássicos e Torção de Whitehead*
+
+The title is provisional and requires the author's approval before formal submission.
+
+## 2. Book description
+
+This book develops knot and link theory from diagrams and Reidemeister moves to classical invariants, lens spaces, and Whitehead torsion. It combines geometric examples with explicit algebraic calculations for advanced undergraduate and graduate readers.
+
+This short description is a draft for the Springer Nature proposal field; verify the character limit in the current form before submission.
+
+## 3. Abstract and scope
+
+The volume begins with the geometric language of knots, links, regular diagrams, ambient isotopy, and Reidemeister moves. It develops standard examples—the unknot, Hopf link, and trefoil—and uses them to introduce Seifert surfaces, braid closures, Wirtinger presentations, Fox derivatives, Alexander and Jones polynomials, and Dehn surgery.
+
+The second half moves from knot exteriors to lens spaces, Reidemeister torsion, simple homotopy theory, and Whitehead groups. Explicit cyclic-group calculations provide worked case studies, while the text distinguishes general theorems from computations valid only for a specified group, ring, chain complex, or finite search. The C15 material is presented conservatively: the algebraic calculations are documented, but their identification with the original geometric gluing and the associated topological Whitehead-torsion question remain open.
+
+The intended result is an advanced, research-oriented monograph with an accessible geometric entry point, carefully stated hypotheses, reproducible calculations, and explicit limits on what each invariant or computation proves.
+
+## 4. Book type and format
+
+- Type: single-author scholarly monograph with textbook-style exposition and worked examples.
+- Planned extent: 43 consecutively numbered chapters, organized into Parts I–IV.
+- Languages: English as the principal international edition; Portuguese as a complementary translation/adaptation.
+- Formats: print and digital, subject to the publisher's production plan.
+- Intended review: request independent external mathematical refereeing, in addition to the publisher's editorial assessment.
+- Open access: interested if contractually available and financially feasible; no assumption that OA is free of a book processing charge.
+
+## 5. Intended readership
+
+Primary readership:
+- advanced undergraduate students in mathematics with prior exposure to linear algebra, abstract algebra, and introductory topology;
+- graduate students beginning research in low-dimensional topology;
+- researchers in topology and geometry who want a connected route from diagrammatic knot theory to lens-space and Whitehead-torsion calculations.
+
+Secondary readership:
+- instructors preparing advanced topics courses;
+- mathematical physicists and researchers in adjacent fields who need a rigorous introduction to the topological language of knots and links.
+
+The manuscript is not intended as a popular-science book or as a comprehensive encyclopedia of all modern knot theory. It will state prerequisites and provide reminders where needed.
+
+## 6. Prerequisites
+
+Readers should know basic set theory, linear algebra, group theory, and the language of continuous maps and homotopy. The early chapters review the knot-theoretic definitions needed for the later material. More advanced chapters require fundamental groups, covering spaces, cellular homology, group rings, and elementary algebraic K-theory; these prerequisites will be signposted and supplemented by appendices or short review sections where editorially appropriate.
+
+## 7. Main contribution and positioning
+
+The proposal does not claim priority or originality for established results. Its editorial positioning is the sustained connection between:
+1. diagrammatic and geometric foundations;
+2. concrete examples and classical knot invariants;
+3. knot exteriors, Seifert fibrations, and lens-space surgery;
+4. simple homotopy theory and Whitehead torsion;
+5. exact algebraic calculations accompanied by reproducible computational checks and explicit statements of their scope.
+
+The book will distinguish a proof from a finite computation, a model from the original topological object, and a candidate research direction from an established theorem.
+
+## 8. Unique selling points
+
+- Connects diagrammatic knot theory with explicit algebraic calculations on lens spaces.
+- Develops the trefoil as a recurring geometric and algebraic example.
+- Explains what classical invariants distinguish—and what they do not.
+- Includes reproducible exact computations with clearly stated mathematical scope.
+- Separates established theory, auxiliary models, and open topological questions.
+
+## 9. Competing and comparable titles
+
+The following works are comparators, not targets to displace. The final proposal should add a fuller market review after a specialist literature search.
+
+1. **Akio Kawauchi, *A Survey of Knot Theory*, Birkhäuser, 1996.** A broad and substantial survey covering classical and advanced knot theory, including Alexander and Jones-type polynomials, symmetries, cobordisms, and Vassiliev invariants. The proposed volume is narrower in its coverage of modern knot theory but places unusual emphasis on the worked transition from diagrams and the trefoil to lens spaces and Whitehead torsion. Publisher page: https://link.springer.com/book/10.1007/978-3-0348-9227-8.
+2. **Peter R. Cromwell, *Knots and Links*, Cambridge University Press, 2004.** A systematic treatment of knot and link theory with substantial geometric and combinatorial content. The proposed volume overlaps in foundational material but extends its chosen case studies into simple homotopy and explicit Whitehead-group calculations. Publisher front matter: https://assets.cambridge.org/97805215/48311/frontmatter/9780521548311_frontmatter.pdf.
+3. **W. B. R. Lickorish, *An Introduction to Knot Theory*, Graduate Texts in Mathematics 175, Springer, 1997.** A standard mathematical introduction. The proposed volume should be positioned as a connected case-study monograph, not as a replacement for this foundational reference. Bibliographic confirmation: https://doi.org/10.1007/978-1-4612-0691-0.
+4. **Charles Livingston, *Knot Theory*, Carus Mathematical Monographs 24, Mathematical Association of America, 1993.** An exposition with an accessible route from elementary tools to symmetry and polynomial invariants. The proposed book is more specialized in its later chapters, particularly in lens spaces and Whitehead torsion. Publisher page: https://www.cambridge.org/core/books/knot-theory/C371803DC688F563B71257B78045753D.
+5. **R. H. Crowell and R. H. Fox, *Introduction to Knot Theory*, Ginn, 1963.** A classic introduction and historical comparator for group-theoretic methods. The proposed book updates the exposition and develops later connections to simple homotopy and lens spaces. An AMS historical review is available at https://www.ams.org/journals/bull/1964-70-02/S0002-9904-1964-11096-X/S0002-9904-1964-11096-X.pdf.
+
+A final competitive analysis must verify editions, current availability, series placement, and the most recent competing titles before submission. No claim is made that the proposed scope is unprecedented.
+
+## 10. Detailed table of contents and chapter status
+
+The chapter map is provisional. Chapters 1–32 have corresponding Markdown documents in the repository, but they are research/publication drafts rather than a completed publisher-ready manuscript. Chapters 33–43 are proposed and do not yet exist as chapter files. See chapter-map-pt.md for the full status audit.
+
+### Part I — Foundations, diagrams, and classical examples
+
+1. **Mathematical Framework, Conventions, and Standards of Evidence.** Defines knots, links, ambient isotopy, tame/PL/smooth categories, and the distinction between proof and computational evidence. Existing source: 01-programa-e-metodo.md; editorial restructuring required.
+2. **A Geometric Case Study: Normal-Plane Projections and Transport.** Presents the existing AH.7.722 case study as a possible methodological interlude. Existing source: 02-estudo-de-caso-ah-722.md; inclusion in the main volume is undecided because its focus is narrower than the surrounding foundations.
+3. **The Reidemeister Theorem.** States and develops the theorem, its hypotheses, and the local/global directions. Existing substantial draft; proof and references require external mathematical audit.
+4. **The Three Reidemeister Moves.** Describes local models, crossing data, and consequences. Existing draft; figures and conventions require editorial review.
+5. **The Unknot and the Hopf Link.** Uses basic examples to connect diagrams, linking number, groups, and polynomial invariants. Existing draft; check all normalizations and diagrammatic conventions.
+6. **The Distinguishing Power and Limits of Invariants.** Explains why unequal invariant values distinguish objects but equal values usually do not classify them. Existing draft; add a carefully sourced comparison table.
+
+### Part II — The Trefoil: geometry, groups, and surgery
+
+7. **Dehn Surgery on the Trefoil and Seifert Geometry.** Introduces slopes, regular fibers, orbifold bases, and convention-sensitive formulas. Existing draft; source audit required.
+8. **Torus Knots, Parametrizations, and Seifert Surfaces.** Develops torus-knot parametrizations and their geometric interpretation. Existing draft; check parameter conventions.
+9. **A Ribbon Model for the Trefoil Seifert Surface.** Builds the abstract ribbon surface and explains what the model does not prove about an embedding. Existing draft; preserve the explicit limitation.
+10. **A Triangulated Genus-One Surface.** Gives a finite triangulated model and Euler-characteristic calculation. Existing draft; distinguish the abstract surface from a spatial trefoil surface.
+11. **Triangulating the Ribbon Surface.** Converts the ribbon description to a finite complex. Existing draft; audit identifications and boundary data.
+12. **The Trefoil as a Closed Braid.** Relates the closure of the positive two-strand braid to the Seifert construction. Existing draft; distinguish diagrammatic certification from a spatial PL embedding.
+13. **The Minimal Seifert Genus of the Trefoil.** Combines a genus-one surface with an Alexander-polynomial lower bound. Existing draft; check hypotheses and conventions.
+14. **Fox Calculus and the Alexander Polynomial.** Provides an independent group-presentation computation. Existing draft; verify Fox derivatives and normalization.
+15. **The Trefoil Group.** Studies the presentation, center, and quotient structure. Existing draft; verify the algebraic transformations.
+16. **The Peripheral Structure of the Trefoil Complement.** Identifies meridian, longitude, and regular fiber. Existing draft; source the geometric identification, not merely the abstract group calculation.
+17. **The Geometry of Trefoil Surgeries.** Relates filling slopes, orbifold geometry, and Seifert data. Existing draft; audit convention-dependent signs and exceptional cases.
+18. **Exceptional Fillings of the Trefoil.** Develops lens-space and connected-sum cases. Existing draft; require a source-by-source verification of the surgery classification.
+
+### Part III — Lens spaces, simple homotopy, and cyclic group rings
+
+19. **Classification of Lens Spaces.** Separates homology, fundamental group, orientation, and homeomorphism classification. Existing draft; add precise theorem attribution.
+20. **Reidemeister Torsion of Lens Spaces.** Computes torsion from a cellular chain complex and fixes conventions. Existing draft; external algebraic audit required.
+21. **Homotopy Equivalence, Simple Homotopy, and Whitehead Torsion.** Explains the distinctions among homotopy equivalence, simple equivalence, and homeomorphism. Existing draft; refine definitions and references.
+22. **The Whitehead Group of C7.** Introduces the group ring, rank, and Bass units. Existing draft; distinguish group structure from the torsion of a specific map.
+23. **Bass Units and Character Evaluations.** Computes cyclotomic evaluations. Existing draft; check all integral-unit hypotheses.
+24. **The Real Cyclotomic Subfield.** Develops units and logarithmic embeddings. Existing draft; source the fundamental-unit facts.
+25. **Multiplicative Independence of Cyclotomic Units.** Proves independence of selected units. Existing draft; preserve the distinction between independence and index one.
+26. **A Fundamental Unit Basis.** Establishes the index using a cited classical result. Existing draft; verify the cited theorem and exact edition/page.
+27. **Determinants of Character Evaluations.** Compares lattices and Bass-unit images. Existing draft; state the exact map and its kernel.
+28. **The Milnor Square for Z[C7].** Explains the pullback ring and its finite defect. Existing draft; verify the K-theoretic sequence and hypotheses.
+29. **The Exact Index of Bass Units in Wh(C7).** Combines the earlier calculations. Existing draft; provide a self-contained dependency map and independent review.
+
+### Part IV — Arithmetic case studies, C15, and further directions
+
+30. **The Integral Gluing Problem for Z[C15] and Its External Boundary.** Existing very large synthesis draft (approximately 291 kB). Not publication-ready: restructure into a readable chapter, move AH logs to a research supplement, audit the chain of dependencies, and keep the identification of the original geometric gluing and its Whitehead torsion explicitly open.
+31. **Arithmetic Orbits of Multipliers at Odd Orders.** Gives the arithmetic count of roots of a²=1 and sign orbits. Existing short draft; separate the general arithmetic theorem from topological conclusions that require case-specific proofs.
+32. **Whitehead Torsion of Self-Equivalences of L(21,1).** Develops the C21 example and its multiplier orbits. Existing short draft; add a complete chain-level derivation, references, and external verification.
+33. **Cyclic Group Rings and Cyclotomic Orders.** Proposed chapter: introduces Z[C_n], augmentation, cyclotomic decomposition, maximal orders, and the difference between rational and integral decompositions. Not yet written.
+34. **Whitehead Groups of Finite Cyclic Groups.** Proposed chapter: states the structural results needed for cyclic groups, explains units modulo trivial units, and carefully distinguishes general theorems from case-specific calculations. Not yet written.
+35. **Milnor Squares and Mayer–Vietoris in Algebraic K-Theory.** Proposed chapter: develops the pullback construction, the relevant exact sequence, and the limits of passing from units to K-groups. Not yet written.
+36. **Integral Unit Lattices and Exact Indices.** Proposed chapter: explains embeddings, regulators, saturation, Smith normal form, and how exact indices are certified. Not yet written.
+37. **Cellular Chain Maps for Lens Spaces.** Proposed chapter: sets up chain complexes over group rings and the algebraic data needed for torsion. Not yet written.
+38. **A Reproducible Method for Reidemeister and Whitehead Torsion.** Proposed chapter: presents a convention-controlled workflow for chain maps, bases, determinants, and torsion classes. Not yet written.
+39. **The C15 Case Study: Algebraic Results and the Topological Gap.** Proposed chapter: consolidates what is rigorously established in the auxiliary algebraic calculations and isolates what is still required to identify the original geometric gluing with the relevant algebraic model. Not yet written; must not claim C15 torsion is resolved.
+40. **The C21 Case Study and Comparison with C15.** Proposed chapter: presents the C21 computation as a separate case and compares only results supported by explicit maps and chain complexes. Not yet written.
+41. **Arithmetic Orbits Versus Topological Classification.** Proposed chapter: explains why congruence classes and multiplier orbits do not by themselves classify maps or determine torsion. Not yet written.
+42. **Limitations, Open Problems, and Verification Protocols.** Proposed chapter: collects unresolved topological identifications, source gaps, computational limits, and problems requiring independent proof. Not yet written.
+43. **Synthesis and Research Directions.** Proposed closing chapter: summarizes the route from diagrams to algebraic K-theory, states the proved results and open questions separately, and gives a roadmap for future volumes. Not yet written.
+
+## 11. Sample chapters proposed for review
+
+After mathematical audit and English-language editing, the strongest initial samples are expected to be:
+- Chapter 3: Reidemeister theorem;
+- Chapter 5: Unknot and Hopf link;
+- Chapter 14: Fox calculus;
+- Chapter 19: lens-space classification;
+- Chapter 20: Reidemeister torsion.
+
+The final selection depends on the editor's preferred audience and series.
+
+## 12. Author information
+
+**Author:** Leandro Sabino dos Santos.
+
+The formal biography, academic qualifications, institutional affiliation, ORCID, professional email, and short CV must be supplied and confirmed by the author. No degree, appointment, or research credential is assumed in this draft.
+
+## 13. Length and timetable
+
+The final word count, page count, number of black-and-white figures, number of color figures, supplementary material, manuscript delivery date, and expected completion date are not yet estimated. They should be calculated only after deciding which chapters belong in Volume I and condensing Chapter 30.
+
+## 14. Rights and prior public availability
+
+The repository currently states that text, diagrams, and tables are licensed CC BY 4.0 unless otherwise noted. The material is publicly accessible through GitHub and a research website. This must be disclosed to the publisher before any proposal or manuscript is submitted. The author must clarify whether the book will be a substantially revised and expanded work, which third-party content is included, and what rights remain available. No exclusive rights are offered in this draft.
+
+## 15. Open access
+
+The author is interested in open access if the publisher offers a compatible route and the required funding and rights conditions can be met. Springer Nature states that OA books involve a book processing charge (BPC); costs and funding must be checked with the editor. The publisher's contract, not this proposal, will determine the actual licence and rights.
+
+## 16. Submission sequence
+
+1. Complete and audit this proposal and the English sample chapters.
+2. Contact Springer Nature's relevant commissioning editor and confirm fit, series, review process, public-availability implications, rights, costs, and expected schedule.
+3. Submit to Springer Nature only after the author approves the complete package.
+4. Do not submit to AMS concurrently while Springer Nature is considering the same proposal. If Springer Nature declines or formally releases it, adapt the proposal to the appropriate AMS Book Program or AMS | MAA Press editor and series.

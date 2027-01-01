@@ -42,6 +42,8 @@
 - [Lacunas e decisões do autor](author-decisions.md)
 - [Auditoria editorial dos capítulos 1–6](audit-capitulos-01-06.md)
 - [Auditoria da tradução inglesa do capítulo 4](ch04-translation-audit.md)
+- [Auditoria da tradução inglesa do capítulo 5](ch05-translation-audit.md)
+- [Manuscritos ingleses de trabalho — capítulos 4 e 5](../../manuscrito/en/README.md)
 - [Auditoria matemática dos movimentos I–III](reidemeister-math-audit.md)
 - [Verificação exata do Reidemeister II](../../diario_de_pesquisa/etapa-editorial-livro-volume-I-009-verificacao-exata-reidemeister-II-2027-01-01.md)
 - [Auditoria geométrica vinculada aos SVGs](../../diario_de_pesquisa/etapa-editorial-livro-volume-I-010-auditoria-geometrica-vinculada-svg-2027-01-01.md)

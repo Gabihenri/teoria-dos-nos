@@ -1,7 +1,7 @@
 # AH.7.777-C15 — restrição da classe de extensão a C2 e C3
 
 **Data:** 2027-01-01  
-**Estado:** verificador criado; CI pendente.
+**Estado:** homologada por CI dedicada (run `53130168252`; job `verify`, etapa `Verify restriction to C2 and C3`, sucesso).
 
 A classe não nula em \(H^2(S_3,R)\) vem do fator trivial
 \(L\cong\mathbb F_2\). Como \(H^2(C_3,\mathbb F_2)=0\),

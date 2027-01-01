@@ -131,3 +131,8 @@ Os capítulos 33 e 34 existem como documentos técnicos parciais, mas não estã
 - [AH.879 — isomorfismo combinatório marcado](../../diario_de_pesquisa/etapa-583cz3ah7-879-tn-v-008-isomorfismo-grafo-marcado-2027-01-01.md).
 
 **Situação editorial:** atualização técnica registrada até AH.879; não equivale à revisão matemática externa, à liberação dos capítulos ou à submissão a uma editora.
+
+
+## Auditoria editorial do Capítulo 30
+
+A auditoria estrutural do capítulo técnico, com inventário, riscos de leitura, arquitetura proposta e condições de liberação, está em [audit-capitulo-30-pt.md](audit-capitulo-30-pt.md). A auditoria não altera resultados matemáticos: a identificação topológica da colagem original C15 e \\(\\mathrm{Wh}(C15)\\) permanecem em aberto.

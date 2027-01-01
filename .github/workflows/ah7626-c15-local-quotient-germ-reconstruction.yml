@@ -1,0 +1,26 @@
+name: Verify AH.7.626-C15 local quotient germ reconstruction
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'verificadores/ah7626_c15_local_quotient_germ_reconstruction.py'
+      - 'verificadores/ah7613_c15_local_germ_orientation.py'
+      - 'verificadores/ah7611_c15_component_endpoint_incidence.py'
+      - 'verificadores/ah7610_c15_maximal_interval_components.py'
+      - 'verificadores/ah7596_c15_support_class_interval_unions.py'
+      - 'verificadores/ah7594_c15_support_line_translation_quotient.py'
+      - 'verificadores/ah7583_c15_torus_edge_quotient.py'
+      - '.github/workflows/ah7626-c15-local-quotient-germ-reconstruction.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  local-quotient-germ-reconstruction:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Verify vertexwise local germ reconstruction
+        run: python verificadores/ah7626_c15_local_quotient_germ_reconstruction.py

@@ -4138,3 +4138,26 @@ por modelo, k=1. Não decide a cisão integral e não
 determina Wh(C15).
 
 Diário: diario_de_pesquisa/etapa-583cz3ah7-818-c15-conjugacao-cruzada-m2-m3-2027-01-01.md.
+
+### 30.324 — AH.7.819-C15: levantamentos cruzados dos dados quadráticos
+
+Foram encontradas transformações centrais C(t,f)=(Bt+Ff,Uf)
+compatíveis com os dados quadráticos q de M2 e M3. Em k=1,
+há 8 mapas compatíveis e 8 isometrias distintas (A,B);
+em k=2 e k=3, há 192 mapas compatíveis para 24 isometrias
+distintas em cada nível. Para cada mapa, o cochain h foi
+construído a partir de Δ(u,v), e a identidade de cociclo
+foi verificada nos 64 pares de F₂³×F₂³. A invertibilidade
+de A e C garante bijetividade; portanto, os mapas são
+isomorfismos explícitos dos grupos finitos de classe dois
+de ordem 128.
+
+CI 53148739876 aprovada. Os dados quadráticos não obstruem
+a equivalência finita M2→M3 nos níveis k=1,2,3.
+
+**Limite:** isso não prova isomorfia integral dos
+normalizadores N_v nem dos grupos completos; não decide
+a cisão integral e não determina Wh(C15). Não identifica
+os modelos codificados com a colagem original.
+
+Diário: diario_de_pesquisa/etapa-583cz3ah7-819-c15-levantamentos-quadraticos-cruzados-2027-01-01.md.

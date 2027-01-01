@@ -400,3 +400,12 @@ A AH.855 não classifica todos os instantes intermediários. A AH.854 permanece 
 A CI `53196252523` homologou o agrupamento algébrico dos eventos de orientação dos 394 pares de segmentos entre fios distintos. Foram obtidos 108 instantes algébricos globais distintos. Em cinco instantes houve contatos finitos de extremos em segmentos opostos. Os dez registros de incidência foram agrupados, por igualdade exata de coordenadas algébricas, em cinco pontos geométricos: três no par A–C e dois no par B–C. Cada ponto possui duas incidências segmentares, correspondentes à passagem do cruzamento pelo vértice PL compartilhado por segmentos adjacentes.
 
 A identificação dos cinco pontos explica por que mudanças do indicador por par de segmentos não equivalem automaticamente a criação ou destruição de cruzamentos. Contudo, a AH.856 não certifica ainda a contagem de cruzamentos em todas as células abertas, nem a informação de altura (over/under), colisões espaciais ou extensão ambiente. A AH.854 permanece aberta como auditoria global de preservação.
+
+
+## 34.35. AH.857 — censo geométrico nas células abertas
+
+A AH.857 utiliza a lista global de 108 instantes algébricos da candidata PL, que determina 109 componentes abertas complementares em (0,1). Em cada componente foi escolhida uma amostra racional estritamente interior. As interseções fechadas dos segmentos foram calculadas exatamente e deduplicadas por coordenadas racionais. Em todas as 109 amostras, cada par A–B, A–C e B–C apresentou exatamente um ponto geométrico de cruzamento, representado por uma incidência segmentar.
+
+O resultado é um censo exato das amostras e é consistente com a preservação do padrão de cruzamentos. Não se deve promovê-lo a uma prova de constância em toda a célula sem uma demonstração semialgébrica explícita das condições de inclusão. Também não classifica integralmente os instantes algébricos, a ordem over/under ao longo do movimento ou a extensão ambiente. A isotopia permanece em aberto.
+
+Verificador: `verificadores/tn_v_008_global_open_cell_crossing_census.py`. CI `53196507539` aprovada.

@@ -710,3 +710,6 @@ A prioridade imediata é preparar o Livro, Volume I de Teoria dos Nós. Dossiê 
 - **AH.7.841 — TN-V-008:** CI `53193050732` aprovada; 214 raízes em 130 chaves, zero interseções próprias e zero contatos de extremos; 214 eventos sem interseção finita.
 - **AH.7.842 — TN-V-008:** deduplicação algébrica implementada; CI `53193236660` em execução na última consulta.
 - **AH.7.843 — TN-V-008:** análise por projeção de pares persistentemente colineares implementada; CI `53193372882` na fila.
+
+- **AH.7.842 — resultado homologado:** CI `53193236660` aprovada. 394 pares de segmentos, 214 registros e 214 grupos par-tempo; 0 interseções próprias, 0 contatos de extremos, 214 eventos apenas de reta-suporte; nenhum par com polinômio de orientação identicamente nulo. A busca de colinearidade persistente foi vazia neste inventário.
+- **AH.7.843 — ressalva de escopo:** AH.842 não encontrou pares persistentemente colineares; a análise por projeção é, portanto, contingencial/vazia nos dados atuais. CI `53193372882` ainda em execução.

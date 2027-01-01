@@ -1,0 +1,17 @@
+name: Verify AH.7.638 exact comparison of M3 normal scaffolds
+on:
+  push:
+    paths:
+      - "verificadores/ah7638_c15_compare_normal_scaffolds.py"
+      - ".github/workflows/ah7638-c15-compare-normal-scaffolds.yml"
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Exact normal direction comparison
+        run: python verificadores/ah7638_c15_compare_normal_scaffolds.py

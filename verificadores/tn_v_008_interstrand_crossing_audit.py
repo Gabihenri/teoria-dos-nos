@@ -138,9 +138,13 @@ def main():
                     if at_root: crossings_at_roots+=1
                     tests=((signs[0],dot(A,C,D)),(signs[1],dot(B,C,D)),
                            (signs[2],dot(C,A,B)),(signs[3],dot(D,A,B)))
-                    for orient,dp in tests:
+                    hit_labels=[]
+                    for label,(orient,dp) in zip(("A_on_CD","B_on_CD","C_on_AB","D_on_AB"),tests):
                         if orient==0 and prev.sign_at_root(dp,source,root_interval)<=0:
                             endpoint_contacts+=1
+                            hit_labels.append(label)
+                    if hit_labels:
+                        print("ENDPOINT_INCIDENCE",left,right,i,j,root_interval,tuple(hit_labels),signs)
                     if prev.sign_at_root(length2(A,B),source,root_interval)==0: degeneracies+=1
                     if prev.sign_at_root(length2(C,D),source,root_interval)==0: degeneracies+=1
                     left_bound=groups[k-1][1] if k else sp.Rational(0)

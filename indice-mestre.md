@@ -436,3 +436,6 @@
 
 
 - **AH.7.704-C15** — Teorema da Árvore de Kirchhoff: o quociente tem exatamente 15 árvores geradoras, por determinante laplaciano exato (Bareiss). CI 53110837351 aprovada. Diário: `diario_de_pesquisa/etapa-583cz3ah7-704-c15-arvores-geradoras-quociente-2027-01-01.md`.
+
+
+- **AH.7.705-C15** — órbitas das 15 árvores geradoras: 3 árvores fixas e 6 órbitas de tamanho 2; total de 9 órbitas. CI 53111589944 aprovada. Diário: `diario_de_pesquisa/etapa-583cz3ah7-705-c15-orbitas-arvores-geradoras-2027-01-01.md`.

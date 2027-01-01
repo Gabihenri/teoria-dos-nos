@@ -742,3 +742,4 @@ Nos casos não triviais, a ação em C₀/Γ(2) tem núcleo V₄ e imagem S₃, 
 - AH.7.774-C15: H^n(S3,R) ≅ F2 para todo n≥0, contribuição da reta trivial; CI `53129547762` aprovada.
 - AH.7.775-C15: duas classes em H²(S3,F2), split C2×S3 e não split C3 ⋊ C4; CI `53129788297` aprovada.
 - AH.7.776-C15: duas classes em H²(S3,R), extensão cindida de ordem 48 e não cindida de ordem 48, CI `53130068484` aprovada.
+- AH.7.777-C15: classe não nula detectada em cada C2 de reflexão e nula em C3; CI `53130168252` aprovada.

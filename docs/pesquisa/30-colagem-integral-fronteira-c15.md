@@ -1930,3 +1930,13 @@ A involução global fixa 3 árvores e forma 6 pares com as outras 12. O suporte
 Sob a convenção corrigida das faces do cubo unitário, a componente não trivial do grafo transportado tem 10 vértices e 30 arestas, posto do ciclo 21, nenhum ponto de articulação e nenhuma ponte; seu único bloco biconexo contém os 10 vértices e as 30 arestas. A componente não trivial do grafo padrão tem 23 vértices e 156 arestas, posto do ciclo 134, nenhum ponto de articulação e nenhuma ponte; seu único bloco biconexo contém os 23 vértices e as 156 arestas. Os histogramas de graus são, respectivamente, {3:1, 4:1, 5:3, 7:2, 8:3} e {3:1, 6:1, 9:1, 10:1, 11:1, 13:4, 14:4, 15:3, 16:4, 17:1, 19:1, 20:1}. As 38 e 8 componentes isoladas dos grafos completos não entram nessa comparação.
 
 Sob as 384 isometrias assinadas do cubo (24 permutações de coordenadas e 16 escolhas de sinais), cada componente produz 384 imagens distintas e tem estabilizador trivial. A verificação exaustiva confirma (384\cdot1=384) em ambos os casos e preservação dos invariantes em todas as transformações. CI 53119847704 aprovada. Trata-se de um resultado combinatório finito; não decide equivalência topológica nem a classe de Whitehead de C15. Diário: `diario_de_pesquisa/etapa-583cz3ah7-725-c15-orbitas-componentes-grafo-384-isometrias-2027-01-01.md`.
+
+### 30.232 — AH.7.726-C15: conjugação afim explícita entre os modelos M2 e M3
+
+Para os geradores afins \(g_i(x)=H_i x+a_i/2\), com \(a_2=a_3=(0,1,0,0)^T\), a matriz inteira
+\[
+P=\begin{pmatrix}1&0&0&1\\-3&1&-2&0\\-3&0&-1&-2\\0&0&0&1\end{pmatrix}
+\]
+tem determinante \(-1\), inversa inteira e satisfaz \(PH_2=H_3P\) e \(Pa_2=a_3\). Portanto \(P g_2=g_3P\) e P transporta bijetivamente a rede \(\mathbb Z^4\). A aplicação \(t_z\mapsto t_{Pz}\), \(g_2\mapsto g_3\) preserva as relações cristalográficas e, com a inversa induzida por \(P^{-1}\), fornece isomorfismo explícito \(\Gamma_2\cong\Gamma_3\). Assim, os quocientes afins \(\mathbb R^4/\Gamma_2\) e \(\mathbb R^4/\Gamma_3\) são homeomorfos por transformação afim.
+
+A checagem aritmética exata local passou. A CI dedicada ainda não tem execução observável no GitHub Actions; por isso esta etapa permanece **verificada localmente, aguardando homologação CI**. O resultado diz respeito somente aos modelos M2 e M3 codificados e não calcula \(Wh(C_{15})\), nem resolve por si só a identificação do par celular/fronteira da colagem original. Diário: `diario_de_pesquisa/etapa-583cz3ah7-726-c15-conjugacao-afim-bieberbach-m2-m3-2027-01-01.md`.

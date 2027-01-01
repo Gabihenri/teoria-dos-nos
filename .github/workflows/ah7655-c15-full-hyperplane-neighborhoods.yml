@@ -1,0 +1,17 @@
+name: Verify AH.7.655 full hyperplane neighborhoods
+on:
+  push:
+    paths:
+      - "verificadores/ah7655_c15_full_hyperplane_neighborhoods.py"
+      - ".github/workflows/ah7655-c15-full-hyperplane-neighborhoods.yml"
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Classify full hyperplane neighborhoods
+        run: python verificadores/ah7655_c15_full_hyperplane_neighborhoods.py

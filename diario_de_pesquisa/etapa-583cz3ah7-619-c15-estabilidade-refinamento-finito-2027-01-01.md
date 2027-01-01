@@ -28,3 +28,10 @@ Os prefixos são apenas uma sequência de subfamílias da enumeração disponív
 
 **Verificado computacionalmente, condicionado à CI:** monotonicidade das componentes sob os refinamentos finitos selecionados.  
 **Em aberto:** critério independente que prove completude da enumeração e eventual estabilização global.
+
+
+## Correção após CI 53073480464
+
+A primeira formulação falhou: o log exibiu uma classe cujo prefixo tinha uma componente `[1/6, 1/4]`, enquanto o prefixo seguinte acrescentou uma componente disjunta `[-1/3, -1/4]`. Portanto, a afirmação de que o número de componentes não aumenta é falsa.
+
+A propriedade preservada é somente: cada componente do prefixo anterior permanece contida em exatamente uma componente da união ampliada. Novas componentes disjuntas podem aparecer; componentes existentes também podem se fundir. O verificador foi corrigido para testar apenas a propriedade não-divisão. A homologação permanece pendente de nova CI bem-sucedida.

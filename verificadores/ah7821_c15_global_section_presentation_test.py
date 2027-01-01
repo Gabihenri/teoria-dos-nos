@@ -33,7 +33,10 @@ def gp_closure(gens):
  return seen
 def lift_id(x):
  A,C,h=x
- return A==ID3 and all(C(z)==z for z in Z) and all(h(u)==(0,0,0,0) for u in V)
+ if A!=ID3:return False
+ center_basis=[tuple(int(i==j) for i in range(4)) for j in range(4)]
+ domain_basis=[tuple(int(i==j) for i in range(3)) for j in range(3)]
+ return all(C(z)==z for z in center_basis) and all(h(u)==(0,0,0,0) for u in domain_basis)
 def lift_mul(x,y):return sec.compose_data(x,y)
 def lift_pow(x,n):
  z=(ID3,lambda z:z,lambda u:(0,0,0,0))

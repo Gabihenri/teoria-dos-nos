@@ -640,3 +640,5 @@ Pesquisa C15: AH.7.721 homologada por CI — nove órbitas das 15 árvores gerad
 Pesquisa C15: AH.7.722 homologada por CI — subgrafo das arestas máximas é K2 em 9 árvores e P3 em 6, sempre conexo e acíclico.
 
 Pesquisa C15: AH.7.723 homologada por CI — subgrafos maximizadores K2 e P3 têm grupo interno de automorfismos de ordem 2; nove órbitas refinadas.
+
+Pesquisa C15: AH.7.724 homologada por CI — composição das simetrias local e global tem ordens 2, 4 e 6 nas 15 árvores geradoras.

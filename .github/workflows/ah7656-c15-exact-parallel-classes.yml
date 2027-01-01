@@ -1,0 +1,17 @@
+name: Verify AH.7.656 exact parallel classes
+on:
+  push:
+    paths:
+      - "verificadores/ah7656_c15_exact_parallel_classes.py"
+      - ".github/workflows/ah7656-c15-exact-parallel-classes.yml"
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Classify exact parallel classes
+        run: python verificadores/ah7656_c15_exact_parallel_classes.py

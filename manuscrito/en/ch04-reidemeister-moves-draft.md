@@ -37,7 +37,7 @@ Move I replaces, inside a disk, a simple arc by an arc containing a small curl w
 
 Move II replaces two disjoint arcs in the disk by two arcs that intersect transversely at two points, or removes that configuration. The two crossings must have over/under data compatible with two spatial branches that remain disjoint.
 
-There are two usual geometric variants, related by reflection or by interchanging the upper and lower roles. The essential condition is not the appearance of the planar trace alone, but whether the two branches can be lifted to disjoint arcs in \(B\).
+There are two usual geometric variants, related by reflection or by interchanging the upper and lower roles. The essential condition is not the appearance of the planar trace alone, but whether the two branches can be lifted to disjoint arcs in \(B\). In the convention shown in Figure 4.1, both components are oriented from left to right, and the horizontal branch is the overpass at both crossings. The lower branch crosses the horizontal projection in opposite transverse directions at the two points, so the crossing signs are opposite.\n\n**Figure 4.1 (type-II move).** [Vector diagram](../../diagramas/reidemeister-II.svg): two arcs with no crossings and the configuration with two transverse crossings and explicit over/under data. The drawing is a working schematic and still requires independent mathematical review.
 
 **Lemma 4.1 (Local preservation under Move II).** An admissible type-II move preserves link type.
 

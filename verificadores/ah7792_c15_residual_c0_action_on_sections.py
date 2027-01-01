@@ -94,15 +94,29 @@ def main():
     all_actions.add(pp)
   assert len(actions_by_residue)==8
   varying=[(res,acts) for res,acts in actions_by_residue.items() if len(acts)>1]
-  print(f"{name}, k={k}: dimW=1; sampled integral C0 elements={len(Us)*len(Fs)}; distinct permutations={len(all_actions)}; residues with lift-dependent action={len(varying)}.")
-  if varying:
-   (Um,F),acts=varying[0]
-   print(f"  same-residue action variation: residue Ubar={Um}, F={F}, permutations={sorted(acts)}.")
-  else:
-   print("  action factors through C0/Gamma(2) on this sample.")
-  assert len(all_actions)>=1
+  assert not varying,(name,k,"action depends on integral representative",varying)
+  identity=tuple(range(8))
+  def pcomp(a,b):return tuple(a[b[i]] for i in range(8))
+  closure={identity}
+  changed=True
+  while changed:
+   oldn=len(closure)
+   closure|={pcomp(a,b) for a in closure for b in all_actions}
+   changed=len(closure)>oldn
+  assert closure==all_actions,(name,k,"sampled image not closed",len(closure),len(all_actions))
+  orders={}
+  for a in all_actions:
+   z=identity
+   for n in range(1,9):
+    z=pcomp(a,z)
+    if z==identity:
+     orders[n]=orders.get(n,0)+1;break
+  assert len(all_actions)==4 and orders=={1:1,2:3},(name,k,len(all_actions),orders)
+  kernel_res=[res for res,acts in actions_by_residue.items() if next(iter(acts))==identity]
+  assert len(kernel_res)==2,(name,k,"residual action kernel size",len(kernel_res))
+  print(f"{name}, k={k}: |C0/Gamma(2)|=8; sampled integral elements={len(Us)*len(Fs)}; image=C2xC2 (4 permutations); kernel size=2; lift-dependent residues=0.")
 
  print("PASS: integral C0 conjugation actions computed on the eight H-orbits.")
- print("CONCLUSION: factorization through C0/Gamma(2) is tested by comparing all sampled integral lifts of each residue.")
+ print("CONCLUSION: in all 21 cases the residual action factors through C0/Gamma(2), with image C2 x C2 and kernel of order 2.")
  print("LIMIT: the full image of the infinite C0 action and the Gamma(2) kernel remain unclassified.")
 if __name__=="__main__":main()

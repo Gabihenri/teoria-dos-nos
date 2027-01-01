@@ -1,0 +1,54 @@
+# Livro — Volume I de Teoria dos Nós
+
+**Prioridade editorial imediata.** Esta área organiza a preparação do livro para submissão editorial. Não substitui os documentos científicos, não reescreve automaticamente os resultados AH e não declara resolvida a identificação topológica da colagem C15.
+
+## Plano editorial aprovado
+
+1. Primeira tentativa: Springer Nature.
+2. Segunda tentativa: American Mathematical Society (AMS), após encerramento da primeira consideração editorial.
+3. Edição internacional principal em inglês; edição complementar em português.
+4. Publicação digital e impressa.
+5. Solicitar avaliação científica externa. A decisão e o modelo de revisão pertencem à editora.
+6. ISBN e DOI conforme os formatos, idiomas e mecanismos de registro aplicáveis.
+7. Acesso aberto se houver opção contratual, autorização dos direitos e financiamento viável.
+
+## Estado de preparação
+
+| Frente | Estado auditado |
+|---|---|
+| Corpus de capítulos | 32 documentos numerados existentes, de 01 a 32, em docs/pesquisa |
+| Capítulos 33–43 | Planejamento editorial proposto; ainda sem arquivos de capítulo |
+| Proposta em inglês | Rascunho inicial criado nesta etapa |
+| Matriz de capítulos 1–43 | Criada; estados e lacunas explicitados |
+| Manuscrito LaTeX | Não localizado no repositório |
+| Bibliografia BibTeX | Não localizada; há bibliografia em Markdown |
+| Diagramas vetoriais | 4 SVG diretamente relacionados aos fundamentos; 1 figura técnica adicional |
+| Numeração editorial de equações | Ainda não padronizada |
+| Índice remissivo | Não localizado |
+| Metadados de livro | Incompletos; CITATION.cff atual descreve o repositório como software |
+| Direitos | Textos, diagramas e tabelas do repositório são declarados CC BY 4.0, salvo indicação contrária; requer análise contratual antes de oferecer direitos exclusivos |
+| Submissão | Não enviada a nenhuma editora |
+
+## Documentos desta área
+
+- [Proposta editorial em inglês](proposal-en.md)
+- [Matriz detalhada dos capítulos 1–43](chapter-map-pt.md)
+- [Checklist editorial e de submissão](submission-checklist.md)
+- [Inventário de recursos visuais](visual-inventory.md)
+- [Padrão de formatação do manuscrito](manuscript-standard.md)
+- [Lacunas e decisões do autor](author-decisions.md)
+
+## Regra de integridade editorial
+
+O conteúdo existente foi publicado no repositório e no portal científico sob licenças declaradas no próprio projeto. Antes de qualquer submissão, a editora deverá ser informada dessa disponibilidade pública e da licença CC BY 4.0. Não se presume que o contrato editorial aceitará exclusividade, cessão ou licenciamento incompatível com direitos já concedidos.
+
+A pesquisa AH permanece em frente científica independente. Em particular, a identificação da colagem geométrica original C15 com os modelos algébricos auxiliares e a questão da torção de Whitehead associada a C15 continuam em aberto. Resultados de cálculos em anéis ou grupos auxiliares não serão apresentados como resolução topológica da colagem.
+
+## Editoria e fontes oficiais
+
+- Springer Nature: [Getting started with book publishing](https://www.springernature.com/gp/authors/publish-a-book/getting-started), [Book proposal form](https://media.springer.com/full/springer-instructions-for-authors-assets/pdf/SN_BPF_EN.pdf), [Book manuscript guidelines](https://www.springernature.com/gp/authors/publish-a-book/manuscript-guidelines), [Submitting the manuscript](https://www.springernature.com/us/authors/publish-a-book/submitting-your-manuscript).
+- AMS: [AMS Book Program](https://bookstore.ams.org/), [AMS | MAA Press proposal information](https://maa.org/maa-press/). A página da AMS | MAA Press é uma parceria editorial AMS–MAA; os requisitos finais precisam ser confirmados com o editor responsável pela coleção adequada.
+- ISBN: [International ISBN Agency — assignment](https://www.isbn-international.org/content/isbn-assignment).
+- DOI: [Crossref — content registration](https://www.crossref.org/services/content-registration/).
+
+**Registro:** etapa editorial inicial Livro Volume I, 01/01/2027. A CI desta etapa valida a presença e a consistência documental do pacote; não representa revisão científica externa nem aprovação de editora.

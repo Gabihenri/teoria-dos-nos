@@ -1939,7 +1939,7 @@ P=\begin{pmatrix}1&0&0&1\\-3&1&-2&0\\-3&0&-1&-2\\0&0&0&1\end{pmatrix}
 \]
 tem determinante \(-1\), inversa inteira e satisfaz \(PH_2=H_3P\) e \(Pa_2=a_3\). Portanto \(P g_2=g_3P\) e P transporta bijetivamente a rede \(\mathbb Z^4\). A aplicação \(t_z\mapsto t_{Pz}\), \(g_2\mapsto g_3\) preserva as relações cristalográficas e, com a inversa induzida por \(P^{-1}\), fornece isomorfismo explícito \(\Gamma_2\cong\Gamma_3\). Assim, os quocientes afins \(\mathbb R^4/\Gamma_2\) e \(\mathbb R^4/\Gamma_3\) são homeomorfos por transformação afim.
 
-A CI dedicada foi aprovada nas execuções 53120392596 e 53120415614 (jobs `verify` concluídos com sucesso). Etapa homologada por CI. O resultado diz respeito somente aos modelos M2 e M3 codificados e não calcula \\(Wh(C_{15})\\), nem resolve por si só a identificação do par celular/fronteira da colagem original. O resultado diz respeito somente aos modelos M2 e M3 codificados e não calcula \(Wh(C_{15})\), nem resolve por si só a identificação do par celular/fronteira da colagem original. Diário: `diario_de_pesquisa/etapa-583cz3ah7-726-c15-conjugacao-afim-bieberbach-m2-m3-2027-01-01.md`.
+A CI dedicada foi aprovada nas execuções 53120392596 e 53120415614 (jobs `verify` concluídos com sucesso). Etapa homologada por CI. O resultado diz respeito somente aos modelos M2 e M3 codificados; não identifica a colagem original C15 com esses modelos e não calcula \(Wh(C_{15})\). Diário: `diario_de_pesquisa/etapa-583cz3ah7-726-c15-conjugacao-afim-bieberbach-m2-m3-2027-01-01.md`.
 
 
 ### 30.233 — AH.7.727-C15: obstrução à conjugação integral com origem fixa entre M1 e M2
@@ -1997,7 +1997,7 @@ A fatoração exata é
 \]
 Todo intertwiner inteiro tem, portanto, determinante par; não existe parte linear em \(GL(4,\mathbb Z)\), independentemente da translação \(\beta\). Conclui-se que não há conjugação afim entre as ações de toro M1 e M3.
 
-O resultado é restrito aos modelos M1/M3 codificados: não identifica a colagem original C15 com esses modelos, não classifica isomorfismos abstratos e não determina \(Wh(C_{15})\). A CI dedicada ainda precisa ser consultada antes de declarar homologação. Verificador: `verificadores/ah7729_c15_full_affine_intertwiner_obstruction_m1_m3.py`. Diário: `diario_de_pesquisa/etapa-583cz3ah7-729-c15-obstrucao-conjugacao-afim-completa-m1-m3-2027-01-01.md`.
+O resultado é restrito aos modelos M1/M3 codificados: não identifica a colagem original C15 com esses modelos, não classifica isomorfismos abstratos e não determina \(Wh(C_{15})\). A CI dedicada 53122250879 foi concluída com sucesso (job `verify` aprovado); etapa homologada por CI. Verificador: `verificadores/ah7729_c15_full_affine_intertwiner_obstruction_m1_m3.py`. Diário: `diario_de_pesquisa/etapa-583cz3ah7-729-c15-obstrucao-conjugacao-afim-completa-m1-m3-2027-01-01.md`.
 
 ### 30.236 — AH.7.730-C15: não isomorfismo abstrato dos grupos M1 e M3
 

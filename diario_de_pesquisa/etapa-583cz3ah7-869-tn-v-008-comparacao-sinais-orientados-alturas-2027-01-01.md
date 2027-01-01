@@ -17,3 +17,10 @@ Na forma normal corrigida da AH.867, os vetores são obtidos por derivação exa
 **Limite:** a coincidência dos sinais e alturas, junto com a ordem já certificada, estabelece equivalência combinatória orientada dos diagramas. Não constrói uma conjugação ambiente ponto a ponto nem uma isotopia entre as duas realizações geométricas.
 
 Verificador: `verificadores/tn_v_008_oriented_crossing_comparison.py`. Workflow: `.github/workflows/tn-v-008-oriented-crossing-comparison.yml`.
+
+
+## Resultado da CI — 01/01/2027
+
+CI AH.869 `53200252729`: **success**. Em ambos os painéis, os sinais dos determinantes orientados dos pares AB, AC e BC coincidem entre o SVG transportado e a forma normal corrigida: AB (+1), AC (-1), BC (-1). A verificação do SVG testa todos os germes incidentes quando um cruzamento está em vértice PL e exige independência do sinal em relação ao ramo de entrada/saída. A hierarquia de alturas também coincide: A>B>C.
+
+O resultado, combinado com AH.859 e AH.868, estabelece concordância dos diagramas rotulados quanto à ordem dos eventos em cada fio, aos sinais orientados e à informação over/under nos dois painéis. Não fornece uma conjugação ambiente ponto a ponto nem uma isotopia entre as duas realizações geométricas.

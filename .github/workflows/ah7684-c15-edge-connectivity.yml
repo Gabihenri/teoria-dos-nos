@@ -1,0 +1,22 @@
+name: AH.7.684-C15 edge connectivity
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'verificadores/ah7684_c15_edge_connectivity.py'
+      - 'verificadores/ah7676_c15_independent_cramer_adjacency_audit.py'
+      - 'verificadores/ah7658_c15_geometric_hyperplane_dedup_audit.py'
+      - '.github/workflows/ah7684-c15-edge-connectivity.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Compute exact edge connectivity and minimum cuts
+        run: python verificadores/ah7684_c15_edge_connectivity.py

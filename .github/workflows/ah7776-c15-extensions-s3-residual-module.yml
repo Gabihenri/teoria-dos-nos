@@ -1,0 +1,18 @@
+name: AH.7.776-C15 extensions by residual module
+on:
+  push:
+    paths:
+      - 'verificadores/ah7776_c15_extensions_s3_residual_module.py'
+      - 'diario_de_pesquisa/etapa-583cz3ah7-776-c15-extensoes-s3-modulo-residual-2027-01-01.md'
+      - '.github/workflows/ah7776-c15-extensions-s3-residual-module.yml'
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Verify extensions by residual module
+        run: python verificadores/ah7776_c15_extensions_s3_residual_module.py

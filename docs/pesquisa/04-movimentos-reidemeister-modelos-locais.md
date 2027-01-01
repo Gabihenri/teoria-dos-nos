@@ -34,7 +34,7 @@ O movimento I substitui, dentro de um disco, um arco simples por um arco que con
 
 O movimento II substitui dois arcos disjuntos no disco por dois arcos que se cruzam transversalmente em dois pontos, ou desfaz essa configuração. Os dois cruzamentos devem ter dados de sobre/baixo compatíveis com dois ramos espaciais que permanecem disjuntos.
 
-Há duas variantes geométricas usuais, relacionadas por reflexão ou troca dos papéis superior/inferior. A condição essencial não é a aparência do traço plano isolado, mas a possibilidade de levantar os dois ramos a arcos disjuntos em \(B\).
+Há duas variantes geométricas usuais, relacionadas por reflexão ou troca dos papéis superior/inferior. A condição essencial não é a aparência do traço plano isolado, mas a possibilidade de levantar os dois ramos a arcos disjuntos em \(B\). Na convenção ilustrada na Figura 4.1, ambas as componentes são orientadas da esquerda para a direita; o ramo horizontal passa por cima nos dois cruzamentos. Como o ramo inferior atravessa o traço horizontal em sentidos transversais opostos nos dois pontos, os sinais dos cruzamentos são opostos.\n\n**Figura 4.1 (movimento II).** [Diagrama vetorial](../../diagramas/reidemeister-II.svg): dois arcos sem cruzamentos e a configuração com dois cruzamentos transversais, com dados de sobre/baixo explícitos. O desenho é um esquema de trabalho e ainda aguarda revisão matemática independente.
 
 **Lema 4.1 (preservação local no tipo II).** Um movimento II admissível preserva o tipo de enlace.
 

@@ -2665,7 +2665,7 @@ fator. O modelo finito tampouco decide a extensão integral de
 \(\operatorname{Aut}(N_v)\).
 
 Verificador: `verificadores/ah7757_c15_finite_extension_factor_set.py`.
-CI: run 53126211141 pendente no momento do registro.
+CI: run `53126284709` ainda em execução; a primeira execução `53126211141` falhou.
 Diário: `diario_de_pesquisa/etapa-583cz3ah7-757-c15-fator-extensao-finito-classe2-2027-01-01.md`.
 
 ### 30.263 — AH.7.758-C15: critério de cociclo para levantamentos individuais
@@ -2689,7 +2689,7 @@ produz uma seção homomórfica simultânea e não decide a cisão da
 extensão final.
 
 Verificador: `verificadores/ah7758_c15_lift_cochain_criterion.py`.
-CI: run 53126441268 pendente no momento do registro.
+CI: run `53126441268` concluído com sucesso (job `verify` e etapa `Verify cochain criterion`).
 Diário: `diario_de_pesquisa/etapa-583cz3ah7-758-c15-criterio-cociclo-levantamentos-2027-01-01.md`.
 
 ### 30.264 — AH.7.759-C15: equações de composição para uma seção global
@@ -2707,7 +2707,7 @@ levantamento para cada elemento de \(G\). A cisão da extensão
 permanece não decidida.
 
 Verificador: `verificadores/ah7759_c15_pairwise_section_equations.py`.
-CI: run 53126586773 pendente.
+CI: run `53126693609` concluído com sucesso (job `verify` e etapa `Verify pairwise section equations`).
 Diário: `diario_de_pesquisa/etapa-583cz3ah7-759-c15-equacoes-composicao-secao-global-2027-01-01.md`.
 
 ### 30.265 — AH.7.760-C15: decomposição em duas obstruções de cisão
@@ -2741,7 +2741,7 @@ permanece não decidida.
 
 Verificador: `verificadores/ah7761_c15_residual_kernel_mod2_quotient.py`.
 Diário: `diario_de_pesquisa/etapa-583cz3ah7-761-c15-quociente-residual-mod2-2027-01-01.md`.
-CI: pendente.
+CI: run `53127058557` concluído com sucesso (job `verify` e etapa `Verify residual kernel mod-2 quotient`).
 
 ### 30.267 — AH.7.762-C15: ação por conjugação no quociente residual
 

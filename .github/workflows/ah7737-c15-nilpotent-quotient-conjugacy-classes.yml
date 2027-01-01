@@ -1,0 +1,17 @@
+name: AH.7.737-C15 conjugacy classes in nilpotent quotients
+on:
+  push:
+    paths:
+      - 'verificadores/ah7737_c15_nilpotent_quotient_conjugacy_classes.py'
+      - '.github/workflows/ah7737-c15-nilpotent-quotient-conjugacy-classes.yml'
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Verify conjugacy class formulas
+        run: python verificadores/ah7737_c15_nilpotent_quotient_conjugacy_classes.py

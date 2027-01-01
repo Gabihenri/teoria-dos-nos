@@ -2567,3 +2567,40 @@ Não se afirma cisão de nenhuma extensão.
 Verificador: `verificadores/ah7753_c15_automorphism_extension_module.py`.
 CI: `53125665519` (job `verify` e etapa de verificação aprovados).
 Diário: `diario_de_pesquisa/etapa-583cz3ah7-753-c15-extensao-modulo-automorfismos-2027-01-01.md`.
+
+### 30.259 — AH.7.754-C15: núcleo integral e cisão central
+
+Seja \(W\leq\mathbb F_2^2\) o espaço gerado pelas componentes
+livres das três classes de quadrados. A condição de extensão
+para \(C(t,f)=(t+Ff,Uf)\) é \(U|_W=I\) e \(F|_W=0\).
+
+A verificação para \(k=1,\ldots,8\) dá:
+- M1: \(\dim W=1\) para todo \(k\);
+- M2/M3: \(\dim W=2\) em \(k=1\), e \(\dim W=1\) para \(k\ge2\).
+
+Se \(\dim W=1\), com gerador \(w\neq0\), então
+\(C_0\cong C_2^2\times\Gamma_w\), onde
+\(\Gamma_w=\{U\in GL(2,\mathbb Z):Uw\equiv w\pmod2\}\)
+tem índice 3 em \(GL(2,\mathbb Z)\).
+Se \(\dim W=2\), então \(C_0=\Gamma(2)\), o subgrupo principal
+de congruência de nível 2, de índice 6.
+
+A escolha de levantamentos por
+\(z_i(C)=(C(q_i)-q_i)/2\) satisfaz a identidade de cociclo
+\(z_i(CD)=z_i(C)+C(z_i(D))\), dando uma seção explícita para
+a extensão central. Como \(C_0\) fixa \(T\), sua ação em
+\(H=\operatorname{Hom}(V,T)\cong C_2^6\) é trivial. Assim,
+para as apresentações codificadas,
+\(K=\ker(\operatorname{Aut}(N_v)\to G)\cong C_2^6\times C_0\).
+
+Portanto:
+- M1, todo \(k\), e M2/M3, \(k\ge2\):
+  \(K\cong C_2^8\times\Gamma_w\);
+- M2/M3, \(k=1\): \(K\cong C_2^6\times\Gamma(2)\).
+
+A sequência \(1\to K\to\operatorname{Aut}(N_v)\to G\to1\)
+permanece sem cisão demonstrada.
+
+Verificador: `verificadores/ah7754_c15_integral_automorphism_kernel.py`.
+CI corrigida: `53125836411` (job e verificador aprovados).
+Diário: `diario_de_pesquisa/etapa-583cz3ah7-754-c15-nucleo-integral-automorfismos-2027-01-01.md`.

@@ -1,28 +1,37 @@
 # AH.7.814-C15 — estabilizadores dos pares sob Γ(2)
 
 **Data:** 2027-01-01  
-**Estado:** verificador e workflow criados; CI pendente.
+**Estado:** homologada por CI dedicada; run 53145882683, job verify, etapa Verify Gamma(2) pair stabilizers.
 
-## Pergunta
+## Resultado
 
-Dos centralizadores integrais classificados em AH.813,
-quais elementos pertencem a C0=Γ(2), isto é, quais
-efetivamente estabilizam o par de matrizes sob conjugação
-simultânea pelo núcleo residual?
+Para todas as 1024 seções enumeradas em cada um dos
+modelos M2 e M3, k=1, a interseção do centralizador
+integral do par (U_r,U_s) com Γ(2) tem ordem exatamente 2:
+\[
+C_{GL(2,\mathbb Z)}(U_r,U_s)\cap\Gamma(2)=\{I,-I\}.
+\]
 
-## Método
+Nas duas classes de dimensão racional 2, o centralizador
+integral completo é {±I,±A}, mas A≢I (mod 2), logo
+±A não pertencem a Γ(2). Na classe de dimensão racional 1,
+o centralizador completo já é {±I}.
 
-Nas classes de dimensão racional 2,
-C_GL(2,Z)(A,B)={±I,±A}, com B=±A.
-A interseção com Γ(2) tem ordem 4 se A≡I (mod 2),
-e ordem 2 caso contrário. Na classe de dimensão 1,
-o centralizador integral é {±I}, ambos em Γ(2).
-O verificador examina todas as 1024 seções de M2 e M3,
-k=1, e classifica A mod 2.
+A mesma conclusão vale para as três assinaturas e para
+ambos os modelos. CI 53145882683: sucesso para os 2048
+pares enumerados.
+
+## Interpretação
+
+A ação por conjugação de Γ(2) sobre os pares de matrizes
+no quociente livre do centro é livre módulo o centro
+{±I}: nenhum elemento não trivial de Γ(2)/{±I} estabiliza
+um par enumerado.
 
 ## Limites
 
-O resultado é o estabilizador do par de matrizes no
-quociente livre do centro sob conjugação simultânea por
-Γ(2). Não é automaticamente o estabilizador da seção
-D8 completa sob todos os automorfismos de N_v.
+Isso classifica o estabilizador dos pares de matrizes
+2×2, não o estabilizador da seção D8 completa sob todos
+os automorfismos integrais de N_v. Não determina o número
+de órbitas de Γ(2), nem prova cisão da extensão integral.
+Wh(C15) permanece em aberto.

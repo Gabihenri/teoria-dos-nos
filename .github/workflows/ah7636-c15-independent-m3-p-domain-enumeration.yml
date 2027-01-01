@@ -1,0 +1,21 @@
+name: Verify AH.7.636 independent M3 enumeration in P-adapted domain
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'verificadores/ah7636_c15_independent_m3_p_domain_enumeration.py'
+      - 'verificadores/ah7583_c15_torus_edge_quotient.py'
+      - '.github/workflows/ah7636-c15-independent-m3-p-domain-enumeration.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  adapted-enumeration:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Compare independent M3 adapted-domain enumeration
+        run: python verificadores/ah7636_c15_independent_m3_p_domain_enumeration.py

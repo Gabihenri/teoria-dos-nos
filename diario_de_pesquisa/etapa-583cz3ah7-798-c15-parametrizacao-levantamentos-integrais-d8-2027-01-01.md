@@ -1,32 +1,56 @@
 # AH.7.798-C15 — parametrização integral dos levantamentos individuais D8
 
 **Data:** 2027-01-01  
-**Estado:** verificador e workflow criados; CI pendente.
+**Estado:** homologada por CI dedicada; run 53139932105, job verify, etapa Verify integral D8 lift parametrization.
 
-## Objetivo
+## Resultado
 
-Substituir a busca |U_ij|≤2 da AH.796 por uma descrição
-paramétrica dos levantamentos individuais dos geradores r,s
-do quociente D8 nos modelos M2/M3, k=1.
+Nos casos M2/M3, k=1, cada um dos geradores r (ordem 4)
+e s (ordem 2) possui um único dado central residual módulo 2
+compatível com a ação quadrática. Na base integral usada pelo
+verificador, os dados são:
 
-## Resultado estrutural a verificar
+| Modelo | Gerador | B | U mod 2 | F |
+|---|---|---|---|---|
+| M2 | r | [[1,0],[1,1]] | [[1,0],[1,1]] | 0 |
+| M2 | s | I | [[1,0],[1,1]] | 0 |
+| M3 | r | [[0,1],[1,0]] | [[1,0],[1,1]] | 0 |
+| M3 | s | I | [[1,0],[1,1]] | 0 |
 
-Para cada gerador g∈{r,s}, a compatibilidade quadrática
-modulo 2 determina um único dado central residual (B,U₂,F),
-com U₂=I e F=0. A elevação integral do bloco livre é uma
-matriz U∈GL(2,Z) que reduz a I módulo 2, isto é, U∈Gamma(2).
-Os seis parâmetros τ∈F₂⁶ representam os twists centrais
-discretos. A fórmula exact_lift constrói a elevação a partir
-de (U,τ), incluindo as correções de meio-quadrado necessárias.
+Portanto, para cada gerador, os levantamentos integrais
+individuais são parametrizados por:
+- U∈GL(2,Z) na classe de congruência U≡[[1,0],[1,1]] (mod 2);
+- τ∈F₂⁶, os seis twists centrais discretos.
 
-Assim, o espaço de levantamentos individuais é parametrizado
-por Gamma(2)×F₂⁶ para cada gerador. As relações de seção
-acoplam os parâmetros de r e s e ainda precisam ser resolvidas.
+A classe de congruência é um coset de Gamma(2), não o próprio
+Gamma(2). A distinção é importante: os geradores r e s têm
+ação residual não trivial no bloco livre, embora compartilhem
+a mesma redução U mod 2.
 
-## Limites
+A CI testou 1024 levantamentos individuais por gerador e modelo
+(16 matrizes U na janela |Uij|≤2, com determinante ±1, vezes
+64 valores de τ), verificando as relações de quadrado e
+comutador que definem o levantamento integral. O argumento
+paramétrico decorre da unicidade do dado residual módulo 2 e
+da fórmula exact_lift, válida para qualquer U integral na
+classe de congruência; a amostra de 1024 é uma verificação
+finita da implementação, não uma enumeração da classe infinita.
 
-A parametrização de levantamentos individuais não classifica
-os pares (R,S) que satisfazem R⁴=S²=(SR)²=1. Não conclui
-cisão nem não-cisão da extensão integral. O estudo permanece
-nos modelos auxiliares, sem identificação com a colagem
-topológica original C15.
+## Próxima lacuna
+
+Ainda é preciso resolver simultaneamente os parâmetros
+(U_r,τ_r,U_s,τ_s) sujeitos a
+\[
+R^4=1,\quad S^2=1,\quad (SR)^2=1.
+\]
+A parametrização individual não classifica as seções D8
+e não decide a cisão da extensão integral.
+
+## Escopo
+
+Somente os modelos auxiliares M2/M3, k=1. Não identifica
+esses grupos com a colagem topológica original C15 e não
+determina Wh(C15).
+
+Verificador: verificadores/ah7798_c15_integral_d8_lift_parametrization.py.
+Workflow: .github/workflows/ah7798-c15-integral-d8-lift-parametrization.yml.

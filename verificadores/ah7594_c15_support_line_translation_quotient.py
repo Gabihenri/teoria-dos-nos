@@ -6,7 +6,7 @@ from pathlib import Path
 import runpy
 
 ROOT=Path(__file__).resolve().parents[1]
-base=runpy.run_path(str(ROOT/"verificadores/ah7583_c15_support_line_interval_relations.py"))
+base=runpy.run_path(str(ROOT/"verificadores/ah7593_c15_support_line_interval_relations.py"))
 MODELS=base["MODELS"]; edges_fn=base["edges_fn"]
 canonical_direction=base["canonical_direction"]; dot=base["dot"]
 

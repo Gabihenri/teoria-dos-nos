@@ -81,8 +81,22 @@ def main():
     # induced conjugation on C0/Gamma(2) must be independent.
     assert len(perms)==1,(name,k,A,B,len(perms))
     actions.append(next(iter(perms)))
-   print(f"{name}, k={k}: |G|={len(G)}; residue action maps={len(set(actions))}; "
-         f"all lift choices induce same action.")
+   image=set(actions)
+   identity=tuple(range(8))
+   assert identity in image
+   compose=lambda a,b: tuple(a[b[i]] for i in range(8))
+   assert all(compose(a,b) in image for a in image for b in image)
+   orders={}
+   for a in image:
+    x=identity
+    for n in range(1,13):
+     x=compose(a,x)
+     if x==identity:
+      orders[n]=orders.get(n,0)+1
+      break
+   assert len(image)==6 and orders=={1:1,2:3,3:2},(name,k,len(image),orders)
+   print(f"{name}, k={k}: |G|={len(G)}; image action order=6; "
+         f"order distribution={orders}; all lift choices induce same action.")
  print("PASS: conjugation on C0/Gamma(2) is well-defined and exhaustively checked.")
  print("No conclusion is drawn about conjugation on the infinite subgroup Gamma(2).")
 if __name__=="__main__": main()

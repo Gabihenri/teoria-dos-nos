@@ -234,7 +234,7 @@ A publicação acompanha o repositório científico e organiza uma possível obr
 **AH.7.512-C15 (31/12/2026):** o mapa [u]↦u²=Sq¹(u) é injetivo em H¹(F₂)/imagem da redução integral: dimensão/posto 2 em M1 e 1 em M2/M3. Produtos mistos entre classes adicionais seguem em aberto. Verificador: verificadores/ah7512_c15_extra_h1_squares.py.
 
 
-**AH.7.513-C15 (31/12/2026):** polarização mostra um único produto misto independente entre classes adicionais em M1; nenhum em M2/M3 (dimensão adicional 1). Cartan dá Sq¹(u₁u₂)=u₁²u₂+u₁u₂², mas o valor do produto misto de M1 permanece aberto. Verificador: verificadores/ah7513_c15_mixed_extra_h1_constraints.py.
+**AH.7.513-C15 (31/12/2026; produto calculado em AH.569):** a única combinação adicional não trivial em M1 é (u_1\smile u_2=[c_{01}]\ne0); a tabela completa para os representantes escolhidos foi homologada em AH.569. O produto não desce automaticamente ao quociente de classes adicionais como operação canônica.
 
 
 ## Correção de escopo — AH.7.513 (31/12/2026)
@@ -287,7 +287,7 @@ O quociente \(W_i=H^1(F_2)/\operatorname{im}H^1(\mathbb Z)\) é útil para conta
 **AH.7.527-C15 (31/12/2026):** calculado o subespaço de funcionais detectado por produtos cup ordenados de caracteres sobre os ciclos bar explícitos. O posto é um diagnóstico restrito a esses ciclos e caracteres; não se interpreta como geração de todo o termo Hom da UCT. [Etapa AH.527](diario_de_pesquisa/etapa-583cz3ah7-527-c15-explicit-cup-product-subspace-2026-12-31.md).
 
 
-**AH.7.528-C15 (31/12/2026):** auditada a família completa de produtos cup ordenados da base de caracteres registrada. A identidade de cociclo foi verificada e os postos de avaliação 5/2/2 foram reproduzidos. A diferença numérica frente à UCT não prova classes ausentes: a suficiência dos ciclos e a geração por essa família não estão demonstradas. [Etapa AH.528](diario_de_pesquisa/etapa-583cz3ah7-528-c15-cup-product-scope-audit-2026-12-31.md).
+**AH.7.528-C15 (31/12/2026; escopo parcial superado em AH.568–569):** os postos 5/2/2 eram os da família inicial de ciclos; a complementação bar elevou o posto de M1 a 6 e permitiu calcular a tabela completa em AH.569.
 
 
 **AH.7.529-C15 (31/12/2026):** formulado um ansatz de levantamentos centrais de classe dois com 11 parâmetros sobre F2. As restrições de conjugação dupla e preservação da forma de comutadores têm postos 3/4/4, deixando espaços de soluções de dimensões 8/7/7. Esses espaços ainda não foram quocientados por mudanças de levantamento e não são identificados com H². [Etapa AH.529](diario_de_pesquisa/etapa-583cz3ah7-529-c15-class2-central-lift-constraints-2026-12-31.md).

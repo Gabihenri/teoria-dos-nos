@@ -2033,4 +2033,4 @@ Todos têm posto 2. A forma normal de Smith das relações de abelianização fo
 \]
 Logo M1 não é isomorfo abstratamente a M2 nem a M3. A coincidência dos invariantes de M2 e M3 é compatível com a conjugação explícita de AH.726, mas não seria, isoladamente, prova de isomorfismo. O reticulado de translações, o centro e o subgrupo derivado são característicos; centro e derivado têm interseção trivial e sua soma tem índice 4 no reticulado em cada modelo.
 
-CI dedicada AH.731 a confirmar. Os resultados são apenas dos grupos-modelo M1–M3: não identificam a colagem original C15 e não resolvem \(Wh(C_{15})\). Verificador: `verificadores/ah7731_c15_algebraic_invariants_m1_m2_m3.py`. Diário: `diario_de_pesquisa/etapa-583cz3ah7-731-c15-invariantes-algebricos-m1-m2-m3-2027-01-01.md`.
+CI dedicada 53122700068 concluída com sucesso (job `verify` aprovado); AH.731 homologada por CI. Os resultados são apenas dos grupos-modelo M1–M3: não identificam a colagem original C15 e não resolvem \(Wh(C_{15})\). Verificador: `verificadores/ah7731_c15_algebraic_invariants_m1_m2_m3.py`. Diário: `diario_de_pesquisa/etapa-583cz3ah7-731-c15-invariantes-algebricos-m1-m2-m3-2027-01-01.md`.

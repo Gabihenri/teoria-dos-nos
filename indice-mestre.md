@@ -653,6 +653,6 @@ A prioridade imediata é preparar o Livro, Volume I de Teoria dos Nós. Dossiê 
 - [Auditoria editorial dos capítulos 1–6](docs/livro-volume-I/audit-capitulos-01-06.md)
 - [Figura vetorial de trabalho do movimento I (TN-V-006)](diagramas/reidemeister-I.svg) — criada; não aprovada até revisão matemática.
 - [Figura vetorial de trabalho do movimento II (TN-V-007)](diagramas/reidemeister-II.svg) — corrigida; rótulo e setas reposicionados; CI/Pages aprovadas; revisão matemática pendente.
-- [Figura vetorial de trabalho do movimento III (TN-V-008)](diagramas/reidemeister-III.svg) — criada; ordem total A>B>C; revisão matemática pendente. — identifica pontos fortes, lacunas, riscos e ordem recomendada de preparação das primeiras amostras.
+- [Figura vetorial de trabalho do movimento III (TN-V-008)](diagramas/reidemeister-III.svg) — pontas de seta separadas nos dois painéis; ordem total A>B>C preservada; CI/Pages pendentes; revisão matemática pendente. — identifica pontos fortes, lacunas, riscos e ordem recomendada de preparação das primeiras amostras.
 
 **Ressalva C15:** a identificação da colagem geométrica original com os modelos algébricos auxiliares e a questão da torção de Whitehead associada a C15 permanecem em aberto. Nenhuma síntese editorial deve apresentar a torção C15 como resolvida.

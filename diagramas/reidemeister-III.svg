@@ -28,25 +28,25 @@
 
 <!-- LEFT PANEL: A is above B, and B is above C in spatial height. -->
 <!-- C is drawn first; its underpasses are at B-C and A-C. -->
-<path class="strand" d="M120 430 L330 315 M350 305 L440 255 M460 245 L600 165" marker-end="url(#strand-arrow)"/>
-<path class="under-gap" d="M330 315 L350 305 M440 255 L460 245"/>
+<path id="riii-before-C" class="strand" d="M120 430 L330 315 M350 305 L440 255 M460 245 L600 165" marker-end="url(#strand-arrow)"/>
+<path id="riii-before-C-gaps" class="under-gap" d="M330 315 L350 305 M440 255 L460 245"/>
 <!-- B passes over C, but under A. -->
-<path class="strand" d="M120 190 L220 245 M240 255 L560 430" marker-end="url(#strand-arrow)"/>
-<path class="under-gap" d="M220 245 L240 255"/>
+<path id="riii-before-B" class="strand" d="M120 190 L220 245 M240 255 L560 430" marker-end="url(#strand-arrow)"/>
+<path id="riii-before-B-gap" class="under-gap" d="M220 245 L240 255"/>
 <!-- A passes over both B and C. -->
-<path class="strand" d="M120 250 L450 250 L600 275" marker-end="url(#strand-arrow)"/>
+<path id="riii-before-A" class="strand" d="M120 250 L450 250 L600 275" marker-end="url(#strand-arrow)"/>
 <text x="350" y="505" text-anchor="middle" class="label">three pairwise crossings</text>
 <text x="350" y="535" text-anchor="middle" class="small">A over B and C; B over C</text>
 
 <!-- RIGHT PANEL: A has moved across the projected B-C crossing; height order is unchanged. -->
 <!-- C is drawn first; its underpasses are at A-C and B-C. -->
-<path class="strand" d="M920 430 L1020 375 M1040 365 L1130 315 M1150 305 L1400 155" marker-end="url(#strand-arrow)"/>
-<path class="under-gap" d="M1020 375 L1040 365 M1130 315 L1150 305"/>
+<path id="riii-after-C" class="strand" d="M920 430 L1020 375 M1040 365 L1130 315 M1150 305 L1400 155" marker-end="url(#strand-arrow)"/>
+<path id="riii-after-C-gaps" class="under-gap" d="M1020 375 L1040 365 M1130 315 L1150 305"/>
 <!-- B passes over C, but under A. -->
-<path class="strand" d="M920 190 L1240 365 M1260 375 L1400 470" marker-end="url(#strand-arrow)"/>
-<path class="under-gap" d="M1240 365 L1260 375"/>
+<path id="riii-after-B" class="strand" d="M920 190 L1240 365 M1260 375 L1400 470" marker-end="url(#strand-arrow)"/>
+<path id="riii-after-B-gap" class="under-gap" d="M1240 365 L1260 375"/>
 <!-- A passes over both B and C. -->
-<path class="strand" d="M920 370 L1400 370" marker-end="url(#strand-arrow)"/>
+<path id="riii-after-A" class="strand" d="M920 370 L1400 370" marker-end="url(#strand-arrow)"/>
 <text x="1150" y="505" text-anchor="middle" class="label">same three pairwise crossings</text>
 <text x="1150" y="535" text-anchor="middle" class="small">same height order: A above B above C</text>
 

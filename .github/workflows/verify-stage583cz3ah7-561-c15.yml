@@ -1,0 +1,24 @@
+name: Run AH.7.561-C15 consolidated naturality regression
+on:
+  push:
+    branches: [main]
+    paths:
+      - "verificadores/ah7561_c15_consolidated_naturality_regression.py"
+      - "verificadores/ah7553_c15_transport_central_parameters_m2_m3.py"
+      - "verificadores/ah7554_c15_section_change_naturality.py"
+      - "verificadores/ah7555_c15_lift_change_covariance.py"
+      - "verificadores/ah7560_c15_bidirectional_integral_transport.py"
+      - ".github/workflows/verify-stage583cz3ah7-561-c15.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  naturality:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - run: python -m pip install sympy
+      - run: python verificadores/ah7561_c15_consolidated_naturality_regression.py

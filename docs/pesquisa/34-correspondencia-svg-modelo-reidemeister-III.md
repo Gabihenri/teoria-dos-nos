@@ -201,3 +201,6 @@ Verificador: `verificadores/tn_v_008_simultaneous_event_groups.py`.
 **Limite:** os grupos identificam simultaneidade de zeros de determinantes, não necessariamente incidência geométrica efetiva nos segmentos finitos. A classificação geométrica conjunta, a ordem de alturas e a isotopia ambiente continuam em aberto. Homologação depende da CI AH.838.
 
 Diário: [AH.7.838 — agrupamento exato de instantes algébricos simultâneos](../diario_de_pesquisa/etapa-583cz3ah7-838-tn-v-008-agrupamento-eventos-simultaneos-2027-01-01.md).
+
+
+**Resultado computacional AH.836:** CI `53192411352` (run #3) aprovada. Foram testadas 217 amostras racionais nas células complementares; todas preservaram um cruzamento próprio por par (AB, AC, BC). A execução também reportou 1.576 polinômios, 214 intervalos isolados e 108 agrupamentos. Isso não classifica os instantes algébricos nem certifica isotopia.

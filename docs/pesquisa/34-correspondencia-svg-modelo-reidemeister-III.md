@@ -255,3 +255,10 @@ Verificador: `verificadores/tn_v_008_deduplicated_event_audit.py`.
 **Estado:** CI AH.842 `53193236660` na fila. Os números finais ainda não estão homologados. A análise da sobreposição ao longo de intervalos colineares e a prova de exaustividade dos eventos permanecem abertas; nenhuma isotopia é afirmada.
 
 Diário: [AH.7.842 — deduplicação de eventos e auditoria de colinearidade persistente](../diario_de_pesquisa/etapa-583cz3ah7-842-tn-v-008-deduplicacao-colinearidade-2027-01-01.md).
+
+
+## 34.20. Resultado da AH.841 e continuidade AH.842–843
+
+A CI AH.841 (`53193050732`) foi concluída com sucesso: 214 registros de raízes, 130 chaves de pares de segmentos, nenhuma interseção própria e nenhum contato de extremos; os 214 registros foram classificados como eventos sem interseção dos segmentos finitos. A conclusão é restrita às raízes candidatas geradas pelo inventário atual e não prova exaustividade.
+
+A CI AH.842 (`53193236660`) ainda estava em execução na última consulta. A AH.843 implementa uma análise por projeção e células racionais para pares cujos quatro polinômios de orientação são identicamente nulos. Sua CI (`53193372882`) está na fila. Nenhum resultado AH.842/843 é antecipadamente homologado.

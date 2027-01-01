@@ -247,7 +247,7 @@ for point,gap_id in [
     ((22800/67,20760/67),"riii-before-C-gaps"),
     ((1250,370),"riii-after-B-gap"),
     ((1030,370),"riii-after-C-gaps"),
-    ((144680/127,39355/127),"riii-after-C-gaps")
+    ((76360/67,20780/67),"riii-after-C-gaps")
 ]:
     assert_gap_near_crossing(riii_root,gap_id,point)
 
@@ -315,7 +315,7 @@ B1 = [(920, 190), (1240, 365), (1260, 375), (1400, 470)]
 C1 = [(920, 430), (1020, 375), (1040, 365), (1130, 315), (1150, 305), (1400, 155)]
 assert_one_crossing("RIII After A-B", A1, B1, (1250, 370))
 assert_one_crossing("RIII After A-C", A1, C1, (1030, 370))
-assert_one_crossing("RIII After B-C", B1, C1, (144680/127, 39355/127))
+assert_one_crossing("RIII After B-C", B1, C1, (76360/67, 20780/67))
 
 before_order = {"A": ["B", "C"], "B": ["A", "C"], "C": ["B", "A"]}
 after_order = {"A": ["C", "B"], "B": ["C", "A"], "C": ["A", "B"]}

@@ -492,3 +492,8 @@ A análise dos grafos de adjacência identificou 34 triângulos na família tran
 ## Atualização editorial — AH.7.679-C15 (01/01/2027)
 
 A análise cromática exata dos grafos de adjacência encontrou `χ(G_t)=5` para a família transportada e `χ(G_s)=7` para a padrão. Em ambos os casos, o limite inferior dado por uma clique máxima coincide com o limite superior de uma coloração construída; a verificação DSATUR passou na CI [53096680174](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/53096680174). Trata-se de uma distinção combinatória dos grafos finitos desta representação, não de uma conclusão topológica global. A classe pertinente de torção de Whitehead em C15 permanece não determinada. Consulte o [registro AH.7.679-C15](diario_de_pesquisa/etapa-583cz3ah7-679-c15-numero-cromatico-exato-2027-01-01.md) e a [seção 30.185](docs/pesquisa/30-colagem-integral-fronteira-c15.md).
+
+
+## Atualização editorial — AH.7.680-C15 (01/01/2027)
+
+A programação dinâmica exata sobre componentes conexas certificou `α(G_t)=43` para o grafo transportado e `α(G_s)=15` para o padrão. Cada um possui exatamente um conjunto independente máximo; as testemunhas foram verificadas. A CI [53097100171](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/53097100171) passou. Os resultados são combinatórios e restritos aos grafos finitos construídos, sem conclusão topológica global. A classe pertinente de torção de Whitehead em C15 permanece não determinada. Consulte o [registro AH.7.680-C15](diario_de_pesquisa/etapa-583cz3ah7-680-c15-numero-independencia-conjuntos-maximos-2027-01-01.md) e a [seção 30.186](docs/pesquisa/30-colagem-integral-fronteira-c15.md).

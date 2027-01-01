@@ -1412,3 +1412,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa AH.7.582-C15 — estratos unidimensionais — 01/01/2027](etapa-583cz3ah7-582-c15-estratos-unidimensionais-2027-01-01.md) — construção por retas de interseção e cortes racionais.
 
 - [Etapa AH.7.583-C15 — quociente toroidal das arestas — 01/01/2027](etapa-583cz3ah7-583-c15-quociente-arestas-toro-2027-01-01.md) — identificação por translações inteiras e vetor de deslocamento.
+
+- [Etapa AH.7.584-C15 — auditoria dos extremos — 01/01/2027](etapa-583cz3ah7-584-c15-auditoria-extremos-incidencias-2027-01-01.md) — auditoria racional dos extremos dos segmentos.

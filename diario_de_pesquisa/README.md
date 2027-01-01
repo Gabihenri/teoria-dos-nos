@@ -1400,3 +1400,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa AH.7.576-C15 — auditoria de suficiência do complexo bar para coordenadas de \(Sq^1\) — 01/01/2027](etapa-583cz3ah7-576-c15-auditoria-complexo-bar-sq1-2027-01-01.md) — especificação do modelo de cadeias necessário.
 
 - [Etapa AH.7.577-C15 — auditoria exata das dimensões de \(Sq^1\) — 01/01/2027](etapa-583cz3ah7-577-c15-auditoria-exata-sq1-2027-01-01.md) — confirmação da dedução dimensional e delimitação do que falta.
+
+- [Etapa AH.7.578-C15 — auditoria estrutural para modelo finito de cadeias — 01/01/2027](etapa-583cz3ah7-578-c15-modelo-finito-cadeias-2027-01-01.md) — requisitos para resolução torcida/celular até grau quatro.

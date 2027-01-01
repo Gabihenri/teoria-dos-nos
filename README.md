@@ -982,3 +982,8 @@ Novo [rascunho de síntese das seções 30.105–30.134](docs/livro-volume-I/cap
 ### Capítulo 30 — pareamentos, Bockstein e modelo finito
 
 Novo [rascunho de síntese das seções 30.135–30.175](docs/livro-volume-I/capitulo-30-sintese-pareamentos-bockstein-modelo-finito-rascunho.md), com separação explícita entre resultados homologados, conclusões dimensionais, CI pendentes e verificações geométricas finitas.
+
+
+### AH.7.880 — obstrução não marcada com extremos fixos
+
+CI `53214440129` aprovada. A enumeração exata de todas as `3! × 6! = 4320` bijeções internas, fixando os seis extremos nomeados e esquecendo os rótulos de fios e cruzamentos, encontrou **zero isomorfismos abstratos** entre os grafos completos Before/After (15 vértices, 15 arestas). Também não há compatibilidade de sistemas de rotação em qualquer orientação. Isso é uma obstrução a um homeomorfismo planar entre esses grafos fixos, não à isotopia ambiente 3D. Diário: [AH.7.880](diario_de_pesquisa/etapa-583cz3ah7-880-tn-v-008-isomorfismo-nao-marcado-extremos-fixos-2027-01-01.md). As ressalvas AH.854–858, AH.876 e a questão aberta Wh(C15) permanecem.

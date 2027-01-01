@@ -123,6 +123,7 @@ def generators():
     return [(tuple(int(j==i) for j in range(3)),(0,0,0,0)) for i in range(3)]+[((0,0,0),tuple(int(j==i) for j in range(4))) for i in range(4)]
 GEN=generators()
 def identity(F):return all(F(x)==x for x in GEN)
+def equal_maps(F,G):return all(F(x)==G(x) for x in GEN)
 def main():
     perms=[(1,0,2,3),(0,2,1,3),(0,1,3,2)] # s1=(12), s2=(23), s3=(34)
     cases=[("M1",1),("M1",2),("M2",2),("M3",2)]
@@ -152,13 +153,13 @@ def main():
                 if identity(power(compose(y,z),3)):braid23+=1
         for x in s1:
             for z in s3:
-                if identity(compose(x,z)) and identity(compose(z,x)):comm13+=1
+                if equal_maps(compose(x,z),compose(z,x)):comm13+=1
         triples=0
         for x in s1:
             for y in s2:
                 if not identity(power(compose(x,y),3)):continue
                 for z in s3:
-                    if identity(power(compose(y,z),3)) and identity(compose(x,z)) and identity(compose(z,x)):
+                    if identity(power(compose(y,z),3)) and equal_maps(compose(x,z),compose(z,x)):
                         triples+=1
         print(f"{name}, k={k}: involutive lifts {[len(x) for x in lifts]}; "
               f"braid12={braid12}/{total12}; braid23={braid23}/{total23}; "

@@ -355,3 +355,6 @@
 
 
 - [Etapa AH.7.660-C15 — fingerprints de incidência e vizinhanças após deduplicação geométrica — 01/01/2027](diario_de_pesquisa/etapa-583cz3ah7-660-c15-fingerprints-vizinhanças-deduplicadas-2027-01-01.md) — os 67 vértices comuns têm fingerprints bilaterais unitários; após deduplicação, as classes de vizinhança completas dos hiperplanos têm histogramas transportado {1: 18, 38: 1} e padrão {1: 28, 8: 1}. Corrige a interpretação geométrica das etapas AH.653–AH.655; não classifica automorfismos completos nem equivalência topológica. CI 53084366824 aprovada.
+
+
+- [Etapa AH.7.661-C15 — diagnóstico das classes residuais de vizinhança dos hiperplanos — 01/01/2027](diario_de_pesquisa/etapa-583cz3ah7-661-c15-diagnostico-vizinhanças-vazias-2027-01-01.md) — as classes não unitárias de AH.660 são classes de vizinhança vazia nos vértices de posto quatro: 38 hiperplanos transportados e 8 padrão, nenhum deles de fronteira. Não implica redundância, ausência de interseções de posto inferior ou automorfismo. CI 53084724062 aprovada.

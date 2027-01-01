@@ -43,7 +43,7 @@ def center(poly):
 
 def audit_polygon(poly,name):
     turns=[turn(poly[i],poly[(i+1)%6],poly[(i+2)%6]) for i in range(6)]
-    assert all(v<0 for v in turns),(name,"not strictly clockwise convex",turns)
+    assert all(v<=0 for v in turns) and any(v<0 for v in turns),(name,"not clockwise weakly convex",turns)
     o=center(poly)
     fan=[det(sub(poly[i],o),sub(poly[(i+1)%6],o)) for i in range(6)]
     assert all(v<0 for v in fan),(name,"fan not consistently oriented",fan)

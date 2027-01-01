@@ -1,0 +1,17 @@
+name: Verify AH.7.645 per-facet multiplicity-gap profiles
+on:
+  push:
+    paths:
+      - "verificadores/ah7645_c15_multiplicity_gap_by_facet.py"
+      - ".github/workflows/ah7645-c15-multiplicity-gap-by-facet.yml"
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Compute exact signed gaps on each adapted-domain facet
+        run: python verificadores/ah7645_c15_multiplicity_gap_by_facet.py

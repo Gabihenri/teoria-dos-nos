@@ -161,3 +161,16 @@ O verificador usa SymPy para aritmética polinomial exata e isolamento de raíze
 **Estado:** o método e a CI foram adicionados. A classificação geométrica dos eventos e a homologação da execução específica ainda precisam ser verificadas. Não se conclui isotopia nesta etapa.
 
 Diário: [AH.7.835 — isolamento exato das raízes dos eventos da candidata PL](../diario_de_pesquisa/etapa-583cz3ah7-835-tn-v-008-isolamento-raizes-eventos-2027-01-01.md).
+
+
+## 34.13. AH.7.836 — classificação racional das células entre eventos
+
+A AH.7.836 agrupa intervalos isolantes sobrepostos da AH.835 e escolhe amostras racionais nas componentes complementares de 0<t<1. Em cada amostra, calcula exatamente as interseções próprias dos segmentos finitos de cada par de fios, usando coordenadas racionais.
+
+O teste procura um cruzamento próprio por par (AB, AC, BC) em cada célula. Uma falha identifica um intervalo onde a candidata não preserva o padrão esperado. Uma aprovação nas amostras, isoladamente, não classifica os instantes algébricos nem substitui a prova de constância em toda a célula.
+
+Verificador: `verificadores/tn_v_008_event_cell_classification.py`.
+
+**Limite:** instantes algébricos, tangências, simultaneidades e alinhamentos persistentes continuam exigindo classificação. A ordem de alturas e o levantamento espacial também não estão certificados. Não se declara isotopia.
+
+Diário: [AH.7.836 — classificação exata dos intervalos entre eventos](../diario_de_pesquisa/etapa-583cz3ah7-836-tn-v-008-classificacao-celulas-eventos-2027-01-01.md).

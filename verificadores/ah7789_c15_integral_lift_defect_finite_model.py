@@ -218,6 +218,12 @@ def main():
         distinct=set()
         La,_,_=exact_lift(qs,Aa,Ba,Ua,Fa)
         Lb,_,_=exact_lift(qs,Ab,Bb,Ub,Fb)
+        if name=="M1" and k==1:
+            # u_a=identity; u_b has U=[[1,1],[0,1]], F=0 in C0.
+            Wsample=power_map(compose(compose(kernels[4],Lb),compose(kernels[0],La)),3)
+            assert Wsample(GEN[5])==GEN[5]
+            assert Wsample(GEN[6])==((0,0,0),(0,0,3,1))
+            print("  explicit C0 sample: U_w=[[1,3],[0,1]] on the free center.")
         for Ka in kernels:
             Lap=compose(Ka,La)
             ia=equal_maps(power_map(Lap,2),identity_map())

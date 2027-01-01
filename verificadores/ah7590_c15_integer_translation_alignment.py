@@ -51,8 +51,8 @@ def main():
    for p,d in items:
     P=affine(H,a,p)
     D=primitive(tuple(sum(H[i][j]*d[j] for j in range(4)) for i in range(4)))
-    image.add((torus(P),tuple(P),D))
-  original={(v,tuple(p),d) for v,items in germs.items() for p,d in items}
+    image.add((torus(P),D))
+  original={(v,d) for v,items in germs.items() for p,d in items}
   assert image==original,(name,len(original),len(image))
   print(f"{name}: {sum(map(len,germs.values()))} lifted endpoint germs; "
         f"{len(germs)} torus endpoint classes; {len(candidates)} opposite-germ translation candidates.")

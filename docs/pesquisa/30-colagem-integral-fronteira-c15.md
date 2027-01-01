@@ -1201,3 +1201,10 @@ Detalhes: [AH.7.545-C15](../../diario_de_pesquisa/etapa-583cz3ah7-545-c15-transp
 Sob F_r(v,k)=(v,k+<r,v>), as duas coordenadas centrais de cada resíduo vetorial aceito são permutadas. Como ambas pertencem ao estabilizador, o conjunto é invariável sob todas as 16 mudanças r em F2^4. A invariância é do subconjunto, não de cada representante individual, e permanece restrita ao ansatz de classe dois.
 
 Detalhes: [AH.7.546-C15](../../diario_de_pesquisa/etapa-583cz3ah7-546-c15-orbitas-estabilizadores-mudancas-levantamento-2026-12-31.md).
+
+
+## 30.114 — AH.7.547-C15: padrões de subgrupos realizados
+
+O grupo F2² tem cinco subgrupos abstratos: o trivial, três subgrupos de ordem dois e o grupo inteiro. O verificador AH.547 enumera os parâmetros admissíveis do ansatz e identifica quais desses padrões são efetivamente realizados em M1, M2 e M3. Não se extrapola a enumeração para extensões gerais.
+
+Detalhes: [AH.7.547-C15](../../diario_de_pesquisa/etapa-583cz3ah7-547-c15-padroes-subgrupos-realizados-2026-12-31.md).

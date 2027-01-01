@@ -1,0 +1,19 @@
+name: Verify AH.7.672 local incidence certificates
+on:
+  push:
+    paths:
+      - "verificadores/ah7672_c15_local_incidence_certificates.py"
+      - "verificadores/ah7671_c15_incidence_graph_invariants.py"
+      - "verificadores/ah7658_c15_geometric_hyperplane_dedup_audit.py"
+      - ".github/workflows/ah7672-c15-local-incidence-certificates.yml"
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Verify local incidence certificates
+        run: python verificadores/ah7672_c15_local_incidence_certificates.py

@@ -1411,4 +1411,4 @@ u&b_3+c_{03}&c_{03}&b_3
 \]
 Os postos das imagens são 6, 2 e 2. Logo, em M1 o mapa cup de grau (1,1) é sobrejetivo em \(H^2(M_1;\mathbb F_2)\); em M2/M3 sua imagem é \(\langle[b_3],[c_{03}]\rangle\). A tabela é relativa às bases escolhidas e não torna canônica a multiplicação no quociente \(W_i\).
 
-Verificador: \`verificadores/ah7569_c15_complete_mod2_h1_cup_table.py\`. CI AH.569 pendente.
+Verificador: \`verificadores/ah7569_c15_complete_mod2_h1_cup_table.py\`. CI `53065582941` aprovada; AH.569 homologada computacionalmente.

@@ -37,7 +37,7 @@ def main():
   assert pair is not None
   r,s=pair
   R=build_lifts(name,k,r,4);S=build_lifts(name,k,s,2)
-  assert len(R)==len(S)==1024,(name,len(R),len(S))
+  assert len(R)==256 and len(S)==64,(name,len(R),len(S))
   s_keys={map_key(x):x for x in S}
   sections=[]
   # (S R)^2=1 is tested as S R S R=1; both generators already

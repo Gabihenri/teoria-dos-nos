@@ -185,3 +185,9 @@ A próxima etapa deve explorar uma pergunta matemática distinta e não apenas r
 
 - [AH.7.693-C15 — classificação das pontes de incidência](../diario_de_pesquisa/etapa-583cz3ah7-693-c15-classificacao-pontes-incidencia-2027-01-01.md) — quatro pontes pendentes no padrão; nenhuma no transportado.
 - [Capítulo 30, seção 30.199](30-colagem-integral-fronteira-c15.md) — decomposição após remoção das pontes.
+
+
+## Atualização AH.7.694-C15 — núcleo sem pontes
+
+- [AH.7.694-C15 — núcleo de incidência sem pontes](../diario_de_pesquisa/etapa-583cz3ah7-694-c15-nucleo-incidencia-sem-pontes-2027-01-01.md) — ordem, tamanho, perfis de graus e ausência de pontes certificados por CI.
+- [Capítulo 30, seção 30.200](30-colagem-integral-fronteira-c15.md) — resultados e limites interpretativos.

@@ -664,3 +664,7 @@ Pesquisa C15: AH.7.729 — obstrução exata à conjugação afim completa M1–
 
 
 Pesquisa C15: AH.7.730 — não isomorfismo abstrato dos grupos de Bieberbach M1 e M3: a característica do reticulado de translações exigiria intertwiner unimodular, impossível pela obstrução de determinante par de AH.729. CI dedicada a confirmar.
+
+
+
+Pesquisa C15: AH.7.731 — invariantes algébricos dos modelos M1–M3: centros e derivados de posto 2; abelianização M1 = Z² ⊕ C₂ ⊕ C₂ e M2/M3 = Z² ⊕ C₂; M1 distingue-se dos outros por abelianização. CI dedicada a confirmar.

@@ -1,0 +1,61 @@
+# Matriz editorial dos capítulos 1–43
+
+Esta matriz audita o estado do material encontrado em docs/pesquisa/ e separa documentos existentes de capítulos planejados. "Existe" significa que há um arquivo-fonte Markdown; não significa que o capítulo esteja pronto, revisado por pares ou formatado para editora.
+
+| Nº | Título editorial de trabalho | Estado no repositório | Trabalho editorial principal |
+|---:|---|---|---|
+| 1 | Programa, convenções e método matemático | Existe: 01-programa-e-metodo.md | Converter em introdução de livro; explicitar pré-requisitos e notação. |
+| 2 | Estudo geométrico: projeções entre planos normais | Existe: 02-estudo-de-caso-ah-722.md | Decidir inclusão no corpo, interlúdio ou suplemento; hoje é um estudo AH estreito. |
+| 3 | Teorema de Reidemeister | Existe: 03-teorema-reidemeister-demonstracao-auditada.md | Auditoria externa da prova e das hipóteses suave/PL; fontes primárias. |
+| 4 | Os três movimentos de Reidemeister | Existe: 04-movimentos-reidemeister-modelos-locais.md | Uniformizar convenções e conferir diagramas I–III. |
+| 5 | Nó trivial e enlace de Hopf | Existe: 05-no-trivial-e-enlace-de-hopf.md | Revisar linking number, orientação e normalizações polinomiais. |
+| 6 | Poder de distinção e limites dos invariantes | Existe: 06-poder-de-distincao-e-limites-dos-invariantes.md | Construir tabela comparativa e inserir exemplos/contraexemplos. |
+| 7 | Cirurgias de Dehn no trevo e geometria de Seifert | Existe: 07-cirurgias-dehn-trevo-geometria-seifert.md | Auditoria de sinais, inclinações e convenções de Seifert. |
+| 8 | Nós toroidais, parametrizações e superfícies de Seifert | Existe: 08-nos-toroidais-parametrizacao-superficies-seifert.md | Revisar parametrização e condições de coprimalidade. |
+| 9 | Superfície de Seifert do trevo: modelo ribbon | Existe: 09-superficie-seifert-trevo-modelo-ribbon.md | Manter clara a diferença entre superfície abstrata e embedding espacial. |
+| 10 | Triangulação de superfície de gênero um | Existe: 10-malha-triangulada-superficie-genero-um.md | Explicar o complexo e suas limitações como modelo do trevo. |
+| 11 | Triangulação do espessamento ribbon | Existe: 11-triangulacao-ribbon-superficie-seifert.md | Verificar colagens, orientação e contagens celulares. |
+| 12 | Fecho da trança e superfície de Seifert | Existe: 12-fecho-tranca-superficie-seifert-trevo.md | Distinguir certificado diagramático de embedding PL em R³. |
+| 13 | Gênero mínimo do trevo | Existe: 13-genero-minimo-trevo-alexander.md | Verificar matriz de Seifert e cota inferior de Alexander. |
+| 14 | Polinômio de Alexander por cálculo de Fox | Existe: 14-calculo-fox-trevo.md | Auditoria independente das derivadas e da normalização. |
+| 15 | Estrutura do grupo do trevo | Existe: 15-estrutura-grupo-trevo.md | Verificar transformações de apresentação e centro. |
+| 16 | Periferia do complemento do trevo | Existe: 16-periferia-complemento-trevo.md | Documentar a identificação geométrica de meridiano/longitude/fibra. |
+| 17 | Geometria das cirurgias no trevo | Existe: 17-geometria-cirurgias-trevo.md | Consolidar casos e hipóteses sem duplicar o cap. 7. |
+| 18 | Preenchimentos excepcionais do trevo | Existe: 18-preenchimentos-excepcionais-trevo.md | Conferir o teorema de Moser e convenções de orientação. |
+| 19 | Classificação dos espaços lens | Existe: 19-classificacao-espacos-lens.md | Citações completas e distinção orientada/não orientada. |
+| 20 | Torção de Reidemeister dos espaços lens | Existe: 20-torcao-reidemeister-espacos-lens.md | Auditoria de convenções de cadeia/cocadeia e unidades. |
+| 21 | Equivalência homotópica, simples e torção de Whitehead | Existe: 21-equivalencia-homotopica-simples-whitehead.md | Definições formais e referências canônicas. |
+| 22 | Grupo de Whitehead de C7 | Existe: 22-grupo-whitehead-c7.md | Distinguir estrutura do grupo e torção de uma aplicação específica. |
+| 23 | Unidades de Bass e avaliações por caracteres | Existe: 23-avaliacoes-bass-c7.md | Checar fórmulas e condições de unidade. |
+| 24 | Subcampo ciclotômico real de Q(zeta7) | Existe: 24-unidades-ciclotomicas-reais.md | Referências para corpo, discriminante e unidades. |
+| 25 | Independência multiplicativa de unidades | Existe: 25-independencia-unidades-ciclotomicas.md | Manter a distinção entre independência e índice 1. |
+| 26 | Índice e base fundamental de unidades | Existe: 26-indice-unidades-ciclotomicas.md | Auditar referência clássica e a dependência do argumento. |
+| 27 | Determinante das avaliações de Bass | Existe: 27-determinante-bass-c7.md | Definir precisamente mapas e reticulados comparados. |
+| 28 | Quadrado de Milnor para Z[C7] | Existe: 28-quadrado-milnor-c7.md | Verificar quadrado de anéis e sequência K-teórica. |
+| 29 | Índice das unidades de Bass em Wh(C7) | Existe: 29-indice-bass-whitehead-c7.md | Consolidar dependências e conferir o índice exato. |
+| 30 | Colagem integral e fronteira externa em C15 | Existe: 30-colagem-integral-fronteira-c15.md (≈291 kB) | Reescrever e reduzir radicalmente; separar diário AH do capítulo; manter a identificação topológica e Wh(C15) em aberto. |
+| 31 | Órbitas aritméticas dos multiplicadores em ordens ímpares | Existe: 31-orbitas-aritmeticas-multiplicadores-ordem-impar.md | Separar teorema aritmético de consequências topológicas caso a caso. |
+| 32 | Torção de Whitehead das autoequivalências de L(21,1) | Existe: 32-torcao-whitehead-autoequivalencias-lens-c21.md | Completar derivação celular, referências e revisão externa. |
+| 33 | Anéis de grupo cíclicos e ordens ciclotômicas | Planejado; sem arquivo | Introduzir Z[C_n], aumento e decomposição racional/integral. |
+| 34 | Grupos de Whitehead de grupos cíclicos finitos | Planejado; sem arquivo | Apresentar estrutura, unidades triviais e hipóteses dos teoremas. |
+| 35 | Quadrados de Milnor e Mayer–Vietoris em K-teoria | Planejado; sem arquivo | Desenvolver o produto fibrado e as sequências exatas relevantes. |
+| 36 | Reticulados integrais de unidades e índices | Planejado; sem arquivo | Explicar embeddings, reguladores, saturação e forma de Smith. |
+| 37 | Aplicações de cadeia celulares para espaços lens | Planejado; sem arquivo | Fixar complexos, bases, mapas e convenções de torção. |
+| 38 | Método reprodutível para torção de Reidemeister e Whitehead | Planejado; sem arquivo | Dar procedimento geral, exemplos e verificadores com escopo explícito. |
+| 39 | Caso C15: resultados algébricos e lacuna topológica | Planejado; sem arquivo | Consolidar resultados algébricos sem afirmar identificação com a colagem original. |
+| 40 | Caso C21 e comparação com C15 | Planejado; sem arquivo | Comparar apenas cálculos com mapas e complexos celulares explícitos. |
+| 41 | Órbitas aritméticas versus classificação topológica | Planejado; sem arquivo | Explicar por que congruências não determinam, sozinhas, torção ou homeomorfia. |
+| 42 | Limitações, problemas abertos e protocolos de verificação | Planejado; sem arquivo | Reunir questões abertas, fontes faltantes e limites computacionais. |
+| 43 | Síntese e direções de pesquisa | Planejado; sem arquivo | Fechar o volume distinguindo teoremas, cálculos, conjecturas e perguntas abertas. |
+
+## Diagnóstico editorial por bloco
+
+- **Capítulos 1–6:** base mais adequada para iniciar a amostra editorial, após revisão matemática e linguística.
+- **Capítulos 7–18:** núcleo de exemplos geométricos e algébricos do trevo; requerem consolidação de fontes e remoção de repetições.
+- **Capítulos 19–29:** núcleo avançado de espaços lens, torção e K-teoria; exigem revisão especializada.
+- **Capítulos 30–32:** casos avançados em desenvolvimento; não são prontos para submissão.
+- **Capítulos 33–43:** proposta de continuação editorial; não existem ainda como manuscrito.
+
+## Questão estrutural que exige decisão
+
+O capítulo 2 é um estudo geométrico específico derivado da frente AH. O capítulo 30 é muito extenso e contém material de pesquisa em andamento. A proposta atual mantém os números históricos, mas a organização final pode exigir mover o capítulo 2 para um interlúdio/apêndice e dividir ou condensar o capítulo 30. Nenhuma renumeração será feita sem decisão do autor e sem preservar o histórico.

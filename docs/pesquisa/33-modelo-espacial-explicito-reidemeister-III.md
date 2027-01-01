@@ -156,3 +156,14 @@ O fator (1-4x^2) zera em (x=\pm1/2), enquanto (z(z-1)/2) zera nos níveis de A e
 O fio C passa a ser (C_t(x)=(x,-x+t(1-4x^2),-1)). Os cruzamentos projetados são (x_{AB}=0), (x_{AC}) raiz de (x=t(1-4x^2)) e (x_{BC}) raiz de (2x=t(1-4x^2)). CI AH.867 (`53199263544`) verificou exatamente, para (t=\pm1/4), as raízes interiores (x_{AC}=\pm(\sqrt2-1)/2) com sinal de t e (x_{BC}=\pm(\sqrt5-2)/2) com sinal de t, além da fixação dos seis extremos.
 
 **Limite:** esta é uma forma normal corrigida, diferente da família linear anterior. Não está identificada ponto a ponto com as poligonais do SVG TN-V-008 nem com a candidata PL da AH.858. A etapa verifica os dois valores (t=\pm1/4), não uma classificação completa de todos os eventos para todo (t\in[-1/4,1/4]).
+
+
+## 33.13. AH.868 — censo completo dos cruzamentos no intervalo
+
+Na família corrigida da AH.867, os eventos AC e BC são equivalentes às equações (t=f_1(x)=x/(1-4x^2)) e (t=f_2(x)=2x/(1-4x^2)). Em ((-1/2,1/2)), ambas as funções têm derivada estritamente positiva e limites (-\infty,+\infty) nos extremos. Portanto, cada par tem exatamente um cruzamento projetado para todo (t\in[-1/4,1/4]). O par AB cruza uma única vez em (x=0).
+
+Como (f_2=2f_1), a ordem dos eventos é (x_{AC}<x_{BC}<0) para (t<0), e (0<x_{BC}<x_{AC}) para (t>0). Em (t=0), os três cruzamentos coincidem na origem da projeção, formando um único ponto triplo projetado. As diferenças de inclinação são não nulas em cada par, inclusive no evento triplo, cujas três retas têm inclinações distintas. Os níveis espaciais (z_A=1,z_B=0,z_C=-1) mantêm os fios disjuntos no espaço.
+
+CI AH.868 (`53199919302`): **success**. O certificado cobre todo o intervalo por monotonicidade e limites, não por amostragem finita. A transformação ambiente da AH.867 permanece relativa aos seis extremos e tem jacobiano 1.
+
+**Limite:** resultado estabelecido para a família corrigida. A identificação dessa família com o SVG TN-V-008 e com a candidata PL da AH.858 continua em aberto.

@@ -430,3 +430,5 @@ O quociente \(W_i=H^1(F_2)/\operatorname{im}H^1(\mathbb Z)\) é útil para conta
 **AH.7.596-C15 (31/12/2026):** adicionada união exata dos intervalos racionais em cada classe de suporte transladado, registrando componentes e lacunas; CI pendente.
 
 **AH.7.597-C15 (31/12/2026):** adicionada auditoria da permutação afim das classes finitas de suportes transladados, usando correspondência exata dos extremos módulo Z⁴; CI pendente.
+
+**AH.7.598-C15 (31/12/2026):** implementado transporte afim explícito das uniões normalizadas de intervalos, com fator de reparametrização e comparação racional dos extremos; CI pendente.

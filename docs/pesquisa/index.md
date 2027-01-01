@@ -222,3 +222,10 @@ A próxima etapa deve explorar uma pergunta matemática distinta e não apenas r
 
 - [AH.7.699-C15 — sobreposição dos conjuntos de folhas](../diario_de_pesquisa/etapa-583cz3ah7-699-c15-sobreposicao-conjuntos-folhas-cortes-2027-01-01.md) — conjuntos disjuntos, com 6 e 5 vértices isolados.
 - [Capítulo 30, seção 30.205](30-colagem-integral-fronteira-c15.md) — resultados e limites.
+
+
+
+## Atualização AH.7.700-C15 — complemento da união de folhas
+
+- [AH.7.700-C15 — complemento da união de folhas](../diario_de_pesquisa/etapa-583cz3ah7-700-c15-complemento-uniao-folhas-2027-01-01.md) — quatro vértices restantes, todos adjacentes aos três vértices separadores.
+- [Capítulo 30, seção 30.206](30-colagem-integral-fronteira-c15.md) — resultados e limites.

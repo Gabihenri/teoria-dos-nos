@@ -1,7 +1,7 @@
 # AH.7.620-C15 — independência da ordem na saturação finita
 
 **Data:** 01/01/2027  
-**Estado:** implementação registrada; CI pendente.
+**Estado:** homologada computacionalmente após CI 53073537241 (success).
 
 ## Objetivo
 

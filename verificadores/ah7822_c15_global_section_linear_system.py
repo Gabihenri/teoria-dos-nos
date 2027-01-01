@@ -47,7 +47,7 @@ def lift(A,C,h):return A,C,h
 def relation(kind,x,y):
  if kind=="D8":
   # s r s r = 1
-  return sec.compose_data(x,sec.compose_data(y,sec.compose_data(x,y)))
+  return sec.compose_data(y,sec.compose_data(x,sec.compose_data(y,x)))
  # (s t)^4 = 1
  st=sec.compose_data(x,y);z=(ID3,lambda z:z,lambda u:(0,0,0,0))
  for _ in range(4):z=sec.compose_data(z,st)

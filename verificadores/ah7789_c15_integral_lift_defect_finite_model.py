@@ -22,15 +22,22 @@ def twist(L,phi):
         u,z=L(x); t=ah.mv(phi,u)
         return (u,(z[0]^t[0],z[1]^t[1],z[2],z[3]))
     return out
-def word_identity(La,Lb):
-    generators=[]
+def generators():
+    out=[]
     for i in range(3):
-        u=tuple(int(j==i) for j in range(3)); generators.append((u,(0,0,0,0)))
+        u=tuple(int(j==i) for j in range(3)); out.append((u,(0,0,0,0)))
     for i in range(4):
-        z=tuple(int(j==i) for j in range(4)); generators.append(((0,0,0),z))
+        z=tuple(int(j==i) for j in range(4)); out.append(((0,0,0),z))
+    return out
+GEN=generators()
+def map_power_identity(L,n):
+    power=L
+    for _ in range(n-1): power=compose(L,power)
+    return all(power(x)==x for x in GEN)
+def word_identity(La,Lb):
     ba=compose(Lb,La); w=compose(compose(ba,ba),ba)
-    images=[w(x) for x in generators]
-    return all(y==x for x,y in zip(generators,images)),images
+    images=[w(x) for x in GEN]
+    return all(y==x for x,y in zip(GEN,images)),images
 def main():
     a=(0,1,3,2) # (2 3)
     b=(0,2,1,3) # (1 2)
@@ -45,25 +52,31 @@ def main():
         assert ca and cb,(name,k,"missing lift candidates")
         la=[ext.make_lift(q,Aa,item[2]) for item in ca]
         lb=[ext.make_lift(q,Ab,item[2]) for item in cb]
-        # Enumerate all finite center-map choices (the mod-2 C0 data).
-        c0_identity=0; c0_total=0
+        c0_identity=c0_local=c0_both=0
         for x in la:
             for y in lb:
-                if word_identity(x,y)[0]: c0_identity+=1
-                c0_total+=1
-        # For one fixed center-map pair, enumerate all central twists Hom(V,T).
+                ia=map_power_identity(x,2); ib=map_power_identity(y,2)
+                iw=word_identity(x,y)[0]
+                c0_local+=int(ia and ib)
+                c0_identity+=int(iw)
+                c0_both+=int(ia and ib and iw)
         ha=[twist(la[0],phi) for phi in phis]
         hb=[twist(lb[0],phi) for phi in phis]
-        h_identity=0
+        h_identity=h_local=h_both=0
         for x in ha:
             for y in hb:
-                if word_identity(x,y)[0]: h_identity+=1
+                ia=map_power_identity(x,2); ib=map_power_identity(y,2)
+                iw=word_identity(x,y)[0]
+                h_local+=int(ia and ib)
+                h_identity+=int(iw)
+                h_both+=int(ia and ib and iw)
         canonical,images=word_identity(la[0],lb[0])
         assert all(z[0] in V for z in images)
-        print(f"{name}, k={k}: C0-residue choices {c0_identity}/{c0_total} make w identity; "
-              f"canonical={canonical}; H-twist choices {h_identity}/{len(ha)*len(hb)}")
-    print("PASS: a,b mapped to AGL(2,F2) isometries and lifted in finite class-two models.")
-    print("PASS: all compatible mod-2 center maps C0 and all 64x64 H twists")
-    print("were tested in the stated representative cases.")
-    print("LIMIT: finite quotient only; not a calculation in integral Aut(N_v) or full C0.")
+        print(f"{name}, k={k}: C0 choices: w=1 {c0_identity}/64; a²=b²=1 {c0_local}/64; "
+              f"both {c0_both}/64.")
+        print(f"  H twists on canonical C0 lifts: w=1 {h_identity}/4096; "
+              f"a²=b²=1 {h_local}/4096; both {h_both}/4096.")
+    print("PASS: a,b mapped to AGL(2,F2) and lifted in finite class-two models.")
+    print("PASS: compatible mod-2 center maps and all 64x64 H twists tested.")
+    print("LIMIT: finite quotient only; not integral Aut(N_v) or full C0.")
 if __name__=="__main__": main()

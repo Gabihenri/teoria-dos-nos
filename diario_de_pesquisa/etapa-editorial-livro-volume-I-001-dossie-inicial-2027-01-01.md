@@ -3,7 +3,7 @@
 **Data:** 2027-01-01  
 **Frente prioritária:** preparação editorial do Livro — Volume I de Teoria dos Nós.  
 **Repositório:** Gabihenri/teoria-dos-nos, branch main.  
-**Estado:** dossiê criado; CI dedicada pendente.
+**Estado:** dossiê homologado estruturalmente por CI 53157504247 (job 164610335983, Verify editorial dossier). Publicação GitHub Pages concluída com sucesso em run 53157503881; build e verificações internas das páginas editoriais passaram.
 
 ## Decisão editorial registrada
 
@@ -53,3 +53,18 @@ Crossref: Content Registration.
 ## Limites desta etapa
 
 A CI verifica presença, consistência e navegação do dossiê. Não substitui avaliação matemática, revisão bibliográfica, revisão linguística, autorização de direitos, avaliação externa, contrato editorial ou aprovação de editora. A publicação no site só será considerada atualizada depois da CI de Pages e de uma verificação pública efetiva.
+
+
+## Verificação da publicação
+
+A execução Pages 53157503881 foi concluída com sucesso no commit 53ad423d9345fab6ec5645005873169a2a7dc5a4. O build MkDocs foi concluído, a etapa de verificação das páginas essenciais passou e a ação de deploy foi concluída. A execução verificou os sete caminhos do dossiê em site/livro-volume-I e o texto de ressalva Wh(C15).
+
+A abertura direta da URL pública por esta interface de navegação retornou erro interno. Portanto, a publicação foi confirmada pelo workflow de Pages e pelos testes do artefato gerado, mas a inspeção visual externa da página ainda não foi confirmada independentemente.
+
+## Commits relevantes
+
+- Dossiê: proposal-en.md, chapter-map-pt.md, submission-checklist.md, visual-inventory.md, manuscript-standard.md, author-decisions.md.
+- Navegação: mkdocs.yml, README.md e indice-mestre.md.
+- Verificador e workflow: verificadores/book_volume_i_editorial_dossier.py e .github/workflows/book-volume-i-editorial-dossier.yml.
+- Catálogo visual: catalogo-visual/README.md.
+

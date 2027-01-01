@@ -23,3 +23,10 @@ Portanto, mesmo uma execução sem falhas nos pontos amostrados não será chama
 ## 4. Próxima etapa
 
 AH.837: classificar os próprios instantes algébricos, incluindo multiplicidades, contatos e eventos simultâneos; completar a prova de constância entre eventos e só então decidir se a candidata é válida.
+
+
+## 5. Resultado CI confirmado — 01/01/2027
+
+A execução `53192411352` (run #3, workflow `Verify AH.7.836 rational event cells`) terminou com **success**. O log registra: 1.576 polinômios de evento; 214 intervalos de raízes isoladas; 108 agrupamentos de eventos; 217 amostras racionais nas células complementares; zero polinômios de orientação identicamente nulos; e um cruzamento próprio por par em todas as 217 amostras. Nenhuma célula falhou no teste de contagem.
+
+Esse resultado confirma os testes pontuais racionais informados, mas não classifica os instantes algébricos nem prova constância em cada célula. Portanto, não é certificado de isotopia.

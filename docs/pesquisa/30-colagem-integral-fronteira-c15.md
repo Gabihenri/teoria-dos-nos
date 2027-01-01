@@ -3188,3 +3188,28 @@ escolhidos. Seu valor ainda não foi calculado.
 
 Diário: `diario_de_pesquisa/etapa-583cz3ah7-788-c15-palavra-explicita-gerador-amalgamado-2027-01-01.md`.
 CI: pendente.
+
+### 30.294 — AH.7.789-C15: levantamentos e defeito de (ba)^3
+
+Identificamos S4 com AGL(2,F2) nos quatro pontos de F2²,
+associando a=(2 3) e b=(1 2) a pares de isometrias da forma
+de comutadores. Os dados integrais de quadrados e comutadores
+foram usados para construir levantamentos no modelo finito de
+classe dois, g~(u,z)=(Au,Cz+h(u)). Nesse modelo, calculamos
+(b~ a~)^3 e enumeramos escolhas de mapas centrais compatíveis.
+O defeito atua trivialmente no quociente V e permanece central.
+
+Para a extensão integral, se levantamentos a~ e b~ existirem e
+forem modificados por u_a,u_b em C0, defina
+x=b~ a~, c=u_b alpha_b(u_a), alpha_g(u)=g~u g~^{-1}. Então
+b~'a~'=cx e a identidade não abeliana fornece
+\[
+(b~'a~')^3=c\,alpha_x(c)\,alpha_x^2(c)\,x^3.
+\]
+Esta fórmula descreve exatamente a variação do defeito com a
+escolha dos levantamentos. Ainda não calculamos a ação alpha_x
+nem o elemento x^3 no C0 integral. O cálculo no modelo finito
+não é uma prova de cisão ou não cisão da extensão integral.
+
+Diário: diario_de_pesquisa/etapa-583cz3ah7-789-c15-levantamentos-defeito-palavra-ba-cubo-2027-01-01.md.
+CI: pendente.

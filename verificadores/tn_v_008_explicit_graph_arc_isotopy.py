@@ -46,21 +46,29 @@ def main():
         # the two ordinate lists over the same strictly increasing x-knots.
         intermediate=tuple((p[0],sp.simplify((1-s)*p[1]+s*q[1])) for p,q in zip(c,analytic))
         assert all(intermediate[i][0]<intermediate[i+1][0] for i in range(len(intermediate)-1))
-        # For A and B, the endpoint signs on each interval determine exactly
-        # one zero, and the zero is the same marked vertex for every s.
+        # Both differences f(x)-0 and f(x)-x are strictly decreasing;
+        # their PL interpolants are strictly decreasing on every knot interval.
+        f=sp.expand(-x+tv*(1-4*x**2))
+        dA=sp.diff(f,x);dB=sp.diff(f-x,x)
+        assert all(sign_exact(dA.subs(x,q))==-1 for q in (-sp.Rational(1,2),0,sp.Rational(1,2)))
+        assert all(sign_exact(dB.subs(x,q))==-1 for q in (-sp.Rational(1,2),0,sp.Rational(1,2)))
+        # For A and B, strict monotonicity plus opposite endpoint signs
+        # gives exactly one zero, fixed at the corresponding marked vertex.
         for label,baseline,landmark in (("AC",sp.Integer(0),a_cross),("BC",x,b_cross)):
-            vals=[]
+            vals=[];pl_values=[];analytic_values=[]
             for (xx,yy),(xa,ya) in zip(c,analytic):
                 assert xx==xa
                 d0=sp.simplify(yy-(baseline.subs(x,xx) if baseline==x else baseline))
                 d1=sp.simplify(ya-(baseline.subs(x,xx) if baseline==x else baseline))
                 assert sign_exact(d0)==sign_exact(d1),(panel,label,xx,d0,d1)
-                vals.append(sign_exact(d0))
+                vals.append(sign_exact(d0));pl_values.append(d0);analytic_values.append(d1)
             zeros=[i for i,v in enumerate(vals) if v==0]
             assert len(zeros)==1 and c[zeros[0]]==landmark,(panel,label,vals,zeros,landmark)
+            assert all(pl_values[i]>pl_values[i+1] for i in range(len(pl_values)-1)),(panel,label,pl_values)
+            assert all(analytic_values[i]>analytic_values[i+1] for i in range(len(analytic_values)-1)),(panel,label,analytic_values)
             assert all(vals[i]*vals[i+1]>=0 for i in range(len(vals)-1))
             assert all(not (vals[i]==0 and vals[i+1]==0) for i in range(len(vals)-1))
-            print(panel,label,"unique crossing for every s in [0,1] at x=",landmark[0])
+            print(panel,label,"strictly decreasing PL/analytic differences; unique crossing for every s at x=",landmark[0])
         # A and B are fixed; their unique intersection remains the origin.
         ab_hits=set()
         for p,q in zip(paths["A"],paths["A"][1:]):

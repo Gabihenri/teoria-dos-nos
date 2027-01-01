@@ -873,3 +873,6 @@ Nos casos não triviais, a ação em C₀/Γ(2) tem núcleo V₄ e imagem S₃, 
 **AH.7.847 — CI aprovada (`53194250454`):** reconciliação entre 214 registros de determinantes e 214 testes de segmentos finitos sem interseção, em 108 instantes globais e 130 chaves de pares. Não prova exaustividade nem isotopia.
 
 **AH.7.848 — em verificação:** alinhamento PL explícito da fronteira com os seis extremos marcados, por triangulação em leque; a interpolação interior e a isotopia permanecem em aberto.
+
+
+**AH.7.848 — CI aprovada (`53194447272`):** homeomorfismo PL explícito da fronteira do retângulo, estendido por triangulação em leque, alinhando os seis extremos marcados. O certificado não constrói a isotopia dos fios internos.

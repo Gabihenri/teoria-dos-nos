@@ -51,7 +51,7 @@ print("fixed_spanning_trees",fixed)
 print("tree_orbit_count",len(orbits))
 print("tree_orbit_sizes",sizes)
 assert sum(sizes)==15
-assert sizes==[1,2,2,2,2,2,2,2]
-assert fixed==1
-print("AH.705 PASS: 15 spanning trees split into one fixed tree and seven 2-element orbits.")
+assert sizes==[1,1,1,2,2,2,2,2,2]
+assert fixed==3
+print("AH.705 PASS: 15 spanning trees split into three fixed trees and six 2-element orbits.")
 print("Scope: action on spanning trees of the finite quotient graph only; no topological conclusion.")

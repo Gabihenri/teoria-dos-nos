@@ -78,5 +78,5 @@ def audit(label, graph, expected_core_size, expected_edges, expected_degrees, ex
 transported = incidence(base["gt"], 10)
 standard = incidence(base["gs"], 23)
 audit("transported", transported, 9, 18, [3,3,3,3,3,3,6,6,6], 0)
-audit("standard", standard, 18, 34, [2]*11 + [3]*4 + [9,11,15], 4)
+audit("standard", standard, 18, 34, [2]*11 + [3]*4 + [9,10,15], 4)
 print("Scope: bridge-free core of finite bipartite incidence graphs only; no topological conclusion.")

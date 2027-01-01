@@ -1,7 +1,7 @@
 # AH.7.788-C15 — palavra explícita do gerador do núcleo amalgamado
 
 **Data:** 2027-01-01  
-**Estado:** verificador criado; CI pendente.
+**Estado:** homologada por CI dedicada (run `53132176981`; job `verify`, etapa `Verify explicit amalgam kernel word`, sucesso).
 
 Fixamos representantes lexicograficamente mínimos para as seis
 classes de S4/V4 e percorremos o ciclo único

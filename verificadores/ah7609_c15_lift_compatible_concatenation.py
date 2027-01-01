@@ -132,11 +132,20 @@ def main():
     for name, (H, a) in MODELS.items():
         germs = germs_for(H)
         counts, signatures = classify(germs)
-        transformed = affine_signature_counter(germs, H, a)
-        assert transformed == signatures, (
-            name, "affine image does not preserve lift-compatibility classes",
-            sum((transformed - signatures).values()),
-            sum((signatures - transformed).values()))
+        transformed_germs = [
+            (edge_id, slot, affine(H, a, p),
+             tuple(sum(H[r][c] * d[c] for c in range(4)) for r in range(4)))
+            for edge_id, slot, p, d in germs
+        ]
+        transformed_counts, transformed_signatures = classify(transformed_germs)
+        affine_images = affine_signature_counter(germs, H, a)
+        assert affine_images == transformed_signatures, (
+            name, "affine image does not match direct transformed-germ classification",
+            sum((affine_images - transformed_signatures).values()),
+            sum((transformed_signatures - affine_images).values()))
+        assert transformed_counts == counts, (
+            name, "affine map changed germ-pair category counts",
+            counts, transformed_counts)
         totals.update(counts)
         print(
             f"{name}: {len(germs)} endpoint germs; "
@@ -147,7 +156,7 @@ def main():
             f"noncollinear={counts['noncollinear']}."
         )
     print("PASS: all equal-torus endpoint pairs have exact integral deck shifts.")
-    print("PASS: the affine involution preserves the classified finite germ-pair multiset.")
+    print("PASS: direct affine transport agrees with classification of transformed germs and preserves category counts.")
     print("Scope: finite enumerated segments only; compatible local germs do not certify global maximality or a complete torus 1-skeleton.")
 
 

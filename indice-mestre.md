@@ -422,3 +422,6 @@
 
 
 - **AH.7.699-C15 — Sobreposição dos conjuntos de folhas:** homologada; os conjuntos isolados pelos dois cortes mínimos são disjuntos, com cardinalidades 6 e 5 e união de 11 vértices. CI 53107101645 aprovada. [Registro](diario_de_pesquisa/etapa-583cz3ah7-699-c15-sobreposicao-conjuntos-folhas-cortes-2027-01-01.md).
+
+
+- **AH.7.700-C15 — Complemento da união de folhas:** homologada; quatro vértices restantes no lado L, todos de grau 3 e com vizinhança {S0,S1,S2}. CI 53107865091 aprovada. [Registro](diario_de_pesquisa/etapa-583cz3ah7-700-c15-complemento-uniao-folhas-2027-01-01.md).

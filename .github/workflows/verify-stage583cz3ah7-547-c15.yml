@@ -1,4 +1,4 @@
-name: Verify AH.7.547-C15 realized stabilizer subgroups
+name: Execute AH.7.547-C15 realized stabilizer subgroups
 on:
   push:
     branches: [main]

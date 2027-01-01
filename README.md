@@ -356,3 +356,5 @@ O quociente \(W_i=H^1(F_2)/\operatorname{im}H^1(\mathbb Z)\) é útil para conta
 **AH.7.559-C15 (31/12/2026):** auditoria integrada para reexecutar AH.553–558 sobre o código atual. A falha histórica de AH.554 ocorreu em SHA anterior à correção de AH.553; nova CI integrada necessária antes da homologação.
 
 **AH.7.560-C15 (31/12/2026):** auditoria independente do transporte integral bidirecional M2–M3 e da base saturada. A validação dos parâmetros centrais permanece em AH.553–559.
+
+**AH.7.561-C15 (31/12/2026):** regressão consolidada das etapas AH.553–555 e AH.560, para revalidar o transporte M2–M3 e a naturalidade após a correção da base saturada. Homologação condicionada à CI.

@@ -95,8 +95,18 @@ def main():
       orders[n]=orders.get(n,0)+1
       break
    assert len(image)==6 and orders=={1:1,2:3,3:2},(name,k,len(image),orders)
-   print(f"{name}, k={k}: |G|={len(G)}; image action order=6; "
-         f"order distribution={orders}; all lift choices induce same action.")
+   # The kernel of G -> S3 is the normal Klein four subgroup of S4.
+   I3=((1,0,0),(0,1,0),(0,0,1)); I2=((1,0),(0,1))
+   identity_pair=(I3,I2)
+   kernel=[g for g,a in zip(G,actions) if a==identity]
+   assert len(G)==24 and len(kernel)==4
+   def mulg(g,h): return (mm(g[0],h[0]),mm(g[1],h[1]))
+   assert all(mulg(x,x)==identity_pair for x in kernel)
+   assert all(mulg(x,y)==mulg(y,x) for x in kernel for y in kernel)
+   def invg(g): return (inv2(g[0]),inv2(g[1]))
+   assert all(mulg(mulg(g,x),invg(g)) in kernel for g in G for x in kernel)
+   print(f"{name}, k={k}: |G|=24; image S3; kernel V4; "
+         f"order distribution={orders}; lift-choice independent.")
  print("PASS: conjugation on C0/Gamma(2) is well-defined and exhaustively checked.")
  print("No conclusion is drawn about conjugation on the infinite subgroup Gamma(2).")
 if __name__=="__main__": main()

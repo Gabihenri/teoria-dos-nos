@@ -1,7 +1,7 @@
 # AH.7.760-C15 — decomposição em duas obstruções de cisão
 
 **Data:** 2027-01-01  
-**Estado:** redução estrutural demonstrada; sem conclusão sobre a cisão.
+**Estado:** redução estrutural/formulação matemática; sem CI própria identificada e sem conclusão sobre a cisão.
 
 ## Contexto e escopo
 

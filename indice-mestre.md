@@ -736,3 +736,5 @@ A prioridade imediata é preparar o Livro, Volume I de Teoria dos Nós. Dossiê 
 - **AH.7.848 — homologada:** CI `53194447272` aprovada. Alinhamento PL explícito dos seis extremos marcados, com ordem cíclica preservada e 10 triângulos de área positiva em cada triangulação. O resultado é apenas uma extensão PL da correspondência de fronteira; a isotopia interior permanece aberta.
 
 - **AH.7.849 — inventário homologado:** CI `53194618353` aprovada. 169 pares não adjacentes de segmentos do mesmo fio, 34 intervalos distintos de eventos e 67 amostras racionais sem auto-interseção própria. A classificação dos instantes algébricos permanece pendente.
+
+- **AH.7.850 — homologada com escopo restrito:** CI `53194804431` aprovada. 59 registros par-evento classificados; zero padrões de cruzamento próprio e zero padrões inconclusivos desse tipo. Os contatos de extremos em segmentos finitos não foram testados; simplicidade integral dos fios e isotopia não estão certificadas.

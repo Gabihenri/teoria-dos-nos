@@ -6,9 +6,13 @@ import runpy
 ROOT = Path(__file__).resolve().parents[1]
 data = runpy.run_path(str(ROOT / "verificadores/ah7676_c15_independent_cramer_adjacency_audit.py"))
 
+def vertex_order(adj):
+    return {v: i for i, v in enumerate(sorted(adj, key=repr))}
+
 def greedy_upper(adj):
     colors = {}
-    for v in sorted(adj, key=lambda x: (-len(adj[x]), x)):
+    order = vertex_order(adj)
+    for v in sorted(adj, key=lambda x: (-len(adj[x]), order[x])):
         forbidden = {colors[u] for u in adj[v] if u in colors}
         c = 0
         while c in forbidden:
@@ -19,13 +23,14 @@ def greedy_upper(adj):
 def colorable(adj, k):
     colors = {}
     vertices = set(adj)
+    order = vertex_order(adj)
     def visit():
         if len(colors) == len(vertices):
             return True
         uncolored = vertices - colors.keys()
         # DSATUR: maximum saturation, then degree, then stable vertex order.
         v = max(uncolored, key=lambda x: (len({colors[u] for u in adj[x] if u in colors}),
-                                          len(adj[x]), -x))
+                                          len(adj[x]), -order[x]))
         forbidden = {colors[u] for u in adj[v] if u in colors}
         # Color symmetry: only existing colors and the next unused color.
         limit = min(k, max(colors.values(), default=-1) + 2)
@@ -55,7 +60,7 @@ def clique_lower_bound(adj):
             else:
                 expand(nxt, size + 1)
         best = max(best, size)
-    expand(sorted(adj, key=lambda x: len(adj[x])), 0)
+    expand(sorted(adj, key=lambda x: (len(adj[x]), repr(x))), 0)
     return best
 
 def analyze(name, adj):

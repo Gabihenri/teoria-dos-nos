@@ -862,3 +862,6 @@ Nos casos não triviais, a ação em C₀/Γ(2) tem núcleo V₄ e imagem S₃, 
 
 
 **AH.7.845 — CI aprovada (`53193945115`):** reconciliação confirmada entre 108 instantes algébricos globais e 214 grupos locais par-segmentos/instante. A exaustividade do inventário e a isotopia continuam em aberto.
+
+
+**AH.7.846 — CI aprovada (`53194068459`):** os 108 clusters de instantes algébricos envolvem, cada um, apenas um tipo de par de fios. O resultado descreve o ledger de determinantes, não certifica ausência de incidências geométricas globais nem isotopia.

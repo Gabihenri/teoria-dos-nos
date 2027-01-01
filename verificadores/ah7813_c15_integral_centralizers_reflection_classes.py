@@ -30,7 +30,7 @@ def main():
   assert len(sections)==1024
   classes={}
   for x,y in sections:
-   A=prev.prev.center_free_matrix(x);B=prev.prev.center_free_matrix(y)
+   A=prev.prev.prev.center_free_matrix(x);B=prev.prev.prev.center_free_matrix(y)
    signature=prev.sig(A,B);dim=4-prev.rank_q(prev.comm_eq_rows(A,B))
    classes.setdefault((signature,dim),[]).append((A,B))
   for (signature,dim),pairs in sorted(classes.items()):

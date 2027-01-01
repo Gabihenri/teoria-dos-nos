@@ -22,9 +22,12 @@ def intertwiner_space(H1,H2,a1,a2):
     vars=sp.symbols("p0:16")
     P=sp.Matrix(4,4,vars)
     equations=list(P*H1-H2*P)+list(P*a1-a2)
-    A,_=sp.linear_eq_to_matrix(equations,vars)
+    A,b=sp.linear_eq_to_matrix(equations,vars)
     ns=A.nullspace()
-    return [sp.Matrix(4,4,v) for v in ns]
+    affine=sp.linsolve((A,b),vars)
+    if affine is sp.EmptySet:
+        return [], None
+    return [sp.Matrix(4,4,v) for v in ns], next(iter(affine))
 def main():
     data={name:invariants(name,d) for name,d in base.MODELS.items()}
     for name,(H,a,char,splus,sminus) in data.items():
@@ -39,16 +42,19 @@ def main():
         H1,a1,*_=data[n1];H2,a2,*_=data[n2]
         same_inv=(data[n1][2:]==data[n2][2:])
         print(n1,n2,"characteristic/SNF invariants equal =",same_inv)
-        ns=intertwiner_space(H1,H2,a1,a2)
-        print(n1,n2,"dimension of rational intertwiner space fixing a =",len(ns))
+        ns,particular=intertwiner_space(H1,H2,a1,a2)
+        print(n1,n2,"dimension of homogeneous rational intertwiner space fixing a =",len(ns))
         found=None
-        # A bounded search is a witness search only, never a non-isomorphism proof.
-        if len(ns)<=4:
-          for coeffs in product(range(-2,3),repeat=len(ns)):
-            P=sum((coeffs[k]*ns[k] for k in range(len(ns))),sp.zeros(4))
-            det=P.det()
-            if det in (1,-1) and P*H1==H2*P and P*a1==a2:
-              found=(P,det);break
+        # Enumerate affine free parameters around the particular solution; positive result is a witness.
+        if particular is not None and len(ns)<=4:
+          free=sorted(set().union(*(x.free_symbols for x in particular)))
+          if len(free)<=4:
+            for coeffs in product(range(-2,3),repeat=len(free)):
+              vals=dict(zip(free,coeffs))
+              P=sp.Matrix(4,4,[sp.simplify(x.subs(vals)) for x in particular])
+              det=P.det()
+              if det in (1,-1) and P*H1==H2*P and P*a1==a2:
+                found=(P,det);break
         if found:
           print(n1,n2,"UNIMODULAR INTERTWINER FOUND, det =",found[1])
           print(found[0])

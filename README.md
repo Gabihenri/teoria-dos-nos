@@ -844,3 +844,6 @@ Nos casos não triviais, a ação em C₀/Γ(2) tem núcleo V₄ e imagem S₃, 
 
 
 **AH.7.842 — CI aprovada (`53193236660`):** 394 pares, 214 grupos de eventos, nenhum par com orientação identicamente nula e nenhum contato/interseção de segmentos finitos nos eventos classificados. A AH.843 é uma verificação de contingência para o caso de colinearidade persistente, não uma nova evidência de isotopia.
+
+
+**AH.7.843 — CI aprovada (`53193372882`):** zero pares persistentemente colineares, zero células projetadas. O resultado fecha apenas a verificação de contingência para os dados atuais; a isotopia ambiente e o levantamento de alturas permanecem abertos.

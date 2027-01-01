@@ -1,0 +1,18 @@
+name: AH.7.772-C15 complements of V4 in S4
+on:
+  push:
+    paths:
+      - 'verificadores/ah7762_c15_residue_conjugation_action.py'
+      - 'diario_de_pesquisa/etapa-583cz3ah7-772-c15-complementos-extensao-s4-v4-2027-01-01.md'
+      - '.github/workflows/ah7772-c15-complements-s4-v4.yml'
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Verify complements of V4
+        run: python verificadores/ah7762_c15_residue_conjugation_action.py

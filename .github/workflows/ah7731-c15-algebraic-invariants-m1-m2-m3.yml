@@ -1,0 +1,17 @@
+name: AH.7.731-C15 algebraic invariants M1-M2-M3
+on:
+  push:
+    paths:
+      - 'verificadores/ah7731_c15_algebraic_invariants_m1_m2_m3.py'
+      - '.github/workflows/ah7731-c15-algebraic-invariants-m1-m2-m3.yml'
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Verify exact ranks and abelianization Smith invariants
+        run: python verificadores/ah7731_c15_algebraic_invariants_m1_m2_m3.py

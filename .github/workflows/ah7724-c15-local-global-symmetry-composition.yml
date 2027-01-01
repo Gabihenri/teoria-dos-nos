@@ -1,0 +1,18 @@
+name: AH.7.724-C15 local-global symmetry composition
+on:
+  push:
+    branches: [main]
+    paths:
+      - "verificadores/ah7724_c15_local_global_symmetry_composition.py"
+      - ".github/workflows/ah7724-c15-local-global-symmetry-composition.yml"
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify local-global symmetry composition
+        run: python verificadores/ah7724_c15_local_global_symmetry_composition.py

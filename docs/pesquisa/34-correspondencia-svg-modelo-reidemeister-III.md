@@ -662,3 +662,12 @@ O jacobiano é 1, a inversa é explícita e os seis extremos são fixos para tod
 A fatoração é: SVG Before → representante PL em `t=+1/4` → forma corrigida em `t=+1/4` → forma corrigida em `t=−1/4` → representante PL em `t=−1/4` → SVG After. Portanto, os dois painéis SVG são relacionados por isotopia ambiente relativa aos seis extremos, através da forma normal corrigida do Capítulo 33. A ponte de arcos usa o teorema PL e não fornece uma fórmula explícita única para a isotopia composta. Não há conjugação ponto a ponto nem um mapa planar comum aos três fios; a obstrução AH.861 permanece.
 
 Verificador: `verificadores/tn_v_008_composite_normal_form_isotopy.py`; diário: [AH.7.883](../diario_de_pesquisa/etapa-583cz3ah7-883-composicao-isotopia-forma-normal-2027-01-01.md).
+
+
+## AH.7.884 — isotopia explícita por gráficos para o arco C
+
+A AH.884 constrói uma isotopia explícita entre o arco PL de C em cada painel e a curva analítica corrigida. Se `g` é a interpolação linear por partes dos quatro nós (extremos e cruzamentos AC/BC) e `f(x)=-x+t(1-4x²)`, define-se `f_s=(1-s)g+s f`. Os dois gráficos coincidem nos quatro nós. A CI `53218298563` verifica monotonicidade estrita de `f`, `f-x` e dos dados nodais de `g`; logo, para todo s, os únicos cruzamentos de C_s com A e B são AC e BC, fixos. O valor em x=0 mantém sinal não nulo, evitando contato com o cruzamento AB. A e B permanecem fixos.
+
+**Precisão:** os arcos intermediários são gráficos contínuos, em geral não PL, porque combinam uma função linear por partes com uma quadrática. Portanto, a AH.884 não deve ser chamada de isotopia PL. Ela explicita somente a passagem representante PL→curva analítica corrigida. A passagem SVG→PL continua a usar o teorema PL de isotopia de arcos de AH.882.
+
+Verificador: `verificadores/tn_v_008_explicit_graph_arc_isotopy.py`; diário: [AH.7.884](../diario_de_pesquisa/etapa-583cz3ah7-884-isotopia-explicita-grafos-corrigidos-2027-01-01.md).

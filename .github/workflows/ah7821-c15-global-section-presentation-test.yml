@@ -1,0 +1,18 @@
+name: AH.7.821-C15 finite global section presentation test
+on:
+  push:
+    paths:
+      - 'verificadores/ah7821_c15_global_section_presentation_test.py'
+      - 'diario_de_pesquisa/etapa-583cz3ah7-821-c15-teste-secao-global-apresentacoes-2027-01-01.md'
+      - '.github/workflows/ah7821-c15-global-section-presentation-test.yml'
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Verify finite global section presentation relations
+        run: python verificadores/ah7821_c15_global_section_presentation_test.py

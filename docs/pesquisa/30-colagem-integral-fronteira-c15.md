@@ -3191,25 +3191,71 @@ escolhidos. Seu valor ainda não foi calculado.
 Diário: `diario_de_pesquisa/etapa-583cz3ah7-788-c15-palavra-explicita-gerador-amalgamado-2027-01-01.md`.
 CI: pendente.
 
-### 30.294 — AH.7.789-C15: levantamentos e defeito de (ba)^3
+### 30.294 — AH.7.789-C15: levantamentos integrais e defeito de (ba)^3
 
-Identificamos S4 com AGL(2,F2) nos quatro pontos de F2²,
-associando a=(2 3) e b=(1 2) a pares de isometrias da forma
-de comutadores. Os dados integrais de quadrados e comutadores
-foram usados para construir levantamentos no modelo finito de
-classe dois, g~(u,z)=(Au,Cz+h(u)). Nesse modelo, calculamos
-(b~ a~)^3 e enumeramos escolhas de mapas centrais compatíveis.
-O defeito atua trivialmente no quociente V e permanece central.
-
-Para a extensão integral, se levantamentos a~ e b~ existirem e
-forem modificados por u_a,u_b em C0, defina
-x=b~ a~, c=u_b alpha_b(u_a), alpha_g(u)=g~u g~^{-1}. Então
-b~'a~'=cx e a identidade não abeliana fornece
+Nos modelos auxiliares M1–M3, construímos uma base integral
+do centro T⊕Z², T≅C2². Para m=2^k, os vetores quadrados
+dos três geradores não centrais são:
 \[
-(b~'a~')^3=c\,alpha_x(c)\,alpha_x^2(c)\,x^3.
+\begin{array}{c|ccc}
+ &q_1&q_2&q_3\\
+M1&(-1,0,m,0)&(0,-1,0,3m)&(0,0,1,0)\\
+M2&(-1,0,0,3m/2)&(0,-1,m,0)&(0,0,1,0)\\
+M3&(-1,0,0,3m/2)&(0,-1,m,m/2)&(0,0,1,0).
+\end{array}
 \]
-Esta fórmula descreve exatamente a variação do defeito com a
-escolha dos levantamentos. Ainda não calculamos a ação alpha_x
-nem o elemento x^3 no C0 integral. O cálculo no modelo finito verificou, para (M1,k=1), (M1,k=2), (M2,k=2) e (M3,k=2), que nenhuma das 64 combinações de mapas centrais compatíveis no resíduo módulo 2 de C0 torna a²=b²=1; para cada escolha canônica de C, 64×64 twists de H dão 64/4096 pares com a²=b²=1 e 32/4096 que também anulam (ba)³. Isso não constrói seções dos fatores D8, pois faltam os demais geradores e suas relações. CI: run 53133756424 concluído com sucesso (job verify, etapa Verify lift defect in finite model). O cálculo não é uma prova de cisão ou não cisão da extensão integral.
+As duas primeiras coordenadas são torsão módulo 2; as duas
+últimas são livres inteiras. Os comutadores não triviais são
+c1=(1,0,0,0) para [x1,x3] e c2=(0,1,0,0) para [x2,x3].
+
+Identificamos S4 com AGL(2,F2), associando a=(2 3) e b=(1 2)
+a pares de isometrias da forma de comutadores. Para cada par,
+escolhemos mapas centrais integrais
+\[
+C(t,f)=(Bt+Ff\pmod2,\ Uf),\qquad U\in GL(2,\mathbb Z),
+\]
+levantando as oito possibilidades compatíveis módulo 2. As
+imagens x_i↦X(Ae_i)z_i são construídas com a parte livre de
+z_i igual à metade da diferença C(q_i)-q(Ae_i); a parte de
+torsão é o twist em H=Hom(V,T). As relações de quadrados e
+comutadores foram verificadas exatamente.
+
+Para os levantamentos canônicos, em todos os casos representativos
+(M1,k=1; M1,k=2; M2,k=2; M3,k=2), temos b~²=1 e a~² dado pelo
+twist x2↦x2c1. O cubo w=(b~a~)³ fixa o centro integral e age por
+\[
+x_1\mapsto x_1c_2,\qquad
+x_2\mapsto x_2c_1c_2,\qquad
+x_3\mapsto x_3.
+\]
+Logo o defeito canônico é um elemento não trivial de H, não uma
+ação não trivial na parte C0 do centro.
+
+A variação dos levantamentos foi auditada:
+- Entre as 64 combinações dos oito resíduos de mapas centrais
+  compatíveis para a e b, as contagens (a~²=b~²=1; w=1; ambas)
+  são: M1,k=1 (0,4,0); M1,k=2 (0,0,0);
+  M2,k=2 (1,4,0); M3,k=2 (2,4,1).
+- Para um par fixo de mapas centrais integrais, os 4096 pares
+  de twists H fornecem 64 com a~²=b~²=1, 1024 com w=1 e
+  32 que satisfazem simultaneamente as duas condições.
+- Uma amostra de 20 elementos integrais de C0 por gerador
+  (cinco U unimodulares estabilizando W módulo 2 e quatro F
+  anulando W) produz 400 pares. As contagens (local; w=1; ambas;
+  defeitos distintos) são: M1,k=1 (0,4,0,180);
+  M1,k=2 (0,0,0,45); M2,k=2 (1,4,1,180);
+  M3,k=2 (2,4,1,72).
+
+A amostra mostra que o defeito varia sob modificações integrais
+de C0, mas não esgota o grupo infinito C0. Se a~ e b~ forem
+modificados por u_a,u_b∈C0, com x=b~a~,
+c=u_b alpha_b(u_a) e alpha_g(u)=g~u g~^{-1}, então
+\[
+(\widetilde b'\widetilde a')^3
+=c\,\alpha_x(c)\,\alpha_x^2(c)\,x^3.
+\]
+A fórmula vale sem supor que C0 seja abeliano.
+
+CI: run 53134544210 concluído com sucesso (job verify, etapa Verify lift defect in finite model). O verificador confirma a apresentação integral dos modelos auxiliares e os levantamentos construídos. Isso não identifica M1–M3 com a colagem topológica original C15. Além disso, a e b são apenas um transpositor em cada fator D8; não foram construídas seções completas dos fatores nem verificadas todas as relações internas e de amalgamação. Portanto a cisão da extensão integral global continua sem decisão, e a classe de Whitehead do problema original C15 permanece em aberto.
 
 Diário: diario_de_pesquisa/etapa-583cz3ah7-789-c15-levantamentos-defeito-palavra-ba-cubo-2027-01-01.md.

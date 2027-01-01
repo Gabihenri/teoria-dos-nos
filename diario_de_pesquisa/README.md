@@ -1406,3 +1406,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa AH.7.579-C15 — grade racional invariante no toro — 01/01/2027](etapa-583cz3ah7-579-c15-grade-invariante-toro-2027-01-01.md) — critério para triangulação equivariante finita.
 
 - [Etapa AH.7.580-C15 — arranjo periódico de hiperplanos — 01/01/2027](etapa-583cz3ah7-580-c15-arranjo-hiperplanos-periodico-2027-01-01.md) — arranjo coordenado mais sua imagem afim.
+
+- [Etapa AH.7.581-C15 — vértices exatos do arranjo — 01/01/2027](etapa-583cz3ah7-581-c15-vertices-arranjo-exato-2027-01-01.md) — enumeração exata por eliminação de Gauss sobre ℚ.

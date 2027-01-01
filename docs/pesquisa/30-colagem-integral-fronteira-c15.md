@@ -2967,7 +2967,7 @@ da reta trivial; o plano natural é cohomologicamente acíclico.
 O cálculo continua restrito ao módulo residual finito.
 
 Diário: `diario_de_pesquisa/etapa-583cz3ah7-774-c15-cohomologia-modulo-residual-completo-2027-01-01.md`.
-CI: pendente.
+CI: run `53129547762` concluído com sucesso (job `verify`, etapa `Verify full residual module cohomology hypotheses`).
 
 ### 30.280 — AH.7.775-C15: extensões centrais de S3 por C2
 

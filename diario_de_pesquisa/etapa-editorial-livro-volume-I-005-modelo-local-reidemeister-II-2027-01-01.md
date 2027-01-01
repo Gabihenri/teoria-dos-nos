@@ -72,3 +72,13 @@ Correções aplicadas ao SVG TN-V-007:
 - foram preservados os quatro extremos, os dois cruzamentos transversais, o arco horizontal sobrepassante nos dois e as orientações que dão sinais opostos.
 
 A alteração é de layout e clareza gráfica; não modifica a configuração de cruzamentos pretendida. A revisão matemática independente permanece pendente.
+
+## 10. Homologação da correção visual
+
+- Verificador editorial atualizado para testar a posição do rótulo Before e as coordenadas distintas dos dois extremos/setas à direita.
+- Pages passou a testar o mesmo SVG corrigido no artefato final.
+- CI editorial da correção: run 53165073515 — sucesso, com a etapa de verificação estrutural aprovada.
+- Publicação do SVG corrigido: run 53165073540 — sucesso; build, verificação das páginas essenciais e publicação concluídos.
+- A ferramenta de navegação externa não conseguiu abrir a URL pública nesta sessão (erro interno); portanto, não posso declarar inspeção visual independente pós-correção. O sucesso do Pages e os testes do artefato confirmam que a versão corrigida foi construída e publicada, mas a inspeção no navegador precisa ser feita por uma sessão que consiga acessar a URL.
+
+A correção preservou os quatro extremos, os dois cruzamentos transversais, o ramo horizontal como sobrepassante nos dois cruzamentos e os sinais opostos sob as orientações declaradas. A figura permanece pendente de aprovação matemática/editorial independente.

@@ -22,6 +22,20 @@ def strict_cross(signs):
     return signs[0]*signs[1]<0 and signs[2]*signs[3]<0
 
 
+def closed_segment_hit(a,b,c,d):
+    def orient(p,q,r):
+        return (q[0]-p[0])*(r[1]-p[1])-(q[1]-p[1])*(r[0]-p[0])
+    def on(p,q,r):
+        return min(p[0],q[0])<=r[0]<=max(p[0],q[0]) and min(p[1],q[1])<=r[1]<=max(p[1],q[1])
+    o1,o2,o3,o4=orient(a,b,c),orient(a,b,d),orient(c,d,a),orient(c,d,b)
+    if o1==0 and on(a,b,c): return True
+    if o2==0 and on(a,b,d): return True
+    if o3==0 and on(c,d,a): return True
+    if o4==0 and on(c,d,b): return True
+    return ((o1>0 and o2<0 or o1<0 and o2>0)
+            and (o3>0 and o4<0 or o3<0 and o4>0))
+
+
 def shared_root(p,q,a,b):
     g=sp.gcd(p,q)
     return g.degree()>0 and g.count_roots(a,b)>0
@@ -109,7 +123,7 @@ def main():
                 # Endpoint diagrams, including collinear contacts.
                 for t,dest in ((sp.Rational(0),initial_crossings),(sp.Rational(1),final_crossings)):
                     if is_cross(t): dest[(left,right)]+=1
-                    if inc.closed_segment_hit(
+                    if closed_segment_hit(
                         tuple(x.subs(T,t) for x in A),tuple(x.subs(T,t) for x in B),
                         tuple(x.subs(T,t) for x in C),tuple(x.subs(T,t) for x in D)
                     ) and not is_cross(t):

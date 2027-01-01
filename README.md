@@ -669,4 +669,4 @@ Pesquisa C15: AH.7.730 — não isomorfismo abstrato dos grupos de Bieberbach M1
 
 Pesquisa C15: AH.7.731 — invariantes algébricos dos modelos M1–M3: centros e derivados de posto 2; abelianização M1 = Z² ⊕ C₂ ⊕ C₂ e M2/M3 = Z² ⊕ C₂; M1 distingue-se dos outros por abelianização. CI 53122700068 aprovada.
 
-Pesquisa C15 — AH.7.732: fatores de Smith de D=[Γ,Γ] em Λ: M1 (2,2), M2/M3 (1,2); Z é primitivo; D∩Z=0 e Λ/(D+Z) ≅ C₂ × C₂, índice 4 em cada modelo. CI dedicada a confirmar.
+Pesquisa C15 — AH.7.732: fatores de Smith de D=[Γ,Γ] em Λ: M1 (2,2), M2/M3 (1,2); Z é primitivo; D∩Z=0 e Λ/(D+Z) ≅ C₂ × C₂, índice 4 em cada modelo. CI 53123270413 aprovada; etapa homologada por CI.

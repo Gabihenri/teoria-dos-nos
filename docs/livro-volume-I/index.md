@@ -136,3 +136,8 @@ Os capítulos 33 e 34 existem como documentos técnicos parciais, mas não estã
 ## Auditoria editorial do Capítulo 30
 
 A auditoria estrutural do capítulo técnico, com inventário, riscos de leitura, arquitetura proposta e condições de liberação, está em [audit-capitulo-30-pt.md](audit-capitulo-30-pt.md). A auditoria não altera resultados matemáticos: a identificação topológica da colagem original C15 e \\(\\mathrm{Wh}(C15)\\) permanecem em aberto.
+
+
+## Síntese algébrica do Capítulo 30 — rascunho
+
+Foi preparado um [rascunho de síntese algébrica](capitulo-30-sintese-algebrica-rascunho.md) para as seções 30.1–30.26. Ele distingue o cálculo da fronteira externa em (K_0(R)), o resultado sobre a classe do representante (F_3^{(4)}) em (operatorname{Wh}(C_{15})), os reticulados de levantamentos estudados e a questão ainda aberta de identificar a colagem geométrica original C15 com o modelo algébrico. O rascunho depende de revisão matemática e não está liberado para submissão.

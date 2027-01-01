@@ -2250,3 +2250,7 @@ original C15 nem resolve \(Wh(C_{15})\).
 
 Verificador: `verificadores/ah7739_c15_maximal_abelian_intersections.py`.
 Diário: `diario_de_pesquisa/etapa-583cz3ah7-739-c15-intersecoes-quociente-centro-2027-01-01.md`.
+
+
+
+**Errata AH.738–739 (2027-01-01):** a inclusão \(D\subseteq L_k\) vale somente para \(k=1\), pois \((H-I)D=-2D\). Para todo k, a ação induzida de holonomia em \(\Lambda/L_k\cong C_{2^k}^2\) é inversão. Assim, \(Q_k/Z(Q_k)\cong\operatorname{Dih}(C_{2^k}^2)\), que é abeliano apenas em k=1. Os subgrupos \(B_v\) são normais apenas em k=1; para k≥2 não são normais. As fórmulas de maximalidade, contagem \(1+2^{2k}\) e interseções iguais a Z permanecem válidas. Verificadores e diários corrigidos; nova CI pendente.

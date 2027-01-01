@@ -2299,3 +2299,29 @@ M1–M3; não identifica a colagem original C15 nem resolve \(Wh(C_{15})\).
 
 Verificador: `verificadores/ah7741_c15_maximal_abelian_normalizers.py`.
 Diário: `diario_de_pesquisa/etapa-583cz3ah7-741-c15-normalizadores-maximais-abelianos-2027-01-01.md`.
+
+
+
+### 30.248 — AH.7.742-C15: ação do normalizador e comutadores
+
+Para \(N_v=N_{Q_k}(B_v)\) e \(W_k=K^{-1}(L_k)\), com
+\(K=H-I\), as identidades \(K^2=-2K\) dão
+\[
+K(W_k)=2^{k-1}D,\qquad K(L_k)=2^kD.
+\]
+Logo \(W_k/L_k\cong C_2^2\), e a ação de conjugação do normalizador
+sobre \(B_v\) tem imagem exatamente \(2^{k-1}D/2^kD\).
+Em particular,
+\[
+[N_v,N_v]\cong C_2^2,quad
+Z(N_v)=Z(Q_k)=L_k/N,quad
+N_v/Z(N_v)\cong C_2^3.
+\]
+Assim \(N_v\) é não abeliano e nilpotente de classe 2 para todo
+k≥1, enquanto \(N_v/B_v\cong C_2^2\). A etapa refina a AH.741:
+o quociente de ordem quatro representa precisamente o derivado central
+do normalizador. Resultado para M1–M3; sem identificação da colagem
+original C15 nem conclusão sobre \(Wh(C_{15})\).
+
+Verificador: `verificadores/ah7742_c15_normalizer_action_commutators.py`.
+Diário: `diario_de_pesquisa/etapa-583cz3ah7-742-c15-acao-normalizador-comutadores-2027-01-01.md`.

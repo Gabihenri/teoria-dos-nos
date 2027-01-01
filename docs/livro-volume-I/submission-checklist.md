@@ -18,7 +18,7 @@ Legenda: **Existe** = material localizado; **Parcial** = há base, mas não est�
 | Extensão, páginas e palavras | Falta | Medir após seleção e reescrita dos capítulos; não estimar sem manuscrito consolidado. |
 | Cronograma e data de entrega | Falta / Decisão | Definir depois de avaliar volume de revisão e tradução. |
 | Série editorial preferida | Editora / Decisão | Consultar editor sobre selo/coleção apropriados. |
-| Capítulos-amostra | Parcial | Primeira amostra recomendada: capítulos 4 e 5, após revisão matemática, bibliográfica, visual e tradução; nenhum está liberado ainda. |
+| Capítulos-amostra | Parcial | Traduções de trabalho EN dos capítulos 4 e 5 criadas; ainda dependem de revisão matemática, bibliográfica, visual e copy-editing. Nenhum está liberado. |
 | Submissão exclusiva | Decisão | A proposta Springer deve ser considerada primeiro; não submeter simultaneamente à AMS sem liberação/anuência da primeira editora. |
 
 A Springer Nature informa que a proposta deve incluir descrição, público, nomes de autores e prazo esperado; seu formulário inclui título, tipo, extensão, sumário detalhado, descrição, palavras-chave, unique selling points, concorrentes, biografia/CV e material de apoio. O formulário pede que se informe se a proposta foi submetida a outra editora e solicita consideração exclusiva. Fontes: [Getting Started](https://www.springernature.com/gp/authors/publish-a-book/getting-started), [Book Proposal Form](https://media.springer.com/full/springer-instructions-for-authors-assets/pdf/SN_BPF_EN.pdf).

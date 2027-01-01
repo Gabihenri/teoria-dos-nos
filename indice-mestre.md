@@ -240,3 +240,5 @@
 - [Etapa AH.7.578-C15 — auditoria estrutural para modelo finito de cadeias — 01/01/2027](diario_de_pesquisa/etapa-583cz3ah7-578-c15-modelo-finito-cadeias-2027-01-01.md) — extensão não cindida, página (E_2) LHS e requisitos de comparação bar. CI pendente.
 
 - [Etapa AH.7.579-C15 — grade racional invariante no toro — 01/01/2027](diario_de_pesquisa/etapa-583cz3ah7-579-c15-grade-invariante-toro-2027-01-01.md) — invariância da grade e critério de refinamento poliédrico equivariante. CI pendente.
+
+- [Etapa AH.7.580-C15 — arranjo periódico de hiperplanos — 01/01/2027](diario_de_pesquisa/etapa-583cz3ah7-580-c15-arranjo-hiperplanos-periodico-2027-01-01.md) — construção de família racional finita módulo a rede, invariante pela involução afim. CI pendente.

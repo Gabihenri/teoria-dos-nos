@@ -285,3 +285,5 @@ A próxima etapa deve explorar uma pergunta matemática distinta e não apenas r
 - AH.7.721-C15 — órbitas e estabilizadores das árvores segundo as assinaturas de maximizadores (CI aprovada): `30-colagem-integral-fronteira-c15.md`.
 
 - AH.7.722-C15 — estrutura do subgrafo de arestas de carga geodésica máxima (CI aprovada): `30-colagem-integral-fronteira-c15.md`.
+
+- AH.7.723-C15 — simetrias internas dos subgrafos maximizadores e refinamento das órbitas (CI aprovada): `30-colagem-integral-fronteira-c15.md`.

@@ -1375,3 +1375,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [AH.7.562-C15 — correção do termo central de ordenação no transporte M2–M3](etapa-583cz3ah7-562-c15-correcao-termo-central-ordenacao-transporte-m2-m3-2026-12-31.md).
 
 - [AH.7.563-C15 — recomputação dos padrões de estabilizadores com kernel corrigido](etapa-583cz3ah7-563-c15-recomputacao-padroes-estabilizadores-kernel-corrigido-2026-12-31.md).
+
+- [AH.7.564-C15 — auditoria de órbitas de gauge e estabilizadores](etapa-583cz3ah7-564-c15-orbitas-gauge-estabilizadores-2026-12-31.md).

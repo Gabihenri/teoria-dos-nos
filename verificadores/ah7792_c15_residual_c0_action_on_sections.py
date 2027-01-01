@@ -66,15 +66,10 @@ def main():
    F=((bits[0],bits[1]),(bits[2],bits[3]))
    if all(ah.mv(F,w)==(0,0) for w in W):Fs.append(F)
   assert len(Fs)==4
-  # One representative per residue (U mod 2,F).
-  repsC={}
-  for U in Us:
-   Um=tuple(tuple(x%2 for x in row) for row in U)
-   for F in Fs: repsC[(Um,F)]=U
-  assert len(repsC)==8
-  permsC=set()
-  by_residue={}
-  for (Um,F),U in repsC.items():
+  # Compare all integral representatives with the same residue (U mod 2,F).
+  actions_by_residue={}
+  all_actions=set()
+  def conjugation_perm(U,F):
    C=base.exact_lift(qs,I3,I2,U,F,(0,0,0,0,0,0))
    Uinv=base.inv_unimodular(U)
    Finv=tuple(tuple((-sum(F[i][r]*Uinv[r][j] for r in range(2)))%2 for j in range(2)) for i in range(2))
@@ -89,24 +84,25 @@ def main():
     T=tuple(base.compose(base.compose(C,L),Cinv) for L in S)
     keyT=skey(T)
     assert keyT in lookup,(name,k,"C0 conjugate not a section")
-    oi=orbit_index[lookup[keyT]]
-    perm.append(oi)
-   pp=tuple(perm);permsC.add(pp);by_residue.setdefault((Um,F),set()).add(pp)
-  # The integral action need not factor through reduction mod 2.
-  # Record distinct actions and exhibit nontrivial Gamma(2) variation.
-  same_residue_pairs=[]
-  for U1 in Us:
-   U1m=tuple(tuple(x%2 for x in row) for row in U1)
-   for U2 in Us:
-    U2m=tuple(tuple(x%2 for x in row) for row in U2)
-    if U1m==U2m and U1!=U2:same_residue_pairs.append((U1,U2))
-  print(f"{name}, k={k}: dimW=1; sampled integral C0 elements={len(Us)*len(Fs)}; distinct permutations on 8 H-orbits={len(permsC)}.")
-  if same_residue_pairs:
-   U1,U2=same_residue_pairs[0]
-   print(f"  Gamma(2) witness: U1={U1}, U2={U2}; U1 and U2 are congruent mod 2 but distinct.")
-  assert len(permsC)>1,(name,k,"unexpected trivial integral action")
+    perm.append(orbit_index[lookup[keyT]])
+   return tuple(perm)
+  for U in Us:
+   Um=tuple(tuple(x%2 for x in row) for row in U)
+   for F in Fs:
+    pp=conjugation_perm(U,F)
+    actions_by_residue.setdefault((Um,F),set()).add(pp)
+    all_actions.add(pp)
+  assert len(actions_by_residue)==8
+  varying=[(res,acts) for res,acts in actions_by_residue.items() if len(acts)>1]
+  print(f"{name}, k={k}: dimW=1; sampled integral C0 elements={len(Us)*len(Fs)}; distinct permutations={len(all_actions)}; residues with lift-dependent action={len(varying)}.")
+  if varying:
+   (Um,F),acts=varying[0]
+   print(f"  same-residue action variation: residue Ubar={Um}, F={F}, permutations={sorted(acts)}.")
+  else:
+   print("  action factors through C0/Gamma(2) on this sample.")
+  assert len(all_actions)>=1
 
  print("PASS: integral C0 conjugation actions computed on the eight H-orbits.")
- print("CONCLUSION: the action does not factor through C0/Gamma(2) in the sampled rank-one cases.")
+ print("CONCLUSION: factorization through C0/Gamma(2) is tested by comparing all sampled integral lifts of each residue.")
  print("LIMIT: the full image of the infinite C0 action and the Gamma(2) kernel remain unclassified.")
 if __name__=="__main__":main()

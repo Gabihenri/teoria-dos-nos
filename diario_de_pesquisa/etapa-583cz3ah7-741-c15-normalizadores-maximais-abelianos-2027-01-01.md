@@ -1,7 +1,7 @@
 # AH.7.741-C15 — normalizadores dos subgrupos maximais \(B_v\)
 
 **Data:** 2027-01-01  
-**Estado:** dedução algébrica registrada; CI dedicada pendente.
+**Estado:** homologada por CI dedicada (run `53124269685`; job `verify` e etapa de verificação concluídos com sucesso).
 
 Para \(B_v=C_{Q_k}(t_vg)\), a conjugação por \(t_w\) desloca
 o parâmetro \(v\) por \(-Kw\), enquanto a conjugação por \(t_wg\)

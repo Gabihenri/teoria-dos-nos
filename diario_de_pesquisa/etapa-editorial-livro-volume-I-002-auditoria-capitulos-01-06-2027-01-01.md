@@ -70,3 +70,9 @@ A publicação Pages do commit final 228ed42a66a84de48a3fad4dd0d37e86fa634d32 es
 ## Auditoria do SVG Reidemeister
 
 A inspeção direta do SVG combinado diagramas/reidemeister-moves.svg mostrou que ele não deve ser aprovado para produção ainda. O painel RI não separa claramente os estados; os painéis RII e RIII precisam de verificação de todas as lacunas de sobre/baixo e da ordem de altura. O inventário visual agora registra a não aprovação e recomenda três figuras vetoriais separadas, revisadas matematicamente. Isso é uma pendência do desenho, não uma objeção aos movimentos clássicos.
+
+## Homologação final e publicação
+
+A versão fortalecida do verificador passou no run **53160670071**, job **164620283069**. A checagem inclui agora a condição de que o SVG combinado de Reidemeister permaneça explicitamente marcado como não aprovado até revisão matemática.
+
+O site foi reconstruído e publicado no run **53160670039**, job **164620376912**, com sucesso. O build, a verificação de páginas essenciais e a etapa de publicação passaram. A página editorial da auditoria dos capítulos 1–6 está incluída na publicação.

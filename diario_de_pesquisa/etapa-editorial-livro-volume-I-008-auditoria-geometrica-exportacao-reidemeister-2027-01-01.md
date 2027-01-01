@@ -39,3 +39,9 @@ Nenhum diagrama está liberado para submissão apenas com base na auditoria auto
 ## 4. Pesquisa científica
 
 A frente científica permanece separada e preservada. A identificação da colagem C15 e Wh(C15) continua em aberto.
+
+## 6. Homologação consolidada do dossiê e do site
+
+- CI editorial run **53169263818**, job **164647397893**: sucesso, incluindo a auditoria geométrica automatizada.
+- GitHub Pages run **53169263805**, job **164647397999**: sucesso, incluindo a página da auditoria matemática e a documentação das exportações PDF/EPS.
+- A tentativa de abrir o SVG público TN-V-008 após o deploy retornou erro interno nesta interface; a publicação está confirmada pelo workflow, mas a inspeção visual final precisa de confirmação no navegador do autor.

@@ -1492,3 +1492,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa editorial 014 — modelo espacial explícito de Reidemeister III (01/01/2027)](etapa-editorial-livro-volume-I-014-modelo-espacial-explicito-reidemeister-III-2027-01-01.md) — isotopia ambiente explícita no modelo normal-form e limites da correspondência com o SVG.
 
 - [Etapa editorial 015 — Reidemeister III com suporte compacto e fronteira fixa (01/01/2027)](etapa-editorial-livro-volume-I-015-reidemeister-III-suporte-compacto-fronteira-fixa-2027-01-01.md) — campo suave compacto-suportado, fluxo relativo à fronteira e realização no sub-tangle central.
+
+- [Etapa editorial 016 — correspondência SVG/modelo Reidemeister III (01/01/2027)](etapa-editorial-livro-volume-I-016-correspondencia-svg-reidemeister-III-2027-01-01.md) — cruzamentos, sobrepassagens e ordem dos eventos auditados a partir dos caminhos SVG; correção da coordenada B–C After.

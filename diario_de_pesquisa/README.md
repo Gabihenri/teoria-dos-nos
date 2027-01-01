@@ -1408,3 +1408,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa AH.7.580-C15 — arranjo periódico de hiperplanos — 01/01/2027](etapa-583cz3ah7-580-c15-arranjo-hiperplanos-periodico-2027-01-01.md) — arranjo coordenado mais sua imagem afim.
 
 - [Etapa AH.7.581-C15 — vértices exatos do arranjo — 01/01/2027](etapa-583cz3ah7-581-c15-vertices-arranjo-exato-2027-01-01.md) — enumeração exata por eliminação de Gauss sobre ℚ.
+
+- [Etapa AH.7.582-C15 — estratos unidimensionais — 01/01/2027](etapa-583cz3ah7-582-c15-estratos-unidimensionais-2027-01-01.md) — construção por retas de interseção e cortes racionais.

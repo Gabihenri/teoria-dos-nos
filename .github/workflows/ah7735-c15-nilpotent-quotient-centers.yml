@@ -1,0 +1,17 @@
+name: AH.7.735-C15 centers of nilpotent quotients
+on:
+  push:
+    paths:
+      - 'verificadores/ah7735_c15_nilpotent_quotient_centers.py'
+      - '.github/workflows/ah7735-c15-nilpotent-quotient-centers.yml'
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Verify centers of nilpotent quotients
+        run: python verificadores/ah7735_c15_nilpotent_quotient_centers.py

@@ -665,3 +665,5 @@ A prioridade imediata é preparar o Livro, Volume I de Teoria dos Nós. Dossiê 
 - **Reidemeister III, versão relativa à fronteira:** Capítulo 33, seção 33.5; campo suave compacto-suportado em K=[−3/2,3/2]×[−2,2]×[−2,2], fluxo identidade na fronteira e isotopia normal-form no sub-tangle central para |t|≤1/4. Ver [Etapa editorial 015](diario_de_pesquisa/etapa-editorial-livro-volume-I-015-reidemeister-III-suporte-compacto-fronteira-fixa-2027-01-01.md). Correspondência exata com o SVG ainda pendente.
 
 - **TN-V-008 — correspondência geométrica:** [Capítulo 34](docs/pesquisa/34-correspondencia-svg-modelo-reidemeister-III.md). Coordenadas recalculadas diretamente dos caminhos SVG; correção de B–C After para (76360/67,20780/67). A correspondência por isotopia direta com o modelo normal-form ainda não está demonstrada.
+
+- **Volume I — auditoria TN-V-008, etapa 017:** verificador limpo de referência antiga duplicada para B–C After; coordenada preservada em (76360/67, 20780/67); inventário editorial sincronizado em 34 capítulos. A CI deve confirmar a execução final.

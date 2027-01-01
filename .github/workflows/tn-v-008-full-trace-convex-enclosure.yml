@@ -1,0 +1,21 @@
+name: Verify AH.7.877 full-trace convex enclosure
+on:
+  push:
+    branches: [main]
+    paths:
+      - "verificadores/tn_v_008_full_trace_convex_enclosure.py"
+      - ".github/workflows/tn-v-008-full-trace-convex-enclosure.yml"
+      - "diagramas/reidemeister-III.svg"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - run: python -m py_compile verificadores/tn_v_008_full_trace_convex_enclosure.py
+      - run: python verificadores/tn_v_008_full_trace_convex_enclosure.py

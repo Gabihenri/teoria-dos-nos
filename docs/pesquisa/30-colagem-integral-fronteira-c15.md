@@ -1860,3 +1860,7 @@ As 15 árvores geradoras distribuem-se em três perfis de graus globais: (2,2,2,
 ### 30.214 — AH.7.708-C15: diâmetro e centro das árvores geradoras
 
 Nas 15 árvores geradoras do quociente, os diâmetros distribuem-se como 1 árvore de diâmetro 3, 6 de diâmetro 4 e 8 de diâmetro 5. Os centros têm cardinalidade 1 em 6 árvores e cardinalidade 2 em 9. A classificação diâmetro-centro é compatível com a ação do automorfismo de AH.703. CI 53112416491 aprovada. São propriedades métricas do grafo finito.
+
+### 30.215 — AH.7.709-C15: distribuição das distâncias entre pares nas árvores geradoras
+
+Nas 15 árvores geradoras do quociente, os 225 pares não ordenados de vértices produzem o histograma agregado de distâncias: 75 a distância 1, 68 a distância 2, 52 a distância 3, 22 a distância 4 e 8 a distância 5. Os histogramas por árvore dividem-se em três classes, com multiplicidades 8, 6 e 1. A distribuição é equivarante sob o automorfismo de AH.703. CI 53113081738 aprovada. São dados métricos combinatórios do quociente finito.

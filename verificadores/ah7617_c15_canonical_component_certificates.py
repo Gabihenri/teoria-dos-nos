@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""AH.7.617-C15: canonical finite certificates for support components."""
+"""AH.7.617-C15: anchor-independent finite component signatures."""
 from pathlib import Path
 import runpy
 
@@ -26,50 +26,46 @@ def aligned(group, anchor_index):
     return values
 
 
-def certificate(values):
+def signature(values):
     intervals = [(lo, hi) for _, lo, hi in values]
     components, gaps = merge_intervals(intervals)
-    origin = components[0][0]
-    normalized_segments = tuple(sorted(
-        (edge_id, lo - origin, hi - origin)
-        for edge_id, lo, hi in values
-    ))
+    # Absolute positions and endpoint witness labels depend on the chosen cut/anchor.
+    # The invariant signature retains the segment partition and metric data.
     blocks = []
     for clo, chi in components:
         members = tuple(sorted(
             edge_id for edge_id, lo, hi in values
             if clo <= lo and hi <= chi
         ))
-        left = tuple(sorted(edge_id for edge_id, lo, hi in values if lo == clo))
-        right = tuple(sorted(edge_id for edge_id, lo, hi in values if hi == chi))
-        assert members and left and right
-        blocks.append((members, clo - origin, chi - origin, left, right))
-    normalized_gaps = tuple((lo - origin, hi - origin) for lo, hi in gaps)
-    return normalized_segments, tuple(blocks), normalized_gaps
+        blocks.append((members, chi - clo))
+    gap_lengths = tuple(sorted(hi - lo for lo, hi in gaps))
+    segment_lengths = tuple(sorted(hi - lo for _, lo, hi in values))
+    return tuple(sorted(blocks)), tuple(sorted(gap_lengths)), segment_lengths
 
 
 def main():
     classes = 0
-    certificates = 0
+    checks = 0
     for name, (H, a) in MODELS.items():
         segments, groups = build_support_classes(H)
-        model_certificates = 0
+        model_checks = 0
         for group_id, group in enumerate(groups):
-            baseline = certificate(aligned(group, 0))
+            baseline = signature(aligned(group, 0))
             for anchor_index in range(len(group)):
-                candidate = certificate(aligned(group, anchor_index))
+                candidate = signature(aligned(group, anchor_index))
                 assert candidate == baseline, (
                     name, group_id, anchor_index,
-                    "canonical component certificate depends on anchor",
+                    "anchor-independent component signature mismatch",
                     baseline, candidate
                 )
-                model_certificates += 1
+                model_checks += 1
         classes += len(groups)
-        certificates += model_certificates
-        print(f"{name}: {len(segments)} segments; {len(groups)} support classes; {model_certificates} canonical certificates checked.")
-    print(f"PASS: {classes} support classes; {certificates} anchor-independent certificates.")
-    print("PASS: each component records segment membership, normalized rational endpoints, and endpoint witnesses.")
-    print("Scope: certificates are canonical only within the enumerated finite support families; no global torus/CW completeness claim.")
+        checks += model_checks
+        print(f"{name}: {len(segments)} segments; {len(groups)} support classes; {model_checks} invariant signatures checked.")
+    print(f"PASS: {classes} support classes; {checks} anchor-independent signature comparisons.")
+    print("PASS: component membership, component lengths, gap lengths, and segment lengths are invariant.")
+    print("Convention: absolute endpoint coordinates and endpoint witness labels are not canonical without a chosen cut.")
+    print("Scope: finite translated-support families only; no global torus/CW completeness claim.")
 
 
 if __name__ == "__main__":

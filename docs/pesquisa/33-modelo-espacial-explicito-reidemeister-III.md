@@ -71,8 +71,8 @@ O modelo fornece uma realização espacial normal-form do evento de Reidemeister
 3. A correspondência entre o modelo normal-form e os caminhos poligonais do SVG permanece uma tarefa separada.
 4. Este resultado trata somente Reidemeister III. Não prova os movimentos I e II nem resolve a colagem C15 ou \(Wh(C15)\).
 
-## 33.6. Verificação reproduzível
+## 33.7. Verificação reproduzível
 
-O script `verificadores/reidemeister_III_spatial_isotopy.py` usa aritmética racional exata para conferir as abscissas dos três cruzamentos, a inversão da ordem, os três níveis de altura e a ausência de colisão na família. A identidade de isotopia e a inversa são apresentadas simbolicamente acima; o script verifica as consequências algébricas finitas necessárias à auditoria.
+O script `verificadores/reidemeister_III_spatial_isotopy.py` usa aritmética racional exata para conferir as abscissas dos três cruzamentos, a inversão da ordem, os três níveis de altura, as regiões planas das funções de corte e o fluxo exato nos fios centrais. A existência e a fixação da fronteira decorrem da construção do campo suave compacto-suportado. A identidade de isotopia e a inversa são apresentadas simbolicamente acima; o script verifica as consequências algébricas finitas necessárias à auditoria.
 
 Workflow: `.github/workflows/reidemeister-iii-spatial-isotopy.yml` — CI **53179215034**, sucesso.

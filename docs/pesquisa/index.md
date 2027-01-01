@@ -242,3 +242,6 @@ A próxima etapa deve explorar uma pergunta matemática distinta e não apenas r
 
 
 - AH.7.703-C15 — automorfismos do quociente e órbitas (CI aprovada): `30-colagem-integral-fronteira-c15.md`.
+
+
+- AH.7.704-C15 — contagem exata de árvores geradoras do quociente (15; CI aprovada): `30-colagem-integral-fronteira-c15.md`.

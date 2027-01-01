@@ -43,3 +43,5 @@ print("transported-only:",len(vt-vs))
 print("standard-only:",len(vs-vt))
 print("PASS: exact geometric-plane deduplication and rank-four vertex recomputation agree.")
 print("Scope: finite clipped affine arrangements; no topological equivalence claim.")
+
+# AH.658 audit is intentionally exact and treats scalar multiples as one geometric plane.

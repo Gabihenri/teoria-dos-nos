@@ -55,3 +55,14 @@ da AH.802; não são invariantes canônicos.
 O resultado é restrito à reflexão e U_r usados em AH.802.
 Não classifica as demais fibras nem decide a cisão integral.
 Wh(C15) permanece em aberto.
+
+
+## Errata metodológica — AH.824
+
+O coset c+W descrito acima é a interseção dos conjuntos
+de twists que satisfazem apenas SRSR=1. Como AH.824
+encontrou zero levantamentos com R⁴=1 e zero com S²=1
+na fibra fixa, c+W não parametriza seções D8. A
+descrição linear-afim permanece válida para a equação
+isolada SRSR=1; qualquer interpretação como interseção
+de fibras de seções fica retirada. CI 53152377342.

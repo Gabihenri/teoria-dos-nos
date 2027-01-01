@@ -1,30 +1,44 @@
 # AH.7.815-C15 — órbitas de congruência para Γ(2)
 
 **Data:** 2027-01-01  
-**Estado:** verificador e workflow criados; CI pendente.
+**Estado:** homologada por CI dedicada; run 53146329599, job verify, etapa Verify Gamma(2) congruence orbit invariants.
 
-## Objetivo
+## Resultado
 
-Construir invariantes finitos para a ação simultânea de
-Γ(2) sobre os pares (U_r,U_s), reduzindo as matrizes
-módulo 4 e módulo 8.
+A imagem gerada de Γ(2) nos módulos:
+- módulo 4: ordem 8;
+- módulo 8: ordem 64.
 
-## Método
+Em cada modelo M2/M3, k=1, os 1024 levantamentos/seções produzem
+16 pares ordenados distintos de matrizes 2×2. Sob a ação
+da imagem modular de Γ(2), em ambos os módulos aparecem
+exatamente 8 órbitas, cada uma com tamanho 2.
 
-Gerar, em GL(2,Z/nZ), a imagem do subgrupo gerado por
-−I e pelas matrizes elementares E12(2), E21(2), para
-n=4,8. Para cada par integral enumerado em AH.813,
-calcular a órbita finita por conjugação e usar seu
-representante lexicograficamente mínimo como assinatura.
+Distribuição idêntica:
+- M2 mod 4 e mod 8: 16 pares distintos, 8 órbitas, histograma {2:8};
+- M3 mod 4 e mod 8: 16 pares distintos, 8 órbitas, histograma {2:8}.
 
-A redução de uma conjugação integral por Γ(2) é uma
-conjugação pela imagem modular correspondente. Portanto,
-órbitas modulares distintas provam não conjugação integral.
+CI 53146329599 aprovada, incluindo verificação das órbitas
+e tamanhos para os 4096 pares (2048 por módulo).
+
+## Consequência rigorosa
+
+Pares em órbitas modulares distintas não podem ser conjugados
+por Γ(2) integral. Assim, a coleção contém pelo menos
+8 classes de conjugação integral distintas sob Γ(2), em
+cada modelo.
+
+Pares na mesma órbita modular não são necessariamente
+conjugados integralmente: a congruência fornece condição
+necessária, não suficiente. Logo, o número de órbitas
+integrais representadas está entre 8 e 16.
+
+A estabilidade dos resultados entre módulos 4 e 8 não
+prova que níveis superiores não separem mais pares.
 
 ## Limites
 
-Órbitas modulares iguais não provam conjugação integral:
-a redução perde informação. A conclusão depende de a
-imagem gerada representar a imagem completa de Γ(2)
-nos módulos considerados; o verificador documenta a
-geração explícita, mas não classifica as órbitas integrais.
+A análise é restrita aos 16 pares distintos obtidos pela
+busca finita de levantamentos em M2/M3, k=1. Não classifica
+todas as seções nem as órbitas integrais completas de Γ(2),
+não decide a cisão integral e não determina Wh(C15).

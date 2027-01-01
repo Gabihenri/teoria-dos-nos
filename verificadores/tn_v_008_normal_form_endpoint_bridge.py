@@ -138,6 +138,7 @@ def main():
         }[panel]
         for name,path in targets.items():
             assert path[0]==TARGET_MARKS["L_"+name] and path[-1]==TARGET_MARKS["R_"+name]
+            assert all(path[i][0] < path[i+1][0] for i in range(len(path)-1)),(panel,name,"target arc is not x-monotone",path)
             assert all(inside_convex(p, tgt, strict=True) for p in path[1:-1])
         mapped={name:split_map_path(path,src,tgt) for name,path in targets.items()}
         for name,path in mapped.items():

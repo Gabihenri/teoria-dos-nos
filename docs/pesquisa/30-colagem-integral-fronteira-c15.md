@@ -1586,3 +1586,8 @@ A relação de equivalência de suportes de AH.594 é construída sobre o conjun
 ## 30.163. Uniões de intervalos nas classes de suporte (AH.7.596-C15)
 
 Em cada classe de suporte levantado módulo translações inteiras, os intervalos são alinhados a um representante e unidos quando se sobrepõem ou se tocam. Registram-se componentes e lacunas usando aritmética racional exata. O resultado vale para a família finita enumerada, não prova completude das arestas do arranjo no toro. CI pendente.
+
+
+## 30.164. Invariância afim das classes de intervalos (AH.7.597-C15)
+
+A transformação afim é aplicada aos extremos e sua parte linear às direções primitivas. O verificador procura correspondências exatas módulo \(\mathbb Z^4\) na enumeração finita e testa se cada classe de suporte é enviada integralmente a uma classe-alvo, induzindo uma permutação bijetiva. A igualdade das uniões normalizadas de intervalos e a completude CW global não são afirmadas. CI pendente.

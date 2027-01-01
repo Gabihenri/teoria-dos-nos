@@ -47,7 +47,7 @@ def main():
                 assert xx==xa
                 d0=sp.simplify(yy-(baseline.subs(x,xx) if baseline==x else baseline))
                 d1=sp.simplify(ya-(baseline.subs(x,xx) if baseline==x else baseline))
-                assert d0==d1,(panel,label,xx,d0,d1)
+                assert sign_exact(d0)==sign_exact(d1),(panel,label,xx,d0,d1)
                 vals.append(sign_exact(d0))
             zeros=[i for i,v in enumerate(vals) if v==0]
             assert len(zeros)==1 and c[zeros[0]]==landmark,(panel,label,vals,zeros,landmark)

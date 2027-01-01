@@ -616,3 +616,5 @@ Pesquisa C15: AH.7.709 homologada por CI — distribuição das distâncias entr
 Pesquisa C15: AH.7.710 homologada por CI — os 15 pares de vértices das árvores geradoras agrupam-se em nove órbitas sob a involução, e cada órbita apresenta perfil de distância uniforme.
 
 Pesquisa C15: AH.7.711 homologada por CI — índices de Wiener das árvores geradoras: 29 (uma), 31 (seis) e 35 (oito), com média 33.
+
+Pesquisa C15: AH.7.712 homologada por CI — perfis de transmissão dos vértices nas 15 árvores geradoras, compatíveis com a involução de AH.703.

@@ -29,7 +29,7 @@ def main():
   assert len(sections)==1024
   hist={}
   for x,y in sections:
-   A=prev.prev.prev.center_free_matrix(x);B=prev.prev.prev.center_free_matrix(y)
+   A=prev.prev.prev.prev.center_free_matrix(x);B=prev.prev.prev.prev.center_free_matrix(y)
    sig=prev.sig(A,B);dim=4-prev.rank_q(prev.comm_eq_rows(A,B))
    if dim==2:
     assert B==A or B==prev.neg(A)

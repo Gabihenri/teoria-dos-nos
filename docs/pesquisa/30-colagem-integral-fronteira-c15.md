@@ -1960,3 +1960,22 @@ A integridade exige os parâmetros indicados como \(u,v,w,r,s,t\) inteiros, e o 
 sempre par. Portanto não existe \(P\in GL(4,\mathbb Z)\) satisfazendo essas equações: M1 e M2 não são conjugados por uma transformação linear integral que preserve a origem e os levantamentos escolhidos.
 
 O escopo é restrito: não exclui conjugação afim com translação não nula no toro, conjugação M1–M3, nem isomorfismo abstrato dos grupos. A CI dedicada aguarda execução; não declarar homologação. Diário: `diario_de_pesquisa/etapa-583cz3ah7-727-c15-obstrucao-conjugacao-integral-m1-m2-origem-fixa-2027-01-01.md`.
+
+
+### 30.234 — AH.7.728-C15: obstrução à conjugação afim completa M1–M2
+
+A conjugação afim \(F(x)=Px+\beta\) no toro exige \(P\in GL(4,\mathbb Z)\) e, independentemente de \(\beta\), a condição linear \(PH_1=H_2P\). A família inteira completa dos intertwiners é
+\[
+P=\begin{pmatrix}
+2u&2t-2w&0&0\\
+b-s&-q+3c&b&c\\
+A&3w&A+3u&t\\
+s&q&0&0
+\end{pmatrix},
+\quad A,b,c,u,w,t,s,q\in\mathbb Z.
+\]
+Seu determinante é
+\[
+\det P=2(-Ac+bt-3cu)(qu-st+sw),
+\]
+sempre par. Assim, nenhum intertwiner é unimodular e não há conjugação afim entre as ações de toro M1 e M2, mesmo permitindo translação \(\beta\). Isso não classifica isomorfismos abstratos dos grupos nem identifica C15 com esses modelos. CI dedicada pendente. Diário: `diario_de_pesquisa/etapa-583cz3ah7-728-c15-obstrucao-conjugacao-afim-completa-m1-m2-2027-01-01.md`.

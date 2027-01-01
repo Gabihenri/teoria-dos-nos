@@ -1,0 +1,18 @@
+name: AH.7.723-C15 intrinsic maximizer subgraph symmetries
+on:
+  push:
+    branches: [main]
+    paths:
+      - "verificadores/ah7723_c15_max_subgraph_symmetries.py"
+      - ".github/workflows/ah7723-c15-max-subgraph-symmetries.yml"
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify intrinsic subgraph symmetries
+        run: python verificadores/ah7723_c15_max_subgraph_symmetries.py

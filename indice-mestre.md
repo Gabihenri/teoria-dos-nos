@@ -592,3 +592,4 @@
 - **AH.7.785-C15** — ker(D₈ *_V₄ D₈ → S₄) ≅ ℤ por Bass–Serre e característica de Euler; cisão equivale a anular a imagem do gerador; CI pendente.
 - **AH.7.786-C15** — grafo quociente de Bass–Serre é um ciclo de seis arestas; Betti₁=1; gerador do núcleo corresponde ao ciclo; CI pendente.
 - **AH.7.787-C15** — árvore geradora com 5 arestas identifica uma única corda, geradora do núcleo cíclico; CI pendente.
+- **AH.7.788-C15** — gerador explícito do núcleo: (ba)³, a=(2 3)∈A\V₄, b=(1 2)∈B\V₄; CI pendente.

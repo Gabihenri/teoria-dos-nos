@@ -173,10 +173,6 @@ The final word count, page count, number of black-and-white figures, number of c
 
 The Springer form asks the author to describe the originality status of the work. The present corpus is not wholly unpublished: research chapters and diagrams are already publicly available in the GitHub repository and project site under the repository's declared CC BY 4.0 licence for text, diagrams, and tables, unless otherwise noted. The proposed book would require substantial editorial restructuring, mathematical review, expansion, and English-language preparation. This public availability and licence must be disclosed to the publisher before submission. The author must clarify which rights remain available and whether the proposed revised book can be accepted under the publisher's contract. No exclusive rights are offered in this draft.
 
-## 15. Rights and prior public availability
-
-The repository currently states that text, diagrams, and tables are licensed CC BY 4.0 unless otherwise noted. The material is publicly accessible through GitHub and a research website. This must be disclosed to the publisher before any proposal or manuscript is submitted. The author must clarify whether the book will be a substantially revised and expanded work, which third-party content is included, and what rights remain available. No exclusive rights are offered in this draft.
-
 ## 16. Open access
 
 The author is interested in open access if the publisher offers a compatible route and the required funding and rights conditions can be met. Springer Nature states that OA books involve a book processing charge (BPC); costs and funding must be checked with the editor. The publisher's contract, not this proposal, will determine the actual licence and rights.

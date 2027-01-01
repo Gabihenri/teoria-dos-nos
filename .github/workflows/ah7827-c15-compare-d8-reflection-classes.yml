@@ -1,0 +1,18 @@
+name: AH.7.827-C15 compare D8 reflection classes
+on:
+  push:
+    paths:
+      - 'verificadores/ah7827_c15_compare_d8_reflection_classes.py'
+      - 'diario_de_pesquisa/etapa-583cz3ah7-827-c15-classes-reflexao-testemunhas-d8-2027-01-01.md'
+      - '.github/workflows/ah7827-c15-compare-d8-reflection-classes.yml'
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Verify D8 reflection class comparison
+        run: python verificadores/ah7827_c15_compare_d8_reflection_classes.py

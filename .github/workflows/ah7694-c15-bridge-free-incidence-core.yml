@@ -1,0 +1,22 @@
+name: AH.7.694-C15 bridge-free incidence core
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'verificadores/ah7694_c15_bridge_free_incidence_core.py'
+      - 'verificadores/ah7676_c15_independent_cramer_adjacency_audit.py'
+      - 'verificadores/ah7658_c15_geometric_hyperplane_dedup_audit.py'
+      - '.github/workflows/ah7694-c15-bridge-free-incidence-core.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Verify bridge-free incidence core
+        run: python verificadores/ah7694_c15_bridge_free_incidence_core.py

@@ -181,3 +181,12 @@ Nos dois painéis, SVG e forma normal corrigida têm os mesmos sinais:
 A auditoria dos caminhos poligonais testa os germes de entrada e saída nos cruzamentos que caem em vértices e exige que o sinal seja não nulo e independente da escolha do segmento incidente. A hierarquia de alturas também coincide: A>B>C. CI AH.869 (`53200252729`): **success**.
 
 Com AH.859 (ordem dos eventos e sobrepassagem) e AH.868 (ordem durante todo o movimento da forma normal corrigida), a AH.869 estabelece concordância combinatória orientada dos dois diagramas extremos. **Não** constrói uma conjugação ambiente ponto a ponto nem uma isotopia entre o SVG e a família corrigida. A ponte geométrica continua sendo uma questão separada.
+
+
+## 33.15. AH.870 — assinatura orientada consolidada dos diagramas extremos
+
+A AH.870 reúne em um único verificador os dados exatos de ordem dos cruzamentos, sinais orientados e hierarquia de alturas para os dois painéis. No Before, a ordem ao longo dos fios é A: AB–AC, B: AB–BC, C: BC–AC; no After, A: AC–AB, B: BC–AB, C: AC–BC. Os sinais dos pares AB, AC e BC são, em ambos os painéis, respectivamente (+1,-1,-1). A ordem dos eventos se inverte em cada fio.
+
+A CI AH.870 (`53200482435`) passou. O verificador reexecuta as comparações exatas do SVG transportado ao disco comum com a forma normal corrigida, em vez de apenas copiar os resultados das etapas anteriores.
+
+**Escopo:** assinatura combinatória orientada dos diagramas extremos. Não afirma homeomorfismo planar que preserve os cruzamentos rotulados, nem conjugação ambiente ponto a ponto. A isotopia ambiente relativa aos seis extremos da candidata PL explícita continua sendo o resultado independente da AH.858.

@@ -1,0 +1,18 @@
+name: AH.7.717-C15 edge-vertex geodesic load identity
+on:
+  push:
+    branches: [main]
+    paths:
+      - "verificadores/ah7717_c15_edge_vertex_load_identity.py"
+      - ".github/workflows/ah7717-c15-edge-vertex-load-identity.yml"
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify edge-vertex load identity
+        run: python verificadores/ah7717_c15_edge_vertex_load_identity.py

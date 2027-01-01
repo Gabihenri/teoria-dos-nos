@@ -138,3 +138,8 @@ No painel Before, os nós-alvo ao longo de A, B e C são, respectivamente, ((-1/
 CI AH.863 (`53198033894`): **success**. As seis reparametrizações PL foram verificadas com aritmética racional exata. Assim, cada arco individual tem uma parametrização crescente compatível com os extremos e eventos rotulados da forma normal.
 
 **Limite:** as reparametrizações são construídas separadamente para cada arco e para cada painel. Não fornecem um único homeomorfismo planar que transporte os três fios simultaneamente, nem uma conjugação ambiente ponto a ponto entre as realizações. A obstrução global da AH.861 permanece.
+
+
+## 33.11. Retificação de fronteira — AH.866
+
+A transformação (F_t(x,y,z)=(x,y+t z(z-1)/2,z)) fixa A e B, mas, na versão compacta (x\in[-1/2,1/2]), desloca os dois extremos de C por ((0,t,0)). CI AH.866 (`53198725567`) confirma essa conta exatamente. Assim, a transformação fornece isotopia ambiente da configuração não marcada, mas **não** uma isotopia relativa aos seis extremos marcados. Uma correção de fronteira adicional seria necessária para obter essa conclusão no modelo compacto. A isotopia relativa aos extremos da AH.858 pertence à candidata PL específica e permanece logicamente separada.

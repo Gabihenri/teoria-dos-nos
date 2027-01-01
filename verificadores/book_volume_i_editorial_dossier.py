@@ -1,0 +1,60 @@
+#!/usr/bin/env python3
+"""Structural checks for the Volume I editorial dossier."""
+from pathlib import Path
+import re
+
+ROOT = Path(__file__).resolve().parents[1]
+BOOK = ROOT / "docs" / "livro-volume-I"
+required = [
+    "index.md", "proposal-en.md", "chapter-map-pt.md",
+    "submission-checklist.md", "visual-inventory.md",
+    "manuscript-standard.md", "author-decisions.md",
+]
+for name in required:
+    p = BOOK / name
+    assert p.is_file() and p.stat().st_size > 500, f"missing/empty editorial file: {p}"
+
+chapter_docs = sorted((ROOT / "docs" / "pesquisa").glob("[0-9][0-9]-*.md"))
+assert len(chapter_docs) == 32, f"expected 32 existing numbered chapter docs, found {len(chapter_docs)}"
+for n in range(1, 33):
+    assert any(p.name.startswith(f"{n:02d}-") for p in chapter_docs), f"missing chapter {n:02d}"
+
+chapter_map = (BOOK / "chapter-map-pt.md").read_text(encoding="utf-8")
+rows = {int(x) for x in re.findall(r"^\|\s*(\d{1,2})\s*\|", chapter_map, flags=re.M)}
+assert rows == set(range(1, 44)), f"chapter map must explicitly cover 1–43; got {sorted(rows)}"
+proposal = (BOOK / "proposal-en.md").read_text(encoding="utf-8")
+for n in range(1, 44):
+    assert re.search(rf"(?m)^{n}\.\s+\*\*", proposal), f"proposal synopsis missing chapter {n}"
+assert "not yet written" in proposal.lower(), "planned chapters must be labelled as not written"
+
+visuals = (BOOK / "visual-inventory.md").read_text(encoding="utf-8")
+for path in [
+    "diagramas/reidemeister-moves.svg",
+    "diagramas/unknot-reidemeister-I.svg",
+    "diagramas/hopf-link.svg",
+    "diagramas/hopf-group-comparison.svg",
+    "figuras/base-meridiana-esfera-puncturada.svg",
+]:
+    p = ROOT / path
+    assert p.is_file(), f"visual asset missing: {path}"
+    svg = p.read_text(encoding="utf-8")
+    assert "<svg" in svg and "<title" in svg and "<desc" in svg, f"SVG accessibility metadata incomplete: {path}"
+
+index = (BOOK / "index.md").read_text(encoding="utf-8")
+assert "Wh(C15)" in index and "em aberto" in index.lower()
+assert "Não enviada" in index
+mkdocs = (ROOT / "mkdocs.yml").read_text(encoding="utf-8")
+assert "Livro — Volume I:" in mkdocs and "livro-volume-I/index.md" in mkdocs
+pages = (ROOT / ".github" / "workflows" / "pages.yml").read_text(encoding="utf-8")
+assert "site/livro-volume-I/index.html" in pages
+assert "site/livro-volume-I/proposal-en/index.html" in pages
+readme = (ROOT / "README.md").read_text(encoding="utf-8")
+assert "docs/livro-volume-I/index.md" in readme
+master = (ROOT / "indice-mestre.md").read_text(encoding="utf-8")
+assert "Frente editorial prioritária — Livro, Volume I" in master
+
+print("PASS: 7 editorial dossier files exist and are non-empty.")
+print("PASS: 32 current chapter documents verified; chapter map and proposal cover 1–43.")
+print("PASS: 5 known SVG assets exist and contain title/description metadata.")
+print("PASS: MkDocs navigation, Pages deployment checks, README and master index include the book dossier.")
+print("LIMIT: checks are structural only; they do not validate mathematical correctness, translation quality, publisher acceptance, rights clearance or external peer review.")

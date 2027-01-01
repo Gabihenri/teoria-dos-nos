@@ -2522,3 +2522,22 @@ que também contém automorfismos centrais triviais no quociente.
 
 Verificador: `verificadores/ah7751_c15_liftable_pairing_isometries.py`.
 Diário: `diario_de_pesquisa/etapa-583cz3ah7-751-c15-isometrias-levantaveis-normalizador-2027-01-01.md`.
+
+### 30.257 — AH.7.752-C15: núcleo da ação de automorfismos
+
+O núcleo de \(\operatorname{Aut}(N_v)\to\operatorname{Isom}(\beta)\)
+age trivialmente em \(V=N_v/Z(N_v)\) e em \(T=[N_v,N_v]\).
+Na decomposição \(Z/2Z=T\oplus\mathbb F_2^2\), a ação central
+tem forma \(C(t,f)=(t+Ff,Uf)\), com \(U\in GL(2,\mathbb Z)\)
+e \(F\in M_2(\mathbb F_2)\). A compatibilidade exige fixar as
+três classes de quadrados: \(Uf_i=f_i\), \(Ff_i=0\), onde
+\(f_i\) é a componente livre de \(q(e_i)\).
+
+A enumeração exata módulo 2 fornece imagem residual de ordem 8
+para M1 em todo \(k\), e para M2/M3 quando \(k\ge2\).
+Para M2/M3 em \(k=1\), a imagem residual é trivial, pois duas
+componentes livres independentes obrigam \(U=I\) e \(F=0\).
+O núcleo integral é infinito em todos os casos, contendo \(\Gamma(2)\).
+
+Verificador: `verificadores/ah7752_c15_automorphism_kernel.py`.
+Diário: `diario_de_pesquisa/etapa-583cz3ah7-752-c15-nucleo-automorfismos-2027-01-01.md`.

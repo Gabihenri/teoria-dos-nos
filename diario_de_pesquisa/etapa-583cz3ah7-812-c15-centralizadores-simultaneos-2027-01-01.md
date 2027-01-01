@@ -1,32 +1,43 @@
 # AH.7.812-C15 — centralizadores simultâneos no centro livre
 
 **Data:** 2027-01-01  
-**Estado:** verificador e workflow criados; CI pendente.
+**Estado:** homologada por CI dedicada; run 53144866335, job verify, etapa Verify simultaneous centralizers.
 
-## Objetivo
+## Resultado
 
-Para cada par (U_r,U_s) das seções D8 enumeradas em
-M2/M3, k=1, determinar a dimensão sobre Q do espaço
+Para M2 e M3, k=1, as 1024 seções enumeradas produzem
+as mesmas três classes de assinatura conjunta da AH.810.
+A dimensão sobre Q do centralizador simultâneo
 \[
-\{X\in M_2(\mathbb Q):XU_r=U_rX,\ XU_s=U_sX\}.
+\mathcal C(U_r,U_s)=\{X\in M_2(\mathbb Q):XU_r=U_rX,\ XU_s=U_sX\}
 \]
-Também contar os centralizadores simultâneos dentro dos
-20 elementos de Γ(2) amostrados anteriormente.
+distribui-se assim:
+- assinatura 1: dimensão 2, 256 seções;
+- assinatura 2: dimensão 2, 256 seções;
+- assinatura 3: dimensão 1, 512 seções.
 
-## Método
+Entre os 20 conjugadores de Γ(2) amostrados, exatamente
+dois centralizam simultaneamente cada par: I e −I. Isso
+foi verificado para todas as 1024 seções em cada modelo.
 
-Montar as oito equações lineares sobre Q em quatro
-incógnitas, calcular o posto exato por eliminação racional
-e obter a dimensão do espaço centralizador. Em paralelo,
-testar por conjugação direta cada um dos 20 U₀.
+CI 53144866335: sucesso; posto racional exato e testes
+de conjugação foram executados para M2 e M3.
 
-Se a dimensão for 1, o centralizador racional consiste
-nos escalares; os elementos unimodulares integrais são
-exatamente ±I, que pertencem a Γ(2). Dimensão maior que
-1 exige análise diofantina adicional.
+## Consequência
+
+Na terceira assinatura, o centralizador racional é apenas
+o espaço dos escalares; portanto o centralizador em
+GL(2,Z) é exatamente {±I}. Nas duas primeiras assinaturas,
+a dimensão racional 2 mostra a existência de uma álgebra
+comutante não escalar, e o centralizador integral completo
+exige análise diofantina adicional.
 
 ## Limites
 
-A dimensão racional não classifica sozinha o centralizador
-integral nos casos de dimensão maior que 1. A contagem
-de Γ(2) é apenas para os 20 elementos amostrados.
+A contagem de dois elementos refere-se somente aos 20
+conjugadores amostrados. Para dimensão racional 2, não
+se conclui que o centralizador integral seja {±I}; é
+necessário resolver as unidades da ordem quadrática
+associada e intersectá-las com Γ(2). A busca de seções
+continua delimitada; não há decisão sobre cisão integral
+nem sobre Wh(C15).

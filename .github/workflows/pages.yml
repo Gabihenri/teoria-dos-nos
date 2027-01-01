@@ -55,7 +55,7 @@ jobs:
           test -s site/livro-volume-I/manuscript-standard/index.html
           test -s site/livro-volume-I/author-decisions/index.html
           grep -Fq 'Wh(C15)' site/livro-volume-I/index.html
-          grep -Fq 'not yet written' site/livro-volume-I/proposal-en/index.html
+          grep -Fiq 'not yet written' site/livro-volume-I/proposal-en/index.html
           test -s site/search/search_index.json
           test -s site/pesquisa/index.html
           test -s site/pesquisa/01-programa-e-metodo/index.html

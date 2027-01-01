@@ -730,3 +730,5 @@ A imagem da ação em C₀/Γ(2) é S₃ nos casos não triviais dos modelos cod
 ### AH.7.763-C15 — núcleo V₄ da ação residual
 
 Nos casos não triviais, a ação em C₀/Γ(2) tem núcleo V₄ e imagem S₃, com verificação CI aprovada (run 53127275346). Isso não determina a ação no subgrupo infinito Γ(2). Ver capítulo 30, seção 30.268.
+
+- AH.7.766-C15: centralizador da ação residual de S₃ em GL(R) — resultado algébrico previsto trivial; CI em verificação.

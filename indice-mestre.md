@@ -155,7 +155,7 @@
 
 - [Etapa AH.7.510-C15 — relações de Adem e operações de Steenrod — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-510-c15-adem-relations-2026-12-31.md) — \(Sq^1Sq^1=0\), \(Sq^3=0\) e redução das operações possíveis a \(Sq^1\).
 
-- [Etapa AH.7.511-C15 — redução módulo dois do produto integral — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-511-c15-reduce-integral-cup-mod2-2026-12-31.md) — coordenadas de \(\bar x_1\smile\bar x_2\) nos três modelos.
+- [Etapa AH.7.511-C15 — redução módulo dois do produto integral — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-511-c15-reduce-integral-cup-mod2-2026-12-31.md) — corrigida em AH.568: a redução é não nula apenas em M1 e zero em M2/M3.
 
 - [Etapa AH.7.512-C15 — quadrados das classes adicionais de grau um — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-512-c15-extra-h1-squares-2026-12-31.md) — injetividade do mapa de quadrados no quociente por classes integrais.
 

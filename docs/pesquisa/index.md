@@ -236,3 +236,6 @@ A próxima etapa deve explorar uma pergunta matemática distinta e não apenas r
 
 - [AH.7.701-C15 — classes de gêmeos verdadeiros](../diario_de_pesquisa/etapa-583cz3ah7-701-c15-classes-gemeos-verdadeiros-2027-01-01.md) — três classes de tamanhos 4, 5 e 6, com vizinhanças distintas.
 - [Capítulo 30, seção 30.207](30-colagem-integral-fronteira-c15.md) — resultados e limites.
+
+
+- AH.7.702-C15 — quociente pelas classes de gêmeos verdadeiros (CI aprovada; 6 vértices, 7 arestas): `30-colagem-integral-fronteira-c15.md`.

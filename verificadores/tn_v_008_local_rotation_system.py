@@ -31,7 +31,9 @@ def cyclic_germs(path, other_path):
             hit=m.cross(p,q,r,s)
             if hit is not None:
                 point,u,v=hit
-                rays.extend((d,(-d[0],-d[1])))
+                if u==0: rays.append(d)
+                elif u==1: rays.append((-d[0],-d[1]))
+                else: rays.extend((d,(-d[0],-d[1])))
     unique=[]
     for v in rays:
         if v not in unique: unique.append(v)

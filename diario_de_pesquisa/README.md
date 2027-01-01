@@ -1498,3 +1498,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa editorial 017 — auditoria de consistência do TN-V-008 (01/01/2027)](etapa-editorial-livro-volume-I-017-auditoria-consistencia-tn-v-008-2027-01-01.md) — removida referência duplicada à coordenada antiga B–C After; inventário editorial sincronizado em 34 capítulos.
 
 - [Etapa editorial 018 — restauração da prova compactamente suportada de Reidemeister III (01/01/2027)](etapa-editorial-livro-volume-I-018-restauracao-prova-suporte-compacto-rIII-2027-01-01.md) — correção da seção 33.5 e explicitação da pendência de correspondência direta com TN-V-008.
+
+- [Retomada editorial 019 — reconciliação do Volume I e capítulo 30 (01/01/2027)](etapa-editorial-retomada-ciclo-019-reconciliacao-capitulo30-inventario-2027-01-01.md) — inventário 01–34/35–43, limpeza da tabela e reconciliação AH.745/30.43/30.301–302.

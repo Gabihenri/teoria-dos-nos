@@ -1,0 +1,20 @@
+name: Verify AH.7.581-C15 exact arrangement vertices
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'verificadores/ah7581_c15_arrangement_vertices.py'
+      - '.github/workflows/ah7581-c15-arrangement-vertices.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  vertices:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Enumerate exact rational vertices
+        run: python verificadores/ah7581_c15_arrangement_vertices.py

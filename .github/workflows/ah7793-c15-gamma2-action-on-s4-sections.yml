@@ -1,0 +1,18 @@
+name: AH.7.793-C15 Gamma2 action on S4 sections
+on:
+  push:
+    paths:
+      - 'verificadores/ah7793_c15_gamma2_trivial_action_on_sections.py'
+      - 'diario_de_pesquisa/etapa-583cz3ah7-793-c15-acao-gamma2-orbitas-secoes-s4-2027-01-01.md'
+      - '.github/workflows/ah7793-c15-gamma2-action-on-s4-sections.yml'
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Verify Gamma(2) action on section H-orbits
+        run: python verificadores/ah7793_c15_gamma2_trivial_action_on_sections.py

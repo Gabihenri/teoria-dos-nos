@@ -68,4 +68,4 @@ O modelo normal-form e a isotopia ambiente do Capítulo 33 permanecem válidos e
 
 Verificador: `verificadores/tn_v_008_endpoint_interpolation_audit.py`. Ele lê o SVG, calcula as seis interseções com frações exatas, confere as ordens dos extremos e calcula os postos do sistema de alinhamento afim.
 
-A homologação desta etapa depende da CI dedicada. A CI automatizada verifica os certificados aritméticos e a integridade dos dados; não substitui a construção matemática ainda ausente da interpolação PL relativa aos extremos.
+A CI dedicada 53189842166 concluiu com sucesso, homologando computacionalmente os certificados aritméticos e a integridade dos dados. Essa aprovação não homologa uma interpolação PL: a construção matemática relativa aos extremos ainda está ausente.

@@ -1454,3 +1454,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa AH.7.603-C15 — invariância sob translações inteiras dos levantamentos — 01/01/2027](etapa-583cz3ah7-603-c15-invariancia-translacoes-levantamento-2027-01-01.md) — teste exato de translações inteiras arbitradas.
 
 - [Etapa AH.7.604-C15 — reversão de orientação e normalização do levantamento — 01/01/2027](etapa-583cz3ah7-604-c15-reversao-orientacao-normalizacao-levantamento-2027-01-01.md) — auditoria racional da orientação e translação.
+
+- [Etapa AH.7.605-C15 — compatibilidade da equivalência de suportes com reversão — 01/01/2027](etapa-583cz3ah7-605-c15-equivalencia-suportes-reversao-orientacao-2027-01-01.md) — invariância da relação sob reversão dos segmentos.

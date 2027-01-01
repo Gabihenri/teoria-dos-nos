@@ -900,3 +900,8 @@ Isso gera uma coleção de seis fórmulas em M1 e quatro em M2/M3. A etapa ainda
 ## 01/01/2027 — O que a UCT já determina sobre o Bockstein
 
 A AH.573 separa duas perguntas que não devem ser confundidas. A primeira é dimensional: quantas direções da cohomologia módulo dois sobrevivem ao Bockstein? A sequência exata responde sem ambiguidade: o núcleo tem dimensões 4, 3 e 3; a imagem, 2, 1 e 1. A segunda é coordenada: quais combinações concretas dos cociclos da base AH.567 realizam essas direções? Essa segunda pergunta ainda exige cálculo em nível de cadeias. O resultado dimensional orienta a busca, mas não a encerra.
+
+
+## 01/01/2027 — O Bockstein visto por \(Sq^1\)
+
+A etapa AH.574 oferece uma mudança de linguagem sem mudar o conteúdo: para localizar o núcleo do Bockstein integral, basta localizar o núcleo de \(Sq^1\), porque a redução do Bockstein é exatamente essa operação e a torção integral de grau três tem apenas ordem dois. Ainda não sabemos as coordenadas da matriz de \(Sq^1\) na base escolhida. A pesquisa ganhou uma equivalência precisa, não uma base que ainda não foi calculada.

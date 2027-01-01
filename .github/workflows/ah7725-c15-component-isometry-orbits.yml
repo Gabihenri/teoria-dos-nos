@@ -1,4 +1,4 @@
-name: AH.7.725-C15 component invariants and cube-isometry images
+name: AH.7.725-C15 component invariants and cube-isometry images (corrected verifier)
 on:
   push:
     branches: [main]

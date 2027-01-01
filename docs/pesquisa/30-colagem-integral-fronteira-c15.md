@@ -3869,3 +3869,27 @@ admissível, não decide a cisão integral e não estabelece
 equivalência topológica. Wh(C15) permanece em aberto.
 
 Diário: diario_de_pesquisa/etapa-583cz3ah7-806-c15-acao-admissivel-torcoes-hom-v-t-2027-01-01.md.
+
+### 30.312 — AH.7.807-C15: ação de C0 sobre o módulo de twists
+
+Para os modelos M1–M3 e k=1,…,8, a CI reconstruiu
+C0 mod 2. Quando dim W=1, o resíduo tem 8 elementos;
+quando dim W=2, é trivial. Em todos os 24 casos, os
+64 elementos de H=Hom(V,T)≅F₂⁶ ficam fixos, pois C0
+age identicamente em V e T:
+\[
+(c\cdot\phi)(v)=c_T\phi(c_V^{-1}v)=\phi(v).
+\]
+CI: run 53142937358 concluído com sucesso.
+
+Assim, C0 não introduz novas transformações lineares no
+módulo de twists H. A obstrução da AH.806 para a ação
+natural em H não é removida pela componente C0 do núcleo.
+
+**Limite:** isso não calcula a conjugação de C0 sobre
+levantamentos escolhidos de elementos do quociente G nem
+sobre seções completas. A cisão integral permanece sem
+decisão; não há conclusão topológica sobre a colagem
+original e Wh(C15) continua em aberto.
+
+Diário: diario_de_pesquisa/etapa-583cz3ah7-807-c15-acao-c0-trivial-torcoes-2027-01-01.md.

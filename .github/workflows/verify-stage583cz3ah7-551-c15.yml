@@ -1,4 +1,4 @@
-name: Execute AH.7.551-C15 mod-2 equivalence obstruction
+name: Run AH.7.551-C15 mod-2 equivalence obstruction
 on:
   push:
     branches: [main]

@@ -1,60 +1,59 @@
 # AH.7.828-C15 — transporte da seção D8 para a reflexão AH.802
 
 **Data:** 2027-01-01  
-**Estado:** verificador e workflow criados; CI pendente.
-
-## Objetivo
-
-A AH.827 mostrou que X_good, da testemunha AH.825,
-e X_bad, da fibra AH.802, são conjugados por
-G∈Γ(2). Esta etapa transporta as aplicações integrais
-R,S completas pela automorfia residual correspondente.
+**Estado:** homologada por CI dedicada; run 53154462262, job 164600825303, etapa Verify transported D8 section.
 
 ## Construção
 
-Para M2/M3, k=1, a AH.754 identifica C₀=Γ(2)
-(com bloco torsional B=I e shear F=0). Use
+A AH.827 provou que a reflexão bem-sucedida AH.825 e
+a reflexão da fibra malsucedida AH.802 são conjugadas
+por G∈Γ(2), com
 \[
 G=\begin{pmatrix}-3&-2\\2&1\end{pmatrix},\quad
 G^{-1}=\begin{pmatrix}1&2\\-2&-3\end{pmatrix}.
 \]
-A automorfia integral C do normalizador é construída
-com A=I₃, B=I₂, F=0 e bloco livre G. Conjugamos
-os levantamentos AH.825 por C.
+Para transportar a seção bem-sucedida à reflexão X_bad,
+conjugamos os levantamentos pelo automorfismo residual
+cujo bloco livre é G⁻¹, não G. A automorfia integral é
+construída com A=I₃, B=I₂ e F=0; sua inversa foi construída
+explicitamente e verificada nos geradores.
 
-Os blocos livres resultantes são
+Os blocos livres transportados são
 \[
-U'_r=G U_rG^{-1}
-=\begin{pmatrix}-7&-10\\5&7\end{pmatrix},
-\quad
-U'_s=G U_sG^{-1}
-=\begin{pmatrix}5&8\\-3&-5\end{pmatrix}.
+U'_r=G^{-1}U_rG
+=\begin{pmatrix}-3&-2\\5&3\end{pmatrix},\quad
+U'_s=G^{-1}U_sG
+=\begin{pmatrix}1&0\\-3&-1\end{pmatrix}.
 \]
-Eles satisfazem
+Ambos reduzem à mesma classe T módulo 2 e
 \[
-U'_s(U'_r)^{-1}=X_{\rm bad}
-=\begin{pmatrix}3&2\\-4&-3\end{pmatrix}.
+U'_s(U'_r)^{-1}
+=\begin{pmatrix}3&2\\-4&-3\end{pmatrix}
+=X_{\rm bad}.
 \]
-As reduções de U'_r,U'_s são a classe T original.
 
 ## Verificação
 
-O verificador constrói C e sua inversa como aplicações
-integrais no grupo auxiliar, conjuga os levantamentos
-completos e testa exatamente
+Para M2 e M3, k=1, as aplicações integrais conjugadas
+satisfazem exatamente
 \[
 (R')^4=(S')^2=S'R'S'R'=1.
 \]
+A CI 53154462262 aprovou o verificador; job 164600825303,
+etapa Verify transported D8 section.
 
-## Consequência e limite
+## Consequência
 
-A fibra de AH.802 não falha por causa de X_bad isoladamente:
-ela falha para a escolha fixa U_r=T. Existe uma seção
-com a mesma reflexão X_bad quando U_r é substituído por
-U'_r acima. Isso fecha a distinção entre obstrução de
-reflexão e obstrução da escolha de levantamento.
+A reflexão X_bad da AH.802 admite uma seção D8 completa
+quando U_r é escolhido como U'_r acima. Portanto, a fibra
+de AH.802 falha especificamente para U_r=T; a falha não
+é uma obstrução associada à classe de conjugação da reflexão.
 
-Não classifica todas as escolhas de U_r, não classifica
-todas as seções D8 e não identifica os modelos auxiliares
-com a colagem topológica original C15. Wh(C15) permanece
-em aberto.
+## Limites
+
+Não foi construída uma seção com o bloco fixo U_r=T da
+AH.802. Não se classificam todas as escolhas de U_r nem
+todas as seções integrais D8. O resultado permanece nos
+modelos auxiliares M2/M3, k=1, e não identifica esses
+modelos com a colagem topológica original C15 nem determina
+Wh(C15).

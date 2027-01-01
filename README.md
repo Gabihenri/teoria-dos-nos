@@ -683,3 +683,6 @@ Pesquisa C15 — AH.7.735: centros dos quocientes nilpotentes \(Q_k=\Gamma/2^kD\
 
 
 Pesquisa C15 — AH.7.736: fórmulas explícitas para os centralizadores dos elementos dos quocientes nilpotentes M1–M3.
+
+
+Pesquisa C15 — AH.7.737: classes de conjugação dos elementos dos quocientes nilpotentes M1–M3.

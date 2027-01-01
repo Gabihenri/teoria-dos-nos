@@ -16,7 +16,7 @@ for name in required:
     assert p.is_file() and p.stat().st_size > 500, f"missing/empty editorial file: {p}"
 
 chapter_docs = sorted((ROOT / "docs" / "pesquisa").glob("[0-9][0-9]-*.md"))
-assert len(chapter_docs) == 32, f"expected 32 existing numbered chapter docs, found {len(chapter_docs)}"
+assert len(chapter_docs) == 33, f"expected 33 existing numbered chapter docs, found {len(chapter_docs)}"
 for n in range(1, 33):
     assert any(p.name.startswith(f"{n:02d}-") for p in chapter_docs), f"missing chapter {n:02d}"
 

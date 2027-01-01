@@ -876,3 +876,6 @@ Nos casos não triviais, a ação em C₀/Γ(2) tem núcleo V₄ e imagem S₃, 
 
 
 **AH.7.848 — CI aprovada (`53194447272`):** homeomorfismo PL explícito da fronteira do retângulo, estendido por triangulação em leque, alinhando os seis extremos marcados. O certificado não constrói a isotopia dos fios internos.
+
+
+**AH.7.849 — CI aprovada (`53194618353`):** auditoria de auto-interseções da candidata PL linear. Foram examinados 169 pares de segmentos não adjacentes, com 34 intervalos de eventos e 67 amostras racionais sem auto-interseção própria. Os instantes algébricos críticos ainda não estão classificados; não é certificado de isotopia.

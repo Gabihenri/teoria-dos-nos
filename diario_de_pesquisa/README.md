@@ -1337,3 +1337,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [AH.7.543-C15 — redução exata do estabilizador da seção](etapa-583cz3ah7-543-c15-reducao-exata-estabilizador-secao-2026-12-31.md) — centralidade e condição central reduzidas aos quatro resíduos da rede.
 
 - [AH.7.544-C15 — subgrupos do estabilizador](etapa-583cz3ah7-544-c15-subgrupos-estabilizador-levantamentos-2026-12-31.md) — estrutura algébrica e distinção entre estabilização e transporte.
+
+- [AH.7.545-C15 — transporte do estabilizador](etapa-583cz3ah7-545-c15-transporte-estabilizador-mudanca-levantamento-2026-12-31.md) — transporte por mudanças de levantamento dos geradores internos.

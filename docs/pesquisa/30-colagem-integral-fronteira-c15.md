@@ -1271,3 +1271,10 @@ Detalhes: [AH.7.555-C15](../../diario_de_pesquisa/etapa-583cz3ah7-555-c15-covari
 A base M3 anteriormente usada, \((-2,0,3,0),(-1,-3,0,3)\), tinha gcd dos menores máximos igual a 3 e, portanto, gerava sub-reticulado de índice 3. A base integral saturada corrigida é \((2,0,-3,0),(1,-1,-2,1)\), que é exatamente a imagem da base de M2 por \(P\). AH.542 e AH.544 foram atualizadas; as auditorias dependentes precisam ser reexecutadas. Também foi corrigida em AH.553 a comparação de expoentes para usar \(P^{-1}H_3e_i\).
 
 Detalhes: [AH.7.556-C15](../../diario_de_pesquisa/etapa-583cz3ah7-556-c15-correcao-base-integral-m3-transporte-estabilizador-2026-12-31.md).
+
+
+## 30.124 — AH.7.557-C15: recomputação dos estabilizadores
+
+As frequências anteriores de M3 não devem ser reutilizadas porque a base usada era um sub-reticulado de índice 3. AH.557 enumera novamente as tuplas de relações admissíveis e os subgrupos de resíduos em \(\mathbb F_2^2\), usando a base saturada corrigida. Os novos valores serão incorporados após aprovação da CI.
+
+Detalhes: [AH.7.557-C15](../../diario_de_pesquisa/etapa-583cz3ah7-557-c15-recomputacao-estabilizadores-base-saturada-m3-2026-12-31.md).

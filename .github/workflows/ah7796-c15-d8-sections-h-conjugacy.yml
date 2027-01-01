@@ -1,0 +1,18 @@
+name: AH.7.796-C15 D8 sections and H conjugacy
+on:
+  push:
+    paths:
+      - 'verificadores/ah7796_c15_d8_sections_h_conjugacy.py'
+      - 'diario_de_pesquisa/etapa-583cz3ah7-796-c15-secoes-d8-conjugacao-h-2027-01-01.md'
+      - '.github/workflows/ah7796-c15-d8-sections-h-conjugacy.yml'
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Verify D8 sections and H conjugacy
+        run: python verificadores/ah7796_c15_d8_sections_h_conjugacy.py

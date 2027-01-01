@@ -1,0 +1,18 @@
+name: AH.7.804-C15 common affine twist intersection
+on:
+  push:
+    paths:
+      - 'verificadores/ah7804_c15_common_affine_twist_intersection.py'
+      - 'diario_de_pesquisa/etapa-583cz3ah7-804-c15-intersecao-afim-comum-torcoes-m2-m3-2027-01-01.md'
+      - '.github/workflows/ah7804-c15-common-affine-twist-intersection.yml'
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Verify common affine twist intersection
+        run: python verificadores/ah7804_c15_common_affine_twist_intersection.py

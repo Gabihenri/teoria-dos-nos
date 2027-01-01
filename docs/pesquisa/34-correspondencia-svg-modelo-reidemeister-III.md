@@ -344,3 +344,14 @@ A AH.850 avalia os quatro determinantes de orientação no mesmo instante algéb
 A rotina não implementa ainda a decisão de inclusão dos parâmetros de interseção quando há orientações nulas (contador de testes de contato igual a zero). Assim, os 59 eventos foram excluídos da categoria de cruzamento próprio, mas não se demonstrou que todos sejam ausência de contato nos segmentos finitos. A simplicidade integral dos fios e a isotopia permanecem sem prova.
 
 Verificador: `verificadores/tn_v_008_self_intersection_event_classification.py`. Diário: [AH.7.850](../diario_de_pesquisa/etapa-583cz3ah7-850-tn-v-008-classificacao-algebrica-auto-interseccoes-2027-01-01.md).
+
+
+## 34.29. AH.851 — teste exato de incidência nos instantes algébricos
+
+A AH.851 decide, nos instantes algébricos isolados pela lista atual de polinômios de orientação, se um extremo de um segmento pertence ao segmento oposto. Quando a orientação é zero, o critério usa exatamente o produto escalar \\( (P-U)\\cdot(P-V)\\leq 0 \\). Também verifica degeneração dos segmentos.
+
+A CI `53194987674` foi aprovada: 59 registros par-evento; zero cruzamentos próprios, zero contatos extremo-segmento, zero candidatos a sobreposição (dois ou mais extremos incidentes) e zero segmentos degenerados. Assim, os eventos algébricos atualmente inventariados não apresentam incidência entre segmentos não adjacentes do mesmo fio.
+
+**Ressalva:** o resultado não prova que a lista atual de eventos seja exaustiva para todas as possíveis configurações, nem substitui a verificação de todas as células temporais e de toda a candidata. A isotopia planar relativa à fronteira e a extensão ambiente permanecem sem demonstração.
+
+Verificador: `verificadores/tn_v_008_self_intersection_event_incidence.py`. Diário: [AH.7.851](../diario_de_pesquisa/etapa-583cz3ah7-851-tn-v-008-incidencia-extremos-eventos-algebricos-2027-01-01.md).

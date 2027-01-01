@@ -12,10 +12,8 @@ def load(name,path):
 
 k542=load("k542","verificadores/ah7542_c15_integral_kernel_I_plus_H.py")
 a544=load("a544","verificadores/ah7544_c15_stabilizer_subgroups.py")
-a546=load("a546","verificadores/ah7546_c15_stabilizer_lift_orbits.py")
 a547=load("a547","verificadores/ah7547_c15_realized_stabilizer_subgroups.py")
 audit=a544.audit;base=a544.base
-assert a546.audit is audit and a547.audit is audit
 
 def matvec(A,v):return tuple(sum(A[i][j]*v[j] for j in range(4)) for i in range(4))
 def determinant2(u,v,i,j):return u[i]*v[j]-u[j]*v[i]

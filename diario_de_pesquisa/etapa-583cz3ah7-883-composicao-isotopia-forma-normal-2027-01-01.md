@@ -46,3 +46,7 @@ CI `53216800952` (success) reexecutou AH.882 e AH.867 e verificou o jacobiano, a
 A ponte de arcos usa o teorema PL de isotopia de arcos no disco; a CI verifica suas hipóteses geométricas, não calcula explicitamente cada homeomorfismo isotópico do disco. O resultado é uma fatoração por isotopia ambiente, não uma conjugação ponto a ponto entre parametrizações e não um único homeomorfismo planar dos três traços. A obstrução AH.861 permanece correta.
 
 **Conclusão:** os diagramas Before e After do TN-V-008 estão relacionados por uma isotopia ambiente relativa aos seis extremos, e essa equivalência pode ser fatorada através da forma normal corrigida do Capítulo 33. O certificado é uma combinação de verificações exatas e do teorema PL de isotopia de arcos; não deve ser descrito como uma fórmula explícita única para a isotopia composta.
+
+## Retificação de verificação AH.882–883
+
+A revisão final tornou explícita no verificador AH.882 a monotonicidade estrita da coordenada x em cada arco-alvo PL; isso sustenta diretamente a simplicidade dos representantes-alvo. A CI AH.882 foi reexecutada em `53217136637` (success), e AH.883 foi reexecutada em `53217136631` (success), ambas no commit `e65961d9`. A AH.883 também confirma a monotonicidade da curva analítica corrigida C no interior de `[-1/2,1/2]`, os marcos algébricos AC/BC e a fixação dos seis extremos pelo cisalhamento corrigido. A fatoração registrada acima permanece válida no escopo declarado.

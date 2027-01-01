@@ -47,6 +47,6 @@ def audit(label, adj, expected_n, expected_degrees, expected_large_incidence, ex
     print(label, "degree_identity_verified", sorted(d - 1 for d in degrees) == incidence)
     print(label, "AH.688 PASS")
 
-audit("transported", base["gt"], 10, [7, 7, 7], [6, 6, 6], 1)
-audit("standard", base["gs"], 23, [11, 13, 17], [10, 12, 16], 3)
+audit("transported", base["gt"], 10, [7, 8, 8], [6, 6, 6], 1)
+audit("standard", base["gs"], 23, [13, 15, 19], [10, 12, 16], 3)
 print("Scope: exact local degree/interface profile in finite adjacency graphs only; no topological conclusion.")

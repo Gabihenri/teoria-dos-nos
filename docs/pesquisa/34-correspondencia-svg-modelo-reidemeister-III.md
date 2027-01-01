@@ -335,3 +335,12 @@ A auditoria entre fios distintos não basta para garantir que cada componente pe
 A CI `53194618353` foi aprovada: 169 pares de segmentos móveis não adjacentes, 34 intervalos distintos de eventos e 67 amostras racionais, sem auto-interseção própria nas amostras. Isso não classifica os instantes algébricos críticos. Logo, não se conclui simplicidade dos fios para todo (t), nem isotopia. O passo seguinte é decidir exatamente a incidência nos eventos algébricos e integrar a conclusão com o certificado entre fios distintos.
 
 Verificador: `verificadores/tn_v_008_self_intersection_event_inventory.py`. Diário: [AH.7.849](../diario_de_pesquisa/etapa-583cz3ah7-849-tn-v-008-inventario-auto-interseccoes-fios-2027-01-01.md).
+
+
+## 34.28. AH.850 — sinais exatos nos eventos de auto-interseção
+
+A AH.850 avalia os quatro determinantes de orientação no mesmo instante algébrico de cada registro par-evento, usando máximo divisor comum para zeros compartilhados e refinamento racional dos intervalos isolantes para sinais não nulos. A CI `53194804431` foi aprovada: 59 registros classificados, nenhum padrão de sinais certificando cruzamento próprio e nenhum padrão que permanecesse inconclusivo quanto a cruzamento próprio.
+
+A rotina não implementa ainda a decisão de inclusão dos parâmetros de interseção quando há orientações nulas (contador de testes de contato igual a zero). Assim, os 59 eventos foram excluídos da categoria de cruzamento próprio, mas não se demonstrou que todos sejam ausência de contato nos segmentos finitos. A simplicidade integral dos fios e a isotopia permanecem sem prova.
+
+Verificador: `verificadores/tn_v_008_self_intersection_event_classification.py`. Diário: [AH.7.850](../diario_de_pesquisa/etapa-583cz3ah7-850-tn-v-008-classificacao-algebrica-auto-interseccoes-2027-01-01.md).

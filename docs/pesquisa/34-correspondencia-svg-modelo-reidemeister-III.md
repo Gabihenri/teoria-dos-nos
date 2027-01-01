@@ -447,3 +447,12 @@ A AH.862 não tenta construir um homeomorfismo planar rotulado entre Before e Af
 CI AH.862 (`53197831267`): **success**. A verificação simbólica confirma que o evento triplo é da projeção, sem colisão espacial, no modelo normal-form. Isso explica geometricamente por que a equivalência planar rotulada falha sem invalidar o movimento tridimensional.
 
 **Limite:** a verificação não constrói uma identificação ponto a ponto entre o modelo normal-form e as poligonais SVG TN-V-008. Essa ponte geométrica específica continua aberta.
+
+
+## 34.32. AH.863 — correspondência paramétrica individual dos seis arcos
+
+A AH.863 reforça a comparação da AH.859: além da ordem dos cruzamentos, calcula os parâmetros exatos de cada incidência ao longo de cada poligonal no disco-modelo comum. Para cada fio, constrói uma aplicação PL crescente que leva os extremos marcados a (x=-1/2) e (x=1/2), e os cruzamentos rotulados aos valores da forma normal do Capítulo 33.
+
+CI AH.863 (`53198033894`): **success**. As seis aplicações têm inclinações positivas em todos os trechos. Isso certifica a compatibilidade de parametrização de cada arco isoladamente e nos dois painéis.
+
+**Limite:** não existe, por esta etapa, um mapa planar único que realize simultaneamente as três correspondências. A AH.861 impede precisamente a equivalência planar rotulada desse tipo. A correspondência paramétrica individual não é uma conjugação ambiente global.

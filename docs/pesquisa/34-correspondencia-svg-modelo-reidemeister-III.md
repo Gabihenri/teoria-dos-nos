@@ -95,3 +95,22 @@ Essa construção estabelece a correspondência entre **discos abstratos marcado
 Verificador: verificadores/tn_v_008_marked_boundary_pl_map.py.
 
 Diário: [AH.7.831 — correspondência PL explícita da fronteira marcada](../diario_de_pesquisa/etapa-583cz3ah7-831-tn-v-008-correspondencia-pl-fronteira-marcada-2027-01-01.md).
+
+
+## 34.9. AH.7.832 — cartas PL explícitas dos colares
+
+A AH.7.832 constrói, a partir dos seis extremos efetivos do SVG, um disco poligonal simples para cada painel. Cada colar tem dezoito vértices, com os seis extremos marcados nos índices 0,4,7,11,12,13, na ordem \(R_B,R_A,R_C,L_B,L_A,L_C\). Os demais vértices fazem a fronteira contornar externamente os três fios.
+
+Foram certificados por aritmética racional:
+1. simplicidade dos dois polígonos;
+2. existência de um ponto estritamente interior que vê todas as arestas;
+3. determinantes estritamente negativos dos dezoito triângulos de cada leque;
+4. contenção de todos os segmentos dos fios no colar, com interseção da fronteira apenas nos extremos designados.
+
+Ambos os colares são enviados ao mesmo disco-modelo de dezoito vértices por aplicações afins em cada triângulo do leque. Os índices marcados são preservados, portanto os seis extremos Before e After correspondem aos mesmos seis pontos marcados do modelo.
+
+A construção realiza cartas PL concretas dos colares, mas **não** prova que a composição das cartas transporte as poligonais Before às poligonais After, nem fornece uma isotopia relativa aos seis pontos. O controle de cruzamentos ao longo de uma isotopia e a extensão ambiente permanecem abertos.
+
+Verificador: verificadores/tn_v_008_pl_collar_charts.py.
+
+Diário: [AH.7.832 — cartas PL explícitas dos colares do TN-V-008](../diario_de_pesquisa/etapa-583cz3ah7-832-tn-v-008-cartas-pl-colares-2027-01-01.md).

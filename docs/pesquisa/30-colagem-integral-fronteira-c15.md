@@ -1481,3 +1481,8 @@ Como \(H^3(M;\mathbb Z)\cong\mathbb Z^2\oplus(\mathbb Z/2)^r\), a redução é i
 ## 30.142. Posto e núcleo de \(Sq^1\) (AH.7.575-C15)
 
 Da identidade \(\rho_2\beta_2=Sq^1\) e da injetividade da redução em \(H^3(M;\mathbb Z)[2]\), obtêm-se postos 2,1,1 e dimensões de núcleo 4,3,3 em M1/M2/M3. A UCT fornece as dimensões de partida 6,4,4. O resultado é dimensional: a matriz de \(Sq^1\) na base AH.567, as coordenadas do núcleo e representantes explícitos da imagem permanecem por calcular. Verificador: \`verificadores/ah7575_c15_sq1_rank_kernel_dimensions.py\`. CI pendente.
+
+
+## 30.143. Auditoria do complexo bar para coordenadas de \(Sq^1\) (AH.7.576-C15)
+
+Os verificadores atuais constroem cociclos de grau três por Bockstein e ciclos bar de grau dois, mas não uma base de \(H_3(M;\mathbb F_2)\) nem mapas de comparação de cadeias em grau três. Assim, os postos de AH.575 são conhecidos, porém as entradas da matriz de \(Sq^1\) na base AH.567 não são dedutíveis dos dados atualmente certificados. A próxima construção deve fornecer um modelo finito de cadeias até grau quatro, com diferenciais, bases de ciclos/fronteiras e comparação verificada com o bar normalizado. Não se introduzem coordenadas conjecturais.

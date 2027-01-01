@@ -1,0 +1,20 @@
+name: Verify AH.7.606-C15 support segment and interval levels
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'verificadores/ah7606_c15_support_segment_interval_levels.py'
+      - '.github/workflows/ah7606-c15-support-segment-interval-levels.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  geometric-levels:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Separate support, segment and interval-component levels
+        run: python verificadores/ah7606_c15_support_segment_interval_levels.py

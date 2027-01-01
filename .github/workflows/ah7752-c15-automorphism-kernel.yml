@@ -1,0 +1,17 @@
+name: AH.7.752-C15 kernel of the automorphism action
+on:
+  push:
+    paths:
+      - 'verificadores/ah7752_c15_automorphism_kernel.py'
+      - '.github/workflows/ah7752-c15-automorphism-kernel.yml'
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Verify automorphism kernel
+        run: python verificadores/ah7752_c15_automorphism_kernel.py

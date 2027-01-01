@@ -11,3 +11,10 @@ O critério de cruzamento próprio é a oposição estrita dos sinais dos dois e
 **Limite:** esta etapa não certifica todos os contatos de extremos, pois a inclusão do parâmetro de interseção nos dois segmentos exige uma decisão adicional quando há zeros. Portanto, mesmo uma CI aprovada não será prova completa de simplicidade de cada fio nem de isotopia.
 
 Verificador: `verificadores/tn_v_008_self_intersection_event_classification.py`. Workflow: `.github/workflows/tn-v-008-self-intersection-event-classification.yml`.
+
+
+## Resultado homologado da CI — 01/01/2027
+
+Workflow AH.850, run `53194804431`: **success**. Foram classificados 59 registros par-evento. Em nenhum deles o padrão de sinais certificou cruzamento próprio dos dois segmentos não adjacentes; não houve padrão inconclusivo quanto a cruzamento próprio. A rotina registrou 59 eventos de orientação-zero excluídos da categoria de cruzamento próprio.
+
+**Ressalva decisiva:** o verificador ainda não decide inclusão de parâmetros para classificar contatos de extremos nos segmentos finitos (contador de testes de contato = 0). Portanto, o resultado exclui cruzamentos próprios nos registros tratados, mas não exclui todos os contatos nem certifica simplicidade integral dos fios.

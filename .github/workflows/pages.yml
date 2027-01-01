@@ -52,6 +52,8 @@ jobs:
           test -s site/livro-volume-I/chapter-map-pt/index.html
           test -s site/livro-volume-I/submission-checklist/index.html
           test -s site/livro-volume-I/visual-inventory/index.html
+          test -s site/livro-volume-I/reidemeister-math-audit/index.html
+          test -s site/livro-volume-I/production-exports/index.html
           test -s site/diagramas/reidemeister-I.svg
           grep -Fq 'one continuous immersed arc' site/diagramas/reidemeister-I.svg
           test -s site/diagramas/reidemeister-II.svg

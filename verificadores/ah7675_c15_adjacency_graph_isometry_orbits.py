@@ -165,19 +165,19 @@ def analyze(name, planes, expected_nodes, expected_edges):
             inv = invariants(image_adj)
             assert inv == base_inv, (name, perm, signs, inv, base_inv)
             node_image = tuple(sorted(mapped.values(), key=repr))
-            edge_image = tuple(sorted(
+            edge_image = tuple(sorted([
                 tuple(sorted((mapped[u], mapped[v]), key=repr))
                 for u in adj for v in adj[u] if repr(u) < repr(v)
-            , key=repr))
+            ], key=repr))
             graph_image = (node_image, edge_image)
             unique_node_images.add(node_image)
             unique_graph_images.add(graph_image)
             if graph_image == (
                 tuple(sorted(nodes, key=repr)),
-                tuple(sorted(
+                tuple(sorted([
                     tuple(sorted((u, v), key=repr))
                     for u in adj for v in adj[u] if repr(u) < repr(v)
-                , key=repr))
+                ], key=repr))
             ):
                 stabilizer += 1
 

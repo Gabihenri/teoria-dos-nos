@@ -1,3 +1,5 @@
+> **Correção AH.7.675-C15 (01/01/2027):** os valores de arestas publicados nesta etapa estavam incorretos porque a variável `deg` era um histograma de frequências e `sum(deg.values())//2` contava metade dos vértices, não metade da soma dos graus. Além disso, os planos de fronteira `(2P^{-1}_{i,*}, k)`, com (k=0,2), transportam-se para níveis (y_i=0,1/2), não para as duas faces (y_i=0,1) do cubo unitário. Os resultados anteriores ficam preservados apenas como histórico e são substituídos pela recomputação exata da AH.675: fronteira correta do cubo unitário, 48/31 nós e 30/156 arestas (família transportada/padrão). Ver [AH.7.675-C15](etapa-583cz3ah7-675-c15-invariantes-grafo-adjacencia-isometrias-2027-01-01.md).
+
 # AH.7.657-C15 — grafo exato de interseção dos hiperplanos no domínio
 
 **Data:** 01/01/2027  

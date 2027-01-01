@@ -33,9 +33,9 @@ jobs:
         run: mkdocs build --clean
       - name: Verificar atualidade editorial AH.7.674
         run: |
-          grep -Fq 'AH.7.674-C15' README.md
-          grep -Fq 'AH.7.674-C15' indice-mestre.md
-          grep -Fq 'AH.7.674-C15' docs/pesquisa/30-colagem-integral-fronteira-c15.md
+          grep -Fq 'AH.7.675-C15' README.md
+          grep -Fq 'AH.7.675-C15' indice-mestre.md
+          grep -Fq 'AH.7.675-C15' docs/pesquisa/30-colagem-integral-fronteira-c15.md
       - name: Verificar páginas essenciais
         run: |
           test -s site/index.html
@@ -73,8 +73,8 @@ jobs:
           test -s site/pesquisa/30-colagem-integral-fronteira-c15/index.html
           test -s site/pesquisa/31-orbitas-aritmeticas-multiplicadores-ordem-impar/index.html
           test -s site/pesquisa/32-torcao-whitehead-autoequivalencias-lens-c21/index.html
-          grep -Fq 'AH.7.674-C15' site/index.html
-          grep -Fq 'AH.7.674-C15' site/pesquisa/30-colagem-integral-fronteira-c15/index.html
+          grep -Fq 'AH.7.675-C15' site/index.html
+          grep -Fq 'AH.7.675-C15' site/pesquisa/30-colagem-integral-fronteira-c15/index.html
           test -s site/simulacoes/determinante_bass_c7.py
           test -s site/simulacoes/quadrado_milnor_c7.py
           test -s site/simulacoes/indice_whitehead_bass_c7.py

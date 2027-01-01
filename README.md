@@ -466,3 +466,10 @@ O estado mais recente desta linha está documentado no [índice-mestre](indice-m
 A próxima etapa é **AH.7.675-C15**, com recálculo independente dos invariantes das duas componentes do grafo de adjacência e transporte sob as 384 isometrias. A torção de Whitehead C15 não é declarada resolvida nesta linha: a classe pertinente ainda precisa ser determinada sob as identificações geométricas apropriadas. Não há alegação de originalidade ou prioridade; os resultados são apresentados com os limites e estados de verificação dos registros.
 
 Consulte o [Capítulo 30 atualizado](docs/pesquisa/30-colagem-integral-fronteira-c15.md), o [índice-mestre](indice-mestre.md) e o [registro AH.7.674-C15](diario_de_pesquisa/etapa-583cz3ah7-674-perfis-locais-graus-articulacao-2027-01-01.md).
+
+
+## Atualização editorial — AH.7.675-C15 (01/01/2027)
+
+A AH.7.675 recalculou os grafos de adjacência das famílias transportada e padrão e suas imagens sob as 384 isometrias assinadas. A auditoria corrigiu dois erros da AH.657: a contagem de arestas e a identificação das faces do cubo. Com a fronteira geométrica correta, os grafos têm respectivamente 48 nós/30 arestas e 31 nós/156 arestas; cada um possui 384 imagens distintas e estabilizador trivial. A convenção antiga é preservada apenas como histórico (48/27 e 28/110 nós/arestas). A CI `53093932108` foi aprovada.
+
+O resultado é estritamente finito e combinatório; não demonstra equivalência ou não-equivalência topológica global nem resolve a classe de Whitehead pertinente a C15. Consulte o [registro AH.7.675-C15](diario_de_pesquisa/etapa-583cz3ah7-675-c15-invariantes-grafo-adjacencia-isometrias-2027-01-01.md), o [capítulo 30, seção 30.181](docs/pesquisa/30-colagem-integral-fronteira-c15.md) e o [índice-mestre](indice-mestre.md).

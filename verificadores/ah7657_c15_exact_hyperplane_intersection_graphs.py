@@ -12,7 +12,7 @@ H2,H3=models["M2"][0],models["M3"][0]
 axes=tuple(tuple(int(i==j) for j in range(4)) for i in range(4))
 tn=tuple(mv(PTinv,n) for n in axes+tuple(tuple(r) for r in H2))
 sn=axes+tuple(tuple(r) for r in H3)
-boundary={canon(tuple(2*x for x in row),k) for row in Pinv for k in (0,2)}
+boundary={canon(tuple(2*x for x in row),k) for row in Pinv for k in (0,4)}
 def key(p):
  n,k=p;n=tuple(Q(x) for x in n);k=Q(k)
  first=next(x for x in n if x)
@@ -40,7 +40,7 @@ def graph(planes,boundary_records):
 for name,normals in (("transported",tn),("standard",sn)):
  planes=clipped_planes(normals)|boundary
  allp,adj,deg,w,nh,nb=graph(planes,boundary)
- edges=sum(deg.values())//2
+ edges=sum(len(v) for v in adj.values())//2
  print(name,"raw equation records:",len(planes))
  print(name,"distinct geometric hyperplanes:",len(allp))
  print(name,"distinct non-boundary hyperplanes:",nh)
@@ -48,6 +48,6 @@ for name,normals in (("transported",tn),("standard",sn)):
  print(name,"in-domain pair-intersection edges:",edges)
  print(name,"degree histogram:",dict(sorted(deg.items())))
  print(name,"pair-intersection witnesses:",w)
- assert sum(deg.values())==2*edges
+ assert sum(len(v) for v in adj.values())==2*edges
  assert all(p not in adj[p] for p in adj)
  print(name,"PASS: symmetric exact adjacency graph on deduplicated geometric planes.")

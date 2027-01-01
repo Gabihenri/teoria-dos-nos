@@ -86,3 +86,9 @@ Os capítulos são sínteses orientadoras. Não declaram que todos os registros 
 A síntese do capítulo 30 foi estendida até AH.7.674-C15. O percurso AH.609–638 trata da reconstrução finita de suportes, intervalos, germes, incidências de extremidade e transporte M2–M3; AH.639–659 compara scaffolds, hiperplanos, vértices e incidências, com correção de deduplicação geométrica em AH.658–659; AH.660–670 examina isometrias e transformações afins; AH.671–674 compara grafos bipartidos de incidência e seus perfis locais. Os resultados e as ressalvas completas estão no [capítulo 30, seções 30.176–30.180](30-colagem-integral-fronteira-c15.md) e nos registros individuais do [índice-mestre](../indice-mestre.md).
 
 A próxima etapa indicada é AH.7.675-C15: recálculo independente dos invariantes das duas componentes do grafo de adjacência e determinação de suas imagens sob as 384 isometrias. Os resultados dos grafos permanecem finitos e combinatórios; não implicam equivalência topológica global. A questão da classe de Whitehead pertinente a C15 permanece aberta nesta linha até sua determinação explícita.
+
+
+## Atualização AH.7.675-C15 — grafos de adjacência e isometrias
+
+- [AH.7.675-C15 — invariantes e imagens sob as 384 isometrias](../diario_de_pesquisa/etapa-583cz3ah7-675-c15-invariantes-grafo-adjacencia-isometrias-2027-01-01.md) — corrige a fronteira e a contagem de arestas da AH.657; os resultados são finitos e não constituem classificação topológica global.
+- [Capítulo 30, seção 30.181](30-colagem-integral-fronteira-c15.md) — síntese dos resultados e das ressalvas.

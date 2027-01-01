@@ -1596,3 +1596,8 @@ A transformação afim é aplicada aos extremos e sua parte linear às direçõe
 ## 30.165. Transporte afim das uniões normalizadas de intervalos (AH.7.598-C15)
 
 A ação afim transporta a direção primitiva \(d\) para \(Hd=cD\), com fator racional/integero exato de reparametrização, e alinha o ponto-base à classe-alvo por translação inteira. Comparam-se as uniões de intervalos normalizados usando extremos racionais e verificações de consistência nos dois extremos. A conclusão fica restrita à enumeração finita; não implica completude CW global. CI pendente.
+
+
+## 30.166. Involutividade nos dados finitos de segmentos (AH.7.599-C15)
+
+A transformação afim é aplicada aos extremos e à direção primitiva dos segmentos enumerados. O verificador procura os registros-alvo módulo \(\mathbb Z^4\), testa bijetividade e involutividade da permutação, e verifica diretamente o retorno dos extremos após duas aplicações. A conclusão é restrita à enumeração finita, sem alegar completude do 1-esqueleto toroidal. CI pendente.

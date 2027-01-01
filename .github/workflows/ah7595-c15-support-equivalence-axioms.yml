@@ -1,0 +1,20 @@
+name: Verify AH.7.595-C15 support equivalence axioms
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'verificadores/ah7595_c15_support_equivalence_axioms.py'
+      - '.github/workflows/ah7595-c15-support-equivalence-axioms.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  equivalence-axioms:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Verify equivalence relation and finite classes
+        run: python verificadores/ah7595_c15_support_equivalence_axioms.py

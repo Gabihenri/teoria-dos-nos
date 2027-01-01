@@ -85,7 +85,7 @@ Os seis arquivos existem, mas nenhum deve ser marcado como pronto para submissã
 - Evita alegar que o número de cruzamentos é invariante.
 
 **Pendências**
-- Produzir/validar figuras individuais e variantes admissíveis de cada movimento.
+- O SVG combinado atual não está aprovado: RI precisa de estados mais claros; RII e RIII precisam de auditoria completa das lacunas de sobre/baixo e da ordem de altura. Produzir/validar figuras individuais e variantes admissíveis de cada movimento.
 - Conferir que cada argumento local em bola espacial é suficiente para a isotopia ambiente relativa à fronteira.
 - Uniformizar nomenclatura, orientação e convenção de sinal.
 - Substituir a referência bibliográfica incompleta “knotentheorie” por dados editoriais corretos da obra de Reidemeister consultada.

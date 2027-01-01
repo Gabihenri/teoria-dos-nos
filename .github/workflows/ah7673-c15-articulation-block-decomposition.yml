@@ -1,0 +1,19 @@
+name: Verify AH.7.673 articulation and block decomposition
+on:
+  push:
+    paths:
+      - "verificadores/ah7673_c15_articulation_block_decomposition.py"
+      - "verificadores/ah7671_c15_incidence_graph_invariants.py"
+      - "verificadores/ah7658_c15_geometric_hyperplane_dedup_audit.py"
+      - ".github/workflows/ah7673-c15-articulation-block-decomposition.yml"
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Verify articulation and biconnected blocks
+        run: python verificadores/ah7673_c15_articulation_block_decomposition.py

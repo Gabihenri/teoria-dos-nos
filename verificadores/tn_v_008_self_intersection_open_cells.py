@@ -29,6 +29,21 @@ def sign_rational(poly,t):
     return 1 if v>0 else -1 if v<0 else 0
 
 
+def closed_segment_hit(a,b,c,d):
+    def orient(p,q,r):
+        return (q[0]-p[0])*(r[1]-p[1])-(q[1]-p[1])*(r[0]-p[0])
+    def on(p,q,r):
+        return (min(p[0],q[0])<=r[0]<=max(p[0],q[0])
+                and min(p[1],q[1])<=r[1]<=max(p[1],q[1]))
+    o1,o2,o3,o4=orient(a,b,c),orient(a,b,d),orient(c,d,a),orient(c,d,b)
+    if o1==0 and on(a,b,c): return True
+    if o2==0 and on(a,b,d): return True
+    if o3==0 and on(c,d,a): return True
+    if o4==0 and on(c,d,b): return True
+    return ((o1>0 and o2<0 or o1<0 and o2>0)
+            and (o3>0 and o4<0 or o3<0 and o4>0))
+
+
 def main():
     states=inv.states_on_common_disk()
     pairs=0; cells=0; bad=0; persistent=0; roots=0; endpoint_hits=0
@@ -74,7 +89,7 @@ def main():
                     for P,Q in ((A0,A1),(B0,B1),(C0,C1),(D0,D1)):
                         pts.append(tuple(P[k]+t*(Q[k]-P[k]) for k in range(2)))
                     A,B,C,D=pts
-                    if inv.segment_hit(A,B,C,D): endpoint_hits+=1
+                    if closed_segment_hit(A,B,C,D): endpoint_hits+=1
     print("AH.7.852 exact open-cell self-intersection certificate: PASS")
     print("Nonadjacent same-strand segment pairs:",pairs)
     print("Isolated orientation roots in (0,1):",roots)

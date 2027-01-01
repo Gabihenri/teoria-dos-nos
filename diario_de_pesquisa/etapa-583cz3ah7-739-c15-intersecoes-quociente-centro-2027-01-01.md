@@ -1,48 +1,39 @@
-# AH.7.739-C15 — interseções e quociente pelo centro
+# AH.7.739-C15 — interseções e quociente central
 
 **Data:** 2027-01-01  
-**Estado:** dedução algébrica registrada; CI dedicada pendente.
+**Estado:** resultado corrigido; CI anterior aprovada apenas para a versão anterior, a nova correção aguarda CI.
 
-Seja \(Q_k=\Gamma/(2^kD)\), \(Z=Z(Q_k)=L_k/(2^kD)\),
-\(A_k=\Lambda/(2^kD)\) e
-\(B_v=(L_k/(2^kD))\sqcup((v+L_k)g/(2^kD))\).
-
-Como \(D\subseteq L_k\), a ação de \(g\) em \(\Lambda/L_k\)
-é trivial. Além disso, o quadrado \((t_vg)^2\) é uma translação
-fixada por \(H\), portanto pertence a \(L_k\). Segue que
+Seja \(Z=Z(Q_k)=L_k/N\), \(N=2^kD\).
+A identificação \(\Lambda/L_k\cong D/N\cong(C_{2^k})^2\)
+permite descrever a ação induzida de \(g\). Como
 \[
-\boxed{Q_k/Z\cong (\Lambda/L_k)\times C_2
-\cong C_{2^k}\times C_{2^k}\times C_2.}
+(H-I)H=I-H=-(H-I),
 \]
-Em particular, \(Q_k/Z\) é abeliano e tem ordem \(2^{2k+1}\).
-
-As imagens dos subgrupos maximais da AH.738 são:
+a ação de holonomia em \(\Lambda/L_k\) é inversão, não trivial
+em geral. Além disso \(g^2\in Z\). Portanto
 \[
-A_k/Z\cong C_{2^k}\times C_{2^k},\qquad
-B_v/Z\cong C_2.
+\boxed{Q_k/Z\cong
+(C_{2^k}\times C_{2^k})\rtimes_{-I} C_2
+=\operatorname{Dih}(C_{2^k}^2).}
 \]
-Os \(2^{2k}\) subgrupos \(B_v/Z\) são distintos: cada um é gerado
-por um elemento com coordenada não trivial no fator externo \(C_2\),
-e essa coordenada identifica unicamente o representante \(v+L_k\).
+Para k=1, a inversão é trivial e o quociente é \(C_2^3\);
+para k≥2, é não abeliano.
 
-Consequentemente, no grupo original:
+As imagens dos maximais são \(A_k/Z\cong C_{2^k}^2\) e
+\(B_v/Z\cong C_2\). Subgrupos de reflexão distintos no quociente
+intersectam-se trivialmente; logo, no grupo,
 \[
-A_k\cap B_v=Z,
+A_k\cap B_v=Z,\qquad B_v\cap B_w=Z
+\quad(v+L_k\ne w+L_k).
 \]
-e, se \(v+L_k\ne w+L_k\),
-\[
-B_v\cap B_w=Z.
-\]
-Logo quaisquer dois subgrupos abelianos maximais distintos intersectam
-exatamente o centro. A união das imagens \(B_v/Z\) são os elementos
-do coset não trivial de \(C_2\) em \(Q_k/Z\), sem sobreposição
-entre os subgrupos de ordem 2.
+Assim, a conclusão sobre interseções permanece válida. **Correção
+adicional:** para k≥2, os \(B_v\) não são normais, pois a ação
+por conjugação translacional desloca seu parâmetro por elementos
+de \(D\), que não estão contidos em \(L_k\). Só em k=1 todos
+os \(B_v\) são normais.
 
-Isso também confirma que a família \(B_v\) não depende de uma
-escolha arbitrária de representante: \(v\) é parametrizado por
-\(\Lambda/L_k\).
-
-## Limites
-
-As fórmulas valem para os modelos M1–M3 codificados e todo \(k\ge1\).
-Não identificam a colagem original C15 nem resolvem \(Wh(C_{15})\).
+A versão anterior do verificador afirmava erroneamente que o quociente
+era abeliano para todo k e que todos os \(B_v\) eram normais.
+Essas afirmações foram retiradas. CI anterior não homologa a versão
+corrigida. Escopo: M1–M3; sem identificação de C15 ou conclusão sobre
+\(Wh(C_{15})\).

@@ -77,7 +77,11 @@ def main():
    C=base.exact_lift(qs,I3,I2,U,F,(0,0,0,0,0,0))
    Uinv=base.inv_unimodular(U)
    Finv=tuple(tuple((-sum(F[i][r]*Uinv[r][j] for r in range(2)))%2 for j in range(2)) for i in range(2))
-   Cinv=base.exact_lift(qs,I3,I2,Uinv,Finv,(0,0,0,0,0,0))
+   def Cinv_center(z):return base.center_map(I2,Finv,Uinv,z)
+   def Cinv(x):
+    u,z=x
+    h=C((u,(0,0,0,0)))[1]
+    return u,Cinv_center(base.zsub(z,h))
    assert base.identity(base.compose(C,Cinv)) and base.identity(base.compose(Cinv,C))
    perm=[]
    for S in reps:

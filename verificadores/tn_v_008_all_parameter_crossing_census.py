@@ -14,8 +14,8 @@ def main():
     assert sp.simplify(d1-(1+4*x**2)/D**2)==0
     assert sp.simplify(d2-2*(1+4*x**2)/D**2)==0
     # Positivity is certified from positive numerator and squared denominator.
-    assert sp.Poly(sp.together(d1*D**2),x).all_coeffs()==[4,0,1]
-    assert sp.Poly(sp.together(d2*D**2),x).all_coeffs()==[8,0,2]
+    assert sp.Poly(sp.cancel(d1*D**2),x).all_coeffs()==[4,0,1]
+    assert sp.Poly(sp.cancel(d2*D**2),x).all_coeffs()==[8,0,2]
 
     # Endpoint limits establish range R and hence exactly one root for every t.
     assert sp.limit(f1,x,-sp.Rational(1,2),dir="+")==-sp.oo

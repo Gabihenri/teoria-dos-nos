@@ -382,3 +382,5 @@ O quociente \(W_i=H^1(F_2)/\operatorname{im}H^1(\mathbb Z)\) é útil para conta
 **AH.7.572-C15 (01/01/2027):** constrói, para cada gerador da base de \(H^2(M_i;\mathbb F_2)\), o cociclo integral global de grau três \(B_f=\delta\widetilde f/2\), representante explícito do Bockstein. A construção fornece 6/4/4 fórmulas; a independência e as combinações não nulas em \(H^3(\mathbb Z)\) ainda dependem de avaliação em ciclos integrais. CI pendente.
 
 **AH.7.573-C15 (01/01/2027):** a sequência exata de coeficientes determina \(\dim\ker\beta_2=4,3,3\) e \(\dim\operatorname{im}\beta_2=2,1,1\) em M1/M2/M3. O núcleo é a imagem da redução integral; suas coordenadas explícitas na base AH.567 ainda não foram calculadas. CI pendente.
+
+**AH.7.574-C15 (01/01/2027):** estabelecida a identidade \(\rho_2\beta_2=Sq^1\) em grau dois e, como \(H^3(\mathbb Z)\) não tem torção de ordem quatro, \(\ker\beta_2=\ker Sq^1\). A matriz de \(Sq^1\) na base AH.567 permanece em aberto; CI pendente.

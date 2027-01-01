@@ -1208,3 +1208,10 @@ Detalhes: [AH.7.546-C15](../../diario_de_pesquisa/etapa-583cz3ah7-546-c15-orbita
 O grupo F2² tem cinco subgrupos abstratos: o trivial, três subgrupos de ordem dois e o grupo inteiro. O verificador AH.547 enumera os parâmetros admissíveis do ansatz e identifica quais desses padrões são efetivamente realizados em M1, M2 e M3. Não se extrapola a enumeração para extensões gerais.
 
 Detalhes: [AH.7.547-C15](../../diario_de_pesquisa/etapa-583cz3ah7-547-c15-padroes-subgrupos-realizados-2026-12-31.md).
+
+
+## 30.115 — AH.7.548-C15: auditoria integrada
+
+A enumeração reproduzida de parâmetros admissíveis no ansatz de classe dois encontra os cinco subgrupos de F2² em M1, M2 e M3. As frequências são 88 para o trivial, 12 para cada um dos três subgrupos de ordem dois e 4 para o grupo inteiro em M1; em M2 e M3 são 24, 12 para cada linha e 4 para o grupo inteiro. São contagens de parâmetros do ansatz, não classes de extensões nem classes de cohomologia.
+
+Detalhes e limites: [AH.7.548-C15](../../diario_de_pesquisa/etapa-583cz3ah7-548-c15-auditoria-integrada-nucleos-estabilizadores-2026-12-31.md).

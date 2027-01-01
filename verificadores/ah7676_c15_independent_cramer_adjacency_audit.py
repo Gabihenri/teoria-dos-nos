@@ -25,7 +25,7 @@ def det(A):
 
 def solve_cramer(rows):
     A = [[Q(x) for x in n] for n, _ in rows]
-    b = [Q(k) for _, k in rows]
+    b = [Q(k, 2) for _, k in rows]
     d = det(A)
     if d == 0:
         return None

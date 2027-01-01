@@ -1,3 +1,5 @@
+- **AH.7.839 — TN-V-008:** verificador de incidência em segmentos finitos implementado; CI `53192749270` ainda pendente na última consulta.
+- **AH.7.840 — TN-V-008:** grafo global de incidências finitas implementado; CI pendente.
 - **AH.7.838 — TN-V-008:** CI `53192503364` aprovada; 214 registros agrupados em 108 instantes algébricos, 106 grupos com dois registros, máximo de dois por grupo. Agrupamento algébrico não implica incidência geométrica.
 - **AH.7.839 — TN-V-008:** teste exato de incidência nos segmentos finitos implementado; CI pendente.
 - **AH.7.837 — retificação:** a CI `53192304982` passou para 214 raízes, mas zero de determinante é apenas candidato de alinhamento com a reta suporte, não contato nos segmentos finitos. O rótulo foi corrigido; nova CI `53192620454` pendente.

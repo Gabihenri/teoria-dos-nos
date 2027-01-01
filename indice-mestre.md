@@ -1,3 +1,4 @@
+- [Etapa AH.7.552-C15 — conjugação unimodular explícita entre M2 e M3 — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-552-c15-conjugacao-unimodular-m2-m3-2026-12-31.md) — apresenta P em GL(4,Z) que transporta (H_M2,a_M2) para (H_M3,a_M3).
 - [Etapa AH.7.551-C15 — obstrução de equivalência integral módulo 2 — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-551-c15-obstrucao-equivalencia-integral-mod2-2026-12-31.md) — separa M1 de M2 e M3 por obstrução módulo 2; M2 versus M3 permanece aberto.
 - [Etapa AH.7.550-C15 — equivalência integral entre M1, M2 e M3 — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-550-c15-equivalencia-integral-modelos-2026-12-31.md) — compara invariantes integrais e procura testemunhas unimodulares.
 - [Etapa AH.7.549-C15 — invariância por mudança de base do núcleo — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-549-c15-invariancia-base-nucleo-2026-12-31.md) — separa cardinalidades intrínsecas dos rótulos de coordenadas.

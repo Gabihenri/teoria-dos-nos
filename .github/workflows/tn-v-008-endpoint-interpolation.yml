@@ -1,0 +1,25 @@
+name: Audit TN-V-008 endpoint-relative polygonal interpolation
+on:
+  push:
+    branches: [main]
+    paths:
+      - "diagramas/reidemeister-III.svg"
+      - "verificadores/tn_v_008_endpoint_interpolation_audit.py"
+      - "docs/pesquisa/34-correspondencia-svg-modelo-reidemeister-III.md"
+      - "diario_de_pesquisa/etapa-583cz3ah7-830-tn-v-008-auditoria-extremos-interpolacao-poligonal-2027-01-01.md"
+      - ".github/workflows/tn-v-008-endpoint-interpolation.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Compile exact verifier
+        run: python -m py_compile verificadores/tn_v_008_endpoint_interpolation_audit.py
+      - name: Verify endpoints, crossings, and affine obstruction
+        run: python verificadores/tn_v_008_endpoint_interpolation_audit.py

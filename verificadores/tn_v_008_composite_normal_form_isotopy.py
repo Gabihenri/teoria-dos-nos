@@ -36,7 +36,6 @@ def main():
     print("Shifted normal-form shear: Jacobian determinant 1; inverse explicit.")
     print("Six marked endpoints fixed for all t; levels A=2, B=1, C=0.")
     for tv in (sp.Rational(-1,4),sp.Rational(1,4)):
-        a,b=bridge.target_paths("before" if tv>0 else "after")["C"][2 if tv>0 else 1],None
         # Recover the two exact interior crossing abscissas from the target model.
         paths=bridge.target_paths("before" if tv>0 else "after")
         ac=next(p[0] for p in paths["A"][1:-1] if p[0]!=0)

@@ -1,0 +1,18 @@
+name: AH.7.826-C15 involutions in Gamma(2)
+on:
+  push:
+    paths:
+      - 'verificadores/ah7826_c15_involutions_gamma2_classification.py'
+      - 'diario_de_pesquisa/etapa-583cz3ah7-826-c15-classificacao-involucoes-gamma2-2027-01-01.md'
+      - '.github/workflows/ah7826-c15-involutions-gamma2.yml'
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Verify Gamma(2) involution classification
+        run: python verificadores/ah7826_c15_involutions_gamma2_classification.py

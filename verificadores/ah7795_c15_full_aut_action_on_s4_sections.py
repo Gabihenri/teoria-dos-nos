@@ -110,6 +110,7 @@ def main():
   part_id={i:j for j,P in enumerate(parts) for i in P}
   # Select one exact lift of each element of G. Different choices differ
   # by K and hence induce the same permutation of K-conjugacy classes.
+  class_reps=[reps[min(P)] for P in parts]
   actions=set()
   for g in permutations(range(4)):
    A,B=base.affine_pair(g)
@@ -125,7 +126,7 @@ def main():
     return u,ainv_center(base.zsub(z,h))
    assert base.identity(compose(a,ainv)) and base.identity(compose(ainv,a))
    perm=[]
-   for S in reps:
+   for S in class_reps:
     T=[]
     for p_i in GENS:
      conjugated=pc(pc(pinv(g),p_i),g) # g^{-1} p_i g
@@ -138,9 +139,6 @@ def main():
    actions.add(tuple(perm))
   assert len(actions)==1,(name,k,"Aut action depends on lift",len(actions))
   action=next(iter(actions))
-  assert sorted(action)==[0,0] or sorted(action)==[0,1],(name,k,action)
-  # Since quotient G is S4, verify the induced action is a homomorphism
-  # by closure of the generated permutation group on the two classes.
   assert action in ((0,1),(1,0)),(name,k,"invalid two-class permutation",action)
   print(f"{name}, k={k}: |G|=24; Aut(N) action on two K-orbits is {action}.")
  print("PASS: full quotient G action on the two K-conjugacy classes computed in all 21 cases.")

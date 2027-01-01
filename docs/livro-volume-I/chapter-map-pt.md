@@ -87,3 +87,8 @@ A página editorial foi atualizada para refletir o estado efetivo até AH.879. O
 ## Auditoria específica do Capítulo 30
 
 Foi criada [audit-capitulo-30-pt.md](audit-capitulo-30-pt.md), com diagnóstico de extensão e estrutura, histórico de erratas, separação entre modelos auxiliares e colagem original, e critérios de liberação editorial. O capítulo permanece em desenvolvimento; \\(\\mathrm{Wh}(C15)\\) não está determinada.
+
+
+## Síntese algébrica do Capítulo 30 — rascunho
+
+Foi preparado um [rascunho de síntese algébrica](capitulo-30-sintese-algebrica-rascunho.md) para as seções 30.1–30.26. Ele distingue o cálculo da fronteira externa em (K_0(R)), o resultado sobre a classe do representante (F_3^{(4)}) em (operatorname{Wh}(C_{15})), os reticulados de levantamentos estudados e a questão ainda aberta de identificar a colagem geométrica original C15 com o modelo algébrico. O rascunho depende de revisão matemática e não está liberado para submissão.

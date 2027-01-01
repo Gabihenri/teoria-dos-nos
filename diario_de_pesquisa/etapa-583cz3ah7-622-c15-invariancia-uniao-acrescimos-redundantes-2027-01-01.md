@@ -1,7 +1,7 @@
 # AH.7.622-C15 — invariância da união sob acréscimos redundantes
 
 **Data:** 01/01/2027  
-**Estado:** implementação registrada; CI pendente.
+**Estado:** homologada computacionalmente após CI 53073713723 (success), no escopo dos acréscimos redundantes especificados.
 
 ## Questão
 

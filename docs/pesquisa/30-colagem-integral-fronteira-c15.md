@@ -1784,3 +1784,8 @@ A CI [53103810808](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/5310
 ## 30.200 — AH.7.694-C15: núcleo de incidência sem pontes
 
 A CI [53104453207](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/53104453207) confirmou os núcleos obtidos após remover as quatro pontes do grafo bipartido padrão. O núcleo transportado tem 9 vértices, 18 arestas, perfil de graus [3,3,3,3,3,3,6,6,6] e nenhuma ponte. O núcleo padrão tem 18 vértices, 34 arestas, perfil [2 (11 vezes), 3 (4 vezes), 9,10,15] e nenhuma ponte. Os perfis permanecem distintos. A conclusão é restrita aos grafos finitos de incidência; não estabelece equivalência topológica nem resolve a torção de Whitehead. Ver [registro AH.7.694-C15](../diario_de_pesquisa/etapa-583cz3ah7-694-c15-nucleo-incidencia-sem-pontes-2027-01-01.md).
+
+
+## 30.201 — AH.7.695-C15: pontos de articulação dos núcleos
+
+A CI [53104832955](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/53104832955) confirmou zero pontos de articulação em ambos os núcleos de incidência sem pontes. Portanto, os dois grafos são biconexos: a remoção de qualquer vértice individual não os desconecta. Isso, somado à ausência de pontes já certificada, descreve robustez combinatória sob remoção única de vértice ou aresta; não informa a conectividade por remoções múltiplas nem estabelece equivalência topológica. Ver [registro AH.7.695-C15](../diario_de_pesquisa/etapa-583cz3ah7-695-c15-pontos-articulacao-nucleos-incidencia-2027-01-01.md).

@@ -350,3 +350,5 @@ O quociente \(W_i=H^1(F_2)/\operatorname{im}H^1(\mathbb Z)\) é útil para conta
 **Correção AH.7.556-C15 (31/12/2026):** a base anterior de \(\ker_{\mathbb Z}(I+H_{M3})\) tinha índice 3 e não era saturada. Foi substituída por \((2,0,-3,0),(1,-1,-2,1)\), obtida pelo transporte unimodular da base de M2. As tabelas e verificações de estabilizadores precisam ser reexecutadas com essa correção.
 
 **AH.7.557-C15 (31/12/2026):** iniciado o recálculo dos estabilizadores de M3 com a base integral saturada corrigida em AH.556. As frequências anteriores não são assumidas; os novos resultados dependem da CI específica.
+
+**AH.7.558-C15 (31/12/2026):** verificação da covariância dos estabilizadores M2–M3 sob a conjugação unimodular de AH.552, usando a base saturada corrigida. Homologação condicionada à CI AH.558.

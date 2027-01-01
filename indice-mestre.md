@@ -587,3 +587,4 @@
 - **AH.7.780-C15** — S₄ tem três Sylow-2 D₈ conjugados de índice 3; restrição detecta apenas parte 2-primária em contexto de módulo; C₀ exige extensão não abeliana; CI pendente.
 - **AH.7.781-C15** — cada Sylow D₈ de S₄ contém V₄ e projeta em um C₂ de reflexão distinto de S₃; obstrução residual permanece detectada; CI pendente.
 - **AH.7.782-C15** — Sylow D₈ distintos intersectam em V₄ e quaisquer dois geram S₄; CI pendente.
+- **AH.7.783-C15** — ação de S₄ sobre V₄ tem imagem GL(2,2)≅S₃; três involuções locais compatíveis; CI pendente.

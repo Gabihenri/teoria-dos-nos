@@ -57,3 +57,18 @@ A frente científica permanece independente, com próxima referência AH.830. A 
 - GitHub Pages run **53164115107**: concluído com sucesso. Build, páginas essenciais, preparação do artefato e publicação passaram. O workflow incluiu testes para a presença de diagramas/reidemeister-II.svg e para as declarações de dois cruzamentos transversais e sinais opostos.
 - A abertura direta da página pública do capítulo e do SVG pela ferramenta de navegação retornou erro interno de acesso. Portanto, confirmo a publicação pelo workflow e pelos testes do artefato, mas não afirmo inspeção visual independente.
 - A CI verifica a estrutura e a declaração SVG; não certifica por si só a correção topológica nem a qualidade editorial da figura. TN-V-007 permanece não aprovado até revisão matemática independente.
+
+
+## 9. Correção visual solicitada pelo autor
+
+Após a conferência direta da versão pública, foram confirmados dois defeitos de legibilidade:
+1. o rótulo “Before” estava sobreposto pelo arco superior no painel esquerdo;
+2. as pontas de seta dos dois arcos se sobrepunham no lado direito do painel “After”.
+
+Correções aplicadas ao SVG TN-V-007:
+- o rótulo “Before” foi deslocado para uma faixa livre acima dos arcos;
+- o arco superior do painel esquerdo foi reposicionado para não atravessar o rótulo;
+- os extremos direitos do painel “After” foram separados: o arco horizontal termina em x=1260, y=300 e o arco inferior em x=1300, y=210;
+- foram preservados os quatro extremos, os dois cruzamentos transversais, o arco horizontal sobrepassante nos dois e as orientações que dão sinais opostos.
+
+A alteração é de layout e clareza gráfica; não modifica a configuração de cruzamentos pretendida. A revisão matemática independente permanece pendente.

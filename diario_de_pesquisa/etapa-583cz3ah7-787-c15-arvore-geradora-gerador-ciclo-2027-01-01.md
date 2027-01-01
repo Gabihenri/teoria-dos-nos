@@ -1,7 +1,7 @@
 # AH.7.787-C15 — árvore geradora e aresta fundamental do ciclo
 
 **Data:** 2027-01-01  
-**Estado:** verificador criado; CI pendente.
+**Estado:** homologada por CI corrigida (run `53131956988`; job `verify`, etapa `Verify spanning tree cycle generator`, sucesso). A primeira execução revelou que a estrutura union-find era reinicializada a cada aresta; o estado foi tornado persistente e a execução seguinte passou.
 
 No grafo quociente de Bass–Serre de AH.786 há seis vértices
 e seis arestas. Uma árvore geradora contém cinco arestas;

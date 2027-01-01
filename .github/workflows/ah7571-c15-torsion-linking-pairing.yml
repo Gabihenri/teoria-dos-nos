@@ -1,0 +1,26 @@
+name: Verify AH.7.571-C15 torsion linking pairing classification
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'verificadores/ah7571_c15_torsion_linking_pairing.py'
+      - 'verificadores/ah7503_c15_h1_h2_structural_constraints.py'
+      - 'verificadores/ah7526_c15_cohomology_uct_bockstein_exact_sequence.py'
+      - '.github/workflows/ah7571-c15-torsion-linking-pairing.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  torsion-linking-pairing:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Verify torsion groups and abstract linking form
+        run: |
+          python verificadores/ah7503_c15_h1_h2_structural_constraints.py
+          python verificadores/ah7526_c15_cohomology_uct_bockstein_exact_sequence.py
+          python verificadores/ah7571_c15_torsion_linking_pairing.py

@@ -203,3 +203,9 @@ A próxima etapa deve explorar uma pergunta matemática distinta e não apenas r
 
 - [AH.7.696-C15 — conectividade por vértices dos núcleos](../diario_de_pesquisa/etapa-583cz3ah7-696-c15-conectividade-vertices-nucleos-2027-01-01.md) — conectividade 3 no transportado e 2 no padrão.
 - [Capítulo 30, seção 30.202](30-colagem-integral-fronteira-c15.md) — resultados e limites.
+
+
+## Atualização AH.7.697-C15 — classificação dos cortes mínimos
+
+- [AH.7.697-C15 — classificação dos cortes mínimos de vértices](../diario_de_pesquisa/etapa-583cz3ah7-697-c15-classificacao-cortes-minimos-vertices-2027-01-01.md) — dois cortes de tamanho 2, com componentes residuais classificados.
+- [Capítulo 30, seção 30.203](30-colagem-integral-fronteira-c15.md) — resultados e limites.

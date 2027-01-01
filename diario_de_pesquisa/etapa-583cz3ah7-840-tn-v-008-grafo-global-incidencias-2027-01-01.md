@@ -19,3 +19,8 @@ A saída é um grafo de incidências derivado dos registros de extremos alinhado
 ## Próxima etapa
 
 AH.841: completar o inventário de eventos interior-interior e provar a exaustividade da decomposição semialgébrica, antes de qualquer conclusão sobre isotopia.
+
+
+## Resultado da CI — 01/01/2027
+
+Workflow `Verify AH.7.840 global finite-incidence event graph`, run `53192885161`: **success**. Resultado: zero registros de incidência finita, zero agrupamentos de instantes e zero contatos classificados. O grafo vazio é consistente com AH.839; não é uma prova de ausência de todas as interseções durante a interpolação. A etapa seguinte deve classificar a condição completa de interseção de segmentos finitos em cada raiz candidata.

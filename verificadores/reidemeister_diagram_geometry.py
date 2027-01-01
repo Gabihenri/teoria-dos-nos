@@ -87,21 +87,23 @@ assert isclose(left_sign, 270.0) and isclose(right_sign, -270.0)
 assert left_sign * right_sign < 0, "RII crossing signs must be opposite"
 print(f"RII: exact cubic intersections {left_point} and {right_point}; determinants {left_sign:g}, {right_sign:g}.")
 
-# Reidemeister III, Before: the three projected strands, with gaps bridged.
+# Reidemeister III, Before: vertices are read from the SVG paths;
+# short white gaps are bridged by their visible endpoints.
 A0 = [(120, 250), (450, 250), (600, 275)]
-B0 = [(120, 190), (230, 250), (560, 430)]
-C0 = [(120, 430), (340, 310), (450, 250), (600, 165)]
+B0 = [(120, 190), (220, 245), (240, 255), (560, 430)]
+C0 = [(120, 430), (330, 315), (350, 305), (440, 255), (460, 245), (600, 165)]
 assert_one_crossing("RIII Before A-B", A0, B0, (230, 250))
 assert_one_crossing("RIII Before A-C", A0, C0, (450, 250))
-assert_one_crossing("RIII Before B-C", B0, C0, (340, 310))
+assert_one_crossing("RIII Before B-C", B0, C0, (22800/67, 20760/67))
 
-# Reidemeister III, After.
+# Reidemeister III, After: again use the actual SVG vertices and bridge only
+# the small white underpass gaps.
 A1 = [(920, 370), (1400, 370)]
-B1 = [(920, 190), (1140, 310), (1250, 370), (1400, 470)]
-C1 = [(920, 430), (1030, 370), (1140, 310), (1400, 155)]
+B1 = [(920, 190), (1240, 365), (1260, 375), (1400, 470)]
+C1 = [(920, 430), (1020, 375), (1040, 365), (1130, 315), (1150, 305), (1400, 155)]
 assert_one_crossing("RIII After A-B", A1, B1, (1250, 370))
 assert_one_crossing("RIII After A-C", A1, C1, (1030, 370))
-assert_one_crossing("RIII After B-C", B1, C1, (1140, 310))
+assert_one_crossing("RIII After B-C", B1, C1, (144680/127, 39355/127))
 
 before_order = {"A": ["B", "C"], "B": ["A", "C"], "C": ["B", "A"]}
 after_order = {"A": ["C", "B"], "B": ["C", "A"], "C": ["A", "B"]}

@@ -2089,7 +2089,7 @@ portanto os grupos são residualmente nilpotentes. A série derivada termina
 em \(\Gamma_i''=1\), logo são metabelianos. O perfil da série central
 inferior é igual nos três modelos e não os distingue.
 
-CI dedicada a confirmar. Escopo: apenas os grupos-modelo M1–M3; não
+CI run `53123440552` concluído com sucesso (job `verify`, etapa de verificação da série central inferior). Escopo: apenas os grupos-modelo M1–M3; não
 identifica a colagem original C15 e não resolve \(Wh(C_{15})\).
 Verificador: `verificadores/ah7733_c15_lower_central_series.py`. Diário:
 `diario_de_pesquisa/etapa-583cz3ah7-733-c15-serie-central-inferior-m1-m2-m3-2027-01-01.md`.
@@ -2119,7 +2119,7 @@ A parte de torsão de \(\Lambda/2^kD\) distingue M1 de M2/M3 para
 todo \(k\ge1\); seu posto livre é 2. A abelianização de \(Q_k\)
 é \(\Gamma/D\), inalterada por \(k\), pois \(2^kD\subset D\).
 
-CI dedicada a confirmar. O verificador testa os fatores de Smith para
+CI run `53132800493` concluído com sucesso (job `verify`, etapa `Verify quotient lattice layers`). O verificador testa os fatores de Smith para
 \(1\le k\le8\); a fórmula geral segue da escala da inclusão por
 \(2^k\). Escopo: apenas M1–M3; não identifica a colagem C15 nem resolve
 \(Wh(C_{15})\). Verificador: `verificadores/ah7734_c15_nilpotent_quotient_layers.py`.
@@ -2143,7 +2143,7 @@ Nenhuma classe com componente de holonomia é central, pois isso exigiria
 \(D\subseteq2^kD\), o que é falso. O centro dos quocientes, portanto,
 tem o mesmo tipo abstrato nos três modelos.
 
-CI dedicada a confirmar. O verificador testa \(1\le k\le8\); a
+CI run `53123638652` concluído com sucesso (job `verify`, etapa de verificação dos centros dos quocientes nilpotentes). O verificador testa \(1\le k\le8\); a
 fórmula geral segue da inclusão em base adaptada. Escopo: somente M1–M3;
 não identifica a colagem original C15 nem resolve \(Wh(C_{15})\).
 Verificador: `verificadores/ah7735_c15_nilpotent_quotient_centers.py`.
@@ -2174,7 +2174,7 @@ identifica explicitamente os centralizadores de todos os elementos
 dos dois tipos de classe. Não fornece ainda uma classificação completa
 dos subgrupos abelianos maximais.
 
-CI dedicada a confirmar. Escopo: apenas M1–M3; não identifica a colagem
+CI run `53123843965` concluído com sucesso (job `verify`, etapa `Verify centralizers`). Escopo: apenas M1–M3; não identifica a colagem
 original C15 nem resolve \(Wh(C_{15})\). Verificador:
 `verificadores/ah7736_c15_nilpotent_quotient_centralizers.py`.
 Diário: `diario_de_pesquisa/etapa-583cz3ah7-736-c15-centralizadores-quocientes-nilpotentes-2027-01-01.md`.

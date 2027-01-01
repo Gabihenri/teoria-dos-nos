@@ -251,3 +251,6 @@ A próxima etapa deve explorar uma pergunta matemática distinta e não apenas r
 
 
 - AH.7.706-C15 — frequências de participação das arestas nas árvores geradoras (CI aprovada): `30-colagem-integral-fronteira-c15.md`.
+
+
+- AH.7.707-C15 — perfis de graus das árvores geradoras (CI aprovada): `30-colagem-integral-fronteira-c15.md`.

@@ -1,0 +1,18 @@
+name: AH.7.709-C15 spanning-tree pair-distance distributions
+on:
+  push:
+    branches: [main]
+    paths:
+      - "verificadores/ah7709_c15_spanning_tree_pair_distances.py"
+      - ".github/workflows/ah7709-c15-spanning-tree-pair-distances.yml"
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify pair-distance distributions
+        run: python verificadores/ah7709_c15_spanning_tree_pair_distances.py

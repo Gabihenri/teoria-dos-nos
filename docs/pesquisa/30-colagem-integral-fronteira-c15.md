@@ -3166,3 +3166,25 @@ permanecem por calcular.
 
 Diário: `diario_de_pesquisa/etapa-583cz3ah7-787-c15-arvore-geradora-gerador-ciclo-2027-01-01.md`.
 CI: pendente.
+
+### 30.293 — AH.7.788-C15: palavra explícita do gerador do núcleo
+
+Com representantes lexicograficamente mínimos dos cosets e
+orientação fixada do ciclo, as transições alternadas são
+\(b=(1\ 2)\in B\setminus V_4\) e
+\(a=(2\ 3)\in A\setminus V_4\). A palavra fundamental é
+\[
+w=(ba)^3.
+\]
+Em S4, ba é um 3-ciclo e w=1. Em \(A*_{V_4}B\), w é uma
+palavra reduzida de seis sílabos alternados, nenhum no grupo
+amalgamado; pelo teorema da forma normal, w não é trivial.
+Como o núcleo é cíclico e w representa o ciclo fundamental,
+w é seu gerador até inversão/conjugação.
+
+A obstrução concreta na extensão integral passa a ser
+\((\widetilde b\widetilde a)^3\in C_0\), para levantamentos
+escolhidos. Seu valor ainda não foi calculado.
+
+Diário: `diario_de_pesquisa/etapa-583cz3ah7-788-c15-palavra-explicita-gerador-amalgamado-2027-01-01.md`.
+CI: pendente.

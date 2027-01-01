@@ -1900,3 +1900,7 @@ Em cada árvore geradora, a soma das cargas das arestas é o índice de Wiener W
 ### 30.224 — AH.7.718-C15: carga geodésica máxima das arestas
 
 Em seis árvores, a carga máxima é 8 e é atingida por duas arestas; nas outras nove, a carga máxima é 9 e é atingida por uma aresta. Os multiconjuntos de cargas por árvore são (5:2,8:2,9:1), oito ocorrências; (5:3,8:2), seis; e (5:4,9:1), uma. A involução preserva esses perfis. CI 53116764382 aprovada.
+
+### 30.225 — AH.7.719-C15: carga geodésica máxima dos vértices
+
+A carga máxima dos vértices é 6 em oito árvores (dois vértices máximos), 7 em uma árvore (dois vértices máximos) e 8 em seis árvores (um vértice máximo). Os multiconjuntos de cargas são (0:2,4:2,6:2), oito ocorrências; (0:3,4:2,8:1), seis; e (0:4,7:2), uma. A involução preserva os perfis. CI 53116845783 aprovada.

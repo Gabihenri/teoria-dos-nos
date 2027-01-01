@@ -462,3 +462,5 @@
 - **AH.7.714-C15** — unicidade dos caminhos geodésicos: contagem 1 em todas as 225 observações par-árvore. CI 53115648792 aprovada. Diário: `diario_de_pesquisa/etapa-583cz3ah7-714-c15-contagem-caminhos-geodesicos-2027-01-01.md`.
 
 - **AH.7.715-C15** — carga geodésica das arestas: 5 (38 ocorrências), 8 (28), 9 (9); soma 495. CI 53116008437 aprovada. Diário: `diario_de_pesquisa/etapa-583cz3ah7-715-c15-carga-geodesica-arestas-2027-01-01.md`.
+
+- **AH.7.716-C15** — carga geodésica dos vértices: C0/S2 (0:3, 4:4, 6:4, 7:1, 8:3); C1/C2/S0/S1 (0:8, 4:5, 6:2); soma global 270. CI 53116076663 aprovada. Diário: `diario_de_pesquisa/etapa-583cz3ah7-716-c15-carga-geodesica-vertices-2027-01-01.md`.

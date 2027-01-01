@@ -122,3 +122,25 @@ A Springer informa que, para material de terceiros, o autor deve obter permissõ
 ## Resultado do checklist
 
 **Não submeter ainda.** O pacote de proposta existe como rascunho, mas faltam a decisão de escopo, os capítulos finais, a revisão externa, o manuscrito inglês em formato de produção, o inventário de direitos e os dados completos do autor. A submissão será autorizada somente após decisão expressa do autor.
+
+### Campos explícitos do formulário Springer Nature
+
+| Campo oficial | Estado | Ação |
+|---|---|---|
+| First name / Last name | Parcial | Nome completo conhecido; confirmar a forma exata de publicação. |
+| Email | Falta / Decisão | Inserir e-mail profissional autorizado. |
+| ORCID iD | Falta / Decisão | Recomendado pela Springer; confirmar ou criar. |
+| Institution / Department | Falta / Decisão | Confirmar afiliação e departamento que devem aparecer. |
+| City / Country | Falta / Decisão | Preencher dados de cidade e país conforme o autor autorizar. |
+| Biography e short CV | Falta | Formulário pede bio curta (idealmente 2–3 parágrafos) e CV. |
+| Originality of work | Parcial / Decisão | Declarar expressamente a publicação pública prévia dos rascunhos e a licença CC BY 4.0; explicar a revisão/expansão proposta. |
+| Authored or edited work | Parcial | O dossiê assume livro autoral de um único autor; confirmar. |
+| Estimated pages | Falta | Medir após consolidar capítulos. |
+| Black-and-white figure count | Falta | Contar após auditoria visual. |
+| Colour figure count | Falta | Contar após decidir uso de cor e custo. |
+| Electronic supplementary material | Decisão | Definir se códigos, verificadores e dados serão material suplementar ou apenas repositório. |
+| Expected manuscript submission date | Falta / Decisão | Definir após cronograma de revisão e tradução. |
+| Keywords | Parcial | 13 palavras-chave em proposal-en.md; revisar SEO. |
+| Unique selling points | Parcial | Cinco linhas em proposal-en.md; validar limite de 120 caracteres por linha. |
+| Book description | Parcial | Texto em inglês criado; máximo do formulário: 3.000 caracteres. |
+| Hyperlinks in form | Atenção | O formulário pede que não sejam incluídos hyperlinks, exceto o endereço de e-mail. A proposta interna contém links de verificação; removê-los ao copiar para o formulário. |

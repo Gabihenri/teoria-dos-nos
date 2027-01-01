@@ -1482,3 +1482,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa editorial 009 — verificação exata dos cruzamentos de Reidemeister II (01/01/2027)](etapa-editorial-livro-volume-I-009-verificacao-exata-reidemeister-II-2027-01-01.md) — pontos e tangentes das curvas de Bézier calculados diretamente; CI 53171272991 aprovada.
 
 - [Etapa editorial 010 — auditoria geométrica vinculada às fontes SVG (01/01/2027)](etapa-editorial-livro-volume-I-010-auditoria-geometrica-vinculada-svg-2027-01-01.md) — tangentes RI e RII calculadas das cúbicas; cruzamentos RIII derivados dos vértices SVG; CI 53172381556 aprovada.
+
+- [Etapa editorial 011 — auditoria visual de produção e correção da seta RI (01/01/2027)](etapa-editorial-livro-volume-I-011-auditoria-producao-correcao-orientacao-RI-2027-01-01.md) — PDF/EPS regenerados; seta de orientação reposicionada na extremidade real; CI 53173060321 e Pages 53173059976 aprovadas.

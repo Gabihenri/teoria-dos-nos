@@ -600,3 +600,4 @@
 - **AH.7.791-C15** — as 512 seções de S4 dividem-se em 8 órbitas livres de tamanho 64 sob H=Hom(V,T), em 21 casos; CI 53136421356 aprovada. Ação de C0 e conjugação integral completa permanecem abertas.
 - **AH.7.792-C15** — amostra de 144 elementos integrais de C0 por caso de posto um; ação induzida nas oito órbitas de H apresenta quatro permutações V4 na amostra, sem variação entre representantes amostrados do mesmo resíduo. CI 53137238678 aprovada; fatoração para todo C0 ainda não provada.
 - **AH.7.793-C15** — os quatro geradores padrão de Gamma(2) agem trivialmente nas oito órbitas de seções módulo H; a ação de C0 fatora por C0/Gamma(2), com imagem V4 e núcleo de ordem 2. CI 53137462110 aprovada. Escopo: conjunto de oito órbitas, não seções individuais.
+- **AH.7.794-C15** — V4 age livremente nas oito órbitas H, com decomposição 4+4; há exatamente duas classes de seções sob conjugação pelo núcleo K nos modelos auxiliares e k cobertos. CI 53137692349 aprovada.

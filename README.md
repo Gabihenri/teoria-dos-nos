@@ -132,7 +132,7 @@ A publicação acompanha o repositório científico e organiza uma possível obr
 
 **AH.7.473-C15 (31/12/2026):** pelo teorema dos coeficientes universais, \(\dim H^1,H^2,H^3(-;\mathbb F_2)\) são \((4,6,4)\) em M1 e \((3,4,3)\) em M2/M3. As imagens dos Bocksteins identificam os subgrupos \(T_i\) de 2-torção. O produto módulo dois ainda precisa ser calculado para determinar a componente torsional de \(x_1\smile x_2\). Verificador: verificadores/ah7473_c15_bockstein_mod2_dimensions.py.
 
-**AH.7.474-C15 (31/12/2026):** o mapa \(H^1\otimes H^1\to H^2\) tem imagem cíclica infinita gerada por \(x_1\smile x_2\); seu núcleo é gerado pelos dois quadrados tensoriais e pela soma simétrica. A componente torsional do gerador permanece em aberto. Verificador: verificadores/ah7474_c15_cup_map_structure.py.
+**AH.7.474-C15 (31/12/2026; coordenadas livres corrigidas em AH.568):** o mapa \(H^1\otimes H^1\to H^2\) tem imagem cíclica infinita e o mesmo núcleo; a divisibilidade livre do gerador é 1, 2 e 2 em M1, M2 e M3. A componente torsional foi determinada em AH.502. Verificador: verificadores/ah7474_c15_cup_map_structure.py.
 
 **AH.7.475-C15 (31/12/2026):** representantes explícitos de \(x_1\smile x_2\) como cociclos de grupo \(c(u,v)=\varphi(u)\psi(v)\), com \(\varphi(g)=x_1(a)/2\), \(\psi(g)=x_2(a)/2\). A redução do cociclo a coordenadas integrais de \(H^2\), necessária para obter a componente torsional, permanece aberta.
 

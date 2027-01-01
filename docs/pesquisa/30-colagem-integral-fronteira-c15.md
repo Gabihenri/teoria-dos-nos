@@ -2201,56 +2201,57 @@ Diário: `diario_de_pesquisa/etapa-583cz3ah7-737-c15-classes-conjugacao-quocient
 
 
 
-### 30.244 — AH.7.738-C15: subgrupos abelianos maximais
+### 30.244 — AH.7.738-C15: subgrupos abelianos maximais (versão corrigida)
 
 Com \(N=2^kD\), \(A_k=\Lambda/N\) e
 \(L_k=\{w:(H-I)w\in N\}\), temos
-\([\Lambda:L_k]=|D/2^kD|=2^{2k}\) e \(D\subseteq L_k\).
-Os subgrupos abelianos maximais são exatamente \(A_k\) e
+\([\Lambda:L_k]=2^{2k}\). Os subgrupos abelianos maximais são
+exatamente \(A_k\) e
 \[
 B_v=(L_k/N)\sqcup((v+L_k)g/N),\qquad v\in\Lambda/L_k.
 \]
-Pela AH.736, cada \(B_v\) é o centralizador de \(t_vg\), logo
-é abeliano e auto-centralizador. O próprio \(A_k\) também é
-auto-centralizador. Todo subgrupo abeliano com elemento de holonomia
-está contido em algum \(B_v\). Portanto o número exato é
+Cada \(B_v\) é o centralizador de \(t_vg\), logo é abeliano e
+auto-centralizador. O próprio \(A_k\) também é auto-centralizador.
+Todo subgrupo abeliano com elemento de holonomia está contido em
+algum \(B_v\). Portanto o número exato é
 \[
 \boxed{1+2^{2k}}.
 \]
-Todos são normais: conjugação altera o parâmetro \(v\) por elementos
-de \(D\subseteq L_k\). Resultado para M1–M3, sem identificação da
-colagem original C15 ou conclusão sobre \(Wh(C_{15})\).
+**Normalidade corrigida:** \((H-I)D=-2D\), de modo que
+\(D\subseteq L_k\) somente para \(k=1\). Assim \(A_k\) é normal
+para todo k, enquanto \(B_v\) é normal somente para k=1; para
+k≥2 os \(B_v\) não são normais. A maximalidade e a contagem não
+dependem da normalidade. Resultado para M1–M3, sem identificação da
+colagem original C15 nem conclusão sobre \(Wh(C_{15})\).
 
 Verificador: `verificadores/ah7738_c15_maximal_abelian_subgroups.py`.
 Diário: `diario_de_pesquisa/etapa-583cz3ah7-738-c15-subgrupos-abelianos-maximais-2027-01-01.md`.
 
 
+### 30.245 — AH.7.739-C15: interseções e quociente central (versão corrigida)
 
-### 30.245 — AH.7.739-C15: interseções e quociente central
-
-Seja \(Z=Z(Q_k)=L_k/(2^kD)\). Como \(D\subseteq L_k\), a ação
-de holonomia é trivial em \(\Lambda/L_k\), e o quadrado de qualquer
-elemento \(t_vg\) pertence a \(L_k\). Assim,
+Seja \(Z=Z(Q_k)=L_k/(2^kD)\). A ação induzida de holonomia
+em \(\Lambda/L_k\cong C_{2^k}^2\) é inversão. Portanto
 \[
-Q_k/Z\cong C_{2^k}\times C_{2^k}\times C_2.
+Q_k/Z\cong (C_{2^k}\times C_{2^k})\rtimes_{-I} C_2
+=\operatorname{Dih}(C_{2^k}^2).
 \]
-As imagens dos maximais abelianos são
+Esse quociente é abeliano somente para k=1. As imagens dos
+subgrupos maximais são
 \[
 A_k/Z\cong C_{2^k}^2,\qquad B_v/Z\cong C_2.
 \]
-Os subgrupos \(B_v/Z\) são distintos e cobrem, sem sobreposição
-não trivial, os elementos do coset de holonomia em \(Q_k/Z\).
-Consequentemente, quaisquer dois subgrupos abelianos maximais
-distintos intersectam exatamente \(Z\):
+Os subgrupos \(B_v/Z\) são distintos e correspondem às classes
+do coset de holonomia. Consequentemente,
 \[
-A_k\cap B_v=Z,\qquad B_v\cap B_w=Z\quad(v+L_k\ne w+L_k).
+A_k\cap B_v=Z,\qquad B_v\cap B_w=Z
+\quad(v+L_k\ne w+L_k).
 \]
-Resultado para os modelos codificados M1–M3; não identifica a colagem
-original C15 nem resolve \(Wh(C_{15})\).
+Os \(B_v\) são normais somente para k=1. Resultado para M1–M3;
+não identifica a colagem original C15 nem resolve \(Wh(C_{15})\).
 
 Verificador: `verificadores/ah7739_c15_maximal_abelian_intersections.py`.
 Diário: `diario_de_pesquisa/etapa-583cz3ah7-739-c15-intersecoes-quociente-centro-2027-01-01.md`.
-
 
 
 **Errata AH.738–739 (2027-01-01):** a inclusão \(D\subseteq L_k\) vale somente para \(k=1\), pois \((H-I)D=-2D\). Para todo k, a ação induzida de holonomia em \(\Lambda/L_k\cong C_{2^k}^2\) é inversão. Assim, \(Q_k/Z(Q_k)\cong\operatorname{Dih}(C_{2^k}^2)\), que é abeliano apenas em k=1. Os subgrupos \(B_v\) são normais apenas em k=1; para k≥2 não são normais. As fórmulas de maximalidade, contagem \(1+2^{2k}\) e interseções iguais a Z permanecem válidas. Verificadores e diários corrigidos; nova CI pendente.

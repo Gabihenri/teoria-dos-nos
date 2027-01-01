@@ -1,7 +1,7 @@
 # AH.7.734-C15 — camadas dos quocientes nilpotentes
 
 **Data:** 2027-01-01  
-**Estado:** cálculo algébrico exato; CI dedicada a confirmar.
+**Estado:** homologada por CI corrigida (run 53132800493; job verify, etapa Verify quotient lattice layers). A execução anterior 53123518903 falhou; o verificador foi reforçado e a nova execução passou.
 
 Defina \(Q_k=\Gamma/(2^kD)\), com \(D=[\Gamma,\Gamma]\cong\mathbb Z^2\)
 e \(k\ge1\). Da AH.733, a série central inferior é

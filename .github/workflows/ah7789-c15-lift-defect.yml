@@ -1,0 +1,18 @@
+name: AH.7.789-C15 lift defect finite model
+on:
+  push:
+    paths:
+      - 'verificadores/ah7789_c15_integral_lift_defect_finite_model.py'
+      - 'diario_de_pesquisa/etapa-583cz3ah7-789-c15-levantamentos-defeito-palavra-ba-cubo-2027-01-01.md'
+      - '.github/workflows/ah7789-c15-lift-defect.yml'
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Verify lift defect in finite model
+        run: python verificadores/ah7789_c15_integral_lift_defect_finite_model.py

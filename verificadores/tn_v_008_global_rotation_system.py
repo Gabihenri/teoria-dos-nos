@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""AH.7.861: global labeled rotation-system and boundary-order comparison.
+"""AH.7.861: global labeled rotation-system obstruction certificate.
 
 All geometric predicates are evaluated over exact rational coordinates.
 """

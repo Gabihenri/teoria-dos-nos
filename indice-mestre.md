@@ -472,3 +472,5 @@
 - **AH.7.719-C15** — carga geodésica máxima dos vértices: máximo 6 (8 árvores, multiplicidade 2), 7 (1 árvore, multiplicidade 2), 8 (6 árvores, multiplicidade 1). CI 53116845783 aprovada. Diário: `diario_de_pesquisa/etapa-583cz3ah7-719-c15-carga-maxima-vertices-2027-01-01.md`.
 
 - **AH.7.720-C15** — incidência entre maximizadores: classes conjuntas (8,8,2,1):6; (9,6,1,2):8; (9,7,1,2):1. Há exatamente duas incidências em cada árvore. CI 53117435588 aprovada. Diário: `diario_de_pesquisa/etapa-583cz3ah7-720-c15-incidencia-maximizadores-carga-2027-01-01.md`.
+
+- **AH.7.721-C15** — ação da involução nas 15 árvores: nove órbitas (3 unitárias, 6 duplas); estabilizadores de ordem 2 em três árvores e triviais nas outras doze. Quatro classes de assinatura de maximizadores. CI 53117678410 aprovada. Diário: `diario_de_pesquisa/etapa-583cz3ah7-721-c15-orbitas-estabilizadores-maximizadores-2027-01-01.md`.

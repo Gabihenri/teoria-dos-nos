@@ -2325,3 +2325,22 @@ original C15 nem conclusão sobre \(Wh(C_{15})\).
 
 Verificador: `verificadores/ah7742_c15_normalizer_action_commutators.py`.
 Diário: `diario_de_pesquisa/etapa-583cz3ah7-742-c15-acao-normalizador-comutadores-2027-01-01.md`.
+
+
+
+### 30.249 — AH.7.743-C15: automorfismos internos do normalizador
+
+Para \(N_v=N_{Q_k}(B_v)\), as etapas anteriores fornecem
+\(Z(N_v)=Z(Q_k)\) e \(N_v/Z(N_v)\cong C_2^3\). Como
+\(\operatorname{Inn}(N_v)\cong N_v/Z(N_v)\), segue que
+\[
+\boxed{\operatorname{Inn}(N_v)\cong C_2^3.}
+\]
+O grupo de automorfismos internos tem ordem oito, é abeliano e tem
+expoente dois. Isso determina apenas \(\operatorname{Inn}(N_v)\);
+não determina \(\operatorname{Aut}(N_v)\) nem
+\(\operatorname{Out}(N_v)\). Escopo: modelos M1–M3, sem identificação
+da colagem original C15 e sem conclusão sobre \(Wh(C_{15})\).
+
+Verificador: `verificadores/ah7743_c15_inner_automorphism_quotient.py`.
+Diário: `diario_de_pesquisa/etapa-583cz3ah7-743-c15-automorfismos-internos-normalizador-2027-01-01.md`.

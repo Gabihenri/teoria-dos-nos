@@ -1804,3 +1804,8 @@ A CI [53106120451](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/5310
 ## 30.204 — AH.7.698-C15: perfis de folhas dos cortes mínimos
 
 A CI [53106444989](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/53106444989) confirmou os perfis residuais dos dois cortes mínimos do núcleo padrão sem pontes. O corte {S0,S2}, com graus removidos [10,15], deixa seis componentes unitárias e uma componente de tamanho 10. O corte {S1,S2}, com graus [9,15], deixa cinco componentes unitárias e uma componente de tamanho 11. Os rótulos exatos dos vértices isolados também foram verificados. A diferença é uma classificação combinatória do grafo de incidência, sem conclusão topológica. Ver [registro AH.7.698-C15](../diario_de_pesquisa/etapa-583cz3ah7-698-c15-perfis-folhas-cortes-minimos-2027-01-01.md).
+
+
+## 30.205 — AH.7.699-C15: sobreposição dos conjuntos de folhas
+
+A CI [53107101645](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/53107101645) confirmou que os conjuntos de vértices isolados pelos cortes {S0,S2} e {S1,S2} são disjuntos: suas cardinalidades são 6 e 5, a interseção é vazia e a união contém 11 vértices. Assim, apesar de os cortes partilharem S2, nenhum vértice isolado por um deles é isolado pelo outro. Resultado restrito ao grafo finito de incidência padrão sem pontes; sem conclusão topológica. Ver [registro AH.7.699-C15](../diario_de_pesquisa/etapa-583cz3ah7-699-c15-sobreposicao-conjuntos-folhas-cortes-2027-01-01.md).

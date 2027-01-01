@@ -97,3 +97,8 @@ Foi preparado um [rascunho de síntese algébrica](capitulo-30-sintese-algebrica
 ### Capítulo 30 — síntese de Cartan–Leray e cohomologia
 
 Rascunho de leitura das seções 30.27–30.104: [síntese de Cartan–Leray e cohomologia](capitulo-30-sintese-cartan-leray-cohomologia-rascunho.md). Inclui as correções de escopo AH.517/522, a conclusão AH.568–569, a derivação por cadeias AH.496–497 e a correção do ansatz AH.533. Exige revisão matemática independente; não está liberado para submissão.
+
+
+### Capítulo 30 — extensões centrais e estabilizadores
+
+Rascunho de leitura das seções 30.105–30.134: [síntese de extensões centrais e estabilizadores](capitulo-30-sintese-extensoes-centrais-estabilizadores-rascunho.md). Inclui as correções da base saturada de M3, a conjugação integral M2–M3 e a classificação de extensões centrais por (C_2) com ação trivial, sem extrapolar para núcleos gerais.

@@ -1264,3 +1264,10 @@ Detalhes: [AH.7.554-C15](../../diario_de_pesquisa/etapa-583cz3ah7-554-c15-natura
 Para \(F:N_3\to N_2\) induzida por \(P^{-1}\), o vetor de expoentes transforma-se por \(v_2=P^{-1}v_3\). Logo, o levantamento central \(L_{r_3}(v_3,k)=(v_3,k+r_3^Tv_3)\) corresponde a \(L_{r_2}\), com \(r_2=P^Tr_3\pmod2\). A igualdade \(r_2^Tv_2=r_3^Tv_3\) prova a comutatividade do transporte. A verificação computacional de todos os 16 vetores está pendente.
 
 Detalhes: [AH.7.555-C15](../../diario_de_pesquisa/etapa-583cz3ah7-555-c15-covariancia-levantamentos-centrais-m2-m3-2026-12-31.md).
+
+
+## 30.123 — AH.7.556-C15: correção da base integral de M3
+
+A base M3 anteriormente usada, \((-2,0,3,0),(-1,-3,0,3)\), tinha gcd dos menores máximos igual a 3 e, portanto, gerava sub-reticulado de índice 3. A base integral saturada corrigida é \((2,0,-3,0),(1,-1,-2,1)\), que é exatamente a imagem da base de M2 por \(P\). AH.542 e AH.544 foram atualizadas; as auditorias dependentes precisam ser reexecutadas. Também foi corrigida em AH.553 a comparação de expoentes para usar \(P^{-1}H_3e_i\).
+
+Detalhes: [AH.7.556-C15](../../diario_de_pesquisa/etapa-583cz3ah7-556-c15-correcao-base-integral-m3-transporte-estabilizador-2026-12-31.md).

@@ -140,3 +140,8 @@ A próxima etapa deve explorar uma pergunta matemática distinta e não apenas r
 
 - [AH.7.684-C15 — conectividade por arestas](../diario_de_pesquisa/etapa-583cz3ah7-684-c15-conectividade-arestas-2027-01-01.md) — conectividade 3 em ambas as componentes não triviais, com um único corte mínimo em cada; CI aprovada.
 - [Capítulo 30, seção 30.190](30-colagem-integral-fronteira-c15.md) — resultados e limites de interpretação.
+
+## Atualização AH.7.685-C15 — vizinhança do vértice isolado
+
+- [AH.7.685-C15 — vizinhança do vértice isolado](../diario_de_pesquisa/etapa-583cz3ah7-685-c15-vizinhanca-vertice-isolado-2027-01-01.md) — corte mínimo por arestas igual à estrela de um vértice de grau 3 em cada grafo; CI aprovada.
+- [Capítulo 30, seção 30.191](30-colagem-integral-fronteira-c15.md) — resultado e limites de interpretação.

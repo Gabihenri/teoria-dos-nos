@@ -579,3 +579,8 @@ A CI [53106444989](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/5310
 ## Atualização editorial — AH.7.699-C15 (01/01/2027)
 
 A CI [53107101645](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/53107101645) confirmou que os dois cortes mínimos do núcleo padrão isolam conjuntos disjuntos: seis vértices no corte {S0,S2} e cinco no corte {S1,S2}. A união contém 11 vértices. Resultado combinatório, sem conclusão topológica. Consulte o [registro AH.7.699-C15](diario_de_pesquisa/etapa-583cz3ah7-699-c15-sobreposicao-conjuntos-folhas-cortes-2027-01-01.md) e a [seção 30.205](docs/pesquisa/30-colagem-integral-fronteira-c15.md).
+
+
+## Atualização editorial — AH.7.700-C15 (01/01/2027)
+
+A CI [53107865091](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/53107865091) confirmou que quatro vértices do lado L não pertencem a nenhum dos conjuntos de folhas dos cortes mínimos. Todos têm grau 3 e vizinhança {S0,S1,S2}. Resultado combinatório, sem conclusão topológica. Consulte o [registro AH.7.700-C15](diario_de_pesquisa/etapa-583cz3ah7-700-c15-complemento-uniao-folhas-2027-01-01.md) e a [seção 30.206](docs/pesquisa/30-colagem-integral-fronteira-c15.md).

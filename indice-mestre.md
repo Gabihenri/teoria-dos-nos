@@ -756,3 +756,8 @@ A prioridade imediata é preparar o Livro, Volume I de Teoria dos Nós. Dossiê 
 - **AH.7.858 — homologada:** CI `53196742957` (success). AH.853/AH.851 revalidadas; 32 pares adjacentes auditados, 28 instantes de colinearidade, zero retornos/sobreposições e zero segmentos degenerados. O levantamento constante `z_A=2`, `z_B=1`, `z_C=0` preserva A>B>C em todo o movimento. Para a candidata PL específica com seis extremos fixos, obtém-se uma família contínua de embeddings e, por extensão de isotopia, uma isotopia ambiente relativa aos extremos.
 
 - **AH.7.859 — homologada:** CI `53196999467` (success). O SVG Before corresponde combinatoriamente ao modelo normal-form do Capítulo 33 em `t=+1/4`; o SVG After, em `t=-1/4`. A ordem de cruzamentos rotulados ao longo de A, B e C e a altura A>B>C coincidem. A direção temporal do SVG é inversa à direção crescente do parâmetro do Capítulo 33. Não foi certificada conjugação ambiente ponto a ponto.
+
+
+**Resultado CI AH.7.860:** execução `53197323811` concluída com sucesso. Nos painéis Before e After, os três cruzamentos rotulados AB, AC e BC têm sistemas locais de rotação cíclica compatíveis com os do modelo normal-form do Capítulo 33, por comparação exata das quatro semirretas incidentes. A comparação preserva a orientação do plano (admite apenas rotação cíclica, não reversão). Isso confirma a equivalência combinatória local das vizinhanças de cruzamento, em complemento à ordem dos cruzamentos e aos dados over/under certificados em AH.859.
+
+**Limite:** a verificação local não constrói um homeomorfismo PL global do disco que identifique simultaneamente os seis caminhos, nem uma isotopia relativa à fronteira. Portanto, a correspondência geométrica global entre o SVG e a forma normal continua pendente.

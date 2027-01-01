@@ -58,14 +58,14 @@ def main():
  sr3=r3+[p[0] for p in p3];ss3=s3+[p[1] for p in p3]
  F=lambda x:linmap(sr2,sr3,x);G=lambda x:linmap(ss2,ss3,x)
  # The 24 pairing isometries induce the admissible Hom(V,T) action.
- actions={tuple(action(A,B,tuple(int(i==j) for i in range(6))) for i in range(6)) for A,B in ah7751.ISO}
+ actions={tuple(action(A,B,tuple(int(i==j) for i in range(6))) for j in range(6)) for A,B in ah7751.ISO}
  # Represent each linear map by its six columns; compare all 64 vectors.
  fcols=tuple(F(tuple(int(i==j) for i in range(6))) for j in range(6))
  gcols=tuple(G(tuple(int(i==j) for i in range(6))) for j in range(6))
  admissible=[(A,B) for A,B in ah7751.ISO if
-   tuple(action(A,B,tuple(int(i==j) for i in range(6))) for i in range(6))==fcols]
+   tuple(action(A,B,tuple(int(i==j) for i in range(6))) for j in range(6))==fcols]
  admissible_g=[(A,B) for A,B in ah7751.ISO if
-   tuple(action(A,B,tuple(int(i==j) for i in range(6))) for i in range(6))==gcols]
+   tuple(action(A,B,tuple(int(i==j) for i in range(6))) for j in range(6))==gcols]
  print(f"pairing-isometry action image size={len(actions)} on Hom(V,T).")
  print(f"AH.805 first map F in admissible image: {bool(admissible)}.")
  print(f"AH.805 second map G in admissible image: {bool(admissible_g)}.")

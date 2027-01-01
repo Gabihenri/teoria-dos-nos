@@ -69,3 +69,9 @@ Cada par tem um cruzamento transversal, e a ordem ao longo dos três ramos é in
 ## 9. Estado de acesso público
 
 A URL pública exata foi solicitada à ferramenta de navegação, mas retornou erro interno de acesso. O workflow Pages confirma a publicação do arquivo corrigido; a inspeção visual pós-publicação permanece por confirmar externamente.
+
+## 10. Homologação consolidada após integração editorial
+
+- CI editorial mais recente **53169263818**, job **164647397893**: sucesso; as etapas “Verify editorial dossier” e “Audit Reidemeister crossing geometry” foram aprovadas.
+- Pages mais recente **53169263805**, job **164647397999**: sucesso; build, verificação de páginas, artefato e deploy concluídos.
+- A abertura direta da URL pública TN-V-008 foi tentada novamente após o deploy e retornou erro interno de acesso nesta interface. Portanto, publicação confirmada pelo Pages; inspeção visual independente pós-correção não confirmada por esta sessão.

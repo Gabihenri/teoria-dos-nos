@@ -364,3 +364,14 @@ Para cada um dos 169 pares de segmentos não adjacentes do mesmo fio, a AH.852 i
 Com a AH.851 — que encontrou zero incidências extremo-segmento nos 59 registros de eventos algébricos — a análise atual não detecta auto-interseção entre segmentos não adjacentes de um mesmo fio durante a candidata linear. Este é um resultado importante de simplicidade da candidata, mas permanece condicionado à lista de eventos derivada dos polinômios considerados. Não demonstra a isotopia planar relativa à fronteira, nem a extensão ambiente, nem substitui uma auditoria independente da completude geométrica do modelo.
 
 Verificador: `verificadores/tn_v_008_self_intersection_open_cells.py`. Diário: [AH.7.852](../diario_de_pesquisa/etapa-583cz3ah7-852-tn-v-008-certificado-celulas-abertas-2027-01-01.md).
+
+
+## 34.31. AH.853 — reconciliação de raízes e cobertura temporal reforçada
+
+A AH.853 corrige uma fragilidade da construção anterior das células abertas: intervalos isolantes sobrepostos podem representar raízes distintas, e não devem ser unidos antes de decidir igualdade algébrica. Para cada par de segmentos não adjacentes do mesmo fio, a nova rotina compara raízes por máximo divisor comum, reconhece raízes compartilhadas e refina intervalos de raízes distintas até obter separação estrita. Só então amostra cada célula complementar.
+
+A CI `53195393518` foi aprovada: 169 pares de segmentos; 59 registros de raízes reconciliados em 59 raízes algébricas distintas; intervalos isolantes estritamente separados; 228 células abertas; zero amostras com orientação nula; zero cruzamentos próprios; zero polinômios persistentemente nulos; zero interseções nos diagramas extremos. Em conjunto com AH.851, isso sustenta ausência de auto-interseção entre segmentos não adjacentes de cada fio na candidata linear, para o inventário completo dos quatro determinantes de orientação considerados.
+
+O resultado é uma auditoria de simplicidade individual dos fios. Não demonstra que a configuração dos três fios preserve exatamente os cruzamentos mútuos em todos os instantes, nem prova isotopia ambiente. Esses problemas permanecem como próximos alvos da pesquisa.
+
+Verificador: `verificadores/tn_v_008_root_separation_coverage.py`. Diário: [AH.7.853](../diario_de_pesquisa/etapa-583cz3ah7-853-tn-v-008-separacao-raizes-cobertura-celulas-2027-01-01.md).

@@ -3106,3 +3106,20 @@ extensão não abeliana com núcleo C0.
 
 Diário: `diario_de_pesquisa/etapa-583cz3ah7-783-c15-compatibilidade-conjugacao-v4-comum-2027-01-01.md`.
 CI: pendente.
+
+### 30.289 — AH.7.784-C15: pré-imagens e obstrução de colagem amalgamada
+
+Para uma extensão \(\pi:E\twoheadrightarrow S_4\), e dois
+Sylow distintos P,Q, temos
+\[
+\pi^{-1}(P)\cap\pi^{-1}(Q)=\pi^{-1}(V_4),\qquad
+\langle\pi^{-1}(P),\pi^{-1}(Q)\rangle=E.
+\]
+Seções locais coincidentes em V4 induzem um homomorfismo do
+produto amalgamado \(P*_{V_4}Q\), mas só descem a S4 se anularem
+o núcleo da projeção do amalgamado para S4. Portanto a
+compatibilidade em V4 não basta: as relações adicionais de S4
+são uma obstrução independente a verificar.
+
+Diário: `diario_de_pesquisa/etapa-583cz3ah7-784-c15-preimagens-amalgam-colagem-local-2027-01-01.md`.
+CI: pendente.

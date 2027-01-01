@@ -677,3 +677,6 @@ Pesquisa C15: AH.7.733 — série central inferior dos modelos M1–M3: \(\gamma
 
 
 Pesquisa C15 — AH.7.734: quocientes nilpotentes \(Q_k=\Gamma/2^kD\), classe \(k+1\), camadas centrais \(C_2\oplus C_2\) e derivado \(C_{2^k}\oplus C_{2^k}\). CI dedicada a confirmar.
+
+
+Pesquisa C15 — AH.7.735: centros dos quocientes nilpotentes \(Q_k=\Gamma/2^kD\): \(Z(Q_k)\cong\mathbb Z^2\oplus C_2^2\), nos três modelos.

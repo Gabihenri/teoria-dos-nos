@@ -155,3 +155,8 @@ A próxima etapa deve explorar uma pergunta matemática distinta e não apenas r
 
 - [AH.7.687-C15 — decomposição pela vizinhança do vértice isolado](../diario_de_pesquisa/etapa-583cz3ah7-687-c15-decomposicao-vizinhanca-isolado-2027-01-01.md) — componentes residuais 1+6 e 1+19; separador induz uma aresta e um triângulo; CI aprovada.
 - [Capítulo 30, seção 30.193](30-colagem-integral-fronteira-c15.md) — resultados e limites de interpretação.
+
+## Atualização AH.7.688-C15 — perfil de graus e interface do separador
+
+- [AH.7.688-C15 — perfil de graus e interface do separador](../diario_de_pesquisa/etapa-583cz3ah7-688-c15-perfil-interface-separador-2027-01-01.md) — identidade de decomposição dos graus verificada individualmente nos dois grafos; CI aprovada.
+- [Capítulo 30, seção 30.194](30-colagem-integral-fronteira-c15.md) — perfis locais e limites de interpretação.

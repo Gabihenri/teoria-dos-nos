@@ -3816,3 +3816,30 @@ resultado não é uma classificação canônica das fibras em
 geral, nem decide a cisão integral. Wh(C15) permanece aberto.
 
 Diário: diario_de_pesquisa/etapa-583cz3ah7-804-c15-intersecao-afim-comum-torcoes-m2-m3-2027-01-01.md.
+
+### 30.310 — AH.7.805-C15: equivalência afim abstrata das fibras
+
+Foram construídas F,G∈GL(6,F₂) tais que
+(F×G)(V₂)=V₃. Os núcleos das projeções laterais têm
+dimensão 3 nos dois modelos. As translações afins são
+δ_r=(0,0,0,0,0,0) e δ_s=(0,0,1,0,0,1), de modo que
+\[
+(\tau_r,\tau_s)\longmapsto
+(F\tau_r+\delta_r,\;G\tau_s+\delta_s)
+\]
+envia exatamente a fibra A₂ sobre A₃.
+
+CI: run 53142206795 concluído com sucesso. Portanto, a
+diferença coordenada entre as fibras da AH.803 desaparece
+sob mudanças independentes arbitrárias GL(6,F₂) nos dois
+blocos de twists.
+
+**Limite essencial:** não se demonstrou que F,G sejam
+induzidas por mudanças admissíveis de geradores ou por
+automorfismos dos grupos. A equivalência é apenas afim
+abstrata no espaço de parâmetros da fibra específica de
+AH.802; não implica equivalência topológica, não classifica
+outras fibras e não decide a cisão integral. Wh(C15)
+permanece em aberto.
+
+Diário: diario_de_pesquisa/etapa-583cz3ah7-805-c15-equivalencia-afim-coordenadas-torcoes-2027-01-01.md.

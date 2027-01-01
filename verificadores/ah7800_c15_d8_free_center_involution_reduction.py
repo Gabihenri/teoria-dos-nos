@@ -10,7 +10,7 @@ def inv(A):
 def mod2(A):return tuple(tuple(x%2 for x in row) for row in A)
 def involution_form(X):
  a,b=X[0];c,d=X[1]
- return (d==-a and a*a+b*c==1)
+ return X==I or X==((-1,0),(0,-1)) or (d==-a and a*a+b*c==1)
 def main():
  mats=[]
  for a,b,c,d in product(range(-8,9),repeat=4):
@@ -44,6 +44,6 @@ def main():
  print(f"Verified {tested} pairs via U_s=X U_r^-1, X^2=I, for U_r in [-3,3].")
  print(f"Explicit reflection outside the AH.796 window: X={X}, U_r={Ur}, U_s={Us}.")
  print("THEOREM: the free-center block equation is exactly X=U_s U_r in GL(2,Z), X^2=I, X≡I (mod 2).")
- print("Equivalent arithmetic form: X=[[a,b],[c,-a]], a odd, b,c even, a^2+bc=1.")
+ print("Equivalent arithmetic form: X=I, X=-I, or X=[[a,b],[c,-a]] with a odd, b,c even, a^2+bc=1.")
  print("LIMIT: the remaining finite central blocks and six twist parameters must still satisfy the full D8 relation.")
 if __name__=="__main__":main()

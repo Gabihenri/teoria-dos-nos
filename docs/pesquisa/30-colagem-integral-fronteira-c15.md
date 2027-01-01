@@ -2408,3 +2408,23 @@ maximais abelianos, órbitas e índices já corrigidos.
 
 Verificador de auditoria: `verificadores/ah7747_c15_lift_square_audit.py`.
 Diário: `diario_de_pesquisa/etapa-583cz3ah7-747-c15-auditoria-quadrados-levantamentos-2027-01-01.md`.
+
+### 30.253 — AH.7.748-C15: expoente dois do quociente normalizador-centro
+
+A lacuna metodológica da AH.747 é fechada sem supor que ordem oito
+e abelianidade bastam. Para \(Z=L_k/N\), temos
+\(N_v/Z=(W_k/L_k)\sqcup xZ\), com \(B_v/Z=\{Z,xZ\}\).
+Como \(K(W_k)=2^{k-1}D\) e \(K(L_k)=2^kD\),
+\(2W_k\subseteq L_k\); logo \(W_k/L_k\cong C_2^2\).
+Também \((xZ)^2=Z\), pois \(xZ\) é o único coset não trivial
+de \(B_v/Z\), que tem ordem dois. Como \(N_v/Z\) é abeliano,
+é gerado por três involuções e tem ordem oito. Portanto
+\[
+N_v/Z(N_v)\cong C_2^3.
+\]
+A identificação anterior de \(\operatorname{Inn}(N_v)\) com
+\(C_2^3\) fica assim justificada. Escopo: modelos M1–M3;
+não identifica a colagem original C15 nem resolve \(Wh(C_{15})\).
+
+Verificador: `verificadores/ah7748_c15_normalizer_quotient_exponent_two.py`.
+Diário: `diario_de_pesquisa/etapa-583cz3ah7-748-c15-expoente-quociente-normalizador-2027-01-01.md`.

@@ -1,3 +1,4 @@
+- [AH.7.837 — classificação algébrica dos eventos de segmentos](etapa-583cz3ah7-837-tn-v-008-classificacao-algebrica-eventos-2027-01-01.md) — classificação exata local implementada; compatibilidade simultânea pendente.
 - [AH.7.836 — classificação exata dos intervalos entre eventos](etapa-583cz3ah7-836-tn-v-008-classificacao-celulas-eventos-2027-01-01.md) — teste racional por células implementado; eventos algébricos ainda não classificados.
 - [AH.7.835 — isolamento exato das raízes dos eventos da candidata PL](etapa-583cz3ah7-835-tn-v-008-isolamento-raizes-eventos-2027-01-01.md) — isolamento algébrico exato em andamento; classificação dos eventos pendente.
 - [AH.7.834 — redução semialgébrica da interpolação PL com extremos fixos](etapa-583cz3ah7-834-tn-v-008-reducao-semialgebrica-2027-01-01.md) — candidata linear em parâmetro temporal, com extremos fixos e polinômios racionais de evento de grau no máximo dois; ainda sem certificado de isotopia.

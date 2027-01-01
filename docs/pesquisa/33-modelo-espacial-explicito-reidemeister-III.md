@@ -127,3 +127,14 @@ Para (t\ne0), os três valores são distintos; em (t=0), todos coincidem em (x=0
 A CI AH.862 (`53197831267`) também verifica a transformação (F_t(x,y,z)=(x,y+t z(z-1)/2,z)): seu jacobiano tem determinante 1, a inversa é explícita, A e B são fixados e (C_0) é levado exatamente a (C_t). Isso complementa a demonstração analítica de 33.2 com um certificado simbólico reproduzível.
 
 **Escopo:** a conclusão é do modelo normal-form deste capítulo. Não identifica ponto a ponto o modelo com as seis poligonais SVG TN-V-008; a AH.861 já mostrou por que uma equivalência planar rotulada não é a ponte correta.
+
+
+## 33.10. AH.863 — reparametrizações PL individuais dos fios
+
+A AH.863 calcula os parâmetros exatos dos cruzamentos nas poligonais transportadas ao disco comum e os associa aos parâmetros (x) da forma normal. Para cada fio e em cada painel, inclui os dois extremos marcados e os dois cruzamentos rotulados. A interpolação linear por partes entre esses nós tem inclinações estritamente positivas.
+
+No painel Before, os nós-alvo ao longo de A, B e C são, respectivamente, ((-1/2,0,1/4,1/2)), ((-1/2,0,1/8,1/2)) e ((-1/2,1/8,1/4,1/2)). No painel After, são ((-1/2,-1/4,0,1/2)), ((-1/2,-1/8,0,1/2)) e ((-1/2,-1/4,-1/8,1/2)).
+
+CI AH.863 (`53198033894`): **success**. As seis reparametrizações PL foram verificadas com aritmética racional exata. Assim, cada arco individual tem uma parametrização crescente compatível com os extremos e eventos rotulados da forma normal.
+
+**Limite:** as reparametrizações são construídas separadamente para cada arco e para cada painel. Não fornecem um único homeomorfismo planar que transporte os três fios simultaneamente, nem uma conjugação ambiente ponto a ponto entre as realizações. A obstrução global da AH.861 permanece.

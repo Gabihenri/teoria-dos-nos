@@ -1,7 +1,7 @@
 # AH.7.748-C15 — prova do expoente de N_v/Z(N_v)
 
 **Data:** 2027-01-01  
-**Estado:** prova estrutural registrada; CI dedicada pendente.
+**Estado:** homologada por CI dedicada (run `53124873543`; job `verify` e verificador concluídos com sucesso).
 
 A auditoria AH.747 observou corretamente que ordem oito e abelianidade
 não bastam, isoladamente, para identificar \(C_2^3\). A lacuna,

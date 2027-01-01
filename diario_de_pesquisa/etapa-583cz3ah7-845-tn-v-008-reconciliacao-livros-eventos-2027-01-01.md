@@ -31,3 +31,8 @@ A etapa não demonstra incidência geométrica adicional, isotopia relativa à f
 - Workflow: `.github/workflows/tn-v-008-event-ledger-reconciliation.yml`
 
 **Homologação:** somente após CI concluída com sucesso.
+
+
+## Resultado homologado da CI — 01/01/2027
+
+Workflow AH.845, run `53193945115`: **success**. O log confirmou 214 registros brutos, 108 instantes algébricos globais, 106 instantes com múltiplos registros-fonte, máximo de dois registros por instante, 214 grupos locais e zero pares persistentemente colineares. A reconciliação dos dois níveis de contagem foi aprovada; exaustividade e isotopia permanecem abertas.

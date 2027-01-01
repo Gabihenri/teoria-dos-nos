@@ -3054,4 +3054,4 @@ módulo R já classificada. Não se aplica diretamente à extensão
 integral de C0 por S4.
 
 Diário: `diario_de_pesquisa/etapa-583cz3ah7-779-c15-criterio-local-global-cisao-residual-2027-01-01.md`.
-CI: pendente.
+CI: run `53130443639` concluído com sucesso (job `verify`, etapa `Verify local-global splitting criterion`).

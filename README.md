@@ -346,3 +346,5 @@ O quociente \(W_i=H^1(F_2)/\operatorname{im}H^1(\mathbb Z)\) é útil para conta
 **AH.7.554-C15 (31/12/2026):** registrada a naturalidade algébrica das mudanças de seção sob a isomorfia M2–M3, condicionada à isomorfia de grupos e ao transporte de AH.553. CI ainda pendente; não se amplia o resultado para além do ansatz de classe dois.
 
 **AH.7.555-C15 (31/12/2026):** deduzida a transformação dos levantamentos centrais sob a conjugação M2–M3: \(r_2=P^Tr_3\pmod2\). A fórmula é estrutural; a execução computacional específica permanece pendente.
+
+**Correção AH.7.556-C15 (31/12/2026):** a base anterior de \(\ker_{\mathbb Z}(I+H_{M3})\) tinha índice 3 e não era saturada. Foi substituída por \((2,0,-3,0),(1,-1,-2,1)\), obtida pelo transporte unimodular da base de M2. As tabelas e verificações de estabilizadores precisam ser reexecutadas com essa correção.

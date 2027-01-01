@@ -30,7 +30,7 @@
 | Direitos | Textos, diagramas e tabelas do repositório são declarados CC BY 4.0, salvo indicação contrária; requer análise contratual antes de oferecer direitos exclusivos |
 | Submissão | Não enviada a nenhuma editora |
 
-**Auditoria dos capítulos 1–6:** concluída como diagnóstico editorial. O capítulo 4 tem tradução de trabalho em inglês, ainda não liberada como amostra. Consulte [a auditoria dos capítulos 1–6](audit-capitulos-01-06.md).
+**Auditoria dos capítulos 1–6:** concluída como diagnóstico editorial. Os capítulos 4 e 5 têm traduções de trabalho em inglês, ainda não liberadas como amostras. Consulte [a auditoria dos capítulos 1–6](audit-capitulos-01-06.md), as [auditorias das traduções dos capítulos 4 e 5](ch04-translation-audit.md) e o [índice dos manuscritos ingleses](../../manuscrito/en/README.md).
 
 ## Documentos desta área
 

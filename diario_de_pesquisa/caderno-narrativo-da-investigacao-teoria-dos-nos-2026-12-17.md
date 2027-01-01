@@ -876,3 +876,8 @@ O posto da imagem cup é 6 em M1, portanto todo \(H^2(M_1;\mathbb F_2)\) é gera
 Depois de completar o pareamento bar, a AH.569 calculou o produto das duas classes adicionais \(u_1,u_2\) em M1. O resultado \(u_1u_2=[c_{01}]\) é não nulo e fornece a sexta direção independente da imagem cup. A tabela completa de \(H^1(\mathbb F_2)\otimes H^1(\mathbb F_2)\to H^2(\mathbb F_2)\) foi então registrada para as bases escolhidas nos três modelos.
 
 A imagem do produto cup tem dimensão 6 em M1, cobrindo todo \(H^2(M_1;\mathbb F_2)\), e dimensão 2 em M2/M3. O resultado fecha a multiplicação em grau (1,1), mas não torna canônico o produto no quociente das classes adicionais: a tabela depende dos representantes complementares fixados. Permanecem em aberto os produtos de graus superiores e a torção de Whitehead.
+
+
+## 01/01/2027 — forma de interseção hiperbólica
+
+A AH.570 retomou a normalização de AH.505 e a estrutura spin de AH.506. O mapa de Wu força a auto-interseção de toda classe de grau dois a ser par. Como a base \((\bar z,w)\) já tinha \(\bar z^2=0\) e \(\bar z\cdot w=1\), a diagonal restante \(m=w^2\) é par. Uma mudança integral \(w'=w-(m/2)\bar z\) zera essa diagonal sem alterar o pareamento cruzado. Assim, a forma livre de interseção dos três modelos é a forma hiperbólica \(U\), par, unimodular e de assinatura \((1,1)\). Os pareamentos de ligação torsionais continuam fora deste resultado.

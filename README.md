@@ -326,3 +326,5 @@ O quociente \(W_i=H^1(F_2)/\operatorname{im}H^1(\mathbb Z)\) é útil para conta
 **Atualização AH.7.544-C15 (31/12/2026):** o estabilizador da seção é um subgrupo do centro de N_c; sua projeção sobre a rede reduzida é um subgrupo de F2². A comparação com mudanças de levantamento de AH.530 deve considerar o transporte entre apresentações, não presumir identidade das órbitas.
 
 **Atualização AH.7.545-C15 (31/12/2026):** sob t'_i=z^{r_i}t_i, a identificação interna é F_r(v,k)=(v,k+<r,v>) módulo 2. O estabilizador é transportado por F_r^{-1}; sua projeção vetorial permanece inalterada. A mudança externa s'=z^e s é trivial nos dados (phi,u).
+
+**Atualização AH.7.546-C15 (31/12/2026):** as 16 mudanças centrais de levantamento atuam por F_r(v,k)=(v,k+<r,v>). Como cada resíduo vetorial aceito no estabilizador contém ambas as coordenadas k, cada estabilizador é preservado como conjunto; representantes individuais podem ser permutados. Resultado restrito ao ansatz auditado.

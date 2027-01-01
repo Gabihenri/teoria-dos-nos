@@ -775,3 +775,4 @@ Nos casos não triviais, a ação em C₀/Γ(2) tem núcleo V₄ e imagem S₃, 
 - AH.7.805-C15: CI 53142206795 aprovada; fibras de twists M2/M3 equivalentes por transformação afim abstrata GL(6,2)×GL(6,2). Não implica equivalência de grupos nem topológica.
 - AH.7.806-C15: CI 53142626535 aprovada; a equivalência da AH.805 não é realizada pela ação natural de Isom(β) em Hom(V,T), mesmo escolhendo ações independentes nos dois fatores. Não exclui equivalências integrais mais amplas.
 - AH.7.807-C15: CI 53142937358 aprovada; C0 age trivialmente no módulo H=Hom(V,T), fixando todos os 64 twists nos 24 casos M1–M3, k=1…8. A ação sobre seções completas permanece em aberto.
+- AH.7.808-C15: CI 53143369645 aprovada; 20 elementos amostrados de Γ(2) preservam as relações D8 em 1024 seções por modelo M2/M3, k=1. Classificação integral completa permanece aberta.

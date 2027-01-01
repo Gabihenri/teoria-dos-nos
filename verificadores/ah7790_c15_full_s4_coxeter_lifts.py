@@ -126,7 +126,7 @@ def identity(F):return all(F(x)==x for x in GEN)
 def equal_maps(F,G):return all(F(x)==G(x) for x in GEN)
 def main():
     perms=[(1,0,2,3),(0,2,1,3),(0,1,3,2)] # s1=(12), s2=(23), s3=(34)
-    cases=[("M1",1),("M1",2),("M2",2),("M3",2)]
+    cases=[("M1",k) for k in range(1,9)]+[("M2",k) for k in range(2,9)]+[("M3",k) for k in range(2,9)]
     taus=list(product(range(2),repeat=6))
     for name,k in cases:
         qs=data(name,k);qmod=ah.split_data(name,k)

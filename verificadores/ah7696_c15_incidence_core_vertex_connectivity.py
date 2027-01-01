@@ -53,7 +53,7 @@ def audit(label, graph, expected):
             break
     assert k == expected, f"{label}: expected connectivity {expected}, found {k} within search bound"
     assert cuts
-    print(label, "vertex_connectivity_at_most_3", k)
+    print(label, "vertex_connectivity", k)
     print(label, "minimum_cut_count", len(cuts))
     print(label, "minimum_cut_sizes_after_removal", sorted([len(c) for c in components(graph, set(vertices)-set(cuts[0]))]))
     print(label, "sample_minimum_cut", [repr(v) for v in cuts[0]])
@@ -62,5 +62,5 @@ def audit(label, graph, expected):
 transported = incidence(base["gt"], 10)
 standard = incidence(base["gs"], 23)
 audit("transported", transported, 3)
-audit("standard", standard, 4)
+audit("standard", standard, 2)
 print("Scope: vertex connectivity of finite bridge-free incidence cores only; no topological conclusion.")

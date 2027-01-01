@@ -1526,3 +1526,8 @@ Cada segmento levantado é codificado pelos extremos módulo \(\mathbb Z^4\) e p
 ## 30.151. Auditoria dos extremos dos segmentos (AH.7.584-C15)
 
 Os extremos dos segmentos no cubo são classificados como vértices genuínos do arranjo ou cortes artificiais na fronteira do domínio fundamental. Estes últimos não devem ser tratados como 0-células do toro antes da colagem. CI pendente.
+
+
+## 30.152. Classes toroidais dos extremos (AH.7.585-C15)
+
+Os extremos dos segmentos são identificados módulo \(\mathbb Z^4\). O verificador exige cobertura dos vértices exatos e invariância das classes sob a involução afim. A operação cola pontos extremos, não segmentos; não produz ainda contagem de arestas no toro nem complexo celular. CI pendente.

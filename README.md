@@ -521,3 +521,7 @@ A CI [53099422558](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/5309
 ## Atualização editorial — AH.7.686-C15 (01/01/2027)
 
 A CI [53100070476](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/53100070476) certificou que, nos dois grafos, o separador mínimo único por vértices é exatamente a vizinhança do vértice isolado pelo corte mínimo por arestas. Resultado estritamente combinatório. Consulte o [registro AH.7.686-C15](diario_de_pesquisa/etapa-583cz3ah7-686-c15-relacao-cortes-vertices-arestas-2027-01-01.md) e a [seção 30.192](docs/pesquisa/30-colagem-integral-fronteira-c15.md).
+
+## Atualização editorial — AH.7.687-C15 (01/01/2027)
+
+A CI [53100415493](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/53100415493) certificou as decomposições residuais 1+6 e 1+19 após a remoção da vizinhança do vértice isolado. O separador induz uma aresta no grafo transportado e um triângulo no padrão. Resultado combinatório, sem conclusão topológica. Consulte o [registro AH.7.687-C15](diario_de_pesquisa/etapa-583cz3ah7-687-c15-decomposicao-vizinhanca-isolado-2027-01-01.md) e a [seção 30.193](docs/pesquisa/30-colagem-integral-fronteira-c15.md).

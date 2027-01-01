@@ -57,3 +57,11 @@ Foi criada a primeira tradução de trabalho para o manuscrito internacional:
 O texto traduz o capítulo 4 (movimentos de Reidemeister), preserva o escopo da fonte portuguesa e declara explicitamente que ainda não passou por revisão matemática independente, copy-editing ou formatação editorial. As referências de Reidemeister, Adams e Kawauchi continuam provisórias, com edição/paginação a confirmar. A tradução não é uma amostra aprovada para submissão.
 
 A ordem de produção mantém capítulos 4 e 5 como candidatos iniciais. O próximo trabalho deve cotejar a tradução com o texto português parágrafo a parágrafo, revisar as figuras I–III e completar a bibliografia antes de preparar a versão do capítulo 5.
+
+## CI da etapa
+
+A CI dedicada foi homologada no run **53160179992**, job **164618752635**, com sucesso. O verificador confirma os oito documentos do dossiê, a matriz e a proposta 1–43, os cinco SVGs conhecidos, a auditoria individual 1–6 e a existência do rascunho inglês do capítulo 4 com rótulo explícito de tradução não revisada.
+
+As execuções anteriores falharam por defeitos de sintaxe no próprio verificador e por uma comparação sensível a maiúsculas/minúsculas. Esses problemas foram corrigidos; não eram falhas dos capítulos. O verificador agora passou.
+
+A publicação Pages do commit final 228ed42a66a84de48a3fad4dd0d37e86fa634d32 está em execução no run 53160179853; não registrar como publicada até o término com sucesso.

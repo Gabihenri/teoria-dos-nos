@@ -21,7 +21,7 @@ def pair_action(U,pair,n):
  Ui=inv(U,n)
  return mm(mm(U,pair[0],n),Ui,n),mm(mm(U,pair[1],n),Ui,n)
 def generated_gamma2_image(n):
- gens=[((1,2%n),(0,1)),((1,0),(2%n,1)),((n-1,0),(0,n-1))]
+ gens=[((1,2%n),(0,1)),((1,0),(2%n,1)),((n-1,0),(0,n-1)),((n-1,0),(0,1))]
  gens=[norm(g,n) for g in gens]
  group={norm(I2,n)};front=[norm(I2,n)]
  while front:
@@ -70,6 +70,6 @@ def main():
    # Each actual integral Gamma(2)-orbit maps into one finite congruence orbit;
    # finite orbit count is an upper bound for the number of integral orbits
    # represented in this finite section collection.
- print("PASS: finite congruence orbit invariants computed for all 4096 matrix pairs.")
+ print("PASS: finite congruence orbit invariants computed for all 4096 matrix pairs, using determinant +1 and -1 generators.")
  print("LIMIT: finite congruence orbits are only obstructions to integral conjugacy; merging modulo 4/8 does not prove integral conjugacy or classify full Gamma(2)-orbits.")
 if __name__=="__main__":main()

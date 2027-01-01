@@ -12,6 +12,7 @@ on:
       - 'verificadores/ah7600_c15_dependency_chain_audit.py'
       - '.github/workflows/ah7600-c15-dependency-chain-audit.yml'
   workflow_dispatch:
+ # Audit-trigger refresh: this workflow file change requests a fresh run for the current verifier.
 permissions:
   contents: read
 jobs:

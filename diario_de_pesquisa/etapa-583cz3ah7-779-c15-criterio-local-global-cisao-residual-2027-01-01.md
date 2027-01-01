@@ -1,7 +1,7 @@
 # AH.7.779-C15 — critério local-global de cisão da extensão residual
 
 **Data:** 2027-01-01  
-**Estado:** verificador criado; CI pendente.
+**Estado:** homologada por CI corrigida (run `53130443639`; job `verify`, etapa `Verify local-global splitting criterion`, sucesso). A primeira execução falhou por erro de representação da seção cindida; o verificador foi corrigido e a execução seguinte passou.
 
 As etapas AH.776–AH.778 estabelecem
 \(H^2(S_3,R)\cong\mathbb F_2\), com a classe não nula detectada

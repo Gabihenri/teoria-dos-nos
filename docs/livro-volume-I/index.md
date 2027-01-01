@@ -77,3 +77,5 @@ A pesquisa AH permanece em frente científica independente. Em particular, a ide
 
 - [Capítulo 34 — Correspondência geométrica do SVG TN-V-008 com Reidemeister III](../pesquisa/34-correspondencia-svg-modelo-reidemeister-III.md) — coordenadas e ordem de cruzamentos extraídas dos caminhos publicados; não afirma isotopia direta do SVG.
 - [Etapa editorial 016 — auditoria da correspondência SVG/modelo](../../diario_de_pesquisa/etapa-editorial-livro-volume-I-016-correspondencia-svg-reidemeister-III-2027-01-01.md)
+
+- [Etapa editorial 017 — auditoria de consistência do TN-V-008](../../diario_de_pesquisa/etapa-editorial-livro-volume-I-017-auditoria-consistencia-tn-v-008-2027-01-01.md) — limpeza de asserção duplicada e sincronização do inventário.

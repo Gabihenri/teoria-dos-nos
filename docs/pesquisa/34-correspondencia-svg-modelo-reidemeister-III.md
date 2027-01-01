@@ -438,3 +438,12 @@ A CI AH.861 (`53197578479`) verificou exatamente essa diferença de incidência.
 Esta obstrução não contradiz o movimento de Reidemeister III: ele não é uma isotopia planar dos grafos projetados com cruzamentos rotulados. A equivalência relevante é tridimensional e admite a passagem pelo evento de projeção em que os três fios têm um ponto triplo. A AH.858 certifica a família de embeddings 3D da candidata PL específica; AH.859–860 certificam correspondências combinatórias locais com a forma normal. A AH.861 delimita corretamente o que não pode ser obtido por uma equivalência planar rotulada.
 
 Verificador: `verificadores/tn_v_008_global_rotation_system.py`. Diário: [AH.861](../diario_de_pesquisa/etapa-583cz3ah7-861-tn-v-008-sistema-rotacao-global-equivalencia-pl-2027-01-01.md).
+
+
+## 34.31. AH.862 — evento triplo como singularidade da projeção
+
+A AH.862 não tenta construir um homeomorfismo planar rotulado entre Before e After. Ela verifica a estrutura tridimensional da forma normal do Capítulo 33. Os cruzamentos projetados têm abscissas (0,t,t/2), que coincidem em (t=0). Os pontos espaciais correspondentes, contudo, têm alturas distintas (1,0,-1). A transformação ambiente explícita do Capítulo 33 tem inversa e jacobiano não nulo, fixando A e B e movendo C de (C_0) para (C_t).
+
+CI AH.862 (`53197831267`): **success**. A verificação simbólica confirma que o evento triplo é da projeção, sem colisão espacial, no modelo normal-form. Isso explica geometricamente por que a equivalência planar rotulada falha sem invalidar o movimento tridimensional.
+
+**Limite:** a verificação não constrói uma identificação ponto a ponto entre o modelo normal-form e as poligonais SVG TN-V-008. Essa ponte geométrica específica continua aberta.

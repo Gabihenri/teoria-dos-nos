@@ -591,3 +591,36 @@ A extração racional dos traços completos fornece, tanto no Before quanto no A
 Cruzamentos Before: AB ((230,250)), AC ((450,250)), BC ((22800/67,20760/67)). Cruzamentos After: AB ((450,370)), AC ((230,370)), BC ((22760/67,20780/67)). CI AH.878 (`53202953739`): **success**.
 
 O perfil abstrato coincide, mas a correspondência marcada ainda precisa ser demonstrada: devem ser preservados os rótulos A/B/C, a ordem dos vértices ao longo de cada fio e a associação de cada cruzamento ao par de fios. O resultado não certifica isotopia 3D.
+
+
+## 34.48. Reconciliação de estado — AH.848–879 (01/01/2027)
+
+Esta seção substitui qualquer leitura de que o estado do TN-V-008 esteja completo ou homologado como uma equivalência geométrica global. Ela consolida os certificados e suas limitações até AH.879.
+
+### Auditorias de simplicidade e cruzamentos
+
+AH.848–853 foram homologadas no escopo de alinhamento dos extremos e de ausência de auto-interseções de cada fio na candidata PL: a AH.853 reconciliou por MDC as 59 raízes algébricas distintas e cobriu 228 células abertas para pares não adjacentes do mesmo fio. A correção é relevante porque a AH.852 não havia decidido a igualdade de raízes antes de fundir intervalos.
+
+**AH.854 permanece não homologada.** A CI `53195876104` falhou na auditoria inter-fios por pares de segmentos. AH.855 corrigiu o censo nos extremos, contando pontos geométricos únicos: um cruzamento por par AB, AC e BC em ambos os painéis; o AC do Before tem duas incidências segmentares adjacentes, mas é um único ponto. AH.856 reuniu os eventos intermediários por instante algébrico e ponto geométrico: 108 instantes globais e cinco pontos de contato únicos (três AC, dois BC), cada um com duas incidências segmentares. Essa reconciliação explica a duplicidade de representantes, mas não converte AH.854 em certificado positivo, nem prova a constância dos cruzamentos e dos dados over/under em todo o parâmetro. AH.857 encontrou um cruzamento de cada par em 109 amostras racionais de células abertas; amostragem não é prova de constância em cada célula.
+
+### Candidata espacial e correspondência com a forma normal
+
+AH.858 certifica uma família de embeddings e isotopia ambiente relativa aos seis extremos para uma candidata PL espacial específica. Essa candidata não foi identificada com o SVG TN-V-008. AH.859–870 comparam a ordem dos eventos, sinais, alturas e sistemas locais de rotação com a forma normal, mas não constroem conjugação ambiente ponto a ponto entre o SVG e essa família. AH.871 fornece equivalências PL individuais dos arcos; elas não se combinam automaticamente em um único homeomorfismo do disco ou da 3-bola.
+
+AH.873–875 construíram mapas PL de discos marcados e transições de cartas usando os seis extremos. A AH.876 demonstrou que o leque de seis extremos não transporta os traços completos: no After há partes dos fios fora do domínio hexagonal. **Esse resultado refuta apenas a ponte específica de seis extremos; não prova a inexistência de outro homeomorfismo de discos ou triangulação comum.** AH.877 construiu envoltórias convexas que cobrem os traços completos. AH.878 extraiu os grafos planares: 15 vértices, 15 arestas, sequência de graus (1^6,2^6,4^3) em cada painel.
+
+### AH.879 — isomorfismo combinatório marcado estrito
+
+CI `53212325699` (**success**) testou a preservação simultânea dos seis extremos rotulados, dos fios A/B/C, dos cruzamentos AB/AC/BC e da orientação L→R em cada fio. As palavras dos vértices marcados são:
+
+| Fio | Before | After |
+|---|---|---|
+| A | (L_A<AB<AC<R_A) | (L_A<AC<AB<R_A) |
+| B | (L_B<AB<BC<R_B) | (L_B<BC<AB<R_B) |
+| C | (L_C<BC<AC<R_C) | (L_C<AC<BC<R_C) |
+
+A ordem dos dois cruzamentos inverte-se em todos os três fios; por isso, as nove arestas marcadas mudam. Não existe isomorfismo de grafos que preserve todos esses dados simultaneamente. A conclusão é uma obstrução à equivalência planar marcada estrita, compatível com a natureza tridimensional do movimento de Reidemeister III.
+
+### Limite epistemológico atual
+
+Até AH.879, **não foi construída uma correspondência PL global entre os traços completos do TN-V-008 e a forma normal, nem uma isotopia relativa à fronteira para o próprio TN-V-008**. AH.858 refere-se a outra candidata PL ainda não identificada com o SVG; AH.879 não é uma obstrução a isotopia ambiente 3D. Os capítulos 33 e 34 permanecem documentos técnicos parciais, não liberados para submissão e dependentes de revisão matemática externa.

@@ -338,3 +338,6 @@
 
 
 - [Etapa AH.7.651-C15 — estabilizador racional finito dos vértices comuns — 01/01/2027](diario_de_pesquisa/etapa-583cz3ah7-651-c15-estabilizador-racional-vertices-comuns-2027-01-01.md) — entre sete matrizes explícitas em \(GL(4,\mathbb Q)\), somente a identidade preserva o conjunto dos 67 vértices comuns e a rotulagem por \(\Delta\); não é uma classificação de todo \(GL(4,\mathbb Q)\).
+
+
+- [Etapa AH.7.652-C15 — estabilizador afim exato dos vértices comuns — 01/01/2027](diario_de_pesquisa/etapa-583cz3ah7-652-c15-estabilizador-afim-exato-vertices-comuns-2027-01-01.md) — enumeração exata por centroide e métrica de covariância: o estabilizador afim do conjunto finito de 67 vértices é trivial; sem conclusão sobre equivalência topológica global.

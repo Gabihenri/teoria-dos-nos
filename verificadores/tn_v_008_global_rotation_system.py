@@ -1,5 +1,8 @@
 #!/usr/bin/env python3
-"""AH.7.861: global labeled rotation-system and boundary-order comparison."""
+"""AH.7.861: global labeled rotation-system and boundary-order comparison.
+
+All geometric predicates are evaluated over exact rational coordinates.
+"""
 from pathlib import Path
 import importlib.util
 import functools

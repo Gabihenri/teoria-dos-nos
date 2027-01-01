@@ -1384,3 +1384,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa AH.7.568-C15 — pareamento global de \(H^2\), bases de extensão e coordenadas UCT/Bockstein — 01/01/2027](etapa-583cz3ah7-568-c15-pareamento-global-h2-uct-bockstein-2027-01-01.md) — posto completo 6/4/4, coordenadas do produto cup e das classes \(Sq^1\); correção da imagem da norma no cálculo AH.471; homologada por CI `53065195684`.
 
 - [Etapa AH.7.569-C15 — tabela completa do produto cup módulo dois em grau (1,1) — 01/01/2027](etapa-583cz3ah7-569-c15-tabela-completa-cup-mod2-2027-01-01.md) — fecha a tabela de \(H^1(\mathbb F_2)\otimes H^1(\mathbb F_2)\to H^2(\mathbb F_2)\); \(u_1u_2=[c_{01}]\) em M1; homologada por CI `53065582941`.
+
+- [Etapa AH.7.570-C15 — normalização integral da forma de interseção livre — 01/01/2027](etapa-583cz3ah7-570-c15-forma-intersecao-hiperbolica-2027-01-01.md) — reduz a forma par unimodular de posto dois à forma hiperbólica \(U\); CI pendente.

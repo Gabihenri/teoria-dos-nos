@@ -2667,3 +2667,27 @@ fator. O modelo finito tampouco decide a extensão integral de
 Verificador: `verificadores/ah7757_c15_finite_extension_factor_set.py`.
 CI: run 53126211141 pendente no momento do registro.
 Diário: `diario_de_pesquisa/etapa-583cz3ah7-757-c15-fator-extensao-finito-classe2-2027-01-01.md`.
+
+### 30.263 — AH.7.758-C15: critério de cociclo para levantamentos individuais
+
+Para um automorfismo candidato \((A,B)\) e uma transformação central
+compatível \(C\), define-se
+\[
+\Delta(u,v)=f(Au,Av)+C f(u,v).
+\]
+O levantamento \(\Phi(u,z)=(Au,Cz+h(u))\) preserva a lei se
+\[
+h(u+v)+h(u)+h(v)=\Delta(u,v).
+\]
+Quando \(\Delta(e_i,e_i)=0\) e
+\(\Delta(e_i,e_j)=\Delta(e_j,e_i)\), uma solução explícita é
+\(h(u)=\sum_{i<j}u_i u_j\Delta(e_i,e_j)\). O verificador testa
+essas condições e a identidade para todos os pares de \(V^2\).
+
+Esta etapa trata da existência de levantamentos individuais; não
+produz uma seção homomórfica simultânea e não decide a cisão da
+extensão final.
+
+Verificador: `verificadores/ah7758_c15_lift_cochain_criterion.py`.
+CI: run 53126441268 pendente no momento do registro.
+Diário: `diario_de_pesquisa/etapa-583cz3ah7-758-c15-criterio-cociclo-levantamentos-2027-01-01.md`.

@@ -40,7 +40,8 @@ assert "*Knotentheorie*" in ch4_en.read_text(encoding="utf-8"), "Reidemeister ti
 visuals = (BOOK / "visual-inventory.md").read_text(encoding="utf-8")
 assert "não aprovado para publicação" in visuals.lower(), "Reidemeister SVG must remain marked not approved until reviewed"
 for path in [
-    "diagramas/reidemeister-moves.svg",\n    "diagramas/reidemeister-I.svg",
+    "diagramas/reidemeister-moves.svg",
+    "diagramas/reidemeister-I.svg",
     "diagramas/unknot-reidemeister-I.svg",
     "diagramas/hopf-link.svg",
     "diagramas/hopf-group-comparison.svg",

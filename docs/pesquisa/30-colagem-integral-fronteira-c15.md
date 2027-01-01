@@ -3,6 +3,9 @@
 **Parte III — Torção de Whitehead e espaços lens**  
 **Estado editorial:** capítulo de síntese em desenvolvimento. A classe residual de \(F_3^{(4)}\) é não trivial e de ordem infinita; sua coordenada integral na base \((V_1,V_2,V_3,V_4)\) é \((0,2,0,-3)\) (AH.7.446-C15). A comparação dos multiplicadores admissíveis, a simplicidade e a homeomorfia foram analisadas nas AH.7.447–448-C15. A fronteira externa tem imagem de ordem 2 (AH.7.444-C15). As etapas AH.7.449–453-C15 calcularam a ação automórfica, a cohomologia baixa e as extensões associadas; exatamente três classes de \(H^2\) geram grupos de Bieberbach de dimensão quatro. Permanecem abertas a classificação dessas três extensões até isomorfismo/equivalência afim e sua eventual relação com \(L(15,1)\).
 
+
+> **Nota de escopo topológico (frente editorial, 01/01/2027).** Os cálculos algébricos e as classes residuais apresentados neste capítulo não encerram a identificação da colagem geométrica original C15 com os modelos algébricos auxiliares. Em particular, não se declara resolvida a torção de Whitehead da aplicação/colagem topológica original. A passagem de um representante algébrico para a torção topológica requer uma identificação e um mapa celular apropriados, com cadeia de argumentos auditada. Até essa demonstração, a questão topológica C15 permanece aberta.
+
 ## 30.1. Contexto histórico e matemático
 
 A teoria algébrica de \(K\)-grupos fornece uma linguagem para estudar como módulos e unidades se comportam quando um anel é reconstruído como produto fibrado. Os quadrados de Milnor e a sequência de Mayer–Vietoris conectam a informação dos blocos com a informação do anel colado. No estudo de espaços lens, essa estrutura é relevante porque a torção de uma equivalência celular é representada por uma classe em um grupo de Whitehead.

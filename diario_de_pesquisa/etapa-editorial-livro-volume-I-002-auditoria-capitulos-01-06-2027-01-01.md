@@ -1,0 +1,50 @@
+# Etapa editorial Livro Volume I — 002: auditoria dos capítulos 1–6
+
+**Data:** 2027-01-01  
+**Prioridade:** Livro — Volume I de Teoria dos Nós.  
+**Repositório:** Gabihenri/teoria-dos-nos, branch main.  
+**Estado:** auditoria editorial registrada; CI e publicação Pages pendentes.
+
+## Trabalho realizado
+
+Foram relidos os seis arquivos-fonte iniciais:
+- docs/pesquisa/01-programa-e-metodo.md
+- docs/pesquisa/02-estudo-de-caso-ah-722.md
+- docs/pesquisa/03-teorema-reidemeister-demonstracao-auditada.md
+- docs/pesquisa/04-movimentos-reidemeister-modelos-locais.md
+- docs/pesquisa/05-no-trivial-e-enlace-de-hopf.md
+- docs/pesquisa/06-poder-de-distincao-e-limites-dos-invariantes.md
+
+Nenhum foi marcado como pronto para submissão. A auditoria individual está em docs/livro-volume-I/audit-capitulos-01-06.md.
+
+## Decisões editoriais de trabalho
+
+1. Capítulos 4 e 5 são os candidatos mais promissores para a primeira amostra inglesa, mas dependem de revisão matemática, bibliográfica e visual.
+2. Capítulo 3 não deve ser apresentado como prova autocontida: a rota suave depende de posição geral/transversalidade e classificação dos eventos; a rota PL ainda não enumera autonomamente todos os casos locais.
+3. Capítulo 1 precisa ser convertido de protocolo de pesquisa em introdução didática.
+4. Capítulo 6 precisa de auditoria das convenções de Alexander, Jones e Milnor, e de referências bibliográficas completas.
+5. Capítulo 2 não tem ligação editorial suficientemente explicada com a sequência introdutória de teoria dos nós. Recomenda-se interlúdio, suplemento ou retirada do corpo, aguardando decisão do autor.
+
+## Figuras
+
+Foram confirmados quatro SVGs de fundamentos no inventário anterior. Ainda não são figuras aprovadas para publicação: requerem auditoria matemática, legenda, alt text EN/PT, proveniência/licença e formatos de produção da editora. O desenho de Hopf deve ser cotejado com a orientação e a convenção positiva de σ₁² antes de confirmar o sinal de linking number.
+
+## Critério de amostra
+
+A CI verifica existência, navegação e rastreabilidade. Não certifica correção matemática, revisão externa, tradução ou aceite editorial. Um capítulo só será liberado como amostra após revisão independente e conclusão das pendências específicas.
+
+## Pesquisa AH e C15
+
+A prioridade desta etapa foi editorial. A frente AH permanece registrada e independente, com próxima etapa AH.830. A identificação da colagem geométrica original C15 com os modelos auxiliares e Wh(C15) continuam em aberto; nada nesta etapa altera esse estado.
+
+## Arquivos e navegação atualizados
+
+- docs/livro-volume-I/audit-capitulos-01-06.md
+- docs/livro-volume-I/chapter-map-pt.md
+- docs/livro-volume-I/index.md
+- mkdocs.yml
+- README.md
+- indice-mestre.md
+- verificadores/book_volume_i_editorial_dossier.py
+- .github/workflows/pages.yml
+

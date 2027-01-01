@@ -906,7 +906,7 @@ Pela sequência \(0\to H^2(\mathbb Z)/2\to H^2(\mathbb F_2)\xrightarrow{\beta}H^
 - M2: livres \((-2,6)\mapsto(0,0)\), componente torsional zero;
 - M3: livres \((2,-6)\mapsto(0,0)\), componente torsional zero.
 
-Logo \(\bar x_1\bar x_2\) é não nulo em M1, com coordenadas livres \((1,0)\) e torsionais \((0,1)\), e é zero em M2/M3. Isso não determina todos os produtos com as classes adicionais de \(H^1(\mathbb F_2)\) que não levantam integralmente; essa tabela é avançada na AH.568. O resultado é compatível com AH.499: \(Sq^1(\bar x_1\bar x_2)=0\) porque a classe é redução de uma classe integral. Verificador: \`verificadores/ah7511_c15_reduce_integral_cup_mod2.py\`.
+Logo \(\bar x_1\bar x_2\) é não nulo em M1, com coordenadas livres \((1,0)\) e torsionais \((0,1)\), e é zero em M2/M3. Isso não determina todos os produtos com as classes adicionais de \(H^1(\mathbb F_2)\) que não levantam integralmente; AH.568 identifica os quadrados das classes adicionais; o produto entre as duas classes adicionais de M1 permanece em aberto. O resultado é compatível com AH.499: \(Sq^1(\bar x_1\bar x_2)=0\) porque a classe é redução de uma classe integral. Verificador: \`verificadores/ah7511_c15_reduce_integral_cup_mod2.py\`.
 
 
 ## 30.79. Quadrados das classes adicionais de \(H^1(\mathbb F_2)\) (AH.7.512-C15)
@@ -1372,4 +1372,4 @@ As avaliações nas cadeias de Tor são \((0,1)\), \((0)\), \((0)\), reproduzind
 
 A auditoria também encontrou e corrigiu a rede-norma no cálculo de AH.471: o denominador de \(H^2(C_2;M)\) é \((1+H^T)M\), para o módulo inteiro \(M=\mathbb Z^4\), e não \((1+H^T)M^{C_2}\). Isso altera as projeções livres para \((1,6),(-2,6),(2,-6)\). Em M2/M3, o produto integral é divisível por dois e sua redução módulo dois é zero; em M1 a redução é \([b_3]+[b_1]\).
 
-Verificador: \`verificadores/ah7568_c15_h2_bar_pairing.py\`. A CI específica AH.568 ainda é necessária para homologação computacional.
+Verificador: \`verificadores/ah7568_c15_h2_bar_pairing.py\`. CI `53065195684` aprovada; AH.568 homologada computacionalmente no escopo declarado.

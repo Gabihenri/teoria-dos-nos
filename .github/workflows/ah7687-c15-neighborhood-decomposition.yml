@@ -1,0 +1,22 @@
+name: AH.7.687-C15 isolate neighborhood decomposition
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'verificadores/ah7687_c15_neighborhood_decomposition.py'
+      - 'verificadores/ah7676_c15_independent_cramer_adjacency_audit.py'
+      - 'verificadores/ah7658_c15_geometric_hyperplane_dedup_audit.py'
+      - '.github/workflows/ah7687-c15-neighborhood-decomposition.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Verify isolate-neighborhood decomposition
+        run: python verificadores/ah7687_c15_neighborhood_decomposition.py

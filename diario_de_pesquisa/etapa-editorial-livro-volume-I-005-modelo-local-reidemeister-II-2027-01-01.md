@@ -50,3 +50,10 @@ Auditar o desenho por coordenadas e, em seguida, preparar o modelo local de Reid
 ## 7. Pesquisa AH
 
 A frente científica permanece independente, com próxima referência AH.830. A identificação da colagem C15 e Wh(C15) continuam em aberto.
+
+## 8. Homologação e publicação
+
+- CI editorial run **53164115171**: concluído com sucesso; job **164631119572**, etapa “Verify editorial dossier” concluída com sucesso. A verificação inclui o novo SVG RII e seus metadados declarativos.
+- GitHub Pages run **53164115107**: concluído com sucesso. Build, páginas essenciais, preparação do artefato e publicação passaram. O workflow incluiu testes para a presença de diagramas/reidemeister-II.svg e para as declarações de dois cruzamentos transversais e sinais opostos.
+- A abertura direta da página pública do capítulo e do SVG pela ferramenta de navegação retornou erro interno de acesso. Portanto, confirmo a publicação pelo workflow e pelos testes do artefato, mas não afirmo inspeção visual independente.
+- A CI verifica a estrutura e a declaração SVG; não certifica por si só a correção topológica nem a qualidade editorial da figura. TN-V-007 permanece não aprovado até revisão matemática independente.

@@ -1442,3 +1442,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa AH.7.597-C15 — invariância afim das classes de intervalos — 31/12/2026](etapa-583cz3ah7-597-c15-invariancia-afim-unioes-intervalos-2026-12-31.md) — permutação de classes sob involução afim.
 
 - [Etapa AH.7.598-C15 — transporte afim das uniões normalizadas de intervalos — 31/12/2026](etapa-583cz3ah7-598-c15-transporte-afim-unioes-intervalos-2026-12-31.md) — reparametrização racional e invariância das uniões.
+
+- [Etapa AH.7.599-C15 — involutividade nos dados finitos de segmentos — 31/12/2026](etapa-583cz3ah7-599-c15-involutividade-segmentos-toro-2026-12-31.md) — teste exato de involutividade.

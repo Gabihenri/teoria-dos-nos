@@ -32,3 +32,7 @@ Cada extremo de componente deve possuir ao menos um testemunho exato de extremo 
 ## Próximo passo
 
 AH.612-C15: comparar as incidências locais dos vértices sob a involução afim e verificar a preservação das multiplicidades de slots, sem inferir completude global.
+
+## Correção técnica posterior
+
+A CI inicial identificou que a escolha do extremo original (p ou q) estava assumindo implicitamente a orientação do vetor diretor canônico. Essa hipótese não é válida quando a orientação do segmento e a do representante canônico diferem. O verificador foi corrigido para comparar os parâmetros racionais de p e q na direção canônica e selecionar explicitamente o endpoint que realiza o extremo inferior ou superior. A homologação permanece condicionada à nova CI.

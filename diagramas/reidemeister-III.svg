@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1500" height="700" viewBox="0 0 1500 700" role="img" aria-labelledby="title desc">
 <title id="title">Reidemeister move III: one strand passes across a crossing</title>
-<desc id="desc">Two panels show three oriented strands A, B, and C with a consistent spatial height order A above B above C. In both panels every pair crosses exactly once. Strand A is the overpass at its crossings with B and C; strand B is the overpass at the B-C crossing. White gaps mark only underpassing branches. The left and right panels show the two sides of the type-III move. The triple point occurs only in the intermediate projection, not in the embedded spatial link.</desc>
+<desc id="desc">Two panels show three oriented strands A, B, and C with a consistent spatial height order A above B above C. In both panels every pair crosses exactly once. Strand A is the overpass at its crossings with B and C; strand B is the overpass at the B-C crossing. White gaps mark only underpassing branches. The left and right panels show the two sides of the type-III move. Strand endpoints and orientation arrowheads are spaced apart in both panels. The triple point occurs only in the intermediate projection, not in the embedded spatial link.</desc>
 <defs>
   <marker id="move-arrow" markerWidth="14" markerHeight="14" refX="11" refY="7" orient="auto">
     <path d="M1 1 L12 7 L1 13" fill="none" stroke="#344054" stroke-width="2"/>
@@ -28,25 +28,25 @@
 
 <!-- LEFT PANEL: A is above B, and B is above C in spatial height. -->
 <!-- C is drawn first; its underpasses are at B-C and A-C. -->
-<path class="strand" d="M120 430 L330 315 M350 305 L440 255 M460 245 L560 190" marker-end="url(#strand-arrow)"/>
+<path class="strand" d="M120 430 L330 315 M350 305 L440 255 M460 245 L600 165" marker-end="url(#strand-arrow)"/>
 <path class="under-gap" d="M330 315 L350 305 M440 255 L460 245"/>
 <!-- B passes over C, but under A. -->
 <path class="strand" d="M120 190 L220 245 M240 255 L560 430" marker-end="url(#strand-arrow)"/>
 <path class="under-gap" d="M220 245 L240 255"/>
 <!-- A passes over both B and C. -->
-<path class="strand" d="M120 250 L560 250" marker-end="url(#strand-arrow)"/>
+<path class="strand" d="M120 250 L450 250 L600 275" marker-end="url(#strand-arrow)"/>
 <text x="350" y="505" text-anchor="middle" class="label">three pairwise crossings</text>
 <text x="350" y="535" text-anchor="middle" class="small">A over B and C; B over C</text>
 
 <!-- RIGHT PANEL: A has moved across the projected B-C crossing; height order is unchanged. -->
 <!-- C is drawn first; its underpasses are at A-C and B-C. -->
-<path class="strand" d="M920 430 L1020 375 M1040 365 L1130 315 M1150 305 L1360 190" marker-end="url(#strand-arrow)"/>
+<path class="strand" d="M920 430 L1020 375 M1040 365 L1130 315 M1150 305 L1400 155" marker-end="url(#strand-arrow)"/>
 <path class="under-gap" d="M1020 375 L1040 365 M1130 315 L1150 305"/>
 <!-- B passes over C, but under A. -->
-<path class="strand" d="M920 190 L1240 365 M1260 375 L1360 430" marker-end="url(#strand-arrow)"/>
+<path class="strand" d="M920 190 L1240 365 M1260 375 L1400 470" marker-end="url(#strand-arrow)"/>
 <path class="under-gap" d="M1240 365 L1260 375"/>
 <!-- A passes over both B and C. -->
-<path class="strand" d="M920 370 L1360 370" marker-end="url(#strand-arrow)"/>
+<path class="strand" d="M920 370 L1400 330" marker-end="url(#strand-arrow)"/>
 <text x="1150" y="505" text-anchor="middle" class="label">same three pairwise crossings</text>
 <text x="1150" y="535" text-anchor="middle" class="small">same height order: A above B above C</text>
 

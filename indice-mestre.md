@@ -358,3 +358,6 @@
 
 
 - [Etapa AH.7.661-C15 — diagnóstico das classes residuais de vizinhança dos hiperplanos — 01/01/2027](diario_de_pesquisa/etapa-583cz3ah7-661-c15-diagnostico-vizinhanças-vazias-2027-01-01.md) — as classes não unitárias de AH.660 são classes de vizinhança vazia nos vértices de posto quatro: 38 hiperplanos transportados e 8 padrão, nenhum deles de fronteira. Não implica redundância, ausência de interseções de posto inferior ou automorfismo. CI 53084724062 aprovada.
+
+
+- [Etapa AH.7.662-C15 — vértices das seções dos hiperplanos no domínio — 01/01/2027](diario_de_pesquisa/etapa-583cz3ah7-662-c15-vertices-secoes-hiperplanos-dominio-2027-01-01.md) — os 38 hiperplanos transportados e 8 padrão sem vértices de posto quatro também não interceptam o cubo adaptado fechado; histogramas de vértices das seções: transportado {0:38, 4:2, 8:14, 12:2}, padrão {0:9, 1:1, 2:3, 3:2, 4:2, 8:14, 9:1, 10:1, 12:3}. CI 53084874683 aprovada.

@@ -57,24 +57,28 @@ for name,planes,vertices in (("transported",Tp,vt),("standard",Sp,vs)):
 
 # Joint color refinement: same signature-to-color dictionary is used for both graphs.
 colors={}
-for name,(ps,xs,adj) in graphs.items():
+for name,(_,_,adj) in graphs.items():
     for node in adj:
-        sig=("P",) if node[0]=="P" else ("V",)
-        colors[(name,node)]=sig
+        colors[(name,node)]=("P",) if node[0]=="P" else ("V",)
 def recolor(signatures):
     palette={sig:i for i,sig in enumerate(sorted(set(signatures.values()),key=repr))}
     return {key:palette[sig] for key,sig in signatures.items()}
 colors=recolor(colors)
 rounds=0
-while True:
+while rounds<200:
     sigs={}
     for name,(_,_,adj) in graphs.items():
         for node,neighbors in adj.items():
             sigs[(name,node)]=(colors[(name,node)],tuple(sorted(colors[(name,n)] for n in neighbors)))
     new=recolor(sigs);rounds+=1
-    if new==colors:
-        break
+    keys=list(colors)
+    same_partition=all((colors[a]==colors[b])==(new[a]==new[b])
+                       for i,a in enumerate(keys) for b in keys[i+1:])
     colors=new
+    if same_partition:
+        break
+assert rounds<200,"1-WL refinement did not stabilize within 199 rounds"
+print("joint 1-WL refinement rounds:",rounds)
 for name,(ps,xs,adj) in graphs.items():
     hist=Counter(colors[(name,node)] for node in adj)
     print(name,"stable joint 1-WL color histogram:",dict(sorted(hist.items())))

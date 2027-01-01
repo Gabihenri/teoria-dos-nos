@@ -9,7 +9,7 @@ on:
 permissions:
   contents: read
 jobs:
-  # Re-run after exact denominator cancellation fix.
+  # Re-run after exact transversality identity normalization.
   verify:
     runs-on: ubuntu-latest
     steps:

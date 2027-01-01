@@ -262,3 +262,10 @@ Diário: [AH.7.842 — deduplicação de eventos e auditoria de colinearidade pe
 A CI AH.841 (`53193050732`) foi concluída com sucesso: 214 registros de raízes, 130 chaves de pares de segmentos, nenhuma interseção própria e nenhum contato de extremos; os 214 registros foram classificados como eventos sem interseção dos segmentos finitos. A conclusão é restrita às raízes candidatas geradas pelo inventário atual e não prova exaustividade.
 
 A CI AH.842 (`53193236660`) ainda estava em execução na última consulta. A AH.843 implementa uma análise por projeção e células racionais para pares cujos quatro polinômios de orientação são identicamente nulos. Sua CI (`53193372882`) está na fila. Nenhum resultado AH.842/843 é antecipadamente homologado.
+
+
+## 34.21. Fecho do inventário de colinearidade persistente — AH.842–843
+
+A CI AH.842 (`53193236660`) examinou 394 pares de segmentos e 214 registros de raízes, agrupados em 214 grupos par-tempo. Foram classificados 0 eventos como interseção própria, 0 como contato de extremo e 214 como eventos apenas de reta-suporte. Nenhum par apresentou polinômio de orientação identicamente nulo. A AH.843 (`53193372882`) foi concluída com sucesso e encontrou zero pares persistentemente colineares, zero células projetadas e zero casos de projeção degenerada. Assim, a análise por projeção funciona como ramo de contingência vazio para os dados atuais.
+
+**Limite:** os resultados são relativos à candidata PL e ao inventário de segmentos construído. Eles não certificam uma isotopia ambiente, não demonstram o levantamento contínuo da ordem de alturas e não substituem uma prova geométrica global.

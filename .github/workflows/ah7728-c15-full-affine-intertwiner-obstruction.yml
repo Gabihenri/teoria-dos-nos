@@ -1,0 +1,19 @@
+name: AH.7.728-C15 full affine M1-M2 intertwiner obstruction
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'verificadores/ah7728_c15_full_affine_intertwiner_obstruction_m1_m2.py'
+      - '.github/workflows/ah7728-c15-full-affine-intertwiner-obstruction.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python verificadores/ah7728_c15_full_affine_intertwiner_obstruction_m1_m2.py

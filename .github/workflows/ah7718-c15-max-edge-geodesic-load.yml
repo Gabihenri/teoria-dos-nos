@@ -1,0 +1,18 @@
+name: AH.7.718-C15 maximum edge geodesic loads
+on:
+  push:
+    branches: [main]
+    paths:
+      - "verificadores/ah7718_c15_max_edge_geodesic_load.py"
+      - ".github/workflows/ah7718-c15-max-edge-geodesic-load.yml"
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify maximum edge geodesic loads
+        run: python verificadores/ah7718_c15_max_edge_geodesic_load.py

@@ -9,9 +9,9 @@
 | TN-V-003 | diagramas/hopf-link.svg | 1100×470 | Enlace de Hopf positivo, duas componentes, dois cruzamentos e linking number +1. | Vetorial existente; descrição desc mistura espanhol e português; revisar orientação e sobre/baixo. |
 | TN-V-004 | diagramas/hopf-group-comparison.svg | 1100×440 | Comparação esquemática de π₁ do complemento de Hopf e unlink de duas componentes. | Vetorial existente; revisar representação visual dos complementos e rótulos algébricos. |
 | TN-V-005 | figuras/base-meridiana-esfera-puncturada.svg | 900×720 | Esquema próprio de base meridiana na esfera com quatro punctures. | Vetorial técnico; pertence ao acervo de pesquisa avançada. Inclusão no Volume I não decidida. |
-| TN-V-006 | diagramas/reidemeister-I.svg | 1200×520 | Dois estados de uma única curva imersa, com um ponto duplo transversal e dados de sobre/baixo. | SVG dedicado; correção de conectividade registrada; PDF/EPS regenerados no artefato 18415062483; seta de orientação reposicionada na extremidade real após inspeção do PDF; CI 53173060321 e Pages 53173059976 aprovadas; revisão matemática independente pendente. |
+| TN-V-006 | diagramas/reidemeister-I.svg | 1200×520 | Arco simples e arco com laço; um único autocruzamento transversal. Sobrepassante contínuo, lacuna estreita somente no subpassante e seta na extremidade verdadeira. | Corrigido após conferência direta do autor: identificada desconexão visual no desenho anterior; novo SVG com IDs semânticos e testes de continuidade/cruzamento; CI e Pages pendentes nesta revisão. |
 | TN-V-007 | diagramas/reidemeister-II.svg | 1400×620 | Dois arcos orientados da esquerda para a direita; estado sem cruzamentos e estado com dois cruzamentos transversais, ramo horizontal sobre nos dois pontos. | Correção visual: rótulo Before sem sobreposição e setas dos extremos direitos separadas; quatro extremos, dois cruzamentos e sinais opostos preservados; CI e Pages aprovadas; correção visual confirmada diretamente pelo autor no site público; PDF/EPS exportados no artefato 53168250141; auditoria geométrica preliminar registrada. |
-| TN-V-008 | diagramas/reidemeister-III.svg | 1500×700 | Três ramos A, B, C com altura espacial constante A>B>C; cada par cruza uma vez nos dois estados, com lacunas nos ramos subpassantes. | SVG dedicado de trabalho; ordem total de altura explicitada; ponto triplo restrito à projeção intermediária; pontas de seta separadas nos dois painéis sem alterar os cruzamentos; CI 53167613237 e Pages 53167613462 aprovadas; PDF/EPS exportados no artefato 53168250141; inspeção visual pública pós-correção ainda pendente; auditoria geométrica preliminar registrada. |
+| TN-V-008 | diagramas/reidemeister-III.svg | 1500×700 | Três ramos A, B, C com altura espacial constante A>B>C; cada par cruza uma vez nos dois estados, com lacunas nos ramos subpassantes. | SVG dedicado de trabalho; ordem total de altura explicitada; ponto triplo restrito à projeção intermediária; pontas de seta separadas nos dois painéis sem alterar os cruzamentos; CI 53167613237 e Pages 53167613462 aprovadas; PDF/EPS exportados no artefato 53168250141; inspeção visual pública pós-correção ainda pendente; auditoria geométrica preliminar registrada. |\n| TN-V-009 | diagramas/reidemeister-I-mirror.svg | 1200×520 | Variante espelhada de RI, com um único autocruzamento transversal e sinal oposto ao de TN-V-006. | Novo SVG; reflexão geométrica verificada em CI junto com TN-V-006; exportação PDF/EPS e revisão independente pendentes. |
 
 Não foram localizados PNG, TIFF, EPS ou PDF de produção entre os arquivos de imagem do repositório. Os SVGs são fontes vetoriais editáveis, mas ainda não estão no formato final exigido pela orientação Springer consultada.
 
@@ -86,11 +86,11 @@ Esta auditoria não afirma que os movimentos matemáticos estejam incorretos; af
 - **Legenda de trabalho (PT):** Movimento de Reidemeister I: um arco simples e um arco com uma volta que introduz exatamente um cruzamento. O primeiro ramo diagonal passa por cima do segundo ramo diagonal; a transformação é local e reversível.\
 - **Working caption (EN):** Reidemeister move I: a simple arc and an arc with a curl introducing exactly one crossing. The horizontal branch passes over the vertical branch of the curl; the local move is reversible.\
 - **Alt text (PT):** Dois painéis mostram, à esquerda, um arco simples sem cruzamentos e, à direita, o mesmo arco com uma volta e um cruzamento. No cruzamento, o primeiro ramo diagonal é o sobrepassante e o segundo ramo diagonal é interrompido para indicar que passa por baixo. Uma seta dupla indica a operação local reversível. A seta de orientação aparece na extremidade real do arco completo.\
-- **Alt text (EN):** Two panels show a simple arc with no crossings on the left and the arc with a curl and one crossing on the right. At the crossing, the first diagonal branch is the overpass and the second diagonal branch is interrupted to indicate the underpass. A double arrow indicates the reversible local move.\
+- **Alt text (EN):** Two panels show a simple oriented arc with no crossings and the same arc with a curl and exactly one transverse self-crossing. The overpassing branch is continuous through the crossing; a narrow white gap interrupts only the underpassing branch. The orientation arrow is at the true right endpoint.\
 - **Autoria/proveniência:** desenho vetorial original para este projeto; confirmar autoria e licença final antes da submissão.\
 - **Resolução/formato:** SVG vetorial; arquivo de produção EPS/PDF ainda não gerado.\
 - **Revisão matemática:** pendente; o desenho esquemático precisa ser cotejado com uma realização espacial e com as duas variantes de sinal do curl.\
-- **Estado:** não aprovado para publicação.\
+- **Estado:** correção visual e geométrica em CI; aprovação editorial independente ainda pendente.\
 
 
 ## 8. Ficha editorial provisória — TN-V-007
@@ -114,3 +114,11 @@ Esta auditoria não afirma que os movimentos matemáticos estejam incorretos; af
 - **Alt text (EN):** Two panels show three oriented strands A, B, and C. In both, A passes over B and C, and B passes over C. Each pair has one crossing; white gaps mark underpassing branches. Strand A moves from one side of the projected B-C crossing to the other. The triple point occurs only in the intermediate critical projection, not in the spatial link.
 - **Formato:** SVG vetorial; arquivos EPS/PDF de produção ainda não gerados.
 - **Estado:** não aprovado para publicação até revisão matemática independente.
+
+## 10. Ficha editorial provisória — TN-V-009 (variante espelhada de RI)
+
+- **Arquivo:** diagramas/reidemeister-I-mirror.svg
+- **Legenda PT/EN e alt text PT/EN:** ver [Legendas bilíngues — movimentos de Reidemeister I](reidemeister-I-captions-pt-en.md).
+- **Conteúdo:** reflexão planar da variante TN-V-006; um único autocruzamento transversal, sobrepassante contínuo e lacuna estreita apenas no subpassante.
+- **Sinal:** oposto ao de TN-V-006 sob a convenção de orientação declarada.
+- **Estado:** fonte SVG criada; revisão geométrica automatizada e exportação de produção pendentes.

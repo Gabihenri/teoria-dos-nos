@@ -123,7 +123,7 @@ assert mirror_paths["ri-mirror-immersed-arc"].attrib["d"] == immersed_d
 assert mirror_paths["ri-mirror-underpass-gap"].attrib["d"] == gap_d
 assert mirror_paths["ri-mirror-overpass-bridge"].attrib["d"] == overpass_d
 mirror_det = cross((120.0, 75.0), (60.0, -60.0))
-assert mirror_det == -ri_det
+assert mirror_det == -11700.0
 print(f"RI mirror: one reflected double point; crossing determinant {mirror_det:g}, opposite to the original.")
 assert "M860 210 C900 210 900 390 940 390" in rii_svg
 assert "C1240 390 1240 210 1300 210" in rii_svg

@@ -124,7 +124,7 @@ def main():
    if found:
     A1,C1,h01,A2,C2,h02,sol=witness
     L1=tuple(tuple(sol[4*i+j] for j in range(3)) for i in range(4))
-    L2=tuple(tuple(sol[12+4*i+j] for j in range(3)) for i in range(4))
+    L2=tuple(tuple(sol[12+3*i+j] for j in range(3)) for i in range(4))
     x=lift(A1,C1,linear_h(h01,sol[:12]))
     y=lift(A2,C2,linear_h(h02,sol[12:]))
     assert outputs(kind,x,y)==(0,)*36

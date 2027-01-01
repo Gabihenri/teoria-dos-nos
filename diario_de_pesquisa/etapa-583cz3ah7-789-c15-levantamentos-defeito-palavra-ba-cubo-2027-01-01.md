@@ -1,7 +1,7 @@
 # AH.7.789-C15 — levantamentos integrais e defeito de (ba)^3
 
 **Data:** 2027-01-01  
-**Estado:** homologada por CI dedicada (run 53134544210; job verify, etapa Verify lift defect in finite model).
+**Estado:** homologada por CI dedicada (run 53134667625; job verify, etapa Verify exact integral lifts and cube defect).
 
 ## Auditoria de homologações anteriores
 

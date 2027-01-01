@@ -704,3 +704,6 @@ Pesquisa C15 — AH.7.741: normalizadores e estabilizadores dos subgrupos abelia
 
 
 Pesquisa C15 — AH.7.742: ação dos normalizadores e estrutura dos subgrupos derivados centrais.
+
+
+Pesquisa C15 — AH.7.743: grupo de automorfismos internos dos normalizadores, isomorfo a C2³.

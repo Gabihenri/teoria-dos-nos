@@ -31,7 +31,7 @@ def main():
   Xbad=((3,2),(-4,-3))
   assert X1==Xbad,(name,R1,S1,X1)
   # Find the exact AH.825 witnesses, then conjugate the full maps.
-  r,s=ah.get_pair(name,k)
+  r,s=w.ah802.get_pair(name,k)
   Rfam=w.make_family(name,k,r,4);Sfam=w.make_family(name,k,s,2)
   found=None
   for Ur,tr,RL in Rfam:

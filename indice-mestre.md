@@ -515,3 +515,6 @@
 
 - **AH.7.736-C15** — centralizadores em quocientes nilpotentes: homologada por CI `53123843965`.
 - **AH.7.737-C15** — classes de conjugação em quocientes nilpotentes: homologada por CI `53123859581`.
+
+
+- **AH.7.738-C15** — subgrupos abelianos maximais dos quocientes \(Q_k\): exatamente \(1+2^{2k}\), todos normais e auto-centralizadores. CI dedicada pendente.

@@ -71,7 +71,7 @@ assert "M735 330 C820 330 875 295 915 270 C955 245 970 170 900 150" in overpass_
 assert "915 270" in overpass_d, "overpass bridge must continue through the crossing"
 assert gap_d == "M910 265 L920 275", "underpass gap must be narrow and centered on the crossing"
 assert float(gap.attrib["style"].split(":")[-1]) == 9.0
-assert 'marker-end="url(#end)"' in immersed.attrib, "orientation arrow belongs to complete arc endpoint"
+assert immersed.attrib.get("marker-end") == "url(#end)", "orientation arrow belongs to complete arc endpoint"
 # Local tangent vectors of the two visits to the repeated point.
 ri_over_tangent = (120.0, -75.0)
 ri_under_tangent = (60.0, 60.0)

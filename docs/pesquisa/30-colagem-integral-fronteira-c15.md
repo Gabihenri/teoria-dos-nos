@@ -1324,7 +1324,7 @@ Detalhes: [AH.7.563-C15](../../diario_de_pesquisa/etapa-583cz3ah7-563-c15-recomp
 
 ## 30.131 — AH.7.564-C15: órbitas de gauge e estabilizadores
 
-A etapa confronta as órbitas de gauge de AH.532 com os estabilizadores recomputados usando kernels saturados, reutilizando as regressões AH.557–558. A análise permanece restrita ao ansatz finito de classe dois.
+A etapa confronta as órbitas de gauge de AH.532 com os estabilizadores recomputados usando kernels saturados, reutilizando as regressões AH.557–558. A CI \`53062857853\` aprovou a regressão integrada das órbitas, dos estabilizadores e do transporte M2–M3. A etapa está homologada computacionalmente apenas no ansatz finito de classe dois; não identifica órbitas com classes de \(H^2\), não classifica todas as extensões centrais e não resolve \(\operatorname{Wh}(C_{15})\).
 
 Detalhes: [AH.7.564-C15](../../diario_de_pesquisa/etapa-583cz3ah7-564-c15-orbitas-gauge-estabilizadores-2026-12-31.md).
 

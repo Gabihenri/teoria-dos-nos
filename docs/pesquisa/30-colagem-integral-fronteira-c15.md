@@ -1541,3 +1541,8 @@ Foi construída a relação entre classes de extremos e descritores de segmentos
 ## 30.154. Germes tangentes e continuidade (AH.7.587-C15)
 
 Os germes tangentes exteriores dos segmentos são reduzidos a vetores inteiros primitivos e agrupados por classe de extremo no toro. Germes opostos indicam candidatos a continuidade colinear. A concatenação não é automática: é preciso excluir interseções genuínas do arranjo e sobreposições. CI pendente.
+
+
+## 30.155. Assinaturas de incidência nos extremos (AH.7.588-C15)
+
+Para cada classe de extremo, registram-se as famílias de hiperplanos incidentes e calcula-se o posto racional das normais. Posto pelo menos quatro identifica candidatos a vértices genuínos, sem equivaler a uma classificação CW completa. A invariância afim das classes de extremos é testada. CI pendente.

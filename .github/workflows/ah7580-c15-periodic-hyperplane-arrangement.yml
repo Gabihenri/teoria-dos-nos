@@ -1,0 +1,20 @@
+name: Verify AH.7.580-C15 periodic hyperplane arrangement
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'verificadores/ah7580_c15_periodic_hyperplane_arrangement.py'
+      - '.github/workflows/ah7580-c15-periodic-hyperplane-arrangement.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  arrangement:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Verify invariant hyperplane arrangement
+        run: python verificadores/ah7580_c15_periodic_hyperplane_arrangement.py

@@ -1814,3 +1814,8 @@ A CI [53107101645](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/5310
 ## 30.206 — AH.7.700-C15: complemento da união de folhas
 
 A CI [53107865091](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/53107865091) classificou o complemento da união dos conjuntos isolados pelos dois cortes mínimos do núcleo padrão sem pontes. Dos 15 vértices do lado L, 11 pertencem à união e quatro permanecem no complemento. Esses quatro têm grau 3 e vizinhança idêntica {S0,S1,S2}. Os rótulos exatos foram reproduzidos pela CI. Trata-se de estrutura combinatória do grafo finito; sem conclusão topológica. Ver [registro AH.7.700-C15](../diario_de_pesquisa/etapa-583cz3ah7-700-c15-complemento-uniao-folhas-2027-01-01.md).
+
+
+## 30.207 — AH.7.701-C15: classes de gêmeos verdadeiros
+
+A CI [53108840111](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/53108840111) identificou exatamente três classes de vértices do lado L com vizinhanças idênticas: tamanho 4 com vizinhança {S0,S1,S2}; tamanho 5 com {S1,S2}; e tamanho 6 com {S0,S2}. As classes particionam os 15 vértices do lado L. A classe de tamanho 4 é a única adjacente aos três vértices separadores. Resultado combinatório, sem conclusão topológica. Ver [registro AH.7.701-C15](../diario_de_pesquisa/etapa-583cz3ah7-701-c15-classes-gemeos-verdadeiros-2027-01-01.md).

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""AH.7.789-C15: explicit lift defect in the finite class-two model."""
+"""AH.7.789-C15: finite lift defect and C0/H change-of-lift audit."""
 import importlib.util
 from pathlib import Path
 from itertools import product
@@ -28,13 +28,12 @@ def word_identity(La,Lb):
         u=tuple(int(j==i) for j in range(3)); generators.append((u,(0,0,0,0)))
     for i in range(4):
         z=tuple(int(j==i) for j in range(4)); generators.append(((0,0,0),z))
-    ba=compose(Lb,La)
-    w=compose(compose(ba,ba),ba)
+    ba=compose(Lb,La); w=compose(compose(ba,ba),ba)
     images=[w(x) for x in generators]
     return all(y==x for x,y in zip(generators,images)),images
 def main():
-    a=(0,1,3,2) # transposition (2 3)
-    b=(0,2,1,3) # transposition (1 2)
+    a=(0,1,3,2) # (2 3)
+    b=(0,2,1,3) # (1 2)
     Aa,Ba=affine_pair(a); Ab,Bb=affine_pair(b)
     assert (Aa,Ba) in ah.ISO and (Ab,Bb) in ah.ISO
     cases=[("M1",1),("M1",2),("M2",2),("M3",2)]
@@ -44,16 +43,27 @@ def main():
         q=ah.split_data(name,k)
         ca=ext.center_candidates(q,Aa,Ba); cb=ext.center_candidates(q,Ab,Bb)
         assert ca and cb,(name,k,"missing lift candidates")
-        la=[twist(ext.make_lift(q,Aa,item[2]),phi) for item in ca for phi in phis]
-        lb=[twist(ext.make_lift(q,Ab,item[2]),phi) for item in cb for phi in phis]
-        canonical,images=word_identity(la[0],lb[0])
-        identity_choices=0
+        la=[ext.make_lift(q,Aa,item[2]) for item in ca]
+        lb=[ext.make_lift(q,Ab,item[2]) for item in cb]
+        # Enumerate all finite center-map choices (the mod-2 C0 data).
+        c0_identity=0; c0_total=0
         for x in la:
             for y in lb:
-                if word_identity(x,y)[0]: identity_choices+=1
-        print(f"{name}, k={k}: lifts(a)={len(la)}, lifts(b)={len(lb)}; "
-              f"canonical word identity={canonical}; identity choices={identity_choices}/{len(la)*len(lb)}")
-    print("PASS: a,b mapped to affine isometries and lifted in finite class-two models.")
-    print("PASS: all central twists Hom(V,T) were included for each center lift.")
-    print("LIMIT: finite quotient only; not a calculation in integral Aut(N_v) or C0.")
+                if word_identity(x,y)[0]: c0_identity+=1
+                c0_total+=1
+        # For one fixed center-map pair, enumerate all central twists Hom(V,T).
+        ha=[twist(la[0],phi) for phi in phis]
+        hb=[twist(lb[0],phi) for phi in phis]
+        h_identity=0
+        for x in ha:
+            for y in hb:
+                if word_identity(x,y)[0]: h_identity+=1
+        canonical,images=word_identity(la[0],lb[0])
+        assert all(z[0] in V for z in images)
+        print(f"{name}, k={k}: C0-residue choices {c0_identity}/{c0_total} make w identity; "
+              f"canonical={canonical}; H-twist choices {h_identity}/{len(ha)*len(hb)}")
+    print("PASS: a,b mapped to AGL(2,F2) isometries and lifted in finite class-two models.")
+    print("PASS: all compatible mod-2 center maps C0 and all 64x64 H twists")
+    print("were tested in the stated representative cases.")
+    print("LIMIT: finite quotient only; not a calculation in integral Aut(N_v) or full C0.")
 if __name__=="__main__": main()

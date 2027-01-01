@@ -323,3 +323,6 @@ A auditoria anterior mostrou que não há uma única transformação afim global
 O resultado estabelece apenas um homeomorfismo PL auxiliar da fronteira do retângulo. Não fornece uma interpolação dos segmentos internos, não certifica ausência de colisões durante a deformação e não prova isotopia planar relativa à fronteira ou isotopia ambiente. CI AH.848 pendente.
 
 Verificador: `verificadores/tn_v_008_endpoint_relative_boundary_map.py`. Diário: [AH.7.848](../diario_de_pesquisa/etapa-583cz3ah7-848-tn-v-008-alinhamento-pl-fronteira-extremos-marcados-2027-01-01.md).
+
+
+**Resultado AH.848:** CI `53194447272` concluída com sucesso. Os seis extremos marcados foram alinhados; as duas subdivisões de fronteira preservam a ordem cíclica, e os dez triângulos de cada leque têm áreas orientadas positivas. Está certificado um homeomorfismo PL auxiliar do retângulo que estende a correspondência da fronteira. A construção não fornece isotopia dos fios internos nem prova isotopia planar/ambiente.

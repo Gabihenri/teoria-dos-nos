@@ -99,4 +99,5 @@ Verificador: \`verificadores/ah7569_c15_complete_mod2_h1_cup_table.py\`.
 
 ## Homologação
 
-Pendente da CI específica AH.569.
+**Homologada computacionalmente:** CI `53065582941`, job `164320701403`, concluída com `success` no commit `450193964c61eeb1a8b1dca1ddc10a432d80f749`. O log confirmou todas as entradas das tabelas, simetria, o produto (u_1u_2=[c_{01}]
+e0), e os postos 6, 2 e 2 da imagem cup.

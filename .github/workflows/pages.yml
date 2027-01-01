@@ -40,6 +40,10 @@ jobs:
           grep -Fq 'AH.7.730-C15' docs/pesquisa/30-colagem-integral-fronteira-c15.md
           grep -Fq 'AH.7.731-C15' docs/pesquisa/30-colagem-integral-fronteira-c15.md
           grep -Fq 'AH.7.732-C15' docs/pesquisa/30-colagem-integral-fronteira-c15.md
+          grep -Fq 'AH.7.734-C15' docs/pesquisa/30-colagem-integral-fronteira-c15.md
+          grep -Fq 'AH.7.760-C15' docs/pesquisa/30-colagem-integral-fronteira-c15.md
+          grep -Fq 'AH.7.789-C15' docs/pesquisa/30-colagem-integral-fronteira-c15.md
+          grep -Fq '53132800493' docs/pesquisa/30-colagem-integral-fronteira-c15.md
       - name: Verificar páginas essenciais
         run: |
           test -s site/index.html

@@ -1819,3 +1819,8 @@ A CI [53107865091](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/5310
 ## 30.207 — AH.7.701-C15: classes de gêmeos verdadeiros
 
 A CI [53108840111](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/53108840111) identificou exatamente três classes de vértices do lado L com vizinhanças idênticas: tamanho 4 com vizinhança {S0,S1,S2}; tamanho 5 com {S1,S2}; e tamanho 6 com {S0,S2}. As classes particionam os 15 vértices do lado L. A classe de tamanho 4 é a única adjacente aos três vértices separadores. Resultado combinatório, sem conclusão topológica. Ver [registro AH.7.701-C15](../diario_de_pesquisa/etapa-583cz3ah7-701-c15-classes-gemeos-verdadeiros-2027-01-01.md).
+
+
+### 30.208 — AH.7.702-C15: quociente pelas classes de gêmeos verdadeiros
+
+A contração das três classes L com vizinhanças idênticas (tamanhos 4, 5 e 6) produz um quociente bipartido com 6 vértices e 7 arestas. As classes C0, C1 e C2 têm vizinhanças {S0,S1,S2}, {S1,S2} e {S0,S2}, respectivamente. O perfil de graus é [2,2,2,2,3,3], com graus [2,2,3] no separador e [3,2,2] nas classes. CI 53109740797 aprovada. Trata-se de resultado combinatório finito, sem conclusão topológica.

@@ -9,6 +9,7 @@ on:
 permissions:
   contents: read
 jobs:
+  # Re-run after defining the exact normal-form parameter symbol.
   verify:
     runs-on: ubuntu-latest
     steps:

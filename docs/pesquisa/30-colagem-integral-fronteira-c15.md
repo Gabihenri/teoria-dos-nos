@@ -1551,3 +1551,8 @@ Para cada classe de extremo, registram-se as famílias de hiperplanos incidentes
 ## 30.156. Compatibilidade entre incidência e germes tangentes (AH.7.589-C15)
 
 Cruza-se cada germe tangente com as normais dos hiperplanos ativos que o anulam. O posto racional fornece um teste local de compatibilidade, sem demonstrar maximalidade de arestas nem estrutura CW completa. CI pendente.
+
+
+## 30.157. Alinhamento por translações inteiras (AH.7.590-C15)
+
+Pares de germes opostos na mesma classe toroidal são alinhados por diferenças em \(\mathbb Z^4\). Isso estabelece compatibilidade local de pontos-base no recobrimento, mas não prova adjacência dos intervalos nem maximalidade de arestas. CI pendente.

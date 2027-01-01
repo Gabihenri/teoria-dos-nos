@@ -262,3 +262,12 @@ A AH.878 converte cada diagrama em um grafo planar finito, mantendo os vértices
 Nos dois painéis, a CI `53202953739` (success) certificou 15 vértices, 15 arestas, sequência de graus (1^6,2^6,4^3), conectividade e (F=2), com (V-E+F=2). As coordenadas dos três cruzamentos foram calculadas racionalmente. Os dois diagramas possuem, portanto, o mesmo perfil de grafo planar abstrato.
 
 **Limite:** igualdade de contagens e sequência de graus não substitui um isomorfismo de grafos com rótulos, ordem dos fios e dados de cruzamento. Não prova homeomorfismo marcado dos discos nem isotopia ambiente tridimensional.
+
+
+## 33.24. AH.881 — separação espacial uniforme da candidata TN-V-008
+
+A AH.881 não altera o modelo normal-form nem afirma uma identificação ponto a ponto entre ele e o SVG. Seu papel é complementar: para a candidata PL obtida transportando os dois painéis SVG ao disco comum e interpolando os vértices correspondentes, a CI `53215873163` confirma seis extremos fixos, 38 trajetórias de vértices e contenção uniforme no quadrado `[-100,100]^2`. O levantamento com alturas constantes `z_A=2`, `z_B=1`, `z_C=0` garante separação vertical mínima 1 entre fios distintos. Com AH.851/AH.853 e os testes de segmentos adjacentes de AH.858, cada instante é uma união de três arcos PL embutidos. A família é, portanto, uma isotopia do tangle relativa aos seis extremos; o teorema PL de extensão fornece uma isotopia ambiente de `R^3` que fixa esses pontos.
+
+**Distinção:** a isotopia da candidata PL derivada do SVG está agora certificada em seu escopo. A isotopia explícita da forma normal do Capítulo 33 continua sendo uma construção separada. A equivalência ponto a ponto entre as duas realizações, e a fixação de toda a fronteira do disco de projeção, não foram demonstradas.
+
+Verificador: `verificadores/tn_v_008_uniform_spatial_separation.py`. Diário: [AH.7.881](../diario_de_pesquisa/etapa-583cz3ah7-881-tn-v-008-separacao-espacial-uniforme-2027-01-01.md).

@@ -1243,3 +1243,10 @@ Detalhes: [AH.7.551-C15](../../diario_de_pesquisa/etapa-583cz3ah7-551-c15-obstru
 A matriz P=[[1,0,0,1],[-3,1,-2,0],[-3,0,-1,-2],[0,0,0,1]] tem determinante -1 e satisfaz P H_M2=H_M3 P e P a_M2=a_M3. Portanto os pares distinguidos são integralmente equivalentes. Isso não prova equivalência dos dados centrais (c,b,q). AH.550 foi corrigida porque sua busca inicial omitia uma solução particular do sistema afim.
 
 Detalhes: [AH.7.552-C15](../../diario_de_pesquisa/etapa-583cz3ah7-552-c15-conjugacao-unimodular-m2-m3-2026-12-31.md).
+
+
+## 30.120 — AH.7.553-C15: transporte dos parâmetros centrais
+
+A matriz unimodular de AH.552 induz um transporte candidato dos parâmetros \((c,b,q)\): os comutadores são recalculados nas imagens dos geradores, os termos \(b\) são obtidos comparando as imagens de \(\varphi(t_i)\) com a forma normal determinada por \(H_{M3}\), e \(q\) é preservado porque \(Pa_{M2}=a_{M3}\). O verificador testa exaustivamente a correspondência entre os conjuntos de tuplas aceitas por AH.531. A conclusão está pendente da CI e, mesmo aprovada, será limitada ao ansatz implementado.
+
+Detalhes: [AH.7.553-C15](../../diario_de_pesquisa/etapa-583cz3ah7-553-c15-transporte-parametros-centrais-m2-m3-2026-12-31.md).

@@ -23,17 +23,17 @@ def angle_cmp(a,b):
     if d: return -1 if d>0 else 1
     return 0
 
-def cyclic_germs(path, point):
-    found=[]
-    for i,(p,q) in enumerate(zip(path,path[1:])):
+def cyclic_germs(path, other_path):
+    rays=[]
+    for p,q in zip(path,path[1:]):
         d=(q[0]-p[0],q[1]-p[1])
-        # crossing may be a vertex: collect each incident segment's ray.
-        if point==p: found.append((i,(d[0],d[1])))
-        if point==q: found.append((i+1,(-d[0],-d[1])))
-        hit=m.cross(p,q,point,point) if False else None
-    # unique by oriented ray; each crossing should have two rays per strand
+        for r,s in zip(other_path,other_path[1:]):
+            hit=m.cross(p,q,r,s)
+            if hit is not None:
+                point,u,v=hit
+                rays.extend((d,(-d[0],-d[1])))
     unique=[]
-    for _,v in found:
+    for v in rays:
         if v not in unique: unique.append(v)
     return tuple(sorted(unique,key=__import__('functools').cmp_to_key(angle_cmp)))
 
@@ -53,7 +53,7 @@ def local_rotation(paths,a,b):
     point=crossing_point(paths,a,b)
     rays={}
     for name in (a,b):
-        rays[name]=cyclic_germs(paths[name],point)
+        rays[name]=cyclic_germs(paths[name],paths[b if name==a else a])
         assert len(rays[name])==2,(name,point,rays[name])
     # Label each ray by strand and direction along its oriented path.
     entries=[]

@@ -40,3 +40,12 @@ Antes de desenhar RII, revisar o modelo RI com parametrização espacial explíc
 ## 6. Pesquisa AH
 
 A frente AH continua independente, com próxima etapa AH.830. A colagem C15 e Wh(C15) permanecem em aberto. Nenhum resultado editorial altera essas questões científicas.
+
+## 7. Homologação e publicação
+
+- CI editorial run **53162319564**: concluído com sucesso.
+- GitHub Pages run **53162319542**: concluído com sucesso no commit 1593f8d9b5494b9ca417e70da251a6255b5f8eec.
+- O workflow validou a construção do site e as páginas essenciais; a publicação foi concluída.
+- A abertura direta da página pública do inventário visual por navegador externo retornou erro interno de acesso. Portanto, não declaro inspeção visual independente da página; a evidência disponível é o workflow de publicação concluído com sucesso.
+
+A CI confirma a integridade estrutural do dossiê e a presença da figura. Não certifica a correção topológica de TN-V-006.

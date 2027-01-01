@@ -148,3 +148,16 @@ Para cada par de segmentos de fios distintos, os quatro determinantes de orienta
 Verificador: verificadores/tn_v_008_semialgebraic_candidate.py.
 
 Diário: [AH.7.834 — redução semialgébrica da interpolação PL com extremos fixos](../diario_de_pesquisa/etapa-583cz3ah7-834-tn-v-008-reducao-semialgebrica-2027-01-01.md).
+
+
+## 34.12. AH.7.835 — isolamento exato das raízes de evento
+
+A AH.7.835 aplica isolamento real de raízes sobre Q aos polinômios de orientação da candidata construída na AH.834. Cada raiz em 0<t<1 é representada por intervalo racional isolante e multiplicidade. Polinômios identicamente nulos são identificados separadamente.
+
+Uma raiz de orientação é somente um evento candidato: pode não corresponder a interseção dos segmentos finitos, ou pode representar tangência, cruzamento ou evento simultâneo. Portanto, a contagem de raízes não é interpretada como contagem de cruzamentos extras.
+
+O verificador usa SymPy para aritmética polinomial exata e isolamento de raízes: `verificadores/tn_v_008_event_root_isolation.py`.
+
+**Estado:** o método e a CI foram adicionados. A classificação geométrica dos eventos e a homologação da execução específica ainda precisam ser verificadas. Não se conclui isotopia nesta etapa.
+
+Diário: [AH.7.835 — isolamento exato das raízes dos eventos da candidata PL](../diario_de_pesquisa/etapa-583cz3ah7-835-tn-v-008-isolamento-raizes-eventos-2027-01-01.md).

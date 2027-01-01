@@ -199,3 +199,10 @@ A AH.871 constrói uma correspondência PL explícita entre cada fio poligonal t
 A aplicação entre intervalos é linear em cada um dos três subintervalos. CI AH.871 (`53200695244`) verificou que todas as inclinações são estritamente positivas nos seis casos (três fios em cada um dos dois painéis). Assim, cada componente admite um homeomorfismo PL crescente que preserva orientação, extremos e cruzamentos rotulados.
 
 **Limite:** as aplicações são construídas componente a componente. Não foi demonstrado que se estendam conjuntamente a um único homeomorfismo ambiente da 3-bola ou que sejam compatíveis com uma triangulação ambiente comum. Não se conclui conjugação ambiente global.
+
+
+## 33.17. AH.872 — compatibilidade dos extremos e das cartas coordenadas
+
+A AH.872 mostra que os seis extremos mantêm seus rótulos e pareamentos, mas não coincidem literalmente em coordenadas entre a carta do SVG transportado e a carta normalizada da forma normal corrigida. No SVG transportado, os extremos são A: ((-50,87)\to(17,-98)), B: ((-77,64)\to(100,0)), C: ((-17,98)\to(-77,-64)). Na forma normal, são A: ((-1/2,0)\to(1/2,0)), B: ((-1/2,-1/2)\to(1/2,1/2)), C: ((-1/2,1/2)\to(1/2,-1/2)).
+
+CI AH.872 (`53200945349`): **success**. A conclusão é que não se pode usar a identidade da carta coordenada como mapa de fronteira. A diferença não constitui obstrução topológica: um mapa de fronteira marcado explícito pode levar um conjunto de seis pontos ao outro. A AH.831 construiu um mapa PL entre discos abstratos marcados, mas sua compatibilidade com a parametrização completa dos fios e com uma extensão 3D comum ainda está por provar.

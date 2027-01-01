@@ -36,7 +36,9 @@ def main():
    for ts,Si in S:
     if base.identity(compose(compose(compose(Si,Ri),Si),Ri)):
      valid.append((tr,ts))
-  assert valid,(name,"no central twists solve relation")
+  if not valid:
+   print(f"{name}, k=1, U_r=U_s=T: no twist pair among 4096 satisfies SRSR=1.")
+   continue
   # The valid set is a subset of F2^12. Check whether it is an affine
   # subspace by translating by one solution and testing closure/additivity.
   zero=valid[0]
@@ -46,15 +48,13 @@ def main():
   assert (0,)*12 in V
   linear=all(xor(a,b) in V for a in V for b in V)
   if linear:
-   basis=[]
-   span={(0,)*12}
+   basis=[];span={(0,)*12}
    for v in sorted(V):
     if v not in span:
-     basis.append(v);span={xor(x,y) for x in span for y in (0,)+tuple()} if False else span
-     old=list(span);span.update(xor(x,v) for x in old)
+     basis.append(v);old=list(span);span.update(xor(x,v) for x in old)
    assert len(span)==len(V)
   print(f"{name}, k=1, U_r=U_s=T: valid twist pairs={len(valid)}/4096; affine-subspace={linear}; dimension={len(V).bit_length()-1 if linear else 'n/a'}.")
   if linear: print(f"  twist-difference span rank={len(basis)}; one base solution={zero}.")
- print("PASS: exact central twist constraints computed for fixed free blocks U_r=U_s=T.")
- print("LIMIT: this fixes one free-block pair; other involutions X and U_r remain to be classified.")
+ print("PASS: all 4096 twist pairs tested for each model at fixed free blocks U_r=U_s=T.")
+ print("LIMIT: zero solutions at this free-block pair do not rule out other involutions X or other U_r.")
 if __name__=="__main__":main()

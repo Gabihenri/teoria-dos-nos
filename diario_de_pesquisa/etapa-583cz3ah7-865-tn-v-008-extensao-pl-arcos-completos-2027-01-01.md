@@ -12,3 +12,10 @@ Se aprovada, a etapa fornece uma homeomorfia PL individual de cada arco compacto
 **Limite:** são seis aplicações individuais, não a restrição de um único homeomorfismo do disco. A AH.861 continua a impedir uma equivalência planar que preserve simultaneamente a identidade dos fios e dos cruzamentos. Não se afirma uma conjugação ambiente nem uma isotopia nova.
 
 Verificador: `verificadores/tn_v_008_full_arc_strandwise_extension.py`. Workflow: `.github/workflows/tn-v-008-full-arc-strandwise-extension.yml`.
+
+
+## Resultado da CI — 01/01/2027
+
+CI AH.865 `53198455288`: **success**. Foram estendidas as seis reparametrizações aos vértices de todas as poligonais transportadas: 76 vértices no total. Em cada fio/painel, a aplicação é PL, leva os extremos a (-1/2) e (1/2), é estritamente crescente e mantém exatamente os parâmetros dos dois cruzamentos rotulados.
+
+O certificado estabelece seis homeomorfismos PL individuais de intervalos/arcos para os arcos correspondentes da forma normal. Não fornece um mapa comum do disco nem uma conjugação ambiente. Essa distinção é necessária diante da obstrução planar da AH.861.

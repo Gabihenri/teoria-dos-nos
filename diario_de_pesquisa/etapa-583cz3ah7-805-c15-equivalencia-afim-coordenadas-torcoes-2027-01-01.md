@@ -43,3 +43,16 @@ equivalências topológicas. Logo, a equivalência é apenas
 linear-afim abstrata no espaço de parâmetros da fibra
 específica da AH.802. Não classifica outras fibras e não
 decide cisão integral nem Wh(C15).
+
+
+## Errata metodológica — AH.824
+
+A equivalência GL(6,F₂)×GL(6,F₂) aqui construída
+relaciona conjuntos de soluções da equação isolada
+SRSR=1. Como AH.824 encontrou zero levantamentos
+individuais com R⁴=1 e zero com S²=1 nos blocos fixos,
+A₂ e A₃ não são fibras de seções D8. A equivalência
+abstrata entre os conjuntos de soluções da relação
+isolada permanece correta; a interpretação como
+equivalência entre famílias de seções é retirada.
+CI 53152377342.

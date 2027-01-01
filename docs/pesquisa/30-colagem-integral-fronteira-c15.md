@@ -1729,3 +1729,9 @@ A enumeração exata de conjuntos separadores certifica conectividade por vérti
 A auditoria exaustiva identificou separador mínimo único de três vértices em cada componente não trivial. No grafo transportado, o separador induz uma aresta e a remoção produz componentes residuais de tamanhos 1 e 6; cada vértice do separador conecta-se a ambas, com contagens [1,6]. No grafo padrão, o separador induz um triângulo e a remoção produz componentes de tamanhos 1 e 19; as contagens de incidência são [1,10], [1,12] e [1,16]. A execução CI 53098534025 foi aprovada.
 
 A conclusão é estritamente combinatória: a estrutura dos separadores distingue os grafos finitos considerados, mas não estabelece equivalência nem não equivalência topológica e não determina a torção de Whitehead.
+
+## 30.190 — AH.7.684-C15: conectividade por arestas
+
+A busca exata sobre as componentes não triviais encontrou conectividade por arestas igual a 3 em ambos os grafos, com exatamente um corte mínimo em cada. No grafo transportado, a componente analisada tem 10 vértices e 30 arestas, e o corte produz componentes de tamanhos 1 e 9. No grafo padrão, são 23 vértices e 156 arestas, com componentes residuais de tamanhos 1 e 22. A CI [53098751375](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/53098751375) passou.
+
+A coincidência do valor 3 com a conectividade por vértices não identifica os grafos nem estabelece equivalência topológica. Os cortes são propriedades combinatórias das componentes finitas analisadas; a questão topológica de C15 e a classe de Whitehead pertinente continuam abertas. Ver [registro AH.7.684-C15](../diario_de_pesquisa/etapa-583cz3ah7-684-c15-conectividade-arestas-2027-01-01.md).

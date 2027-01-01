@@ -57,8 +57,16 @@ def main():
    orbit_keys=set()
    for pair in pairs:
     orbit_keys.add(min(pair_action(U,pair,n) for U in G2))
-   distinct=len(set(pairs));orbits=len(orbit_keys)
-   print(f"{name}, k=1, mod {n}: distinct ordered matrix pairs={distinct}; Gamma(2) congruence orbits={orbits}.")
+   unique_pairs=set(pairs)
+   orbit_sizes={}
+   for pair in unique_pairs:
+    key=min(pair_action(U,pair,n) for U in G2)
+    orbit_sizes[key]=orbit_sizes.get(key,0)+1
+   distinct=len(unique_pairs);orbits=len(orbit_keys)
+   size_hist={}
+   for size in orbit_sizes.values():size_hist[size]=size_hist.get(size,0)+1
+   assert size_hist=={2:8},(name,n,size_hist)
+   print(f"{name}, k=1, mod {n}: distinct ordered matrix pairs={distinct}; Gamma(2) congruence orbits={orbits}; orbit-size histogram={size_hist}.")
    # Each actual integral Gamma(2)-orbit maps into one finite congruence orbit;
    # finite orbit count is an upper bound for the number of integral orbits
    # represented in this finite section collection.

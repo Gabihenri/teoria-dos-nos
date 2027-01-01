@@ -95,8 +95,39 @@ A pesquisa AH permanece em frente científica independente. Em particular, a ide
 - [Retomada editorial 019 — reconciliação do Volume I e capítulo 30](../../diario_de_pesquisa/etapa-editorial-retomada-ciclo-019-reconciliacao-capitulo30-inventario-2027-01-01.md)
 
 
-## Atualização de estado — 01/01/2027 (AH.844–847)
+## Atualização de estado — 01/01/2027 (AH.848–879)
 
-A auditoria do TN-V-008 avançou após a última revisão editorial: AH.844 (CI `53193746538`), AH.845 (`53193945115`) e AH.846 (`53194068459`) estão homologadas. AH.846 confirmou que os 108 clusters globais de zeros de determinantes envolvem, cada um, apenas um tipo de par de fios (AB, AC ou BC); esse resultado não substitui a classificação de incidência geométrica. AH.847 cruza o ledger global com a auditoria de segmentos finitos e permanece pendente de CI (`53194250454`, última consulta: em execução).
+A atualização abaixo substitui o registro anterior AH.844–847, que estava defasado. O inventário técnico do TN-V-008 foi avançado até AH.879, mas os certificados têm escopos diferentes e não devem ser somados como se formassem uma prova única.
 
-O capítulo 34 é, portanto, um documento técnico em atualização, não um capítulo pronto para submissão. Os capítulos 33 e 34 continuam **existentes, parciais e não liberados**. As traduções inglesas dos capítulos 4 e 5 também permanecem rascunhos: a revisão do capítulo 4 ainda precisa fechar os modelos locais explícitos/citados e dados de altura das figuras; a do capítulo 5 depende, entre outros itens, da correção do SVG Hopf, da auditoria da convenção multivariável de Alexander e da normalização de Jones. Nenhum dos dois está liberado como amostra editorial.
+### Síntese auditada da pesquisa AH
+
+- **AH.848–853 — simplicidade individual e cobertura de eventos:** foram homologados o alinhamento PL dos seis extremos, inventário e incidência de auto-interseções, e a separação exata de 59 raízes algébricas distintas em 228 células abertas para os pares não adjacentes do mesmo fio. A AH.853 corrige a lacuna da AH.852, que havia unido intervalos de raízes sem decidir primeiro se eram a mesma raiz.
+- **AH.854 — não homologada:** a CI `53195876104` falhou na auditoria inter-fios. O diagnóstico inicial contou incidências por pares de segmentos, unidade que pode mudar quando um cruzamento passa por um vértice PL. **AH.855** corrigiu a contagem nos diagramas extremos por pontos geométricos únicos: AB, AC e BC têm um cruzamento em cada painel; no Before, AC aparece em dois pares de segmentos adjacentes, mas é um único ponto. **AH.856** agrupou eventos intermediários por instante algébrico e ponto geométrico: 108 instantes globais, cinco eventos de contato únicos (três AC e dois BC), cada um com duas incidências segmentares. Isso explica os contatos duplicados, mas não transforma a AH.854 em certificado homologado de preservação de cruzamentos em todas as células, nem verifica toda a coerência over/under.
+- **AH.857 — censo global em células abertas:** 109 amostras racionais, uma por célula, encontraram um ponto geométrico de cruzamento para cada par AB, AC e BC. É um censo em amostras, não uma demonstração de constância em cada célula.
+- **AH.858 — candidata PL espacial separada:** a família levantada em 3D foi certificada como família de embeddings e isotopia ambiente relativa aos seis extremos para aquela candidata específica. Ela **não foi identificada** com a realização gráfica TN-V-008.
+- **AH.859–870 — dados de comparação e forma normal:** foram verificados ordem de eventos, sinais orientados, dados over/under, sistemas locais de rotação e uma obstrução à equivalência planar global rotulada (AH.861). Os modelos normais corrigidos têm uma isotopia relativa aos extremos, mas não se demonstrou uma conjugação ambiente ponto a ponto entre essa família e o SVG TN-V-008.
+- **AH.871–875 — mapas individuais e fronteira:** há equivalências PL individuais dos seis arcos e mapas PL de fronteira para seis extremos, incluindo uma transição entre cartas. Isso não fornece um único mapa PL do disco compatível com os três traços completos.
+- **AH.876 — resultado negativo específico:** o leque construído apenas com os seis extremos foi refutado como ponte para os traços completos. No Before, os traços não coincidem sob esse mapa; no After, partes dos fios ficam fora do hexágono. Isso **não prova** que inexista outro homeomorfismo ou outra triangulação.
+- **AH.877–878 — domínios e grafos:** envoltórias convexas cobrem os traços completos; os dois grafos planares extraídos têm 15 vértices, 15 arestas, sequência de graus (1^6,2^6,4^3) e satisfazem Euler.
+- **AH.879 — isomorfismo marcado estrito:** CI `53212325699` (success) certifica que não há isomorfismo de grafos que preserve simultaneamente os seis extremos nomeados, os fios A/B/C, os cruzamentos AB/AC/BC e a orientação L→R. A ordem dos dois cruzamentos se inverte em cada fio. Essa obstrução é planar e não contradiz Reidemeister III em 3D.
+
+### Limites que permanecem explícitos
+
+1. **AH.854 continua não homologada.** AH.855–856 explicam a duplicidade de incidências por vértices PL, mas não apagam a falha da CI AH.854 nem certificam por si só a constância global dos cruzamentos e dos dados over/under.
+2. **O leque de seis extremos da AH.873/AH.875 está refutado como ponte para os fios completos pela AH.876.** Não se conclui que inexista outro homeomorfismo de discos.
+3. **Ainda não há correspondência PL global entre os traços completos do TN-V-008 e a forma normal, nem isotopia relativa à fronteira para o TN-V-008.** AH.858 é uma isotopia de uma candidata PL distinta, não identificada com o SVG; AH.871 são equivalências individuais de arcos; AH.879 é apenas uma obstrução ao isomorfismo planar marcado estrito.
+4. **A identificação topológica da colagem original C15 e a torção de Whitehead (mathrm{Wh}(C15)) permanecem em aberto.** Os cálculos em modelos auxiliares e as buscas limitadas documentadas no Capítulo 30 não resolvem essa questão.
+
+Os capítulos 33 e 34 existem como documentos técnicos parciais, mas não estão liberados para submissão editorial. Os capítulos 35–43 continuam planejados, sem arquivos-fonte. As traduções inglesas dos capítulos 4 e 5 permanecem rascunhos não liberados como amostras.
+
+### Registros e fontes de continuidade
+
+- [Capítulo 34 — correspondência do SVG TN-V-008](../pesquisa/34-correspondencia-svg-modelo-reidemeister-III.md).
+- [Capítulo 30 — colagem integral e fronteira externa em C15](../pesquisa/30-colagem-integral-fronteira-c15.md).
+- [AH.854 — auditoria inter-fios não homologada](../../diario_de_pesquisa/etapa-583cz3ah7-854-tn-v-008-auditoria-cruzamentos-entre-fios-2027-01-01.md).
+- [AH.855 — censo geométrico dos extremos](../../diario_de_pesquisa/etapa-583cz3ah7-855-tn-v-008-censo-cruzamentos-extremos-2027-01-01.md).
+- [AH.856 — agrupamento global por ponto geométrico](../../diario_de_pesquisa/etapa-583cz3ah7-856-tn-v-008-agrupamento-eventos-pontos-2027-01-01.md).
+- [AH.878 — grafo planar dos traços completos](../../diario_de_pesquisa/etapa-583cz3ah7-878-tn-v-008-grafo-planar-tracos-completos-2027-01-01.md).
+- [AH.879 — isomorfismo combinatório marcado](../../diario_de_pesquisa/etapa-583cz3ah7-879-tn-v-008-isomorfismo-grafo-marcado-2027-01-01.md).
+
+**Situação editorial:** atualização técnica registrada até AH.879; não equivale à revisão matemática externa, à liberação dos capítulos ou à submissão a uma editora.

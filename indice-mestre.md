@@ -554,3 +554,4 @@
 - **AH.7.748-C15** — prova de expoente dois: `N_v/Z(N_v) ≅ C2³`, fechando a lacuna AH.747. CI `53124873543` aprovada.
 - **AH.7.749-C15** — grupo de isometrias de β: `AGL(2,2) ≅ S4`, ordem 24; levantamento a `Aut(N_v)` ainda aberto. CI pendente.
 - **AH.7.750-C15** — realização integral da forma de comutadores β em M1–M3; as 24 isometrias classificadas em AH.749 aplicam-se aos três modelos. Levantamento a `Aut(N_v)` ainda aberto. CI pendente.
+- **AH.7.751-C15** — imagem das isometrias de β que levantam a `Aut(N_0)`: M1 dá S4 para todo k; M2/M3 dão D8 em k=1 e S4 em k≥2. CI pendente.

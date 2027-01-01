@@ -551,3 +551,4 @@
 
 - **AH.7.746-C15** — forma de comutadores \(\beta:F_2^3\times F_2^3\to F_2^2\), sobrejetiva e com radical zero; dados de quadrados dos levantamentos ainda necessários. CI pendente.
 - **AH.7.747-C15** — auditoria dos quadrados dos levantamentos: tipo de \(N_v/Z(N_v)\) e forma de comutadores permanecem provisórios até cálculo integral explícito. CI pendente.
+- **AH.7.748-C15** — prova de expoente dois: `N_v/Z(N_v) ≅ C2³`, fechando a lacuna AH.747. CI em execução.

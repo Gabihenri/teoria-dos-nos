@@ -1794,3 +1794,8 @@ A CI [53104832955](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/5310
 ## 30.202 — AH.7.696-C15: conectividade por vértices
 
 A CI [53105789289](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/53105789289) confirmou conectividade por vértices 3 no núcleo transportado e 2 no núcleo padrão. No transportado, foi encontrado um corte mínimo de três vértices (o lado separador), cuja remoção deixa seis componentes unitárias. No padrão, foram encontrados dois cortes mínimos de tamanho 2; a testemunha S0,S2 deixa componentes de tamanhos [1,1,1,1,1,1,10]. A diferença é combinatória e não determina equivalência topológica. Ver [registro AH.7.696-C15](../diario_de_pesquisa/etapa-583cz3ah7-696-c15-conectividade-vertices-nucleos-2027-01-01.md).
+
+
+## 30.203 — AH.7.697-C15: classificação dos cortes mínimos de vértices
+
+A CI [53106120451](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/53106120451) enumerou exatamente dois cortes mínimos de tamanho 2 no núcleo padrão. O corte {S0,S2} deixa sete componentes de tamanhos [1,1,1,1,1,1,10]; o corte {S1,S2} deixa seis componentes de tamanhos [1,1,1,1,1,11]. Os dois cortes compartilham S2. A decomposição é uma propriedade do grafo finito de incidência, sem conclusão topológica. Ver [registro AH.7.697-C15](../diario_de_pesquisa/etapa-583cz3ah7-697-c15-classificacao-cortes-minimos-vertices-2027-01-01.md).

@@ -82,6 +82,22 @@ def svg_cubic_segments(root, element_id):
     return segments
 
 
+
+def bezier(p0, p1, p2, p3, t):
+    u = 1.0 - t
+    return tuple(
+        u**3*p0[i] + 3*u**2*t*p1[i] + 3*u*t**2*p2[i] + t**3*p3[i]
+        for i in range(2)
+    )
+
+
+def bezier_derivative(p0, p1, p2, p3, t):
+    u = 1.0 - t
+    return tuple(
+        3*u**2*(p1[i]-p0[i]) + 6*u*t*(p2[i]-p1[i]) + 3*t**2*(p3[i]-p2[i])
+        for i in range(2)
+    )
+
 def cubic_y_crossing(segment, y_value):
     lo, hi = 0.0, 1.0
     p0,p1,p2,p3 = segment

@@ -328,3 +328,5 @@ O quociente \(W_i=H^1(F_2)/\operatorname{im}H^1(\mathbb Z)\) é útil para conta
 **Atualização AH.7.545-C15 (31/12/2026):** sob t'_i=z^{r_i}t_i, a identificação interna é F_r(v,k)=(v,k+<r,v>) módulo 2. O estabilizador é transportado por F_r^{-1}; sua projeção vetorial permanece inalterada. A mudança externa s'=z^e s é trivial nos dados (phi,u).
 
 **Atualização AH.7.546-C15 (31/12/2026):** as 16 mudanças centrais de levantamento atuam por F_r(v,k)=(v,k+<r,v>). Como cada resíduo vetorial aceito no estabilizador contém ambas as coordenadas k, cada estabilizador é preservado como conjunto; representantes individuais podem ser permutados. Resultado restrito ao ansatz auditado.
+
+**Atualização AH.7.547-C15 (31/12/2026):** o espaço F2² possui cinco subgrupos: o trivial, três subgrupos de ordem dois e o grupo inteiro. Foi criado um verificador para determinar quais aparecem nos estabilizadores dos modelos M1–M3, sem extrapolar os resultados para extensões fora do ansatz.

@@ -2860,3 +2860,28 @@ endomorfismos lineares de R e testa a equivariança e a idempotência.
 
 Diário: `diario_de_pesquisa/etapa-583cz3ah7-768-c15-endomorfismos-projetores-residuais-2027-01-01.md`.
 CI: run `53128336351` concluído com sucesso (job `verify`, etapa `Verify equivariant endomorphism ring`).
+
+### 30.274 — AH.7.769-C15: automorfismos que preservam os fatores
+
+Para a decomposição residual \(R=L\oplus P\), com L trivial
+unidimensional e P natural bidimensional, o estabilizador que
+preserva ambos os fatores é
+\[
+\operatorname{Stab}_{GL(R)}(L,P)
+\cong GL(1,2)\times GL(2,2)
+\cong S_3,
+\]
+de ordem seis. Ele coincide com o normalizador da imagem residual
+identificado na AH.767. Por outro lado,
+\[
+\operatorname{Aut}_{S_3}(R)
+=\operatorname{End}_{S_3}(R)^\times
+\cong(F_2\times F_2)^\times
+=\{I\}.
+\]
+A conjugação pelo normalizador induz todos os automorfismos de S3,
+de modo que o mapa para \(\operatorname{Aut}(S_3)\) é isomorfismo.
+A CI testa diretamente essas afirmações por enumeração finita.
+
+Diário: `diario_de_pesquisa/etapa-583cz3ah7-769-c15-automorfismos-preservam-fatores-residuais-2027-01-01.md`.
+CI: pendente.

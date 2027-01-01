@@ -12,3 +12,12 @@ O verificador calcula o centroide de cada hexágono e constrói a triangulação
 **Limite:** isso constrói um mapa PL entre discos marcados usando os extremos reais, mas não demonstra que a aplicação leve os caminhos completos dos três fios aos caminhos-alvo, nem que se estenda a um homeomorfismo tridimensional comum. A compatibilidade com as aplicações de arcos da AH.871 permanece como etapa seguinte.
 
 Verificador: `verificadores/tn_v_008_actual_marked_boundary_fan_map.py`. Workflow: `.github/workflows/tn-v-008-actual-marked-boundary-fan-map.yml`.
+
+
+## Resultado da CI — 01/01/2027
+
+CI AH.873 `53201235076`: **success**. O primeiro teste revelou que a fronteira real Before é fracamente convexa, não estritamente convexa: três pontos marcados consecutivos são colineares (um giro orientado é zero). O verificador foi corrigido para admitir esse caso sem permitir giros de sinal oposto; também exige que os seis determinantes dos triângulos do leque sejam estritamente negativos. Na execução final, todos os triângulos dos dois painéis são não degenerados e orientados consistentemente.
+
+Centros do leque: Before ((1060/3,290)), After ((360,1985/6)); centro-alvo ((0,0)). As seis razões de determinantes afins são positivas em cada painel. Logo, os seis triângulos se colam num homeomorfismo PL dos discos que envia os seis extremos reais aos seis extremos normalizados, preservando rótulos e orientação.
+
+**Limite:** o mapa de discos usa os extremos reais, mas ainda não se demonstrou que leve simultaneamente os caminhos completos dos três fios aos caminhos-alvo, nem que se estenda a uma aplicação ambiente 3D comum. A colinearidade identificada é compatível com triangulação em leque porque os triângulos com o centro são todos não degenerados.

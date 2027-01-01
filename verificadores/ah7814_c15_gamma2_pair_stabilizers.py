@@ -32,7 +32,7 @@ def main():
    A=prev.prev.prev.prev.center_free_matrix(x);B=prev.prev.prev.prev.center_free_matrix(y)
    sig=prev.prev.sig(A,B);dim=4-prev.prev.rank_q(prev.prev.comm_eq_rows(A,B))
    if dim==2:
-    assert B==A or B==prev.prev.neg(A)
+    assert B==A or B==tuple(tuple(-x for x in row) for row in A)
     in_gamma2=(mod2(A)==I)
     # C_GL2Z={±I,±A}; intersect with Gamma(2).
     stab=4 if in_gamma2 else 2

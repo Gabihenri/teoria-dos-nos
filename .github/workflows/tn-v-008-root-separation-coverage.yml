@@ -1,0 +1,27 @@
+name: Verify AH.7.853 algebraic root separation and open-cell coverage
+on:
+  push:
+    branches: [main]
+    paths:
+      - "verificadores/tn_v_008_root_separation_coverage.py"
+      - "verificadores/tn_v_008_self_intersection_event_incidence.py"
+      - "verificadores/tn_v_008_self_intersection_event_classification.py"
+      - "verificadores/tn_v_008_self_intersection_event_inventory.py"
+      - "verificadores/tn_v_008_semialgebraic_candidate.py"
+      - "verificadores/tn_v_008_common_disk_transport.py"
+      - "diagramas/reidemeister-III.svg"
+      - ".github/workflows/tn-v-008-root-separation-coverage.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - run: python -m pip install sympy
+      - run: python -m py_compile verificadores/tn_v_008_root_separation_coverage.py
+      - run: python verificadores/tn_v_008_root_separation_coverage.py

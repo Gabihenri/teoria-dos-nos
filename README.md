@@ -780,3 +780,4 @@ Nos casos não triviais, a ação em C₀/Γ(2) tem núcleo V₄ e imagem S₃, 
 - AH.7.810-C15: CI 53144047382 aprovada; nove invariantes conjuntos refinam a coleção enumerada em três assinaturas (256/256/512) para M2/M3, k=1. Não são invariantes completos sob Γ(2).
 - AH.7.811-C15: CI 53144499659 aprovada; tipos espectrais em M2/M3, k=1: 512 pares (elíptica, reflexão) e 512 (reflexão, reflexão). Não é classificação integral de conjugação.
 - AH.7.812-C15: CI 53144866335 aprovada; dimensões dos centralizadores racionais simultâneos 2/2/1 nas três assinaturas. Centralizador integral completo nas duas classes de dimensão 2 ainda requer análise diofantina.
+- AH.7.813-C15: CI 53145306172 aprovada; centralizadores integrais classificados nas três assinaturas de M2/M3, k=1: {±I,±A} nas duas classes de reflexão e {±I} na terceira. Não classifica órbitas completas sob Γ(2).

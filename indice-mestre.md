@@ -221,6 +221,6 @@
 
 - [Etapa AH.7.569-C15 — tabela completa do produto cup módulo dois em grau (1,1) — 01/01/2027](diario_de_pesquisa/etapa-583cz3ah7-569-c15-tabela-completa-cup-mod2-2027-01-01.md) — determina todas as entradas das tabelas de multiplicação; em M1 \(u_1u_2=[c_{01}]\ne0\), imagem cup de dimensão 6; em M2/M3 imagem de dimensão 2. homologada por CI `53065582941`.
 
-- [Etapa AH.7.570-C15 — normalização integral da forma de interseção livre — 01/01/2027](diario_de_pesquisa/etapa-583cz3ah7-570-c15-forma-intersecao-hiperbolica-2027-01-01.md) — prova que a forma livre é isométrica à forma hiperbólica \(U\) nos três modelos, usando spin e Wu; homologada por CI `53065890430`.
+- [Etapa AH.7.570-C15 — normalização integral da forma de interseção livre — 01/01/2027](diario_de_pesquisa/etapa-583cz3ah7-570-c15-forma-intersecao-hiperbolica-2027-01-01.md) — prova que a forma livre é isométrica à forma hiperbólica \(U\) nos três modelos, usando spin e Wu; homologada por CI `53065902289`.
 
 - [Etapa AH.7.571-C15 — classificação abstrata do pareamento de ligação torsional — 01/01/2027](diario_de_pesquisa/etapa-583cz3ah7-571-c15-pareamento-ligacao-torsional-2027-01-01.md) — determina o tipo abstrato perfeito entre \(\operatorname{Tor}H^2\) e \(\operatorname{Tor}H^3\), de postos 2/1/1; a base dual explícita em \(H^3\) permanece aberta. CI pendente.

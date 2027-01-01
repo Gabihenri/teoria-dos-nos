@@ -1,0 +1,18 @@
+name: AH.7.726-C15 affine Bieberbach conjugacy
+on:
+  push:
+    branches: [main]
+    paths:
+      - "verificadores/ah7726_c15_affine_bieberbach_conjugacy.py"
+      - ".github/workflows/ah7726-c15-affine-bieberbach-conjugacy.yml"
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify exact affine conjugacy and group relations
+        run: python verificadores/ah7726_c15_affine_bieberbach_conjugacy.py

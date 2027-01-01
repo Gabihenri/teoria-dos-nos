@@ -460,3 +460,5 @@
 - **AH.7.713-C15** — raio 2 em 7 árvores e raio 3 em 8; perfis de excentricidades (2,2,3,3,3,3), (2,3,3,3,4,4), (3,3,4,4,5,5), com multiplicidades 1, 6 e 8. CI 53114969674 aprovada. Diário: `diario_de_pesquisa/etapa-583cz3ah7-713-c15-excentricidade-raio-centros-2027-01-01.md`.
 
 - **AH.7.714-C15** — unicidade dos caminhos geodésicos: contagem 1 em todas as 225 observações par-árvore. CI 53115648792 aprovada. Diário: `diario_de_pesquisa/etapa-583cz3ah7-714-c15-contagem-caminhos-geodesicos-2027-01-01.md`.
+
+- **AH.7.715-C15** — carga geodésica das arestas: 5 (38 ocorrências), 8 (28), 9 (9); soma 495. CI 53116008437 aprovada. Diário: `diario_de_pesquisa/etapa-583cz3ah7-715-c15-carga-geodesica-arestas-2027-01-01.md`.

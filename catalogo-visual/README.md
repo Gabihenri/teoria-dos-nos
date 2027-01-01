@@ -97,3 +97,19 @@ A CI deve testar reprodutibilidade, não decidir validade matemática. Nenhuma f
 ## 8. Histórico
 
 - 2026-12-17: catálogo inicial criado a partir da auditoria documental do README, índice-mestre, simulações e verificadores. Nenhum arquivo científico preexistente foi alterado nesta etapa.
+
+## 6. Inventário editorial — Livro, Volume I (01/01/2027)
+
+A auditoria editorial localizou os seguintes vetores associados aos capítulos introdutórios:
+
+| ID | Arquivo | Conteúdo | Estado |
+|---|---|---|---|
+| TN-V-001 | diagramas/reidemeister-moves.svg | Movimentos Reidemeister I–III | Vetor existente; revisão matemática e de produção pendente |
+| TN-V-002 | diagramas/unknot-reidemeister-I.svg | Nó trivial e torção RI | Vetor existente; revisão matemática e de produção pendente |
+| TN-V-003 | diagramas/hopf-link.svg | Enlace de Hopf positivo | Vetor existente; revisar orientação e alt text, que mistura espanhol e português |
+| TN-V-004 | diagramas/hopf-group-comparison.svg | Grupos fundamentais de Hopf e unlink | Vetor existente; revisão de conteúdo e legenda pendente |
+| TN-V-005 | figuras/base-meridiana-esfera-puncturada.svg | Base meridiana na esfera puncturada | Figura técnica de pesquisa; inclusão no livro não decidida |
+
+Não foram localizados arquivos de produção EPS, TIFF, PNG ou PDF para essas figuras. As fontes SVG devem ser preservadas; os formatos de produção serão derivados somente depois da revisão matemática e da confirmação das exigências da editora.
+
+O inventário detalhado, com os diagramas adicionais necessários (trevo, fecho da trança, superfície de Seifert, Wirtinger, cirurgias de Dehn, CW e complexos de cadeia), está em docs/livro-volume-I/visual-inventory.md.

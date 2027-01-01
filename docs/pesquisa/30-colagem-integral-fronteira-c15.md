@@ -1779,3 +1779,8 @@ A CI [53103507727](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/5310
 ## 30.199 — AH.7.693-C15: classificação das pontes de incidência
 
 A CI [53103810808](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/53103810808) classificou as quatro pontes do grafo bipartido padrão. Todas ligam um vértice do separador a um vértice de grau 1 do lado da componente maior: três incidem em S1 (grau original 12) e uma em S2 (grau original 16). A remoção das quatro pontes produz componentes de tamanhos [1,1,1,1,18]. O grafo transportado não possui pontes e permanece conexo, com 9 vértices. Resultado estritamente combinatório. Ver [registro AH.7.693-C15](../diario_de_pesquisa/etapa-583cz3ah7-693-c15-classificacao-pontes-incidencia-2027-01-01.md).
+
+
+## 30.200 — AH.7.694-C15: núcleo de incidência sem pontes
+
+A CI [53104453207](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/53104453207) confirmou os núcleos obtidos após remover as quatro pontes do grafo bipartido padrão. O núcleo transportado tem 9 vértices, 18 arestas, perfil de graus [3,3,3,3,3,3,6,6,6] e nenhuma ponte. O núcleo padrão tem 18 vértices, 34 arestas, perfil [2 (11 vezes), 3 (4 vezes), 9,10,15] e nenhuma ponte. Os perfis permanecem distintos. A conclusão é restrita aos grafos finitos de incidência; não estabelece equivalência topológica nem resolve a torção de Whitehead. Ver [registro AH.7.694-C15](../diario_de_pesquisa/etapa-583cz3ah7-694-c15-nucleo-incidencia-sem-pontes-2027-01-01.md).

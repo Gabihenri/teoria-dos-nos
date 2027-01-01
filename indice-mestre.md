@@ -669,3 +669,10 @@ A prioridade imediata é preparar o Livro, Volume I de Teoria dos Nós. Dossiê 
 - **Volume I — auditoria TN-V-008, etapa 017:** verificador limpo de referência antiga duplicada para B–C After; coordenada preservada em (76360/67, 20780/67); inventário editorial sincronizado em 34 capítulos. A CI deve confirmar a execução final.
 
 - **Livro Volume I — Etapa Editorial 018:** Capítulo 33, seção 33.5, agora contém a construção explícita do campo vetorial suave compacto-suportado e a prova relativa à fronteira do bloco K. A correspondência direta com os poligonais do TN-V-008 permanece em aberto.
+
+## Reconciliação editorial — retomada de ciclo (01/01/2027)
+
+- Livro Volume I: 34 documentos técnicos de capítulo existentes (01–34); 35–43 são planejamento, ainda sem arquivos. A antiga afirmação de inexistência de 33–43 está superada.
+- Dossiê CI 53157504247 é histórico; última homologação anterior à rodada: CI 53183453388 e Pages 53183453340. Nova publicação depende da CI/Pages desta reconciliação e de inspeção pública efetiva.
+- Capítulo 30: sequência técnica atualmente chega a 30.335/AH.829. AH.745 foi inserida como 30.250-A, preservando os números históricos seguintes. O antigo 30.43.2 foi desambiguado como 30.43-A. As subseções 30.301.a/b e 30.302.a/b foram tituladas para distinguir busca, consolidação e conclusão, sem apagar registros.
+- A cisão integral continua sem decisão; a identificação da colagem C15 com os modelos auxiliares e a classe Wh(C15) continuam em aberto.

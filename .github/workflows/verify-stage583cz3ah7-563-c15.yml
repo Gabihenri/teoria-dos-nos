@@ -4,6 +4,7 @@ on:
     branches: [main]
     paths:
       - "verificadores/ah7563_c15_corrected_kernel_stabilizer_recomputation.py"
+      - "verificadores/ah7548_c15_integrated_kernel_stabilizer_audit.py"
       - "verificadores/ah7547_c15_realized_stabilizer_subgroups.py"
       - "verificadores/ah7548_c15_integrated_kernel_stabilizer_audit.py"
       - "verificadores/ah7557_c15_recompute_stabilizers_saturated_kernel.py"

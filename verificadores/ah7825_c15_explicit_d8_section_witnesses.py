@@ -6,6 +6,7 @@ from itertools import product
 def load(stem,file):
  s=importlib.util.spec_from_file_location(stem,Path(__file__).with_name(file))
  m=importlib.util.module_from_spec(s);s.loader.exec_module(m);return m
+ah802=load("ah802","ah7802_c15_reflection_twist_obstruction.py")
 ah799=load("ah799","ah7799_c15_coupled_d8_section_equations.py")
 d8=ah799.d8;base=ah799.base;ah=ah799.ah;ext=ah799.ext
 WINDOW=range(-2,3);TAUS=ah799.TAUS

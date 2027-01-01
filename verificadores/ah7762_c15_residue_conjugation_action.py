@@ -144,7 +144,7 @@ def main():
      if not good: break
     if good: equivariant_maps.append((c1,c2))
    assert len(equivariant_maps)==2,(name,k,equivariant_maps)
-   assert equivariant_maps[0]==(e0,e0)
+   assert (e0,e0) in equivariant_maps
    # The unique nonzero map is an isomorphism onto the natural plane.
    nonzero=next((a,b) for a,b in equivariant_maps if (a,b)!=(e0,e0))
    assert len({e0,nonzero[0],nonzero[1],radd(nonzero[0],nonzero[1])})==4

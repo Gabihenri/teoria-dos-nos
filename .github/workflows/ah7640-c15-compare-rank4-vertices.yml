@@ -1,0 +1,17 @@
+name: Verify AH.7.640 exact rank-four vertex comparison
+on:
+  push:
+    paths:
+      - "verificadores/ah7640_c15_compare_rank4_vertices.py"
+      - ".github/workflows/ah7640-c15-compare-rank4-vertices.yml"
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Exact rank-four vertex comparison
+        run: python verificadores/ah7640_c15_compare_rank4_vertices.py

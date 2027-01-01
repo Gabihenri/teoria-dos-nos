@@ -2691,3 +2691,21 @@ extensão final.
 Verificador: `verificadores/ah7758_c15_lift_cochain_criterion.py`.
 CI: run 53126441268 pendente no momento do registro.
 Diário: `diario_de_pesquisa/etapa-583cz3ah7-758-c15-criterio-cociclo-levantamentos-2027-01-01.md`.
+
+### 30.264 — AH.7.759-C15: equações de composição para uma seção global
+
+Para candidatos de levantamento \(s(g)=(A_g,C_g,h_g)\), a condição
+de homomorfismo é
+\[
+C_{gh}=C_gC_h,\qquad
+h_{gh}(u)=C_gh_h(u)+h_g(A_hu).
+\]
+O verificador enumera as escolhas centrais compatíveis e testa
+compatibilidade par a par. Essa condição é necessária, mas não
+suficiente: é preciso uma escolha simultânea e consistente de
+levantamento para cada elemento de \(G\). A cisão da extensão
+permanece não decidida.
+
+Verificador: `verificadores/ah7759_c15_pairwise_section_equations.py`.
+CI: run 53126586773 pendente.
+Diário: `diario_de_pesquisa/etapa-583cz3ah7-759-c15-equacoes-composicao-secao-global-2027-01-01.md`.

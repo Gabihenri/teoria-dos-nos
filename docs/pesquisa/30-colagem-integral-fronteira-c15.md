@@ -1576,3 +1576,8 @@ Os segmentos no cubo fundamental são agrupados por suporte de reta levantada, d
 ## 30.161. Equivalência de suportes por translações inteiras (AH.7.594-C15)
 
 Para pares de segmentos com a mesma direção primitiva, procura-se uma translação inteira que alinhe os suportes levantados. A busca reduz a ambiguidade paralela módulo a direção primitiva e compara os intervalos após o deslocamento parametrizado correto. O teste ainda é pareado; não consolida classes transitivas nem arestas maximais. CI pendente.
+
+
+## 30.162. Axiomas da equivalência de suportes (AH.7.595-C15)
+
+A relação de equivalência de suportes de AH.594 é construída sobre o conjunto finito de segmentos enumerados. O verificador testa reflexividade, simetria, transitividade e correspondência das classes com componentes do grafo relacional. As classes representam suportes de retas, não arestas maximais; a cobertura global do arranjo continua em aberto. CI pendente.

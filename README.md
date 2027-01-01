@@ -651,3 +651,6 @@ Pesquisa C15: AH.7.726 — conjugação afim integral explícita entre os modelo
 
 
 Pesquisa C15: AH.7.727 — obstrução exata à conjugação linear integral com origem fixa entre os modelos M1 e M2: todo intertwiner inteiro tem determinante par. Não exclui conjugação afim com translação não nula; CI pendente.
+
+
+Pesquisa C15: AH.7.728 — obstrução à conjugação afim completa M1–M2: todo intertwiner linear integral tem determinante par, impossibilitando a parte linear em GL(4,Z), independentemente da translação. CI pendente.

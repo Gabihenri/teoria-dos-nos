@@ -882,3 +882,6 @@ Nos casos não triviais, a ação em C₀/Γ(2) tem núcleo V₄ e imagem S₃, 
 
 
 **AH.7.850 — CI aprovada (`53194804431`):** classificação exata de 59 registros par-evento de auto-interseção. Nenhum padrão de cruzamento próprio foi detectado nos instantes algébricos classificados. O teste de contato de extremos ainda não foi implementado; não é certificado completo de simplicidade nem de isotopia.
+
+
+**AH.7.851 — CI aprovada (`53194987674`):** classificação exata de incidência nos 59 registros par-evento algébricos da lista atual. Zero cruzamentos próprios, contatos extremo-segmento, candidatos a sobreposição ou segmentos degenerados. A exaustividade da lista de eventos e a isotopia permanecem questões distintas.

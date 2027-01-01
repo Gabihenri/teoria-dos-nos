@@ -661,3 +661,5 @@ A prioridade imediata é preparar o Livro, Volume I de Teoria dos Nós. Dossiê 
 
 - [Capítulo 33 — Modelo espacial explícito para Reidemeister III](docs/pesquisa/33-modelo-espacial-explicito-reidemeister-III.md): isotopia ambiente F_t(x,y,z)=(x,y+t z(z−1)/2,z), com F_t^{-1} explícita; ordem projetada AC–BC–AB ↔ AB–BC–AC. O ponto triplo é apenas projetado. A correspondência exata com o SVG permanece pendente.
 - Verificador racional: `verificadores/reidemeister_III_spatial_isotopy.py`.
+
+- **Reidemeister III, versão relativa à fronteira:** Capítulo 33, seção 33.5; campo suave compacto-suportado em K=[−3/2,3/2]×[−2,2]×[−2,2], fluxo identidade na fronteira e isotopia normal-form no sub-tangle central para |t|≤1/4. Ver [Etapa editorial 015](diario_de_pesquisa/etapa-editorial-livro-volume-I-015-reidemeister-III-suporte-compacto-fronteira-fixa-2027-01-01.md). Correspondência exata com o SVG ainda pendente.

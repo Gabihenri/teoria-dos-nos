@@ -1,0 +1,36 @@
+name: Reidemeister production exports (PDF and EPS)
+on:
+  push:
+    paths:
+      - 'diagramas/reidemeister-I.svg'
+      - 'diagramas/reidemeister-II.svg'
+      - 'diagramas/reidemeister-III.svg'
+      - 'scripts/export_reidemeister_production.sh'
+      - '.github/workflows/reidemeister-production-exports.yml'
+  workflow_dispatch:
+jobs:
+  export:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Inkscape
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y inkscape
+      - name: Export vector production files
+        run: bash scripts/export_reidemeister_production.sh
+      - name: Validate PDF and EPS files
+        run: |
+          for name in I II III; do
+            test -s "diagramas/producao/reidemeister-${name}.pdf"
+            test -s "diagramas/producao/reidemeister-${name}.eps"
+            head -c 5 "diagramas/producao/reidemeister-${name}.pdf" | grep -q '%PDF-'
+            head -c 11 "diagramas/producao/reidemeister-${name}.eps" | grep -q '%!PS-Adobe'
+          done
+      - name: Upload production exports
+        uses: actions/upload-artifact@v4
+        with:
+          name: volume-i-reidemeister-production-pdf-eps
+          path: diagramas/producao/
+          if-no-files-found: error
+          retention-days: 90

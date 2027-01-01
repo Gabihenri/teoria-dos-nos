@@ -1,31 +1,41 @@
 # AH.7.819-C15 — levantamentos cruzados dos dados quadráticos
 
 **Data:** 2027-01-01  
-**Estado:** verificador e workflow criados; CI pendente.
+**Estado:** homologada por CI dedicada; run 53148739876, job 164582839920, Verify cross-model quadratic lifts.
 
-## Objetivo
+## Resultado
 
-Testar se as isometrias de emparelhamento (A,B) entre
-M2 e M3, observadas na AH.818 no quociente livre do centro,
-preservam também os dados de quadrados q que classificam
-a extensão central de classe dois.
+Para M2→M3, foram encontradas transformações centrais
+compatíveis com o mapa quadrático q e com o emparelhamento β:
 
-## Critério
+- k=1: 8 mapas compatíveis, associados a 8 isometrias
+  distintas (A,B);
+- k=2: 192 mapas compatíveis, 24 isometrias (A,B);
+- k=3: 192 mapas compatíveis, 24 isometrias (A,B).
 
-Para cada isometria (A,B) de β, procurar U∈GL(2,F₂) e
-F∈M₂(F₂) tais que, na decomposição centro = T⊕F₂²,
-C(t,f)=(Bt+Ff,Uf) satisfaça
+Cada mapa (A,B,U,F) satisfaz
+q_M3(Au)=C(q_M2(u)) para todo u∈F₂³. O cochain h foi
+construído a partir de Δ(u,v), e a identidade de cociclo
+foi verificada nos 64 pares (u,v)∈F₂³×F₂³. Como A e C
+são invertíveis, o mapa resultante é bijetivo e preserva
+a multiplicação dos grupos finitos de classe dois, de
+ordem 2⁷=128.
 
-q_M3(Au)=C(q_M2(u)) para todo u∈F₂³.
+CI 53148739876 aprovada; todas as aplicações relatadas
+foram verificadas.
 
-Para cada solução, formar o cochain h a partir de
-Δ(u,v)=f_M3(Au,Av)+C f_M2(u,v), e verificar a identidade
-de homomorfismo em todos os pares dos grupos finitos
-de classe dois, cada um com 2^7 elementos.
+## Interpretação
+
+Os dados quadráticos não obstruem as equivalências
+cruzadas entre os modelos finitos M2 e M3 nos níveis
+k=1,2,3. Obtêm-se isomorfismos explícitos dos quocientes
+finitos de classe dois, mais fortes que as conjugações
+dos pares no quociente livre do centro.
 
 ## Limites
 
-O teste é feito para k=1,2,3 e para os modelos codificados.
-Mesmo uma isomorfia dos quocientes finitos não estabelece
-isomorfia integral dos normalizadores N_v, nem cisão da
-extensão integral, nem identificação topológica com C15.
+Não se conclui isomorfia integral dos normalizadores N_v,
+nem equivalência dos grupos completos, nem cisão da
+extensão integral. Os resultados são dos modelos
+codificados M2/M3 e dos níveis testados. Não identificam
+a colagem original C15 e não determinam Wh(C15).

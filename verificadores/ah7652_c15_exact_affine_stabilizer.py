@@ -56,8 +56,12 @@ def inner(x,y):return dot(x,matvec(G,y))
 basis=None
 for inds in combinations(range(len(Y)),4):
  cols=tuple(Y[i] for i in inds)
- if inv(transpose(cols)) is not None:
-  basis=cols;break
+ try:
+  inv(transpose(cols))
+ except ValueError:
+  continue
+ basis=cols
+ break
 assert basis is not None
 gram=tuple(tuple(inner(x,y) for y in basis) for x in basis)
 # Enumerate ordered images with exact Gram constraints, then reconstruct the

@@ -1484,3 +1484,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa editorial 010 — auditoria geométrica vinculada às fontes SVG (01/01/2027)](etapa-editorial-livro-volume-I-010-auditoria-geometrica-vinculada-svg-2027-01-01.md) — tangentes RI e RII calculadas das cúbicas; cruzamentos RIII derivados dos vértices SVG; CI 53172381556 aprovada.
 
 - [Etapa editorial 011 — auditoria visual de produção e correção da seta RI (01/01/2027)](etapa-editorial-livro-volume-I-011-auditoria-producao-correcao-orientacao-RI-2027-01-01.md) — PDF/EPS regenerados; seta de orientação reposicionada na extremidade real; CI 53173060321 e Pages 53173059976 aprovadas.
+
+- [Etapa editorial 012 — correção estrutural do RI, variante espelhada e legendas PT/EN (01/01/2027)](etapa-editorial-livro-volume-I-012-correcao-RI-variante-espelhada-legendas-2027-01-01.md) — caminho único, sobrepassante contínuo, lacuna estreita, único autocruzamento amostrado; TN-V-009 espelhado.

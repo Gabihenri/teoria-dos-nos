@@ -393,3 +393,10 @@ Próxima tarefa: agrupar eventos algébricos simultâneos e reconstruir, para ca
 A CI `53196100980` homologou o censo geométrico exato nos dois diagramas extremos. Para cada par A–B, A–C e B–C, foi encontrado exatamente um ponto de interseção geométrico único. No diagrama inicial, o cruzamento A–C coincide com um vértice PL e é representado por dois pares de segmentos adjacentes; contar apenas interseções próprias de interiores de segmentos o omite. Assim, a diferença A–C = 0→1 registrada na auditoria AH.854 era um artefato da unidade de contagem nos extremos, não evidência de mudança no número geométrico de cruzamentos.
 
 A AH.855 não classifica todos os instantes intermediários. A AH.854 permanece não homologada até que as incidências simultâneas sejam agrupadas por ponto geométrico algébrico e se demonstre que os cruzamentos são apenas transferidos entre segmentos representantes. Alturas (over/under), colisões espaciais e extensão ambiente também continuam por verificar.
+
+
+## 34.34. AH.856 — agrupamento global dos eventos inter-fios
+
+A CI `53196252523` homologou o agrupamento algébrico dos eventos de orientação dos 394 pares de segmentos entre fios distintos. Foram obtidos 108 instantes algébricos globais distintos. Em cinco instantes houve contatos finitos de extremos em segmentos opostos. Os dez registros de incidência foram agrupados, por igualdade exata de coordenadas algébricas, em cinco pontos geométricos: três no par A–C e dois no par B–C. Cada ponto possui duas incidências segmentares, correspondentes à passagem do cruzamento pelo vértice PL compartilhado por segmentos adjacentes.
+
+A identificação dos cinco pontos explica por que mudanças do indicador por par de segmentos não equivalem automaticamente a criação ou destruição de cruzamentos. Contudo, a AH.856 não certifica ainda a contagem de cruzamentos em todas as células abertas, nem a informação de altura (over/under), colisões espaciais ou extensão ambiente. A AH.854 permanece aberta como auditoria global de preservação.

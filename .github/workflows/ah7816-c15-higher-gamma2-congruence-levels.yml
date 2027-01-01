@@ -1,0 +1,18 @@
+name: AH.7.816-C15 higher Gamma(2) congruence levels
+on:
+  push:
+    paths:
+      - 'verificadores/ah7816_c15_higher_gamma2_congruence_levels.py'
+      - 'diario_de_pesquisa/etapa-583cz3ah7-816-c15-niveis-congruencia-superiores-gamma2-2027-01-01.md'
+      - '.github/workflows/ah7816-c15-higher-gamma2-congruence-levels.yml'
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Verify higher Gamma(2) congruence levels
+        run: python verificadores/ah7816_c15_higher_gamma2_congruence_levels.py

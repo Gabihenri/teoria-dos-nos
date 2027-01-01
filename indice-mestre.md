@@ -497,3 +497,6 @@
 - **AH.7.731-C15** — centros e derivados calculados exatamente: todos têm posto 2; abelianizações \(M1: \mathbb Z^2\oplus C_2^2\), \(M2,M3: \mathbb Z^2\oplus C_2\). O reticulado de translações, o centro e o derivado são característicos. M1 distingue-se de M2/M3 por abelianização. CI 53122700068 aprovada; etapa homologada por CI. Diário: `diario_de_pesquisa/etapa-583cz3ah7-731-c15-invariantes-algebricos-m1-m2-m3-2027-01-01.md`.
 
 - **AH.7.732-C15** — inclusão do derivado no reticulado: fatores de Smith M1 (2,2), M2/M3 (1,2); centros primitivos; em todos os modelos \(D\cap Z=0\) e \(\Lambda/(D+Z)\cong C_2\oplus C_2\), índice 4. CI 53123270413 aprovada; etapa homologada por CI. Diário: `diario_de_pesquisa/etapa-583cz3ah7-732-c15-inclusoes-reticulado-centro-derivado-2027-01-01.md`.
+
+
+- **AH.7.733-C15** — série central inferior dos modelos M1–M3: \(\gamma_n=2^{n-2}D\) para \(n\ge2\), com fatores sucessivos \(C_2\oplus C_2\); grupos metabelianos, não nilpotentes e residualmente nilpotentes. CI dedicada a confirmar. Diário: `diario_de_pesquisa/etapa-583cz3ah7-733-c15-serie-central-inferior-m1-m2-m3-2027-01-01.md`.

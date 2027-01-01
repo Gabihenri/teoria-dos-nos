@@ -67,3 +67,6 @@ A pesquisa AH permanece em frente científica independente. Em particular, a ide
 - [Legendas bilíngues dos movimentos RI](reidemeister-I-captions-pt-en.md)
 - [Auditoria matemática atualizada do RI](reidemeister-math-audit.md)
 - [Etapa editorial 012 — correção RI e variante espelhada](../../diario_de_pesquisa/etapa-editorial-livro-volume-I-012-correcao-RI-variante-espelhada-legendas-2027-01-01.md)
+
+- [Etapa editorial 013 — auditoria geométrica dos SVGs RI/RII/RIII](../../diario_de_pesquisa/etapa-editorial-livro-volume-I-013-auditoria-svg-ri-rII-rIII-2027-01-01.md)
+- [Exportações de produção PDF/EPS](production-exports.md) — última regeneração após correção de RII: workflow 53177387242, artefato 18417290112.

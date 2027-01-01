@@ -278,3 +278,5 @@
 - [Etapa AH.7.597-C15 — invariância afim das classes de intervalos — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-597-c15-invariancia-afim-unioes-intervalos-2026-12-31.md) — ação afim nas classes finitas de suportes.
 
 - [Etapa AH.7.598-C15 — transporte afim das uniões normalizadas de intervalos — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-598-c15-transporte-afim-unioes-intervalos-2026-12-31.md) — comparação exata de intervalos sob a ação afim.
+
+- [Etapa AH.7.599-C15 — involutividade nos dados finitos de segmentos — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-599-c15-involutividade-segmentos-toro-2026-12-31.md) — ação afim ao quadrado nos registros do toro.

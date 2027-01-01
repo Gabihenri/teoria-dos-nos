@@ -64,3 +64,11 @@ A frente científica permanece preservada e independente. A próxima referência
 ## 7. Homologação e publicação
 
 A CI editorial e o Pages desta etapa serão executados após a integração final do diário, dos índices e das verificações específicas do SVG TN-V-008. O estado permanece pendente até a consulta dos resultados efetivos dos workflows.
+
+
+## 8. Homologação
+
+- CI editorial run **53166127696**, job **164637491546**, etapa “Verify editorial dossier”: sucesso.
+- GitHub Pages run **53166127691**, job **164637796378**: sucesso. Build, verificação de páginas essenciais, presença do SVG TN-V-008 e verificações das declarações de altura/ponto triplo passaram; publicação concluída.
+- A URL pública do SVG ainda não foi aberta visualmente por esta sessão; a evidência de publicação é o workflow bem-sucedido e as verificações do artefato.
+- A CI não prova a correção matemática completa do diagrama. TN-V-008 permanece não aprovada até revisão independente.

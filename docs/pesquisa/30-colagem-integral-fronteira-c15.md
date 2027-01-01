@@ -1222,3 +1222,10 @@ Detalhes e limites: [AH.7.548-C15](../../diario_de_pesquisa/etapa-583cz3ah7-548-
 Uma mudança unimodular da base do reticulado ker_Z(I+H) transporta os subgrupos projetados por um automorfismo de F2². Assim, cardinalidade e tipo abstrato são invariantes, enquanto os nomes coordenados das três linhas de ordem dois não são. O teste computacional considera seis representantes de GL(2,F2) em cada tupla admissível.
 
 Detalhes: [AH.7.549-C15](../../diario_de_pesquisa/etapa-583cz3ah7-549-c15-invariancia-base-nucleo-2026-12-31.md).
+
+
+## 30.117 — AH.7.550-C15: equivalência integral dos modelos
+
+A comparação de M1, M2 e M3 passa a considerar pares (H,a). Uma equivalência exige P em GL(4,Z), P H1=H2 P e P a1=a2. Polinômios característicos, formas de Smith e espaços de intertwiners fornecem diagnósticos; somente uma testemunha unimodular positiva prova equivalência. Busca limitada negativa não prova distinção.
+
+Detalhes: [AH.7.550-C15](../../diario_de_pesquisa/etapa-583cz3ah7-550-c15-equivalencia-integral-modelos-2026-12-31.md).

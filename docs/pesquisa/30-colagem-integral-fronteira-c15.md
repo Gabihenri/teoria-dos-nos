@@ -1799,3 +1799,8 @@ A CI [53105789289](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/5310
 ## 30.203 — AH.7.697-C15: classificação dos cortes mínimos de vértices
 
 A CI [53106120451](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/53106120451) enumerou exatamente dois cortes mínimos de tamanho 2 no núcleo padrão. O corte {S0,S2} deixa sete componentes de tamanhos [1,1,1,1,1,1,10]; o corte {S1,S2} deixa seis componentes de tamanhos [1,1,1,1,1,11]. Os dois cortes compartilham S2. A decomposição é uma propriedade do grafo finito de incidência, sem conclusão topológica. Ver [registro AH.7.697-C15](../diario_de_pesquisa/etapa-583cz3ah7-697-c15-classificacao-cortes-minimos-vertices-2027-01-01.md).
+
+
+## 30.204 — AH.7.698-C15: perfis de folhas dos cortes mínimos
+
+A CI [53106444989](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/53106444989) confirmou os perfis residuais dos dois cortes mínimos do núcleo padrão sem pontes. O corte {S0,S2}, com graus removidos [10,15], deixa seis componentes unitárias e uma componente de tamanho 10. O corte {S1,S2}, com graus [9,15], deixa cinco componentes unitárias e uma componente de tamanho 11. Os rótulos exatos dos vértices isolados também foram verificados. A diferença é uma classificação combinatória do grafo de incidência, sem conclusão topológica. Ver [registro AH.7.698-C15](../diario_de_pesquisa/etapa-583cz3ah7-698-c15-perfis-folhas-cortes-minimos-2027-01-01.md).

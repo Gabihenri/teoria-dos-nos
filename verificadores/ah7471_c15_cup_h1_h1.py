@@ -51,7 +51,7 @@ def congruence_kernel(D,relations):
     return hermite_normal_form(generators),ds
 
 def main():
-    expected={"M1":(1,6),"M2":(-1,6),"M3":(1,-6)}
+    expected={"M1":(1,6),"M2":(-2,6),"M3":(2,-6)}
     for name,(H,a,h1) in DATA.items():
         assert H*H==eye(4) and H*a==a
         K1=kernel(H.T-eye(4))
@@ -69,7 +69,7 @@ def main():
         for j,(i,k) in enumerate(ix):
             C[i,j]=-a[k]; C[k,j]=a[i]
         D=coordinates(K1,C*K2)
-        relations=coordinates(K1,(eye(4)+H.T)*K1)
+        relations=coordinates(K1,(eye(4)+H.T)*eye(4))  # norm image N(M), not N(M^C2)
         L,mods=congruence_kernel(D,relations)
         K20=K2*L
         assert K20.cols==2
@@ -81,8 +81,8 @@ def main():
         print(name,"target quotient invariant factors",mods,
               "; E_inf^(0,2) kernel basis coordinates",L.tolist(),
               "; [x1 cup x2] coordinates",result)
-    print("PASS: exact integral lattice computation of the associated-graded free cup product.")
-    print("The possible torsion component of H1 cup H1 is not determined here.")
+    print("PASS: exact integral lattice computation using the full norm image (I+H^T)Z^4 in the d2 target.")
+    print("The projection is primitive only for M1; for M2/M3 it is twice a primitive class. The torsion component is audited separately.")
 
 def exterior_matrix(H,k):
     ix=list(combinations(range(4),k))

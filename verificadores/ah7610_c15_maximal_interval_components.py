@@ -78,11 +78,11 @@ def audit_group(group):
             "component endpoint lacks an extremal input witness",
             clo, chi, left_witnesses, right_witnesses)
         # No input interval may cross a positive gap or belong to two components.
-        memberships = sum(1 for a, b in components if a <= lo and hi <= b
-                          for lo, hi in lifted)
-        assert memberships == len(lifted), (
-            "an input interval is not assigned to exactly one component",
-            memberships, len(lifted))
+        for lo, hi in lifted:
+            memberships = sum(1 for a, b in components if a <= lo and hi <= b)
+            assert memberships == 1, (
+                "an input interval is not assigned to exactly one component",
+                (lo, hi), memberships)
         component_witnesses.append((left_witnesses, right_witnesses,
                                     len(containing)))
     return lifted, components, gaps, component_witnesses

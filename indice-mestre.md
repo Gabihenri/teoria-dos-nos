@@ -335,3 +335,6 @@
 - [Etapa AH.7.607-C15 — incidência e adjacência sob colagem da fronteira — 01/01/2027](diario_de_pesquisa/etapa-583cz3ah7-607-c15-adjacencia-colagem-fronteira-2027-01-01.md) — candidatos a concatenação após quociente toroidal.
 
 - [Etapa AH.7.608-C15 — invariância afim da adjacência de fronteira — 01/01/2027](diario_de_pesquisa/etapa-583cz3ah7-608-c15-invariancia-afim-adjacencia-fronteira-2027-01-01.md) — preservação dos candidatos e slots de incidência.
+
+
+- [Etapa AH.7.651-C15 — estabilizador racional finito dos vértices comuns — 01/01/2027](diario_de_pesquisa/etapa-583cz3ah7-651-c15-estabilizador-racional-vertices-comuns-2027-01-01.md) — entre sete matrizes explícitas em \(GL(4,\mathbb Q)\), somente a identidade preserva o conjunto dos 67 vértices comuns e a rotulagem por \(\Delta\); não é uma classificação de todo \(GL(4,\mathbb Q)\).

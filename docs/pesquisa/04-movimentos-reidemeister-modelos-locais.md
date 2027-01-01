@@ -34,7 +34,9 @@ O movimento I substitui, dentro de um disco, um arco simples por um arco que con
 
 O movimento II substitui dois arcos disjuntos no disco por dois arcos que se cruzam transversalmente em dois pontos, ou desfaz essa configuração. Os dois cruzamentos devem ter dados de sobre/baixo compatíveis com dois ramos espaciais que permanecem disjuntos.
 
-Há duas variantes geométricas usuais, relacionadas por reflexão ou troca dos papéis superior/inferior. A condição essencial não é a aparência do traço plano isolado, mas a possibilidade de levantar os dois ramos a arcos disjuntos em \(B\). Na convenção ilustrada na Figura 4.1, ambas as componentes são orientadas da esquerda para a direita; o ramo horizontal passa por cima nos dois cruzamentos. Como o ramo inferior atravessa o traço horizontal em sentidos transversais opostos nos dois pontos, os sinais dos cruzamentos são opostos.\n\n**Figura 4.1 (movimento II).** [Diagrama vetorial](../../diagramas/reidemeister-II.svg): dois arcos sem cruzamentos e a configuração com dois cruzamentos transversais, com dados de sobre/baixo explícitos. O desenho é um esquema de trabalho e ainda aguarda revisão matemática independente.
+Há duas variantes geométricas usuais, relacionadas por reflexão ou troca dos papéis superior/inferior. A condição essencial não é a aparência do traço plano isolado, mas a possibilidade de levantar os dois ramos a arcos disjuntos em \(B\). Na convenção ilustrada na Figura 4.1, ambas as componentes são orientadas da esquerda para a direita; o ramo horizontal passa por cima nos dois cruzamentos. Como o ramo inferior atravessa o traço horizontal em sentidos transversais opostos nos dois pontos, os sinais dos cruzamentos são opostos.
+
+**Figura 4.1 (movimento II).** [Diagrama vetorial](../../diagramas/reidemeister-II.svg): dois arcos sem cruzamentos e a configuração com dois cruzamentos transversais, com dados de sobre/baixo explícitos. O desenho é um esquema de trabalho e ainda aguarda revisão matemática independente.
 
 **Lema 4.1 (preservação local no tipo II).** Um movimento II admissível preserva o tipo de enlace.
 
@@ -48,7 +50,9 @@ O movimento III envolve três ramos, cada par dos quais participa de um cruzamen
 
 A admissibilidade exige que os três ramos tenham uma ordem de altura coerente. Em particular, o ramo que passa pela região do cruzamento deve permanecer acima ou abaixo dos outros dois de maneira compatível com a realização espacial. Um desenho com alturas contraditórias não representa um movimento III de diagramas de enlaces.
 
-**Figura 5.1 (movimento III).** [Diagrama vetorial](../../diagramas/reidemeister-III.svg): três ramos A, B e C com ordem total de altura A acima de B acima de C nos dois estados. As lacunas indicam os subpassantes. O ponto triplo aparece somente na projeção crítica intermediária. A versão corrigida separa as pontas de seta nos dois painéis, preservando os cruzamentos e a ordem de altura. O desenho é provisório e aguarda revisão matemática independente.\n\n**Lema 5.1 (preservação local no tipo III).** Um movimento III admissível preserva o tipo de enlace.
+**Figura 5.1 (movimento III).** [Diagrama vetorial](../../diagramas/reidemeister-III.svg): três ramos A, B e C com ordem total de altura A acima de B acima de C nos dois estados. As lacunas indicam os subpassantes. O ponto triplo aparece somente na projeção crítica intermediária. A versão corrigida separa as pontas de seta nos dois painéis, preservando os cruzamentos e a ordem de altura. O desenho é provisório e aguarda revisão matemática independente.
+
+**Lema 5.1 (preservação local no tipo III).** Um movimento III admissível preserva o tipo de enlace.
 
 **Demonstração.** Escolha uma bola \(B\) que contenha os três segmentos envolvidos e nenhum outro trecho do enlace. A configuração espacial inicial pode ser deformada continuamente para a configuração final deslocando o ramo designado, sem permitir interseção entre os ramos espaciais. O cruzamento triplo ocorre apenas na projeção crítica intermediária; não é um ponto triplo do enlace em \(\mathbb R^3\). A deformação é relativa à fronteira da bola e, estendida pela identidade fora dela, define uma isotopia ambiente. \(\square\)
 

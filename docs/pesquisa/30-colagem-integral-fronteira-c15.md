@@ -3597,3 +3597,39 @@ finita, não classes globais de seções.
 sobre a colagem topológica original C15 nem sobre Wh(C15).
 
 Diário: diario_de_pesquisa/etapa-583cz3ah7-797-c15-acao-gamma2-secoes-d8-2027-01-01.md.
+
+### 30.303 — AH.7.798-C15: parametrização dos levantamentos individuais D8
+
+Nos casos M2/M3, k=1, os geradores r (ordem 4) e s
+(ordem 2) do quociente D8 têm dados centrais residuais únicos
+módulo 2. Na base integral adotada, ambos têm
+\[
+U\equiv\begin{pmatrix}1&0\\1&1\end{pmatrix}\pmod 2,\qquad F=0.
+\]
+O bloco B depende do modelo e do gerador: M2 tem B_r igual
+à mesma matriz unipotente e B_s=I; M3 tem B_r igual à troca
+das coordenadas e B_s=I.
+
+Consequentemente, cada levantamento individual é parametrizado
+por uma matriz U∈GL(2,Z) nessa classe de congruência e por
+τ∈F₂⁶, os seis twists centrais. A classe de congruência é um
+coset de Gamma(2), não Gamma(2) em si. A fórmula de levantamento
+integral verifica as relações de quadrado e comutador para
+qualquer U nessa classe.
+
+A CI 53139932105 testou, para cada gerador e modelo, 1024
+instâncias (16 matrizes U na janela |Uij|≤2 e 64 twists).
+Essa amostragem valida a implementação, enquanto a
+parametrização geral vem da unicidade dos dados residuais
+módulo 2 e da fórmula exata de levantamento.
+
+Ainda falta resolver simultaneamente os parâmetros de R e S
+sob R⁴=S²=(SR)²=1. A parametrização dos levantamentos
+individuais não classifica todas as seções e não decide a
+cisão da extensão integral.
+
+**Escopo:** modelos auxiliares M2/M3, k=1; sem identificação
+com a colagem topológica original C15 e sem determinação
+de Wh(C15).
+
+Diário: diario_de_pesquisa/etapa-583cz3ah7-798-c15-parametrizacao-levantamentos-integrais-d8-2027-01-01.md.

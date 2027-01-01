@@ -48,26 +48,29 @@ def assert_one_crossing(name, a, b, expected):
     )
 
 
-# Reidemeister I: the two tangent directions at the declared double point.
-ri_over_tangent = (40.0, -25.0)
-ri_under_tangent = (20.0, 20.0)
+# Reidemeister I: derive tangents from the actual cubic segments meeting
+# at the repeated point (915,270) in the SVG's single immersed path.
+def bezier_derivative(p0, p1, p2, p3, t):
+    u = 1.0 - t
+    return tuple(
+        3*u**2*(p1[i]-p0[i]) + 6*u*t*(p2[i]-p1[i]) + 3*t**2*(p3[i]-p2[i])
+        for i in range(2)
+    )
+
+
+ri_over_tangent = bezier_derivative((735,330), (820,330), (875,295), (915,270), 1.0)
+ri_under_tangent = bezier_derivative((875,240), (895,250), (895,250), (915,270), 1.0)
 ri_det = cross(ri_over_tangent, ri_under_tangent)
+assert ri_over_tangent == (120.0, -75.0)
+assert ri_under_tangent == (60.0, 60.0)
 assert not isclose(ri_det, 0.0), "RI double point must be transverse"
-print(f"RI: one declared double point has nonparallel tangent directions (det={ri_det:g}).")
+print(f"RI: tangents derived from SVG cubics at (915,270) are {ri_over_tangent} and {ri_under_tangent}; det={ri_det:g}.")
 
 # Reidemeister II: evaluate the two actual cubic Bezier arcs in the SVG.
 def bezier(p0, p1, p2, p3, t):
     u = 1.0 - t
     return tuple(
         u**3 * p0[i] + 3*u**2*t*p1[i] + 3*u*t**2*p2[i] + t**3*p3[i]
-        for i in range(2)
-    )
-
-
-def bezier_derivative(p0, p1, p2, p3, t):
-    u = 1.0 - t
-    return tuple(
-        3*u**2*(p1[i]-p0[i]) + 6*u*t*(p2[i]-p1[i]) + 3*t**2*(p3[i]-p2[i])
         for i in range(2)
     )
 

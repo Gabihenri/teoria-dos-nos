@@ -1,7 +1,7 @@
 # AH.7.786-C15 — grafo de Bass–Serre como ciclo de seis arestas
 
 **Data:** 2027-01-01  
-**Estado:** verificador criado; CI pendente.
+**Estado:** homologada por CI dedicada (run `53131631733`; job `verify`, etapa `Verify Bass-Serre six-cycle`, sucesso).
 
 Para A,B≅D8 com C=A∩B=V4, o grafo de grupos do amalgamado
 A *_C B é uma aresta com grupos de vértice A,B e grupo de aresta C.

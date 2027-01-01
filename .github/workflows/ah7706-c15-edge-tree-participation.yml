@@ -1,0 +1,18 @@
+name: AH.7.706-C15 edge participation in spanning trees
+on:
+  push:
+    branches: [main]
+    paths:
+      - "verificadores/ah7706_c15_edge_tree_participation.py"
+      - ".github/workflows/ah7706-c15-edge-tree-participation.yml"
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify edge participation
+        run: python verificadores/ah7706_c15_edge_tree_participation.py

@@ -1,0 +1,18 @@
+name: AH.7.780-C15 Sylow-2 restriction framework
+on:
+  push:
+    paths:
+      - 'verificadores/ah7780_c15_sylow2_integral_restriction_limits.py'
+      - 'diario_de_pesquisa/etapa-583cz3ah7-780-c15-sylow2-restricao-integral-limites-2027-01-01.md'
+      - '.github/workflows/ah7780-c15-sylow2-restriction-limits.yml'
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Verify Sylow-2 restriction framework
+        run: python verificadores/ah7780_c15_sylow2_integral_restriction_limits.py

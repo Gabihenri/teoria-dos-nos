@@ -6,62 +6,67 @@
 
 ## 1. Dados geométricos efetivos
 
-Foram relidos do arquivo \`diagramas/reidemeister-III.svg\` os extremos dos seis caminhos. A ordem cíclica correta na fronteira é
+Foram relidos do arquivo \`diagramas/reidemeister-III.svg\` os extremos dos seis caminhos. A ordem cíclica da fronteira é
 \[
 R_B,\ R_A,\ R_C,\ L_B,\ L_A,\ L_C.
 \]
 A leitura considera a coordenada vertical SVG (que cresce para baixo): no lado direito, os pontos aparecem de baixo para cima como B,A,C; no lado esquerdo, de cima para baixo como B,A,C.
 
-Para cada painel, escolhemos um decágono de colar com seis vértices marcados exatamente nos extremos reais e quatro vértices auxiliares para fechar as partes superior e inferior da fronteira.
+Para cada painel, escolhemos um polígono simples de colar com dezoito vértices. Seis vértices são exatamente os extremos reais e doze vértices auxiliares fazem a fronteira passar externamente aos três fios.
 
 ### Before
 
 \[
 \begin{aligned}
-&(560,430),(600,275),(600,165),(600,100),(140,100),\\
-&(120,190),(120,250),(120,430),(140,500),(600,500).
+&(560,430),(650,450),(680,350),(650,260),(600,275),\\
+&(650,180),(650,120),(600,165),(500,80),(200,80),\\
+&(70,100),(120,190),(120,250),(120,430),(70,500),\\
+&(200,600),(500,600),(520,500).
 \end{aligned}
 \]
 
-Os vértices marcados são 0,1,2,5,6,7, respectivamente \(R_B,R_A,R_C,L_B,L_A,L_C\).
+Os vértices marcados são 0,4,7,11,12,13, respectivamente \(R_B,R_A,R_C,L_B,L_A,L_C\).
 
 ### After
 
 \[
 \begin{aligned}
-&(1400,470),(1400,370),(1400,155),(1400,100),(940,100),\\
-&(920,190),(920,370),(920,430),(940,520),(1400,520).
+&(1400,470),(1500,500),(1520,400),(1500,350),(1400,370),\\
+&(1500,250),(1500,120),(1400,155),(1300,80),(1000,80),\\
+&(870,100),(920,190),(920,370),(920,430),(870,520),\\
+&(1000,620),(1300,620),(1360,540).
 \end{aligned}
 \]
 
 A mesma indexação marca os seis extremos correspondentes.
 
-## 2. Convexidade e inclusão dos fios
+## 2. Simplicidade, estrela e contenção dos fios
 
-Os dois decágonos são fracamente convexos no sentido horário: todos os produtos vetoriais de três vértices consecutivos são não positivos, e os dez determinantes do leque a partir do centroide são estritamente negativos. Há trechos retos com três vértices consecutivos, correspondentes aos pontos marcados que estão no mesmo lado vertical; isso não degenera os triângulos do leque porque o centroide é estritamente interior.
+O verificador testa todos os pares de arestas não adjacentes e não encontra auto-interseções. Para cada painel, foi escolhido um ponto racional estritamente interior que vê todas as arestas com a mesma orientação:
+- Before: \(o_-=(560,290)\);
+- After: \(o_+=(1380,375)\).
 
-Cada vértice de cada poligonal SVG está no decágono ou em seu interior. Como o decágono é convexo, os segmentos entre vértices consecutivos também permanecem no disco. Os seis extremos são exatamente os vértices marcados da fronteira; os demais vértices das poligonais ficam no interior.
+Os dezoito determinantes \(\det(v_i-o,v_{i+1}-o)\) são estritamente negativos em cada painel. Assim, os leques triangulam os discos poligonais sem sobreposição. Todos os vértices das poligonais dos fios pertencem ao disco; cada segmento interno evita a fronteira, exceto pelos extremos designados. O verificador confirma essas interseções exatamente.
 
 ## 3. Disco-modelo comum e cartas PL
 
-Usamos o decágono-modelo racional, com orientação horária:
+Usamos o decágono? Não: o disco-modelo tem dezoito vértices racionais, com orientação horária:
 \[
 \begin{aligned}
-&(10,0),(8,-6),(3,-10),(-3,-10),(-8,-6),\\
-&(-10,0),(-8,6),(-3,10),(3,10),(8,6).
+&(100,0),(94,-34),(77,-64),(50,-87),(17,-98),(-17,-98),\\
+&(-50,-87),(-77,-64),(-94,-34),(-100,0),(-94,34),(-77,64),\\
+&(-50,87),(-17,98),(17,98),(50,87),(77,64),(94,34).
 \end{aligned}
 \]
-Os índices marcados 0,1,2,5,6,7 correspondem aos mesmos rótulos \(R_B,R_A,R_C,L_B,L_A,L_C\). Os índices 3,4,8,9 são vértices auxiliares de fronteira.
+Os índices marcados 0,4,7,11,12,13 correspondem aos rótulos \(R_B,R_A,R_C,L_B,L_A,L_C\). Os demais vértices definem as subdivisões auxiliares da fronteira.
 
-Em cada painel, seja \(o\) o centroide do decágono e \(o_*\) o centroide do modelo. Triangulamos ambos os discos pelos dez triângulos de leque. Definimos \(F(o)=o_*\), enviamos cada vértice de fronteira ao vértice-modelo de mesmo índice e estendemos \(F\) afim em cada triângulo.
+Em cada painel, seja \(o\) o ponto interior indicado acima e \(o_*\) a origem do modelo. Triangulamos ambos os discos pelos dezoito triângulos de leque. Definimos \(F(o)=o_*\), enviamos cada vértice de fronteira ao vértice-modelo de mesmo índice e estendemos \(F\) afim em cada triângulo.
 
-Todos os determinantes de origem e destino são estritamente negativos; logo, cada razão de determinantes é positiva. As aplicações afins coincidem nas arestas compartilhadas e as dez peças cobrem os discos. Isso fornece homeomorfismos PL explícitos
+Todos os determinantes de origem e destino são estritamente negativos; logo, cada razão de determinantes é positiva. As aplicações afins coincidem nas arestas compartilhadas e as dezoito peças cobrem os discos. Isso fornece homeomorfismos PL explícitos
 \[
 F_-\colon D_-\to D_*,\qquad F_+\colon D_+\to D_*,
 \]
 que levam os seis extremos SVG aos mesmos seis pontos marcados do disco-modelo.
-
-Assim, a correspondência abstrata da AH.831 ganha uma realização por colares poligonais concretos, ancorados nos extremos efetivos do SVG.
 
 ## 4. Verificação reproduzível
 
@@ -69,12 +74,12 @@ Verificador: \`verificadores/tn_v_008_pl_collar_charts.py\`.
 
 O script:
 1. lê os caminhos do SVG;
-2. confere que os extremos coincidem exatamente com os seis vértices marcados de cada decágono;
-3. verifica convexidade fraca e os dez determinantes estritamente negativos de cada leque;
-4. verifica, com aritmética racional, que todos os vértices das poligonais pertencem aos respectivos discos;
-5. calcula as dez razões exatas de determinantes das cartas para o disco-modelo.
+2. confere que os extremos coincidem exatamente com os seis vértices marcados de cada colar;
+3. verifica simplicidade dos polígonos e os dezoito determinantes estritamente negativos de cada leque;
+4. verifica, com aritmética racional, que todos os segmentos dos fios ficam dentro dos discos e só tocam a fronteira nos extremos designados;
+5. calcula as dezoito razões exatas de determinantes das cartas para o disco-modelo.
 
-A CI AH.7.832 deve executar esse verificador. A certificação é relativa aos colares e à marcação da fronteira.
+A CI AH.7.832 executará esse verificador. A certificação é relativa aos colares, às cartas PL e à contenção dos fios.
 
 ## 5. Limites e próximo passo
 

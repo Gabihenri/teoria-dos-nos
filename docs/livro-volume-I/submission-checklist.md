@@ -152,3 +152,10 @@ A Springer informa que, para material de terceiros, o autor deve obter permissõ
 ## Atualização de estado — 01/01/2027
 
 A existência dos arquivos dos capítulos 33–34 não equivale à liberação editorial. Para o capítulo 34, AH.841 (`53193050732`), AH.842 (`53193236660`) e AH.843 (`53193372882`) têm CI aprovada. Os resultados são certificados computacionais locais da candidata PL; não estabelecem isotopia ambiente nem completam a prova geométrica do movimento Reidemeister III. Manter os capítulos 33–34 como **parciais / não liberados**, até revisão matemática externa, consolidação de fontes, redação editorial e fechamento explícito das lacunas.
+
+
+## Atualização de estado — 01/01/2027 (AH.844–847)
+
+A auditoria do TN-V-008 avançou após a última revisão editorial: AH.844 (CI `53193746538`), AH.845 (`53193945115`) e AH.846 (`53194068459`) estão homologadas. AH.846 confirmou que os 108 clusters globais de zeros de determinantes envolvem, cada um, apenas um tipo de par de fios (AB, AC ou BC); esse resultado não substitui a classificação de incidência geométrica. AH.847 cruza o ledger global com a auditoria de segmentos finitos e permanece pendente de CI (`53194250454`, última consulta: em execução).
+
+O capítulo 34 é, portanto, um documento técnico em atualização, não um capítulo pronto para submissão. Os capítulos 33 e 34 continuam **existentes, parciais e não liberados**. As traduções inglesas dos capítulos 4 e 5 também permanecem rascunhos: a revisão do capítulo 4 ainda precisa fechar os modelos locais explícitos/citados e dados de altura das figuras; a do capítulo 5 depende, entre outros itens, da correção do SVG Hopf, da auditoria da convenção multivariável de Alexander e da normalização de Jones. Nenhum dos dois está liberado como amostra editorial.

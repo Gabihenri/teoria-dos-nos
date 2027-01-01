@@ -853,3 +853,12 @@ A concordância independente é precisa: \(H^2\) tem dimensões 6, 4 e 4, produz
 A AH.567 levou a classificação cohomológica da AH.566 a uma forma computável por coordenadas. As relações completas reduzem o espaço de onze parâmetros a subespaços lineares de dimensões 7, 6 e 6. As mudanças de levantamento ocupam subespaços de dimensões 1, 2 e 2; os quocientes têm dimensões 6, 4 e 4. Uma base explícita foi escolhida em cada caso, e a CI confirmou tanto as equações exatas quanto a independência dos representantes.
 
 Essa escolha de bases não é canônica. O próximo trabalho deve compará-las com a sequência dos coeficientes universais, os Bocksteins e os geradores de cohomologia obtidos por modelos bar. Essa identificação permitirá traduzir os parâmetros de extensão para os invariantes cohomológicos já estudados, sem confundir essa classificação por \(C_2\) com a torção de Whitehead, que permanece em aberto.
+
+
+## 01/01/2027 — pareamento global, correção da norma e leitura cohomológica das extensões
+
+A AH.568 aproximou dois cálculos que até então estavam em trilhas separadas: as extensões centrais por \(C_2\), classificadas por \(H^2(\Gamma_i;\mathbb F_2)\), e os cociclos e ciclos bar construídos para estudar os produtos cup. As cadeias de comutadores e de Tor precisavam ser completadas por ciclos mistos associados ao reticulado fixo da holonomia. O pareamento com a base de extensões passou a ter posto total 6, 4 e 4, exatamente as dimensões de \(H^2\) nos três modelos. Isso fornece, dentro do modelo bar global, a geração homológica que faltava.
+
+O confronto também revelou uma correção aritmética anterior. No alvo \(H^2(C_2;M)\), a rede de normas é \((1+H^T)M\), com \(M\) o módulo inteiro completo; restringir a norma ao subreticulado invariante produz um denominador pequeno demais. Corrigida essa rede, as projeções livres do produto \(x_1\smile x_2\) passam a ser \((1,6)\), \((-2,6)\), \((2,-6)\). O produto reduzido módulo dois é não nulo apenas em M1, onde corresponde a \([b_3]+[b_1]\); em M2 e M3 a redução é zero.
+
+As classes \(Sq^1\) das classes adicionais de \(H^1(\mathbb F_2)\) aparecem como \([b_0],[b_1]\) em M1 e \([b_3]\) em M2/M3. Elas representam as reduções dos Bocksteins integrais de grau um e identificam explicitamente as contribuições torsionais de \(H^2(\mathbb Z)\). A distinção entre esse Bockstein e o mapa de grau dois para \(H^3(\mathbb Z)\) permanece essencial. A torção de Whitehead em \(C_{15}\) não é resolvida por estes cálculos.

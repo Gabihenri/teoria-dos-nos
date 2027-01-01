@@ -24,7 +24,7 @@ def make_family(name,k,g,order):
 def compose(f,g):return base.compose(f,g)
 def main():
  for name in ("M2","M3"):
-  k=1;r,s=d8.get_pair(name,k)
+  k=1;r,s=ah799.get_pair(name,k)
   R=make_family(name,k,r,4);S=make_family(name,k,s,2)
   witness=None
   for Ur,tr,RL in R:

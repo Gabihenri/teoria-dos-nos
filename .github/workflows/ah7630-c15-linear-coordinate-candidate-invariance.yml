@@ -1,0 +1,30 @@
+name: Verify AH.7.630-C15 linear-coordinate invariance of candidate graphs
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'verificadores/ah7630_c15_linear_coordinate_candidate_invariance.py'
+      - 'verificadores/ah7629_c15_candidate_graph_invariance.py'
+      - 'verificadores/ah7628_c15_candidate_partial_matching.py'
+      - 'verificadores/ah7627_c15_local_continuation_candidates.py'
+      - 'verificadores/ah7626_c15_local_quotient_germ_reconstruction.py'
+      - 'verificadores/ah7613_c15_local_germ_orientation.py'
+      - 'verificadores/ah7611_c15_component_endpoint_incidence.py'
+      - 'verificadores/ah7610_c15_maximal_interval_components.py'
+      - 'verificadores/ah7596_c15_support_class_interval_unions.py'
+      - 'verificadores/ah7594_c15_support_line_translation_quotient.py'
+      - 'verificadores/ah7583_c15_torus_edge_quotient.py'
+      - '.github/workflows/ah7630-c15-linear-coordinate-candidate-invariance.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  linear-coordinate-invariance:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Verify candidate graph under exact invertible linear maps
+        run: python verificadores/ah7630_c15_linear_coordinate_candidate_invariance.py

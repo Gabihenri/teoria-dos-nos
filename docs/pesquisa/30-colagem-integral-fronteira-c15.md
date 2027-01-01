@@ -1467,3 +1467,12 @@ H^2(M;\mathbb Z)\to H^2(M;\mathbb F_2)
 Consequentemente, \(\ker\beta_2\) é exatamente a imagem da redução integral, e \(\operatorname{im}\beta_2=H^3(M;\mathbb Z)[2]\). Usando os grupos aditivos estabelecidos em AH.470, obtêm-se os postos (M1/M2/M3): \(\dim H^2(M;\mathbb F_2)=6/4/4\), \(\dim\ker\beta_2=4/3/3\) e \(\dim\operatorname{im}\beta_2=2/1/1\).
 
 Isso fixa o tamanho do núcleo e da imagem, mas não identifica suas coordenadas na base de cociclos AH.567. Tampouco substitui a avaliação em ciclos integrais explícitos. Verificador: \`verificadores/ah7573_c15_degree2_bockstein_uct_ranks.py\`. CI pendente.
+
+
+## 30.141. Redução do Bockstein e \(Sq^1\) (AH.7.574-C15)
+
+A redução módulo dois do Bockstein integral coincide com \(Sq^1\) em grau dois:
+\[
+\rho_2\circ\beta_2=Sq^1:H^2(M;\mathbb F_2)\to H^3(M;\mathbb F_2).
+\]
+Como \(H^3(M;\mathbb Z)\cong\mathbb Z^2\oplus(\mathbb Z/2)^r\), a redução é injetiva no subgrupo de elementos anulados por 2. Segue que \(\ker\beta_2=\ker Sq^1\). Isso reformula o cálculo das coordenadas do núcleo como o cálculo da matriz de \(Sq^1\) na base AH.567, ainda não realizado. Verificador: \`verificadores/ah7574_c15_bockstein_sq1_identity.py\`. CI pendente.

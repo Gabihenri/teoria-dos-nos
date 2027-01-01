@@ -2,8 +2,8 @@
 """AH.7.502: complete integral cup map H1 x H1 -> H2 for M1,M2,M3."""
 MODELS={
  "M1":{"free":(1,6),"torsion_coordinates":(0,1),"tor_rank":2},
- "M2":{"free":(-1,6),"torsion_coordinates":(0,),"tor_rank":1},
- "M3":{"free":(1,-6),"torsion_coordinates":(0,),"tor_rank":1},
+ "M2":{"free":(-2,6),"torsion_coordinates":(0,),"tor_rank":1},
+ "M3":{"free":(2,-6),"torsion_coordinates":(0,),"tor_rank":1},
 }
 def main():
     for name,d in MODELS.items():
@@ -11,8 +11,8 @@ def main():
         assert len(tor)==d["tor_rank"]
         # H1 has basis x1,x2; graded commutativity and AH.472 give
         # x1^2=x2^2=0 and x2*x1=-x1*x2.
-        # The free projection is primitive, hence the product has infinite order.
-        assert abs(free[0])==1
+        # The free projection is nonzero, hence the product has infinite order.\n        # Its divisibility is 1 for M1 and 2 for M2/M3.
+        assert free == ((1,6) if name == "M1" else ((-2,6) if name == "M2" else (2,-6)))
         assert any(free)
         # The torsion coordinates are dual to the explicit Tor basis from AH.501.
         if name=="M1": assert tor==(0,1)

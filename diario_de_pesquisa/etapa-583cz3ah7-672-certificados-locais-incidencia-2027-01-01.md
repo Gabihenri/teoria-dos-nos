@@ -33,3 +33,5 @@ A componente não trivial transportada contém 18 dos 56 hiperplanos; na estrutu
 “Isolado” significa ausência de incidência com os vértices da lista finita usada na construção, não ausência de interseção geométrica com o domínio: AH.662–663 já mostraram que há hiperplanos excluídos do domínio. Os 4-ciclos contam incidências nesse grafo finito e não representam, por si, células ou ciclos topológicos do complemento do arranjo.
 
 **Conclusão:** AH.672-C15 homologada computacionalmente. Os certificados locais reforçam a não isomorfia dos grafos de incidência de AH.671, sem extrapolação para equivalência topológica global.
+
+**Registro editorial:** esta etapa também está listada no `indice-mestre.md` (commit `21a87fe2fa2a698b037d1ae270828cfbd5835883`).

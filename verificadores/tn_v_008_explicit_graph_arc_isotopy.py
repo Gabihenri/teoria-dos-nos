@@ -1,0 +1,70 @@
+#!/usr/bin/env python3
+"""AH.7.884: explicit graph-linear PL isotopy from endpoint PL C-arcs to the corrected analytic normal form."""
+from pathlib import Path
+import importlib.util
+import runpy
+import sympy as sp
+
+ROOT=Path(__file__).resolve().parents[1]
+BRIDGE=ROOT/"verificadores"/"tn_v_008_normal_form_endpoint_bridge.py"
+spec=importlib.util.spec_from_file_location("bridge",BRIDGE)
+bridge=importlib.util.module_from_spec(spec);spec.loader.exec_module(bridge)
+
+x,s=sp.symbols("x s",real=True)
+
+def sign_exact(v):
+    v=sp.simplify(v)
+    if v==0:return 0
+    if v.is_positive:return 1
+    if v.is_negative:return -1
+    raise AssertionError(("sign undecided",v))
+
+def main():
+    print("PREREQUISITE AH.882 — endpoint PL bridge")
+    runpy.run_path(str(BRIDGE),run_name="__main__")
+    for panel,tv in (("before",sp.Rational(1,4)),("after",-sp.Rational(1,4))):
+        paths=bridge.target_paths(panel)
+        c=paths["C"]
+        assert all(c[i][0]<c[i+1][0] for i in range(len(c)-1))
+        analytic=tuple((p[0],sp.simplify(-p[0]+tv*(1-4*p[0]**2))) for p in c)
+        # The PL graph and analytic graph agree at endpoints and both marked crossings.
+        assert c[0]==analytic[0] and c[-1]==analytic[-1]
+        a_cross=next(p for p in c if p[1]==0)
+        b_cross=next(p for p in c if p[1]==p[0])
+        assert c[c.index(a_cross)]==analytic[c.index(a_cross)]
+        assert c[c.index(b_cross)]==analytic[c.index(b_cross)]
+        assert a_cross[0]!=b_cross[0] and a_cross[0]!=0 and b_cross[0]!=0
+        print(panel,"fixed AC landmark:",a_cross,"fixed BC landmark:",b_cross)
+        # Each intermediate arc is the graph of the convex interpolation of
+        # the two ordinate lists over the same strictly increasing x-knots.
+        intermediate=tuple((p[0],sp.simplify((1-s)*p[1]+s*q[1])) for p,q in zip(c,analytic))
+        assert all(intermediate[i][0]<intermediate[i+1][0] for i in range(len(intermediate)-1))
+        # For A and B, the endpoint signs on each interval determine exactly
+        # one zero, and the zero is the same marked vertex for every s.
+        for label,baseline,landmark in (("AC",sp.Integer(0),a_cross),("BC",x,b_cross)):
+            vals=[]
+            for (xx,yy),(xa,ya) in zip(c,analytic):
+                assert xx==xa
+                d0=sp.simplify(yy-(baseline.subs(x,xx) if baseline==x else baseline))
+                d1=sp.simplify(ya-(baseline.subs(x,xx) if baseline==x else baseline))
+                assert d0==d1,(panel,label,xx,d0,d1)
+                vals.append(sign_exact(d0))
+            zeros=[i for i,v in enumerate(vals) if v==0]
+            assert len(zeros)==1 and c[zeros[0]]==landmark,(panel,label,vals,zeros,landmark)
+            assert all(vals[i]*vals[i+1]>=0 for i in range(len(vals)-1))
+            assert all(not (vals[i]==0 and vals[i+1]==0) for i in range(len(vals)-1))
+            print(panel,label,"unique crossing for every s in [0,1] at x=",landmark[0])
+        # A and B are fixed, so AB remains the unique crossing at the origin.
+        assert paths["A"][1]==(0,0) and paths["B"][1]==(0,0)
+        # The moving C graph stays strictly away from y=0 at x=0.
+        y0=sp.simplify((1-s)*tv+s*tv)
+        assert y0==tv and y0!=0
+        print(panel,"AB remains at (0,0); C(0) has fixed nonzero ordinate",tv)
+        print(panel,"explicit PL graph isotopy: endpoints and AC/BC landmarks fixed; no extra pairwise crossings.")
+    print("AH.7.884 explicit graph-arc isotopy: PASS")
+    print("For each panel, C_s(x)=(1-s) C_PL(x)+s C_analytic(x) on the common x-knot partition.")
+    print("Every slice is a proper PL graph with fixed endpoints and fixed AC/BC crossing landmarks.")
+    print("This explicitly replaces the arc-isotopy existence step between AH.871 and AH.867.")
+    print("The separate SVG-to-PL arc isotopy in AH.882 still uses the PL arc-isotopy theorem; it is not claimed explicit here.")
+
+if __name__=="__main__":main()

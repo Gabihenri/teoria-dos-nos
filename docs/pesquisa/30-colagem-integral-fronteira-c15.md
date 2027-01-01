@@ -3067,4 +3067,4 @@ arbitrária, e C0 não é em geral um módulo abeliano, pois contém
 Gamma(2). A extensão integral requer análise não abeliana própria.
 
 Diário: `diario_de_pesquisa/etapa-583cz3ah7-780-c15-sylow2-restricao-integral-limites-2027-01-01.md`.
-CI: pendente.
+CI: run `53130649026` concluído com sucesso (job `verify`, etapa `Verify Sylow-2 restriction framework`).

@@ -36,8 +36,19 @@ def main():
    for ts,Si in S:
     if base.identity(compose(compose(compose(Si,Ri),Si),Ri)):
      valid.append((tr,ts))
-  print(f"{name}, k=1, reflection X={X}: valid twist pairs={len(valid)}/4096.")
-  if valid: print(f"  first valid pair: tau_r={valid[0][0]}, tau_s={valid[0][1]}")
+  if valid:
+   origin=valid[0][0]+valid[0][1]
+   def xor(a,b):return tuple(x^y for x,y in zip(a,b))
+   V={xor(tr+ts,origin) for tr,ts in valid}
+   affine=all(xor(a,b) in V for a in V for b in V)
+   basis=[];span={(0,)*12}
+   if affine:
+    for v in sorted(V):
+     if v not in span:
+      basis.append(v);old=list(span);span.update(xor(x,v) for x in old)
+    assert len(span)==len(V)
+   print(f"{name}, k=1, reflection X={X}: valid twist pairs={len(valid)}/4096; affine-subspace={affine}; dimension={len(basis) if affine else 'n/a'}.")
+   if affine: print(f"  affine origin={origin}; difference basis={basis}")
  print("PASS: all 4096 twist pairs tested over the explicit reflection free blocks.")
  print("LIMIT: only this reflection and this U_r were tested; no global splitting conclusion.")
 def d8mm(A,B):

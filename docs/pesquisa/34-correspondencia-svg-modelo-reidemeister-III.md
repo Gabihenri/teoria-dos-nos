@@ -649,3 +649,16 @@ Para Before (`t=+1/4`) e After (`t=-1/4`), os arcos-alvo PL têm os três cruzam
 Pelo teorema PL de isotopia de arcos no disco, cada par de arcos correspondentes pode ser relacionado por uma isotopia do disco fixa na fronteira. Como os três fios estão em níveis espaciais distintos, essas isotopias podem ser estendidas em faixas de altura disjuntas e compostas. Isso fornece uma isotopia ambiente do tangle relativa à fronteira do cilindro e aos seis extremos marcados. A construção depende da altura e, portanto, não fornece um único homeomorfismo planar simultâneo; a obstrução AH.861 não é contradita.
 
 **Limite:** o resultado identifica cada painel com o representante PL extremo da forma normal, não por conjugação ponto a ponto, mas por isotopia ambiente. A forma normal analítica corrigida de AH.867 permanece separada geometricamente; a ponte é de equivalência dos arcos. Verificador: `verificadores/tn_v_008_normal_form_endpoint_bridge.py`; diário: [AH.7.882](../diario_de_pesquisa/etapa-583cz3ah7-882-ponte-pl-alturas-separadas-forma-normal-2027-01-01.md).
+
+
+## AH.7.883 — composição pela forma normal corrigida
+
+A CI `53216800952` (success) reexecuta AH.882 e AH.867 e verifica a composição das equivalências. Após transladar os níveis para `z_A=2`, `z_B=1`, `z_C=0`, a forma normal corrigida usa
+
+`F_t(x,y,z)=(x,y+t(1-4x²)(z-1)(z-2)/2,z)`.
+
+O jacobiano é 1, a inversa é explícita e os seis extremos são fixos para todo t. Em `t=±1/4`, os marcos de cruzamento algébricos da curva C corrigida coincidem com os marcos do representante PL AH.871; a curva C é um gráfico simples, com extremos fixos. A e B coincidem com os arcos retilíneos. Pelo teorema de isotopia de arcos no disco, o representante PL e o arco analítico corrigido de C são isotópicos relativamente à fronteira. As isotopias por fio estendem-se em faixas de altura disjuntas.
+
+A fatoração é: SVG Before → representante PL em `t=+1/4` → forma corrigida em `t=+1/4` → forma corrigida em `t=−1/4` → representante PL em `t=−1/4` → SVG After. Portanto, os dois painéis SVG são relacionados por isotopia ambiente relativa aos seis extremos, através da forma normal corrigida do Capítulo 33. A ponte de arcos usa o teorema PL e não fornece uma fórmula explícita única para a isotopia composta. Não há conjugação ponto a ponto nem um mapa planar comum aos três fios; a obstrução AH.861 permanece.
+
+Verificador: `verificadores/tn_v_008_composite_normal_form_isotopy.py`; diário: [AH.7.883](../diario_de_pesquisa/etapa-583cz3ah7-883-composicao-isotopia-forma-normal-2027-01-01.md).

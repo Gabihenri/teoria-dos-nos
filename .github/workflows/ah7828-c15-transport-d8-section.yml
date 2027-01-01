@@ -1,0 +1,18 @@
+name: AH.7.828-C15 transport D8 section to bad reflection
+on:
+  push:
+    paths:
+      - 'verificadores/ah7828_c15_transport_d8_section_to_bad_reflection.py'
+      - 'diario_de_pesquisa/etapa-583cz3ah7-828-c15-transporte-secao-d8-reflexao-ah802-2027-01-01.md'
+      - '.github/workflows/ah7828-c15-transport-d8-section.yml'
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Verify transported D8 section
+        run: python verificadores/ah7828_c15_transport_d8_section_to_bad_reflection.py

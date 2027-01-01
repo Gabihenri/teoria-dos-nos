@@ -1,29 +1,43 @@
 # AH.7.806-C15 — teste da ação admissível sobre Hom(V,T)
 
 **Data:** 2027-01-01  
-**Estado:** verificador e workflow criados; CI pendente.
+**Estado:** homologada por CI dedicada; run 53142626535, job verify, etapa Verify admissible twist action.
 
-## Pergunta
+## Resultado
 
-A equivalência F,G∈GL(6,F₂) construída em AH.805 é
-induzida pela ação estrutural
-\[
-\phi\longmapsto B\phi A^{-1}
-\]
-de uma isometria (A,B) da forma de comutadores β, com
-A∈GL(3,F₂), B∈GL(2,F₂)?
+O espaço de twists é H=Hom(V,T)≅F₂⁶, identificado com
+matrizes 2×3. A ação estrutural dos pares (A,B)∈Isom(β)
+é φ↦BφA⁻¹. A imagem contém exatamente 24 transformações.
 
-## Método
+Os mapas específicos F,G construídos em AH.805 não pertencem
+a essa imagem:
+- F não é induzido por nenhum dos 24 pares (A,B);
+- G também não é induzido por nenhum dos 24 pares.
 
-Reconstruir F,G da AH.805 a partir das duas fibras e
-comparar exatamente suas seis colunas com a ação de todos
-os 24 pares (A,B)∈Isom(β) classificados em AH.749/AH.751.
-O espaço Hom(V,T) é identificado com matrizes 2×3 sobre F₂.
+Foi feito o teste mais forte: permitir ações admissíveis
+independentes nos fatores τ_r e τ_s. Entre os 24×24=576
+pares possíveis, **nenhum** envia a fibra afim completa
+A₂ exatamente em A₃, incluindo a translação determinada
+pelas origens.
+
+CI 53142626535: sucesso, com enumeração exata dos 24
+elementos e dos 576 pares.
+
+## Interpretação
+
+A equivalência afim abstrata de AH.805 não é realizada
+pela ação natural de Isom(β) sobre Hom(V,T), nem mesmo
+permitindo escolher independentemente uma ação para cada
+gerador D8. Portanto, a equivalência construída não é
+compatível com essa classe específica de mudanças
+estruturais de coordenadas.
 
 ## Limites
 
-O teste decide se os mapas específicos F e G escolhidos
-pela construção de bases em AH.805 pertencem à imagem
-da ação dos 24 isometrias. Não prova que nenhuma outra
-equivalência admissível exista caso estes mapas não pertençam.
-Também não demonstra equivalência de grupos ou topológica.
+O teste cobre a imagem finita de Isom(β) no módulo H.
+Não cobre todas as automorfias integrais dos normalizadores,
+nem transformações fora do modelo de ação φ↦BφA⁻¹.
+Assim, não prova inexistência de qualquer equivalência
+admissível mais ampla, não decide cisão integral e não
+implica resultado topológico sobre C15. Wh(C15) permanece
+em aberto.

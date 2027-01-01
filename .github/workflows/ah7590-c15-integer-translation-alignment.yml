@@ -1,0 +1,20 @@
+name: Verify AH.7.590-C15 integer translation alignment
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'verificadores/ah7590_c15_integer_translation_alignment.py'
+      - '.github/workflows/ah7590-c15-integer-translation-alignment.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  translation-alignment:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Verify exact integer translation alignment
+        run: python verificadores/ah7590_c15_integer_translation_alignment.py

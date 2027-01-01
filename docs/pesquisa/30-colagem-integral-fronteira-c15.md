@@ -1581,3 +1581,8 @@ Para pares de segmentos com a mesma direção primitiva, procura-se uma transla�
 ## 30.162. Axiomas da equivalência de suportes (AH.7.595-C15)
 
 A relação de equivalência de suportes de AH.594 é construída sobre o conjunto finito de segmentos enumerados. O verificador testa reflexividade, simetria, transitividade e correspondência das classes com componentes do grafo relacional. As classes representam suportes de retas, não arestas maximais; a cobertura global do arranjo continua em aberto. CI pendente.
+
+
+## 30.163. Uniões de intervalos nas classes de suporte (AH.7.596-C15)
+
+Em cada classe de suporte levantado módulo translações inteiras, os intervalos são alinhados a um representante e unidos quando se sobrepõem ou se tocam. Registram-se componentes e lacunas usando aritmética racional exata. O resultado vale para a família finita enumerada, não prova completude das arestas do arranjo no toro. CI pendente.

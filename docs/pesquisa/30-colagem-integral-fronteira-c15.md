@@ -921,13 +921,13 @@ H^1(M_i;\mathbb F_2)/\operatorname{im}H^1(M_i;\mathbb Z)\otimes\mathbb F_2
 
 ## 30.80. Produtos mistos das classes adicionais: polarização e Cartan (AH.7.513-C15)
 
-Seja \(W_i=H^1(M_i;\mathbb F_2)/\operatorname{im}(H^1(M_i;\mathbb Z)\otimes\mathbb F_2)\). Temos \(\dim W_1=2\) e \(\dim W_2=\dim W_3=1\). Em característica dois, o produto de classes de grau um é simétrico, e \((u+v)^2=u^2+v^2\); portanto, os quadrados determinados em AH.512 não determinam produtos mistos. Há um único par de geradores distintos em M1, cujo produto \(u_1u_2\) permanece desconhecido; em M2/M3 não há pares distintos no quociente \(W_i\).
-
-A fórmula de Cartan impõe
+Seja \(W_i=H^1(M_i;\mathbb F_2)/\operatorname{im}(H^1(M_i;\mathbb Z)\otimes\mathbb F_2)\). Temos \(\dim W_1=2\) e \(\dim W_2=\dim W_3=1\). Em característica dois, o produto de classes de grau um é simétrico, e \((u+v)^2=u^2+v^2\). A AH.569, usando os representantes explícitos de AH.514 e o pareamento completo de AH.568, calcula o único produto entre os dois representantes adicionais de M1:
 \[
-Sq^1(u_1u_2)=u_1^2u_2+u_1u_2^2.
+u_1u_2=[c_{01}]\ne0.
 \]
-Isso restringe o Bockstein do produto misto, mas não determina sua classe em \(H^2(M_1;\mathbb F_2)\), pois os produtos de grau três do lado direito ainda não foram calculados. Também permanecem sem cálculo os produtos entre classes adicionais e reduções integrais. Verificador: \`verificadores/ah7513_c15_mixed_extra_h1_constraints.py\`.
+Também determina todos os produtos entre classes adicionais e reduções integrais, sem afirmar que o produto desce a um mapa canônico no quociente \(W_i\).
+
+A fórmula de Cartan continua impondo \(Sq^1(u_1u_2)=u_1^2u_2+u_1u_2^2\), agora compatível com o representante calculado. Verificador: \`verificadores/ah7569_c15_complete_mod2_h1_cup_table.py\`.
 
 
 ## Correção de escopo — AH.7.513 (31/12/2026)
@@ -1373,3 +1373,42 @@ As avaliações nas cadeias de Tor são \((0,1)\), \((0)\), \((0)\), reproduzind
 A auditoria também encontrou e corrigiu a rede-norma no cálculo de AH.471: o denominador de \(H^2(C_2;M)\) é \((1+H^T)M\), para o módulo inteiro \(M=\mathbb Z^4\), e não \((1+H^T)M^{C_2}\). Isso altera as projeções livres para \((1,6),(-2,6),(2,-6)\). Em M2/M3, o produto integral é divisível por dois e sua redução módulo dois é zero; em M1 a redução é \([b_3]+[b_1]\).
 
 Verificador: \`verificadores/ah7568_c15_h2_bar_pairing.py\`. CI `53065195684` aprovada; AH.568 homologada computacionalmente no escopo declarado.
+
+
+## 30.136. Tabela completa de \(H^1(\mathbb F_2)\otimes H^1(\mathbb F_2)\to H^2(\mathbb F_2)\) (AH.7.569-C15)
+
+A AH.569 avalia todos os cociclos cup nas famílias bar que AH.568 provou gerarem \(H_2(M_i;\mathbb F_2)\), e resolve cada vetor de avaliação na base AH.567. Em M1, com base \((x_1,x_2,u_1,u_2)\), o produto misto adicional é
+\[
+u_1\smile u_2=[c_{01}]\ne0.
+\]
+As demais entradas são:
+\[
+\begin{array}{c|cccc}
+\smile&x_1&x_2&u_1&u_2\\\hline
+x_1&0&b_3+b_1&b_0&b_1\\
+x_2&b_3+b_1&0&c_{03}+c_{01}&b_1+c_{13}\\
+u_1&b_0&c_{03}+c_{01}&b_0&c_{01}\\
+u_2&b_1&b_1+c_{13}&c_{01}&b_1
+\end{array}
+\]
+Em M2, na base \((x_1,x_2,u)\), a tabela é
+\[
+\begin{array}{c|ccc}
+\smile&x_1&x_2&u\\\hline
+x_1&0&0&c_{03}\\
+x_2&0&0&b_3\\
+u&c_{03}&b_3&b_3
+\end{array}
+\]
+e em M3:
+\[
+\begin{array}{c|ccc}
+\smile&x_1&x_2&u\\\hline
+x_1&0&0&b_3+c_{03}\\
+x_2&0&0&c_{03}\\
+u&b_3+c_{03}&c_{03}&b_3
+\end{array}
+\]
+Os postos das imagens são 6, 2 e 2. Logo, em M1 o mapa cup de grau (1,1) é sobrejetivo em \(H^2(M_1;\mathbb F_2)\); em M2/M3 sua imagem é \(\langle[b_3],[c_{03}]\rangle\). A tabela é relativa às bases escolhidas e não torna canônica a multiplicação no quociente \(W_i\).
+
+Verificador: \`verificadores/ah7569_c15_complete_mod2_h1_cup_table.py\`. CI AH.569 pendente.

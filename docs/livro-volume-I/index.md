@@ -46,7 +46,7 @@
 - [Auditoria geométrica vinculada aos SVGs](../../diario_de_pesquisa/etapa-editorial-livro-volume-I-010-auditoria-geometrica-vinculada-svg-2027-01-01.md)
 - [Auditoria visual das exportações e correção RI](../../diario_de_pesquisa/etapa-editorial-livro-volume-I-011-auditoria-producao-correcao-orientacao-RI-2027-01-01.md)
 - [Exportações de produção PDF/EPS](production-exports.md)
-- Figuras vetoriais de trabalho dos movimentos I, II e III: diagramas/reidemeister-I.svg (TN-V-006), diagramas/reidemeister-II.svg (TN-V-007; correção visual homologada por CI e Pages (inspeção visual externa pendente)) e diagramas/reidemeister-III.svg (TN-V-008; correção das pontas de seta homologada por CI 53167613237 e Pages 53167613462). Os PDFs/EPS de produção foram exportados no artefato 53168250141. A auditoria geométrica preliminar está registrada; nenhuma figura está liberada sem revisão independente. — terminologia, escopo e pendências matemáticas; ainda não liberada como amostra.
+- Figuras vetoriais de trabalho dos movimentos I, II e III: diagramas/reidemeister-I.svg (TN-V-006, agora corrigido com caminho contínuo), diagramas/reidemeister-I-mirror.svg (TN-V-009, variante espelhada), diagramas/reidemeister-II.svg (TN-V-007; correção visual homologada por CI e Pages (inspeção visual externa pendente)) e diagramas/reidemeister-III.svg (TN-V-008; correção das pontas de seta homologada por CI 53167613237 e Pages 53167613462). Os PDFs/EPS de produção foram exportados no artefato 53168250141. A auditoria geométrica preliminar está registrada; nenhuma figura está liberada sem revisão independente. — terminologia, escopo e pendências matemáticas; ainda não liberada como amostra.
 - Tradução de trabalho do capítulo 4: manuscrito/en/ch04-reidemeister-moves-draft.md (não final; requer revisão).
 
 ## Regra de integridade editorial
@@ -65,4 +65,5 @@ A pesquisa AH permanece em frente científica independente. Em particular, a ide
 **Registro:** etapa editorial inicial homologada por CI 53157504247 (job 164610335983). O site foi reconstruído e publicado com sucesso pelo Pages run 53157503881; a verificação interna confirmou as páginas e os arquivos gerados. A abertura externa direta da página não pôde ser confirmada por esta interface. A CI valida a consistência documental, não representa revisão científica externa nem aprovação de editora.
 
 - [Legendas bilíngues dos movimentos RI](reidemeister-I-captions-pt-en.md)
+- [Auditoria matemática atualizada do RI](reidemeister-math-audit.md)
 - [Etapa editorial 012 — correção RI e variante espelhada](../../diario_de_pesquisa/etapa-editorial-livro-volume-I-012-correcao-RI-variante-espelhada-legendas-2027-01-01.md)

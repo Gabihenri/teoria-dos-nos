@@ -5,6 +5,7 @@ on:
       - 'verificadores/ah7736_c15_nilpotent_quotient_centralizers.py'
       - '.github/workflows/ah7736-c15-nilpotent-quotient-centralizers.yml'
   workflow_dispatch:
+  # Re-run verifier after matrix-shape correction.
 jobs:
   verify:
     runs-on: ubuntu-latest

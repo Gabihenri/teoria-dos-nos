@@ -1809,3 +1809,8 @@ A CI [53106444989](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/5310
 ## 30.205 — AH.7.699-C15: sobreposição dos conjuntos de folhas
 
 A CI [53107101645](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/53107101645) confirmou que os conjuntos de vértices isolados pelos cortes {S0,S2} e {S1,S2} são disjuntos: suas cardinalidades são 6 e 5, a interseção é vazia e a união contém 11 vértices. Assim, apesar de os cortes partilharem S2, nenhum vértice isolado por um deles é isolado pelo outro. Resultado restrito ao grafo finito de incidência padrão sem pontes; sem conclusão topológica. Ver [registro AH.7.699-C15](../diario_de_pesquisa/etapa-583cz3ah7-699-c15-sobreposicao-conjuntos-folhas-cortes-2027-01-01.md).
+
+
+## 30.206 — AH.7.700-C15: complemento da união de folhas
+
+A CI [53107865091](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/53107865091) classificou o complemento da união dos conjuntos isolados pelos dois cortes mínimos do núcleo padrão sem pontes. Dos 15 vértices do lado L, 11 pertencem à união e quatro permanecem no complemento. Esses quatro têm grau 3 e vizinhança idêntica {S0,S1,S2}. Os rótulos exatos foram reproduzidos pela CI. Trata-se de estrutura combinatória do grafo finito; sem conclusão topológica. Ver [registro AH.7.700-C15](../diario_de_pesquisa/etapa-583cz3ah7-700-c15-complemento-uniao-folhas-2027-01-01.md).

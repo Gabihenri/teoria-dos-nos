@@ -787,3 +787,4 @@ Nos casos não triviais, a ação em C₀/Γ(2) tem núcleo V₄ e imagem S₃, 
 
 
 **Errata AH.815–816:** incluída a componente de determinante −1 de Γ(2); contagens corrigidas para 4 órbitas modulares de tamanho 4.
+- AH.7.817-C15: CI 53147648524 aprovada; os 16 pares enumerados em M2/M3, k=1, formam exatamente 4 órbitas integrais sob Γ(2), cada uma com 4 pares; conjugadores explícitos foram encontrados na caixa de entradas [-8,8]. Resultado restrito à coleção finita.

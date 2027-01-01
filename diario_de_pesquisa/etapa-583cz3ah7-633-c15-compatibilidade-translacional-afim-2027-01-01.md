@@ -1,7 +1,7 @@
 # AH.7.633-C15 — compatibilidade translacional da conjugação afim no toro
 
 **Data:** 01/01/2027  
-**Estado:** implementação registrada; aguardando CI.
+**Estado:** homologada computacionalmente após CI aprovada `53075677998`.
 
 ## Questão
 
@@ -22,5 +22,10 @@ A auditoria é restrita às sete matrizes explícitas e aos dados afins dos mode
 ## Classificação
 
 **Critério algébrico:** (A\in GL(4,\mathbb Z)), (AH=HA) e (Aa-a\in2\mathbb Z^4) são condições necessárias e suficientes para que esse A preserve a aplicação afim especificada por (H,a/2) no toro.
-**Em verificação computacional:** aplicação do critério à família finita de sete matrizes e comparação dos grafos nos casos elegíveis.
+**Verificado computacionalmente:** CI `53075677998` concluída com sucesso. Em cada modelo M1–M3, três matrizes preservaram a rede inteira; somente a identidade comutou com H e satisfez a congruência translacional. Resultado agregado: 9 casos de rede, 3 de holonomia linear, 3 de compatibilidade afim e 3 comparações exatas de grafos.
 **Em aberto:** classificação global dos automorfismos afins e sua ação sobre toda a estrutura celular/topológica.
+
+
+## Homologação
+
+A execução automatizada `53075677998` terminou com sucesso no job `affine-translation` (`164353370867`). O log confirmou os mesmos resultados nos três modelos: `identity`, `reflection` e `coordinate transposition` preservam a rede; somente `identity` passa pelos filtros de holonomia linear e translação afim. A conclusão é restrita à família explícita de sete matrizes e aos dados de AH.583.

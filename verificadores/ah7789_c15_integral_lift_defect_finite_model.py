@@ -72,7 +72,7 @@ def main():
                 h_both+=int(ia and ib and iw)
         canonical,images=word_identity(la[0],lb[0])
         assert all(z[0] in V for z in images)
-        print(f"{name}, k={k}: C0 choices: w=1 {c0_identity}/64; a²=b²=1 {c0_local}/64; "
+        print(f"{name}, k={k}: C0 mod-2 residues: w=1 {c0_identity}/64; a²=b²=1 {c0_local}/64; "
               f"both {c0_both}/64.")
         print(f"  H twists on canonical C0 lifts: w=1 {h_identity}/4096; "
               f"a²=b²=1 {h_local}/4096; both {h_both}/4096.")

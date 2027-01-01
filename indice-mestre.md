@@ -428,3 +428,5 @@
 
 
 - **AH.7.701-C15 — Classes de gêmeos verdadeiros:** homologada; três classes no lado L, de tamanhos 4, 5 e 6, com vizinhanças {S0,S1,S2}, {S1,S2} e {S0,S2}. CI 53108840111 aprovada. [Registro](diario_de_pesquisa/etapa-583cz3ah7-701-c15-classes-gemeos-verdadeiros-2027-01-01.md).
+
+- **AH.7.702-C15** — quociente pelas classes de gêmeos verdadeiros; 6 vértices, 7 arestas, perfil [2,2,2,2,3,3]. CI 53109740797 aprovada. Diário: `diario_de_pesquisa/etapa-583cz3ah7-702-c15-quociente-classes-gemeos-2027-01-01.md`.

@@ -352,3 +352,5 @@ O quociente \(W_i=H^1(F_2)/\operatorname{im}H^1(\mathbb Z)\) é útil para conta
 **AH.7.557-C15 (31/12/2026):** iniciado o recálculo dos estabilizadores de M3 com a base integral saturada corrigida em AH.556. As frequências anteriores não são assumidas; os novos resultados dependem da CI específica.
 
 **AH.7.558-C15 (31/12/2026):** verificação da covariância dos estabilizadores M2–M3 sob a conjugação unimodular de AH.552, usando a base saturada corrigida. Homologação condicionada à CI AH.558.
+
+**AH.7.559-C15 (31/12/2026):** auditoria integrada para reexecutar AH.553–558 sobre o código atual. A falha histórica de AH.554 ocorreu em SHA anterior à correção de AH.553; nova CI integrada necessária antes da homologação.

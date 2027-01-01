@@ -1,0 +1,24 @@
+name: Verify AH.7.566-C15 central extensions and H2
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'verificadores/ah7566_c15_central_extensions_h2.py'
+      - 'verificadores/ah7531_c15_full_class2_relation_audit.py'
+      - 'verificadores/ah7529_c15_class2_central_lift_constraints.py'
+      - 'verificadores/ah7473_c15_bockstein_mod2_dimensions.py'
+      - '.github/workflows/ah7566-c15-central-extensions-h2.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  central-extensions-h2:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Verify extension-orbit and H2 correspondence
+        run: python verificadores/ah7566_c15_central_extensions_h2.py

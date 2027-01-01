@@ -302,3 +302,6 @@ Verificador: `verificadores/tn_v_008_global_simultaneous_event_ledger.py`. Diár
 
 
 **Resultado AH.845:** CI `53193945115` concluída com sucesso. Foram confirmados 214 registros brutos, 108 instantes globais, 106 instantes com múltiplos registros-fonte (máximo dois), 214 grupos locais e zero pares persistentemente colineares. A reconciliação é de contagens e identidades algébricas; não demonstra exaustividade nem isotopia.
+
+
+**Resultado AH.846:** CI `53194068459` concluída com sucesso. Foram confirmados 214 registros brutos, 108 instantes globais, 106 clusters múltiplos e máximo de dois registros por cluster. Os 108 clusters envolvem exatamente um tipo de par de fios cada; não há cluster com registros de mais de um tipo entre AB, AC e BC. Esta conclusão é sobre simultaneidade de zeros de determinantes e não implica, por si, ausência de incidências geométricas cruzadas entre fios.

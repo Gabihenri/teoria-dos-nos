@@ -248,3 +248,6 @@ A próxima etapa deve explorar uma pergunta matemática distinta e não apenas r
 
 
 - AH.7.705-C15 — órbitas das árvores geradoras sob o grupo de automorfismos (9 órbitas; CI aprovada): `30-colagem-integral-fronteira-c15.md`.
+
+
+- AH.7.706-C15 — frequências de participação das arestas nas árvores geradoras (CI aprovada): `30-colagem-integral-fronteira-c15.md`.

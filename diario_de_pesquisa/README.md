@@ -1521,3 +1521,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [AH.7.841 — auditoria de interseção finita nos eventos algébricos](etapa-583cz3ah7-841-tn-v-008-auditoria-eventos-interseccao-finita-2027-01-01.md) — classifica os quatro sinais de orientação e testa interseção própria/contato finito; CI pendente.
 
 - [AH.7.842 — deduplicação de eventos e auditoria de colinearidade persistente](etapa-583cz3ah7-842-tn-v-008-deduplicacao-colinearidade-2027-01-01.md) — agrupamento algébrico por par de segmentos/instante e sinalização de polinômios de orientação identicamente nulos; CI pendente.
+
+- [AH.7.843 — partição por projeção dos pares persistentemente colineares](etapa-583cz3ah7-843-tn-v-008-projecao-colinearidade-persistente-2027-01-01.md) — comparação exata dos intervalos projetados em células racionais; CI `53193372882` na fila.

@@ -972,3 +972,8 @@ Foi criado o [rascunho de síntese algébrica](docs/livro-volume-I/capitulo-30-s
 ### Capítulo 30 — segunda síntese editorial
 
 Foi criado o [rascunho de síntese de Cartan–Leray e cohomologia](docs/livro-volume-I/capitulo-30-sintese-cartan-leray-cohomologia-rascunho.md), cobrindo as seções 30.27–30.104. O texto separa resultados aditivos, produtos cup, Bockstein/UCT, ciclos bar, estruturas spin e extensões centrais, mantendo explícitos os limites dos modelos (M_i) e a lacuna de identificação da colagem original C15.
+
+
+### Capítulo 30 — extensões centrais e estabilizadores
+
+Novo [rascunho de síntese das seções 30.105–30.134](docs/livro-volume-I/capitulo-30-sintese-extensoes-centrais-estabilizadores-rascunho.md), cobrindo sistemas de fatores, mudanças de seção, estabilizadores, transporte entre M2 e M3 e classificação por (H^2(-;\mathbb F_2)) no escopo de extensões centrais por (C_2) com ação trivial.

@@ -703,3 +703,6 @@ A prioridade imediata é preparar o Livro, Volume I de Teoria dos Nós. Dossiê 
 - **AH.7.839 — TN-V-008:** CI `53192749270` aprovada; 214 raízes testadas, zero incidências de extremo em segmento finito. Resultado limitado à classe testada.
 - **AH.7.840 — TN-V-008:** CI `53192885161` aprovada; grafo de incidências vazio, sem prova global de ausência de interseções.
 - **AH.7.841 — TN-V-008:** auditoria completa dos quatro sinais de orientação por raiz implementada; CI `53193050732` pendente. Não homologada.
+
+- **AH.7.841 — TN-V-008:** verificador de auditoria de interseção finita implementado; CI `53193050732` ainda na fila, sem resultado homologado.
+- **AH.7.842 — TN-V-008:** deduplicação por instante algébrico e auditoria de colinearidade persistente implementadas; CI `53193236660` na fila.

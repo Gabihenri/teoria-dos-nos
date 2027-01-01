@@ -2,7 +2,6 @@
 """AH.7.885: exact overlay census for SVG and normal-form PL arcs."""
 from pathlib import Path
 import importlib.util
-import runpy
 import sympy as sp
 
 ROOT=Path(__file__).resolve().parents[1]
@@ -34,8 +33,7 @@ def clean(path):
     return tuple(out)
 
 def main():
-    print("PREREQUISITE AH.882 — exact common-disk transport")
-    runpy.run_path(str(BRIDGE),run_name="__main__")
+    print("Using the exact common-disk state constructor shared with AH.882.")
     states=comb.inv.states_on_common_disk()
     src=tuple((sp.Rational(p[0].numerator,p[0].denominator),sp.Rational(p[1].numerator,p[1].denominator)) for p in bridge.transport.MODEL)
     tgt=bridge.target_boundary(src)

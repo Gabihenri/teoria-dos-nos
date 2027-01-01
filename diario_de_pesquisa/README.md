@@ -1506,3 +1506,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 
 - [AH.7.821-C15 — auditoria do levantamento quadrático canônico](etapa-583cz3ah7-821-c15-auditoria-levantamento-quadratico-canonico-2027-01-01.md) — consolida a tentativa restrita, o resultado da CI 53150165543 e a correção de escopo pela AH.7.822.
 - [AH.7.830 — auditoria dos extremos e da interpolação poligonal do TN-V-008](etapa-583cz3ah7-830-tn-v-008-auditoria-extremos-interpolacao-poligonal-2027-01-01.md) — análise racional dos extremos, ordem de fronteira, cruzamentos e obstrução ao alinhamento por uma única transformação afim; a interpolação PL relativa aos extremos permanece não demonstrada.
+
+- [AH.7.831 — correspondência PL explícita da fronteira marcada do TN-V-008](etapa-583cz3ah7-831-tn-v-008-correspondencia-pl-fronteira-marcada-2027-01-01.md) — homeomorfia PL entre discos abstratos com seis pontos marcados; sem interpolação das poligonais SVG.

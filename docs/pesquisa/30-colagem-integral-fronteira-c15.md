@@ -2626,3 +2626,23 @@ escolher levantamentos integrais e calcular seus defeitos.
 Verificador: `verificadores/ah7755_c15_extension_factor_set_audit.py`.
 CI: pendente no momento do registro.
 Diário: `diario_de_pesquisa/etapa-583cz3ah7-755-c15-obstrucao-cisao-extensao-2027-01-01.md`.
+
+### 30.261 — AH.7.756-C15: apresentações do quociente finito
+
+Para cada modelo e \(k=1,\ldots,8\), a enumeração da imagem
+\(G\) da AH.751 permite escolher geradores e verificar as relações:
+
+- Se \(|G|=24\), existem \(s,t\) de ordens 2 e 3, com
+  \((st)^4=1\), que geram todo \(G\). Logo
+  \(G\cong S_4=\langle s,t\mid s^2=t^3=(st)^4=1\rangle\).
+- Se \(|G|=8\), existem \(r,s\) com \(r^4=s^2=1\),
+  \(srs=r^{-1}\), gerando todo \(G\); logo \(G\cong D_8\).
+
+O verificador realiza busca finita exaustiva e confirma as relações
+e o fecho gerado. Isso classifica apresentações do quociente \(G\),
+mas não constrói levantamentos em \(\operatorname{Aut}(N_v)\).
+A cisão da extensão final permanece **não decidida**.
+
+Verificador: `verificadores/ah7756_c15_quotient_presentations.py`.
+CI: run 53126081781 pendente no momento do registro.
+Diário: `diario_de_pesquisa/etapa-583cz3ah7-756-c15-apresentacoes-quociente-finito-2027-01-01.md`.

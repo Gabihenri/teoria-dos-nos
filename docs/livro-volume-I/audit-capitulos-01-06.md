@@ -75,7 +75,7 @@ Os seis arquivos existem, mas nenhum deve ser marcado como pronto para submissã
 ### Capítulo 4 — Movimentos de Reidemeister
 
 **Arquivo-fonte:** docs/pesquisa/04-movimentos-reidemeister-modelos-locais.md  
-**Estado:** existe; melhor candidato inicial a amostra, após revisão.
+**Estado:** fonte PT existente; tradução de trabalho EN criada em manuscrito/en/ch04-reidemeister-moves-draft.md. Ainda não é amostra pronta: revisão matemática, bibliográfica, linguística e visual pendente.
 
 **Pontos fortes**
 - Define diagramas regulares e dados de sobre/baixo.

@@ -34,7 +34,7 @@ for n in range(1, 7):
 assert "não pronta" in audit.lower() or "não liberado" in audit.lower(), "audit must not falsely certify sample readiness"
 ch4_en = ROOT / "manuscrito" / "en" / "ch04-reidemeister-moves-draft.md"
 assert ch4_en.is_file() and ch4_en.stat().st_size > 5000, "missing English working translation of chapter 4"
-assert "working English translation" in ch4_en.read_text(encoding="utf-8").lower(), "English draft must be labelled as unreviewed"
+assert "working english translation" in ch4_en.read_text(encoding="utf-8").lower(), "English draft must be labelled as unreviewed"
 
 visuals = (BOOK / "visual-inventory.md").read_text(encoding="utf-8")
 for path in [

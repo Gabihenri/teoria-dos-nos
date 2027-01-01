@@ -40,12 +40,7 @@ permutacional V4.
 
 ## Limites essenciais
 
-A faixa [-2,2] fornece uma amostra finita de U, não uma enumeração
-de todo GL(2,Z) nem de todo C0. Portanto, não está provado que a
-ação integral completa de C0 fatora por C0/Gamma(2), nem que sua
-imagem total seja V4. O resultado estabelece uma regularidade
-verificada na amostra e orienta a prova simbólica seguinte.
-A ação de Gamma(2) inteira continua aberta.
+A AH.793 fechou a lacuna relativa à ação no conjunto das oito órbitas: os geradores padrão de Gamma(2) atuam trivialmente, de modo que a ação fatora por C0/Gamma(2). Combinando esse fato com os oito resíduos testados, a imagem nesse conjunto é V4 e o núcleo residual tem ordem 2. A amostragem de U em [-2,2] não substitui a prova da ação de Gamma(2); essa prova foi feita separadamente na AH.793.
 
 Também não se classificou a conjugação por todo o núcleo K ou
 por todo Aut(N_v), e não se identificou M1–M3 com a colagem

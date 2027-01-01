@@ -1381,4 +1381,4 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 
 - [AH.7.564-C15 — auditoria de órbitas de gauge e estabilizadores](etapa-583cz3ah7-564-c15-orbitas-gauge-estabilizadores-2026-12-31.md).
 
-- [Etapa AH.7.568-C15 — pareamento global de \(H^2\), bases de extensão e coordenadas UCT/Bockstein — 01/01/2027](etapa-583cz3ah7-568-c15-pareamento-global-h2-uct-bockstein-2027-01-01.md) — posto completo 6/4/4, coordenadas do produto cup e das classes \(Sq^1\); correção da imagem da norma no cálculo AH.471; CI pendente.
+- [Etapa AH.7.568-C15 — pareamento global de \(H^2\), bases de extensão e coordenadas UCT/Bockstein — 01/01/2027](etapa-583cz3ah7-568-c15-pareamento-global-h2-uct-bockstein-2027-01-01.md) — posto completo 6/4/4, coordenadas do produto cup e das classes \(Sq^1\); correção da imagem da norma no cálculo AH.471; homologada por CI `53065195684`.

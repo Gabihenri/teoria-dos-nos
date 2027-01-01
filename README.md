@@ -837,3 +837,5 @@ Nos casos não triviais, a ação em C₀/Γ(2) tem núcleo V₄ e imagem S₃, 
 **AH.7.840 — TN-V-008:** grafo global de incidências finitas implementado; isotopia ainda não certificada.
 
 **AH.7.841 — TN-V-008:** auditoria exata de interseção de segmentos finitos em cada raiz candidata implementada; CI pendente. Nenhuma conclusão de isotopia.
+
+**AH.7.842 — TN-V-008:** deduplicação exata de eventos por par de segmentos e instante algébrico, com auditoria de polinômios identicamente nulos; CI pendente. Isotopia não certificada.

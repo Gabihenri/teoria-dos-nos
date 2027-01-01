@@ -888,3 +888,10 @@ A AH.570 retomou a normalização de AH.505 e a estrutura spin de AH.506. O mapa
 Depois de normalizar a forma livre de interseção como hiperbólica, a AH.571 isolou a parte torsional. A dualidade de Poincaré fornece um pareamento perfeito entre \(\operatorname{Tor}H^2\) e \(\operatorname{Tor}H^3\). Como ambos os grupos são elementares de expoente dois, o pareamento toma apenas os valores zero e meio e, após escolher bases duais, tem matriz identidade. Os postos são dois em M1 e um em M2/M3.
 
 As reduções dos geradores torsionais de \(H^2\) já estão identificadas por Bockstein em AH.568. O que ainda falta é construir explicitamente os representantes da base dual em \(H^3\), de modo a obter a matriz em bases geométricas fixadas. Esse pareamento de ligação é um objeto de topologia da variedade e não deve ser confundido com a torção de Whitehead de \(C_{15}\).
+
+
+## 01/01/2027 — Bockstein explícito em grau três
+
+A AH.572 transforma a identificação abstrata da torção de \(H^3\) em fórmulas concretas de cocadeias. Cada extensão central módulo dois já construída em AH.567 fornece um cociclo \(f\); levantando seus valores de zero e um aos inteiros, o cobordo deixa de ser zero por uma quantidade sempre par. Dividir esse cobordo por dois produz um cociclo integral de grau três, exatamente o representante do Bockstein.
+
+Isso gera uma coleção de seis fórmulas em M1 e quatro em M2/M3. A etapa ainda não afirma que todas representam classes não nulas ou independentes: para selecionar as combinações que geram a torção de \(H^3\), será necessário avaliá-las em ciclos integrais de grau três. A distinção entre ter cociclos explícitos e ter uma base cohomológica está mantida.

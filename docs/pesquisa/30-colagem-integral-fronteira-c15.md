@@ -3915,3 +3915,25 @@ de completude da busca de seções, nem decisão sobre a
 cisão integral. Wh(C15) permanece em aberto.
 
 Diário: diario_de_pesquisa/etapa-583cz3ah7-808-c15-conjugacao-c0-secoes-d8-2027-01-01.md.
+
+### 30.314 — AH.7.809-C15: invariantes de conjugação no centro livre
+
+Para cada seção D8 enumerada, extraíram-se as matrizes
+2×2 induzidas no quociente livre do centro. A conjugação
+por c_U transforma U_g em U_0U_gU_0⁻¹; portanto traço,
+determinante e polinômio característico são invariantes.
+Nos casos M2/M3, k=1, a coleção de 1024 seções apresenta
+duas assinaturas emparelhadas
+(tr U_r, det U_r, tr U_s, det U_s), cada uma com
+multiplicidade 512. Foram testados 20 conjugadores de Γ(2).
+
+CI: run 53143775514 concluído com sucesso. A verificação
+confirma a invariância para todos os conjugadores amostrados.
+
+**Limite:** duas assinaturas não significam necessariamente
+duas órbitas; invariantes iguais podem não distinguir
+conjugação. A amostra de Γ(2) é finita e a busca de seções
+é delimitada. A cisão integral permanece sem decisão e
+Wh(C15) continua em aberto.
+
+Diário: diario_de_pesquisa/etapa-583cz3ah7-809-c15-invariantes-conjugacao-centro-livre-2027-01-01.md.

@@ -568,3 +568,4 @@
 - **AH.7.762-C15** — ação por conjugação em C₀/Γ(2) tem imagem S₃ nos casos não triviais, homologada por CI; ação sobre Γ(2) permanece por determinar.
 - **AH.7.763-C15** — núcleo da ação residual em C₀/Γ(2): V₄, com fator S₄/V₄ ≅ S₃; ação sobre Γ(2) permanece aberta.
 - **AH.7.764-C15** — órbitas e pontos fixos da ação S₃ sobre C₀/Γ(2), para análise do módulo residual.
+- **AH.7.764-C15** — decomposição do módulo residual R como módulo trivial mais representação natural bidimensional de S₃; verificação reforçada pendente.

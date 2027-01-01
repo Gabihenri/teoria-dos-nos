@@ -33,10 +33,18 @@ def audit(label, adj, expected_n, expected_degrees, expected_large_incidence, ex
     assert sorted(map(len, residual)) == [1, expected_n - 4]
     large = next(p for p in residual if isolate not in p)
     assert any(p == {isolate} for p in residual)
-    degrees = sorted(len(adj[u] & core) for u in separator)
-    incidence = sorted(len(adj[u] & large) for u in separator)
-    internal_edges = sum(1 for u in separator for v in separator
-                         if repr(u) < repr(v) and v in adj[u])
+    profiles = []
+    for u in sorted(separator, key=repr):
+        total_degree = len(adj[u] & core)
+        large_incidence = len(adj[u] & large)
+        internal_degree = len((adj[u] & core) & separator)
+        assert isolate in adj[u]
+        assert total_degree == large_incidence + internal_degree + 1
+        profiles.append((total_degree, large_incidence, internal_degree))
+    degrees = sorted(row[0] for row in profiles)
+    incidence = sorted(row[1] for row in profiles)
+    internal_edges = sum(row[2] for row in profiles) // 2
+    assert sum(row[2] for row in profiles) % 2 == 0
     assert degrees == sorted(expected_degrees), (label, degrees)
     assert incidence == sorted(expected_large_incidence), (label, incidence)
     assert internal_edges == expected_internal_edges
@@ -44,7 +52,8 @@ def audit(label, adj, expected_n, expected_degrees, expected_large_incidence, ex
     print(label, "separator_degrees", degrees)
     print(label, "separator_to_large_component_profile", incidence)
     print(label, "separator_internal_edges", internal_edges)
-    print(label, "degree_identity_verified", sorted(d - 1 for d in degrees) == incidence)
+    print(label, "per_vertex_(total,large,internal)_degree_profile", profiles)
+    print(label, "degree_identity_verified", True)
     print(label, "AH.688 PASS")
 
 audit("transported", base["gt"], 10, [7, 8, 8], [6, 6, 6], 1)

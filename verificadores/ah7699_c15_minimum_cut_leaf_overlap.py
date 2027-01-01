@@ -65,3 +65,5 @@ assert not intersection
 assert len(union) == 11 and len(a ^ b) == 11
 print("AH.699 PASS: isolated-label sets are disjoint and their union has 11 vertices.")
 print("Scope: finite standard bridge-free incidence core only; no topological conclusion.")
+
+# CI trigger: revalidate the exact isolated-label comparison.

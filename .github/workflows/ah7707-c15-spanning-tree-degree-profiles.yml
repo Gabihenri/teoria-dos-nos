@@ -1,0 +1,18 @@
+name: AH.7.707-C15 spanning-tree degree profiles
+on:
+  push:
+    branches: [main]
+    paths:
+      - "verificadores/ah7707_c15_spanning_tree_degree_profiles.py"
+      - ".github/workflows/ah7707-c15-spanning-tree-degree-profiles.yml"
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify spanning-tree degree profiles
+        run: python verificadores/ah7707_c15_spanning_tree_degree_profiles.py

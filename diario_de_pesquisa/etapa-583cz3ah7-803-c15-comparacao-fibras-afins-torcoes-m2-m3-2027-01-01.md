@@ -36,3 +36,15 @@ Tudo permanece restrito à reflexão e U_r escolhidos em AH.802.
 Não se generaliza para outras reflexões, outros U_r, ou todas
 as seções integrais. A cisão global e Wh(C15) permanecem
 sem decisão.
+
+
+## Errata metodológica — AH.824
+
+As fibras A₂,A₃ comparadas nesta etapa são conjuntos
+de soluções apenas da relação SRSR=1, não conjuntos de
+seções D8. AH.824 verificou que, nos blocos fixos de
+AH.802, não há levantamentos individuais satisfazendo
+R⁴=1 ou S²=1. As contagens, dimensões, projeções e
+interseção afins continuam corretas para a equação
+isolada, mas a interpretação como comparação de
+seções é retirada. CI 53152377342.

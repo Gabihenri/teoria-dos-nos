@@ -1531,3 +1531,8 @@ Os extremos dos segmentos no cubo são classificados como vértices genuínos do
 ## 30.152. Classes toroidais dos extremos (AH.7.585-C15)
 
 Os extremos dos segmentos são identificados módulo \(\mathbb Z^4\). O verificador exige cobertura dos vértices exatos e invariância das classes sob a involução afim. A operação cola pontos extremos, não segmentos; não produz ainda contagem de arestas no toro nem complexo celular. CI pendente.
+
+
+## 30.153. Incidência entre extremos e segmentos (AH.7.586-C15)
+
+Foi construída a relação entre classes de extremos e descritores de segmentos no toro, preservando as duas incidências de um laço. A invariância sob a involução é testada computacionalmente. Ainda não se trata da decomposição celular maximal: segmentos colineares consecutivos podem precisar ser concatenados. CI pendente.

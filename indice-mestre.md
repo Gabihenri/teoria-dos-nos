@@ -404,3 +404,6 @@
 - **AH.7.692-C15 — Grafo bipartido de incidência:** homologada; transportado: 9 vértices, 18 arestas, conexo e sem pontes; padrão: 22 vértices, 38 arestas, conexo e com quatro pontes. CI 53103507727 aprovada. [Registro](diario_de_pesquisa/etapa-583cz3ah7-692-c15-grafo-bipartido-incidencia-2027-01-01.md).
 
 - **AH.7.693-C15 — Classificação das pontes de incidência:** homologada; quatro pontes pendentes no padrão, produzindo componentes [1,1,1,1,18]; nenhuma ponte no transportado. CI 53103810808 aprovada. [Registro](diario_de_pesquisa/etapa-583cz3ah7-693-c15-classificacao-pontes-incidencia-2027-01-01.md).
+
+
+- **AH.7.694-C15 — Núcleo de incidência sem pontes:** homologada; após remoção das quatro pontes do padrão, os núcleos transportado (9 vértices, 18 arestas) e padrão (18 vértices, 34 arestas) são conexos e sem pontes, com perfis de graus distintos. CI 53104453207 aprovada. [Registro](diario_de_pesquisa/etapa-583cz3ah7-694-c15-nucleo-incidencia-sem-pontes-2027-01-01.md).

@@ -1,7 +1,7 @@
 # AH.7.828-C15 — obstrução ao transporte residual da seção D8
 
 **Data:** 2027-01-01  
-**Estado:** homologada a auditoria corrigida; CI 53154999953, job 164602... (Verify residual-kernel transport obstruction). As CIs 53154462262 e anteriores aprovaram uma versão que usava U_s U_r⁻¹; seus resultados de transporte foram retirados.
+**Estado:** homologada a auditoria corrigida; CI 53154999953, job 164602514798, etapa Verify residual-kernel transport obstruction. As CIs 53154462262 e anteriores aprovaram uma versão que usava U_s U_r⁻¹; seus resultados de transporte foram retirados.
 
 ## Produto correto
 

@@ -42,7 +42,7 @@ def main():
  for name,H in MODELS.items():
   K=tuple(tuple(H[i][j]-I[i][j] for j in range(4)) for i in range(4))
   D=tuple(tuple(K[i][j] for j in range(4) if any(K[r][j] for r in range(4))) for i in range(4))
-  assert len(D)==2
+  assert len(D)==4 and all(len(row)==2 for row in D)
   for k in range(1,9):
    scaled=tuple(tuple((2**k)*x for x in row) for row in D)
    expected=tuple((2**k)*x for x in base[name])

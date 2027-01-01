@@ -1,0 +1,25 @@
+name: Verify AH.7.568-C15 global H2 bar pairing and UCT coordinates
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'verificadores/ah7568_c15_h2_bar_pairing.py'
+      - 'verificadores/ah7516_c15_bar_tor_cycles.py'
+      - 'verificadores/ah7531_c15_full_class2_relation_audit.py'
+      - 'verificadores/ah7529_c15_class2_central_lift_constraints.py'
+      - 'verificadores/ah7567_c15_h2_quotient_bases.py'
+      - '.github/workflows/ah7568-c15-h2-bar-pairing.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  global-h2-bar-pairing:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Verify H2 extension cocycles against global bar cycles
+        run: python verificadores/ah7568_c15_h2_bar_pairing.py

@@ -83,10 +83,10 @@ def main():
         y_an=sp.simplify(tv)
         assert sign_exact(y_pl)==sign_exact(y_an)!=0,(panel,y_pl,y_an)
         print(panel,"AB remains uniquely at (0,0); C_s(0) stays strictly on one side:",y_pl,y_an)
-        print(panel,"explicit PL graph isotopy: endpoints and AC/BC landmarks fixed; no extra pairwise crossings.")
+        print(panel,"explicit graph isotopy: endpoints and AC/BC landmarks fixed; no extra pairwise crossings.")
     print("AH.7.884 explicit graph-arc isotopy: PASS")
     print("For each panel, C_s(x)=(1-s) C_PL(x)+s C_analytic(x) on the common x-knot partition.")
-    print("Every slice is a proper PL graph with fixed endpoints and fixed AC/BC crossing landmarks.")
+    print("Every slice is a proper graph (piecewise linear plus quadratic) with fixed endpoints and fixed AC/BC crossing landmarks.")
     print("This explicitly replaces the arc-isotopy existence step between AH.871 and AH.867.")
     print("The separate SVG-to-PL arc isotopy in AH.882 still uses the PL arc-isotopy theorem; it is not claimed explicit here.")
 

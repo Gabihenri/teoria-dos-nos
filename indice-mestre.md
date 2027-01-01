@@ -727,3 +727,5 @@ A prioridade imediata é preparar o Livro, Volume I de Teoria dos Nós. Dossiê 
 - **AH.7.845 — homologada:** CI `53193945115` aprovada. Reconciliados 214 registros brutos, 108 instantes globais e 214 grupos locais par-segmentos/instante; 106 instantes com múltiplos registros-fonte, máximo dois; zero pares persistentemente colineares.
 
 - **AH.7.846 — homologada:** CI `53194068459` aprovada. 214 registros, 108 instantes globais; 106 clusters múltiplos; máximo dois registros por cluster. Nenhum cluster reúne mais de um tipo de par de fios (AB/AC/BC). Coincidência temporal de determinantes não é, por si, incidência geométrica.
+
+- **AH.7.847 — reconciliação global/segmentos finitos:** verificador e CI criados. Confronta os 108 clusters globais (nenhum com mais de um tipo de par de fios) com a auditoria de 214 raízes, todas sem interseção de segmentos finitos, em 130 chaves de pares. CI pendente; não prova exaustividade nem isotopia.

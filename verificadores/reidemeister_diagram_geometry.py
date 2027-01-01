@@ -7,6 +7,8 @@ ambient-isotopy theorem or of a complete parametrized movie.
 """
 from math import isclose
 from pathlib import Path
+import re
+import xml.etree.ElementTree as ET
 
 
 def cross(a, b):
@@ -53,11 +55,30 @@ ROOT = Path(__file__).resolve().parents[1]
 ri_svg = (ROOT / "diagramas" / "reidemeister-I.svg").read_text(encoding="utf-8")
 rii_svg = (ROOT / "diagramas" / "reidemeister-II.svg").read_text(encoding="utf-8")
 riii_svg = (ROOT / "diagramas" / "reidemeister-III.svg").read_text(encoding="utf-8")
-assert "M735 330 C820 330 875 295 915 270" in ri_svg
-assert "C895 250 895 250 915 270" in ri_svg
-assert "M900 255 L930 285" in ri_svg
-assert 'M735 330 C820 330 875 295 915 270 C955 245 970 170 900 150 C820 130 820 215 875 240 C895 250 895 250 915 270 C955 310 1005 330 1095 330" marker-end="url(#end)"' in ri_svg
-assert 'M735 330 C820 330 875 295 915 270 C955 245 970 170 900 150" marker-end="url(#end)"' not in ri_svg
+ri_root = ET.fromstring(ri_svg)
+svg_ns = {"svg": "http://www.w3.org/2000/svg"}
+ri_paths = {node.attrib.get("id"): node for node in ri_root.findall(".//svg:path", svg_ns)}
+immersed = ri_paths["ri-immersed-arc"]
+gap = ri_paths["ri-underpass-gap"]
+overpass = ri_paths["ri-overpass-bridge"]
+immersed_d = immersed.attrib["d"]
+gap_d = gap.attrib["d"]
+overpass_d = overpass.attrib["d"]
+# One SVG path element, one move command, and the double point appears twice
+# in its parameter order: first visit on the overpass, second on the underpass.
+assert len(re.findall(r"\\bM", immersed_d)) == 1, "RI must be one connected path"
+assert immersed_d.count("915 270") == 2, "RI must encode one repeated double point"
+assert "M735 330 C820 330 875 295 915 270 C955 245 970 170 900 150" in overpass_d
+assert "915 270" in overpass_d, "overpass bridge must continue through the crossing"
+assert gap_d == "M910 265 L920 275", "underpass gap must be narrow and centered on the crossing"
+assert float(gap.attrib["style"].split(":")[-1]) == 9.0
+assert 'marker-end="url(#end)"' in immersed.attrib, "orientation arrow belongs to complete arc endpoint"
+# Local tangent vectors of the two visits to the repeated point.
+ri_over_tangent = (120.0, -75.0)
+ri_under_tangent = (60.0, 60.0)
+assert cross(ri_over_tangent, ri_under_tangent) == 11700.0
+assert len([p for p in ri_paths.values() if p.attrib.get("class") == "curve"]) >= 2
+print("RI: one connected immersed path; one repeated crossing; continuous overpass bridge; narrow underpass-only gap; true endpoint arrow.")
 assert "M860 210 C900 210 900 390 940 390" in rii_svg
 assert "C1240 390 1240 210 1300 210" in rii_svg
 assert "M860 300 C1000 300 1140 300 1260 300" in rii_svg

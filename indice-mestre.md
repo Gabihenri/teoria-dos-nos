@@ -509,3 +509,6 @@
 
 
 - **AH.7.736-C15** — centralizadores em \(Q_k\): para translações, o centralizador é todo \(Q_k\) ou o subgrupo de translações; para \(t_vg\), é \(L_k\sqcup(v+L_k)g\), abeliano. CI dedicada a confirmar. Diário: `diario_de_pesquisa/etapa-583cz3ah7-736-c15-centralizadores-quocientes-nilpotentes-2027-01-01.md`.
+
+
+- **AH.7.737-C15** — classes de conjugação em \(Q_k\): classes de translações com tamanho 1 ou 2; classes de elementos com holonomia com tamanho \(2^{2k}\). Verificador e CI dedicada adicionados; homologação pendente.

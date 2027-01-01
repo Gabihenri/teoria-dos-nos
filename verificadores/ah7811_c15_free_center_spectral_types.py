@@ -27,7 +27,7 @@ def main():
    A,B=g;out=[]
    for U,F,_ in ext.center_candidates(qmod,A,B):
     B2,U2,F2=d8.transform_center_candidate(name,k,B,U,F)
-    for Uint in ah.integral_lifts(U2):
+    for Uint in d8.integral_lifts(U2):
      for tau in product(range(2),repeat=6):
       L=base.exact_lift(qs,A,B2,Uint,F2,tau)
       if base.identity(base.power(L,n)):out.append(L)

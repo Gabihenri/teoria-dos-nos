@@ -62,4 +62,4 @@ A base explícita ainda não foi identificada com uma decomposição específica
 
 ## Homologação
 
-Pendente da CI específica AH.567. A prova de que o quociente é \(H^2\) vem da AH.566; esta etapa fornece coordenadas explícitas e uma verificação computacional das bases.
+**Homologada:** CI `53063813698` (job `164314911586`) concluída com `success` no commit `5d781f4b65036523b05d2f17b1d8c8a4d8f843e3`. O log confirmou as dimensões 7/6/6 do espaço de tuplas válidas, postos de gauge 1/2/2 e dimensões 6/4/4 dos quocientes; confirmou também os sistemas lineares exatos e os representantes das bases indicadas. A identificação dos quocientes com (H^2) decorre da AH.566.

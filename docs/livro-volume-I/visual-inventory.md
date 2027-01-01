@@ -59,3 +59,17 @@ Cada figura deve registrar: ID, capítulo, número, título, descrição, alt te
 ## 6. Estado
 
 O inventário é inicial e baseado nos arquivos vetoriais localizados. Não afirma que todos os esquemas embutidos nos documentos Markdown foram catalogados. A CI verifica a presença dos arquivos conhecidos e seus metadados SVG básicos; não verifica a correção topológica dos desenhos.
+
+## 7. Auditoria visual específica do diagrama combinado de Reidemeister
+
+O arquivo diagramas/reidemeister-moves.svg existe e contém três painéis, mas a inspeção do SVG-fonte identificou pendências que impedem sua aprovação editorial:
+
+- **Tipo I:** a relação entre o arco com curl e o arco simples não está apresentada como dois estados claramente separados por uma seta/transformação inequívoca; o percurso deve ser revisto para confirmar que há exatamente um cruzamento com informação de altura coerente.
+- **Tipo II:** o painel representa um par de cruzamentos, mas o tratamento gráfico das lacunas de sobre/baixo não está documentado de modo inequívoco para ambos os cruzamentos. A realização espacial e os sinais devem ser conferidos.
+- **Tipo III:** o painel representa três ramos, mas o arquivo contém apenas um traço explícito de lacuna branca. É necessário auditar todos os três cruzamentos e a ordem de altura; não se deve inferir admissibilidade apenas pelo desenho esquemático.
+- **Acessibilidade/idioma:** title e desc estão em português; a edição inglesa exige texto alternativo em inglês, e a edição portuguesa precisa de uma descrição matemática mais informativa.
+- **Produção:** o SVG é uma fonte vetorial, mas não tem legendas editoriais, numeração de capítulo ou ficha de proveniência associadas.
+
+**Decisão editorial:** TN-V-001 é mantido como fonte de trabalho, mas fica marcado como **não aprovado para publicação**. Criar três figuras separadas (RI, RII e RIII), cada uma com dois estados, seta de transformação, arcos sobre/baixo explícitos e alt text bilíngue. A aprovação dependerá de revisão matemática do diagrama, não apenas de inspeção visual.
+
+Esta auditoria não afirma que os movimentos matemáticos estejam incorretos; afirma que o arquivo gráfico atual não documenta com precisão suficiente todos os dados necessários para a produção editorial.

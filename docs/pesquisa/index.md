@@ -261,3 +261,5 @@ A próxima etapa deve explorar uma pergunta matemática distinta e não apenas r
 - AH.7.709-C15 — distribuição das distâncias entre pares nas árvores geradoras (225 observações; CI aprovada): `30-colagem-integral-fronteira-c15.md`.
 
 - AH.7.710-C15 — perfis de distância dos pares classificados pelas nove órbitas do automorfismo (CI aprovada): `30-colagem-integral-fronteira-c15.md`.
+
+- AH.7.711-C15 — distribuição do índice de Wiener das árvores geradoras (CI aprovada): `30-colagem-integral-fronteira-c15.md`.

@@ -565,3 +565,4 @@
 - **AH.7.759-C15** — equações de composição e teste de compatibilidade par a par para a seção global; cisão ainda não decidida. CI pendente.
 - **AH.7.760-C15** — decomposição da obstrução de cisão em extensão quociente por H e obstrução residual em H; conclusão ainda aberta.
 - **AH.7.761-C15** — imagem módulo 2 de C₀: C₂³ com núcleo Γ(2) se dim W=1; C₀=Γ(2) se dim W=2. A extensão integral continua aberta.
+- **AH.7.762-C15** — ação por conjugação dos levantamentos no quociente residual C₀/Γ(2); ação sobre Γ(2) permanece por determinar.

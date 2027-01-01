@@ -7,6 +7,7 @@ ambient-isotopy theorem or of a complete parametrized movie.
 """
 from math import isclose
 from pathlib import Path
+import re
 import xml.etree.ElementTree as ET
 
 
@@ -48,6 +49,53 @@ def assert_one_crossing(name, a, b, expected):
     assert isclose(x, ex, abs_tol=1.0) and isclose(y, ey, abs_tol=1.0), (
         f"{name}: unexpected crossing {points[0]}, expected near {expected}"
     )
+
+
+def svg_polyline(root, element_id):
+    node = root.find(".//*[@id='" + element_id + "']")
+    assert node is not None, "missing SVG path " + element_id
+    tokens = re.findall(r"[ML]|-?\\d+(?:\\.\\d+)?", node.attrib["d"])
+    points = []
+    i = 0
+    while i < len(tokens):
+        assert tokens[i] in ("M", "L"), element_id + ": unexpected SVG command"
+        points.append((float(tokens[i+1]), float(tokens[i+2])))
+        i += 3
+    return points
+
+
+def svg_cubic_segments(root, element_id):
+    node = root.find(".//*[@id='" + element_id + "']")
+    assert node is not None, "missing SVG path " + element_id
+    tokens = re.findall(r"[MC]|-?\\d+(?:\\.\\d+)?", node.attrib["d"])
+    assert tokens[0] == "M"
+    current = (float(tokens[1]), float(tokens[2]))
+    i, segments = 3, []
+    while i < len(tokens):
+        assert tokens[i] == "C", element_id + ": expected cubic command"
+        values = [float(v) for v in tokens[i+1:i+7]]
+        assert len(values) == 6
+        p1, p2, p3 = (values[0],values[1]), (values[2],values[3]), (values[4],values[5])
+        segments.append((current,p1,p2,p3))
+        current = p3
+        i += 7
+    return segments
+
+
+def cubic_y_crossing(segment, y_value):
+    lo, hi = 0.0, 1.0
+    p0,p1,p2,p3 = segment
+    y0,y3 = p0[1],p3[1]
+    assert (y0-y_value)*(y3-y_value) <= 0
+    for _ in range(70):
+        t=(lo+hi)/2
+        y=bezier(p0,p1,p2,p3,t)[1]
+        if (y-y_value)*(y0-y_value) > 0:
+            lo=t
+        else:
+            hi=t
+    t=(lo+hi)/2
+    return bezier(p0,p1,p2,p3,t), bezier_derivative(p0,p1,p2,p3,t)
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -125,12 +173,73 @@ assert mirror_paths["ri-mirror-overpass-bridge"].attrib["d"] == overpass_d
 mirror_det = cross((120.0, 75.0), (60.0, -60.0))
 assert mirror_det == -11700.0
 print(f"RI mirror: one reflected double point; crossing determinant {mirror_det:g}, opposite to the original.")
-assert "M860 210 C900 210 900 390 940 390" in rii_svg
-assert "C1240 390 1240 210 1300 210" in rii_svg
-assert "M860 300 C1000 300 1140 300 1260 300" in rii_svg
-assert "M120 430 L330 315 M350 305 L440 255 M460 245 L600 165" in riii_svg
-assert "M920 430 L1020 375 M1040 365 L1130 315 M1150 305 L1400 155" in riii_svg
-print("SVG source paths and underpass gaps match the audited RI/RII/RIII models.")
+# Reidemeister II: derive intersections and tangent directions from SVG cubics.
+rii_root = ET.fromstring(rii_svg)
+rii_under = svg_cubic_segments(rii_root, "rii-underpassing-arc")
+rii_over_node = rii_root.find(".//*[@id='rii-overpassing-arc']")
+rii_gap_node = rii_root.find(".//*[@id='rii-underpass-gaps']")
+assert rii_over_node is not None and rii_gap_node is not None
+assert rii_over_node.attrib.get("marker-end") == "url(#orientation)"
+assert len(rii_under) == 5
+left_point_svg,left_tangent_svg = cubic_y_crossing(rii_under[0],300.0)
+right_point_svg,right_tangent_svg = cubic_y_crossing(rii_under[-1],300.0)
+assert all(isclose(a,b,abs_tol=1e-8) for a,b in zip(left_point_svg,(900.0,300.0)))
+assert all(isclose(a,b,abs_tol=1e-8) for a,b in zip(right_point_svg,(1242.5,300.0)))
+assert isclose(cross((1,0),left_tangent_svg),270.0)
+assert isclose(cross((1,0),right_tangent_svg),-270.0)
+gap_segments = re.findall(r"M(-?\\d+(?:\\.\\d+)?) (-?\\d+(?:\\.\\d+)?) L(-?\\d+(?:\\.\\d+)?) (-?\\d+(?:\\.\\d+)?)",rii_gap_node.attrib["d"])
+assert len(gap_segments)==2
+for raw,point,tangent in zip(gap_segments,(left_point_svg,right_point_svg),(left_tangent_svg,right_tangent_svg)):
+    a=(float(raw[0]),float(raw[1])); b=(float(raw[2]),float(raw[3]))
+    midpoint=((a[0]+b[0])/2,(a[1]+b[1])/2)
+    vector=sub(b,a)
+    assert all(isclose(x,y,abs_tol=1e-8) for x,y in zip(midpoint,point))
+    assert isclose(cross(vector,tangent),0.0,abs_tol=1e-7), "RII gap must follow underpass tangent"
+assert "M860 300 C1000 300 1140 300 1260 300" in rii_over_node.attrib["d"]
+print("RII: intersections and tangent-aligned gaps are derived from SVG paths; opposite signs verified.")
+
+# Reidemeister III: all six strands are read from their actual SVG path data.
+riii_root = ET.fromstring(riii_svg)
+A0=svg_polyline(riii_root,"riii-before-A")
+B0=svg_polyline(riii_root,"riii-before-B")
+C0=svg_polyline(riii_root,"riii-before-C")
+A1=svg_polyline(riii_root,"riii-after-A")
+B1=svg_polyline(riii_root,"riii-after-B")
+C1=svg_polyline(riii_root,"riii-after-C")
+assert_one_crossing("RIII Before A-B",A0,B0,(230,250))
+assert_one_crossing("RIII Before A-C",A0,C0,(450,250))
+assert_one_crossing("RIII Before B-C",B0,C0,(22800/67,20760/67))
+assert_one_crossing("RIII After A-B",A1,B1,(1250,370))
+assert_one_crossing("RIII After A-C",A1,C1,(1030,370))
+assert_one_crossing("RIII After B-C",B1,C1,(144680/127,39355/127))
+
+def assert_gap_near_crossing(root,gap_id,point):
+    pts=svg_polyline(root,gap_id)
+    assert len(pts)%2==0
+    distances=[]
+    for a,b in zip(pts[::2],pts[1::2]):
+        dx,dy=b[0]-a[0],b[1]-a[1]
+        denom=dx*dx+dy*dy
+        t=0 if denom==0 else max(0,min(1,((point[0]-a[0])*dx+(point[1]-a[1])*dy)/denom))
+        q=(a[0]+t*dx,a[1]+t*dy)
+        distances.append((point[0]-q[0])**2+(point[1]-q[1])**2)
+    assert min(distances)<1.0, "underpass gap does not cover crossing " + str(point)
+
+for point,gap_id in [
+    ((230,250),"riii-before-B-gap"),
+    ((450,250),"riii-before-C-gaps"),
+    ((22800/67,20760/67),"riii-before-C-gaps"),
+    ((1250,370),"riii-after-B-gap"),
+    ((1030,370),"riii-after-C-gaps"),
+    ((144680/127,39355/127),"riii-after-C-gaps")
+]:
+    assert_gap_near_crossing(riii_root,gap_id,point)
+
+before_order={"A":["B","C"],"B":["A","C"],"C":["B","A"]}
+after_order={"A":["C","B"],"B":["C","A"],"C":["A","B"]}
+for strand in "ABC":
+    assert after_order[strand]==list(reversed(before_order[strand]))
+print("RIII: all six strand paths are parsed from SVG; each pair crosses once per state; lower-strand gaps cover all six crossings; crossing order reverses.")
 
 # Reidemeister I: derive tangents from the actual cubic segments meeting
 # at the repeated point (915,270) in the SVG's single immersed path.

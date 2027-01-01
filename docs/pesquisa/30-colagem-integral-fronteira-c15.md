@@ -4195,7 +4195,7 @@ A análise completa foi retomada na AH.7.822, que formulou simultaneamente as co
 
 Diário: registro AH.7.821 a ser localizado/normalizado no índice do diário; a conclusão corretiva e completa está documentada em AH.7.822.
 
-### 30.326 — AH.7.822-C15: seção global nos quocientes finitos
+### 30.327 — AH.7.822-C15: seção global nos quocientes finitos
 
 Foi formulado um sistema afim sobre F₂ para as correções
 lineares dos cochains dos dois geradores. Para cada par
@@ -4220,7 +4220,7 @@ original C15 e não determina Wh(C15).
 
 Diário: diario_de_pesquisa/etapa-583cz3ah7-822-c15-sistema-linear-secao-global-2027-01-01.md.
 
-### 30.327 — AH.7.823-C15: seção integral do quociente residual
+### 30.328 — AH.7.823-C15: seção integral do quociente residual
 
 Foi construída uma seção integral explícita de
 C₀→C₀/Γ(2). Quando dim(W)=1, escolha w≠0 gerador e
@@ -4246,7 +4246,7 @@ nem determina Wh(C15).
 
 Diário: diario_de_pesquisa/etapa-583cz3ah7-823-c15-cisao-integral-quociente-residual-2027-01-01.md.
 
-### 30.328 — AH.7.824-C15: errata das fibras de twists AH.802–AH.806
+### 30.329 — AH.7.824-C15: errata das fibras de twists AH.802–AH.806
 
 A auditoria das relações completas de D8 corrigiu a
 interpretação das seções 30.307–30.311. Para a reflexão
@@ -4284,7 +4284,7 @@ topológica com a colagem original permanecem em aberto.
 
 Diário: diario_de_pesquisa/etapa-583cz3ah7-824-c15-auditoria-relacoes-d8-fibra-reflexao-2027-01-01.md.
 
-### 30.329 — AH.7.825-C15: testemunhas integrais explícitas para D8
+### 30.330 — AH.7.825-C15: testemunhas integrais explícitas para D8
 
 Foram extraídas testemunhas explícitas para os casos
 M2/M3, k=1. Em M2:
@@ -4324,7 +4324,7 @@ todas as seções também permanece não classificada.
 
 Diário: diario_de_pesquisa/etapa-583cz3ah7-825-c15-testemunhas-explicitas-secao-d8-2027-01-01.md.
 
-### 30.330 — AH.7.826-C15: classificação das involuções em Γ(2)
+### 30.331 — AH.7.826-C15: classificação das involuções em Γ(2)
 
 Toda involução não central X∈GL(2,Z) com X≡I (mod 2)
 é conjugada integralmente a D=diag(1,−1):
@@ -4351,7 +4351,7 @@ soluções completas das equações D8 em cada classe.
 
 Diário: diario_de_pesquisa/etapa-583cz3ah7-826-c15-classificacao-involucoes-gamma2-2027-01-01.md.
 
-### 30.331 — AH.7.827-C15: a reflexão bem-sucedida e a malsucedida estão na mesma classe
+### 30.332 — AH.7.827-C15: a reflexão bem-sucedida e a malsucedida estão na mesma classe
 
 Para a testemunha AH.825,
 \[
@@ -4391,7 +4391,7 @@ global das fibras D8 continuam por estudar.
 
 Diário: diario_de_pesquisa/etapa-583cz3ah7-827-c15-classes-reflexao-testemunhas-d8-2027-01-01.md.
 
-### 30.332 — AH.7.828-C15: transporte explícito da seção D8 à reflexão AH.802
+### 30.333 — AH.7.828-C15: transporte explícito da seção D8 à reflexão AH.802
 
 A seção integral AH.825 foi conjugada pelo automorfismo
 residual com bloco livre G⁻¹, onde
@@ -4429,7 +4429,7 @@ não identifica a colagem original C15 e não determina Wh(C15).
 
 Diário: diario_de_pesquisa/etapa-583cz3ah7-828-c15-transporte-secao-d8-reflexao-ah802-2027-01-01.md.
 
-### 30.333 — AH.7.827–828-C15: errata do produto de reflexão D8
+### 30.334 — AH.7.827–828-C15: errata do produto de reflexão D8
 
 Nas seções 30.331–30.332, o bloco de reflexão foi
 calculado incorretamente como U_sU_r⁻¹. Para a
@@ -4469,7 +4469,7 @@ A CI corrigida AH.827 é 53154991059; a auditoria AH.828
 é 53154999953. As CIs anteriores que usaram U_sU_r⁻¹
 não são evidência para as conclusões corrigidas.
 
-### 30.334 — AH.7.829-C15: distribuição corrigida das classes de reflexão
+### 30.335 — AH.7.829-C15: distribuição corrigida das classes de reflexão
 
 Usando X=U_sU_r, as 1024 seções da busca |Uᵢⱼ|≤2,
 em cada modelo M2/M3, k=1, distribuem-se em quatro

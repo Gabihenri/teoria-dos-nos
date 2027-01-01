@@ -2,7 +2,7 @@
 
 **Data:** 2027-01-01  
 **Escopo:** revisão matemática de TN-V-006, TN-V-007, TN-V-008 e TN-V-009; exportações PDF/EPS.  
-**Estado:** CI editorial aprovada; exportação de produção regenerada e aprovada; Pages ainda depende da última atualização documental.
+**Estado:** CI editorial 53178293399 aprovada; exportação de produção 53177387242 aprovada; Pages 53178293400 aprovada.
 
 ## 1. RII — refinamento das lacunas
 
@@ -44,6 +44,8 @@ O ponto triplo continua sendo somente a projeção crítica intermediária. Não
 - Primeira execução do verificador-fonte falhou porque a contagem de segmentos cúbicos RII estava superestimada; a leitura do SVG mostrou quatro segmentos, não cinco.
 - Correção aplicada.
 - CI editorial **53177875871**: sucesso, incluindo Verify editorial dossier e Audit Reidemeister crossing geometry.
+- CI editorial final após atualização de inventário/índices **53178293399**: sucesso.
+- Publicação Pages após atualização documental **53178293400**: sucesso.
 - Exportação PDF/EPS regenerada após o ajuste de RII: workflow **53177387242**, artefato **18417290112**, oito arquivos validados.
 
 ## 5. Limites

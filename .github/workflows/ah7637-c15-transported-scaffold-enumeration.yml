@@ -1,0 +1,17 @@
+name: Verify AH.7.637 transported M2 scaffold in P-adapted domain
+on:
+  push:
+    paths:
+      - "verificadores/ah7637_c15_transported_scaffold_enumeration.py"
+      - ".github/workflows/ah7637-c15-transported-scaffold-enumeration.yml"
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Exact rational enumeration
+        run: python verificadores/ah7637_c15_transported_scaffold_enumeration.py

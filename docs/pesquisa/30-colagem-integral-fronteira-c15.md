@@ -3039,3 +3039,19 @@ classe 2-primária específica; não se transfere sem hipóteses
 
 Diário: `diario_de_pesquisa/etapa-583cz3ah7-778-c15-deteccao-restricao-indice-impar-2027-01-01.md`.
 CI: pendente.
+
+### 30.284 — AH.7.779-C15: critério local-global de cisão residual
+
+Como \(H^2(S_3,R)\cong F_2\) e a restrição a cada subgrupo
+de reflexão C2 é injetiva (índice 3), a classe da extensão residual
+é nula se e somente se a restrição a um único subgrupo de reflexão
+é cindida. Para a classe nula, todas as restrições cindem; para a
+classe não nula, nenhuma delas cinde. A restrição a C3 não detecta
+a classe.
+
+O critério é completo para a família finita com quociente S3 e
+módulo R já classificada. Não se aplica diretamente à extensão
+integral de C0 por S4.
+
+Diário: `diario_de_pesquisa/etapa-583cz3ah7-779-c15-criterio-local-global-cisao-residual-2027-01-01.md`.
+CI: pendente.

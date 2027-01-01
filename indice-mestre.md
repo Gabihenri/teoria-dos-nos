@@ -512,3 +512,6 @@
 
 
 - **AH.7.737-C15** — classes de conjugação em \(Q_k\): classes de translações com tamanho 1 ou 2; classes de elementos com holonomia com tamanho \(2^{2k}\). Verificador e CI dedicada adicionados; homologação pendente.
+
+- **AH.7.736-C15** — centralizadores em quocientes nilpotentes: homologada por CI `53123843965`.
+- **AH.7.737-C15** — classes de conjugação em quocientes nilpotentes: homologada por CI `53123859581`.

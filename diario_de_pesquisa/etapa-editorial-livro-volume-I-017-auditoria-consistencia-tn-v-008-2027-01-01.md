@@ -2,7 +2,7 @@
 
 **Data:** 01/01/2027  
 **Escopo:** Teoria dos Nós, Livro Volume I; revisão do verificador planar e do inventário editorial.  
-**Estado:** correções registradas; homologação depende da CI acionada pelos commits desta etapa.
+**Estado:** homologada por CI editorial `53182639612` (sucesso; os passos Verify editorial dossier e Audit Reidemeister crossing geometry concluíram com sucesso).
 
 ## 1. Falha de consistência identificada
 

@@ -159,7 +159,7 @@
 
 - [Etapa AH.7.512-C15 — quadrados das classes adicionais de grau um — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-512-c15-extra-h1-squares-2026-12-31.md) — injetividade do mapa de quadrados no quociente por classes integrais.
 
-- [Etapa AH.7.513-C15 — polarização e produtos mistos de classes adicionais — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-513-c15-mixed-extra-h1-constraints-2026-12-31.md) — identifica o único produto misto adicional em M1 e a restrição de Cartan.
+- [Etapa AH.7.513-C15 — polarização e produtos mistos de classes adicionais — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-513-c15-mixed-extra-h1-constraints-2026-12-31.md) — identifica o produto adicional (u_1u_2=[c_{01}]\ne0) em M1; a tabela completa é homologada em AH.569.
 
 - [Etapa AH.7.514-C15 — cociclos explícitos de \(H^1(M;\mathbb F_2)\) — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-514-c15-explicit-mod2-cocycles-2026-12-31.md) — bases de caracteres e representantes cociclo para os produtos cup.
 
@@ -197,7 +197,7 @@
 - [Etapa AH.7.527-C15 — subespaço explícito gerado por produtos cup de caracteres — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-527-c15-explicit-cup-product-subspace-2026-12-31.md) — matriz de pareamento e limites de geração.
 
 
-- [Etapa AH.7.528-C15 — escopo e limite da família de produtos cup — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-528-c15-cup-product-scope-audit-2026-12-31.md) — auditoria da identidade de cociclo e dos postos 5/2/2.
+- [Etapa AH.7.528-C15 — escopo e limite da família de produtos cup — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-528-c15-cup-product-scope-audit-2026-12-31.md) — auditoria parcial dos postos 5/2/2, superada pela complementação bar AH.568 e tabela completa AH.569.
 
 
 - [Etapa AH.7.529-C15 — restrições de consistência para levantamentos centrais de classe dois — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-529-c15-class2-central-lift-constraints-2026-12-31.md) — sistema linear necessário e dimensões 8/7/7 do ansatz.

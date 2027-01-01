@@ -1,7 +1,7 @@
 # AH.7.749-C15 — grupo de isometrias da forma de comutadores
 
 **Data:** 2027-01-01  
-**Estado:** demonstração algébrica e enumeração exata registradas; CI pendente.
+**Estado:** homologada por CI dedicada (run `53124998772`; job `verify` e etapa de verificação concluídos com sucesso).
 
 Considere V=F₂³, T=F₂² e a forma
 β(u,v)=(u₁v₃+u₃v₁, u₂v₃+u₃v₂), obtida na AH.746.

@@ -1,0 +1,21 @@
+name: Verify AH.7.573-C15 degree-two Bockstein UCT ranks
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'verificadores/ah7573_c15_degree2_bockstein_uct_ranks.py'
+      - 'verificadores/ah7470_c15_additive_cohomology.py'
+      - '.github/workflows/ah7573-c15-degree2-bockstein-uct-ranks.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  uct-ranks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Verify exact UCT dimensions
+        run: python verificadores/ah7573_c15_degree2_bockstein_uct_ranks.py

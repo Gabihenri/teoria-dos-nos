@@ -28,13 +28,13 @@
 <text x="285" y="365" text-anchor="middle" class="label">one embedded arc</text>
 <text x="285" y="392" text-anchor="middle" class="small">zero crossings</text>
 <!-- The loop branch is drawn first and interrupted at the crossing. -->
-<path class="curve" d="M915 270 C850 270 835 175 915 175 C1010 175 1010 365 915 365 C850 365 850 270 915 270"/>
-<path class="gap" d="M894 258 C900 266 907 270 915 270"/>
+<path class="curve" d="M915 270 C915 220 850 205 850 150 C850 75 1000 75 1000 150 C1000 205 915 220 915 270"/>
+<path class="gap" d="M915 258 C915 250 915 242 915 234"/>
 <!-- Horizontal branch is the overpassing branch at the unique crossing. -->
 <path class="curve" d="M735 270 C825 270 1005 270 1095 270" marker-end="url(#end)"/>
 <text x="915" y="415" text-anchor="middle" class="label">one curl, one crossing</text>
 <path class="arrow" d="M545 255 L650 255" marker-end="url(#arrow)"/>
 <path class="arrow" d="M650 285 L545 285" marker-end="url(#arrow)"/>
 <text x="600" y="225" text-anchor="middle" class="small">local move</text>
-<text x="915" y="475" text-anchor="middle" class="small">Horizontal branch over; loop branch under</text>
+<text x="915" y="475" text-anchor="middle" class="small">Horizontal branch over; vertical loop branch under</text>
 </svg>

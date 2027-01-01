@@ -592,3 +592,6 @@ A CI [53108840111](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/5310
 
 
 Pesquisa C15: AH.7.702 homologada por CI — quociente pelas três classes de gêmeos verdadeiros, com 6 vértices, 7 arestas e perfil de graus [2,2,2,2,3,3].
+
+
+Pesquisa C15: AH.7.703 homologada por CI — grupo de automorfismos bipartição-preservante do quociente de ordem 2, com quatro órbitas de vértices e quatro de arestas.

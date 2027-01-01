@@ -18,7 +18,7 @@
 |---|---|
 | Corpus de capítulos | 32 documentos numerados existentes, de 01 a 32, em docs/pesquisa |
 | Capítulos 33–43 | Planejamento editorial proposto; ainda sem arquivos de capítulo |
-| Proposta em inglês | Rascunho inicial criado nesta etapa |
+| Proposta em inglês | Rascunho inicial; campos do formulário Springer mapeados, dados do autor pendentes |
 | Matriz de capítulos 1–43 | Criada; estados e lacunas explicitados |
 | Manuscrito LaTeX | Não localizado no repositório |
 | Bibliografia BibTeX | Não localizada; há bibliografia em Markdown |
@@ -29,14 +29,14 @@
 | Direitos | Textos, diagramas e tabelas do repositório são declarados CC BY 4.0, salvo indicação contrária; requer análise contratual antes de oferecer direitos exclusivos |
 | Submissão | Não enviada a nenhuma editora |
 
-## Documentos desta área
+| Auditoria dos capítulos 1–6 | Concluída como diagnóstico editorial; nenhum capítulo liberado como amostra final |\n\n## Documentos desta área
 
 - [Proposta editorial em inglês](proposal-en.md)
 - [Matriz detalhada dos capítulos 1–43](chapter-map-pt.md)
 - [Checklist editorial e de submissão](submission-checklist.md)
 - [Inventário de recursos visuais](visual-inventory.md)
 - [Padrão de formatação do manuscrito](manuscript-standard.md)
-- [Lacunas e decisões do autor](author-decisions.md)
+- [Lacunas e decisões do autor](author-decisions.md)\n- [Auditoria editorial dos capítulos 1–6](audit-capitulos-01-06.md)
 
 ## Regra de integridade editorial
 

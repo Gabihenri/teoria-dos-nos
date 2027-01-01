@@ -95,6 +95,13 @@ def transform_center_candidate(name,k,B,U,F):
  U2=tuple(tuple(C2[i+2][j+2] for j in range(2)) for i in range(2))
  assert abs(base.det2(U2))==1
  return B2,U2,F2
+def integral_lifts(U2):
+ out=[]
+ for a,b,c,d in product(range(-2,3),repeat=4):
+  U=((a,b),(c,d))
+  if abs(base.det2(U))==1 and tuple(tuple(x%2 for x in row) for row in U)==U2:
+   out.append(U)
+ return out
 def main():
  cases=[("M2",1),("M3",1)]
  taus=list(product(range(2),repeat=6))
@@ -114,19 +121,13 @@ def main():
    A,B=g;out=[]
    for U,F,_ in ext.center_candidates(qmod,A,B):
     B2,U2,F2=transform_center_candidate(name,k,B,U,F)
-    diffs=[]
-    for i in range(3):
-     e=tuple(int(j==i) for j in range(3));Ae=base.matvec(A,e,2)
-     diffs.append(base.zsub(base.center_map(B2,F2,U2,qs[i]),base.q_int(qs,Ae)))
-    if not all(d[:2]==(0,0) and d[2]%2==0 and d[3]%2==0 for d in diffs):
-     print(f"  integral obstruction for {name}, k={k}, quotient element: B={B2}, U={U2}, F={F2}, diffs={diffs}")
-     continue
-    for tau in taus:
-     L=base.exact_lift(qs,A,B2,U2,F2,tau)
-     if base.identity(base.power(L,n)):out.append(L)
+    for Uint in integral_lifts(U2):
+     for tau in taus:
+      L=base.exact_lift(qs,A,B2,Uint,F2,tau)
+      if base.identity(base.power(L,n)):out.append(L)
    return out
   R=lifts(r,4);S=lifts(s,2)
-  assert R and S,(name,k,len(R),len(S),"integral center-map candidates",sum(1 for A,B in [r,s] for U,F,_ in ext.center_candidates(qmod,A,B) if True))
+  assert R and S,(name,k,len(R),len(S),"bounded integral U search found no generator lifts")
   sections=[]
   for x in R:
    for y in S:

@@ -50,7 +50,7 @@ for path in [
     p = ROOT / path
     assert p.is_file(), f"visual asset missing: {path}"
     svg = p.read_text(encoding="utf-8")
-    assert "<svg" in svg and "<title" in svg and "<desc" in svg, f"SVG accessibility metadata incomplete: {path}"
+    assert "<svg" in svg and "<title" in svg and "<desc" in svg, f"SVG accessibility metadata incomplete: {path}"\n    if path == "diagramas/reidemeister-I.svg":\n        assert "one continuous immersed arc" in svg and "transverse self-crossing" in svg, "RI SVG must encode a single immersed arc with a transverse double point"
 
 index = (BOOK / "index.md").read_text(encoding="utf-8")
 assert "Wh(C15)" in index and "em aberto" in index.lower()
@@ -70,6 +70,6 @@ assert "Frente editorial prioritária — Livro, Volume I" in master
 print("PASS: 9 editorial dossier files exist and are non-empty, including the chapter 1–6 and chapter 4 translation audits.")
 print("PASS: chapter 4 English working translation exists and is explicitly marked unreviewed.")
 print("PASS: current chapter documents verified; chapter map and proposal cover 1–43.")
-print("PASS: six known SVG assets exist; combined Reidemeister overview remains unapproved and dedicated type-I figure is catalogued.")
+print("PASS: six known SVG assets exist; dedicated RI figure describes a single immersed arc with one transverse double point.")
 print("PASS: MkDocs navigation, Pages deployment checks, README and master index include the book dossier.")
 print("LIMIT: checks are structural only; they do not validate mathematical correctness, translation quality, publisher acceptance, rights clearance or external peer review.")

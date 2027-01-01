@@ -3979,3 +3979,25 @@ classifica as órbitas. A cisão integral continua sem
 decisão; Wh(C15) permanece em aberto.
 
 Diário: diario_de_pesquisa/etapa-583cz3ah7-811-c15-tipos-espectrais-centro-livre-2027-01-01.md.
+
+### 30.317 — AH.7.812-C15: centralizadores simultâneos
+
+Para cada par (U_r,U_s) das 1024 seções enumeradas em
+M2/M3, k=1, calculou-se exatamente sobre Q a dimensão do
+espaço de matrizes que comutam simultaneamente com U_r e
+U_s. Nas três assinaturas conjuntas da AH.810, as dimensões
+são, respectivamente, 2, 2 e 1, com multiplicidades
+256, 256 e 512. Entre os 20 elementos de Γ(2) amostrados,
+somente I e −I centralizam simultaneamente cada par.
+
+CI 53144866335 aprovada. Para a terceira assinatura,
+dimensão racional 1 implica centralizador em GL(2,Z)
+igual a {±I}. Nas duas primeiras, dimensão racional 2
+requer análise diofantina das unidades da ordem quadrática
+associada; não se conclui o centralizador integral completo.
+
+**Limite:** os 20 conjugadores são apenas uma amostra.
+A busca de seções permanece delimitada; a cisão integral
+não foi decidida e Wh(C15) permanece em aberto.
+
+Diário: diario_de_pesquisa/etapa-583cz3ah7-812-c15-centralizadores-simultaneos-2027-01-01.md.

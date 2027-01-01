@@ -627,7 +627,7 @@ A componente torsional de \(x_1\smile x_2\) é detectável pela redução módul
 As etapas AH.471–472 determinam que \(x_1^2=x_2^2=0\) e que \(z_i=x_1\smile x_2\) tem projeção livre não nula, logo ordem infinita. Pela comutatividade graduada, \(x_2\smile x_1=-z_i\). A imagem do mapa cup em grau (1,1) é \(\mathbb Z z_i\cong\mathbb Z\), e o núcleo é gerado por \(x_1\otimes x_1\), \(x_1\otimes x_2+x_2\otimes x_1\) e \(x_2\otimes x_2\). A projeção livre tem divisibilidade 1, 2 e 2 em M1, M2 e M3; a componente torsional foi determinada em AH.501–502. Verificador: \`verificadores/ah7474_c15_cup_map_structure.py\`.
 
 
-## 30.43.2. Representante explícito do produto cup (AH.7.475-C15)
+## 30.43-A. Representante explícito do produto cup (AH.7.475-C15)
 
 A AH.7.475 explicita os homomorfismos \(\varphi,\psi:\Gamma_i\to\mathbb Z\) que representam os dois geradores livres de \(H^1\). Na extensão cristalográfica \(g^2=T(a_i)\), o valor em \(g\) é forçado a ser \(x(a_i)/2\), e não pode ser arbitrariamente posto igual a zero. Os vetores completos nos geradores \((T_1,T_2,T_3,T_4,g)\) são:
 \[
@@ -2371,6 +2371,20 @@ Verificador: `verificadores/ah7744_c15_characteristic_center_automorphisms.py`.
 Diário: `diario_de_pesquisa/etapa-583cz3ah7-744-c15-centro-caracteristico-automorfismos-2027-01-01.md`.
 
 
+### 30.250-A — AH.7.745-C15: auditoria de consistência dos subgrupos abelianos maximais
+
+A AH.745 revisa as seções 30.244–30.245 e substitui as afirmações incorretas sobre a inclusão do subgrupo derivado no estabilizador. Para \(D=(H-I)\mathbb Z^4\), \(N=2^kD\) e \(L_k=\{v:(H-I)v\in N\}\), vale \(D\subseteq L_k\) somente para \(k=1\). Assim, os subgrupos \(B_v\) são normais somente em \(k=1\), e não em geral.
+
+O quociente pelo centro é
+\[
+Q_k/Z(Q_k)\cong (C_{2^k}\times C_{2^k})\rtimes_{-I}C_2,
+\]
+abeliano apenas em \(k=1\). Permanecem válidos a contagem \(1+2^{2k}\) dos subgrupos abelianos maximais, suas interseções iguais ao centro e as quatro órbitas de conjugação dos \(B_v\), cada uma de tamanho \(2^{2k-2}\).
+
+A auditoria regressiva e as correções estão documentadas na AH.745; CI dedicada 53124640496 foi aprovada. Esta seção registra a etapa que faltava na sequência editorial entre AH.744 e AH.746. Não altera a ressalva de que os modelos auxiliares não foram identificados com a colagem original C15.
+
+Diário: diario_de_pesquisa/etapa-583cz3ah7-745-c15-auditoria-consistencia-maximais-abelianos-2027-01-01.md.
+
 ### 30.251 — AH.7.746-C15: forma de comutadores do normalizador
 
 Para \(V=N_v/Z(N_v)\cong\mathbb F_2^3\) e
@@ -3484,7 +3498,7 @@ cisão da extensão topológica original.
 
 Diário: diario_de_pesquisa/etapa-583cz3ah7-795-c15-acao-aut-completo-classes-secoes-2027-01-01.md.
 
-### 30.301.a — AH.7.796-C15: busca limitada de seções D8 em M2/M3, k=1
+### 30.301.a — AH.7.796-C15: busca limitada de seções D8 — primeiro registro dos casos M2/M3, k=1
 
 Os casos M2/M3, k=1, têm quociente finito D8 e não foram
 incluídos na classificação S4 das AH.790–AH.795. Nesta etapa
@@ -3512,7 +3526,7 @@ original C15.
 
 Diário: diario_de_pesquisa/etapa-583cz3ah7-796-c15-secoes-d8-conjugacao-h-2027-01-01.md.
 
-### 30.301.b — AH.7.796-C15: busca limitada de seções D8 nos casos excepcionais
+### 30.301.b — AH.7.796-C15: consolidação da busca D8 limitada — contagens e ressalva de exaustividade
 
 Nos casos M2/M3, k=1, o quociente finito é D8, não S4.
 Foram escolhidos geradores r,s com ordens 4 e 2 e relação
@@ -3538,7 +3552,7 @@ integral exaustiva.
 
 Diário: diario_de_pesquisa/etapa-583cz3ah7-796-c15-secoes-d8-conjugacao-h-2027-01-01.md.
 
-### 30.302.a — AH.7.797-C15: a ação de Gamma(2) escapa da amostra D8 limitada
+### 30.302.a — AH.7.797-C15: teste dos geradores de Gamma(2) — contagens de permanência na amostra
 
 A AH.796 produziu uma amostra de 32 órbitas sob H nos casos
 M2/M3, k=1, usando levantamentos com entradas |U_ij|≤2.
@@ -3571,7 +3585,7 @@ de U. A cisão integral e Wh(C15) permanecem em aberto.
 
 Diário: diario_de_pesquisa/etapa-583cz3ah7-797-c15-gamma2-secoes-d8-amostra-2027-01-01.md.
 
-### 30.302.b — AH.7.797-C15: a busca D8 limitada não é invariante por Gamma(2)
+### 30.302.b — AH.7.797-C15: conclusão metodológica — a amostra D8 não é invariante por Gamma(2)
 
 A AH.796 encontrou 32 órbitas sob H em cada um dos modelos
 M2/M3, k=1, usando matrizes integrais U com entradas em [-2,2].

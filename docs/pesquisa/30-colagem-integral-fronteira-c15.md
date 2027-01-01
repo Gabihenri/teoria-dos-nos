@@ -2885,3 +2885,19 @@ A CI testa diretamente essas afirmações por enumeração finita.
 
 Diário: `diario_de_pesquisa/etapa-583cz3ah7-769-c15-automorfismos-preservam-fatores-residuais-2027-01-01.md`.
 CI: run `53128590367` concluído com sucesso (job `verify`, etapa `Verify factor-preserving residual automorphisms`).
+
+### 30.275 — AH.7.770-C15: fatoração da representação residual
+
+Nos casos não triviais, a ação residual de \(G\cong S_4\) tem
+núcleo \(V_4\) e imagem \(S_3\). O verificador agora compara cada
+fibra da aplicação de ação com o coset correspondente do núcleo:
+são seis fibras, cada uma com quatro elementos. Isso certifica
+\[
+S_4/V_4\cong S_3
+\]
+e mostra que a representação em R é inflada da representação natural
+de S3 ao longo desse quociente. Assim, V4 age trivialmente em R.
+O resultado permanece restrito ao módulo residual finito.
+
+Diário: `diario_de_pesquisa/etapa-583cz3ah7-770-c15-fatoracao-representacao-s4-v4-2027-01-01.md`.
+CI: pendente.

@@ -1,7 +1,7 @@
-# AH.7.880 — Isomorfismo não marcado com seis extremos fixos
+# AH.7.880 — Isomorfismo não marcado do grafo topológico com seis extremos fixos
 
 **Data:** 01/01/2027  
-**Estado:** homologada como certificado negativo específico; CI `53214440129` concluída com sucesso.  
+**Estado:** homologada como certificado negativo específico; CI inicial `53214440129` e verificação topológica corrigida `53215334528` concluídas com sucesso.  
 **Escopo:** grafos planares PL completos extraídos dos traços Before/After do SVG TN-V-008, ignorando os rótulos de fios e de pares de cruzamento, mas fixando individualmente os seis extremos nomeados.
 
 ## Objetivo
@@ -26,7 +26,7 @@ CI `53214440129` (success), job `verify`:
 - 0 isomorfismos compatíveis com sistemas de rotação preservadores;
 - 0 isomorfismos compatíveis com sistemas de rotação reversores.
 
-**Conclusão:** nem mesmo após esquecer os rótulos A/B/C e AB/AC/BC existe isomorfismo abstrato entre os grafos planares completos que fixe individualmente os seis extremos marcados. A obstrução da AH.879 não era apenas causada pelos rótulos de cruzamento ou pelos rótulos dos fios.
+**Conclusão corrigida:** nem mesmo após esquecer os rótulos A/B/C e AB/AC/BC e suprimir todos os vértices de grau 2 existe isomorfismo entre os grafos topológicos que fixe individualmente os seis extremos marcados. A obstrução da AH.879 não era apenas causada pelos rótulos de cruzamento, pelos rótulos dos fios ou pela subdivisão PL escolhida.
 
 ## Limites de interpretação
 

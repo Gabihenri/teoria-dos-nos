@@ -1,7 +1,7 @@
 # AH.7.737-C15 — classes de conjugação em \(Q_k\)
 
 **Data:** 2027-01-01  
-**Estado:** demonstração algébrica e verificador adicionados; CI dedicada pendente.
+**Estado:** homologada por CI dedicada (run `53123859581`; job `verify` e etapa de verificação concluídos com sucesso).
 
 Seja \(Q_k=\Gamma/(2^kD)\), \(D=(H-I)\Lambda\), \(k\ge1\).
 A conjugação por translações deixa cada translação fixa, enquanto

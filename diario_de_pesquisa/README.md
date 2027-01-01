@@ -1355,3 +1355,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [AH.7.552-C15 — conjugação unimodular explícita entre M2 e M3](etapa-583cz3ah7-552-c15-conjugacao-unimodular-m2-m3-2026-12-31.md) — testemunha integral e correção metodológica de AH.550.
 
 - [AH.7.553-C15 — transporte dos parâmetros centrais entre M2 e M3](etapa-583cz3ah7-553-c15-transporte-parametros-centrais-m2-m3-2026-12-31.md) — verificação exaustiva no ansatz de classe dois, aguardando CI.
+
+- [AH.7.554-C15 — naturalidade das mudanças de seção sob a conjugação M2–M3](etapa-583cz3ah7-554-c15-naturalidade-mudancas-secao-m2-m3-2026-12-31.md) — lema estrutural e testes finitos de regressão.

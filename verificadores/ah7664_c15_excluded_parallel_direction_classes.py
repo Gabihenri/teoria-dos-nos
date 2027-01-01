@@ -27,11 +27,12 @@ def audit(label,planes,vertices):
   assert side!="not-separated"
   groups[direction(p)].append((p,side,lo,hi))
  sizes=Counter(len(v) for v in groups.values())
+ side_counts=Counter((n,x[1]) for n,items in groups.items() for x in items)
  print(label,"excluded hyperplanes:",len(excluded))
  print(label,"parallel direction classes:",len(groups))
  print(label,"parallel class-size histogram:",dict(sorted(sizes.items())))
  print(label,"direction classes with both sides occupied:",sum(len({x[1] for x in v})>1 for v in groups.values()))
- print(label,"side-count by direction:",dict(sorted(Counter((direction(p),side) for p in excluded for side in [next(x[1] for x in groups[direction(p)] if x[0]==p)]).values())))
+ print(label,"side-count by direction:",dict(sorted(side_counts.items())))
  for n,items in sorted(groups.items()):
   sides=Counter(x[1] for x in items)
   if len(items)>1:

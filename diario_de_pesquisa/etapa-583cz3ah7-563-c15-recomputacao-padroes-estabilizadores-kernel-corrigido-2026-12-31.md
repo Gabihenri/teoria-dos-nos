@@ -24,6 +24,17 @@ Os padrões são os que o cálculo efetivamente encontrar. Não se impõe que ex
 
 Mesmo com CI aprovada, os resultados descrevem apenas os estabilizadores no ansatz finito de classe dois e nos parâmetros que satisfazem as relações implementadas. Não constituem classificação de todas as extensões centrais, identificação automática com \(H^2\), nem conclusão sobre a classe de Whitehead.
 
+## Resultados computacionais
+
+A CI executada em `53062568293` (job `164310828034`) terminou com `success`, no commit `9d7ce2572117e457a546cb6490b29f918b7189b6`.
+
+- As bases de kernel de M1, M2 e M3 passaram nos testes de posto e primitividade.
+- Padrões realizados: cinco de cinco em cada modelo.
+- Frequências por tamanho: M1 `{1: 88, 2: 36, 4: 4}`; M2 e M3 `{1: 24, 2: 36, 4: 4}`.
+- Invariância sob mudanças centrais: 4096 verificações aprovadas.
+- Transporte M2–M3: 64 estruturas transportadas, com igualdade dos subgrupos em coordenadas das bases corrigidas.
+- A regressão integrada AH.562 também passou, incluindo a correção do termo central de ordenação.
+
 ## Homologação
 
-Pendente da CI AH.563.
+**Homologada computacionalmente no escopo declarado:** a auditoria confirma os padrões e frequências no ansatz finito de classe dois, com kernel saturado corrigido. Não classifica todas as extensões centrais, não identifica o conjunto com `H²` e não determina a classe de Whitehead.

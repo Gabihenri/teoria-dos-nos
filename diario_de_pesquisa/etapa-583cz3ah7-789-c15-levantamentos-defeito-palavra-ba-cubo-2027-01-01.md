@@ -1,7 +1,7 @@
 # AH.7.789-C15 — levantamentos integrais e defeito de (ba)^3
 
 **Data:** 2027-01-01  
-**Estado:** homologada por CI dedicada (run 53134667625; job verify, etapa Verify exact integral lifts and cube defect).
+**Estado:** homologada por CI dedicada (run 53135206283; job verify, etapa Verify exact integral lifts and cube defect).
 
 ## Auditoria de homologações anteriores
 
@@ -75,6 +75,14 @@ Ele é explícito e não trivial.
 
 A amostra demonstra que o defeito muda sob modificações integrais
 de C0; não é uma enumeração exaustiva do grupo infinito C0.
+
+Um exemplo explícito em M1,k=1 toma u_a=1 e u_b com
+U_b=[[1,1],[0,1]], F_b=0, que pertence a C0 pois estabiliza
+W=<e1> módulo 2. Para os levantamentos modificados, a ação do
+cubo sobre a base livre (f1,f2) do centro é
+f1↦f1, f2↦3f1+f2, isto é,
+U_w=[[1,3],[0,1]]. Portanto, uma mudança integral em C0 pode
+introduzir uma componente não trivial na parte livre do centro.
 
 ## Fórmula geral de mudança
 

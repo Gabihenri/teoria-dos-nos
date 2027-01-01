@@ -6,7 +6,8 @@ from collections import Counter
 from pathlib import Path
 spec=importlib.util.spec_from_file_location("audit544",Path("verificadores/ah7544_c15_stabilizer_subgroups.py"))
 audit544=importlib.util.module_from_spec(spec);spec.loader.exec_module(audit544)
-audit=audit544.audit\nbase=audit544.base
+audit=audit544.audit
+base=audit544.base
 KERNELS=audit544.KERNELS
 RESIDUES=audit544.RESIDUES
 

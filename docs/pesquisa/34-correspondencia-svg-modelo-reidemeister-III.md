@@ -355,3 +355,12 @@ A CI `53194987674` foi aprovada: 59 registros par-evento; zero cruzamentos próp
 **Ressalva:** o resultado não prova que a lista atual de eventos seja exaustiva para todas as possíveis configurações, nem substitui a verificação de todas as células temporais e de toda a candidata. A isotopia planar relativa à fronteira e a extensão ambiente permanecem sem demonstração.
 
 Verificador: `verificadores/tn_v_008_self_intersection_event_incidence.py`. Diário: [AH.7.851](../diario_de_pesquisa/etapa-583cz3ah7-851-tn-v-008-incidencia-extremos-eventos-algebricos-2027-01-01.md).
+
+
+## 34.30. AH.852 — células temporais abertas e síntese de simplicidade
+
+Para cada um dos 169 pares de segmentos não adjacentes do mesmo fio, a AH.852 isolou as raízes dos quatro determinantes de orientação e particionou o intervalo temporal em células abertas. Em cada célula, os quatro sinais são não nulos e constantes; o critério estrito de cruzamento próprio foi decidido por avaliação racional exata. A CI `53195167228` foi aprovada: 59 raízes isoladas, 283 células abertas, zero cruzamentos próprios, zero pares com orientação persistentemente nula e zero interseções nos diagramas extremos (t=0,1). A rotina de extremos inclui casos colineares.
+
+Com a AH.851 — que encontrou zero incidências extremo-segmento nos 59 registros de eventos algébricos — a análise atual não detecta auto-interseção entre segmentos não adjacentes de um mesmo fio durante a candidata linear. Este é um resultado importante de simplicidade da candidata, mas permanece condicionado à lista de eventos derivada dos polinômios considerados. Não demonstra a isotopia planar relativa à fronteira, nem a extensão ambiente, nem substitui uma auditoria independente da completude geométrica do modelo.
+
+Verificador: `verificadores/tn_v_008_self_intersection_open_cells.py`. Diário: [AH.7.852](../diario_de_pesquisa/etapa-583cz3ah7-852-tn-v-008-certificado-celulas-abertas-2027-01-01.md).

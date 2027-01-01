@@ -105,6 +105,14 @@ def main():
    assert all(mulg(x,y)==mulg(y,x) for x in kernel for y in kernel)
    def invg(g): return (inv2(g[0]),inv2(g[1]))
    assert all(mulg(mulg(g,x),invg(g)) in kernel for g in G for x in kernel)
+   # The action homomorphism has exactly six fibers, each a coset of V4.
+   fibers={}
+   for g,a in zip(G,actions): fibers.setdefault(a,set()).add(g)
+   assert len(fibers)==6 and all(len(F)==4 for F in fibers.values())
+   for g,a in zip(G,actions):
+    coset={mulg(g,x) for x in kernel}
+    assert coset==fibers[a]
+   assert set(fibers)==image
    remaining=set(range(8)); orbit_sizes=[]
    while remaining:
     seed=min(remaining)

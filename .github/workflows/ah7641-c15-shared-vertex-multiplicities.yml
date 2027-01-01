@@ -1,0 +1,17 @@
+name: Verify AH.7.641 shared-vertex incidence multiplicities
+on:
+  push:
+    paths:
+      - "verificadores/ah7641_c15_shared_vertex_multiplicities.py"
+      - ".github/workflows/ah7641-c15-shared-vertex-multiplicities.yml"
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Compare exact shared-vertex incidence multiplicities
+        run: python verificadores/ah7641_c15_shared_vertex_multiplicities.py

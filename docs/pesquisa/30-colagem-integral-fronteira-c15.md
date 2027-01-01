@@ -3038,7 +3038,7 @@ classe 2-primária específica; não se transfere sem hipóteses
 à extensão integral original.
 
 Diário: `diario_de_pesquisa/etapa-583cz3ah7-778-c15-deteccao-restricao-indice-impar-2027-01-01.md`.
-CI: pendente.
+CI: run `53130314016` concluído com sucesso (job `verify`, etapa `Verify odd-index restriction detection`).
 
 ### 30.284 — AH.7.779-C15: critério local-global de cisão residual
 

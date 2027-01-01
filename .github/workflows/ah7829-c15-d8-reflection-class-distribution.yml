@@ -1,0 +1,18 @@
+name: AH.7.829-C15 D8 reflection-class distribution
+on:
+  push:
+    paths:
+      - 'verificadores/ah7829_c15_d8_section_reflection_class_distribution.py'
+      - 'diario_de_pesquisa/etapa-583cz3ah7-829-c15-distribuicao-classes-reflexao-secoes-d8-2027-01-01.md'
+      - '.github/workflows/ah7829-c15-d8-reflection-class-distribution.yml'
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Verify D8 reflection-class distribution
+        run: python verificadores/ah7829_c15_d8_section_reflection_class_distribution.py

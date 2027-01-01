@@ -1,0 +1,18 @@
+name: AH.7.825-C15 explicit D8 section witnesses
+on:
+  push:
+    paths:
+      - 'verificadores/ah7825_c15_explicit_d8_section_witnesses.py'
+      - 'diario_de_pesquisa/etapa-583cz3ah7-825-c15-testemunhas-explicitas-secao-d8-2027-01-01.md'
+      - '.github/workflows/ah7825-c15-explicit-d8-section-witnesses.yml'
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Verify explicit D8 section witnesses
+        run: python verificadores/ah7825_c15_explicit_d8_section_witnesses.py

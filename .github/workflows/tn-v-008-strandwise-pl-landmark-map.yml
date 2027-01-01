@@ -1,0 +1,21 @@
+name: Verify AH.7.871 strandwise PL landmark correspondence
+on:
+  push:
+    branches: [main]
+    paths:
+      - "verificadores/tn_v_008_strandwise_pl_landmark_map.py"
+      - ".github/workflows/tn-v-008-strandwise-pl-landmark-map.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - run: python -m pip install sympy
+      - run: python -m py_compile verificadores/tn_v_008_strandwise_pl_landmark_map.py
+      - run: python verificadores/tn_v_008_strandwise_pl_landmark_map.py

@@ -591,3 +591,4 @@
 - **AH.7.784-C15** — pré-imagens dos Sylow se intersectam em π⁻¹(V₄) e geram E; colagem exige anular núcleo do produto amalgamado; CI pendente.
 - **AH.7.785-C15** — ker(D₈ *_V₄ D₈ → S₄) ≅ ℤ por Bass–Serre e característica de Euler; cisão equivale a anular a imagem do gerador; CI pendente.
 - **AH.7.786-C15** — grafo quociente de Bass–Serre é um ciclo de seis arestas; Betti₁=1; gerador do núcleo corresponde ao ciclo; CI pendente.
+- **AH.7.787-C15** — árvore geradora com 5 arestas identifica uma única corda, geradora do núcleo cíclico; CI pendente.

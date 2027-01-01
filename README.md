@@ -747,3 +747,4 @@ Nos casos não triviais, a ação em C₀/Γ(2) tem núcleo V₄ e imagem S₃, 
 - AH.7.779-C15: cisão da extensão residual equivale à cisão da restrição a qualquer C2 de reflexão; CI `53130443639` aprovada.
 - AH.7.780-C15: três Sylow-2 D8 conjugados em S4, índice 3; restrição 2-primária condicional; CI `53130649026` aprovada.
 - AH.7.783-C15: ação de S4 sobre V4 tem imagem GL(2,2)≅S3; restrições locais compatíveis; CI `53131275927` aprovada.
+- AH.7.784-C15: pré-imagens dos Sylow intersectam em π⁻¹(V4) e geram E; colagem exige anular núcleo do amalgamado; CI `53131378709` aprovada.

@@ -584,3 +584,8 @@ A CI [53107101645](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/5310
 ## Atualização editorial — AH.7.700-C15 (01/01/2027)
 
 A CI [53107865091](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/53107865091) confirmou que quatro vértices do lado L não pertencem a nenhum dos conjuntos de folhas dos cortes mínimos. Todos têm grau 3 e vizinhança {S0,S1,S2}. Resultado combinatório, sem conclusão topológica. Consulte o [registro AH.7.700-C15](diario_de_pesquisa/etapa-583cz3ah7-700-c15-complemento-uniao-folhas-2027-01-01.md) e a [seção 30.206](docs/pesquisa/30-colagem-integral-fronteira-c15.md).
+
+
+## Atualização editorial — AH.7.701-C15 (01/01/2027)
+
+A CI [53108840111](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/53108840111) confirmou três classes de gêmeos verdadeiros no lado L, de tamanhos 4, 5 e 6, com vizinhanças {S0,S1,S2}, {S1,S2} e {S0,S2}. Resultado combinatório, sem conclusão topológica. Consulte o [registro AH.7.701-C15](diario_de_pesquisa/etapa-583cz3ah7-701-c15-classes-gemeos-verdadeiros-2027-01-01.md) e a [seção 30.207](docs/pesquisa/30-colagem-integral-fronteira-c15.md).

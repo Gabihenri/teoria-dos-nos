@@ -1641,3 +1641,8 @@ Distingue-se a classe de suporte, a classe de segmento não orientado e a compon
 ## 30.174. Incidência e adjacência sob colagem da fronteira (AH.7.607-C15)
 
 Os pedaços de segmentos são mantidos como registros com deslocamento levantado e direção primitiva. Seus extremos são projetados módulo \(\mathbb Z^4\), preservando duas posições de incidência mesmo para laços. Pares distintos com extremos na mesma classe toroidal, ao menos um representante na fronteira do cubo e direções primitivas não orientadas coincidentes são registrados como candidatos a adjacência colinear. Esses candidatos não são automaticamente concatenados nem certificados como arestas maximais. CI pendente.
+
+
+## 30.175. Invariância afim da adjacência de fronteira (AH.7.608-C15)
+
+A involução afim é testada sobre os registros finitos de segmentos, identificados por extremos toroidais, direção primitiva e deslocamento levantado a menos de sinal. A orientação induzida determina a permutação dos slots de incidência. A relação de adjacência candidata é comparada como pares não ordenados de incidências e classe do vértice. O teste não certifica concatenação maximal nem completude CW. CI pendente.

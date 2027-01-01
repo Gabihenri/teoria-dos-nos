@@ -1,7 +1,7 @@
 # AH.7.778-C15 — critério de detecção por restrição de índice ímpar
 
 **Data:** 2027-01-01  
-**Estado:** verificador criado; CI pendente.
+**Estado:** homologada por CI dedicada (run `53130314016`; job `verify`, etapa `Verify odd-index restriction detection`, sucesso).
 
 Para cada subgrupo de reflexão \(H\cong C_2\) em \(S_3\),
 temos \([S_3:H]=3\), índice ímpar. Para cohomologia com

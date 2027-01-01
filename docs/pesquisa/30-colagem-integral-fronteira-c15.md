@@ -1423,3 +1423,17 @@ U=\begin{pmatrix}0&1\\1&0\end{pmatrix}
 em M1, M2 e M3. O resultado não determina os pareamentos de ligação torsionais nem o anel cohomológico integral completo.
 
 Verificador: \`verificadores/ah7570_c15_hyperbolic_intersection_form.py\`. CI `53065890430` aprovada; AH.570 homologada computacionalmente.
+
+
+## 30.138. Pareamento de ligação torsional em graus dois e três (AH.7.571-C15)
+
+A dualidade de Poincaré fornece um pareamento de ligação perfeito
+\[
+\operatorname{Tor}H^2(M_i;\mathbb Z)\times
+\operatorname{Tor}H^3(M_i;\mathbb Z)\longrightarrow\mathbb Q/\mathbb Z.
+\]
+Os grupos são \((\mathbb Z/2)^2\) em M1 e \(\mathbb Z/2\) em M2/M3. Portanto, o pareamento assume valores \(0\) e \(1/2\); após multiplicação por dois, é um pareamento não degenerado sobre \(\mathbb F_2\). Sob mudanças independentes de base, seu tipo abstrato é a matriz identidade de ordem 2 em M1 e de ordem 1 em M2/M3.
+
+AH.568 identifica as reduções dos geradores torsionais de \(H^2\) como \([b_0],[b_1]\) em M1 e \([b_3]\) em M2/M3. A construção explícita dos cociclos que formam a base dual em \(\operatorname{Tor}H^3\), e portanto a matriz do pareamento em bases geométricas fixadas, permanece aberta. O pareamento de ligação não é a torção de Whitehead.
+
+Verificador: \`verificadores/ah7571_c15_torsion_linking_pairing.py\`. CI AH.571 pendente.

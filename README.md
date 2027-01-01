@@ -638,3 +638,5 @@ Pesquisa C15: AH.7.720 homologada por CI — incidência entre maximizadores de 
 Pesquisa C15: AH.7.721 homologada por CI — nove órbitas das 15 árvores geradoras sob a involução, com três estabilizadores de ordem 2 e seis órbitas duplas.
 
 Pesquisa C15: AH.7.722 homologada por CI — subgrafo das arestas máximas é K2 em 9 árvores e P3 em 6, sempre conexo e acíclico.
+
+Pesquisa C15: AH.7.723 homologada por CI — subgrafos maximizadores K2 e P3 têm grupo interno de automorfismos de ordem 2; nove órbitas refinadas.

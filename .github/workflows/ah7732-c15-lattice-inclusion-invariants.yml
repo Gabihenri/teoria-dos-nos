@@ -1,0 +1,17 @@
+name: AH.7.732-C15 lattice inclusion invariants
+on:
+  push:
+    paths:
+      - 'verificadores/ah7732_c15_lattice_inclusion_invariants.py'
+      - '.github/workflows/ah7732-c15-lattice-inclusion-invariants.yml'
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Verify exact lattice inclusions and quotient invariants
+        run: python verificadores/ah7732_c15_lattice_inclusion_invariants.py

@@ -524,3 +524,6 @@
 
 
 - **Errata AH.738–739:** corrigida a inclusão indevida \(D\subseteq L_k\) para todo k. O quociente central é generalizado diedral \(\operatorname{Dih}(C_{2^k}^2)\); os \(B_v\) só são normais para k=1. Contagem e interseções dos maximais permanecem válidas. Verificadores corrigidos, CI pendente.
+
+
+- **AH.7.740-C15** — órbitas de conjugação dos subgrupos abelianos maximais: quatro órbitas da família \(B_v\), cada uma com tamanho \(2^{2k-2}\); \(A_k\) é fixo. CI dedicada pendente.

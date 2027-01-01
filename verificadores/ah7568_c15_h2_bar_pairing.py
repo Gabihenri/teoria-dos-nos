@@ -115,7 +115,7 @@ def solve_unique(A, y):
         pivots.append(j)
         r += 1
     for i in range(r, m):
-        assert not any(M[i][:n]) or M[i][:n] != [0] * n
+        assert M[i][:n] == [0] * n
         assert M[i][n] == 0, ("cochain class outside extension-basis span", y)
     assert len(pivots) == n, "extension classes are not independent on the chosen cycles"
     x = [0] * n

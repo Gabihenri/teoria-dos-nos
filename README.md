@@ -722,3 +722,7 @@ Pesquisa C15 — AH.7.746: forma bilinear alternada de comutadores dos normaliza
 ### AH.7.760-C15 — decomposição da obstrução de cisão
 
 A análise separa a cisão em duas questões: a extensão quociente por H e o levantamento residual através do núcleo abeliano H. A cisão permanece em aberto; ver capítulo 30, seção 30.265, e diário AH.7.760.
+
+### AH.7.762-C15 — ação residual por conjugação
+
+A imagem da ação em C₀/Γ(2) é S₃ nos casos não triviais dos modelos codificados, homologada por CI (run 53127179729). A ação sobre o subgrupo infinito Γ(2) permanece aberta. Ver capítulo 30, seção 30.267.

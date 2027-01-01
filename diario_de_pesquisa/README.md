@@ -1422,3 +1422,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa AH.7.587-C15 — germes tangentes e continuidade — 01/01/2027](etapa-583cz3ah7-587-c15-germes-tangentes-continuidade-2027-01-01.md) — auditoria de direções tangentes racionais.
 
 - [Etapa AH.7.588-C15 — assinaturas de incidência nos extremos — 01/01/2027](etapa-583cz3ah7-588-c15-assinaturas-incidencia-extremos-2027-01-01.md) — auditoria racional de incidência.
+
+- [Etapa AH.7.589-C15 — compatibilidade entre incidência e germes tangentes — 01/01/2027](etapa-583cz3ah7-589-c15-compatibilidade-incidencia-germes-2027-01-01.md) — auditoria local de incidência e direção.

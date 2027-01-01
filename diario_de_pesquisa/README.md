@@ -1438,3 +1438,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa AH.7.595-C15 — axiomas da equivalência de suportes — 01/01/2027](etapa-583cz3ah7-595-c15-axiomas-equivalencia-suportes-2027-01-01.md) — verificação de reflexividade, simetria e transitividade.
 
 - [Etapa AH.7.596-C15 — uniões de intervalos nas classes de suporte — 31/12/2026](etapa-583cz3ah7-596-c15-unioes-intervalos-classes-suporte-2026-12-31.md) — união de intervalos no suporte representativo.
+
+- [Etapa AH.7.597-C15 — invariância afim das classes de intervalos — 31/12/2026](etapa-583cz3ah7-597-c15-invariancia-afim-unioes-intervalos-2026-12-31.md) — permutação de classes sob involução afim.

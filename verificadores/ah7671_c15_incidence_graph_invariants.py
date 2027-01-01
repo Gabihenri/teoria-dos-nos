@@ -50,7 +50,7 @@ for name,planes,vertices in (("transported",Tp,vt),("standard",Sp,vs)):
     vd=Counter(len(adj[("V",x)]) for x in xs)
     graphs[name]=(ps,xs,adj)
     print(name,"plane nodes:",len(ps),"vertex nodes:",len(xs),
-          "incidence edges:",sum(pd.values()))
+          "incidence edges:",sum(k*v for k,v in pd.items()))
     print(name,"plane degree histogram:",dict(sorted(pd.items())))
     print(name,"vertex degree histogram:",dict(sorted(vd.items())))
     print(name,"connected component sizes:",components(adj))

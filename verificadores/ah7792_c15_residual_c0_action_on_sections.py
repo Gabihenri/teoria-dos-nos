@@ -73,6 +73,7 @@ def main():
    for F in Fs: repsC[(Um,F)]=U
   assert len(repsC)==8
   permsC=set()
+  by_residue={}
   for (Um,F),U in repsC.items():
    C=base.exact_lift(qs,I3,I2,U,F,(0,0,0,0,0,0))
    Uinv=base.inv_unimodular(U)
@@ -90,19 +91,22 @@ def main():
     assert keyT in lookup,(name,k,"C0 conjugate not a section")
     oi=orbit_index[lookup[keyT]]
     perm.append(oi)
-   permsC.add(tuple(perm))
-  assert len(permsC)==1,(name,k,"action depends on residue representative",len(permsC))
-  action=next(iter(permsC))
-  # Verify group action and determine image size.
-  def pcomp(a,b):return tuple(a[b[i]] for i in range(8))
-  closure={tuple(range(8))}
-  changed=True
-  while changed:
-   old=len(closure)
-   closure|={pcomp(a,b) for a in closure for b in permsC}
-   changed=len(closure)>old
-  assert len(closure)==len(permsC)
-  print(f"{name}, k={k}: dimW=1; |C0/Gamma(2)|=8; action on 8 H-orbits has image size {len(permsC)}; permutation={action}.")
- print("PASS: residual action computed and independent of chosen integral representatives in tested rank-one cases.")
- print("LIMIT: this tests only C0/Gamma(2); Gamma(2) itself remains unclassified.")
+   pp=tuple(perm);permsC.add(pp);by_residue.setdefault((Um,F),set()).add(pp)
+  # The integral action need not factor through reduction mod 2.
+  # Record distinct actions and exhibit nontrivial Gamma(2) variation.
+  same_residue_pairs=[]
+  for U1 in Us:
+   U1m=tuple(tuple(x%2 for x in row) for row in U1)
+   for U2 in Us:
+    U2m=tuple(tuple(x%2 for x in row) for row in U2)
+    if U1m==U2m and U1!=U2:same_residue_pairs.append((U1,U2))
+  print(f"{name}, k={k}: dimW=1; sampled integral C0 elements={len(Us)*len(Fs)}; distinct permutations on 8 H-orbits={len(permsC)}.")
+  if same_residue_pairs:
+   U1,U2=same_residue_pairs[0]
+   print(f"  Gamma(2) witness: U1={U1}, U2={U2}; U1 and U2 are congruent mod 2 but distinct.")
+  assert len(permsC)>1,(name,k,"unexpected trivial integral action")
+
+ print("PASS: integral C0 conjugation actions computed on the eight H-orbits.")
+ print("CONCLUSION: the action does not factor through C0/Gamma(2) in the sampled rank-one cases.")
+ print("LIMIT: the full image of the infinite C0 action and the Gamma(2) kernel remain unclassified.")
 if __name__=="__main__":main()

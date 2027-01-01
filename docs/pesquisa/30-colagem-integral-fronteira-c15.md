@@ -2271,3 +2271,31 @@ Resultado para M1–M3; não identifica a colagem original C15 nem resolve
 
 Verificador: `verificadores/ah7740_c15_maximal_abelian_conjugacy_orbits.py`.
 Diário: `diario_de_pesquisa/etapa-583cz3ah7-740-c15-orbitas-conjugacao-maximais-abelianos-2027-01-01.md`.
+
+
+
+### 30.247 — AH.7.741-C15: normalizadores e estabilizadores
+
+Para \(B_v=C_{Q_k}(t_vg)\), defina
+\[
+W_k=\{w\in\Lambda:(H-I)w\in L_k\}.
+\]
+Como \((H-I)^2=-2(H-I)\), equivale a
+\((H-I)w\in2^{k-1}D\). Segue
+\[
+[\Lambda:W_k]=2^{2k-2},\qquad [W_k:L_k]=4,
+\]
+e
+\[
+N_{Q_k}(B_v)=
+(W_k/N)\sqcup((v+W_k)g/N).
+\]
+O quociente \(N_{Q_k}(B_v)/B_v\) identifica-se com
+\(W_k/L_k\cong C_2\times C_2\). O índice do normalizador em
+\(Q_k\) é \(2^{2k-2}\), exatamente o tamanho da órbita da AH.740.
+Para k=1, \(W_1=\Lambda\) e \(B_v\) é normal; para k≥2,
+\(W_k\) é próprio e \(B_v\) não é normal. Resultado nos modelos
+M1–M3; não identifica a colagem original C15 nem resolve \(Wh(C_{15})\).
+
+Verificador: `verificadores/ah7741_c15_maximal_abelian_normalizers.py`.
+Diário: `diario_de_pesquisa/etapa-583cz3ah7-741-c15-normalizadores-maximais-abelianos-2027-01-01.md`.

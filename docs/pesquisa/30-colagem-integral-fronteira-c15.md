@@ -2124,3 +2124,27 @@ CI dedicada a confirmar. O verificador testa os fatores de Smith para
 \(2^k\). Escopo: apenas M1–M3; não identifica a colagem C15 nem resolve
 \(Wh(C_{15})\). Verificador: `verificadores/ah7734_c15_nilpotent_quotient_layers.py`.
 Diário: `diario_de_pesquisa/etapa-583cz3ah7-734-c15-quocientes-nilpotentes-camadas-2027-01-01.md`.
+
+
+
+### 30.241 — AH.7.735-C15: centros dos quocientes nilpotentes
+
+Para \(Q_k=\Gamma/(2^kD)\), um representante de translação \(t_v\)
+é central se, e somente se, \((H-I)v\in2^kD\). A pré-imagem
+\(L_k=\{v\in\Lambda:(H-I)v\in2^kD\}\) é gerada pelo reticulado
+central e pelas coordenadas ativas divisíveis por \(2^k\). A inclusão
+\(2^kD\hookrightarrow L_k\), na base adaptada, tem fatores de Smith
+\((2,2)\) em M1, M2 e M3. Logo,
+\[
+Z(Q_k)=L_k/(2^kD)\cong\mathbb Z^2\oplus C_2\oplus C_2
+\quad(k\ge1).
+\]
+Nenhuma classe com componente de holonomia é central, pois isso exigiria
+\(D\subseteq2^kD\), o que é falso. O centro dos quocientes, portanto,
+tem o mesmo tipo abstrato nos três modelos.
+
+CI dedicada a confirmar. O verificador testa \(1\le k\le8\); a
+fórmula geral segue da inclusão em base adaptada. Escopo: somente M1–M3;
+não identifica a colagem original C15 nem resolve \(Wh(C_{15})\).
+Verificador: `verificadores/ah7735_c15_nilpotent_quotient_centers.py`.
+Diário: `diario_de_pesquisa/etapa-583cz3ah7-735-c15-centros-quocientes-nilpotentes-2027-01-01.md`.

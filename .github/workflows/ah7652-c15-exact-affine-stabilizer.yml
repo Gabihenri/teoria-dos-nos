@@ -1,0 +1,17 @@
+name: Verify AH.7.652 exact affine stabilizer of common vertices
+on:
+  push:
+    paths:
+      - "verificadores/ah7652_c15_exact_affine_stabilizer.py"
+      - ".github/workflows/ah7652-c15-exact-affine-stabilizer.yml"
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Exhaust exact affine stabilizer search
+        run: python verificadores/ah7652_c15_exact_affine_stabilizer.py

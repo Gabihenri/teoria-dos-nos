@@ -1221,7 +1221,7 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 
 - [Etapa AH.7.470-C15 — grupos abelianos de cohomologia integral — 31/12/2026](etapa-583cz3ah7-470-c15-additive-cohomology-2026-12-31.md) — determina os grupos \(H^0\) a \(H^4\) dos três modelos, com extensões aditivas cindidas; produtos cup integrais continuam em aberto.
 
-- [Etapa AH.7.471-C15 — produto cup dos geradores livres de \(H^1\) — 31/12/2026](etapa-583cz3ah7-471-c15-cup-h1-h1-2026-12-31.md) — projeção do produto em \(E_\infty^{0,2}\) calculada por Smith/Hermite; componente torsional e quadrados ainda abertos.
+- [Etapa AH.7.471-C15 — produto cup dos geradores livres de \(H^1\) — 31/12/2026](etapa-583cz3ah7-471-c15-cup-h1-h1-2026-12-31.md) — projeção em \(E_\infty^{0,2}\) corrigida em AH.568 para a imagem integral da norma; coordenadas \((1,6),(-2,6),(2,-6)\).
 
 - [Etapa AH.7.472-C15 — anulação dos quadrados de classes de grau um — 31/12/2026](etapa-583cz3ah7-472-c15-h1-squares-zero-2026-12-31.md) — prova \(x^2=0\) para toda classe integral de grau um nos três modelos.
 

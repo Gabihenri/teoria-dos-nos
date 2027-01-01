@@ -2774,19 +2774,6 @@ e não decide a cisão da extensão integral.
 Diário: `diario_de_pesquisa/etapa-583cz3ah7-763-c15-nucleo-acao-residual-v4-2027-01-01.md`.
 CI: run `53127275346` concluído com sucesso (job `verify` e etapa `Verify residual conjugation action`).
 
-### 30.269 — AH.7.764-C15: órbitas do módulo residual
-
-A representação residual de \(S_3\) sobre o grupo elementar
-\(R=C_0/\Gamma(2)\) de ordem oito é examinada por suas órbitas
-e pontos fixos comuns. O verificador calcula esses dados a partir
-das permutações induzidas por conjugação. A identificação de uma
-decomposição como módulo sobre \(\mathbb F_2[S_3]\) requer, além
-das órbitas, a verificação das subestruturas lineares; não será
-inferida apenas de tamanhos de órbita.
-
-Diário: `diario_de_pesquisa/etapa-583cz3ah7-764-c15-orbitas-modulo-residual-s3-2027-01-01.md`.
-CI: pendente.
-
 ### 30.269 — AH.7.764-C15: decomposição do módulo residual
 
 Nos casos não triviais, a ação de \(S_3\) sobre
@@ -2817,3 +2804,23 @@ invariantes adicionais.
 
 Diário: `diario_de_pesquisa/etapa-583cz3ah7-765-c15-reticulado-submodulos-residuais-2027-01-01.md`.
 CI: run `53127794025` concluído com sucesso (job `verify` e etapa `Verify residual module decomposition`).
+
+### 30.271 — AH.7.766-C15: centralizador da ação residual
+
+Para \(R\cong\mathbf1\oplus V_{nat}\), com a ação natural de
+\(S_3\cong GL(2,\mathbb F_2)\) no segundo fator,
+\[
+\operatorname{End}_{S_3}(R)\cong\mathbb F_2\times\mathbb F_2,
+\qquad C_{GL(R)}(S_3)=\{I\}.
+\]
+Os termos cruzados desaparecem porque o módulo natural não tem
+vetores nem funcionais invariantes não nulos; o centralizador de
+GL(2,2) em M2(F2) é escalar. Como F2 tem apenas uma unidade, o
+centralizador em GL(R) é trivial.
+
+O verificador enumera os 168 automorfismos aditivos de R e testa
+diretamente o centralizador da imagem residual. O resultado se refere
+apenas ao quociente finito R, não à ação sobre Γ(2) ou C0.
+
+Diário: `diario_de_pesquisa/etapa-583cz3ah7-766-c15-centralizador-acao-residual-2027-01-01.md`.
+CI: pendente.

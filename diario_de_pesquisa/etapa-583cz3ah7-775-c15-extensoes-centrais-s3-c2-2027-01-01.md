@@ -1,7 +1,7 @@
 # AH.7.775-C15 — extensões centrais de S3 por C2
 
 **Data:** 2027-01-01  
-**Estado:** verificador criado; CI pendente.
+**Estado:** homologada por CI dedicada (run `53129788297`; job `verify`, etapa `Verify central extensions of S3 by C2`, sucesso).
 
 Da AH.774, a contribuição cohomológica do módulo residual completo
 vem apenas da reta trivial. Em particular,

@@ -1912,3 +1912,7 @@ A classificação conjunta (máximo de carga de aresta, máximo de carga de vér
 ### 30.227 — AH.7.721-C15: órbitas e estabilizadores das árvores com maximizadores
 
 A involução atua nas 15 árvores geradoras com nove órbitas: três unitárias e seis de tamanho dois. Assim, três árvores têm estabilizador de ordem 2 e doze têm estabilizador trivial. As assinaturas (tamanho da órbita, carga máxima de aresta, carga máxima de vértice, número de arestas máximas, número de vértices máximos, incidências máximas) ocorrem com multiplicidades: (1,8,8,2,1,2):2; (1,9,7,1,2,2):1; (2,8,8,2,1,2):2; (2,9,6,1,2,2):4. CI 53117678410 aprovada.
+
+### 30.228 — AH.7.722-C15: subgrafo das arestas de carga máxima
+
+O subgrafo formado pelas arestas de carga geodésica máxima tem duas formas nas 15 árvores: uma aresta isolada (2 vértices, 1 aresta, graus (1,1)) em nove árvores; ou um caminho de comprimento 2 (3 vértices, 2 arestas, graus (1,1,2)) em seis. Ambos são conexos e acíclicos. No primeiro caso, os dois extremos são vértices maximizadores; no segundo, o vértice central é o único maximizador. A soma das incidências máximas é sempre 2. CI 53117893364 aprovada.

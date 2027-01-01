@@ -286,3 +286,5 @@
 - [Etapa AH.7.601-C15 — independência da ordem de enumeração das classes de suporte — 01/01/2027](diario_de_pesquisa/etapa-583cz3ah7-601-c15-independencia-ordem-classes-suporte-2027-01-01.md) — comparação de partições sob quatro ordens determinísticas.
 
 - [Etapa AH.7.602-C15 — independência da escolha do representante de suporte — 01/01/2027](diario_de_pesquisa/etapa-583cz3ah7-602-c15-independencia-representante-suporte-2027-01-01.md) — comparação racional das uniões para todas as âncoras da classe.
+
+- [Etapa AH.7.603-C15 — invariância sob translações inteiras dos levantamentos — 01/01/2027](diario_de_pesquisa/etapa-583cz3ah7-603-c15-invariancia-translacoes-levantamento-2027-01-01.md) — independência da união normalizada sob mudanças de levantamento.

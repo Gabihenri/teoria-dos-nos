@@ -6,7 +6,7 @@ from collections import Counter
 from pathlib import Path
 spec=importlib.util.spec_from_file_location("audit544",Path("verificadores/ah7544_c15_stabilizer_subgroups.py"))
 audit544=importlib.util.module_from_spec(spec);spec.loader.exec_module(audit544)
-base=audit544.base
+audit=audit544.audit\nbase=audit544.base
 KERNELS=audit544.KERNELS
 RESIDUES=audit544.RESIDUES
 
@@ -25,7 +25,7 @@ def accepted_residues(H,a,p,B):
     for m,n in RESIDUES:
         v=tuple(m*B[0][i]+n*B[1][i] for i in range(4))
         if not central(v,c):continue
-        z=base.mul((v,0),base.phi((v,0),H,b,c),c)
+        z=audit.mul((v,0),audit.phi((v,0),H,b,c),c)
         assert z[0]==(0,0,0,0)
         if z[1]==0:out.add((m,n))
     return out
@@ -37,7 +37,7 @@ def main():
         H,a=d["H"],d["a"];B=KERNELS[name]
         model_count=0
         for p in product((0,1),repeat=11):
-            if not base.valid(H,a,p):continue
+            if not audit.valid(H,a,p):continue
             S=accepted_residues(H,a,p,B)
             model_count+=1;total+=1
             patterns[(name,tuple(sorted(S)))]+=1

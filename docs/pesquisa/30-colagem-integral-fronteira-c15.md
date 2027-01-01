@@ -3448,3 +3448,35 @@ nem resolve a identificação do objeto topológico original C15
 com M1–M3. Wh(C15) permanece em aberto.
 
 Diário: diario_de_pesquisa/etapa-583cz3ah7-794-c15-orbitas-v4-classes-secoes-2027-01-01.md.
+
+### 30.300 — AH.7.795-C15: ação de todo Aut(N) nas duas classes
+
+A AH.794 encontrou duas classes de seções sob conjugação pelo
+núcleo K=H×C0. Nesta etapa foi calculada a ação do quociente
+G=Aut(N)/K≅S4 sobre essas duas classes.
+
+Para g∈G e um levantamento a_g∈Aut(N), a seção é transformada por
+\[
+s^{a_g}(h)=a_g\,s(g^{-1}hg)\,a_g^{-1}.
+\]
+A pré-composição pela conjugação interna é essencial: ela
+mantém a projeção da seção transformada igual à identidade em G.
+
+Para cada um dos 24 elementos de G, um levantamento integral
+explícito foi construído. Em todos os 21 casos (M1, k=1,…,8;
+M2/M3, k=2,…,8), as duas classes sob K permaneceram
+individualmente fixas. Portanto, a ação de Aut(N) no conjunto
+das duas classes é trivial: elas continuam distintas mesmo
+sob conjugação pelo grupo completo de automorfismos das
+apresentações auxiliares.
+
+CI: run 53138208326 concluído com sucesso (job verify,
+etapa Verify full Aut action on two K-orbits).
+
+**Escopo:** cobre somente os casos G≅S4 enumerados. M2/M3,
+k=1, com G≅D8, não foram incluídos e exigem análise própria.
+O resultado não identifica as apresentações auxiliares com a
+colagem topológica original C15, nem resolve Wh(C15) ou a
+cisão da extensão topológica original.
+
+Diário: diario_de_pesquisa/etapa-583cz3ah7-795-c15-acao-aut-completo-classes-secoes-2027-01-01.md.

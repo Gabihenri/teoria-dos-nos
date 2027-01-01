@@ -1,0 +1,24 @@
+name: Verify AH.7.831 TN-V-008 marked-boundary PL map
+on:
+  push:
+    branches: [main]
+    paths:
+      - "diagramas/reidemeister-III.svg"
+      - "verificadores/tn_v_008_marked_boundary_pl_map.py"
+      - "diario_de_pesquisa/etapa-583cz3ah7-831-tn-v-008-correspondencia-pl-fronteira-marcada-2027-01-01.md"
+      - ".github/workflows/tn-v-008-marked-boundary-pl.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Compile exact verifier
+        run: python -m py_compile verificadores/tn_v_008_marked_boundary_pl_map.py
+      - name: Verify cyclic order and PL fan homeomorphism
+        run: python verificadores/tn_v_008_marked_boundary_pl_map.py

@@ -1556,3 +1556,8 @@ Cruza-se cada germe tangente com as normais dos hiperplanos ativos que o anulam.
 ## 30.157. Alinhamento por translações inteiras (AH.7.590-C15)
 
 Pares de germes opostos na mesma classe toroidal são alinhados por diferenças em \(\mathbb Z^4\). Isso estabelece compatibilidade local de pontos-base no recobrimento, mas não prova adjacência dos intervalos nem maximalidade de arestas. CI pendente.
+
+
+## 30.158. Auditoria dos intervalos após alinhamento (AH.7.591-C15)
+
+Após alinhar por translação inteira dois germes opostos, os intervalos unilaterais têm parâmetros racionais positivos e interiores disjuntos localmente. Pares na mesma direção são registrados como possíveis sobreposições. Isso não demonstra maximalidade global nem estrutura CW completa. CI pendente.

@@ -422,3 +422,8 @@ A CI `53196742957` foi aprovada. Com os seis extremos fixos e a família PL cont
 **Conclusão delimitada:** foi obtida uma isotopia ambiente para a candidata PL específica levantada com alturas constantes \(2,1,0\). Isso fecha a lacuna de altura e de colisão espacial dessa candidata TN-V-008. Não se deve generalizar a conclusão a outras realizações do diagrama sem construir a correspondência pertinente. O argumento do Capítulo 33 e a realização gráfica do Capítulo 34 continuam identificados apenas na medida em que suas hipóteses e mapas são explicitamente conectados.
 
 Verificador: `verificadores/tn_v_008_spatial_lift_embedding.py`. CI `53196742957` aprovada.
+
+
+**Resultado CI AH.7.860:** execução `53197323811` concluída com sucesso. Nos painéis Before e After, os três cruzamentos rotulados AB, AC e BC têm sistemas locais de rotação cíclica compatíveis com os do modelo normal-form do Capítulo 33, por comparação exata das quatro semirretas incidentes. A comparação preserva a orientação do plano (admite apenas rotação cíclica, não reversão). Isso confirma a equivalência combinatória local das vizinhanças de cruzamento, em complemento à ordem dos cruzamentos e aos dados over/under certificados em AH.859.
+
+**Limite:** a verificação local não constrói um homeomorfismo PL global do disco que identifique simultaneamente os seis caminhos, nem uma isotopia relativa à fronteira. Portanto, a correspondência geométrica global entre o SVG e a forma normal continua pendente.

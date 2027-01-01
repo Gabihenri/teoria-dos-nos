@@ -549,7 +549,7 @@
 
 - **AH.7.745-C15** — auditoria e consolidação das correções AH.738–739: normalidade apenas em k=1, quociente generalized dihedral e quatro órbitas dos B_v. CI dedicada pendente.
 
-- **AH.7.746-C15** — forma de comutadores \(\beta:F_2^3\times F_2^3\to F_2^2\), sobrejetiva e com radical zero; dados de quadrados dos levantamentos ainda necessários. CI pendente.
+- **AH.7.746-C15** — forma de comutadores \(\beta:F_2^3\times F_2^3\to F_2^2\), sobrejetiva e com radical zero; dados de quadrados dos levantamentos ainda necessários. CI `53131956988` homologada.
 - **AH.7.747-C15** — auditoria dos quadrados dos levantamentos: tipo de \(N_v/Z(N_v)\) e forma de comutadores permanecem provisórios até cálculo integral explícito. CI pendente.
 - **AH.7.748-C15** — prova de expoente dois: `N_v/Z(N_v) ≅ C2³`, fechando a lacuna AH.747. CI `53124873543` aprovada.
 - **AH.7.749-C15** — grupo de isometrias de β: `AGL(2,2) ≅ S4`, ordem 24; levantamento a `Aut(N_v)` ainda aberto. CI pendente.

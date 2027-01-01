@@ -1684,3 +1684,10 @@ A AH.7.675 recalcula os grafos de interseção por pares dos hiperplanos distint
 Com as faces verdadeiras do cubo, o grafo transportado tem 48 nós e 30 arestas, com uma componente de 10 nós e 38 isolados; o padrão tem 31 nós e 156 arestas, com uma componente de 23 nós e 8 isolados. Ambos têm um bloco biconexo na componente não trivial, sem articulações ou pontes. Cada grafo tem 384 imagens geométricas distintas e estabilizador trivial. A reprodução da fronteira herdada, com a contagem de arestas corrigida, produz 48/27 e 28/110 nós/arestas; esses dados são apenas históricos e não substituem a definição geométrica correta.
 
 Os invariantes são dos grafos finitos de interseção no cubo adaptado. Não provam equivalência ou não-equivalência topológica global e não determinam a classe de Whitehead pertinente a C15. Ver [registro AH.7.675-C15](../diario_de_pesquisa/etapa-583cz3ah7-675-c15-invariantes-grafo-adjacencia-isometrias-2027-01-01.md).
+
+
+## 30.182. Auditoria independente por determinantes de Cramer (AH.7.676-C15)
+
+A AH.7.676 reconstrói os grafos de adjacência da seção 30.181 com um solucionador independente baseado na regra de Cramer e aritmética racional exata. A CI [53094927376](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/53094927376) foi aprovada. Foram reproduzidos os 48 nós/30 arestas da família transportada e os 31 nós/156 arestas da padrão, assim como os histogramas de graus completos e as multiplicidades dos testemunhos de interseção. A auditoria também reproduziu os 126 e 155 vértices de posto quatro e os 67 vértices comuns após deduplicação geométrica.
+
+A primeira execução do novo verificador revelou uma conversão incorreta do lado direito duplicado dos hiperplanos; após a correção, a execução passou. Isso reforça a reprodutibilidade dos invariantes finitos da AH.675, sem ampliar seu alcance matemático. Os resultados não implicam equivalência ou não-equivalência topológica global e não resolvem a classe pertinente de torção de Whitehead em C15. Ver [registro AH.7.676-C15](../diario_de_pesquisa/etapa-583cz3ah7-676-c15-auditoria-independente-cramer-2027-01-01.md).

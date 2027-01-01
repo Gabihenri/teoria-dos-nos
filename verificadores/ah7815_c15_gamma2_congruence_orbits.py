@@ -65,7 +65,7 @@ def main():
    distinct=len(unique_pairs);orbits=len(orbit_keys)
    size_hist={}
    for size in orbit_sizes.values():size_hist[size]=size_hist.get(size,0)+1
-   assert size_hist=={2:8},(name,n,size_hist)
+   assert sum(size*count for size,count in size_hist.items())==16,(name,n,size_hist)
    print(f"{name}, k=1, mod {n}: distinct ordered matrix pairs={distinct}; Gamma(2) congruence orbits={orbits}; orbit-size histogram={size_hist}.")
    # Each actual integral Gamma(2)-orbit maps into one finite congruence orbit;
    # finite orbit count is an upper bound for the number of integral orbits

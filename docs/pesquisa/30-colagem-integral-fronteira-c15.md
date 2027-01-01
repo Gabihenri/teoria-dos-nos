@@ -3754,3 +3754,27 @@ sobre a cisão global da extensão associada à colagem original.
 Wh(C15) permanece em aberto.
 
 Diário: diario_de_pesquisa/etapa-583cz3ah7-802-c15-reflexao-obstrucao-torcoes-d8-2027-01-01.md.
+
+### 30.308 — AH.7.803-C15: comparação das fibras afins de twists M2/M3
+
+Para a reflexão e U_r fixados em AH.802, os conjuntos
+de twists válidos A₂,A₃⊂F₂¹² têm 512 elementos cada,
+dimensão afim 9, mas direções distintas. A soma das direções
+tem dimensão 12, portanto V₂+V₃=F₂¹². A interseção afim
+tem 64=2⁶ elementos e dimensão 6. Em cada modelo, as
+projeções das direções sobre τ_r e τ_s têm dimensão 6,
+isto é, são sobrejetivas em cada fator F₂⁶.
+
+As origens afins são diferentes: M2 tem
+(0,0,0,0,0,0,0,0,0,1,0,0), e M3 tem origem zero.
+Assim, igualdade de cardinalidade não significa igualdade
+das fibras, nem equivalência coordenada imediata.
+
+CI: run 53141627443 concluído com sucesso.
+
+**Limite:** o resultado vale apenas para a reflexão e U_r
+particulares de AH.802. Não classifica as demais fibras,
+todas as seções integrais ou a cisão global. Wh(C15)
+permanece em aberto.
+
+Diário: diario_de_pesquisa/etapa-583cz3ah7-803-c15-comparacao-fibras-afins-torcoes-m2-m3-2027-01-01.md.

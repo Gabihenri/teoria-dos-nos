@@ -43,6 +43,7 @@
 - [Auditoria da tradução inglesa do capítulo 4](ch04-translation-audit.md)
 - [Auditoria matemática dos movimentos I–III](reidemeister-math-audit.md)
 - [Verificação exata do Reidemeister II](../../diario_de_pesquisa/etapa-editorial-livro-volume-I-009-verificacao-exata-reidemeister-II-2027-01-01.md)
+- [Auditoria geométrica vinculada aos SVGs](../../diario_de_pesquisa/etapa-editorial-livro-volume-I-010-auditoria-geometrica-vinculada-svg-2027-01-01.md)
 - [Exportações de produção PDF/EPS](production-exports.md)
 - Figuras vetoriais de trabalho dos movimentos I, II e III: diagramas/reidemeister-I.svg (TN-V-006), diagramas/reidemeister-II.svg (TN-V-007; correção visual homologada por CI e Pages (inspeção visual externa pendente)) e diagramas/reidemeister-III.svg (TN-V-008; correção das pontas de seta homologada por CI 53167613237 e Pages 53167613462). Os PDFs/EPS de produção foram exportados no artefato 53168250141. A auditoria geométrica preliminar está registrada; nenhuma figura está liberada sem revisão independente. — terminologia, escopo e pendências matemáticas; ainda não liberada como amostra.
 - Tradução de trabalho do capítulo 4: manuscrito/en/ch04-reidemeister-moves-draft.md (não final; requer revisão).

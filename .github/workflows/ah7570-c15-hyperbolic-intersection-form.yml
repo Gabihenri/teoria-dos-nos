@@ -1,0 +1,23 @@
+name: Verify AH.7.570-C15 hyperbolic free intersection form
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'verificadores/ah7570_c15_hyperbolic_intersection_form.py'
+      - 'verificadores/ah7505_c15_intersection_form_constraints.py'
+      - 'verificadores/ah7506_c15_spin_lifts.py'
+      - '.github/workflows/ah7570-c15-hyperbolic-intersection-form.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  hyperbolic-intersection-form:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Verify even unimodular rank-two form and basis change
+        run: python verificadores/ah7570_c15_hyperbolic_intersection_form.py

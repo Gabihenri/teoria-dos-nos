@@ -1884,3 +1884,7 @@ Nas 15 árvores geradoras, o raio é 2 em sete árvores e 3 em oito. Os perfis n
 ### 30.220 — AH.7.714-C15: unicidade dos caminhos geodésicos
 
 Nas 15 árvores geradoras, cada um dos 15 pares de vértices tem exatamente um caminho geodésico. Assim, as 225 observações par-árvore têm contagem 1; o perfil de cada árvore é (1:15). O resultado decorre da propriedade de unicidade do caminho simples em árvores e foi verificado computacionalmente, incluindo a equivariância sob a involução. CI 53115648792 aprovada.
+
+### 30.221 — AH.7.715-C15: carga geodésica das arestas
+
+Nas 75 observações aresta-árvore, a carga geodésica (produto dos tamanhos das duas componentes após remover a aresta) vale 5 em 38 casos, 8 em 28 e 9 em 9. A soma é 495, coincidente com a soma dos índices de Wiener e das 225 distâncias de AH.709. Os perfis por aresta foram verificados e respeitam a involução. CI 53116008437 aprovada.

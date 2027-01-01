@@ -1,7 +1,7 @@
 # AH.7.621-C15 — certificados exatos de incidência das componentes finitas
 
 **Data:** 01/01/2027  
-**Estado:** implementação registrada; CI pendente.
+**Estado:** homologada computacionalmente, CI 53073636554 (success), no escopo finito declarado.
 
 ## Pergunta
 

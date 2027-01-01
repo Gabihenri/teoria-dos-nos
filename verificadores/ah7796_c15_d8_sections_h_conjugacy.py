@@ -23,11 +23,83 @@ def order(x):
  return next(n for n in range(1,9) if power(x,n)==ID)
 def key(F):return tuple(F(x) for x in base.GEN)
 def compose(F,G):return base.compose(F,G)
+def det_int4(A):
+ from itertools import permutations
+ total=0
+ for p in permutations(range(4)):
+  inv=sum(p[i]>p[j] for i in range(4) for j in range(i+1,4))
+  term=(-1)**inv
+  for i in range(4):term*=A[i][p[i]]
+  total+=term
+ return total
+def data_basis(name,k):
+ H,active,a=ah.MODELS[name];m=2**k
+ K=tuple(tuple(H[i][j]-int(i==j) for j in range(4)) for i in range(4))
+ ncols=[]
+ for j in active:
+  col=tuple((m*K[i][j])//(m if i in active else 1) for i in range(4))
+  assert all((m*K[i][j])%(m if i in active else 1)==0 for i in range(4))
+  assert all(x%2==0 for x in col)
+  ncols.append(tuple(x//2 for x in col))
+ S=None
+ from itertools import combinations
+ for i,j in combinations(range(4),2):
+  cols=(ncols[0],ncols[1],tuple(int(r==i) for r in range(4)),tuple(int(r==j) for r in range(4)))
+  cand=tuple(tuple(cols[col][row] for col in range(4)) for row in range(4))
+  if abs(det_int4(cand))==1:S=cand;break
+ assert S is not None
+ aug=[[float(S[i][j]) for j in range(4)]+[float(i==j) for j in range(4)] for i in range(4)]
+ for j in range(4):
+  p=next(i for i in range(j,4) if aug[i][j]);aug[j],aug[p]=aug[p],aug[j]
+  q=aug[j][j];aug[j]=[x/q for x in aug[j]]
+  for i in range(4):
+   if i!=j:
+    q=aug[i][j];aug[i]=[x-q*y for x,y in zip(aug[i],aug[j])]
+ Sinv=tuple(tuple(int(round(x)) for x in row[4:]) for row in aug)
+ qs=[]
+ for q in (tuple(int(i==active[0]) for i in range(4)),tuple(int(i==active[1]) for i in range(4)),tuple(a[i]//(m if i in active else 1) for i in range(4))):
+  qs.append(base.matvec(Sinv,q))
+ return tuple(qs),S,Sinv
+def split_basis_mod2(name,k):
+ H,active,a=ah.MODELS[name];m=2**k
+ K=tuple(tuple(H[i][j]-int(i==j) for j in range(4)) for i in range(4))
+ c=[]
+ for j in active:
+  scaled=tuple((2**(k-1))*K[i][j] for i in range(4))
+  coord=tuple(scaled[i]//(m if i in active else 1) for i in range(4))
+  assert all(scaled[i]%(m if i in active else 1)==0 for i in range(4))
+  c.append(tuple(x%2 for x in coord))
+ S=None
+ from itertools import combinations
+ for i,j in combinations(range(4),2):
+  cols=(c[0],c[1],tuple(int(r==i) for r in range(4)),tuple(int(r==j) for r in range(4)))
+  cand=tuple(tuple(cols[col][row] for col in range(4)) for row in range(4))
+  if ah.det4(cand):S=cand;break
+ assert S is not None
+ return S
+def transform_center_candidate(name,k,B,U,F):
+ _,S790,Sinv790=data_basis(name,k)
+ S751=split_basis_mod2(name,k)
+ P=base.mm(tuple(tuple(x%2 for x in row) for row in Sinv790),S751,2)
+ Pinv=ah.inv(P)
+ C1=tuple(
+  (B[0][0],B[0][1],F[0][0],F[0][1]),
+  (B[1][0],B[1][1],F[1][0],F[1][1]),
+  (0,0,U[0][0],U[0][1]),
+  (0,0,U[1][0],U[1][1])
+ )
+ C2=base.mm(base.mm(P,C1,2),Pinv,2)
+ assert C2[2][0]==C2[2][1]==C2[3][0]==C2[3][1]==0
+ B2=tuple(tuple(C2[i][j] for j in range(2)) for i in range(2))
+ F2=tuple(tuple(C2[i][j+2] for j in range(2)) for i in range(2))
+ U2=tuple(tuple(C2[i+2][j+2] for j in range(2)) for i in range(2))
+ assert abs(base.det2(U2))==1
+ return B2,U2,F2
 def main():
  cases=[("M2",1),("M3",1)]
  taus=list(product(range(2),repeat=6))
  for name,k in cases:
-  qs=base.data(name,k);qmod=ah.split_data(name,k);G=set(ah.liftable(name,k))
+  qs,_,_=data_basis(name,k);qmod=ah.split_data(name,k);G=set(ah.liftable(name,k))
   assert len(G)==8
   pair=None
   for r,s in product(G,repeat=2):
@@ -38,9 +110,10 @@ def main():
   def lifts(g,n):
    A,B=g;out=[]
    for U,F,_ in ext.center_candidates(qmod,A,B):
+    B2,U2,F2=transform_center_candidate(name,k,B,U,F)
     for tau in taus:
      try:
-      L=base.exact_lift(qs,A,B,U,F,tau)
+      L=base.exact_lift(qs,A,B2,U2,F2,tau)
      except AssertionError:
       # A finite mod-2 center candidate need not admit this integral lift.
       continue

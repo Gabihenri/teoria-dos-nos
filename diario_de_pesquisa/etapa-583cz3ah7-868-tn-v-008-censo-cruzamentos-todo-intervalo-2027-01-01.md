@@ -27,3 +27,10 @@ O verificador também confere a transformação ambiente da AH.867, com determin
 **Limite:** a etapa é sobre a família corrigida da forma normal. Não a identifica com a candidata PL do SVG TN-V-008.
 
 Verificador: `verificadores/tn_v_008_all_parameter_crossing_census.py`. Workflow: `.github/workflows/tn-v-008-all-parameter-crossing-census.yml`.
+
+
+## Resultado da CI — 01/01/2027
+
+CI AH.868 `53199919302`: **success**. A verificação simbólica exata confirmou as derivadas positivas, os limites infinitos nos extremos e a unicidade de cada cruzamento AC e BC em todo o intervalo aberto. A ordem é (x_{AC}<x_{BC}<0) para (t<0), e (0<x_{BC}<x_{AC}) para (t>0). Em (t=0), os três cruzamentos coincidem em (x=0), um único ponto triplo da projeção. As diferenças de inclinação são não nulas em cada par, e os níveis espaciais distintos (1,0,-1) mantêm os fios disjuntos em 3D. O cisalhamento relativo à fronteira tem jacobiano 1.
+
+As primeiras execuções expuseram falhas algébricas no código de verificação (normalização de derivadas e diferença de inclinações); foram corrigidas. O resultado acima corresponde à execução final aprovada.

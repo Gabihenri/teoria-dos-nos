@@ -1842,3 +1842,9 @@ Aplicando o Teorema da Árvore de Kirchhoff ao grafo quociente AH.702, o determi
 ### 30.211 — AH.7.705-C15: órbitas de árvores geradoras
 
 As 15 árvores geradoras do quociente foram enumeradas e submetidas à ação do grupo de automorfismos de ordem 2 de AH.703. A simetria fixa exatamente 3 árvores e permuta as outras 12 em 6 pares. Portanto, existem 9 órbitas no total, com tamanhos 1,1,1,2,2,2,2,2,2. Burnside confirma (15+3)/2=9. CI 53111589944 aprovada. Resultado combinatório finito.
+
+
+
+### 30.212 — AH.7.706-C15: participação das arestas em árvores geradoras
+
+Na enumeração das 15 árvores geradoras do quociente, as 75 incidências totais distribuem-se assim: C0-S2 aparece em 9 árvores; cada uma das outras seis arestas aparece em 11. Os valores são preservados pela simetria de AH.703. CI 53111673253 aprovada. Trata-se de estatística combinatória do quociente finito.

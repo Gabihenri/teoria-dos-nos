@@ -190,3 +190,12 @@ A AH.870 reúne em um único verificador os dados exatos de ordem dos cruzamento
 A CI AH.870 (`53200482435`) passou. O verificador reexecuta as comparações exatas do SVG transportado ao disco comum com a forma normal corrigida, em vez de apenas copiar os resultados das etapas anteriores.
 
 **Escopo:** assinatura combinatória orientada dos diagramas extremos. Não afirma homeomorfismo planar que preserve os cruzamentos rotulados, nem conjugação ambiente ponto a ponto. A isotopia ambiente relativa aos seis extremos da candidata PL explícita continua sendo o resultado independente da AH.858.
+
+
+## 33.16. AH.871 — equivalências PL individuais dos três fios
+
+A AH.871 constrói uma correspondência PL explícita entre cada fio poligonal transportado do SVG e o fio correspondente da forma normal corrigida. Em cada componente, são preservados quatro marcos ordenados: extremo inicial, dois cruzamentos rotulados e extremo final. Os parâmetros de origem são calculados exatamente a partir das interseções de segmentos; os marcos-alvo são os quatro vértices da poligonal correspondente.
+
+A aplicação entre intervalos é linear em cada um dos três subintervalos. CI AH.871 (`53200695244`) verificou que todas as inclinações são estritamente positivas nos seis casos (três fios em cada um dos dois painéis). Assim, cada componente admite um homeomorfismo PL crescente que preserva orientação, extremos e cruzamentos rotulados.
+
+**Limite:** as aplicações são construídas componente a componente. Não foi demonstrado que se estendam conjuntamente a um único homeomorfismo ambiente da 3-bola ou que sejam compatíveis com uma triangulação ambiente comum. Não se conclui conjugação ambiente global.

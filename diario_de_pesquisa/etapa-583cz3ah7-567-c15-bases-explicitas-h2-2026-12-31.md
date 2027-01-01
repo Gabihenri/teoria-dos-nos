@@ -36,7 +36,7 @@ O quociente tem dimensões 6, 4 e 4, respectivamente. Pela AH.566, essas dimens�
 
 Uma escolha conveniente de complemento ao subespaço de gauge fornece:
 
-- **M1:** \([b_3],[b_1],[b_0],[c_{13}],[c_{02}],[c_{01}]\).
+- **M1:** \([b_3],[b_1],[b_0],[c_{13}],[c_{03}],[c_{01}]\).
 - **M2:** \([b_3],[c_{03}],[c_{02}+b_2],[c_{01}+b_2]\).
 - **M3:** \([b_3],[c_{03}],[c_{02}+c_{23}+b_2],[c_{01}+c_{13}+b_2]\).
 

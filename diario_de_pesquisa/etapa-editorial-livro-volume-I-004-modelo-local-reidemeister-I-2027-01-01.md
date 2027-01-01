@@ -49,3 +49,11 @@ A frente AH continua independente, com próxima etapa AH.830. A colagem C15 e Wh
 - A abertura direta da página pública do inventário visual por navegador externo retornou erro interno de acesso. Portanto, não declaro inspeção visual independente da página; a evidência disponível é o workflow de publicação concluído com sucesso.
 
 A CI confirma a integridade estrutural do dossiê e a presença da figura. Não certifica a correção topológica de TN-V-006.
+
+## 8. Auditoria da conectividade do diagrama
+
+Durante a revisão do próprio SVG, foi detectado e corrigido um defeito importante da primeira versão: ela desenhava um arco horizontal atravessando uma volta fechada, o que, com a conexão representada, poderia ser interpretado como duas componentes, e não como uma única curva com um ponto duplo. A versão atual usa um único caminho imerso, com duas visitas transversais ao ponto de cruzamento e pareamento de ramos que mantém a curva como uma única componente. A interrupção branca está no segundo ramo, e o primeiro ramo é redesenhado como sobrepassante.
+
+O verificador agora exige que a descrição SVG identifique uma única curva imersa e um ponto duplo transversal. Isso é uma checagem estrutural da declaração do desenho, não uma prova de que a parametrização gráfica é um modelo topológico correto. A revisão matemática independente continua obrigatória.
+
+A ponta de seta que aparecia indevidamente no ramo sobrepassante também foi removida; a seta de transformação entre os painéis permanece.

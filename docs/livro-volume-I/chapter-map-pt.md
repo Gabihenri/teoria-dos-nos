@@ -63,3 +63,10 @@ A auditoria individual, com pendências críticas e critérios de liberação, e
 ## Questão estrutural que exige decisão
 
 O capítulo 2 é um estudo geométrico específico derivado da frente AH. O capítulo 30 é muito extenso e contém material de pesquisa em andamento. A proposta atual mantém os números históricos, mas a organização final pode exigir mover o capítulo 2 para um interlúdio/apêndice e dividir ou condensar o capítulo 30. Nenhuma renumeração será feita sem decisão do autor e sem preservar o histórico.
+
+
+## Atualização editorial — 01/01/2027 (TN-V-008 / capítulos 33–34)
+
+Os capítulos 33 e 34 continuam com arquivos-fonte existentes, mas **não estão liberados para submissão**. A atualização técnica do capítulo 34 incorporou AH.841–843: a CI AH.841 classificou 214 raízes candidatas sem interseção de segmentos finitos; AH.842 não encontrou polinômios de orientação identicamente nulos entre os 394 pares examinados; AH.843 confirmou que o ramo de análise por projeção não teve casos para processar. Esses resultados são relativos à candidata PL e ao inventário atual. Não demonstram isotopia ambiente nem resolvem a questão de alturas.
+
+A redação editorial dos capítulos 33–34 deve, portanto, separar: (i) modelo espacial explícito e argumentos já demonstrados; (ii) certificados computacionais locais e seu escopo; (iii) lacunas ainda abertas. O capítulo 34 não deve apresentar as verificações AH.841–843 como prova completa de Reidemeister III. A correspondência geométrica e a isotopia ambiente continuam pendentes de revisão matemática independente.

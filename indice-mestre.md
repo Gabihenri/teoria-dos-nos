@@ -500,3 +500,6 @@
 
 
 - **AH.7.733-C15** — série central inferior dos modelos M1–M3: \(\gamma_n=2^{n-2}D\) para \(n\ge2\), com fatores sucessivos \(C_2\oplus C_2\); grupos metabelianos, não nilpotentes e residualmente nilpotentes. CI dedicada a confirmar. Diário: `diario_de_pesquisa/etapa-583cz3ah7-733-c15-serie-central-inferior-m1-m2-m3-2027-01-01.md`.
+
+
+- **AH.7.734-C15** — quocientes \(Q_k=\Gamma/2^kD\): classe nilpotente exata \(k+1\), camadas centrais sucessivas \(C_2^2\), derivado \(D/2^kD\cong C_{2^k}^2\); torsão de \(\Lambda/2^kD\) distingue M1 de M2/M3. CI dedicada a confirmar. Diário: `diario_de_pesquisa/etapa-583cz3ah7-734-c15-quocientes-nilpotentes-camadas-2027-01-01.md`.

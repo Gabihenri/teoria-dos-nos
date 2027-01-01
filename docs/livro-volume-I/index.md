@@ -63,3 +63,6 @@ A pesquisa AH permanece em frente científica independente. Em particular, a ide
 - DOI: [Crossref — content registration](https://www.crossref.org/services/content-registration/).
 
 **Registro:** etapa editorial inicial homologada por CI 53157504247 (job 164610335983). O site foi reconstruído e publicado com sucesso pelo Pages run 53157503881; a verificação interna confirmou as páginas e os arquivos gerados. A abertura externa direta da página não pôde ser confirmada por esta interface. A CI valida a consistência documental, não representa revisão científica externa nem aprovação de editora.
+
+- [Legendas bilíngues dos movimentos RI](reidemeister-I-captions-pt-en.md)
+- [Etapa editorial 012 — correção RI e variante espelhada](../../diario_de_pesquisa/etapa-editorial-livro-volume-I-012-correcao-RI-variante-espelhada-legendas-2027-01-01.md)

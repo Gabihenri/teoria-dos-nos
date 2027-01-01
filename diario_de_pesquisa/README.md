@@ -1519,3 +1519,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [AH.7.831 — correspondência PL explícita da fronteira marcada do TN-V-008](etapa-583cz3ah7-831-tn-v-008-correspondencia-pl-fronteira-marcada-2027-01-01.md) — homeomorfia PL entre discos abstratos com seis pontos marcados; sem interpolação das poligonais SVG.
 
 - [AH.7.841 — auditoria de interseção finita nos eventos algébricos](etapa-583cz3ah7-841-tn-v-008-auditoria-eventos-interseccao-finita-2027-01-01.md) — classifica os quatro sinais de orientação e testa interseção própria/contato finito; CI pendente.
+
+- [AH.7.842 — deduplicação de eventos e auditoria de colinearidade persistente](etapa-583cz3ah7-842-tn-v-008-deduplicacao-colinearidade-2027-01-01.md) — agrupamento algébrico por par de segmentos/instante e sinalização de polinômios de orientação identicamente nulos; CI pendente.

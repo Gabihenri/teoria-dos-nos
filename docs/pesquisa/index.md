@@ -175,3 +175,8 @@ A próxima etapa deve explorar uma pergunta matemática distinta e não apenas r
 
 - [AH.7.691-C15 — multiplicidade de incidência do separador](../diario_de_pesquisa/etapa-583cz3ah7-691-c15-multiplicidade-incidencia-separador-2027-01-01.md) — perfil de multiplicidade e interseção tripla certificados.
 - [Capítulo 30, seção 30.197](30-colagem-integral-fronteira-c15.md) — resultados e limites de interpretação.
+
+## Atualização AH.7.692-C15 — grafo bipartido de incidência
+
+- [AH.7.692-C15 — grafo bipartido de incidência](../diario_de_pesquisa/etapa-583cz3ah7-692-c15-grafo-bipartido-incidencia-2027-01-01.md) — conectividade, graus e pontes certificados.
+- [Capítulo 30, seção 30.198](30-colagem-integral-fronteira-c15.md) — resultados e limites.

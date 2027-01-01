@@ -1,7 +1,7 @@
 # AH.7.764-C15 — decomposição do módulo residual
 
 **Data:** 2027-01-01  
-**Estado:** homologada por CI dedicada corrigida (run `53127696699`; job `verify` e etapa `Verify residual module decomposition` concluídos com sucesso). A primeira auditoria reforçada falhou por codificar incorretamente a permutação restrita; a representação por posições foi corrigida.
+**Estado:** homologada por CI dedicada corrigida (run `53127696699`; job `verify` e etapa `Verify residual module decomposition` concluídos com sucesso). A primeira auditoria reforçada falhou por codificar incorretamente a permutação restrita; a representação por posições foi corrigida. A CI posterior `53127696699` homologou a decomposição.
 
 Nos casos em que \(R=C_0/\Gamma(2)\cong (\mathbb F_2)^3\), a ação
 de \(S_3\) tem quatro órbitas de tamanhos \(1,1,3,3\), e o

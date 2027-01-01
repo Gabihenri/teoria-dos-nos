@@ -82,7 +82,9 @@ def main():
     source_coords=(coord(p,d),coord(q,d))
     mapped=tuple(sorted((base_coord+c*(x-source_coords[0]) for x in source_coords)))
     # Recompute from both transformed endpoints to catch orientation/translation errors.
-    zq=tuple(z[i]+round(0) for i in range(4))
+    Qaligned=tuple(Qp[i]+z[i] for i in range(4))
+    expected_q=tuple(Q(rp[i])+ (base_coord-coord(rp,D)+c*(source_coords[1]-source_coords[0]))*D[i] for i in range(4))
+    assert Qaligned==expected_q,(name,gi,"second endpoint parameter mismatch")
     mapped_intervals.append(mapped)
    mapped_union=u["merge_intervals"](mapped_intervals)[0]
    target_union=unions[class_map[gi]]

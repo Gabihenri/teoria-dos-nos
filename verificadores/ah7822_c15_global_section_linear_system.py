@@ -55,31 +55,23 @@ def relation(kind,x,y):
 def outputs(kind,x,y):
  rels=[]
  if kind=="D8":
-  rels=[(x,4),(y,2)]
-  # add srsr relation separately
-  for a,n in rels:
+  for a,n in [(x,4),(y,2)]:
    z=(ID3,lambda z:z,lambda u:(0,0,0,0))
    for _ in range(n):z=sec.compose_data(z,a)
-   if z[0]!=ID3:return None
-   for e in E:
-    v=z[2](e)
-    if v!=(0,0,0,0):return None
-   for z0 in Z:
-    if z[1](z0)!=z0:return None
-  z=relation(kind,x,y)
+   rels.append(z)
+  rels.append(relation(kind,x,y))
  else:
   for a,n in [(x,2),(y,3)]:
    z=(ID3,lambda z:z,lambda u:(0,0,0,0))
    for _ in range(n):z=sec.compose_data(z,a)
-   if z[0]!=ID3:return None
-   for e in E:
-    if z[2](e)!=(0,0,0,0):return None
-   for z0 in Z:
-    if z[1](z0)!=z0:return None
-  z=relation(kind,x,y)
- if z[0]!=ID3:return None
- if any(z[1](z0)!=z0 for z0 in Z):return None
- return tuple(bit for e in E for bit in z[2](e))
+   rels.append(z)
+  rels.append(relation(kind,x,y))
+ out=[]
+ for z in rels:
+  if z[0]!=ID3:return None
+  if any(z[1](z0)!=z0 for z0 in Z):return None
+  out.extend(bit for e in E for bit in z[2](e))
+ return tuple(out)
 def solve(rows,rhs,n):
  a=[list(row)+[b] for row,b in zip(rows,rhs)]
  piv=[];r=0

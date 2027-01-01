@@ -28,10 +28,11 @@ jobs:
         run: |
           mkdir -p docs
           cp README.md docs/index.md
+          sed -i 's#](docs/pesquisa/#](pesquisa/#g' docs/index.md
           rsync -a --exclude=".git/" --exclude=".github/" --exclude="site/" --exclude="docs/" --exclude="__pycache__/" --exclude="*.pyc" ./ docs/
       - name: Construir publicação
         run: mkdocs build --clean
-      - name: Verificar atualidade editorial AH.7.674
+      - name: Verificar atualidade editorial AH.7.675
         run: |
           grep -Fq 'AH.7.675-C15' README.md
           grep -Fq 'AH.7.675-C15' indice-mestre.md

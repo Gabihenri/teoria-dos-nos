@@ -796,3 +796,4 @@ Nos casos não triviais, a ação em C₀/Γ(2) tem núcleo V₄ e imagem S₃, 
 - AH.7.823-C15: C₀→C₀/Γ(2) cindida explicitamente e homologada (CI 53151906362); a extensão integral total permanece sem decisão.
 - AH.7.824-C15: CI 53152377342 aprovada. Auditoria da fibra de reflexão D8: 512 pares satisfazem apenas SRSR=1, mas nenhum levantamento nessa fibra satisfaz R⁴=1 ou S²=1; as 512 soluções não são seções D8. AH.802–AH.806 corrigidas quanto ao escopo.
 - AH.7.825-C15: CI 53153103918 aprovada; testemunhas explícitas de seções integrais D8 para M2/M3, k=1. Com AH.790, a extensão integral dos modelos auxiliares M1–M3 cinde em k=1,…,8. A identificação com a colagem C15 e Wh(C15) permanecem em aberto.
+- AH.7.826–827-C15: CI aprovadas. Classificadas as seis classes de reflexão de Γ(2); demonstrado que os blocos de reflexão das AH.802 e AH.825 são conjugados por G=[[-3,-2],[2,1]], apesar da falha da fibra AH.802 com U_r fixo.

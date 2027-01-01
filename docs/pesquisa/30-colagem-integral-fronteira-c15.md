@@ -2254,3 +2254,20 @@ Diário: `diario_de_pesquisa/etapa-583cz3ah7-739-c15-intersecoes-quociente-centr
 
 
 **Errata AH.738–739 (2027-01-01):** a inclusão \(D\subseteq L_k\) vale somente para \(k=1\), pois \((H-I)D=-2D\). Para todo k, a ação induzida de holonomia em \(\Lambda/L_k\cong C_{2^k}^2\) é inversão. Assim, \(Q_k/Z(Q_k)\cong\operatorname{Dih}(C_{2^k}^2)\), que é abeliano apenas em k=1. Os subgrupos \(B_v\) são normais apenas em k=1; para k≥2 não são normais. As fórmulas de maximalidade, contagem \(1+2^{2k}\) e interseções iguais a Z permanecem válidas. Verificadores e diários corrigidos; nova CI pendente.
+
+
+
+### 30.246 — AH.7.740-C15: órbitas de conjugação dos maximais
+
+Sob \(\Lambda/L_k\cong D/2^kD\), a conjugação sobre os parâmetros
+\(v+L_k\) desloca por \(2D/2^kD\), pois
+\((H-I)D=-2D\). Esse subgrupo tem ordem \(2^{2k-2}\) e índice 4.
+Logo os \(2^{2k}\) subgrupos \(B_v\) dividem-se em exatamente
+quatro órbitas de conjugação, cada uma de tamanho \(2^{2k-2}\).
+Para k=1, cada órbita é singleton; para k≥2, cada órbita tem mais
+de um membro. \(A_k\) é normal e forma uma órbita separada singleton.
+Resultado para M1–M3; não identifica a colagem original C15 nem resolve
+\(Wh(C_{15})\).
+
+Verificador: `verificadores/ah7740_c15_maximal_abelian_conjugacy_orbits.py`.
+Diário: `diario_de_pesquisa/etapa-583cz3ah7-740-c15-orbitas-conjugacao-maximais-abelianos-2027-01-01.md`.

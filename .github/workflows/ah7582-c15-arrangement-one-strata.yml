@@ -1,0 +1,20 @@
+name: Verify AH.7.582-C15 exact one-strata
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'verificadores/ah7582_c15_arrangement_one_strata.py'
+      - '.github/workflows/ah7582-c15-arrangement-one-strata.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  strata:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Enumerate exact rational one-strata
+        run: python verificadores/ah7582_c15_arrangement_one_strata.py

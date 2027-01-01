@@ -1,0 +1,21 @@
+name: Verify AH.7.681-C15 domination invariants
+on:
+  push:
+    paths:
+      - "verificadores/ah7681_c15_domination_invariants.py"
+      - "verificadores/ah7676_c15_independent_cramer_adjacency_audit.py"
+      - ".github/workflows/ah7681-c15-domination-invariants.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Compute exact domination invariants
+        run: python verificadores/ah7681_c15_domination_invariants.py

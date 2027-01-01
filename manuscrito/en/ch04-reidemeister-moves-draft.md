@@ -80,7 +80,7 @@ These conditions explain why crossing data cannot be omitted.
 
 The converse is the global part of the Reidemeister theorem. It does not follow from the three local lemmas: one must show that an ambient isotopy can be put in general position with respect to the projection, so that the resulting movie of diagrams passes through only finitely many local events of types I, II, and III.
 
-## Figure plan (not yet approved)\n\nThe repository contains a combined SVG source for Reidemeister moves I–III. It is not yet approved for publication: the type-I states need clearer separation, and the over/under gaps and height ordering in types II and III require a mathematical audit. The final manuscript should use three separately reviewed vector figures, each showing both states and the local move arrow, with English and Portuguese alternative text.\n\n## 8. Comparison Table
+## Figure plan (not yet approved)\n\nA dedicated working vector figure for type I is now available at diagramas/reidemeister-I.svg. It shows the simple arc, the one-crossing curl, the over/under convention, and a reversible local arrow. It is not yet approved: the spatial realization, both curl-sign variants, caption, and alternative text require independent mathematical review. Types II and III still require dedicated figures with complete height data. The combined SVG remains an unapproved overview.\n\n## 8. Comparison Table
 
 | Move | Local configuration | Change in crossing count | Event in a generic movie |
 |---|---|---:|---|

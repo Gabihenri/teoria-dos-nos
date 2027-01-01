@@ -29,15 +29,22 @@
 | Direitos | Textos, diagramas e tabelas do repositório são declarados CC BY 4.0, salvo indicação contrária; requer análise contratual antes de oferecer direitos exclusivos |
 | Submissão | Não enviada a nenhuma editora |
 
-| Auditoria dos capítulos 1–6 | Concluída como diagnóstico editorial; capítulo 4 tem tradução de trabalho EN, ainda não liberada como amostra |\n\n## Documentos desta área
+| Auditoria dos capítulos 1–6 | Concluída como diagnóstico editorial; capítulo 4 tem tradução de trabalho EN, ainda não liberada como amostra |
+
+## Documentos desta área
 
 - [Proposta editorial em inglês](proposal-en.md)
 - [Matriz detalhada dos capítulos 1–43](chapter-map-pt.md)
 - [Checklist editorial e de submissão](submission-checklist.md)
 - [Inventário de recursos visuais](visual-inventory.md)
 - [Padrão de formatação do manuscrito](manuscript-standard.md)
-- [Lacunas e decisões do autor](author-decisions.md)\n- [Auditoria editorial dos capítulos 1–6](audit-capitulos-01-06.md)
-- [Auditoria da tradução inglesa do capítulo 4](ch04-translation-audit.md)\n- Figuras vetoriais de trabalho dos movimentos I, II e III: diagramas/reidemeister-I.svg (TN-V-006), diagramas/reidemeister-II.svg (TN-V-007; correção visual homologada por CI e Pages (inspeção visual externa pendente)) e diagramas/reidemeister-III.svg (TN-V-008). Nenhuma figura está liberada sem revisão matemática independente. — terminologia, escopo e pendências matemáticas; ainda não liberada como amostra.\n- Tradução de trabalho do capítulo 4: manuscrito/en/ch04-reidemeister-moves-draft.md (não final; requer revisão).
+- [Lacunas e decisões do autor](author-decisions.md)
+- [Auditoria editorial dos capítulos 1–6](audit-capitulos-01-06.md)
+- [Auditoria da tradução inglesa do capítulo 4](ch04-translation-audit.md)
+- [Auditoria matemática dos movimentos I–III](reidemeister-math-audit.md)
+- [Exportações de produção PDF/EPS](production-exports.md)
+- Figuras vetoriais de trabalho dos movimentos I, II e III: diagramas/reidemeister-I.svg (TN-V-006), diagramas/reidemeister-II.svg (TN-V-007; correção visual homologada por CI e Pages (inspeção visual externa pendente)) e diagramas/reidemeister-III.svg (TN-V-008; correção das pontas de seta homologada por CI 53167613237 e Pages 53167613462). Os PDFs/EPS de produção foram exportados no artefato 53168250141. A auditoria geométrica preliminar está registrada; nenhuma figura está liberada sem revisão independente. — terminologia, escopo e pendências matemáticas; ainda não liberada como amostra.
+- Tradução de trabalho do capítulo 4: manuscrito/en/ch04-reidemeister-moves-draft.md (não final; requer revisão).
 
 ## Regra de integridade editorial
 

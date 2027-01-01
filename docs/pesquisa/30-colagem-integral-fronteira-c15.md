@@ -4023,3 +4023,23 @@ estrutura integral completa de Aut(N_v). A cisão integral
 permanece sem decisão e Wh(C15) continua em aberto.
 
 Diário: diario_de_pesquisa/etapa-583cz3ah7-813-c15-centralizadores-integrais-reflexoes-2027-01-01.md.
+
+### 30.319 — AH.7.814-C15: estabilizadores dos pares sob Γ(2)
+
+Para todas as 1024 seções enumeradas em cada modelo M2/M3,
+k=1, o centralizador integral do par no quociente livre
+do centro intersecta Γ(2) exatamente em {I,−I}. Nas duas
+classes com centralizador integral {±I,±A}, a matriz A
+não é congruente à identidade módulo 2; portanto ±A não
+pertencem a Γ(2). Na terceira classe o centralizador
+integral já é {±I}.
+
+CI 53145882683 aprovada para os 2048 pares. Assim, a
+ação de Γ(2) sobre cada par enumerado tem estabilizador
+exatamente {±I}.
+
+**Limite:** isso não classifica as órbitas de Γ(2) nem o
+estabilizador da seção D8 completa sob Aut(N_v). Não
+decide a cisão integral; Wh(C15) permanece em aberto.
+
+Diário: diario_de_pesquisa/etapa-583cz3ah7-814-c15-estabilizadores-gamma2-pares-2027-01-01.md.

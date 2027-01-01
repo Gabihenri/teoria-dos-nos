@@ -1474,3 +1474,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa editorial 006 — modelo local de Reidemeister III (01/01/2027)](etapa-editorial-livro-volume-I-006-modelo-local-reidemeister-III-2027-01-01.md) — figura vetorial TN-V-008 criada; ordem A>B>C explicitada; revisão matemática pendente.
 
 - [Etapa editorial 006 — modelo local de Reidemeister III (01/01/2027)](etapa-editorial-livro-volume-I-006-modelo-local-reidemeister-III-2027-01-01.md) — figura vetorial TN-V-008 criada; ordem A>B>C explicitada; revisão matemática pendente.
+
+- [Etapa editorial 007 — correção visual de Reidemeister III (01/01/2027)](etapa-editorial-livro-volume-I-007-correcao-visual-reidemeister-III-2027-01-01.md) — pontas de seta separadas nos dois painéis; CI/Pages pendentes.

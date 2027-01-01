@@ -89,3 +89,5 @@ A pesquisa AH permanece em frente científica independente. Em particular, a ide
 - Auditoria 1–6: a descrição e o link estão em células distintas; não usar pipe de tabela Markdown para criar uma linha extra fora da tabela.
 - CI 53157504247: somente registro histórico. Não é a CI atual.
 - Capítulo 30: índice técnico atualizado até a seção 30.335/AH.829; conferir a sequência no próprio capítulo e no índice mestre.
+
+- [Retomada editorial 019 — reconciliação do Volume I e capítulo 30](../../diario_de_pesquisa/etapa-editorial-retomada-ciclo-019-reconciliacao-capitulo30-inventario-2027-01-01.md)

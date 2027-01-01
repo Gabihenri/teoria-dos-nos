@@ -114,3 +114,18 @@ A construção realiza cartas PL concretas dos colares, mas **não** prova que a
 Verificador: verificadores/tn_v_008_pl_collar_charts.py.
 
 Diário: [AH.7.832 — cartas PL explícitas dos colares do TN-V-008](../diario_de_pesquisa/etapa-583cz3ah7-832-tn-v-008-cartas-pl-colares-2027-01-01.md).
+
+
+## 34.10. AH.7.833 — transporte PL exato ao disco-modelo comum
+
+A AH.7.833 transporta as seis poligonais efetivas dos painéis Before e After para o mesmo disco-modelo de dezoito vértices. Cada segmento de fio é subdividido em todos os pontos em que encontra um raio do leque do colar. Os parâmetros são calculados em \(\mathbb Q\); cada subsegmento fica em um triângulo onde a carta é afim, e sua imagem é calculada por coordenadas baricêntricas exatas.
+
+Assim, não se aproxima a imagem de um segmento por uma corda entre imagens de vértices originais: a subdivisão inclui todas as mudanças de triângulo, e a imagem poligonal resultante é a imagem PL efetiva.
+
+O verificador confirma os seis extremos comuns e um cruzamento geométrico por par em cada painel transportado. Os dois sistemas de fios passam, portanto, a estar expressos no mesmo disco-modelo, com fronteira marcada comum.
+
+**Limite:** isso não constrói uma isotopia entre os dois sistemas. A preservação dos cruzamentos nos estados inicial e final não exclui cruzamentos extras durante uma deformação. Nenhuma interpolação linear de vértices é presumida.
+
+Verificador: verificadores/tn_v_008_common_disk_transport.py.
+
+Diário: [AH.7.833 — transporte PL exato das seis poligonais ao disco-modelo comum](../diario_de_pesquisa/etapa-583cz3ah7-833-tn-v-008-transporte-pl-disco-comum-2027-01-01.md).

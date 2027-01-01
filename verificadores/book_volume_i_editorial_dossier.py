@@ -9,7 +9,7 @@ required = [
     "index.md", "proposal-en.md", "chapter-map-pt.md",
     "submission-checklist.md", "visual-inventory.md",
     "manuscript-standard.md", "author-decisions.md",
-    "audit-capitulos-01-06.md", "ch04-translation-audit.md", "production-exports.md",
+    "audit-capitulos-01-06.md", "ch04-translation-audit.md", "production-exports.md", "reidemeister-math-audit.md",
 ]
 for name in required:
     p = BOOK / name
@@ -83,6 +83,6 @@ assert "Frente editorial prioritária — Livro, Volume I" in master
 print("PASS: 9 editorial dossier files exist and are non-empty, including the chapter 1–6 and chapter 4 translation audits.")
 print("PASS: chapter 4 English working translation exists and is explicitly marked unreviewed.")
 print("PASS: current chapter documents verified; chapter map and proposal cover 1–43.")
-print("PASS: eight known SVG assets exist; RI/RII/RIII declarations, corrected RII layout, and separated RIII endpoints are checked.")
+geometry_script = ROOT / "verificadores" / "reidemeister_diagram_geometry.py"\nassert geometry_script.is_file(), "missing Reidemeister geometry audit script"\nexport_script = ROOT / "scripts" / "export_reidemeister_production.sh"\nassert export_script.is_file(), "missing PDF/EPS export script"\nprint("PASS: eight known SVG assets exist; RI/RII/RIII declarations, corrected RII layout, and separated RIII endpoints are checked.")
 print("PASS: MkDocs navigation, Pages deployment checks, README and master index include the book dossier.")
 print("LIMIT: checks are structural only; they do not validate mathematical correctness, translation quality, publisher acceptance, rights clearance or external peer review.")

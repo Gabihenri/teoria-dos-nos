@@ -419,3 +419,6 @@
 
 
 - **AH.7.698-C15 — Perfis de folhas dos cortes mínimos:** homologada; {S0,S2} deixa seis componentes unitárias e bloco de tamanho 10; {S1,S2} deixa cinco componentes unitárias e bloco de tamanho 11. CI 53106444989 aprovada. [Registro](diario_de_pesquisa/etapa-583cz3ah7-698-c15-perfis-folhas-cortes-minimos-2027-01-01.md).
+
+
+- **AH.7.699-C15 — Sobreposição dos conjuntos de folhas:** homologada; os conjuntos isolados pelos dois cortes mínimos são disjuntos, com cardinalidades 6 e 5 e união de 11 vértices. CI 53107101645 aprovada. [Registro](diario_de_pesquisa/etapa-583cz3ah7-699-c15-sobreposicao-conjuntos-folhas-cortes-2027-01-01.md).

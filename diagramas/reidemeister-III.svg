@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="700" viewBox="0 0 1500 700" role="img" aria-labelledby="title desc">
+<title id="title">Reidemeister move III: one strand passes across a crossing</title>
+<desc id="desc">Two panels show three oriented strands A, B, and C with a consistent spatial height order A above B above C. In both panels every pair crosses exactly once. Strand A is the overpass at its crossings with B and C; strand B is the overpass at the B-C crossing. White gaps mark only underpassing branches. The left and right panels show the two sides of the type-III move. The triple point occurs only in the intermediate projection, not in the embedded spatial link.</desc>
+<defs>
+  <marker id="move-arrow" markerWidth="14" markerHeight="14" refX="11" refY="7" orient="auto">
+    <path d="M1 1 L12 7 L1 13" fill="none" stroke="#344054" stroke-width="2"/>
+  </marker>
+  <marker id="strand-arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+    <path d="M1 1 L8 5 L1 9" fill="none" stroke="#172033" stroke-width="1.5"/>
+  </marker>
+</defs>
+<style>
+  .panel{fill:#fff;stroke:#cbd5e1;stroke-width:2}
+  .strand{fill:none;stroke:#172033;stroke-width:8;stroke-linecap:round;stroke-linejoin:round}
+  .under-gap{fill:none;stroke:#fff;stroke-width:19;stroke-linecap:round}
+  .heading{font:700 28px sans-serif;fill:#172033}
+  .label{font:20px sans-serif;fill:#344054}
+  .small{font:17px sans-serif;fill:#475467}
+  .move{fill:none;stroke:#344054;stroke-width:2.8}
+  .key{font:18px sans-serif;fill:#344054}
+</style>
+<rect width="1500" height="700" fill="#fff"/>
+<text x="750" y="48" text-anchor="middle" class="heading">Reidemeister move III</text>
+<rect x="40" y="90" width="620" height="470" rx="16" class="panel"/>
+<rect x="840" y="90" width="620" height="470" rx="16" class="panel"/>
+<text x="350" y="145" text-anchor="middle" class="heading">Before</text>
+<text x="1150" y="145" text-anchor="middle" class="heading">After</text>
+
+<!-- LEFT PANEL: A is above B, and B is above C in spatial height. -->
+<!-- C is drawn first; its underpasses are at B-C and A-C. -->
+<path class="strand" d="M120 430 L330 315 M350 305 L440 255 M460 245 L560 190" marker-end="url(#strand-arrow)"/>
+<path class="under-gap" d="M330 315 L350 305 M440 255 L460 245"/>
+<!-- B passes over C, but under A. -->
+<path class="strand" d="M120 190 L220 245 M240 255 L560 430" marker-end="url(#strand-arrow)"/>
+<path class="under-gap" d="M220 245 L240 255"/>
+<!-- A passes over both B and C. -->
+<path class="strand" d="M120 250 L560 250" marker-end="url(#strand-arrow)"/>
+<text x="350" y="505" text-anchor="middle" class="label">three pairwise crossings</text>
+<text x="350" y="535" text-anchor="middle" class="small">A over B and C; B over C</text>
+
+<!-- RIGHT PANEL: A has moved across the projected B-C crossing; height order is unchanged. -->
+<!-- C is drawn first; its underpasses are at A-C and B-C. -->
+<path class="strand" d="M920 430 L1130 315 M1150 305 L1260 365 M1280 375 L1360 430" marker-end="url(#strand-arrow)"/>
+<path class="under-gap" d="M1130 315 L1150 305 M1240 360 L1260 370"/>
+<!-- B passes over C, but under A. -->
+<path class="strand" d="M920 190 L1240 365 M1260 375 L1360 430" marker-end="url(#strand-arrow)"/>
+<path class="under-gap" d="M1240 365 L1260 375"/>
+<!-- A passes over both B and C. -->
+<path class="strand" d="M920 370 L1360 370" marker-end="url(#strand-arrow)"/>
+<text x="1150" y="505" text-anchor="middle" class="label">same three pairwise crossings</text>
+<text x="1150" y="535" text-anchor="middle" class="small">same height order: A above B above C</text>
+
+<!-- Reversible move arrow between panels. -->
+<path class="move" d="M690 300 L810 300" marker-end="url(#move-arrow)"/>
+<path class="move" d="M810 340 L690 340" marker-end="url(#move-arrow)"/>
+<text x="750" y="270" text-anchor="middle" class="small">local move</text>
+
+<text x="750" y="615" text-anchor="middle" class="label">A remains highest, B middle, C lowest in both spatial realizations.</text>
+<text x="750" y="650" text-anchor="middle" class="small">The triple point belongs only to the critical intermediate projection, never to the embedded link.</text>
+</svg>

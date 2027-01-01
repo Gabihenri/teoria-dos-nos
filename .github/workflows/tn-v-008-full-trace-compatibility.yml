@@ -9,6 +9,7 @@ on:
 permissions:
   contents: read
 jobs:
+  # Re-run after exact classification of out-of-domain strand traces.
   # Re-run after converting the trace mismatch into an explicit negative certificate.
   verify:
     runs-on: ubuntu-latest

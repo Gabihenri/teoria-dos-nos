@@ -1418,3 +1418,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa AH.7.585-C15 — classes toroidais dos extremos — 01/01/2027](etapa-583cz3ah7-585-c15-classes-extremos-toro-2027-01-01.md) — classes racionais módulo \(\mathbb Z^4\).
 
 - [Etapa AH.7.586-C15 — incidência extremos-segmentos — 01/01/2027](etapa-583cz3ah7-586-c15-incidencia-extremos-segmentos-2027-01-01.md) — relação de incidência e invariância afim.
+
+- [Etapa AH.7.587-C15 — germes tangentes e continuidade — 01/01/2027](etapa-583cz3ah7-587-c15-germes-tangentes-continuidade-2027-01-01.md) — auditoria de direções tangentes racionais.

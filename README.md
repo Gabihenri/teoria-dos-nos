@@ -765,3 +765,4 @@ Nos casos não triviais, a ação em C₀/Γ(2) tem núcleo V₄ e imagem S₃, 
 - AH.7.796-C15: CI 53139003975 aprovada; busca limitada nos casos D8 M2/M3, k=1, encontrou 1024 seções e 32 órbitas H por modelo. Resultado não exaustivo devido ao limite |Uij|≤2.
 - AH.7.797-C15: CI 53139246898 aprovada; geradores de Gamma(2) levam seções para fora da amostra D8 limitada. AH.796 não é exaustiva; a ação integral completa permanece em aberto.
 - AH.7.797-C15: CI 53139365441 aprovada; a busca D8 limitada da AH.796 não é invariante por Gamma(2) (gerador superior: 16/32 imagens dentro; inferior: 0/32). A classificação global permanece aberta.
+- AH.7.798-C15: CI 53139932105 aprovada; levantamentos individuais D8 parametrizados por cosets integrais U≡[[1,0],[1,1]] mod 2 e τ∈F₂⁶. Classificação de seções completas ainda aberta.

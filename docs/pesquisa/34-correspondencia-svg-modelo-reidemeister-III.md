@@ -77,6 +77,6 @@ A condição de ordem é compatível com uma correspondência PL monótona da fr
 
 **Conclusão:** compatibilidade combinatória com o padrão de Reidemeister III; interpolação PL relativa aos extremos ainda não demonstrada. A realização normal-form do Capítulo 33 não é identificada automaticamente com os caminhos específicos do SVG.
 
-Verificador: `verificadores/tn_v_008_endpoint_interpolation_audit.py`.
+Verificador: `verificadores/tn_v_008_endpoint_interpolation_audit.py`. CI dedicada `53189842166` aprovada; a aprovação cobre os certificados aritméticos, não uma interpolação ainda não construída.
 
 Diário: [AH.7.830 — auditoria formal dos extremos e da interpolação poligonal](../diario_de_pesquisa/etapa-583cz3ah7-830-tn-v-008-auditoria-extremos-interpolacao-poligonal-2027-01-01.md).

@@ -499,16 +499,16 @@
 - **AH.7.732-C15** — inclusão do derivado no reticulado: fatores de Smith M1 (2,2), M2/M3 (1,2); centros primitivos; em todos os modelos \(D\cap Z=0\) e \(\Lambda/(D+Z)\cong C_2\oplus C_2\), índice 4. CI 53123270413 aprovada; etapa homologada por CI. Diário: `diario_de_pesquisa/etapa-583cz3ah7-732-c15-inclusoes-reticulado-centro-derivado-2027-01-01.md`.
 
 
-- **AH.7.733-C15** — série central inferior dos modelos M1–M3: \(\gamma_n=2^{n-2}D\) para \(n\ge2\), com fatores sucessivos \(C_2\oplus C_2\); grupos metabelianos, não nilpotentes e residualmente nilpotentes. CI dedicada a confirmar. Diário: `diario_de_pesquisa/etapa-583cz3ah7-733-c15-serie-central-inferior-m1-m2-m3-2027-01-01.md`.
+- **AH.7.733-C15** — série central inferior dos modelos M1–M3: \(\gamma_n=2^{n-2}D\) para \(n\ge2\), com fatores sucessivos \(C_2\oplus C_2\); grupos metabelianos, não nilpotentes e residualmente nilpotentes. CI run `53123440552` aprovada. Diário: `diario_de_pesquisa/etapa-583cz3ah7-733-c15-serie-central-inferior-m1-m2-m3-2027-01-01.md`.
 
 
-- **AH.7.734-C15** — quocientes \(Q_k=\Gamma/2^kD\): classe nilpotente exata \(k+1\), camadas centrais sucessivas \(C_2^2\), derivado \(D/2^kD\cong C_{2^k}^2\); torsão de \(\Lambda/2^kD\) distingue M1 de M2/M3. CI dedicada a confirmar. Diário: `diario_de_pesquisa/etapa-583cz3ah7-734-c15-quocientes-nilpotentes-camadas-2027-01-01.md`.
+- **AH.7.734-C15** — quocientes \(Q_k=\Gamma/2^kD\): classe nilpotente exata \(k+1\), camadas centrais sucessivas \(C_2^2\), derivado \(D/2^kD\cong C_{2^k}^2\); torsão de \(\Lambda/2^kD\) distingue M1 de M2/M3. CI run `53132800493` aprovada. Diário: `diario_de_pesquisa/etapa-583cz3ah7-734-c15-quocientes-nilpotentes-camadas-2027-01-01.md`.
 
 
-- **AH.7.735-C15** — centros dos quocientes \(Q_k=\Gamma/2^kD\): \(Z(Q_k)\cong\mathbb Z^2\oplus C_2^2\), para M1–M3 e todo \(k\ge1\); nenhum elemento com componente de holonomia é central. CI dedicada a confirmar. Diário: `diario_de_pesquisa/etapa-583cz3ah7-735-c15-centros-quocientes-nilpotentes-2027-01-01.md`.
+- **AH.7.735-C15** — centros dos quocientes \(Q_k=\Gamma/2^kD\): \(Z(Q_k)\cong\mathbb Z^2\oplus C_2^2\), para M1–M3 e todo \(k\ge1\); nenhum elemento com componente de holonomia é central. CI run `53123638652` aprovada. Diário: `diario_de_pesquisa/etapa-583cz3ah7-735-c15-centros-quocientes-nilpotentes-2027-01-01.md`.
 
 
-- **AH.7.736-C15** — centralizadores em \(Q_k\): para translações, o centralizador é todo \(Q_k\) ou o subgrupo de translações; para \(t_vg\), é \(L_k\sqcup(v+L_k)g\), abeliano. CI dedicada a confirmar. Diário: `diario_de_pesquisa/etapa-583cz3ah7-736-c15-centralizadores-quocientes-nilpotentes-2027-01-01.md`.
+- **AH.7.736-C15** — centralizadores em \(Q_k\): para translações, o centralizador é todo \(Q_k\) ou o subgrupo de translações; para \(t_vg\), é \(L_k\sqcup(v+L_k)g\), abeliano. CI run `53123843965` aprovada. Diário: `diario_de_pesquisa/etapa-583cz3ah7-736-c15-centralizadores-quocientes-nilpotentes-2027-01-01.md`.
 
 
 - **AH.7.737-C15** — classes de conjugação em \(Q_k\): classes de translações com tamanho 1 ou 2; classes de elementos com holonomia com tamanho \(2^{2k}\). Verificador e CI dedicada adicionados; homologação pendente.

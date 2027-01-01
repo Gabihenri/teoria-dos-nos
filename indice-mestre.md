@@ -613,3 +613,4 @@
 - **AH.7.802-C15** — CI 53141364070 aprovada. Para X=[[3,2],[-4,-3]], U_r=T e U_s=X T⁻¹, foram encontrados 512/4096 pares de twists válidos em cada M2/M3, formando subespaços afins de dimensão 9 em F₂¹². Resultado apenas nessa fibra.
 - **AH.7.803-C15** — CI 53141627443 aprovada. Para a fibra da AH.802, A₂ e A₃ têm dimensão 9 e 512 elementos; direções distintas com soma F₂¹², interseção afim de dimensão 6; ambas projetam sobre F₂⁶ em τ_r e τ_s.
 - **AH.7.804-C15** — CI 53141878404 aprovada. A interseção afim comum A₂∩A₃ é c+W, dim W=6, 64 pontos; base explícita e seis equações independentes em F₂¹² registradas no capítulo 30. Resultado coordenado e restrito à fibra AH.802.
+- **AH.7.805-C15** — CI 53142206795 aprovada. Construídas F,G∈GL(6,F₂) e translações (δr=0, δs=(0,0,1,0,0,1)) que levam a fibra afim M2 à M3. Equivalência abstrata sob GL(6,2) independente, sem prova de indução por automorfismos admissíveis.

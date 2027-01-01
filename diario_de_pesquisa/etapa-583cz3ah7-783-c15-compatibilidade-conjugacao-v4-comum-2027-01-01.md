@@ -1,7 +1,7 @@
 # AH.7.783-C15 — compatibilidade das ações de conjugação sobre V4
 
 **Data:** 2027-01-01  
-**Estado:** verificador criado; CI pendente.
+**Estado:** homologada por CI corrigida (run `53131275927`; job `verify`, etapa `Verify shared V4 conjugation compatibility`, sucesso). As primeiras execuções identificaram ajustes na enumeração de GL(2,2) e na contagem da ação não trivial; ambos foram corrigidos.
 
 Os três Sylow D8 compartilham o mesmo subgrupo normal V4.
 Como V4 é abeliano, sua ação interna por conjugação é trivial.

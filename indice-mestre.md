@@ -734,3 +734,5 @@ A prioridade imediata é preparar o Livro, Volume I de Teoria dos Nós. Dossiê 
 - **AH.7.848 — em verificação:** construção exata de um homeomorfismo PL da fronteira do retângulo que alinha os seis extremos marcados, preservando a ordem cíclica. A extensão por leque triangulado é auxiliar; não interpola os fios internos nem prova isotopia.
 
 - **AH.7.848 — homologada:** CI `53194447272` aprovada. Alinhamento PL explícito dos seis extremos marcados, com ordem cíclica preservada e 10 triângulos de área positiva em cada triangulação. O resultado é apenas uma extensão PL da correspondência de fronteira; a isotopia interior permanece aberta.
+
+- **AH.7.849 — inventário homologado:** CI `53194618353` aprovada. 169 pares não adjacentes de segmentos do mesmo fio, 34 intervalos distintos de eventos e 67 amostras racionais sem auto-interseção própria. A classificação dos instantes algébricos permanece pendente.

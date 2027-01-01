@@ -1775,3 +1775,7 @@ A CI [53103177338](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/5310
 ## 30.198 — AH.7.692-C15: grafo bipartido de incidência
 
 A CI [53103507727](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/53103507727) certificou a conectividade dos grafos bipartidos de incidência. O transportado tem 9 vértices e 18 arestas, graus [6,6,6] no lado do separador e [3,3,3,3,3,3] no lado maior; é conexo e não possui pontes. O padrão tem 22 vértices e 38 arestas, graus [10,12,16] no lado do separador e multiplicidades [1,1,1,1,2,...,2,3,3,3,3] no lado maior (11 ocorrências de 2); é conexo e possui quatro pontes. Resultado combinatório, sem conclusão topológica. Ver [registro AH.7.692-C15](../diario_de_pesquisa/etapa-583cz3ah7-692-c15-grafo-bipartido-incidencia-2027-01-01.md).
+
+## 30.199 — AH.7.693-C15: classificação das pontes de incidência
+
+A CI [53103810808](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/53103810808) classificou as quatro pontes do grafo bipartido padrão. Todas ligam um vértice do separador a um vértice de grau 1 do lado da componente maior: três incidem em S1 (grau original 12) e uma em S2 (grau original 16). A remoção das quatro pontes produz componentes de tamanhos [1,1,1,1,18]. O grafo transportado não possui pontes e permanece conexo, com 9 vértices. Resultado estritamente combinatório. Ver [registro AH.7.693-C15](../diario_de_pesquisa/etapa-583cz3ah7-693-c15-classificacao-pontes-incidencia-2027-01-01.md).

@@ -2,7 +2,7 @@
 
 ## 1. Estratégia de fonte
 
-O repositório não contém atualmente um projeto .tex ou arquivo .bib de livro. A proposta é criar um manuscrito-fonte separado do corpus científico em Markdown, sem sobrescrever os documentos de pesquisa.
+O repositório não contém atualmente um projeto .tex ou arquivo .bib de livro. Foi iniciada uma tradução de trabalho em Markdown do capítulo 4 em manuscrito/en/ch04-reidemeister-moves-draft.md; ela é material editorial intermediário, não fonte final de produção. A proposta é criar um manuscrito-fonte separado do corpus científico em Markdown, sem sobrescrever os documentos de pesquisa.
 
 Estrutura recomendada, sujeita ao template da editora:
 

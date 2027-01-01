@@ -3660,3 +3660,44 @@ Wh(C15) permanece em aberto; não há identificação dos modelos
 auxiliares com a colagem topológica original.
 
 Diário: diario_de_pesquisa/etapa-583cz3ah7-799-c15-equacoes-acopladas-secoes-d8-2027-01-01.md.
+
+### 30.305 — AH.7.800-C15: classificação das involuções no bloco central livre
+
+A relação D8 SRSR=1, projetada no bloco livre dos
+levantamentos integrais, é
+\[
+(U_sU_r)^2=I.
+\]
+Como U_r≡U_s≡T (mod 2), com
+T=[[1,0],[1,1]], o produto X=U_sU_r satisfaz
+X≡I (mod 2). A condição necessária e suficiente no bloco
+livre é, portanto, X∈GL(2,Z), X²=I e X≡I (mod 2).
+Reciprocamente, para qualquer U_r≡T e qualquer X assim,
+U_s=XU_r⁻¹ também pertence ao coset T e satisfaz a relação.
+
+As involuções são exatamente X=I, X=−I, ou as reflexões
+\[
+X=\begin{pmatrix}a&b\\c&-a\end{pmatrix},
+\quad a\text{ ímpar},\ b,c\text{ pares},\ a^2+bc=1.
+\]
+Logo, existem infinitas reflexões integrais admissíveis; não
+é correto reduzir o produto U_sU_r apenas a ±I.
+
+Exemplo fora da janela |U_ij|≤2 da AH.796:
+\[
+X=\begin{pmatrix}3&2\\-4&-3\end{pmatrix},\quad
+U_r=\begin{pmatrix}1&0\\1&1\end{pmatrix},\quad
+U_s=\begin{pmatrix}1&2\\-1&-3\end{pmatrix}.
+\]
+Temos U_r,U_s≡T (mod 2) e (U_sU_r)²=I.
+
+CI: run 53140688176 concluído com sucesso. Foram enumeradas
+244 matrizes de Γ(2) na janela [-8,8], 60 involuções e
+2400 pares reconstruídos pela fórmula U_s=XU_r⁻¹.
+
+**Limite:** a classificação do bloco livre não resolve as
+equações nos blocos B,F nem nos twists τ∈F₂⁶. Não classifica
+todas as seções D8 e não decide a cisão da extensão integral.
+Wh(C15) permanece em aberto.
+
+Diário: diario_de_pesquisa/etapa-583cz3ah7-800-c15-reducao-involucao-bloco-centro-livre-d8-2027-01-01.md.

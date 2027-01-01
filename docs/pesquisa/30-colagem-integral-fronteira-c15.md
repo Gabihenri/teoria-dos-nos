@@ -2223,3 +2223,30 @@ colagem original C15 ou conclusão sobre \(Wh(C_{15})\).
 
 Verificador: `verificadores/ah7738_c15_maximal_abelian_subgroups.py`.
 Diário: `diario_de_pesquisa/etapa-583cz3ah7-738-c15-subgrupos-abelianos-maximais-2027-01-01.md`.
+
+
+
+### 30.245 — AH.7.739-C15: interseções e quociente central
+
+Seja \(Z=Z(Q_k)=L_k/(2^kD)\). Como \(D\subseteq L_k\), a ação
+de holonomia é trivial em \(\Lambda/L_k\), e o quadrado de qualquer
+elemento \(t_vg\) pertence a \(L_k\). Assim,
+\[
+Q_k/Z\cong C_{2^k}\times C_{2^k}\times C_2.
+\]
+As imagens dos maximais abelianos são
+\[
+A_k/Z\cong C_{2^k}^2,\qquad B_v/Z\cong C_2.
+\]
+Os subgrupos \(B_v/Z\) são distintos e cobrem, sem sobreposição
+não trivial, os elementos do coset de holonomia em \(Q_k/Z\).
+Consequentemente, quaisquer dois subgrupos abelianos maximais
+distintos intersectam exatamente \(Z\):
+\[
+A_k\cap B_v=Z,\qquad B_v\cap B_w=Z\quad(v+L_k\ne w+L_k).
+\]
+Resultado para os modelos codificados M1–M3; não identifica a colagem
+original C15 nem resolve \(Wh(C_{15})\).
+
+Verificador: `verificadores/ah7739_c15_maximal_abelian_intersections.py`.
+Diário: `diario_de_pesquisa/etapa-583cz3ah7-739-c15-intersecoes-quociente-centro-2027-01-01.md`.

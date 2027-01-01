@@ -1501,3 +1501,8 @@ Para a extensão (1\to\mathbb Z^4\to\Gamma\to C_2\to1), a sequência espectral L
 ## 30.146. Grade racional invariante (AH.7.579-C15)
 
 Para (f(x)=Hx+a/2) em (T^4), a grade (G_2=(\frac12\mathbb Z^4)/\mathbb Z^4) é preservada. O verificador confirma a permutação involutiva dos 16 vértices nos modelos M1–M3. O refinamento poliédrico comum de uma decomposição finita e sua imagem por (f), seguido de subdivisão baricêntrica, fornece o caminho para um complexo simplicial finito equivariante. Ainda faltam a enumeração explícita das células, as matrizes de fronteira e a comparação de cadeias com o bar. CI pendente.
+
+
+## 30.147. Arranjo periódico de hiperplanos (AH.7.580-C15)
+
+No recobrimento (mathbb R^4), a família (x_i=k/2) e sua imagem por (f(x)=Hx+a/2) formam um arranjo racional periódico finito módulo (mathbb Z^4). A involução afim troca as famílias, pois (f^2) é translação integral. As células e faces do arranjo fornecem uma decomposição poliédrica candidata; a enumeração do poset de faces, a regularidade e as matrizes de fronteira ainda não foram produzidas. CI pendente.

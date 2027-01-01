@@ -9,7 +9,7 @@
 | TN-V-003 | diagramas/hopf-link.svg | 1100×470 | Enlace de Hopf positivo, duas componentes, dois cruzamentos e linking number +1. | Vetorial existente; descrição desc mistura espanhol e português; revisar orientação e sobre/baixo. |
 | TN-V-004 | diagramas/hopf-group-comparison.svg | 1100×440 | Comparação esquemática de π₁ do complemento de Hopf e unlink de duas componentes. | Vetorial existente; revisar representação visual dos complementos e rótulos algébricos. |
 | TN-V-005 | figuras/base-meridiana-esfera-puncturada.svg | 900×720 | Esquema próprio de base meridiana na esfera com quatro punctures. | Vetorial técnico; pertence ao acervo de pesquisa avançada. Inclusão no Volume I não decidida. |
-| TN-V-006 | diagramas/reidemeister-I.svg | 1200×520 | Dois estados de um arco: arco simples e arco com uma volta e um cruzamento, indicando ramo horizontal sobre e ramo da volta sob. | Novo SVG dedicado; geometria transversal corrigida no segundo commit; revisão matemática independente ainda pendente. |
+| TN-V-006 | diagramas/reidemeister-I.svg | 1200×520 | Dois estados de uma única curva imersa, com um ponto duplo transversal e dados de sobre/baixo. | SVG dedicado; correção de conectividade registrada; revisão matemática independente ainda pendente. |\n| TN-V-007 | diagramas/reidemeister-II.svg | 1400×620 | Dois arcos orientados da esquerda para a direita; estado sem cruzamentos e estado com dois cruzamentos transversais, ramo horizontal sobre nos dois pontos. | SVG dedicado; gaps e ordem de desenho explicitam os dois subcruzamentos; sinais opostos sob a orientação indicada; revisão matemática independente pendente. |
 
 Não foram localizados PNG, TIFF, EPS ou PDF de produção entre os arquivos de imagem do repositório. Os SVGs são fontes vetoriais editáveis, mas ainda não estão no formato final exigido pela orientação Springer consultada.
 
@@ -18,7 +18,7 @@ Não foram localizados PNG, TIFF, EPS ou PDF de produção entre os arquivos de 
 | Recurso | Situação | Próxima ação |
 |---|---|---|
 | Reidemeister I | Novo SVG dedicado diagramas/reidemeister-I.svg | Conferir a realização espacial, os dois sinais possíveis de curl e a isotopia relativa à fronteira; criar caption/alt EN/PT finais. |
-| Reidemeister II | Existe apenas no SVG combinado | Produzir figura dedicada com os dois cruzamentos de sinais opostos e ordem de altura coerente. |
+| Reidemeister II | SVG dedicado diagramas/reidemeister-II.svg | Auditar a realização espacial, verificar os sinais opostos sob convenção explícita e preparar exportação de produção. |
 | Reidemeister III | Existe apenas no SVG combinado | Produzir figura dedicada com três cruzamentos e ordem total de altura coerente. |
 | Nó trivial | Existe | Criar sequência visual mais clara entre diagrama com torção e diagrama mínimo, mantendo a informação de cruzamento. |
 | Enlace de Hopf | Existe | Verificar orientação de componentes, sinais dos cruzamentos e linking number; criar versões com componentes identificadas K₁/K₂. |
@@ -89,3 +89,15 @@ Esta auditoria não afirma que os movimentos matemáticos estejam incorretos; af
 - **Resolução/formato:** SVG vetorial; arquivo de produção EPS/PDF ainda não gerado.\
 - **Revisão matemática:** pendente; o desenho esquemático precisa ser cotejado com uma realização espacial e com as duas variantes de sinal do curl.\
 - **Estado:** não aprovado para publicação.\
+
+
+## 8. Ficha editorial provisória — TN-V-007
+
+- **Arquivo:** diagramas/reidemeister-II.svg
+- **Legenda de trabalho (PT):** Movimento de Reidemeister II: dois arcos disjuntos são deformados localmente de modo que a projeção passa de zero para dois cruzamentos transversais. O arco horizontal é o sobrepassante nos dois cruzamentos; o outro arco é interrompido nos dois pontos para indicar os subcruzamentos. Com ambas as componentes orientadas da esquerda para a direita, os sinais dos dois cruzamentos são opostos.
+- **Working caption (EN):** Reidemeister move II: two disjoint arcs are locally deformed so that the projection changes from zero to two transverse crossings. The horizontal arc is the overpassing branch at both crossings; the other arc is interrupted at both points to mark the underpasses. When both components are oriented from left to right, the two crossing signs are opposite.
+- **Alt text (PT):** Dois painéis mostram os mesmos quatro extremos de dois arcos. Antes, os arcos não se cruzam na projeção. Depois, o arco horizontal passa por cima do segundo arco em dois cruzamentos transversais; lacunas no segundo arco marcam os subcruzamentos. As duas componentes estão orientadas da esquerda para a direita, e os sinais dos cruzamentos são opostos. Uma seta dupla indica o movimento local reversível.
+- **Alt text (EN):** Two panels show the same four endpoints of two arcs. Before the move, the arcs are disjoint in projection. After the move, the horizontal arc passes over the second arc at two transverse crossings; gaps in the second arc mark the underpasses. Both components are oriented from left to right, so the crossing signs are opposite. A double arrow indicates the reversible local move.
+- **Formato:** SVG vetorial; EPS/PDF de produção ainda não gerado.
+- **Proveniência/licença:** desenho vetorial criado para o projeto; autoria e licença final precisam ser confirmadas pelo autor.
+- **Estado:** não aprovado para publicação até revisão matemática independente.

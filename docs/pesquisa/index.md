@@ -2,6 +2,9 @@
 
 Esta seção integra os estudos de topologia de nós e enlaces em dimensão três. Ela seleciona problemas, fixa convenções e conecta resultados a demonstrações e certificados. A passagem entre topologia, combinatória, álgebra e geometria exige sempre um teorema ou uma construção verificada: cálculo matricial não prova isotopia; triangulação abstrata não identifica automaticamente um embedding espacial; CI aprovada certifica apenas os testes executados.
 
+
+> **Ressalva C15:** os resultados algébricos registrados para os modelos e classes residuais não concluem a identificação da colagem geométrica original C15. A torção de Whitehead da colagem/aplicação topológica original permanece em aberto até que essa identificação e o mapa celular correspondente sejam demonstrados. Não interpretar uma classe algébrica auxiliar como resolução da torção topológica C15.
+
 ## Percurso de leitura
 
 - [Programa e método matemático](01-programa-e-metodo.md)

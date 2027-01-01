@@ -1636,3 +1636,8 @@ Cada segmento orientado é substituído por seu reverso, trocando os extremos, a
 ## 30.173. Separação entre suportes, segmentos e componentes de intervalos (AH.7.606-C15)
 
 Distingue-se a classe de suporte, a classe de segmento não orientado e a componente conexa da união finita de intervalos. A identidade de segmento preserva extremos módulo \(\mathbb Z^4\), direção primitiva e deslocamento levantado a menos de sinal, evitando colapsar arcos com diferentes voltas. As componentes são uniões dos intervalos enumerados, não células globais certificadas. CI pendente.
+
+
+## 30.174. Incidência e adjacência sob colagem da fronteira (AH.7.607-C15)
+
+Os pedaços de segmentos são mantidos como registros com deslocamento levantado e direção primitiva. Seus extremos são projetados módulo \(\mathbb Z^4\), preservando duas posições de incidência mesmo para laços. Pares distintos com extremos na mesma classe toroidal, ao menos um representante na fronteira do cubo e direções primitivas não orientadas coincidentes são registrados como candidatos a adjacência colinear. Esses candidatos não são automaticamente concatenados nem certificados como arestas maximais. CI pendente.

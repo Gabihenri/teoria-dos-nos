@@ -1,0 +1,18 @@
+name: AH.7.781-C15 Sylow-2 residual quotient
+on:
+  push:
+    paths:
+      - 'verificadores/ah7781_c15_sylow2_residual_quotient.py'
+      - 'diario_de_pesquisa/etapa-583cz3ah7-781-c15-sylow2-imagem-quociente-residual-2027-01-01.md'
+      - '.github/workflows/ah7781-c15-sylow2-residual-quotient.yml'
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Verify Sylow-2 residual quotient
+        run: python verificadores/ah7781_c15_sylow2_residual_quotient.py

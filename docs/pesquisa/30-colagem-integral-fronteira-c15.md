@@ -1306,3 +1306,10 @@ Detalhes: [AH.7.560-C15](../../diario_de_pesquisa/etapa-583cz3ah7-560-c15-transp
 A etapa reúne os verificadores de transporte dos parâmetros centrais, naturalidade da mudança de seção, covariância dos levantamentos centrais e equivalência integral bidirecional. Os testes finitos são regressões computacionais e não ampliam o escopo matemático para uma classificação completa de extensões.
 
 Detalhes: [AH.7.561-C15](../../diario_de_pesquisa/etapa-583cz3ah7-561-c15-regressao-consolidada-naturalidade-m2-m3-2026-12-31.md).
+
+
+## 30.129 — AH.7.562-C15: correção do termo central de ordenação
+
+A falha da regressão AH.561 foi localizada na omissão dos termos centrais produzidos ao multiplicar, na ordem canônica, as imagens dos geradores. AH.553 foi corrigida para calcular esse produto explicitamente; a nova CI AH.562 reexecuta a cadeia de naturalidade. A etapa permanece pendente até a CI.
+
+Detalhes: [AH.7.562-C15](../../diario_de_pesquisa/etapa-583cz3ah7-562-c15-correcao-termo-central-ordenacao-transporte-m2-m3-2026-12-31.md).

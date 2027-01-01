@@ -16,7 +16,8 @@ assert len(reflections)==3 and len(rotations)==3
 # The split extension R ⋊ S3 has a section, hence every subgroup
 # restriction splits.
 split_section=lambda g:(g,0)
-assert all(split_section(mul(g,h))==mul(split_section(g),split_section(h))
+def e0mul(x,y): return (mul(x[0],y[0]),(x[1]+y[1])%2)
+assert all(split_section(mul(g,h))==e0mul(split_section(g),split_section(h))
            for g,h in product(S3,repeat=2))
 
 # For the nonzero class, use the central pullback coordinate t in C4.

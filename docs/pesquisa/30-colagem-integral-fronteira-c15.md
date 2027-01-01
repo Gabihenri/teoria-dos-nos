@@ -3480,3 +3480,31 @@ colagem topológica original C15, nem resolve Wh(C15) ou a
 cisão da extensão topológica original.
 
 Diário: diario_de_pesquisa/etapa-583cz3ah7-795-c15-acao-aut-completo-classes-secoes-2027-01-01.md.
+
+### 30.301 — AH.7.796-C15: busca limitada de seções D8 em M2/M3, k=1
+
+Os casos M2/M3, k=1, têm quociente finito D8 e não foram
+incluídos na classificação S4 das AH.790–AH.795. Nesta etapa
+foram escolhidos geradores r,s com r⁴=s²=1 e srs=r⁻¹.
+A condição de seção para levantamentos R,S é
+\[
+R^4=S^2=1,\qquad SRSR=1.
+\]
+
+A busca considerou matrizes U∈GL(2,Z) com entradas em [-2,2],
+todos os resíduos admissíveis e os 64 parâmetros de H. Em cada
+modelo foram encontrados 256 levantamentos de r com R⁴=1,
+64 levantamentos de s com S²=1 e 1024 pares que satisfazem
+as relações de D8. Esses pares formam 32 órbitas observadas
+sob H, todas de tamanho 32 (estabilizador de ordem 2).
+
+CI: run 53138938435 concluído com sucesso nos dois modelos.
+
+**Limite:** esta é uma busca integral finita, não uma
+classificação exaustiva de todas as seções. Matrizes U fora
+de [-2,2] não foram consideradas. A ação de C0=Gamma(2) nas
+32 órbitas observadas e a ação de todo Aut(N) continuam
+pendentes. Não se transfere o resultado à colagem topológica
+original C15.
+
+Diário: diario_de_pesquisa/etapa-583cz3ah7-796-c15-secoes-d8-conjugacao-h-2027-01-01.md.

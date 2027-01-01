@@ -546,3 +546,12 @@ A AH.873 constrói o mapa de fronteira usando os seis pontos do próprio SVG, n�
 A fronteira Before contém três pontos marcados consecutivos colineares. Isso não impede o mapa: a triangulação em leque a partir do centroide possui seis triângulos não degenerados. A auditoria exata verifica giros não positivos, área estritamente negativa de cada triângulo e razões positivas entre determinantes fonte/alvo. No After, os seis triângulos também são estritamente orientados. CI AH.873 (`53201235076`): **success**.
 
 O resultado é um homeomorfismo PL dos discos marcados, com correspondência explícita dos seis extremos reais. Ainda não demonstra que os três fios completos sejam levados aos fios-alvo, nem que o mapa se estenda a um homeomorfismo ambiente 3D compatível com AH.871.
+
+
+## 34.43. AH.874 — compatibilidade da fronteira com os mapas individuais dos fios
+
+A AH.874 verificou que o mapa de disco comum se restringe aos seis extremos exatamente como os mapas individuais de arcos da AH.871. Para ambos os painéis, A conecta (L_A) a (R_A), B conecta (L_B) a (R_B), e C conecta (L_C) a (R_C). O leque construído na carta comum possui seis triângulos orientados e não degenerados; todas as razões de determinantes afins são positivas.
+
+A primeira execução falhou porque misturava coordenadas do SVG bruto (AH.873) e coordenadas do disco comum (AH.871). A correção não mascara o problema: a distinção entre cartas foi registrada e a construção AH.874 foi feita diretamente na carta comum. CI AH.874 (`53201644220`): **success**.
+
+**Limites:** a transição da carta bruta para a carta comum ainda não foi composta com AH.873. A concordância dos seis extremos não prova que o mapa de disco leva os traços interiores completos aos fios-alvo, nem que exista uma extensão ambiente tridimensional comum.

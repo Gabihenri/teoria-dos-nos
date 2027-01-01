@@ -1,0 +1,18 @@
+name: AH.7.811-C15 free-center spectral types
+on:
+  push:
+    paths:
+      - 'verificadores/ah7811_c15_free_center_spectral_types.py'
+      - 'diario_de_pesquisa/etapa-583cz3ah7-811-c15-tipos-espectrais-centro-livre-2027-01-01.md'
+      - '.github/workflows/ah7811-c15-free-center-spectral-types.yml'
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Verify free-center spectral types
+        run: python verificadores/ah7811_c15_free_center_spectral_types.py

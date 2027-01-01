@@ -2034,3 +2034,35 @@ Todos têm posto 2. A forma normal de Smith das relações de abelianização fo
 Logo M1 não é isomorfo abstratamente a M2 nem a M3. A coincidência dos invariantes de M2 e M3 é compatível com a conjugação explícita de AH.726, mas não seria, isoladamente, prova de isomorfismo. O reticulado de translações, o centro e o subgrupo derivado são característicos; centro e derivado têm interseção trivial e sua soma tem índice 4 no reticulado em cada modelo.
 
 CI dedicada 53122700068 concluída com sucesso (job `verify` aprovado); AH.731 homologada por CI. Os resultados são apenas dos grupos-modelo M1–M3: não identificam a colagem original C15 e não resolvem \(Wh(C_{15})\). Verificador: `verificadores/ah7731_c15_algebraic_invariants_m1_m2_m3.py`. Diário: `diario_de_pesquisa/etapa-583cz3ah7-731-c15-invariantes-algebricos-m1-m2-m3-2027-01-01.md`.
+
+### 30.238 — AH.7.732-C15: inclusões de \(D=[\Gamma,\Gamma]\) e \(Z=Z(\Gamma)\) no reticulado
+
+Seja \(\Lambda=\mathbb Z^4\). A forma normal de Smith da inclusão
+\(D_i=(H_i-I)\Lambda\hookrightarrow\Lambda\) tem fatores:
+\[
+M1:(2,2),\qquad M2:(1,2),\qquad M3:(1,2).
+\]
+Consequentemente,
+\[
+\Lambda/D_1\cong\mathbb Z^2\oplus C_2\oplus C_2,
+\quad
+\Lambda/D_2\cong\Lambda/D_3\cong\mathbb Z^2\oplus C_2.
+\]
+Os centros \(Z_i\) são primitivos em \(\Lambda\), portanto
+\(\Lambda/Z_i\cong\mathbb Z^2\). Em cada modelo, a matriz de colunas
+\([D_i\mid Z_i]\) tem posto 4 e fatores de Smith \((1,1,2,2)\).
+Assim,
+\[
+D_i\cap Z_i=0,\qquad
+\Lambda/(D_i+Z_i)\cong C_2\oplus C_2,qquad
+[\Lambda:D_i+Z_i]=4.
+\]
+O tipo de torsão de \(\Lambda/D_i\) separa M1 de M2/M3; M2 e M3
+apresentam o mesmo perfil, coerente com AH.726. Isso não constitui, por
+si só, uma classificação de pares de reticulados.
+
+A CI dedicada AH.732 deve confirmar os divisores determinantes e índices.
+Escopo: somente os modelos de Bieberbach M1–M3; não identifica a colagem
+original C15 e não determina \(Wh(C_{15})\). Verificador:
+`verificadores/ah7732_c15_lattice_inclusion_invariants.py`. Diário:
+`diario_de_pesquisa/etapa-583cz3ah7-732-c15-inclusoes-reticulado-centro-derivado-2027-01-01.md`.

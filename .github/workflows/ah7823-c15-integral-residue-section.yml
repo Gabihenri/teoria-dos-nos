@@ -1,0 +1,18 @@
+name: AH.7.823-C15 integral residual-kernel section
+on:
+  push:
+    paths:
+      - 'verificadores/ah7823_c15_integral_residue_section.py'
+      - 'diario_de_pesquisa/etapa-583cz3ah7-823-c15-cisao-integral-quociente-residual-2027-01-01.md'
+      - '.github/workflows/ah7823-c15-integral-residue-section.yml'
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Verify integral residual-kernel section
+        run: python verificadores/ah7823_c15_integral_residue_section.py

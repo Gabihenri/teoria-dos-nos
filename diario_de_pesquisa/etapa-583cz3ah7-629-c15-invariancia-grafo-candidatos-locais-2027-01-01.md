@@ -1,7 +1,7 @@
 # AH.7.629-C15 — invariância do grafo local de candidatos
 
 **Data:** 01/01/2027  
-**Estado:** implementação registrada; CI pendente.
+**Estado:** homologada computacionalmente após CI 53074603333 (success), no escopo finito declarado. A falha anterior por importação ausente de Path foi corrigida antes desta execução.
 
 ## Questão
 

@@ -751,3 +751,4 @@ Nos casos não triviais, a ação em C₀/Γ(2) tem núcleo V₄ e imagem S₃, 
 - AH.7.786-C15: grafo quociente Bass–Serre é ciclo de seis arestas, Betti₁=1; CI `53131631733` aprovada.
 - AH.7.785-C15: ker(D8 *_V4 D8 → S4) ≅ Z; cisão equivale a anular o gerador; CI `53131677995` aprovada.
 - AH.7.787-C15: árvore geradora de cinco arestas deixa uma corda, geradora do núcleo cíclico; CI `53131956988` aprovada.
+- AH.7.788-C15: gerador explícito do núcleo amalgamado w=(ba)³, CI `53132176981` aprovada.

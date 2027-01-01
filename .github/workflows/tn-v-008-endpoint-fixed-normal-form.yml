@@ -9,7 +9,7 @@ on:
 permissions:
   contents: read
 jobs:
-  # Re-run after verifier syntax correction.
+  # Re-run after final verifier syntax repair.
   verify:
     runs-on: ubuntu-latest
     steps:

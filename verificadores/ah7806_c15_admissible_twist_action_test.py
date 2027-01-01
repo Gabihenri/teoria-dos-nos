@@ -49,6 +49,11 @@ def action(A,B,x):
  BM=tuple(tuple(sum(B[i][r]*M[r][j] for r in range(2))%2 for j in range(3)) for i in range(2))
  out=tuple(tuple(sum(BM[i][r]*Ai[r][j] for r in range(3))%2 for j in range(3)) for i in range(2))
  return encode(out)
+def lin_apply(cols,x):
+ out=Z6
+ for i in range(6):
+  if x[i]:out=xor(out,cols[i])
+ return out
 def main():
  A2=ah805.ah803.solution_set("M2");A3=ah805.ah803.solution_set("M3")
  o2=min(A2);o3=min(A3);V2={xor(v,o2) for v in A2};V3={xor(v,o3) for v in A3}
@@ -73,7 +78,26 @@ def main():
  if admissible_g: print(f"G witnesses (A,B)={admissible_g[0]}")
  assert len(actions)==24
  # Do not assert membership: the exact negative/positive result is the finding.
- print("PASS: exact comparison against all 24 pairing-isometry actions.")
- print("LIMIT: membership is tested for the selected AH.805 coordinate map; other equivalences may exist.")
+ # Stronger test: allow independent admissible actions on the r and s
+ # twist factors, and the unique affine translation forced by origins.
+ all_maps=[]
+ for A,B in ah7751.ISO:
+  cols=tuple(action(A,B,tuple(int(i==j) for i in range(6))) for j in range(6))
+  all_maps.append((A,B,cols))
+ admissible_pairs=[]
+ for ar,br,fr in all_maps:
+  for ass,bs,gs in all_maps:
+   mapped={(lin_apply(fr,x),lin_apply(gs,y)) for x,y in map(lambda v:(v[:6],v[6:]),V2)}
+   if mapped!={ (v[:6],v[6:]) for v in V3}:continue
+   dr=xor(o3[:6],lin_apply(fr,o2[:6]))
+   ds=xor(o3[6:],lin_apply(gs,o2[6:]))
+   translated={(xor(lin_apply(fr,x),dr),xor(lin_apply(gs,y),ds))
+               for x,y in map(lambda v:(v[:6],v[6:]),A2)}
+   if translated=={(v[:6],v[6:]) for v in A3}:
+    admissible_pairs.append(((ar,br),(ass,bs)))
+ print(f"independent admissible action pairs mapping the full affine fibers: {len(admissible_pairs)}.")
+ if admissible_pairs: print(f"first admissible pair: {admissible_pairs[0]}")
+ print("PASS: exact comparison against all 24 actions independently on each factor (576 pairs).")
+ print("LIMIT: tests the finite pairing-isometry image; does not include unclassified full Aut(N) actions.")
  print("No group or topological equivalence is inferred.")
 if __name__=="__main__":main()

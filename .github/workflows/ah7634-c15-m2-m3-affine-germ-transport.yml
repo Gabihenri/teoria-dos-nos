@@ -1,0 +1,24 @@
+name: Verify AH.7.634-C15 M2-M3 affine conjugacy transport
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'verificadores/ah7634_c15_m2_m3_affine_germ_transport.py'
+      - 'verificadores/ah7529_c15_class2_central_lift_constraints.py'
+      - 'verificadores/ah7626_c15_local_quotient_germ_reconstruction.py'
+      - 'verificadores/ah7611_c15_component_endpoint_incidence.py'
+      - 'verificadores/ah7613_c15_local_germ_orientation.py'
+      - '.github/workflows/ah7634-c15-m2-m3-affine-germ-transport.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  affine-germ-transport:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Verify M2-M3 affine conjugacy and endpoint-germ transport
+        run: python verificadores/ah7634_c15_m2_m3_affine_germ_transport.py

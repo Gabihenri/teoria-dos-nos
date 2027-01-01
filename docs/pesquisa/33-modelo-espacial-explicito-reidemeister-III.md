@@ -64,12 +64,37 @@ que são distintos. O ponto triplo é uma singularidade da projeção, não uma 
 
 O modelo fornece uma realização espacial normal-form do evento de Reidemeister III e uma isotopia ambiente que o executa. A ordem de alturas \(A>B>C\) corresponde à convenção de sobrepassagem usada na figura. Contudo, o SVG atual é uma ilustração poligonal com coordenadas próprias; não foi demonstrado que seus seis caminhos sejam exatamente as projeções dos fios parametrizados acima sob uma única mudança de coordenadas. A equivalência entre a figura e este modelo normal-form deve ser documentada por uma construção de interpolação/correspondência antes de se declarar que o verificador do SVG certifica a isotopia espacial desenhada.
 
-## 33.5. Limites e próximos passos
+## 33.5. Versão com suporte compacto e fronteira fixa
 
-1. O lema prova uma isotopia ambiente explícita para o modelo de três fios não compactos em \(\mathbb R^3\).
-2. Para a formulação relativa a um disco local com fronteira fixa, é necessário introduzir uma versão com suporte compacto e controlar os colares de fronteira.
-3. A correspondência entre o modelo normal-form e os caminhos poligonais do SVG permanece uma tarefa separada.
-4. Este resultado trata somente Reidemeister III. Não prova os movimentos I e II nem resolve a colagem C15 ou \(Wh(C15)\).
+Escolha uma função suave \(\theta:\mathbb R\to[0,1]\), com \(\theta(s)=0\) para \(s\leq0\) e \(\theta(s)=1\) para \(s\geq1\). Defina
+\[
+\eta(x)=1-\theta\left(\frac{x^2-1/4}{2}\right),\quad
+\rho(y)=1-\theta\left(\frac{y^2-1}{3}\right),\quad
+\zeta(z)=1-\theta\left(\frac{z^2-1}{3}\right).
+\]
+Assim, \(\eta=1\) para \(|x|\leq1/2\) e \(\eta=0\) para \(|x|\geq3/2\); \(\rho=1\) para \(|y|\leq1\) e \(\rho=0\) para \(|y|\geq2\); \(\zeta=1\) para \(|z|\leq1\) e \(\zeta=0\) para \(|z|\geq2\).
+
+Considere o campo vetorial suave
+\[
+V(x,y,z)=\eta(x)\rho(y)\zeta(z)f(z)\,\partial_y,
+\qquad f(z)=\frac{z(z-1)}2.
+\]
+Seu suporte está contido no bloco compacto
+\[
+K=[-3/2,3/2]\times[-2,2]\times[-2,2].
+\]
+O campo se anula numa vizinhança da fronteira de K; seu fluxo, portanto, fixa essa fronteira ponto a ponto e é a identidade fora de K.
+
+Para \(|x|\leq1/2\) e \(|t|\leq1/4\), os três fios permanecem nas regiões onde os cortes valem 1: A tem \(y=0,z=1\); B tem \(|y|=|x|\leq1/2,z=0\); e C tem \(y=-x+t\), logo \(|y|\leq3/4,z=-1\). Nessas regiões, o campo reduz-se a \(f(z)\partial_y\). Como \(f(1)=f(0)=0\) e \(f(-1)=1\), o fluxo fixa A e B e envia exatamente \(C_0(x)\) para \(C_t(x)\).
+
+Como V é suave e compacto-suportado, seu fluxo existe para todo t limitado e cada mapa é um difeomorfismo. A inversa é o fluxo no tempo \(-t\). Isso demonstra uma isotopia ambiente compactamente suportada, relativa à fronteira de K, que realiza o movimento III no sub-tangle central \(|x|\leq1/2\), \(|t|\leq1/4\).
+
+## 33.6. Limites e próximos passos
+
+1. A isotopia compactamente suportada foi demonstrada para o modelo normal-form no sub-tangle central e fixa a fronteira do bloco K.
+2. A correspondência por uma isotopia planar parametrizada entre o modelo normal-form e os seis caminhos poligonais específicos do SVG TN-V-008 ainda não foi demonstrada.
+3. O verificador computacional confere as identidades racionais e as regiões de corte; a existência suave do fluxo e sua propriedade de fixar a fronteira são justificadas analiticamente.
+4. O resultado não prova os movimentos I e II nem resolve a colagem C15 ou \(Wh(C15)\).
 
 ## 33.7. Verificação reproduzível
 

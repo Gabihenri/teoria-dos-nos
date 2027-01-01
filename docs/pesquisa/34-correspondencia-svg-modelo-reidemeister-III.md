@@ -409,3 +409,16 @@ A AH.857 utiliza a lista global de 108 instantes algébricos da candidata PL, qu
 O resultado é um censo exato das amostras e é consistente com a preservação do padrão de cruzamentos. Não se deve promovê-lo a uma prova de constância em toda a célula sem uma demonstração semialgébrica explícita das condições de inclusão. Também não classifica integralmente os instantes algébricos, a ordem over/under ao longo do movimento ou a extensão ambiente. A isotopia permanece em aberto.
 
 Verificador: `verificadores/tn_v_008_global_open_cell_crossing_census.py`. CI `53196507539` aprovada.
+
+
+## 34.36. AH.858 — levantamento espacial e isotopia ambiente da candidata PL
+
+A AH.858 atribui alturas constantes distintas aos fios da candidata linear com extremos fixos: \(z_A=2\), \(z_B=1\), \(z_C=0\). Assim, A permanece acima de B, e B acima de C, para todo parâmetro. Interseções das projeções entre fios distintos não são colisões espaciais, pois as coordenadas verticais são distintas.
+
+A imersão de cada fio é controlada em duas partes. Para segmentos não adjacentes, a CI reexecuta AH.853 (separação algébrica de raízes e cobertura das células) e AH.851 (classificação exata nos instantes algébricos): 169 pares não adjacentes, 59 raízes distintas, 228 células, zero cruzamentos próprios, zero contatos extremo-segmento, zero candidatos de sobreposição e zero degenerações. Para os 32 pares adjacentes, foram examinados 28 instantes de colinearidade; não ocorreu retorno, sobreposição ou segmento de comprimento zero.
+
+A CI `53196742957` foi aprovada. Com os seis extremos fixos e a família PL contínua, esses certificados estabelecem uma família de embeddings do tangle espacial. Pelo teorema de extensão de isotopia para subvariedades compactas, a isotopia de embeddings estende-se a uma isotopia ambiente relativa aos seis extremos.
+
+**Conclusão delimitada:** foi obtida uma isotopia ambiente para a candidata PL específica levantada com alturas constantes \(2,1,0\). Isso fecha a lacuna de altura e de colisão espacial dessa candidata TN-V-008. Não se deve generalizar a conclusão a outras realizações do diagrama sem construir a correspondência pertinente. O argumento do Capítulo 33 e a realização gráfica do Capítulo 34 continuam identificados apenas na medida em que suas hipóteses e mapas são explicitamente conectados.
+
+Verificador: `verificadores/tn_v_008_spatial_lift_embedding.py`. CI `53196742957` aprovada.

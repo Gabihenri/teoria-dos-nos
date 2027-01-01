@@ -610,3 +610,5 @@ Pesquisa C15: AH.7.707 homologada por CI — classificação dos perfis de graus
 
 
 Pesquisa C15: AH.7.708 homologada por CI — distribuição dos diâmetros das árvores geradoras: 1 árvore com diâmetro 3, 6 com diâmetro 4 e 8 com diâmetro 5.
+
+Pesquisa C15: AH.7.709 homologada por CI — distribuição das distâncias entre os 15 pares de vértices em cada uma das 15 árvores geradoras: histograma agregado (75, 68, 52, 22, 8) para distâncias 1 a 5; três perfis de árvore.

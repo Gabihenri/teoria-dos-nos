@@ -438,3 +438,5 @@ O quociente \(W_i=H^1(F_2)/\operatorname{im}H^1(\mathbb Z)\) é útil para conta
 **AH.7.600-C15 (01/01/2027):** corrigido o caminho de importação quebrado em AH.594 e adicionada auditoria estática da sintaxe e das dependências locais AH.594–599; CI pendente.
 
 **AH.7.601-C15 (01/01/2027):** adicionada auditoria da independência da partição de suportes em quatro ordens determinísticas de enumeração, comparando classes como conjuntos de chaves geométricas canônicas; CI pendente.
+
+**AH.7.602-C15 (01/01/2027):** adicionada auditoria da independência da união normalizada de intervalos em relação à escolha de qualquer segmento da classe como representante; CI pendente.

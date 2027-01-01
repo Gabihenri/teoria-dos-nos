@@ -3008,3 +3008,15 @@ obstrução à seção. O resultado permanece no nível finito residual.
 
 Diário: `diario_de_pesquisa/etapa-583cz3ah7-776-c15-extensoes-s3-modulo-residual-2027-01-01.md`.
 CI: run `53130068484` concluído com sucesso (job `verify`, etapa `Verify extensions by residual module`).
+
+### 30.282 — AH.7.777-C15: restrição da classe a C2 e C3
+
+A classe não nula de \(H^2(S_3,R)\) é detectada pelos subgrupos
+de reflexão C2 e se anula no subgrupo de rotações C3. Na extensão
+explícita da AH.776, a rotação possui levantamento de ordem três,
+enquanto todo levantamento de uma reflexão tem quadrado não trivial
+na coordenada central C2. Logo a restrição a C3 cinde e a restrição
+a cada C2 de reflexão não cinde.
+
+Diário: `diario_de_pesquisa/etapa-583cz3ah7-777-c15-restricao-cohomologica-c2-c3-2027-01-01.md`.
+CI: pendente.

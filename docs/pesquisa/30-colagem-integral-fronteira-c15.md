@@ -1313,3 +1313,10 @@ Detalhes: [AH.7.561-C15](../../diario_de_pesquisa/etapa-583cz3ah7-561-c15-regres
 A falha da regressão AH.561 foi localizada na omissão dos termos centrais produzidos ao multiplicar, na ordem canônica, as imagens dos geradores. AH.553 foi corrigida para calcular esse produto explicitamente; a nova CI AH.562 reexecuta a cadeia de naturalidade. A etapa permanece pendente até a CI.
 
 Detalhes: [AH.7.562-C15](../../diario_de_pesquisa/etapa-583cz3ah7-562-c15-correcao-termo-central-ordenacao-transporte-m2-m3-2026-12-31.md).
+
+
+## 30.130 — AH.7.563-C15: recomputação dos padrões de estabilizadores
+
+AH.563 reexecuta os verificadores AH.547–548 com a base saturada corrigida, remove a exigência prévia de cinco padrões por modelo e registra somente o que for efetivamente encontrado. A CI inclui as regressões AH.557, AH.558 e AH.562.
+
+Detalhes: [AH.7.563-C15](../../diario_de_pesquisa/etapa-583cz3ah7-563-c15-recomputacao-padroes-estabilizadores-kernel-corrigido-2026-12-31.md).

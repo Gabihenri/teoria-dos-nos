@@ -582,3 +582,12 @@ CI AH.876 (`53202330164`): **success** para o certificado negativo. A fronteira 
 A auditoria exata dos vértices do SVG produz envoltória convexa de 5 vértices no Before e de 4 vértices no After, após normalizar a translação horizontal do segundo painel. Em ambos, os seis extremos rotulados estão na fronteira e todos os vértices dos caminhos pertencem à envoltória. Pela convexidade, todos os segmentos dos três caminhos também estão contidos no domínio.
 
 CI AH.877 (`53202654133`): **success**. Essa construção resolve a falha de domínio identificada na AH.876: agora os caminhos completos estão cobertos. Não resolve, por si só, a correspondência PL entre as duas envoltórias; o próximo passo precisa construir uma triangulação comum ou um mapa que preserve os seis extremos e os traços interiores.
+
+
+## 34.47. AH.878 — estrutura combinatória exata dos traços
+
+A extração racional dos traços completos fornece, tanto no Before quanto no After, um grafo conexo com 15 vértices e 15 arestas. Seis vértices são extremos de grau 1, seis são vértices intermediários de grau 2 e três são cruzamentos de grau 4. A identidade de Euler dá (F=2).
+
+Cruzamentos Before: AB ((230,250)), AC ((450,250)), BC ((22800/67,20760/67)). Cruzamentos After: AB ((450,370)), AC ((230,370)), BC ((22760/67,20780/67)). CI AH.878 (`53202953739`): **success**.
+
+O perfil abstrato coincide, mas a correspondência marcada ainda precisa ser demonstrada: devem ser preservados os rótulos A/B/C, a ordem dos vértices ao longo de cada fio e a associação de cada cruzamento ao par de fios. O resultado não certifica isotopia 3D.

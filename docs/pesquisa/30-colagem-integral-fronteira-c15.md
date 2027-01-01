@@ -1920,3 +1920,7 @@ O subgrafo formado pelas arestas de carga geodésica máxima tem duas formas nas
 ### 30.229 — AH.7.723-C15: simetrias internas dos subgrafos maximizadores
 
 Em todas as nove órbitas globais, o subgrafo de arestas máximas, com vértices máximos marcados, tem grupo de automorfismos de ordem 2. Quatro órbitas duplas correspondem a K2 com cargas máximas (9,6); uma órbita unitária a K2 com (9,7); e quatro órbitas (duas unitárias e duas duplas) a P3 com (8,8). Em K2, a involução interna troca os extremos marcados; em P3, troca as folhas e fixa o centro marcado. Em termos de árvores: oito K2 (9,6), uma K2 (9,7) e seis P3 (8,8). CI 53118134417 aprovada.
+
+### 30.230 — AH.7.724-C15: composição da simetria local com a involução global
+
+A involução global fixa 3 árvores e forma 6 pares com as outras 12. O suporte do subgrafo maximizador é preservado em 5 árvores; a simetria local coincide com a global no suporte em 2. A ordem da composição das permutações (extensão local por identidade fora do suporte, seguida da involução global) é 2 em 5 árvores, 4 em 2 e 6 em 8. A classificação conjunta distingue 2 árvores fixas com simetrias coincidentes, 1 fixa com simetrias distintas, 2 pareadas com suporte preservado e 10 pareadas com suporte movido. CI 53118370626 aprovada.

@@ -488,3 +488,12 @@ A AH.867 constrói um cisalhamento ambiente dependente de x que corrige a falha 
 CI AH.867 (`53199263544`): **success**. Para (t=-1/4), (x_{AC}=1/2-\sqrt2/2) e (x_{BC}=1-\sqrt5/2); para (t=1/4), (x_{AC}=-1/2+\sqrt2/2) e (x_{BC}=-1+\sqrt5/2). Em ambos os painéis, os três cruzamentos projetados são distintos e interiores quando apropriado.
 
 **Limite:** a correção altera a parametrização geométrica da forma normal. Não foi demonstrado que esta família corrigida seja a mesma candidata PL construída na AH.858 ou a realização SVG TN-V-008. A ponte geométrica permanece em aberto.
+
+
+## 34.37. AH.868 — ordem e unicidade dos cruzamentos em todo o movimento
+
+A AH.868 conclui o censo dos cruzamentos da forma normal corrigida para todo (t\in[-1/4,1/4]). As funções (x/(1-4x^2)) e (2x/(1-4x^2)) são estritamente crescentes em ((-1/2,1/2)) e cobrem toda a reta. Isso prova a existência e unicidade de um cruzamento AC e um BC em cada instante; AB permanece com seu único cruzamento em (x=0).
+
+Para (t<0), a ordem é AC–BC–AB; para (t>0), AB–BC–AC. Em (t=0), os três eventos formam um único ponto triplo na projeção. A CI `53199919302` passou com aritmética simbólica exata, verificando também transversalidade dos cruzamentos e separação espacial pelos níveis distintos dos três fios.
+
+**Limite:** isso fecha a análise paramétrica da nova forma normal, não a ponte entre essa forma normal e o SVG/candidata PL TN-V-008.

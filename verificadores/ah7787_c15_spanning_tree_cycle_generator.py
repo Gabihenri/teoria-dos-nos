@@ -34,17 +34,18 @@ for X in EC:
  edges.append((VA.index(u),VB.index(v),X))
 assert len(VA)==len(VB)==3 and len(edges)==6
 # Deterministic spanning tree by greedy edge order.
-parent={("A",0):None}; tree=[]; chords=[]
+tree=[]; chords=[]
+parent={x:x for x in [("A",i) for i in range(3)]+[("B",i) for i in range(3)]}
+def root(z):
+ while parent[z]!=z:
+  parent[z]=parent[parent[z]]
+  z=parent[z]
+ return z
 for idx,(u,v,X) in enumerate(edges):
  x=("A",u); y=("B",v)
- # union-find
- roots={}
- def root(z):
-  while z in roots: z=roots[z]
-  return z
  rx,ry=root(x),root(y)
  if rx!=ry:
-  roots[ry]=rx; tree.append(idx)
+  parent[ry]=rx; tree.append(idx)
  else: chords.append(idx)
 assert len(tree)==5 and len(chords)==1
 # Independently verify the selected tree is connected and acyclic.

@@ -9,7 +9,7 @@ required = [
     "index.md", "proposal-en.md", "chapter-map-pt.md",
     "submission-checklist.md", "visual-inventory.md",
     "manuscript-standard.md", "author-decisions.md",
-    "audit-capitulos-01-06.md",
+    "audit-capitulos-01-06.md", "ch04-translation-audit.md",
 ]
 for name in required:
     p = BOOK / name
@@ -34,7 +34,7 @@ for n in range(1, 7):
 assert "não pronta" in audit.lower() or "não liberado" in audit.lower(), "audit must not falsely certify sample readiness"
 ch4_en = ROOT / "manuscrito" / "en" / "ch04-reidemeister-moves-draft.md"
 assert ch4_en.is_file() and ch4_en.stat().st_size > 5000, "missing English working translation of chapter 4"
-assert "working english translation" in ch4_en.read_text(encoding="utf-8").lower(), "English draft must be labelled as unreviewed"
+assert "working english translation" in ch4_en.read_text(encoding="utf-8").lower(), "English draft must be labelled as unreviewed"\nassert "*Knotentheorie*" in ch4_en.read_text(encoding="utf-8"), "Reidemeister title spelling not corrected"
 
 visuals = (BOOK / "visual-inventory.md").read_text(encoding="utf-8")
 assert "não aprovado para publicação" in visuals.lower(), "Reidemeister SVG must remain marked not approved until reviewed"
@@ -55,7 +55,7 @@ assert "Wh(C15)" in index and "em aberto" in index.lower()
 assert "Não enviada" in index
 mkdocs = (ROOT / "mkdocs.yml").read_text(encoding="utf-8")
 assert "Livro — Volume I:" in mkdocs and "livro-volume-I/index.md" in mkdocs
-assert "audit-capitulos-01-06.md" in mkdocs
+assert "audit-capitulos-01-06.md" in mkdocs and "ch04-translation-audit.md" in mkdocs
 pages = (ROOT / ".github" / "workflows" / "pages.yml").read_text(encoding="utf-8")
 assert "site/livro-volume-I/index.html" in pages
 assert "site/livro-volume-I/proposal-en/index.html" in pages
@@ -65,7 +65,7 @@ assert "docs/livro-volume-I/index.md" in readme
 master = (ROOT / "indice-mestre.md").read_text(encoding="utf-8")
 assert "Frente editorial prioritária — Livro, Volume I" in master
 
-print("PASS: 8 editorial dossier files exist and are non-empty, including the chapter 1–6 audit.")
+print("PASS: 9 editorial dossier files exist and are non-empty, including the chapter 1–6 and chapter 4 translation audits.")
 print("PASS: chapter 4 English working translation exists and is explicitly marked unreviewed.")
 print("PASS: current chapter documents verified; chapter map and proposal cover 1–43.")
 print("PASS: five known SVG assets exist; Reidemeister SVG remains explicitly unapproved.")

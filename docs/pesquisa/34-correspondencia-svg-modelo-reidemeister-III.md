@@ -229,3 +229,16 @@ Verificador: `verificadores/tn_v_008_global_incidence_graph.py`.
 **Limite:** o grafo cobre incidências detectadas por extremos alinhados; não demonstra exaustividade dos eventos interior-interior nem ausência de eventos não registrados. Compatibilidade topológica global, ordem de alturas e isotopia ambiente permanecem em aberto. Homologação depende da CI AH.840.
 
 Diário: [AH.7.840 — grafo global de incidências finitas](../diario_de_pesquisa/etapa-583cz3ah7-840-tn-v-008-grafo-global-incidencias-2027-01-01.md).
+
+
+## 34.18. AH.7.841 — auditoria de interseção finita nos eventos
+
+A AH.7.839 foi executada com sucesso (CI `53192749270`): 214 raízes algébricas, nenhuma incidência de extremo em segmento finito. A AH.840 também passou (CI `53192885161`) e produziu um grafo vazio, como consequência do resultado anterior. Esses resultados são restritos à classe de incidências testada.
+
+A AH.841 amplia o teste: em cada raiz de cada determinante-fonte, decide os quatro sinais de orientação e testa a condição de interseção própria dos dois segmentos, além dos contatos de extremo em segmento fechado. O objetivo é distinguir raízes de suporte linear que não correspondem a interseções dos segmentos finitos.
+
+Verificador: `verificadores/tn_v_008_finite_segment_event_audit.py`.
+
+**Estado:** CI `53193050732` na fila. Até a conclusão, nenhum resultado numérico da AH.841 é homologado. Mesmo após a CI, a lista de raízes candidata ainda requer prova de exaustividade e tratamento de colinearidade persistente. Não se afirma isotopia ambiente.
+
+Diário: [AH.7.841 — auditoria de interseção finita em todos os eventos algébricos](../diario_de_pesquisa/etapa-583cz3ah7-841-tn-v-008-auditoria-eventos-interseccao-finita-2027-01-01.md).

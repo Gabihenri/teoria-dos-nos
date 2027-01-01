@@ -1,0 +1,19 @@
+name: AH.7.702-C15 quotient by true-twin classes
+on:
+  push:
+    branches: [main]
+    paths:
+      - "verificadores/ah7702_c15_twin_quotient.py"
+      - ".github/workflows/ah7702-c15-twin-quotient.yml"
+      - "verificadores/ah7676_c15_independent_cramer_adjacency_audit.py"
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify twin-class quotient
+        run: python verificadores/ah7702_c15_twin_quotient.py

@@ -82,7 +82,7 @@ def transform_center_candidate(name,k,B,U,F):
  S751=split_basis_mod2(name,k)
  P=base.mm(tuple(tuple(x%2 for x in row) for row in Sinv790),S751,2)
  Pinv=ah.inv(P)
- C1=tuple(
+ C1=(
   (B[0][0],B[0][1],F[0][0],F[0][1]),
   (B[1][0],B[1][1],F[1][0],F[1][1]),
   (0,0,U[0][0],U[0][1]),

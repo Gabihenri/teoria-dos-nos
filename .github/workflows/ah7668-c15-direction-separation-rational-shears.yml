@@ -1,0 +1,18 @@
+name: Verify AH.7.668 directional separation under rational shears
+on:
+  push:
+    paths:
+      - "verificadores/ah7668_c15_direction_separation_rational_shears.py"
+      - "verificadores/ah7658_c15_geometric_hyperplane_dedup_audit.py"
+      - ".github/workflows/ah7668-c15-direction-separation-rational-shears.yml"
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Verify directional separation under rational shears
+        run: python verificadores/ah7668_c15_direction_separation_rational_shears.py

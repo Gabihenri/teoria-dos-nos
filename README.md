@@ -674,3 +674,6 @@ Pesquisa C15 — AH.7.732: fatores de Smith de D=[Γ,Γ] em Λ: M1 (2,2), M2/M3 
 
 
 Pesquisa C15: AH.7.733 — série central inferior dos modelos M1–M3: \(\gamma_n=2^{n-2}D\) para \(n\ge2\), fatores sucessivos C₂×C₂; grupos metabelianos, não nilpotentes e residualmente nilpotentes. CI dedicada a confirmar.
+
+
+Pesquisa C15 — AH.7.734: quocientes nilpotentes \(Q_k=\Gamma/2^kD\), classe \(k+1\), camadas centrais \(C_2\oplus C_2\) e derivado \(C_{2^k}\oplus C_{2^k}\). CI dedicada a confirmar.

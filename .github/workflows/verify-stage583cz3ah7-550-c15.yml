@@ -1,0 +1,22 @@
+name: Execute AH.7.550-C15 integral model equivalence diagnostics
+on:
+  push:
+    branches: [main]
+    paths:
+      - "verificadores/ah7550_c15_integral_model_equivalence.py"
+      - ".github/workflows/verify-stage583cz3ah7-550-c15.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  model-equivalence:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Install exact algebra dependency
+        run: python -m pip install sympy
+      - name: Compare integral models
+        run: python verificadores/ah7550_c15_integral_model_equivalence.py

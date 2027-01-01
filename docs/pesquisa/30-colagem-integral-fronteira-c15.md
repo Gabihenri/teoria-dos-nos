@@ -2901,3 +2901,20 @@ O resultado permanece restrito ao módulo residual finito.
 
 Diário: `diario_de_pesquisa/etapa-583cz3ah7-770-c15-fatoracao-representacao-s4-v4-2027-01-01.md`.
 CI: pendente.
+
+### 30.276 — AH.7.771-C15: homomorfismos equivariantes de V4 em R
+
+Considera-se V4 como módulo pela conjugação de S4 e
+\(R=\mathbf1\oplus V_{nat}\) como módulo residual. A previsão
+teórica é
+\[
+\operatorname{Hom}_{S_3}(V_4,R)\cong\mathbb F_2.
+\]
+Assim, existem dois homomorfismos equivariantes: o nulo e um único
+não nulo, que identifica V4 com o plano natural de R. O verificador
+enumera as 64 aplicações lineares, testa equivariância para todos
+os elementos de G e verifica a injetividade da aplicação não nula.
+A conclusão diz respeito somente aos módulos residuais finitos.
+
+Diário: `diario_de_pesquisa/etapa-583cz3ah7-771-c15-hom-equivariantes-v4-r-2027-01-01.md`.
+CI: pendente.

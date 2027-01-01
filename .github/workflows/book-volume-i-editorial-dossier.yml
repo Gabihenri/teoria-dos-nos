@@ -1,0 +1,24 @@
+name: Book Volume I editorial dossier
+on:
+  push:
+    paths:
+      - 'docs/livro-volume-I/**'
+      - 'verificadores/book_volume_i_editorial_dossier.py'
+      - '.github/workflows/book-volume-i-editorial-dossier.yml'
+      - 'mkdocs.yml'
+      - 'README.md'
+      - 'indice-mestre.md'
+      - '.github/workflows/pages.yml'
+      - 'diagramas/*.svg'
+      - 'figuras/*.svg'
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Verify editorial dossier
+        run: python verificadores/book_volume_i_editorial_dossier.py

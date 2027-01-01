@@ -1,44 +1,40 @@
 # AH.7.813-C15 — centralizadores integrais das classes de reflexão
 
 **Data:** 2027-01-01  
-**Estado:** verificador e workflow criados; CI pendente.
+**Estado:** homologada por CI dedicada; run 53145306172, job verify, etapa Verify integral centralizers of reflection classes.
 
-## Objetivo
+## Resultado
 
-Fechar a análise integral das duas assinaturas da AH.812
-cujo centralizador racional tem dimensão 2.
-
-## Argumento
-
-Nas duas classes, os pares extraídos são matrizes integrais
-A,B com traço zero, determinante −1 e A²=B²=I.
-A dimensão 2 do centralizador racional implica que A e B
-comutam: o centralizador de uma matriz não escalar 2×2
-é a álgebra Q[A], e B pertence a ela. Como B também é
-uma involução não escalar de traço zero, segue B=±A.
-
-Para uma involução integral A com autovalores +1 e −1,
-os reticulados integrais L±=ker(A∓I)∩Z² são primitivos
-de posto 1 e sua soma tem índice finito em Z². Todo
-X∈GL(2,Z) que comuta com A preserva L+ e L−; em cada
-reticulado de posto 1, X atua por +1 ou −1. Portanto
+Para M2 e M3, k=1, as 1024 seções enumeradas foram
+classificadas por assinatura conjunta. Nas duas classes
+de dimensão racional 2 (256 pares em cada classe), todas
+as matrizes satisfazem:
 \[
-C_{GL(2,\mathbb Z)}(A)=\{I,-I,A,-A\}.
+A^2=B^2=I,\quad \operatorname{tr}A=\operatorname{tr}B=0,
+\quad \det A=\det B=-1,\quad B=\pm A.
 \]
-Como B=±A, este é também o centralizador simultâneo.
+Logo, o centralizador simultâneo integral é exatamente
+\[
+C_{GL(2,\mathbb Z)}(A,B)=\{I,-I,A,-A\}.
+\]
 
-## Verificação
+Prova: A é uma involução integral com autovalores +1 e −1.
+Os reticulados L_±=ker(A∓I)∩Z² são de posto 1 e primitivos.
+Todo X∈GL(2,Z) que comuta com A preserva cada L_±;
+como X e X⁻¹ são integrais, sua restrição a cada reticulado
+de posto 1 é multiplicação por ±1. As quatro escolhas
+correspondem a ±I,±A.
 
-O verificador testa B=±A e as relações de involução
-para todas as seções enumeradas em M2/M3, k=1, separadas
-pelas assinaturas. Para a terceira assinatura, recupera
-o resultado da AH.812: centralizador racional escalar e
-centralizador integral {±I}.
+Na terceira classe (512 pares), a dimensão racional do
+centralizador é 1; portanto o centralizador integral é
+{±I}. O resultado é idêntico em M2 e M3.
+
+CI 53145306172: sucesso para todos os 2048 pares.
 
 ## Limites
 
-O resultado fecha os centralizadores integrais dos pares
-de matrizes enumerados no quociente livre do centro.
-Não classifica as órbitas sob todo Γ(2), nem todos os
-automorfismos integrais dos grupos N_v. Não decide a
-cisão integral nem Wh(C15).
+O resultado classifica os centralizadores integrais dos
+pares de matrizes enumerados no quociente livre do centro,
+M2/M3, k=1. Não classifica as órbitas sob todo Γ(2), nem
+todos os automorfismos integrais dos grupos N_v. Não decide
+a cisão integral nem Wh(C15).

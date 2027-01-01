@@ -527,3 +527,7 @@
 
 
 - **AH.7.740-C15** — órbitas de conjugação dos subgrupos abelianos maximais: quatro órbitas da família \(B_v\), cada uma com tamanho \(2^{2k-2}\); \(A_k\) é fixo. CI dedicada pendente.
+
+- **AH.7.738-C15 (corrigida)** — subgrupos abelianos maximais: CI `53124100950` aprovada; contagem `1+2^(2k)`, com `B_v` normal somente para k=1.
+- **AH.7.739-C15 (corrigida)** — quociente central generalizado diedral e interseções: CI `53124105804` aprovada.
+- **AH.7.740-C15** — quatro órbitas de conjugação dos `B_v`, cada uma de tamanho `2^(2k-2)`: CI `53124168408` aprovada.

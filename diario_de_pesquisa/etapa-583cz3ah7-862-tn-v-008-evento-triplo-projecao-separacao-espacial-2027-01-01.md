@@ -31,3 +31,8 @@ Verificador: `verificadores/tn_v_008_projection_triple_event.py`. Workflow: `.gi
 CI AH.862 `53197831267`: **success**. A execução simbólica exata confirmou as abscissas projetadas (x_{AB}=0), (x_{AC}=t), (x_{BC}=t/2); em (t=0), os três cruzamentos projetados coincidem em ((0,0)), enquanto os pontos espaciais são ((0,0,1)), ((0,0,0)) e ((0,0,-1)), distintos. A transformação ambiente (F_t(x,y,z)=(x,y+t z(z-1)/2,z)) tem jacobiano de determinante 1, inversa explícita, fixa A e B e leva (C_0) a (C_t).
 
 A AH.862 certifica, portanto, que no modelo normal-form o evento triplo é uma singularidade da projeção e não uma colisão dos fios. Não estabelece uma identificação ponto a ponto com as poligonais SVG TN-V-008.
+
+
+## Retificação de escopo — AH.866
+
+A transformação explícita (F_t) da AH.862 não fixa os seis extremos da versão compacta (x\in[-1/2,1/2]): os dois extremos de C deslocam-se por ((0,t,0)). Portanto, a conclusão correta da AH.862 é isotopia ambiente da configuração não marcada, não isotopia relativa aos seis extremos. A prova de isotopia relativa aos extremos da AH.858 refere-se à candidata PL distinta e não é transferida automaticamente para a forma normal do Capítulo 33.

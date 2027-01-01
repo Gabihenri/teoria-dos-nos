@@ -1,5 +1,8 @@
 #!/usr/bin/env python3
-"""AH.7.862: exact certification of the Reidemeister-III projection event."""
+"""AH.7.862: exact certification of the Reidemeister-III projection event.
+
+All identities are symbolic over the rationals.
+"""
 import sympy as sp
 
 x,t=sp.symbols("x t", real=True)

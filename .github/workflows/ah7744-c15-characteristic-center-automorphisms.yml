@@ -1,0 +1,17 @@
+name: AH.7.744-C15 characteristic center automorphisms
+on:
+  push:
+    paths:
+      - 'verificadores/ah7744_c15_characteristic_center_automorphisms.py'
+      - '.github/workflows/ah7744-c15-characteristic-center-automorphisms.yml'
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Verify center automorphism parameters
+        run: python verificadores/ah7744_c15_characteristic_center_automorphisms.py

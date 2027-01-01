@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" role="img" aria-labelledby="title desc">
 <title id="title">Reidemeister move I: creation and removal of a curl</title>
-<desc id="desc">Two states of one oriented arc are shown side by side. The left state is a simple arc with no crossing. The right state has one curl and exactly one transverse self-crossing. At the crossing the horizontal branch is overpassing; a white interruption in the loop branch marks the underpass. A double arrow indicates the reversible local move.</desc>
+<desc id="desc">Two states of one oriented arc are shown side by side. The left state is a simple arc with no crossing. The right state is one continuous immersed arc with a curl and exactly one transverse self-crossing. The two branches at the crossing have different tangent directions; a white interruption marks the underpassing branch and the uninterrupted branch is the overpass. A double arrow indicates the reversible local move.</desc>
 <defs>
   <marker id="arrow" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto">
     <path d="M1 1 L10 6 L1 11" fill="none" stroke="#344054" stroke-width="1.8"/>
@@ -28,13 +28,13 @@
 <text x="285" y="365" text-anchor="middle" class="label">one embedded arc</text>
 <text x="285" y="392" text-anchor="middle" class="small">zero crossings</text>
 <!-- The loop branch is drawn first and interrupted at the crossing. -->
-<path class="curve" d="M915 270 C915 220 850 205 850 150 C850 75 1000 75 1000 150 C1000 205 915 220 915 270"/>
-<path class="gap" d="M915 258 C915 250 915 242 915 234"/>
+<path class="curve" d="M735 330 C820 330 875 295 915 270 C955 245 970 170 900 150 C820 130 820 215 875 240 C895 250 895 250 915 270 C955 310 1005 330 1095 330"/>
+<path class="gap" d="M900 255 L930 285"/>
 <!-- Horizontal branch is the overpassing branch at the unique crossing. -->
-<path class="curve" d="M735 270 C825 270 1005 270 1095 270" marker-end="url(#end)"/>
-<text x="915" y="415" text-anchor="middle" class="label">one curl, one crossing</text>
+<path class="curve" d="M735 330 C820 330 875 295 915 270 M915 270 C955 310 1005 330 1095 330" marker-end="url(#end)"/>
+<text x="915" y="415" text-anchor="middle" class="label">one continuous arc, one self-crossing</text>
 <path class="arrow" d="M545 255 L650 255" marker-end="url(#arrow)"/>
 <path class="arrow" d="M650 285 L545 285" marker-end="url(#arrow)"/>
 <text x="600" y="225" text-anchor="middle" class="small">local move</text>
-<text x="915" y="475" text-anchor="middle" class="small">Horizontal branch over; vertical loop branch under</text>
+<text x="915" y="475" text-anchor="middle" class="small">First diagonal branch over; second diagonal branch under</text>
 </svg>

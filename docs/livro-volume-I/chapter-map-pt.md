@@ -7,7 +7,7 @@ Esta matriz audita o estado do material encontrado em docs/pesquisa/ e separa do
 | 1 | Programa, convenções e método matemático | Existe: 01-programa-e-metodo.md | Converter em introdução de livro; explicitar pré-requisitos e notação. |
 | 2 | Estudo geométrico: projeções entre planos normais | Existe: 02-estudo-de-caso-ah-722.md | Decidir inclusão no corpo, interlúdio ou suplemento; hoje é um estudo AH estreito. |
 | 3 | Teorema de Reidemeister | Existe: 03-teorema-reidemeister-demonstracao-auditada.md | Auditoria externa da prova e das hipóteses suave/PL; fontes primárias. |
-| 4 | Os três movimentos de Reidemeister | Existe: 04-movimentos-reidemeister-modelos-locais.md | Uniformizar convenções e conferir diagramas I–III. |
+| 4 | Os três movimentos de Reidemeister | Fonte PT existente; tradução de trabalho EN em manuscrito/en/ch04-reidemeister-moves-draft.md | Revisão matemática/visual e referências completas; tradução ainda não aprovada. |
 | 5 | Nó trivial e enlace de Hopf | Existe: 05-no-trivial-e-enlace-de-hopf.md | Revisar linking number, orientação e normalizações polinomiais. |
 | 6 | Poder de distinção e limites dos invariantes | Existe: 06-poder-de-distincao-e-limites-dos-invariantes.md | Construir tabela comparativa e inserir exemplos/contraexemplos. |
 | 7 | Cirurgias de Dehn no trevo e geometria de Seifert | Existe: 07-cirurgias-dehn-trevo-geometria-seifert.md | Auditoria de sinais, inclinações e convenções de Seifert. |

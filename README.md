@@ -850,3 +850,6 @@ Nos casos não triviais, a ação em C₀/Γ(2) tem núcleo V₄ e imagem S₃, 
 
 
 **AH.7.844 — síntese TN-V-008:** criado verificador que reexecuta e reconcilia os certificados AH.841, AH.836 e AH.843. A síntese é uma auditoria de consistência entre rotinas, não uma prova de isotopia. CI própria pendente de confirmação.
+
+
+**AH.7.844 — CI aprovada (`53193746538`):** a síntese reexecutou os verificadores de eventos finitos, células racionais e colinearidade persistente, confirmando os invariantes esperados. Isotopia ambiente permanece sem certificação.

@@ -1257,3 +1257,10 @@ Detalhes: [AH.7.553-C15](../../diario_de_pesquisa/etapa-583cz3ah7-553-c15-transp
 Se \(F:N_3\to N_2\) é isomorfismo com \(F\varphi_3=\varphi_2F\) e \(F(u_3)=u_2\), então a mudança \(\varphi_3'=\operatorname{Inn}(x)\varphi_3\), \(u_3'=x\varphi_3(x)u_3\) é transportada por \(F\) para a mesma mudança com elemento \(F(x)\). A identidade decorre da propriedade homomórfica e do intertwining. O verificador inclui testes finitos de regressão; a CI ainda precisa confirmar a implementação.
 
 Detalhes: [AH.7.554-C15](../../diario_de_pesquisa/etapa-583cz3ah7-554-c15-naturalidade-mudancas-secao-m2-m3-2026-12-31.md).
+
+
+## 30.122 — AH.7.555-C15: covariância dos levantamentos centrais
+
+Para \(F:N_3\to N_2\) induzida por \(P^{-1}\), o vetor de expoentes transforma-se por \(v_2=P^{-1}v_3\). Logo, o levantamento central \(L_{r_3}(v_3,k)=(v_3,k+r_3^Tv_3)\) corresponde a \(L_{r_2}\), com \(r_2=P^Tr_3\pmod2\). A igualdade \(r_2^Tv_2=r_3^Tv_3\) prova a comutatividade do transporte. A verificação computacional de todos os 16 vetores está pendente.
+
+Detalhes: [AH.7.555-C15](../../diario_de_pesquisa/etapa-583cz3ah7-555-c15-covariancia-levantamentos-centrais-m2-m3-2026-12-31.md).

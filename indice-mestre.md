@@ -589,3 +589,4 @@
 - **AH.7.782-C15** — Sylow D₈ distintos intersectam em V₄ e quaisquer dois geram S₄; CI pendente.
 - **AH.7.783-C15** — ação de S₄ sobre V₄ tem imagem GL(2,2)≅S₃; três involuções locais compatíveis; CI pendente.
 - **AH.7.784-C15** — pré-imagens dos Sylow se intersectam em π⁻¹(V₄) e geram E; colagem exige anular núcleo do produto amalgamado; CI pendente.
+- **AH.7.785-C15** — ker(D₈ *_V₄ D₈ → S₄) ≅ ℤ por Bass–Serre e característica de Euler; cisão equivale a anular a imagem do gerador; CI pendente.

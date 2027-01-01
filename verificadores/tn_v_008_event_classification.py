@@ -82,7 +82,7 @@ def main():
                 signs=tuple(sign_at_root(source,(lo,hi),target) for target in pp)
                 proper=signs[0]*signs[1]<0 and signs[2]*signs[3]<0
                 kind=("proper-intersection-at-event" if proper else
-                      "collinear-or-tangent-contact" if 0 in signs else
+                      "orientation-zero-event-needs-finite-segment-test" if 0 in signs else
                       "no-finite-segment-intersection")
                 records.append((key,str((lo,hi)),mult,signs,kind))
     counts={}
@@ -92,6 +92,7 @@ def main():
     print("Classification counts:",counts)
     print("Representative classifications:")
     for r in records[:16]:print(r)
+    print("A zero orientation is only a candidate event; finite-segment incidence is not inferred.")
     print("Exact rational interval signs; no floating point used.")
     print("Global simultaneous-event compatibility and spatial height lift remain open.")
 if __name__=="__main__":main()

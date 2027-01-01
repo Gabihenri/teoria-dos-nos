@@ -1,0 +1,19 @@
+name: AH.7.761-C15 residual kernel mod-2 quotient
+on:
+  push:
+    paths:
+      - 'verificadores/ah7761_c15_residual_kernel_mod2_quotient.py'
+      - 'verificadores/ah7754_c15_integral_automorphism_kernel.py'
+      - 'verificadores/ah7752_c15_automorphism_kernel.py'
+      - '.github/workflows/ah7761-c15-residual-kernel-mod2-quotient.yml'
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Verify residual kernel mod-2 quotient
+        run: python verificadores/ah7761_c15_residual_kernel_mod2_quotient.py

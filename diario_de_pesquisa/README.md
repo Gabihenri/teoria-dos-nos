@@ -1434,3 +1434,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa AH.7.593-C15 — suportes afins e relações entre intervalos — 01/01/2027](etapa-583cz3ah7-593-c15-suportes-retas-intervalos-2027-01-01.md) — auditoria exata no cubo fundamental.
 
 - [Etapa AH.7.594-C15 — equivalência de suportes por translações inteiras — 01/01/2027](etapa-583cz3ah7-594-c15-equivalencia-suportes-translacoes-2027-01-01.md) — quociente por translações inteiras.
+
+- [Etapa AH.7.595-C15 — axiomas da equivalência de suportes — 01/01/2027](etapa-583cz3ah7-595-c15-axiomas-equivalencia-suportes-2027-01-01.md) — verificação de reflexividade, simetria e transitividade.

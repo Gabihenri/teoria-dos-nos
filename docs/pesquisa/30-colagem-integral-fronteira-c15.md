@@ -2933,7 +2933,7 @@ O resultado não se transfere automaticamente à extensão integral
 \(1\to C_0\to E\to S_4\to1\), nem à ação em \(\Gamma(2)\).
 
 Diário: `diario_de_pesquisa/etapa-583cz3ah7-772-c15-complementos-extensao-s4-v4-2027-01-01.md`.
-CI: pendente.
+CI: run `53129378325` concluído com sucesso (job `verify`, etapa `Verify complements of V4`).
 
 ### 30.278 — AH.7.773-C15: cohomologia de S3 no módulo natural
 

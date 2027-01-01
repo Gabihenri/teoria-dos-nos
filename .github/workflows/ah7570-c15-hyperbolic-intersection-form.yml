@@ -19,5 +19,9 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.x'
+      - name: Verify unimodular rank-two normalization
+        run: python verificadores/ah7505_c15_intersection_form_constraints.py
+      - name: Verify spin structures
+        run: python verificadores/ah7506_c15_spin_lifts.py
       - name: Verify even unimodular rank-two form and basis change
         run: python verificadores/ah7570_c15_hyperbolic_intersection_form.py

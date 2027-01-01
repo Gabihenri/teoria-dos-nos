@@ -1,0 +1,24 @@
+name: Verify AH.7.569-C15 complete mod-2 H1 cup tables
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'verificadores/ah7569_c15_complete_mod2_h1_cup_table.py'
+      - 'verificadores/ah7568_c15_h2_bar_pairing.py'
+      - 'verificadores/ah7516_c15_bar_tor_cycles.py'
+      - 'verificadores/ah7531_c15_full_class2_relation_audit.py'
+      - '.github/workflows/ah7569-c15-complete-mod2-h1-cup-table.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  complete-mod2-cup-table:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Verify complete mod-2 H1 cup tables
+        run: python verificadores/ah7569_c15_complete_mod2_h1_cup_table.py

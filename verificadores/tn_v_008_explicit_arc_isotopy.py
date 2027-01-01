@@ -123,8 +123,9 @@ def verify_convex_reference(poly):
 def main():
     transport=bridge.transport
     root=ET.parse(transport.SVG).getroot()
-    model=tuple((sp.Rational(p[0].numerator,p[0].denominator),sp.Rational(p[1].numerator,p[1].denominator)) for p in transport.MODEL)
-    src=model;tgt=bridge.target_boundary(src)
+    model_q=tuple((Q(x),Q(y)) for x,y in transport.MODEL)
+    src=tuple((sp.Rational(x),sp.Rational(y)) for x,y in transport.MODEL)
+    tgt=bridge.target_boundary(src)
     total_triangles=0
     for panel in ("before","after"):
         targets=bridge.target_paths(panel)
@@ -132,7 +133,7 @@ def main():
         center=tuple(Q(x) for x in transport.CENTERS[panel])
         for name in ("A","B","C"):
             raw=transport.parse_path(root,f"riii-{panel}-{name}")
-            source=tuple(simp(p) for p in transport.transport_path(raw,poly,center,model))
+            source=tuple(simp(p) for p in transport.transport_path(raw,poly,center,model_q))
             target=tuple(simp(p) for p in bridge.split_map_path(targets[name],src,tgt))
             n=max(len(source)-1,len(target)-1)
             S=resample(source,n);T=resample(target,n)

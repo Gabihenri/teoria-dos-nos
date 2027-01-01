@@ -28,7 +28,7 @@ def mv(A,v):return tuple(sum(A[i][j]*v[j] for j in range(4)) for i in range(4))
 def canonical_edge(p,q):return (p,q) if p<q else (q,p)
 
 def families_for(H):
- dirs={tuple(int(i==j) for j in range(4)) for j in range(4)}
+ dirs={tuple(int(i==j) for i in range(4)) for j in range(4)}
  dirs.update(tuple(row) for row in H)
  canon=lambda n:min(tuple(n),tuple(-v for v in n))
  dirs={canon(n) for n in dirs}

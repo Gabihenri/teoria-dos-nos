@@ -3055,3 +3055,16 @@ integral de C0 por S4.
 
 Diário: `diario_de_pesquisa/etapa-583cz3ah7-779-c15-criterio-local-global-cisao-residual-2027-01-01.md`.
 CI: run `53130443639` concluído com sucesso (job `verify`, etapa `Verify local-global splitting criterion`).
+
+### 30.285 — AH.7.780-C15: Sylow 2 e limites da restrição integral
+
+S4 possui três subgrupos de Sylow 2, todos isomorfos a D8,
+conjugados e de índice 3. Para coeficientes abelianos em uma
+situação de módulo, transferência-restrição dá
+\(\mathrm{cor}\circ\mathrm{res}=3\,id\); assim, a restrição
+é injetiva na parte 2-primária. A conclusão não vale para torsão
+arbitrária, e C0 não é em geral um módulo abeliano, pois contém
+Gamma(2). A extensão integral requer análise não abeliana própria.
+
+Diário: `diario_de_pesquisa/etapa-583cz3ah7-780-c15-sylow2-restricao-integral-limites-2027-01-01.md`.
+CI: pendente.

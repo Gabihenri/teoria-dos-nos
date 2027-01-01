@@ -1416,3 +1416,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa AH.7.584-C15 — auditoria dos extremos — 01/01/2027](etapa-583cz3ah7-584-c15-auditoria-extremos-incidencias-2027-01-01.md) — auditoria racional dos extremos dos segmentos.
 
 - [Etapa AH.7.585-C15 — classes toroidais dos extremos — 01/01/2027](etapa-583cz3ah7-585-c15-classes-extremos-toro-2027-01-01.md) — classes racionais módulo \(\mathbb Z^4\).
+
+- [Etapa AH.7.586-C15 — incidência extremos-segmentos — 01/01/2027](etapa-583cz3ah7-586-c15-incidencia-extremos-segmentos-2027-01-01.md) — relação de incidência e invariância afim.

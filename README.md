@@ -903,3 +903,6 @@ Nos casos não triviais, a ação em C₀/Γ(2) tem núcleo V₄ e imagem S₃, 
 
 
 **AH.7.857 — censo das células abertas:** CI `53196507539` aprovada. As 108 raízes globais delimitam 109 células; em uma amostra racional de cada célula, os três pares de fios têm exatamente um ponto geométrico de cruzamento, com uma incidência segmentar por par. A conclusão é restrita às amostras exatas, não à constância em toda a célula, à informação over/under ou à isotopia ambiente.
+
+
+**AH.7.858 — levantamento espacial homologado:** CI `53196742957` (success). A execução revalidou a ausência de auto-interseções nos pares não adjacentes e classificou os eventos algébricos de auto-incidência; auditou ainda 32 pares adjacentes e 28 instantes de colinearidade, sem retorno, sobreposição ou degeneração. Com alturas constantes `z_A=2`, `z_B=1`, `z_C=0`, a ordem A>B>C é estrita em todo o parâmetro. A candidata PL levantada é uma família de embeddings do tangle com extremos fixos e admite extensão ambiente relativa aos extremos. A conclusão limita-se à candidata explicitamente construída.

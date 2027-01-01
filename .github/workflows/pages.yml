@@ -1,5 +1,5 @@
 name: Publicar site no GitHub Pages
-# Rebuild editorial HEAD after AH.7.572-590 Bockstein, Sq1 and integer-translation stages
+# Rebuild editorial HEAD after AH.7.572-591 Bockstein, Sq1 and aligned-interval stages
 # Final editorial rebuild after AH.7.443-C15 through AH.7.446-C15.
 on:
   push:

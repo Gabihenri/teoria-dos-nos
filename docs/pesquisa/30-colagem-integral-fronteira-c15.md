@@ -1437,3 +1437,20 @@ Os grupos são \((\mathbb Z/2)^2\) em M1 e \(\mathbb Z/2\) em M2/M3. Portanto, o
 AH.568 identifica as reduções dos geradores torsionais de \(H^2\) como \([b_0],[b_1]\) em M1 e \([b_3]\) em M2/M3. A construção explícita dos cociclos que formam a base dual em \(\operatorname{Tor}H^3\), e portanto a matriz do pareamento em bases geométricas fixadas, permanece aberta. O pareamento de ligação não é a torção de Whitehead.
 
 Verificador: \`verificadores/ah7571_c15_torsion_linking_pairing.py\`. CI AH.571 pendente.
+
+
+## 30.139. Cociclos integrais de Bockstein em grau três (AH.7.572-C15)
+
+Para cada cociclo normalizado \(f:G^2\to\mathbb F_2\) da base AH.567, seja \(\widetilde f:G^2\to\{0,1\}\) seu levantamento inteiro canônico. A cocadeia
+\[
+B_f(g,h,k)=\frac{\widetilde f(h,k)-\widetilde f(gh,k)+\widetilde f(g,hk)-\widetilde f(g,h)}{2}
+\]
+é integral porque \(f\) satisfaz a identidade de cociclo módulo dois. Além disso,
+\[
+\delta B_f=\frac12\delta^2\widetilde f=0,
+\]
+de modo que \(B_f\) é um cociclo integral normalizado de grau três e representa o Bockstein de \(f\) para a sequência \(0\to\mathbb Z\xrightarrow{2}\mathbb Z\to\mathbb F_2\to0\).
+
+AH.572 constrói seis fórmulas em M1 e quatro em M2/M3, uma para cada vetor da base de \(H^2(-;\mathbb F_2)\). A construção é explícita ao nível de cocadeias globais. Ainda não identifica quais combinações são não nulas ou independentes em \(H^3(-;\mathbb Z)\): isso requer avaliar em ciclos integrais de grau três ou obter um complexo de cadeias com redução Smith/Hermite. Portanto, não se deve confundir a existência de representantes cociclos com uma base da torção de \(H^3\).
+
+Verificador: \`verificadores/ah7572_c15_integral_bockstein_3cocycles.py\`. CI AH.572 pendente.

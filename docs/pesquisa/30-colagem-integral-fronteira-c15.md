@@ -1278,3 +1278,10 @@ Detalhes: [AH.7.556-C15](../../diario_de_pesquisa/etapa-583cz3ah7-556-c15-correc
 As frequências anteriores de M3 não devem ser reutilizadas porque a base usada era um sub-reticulado de índice 3. AH.557 enumera novamente as tuplas de relações admissíveis e os subgrupos de resíduos em \(\mathbb F_2^2\), usando a base saturada corrigida. Os novos valores serão incorporados após aprovação da CI.
 
 Detalhes: [AH.7.557-C15](../../diario_de_pesquisa/etapa-583cz3ah7-557-c15-recomputacao-estabilizadores-base-saturada-m3-2026-12-31.md).
+
+
+## 30.125 — AH.7.558-C15: covariância dos estabilizadores M2–M3
+
+A base saturada corrigida de M3 é a imagem pela matriz unimodular \(P\) da base de M2. AH.558 testa se o transporte de AH.553 preserva exatamente os subgrupos coordenados de \(\mathbb F_2^2\), e não apenas suas cardinalidades. A conclusão permanece restrita ao ansatz finito de classe dois.
+
+Detalhes: [AH.7.558-C15](../../diario_de_pesquisa/etapa-583cz3ah7-558-c15-covariancia-estabilizadores-transporte-m2-m3-2026-12-31.md).

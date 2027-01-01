@@ -1,0 +1,23 @@
+name: Verify AH.7.572-C15 integral Bockstein 3-cocycles
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'verificadores/ah7572_c15_integral_bockstein_3cocycles.py'
+      - 'verificadores/ah7568_c15_h2_bar_pairing.py'
+      - 'verificadores/ah7531_c15_full_class2_relation_audit.py'
+      - '.github/workflows/ah7572-c15-integral-bockstein-3cocycles.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  bockstein-3-cocycles:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Verify integral Bockstein representatives
+        run: python verificadores/ah7572_c15_integral_bockstein_3cocycles.py

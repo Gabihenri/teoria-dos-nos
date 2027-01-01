@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""AH.7.835: exact isolation of candidate-movie event roots.
+"""AH.7.835: exact isolation (workflow-triggered revision) of candidate-movie event roots.
 
 Uses SymPy's exact rational polynomial arithmetic and real-root isolation.
 It reports all roots in the open time interval, but does not by itself

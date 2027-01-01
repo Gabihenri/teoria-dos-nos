@@ -1,0 +1,18 @@
+name: AH.7.814-C15 Gamma(2) pair stabilizers
+on:
+  push:
+    paths:
+      - 'verificadores/ah7814_c15_gamma2_pair_stabilizers.py'
+      - 'diario_de_pesquisa/etapa-583cz3ah7-814-c15-estabilizadores-gamma2-pares-2027-01-01.md'
+      - '.github/workflows/ah7814-c15-gamma2-pair-stabilizers.yml'
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Verify Gamma(2) pair stabilizers
+        run: python verificadores/ah7814_c15_gamma2_pair_stabilizers.py

@@ -42,11 +42,16 @@ def verify_lift(q1,q2,A,C):
  def mul(q,x,y):
   u,z=x;v,w=y
   return tuple((u[i]+v[i])%2 for i in range(3)),xor(xor(z,w),ext.bilinear_f(q,u,v))
- elems=[(u,z) for u in V for z in Z]
- for x in elems:
-  for y in elems:
-   assert Phi(mul(q1,x,y))==mul(q2,Phi(x),Phi(y))
- assert len({Phi(x) for x in elems})==len(elems)
+ # Bilinear cocycle identity is checked on all 64 pairs in V.
+ for u in V:
+  for v in V:
+   lhs=xor(ext.bilinear_f(q2,ah.mv(A,u),ah.mv(A,v)),C(ext.bilinear_f(q1,u,v)))
+   rhs=xor(h(tuple((u[i]+v[i])%2 for i in range(3))),xor(h(u),h(v)))
+   assert lhs==rhs
+ # A and C are invertible, so Phi is bijective; the cocycle
+ # identity above proves the homomorphism law on the full group.
+ assert len({ah.mv(A,u) for u in V})==8
+ assert len({C(z) for z in Z})==16
  return Phi
 def main():
  for k in (1,2,3):

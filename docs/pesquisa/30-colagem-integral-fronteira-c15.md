@@ -3210,6 +3210,6 @@ b~'a~'=cx e a identidade não abeliana fornece
 \]
 Esta fórmula descreve exatamente a variação do defeito com a
 escolha dos levantamentos. Ainda não calculamos a ação alpha_x
-nem o elemento x^3 no C0 integral. O cálculo no modelo finito verificou, para (M1,k=1), (M1,k=2), (M2,k=2) e (M3,k=2), que nenhuma das 64 combinações de mapas centrais C0 torna a²=b²=1; para cada escolha canônica de C, 64×64 twists de H dão 64/4096 pares com a²=b²=1 e 32/4096 que também anulam (ba)³. Isso não constrói seções dos fatores D8, pois faltam os demais geradores e suas relações. CI: run 53133756424 concluído com sucesso (job verify, etapa Verify lift defect in finite model). O cálculo não é uma prova de cisão ou não cisão da extensão integral.
+nem o elemento x^3 no C0 integral. O cálculo no modelo finito verificou, para (M1,k=1), (M1,k=2), (M2,k=2) e (M3,k=2), que nenhuma das 64 combinações de mapas centrais compatíveis no resíduo módulo 2 de C0 torna a²=b²=1; para cada escolha canônica de C, 64×64 twists de H dão 64/4096 pares com a²=b²=1 e 32/4096 que também anulam (ba)³. Isso não constrói seções dos fatores D8, pois faltam os demais geradores e suas relações. CI: run 53133756424 concluído com sucesso (job verify, etapa Verify lift defect in finite model). O cálculo não é uma prova de cisão ou não cisão da extensão integral.
 
 Diário: diario_de_pesquisa/etapa-583cz3ah7-789-c15-levantamentos-defeito-palavra-ba-cubo-2027-01-01.md.

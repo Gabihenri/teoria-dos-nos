@@ -1,0 +1,18 @@
+name: AH.7.770-C15 residual representation factorization
+on:
+  push:
+    paths:
+      - 'verificadores/ah7762_c15_residue_conjugation_action.py'
+      - 'diario_de_pesquisa/etapa-583cz3ah7-770-c15-fatoracao-representacao-s4-v4-2027-01-01.md'
+      - '.github/workflows/ah7770-c15-residual-representation-factorization.yml'
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Verify residual representation factorization
+        run: python verificadores/ah7762_c15_residue_conjugation_action.py

@@ -1,0 +1,18 @@
+name: AH.7.783-C15 shared V4 conjugation compatibility
+on:
+  push:
+    paths:
+      - 'verificadores/ah7783_c15_shared_v4_conjugation_compatibility.py'
+      - 'diario_de_pesquisa/etapa-583cz3ah7-783-c15-compatibilidade-conjugacao-v4-comum-2027-01-01.md'
+      - '.github/workflows/ah7783-c15-shared-v4-compatibility.yml'
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Verify shared V4 conjugation compatibility
+        run: python verificadores/ah7783_c15_shared_v4_conjugation_compatibility.py

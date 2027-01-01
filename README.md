@@ -380,3 +380,5 @@ O quociente \(W_i=H^1(F_2)/\operatorname{im}H^1(\mathbb Z)\) é útil para conta
 **AH.7.571-C15 (01/01/2027):** classifica abstratamente o pareamento de ligação torsional perfeito \(\operatorname{Tor}H^2\times\operatorname{Tor}H^3\to\mathbb Q/\mathbb Z\). Como os grupos são \((\mathbb Z/2)^2\), \(\mathbb Z/2\), \(\mathbb Z/2\), o tipo abstrato é o pareamento padrão com matrizes identidade de ordens 2,1,1. As bases duais geométricas em \(H^3\) permanecem abertas. CI pendente.
 
 **AH.7.572-C15 (01/01/2027):** constrói, para cada gerador da base de \(H^2(M_i;\mathbb F_2)\), o cociclo integral global de grau três \(B_f=\delta\widetilde f/2\), representante explícito do Bockstein. A construção fornece 6/4/4 fórmulas; a independência e as combinações não nulas em \(H^3(\mathbb Z)\) ainda dependem de avaliação em ciclos integrais. CI pendente.
+
+**AH.7.573-C15 (01/01/2027):** a sequência exata de coeficientes determina \(\dim\ker\beta_2=4,3,3\) e \(\dim\operatorname{im}\beta_2=2,1,1\) em M1/M2/M3. O núcleo é a imagem da redução integral; suas coordenadas explícitas na base AH.567 ainda não foram calculadas. CI pendente.

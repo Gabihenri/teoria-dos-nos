@@ -54,27 +54,44 @@ def find_generators(G):
    if gp_order(s)==2 and gp_order(t)==3 and gp_order(gp_mul(s,t))==4 and len(gp_closure([s,t]))==24:
     return "S4",s,t
  raise AssertionError("presentation generators not found")
+def all_lifts(q,A,B):
+ # Every solution h to the cocycle equation differs from the
+ # canonical quadratic h0 by a linear map V -> Z(F2)^4.
+ base=sec.candidates(q,A,B)
+ out=[]
+ for A0,C,h0 in base:
+  for bits in product(range(2),repeat=12):
+   L=tuple(tuple(bits[4*i+j] for j in range(3)) for i in range(4))
+   def h(u,h0=h0,L=L):
+    lin=tuple(sum(L[i][j]*u[j] for j in range(3))%2 for i in range(4))
+    return sec.xor(h0(u),lin)
+   out.append((A0,C,h))
+ return out
+def order_filtered(q,A,B,n):
+ out=[]
+ for x in all_lifts(q,A,B):
+  if lift_id(lift_pow(x,n)):out.append(x)
+ return out
 def main():
  for name in ("M2","M3"):
   for k in (1,2,3):
    q=ah.split_data(name,k);G=set(ah.liftable(name,k))
    kind,g1,g2=find_generators(G)
-   C1=sec.candidates(q,*g1);C2=sec.candidates(q,*g2)
-   # A homomorphic section exists iff some generator lifts satisfy
-   # the defining presentation relations; the projections generate G.
+   if kind=="D8":
+    C1=order_filtered(q,*g1,4);C2=order_filtered(q,*g2,2)
+   else:
+    C1=order_filtered(q,*g1,2);C2=order_filtered(q,*g2,3)
    solutions=[]
    for x,y in product(C1,C2):
     if kind=="D8":
-     ok=(lift_id(lift_pow(x,4)) and lift_id(lift_pow(y,2))
-         and same(lift_mul(lift_mul(y,x),y),lift_pow(x,3)))
+     ok=same(lift_mul(lift_mul(y,x),y),lift_pow(x,3))
     else:
-     ok=(lift_id(lift_pow(x,2)) and lift_id(lift_pow(y,3))
-         and lift_id(lift_pow(lift_mul(x,y),4)))
+     ok=lift_id(lift_pow(lift_mul(x,y),4))
     if ok:solutions.append((x,y))
-   print(f"{name}, k={k}: quotient={kind}; generator fibers=({len(C1)},{len(C2)}); relation-satisfying lift pairs={len(solutions)}")
+   print(f"{name}, k={k}: quotient={kind}; order-compatible generator lifts=({len(C1)},{len(C2)}); full relation-satisfying pairs={len(solutions)}")
    if solutions:
     print("  PASS: a homomorphic section exists for this finite quotient.")
    else:
-    print("  NO PRESENTATION-LIFT PAIR: no section exists in this finite model.")
- print("LIMIT: finite quotient sections do not establish splitting of the integral Aut(N_v) extension.")
+    print("  NO SECTION: no lifts of the presentation generators satisfy all defining relations.")
+ print("LIMIT: this is an exact finite-quotient obstruction/test, not a decision of the integral Aut(N_v) extension.")
 if __name__=="__main__":main()

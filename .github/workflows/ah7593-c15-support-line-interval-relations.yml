@@ -1,0 +1,20 @@
+name: Verify AH.7.593-C15 support-line interval relations
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'verificadores/ah7593_c15_support_line_interval_relations.py'
+      - '.github/workflows/ah7593-c15-support-line-interval-relations.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  support-line-audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Compare exact support lines and intervals
+        run: python verificadores/ah7593_c15_support_line_interval_relations.py

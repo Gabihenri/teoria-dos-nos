@@ -740,3 +740,5 @@ A prioridade imediata é preparar o Livro, Volume I de Teoria dos Nós. Dossiê 
 - **AH.7.850 — homologada com escopo restrito:** CI `53194804431` aprovada. 59 registros par-evento classificados; zero padrões de cruzamento próprio e zero padrões inconclusivos desse tipo. Os contatos de extremos em segmentos finitos não foram testados; simplicidade integral dos fios e isotopia não estão certificadas.
 
 - **AH.7.851 — homologada:** CI `53194987674` aprovada. Nos 59 registros par-evento algébricos, foram encontrados zero cruzamentos próprios, zero contatos extremo-segmento, zero candidatos a sobreposição e zero segmentos degenerados. Escopo limitado à lista atual de eventos; não constitui prova de isotopia.
+
+- **AH.7.852 — homologada:** CI `53195167228` aprovada. 169 pares de segmentos, 59 raízes isoladas e 283 células temporais abertas; zero cruzamentos próprios nas células, zero orientações persistentemente nulas e zero interseções nos diagramas extremos. Com AH.851, não há auto-interseções no inventário atual da candidata; exaustividade e isotopia ambiente permanecem ressalvas.

@@ -427,3 +427,14 @@ Verificador: `verificadores/tn_v_008_spatial_lift_embedding.py`. CI `53196742957
 **Resultado CI AH.7.860:** execução `53197323811` concluída com sucesso. Nos painéis Before e After, os três cruzamentos rotulados AB, AC e BC têm sistemas locais de rotação cíclica compatíveis com os do modelo normal-form do Capítulo 33, por comparação exata das quatro semirretas incidentes. A comparação preserva a orientação do plano (admite apenas rotação cíclica, não reversão). Isso confirma a equivalência combinatória local das vizinhanças de cruzamento, em complemento à ordem dos cruzamentos e aos dados over/under certificados em AH.859.
 
 **Limite:** a verificação local não constrói um homeomorfismo PL global do disco que identifique simultaneamente os seis caminhos, nem uma isotopia relativa à fronteira. Portanto, a correspondência geométrica global entre o SVG e a forma normal continua pendente.
+
+
+## 34.30. AH.861 — obstrução à equivalência planar rotulada
+
+A AH.861 constrói o grafo planar subdividido de cada painel, com os seis extremos marcados e os três cruzamentos rotulados AB, AC e BC. Em ambos os painéis há nove vértices e nove arestas. Os sistemas locais de rotação nos três cruzamentos coincidem e a ordem cíclica dos extremos na fronteira é a mesma. Porém, a ordem dos cruzamentos ao longo de cada fio é invertida: em A, por exemplo, Before contém L_A–X_AB–X_AC–R_A, enquanto After contém L_A–X_AC–X_AB–R_A; o mesmo ocorre em B e C.
+
+A CI AH.861 (`53197578479`) verificou exatamente essa diferença de incidência. Consequentemente, **não existe homeomorfismo planar que leve o grafo Before ao After preservando simultaneamente cada fio e a identidade de cada cruzamento rotulado**. Um homeomorfismo desse tipo preservaria a ordem dos vértices ao longo de cada arco, em contradição com a ordem calculada.
+
+Esta obstrução não contradiz o movimento de Reidemeister III: ele não é uma isotopia planar dos grafos projetados com cruzamentos rotulados. A equivalência relevante é tridimensional e admite a passagem pelo evento de projeção em que os três fios têm um ponto triplo. A AH.858 certifica a família de embeddings 3D da candidata PL específica; AH.859–860 certificam correspondências combinatórias locais com a forma normal. A AH.861 delimita corretamente o que não pode ser obtido por uma equivalência planar rotulada.
+
+Verificador: `verificadores/tn_v_008_global_rotation_system.py`. Diário: [AH.861](../diario_de_pesquisa/etapa-583cz3ah7-861-tn-v-008-sistema-rotacao-global-equivalencia-pl-2027-01-01.md).

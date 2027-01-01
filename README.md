@@ -340,3 +340,5 @@ O quociente \(W_i=H^1(F_2)/\operatorname{im}H^1(\mathbb Z)\) é útil para conta
 **Atualização AH.7.551-C15 (31/12/2026):** a redução módulo 2 fornece uma obstrução necessária para equivalência integral dos pares (H,a). Os testes indicam ausência de intertwiner invertível módulo 2 para M1–M2 e M1–M3, o que impede equivalência integral nesses pares; M2–M3 permanece inconclusivo, pois há testemunha módulo 2 que ainda precisa ser levantada a GL(4,Z).
 
 **Atualização AH.7.552-C15 (31/12/2026):** foi encontrada uma matriz unimodular explícita de determinante -1 que conjuga (H_M2,a_M2) a (H_M3,a_M3). Isso demonstra equivalência dos pares distinguidos, mas não ainda dos dados completos das extensões centrais. O verificador de AH.550 também foi corrigido: sua busca anterior omitia uma solução particular do sistema afim.
+
+**AH.7.553-C15 (31/12/2026):** iniciado o transporte dos parâmetros centrais \((c,b,q)\) entre M2 e M3 pela matriz unimodular de AH.552. A etapa permanece em verificação até a conclusão da CI; não se antecipa equivalência das extensões completas.

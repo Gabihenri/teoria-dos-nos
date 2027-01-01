@@ -897,3 +897,6 @@ Nos casos não triviais, a ação em C₀/Γ(2) tem núcleo V₄ e imagem S₃, 
 
 
 **AH.7.855 — censo geométrico nos extremos homologado:** a CI `53196100980` confirmou um ponto geométrico único para cada par de fios nos dois diagramas extremos. A contagem inicial A–C precisa considerar um cruzamento situado em vértice PL, representado por dois pares de segmentos adjacentes. A auditoria intermediária AH.854 continua em aberto; não há prova de isotopia ambiente.
+
+
+**AH.7.856 — agrupamento algébrico homologado:** a CI `53196252523` agrupou os eventos de 394 pares de segmentos em 108 instantes algébricos globais. Cinco instantes apresentaram contatos finitos, com 10 incidências segmentares reduzidas a 5 pontos geométricos únicos (3 A–C, 2 B–C). Em cada ponto, duas incidências representam a mesma passagem por vértice PL. Isso explica parte das mudanças segmentares da AH.854, mas não certifica a preservação do diagrama em todo o intervalo.

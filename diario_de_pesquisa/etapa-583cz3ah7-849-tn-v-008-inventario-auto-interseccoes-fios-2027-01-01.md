@@ -19,3 +19,10 @@ Segmentos adjacentes não são testados como colisões: compartilham por constru
 A ausência de auto-interseções nas amostras racionais não classifica, por si só, os instantes algébricos isolados. A etapa é um inventário e um filtro da candidata, não um certificado de isotopia. Uma classificação completa precisa decidir a incidência nos instantes algébricos, tratar degenerescências e combinar esse resultado com a auditoria entre fios distintos.
 
 Verificador: `verificadores/tn_v_008_self_intersection_event_inventory.py`. Workflow: `.github/workflows/tn-v-008-self-intersection-event-inventory.yml`.
+
+
+## Resultado homologado da CI — 01/01/2027
+
+Workflow AH.849, run `53194618353`: **success**. Foram examinados 169 pares de segmentos móveis não adjacentes do mesmo fio. O inventário isolou 34 intervalos distintos de eventos de orientação e gerou 67 amostras racionais nas células complementares. Nenhuma auto-interseção própria foi encontrada nessas amostras.
+
+A homologação é estritamente a do inventário e da amostragem. Os 34 intervalos algébricos ainda não foram classificados nos instantes críticos; por isso, não se conclui que a candidata linear mantenha cada fio simples em todo instante.

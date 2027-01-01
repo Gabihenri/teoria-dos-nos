@@ -2,7 +2,7 @@
 
 **Data:** 2027-01-01  
 **Escopo:** correção da continuidade visual do Reidemeister I, verificação de autocruzamento, variante espelhada e legendas bilíngues.  
-**Estado:** CI editorial aprovada; exportação PDF/EPS e publicação Pages em andamento no último registro; URL pública ainda não pôde ser aberta diretamente pela ferramenta.
+**Estado:** CI editorial aprovada; exportação PDF/EPS aprovada; Pages publicada com sucesso. A URL pública foi solicitada diretamente, mas o navegador e a conexão HTTP desta sessão retornaram erro de acesso; não afirmo inspeção visual pós-publicação.
 
 ## 1. Defeito reportado e diagnóstico
 
@@ -44,14 +44,14 @@ A execução editorial **53175479117** concluiu com sucesso, incluindo:
 - Verify editorial dossier;
 - Audit Reidemeister crossing geometry.
 
-As falhas anteriores do novo verificador foram corrigidas:
+A homologação final após os ajustes de documentação ocorreu em CI editorial **53176381903**, sucesso. As falhas anteriores do novo verificador foram corrigidas:
 - contagem de comando M substituiu regex incorreta;
 - leitura do atributo marker-end passou a usar o valor XML parseado;
 - verificação do sinal espelhado passou a usar o valor esperado independente.
 
 ## 6. Publicação e produção
 
-A publicação Pages e a exportação PDF/EPS são acionadas pelas mudanças em `diagramas/*.svg`. Os resultados devem ser registrados após conclusão. A ferramenta de navegação desta sessão não conseguiu abrir a URL pública diretamente; portanto, não se afirma que a conferência pública foi concluída.
+A exportação PDF/EPS foi concluída no workflow **53176018889**, job de exportação com sucesso; artefato **18415763112** contém oito arquivos, incluindo TN-V-009. A publicação Pages da versão documental final concluiu com sucesso no workflow **53176381893**. A tentativa de abrir diretamente `https://gabihenri.github.io/teoria-dos-nos/diagramas/reidemeister-I.svg` retornou erro no navegador e falha de resolução DNS no ambiente HTTP desta sessão. Assim, a publicação está homologada por CI/Pages, mas a inspeção HTTP direta do conteúdo público permanece não confirmada.
 
 ## 7. Limites científicos
 

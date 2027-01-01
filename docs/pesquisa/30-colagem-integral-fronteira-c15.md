@@ -3139,7 +3139,7 @@ A colagem global tem, assim, uma única relação adicional a
 verificar. Seu valor na extensão integral permanece desconhecido.
 
 Diário: `diario_de_pesquisa/etapa-583cz3ah7-785-c15-nucleo-amalgamado-ciclico-2027-01-01.md`.
-CI: pendente.
+CI: run `53131956988` concluído com sucesso (job `verify`, etapa `Verify spanning tree cycle generator`).
 
 ### 30.291 — AH.7.786-C15: ciclo de seis arestas no quociente de Bass–Serre
 

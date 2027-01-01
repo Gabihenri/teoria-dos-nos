@@ -474,3 +474,8 @@ A AH.865 estende as reparametrizações da AH.863 a todos os vértices das polig
 CI AH.865 (`53198455288`): **success**. Foram verificados 76 vértices no conjunto dos seis arcos/painéis. Cada aplicação preserva os extremos (-1/2) e (1/2), mantém os dois eventos de cruzamento rotulados e é estritamente crescente em todos os nós. Logo, em cada caso individual, obtém-se uma homeomorfia PL do arco compacto para o arco normal-form.
 
 **Limite:** as seis aplicações são definidas individualmente e por painel. Não são restrições de um único homeomorfismo do disco; não contradizem a obstrução da AH.861. Também não constroem uma conjugação ambiente ou uma isotopia nova entre as duas realizações espaciais. A AH.858 continua a certificar a isotopia da candidata PL específica, e a ponte global entre ela e a forma normal permanece em aberto.
+
+
+## 34.35. AH.866 — ressalva sobre os extremos da forma normal
+
+A AH.866 verifica que a transformação ambiente da forma normal não fixa os extremos de C quando o fio é truncado em (x=\pm1/2): ambos se deslocam por ((0,t,0)), enquanto os extremos de A e B permanecem fixos. CI `53198725567`: **success**. Portanto, não se deve usar a AH.862 como prova de isotopia relativa aos seis extremos. A isotopia relativa à fronteira certificada na AH.858 continua válida para a candidata PL específica, mas ainda não foi identificada com a forma normal do Capítulo 33.

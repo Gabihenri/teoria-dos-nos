@@ -1616,3 +1616,8 @@ A partição dos segmentos finitos em classes de suportes é reconstruída em qu
 ## 30.169. Independência da escolha do representante de suporte (AH.7.602-C15)
 
 Para cada classe finita de suportes transladados, cada segmento é usado sucessivamente como âncora. Os intervalos são alinhados e normalizados relativamente à coordenada da âncora; as uniões são comparadas exatamente em \(\mathbb Q\). A igualdade para todas as escolhas verifica independência da representação dentro da família enumerada, sem provar completude global do 1-esqueleto toroidal. CI pendente.
+
+
+## 30.170. Invariância sob translações inteiras dos levantamentos (AH.7.603-C15)
+
+Para cada classe finita de suportes, o verificador troca a âncora por todos os segmentos e por múltiplas translações inteiras de teste, recalculando o alinhamento e a origem do parâmetro. As uniões normalizadas são comparadas exatamente em \(\mathbb Q\). A identidade de cancelamento explica a invariância geral sob a hipótese de alinhamento correto; os testes finitos não demonstram completude global do 1-esqueleto toroidal. CI pendente.

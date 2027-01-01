@@ -862,3 +862,10 @@ A AH.568 aproximou dois cálculos que até então estavam em trilhas separadas: 
 O confronto também revelou uma correção aritmética anterior. No alvo \(H^2(C_2;M)\), a rede de normas é \((1+H^T)M\), com \(M\) o módulo inteiro completo; restringir a norma ao subreticulado invariante produz um denominador pequeno demais. Corrigida essa rede, as projeções livres do produto \(x_1\smile x_2\) passam a ser \((1,6)\), \((-2,6)\), \((2,-6)\). O produto reduzido módulo dois é não nulo apenas em M1, onde corresponde a \([b_3]+[b_1]\); em M2 e M3 a redução é zero.
 
 As classes \(Sq^1\) das classes adicionais de \(H^1(\mathbb F_2)\) aparecem como \([b_0],[b_1]\) em M1 e \([b_3]\) em M2/M3. Elas representam as reduções dos Bocksteins integrais de grau um e identificam explicitamente as contribuições torsionais de \(H^2(\mathbb Z)\). A distinção entre esse Bockstein e o mapa de grau dois para \(H^3(\mathbb Z)\) permanece essencial. A torção de Whitehead em \(C_{15}\) não é resolvida por estes cálculos.
+
+
+## 01/01/2027 — fechamento da multiplicação de grau um módulo dois
+
+A AH.569 resolveu o último produto que a etapa AH.568 havia deixado em aberto: o produto das duas classes adicionais \(u_1,u_2\) em M1. O cálculo dá \(u_1u_2=[c_{01}]\), uma classe não nula da base explícita de \(H^2(M_1;\mathbb F_2)\). Ao mesmo tempo, o pareamento completo permite escrever todas as entradas das tabelas de multiplicação de grau (1,1), incluindo os produtos entre classes integrais reduzidas e classes adicionais.
+
+O posto da imagem cup é 6 em M1, portanto todo \(H^2(M_1;\mathbb F_2)\) é gerado por produtos de classes de grau um. Em M2 e M3, a imagem tem dimensão 2 e é gerada por \([b_3]\) e \([c_{03}]\). Assim, a multiplicação em grau (1,1) está fechada para as bases escolhidas. A ressalva de AH.513 continua conceitualmente correta: não se obtém automaticamente um produto canônico no quociente por classes integrais; o resultado é uma tabela completa para representantes complementares fixados.

@@ -1848,3 +1848,9 @@ As 15 árvores geradoras do quociente foram enumeradas e submetidas à ação do
 ### 30.212 — AH.7.706-C15: participação das arestas em árvores geradoras
 
 Na enumeração das 15 árvores geradoras do quociente, as 75 incidências totais distribuem-se assim: C0-S2 aparece em 9 árvores; cada uma das outras seis arestas aparece em 11. Os valores são preservados pela simetria de AH.703. CI 53111673253 aprovada. Trata-se de estatística combinatória do quociente finito.
+
+
+
+### 30.213 — AH.7.707-C15: perfis de graus das árvores geradoras
+
+As 15 árvores geradoras distribuem-se em três perfis de graus globais: (2,2,2,2,1,1), 8 ocorrências; (3,2,2,1,1,1), 6; e (3,3,1,1,1,1), 1. A classificação refinada pela bipartição fornece quatro perfis com multiplicidades 1,3,3,8. Todos são preservados pelo automorfismo de AH.703. CI 53112305866 aprovada. Resultado combinatório finito.

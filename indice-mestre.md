@@ -1,3 +1,4 @@
+- **AH.7.837 — TN-V-008:** implementada classificação exata local de eventos algébricos por sinais racionais certificados; compatibilidade global e CI pendentes.
 - **AH.7.836 — TN-V-008:** implementado teste exato por amostras racionais das células entre eventos; não constitui ainda certificado de isotopia.
 - **AH.7.835 — TN-V-008:** adicionada rotina de isolamento exato das raízes dos polinômios de evento da candidata PL; classificação geométrica e homologação da CI pendentes.
 - **AH.7.834 — TN-V-008:** formulada candidata PL com extremos fixos no disco-modelo comum e reduzidos os eventos de cruzamento a polinômios racionais de grau ≤2. Classificação de raízes e certificação de isotopia pendentes. Verificador: verificadores/tn_v_008_semialgebraic_candidate.py.

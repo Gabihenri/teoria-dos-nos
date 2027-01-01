@@ -1,32 +1,31 @@
-# AH.7.617-C15 — certificados canônicos das componentes finitas
+# AH.7.617-C15 — assinaturas invariantes das componentes finitas
 
 **Data:** 01/01/2027  
-**Estado:** implementação registrada; homologação condicionada à CI.
+**Estado:** correção registrada; CI pendente.
 
-## Objetivo
+## Correção motivada pela CI
 
-Construir um certificado exato para cada componente da união finita de intervalos de uma classe de suporte, sem depender da âncora usada para alinhar os levantamentos.
+A primeira versão falhou em M2, classe 1, ao trocar a âncora. A partição dos segmentos e a componente geométrica permaneciam, mas os rótulos dos segmentos que testemunhavam os extremos mudavam. O alinhamento escolhe uma origem/corte na coordenada da reta; os extremos absolutos e seus testemunhos rotulados não são invariantes sem fixar esse corte.
 
-## Definição do certificado
+A falha foi preservada como evidência e a definição do certificado foi corrigida: não se chamam canônicas as coordenadas absolutas, mas sim a **assinatura invariante por escolha de âncora**.
 
-Para cada componente, o certificado contém:
-- o conjunto ordenado de identificadores dos segmentos participantes;
-- os extremos racionais normalizados por translação, subtraindo o menor extremo global da classe;
-- os identificadores dos segmentos que testemunham os extremos esquerdo e direito;
-- as lacunas racionais normalizadas entre componentes;
-- a lista dos intervalos de cada segmento, também normalizada.
+## Assinatura
 
-O verificador recalcula o certificado usando cada segmento da classe como âncora e exige igualdade exata entre todas as representações.
+Para cada classe:
+- blocos de segmentos que pertencem a cada componente;
+- comprimento racional de cada componente;
+- comprimentos racionais das lacunas;
+- multiconjunto dos comprimentos dos segmentos.
 
-## Critério de aprovação
+Os blocos são identificados pelos índices dos segmentos, não pela posição absoluta. As coordenadas dos extremos e os rótulos dos testemunhos de extremidade dependem da escolha de corte.
 
-A igualdade dos certificados para todas as âncoras alternativas, em cada classe de suporte e modelo finito, constitui a verificação computacional da independência da âncora nesta enumeração.
+## Critério
 
-## Limites
+A assinatura deve coincidir exatamente para cada segmento usado como âncora alternativa. A aritmética permanece em \(\mathbb Q\).
 
-O certificado é canônico apenas relativamente à família finita de segmentos enumerada. Não demonstra completude de todas as retas ou arestas no toro, nem fornece por si só uma decomposição CW global.
+## Classificação e limites
 
-## Classificação
+**Verificado computacionalmente, condicionado à CI:** invariância da assinatura finita definida acima.  
+**Não demonstrado:** existência de coordenadas absolutas canônicas dos extremos sem escolha adicional de corte; completude global da enumeração; estrutura CW global do toro.
 
-**Verificado computacionalmente, condicionado à CI:** construção e invariância dos certificados canônicos no conjunto finito testado.  
-**Em aberto:** completude geométrica global da enumeração e identificação com arestas maximalmente imersas no quociente.
+A assinatura é um invariante finito útil, mas não deve ser confundida com um certificado geométrico completo de arestas do quociente.

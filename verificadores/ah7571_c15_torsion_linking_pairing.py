@@ -71,8 +71,8 @@ def main():
             inverse = next(
                 P for P in matrices
                 if all(mat_vec(P, tuple(A[i][j] for i in range(r)))[k]
-                       == int(k == i)
-                       for i in range(r) for k in range(r))
+                       == int(k == j)
+                       for j in range(r) for k in range(r))
             )
             product = tuple(
                 tuple(sum(inverse[i][k] * A[k][j] for k in range(r)) % 2

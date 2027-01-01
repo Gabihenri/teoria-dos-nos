@@ -791,3 +791,4 @@ Nos casos não triviais, a ação em C₀/Γ(2) tem núcleo V₄ e imagem S₃, 
 - AH.7.818-C15: CI 53148045662 aprovada; 64 conjugações cruzadas explícitas M2–M3, quatro componentes de 4+4 pares. As quatro órbitas enumeradas correspondem uma a uma; não implica equivalência dos grupos completos.
 - AH.7.819-C15: CI 53148739876 aprovada; mapas quadráticos M2→M3 verificados em k=1,2,3, produzindo isomorfismos dos grupos finitos de classe dois de ordem 128. Não estabelece isomorfia integral dos grupos completos.
 - AH.7.820-C15: CI 53149127162 aprovada; fibras dos levantamentos quadráticos M2→M3 uniformes: k=1, 1 escolha central por isometria; k=2,3, 8 escolhas. Não prova levantamento integral.
+- AH.7.821-C15: busca ampliada inclui todas as 4096 correções lineares de cada levantamento; CI 53150165543 pendente. Nenhuma conclusão sobre seção finita ou cisão integral até homologação.

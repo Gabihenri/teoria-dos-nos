@@ -782,3 +782,4 @@ Nos casos não triviais, a ação em C₀/Γ(2) tem núcleo V₄ e imagem S₃, 
 - AH.7.812-C15: CI 53144866335 aprovada; dimensões dos centralizadores racionais simultâneos 2/2/1 nas três assinaturas. Centralizador integral completo nas duas classes de dimensão 2 ainda requer análise diofantina.
 - AH.7.813-C15: CI 53145306172 aprovada; centralizadores integrais classificados nas três assinaturas de M2/M3, k=1: {±I,±A} nas duas classes de reflexão e {±I} na terceira. Não classifica órbitas completas sob Γ(2).
 - AH.7.814-C15: CI 53145882683 aprovada; estabilizador de cada par de matrizes sob Γ(2) é {±I} nos 2048 casos enumerados. Não classifica órbitas nem estabilizadores das seções completas.
+- AH.7.815-C15: CI 53146329599 aprovada; 16 pares distintos divididos em 8 órbitas modulares de tamanho 2 em M2/M3, mod 4 e mod 8. Limite inferior de 8 órbitas integrais na coleção; equivalência integral não provada.

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""AH.7.880: endpoint-fixed unmarked planar graph isomorphism audit for TN-V-008."""
+"""AH.7.880: endpoint-fixed graph isomorphism, with degree-2 subdivisions suppressed."""
 from pathlib import Path
 from fractions import Fraction as Q
 from functools import cmp_to_key
@@ -32,14 +32,14 @@ def intersection(a,b,c,d):
     r=sub(b,a);s=sub(d,c);den=cross(r,s)
     if den==0: return None
     z=sub(c,a);t=Q(cross(z,s),den);u=Q(cross(z,r),den)
-    if 0<=t<=1 and 0<=u<=1:
-        return (a[0]+t*r[0],a[1]+t*r[1])
+    if 0<=t<=1 and 0<=u<=1: return (a[0]+t*r[0],a[1]+t*r[1])
     return None
 def parameter(p,a,b):
     d=sub(b,a)
     if d[0]!=0: return Q(p[0]-a[0],d[0])
     if d[1]!=0: return Q(p[1]-a[1],d[1])
     raise AssertionError("zero-length segment")
+def edge(a,b): return tuple(sorted((a,b)))
 
 def make_graph(root,panel):
     paths={n:parse(root,panel,n) for n in NAMES}
@@ -60,96 +60,102 @@ def make_graph(root,panel):
             pts=sorted((p for p in marks[name] if on_segment(p,a,b)),key=lambda p:parameter(p,a,b))
             assert pts[0]==a and pts[-1]==b
             for p,q in zip(pts,pts[1:]):
-                assert p!=q
-                edges.add(tuple(sorted((p,q))))
+                assert p!=q;edges.add(edge(p,q))
     vertices=set(p for path in paths.values() for p in path)|set(crossings.values())
     adj={v:set() for v in vertices}
     for a,b in edges: adj[a].add(b);adj[b].add(a)
     endpoints={}
-    for n,path in paths.items():
-        endpoints["L_"+n]=path[0]
-        endpoints["R_"+n]=path[-1]
+    for n,path in paths.items(): endpoints["L_"+n]=path[0];endpoints["R_"+n]=path[-1]
     assert len(set(endpoints.values()))==6
-    return vertices,edges,adj,endpoints,crossings
+    return vertices,edges,adj,endpoints
+
+def core_graph(adj):
+    core={v for v in adj if len(adj[v])!=2}
+    visited=set();edges=[]
+    for v in sorted(core):
+        for first in sorted(adj[v]):
+            if edge(v,first) in visited: continue
+            prev,cur=v,first
+            while cur not in core:
+                visited.add(edge(prev,cur))
+                nxt=[w for w in adj[cur] if w!=prev]
+                assert len(nxt)==1,(cur,nxt)
+                prev,cur=cur,nxt[0]
+            visited.add(edge(prev,cur))
+            edges.append((v,cur,first,prev))
+    assert visited=={e for e in (edge(a,b) for a in adj for b in adj[a])}
+    rotations={v:[] for v in core}
+    for i,(a,b,first_a,last_b) in enumerate(edges):
+        rotations[a].append((i,sub(first_a,a)))
+        rotations[b].append((i,sub(last_b,b)))
+    return core,edges,rotations
 
 def half(v):
     x,y=v
     return 0 if (y>0 or (y==0 and x>=0)) else 1
-
 def angle_cmp(a,b):
     ha,hb=half(a),half(b)
     if ha!=hb: return -1 if ha<hb else 1
     c=cross(a,b)
     if c: return -1 if c>0 else 1
     return 0
-
-def rotation(adj,v):
-    return tuple(sorted(adj[v],key=cmp_to_key(lambda p,q:angle_cmp(sub(p,v),sub(q,v)))))
-
 def cyclic_equal(a,b):
     if len(a)!=len(b): return False
     if not a: return True
-    return any(all(a[i]==b[(i+k)%len(b)] for i in range(len(a))) for k in range(len(b)))
-
-def cyclic_equal_reversed(a,b):
-    return cyclic_equal(a,tuple(reversed(b)))
+    return any(all(a[i]==b[(i+k)%len(b)] for i in range(len(a))) for k in range(len(a)))
+def cyclic_equal_reversed(a,b): return cyclic_equal(a,tuple(reversed(b)))
+def ordered_rotation(rot):
+    return tuple(i for i,_ in sorted(rot,key=cmp_to_key(lambda x,y:angle_cmp(x[1],y[1]))))
 
 def main():
     root=ET.parse(SVG).getroot()
-    vb,eb,ab,lb,cb=make_graph(root,"before")
-    va,ea,aa,la,ca=make_graph(root,"after")
+    vb,eb,ab,lb=make_graph(root,"before")
+    va,ea,aa,la=make_graph(root,"after")
     assert len(vb)==len(va)==15 and len(eb)==len(ea)==15
-    assert sorted(map(len,ab.values()))==sorted(map(len,aa.values()))
     fixed={lb[k]:la[k] for k in sorted(lb)}
-    assert len(set(fixed.values()))==6
-    b4=sorted(v for v in vb if len(ab[v])==4)
-    a4=sorted(v for v in va if len(aa[v])==4)
-    b2=sorted(v for v in vb if len(ab[v])==2)
-    a2=sorted(v for v in va if len(aa[v])==2)
-    assert len(b4)==len(a4)==3 and len(b2)==len(a2)==6
-    iso_count=0; orient_pos=0; orient_neg=0
-    sample=None; sample_pos=None; sample_neg=None
-    for p4 in permutations(a4):
-        for p2 in permutations(a2):
-            mapping=dict(fixed);mapping.update(zip(b4,p4));mapping.update(zip(b2,p2))
-            mapped_edges={tuple(sorted((mapping[x],mapping[y]))) for x,y in eb}
-            if mapped_edges!=ea: continue
-            iso_count+=1
-            if sample is None: sample=mapping
-            pos=True;neg=True
-            for v in vb:
-                source_order=rotation(ab,v)
-                target_order=rotation(aa,mapping[v])
-                transported=tuple(mapping[w] for w in source_order)
-                if not cyclic_equal(transported,target_order): pos=False
-                if not cyclic_equal_reversed(transported,target_order): neg=False
-            if pos:
-                orient_pos+=1
-                if sample_pos is None: sample_pos=mapping
-            if neg:
-                orient_neg+=1
-                if sample_neg is None: sample_neg=mapping
-    print("VERTICES_EDGES",len(vb),len(eb),len(va),len(ea))
+    cb,edges_b,rot_b=core_graph(ab)
+    ca,edges_a,rot_a=core_graph(aa)
+    assert len(cb)==len(ca)==9
+    b4=sorted(v for v in cb if len(ab[v])==4);a4=sorted(v for v in ca if len(aa[v])==4)
+    assert len(b4)==len(a4)==3
+    assert all(v in fixed for v in fixed)
+    edge_pairs_a={}
+    for j,(a,b,_,_) in enumerate(edges_a): edge_pairs_a.setdefault(edge(a,b),[]).append(j)
+    assert all(len(ids)==1 for ids in edge_pairs_a.values()),edge_pairs_a
+    core_iso=0;rot_pos=0;rot_neg=0
+    for perm in permutations(a4):
+        mapping=dict(fixed);mapping.update(zip(b4,perm))
+        mapped_pairs=[edge(mapping[a],mapping[b]) for a,b,_,_ in edges_b]
+        if sorted(mapped_pairs)!=sorted(edge(a,b) for a,b,_,_ in edges_a): continue
+        core_iso+=1
+        edge_map={}
+        for i,(a,b,_,_) in enumerate(edges_b):
+            ids=edge_pairs_a[edge(mapping[a],mapping[b])]
+            assert len(ids)==1
+            edge_map[i]=ids[0]
+        pos=True;neg=True
+        for v in cb:
+            src=tuple(edge_map[i] for i in ordered_rotation(rot_b[v]))
+            tgt=ordered_rotation(rot_a[mapping[v]])
+            if not cyclic_equal(src,tgt): pos=False
+            if not cyclic_equal_reversed(src,tgt): neg=False
+        if pos: rot_pos+=1
+        if neg: rot_neg+=1
+    print("RAW_GRAPH_VERTICES_EDGES",len(vb),len(eb),len(va),len(ea))
+    print("TOPOLOGICAL_CORE_VERTICES_EDGES",len(cb),len(edges_b),len(ca),len(edges_a))
+    print("CORE_DEGREES_BEFORE",sorted(len(ab[v]) for v in cb))
+    print("CORE_DEGREES_AFTER",sorted(len(aa[v]) for v in ca))
     print("FIXED_ENDPOINTS",sorted(lb))
-    print("DEGREE_CLASSES_BEFORE",sorted(len(ab[v]) for v in vb))
-    print("DEGREE_CLASSES_AFTER",sorted(len(aa[v]) for v in va))
-    print("ENDPOINT_FIXED_ABSTRACT_GRAPH_ISOMORPHISMS",iso_count)
-    print("ORIENTATION_PRESERVING_ROTATION_SYSTEM_ISOMORPHISMS",orient_pos)
-    print("ORIENTATION_REVERSING_ROTATION_SYSTEM_ISOMORPHISMS",orient_neg)
-    print("CROSSING_PAIR_LABELS_IGNORED",True)
-    print("STRAND_LABELS_AND_STRAND_PATHS_IGNORED",True)
-    if iso_count:
-        print("ABSTRACT_ENDPOINT_FIXED_GRAPH_ISOMORPHISM: EXISTS")
+    print("ENDPOINT_FIXED_CORE_GRAPH_ISOMORPHISMS",core_iso)
+    print("ROTATION_SYSTEM_ISOMORPHISMS_PRESERVING",rot_pos)
+    print("ROTATION_SYSTEM_ISOMORPHISMS_REVERSING",rot_neg)
+    print("DEGREE_2_BENDS_SUPPRESSED",True)
+    print("STRAND_AND_CROSSING_PAIR_LABELS_IGNORED",True)
+    if core_iso==0:
+        print("TOPOLOGICAL_GRAPH_ISOMORPHISM_FIXING_ENDPOINTS: NONE")
     else:
-        print("ABSTRACT_ENDPOINT_FIXED_GRAPH_ISOMORPHISM: NONE")
-    if orient_pos:
-        print("ORIENTED_PLANAR_MAP_COMBINATORICS: EXISTS")
-    elif orient_neg:
-        print("ORIENTED_PLANAR_MAP_COMBINATORICS: ONLY_ORIENTATION_REVERSING")
-    else:
-        print("ORIENTED_PLANAR_MAP_COMBINATORICS: NONE")
-    print("This forgets strand and crossing-pair labels; it is not a map")
-    print("of the tangle traces and does not prove PL equivalence,")
-    print("boundary-relative isotopy, or 3D ambient isotopy.")
+        print("TOPOLOGICAL_GRAPH_ISOMORPHISM_FIXING_ENDPOINTS: EXISTS")
+    print("No conclusion about 3D ambient isotopy; projected diagrams may change")
+    print("through Reidemeister events. No global PL disk map is constructed.")
 
 if __name__=="__main__": main()

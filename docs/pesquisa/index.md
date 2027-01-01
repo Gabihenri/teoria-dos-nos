@@ -229,3 +229,10 @@ A próxima etapa deve explorar uma pergunta matemática distinta e não apenas r
 
 - [AH.7.700-C15 — complemento da união de folhas](../diario_de_pesquisa/etapa-583cz3ah7-700-c15-complemento-uniao-folhas-2027-01-01.md) — quatro vértices restantes, todos adjacentes aos três vértices separadores.
 - [Capítulo 30, seção 30.206](30-colagem-integral-fronteira-c15.md) — resultados e limites.
+
+
+
+## Atualização AH.7.701-C15 — classes de gêmeos verdadeiros
+
+- [AH.7.701-C15 — classes de gêmeos verdadeiros](../diario_de_pesquisa/etapa-583cz3ah7-701-c15-classes-gemeos-verdadeiros-2027-01-01.md) — três classes de tamanhos 4, 5 e 6, com vizinhanças distintas.
+- [Capítulo 30, seção 30.207](30-colagem-integral-fronteira-c15.md) — resultados e limites.

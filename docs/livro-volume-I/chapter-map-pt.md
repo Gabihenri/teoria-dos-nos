@@ -48,13 +48,17 @@ Esta matriz audita o estado do material encontrado em docs/pesquisa/ e separa do
 | 42 | Limitações, problemas abertos e protocolos de verificação | Planejado; sem arquivo | Reunir questões abertas, fontes faltantes e limites computacionais. |
 | 43 | Síntese e direções de pesquisa | Planejado; sem arquivo | Fechar o volume distinguindo teoremas, cálculos, conjecturas e perguntas abertas. |
 
-## Auditoria aprofundada dos capítulos 1–6\n\nA auditoria individual, com pendências críticas e critérios de liberação, está em [audit-capitulos-01-06.md](audit-capitulos-01-06.md). Resultado: capítulos 4 e 5 são os candidatos iniciais a amostra, mas nenhum está liberado; o capítulo 3 ainda depende de auditoria especializada da prova; o capítulo 2 requer decisão de escopo.\n\n## Diagnóstico editorial por bloco
+## Auditoria aprofundada dos capítulos 1–6
+
+A auditoria individual, com pendências críticas e critérios de liberação, está em [audit-capitulos-01-06.md](audit-capitulos-01-06.md). Resultado: capítulos 4 e 5 são os candidatos iniciais a amostra, mas nenhum está liberado; o capítulo 3 ainda depende de auditoria especializada da prova; o capítulo 2 requer decisão de escopo.
+
+## Diagnóstico editorial por bloco
 
 - **Capítulos 1–6:** base mais adequada para iniciar a amostra editorial, após revisão matemática e linguística.
 - **Capítulos 7–18:** núcleo de exemplos geométricos e algébricos do trevo; requerem consolidação de fontes e remoção de repetições.
 - **Capítulos 19–29:** núcleo avançado de espaços lens, torção e K-teoria; exigem revisão especializada.
 - **Capítulos 30–32:** casos avançados em desenvolvimento; não são prontos para submissão.
-- **Capítulos 33–43:** proposta de continuação editorial; não existem ainda como manuscrito.
+- **Capítulos 33–34:** arquivos técnicos existentes, ainda dependentes de revisão matemática externa, consolidação editorial e correspondência geométrica completa com TN-V-008. **Capítulos 35–43:** planejados, sem arquivos-fonte.
 
 ## Questão estrutural que exige decisão
 

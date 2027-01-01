@@ -238,3 +238,5 @@
 - [Etapa AH.7.577-C15 — auditoria exata das dimensões de \(Sq^1\) — 01/01/2027](diario_de_pesquisa/etapa-583cz3ah7-577-c15-auditoria-exata-sq1-2027-01-01.md) — dedução por sequência exata; coordenadas da matriz permanecem abertas. CI pendente.
 
 - [Etapa AH.7.578-C15 — auditoria estrutural para modelo finito de cadeias — 01/01/2027](diario_de_pesquisa/etapa-583cz3ah7-578-c15-modelo-finito-cadeias-2027-01-01.md) — extensão não cindida, página (E_2) LHS e requisitos de comparação bar. CI pendente.
+
+- [Etapa AH.7.579-C15 — grade racional invariante no toro — 01/01/2027](diario_de_pesquisa/etapa-583cz3ah7-579-c15-grade-invariante-toro-2027-01-01.md) — invariância da grade e critério de refinamento poliédrico equivariante. CI pendente.

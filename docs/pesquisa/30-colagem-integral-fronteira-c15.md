@@ -627,7 +627,7 @@ A componente torsional de \(x_1\smile x_2\) é detectável pela redução módul
 As etapas AH.471–472 determinam que \(x_1^2=x_2^2=0\) e que \(z_i=x_1\smile x_2\) tem projeção livre não nula, logo ordem infinita. Pela comutatividade graduada, \(x_2\smile x_1=-z_i\). A imagem do mapa cup em grau (1,1) é \(\mathbb Z z_i\cong\mathbb Z\), e o núcleo é gerado por \(x_1\otimes x_1\), \(x_1\otimes x_2+x_2\otimes x_1\) e \(x_2\otimes x_2\). A projeção livre tem divisibilidade 1, 2 e 2 em M1, M2 e M3; a componente torsional foi determinada em AH.501–502. Verificador: \`verificadores/ah7474_c15_cup_map_structure.py\`.
 
 
-## 30.43. Representante explícito do produto cup (AH.7.475-C15)
+## 30.43.2. Representante explícito do produto cup (AH.7.475-C15)
 
 A AH.7.475 explicita os homomorfismos \(\varphi,\psi:\Gamma_i\to\mathbb Z\) que representam os dois geradores livres de \(H^1\). Na extensão cristalográfica \(g^2=T(a_i)\), o valor em \(g\) é forçado a ser \(x(a_i)/2\), e não pode ser arbitrariamente posto igual a zero. Os vetores completos nos geradores \((T_1,T_2,T_3,T_4,g)\) são:
 \[
@@ -3484,7 +3484,7 @@ cisão da extensão topológica original.
 
 Diário: diario_de_pesquisa/etapa-583cz3ah7-795-c15-acao-aut-completo-classes-secoes-2027-01-01.md.
 
-### 30.301 — AH.7.796-C15: busca limitada de seções D8 em M2/M3, k=1
+### 30.301.a — AH.7.796-C15: busca limitada de seções D8 em M2/M3, k=1
 
 Os casos M2/M3, k=1, têm quociente finito D8 e não foram
 incluídos na classificação S4 das AH.790–AH.795. Nesta etapa
@@ -3512,7 +3512,7 @@ original C15.
 
 Diário: diario_de_pesquisa/etapa-583cz3ah7-796-c15-secoes-d8-conjugacao-h-2027-01-01.md.
 
-### 30.301 — AH.7.796-C15: busca limitada de seções D8 nos casos excepcionais
+### 30.301.b — AH.7.796-C15: busca limitada de seções D8 nos casos excepcionais
 
 Nos casos M2/M3, k=1, o quociente finito é D8, não S4.
 Foram escolhidos geradores r,s com ordens 4 e 2 e relação
@@ -3538,7 +3538,7 @@ integral exaustiva.
 
 Diário: diario_de_pesquisa/etapa-583cz3ah7-796-c15-secoes-d8-conjugacao-h-2027-01-01.md.
 
-### 30.302 — AH.7.797-C15: a ação de Gamma(2) escapa da amostra D8 limitada
+### 30.302.a — AH.7.797-C15: a ação de Gamma(2) escapa da amostra D8 limitada
 
 A AH.796 produziu uma amostra de 32 órbitas sob H nos casos
 M2/M3, k=1, usando levantamentos com entradas |U_ij|≤2.
@@ -3571,7 +3571,7 @@ de U. A cisão integral e Wh(C15) permanecem em aberto.
 
 Diário: diario_de_pesquisa/etapa-583cz3ah7-797-c15-gamma2-secoes-d8-amostra-2027-01-01.md.
 
-### 30.302 — AH.7.797-C15: a busca D8 limitada não é invariante por Gamma(2)
+### 30.302.b — AH.7.797-C15: a busca D8 limitada não é invariante por Gamma(2)
 
 A AH.796 encontrou 32 órbitas sob H em cada um dos modelos
 M2/M3, k=1, usando matrizes integrais U com entradas em [-2,2].
@@ -4184,6 +4184,16 @@ para reticulados ou grupos N_v completos. Não decide
 a cisão integral nem determina Wh(C15).
 
 Diário: diario_de_pesquisa/etapa-583cz3ah7-820-c15-fibras-levantamentos-quadraticos-2027-01-01.md.
+
+### 30.326 — AH.7.821-C15: auditoria do levantamento quadrático canônico e correção de escopo
+
+A tentativa inicial AH.7.821 restringiu os levantamentos aos cochains quadráticos canônicos. Essa família não é suficientemente geral para decidir a existência de uma seção homomórfica, pois as correções admissíveis podem incluir termos lineares independentes. Portanto, a busca restrita não constitui obstrução à cisão nem prova de não existência de seção.
+
+A análise completa foi retomada na AH.7.822, que formulou simultaneamente as correções lineares dos cochains e resolveu o sistema afim sobre \(\mathbb F_2\), verificando todas as relações das apresentações finitas. A AH.822, e não a tentativa restrita AH.821, sustenta a conclusão de cisão dos quocientes finitos examinados.
+
+**Limite:** nada aqui implica cisão da extensão integral total. A identificação dos modelos auxiliares com a colagem original C15 e a determinação de \(Wh(C15)\) permanecem em aberto.
+
+Diário: registro AH.7.821 a ser localizado/normalizado no índice do diário; a conclusão corretiva e completa está documentada em AH.7.822.
 
 ### 30.326 — AH.7.822-C15: seção global nos quocientes finitos
 

@@ -3152,7 +3152,7 @@ N≅Z. O ciclo descreve o gerador até inversão/conjugação, mas
 sua imagem na extensão integral ainda não foi calculada.
 
 Diário: `diario_de_pesquisa/etapa-583cz3ah7-786-c15-grafo-bass-serre-ciclo-seis-arestas-2027-01-01.md`.
-CI: pendente.
+CI: run `53132176981` concluído com sucesso (job `verify`, etapa `Verify explicit amalgam kernel word`).
 
 ### 30.292 — AH.7.787-C15: árvore geradora e gerador do ciclo
 

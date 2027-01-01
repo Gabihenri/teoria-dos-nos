@@ -31,3 +31,8 @@ AH.843: análise unidimensional exata dos intervalos de colinearidade persistent
 ## Estado da CI — 01/01/2027
 
 Workflow `Verify AH.7.842 deduplicated finite-segment events`, run `53193236660`: **em execução** na última consulta. Nenhum resultado numérico da AH.842 está homologado ainda.
+
+
+## Resultado homologado da CI — 01/01/2027
+
+Run `53193236660`: **success**. O verificador examinou 394 pares de segmentos, 214 registros brutos de raízes e 214 grupos deduplicados par-tempo. As classes foram 0 `proper-intersection`, 0 `endpoint-contact` e 214 `support-line-only`. Nenhum par apresentou polinômio de orientação identicamente nulo: 0 pares com pelo menos um e 0 pares com os quatro. Portanto, a busca de colinearidade persistente não encontrou candidatos nesta parametrização e neste inventário. Isso não prova exaustividade dos eventos nem isotopia.

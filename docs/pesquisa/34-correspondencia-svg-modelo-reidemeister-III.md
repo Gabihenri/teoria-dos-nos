@@ -278,3 +278,6 @@ A AH.844 executa novamente os verificadores AH.841, AH.836 e AH.843 e exige conc
 **Escopo:** esta síntese não constitui prova independente de exaustividade da lista de eventos, não substitui a análise dos instantes algébricos e não demonstra isotopia planar relativa à fronteira. O levantamento espacial que preserva A>B>C permanece uma obrigação separada. A AH.844 só será homologada após CI própria concluída com sucesso.
 
 Verificador: `verificadores/tn_v_008_event_synthesis_audit.py`. Diário: [AH.7.844](../diario_de_pesquisa/etapa-583cz3ah7-844-tn-v-008-sintese-certificados-eventos-2027-01-01.md).
+
+
+**Resultado AH.844:** CI `53193746538` concluída com sucesso. A síntese reproduziu 214 registros sem interseção finita, 217 células racionais aprovadas e zero pares persistentemente colineares. A aprovação confirma consistência computacional entre as rotinas executadas; não é prova independente da exaustividade dos eventos, nem certifica isotopia relativa à fronteira ou isotopia ambiente.

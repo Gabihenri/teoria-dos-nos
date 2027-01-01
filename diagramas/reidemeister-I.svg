@@ -31,7 +31,7 @@
 <path class="curve" d="M735 330 C820 330 875 295 915 270 C955 245 970 170 900 150 C820 130 820 215 875 240 C895 250 895 250 915 270 C955 310 1005 330 1095 330"/>
 <path class="gap" d="M900 255 L930 285"/>
 <!-- Horizontal branch is the overpassing branch at the unique crossing. -->
-<path class="curve" d="M735 330 C820 330 875 295 915 270 M915 270 C955 310 1005 330 1095 330" marker-end="url(#end)"/>
+<path class="curve" d="M735 330 C820 330 875 295 915 270 C955 245 970 170 900 150" marker-end="url(#end)"/>
 <text x="915" y="415" text-anchor="middle" class="label">one continuous arc, one self-crossing</text>
 <path class="arrow" d="M545 255 L650 255" marker-end="url(#arrow)"/>
 <path class="arrow" d="M650 285 L545 285" marker-end="url(#arrow)"/>

@@ -736,3 +736,4 @@ Nos casos não triviais, a ação em C₀/Γ(2) tem núcleo V₄ e imagem S₃, 
 - AH.7.768-C15: `End_{S3}(R) ≅ F₂ × F₂`; quatro idempotentes e decomposição residual intrínseca, CI `53128336351` aprovada.
 - AH.7.769-C15: estabilizador dos fatores residuais igual a S₃ e Aut_{S₃}(R) trivial; CI `53128590367` aprovada após correção.
 - AH.7.770-C15: ação residual fatorada por S₄/V₄ ≅ S₃, seis fibras de tamanho quatro, CI `53128818032` aprovada.
+- AH.7.771-C15: Hom_{S3}(V4,R) ≅ F2, com apenas mapa nulo e identificação natural, CI `53128966689` aprovada.

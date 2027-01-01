@@ -36,7 +36,7 @@ Este repositório documenta definições, resultados, demonstrações, experimen
 
 ## Mapa de navegação
 
-- [Livro — Volume I: proposta, capítulos 1–43, checklist e inventário visual](docs/livro-volume-I/index.md) — frente editorial prioritária, separada dos registros científicos AH. Dossiê inicial homologado por CI 53157504247; auditoria editorial dos capítulos 1–6 registrada; figuras vetoriais de trabalho dos movimentos I, II e III (TN-V-006, TN-V-007 e TN-V-008) adicionadas; RII recebeu correção visual homologada, e as três figuras aguardam revisão matemática independente.
+- [Livro — Volume I: proposta, capítulos 1–43, checklist e inventário visual](docs/livro-volume-I/index.md) — frente editorial prioritária, separada dos registros científicos AH. Dossiê inicial homologado por CI 53157504247; auditoria editorial dos capítulos 1–6 registrada; figuras vetoriais de trabalho dos movimentos I, II e III (TN-V-006, TN-V-007 e TN-V-008) adicionadas; RII recebeu correção visual homologada (CI 53165073515; Pages 53165073540); a URL pública não pôde ser aberta por esta sessão para inspeção visual independente. A figura RIII foi adicionada e as três aguardam revisão matemática independente.
 
 - [Registro da decisão de título](diario_de_pesquisa/decisao-titulo-estudo-2026-12-16.md) — Opção E escolhida pelo autor em 16/12/2026; o nome do repositório e do chat permanece inalterado.
 - [Propostas de nome para o estudo](diario_de_pesquisa/propostas-de-nome-do-estudo-2026-12-16.md) — histórico das opções consideradas.

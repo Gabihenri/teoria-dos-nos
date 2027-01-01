@@ -29,14 +29,14 @@
 | Direitos | Textos, diagramas e tabelas do repositório são declarados CC BY 4.0, salvo indicação contrária; requer análise contratual antes de oferecer direitos exclusivos |
 | Submissão | Não enviada a nenhuma editora |
 
-| Auditoria dos capítulos 1–6 | Concluída como diagnóstico editorial; nenhum capítulo liberado como amostra final |\n\n## Documentos desta área
+| Auditoria dos capítulos 1–6 | Concluída como diagnóstico editorial; capítulo 4 tem tradução de trabalho EN, ainda não liberada como amostra |\n\n## Documentos desta área
 
 - [Proposta editorial em inglês](proposal-en.md)
 - [Matriz detalhada dos capítulos 1–43](chapter-map-pt.md)
 - [Checklist editorial e de submissão](submission-checklist.md)
 - [Inventário de recursos visuais](visual-inventory.md)
 - [Padrão de formatação do manuscrito](manuscript-standard.md)
-- [Lacunas e decisões do autor](author-decisions.md)\n- [Auditoria editorial dos capítulos 1–6](audit-capitulos-01-06.md)
+- [Lacunas e decisões do autor](author-decisions.md)\n- [Auditoria editorial dos capítulos 1–6](audit-capitulos-01-06.md)\n- Tradução de trabalho do capítulo 4: manuscrito/en/ch04-reidemeister-moves-draft.md (não final; requer revisão).
 
 ## Regra de integridade editorial
 

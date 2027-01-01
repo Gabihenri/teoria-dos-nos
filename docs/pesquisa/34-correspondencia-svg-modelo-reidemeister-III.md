@@ -281,3 +281,12 @@ Verificador: `verificadores/tn_v_008_event_synthesis_audit.py`. Diário: [AH.7.8
 
 
 **Resultado AH.844:** CI `53193746538` concluída com sucesso. A síntese reproduziu 214 registros sem interseção finita, 217 células racionais aprovadas e zero pares persistentemente colineares. A aprovação confirma consistência computacional entre as rotinas executadas; não é prova independente da exaustividade dos eventos, nem certifica isotopia relativa à fronteira ou isotopia ambiente.
+
+
+## 34.23. AH.845 — reconciliação dos livros global e local de eventos
+
+A AH.838 conta 108 instantes algébricos globais distintos entre 214 registros de raízes. A AH.842 conta 214 grupos locais indexados por par de segmentos e instante. Esses números não são contraditórios: um mesmo instante global pode envolver mais de um par de segmentos, enquanto o ledger local conserva a identidade do par. A AH.845 reexecuta os dois verificadores e exige 214 registros em ambos, 108 instantes globais, 106 instantes com múltiplos registros-fonte (máximo dois), 214 grupos locais e zero pares persistentemente colineares.
+
+**Limite:** a reconciliação não prova exaustividade do inventário, não acrescenta uma classificação geométrica independente e não demonstra isotopia relativa à fronteira nem isotopia ambiente. A CI AH.845 deve ser aprovada antes da homologação.
+
+Verificador: `verificadores/tn_v_008_event_ledger_reconciliation.py`. Diário: [AH.7.845](../diario_de_pesquisa/etapa-583cz3ah7-845-tn-v-008-reconciliacao-livros-eventos-2027-01-01.md).

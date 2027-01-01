@@ -45,8 +45,12 @@ def transport(params):
     for j in range(4):
         ej=tuple(1 if k==j else 0 for k in range(4))
         lhs=audit.phi(gens[j],H2,b2,c2)
-        v=tuple(sum(int(Pinv[i,k])*H3[k][j] for k in range(4)) for i in range(4))
-        rhs=ordered_word(v,c2)
+        # F(t'^H3 e_j) is the ordered product of the images F(t'_k)^H3[k,j].
+        # It is NOT generally the canonical M2 word with exponent P^{-1}H3 e_j:
+        # reordering the four generator images contributes central commutator terms.
+        rhs=(ZERO,0)
+        for k in range(4):
+            rhs=audit.mul(rhs,audit.power(gens[k],H3[k][j],c2),c2)
         assert lhs[0]==rhs[0],(j,lhs,rhs)
         b3.append((lhs[1]-rhs[1])%2)
     # Check the square element: F(t'^{a3}) = t2^{a2}, with z^q unchanged.

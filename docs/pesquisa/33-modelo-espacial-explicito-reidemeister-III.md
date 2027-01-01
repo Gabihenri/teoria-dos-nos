@@ -226,3 +226,12 @@ A AH.874 compara o mapa PL de fronteira com os extremos dos mapas de arcos da AH
 A versão corrigida constrói um leque com os seis extremos dos caminhos no disco comum. Nos dois painéis, o centro é ((-52/3,29/2)); os seis determinantes são estritamente negativos e as razões afins para o hexágono normalizado são positivas. As correspondências A (L_A\to R_A), B (L_B\to R_B) e C (L_C\to R_C) coincidem exatamente com os extremos usados em AH.871. CI AH.874 (`53201644220`): **success**.
 
 **Limite:** isso prova compatibilidade na fronteira marcada dentro da carta comum, não a identidade com o mapa AH.873 na carta bruta. A transição entre as duas cartas ainda deve ser composta explicitamente. Não há ainda certificado de compatibilidade dos traços interiores nem de extensão ambiente 3D.
+
+
+## 33.20. AH.875 — transição PL entre a carta do SVG bruto e a carta do disco comum
+
+A AH.875 constrói a transição de fronteira que faltava entre as duas cartas identificadas em AH.874. A fonte usa os seis extremos reais extraídos do SVG; o alvo usa os extremos dos caminhos transportados ao disco comum. A ordem (R_B,R_A,R_C,L_B,L_A,L_C) é preservada nos dois painéis.
+
+Em ambas as cartas, os polígonos são fracamente convexos e cada triângulo do leque centrado no centroide tem determinante estritamente negativo. As razões entre determinantes dos triângulos correspondentes são estritamente positivas. CI AH.875 (`53201799320`): **success**. Os centros e determinantes foram calculados exatamente, sem aproximação numérica.
+
+Assim, existe uma transição PL de discos marcada e orientada entre a carta bruta do SVG e a carta do disco comum. **Limite:** a compatibilidade dos seis pontos de fronteira não demonstra que a transição leve os traços interiores completos dos três fios aos caminhos transportados. Tampouco fornece extensão ambiente tridimensional.

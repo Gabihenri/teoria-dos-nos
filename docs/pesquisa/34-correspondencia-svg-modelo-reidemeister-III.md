@@ -623,7 +623,7 @@ A ordem dos dois cruzamentos inverte-se em todos os três fios; por isso, as nov
 
 ### Limite epistemológico atual
 
-Até AH.879, **não foi construída uma correspondência PL global entre os traços completos do TN-V-008 e a forma normal, nem uma isotopia relativa à fronteira para o próprio TN-V-008**. AH.858 refere-se a outra candidata PL ainda não identificada com o SVG; AH.879 não é uma obstrução a isotopia ambiente 3D. Os capítulos 33 e 34 permanecem documentos técnicos parciais, não liberados para submissão e dependentes de revisão matemática externa.
+Até AH.880, **não foi construída uma correspondência PL global entre os traços completos do TN-V-008 e a forma normal, nem uma isotopia relativa à fronteira para o próprio TN-V-008**. AH.858 refere-se a outra candidata PL ainda não identificada com o SVG; AH.879 não é uma obstrução a isotopia ambiente 3D. Os capítulos 33 e 34 permanecem documentos técnicos parciais, não liberados para submissão e dependentes de revisão matemática externa.
 
 
 ### AH.880 — obstrução não marcada com seis extremos fixos

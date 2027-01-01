@@ -2604,3 +2604,25 @@ permanece sem cisão demonstrada.
 Verificador: `verificadores/ah7754_c15_integral_automorphism_kernel.py`.
 CI corrigida: `53125836411` (job e verificador aprovados).
 Diário: `diario_de_pesquisa/etapa-583cz3ah7-754-c15-nucleo-integral-automorfismos-2027-01-01.md`.
+
+### 30.260 — AH.7.755-C15: auditoria da cisão da extensão final
+
+A imagem finita \(G\) da AH.751 é fechada por composição
+para M1–M3 e \(k=1,\ldots,8\). Isso não implica que a sequência
+\(1\to K\to\operatorname{Aut}(N_v)\to G\to1\) cinda.
+
+Para uma seção set-theoretic \(s:G\to\operatorname{Aut}(N_v)\),
+o defeito
+\(c(g,h)=s(g)s(h)s(gh)^{-1}\in K\)
+é trivial para todos \(g,h\) exatamente quando \(s\) é
+homomórfica. A cisão da extensão central do subproblema \(C_0\)
+não resolve essa obstrução final.
+
+Resultado AH.755: estrutura de grupo de \(G\) auditada;
+cisão da extensão final permanece **não decidida**. O próximo
+passo é obter apresentações por geradores e relações para \(G\),
+escolher levantamentos integrais e calcular seus defeitos.
+
+Verificador: `verificadores/ah7755_c15_extension_factor_set_audit.py`.
+CI: pendente no momento do registro.
+Diário: `diario_de_pesquisa/etapa-583cz3ah7-755-c15-obstrucao-cisao-extensao-2027-01-01.md`.

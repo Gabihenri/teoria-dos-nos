@@ -859,3 +859,6 @@ Nos casos não triviais, a ação em C₀/Γ(2) tem núcleo V₄ e imagem S₃, 
 
 
 **AH.7.846 — ledger global de eventos simultâneos TN-V-008:** consolida registros de determinantes por instante algébrico e registra os tipos de pares de fios envolvidos. Um instante algébrico compartilhado não é automaticamente uma incidência geométrica. CI pendente.
+
+
+**AH.7.845 — CI aprovada (`53193945115`):** reconciliação confirmada entre 108 instantes algébricos globais e 214 grupos locais par-segmentos/instante. A exaustividade do inventário e a isotopia continuam em aberto.

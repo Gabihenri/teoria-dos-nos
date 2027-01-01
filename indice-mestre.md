@@ -468,3 +468,5 @@
 - **AH.7.717-C15** — identidade por árvore: soma das cargas das arestas menos soma das cargas dos vértices internos = 15; totais globais 495−270=225. CI 53116687271 aprovada. Diário: `diario_de_pesquisa/etapa-583cz3ah7-717-c15-identidade-cargas-arestas-vertices-2027-01-01.md`.
 
 - **AH.7.718-C15** — carga geodésica máxima: 8 em seis árvores (duas arestas máximas) e 9 em nove árvores (uma aresta máxima); três multiconjuntos de cargas. CI 53116764382 aprovada. Diário: `diario_de_pesquisa/etapa-583cz3ah7-718-c15-carga-maxima-arestas-2027-01-01.md`.
+
+- **AH.7.719-C15** — carga geodésica máxima dos vértices: máximo 6 (8 árvores, multiplicidade 2), 7 (1 árvore, multiplicidade 2), 8 (6 árvores, multiplicidade 1). CI 53116845783 aprovada. Diário: `diario_de_pesquisa/etapa-583cz3ah7-719-c15-carga-maxima-vertices-2027-01-01.md`.

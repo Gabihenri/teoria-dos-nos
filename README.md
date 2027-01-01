@@ -569,3 +569,8 @@ A CI [53105789289](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/5310
 ## Atualização editorial — AH.7.697-C15 (01/01/2027)
 
 A CI [53106120451](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/53106120451) classificou os dois cortes mínimos de tamanho 2 do núcleo padrão: {S0,S2}, com componentes [1,1,1,1,1,1,10], e {S1,S2}, com componentes [1,1,1,1,1,11]. Resultado combinatório. Consulte o [registro AH.7.697-C15](diario_de_pesquisa/etapa-583cz3ah7-697-c15-classificacao-cortes-minimos-vertices-2027-01-01.md) e a [seção 30.203](docs/pesquisa/30-colagem-integral-fronteira-c15.md).
+
+
+## Atualização editorial — AH.7.698-C15 (01/01/2027)
+
+A CI [53106444989](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/53106444989) homologou os perfis de folhas dos dois cortes mínimos do núcleo padrão: {S0,S2} deixa seis componentes unitárias e um bloco de tamanho 10; {S1,S2} deixa cinco componentes unitárias e um bloco de tamanho 11. Resultado combinatório, sem conclusão topológica. Consulte o [registro AH.7.698-C15](diario_de_pesquisa/etapa-583cz3ah7-698-c15-perfis-folhas-cortes-minimos-2027-01-01.md) e a [seção 30.204](docs/pesquisa/30-colagem-integral-fronteira-c15.md).

@@ -545,3 +545,7 @@ A CI [53103177338](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/5310
 ## Atualização editorial — AH.7.692-C15 (01/01/2027)
 
 A CI [53103507727](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/53103507727) certificou que ambos os grafos bipartidos de incidência são conexos. O transportado não possui pontes; o padrão possui quatro. A diferença é combinatória e não determina equivalência topológica. Consulte o [registro AH.7.692-C15](diario_de_pesquisa/etapa-583cz3ah7-692-c15-grafo-bipartido-incidencia-2027-01-01.md) e a [seção 30.198](docs/pesquisa/30-colagem-integral-fronteira-c15.md).
+
+## Atualização editorial — AH.7.693-C15 (01/01/2027)
+
+A CI [53103810808](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/53103810808) classificou as quatro pontes do grafo bipartido padrão como arestas pendentes, com componentes residuais [1,1,1,1,18]. O transportado não possui pontes. Resultado combinatório. Consulte o [registro AH.7.693-C15](diario_de_pesquisa/etapa-583cz3ah7-693-c15-classificacao-pontes-incidencia-2027-01-01.md) e a [seção 30.199](docs/pesquisa/30-colagem-integral-fronteira-c15.md).

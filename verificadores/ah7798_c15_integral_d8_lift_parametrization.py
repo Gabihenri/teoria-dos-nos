@@ -22,7 +22,8 @@ def main():
   for label,g,n in (("r",pair[0],4),("s",pair[1],2)):
    A,B=g;cands=ext.center_candidates(qmod,A,B)
    assert len(cands)==1,(name,label,"expected unique mod-2 center map",len(cands))
-   U2,F,C=cands[0]
+   Uraw,Fraw,_=cands[0]
+   B2,U2,F=d8.transform_center_candidate(name,k,B,Uraw,Fraw)
    # Every integral lift of this fixed mod-2 center map is obtained
    # by U in the full congruence coset U == U2 (mod 2), together
    # with one of 64 central twists tau. The coset need not be Gamma(2).
@@ -32,11 +33,11 @@ def main():
     if abs(a*d-b*c)!=1:continue
     if tuple(tuple(x%2 for x in row) for row in U)!=U2:continue
     for tau in taus:
-     L=base.exact_lift(qs,A,B,U,F,tau)
+     L=base.exact_lift(qs,A,B2,U,F,tau)
      assert not base.identity(L)
      tested+=1
    assert tested>0
-   print(f"{name}: generator {label}, quotient order {n}; unique mod-2 center datum (B={B}, U2={U2}, F={F}); tested {tested} exact integral lifts.")
+   print(f"{name}: generator {label}, quotient order {n}; unique mod-2 center datum (B={B2}, U2={U2}, F={F}); tested {tested} exact integral lifts.")
   print(f"{name}: individual lifts lie in the congruence cosets U mod 2 = U2(r), U2(s), with tau in F2^6; section relations couple the two choices.")
  print("PASS: unique residual center data and exact-lift construction verified for both D8 generators.")
  print("LIMIT: no classification of pairs satisfying R^4=S^2=(SR)^2=1; no claim that bounded search is complete.")

@@ -895,3 +895,8 @@ As reduções dos geradores torsionais de \(H^2\) já estão identificadas por B
 A AH.572 transforma a identificação abstrata da torção de \(H^3\) em fórmulas concretas de cocadeias. Cada extensão central módulo dois já construída em AH.567 fornece um cociclo \(f\); levantando seus valores de zero e um aos inteiros, o cobordo deixa de ser zero por uma quantidade sempre par. Dividir esse cobordo por dois produz um cociclo integral de grau três, exatamente o representante do Bockstein.
 
 Isso gera uma coleção de seis fórmulas em M1 e quatro em M2/M3. A etapa ainda não afirma que todas representam classes não nulas ou independentes: para selecionar as combinações que geram a torção de \(H^3\), será necessário avaliá-las em ciclos integrais de grau três. A distinção entre ter cociclos explícitos e ter uma base cohomológica está mantida.
+
+
+## 01/01/2027 — O que a UCT já determina sobre o Bockstein
+
+A AH.573 separa duas perguntas que não devem ser confundidas. A primeira é dimensional: quantas direções da cohomologia módulo dois sobrevivem ao Bockstein? A sequência exata responde sem ambiguidade: o núcleo tem dimensões 4, 3 e 3; a imagem, 2, 1 e 1. A segunda é coordenada: quais combinações concretas dos cociclos da base AH.567 realizam essas direções? Essa segunda pergunta ainda exige cálculo em nível de cadeias. O resultado dimensional orienta a busca, mas não a encerra.

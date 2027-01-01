@@ -4001,3 +4001,25 @@ A busca de seções permanece delimitada; a cisão integral
 não foi decidida e Wh(C15) permanece em aberto.
 
 Diário: diario_de_pesquisa/etapa-583cz3ah7-812-c15-centralizadores-simultaneos-2027-01-01.md.
+
+### 30.318 — AH.7.813-C15: centralizadores integrais das classes de reflexão
+
+Nas duas assinaturas da AH.812 com dimensão racional 2,
+todas as matrizes enumeradas em M2/M3, k=1, satisfazem
+A²=B²=I, tr(A)=tr(B)=0, det(A)=det(B)=−1 e B=±A.
+Assim, o centralizador simultâneo em GL(2,Z) é exatamente
+{±I,±A}. Com efeito, A preserva dois reticulados próprios
+primitivos de posto 1, ker(A−I)∩Z² e ker(A+I)∩Z²; todo
+automorfismo integral que comuta com A age por ±1 em cada
+um. Na terceira assinatura, a dimensão racional 1 dá
+centralizador integral {±I}.
+
+CI 53145306172 aprovada para os 2048 pares enumerados.
+A classificação é idêntica em M2 e M3.
+
+**Limite:** o resultado classifica centralizadores dos
+pares enumerados, não as órbitas sob todo Γ(2), nem a
+estrutura integral completa de Aut(N_v). A cisão integral
+permanece sem decisão e Wh(C15) continua em aberto.
+
+Diário: diario_de_pesquisa/etapa-583cz3ah7-813-c15-centralizadores-integrais-reflexoes-2027-01-01.md.

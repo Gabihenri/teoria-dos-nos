@@ -1,5 +1,5 @@
 name: Publicar site no GitHub Pages
-# Rebuild editorial HEAD after AH.7.572-575 Bockstein and Sq1 stages, corrected AH.571 CI, AH.569 cup table, and AH.570 intersection form
+# Rebuild editorial HEAD after AH.7.572-576 Bockstein, Sq1 and chain-model audit stages
 # Final editorial rebuild after AH.7.443-C15 through AH.7.446-C15.
 on:
   push:

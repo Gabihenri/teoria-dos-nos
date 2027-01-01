@@ -267,3 +267,5 @@ A próxima etapa deve explorar uma pergunta matemática distinta e não apenas r
 - AH.7.712-C15 — transmissões dos vértices nas 15 árvores geradoras (CI aprovada): `30-colagem-integral-fronteira-c15.md`.
 
 - AH.7.713-C15 — excentricidades, raio e centros das árvores geradoras (CI aprovada): `30-colagem-integral-fronteira-c15.md`.
+
+- AH.7.714-C15 — unicidade dos caminhos geodésicos nas árvores geradoras (CI aprovada): `30-colagem-integral-fronteira-c15.md`.

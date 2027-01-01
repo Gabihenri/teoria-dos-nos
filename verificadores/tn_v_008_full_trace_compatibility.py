@@ -1,0 +1,92 @@
+#!/usr/bin/env python3
+"""AH.7.876: exact interior-trace compatibility of the six-point fan chart map."""
+from pathlib import Path
+import importlib.util
+import sympy as sp
+from fractions import Fraction as Q
+
+ROOT=Path(__file__).resolve().parents[1]
+def load(name,path):
+    spec=importlib.util.spec_from_file_location(name,ROOT/path)
+    mod=importlib.util.module_from_spec(spec); spec.loader.exec_module(mod)
+    return mod
+
+raw=load("ah873","verificadores/tn_v_008_actual_marked_boundary_fan_map.py")
+comb=load("ah859","verificadores/tn_v_008_ch33_combinatorial_correspondence.py")
+transport=load("transport","verificadores/tn_v_008_common_disk_transport.py")
+ORDER=("R_B","R_A","R_C","L_B","L_A","L_C")
+
+def sub(a,b): return (a[0]-b[0],a[1]-b[1])
+def det(a,b): return a[0]*b[1]-a[1]*b[0]
+def on_segment(p,a,b):
+    u=sub(b,a); v=sub(p,a)
+    return det(u,v)==0 and min(a[0],b[0])<=p[0]<=max(a[0],b[0]) and min(a[1],b[1])<=p[1]<=max(a[1],b[1])
+def segment_parameters(p,q,a,b):
+    r=sub(q,p); s=sub(b,a); den=det(r,s)
+    if den==0: return None
+    z=sub(a,p)
+    t=Q(det(z,s),den); u=Q(det(z,r),den)
+    if 0<=t<=1 and 0<=u<=1: return t
+    return None
+def trace_contains_segment(p,q,path):
+    cuts={Q(0),Q(1)}
+    for a,b in zip(path,path[1:]):
+        t=segment_parameters(p,q,a,b)
+        if t is not None: cuts.add(t)
+    ordered=sorted(cuts)
+    for lo,hi in zip(ordered,ordered[1:]):
+        t=(lo+hi)/2
+        m=(p[0]+t*(q[0]-p[0]),p[1]+t*(q[1]-p[1]))
+        if not any(on_segment(m,a,b) for a,b in zip(path,path[1:])):
+            return False,m
+    return True,None
+def trace_inclusion(p,q):
+    failures=[]
+    for i,(a,b) in enumerate(zip(p,p[1:])):
+        ok,witness=trace_contains_segment(a,b,q)
+        if not ok: failures.append((i,witness))
+    return failures
+
+def main():
+    root=transport.ET.parse(transport.SVG).getroot()
+    raw_panels=raw.load_boundary()
+    states=comb.inv.states_on_common_disk()
+    for panel in ("before","after"):
+        paths=states[panel]
+        source_marks={
+          "R_B":tuple(Q(v) for v in paths["B"][-1]),
+          "R_A":tuple(Q(v) for v in paths["A"][-1]),
+          "R_C":tuple(Q(v) for v in paths["C"][-1]),
+          "L_B":tuple(Q(v) for v in paths["B"][0]),
+          "L_A":tuple(Q(v) for v in paths["A"][0]),
+          "L_C":tuple(Q(v) for v in paths["C"][0]),
+        }
+        src_poly=tuple(tuple(Q(v) for v in raw_panels[panel][k]) for k in ORDER)
+        dst_poly=tuple(source_marks[k] for k in ORDER)
+        src_center=(sum(p[0] for p in src_poly)/6,sum(p[1] for p in src_poly)/6)
+        dst_center=(sum(p[0] for p in dst_poly)/6,sum(p[1] for p in dst_poly)/6)
+        raw_source_paths={n:transport.parse_path(root,f"riii-{panel}-{n}") for n in "ABC"}
+        for name in "ABC":
+            mapped=transport.transport_path(raw_source_paths[name],src_poly,src_center,dst_poly)
+            reference=paths[name]
+            # Both inclusions are needed for equality of the complete PL traces.
+            fwd=trace_inclusion(mapped,reference)
+            rev=trace_inclusion(reference,mapped)
+            print(panel,name,"six-fan mapped segments:",len(mapped)-1,
+                  "common-transport segments:",len(reference)-1)
+            print(panel,name,"mapped-to-reference failures:",len(fwd),
+                  "reference-to-mapped failures:",len(rev))
+            if fwd: print("  first mapped-only witness:",fwd[0])
+            if rev: print("  first reference-only witness:",rev[0])
+            assert not fwd and not rev,(
+              "six-point fan map does not carry the full strand trace",
+              panel,name,fwd[:2],rev[:2])
+        print(panel,"all three full traces coincide under six-point fan map")
+    print("AH.7.876 complete interior-trace compatibility: PASS")
+    print("The six-point fan disk map carries each complete SVG strand")
+    print("onto the corresponding AH.871 common-disk strand trace.")
+    print("This is a planar trace statement; it does not yet prove a")
+    print("common ambient 3D extension or isotopy of the lifted tangles.")
+
+if __name__=="__main__":
+    main()

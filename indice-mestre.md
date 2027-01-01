@@ -738,3 +738,5 @@ A prioridade imediata é preparar o Livro, Volume I de Teoria dos Nós. Dossiê 
 - **AH.7.849 — inventário homologado:** CI `53194618353` aprovada. 169 pares não adjacentes de segmentos do mesmo fio, 34 intervalos distintos de eventos e 67 amostras racionais sem auto-interseção própria. A classificação dos instantes algébricos permanece pendente.
 
 - **AH.7.850 — homologada com escopo restrito:** CI `53194804431` aprovada. 59 registros par-evento classificados; zero padrões de cruzamento próprio e zero padrões inconclusivos desse tipo. Os contatos de extremos em segmentos finitos não foram testados; simplicidade integral dos fios e isotopia não estão certificadas.
+
+- **AH.7.851 — homologada:** CI `53194987674` aprovada. Nos 59 registros par-evento algébricos, foram encontrados zero cruzamentos próprios, zero contatos extremo-segmento, zero candidatos a sobreposição e zero segmentos degenerados. Escopo limitado à lista atual de eventos; não constitui prova de isotopia.

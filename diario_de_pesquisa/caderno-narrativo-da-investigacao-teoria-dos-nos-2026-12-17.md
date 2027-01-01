@@ -846,3 +846,10 @@ A sequência AH.562–566 ilustra uma mudança importante de nível lógico. Pri
 O passo conceitual decisivo veio na AH.566. A partir da apresentação dos grupos de Bieberbach \(\Gamma_i\), mostrou-se que qualquer extensão central por \(C_2\) fornece os onze parâmetros \((c,b,q)\); reciprocamente, as relações auditadas permitem construir o grupo de extensão com forma normal. A equivalência de extensões corresponde exatamente às mudanças de levantamento dos geradores. Assim, as órbitas não são apenas uma classificação interna do ansatz: são as classes de \(H^2(\Gamma_i;\mathbb F_2)\) para extensões centrais por \(C_2\) com ação trivial.
 
 A concordância independente é precisa: \(H^2\) tem dimensões 6, 4 e 4, produzindo 64, 16 e 16 classes, exatamente os números das órbitas. A conclusão amplia o que se sabe sobre as extensões por \(C_2\), mas não resolve a torção de Whitehead em \(C_{15}\), nem classifica extensões com outros núcleos. A distinção entre esses problemas deve permanecer explícita nas exposições futuras.
+
+
+## 31/12/2026 — coordenadas explícitas para as classes de extensão
+
+A AH.567 levou a classificação cohomológica da AH.566 a uma forma computável por coordenadas. As relações completas reduzem o espaço de onze parâmetros a subespaços lineares de dimensões 7, 6 e 6. As mudanças de levantamento ocupam subespaços de dimensões 1, 2 e 2; os quocientes têm dimensões 6, 4 e 4. Uma base explícita foi escolhida em cada caso, e a CI confirmou tanto as equações exatas quanto a independência dos representantes.
+
+Essa escolha de bases não é canônica. O próximo trabalho deve compará-las com a sequência dos coeficientes universais, os Bocksteins e os geradores de cohomologia obtidos por modelos bar. Essa identificação permitirá traduzir os parâmetros de extensão para os invariantes cohomológicos já estudados, sem confundir essa classificação por \(C_2\) com a torção de Whitehead, que permanece em aberto.

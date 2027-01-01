@@ -10,3 +10,8 @@ O critério usa aritmética exata e compara ordens cíclicas por rotação, sem 
 **Limite lógico:** coincidência dos sistemas locais de rotação, junto com a ordem dos cruzamentos e a informação over/under, é uma equivalência combinatória local. Não constrói automaticamente um homeomorfismo PL global do disco que leve simultaneamente os seis caminhos de uma realização aos da outra, nem uma isotopia relativa à fronteira. Não se reivindica conjugação ambiente ponto a ponto.
 
 Verificador: `verificadores/tn_v_008_local_rotation_system.py`. Workflow: `.github/workflows/tn-v-008-local-rotation-system.yml`.
+
+
+**Resultado CI AH.7.860:** execução `53197323811` concluída com sucesso. Nos painéis Before e After, os três cruzamentos rotulados AB, AC e BC têm sistemas locais de rotação cíclica compatíveis com os do modelo normal-form do Capítulo 33, por comparação exata das quatro semirretas incidentes. A comparação preserva a orientação do plano (admite apenas rotação cíclica, não reversão). Isso confirma a equivalência combinatória local das vizinhanças de cruzamento, em complemento à ordem dos cruzamentos e aos dados over/under certificados em AH.859.
+
+**Limite:** a verificação local não constrói um homeomorfismo PL global do disco que identifique simultaneamente os seis caminhos, nem uma isotopia relativa à fronteira. Portanto, a correspondência geométrica global entre o SVG e a forma normal continua pendente.

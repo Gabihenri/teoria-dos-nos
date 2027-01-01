@@ -43,6 +43,7 @@ for path in [
     "diagramas/reidemeister-moves.svg",
     "diagramas/reidemeister-I.svg",
     "diagramas/reidemeister-II.svg",
+    "diagramas/reidemeister-III.svg",
     "diagramas/unknot-reidemeister-I.svg",
     "diagramas/hopf-link.svg",
     "diagramas/hopf-group-comparison.svg",
@@ -58,6 +59,9 @@ for path in [
         assert "two transverse crossings" in svg and "crossing signs are opposite" in svg, "RII SVG must document two transverse crossings with opposite signs"
         assert 'x="330" y="150"' in svg, "RII Before heading must remain above the left-panel arcs"
         assert "M860 300 C1000 300 1140 300 1260 300" in svg and "M860 210 C900 210 900 390 940 390 C1000 390 1000 390 1070 390 C1140 390 1140 390 1200 390 C1240 390 1240 210 1300 210" in svg, "RII right endpoints must remain separated"
+    if path == "diagramas/reidemeister-III.svg":
+        assert "consistent spatial height order A above B above C" in svg, "RIII SVG must state a consistent total height order"
+        assert "triple point occurs only in the intermediate projection" in svg, "RIII SVG must distinguish projected triple point from spatial link"
 
 index = (BOOK / "index.md").read_text(encoding="utf-8")
 assert "Wh(C15)" in index and "em aberto" in index.lower()
@@ -77,6 +81,6 @@ assert "Frente editorial prioritária — Livro, Volume I" in master
 print("PASS: 9 editorial dossier files exist and are non-empty, including the chapter 1–6 and chapter 4 translation audits.")
 print("PASS: chapter 4 English working translation exists and is explicitly marked unreviewed.")
 print("PASS: current chapter documents verified; chapter map and proposal cover 1–43.")
-print("PASS: seven known SVG assets exist; RI/RII crossing data and RII heading/endpoint separation are checked.")
+print("PASS: eight known SVG assets exist; RI/RII/RIII declarations and corrected RII layout are checked.")
 print("PASS: MkDocs navigation, Pages deployment checks, README and master index include the book dossier.")
 print("LIMIT: checks are structural only; they do not validate mathematical correctness, translation quality, publisher acceptance, rights clearance or external peer review.")

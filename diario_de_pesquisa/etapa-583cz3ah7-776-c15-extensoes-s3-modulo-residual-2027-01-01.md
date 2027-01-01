@@ -1,7 +1,7 @@
 # AH.7.776-C15 — extensões de S3 pelo módulo residual completo
 
 **Data:** 2027-01-01  
-**Estado:** verificador criado; CI pendente.
+**Estado:** homologada por CI dedicada (run `53130068484`; job `verify`, etapa `Verify extensions by residual module`, sucesso). A primeira execução falhou por contagem incorreta da ordem da extensão cindida; a correção para ordem 48 e a inversão dos levantamentos foram verificadas na execução seguinte.
 
 Pela decomposição \(R=L\oplus V_{nat}\), com L trivial e
 \(H^2(S_3,V_{nat})=0\), temos

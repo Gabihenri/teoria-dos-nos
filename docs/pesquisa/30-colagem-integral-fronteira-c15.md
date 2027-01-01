@@ -1506,3 +1506,8 @@ Para (f(x)=Hx+a/2) em (T^4), a grade (G_2=(\frac12\mathbb Z^4)/\mathbb Z^4) é p
 ## 30.147. Arranjo periódico de hiperplanos (AH.7.580-C15)
 
 No recobrimento (mathbb R^4), a família (x_i=k/2) e sua imagem por (f(x)=Hx+a/2) formam um arranjo racional periódico finito módulo (mathbb Z^4). A involução afim troca as famílias, pois (f^2) é translação integral. As células e faces do arranjo fornecem uma decomposição poliédrica candidata; a enumeração do poset de faces, a regularidade e as matrizes de fronteira ainda não foram produzidas. CI pendente.
+
+
+## 30.148. Vértices exatos do arranjo (AH.7.581-C15)
+
+A enumeração de interseções de quatro hiperplanos com normais independentes, resolvida sobre ℚ, produz 192 vértices no toro para M1, 96 para M2 e 128 para M3. A involução afim permuta exatamente esses conjuntos. O resultado é somente o 0-esqueleto; incidências de arestas e faces e o complexo de cadeias continuam em aberto. CI pendente.

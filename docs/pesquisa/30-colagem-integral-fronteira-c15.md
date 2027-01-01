@@ -4377,3 +4377,41 @@ AH.802. As outras cinco classes de reflexão e a classificação
 global das fibras D8 continuam por estudar.
 
 Diário: diario_de_pesquisa/etapa-583cz3ah7-827-c15-classes-reflexao-testemunhas-d8-2027-01-01.md.
+
+### 30.332 — AH.7.828-C15: transporte explícito da seção D8 à reflexão AH.802
+
+A seção integral AH.825 foi conjugada pelo automorfismo
+residual com bloco livre G⁻¹, onde
+\[
+G=\begin{pmatrix}-3&-2\\2&1\end{pmatrix},\qquad
+G^{-1}=\begin{pmatrix}1&2\\-2&-3\end{pmatrix}.
+\]
+Para M2/M3, k=1, os blocos livres transportados são
+\[
+U'_r=\begin{pmatrix}-3&-2\\5&3\end{pmatrix},\qquad
+U'_s=\begin{pmatrix}1&0\\-3&-1\end{pmatrix}.
+\]
+Ambos são congruentes ao T de AH.802 módulo 2, e
+\[
+U'_s(U'_r)^{-1}
+=\begin{pmatrix}3&2\\-4&-3\end{pmatrix}
+=X_{\rm bad}.
+\]
+As aplicações integrais conjugadas satisfazem exatamente
+\[
+(R')^4=(S')^2=S'R'S'R'=1.
+\]
+CI 53154462262 aprovada; job 164600825303.
+
+Portanto, a reflexão X_bad admite uma seção D8 completa
+com U'_r acima, mas não com a escolha fixa U_r=T
+testada em AH.802. A falha da AH.802 é uma restrição
+na escolha do bloco U_r, não uma obstrução da classe
+Γ(2) da reflexão.
+
+**Limite:** ainda não há seção com U_r=T, nem classificação
+de todas as escolhas de U_r ou de todas as seções D8.
+Resultado apenas nos modelos auxiliares M2/M3, k=1;
+não identifica a colagem original C15 e não determina Wh(C15).
+
+Diário: diario_de_pesquisa/etapa-583cz3ah7-828-c15-transporte-secao-d8-reflexao-ah802-2027-01-01.md.

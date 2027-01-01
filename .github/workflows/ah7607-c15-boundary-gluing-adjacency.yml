@@ -1,0 +1,20 @@
+name: Verify AH.7.607-C15 boundary-gluing segment adjacency
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'verificadores/ah7607_c15_boundary_gluing_adjacency.py'
+      - '.github/workflows/ah7607-c15-boundary-gluing-adjacency.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  boundary-adjacency:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Enumerate boundary-gluing collinear adjacency candidates
+        run: python verificadores/ah7607_c15_boundary_gluing_adjacency.py

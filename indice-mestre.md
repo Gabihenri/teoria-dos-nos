@@ -1,3 +1,4 @@
+- **AH.7.836 — TN-V-008:** CI `53192411352` aprovada; 217 amostras racionais em células complementares preservaram um cruzamento próprio por par. Resultado pontual, não certificado de isotopia.
 - **AH.7.838 — TN-V-008:** agrupador exato de instantes algébricos simultâneos implementado; CI e interpretação geométrica pendentes.
 - **AH.7.837 — TN-V-008:** implementada classificação exata local de eventos algébricos por sinais racionais certificados; compatibilidade global e CI pendentes.
 - **AH.7.836 — TN-V-008:** implementado teste exato por amostras racionais das células entre eventos; não constitui ainda certificado de isotopia.

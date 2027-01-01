@@ -54,6 +54,6 @@ def main():
   print(f"{name}: transported section has U_r'={R1}, U_s'={S1}, U_s'U_r'^-1={X1}.")
   print("  exact integral relations R'^4=S'^2=S'R'S'R'=1 verified.")
  print("PASS: the AH.825 D8 sections transport to the AH.802 reflection block by a Gamma(2) automorphism.")
- print("CONCLUSION: X_bad admits a complete D8 section when U_r is conjugated to U_r'=((-7,-10),(5,7)); the fixed choice U_r=T is the obstruction in AH.802.")
+ print("CONCLUSION: X_bad admits a complete D8 section when U_r is conjugated to U_r'=((-3,-2),(5,3)); the fixed choice U_r=T is the obstruction in AH.802.")
  print("LIMIT: does not produce a section with U_r=T and does not classify all integral D8 sections.")
 if __name__=="__main__":main()

@@ -4181,3 +4181,28 @@ para reticulados ou grupos N_v completos. Não decide
 a cisão integral nem determina Wh(C15).
 
 Diário: diario_de_pesquisa/etapa-583cz3ah7-820-c15-fibras-levantamentos-quadraticos-2027-01-01.md.
+
+### 30.326 — AH.7.822-C15: seção global nos quocientes finitos
+
+Foi formulado um sistema afim sobre F₂ para as correções
+lineares dos cochains dos dois geradores. Para cada par
+de transformações centrais compatíveis, as 24 coordenadas
+de L₁,L₂:F₂³→F₂⁴ foram tratadas simultaneamente. A
+eliminação de Gauss encontrou soluções que satisfazem
+todas as relações das apresentações:
+- M2/M3, k=1: D8, r⁴=s²=1 e srs=r⁻¹;
+- M2/M3, k=2,3: S4, s²=t³=(st)⁴=1.
+
+CI 53151225976 aprovada. Portanto, as extensões finitas
+de classe dois examinadas admitem seções homomórficas.
+A AH.821 inicial, restrita aos cochains quadráticos
+canônicos, é metodologicamente insuficiente e não é
+utilizada para esta conclusão.
+
+**Limite:** a cisão dos quocientes finitos não implica
+cisão da extensão integral 1→K→Aut(N_v)→G→1. O núcleo
+integral, incluindo Γ(2), ainda precisa ser tratado.
+Não identifica os modelos auxiliares com a colagem
+original C15 e não determina Wh(C15).
+
+Diário: diario_de_pesquisa/etapa-583cz3ah7-822-c15-sistema-linear-secao-global-2027-01-01.md.

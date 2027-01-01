@@ -1470,3 +1470,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa editorial 004 — modelo local de Reidemeister I (01/01/2027)](etapa-editorial-livro-volume-I-004-modelo-local-reidemeister-I-2027-01-01.md) — figura vetorial TN-V-006 criada; CI 53162319564 e Pages 53162319542 aprovadas; revisão matemática pendente; auditoria de conectividade corrigiu o pareamento inicial dos ramos.
 
 - [Etapa editorial 005 — modelo local de Reidemeister II (01/01/2027)](etapa-editorial-livro-volume-I-005-modelo-local-reidemeister-II-2027-01-01.md) — figura vetorial TN-V-007 criada; sinais opostos explicitados; correção visual do rótulo e das setas registrada; CI de layout pendente.
+
+- [Etapa editorial 006 — modelo local de Reidemeister III (01/01/2027)](etapa-editorial-livro-volume-I-006-modelo-local-reidemeister-III-2027-01-01.md) — figura vetorial TN-V-008 criada; ordem A>B>C explicitada; revisão matemática pendente.

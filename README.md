@@ -712,3 +712,5 @@ Pesquisa C15 — AH.7.743: grupo de automorfismos internos dos normalizadores, i
 Pesquisa C15 — AH.7.744: subgrupo de torção característico no centro dos normalizadores e restrições para seus automorfismos.
 
 Pesquisa C15 — AH.7.745: auditoria de consistência das correções dos subgrupos abelianos maximais e quocientes centrais.
+
+Pesquisa C15 — AH.7.746: forma bilinear alternada de comutadores dos normalizadores.

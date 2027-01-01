@@ -1646,3 +1646,32 @@ Os pedaços de segmentos são mantidos como registros com deslocamento levantado
 ## 30.175. Invariância afim da adjacência de fronteira (AH.7.608-C15)
 
 A involução afim é testada sobre os registros finitos de segmentos, identificados por extremos toroidais, direção primitiva e deslocamento levantado a menos de sinal. A orientação induzida determina a permutação dos slots de incidência. A relação de adjacência candidata é comparada como pares não ordenados de incidências e classe do vértice. O teste não certifica concatenação maximal nem completude CW. CI pendente.
+
+
+## 30.176. Continuidade do registro técnico: AH.7.609–AH.7.638-C15
+
+As etapas AH.7.609–638 estendem a análise da representação finita de segmentos e germes no quociente toroidal. O trabalho distingue compatibilidade direcional local, classes de suportes por translações inteiras, uniões finitas de intervalos, identidade de segmentos não orientados e incidências de extremidade. A sequência também testa reversão de orientação, escolha de âncora, mudanças de levantamento e invariância sob a involução afim. Esses testes permanecem relativos aos registros finitos enumerados: não certificam, por si, a completude do 1-esqueleto toroidal, um complexo CW global, links locais completos ou concatenações maximais.
+
+As auditorias de AH.609 e AH.610 têm homologação condicionada/CI pendente; AH.612 não foi homologada, pois sua CI falhou. AH.611 e AH.613–631 possuem resultados finitos registrados, com ressalvas próprias. AH.619 foi corrigida após contraexemplo: componentes antigas não se dividem sob o refinamento considerado, mas novas componentes disjuntas podem surgir. AH.632–633 impõem condições de descida à estrutura toroidal (rede, holonomia e translação); na família testada, apenas a identidade passa por todos os filtros. AH.634–638 mostram que a enumeração recortada no cubo padrão não é automaticamente equivariante sob a conjugação afim; a discrepância de segmentos não implica não-equivalência topológica.
+
+## 30.177. Comparação de scaffolds, incidências e auditoria geométrica: AH.7.639–AH.7.659-C15
+
+As etapas AH.639–657 comparam direções normais, hiperplanos afins, vértices de posto quatro, incidências, germes e grafos finitos em domínios adaptados. Os resultados incluem 126 vértices no scaffold transportado e 155 no padrão, com 67 comuns; após deduplicação, 56 hiperplanos distintos transportados e 36 padrão. A comparação é combinatória e geométrica no domínio finito especificado, não uma classificação do complemento topológico.
+
+**Correção obrigatória de interpretação (AH.658–659):** equações proporcionais representam o mesmo hiperplano geométrico e devem ser deduplicadas antes da contagem de incidências. A deduplicação reduz 64/38 registros a 56/36 hiperplanos distintos. O histograma correto de Δ=m_transportado−m_padrão nos 67 vértices comuns é {−3:5, −2:13, −1:23, 0:23, 1:3}. Esse resultado substitui a interpretação geométrica anterior das AH.641–649 baseada em registros brutos. As assinaturas AH.653–655 continuam sendo fingerprints da representação finita e não provam trivialidade do grupo de automorfismos. Ver [AH.658](../diario_de_pesquisa/etapa-583cz3ah7-658-c15-auditoria-deduplicacao-geometrica-2027-01-01.md) e [AH.659](../diario_de_pesquisa/etapa-583cz3ah7-659-c15-multiplicidades-incidencia-deduplicadas-2027-01-01.md).
+
+## 30.178. Isometrias, invariância afim e distinção métrico-projetiva: AH.7.660–AH.7.670-C15
+
+As AH.660–667 investigam transformações e isometrias no cubo adaptado. A enumeração das 384 isometrias assinadas preserva os dados de separação e margens nas condições registradas; a AH.650, em questão anterior, encontrou apenas a identidade estabilizando o conjunto dos 67 vértices comuns. Esses resultados não devem ser extrapolados para qualquer grafo, para outros domínios ou para equivalência topológica global. As AH.668–669 separam invariância projetiva de variação métrica: cisalhamentos racionais preservam a disjunção de direções, mas alteram ângulos. A AH.670 verifica incidências exatas sob 12 transformações racionais invertíveis, transformando simultaneamente domínio, pontos e hiperplanos; recortar novamente em domínio fixo é uma operação distinta.
+
+## 30.179. Componentes e perfis dos grafos bipartidos de incidência: AH.7.671–AH.7.674-C15
+
+A AH.671 compara os grafos bipartidos finitos de incidência: 182 nós e 581 arestas na família transportada, contra 191 nós e 768 arestas na padrão; o refinamento conjunto 1-WL estabiliza em seis rodadas e distingue os grafos. A AH.672 detalha componentes e vizinhanças; a componente não trivial transportada tem 18 hiperplanos, 126 vértices e 581 arestas, enquanto a padrão tem 28 hiperplanos, 155 vértices e 768 arestas. A AH.673 identifica, na componente principal, um bloco biconexo transportado e, no padrão, uma articulação de grau 7, uma ponte e dois blocos. A AH.674 refina o perfil local: a articulação padrão é um nó-vértice adjacente a hiperplanos de graus 1, 5, 13, 35, 50, 51 e 76; o hiperplano de grau 1 forma a ponte. A componente transportada permanece em um único bloco biconexo.
+
+**Limite de interpretação:** todos esses invariantes pertencem aos grafos finitos de incidência definidos pelo modelo. Não são invariantes do complemento topológico do arranjo e não demonstram, isoladamente, equivalência ou não-equivalência de espaços, nem determinam uma classe de torção de Whitehead.
+
+## 30.180. Estado editorial e próxima verificação
+
+O estado técnico publicado deve acompanhar o [índice-mestre](../indice-mestre.md), que contém os registros individuais e seus certificados. A sequência AH.609–674 não substitui os arquivos de etapa, verificadores e resultados de CI; cada afirmação deve ser lida com o estado específico de homologação indicado no registro correspondente. A próxima etapa indicada é **AH.7.675-C15**: recalcular independentemente os invariantes das duas componentes do grafo de adjacência e determinar suas imagens sob as 384 isometrias. A enumeração de 384 transformações deve ser feita no espaço e na representação exatos definidos pelo modelo, sem inferir equivalência topológica a partir de órbitas combinatórias.
+
+A torção de Whitehead em C15 permanece explicitamente **não encerrada nesta linha de investigação** até que a classe pertinente esteja determinada no grupo de Whitehead com as identificações e hipóteses geométricas necessárias. Resultados algébricos anteriores sobre representantes específicos de autoaplicações de espaços lens não são automaticamente uma resolução desta questão distinta.

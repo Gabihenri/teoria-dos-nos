@@ -1,7 +1,7 @@
 # AH.7.743-C15 — grupo de automorfismos internos do normalizador
 
 **Data:** 2027-01-01  
-**Estado:** resultado estrutural deduzido; CI dedicada pendente.
+**Estado:** homologada por CI dedicada (run `53124457420`; job `verify` e verificador concluídos com sucesso).
 
 Seja \(N_v=N_{Q_k}(B_v)\). Pelas etapas AH.741–AH.742,
 \[

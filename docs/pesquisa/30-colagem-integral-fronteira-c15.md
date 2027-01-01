@@ -1536,3 +1536,8 @@ Os extremos dos segmentos são identificados módulo \(\mathbb Z^4\). O verifica
 ## 30.153. Incidência entre extremos e segmentos (AH.7.586-C15)
 
 Foi construída a relação entre classes de extremos e descritores de segmentos no toro, preservando as duas incidências de um laço. A invariância sob a involução é testada computacionalmente. Ainda não se trata da decomposição celular maximal: segmentos colineares consecutivos podem precisar ser concatenados. CI pendente.
+
+
+## 30.154. Germes tangentes e continuidade (AH.7.587-C15)
+
+Os germes tangentes exteriores dos segmentos são reduzidos a vetores inteiros primitivos e agrupados por classe de extremo no toro. Germes opostos indicam candidatos a continuidade colinear. A concatenação não é automática: é preciso excluir interseções genuínas do arranjo e sobreposições. CI pendente.

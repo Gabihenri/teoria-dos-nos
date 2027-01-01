@@ -119,8 +119,11 @@ def main():
    U,F,_=candidates[0]
    a=base.exact_lift(qs,A,B,U,F,(0,0,0,0,0,0))
    ai=base.inv_unimodular(U)
-   Finv=tuple(tuple((-sum(F[i][r]*ai[r][j] for r in range(2)))%2 for j in range(2)) for i in range(2))
-   def ainv_center(z):return base.center_map(I2,Finv,ai,z)
+   Binv=ah.inv(B)
+   BF=base.mm(Binv,F,2)
+   Finv=base.mm(BF,tuple(tuple(ai[i][j]%2 for j in range(2)) for i in range(2)),2)
+   Finv=tuple(tuple((-x)%2 for x in row) for row in Finv)
+   def ainv_center(z):return base.center_map(Binv,Finv,ai,z)
    Ainv=ah.inv(A)
    def ainv(x):
     u,z=x;u0=base.matvec(Ainv,u,2);h=a((u0,(0,0,0,0)))[1]

@@ -66,3 +66,5 @@ print("AH.701 PASS: a unique four-vertex true-twin class is adjacent to all S ve
 print("Scope: finite standard bridge-free incidence core only; no topological conclusion.")
 
 # Trigger CI after committing the verifier and workflow.
+
+# Re-run after correcting the expected twin-class profile.

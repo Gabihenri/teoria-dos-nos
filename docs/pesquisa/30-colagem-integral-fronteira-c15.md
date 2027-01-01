@@ -1422,7 +1422,7 @@ U=\begin{pmatrix}0&1\\1&0\end{pmatrix}
 \]
 em M1, M2 e M3. O resultado não determina os pareamentos de ligação torsionais nem o anel cohomológico integral completo.
 
-Verificador: \`verificadores/ah7570_c15_hyperbolic_intersection_form.py\`. CI `53065890430` aprovada; AH.570 homologada computacionalmente.
+Verificador: \`verificadores/ah7570_c15_hyperbolic_intersection_form.py\`. CI `53065902289` aprovada; AH.570 homologada computacionalmente.
 
 
 ## 30.138. Pareamento de ligação torsional em graus dois e três (AH.7.571-C15)

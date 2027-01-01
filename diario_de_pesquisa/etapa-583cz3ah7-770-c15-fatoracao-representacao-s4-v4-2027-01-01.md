@@ -1,7 +1,7 @@
 # AH.7.770-C15 — fatoração da representação residual por S4/V4
 
 **Data:** 2027-01-01  
-**Estado:** verificador ampliado; CI pendente.
+**Estado:** homologada por CI dedicada (run `53128818032`; job `verify`, etapa `Verify residual representation factorization`, sucesso).
 
 Nos casos não triviais, a AH.756 identifica o grupo de simetrias
 \(G\cong S_4\), e AH.763 identifica o núcleo da ação residual como

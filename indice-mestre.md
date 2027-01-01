@@ -569,3 +569,4 @@
 - **AH.7.763-C15** — núcleo da ação residual em C₀/Γ(2): V₄, com fator S₄/V₄ ≅ S₃; ação sobre Γ(2) permanece aberta.
 - **AH.7.764-C15** — módulo residual homologado: soma direta do módulo trivial 1D com o módulo natural 2D de S₃ (CI run 53127696699).
 - **AH.7.764-C15** — decomposição do módulo residual R como módulo trivial mais representação natural bidimensional de S₃; verificação reforçada pendente.
+- **AH.7.765-C15** — reticulado de submódulos invariantes do módulo residual: apenas 0, reta fixa, plano natural e R.

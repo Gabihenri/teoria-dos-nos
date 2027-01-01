@@ -4310,3 +4310,70 @@ do problema topológico original. A contagem global de
 todas as seções também permanece não classificada.
 
 Diário: diario_de_pesquisa/etapa-583cz3ah7-825-c15-testemunhas-explicitas-secao-d8-2027-01-01.md.
+
+### 30.330 — AH.7.826-C15: classificação das involuções em Γ(2)
+
+Toda involução não central X∈GL(2,Z) com X≡I (mod 2)
+é conjugada integralmente a D=diag(1,−1):
+\[
+X=PDP^{-1},\qquad P\in GL(2,\mathbb Z).
+\]
+Com efeito, se p,q são vetores primitivos nos autoespaços
++1 e −1, então X−I=−2qℓ, onde
+ℓ(v)=det(p,v)/det(p,q). A congruência X≡I (mod 2)
+implica qℓ integral; a primitividade de q dá ℓ integral,
+e a primitividade de p força det(p,q)=±1.
+
+Duas reflexões X(P₁),X(P₂) são conjugadas por Γ(2)
+se e somente se P₁≡P₂ (mod 2). Assim há exatamente
+seis classes não centrais, indexadas por GL(2,F₂), além
+das classes centrais {I} e {−I}. O verificador examinou
+186 involuções não centrais em [-20,20]^4 e recuperou
+bases próprias unimodulares em todos os casos.
+
+CI 53153712735 aprovada.
+
+**Limite:** classifica as involuções de Γ(2), não as
+soluções completas das equações D8 em cada classe.
+
+Diário: diario_de_pesquisa/etapa-583cz3ah7-826-c15-classificacao-involucoes-gamma2-2027-01-01.md.
+
+### 30.331 — AH.7.827-C15: a reflexão bem-sucedida e a malsucedida estão na mesma classe
+
+Para a testemunha AH.825,
+\[
+X_{\rm good}=U_sU_r^{-1}
+=\begin{pmatrix}-1&-2\\0&1\end{pmatrix},
+\quad
+P_{\rm good}=\begin{pmatrix}-1&1\\1&0\end{pmatrix}.
+\]
+Para a fibra fixa AH.802,
+\[
+X_{\rm bad}=\begin{pmatrix}3&2\\-4&-3\end{pmatrix},
+\quad
+P_{\rm bad}=\begin{pmatrix}1&1\\-1&-2\end{pmatrix}.
+\]
+As duas matrizes P são congruentes módulo 2. O conjugador
+\[
+G=P_{\rm good}P_{\rm bad}^{-1}
+=\begin{pmatrix}-3&-2\\2&1\end{pmatrix}
+\]
+satisfaz det(G)=1, G≡I (mod 2) e
+\[
+GX_{\rm bad}G^{-1}=X_{\rm good}.
+\]
+
+Logo, as reflexões pertencem à mesma classe Γ(2).
+A falha de AH.802 não é uma obstrução de classe: a seção
+AH.825 pode ser transportada para X_bad, mas com U_r
+conjugado diferente do valor fixo T usado na fibra AH.802.
+A falha decorre da escolha específica de U_r, não da
+classe de conjugação de X.
+
+CI 53153952103 aprovada.
+
+**Limite:** não se construiu uma seção com U_r=T na fibra
+AH.802. As outras cinco classes de reflexão e a classificação
+global das fibras D8 continuam por estudar.
+
+Diário: diario_de_pesquisa/etapa-583cz3ah7-827-c15-classes-reflexao-testemunhas-d8-2027-01-01.md.

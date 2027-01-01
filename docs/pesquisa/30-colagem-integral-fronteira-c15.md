@@ -2730,6 +2730,8 @@ transferir automaticamente resultados de quocientes finitos.
 
 Diário: `diario_de_pesquisa/etapa-583cz3ah7-760-c15-decomposicao-obstrucao-cisao-2027-01-01.md`.
 
+**Auditoria de homologação:** AH.7.760 é uma formulação/redução estrutural. Não foi localizado workflow nem execução de CI própria; portanto, não está homologada por CI.
+
 ### 30.266 — AH.7.761-C15: quociente residual módulo 2
 
 Para \(C_0=\{(F,U):U|_W=I,\ F|_W=0\}\), a redução módulo 2

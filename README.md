@@ -648,3 +648,6 @@ Pesquisa C15: AH.7.725 homologada por CI — componentes não triviais dos grafo
 
 
 Pesquisa C15: AH.7.726 — conjugação afim integral explícita entre os modelos de Bieberbach M2 e M3, por P em GL(4,Z), com PH2=H3P e Pa2=a3; verificação aritmética local aprovada, CI dedicada pendente.
+
+
+Pesquisa C15: AH.7.727 — obstrução exata à conjugação linear integral com origem fixa entre os modelos M1 e M2: todo intertwiner inteiro tem determinante par. Não exclui conjugação afim com translação não nula; CI pendente.

@@ -1896,3 +1896,7 @@ A carga de um vértice conta pares cujos caminhos geodésicos passam por ele. Na
 ### 30.223 — AH.7.717-C15: identidade entre cargas geodésicas de arestas e vértices
 
 Em cada árvore geradora, a soma das cargas das arestas é o índice de Wiener W; a soma das cargas dos vértices internos é W−15, pois cada um dos 15 pares contribui com d−1 vértices internos. Portanto, a diferença é exatamente 15 em todas as 15 árvores. As distribuições são W=(29:1, 31:6, 35:8) e soma de cargas de vértices=(14:1, 16:6, 20:8). Totais globais 495, 270 e diferença 225. CI 53116687271 aprovada.
+
+### 30.224 — AH.7.718-C15: carga geodésica máxima das arestas
+
+Em seis árvores, a carga máxima é 8 e é atingida por duas arestas; nas outras nove, a carga máxima é 9 e é atingida por uma aresta. Os multiconjuntos de cargas por árvore são (5:2,8:2,9:1), oito ocorrências; (5:3,8:2), seis; e (5:4,9:1), uma. A involução preserva esses perfis. CI 53116764382 aprovada.

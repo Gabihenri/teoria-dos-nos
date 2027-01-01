@@ -1,4 +1,4 @@
-name: Execute AH.7.549-C15 kernel basis invariance
+name: Run AH.7.549-C15 kernel basis invariance
 on:
   push:
     branches: [main]

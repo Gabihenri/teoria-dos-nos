@@ -1,0 +1,22 @@
+name: AH.7.695-C15 articulation points of bridge-free incidence cores
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'verificadores/ah7695_c15_incidence_core_articulation.py'
+      - 'verificadores/ah7676_c15_independent_cramer_adjacency_audit.py'
+      - 'verificadores/ah7658_c15_geometric_hyperplane_dedup_audit.py'
+      - '.github/workflows/ah7695-c15-incidence-core-articulation.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Verify articulation points of incidence cores
+        run: python verificadores/ah7695_c15_incidence_core_articulation.py

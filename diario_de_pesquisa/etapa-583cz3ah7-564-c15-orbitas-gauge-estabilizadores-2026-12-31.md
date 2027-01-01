@@ -16,4 +16,4 @@ As órbitas e estabilizadores são os da ação de gauge implementada sobre os p
 
 ## Homologação
 
-Pendente da CI AH.564.
+**Homologada computacionalmente no escopo declarado:** a CI `53062857853` (job `164311786380`) terminou com `success` no commit `6eddb4f11111addd960a7005bd9bb2a9d3c19891`. O log confirma a execução da auditoria AH.532, da recomputação de estabilizadores AH.557 e do transporte AH.558. As contagens foram 64 órbitas em M1 e 16 em M2/M3; as frequências dos estabilizadores foram `{1: 88, 2: 36, 4: 4}` em M1 e `{1: 24, 2: 36, 4: 4}` em M2/M3. A homologação permanece restrita ao ansatz finito de classe dois e não identifica órbitas com classes de `H²`, não classifica todas as extensões centrais e não resolve `Wh(C15)`.

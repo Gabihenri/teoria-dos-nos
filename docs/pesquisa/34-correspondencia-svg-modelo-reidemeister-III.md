@@ -497,3 +497,20 @@ A AH.868 conclui o censo dos cruzamentos da forma normal corrigida para todo (t\
 Para (t<0), a ordem é AC–BC–AB; para (t>0), AB–BC–AC. Em (t=0), os três eventos formam um único ponto triplo na projeção. A CI `53199919302` passou com aritmética simbólica exata, verificando também transversalidade dos cruzamentos e separação espacial pelos níveis distintos dos três fios.
 
 **Limite:** isso fecha a análise paramétrica da nova forma normal, não a ponte entre essa forma normal e o SVG/candidata PL TN-V-008.
+
+
+## 34.38. AH.869 — sinais orientados e hierarquia over/under
+
+A AH.869 calcula, em cada cruzamento do SVG transportado ao disco comum, o sinal do determinante dos vetores tangentes dos dois fios, com orientação da esquerda para a direita e pares rotulados AB, AC e BC. Nos eventos em vértices PL, são considerados os germes de entrada e saída; a auditoria exige sinal não nulo e consistente.
+
+A comparação com a forma normal corrigida da AH.867 resulta, nos dois painéis, em:
+
+| Par | Sinal orientado SVG | Sinal da forma normal | Sobreposição |
+|---|---:|---:|---|
+| A–B | +1 | +1 | A sobre B |
+| A–C | −1 | −1 | A sobre C |
+| B–C | −1 | −1 | B sobre C |
+
+CI AH.869 (`53200252729`): **success**. Os sinais coincidem nos painéis Before/After; a hierarquia de alturas A>B>C também coincide.
+
+**Conclusão:** junto com AH.859 e AH.868, os dados combinatórios orientados dos diagramas extremos estão alinhados: ordem dos cruzamentos em cada fio, sinais e informação over/under. Isso é mais forte que comparar apenas a ordem dos eventos. Ainda assim, não produz uma conjugação ambiente ponto a ponto, uma isotopia relativa aos seis extremos entre as duas realizações, ou uma identificação geométrica direta entre o SVG e a família corrigida.

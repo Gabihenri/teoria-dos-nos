@@ -1390,3 +1390,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa AH.7.571-C15 — classificação abstrata do pareamento de ligação torsional — 01/01/2027](etapa-583cz3ah7-571-c15-pareamento-ligacao-torsional-2027-01-01.md) — tipo padrão do pareamento perfeito entre torções de \(H^2\) e \(H^3\); CI pendente.
 
 - [Etapa AH.7.572-C15 — cociclos integrais de Bockstein em grau três — 01/01/2027](etapa-583cz3ah7-572-c15-bockstein-integral-grau3-2027-01-01.md) — fórmulas globais de grau três obtidas como \(\delta\widetilde f/2\); CI pendente.
+
+- [Etapa AH.7.573-C15 — postos exatos do Bockstein de grau dois pela UCT — 01/01/2027](etapa-583cz3ah7-573-c15-bockstein-uct-ranks-2027-01-01.md) — núcleo 4/3/3 e imagem 2/1/1; CI pendente.

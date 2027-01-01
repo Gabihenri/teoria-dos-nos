@@ -1,0 +1,23 @@
+name: Verify AH.7.631-C15 rational GL(4,Q) candidate invariance
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'verificadores/ah7631_c15_rational_gl4_candidate_invariance.py'
+      - 'verificadores/ah7628_c15_candidate_partial_matching.py'
+      - 'verificadores/ah7627_c15_local_continuation_candidates.py'
+      - 'verificadores/ah7626_c15_local_quotient_germ_reconstruction.py'
+      - '.github/workflows/ah7631-c15-rational-gl4-candidate-invariance.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  rational-gl4-invariance:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Verify candidate graph under rational invertible maps
+        run: python verificadores/ah7631_c15_rational_gl4_candidate_invariance.py

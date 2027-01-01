@@ -376,3 +376,6 @@
 
 
 - **AH.7.680-C15 — Número de independência e conjuntos independentes máximos:** homologada computacionalmente; `α(G_t)=43` e `α(G_s)=15`, com exatamente um conjunto independente máximo em cada grafo. CI 53097100171 aprovada. [Registro](diario_de_pesquisa/etapa-583cz3ah7-680-c15-numero-independencia-conjuntos-maximos-2027-01-01.md).
+
+
+- **AH.7.681-C15 — Número de dominação dos grafos de adjacência:** homologada computacionalmente; `γ(G_t)=40` com 24 conjuntos dominantes mínimos e `γ(G_s)=10` com 21. CI 53097455561 aprovada. [Registro](diario_de_pesquisa/etapa-583cz3ah7-681-c15-invariantes-dominacao-grafos-2027-01-01.md).

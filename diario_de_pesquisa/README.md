@@ -1345,3 +1345,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [AH.7.547-C15 — padrões de subgrupos realizados](etapa-583cz3ah7-547-c15-padroes-subgrupos-realizados-2026-12-31.md) — auditoria de padrões por modelo e tupla admissível.
 
 - [AH.7.548-C15 — auditoria integrada dos núcleos e estabilizadores](etapa-583cz3ah7-548-c15-auditoria-integrada-nucleos-estabilizadores-2026-12-31.md) — verificação cruzada AH.542–AH.547.
+
+- [AH.7.549-C15 — invariância por mudança de base do núcleo](etapa-583cz3ah7-549-c15-invariancia-base-nucleo-2026-12-31.md) — teste de reparametrização integral.

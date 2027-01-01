@@ -514,3 +514,10 @@ A comparação com a forma normal corrigida da AH.867 resulta, nos dois painéis
 CI AH.869 (`53200252729`): **success**. Os sinais coincidem nos painéis Before/After; a hierarquia de alturas A>B>C também coincide.
 
 **Conclusão:** junto com AH.859 e AH.868, os dados combinatórios orientados dos diagramas extremos estão alinhados: ordem dos cruzamentos em cada fio, sinais e informação over/under. Isso é mais forte que comparar apenas a ordem dos eventos. Ainda assim, não produz uma conjugação ambiente ponto a ponto, uma isotopia relativa aos seis extremos entre as duas realizações, ou uma identificação geométrica direta entre o SVG e a família corrigida.
+
+
+## 34.39. AH.870 — certificado consolidado da assinatura orientada
+
+A AH.870 integra a auditoria de ordem de eventos, sinais e alturas em um único teste reproduzível. O SVG Before coincide com a forma normal corrigida em (t=+1/4), e o SVG After com (t=-1/4). As ordens rotuladas ao longo dos fios são invertidas entre os painéis. Os sinais orientados dos pares AB, AC e BC são (+1,-1,-1) nos dois painéis, e a hierarquia de alturas é A>B>C.
+
+CI AH.870 (`53200482435`): **success**. A aprovação certifica a assinatura combinatória orientada dos dois diagramas extremos. Não constrói uma homeomorfia planar que preserve as identidades dos cruzamentos nem uma conjugação ambiente ponto a ponto entre o SVG e a forma normal. A AH.861 continua impedindo a equivalência planar rotulada global, enquanto AH.858 fornece a isotopia ambiente da candidata PL específica.

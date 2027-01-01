@@ -75,4 +75,4 @@ O modelo fornece uma realização espacial normal-form do evento de Reidemeister
 
 O script `verificadores/reidemeister_III_spatial_isotopy.py` usa aritmética racional exata para conferir as abscissas dos três cruzamentos, a inversão da ordem, os três níveis de altura e a ausência de colisão na família. A identidade de isotopia e a inversa são apresentadas simbolicamente acima; o script verifica as consequências algébricas finitas necessárias à auditoria.
 
-Workflow: `.github/workflows/reidemeister-iii-spatial-isotopy.yml`.
+Workflow: `.github/workflows/reidemeister-iii-spatial-isotopy.yml` — CI **53179215034**, sucesso.

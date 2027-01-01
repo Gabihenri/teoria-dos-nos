@@ -807,3 +807,5 @@ Nos casos não triviais, a ação em C₀/Γ(2) tem núcleo V₄ e imagem S₃, 
 **Atualização editorial 015 (01/01/2027):** Reidemeister III ganhou uma realização local por campo suave compacto-suportado, cujo fluxo fixa ponto a ponto a fronteira do bloco K=[−3/2,3/2]×[−2,2]×[−2,2] e executa o modelo normal-form no sub-tangle central. A correspondência exata com TN-V-008 permanece pendente. Ver [Capítulo 33, seção 33.5](docs/pesquisa/33-modelo-espacial-explicito-reidemeister-III.md).
 
 **Atualização editorial 016:** a auditoria do TN-V-008 recalculou as seis interseções dos dois painéis diretamente dos caminhos SVG e corrigiu a coordenada B–C After. O certificado planar não é apresentado como prova de isotopia ambiente da figura. Ver [Capítulo 34](docs/pesquisa/34-correspondencia-svg-modelo-reidemeister-III.md).
+
+**Atualização editorial 017:** foi removida do verificador geométrico uma asserção duplicada que ainda referenciava a antiga coordenada de B–C After no TN-V-008. O inventário do Volume I foi sincronizado para 34 capítulos. A revisão permanece limitada à auditoria planar; não declara provada a isotopia direta entre os painéis SVG.

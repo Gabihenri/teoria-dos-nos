@@ -1,7 +1,7 @@
 # AH.7.733-C15 — série central inferior dos modelos M1–M3
 
 **Data:** 2027-01-01  
-**Estado:** identidade matricial exata registrada; CI dedicada a confirmar.
+**Estado:** homologada por CI dedicada (run 53123440552; job verify, etapa Verify lower central series identities).
 
 Seja \(\Gamma_i=\langle\Lambda,g_i\rangle\), \(\Lambda=\mathbb Z^4\),
 com holonomia \(H_i\), e \(D_i=[\Gamma_i,\Gamma_i]=(H_i-I)\Lambda\).

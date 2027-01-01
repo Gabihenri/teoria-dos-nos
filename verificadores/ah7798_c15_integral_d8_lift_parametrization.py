@@ -23,21 +23,21 @@ def main():
    A,B=g;cands=ext.center_candidates(qmod,A,B)
    assert len(cands)==1,(name,label,"expected unique mod-2 center map",len(cands))
    U2,F,C=cands[0]
-   assert U2==I2 and F==((0,0),(0,0)),(name,label,U2,F)
    # Every integral lift of this fixed mod-2 center map is obtained
-   # by U in Gamma(2), together with one of 64 central twists tau.
+   # by U in the full congruence coset U == U2 (mod 2), together
+   # with one of 64 central twists tau. The coset need not be Gamma(2).
    tested=0
    for a,b,c,d in product(range(-2,3),repeat=4):
     U=((a,b),(c,d))
     if abs(a*d-b*c)!=1:continue
-    if tuple(tuple(x%2 for x in row) for row in U)!=I2:continue
+    if tuple(tuple(x%2 for x in row) for row in U)!=U2:continue
     for tau in taus:
      L=base.exact_lift(qs,A,B,U,F,tau)
      assert not base.identity(L)
      tested+=1
    assert tested>0
-   print(f"{name}: generator {label}, quotient order {n}; unique mod-2 center datum (B={B}, U=I mod2, F=0); tested {tested} exact integral lifts.")
-  print(f"{name}: complete individual-lift parameter set is U in Gamma(2), tau in F2^6; section relations still couple the two parameters.")
+   print(f"{name}: generator {label}, quotient order {n}; unique mod-2 center datum (B={B}, U2={U2}, F={F}); tested {tested} exact integral lifts.")
+  print(f"{name}: individual lifts lie in the congruence cosets U mod 2 = U2(r), U2(s), with tau in F2^6; section relations couple the two choices.")
  print("PASS: unique residual center data and exact-lift construction verified for both D8 generators.")
  print("LIMIT: no classification of pairs satisfying R^4=S^2=(SR)^2=1; no claim that bounded search is complete.")
 if __name__=="__main__":main()

@@ -1,7 +1,7 @@
 # AH.7.772-C15 — complementos da extensão S4 por V4
 
 **Data:** 2027-01-01  
-**Estado:** CI pendente.
+**Estado:** homologada por CI corrigida (run `53129378325`; job `verify`, etapa `Verify complements of V4`, sucesso). A primeira execução reforçada falhou por referência prematura à identidade; a posição da auditoria foi corrigida e a execução seguinte passou.
 
 Nos casos residuais não triviais, temos a extensão finita
 \[

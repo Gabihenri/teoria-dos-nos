@@ -216,3 +216,5 @@
 
 
 - [Etapa AH.7.534-C15 — representantes canônicos e estabilizadores — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-534-c15-canonical-orbit-representatives-2026-12-31.md).
+
+- [Etapa AH.7.568-C15 — pareamento global de \(H^2\), bases de extensão e coordenadas UCT/Bockstein — 01/01/2027](diario_de_pesquisa/etapa-583cz3ah7-568-c15-pareamento-global-h2-uct-bockstein-2027-01-01.md) — ciclos bar geram \(H_2(-;\mathbb F_2)\) por pareamento de posto completo; identifica \(x_1\smile x_2\) e \(Sq^1\) na base AH.567; corrige a rede-norma de AH.471. CI pendente.

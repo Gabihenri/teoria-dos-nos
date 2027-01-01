@@ -1,0 +1,25 @@
+name: Verify AH.7.565-C15 finite gauge-action kernel
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'verificadores/ah7565_c15_gauge_action_kernel.py'
+      - 'verificadores/ah7531_c15_full_class2_relation_audit.py'
+      - 'verificadores/ah7529_c15_class2_central_lift_constraints.py'
+      - '.github/workflows/ah7565-c15-gauge-action-kernel.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  finite-gauge-action-kernel:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Install exact arithmetic dependency
+        run: python -m pip install sympy
+      - name: Verify gauge-action kernel and orbit-stabilizer counts
+        run: python verificadores/ah7565_c15_gauge_action_kernel.py

@@ -856,3 +856,6 @@ Nos casos não triviais, a ação em C₀/Γ(2) tem núcleo V₄ e imagem S₃, 
 
 
 **AH.7.845 — reconciliação de eventos TN-V-008:** compara o ledger global de instantes algébricos com o ledger local por par de segmentos. A distinção entre 108 instantes e 214 grupos locais é explicitada; CI própria pendente.
+
+
+**AH.7.846 — ledger global de eventos simultâneos TN-V-008:** consolida registros de determinantes por instante algébrico e registra os tipos de pares de fios envolvidos. Um instante algébrico compartilhado não é automaticamente uma incidência geométrica. CI pendente.

@@ -1,7 +1,7 @@
 # AH.7.744-C15 — centro característico e parâmetros de automorfismos
 
 **Data:** 2027-01-01  
-**Estado:** dedução estrutural registrada; CI dedicada pendente.
+**Estado:** homologada por CI dedicada (run `53124538108`; job `verify` e etapa de verificação concluídos com sucesso).
 
 Da AH.735 e AH.742,
 \[

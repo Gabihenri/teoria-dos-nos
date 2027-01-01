@@ -48,3 +48,12 @@ A prioridade desta etapa foi editorial. A frente AH permanece registrada e indep
 - verificadores/book_volume_i_editorial_dossier.py
 - .github/workflows/pages.yml
 
+## Primeira tradução de trabalho em inglês
+
+Foi criada a primeira tradução de trabalho para o manuscrito internacional:
+
+- manuscrito/en/ch04-reidemeister-moves-draft.md
+
+O texto traduz o capítulo 4 (movimentos de Reidemeister), preserva o escopo da fonte portuguesa e declara explicitamente que ainda não passou por revisão matemática independente, copy-editing ou formatação editorial. As referências de Reidemeister, Adams e Kawauchi continuam provisórias, com edição/paginação a confirmar. A tradução não é uma amostra aprovada para submissão.
+
+A ordem de produção mantém capítulos 4 e 5 como candidatos iniciais. O próximo trabalho deve cotejar a tradução com o texto português parágrafo a parágrafo, revisar as figuras I–III e completar a bibliografia antes de preparar a versão do capítulo 5.

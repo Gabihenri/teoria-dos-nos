@@ -386,3 +386,5 @@ O quociente \(W_i=H^1(F_2)/\operatorname{im}H^1(\mathbb Z)\) é útil para conta
 **AH.7.574-C15 (01/01/2027):** estabelecida a identidade \(\rho_2\beta_2=Sq^1\) em grau dois e, como \(H^3(\mathbb Z)\) não tem torção de ordem quatro, \(\ker\beta_2=\ker Sq^1\). A matriz de \(Sq^1\) na base AH.567 permanece em aberto; CI pendente.
 
 **AH.7.575-C15 (01/01/2027):** UCT e \(\rho_2\beta_2=Sq^1\) determinam \(\operatorname{rank}Sq^1=2,1,1\) e \(\dim\ker Sq^1=4,3,3\) em M1/M2/M3. A matriz na base AH.567 e uma base explícita do núcleo continuam abertas. CI pendente.
+
+**AH.7.576-C15 (01/01/2027):** auditoria metodológica: os verificadores atuais fornecem cociclos de grau três e ciclos de grau dois, mas não uma base de \(H_3(M;\mathbb F_2)\). Portanto, ainda não determinam as entradas da matriz de \(Sq^1\). AH.577 deverá construir um modelo finito de cadeias até grau quatro com comparação bar certificada. AH.575 está homologada.

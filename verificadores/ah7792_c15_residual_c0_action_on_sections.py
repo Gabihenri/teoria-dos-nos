@@ -75,9 +75,13 @@ def main():
   permsC=set()
   for (Um,F),U in repsC.items():
    C=base.exact_lift(qs,I3,I2,U,F,(0,0,0,0,0,0))
+   Uinv=base.inv_unimodular(U)
+   Finv=tuple(tuple((-sum(F[i][r]*Uinv[r][j] for r in range(2)))%2 for j in range(2)) for i in range(2))
+   Cinv=base.exact_lift(qs,I3,I2,Uinv,Finv,(0,0,0,0,0,0))
+   assert base.identity(base.compose(C,Cinv)) and base.identity(base.compose(Cinv,C))
    perm=[]
    for S in reps:
-    T=tuple(base.compose(base.compose(C,L),C) for L in S)
+    T=tuple(base.compose(base.compose(C,L),Cinv) for L in S)
     keyT=skey(T)
     assert keyT in lookup,(name,k,"C0 conjugate not a section")
     oi=orbit_index[lookup[keyT]]

@@ -1480,3 +1480,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa editorial 008 — auditoria geométrica e exportação PDF/EPS (01/01/2027)](etapa-editorial-livro-volume-I-008-auditoria-geometrica-exportacao-reidemeister-2027-01-01.md) — auditoria preliminar reproduzida em CI; seis arquivos PDF/EPS gerados como artefato; aprovação independente pendente.
 
 - [Etapa editorial 009 — verificação exata dos cruzamentos de Reidemeister II (01/01/2027)](etapa-editorial-livro-volume-I-009-verificacao-exata-reidemeister-II-2027-01-01.md) — pontos e tangentes das curvas de Bézier calculados diretamente; CI 53171272991 aprovada.
+
+- [Etapa editorial 010 — auditoria geométrica vinculada às fontes SVG (01/01/2027)](etapa-editorial-livro-volume-I-010-auditoria-geometrica-vinculada-svg-2027-01-01.md) — tangentes RI e RII calculadas das cúbicas; cruzamentos RIII derivados dos vértices SVG; CI 53172381556 aprovada.

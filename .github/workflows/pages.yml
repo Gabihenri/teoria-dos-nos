@@ -112,6 +112,9 @@ jobs:
           test -s site/pesquisa/30-colagem-integral-fronteira-c15/index.html
           test -s site/pesquisa/31-orbitas-aritmeticas-multiplicadores-ordem-impar/index.html
           test -s site/pesquisa/32-torcao-whitehead-autoequivalencias-lens-c21/index.html
+          test -s site/pesquisa/33-modelo-espacial-explicito-reidemeister-III/index.html
+          test -s site/pesquisa/34-correspondencia-svg-modelo-reidemeister-III/index.html
+          grep -Fq 'não é ainda uma conjugação geométrica global' site/pesquisa/34-correspondencia-svg-modelo-reidemeister-III/index.html
           grep -Fq 'AH.7.675-C15' site/index.html
           grep -Fq 'AH.7.675-C15' site/pesquisa/30-colagem-integral-fronteira-c15/index.html
           grep -Fq 'AH.7.730-C15' site/pesquisa/30-colagem-integral-fronteira-c15/index.html

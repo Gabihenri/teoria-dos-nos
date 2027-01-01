@@ -571,3 +571,4 @@
 - **AH.7.764-C15** — decomposição do módulo residual R como módulo trivial mais representação natural bidimensional de S₃; verificação reforçada pendente.
 - **AH.7.765-C15** — reticulado de submódulos invariantes do módulo residual: apenas 0, reta fixa, plano natural e R.
 - **AH.7.766-C15** — centralizador da ação residual de S₃ em GL(R): trivial; CI `53127938713` homologada.
+- **AH.7.767-C15** — normalizador da ação residual de S₃ em GL(R): coincide com a imagem S₃, ordem 6; CI pendente.

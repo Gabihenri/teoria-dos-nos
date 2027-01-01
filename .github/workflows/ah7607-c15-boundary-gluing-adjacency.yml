@@ -6,6 +6,7 @@ on:
       - 'verificadores/ah7607_c15_boundary_gluing_adjacency.py'
       - '.github/workflows/ah7607-c15-boundary-gluing-adjacency.yml'
   workflow_dispatch:
+ # Audit-trigger refresh: this workflow file change requests a fresh run for the current verifier.
 permissions:
   contents: read
 jobs:

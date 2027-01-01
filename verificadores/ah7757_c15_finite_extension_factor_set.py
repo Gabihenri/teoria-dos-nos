@@ -32,7 +32,7 @@ def center_candidates(q,A,B):
  for U in ah.GL2:
   for bits in product(range(2),repeat=4):
    F=((bits[0],bits[1]),(bits[2],bits[3]))
-   def C(z):
+   def C(z,U=U,F=F,B=B):
     t=z[:2]; f=z[2:]
     bt=mv(B,t); ff=mv(F,f); uf=mv(U,f)
     return (bt[0]^ff[0],bt[1]^ff[1],uf[0],uf[1])

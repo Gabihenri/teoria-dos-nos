@@ -4,6 +4,7 @@ from pathlib import Path
 import importlib.util
 import sympy as sp
 import xml.etree.ElementTree as ET
+from fractions import Fraction as Q
 
 ROOT=Path(__file__).resolve().parents[1]
 BRIDGE=ROOT/"verificadores"/"tn_v_008_normal_form_endpoint_bridge.py"
@@ -127,8 +128,8 @@ def main():
     total_triangles=0
     for panel in ("before","after"):
         targets=bridge.target_paths(panel)
-        poly=tuple((sp.Rational(x),sp.Rational(y)) for x,y in transport.POLYGONS[panel])
-        center=tuple(sp.Rational(x) for x in transport.CENTERS[panel])
+        poly=tuple((Q(x),Q(y)) for x,y in transport.POLYGONS[panel])
+        center=tuple(Q(x) for x in transport.CENTERS[panel])
         for name in ("A","B","C"):
             raw=transport.parse_path(root,f"riii-{panel}-{name}")
             source=tuple(simp(p) for p in transport.transport_path(raw,poly,center,model))

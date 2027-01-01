@@ -1,0 +1,24 @@
+name: Verify AH.7.613-C15 local germ orientation
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'verificadores/ah7613_c15_local_germ_orientation.py'
+      - 'verificadores/ah7611_c15_component_endpoint_incidence.py'
+      - 'verificadores/ah7596_c15_support_class_interval_unions.py'
+      - 'verificadores/ah7594_c15_support_line_translation_quotient.py'
+      - 'verificadores/ah7583_c15_torus_edge_quotient.py'
+      - '.github/workflows/ah7613-c15-local-germ-orientation.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  local-germ-orientation:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Classify exact tangent germs at quotient vertices
+        run: python verificadores/ah7613_c15_local_germ_orientation.py

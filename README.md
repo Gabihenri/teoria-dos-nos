@@ -622,3 +622,5 @@ Pesquisa C15: AH.7.712 homologada por CI — perfis de transmissão dos vértice
 Pesquisa C15: AH.7.713 homologada por CI — perfis de excentricidade, raios e centros das 15 árvores geradoras, compatíveis com a involução.
 
 Pesquisa C15: AH.7.714 homologada por CI — todos os 225 pares-árvore têm exatamente um caminho geodésico.
+
+Pesquisa C15: AH.7.715 homologada por CI — cargas geodésicas das arestas nas 15 árvores geradoras, soma global 495.

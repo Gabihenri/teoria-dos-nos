@@ -42,7 +42,7 @@ def main():
   for Ur,RL in R:
    for Us,SL in S:
     if not base.identity(base.compose(base.compose(base.compose(SL,RL),SL),RL)):continue
-    X=base.mm(Us,base.inv_unimodular(Ur))
+    X=base.mm(Us,Ur)
     assert base.mm(X,X)==((1,0),(0,1)) and mod(X)==((1,0),(0,1))
     label=reflection_label(X)
     hist[label]=hist.get(label,0)+1;valid+=1

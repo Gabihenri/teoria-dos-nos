@@ -1,34 +1,49 @@
 # AH.7.793-C15 — ação de Gamma(2) nas órbitas de seções de S4
 
 **Data:** 2027-01-01  
-**Estado:** verificador e workflow criados; homologação pendente.
+**Estado:** homologada por CI dedicada; run 53137462110, job verify, etapa Verify Gamma(2) action on section H-orbits.
 
-## Objetivo
+## Resultado
 
-A AH.792 encontrou, por amostragem, uma ação residual de C0
-sobre as oito órbitas de seções sob H. Nesta etapa isolamos
-Gamma(2)≤GL(2,Z), que é a parte congruencial infinita no caso
-dim(W)=1, e testamos seus geradores padrão.
-
-## Geradores testados
-
-Usamos o conjunto:
+Os quatro geradores padrão usados para Gamma(2) em GL(2,Z),
 \[
 -I,\quad
 \begin{pmatrix}1&2\\0&1\end{pmatrix},\quad
 \begin{pmatrix}1&0\\2&1\end{pmatrix},\quad
-\begin{pmatrix}-1&0\\0&1\end{pmatrix}.
+\begin{pmatrix}-1&0\\0&1\end{pmatrix},
 \]
-Ele é tomado como conjunto gerador padrão de Gamma(2) em GL(2,Z).
-Para cada matriz, construímos o levantamento integral central
-C e calculamos C L C^{-1} em cada uma das oito classes de seções.
-A ação é considerada trivial se cada classe H permanece na mesma
-órbita após a conjugação.
+agem trivialmente no conjunto das oito órbitas de seções sob H,
+em todos os 21 casos: M1, k=1,…,8; M2/M3, k=2,…,8.
 
-## Escopo
+Como esses elementos geram Gamma(2), a ação de Gamma(2) no
+conjunto de oito órbitas é trivial. Consequentemente, a ação
+de C0 sobre esse conjunto fatora pelo quociente finito
+C0/Gamma(2) nos casos de posto um.
 
-A auditoria cobre M1, k=1,…,8 e M2/M3, k=2,…,8.
-Mesmo se os quatro geradores atuarem trivialmente, a conclusão
-é somente sobre a ação induzida de Gamma(2) no conjunto de
-oito órbitas H. Não decide a ação no conjunto das 512 seções,
-nem a cisão de uma extensão global da colagem original C15.
+Combinando com AH.792, a ação induzida do quociente residual
+C0/Gamma(2) tem imagem V4≅C2×C2 e núcleo de ordem 2:
+\[
+C_0/\Gamma(2)\cong C_2^3
+\longrightarrow V_4,
+\qquad |\ker|=2.
+\]
+A imagem não é transitiva nas oito classes: sua ação tem órbitas
+a determinar na etapa seguinte.
+
+## Método e CI
+
+Para cada caso, reconstruímos as 512 seções e as oito órbitas H.
+Construímos o levantamento integral C de cada gerador de Gamma(2),
+calculamos C L C^{-1} e verificamos que cada uma das oito classes
+permanece fixa. A CI 53137462110 concluiu com sucesso nos 21 casos.
+
+## Limites
+
+O resultado classifica a ação de C0 no conjunto das oito órbitas
+de seções módulo H, não a ação de C0 sobre cada uma das 512 seções.
+Não classifica as classes de conjugação sob todo o núcleo K nem
+sob Aut(N_v), e não identifica os modelos auxiliares com a colagem
+topológica original C15. Wh(C15) permanece em aberto.
+
+Verificador: verificadores/ah7793_c15_gamma2_trivial_action_on_sections.py.
+Workflow: .github/workflows/ah7793-c15-gamma2-action-on-s4-sections.yml.

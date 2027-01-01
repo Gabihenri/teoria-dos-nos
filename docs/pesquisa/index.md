@@ -239,3 +239,6 @@ A próxima etapa deve explorar uma pergunta matemática distinta e não apenas r
 
 
 - AH.7.702-C15 — quociente pelas classes de gêmeos verdadeiros (CI aprovada; 6 vértices, 7 arestas): `30-colagem-integral-fronteira-c15.md`.
+
+
+- AH.7.703-C15 — automorfismos do quociente e órbitas (CI aprovada): `30-colagem-integral-fronteira-c15.md`.

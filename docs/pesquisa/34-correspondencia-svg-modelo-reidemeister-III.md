@@ -530,3 +530,10 @@ A AH.871 avança da assinatura combinatória para mapas PL explícitos em cada a
 CI AH.871 (`53200695244`): **success**. Todas as inclinações dos mapas de intervalo são estritamente positivas. Portanto, cada um dos seis arcos (três fios em cada painel) é PL-equivalente, com orientação e marcos rotulados preservados, ao arco correspondente na forma normal corrigida. As alturas-alvo são distintas, A>B>C.
 
 **Limite:** equivalências individuais não fornecem automaticamente uma única aplicação ambiente tridimensional compatível. A extensão conjunta a um homeomorfismo da 3-bola permanece não demonstrada. A obstrução planar rotulada AH.861 continua respeitada.
+
+
+## 34.41. AH.872 — auditoria de coordenadas dos seis extremos
+
+A AH.872 compara exatamente as coordenadas dos extremos marcados do SVG transportado e da forma normal corrigida. Os rótulos A_L, A_R, B_L, B_R, C_L e C_R são preservados, mas as coordenadas numéricas diferem nas duas cartas. Por exemplo, A vai de ((-50,87)) a ((17,-98)) na carta do SVG, enquanto a carta normalizada usa ((-1/2,0)) e ((1/2,0)). O mesmo ocorre com B e C.
+
+CI AH.872 (`53200945349`): **success**. Portanto, não se pode assumir que a aplicação de fronteira seja a identidade nas coordenadas atuais. É necessário compor com uma aplicação PL que leve os seis pontos marcados aos seus correspondentes. Isso não é uma obstrução a uma equivalência; é uma condição de construção que precisa ser incluída explicitamente. A AH.831 oferece um mapa de discos abstratos, ainda sem compatibilidade demonstrada com todos os fios e com uma extensão ambiente 3D.

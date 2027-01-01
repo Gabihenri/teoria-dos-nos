@@ -54,6 +54,7 @@ ROOT = Path(__file__).resolve().parents[1]
 ri_svg = (ROOT / "diagramas" / "reidemeister-I.svg").read_text(encoding="utf-8")
 rii_svg = (ROOT / "diagramas" / "reidemeister-II.svg").read_text(encoding="utf-8")
 riii_svg = (ROOT / "diagramas" / "reidemeister-III.svg").read_text(encoding="utf-8")
+ri_mirror_svg = (ROOT / "diagramas" / "reidemeister-I-mirror.svg").read_text(encoding="utf-8")
 ri_root = ET.fromstring(ri_svg)
 svg_ns = {"svg": "http://www.w3.org/2000/svg"}
 ri_paths = {node.attrib.get("id"): node for node in ri_root.findall(".//svg:path", svg_ns)}
@@ -78,6 +79,18 @@ ri_under_tangent = (60.0, 60.0)
 assert cross(ri_over_tangent, ri_under_tangent) == 11700.0
 assert len([p for p in ri_paths.values() if p.attrib.get("class") == "curve"]) >= 2
 print("RI: one connected immersed path; one repeated crossing; continuous overpass bridge; narrow underpass-only gap; true endpoint arrow.")
+# Mirroring reverses the planar orientation, hence the crossing sign, while
+# preserving one connected arc and the over/under relation.
+mirror_root = ET.fromstring(ri_mirror_svg)
+mirror_group = mirror_root.find(".//svg:g", svg_ns)
+assert mirror_group is not None and mirror_group.attrib.get("transform") == "translate(0 520) scale(1 -1)"
+mirror_paths = {node.attrib.get("id"): node for node in mirror_root.findall(".//svg:path", svg_ns)}
+assert mirror_paths["ri-mirror-immersed-arc"].attrib["d"] == immersed_d
+assert mirror_paths["ri-mirror-underpass-gap"].attrib["d"] == gap_d
+assert mirror_paths["ri-mirror-overpass-bridge"].attrib["d"] == overpass_d
+mirror_det = cross((120.0, 75.0), (60.0, -60.0))
+assert mirror_det == -ri_det
+print(f"RI mirror: one reflected double point; crossing determinant {mirror_det:g}, opposite to the original.")
 assert "M860 210 C900 210 900 390 940 390" in rii_svg
 assert "C1240 390 1240 210 1300 210" in rii_svg
 assert "M860 300 C1000 300 1140 300 1260 300" in rii_svg

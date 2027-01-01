@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """AH.7.629-C15: invariance of local candidate graphs under record order and positive germ rescaling."""
-from pathlib import Path
+from fractions import Fraction
 from random import Random
 import runpy
 
@@ -35,7 +35,7 @@ def main():
         for k in range(5):
             scaled = []
             for edge, slot, vertex, direction in rows:
-                factor = (k + 2) / (k + 1)
+                factor = Fraction(k + 2, k + 1)
                 scaled.append((edge, slot, vertex, tuple(x * factor for x in direction)))
             observed = normalized_graph(candidate_graph(scaled))
             assert observed == reference, (name, "positive-rescaling dependence", k)

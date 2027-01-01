@@ -1,7 +1,7 @@
 # AH.7.752-C15 — núcleo da ação de automorfismos
 
 **Data:** 2027-01-01  
-**Estado:** classificação residual corrigida; CI pendente.
+**Estado:** homologada por CI dedicada corrigida (run `53125534608`; job `verify` e etapa de verificação concluídos com sucesso).
 
 Seja N=N_v e Z=Z(N). Consideramos Aut(N)→Isom(β),
 que registra a ação em V=N/Z e T=[N,N]. Seu núcleo age

@@ -2061,7 +2061,7 @@ O tipo de torsão de \(\Lambda/D_i\) separa M1 de M2/M3; M2 e M3
 apresentam o mesmo perfil, coerente com AH.726. Isso não constitui, por
 si só, uma classificação de pares de reticulados.
 
-A CI dedicada AH.732 deve confirmar os divisores determinantes e índices.
+A CI dedicada 53123270413 foi concluída com sucesso (job `verify` aprovado); AH.732 homologada por CI.
 Escopo: somente os modelos de Bieberbach M1–M3; não identifica a colagem
 original C15 e não determina \(Wh(C_{15})\). Verificador:
 `verificadores/ah7732_c15_lattice_inclusion_invariants.py`. Diário:

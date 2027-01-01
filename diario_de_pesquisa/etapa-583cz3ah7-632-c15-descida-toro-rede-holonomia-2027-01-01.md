@@ -1,7 +1,7 @@
 # AH.7.632-C15 — critério de descida à estrutura toroidal: rede e holonomia linear
 
 **Data:** 01/01/2027  
-**Estado:** implementação registrada; aguardando CI.
+**Estado:** homologada computacionalmente após CI aprovada (run `53075427096`, job `164352536724`).
 
 ## Questão
 
@@ -22,5 +22,5 @@ O teste é restrito à família de sete matrizes de AH.631. Não classifica todo
 ## Classificação
 
 **Critério algébrico:** A em GL(4,Z) preserva a rede de translações; AH=HA preserva a matriz linear H por conjugação.
-**Em verificação computacional:** filtragem da família explícita e invariância dos grafos de candidatos para os mapas que satisfazem ambos os critérios.
+**Verificado computacionalmente:** nos três modelos, três das sete matrizes preservam a rede; somente a identidade comuta com H. Foram realizadas três comparações exatas de grafos (CI `53075427096`).
 **Em aberto:** compatibilidade da parte translacional afim, descida completa ao quociente e preservação dos dados topológicos globais.

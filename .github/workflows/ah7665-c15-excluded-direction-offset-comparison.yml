@@ -1,0 +1,18 @@
+name: Verify AH.7.665 exact comparison of excluded offsets
+on:
+  push:
+    paths:
+      - "verificadores/ah7665_c15_excluded_direction_offset_comparison.py"
+      - "verificadores/ah7658_c15_geometric_hyperplane_dedup_audit.py"
+      - ".github/workflows/ah7665-c15-excluded-direction-offset-comparison.yml"
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Compare exact excluded directions and offsets
+        run: python verificadores/ah7665_c15_excluded_direction_offset_comparison.py

@@ -264,3 +264,5 @@
 - [Etapa AH.7.590-C15 — alinhamento por translações inteiras — 01/01/2027](diario_de_pesquisa/etapa-583cz3ah7-590-c15-alinhamento-translacoes-inteiras-2027-01-01.md) — teste de pares de germes opostos no recobrimento.
 
 - [Etapa AH.7.591-C15 — auditoria dos intervalos após alinhamento — 01/01/2027](diario_de_pesquisa/etapa-583cz3ah7-591-c15-auditoria-intervalos-alinhados-2027-01-01.md) — adjacência local, positividade e candidatos a sobreposição.
+
+- [Etapa AH.7.592-C15 — auditoria de sobreposição na mesma direção — 01/01/2027](diario_de_pesquisa/etapa-583cz3ah7-592-c15-sobreposicao-mesma-direcao-2027-01-01.md) — comparação exata dos comprimentos e candidatos a sobreposição.

@@ -624,3 +624,10 @@ A ordem dos dois cruzamentos inverte-se em todos os três fios; por isso, as nov
 ### Limite epistemológico atual
 
 Até AH.879, **não foi construída uma correspondência PL global entre os traços completos do TN-V-008 e a forma normal, nem uma isotopia relativa à fronteira para o próprio TN-V-008**. AH.858 refere-se a outra candidata PL ainda não identificada com o SVG; AH.879 não é uma obstrução a isotopia ambiente 3D. Os capítulos 33 e 34 permanecem documentos técnicos parciais, não liberados para submissão e dependentes de revisão matemática externa.
+
+
+### AH.880 — obstrução não marcada com seis extremos fixos
+
+A CI `53214440129` (success) executou `verificadores/tn_v_008_unmarked_endpoint_fixed_graph_isomorphism.py`. O verificador reconstrói exatamente os grafos completos Before/After, com 15 vértices e 15 arestas, fixa os seis extremos nomeados e esquece os rótulos dos fios A/B/C e dos cruzamentos AB/AC/BC. Como os graus internos são três vértices de grau 4 e seis de grau 2, a busca enumera todas as `3! × 6! = 4320` bijeções internas. Nenhuma preserva a adjacência; também não há isomorfismo compatível com sistemas de rotação preservadores ou reversores de orientação.
+
+Esse resultado fortalece a obstrução da AH.879: a ausência de isomorfismo não depende apenas dos rótulos de fios e cruzamentos. Ainda assim, trata-se de uma obstrução entre os grafos de projeção fixos com seis extremos identificados. Não é uma obstrução à isotopia ambiente 3D, pois uma isotopia pode atravessar eventos de Reidemeister e alterar a projeção. Não se obteve correspondência PL global nem isotopia relativa à fronteira para o TN-V-008. AH.854 permanece não homologada; AH.855–856 têm escopo limitado; AH.876 refuta somente o leque específico; AH.858 refere-se a candidata PL distinta ainda não identificada com o SVG.

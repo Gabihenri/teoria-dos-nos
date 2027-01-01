@@ -777,3 +777,4 @@ Nos casos não triviais, a ação em C₀/Γ(2) tem núcleo V₄ e imagem S₃, 
 - AH.7.807-C15: CI 53142937358 aprovada; C0 age trivialmente no módulo H=Hom(V,T), fixando todos os 64 twists nos 24 casos M1–M3, k=1…8. A ação sobre seções completas permanece em aberto.
 - AH.7.808-C15: CI 53143369645 aprovada; 20 elementos amostrados de Γ(2) preservam as relações D8 em 1024 seções por modelo M2/M3, k=1. Classificação integral completa permanece aberta.
 - AH.7.809-C15: CI 53143775514 aprovada; duas assinaturas de traço/determinante (512 seções cada) na amostra D8 M2/M3, k=1. Invariantes necessários, não classificação completa sob Γ(2).
+- AH.7.810-C15: CI 53144047382 aprovada; nove invariantes conjuntos refinam a coleção enumerada em três assinaturas (256/256/512) para M2/M3, k=1. Não são invariantes completos sob Γ(2).

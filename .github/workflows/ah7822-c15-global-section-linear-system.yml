@@ -1,0 +1,18 @@
+name: AH.7.822-C15 global section linear system
+on:
+  push:
+    paths:
+      - 'verificadores/ah7822_c15_global_section_linear_system.py'
+      - 'diario_de_pesquisa/etapa-583cz3ah7-822-c15-sistema-linear-secao-global-2027-01-01.md'
+      - '.github/workflows/ah7822-c15-global-section-linear-system.yml'
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Verify affine linear section systems
+        run: python verificadores/ah7822_c15_global_section_linear_system.py

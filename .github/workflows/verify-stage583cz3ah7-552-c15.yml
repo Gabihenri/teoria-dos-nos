@@ -1,4 +1,4 @@
-name: Execute AH.7.552-C15 explicit M2-M3 conjugacy
+name: Run AH.7.552-C15 explicit M2-M3 conjugacy
 on:
   push:
     branches: [main]

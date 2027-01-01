@@ -1,7 +1,7 @@
 # AH.7.736-C15 — centralizadores nos quocientes nilpotentes
 
 **Data:** 2027-01-01  
-**Estado:** identidades algébricas exatas; CI dedicada a confirmar.
+**Estado:** homologada por CI dedicada (run `53123843965`; job `verify` e etapa de verificação concluídos com sucesso).
 
 Seja \(Q_k=\Gamma/N\), \(N=2^kD\), \(A_k=\Lambda/N\) e
 \[

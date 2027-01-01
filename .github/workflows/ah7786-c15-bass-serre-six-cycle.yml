@@ -1,0 +1,18 @@
+name: AH.7.786-C15 Bass-Serre six-cycle
+on:
+  push:
+    paths:
+      - 'verificadores/ah7786_c15_bass_serre_six_cycle.py'
+      - 'diario_de_pesquisa/etapa-583cz3ah7-786-c15-grafo-bass-serre-ciclo-seis-arestas-2027-01-01.md'
+      - '.github/workflows/ah7786-c15-bass-serre-six-cycle.yml'
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Verify Bass-Serre six-cycle
+        run: python verificadores/ah7786_c15_bass_serre_six_cycle.py

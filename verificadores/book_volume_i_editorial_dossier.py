@@ -40,7 +40,7 @@ assert "*Knotentheorie*" in ch4_en.read_text(encoding="utf-8"), "Reidemeister ti
 visuals = (BOOK / "visual-inventory.md").read_text(encoding="utf-8")
 assert "não aprovado para publicação" in visuals.lower(), "Reidemeister SVG must remain marked not approved until reviewed"
 for path in [
-    "diagramas/reidemeister-moves.svg",
+    "diagramas/reidemeister-moves.svg",\n    "diagramas/reidemeister-I.svg",
     "diagramas/unknot-reidemeister-I.svg",
     "diagramas/hopf-link.svg",
     "diagramas/hopf-group-comparison.svg",
@@ -69,6 +69,6 @@ assert "Frente editorial prioritária — Livro, Volume I" in master
 print("PASS: 9 editorial dossier files exist and are non-empty, including the chapter 1–6 and chapter 4 translation audits.")
 print("PASS: chapter 4 English working translation exists and is explicitly marked unreviewed.")
 print("PASS: current chapter documents verified; chapter map and proposal cover 1–43.")
-print("PASS: five known SVG assets exist; Reidemeister SVG remains explicitly unapproved.")
+print("PASS: six known SVG assets exist; combined Reidemeister overview remains unapproved and dedicated type-I figure is catalogued.")
 print("PASS: MkDocs navigation, Pages deployment checks, README and master index include the book dossier.")
 print("LIMIT: checks are structural only; they do not validate mathematical correctness, translation quality, publisher acceptance, rights clearance or external peer review.")

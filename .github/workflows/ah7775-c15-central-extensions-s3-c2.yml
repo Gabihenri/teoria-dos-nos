@@ -1,0 +1,18 @@
+name: AH.7.775-C15 central extensions of S3 by C2
+on:
+  push:
+    paths:
+      - 'verificadores/ah7775_c15_central_extensions_s3_c2.py'
+      - 'diario_de_pesquisa/etapa-583cz3ah7-775-c15-extensoes-centrais-s3-c2-2027-01-01.md'
+      - '.github/workflows/ah7775-c15-central-extensions-s3-c2.yml'
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Verify central extensions of S3 by C2
+        run: python verificadores/ah7775_c15_central_extensions_s3_c2.py

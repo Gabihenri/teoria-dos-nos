@@ -1,7 +1,7 @@
 # AH.7.800-C15 — redução da relação D8 no bloco central livre
 
 **Data:** 2027-01-01  
-**Estado:** verificador e workflow criados; CI pendente.
+**Estado:** homologada por CI dedicada; run 53140688176, job verify, etapa Verify D8 free-center involution reduction.
 
 ## Redução algébrica
 
@@ -23,27 +23,39 @@ U_s=XU_r^{-1},
 \]
 que também satisfaz U_s≡T e a relação no bloco livre.
 
-As involuções integrais X≡I (mod 2) têm necessariamente a forma
+## Classificação das involuções
+
+Toda involução X∈GL(2,Z) com X≡I (mod 2) é de um dos tipos:
+\[
+X=I,\quad X=-I,
+\]
+ou
 \[
 X=\begin{pmatrix}a&b\\c&-a\end{pmatrix},\quad
 a\text{ ímpar},\ b,c\text{ pares},\quad a^2+bc=1.
 \]
-A condição é equivalente a X²=I; como X²=I, X é invertível
-integral automaticamente (det X=-1), salvo os casos ±I,
-que também satisfazem a equação e são incluídos separadamente.
+Nos dois primeiros casos X tem determinante +1; no terceiro,
+det X=-1 e X é uma reflexão integral. A condição é necessária
+e suficiente. Logo, não se pode restringir X a ±I: existem
+infinitas reflexões possíveis.
 
-## Consequência
-
-A equação matricial no bloco livre não força X=I ou -I.
-Há infinitas reflexões possíveis; por exemplo,
+Exemplo:
 \[
-X=\begin{pmatrix}3&2\\-4&-3\end{pmatrix}
+X=\begin{pmatrix}3&2\\-4&-3\end{pmatrix},\quad
+U_r=\begin{pmatrix}1&0\\1&1\end{pmatrix},\quad
+U_s=XU_r^{-1}=\begin{pmatrix}1&2\\-1&-3\end{pmatrix}.
 \]
-é uma involução congruente à identidade módulo 2.
-Portanto, reduzir a relação apenas a U_s=±U_r^{-1}
-seria incorreto: existem involuções de determinante -1.
+Ambos U_r,U_s pertencem ao coset T módulo 2 e (U_sU_r)²=I.
+Este exemplo já sai da janela |U_ij|≤2 da AH.796.
 
-## Escopo e lacunas
+## CI
+
+Run 53140688176: sucesso. O verificador enumerou 244 matrizes
+de Gamma(2) na janela [-8,8], identificou 60 involuções,
+testou 2400 pares (U_r,X) e verificou a fórmula de reconstrução.
+O exemplo explícito acima foi igualmente validado.
+
+## Limites
 
 Esta etapa resolve exatamente a projeção da relação D8
 no bloco central livre U. Ainda é necessário impor as

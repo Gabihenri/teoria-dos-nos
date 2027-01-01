@@ -24,3 +24,8 @@ AH.844: classificar os próprios instantes algébricos de transição e tratar c
 ## Contexto após AH.842
 
 A CI AH.842 (`53193236660`) foi aprovada e encontrou zero pares com polinômios de orientação identicamente nulos. Assim, para os dados atuais, o laço de análise por projeção da AH.843 é vazio: a etapa funciona como verificação de contingência e não produz células de projeção. A CI AH.843 (`53193372882`) permanece em execução; até sua conclusão, o verificador não é homologado. A ausência de candidatos é relativa à parametrização e ao conjunto de segmentos examinados, não uma prova global de ausência de colinearidade em qualquer isotopia.
+
+
+## Resultado homologado da CI — 01/01/2027
+
+Run `53193372882`: **success**. O log registra zero pares persistentemente colineares, zero pares analisados por projeção, zero projeções degeneradas e zero células racionais. A execução confirma que o ramo de contingência não é acionado para a parametrização atual, em concordância com AH.842. Não constitui evidência de isotopia nem prova global de inexistência de colinearidade fora do inventário analisado.

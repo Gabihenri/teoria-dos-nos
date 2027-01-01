@@ -19,3 +19,10 @@ A correspondência exigida é:
 **Limite:** a aprovação certifica a ordem de cruzamentos rotulados e a informação over/under. Não constrói, por si só, uma conjugação ambiente ponto a ponto, nem um mapa específico de fronteira fixa entre as duas realizações geométricas distintas. A isotopia ambiente da candidata PL permanece sustentada pela AH.858; a do modelo normal-form, pela construção analítica do Capítulo 33.
 
 Verificador: `verificadores/tn_v_008_ch33_combinatorial_correspondence.py`. Workflow: `.github/workflows/tn-v-008-ch33-combinatorial-correspondence.yml`.
+
+
+## Resultado CI — 01/01/2027
+
+CI AH.859 `53196999467`: **success**. O painel SVG Before coincide, em ordem de cruzamentos rotulados ao longo dos três fios, com a forma normal do Capítulo 33 em `t=+1/4`; o painel SVG After coincide com `t=-1/4`. Em ambos os painéis, a ordem de altura é A>B>C. Logo, a direção temporal gráfica do SVG é oposta ao sentido crescente do parâmetro do modelo do Capítulo 33.
+
+O resultado estabelece correspondência combinatória dos diagramas (ordem de cruzamentos e dados over/under). Não estabelece conjugação ambiente ponto a ponto, nem fornece um mapa específico de fronteira fixa entre as realizações geométricas.

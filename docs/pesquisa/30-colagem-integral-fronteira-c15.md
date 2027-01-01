@@ -1486,3 +1486,8 @@ Da identidade \(\rho_2\beta_2=Sq^1\) e da injetividade da redução em \(H^3(M;\
 ## 30.143. Auditoria do complexo bar para coordenadas de \(Sq^1\) (AH.7.576-C15)
 
 Os verificadores atuais constroem cociclos de grau três por Bockstein e ciclos bar de grau dois, mas não uma base de \(H_3(M;\mathbb F_2)\) nem mapas de comparação de cadeias em grau três. Assim, os postos de AH.575 são conhecidos, porém as entradas da matriz de \(Sq^1\) na base AH.567 não são dedutíveis dos dados atualmente certificados. A próxima construção deve fornecer um modelo finito de cadeias até grau quatro, com diferenciais, bases de ciclos/fronteiras e comparação verificada com o bar normalizado. Não se introduzem coordenadas conjecturais.
+
+
+## 30.144. Auditoria exata das dimensões de \(Sq^1\) (AH.7.577-C15)
+
+A sequência exata de coeficientes dá \(0\to H^2(M;\mathbb Z)/2\to H^2(M;\mathbb F_2)\xrightarrow{\beta_2}H^3(M;\mathbb Z)[2]\to0\). Como \(\rho_2\beta_2=Sq^1\) e a redução é injetiva em \(H^3(M;\mathbb Z)[2]\), os postos são 2,1,1 e as dimensões dos núcleos são 4,3,3. Trata-se de uma dedução dimensional condicionada aos grupos integrais AH.470, não de um cálculo das entradas da matriz de \(Sq^1\). Verificador: \`verificadores/ah7577_c15_exact_sequence_sq1_audit.py\`. CI pendente.

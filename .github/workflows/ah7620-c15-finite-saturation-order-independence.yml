@@ -1,0 +1,24 @@
+name: Verify AH.7.620-C15 finite interval saturation order-independence
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'verificadores/ah7620_c15_finite_saturation_order_independence.py'
+      - 'verificadores/ah7610_c15_maximal_interval_components.py'
+      - 'verificadores/ah7596_c15_support_class_interval_unions.py'
+      - 'verificadores/ah7594_c15_support_line_translation_quotient.py'
+      - 'verificadores/ah7583_c15_torus_edge_quotient.py'
+      - '.github/workflows/ah7620-c15-finite-saturation-order-independence.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  finite-saturation-order-independence:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Verify final finite partition independent of insertion order
+        run: python verificadores/ah7620_c15_finite_saturation_order_independence.py

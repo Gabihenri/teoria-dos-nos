@@ -645,3 +645,6 @@ Pesquisa C15: AH.7.724 homologada por CI — composição das simetrias local e 
 
 
 Pesquisa C15: AH.7.725 homologada por CI — componentes não triviais dos grafos de adjacência: (10,30) e (23,156), com postos de ciclo 21 e 134; cada componente tem 384 imagens distintas sob as isometrias assinadas do cubo e estabilizador trivial. Resultado combinatório finito, sem conclusão sobre equivalência topológica ou torção de Whitehead.
+
+
+Pesquisa C15: AH.7.726 — conjugação afim integral explícita entre os modelos de Bieberbach M2 e M3, por P em GL(4,Z), com PH2=H3P e Pa2=a3; verificação aritmética local aprovada, CI dedicada pendente.

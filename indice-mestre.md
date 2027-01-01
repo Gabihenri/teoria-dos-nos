@@ -550,3 +550,4 @@
 - **AH.7.745-C15** — auditoria e consolidação das correções AH.738–739: normalidade apenas em k=1, quociente generalized dihedral e quatro órbitas dos B_v. CI dedicada pendente.
 
 - **AH.7.746-C15** — forma de comutadores \(\beta:F_2^3\times F_2^3\to F_2^2\), sobrejetiva e com radical zero; dados de quadrados dos levantamentos ainda necessários. CI pendente.
+- **AH.7.747-C15** — auditoria dos quadrados dos levantamentos: tipo de \(N_v/Z(N_v)\) e forma de comutadores permanecem provisórios até cálculo integral explícito. CI pendente.

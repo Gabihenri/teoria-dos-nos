@@ -1,0 +1,17 @@
+name: AH.7.746-C15 normalizer commutator pairing
+on:
+  push:
+    paths:
+      - 'verificadores/ah7746_c15_normalizer_commutator_pairing.py'
+      - '.github/workflows/ah7746-c15-normalizer-commutator-pairing.yml'
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Verify alternating commutator pairing
+        run: python verificadores/ah7746_c15_normalizer_commutator_pairing.py

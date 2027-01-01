@@ -1,0 +1,17 @@
+name: AH.7.745-C15 corrected maximal subgroup regression
+on:
+  push:
+    paths:
+      - 'verificadores/ah7745_c15_corrected_maximal_subgroup_regression.py'
+      - '.github/workflows/ah7745-c15-corrected-maximal-subgroup-regression.yml'
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Verify corrected AH.738-AH.739 formulas
+        run: python verificadores/ah7745_c15_corrected_maximal_subgroup_regression.py

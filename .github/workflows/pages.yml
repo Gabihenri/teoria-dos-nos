@@ -60,6 +60,9 @@ jobs:
           grep -Fq 'x="330" y="150"' site/diagramas/reidemeister-II.svg
           grep -Fq 'M860 300 C1000 300 1140 300 1260 300' site/diagramas/reidemeister-II.svg
           grep -Fq 'M860 210 C900 210 900 390 940 390 C1000 390 1000 390 1070 390 C1140 390 1140 390 1200 390 C1240 390 1240 210 1300 210' site/diagramas/reidemeister-II.svg
+          test -s site/diagramas/reidemeister-III.svg
+          grep -Fq 'consistent spatial height order A above B above C' site/diagramas/reidemeister-III.svg
+          grep -Fq 'triple point occurs only in the intermediate projection' site/diagramas/reidemeister-III.svg
           test -s site/livro-volume-I/manuscript-standard/index.html
           test -s site/livro-volume-I/author-decisions/index.html
           test -s site/livro-volume-I/audit-capitulos-01-06/index.html

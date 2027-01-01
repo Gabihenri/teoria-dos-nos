@@ -33,7 +33,7 @@ def main():
     if tuple(tuple(x%2 for x in row) for row in U)!=I2:continue
     for tau in taus:
      L=base.exact_lift(qs,A,B,U,F,tau)
-     assert base.identity(base.power(L,1)) is False or not base.identity(L)
+     assert not base.identity(L)
      tested+=1
    assert tested>0
    print(f"{name}: generator {label}, quotient order {n}; unique mod-2 center datum (B={B}, U=I mod2, F=0); tested {tested} exact integral lifts.")

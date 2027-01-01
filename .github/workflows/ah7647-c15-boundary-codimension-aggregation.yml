@@ -1,0 +1,17 @@
+name: Verify AH.7.647 boundary-codimension aggregation
+on:
+  push:
+    paths:
+      - "verificadores/ah7647_c15_boundary_codimension_aggregation.py"
+      - ".github/workflows/ah7647-c15-boundary-codimension-aggregation.yml"
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Aggregate exact partition by boundary codimension
+        run: python verificadores/ah7647_c15_boundary_codimension_aggregation.py

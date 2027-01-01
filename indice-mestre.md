@@ -294,3 +294,5 @@
 - [Etapa AH.7.605-C15 — compatibilidade da equivalência de suportes com reversão — 01/01/2027](diario_de_pesquisa/etapa-583cz3ah7-605-c15-equivalencia-suportes-reversao-orientacao-2027-01-01.md) — comparação orientada e não orientada dos suportes.
 
 - [Etapa AH.7.606-C15 — separação entre suportes, segmentos e componentes de intervalos — 01/01/2027](diario_de_pesquisa/etapa-583cz3ah7-606-c15-suportes-segmentos-componentes-intervalos-2027-01-01.md) — três níveis combinatórios distintos.
+
+- [Etapa AH.7.607-C15 — incidência e adjacência sob colagem da fronteira — 01/01/2027](diario_de_pesquisa/etapa-583cz3ah7-607-c15-adjacencia-colagem-fronteira-2027-01-01.md) — candidatos a concatenação após quociente toroidal.

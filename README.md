@@ -716,3 +716,5 @@ Pesquisa C15 — AH.7.745: auditoria de consistência das correções dos subgru
 Pesquisa C15 — AH.7.746: forma bilinear alternada de comutadores dos normalizadores.
 
 **AH.7.753-C15:** módulo de torções centrais `Hom(V,T) ≅ C₂⁶`; ação da imagem `S₄`/`D₈` e classificação das órbitas. CI dedicada `53125665519` aprovada. A extensão integral completa de `Aut(N_v)` permanece em estudo.
+
+**AH.7.754-C15:** núcleo integral dos automorfismos dos modelos auxiliares: `K ≅ C₂⁶ × C₀`, com `C₀ ≅ C₂² × Γ_w` ou `Γ(2)`, conforme o posto das classes livres de quadrados. CI corrigida `53125836411` aprovada. A extensão final por `G` ainda não tem cisão demonstrada.

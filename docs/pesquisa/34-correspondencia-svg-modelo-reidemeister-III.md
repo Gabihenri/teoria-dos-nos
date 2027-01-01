@@ -521,3 +521,12 @@ CI AH.869 (`53200252729`): **success**. Os sinais coincidem nos painéis Before/
 A AH.870 integra a auditoria de ordem de eventos, sinais e alturas em um único teste reproduzível. O SVG Before coincide com a forma normal corrigida em (t=+1/4), e o SVG After com (t=-1/4). As ordens rotuladas ao longo dos fios são invertidas entre os painéis. Os sinais orientados dos pares AB, AC e BC são (+1,-1,-1) nos dois painéis, e a hierarquia de alturas é A>B>C.
 
 CI AH.870 (`53200482435`): **success**. A aprovação certifica a assinatura combinatória orientada dos dois diagramas extremos. Não constrói uma homeomorfia planar que preserve as identidades dos cruzamentos nem uma conjugação ambiente ponto a ponto entre o SVG e a forma normal. A AH.861 continua impedindo a equivalência planar rotulada global, enquanto AH.858 fornece a isotopia ambiente da candidata PL específica.
+
+
+## 34.40. AH.871 — correspondência PL componente a componente
+
+A AH.871 avança da assinatura combinatória para mapas PL explícitos em cada arco. Para cada painel e fio, a sequência dos quatro marcos (extremo inicial, cruzamento 1, cruzamento 2, extremo final) é preservada. Os parâmetros dos cruzamentos na poligonal do SVG são extraídos por interseção exata de segmentos; a aplicação entre os parâmetros de origem e os quatro vértices da poligonal-alvo é linear por partes.
+
+CI AH.871 (`53200695244`): **success**. Todas as inclinações dos mapas de intervalo são estritamente positivas. Portanto, cada um dos seis arcos (três fios em cada painel) é PL-equivalente, com orientação e marcos rotulados preservados, ao arco correspondente na forma normal corrigida. As alturas-alvo são distintas, A>B>C.
+
+**Limite:** equivalências individuais não fornecem automaticamente uma única aplicação ambiente tridimensional compatível. A extensão conjunta a um homeomorfismo da 3-bola permanece não demonstrada. A obstrução planar rotulada AH.861 continua respeitada.

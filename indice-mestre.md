@@ -75,7 +75,7 @@
 
 - [Etapa AH.7.470-C15 — grupos abelianos de cohomologia integral — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-470-c15-additive-cohomology-2026-12-31.md) — após estabilizar os termos de Cartan–Leray e cindir as extensões por quocientes livres, determina \(H^k(M_i;\mathbb Z)\) para \(0\leq k\leq4\). Os grupos \(H^2,H^3\) têm torsão \((\mathbb Z/2)^2\) em \(M_1\) e \(\mathbb Z/2\) em \(M_2,M_3\). O anel integral continua aberto. Verificador: verificadores/ah7470_c15_additive_cohomology.py.
 
-- [Etapa AH.7.471-C15 — produto cup dos geradores livres de \(H^1\) — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-471-c15-cup-h1-h1-2026-12-31.md) — calcula por redes integrais a projeção de \(x_1\smile x_2\) em \(E_\infty^{0,2}\), com coordenadas \((1,6),(-1,6),(1,-6)\) para \(M_1,M_2,M_3\). A projeção é primitiva; a componente torsional e os quadrados permanecem em aberto. Verificador: verificadores/ah7471_c15_cup_h1_h1.py.
+- [Etapa AH.7.471-C15 — produto cup dos geradores livres de \(H^1\) — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-471-c15-cup-h1-h1-2026-12-31.md) — calcula por redes integrais a projeção de \(x_1\smile x_2\) em \(E_\infty^{0,2}\), com coordenadas corrigidas \((1,6),(-2,6),(2,-6)\) para \(M_1,M_2,M_3\). A projeção é primitiva apenas em M1; em M2/M3 é duas vezes uma classe primitiva. Verificador: verificadores/ah7471_c15_cup_h1_h1.py.
 
 - [Etapa AH.7.472-C15 — anulação dos quadrados de classes de grau um — 31/12/2026](diario_de_pesquisa/etapa-583cz3ah7-472-c15-h1-squares-zero-2026-12-31.md) — usa \(Sq^1\), redução módulo dois e o expoente da torção de \(H^2\) para provar \(x^2=0\) para todo \(x\in H^1(M_i;\mathbb Z)\). A componente torsional de \(x_1\smile x_2\) permanece em aberto.
 

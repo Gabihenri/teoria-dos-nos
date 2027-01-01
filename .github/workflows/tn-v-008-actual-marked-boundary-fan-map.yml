@@ -9,6 +9,7 @@ on:
 permissions:
   contents: read
 jobs:
+  # Re-run after allowing a collinear marked boundary triple.
   verify:
     runs-on: ubuntu-latest
     steps:

@@ -1,7 +1,7 @@
 # AH.7.742-C15 — ação do normalizador e estrutura dos comutadores
 
 **Data:** 2027-01-01  
-**Estado:** dedução estrutural registrada; CI dedicada pendente.
+**Estado:** homologada por CI dedicada (run `53124357446`; job `verify` e etapa de verificação concluídos com sucesso).
 
 Fixe \(B_v\) e \(N_v=N_{Q_k}(B_v)\). Pela AH.741,
 \[

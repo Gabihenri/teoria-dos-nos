@@ -330,3 +330,5 @@ O quociente \(W_i=H^1(F_2)/\operatorname{im}H^1(\mathbb Z)\) é útil para conta
 **Atualização AH.7.546-C15 (31/12/2026):** as 16 mudanças centrais de levantamento atuam por F_r(v,k)=(v,k+<r,v>). Como cada resíduo vetorial aceito no estabilizador contém ambas as coordenadas k, cada estabilizador é preservado como conjunto; representantes individuais podem ser permutados. Resultado restrito ao ansatz auditado.
 
 **Atualização AH.7.547-C15 (31/12/2026):** o espaço F2² possui cinco subgrupos: o trivial, três subgrupos de ordem dois e o grupo inteiro. Foi criado um verificador para determinar quais aparecem nos estabilizadores dos modelos M1–M3, sem extrapolar os resultados para extensões fora do ansatz.
+
+**Atualização AH.7.548-C15 (31/12/2026):** a enumeração local reproduzida para o ansatz de classe dois encontrou os cinco subgrupos de F2² em cada modelo: M1 (128 tuplas), M2 (64) e M3 (64). As frequências foram 88/24/12/4 por tamanho de subgrupo em M1 e 24/12/4 em M2 e M3, com os três subgrupos de ordem dois tendo frequência 12 em todos. Isso não classifica extensões gerais nem resolve a classe de Whitehead.

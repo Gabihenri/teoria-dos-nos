@@ -1,0 +1,18 @@
+name: AH.7.797-C15 Gamma2 on bounded D8 sections
+on:
+  push:
+    paths:
+      - 'verificadores/ah7797_c15_gamma2_on_bounded_d8_sections.py'
+      - 'diario_de_pesquisa/etapa-583cz3ah7-797-c15-gamma2-secoes-d8-amostra-2027-01-01.md'
+      - '.github/workflows/ah7797-c15-gamma2-bounded-d8-sections.yml'
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Verify Gamma2 action on bounded D8 sample
+        run: python verificadores/ah7797_c15_gamma2_on_bounded_d8_sections.py

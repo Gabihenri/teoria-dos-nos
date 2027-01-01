@@ -2772,4 +2772,4 @@ Isso não determina a ação sobre o subgrupo infinito \(\Gamma(2)\)
 e não decide a cisão da extensão integral.
 
 Diário: `diario_de_pesquisa/etapa-583cz3ah7-763-c15-nucleo-acao-residual-v4-2027-01-01.md`.
-CI: pendente.
+CI: run `53127275346` concluído com sucesso (job `verify` e etapa `Verify residual conjugation action`).

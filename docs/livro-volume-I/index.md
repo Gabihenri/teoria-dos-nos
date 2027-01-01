@@ -17,7 +17,7 @@
 | Frente | Estado auditado |
 |---|---|
 | Corpus de capítulos | 34 documentos numerados existentes, de 01 a 34, em docs/pesquisa |
-| Capítulos 33–34 | Existem como documentos técnicos 33 e 34 em docs/pesquisa; requerem adaptação ao plano editorial e revisão antes de integrar o manuscrito. |
+| Capítulos 33–34 | Existem como documentos técnicos em docs/pesquisa; requerem adaptação editorial e revisão antes de integrar o manuscrito. |
 | Capítulos 35–43 | Planejamento editorial proposto; ainda sem arquivos de capítulo |
 | Proposta em inglês | Rascunho inicial; campos do formulário Springer mapeados, dados do autor pendentes |
 | Matriz de capítulos 1–43 | Criada; estados e lacunas explicitados |
@@ -30,7 +30,7 @@
 | Direitos | Textos, diagramas e tabelas do repositório são declarados CC BY 4.0, salvo indicação contrária; requer análise contratual antes de oferecer direitos exclusivos |
 | Submissão | Não enviada a nenhuma editora |
 
-| Auditoria dos capítulos 1–6 | Concluída como diagnóstico editorial; capítulo 4 tem tradução de trabalho EN, ainda não liberada como amostra | Diagnóstico registrado em audit-capitulos-01-06.md; nenhum capítulo liberado para submissão. |
+| Auditoria dos capítulos 1–6 | Concluída como diagnóstico editorial; capítulo 4 tem tradução de trabalho EN, ainda não liberada como amostra. Diagnóstico: audit-capitulos-01-06.md. |
 
 ## Documentos desta área
 
@@ -63,7 +63,7 @@ A pesquisa AH permanece em frente científica independente. Em particular, a ide
 - ISBN: [International ISBN Agency — assignment](https://www.isbn-international.org/content/isbn-assignment).
 - DOI: [Crossref — content registration](https://www.crossref.org/services/content-registration/).
 
-**Registro histórico:** primeira versão do dossiê homologada por CI 53157504247 e Pages 53157503881. Essas execuções são históricas e não representam o estado atual. Última homologação confirmada antes desta reconciliação: dossiê CI 53183453388 e Pages 53183453340. A verificação externa da página corrigida desta rodada ainda será feita após a publicação. A CI valida a consistência documental, não representa revisão científica externa nem aprovação de editora.
+**Registro histórico:** CI 53157504247 e Pages 53157503881 são execuções históricas, não representam o estado atual. A homologação documental mais recente antes desta rodada foi CI 53183453388 e Pages 53183453340. Esta reconciliação atualiza o inventário para 34 capítulos existentes (01–34) e separa explicitamente os capítulos planejados 35–43. A CI valida a consistência documental, não representa revisão científica externa nem aprovação de editora.
 
 - [Legendas bilíngues dos movimentos RI](reidemeister-I-captions-pt-en.md)
 - [Auditoria matemática atualizada do RI](reidemeister-math-audit.md)
@@ -82,3 +82,10 @@ A pesquisa AH permanece em frente científica independente. Em particular, a ide
 - [Etapa editorial 017 — auditoria de consistência do TN-V-008](../../diario_de_pesquisa/etapa-editorial-livro-volume-I-017-auditoria-consistencia-tn-v-008-2027-01-01.md) — limpeza de asserção duplicada e sincronização do inventário.
 
 - [Etapa editorial 018 — restauração da prova compactamente suportada de Reidemeister III](../../diario_de_pesquisa/etapa-editorial-livro-volume-I-018-restauracao-prova-suporte-compacto-rIII-2027-01-01.md)
+
+## Reconciliação editorial — retomada de ciclo
+
+- Capítulos técnicos existentes: 01–34. Capítulos planejados ainda não criados: 35–43. A tabela acima substitui a antiga indicação global de que 33–43 não existiam.
+- Auditoria 1–6: a descrição e o link estão em células distintas; não usar pipe de tabela Markdown para criar uma linha extra fora da tabela.
+- CI 53157504247: somente registro histórico. Não é a CI atual.
+- Capítulo 30: índice técnico atualizado até a seção 30.335/AH.829; conferir a sequência no próprio capítulo e no índice mestre.

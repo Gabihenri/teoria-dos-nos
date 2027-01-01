@@ -217,3 +217,12 @@ A primeira execução detectou um detalhe geométrico real: no painel Before, tr
 Assim, há um homeomorfismo PL dos discos que leva cada extremo real ao extremo normalizado correspondente e preserva orientação.
 
 **Limite:** o mapa de discos ainda não foi provado compatível com o traçado completo dos três fios, nem estendido a uma aplicação ambiente tridimensional comum.
+
+
+## 33.19. AH.874 — compatibilidade de extremos na carta do disco comum
+
+A AH.874 compara o mapa PL de fronteira com os extremos dos mapas de arcos da AH.871. A primeira execução comparou incorretamente coordenadas do SVG bruto com coordenadas já transportadas ao disco comum e falhou. Essa falha revelou que as cartas são distintas: o mapa AH.873 parte dos extremos do SVG bruto, enquanto AH.871 parte das poligonais transportadas. A comparação só é válida após colocar ambas as construções na mesma carta.
+
+A versão corrigida constrói um leque com os seis extremos dos caminhos no disco comum. Nos dois painéis, o centro é ((-52/3,29/2)); os seis determinantes são estritamente negativos e as razões afins para o hexágono normalizado são positivas. As correspondências A (L_A\to R_A), B (L_B\to R_B) e C (L_C\to R_C) coincidem exatamente com os extremos usados em AH.871. CI AH.874 (`53201644220`): **success**.
+
+**Limite:** isso prova compatibilidade na fronteira marcada dentro da carta comum, não a identidade com o mapa AH.873 na carta bruta. A transição entre as duas cartas ainda deve ser composta explicitamente. Não há ainda certificado de compatibilidade dos traços interiores nem de extensão ambiente 3D.

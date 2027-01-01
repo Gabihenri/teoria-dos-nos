@@ -1,5 +1,5 @@
 name: Publicar site no GitHub Pages
-# Rebuild editorial HEAD after AH.7.564-C15 through AH.7.568-C15 homologations, corrected AH.471 cup projection, and final chapter status
+# Rebuild editorial HEAD after AH.7.564-C15 through AH.7.571 updates, corrected AH.471 cup projection, complete AH.569 cup table, and AH.570 intersection form
 # Final editorial rebuild after AH.7.443-C15 through AH.7.446-C15.
 on:
   push:

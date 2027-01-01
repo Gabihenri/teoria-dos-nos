@@ -555,3 +555,4 @@
 - **AH.7.749-C15** — grupo de isometrias de β: `AGL(2,2) ≅ S4`, ordem 24; levantamento a `Aut(N_v)` ainda aberto. CI pendente.
 - **AH.7.750-C15** — realização integral da forma de comutadores β em M1–M3; as 24 isometrias classificadas em AH.749 aplicam-se aos três modelos. Levantamento a `Aut(N_v)` ainda aberto. CI pendente.
 - **AH.7.751-C15** — imagem das isometrias de β que levantam a `Aut(N_0)`: M1 dá S4 para todo k; M2/M3 dão D8 em k=1 e S4 em k≥2. CI pendente.
+- **AH.7.752-C15** — núcleo de `Aut(N_v) → Isom(β)`: descrição por estabilizador das três classes de quadrados; imagem residual de ordem 8 (M1, todos k; M2/M3, k≥2) e ordem 1 (M2/M3, k=1). CI pendente.

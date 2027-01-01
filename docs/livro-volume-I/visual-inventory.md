@@ -9,7 +9,7 @@
 | TN-V-003 | diagramas/hopf-link.svg | 1100×470 | Enlace de Hopf positivo, duas componentes, dois cruzamentos e linking number +1. | Vetorial existente; descrição desc mistura espanhol e português; revisar orientação e sobre/baixo. |
 | TN-V-004 | diagramas/hopf-group-comparison.svg | 1100×440 | Comparação esquemática de π₁ do complemento de Hopf e unlink de duas componentes. | Vetorial existente; revisar representação visual dos complementos e rótulos algébricos. |
 | TN-V-005 | figuras/base-meridiana-esfera-puncturada.svg | 900×720 | Esquema próprio de base meridiana na esfera com quatro punctures. | Vetorial técnico; pertence ao acervo de pesquisa avançada. Inclusão no Volume I não decidida. |
-| TN-V-006 | diagramas/reidemeister-I.svg | 1200×520 | Dois estados de uma única curva imersa, com um ponto duplo transversal e dados de sobre/baixo. | SVG dedicado; correção de conectividade registrada; revisão matemática independente ainda pendente. |\n| TN-V-007 | diagramas/reidemeister-II.svg | 1400×620 | Dois arcos orientados da esquerda para a direita; estado sem cruzamentos e estado com dois cruzamentos transversais, ramo horizontal sobre nos dois pontos. | SVG dedicado; rótulo Before reposicionado acima dos arcos; pontas de seta dos extremos direitos separadas; gaps e ordem de desenho explicitam os dois subcruzamentos; sinais opostos sob a orientação indicada; revisão matemática independente pendente. |
+| TN-V-006 | diagramas/reidemeister-I.svg | 1200×520 | Dois estados de uma única curva imersa, com um ponto duplo transversal e dados de sobre/baixo. | SVG dedicado; correção de conectividade registrada; revisão matemática independente ainda pendente. |\n| TN-V-007 | diagramas/reidemeister-II.svg | 1400×620 | Dois arcos orientados da esquerda para a direita; estado sem cruzamentos e estado com dois cruzamentos transversais, ramo horizontal sobre nos dois pontos. | Correção visual: rótulo Before sem sobreposição e setas dos extremos direitos separadas; quatro extremos, dois cruzamentos e sinais opostos preservados; CI e Pages aprovadas; inspeção visual direta da URL permanece indisponível nesta sessão. |\n| TN-V-008 | diagramas/reidemeister-III.svg | 1500×700 | Três ramos A, B, C com altura espacial constante A>B>C; cada par cruza uma vez nos dois estados, com lacunas nos ramos subpassantes. | SVG dedicado de trabalho; ordem total de altura explicitada; ponto triplo restrito à projeção intermediária; revisão matemática independente pendente. |
 
 Não foram localizados PNG, TIFF, EPS ou PDF de produção entre os arquivos de imagem do repositório. Os SVGs são fontes vetoriais editáveis, mas ainda não estão no formato final exigido pela orientação Springer consultada.
 
@@ -19,7 +19,7 @@ Não foram localizados PNG, TIFF, EPS ou PDF de produção entre os arquivos de 
 |---|---|---|
 | Reidemeister I | Novo SVG dedicado diagramas/reidemeister-I.svg | Conferir a realização espacial, os dois sinais possíveis de curl e a isotopia relativa à fronteira; criar caption/alt EN/PT finais. |
 | Reidemeister II | SVG dedicado diagramas/reidemeister-II.svg | Auditar a realização espacial, verificar os sinais opostos sob convenção explícita e preparar exportação de produção. |
-| Reidemeister III | Existe apenas no SVG combinado | Produzir figura dedicada com três cruzamentos e ordem total de altura coerente. |
+| Reidemeister III | SVG dedicado diagramas/reidemeister-III.svg | Conferir coordenadas dos três cruzamentos em ambos os estados, a ordem A>B>C e a interpretação do ponto triplo apenas na projeção intermediária. |
 | Nó trivial | Existe | Criar sequência visual mais clara entre diagrama com torção e diagrama mínimo, mantendo a informação de cruzamento. |
 | Enlace de Hopf | Existe | Verificar orientação de componentes, sinais dos cruzamentos e linking number; criar versões com componentes identificadas K₁/K₂. |
 | Trevo T(2,3) | Não localizado como arquivo vetorial dedicado | Criar diagrama orientado, com cruzamentos numerados e convenção explícita. |
@@ -100,4 +100,15 @@ Esta auditoria não afirma que os movimentos matemáticos estejam incorretos; af
 - **Alt text (EN):** Two panels show the same four endpoints of two arcs. Before the move, the arcs are disjoint in projection. After the move, the horizontal arc passes over the second arc at two transverse crossings; gaps in the second arc mark the underpasses. Both components are oriented from left to right, so the crossing signs are opposite. A double arrow indicates the reversible local move.
 - **Formato:** SVG vetorial; EPS/PDF de produção ainda não gerado.
 - **Proveniência/licença:** desenho vetorial criado para o projeto; autoria e licença final precisam ser confirmadas pelo autor.
+- **Estado:** não aprovado para publicação até revisão matemática independente.
+
+
+## 9. Ficha editorial provisória — TN-V-008
+
+- **Arquivo:** diagramas/reidemeister-III.svg
+- **Legenda de trabalho (PT):** Movimento de Reidemeister III: o ramo A passa pela projeção do cruzamento entre B e C. Em ambos os estados, A permanece acima de B e C, e B permanece acima de C. Os três pares de ramos cruzam uma vez; somente a ordem dos cruzamentos ao longo dos ramos muda.
+- **Working caption (EN):** Reidemeister move III: strand A passes across the projected crossing of B and C. In both states, A remains above B and C, and B remains above C. Each pair of strands crosses once; only the order of crossings along the strands changes.
+- **Alt text (PT):** Dois painéis mostram três ramos orientados A, B e C. Em ambos, A passa por cima de B e C, e B passa por cima de C. Cada par tem um cruzamento; lacunas brancas indicam os ramos inferiores. O ramo A muda de lado em relação ao cruzamento projetado B-C. O ponto triplo ocorre apenas na projeção crítica intermediária, não no enlace espacial.
+- **Alt text (EN):** Two panels show three oriented strands A, B, and C. In both, A passes over B and C, and B passes over C. Each pair has one crossing; white gaps mark underpassing branches. Strand A moves from one side of the projected B-C crossing to the other. The triple point occurs only in the intermediate critical projection, not in the spatial link.
+- **Formato:** SVG vetorial; arquivos EPS/PDF de produção ainda não gerados.
 - **Estado:** não aprovado para publicação até revisão matemática independente.

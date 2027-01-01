@@ -1394,3 +1394,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa AH.7.573-C15 — postos exatos do Bockstein de grau dois pela UCT — 01/01/2027](etapa-583cz3ah7-573-c15-bockstein-uct-ranks-2027-01-01.md) — núcleo 4/3/3 e imagem 2/1/1; CI pendente.
 
 - [Etapa AH.7.574-C15 — redução do Bockstein integral e \(Sq^1\) — 01/01/2027](etapa-583cz3ah7-574-c15-bockstein-sq1-2027-01-01.md) — equivalência dos núcleos; matriz explícita pendente.
+
+- [Etapa AH.7.575-C15 — posto e núcleo de \(Sq^1\) — 01/01/2027](etapa-583cz3ah7-575-c15-sq1-rank-kernel-2027-01-01.md) — dimensões determinadas; matriz na base AH.567 em aberto. CI pendente.

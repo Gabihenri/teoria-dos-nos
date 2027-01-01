@@ -1,0 +1,25 @@
+name: Run AH.7.559-C15 integrated transport regression
+on:
+  push:
+    branches: [main]
+    paths:
+      - "verificadores/ah7559_c15_integrated_transport_regression.py"
+      - "verificadores/ah7553_c15_transport_central_parameters_m2_m3.py"
+      - "verificadores/ah7554_c15_section_change_naturality.py"
+      - "verificadores/ah7555_c15_lift_change_covariance.py"
+      - "verificadores/ah7558_c15_stabilizer_transport_m2_m3.py"
+      - ".github/workflows/verify-stage583cz3ah7-559-c15.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  integrated:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - run: python -m pip install sympy
+      - name: Run integrated regression
+        run: python verificadores/ah7559_c15_integrated_transport_regression.py

@@ -29,6 +29,13 @@ def quotient(p):
 # Better encode the full permutation action on the three partitions.
 def qperm(p):
  return tuple(parts.index(act_part(p,part)) for part in parts)
+qidentity=(0,1,2)
+def qmul(a,b): return tuple(a[b[i]] for i in range(3))
+def qorder(a):
+ x=qidentity
+ for n in range(1,7):
+  x=qmul(x,a)
+  if x==qidentity:return n
 Q={qperm(p) for p in S4}
 assert len(Q)==6
 V4={e,(1,0,3,2),(2,3,0,1),(3,2,1,0)}
@@ -45,10 +52,10 @@ for H in sylow:
  assert len(image)==2
  assert len(H.intersection(V4))==4
  # The quotient is one of the three reflection C2 subgroups in S3.
- assert all(order(q)==1 or order(q)==2 for q in image)
+ assert all(qorder(q)==1 or qorder(q)==2 for q in image)
  # A representative outside V4 maps to the nontrivial reflection.
  g=next(x for x in H if x not in V4)
- assert qperm(g)!=qperm(e) and order(qperm(g))==2
+ assert qperm(g)!=qperm(e) and qorder(qperm(g))==2
 # The three Sylow subgroups map onto the three distinct C2 subgroups.
 images=[frozenset(qperm(g) for g in H) for H in sylow]
 assert len(set(images))==3

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """AH.7.782-C15: pairwise intersections and generation by Sylow-2 subgroups."""
-from itertools import permutations, combinations
+from itertools import permutations, combinations, product
 S4=list(permutations(range(4))); e=(0,1,2,3)
 def mul(a,b): return tuple(a[b[i]] for i in range(4))
 def inv(a): return tuple(a.index(i) for i in range(4))

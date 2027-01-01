@@ -398,3 +398,5 @@
 - **AH.7.689-C15 — Incidência rotulada do separador:** homologada; listas exatas de vizinhos na componente maior verificadas. Incidências [6,6,6] no transportado e [10,12,16] no padrão. CI 53101959265 aprovada. [Registro](diario_de_pesquisa/etapa-583cz3ah7-689-c15-incidencia-rotulada-separador-2027-01-01.md).
 
 - **AH.7.690-C15 — Sobreposição par a par das vizinhanças:** homologada; os três conjuntos de vizinhos do separador coincidem no transportado (interseções 6,6,6); no padrão, interseções 4,10,9 e união global de 19 vértices. CI 53102843821 aprovada. [Registro](diario_de_pesquisa/etapa-583cz3ah7-690-c15-sobreposicao-vizinhancas-separador-2027-01-01.md).
+
+- **AH.7.691-C15 — Multiplicidade de incidência:** homologada; perfil (0,1,2,3) = [0,0,0,6] no transportado e [0,4,11,4] no padrão; interseções triplas de tamanhos 6 e 4. CI 53103177338 aprovada. [Registro](diario_de_pesquisa/etapa-583cz3ah7-691-c15-multiplicidade-incidencia-separador-2027-01-01.md).

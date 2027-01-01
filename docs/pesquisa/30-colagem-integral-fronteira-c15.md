@@ -2917,7 +2917,7 @@ os elementos de G e verifica a injetividade da aplicação não nula.
 A conclusão diz respeito somente aos módulos residuais finitos.
 
 Diário: `diario_de_pesquisa/etapa-583cz3ah7-771-c15-hom-equivariantes-v4-r-2027-01-01.md`.
-CI: pendente.
+CI: run `53128966689` concluído com sucesso (job `verify`, etapa `Verify equivariant maps V4 to R`).
 
 ### 30.277 — AH.7.772-C15: complementos da extensão finita S4 por V4
 

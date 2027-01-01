@@ -1,7 +1,7 @@
 # AH.7.768-C15 — endomorfismos equivariantes e projetores
 
 **Data:** 2027-01-01  
-**Estado:** verificador reforçado; CI pendente.
+**Estado:** homologada por CI dedicada (run `53128336351`; job `verify`, etapa `Verify equivariant endomorphism ring`, sucesso).
 
 Para a representação residual \(R=\mathbf1\oplus V_{nat}\), com
 \(V_{nat}\) natural e simples sobre \(\mathbb F_2\), os módulos

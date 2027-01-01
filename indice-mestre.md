@@ -615,3 +615,4 @@
 - **AH.7.804-C15** — CI 53141878404 aprovada. A interseção afim comum A₂∩A₃ é c+W, dim W=6, 64 pontos; base explícita e seis equações independentes em F₂¹² registradas no capítulo 30. Resultado coordenado e restrito à fibra AH.802.
 - **AH.7.805-C15** — CI 53142206795 aprovada. Construídas F,G∈GL(6,F₂) e translações (δr=0, δs=(0,0,1,0,0,1)) que levam a fibra afim M2 à M3. Equivalência abstrata sob GL(6,2) independente, sem prova de indução por automorfismos admissíveis.
 - **AH.7.806-C15** — CI 53142626535 aprovada. A imagem de Isom(β) em Hom(V,T) tem 24 elementos; F e G da AH.805 não pertencem a ela. Nenhum dos 576 pares de ações independentes leva A₂ a A₃. Resultado restrito à ação natural finita, não à Aut integral completa.
+- **AH.7.807-C15** — CI 53142937358 aprovada. Para M1–M3, k=1…8, C0 fixa os 64 elementos de H=Hom(V,T); resíduos C0 mod 2 têm ordem 8 quando dimW=1 e ordem 1 quando dimW=2. Não calcula conjugação sobre seções completas.

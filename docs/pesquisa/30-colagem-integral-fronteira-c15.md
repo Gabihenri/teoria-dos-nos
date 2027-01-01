@@ -2093,3 +2093,34 @@ CI dedicada a confirmar. Escopo: apenas os grupos-modelo M1–M3; não
 identifica a colagem original C15 e não resolve \(Wh(C_{15})\).
 Verificador: `verificadores/ah7733_c15_lower_central_series.py`. Diário:
 `diario_de_pesquisa/etapa-583cz3ah7-733-c15-serie-central-inferior-m1-m2-m3-2027-01-01.md`.
+
+
+
+### 30.240 — AH.7.734-C15: quocientes nilpotentes \(Q_k=\Gamma/2^kD\)
+
+Para \(D=[\Gamma,\Gamma]\cong\mathbb Z^2\) e \(k\ge1\), AH.733
+implica
+\[
+\gamma_n(Q_k)=2^{n-2}D/2^kD\ (2\le n\le k+1),\qquad
+\gamma_{k+2}(Q_k)=1.
+\]
+Logo \(Q_k\) tem classe nilpotente exatamente \(k+1\), com cada
+fator sucessivo não trivial da série central inferior isomorfo a
+\(C_2\oplus C_2\). Além disso,
+\[
+D/2^kD\cong C_{2^k}\oplus C_{2^k},\qquad |D/2^kD|=2^{2k}.
+\]
+A inclusão \(2^kD\hookrightarrow\Lambda\) tem fatores de Smith
+\[
+M1:(2^{k+1},2^{k+1}),\qquad
+M2,M3:(2^k,2^{k+1}).
+\]
+A parte de torsão de \(\Lambda/2^kD\) distingue M1 de M2/M3 para
+todo \(k\ge1\); seu posto livre é 2. A abelianização de \(Q_k\)
+é \(\Gamma/D\), inalterada por \(k\), pois \(2^kD\subset D\).
+
+CI dedicada a confirmar. O verificador testa os fatores de Smith para
+\(1\le k\le8\); a fórmula geral segue da escala da inclusão por
+\(2^k\). Escopo: apenas M1–M3; não identifica a colagem C15 nem resolve
+\(Wh(C_{15})\). Verificador: `verificadores/ah7734_c15_nilpotent_quotient_layers.py`.
+Diário: `diario_de_pesquisa/etapa-583cz3ah7-734-c15-quocientes-nilpotentes-camadas-2027-01-01.md`.

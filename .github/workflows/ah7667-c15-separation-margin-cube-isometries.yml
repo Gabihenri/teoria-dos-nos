@@ -1,0 +1,18 @@
+name: Verify AH.7.667 separation margins under cube isometries
+on:
+  push:
+    paths:
+      - "verificadores/ah7667_c15_separation_margin_cube_isometries.py"
+      - "verificadores/ah7658_c15_geometric_hyperplane_dedup_audit.py"
+      - ".github/workflows/ah7667-c15-separation-margin-cube-isometries.yml"
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Verify strict separation and margins under cube isometries
+        run: python verificadores/ah7667_c15_separation_margin_cube_isometries.py

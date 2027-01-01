@@ -642,7 +642,7 @@ A CI `53215873163` reexecuta AH.858 e seus pré-requisitos algébricos. O certif
 
 ## AH.7.882 — ponte PL para os diagramas extremos da forma normal
 
-A CI `53216484984` (success) constrói um mapa PL comum entre o disco retangular da forma normal, com 18 vértices de fronteira (incluindo subdivisões colineares), e o disco comum de AH.833, também com 18 vértices. Os 18 triângulos de leque são não degenerados e todas as razões de determinantes são positivas; os seis extremos marcados são correspondidos exatamente.
+A CI `53217136637` (success) constrói um mapa PL comum entre o disco retangular da forma normal, com 18 vértices de fronteira (incluindo subdivisões colineares), e o disco comum de AH.833, também com 18 vértices. Os 18 triângulos de leque são não degenerados e todas as razões de determinantes são positivas; os seis extremos marcados são correspondidos exatamente.
 
 Para Before (`t=+1/4`) e After (`t=-1/4`), os arcos-alvo PL têm os três cruzamentos algébricos exatos, um por par AB, AC e BC, e a ordem de cruzamentos coincide com a dos traços SVG. Após o transporte pelo mapa de disco, cada arco-alvo e o arco SVG correspondente são arcos PL próprios no mesmo disco, com os mesmos extremos. A simplicidade dos arcos SVG é sustentada pela reexecução AH.858/AH.851/AH.853; os arcos-alvo são gráficos PL com coordenada x crescente.
 
@@ -653,7 +653,7 @@ Pelo teorema PL de isotopia de arcos no disco, cada par de arcos correspondentes
 
 ## AH.7.883 — composição pela forma normal corrigida
 
-A CI `53216800952` (success) reexecuta AH.882 e AH.867 e verifica a composição das equivalências. Após transladar os níveis para `z_A=2`, `z_B=1`, `z_C=0`, a forma normal corrigida usa
+A CI `53217136631` (success) reexecuta AH.882 e AH.867 e verifica a composição das equivalências. Após transladar os níveis para `z_A=2`, `z_B=1`, `z_C=0`, a forma normal corrigida usa
 
 `F_t(x,y,z)=(x,y+t(1-4x²)(z-1)(z-2)/2,z)`.
 

@@ -1,0 +1,23 @@
+name: AH.7.725-C15 component invariants and cube-isometry images
+on:
+  push:
+    branches: [main]
+    paths:
+      - "verificadores/ah7725_c15_component_isometry_orbits.py"
+      - "verificadores/ah7675_c15_adjacency_graph_isometry_orbits.py"
+      - "verificadores/ah7658_c15_geometric_hyperplane_dedup_audit.py"
+      - "verificadores/ah7640_c15_compare_rank4_vertices.py"
+      - ".github/workflows/ah7725-c15-component-isometry-orbits.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Recompute component invariants and all 384 isometry images
+        run: python verificadores/ah7725_c15_component_isometry_orbits.py

@@ -1591,3 +1591,8 @@ Em cada classe de suporte levantado módulo translações inteiras, os intervalo
 ## 30.164. Invariância afim das classes de intervalos (AH.7.597-C15)
 
 A transformação afim é aplicada aos extremos e sua parte linear às direções primitivas. O verificador procura correspondências exatas módulo \(\mathbb Z^4\) na enumeração finita e testa se cada classe de suporte é enviada integralmente a uma classe-alvo, induzindo uma permutação bijetiva. A igualdade das uniões normalizadas de intervalos e a completude CW global não são afirmadas. CI pendente.
+
+
+## 30.165. Transporte afim das uniões normalizadas de intervalos (AH.7.598-C15)
+
+A ação afim transporta a direção primitiva \(d\) para \(Hd=cD\), com fator racional/integero exato de reparametrização, e alinha o ponto-base à classe-alvo por translação inteira. Comparam-se as uniões de intervalos normalizados usando extremos racionais e verificações de consistência nos dois extremos. A conclusão fica restrita à enumeração finita; não implica completude CW global. CI pendente.

@@ -54,7 +54,8 @@ def main():
     if found is None:continue
     z,t=found
     # Translation z maps the second support to the first; its parameter interval shifts by t.
-    J0=(J[0]+t,J[1]+t)
+    shift=dot(z,d)/dot(d,d)
+    J0=(J[0]+shift,J[1]+shift)
     # Confirm the second endpoint is aligned on the same support exactly.
     assert tuple(Q(p2[k])+z[k]-Q(p[k])-t*d[k] for k in range(4))==(Q(0),)*4
     rel=compare(I,J0);translated_pairs+=1;stats[rel]+=1

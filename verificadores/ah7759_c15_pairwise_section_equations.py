@@ -7,6 +7,7 @@ from itertools import product
 spec=importlib.util.spec_from_file_location(
  "ah757",Path(__file__).with_name("ah7757_c15_finite_extension_factor_set.py"))
 ah=importlib.util.module_from_spec(spec);spec.loader.exec_module(ah)
+E=[tuple(int(i==j) for i in range(3)) for j in range(3)]
 def xor(a,b): return tuple(x^y for x,y in zip(a,b))
 def mm(A,B):
  return tuple(tuple(sum(A[i][r]*B[r][j] for r in range(len(B)))%2
@@ -37,7 +38,7 @@ def candidates(q,A,B):
    def delta(u,v):
     return xor(ah.bilinear_f(q,ah.mv(A,u),ah.mv(A,v)),
                C(ah.bilinear_f(q,u,v)))
-   if any(delta(e,e)!=(0,0,0,0) for e in ah.E):continue
+   if any(delta(e,e)!=(0,0,0,0) for e in E):continue
    if any(delta(ah.E[i],ah.E[j])!=delta(ah.E[j],ah.E[i])
           for i in range(3) for j in range(3)):continue
    def h(u):

@@ -680,3 +680,6 @@ Pesquisa C15 — AH.7.734: quocientes nilpotentes \(Q_k=\Gamma/2^kD\), classe \(
 
 
 Pesquisa C15 — AH.7.735: centros dos quocientes nilpotentes \(Q_k=\Gamma/2^kD\): \(Z(Q_k)\cong\mathbb Z^2\oplus C_2^2\), nos três modelos.
+
+
+Pesquisa C15 — AH.7.736: fórmulas explícitas para os centralizadores dos elementos dos quocientes nilpotentes M1–M3.

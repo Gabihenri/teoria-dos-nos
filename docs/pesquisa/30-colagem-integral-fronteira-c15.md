@@ -1880,3 +1880,7 @@ A transmissão de um vértice é a soma das distâncias aos outros cinco vértic
 ### 30.219 — AH.7.713-C15: excentricidades, raio e centros
 
 Nas 15 árvores geradoras, o raio é 2 em sete árvores e 3 em oito. Os perfis não ordenados de excentricidades são (2,2,3,3,3,3), uma ocorrência; (2,3,3,3,4,4), seis; e (3,3,4,4,5,5), oito. Os centros e as frequências foram enumerados, e a ação de AH.703 preserva raio e transporta centros e excentricidades equivariantemente. CI 53114969674 aprovada. São propriedades métricas do grafo finito.
+
+### 30.220 — AH.7.714-C15: unicidade dos caminhos geodésicos
+
+Nas 15 árvores geradoras, cada um dos 15 pares de vértices tem exatamente um caminho geodésico. Assim, as 225 observações par-árvore têm contagem 1; o perfil de cada árvore é (1:15). O resultado decorre da propriedade de unicidade do caminho simples em árvores e foi verificado computacionalmente, incluindo a equivariância sob a involução. CI 53115648792 aprovada.

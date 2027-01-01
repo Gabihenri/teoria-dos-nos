@@ -1621,3 +1621,8 @@ Para cada classe finita de suportes transladados, cada segmento é usado sucessi
 ## 30.170. Invariância sob translações inteiras dos levantamentos (AH.7.603-C15)
 
 Para cada classe finita de suportes, o verificador troca a âncora por todos os segmentos e por múltiplas translações inteiras de teste, recalculando o alinhamento e a origem do parâmetro. As uniões normalizadas são comparadas exatamente em \(\mathbb Q\). A identidade de cancelamento explica a invariância geral sob a hipótese de alinhamento correto; os testes finitos não demonstram completude global do 1-esqueleto toroidal. CI pendente.
+
+
+## 30.171. Reversão de orientação e normalização do levantamento (AH.7.604-C15)
+
+A parametrização (s_d(x)=\langle x,d\rangle/\langle d,d\rangle) satisfaz (s_{-d}=-s_d); intervalos transformam-se por ([a,b]\mapsto[-b,-a]). A troca da âncora por (p+w), (w\in\mathbb Z^4), cancela na normalização entre o deslocamento de alinhamento e a origem do parâmetro. O verificador compara exatamente as uniões racionais para múltiplas translações e âncoras, além da reflexão por reversão. CI pendente; escopo restrito à enumeração finita.

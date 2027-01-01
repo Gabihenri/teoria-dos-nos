@@ -279,3 +279,5 @@ A próxima etapa deve explorar uma pergunta matemática distinta e não apenas r
 - AH.7.718-C15 — distribuição da carga geodésica máxima das arestas (CI aprovada): `30-colagem-integral-fronteira-c15.md`.
 
 - AH.7.719-C15 — distribuição da carga geodésica máxima dos vértices (CI aprovada): `30-colagem-integral-fronteira-c15.md`.
+
+- AH.7.720-C15 — incidência entre arestas e vértices maximizadores de carga geodésica (CI aprovada): `30-colagem-integral-fronteira-c15.md`.

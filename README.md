@@ -554,3 +554,8 @@ A CI [53103810808](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/5310
 ## Atualização editorial — AH.7.694-C15 (01/01/2027)
 
 A CI [53104453207](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/53104453207) homologou a análise dos núcleos bipartidos de incidência sem pontes: 9 vértices e 18 arestas no transportado; 18 vértices e 34 arestas no padrão. Ambos não têm pontes e mantêm perfis de graus diferentes. Resultado combinatório, sem conclusão topológica. Consulte o [registro AH.7.694-C15](diario_de_pesquisa/etapa-583cz3ah7-694-c15-nucleo-incidencia-sem-pontes-2027-01-01.md) e a [seção 30.200](docs/pesquisa/30-colagem-integral-fronteira-c15.md).
+
+
+## Atualização editorial — AH.7.695-C15 (01/01/2027)
+
+A CI [53104832955](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/53104832955) confirmou que os dois núcleos bipartidos de incidência sem pontes são biconexos: nenhum possui ponto de articulação. Resultado combinatório, sem conclusão topológica. Consulte o [registro AH.7.695-C15](diario_de_pesquisa/etapa-583cz3ah7-695-c15-pontos-articulacao-nucleos-incidencia-2027-01-01.md) e a [seção 30.201](docs/pesquisa/30-colagem-integral-fronteira-c15.md).

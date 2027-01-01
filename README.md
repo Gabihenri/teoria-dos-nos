@@ -701,3 +701,6 @@ Pesquisa C15 — AH.7.740: órbitas de conjugação dos subgrupos abelianos maxi
 
 
 Pesquisa C15 — AH.7.741: normalizadores e estabilizadores dos subgrupos abelianos maximais.
+
+
+Pesquisa C15 — AH.7.742: ação dos normalizadores e estrutura dos subgrupos derivados centrais.

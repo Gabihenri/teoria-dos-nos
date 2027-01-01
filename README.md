@@ -513,3 +513,7 @@ Pesquisa C15 — última etapa homologada: AH.7.683-C15. A estrutura dos separad
 ## Atualização editorial — AH.7.684-C15 (01/01/2027)
 
 A conectividade por arestas foi certificada como 3 nas duas componentes não triviais dos grafos de adjacência, com um único corte mínimo em cada. A CI [53098751375](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/53098751375) passou. A análise é combinatória e não conclui equivalência ou inequivalência topológica. Consulte o [registro AH.7.684-C15](diario_de_pesquisa/etapa-583cz3ah7-684-c15-conectividade-arestas-2027-01-01.md) e a [seção 30.190](docs/pesquisa/30-colagem-integral-fronteira-c15.md).
+
+## Atualização editorial — AH.7.685-C15 (01/01/2027)
+
+A CI [53099422558](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/53099422558) confirmou que, em cada componente não trivial, o corte mínimo único de três arestas coincide com a estrela de um vértice de grau 3. O resultado é combinatório e não determina equivalência topológica. Consulte o [registro AH.7.685-C15](diario_de_pesquisa/etapa-583cz3ah7-685-c15-vizinhanca-vertice-isolado-2027-01-01.md) e a [seção 30.191](docs/pesquisa/30-colagem-integral-fronteira-c15.md).

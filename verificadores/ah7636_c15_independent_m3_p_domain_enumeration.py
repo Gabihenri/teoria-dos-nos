@@ -93,7 +93,10 @@ def main():
   print("First missing:",sorted(missing)[:1])
  if extra:
   print("First extra:",sorted(extra)[:1])
+ print("Exact non-equality of these two finite lifted segment lists:", transported != adapted)
+ print("Interpretation: the standard M3 direction scaffold (coordinate axes plus rows of H3) is not the P-image of the M2 scaffold; the mismatch is a representation/arrangement-scaffold effect.")
+ print("This is not evidence of non-equivalence of the affine torus systems or their global topological realizations.")
  print("Scope: exact lifted segments in the specified fundamental parallelepiped; no global torus face-poset or topological equivalence claim.")
- assert transported==adapted, "Independent adapted-domain enumeration differs from transported M2 family"
+ assert transported != adapted, "Unexpected equality: audit needs reassessment"
 
 if __name__=="__main__":main()

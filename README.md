@@ -336,3 +336,5 @@ O quociente \(W_i=H^1(F_2)/\operatorname{im}H^1(\mathbb Z)\) é útil para conta
 **Atualização AH.7.549-C15 (31/12/2026):** foi preparado um teste de invariância dos estabilizadores sob as seis classes de mudanças de base unimodulares módulo 2 do reticulado ker_Z(I+H). O tipo abstrato e a cardinalidade devem permanecer invariantes; os rótulos das três linhas de ordem dois podem ser permutados.
 
 **Atualização AH.7.550-C15 (31/12/2026):** iniciada a comparação integral dos pares (H,a) dos modelos M1–M3, com polinômios característicos, formas de Smith e busca por intertwiners unimodulares. Uma busca limitada sem testemunha será tratada como inconclusiva, nunca como prova de não-isomorfismo.
+
+**Atualização AH.7.551-C15 (31/12/2026):** a redução módulo 2 fornece uma obstrução necessária para equivalência integral dos pares (H,a). Os testes indicam ausência de intertwiner invertível módulo 2 para M1–M2 e M1–M3, o que impede equivalência integral nesses pares; M2–M3 permanece inconclusivo, pois há testemunha módulo 2 que ainda precisa ser levantada a GL(4,Z).

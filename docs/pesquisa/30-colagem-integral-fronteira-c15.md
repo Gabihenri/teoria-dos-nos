@@ -2824,3 +2824,22 @@ apenas ao quociente finito R, não à ação sobre Γ(2) ou C0.
 
 Diário: `diario_de_pesquisa/etapa-583cz3ah7-766-c15-centralizador-acao-residual-2027-01-01.md`.
 CI: run `53127938713` concluído com sucesso (job `verify`, etapa `Verify residual conjugation action`).
+
+### 30.272 — AH.7.767-C15: normalizador da ação residual
+
+Nos casos não triviais, \(R=\mathbf1\oplus V_{nat}\) e a imagem
+residual de \(S_3\) é todo \(GL(2,\mathbb F_2)\) no plano natural.
+Como a reta fixa e o plano são os únicos submódulos próprios
+invariantes, qualquer elemento do normalizador preserva ambos.
+Assim,
+\[
+N_{GL(R)}(S_3)=\{1\}\times GL(2,\mathbb F_2)
+\cong S_3,
+\qquad |N_{GL(R)}(S_3)|=6.
+\]
+A verificação enumera os 168 automorfismos de \(R\), calcula o
+normalizador por conjugação e testa a igualdade com a imagem residual.
+O resultado é apenas sobre o módulo finito R.
+
+Diário: `diario_de_pesquisa/etapa-583cz3ah7-767-c15-normalizador-acao-residual-2027-01-01.md`.
+CI: pendente.

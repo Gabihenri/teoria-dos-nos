@@ -4206,3 +4206,29 @@ Não identifica os modelos auxiliares com a colagem
 original C15 e não determina Wh(C15).
 
 Diário: diario_de_pesquisa/etapa-583cz3ah7-822-c15-sistema-linear-secao-global-2027-01-01.md.
+
+### 30.327 — AH.7.823-C15: seção integral do quociente residual
+
+Foi construída uma seção integral explícita de
+C₀→C₀/Γ(2). Quando dim(W)=1, escolha w≠0 gerador e
+P∈GL(2,Z) com primeira coluna módulo 2 igual a w.
+A matriz R=P[[1,1],[0,-1]]P⁻¹ satisfaz R²=I,
+det(R)=-1 e reduz à involução não trivial que fixa w.
+As quatro matrizes F com Fw=0, junto de U∈{I,R},
+formam C₂³ e mapeiam bijetivamente no quociente residual.
+Nos casos testados, P=((-1,-2),(0,-1)) e
+R=((1,-3),(0,-1)).
+
+Quando dim(W)=2 (M2/M3, k=1), C₀=Γ(2) e o quociente
+residual é trivial.
+
+CI 53151906362 e 53151901377 aprovadas.
+
+**Limite:** esta seção cinde apenas C₀→C₀/Γ(2). Não
+produz seção da extensão total
+1→K→Aut(N_v)→G→1; a compatibilidade da ação de G sobre
+Γ(2) e os levantamentos integrais de G permanecem abertos.
+Não identifica os modelos com a colagem original C15
+nem determina Wh(C15).
+
+Diário: diario_de_pesquisa/etapa-583cz3ah7-823-c15-cisao-integral-quociente-residual-2027-01-01.md.

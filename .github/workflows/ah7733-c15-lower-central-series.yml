@@ -1,0 +1,17 @@
+name: AH.7.733-C15 lower central series M1-M2-M3
+on:
+  push:
+    paths:
+      - 'verificadores/ah7733_c15_lower_central_series.py'
+      - '.github/workflows/ah7733-c15-lower-central-series.yml'
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Verify lower central series identities
+        run: python verificadores/ah7733_c15_lower_central_series.py

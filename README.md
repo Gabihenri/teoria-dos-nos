@@ -771,3 +771,4 @@ Nos casos não triviais, a ação em C₀/Γ(2) tem núcleo V₄ e imagem S₃, 
 - AH.7.801-C15: CI 53141033606 aprovada; nenhum dos 4096 pares de twists resolve SRSR=1 na fibra U_r=U_s=T, em M2/M3, k=1. Outras involuções X permanecem em aberto.
 - AH.7.802-C15: CI 53141364070 aprovada; a reflexão explícita admite 512 pares de twists válidos em cada M2/M3 (fibra afim dimensão 9). Classificação global e cisão continuam abertas.
 - AH.7.803-C15: CI 53141627443 aprovada; comparação exata das fibras afins M2/M3: 512 pontos cada, direções distintas que geram F₂¹² e interseção de 64 pontos. Resultado restrito à fibra escolhida.
+- AH.7.804-C15: CI 53141878404 aprovada; interseção afim M2/M3 explicitada por base de dimensão 6 e seis equações lineares independentes. Escopo restrito à fibra da AH.802.

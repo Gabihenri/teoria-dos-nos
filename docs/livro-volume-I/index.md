@@ -70,3 +70,6 @@ A pesquisa AH permanece em frente científica independente. Em particular, a ide
 
 - [Etapa editorial 013 — auditoria geométrica dos SVGs RI/RII/RIII](../../diario_de_pesquisa/etapa-editorial-livro-volume-I-013-auditoria-svg-ri-rII-rIII-2027-01-01.md)
 - [Exportações de produção PDF/EPS](production-exports.md) — última regeneração após correção de RII: workflow 53177387242, artefato 18417290112.
+
+- [Capítulo 33 — Modelo espacial explícito para Reidemeister III](../pesquisa/33-modelo-espacial-explicito-reidemeister-III.md) — isotopia ambiente explícita no modelo normal-form; correspondência exata com o SVG continua pendente.
+- [Etapa editorial 014 — modelo espacial explícito de Reidemeister III](../../diario_de_pesquisa/etapa-editorial-livro-volume-I-014-modelo-espacial-explicito-reidemeister-III-2027-01-01.md)

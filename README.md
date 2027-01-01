@@ -885,3 +885,6 @@ Nos casos não triviais, a ação em C₀/Γ(2) tem núcleo V₄ e imagem S₃, 
 
 
 **AH.7.851 — CI aprovada (`53194987674`):** classificação exata de incidência nos 59 registros par-evento algébricos da lista atual. Zero cruzamentos próprios, contatos extremo-segmento, candidatos a sobreposição ou segmentos degenerados. A exaustividade da lista de eventos e a isotopia permanecem questões distintas.
+
+
+**AH.7.852 — CI aprovada (`53195167228`):** auditoria exata de 169 pares de segmentos não adjacentes, 59 raízes isoladas e 283 células temporais abertas. Zero cruzamentos próprios nas células e zero interseções nos diagramas extremos. Em conjunto com AH.851, o inventário atual não apresenta auto-interseções dos fios; isso não prova a exaustividade global nem a isotopia ambiente.

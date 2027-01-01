@@ -3153,3 +3153,16 @@ sua imagem na extensão integral ainda não foi calculada.
 
 Diário: `diario_de_pesquisa/etapa-583cz3ah7-786-c15-grafo-bass-serre-ciclo-seis-arestas-2027-01-01.md`.
 CI: pendente.
+
+### 30.292 — AH.7.787-C15: árvore geradora e gerador do ciclo
+
+No grafo quociente de Bass–Serre com seis vértices e seis arestas,
+uma árvore geradora contém cinco arestas e deixa exatamente uma
+corda. Essa aresta não arbórea fecha o ciclo único e determina o
+gerador de \(N\cong\mathbb Z\), até inversão (orientação) e
+conjugação (basepoint). A etapa fixa a estrutura combinatória;
+a palavra reduzida em representantes de A e B e sua imagem em E
+permanecem por calcular.
+
+Diário: `diario_de_pesquisa/etapa-583cz3ah7-787-c15-arvore-geradora-gerador-ciclo-2027-01-01.md`.
+CI: pendente.

@@ -101,3 +101,16 @@ Como V é suave e compacto-suportado, seu fluxo existe para todo t limitado e ca
 O script `verificadores/reidemeister_III_spatial_isotopy.py` usa aritmética racional exata para conferir as abscissas dos três cruzamentos, a inversão da ordem, os três níveis de altura, as regiões planas das funções de corte e o fluxo exato nos fios centrais. A existência e a fixação da fronteira decorrem da construção do campo suave compacto-suportado. A identidade de isotopia e a inversa são apresentadas simbolicamente acima; o script verifica as consequências algébricas finitas necessárias à auditoria.
 
 Workflow: `.github/workflows/reidemeister-iii-spatial-isotopy.yml` — CI normal-form **53179215034** e CI compactamente suportada **53180242000**, ambas com sucesso.
+
+
+## 33.8. Correspondência combinatória com a figura TN-V-008
+
+A auditoria exata AH.859 compara a forma normal de 33.1–33.3 com os caminhos poligonais do SVG TN-V-008, após o transporte PL para o disco comum. Na forma normal, \(x_{AB}=0\), \(x_{AC}=t\) e \(x_{BC}=t/2\). A leitura dos caminhos SVG, com deduplicação de incidências em vértices, dá:
+
+- **SVG Before:** A percorre AB antes de AC; B percorre AB antes de BC; C percorre BC antes de AC. Isso coincide com a forma normal em \(t=+1/4\).
+- **SVG After:** A percorre AC antes de AB; B percorre BC antes de AB; C percorre AC antes de BC. Isso coincide com a forma normal em \(t=-1/4\).
+- Em ambos, os dados de altura são A sobre B e C, e B sobre C.
+
+Portanto, a sequência temporal gráfica do SVG é inversa ao sentido crescente do parâmetro \(t\) escolhido em 33.1–33.3. A diferença é apenas de orientação do parâmetro na comparação combinatória; os rótulos dos fios e a informação over/under coincidem.
+
+A CI AH.859 (`53196999467`) verifica essas ordens por aritmética racional exata. A conclusão estabelece a mesma classe combinatória de diagramas e o mesmo padrão de sobrepassagem. **Não** constrói uma conjugação ambiente ponto a ponto entre as duas realizações, nem um mapa específico de fronteira fixa que transporte a parametrização normal-form para cada poligonal do SVG. A isotopia ambiente da candidata PL é a conclusão independente da AH.858; a isotopia do modelo normal-form é a construção analítica de 33.2 e 33.5.

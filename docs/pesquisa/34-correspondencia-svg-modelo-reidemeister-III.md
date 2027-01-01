@@ -299,3 +299,6 @@ A AH.846 agrupa registros de determinantes pela igualdade exata do instante alg�
 **Limite:** a consolidação não prova contato ou cruzamento múltiplo, exaustividade da lista de eventos ou isotopia. A classificação de incidência finita continua sendo uma verificação separada. CI AH.846 pendente.
 
 Verificador: `verificadores/tn_v_008_global_simultaneous_event_ledger.py`. Diário: [AH.7.846](../diario_de_pesquisa/etapa-583cz3ah7-846-tn-v-008-livro-global-eventos-simultaneos-2027-01-01.md).
+
+
+**Resultado AH.845:** CI `53193945115` concluída com sucesso. Foram confirmados 214 registros brutos, 108 instantes globais, 106 instantes com múltiplos registros-fonte (máximo dois), 214 grupos locais e zero pares persistentemente colineares. A reconciliação é de contagens e identidades algébricas; não demonstra exaustividade nem isotopia.

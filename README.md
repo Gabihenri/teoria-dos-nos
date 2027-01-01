@@ -894,3 +894,6 @@ Nos casos não triviais, a ação em C₀/Γ(2) tem núcleo V₄ e imagem S₃, 
 
 
 **AH.7.854 — em diagnóstico, ainda não homologada:** a primeira auditoria inter-fios encontrou incidências em extremos de segmentos e mudanças de cruzamento por par de segmentos. É necessário agrupar incidências simultâneas e deduplicar os pontos geométricos nos vértices PL antes de concluir se os cruzamentos entre fios são preservados. Nenhuma conclusão de isotopia foi extraída.
+
+
+**AH.7.855 — censo geométrico nos extremos homologado:** a CI `53196100980` confirmou um ponto geométrico único para cada par de fios nos dois diagramas extremos. A contagem inicial A–C precisa considerar um cruzamento situado em vértice PL, representado por dois pares de segmentos adjacentes. A auditoria intermediária AH.854 continua em aberto; não há prova de isotopia ambiente.

@@ -493,3 +493,5 @@
 - **AH.7.729-C15** — solução inteira completa de \(PH_1=H_3P\): todo intertwiner tem determinante par, logo não existe conjugação afim das ações de toro M1–M3, mesmo permitindo translação. CI dedicada a confirmar. Diário: `diario_de_pesquisa/etapa-583cz3ah7-729-c15-obstrucao-conjugacao-afim-completa-m1-m3-2027-01-01.md`.
 
 - **AH.7.730-C15** — não isomorfismo abstrato dos grupos de Bieberbach M1 e M3: o reticulado de translações é característico; um isomorfismo induziria \(P\in GL(4,\mathbb Z)\) com \(PH_1=H_3P\), impossível pois AH.729 prova determinante sempre par. CI dedicada a confirmar. Diário: `diario_de_pesquisa/etapa-583cz3ah7-730-c15-nao-isomorfismo-abstrato-m1-m3-2027-01-01.md`.
+
+- **AH.7.731-C15** — centros e derivados calculados exatamente: todos têm posto 2; abelianizações \(M1: \mathbb Z^2\oplus C_2^2\), \(M2,M3: \mathbb Z^2\oplus C_2\). O reticulado de translações, o centro e o derivado são característicos. M1 distingue-se de M2/M3 por abelianização. CI dedicada a confirmar. Diário: `diario_de_pesquisa/etapa-583cz3ah7-731-c15-invariantes-algebricos-m1-m2-m3-2027-01-01.md`.

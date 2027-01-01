@@ -1,0 +1,18 @@
+name: AH.7.704-C15 quotient spanning trees
+on:
+  push:
+    branches: [main]
+    paths:
+      - "verificadores/ah7704_c15_quotient_spanning_trees.py"
+      - ".github/workflows/ah7704-c15-quotient-spanning-trees.yml"
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Verify exact spanning-tree count
+        run: python verificadores/ah7704_c15_quotient_spanning_trees.py

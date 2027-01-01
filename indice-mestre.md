@@ -224,3 +224,5 @@
 - [Etapa AH.7.570-C15 — normalização integral da forma de interseção livre — 01/01/2027](diario_de_pesquisa/etapa-583cz3ah7-570-c15-forma-intersecao-hiperbolica-2027-01-01.md) — prova que a forma livre é isométrica à forma hiperbólica \(U\) nos três modelos, usando spin e Wu; homologada por CI `53065902289`.
 
 - [Etapa AH.7.571-C15 — classificação abstrata do pareamento de ligação torsional — 01/01/2027](diario_de_pesquisa/etapa-583cz3ah7-571-c15-pareamento-ligacao-torsional-2027-01-01.md) — determina o tipo abstrato perfeito entre \(\operatorname{Tor}H^2\) e \(\operatorname{Tor}H^3\), de postos 2/1/1; a base dual explícita em \(H^3\) permanece aberta. CI pendente.
+
+- [Etapa AH.7.572-C15 — cociclos integrais de Bockstein em grau três — 01/01/2027](diario_de_pesquisa/etapa-583cz3ah7-572-c15-bockstein-integral-grau3-2027-01-01.md) — constrói \(B_f=\delta\widetilde f/2\) para cada classe da base AH.567; imagem e independência em \(H^3(\mathbb Z)\) permanecem abertas. CI pendente.

@@ -1,7 +1,7 @@
 # AH.7.763-C15 — núcleo da ação residual e quociente S4/V4
 
 **Data:** 2027-01-01  
-**Estado:** proposição formulada; verificador reforçado e CI pendente.
+**Estado:** homologada por CI dedicada (run `53127275346`; job `verify` e etapa `Verify residual conjugation action` concluídos com sucesso).
 
 Nos casos com \(\dim W=1\), as etapas AH.756 e AH.762 dão
 \[

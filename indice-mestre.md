@@ -611,3 +611,4 @@
 - **AH.7.800-C15** — CI 53140688176 aprovada. A relação D8 no bloco livre equivale a X=U_sU_r∈GL(2,Z), X²=I, X≡I mod 2; X=±I ou reflexões [[a,b],[c,−a]] com a ímpar, b,c pares e a²+bc=1. Blocos finitos e twists ainda pendentes.
 - **AH.7.801-C15** — CI 53141033606 aprovada. Para U_r=U_s=T (X=I), todos os 4096 pares de twists τ_r,τ_s∈F₂⁶ foram testados em M2/M3, k=1; nenhum satisfaz SRSR=1. Obstrução apenas nessa fibra, não global.
 - **AH.7.802-C15** — CI 53141364070 aprovada. Para X=[[3,2],[-4,-3]], U_r=T e U_s=X T⁻¹, foram encontrados 512/4096 pares de twists válidos em cada M2/M3, formando subespaços afins de dimensão 9 em F₂¹². Resultado apenas nessa fibra.
+- **AH.7.803-C15** — CI 53141627443 aprovada. Para a fibra da AH.802, A₂ e A₃ têm dimensão 9 e 512 elementos; direções distintas com soma F₂¹², interseção afim de dimensão 6; ambas projetam sobre F₂⁶ em τ_r e τ_s.

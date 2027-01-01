@@ -314,3 +314,12 @@ A AH.847 cruza os resultados da AH.846 e da AH.841. O ledger global contém 214 
 **Limite:** esta é uma síntese dos inventários atuais. Não prova exaustividade dos eventos, ausência de interseções em tempos não inventariados, isotopia planar relativa à fronteira ou isotopia ambiente. CI AH.847 pendente.
 
 Verificador: `verificadores/tn_v_008_global_finite_event_reconciliation.py`. Diário: [AH.7.847](../diario_de_pesquisa/etapa-583cz3ah7-847-tn-v-008-reconciliacao-global-segmentos-finitos-2027-01-01.md).
+
+
+## 34.26. AH.848 — alinhamento PL da fronteira com extremos marcados
+
+A auditoria anterior mostrou que não há uma única transformação afim global que alinhe os seis extremos correspondentes. AH.848 constrói uma alternativa PL: após transladar o painel After, os seis extremos são enviados aos correspondentes por mapas monótonos nas laterais do retângulo, mantendo os quatro cantos. A triangulação em leque a partir do centro comum estende a correspondência da fronteira afim por triângulos. O verificador usa coordenadas racionais e exige áreas orientadas positivas em todas as faces.
+
+O resultado estabelece apenas um homeomorfismo PL auxiliar da fronteira do retângulo. Não fornece uma interpolação dos segmentos internos, não certifica ausência de colisões durante a deformação e não prova isotopia planar relativa à fronteira ou isotopia ambiente. CI AH.848 pendente.
+
+Verificador: `verificadores/tn_v_008_endpoint_relative_boundary_map.py`. Diário: [AH.7.848](../diario_de_pesquisa/etapa-583cz3ah7-848-tn-v-008-alinhamento-pl-fronteira-extremos-marcados-2027-01-01.md).

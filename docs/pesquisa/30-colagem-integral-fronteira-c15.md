@@ -2752,6 +2752,8 @@ levantamento e que preserva o conjunto de oito elementos. Para
 \(\dim W=2\), o quociente residual é trivial. Isso não determina
 a ação sobre \(\Gamma(2)\), nem decide a extensão integral.
 
+Para todos os casos não triviais examinados, a imagem da ação tem ordem 6 e distribuição de ordens 1:1, 2:3, 3:2, identificando-a com S3. A ação é independente da escolha do levantamento central. O subgrupo infinito Gamma(2) continua sem classificação de sua ação.
+
 Verificador: `verificadores/ah7762_c15_residue_conjugation_action.py`.
 Diário: `diario_de_pesquisa/etapa-583cz3ah7-762-c15-acao-conjugacao-quociente-residual-2027-01-01.md`.
-CI: pendente.
+CI: run `53127179729` concluído com sucesso (job `verify` e etapa `Verify residual conjugation action`).

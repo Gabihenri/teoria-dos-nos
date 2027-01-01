@@ -881,3 +881,10 @@ A imagem do produto cup tem dimensão 6 em M1, cobrindo todo \(H^2(M_1;\mathbb F
 ## 01/01/2027 — forma de interseção hiperbólica
 
 A AH.570 retomou a normalização de AH.505 e a estrutura spin de AH.506. O mapa de Wu força a auto-interseção de toda classe de grau dois a ser par. Como a base \((\bar z,w)\) já tinha \(\bar z^2=0\) e \(\bar z\cdot w=1\), a diagonal restante \(m=w^2\) é par. Uma mudança integral \(w'=w-(m/2)\bar z\) zera essa diagonal sem alterar o pareamento cruzado. Assim, a forma livre de interseção dos três modelos é a forma hiperbólica \(U\), par, unimodular e de assinatura \((1,1)\). Os pareamentos de ligação torsionais continuam fora deste resultado.
+
+
+## 01/01/2027 — tipo abstrato do pareamento de ligação torsional
+
+Depois de normalizar a forma livre de interseção como hiperbólica, a AH.571 isolou a parte torsional. A dualidade de Poincaré fornece um pareamento perfeito entre \(\operatorname{Tor}H^2\) e \(\operatorname{Tor}H^3\). Como ambos os grupos são elementares de expoente dois, o pareamento toma apenas os valores zero e meio e, após escolher bases duais, tem matriz identidade. Os postos são dois em M1 e um em M2/M3.
+
+As reduções dos geradores torsionais de \(H^2\) já estão identificadas por Bockstein em AH.568. O que ainda falta é construir explicitamente os representantes da base dual em \(H^3\), de modo a obter a matriz em bases geométricas fixadas. Esse pareamento de ligação é um objeto de topologia da variedade e não deve ser confundido com a torção de Whitehead de \(C_{15}\).

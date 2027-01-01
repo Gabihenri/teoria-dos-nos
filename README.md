@@ -841,3 +841,6 @@ Nos casos não triviais, a ação em C₀/Γ(2) tem núcleo V₄ e imagem S₃, 
 **AH.7.842 — TN-V-008:** deduplicação exata de eventos por par de segmentos e instante algébrico, com auditoria de polinômios identicamente nulos; CI pendente. Isotopia não certificada.
 
 **AH.7.843 — TN-V-008:** análise por projeção e células racionais para pares persistentemente colineares implementada; CI `53193372882` pendente. Isotopia ambiente continua sem certificação.
+
+
+**AH.7.842 — CI aprovada (`53193236660`):** 394 pares, 214 grupos de eventos, nenhum par com orientação identicamente nula e nenhum contato/interseção de segmentos finitos nos eventos classificados. A AH.843 é uma verificação de contingência para o caso de colinearidade persistente, não uma nova evidência de isotopia.

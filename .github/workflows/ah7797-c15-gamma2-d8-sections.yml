@@ -1,0 +1,18 @@
+name: AH.7.797-C15 Gamma2 action on D8 section classes
+on:
+  push:
+    paths:
+      - 'verificadores/ah7797_c15_gamma2_action_d8_sections.py'
+      - 'diario_de_pesquisa/etapa-583cz3ah7-797-c15-acao-gamma2-secoes-d8-2027-01-01.md'
+      - '.github/workflows/ah7797-c15-gamma2-d8-sections.yml'
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Verify Gamma2 action on D8 section orbits
+        run: python verificadores/ah7797_c15_gamma2_action_d8_sections.py

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """AH.7.783-C15: compatible conjugation actions on shared V4."""
-from itertools import permutations, combinations
+from itertools import permutations, combinations, product
 S4=list(permutations(range(4))); e=(0,1,2,3)
 def mul(a,b): return tuple(a[b[i]] for i in range(4))
 def inv(a): return tuple(a.index(i) for i in range(4))
@@ -36,7 +36,7 @@ def mm(A,B):
  return tuple(tuple(sum(A[i][k]*B[k][j] for k in range(2))%2 for j in range(2)) for i in range(2))
 I=((1,0),(0,1))
 GL2=set()
-for vals in permutations((0,1,2,3),4):
+for vals in product((0,1), repeat=4):
  A=((vals[0]%2,vals[1]%2),(vals[2]%2,vals[3]%2))
  det=(A[0][0]*A[1][1]+A[0][1]*A[1][0])%2
  if det:GL2.add(A)

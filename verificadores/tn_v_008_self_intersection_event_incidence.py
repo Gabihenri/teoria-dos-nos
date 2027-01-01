@@ -56,11 +56,12 @@ def main():
                         if signs[0]*signs[1]<0 and signs[2]*signs[3]<0:
                             proper+=1
                         # A0 and B0 against CD; C0 and D0 against AB.
+                        # Match each endpoint to its own orientation polynomial.
                         tests=(
-                            (signs[0],dot_parameter(A,C,D),"A_on_CD"),
-                            (signs[1],dot_parameter(B,C,D),"B_on_CD"),
-                            (signs[2],dot_parameter(C,A,B),"C_on_AB"),
-                            (signs[3],dot_parameter(D,A,B),"D_on_AB"),
+                            (signs[2],dot_parameter(A,C,D),"A_on_CD"),
+                            (signs[3],dot_parameter(B,C,D),"B_on_CD"),
+                            (signs[0],dot_parameter(C,A,B),"C_on_AB"),
+                            (signs[1],dot_parameter(D,A,B),"D_on_AB"),
                         )
                         hit_labels=[]
                         for orient_sign,dot_poly,label in tests:

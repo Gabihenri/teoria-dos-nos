@@ -61,7 +61,7 @@ def all_lifts(q,A,B):
  out=[]
  for A0,C,h0 in base:
   for bits in product(range(2),repeat=12):
-   L=tuple(tuple(bits[4*i+j] for j in range(3)) for i in range(4))
+   L=tuple(tuple(bits[3*i+j] for j in range(3)) for i in range(4))
    def h(u,h0=h0,L=L):
     lin=tuple(sum(L[i][j]*u[j] for j in range(3))%2 for i in range(4))
     return sec.xor(h0(u),lin)

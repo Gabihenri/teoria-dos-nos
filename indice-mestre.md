@@ -638,3 +638,17 @@
 - **AH.7.827-C15 (corrigida)** — CI 53154991059 aprovada. O produto correto da relação D8 é X=U_sU_r. A reflexão AH.825 tem rótulo P mod 2=[[1,1],[0,1]], e AH.802 tem [[1,1],[1,0]]; são classes Γ(2) distintas. O conjugador GL(2,Z) G=[[1,0],[1,1]] não pertence a Γ(2).
 - **AH.7.828-C15 (corrigida)** — CI 53154999953 aprovada. Como as reflexões AH.802 e AH.825 pertencem a classes distintas sob Γ(2), a seção AH.825 não pode ser transportada à reflexão AH.802 pelo núcleo residual C₀=Γ(2). As CIs anteriores usavam o produto incorreto U_sU_r⁻¹ e ficam sem efeito para essa conclusão.
 - **AH.7.829-C15** — CI 53154957771 aprovada. Com X=U_sU_r, as 1024 seções da janela |Uᵢⱼ|≤2 em M2/M3, k=1, distribuem-se igualmente: 256 para X=I, 256 para X=−I e 256 em cada uma de duas classes de reflexão. As outras duas classes não aparecem nessa janela; não é classificação global.
+
+## Frente editorial prioritária — Livro, Volume I
+
+A prioridade imediata é preparar o Livro, Volume I de Teoria dos Nós. Esta frente editorial não substitui nem mistura os registros AH, que permanecem como pesquisa científica independente.
+
+- [Dossiê editorial do Livro — Volume I](docs/livro-volume-I/index.md) — plano aprovado: Springer Nature primeiro, AMS em segunda tentativa; inglês como edição principal, português complementar; digital e impresso; revisão científica externa solicitada; ISBN/DOI e acesso aberto conforme direitos e contrato.
+- [Proposta editorial em inglês](docs/livro-volume-I/proposal-en.md) — título provisório, resumo, público, comparáveis e sinopse dos 43 capítulos.
+- [Matriz de capítulos 1–43](docs/livro-volume-I/chapter-map-pt.md) — 32 documentos existentes; capítulos 33–43 planejados, ainda não escritos.
+- [Checklist de submissão](docs/livro-volume-I/submission-checklist.md) — itens existentes, faltantes e dependentes do autor/editora.
+- [Inventário visual](docs/livro-volume-I/visual-inventory.md) — SVGs existentes e recursos ainda necessários.
+- [Padrão de manuscrito](docs/livro-volume-I/manuscript-standard.md) — estrutura LaTeX, figuras, tabelas, equações, referências e índice.
+- [Decisões pendentes do autor](docs/livro-volume-I/author-decisions.md).
+
+**Ressalva C15:** a identificação da colagem geométrica original com os modelos algébricos auxiliares e a questão da torção de Whitehead associada a C15 permanecem em aberto. Nenhuma síntese editorial deve apresentar a torção C15 como resolvida.

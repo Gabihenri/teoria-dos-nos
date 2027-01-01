@@ -1,0 +1,22 @@
+name: AH.7.683-C15 separator structure
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'verificadores/ah7683_c15_separator_structure.py'
+      - 'verificadores/ah7676_c15_independent_cramer_adjacency_audit.py'
+      - 'verificadores/ah7658_c15_geometric_hyperplane_dedup_audit.py'
+      - '.github/workflows/ah7683-c15-separator-structure.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Certify unique minimum separator structure
+        run: python verificadores/ah7683_c15_separator_structure.py

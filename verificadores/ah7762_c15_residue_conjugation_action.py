@@ -110,10 +110,30 @@ def main():
     seed=min(remaining)
     orbit={a[seed] for a in image}
     orbit_sizes.append(len(orbit)); remaining-=orbit
-   fixed=sum(all(a[i]==i for a in image) for i in range(8))
+   fixed={i for i in range(8) if all(a[i]==i for a in image)}
+   assert len(fixed)==2
+   # Enumerate invariant 2-dimensional subspaces (order-four subgroups)
+   # complementary to the one-dimensional fixed subspace.
+   e=R.index(make_block(((1,0),(0,1)),((0,0),(0,0)),((1,0),(0,1))))
+   complements=[]
+   for a in range(8):
+    for b in range(a+1,8):
+     H={e,a,b}
+     ab=R.index(mm(R[a],R[b]))
+     H.add(ab)
+     if len(H)!=4 or not fixed.intersection(H)=={e}: continue
+     if not all({perm[x] for x in H}==H for perm in image): continue
+     complements.append(H)
+   assert complements,(name,k,"no invariant complement to fixed line")
+   # The induced S3 action on a complement is faithful, hence the natural
+   # two-dimensional F2 representation (S3 ~= GL(2,F2)).
+   H=complements[0]
+   restricted={tuple(sorted(perm[x] for x in sorted(H))) for perm in image}
+   assert len(restricted)==6
    print(f"{name}, k={k}: |G|=24; image S3; kernel V4; "
-         f"order distribution={orders}; module orbits={sorted(orbit_sizes)}; "
-         f"common fixed elements={fixed}; lift-choice independent.")
+         f"orbits={sorted(orbit_sizes)}; fixed subspace dim=1; "
+         f"invariant complement dim=2; module = 1 + natural 2D; "
+         f"complements={len(complements)}.")
  print("PASS: conjugation on C0/Gamma(2) is well-defined and exhaustively checked.")
  print("No conclusion is drawn about conjugation on the infinite subgroup Gamma(2).")
 if __name__=="__main__": main()

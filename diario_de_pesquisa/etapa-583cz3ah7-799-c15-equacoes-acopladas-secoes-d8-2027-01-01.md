@@ -1,34 +1,41 @@
 # AH.7.799-C15 — equações acopladas das seções D8
 
 **Data:** 2027-01-01  
-**Estado:** verificador e workflow criados; CI pendente.
+**Estado:** homologada por CI dedicada; run 53140327813, job verify, etapa Verify coupled D8 section equations.
 
-## Objetivo
+## Resultado
 
-Combinar os levantamentos individuais da AH.798 e impor
-simultaneamente as relações do grupo diedral D8 nos casos
-M2/M3, k=1.
+Nos dois casos M2/M3, k=1, a busca integral na janela
+|U_ij|≤2 encontrou:
+- 256 levantamentos R do gerador r que satisfazem R⁴=1;
+- 64 levantamentos S do gerador s que satisfazem S²=1;
+- 1024 pares (R,S) que satisfazem também SRSR=1.
 
-## Equações
+Como S²=1, a última igualdade equivale a SRS=R⁻¹.
+Assim, todos os 1024 pares retidos definem seções da
+apresentação D8 no conjunto finito pesquisado. Os mesmos
+números foram obtidos em M2 e M3.
 
-Escolhemos geradores r,s do quociente com
-r⁴=s²=1 e srs=r⁻¹. Para levantamentos integrais R,S,
-uma seção é equivalente a satisfazer:
-\[
-R^4=1,\qquad S^2=1,\qquad SRSR=1.
-\]
-A última equação é a forma multiplicativa de SRS=R⁻¹,
-dado S²=1. Assim, depois de gerar todos os levantamentos
-individuais da janela integral |U_ij|≤2, o verificador
-testa o acoplamento exato dos parâmetros de R e S.
+CI 53140327813: sucesso, job verify e etapa Verify coupled
+D8 section equations concluídos.
 
-## Escopo
+## Interpretação
 
-A enumeração usa as 16 matrizes U admissíveis na janela
-|U_ij|≤2 em cada coset residual, combinadas com os 64 twists
-τ∈F₂⁶. Logo, é uma verificação finita do sistema acoplado,
-não uma solução da equação diofantina sobre o coset integral
-infinito. Não permite concluir o número total de seções nem
-a cisão global da extensão.
+A equação acoplada não elimina nenhum dos pares que já
+satisfaziam os filtros individuais no conjunto pesquisado:
+os 256×64 pares possíveis reduzem-se a 1024 pares válidos.
+Isto é um resultado exato dentro da janela de matrizes usada.
+
+## Limites
+
+A busca percorre somente matrizes U com entradas em [-2,2].
+Os cosets integrais de AH.798 são infinitos; não se demonstrou
+que todo par integral de levantamentos possa ser conjugado
+ou reduzido a essa janela. Portanto, 1024 não é o número
+global de seções e não prova cisão da extensão integral.
+
+A próxima etapa deve estudar a estrutura diofantina de
+SRSR=1 no produto dos dois cosets de congruência, procurando
+invariantes que controlem os parâmetros fora da janela.
 
 Wh(C15) permanece em aberto.

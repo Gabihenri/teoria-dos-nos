@@ -647,24 +647,24 @@ Pesquisa C15: AH.7.724 homologada por CI — composição das simetrias local e 
 Pesquisa C15: AH.7.725 homologada por CI — componentes não triviais dos grafos de adjacência: (10,30) e (23,156), com postos de ciclo 21 e 134; cada componente tem 384 imagens distintas sob as isometrias assinadas do cubo e estabilizador trivial. Resultado combinatório finito, sem conclusão sobre equivalência topológica ou torção de Whitehead.
 
 
-Pesquisa C15: AH.7.726 — conjugação afim integral explícita entre os modelos de Bieberbach M2 e M3, por P em GL(4,Z), com PH2=H3P e Pa2=a3; verificação aritmética local aprovada, CI dedicada pendente.
+Pesquisa C15: AH.7.726 — conjugação afim integral explícita entre os modelos de Bieberbach M2 e M3, por P em GL(4,Z), com PH2=H3P e Pa2=a3; verificação aritmética local e CI 53120392596/53120415614 aprovadas.
 
 
-Pesquisa C15: AH.7.727 — obstrução exata à conjugação linear integral com origem fixa entre os modelos M1 e M2: todo intertwiner inteiro tem determinante par. Não exclui conjugação afim com translação não nula; CI pendente.
+Pesquisa C15: AH.7.727 — obstrução exata à conjugação linear integral com origem fixa entre os modelos M1 e M2: todo intertwiner inteiro tem determinante par. Não exclui conjugação afim com translação não nula; CI 53120896972 aprovada.
 
 
-Pesquisa C15: AH.7.728 — obstrução à conjugação afim completa M1–M2: todo intertwiner linear integral tem determinante par, impossibilitando a parte linear em GL(4,Z), independentemente da translação. CI pendente.
-
-
-
-
-Pesquisa C15: AH.7.729 — obstrução exata à conjugação afim completa M1–M3: todo intertwiner integral tem determinante par, impossibilitando a parte linear em GL(4,Z), independentemente da translação. CI dedicada a confirmar.
+Pesquisa C15: AH.7.728 — obstrução à conjugação afim completa M1–M2: todo intertwiner linear integral tem determinante par, impossibilitando a parte linear em GL(4,Z), independentemente da translação. CI 53121520432 aprovada.
 
 
 
 
-Pesquisa C15: AH.7.730 — não isomorfismo abstrato dos grupos de Bieberbach M1 e M3: a característica do reticulado de translações exigiria intertwiner unimodular, impossível pela obstrução de determinante par de AH.729. CI dedicada a confirmar.
+Pesquisa C15: AH.7.729 — obstrução exata à conjugação afim completa M1–M3: todo intertwiner integral tem determinante par, impossibilitando a parte linear em GL(4,Z), independentemente da translação. CI 53122250879 aprovada.
 
 
 
-Pesquisa C15: AH.7.731 — invariantes algébricos dos modelos M1–M3: centros e derivados de posto 2; abelianização M1 = Z² ⊕ C₂ ⊕ C₂ e M2/M3 = Z² ⊕ C₂; M1 distingue-se dos outros por abelianização. CI dedicada a confirmar.
+
+Pesquisa C15: AH.7.730 — não isomorfismo abstrato dos grupos de Bieberbach M1 e M3: a característica do reticulado de translações exigiria intertwiner unimodular, impossível pela obstrução de determinante par de AH.729. CI 53122406063 aprovada.
+
+
+
+Pesquisa C15: AH.7.731 — invariantes algébricos dos modelos M1–M3: centros e derivados de posto 2; abelianização M1 = Z² ⊕ C₂ ⊕ C₂ e M2/M3 = Z² ⊕ C₂; M1 distingue-se dos outros por abelianização. CI 53122700068 aprovada.

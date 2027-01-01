@@ -40,7 +40,7 @@ def main():
  for name,(H,active) in MODELS.items():
   K=tuple(tuple(H[i][j]-I[i][j] for j in range(4)) for i in range(4))
   D=tuple(tuple(K[i][j] for j in active) for i in range(4))
-  assert all(sum(K[i][j]*D[i][c] for j in range(4)) == -2*D[i][c] for i in range(4) for c in range(2))
+  assert all(sum(K[i][j]*D[j][c] for j in range(4)) == -2*D[i][c] for i in range(4) for c in range(2))
   for k in range(1,9):
    m=2**k
    # Basis B for K_k={v : active coordinates of v are multiples of 2^k}.

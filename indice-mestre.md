@@ -566,3 +566,4 @@
 - **AH.7.760-C15** — decomposição da obstrução de cisão em extensão quociente por H e obstrução residual em H; conclusão ainda aberta.
 - **AH.7.761-C15** — imagem módulo 2 de C₀: C₂³ com núcleo Γ(2) se dim W=1; C₀=Γ(2) se dim W=2. A extensão integral continua aberta.
 - **AH.7.762-C15** — ação por conjugação em C₀/Γ(2) tem imagem S₃ nos casos não triviais, homologada por CI; ação sobre Γ(2) permanece por determinar.
+- **AH.7.763-C15** — núcleo da ação residual em C₀/Γ(2): V₄, com fator S₄/V₄ ≅ S₃; ação sobre Γ(2) permanece aberta.

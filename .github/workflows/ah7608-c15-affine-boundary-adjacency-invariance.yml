@@ -1,0 +1,20 @@
+name: Verify AH.7.608-C15 affine invariance of boundary adjacency
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'verificadores/ah7608_c15_affine_boundary_adjacency_invariance.py'
+      - '.github/workflows/ah7608-c15-affine-boundary-adjacency-invariance.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  affine-boundary-adjacency:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Verify affine invariance of adjacency and incidence slots
+        run: python verificadores/ah7608_c15_affine_boundary_adjacency_invariance.py

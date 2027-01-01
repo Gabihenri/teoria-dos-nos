@@ -597,3 +597,4 @@
 - **AH.7.760-C15** — redução estrutural sem workflow/CI própria; não homologada por CI.
 - **AH.7.789-C15** — levantamentos integrais nos modelos auxiliares; CI `53135206283` aprovada; cubo canônico é twist não trivial em H e a amostra de C0 altera o defeito; cisão global permanece aberta.
 - **AH.7.790-C15** — relações completas de Coxeter; seção integral S4→Aut(N_v) construída para M1 (k=1…8) e M2/M3 (k=2…8); CI `53135972412` aprovada. Resultado restrito aos modelos auxiliares; Wh(C15) permanece aberto.
+- **AH.7.791-C15** — as 512 seções de S4 dividem-se em 8 órbitas livres de tamanho 64 sob H=Hom(V,T), em 21 casos; CI 53136421356 aprovada. Ação de C0 e conjugação integral completa permanecem abertas.

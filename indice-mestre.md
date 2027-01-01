@@ -558,3 +558,4 @@
 - **AH.7.752-C15** — núcleo de `Aut(N_v) → Isom(β)`: descrição por estabilizador das três classes de quadrados; imagem residual de ordem 8 (M1, todos k; M2/M3, k≥2) e ordem 1 (M2/M3, k=1). CI pendente.
 - **AH.7.753-C15** — módulo de torções centrais `Hom(V,T) ≅ C₂⁶`, ação da imagem `S₄`/`D₈` e órbitas dos 64 mapas; CI `53125665519` aprovada.
 - **AH.7.754-C15** — estrutura integral do núcleo: `C₂⁶ × C₀`, com `C₀ ≅ C₂² × Γ_w` (caso dim W=1) ou `Γ(2)` (dim W=2); CI `53125836411` aprovada. A extensão final por G permanece sem cisão demonstrada.
+- **AH.7.755-C15** — auditoria da extensão final `1→K→Aut(N_v)→G→1`: quociente G fechado por composição; cisão permanece não decidida. CI pendente.

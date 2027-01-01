@@ -1,0 +1,21 @@
+name: Verify AH.7.574-C15 Bockstein-Sq1 identity
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'verificadores/ah7574_c15_bockstein_sq1_identity.py'
+      - 'verificadores/ah7572_c15_integral_bockstein_3cocycles.py'
+      - '.github/workflows/ah7574-c15-bockstein-sq1-identity.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  identity:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Verify integral Bockstein and Sq1 representatives
+        run: python verificadores/ah7574_c15_bockstein_sq1_identity.py

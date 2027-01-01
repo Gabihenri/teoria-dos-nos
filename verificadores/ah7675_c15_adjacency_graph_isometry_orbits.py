@@ -40,15 +40,16 @@ boundary_keys = {plane_key(p) for p in cube_boundary}
 def inside_cube(x):
     return x is not None and all(Q(0) <= z <= Q(1) for z in x)
 
-def build_graph(planes):
+def build_graph(planes, boundary_planes):
     all_planes = to_cube_planes(planes)
-    nodes = {key: p for key, p in all_planes.items() if key not in boundary_keys}
+    local_boundary_keys = {plane_key(p) for p in boundary_planes}
+    nodes = {key: p for key, p in all_planes.items() if key not in local_boundary_keys}
     node_keys = set(nodes)
     adj = {key: set() for key in node_keys}
     witnesses = Counter()
     for ka, kb in combinations(sorted(node_keys), 2):
         pa, pb = nodes[ka], nodes[kb]
-        for r, s in combinations(cube_boundary, 2):
+        for r, s in combinations(boundary_planes, 2):
             x = solve4((pa, pb, r, s))
             if inside_cube(x):
                 adj[ka].add(kb)
@@ -115,7 +116,7 @@ def tarjan(adj):
 
 def invariants(adj):
     degrees = Counter(len(v) for v in adj.values())
-    edges = sum(degrees.values()) // 2
+    edges = sum(len(v) for v in adj.values()) // 2
     comps = components(adj)
     arts, bridges, blocks = tarjan(adj)
     block_vertex_sizes = Counter(len({z for e in b for z in e}) for b in blocks)
@@ -148,11 +149,10 @@ def image_graph(nodes, adj, perm, signs):
     assert sum(map(len, image_adj.values())) == sum(map(len, adj.values()))
     return image_nodes, image_adj
 
-def analyze(name, planes, expected_nodes, expected_edges):
-    nodes, adj, witness_counts = build_graph(planes)
+def analyze(name, planes, boundary_planes, expected_nodes):
+    nodes, adj, witness_counts = build_graph(planes, boundary_planes)
     base_inv = invariants(adj)
     assert base_inv["vertices"] == expected_nodes, (name, base_inv)
-    assert base_inv["edges"] == expected_edges, (name, base_inv)
     assert all(u not in adj[u] for u in adj)
     assert all(v in adj[u] for u in adj for v in adj[u])
 
@@ -192,10 +192,48 @@ def analyze(name, planes, expected_nodes, expected_edges):
           dict(sorted(Counter(witness_counts.values()).items())))
     return base_inv, orbit, stabilizer
 
-transported = analyze("transported", Tp, 48, 24)
-standard = analyze("standard", Sp, 28, 14)
-assert transported[0] != standard[0]
+Pinv = base["Pinv"]
+legacy_boundary = tuple(
+    (y_normal(tuple(2 * Q(x) for x in row)), Q(k))
+    for row in Pinv for k in (0, 2)
+)
+legacy_boundary = tuple({plane_key(p): p for p in legacy_boundary}.values())
+
+def boundary_orbit(name, boundary_planes):
+    base_image = tuple(sorted((plane_key(p) for p in boundary_planes), key=repr))
+    images = set()
+    stabilizer = 0
+    for perm in permutations(range(4)):
+        for signs in product((-1, 1), repeat=4):
+            image = tuple(sorted(
+                (plane_key(transform_plane(p, perm, signs)) for p in boundary_planes),
+                key=repr
+            ))
+            images.add(image)
+            if image == base_image:
+                stabilizer += 1
+    print(name, "unique boundary-set images:", len(images))
+    print(name, "boundary-set stabilizer:", stabilizer)
+    assert len(images) * stabilizer == 384
+    return len(images), stabilizer
+
+print("Boundary convention audit:")
+legacy_boundary_orbit = boundary_orbit("AH.657 inherited boundary records", legacy_boundary)
+cube_boundary_orbit = boundary_orbit("true unit-cube facets", cube_boundary)
+assert cube_boundary_orbit == (1, 384)
+
+print("\\nAH.657 inherited boundary convention (reproduction and corrected edge counting):")
+legacy_t = analyze("transported / inherited boundary", Tp, legacy_boundary, 48)
+legacy_s = analyze("standard / inherited boundary", Sp, legacy_boundary, 28)
+
+print("\\nTrue adapted unit-cube boundary convention:")
+cube_t = analyze("transported / unit-cube boundary", Tp, cube_boundary, 48)
+cube_s = analyze("standard / unit-cube boundary", Sp, cube_boundary, 31)
+
+assert legacy_t[0] != legacy_s[0]
+assert cube_t[0] != cube_s[0]
 print("SIGNED CUBE ISOMETRIES CHECKED:", 24 * 16)
-print("PASS: exact graph invariants and all 384 images certified for both finite adjacency graphs.")
-print("Scope: pair-intersection graphs of distinct non-boundary hyperplanes in the adapted 4-cube.")
+print("PASS: exact invariants and all 384 abstract graph images computed for both model families.")
+print("Correction: edge counts use half the sum of vertex degrees, not half the number of vertices.")
+print("Scope: finite pair-intersection graphs in the adapted parameter coordinates.")
 print("No inference about the topology of the full arrangement complement or Whitehead torsion.")

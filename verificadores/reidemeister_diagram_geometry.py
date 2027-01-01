@@ -65,7 +65,7 @@ gap_d = gap.attrib["d"]
 overpass_d = overpass.attrib["d"]
 # One SVG path element, one move command, and the double point appears twice
 # in its parameter order: first visit on the overpass, second on the underpass.
-assert len(re.findall(r"\\bM", immersed_d)) == 1, "RI must be one connected path"
+assert immersed_d.count("M") == 1, "RI must be one connected path"
 assert immersed_d.count("915 270") == 2, "RI must encode one repeated double point"
 assert "M735 330 C820 330 875 295 915 270 C955 245 970 170 900 150" in overpass_d
 assert "915 270" in overpass_d, "overpass bridge must continue through the crossing"

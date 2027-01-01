@@ -1771,3 +1771,7 @@ A CI [53102843821](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/5310
 ## 30.197 — AH.7.691-C15: multiplicidade de incidência
 
 A CI [53103177338](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/53103177338) certificou os perfis de multiplicidade dos vértices da componente maior em relação aos três vértices do separador. No grafo transportado, o perfil (multiplicidades 0,1,2,3) é [0,0,0,6]: todos os seis vértices são vizinhos dos três vértices do separador, e a interseção tripla tem tamanho 6. No padrão, o perfil é [0,4,11,4], com interseção tripla de tamanho 4 e união de tamanho 19. As somas ponderadas são 18 e 38 incidências, respectivamente. Resultado combinatório sem inferência topológica. Ver [registro AH.7.691-C15](../diario_de_pesquisa/etapa-583cz3ah7-691-c15-multiplicidade-incidencia-separador-2027-01-01.md).
+
+## 30.198 — AH.7.692-C15: grafo bipartido de incidência
+
+A CI [53103507727](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/53103507727) certificou a conectividade dos grafos bipartidos de incidência. O transportado tem 9 vértices e 18 arestas, graus [6,6,6] no lado do separador e [3,3,3,3,3,3] no lado maior; é conexo e não possui pontes. O padrão tem 22 vértices e 38 arestas, graus [10,12,16] no lado do separador e multiplicidades [1,1,1,1,2,...,2,3,3,3,3] no lado maior (11 ocorrências de 2); é conexo e possui quatro pontes. Resultado combinatório, sem conclusão topológica. Ver [registro AH.7.692-C15](../diario_de_pesquisa/etapa-583cz3ah7-692-c15-grafo-bipartido-incidencia-2027-01-01.md).

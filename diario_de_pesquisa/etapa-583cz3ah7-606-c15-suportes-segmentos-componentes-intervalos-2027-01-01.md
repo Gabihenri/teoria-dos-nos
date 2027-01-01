@@ -9,7 +9,7 @@ Separar três níveis combinatórios que não devem ser identificados entre si: 
 ## Definições operacionais
 
 1. **Classe de suporte:** classe dos registros cujas retas levantadas coincidem após translação inteira, conforme AH.594–595.
-2. **Classe de segmento não orientado:** classe de registros com o mesmo par não ordenado de extremos módulo \(\mathbb Z^4\) e a mesma direção primitiva canônica. A orientação do percurso é descartada, mas o par de extremos é preservado.
+2. **Classe de segmento não orientado:** classe de registros com o mesmo par não ordenado de extremos módulo \(\mathbb Z^4\) a mesma direção primitiva canônica e o mesmo deslocamento levantado a menos de sinal. A orientação do percurso é descartada, mas o par de extremos e a classe de deslocamento (que distingue arcos com diferentes números de voltas) são preservados.
 3. **Componente de intervalos:** componente conexa da união finita dos intervalos fechados, alinhados e normalizados sobre um representante do suporte. Intervalos que se tocam são unidos.
 
 ## Verificação

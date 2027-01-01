@@ -400,3 +400,5 @@
 - **AH.7.690-C15 — Sobreposição par a par das vizinhanças:** homologada; os três conjuntos de vizinhos do separador coincidem no transportado (interseções 6,6,6); no padrão, interseções 4,10,9 e união global de 19 vértices. CI 53102843821 aprovada. [Registro](diario_de_pesquisa/etapa-583cz3ah7-690-c15-sobreposicao-vizinhancas-separador-2027-01-01.md).
 
 - **AH.7.691-C15 — Multiplicidade de incidência:** homologada; perfil (0,1,2,3) = [0,0,0,6] no transportado e [0,4,11,4] no padrão; interseções triplas de tamanhos 6 e 4. CI 53103177338 aprovada. [Registro](diario_de_pesquisa/etapa-583cz3ah7-691-c15-multiplicidade-incidencia-separador-2027-01-01.md).
+
+- **AH.7.692-C15 — Grafo bipartido de incidência:** homologada; transportado: 9 vértices, 18 arestas, conexo e sem pontes; padrão: 22 vértices, 38 arestas, conexo e com quatro pontes. CI 53103507727 aprovada. [Registro](diario_de_pesquisa/etapa-583cz3ah7-692-c15-grafo-bipartido-incidencia-2027-01-01.md).

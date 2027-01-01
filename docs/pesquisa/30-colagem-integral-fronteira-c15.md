@@ -3088,7 +3088,7 @@ CI: pendente.
 Os três Sylow D8 de S4 têm interseção par a par exatamente V4;
 quaisquer dois distintos geram S4. No quociente S4/V4≅S3,
 as duas imagens são reflexões distintas e geram S3. A união dos
-três Sylow tem 20 elementos e não é subgrupo. Uma futura colagem
+três Sylow tem 16 elementos e não é subgrupo. Uma futura colagem
 de dados locais deve controlar compatibilidade nos V4 comuns;
 a enumeração finita não decide a cisão integral.
 

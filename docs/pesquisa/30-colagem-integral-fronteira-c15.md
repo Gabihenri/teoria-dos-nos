@@ -1496,3 +1496,8 @@ A sequência exata de coeficientes dá \(0\to H^2(M;\mathbb Z)/2\to H^2(M;\mathb
 ## 30.145. Auditoria estrutural de um modelo finito (AH.7.578-C15)
 
 Para a extensão (1\to\mathbb Z^4\to\Gamma\to C_2\to1), a sequência espectral LHS começa em (E_2^{p,q}=H^p(C_2;H^q(\mathbb Z^4;\mathbb F_2))), com (H^q(\mathbb Z^4;\mathbb F_2)=\Lambda^q(H^1(\mathbb Z^4;\mathbb F_2))). A extensão não cindida e os diferenciais subsequentes precisam ser tratados. AH.578 é auditoria de estrutura e requisitos, não uma resolução finita concluída. Verificador: `verificadores/ah7578_c15_finite_model_structure.py`. CI pendente.
+
+
+## 30.146. Grade racional invariante (AH.7.579-C15)
+
+Para (f(x)=Hx+a/2) em (T^4), a grade (G_2=(\frac12\mathbb Z^4)/\mathbb Z^4) é preservada. O verificador confirma a permutação involutiva dos 16 vértices nos modelos M1–M3. O refinamento poliédrico comum de uma decomposição finita e sua imagem por (f), seguido de subdivisão baricêntrica, fornece o caminho para um complexo simplicial finito equivariante. Ainda faltam a enumeração explícita das células, as matrizes de fronteira e a comparação de cadeias com o bar. CI pendente.

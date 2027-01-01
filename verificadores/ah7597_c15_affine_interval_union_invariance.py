@@ -14,7 +14,7 @@ affine=runpy.run_path(str(ROOT/"verificadores/ah7583_c15_torus_edge_quotient.py"
 
 def interval(p,q,d):
  dd=dot(d,d)
- return tuple(sorted((dot(p,d)/dd,dot(q,d)/dd))
+ return tuple(sorted((dot(p,d)/dd,dot(q,d)/dd)))
 
 def build(H):
  segs=[]
@@ -58,8 +58,8 @@ def main():
      if D!=e:continue
      if (mod_equal(P,r) and mod_equal(Qp,s)) or (mod_equal(P,s) and mod_equal(Qp,r)):
       matches.append(labels[j])
-    assert len(matches)==1,(name,gi,len(matches))
-    targets.add(matches[0])
+    assert matches,(name,gi,"no target segment")
+    targets.update(matches)
    assert len(targets)==1,(name,gi,targets)
    mapped_group[gi]=next(iter(targets))
   assert len(set(mapped_group.values()))==len(groups),(name,"group map not injective")

@@ -1,6 +1,7 @@
 name: Publicar site no GitHub Pages
 # Editorial rebuild after AH.830 and the Volume I/Chapter 30 continuity reconciliation
 # Recheck chapter inventory, submission checklist, and AH.821/AH.830 diary records
+# Include the final AH.830 CI confirmation in the published Chapter 34 page
 # Rebuild editorial HEAD after AH.7.572-608 Bockstein, Sq1 and affine boundary adjacency
 # Final editorial rebuild after AH.7.443-C15 through AH.7.446-C15.
 on:

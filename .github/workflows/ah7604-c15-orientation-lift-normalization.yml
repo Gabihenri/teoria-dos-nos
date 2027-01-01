@@ -1,0 +1,20 @@
+name: Verify AH.7.604-C15 orientation and lift normalization
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'verificadores/ah7604_c15_orientation_lift_normalization.py'
+      - '.github/workflows/ah7604-c15-orientation-lift-normalization.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  normalization:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Verify orientation and integer-lift normalization
+        run: python verificadores/ah7604_c15_orientation_lift_normalization.py

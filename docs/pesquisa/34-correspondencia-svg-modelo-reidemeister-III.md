@@ -190,3 +190,14 @@ Verificador: `verificadores/tn_v_008_event_classification.py`.
 **Limite:** o agrupamento global de eventos simultâneos, a compatibilidade do grafo completo de incidência e o levantamento que preserva A>B>C ainda precisam ser certificados. A CI desta etapa deve ser consultada antes de homologar os resultados.
 
 Diário: [AH.7.837 — classificação algébrica dos eventos de segmentos](../diario_de_pesquisa/etapa-583cz3ah7-837-tn-v-008-classificacao-algebrica-eventos-2027-01-01.md).
+
+
+## 34.15. AH.7.838 — agrupamento exato de instantes algébricos simultâneos
+
+A AH.7.838 agrupa raízes de determinantes diferentes quando um fator polinomial comum possui uma raiz isolada contida nos dois intervalos isolantes correspondentes. Assim, a igualdade de instantes é certificada algebricamente; a mera proximidade dos intervalos não é usada como critério.
+
+Verificador: `verificadores/tn_v_008_simultaneous_event_groups.py`.
+
+**Limite:** os grupos identificam simultaneidade de zeros de determinantes, não necessariamente incidência geométrica efetiva nos segmentos finitos. A classificação geométrica conjunta, a ordem de alturas e a isotopia ambiente continuam em aberto. Homologação depende da CI AH.838.
+
+Diário: [AH.7.838 — agrupamento exato de instantes algébricos simultâneos](../diario_de_pesquisa/etapa-583cz3ah7-838-tn-v-008-agrupamento-eventos-simultaneos-2027-01-01.md).

@@ -102,3 +102,8 @@ Rascunho de leitura das seções 30.27–30.104: [síntese de Cartan–Leray e c
 ### Capítulo 30 — extensões centrais e estabilizadores
 
 Rascunho de leitura das seções 30.105–30.134: [síntese de extensões centrais e estabilizadores](capitulo-30-sintese-extensoes-centrais-estabilizadores-rascunho.md). Inclui as correções da base saturada de M3, a conjugação integral M2–M3 e a classificação de extensões centrais por (C_2) com ação trivial, sem extrapolar para núcleos gerais.
+
+
+### Capítulo 30 — pareamentos, Bockstein e modelo geométrico finito
+
+Rascunho das seções 30.135–30.175: [síntese de pareamentos, Bockstein e modelo finito](capitulo-30-sintese-pareamentos-bockstein-modelo-finito-rascunho.md). Mantém o estado pendente das CI AH.571–577 e o caráter finito, ainda sem completude CW, das AH.578–608.

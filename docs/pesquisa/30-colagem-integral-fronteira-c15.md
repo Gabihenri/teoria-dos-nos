@@ -2366,3 +2366,24 @@ permanecem por determinar.
 
 Verificador: `verificadores/ah7744_c15_characteristic_center_automorphisms.py`.
 Diário: `diario_de_pesquisa/etapa-583cz3ah7-744-c15-centro-caracteristico-automorfismos-2027-01-01.md`.
+
+
+### 30.251 — AH.7.746-C15: forma de comutadores do normalizador
+
+Para \(V=N_v/Z(N_v)\cong\mathbb F_2^3\) e
+\(T=[N_v,N_v]\cong\mathbb F_2^2\), o comutador define uma forma
+bilinear alternada \(\beta:V\times V\to T\). Em bases adequadas,
+\[
+\beta(e_1,e_3)=c_1,\quad \beta(e_2,e_3)=c_2,\quad
+\beta(e_1,e_2)=0.
+\]
+A forma é sobrejetiva e tem radical zero. Logo detecta o centro
+exatamente no quociente: nenhum vetor não nulo comuta com todos os
+vetores de V. A forma, contudo, não determina os quadrados dos
+levantamentos dos geradores; esses dados de extensão são necessários
+para decidir quais isometrias de \(\beta\) se levantam a
+automorfismos do normalizador. Portanto \(Aut(N_v)\) e \(Out(N_v)\)
+permanecem em aberto.
+
+Verificador: `verificadores/ah7746_c15_normalizer_commutator_pairing.py`.
+Diário: `diario_de_pesquisa/etapa-583cz3ah7-746-c15-forma-comutadores-normalizador-2027-01-01.md`.

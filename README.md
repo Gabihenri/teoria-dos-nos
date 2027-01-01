@@ -714,3 +714,5 @@ Pesquisa C15 — AH.7.744: subgrupo de torção característico no centro dos no
 Pesquisa C15 — AH.7.745: auditoria de consistência das correções dos subgrupos abelianos maximais e quocientes centrais.
 
 Pesquisa C15 — AH.7.746: forma bilinear alternada de comutadores dos normalizadores.
+
+**AH.7.753-C15:** módulo de torções centrais `Hom(V,T) ≅ C₂⁶`; ação da imagem `S₄`/`D₈` e classificação das órbitas. CI dedicada `53125665519` aprovada. A extensão integral completa de `Aut(N_v)` permanece em estudo.

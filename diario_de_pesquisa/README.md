@@ -1365,3 +1365,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [AH.7.557-C15 — recomputação dos estabilizadores com a base saturada de M3](etapa-583cz3ah7-557-c15-recomputacao-estabilizadores-base-saturada-m3-2026-12-31.md) — enumeração atualizada das classes de resíduos.
 
 - [AH.7.558-C15 — covariância dos estabilizadores sob o transporte M2–M3](etapa-583cz3ah7-558-c15-covariancia-estabilizadores-transporte-m2-m3-2026-12-31.md).
+
+- [AH.7.559-C15 — auditoria integrada da cadeia de transporte M2–M3](etapa-583cz3ah7-559-c15-auditoria-integrada-transporte-m2-m3-2026-12-31.md).

@@ -3020,3 +3020,22 @@ a cada C2 de reflexão não cinde.
 
 Diário: `diario_de_pesquisa/etapa-583cz3ah7-777-c15-restricao-cohomologica-c2-c3-2027-01-01.md`.
 CI: pendente.
+
+### 30.283 — AH.7.778-C15: detecção por restrição a subgrupo de índice ímpar
+
+Cada subgrupo de reflexão \(C_2\le S_3\) tem índice 3. Pela
+identidade transferência-restrição,
+\[
+\operatorname{cor}\circ\operatorname{res}
+=3\,\mathrm{id}=\mathrm{id}
+\]
+em cohomologia com coeficientes F2. Portanto a restrição é injetiva,
+e a classe não nula de H²(S3,F2) é detectada em cada C2 de reflexão.
+A restrição a C3 se anula, pois H²(C3,F2)=0.
+
+O resultado fornece um critério local de detecção para esta
+classe 2-primária específica; não se transfere sem hipóteses
+à extensão integral original.
+
+Diário: `diario_de_pesquisa/etapa-583cz3ah7-778-c15-deteccao-restricao-indice-impar-2027-01-01.md`.
+CI: pendente.

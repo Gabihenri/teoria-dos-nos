@@ -1424,3 +1424,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa AH.7.588-C15 — assinaturas de incidência nos extremos — 01/01/2027](etapa-583cz3ah7-588-c15-assinaturas-incidencia-extremos-2027-01-01.md) — auditoria racional de incidência.
 
 - [Etapa AH.7.589-C15 — compatibilidade entre incidência e germes tangentes — 01/01/2027](etapa-583cz3ah7-589-c15-compatibilidade-incidencia-germes-2027-01-01.md) — auditoria local de incidência e direção.
+
+- [Etapa AH.7.590-C15 — alinhamento por translações inteiras — 01/01/2027](etapa-583cz3ah7-590-c15-alinhamento-translacoes-inteiras-2027-01-01.md) — alinhamento racional exato no recobrimento.

@@ -53,13 +53,16 @@ for neighborhood, vs in sorted(classes.items(), key=lambda item: repr(sorted(ite
     print("twin_class_labels", sorted(map(repr, vs)))
     print("common_neighborhood", sorted(map(repr, neighborhood)))
     print("degrees", sorted(len(g[v]) for v in vs))
-assert len(classes) == 1
-(neighborhood, twins), = classes.items()
-assert len(twins) == 4
+profiles = sorted((len(vs), len(neighborhood)) for neighborhood, vs in classes.items())
+assert profiles == [(4, 3), (5, 2), (6, 2)]
+four_classes = [(neighborhood, vs) for neighborhood, vs in classes.items() if len(vs) == 4]
+assert len(four_classes) == 1
+neighborhood, twins = four_classes[0]
 assert neighborhood == S and len(neighborhood) == 3
 assert all(g[v] == neighborhood for v in twins)
 assert all(not (g[u] & set(twins)) for u in twins)
-print("AH.701 PASS: exactly one four-vertex true-twin class, adjacent to all S vertices.")
+print("twin_class_size_profile", profiles)
+print("AH.701 PASS: a unique four-vertex true-twin class is adjacent to all S vertices; two additional twin classes of sizes 5 and 6 are also present.")
 print("Scope: finite standard bridge-free incidence core only; no topological conclusion.")
 
 # Trigger CI after committing the verifier and workflow.

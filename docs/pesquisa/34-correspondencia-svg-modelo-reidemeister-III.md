@@ -80,3 +80,18 @@ A condição de ordem é compatível com uma correspondência PL monótona da fr
 Verificador: `verificadores/tn_v_008_endpoint_interpolation_audit.py`. CI dedicada `53189842166` aprovada; a aprovação cobre os certificados aritméticos, não uma interpolação ainda não construída.
 
 Diário: [AH.7.830 — auditoria formal dos extremos e da interpolação poligonal](../diario_de_pesquisa/etapa-583cz3ah7-830-tn-v-008-auditoria-extremos-interpolacao-poligonal-2027-01-01.md).
+
+
+## 34.8. AH.7.831 — correspondência PL da fronteira marcada
+
+A AH.7.831 verifica que a ordem cíclica dos seis extremos é a mesma nos dois painéis do TN-V-008:
+[
+R_B, R_A, R_C, L_B, L_A, L_C.
+]
+Em dois discos abstratos convexos com esses pontos marcados, constrói-se uma aplicação PL explícita pelo leque de seis triângulos a partir do centro. Os vértices racionais de cada hexágono são enviados aos correspondentes, e a aplicação é afim em cada triângulo. Os seis determinantes são positivos, de modo que as peças colam numa homeomorfia PL orientada dos discos.
+
+Essa construção estabelece a correspondência entre **discos abstratos marcados**. Ainda não identifica esses discos com vizinhanças planas específicas dos extremos reais do SVG, não interpola os fios poligonais e não prova isotopia ambiente relativa à fronteira.
+
+Verificador: `verificadores/tn_v_008_marked_boundary_pl_map.py`.
+
+Diário: [AH.7.831 — correspondência PL explícita da fronteira marcada](../diario_de_pesquisa/etapa-583cz3ah7-831-tn-v-008-correspondencia-pl-fronteira-marcada-2027-01-01.md).

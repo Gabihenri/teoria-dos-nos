@@ -642,3 +642,6 @@ Pesquisa C15: AH.7.722 homologada por CI — subgrafo das arestas máximas é K2
 Pesquisa C15: AH.7.723 homologada por CI — subgrafos maximizadores K2 e P3 têm grupo interno de automorfismos de ordem 2; nove órbitas refinadas.
 
 Pesquisa C15: AH.7.724 homologada por CI — composição das simetrias local e global tem ordens 2, 4 e 6 nas 15 árvores geradoras.
+
+
+Pesquisa C15: AH.7.725 homologada por CI — componentes não triviais dos grafos de adjacência: (10,30) e (23,156), com postos de ciclo 21 e 134; cada componente tem 384 imagens distintas sob as isometrias assinadas do cubo e estabilizador trivial. Resultado combinatório finito, sem conclusão sobre equivalência topológica ou torção de Whitehead.

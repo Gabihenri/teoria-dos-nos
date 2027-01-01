@@ -109,3 +109,9 @@ A próxima etapa deve explorar uma pergunta matemática distinta e não apenas r
 
 
 - [AH.7.678-C15 — Estrutura de cliques maximais dos grafos de adjacência](../../diario_de_pesquisa/etapa-583cz3ah7-678-c15-estrutura-cliques-2027-01-01.md) — CI aprovada; distinção combinatória finita, sem conclusão topológica.
+
+
+## Atualização AH.7.679-C15 — número cromático exato
+
+- [AH.7.679-C15 — número cromático exato dos grafos de adjacência](../diario_de_pesquisa/etapa-583cz3ah7-679-c15-numero-cromatico-exato-2027-01-01.md) — `χ(G_t)=5` e `χ(G_s)=7`; os limites por clique e coloração coincidem, com CI aprovada.
+- [Capítulo 30, seção 30.185](30-colagem-integral-fronteira-c15.md) — resultado e limites de interpretação.

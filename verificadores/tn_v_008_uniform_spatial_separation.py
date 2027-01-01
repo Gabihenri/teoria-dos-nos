@@ -4,6 +4,7 @@ from pathlib import Path
 import importlib.util
 import runpy
 import sympy as sp
+from fractions import Fraction as Q
 
 ROOT=Path(__file__).resolve().parents[1]
 SPATIAL=ROOT/"verificadores"/"tn_v_008_spatial_lift_embedding.py"
@@ -16,7 +17,7 @@ def main():
     print("PREREQUISITE AH.858 — embedded PL family and same-strand event audit")
     runpy.run_path(str(SPATIAL),run_name="__main__")
     states=inc.inv.states_on_common_disk()
-    model=tuple((inc.previous.Q(x),inc.previous.Q(y)) for x,y in transport.MODEL)
+    model=tuple((Q(x),Q(y)) for x,y in transport.MODEL)
     z={"A":sp.Rational(2),"B":sp.Rational(1),"C":sp.Rational(0)}
     endpoints=0; vertex_count=0
     xs=[];ys=[]

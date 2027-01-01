@@ -10,7 +10,7 @@ Legenda: **Existe** = material localizado; **Parcial** = há base, mas não est�
 | Tipo de livro e público | Parcial | Proposta classifica como monografia acadêmica com exposição didática; validar público e nível. |
 | Resumo e descrição curta | Parcial | Rascunho em inglês criado; ajustar ao formulário vigente da editora. |
 | 3–5 unique selling points | Parcial | Rascunho criado; conferir limite de caracteres do formulário Springer. |
-| Sumário detalhado e sinopse por capítulo | Parcial | Matriz 1–43 criada; capítulos 33–43 são planejamento, não conteúdo existente. |
+| Sumário detalhado e sinopse por capítulo | Parcial | Matriz 1–43 criada; capítulos 33–34 têm fontes técnicas, ainda não editoriais; capítulos 35–43 são planejamento sem arquivos. |
 | Concorrência/obras comparáveis | Parcial | Lista inicial de cinco obras; ampliar e verificar edição, preço/disponibilidade, séries e títulos recentes. |
 | Biografia do autor e CV | Falta / Decisão | Nome do autor conhecido; formação, cargos acadêmicos, publicações, CV e bio final não foram fornecidos neste dossiê. |
 | ORCID | Falta / Decisão | Confirmar se existe e informar o identificador. |
@@ -18,7 +18,7 @@ Legenda: **Existe** = material localizado; **Parcial** = há base, mas não est�
 | Extensão, páginas e palavras | Falta | Medir após seleção e reescrita dos capítulos; não estimar sem manuscrito consolidado. |
 | Cronograma e data de entrega | Falta / Decisão | Definir depois de avaliar volume de revisão e tradução. |
 | Série editorial preferida | Editora / Decisão | Consultar editor sobre selo/coleção apropriados. |
-| Capítulos-amostra | Parcial | Candidatos: 3, 5, 14, 19 e 20; ainda não são amostras finais em inglês. |
+| Capítulos-amostra | Parcial | Primeira amostra recomendada: capítulos 4 e 5, após revisão matemática, bibliográfica, visual e tradução; nenhum está liberado ainda. |
 | Submissão exclusiva | Decisão | A proposta Springer deve ser considerada primeiro; não submeter simultaneamente à AMS sem liberação/anuência da primeira editora. |
 
 A Springer Nature informa que a proposta deve incluir descrição, público, nomes de autores e prazo esperado; seu formulário inclui título, tipo, extensão, sumário detalhado, descrição, palavras-chave, unique selling points, concorrentes, biografia/CV e material de apoio. O formulário pede que se informe se a proposta foi submetida a outra editora e solicita consideração exclusiva. Fontes: [Getting Started](https://www.springernature.com/gp/authors/publish-a-book/getting-started), [Book Proposal Form](https://media.springer.com/full/springer-instructions-for-authors-assets/pdf/SN_BPF_EN.pdf).
@@ -29,9 +29,9 @@ A página oficial da [AMS | MAA Press](https://maa.org/maa-press/) informa que p
 
 | Item | Estado | Ação |
 |---|---|---|
-| Capítulos 1–32 | Existe, como Markdown | Revisar matematicamente, reescrever em inglês e padronizar; não presumir que estejam prontos. |
-| Capítulos 33–43 | Falta | Escrever conforme a matriz aprovada; não são capítulos existentes. |
-| Ordem e numeração | Parcial | Há documentos 01–32; decidir o papel do capítulo 2 e a condensação do capítulo 30. |
+| Capítulos 1–34 | Existem como Markdown | Revisar matematicamente, reescrever em inglês e padronizar; os capítulos 33–34 são fontes técnicas em desenvolvimento, não capítulos prontos. |
+| Capítulos 33–34 | Parcial | Fontes técnicas existentes; adaptar à arquitetura editorial, completar correspondência TN-V-008 e obter revisão externa. |\n| Capítulos 35–43 | Falta | Escrever conforme a matriz aprovada; ainda não existem arquivos-fonte. |
+| Ordem e numeração | Parcial | Há documentos 01–34; decidir o papel do capítulo 2 e a condensação do capítulo 30. |
 | Resumo de cada capítulo | Falta | Preparar abstract de até 200 palavras para a versão Springer, que os recomenda fortemente. |
 | Título, sumário e front matter | Falta | Preparar title page, contents, lista de figuras/tabelas e dados de autor. |
 | Prefácio, agradecimentos e apresentação | Falta / Decisão | Itens opcionais; decidir após revisão editorial. |

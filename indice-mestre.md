@@ -396,3 +396,5 @@
 - **AH.7.688-C15 — Perfil de graus e interface do separador:** homologada; identidade (d_G=d_L+d_S+1) verificada vértice a vértice. No transportado, graus [7,8,8], incidências [6,6,6] e separador com uma aresta; no padrão, graus [13,15,19], incidências [10,12,16] e separador triangular. CI 53101150870 aprovada. [Registro](diario_de_pesquisa/etapa-583cz3ah7-688-c15-perfil-interface-separador-2027-01-01.md).
 
 - **AH.7.689-C15 — Incidência rotulada do separador:** homologada; listas exatas de vizinhos na componente maior verificadas. Incidências [6,6,6] no transportado e [10,12,16] no padrão. CI 53101959265 aprovada. [Registro](diario_de_pesquisa/etapa-583cz3ah7-689-c15-incidencia-rotulada-separador-2027-01-01.md).
+
+- **AH.7.690-C15 — Sobreposição par a par das vizinhanças:** homologada; os três conjuntos de vizinhos do separador coincidem no transportado (interseções 6,6,6); no padrão, interseções 4,10,9 e união global de 19 vértices. CI 53102843821 aprovada. [Registro](diario_de_pesquisa/etapa-583cz3ah7-690-c15-sobreposicao-vizinhancas-separador-2027-01-01.md).

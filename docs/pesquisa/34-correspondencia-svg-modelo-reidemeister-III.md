@@ -269,3 +269,12 @@ A CI AH.842 (`53193236660`) ainda estava em execução na última consulta. A AH
 A CI AH.842 (`53193236660`) examinou 394 pares de segmentos e 214 registros de raízes, agrupados em 214 grupos par-tempo. Foram classificados 0 eventos como interseção própria, 0 como contato de extremo e 214 como eventos apenas de reta-suporte. Nenhum par apresentou polinômio de orientação identicamente nulo. A AH.843 (`53193372882`) foi concluída com sucesso e encontrou zero pares persistentemente colineares, zero células projetadas e zero casos de projeção degenerada. Assim, a análise por projeção funciona como ramo de contingência vazio para os dados atuais.
 
 **Limite:** os resultados são relativos à candidata PL e ao inventário de segmentos construído. Eles não certificam uma isotopia ambiente, não demonstram o levantamento contínuo da ordem de alturas e não substituem uma prova geométrica global.
+
+
+## 34.22. AH.844 — síntese reproduzível dos certificados de eventos
+
+A AH.844 executa novamente os verificadores AH.841, AH.836 e AH.843 e exige concordância de invariantes: 214 registros de raízes sem interseção dos segmentos finitos; 217 amostras racionais, todas com um cruzamento próprio por par; zero pares persistentemente colineares e zero análises de projeção. A etapa detecta divergências de execução entre os certificados existentes.
+
+**Escopo:** esta síntese não constitui prova independente de exaustividade da lista de eventos, não substitui a análise dos instantes algébricos e não demonstra isotopia planar relativa à fronteira. O levantamento espacial que preserva A>B>C permanece uma obrigação separada. A AH.844 só será homologada após CI própria concluída com sucesso.
+
+Verificador: `verificadores/tn_v_008_event_synthesis_audit.py`. Diário: [AH.7.844](../diario_de_pesquisa/etapa-583cz3ah7-844-tn-v-008-sintese-certificados-eventos-2027-01-01.md).

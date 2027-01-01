@@ -1,7 +1,7 @@
 # AH.7.626-C15 — reconstrução dos germes locais no quociente finito
 
 **Data:** 01/01/2027  
-**Estado:** implementação registrada; CI pendente.
+**Estado:** homologada computacionalmente após CI 53073970138 (success), no escopo finito declarado.
 
 ## Questão
 

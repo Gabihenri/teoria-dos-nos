@@ -425,3 +425,6 @@
 
 
 - **AH.7.700-C15 — Complemento da união de folhas:** homologada; quatro vértices restantes no lado L, todos de grau 3 e com vizinhança {S0,S1,S2}. CI 53107865091 aprovada. [Registro](diario_de_pesquisa/etapa-583cz3ah7-700-c15-complemento-uniao-folhas-2027-01-01.md).
+
+
+- **AH.7.701-C15 — Classes de gêmeos verdadeiros:** homologada; três classes no lado L, de tamanhos 4, 5 e 6, com vizinhanças {S0,S1,S2}, {S1,S2} e {S0,S2}. CI 53108840111 aprovada. [Registro](diario_de_pesquisa/etapa-583cz3ah7-701-c15-classes-gemeos-verdadeiros-2027-01-01.md).

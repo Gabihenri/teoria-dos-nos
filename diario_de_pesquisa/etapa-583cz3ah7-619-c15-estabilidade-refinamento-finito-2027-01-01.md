@@ -1,7 +1,7 @@
 # AH.7.619-C15 — estabilidade monotônica sob refinamento finito
 
 **Data:** 01/01/2027  
-**Estado:** implementação registrada; CI pendente.
+**Estado:** homologada após correção, CI 53073609863 (success). A propriedade certificada é não-divisão das componentes antigas; novas componentes disjuntas podem surgir.
 
 ## Objetivo
 

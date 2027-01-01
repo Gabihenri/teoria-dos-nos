@@ -537,3 +537,7 @@ A CI [53101959265](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/5310
 ## Atualização editorial — AH.7.690-C15 (01/01/2027)
 
 A CI [53102843821](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/53102843821) certificou a sobreposição das vizinhanças: no grafo transportado, os três conjuntos de seis vizinhos são idênticos; no padrão, as interseções são 4, 10 e 9, com união de 19 vértices. Resultado combinatório, sem inferência topológica. Consulte o [registro AH.7.690-C15](diario_de_pesquisa/etapa-583cz3ah7-690-c15-sobreposicao-vizinhancas-separador-2027-01-01.md) e a [seção 30.196](docs/pesquisa/30-colagem-integral-fronteira-c15.md).
+
+## Atualização editorial — AH.7.691-C15 (01/01/2027)
+
+A CI [53103177338](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/53103177338) certificou os perfis de multiplicidade [0,0,0,6] no grafo transportado e [0,4,11,4] no padrão, considerando quantos vértices do separador alcançam cada vértice da componente maior. A interseção tripla tem tamanhos 6 e 4. Resultado estritamente combinatório. Consulte o [registro AH.7.691-C15](diario_de_pesquisa/etapa-583cz3ah7-691-c15-multiplicidade-incidencia-separador-2027-01-01.md) e a [seção 30.197](docs/pesquisa/30-colagem-integral-fronteira-c15.md).

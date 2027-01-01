@@ -271,3 +271,14 @@ A AH.881 não altera o modelo normal-form nem afirma uma identificação ponto a
 **Distinção:** a isotopia da candidata PL derivada do SVG está agora certificada em seu escopo. A isotopia explícita da forma normal do Capítulo 33 continua sendo uma construção separada. A equivalência ponto a ponto entre as duas realizações, e a fixação de toda a fronteira do disco de projeção, não foram demonstradas.
 
 Verificador: `verificadores/tn_v_008_uniform_spatial_separation.py`. Diário: [AH.7.881](../diario_de_pesquisa/etapa-583cz3ah7-881-tn-v-008-separacao-espacial-uniforme-2027-01-01.md).
+
+
+## 33.25. AH.882 — identificação ambiente dos diagramas extremos do SVG
+
+A AH.882 fornece uma ponte que não exige um mapa planar comum para os três fios. Um mapa PL preservador de orientação leva o disco retangular que contém os representantes PL extremos da forma normal ao disco comum de AH.833, preservando exatamente os seis extremos marcados. A CI `53216484984` verifica os 18 triângulos de leque, as razões de determinantes positivas, os cruzamentos algébricos e a correspondência dos extremos.
+
+Depois do transporte, cada arco do painel SVG e o arco-alvo correspondente são arcos PL próprios do mesmo disco, com os mesmos extremos. O teorema PL de isotopia de arcos no disco fornece, para cada fio, uma isotopia fixa na fronteira. Como os fios são levantados em três níveis distintos, as isotopias podem ser estendidas em faixas verticais disjuntas e combinadas numa isotopia ambiente do tangle que fixa a fronteira do cilindro e os seis extremos. A transformação varia com a altura, razão pela qual não contradiz a obstrução planar AH.861.
+
+**Escopo:** a identificação é por isotopia ambiente, não por igualdade nem conjugação ponto a ponto das parametrizações. O alvo é o representante PL dos dados extremos da forma normal usado em AH.871; a relação com a curva analítica corrigida de AH.867 é uma equivalência de arcos, não uma identificação geométrica literal.
+
+Verificador: `verificadores/tn_v_008_normal_form_endpoint_bridge.py`. Diário: [AH.7.882](../diario_de_pesquisa/etapa-583cz3ah7-882-ponte-pl-alturas-separadas-forma-normal-2027-01-01.md).

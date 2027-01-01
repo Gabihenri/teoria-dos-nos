@@ -754,4 +754,4 @@ Nos casos não triviais, a ação em C₀/Γ(2) tem núcleo V₄ e imagem S₃, 
 - AH.7.788-C15: gerador explícito do núcleo amalgamado w=(ba)³, CI `53132176981` aprovada.
 - AH.7.734-C15: CI `53132800493` aprovada após falha inicial `53123518903`.
 - AH.7.760-C15: redução estrutural sem CI própria; não homologada por CI.
-- AH.7.789-C15: CI 53133756424 aprovada; levantamentos finitos e auditoria de twists H; não confundir com a extensão integral.
+- AH.7.789-C15: CI 53134544210 aprovada; levantamentos integrais nos modelos auxiliares e variação amostral por C0; não confundir com a colagem original C15.

@@ -1,0 +1,22 @@
+name: AH.7.697-C15 classify standard minimum vertex cuts
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'verificadores/ah7697_c15_classify_minimum_vertex_cuts.py'
+      - 'verificadores/ah7676_c15_independent_cramer_adjacency_audit.py'
+      - 'verificadores/ah7658_c15_geometric_hyperplane_dedup_audit.py'
+      - '.github/workflows/ah7697-c15-classify-minimum-vertex-cuts.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Classify minimum vertex cuts
+        run: python verificadores/ah7697_c15_classify_minimum_vertex_cuts.py

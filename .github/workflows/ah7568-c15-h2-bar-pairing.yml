@@ -21,5 +21,14 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.x'
+      - name: Install exact lattice arithmetic dependency
+        run: python -m pip install sympy
+      - name: Verify corrected integral cup projection and norm image
+        run: python verificadores/ah7471_c15_cup_h1_h1.py
+      - name: Verify integral cup map and mod-2 reduction
+        run: |
+          python verificadores/ah7474_c15_cup_map_structure.py
+          python verificadores/ah7502_c15_complete_h1_cup_map.py
+          python verificadores/ah7511_c15_reduce_integral_cup_mod2.py
       - name: Verify H2 extension cocycles against global bar cycles
         run: python verificadores/ah7568_c15_h2_bar_pairing.py

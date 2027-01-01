@@ -1,7 +1,7 @@
 # AH.7.780-C15 — subgrupos de Sylow 2 e limites da restrição integral
 
 **Data:** 2027-01-01  
-**Estado:** verificador criado; CI pendente.
+**Estado:** homologada por CI dedicada (run `53130649026`; job `verify`, etapa `Verify Sylow-2 restriction framework`, sucesso).
 
 A extensão integral relevante tem forma
 \[

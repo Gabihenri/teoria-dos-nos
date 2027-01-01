@@ -595,7 +595,7 @@ O perfil abstrato coincide, mas a correspondência marcada ainda precisa ser dem
 
 ## 34.48. Reconciliação de estado — AH.848–879 (01/01/2027)
 
-Esta seção substitui qualquer leitura de que o estado do TN-V-008 esteja completo ou homologado como uma equivalência geométrica global. Ela consolida os certificados e suas limitações até AH.879.
+Esta seção substitui qualquer leitura de que o estado do TN-V-008 esteja completo ou homologado como uma equivalência geométrica global. Ela consolida os certificados e suas limitações até AH.882.
 
 ### Auditorias de simplicidade e cruzamentos
 
@@ -605,7 +605,7 @@ AH.848–853 foram homologadas no escopo de alinhamento dos extremos e de ausên
 
 ### Candidata espacial e correspondência com a forma normal
 
-AH.858 certifica uma família de embeddings e isotopia ambiente relativa aos seis extremos para uma candidata PL espacial específica. Essa candidata não foi identificada com o SVG TN-V-008. AH.859–870 comparam a ordem dos eventos, sinais, alturas e sistemas locais de rotação com a forma normal, mas não constroem conjugação ambiente ponto a ponto entre o SVG e essa família. AH.871 fornece equivalências PL individuais dos arcos; elas não se combinam automaticamente em um único homeomorfismo do disco ou da 3-bola.
+AH.858 certifica a candidata PL obtida ao transportar os dois painéis SVG ao disco comum e interpolar os vértices correspondentes; AH.881 explicita sua separação espacial uniforme e a extensão ambiente relativa aos seis extremos. AH.859–870 comparam ordem dos eventos, sinais, alturas e sistemas locais de rotação com a forma normal. AH.871–882 refinam a ponte: AH.882 constrói um homeomorfismo PL comum entre o disco retangular da forma normal e o disco comum, e usa isotopias de arcos independentes em faixas de altura disjuntas para identificar cada painel SVG com o representante PL extremo correspondente. Não se afirma uma única aplicação planar que transporte simultaneamente os três fios.
 
 AH.873–875 construíram mapas PL de discos marcados e transições de cartas usando os seis extremos. A AH.876 demonstrou que o leque de seis extremos não transporta os traços completos: no After há partes dos fios fora do domínio hexagonal. **Esse resultado refuta apenas a ponte específica de seis extremos; não prova a inexistência de outro homeomorfismo de discos ou triangulação comum.** AH.877 construiu envoltórias convexas que cobrem os traços completos. AH.878 extraiu os grafos planares: 15 vértices, 15 arestas, sequência de graus (1^6,2^6,4^3) em cada painel.
 
@@ -623,7 +623,7 @@ A ordem dos dois cruzamentos inverte-se em todos os três fios; por isso, as nov
 
 ### Limite epistemológico atual
 
-Até AH.880, **não foi construída uma correspondência PL global entre os traços completos do TN-V-008 e a forma normal, nem uma isotopia relativa à fronteira para o próprio TN-V-008**. AH.858 refere-se a outra candidata PL ainda não identificada com o SVG; AH.879 não é uma obstrução a isotopia ambiente 3D. Os capítulos 33 e 34 permanecem documentos técnicos parciais, não liberados para submissão e dependentes de revisão matemática externa.
+Até AH.882, há uma isotopia ambiente da candidata PL derivada do SVG, relativa aos seis extremos (AH.858/AH.881), e uma identificação ambiente, relativa à fronteira do cilindro, de cada painel extremo com o representante PL correspondente da forma normal (AH.882). Não há um único homeomorfismo planar comum aos três fios nem uma conjugação ponto a ponto das parametrizações. A obstrução AH.861 permanece válida. Os capítulos 33 e 34 continuam documentos técnicos parciais, não liberados para submissão e dependentes de revisão matemática externa.
 
 
 ### AH.7.880 — obstrução não marcada com seis extremos fixos
@@ -638,3 +638,14 @@ Esse resultado fortalece a obstrução da AH.879: a ausência de isomorfismo nã
 A CI `53215873163` reexecuta AH.858 e seus pré-requisitos algébricos. O certificado confirma seis extremos fixos, 38 trajetórias de vértices PL correspondentes e contenção de toda a família no quadrado `[-100,100]^2`. No levantamento espacial, os níveis constantes são `z_A=2`, `z_B=1`, `z_C=0`, de modo que a distância entre fios distintos é uniformemente pelo menos 1. A AH.858 já verifica segmentos adjacentes; AH.851/AH.853 classificam os eventos e as células para segmentos não adjacentes do mesmo fio. Logo, cada instante é uma união de três intervalos PL embutidos, e a família é uma isotopia do tangle relativa aos seis extremos. Pelo teorema PL de extensão de isotopias, ela se estende a uma isotopia ambiente de `R^3` que fixa os seis extremos.
 
 **Limite:** a conclusão é relativa aos seis extremos, não à fronteira inteira do disco de projeção. Não se construiu uma conjugação ponto a ponto com a forma normal analítica do Capítulo 33, nem se classificou completamente o filme de projeção intermediário. Verificador: `verificadores/tn_v_008_uniform_spatial_separation.py`; diário: [AH.7.881](../diario_de_pesquisa/etapa-583cz3ah7-881-tn-v-008-separacao-espacial-uniforme-2027-01-01.md).
+
+
+## AH.7.882 — ponte PL para os diagramas extremos da forma normal
+
+A CI `53216484984` (success) constrói um mapa PL comum entre o disco retangular da forma normal, com 18 vértices de fronteira (incluindo subdivisões colineares), e o disco comum de AH.833, também com 18 vértices. Os 18 triângulos de leque são não degenerados e todas as razões de determinantes são positivas; os seis extremos marcados são correspondidos exatamente.
+
+Para Before (`t=+1/4`) e After (`t=-1/4`), os arcos-alvo PL têm os três cruzamentos algébricos exatos, um por par AB, AC e BC, e a ordem de cruzamentos coincide com a dos traços SVG. Após o transporte pelo mapa de disco, cada arco-alvo e o arco SVG correspondente são arcos PL próprios no mesmo disco, com os mesmos extremos. A simplicidade dos arcos SVG é sustentada pela reexecução AH.858/AH.851/AH.853; os arcos-alvo são gráficos PL com coordenada x crescente.
+
+Pelo teorema PL de isotopia de arcos no disco, cada par de arcos correspondentes pode ser relacionado por uma isotopia do disco fixa na fronteira. Como os três fios estão em níveis espaciais distintos, essas isotopias podem ser estendidas em faixas de altura disjuntas e compostas. Isso fornece uma isotopia ambiente do tangle relativa à fronteira do cilindro e aos seis extremos marcados. A construção depende da altura e, portanto, não fornece um único homeomorfismo planar simultâneo; a obstrução AH.861 não é contradita.
+
+**Limite:** o resultado identifica cada painel com o representante PL extremo da forma normal, não por conjugação ponto a ponto, mas por isotopia ambiente. A forma normal analítica corrigida de AH.867 permanece separada geometricamente; a ponte é de equivalência dos arcos. Verificador: `verificadores/tn_v_008_normal_form_endpoint_bridge.py`; diário: [AH.7.882](../diario_de_pesquisa/etapa-583cz3ah7-882-ponte-pl-alturas-separadas-forma-normal-2027-01-01.md).

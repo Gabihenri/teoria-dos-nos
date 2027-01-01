@@ -3122,7 +3122,7 @@ compatibilidade em V4 não basta: as relações adicionais de S4
 são uma obstrução independente a verificar.
 
 Diário: `diario_de_pesquisa/etapa-583cz3ah7-784-c15-preimagens-amalgam-colagem-local-2027-01-01.md`.
-CI: pendente.
+CI: run `53131677995` concluído com sucesso (job `verify`, etapa `Verify cyclic amalgam kernel`).
 
 ### 30.290 — AH.7.785-C15: núcleo cíclico do amalgamado D8 *_V4 D8
 

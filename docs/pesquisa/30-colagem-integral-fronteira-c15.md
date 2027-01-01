@@ -2742,3 +2742,16 @@ permanece não decidida.
 Verificador: `verificadores/ah7761_c15_residual_kernel_mod2_quotient.py`.
 Diário: `diario_de_pesquisa/etapa-583cz3ah7-761-c15-quociente-residual-mod2-2027-01-01.md`.
 CI: pendente.
+
+### 30.267 — AH.7.762-C15: ação por conjugação no quociente residual
+
+Para \(\dim W=1\), o quociente residual é \(C_0/\Gamma(2)\cong C_2^3\).
+A etapa calcula a conjugação induzida pelos levantamentos centrais
+admissíveis, verifica que a ação no quociente independe da escolha do
+levantamento e que preserva o conjunto de oito elementos. Para
+\(\dim W=2\), o quociente residual é trivial. Isso não determina
+a ação sobre \(\Gamma(2)\), nem decide a extensão integral.
+
+Verificador: `verificadores/ah7762_c15_residue_conjugation_action.py`.
+Diário: `diario_de_pesquisa/etapa-583cz3ah7-762-c15-acao-conjugacao-quociente-residual-2027-01-01.md`.
+CI: pendente.

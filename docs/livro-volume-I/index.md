@@ -73,3 +73,4 @@ A pesquisa AH permanece em frente científica independente. Em particular, a ide
 
 - [Capítulo 33 — Modelo espacial explícito para Reidemeister III](../pesquisa/33-modelo-espacial-explicito-reidemeister-III.md) — isotopia ambiente explícita no modelo normal-form; correspondência exata com o SVG continua pendente.
 - [Etapa editorial 014 — modelo espacial explícito de Reidemeister III](../../diario_de_pesquisa/etapa-editorial-livro-volume-I-014-modelo-espacial-explicito-reidemeister-III-2027-01-01.md)
+- [Etapa editorial 015 — Reidemeister III com suporte compacto e fronteira fixa](../../diario_de_pesquisa/etapa-editorial-livro-volume-I-015-reidemeister-III-suporte-compacto-fronteira-fixa-2027-01-01.md)

@@ -1,0 +1,17 @@
+name: AH.7.749-C15 commutator pairing isometry group
+on:
+  push:
+    paths:
+      - 'verificadores/ah7749_c15_pairing_isometry_group.py'
+      - '.github/workflows/ah7749-c15-pairing-isometry-group.yml'
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Verify pairing isometry group
+        run: python verificadores/ah7749_c15_pairing_isometry_group.py

@@ -206,3 +206,14 @@ A aplicação entre intervalos é linear em cada um dos três subintervalos. CI 
 A AH.872 mostra que os seis extremos mantêm seus rótulos e pareamentos, mas não coincidem literalmente em coordenadas entre a carta do SVG transportado e a carta normalizada da forma normal corrigida. No SVG transportado, os extremos são A: ((-50,87)\to(17,-98)), B: ((-77,64)\to(100,0)), C: ((-17,98)\to(-77,-64)). Na forma normal, são A: ((-1/2,0)\to(1/2,0)), B: ((-1/2,-1/2)\to(1/2,1/2)), C: ((-1/2,1/2)\to(1/2,-1/2)).
 
 CI AH.872 (`53200945349`): **success**. A conclusão é que não se pode usar a identidade da carta coordenada como mapa de fronteira. A diferença não constitui obstrução topológica: um mapa de fronteira marcado explícito pode levar um conjunto de seis pontos ao outro. A AH.831 construiu um mapa PL entre discos abstratos marcados, mas sua compatibilidade com a parametrização completa dos fios e com uma extensão 3D comum ainda está por provar.
+
+
+## 33.18. AH.873 — mapa PL da fronteira com os extremos reais
+
+A AH.873 substitui o hexágono abstrato da AH.831 pelo hexágono formado pelos seis extremos efetivamente extraídos do SVG. Na ordem (R_B,R_A,R_C,L_B,L_A,L_C), constrói-se um leque a partir do centroide. O alvo é o hexágono normalizado da forma normal corrigida, na mesma ordem de rótulos.
+
+A primeira execução detectou um detalhe geométrico real: no painel Before, três extremos consecutivos são colineares. A fronteira é fracamente convexa, não estritamente convexa. O verificador foi ajustado para aceitar giro zero, mas proíbe qualquer giro de sinal oposto e exige que cada triângulo do leque tenha área orientada estritamente não nula. CI AH.873 (`53201235076`): **success**. Todos os doze triângulos (seis em cada painel) são não degenerados e as razões dos determinantes afins são positivas.
+
+Assim, há um homeomorfismo PL dos discos que leva cada extremo real ao extremo normalizado correspondente e preserva orientação.
+
+**Limite:** o mapa de discos ainda não foi provado compatível com o traçado completo dos três fios, nem estendido a uma aplicação ambiente tridimensional comum.

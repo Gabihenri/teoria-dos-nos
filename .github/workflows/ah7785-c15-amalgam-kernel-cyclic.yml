@@ -1,0 +1,18 @@
+name: AH.7.785-C15 cyclic amalgam kernel
+on:
+  push:
+    paths:
+      - 'verificadores/ah7785_c15_amalgam_kernel_infinite_cyclic.py'
+      - 'diario_de_pesquisa/etapa-583cz3ah7-785-c15-nucleo-amalgamado-ciclico-2027-01-01.md'
+      - '.github/workflows/ah7785-c15-amalgam-kernel-cyclic.yml'
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Verify cyclic amalgam kernel
+        run: python verificadores/ah7785_c15_amalgam_kernel_infinite_cyclic.py

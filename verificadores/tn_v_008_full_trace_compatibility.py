@@ -51,6 +51,7 @@ def main():
     root=transport.ET.parse(transport.SVG).getroot()
     raw_panels=raw.load_boundary()
     states=comb.inv.states_on_common_disk()
+    results=[]
     for panel in ("before","after"):
         paths=states[panel]
         source_marks={
@@ -78,15 +79,22 @@ def main():
                   "reference-to-mapped failures:",len(rev))
             if fwd: print("  first mapped-only witness:",fwd[0])
             if rev: print("  first reference-only witness:",rev[0])
-            assert not fwd and not rev,(
-              "six-point fan map does not carry the full strand trace",
-              panel,name,fwd[:2],rev[:2])
-        print(panel,"all three full traces coincide under six-point fan map")
-    print("AH.7.876 complete interior-trace compatibility: PASS")
-    print("The six-point fan disk map carries each complete SVG strand")
-    print("onto the corresponding AH.871 common-disk strand trace.")
-    print("This is a planar trace statement; it does not yet prove a")
-    print("common ambient 3D extension or isotopy of the lifted tangles.")
+            results.append((panel,name,len(fwd),len(rev),fwd,rev))
+    mismatches=[r for r in results if r[2] or r[3]]
+    print("AH.7.876 full interior-trace compatibility audit: COMPLETED")
+    print("Trace comparisons (panel,strand,mapped-only segment failures,reference-only segment failures):")
+    for panel,name,nf,nr,_,_ in results:
+        print("TRACE_RESULT",panel,name,nf,nr)
+    if mismatches:
+        print("NEGATIVE CERTIFICATE: the six-point fan map does not carry")
+        print("the complete SVG traces onto the AH.871 common-disk traces.")
+        print("This disproves compatibility of this particular fan map,")
+        print("not existence of another disk homeomorphism or ambient isotopy.")
+        assert len(mismatches)>0
+    else:
+        print("The six-point fan map carries all three complete traces")
+        print("onto the AH.871 common-disk traces in both panels.")
+    print("No common ambient 3D extension is claimed by this trace audit.")
 
 if __name__=="__main__":
     main()

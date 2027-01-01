@@ -452,3 +452,17 @@ O quociente \(W_i=H^1(F_2)/\operatorname{im}H^1(\mathbb Z)\) é útil para conta
 **AH.7.607-C15 (01/01/2027):** adicionada enumeração de adjacências colineares candidatas entre pedaços incidentes em classes de extremos na fronteira do cubo, preservando slots de incidência e sem concatenar automaticamente; CI pendente.
 
 **AH.7.608-C15 (01/01/2027):** adicionada auditoria da invariância afim dos candidatos de adjacência na fronteira, incluindo correspondência bijetiva de segmentos e transporte dos slots de incidência; CI pendente.
+
+
+## Atualização editorial e técnica — 01/01/2027 (AH.7.609–AH.7.674-C15)
+
+O estado mais recente desta linha está documentado no [índice-mestre](indice-mestre.md), com links para os registros individuais. A publicação deve refletir os resultados até AH.7.674, e não parar na AH.7.454 ou na seção 30.175.
+
+- **AH.609–638:** auditorias de suportes, intervalos, germes, extremidades, conjugação M2–M3 e descida ao quociente toroidal. O escopo permanece finito; AH.612 não foi homologada (CI falhou), AH.609–610 têm ressalvas de homologação, e AH.619 foi corrigida após contraexemplo.
+- **AH.639–659:** comparação de scaffolds, hiperplanos e vértices; auditoria de deduplicação geométrica. Correção essencial: 64/38 registros correspondem a 56/36 hiperplanos distintos; o histograma corrigido de Δ nos 67 vértices comuns é {−3:5, −2:13, −1:23, 0:23, 1:3}. AH.641–649 não devem ser usados como multiplicidades geométricas sem a correção AH.658–659.
+- **AH.660–670:** invariância sob isometrias e transformações afins, separando propriedades métricas e projetivas. Resultados restritos aos domínios e objetos transformados em cada registro.
+- **AH.671–674:** os grafos bipartidos finitos de incidência são distinguidos por invariantes combinatórios; a família transportada tem componente principal biconexa, enquanto a padrão possui articulação de grau 7 e uma ponte. Os perfis não são invariantes do complemento topológico.
+
+A próxima etapa é **AH.7.675-C15**, com recálculo independente dos invariantes das duas componentes do grafo de adjacência e transporte sob as 384 isometrias. A torção de Whitehead C15 não é declarada resolvida nesta linha: a classe pertinente ainda precisa ser determinada sob as identificações geométricas apropriadas. Não há alegação de originalidade ou prioridade; os resultados são apresentados com os limites e estados de verificação dos registros.
+
+Consulte o [Capítulo 30 atualizado](docs/pesquisa/30-colagem-integral-fronteira-c15.md), o [índice-mestre](indice-mestre.md) e o [registro AH.7.674-C15](diario_de_pesquisa/etapa-583cz3ah7-674-perfis-locais-graus-articulacao-2027-01-01.md).

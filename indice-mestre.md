@@ -279,7 +279,7 @@
 
 - [Etapa AH.7.572-C15 — cociclos integrais de Bockstein em grau três — 01/01/2027](diario_de_pesquisa/etapa-583cz3ah7-572-c15-bockstein-integral-grau3-2027-01-01.md) — constrói \(B_f=\delta\widetilde f/2\) para cada classe da base AH.567; imagem e independência em \(H^3(\mathbb Z)\) permanecem abertas. CI `53124998772` aprovada.
 
-- [Etapa AH.7.573-C15 — postos exatos do Bockstein de grau dois pela UCT — 01/01/2027](diario_de_pesquisa/etapa-583cz3ah7-573-c15-bockstein-uct-ranks-2027-01-01.md) — dimensões do núcleo e imagem determinadas; coordenadas explícitas ainda abertas. CI pendente.
+- [Etapa AH.7.573-C15 — postos exatos do Bockstein de grau dois pela UCT — 01/01/2027](diario_de_pesquisa/etapa-583cz3ah7-573-c15-bockstein-uct-ranks-2027-01-01.md) — dimensões do núcleo e imagem determinadas; coordenadas explícitas ainda abertas. CI `53125116836` aprovada.
 
 - [Etapa AH.7.574-C15 — redução do Bockstein integral e \(Sq^1\) — 01/01/2027](diario_de_pesquisa/etapa-583cz3ah7-574-c15-bockstein-sq1-2027-01-01.md) — equivalência dos núcleos \(\ker\beta_2=\ker Sq^1\); matriz explícita ainda aberta. CI pendente.
 

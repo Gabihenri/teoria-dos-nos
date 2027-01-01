@@ -55,14 +55,37 @@ ri_det = cross(ri_over_tangent, ri_under_tangent)
 assert not isclose(ri_det, 0.0), "RI double point must be transverse"
 print(f"RI: one declared double point has nonparallel tangent directions (det={ri_det:g}).")
 
-# Reidemeister II: horizontal overstrand and the two understrand tangents.
+# Reidemeister II: evaluate the two actual cubic Bezier arcs in the SVG.
+def bezier(p0, p1, p2, p3, t):
+    u = 1.0 - t
+    return tuple(
+        u**3 * p0[i] + 3*u**2*t*p1[i] + 3*u*t**2*p2[i] + t**3*p3[i]
+        for i in range(2)
+    )
+
+
+def bezier_derivative(p0, p1, p2, p3, t):
+    u = 1.0 - t
+    return tuple(
+        3*u**2*(p1[i]-p0[i]) + 6*u*t*(p2[i]-p1[i]) + 3*t**2*(p3[i]-p2[i])
+        for i in range(2)
+    )
+
+
 rii_over = (1.0, 0.0)
-rii_under_left = (1.0, 4.5)
-rii_under_right = (1.0, -4.5)
-left_sign = cross(rii_over, rii_under_left)
-right_sign = cross(rii_over, rii_under_right)
+left_curve = ((860, 210), (900, 210), (900, 390), (940, 390))
+right_curve = ((1200, 390), (1240, 390), (1240, 210), (1300, 210))
+left_point = bezier(*left_curve, 0.5)
+right_point = bezier(*right_curve, 0.5)
+left_tangent = bezier_derivative(*left_curve, 0.5)
+right_tangent = bezier_derivative(*right_curve, 0.5)
+assert all(isclose(a, b, abs_tol=1e-9) for a, b in zip(left_point, (905.0, 300.0)))
+assert all(isclose(a, b, abs_tol=1e-9) for a, b in zip(right_point, (1237.5, 300.0)))
+left_sign = cross(rii_over, left_tangent)
+right_sign = cross(rii_over, right_tangent)
+assert isclose(left_sign, 270.0) and isclose(right_sign, -270.0)
 assert left_sign * right_sign < 0, "RII crossing signs must be opposite"
-print("RII: two transverse crossings; oriented crossing determinants have opposite signs.")
+print(f"RII: exact cubic intersections {left_point} and {right_point}; determinants {left_sign:g}, {right_sign:g}.")
 
 # Reidemeister III, Before: the three projected strands, with gaps bridged.
 A0 = [(120, 250), (450, 250), (600, 275)]

@@ -2859,4 +2859,4 @@ determinada pela ação residual. O verificador enumera todos os
 endomorfismos lineares de R e testa a equivariança e a idempotência.
 
 Diário: `diario_de_pesquisa/etapa-583cz3ah7-768-c15-endomorfismos-projetores-residuais-2027-01-01.md`.
-CI: pendente.
+CI: run `53128336351` concluído com sucesso (job `verify`, etapa `Verify equivariant endomorphism ring`).

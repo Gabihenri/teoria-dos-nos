@@ -564,3 +564,8 @@ A CI [53104832955](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/5310
 ## Atualização editorial — AH.7.696-C15 (01/01/2027)
 
 A CI [53105789289](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/53105789289) confirmou conectividade por vértices 3 no núcleo transportado e 2 no padrão. No padrão há dois cortes mínimos de tamanho 2. Resultado combinatório, sem conclusão topológica. Consulte o [registro AH.7.696-C15](diario_de_pesquisa/etapa-583cz3ah7-696-c15-conectividade-vertices-nucleos-2027-01-01.md) e a [seção 30.202](docs/pesquisa/30-colagem-integral-fronteira-c15.md).
+
+
+## Atualização editorial — AH.7.697-C15 (01/01/2027)
+
+A CI [53106120451](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/53106120451) classificou os dois cortes mínimos de tamanho 2 do núcleo padrão: {S0,S2}, com componentes [1,1,1,1,1,1,10], e {S1,S2}, com componentes [1,1,1,1,1,11]. Resultado combinatório. Consulte o [registro AH.7.697-C15](diario_de_pesquisa/etapa-583cz3ah7-697-c15-classificacao-cortes-minimos-vertices-2027-01-01.md) e a [seção 30.203](docs/pesquisa/30-colagem-integral-fronteira-c15.md).

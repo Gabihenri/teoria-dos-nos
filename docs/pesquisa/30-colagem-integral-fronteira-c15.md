@@ -1904,3 +1904,7 @@ Em seis árvores, a carga máxima é 8 e é atingida por duas arestas; nas outra
 ### 30.225 — AH.7.719-C15: carga geodésica máxima dos vértices
 
 A carga máxima dos vértices é 6 em oito árvores (dois vértices máximos), 7 em uma árvore (dois vértices máximos) e 8 em seis árvores (um vértice máximo). Os multiconjuntos de cargas são (0:2,4:2,6:2), oito ocorrências; (0:3,4:2,8:1), seis; e (0:4,7:2), uma. A involução preserva os perfis. CI 53116845783 aprovada.
+
+### 30.226 — AH.7.720-C15: incidência entre maximizadores de carga geodésica
+
+A classificação conjunta (máximo de carga de aresta, máximo de carga de vértice, número de arestas maximizadoras, número de vértices maximizadores) é (8,8,2,1) em seis árvores, (9,6,1,2) em oito e (9,7,1,2) em uma. Em todas as 15 árvores há exatamente duas incidências entre arestas e vértices maximizadores: as duas arestas máximas incidem no único vértice máximo, ou a única aresta máxima incide nos dois vértices máximos. CI 53117435588 aprovada.

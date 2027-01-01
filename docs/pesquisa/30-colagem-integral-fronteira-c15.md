@@ -4207,7 +4207,7 @@ A análise completa foi retomada na AH.7.822, que formulou simultaneamente as co
 
 **Limite:** nada aqui implica cisão da extensão integral total. A identificação dos modelos auxiliares com a colagem original C15 e a determinação de \(Wh(C15)\) permanecem em aberto.
 
-Diário: registro AH.7.821 a ser localizado/normalizado no índice do diário; a conclusão corretiva e completa está documentada em AH.7.822.
+Diário: [AH.7.821-C15 — auditoria do levantamento quadrático canônico](../diario_de_pesquisa/etapa-583cz3ah7-821-c15-auditoria-levantamento-quadratico-canonico-2027-01-01.md). A conclusão corretiva e completa está documentada em AH.7.822.
 
 ### 30.327 — AH.7.822-C15: seção global nos quocientes finitos
 

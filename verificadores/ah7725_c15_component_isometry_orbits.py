@@ -11,7 +11,6 @@ base_run = runpy.run_path(str(ROOT / "verificadores/ah7675_c15_adjacency_graph_i
 build_graph = base_run["build_graph"]
 invariants = base_run["invariants"]
 image_graph = base_run["image_graph"]
-transform_plane = base_run["transform_plane"]
 cube_boundary = base_run["cube_boundary"]
 Tp, Sp = base_run["Tp"], base_run["Sp"]
 
@@ -33,18 +32,13 @@ def connected_components(adj):
         out.append(comp)
     return out
 
-def induced_component(nodes, adj, component):
-    sub_nodes = {v: nodes[v] for v in component}
-    sub_adj = {v: set(adj[v]) & component for v in component}
-    return sub_nodes, sub_adj
-
 def canonical_graph(nodes, adj):
     node_set = tuple(sorted(nodes, key=repr))
-    edge_set = tuple(sorted(
+    edges = [
         tuple(sorted((u, v), key=repr))
         for u in adj for v in adj[u] if repr(u) < repr(v)
-    , key=repr))
-    return node_set, edge_set
+    ]
+    return node_set, tuple(sorted(edges, key=repr))
 
 def analyze_component(name, planes, expected_vertices, expected_edges):
     nodes, adj, witnesses = build_graph(planes, cube_boundary)
@@ -52,16 +46,17 @@ def analyze_component(name, planes, expected_vertices, expected_edges):
     nontrivial = [c for c in comps if len(c) > 1]
     assert len(nontrivial) == 1, (name, [len(c) for c in comps])
     component = nontrivial[0]
-    cnodes, cadj = induced_component(nodes, adj, component)
+    cnodes = {v: nodes[v] for v in component}
+    cadj = {v: set(adj[v]) & component for v in component}
     base_inv = invariants(cadj)
     assert base_inv["vertices"] == expected_vertices, (name, base_inv)
     assert base_inv["edges"] == expected_edges, (name, base_inv)
     assert base_inv["component_sizes"] == (expected_vertices,)
     assert all(cadj[v] for v in cadj)
 
+    base_key = canonical_graph(cnodes, cadj)
     images = set()
     stabilizer = 0
-    image_invariant_histogram = Counter()
     for perm in permutations(range(4)):
         for signs in product((-1, 1), repeat=4):
             mapped, image_adj = image_graph(cnodes, cadj, perm, signs)
@@ -69,13 +64,11 @@ def analyze_component(name, planes, expected_vertices, expected_edges):
             assert inv == base_inv, (name, perm, signs, inv, base_inv)
             key = canonical_graph(set(mapped.values()), image_adj)
             images.add(key)
-            image_invariant_histogram[tuple(sorted(inv.items(), key=repr))] += 1
-            if key == canonical_graph(cnodes, cadj):
+            if key == base_key:
                 stabilizer += 1
 
     orbit = len(images)
     assert orbit * stabilizer == 384, (name, orbit, stabilizer)
-    assert sum(image_invariant_histogram.values()) == 384
     print(name, "component invariants:", base_inv)
     print(name, "isolated vertices excluded:", len(nodes) - len(component))
     print(name, "distinct component images:", orbit)

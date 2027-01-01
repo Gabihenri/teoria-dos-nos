@@ -68,8 +68,16 @@ def main():
         dst_center=(sum(p[0] for p in dst_poly)/6,sum(p[1] for p in dst_poly)/6)
         raw_source_paths={n:transport.parse_path(root,f"riii-{panel}-{n}") for n in "ABC"}
         for name in "ABC":
-            mapped=transport.transport_path(raw_source_paths[name],src_poly,src_center,dst_poly)
             reference=paths[name]
+            try:
+                mapped=transport.transport_path(raw_source_paths[name],src_poly,src_center,dst_poly)
+            except AssertionError as exc:
+                # The six-endpoint polygon may fail to contain the full
+                # SVG trace, so the fan map is not defined on that strand.
+                message=str(exc)
+                print(panel,name,"fan map undefined on complete source trace:",message)
+                results.append((panel,name,None,None,[],[],message))
+                continue
             # Both inclusions are needed for equality of the complete PL traces.
             fwd=trace_inclusion(mapped,reference)
             rev=trace_inclusion(reference,mapped)
@@ -79,17 +87,21 @@ def main():
                   "reference-to-mapped failures:",len(rev))
             if fwd: print("  first mapped-only witness:",fwd[0])
             if rev: print("  first reference-only witness:",rev[0])
-            results.append((panel,name,len(fwd),len(rev),fwd,rev))
-    mismatches=[r for r in results if r[2] or r[3]]
+            results.append((panel,name,len(fwd),len(rev),fwd,rev,None))
+    mismatches=[r for r in results if r[2] is None or r[2] or r[3]]
     print("AH.7.876 full interior-trace compatibility audit: COMPLETED")
     print("Trace comparisons (panel,strand,mapped-only segment failures,reference-only segment failures):")
-    for panel,name,nf,nr,_,_ in results:
+    for row in results:
+        panel,name,nf,nr,*rest=row
         print("TRACE_RESULT",panel,name,nf,nr)
     if mismatches:
-        print("NEGATIVE CERTIFICATE: the six-point fan map does not carry")
-        print("the complete SVG traces onto the AH.871 common-disk traces.")
-        print("This disproves compatibility of this particular fan map,")
-        print("not existence of another disk homeomorphism or ambient isotopy.")
+        print("NEGATIVE CERTIFICATE: the six-point fan construction does not")
+        print("provide a compatible map on all complete strand traces.")
+        print("For some traces it is undefined because the six-endpoint")
+        print("polygon does not contain the entire SVG path; where defined,")
+        print("the mapped trace differs from the AH.871 common-disk trace.")
+        print("This is an obstruction to this particular six-point fan model,")
+        print("not to another disk homeomorphism or ambient isotopy.")
         assert len(mismatches)>0
     else:
         print("The six-point fan map carries all three complete traces")

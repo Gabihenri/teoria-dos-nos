@@ -489,3 +489,5 @@
 - **AH.7.727-C15** — sistema \(PH_1=H_2P\), \(Pa_1=a_2\) resolvido exatamente: todo intertwiner integral tem determinante par, logo não há conjugação linear unimodular com origem fixa M1–M2. Não exclui conjugação afim com translação nem isomorfismo abstrato. CI pendente. Diário: `diario_de_pesquisa/etapa-583cz3ah7-727-c15-obstrucao-conjugacao-integral-m1-m2-origem-fixa-2027-01-01.md`.
 
 - **AH.7.728-C15** — solução inteira completa de \(PH_1=H_2P\): todo intertwiner tem determinante par. Logo, não há conjugação afim das ações de toro M1–M2, mesmo com translação. CI pendente. Diário: `diario_de_pesquisa/etapa-583cz3ah7-728-c15-obstrucao-conjugacao-afim-completa-m1-m2-2027-01-01.md`.
+
+- **AH.7.729-C15** — solução inteira completa de \(PH_1=H_3P\): todo intertwiner tem determinante par, logo não existe conjugação afim das ações de toro M1–M3, mesmo permitindo translação. CI dedicada a confirmar. Diário: `diario_de_pesquisa/etapa-583cz3ah7-729-c15-obstrucao-conjugacao-afim-completa-m1-m3-2027-01-01.md`.

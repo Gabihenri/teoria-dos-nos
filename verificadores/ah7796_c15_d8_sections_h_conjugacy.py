@@ -99,7 +99,10 @@ def main():
  cases=[("M2",1),("M3",1)]
  taus=list(product(range(2),repeat=6))
  for name,k in cases:
-  qs,_,_=data_basis(name,k);qmod=ah.split_data(name,k);G=set(ah.liftable(name,k))
+  qs,S790,Sinv790=data_basis(name,k);qmod=ah.split_data(name,k);G=set(ah.liftable(name,k))
+  P=base.mm(tuple(tuple(x%2 for x in row) for row in Sinv790),split_basis_mod2(name,k),2)
+  for u0 in VEC:
+   assert base.matvec(P,qmod(u0),2)==tuple(x%2 for x in base.q_int(qs,u0)),(name,k,"quadratic basis conversion",u0,P,qmod(u0),base.q_int(qs,u0))
   assert len(G)==8
   pair=None
   for r,s in product(G,repeat=2):
@@ -120,7 +123,7 @@ def main():
      if base.identity(base.power(L,n)):out.append(L)
    return out
   R=lifts(r,4);S=lifts(s,2)
-  assert R and S,(name,k,len(R),len(S))
+  assert R and S,(name,k,len(R),len(S),"integral center-map candidates",sum(1 for A,B in [r,s] for U,F,_ in ext.center_candidates(qmod,A,B) if True))
   sections=[]
   for x in R:
    for y in S:

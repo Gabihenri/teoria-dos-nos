@@ -603,3 +603,4 @@
 - **AH.7.794-C15** — V4 age livremente nas oito órbitas H, com decomposição 4+4; há exatamente duas classes de seções sob conjugação pelo núcleo K nos modelos auxiliares e k cobertos. CI 53137692349 aprovada.
 - **AH.7.795-C15** — a ação de G=Aut(N)/K≅S4 nas duas classes de seções sob K é trivial nos 21 casos enumerados; ambas permanecem distintas sob Aut(N). CI 53138208326 aprovada. Casos D8 (M2/M3, k=1) não incluídos.
 - **AH.7.796-C15** — M2/M3, k=1 (quociente D8): busca integral limitada |Uij|≤2 encontrou 1024 seções e 32 órbitas H de tamanho 32 em cada modelo. CI 53138938435 aprovada; não é classificação exaustiva.
+- **AH.7.796-C15** — nos casos D8 M2/M3, k=1, busca limitada a |Uij|≤2 encontrou 1024 seções e 32 órbitas H de tamanho 32 em cada modelo. CI 53139003975 aprovada. Não é classificação exaustiva; U fora da faixa ainda pode acrescentar casos.

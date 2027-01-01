@@ -2428,3 +2428,29 @@ não identifica a colagem original C15 nem resolve \(Wh(C_{15})\).
 
 Verificador: `verificadores/ah7748_c15_normalizer_quotient_exponent_two.py`.
 Diário: `diario_de_pesquisa/etapa-583cz3ah7-748-c15-expoente-quociente-normalizador-2027-01-01.md`.
+
+### 30.254 — AH.7.749-C15: grupo de isometrias da forma de comutadores
+
+Para \(V=\mathbb F_2^3\), \(T=\mathbb F_2^2\) e
+\(\beta(u,v)=(u_1v_3+u_3v_1,u_2v_3+u_3v_2)\), o núcleo da
+aplicação \(\Lambda^2V\to T\) é
+\(\langle e_1\wedge e_2\rangle\). Toda isometria preserva,
+portanto, \(U=\langle e_1,e_2\rangle\), e tem forma
+\[
+A=\begin{pmatrix}P&q\\0&1\end{pmatrix},
+\quad P\in GL(2,\mathbb F_2),\ q\in\mathbb F_2^2,
+\qquad B=P.
+\]
+Reciprocamente, todas essas matrizes preservam \(\beta\).
+Logo \(\mathrm{Isom}(\beta)\cong
+\mathbb F_2^2\rtimes GL(2,\mathbb F_2)
+=AGL(2,2)\cong S_4\), de ordem 24.
+
+A enumeração exata dos 168 elementos de \(GL(3,2)\) e dos seis
+elementos de \(GL(2,2)\) confirma os 24 pares de isometrias.
+Isto classifica apenas a forma de comutadores: não prova que todas
+as isometrias levantem a automorfismos de \(N_v\). Os dados
+centrais de levantamento continuam necessários.
+
+Verificador: `verificadores/ah7749_c15_pairing_isometry_group.py`.
+Diário: `diario_de_pesquisa/etapa-583cz3ah7-749-c15-isometrias-forma-comutadores-2027-01-01.md`.

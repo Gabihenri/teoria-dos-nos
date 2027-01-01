@@ -1,36 +1,42 @@
 # AH.7.816-C15 — níveis de congruência superiores de Γ(2)
 
 **Data:** 2027-01-01  
-**Estado:** homologada por CI dedicada; run 53146557264, job verify, etapa Verify higher Gamma(2) congruence levels.
+**Estado:** corrigida e homologada por CI dedicada; run 53146988637, job verify, etapa Verify higher Gamma(2) congruence levels.
 
-## Resultado
+## Correção metodológica
 
-A imagem gerada de Γ(2) tem:
-- ordem 512 módulo 16;
-- ordem 4096 módulo 32.
+A AH.815 foi auditada para incluir a componente de
+determinante −1 de Γ(2)⊂GL(2,Z). A geração usa −I,
+E12(2), E21(2) e diag(−1,1), de modo a abranger ambas
+as componentes do determinante. Esta etapa foi reexecutada
+com a imagem completa nos níveis superiores.
 
-Em M2 e M3, k=1, os 16 pares distintos obtidos pela
-enumeração permanecem divididos em exatamente 8 órbitas
-sob as imagens modulares de Γ(2), tanto módulo 16 quanto
-módulo 32. Cada órbita contém exatamente 2 dos 16 pares.
+## Resultado corrigido
 
-Assim, a partição modular observada nos níveis 4 e 8
-permanece igual nos níveis 16 e 32, nos dois modelos.
+Ordens das imagens de Γ(2):
+- módulo 16: 1024;
+- módulo 32: 8192.
 
-CI 53146557264 aprovada.
+Em M2 e M3, k=1, os 16 pares distintos permanecem
+divididos em exatamente 4 órbitas modulares, cada uma
+de tamanho 4, tanto módulo 16 quanto módulo 32.
+
+A partição corrigida coincide nos quatro níveis 4, 8,
+16 e 32: quatro órbitas de tamanho 4 em ambos os modelos.
+
+CI 53146988637 aprovada.
 
 ## Consequência rigorosa
 
-Os oito blocos modulares distintos fornecem pelo menos
-8 classes de conjugação integral distintas por Γ(2)
-entre os 16 pares enumerados. A coincidência entre níveis
-4, 8, 16 e 32 não demonstra que a partição estabilizou
-em todos os níveis. Pares dentro do mesmo bloco modular
-não estão provados conjugados integralmente.
+Há pelo menos 4 classes de conjugação integral distintas
+por Γ(2) entre os 16 pares enumerados em cada modelo.
+Pares no mesmo bloco modular não estão provados conjugados
+integralmente. A coincidência dos quatro níveis testados
+não prova estabilização em todos os níveis.
 
 ## Limites
 
 O resultado cobre apenas os 16 pares distintos da busca
-finita em M2/M3, k=1. Não classifica as órbitas integrais
-completas, não decide a cisão integral e não determina
+finita em M2/M3, k=1. Não classifica todas as órbitas
+integrais, não decide a cisão integral e não determina
 Wh(C15).

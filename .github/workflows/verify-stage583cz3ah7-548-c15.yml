@@ -1,0 +1,20 @@
+name: Execute AH.7.548-C15 integrated audit
+on:
+  push:
+    branches: [main]
+    paths:
+      - "verificadores/ah7548_c15_integrated_kernel_stabilizer_audit.py"
+      - ".github/workflows/verify-stage583cz3ah7-548-c15.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  integrated-audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Run integrated audit
+        run: python verificadores/ah7548_c15_integrated_kernel_stabilizer_audit.py

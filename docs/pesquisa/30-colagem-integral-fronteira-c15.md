@@ -1516,3 +1516,8 @@ A enumeração de interseções de quatro hiperplanos com normais independentes,
 ## 30.149. Estratos unidimensionais no cubo fundamental (AH.7.582-C15)
 
 Foi implementado um enumerador exato dos segmentos consecutivos determinados por retas de interseção de triplas de hiperplanos. A contagem é feita no cubo fechado e deduplicada por extremos racionais. Ainda não há colagem das faces opostas, portanto não se interpreta o resultado como contagem de arestas no toro. CI pendente.
+
+
+## 30.150. Quociente toroidal dos segmentos (AH.7.583-C15)
+
+Cada segmento levantado é codificado pelos extremos módulo \(\mathbb Z^4\) e pelo vetor de deslocamento, a menos de reversão. O verificador compara os descritores sob a aplicação afim. Esta auditoria ainda não produz o poset completo nem um complexo celular; CI pendente.

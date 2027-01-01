@@ -465,3 +465,12 @@ A AH.864 verifica se as reparametrizações individuais da AH.863 são compatív
 CI AH.864 (`53198252575`): **success**. Coordenadas projetadas Before: AB ((0,0)), AC ((1/4,0)), BC ((1/8,1/8)). After: AB ((0,0)), AC ((-1/4,0)), BC ((-1/8,-1/8)). As alturas correspondentes são, respectivamente, 2/1, 2/0 e 1/0 em ambos os painéis.
 
 **Limite:** a compatibilidade é certificada somente no esqueleto finito de cruzamentos. Não demonstra que as reparametrizações se estendam a um mapa comum dos três arcos, não constrói um homeomorfismo do disco e não fornece uma conjugação ambiente relativa aos seis extremos. A isotopia da AH.858 continua sendo uma conclusão para a candidata PL específica, sem identificação global automática com a forma normal.
+
+
+## 34.34. AH.865 — extensão PL individual aos arcos completos
+
+A AH.865 estende as reparametrizações da AH.863 a todos os vértices das poligonais transportadas ao disco-modelo. Em cada painel, os nós exatos de extremos e cruzamentos definem uma função crescente por partes; ela é avaliada em todos os parâmetros inteiros dos vértices-fonte. A imagem é o arco retilíneo correspondente da forma normal do Capítulo 33.
+
+CI AH.865 (`53198455288`): **success**. Foram verificados 76 vértices no conjunto dos seis arcos/painéis. Cada aplicação preserva os extremos (-1/2) e (1/2), mantém os dois eventos de cruzamento rotulados e é estritamente crescente em todos os nós. Logo, em cada caso individual, obtém-se uma homeomorfia PL do arco compacto para o arco normal-form.
+
+**Limite:** as seis aplicações são definidas individualmente e por painel. Não são restrições de um único homeomorfismo do disco; não contradizem a obstrução da AH.861. Também não constroem uma conjugação ambiente ou uma isotopia nova entre as duas realizações espaciais. A AH.858 continua a certificar a isotopia da candidata PL específica, e a ponte global entre ela e a forma normal permanece em aberto.

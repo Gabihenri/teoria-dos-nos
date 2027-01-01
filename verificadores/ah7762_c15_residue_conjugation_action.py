@@ -103,18 +103,6 @@ def main():
    def mulg(g,h): return (mm(g[0],h[0]),mm(g[1],h[1]))
    assert all(mulg(x,x)==identity_pair for x in kernel)
    assert all(mulg(x,y)==mulg(y,x) for x in kernel for y in kernel)
-   # Cohomology of S3 on the natural F2^2 module:
-   # choose a 3-cycle; it has no nonzero fixed vector.
-   order3=[a for a in image if a!=identity and
-           compose(compose(a,a),a)==identity and a!=compose(a,a)]
-   assert len(order3)==2
-   c3=next(a for a in order3)
-   assert all(c3[v]==v for v in range(8) if v!=e)==False
-   # On the invariant natural plane, verify fixed space is zero.
-   assert all(c3[v]!=v for v in plane if v!=e)
-   # Since |C3|=3 is invertible on F2, H^q(C3,V)=0 for q>0;
-   # since V^{C3}=0, LHS gives H^n(S3,V)=0 for every n>=0.
-   assert len(plane)==4 and len({c3[v] for v in plane})==4
    def invg(g): return (inv2(g[0]),inv2(g[1]))
    assert all(mulg(mulg(g,x),invg(g)) in kernel for g in G for x in kernel)
    # Identify V4 with F2^2 and compute its conjugation representation.
@@ -234,6 +222,16 @@ def main():
    assert len(stable_planes)==1
    plane=set(next(iter(stable_planes)))
    assert fixed.intersection(plane)=={e}
+   # Cohomology of S3 on the natural F2^2 module:
+   # choose a 3-cycle; it has no nonzero fixed vector.
+   order3=[a for a in image if a!=identity and
+           compose(compose(a,a),a)==identity and a!=compose(a,a)]
+   assert len(order3)==2
+   c3=next(a for a in order3)
+   assert all(c3[v]!=v for v in plane if v!=e)
+   assert len({c3[v] for v in plane})==4
+   # Since |C3|=3 is invertible on F2, H^q(C3,V)=0 for q>0;
+   # since V^{C3}=0, LHS gives H^n(S3,V)=0 for every n>=0.
    # Compute Aut(R) as permutations preserving its elementary-abelian
    # group law, then its centralizer of the S3 image.
    autos=[]

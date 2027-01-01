@@ -16,3 +16,5 @@ jobs:
           python-version: "3.x"
       - name: Compute exact incidence graph invariants
         run: python verificadores/ah7671_c15_incidence_graph_invariants.py
+
+# AH.671 verifier output correction: edge count uses weighted degree histogram.

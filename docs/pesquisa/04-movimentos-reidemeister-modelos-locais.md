@@ -103,7 +103,7 @@ O quadro resume os tipos de evento; não substitui a classificação de singular
 
 ## Referências
 
-- K. Reidemeister, * knotentheorie*, Ergebnisse der Mathematik und ihrer Grenzgebiete, Springer, 1932. A grafia bibliográfica e os dados editoriais devem ser conferidos contra a edição consultada.
+- K. Reidemeister, *Knotentheorie*, Ergebnisse der Mathematik und ihrer Grenzgebiete, Springer, 1932. A edição, os dados editoriais e a paginação devem ser conferidos contra o exemplar efetivamente consultado.
 - C. C. Adams, *The Knot Book: An Elementary Introduction to the Mathematical Theory of Knots*, edição consultada a especificar, capítulo sobre diagramas e movimentos de Reidemeister.
 - A. Kawauchi, *A Survey of Knot Theory*, Birkhäuser, 1996, Apêndice A.
 

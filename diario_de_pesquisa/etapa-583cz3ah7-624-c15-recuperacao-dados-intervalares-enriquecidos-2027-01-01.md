@@ -1,7 +1,7 @@
 # AH.7.624-C15 — recuperação de dados intervalares com informação enriquecida
 
 **Data:** 01/01/2027  
-**Estado:** implementação registrada; CI pendente.
+**Estado:** homologada computacionalmente após CI 53073847145 (success), no escopo finito declarado.
 
 ## Questão
 

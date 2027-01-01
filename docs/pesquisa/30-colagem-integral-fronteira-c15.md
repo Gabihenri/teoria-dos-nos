@@ -1763,3 +1763,7 @@ O termo adicional 1 representa a adjacência ao vértice isolado. O resultado é
 ## 30.195 — AH.7.689-C15: incidência rotulada do separador
 
 A CI [53101959265](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/53101959265) verificou as listas rotuladas de vizinhos da componente maior para cada vértice do separador. As incidências são [6,6,6] no grafo transportado (18 no total), com graus internos do separador [1,1,0], e [10,12,16] no padrão (38 no total), com graus internos [2,2,2]. Os rótulos exatos constam dos logs da CI e do verificador. Resultado combinatório; nenhuma conclusão topológica é inferida. Ver [registro AH.7.689-C15](../diario_de_pesquisa/etapa-583cz3ah7-689-c15-incidencia-rotulada-separador-2027-01-01.md).
+
+## 30.196 — AH.7.690-C15: sobreposição par a par das vizinhanças
+
+A CI [53102843821](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/53102843821) verificou as interseções entre os conjuntos de vizinhos na componente maior. No grafo transportado, os três conjuntos têm tamanho 6 e coincidem integralmente: interseções [6,6,6], uniões [6,6,6] e união global de 6 vértices. No padrão, os tamanhos são [10,12,16], as interseções [4,10,9], as uniões [18,16,19] e a união global contém 19 vértices. A diferença é estritamente combinatória; não determina equivalência topológica. Ver [registro AH.7.690-C15](../diario_de_pesquisa/etapa-583cz3ah7-690-c15-sobreposicao-vizinhancas-separador-2027-01-01.md).

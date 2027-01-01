@@ -3778,3 +3778,41 @@ todas as seções integrais ou a cisão global. Wh(C15)
 permanece em aberto.
 
 Diário: diario_de_pesquisa/etapa-583cz3ah7-803-c15-comparacao-fibras-afins-torcoes-m2-m3-2027-01-01.md.
+
+### 30.309 — AH.7.804-C15: interseção afim comum explícita
+
+A interseção A₂∩A₃ das fibras da AH.802 é o coset
+c+W⊂F₂¹², onde, na ordem x=(τ_r,τ_s),
+\[
+c=(0,0,0,1,0,0,\;0,1,0,0,0,1),\qquad \dim W=6.
+\]
+Uma base de W é:
+\[
+\begin{aligned}
+&(0,0,0,0,0,0,1,0,0,1,0,0),\\
+&(0,0,0,0,0,1,0,0,0,0,0,1),\\
+&(0,0,0,0,1,0,0,0,0,0,1,0),\\
+&(0,0,1,0,0,0,0,1,1,1,0,1),\\
+&(0,1,0,1,0,0,0,1,0,1,0,1),\\
+&(1,0,0,1,0,0,0,0,0,0,1,0).
+\end{aligned}
+\]
+A interseção também é descrita pelas seis equações
+independentes sobre F₂:
+\[
+\begin{aligned}
+x_1+x_2+x_4&=1,&x_2+x_3+x_8&=1,\\
+x_3+x_9&=0,&x_2+x_3+x_7+x_{10}&=0,\\
+x_1+x_5+x_{11}&=0,&x_2+x_3+x_6+x_{12}&=1.
+\end{aligned}
+\]
+Logo, tem exatamente 2⁶=64 pontos. CI: run 53141878404
+concluído com sucesso; base, anulador e igualdade c+W=A₂∩A₃
+foram verificados.
+
+**Limite:** essas coordenadas dependem da convenção de
+levantamentos de AH.802 e do ordenamento (τ_r,τ_s). O
+resultado não é uma classificação canônica das fibras em
+geral, nem decide a cisão integral. Wh(C15) permanece aberto.
+
+Diário: diario_de_pesquisa/etapa-583cz3ah7-804-c15-intersecao-afim-comum-torcoes-m2-m3-2027-01-01.md.

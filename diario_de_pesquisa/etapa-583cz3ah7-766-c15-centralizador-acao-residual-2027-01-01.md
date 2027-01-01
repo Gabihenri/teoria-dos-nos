@@ -1,7 +1,7 @@
 # AH.7.766-C15 — centralizador da ação residual
 
 **Data:** 2027-01-01  
-**Estado:** verificador reforçado; CI pendente.
+**Estado:** homologada por CI (run `53127938713`; job `verify`, etapa `Verify residual conjugation action`, sucesso).
 
 Nos casos não triviais, a AH.764–AH.765 dá a decomposição
 \[

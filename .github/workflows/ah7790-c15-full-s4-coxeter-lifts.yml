@@ -1,0 +1,18 @@
+name: AH.7.790-C15 full S4 Coxeter lifts
+on:
+  push:
+    paths:
+      - 'verificadores/ah7790_c15_full_s4_coxeter_lifts.py'
+      - 'diario_de_pesquisa/etapa-583cz3ah7-790-c15-relacoes-coxeter-s4-levantamentos-2027-01-01.md'
+      - '.github/workflows/ah7790-c15-full-s4-coxeter-lifts.yml'
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Verify full S4 Coxeter lift relations
+        run: python verificadores/ah7790_c15_full_s4_coxeter_lifts.py

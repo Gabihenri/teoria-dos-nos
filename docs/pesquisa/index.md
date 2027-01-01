@@ -275,3 +275,5 @@ A próxima etapa deve explorar uma pergunta matemática distinta e não apenas r
 - AH.7.716-C15 — carga geodésica dos vértices nas árvores geradoras (CI aprovada): `30-colagem-integral-fronteira-c15.md`.
 
 - AH.7.717-C15 — identidade entre cargas geodésicas de arestas e vértices (CI aprovada): `30-colagem-integral-fronteira-c15.md`.
+
+- AH.7.718-C15 — distribuição da carga geodésica máxima das arestas (CI aprovada): `30-colagem-integral-fronteira-c15.md`.

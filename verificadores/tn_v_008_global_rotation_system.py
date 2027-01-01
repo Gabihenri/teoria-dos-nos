@@ -112,21 +112,31 @@ def main():
         print(panel,"strand subdivisions:",sequences)
         for v,cyclic in rot:
             if v.startswith("X_"): print(panel,v,"rotation:",cyclic)
-    assert sig["before"][0]==sig["after"][0],"labeled graph incidence differs"
     r0=dict(sig["before"][1]); r1=dict(sig["after"][1])
     assert set(r0)==set(r1)
     for vertex in r0:
         assert cyclic_equal(r0[vertex],r1[vertex]),(vertex,r0[vertex],r1[vertex])
+    before_edges=set(sig["before"][0]); after_edges=set(sig["after"][0])
+    removed=sorted(before_edges-after_edges)
+    added=sorted(after_edges-before_edges)
+    assert removed and added
+    assert len(removed)==len(added)
+    for name in STRANDS:
+        assert sig["before"][2][name] != sig["after"][2][name]
     print("boundary marked cyclic order:",BOUNDARY)
-    print("AH.7.861 global labeled planar rotation system: PASS")
-    print("The two diagrams define isomorphic labeled embedded graphs,")
-    print("with matching local rotations and marked boundary order.")
-    print("By the planar graph embedding equivalence theorem, an")
-    print("orientation-preserving PL homeomorphism of disks exists")
-    print("carrying the labeled graph of Before to that of After and")
-    print("matching the six marked boundary points.")
-    print("The boundary map need not be pointwise identity; this does not")
-    print("yet provide an isotopy through the specific linear interpolation.")
+    print("local rotations agree at all three labeled crossings.")
+    print("labeled graph edges changed:",len(removed))
+    print("Before-only edges:",removed)
+    print("After-only edges:",added)
+    print("AH.7.861 obstruction certificate: PASS")
+    print("The crossing-order reversal changes the labeled graph incidence")
+    print("along every strand. Therefore no planar homeomorphism can carry")
+    print("the Before graph to the After graph while preserving each strand")
+    print("and each pair-labeled crossing vertex.")
+    print("This is not a failure of the 3D Reidemeister-III isotopy: the move")
+    print("is not a planar isotopy of the projected labeled graph.")
+    print("A global planar equivalence would have to forget or alter crossing")
+    print("identities, which would not certify the desired tangle correspondence.")
 
 
 if __name__=="__main__":

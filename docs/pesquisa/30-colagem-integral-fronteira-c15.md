@@ -4415,3 +4415,64 @@ Resultado apenas nos modelos auxiliares M2/M3, k=1;
 não identifica a colagem original C15 e não determina Wh(C15).
 
 Diário: diario_de_pesquisa/etapa-583cz3ah7-828-c15-transporte-secao-d8-reflexao-ah802-2027-01-01.md.
+
+### 30.333 — AH.7.827–828-C15: errata do produto de reflexão D8
+
+Nas seções 30.331–30.332, o bloco de reflexão foi
+calculado incorretamente como U_sU_r⁻¹. Para a
+apresentação D8, a relação srs=r⁻¹ com s²=1 implica
+\[
+(s r)^2=1,
+\]
+portanto o produto correto é X=U_sU_r.
+
+Com a correção, a testemunha AH.825 tem
+\[
+X_{\rm good}=U_sU_r
+=\begin{pmatrix}1&2\\0&-1\end{pmatrix},
+\quad
+P_{\rm good}=\begin{pmatrix}1&1\\0&-1\end{pmatrix}.
+\]
+A fibra AH.802 tem
+\[
+X_{\rm bad}=\begin{pmatrix}3&2\\-4&-3\end{pmatrix},
+\quad
+P_{\rm bad}=\begin{pmatrix}1&1\\-1&-2\end{pmatrix}.
+\]
+As reduções P_good e P_bad módulo 2 são distintas.
+O conjugador integral
+\[
+G=P_{\rm good}P_{\rm bad}^{-1}
+=\begin{pmatrix}1&0\\1&1\end{pmatrix}
+\]
+leva X_bad a X_good, mas G não pertence a Γ(2).
+Logo as reflexões são não conjugadas pelo núcleo residual
+C₀=Γ(2), e a seção AH.825 não pode ser transportada
+para a fibra AH.802 por esse núcleo.
+
+As afirmações de 30.331–30.332 sobre mesma classe,
+transporte residual e matrizes U′ ficam retiradas.
+A CI corrigida AH.827 é 53154991059; a auditoria AH.828
+é 53154999953. As CIs anteriores que usaram U_sU_r⁻¹
+não são evidência para as conclusões corrigidas.
+
+### 30.334 — AH.7.829-C15: distribuição corrigida das classes de reflexão
+
+Usando X=U_sU_r, as 1024 seções da busca |Uᵢⱼ|≤2,
+em cada modelo M2/M3, k=1, distribuem-se em quatro
+classes com multiplicidade 256 cada:
+\[
+X=I,\quad X=-I,\quad
+P\bmod2=\begin{pmatrix}1&1\\0&1\end{pmatrix},\quad
+P\bmod2=\begin{pmatrix}1&1\\1&0\end{pmatrix}.
+\]
+As outras duas classes não aparecem na janela limitada.
+A classe da testemunha AH.825 é a primeira reflexão;
+a classe da fibra AH.802 é a segunda. CI 53154957771
+aprovada.
+
+**Limite:** a distribuição vale somente para as 1024
+seções enumeradas na janela |Uᵢⱼ|≤2. Não classifica
+seções fora da janela nem determina Wh(C15).
+
+Diários: AH.827, AH.828 e AH.829 em diario_de_pesquisa/.

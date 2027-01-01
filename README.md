@@ -529,3 +529,7 @@ A CI [53100415493](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/5310
 ## Atualização editorial — AH.7.688-C15 (01/01/2027)
 
 A CI [53101150870](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/53101150870) homologou a decomposição dos graus dos vértices do separador: grau total = incidência com a componente maior + grau interno no separador + adjacência ao vértice isolado. Os perfis diferem entre o grafo transportado e o padrão, mantendo o resultado no âmbito combinatório. Consulte o [registro AH.7.688-C15](diario_de_pesquisa/etapa-583cz3ah7-688-c15-perfil-interface-separador-2027-01-01.md) e a [seção 30.194](docs/pesquisa/30-colagem-integral-fronteira-c15.md).
+
+## Atualização editorial — AH.7.689-C15 (01/01/2027)
+
+A CI [53101959265](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/53101959265) homologou as incidências rotuladas do separador com a componente maior: [6,6,6] no grafo transportado e [10,12,16] no padrão. O resultado permanece estritamente combinatório. Consulte o [registro AH.7.689-C15](diario_de_pesquisa/etapa-583cz3ah7-689-c15-incidencia-rotulada-separador-2027-01-01.md) e a [seção 30.195](docs/pesquisa/30-colagem-integral-fronteira-c15.md).

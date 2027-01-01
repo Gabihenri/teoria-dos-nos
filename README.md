@@ -375,6 +375,6 @@ O quociente \(W_i=H^1(F_2)/\operatorname{im}H^1(\mathbb Z)\) é útil para conta
 
 **AH.7.569-C15 (01/01/2027):** tabela completa de \(H^1(M_i;\mathbb F_2)\otimes H^1(M_i;\mathbb F_2)\to H^2(M_i;\mathbb F_2)\). Em M1, o produto das duas classes adicionais é \(u_1u_2=[c_{01}]\ne0\), e a imagem cup tem dimensão 6 (todo \(H^2\)); em M2/M3 a imagem tem dimensão 2. homologada por CI `53065582941`.
 
-**AH.7.570-C15 (01/01/2027):** a forma de interseção no reticulado livre é par, unimodular e indefinida; usando a estrutura spin e Wu, a base \((\bar z,w)\) pode ser normalizada para a forma hiperbólica \(U=\left(\begin{smallmatrix}0&1\\1&0\end{smallmatrix}\right)\) em M1/M2/M3. homologada por CI `53065890430`.
+**AH.7.570-C15 (01/01/2027):** a forma de interseção no reticulado livre é par, unimodular e indefinida; usando a estrutura spin e Wu, a base \((\bar z,w)\) pode ser normalizada para a forma hiperbólica \(U=\left(\begin{smallmatrix}0&1\\1&0\end{smallmatrix}\right)\) em M1/M2/M3. homologada por CI `53065902289`.
 
 **AH.7.571-C15 (01/01/2027):** classifica abstratamente o pareamento de ligação torsional perfeito \(\operatorname{Tor}H^2\times\operatorname{Tor}H^3\to\mathbb Q/\mathbb Z\). Como os grupos são \((\mathbb Z/2)^2\), \(\mathbb Z/2\), \(\mathbb Z/2\), o tipo abstrato é o pareamento padrão com matrizes identidade de ordens 2,1,1. As bases duais geométricas em \(H^3\) permanecem abertas. CI pendente.

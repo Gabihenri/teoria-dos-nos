@@ -3,13 +3,20 @@
 **Escopo:** TN-V-006, TN-V-007 e TN-V-008.  
 **Estado:** auditoria geométrica preliminar registrada e reproduzida em CI; aprovação editorial independente ainda pendente.
 
-## 1. Reidemeister I — TN-V-006
+## 1. Reidemeister I — TN-V-006 e TN-V-009
 
-O SVG codifica uma única curva imersa com uma única autointerseção declarada. As derivadas das duas cúbicas que chegam ao ponto repetido (915,270) são (120,-75) e (60,60). Seu determinante é 11700, não nulo. Portanto, o cruzamento é transversal no modelo local. O verificador agora deriva esses vetores diretamente das cúbicas do SVG. A revisão das exportações de produção também detectou e corrigiu a posição da seta de orientação: ela agora está na extremidade real do arco completo, e não no fim do redesenho parcial do sobrepassante.
+A revisão direta apontada pelo autor identificou um defeito visual importante na versão publicada anteriormente: o traço do painel After parecia dividido em três segmentos, e a lacuna do subpassante era excessiva. O SVG foi reestruturado com identificadores semânticos para o arco imerso completo, a lacuna e o redesenho do sobrepassante.
 
-A lacuna branca identifica o ramo subpassante; o redesenho do primeiro ramo identifica o sobrepassante. A figura mostra uma das variantes de curl. A variante espelhada/sinal oposto não está apresentada em painel separado e deve ser acrescentada se a exposição do capítulo exigir as duas possibilidades.
+- O arco imerso é um único elemento SVG com um único comando inicial M e caminho contínuo até a extremidade verdadeira (1095,330).
+- O ponto duplo (915,270) aparece duas vezes na parametrização do arco: a primeira passagem pertence ao sobrepassante; a segunda, ao subpassante.
+- O sobrepassante é redesenhado como um traço contínuo desde a aproximação inferior esquerda, atravessando o ponto duplo, até o laço superior.
+- A lacuna branca foi reduzida para o segmento M910 265 L920 275, largura 9, centrado no cruzamento; ela interrompe somente o subpassante.
+- A seta de orientação permanece no caminho completo, na extremidade direita real.
+- As tangentes locais declaradas são (120,-75) e (60,60), com determinante 11700, não nulo.
 
-**Limite:** a checagem de tangentes não é uma prova automatizada de que o SVG inteiro tem exatamente uma autointerseção; a inspeção do traçado completo e da isotopia relativa à fronteira permanece necessária.
+A variante espelhada TN-V-009 foi criada por reflexão no eixo horizontal. A reflexão troca o sinal do determinante para −11700, mantendo o cruzamento transversal, a conectividade e a relação de sobre/baixo. As legendas e textos alternativos PT/EN foram reunidos em reidemeister-I-captions-pt-en.md.
+
+**Limite:** as asserções verificam a estrutura SVG, o caminho contínuo, a repetição única do ponto duplo, a largura/localização da lacuna e a ponte do sobrepassante. A prova global de que a curva não tem outras autointerseções requer uma análise geométrica completa do caminho; a CI não deve ser interpretada como prova de isotopia ambiente.
 
 ## 2. Reidemeister II — TN-V-007
 

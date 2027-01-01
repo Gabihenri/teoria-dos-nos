@@ -698,3 +698,6 @@ Correção AH.738–739: quociente central generalizado diedral; normalidade dos
 
 
 Pesquisa C15 — AH.7.740: órbitas de conjugação dos subgrupos abelianos maximais em M1–M3.
+
+
+Pesquisa C15 — AH.7.741: normalizadores e estabilizadores dos subgrupos abelianos maximais.

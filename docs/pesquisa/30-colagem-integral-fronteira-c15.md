@@ -1491,3 +1491,8 @@ Os verificadores atuais constroem cociclos de grau três por Bockstein e ciclos 
 ## 30.144. Auditoria exata das dimensões de \(Sq^1\) (AH.7.577-C15)
 
 A sequência exata de coeficientes dá \(0\to H^2(M;\mathbb Z)/2\to H^2(M;\mathbb F_2)\xrightarrow{\beta_2}H^3(M;\mathbb Z)[2]\to0\). Como \(\rho_2\beta_2=Sq^1\) e a redução é injetiva em \(H^3(M;\mathbb Z)[2]\), os postos são 2,1,1 e as dimensões dos núcleos são 4,3,3. Trata-se de uma dedução dimensional condicionada aos grupos integrais AH.470, não de um cálculo das entradas da matriz de \(Sq^1\). Verificador: \`verificadores/ah7577_c15_exact_sequence_sq1_audit.py\`. CI pendente.
+
+
+## 30.145. Auditoria estrutural de um modelo finito (AH.7.578-C15)
+
+Para a extensão (1\to\mathbb Z^4\to\Gamma\to C_2\to1), a sequência espectral LHS começa em (E_2^{p,q}=H^p(C_2;H^q(\mathbb Z^4;\mathbb F_2))), com (H^q(\mathbb Z^4;\mathbb F_2)=\Lambda^q(H^1(\mathbb Z^4;\mathbb F_2))). A extensão não cindida e os diferenciais subsequentes precisam ser tratados. AH.578 é auditoria de estrutura e requisitos, não uma resolução finita concluída. Verificador: `verificadores/ah7578_c15_finite_model_structure.py`. CI pendente.

@@ -413,3 +413,6 @@
 
 
 - **AH.7.696-C15 — Conectividade por vértices:** homologada; conectividade 3 no núcleo transportado e 2 no padrão; dois cortes mínimos de tamanho 2 no padrão. CI 53105789289 aprovada. [Registro](diario_de_pesquisa/etapa-583cz3ah7-696-c15-conectividade-vertices-nucleos-2027-01-01.md).
+
+
+- **AH.7.697-C15 — Classificação dos cortes mínimos de vértices:** homologada; dois cortes de tamanho 2 no núcleo padrão, ambos contendo S2, com decomposições residuais distintas. CI 53106120451 aprovada. [Registro](diario_de_pesquisa/etapa-583cz3ah7-697-c15-classificacao-cortes-minimos-vertices-2027-01-01.md).

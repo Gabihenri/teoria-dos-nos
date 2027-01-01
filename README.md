@@ -444,3 +444,5 @@ O quociente \(W_i=H^1(F_2)/\operatorname{im}H^1(\mathbb Z)\) é útil para conta
 **AH.7.603-C15 (01/01/2027):** adicionada auditoria da invariância das uniões normalizadas sob mudanças inteiras do levantamento da âncora, com vetores de translação de magnitudes variadas; CI pendente.
 
 **AH.7.604-C15 (01/01/2027):** adicionada auditoria exata da reversão da orientação e da normalização sob translações inteiras dos levantamentos; CI pendente.
+
+**AH.7.605-C15 (01/01/2027):** adicionada auditoria da invariância da equivalência de suportes sob reversão individual ou simultânea das orientações dos segmentos; CI pendente.

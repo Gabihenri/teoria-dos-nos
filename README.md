@@ -1002,3 +1002,8 @@ CI `53217136637` aprovada. Foi construído um mapa PL comum entre o disco retang
 ### AH.7.883 — fatoração pela forma normal corrigida
 
 CI `53217136631` aprovada. A AH.883 compõe a ponte AH.882 com a isotopia ambiente explícita da forma normal corrigida AH.867. O jacobiano é 1, a inversa é explícita e os seis extremos permanecem fixos. O representante PL e a curva C analítica corrigida têm os mesmos extremos e marcos algébricos; a isotopia de arcos no disco relaciona-os, e as três isotopias são estendidas em faixas de altura disjuntas. A composição relaciona SVG Before e SVG After por isotopia ambiente relativa aos seis extremos, através da forma normal corrigida. Não é uma conjugação ponto a ponto nem uma fórmula única explícita para a isotopia composta. Verificador: [AH.883](verificadores/tn_v_008_composite_normal_form_isotopy.py); diário: [AH.7.883](diario_de_pesquisa/etapa-583cz3ah7-883-composicao-isotopia-forma-normal-2027-01-01.md).
+
+
+### AH.7.884 — isotopia explícita por gráficos
+
+A AH.884 substitui, na passagem entre o representante PL da forma normal e o arco analítico corrigido, a invocação abstrata de isotopia de arcos por `f_s=(1-s)g+s f`, com `g` a interpolação PL nos quatro nós (extremos e cruzamentos) e `f(x)=-x+t(1-4x²)`. A monotonicidade estrita dos gráficos e de suas diferenças com A/B garante exatamente um cruzamento AC e um BC, ambos fixos, sem novos cruzamentos; AB permanece no ponto original. Os arcos intermediários não são em geral PL, portanto o resultado é uma isotopia explícita por gráficos. CI final: `53218298563`. Verificador: [AH.884](verificadores/tn_v_008_explicit_graph_arc_isotopy.py); diário: [AH.7.884](diario_de_pesquisa/etapa-583cz3ah7-884-isotopia-explicita-grafos-corrigidos-2027-01-01.md).

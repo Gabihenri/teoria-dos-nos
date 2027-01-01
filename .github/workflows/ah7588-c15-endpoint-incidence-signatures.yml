@@ -1,0 +1,20 @@
+name: Verify AH.7.588-C15 endpoint incidence signatures
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'verificadores/ah7588_c15_endpoint_incidence_signatures.py'
+      - '.github/workflows/ah7588-c15-endpoint-incidence-signatures.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  endpoint-signatures:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Verify exact incidence signatures
+        run: python verificadores/ah7588_c15_endpoint_incidence_signatures.py

@@ -454,3 +454,5 @@
 - **AH.7.710-C15** — os 15 pares de vértices formam nove órbitas sob a involução; cada órbita tem perfil de distância comum, com 225 observações totais. CI 53113860011 aprovada. Diário: `diario_de_pesquisa/etapa-583cz3ah7-710-c15-perfis-distancia-orbitas-pares-2027-01-01.md`.
 
 - **AH.7.711-C15** — índices de Wiener das 15 árvores geradoras: W=29 (1), W=31 (6), W=35 (8); soma 495 e média 33. CI 53114227339 aprovada. Diário: `diario_de_pesquisa/etapa-583cz3ah7-711-c15-indice-wiener-arvores-geradoras-2027-01-01.md`.
+
+- **AH.7.712-C15** — transmissões dos vértices: C0/S2 têm perfil (7:4, 9:6, 11:3, 15:2); C1/C2/S0/S1 têm (9:4, 11:5, 13:3, 15:3). CI 53114880063 aprovada. Diário: `diario_de_pesquisa/etapa-583cz3ah7-712-c15-transmissao-vertices-arvores-geradoras-2027-01-01.md`.

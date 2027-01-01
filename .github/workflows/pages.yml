@@ -1,5 +1,5 @@
 name: Publicar site no GitHub Pages
-# Rebuild editorial HEAD after AH.7.572-600 Bockstein, Sq1 and dependency audit stages
+# Rebuild editorial HEAD after AH.7.572-601 Bockstein, Sq1 and support partition order audit
 # Final editorial rebuild after AH.7.443-C15 through AH.7.446-C15.
 on:
   push:

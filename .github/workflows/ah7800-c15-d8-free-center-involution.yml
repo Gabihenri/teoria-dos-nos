@@ -1,0 +1,18 @@
+name: AH.7.800-C15 D8 free-center involution reduction
+on:
+  push:
+    paths:
+      - 'verificadores/ah7800_c15_d8_free_center_involution_reduction.py'
+      - 'diario_de_pesquisa/etapa-583cz3ah7-800-c15-reducao-involucao-bloco-centro-livre-d8-2027-01-01.md'
+      - '.github/workflows/ah7800-c15-d8-free-center-involution.yml'
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Verify D8 free-center involution reduction
+        run: python verificadores/ah7800_c15_d8_free_center_involution_reduction.py

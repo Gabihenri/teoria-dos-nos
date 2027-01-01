@@ -24,3 +24,10 @@ tem inversa explícita e jacobiano de determinante 1. Ela fixa A e B e envia C_0
 **Limite:** esta certificação é para o modelo analítico normal-form do Capítulo 33. Não identifica ponto a ponto esse modelo com as seis poligonais específicas do SVG TN-V-008. Essa correspondência geométrica permanece uma questão distinta.
 
 Verificador: `verificadores/tn_v_008_projection_triple_event.py`. Workflow: `.github/workflows/tn-v-008-projection-triple-event.yml`.
+
+
+## Resultado da CI — 01/01/2027
+
+CI AH.862 `53197831267`: **success**. A execução simbólica exata confirmou as abscissas projetadas (x_{AB}=0), (x_{AC}=t), (x_{BC}=t/2); em (t=0), os três cruzamentos projetados coincidem em ((0,0)), enquanto os pontos espaciais são ((0,0,1)), ((0,0,0)) e ((0,0,-1)), distintos. A transformação ambiente (F_t(x,y,z)=(x,y+t z(z-1)/2,z)) tem jacobiano de determinante 1, inversa explícita, fixa A e B e leva (C_0) a (C_t).
+
+A AH.862 certifica, portanto, que no modelo normal-form o evento triplo é uma singularidade da projeção e não uma colisão dos fios. Não estabelece uma identificação ponto a ponto com as poligonais SVG TN-V-008.

@@ -416,3 +416,6 @@
 
 
 - **AH.7.697-C15 — Classificação dos cortes mínimos de vértices:** homologada; dois cortes de tamanho 2 no núcleo padrão, ambos contendo S2, com decomposições residuais distintas. CI 53106120451 aprovada. [Registro](diario_de_pesquisa/etapa-583cz3ah7-697-c15-classificacao-cortes-minimos-vertices-2027-01-01.md).
+
+
+- **AH.7.698-C15 — Perfis de folhas dos cortes mínimos:** homologada; {S0,S2} deixa seis componentes unitárias e bloco de tamanho 10; {S1,S2} deixa cinco componentes unitárias e bloco de tamanho 11. CI 53106444989 aprovada. [Registro](diario_de_pesquisa/etapa-583cz3ah7-698-c15-perfis-folhas-cortes-minimos-2027-01-01.md).

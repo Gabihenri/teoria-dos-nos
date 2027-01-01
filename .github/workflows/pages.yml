@@ -1,5 +1,5 @@
 name: Publicar site no GitHub Pages
-# Rebuild editorial HEAD after AH.7.572-576 Bockstein, Sq1 and chain-model audit stages
+# Rebuild editorial HEAD after AH.7.572-577 Bockstein, Sq1 and exact-sequence audit stages
 # Final editorial rebuild after AH.7.443-C15 through AH.7.446-C15.
 on:
   push:

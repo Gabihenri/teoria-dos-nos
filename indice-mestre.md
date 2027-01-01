@@ -470,3 +470,5 @@
 - **AH.7.718-C15** — carga geodésica máxima: 8 em seis árvores (duas arestas máximas) e 9 em nove árvores (uma aresta máxima); três multiconjuntos de cargas. CI 53116764382 aprovada. Diário: `diario_de_pesquisa/etapa-583cz3ah7-718-c15-carga-maxima-arestas-2027-01-01.md`.
 
 - **AH.7.719-C15** — carga geodésica máxima dos vértices: máximo 6 (8 árvores, multiplicidade 2), 7 (1 árvore, multiplicidade 2), 8 (6 árvores, multiplicidade 1). CI 53116845783 aprovada. Diário: `diario_de_pesquisa/etapa-583cz3ah7-719-c15-carga-maxima-vertices-2027-01-01.md`.
+
+- **AH.7.720-C15** — incidência entre maximizadores: classes conjuntas (8,8,2,1):6; (9,6,1,2):8; (9,7,1,2):1. Há exatamente duas incidências em cada árvore. CI 53117435588 aprovada. Diário: `diario_de_pesquisa/etapa-583cz3ah7-720-c15-incidencia-maximizadores-carga-2027-01-01.md`.

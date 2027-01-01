@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1400" height="620" viewBox="0 0 1400 620" role="img" aria-labelledby="title desc">
 <title id="title">Reidemeister move II: creation and cancellation of two crossings</title>
-<desc id="desc">Two panels show two distinct oriented arcs with the same four boundary endpoints. Before the move, a horizontal arc and an arch-shaped arc are disjoint in projection. After the move, the horizontal arc remains the overpassing branch at both crossings, while the second arc dips below it and crosses it twice. White gaps in the second arc mark both underpasses. With both components oriented from left to right, the two crossings have opposite signs. A reversible double arrow indicates the local move.</desc>
+<desc id="desc">Two panels show two distinct oriented arcs with the same four boundary endpoints. Before the move, a horizontal arc and an arch-shaped arc are disjoint in projection; the panel heading is clear of both arcs. After the move, the horizontal arc remains the overpassing branch at both crossings, while the second arc dips below it and crosses it twice. White gaps in the second arc mark both underpasses. With both components oriented from left to right, the two crossings have opposite signs. The two right-hand arrowheads are spatially separated to keep the four endpoints legible. A reversible double arrow indicates the local move.</desc>
 <defs>
   <marker id="move-arrow" markerWidth="14" markerHeight="14" refX="11" refY="7" orient="auto">
     <path d="M1 1 L12 7 L1 13" fill="none" stroke="#344054" stroke-width="2"/>
@@ -23,17 +23,17 @@
 <text x="700" y="48" text-anchor="middle" class="heading">Reidemeister move II</text>
 <rect x="45" y="90" width="570" height="420" rx="16" class="panel"/>
 <rect x="785" y="90" width="570" height="420" rx="16" class="panel"/>
-<text x="330" y="135" text-anchor="middle" class="heading">Before</text>
+<text x="330" y="150" text-anchor="middle" class="heading">Before</text>
 <text x="1070" y="135" text-anchor="middle" class="heading">After</text>
 <!-- Before: two disjoint projected arcs with matching endpoints. -->
-<path class="strand" d="M120 300 C260 300 400 300 540 300" marker-end="url(#orientation)"/>
-<path class="strand" d="M120 210 C220 95 440 95 540 210" marker-end="url(#orientation)"/>
+<path class="strand" d="M120 350 C260 350 400 350 540 350" marker-end="url(#orientation)"/>
+<path class="strand" d="M120 245 C220 175 440 175 540 245" marker-end="url(#orientation)"/>
 <text x="330" y="445" text-anchor="middle" class="label">two disjoint arcs</text>
 <text x="330" y="475" text-anchor="middle" class="small">zero crossings</text>
 <!-- After: draw the underpassing component first, then its gaps, then the uninterrupted overpassing arc. -->
-<path class="strand" d="M860 210 C900 210 900 390 940 390 C1000 390 1000 390 1070 390 C1140 390 1140 390 1200 390 C1240 390 1240 210 1280 210" marker-end="url(#orientation)"/>
+<path class="strand" d="M860 210 C900 210 900 390 940 390 C1000 390 1000 390 1070 390 C1140 390 1140 390 1200 390 C1240 390 1240 210 1300 210" marker-end="url(#orientation)"/>
 <path class="under-gap" d="M890 290 L910 310 M1230 310 L1250 290"/>
-<path class="strand" d="M860 300 C1000 300 1140 300 1280 300" marker-end="url(#orientation)"/>
+<path class="strand" d="M860 300 C1000 300 1140 300 1260 300" marker-end="url(#orientation)"/>
 <text x="1070" y="445" text-anchor="middle" class="label">two transverse crossings</text>
 <text x="1070" y="475" text-anchor="middle" class="small">horizontal arc over at both crossings</text>
 <!-- Reversible local move. -->

@@ -49,3 +49,18 @@ de todas as reflexões, de todos os U_r ou de todas as seções.
 A existência nesta fibra não prova que a extensão integral
 completa cinde em qualquer escopo topológico além dos grupos
 auxiliares codificados. Wh(C15) permanece em aberto.
+
+
+## Errata metodológica — AH.824
+
+A auditoria AH.824 (CI 53152377342) verificou também
+as relações individuais dos geradores. Para os blocos
+livres fixados acima, M2 e M3 têm zero levantamentos
+com R⁴=1 e zero com S²=1. Os 512 pares anteriormente
+contados satisfazem somente SRSR=1 e **não** são seções
+de D8. A interpretação anterior que afirmava seções
+explícitas nessa fibra fica retirada. A contagem afim
+permanece válida apenas para o conjunto definido pela
+equação isolada SRSR=1. A existência de seções D8 em
+outras fibras não é refutada; AH.799 continua sendo
+uma busca separada com testemunhas na janela limitada.

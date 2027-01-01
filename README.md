@@ -987,3 +987,8 @@ Novo [rascunho de síntese das seções 30.135–30.175](docs/livro-volume-I/cap
 ### AH.7.880 — obstrução não marcada com extremos fixos
 
 CI inicial `53214440129` e verificação corrigida `53215334528` aprovadas. A verificação corrigida suprime os vértices de grau 2, que não são intrínsecos ao grafo topológico: o núcleo tem 9 vértices e 9 arestas, com seis extremos fixos e três vértices de grau 4. As seis permutações possíveis foram testadas; nenhuma preserva as arestas. Resultado: **zero isomorfismos topológicos endpoint-fixos**, mesmo esquecendo rótulos de fios e cruzamentos. Também não há compatibilidade de sistemas de rotação em qualquer orientação. Isso é uma obstrução a um homeomorfismo planar entre esses grafos fixos, não à isotopia ambiente 3D. Diário: [AH.7.880](diario_de_pesquisa/etapa-583cz3ah7-880-tn-v-008-isomorfismo-nao-marcado-extremos-fixos-2027-01-01.md). As ressalvas AH.854–858, AH.876 e a questão aberta Wh(C15) permanecem.
+
+
+### AH.7.881 — separação espacial uniforme
+
+CI `53215873163` aprovada. Reexecutando os certificados AH.851/AH.853/AH.858, o novo verificador confirmou seis extremos fixos, 38 trajetórias de vértices, contenção em `[-100,100]^2`, níveis espaciais `2,1,0` e separação vertical mínima 1 entre fios distintos. Com a regularidade e ausência de auto-interseções já verificadas, obtém-se uma isotopia PL de três intervalos embutidos, relativa aos seis extremos; pelo teorema PL de extensão, ela admite extensão ambiente em `R^3` que fixa esses seis pontos. Não se afirma fixação da fronteira inteira do disco de projeção nem conjugação ponto a ponto com a forma normal do Capítulo 33. Diário: [AH.7.881](diario_de_pesquisa/etapa-583cz3ah7-881-tn-v-008-separacao-espacial-uniforme-2027-01-01.md).

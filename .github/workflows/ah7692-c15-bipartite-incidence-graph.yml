@@ -1,0 +1,22 @@
+name: AH.7.692-C15 bipartite incidence graph
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'verificadores/ah7692_c15_bipartite_incidence_graph.py'
+      - 'verificadores/ah7676_c15_independent_cramer_adjacency_audit.py'
+      - 'verificadores/ah7658_c15_geometric_hyperplane_dedup_audit.py'
+      - '.github/workflows/ah7692-c15-bipartite-incidence-graph.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Verify bipartite incidence graph
+        run: python verificadores/ah7692_c15_bipartite_incidence_graph.py

@@ -1,0 +1,69 @@
+# 34. Correspondência geométrica do SVG TN-V-008 com o evento Reidemeister III
+
+**Estado:** auditoria combinatória dos caminhos publicados; não é ainda uma conjugação geométrica global com o modelo afim do Capítulo 33.
+
+## 34.1. Caminhos lidos do SVG
+
+Foram lidos os seis elementos identificados por IDs:
+`riii-before-A`, `riii-before-B`, `riii-before-C`,
+`riii-after-A`, `riii-after-B`, `riii-after-C`.
+
+As coordenadas abaixo são as poligonais efetivamente armazenadas nos atributos `d`, não pontos copiados de um modelo auxiliar.
+
+## 34.2. Cruzamentos Before
+
+| Par | Cruzamento | Ramo superior |
+|---|---:|---|
+| A–B | (230,250) | A |
+| A–C | (450,250) | A |
+| B–C | (22800/67,20760/67) | B |
+
+Ordem dos eventos ao longo dos caminhos, considerando o parâmetro de cada poligonal:
+- A: AB antes de AC.
+- B: AB antes de BC.
+- C: BC antes de AC.
+
+## 34.3. Cruzamentos After
+
+| Par | Cruzamento | Ramo superior |
+|---|---:|---|
+| A–B | (1250,370) | A |
+| A–C | (1030,370) | A |
+| B–C | (76360/67,20780/67) | B |
+
+Ordem dos eventos:
+- A: AC antes de AB.
+- B: AB antes de BC.
+- C: AC antes de BC.
+
+As ordens são invertidas ao longo de cada fio, como exigido pelo movimento III. A regra de sobrepassagem é a mesma nos dois painéis: A está acima de B e C; B está acima de C.
+
+## 34.4. Correção da coordenada B–C no painel After
+
+A auditoria recalculou a interseção B–C a partir dos segmentos efetivos do SVG. O valor correto é
+\[
+(x,y)=\left(\frac{76360}{67},\frac{20780}{67}\right)
+\approx(1139{,}7015,310{,}1493).
+\]
+O valor anterior 144680/127, 39355/127 não corresponde aos segmentos publicados e foi removido do verificador.
+
+No cruzamento A–C do painel Before, a interseção coincide com um vértice da poligonal C. O algoritmo encontra a mesma localização a partir de dois segmentos adjacentes; ela deve ser deduplicada como um único ponto geométrico, não contada como dois cruzamentos.
+
+## 34.5. O que está e não está estabelecido
+
+Está estabelecido para o SVG:
+1. cada par de fios tem exatamente um ponto de cruzamento geométrico distinto por painel;
+2. os três eventos mudam de ordem ao longo de cada fio;
+3. a relação de alturas é consistente: A>B>C;
+4. o ponto triplo é apenas a projeção crítica intermediária do movimento.
+
+Não está estabelecido:
+1. que os seis caminhos poligonais sejam imagens exatas das três retas do modelo normal-form do Capítulo 33 por uma única transformação afim;
+2. que exista uma parametrização temporal explícita interpolando diretamente as duas poligonais do SVG com fronteira fixa;
+3. que o verificador planar, isoladamente, prove isotopia ambiente.
+
+A prova espacial compactamente suportada do Capítulo 33 e esta auditoria do SVG são resultados compatíveis, mas logicamente distintos. Para identificá-los será necessário construir uma isotopia planar dos três fios relativa aos extremos e estendê-la ao espaço, ou fornecer uma isotopia ambiente direta.
+
+## 34.6. Verificação reproduzível
+
+O verificador `verificadores/reidemeister_diagram_geometry.py` lê os caminhos do SVG. A coordenada corrigida B–C After é registrada no teste. A CI deste commit deve ser observada antes de declarar homologação desta revisão.

@@ -1,7 +1,7 @@
 # AH.7.738-C15 — subgrupos abelianos maximais de \(Q_k\)
 
 **Data:** 2027-01-01  
-**Estado:** resultado corrigido; CI anterior falhou e a versão corrigida aguarda CI.
+**Estado:** versão corrigida homologada por CI dedicada (run `53124100950`; job `verify` e etapa de verificação concluídos com sucesso).
 
 Seja \(Q_k=\Gamma/(2^kD)\), \(N=2^kD\),
 \[

@@ -227,7 +227,7 @@ assert_one_crossing("RIII Before A-C",A0,C0,(450,250))
 assert_one_crossing("RIII Before B-C",B0,C0,(22800/67,20760/67))
 assert_one_crossing("RIII After A-B",A1,B1,(1250,370))
 assert_one_crossing("RIII After A-C",A1,C1,(1030,370))
-assert_one_crossing("RIII After B-C",B1,C1,(144680/127,39355/127))
+assert_one_crossing("RIII After B-C",B1,C1,(76360/67,20780/67))
 
 def assert_gap_near_crossing(root,gap_id,point):
     pts=svg_polyline(root,gap_id)

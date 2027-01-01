@@ -36,8 +36,8 @@ Esta matriz audita o estado do material encontrado em docs/pesquisa/ e separa do
 | 30 | Colagem integral e fronteira externa em C15 | Existe: 30-colagem-integral-fronteira-c15.md (≈291 kB) | Reescrever e reduzir radicalmente; separar diário AH do capítulo; manter a identificação topológica e Wh(C15) em aberto. |
 | 31 | Órbitas aritméticas dos multiplicadores em ordens ímpares | Existe: 31-orbitas-aritmeticas-multiplicadores-ordem-impar.md | Separar teorema aritmético de consequências topológicas caso a caso. |
 | 32 | Torção de Whitehead das autoequivalências de L(21,1) | Existe: 32-torcao-whitehead-autoequivalencias-lens-c21.md | Completar derivação celular, referências e revisão externa. |
-| 33 | Anéis de grupo cíclicos e ordens ciclotômicas | Planejado; sem arquivo | Introduzir Z[C_n], aumento e decomposição racional/integral. |
-| 34 | Grupos de Whitehead de grupos cíclicos finitos | Planejado; sem arquivo | Apresentar estrutura, unidades triviais e hipóteses dos teoremas. |
+| 33 | Modelo espacial explícito para Reidemeister III | Existe: 33-modelo-espacial-explicito-reidemeister-III.md | Adaptar ao arco editorial; revisão matemática externa e correspondência com TN-V-008 ainda pendentes. |
+| 34 | Correspondência geométrica do SVG TN-V-008 com Reidemeister III | Existe: 34-correspondencia-svg-modelo-reidemeister-III.md | Consolidar auditoria planar sem confundi-la com prova de isotopia ambiente; revisão e integração editorial pendentes. |
 | 35 | Quadrados de Milnor e Mayer–Vietoris em K-teoria | Planejado; sem arquivo | Desenvolver o produto fibrado e as sequências exatas relevantes. |
 | 36 | Reticulados integrais de unidades e índices | Planejado; sem arquivo | Explicar embeddings, reguladores, saturação e forma de Smith. |
 | 37 | Aplicações de cadeia celulares para espaços lens | Planejado; sem arquivo | Fixar complexos, bases, mapas e convenções de torção. |

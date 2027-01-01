@@ -295,3 +295,14 @@ possui jacobiano 1, inversa explícita e fixa os seis extremos. A CI `5321713663
 Obtém-se a fatoração SVG Before → normal-form PL Before → normal-form corrigida Before → normal-form corrigida After → normal-form PL After → SVG After. A composição é uma isotopia ambiente relativa aos seis extremos, através da forma normal corrigida. O resultado não é uma conjugação ponto a ponto nem uma fórmula única explícita para a isotopia composta; a ponte de arcos é garantida pelo teorema PL.
 
 Verificador: `verificadores/tn_v_008_composite_normal_form_isotopy.py`. Diário: [AH.7.883](../diario_de_pesquisa/etapa-583cz3ah7-883-composicao-isotopia-forma-normal-2027-01-01.md).
+
+
+## 33.27. AH.884 — isotopia explícita entre o arco PL e a curva corrigida
+
+Para cada painel, seja `g` a interpolação linear por partes dos quatro nós do arco C do representante PL: os extremos e os dois cruzamentos marcados. Esses quatro nós pertencem exatamente à curva corrigida `f(x)=-x+t(1-4x²)`, com `t=+1/4` no Before e `t=-1/4` no After. A AH.884 define `f_s=(1-s)g+s f`, `0≤s≤1`.
+
+As funções `f`, `f-x` são estritamente decrescentes no intervalo; os valores nodais de `g` e `g-x` também são estritamente decrescentes. Portanto, as combinações convexas `f_s` e `f_s-x` têm exatamente um zero cada, nos nós AC e BC, respectivamente. Os extremos e os cruzamentos marcados permanecem fixos. Além disso, `f_s(0)` mantém sinal estrito, logo C_s não passa pelo cruzamento AB na origem. A CI `53218298563` verifica esses fatos para Before e After.
+
+Esta é uma isotopia explícita por gráficos; os arcos intermediários em geral não são PL, pois combinam uma função PL com uma quadrática. Ela substitui a aplicação abstrata do teorema de isotopia de arcos apenas na passagem PL→curva analítica corrigida. A ponte SVG→PL de AH.882 continua separada e ainda usa o teorema PL de isotopia de arcos.
+
+Verificador: `verificadores/tn_v_008_explicit_graph_arc_isotopy.py`. Diário: [AH.7.884](../diario_de_pesquisa/etapa-583cz3ah7-884-isotopia-explicita-grafos-corrigidos-2027-01-01.md).

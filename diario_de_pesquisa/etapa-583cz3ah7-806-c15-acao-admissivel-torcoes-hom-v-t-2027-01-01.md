@@ -41,3 +41,15 @@ Assim, não prova inexistência de qualquer equivalência
 admissível mais ampla, não decide cisão integral e não
 implica resultado topológico sobre C15. Wh(C15) permanece
 em aberto.
+
+
+## Errata metodológica — AH.824
+
+O teste de 576 ações admissíveis continua correto para
+os conjuntos de soluções da relação isolada SRSR=1
+definidos em AH.802. Porém, esses conjuntos não são
+famílias de seções D8: AH.824 encontrou zero
+levantamentos com R⁴=1 e zero com S²=1 nos blocos
+livres fixados. Portanto, a interpretação em termos
+de equivalência de famílias de seções é retirada.
+CI 53152377342.

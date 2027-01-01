@@ -847,3 +847,6 @@ Nos casos não triviais, a ação em C₀/Γ(2) tem núcleo V₄ e imagem S₃, 
 
 
 **AH.7.843 — CI aprovada (`53193372882`):** zero pares persistentemente colineares, zero células projetadas. O resultado fecha apenas a verificação de contingência para os dados atuais; a isotopia ambiente e o levantamento de alturas permanecem abertos.
+
+
+**AH.7.844 — síntese TN-V-008:** criado verificador que reexecuta e reconcilia os certificados AH.841, AH.836 e AH.843. A síntese é uma auditoria de consistência entre rotinas, não uma prova de isotopia. CI própria pendente de confirmação.

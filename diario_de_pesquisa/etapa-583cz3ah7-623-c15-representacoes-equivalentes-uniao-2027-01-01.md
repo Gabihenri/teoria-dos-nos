@@ -1,7 +1,7 @@
 # AH.7.623-C15 — representações finitas distintas da mesma união
 
 **Data:** 01/01/2027  
-**Estado:** implementação registrada; CI pendente.
+**Estado:** homologada computacionalmente após CI 53073765653 (success), no escopo das subdivisões e duplicações construídas.
 
 ## Questão
 

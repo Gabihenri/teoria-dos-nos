@@ -3007,4 +3007,4 @@ O verificador testa as duas construções, a ação no núcleo e a
 obstrução à seção. O resultado permanece no nível finito residual.
 
 Diário: `diario_de_pesquisa/etapa-583cz3ah7-776-c15-extensoes-s3-modulo-residual-2027-01-01.md`.
-CI: pendente.
+CI: run `53130068484` concluído com sucesso (job `verify`, etapa `Verify extensions by residual module`).

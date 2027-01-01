@@ -2816,4 +2816,4 @@ O reticulado de submódulos invariantes tem, portanto, quatro elementos:
 invariantes adicionais.
 
 Diário: `diario_de_pesquisa/etapa-583cz3ah7-765-c15-reticulado-submodulos-residuais-2027-01-01.md`.
-CI: pendente.
+CI: run `53127794025` concluído com sucesso (job `verify` e etapa `Verify residual module decomposition`).

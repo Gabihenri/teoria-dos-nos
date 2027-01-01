@@ -8,7 +8,7 @@ import sympy as sp
 
 t=sp.symbols("t", real=True)
 x=sp.symbols("x", real=True)
-f=lambda z: z*(z-1)/2
+f=lambda z: sp.Rational(z)*(sp.Rational(z)-1)/2
 
 def F(point):
     xx,yy,zz=point

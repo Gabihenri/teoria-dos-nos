@@ -150,7 +150,8 @@ def main():
    orbit_sizes.append(len(orb))
   assert len(h_orbit)==len(sections)
   hist={n:orbit_sizes.count(n) for n in sorted(set(orbit_sizes))}
-  print(f"{name}, k={k}: D8 sections={len(sections)}; H-orbits={len(orbit_sizes)}; H-orbit histogram={hist}; lift counts R={len(R)}, S={len(S)}.")
- print("PASS: exact D8 section relations and H-conjugacy orbits verified for M2/M3, k=1.")
- print("LIMIT: conjugation by C0=Gamma(2) and by full Aut(N) remains for a subsequent stage.")
+  assert all(n==32 for n in orbit_sizes),(name,k,hist)
+  print(f"{name}, k={k}: bounded-search sections={len(sections)} (|Uij|<=2); H-orbits={len(orbit_sizes)}; histogram={hist}; lifts R={len(R)}, S={len(S)}.")
+ print("PASS: exact D8 relations and H-orbits verified within the bounded integral-lift search.")
+ print("LIMIT: U entries outside [-2,2] are not exhausted; completeness under C0=Gamma(2) and full Aut(N) remains open.")
 if __name__=="__main__":main()

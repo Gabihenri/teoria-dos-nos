@@ -61,3 +61,5 @@ assert all(g[v] == neighborhood for v in twins)
 assert all(not (g[u] & set(twins)) for u in twins)
 print("AH.701 PASS: exactly one four-vertex true-twin class, adjacent to all S vertices.")
 print("Scope: finite standard bridge-free incidence core only; no topological conclusion.")
+
+# Trigger CI after committing the verifier and workflow.

@@ -54,3 +54,18 @@ A prioridade permanece no livro. A pesquisa de Teoria dos Nós continua preserva
 ## 7. Confirmação do autor sobre TN-V-007
 
 O autor confirmou que abriu a URL pública do Reidemeister II corrigido e verificou diretamente que o rótulo Before está livre e os extremos direitos estão separados. O inventário foi atualizado para registrar essa confirmação. TN-V-007 continua pendente de revisão matemática independente, embora a correção visual esteja validada.
+
+## 8. Verificação adicional da geometria projetada
+
+A conferência das coordenadas dos trechos lineares confirma a ordem dos três cruzamentos ao longo de cada ramo:
+
+| Estado | Ramo A | Ramo B | Ramo C |
+|---|---|---|---|
+| Before | cruza B e depois C | cruza A e depois C | cruza B e depois A |
+| After | cruza C e depois B | cruza C e depois A | cruza A e depois B |
+
+Cada par tem um cruzamento transversal, e a ordem ao longo dos três ramos é invertida entre os dois estados. As lacunas estão posicionadas nos ramos subpassantes. A ordem de altura espacial A>B>C permanece constante. Esta é uma auditoria geométrica das projeções e da informação de sobre/baixo; não substitui uma prova formal de isotopia relativa à fronteira da região local.
+
+## 9. Estado de acesso público
+
+A URL pública exata foi solicitada à ferramenta de navegação, mas retornou erro interno de acesso. O workflow Pages confirma a publicação do arquivo corrigido; a inspeção visual pós-publicação permanece por confirmar externamente.

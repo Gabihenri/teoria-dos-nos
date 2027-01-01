@@ -442,3 +442,6 @@
 
 
 - **AH.7.706-C15** — participação de arestas nas 15 árvores geradoras: C0-S2 aparece em 9; as outras seis arestas em 11. CI 53111673253 aprovada. Diário: `diario_de_pesquisa/etapa-583cz3ah7-706-c15-participacao-arestas-arvores-geradoras-2027-01-01.md`.
+
+
+- **AH.7.707-C15** — perfis de graus das 15 árvores geradoras: multiplicidades globais 8, 6 e 1 para os perfis (2,2,2,2,1,1), (3,2,2,1,1,1) e (3,3,1,1,1,1). CI 53112305866 aprovada. Diário: `diario_de_pesquisa/etapa-583cz3ah7-707-c15-perfis-graus-arvores-geradoras-2027-01-01.md`.

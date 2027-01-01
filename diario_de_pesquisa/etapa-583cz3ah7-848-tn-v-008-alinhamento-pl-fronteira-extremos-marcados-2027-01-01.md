@@ -26,3 +26,8 @@ Isso **não** constrói uma interpolação das cordas internas, não demonstra q
 - Workflow: `.github/workflows/tn-v-008-endpoint-relative-boundary-map.yml`
 
 **Homologação:** condicionada à CI AH.848.
+
+
+## Resultado homologado da CI — 01/01/2027
+
+Workflow AH.848, run `53194447272`: **success**. Foram confirmados 6/6 extremos marcados, 10 vértices em cada subdivisão de fronteira, preservação da ordem cíclica e áreas orientadas estritamente positivas nas 10 faces de cada leque. A extensão PL da fronteira ao retângulo está certificada. A própria rotina registra que não constrói a interpolação interior nem prova isotopia planar relativa à fronteira ou isotopia ambiente.

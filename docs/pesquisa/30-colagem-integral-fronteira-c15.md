@@ -1521,3 +1521,8 @@ Foi implementado um enumerador exato dos segmentos consecutivos determinados por
 ## 30.150. Quociente toroidal dos segmentos (AH.7.583-C15)
 
 Cada segmento levantado é codificado pelos extremos módulo \(\mathbb Z^4\) e pelo vetor de deslocamento, a menos de reversão. O verificador compara os descritores sob a aplicação afim. Esta auditoria ainda não produz o poset completo nem um complexo celular; CI pendente.
+
+
+## 30.151. Auditoria dos extremos dos segmentos (AH.7.584-C15)
+
+Os extremos dos segmentos no cubo são classificados como vértices genuínos do arranjo ou cortes artificiais na fronteira do domínio fundamental. Estes últimos não devem ser tratados como 0-células do toro antes da colagem. CI pendente.

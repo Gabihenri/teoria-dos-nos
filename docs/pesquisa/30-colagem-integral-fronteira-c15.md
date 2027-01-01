@@ -3247,7 +3247,10 @@ A variação dos levantamentos foi auditada:
   M3,k=2 (2,4,1,72).
 
 A amostra mostra que o defeito varia sob modificações integrais
-de C0, mas não esgota o grupo infinito C0. Se a~ e b~ forem
+de C0, mas não esgota o grupo infinito C0. Um exemplo em M1,k=1 usa u_a=1 e u_b com
+U_b=[[1,1],[0,1]], F_b=0; o cubo modificado induz
+U_w=[[1,3],[0,1]] na parte livre do centro, enviando
+f1↦f1 e f2↦3f1+f2. Se a~ e b~ forem
 modificados por u_a,u_b∈C0, com x=b~a~,
 c=u_b alpha_b(u_a) e alpha_g(u)=g~u g~^{-1}, então
 \[
@@ -3256,6 +3259,6 @@ c=u_b alpha_b(u_a) e alpha_g(u)=g~u g~^{-1}, então
 \]
 A fórmula vale sem supor que C0 seja abeliano.
 
-CI: run 53134667625 concluído com sucesso (job verify, etapa Verify exact integral lifts and cube defect). O verificador confirma a apresentação integral dos modelos auxiliares e os levantamentos construídos. Isso não identifica M1–M3 com a colagem topológica original C15. Além disso, a e b são apenas um transpositor em cada fator D8; não foram construídas seções completas dos fatores nem verificadas todas as relações internas e de amalgamação. Portanto a cisão da extensão integral global continua sem decisão, e a classe de Whitehead do problema original C15 permanece em aberto.
+CI: run 53135206283 concluído com sucesso (job verify, etapa Verify exact integral lifts and cube defect). O verificador confirma a apresentação integral dos modelos auxiliares e os levantamentos construídos. Isso não identifica M1–M3 com a colagem topológica original C15. Além disso, a e b são apenas um transpositor em cada fator D8; não foram construídas seções completas dos fatores nem verificadas todas as relações internas e de amalgamação. Portanto a cisão da extensão integral global continua sem decisão, e a classe de Whitehead do problema original C15 permanece em aberto.
 
 Diário: diario_de_pesquisa/etapa-583cz3ah7-789-c15-levantamentos-defeito-palavra-ba-cubo-2027-01-01.md.

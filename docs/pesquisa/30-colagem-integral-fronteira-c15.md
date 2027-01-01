@@ -589,9 +589,9 @@ Esta é a estrutura aditiva integral, não o anel: os produtos cup envolvendo cl
 
 ## 30.40. Produto cup dos geradores livres de \(H^1\) (AH.7.471-C15)
 
-Para os pares de geradores de \(H^1\) determinados na AH.7.458, a AH.7.471 calcula o produto exterior na rede invariante \(\Lambda^2T_i^*\) e impõe a condição de estar no núcleo integral de \(d_2^{0,2}\), isto é, que a contração pertença à rede de cobordos \((I+H_i^T)T_i^*\). A condição é resolvida por Smith e Hermite, não por anulação da contração como vetor integral.
+Para os pares de geradores de \(H^1\) determinados na AH.7.458, a AH.7.471 calcula o produto exterior na rede invariante \(\Lambda^2T_i^*\) e impõe a condição de estar no núcleo integral de \(d_2^{0,2}\), isto é, que a contração pertença à imagem da norma \((I+H_i^T)\mathbb Z^4\) no reticulado invariante. O denominador é a norma aplicada ao módulo inteiro, não apenas ao subreticulado invariante. A condição é resolvida por Smith e Hermite, não por anulação da contração como vetor integral.
 
-Nas bases integrais obtidas para \(E_\infty^{0,2}\), as coordenadas da projeção de \(x_1\smile x_2\) são \((1,6)\), \((-1,6)\) e \((1,-6)\), para \(M_1,M_2,M_3\), respectivamente. Em particular, essa projeção é primitiva em cada rede livre de grau dois e gera a linha exterior racional, compatível com a AH.7.456.
+Com a correção da rede-norma registrada em AH.568, as coordenadas da projeção de \(x_1\smile x_2\) são \((1,6)\), \((-2,6)\) e \((2,-6)\), para \(M_1,M_2,M_3\), respectivamente. A projeção é primitiva apenas em M1; em M2/M3 é duas vezes uma classe primitiva. Em todos os casos gera a linha exterior racional, compatível com AH.7.456.
 
 O resultado é apenas a projeção para \(H^2/T_i\cong E_\infty^{0,2}\). A possível componente em \(T_i\), bem como os quadrados \(x_1^2,x_2^2\), não foi determinada. Em grau um, a anticomutatividade graduada não permite descartar esses quadrados, pois eles podem ser 2-torção. Verificador: \`verificadores/ah7471_c15_cup_h1_h1.py\`.
 
@@ -621,7 +621,7 @@ A componente torsional de \(x_1\smile x_2\) é detectável pela redução módul
 
 ## 30.43. Mapa completo \(H^1\otimes H^1\to H^2\) (AH.7.474-C15)
 
-As etapas AH.7.471–472 determinam que \(x_1^2=x_2^2=0\) e que \(z_i=x_1\smile x_2\) tem projeção livre primitiva, logo ordem infinita. Pela comutatividade graduada, \(x_2\smile x_1=-z_i\). Assim, a imagem do mapa cup em grau (1,1) é \(\mathbb Z z_i\cong\mathbb Z\), e o núcleo é gerado por \(x_1\otimes x_1\), \(x_1\otimes x_2+x_2\otimes x_1\) e \(x_2\otimes x_2\). Permanece desconhecida apenas a componente de \(z_i\) no subgrupo \(T_i\). Verificador: \`verificadores/ah7474_c15_cup_map_structure.py\`.
+As etapas AH.471–472 determinam que \(x_1^2=x_2^2=0\) e que \(z_i=x_1\smile x_2\) tem projeção livre não nula, logo ordem infinita. Pela comutatividade graduada, \(x_2\smile x_1=-z_i\). A imagem do mapa cup em grau (1,1) é \(\mathbb Z z_i\cong\mathbb Z\), e o núcleo é gerado por \(x_1\otimes x_1\), \(x_1\otimes x_2+x_2\otimes x_1\) e \(x_2\otimes x_2\). A projeção livre tem divisibilidade 1, 2 e 2 em M1, M2 e M3; a componente torsional foi determinada em AH.501–502. Verificador: \`verificadores/ah7474_c15_cup_map_structure.py\`.
 
 
 ## 30.43. Representante explícito do produto cup (AH.7.475-C15)
@@ -812,8 +812,8 @@ A avaliação do cociclo \(c(u,v)=\varphi(u)\psi(v)\) nesses representantes é M
 
 Com base \((x_1,x_2)\) de \(H^1(M_i;\mathbb Z)\cong\mathbb Z^2\), os quadrados são nulos e \(x_2x_1=-x_1x_2\). As coordenadas de \(x_1x_2\), combinando a projeção livre de AH.471 e a componente torsional dual de AH.501, são:
 - M1: livre \((1,6)\), torção \((0,1)\in(\mathbb Z/2)^2\);
-- M2: livre \((-1,6)\), torção \(0\in\mathbb Z/2\);
-- M3: livre \((1,-6)\), torção \(0\in\mathbb Z/2\).
+- M2: livre \((-2,6)\), torção \(0\in\mathbb Z/2\);
+- M3: livre \((2,-6)\), torção \(0\in\mathbb Z/2\).
 
 Assim, para \(u=ax_1+bx_2\) e \(v=cx_1+dx_2\),
 \[
@@ -903,10 +903,10 @@ A redução de coeficientes é multiplicativa:
 \]
 Pela sequência \(0\to H^2(\mathbb Z)/2\to H^2(\mathbb F_2)\xrightarrow{\beta}H^3(\mathbb Z)[2]\to0\), essa redução é injetiva sobre \(H^2(\mathbb Z)/2\). Reduzindo as coordenadas integrais de AH.502:
 - M1: coordenadas livres \((1,6)\mapsto(1,0)\), componente torsional \((0,1)\mapsto(0,1)\);
-- M2: livres \((-1,6)\mapsto(1,0)\), componente torsional zero;
-- M3: livres \((1,-6)\mapsto(1,0)\), componente torsional zero.
+- M2: livres \((-2,6)\mapsto(0,0)\), componente torsional zero;
+- M3: livres \((2,-6)\mapsto(0,0)\), componente torsional zero.
 
-Logo \(\bar x_1\bar x_2\ne0\) em \(H^2(M_i;\mathbb F_2)\) nos três modelos. M1 conserva também a componente proveniente da redução da classe integral torsional. Isso não determina produtos com as classes adicionais de \(H^1(\mathbb F_2)\) que não levantam integralmente, portanto o mapa completo \(H^1(\mathbb F_2)\otimes H^1(\mathbb F_2)\to H^2(\mathbb F_2)\) segue em aberto. O resultado é compatível com AH.499: \(Sq^1(\bar x_1\bar x_2)=0\) porque a classe é redução de uma classe integral. Verificador: \`verificadores/ah7511_c15_reduce_integral_cup_mod2.py\`.
+Logo \(\bar x_1\bar x_2\) é não nulo em M1, com coordenadas livres \((1,0)\) e torsionais \((0,1)\), e é zero em M2/M3. Isso não determina todos os produtos com as classes adicionais de \(H^1(\mathbb F_2)\) que não levantam integralmente; essa tabela é avançada na AH.568. O resultado é compatível com AH.499: \(Sq^1(\bar x_1\bar x_2)=0\) porque a classe é redução de uma classe integral. Verificador: \`verificadores/ah7511_c15_reduce_integral_cup_mod2.py\`.
 
 
 ## 30.79. Quadrados das classes adicionais de \(H^1(\mathbb F_2)\) (AH.7.512-C15)
@@ -1354,3 +1354,22 @@ A AH.567 transforma a classificação de AH.566 em coordenadas lineares. Na orde
 As bases são escolhas de complemento e não são canônicas. A comparação com a decomposição da UCT/Bockstein e com geradores geométricos ainda está em aberto. CI `53063813698` aprovada; AH.567 homologada computacionalmente.
 
 Detalhes: [AH.7.567-C15](../../diario_de_pesquisa/etapa-583cz3ah7-567-c15-bases-explicitas-h2-2026-12-31.md).
+
+
+## 30.135. Pareamento global de \(H^2\), bases de extensão e UCT/Bockstein (AH.7.568-C15)
+
+A AH.568 constrói cociclos globais a partir das extensões centrais por \(C_2\) classificadas em AH.566 e os avalia em cadeias bar. As seis cadeias de comutadores de translações e as cadeias de Tor de AH.7516 não bastavam, isoladamente, para M1. Acrescentaram-se ciclos mistos
+\[
+[s\mid t^u]-[t^u\mid s],\qquad Hu=u,
+\]
+que são ciclos porque \(s\) e \(t^u\) comutam. O pareamento com a base AH.567 tem postos 6, 4 e 4, iguais às dimensões de \(H^2(M_i;\mathbb F_2)\); portanto, as famílias de ciclos usadas geram \(H_2(M_i;\mathbb F_2)\).
+
+Na base AH.567, a redução do produto dos geradores integrais de \(H^1\) é
+\[
+M1:\ [b_3]+[b_1],\qquad M2:\ 0,\qquad M3:\ 0.
+\]
+As avaliações nas cadeias de Tor são \((0,1)\), \((0)\), \((0)\), reproduzindo a componente torsional de AH.501–502. Para as classes adicionais de \(H^1(\mathbb F_2)\), os quadrados \(Sq^1(\alpha)=\alpha^2\), que são as reduções dos Bocksteins integrais de grau um, são \([b_0],[b_1]\) em M1 e \([b_3]\) em M2/M3. Seus postos são 2, 1 e 1, como exige a contribuição \(\operatorname{Ext}(H_1,\mathbb F_2)\) da UCT. Não se deve confundir essa operação com o Bockstein \(H^2(\mathbb F_2)\to H^3(\mathbb Z)\).
+
+A auditoria também encontrou e corrigiu a rede-norma no cálculo de AH.471: o denominador de \(H^2(C_2;M)\) é \((1+H^T)M\), para o módulo inteiro \(M=\mathbb Z^4\), e não \((1+H^T)M^{C_2}\). Isso altera as projeções livres para \((1,6),(-2,6),(2,-6)\). Em M2/M3, o produto integral é divisível por dois e sua redução módulo dois é zero; em M1 a redução é \([b_3]+[b_1]\).
+
+Verificador: \`verificadores/ah7568_c15_h2_bar_pairing.py\`. A CI específica AH.568 ainda é necessária para homologação computacional.

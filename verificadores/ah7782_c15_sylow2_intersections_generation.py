@@ -29,8 +29,8 @@ for P,Q in combinations(sylow,2):
 # The union of the three Sylow subgroups is not a subgroup;
 # pairwise products outside the union complete S4.
 union=set().union(*sylow)
-assert len(union)==8+3*4 # identity V4 shared, each adds 4
-assert len(union)==20
+assert len(union)==4+3*4 # common V4 plus four new elements per Sylow
+assert len(union)==16
 assert any(mul(a,b) not in union for a,b in product(union,repeat=2))
 # Each P/V4 has order 2; pairwise generated quotient C2*C2 = S3.
 # The corresponding two distinct reflections generate S3.

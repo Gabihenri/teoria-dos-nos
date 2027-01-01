@@ -609,7 +609,7 @@ AH.858 certifica uma família de embeddings e isotopia ambiente relativa aos sei
 
 AH.873–875 construíram mapas PL de discos marcados e transições de cartas usando os seis extremos. A AH.876 demonstrou que o leque de seis extremos não transporta os traços completos: no After há partes dos fios fora do domínio hexagonal. **Esse resultado refuta apenas a ponte específica de seis extremos; não prova a inexistência de outro homeomorfismo de discos ou triangulação comum.** AH.877 construiu envoltórias convexas que cobrem os traços completos. AH.878 extraiu os grafos planares: 15 vértices, 15 arestas, sequência de graus (1^6,2^6,4^3) em cada painel.
 
-### AH.879 — isomorfismo combinatório marcado estrito
+### AH.7.879 — isomorfismo combinatório marcado estrito
 
 CI `53212325699` (**success**) testou a preservação simultânea dos seis extremos rotulados, dos fios A/B/C, dos cruzamentos AB/AC/BC e da orientação L→R em cada fio. As palavras dos vértices marcados são:
 
@@ -626,7 +626,7 @@ A ordem dos dois cruzamentos inverte-se em todos os três fios; por isso, as nov
 Até AH.880, **não foi construída uma correspondência PL global entre os traços completos do TN-V-008 e a forma normal, nem uma isotopia relativa à fronteira para o próprio TN-V-008**. AH.858 refere-se a outra candidata PL ainda não identificada com o SVG; AH.879 não é uma obstrução a isotopia ambiente 3D. Os capítulos 33 e 34 permanecem documentos técnicos parciais, não liberados para submissão e dependentes de revisão matemática externa.
 
 
-### AH.880 — obstrução não marcada com seis extremos fixos
+### AH.7.880 — obstrução não marcada com seis extremos fixos
 
 A CI `53214440129` (success) executou `verificadores/tn_v_008_unmarked_endpoint_fixed_graph_isomorphism.py`. O verificador reconstrói exatamente os grafos completos Before/After, com 15 vértices e 15 arestas, fixa os seis extremos nomeados e esquece os rótulos dos fios A/B/C e dos cruzamentos AB/AC/BC. Como os graus internos são três vértices de grau 4 e seis de grau 2, a busca enumera todas as `3! × 6! = 4320` bijeções internas. Nenhuma preserva a adjacência; também não há isomorfismo compatível com sistemas de rotação preservadores ou reversores de orientação.
 

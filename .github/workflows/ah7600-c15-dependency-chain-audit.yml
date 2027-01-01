@@ -1,0 +1,26 @@
+name: Verify AH.7.600-C15 dependency chain
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'verificadores/ah7594_c15_support_line_translation_quotient.py'
+      - 'verificadores/ah7595_c15_support_equivalence_axioms.py'
+      - 'verificadores/ah7596_c15_support_class_interval_unions.py'
+      - 'verificadores/ah7597_c15_affine_interval_union_invariance.py'
+      - 'verificadores/ah7598_c15_affine_interval_union_transport.py'
+      - 'verificadores/ah7599_c15_affine_involution_segment_data.py'
+      - 'verificadores/ah7600_c15_dependency_chain_audit.py'
+      - '.github/workflows/ah7600-c15-dependency-chain-audit.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  dependency-audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Audit syntax and local dependencies
+        run: python verificadores/ah7600_c15_dependency_chain_audit.py

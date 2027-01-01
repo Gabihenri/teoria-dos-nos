@@ -384,3 +384,5 @@
 - **AH.7.682-C15 — Conectividade por vértices:** homologada computacionalmente; ambas as componentes não triviais têm conectividade 3 e exatamente um corte mínimo de três vértices. CI 53097936512 aprovada. [Registro](diario_de_pesquisa/etapa-583cz3ah7-682-c15-conectividade-vertices-grafos-2027-01-01.md).
 
 - **AH.7.683-C15 — Estrutura dos separadores mínimos:** separadores únicos de cardinalidade 3; decomposições residuais 1+6 (transportado) e 1+19 (padrão); estrutura induzida 1 aresta versus triângulo. CI 53098534025 aprovada. Diário: `diario_de_pesquisa/etapa-583cz3ah7-683-c15-estrutura-separadores-minimos-2027-01-01.md`. Resultado apenas combinatório; questão topológica C15 permanece aberta.
+
+- **AH.7.684-C15 — Conectividade por arestas:** homologada computacionalmente; conectividade 3 em ambas as componentes não triviais, com um único corte mínimo em cada (decomposições 1+9 e 1+22). CI 53098751375 aprovada. [Registro](diario_de_pesquisa/etapa-583cz3ah7-684-c15-conectividade-arestas-2027-01-01.md).

@@ -555,3 +555,12 @@ A AH.874 verificou que o mapa de disco comum se restringe aos seis extremos exat
 A primeira execução falhou porque misturava coordenadas do SVG bruto (AH.873) e coordenadas do disco comum (AH.871). A correção não mascara o problema: a distinção entre cartas foi registrada e a construção AH.874 foi feita diretamente na carta comum. CI AH.874 (`53201644220`): **success**.
 
 **Limites:** a transição da carta bruta para a carta comum ainda não foi composta com AH.873. A concordância dos seis extremos não prova que o mapa de disco leva os traços interiores completos aos fios-alvo, nem que exista uma extensão ambiente tridimensional comum.
+
+
+## 34.44. AH.875 — transição PL da fronteira entre as duas cartas
+
+A AH.875 fecha a compatibilidade de cartas na fronteira. O hexágono de origem é formado pelos seis extremos reais do SVG; o hexágono-alvo é formado pelos extremos dos caminhos transportados ao disco comum. A ordem cíclica marcada é mantida em Before e After.
+
+A auditoria exata confirma convexidade fraca no mesmo sentido e seis triângulos de leque não degenerados em cada carta. Todas as razões de determinantes afins correspondentes são positivas. CI AH.875 (`53201799320`): **success**. Portanto, a correspondência dos seis vértices se estende a um homeomorfismo PL de discos, preservando orientação e rótulos.
+
+**Limite:** a transição certificada é de discos/fronteiras. Ainda falta verificar que o mapa escolhido transporta os traços interiores completos dos três fios de modo compatível com AH.871 e AH.874, e não há extensão ambiente 3D demonstrada.

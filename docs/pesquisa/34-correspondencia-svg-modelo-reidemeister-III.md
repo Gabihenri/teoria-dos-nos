@@ -21,7 +21,6 @@ As coordenadas abaixo são as poligonais efetivamente armazenadas nos atributos 
 Ordem dos eventos ao longo dos caminhos, considerando o parâmetro de cada poligonal:
 - A: AB antes de AC.
 - B: AB antes de BC.
-- C: BC antes de AC.
 
 ## 34.3. Cruzamentos After
 

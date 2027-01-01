@@ -2884,4 +2884,4 @@ de modo que o mapa para \(\operatorname{Aut}(S_3)\) é isomorfismo.
 A CI testa diretamente essas afirmações por enumeração finita.
 
 Diário: `diario_de_pesquisa/etapa-583cz3ah7-769-c15-automorfismos-preservam-fatores-residuais-2027-01-01.md`.
-CI: pendente.
+CI: run `53128590367` concluído com sucesso (job `verify`, etapa `Verify factor-preserving residual automorphisms`).

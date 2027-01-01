@@ -1500,3 +1500,9 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [Etapa editorial 018 — restauração da prova compactamente suportada de Reidemeister III (01/01/2027)](etapa-editorial-livro-volume-I-018-restauracao-prova-suporte-compacto-rIII-2027-01-01.md) — correção da seção 33.5 e explicitação da pendência de correspondência direta com TN-V-008.
 
 - [Retomada editorial 019 — reconciliação do Volume I e capítulo 30 (01/01/2027)](etapa-editorial-retomada-ciclo-019-reconciliacao-capitulo30-inventario-2027-01-01.md) — inventário 01–34/35–43, limpeza da tabela e reconciliação AH.745/30.43/30.301–302.
+
+
+## Registros editoriais de continuidade — 01/01/2027
+
+- [AH.7.821-C15 — auditoria do levantamento quadrático canônico](etapa-583cz3ah7-821-c15-auditoria-levantamento-quadratico-canonico-2027-01-01.md) — consolida a tentativa restrita, o resultado da CI 53150165543 e a correção de escopo pela AH.7.822.
+- [AH.7.830 — auditoria dos extremos e da interpolação poligonal do TN-V-008](etapa-583cz3ah7-830-tn-v-008-auditoria-extremos-interpolacao-poligonal-2027-01-01.md) — análise racional dos extremos, ordem de fronteira, cruzamentos e obstrução ao alinhamento por uma única transformação afim; a interpolação PL relativa aos extremos permanece não demonstrada.

@@ -1836,3 +1836,9 @@ A enumeração exata dos automorfismos que preservam a bipartição do quociente
 ### 30.210 — AH.7.704-C15: árvores geradoras do quociente
 
 Aplicando o Teorema da Árvore de Kirchhoff ao grafo quociente AH.702, o determinante de um cofator da matriz laplaciana foi calculado por eliminação de Bareiss, com aritmética inteira exata. O resultado é **15 árvores geradoras** para o quociente de 6 vértices e 7 arestas. CI 53110837351 aprovada. É um invariante combinatório do quociente finito, não uma conclusão topológica.
+
+
+
+### 30.211 — AH.7.705-C15: órbitas de árvores geradoras
+
+As 15 árvores geradoras do quociente foram enumeradas e submetidas à ação do grupo de automorfismos de ordem 2 de AH.703. A simetria fixa exatamente 3 árvores e permuta as outras 12 em 6 pares. Portanto, existem 9 órbitas no total, com tamanhos 1,1,1,2,2,2,2,2,2. Burnside confirma (15+3)/2=9. CI 53111589944 aprovada. Resultado combinatório finito.

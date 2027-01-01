@@ -54,7 +54,7 @@ def assert_one_crossing(name, a, b, expected):
 def svg_polyline(root, element_id):
     node = root.find(".//*[@id='" + element_id + "']")
     assert node is not None, "missing SVG path " + element_id
-    tokens = re.findall(r"[ML]|-?\\d+(?:\\.\\d+)?", node.attrib["d"])
+    tokens = re.findall(r"[ML]|-?\d+(?:\.\d+)?", node.attrib["d"])
     points = []
     i = 0
     while i < len(tokens):
@@ -67,7 +67,7 @@ def svg_polyline(root, element_id):
 def svg_cubic_segments(root, element_id):
     node = root.find(".//*[@id='" + element_id + "']")
     assert node is not None, "missing SVG path " + element_id
-    tokens = re.findall(r"[MC]|-?\\d+(?:\\.\\d+)?", node.attrib["d"])
+    tokens = re.findall(r"[MC]|-?\d+(?:\.\d+)?", node.attrib["d"])
     assert tokens[0] == "M"
     current = (float(tokens[1]), float(tokens[2]))
     i, segments = 3, []
@@ -203,7 +203,7 @@ assert all(isclose(a,b,abs_tol=1e-8) for a,b in zip(left_point_svg,(900.0,300.0)
 assert all(isclose(a,b,abs_tol=1e-8) for a,b in zip(right_point_svg,(1242.5,300.0)))
 assert isclose(cross((1,0),left_tangent_svg),270.0)
 assert isclose(cross((1,0),right_tangent_svg),-270.0)
-gap_segments = re.findall(r"M(-?\\d+(?:\\.\\d+)?) (-?\\d+(?:\\.\\d+)?) L(-?\\d+(?:\\.\\d+)?) (-?\\d+(?:\\.\\d+)?)",rii_gap_node.attrib["d"])
+gap_segments = re.findall(r"M(-?\d+(?:\.\d+)?) (-?\d+(?:\.\d+)?) L(-?\d+(?:\.\d+)?) (-?\d+(?:\.\d+)?)",rii_gap_node.attrib["d"])
 assert len(gap_segments)==2
 for raw,point,tangent in zip(gap_segments,(left_point_svg,right_point_svg),(left_tangent_svg,right_tangent_svg)):
     a=(float(raw[0]),float(raw[1])); b=(float(raw[2]),float(raw[3]))

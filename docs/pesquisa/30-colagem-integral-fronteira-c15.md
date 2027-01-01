@@ -3937,3 +3937,27 @@ conjugação. A amostra de Γ(2) é finita e a busca de seções
 Wh(C15) continua em aberto.
 
 Diário: diario_de_pesquisa/etapa-583cz3ah7-809-c15-invariantes-conjugacao-centro-livre-2027-01-01.md.
+
+### 30.315 — AH.7.810-C15: invariantes conjuntos no centro livre
+
+Para cada seção D8 enumerada em M2/M3, k=1, foi calculada
+a assinatura conjunta de nove invariantes de palavras em
+(U_r,U_s): traços e determinantes individuais, traços dos
+produtos U_rU_s e U_sU_r, traço e determinante do
+comutador e traço da diferença dos produtos. Em cada modelo,
+as 1024 seções se dividem em três assinaturas, com
+multiplicidades 256, 256 e 512:
+\[
+(0,-1,0,-1,-2,-2,2,1,0),\quad
+(0,-1,0,-1,2,2,2,1,0),\quad
+(0,1,0,-1,0,0,-2,1,0).
+\]
+A CI 53144047382 confirmou a invariância sob os 20
+conjugadores Γ(2) amostrados.
+
+**Limite:** a assinatura finita não é completa para
+conjugação simultânea em GL(2,Z); três assinaturas não
+significam necessariamente três órbitas. A busca permanece
+delimitada e não decide a cisão integral nem Wh(C15).
+
+Diário: diario_de_pesquisa/etapa-583cz3ah7-810-c15-invariantes-conjuntos-centro-livre-2027-01-01.md.

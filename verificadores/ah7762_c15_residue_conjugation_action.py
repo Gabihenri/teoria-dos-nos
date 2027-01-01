@@ -178,8 +178,8 @@ def main():
    conjugation_maps=set()
    for p0 in normalizer:
     pi=pinv(p0)
-    conjugation_maps.add(tuple(sorted(
-     tuple(p0[a[pi[i]]] for i in range(8)) for a in image)))
+    conjugation_maps.add(tuple(
+     tuple(p0[a[pi[i]]] for i in range(8)) for a in sorted(image)))
    assert len(conjugation_maps)==6
    # Enumerate every linear endomorphism (including singular maps)
    # and its commutant/idempotents, not just invertible automorphisms.

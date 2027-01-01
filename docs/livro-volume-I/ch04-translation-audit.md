@@ -46,7 +46,7 @@ Do not upgrade these paragraphs to “complete proofs” without closing this po
 
 ### 3.2 Move I
 
-The phrase “two mirror-image variants” should be checked against the chosen orientation and crossing-sign conventions. The move has the two curl signs; the figure must display a genuine one-crossing curl with one branch explicitly overpassing. The current combined SVG does not meet that standard.
+The phrase “two mirror-image variants” should be checked against the chosen orientation and crossing-sign conventions. The move has the two curl signs; the figure must display a genuine one-crossing curl with one branch explicitly overpassing. The current combined SVG does not meet that standard. A dedicated type-I SVG has since been drafted; its strand pairing and crossing data are still under review.
 
 ### 3.3 Move II
 

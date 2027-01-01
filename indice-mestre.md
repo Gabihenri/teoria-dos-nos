@@ -299,7 +299,7 @@
 
 - [Etapa AH.7.582-C15 — estratos unidimensionais — 01/01/2027](diario_de_pesquisa/etapa-583cz3ah7-582-c15-estratos-unidimensionais-2027-01-01.md) — enumeração racional de segmentos no cubo; colagem toroidal pendente.
 
-- [Etapa AH.7.583-C15 — quociente toroidal das arestas — 01/01/2027](diario_de_pesquisa/etapa-583cz3ah7-583-c15-quociente-arestas-toro-2027-01-01.md) — descritores de segmentos e teste de invariância afim; CI pendente.
+- [Etapa AH.7.583-C15 — quociente toroidal das arestas — 01/01/2027](diario_de_pesquisa/etapa-583cz3ah7-583-c15-quociente-arestas-toro-2027-01-01.md) — descritores de segmentos e teste de invariância afim; CI `53131378709` homologada.
 
 - [Etapa AH.7.584-C15 — auditoria dos extremos — 01/01/2027](diario_de_pesquisa/etapa-583cz3ah7-584-c15-auditoria-extremos-incidencias-2027-01-01.md) — separação entre vértices do arranjo e cortes do domínio fundamental.
 

@@ -1,0 +1,20 @@
+name: Verify AH.7.597-C15 affine invariance of support interval unions
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'verificadores/ah7597_c15_affine_interval_union_invariance.py'
+      - '.github/workflows/ah7597-c15-affine-interval-union-invariance.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  affine-unions:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Verify affine permutation of support classes
+        run: python verificadores/ah7597_c15_affine_interval_union_invariance.py

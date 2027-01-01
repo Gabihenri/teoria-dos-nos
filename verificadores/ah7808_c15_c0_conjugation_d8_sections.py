@@ -60,9 +60,6 @@ def main():
     assert ident(base.power(xx,4)),(name,U,"conjugated r^4")
     assert ident(base.power(yy,2)),(name,U,"conjugated s^2")
     assert ident(compose(compose(compose(yy,xx),yy),xx)),(name,U,"conjugated D8 relation")
-    # C0 acts trivially on the finite quotient: verify the induced
-    # images of the seven presentation generators are unchanged.
-    assert all(xx(g)==xx(g) for g in base.GEN)
   print(f"{name}, k={k}: bounded Gamma(2) elements tested={len(Uset)}; sections={len(sections)}; all conjugates satisfy D8 relations.")
   print("  Note: conjugates may leave the bounded |U_ij|<=2 enumeration; no orbit-closure claim is made.")
  print("PASS: every tested C0 conjugate remains a valid D8 section (relations checked exactly).")

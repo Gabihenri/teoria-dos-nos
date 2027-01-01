@@ -10,13 +10,19 @@
 
 **Portuguese companion title (provisional):** *Nós e Enlaces: Fundamentos Topológicos, Invariantes Clássicos e Torção de Whitehead*
 
-The title is provisional and requires the author's approval before formal submission.
+**Shorter title option for search-result display:** *Knots and Links: Diagrams and Whitehead Torsion* (47 characters), with subtitle *Classical Invariants, Trefoils, and Lens Spaces*. Springer notes that only about 50 title characters are displayed in most search results. Both title options are provisional and require the author's approval.
 
 ## 2. Book description
 
-This book develops knot and link theory from diagrams and Reidemeister moves to classical invariants, lens spaces, and Whitehead torsion. It combines geometric examples with explicit algebraic calculations for advanced undergraduate and graduate readers.
+This book offers a connected study of knots and links, beginning with diagrams, ambient isotopy, and the Reidemeister theorem, and progressing through classical invariants, the trefoil, lens spaces, and Whitehead torsion. Its central question is how geometric knot and link data can be translated into algebraic structures without confusing a diagrammatic model, a finite computation, and a topological proof. The volume combines geometric constructions, group presentations, Seifert surfaces, braid closures, Dehn surgery, cellular chain complexes, cyclic group rings, and explicit calculations with Bass units and Whitehead groups. It emphasizes hypotheses, conventions, reproducible exact computations, and the limits of invariants. The intended readership is advanced undergraduate and beginning graduate students, instructors, and researchers in topology and geometry.
 
-This short description is a draft for the Springer Nature proposal field; verify the character limit in the current form before submission.
+This draft is within the Springer form's 3,000-character limit; recheck after author edits. The internal dossier retains source links for verification, but the Springer proposal form instructs authors not to include hyperlinks in the form other than the email address.
+
+## Keywords (proposal-form draft)
+
+Knot theory; Link theory; Reidemeister moves; Seifert surfaces; Trefoil knot; Alexander polynomial; Fox calculus; Dehn surgery; Lens spaces; Reidemeister torsion; Whitehead torsion; Cyclic group rings; Algebraic K-theory.
+
+Each keyword is under 64 characters. The list contains 13 entries, within the current Springer form's requested range of 5–20. The author/editor should confirm the final SEO terms.
 
 ## 3. Abstract and scope
 
@@ -163,17 +169,28 @@ The formal biography, academic qualifications, institutional affiliation, ORCID,
 
 The final word count, page count, number of black-and-white figures, number of color figures, supplementary material, manuscript delivery date, and expected completion date are not yet estimated. They should be calculated only after deciding which chapters belong in Volume I and condensing Chapter 30.
 
-## 14. Rights and prior public availability
+## 14. Originality and rights / prior public availability
+
+The Springer form asks the author to describe the originality status of the work. The present corpus is not wholly unpublished: research chapters and diagrams are already publicly available in the GitHub repository and project site under the repository's declared CC BY 4.0 licence for text, diagrams, and tables, unless otherwise noted. The proposed book would require substantial editorial restructuring, mathematical review, expansion, and English-language preparation. This public availability and licence must be disclosed to the publisher before submission. The author must clarify which rights remain available and whether the proposed revised book can be accepted under the publisher's contract. No exclusive rights are offered in this draft.
+
+## 15. Rights and prior public availability
 
 The repository currently states that text, diagrams, and tables are licensed CC BY 4.0 unless otherwise noted. The material is publicly accessible through GitHub and a research website. This must be disclosed to the publisher before any proposal or manuscript is submitted. The author must clarify whether the book will be a substantially revised and expanded work, which third-party content is included, and what rights remain available. No exclusive rights are offered in this draft.
 
-## 15. Open access
+## 16. Open access
 
 The author is interested in open access if the publisher offers a compatible route and the required funding and rights conditions can be met. Springer Nature states that OA books involve a book processing charge (BPC); costs and funding must be checked with the editor. The publisher's contract, not this proposal, will determine the actual licence and rights.
 
-## 16. Submission sequence
+## 17. Submission sequence
 
 1. Complete and audit this proposal and the English sample chapters.
 2. Contact Springer Nature's relevant commissioning editor and confirm fit, series, review process, public-availability implications, rights, costs, and expected schedule.
 3. Submit to Springer Nature only after the author approves the complete package.
 4. Do not submit to AMS concurrently while Springer Nature is considering the same proposal. If Springer Nature declines or formally releases it, adapt the proposal to the appropriate AMS Book Program or AMS | MAA Press editor and series.
+
+
+## 18. Springer form fields still to be completed
+
+The current official form also requests the author's first and last name, email, ORCID (recommended), institution/department, city and country; a short biography and CV; originality status; authored/edited status; estimated page count; estimated black-and-white and colour figure counts; electronic supplementary material status; and an expected complete-manuscript submission date. These items are deliberately left pending rather than invented. The form requests 5–20 keywords (maximum 64 characters each), 3–5 one-line unique selling points (maximum 120 characters each), and a book description of up to 3,000 characters. The final form entries must be in English and should not contain hyperlinks except the author's email address.
+
+The Springer form states that proposals are assessed by the appropriate commissioning editor, who may consult colleagues and/or one or more external advisers. The author can request external mathematical review, but cannot select or guarantee the publisher's reviewers.

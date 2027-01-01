@@ -620,3 +620,5 @@ Pesquisa C15: AH.7.711 homologada por CI — índices de Wiener das árvores ger
 Pesquisa C15: AH.7.712 homologada por CI — perfis de transmissão dos vértices nas 15 árvores geradoras, compatíveis com a involução de AH.703.
 
 Pesquisa C15: AH.7.713 homologada por CI — perfis de excentricidade, raios e centros das 15 árvores geradoras, compatíveis com a involução.
+
+Pesquisa C15: AH.7.714 homologada por CI — todos os 225 pares-árvore têm exatamente um caminho geodésico.

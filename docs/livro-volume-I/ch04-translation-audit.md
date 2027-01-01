@@ -30,7 +30,7 @@ The English draft preserves the ten-part structure of the Portuguese source:
 9. common misinterpretations;
 10. epistemic status and dependencies.
 
-No new theorem or stronger claim is introduced. The “Figure plan” paragraph is an editorial note added to make the unresolved figure status visible; it is not part of the mathematical source chapter and should be removed or moved to production notes before a clean submission manuscript.
+No new theorem or stronger claim is introduced. The former “Figure plan” paragraph has been removed from the manuscript body and its production concerns remain in this audit. Dedicated working SVGs exist for all three moves, but none is approved for production.
 
 ## 3. Mathematical review flags — not resolved by translation
 

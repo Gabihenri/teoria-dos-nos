@@ -967,3 +967,8 @@ A auditoria estrutural do Capítulo 30 foi registrada em [docs/livro-volume-I/au
 ### Capítulo 30 — síntese algébrica em revisão
 
 Foi criado o [rascunho de síntese algébrica](docs/livro-volume-I/capitulo-30-sintese-algebrica-rascunho.md), separando a fronteira externa em (K_0), a classe residual do representante em (operatorname{Wh}(C_{15})), os levantamentos integrais parciais e a lacuna topológica da colagem original. É material para revisão matemática, não texto liberado para submissão.
+
+
+### Capítulo 30 — segunda síntese editorial
+
+Foi criado o [rascunho de síntese de Cartan–Leray e cohomologia](docs/livro-volume-I/capitulo-30-sintese-cartan-leray-cohomologia-rascunho.md), cobrindo as seções 30.27–30.104. O texto separa resultados aditivos, produtos cup, Bockstein/UCT, ciclos bar, estruturas spin e extensões centrais, mantendo explícitos os limites dos modelos (M_i) e a lacuna de identificação da colagem original C15.

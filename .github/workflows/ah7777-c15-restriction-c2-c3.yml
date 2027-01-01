@@ -1,0 +1,18 @@
+name: AH.7.777-C15 restriction to C2 and C3
+on:
+  push:
+    paths:
+      - 'verificadores/ah7777_c15_restriction_to_c2_c3.py'
+      - 'diario_de_pesquisa/etapa-583cz3ah7-777-c15-restricao-cohomologica-c2-c3-2027-01-01.md'
+      - '.github/workflows/ah7777-c15-restriction-c2-c3.yml'
+  workflow_dispatch:
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Verify restriction to C2 and C3
+        run: python verificadores/ah7777_c15_restriction_to_c2_c3.py

@@ -628,3 +628,5 @@ Pesquisa C15: AH.7.715 homologada por CI — cargas geodésicas das arestas nas 
 Pesquisa C15: AH.7.716 homologada por CI — perfis de carga geodésica dos vértices nas 15 árvores geradoras, soma global 270.
 
 Pesquisa C15: AH.7.717 homologada por CI — em cada árvore, soma das cargas das arestas menos soma das cargas dos vértices internos é 15.
+
+Pesquisa C15: AH.7.718 homologada por CI — cargas geodésicas máximas das arestas e suas multiplicidades classificadas nas 15 árvores.

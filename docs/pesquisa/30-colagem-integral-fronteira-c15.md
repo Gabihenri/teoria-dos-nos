@@ -1631,3 +1631,8 @@ A parametrização (s_d(x)=\langle x,d\rangle/\langle d,d\rangle) satisfaz (s_{-
 ## 30.172. Compatibilidade da equivalência de suportes com reversão (AH.7.605-C15)
 
 Cada segmento orientado é substituído por seu reverso, trocando os extremos, a direção \(d\mapsto-d\) e o intervalo \([a,b]\mapsto[-b,-a]\). O verificador testa que a relação de equivalência módulo translações inteiras permanece inalterada ao reverter qualquer dos dois registros, e compara a relação não orientada com a canônica de AH.595. O escopo é a família finita de AH.583; CI pendente.
+
+
+## 30.173. Separação entre suportes, segmentos e componentes de intervalos (AH.7.606-C15)
+
+Distingue-se a classe de suporte, a classe de segmento não orientado e a componente conexa da união finita de intervalos. A identidade de segmento preserva extremos módulo \(\mathbb Z^4\), direção primitiva e deslocamento levantado a menos de sinal, evitando colapsar arcos com diferentes voltas. As componentes são uniões dos intervalos enumerados, não células globais certificadas. CI pendente.

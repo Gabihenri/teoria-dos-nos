@@ -131,3 +131,12 @@ Próximos passos:
 7. consultar instruções específicas do publisher escolhido, sem transferir requisitos Springer para AMS ou vice-versa.
 
 **Wh(C15) e a identificação topológica da colagem geométrica original permanecem em aberto.** Esta auditoria não libera o Volume I para submissão.
+
+
+## Addendum — build 304 e reinspeção visual (02/01/2027)
+
+Build 304 (run `53266069306`, artefato `18452063287`) concluiu com sucesso. O PDF tem 217 páginas, 19 entradas BibTeX processadas, zero warnings BibTeX e nenhuma referência/citação indefinida. Restou apenas um overfull de 0,10214 pt no capítulo 30; capítulos 33 e 34 não têm overfull. O excesso de 3,70724 pt do capítulo 34 foi eliminado. Hyperref warnings caíram de 36 no build 289 para 15; cinco avisos de fonte permanecem. `Tagged: no` — PDF/UA continua pendente.
+
+A inspeção visual dedicada do capítulo 5 foi repetida nas páginas físicas 39–44: as duas tabelas têm legendas PT/EN, permanecem legíveis e completas, sem cortes ou colisões observados; alt text bilíngue consta do manifesto e do log. O índice, páginas físicas 215–217, foi reinspecionado e continua legível. O parágrafo de origem do capítulo 34, página física 161, agora quebra o caminho técnico em duas linhas sem transbordamento.
+
+O resultado não libera o livro para submissão: revisão matemática independente, bibliografia, copy-editing, direitos, dados do autor e decisão de escopo continuam pendentes. `Wh(C15)` permanece em aberto.

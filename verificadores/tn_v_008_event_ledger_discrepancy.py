@@ -36,15 +36,14 @@ def main():
     assert grouped_times == 108, grouped_times
     assert grouped_points == 4, grouped_points
     assert grouped_inc == 8, grouped_inc
-    assert nohit == total == 214, (nohit, total)
+    assert (proper, contacts, nohit, total) == (0, 8, 206, 214), (proper, contacts, nohit, total)
 
     print("AH.7.889 diagnostic comparison: REPRODUCIBLE")
     print(f"AH.856 grouping: {grouped_times} algebraic times, {grouped_inc} endpoint incidences, {grouped_points} unique geometric point-events.")
-    print(f"AH.847 reconciliation: {nohit}/{total} determinant-root records classified as having no finite-segment intersection.")
-    print("PREDICATE DISCREPANCY NARROWED: AH.856 now accepts 4 coordinate-validated point-events; AH.847 still reports 214 determinant-root records with no finite-segment intersection.")
-    print("No event classification is promoted and no crossing birth/death conclusion is drawn.")
-    print("Required next work: trace the four AH.856 point-events to their exact source determinant records,")
-    print("compare parameter intervals and segment indices, and identify the differing finite-segment predicate.")
-    print("This diagnostic confirms reproducibility only; it is not a mathematical resolution.")
+    print(f"AH.847 reconciliation: {proper} proper intersections, {contacts} endpoint-contact records, {nohit} noncontacts ({total} total).")
+    print("PREDICATE RECONCILED: AH.856 and AH.841 accept the same 8 endpoint-contact records.")
+    print("The 8 records form 4 geometric point-events; the other 206 source records are noncontacts.")
+    print("No crossing birth/death or ambient-isotopy conclusion is drawn.")
+    print("This diagnostic confirms agreement on the inventoried records only; it does not prove event-list exhaustivity.")
 if __name__ == "__main__":
     main()

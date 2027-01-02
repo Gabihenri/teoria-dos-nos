@@ -177,3 +177,5 @@ def main():
 
 if __name__=="__main__":
     main()
+
+# CI trigger: exact bounded candidate batch 1.

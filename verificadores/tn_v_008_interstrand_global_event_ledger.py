@@ -20,6 +20,10 @@ PAIRS=(("A","B"),("A","C"),("B","C"))
 
 def event_records():
     states=inv.states_on_common_disk()
+    def direct_orient(P,Q,R):
+        return sp.cancel((Q[0]-P[0])*(R[1]-P[1])-(Q[1]-P[1])*(R[0]-P[0]))
+    def direct_sign(v):
+        return 1 if v>0 else -1 if v<0 else 0
     records=[]
     boundary_contacts=0
     for left,right in PAIRS:
@@ -39,6 +43,12 @@ def event_records():
                 for t in (sp.Rational(0),sp.Rational(1)):
                     vals=tuple(tuple(v.subs(T,t) for v in P) for P in (A,B,C,D))
                     boundary_signs=tuple(audit.sign(z,t) for z in boundary_polys)
+                    direct_signs=tuple(direct_sign(v) for v in (
+                        direct_orient(vals[0],vals[1],vals[2]),
+                        direct_orient(vals[0],vals[1],vals[3]),
+                        direct_orient(vals[2],vals[3],vals[0]),
+                        direct_orient(vals[2],vals[3],vals[1]),
+                    ))
                     if audit.closed_segment_hit(*vals) and not audit.strict_cross(boundary_signs):
                         boundary_contacts+=1
                         tests=((boundary_signs[2],A,C,D,"A_on_CD"),
@@ -57,7 +67,7 @@ def event_records():
                         lengths=(sp.cancel(sum((A[k].subs(T,t)-B[k].subs(T,t))**2 for k in range(2))),
                                  sp.cancel(sum((C[k].subs(T,t)-D[k].subs(T,t))**2 for k in range(2))))
                         print("BOUNDARY_CONTACT",pair,"t=",t,"segments=",(i,j),
-                              "orientation_signs=",boundary_signs,"incidences=",tuple(hits),
+                              "orientation_signs=",boundary_signs,"direct_orientation_signs=",direct_signs,"incidences=",tuple(hits),
                               "collinear_tests=",tuple(raw),"squared_lengths=",lengths)
                 polys=(
                     inv.orient_poly(p0[i],p1[i],p0[i+1],p1[i+1],q0[j],q1[j]),

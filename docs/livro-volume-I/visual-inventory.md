@@ -180,3 +180,9 @@ O artefato da CI 53236566753 compilou com sucesso, mas a inspeção visual do PD
 ## 14. TN-T-005 — segunda inspeção do PDF
 
 O PDF isolado `ch05-table-smoke.pdf` do artefato da execução LaTeX 53236845116 foi renderizado e inspecionado. A coluna de invariantes está agora legível; Alexander e Jones aparecem identificados em linhas separadas, e não há sobreposição ou corte de conteúdo. O layout isolado recebe **APROVADO (visual)**. Esta aprovação não cobre correção matemática das normalizações, adequação tipográfica no contexto do capítulo completo nem PDF/UA. O fragmento permanece fora de `main.tex` até a revisão matemática independente das expressões.
+
+## 15. TN-T-005 — inspeção após fixação da convenção de Alexander
+
+O PDF `ch05-table-smoke.pdf` do artefato LaTeX da execução 53237255087 foi inspecionado visualmente. A tabela cabe na largura da página, as quatro colunas permanecem distinguíveis, as fórmulas são legíveis e não há sobreposição nem corte. A classificação do layout isolado permanece **APROVADO (visual)**. Observa-se distribuição vertical desigual entre linhas, sem prejuízo da leitura.
+
+A aprovação não certifica as normalizações matemáticas por si só, não substitui revisão bibliográfica e não libera a incorporação ao manuscrito completo. O PDF de prova informa `Tagged: no`; PDF/UA permanece pendente.

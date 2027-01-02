@@ -4569,3 +4569,10 @@ O gerador/verificador foi ampliado para 12 controles de polinômios racionais (Q
 A CI concluiu com sucesso: 12 controles de (Q_i(t)) racionais, graus 1, 2 e 3, perfis independentes/esparsos por fio e vértice, escalas 1 e 3. Resultado: **12 rejeitados, zero aprovados**. Em todos, a primeira falha é no par AB, segmentos 1/0, determinante 1; raiz simples com sinais ((-1,0,-1,-1)), e extremo D no interior de AB. Classificação exata: contato vértice–interior de segmento.
 
 Essa é uma rejeição dos 12 controles determinados, não de toda a família de polinômios racionais. Não há conclusão de inexistência ou minimalidade. AH.854 não homologada; `Wh(C15)` em aberto.
+
+
+### AH.7.894 — grade ampliada de 24 polinômios racionais (CI 53276215684)
+
+A CI executou 24 controles de (Q_i(t)), graus 1–3, perfis independent/sparse e escalas 1, 3, 7 e 11. Resultado: **24 rejeitados, zero aprovados**. Em cada caso, a primeira falha foi uma raiz simples no par AB, segmentos 1/0, sinais ((-1,0,-1,-1)), com D certificado no interior de AB. Classificação exata: contato vértice–interior de segmento.
+
+A grade é finita e determinística. Não é exaustiva sobre todos os coeficientes racionais nem sobre todos os polinômios (Q_i(t)). Não demonstra inexistência ou minimalidade. AH.854 não homologada; `Wh(C15)` em aberto.

@@ -44,7 +44,7 @@ Esta matriz audita o estado do material encontrado em docs/pesquisa/ e separa do
 | 38 | Método reprodutível para torção de Reidemeister e Whitehead | Criado: 38-metodo-reprodutivel-torcao-reidemeister-whitehead.md; LaTeX de trabalho integrado | Protocolo de entradas, cone, cancelamentos, unidade residual, quociente Whitehead, exemplos C7/C11 e limites. Revisão e inspeção pendentes. |
 | 39 | Caso C15: resultados algébricos e lacuna topológica | Criado: 39-caso-c15-resultados-algebricos-lacuna-topologica.md; LaTeX de trabalho integrado | Síntese dos resultados algébricos C15, base integral de Whitehead, ação/cociclo, modelos auxiliares e lacuna da colagem original. Revisão e inspeção pendentes. |
 | 40 | Caso C21 e comparação com C15 | Fonte Markdown e síntese LaTeX de trabalho criadas; integrada ao mestre | Comparação restrita dos representantes celulares C15/C21, unidades residuais e limites de generalização. Revisão, build e inspeção visual pendentes. |
-| 41 | Órbitas aritméticas versus classificação topológica | Planejado; sem arquivo | Explicar por que congruências não determinam, sozinhas, torção ou homeomorfia. |
+| 41 | Órbitas aritméticas versus classificação topológica | Fonte Markdown e síntese LaTeX criadas; integrada ao mestre | Distinguir órbitas de multiplicadores, equivalência homotópica, equivalência simples e torção de mapas específicos. Revisão e inspeção pendentes. |
 | 42 | Limitações, problemas abertos e protocolos de verificação | Planejado; sem arquivo | Reunir questões abertas, fontes faltantes e limites computacionais. |
 | 43 | Síntese e direções de pesquisa | Planejado; sem arquivo | Fechar o volume distinguindo teoremas, cálculos, conjecturas e perguntas abertas. |
 

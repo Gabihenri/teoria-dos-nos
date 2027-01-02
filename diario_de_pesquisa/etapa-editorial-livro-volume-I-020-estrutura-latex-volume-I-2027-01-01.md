@@ -52,3 +52,9 @@ Faltam converter os capítulos 1–3 e 5–34; os capítulos 35–43 continuam s
 3. Converter o capítulo 1 ou 5 e estabelecer um processo de conversão capítulo a capítulo com revisão matemática.
 4. Consolidar a bibliografia auditada sem preencher lacunas com metadados presumidos.
 5. Atualizar a página pública e verificar diretamente a URL publicada.
+
+## Atualização após a CI corretiva da AH.885
+
+A CI `53221237481` concluiu com sucesso no commit `b2755197efc5f726f9a5a6865c44f3667a62c3c1`. Com o refinamento comum exato, a saída registra 69 triângulos (em vez dos 77 da rotina anterior) e confirma seis lentes com apenas os dois extremos comuns. A mudança remove o risco conhecido de cortar vértices por reamostragem uniforme incompatível.
+
+**A etapa continua não homologada.** O sucesso verifica o novo código, mas a auditoria ainda deve conferir a bijeção cíclica dos vértices de fronteira, a não interseção das diagonais correspondentes e a coerência das seis aplicações PL. A extensão tridimensional relativa aos extremos também deve ser articulada com a construção AH.858, sem extrapolar o resultado local para qualquer diagrama abstrato.

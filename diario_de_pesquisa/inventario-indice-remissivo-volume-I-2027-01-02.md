@@ -301,3 +301,7 @@ A leitura direta dos fontes dos capítulos 29–34 resultou em **38 macros `\\in
 - O build 264 não produziu PDF; por isso não há validação das entradas 23–28, nem novos resultados confiáveis de BibTeX/referências/overfulls para esse run. As mensagens de referências e citações indefinidas no log ocorreram antes do ciclo normal de resolução, porque a compilação foi interrompida.
 - A correção e a curadoria 29–34 são posteriores ao build 264. É necessária uma nova execução para validar as fontes atuais.
 - Pages 5169: run `53263589401`, sucesso no commit `8347c690`, anterior às correções e à curadoria 29–34. Não valida a página editorial atual.
+
+- **Pages 5169** — run `53263589401`, sucesso no commit `8347c690`; anterior à correção do erro de matemática e à curadoria 29–34.
+- **Pages 5182** — run `53263860049`, pendente na última consulta, commit `9f1d34ca`; é a execução que incorpora a página editorial atualizada com 194 macros até o capítulo 34. Ainda não há artefato de publicação confirmado.
+- Acesso direto à página `https://gabihenri.github.io/teoria-dos-nos/livro-volume-I/` foi tentado novamente nesta rodada e retornou “URL is not accessible via this tool”. Não há declaração de verificação direta do site.

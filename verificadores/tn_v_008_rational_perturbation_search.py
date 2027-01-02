@@ -179,3 +179,5 @@ if __name__=="__main__":
     main()
 
 # CI trigger: exact bounded candidate batch 1.
+
+# Re-run after per-strand subdivision cardinality fix.

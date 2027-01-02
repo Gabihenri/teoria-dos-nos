@@ -36,5 +36,6 @@
 <path class="arrow" d="M545 255 L650 255" marker-end="url(#arrow)"/>
 <path class="arrow" d="M650 285 L545 285" marker-end="url(#arrow)"/>
 <text x="600" y="225" text-anchor="middle" class="small">local move</text>
-<text x="915" y="475" text-anchor="middle" class="small">Overpass: continuous upper branch · Underpass: interrupted lower branch</text>
+<text x="915" y="465" text-anchor="middle" class="small">Overpass: continuous</text>
+<text x="915" y="487" text-anchor="middle" class="small">Underpass: short gap</text>
 </svg>

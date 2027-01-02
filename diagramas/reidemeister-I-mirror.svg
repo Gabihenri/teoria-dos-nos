@@ -25,5 +25,6 @@
 <path class="arrow" d="M545 255 L650 255" marker-end="url(#arrow)"/>
 <path class="arrow" d="M650 285 L545 285" marker-end="url(#arrow)"/>
 <text x="600" y="225" text-anchor="middle" class="small">local move / movimento local</text>
-<text x="915" y="475" text-anchor="middle" class="small">mirrored curl; continuous overpass, interrupted underpass / laço espelhado</text>
+<text x="915" y="465" text-anchor="middle" class="small">Mirrored curl · continuous overpass</text>
+<text x="915" y="487" text-anchor="middle" class="small">Short underpass gap · laço espelhado</text>
 </svg>

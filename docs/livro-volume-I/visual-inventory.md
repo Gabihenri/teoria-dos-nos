@@ -5,8 +5,8 @@
 | ID | Arquivo | Dimensões / viewBox | Conteúdo | Estado editorial |
 |---|---|---|---|---|
 | TN-V-001 | diagramas/reidemeister-moves.svg | 1200×430 | Os três movimentos de Reidemeister I, II e III em painéis esquemáticos. | Vetorial existente; revisão topológica, legibilidade e legenda editorial pendentes. |
-| TN-V-002 | diagramas/unknot-reidemeister-I.svg | 1100×420 | Diagrama mínimo do nó trivial e uma torção removível por RI. | Vetorial existente; revisar cruzamento e sequência do movimento. |
-| TN-V-003 | diagramas/hopf-link.svg | 1100×470 | Enlace de Hopf positivo, duas componentes, dois cruzamentos e linking number +1. | Vetorial existente; descrição desc mistura espanhol e português; revisar orientação e sobre/baixo. |
+| TN-V-002 | diagramas/unknot-reidemeister-I.svg | 1200×480 | Arco orientado sem torção e arco com uma torção RI; sobrepassagem contínua e subpassagem interrompida. | Correção de primeira passagem no commit seguinte; permanece CORRIGIR até inspeção visual do PDF/site e revisão independente da realização. |
+| TN-V-003 | diagramas/hopf-link.svg | 1200×540 | Duas componentes circulares orientadas; cruzamento superior com K₁ sobre K₂ e inferior com K₂ sobre K₁. | Correção de primeira passagem; convenção de sinais e linking number devem ser conferidos independentemente; permanece CORRIGIR até inspeção renderizada. |
 | TN-V-004 | diagramas/hopf-group-comparison.svg | 1100×440 | Comparação esquemática de π₁ do complemento de Hopf e unlink de duas componentes. | Vetorial existente; revisar representação visual dos complementos e rótulos algébricos. |
 | TN-V-005 | figuras/base-meridiana-esfera-puncturada.svg | 900×720 | Esquema próprio de base meridiana na esfera com quatro punctures. | Vetorial técnico; pertence ao acervo de pesquisa avançada. Inclusão no Volume I não decidida. |
 | TN-V-006 | diagramas/reidemeister-I.svg | 1200×520 | Arco simples e arco com laço; um único autocruzamento transversal. Sobrepassante contínuo, lacuna estreita somente no subpassante e seta na extremidade verdadeira. | Corrigido após conferência direta do autor: identificada desconexão visual no desenho anterior; novo SVG com IDs semânticos e testes de continuidade/cruzamento; CI editorial 53176381903 aprovada; Pages 53176381893 aprovada; exportação PDF/EPS validada no artefato 18415763112; inspeção HTTP direta da URL pública indisponível nesta sessão. |
@@ -143,3 +143,10 @@ Nenhum recurso visual entra no manuscrito, PDF de prova ou site público sem um 
 ### Critério de liberação
 
 Nenhum dos três itens está aprovado para inclusão no PDF LaTeX. O Capítulo 5 não será convertido para o manuscrito até que TN-V-010 e TN-V-011 sejam corrigidos, inspecionados e reconferidos no PDF/site; a tabela deverá ser convertida como tabela editável e passar pela mesma auditoria. A presente inspeção é uma auditoria de fonte/código SVG e conteúdo editorial, não uma inspeção visual final de exportação. A classificação só pode mudar após renderização e conferência do resultado final.
+
+
+## 9. Primeira correção geométrica — TN-V-002 e TN-V-003
+
+Em 02/01/2027 foram substituídos os SVGs antigos por versões com a lacuna branca aplicada somente ao ramo subpassante, seguida da sobrepassagem contínua, e com setas de orientação explícitas. O Hopf foi redesenhado como duas circunferências projetadas com sobrepassagens alternadas: K₁ sobre K₂ no cruzamento superior e K₂ sobre K₁ no inferior.
+
+Esta é uma correção de primeira passagem, não uma aprovação editorial. A classificação permanece **CORRIGIR** até: (i) inspeção visual do SVG renderizado e do PDF; (ii) cálculo independente dos sinais dos dois cruzamentos sob a convenção declarada; (iii) confirmação da orientação das setas e do linking number; (iv) conferência no site publicado. Não inferir a validade topológica apenas da presença de lacunas ou de CI estrutural.

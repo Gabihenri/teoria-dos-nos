@@ -120,6 +120,56 @@ def root_diagnostic(expr):
     return {"kind":"isolated_roots","intervals":inside}
 
 
+def sign_at_isolated_root(expr, root_poly, lo, hi):
+    """Exact sign of expr at the unique root of root_poly in [lo,hi]."""
+    q=sp.Poly(expr,T,domain=sp.QQ)
+    p=sp.Poly(root_poly,T,domain=sp.QQ)
+    if q.is_zero:
+        return 0
+    g=sp.gcd(p,q)
+    if g.degree()>0 and g.count_roots(lo,hi)>0:
+        return 0
+    # Refine the isolator until q has no zero in it; then its sign is constant.
+    a,b=lo,hi
+    for _ in range(80):
+        if q.count_roots(a,b)==0:
+            return int(sp.sign(q.eval((a+b)/2)))
+        a=(2*a+b)/3
+        b=(a+2*b)/3
+    raise ArithmeticError("could not separate sign at algebraic root")
+
+
+def classify_orientation_root(movie,left,right,i,j,k):
+    A,B=movie[left][i],movie[left][i+1]
+    C,D=movie[right][j],movie[right][j+1]
+    vals=orient_polys(A,B,C,D)
+    root_poly=sp.Poly(vals[k],T,domain=sp.QQ)
+    roots=[]
+    for (lo,hi),mult in root_poly.intervals(eps=sp.Rational(1,10**10)):
+        if hi<=0 or lo>=1:
+            continue
+        signs=tuple(sign_at_isolated_root(v,root_poly.as_expr(),lo,hi) for v in vals)
+        # The zero determinant identifies which endpoint lies on the opposite
+        # supporting line. Test its exact segment parameter using dot products.
+        endpoint_tests=[]
+        for endpoint_name,P,Qp,R,S in (
+            ("C",A,B,C,D),("D",A,B,D,C),
+            ("A",C,D,A,B),("B",C,D,B,A)):
+            # endpoint P lies on supporting line QR; parameter along QR
+            vx=sp.expand(R[0]-Qp[0]); vy=sp.expand(R[1]-Qp[1])
+            wx=sp.expand(P[0]-Qp[0]); wy=sp.expand(P[1]-Qp[1])
+            den=sp.expand(vx*vx+vy*vy)
+            num=sp.expand(wx*vx+wy*vy)
+            sn=sign_at_isolated_root(num,root_poly.as_expr(),lo,hi)
+            sd=sign_at_isolated_root(den,root_poly.as_expr(),lo,hi)
+            se=sign_at_isolated_root(den-num,root_poly.as_expr(),lo,hi)
+            endpoint_tests.append((endpoint_name,sn,sd,se))
+        roots.append({"interval":[str(lo),str(hi)],"multiplicity":mult,
+                      "four_orientation_signs":signs,
+                      "endpoint_parameter_tests":endpoint_tests})
+    return roots
+
+
 def audit_candidate(movie):
     report={"orientation_polynomials":0,"root_free":0,"first_failure":None}
     # Inter-strand all segment pairs: every determinant must stay nonzero.
@@ -134,7 +184,8 @@ def audit_candidate(movie):
                         if report["first_failure"] is None:
                             report["first_failure"]=(f"inter:{left}{right}",i,j,k,
                                 "identically zero" if sp.Poly(p,T).is_zero else
-                                f"{sp.Poly(p,T).count_roots(0,1)} roots in (0,1); {root_diagnostic(p)}")
+                                f"{sp.Poly(p,T).count_roots(0,1)} roots in (0,1); {root_diagnostic(p)}; "
+                                f"incidence={classify_orientation_root(movie,left,right,i,j,k)}")
                     else: report["root_free"]+=1
     # Self-intersections: nonadjacent segment pairs only.
     for name,P in movie.items():

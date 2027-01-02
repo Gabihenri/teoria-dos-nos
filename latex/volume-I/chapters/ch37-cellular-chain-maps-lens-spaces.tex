@@ -1,0 +1,202 @@
+\chapter{Cellular Chain Maps for Lens Spaces}
+\label{ch:cellular-chain-maps-lens-spaces}
+
+\section{Aim and conventions}
+
+A homotopy equivalence between lens spaces induces a homomorphism
+of fundamental groups and, after choices of lifts, a map between
+free chain complexes over group rings. Torsion calculations
+depend on the generators, ring identifications, cellular bases,
+orientations, and torsion convention.
+
+We fix the example
+\[
+f:L(7,1)\longrightarrow L(7,2),
+\]
+with induced homomorphism $g\mapsto(g')^2$. The aim is to
+record the chain map and verify its identities. The torsion
+of its mapping cone is treated separately in the technical
+record AH.7.403 and in Chapter~20.
+
+Set
+\[
+\Lambda=\mathbb Z[t]/(t^7-1),\qquad
+N=1+t+\cdots+t^6.
+\]
+In the domain identify $g$ with $t^2$; in the target identify
+$g'$ with $t$. This difference is essential.
+
+\section{Universal-cover cellular complexes}
+
+A standard CW structure on a three-dimensional lens space
+has one cell in each dimension. With the identifications above,
+the lifted cellular complexes are
+\[
+0\longrightarrow\Lambda
+\xrightarrow{\partial_3=t^2-1}\Lambda
+\xrightarrow{\partial_2=N}\Lambda
+\xrightarrow{\partial_1=t^2-1}\Lambda
+\longrightarrow0
+\]
+for $L(7,1)$, and
+\[
+0\longrightarrow\Lambda
+\xrightarrow{\partial'_3=t-1}\Lambda
+\xrightarrow{\partial'_2=N}\Lambda
+\xrightarrow{\partial'_1=t^4-1}\Lambda
+\longrightarrow0
+\]
+for $L(7,2)$.
+
+The compositions vanish in $\Lambda$:
+\[
+(t^2-1)N=N(t^2-1)=0,\qquad
+(t-1)N=N(t^4-1)=0,
+\]
+because $t^7=1$ and $N(t^k-1)=0$ for every integer $k$.
+The order of the modules is $C_3,C_2,C_1,C_0$.
+
+\section{The cellular map and its components}
+
+The classical Davis--Kirk theorem on maps between lens
+spaces supplies a homotopy equivalence when the relevant
+congruence on the parameters holds. Here
+\[
+2^2\cdot2=8\equiv1\pmod7,
+\]
+and the induced map on fundamental groups is
+$g\mapsto(g')^2$. The cellular construction and choice of
+degree $+1$ are based on that reference, not claimed as a
+new theorem \cite{DavisKirk2001}.
+
+With the ring identifications above, an explicit choice of
+components of the lifted map is
+\[
+F_0=1,\qquad
+F_1=1+t^4+t+t^5,\qquad F_2=F_1,
+\]
+\[
+F_3=t-t^3+t^5.
+\]
+The chain map is multiplication by $F_i$ in each degree.
+The top component has augmentation
+\[
+\varepsilon(F_3)=1-1+1=1,
+\]
+consistent with degree $+1$ in the chosen convention.
+
+\section{Verification of the chain identities}
+
+For $F=(F_0,F_1,F_2,F_3)$ to be a chain map, we require
+\[
+\partial'_iF_i=F_{i-1}\partial_i
+\quad (i=1,2,3).
+\]
+
+\textbf{Degree 1.} The required identity is
+\[
+(t^4-1)F_1=t^2-1.
+\]
+It follows by expanding $F_1=1+t^4+t+t^5$ and reducing
+modulo $t^7-1$.
+
+\textbf{Degree 2.} Since $F_2=F_1$ and $Nt^j=N$ in $\Lambda$,
+\[
+NF_2=NF_1=4N.
+\]
+Consequently
+\[
+\partial'_2F_2=NF_2=F_1N=F_1\partial_2.
+\]
+
+\textbf{Degree 3.} The required identity is
+\[
+(t-1)F_3=(t^2-1)F_2.
+\]
+It follows from
+\[
+F_3=(1+t)F_2-N,
+\]
+since $(t-1)N=0$ and $(t-1)(1+t)=t^2-1$.
+
+Thus all three chain identities hold in $\Lambda$. The
+verification is exact and does not use numerical
+approximations.
+
+\section{What the verification establishes}
+
+The identities show that the selected components define a
+map between the displayed cellular complexes. The top
+augmentation is compatible with degree $+1$. The existence
+of the topological homotopy equivalence, however, uses the
+Davis--Kirk theorem and its construction, not just the three
+algebraic identities in isolation.
+
+It is important to distinguish:
+\begin{enumerate}
+\item the chain map, which follows from the verified identities;
+\item its realization by a cellular homotopy equivalence,
+supported by the classical theorem and the record AH.7.401;
+\item Whitehead torsion, which requires forming the mapping
+cone with compatible bases and signs and reducing it by
+elementary cancellations.
+\end{enumerate}
+The technical record AH.7.403 gives the cone and torsion
+calculation in the Davis--Kirk convention. This chapter does
+not replace those audits.
+
+\section{A convention-change warning}
+
+If the domain group ring were identified by $g\mapsto t$
+instead of $g\mapsto t^2$, the differentials and formulas
+for the $F_i$ would look different. One cannot copy the same
+expressions without transporting the group action and ring
+maps.
+
+Likewise, replacing a torsion convention by its inverse
+changes the multiplicative class represented by a mapping
+cone. Comparisons are meaningful only after both conventions
+have been declared.
+
+\section{Limits and open problems}
+
+\begin{itemize}
+\item The explicit formulas concern only $L(7,1)\to L(7,2)$
+and the multiplier $2$.
+\item They do not classify all maps or homotopy equivalences
+between lens spaces.
+\item They do not calculate the torsion of an arbitrary map;
+the cone and its bases must be constructed.
+\item They do not give a general integral basis of
+$\operatorname{Wh}(C_7)$ or resolve the $C_{15}$ questions.
+\item For a general map $L(p,q)\to L(p,q')$, the ring
+identifications, differentials, and components must be
+rederived and the corresponding identities checked.
+\end{itemize}
+
+\section{Provenance and epistemic status}
+
+This chapter was created because the editorial map reserves
+the topic “Cellular chain maps for lens spaces”, but no
+numbered Chapter~37 source existed. Its internal sources are
+Chapters~19--20, the AH.7.401 record for the explicit map,
+and AH.7.403 for the separate mapping-cone torsion audit.
+
+\begin{description}
+\item[Demonstrated here.] The three chain identities for the
+displayed components and the resulting chain-map property.
+\item[External theorem.] Existence of the selected homotopy
+equivalence, by Davis--Kirk, Section 11.6, Theorem 11.35 and
+equations (11.8)--(11.10).
+\item[Computational verification.] The identities were
+checked by exact arithmetic in AH.7.401; no new CI execution
+is claimed here.
+\item[Conditional interpretation.] The topological
+interpretation depends on the declared conventions and the
+cited realization theorem.
+\item[Open.] Extension to general families, comparison of
+different cellular models, and torsions of other equivalences.
+\end{description}
+
+\textbf{Editorial status: working chapter; not approved for
+submission.}

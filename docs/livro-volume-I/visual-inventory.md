@@ -397,3 +397,24 @@ Fonte: PDF `main.pdf` do artefato `18464306907`, 219 páginas. Renderização e 
 | Cap. 34 — fórmulas de coordenadas e subseções de correspondência | 163–165 | **APROVADO** | Fórmulas centradas e separadas do texto; títulos e transições de seção legíveis; sem colisão visual. |
 
 Não foram encontrados elementos gráficos dedicados adicionais nos trechos auditados dos capítulos 30, 33 e 34. Portanto, não há item a classificar como SUBSTITUIR; os elementos existentes estão APROVADOS visualmente. Esta classificação é tipográfica/visual, não certifica os resultados matemáticos nem amplia o escopo dos certificados AH. AH.854 continua não homologada e a identificação geométrica original de C15 permanece em aberto.
+
+
+## 18. Auditoria visual dedicada — capítulos 35–43 (PDF build 330)
+
+PDF `main.pdf` do artefato `18464306907`, 219 páginas. Foram inspecionadas em folhas de contato as páginas físicas 169–212; as quatro tabelas foram abertas em resolução de 150 dpi para conferência de bordas, quebras, alinhamento e margens.
+
+| Elemento | Página física | Classificação no build 330 | Resultado |
+|---|---:|---|---|
+| Cap. 35 — fórmulas e sequência de Mayer–Vietoris | 169–174 | **APROVADO** | Equações centralizadas e separadas do texto; sem cortes ou sobreposição. Não há figura/tabela/caixa gráfica dedicada. |
+| Cap. 36 — fórmulas de reticulados, regulador e Smith | 175–180 | **APROVADO** | Equações e matrizes legíveis; alinhamento consistente. Não há tabela/figura dedicada. |
+| Cap. 37 — complexos celulares e mapas de cadeia | 181–186 | **APROVADO** | Diagramas de cadeia em notação matemática e blocos de equações legíveis; sem figura externa dedicada. |
+| Cap. 38 — cone de mapeamento e cancelamentos | 187–190 | **APROVADO** | Fórmulas e enumeração do protocolo legíveis; sem tabela/figura dedicada. |
+| Cap. 39 — síntese C15 e ressalva topológica | 191–194 | **APROVADO** | Blocos de estado epistemológico e proveniência legíveis; não há tabela/figura dedicada. |
+| Cap. 40 — tabela de comparação C15/C21 | 197 | **APROVADO** | Bordas e três colunas nítidas; quebras de rótulos longos são legíveis e não invadem margens. |
+| Cap. 41 — tabela “Levels and implications” | 201 | **CORRIGIR** | O cabeçalho da terceira coluna quebra “establish” com hifenização pouco elegante; conteúdo não sobrepõe, mas a leitura pode melhorar. |
+| Cap. 42 — tabela “Epistemic status” | 206 | **APROVADO** | Sete linhas legíveis, colunas alinhadas, bordas completas e nenhuma colisão. |
+| Cap. 43 — tabela “Final epistemic status” | 212 | **APROVADO** | Colunas e linhas legíveis, com quebras naturais e sem corte. |
+
+**Correção aplicada:** no commit `56661776fd2e2e964bb89e09e3567315b160d846`, a tabela do capítulo 41 foi convertida de três larguras rígidas em `tabularx`, mantendo a primeira coluna controlada e distribuindo o espaço restante pelas duas colunas de texto. A correção é editorial e não altera conteúdo. **A nova versão ainda precisa ser recompilada e reinspecionada**; a classificação do build 330 permanece CORRIGIR até essa reconferência.
+
+Não foram encontrados esquemas gráficos/caixas adicionais a substituir nos capítulos 35–43. As classificações APROVADO são estritamente visuais e não homologam os resultados matemáticos.

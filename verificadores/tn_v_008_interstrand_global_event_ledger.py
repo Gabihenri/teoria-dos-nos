@@ -21,6 +21,7 @@ PAIRS=(("A","B"),("A","C"),("B","C"))
 def event_records():
     states=inv.states_on_common_disk()
     records=[]
+    boundary_contacts=0
     for left,right in PAIRS:
         p0,p1=states["before"][left],states["after"][left]
         q0,q1=states["before"][right],states["after"][right]
@@ -28,6 +29,15 @@ def event_records():
             for j in range(len(q0)-1):
                 A=inc.moving(p0[i],p1[i]); B=inc.moving(p0[i+1],p1[i+1])
                 C=inc.moving(q0[j],q1[j]); D=inc.moving(q0[j+1],q1[j+1])
+                for t in (sp.Rational(0),sp.Rational(1)):
+                    vals=tuple(tuple(v.subs(T,t) for v in P) for P in (A,B,C,D))
+                    if audit.closed_segment_hit(*vals) and not audit.strict_cross(tuple(audit.sign(z,t) for z in (
+                        inv.orient_poly(p0[i],p1[i],p0[i+1],p1[i+1],q0[j],q1[j]),
+                        inv.orient_poly(p0[i],p1[i],p0[i+1],p1[i+1],q0[j+1],q1[j+1]),
+                        inv.orient_poly(q0[j],q1[j],q0[j+1],q1[j+1],p0[i],p1[i]),
+                        inv.orient_poly(q0[j],q1[j],q0[j+1],q1[j+1],p0[i+1],p1[i+1]),
+                    ))):
+                        boundary_contacts+=1
                 polys=(
                     inv.orient_poly(p0[i],p1[i],p0[i+1],p1[i+1],q0[j],q1[j]),
                     inv.orient_poly(p0[i],p1[i],p0[i+1],p1[i+1],q0[j+1],q1[j+1]),

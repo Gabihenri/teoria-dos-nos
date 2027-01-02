@@ -153,3 +153,27 @@ A página física 213 (página impressa 195) foi renderizada e inspecionada. A t
 ## Revalidação da remissiva trefoil
 
 No PDF do build 242 a subentrada `knot / trefoil` apareceu corretamente, mas a remissiva autônoma `trefoil` não foi renderizada. Para evitar uma remissiva apontando para subentrada aninhada que o MakeIndex não apresentou, a fonte foi ajustada para `\\index{trefoil|see{knot}}`, apontando para o termo-pai visível. O ajuste está no commit `cba532b4` e depende de novo build para validação. A remissiva `Seifert genus, see genus` foi renderizada corretamente no build 242.
+
+## Curadoria efetiva dos capítulos 11–16 (02/01/2027)
+
+A leitura das seis fontes LaTeX reais resultou em **36 macros `\\index{...}`**. Foram escolhidas definições, resultados ou passagens que introduzem efetivamente os conceitos; não houve indexação de repetições. A hierarquia foi usada quando há relação clara de espécie/tema. Não foram criadas remissivas artificiais: nos seis capítulos não apareceu uma variante lexical independente que justificasse um `see` adicional sem duplicar a entrada principal.
+
+| Capítulo | Entradas inseridas | Local no fonte LaTeX |
+|---:|---|---|
+| 11 | `triangulation!ribbon surface`; `simplicial complex`; `Euler characteristic`; `surface!orientability`; `genus`; `surface!boundary components` | `ch11-triangulated-ribbon-thickening.tex`: linhas 6, 9, 26, 26, 28 e 30; construção da triangulação abstrata, contagens e classificação da superfície. |
+| 12 | `braid group`; `braid!closure`; `braid!endpoint permutation`; `Seifert algorithm!oriented smoothing`; `Seifert surface!bands`; `Seifert surface` | `ch12-trefoil-braid-closure-seifert.tex`: linhas 16, 21, 23, 36, 38 e 54; apresentação da trança, fecho, permutação e construção de Seifert. |
+| 13 | `Alexander polynomial!span inequality`; `Seifert matrix`; `Seifert surface!push-off`; `Alexander polynomial`; `Laurent polynomial!span`; `Seifert algorithm` | `ch13-trefoil-minimal-genus-alexander.tex`: linhas 10, 19, 25, 36, 46 e 59; limite inferior, matriz, normalização e argumento de gênero mínimo. |
+| 14 | `Wirtinger presentation`; `abelianization`; `Fox calculus`; `Alexander matrix`; `Alexander ideal`; `Alexander polynomial` | `ch14-fox-calculus-trefoil.tex`: linhas 13, 21, 27, 57, 63 e 64; apresentação, derivadas, matriz e ideal de Alexander. |
+| 15 | `knot group!trefoil`; `braid relation`; `group center`; `quotient group`; `abelianization` | `ch15-trefoil-group-structure.tex`: linhas 11, 20, 33, 48 e 65; transformação de apresentação, elemento central, quociente e abelianização. |
+| 16 | `peripheral subgroup`; `meridian`; `longitude!preferred`; `Seifert fiber!peripheral slope`; `boundary torus`; `slope`; `slope!distance` | `ch16-trefoil-peripheral-structure.tex`: linhas 12, 14 (duas entradas), 27, 42, 65 e 71; definição periférica, meridiano/longitude e distância entre inclinações. |
+
+**Contagem acumulada:** 84 macros nos capítulos 1–16 (12 preexistentes nos capítulos 1–4, 36 inseridas nos capítulos 5–10 e 36 inseridas nos capítulos 11–16). Esta é uma contagem de macros na fonte, não de linhas finais do índice: MakeIndex consolida termos repetidos e distribui referências de página. A conferência da paginação e de possíveis colisões fica condicionada ao próximo PDF de prova.
+
+### Critérios e ressalvas
+
+- O capítulo 11 descreve uma triangulação da superfície abstrata; a entrada não implica uma realização espacial da curva trevo.
+- O capítulo 12 trata do fecho de trança e da construção diagramática de Seifert, não de uma malha PL coordenada em `R^3`.
+- Os capítulos 13–14 indexam métodos independentes para o polinômio de Alexander; as verificações computacionais não são apresentadas como prova dos teoremas gerais.
+- O capítulo 15 distingue consequências algébricas da apresentação e interpretação topológica clássica.
+- O capítulo 16 distingue dados algébricos de entradas topológicas clássicas sobre o subgrupo periférico.
+- Não foram inseridas remissivas `see` adicionais porque não se identificou sinônimo/variante de consulta que melhorasse a navegação sem duplicar termos já indexados.

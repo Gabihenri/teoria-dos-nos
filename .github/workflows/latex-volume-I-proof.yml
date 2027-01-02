@@ -46,10 +46,22 @@ jobs:
           latexmk_use_xelatex: false
           latexmk_shell_escape: false
           args: -pdf -interaction=nonstopmode -halt-on-error -file-line-error
-      - name: Install PDF inspection utilities
+      - name: Install SVG rendering utilities
         run: |
           sudo apt-get update
-          sudo apt-get install -y poppler-utils
+          sudo apt-get install -y librsvg2-bin poppler-utils
+      - name: Render Reidemeister I source SVGs to PDF
+        run: |
+          rsvg-convert -f pdf -o latex/volume-I/tests/reidemeister-I.pdf diagramas/reidemeister-I.svg
+          rsvg-convert -f pdf -o latex/volume-I/tests/reidemeister-I-mirror.pdf diagramas/reidemeister-I-mirror.svg
+      - name: Compile Reidemeister I figure proof
+        uses: xu-cheng/latex-action@v3
+        with:
+          working_directory: latex/volume-I
+          root_file: tests/reidemeister-I-visual-smoke.tex
+          latexmk_use_xelatex: false
+          latexmk_shell_escape: false
+          args: -pdf -interaction=nonstopmode -halt-on-error -file-line-error
       - name: Validate proof PDF and fonts
         shell: bash
         run: |
@@ -63,6 +75,7 @@ jobs:
           test -s latex/volume-I/math-environments-smoke.pdf
           test -s latex/volume-I/ch05-table-smoke.pdf
           test -s latex/volume-I/ch05-table-context-smoke.pdf
+          test -s latex/volume-I/reidemeister-I-visual-smoke.pdf
       - name: Upload proof PDF and build logs
         uses: actions/upload-artifact@v4
         with:
@@ -76,6 +89,8 @@ jobs:
             latex/volume-I/ch05-table-smoke.log
             latex/volume-I/ch05-table-context-smoke.pdf
             latex/volume-I/ch05-table-context-smoke.log
+            latex/volume-I/reidemeister-I-visual-smoke.pdf
+            latex/volume-I/reidemeister-I-visual-smoke.log
             latex/volume-I/figures/alt-text.md
             diario_de_pesquisa/auditoria-visual-volume-I-capitulo-04-2027-01-02.md
           if-no-files-found: error

@@ -46,12 +46,19 @@ def event_records():
                                (boundary_signs[0],C,A,B,"C_on_AB"),
                                (boundary_signs[1],D,A,B,"D_on_AB"))
                         hits=[]
+                        raw=[]
                         for orient,P,U,V,label in tests:
                             if orient==0:
                                 point=tuple(sp.cancel(v.subs(T,t)) for v in P)
-                                inside=all((point[k]-U[k].subs(T,t))*(point[k]-V[k].subs(T,t))<=0 for k in range(2))
+                                products=tuple(sp.cancel((point[k]-U[k].subs(T,t))*(point[k]-V[k].subs(T,t))) for k in range(2))
+                                inside=all(v<=0 for v in products)
+                                raw.append((label,point,products,inside))
                                 if inside: hits.append((label,point))
-                        print("BOUNDARY_CONTACT",pair,"t=",t,"segments=",(i,j),"incidences=",tuple(hits))
+                        lengths=(sp.cancel(sum((A[k].subs(T,t)-B[k].subs(T,t))**2 for k in range(2))),
+                                 sp.cancel(sum((C[k].subs(T,t)-D[k].subs(T,t))**2 for k in range(2))))
+                        print("BOUNDARY_CONTACT",pair,"t=",t,"segments=",(i,j),
+                              "orientation_signs=",boundary_signs,"incidences=",tuple(hits),
+                              "collinear_tests=",tuple(raw),"squared_lengths=",lengths)
                 polys=(
                     inv.orient_poly(p0[i],p1[i],p0[i+1],p1[i+1],q0[j],q1[j]),
                     inv.orient_poly(p0[i],p1[i],p0[i+1],p1[i+1],q0[j+1],q1[j+1]),

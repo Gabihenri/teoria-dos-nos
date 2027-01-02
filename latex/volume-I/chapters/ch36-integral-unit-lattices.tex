@@ -1,0 +1,262 @@
+\chapter{Integral Unit Lattices and Indices}
+\label{ch:integral-unit-lattices}
+
+\section{Motivation}
+
+The unit group of the ring of integers of a number field is
+finitely generated. After choosing a basis for its free part,
+subgroups of units can be represented by integer vectors.
+Questions about indices then become questions about inclusions
+of lattices.
+
+Chapters~26--29 provide the motivating example: the fundamental
+units of the real subfield of $\mathbb Q(\zeta_7)$, the residual
+condition defining $E_0$, and the index $6$ of two Bass units
+in $\operatorname{Wh}(C_7)$. These are distinct statements.
+This chapter separates the mechanisms: embeddings and
+regulators, integral coordinates, saturation, and Smith normal
+form.
+
+\section{Embeddings and the logarithmic map}
+
+Let $K$ be a number field of degree $n=r_1+2r_2$, with $r_1$
+real embeddings and $r_2$ pairs of complex-conjugate embeddings.
+Choosing one embedding from each complex pair, define
+\[
+\ell:K^\times\longrightarrow\mathbb R^{r_1+r_2},
+\quad
+x\longmapsto
+\bigl(\log|\sigma_1(x)|,\ldots,\log|\sigma_{r_1}(x)|,
+2\log|\tau_1(x)|,\ldots,2\log|\tau_{r_2}(x)|\bigr).
+\]
+For a unit $u\in\mathcal O_K^\times$, the product formula gives
+\[
+\sum_{i=1}^{r_1}\log|\sigma_i(u)|
++2\sum_{j=1}^{r_2}\log|\tau_j(u)|
+=\log|N_{K/\mathbb Q}(u)|=0.
+\]
+Thus the image lies in the hyperplane
+\[
+H=\left\{x\in\mathbb R^{r_1+r_2}:
+\sum_{i=1}^{r_1}x_i+\sum_{j=1}^{r_2}x_{r_1+j}=0\right\}.
+\]
+
+\textbf{Theorem (Dirichlet's unit theorem).} The unit group
+$\mathcal O_K^\times$ is finitely generated and
+\[
+\mathcal O_K^\times\cong\mu(K)\times
+\mathbb Z^{r_1+r_2-1},
+\]
+where $\mu(K)$ is the finite group of roots of unity. Under
+the logarithmic map, the image of the units is a lattice of
+rank $r_1+r_2-1$ in $H$.
+
+\emph{Reference.} Neukirch, \emph{Algebraic Number Theory},
+Chapter I; see also Cohen, \emph{A Course in Computational
+Algebraic Number Theory} \cite{Neukirch1999,Cohen1993}.
+The general theorem is used as a classical result; no new
+proof of Dirichlet's theorem is claimed here.
+
+For a totally real field of degree $d$, the rank is $d-1$ and
+\[
+u\longmapsto(\log|\sigma_1(u)|,\ldots,\log|\sigma_d(u)|),
+\quad \sum_i\log|\sigma_i(u)|=0.
+\]
+
+\section{Regulator and index}
+
+Let $u_1,\ldots,u_r$ be multiplicatively independent units,
+where $r=r_1+r_2-1$. Their logarithmic images generate a
+rank-$r$ sublattice. Omitting one coordinate gives the
+logarithmic matrix $L(u_1,\ldots,u_r)$. Its absolute
+determinant is the covolume of the generated sublattice,
+with the usual complex-place weights.
+
+When $u_1,\ldots,u_r$ form a fundamental system modulo roots
+of unity, this determinant is the regulator $R_K$. If they
+generate a finite-index subgroup of index $m$ in the full
+unit group modulo torsion, then
+\[
+|\det L(u_1,\ldots,u_r)|=mR_K.
+\]
+
+\textbf{Proof of the index relation.} If $\Lambda$ is the
+full logarithmic lattice and $\Lambda'\subseteq\Lambda$ is
+a sublattice of index $m$, a fundamental domain for
+$\Lambda'$ is, up to boundaries, a union of $m$ fundamental
+domains for $\Lambda$. Hence
+$\operatorname{covol}(\Lambda')=m\operatorname{covol}(\Lambda)$.
+The determinants of generator matrices compute these
+covolumes. \qed
+
+This formula determines an index only when the regulator of
+the full lattice is known independently. A decimal
+approximation alone does not prove that a set of units is
+fundamental.
+
+\section{Integral coordinates and lattices}
+
+Fix a fundamental system $e_1,\ldots,e_r$ modulo torsion.
+Each unit in a subgroup has an exponent vector
+\[
+u_j=e_1^{a_{1j}}\cdots e_r^{a_{rj}}
+\quad\longleftrightarrow\quad
+v_j=(a_{1j},\ldots,a_{rj})^T.
+\]
+For $s$ generators, the matrix
+$A=(a_{ij})\in M_{r\times s}(\mathbb Z)$ represents the
+inclusion of the generated subgroup in the reference lattice.
+
+If $s=r$ and $\det A\ne0$, the subgroup has full rank and
+\[
+[\mathbb Z^r:A\mathbb Z^r]=|\det A|.
+\]
+If the rank is smaller than $r$, its index in $\mathbb Z^r$
+is infinite; saturation and Smith invariants describe the
+inclusion into its rational span.
+
+\section{Saturation}
+
+For a subgroup $L\subseteq\mathbb Z^r$, define its saturation
+by
+\[
+\operatorname{Sat}(L)=(L\otimes_\mathbb Z\mathbb Q)
+\cap\mathbb Z^r.
+\]
+It is the largest subgroup of $\mathbb Z^r$ containing $L$
+and having the same rational vector space.
+
+The subgroup $L$ is \emph{saturated} (or primitive) if
+$L=\operatorname{Sat}(L)$. Equivalently,
+$\mathbb Z^r/L$ is torsion-free. In particular, if $L$ has
+full rank, its saturation is all of $\mathbb Z^r$; the index
+measures the difference between the subgroup and its
+saturation.
+
+A collection of rationally independent vectors can generate
+a proper finite-index subgroup of the primitive lattice in
+the same rational span. Rational independence therefore does
+not imply integral generation.
+
+\section{Smith normal form}
+
+\textbf{Theorem (Smith normal form).} For every integer matrix
+$A\in M_{r\times s}(\mathbb Z)$ of rank $q$, there exist
+unimodular matrices $U\in GL_r(\mathbb Z)$ and
+$V\in GL_s(\mathbb Z)$ such that
+\[
+UAV=\operatorname{diag}(d_1,\ldots,d_q,0,\ldots,0),
+\quad d_i>0,\quad d_1\mid d_2\mid\cdots\mid d_q.
+\]
+The integers $d_i$ are uniquely determined and are the
+invariant factors.
+
+\textbf{Proof (constructive outline).} Elementary integer
+row and column operations correspond to multiplication by
+unimodular matrices. Choose a nonzero entry of least
+absolute value and use Euclidean division to reduce entries
+in its row and column. If the pivot fails to divide an entry
+in the remaining block, a row or column operation brings
+that entry into the pivot region, where Euclidean division
+strictly decreases the positive pivot. This process
+terminates. Isolate the resulting pivot and proceed by
+induction on the remaining block. Further elementary
+operations arrange the divisibility chain. Uniqueness follows
+from invariance of the ideals generated by minors of each
+order under unimodular operations. \qed
+
+The Smith form yields
+\[
+\operatorname{coker}(A)\cong
+\mathbb Z^{r-q}\oplus\bigoplus_{i=1}^{q}\mathbb Z/d_i\mathbb Z.
+\]
+For a full-rank square matrix,
+$|\det A|=\prod_i d_i$. For the inclusion
+$L\subseteq\operatorname{Sat}(L)$, the product of the
+nonzero invariant factors is
+$[\operatorname{Sat}(L):L]$.
+
+\section{Example: real units and Bass units for $C_7$}
+
+Chapters~26 and~29 establish that
+$(\alpha,\beta)$ is a fundamental system for the real
+subfield $K^+=\mathbb Q(\zeta_7+\zeta_7^{-1})$, modulo
+$\{\pm1\}$. The residual subgroup corresponding to
+$\operatorname{Wh}(C_7)$ is
+\[
+E_0=\{\alpha^a\beta^b:a+b\equiv0\pmod3\}.
+\]
+An integral basis for $E_0$ is
+\[
+\eta_1=\alpha\beta^{-1},\qquad \eta_2=\beta^3.
+\]
+Their coordinate vectors in the basis $(\alpha,\beta)$ are
+$(1,-1)^T$ and $(0,3)^T$. Their determinant has absolute
+value $3$, so $[E^+:E_0]=3$.
+
+The two Bass units studied in Chapter~29 have coordinates
+in the basis $(\eta_1,\eta_2)$ given by the columns of
+\[
+A=\begin{pmatrix}-3&0\\-2&-2\end{pmatrix}.
+\]
+The gcd of its entries is $1$, and $|\det A|=6$.
+Consequently its Smith invariant factors are $1,6$, and
+\[
+E_0/\langle[u_{2,3}],[u_{3,6}]\rangle
+\cong\mathbb Z/6\mathbb Z.
+\]
+The index is $6$, not $18$: the determinant $18$ in
+Chapter~27 was computed in the larger basis $(\alpha,\beta)$,
+whereas $\operatorname{Wh}(C_7)$ corresponds to the residual
+sublattice $E_0$ of index $3$.
+
+This example shows why the ambient integral lattice must be
+specified before interpreting a determinant as a Whitehead
+index.
+
+\section{Limits and open problems}
+
+\begin{enumerate}
+\item The logarithmic map and regulator concern the unit
+group of a number field. Identifying that group with a
+Whitehead group requires additional theorems about $K_1$,
+$SK_1$, roots of unity, and residual conditions.
+\item A coordinate determinant is an index only relative
+to the explicitly chosen integral basis and ambient subgroup.
+\item Numerical regulator calculations require error control
+and an independently known full lattice; approximations do
+not certify saturation.
+\item Smith normal form classifies an inclusion represented
+by an integer matrix; it does not prove that the matrix
+correctly represents the original topological or algebraic map.
+\item The AH lattices for $C_{15}$ have their own scopes and
+hypotheses. Without identifying the maps and ambient group,
+they do not by themselves determine a global basis of
+$\operatorname{Wh}(C_{15})$ or the torsion of the original
+geometric gluing.
+\end{enumerate}
+
+\section{Provenance and epistemic status}
+
+This chapter was created from the topic reserved in the
+editorial map; no numbered Chapter~36 source existed.
+The $C_7$ example synthesizes Chapters~26 and~29 and does
+not reopen their bibliographic proofs.
+
+\begin{description}
+\item[External theorems.] Dirichlet's unit theorem and the
+Smith normal form theorem.
+\item[Demonstrated here.] The covolume/index relation, the
+elementary characterization of saturation, and the Smith
+invariants in the $C_7$ example.
+\item[Inherited example.] The real unit basis and the index
+$6$ of the Bass units are established in Chapters~26 and~29;
+they are not reproved from new data here.
+\item[New computational verification.] None is claimed.
+\item[Open.] Global $SK_1$ justifications, integral
+Whitehead bases beyond the audited example, and torsions of
+specific cellular equivalences.
+\end{description}
+
+\textbf{Editorial status: working chapter; not approved for
+submission.}

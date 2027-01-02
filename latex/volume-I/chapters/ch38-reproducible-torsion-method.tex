@@ -5,13 +5,13 @@ Reidemeister torsion with local coefficients is computed from an acyclic cellula
 \[\tau(f)\in\operatorname{Wh}(\pi_1(L))=K_1(\mathbb Z[\pi_1(L)]) / \langle\pm g\rangle.\]
 The objects are related but not interchangeable. Evaluation under representations does not automatically determine the integral Whitehead class.
 \section{Required input data}
-Before calculating, record the finite CW complexes, fundamental groups and induced homomorphism, group-ring identifications, lifted cellular bases and orientations, boundary matrices and chain map, torsion convention, cone summand order, and hypotheses used to identify K_1 with units. If any item is not fixed, label the result as conditional. Do not silently repair convention differences.
+Before calculating, record the finite CW complexes, fundamental groups and induced homomorphism, group-ring identifications, lifted cellular bases and orientations, boundary matrices and chain map, torsion convention, cone summand order, and hypotheses used to identify $K_1$ with units. If any item is not fixed, label the result as conditional. Do not silently repair convention differences.
 \section{Constructing the mapping cone}
 For a chain map F, use a declared cone convention:
 \[\operatorname{Cone}(F)_n=C_n(\widetilde L)\oplus C_{n-1}(\widetilde K),\qquad d_n=\begin{pmatrix}d_L&F\\0&-d_K\end{pmatrix}.\]
 Verify d squared is zero and F commutes with boundaries. Acyclicity is necessary for based torsion to be defined. A chain map alone does not prove that the original cellular map is a homotopy equivalence.
 \section{Auditable elementary cancellations}
-For every reduction, record the pivot, why it is a unit in the group ring, row and column operations, basis-change matrices, elementary subcomplex removed, effect in K_1, and residual differential and degree. A pivot equal to 1 contributes no nontrivial class. For a general unit, the contribution depends on degree and convention. A determinant over C is not a substitute.
+For every reduction, record the pivot, why it is a unit in the group ring, row and column operations, basis-change matrices, elementary subcomplex removed, effect in $K_1$, and residual differential and degree. A pivot equal to 1 contributes no nontrivial class. For a general unit, the contribution depends on degree and convention. A determinant over C is not a substitute.
 \section{Identification in the Whitehead group}
 After reduction to
 \[0\longrightarrow R\xrightarrow{u}R\longrightarrow0\]
@@ -27,10 +27,10 @@ AH.7.406 gives F_3(zeta_11)=zeta_11^5 alpha_1^{-3} alpha_2^{-2} alpha_3^{-2} alp
 \section{A reproducible verification protocol}
 \begin{enumerate}
 \item Audit parameters, coprimality, and topological congruences.
-\item Reduce each d_{i-1}d_i and d'_i F_i-F_{i-1}d_i in Z[t]/(t^p-1).
+\item Reduce each $d_{i-1}d_i$ and $d'_i F_i-F_{i-1}d_i$ in $\mathbb Z[t]/(t^p-1)$.
 \item Construct cone matrices with declared signs and verify d squared is zero.
 \item Verify every splitting identity, unit pivot, basis change, and residual differential.
-\item Give an explicit inverse for the residual unit and verify uu^{-1}=1.
+\item Give an explicit inverse for the residual unit and verify $uu^{-1}=1$.
 \item Reduce cyclotomic identities in Z[t]/(Phi_p(t)), without floating point.
 \item Remove only justified trivial units and prove integral basis and saturation before publishing global coordinates.
 \item Record code version, dependencies, command, output, commit hash, and local/CI status.

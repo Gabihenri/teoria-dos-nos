@@ -1,0 +1,164 @@
+\chapter{The Cyclotomic Milnor Square for $\mathbb Z[C_7]$}
+\label{ch:milnor-square-c7}
+
+\section{Purpose and the integral order}
+
+The preceding chapter compared the character images of Bass units
+in the cyclotomic field and its maximal real subfield. To relate
+these calculations to the integral Whitehead group, we must control
+the order
+\[
+R=\mathbb Z[C_7]\cong\mathbb Z[t]/(t^7-1)
+\]
+and its inclusion in the product order
+\[
+S=\mathbb Z\times O,\qquad O=\mathbb Z[\zeta_7].
+\]
+This inclusion is not an isomorphism. Its failure to be surjective
+is measured by a finite residue ring of characteristic seven.
+
+\section{The cartesian square}
+
+Let $\Phi_7(t)=1+t+\cdots+t^6$. The quotient
+$O/(1-\zeta_7)$ is canonically isomorphic to $\mathbb F_7$.
+Evaluation at $t=1$ and $t=\zeta_7$ gives the square
+\[
+\begin{array}{ccc}
+R&\longrightarrow&\mathbb Z\times O\\
+\downarrow&&\downarrow\\
+\mathbb F_7&=&\mathbb F_7,
+\end{array}
+\]
+where the left vertical map is augmentation modulo seven and the
+right vertical map sends
+\[
+(a,b)\longmapsto a\bmod 7
+\quad\text{and}\quad
+b=f(\zeta_7)\longmapsto f(1)\bmod 7.
+\]
+The claim is that this is a cartesian square of rings.
+
+Every element of $R$ has a representative $f(t)\in\mathbb Z[t]$
+of degree at most six, and its image is $(f(1),f(\zeta_7))$.
+Since $\Phi_7(1)=7$ and $\Phi_7(\zeta_7)=0$, the two coordinates
+satisfy the displayed congruence.
+
+Conversely, let $(a,b)\in\mathbb Z\times O$ have compatible
+coordinates. Write $b=f(\zeta_7)$ with $f\in\mathbb Z[t]$.
+Compatibility means $a-f(1)=7k$ for some $k\in\mathbb Z$.
+Then
+\[
+g(t)=f(t)+k\Phi_7(t)
+\]
+satisfies $g(1)=a$ and $g(\zeta_7)=b$. Thus every compatible pair
+comes from $R$.
+
+Finally, if $f(1)=0$ and $f(\zeta_7)=0$, then $t-1$ and
+$\Phi_7(t)$ both divide $f$ in $\mathbb Z[t]$. They are coprime
+in $\mathbb Q[t]$, so their product $t^7-1$ divides $f$.
+The class of $f$ in $R$ is zero. This proves injectivity and the
+fiber-product description.
+
+\section{The Mayer--Vietoris sequence in $K$-theory}
+
+For a Milnor square of rings, the classical exact sequence includes
+\[
+K_2(\mathbb F_7)\longrightarrow K_1(R)
+\longrightarrow K_1(\mathbb Z)\oplus K_1(O)
+\xrightarrow{\delta}K_1(\mathbb F_7).
+\]
+For finite fields, $K_2(\mathbb F_q)=0$. Moreover,
+\[
+K_1(\mathbb F_7)=\mathbb F_7^\times\cong C_6,
+\qquad K_1(\mathbb Z)=\{\pm1\}.
+\]
+It follows that
+\[
+K_1(R)\longrightarrow K_1(\mathbb Z)\oplus K_1(O)
+\]
+is injective and has image exactly $\ker\delta$. The map $\delta$
+is the difference of the two reductions to the residue field.
+
+We retain $K_1(O)$ in this statement. Replacing it automatically
+by $O^\times$ would require a separate justification that
+$SK_1(O)$ is trivial under the convention for $K_1$ being used.
+The Milnor square already gives the integral gluing condition
+without making that additional identification.
+
+\section{The Bass units satisfy the gluing condition}
+
+Consider
+\[
+u_{2,3}(t)=(1+t)^3-\Phi_7(t),\qquad
+u_{3,6}(t)=(1+t+t^2)^6-104\Phi_7(t).
+\]
+Their augmentations are
+\[
+u_{2,3}(1)=2^3-7=1,\qquad
+u_{3,6}(1)=3^6-104\cdot7=1.
+\]
+Under the reduction $O\to\mathbb F_7$, which sends $\zeta_7$ to
+$1$, their images are
+\[
+(1+1)^3=8\equiv1\pmod7,\qquad
+(1+1+1)^6=3^6=729\equiv1\pmod7.
+\]
+Consequently the pairs
+\[
+(1,u_{2,3}(\zeta_7)),\qquad
+(1,u_{3,6}(\zeta_7))
+\]
+belong to $\ker\delta$, as required for units coming from $R$.
+This residual check does not prove that these units generate all
+of $K_1(R)$ or all of $\operatorname{Wh}(C_7)$; it verifies the
+gluing condition imposed by the square.
+
+\section{Scope of the result}
+
+The integral inclusion $R\to\mathbb Z\times O$ is described as a
+fiber product with residue field $\mathbb F_7$. The exact sequence
+shows that $K_1(R)$ injects into $K_1(\mathbb Z)\oplus K_1(O)$
+with image the kernel of the difference of the residue maps.
+The calculation turns the global question into an explicit
+problem about reduction images and the identification of $K_1(O)$.
+
+It does not, by itself, determine the index of the Bass subgroup
+in $\operatorname{Wh}(C_7)$, nor does it compute the coordinates
+of Reidemeister torsion. Those conclusions require further control
+of the image of $K_1(O)$, the roots of unity, $SK_1(O)$, and the
+quotient by the trivial units $\{\pm C_7\}$.
+
+\section{Exact computational checks}
+
+The source program
+\path{simulacoes/quadrado_milnor_c7.py}
+checks in integer arithmetic:
+\[
+\Phi_7(1)=7,\qquad \Phi_7(\zeta_7)=0
+\]
+using the cyclotomic relation; the augmentations
+$u_{2,3}(1)=u_{3,6}(1)=1$; the residue congruences
+$8\equiv1$ and $3^6\equiv1\pmod7$; and the fact that
+$K_1(\mathbb F_7)$ has order six by enumerating the nonzero
+residue classes. These tests certify the finite calculations and
+congruences. The universal property of the fiber product and the
+Mayer--Vietoris sequence are theoretical results, not discoveries
+of the program.
+
+\section{Epistemic status and next problem}
+
+The fiber-product description and the exact-sequence consequence
+are theoretical statements; the augmentation and residue
+calculations are exact finite arithmetic. The next task is to
+determine rigorously the image of
+\[
+K_1(O)\longrightarrow K_1(\mathbb F_7)
+\]
+and separate the contributions of cyclotomic units, roots of unity,
+and $SK_1(O)$. Only then can the gluing condition be translated
+into the quotient by $\{\pm C_7\}$ and compared with the effective
+Bass lattice in $\operatorname{Wh}(C_7)$.
+
+The chapter makes no claim that the two Bass classes form an
+integral basis of $\operatorname{Wh}(C_7)$, and it does not compute
+the torsion coordinates of a specific cellular equivalence.

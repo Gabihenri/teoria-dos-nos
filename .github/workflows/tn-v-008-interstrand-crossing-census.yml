@@ -13,6 +13,7 @@ on:
       - "verificadores/tn_v_008_common_disk_transport.py"
       - "diagramas/reidemeister-III.svg"
       - ".github/workflows/tn-v-008-interstrand-crossing-census.yml"
+  # Manual dispatch remains available for focused reruns.
   workflow_dispatch:
 permissions:
   contents: read

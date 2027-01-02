@@ -77,17 +77,7 @@ jobs:
           sudo apt-get update
           sudo apt-get install -y qpdf poppler-utils
           pdfinfo latex/volume-I/main.pdf | tee /tmp/pdfinfo.txt
-          grep -E '^Tagged:[[:space:]]+yes$' /tmp/pdfinfo.txt
-          qpdf --check latex/volume-I/main.pdf
-          qpdf --qdf --object-streams=disable latex/volume-I/main.pdf /tmp/main-tagged-qdf.pdf
-          grep -a -q '/StructTreeRoot' /tmp/main-tagged-qdf.pdf
-          grep -a -q '/Alt' /tmp/main-tagged-qdf.pdf
-          for id in 'TN-V-006' 'TN-V-009' 'TN-V-007' 'TN-V-008'; do
-            grep -Fq "$id" latex/volume-I/chapters/ch04-reidemeister-moves.tex
-          done
-          echo "Tagged metadata and Figure /Alt entries present; full PDF/UA conformance remains subject to veraPDF and assistive-technology review."
-      - name: Validate proof PDF and fonts
-        shell: bash
+          grep -E '^Tagged:[[:space:]]+yes        shell: bash
         run: |
           set -euo pipefail
           test -s latex/volume-I/main.pdf
@@ -124,6 +114,8 @@ jobs:
             latex/volume-I/main.blg
             latex/volume-I/main.fdb_latexmk
             latex/volume-I/main.fls
+            latex/volume-I/sample-en.pdf
+            latex/volume-I/sample-en.log
             latex/volume-I/math-environments-smoke.pdf
             latex/volume-I/math-environments-smoke.log
             latex/volume-I/ch05-table-smoke.pdf
@@ -144,7 +136,7 @@ jobs:
           for id in 'TN-V-006' 'TN-V-009' 'TN-V-007' 'TN-V-008'; do
             grep -Fq "$id" latex/volume-I/chapters/ch04-reidemeister-moves.tex
           done
-          echo "Tagged metadata and Figure /Alt entries present. Full PDF/UA conformance still requires veraPDF and assistive-technology review."
+          echo "Tagged structure and figure alternate-text entries detected; veraPDF and assistive-technology checks remain required."
       - name: Validate proof PDF and fonts
         shell: bash
         run: |

@@ -54,3 +54,10 @@ The first proof workflow run (53221586747) failed before TeX parsing because the
 
 
 The workflow uses `root_file: latex/volume-I/main.tex` together with latexmk's `-cd` option. Both are necessary: the root file must be located from the checkout root, then latexmk changes to its directory so that `preamble.tex`, chapter inputs, bibliography and index paths resolve correctly.
+
+
+## Reproducible proof-build checkpoint — 2027-01-01
+
+The current GitHub Actions workflow must be tested from the repository root using the exact root path \`latex/volume-I/main.tex\` and latexmk's \`-cd\` option. This README update intentionally triggers the path-filtered proof workflow. Acceptance is not inferred from the push: inspect the resulting Actions run, require a nonempty PDF, a generated \`.bbl\` and \`.ind\`, embedded fonts, and then visually inspect the PDF artifact. If no run appears, record the workflow-dispatch limitation rather than claiming a successful build.
+
+The chapter sample remains an authoring proof only. The proof-build must not be used to imply mathematical approval, linguistic finality, publisher compliance, or submission readiness.

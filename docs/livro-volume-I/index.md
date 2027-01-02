@@ -97,7 +97,7 @@ Este quadro não presume exigências específicas da Springer Nature ou da AMS. 
 
 
 
-**Atualização editorial — build 320 e Pages:** o build 320 compilou com sucesso no commit `4beb3854`; o artefato `18461242581` foi aberto e as páginas 33, 35 e 36 renderizadas para auditoria visual. A fonte foi ajustada novamente depois dessa prova. O gate Pages está sendo corrigido após falhas sucessivas na verificação do índice de certificados; a run 5465 inclui as asserções shell simplificadas e está pendente. Não há publicação live confirmada nesta rodada.
+**Atualização editorial — build 320 e Pages:** o build 320 compilou com sucesso no commit `4beb3854`; o artefato `18461242581` foi aberto e as páginas 33, 35 e 36 renderizadas para auditoria visual. A fonte foi ajustada novamente depois dessa prova. O gate Pages ainda falhou na run 5466 (`53288520774`): o HTML gerado contém tanto o título quanto a referência a C15, conforme inspeção do artefato de diagnóstico `18461992888`, mas a condição shell não passou. O teste foi simplificado novamente para procurar o slug ASCII `certificados-de-pesquisa` e o token `C15`; a run 5467 (`53288780172`) está em execução. Não há publicação live confirmada nesta rodada.
 
 ## Próximo bloco de auditoria visual dedicada — build 311 ou posterior
 

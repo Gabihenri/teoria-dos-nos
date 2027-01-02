@@ -1,0 +1,155 @@
+\chapter{The Index of Real Cyclotomic Units}
+\label{ch:index-cyclotomic-units-c7}
+
+\section{Question and conclusion}
+
+Chapters~\ref{ch:real-cyclotomic-subfield-c7} and
+\ref{ch:cyclotomic-unit-independence-c7} introduced
+\[
+\alpha=\zeta_7+\zeta_7^{-1},\qquad
+\beta=\zeta_7^2+\zeta_7^{-2},\qquad
+\gamma=\zeta_7^3+\zeta_7^{-3},
+\]
+where $K^+=\mathbb Q(\zeta_7+\zeta_7^{-1})$. Chapter~25 proved
+that $\alpha$ and $\beta$ are multiplicatively independent, which
+implies finite index but not index one. The present chapter identifies
+them with a classical fundamental system of units by an exact
+calculation and a cited theorem.
+
+The conclusion is
+\[
+\boxed{\mathcal O_{K^+}^{\times}
+=\langle -1,\alpha,\beta\rangle,\qquad
+[\mathcal O_{K^+}^{\times}:\langle-1,\alpha,\beta\rangle]=1.}
+\]
+The index-one conclusion depends essentially on the fundamental-unit
+assertion in Cohen's table; the verifier described below checks the
+algebraic identities and Galois action, not that assertion
+\citep[Table B.4]{Cohen1993}.
+
+\section{Field, integral basis, and Galois action}
+
+The minimal polynomial of $\alpha$ is
+\[
+f(x)=x^3+x^2-2x-1,
+\]
+with discriminant $49$. For the maximal real subfield of the
+seventh cyclotomic field, $[K^+:\mathbb Q]=3$ and
+$\mathcal O_{K^+}=\mathbb Z[\alpha]$; hence
+$(1,\alpha,\alpha^2)$ is an integral basis. The Galois group is
+cyclic of order three. Let $\sigma$ be induced by
+$\sigma(\zeta_7)=\zeta_7^2$. Then
+\[
+\sigma(\alpha)=\beta,\qquad
+\sigma(\beta)=\gamma,\qquad
+\sigma(\gamma)=\alpha.
+\]
+The relation $f(\alpha)=0$ gives
+\[
+\alpha^3=-\alpha^2+2\alpha+1.
+\]
+Since $\gamma=\alpha^3-3\alpha$, it follows that
+\[
+\gamma=-\alpha^2-\alpha+1,
+\qquad
+\beta=\alpha^2-2.
+\]
+
+\section{The classical fundamental system}
+
+Cohen's table for totally real cubic fields lists the field of
+discriminant $49$ and defining polynomial
+$x^3+x^2-2x-1$. In coordinates relative to the integral basis
+$(1,\alpha,\alpha^2)$, the listed fundamental units are
+\[
+\varepsilon_1=(-1,1,1),\qquad
+\varepsilon_2=(2,0,-1),
+\]
+or equivalently
+\[
+\varepsilon_1=\alpha^2+\alpha-1,\qquad
+\varepsilon_2=2-\alpha^2.
+\]
+The table states that this pair is a fundamental system, not merely
+an independent pair. Thus
+\[
+\varepsilon_1=-\gamma,\qquad
+\varepsilon_2=-\beta.
+\]
+This is the substantive external input. The equality of the field
+description and the table entry is checked by the polynomial,
+discriminant, and integral-basis identification above.
+
+\section{Transfer by a Galois automorphism}
+
+Apply $\sigma^2$ to the fundamental pair. Since
+$\sigma^2(\gamma)=\beta$ and $\sigma^2(\beta)=\alpha$,
+\[
+\sigma^2(\varepsilon_1)=-\beta,\qquad
+\sigma^2(\varepsilon_2)=-\alpha.
+\]
+Every field automorphism maps the full unit group onto itself and
+therefore maps a fundamental system to a fundamental system.
+Consequently
+\[
+\mathcal O_{K^+}^{\times}
+=\langle-1,-\beta,-\alpha\rangle
+=\langle-1,\alpha,\beta\rangle.
+\]
+The index is exactly one. This strengthens Chapter~25: its rational
+logarithmic certificate established independence and finite index;
+the identification with Cohen's fundamental pair determines the
+index.
+
+\section{Regulator and numerical consistency}
+
+The source records the regulator
+\[
+R=0.5254546821225723883388260454483245\ldots,
+\]
+while Cohen's table gives the rounded value $R\approx0.5255$.
+Once the fundamental-system identification is established, the
+absolute determinant of the logarithmic embedding of $\alpha,\beta$
+(with one real coordinate omitted) is the regulator under the
+coordinate convention fixed in Chapter~24. The decimal is a
+consistency check and numerical presentation, not the proof of
+index one. No floating-point agreement is used to establish
+fundamentalness.
+
+\section{Exact computational checks}
+
+The source program
+\path{simulacoes/indice_unidades_ciclotomicas.py}
+reduces expressions modulo $f(x)$ and checks
+\[
+\beta=\alpha^2-2,\qquad
+\gamma=-\alpha^2-\alpha+1,\qquad
+\varepsilon_1=-\gamma,\qquad
+\varepsilon_2=-\beta.
+\]
+It also checks the cyclic Galois action and the transfer by $\sigma^2$,
+including the pair $(-\beta,-\alpha)$. These are exact algebraic
+checks. The program does not discover or prove that
+$(\varepsilon_1,\varepsilon_2)$ is fundamental; that theorem is
+supplied by the cited table.
+
+\section{Whitehead-group limitation}
+
+The result determines the full unit lattice of $K^+$ and closes the
+index question for $\langle-1,\alpha,\beta\rangle$. It does not
+by itself identify an integral basis of $\operatorname{Wh}(C_7)$,
+nor does it calculate the coordinates of the Whitehead torsion of
+a particular cellular equivalence. Such a calculation still requires
+the normalized integral comparison map, treatment of trivial units,
+and the concrete relative cellular chain complex.
+
+\section*{Epistemic status}
+
+The polynomial identities and Galois transfer are exact. The
+fundamental-unit property is imported from Cohen's classical table
+and must not be attributed to the verifier. The index-one conclusion
+is conditional on the correct identification of the table entry
+with $K^+$, as established by the field data above. The regulator
+decimal is corroborative only. The integral comparison with
+$\operatorname{Wh}(C_7)$ and the torsion of a specific cellular
+equivalence remain separate open tasks.

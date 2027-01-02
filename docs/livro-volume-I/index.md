@@ -182,3 +182,10 @@ A auditoria de conteúdo confirma que o capítulo 4 usa matemática LaTeX nativa
 ### Aditamento à auditoria LaTeX — 02/01/2027
 
 A revisão do workflow encontrou e corrigiu também o caminho do documento raiz: agora usa `root_file: latex/volume-I/main.tex` com `-cd`. O commit do workflow é `d4bc198c78df0943192651a254873996dbb19913`; a documentação da combinação de caminho e diretório está no commit `89422b137214b61e2a75a9b051c475b7bd446e1a`. Ainda não foi possível confirmar uma execução nova nem artefato PDF. A amostra permanece não homologada.
+
+
+## Estado atualizado — 02/01/2027
+
+A CI 53226147676 compilou o Volume I de prova e o smoke test de ambientes matemáticos. O PDF de 16 páginas foi baixado e inspecionado: formato 6.5 × 9.5 in, fontes incorporadas, sumário, capítulo 4, equações, tabela bilíngue, bibliografia e índice presentes. Artefato: [volume-I-latex-proof](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/53226147676/artifacts/18436600873). O PDF ainda informa Tagged: no; PDF/UA e marcação semântica continuam pendentes. O capítulo 4 é tradução inglesa de trabalho, não aprovado para submissão.
+
+A validação encontrou um parser incorreto de pdffonts e duplicação de ambientes portugueses, ambos corrigidos. O preâmbulo agora separa estilos plain, definition e remark para as famílias de ambientes PT/EN; o pacote edutnbook.sty mantém apenas macros editoriais. As CIs 53226441201 e 53226457543 estão verificando as correções mais recentes. Ver [Etapa editorial 022](../../diario_de_pesquisa/etapa-editorial-livro-volume-I-022-primeiro-pdf-prova-e-auditoria-workflows-2027-01-02.md).

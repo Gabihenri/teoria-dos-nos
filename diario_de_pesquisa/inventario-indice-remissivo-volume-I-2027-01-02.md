@@ -458,3 +458,11 @@ Wh(C15) permanece em aberto; nenhum resultado algébrico auxiliar é tratado com
 - Pages 5225, commit 84754e0e, estava pendente na última consulta; inclui a reversão dos caminhos longos e a quebra adicional do caminho do capítulo 34.
 - Build 301, run 53265551801, estava em execução no commit 84754e0e. A auditoria de overfulls e bookmarks deve aguardar esse resultado.
 - O acesso HTTP direto ao site público continua não verificável pela ferramenta.
+
+### Atualização de execução — 02/01/2027, consulta posterior
+
+- AH.7.411–413, run 7287 (53265551863), commit 84754e0eacfa3e242d666bfa4807704f63c7e954: **sucesso**. As verificações de mapas de arestas, holonomia dos ciclos fundamentais, geradores mínimos de Nielsen e testes pytest concluíram sem falha.
+- AH.7.411–413, run 7289 (53265619943), commit 6c1636c54e3bba75039dba05de2a5f7fb0399d33: ainda em execução na etapa de testes pytest. Não homologar etapa adicional com base apenas nesse estado.
+- Builds LaTeX 299, 300 e 301 ainda apareciam em execução, todos no passo de compilação principal, sem artefato disponível. Não há log pós-correção para confirmar a redução dos overfulls.
+- Pages 5225 havia concluído a construção do artefato e estava na etapa de publicação; Pages 5227, disparado pelo commit 6c1636c5, estava pendente. A publicação do commit mais recente não foi confirmada.
+- A consulta confirma progresso da verificação AH, mas não muda o estatuto científico da colagem C15 nem homologa resultados topológicos que continuam explicitamente abertos.

@@ -168,9 +168,22 @@ def classify_orientation_root(movie,left,right,i,j,k):
             sd=sign_at_isolated_root(den,root_poly.as_expr(),lo,hi)
             se=sign_at_isolated_root(den-num,root_poly.as_expr(),lo,hi)
             endpoint_tests.append((endpoint_name,sn,sd,se))
+        endpoint_hits=[]
+        orientation_slot={"C":0,"D":1,"A":2,"B":3}
+        for name,sn,sd,se in endpoint_tests:
+            if signs[orientation_slot[name]]==0 and sn>0 and sd>0 and se>0:
+                endpoint_hits.append(name)
+        if endpoint_hits:
+            classification="endpoint-on-opposite-segment"
+        elif signs[0]*signs[1]<0 and signs[2]*signs[3]<0:
+            classification="proper-interior-crossing"
+        else:
+            classification="supporting-line-alignment-without-certified-segment-incidence"
         roots.append({"interval":[str(lo),str(hi)],"multiplicity":mult,
                       "four_orientation_signs":signs,
-                      "endpoint_parameter_tests":endpoint_tests})
+                      "endpoint_parameter_tests":endpoint_tests,
+                      "classification":classification,
+                      "certified_endpoint_hits":endpoint_hits})
     return roots
 
 

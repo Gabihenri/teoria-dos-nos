@@ -156,7 +156,7 @@ Esta é uma correção de primeira passagem, não uma aprovação editorial. A c
 
 A revisão das coordenadas revelou que a versão anterior do SVG Hopf colocava os traços de sobrepassagem e as lacunas em pontos que não coincidiam com as interseções das circunferências desenhadas. A CI Stage 513 não detectava essa inconsistência geométrica.
 
-O arquivo foi corrigido para centros (470,270) e (730,270), raio 155, cujas interseções são (600, 270 ± sqrt(155²−130²)) ≈ (600,185.7) e (600,354.3). As lacunas e os arcos sobrepassantes foram reposicionados nesses pontos.
+O arquivo foi corrigido para centros (470,270) e (730,270), raio 155, cujas interseções são (600, 270 ± sqrt(7125)) ≈ (600,185.5903) e (600,354.4097). As lacunas e os arcos sobrepassantes foram reposicionados nesses pontos.
 
 A orientação das duas componentes é anti-horária. Com a convenção de sinal documentada na revisão matemática, a ordem over/under alternada deve ser conferida por cálculo independente antes de afirmar o sinal de cada cruzamento. Até essa conferência e a inspeção renderizada, TN-V-003 permanece **CORRIGIR**. A CI Stage 513 anterior não certifica a geometria da versão corrigida.
 
@@ -165,6 +165,6 @@ Nota de orientação: as setas do SVG correspondem ao sentido horário no plano 
 
 ## 11. TN-V-003 — segunda correção geométrica
 
-A auditoria constatou que os arcos de sobrepassagem da versão anterior eram curvas quadráticas aproximadas, não trechos das circunferências-base. Foram substituídos por arcos circulares SVG com raio 155, e as lacunas do subpassante foram posicionadas localmente nos pontos de interseção. As coordenadas de interseção continuam sendo (600, 270 ± √615).
+A auditoria constatou que os arcos de sobrepassagem da versão anterior eram curvas quadráticas aproximadas, não trechos das circunferências-base. Foram substituídos por arcos circulares SVG com raio 155, e as lacunas do subpassante foram posicionadas localmente nos pontos de interseção. As coordenadas de interseção continuam sendo (600, 270 ± √7125).
 
 A versão corrigida ainda exige renderização e inspeção no PDF/site. A CI Stage 513 verifica a trança positiva σ₁² e seus invariantes, mas não compara a geometria SVG com a trança. Não afirmar equivalência entre os dois objetos sem uma auditoria de projeção/altura independente. Estado: **CORRIGIR / AGUARDAR INSPEÇÃO**.

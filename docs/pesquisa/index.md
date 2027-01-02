@@ -7,6 +7,7 @@ Esta seção integra os estudos de topologia de nós e enlaces em dimensão trê
 
 ## Percurso de leitura
 
+- [Caso C15: resultados algébricos e lacuna topológica (Capítulo 39)](39-caso-c15-resultados-algebricos-lacuna-topologica.md)
 - [Método reprodutível para torção de Reidemeister e Whitehead (Capítulo 38)](38-metodo-reprodutivel-torcao-reidemeister-whitehead.md)
 - [Aplicações de cadeia celulares para espaços lens (Capítulo 37)](37-aplicacoes-cadeia-celulares-espacos-lens.md)
 - [Reticulados integrais de unidades e índices (Capítulo 36)](36-reticulados-integrais-unidades-indices.md)

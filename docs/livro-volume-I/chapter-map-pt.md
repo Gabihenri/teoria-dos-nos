@@ -81,7 +81,7 @@ O capítulo 34 é, portanto, um documento técnico em atualização, não um cap
 
 ## Reconciliação de estado — 01/01/2027 (AH.848–879)
 
-A página editorial foi atualizada para refletir o estado efetivo até AH.879. Os capítulos 33–34 continuam documentos técnicos parciais, não liberados para submissão. AH.854 permanece não homologada; AH.855–856 explicam contatos duplicados por incidências em vértices PL, sem certificar a preservação global dos cruzamentos. AH.876 refuta somente o leque específico de seis extremos, não a existência de outro homeomorfismo. Ainda não há correspondência PL global dos traços completos nem isotopia relativa à fronteira para TN-V-008. No Capítulo 30, a identificação topológica da colagem original C15 e (mathrm{Wh}(C15)) continuam em aberto.
+A página editorial foi atualizada para refletir o estado efetivo até AH.879. Os capítulos 33–34 continuam documentos técnicos parciais, não liberados para submissão. AH.854 permanece não homologada; AH.855–856 explicam contatos duplicados por incidências em vértices PL, sem certificar a preservação global dos cruzamentos. AH.876 refuta somente o leque específico de seis extremos, não a existência de outro homeomorfismo. Ainda não há correspondência PL global dos traços completos nem isotopia relativa à fronteira para TN-V-008. No Capítulo 30, a identificação topológica da colagem original C15 e \\(\\mathrm{Wh}(C_{15})\\) continuam em aberto.
 
 
 ## Auditoria específica do Capítulo 30

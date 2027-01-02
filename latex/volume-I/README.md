@@ -78,3 +78,12 @@ Não foram adicionados placeholders, referências presumidas ou metadados não v
 ## PDF inspection result and parser correction — 2027-01-01
 
 The LaTeX compilation generated a 16-page PDF (186,349 bytes, 468 × 684 pt). pdfinfo reported `Tagged: no`, so PDF/UA tagging remains an explicit accessibility task. All listed fonts were embedded (`emb=yes` in pdffonts), but the first validator parsed the wrong fixed field because font type names such as `Type 1` occupy more than one whitespace-delimited field. The workflow now reads the embedding column relative to the end of each pdffonts row (`$(NF-4)`). The prior validation failure was therefore a parser defect, not evidence of missing font embedding. Bibliography/index file assertions were not reached in that failed run; they remain to be confirmed by the next CI.
+
+
+## Current proof checkpoint — 2027-01-02
+
+CI 53226147676 produced the first inspected proof PDF (16 pages; 6.5 × 9.5 in). The bibliography and MakeIndex outputs were present, and every font reported emb=yes. The table, bilingual caption, equations, references, index, running heads, and chapter numbering were visually checked. The PDF is still untagged (Tagged: no); the alt-text manifest/log is not a substitute for PDF/UA structure.
+
+The English and Portuguese theorem environments are declared in preamble.tex, not in this helper package. The Portuguese edition uses its own chapter-level theorem sequence and preserves the plain/definition/remark semantic styles. edutnbook.sty is limited to editorial macros (bicaption, alttext, and notation shortcuts) to avoid duplicate environment declarations.
+
+The smoke test source is tests/math-environments-smoke.tex. The workflow invokes it using root_file: latex/volume-I/tests/math-environments-smoke.tex and work_in_root_file_dir: true, so its output path is deterministic. Later runs verify the corrected configuration and must be inspected before freezing the build.

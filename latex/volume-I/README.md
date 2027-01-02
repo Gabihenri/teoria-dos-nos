@@ -73,3 +73,8 @@ Não foram adicionados placeholders, referências presumidas ou metadados não v
 - A primeira compilação funcional foi confirmada em 02/01/2027 pela execução 53224265661, commit 4ecf2efb7e6c6c2cc87daf3fc9a60a701c5b0972: PDF de 16 páginas, fontes incorporadas, .bbl e .ind gerados e artefato enviado.
 - Duas execuções posteriores falharam porque a ação LaTeX foi configurada sem o diretório de trabalho correto e procurou main.tex na raiz do repositório. A configuração foi restaurada para working_directory: latex/volume-I e root_file: main.tex, padrão que já havia compilado com sucesso.
 - A CI atual também compila um teste separado para todos os ambientes matemáticos em inglês e português. A confirmação deve ser feita na execução mais recente antes de declarar o build atual aprovado.
+
+
+## PDF inspection result and parser correction — 2027-01-01
+
+The LaTeX compilation generated a 16-page PDF (186,349 bytes, 468 × 684 pt). pdfinfo reported `Tagged: no`, so PDF/UA tagging remains an explicit accessibility task. All listed fonts were embedded (`emb=yes` in pdffonts), but the first validator parsed the wrong fixed field because font type names such as `Type 1` occupy more than one whitespace-delimited field. The workflow now reads the embedding column relative to the end of each pdffonts row (`$(NF-4)`). The prior validation failure was therefore a parser defect, not evidence of missing font embedding. Bibliography/index file assertions were not reached in that failed run; they remain to be confirmed by the next CI.

@@ -103,8 +103,9 @@ jobs:
           test -s site/livro-volume-I/visual-inventory/index.html
           grep -Fq 'Primeira amostra recomendada' site/livro-volume-I/audit-capitulos-01-06/index.html
           grep -Fq 'Wh(C15)' site/livro-volume-I/index.html
-          grep -Fq '8/8 objetos aprovados quanto à composição visual' site/livro-volume-I/index.html
-          grep -Fq '53228262574' site/livro-volume-I/index.html
+          grep -Fq 'TN-V-008 APROVADO visualmente na página física 36' site/livro-volume-I/index.html
+          grep -Fq 'TN-V-006 e TN-V-009 CORRIGIR na página 33' site/livro-volume-I/index.html
+          grep -Fq 'TN-V-007 CORRIGIR na página 35' site/livro-volume-I/index.html
           grep -Fq 'AH.854' site/livro-volume-I/index.html
           grep -Fq 'Tagged: no' site/livro-volume-I/index.html
           grep -Fq '43 numbered chapter sources' site/livro-volume-I/proposal-en/index.html

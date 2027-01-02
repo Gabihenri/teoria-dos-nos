@@ -274,8 +274,8 @@ def audit_candidate(movie):
                 inspect_pair("self",name,name,i,j,P[i],P[i+1],P[j],P[j+1])
     for name,P in movie.items():
         for i in range(len(P)-1):
-            dx=sp.expand(P[i+1][0][0]-P[i][0][0])
-            dy=sp.expand(P[i+1][0][1]-P[i][0][1])
+            dx=sp.expand(P[i+1][0]-P[i][0])
+            dy=sp.expand(P[i+1][1]-P[i][1])
             length=sp.expand(dx*dx+dy*dy)
             lp=sp.Poly(length,T,domain=sp.QQ)
             if lp.is_zero or lp.count_roots(0,1):

@@ -111,3 +111,27 @@ Os termos abaixo foram extraídos dos títulos e seções das fontes LaTeX atuai
 4. Evitar entradas repetidas para variantes de escrita como “Whitehead torsion” e “torsion of Whitehead”; escolher forma preferida e remissivas justificadas.
 
 A pauta não altera o índice gerado no build 218. Nenhum termo desta lista foi inserido automaticamente.
+
+
+## Curadoria efetiva dos capítulos 5–10 (02/01/2027)
+
+A pauta foi confrontada com o texto LaTeX real. Foram inseridos **36 comandos `\\index{...}`** em ocorrências conceitualmente centrais dos capítulos 5–10. As entradas hierárquicas agrupam exemplos sob conceitos principais; duas remissivas `see` foram usadas somente para variantes úteis de consulta (`trefoil` e `Seifert genus`). Não foi feita indexação mecânica de toda ocorrência.
+
+| Capítulo | Entradas inseridas | Local no fonte LaTeX |
+|---:|---|---|
+| 5 | `Jones polynomial`; `Alexander polynomial`; `knot!unknot`; `link!Hopf link`; `linking number`; `link!unlink` | `ch05-unknot-hopf-link.tex`: linhas 12, 17, 21, 41, 49 e 58; convenções, definições e seções do unknot/Hopf. |
+| 6 | `topological invariant`; `Alexander invariant!Fox calculus`; `link!Borromean rings`; `Milnor invariant!triple linking number`; `Alexander polynomial`; `Jones polynomial`; `knot!pretzel` | `ch06-invariant-limits.tex`: linhas 5, 7–10 e 12; definição, comparação Borromean/unlink, polinômios e exemplo pretzel. |
+| 7 | `Dehn surgery`; `knot!trefoil`; `trefoil|see{knot!trefoil}`; `Seifert fiber`; `Dehn filling`; `orbifold base`; `rational Euler number` | `ch07-dehn-surgery-trefoil.tex`: linhas 3, 14, 21 e 36; título, convenções periféricas, preenchimento e dados Seifert. |
+| 8 | `knot!torus knot`; `braid!closure`; `Seifert surface`; `Seifert algorithm`; `genus!Seifert surface`; `Seifert genus|see{genus}` | `ch08-torus-knots-seifert-surfaces.tex`: linhas 3, 50, 63–64, 73 e 81; definição, descrição por trança e construção da superfície. |
+| 9 | `ribbon graph`; `ribbon graph!darts`; `ribbon graph!permutation model`; `Euler characteristic`; `genus`; `Seifert surface!ribbon model` | `ch09-trefoil-ribbon-seifert-surface.tex`: linhas 3, 19, 47–48; modelo combinatório e auditoria da superfície. |
+| 10 | `triangulation`; `surface!punctured torus`; `Euler characteristic`; `triangulation!punctured torus` | `ch10-triangulated-genus-one-surface.tex`: linhas 3, 8, 29 e 67; construção, identificação da superfície e contagem celular. |
+
+**Contagem:** 36 macros; 34 entradas principais/subentradas e 2 remissivas. As páginas impressas ainda não são registradas neste relatório, pois dependem do MakeIndex no novo PDF.
+
+### Critério editorial e limites
+
+- Os termos foram colocados na primeira definição ou na passagem que sustenta a discussão principal, não em cada repetição.
+- Exemplos específicos foram subordinados a categorias (`knot!`, `link!`, `ribbon graph!`, `genus!`, `triangulation!`) quando a relação hierárquica ajuda a navegação.
+- As remissivas apontam para entradas que também existem: `trefoil` para `knot!trefoil`, e `Seifert genus` para `genus`.
+- Não foram adicionados termos de títulos que não fossem desenvolvidos no texto, nem números de página antecipados.
+- O MakeIndex ainda precisa ser validado no build posterior a estes commits, inclusive quanto à ordenação e renderização das remissivas.

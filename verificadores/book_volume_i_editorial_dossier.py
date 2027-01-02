@@ -90,7 +90,7 @@ for path in [
         assert "M920 430 L1020 375 M1040 365 L1130 315 M1150 305 L1400 155" in svg and "M920 190 L1240 365 M1260 375 L1400 470" in svg and "M920 370 L1400 370" in svg, "RIII After panel endpoints must be separated while preserving the horizontal overstrand"
 
 index = (BOOK / "index.md").read_text(encoding="utf-8")
-assert "43 documentos numerados" in index
+assert "43 fontes LaTeX" in index
 assert "Capítulo 43" in index
 assert "Capítulo 40" in index
 assert "Capítulo 39" in index
@@ -124,7 +124,7 @@ assert "Frente editorial prioritária — Livro, Volume I" in master
 print("PASS: 9 editorial dossier files exist and are non-empty, including the chapter 1–6 and chapter 4 translation audits.")
 print("PASS: English working translations for Chapters 4 and 5 are present and marked unreviewed.")
 print("PASS: 43 numbered LaTeX chapter sources exist; Chapter 4 and Chapter 5 bilingual captions and alt-text registrations are checked.")
-print("PASS: 39 numbered chapter documents verified; chapter map and proposal cover 1–43.")
+print("PASS: 43 numbered chapter documents verified; chapter map and proposal cover 1–43.")
 geometry_script = ROOT / "verificadores" / "reidemeister_diagram_geometry.py"
 assert geometry_script.is_file(), "missing Reidemeister geometry audit script"
 export_script = ROOT / "scripts" / "export_reidemeister_production.sh"

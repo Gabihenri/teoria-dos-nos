@@ -58,3 +58,23 @@ Faltam converter os capítulos 1–3 e 5–34; os capítulos 35–43 continuam s
 A CI `53221237481` concluiu com sucesso no commit `b2755197efc5f726f9a5a6865c44f3667a62c3c1`. Com o refinamento comum exato, a saída registra 69 triângulos (em vez dos 77 da rotina anterior) e confirma seis lentes com apenas os dois extremos comuns. A mudança remove o risco conhecido de cortar vértices por reamostragem uniforme incompatível.
 
 **A etapa continua não homologada.** O sucesso verifica o novo código, mas a auditoria ainda deve conferir a bijeção cíclica dos vértices de fronteira, a não interseção das diagonais correspondentes e a coerência das seis aplicações PL. A extensão tridimensional relativa aos extremos também deve ser articulada com a construção AH.858, sem extrapolar o resultado local para qualquer diagrama abstrato.
+
+
+## Atualização editorial — 02/01/2027: tipografia, ambientes e CI
+
+A auditoria da CI corretiva AH.885 53221237481 foi concluída: success, commit b2755197efc5f726f9a5a6865c44f3667a62c3c1. O refinamento comum exato substituiu a reamostragem uniforme por índice de segmento. O resultado registra seis lentes, 69 triângulos no total e interseção fonte/alvo somente nos dois extremos de cada arco. O resultado **continua sem homologação científica**: a correspondência cíclica dos vértices de fronteira, a compatibilidade das diagonais, a coerência das seis aplicações PL e a extensão tridimensional relativa aos extremos ainda precisam de auditoria matemática.
+
+Na fonte LaTeX foram adicionados ambientes equivalentes em português (teorema, lema, definição, proposição, corolário, exemplo, observação e demonstração) e Observation no conjunto inglês. O arquivo latex/volume-I/tests/math-environments-smoke.tex compila separadamente todos os ambientes em ambos os idiomas, incluindo expressões com frações empilhadas, congruência, pertinência, inteiros, teto e align.
+
+A primeira execução do teste de ambientes (53225982823) compilou tanto o capítulo quanto o smoke test, mas falhou na checagem de fontes por um erro no índice de coluna do parser pdffonts. O relatório pdffonts apresenta type como duas colunas (Type 1), portanto a coluna emb é $5; o workflow foi corrigido para verificar esse campo. A CI com o parser corrigido foi disparada em 53226212173; estado/conclusão e artefato devem ser registrados após seu término. A compilação anterior 53224265661 havia gerado PDF de 16 páginas, .bbl, .ind, fontes incorporadas e artefato 18434599214, mas ainda não incluía o teste PT/EN.
+
+Fontes oficiais/técnicas registradas no README:
+- Springer Nature, Book manuscript guidelines: https://www.springernature.com/gp/authors/publish-a-book/manuscript-guidelines
+- Springer Nature, LaTeX author support: https://www.springernature.com/la/authors/campaigns/latex-author-support
+- CTAN/AMS, amsbook: https://ctan.org/pkg/amsbook
+- AMS, amsclass.pdf: https://tug.ctan.org/macros/latex/required/amscls/doc/amsclass.pdf
+- CTAN, newtx: https://ctan.org/pkg/newtx
+
+A diretriz Springer consultada afirma que as ferramentas de preparação LaTeX não são obrigatórias e que a classe padrão book é alternativa permitida para monografias. Isso é uma permissão geral publicada, não uma obrigação de adotar book nem garantia de aceitação para qualquer série. A AMS descreve amsbook como classe destinada ao estilo de livros matemáticos da AMS. A fonte atual permanece deliberadamente neutra; decisão final de classe e layout depende da série/editora.
+
+O PDF de prova continua sendo PDF não marcado (Tagged: no na execução anterior), sem declaração PDF/UA. O registro de alt text é textual e é emitido no log; não está incorporado como texto alternativo semântico em estrutura PDF. A amostra do capítulo 4 segue uma tradução inglesa de trabalho e não foi aprovada matematicamente, visualmente ou linguisticamente para submissão. Capítulos 1–3 e 5–34 aguardam conversão/revisão; 35–43 continuam sem fontes. Nenhuma submissão editorial foi feita.

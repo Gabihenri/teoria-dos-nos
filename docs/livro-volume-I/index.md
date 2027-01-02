@@ -6,6 +6,8 @@
 
 **Auditoria bibliográfica:** inventário de 21 chaves e correção de `Queffelec2025` documentados em [auditoria das referências BibTeX](../../diario_de_pesquisa/auditoria-bibliografica-references-bib-21-chaves-2027-01-02.md). A revalidação da compilação após essa correção está registrada em [REVALIDATION-BIBLIOGRAPHY](../../latex/volume-I/REVALIDATION-BIBLIOGRAPHY-2027-01-02.md).
 
+**Revisão bibliográfica em lote (02/01/2027):** [auditoria das 21 chaves com fontes primárias/oficiais](../../diario_de_pesquisa/auditoria-bibliografica-21-chaves-lote-2027-01-02.md), incluindo correções de metadados e pendências justificadas. [Inventário do índice remissivo](../../diario_de_pesquisa/inventario-indice-remissivo-volume-I-2027-01-02.md): 12 entradas explícitas em quatro capítulos; curadoria dos capítulos 5–43 ainda necessária.
+
 ## Plano editorial aprovado
 
 1. Primeira tentativa: Springer Nature.

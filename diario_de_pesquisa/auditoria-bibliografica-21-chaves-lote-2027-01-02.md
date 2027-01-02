@@ -58,3 +58,10 @@ A varredura das fontes dos capítulos encontrou chamadas explícitas para 17 cha
 ## Estado de validação
 
 As alterações acima foram feitas em `references.bib` após consulta às fontes indicadas. O build 218 começou antes destas últimas alterações e, portanto, não as valida. É necessária nova execução BibTeX/pdfLaTeX no HEAD, com inspeção de `.bbl`, `.blg` e `.log`. Nenhuma destas correções bibliográficas altera resultados matemáticos. A torção da colagem geométrica original C15 permanece em aberto.
+
+
+## Confronto com o artefato build 218
+
+O .bbl do build 218 contém 19 itens e o .blg registra zero warnings. Comparando as 21 chaves do arquivo da revisão com as 19 entradas emitidas naquele artefato, Rolfsen1976 e Adams2004 não foram emitidas na bibliografia dessa compilação. Isso é compatível com ausência de chamada/nocite na versão compilada, não prova que as obras sejam irrelevantes; decidir citar ou retirar após revisão do capítulo 1. O build 218 ainda usa a chave/ano antigos Birman1974/1974, pois precede a correção posterior para Birman1975/1975.
+
+O build 227 (run 53261659321) está recompilando o HEAD com as correções bibliográficas e de proveniência, mas ainda não havia artefato na última consulta. Ele, e não o build 218, deverá validar as correções recentes no .bbl.

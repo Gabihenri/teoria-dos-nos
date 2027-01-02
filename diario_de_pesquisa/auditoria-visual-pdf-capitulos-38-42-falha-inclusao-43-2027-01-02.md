@@ -30,3 +30,20 @@ A torção da colagem geométrica original C15 permanece em aberto. AH.854 não 
 
 ## Estado
 Auditoria visual parcial concluída. Capítulos 38–40 aprovados visualmente nas páginas amostradas; Cap.41 requer revisão da proveniência; Cap.42 requer correção da tabela. Cap.43 não foi incluído no PDF e permanece sem inspeção visual. PDF/UA não certificado.
+
+
+## Atualização de 02/01/2027 — PDF correto com Capítulo 43 e tabela revista
+
+Build `53257732745`, commit `a86e4344ca7ea07679521e052f65c387c0a6b743`, artefato `18449187206`. PDF com 213 páginas. O texto extraído confirma os capítulos 41, 42 e 43 no sumário e o Capítulo 43 no corpo (pp.189–192). A omissão anterior foi corrigida no artefato deste commit.
+
+Inspeção visual adicional:
+- Cap.38: p.167 (física 185) legível, hierarquia e equação sem colisão aparente.
+- Cap.39: pp.171–174 (físicas 189–192) em geral legíveis; **p.174 contém caminho de arquivo longo cortado na margem direita** na seção de proveniência. Corrigir a quebra/representação do caminho antes de aprovação visual.
+- Cap.40: abertura p.175 legível; ressalvas topológicas explícitas.
+- Cap.41: p.182 (física 200) tem caminhos longos na proveniência que parecem ultrapassar a margem direita; corrigir para nomes curtos de capítulo e referência em linha separada.
+- Cap.42: tabela revista na p.186 (física 204) está substancialmente mais legível e dentro das margens. Página seguinte quase vazia (p.188 / física 206) resulta de quebra/paginação; avaliar se a estrutura do capítulo pode ser compactada, mas não é conteúdo perdido.
+- Cap.43: agora aparece a partir da p.189 (física 207). A tabela da p.192 (física 210) ainda apresenta quebra excessiva e linhas apertadas. Foi simplificada no commit `88d540e`; essa nova versão aguarda build e reinspeção.
+
+O PDF do artefato `18449187206` é válido para inspecionar a versão `a86e434`, mas não contém as correções posteriores da tabela do Capítulo 43 nem os reparos tipográficos dos caminhos de proveniência, ainda pendentes. O build principal completou a compilação e upload do artefato; pdfinfo confirma fontes incorporadas, porém `Tagged: no`. Acessibilidade PDF/UA não certificada.
+
+Ressalvas científicas inalteradas: torção da colagem geométrica original C15 em aberto; AH.854 não homologada como auditoria completa; AH.886 restrita ao escopo homologado.

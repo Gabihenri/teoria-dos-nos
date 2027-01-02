@@ -164,3 +164,8 @@ O log do build 304 contém 15 avisos `Package hyperref Warning: Token not allowe
 Commits aplicados: `2829863d` (cap. 6), `015f8a34` (cap. 25), `31b68033` (cap. 30), `f38f3b1a` (cap. 31) e `7f9a270e` (cap. 36). Nenhuma fórmula, hipótese, prova ou valor matemático foi alterado; apenas as strings usadas nos favoritos PDF. O capítulo 24 foi deliberadamente deixado intacto até diagnóstico da origem do aviso.
 
 Builds LaTeX 306–309 foram disparados automaticamente pelos commits; alguns ficaram concorrentes/em fila. Não declarar redução dos avisos até inspecionar um build concluído que contenha o conjunto completo de alterações. A contagem de 15 é a linha de base do build 304. Os avisos de fonte (cinco no resumo de auditoria) permanecem uma frente separada e não devem ser “corrigidos” trocando a fonte sem teste de símbolos e composição.
+
+
+### Diagnóstico complementar do capítulo 24
+
+A inspeção do título do capítulo 24 mostrou que o segundo argumento de `\\texorpdfstring` continha o caractere de sublinhado em `Q(zeta_7)`. Esse caractere era interpretado como token de subscrito na cadeia do marcador. Foi substituído por `Q(zeta 7)` no commit `58168fce`, sem alterar o título impresso nem a matemática. Build 310 foi disparado para testar o conjunto completo. Ainda não há resultado de compilação que permita declarar os 15 avisos resolvidos.

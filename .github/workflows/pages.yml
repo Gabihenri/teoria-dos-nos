@@ -81,7 +81,8 @@ jobs:
           test -s site/livro-volume-I/manuscript-standard/index.html
           test -s site/livro-volume-I/author-decisions/index.html
           test -s site/livro-volume-I/audit-capitulos-01-06/index.html
-          grep -Fq 'Capítulos 35–43' site/livro-volume-I/chapter-map-pt/index.html
+          grep -Fq 'Capítulos 36–43' site/livro-volume-I/chapter-map-pt/index.html
+          grep -Fq 'Quadrados de Milnor e Mayer' site/livro-volume-I/chapter-map-pt/index.html
           grep -Fq 'Fontes técnicas existentes' site/livro-volume-I/submission-checklist/index.html
           test -s site/livro-volume-I/ch04-translation-audit/index.html
           test -s site/livro-volume-I/ch05-translation-audit/index.html

@@ -43,11 +43,11 @@ def common_subdivision(a, b):
 
 
 def polynomial_orientation(a0, a1, b0, b1, c0, c1):
-    """Coefficients c0+c1*t+c2*t^2 for det(B-A,C-A)."""
+    """Coefficients of det(B(t)-A(t), C(t)-A(t)) for before/after positions."""
     u0 = transport.sub(b0, a0)
-    u1 = transport.sub(b1, a1)
+    u1 = transport.sub(transport.sub(b1, a1), u0)
     v0 = transport.sub(c0, a0)
-    v1 = transport.sub(c1, a1)
+    v1 = transport.sub(transport.sub(c1, a1), v0)
     return (
         transport.det(u0, v0),
         transport.det(u1, v0) + transport.det(u0, v1),

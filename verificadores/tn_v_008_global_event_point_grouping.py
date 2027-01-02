@@ -25,6 +25,18 @@ def eq_at_root(x,y,source,interval):
     return prev.sign_at_root(sp.Poly(x-y,T),source,interval)==0
 
 
+def point_on_segment_at_root(point0,point1,seg0,seg1,source,interval):
+    # Coordinatewise closed-segment predicate; dot-product sum is only necessary.
+    P0=inc.moving(point0,point1)
+    U=inc.moving(seg0[0],seg1[0])
+    V=inc.moving(seg0[1],seg1[1])
+    for coord in (0,1):
+        product=sp.Poly(sp.expand((P0[coord]-U[coord])*(P0[coord]-V[coord])),T)
+        if prev.sign_at_root(product,source,interval)>0:
+            return False
+    return True
+
+
 def main():
     states=inv.states_on_common_disk()
     entries=[]; all_polys=[]
@@ -54,14 +66,15 @@ def main():
             if not any(contains_root(p,source,interval) for p in polys):
                 continue
             signs=tuple(prev.sign_at_root(p,source,interval) for p in polys)
+            raw=(p0[i],p1[i],p0[i+1],p1[i+1],q0[j],q1[j],q0[j+1],q1[j+1])
             tests=(
-                (signs[2],A,C,D,"A_on_CD"),
-                (signs[3],B,C,D,"B_on_CD"),
-                (signs[0],C,A,B,"C_on_AB"),
-                (signs[1],D,A,B,"D_on_AB"),
+                (signs[2],A,"A_on_CD",raw[0],raw[1],(raw[4],raw[6]),(raw[5],raw[7])),
+                (signs[3],B,"B_on_CD",raw[2],raw[3],(raw[4],raw[6]),(raw[5],raw[7])),
+                (signs[0],C,"C_on_AB",raw[4],raw[5],(raw[0],raw[2]),(raw[1],raw[3])),
+                (signs[1],D,"D_on_AB",raw[6],raw[7],(raw[0],raw[2]),(raw[1],raw[3])),
             )
-            for orient,P,U,V,label in tests:
-                if orient==0 and prev.sign_at_root(audit.dot(P,U,V),source,interval)<=0:
+            for orient,P,label,point0,point1,seg0,seg1 in tests:
+                if orient==0 and point_on_segment_at_root(point0,point1,seg0,seg1,source,interval):
                     point_records[(left,right)].append((P,i,j,label))
         for pair,records in point_records.items():
             classes=[]

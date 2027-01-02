@@ -9,7 +9,7 @@ condition considered in the technical record is
 a^2\equiv1\pmod n.
 \]
 For $n=15$, its four solutions are $1,4,11,14$, grouped into
-two orbits under the sign involution $a\mapsto-a$:
+two orbits under the sign involution\index{involution!sign} $a\mapsto-a$:
 \[
 \{1,14\},\qquad \{4,11\}.
 \]
@@ -19,7 +19,7 @@ count below is independent of those topological calculations:
 it counts the candidates but does not classify their Whitehead
 torsions.
 
-\section{Counting theorem}
+\section{Counting theorem\index{congruence!roots of unity modulo odd order}}
 
 \textbf{Theorem.} Let $n>1$ be odd, with prime factorization
 \[
@@ -30,20 +30,20 @@ where the $p_i$ are distinct odd primes. Then
 \#\{a\in\mathbb Z/n\mathbb Z:a^2\equiv1\pmod n\}=2^r.
 \]
 The involution $a\mapsto-a$ acts freely on this solution set.
-Consequently, the number of sign orbits is
+Consequently, the number of sign orbits\index{arithmetic orbit!sign orbit} is
 \[
 \boxed{2^{r-1}=2^{\omega(n)-1}.}
 \]
 
 \section{Proof}
 
-By the Chinese remainder theorem, the congruence
+By the Chinese remainder theorem\index{Chinese remainder theorem}, the congruence
 $a^2\equiv1\pmod n$ is equivalent to the system
 \[
 a^2\equiv1\pmod{p_i^{e_i}},
 \qquad 1\leq i\leq r.
 \]
-For each odd prime power,
+For each odd prime power\index{prime power!square roots of unity},
 \[
 (a-1)(a+1)\equiv0\pmod{p_i^{e_i}}.
 \]
@@ -83,7 +83,7 @@ its simultaneous global sign reversal.
 
 \section{What the theorem does not say}
 
-The theorem is purely arithmetic. It does not determine the
+The theorem is purely arithmetic\index{Whitehead torsion!arithmetic limitation}. It does not determine the
 Reidemeister or Whitehead torsion of maps associated with the
 solutions, prove that different sign orbits have different
 torsions, or establish a general homeomorphism criterion

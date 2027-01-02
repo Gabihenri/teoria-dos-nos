@@ -54,3 +54,10 @@ The source provides complete-looking records for Alexander, Fox, and Kauffman, b
 6. obtain independent mathematical review and academic English copy-editing.
 
 CI may validate file presence and formatting, but it cannot certify these mathematical claims or replace external refereeing.
+
+
+## 5. Gate visual do Capítulo 5 — 02/01/2027
+
+A auditoria dedicada está registrada em [Inventário visual do Volume I, seção 6](visual-inventory.md#6-auditoria-visual-preliminar--capitulo-5). TN-V-010 (unknot/RI) e TN-V-011 (Hopf) estão classificados como **CORRIGIR**: ambos os SVGs redesenham um traço preto sobre a lacuna branca, cobrindo a indicação de subpassagem; o Hopf também não tem setas de orientação. A tabela comparativa TN-T-005 está classificada como **CORRIGIR / AGUARDAR PROVA**, pois ainda não foi convertida para LaTeX nem inspecionada no PDF.
+
+Nenhum desses elementos deve ser incorporado à amostra LaTeX até que a correção seja renderizada e inspecionada no PDF e no site, com classificação e reconferência registradas. A revisão matemática das convenções de Alexander e Jones permanece separada e pendente.

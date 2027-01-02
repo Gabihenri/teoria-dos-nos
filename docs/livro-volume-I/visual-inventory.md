@@ -176,3 +176,7 @@ A terceira revisão substitui os arcos de sobrepassagem e as lacunas por arcos S
 ## 13. TN-T-005 — inspeção do primeiro PDF da tabela
 
 O artefato da CI 53236566753 compilou com sucesso, mas a inspeção visual do PDF revelou que as colunas Alexander e Jones estavam comprimidas e que as expressões matemáticas se aproximavam/mesclavam na leitura. Portanto, compilação verde não equivale a aprovação visual. A tabela foi reformatada com uma única coluna larga para os invariantes, separando Alexander e Jones em linhas dentro de cada célula. Estado: **CORRIGIR / REINSPECIONAR**.
+
+## 14. TN-T-005 — segunda inspeção do PDF
+
+O PDF isolado `ch05-table-smoke.pdf` do artefato da execução LaTeX 53236845116 foi renderizado e inspecionado. A coluna de invariantes está agora legível; Alexander e Jones aparecem identificados em linhas separadas, e não há sobreposição ou corte de conteúdo. O layout isolado recebe **APROVADO (visual)**. Esta aprovação não cobre correção matemática das normalizações, adequação tipográfica no contexto do capítulo completo nem PDF/UA. O fragmento permanece fora de `main.tex` até a revisão matemática independente das expressões.

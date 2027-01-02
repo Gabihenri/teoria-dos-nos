@@ -7,9 +7,9 @@ Chapter~\ref{ch:real-cyclotomic-subfield-c7} defined
 \alpha=\zeta_7+\zeta_7^{-1},\qquad
 \beta=\zeta_7^2+\zeta_7^{-2}=\alpha^2-2.
 \]
-Both are norm-one units in the real cubic field $K^+=\mathbb Q(\zeta_7+\zeta_7^{-1})$. We prove that $\alpha$ and $\beta$ are multiplicatively independent. Since the unit rank is two, the subgroup they generate has finite index in the full unit group. We do not prove that this index is one.
+Both are norm-one units in the real cubic field $K^+=\mathbb Q(\zeta_7+\zeta_7^{-1})$. We prove that $\alpha$ and $\beta$ are multiplicatively independent. Since the unit rank is two, the subgroup they generate has finite index\index{unit group!finite index} in the full unit group. We do not prove that this index is one.
 
-\section{Real embeddings and rational isolating intervals}
+\section{Real embeddings\index{real embedding} and rational isolating intervals\index{algebraic number!isolating interval}}
 The three real embeddings satisfy
 \[
 \sigma_j(\alpha)=2\cos(2\pi j/7),\qquad j=1,2,3.
@@ -30,7 +30,7 @@ The source certificate isolates the roots by rational intervals:
 \]
 The first interval isolates the positive root of $f(x)=x^3+x^2-2x-1$; the other two isolate positive roots of $g(x)=-x^3+x^2+2x-1$. Exact rational sign checks at the endpoints, together with the disjoint intervals and the root counts, certify the isolations.
 
-\section{The logarithmic determinant}
+\section{The logarithmic determinant\index{unit!logarithmic determinant}}
 The Dirichlet logarithmic map is
 \[
 \Lambda(u)=\big(\log|\sigma_1(u)|,\log|\sigma_2(u)|,\log|\sigma_3(u)|\big).
@@ -43,9 +43,9 @@ M=\begin{pmatrix}
 \end{pmatrix},\qquad
 D=\log(a_1)\log(a_3)-(\log(a_2))^2.
 \]
-A multiplicative relation $\alpha^m\beta^n=\pm1$ would give an integer linear relation between the columns of $M$. Thus $D\ne0$ proves multiplicative independence.
+A multiplicative relation $\alpha^m\beta^n=\pm1$ would give an integer linear relation between the columns of $M$. Thus $D\ne0$ proves multiplicative independence\index{unit!multiplicative independence}.
 
-\section{\texorpdfstring{A rational certificate that $D<0$}{A rational certificate that D is negative}}
+\section{\texorpdfstring{A rational certificate\index{interval arithmetic} that $D<0$}{A rational certificate that D is negative}}
 We do not rely on floating-point approximations. The verifier \,\path{simulacoes/certificado_independencia_unidades.py} computes rational intervals for the logarithms using
 \[
 \log y=2\operatorname{artanh}\!\left(\frac{y-1}{y+1}\right)

@@ -121,7 +121,7 @@ A pauta foi confrontada com o texto LaTeX real. Foram inseridos **36 comandos `\
 |---:|---|---|
 | 5 | `Jones polynomial`; `Alexander polynomial`; `knot!unknot`; `link!Hopf link`; `linking number`; `link!unlink` | `ch05-unknot-hopf-link.tex`: linhas 12, 17, 21, 41, 49 e 58; convenções, definições e seções do unknot/Hopf. |
 | 6 | `topological invariant`; `Alexander invariant!Fox calculus`; `link!Borromean rings`; `Milnor invariant!triple linking number`; `Alexander polynomial`; `Jones polynomial`; `knot!pretzel` | `ch06-invariant-limits.tex`: linhas 5, 7–10 e 12; definição, comparação Borromean/unlink, polinômios e exemplo pretzel. |
-| 7 | `Dehn surgery`; `knot!trefoil`; `trefoil|see{knot!trefoil}`; `Seifert fiber`; `Dehn filling`; `orbifold base`; `rational Euler number` | `ch07-dehn-surgery-trefoil.tex`: linhas 3, 14, 21 e 36; título, convenções periféricas, preenchimento e dados Seifert. |
+| 7 | `Dehn surgery`; `knot!trefoil`; `trefoil|see{knot}`; `Seifert fiber`; `Dehn filling`; `orbifold base`; `rational Euler number` | `ch07-dehn-surgery-trefoil.tex`: linhas 3, 14, 21 e 36; título, convenções periféricas, preenchimento e dados Seifert. |
 | 8 | `knot!torus knot`; `braid!closure`; `Seifert surface`; `Seifert algorithm`; `genus!Seifert surface`; `Seifert genus|see{genus}` | `ch08-torus-knots-seifert-surfaces.tex`: linhas 3, 50, 63–64, 73 e 81; definição, descrição por trança e construção da superfície. |
 | 9 | `ribbon graph`; `ribbon graph!darts`; `ribbon graph!permutation model`; `Euler characteristic`; `genus`; `Seifert surface!ribbon model` | `ch09-trefoil-ribbon-seifert-surface.tex`: linhas 3, 19, 47–48; modelo combinatório e auditoria da superfície. |
 | 10 | `triangulation`; `surface!punctured torus`; `Euler characteristic`; `triangulation!punctured torus` | `ch10-triangulated-genus-one-surface.tex`: linhas 3, 8, 29 e 67; construção, identificação da superfície e contagem celular. |
@@ -148,3 +148,8 @@ A tentativa de abrir diretamente `https://gabihenri.github.io/teoria-dos-nos/liv
 ### Inspeção visual do índice no PDF do build 233
 
 A página física 213 (página impressa 195) foi renderizada e inspecionada. A tipografia, hierarquia das subentradas e espaçamento estão legíveis; não há corte, colisão ou extrapolação da mancha. O conteúdo ainda contém somente as 12 entradas dos capítulos 1–4, como esperado para o commit anterior à curadoria 5–10. A nova renderização com 36 macros adicionais depende do build 242.
+
+
+## Revalidação da remissiva trefoil
+
+No PDF do build 242 a subentrada `knot / trefoil` apareceu corretamente, mas a remissiva autônoma `trefoil` não foi renderizada. Para evitar uma remissiva apontando para subentrada aninhada que o MakeIndex não apresentou, a fonte foi ajustada para `\\index{trefoil|see{knot}}`, apontando para o termo-pai visível. O ajuste está no commit `cba532b4` e depende de novo build para validação. A remissiva `Seifert genus, see genus` foi renderizada corretamente no build 242.

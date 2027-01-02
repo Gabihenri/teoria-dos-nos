@@ -1012,3 +1012,8 @@ A AH.884 substitui, na passagem entre o representante PL da forma normal e o arc
 ## Nova prioridade editorial — LaTeX do Volume I (01/01/2027)
 
 A fonte LaTeX começou em latex/volume-I/: documento mestre, preâmbulo matemático, pacote edutnbook.sty, BibTeX auditado, registro de alt text e conversão integral de trabalho do capítulo 4. A classe padrão book foi escolhida como base neutra; não se afirma que Springer ou AMS exijam esta configuração. O PDF de prova depende da confirmação da CI. Detalhes: [estado público da fonte LaTeX](docs/livro-volume-I/latex-source.md) e [etapa editorial 020](diario_de_pesquisa/etapa-editorial-livro-volume-I-020-estrutura-latex-volume-I-2027-01-01.md).
+
+
+## Atualização editorial — auditoria LaTeX (01/01/2027)
+
+A estrutura de autor LaTeX existente em `latex/volume-I/` foi auditada. A primeira CI de prova (`53221586747`) falhou por diretório de trabalho incorreto, antes da compilação do capítulo. O workflow foi corrigido com `latexmk -cd`; ainda não há CI nova nem PDF de prova confirmados. Ver [estado da fonte LaTeX](docs/livro-volume-I/latex-source.md) e [Etapa editorial 021](diario_de_pesquisa/etapa-editorial-livro-volume-I-021-auditoria-compilacao-latex-2027-01-01.md). AH.885 permanece não homologada, apesar das CIs original e corretiva bem-sucedidas, até concluir auditoria geométrica e da extensão 3D.

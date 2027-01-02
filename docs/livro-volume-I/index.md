@@ -21,7 +21,7 @@
 | Capítulos 35–43 | Planejamento editorial proposto; ainda sem arquivos de capítulo |
 | Proposta em inglês | Rascunho inicial; campos do formulário Springer mapeados, dados do autor pendentes |
 | Matriz de capítulos 1–43 | Criada; estados e lacunas explicitados |
-| Fonte LaTeX do Volume I | Capítulos 1–6 possuem arquivos .tex de trabalho; capítulo 6 foi convertido e incluído no main.tex após o capítulo 5. Capítulos 1–3 precisam de revisão matemática/editorial independente; capítulo 4 permanece amostra de trabalho; capítulos 5–6 permanecem sem liberação editorial integral. Capítulos 7–8 possuem conversões LaTeX de trabalho integradas ao mestre, sem aprovação integral; capítulos 9–10 possuem conversões LaTeX de trabalho integradas ao mestre; capítulos 11–34 ainda requerem conversão/revisão; 35–43 não existem. PDF/UA pendente. |
+| Fonte LaTeX do Volume I | Capítulos 1–22 possuem arquivos .tex de trabalho integrados ao mestre. Isso não equivale a aprovação matemática, bibliográfica ou visual: capítulos 1–6 têm auditorias próprias com pendências; capítulos 7–22 permanecem conversões de trabalho, sujeitas a auditoria por capítulo e inspeção no PDF integral. Capítulos 23–34 ainda requerem conversão/revisão; 35–43 não existem. PDF/UA pendente. |
 | Bibliografia BibTeX | references.bib criado com três referências cujos metadados já foram auditados; expansão condicionada à auditoria das fontes. |
 | Diagramas vetoriais | 4 SVG diretamente relacionados aos fundamentos; 1 figura técnica adicional |
 | Numeração editorial de equações | Padronizada por capítulo no preâmbulo LaTeX; revisão de conteúdo permanece necessária. |
@@ -52,6 +52,10 @@
 - [Exportações de produção PDF/EPS](production-exports.md)
 - Figuras vetoriais de trabalho dos movimentos I, II e III: diagramas/reidemeister-I.svg (TN-V-006, agora corrigido com caminho contínuo), diagramas/reidemeister-I-mirror.svg (TN-V-009, variante espelhada), diagramas/reidemeister-II.svg (TN-V-007; correção visual homologada por CI e Pages (inspeção visual externa pendente)) e diagramas/reidemeister-III.svg (TN-V-008; correção das pontas de seta homologada por CI 53167613237 e Pages 53167613462). Os PDFs/EPS de produção de RI original, RI espelhado, RII e RIII foram exportados e validados no artefato 18415763112 (workflow 53176018889). A auditoria geométrica preliminar está registrada; nenhuma figura está liberada sem revisão independente.
 - Tradução de trabalho do capítulo 4: manuscrito/en/ch04-reidemeister-moves-draft.md (não final; requer revisão).
+
+
+- [Capítulo 21 — equivalência homotópica, equivalência simples e torção de Whitehead](../pesquisa/21-equivalencia-homotopica-simples-whitehead.md) — conversão LaTeX de trabalho integrada; auditoria individual registrada.
+- [Capítulo 22 — grupo de Whitehead de C7](../pesquisa/22-grupo-whitehead-c7.md) — conversão LaTeX de trabalho integrada; não calcula as coordenadas de uma torção específica. [Auditoria do capítulo 22](../../diario_de_pesquisa/auditoria-capitulo-22-grupo-whitehead-c7-2027-01-02.md).
 
 ## Regra de integridade editorial
 

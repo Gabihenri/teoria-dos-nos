@@ -52,7 +52,7 @@ def root_contacts(entries,source,interval):
         tests=((signs[2],A,C,D),(signs[3],B,C,D),
                (signs[0],C,A,B),(signs[1],D,A,B))
         for orient,P,U,V in tests:
-            if orient==0 and prev.sign_at_root(audit.dot(P,U,V),source,interval)<=0:
+            if orient==0 and audit.on_closed_segment_at_root(P,U,V,source,interval):
                 found[pair].append((P,i,j))
     unique={}
     for pair,records in found.items():

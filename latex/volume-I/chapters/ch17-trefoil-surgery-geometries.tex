@@ -1,0 +1,96 @@
+% Chapter 17 — Seifert geometries of trefoil fillings.
+\chapter{The Geometries of Dehn Surgeries on the Trefoil}
+\label{ch:trefoil-surgery-geometries}
+
+\section{The essential distinction}
+Chapter~\ref{ch:dehn-surgery-trefoil} classified the orbifold bases
+of Dehn fillings of the positive trefoil exterior. We distinguish
+the two-dimensional geometry of the base orbifold from the
+three-dimensional geometry of the closed Seifert manifold. The
+orbifold Euler characteristic classifies the former, but does not
+alone determine the latter.
+
+Fix a primitive slope
+\[
+\alpha=P\mu+Q\lambda,\qquad \gcd(P,Q)=1,
+\]
+and the regular fiber \(f=6\mu+\lambda\). Its distance is
+\[
+\Delta=|P-6Q|.
+\]
+
+\section{Base orbifold}
+For \(\Delta\geq1\), the base is
+\[
+B=S^2(2,3,\Delta),
+\]
+omitting the cone point of order one when \(\Delta=1\). Hence
+\[
+\chi_{\rm orb}(B)=\frac12+\frac13+\frac1\Delta-1
+=\frac1\Delta-\frac16.
+\]
+The base is spherical for \(1\leq\Delta\leq5\), Euclidean for
+\(\Delta=6\), and hyperbolic for \(\Delta\geq7\).
+
+\section{Rational Euler number}
+Under the convention fixed in Chapter~\ref{ch:dehn-surgery-trefoil},
+\[
+|e|=\frac{|P|}{6\Delta},\qquad \Delta>0.
+\]
+If \(P=0\) and the slope is primitive, then \(Q=\pm1\), so
+\(\Delta=6\). Thus \(e\ne0\) for \(1\leq\Delta\leq5\) and for
+\(\Delta\geq7\). At \(\Delta=6\), \(e=0\) exactly when \(P=0\).
+
+\section{Three-dimensional geometry}
+Applying the classical geometrization theorem for closed,
+orientable Seifert manifolds gives the following regimes:
+\[
+\begin{array}{c|c|c|c}
+\Delta&\text{Base}&e&\text{Geometry}\\\hline
+1\leq\Delta\leq5&\text{Spherical}&e\ne0& S^3\\
+\Delta=6,\ P=0&\text{Euclidean}&e=0&E^3\\
+\Delta=6,\ P\ne0&\text{Euclidean}&e\ne0&\mathrm{Nil}\\
+\Delta\geq7&\text{Hyperbolic}&e\ne0&
+\widetilde{\mathrm{SL}}_2(\mathbb R)
+\end{array}
+\]
+A hyperbolic base orbifold does not imply hyperbolic
+\(\mathbb H^3\) geometry for the total three-manifold. In this
+Seifert setting the geometry is
+\(\widetilde{\mathrm{SL}}_2(\mathbb R)\).
+
+The case \(\Delta=0\) is separate: the filling slope is parallel
+to the regular fiber and does not produce a base
+\(S^2(2,3,0)\). The earlier audit record classifies this filling
+as reducible; that classification is imported here and is not
+reproved in this chapter.
+
+\section{Exact examples}
+\[
+\begin{array}{c|c|c|c|c}
+(P,Q)&\Delta&\chi_{\rm orb}&|e|&\text{Geometry}\\\hline
+(1,0)&1&5/6&1/6&\text{Spherical}\\
+(5,1)&1&5/6&5/6&\text{Spherical}\\
+(5,2)&7&-1/42&5/42&
+\widetilde{\mathrm{SL}}_2(\mathbb R)\\
+(0,1)&6&0&0&\text{Euclidean}\\
+(12,1)&6&0&1/3&\text{Nil}\\
+(6,1)&0&\text{--}&\text{--}&\text{Fiber-parallel case}
+\end{array}
+\]
+
+\section{Computational scope and epistemic status}
+The program \texttt{simulacoes/geometria\_cirurgias\_trevo.py}
+uses integers and exact fractions to calculate \(\Delta\),
+\(\chi_{\rm orb}\), \(|e|\), and the predicted geometry class. It
+checks primitivity and the displayed examples. It does not prove
+the general geometric classification of Seifert manifolds; that
+classification is a classical theorem applied here. The case
+\(\Delta=0\) remains separate, and the conventions for the rational
+Euler number must remain consistent with Chapter~7.
+
+The formulas and examples are exact under the stated convention.
+The geometric conclusion depends on the classical Seifert
+classification, not on execution of the script. Precise
+bibliographic locators and final PDF inspection remain editorial
+requirements.

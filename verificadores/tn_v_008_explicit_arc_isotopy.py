@@ -27,6 +27,8 @@ def transport_svg_path(path,poly,center,model):
         if 0<=t<=1 and 0<=u<=1:return t
         return None
     def map_p(p):
+        for i,vtx in enumerate(poly):
+            if p==vtx:return model[i]
         for i in range(len(poly)):
             a=poly[i];b=poly[(i+1)%len(poly)]
             u=sub(a,center);v=sub(b,center);z=sub(p,center);den=det(u,v)

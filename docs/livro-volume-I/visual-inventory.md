@@ -198,3 +198,17 @@ Esta verificação é geométrica sobre os comandos Bézier declarados, não uma
 A transformação `translate(0 520) scale(1 -1)` reflete o diagrama verticalmente. O ponto de cruzamento (915,270) do original é levado a (915,250) no painel espelhado. Os vetores tangentes (8,-5) e (1,1) tornam-se (8,5) e (1,-1), cujo determinante é −13, não nulo. Assim, o cruzamento continua transversal e a reflexão inverte a orientação do plano, trocando o sinal do cruzamento sob a convenção usual, com a orientação transportada pela reflexão. A lacuna permanece no ramo subpassante e o ramo sobrepassante é redesenhado continuamente.
 
 A checagem confirma a reflexão geométrica dos caminhos, mas não substitui inspeção do PDF/site nem prova de isotopia relativa à fronteira. Estado: **GEOMETRIA DA REFLEXÃO CONFIRMADA; AGUARDAR INSPEÇÃO RENDERIZADA E REVISÃO INDEPENDENTE**.
+
+## 18. TN-V-006 — inspeção do PDF RI original (execução 53238491304)
+
+**Artefato:** `volume-I-latex-proof`, ID `18440589428`; PDF `reidemeister-I-visual-smoke.pdf`.
+
+Inspeção da página renderizada: o painel original é legível e o laço tem uma única auto-interseção aparente. A seta de orientação está visível. O texto sob o painel declara qual ramo é sobrepassante e qual é subpassante, mas na escala da página a lacuna do subpassante não fica suficientemente inequívoca no cruzamento: os traços se aproximam e a ponte não está visualmente destacada com clareza suficiente. A figura é compreensível como esquema, mas não passa o critério forte de legibilidade sobre/baixo. **Classificação: CORRIGIR**. Não inserir no livro.
+
+## 19. TN-V-009 — inspeção do PDF RI espelhado (execução 53238491304)
+
+**Artefato:** mesmo PDF de prova, segundo painel.
+
+Inspeção da página renderizada: a reflexão é visualmente distinta e a seta de orientação aparece no ramo superior. O laço inferior e o cruzamento são legíveis; contudo, a lacuna do ramo subpassante e a continuidade inequívoca da ponte sobrepassante não ficam suficientemente destacadas na escala de impressão. A legenda afirma que a ponte e a lacuna foram preservadas, mas a própria figura precisa demonstrar isso sem depender da legenda. **Classificação: CORRIGIR**. Não inserir no livro.
+
+**Nota de artefato:** o PDF de prova reporta `Tagged: no`; PDF/UA permanece pendente. Esta inspeção é do PDF gerado, não valida a renderização live no GitHub Pages.

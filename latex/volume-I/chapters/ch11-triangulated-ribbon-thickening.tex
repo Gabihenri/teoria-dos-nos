@@ -3,10 +3,10 @@
 \chapter{Triangulating the Ribbon Thickening}
 \label{ch:triangulated-ribbon-thickening}
 
-\section{From a ribbon description to a simplicial complex}
+\section{From a ribbon description to a simplicial complex}\index{triangulation!ribbon surface}
 The ribbon model of Chapter~\ref{ch:trefoil-ribbon-seifert} admits a finite triangulation of the same abstract surface. Represent each of the two Seifert discs by a hexagon with three alternating attachment sides. Represent each of the three bands by a rectangle. The two short sides of each rectangle are glued to the corresponding attachment sides of the hexagons, with reversal of endpoint order. This makes the orientations induced on glued sides compatible.
 
-Triangulate each hexagon and rectangle by adding one central vertex and joining it to all vertices of the polygon. The quotient identifications then give a finite triangulation of the abstract ribbon surface.
+Triangulate each hexagon and rectangle by adding one central vertex and joining it to all vertices of the polygon. The quotient identifications then give a finite triangulation\index{simplicial complex} of the abstract ribbon surface.
 
 \section{Exact cell counts}
 \begin{center}
@@ -23,11 +23,11 @@ Boundary components ($b$) & 1\\
 \hline
 \end{tabularx}
 \end{center}
-Consequently, $\chi=V-E+F=17-42+24=-1$. For a compact, connected, orientable surface,
+Consequently, the Euler characteristic\index{Euler characteristic} $\chi=V-E+F=17-42+24=-1$. For a compact, connected, orientable surface\index{surface!orientability},
 \[
--1=2-2g-1\quad\Longrightarrow\quad\boxed{g=1}.
+-1=2-2g-1\quad\Longrightarrow\quad\boxed{g=1}\index{genus}.
 \]
-The boundary is one combinatorial cycle with 12 edges. Every interior edge is incident to exactly two triangles with opposite induced orientations; every boundary edge is incident to exactly one triangle.
+The boundary\index{surface!boundary components} is one combinatorial cycle with 12 edges. Every interior edge is incident to exactly two triangles with opposite induced orientations; every boundary edge is incident to exactly one triangle.
 
 \section{Reproducible verifier}
 The program \path{simulacoes/triangulacao_ribbon_trevo.py} constructs the quotient of polygon vertices, triangulates the five polygons, and checks the cell counts, edge incidences, orientation compatibility, connectivity, boundary components, Euler characteristic, and genus. Run:

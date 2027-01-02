@@ -269,3 +269,8 @@ A auditoria do predicado de contato em vértices identificou falsos positivos no
 ## Atualização editorial — tabela do Capítulo 5 (02/01/2027)
 
 A tabela de comparação foi reorganizada em duas tabelas (dados estruturais; invariantes Alexander/Jones) para corrigir a compressão da coluna polinomial. A nova composição está **aguardando PDF recompilado e auditoria visual**. Não está aprovada nem integrada ao documento mestre. A inspeção anterior permanece registrada como CORRIGIR até a nova prova ser examinada.
+
+
+### AH.886 — resultado de CI e ressalva editorial (02/01/2027)
+
+A execução `53243685938` passou no verificador do censo corrigido: 108 tempos algébricos distintos, 217 células abertas, cruzamentos AB=AC=BC=1 em todas as células e quatro pontos de evento deduplicados (AB=0, AC=2, BC=2), com preservação da contagem nos intervalos adjacentes. A inspeção do log identificou e corrigiu uma frase de saída que ainda dizia “five”; a correção dinâmica está no commit `b4dcc532`. A CI subsequente ainda precisa confirmar essa correção antes do fechamento da homologação. O resultado não prova ordem over/under nem isotopia ambiente.

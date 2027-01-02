@@ -37,6 +37,7 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
+          chmod a+r latex/volume-I/tests/pdfua-tagging-en.pdf latex/volume-I/tests/pdfua-tagging-pt.pdf
           for f in latex/volume-I/tests/pdfua-tagging-en.pdf latex/volume-I/tests/pdfua-tagging-pt.pdf; do
             test -s "$f"
             echo "===== $f ====="

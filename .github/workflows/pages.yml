@@ -213,23 +213,9 @@ jobs:
           find docs/certificados -maxdepth 2 -type f -print || true
           echo '--- rendered certificate files ---'
           find site -maxdepth 3 -iname '*certificado*' -o -path '*/certificados/*' | sort
-          python - <<'PY'
-          from pathlib import Path
-          page = Path('site/indice-certificados/index.html')
-          if not page.is_file():
-              raise SystemExit(f'REQUIRED PUBLISHED PAGE MISSING: {page}')
-          html = page.read_text(encoding='utf-8')
-          if len(html.strip()) == 0:
-              raise SystemExit(f'REQUIRED PUBLISHED PAGE IS EMPTY: {page}')
-          required_text = (
-              'Certificados de pesquisa',
-              'não equivale, por si só, a uma prova topológica',
-          )
-          for phrase in required_text:
-              if phrase not in html:
-                  raise SystemExit(f'REQUIRED CERTIFICATE PAGE TEXT MISSING: {phrase}')
-          print(f'OK published certificate index: {page} ({page.stat().st_size} bytes)')
-          PY
+          test -s site/indice-certificados/index.html
+          grep -Fq 'Certificados de pesquisa' site/indice-certificados/index.html
+          grep -Fq 'não equivale, por si só, a uma prova topológica' site/indice-certificados/index.html
 
       - name: Configurar Pages
         uses: actions/configure-pages@v5

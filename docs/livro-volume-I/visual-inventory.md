@@ -259,3 +259,19 @@ Artefato: build 304, run `53266069306`, artefato `18452063287`; PDF mestre de 21
 **Classificação TN-T-005: APROVADO VISUALMENTE no build 304.** A aprovação cobre somente composição visual e presença de legenda/alt text; não certifica as normalizações matemáticas, a interpretação do polinômio multivariável nem a bibliografia. PDF/UA continua pendente (`Tagged: no`).
 
 TN-V-010 e TN-V-011 continuam **CORRIGIR / AGUARDAR INSPEÇÃO E REVISÃO MATEMÁTICA**. A presença das tabelas no PDF não libera os SVGs do nó trivial e do Hopf, que não estão inseridos como figuras de produção na amostra LaTeX atual.
+
+
+## 7. Bloco de auditoria dedicada — PDF build 311 (retomada 02/01/2027)
+
+O registro editorial disponível confirma inspeção de títulos selecionados, índice (páginas físicas 215–217) e amostra do Capítulo 5. Não foi localizado nesta rodada o PDF/artefato do build 311 para abrir e renderizar as páginas do próximo bloco. Portanto, os itens abaixo são triagem de pendências, **não** alegações de inspeção visual concluída.
+
+| Item | Estado visual documentado | Classificação atual | Verificação exigida no PDF 311+ |
+|---|---|---|---|
+| TN-V-006 (RI) | SVG/exportações com verificações de CI; inspeção integral no PDF 311 não localizada | CORRIGIR | Continuidade do sobrepassante, lacuna do subpassante, seta, legenda e legibilidade em escala final. |
+| TN-V-007 (RII) | Correção visual aprovada em prova contextual; integração no PDF 311 não confirmada | CORRIGIR | Dois cruzamentos, sinais opostos, separação de setas, legenda e chamadas no texto. |
+| TN-V-008 (RIII) | Pontas de seta corrigidas em CI; inspeção pública pós-correção pendente | CORRIGIR | Três cruzamentos por estado, ordem A>B>C, ponto triplo apenas na projeção intermediária e correspondência com a explicação. |
+| TN-V-009 (RI espelhado) | Reflexão/CI verificadas; revisão independente pendente | CORRIGIR | Sinal oposto, orientação, contraste e diferenciação da figura RI original. |
+| Tabelas do Capítulo 5 | Prova contextual anterior aprovada; PDF integral 311 não reaberto | CORRIGIR | Larguras, quebras, notação de Jones/Alexander, legendas PT/EN e alt text. |
+| Figuras/caixas dos capítulos 30, 33 e 34 | Não há ficha visual individual completa vinculada a páginas do build 311 | CORRIGIR | Conferir diagramas PL, quadros de ressalvas, referências e ausência de clipping/overlap. |
+
+Nenhum item é classificado como SUBSTITUIR porque não foi observado defeito direto no PDF 311 nesta rodada. Nenhum recebe APROVADO porque não houve acesso ao PDF necessário para essa inspeção. A classificação CORRIGIR significa **auditoria visual pendente**, não defeito visual já comprovado.

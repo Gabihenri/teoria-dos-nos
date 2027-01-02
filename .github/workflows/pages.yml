@@ -215,7 +215,7 @@ jobs:
           echo '--- rendered certificate files ---'
           find site -maxdepth 3 -iname '*certificado*' -o -path '*/certificados/*' | sort
           test -s docs/certificados.md
-          test -s site/certificados/index.html
+          test -s site/indice-certificados/index.html
 
       - name: Configurar Pages
         uses: actions/configure-pages@v5

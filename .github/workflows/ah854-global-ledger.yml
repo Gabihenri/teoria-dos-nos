@@ -1,0 +1,23 @@
+name: AH.854 Global Algebraic Event Ledger (diagnostic)
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'verificadores/tn_v_008_interstrand_global_event_ledger.py'
+      - 'verificadores/tn_v_008_interstrand_crossing_audit.py'
+      - 'verificadores/tn_v_008_self_intersection_event_incidence.py'
+      - '.github/workflows/ah854-global-ledger.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  diagnostic:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - run: python -m pip install sympy
+      - run: python -m py_compile verificadores/tn_v_008_interstrand_global_event_ledger.py
+      - run: python verificadores/tn_v_008_interstrand_global_event_ledger.py

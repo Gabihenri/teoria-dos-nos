@@ -7,6 +7,7 @@ Esta seção integra os estudos de topologia de nós e enlaces em dimensão trê
 
 ## Percurso de leitura
 
+- [Reticulados integrais de unidades e índices (Capítulo 36)](36-reticulados-integrais-unidades-indices.md)
 - [Quadrados de Milnor e Mayer–Vietoris em K-teoria (Capítulo 35)](35-quadrados-de-milnor-mayer-vietoris-k-teoria.md)
 
 - [Programa e método matemático](01-programa-e-metodo.md)

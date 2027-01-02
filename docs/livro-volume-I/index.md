@@ -286,7 +286,7 @@ A página do capítulo 30 foi localizada no artefato Pages em `livro-volume-I/ca
 
 A auditoria do branch `main` encontrou commits posteriores ao Avanço 086, mas não localizou registro explícito de **Avanço 087**. A sequência técnica posterior não deve ser tratada como etapa homologada. A AH.854 permanece **não homologada**: a CI `53242642956` registrou 12 contatos de extremidade e 16 mudanças de estado entre células adjacentes, com contagens inicial/final distintas. A AH.886 também permanece **não homologada**: a CI `53243261327` falhou com contagem coordenada AB=0, AC=2, BC=2, enquanto a asserção histórica ainda exige cinco contatos. A instrumentação identificou casos em que o predicado legado do produto escalar aceita candidatos fora dos segmentos finitos; a reconciliação completa do ledger permanece em aberto. AH.890/AH.891 têm CIs auxiliares aprovadas, sem substituir esses gates.
 
-A fonte LaTeX tem capítulos 1–5 como arquivos de trabalho, mas o documento mestre inclui somente os capítulos 1–4. A CI `53237861428` produziu prova de 28 páginas com fontes incorporadas; o PDF foi inspecionado em visão geral e continua sem marcação semântica (`Tagged: no`). O Capítulo 5 não está liberado: a tabela foi testada isoladamente e em contexto, mas sua auditoria visual dedicada classificou a composição como **CORRIGIR** pela coluna de invariantes polinomiais comprimida. Ver [auditoria visual dedicada do Capítulo 5](../../diario_de_pesquisa/auditoria-visual-volume-I-capitulo-05-tabela-2027-01-02.md) e [relatório de continuidade](../../diario_de_pesquisa/retomada-auditoria-continuidade-latex-ah-2027-01-02.md).
+**Snapshot histórico — build 53237861428 (28 páginas), superado pelo build 304.** Naquela prova, o mestre ainda incluía apenas capítulos 1–4 e a tabela do capítulo 5 estava comprimida. Estado atual: 43 capítulos integrados, duas tabelas do capítulo 5 com legendas bilíngues e alt text, reinspecionadas visualmente nas páginas 39–44 do build 304. A pendência PDF/UA (`Tagged: no`) continua válida.
 
 O workflow Pages `53243261341` concluiu com sucesso e gerou artefato; contudo, a URL pública não pôde ser inspecionada diretamente nesta sessão. O artefato de build revelou que o texto científico da página ainda precisava refletir os diagnósticos recentes. Portanto, deploy bem-sucedido não é apresentado como confirmação visual do site servido. C15 e `Wh(C15)` permanecem em aberto; capítulos 35–43 pendentes; livro não submetido.
 
@@ -298,7 +298,7 @@ A auditoria do predicado de contato em vértices identificou falsos positivos no
 
 ## Atualização editorial — tabela do Capítulo 5 (02/01/2027)
 
-A tabela de comparação foi reorganizada em duas tabelas (dados estruturais; invariantes Alexander/Jones) para corrigir a compressão da coluna polinomial. A nova composição está **aguardando PDF recompilado e auditoria visual**. Não está aprovada nem integrada ao documento mestre. A inspeção anterior permanece registrada como CORRIGIR até a nova prova ser examinada.
+**Snapshot histórico anterior ao build 304:** a tabela foi reorganizada em duas tabelas para corrigir a compressão da coluna polinomial. O build 304 confirmou a nova composição no mestre e a inspeção visual dedicada das páginas 39–44 aprovou a legibilidade, sem cortes ou sobreposições observados. A revisão matemática e PDF/UA continuam pendentes.
 
 
 ### AH.886 — resultado de CI e ressalva editorial (02/01/2027)
@@ -324,7 +324,7 @@ A tabela reorganizada foi inspecionada no PDF contextual da execução `53243781
 - **CI LaTeX `53243781345` — concluída com sucesso.** Compilaram o documento mestre, os testes de ambientes matemáticos, a tabela do Capítulo 5 isolada e em contexto, os diagramas RI e a validação de PDF/fontes; o artefato foi carregado.
 - **Tabela do Capítulo 5 — APROVADA visualmente no teste contextual.** A inspeção da página 3 do PDF contextual confirmou colunas legíveis, distribuição adequada e ausência de cortes ou sobreposições. A aprovação é tipográfica, não uma liberação matemática/editorial do capítulo.
 - **Revisão matemática das convenções da tabela:** o texto-fonte do Capítulo 5 declara a normalização de Jones por \(\delta=-A^2-A^{-2}\), \(V_L(q)=(-A^3)^{-w(D)}\langle D\rangle\), \(q=A^{-4}\). Para o fecho positivo de \(\sigma_1^2\), \(w=2\) e \(\langle H\rangle=-A^4-A^{-4}\), o que produz \(V_H(q)=-q^{1/2}-q^{5/2}\). O unlink de duas componentes tem \(V_{U_2}(q)=-(q^{1/2}+q^{-1/2})\). Para Alexander, o capítulo usa o multivariável: \(\Delta_H(x,y)\doteq1\) e \(\Delta_{U_2}(x,y)=0\) na convenção declarada para enlaces separáveis. A tabela separa dados estruturais e polinomiais. Estas expressões estão coerentes com as convenções explicitadas no texto-fonte; a revisão bibliográfica/editorial independente continua necessária.
-- **Integração pendente:** `main.tex` ainda inclui somente capítulos 1–4. A tabela está em fragmento de trabalho e ainda não foi incorporada ao capítulo 5 completo. O capítulo 5 não está liberado integralmente.
+- **Snapshot histórico anterior ao build 304:** a integração do capítulo 5 ainda estava pendente. Estado atual: capítulo 5 integrado ao mestre; as duas tabelas estão em LaTeX editável, com legendas PT/EN e alt text, inspecionadas visualmente no build 304. A liberação matemática/editorial integral continua pendente.
 - O livro não foi submetido. PDF/UA e marcação semântica permanecem pendentes.
 
 ### Próximas tarefas registradas
@@ -344,7 +344,7 @@ A conversão inglesa de trabalho `latex/volume-I/chapters/ch05-unknot-hopf-link.
 
 ### Auditoria do PDF integrado e diagnóstico AH.854 — Avanço 096 (02/01/2027)
 
-- A CI LaTeX `53244259378` concluiu com sucesso e gerou o PDF mestre de 34 páginas. O Capítulo 5 integrado ocupa as páginas físicas 27–32. A inspeção visual dedicada registrou layout, fórmulas e tabelas adequados, sem cortes ou sobreposições observados; porém, duas referências internas apareciam como `Section ??`. As referências foram corrigidas na fonte, e uma nova prova precisa ser compilada e reinspecionada. **Estado do capítulo: CORRIGIR; não liberado.**
+- **Snapshot histórico — build 53244259378 (34 páginas), superado pelo build 304:** naquela prova, duas referências internas apareciam como `Section ??`. A fonte foi corrigida e o build 304 recompilou o capítulo 5 integrado; a inspeção atual das páginas 39–44 confirmou legendas bilíngues, tabelas completas e ausência de cortes/colisões observados. A revisão matemática independente continua pendente.
 - O primeiro ledger global AH.854 passou a CI diagnóstica `53244478670`: 214 registros locais de pares de segmentos agrupados em 108 tempos algébricos globais; 16 mudanças de estado segmentar e 8 incidências interiores explícitas de contato. A contagem antiga de AH.854 registra 12 contatos, pois também considera contatos nos instantes de fronteira do movimento. O script foi ampliado para separar contatos interiores e de fronteira, mas a CI desta correção ainda precisa ser auditada. Não afirmar reconciliação concluída.
 - AH.854 permanece **NÃO HOMOLOGADA**. A CI do ledger é diagnóstica e não altera as asserções originais.
 - C15 e `Wh(C15)` permanecem em aberto; o Volume I não foi submetido.

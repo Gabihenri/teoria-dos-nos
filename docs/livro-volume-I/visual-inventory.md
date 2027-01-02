@@ -162,3 +162,9 @@ A orientação das duas componentes é anti-horária. Com a convenção de sinal
 
 
 Nota de orientação: as setas do SVG correspondem ao sentido horário no plano cartesiano usual; a descrição textual foi alinhada com a orientação efetivamente desenhada. A Stage 513 verifica a trança algébrica σ₁², não lê nem valida as setas e lacunas do SVG.
+
+## 11. TN-V-003 — segunda correção geométrica
+
+A auditoria constatou que os arcos de sobrepassagem da versão anterior eram curvas quadráticas aproximadas, não trechos das circunferências-base. Foram substituídos por arcos circulares SVG com raio 155, e as lacunas do subpassante foram posicionadas localmente nos pontos de interseção. As coordenadas de interseção continuam sendo (600, 270 ± √615).
+
+A versão corrigida ainda exige renderização e inspeção no PDF/site. A CI Stage 513 verifica a trança positiva σ₁² e seus invariantes, mas não compara a geometria SVG com a trança. Não afirmar equivalência entre os dois objetos sem uma auditoria de projeção/altura independente. Estado: **CORRIGIR / AGUARDAR INSPEÇÃO**.

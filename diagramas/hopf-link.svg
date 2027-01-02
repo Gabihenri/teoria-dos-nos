@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" role="img" aria-labelledby="title desc">
-<title id="title">Oriented Hopf link with two alternating crossings</title>
-<desc id="desc">Two overlapping circles centered at (470,270) and (730,270), each of radius 155. Their projected intersections are at approximately (600,185.7) and (600,354.3). The left component K1 passes over K2 at the upper intersection; K2 passes over K1 at the lower intersection. Both components are oriented clockwise in the displayed Cartesian plane. Under the convention in the accompanying text, the two crossing signs agree; the linking number has absolute value one.</desc>
+<title id="title">Hopf link projection with alternating overpasses</title>
+<desc id="desc">Two oriented circular components are projected as circles centered at (470,270) and (730,270), both of radius 155. Their two intersection points are (600,270 plus or minus the square root of 615), approximately (600,185.7) and (600,354.3). At the upper point K1 is over K2; at the lower point K2 is over K1. The short overpassing arcs follow the exact circle geometry. The displayed orientation arrows are clockwise in SVG screen coordinates.</desc>
 <defs>
  <marker id="arrK1" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#9a3412"/></marker>
  <marker id="arrK2" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#155e75"/></marker>
@@ -9,29 +9,26 @@
  .panel{fill:#f8fafc;stroke:#cbd5e1;stroke-width:2}
  .k1{fill:none;stroke:#9a3412;stroke-width:8;stroke-linecap:round}
  .k2{fill:none;stroke:#155e75;stroke-width:8;stroke-linecap:round}
- .gap{fill:none;stroke:#f8fafc;stroke-width:22;stroke-linecap:round}
+ .gap{fill:none;stroke:#f8fafc;stroke-width:23;stroke-linecap:round}
  .heading{font:bold 27px sans-serif;fill:#172033}
  .label{font:20px sans-serif;fill:#334155}
  .small{font:17px sans-serif;fill:#475467}
 </style>
 <rect width="1200" height="560" fill="#fff"/>
-<text x="600" y="48" text-anchor="middle" class="heading">Oriented Hopf link — alternating overpasses</text>
+<text x="600" y="48" text-anchor="middle" class="heading">Hopf link — alternating overpasses</text>
 <rect x="45" y="78" width="1110" height="420" rx="20" class="panel"/>
-<!-- Exact projected circles: centers (470,270), (730,270), radius 155.
-     Their intersections are (600,185.7) and (600,354.3). -->
 <circle class="k1" cx="470" cy="270" r="155"/>
 <circle class="k2" cx="730" cy="270" r="155"/>
-<!-- Erase only the underpassing strand at the actual circle intersections. -->
-<path class="gap" d="M589 180 Q600 186 611 192"/>
-<path class="gap" d="M589 360 Q600 354 611 348"/>
-<!-- Restore the overpassing arcs, centered at the same intersections. -->
-<path class="k1" d="M584 175 Q600 186 616 197"/>
-<path class="k2" d="M584 365 Q600 354 616 343"/>
-<!-- Counterclockwise orientation arrows on the left and right arcs. -->
+<!-- White gaps erase only the underpassing circle at each exact intersection. -->
+<path class="gap" d="M594.7 195.0 A155 155 0 0 1 605.3 180.0"/>
+<path class="gap" d="M594.7 345.0 A155 155 0 0 0 605.3 360.0"/>
+<!-- Restore exact arcs of the overpassing circle, not freehand quadratic curves. -->
+<path class="k1" d="M592.2 174.3 A155 155 0 0 1 604.2 192.4"/>
+<path class="k2" d="M607.8 365.7 A155 155 0 0 0 595.8 347.6"/>
 <path d="M352 177 A155 155 0 0 1 425 120" fill="none" stroke="#9a3412" stroke-width="3.5" marker-end="url(#arrK1)"/>
 <path d="M848 363 A155 155 0 0 1 775 420" fill="none" stroke="#155e75" stroke-width="3.5" marker-end="url(#arrK2)"/>
 <text x="365" y="280" text-anchor="middle" class="label">K₁</text>
 <text x="835" y="280" text-anchor="middle" class="label">K₂</text>
 <text x="600" y="455" text-anchor="middle" class="small">Upper crossing: K₁ over K₂ · Lower crossing: K₂ over K₁</text>
-<text x="600" y="530" text-anchor="middle" class="label">Both components oriented clockwise</text>
+<text x="600" y="530" text-anchor="middle" class="label">Orientation arrows shown on both components</text>
 </svg>

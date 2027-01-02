@@ -1,0 +1,22 @@
+name: Verify AH.7.888 exact generic-cell over-under order
+on:
+  push:
+    branches: [main]
+    paths:
+      - "verificadores/tn_v_008_generic_cell_over_under.py"
+      - ".github/workflows/tn-v-008-generic-cell-over-under.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  exact-over-under:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install exact algebra dependency
+        run: python -m pip install sympy
+      - name: Audit over-under order in all open cells
+        run: python verificadores/tn_v_008_generic_cell_over_under.py

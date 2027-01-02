@@ -1,0 +1,16 @@
+# AH.7.888 — auditoria exata da ordem over/under nas células abertas
+
+**Data:** 02/01/2027  
+**Escopo:** cruzamentos genéricos da família PL TN-V-008 nos interiores das células abertas do parâmetro.  
+**Estado:** verificador implementado; homologação condicionada à CI.
+
+A AH.886 certifica que há exatamente um ponto de cruzamento projetado por par de fios em cada uma das 109 células abertas. A AH.881 fornece níveis espaciais constantes distintos: z_A=2, z_B=1 e z_C=0. Esta etapa combina os dois fatos em uma verificação executável: em cada célula, reconstrói o ponto de interseção próprio por aritmética racional exata, confirma unicidade geométrica e registra a ordem vertical do par.
+
+A ordem esperada é A sobre B, A sobre C e B sobre C, pois os níveis são estritamente decrescentes nessa ordem. O verificador não infere essa ordem apenas dos nomes: calcula a diferença dos níveis para cada observação.
+
+## Limites
+
+O certificado cobre os cruzamentos próprios nos interiores das células abertas. Não classifica os instantes algébricos de evento, não demonstra por si só a coerência de uma isotopia planar global e não substitui a auditoria completa AH.854. A separação vertical de AH.881 garante que os fios distintos não colidem espacialmente; este teste verifica a ordem sobre/baixo nos pontos de cruzamento projetado genérico.
+
+Verificador: `verificadores/tn_v_008_generic_cell_over_under.py`.  
+Workflow: `.github/workflows/tn-v-008-generic-cell-over-under.yml`.

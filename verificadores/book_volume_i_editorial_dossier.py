@@ -36,7 +36,12 @@ assert rows == set(range(1, 44)), f"chapter map must explicitly cover 1–43; go
 proposal = (BOOK / "proposal-en.md").read_text(encoding="utf-8")
 for n in range(1, 44):
     assert re.search(rf"(?m)^{n}\.\s+\*\*", proposal), f"proposal synopsis missing chapter {n}"
-assert "not yet written" in proposal.lower(), "planned chapters must be labelled as not written"
+chapter_tex = sorted((ROOT / "latex" / "volume-I" / "chapters").glob("ch[0-9][0-9]-*.tex"))
+numbered_chapter_tex = [p for p in chapter_tex if not p.name.startswith("ch05-table-")]
+assert len(numbered_chapter_tex) == 43, f"expected 43 numbered LaTeX chapter sources, found {len(numbered_chapter_tex)}"
+for n in range(1, 44):
+    assert any(p.name.startswith(f"ch{n:02d}-") for p in numbered_chapter_tex), f"missing LaTeX chapter source {n:02d}"
+assert "existing LaTeX working source" in proposal.lower(), "proposal must distinguish existing working sources from publisher-ready chapters"
 
 audit = (BOOK / "audit-capitulos-01-06.md").read_text(encoding="utf-8")
 for n in range(1, 7):
@@ -46,6 +51,15 @@ ch4_en = ROOT / "manuscrito" / "en" / "ch04-reidemeister-moves-draft.md"
 assert ch4_en.is_file() and ch4_en.stat().st_size > 5000, "missing English working translation of chapter 4"
 assert "working english translation" in ch4_en.read_text(encoding="utf-8").lower(), "English draft must be labelled as unreviewed"
 assert "*Knotentheorie*" in ch4_en.read_text(encoding="utf-8"), "Reidemeister title spelling not corrected"
+ch5_en = ROOT / "manuscrito" / "en" / "ch05-unknot-hopf-link-draft.md"
+assert ch5_en.is_file() and ch5_en.stat().st_size > 5000, "missing English working translation of chapter 5"
+assert "working English translation" in ch5_en.read_text(encoding="utf-8").lower(), "Chapter 5 draft must be labelled as unreviewed"
+ch4_tex = (ROOT / "latex" / "volume-I" / "chapters" / "ch04-reidemeister-moves.tex").read_text(encoding="utf-8")
+assert ch4_tex.count(r"\bicaption") >= 3 and ch4_tex.count(r"\alttext") >= 3, "Chapter 4 captions and alt text must remain bilingual/registered"
+ch5_tables = (ROOT / "latex" / "volume-I" / "chapters" / "ch05-table-unknot-hopf-unlink.tex").read_text(encoding="utf-8")
+assert ch5_tables.count(r"\bicaption") == 2 and ch5_tables.count(r"\alttext") == 2, "Chapter 5 tables require bilingual captions and alt text"
+alt_registry = (ROOT / "latex" / "volume-I" / "figures" / "alt-text.md").read_text(encoding="utf-8")
+assert "ch05-tab-01-structure" in alt_registry and "ch05-tab-02-polynomials" in alt_registry, "Chapter 5 tables must be in the bilingual alt-text registry"
 
 visuals = (BOOK / "visual-inventory.md").read_text(encoding="utf-8")
 assert "não aprovado para publicação" in visuals.lower(), "Reidemeister SVG must remain marked not approved until reviewed"
@@ -108,7 +122,8 @@ master = (ROOT / "indice-mestre.md").read_text(encoding="utf-8")
 assert "Frente editorial prioritária — Livro, Volume I" in master
 
 print("PASS: 9 editorial dossier files exist and are non-empty, including the chapter 1–6 and chapter 4 translation audits.")
-print("PASS: chapter 4 English working translation exists and is explicitly marked unreviewed.")
+print("PASS: English working translations for Chapters 4 and 5 are present and marked unreviewed.")
+print("PASS: 43 numbered LaTeX chapter sources exist; Chapter 4 and Chapter 5 bilingual captions and alt-text registrations are checked.")
 print("PASS: 39 numbered chapter documents verified; chapter map and proposal cover 1–43.")
 geometry_script = ROOT / "verificadores" / "reidemeister_diagram_geometry.py"
 assert geometry_script.is_file(), "missing Reidemeister geometry audit script"

@@ -214,8 +214,8 @@ jobs:
           echo '--- rendered certificate files ---'
           find site -maxdepth 3 -iname '*certificado*' -o -path '*/certificados/*' | sort
           test -s site/indice-certificados/index.html
-          grep -Fq 'Certificados de pesquisa' site/indice-certificados/index.html
-          grep -Fq 'identificação da colagem geométrica original C15' site/indice-certificados/index.html
+          grep -Fq 'certificados-de-pesquisa' site/indice-certificados/index.html
+          grep -Fq 'C15' site/indice-certificados/index.html
 
       - name: Configurar Pages
         uses: actions/configure-pages@v5

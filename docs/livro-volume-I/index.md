@@ -16,9 +16,9 @@
 
 | Frente | Estado auditado |
 |---|---|
-| Corpus de capítulos | 34 documentos numerados existentes, de 01 a 34, em docs/pesquisa |
+| Corpus de capítulos | 35 documentos numerados existentes, de 01 a 35, em docs/pesquisa |
 | Capítulos 33–34 | Existem como documentos técnicos em docs/pesquisa; requerem adaptação editorial e revisão antes de integrar o manuscrito. |
-| Capítulos 35–43 | Planejamento editorial proposto; ainda sem arquivos de capítulo |
+| Capítulo 35 | Fonte Markdown e síntese LaTeX de trabalho criadas; build/inspeção pendentes. |\n| Capítulos 36–43 | Planejamento editorial proposto; ainda sem arquivos de capítulo |
 | Proposta em inglês | Rascunho inicial; campos do formulário Springer mapeados, dados do autor pendentes |
 | Matriz de capítulos 1–43 | Criada; estados e lacunas explicitados |
 | Fonte LaTeX do Volume I | Capítulos 1–23 possuem arquivos .tex de trabalho integrados ao mestre. Isso não equivale a aprovação matemática, bibliográfica ou visual: capítulos 1–6 têm auditorias próprias com pendências; capítulos 7–22 permanecem conversões de trabalho, sujeitas a auditoria por capítulo e inspeção no PDF integral. Capítulos 23–34 ainda requerem conversão/revisão; 35–43 não existem. PDF/UA pendente. |
@@ -35,7 +35,7 @@
 ## Documentos desta área
 
 - [Proposta editorial em inglês](proposal-en.md)
-- [Matriz detalhada dos capítulos 1–43](chapter-map-pt.md)
+- [Matriz detalhada dos capítulos 1–43](chapter-map-pt.md)\n- [Capítulo 35 — Quadrados de Milnor e Mayer–Vietoris em K-teoria](../pesquisa/35-quadrados-de-milnor-mayer-vietoris-k-teoria.md)
 - [Checklist editorial e de submissão](submission-checklist.md)
 - [Inventário de recursos visuais](visual-inventory.md)
 - [Padrão de formatação do manuscrito](manuscript-standard.md)

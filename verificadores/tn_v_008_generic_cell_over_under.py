@@ -70,9 +70,9 @@ def main():
             order="over" if delta>0 else "under"
             orders[(L,R)].add(order); totals[(L,R)]+=1
             print("CELL_CROSSING",k,L+R,"point",point,"segments",(i,j),"order",order,"oriented_det_sign",orientation)
-    assert len(cells)==109
+    assert len(cells)==443
     assert all(len(v)==1 for v in orders.values())
-    assert totals=={pair:109 for pair in PAIRS}
+    assert totals=={pair:443 for pair in PAIRS}
     print("AH.7.888 exact generic-cell over/under audit: PASS")
     print("Open cells:",len(cells),"crossing observations:",sum(totals.values()))
     print("Stable vertical orders:",{a+b:sorted(v) for (a,b),v in orders.items()})

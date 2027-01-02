@@ -16,9 +16,9 @@
 
 | Frente | Estado auditado |
 |---|---|
-| Corpus de capítulos | 36 documentos numerados existentes, de 01 a 36, em docs/pesquisa |
+| Corpus de capítulos | 37 documentos numerados existentes, de 01 a 37, em docs/pesquisa |
 | Capítulos 33–34 | Existem como documentos técnicos em docs/pesquisa; requerem adaptação editorial e revisão antes de integrar o manuscrito. |
-| Capítulo 35 | Fonte Markdown e síntese LaTeX criadas; PDF compilado e inspeção visual aprovada. |\n| Capítulo 36 | Fonte Markdown e síntese LaTeX de trabalho criadas; build e inspeção pendentes. |\n| Capítulos 37–43 | Planejamento editorial proposto; ainda sem arquivos de capítulo |
+| Capítulo 35 | Fonte Markdown e síntese LaTeX criadas; PDF compilado e inspeção visual aprovada. |\n| Capítulo 36 | Fonte Markdown e síntese LaTeX criadas; PDF compilado e inspeção visual aprovada. |\n| Capítulo 37 | Fonte Markdown e síntese LaTeX de trabalho criadas; build e inspeção pendentes. |\n| Capítulos 38–43 | Planejamento editorial proposto; ainda sem arquivos de capítulo |
 | Proposta em inglês | Rascunho inicial; campos do formulário Springer mapeados, dados do autor pendentes |
 | Matriz de capítulos 1–43 | Criada; estados e lacunas explicitados |
 | Fonte LaTeX do Volume I | Capítulos 1–23 possuem arquivos .tex de trabalho integrados ao mestre. Isso não equivale a aprovação matemática, bibliográfica ou visual: capítulos 1–6 têm auditorias próprias com pendências; capítulos 7–22 permanecem conversões de trabalho, sujeitas a auditoria por capítulo e inspeção no PDF integral. Capítulos 23–34 ainda requerem conversão/revisão; 35–43 não existem. PDF/UA pendente. |
@@ -35,7 +35,7 @@
 ## Documentos desta área
 
 - [Proposta editorial em inglês](proposal-en.md)
-- [Matriz detalhada dos capítulos 1–43](chapter-map-pt.md)\n- [Capítulo 35 — Quadrados de Milnor e Mayer–Vietoris](../pesquisa/35-quadrados-de-milnor-mayer-vietoris-k-teoria.md)\n- [Capítulo 36 — Reticulados integrais de unidades e índices](../pesquisa/36-reticulados-integrais-unidades-indices.md)\n- [Auditoria visual do Capítulo 35](../../diario_de_pesquisa/auditoria-visual-capitulo-35-volume-I-2027-01-02.md)\n- [Auditoria visual dos capítulos 33–34](../../diario_de_pesquisa/auditoria-visual-capitulos-33-34-volume-I-2027-01-02.md)\n- [Auditoria do Capítulo 35](../../diario_de_pesquisa/auditoria-capitulo-35-milnor-mayer-vietoris-2027-01-02.md)\n- [Capítulo 35 — Quadrados de Milnor e Mayer–Vietoris em K-teoria](../pesquisa/35-quadrados-de-milnor-mayer-vietoris-k-teoria.md)
+- [Matriz detalhada dos capítulos 1–43](chapter-map-pt.md)\n- [Capítulo 35 — Quadrados de Milnor e Mayer–Vietoris](../pesquisa/35-quadrados-de-milnor-mayer-vietoris-k-teoria.md)\n- [Capítulo 36 — Reticulados integrais de unidades e índices](../pesquisa/36-reticulados-integrais-unidades-indices.md)\n- [Capítulo 37 — Aplicações de cadeia celulares para espaços lens](../pesquisa/37-aplicacoes-cadeia-celulares-espacos-lens.md)\n- [Auditoria visual do Capítulo 36](../../diario_de_pesquisa/auditoria-visual-capitulo-36-volume-I-2027-01-02.md)\n- [Auditoria visual do Capítulo 35](../../diario_de_pesquisa/auditoria-visual-capitulo-35-volume-I-2027-01-02.md)\n- [Auditoria visual dos capítulos 33–34](../../diario_de_pesquisa/auditoria-visual-capitulos-33-34-volume-I-2027-01-02.md)\n- [Auditoria do Capítulo 35](../../diario_de_pesquisa/auditoria-capitulo-35-milnor-mayer-vietoris-2027-01-02.md)\n- [Capítulo 35 — Quadrados de Milnor e Mayer–Vietoris em K-teoria](../pesquisa/35-quadrados-de-milnor-mayer-vietoris-k-teoria.md)
 - [Checklist editorial e de submissão](submission-checklist.md)
 - [Inventário de recursos visuais](visual-inventory.md)
 - [Padrão de formatação do manuscrito](manuscript-standard.md)

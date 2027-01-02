@@ -29,15 +29,28 @@ def event_records():
             for j in range(len(q0)-1):
                 A=inc.moving(p0[i],p1[i]); B=inc.moving(p0[i+1],p1[i+1])
                 C=inc.moving(q0[j],q1[j]); D=inc.moving(q0[j+1],q1[j+1])
+                boundary_polys=(
+                    inv.orient_poly(p0[i],p1[i],p0[i+1],p1[i+1],q0[j],q1[j]),
+                    inv.orient_poly(p0[i],p1[i],p0[i+1],p1[i+1],q0[j+1],q1[j+1]),
+                    inv.orient_poly(q0[j],q1[j],q0[j+1],q1[j+1],p0[i],p1[i]),
+                    inv.orient_poly(q0[j],q1[j],q0[j+1],q1[j+1],p0[i+1],p1[i+1]),
+                )
                 for t in (sp.Rational(0),sp.Rational(1)):
                     vals=tuple(tuple(v.subs(T,t) for v in P) for P in (A,B,C,D))
-                    if audit.closed_segment_hit(*vals) and not audit.strict_cross(tuple(audit.sign(z,t) for z in (
-                        inv.orient_poly(p0[i],p1[i],p0[i+1],p1[i+1],q0[j],q1[j]),
-                        inv.orient_poly(p0[i],p1[i],p0[i+1],p1[i+1],q0[j+1],q1[j+1]),
-                        inv.orient_poly(q0[j],q1[j],q0[j+1],q1[j+1],p0[i],p1[i]),
-                        inv.orient_poly(q0[j],q1[j],q0[j+1],q1[j+1],p0[i+1],p1[i+1]),
-                    ))):
+                    boundary_signs=tuple(audit.sign(z,t) for z in boundary_polys)
+                    if audit.closed_segment_hit(*vals) and not audit.strict_cross(boundary_signs):
                         boundary_contacts+=1
+                        tests=((boundary_signs[2],B,C,D,"B_on_CD"),
+                               (boundary_signs[3],A,C,D,"A_on_CD"),
+                               (boundary_signs[0],C,A,B,"C_on_AB"),
+                               (boundary_signs[1],D,A,B,"D_on_AB"))
+                        hits=[]
+                        for orient,P,U,V,label in tests:
+                            if orient==0:
+                                point=tuple(sp.cancel(v.subs(T,t)) for v in P)
+                                inside=all((point[k]-U[k].subs(T,t))*(point[k]-V[k].subs(T,t))<=0 for k in range(2))
+                                if inside: hits.append((label,point))
+                        print("BOUNDARY_CONTACT",pair,"t=",t,"segments=",(i,j),"incidences=",tuple(hits))
                 polys=(
                     inv.orient_poly(p0[i],p1[i],p0[i+1],p1[i+1],q0[j],q1[j]),
                     inv.orient_poly(p0[i],p1[i],p0[i+1],p1[i+1],q0[j+1],q1[j+1]),
@@ -56,10 +69,16 @@ def event_records():
                     )
                     contacts=[]
                     contact_points=[]
+                    collinear_tests=[]
                     for label,orientation,P,U,V in tests:
-                        if orientation==0 and audit.on_closed_segment_at_root(P,U,V,source,interval):
-                            contacts.append(label)
-                            contact_points.append((label,P,U,V))
+                        if orientation==0:
+                            products=audit.coordinate_products(P,U,V)
+                            coordinate_signs=tuple(audit.prev.sign_at_root(z,source,interval) for z in products)
+                            inside=all(z<=0 for z in coordinate_signs)
+                            collinear_tests.append((label,inside,coordinate_signs,P,U,V))
+                            if inside:
+                                contacts.append(label)
+                                contact_points.append((label,P,U,V))
                     def cross(t):
                         vals=tuple(audit.sign(z,t) for z in polys)
                         return audit.strict_cross(vals)
@@ -71,6 +90,7 @@ def event_records():
                         "pair":(left,right),"segments":(i,j),
                         "lo":lo,"hi":hi,"polys":polys,"source":source,
                         "contacts":tuple(contacts),"contact_points":tuple(contact_points),
+                        "collinear_tests":tuple(collinear_tests),
                         "before":cross(before),"after":cross(after),"signs":signs,
                     })
     return records,boundary_contacts
@@ -144,6 +164,11 @@ def main():
                 print("  LOCAL",x["pair"],"segments=",x["segments"],
                       "before=",x["before"],"after=",x["after"],
                       "contacts=",x["contacts"],"signs=",x["signs"])
+                if x["before"]!=x["after"]:
+                    for label,inside,coordinate_signs,P,U,V in x["collinear_tests"]:
+                        print("  TRANSITION_ENDPOINT_TEST",label,"finite_segment=",inside,
+                              "coordinate_signs=",coordinate_signs,
+                              "point=",tuple(str(v) for v in P))
     print("Interior algebraic-root endpoint incidences:",total_contacts)
     print("Boundary-time endpoint contacts (t=0,1):",boundary_contacts)
     print("Total endpoint contacts under original counting:",total_contacts+boundary_contacts)

@@ -274,3 +274,8 @@ PDF: artefato da run LaTeX 315, 217 páginas. Páginas físicas indicadas abaixo
 | Cap. 34 — composição de abertura e equações | 161 (143) | APROVADO | Título e subseção legíveis; expressão racional do cruzamento BC está contida e alinhada; sem clipping observado. A inspeção não valida a correção matemática da expressão. |
 
 **Conclusão editorial:** não há elementos TN-V-006–009 no PDF build 315 para aprovação visual; isso é uma lacuna de conteúdo/produção, não uma falha de renderização. Não os classificar como CORRIGIR sem artefato incorporado; antes de submissão, inserir ou substituir por figuras finais com revisão matemática, alt text e direitos documentados. As aprovações dos capítulos 30, 33 e 34 são apenas de composição textual/matemática das páginas inspecionadas, não aprovação de diagramas ausentes.
+
+
+## Atualização de execução — 02/01/2027
+
+A execução AH.7.894 run 22 (53292510489), commit 4db8a238, terminou com estado **cancelled**, sem relatório final e sem certificação do controle normal dirigido. Portanto, não há resultado aprovado/rejeitado para esse candidato. A identidade local ΔF_D(t)=λt(1−t)||B_A(t)−A_A(t)||² continua sendo apenas a variação algébrica do determinante de incidência associado ao controle proposto; não certifica ausência de raízes do polinômio completo, nem os demais pares, auto-interseções, degenerações ou a preservação do censo de cruzamentos. A próxima execução deve ser nova e reproduzível, com relatório completo por candidato e sem inferir sucesso da run cancelada.

@@ -115,3 +115,8 @@ A dedicated visual audit records every currently included Chapter 4 visual (two 
 ### Política editorial sobre assistência de IA
 
 As diretrizes atuais da Springer Nature informam que modelos de IA não podem ser autores e que o uso de LLM na geração de conteúdo deve ser documentado nos agradecimentos de monografias; também recomendam discutir o uso com o contato editorial. Como houve assistência de IA na preparação de materiais, a declaração e sua redação devem ser decididas pelo autor e confirmadas com a editora antes de submissão. Essa política deve ser reconsultada no momento da proposta: [Springer Nature — Book manuscript guidelines](https://www.springernature.com/gp/authors/publish-a-book/manuscript-guidelines).
+
+
+### Estado final da auditoria visual — 02/01/2027
+
+**Atualização vigente:** 8/8 objetos visuais do Capítulo 4 aprovados quanto à composição após inspeção das provas CI 53227944809 e CI 53228262574. A Figura 4.2 foi recompilada após correção da referência textual e inspecionada na página 9. O Lema 4.1 permanece inteiro na página. A prova final tem 16 páginas e fontes incorporadas. Os parágrafos anteriores que descrevem a Figura 4.2 como pendente são registros históricos da fase anterior à CI 53228262574; não representam o estado atual. Permanecem pendentes a revisão matemática independente, a tradução integral e a revisão linguística, PDF/UA e acessibilidade semântica (Tagged: no). AH.854 não homologada; identificação original C15 e classe em Wh(C15) continuam em aberto.

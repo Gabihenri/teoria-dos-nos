@@ -95,12 +95,10 @@ def main():
                        inv.orient_poly(q0[j],q1[j],q0[j+1],q1[j+1],p0[i+1],p1[i+1]))
                 entries.append((pair,i,j,(A,B,C,D),polys));all_polys.extend(polys)
     roots,_=audit.root_groups(all_polys)
-    bounds=[sp.Rational(0)]
-    for lo,hi,_ in roots:
-        if lo>bounds[-1]: bounds.append(lo)
-        if hi>bounds[-1]: bounds.append(hi)
-    if bounds[-1]<1: bounds.append(sp.Rational(1))
-    samples=[(a+b)/2 for a,b in zip(bounds,bounds[1:]) if a<b]
+    # Only sample certified event-free gaps. Never sample inside an
+    # isolating interval, because it contains the algebraic event itself.
+    cells=base.event_cells(roots)
+    samples=[mid for _,__,mid in cells]
     cell_results=[cell_census(entries,t) for t in samples]
     expected={pair:1 for pair in PAIRS}
     assert all(row==expected for row in cell_results),("open-cell crossing counts vary",cell_results)
@@ -124,8 +122,8 @@ def main():
     assert contact_pairs=={("A","B"):0,("A","C"):5,("B","C"):6},contact_pairs
     print("AH.7.886 exact inter-strand crossing census: PASS")
     print("Distinct global algebraic event times:",len(roots))
-    print("Open parameter cells checked exactly:",len(samples))
-    print("Crossing counts in every open cell:",expected)
+    print("Certified open parameter cells checked exactly:",len(samples))
+    print("Crossing counts in every certified event-free open cell:",expected)
     print("Vertex-mediated event points:",event_contacts)
     print("Unique vertex event points by strand pair:",contact_pairs)
     for row in event_rows: print("VERTEX_EVENT",row)

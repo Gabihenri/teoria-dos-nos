@@ -199,3 +199,10 @@ A CI 53226441201 (run 32) passou com o preâmbulo e os estilos de ambientes mate
 ### CI final do pipeline LaTeX — 02/01/2027
 
 A CI 53226753380 passou. O artefato 18436806711 inclui PDF principal (16 páginas) e smoke test PT/EN (2 páginas), logs e manifesto alt text. O gate confirmou fontes incorporadas, .bbl, .ind e ambos os PDFs. Inspeção visual do capítulo 4 e do smoke test confirmou tipografia matemática, ambientes e paginação. PDF/UA continua pendente (Tagged: no). A amostra segue sendo tradução inglesa de trabalho, não liberada para submissão.
+
+
+### Fechamento da etapa — 02/01/2027
+
+A CI 53226753380 (run 36) passou e o artefato 18436806711 foi inspecionado: PDF principal de 16 páginas e smoke test PT/EN de 2 páginas. O gate confirmou fontes incorporadas, bibliografia, índice e arquivos PDF; o smoke test verificou todos os ambientes em inglês e português. O PDF principal está visualmente legível e a tipografia matemática usa frações empilhadas, variáveis em itálico e alinhamento consistente. Ainda falta marcação semântica PDF/UA (Tagged: no), revisão científica externa e revisão linguística final. O Volume I integral não está pronto e não foi submetido.
+
+A pesquisa AH.885 teve sua auditoria de orientação e simplicidade concluída e foi homologada na CI 53226088409. O registro está no [diário AH.7.885](../../diario_de_pesquisa/etapa-583cz3ah7-885-tn-v-008-isotopia-pl-arcos-explicita-2027-01-02.md); isso não altera as pendências independentes de AH.854 nem de C15/Wh(C15).

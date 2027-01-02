@@ -16,7 +16,7 @@ This is a publisher-neutral authoring source, not an official Springer or AMS te
 
 - Standard 'book' class, 11 pt, two-sided, open-right chapters.
 - newtxtext,newtxmath: coordinated classical serif text and math fonts.
-- amsmath, amssymb, mathtools, bm, mathrsfs: standard mathematical notation and alignment.
+- amsmath, mathtools, bm, mathrsfs, together with newtxmath's symbol set: standard mathematical notation and alignment.
 - Equation and theorem counters are subordinate to the chapter.
 - Geometry uses a 6.5 × 9.5 inch proof page, inner/outer margins and a 1.12 line-spacing factor. These are working book-proportion choices, not publisher requirements.
 - Running heads use chapter/section marks; page numbers are on the outer top corners.

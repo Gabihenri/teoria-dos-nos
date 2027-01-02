@@ -1,0 +1,99 @@
+# AH.7.854 — correspondência entre 12 contatos e 16 transições
+
+**Data:** 02/01/2027  
+**Estado:** auditoria diagnóstica avançada; **AH.854 NÃO HOMOLOGADA**.  
+**Escopo:** filme PL da candidata TN-V-008, pares inter-fios A–B, A–C e B–C.
+
+## 1. Evidência de base e separação de contagens
+
+O ledger global diagnóstico, workflow run `53268168084` (AH.854 Global Algebraic Event Ledger, run 9), concluiu com sucesso no commit `763d43b0`. Resultado:
+- 214 registros locais de evento par-de-segmentos;
+- 108 instantes algébricos globais distintos;
+- 8 incidências de extremo em raízes interiores, organizadas em 4 classes de ponto geométrico;
+- 4 registros adicionais de contato nos tempos de fronteira (t=0,1);
+- total bruto de 12 registros de contato;
+- 16 mudanças de estado do predicado de cruzamento próprio por par de segmentos.
+
+As contagens não são intercambiáveis. O ledger não deve ser lido como “12 eventos topológicos” ou “16 cruzamentos criados/destruídos”. Ele mostra incidências locais e mudanças de um indicador segmentar, que exigem interpretação geométrica.
+
+## 2. Correspondências interiores com identidade de ponto e segmentos
+
+A igualdade dos dois polinômios de coordenadas foi verificada exatamente dentro de cada raiz global. Nos três primeiros casos, duas incidências adjacentes representam o mesmo ponto e a mudança de estado transfere o cruzamento entre dois pares de segmentos que compartilham um vértice.
+
+| Raiz global | Par de fios | Pares de segmentos (índices zero-based) | Incidências | Interpretação local |
+|---:|---|---|---|---|
+| 26 | B–C | (3,1) e (3,2) | `D_on_AB` / `C_on_AB` | Vértice C[2] incidente ao segmento B[3]; estado passa de (true,false) para (false,true). |
+| 32 | A–C | (2,4) e (2,5) | `D_on_AB` / `C_on_AB` | Vértice C[5] incidente ao segmento A[2]; estado passa de (false,true) para (true,false). |
+| 57 | A–C | (0,3) e (0,4) | `D_on_AB` / `C_on_AB` | Vértice C[4] incidente ao segmento A[0]; estado passa de (false,true) para (true,false). |
+| 86 | B–C | (0,2) e (0,3) | `D_on_AB` / `C_on_AB` | Vértice C[3] toca o segmento B[0]; ambos os indicadores permanecem false. É contato sem transferência do indicador. |
+
+Para cada linha, as duas incidências têm as mesmas coordenadas algébricas. As expressões polinomiais de coordenadas emitidas pelo log são:
+- raiz 26: (x=-42775t/2068-775/44), (y=35723t/1551+1439/33);
+- raiz 32: (x=-18427t/1384-15093/692), (y=29179t/1384+2386/173);
+- raiz 57: (x=-371869t/28520-14091/620), (y=5408977t/256680+2928/155);
+- raiz 86: (x=-117943t/5888-4575/256), (y=3434209t/105984+15921/512).
+
+Os intervalos isoladores racionais correspondentes estão no log do run 9. Esta tabela estabelece quatro pontos geométricos interiores com suas incidências segmentares; não resolve ainda a natureza topológica de cada evento em 3D.
+
+## 3. Dezesseis transições: parte explicada e parte ainda inconsistente
+
+O ledger encontrou oito raízes globais com duas mudanças locais cada, totalizando 16:
+- raízes 26, 32 e 57: seis mudanças, organizadas em três transferências por vértice confirmadas por incidência finita;
+- raízes 44, 54, 84, 90 e 99: dez mudanças em cinco pares de transferências, mas os testes coordenados exatos classificam os extremos colineares como **fora do segmento finito**. Portanto, essas dez mudanças não podem ser descritas como passagem por um vértice incidente ao segmento oposto com base nos dados atuais.
+
+Nos cinco casos não explicados, os sinais dos produtos coordenados foram:
+- raízes 44 e 54 (A–C): ((+1,-1));
+- raízes 84, 90 e 99 (B–C): ((+1,+1)).
+
+Esses sinais indicam que o ponto colinear está fora do segmento oposto. A troca do indicador estrito não está, portanto, acompanhada pelo contato finito esperado. Isso requer auditoria independente da parametrização, da correspondência entre polinômios e extremos, dos representantes racionais das células e da avaliação antes/depois. **Não reclassificar essas dez mudanças como transferência topológica.**
+
+O censo AH.886 verificou um cruzamento geométrico por par de fios em cada célula aberta. Esse resultado global não explica automaticamente as cinco raízes em que os indicadores locais trocam sem contato finito identificado.
+
+## 4. Quatro registros de fronteira (t=0,1)
+
+O run 9 registrou:
+- A–C, (t=0), pares (2,5) e (3,5): ambas as incidências referem-se ao mesmo ponto racional ((-7205/346,1538/173)), com rótulos `B_on_CD` e `A_on_CD`. É uma classe geométrica de fronteira com duas incidências de segmentos adjacentes.
+- A–C, (t=1), par (0,2): `closed_segment_hit` sinalizou contato, mas a rotina de extração de incidências não produziu rótulo.
+- B–C, (t=1), par (0,4): mesma discrepância — contato detectado pela rotina fechada, mas sem rótulo de extremo finito.
+
+Os dois últimos registros **não estão classificados**. O run 10 foi preparado para expor os quatro sinais de orientação, produtos coordenados, comprimentos ao quadrado e incidências em cada registro. Até a inspeção dessa saída, não os contar como contatos de extremo comprovados nem eliminá-los da contagem original.
+
+## 5. Estado epistemológico
+
+### Demonstrado em escopo delimitado
+- A identidade geométrica de quatro pares de incidências interiores foi confirmada por igualdade algébrica exata das duas coordenadas.
+- Nos eventos 26, 32 e 57, o cruzamento segmentar passa entre dois segmentos adjacentes por um vértice finito comum; no evento 86 há contato finito sem mudança do indicador desses dois pares.
+- AH.886 demonstrou, separadamente, um cruzamento projetado por par de fios em cada uma das 217 células abertas do filme PL.
+
+### Verificado computacionalmente
+- 214 registros locais, 108 raízes globais, 12 registros de contato na contagem diagnóstica anterior e 16 mudanças do indicador segmentar.
+- Quatro pontos interiores deduplicados; as incidências e os índices estão discriminados acima.
+- Dez das 16 mudanças ocorrem em raízes sem contato finito identificado pelo predicado coordenado atual.
+
+### Condicional
+- Interpretação como isotopia exige coerência de alturas over/under, ausência de colisão espacial e extensão ambiente compatível.
+- Uma transferência geométrica só é aceita quando a identidade do vértice, sua incidência finita no segmento oposto e a correspondência das células adjacentes forem todas verificadas.
+
+### Em aberto
+- Classificar os dois registros de fronteira sem rótulo.
+- Explicar ou corrigir as dez mudanças em raízes 44, 54, 84, 90 e 99.
+- Fechar a correspondência completa entre os 12 registros e as 16 mudanças, com uma bijeção/diagrama de incidências validado.
+- Reexecutar o verificador original AH.854 e reconciliar as asserções sem as alterar.
+- Demonstrar coerência over/under e extensão ambiente.
+
+## 6. Integridade do histórico e próximos testes
+
+O arquivo original `verificadores/tn_v_008_interstrand_crossing_audit.py` e suas asserções de aceitação não foram modificados nesta rodada. As alterações foram feitas apenas no verificador diagnóstico `tn_v_008_interstrand_global_event_ledger.py`:
+- commit `8173cb0d`: classes de ponto geométrico e proveniência;
+- commit `cb1eba77`: testes de extremo e contatos de fronteira;
+- commit `9a0723b1`: correção do mapeamento extremo–determinante;
+- commit `763d43b0`: vínculo explícito do par de fios no diagnóstico.
+
+O run 9 passou. O run 10 acrescenta sinais e produtos coordenados para os quatro registros de fronteira. Depois dele:
+1. auditar os dois registros sem rótulo;
+2. adicionar teste independente de interseção por parâmetros (u,v) nas raízes 44, 54, 84, 90 e 99;
+3. verificar se as transições são artefatos de orientação, um defeito de correspondência de segmentos ou fenômenos geométricos distintos;
+4. comparar com o censo AH.886, sem ampliar seu escopo;
+5. somente então propor eventual correção formal, preservando a versão original e registrando diff, justificativa e CI.
+
+**AH.854 continua NÃO HOMOLOGADA.** A colagem geométrica original C15 e `Wh(C15)` continuam em aberto.

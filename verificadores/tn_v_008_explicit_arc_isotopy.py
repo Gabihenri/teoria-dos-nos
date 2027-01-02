@@ -20,10 +20,14 @@ def det(a,b): return sp.simplify(a[0]*b[1]-a[1]*b[0])
 def orient(a,b,c): return det(sub(b,a),sub(c,a))
 
 def transport_svg_path(path,poly,center,model):
+    def fs(a,b): return (a[0]-b[0],a[1]-b[1])
+    def fa(a,b): return (a[0]+b[0],a[1]+b[1])
+    def fm(t,a): return (t*a[0],t*a[1])
+    def fd(a,b): return a[0]*b[1]-a[1]*b[0]
     def ray_t(p,q,o,v):
-        d=sub(q,p);r=sub(v,o);rhs=sub(o,p);den=det(d,r)
+        d=fs(q,p);r=fs(v,o);rhs=fs(o,p);den=fd(d,r)
         if den==0:return None
-        t=det(rhs,r)/den;u=det(rhs,d)/den
+        t=fd(rhs,r)/den;u=fd(rhs,d)/den
         if 0<=t<=1 and 0<=u<=1:return t
         return None
     def map_p(p):
@@ -31,10 +35,10 @@ def transport_svg_path(path,poly,center,model):
             if p==vtx:return model[i]
         for i in range(len(poly)):
             a=poly[i];b=poly[(i+1)%len(poly)]
-            u=sub(a,center);v=sub(b,center);z=sub(p,center);den=det(u,v)
-            alpha=det(z,v)/den;beta=det(u,z)/den
+            u=fs(a,center);v=fs(b,center);z=fs(p,center);den=fd(u,v)
+            alpha=fd(z,v)/den;beta=fd(u,z)/den
             if alpha>=0 and beta>=0 and alpha+beta<=1:
-                return add(mul(alpha,model[i]),mul(beta,model[(i+1)%len(model)]))
+                return fa(fm(alpha,model[i]),fm(beta,model[(i+1)%len(model)]))
         raise AssertionError(("point outside exact collar fan",p))
     out=[]
     for p,q in zip(path,path[1:]):
@@ -43,10 +47,9 @@ def transport_svg_path(path,poly,center,model):
             t=ray_t(p,q,center,vertex)
             if t is not None:ts.add(t)
         for t in sorted(ts):
-            point=add(p,mul(t,sub(q,p)));mapped=map_p(point)
+            d=fs(q,p);point=fa(p,fm(t,d));mapped=map_p(point)
             if not out or out[-1]!=mapped:out.append(mapped)
     return tuple(out)
-
 def sign(v):
     v=sp.simplify(v)
     if v==0:return 0

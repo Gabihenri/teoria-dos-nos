@@ -274,3 +274,8 @@ A tabela de comparação foi reorganizada em duas tabelas (dados estruturais; in
 ### AH.886 — resultado de CI e ressalva editorial (02/01/2027)
 
 A execução `53243685938` passou no verificador do censo corrigido: 108 tempos algébricos distintos, 217 células abertas, cruzamentos AB=AC=BC=1 em todas as células e quatro pontos de evento deduplicados (AB=0, AC=2, BC=2), com preservação da contagem nos intervalos adjacentes. A inspeção do log identificou e corrigiu uma frase de saída que ainda dizia “five”; a correção dinâmica está no commit `b4dcc532`. A CI subsequente ainda precisa confirmar essa correção antes do fechamento da homologação. O resultado não prova ordem over/under nem isotopia ambiente.
+
+
+### Auditoria visual da tabela do Capítulo 5 — resultado (02/01/2027)
+
+A tabela reorganizada foi inspecionada no PDF contextual da execução `53243781345` (página 3, renderização a 120 dpi). As duas tabelas estão completas, legíveis e sem compressão, corte ou sobreposição. **APROVADA visualmente no teste contextual.** A aprovação é limitada à composição da tabela: não equivale à revisão matemática das normalizações, nem à integração do Capítulo 5 no `main.tex`.

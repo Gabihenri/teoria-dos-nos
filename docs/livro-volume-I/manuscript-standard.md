@@ -108,3 +108,14 @@ Antes de enviar:
 ## 9. Estado
 
 Este documento define o padrão interno inicial. O template e o estilo bibliográfico finais dependem da série e da editora escolhidas. Nenhum arquivo .tex foi criado nesta etapa porque a decisão de escopo e a compatibilidade de direitos ainda precisam ser resolvidas.
+
+
+## 10. Implementação LaTeX inicial — 01/01/2027
+
+A estrutura de autor foi criada em latex/volume-I/. Ela usa a classe padrão book (11 pt, twoside, openright) e o pacote local edutnbook.sty, sem criar classe proprietária .cls. A decisão evita antecipar o template de uma editora ainda não escolhida. O padrão provisório usa newtxtext/newtxmath, pacotes AMS, margens de prova 6.5 × 9.5 in, entrelinha 1.12, cabeçalhos correntes, teoremas e equações por capítulo, legendas bilíngues e registro de alt text.
+
+O capítulo 4 foi convertido integralmente para chapters/ch04-reidemeister-moves.tex a partir da tradução inglesa de trabalho. O arquivo references.bib contém somente Reidemeister (1932), Kawauchi (1996) e Queffelec (2025), com metadados auditados no repositório. A compilação PDF e a incorporação de fontes são verificadas por .github/workflows/latex-volume-I-proof.yml; o resultado da CI deve ser consultado antes de declarar o PDF validado.
+
+A Springer Nature disponibiliza template próprio para monografias e admite a classe padrão book como alternativa nas diretrizes de livros; a AMS mantém amsbook como classe para livros matemáticos. Isso não estabelece exigência para este livro. O template e os detalhes finais dependem da série/editora. Fontes: https://www.springernature.com/la/authors/campaigns/latex-author-support ; https://www.springernature.com/gp/authors/publish-a-book/manuscript-guidelines ; https://www.ctan.org/pkg/amsbook .
+
+A amostra não é submissão pronta: tradução, provas locais, figuras, bibliografia e acessibilidade ainda requerem revisão. O PDF de prova inicial não é PDF/UA totalmente marcado. Capítulos 1–3 e 5–34 ainda não foram convertidos; capítulos 35–43 continuam planejados sem arquivos-fonte.

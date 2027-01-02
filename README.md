@@ -1,3 +1,8 @@
+
+
+## Nova prioridade visual do Volume I — 02/01/2027
+
+O Capítulo 4 recebeu um piloto de padrão visual científico: diagramas TikZ com curvas suaves e halo de cruzamento, mapa conceitual, caixas discretas para conceitos/resultados e tabela aprimorada. A auditoria visual dedicada de oito itens está em diario_de_pesquisa/auditoria-visual-volume-I-capitulo-04-2027-01-02.md; todos permanecem CORRIGIR até inspeção do novo PDF. Consulte a etapa editorial 023 e o registro de alt text bilíngue. PDF/UA permanece pendente.
 **Atualização AH.7.454-C15 (31/12/2026):** as três extensões sem torção da etapa anterior foram provadas dois a dois não isomorfas, por índices integrais de holonomia 1, 2 e 6. Isso distingue os grupos abstratos e as variedades planas correspondentes, sem estabelecer relação com L(15,1). Verificador: verificadores/ah7454_c15_bieberbach_distinction.py.
 
 **Atualização AH.7.453-C15 (31/12/2026):** exatamente três das 16 classes de extensão de H² são livres de torção e definem grupos de Bieberbach de dimensão quatro, com holonomia efetiva C₂. Isso realiza variedades planas, não autoequivalências de L(15,1). Verificador: verificadores/ah7453_c15_extension_torsion.py.

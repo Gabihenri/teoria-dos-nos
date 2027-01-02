@@ -174,3 +174,29 @@ A inspeção do título do capítulo 24 mostrou que o segundo argumento de `\\te
 ### Incidente de compilação — build 309 e correção (02/01/2027)
 
 O build 309 (run `53267268688`, commit `7f9a270e`) falhou na compilação do capítulo 6. O log apontou `Runaway argument` em `ch06-invariant-limits.tex`, linha 12: a proteção `\\texorpdfstring` da seção ficou sem a chave final que fecha o argumento de `\\section` após o `\\index`. O erro foi introduzido na alteração tipográfica do capítulo 6, não na matemática. Corrigido no commit `2531c960`, acrescentando a chave de fechamento; a linha de fonte agora fecha explicitamente seção e entrada de índice. O build 310 foi iniciado antes dessa correção e não deve ser usado para validar o commit 2531c960. O próximo build (311) deve ser a primeira validação dessa correção. Não se contam como resolvidos os avisos hyperref até haver compilação bem-sucedida.
+
+
+## Addendum — build 311 e inspeção visual (02/01/2027)
+
+- Build 311: run `53267413962`, sucesso; commit `2531c960d771fffca3f34e28e47018f0d7995691`; artefato `18453815955`.
+- PDF 217 páginas, 468 × 684 pt; `Tagged: no`.
+- Avisos `hyperref`: **0**, contra 15 no build 304.
+- Overfulls: um, 0,10214 pt no capítulo 30, linhas 179–182.
+- Avisos de fontes: cinco, sem alteração.
+- Verificação final de referências/citações: etapa CI passou; o log final não contém referências ou citações indefinidas. Avisos transitórios de primeira passagem não foram tratados como falha final.
+- Inspeção visual dedicada: páginas físicas 45 (cap. 6), 115 (cap. 24), 119 (cap. 25), 143 (cap. 30), 149 (cap. 31), 173 (cap. 36) e 215–217 (índice). Títulos e fórmulas mantêm leitura correta; índice em duas colunas, sem cortes ou colisões observados.
+- PDF/UA permanece pendente; não há marcação semântica.
+
+### Continuidade AH.854 — ledger geométrico global
+
+A leitura dos artefatos AH.854, AH.886 e do verificador identificou que o ledger global anterior imprimia contatos por rótulo de incidência, mas não materializava uma classe de ponto geométrico com proveniência completa. Foi ampliado o diagnóstico `verificadores/tn_v_008_interstrand_global_event_ledger.py` no commit `8173cb0d`: cada contato agora retém as coordenadas polinomiais do extremo, o par de fios, os índices dos segmentos e o rótulo (A_on_CD, B_on_CD, C_on_AB ou D_on_AB). Dentro de cada raiz algébrica global, as incidências são deduplicadas por igualdade algébrica exata das duas coordenadas; o log imprime `CONTACT_POINT_CLASS` com todas as incidências que representam o mesmo ponto.
+
+Esta alteração é somente diagnóstica. Não modifica o verificador original AH.854, não altera suas asserções e não homologa a etapa. O workflow `AH.854 Global Algebraic Event Ledger (diagnostic)` foi disparado pelo commit; a saída precisa ser auditada para reconciliar, ocorrência a ocorrência, os 12 contatos e as 16 mudanças. Até lá, a correspondência permanece incompleta.
+
+Classificação preservada:
+- **Demonstrado em escopo separado:** AH.886 certifica um cruzamento geométrico projetado por par de fios em cada célula aberta e quatro pontos de evento deduplicados (AC=2, BC=2), com preservação nas células adjacentes.
+- **Verificado computacionalmente no ledger original AH.854:** 394 pares de segmentos, 214 raízes algébricas, 692 verificações de células adjacentes, 14 incidências extremo-segmento e 16 mudanças locais de indicador; esse resultado foi diagnóstico, não homologação.
+- **Condicional:** interpretar o filme como isotopia requer compatibilidade de alturas over/under, ausência de colisões espaciais e extensão ambiente; os certificados existentes não cobrem automaticamente todos esses requisitos em cada instante.
+- **Em aberto:** identidade global dos 12 contatos e sua correspondência exata com as 16 transições; explicação geométrica/topológica completa de cada evento; homologação AH.854; identificação da colagem original C15 e `Wh(C15)`.
+
+Não se substituem 12 por 4 nem 16 por outra contagem: AH.886 e AH.854 contam objetos diferentes e têm escopos distintos.

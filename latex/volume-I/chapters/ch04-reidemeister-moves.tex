@@ -72,6 +72,7 @@ Move I replaces a simple arc by an arc with one curl, or removes that curl. The 
 
 \begin{figure}[htbp]
 \centering
+\BeginFigureAlt{TN-V-006: antes, arco simples; depois, arco imerso com um único auto-cruzamento transversal. O ramo inferior tem lacuna branca; o ramo superior é contínuo. Sinal positivo.}
 \begin{tikzpicture}[scale=.78,line cap=round,line join=round]
 \node[font=\small\bfseries] at (-3.1,1.55) {Before};
 \node[font=\small\bfseries] at (3.1,1.55) {After};
@@ -87,6 +88,7 @@ Move I replaces a simple arc by an arc with one curl, or removes that curl. The 
 \draw[white,line width=8pt] (-.22,0)--(.22,0);
 \draw[link strand,very thick] (0,0) .. controls (.55,.55) and (1.2,.55) .. (2.2,.55);
 \node[font=\scriptsize] at (0,-1.25) {$\varepsilon=+1$};
+\EndFigureAlt
 \end{tikzpicture}
 \bicaption{TN-V-006: Reidemeister I. Antes, um arco simples; depois, um único arco imerso com um auto-cruzamento transversal. A primeira passagem horizontal é inferior e tem lacuna; a segunda passagem é superior e contínua. Sinal +1.}{TN-V-006: Reidemeister I. Before, a simple arc; after, one immersed arc with a single transverse self-crossing. The first horizontal visit is the underpass and is interrupted by a gap; the second visit is the continuous overpassing branch. Sign +1.}
 \alttext{Before and after a type-I move. The after panel is one continuous immersed arc that visits the crossing twice. The horizontal underpassing branch has a white gap; the returning branch is the continuous overpass. Crossing sign plus one.}
@@ -94,6 +96,7 @@ Move I replaces a simple arc by an arc with one curl, or removes that curl. The 
 \end{figure}
 \begin{figure}[htbp]
 \centering
+\BeginFigureAlt{TN-V-009: movimento Reidemeister I espelhado; um único auto-cruzamento, ramo inferior com lacuna branca, ramo superior contínuo e sinal negativo.}
 \begin{tikzpicture}[scale=.78,line cap=round,line join=round]
 \node[font=\small\bfseries] at (-3.1,1.55) {Before};
 \node[font=\small\bfseries] at (3.1,1.55) {After};
@@ -108,6 +111,7 @@ Move I replaces a simple arc by an arc with one curl, or removes that curl. The 
 \draw[white,line width=8pt] (-.22,0)--(.22,0);
 \draw[link strand,very thick] (0,0) .. controls (.55,-.55) and (1.2,-.55) .. (2.2,-.55);
 \node[font=\scriptsize] at (0,1.25) {$\varepsilon=-1$};
+\EndFigureAlt
 \end{tikzpicture}
 \bicaption{TN-V-009: Reidemeister I espelhado. Antes, um arco simples; depois, um único arco imerso com um auto-cruzamento transversal. O ramo horizontal é inferior, com lacuna; o ramo refletido é superior e contínuo. Sinal negativo (-1), oposto ao TN-V-006.}{TN-V-009: Mirror-image Reidemeister I. Before, a simple arc; after, one immersed arc with a single transverse self-crossing. The horizontal branch is the underpass with a gap; the reflected branch is the continuous overpass. Sign negative (-1), opposite to TN-V-006.}
 \alttext{Mirror-image type-I move. The after panel is one continuous immersed arc with one transverse self-crossing. The horizontal underpassing visit has a white gap; the reflected returning branch is the continuous overpass. Crossing sign minus one, opposite to TN-V-006.}
@@ -136,6 +140,7 @@ The type-II local configuration is illustrated in Figure~\ref{fig:tn-v-007}. The
 
 \begin{figure}[htbp]
 \centering
+\BeginFigureAlt{TN-V-007: dois cruzamentos transversais de sinais opostos; o ramo horizontal contínuo passa por cima e o ramo inferior tem lacunas nos dois cruzamentos.}
 \begin{tikzpicture}[scale=.9,line cap=round,line join=round]
 % Curved lower strand has explicit gaps at both crossings; horizontal strand is continuous overpass.
 \draw[under strand,very thick] (-2,-.9) .. controls (-1.2,-.9) and (-1.0,-.2) .. (-.82,-.10);
@@ -143,6 +148,7 @@ The type-II local configuration is illustrated in Figure~\ref{fig:tn-v-007}. The
 \draw[under strand,very thick] (.82,.10) .. controls (1.0,.2) and (1.2,.9) .. (2,.9);
 \draw[link strand,very thick] (-2,0)--(2,0);
 \draw[move arrow] (2.2,-.65)--(2.75,-.65);
+\EndFigureAlt
 \end{tikzpicture}
 \bicaption{TN-V-007: Reidemeister II. Dois cruzamentos transversais de sinais opostos; o ramo horizontal passa por cima em ambos.}{TN-V-007: Reidemeister II. Two transverse crossings of opposite signs; the horizontal branch passes over at both.}
 \alttext{Two distinct transverse crossings. The continuous horizontal branch passes over; the curved lower branch is visibly interrupted at both crossings. The move arrow indicates cancellation or creation.}
@@ -171,6 +177,7 @@ The TN-V-008 vector illustration in Figure~\ref{fig:tn-v-008} is a schematic for
 
 \begin{figure}[htbp]
 \centering
+\BeginFigureAlt{TN-V-008: três ramos com três cruzamentos par a par em pontos distintos; ordem de altura A acima de B acima de C, sem ponto triplo.}
 \begin{tikzpicture}[scale=.9,line cap=round,line join=round]
 % Three pairwise crossings at distinct projected points; height order A>B>C.
 \draw[under strand,very thick] (-1.6,-.8)--(1.6,.8);
@@ -180,6 +187,7 @@ The TN-V-008 vector illustration in Figure~\ref{fig:tn-v-008} is a schematic for
 \draw[crossing halo,white,line width=5pt] (.65,.08)--(.95,-.08);
 \draw[link strand,very thick] (-1.8,0)--(1.8,0);
 \node[font=\scriptsize] at (-1.35,1.05) {$A>B>C$};
+\EndFigureAlt
 \end{tikzpicture}
 \bicaption{TN-V-008: movimento de Reidemeister III, com três cruzamentos par-a-par em pontos distintos.}{TN-V-008: Reidemeister move III, with three pairwise crossings at distinct points.}
 \alttext{Three strands have three pairwise crossings at distinct points, with consistent height order A above B above C; no triple point occurs.}

@@ -349,3 +349,8 @@ A execução AH.7.894 run 1 está em andamento; ainda não há resultados por ca
 ### Resultado da primeira busca AH.7.894
 
 As duas execuções da busca limitada terminaram: seis candidatos racionais (nulo, alternado em duas escalas, linear e quadrático em duas escalas), zero aprovados pelo teste conservador. Cada candidato teve 2.284 polinômios de orientação examinados. Todos falharam primeiro no mesmo determinante do par AB, segmentos 1/0, que apresenta uma raiz em (0,1). Essa falha comum ainda precisa ser classificada geometricamente; pode ser uma condição ligada ao cruzamento projetado persistente, não necessariamente contato proibido. O resultado é apenas negativo para o critério suficiente desta busca finita. Não prova inexistência de filmes alternativos nem minimalidade dos 11 contatos. AH.854 continua não homologada; Wh(C15) permanece em aberto.
+
+
+### AH.7.894 — intervalos isoladores da primeira falha
+
+A run 6 obteve intervalos racionais isoladores (multiplicidade 1) para o determinante de orientação do par AB, segmentos 1/0, em cada um dos seis candidatos. Os intervalos são registrados no diário AH.7.894. A raiz de um único determinante indica alinhamento de um extremo com a reta suporte do outro segmento; não basta para provar interseção segmentar. A classificação exige verificar os outros três determinantes na mesma raiz e os parâmetros de incidência. Portanto, o motivo geométrico da falha permanece em aberto, e zero candidatos aprovados continua sendo apenas resultado do teste conservador limitado.

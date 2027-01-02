@@ -1,3 +1,7 @@
+## Livro Volume I — inspeção da primeira prova visual (02/01/2027)
+
+CI 53227502955 gerou PDF de 16 páginas; fontes incorporadas. Inspeção identificou bom resultado geral para mapa, cruzamento, tabela, caixa conceitual, lemas II/III e proposição, mas o Lema 4.1 ficou dividido entre páginas. Correção de paginação com needspace e referências cruzadas foi aplicada na fonte, mas ainda não recompilada. Auditoria: diario_de_pesquisa/auditoria-visual-volume-I-capitulo-04-2027-01-02.md. Etapa: diario_de_pesquisa/etapa-editorial-livro-volume-I-024-inspecao-pdf-e-ajuste-paginacao-2027-01-02.md. Estado: CORRIGIR / nova prova pendente; página pública não verificada; PDF/UA pendente.
+
 ## Prioridade editorial — padrão visual do Volume I (02/01/2027)
 
 O Capítulo 4 recebeu redesenho TikZ e sistema de caixas/tabela; inventário bilíngue em latex/volume-I/figures/alt-text.md. Auditoria visual dedicada de oito itens: diario_de_pesquisa/auditoria-visual-volume-I-capitulo-04-2027-01-02.md. Nenhum item é aprovado até inspeção visual do PDF e conferência direta do site. Etapa: diario_de_pesquisa/etapa-editorial-livro-volume-I-023-padrao-visual-auditoria-capitulo-04-2027-01-02.md. PDF/UA pendente.

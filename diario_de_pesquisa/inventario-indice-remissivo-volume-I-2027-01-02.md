@@ -187,3 +187,9 @@ A leitura das seis fontes LaTeX reais resultou em **36 macros `\\index{...}`**. 
 - BibTeX: 19 entradas, `warning$ -- 0`. Não foram encontradas referências/citações indefinidas.
 - Overfulls residuais inalterados: 0,31857 pt (cap. 21); 0,10214 pt (cap. 30); 3,70724 pt (cap. 33); 1,30823 pt (cap. 41).
 - **Limite de escopo:** build 243 precede a curadoria dos capítulos 11–16; portanto, não valida as 36 macros novas desta rodada. A próxima compilação deverá confirmar as entradas dos capítulos 11–16 e sua paginação.
+
+### Publicação e acesso direto (02/01/2027)
+
+- Pages 5135 (run `53262772933`, commit `340cd6a3`) concluiu com sucesso. O artefato HTML foi inspecionado e confirma a página de estado com build 242, auditoria do índice e 48 macros nos capítulos 1–10. Ele antecede a curadoria 11–16.
+- Pages 5145 (run `53263013027`, commit `2ff05b56`) está pendente na última consulta; é a publicação que contém o inventário atualizado até o capítulo 16.
+- A abertura direta de `https://gabihenri.github.io/teoria-dos-nos/livro-volume-I/` foi tentada novamente e retornou “URL is not accessible via this tool”. Assim, não declaro o site público diretamente verificado; a evidência disponível é o artefato Pages 5135, anterior às alterações mais recentes.

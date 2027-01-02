@@ -31,7 +31,7 @@
 
 | Proposta em inglês | Rascunho inicial; campos do formulário Springer mapeados, dados do autor pendentes |
 | Matriz de capítulos 1–43 | Criada; estados e lacunas explicitados |
-| Fonte LaTeX do Volume I | Os 43 capítulos estão integrados ao mestre. O PDF de prova de 213 páginas (commit a86e434) contém os capítulos 38–43. Correções posteriores de proveniência nos capítulos 39 e 41 e simplificação da tabela do 43 aguardam novo PDF. A compilação mais recente ebc8271 falhou por terminador ausente na tabela do 43; corrigido na fonte após essa execução. Auditoria matemática, bibliográfica e visual integral ainda pendente. |
+| Fonte LaTeX do Volume I | Os 43 capítulos estão integrados ao mestre. A prova anterior de 213 páginas (commit 186f2df9) confirma a estrutura; alterações posteriores aguardam reinspeção no PDF atualizado. O build 216 (53260887381) compilou o mestre e passou nos testes matemáticos e nas tabelas do Capítulo 5, mas permanece parado na instalação das ferramentas SVG, sem artefato final. O build 218 (53261167576), acionado após a correção bibliográfica Queffelec2025, está compilando o mestre; validação final e inspeção visual pendentes. |
 | Bibliografia BibTeX | 21 chaves inventariadas; no artefato `18450845666`, 19 itens foram processados e não houve citações indefinidas no `main.log`. `Queffelec2025` teve o prenome corrigido para Hoel Queffelec no commit `5d209217`; essa correção ainda não foi incluída em um PDF novo. Auditoria externa das 21 entradas permanece parcial. |
 | Diagramas vetoriais | 4 SVG diretamente relacionados aos fundamentos; 1 figura técnica adicional |
 | Numeração editorial de equações | Padronizada por capítulo no preâmbulo LaTeX; revisão de conteúdo permanece necessária. |

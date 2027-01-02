@@ -2,11 +2,11 @@
 \chapter{Exceptional Dehn Fillings of the Trefoil}
 \label{ch:exceptional-trefoil-fillings}
 \section{Slope convention}
-Let $X(P/Q)$ denote the Dehn filling of the positive trefoil exterior, in the preferred meridian--longitude basis $(\mu,\lambda)$, with primitive slope
+Let $X(P/Q)$ denote the Dehn filling\index{Dehn filling} of the positive trefoil exterior, in the preferred meridian--longitude basis $(\mu,\lambda)$, with primitive slope
 \[\alpha=P\mu+Q\lambda,\qquad \gcd(P,Q)=1.\]
-The distance to the regular fiber $6\mu+\lambda$ is $\Delta=|P-6Q|$. This is the usual $P/Q$ surgery convention.
+The distance to the regular fiber\index{slope!distance} $6\mu+\lambda$ is $\Delta=|P-6Q|$. This is the usual $P/Q$ surgery convention.
 \section{Lens-space criterion}
-Moser's classification gives a lens space when $\Delta=1$. With the lens-space parameter convention used in that classification, the trefoil case is written
+Moser's classification\index{lens space!trefoil surgery} gives a lens space when $\Delta=1$. With the lens-space parameter convention used in that classification, the trefoil case is written
 \[X(P/Q)\cong L(P,9Q),\]
 subject to orientation conventions. We do not assert an oriented identification without fixing all signs. When $|P|=1$ the result is $S^3$. This is a classical theorem, not a consequence of arithmetic checks alone.
 \section{Slope parallel to the regular fiber}
@@ -16,7 +16,7 @@ with factors understood up to orientation conventions. This filling is reducible
 \section{Fundamental group after filling}
 From Chapter~\ref{ch:trefoil-peripheral-structure},
 \[\lambda=\mu^{-6}z,\quad z=(xy)^3=a^2=b^3,\quad \mu=x=b^{-1}a.\]
-The filling adds $\mu^P\lambda^Q=1$, hence
+The filling adds the surgery relation\index{Dehn surgery!fundamental group} $\mu^P\lambda^Q=1$, hence
 \[\mu^{P-6Q}z^Q=1.\]
 Thus
 \[\pi_1(X(P/Q))=\left\langle a,b\ \middle|\ a^2=b^3,\ (b^{-1}a)^{P-6Q}(a^2)^Q=1\right\rangle.\]
@@ -24,7 +24,7 @@ This algebraic presentation does not by itself identify the filled manifold as a
 \section{First homology}
 Since the preferred longitude is null-homologous in the knot exterior,
 \[H_1(X(P/Q);\mathbb Z)\cong\begin{cases}\mathbb Z/|P|\mathbb Z,&P\ne0,\\\mathbb Z,&P=0.\end{cases}\]
-Cyclic first homology is necessary but not sufficient for a lens-space identification.
+Cyclic first homology\index{homology!first homology} is necessary but not sufficient for a lens-space identification.
 \section{Examples}
 \[\begin{array}{c|c|c}P/Q&\Delta&\text{Conclusion}\\\hline 5/1&1&L(5,9)\text{, orientation convention}\\7/1&1&L(7,9)\text{, orientation convention}\\1/0&1&S^3=L(1,0)\\6/1&0&L(2,3)\mathbin{\#}L(3,2)\\0/1&6&H_1\cong\mathbb Z\end{array}\]
 \section{Computational scope}

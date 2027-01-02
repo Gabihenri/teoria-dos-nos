@@ -326,3 +326,12 @@ Após corrigir a fórmula de orientação da interpolação PL, os certificados 
 A reexecução AH.886 run 17 passou após corrigir a seleção das células abertas: 221 raízes globais, 222 células livres de eventos, contagens constantes AB=1, AC=1 e BC=1, com 11 eventos mediados por vértices (AC=5, BC=6) e preservação confirmada nas células adjacentes. AH.888 run 4 também passou na ordem over/under em 222 células e 666 observações. AH.881 run 2 passou na separação espacial e extensão a isotopia ambiente relativa aos extremos marcados.
 
 **Limite importante:** AH.854 continua não homologada. A CI run 10 falha na condição original de zero contatos e zero transições; o diagnóstico corrigido registra 24 incidências extremo-segmento e 22 mudanças de estado. Os certificados AH.881, AH.886 e AH.888 têm escopos específicos e não substituem essa condição de aceitação. Consulte a [auditoria AH.854](ah854-correspondencia-12-contatos-16-transicoes.md) e a [correção da interpolação PL](correcao-formula-orientacao-interpolacao-PL.md).
+
+
+## AH.854 — interpretação dos eventos de vértice
+
+A reconciliação endpoint-inclusive AH.7.892 confirmou que as contagens geométricas das três poligonais permanecem AB=AC=BC=1 nos estados inicial e final, embora a contagem estrita por interiores de segmentos registre AC=0→1 devido a um cruzamento inicial em vértice de subdivisão. A inferência anterior de obstrução por paridade foi retirada.
+
+A classificação combinada do ledger AH.854, AH.886 e AH.888 indica que os 11 eventos interiores são **contatos geométricos reais mediados por vértices**, com transferência da incidência do cruzamento entre pares de segmentos adjacentes. São 11 pontos (AC=5, BC=6), 22 incidências locais e 22 mudanças do predicado estrito; não são 22 nascimentos/desaparecimentos independentes. Como há coincidência geométrica entre fios distintos nos instantes algébricos, a condição original de zero contatos da AH.854 continua não satisfeita. Não se afirma que 11 seja mínimo entre todos os filmes possíveis.
+
+[Registro detalhado da interpretação AH.7.893](../diario_de_pesquisa/correcao-formula-orientacao-interpolacao-PL-AH854-2027-01-02.md).

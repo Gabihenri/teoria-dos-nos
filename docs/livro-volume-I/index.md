@@ -506,3 +506,6 @@ Foi preparado o [Dossiê de decisões editoriais do Volume I](decision-pack-lean
 
 
 **Artefato visual versionado:** [dois conceitos preliminares de capa em SVG](cover-concepts-preliminary.svg), com texto alternativo e fonte vetorial editável. A classificação é conceitual: A aprovado como direção, B requer simplificação; nenhum é capa final de produção. Ver o [dossiê de decisões](decision-pack-leandro-2027-01-02.md) para contracapas PT/EN, direitos, candidatos a revisores e checklist. Nenhuma ação externa foi realizada.
+
+
+**Dossiê editorial complementado (02/01/2027):** acrescentados candidato especializado em Whitehead torsion/K-theory (Wolfgang Lück, Bonn; aposentado, disponibilidade incerta), candidato complementar em K-theory/homotopia (Stefan Schwede, Bonn), ressalva memorial sobre Andrew Ranicki, escopo correto da AMS | MAA Press e limites da verificação de contrato/OA, revisão preliminar EN/PT dos capítulos 1–4 e 38, e especificações provisórias de capa/lombada. A amostra ainda não é final; a lombada não pode ser calculada sem papel e paginação final. O documento registra que a AMS consultada é a American Mathematical Society e distingue a parceria AMS | MAA Press das páginas de periódicos da MAA. Nenhum contato, solicitação, convite ou envio foi realizado. Ver [dossiê completo](decision-pack-leandro-2027-01-02.md).

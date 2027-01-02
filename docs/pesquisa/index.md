@@ -381,3 +381,8 @@ Implementados 12 controles com (Q_i(t)) racionais de graus 1–3, perfis indepen
 ### AH.7.894 — polinômios racionais de graus 1–3
 
 A CI `53273901673` concluiu: 12 controles testados, 0 aprovados. Graus 1, 2 e 3; perfis independentes e esparsos; escalas 1 e 3. A primeira falha de cada controle é contato vértice–interior no par AB (D no interior de AB), raiz simples. Resultado limitado aos controles testados; não demonstra inexistência nem minimalidade. AH.854 não homologada; `Wh(C15)` em aberto.
+
+
+### AH.7.894 — grade polinomial ampliada
+
+A CI `53276215684` concluiu com sucesso: 24 controles testados, zero aprovados (graus 1–3; perfis independent/sparse; escalas 1, 3, 7 e 11). Todos foram rejeitados pela primeira incidência vértice–interior de segmento no par AB, com D no interior de AB. Busca finita; sem prova de inexistência/minimalidade. AH.854 não homologada; `Wh(C15)` em aberto.

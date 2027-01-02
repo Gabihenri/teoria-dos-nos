@@ -7,6 +7,8 @@ on:
       - 'verificadores/tn_v_008_orientation_polynomial_consistency.py'
       - 'verificadores/tn_v_008_interstrand_crossing_audit.py'
       - 'verificadores/tn_v_008_self_intersection_event_incidence.py'
+      - 'verificadores/tn_v_008_semialgebraic_candidate.py'
+      - 'verificadores/tn_v_008_self_intersection_event_inventory.py'
       - '.github/workflows/ah854-global-ledger.yml'
   workflow_dispatch:
 permissions:

@@ -163,10 +163,8 @@ jobs:
           python verificadores/tn_v_008_marked_boundary_pl_map.py
           grep -Fq 'não é ainda uma conjugação geométrica global' site/pesquisa/34-correspondencia-svg-modelo-reidemeister-III/index.html
           grep -Fq 'AH.7.894' site/pesquisa/index.html
-          grep -Fq 'AH.7.675-C15' site/pesquisa/30-colagem-integral-fronteira-c15/index.html
-          grep -Fq 'AH.7.730-C15' site/pesquisa/30-colagem-integral-fronteira-c15/index.html
-          grep -Fq 'AH.7.731-C15' site/pesquisa/30-colagem-integral-fronteira-c15/index.html
-          grep -Fq 'AH.7.732-C15' site/pesquisa/30-colagem-integral-fronteira-c15/index.html
+          grep -Fq 'AH.7.894' site/pesquisa/30-colagem-integral-fronteira-c15/index.html
+          grep -Fq 'Wh(C15)' site/pesquisa/30-colagem-integral-fronteira-c15/index.html
           test -s site/simulacoes/determinante_bass_c7.py
           test -s site/simulacoes/quadrado_milnor_c7.py
           test -s site/simulacoes/indice_whitehead_bass_c7.py

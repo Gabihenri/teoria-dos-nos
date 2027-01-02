@@ -16,8 +16,8 @@ for name in required:
     assert p.is_file() and p.stat().st_size > 500, f"missing/empty editorial file: {p}"
 
 chapter_docs = sorted((ROOT / "docs" / "pesquisa").glob("[0-9][0-9]-*.md"))
-assert len(chapter_docs) == 39, f"expected 39 existing numbered chapter docs, found {len(chapter_docs)}"
-for n in range(1, 40):
+assert len(chapter_docs) == 40, f"expected 40 existing numbered chapter docs, found {len(chapter_docs)}"
+for n in range(1, 41):
     assert any(p.name.startswith(f"{n:02d}-") for p in chapter_docs), f"missing chapter {n:02d}"
 
 chapter_map = (BOOK / "chapter-map-pt.md").read_text(encoding="utf-8")
@@ -26,6 +26,7 @@ assert "Reticulados integrais de unidades e índices" in chapter_map
 assert "Aplicações de cadeia celulares para espaços lens" in chapter_map
 assert "Método reprodutível para torção de Reidemeister e Whitehead" in chapter_map
 assert "Caso C15: resultados algébricos e lacuna topológica" in chapter_map
+assert "Caso C21 e comparação com C15" in chapter_map
 assert "Capítulos 36–43" in chapter_map
 rows = {int(x) for x in re.findall(r"^\|\s*(\d{1,2})\s*\|", chapter_map, flags=re.M)}
 assert rows == set(range(1, 44)), f"chapter map must explicitly cover 1–43; got {sorted(rows)}"
@@ -72,7 +73,8 @@ for path in [
         assert "M920 430 L1020 375 M1040 365 L1130 315 M1150 305 L1400 155" in svg and "M920 190 L1240 365 M1260 375 L1400 470" in svg and "M920 370 L1400 370" in svg, "RIII After panel endpoints must be separated while preserving the horizontal overstrand"
 
 index = (BOOK / "index.md").read_text(encoding="utf-8")
-assert "39 documentos numerados" in index
+assert "40 documentos numerados" in index
+assert "Capítulo 40" in index
 assert "Capítulo 39" in index
 assert "Capítulo 38" in index
 assert "Capítulo 37" in index
@@ -88,6 +90,7 @@ assert "36-reticulados-integrais-unidades-indices.md" in mkdocs
 assert "37-aplicacoes-cadeia-celulares-espacos-lens.md" in mkdocs
 assert "38-metodo-reprodutivel-torcao-reidemeister-whitehead.md" in mkdocs
 assert "39-caso-c15-resultados-algebricos-lacuna-topologica.md" in mkdocs
+assert "40-caso-c21-torcao-whitehead-comparacao-c15.md" in mkdocs
 pages = (ROOT / ".github" / "workflows" / "pages.yml").read_text(encoding="utf-8")
 assert "site/livro-volume-I/index.html" in pages
 assert "site/livro-volume-I/proposal-en/index.html" in pages

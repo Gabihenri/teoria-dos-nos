@@ -366,3 +366,19 @@ Esta seção prevalece sobre as classificações históricas dos blocos 9–13 q
 | TN-V-009 — Reidemeister I espelhado | Build 326, página física 33; versão posterior redesenhada ainda sem PDF aprovado | **PENDENTE de inspeção da nova versão** |
 
 O build 329 falhou antes de gerar PDF devido ao caractere Unicode menos na legenda inglesa de TN-V-009. A fonte foi corrigida em `110101bee7e5b3fcb6e9bca18258dbfe19d3ffaf`; o build 330 está em execução. Não usar a falha do build 329 como evidência visual da nova versão, nem aprovar TN-V-006/009 sem abrir o PDF posterior.
+
+
+## 15. Auditoria visual dedicada — build 330 (artefato 18464306907)
+
+PDF de 219 páginas, commit `110101bee5e7b3fcb6e9bca18258dbfe19d3ffaf`. A página física 33 foi renderizada a 160 dpi e inspecionada integralmente, incluindo as figuras 4.2–4.4 e as duas legendas bilíngues.
+
+| Código | Página física | Classificação | Justificativa |
+|---|---:|---|---|
+| TN-V-006 — Reidemeister I | 33 | **APROVADO visualmente** | O painel posterior mostra um arco único com uma auto-interseção transversal; a passagem horizontal inferior tem lacuna visível e a passagem de retorno é contínua. Sinal +1 indicado. A comparação antes/depois e a seta estão legíveis. |
+| TN-V-009 — Reidemeister I espelhado | 33 | **APROVADO visualmente** | A reflexão vertical está legível, com a mesma convenção de lacuna no ramo inferior e ramo de retorno contínuo. O sinal −1 (escrito como `-1` no fonte) é oposto ao TN-V-006. |
+
+As legendas PT/EN estão completas e legíveis. A auditoria aprova a composição visual e a codificação gráfica do sobre/baixo; não constitui, isoladamente, prova de que a parametrização do movimento nem a convenção algébrica de sinais sejam topologicamente corretas. O smoke test dedicado também compilou sem erro. Esta é a primeira aprovação visual das versões redesenhadas; as classificações CORRIGIR dos builds 324/326 permanecem no histórico, mas estão superadas.
+
+## 16. Build 330 — métricas tipográficas e bibliográficas
+
+O log `main.log` do artefato 18464306907 registra PDF de 219 páginas, um único overfull residual de `0.10214 pt` no capítulo 30 (linhas 179–182), sem overfulls nos capítulos 33–34. Permanecem dois avisos de substituição da fonte `U/rsfs/m/n` (tamanhos 18.2 e 13.7). A extração do log não mostra avisos hyperref; a contagem de referências/citações deve ser confirmada no `main.log` e `main.blg` antes de generalizar. `Tagged: no` continua sendo bloqueio para PDF/UA.

@@ -15,9 +15,9 @@ Estados: **EXISTE** = artefato localizado; **PARCIAL** = rascunho/artefato incom
 | Estrutura de 43 capítulos | **EXISTE / PARCIAL** | 43 fontes LaTeX numeradas no mestre; o cap. 5 também usa arquivo auxiliar de tabelas. Existência e compilação não significam maturidade editorial homogênea. |
 | Sumário e sinopses | **EXISTE / PARCIAL** | Sumário 1–43 atualizado; decidir papel do cap. 2, condensação do cap. 30 e extensão final. |
 | Índice remissivo | **EXISTE / EDITORA** | 250 macros `\\index` nos caps. 1–43; índice gerado no PDF de 217 páginas. Confirmar com editor se permanece e qual estilo final será usado. |
-| PDF integral | **EXISTE** | Build 301, artefato 18452381922, 217 páginas, 468 × 684 pt; prova de autor, não PDF final da editora. |
+| PDF integral | **EXISTE** | Build 304, artefato 18452063287, 217 páginas, 468 × 684 pt; prova de autor, não PDF final da editora. |
 | Referências/citações | **EXISTE / PARCIAL** | Build 289 e 301 sem indefinições; build 301 processou 19 entradas BibTeX com zero warnings. Duas chaves (Rolfsen1976, Adams2004) não foram emitidas; pendências bibliográficas continuam. |
-| Overfulls | **PARCIAL** | Build 301: 0,10214 pt no cap. 30; nenhum no cap. 33; 3,70724 pt no cap. 34. A correção posterior no cap. 34 aguarda build 304. |
+| Overfulls | **PARCIAL** | Build 304: apenas um overfull residual, 0,10214 pt no cap. 30. Capítulos 33 e 34 sem overfull. O excesso de 3,70724 pt do cap. 34 foi eliminado pela quebra forçada após `docs/pesquisa/`. |
 | Fontes incorporadas | **EXISTE / VALIDADO** | Etapa de validação de fontes do build 301 passou. |
 | PDF/UA | **FALTA** | `Tagged: no`. Registro de alt text e emissão em log não equivalem a estrutura semântica marcada. |
 | Figuras e arquivos de produção | **PARCIAL / EDITORA** | Fontes SVG/TikZ existem; formatos finais e especificações dependem do publisher/coleção. Não generalizar orientação Springer para AMS. |
@@ -42,7 +42,7 @@ Estados: **EXISTE** = artefato localizado; **PARCIAL** = rascunho/artefato incom
 | PDF | 217 páginas | 217 páginas | Estável |
 | BibTeX | 19; 0 warnings | 19; 0 warnings | Sem regressão |
 | Referências/citações indefinidas | Nenhuma | Nenhuma | Mantido |
-| Overfulls | 4 | 2 | Melhorou |
+| Overfulls | 4 | 1 | Melhorou |
 | Hyperref warnings | 36 | 15 | Redução de 21 |
 | Font warnings | 5 | 5 | Sem melhora |
 | PDF/UA | Tagged: no | Tagged: no | Pendente |
@@ -115,7 +115,7 @@ A amostra LaTeX contém as tabelas, mas não insere o SVG Hopf como figura de pr
 
 **Capítulo 4 — build 301, páginas físicas 32–38:** mapa, cruzamento, tabela e caixas inspecionados; legendas PT/EN e objetos legíveis. Sem cortes ou colisões observados. Estado: aprovado visualmente nesta prova para os objetos presentes.
 
-**Capítulo 5 — build 301, páginas físicas 39–44:** abertura, equações, duas tabelas e continuidade textual inspecionadas. Tabelas legíveis e sem cortes/colisões observados. Porém, o build 301 antecede as legendas bilíngues e alt text novos; a versão alterada aguarda nova prova e inspeção. A aprovação anterior não se transfere automaticamente.
+**Capítulo 5 — build 304, páginas físicas 39–44:** abertura, equações, legendas PT/EN, duas tabelas e continuidade textual reinspecionadas. As tabelas estão completas, legíveis e sem cortes/colisões observados. Alt text PT/EN está registrado e aparece no log. A aprovação é visual, não matemática nem PDF/UA.
 
 ## 6. Página pública e próximos gates
 
@@ -131,3 +131,13 @@ Próximos passos:
 7. consultar instruções específicas do publisher escolhido, sem transferir requisitos Springer para AMS ou vice-versa.
 
 **Wh(C15) e a identificação topológica da colagem geométrica original permanecem em aberto.** Esta auditoria não libera o Volume I para submissão.
+
+
+## Addendum de validação — build 304 (02/01/2027)
+
+- Run `53266069306`, sucesso; commit `b50507567e3ba3f40d3fea8feb2d1919fb3d9dc5`; artefato `18452063287`.
+- PDF 217 páginas; `Tagged: no`; 19 entradas BibTeX; `warning$ -- 0`; nenhuma referência/citação indefinida.
+- Overfulls: somente 0,10214 pt no capítulo 30. Capítulos 33 e 34 sem overfull. O overfull 3,70724 pt do capítulo 34 foi eliminado pela quebra forçada. A referência agora se distribui por duas linhas, conforme inspeção visual da página física 161.
+- Hyperref warnings: 15 (eram 36 no build 289); font warnings: 5 (inalterados).
+- Inspeção visual dedicada: páginas físicas 39–44 do capítulo 5 reinspecionadas após legendas bilíngues e alt text; tabelas completas e legíveis, sem cortes ou colisões observados. Páginas do índice 215–217 reinspecionadas: duas colunas legíveis, hierarquia preservada, sem sobreposição/corte. Página física 161 do capítulo 34 reinspecionada: caminho técnico que antes transbordava agora quebra em duas linhas sem ultrapassar a mancha.
+- PDF/UA continua pendente. A prova visual não equivale a revisão matemática ou bibliográfica independente.

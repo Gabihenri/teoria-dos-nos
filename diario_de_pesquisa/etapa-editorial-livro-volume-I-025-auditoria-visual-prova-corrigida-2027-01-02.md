@@ -22,7 +22,7 @@ Todas as fontes listadas em pdffonts estão incorporadas. pdfinfo confirma 16 p�
 
 A leitura do texto extraído do PDF identificou uma referência antiga “original working Figure 4.1” no parágrafo do Movimento II, apesar de a figura atual de cruzamento ser a Figura 4.2. Corrigi a fonte no commit 586d867, substituindo a referência pelo label fig:generic-crossing e esclarecendo que o SVG anterior não integra a prova atual.
 
-A recompilação da fonte corrigida está na CI 53228262574, que se encontrava em andamento no momento desta etapa. Assim, sete objetos têm aprovação visual na prova 53227944809; a Figura 4.2 aguarda a confirmação da referência na prova posterior.
+A recompilação da fonte corrigida foi concluída com sucesso na CI 53228262574. O PDF de 16 páginas foi extraído; a página 9 foi reaberta e a referência agora aparece corretamente como Figura 4.2. Os oito objetos visuais estão aprovados quanto à composição nas provas 53227944809 e 53228262574.
 
 ## Estado editorial
 
@@ -36,4 +36,9 @@ A recompilação da fonte corrigida está na CI 53228262574, que se encontrava e
 
 ## Publicação
 
-O workflow Pages 53228101611 concluiu com sucesso, mas a URL pública não pôde ser aberta diretamente pelo navegador nesta sessão. O workflow mais recente da página deve ser acompanhado; não declarar verificação pública até que o conteúdo servido seja aberto e conferido.
+O workflow Pages 53228262633 do commit 586d867 concluiu com sucesso, mas a URL pública não pôde ser aberta diretamente pelo navegador nesta sessão. Não declarar verificação pública até que o conteúdo servido seja aberto e conferido.
+
+
+## Fechamento da prova corrigida
+
+A CI 53228262574 foi aprovada em todas as etapas. O artefato final 18435704602 contém PDF de 16 páginas, com fontes incorporadas. A extração textual confirmou que a referência antiga à Figura 4.1 foi eliminada e substituída pela referência à Figura 4.2; a página 9 foi inspecionada visualmente. A auditoria visual do Capítulo 4 fecha com 8/8 objetos aprovados na composição. Permanecem pendentes a verificação direta da página pública, PDF/UA, tradução integral e revisão matemática/editorial independente. O Capítulo 5 continua bloqueado até que os gates editoriais remanescentes sejam tratados.

@@ -371,3 +371,8 @@ A run 7 original (`53271567784`) foi confirmada como concluída, mas precede o c
 ### AH.7.894 — ampliação de 6 para 12 controles
 
 A CI `53272914561` executou 12 controles racionais determinísticos, incluindo perfis independentes e esparsos por vértice. Resultado: zero aprovados; nos seis novos, a primeira falha também é contato vértice–interior de segmento (D no interior de AB). A busca permanece limitada e não exaustiva; não prova inexistência nem minimalidade. AH.854 não homologada; `Wh(C15)` em aberto.
+
+
+### AH.7.894 — nova família polinomial em execução
+
+Implementados 18 controles com (Q_i(t)) racionais de graus 1–3, perfis independentes e esparsos por fio/vértice, escalas 1 e 3. Extremos fixos pela fatoração (t(1-t)). A CI `53273901673` está encarregada da certificação exata e classificação da primeira falha; resultados aguardam logs. Nenhuma aprovação/rejeição foi antecipada. Sem prova de inexistência/minimalidade; AH.854 não homologada; `Wh(C15)` em aberto.

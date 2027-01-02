@@ -92,18 +92,77 @@ jobs:
           test -s site/manuscrito/en/index.html
           test -s site/manuscrito/en/ch04-reidemeister-moves-draft/index.html
           test -s site/manuscrito/en/ch05-unknot-hopf-link-draft/index.html
-          grep -Fq 'Auditoria dos capítulos 1–6' site/livro-volume-I/index.html
-          test -s docs/livro-volume-I/index.md
-          grep -Fq 'Capítulo 10 — triangulação de superfície de gênero um' docs/livro-volume-I/index.md
-          test -s site/livro-volume-I/visual-inventory/index.html
-          grep -Fq 'Primeira amostra recomendada' site/livro-volume-I/audit-capitulos-01-06/index.html
-          grep -Fq 'Wh(C15)' site/livro-volume-I/index.html
-          grep -Fq 'TN-V-008 APROVADO visualmente na página física 36' site/livro-volume-I/index.html
-          grep -Fq 'TN-V-006 e TN-V-009 APROVADOS visualmente na página física 33 do build 330' site/livro-volume-I/index.html
-          grep -Fq 'TN-V-007 APROVADO visualmente na página física 35' site/livro-volume-I/index.html
-          grep -Fq 'AH.854' site/livro-volume-I/index.html
-          grep -Fq 'Tagged: no' site/livro-volume-I/index.html
-          grep -Fq '43 numbered chapter sources' site/livro-volume-I/proposal-en/index.html
+          # Structural editorial gate: no exact prose snapshots.
+          python - <<'PY'
+          from pathlib import Path
+          from html.parser import HTMLParser
+          import re, sys
+
+          root = Path("site")
+          essential = [
+              "index.html", "livro-volume-I/index.html",
+              "livro-volume-I/proposal-en/index.html",
+              "livro-volume-I/chapter-map-pt/index.html",
+              "livro-volume-I/submission-checklist/index.html",
+              "livro-volume-I/visual-inventory/index.html",
+              "livro-volume-I/reidemeister-math-audit/index.html",
+              "livro-volume-I/production-exports/index.html",
+              "livro-volume-I/ch04-translation-audit/index.html",
+              "livro-volume-I/ch05-translation-audit/index.html",
+              "livro-volume-I/submission-and-sample-audit/index.html",
+              "pesquisa/30-colagem-integral-fronteira-c15/index.html",
+              "pesquisa/33-modelo-espacial-explicito-reidemeister-III/index.html",
+              "pesquisa/34-correspondencia-svg-modelo-reidemeister-III/index.html",
+              "indice-certificados/index.html",
+          ]
+          missing = [p for p in essential if not (root/p).is_file() or (root/p).stat().st_size == 0]
+          if missing: raise SystemExit("missing essential pages: " + ", ".join(missing))
+
+          main = (root/"livro-volume-I/index.html").read_text(encoding="utf-8")
+          low = re.sub(r"\s+", " ", main).casefold()
+          markers = {
+              "AH.854 not homologated": "ah.854" in low and ("não homolog" in low or "nao homolog" in low or "not homolog" in low),
+              "Wh(C15) open": "wh(c15)" in low and ("em aberto" in low or "open" in low or "unresolved" in low),
+              "do not submit": "não submeter" in low or "nao submeter" in low or "do not submit" in low,
+          }
+          failed = [k for k,v in markers.items() if not v]
+          if failed: raise SystemExit("missing caveat markers: " + ", ".join(failed))
+
+          # Reject raw Markdown table pipes in the principal rendered editorial tables.
+          for rel in ["livro-volume-I/index.html", "livro-volume-I/submission-checklist/index.html"]:
+              html = (root/rel).read_text(encoding="utf-8")
+              for row in re.findall(r"<tr\b[^>]*>(.*?)</tr>", html, flags=re.I|re.S):
+                  if "|" in re.sub(r"<[^>]+>", "", row):
+                      raise SystemExit("raw pipe in rendered table row: " + rel)
+
+          # Check all local HTML links and fragments across the generated site.
+          class Links(HTMLParser):
+              def __init__(self): super().__init__(); self.links=[]
+              def handle_starttag(self, tag, attrs):
+                  d=dict(attrs)
+                  if tag=="a" and d.get("href"): self.links.append(d["href"])
+          html_files=list(root.rglob("*.html"))
+          ids={}
+          parsers={}
+          for p in html_files:
+              parser=Links(); parser.feed(p.read_text(encoding="utf-8",errors="replace"))
+              parsers[p]=parser
+              ids[p]={m.group(1) for m in re.finditer(r'\bid=["\\']([^"\\']+)',p.read_text(encoding="utf-8",errors="replace"))}
+          errors=[]
+          for p,parser in parsers.items():
+              for href in parser.links:
+                  if href.startswith(("http://","https://","mailto:","tel:","javascript:","data:")): continue
+                  target,sep,frag=href.partition("#")
+                  if target:
+                      dest=(p.parent/target.split("?",1)[0]).resolve()
+                      if dest.is_dir(): dest=dest/"index.html"
+                      if not dest.is_file(): errors.append(f"{p}: missing target {href}"); continue
+                  else: dest=p
+                  if frag and dest in ids and frag not in ids[dest]:
+                      errors.append(f"{p}: missing fragment {href}")
+          if errors: raise SystemExit("\n".join(errors[:80]))
+          print(f"Structural gate passed: {len(html_files)} HTML pages; essential pages, caveats, table hygiene and local links verified.")
+          PY
           test -s site/search/search_index.json
           test -s site/pesquisa/index.html
           test -s site/pesquisa/01-programa-e-metodo/index.html

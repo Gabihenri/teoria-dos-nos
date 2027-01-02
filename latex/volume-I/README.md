@@ -126,4 +126,4 @@ As diretrizes atuais da Springer Nature informam que modelos de IA não podem fi
 
 `chapters/ch01-program-and-method.tex` is a first-pass English LaTeX conversion of `docs/pesquisa/01-programa-e-metodo.md`. The conversion preserves the source's mathematical distinctions: ambient isotopy, proper arcs/tangles, smooth versus PL categories, claim-status hierarchy, and the separation between chronological AH records and book-level synthesis.
 
-The chapter is intentionally marked as a working translation. It has not received independent mathematical or language review, and its bibliography has not been expanded. The main proof now includes Chapter 1 before the existing Chapter 4 sample; Chapters 2–3 and 5–34 remain unconverted. The Chapter 5 visual gate remains in force.
+The chapter is intentionally marked as a working translation. It has not received independent mathematical or language review, and its bibliography has not been expanded. The master now includes 43 chapter sources. Their inclusion is not equivalent to final translation, mathematical review, or editorial approval. The Chapter 5 visual gate and the global figure/table/box audit remain in force.

@@ -19,6 +19,32 @@ def mul(t,a): return simp((t*a[0],t*a[1]))
 def det(a,b): return sp.simplify(a[0]*b[1]-a[1]*b[0])
 def orient(a,b,c): return det(sub(b,a),sub(c,a))
 
+def transport_svg_path(path,poly,center,model):
+    def ray_t(p,q,o,v):
+        d=sub(q,p);r=sub(v,o);rhs=sub(o,p);den=det(d,r)
+        if den==0:return None
+        t=det(rhs,r)/den;u=det(rhs,d)/den
+        if 0<=t<=1 and 0<=u<=1:return t
+        return None
+    def map_p(p):
+        for i in range(len(poly)):
+            a=poly[i];b=poly[(i+1)%len(poly)]
+            u=sub(a,center);v=sub(b,center);z=sub(p,center);den=det(u,v)
+            alpha=det(z,v)/den;beta=det(u,z)/den
+            if alpha>=0 and beta>=0 and alpha+beta<=1:
+                return add(mul(alpha,model[i]),mul(beta,model[(i+1)%len(model)]))
+        raise AssertionError(("point outside exact collar fan",p))
+    out=[]
+    for p,q in zip(path,path[1:]):
+        ts={Q(0),Q(1)}
+        for vertex in poly:
+            t=ray_t(p,q,center,vertex)
+            if t is not None:ts.add(t)
+        for t in sorted(ts):
+            point=add(p,mul(t,sub(q,p)));mapped=map_p(point)
+            if not out or out[-1]!=mapped:out.append(mapped)
+    return tuple(out)
+
 def sign(v):
     v=sp.simplify(v)
     if v==0:return 0
@@ -133,7 +159,7 @@ def main():
         center=tuple(Q(x) for x in transport.CENTERS[panel])
         for name in ("A","B","C"):
             raw=transport.parse_path(root,f"riii-{panel}-{name}")
-            source=tuple(simp(p) for p in transport.transport_path(raw,poly,center,model_q))
+            source=tuple(simp(p) for p in transport_svg_path(raw,poly,center,model_q))
             target=tuple(simp(p) for p in bridge.split_map_path(targets[name],src,tgt))
             n=max(len(source)-1,len(target)-1)
             S=resample(source,n);T=resample(target,n)

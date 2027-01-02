@@ -2,11 +2,11 @@
 
 **Data:** 02/01/2027  
 **Escopo:** comparação reprodutível entre AH.856 (agrupamento por ponto algébrico) e AH.847 (reconciliação com incidência em segmentos finitos).  
-**Estado:** diagnóstico implementado; conclusão matemática pendente de CI e investigação.
+**Estado:** diagnóstico atualizado no commit `d819381`; nova CI pendente. A conclusão matemática permanece aberta.
 
 ## Motivação
 
-Os registros existentes apresentam uma divergência de escopo que não pode ser ignorada. A AH.856 registra 108 instantes algébricos, 10 incidências de extremos em segmentos opostos e cinco pontos geométricos únicos. Já a AH.847, ao reconciliar o livro global de determinantes com o verificador de segmentos finitos, reporta 214/214 registros de raízes sem interseção em segmentos finitos.
+Os registros existentes apresentam uma divergência de escopo que não pode ser ignorada. A primeira versão da AH.856 registrava 108 instantes algébricos, 10 incidências de extremos em segmentos opostos e cinco pontos geométricos únicos. Após corrigir o predicado, a CI `53231667434` validou **108 instantes, 4 instantes com incidência finita, 8 registros e 4 pontos geométricos únicos**. Já a AH.847, ao reconciliar o livro global de determinantes com o verificador de segmentos finitos, reporta 214/214 registros de raízes sem interseção em segmentos finitos.
 
 Essas afirmações não são automaticamente contraditórias: os procedimentos podem estar testando objetos diferentes, agrupando raízes de modo distinto ou aplicando predicados de incidência diferentes. Mas, até que os registros sejam ligados um a um, não se pode usar a AH.856 para classificar nascimentos/desaparecimentos de cruzamentos nem usar a AH.847 para descartar os cinco pontos-evento.
 
@@ -19,6 +19,6 @@ Workflow: `.github/workflows/tn-v-008-event-ledger-discrepancy.yml`.
 
 ## Resultado esperado e limites
 
-A CI deve confirmar, separadamente, 108 instantes / 10 incidências / 5 pontos na AH.856 e 214/214 registros sem interseção finita na AH.847. Se ambos forem reproduzidos, a saída marca **DISCREPANCY CONFIRMED** como diagnóstico, não como falha matemática resolvida.
+A nova CI deve confirmar os totais corrigidos da AH.856 (108 / 4 / 8 / 4) e reproduzir a saída da AH.847 (214/214 registros sem interseção finita). Se ambos forem reproduzidos, a saída marca **DISCREPANCY CONFIRMED** como diagnóstico, não como falha matemática resolvida.
 
-A próxima investigação deve mapear os cinco pontos-evento aos determinantes, intervalos algébricos e índices de segmentos que os originaram, comparando diretamente o predicado `point_on_segment_at_root` com o teste de incidência usado na AH.856. A AH.854 permanece não homologada; nenhum nascimento/morte de cruzamento, tangência ou equivalência ambiente é afirmado nesta etapa.
+A próxima investigação deve mapear os quatro pontos-evento aos determinantes, intervalos algébricos e índices de segmentos que os originaram. O commit `d819381` atualizou o verificador AH.889 para os totais corrigidos; a CI anterior falhou porque ainda exigia cinco pontos/dez incidências, e a nova execução precisa ser conferida. A comparação AH.890 encontrou 214 incidências colineares: o produto escalar aceitou 10 casos e o teste coordenado zero; os dez casos são falsos positivos do primeiro critério, não evidência de uma equivalência entre os testes. A CI AH.890 também precisa ser reexecutada e conferida. A divergência entre os pipelines não está resolvida. A AH.854 permanece não homologada; nenhum nascimento/morte de cruzamento, tangência ou equivalência ambiente é afirmado nesta etapa.

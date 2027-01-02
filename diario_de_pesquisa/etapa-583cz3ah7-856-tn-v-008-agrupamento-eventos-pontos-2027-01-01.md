@@ -2,7 +2,7 @@
 
 **Data:** 01/01/2027  
 **Escopo:** eventos inter-fios da candidata PL TN-V-008 no disco-modelo comum.  
-**Estado:** verificador implementado; CI pendente.
+**Estado:** CI aprovada após correção do predicado; resultado anterior de supercontagem preservado como histórico.
 
 A AH.855 resolveu a contagem dos diagramas extremos ao contar pontos geométricos únicos. A AH.856 estende a mesma disciplina aos instantes intermediários: reúne os polinômios de orientação de todos os 394 pares de segmentos entre fios distintos, reconcilia raízes algébricas comuns por MDC e separa intervalos de raízes distintas. Em cada instante algébrico global, identifica exatamente quais extremos pertencem ao segmento oposto, usando sinais algébricos exatos para as desigualdades do parâmetro. Em seguida, compara as coordenadas algébricas dos pontos de contato e agrupa registros que representam o mesmo ponto geométrico.
 

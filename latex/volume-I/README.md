@@ -51,3 +51,6 @@ No placeholder, guessed DOI, or unverified Adams edition has been inserted.
 ## CI build-path correction (2027-01-01)
 
 The first proof workflow run (53221586747) failed before TeX parsing because the action executed from the repository root while the document uses paths relative to `latex/volume-I`. The action did not apply the unsupported `working_directory` input. The workflow now invokes latexmk with `-cd`, which changes to the root document's directory before resolving `preamble.tex`, chapter inputs, the BibTeX database, and the MakeIndex files. A fresh CI run and its PDF artifact must be checked before calling the proof build successful.
+
+
+The workflow uses `root_file: latex/volume-I/main.tex` together with latexmk's `-cd` option. Both are necessary: the root file must be located from the checkout root, then latexmk changes to its directory so that `preamble.tex`, chapter inputs, bibliography and index paths resolve correctly.

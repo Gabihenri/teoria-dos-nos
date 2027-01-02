@@ -14,3 +14,10 @@ O certificado cobre os cruzamentos próprios nos interiores das células abertas
 
 Verificador: `verificadores/tn_v_008_generic_cell_over_under.py`.  
 Workflow: `.github/workflows/tn-v-008-generic-cell-over-under.yml`.
+
+
+## Resultado CI — 02/01/2027
+
+CI `53230244035`: **success**. Em cada uma das 109 células abertas, o verificador reconstruiu exatamente um ponto de cruzamento próprio para cada par de fios, totalizando 327 observações de cruzamento. A ordem vertical foi constante em todas as observações: A sobre B, A sobre C e B sobre C, compatível com os níveis fixos z_A=2, z_B=1 e z_C=0. Os cálculos das interseções foram feitos com aritmética racional exata.
+
+**Limite:** a certificação cobre os interiores das células abertas. Não classifica diretamente os instantes algébricos de evento, não prova a auditoria completa AH.854 e não substitui a análise de isotopia ambiente já registrada em AH.881/AH.885.

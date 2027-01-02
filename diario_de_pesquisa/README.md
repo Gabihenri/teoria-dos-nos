@@ -1548,3 +1548,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [AH.7.886 — censo exato de cruzamentos únicos nas células abertas (02/01/2027)](etapa-583cz3ah7-886-tn-v-008-censo-exato-cruzamentos-celulas-abertas-2027-01-02.md) — CI 53229600506 aprovada; 108 eventos algébricos, 109 células abertas e contagem AB=AC=BC=1 em todas; AH.854 não é automaticamente homologada.
 
 - [AH.7.887 — classificação algébrica dos eventos de orientação (02/01/2027)](etapa-583cz3ah7-887-tn-v-008-classificacao-eventos-orientacao-2027-01-02.md) — CI 53229926820 aprovada; 108 instantes, 214 incidências e 214 mudanças de sinal; não certifica por si só tipos topológicos nem over/under.
+
+- [AH.7.888 — ordem over/under nas células abertas (02/01/2027)](etapa-583cz3ah7-888-tn-v-008-over-under-celulas-abertas-2027-01-02.md) — CI 53230244035 aprovada; 327 observações em 109 células confirmam A sobre B, A sobre C e B sobre C; eventos algébricos permanecem fora do escopo.

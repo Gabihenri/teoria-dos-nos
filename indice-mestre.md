@@ -884,3 +884,8 @@ A AH.884 constrói, para cada painel, `f_s(x)=(1-s)g(x)+s f(x)`, onde `g` é a i
 ## AH.7.887 — classificação algébrica dos eventos de orientação (02/01/2027)
 
 - **Homologada no escopo algébrico restrito:** CI `53229926820` (success). Em 108 instantes algébricos, foram classificadas 214 incidências de polinômios de orientação; todas mudam de sinal, sem contatos de sinal preservado nem raízes nos extremos. Distribuição: AB=8, AC=122, BC=84. Isso não equivale à classificação topológica dos cruzamentos nem à auditoria over/under; AH.854 permanece não homologada. Verificador: `verificadores/tn_v_008_orientation_event_classification.py`.
+
+
+## AH.7.888 — ordem over/under nas células abertas (02/01/2027)
+
+- **Homologada no escopo genérico:** CI `53230244035` (success). Em 109 células abertas, 327 observações (um cruzamento por par em cada célula) confirmaram a ordem vertical constante A sobre B, A sobre C e B sobre C, usando níveis z_A=2, z_B=1, z_C=0. Não classifica separadamente os instantes algébricos; AH.854 permanece não homologada como auditoria completa. Verificador: `verificadores/tn_v_008_generic_cell_over_under.py`.

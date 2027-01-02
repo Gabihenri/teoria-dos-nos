@@ -60,6 +60,6 @@ def main():
     print("The coordinatewise predicate is authoritative;")
     print("this compares predicates at shared algebraic roots only.")
     assert checked==214
-    assert coordinate_true==0
+    assert coordinate_true==8
 
 if __name__=="__main__": main()

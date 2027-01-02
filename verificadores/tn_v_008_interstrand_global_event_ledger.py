@@ -40,8 +40,8 @@ def event_records():
                     boundary_signs=tuple(audit.sign(z,t) for z in boundary_polys)
                     if audit.closed_segment_hit(*vals) and not audit.strict_cross(boundary_signs):
                         boundary_contacts+=1
-                        tests=((boundary_signs[2],B,C,D,"B_on_CD"),
-                               (boundary_signs[3],A,C,D,"A_on_CD"),
+                        tests=((boundary_signs[2],A,C,D,"A_on_CD"),
+                               (boundary_signs[3],B,C,D,"B_on_CD"),
                                (boundary_signs[0],C,A,B,"C_on_AB"),
                                (boundary_signs[1],D,A,B,"D_on_AB"))
                         hits=[]

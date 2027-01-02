@@ -248,3 +248,14 @@ Artefato `volume-i-reidemeister-production-pdf-eps`, ID `18441669708`, arquivo `
 Mesmo artefato, arquivo `reidemeister-I-mirror.pdf`. A legenda em duas linhas está dentro da página, sem corte; o curl refletido, a lacuna curta e a orientação são distinguíveis. A seta de orientação acompanha a extremidade do arco refletido. **Classificação: APROVADO (visual do PDF de produção)**. Esta aprovação não certifica por si só a isotopia nem libera o capítulo inteiro.
 
 **Escopo:** aprovação apenas dos dois desenhos RI no PDF exportado. A validação no site público ainda depende de inspeção direta da página após Pages. O gate visual do restante do Capítulo 5 permanece ativo.
+
+
+## 25. TN-T-005 — inspeção no PDF mestre após legendas bilíngues e alt text (build 304)
+
+O arquivo `latex/volume-I/chapters/ch05-table-unknot-hopf-unlink.tex` agora contém duas tabelas editáveis com `\\bicaption` PT/EN e `\\alttext`. O registro bilíngue em `latex/volume-I/figures/alt-text.md` inclui os IDs `ch05-tab-01-structure` e `ch05-tab-02-polynomials`.
+
+Artefato: build 304, run `53266069306`, artefato `18452063287`; PDF mestre de 217 páginas. As páginas físicas 39–44 foram renderizadas e inspecionadas. Ambas as legendas exibem os textos Português/English; as tabelas permanecem completas, com cabeçalhos e colunas distinguíveis, sem corte ou sobreposição observados. A tabela de invariantes contém expressões compactas, mas legíveis na escala inspecionada.
+
+**Classificação TN-T-005: APROVADO VISUALMENTE no build 304.** A aprovação cobre somente composição visual e presença de legenda/alt text; não certifica as normalizações matemáticas, a interpretação do polinômio multivariável nem a bibliografia. PDF/UA continua pendente (`Tagged: no`).
+
+TN-V-010 e TN-V-011 continuam **CORRIGIR / AGUARDAR INSPEÇÃO E REVISÃO MATEMÁTICA**. A presença das tabelas no PDF não libera os SVGs do nó trivial e do Hopf, que não estão inseridos como figuras de produção na amostra LaTeX atual.

@@ -107,3 +107,8 @@ This validates the technical build for the source revision tested. It does not a
 Chapter 4 is the first visual-style pilot. The TikZ crossing now uses smooth Bézier paths, a clear white underpass halo, restrained navy/teal colors, orientation arrow and labels. A four-stage chapter map was added. The concept definition and the three lemmas plus the main proposition receive subtle framed callouts. The comparison table uses increased row spacing and restrained alternating shading.
 
 The full item inventory and audit criteria are in diario_de_pesquisa/auditoria-visual-volume-I-capitulo-04-2027-01-02.md; bilingual alt-text records are in figures/alt-text.md. The workflow uploads both records with the proof. Every object remains CORRIGIR until the new PDF is opened and visually inspected item by item. No visual item is approved by successful compilation alone. The public page must also be opened directly after deployment; a green Pages workflow is not proof of the served content.
+
+
+## Uso de ferramentas de IA — decisão editorial pendente
+
+As diretrizes atuais da Springer Nature informam que modelos de IA não podem figurar como autores e que o uso de LLM para geração de conteúdo deve ser documentado nos agradecimentos de monografias; recomendam discutir o uso com o contato editorial. Como houve assistência de IA na organização e redação de materiais, o autor deve decidir a declaração apropriada e confirmar a redação/escopo com a editora antes de submissão. A política é específica da Springer Nature e deve ser reconsultada no momento da proposta: https://www.springernature.com/gp/authors/publish-a-book/manuscript-guidelines

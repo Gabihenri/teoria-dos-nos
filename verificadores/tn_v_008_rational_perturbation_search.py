@@ -89,6 +89,20 @@ def polynomial_candidate_vectors(counts,degree,scale,mode):
     return tuple(out)
 
 
+def directed_shift_D_along_AB(states,scale):
+    """Move D tangentially to AB; this preserves the determinant F_D."""
+    counts=tuple(len(states["before"][name]) for name in ("A","B","C"))
+    controls=[[(Q(0),Q(0)) for _ in range(n)] for n in counts]
+    # Recurring event: AB is strand A segment 1; D is endpoint 1
+    # of strand B segment 0. Q_D(t)=scale*(B_A(t)-A_A(t)).
+    a0=states["before"]["A"][1]; a1=states["after"]["A"][1]
+    b0=states["before"]["A"][2]; b1=states["after"]["A"][2]
+    vx0=b0[0]-a0[0]; vy0=b0[1]-a0[1]
+    vx1=(b1[0]-a1[0])-vx0; vy1=(b1[1]-a1[1])-vy0
+    controls[1][1]=((scale*vx0,scale*vx1),(scale*vy0,scale*vy1))
+    return tuple(tuple(row) for row in controls)
+
+
 def orient(a,b,c):
     return sp.expand((b[0]-a[0])*(c[1]-a[1])-(b[1]-a[1])*(c[0]-a[0]))
 
@@ -303,6 +317,14 @@ def main():
     print("The fixed vertical levels preserve over/under order whenever projected")
     print("crossings persist; a separate endpoint crossing census remains required.")
     print("A failed bounded search is not an impossibility or minimality proof.")
+    print("DIRECTED CONTROLS: tangential D-shift along AB, preserving F_D roots.")
+    for scale in (1,10,100,1000):
+        controls=directed_shift_D_along_AB(states,scale)
+        movie=build_movie(states,controls)
+        report=audit_candidate(movie)
+        print(f"DIRECTED scale={scale} pass={report['pass']} "
+              f"polynomials={report['orientation_polynomials']} "
+              f"root_free={report['root_free']} first_failure={report['first_failure']}")
 
 
 if __name__=="__main__":

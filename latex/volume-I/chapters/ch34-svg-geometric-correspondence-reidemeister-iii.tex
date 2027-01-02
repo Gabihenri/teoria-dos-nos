@@ -1,0 +1,187 @@
+\chapter{Geometric Correspondence Between the SVG and Reidemeister III}
+\label{ch:svg-geometric-correspondence-reidemeister-iii}
+
+\section{Purpose and source record}
+
+This chapter is an editorial synthesis of
+\url{docs/pesquisa/34-correspondencia-svg-modelo-reidemeister-III.md}.
+It audits the actual six polygonal paths stored in TN-V-008 and
+the sequence of exact certificates AH.830--AH.886. Its purpose
+is to distinguish combinatorial agreement, planar marked-disk
+maps, and spatial ambient isotopy. These are different claims.
+
+\section{Exact crossings in the published diagrams}
+
+The six SVG paths are identified by the IDs
+\texttt{riii-before-A}, \texttt{riii-before-B},
+\texttt{riii-before-C}, and their After counterparts.
+The rational segment calculations give one geometric crossing
+for each pair in each endpoint diagram. In the Before panel,
+the crossings are
+\[
+ AB=(230,250),\quad AC=(450,250),\quad
+ BC=\left(\frac{22800}{67},\frac{20760}{67}\right).
+\]
+In the After panel, in the original SVG coordinates, they are
+\[
+ AB=(1250,370),\quad AC=(1030,370),\quad
+ BC=\left(\frac{76360}{67},\frac{20780}{67}\right).
+\]
+The latter coordinate was corrected from an earlier erroneous
+value by recomputing the intersection of the actual SVG segments.
+The AC crossing in Before lies at a polygonal vertex and is
+deduplicated as one geometric point, although two adjacent
+segments represent it.
+
+Along the oriented strands, the event orders are
+\[
+\begin{array}{c|cc}
+ &\text{Before}&\text{After}\\ \hline
+ A&AB<AC&AC<AB\\
+ B&AB<BC&BC<AB\\
+ C&BC<AC&AC<BC
+\end{array}
+\]
+and the over/under hierarchy is A above B and C, and B above C,
+in both diagrams. This is the combinatorial pattern of a
+Reidemeister III move. It does not, on its own, prove an
+ambient isotopy.
+
+\section{Marked boundaries and common-disk transport}
+
+AH.830 establishes that the six endpoint pairs cannot be aligned
+by one affine transformation: the rational linear system has
+coefficient rank six and augmented rank seven. AH.831 constructs
+an orientation-preserving PL correspondence between abstract
+marked disks. AH.832 builds concrete polygonal collar charts
+around the actual paths, and AH.833 transports all six paths
+exactly to a common eighteen-vertex disk model, subdividing
+segments at every change of affine triangle.
+
+These steps provide a common coordinate setting and preserve
+the six marked endpoints. They do not yet supply an isotopy
+between the two systems of strands.
+
+\section{The linear candidate and its event analysis}
+
+AH.834 constructs an explicit piecewise-linear interpolation
+with fixed endpoints and reduces possible changes in segment
+incidence to zeros of rational orientation polynomials of degree
+at most two. AH.835 isolates candidate algebraic event roots.
+AH.836 samples rational points in complementary open cells;
+those samples are useful diagnostics but do not by themselves
+classify algebraic event instants or prove constancy throughout
+each cell. AH.837--842 refine event classification, simultaneous
+roots, finite-segment incidence, and deduplication.
+
+The technical record must be read with its corrections:
+a zero orientation determinant is only an alignment with a
+supporting line until finite-segment incidence is tested.
+Counts of roots are not counts of forbidden crossings. A
+successful verifier certifies only the implemented predicate
+and its declared domain.
+
+\section{Marked planar obstructions and failed constructions}
+
+AH.873--875 construct orientation-preserving PL maps of marked
+disks and transitions between the raw SVG and common-disk
+coordinate charts. AH.876 then gives a certified negative result
+for the particular fan map based on six endpoints: it fails to
+transport the complete interior traces, and in the After panel
+parts of the paths lie outside its hexagonal domain. This
+refutes that specific construction, not the existence of every
+possible disk map or spatial isotopy.
+
+AH.878 extracts planar graphs with matching coarse profiles
+(15 vertices, 15 edges, six degree-one endpoints, six degree-two
+subdivision vertices, and three degree-four crossings). AH.879
+finds no strict marked graph isomorphism preserving all strand
+and crossing labels and orientations. AH.880 strengthens the
+obstruction after forgetting strand and crossing labels while
+keeping the six endpoints fixed. These are obstructions to
+the specified marked planar equivalences. They are not
+obstructions to ambient isotopy in three-space, where the
+projection can change through Reidemeister events.
+
+\section{Spatial isotopy certificates}
+
+AH.881 certifies uniform spatial separation for the PL candidate
+obtained by transporting and interpolating the SVG panels:
+the six endpoints are fixed, the family remains bounded, and
+the three strands occupy distinct constant height levels.
+Together with the stated embeddedness checks, the candidate
+is an isotopy of the tangle relative to the six endpoints;
+the PL isotopy extension theorem supplies an ambient isotopy
+with that relative condition.
+
+AH.882 constructs a PL bridge from the normal-form endpoint
+representatives to the SVG endpoint diagrams. The individual
+arcs are related by disk isotopies and extended in disjoint
+vertical bands. AH.883 composes these bridges through the
+corrected normal form of Chapter~\ref{ch:explicit-spatial-reidemeister-iii}.
+AH.884 gives an explicit graph interpolation for the passage
+from the PL C-arc to the corrected analytic C-arc. The
+intermediate graphs need not be PL, so this last interpolation
+must not be described as a PL isotopy.
+
+The resulting conclusion is an ambient-isotopy relation in
+the precise scope of the constructions and theorems cited.
+It is not pointwise equality of parametrizations, a single
+planar homeomorphism carrying all three strands simultaneously,
+or one closed formula for the entire composite isotopy.
+
+\section{Reconciliation of the inter-strand crossing census}
+
+The technical record explicitly retains the failed status of
+AH.854. AH.855--856 reconcile endpoint and intermediate
+segment incidences by geometric point and algebraic time.
+AH.886 certifies 108 global algebraic instants and 217 open
+parameter cells; each open cell has exactly one proper
+geometric crossing for each pair AB, AC, and BC. Five
+vertex-mediated contacts are passages of the same pairwise
+intersection through a PL subdivision vertex.
+
+This is a geometric projected-crossing census in the declared
+scope. It does not by itself certify over/under coherence at
+every critical instant or replace the separate ambient-isotopy
+argument. In particular, AH.886 does not homologate AH.854.
+
+\section{Epistemic status and limits}
+
+\begin{description}
+\item[Demonstrated analytically or topologically.] The normal-form
+ambient isotopy of Chapter~\ref{ch:explicit-spatial-reidemeister-iii};
+the PL extension argument for the candidate under AH.881; and
+the composition of endpoint bridges under AH.882--884, with
+the cited hypotheses and relative endpoint conditions.
+
+\item[Verified computationally.] Exact SVG crossing coordinates,
+event orders, crossing signs and heights; rational PL maps and
+transports; specified event-root and incidence predicates; and
+the AH.886 census of projected crossings in its declared scope.
+
+\item[Negative results of specific constructions.] The six-endpoint
+fan map fails on the complete traces (AH.876); strict marked
+planar graph equivalences tested in AH.879--880 do not exist.
+Neither conclusion rules out all planar constructions or
+ambient isotopy in three dimensions.
+
+\item[Not established.] Pointwise conjugacy of SVG and analytic
+parametrizations; a single planar homeomorphism carrying all
+three strands simultaneously; full over/under coherence at
+every critical instant from AH.886 alone; and any inference
+that AH.854 has been homologated.
+\end{description}
+
+\section{Technical provenance}
+
+The source dossier and its linked diaries and verifiers remain
+the primary audit trail. The chapter does not replace them and
+does not claim that a successful CI proves assertions beyond
+the predicates actually checked.
+
+\textbf{Editorial status: working chapter.} The ambient-isotopy
+conclusions are stated only through the cited PL and spatial
+constructions. AH.854 remains unhomologated. The C15 gluing
+problem and its original Whitehead torsion remain independent
+open questions and are not resolved here.

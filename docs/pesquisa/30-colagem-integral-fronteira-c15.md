@@ -4514,3 +4514,32 @@ Esta nota de reconciliação não amplia os resultados algébricos das seções 
 Não se deve inferir equivalência topológica a partir de conjugação matricial, congruência residual, existência de seções auxiliares ou igualdade de perfis combinatórios. Uma conclusão sobre \\(\\mathrm{Wh}(C15)\\) exigirá identificar os complexos celulares e os mapas geométricos da colagem original, construir a aplicação correspondente e calcular sua classe de torção com as bases e convenções explicitadas.
 
 **Estado editorial:** capítulo técnico em desenvolvimento, não liberado para submissão. A organização final deverá separar resultados algébricos demonstrados, enumerações com janela limitada, correções/erratas e a questão topológica em aberto.
+
+
+## 30.337 — AH.7.894: busca limitada de perturbações racionais do filme PL (02/01/2027)
+
+Foi implementado o gerador/verificador `verificadores/tn_v_008_rational_perturbation_search.py` para a família
+\[
+P_i(t)=P_i(0)+t(P_i(1)-P_i(0))+t(1-t)Q_i,
+\]
+com (Q_i\in\mathbb Q^2) constante em (t) nesta primeira busca e (Q_i=0) nos extremos marcados. A forma garante algebricamente a preservação exata dos estados inicial e final e dos extremos; a busca não abrange ainda polinômios gerais (Q_i(t)).
+
+Seis controles racionais (nulo, alternado em escalas 1 e 2, linear em escala 1, quadrático em escalas 1 e 2) foram testados. A run 7 da busca original (`53271567784`, commit `72bd7cd6`) concluiu com sucesso de execução, mas antecede a implementação do classificador de incidência; repetiu zero aprovados pelo teste conservador. A run 6 (`53271558612`) isolou uma raiz simples do primeiro determinante que falha em cada candidato, para AB, segmentos 1/0:
+- nulo: [22471/26406, 7418/8717];
+- alternado 1: [18701/21901, 4085/4784];
+- alternado 2: [604/705, 156741/182951];
+- linear 1: [82902/97313, 82367/96685];
+- quadrático 1: [4137/4825, 19765/23052];
+- quadrático 2: [8447/9785, 13870/16067].
+
+Um único determinante nulo apenas alinha um extremo com a reta suporte do outro segmento; não certifica interseção dos segmentos. Por isso, zero candidatos aprovados pelo teste conservador não significa que todos tenham contatos proibidos.
+
+**Classificador exato de incidência:** foi implementada uma rotina que, na raiz algébrica isolada, avalia exatamente os sinais dos quatro determinantes por gcd/Sturm e testa parâmetros de projeção dos extremos nos segmentos. A nova CI de diagnóstico foi disparada após os commits `60cfda9f`, `9dd163cf` e `df809470`; na última consulta, a execução `53271957198` estava em andamento. Até o resultado dessa CI, a classificação geométrica das seis raízes permanece pendente. A rotina é nova e também precisa de auditoria independente antes de qualquer candidato ser declarado certificado.
+
+- **Demonstrado:** preservação dos extremos e dos estados finais pela fatoração (t(1-t)); racionalidade dos parâmetros.
+- **Verificado computacionalmente:** seis candidatos testados; raízes simples isoladas para o primeiro determinante que falha; execuções CI anteriores bem-sucedidas como execução do teste.
+- **Pendente de confirmação:** classificação endpoint-on-segment/interseção própria das raízes após o novo classificador.
+- **Em aberto:** existência de candidato que simultaneamente elimine contatos degenerados, mantenha exatamente um cruzamento projetado endpoint-inclusive por par, preserve a ordem sobre/baixo, evite auto-interseções/degenerações e admita isotopia ambiente relativa aos extremos.
+- **Não concluído:** inexistência de filme alternativo, minimalidade dos 11 contatos e homologação AH.854.
+
+AH.854 permanece **NÃO HOMOLOGADA**. A colagem geométrica original C15 e (\mathrm{Wh}(C15)) permanecem **EM ABERTO**. Resultados dos modelos auxiliares não identificam a colagem original.

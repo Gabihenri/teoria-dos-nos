@@ -72,28 +72,45 @@ Move I replaces a simple arc by an arc with one curl, or removes that curl. The 
 
 \begin{figure}[htbp]
 \centering
-\begin{tikzpicture}[scale=.9,line cap=round,line join=round]
-% One immersed arc: the horizontal visit is under; the curved visit is over.
-\draw[under strand,very thick] (-2,0)--(-.18,0);
-\draw[under strand,very thick] (.18,0)--(2,0);
-\draw[link strand,very thick] (-2,-1.15) .. controls (-.9,-1.15) and (-.65,.65) .. (0,0) .. controls (.55,-.45) and (.9,1.15) .. (2,1.15);
-\draw[move arrow] (2.2,-.55)--(2.75,-.55);
+\begin{tikzpicture}[scale=.78,line cap=round,line join=round]
+\node[font=\small\bfseries] at (-3.1,1.55) {Before};
+\node[font=\small\bfseries] at (3.1,1.55) {After};
+\draw[link strand,very thick] (-4,0)--(-2.2,0);
+\draw[link strand,very thick] (2.2,0)--(4,0);
+\draw[move arrow] (-1.55,0.15)--(1.55,0.15);
+% A single parametrized arc: the path visits the crossing twice.
+\draw[link strand,very thick] (-2.2,0)--(0,0)
+  .. controls (.45,-.95) and (1.65,-.95) .. (1.65,0)
+  .. controls (1.65,.95) and (.45,.95) .. (0,0)
+  .. controls (.55,.55) and (1.2,.55) .. (2.2,.55);
+% Explicit white gap on the first (underpassing) visit; second visit is redrawn continuously.
+\draw[white,line width=8pt] (-.22,0)--(.22,0);
+\draw[link strand,very thick] (0,0) .. controls (.55,.55) and (1.2,.55) .. (2.2,.55);
+\node[font=\scriptsize] at (0,-1.25) {$\varepsilon=+1$};
 \end{tikzpicture}
-\bicaption{TN-V-006: Reidemeister I. O ramo horizontal é o subpassante, interrompido por uma lacuna no cruzamento; o ramo oblíquo contínuo é o sobrepassante. Os dois ramos pertencem ao mesmo arco imerso.}{TN-V-006: Reidemeister I. The horizontal branch is the underpass and is interrupted by a gap at the crossing; the continuous oblique branch is the overpass. Both branches belong to the same immersed arc.}
-\alttext{Type-I self-crossing of one immersed arc. The horizontal underpassing branch has a white gap at the crossing; the oblique overpassing branch is continuous. The arrow indicates the local move.}
+\bicaption{TN-V-006: Reidemeister I. Antes, um arco simples; depois, um único arco imerso com um auto-cruzamento transversal. A primeira passagem horizontal é inferior e tem lacuna; a segunda passagem é superior e contínua. Sinal +1.}{TN-V-006: Reidemeister I. Before, a simple arc; after, one immersed arc with a single transverse self-crossing. The first horizontal visit is the underpass and is interrupted by a gap; the second visit is the continuous overpass. Sign +1.}
+\alttext{Before and after a type-I move. The after panel is one continuous immersed arc that visits the crossing twice. The horizontal underpassing visit has a white gap; the returning branch is the continuous overpass. Crossing sign plus one.}
 \label{fig:tn-v-006}
 \end{figure}
 \begin{figure}[htbp]
 \centering
-\begin{tikzpicture}[scale=.9,line cap=round,line join=round]
-% Mirror image of the same one-arc immersed crossing.
-\draw[under strand,very thick] (-2,0)--(-.18,0);
-\draw[under strand,very thick] (.18,0)--(2,0);
-\draw[link strand,very thick] (-2,1.15) .. controls (-.9,1.15) and (-.65,-.65) .. (0,0) .. controls (.55,.45) and (.9,-1.15) .. (2,-1.15);
-\draw[move arrow] (2.2,.55)--(2.75,.55);
+\begin{tikzpicture}[scale=.78,line cap=round,line join=round]
+\node[font=\small\bfseries] at (-3.1,1.55) {Before};
+\node[font=\small\bfseries] at (3.1,1.55) {After};
+\draw[link strand,very thick] (-4,0)--(-2.2,0);
+\draw[link strand,very thick] (2.2,0)--(4,0);
+\draw[move arrow] (-1.55,0.15)--(1.55,0.15);
+% Mirror of the same one-arc construction; loop is reflected vertically.
+\draw[link strand,very thick] (-2.2,0)--(0,0)
+  .. controls (.45,.95) and (1.65,.95) .. (1.65,0)
+  .. controls (1.65,-.95) and (.45,-.95) .. (0,0)
+  .. controls (.55,-.55) and (1.2,-.55) .. (2.2,-.55);
+\draw[white,line width=8pt] (-.22,0)--(.22,0);
+\draw[link strand,very thick] (0,0) .. controls (.55,-.55) and (1.2,-.55) .. (2.2,-.55);
+\node[font=\scriptsize] at (0,1.25) {$\varepsilon=-1$};
 \end{tikzpicture}
-\bicaption{TN-V-009: Reidemeister I espelhado. O ramo horizontal é o subpassante, interrompido por lacuna; o ramo oblíquo contínuo é o sobrepassante. A orientação é a imagem espelhada do TN-V-006.}{TN-V-009: Mirror-image Reidemeister I. The horizontal branch is the underpass, interrupted by a gap; the continuous oblique branch is the overpass. Its orientation is the mirror image of TN-V-006.}
-\alttext{Mirror-image type-I self-crossing of one immersed arc. The horizontal underpassing branch has a white gap; the oblique overpassing branch is continuous. The arrow indicates the local move.}
+\bicaption{TN-V-009: Reidemeister I espelhado. Antes, um arco simples; depois, um único arco imerso com um auto-cruzamento transversal. O ramo horizontal é inferior, com lacuna; o ramo refletido é superior e contínuo. Sinal −1, oposto ao TN-V-006.}{TN-V-009: Mirror-image Reidemeister I. Before, a simple arc; after, one immersed arc with a single transverse self-crossing. The horizontal branch is the underpass with a gap; the reflected branch is the continuous overpass. Sign −1, opposite to TN-V-006.}
+\alttext{Mirror-image type-I move. The after panel is one continuous immersed arc with one transverse self-crossing. The horizontal underpassing visit has a white gap; the reflected returning branch is the continuous overpass. Crossing sign minus one, opposite to TN-V-006.}
 \label{fig:tn-v-009}
 \end{figure}
 \begin{lemma}[Local preservation under Move I]

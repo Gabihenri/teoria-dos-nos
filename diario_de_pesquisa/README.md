@@ -1561,3 +1561,8 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 
 - [Retomada e auditoria de continuidade — estado do HEAD, AH.854/AH.886 e LaTeX](retomada-auditoria-continuidade-latex-ah-2027-01-02.md) — Avanço 087 não localizado como registro explícito; AH.854 e AH.886 não homologadas; prova LaTeX de 28 páginas e diagnóstico de tabela do Capítulo 5.
 - [Auditoria visual dedicada do Capítulo 5 — tabela de invariantes](auditoria-visual-volume-I-capitulo-05-tabela-2027-01-02.md) — estado CORRIGIR por compressão da coluna de invariantes polinomiais.
+
+
+## AH.7.886 — reconciliação do predicado de contato (02/01/2027)
+
+- [AH.7.886 — reconciliação do predicado de contato em vértices](etapa-583cz3ah7-886-reconciliacao-predicado-contato-vertices-2027-01-02.md) — auditoria identificou falsos positivos do predicado legado por produto escalar; censo coordenado exato deduplica quatro classes geométricas (AB=0, AC=2, BC=2). As asserções de referência foram corrigidas sem relaxar os testes; aguarda nova CI e auditoria do resultado. AH.854 permanece não homologada.

@@ -33,7 +33,7 @@ Classificações:
 | ID | Cap. | Tipo | Código / arquivo-fonte | Exportação | Referência | Resultado |
 |---|---:|---|---|---|---|---|
 | ch04-fig-01-chapter-map | 4 | Esquema conceitual TikZ | latex/volume-I/chapters/ch04-reidemeister-moves.tex, fig:chapter-map | Vetor no PDF | Figura 4.1 | APROVADO VISUALMENTE na prova 53227944809 |
-| ch04-fig-02-crossing | 4 | Diagrama TikZ | latex/volume-I/chapters/ch04-reidemeister-moves.tex, fig:generic-crossing | Vetor no PDF | Figura 4.2 | CORRIGIR — referência textual antiga corrigida no commit 586d867; recompilação pendente |
+| ch04-fig-02-crossing | 4 | Diagrama TikZ | latex/volume-I/chapters/ch04-reidemeister-moves.tex, fig:generic-crossing | Vetor no PDF | Figura 4.2 | APROVADO VISUALMENTE na prova 53228262574; referência corrigida e conferida |
 | ch04-tab-01-moves | 4 | Tabela comparativa | latex/volume-I/chapters/ch04-reidemeister-moves.tex, tab:move-comparison | Texto/vetor no PDF | Tabela 4.1 | APROVADO VISUALMENTE na prova 53227944809 |
 | ch04-box-01-regular-diagram | 4 | Caixa conceitual | latex/volume-I/chapters/ch04-reidemeister-moves.tex + preamble.tex | Texto/vetor no PDF | Conceito local | APROVADO VISUALMENTE na prova 53227944809 |
 | ch04-box-02-type-I | 4 | Caixa de lema | preamble.tex + lem:type-I | Texto/vetor no PDF | Lema 4.1 | APROVADO VISUALMENTE na prova 53227944809; quebra de página corrigida |
@@ -48,7 +48,7 @@ Classificações:
 | ID | Matemática / semântica | Legibilidade e contraste | Vetor / resolução | Legenda e alt text | Numeração / referência | Resultado |
 |---|---|---|---|---|---|---|
 | ch04-fig-01-chapter-map | Fluxo diagram data → local moves → spatial balls → global theorem coerente com o texto | Caixas, setas e rótulos legíveis | TikZ vetorial | Legenda PT/EN; alt text PT/EN no registro | Figura 4.1; referência cruzada renderizada corretamente | APROVADO VISUALMENTE |
-| ch04-fig-02-crossing | Convenção sobre/baixo coerente; halo interrompe ramo inferior | Azul/teal e rótulos over/under distinguíveis | TikZ vetorial | Legenda PT/EN; alt text PT/EN no registro | Figura 4.2; fonte corrigida para remover referência antiga à Figura 4.1; revalidar na próxima prova | CORRIGIR / RECOMPILAÇÃO |
+| ch04-fig-02-crossing | Convenção sobre/baixo coerente; halo interrompe ramo inferior | Azul/teal e rótulos over/under distinguíveis | TikZ vetorial | Legenda PT/EN; alt text PT/EN no registro | Figura 4.2; fonte corrigida para remover referência antiga à Figura 4.1; revalidar na próxima prova | APROVADO VISUALMENTE |
 | ch04-tab-01-moves | Eventos genéricos e variações +1/−1, +2/−2 e 0 coerentes | Colunas, linhas e sombreamento alternado legíveis | Texto/vetor | Legenda PT/EN; alt text PT/EN no registro | Tabela 4.1; chamada textual presente | APROVADO VISUALMENTE |
 | ch04-box-01-regular-diagram | Definição consistente com a descrição de diagrama regular | Caixa e corpo legíveis | Texto/vetor | Cabeçalho bilíngue; alt text no registro | Sem numeração, conforme caixa conceitual | APROVADO VISUALMENTE |
 | ch04-box-02-type-I | Enunciado e prova coerentes com a realização local descrita | Moldura, título e prova legíveis; lema permanece inteiro na página | Texto/vetor | Título e texto em inglês na edição de trabalho; alt text PT/EN no registro | Lema 4.1 | APROVADO VISUALMENTE |
@@ -77,7 +77,7 @@ Classificações:
 
 ## 7. Decisão desta auditoria
 
-**Estado geral: APROVAÇÃO VISUAL PARCIAL — 7/8 objetos aprovados na prova 53227944809; figura de cruzamento aguarda recompilação da referência corrigida.** O padrão visual pode ser considerado validado para a amostra tipográfica e de composição do Capítulo 4, mas a liberação editorial do capítulo permanece condicionada à nova prova, à revisão textual/matemática e à verificação direta da página pública. Nenhuma aprovação decorre apenas de CI verde.
+**Estado geral: APROVADO VISUALMENTE — 8/8 objetos conferidos nas provas 53227944809 e 53228262574.** O padrão visual pode ser considerado validado para a amostra tipográfica e de composição do Capítulo 4, mas a liberação editorial do capítulo permanece condicionada à nova prova, à revisão textual/matemática e à verificação direta da página pública. Nenhuma aprovação decorre apenas de CI verde.
 
 
 
@@ -93,3 +93,8 @@ Correção aplicada no preâmbulo: `needspace` e `etoolbox`, com `\\BeforeBeginE
 A CI 53227944809 (commit ba86dfa) concluiu todas as etapas e gerou o artefato volume-I-latex-proof. O PDF de 16 páginas foi extraído e renderizado; foram abertas e inspecionadas as páginas 7 a 13, cobrindo os oito itens inventariados. O mapa, o cruzamento, a tabela, a caixa conceitual, os três lemas e a proposição foram vistos individualmente. O Lema 4.1 agora permanece integral em uma página, com moldura e prova em composição legível. A Figura 4.1 e a Figura 4.2, bem como a Tabela 4.1, têm referências cruzadas renderizadas corretamente. A tabela cabe na página e mantém legibilidade. pdffonts confirma incorporação de todas as fontes. pdfinfo confirma 16 páginas, 6.5 × 9.5 in e Tagged: no.
 
 Durante a leitura do texto extraído, foi detectada uma referência residual à “original working Figure 4.1” no parágrafo sobre o Movimento II, embora a ilustração de cruzamento atual seja a Figura 4.2. A fonte foi corrigida no commit 586d867 para apontar a Figura 4.2 e explicar que o SVG antigo não é usado. A recompilação desse commit é a CI 53228262574, ainda em andamento no momento deste registro; portanto, a Figura 4.2 continua CORRIGIR até inspeção do novo PDF. A página pública foi publicada pelo workflow Pages 53228101611 (sucesso), mas a URL pública não pôde ser aberta diretamente pelo navegador nesta sessão; a verificação pública permanece pendente.
+
+
+## 10. Verificação final da referência e aprovação visual — CI 53228262574
+
+A CI 53228262574, baseada no commit 586d867, concluiu com sucesso compilação, smoke test matemático, instalação dos utilitários PDF, validação de fontes e upload do artefato 18435704602. O PDF final mantém 16 páginas, formato 6.5 × 9.5 in e Tagged: no. pdffonts confirma incorporação de todas as fontes. A extração de texto não contém mais “original working Figure 4.1”; o parágrafo agora referencia “Figure 4.2”. A página 9 foi renderizada e aberta: Figura 4.2, legenda PT/EN, halo, ramo superior e rótulos estão legíveis; o Lema 4.1 continua inteiro na mesma página. Resultado: 8/8 objetos visuais inspecionados e aprovados quanto à composição visual nesta prova. Isso não equivale a revisão matemática integral, aprovação da tradução, PDF/UA ou verificação direta da página pública. A URL pública ainda não abriu pelo navegador nesta sessão, apesar de o workflow Pages do commit 586d867 ter concluído com sucesso.

@@ -316,3 +316,7 @@ A correspondência dos contatos e transições permanece em auditoria diagnósti
 ## Correção de dependência — polinômios de orientação PL
 
 A auditoria encontrou e corrigiu a fórmula usada para os determinantes de orientação da interpolação antes/depois. A revalidação produziu 12 pontos geométricos distintos (11 interiores e um ponto de fronteira), 22 transições locais; AH.854 ainda não está homologada. A homologação anterior de AH.886 está sob revalidação de dependência. Consulte o [registro da correção matemática](correcao-formula-orientacao-interpolacao-PL.md) e a [tabela completa de contatos e transições](ah854-correspondencia-12-contatos-16-transicoes.md).
+
+## Revalidação espacial do filme PL corrigido
+
+Após corrigir a fórmula de orientação da interpolação PL, os certificados espaciais também foram reexecutados. AH.881 run 2 passou com 6 extremos fixos, 38 trajetórias de vértices, separação vertical uniforme mínima 1 e extensão a isotopia ambiente relativa aos extremos marcados. AH.888 run 4 passou em 222 células abertas e 666 observações, com ordem A sobre B, A sobre C e B sobre C estável. Esses resultados demonstram a isotopia ambiente da tangle levantada no escopo dos verificadores espaciais; não homologam AH.854, cuja asserção original de zero contatos e zero transições permanece não satisfeita. Consulte o [registro da correção PL](correcao-formula-orientacao-interpolacao-PL.md) e a [auditoria AH.854](ah854-correspondencia-12-contatos-16-transicoes.md).

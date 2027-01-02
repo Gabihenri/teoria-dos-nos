@@ -14,14 +14,14 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Compile book proof with pdfLaTeX, BibTeX and MakeIndex
+      - name: Compile book proof with LuaLaTeX, BibTeX and MakeIndex
         uses: xu-cheng/latex-action@v3
         with:
           root_file: latex/volume-I/main.tex
           work_in_root_file_dir: true
-          latexmk_use_xelatex: false
+          latexmk_use_lualatex: true
           latexmk_shell_escape: false
-          args: -pdf -bibtex -interaction=nonstopmode -halt-on-error -file-line-error
+          args: -lualatex -bibtex -interaction=nonstopmode -halt-on-error -file-line-error
       - name: Compile selected English sample (Chapters 1--4 and 38)
         uses: xu-cheng/latex-action@v3
         with:

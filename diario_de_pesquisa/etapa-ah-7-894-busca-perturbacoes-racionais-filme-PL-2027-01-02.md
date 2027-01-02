@@ -142,3 +142,20 @@ A execução concluiu com sucesso e testou 12 candidatos (os seis controles inic
 **Resultado:** 12 testados; 0 aprovados. Nos seis novos candidatos, a primeira falha continua sendo a incidência no par AB, segmentos 1/0, com sinais ((-1,0,-1,-1)), extremo D certificado no interior de AB e multiplicidade um da raiz. Assim, o classificador identifica o mesmo tipo de contato vértice–interior nos seis novos casos.
 
 O resultado estende a rejeição a esses 12 controles determinísticos. Não constitui busca exaustiva sobre todos os vetores racionais, não abrange (Q_i(t)) de grau positivo e não demonstra inexistência de filmes admissíveis. A execução bem-sucedida valida o procedimento implementado dentro do escopo, mas não prova que o classificador detecte todos os tipos de incidência possíveis em toda a família.
+
+
+## 11. Extensão para (Q_i(t)) de graus 1, 2 e 3 — implementação
+
+O gerador foi estendido para perturbações
+[
+P_i(t)=P_i(0)+t(P_i(1)-P_i(0))+t(1-t)Q_i(t),
+]
+onde cada coordenada de (Q_i(t)) é um polinômio racional. Foram implementados 18 controles: graus 1, 2 e 3; perfis independentes por fio/vértice e esparsos; escalas 1 e 3 em cada combinação. Os coeficientes dos extremos são todos zero, mantendo (P_i(0)) e (P_i(1)) exatamente.
+
+A rotina de auditoria conserva contagens de raízes de Sturm exatas em ((0,1)) para determinantes de orientação e usa o classificador de raiz algébrica (gcd/refinamento de isoladores, sinais dos quatro determinantes e parâmetros de incidência) na primeira falha inter-fios. Os polinômios agora podem ter grau superior; a certificação continua exata, não amostral.
+
+Commit da implementação: `d5087108c525d876d01aea38d8596ee2069a7349`. CI de busca disparada: `53273901673`. **Resultados dos 18 controles ainda pendentes**; não se atribui aprovação/reprovação antes do log integral. O verificador tem timeout de 30 minutos, e o custo algébrico pode ser maior que na busca constante.
+
+## 12. Estado das Pages 53273717306 e 53273728241
+
+Ambas concluíram com falha na etapa “Verificar páginas essenciais”. O último comando registrado é `test -s site/certificados/index.html`, sugerindo que o HTML de entrada dos certificados não foi gerado no caminho esperado. A causa ainda precisa ser isolada; as duas execuções não publicaram artefato e, portanto, não há artefato para inspeção. A verificação do site servido permanece a cargo do autor no navegador.

@@ -62,3 +62,20 @@ Até a reexecução:
 - AH.854 permanece **NÃO HOMOLOGADA**.
 
 Não se altera nem se apaga o histórico das CIs anteriores. Seus resultados permanecem registrados com a ressalva de dependência agora identificada. A colagem original C15 e `Wh(C15)` continuam em aberto.
+
+## 6. Reexecução após correção da função-fonte
+
+A função `polynomial_orientation` foi corrigida no commit `46e3ac44`, usando os incrementos dos vetores relativos, conforme a fórmula da seção 1. Nenhuma asserção de aceitação foi removida ou alterada.
+
+A CI original AH.854 foi reexecutada no run `53268655020` e **falhou nas asserções originais**, com os dados agora calculados pela fórmula corrigida:
+- 394 pares de segmentos móveis;
+- 432 raízes algébricas distintas;
+- 1.039 verificações de células adjacentes;
+- 24 incidências de extremo em segmento oposto;
+- zero segmentos degenerados;
+- 22 mudanças de estado por par de segmentos;
+- contagens de cruzamento nos extremos: AB (1\to1), AC (0\to1), BC (1\to1).
+
+A falha ocorre na asserção original `endpoint_contacts==0 and degeneracies==0 and transitions==0`. Ela foi preservada. Esses números mostram que o filme interpolado, sob a fórmula corrigida, ainda contém eventos que exigem classificação; não autorizam homologação. O censo AH.886 está sendo reexecutado com a mesma função corrigida e sua antiga homologação fica suspensa até a nova CI e auditoria do log.
+
+O verificador independente de consistência foi incluído no workflow diagnóstico, que agora também observa alterações no arquivo-fonte de polinômios. A reexecução após a correção está em curso no run `53268714704`; deve confirmar 1.576/1.576 polinômios iguais à expansão direta antes de usar os novos isoladores.

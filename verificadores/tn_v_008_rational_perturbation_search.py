@@ -131,11 +131,15 @@ def sign_at_isolated_root(expr, root_poly, lo, hi):
         return 0
     # Refine the isolator until q has no zero in it; then its sign is constant.
     a,b=lo,hi
-    for _ in range(80):
+    for _ in range(160):
         if q.count_roots(a,b)==0:
             return int(sp.sign(q.eval((a+b)/2)))
-        a=(2*a+b)/3
-        b=(a+2*b)/3
+        mid=(a+b)/2
+        left_roots=p.count_roots(a,mid)
+        if left_roots==1:
+            b=mid
+        else:
+            a=mid
     raise ArithmeticError("could not separate sign at algebraic root")
 
 

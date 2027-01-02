@@ -206,22 +206,18 @@ def sign_at_isolated_root(expr, root_poly, lo, hi):
 
 
 def classify_orientation_root(movie,left,right,i,j,k):
+    """Classify every isolated root by exact segment parameters."""
     A,B=movie[left][i],movie[left][i+1]
     C,D=movie[right][j],movie[right][j+1]
     vals=orient_polys(A,B,C,D)
     root_poly=sp.Poly(vals[k],T,domain=sp.QQ)
     roots=[]
-    for (lo,hi),mult in root_poly.intervals(eps=sp.Rational(1,10**10)):
+    for (lo,hi),mult in root_poly.intervals(eps=sp.Rational(1,10**12)):
         if hi<=0 or lo>=1:
             continue
         signs=tuple(sign_at_isolated_root(v,root_poly.as_expr(),lo,hi) for v in vals)
-        # The zero determinant identifies which endpoint lies on the opposite
-        # supporting line. Test its exact segment parameter using dot products.
         endpoint_tests=[]
-        for endpoint_name,P,Qp,R,S in (
-            ("C",A,B,C,D),("D",A,B,D,C),
-            ("A",C,D,A,B),("B",C,D,B,A)):
-            # endpoint P lies on supporting line QR; parameter along QR
+        for endpoint_name,P,Qp,R in (("C",C,A,B),("D",D,A,B),("A",A,C,D),("B",B,C,D)):
             vx=sp.expand(R[0]-Qp[0]); vy=sp.expand(R[1]-Qp[1])
             wx=sp.expand(P[0]-Qp[0]); wy=sp.expand(P[1]-Qp[1])
             den=sp.expand(vx*vx+vy*vy)
@@ -229,68 +225,74 @@ def classify_orientation_root(movie,left,right,i,j,k):
             sn=sign_at_isolated_root(num,root_poly.as_expr(),lo,hi)
             sd=sign_at_isolated_root(den,root_poly.as_expr(),lo,hi)
             se=sign_at_isolated_root(den-num,root_poly.as_expr(),lo,hi)
-            endpoint_tests.append((endpoint_name,sn,sd,se))
-        endpoint_hits=[]
-        orientation_slot={"C":0,"D":1,"A":2,"B":3}
-        for name,sn,sd,se in endpoint_tests:
-            if signs[orientation_slot[name]]==0 and sn>0 and sd>0 and se>0:
-                endpoint_hits.append(name)
-        if endpoint_hits:
-            classification="endpoint-on-opposite-segment"
-        elif signs[0]*signs[1]<0 and signs[2]*signs[3]<0:
-            classification="proper-interior-crossing"
+            inside=sd>0 and sn>=0 and se>=0
+            strict=sd>0 and sn>0 and se>0
+            endpoint_tests.append({"point":endpoint_name,"num_sign":sn,
+                "den_sign":sd,"den_minus_num_sign":se,
+                "inside_closed_segment":inside,"inside_open_segment":strict})
+        hits=[x["point"] for x in endpoint_tests if x["inside_closed_segment"]]
+        strict_hits=[x["point"] for x in endpoint_tests if x["inside_open_segment"]]
+        if strict_hits:
+            classification="vertex-interior-segment-contact";benign=False
+        elif hits:
+            classification="vertex-endpoint-contact";benign=False
         else:
-            classification="supporting-line-alignment-without-certified-segment-incidence"
+            classification="supporting-line-alignment-outside-segments";benign=True
         roots.append({"interval":[str(lo),str(hi)],"multiplicity":mult,
-                      "four_orientation_signs":signs,
-                      "endpoint_parameter_tests":endpoint_tests,
-                      "classification":classification,
-                      "certified_endpoint_hits":endpoint_hits})
+            "four_orientation_signs":signs,"endpoint_parameters":endpoint_tests,
+            "classification":classification,"certified_contacts":hits,"benign":benign})
     return roots
 
-
 def audit_candidate(movie):
-    report={"orientation_polynomials":0,"root_free":0,"first_failure":None}
-    # Inter-strand all segment pairs: every determinant must stay nonzero.
+    report={"orientation_polynomials":0,"root_free":0,"all_events":[],
+            "failures":[],"first_failure":None}
+    def inspect_pair(kind,left,right,i,j,A,B,C,D):
+        vals=orient_polys(A,B,C,D)
+        for k,p in enumerate(vals):
+            report["orientation_polynomials"]+=1
+            poly=sp.Poly(p,T,domain=sp.QQ)
+            if poly.is_zero:
+                event={"kind":kind,"pair":[left,right],"segments":[i,j],
+                       "determinant":k,"classification":"identically-collinear","benign":False}
+                report["all_events"].append(event);report["failures"].append(event)
+                continue
+            roots=classify_orientation_root(movie,left,right,i,j,k)
+            if not roots: report["root_free"]+=1
+            for root in roots:
+                event={"kind":kind,"pair":[left,right],"segments":[i,j],
+                       "determinant":k,**root}
+                report["all_events"].append(event)
+                if not root["benign"]: report["failures"].append(event)
     for left,right in PAIRS:
-        A,B=movie[left],movie[right]
-        for i in range(len(A)-1):
-            for j in range(len(B)-1):
-                vals=orient_polys(A[i],A[i+1],B[j],B[j+1])
-                for k,p in enumerate(vals):
-                    report["orientation_polynomials"]+=1
-                    if not exact_no_roots(p):
-                        if report["first_failure"] is None:
-                            report["first_failure"]=(f"inter:{left}{right}",i,j,k,
-                                "identically zero" if sp.Poly(p,T).is_zero else
-                                f"{sp.Poly(p,T).count_roots(0,1)} roots in (0,1); {root_diagnostic(p)}; "
-                                f"incidence={classify_orientation_root(movie,left,right,i,j,k)}")
-                    else: report["root_free"]+=1
-    # Self-intersections: nonadjacent segment pairs only.
+        for i in range(len(movie[left])-1):
+            for j in range(len(movie[right])-1):
+                inspect_pair("inter",left,right,i,j,movie[left][i],movie[left][i+1],
+                    movie[right][j],movie[right][j+1])
     for name,P in movie.items():
         for i in range(len(P)-1):
             for j in range(i+2,len(P)-1):
-                vals=orient_polys(P[i],P[i+1],P[j],P[j+1])
-                for k,p in enumerate(vals):
-                    report["orientation_polynomials"]+=1
-                    if not exact_no_roots(p):
-                        if report["first_failure"] is None:
-                            report["first_failure"]=(f"self:{name}",i,j,k,
-                                "identically zero" if sp.Poly(p,T).is_zero else
-                                f"{sp.Poly(p,T).count_roots(0,1)} roots in (0,1)")
-                    else: report["root_free"]+=1
-    # Consecutive edges may not collapse or become collinear/backtracking.
+                inspect_pair("self",name,name,i,j,P[i],P[i+1],P[j],P[j+1])
     for name,P in movie.items():
+        for i in range(len(P)-1):
+            dx=sp.expand(P[i+1][0][0]-P[i][0][0])
+            dy=sp.expand(P[i+1][0][1]-P[i][0][1])
+            length=sp.expand(dx*dx+dy*dy)
+            lp=sp.Poly(length,T,domain=sp.QQ)
+            if lp.is_zero or lp.count_roots(0,1):
+                event={"kind":"edge-collapse","strand":name,"segment":i,
+                       "classification":"segment-degeneration","benign":False}
+                report["all_events"].append(event);report["failures"].append(event)
         for i in range(1,len(P)-1):
-            turn=orient(P[i-1],P[i],P[i+1])
-            report["orientation_polynomials"]+=1
-            if not exact_no_roots(turn) and report["first_failure"] is None:
-                report["first_failure"]=(f"degenerate:{name}",i-1,i,0,
-                    f"turn determinant has a root in (0,1); {root_diagnostic(turn)}")
-            elif exact_no_roots(turn): report["root_free"]+=1
-    report["pass"]=report["first_failure"] is None
+            turn=orient(P[i-1],P[i],P[i+1]);tp=sp.Poly(turn,T,domain=sp.QQ)
+            if tp.is_zero or tp.count_roots(0,1):
+                event={"kind":"consecutive-collinearity","strand":name,"vertex":i,
+                       "classification":"consecutive-edge-degeneration","benign":False}
+                report["all_events"].append(event);report["failures"].append(event)
+    report["first_failure"]=report["failures"][0] if report["failures"] else None
+    report["benign_alignments"]=sum(1 for e in report["all_events"]
+        if e.get("classification")=="supporting-line-alignment-outside-segments")
+    report["pass"]=not report["failures"]
     return report
-
 
 def main():
     states=load_states()
@@ -324,7 +326,9 @@ def main():
         report=audit_candidate(movie)
         print(f"DIRECTED scale={scale} pass={report['pass']} "
               f"polynomials={report['orientation_polynomials']} "
-              f"root_free={report['root_free']} first_failure={report['first_failure']}")
+              f"root_free={report['root_free']} benign={report['benign_alignments']} "
+              f"events={len(report['all_events'])} failures={len(report['failures'])} "
+              f"first_failure={report['first_failure']}")
 
 
 if __name__=="__main__":

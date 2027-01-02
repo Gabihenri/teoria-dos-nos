@@ -84,6 +84,10 @@ Os capítulos são sínteses orientadoras. Não declaram que todos os registros 
 - [32. Torção de Whitehead das autoequivalências de L(21,1)](32-torcao-whitehead-autoequivalencias-lens-c21.md) — calcula a unidade residual do multiplicador 8, certifica seu inverso integral e distingue as duas órbitas de multiplicadores por torção.
 
 
+## Capítulo 33 — Modelo espacial explícito para Reidemeister III
+
+[33. Modelo espacial explícito para o movimento de Reidemeister III](33-modelo-espacial-explicito-reidemeister-III.md) — apresenta isotopia ambiente explícita da forma normal, versão com fronteira marcada e síntese das pontes certificadas AH.881–884 com TN-V-008. Não afirma igualdade ponto a ponto das parametrizações.
+
 ## Atualização editorial — estado técnico até AH.7.674-C15 (01/01/2027)
 
 A síntese do capítulo 30 foi estendida até AH.7.674-C15. O percurso AH.609–638 trata da reconstrução finita de suportes, intervalos, germes, incidências de extremidade e transporte M2–M3; AH.639–659 compara scaffolds, hiperplanos, vértices e incidências, com correção de deduplicação geométrica em AH.658–659; AH.660–670 examina isometrias e transformações afins; AH.671–674 compara grafos bipartidos de incidência e seus perfis locais. Os resultados e as ressalvas completas estão no [capítulo 30, seções 30.176–30.180](30-colagem-integral-fronteira-c15.md) e nos registros individuais do [índice-mestre](../indice-mestre.md).

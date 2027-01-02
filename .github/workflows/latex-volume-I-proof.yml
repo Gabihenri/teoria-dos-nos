@@ -21,7 +21,7 @@ jobs:
           work_in_root_file_dir: true
           latexmk_use_xelatex: false
           latexmk_shell_escape: false
-          args: -pdf -interaction=nonstopmode -halt-on-error -file-line-error
+          args: -pdf -bibtex -interaction=nonstopmode -halt-on-error -file-line-error
       - name: Compile mathematical environment smoke test
         uses: xu-cheng/latex-action@v3
         with:
@@ -95,6 +95,11 @@ jobs:
           path: |
             latex/volume-I/main.pdf
             latex/volume-I/main.log
+            latex/volume-I/main.aux
+            latex/volume-I/main.bbl
+            latex/volume-I/main.blg
+            latex/volume-I/main.fdb_latexmk
+            latex/volume-I/main.fls
             latex/volume-I/math-environments-smoke.pdf
             latex/volume-I/math-environments-smoke.log
             latex/volume-I/ch05-table-smoke.pdf

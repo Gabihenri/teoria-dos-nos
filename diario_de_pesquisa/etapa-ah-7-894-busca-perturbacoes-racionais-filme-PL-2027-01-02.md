@@ -201,3 +201,26 @@ Em todos os 24, a primeira falha classificada ocorre no par AB, segmentos 1/0, d
 A contagem de polinômios de orientação sem raízes em ((0,1)) variou entre 1417 e 1494, de 2284 examinados por candidato. Isso é diagnóstico complementar; não substitui o certificado de incidência e não prova ausência de outros eventos. A primeira falha basta para rejeitar cada candidato quanto à condição de ausência de contatos degenerados.
 
 A busca é uma grade finita e determinística de coeficientes racionais. Não é exaustiva sobre a família de todos os (Q_i(t)), não prova inexistência de filme admissível nem minimalidade. AH.854 permanece não homologada; `Wh(C15)` em aberto.
+
+
+## 16. Análise estrutural da incidência D–AB
+
+Fixe um instante algébrico (alphain(0,1)) em que
+[
+F_D(t)=\operatorname{orient}(A(t),B(t),D(t))=0.
+]
+Ponha (v=B(alpha)-A(alpha)), (w=D(alpha)-A(alpha)), (L=v\cdot v) e (N=w\cdot v). A não degenerescência de AB exige (L>0). Como (F_D(alpha)=0), D está na reta suporte de AB; a incidência no **interior** é equivalente, exatamente, a
+[
+0<N<L,
+]
+ou, em sinais certificados, (N>0) e (L-N>0). O parâmetro baricêntrico é (u=N/L). Logo a condição necessária e suficiente para evitar o contato D–interior de AB em toda raiz de (F_D) em ((0,1)) é:
+[
+orall\alpha\in(0,1),\ F_D(\alpha)=0
+\Longrightarrow
+N(\alpha)\leq0\quad\text{ou}\quad L(\alpha)-N(\alpha)\leq0.
+]
+As igualdades nos limites são contatos com extremidade e continuam degenerações a excluir; portanto, para a condição completa de ausência de contatos, os casos de igualdade também devem ser tratados como falha, salvo se a incidência for a adjacência marcada permitida pelo modelo. Em termos práticos, o classificador deve verificar (L>0) e provar (N<0) ou (N-L>0) em cada raiz isolada, não apenas testar a orientação.
+
+Os outros três determinantes (F_C=\operatorname{orient}(A,B,C)), (G_A=\operatorname{orient}(C,D,A)), (G_B=\operatorname{orient}(C,D,B)) dão o estado lateral. Na raiz observada, os sinais são ((-1,0,-1,-1)): C e ambos A/B estão no mesmo lado das retas pertinentes; não há cruzamento próprio naquele instante. Para um cruzamento próprio de interiores, fora dos eventos, exige-se (F_C F_D<0) e (G_A G_B<0). Assim, não basta mudar o sinal de (F_D): é preciso controlar simultaneamente os quatro sinais e manter (N/L\notin[0,1]) em toda raiz de (F_D), além de verificar os demais pares e a auto-interseção.
+
+**Conclusão estrutural demonstrada:** o evento recorrente é exatamente detectado por (F_D=0), (L>0), (N>0), (L-N>0). Esta é uma condição algébrica exata e necessária/suficiente para a incidência específica D no interior de AB. **Ainda não demonstrado:** que todos os controles admissíveis da família tenham uma raiz com essas desigualdades. As 24 execuções anteriores mostram isso apenas para os 24 controles enumerados. Nenhum controle dirigido foi certificado nesta etapa; não se declara obstrução geral.

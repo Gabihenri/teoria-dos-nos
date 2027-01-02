@@ -27,3 +27,9 @@ CI `53230244035`: **success**. Em cada uma das 109 células abertas, o verificad
 A partição anterior em 109 células dependia da fórmula de orientação incorreta identificada na auditoria AH.854. O verificador AH.888 foi atualizado para usar a função corrigida e agora espera **443 células abertas**, correspondentes aos 221 instantes algébricos globais da partição corrigida. A expectativa de 443 observações por par foi ajustada; os níveis espaciais permanecem (z_A=2,z_B=1,z_C=0).
 
 A CI AH.888 run 2 (`53269226452`) está executando a reconstrução racional dos cruzamentos e a checagem da ordem over/under nas 443 células. A aprovação anterior de 109 células é histórica e não é usada como evidência da partição corrigida. O resultado atual será registrado somente após a CI concluir.
+
+### Ajuste da contagem de células — 02/01/2027
+
+A primeira tentativa de reexecução (run 2, `53269226452`) imprimiu células numeradas de 0 a 221 e falhou apenas porque a expectativa havia sido definida incorretamente como 443. A função `event_cells` gera os intervalos entre raízes globais distintas; com 221 raízes interiores, o número correto de intervalos é **222**, não 443. A contagem 443 reportada por AH.886 corresponde a uma contabilidade de verificações de células adjacentes/eventos, não ao número de intervalos globais retornados por `event_cells`.
+
+O verificador AH.888 foi corrigido para 222 células e 222 observações por par (666 no total). A CI run 3 foi disparada. O run 2 não encontrou falha de cruzamento nem de ordem vertical; terminou na asserção de contagem de células. A nova CI precisa confirmar a execução integral com a expectativa corrigida.

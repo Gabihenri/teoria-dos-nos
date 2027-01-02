@@ -4562,3 +4562,10 @@ A conclusão é restrita a esses 12 controles. A busca não é exaustiva sobre o
 ### AH.7.894 — expansão para (Q_i(t)) de grau 1, 2 e 3
 
 O gerador/verificador foi ampliado para 12 controles de polinômios racionais (Q_i(t)): graus 1, 2 e 3; coeficientes independentes por fio/vértice e perfis esparsos; escalas 1 e 3. A fatoração (t(1-t)) mantém todos os extremos marcados fixos. O verificador aplica contagem exata de raízes de Sturm em todo ((0,1)) e classificador algébrico de incidência na primeira falha inter-fios. A CI da busca é `53273901673`; seus resultados ainda não foram confirmados no diário. Não atribuir aprovação ou rejeição antes da conclusão/log. A busca não é exaustiva; nenhuma conclusão de inexistência/minimalidade. AH.854 não homologada; `Wh(C15)` em aberto.
+
+
+### Resultado da família polinomial AH.7.894 — CI 53273901673
+
+A CI concluiu com sucesso: 12 controles de (Q_i(t)) racionais, graus 1, 2 e 3, perfis independentes/esparsos por fio e vértice, escalas 1 e 3. Resultado: **12 rejeitados, zero aprovados**. Em todos, a primeira falha é no par AB, segmentos 1/0, determinante 1; raiz simples com sinais ((-1,0,-1,-1)), e extremo D no interior de AB. Classificação exata: contato vértice–interior de segmento.
+
+Essa é uma rejeição dos 12 controles determinados, não de toda a família de polinômios racionais. Não há conclusão de inexistência ou minimalidade. AH.854 não homologada; `Wh(C15)` em aberto.

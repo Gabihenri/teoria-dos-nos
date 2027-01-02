@@ -56,6 +56,27 @@ def seg_hit(p,q,r,s):
     if 0<=a<=1 and 0<=b<=1:return "point"
     return "disjoint"
 
+def dot(a,b): return sp.simplify(a[0]*b[0]+a[1]*b[1])
+
+def assert_simple_arc(path,where):
+    """Certify that a polygonal arc has no zero edges or self-intersections."""
+    assert len(path)>=2,(where,"arc has fewer than two vertices")
+    for i,(p,q) in enumerate(zip(path,path[1:])):
+        assert p!=q,(where,"zero-length edge",i)
+        for j in range(i+1,len(path)-1):
+            r,s=path[j],path[j+1]
+            kind=seg_hit(p,q,r,s)
+            if j==i+1:
+                assert q==r,(where,"nonconsecutive endpoint data",i,j)
+                if kind=="collinear":
+                    # Collinear consecutive edges are allowed only when the
+                    # arc continues forward; a reversal creates overlap.
+                    assert dot(sub(q,p),sub(s,r))>0,(where,"backtracking adjacent edges",i,j)
+                else:
+                    assert kind=="point",(where,"adjacent edges do not meet at their vertex",i,j,kind)
+            else:
+                assert kind=="disjoint",(where,"self-intersection",i,j,kind)
+
 def simplify_boundary(poly,records):
     active=list(range(len(poly)))
     changed=True
@@ -143,6 +164,8 @@ def main():
             n=len(S)-1
             assert len(T)-1==n
             assert S[0]==T[0] and S[-1]==T[-1],(panel,name,"endpoint mismatch")
+            assert_simple_arc(S,(panel,name,"source arc"))
+            assert_simple_arc(T,(panel,name,"target arc"))
             # The two arcs must have disjoint interiors and no collinear overlap.
             hits=set();collinear=[]
             for i,(p,q) in enumerate(zip(S,S[1:])):

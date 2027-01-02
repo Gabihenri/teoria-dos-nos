@@ -240,3 +240,37 @@ onde (A_A,B_A) são os extremos do segmento 1 de A na interpolação afim. Como 
 é exata: as raízes de (F_D) são preservadas, enquanto o parâmetro longitudinal muda por (lambda t(1-t)). A intenção é escolher (lambda) para forçar (u\notin(0,1)) em cada raiz e então auditar todas as outras condições.
 
 Foram adicionadas escalas dirigidas (lambda=1,10,100,1000) ao verificador. A execução `53278829091` ainda está em andamento; nenhum desses controles foi certificado. Mesmo que a incidência D–AB seja removida, o candidato só passa se todos os demais determinantes inter-fios, auto-interseções e degenerações também forem excluídos exatamente.
+
+
+## 18. Classificação completa dos controles dirigidos — CI 53280579561 (run 19)
+
+A run 19 concluiu com sucesso e executou a versão atualizada do classificador. Resultados literais do log:
+
+| λ | pass | polynomials | root_free | benign alignments | events | failures | Primeira falha |
+|---:|:---:|---:|---:|---:|---:|---:|---|
+| 1 | false | 2252 | 1486 | 702 | 815 | 113 | A–C, segmentos 0/0, determinante 3; `vertex-interior-segment-contact`, contatos certificados C, D e A |
+| 10 | false | 2252 | 1465 | 744 | 857 | 113 | A–B, segmentos 0/0, determinante 1; `supporting-line-alignment-without-certified-segment-incidence` |
+| 100 | false | 2252 | 1388 | 770 | 1043 | 273 | A–B, segmentos 0/0, determinante 1; `supporting-line-alignment-without-certified-segment-incidence` |
+| 1000 | false | 2252 | 1386 | 768 | 1051 | 283 | A–B, segmentos 0/0, determinante 1; `supporting-line-alignment-without-certified-segment-incidence` |
+
+Para λ=10, 100 e 1000, o primeiro determinante tem duas raízes simples em (0,1). Em λ=10, os sinais são (-1,0,1,-1); em λ=100, a primeira raiz tem (-1,0,1,-1) e a segunda (-1,0,1,1); em λ=1000, a primeira tem (-1,0,1,-1) e a segunda (-1,0,1,1). O classificador não certifica parâmetros de incidência interiores para esses alinhamentos. Portanto, são alinhamentos de retas-suporte, não contatos de segmentos comprovados. Isso não basta para aprovação: a auditoria integral encontra outras falhas classificadas no conjunto de eventos.
+
+Para λ=1, a primeira falha é um contato real de vértice–interior, no par A–C, segmentos 0/0, determinante 3, sinais (1,1,-1,0), com contatos certificados C, D e A. Logo λ=1,10,100,1000 são todos rejeitados pelo verificador, mas os motivos geométricos não são intercambiáveis.
+
+A run 19 também reexecutou os 12 controles legados: todos rejeitados; e 24 controles polinomiais (graus 1–3, independent/sparse, escalas 1,3,7,11): todos rejeitados. Nos 24, a primeira falha continua sendo o contato D no interior de AB (par AB, segmentos 1/0, determinante 1; sinais (-1,0,-1,-1); raiz simples). Nenhum candidato aprovado. Busca finita/determinística, sem conclusão de inexistência ou minimalidade.
+
+## 19. Auditoria visual do PDF build 315 — TN-V-006 a TN-V-009 e capítulos 30, 33 e 34
+
+PDF: artefato da run LaTeX 315, 217 páginas. Páginas físicas indicadas abaixo (paginação impressa entre parênteses quando visível).
+
+| Objeto | Página física | Classificação | Resultado da inspeção |
+|---|---:|---|---|
+| TN-V-006 | — | NÃO INSERIDO | Não aparece como figura no PDF build 315; sem página para classificar. |
+| TN-V-007 | — | NÃO INSERIDO | Não aparece como figura no PDF build 315; sem página para classificar. |
+| TN-V-008 | — | NÃO INSERIDO | O capítulo 33 declara expressamente que a realização SVG TN-V-008 não está inserida como figura pronta para publicação. Sem página para classificar. |
+| TN-V-009 | — | NÃO INSERIDO | Não aparece como figura no PDF build 315; sem página para classificar. |
+| Cap. 30 — composição de abertura e texto/equação | 143 (125) | APROVADO | Hierarquia de título e seção clara; parágrafo de escopo legível; caminho de arquivo quebra em linhas sem ultrapassar margem; equação centralizada. Não há figura/tabela no recorte inspecionado. |
+| Cap. 33 — composição de abertura e modelo/equações | 157 (139)–160 (142) | APROVADO | Títulos, texto e expressões matemáticas legíveis; sem sobreposição ou clipping observado nas páginas inspecionadas. O conteúdo é textual/matemático, não contém figura TN-V-008 inserida. |
+| Cap. 34 — composição de abertura e equações | 161 (143) | APROVADO | Título e subseção legíveis; expressão racional do cruzamento BC está contida e alinhada; sem clipping observado. A inspeção não valida a correção matemática da expressão. |
+
+**Conclusão editorial:** não há elementos TN-V-006–009 no PDF build 315 para aprovação visual; isso é uma lacuna de conteúdo/produção, não uma falha de renderização. Não os classificar como CORRIGIR sem artefato incorporado; antes de submissão, inserir ou substituir por figuras finais com revisão matemática, alt text e direitos documentados. As aprovações dos capítulos 30, 33 e 34 são apenas de composição textual/matemática das páginas inspecionadas, não aprovação de diagramas ausentes.

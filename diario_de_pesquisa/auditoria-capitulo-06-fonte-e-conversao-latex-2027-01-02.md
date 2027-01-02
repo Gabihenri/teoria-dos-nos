@@ -9,3 +9,10 @@ References in source: Alexander 1928, Fox 1953, Jones 1985, Milnor 1954, Landvoy
 Pending: inspect original stage artifacts; confirm orientation/basing for mu_123, braid closure identification, Jones normalization, and multivariable Alexander conventions; independent bibliography/language review; compile and visually inspect PDF.
 
 Status: source located; conversion structure provisionally approved; mathematical and bibliographic review pending; visual audit pending; not editorially released. AH.854 remains unhomologated; C15 and Wh(C15) remain open; PDF/UA and full Volume I review remain pending.
+
+
+## Reauditoria técnica da conversão — 2027-01-02
+
+Na primeira gravação, a conversão continha barras invertidas duplicadas, incompatíveis com comandos LaTeX. A inspeção direta do arquivo detectou o problema antes de qualquer alegação de compilação. O arquivo foi corrigido para comandos LaTeX normais; as cinco referências fundamentais foram acrescentadas ao `references.bib`, e as citações foram ligadas por chaves BibTeX. A tabela comparativa passou a usar `tabularx` com três colunas elásticas para ocupar a largura do texto.
+
+A verificação remota confirmou: `main.tex` inclui `ch06-invariant-limits`; as cinco chaves BibTeX existem; o arquivo agora contém comandos LaTeX com barras simples. Não há execução de CI associada aos commits consultados. Portanto, compilação, inspeção do PDF e auditoria visual permanecem pendentes. A inclusão técnica não representa aprovação matemática integral ou liberação editorial.

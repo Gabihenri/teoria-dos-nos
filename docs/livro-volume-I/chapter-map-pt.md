@@ -38,7 +38,7 @@ Esta matriz audita o estado do material encontrado em docs/pesquisa/ e separa do
 | 32 | Torção de Whitehead das autoequivalências de L(21,1) | Existe: 32-torcao-whitehead-autoequivalencias-lens-c21.md | Completar derivação celular, referências e revisão externa. |
 | 33 | Modelo espacial explícito para Reidemeister III | Existe: 33-modelo-espacial-explicito-reidemeister-III.md | Adaptar ao arco editorial; revisão matemática externa e correspondência com TN-V-008 ainda pendentes. |
 | 34 | Correspondência geométrica do SVG TN-V-008 com Reidemeister III | Existe: 34-correspondencia-svg-modelo-reidemeister-III.md; documentação técnica atualizada em etapas posteriores a AH.879. | AH.885 tem CI corretiva 53221237481 aprovada para refinamento comum exato e construção de seis isotopias PL de arcos (69 triângulos), mas permanece sem homologação matemática final. A extensão ambiental tridimensional e a correspondência integral com a formulação abstrata ainda exigem auditoria independente. |
-| 35 | Quadrados de Milnor e Mayer–Vietoris em K-teoria | Planejado; sem arquivo | Desenvolver o produto fibrado e as sequências exatas relevantes. |
+| 35 | Quadrados de Milnor e Mayer–Vietoris em K-teoria | Criado: 35-quadrados-de-milnor-mayer-vietoris-k-teoria.md; LaTeX de trabalho integrado | Explicar a hipótese de sobrejetividade, a sequência de Milnor em graus baixos e a aplicação a Z[C7], sem inferir índice de Bass ou resolver C15. Revisão matemática e visual pendente. |
 | 36 | Reticulados integrais de unidades e índices | Planejado; sem arquivo | Explicar embeddings, reguladores, saturação e forma de Smith. |
 | 37 | Aplicações de cadeia celulares para espaços lens | Planejado; sem arquivo | Fixar complexos, bases, mapas e convenções de torção. |
 | 38 | Método reprodutível para torção de Reidemeister e Whitehead | Planejado; sem arquivo | Dar procedimento geral, exemplos e verificadores com escopo explícito. |
@@ -58,7 +58,7 @@ A auditoria individual, com pendências críticas e critérios de liberação, e
 - **Capítulos 7–18:** núcleo de exemplos geométricos e algébricos do trevo; requerem consolidação de fontes e remoção de repetições.
 - **Capítulos 19–29:** núcleo avançado de espaços lens, torção e K-teoria; exigem revisão especializada.
 - **Capítulos 30–32:** casos avançados em desenvolvimento; não são prontos para submissão.
-- **Capítulos 33–34:** arquivos técnicos existentes, ainda dependentes de revisão matemática externa, consolidação editorial e correspondência geométrica completa com TN-V-008. **Capítulos 35–43:** planejados, sem arquivos-fonte.
+- **Capítulos 33–34:** arquivos técnicos existentes, ainda dependentes de revisão matemática externa, consolidação editorial e correspondência geométrica completa com TN-V-008. **Capítulos 36–43:** planejados, sem arquivos-fonte. O Capítulo 35 foi criado como síntese de trabalho, com referências Milnor/Quillen e exemplo C7.
 
 ## Questão estrutural que exige decisão
 

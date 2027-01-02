@@ -1555,3 +1555,9 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 
 
 - **AH.7.890:** comparação exata dos predicados de incidência nos mesmos eventos e segmentos; ver diário `etapa-583cz3ah7-890-tn-v-008-comparacao-predicados-incidencia-2027-01-02.md`.
+
+
+## Retomada e auditoria de continuidade — 02/01/2027
+
+- [Retomada e auditoria de continuidade — estado do HEAD, AH.854/AH.886 e LaTeX](retomada-auditoria-continuidade-latex-ah-2027-01-02.md) — Avanço 087 não localizado como registro explícito; AH.854 e AH.886 não homologadas; prova LaTeX de 28 páginas e diagnóstico de tabela do Capítulo 5.
+- [Auditoria visual dedicada do Capítulo 5 — tabela de invariantes](auditoria-visual-volume-I-capitulo-05-tabela-2027-01-02.md) — estado CORRIGIR por compressão da coluna de invariantes polinomiais.

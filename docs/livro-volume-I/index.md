@@ -332,3 +332,6 @@ O artefato inclui também os testes de tabela e de figuras Reidemeister I. A CI 
 
 
 - **Capítulo 11 — triangulação do espessamento ribbon:** conversão LaTeX de trabalho integrada ao mestre. O verificador constrói o quociente dos polígonos e testa V=17, E=42, F=24, 12 arestas de fronteira, b=1, χ=−1 e g=1. A triangulação permanece abstrata; não é embedding PL da superfície do trevo em R³. Ver [auditoria do Capítulo 11](../../diario_de_pesquisa/auditoria-capitulo-11-triangulacao-ribbon-2027-01-02.md). Compilação e inspeção visual pendentes.
+
+
+- **Capítulo 12 — fecho da trança e superfície de Seifert do trevo:** conversão LaTeX de trabalho integrada ao mestre. A palavra \(\sigma_1^3\) tem fecho com uma componente, identificado classicamente como \(T(2,3)\); a suavização produz dois círculos e três bandas, com \(\chi=-1\), \(b=1\), \(g=1\). O verificador confirma a combinatória, não uma malha PL espacial coordenada nem isotopia por amostragem. Ver [auditoria do Capítulo 12](../../diario_de_pesquisa/auditoria-capitulo-12-fecho-tranca-trevo-2027-01-02.md). Compilação e inspeção visual pendentes.

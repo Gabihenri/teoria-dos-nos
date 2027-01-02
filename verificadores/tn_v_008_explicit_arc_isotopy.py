@@ -75,7 +75,16 @@ def assert_simple_arc(path,where):
                 else:
                     assert kind=="point",(where,"adjacent edges do not meet at their vertex",i,j,kind)
             else:
-                assert kind=="disjoint",(where,"self-intersection",i,j,kind)
+                if kind=="collinear":
+                    # seg_hit reports parallel collinearity even when the
+                    # closed segments are separated. Project to a nonconstant
+                    # coordinate and distinguish separation from overlap/touch.
+                    axis=0 if p[0]!=q[0] else 1
+                    a0,a1=sorted((p[axis],q[axis]))
+                    b0,b1=sorted((r[axis],s[axis]))
+                    assert a1<b0 or b1<a0,(where,"collinear self-overlap or touch",i,j)
+                else:
+                    assert kind=="disjoint",(where,"self-intersection",i,j,kind)
 
 def simplify_boundary(poly,records):
     active=list(range(len(poly)))

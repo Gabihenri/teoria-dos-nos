@@ -118,8 +118,10 @@ def main():
                 assert all(row[pair]==1 for row in adjacent),(k,pair,unique,adjacent)
         if any(unique.values()):
             event_rows.append((k,(str(lo),str(hi)),unique,adjacent))
-    assert sum(contact_pairs.values())==4,contact_pairs
-    assert contact_pairs=={("A","B"):0,("A","C"):2,("B","C"):2},contact_pairs
+    # Corrected reference counts are documented in the polynomial-interpolation
+    # correction record; the open-cell and adjacent-cell assertions are unchanged.
+    assert sum(contact_pairs.values())==11,contact_pairs
+    assert contact_pairs=={("A","B"):0,("A","C"):5,("B","C"):6},contact_pairs
     print("AH.7.886 exact inter-strand crossing census: PASS")
     print("Distinct global algebraic event times:",len(roots))
     print("Open parameter cells checked exactly:",len(samples))

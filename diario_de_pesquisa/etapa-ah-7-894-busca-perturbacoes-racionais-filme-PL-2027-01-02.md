@@ -1,0 +1,51 @@
+# AH.7.894 — busca limitada de perturbações racionais do filme PL
+
+**Data:** 02/01/2027  
+**Estado:** implementação integrada; primeira execução CI em andamento.  
+**Escopo:** somente Teoria dos Nós / TN-V-008. AH.854 permanece não homologada; Wh(C15) permanece em aberto.
+
+## 1. Família efetivamente implementada
+
+O gerador usa a família
+[
+P_i(t)=P_i(0)+t(P_i(1)-P_i(0))+t(1-t)Q_i,
+]
+com (Q_iinmathbb Q^2) constante por vértice e (Q_i=(0,0)) nos seis extremos marcados. Logo, (P_i(0)), (P_i(1)) e os seis extremos permanecem exatamente iguais aos dados de AH.7.833/AH.7.834. Esta primeira rodada restringe (Q_i(t)) a vetores constantes racionais; não cobre polinômios gerais (Q_i(t)).
+
+Arquivo: `verificadores/tn_v_008_rational_perturbation_search.py`.
+
+## 2. Certificação exata pretendida
+
+Para cada candidato, o verificador constrói polinômios de orientação com coeficientes racionais e usa contagem exata de raízes de Sturm/SymPy em ((0,1)), sem amostragem temporal. A busca rejeita conservadoramente o candidato se qualquer determinante de orientação relevante tiver raiz no intervalo, inclusive raízes que talvez fossem geometricamente inofensivas.
+
+São examinados:
+- pares de segmentos de fios distintos (todos os pares de fios e segmentos);
+- pares não adjacentes de segmentos do mesmo fio;
+- determinantes de virada de triplas consecutivas, para detectar colinearidade/degeneração local.
+
+Se todos os determinantes permanecerem não nulos, seus sinais são constantes em ((0,1)); com a checagem dos estados iniciais, isso certifica a estabilidade das relações de incidência projetada para a subdivisão testada. A separação vertical constante continua (z_A=2,z_B=1,z_C=0), preservando a ordem over/under onde os cruzamentos projetados persistem.
+
+**Ressalva:** esta primeira versão ainda é uma busca conservadora por não anulação de determinantes; um resultado positivo precisará ser acompanhado por uma contagem endpoint-inclusive independente de exatamente um cruzamento por par e auditoria espacial completa. O script não declara sucesso topológico apenas com ausência de raízes.
+
+## 3. Parâmetros racionais da busca limitada
+
+Seis candidatos determinísticos:
+1. controle nulo (referência);
+2. padrão alternado, escala 1;
+3. padrão alternado, escala 2;
+4. padrão linear, escala 1;
+5. padrão quadrático, escala 1;
+6. padrão quadrático, escala 2.
+
+As coordenadas (Q_i) são geradas por fórmulas racionais explícitas no script, e os extremos recebem vetor nulo. A CI imprime, por candidato, modo, escala, número de polinômios, quantos ficaram livres de raízes e a primeira obstrução (fio/par, segmentos e determinante).
+
+## 4. Execução e classificação epistemológica
+
+Workflow: `.github/workflows/tn-v-008-rational-perturbation-search.yml`. Primeira execução: AH.7.894 run 1, ID `53271054955`, commit `d2b6a6fd5ec2f27fbb54ea0c7c6afee73de6c7bf`. No momento do registro, a instalação de SymPy estava em andamento; nenhum resultado de candidato foi inferido antecipadamente.
+
+- **Demonstrado:** preservação algébrica dos estados inicial/final e dos extremos pela forma (t(1-t)Q_i); coeficientes racionais do gerador.
+- **A verificar computacionalmente:** contagens exatas de raízes e os resultados individuais dos seis candidatos.
+- **Em aberto:** existência de candidato que satisfaça simultaneamente ausência de contatos, um cruzamento endpoint-inclusive por par, ordem over/under, ausência de auto-interseções e isotopia ambiente relativa aos extremos.
+- **Não inferido:** fracasso dos seis candidatos, se ocorrer, não prova inexistência de qualquer filme alternativo nem minimalidade dos 11 contatos.
+
+AH.854 continua **NÃO HOMOLOGADA**. Wh(C15) continua **EM ABERTO**.

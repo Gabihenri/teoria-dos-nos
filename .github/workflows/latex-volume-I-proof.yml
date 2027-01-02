@@ -1,4 +1,5 @@
 name: Build Volume I LaTeX proof
+# Visual audit gate: inspect the generated proof PDF before approving any figure.
 on:
   push:
     branches: [main]

@@ -53,7 +53,7 @@ assert "working english translation" in ch4_en.read_text(encoding="utf-8").lower
 assert "*Knotentheorie*" in ch4_en.read_text(encoding="utf-8"), "Reidemeister title spelling not corrected"
 ch5_en = ROOT / "manuscrito" / "en" / "ch05-unknot-hopf-link-draft.md"
 assert ch5_en.is_file() and ch5_en.stat().st_size > 5000, "missing English working translation of chapter 5"
-assert "working English translation" in ch5_en.read_text(encoding="utf-8").lower(), "Chapter 5 draft must be labelled as unreviewed"
+assert "working english translation" in ch5_en.read_text(encoding="utf-8").lower(), "Chapter 5 draft must be labelled as unreviewed"
 ch4_tex = (ROOT / "latex" / "volume-I" / "chapters" / "ch04-reidemeister-moves.tex").read_text(encoding="utf-8")
 assert ch4_tex.count(r"\bicaption") >= 3 and ch4_tex.count(r"\alttext") >= 3, "Chapter 4 captions and alt text must remain bilingual/registered"
 ch5_tables = (ROOT / "latex" / "volume-I" / "chapters" / "ch05-table-unknot-hopf-unlink.tex").read_text(encoding="utf-8")

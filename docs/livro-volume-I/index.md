@@ -21,7 +21,7 @@
 | Capítulos 35–43 | Planejamento editorial proposto; ainda sem arquivos de capítulo |
 | Proposta em inglês | Rascunho inicial; campos do formulário Springer mapeados, dados do autor pendentes |
 | Matriz de capítulos 1–43 | Criada; estados e lacunas explicitados |
-| Fonte LaTeX do Volume I | Estrutura em latex/volume-I; capítulo 4 convertido integralmente como amostra de trabalho; prova LaTeX de 16 páginas compilada e revalidada (CI 53226753380, CI 53226831835 e CI 53228262574). O último PDF foi inspecionado; fontes incorporadas, BibTeX e índice gerados. PDF/UA ainda pendente. |
+| Fonte LaTeX do Volume I | Capítulos 1–5 possuem arquivos .tex de trabalho; capítulos 1–3 foram convertidos e precisam de revisão matemática/editorial independente; capítulo 4 permanece amostra de trabalho; capítulo 5 contém tabela em contexto e prova RI isolada, mas não está integrado/liberado no main. Capítulos 6–34 ainda requerem conversão/revisão; 35–43 não existem. PDF/UA pendente. |
 | Bibliografia BibTeX | references.bib criado com três referências cujos metadados já foram auditados; expansão condicionada à auditoria das fontes. |
 | Diagramas vetoriais | 4 SVG diretamente relacionados aos fundamentos; 1 figura técnica adicional |
 | Numeração editorial de equações | Padronizada por capítulo no preâmbulo LaTeX; revisão de conteúdo permanece necessária. |
@@ -30,7 +30,7 @@
 | Direitos | Textos, diagramas e tabelas do repositório são declarados CC BY 4.0, salvo indicação contrária; requer análise contratual antes de oferecer direitos exclusivos |
 | Submissão | Não enviada a nenhuma editora |
 
-**Auditoria dos capítulos 1–6:** concluída como diagnóstico editorial. Os capítulos 4 e 5 têm traduções de trabalho em inglês, ainda não liberadas como amostras. Consulte [a auditoria dos capítulos 1–6](audit-capitulos-01-06.md), as [auditorias das traduções dos capítulos 4 e 5](ch04-translation-audit.md) e o [índice dos manuscritos ingleses](../../manuscrito/en/README.md).
+**Auditoria dos capítulos 1–6:** concluída como diagnóstico editorial; conversões LaTeX dos capítulos 1–3 agora existem como arquivos de trabalho, sem aprovação final. Os capítulos 4 e 5 têm traduções de trabalho em inglês, ainda não liberadas como amostras. Consulte [a auditoria dos capítulos 1–6](audit-capitulos-01-06.md), as [auditorias das traduções dos capítulos 4 e 5](ch04-translation-audit.md) e o [índice dos manuscritos ingleses](../../manuscrito/en/README.md).
 
 ## Documentos desta área
 
@@ -242,3 +242,11 @@ A pesquisa mantém explicitamente: AH.854 não homologada; AH.876 refuta o leque
 A política visual passa a ser bloqueante: nenhum diagrama, tabela, caixa, esquema ou imagem entra no manuscrito sem inventário individual, critérios explícitos, conferência visual no PDF e no site, classificação `APROVADO`/`CORRIGIR`/`SUBSTITUIR` e reconferência após correção. A aprovação composicional não substitui revisão matemática independente, nem implica PDF/UA.
 
 A configuração do MathJax foi explicitada em `docs/javascripts/mathjax-config.js` para processar delimitadores inline e display usados no corpus. A verificação do HTML efetivamente servido e do PDF após nova publicação ainda é obrigatória; o acesso HTTP direto à URL pública não foi possível nesta sessão por falha de resolução DNS. Portanto, nenhum resultado de inspeção visual ao vivo é declarado nesta atualização.
+
+## Atualização de estado — 02/01/2027
+
+A auditoria do repositório `main` confirma arquivos LaTeX de trabalho para os capítulos 1–3 em `latex/volume-I/chapters/`. Eles não devem ser descritos como capítulos finais: são traduções/conversões de trabalho e ainda requerem cotejo matemático, bibliográfico e editorial. O capítulo 5 tem tabela comparativa convertida e testada isoladamente e em contexto, além dos diagramas RI aprovados visualmente nos PDFs de produção; isso não libera o capítulo 5 integralmente, pois os demais diagramas/tabelas e a revisão matemática continuam sob gate.
+
+A auditoria do artefato Pages da execução 53240285912 (commit `ef3c488`) confirma que o HTML gerado contém a seção AH.856 e o registro corrigido de AH.841, mas ainda apresenta texto antigo dizendo que a divergência AH.856/AH.841 permanece aberta. Também não contém atualização adequada de AH.891. A seção LaTeX ainda afirma que os capítulos 1–3 aguardam conversão. Portanto, o artefato público estava defasado em relação ao estado do repositório.
+
+A página do capítulo 30 foi localizada no artefato Pages em `livro-volume-I/capitulo-30-sintese-algebrica-rascunho/`. Ela é explicitamente um rascunho de síntese algébrica, não uma prova de identificação da colagem original. A distinção entre cálculo algébrico e ponte topológica deve permanecer explícita. O artefato é evidência do HTML produzido pela CI, não prova de que o URL live foi acessível/inspecionado diretamente.

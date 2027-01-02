@@ -1,0 +1,139 @@
+% Chapter 8 — working conversion from docs/pesquisa/08-nos-toroidais-parametrizacao-superficies-seifert.md
+% Mathematical/editorial status: audited as a working chapter; not approved for submission.
+\chapter{Torus Knots: Parametrization, Braids, and Seifert Surfaces}
+\label{ch:torus-knots-seifert}
+
+\section{Definition and conventions}
+Let $p,q>1$ be coprime integers. We use the convention that $p$
+counts longitudinal turns around the axis of a torus of revolution
+and $q$ counts meridional turns. Fix radii $R>r>0$ and define
+\[
+\begin{aligned}
+x(t)&=(R+r\cos(qt))\cos(pt),\\
+y(t)&=(R+r\cos(qt))\sin(pt),\\
+z(t)&=r\sin(qt),
+\end{aligned}
+\qquad 0\leq t<2\pi.
+\]
+The image lies on the torus
+\[
+(\sqrt{x^2+y^2}-R)^2+z^2=r^2.
+\]
+Since $R+r\cos(qt)>0$, the angular coordinates are well defined.
+The orientation of the torus and of the ambient space is fixed so
+that the associated braid convention below is positive. Handedness
+claims depend on this orientation convention.
+
+If $d=\gcd(p,q)>1$, the corresponding torus curve has $d$ components;
+the one-component knot case is exactly $d=1$. The parametrization
+above traverses the full curve over $[0,2\pi)$; for $d>1$ its
+components may be traversed more than once by this common parameter.
+
+\section{The parametrization is an embedding}
+Suppose two parameters $t_1,t_2$ determine the same point. Positivity
+of the radial coordinate gives
+\[
+p(t_1-t_2)=2\pi m,\qquad
+q(t_1-t_2)=2\pi n
+\]
+for integers $m,n$. Since $\gcd(p,q)=1$, choose integers $a,b$
+with $ap+bq=1$. Then
+\[
+t_1-t_2=2\pi(am+bn)\in2\pi\mathbb Z.
+\]
+Thus the map is injective on $[0,2\pi)$. Its angular velocity on
+the parameter torus is $(p,q)$, which is nonzero, so the map is
+an immersion. A continuous injective map from compact $S^1$ into
+$\mathbb R^3$ is an embedding; hence the parametrization defines
+a smooth torus knot.
+
+\section{Positive braid description}
+With the chosen orientation and positive-generator convention, the
+same torus knot is the closure of
+\[
+\boxed{\beta_{p,q}=(\sigma_1\sigma_2\cdots\sigma_{p-1})^q
+\in B_p.}
+\]
+The closure has $\gcd(p,q)$ components, and therefore one component
+in the present coprime case. Interchanging $p$ and $q$ preserves the
+unoriented torus-knot type, but changes the chosen braid index and
+the braid word. The parameters must not be silently interchanged
+inside a braid presentation.
+
+\section{The Seifert surface and its Euler characteristic}
+Apply the oriented Seifert algorithm to the standard diagram of the
+positive braid closure above. The Seifert resolution produces $p$
+Seifert circles, and each of the $q(p-1)$ letters in the braid word
+contributes one oriented band. The resulting surface has Euler
+characteristic
+\[
+\boxed{\chi=p-q(p-1).}
+\]
+The braid closure is a knot, so the constructed orientable surface
+has one boundary component. Its genus $g_S$ therefore satisfies
+\[
+\chi=1-2g_S,
+\qquad
+\boxed{g_S=\frac{(p-1)(q-1)}2.}
+\]
+This computation establishes the genus of the explicit surface
+constructed by Seifert's algorithm and hence an upper bound for the
+knot genus. The equality with the minimum Seifert genus is the
+classical torus-knot genus theorem
+\citep[Theorem~8.6]{Lickorish1997}; it does not follow from the
+Euler-characteristic calculation alone.
+
+\section{Examples}
+\begin{center}
+\small
+\begin{tabularx}{\textwidth}{@{}c r r r r r@{}}
+\hline
+Knot & $p$ & $q$ & Seifert circles & Bands & $g_S$\\
+\hline
+$T(2,3)$ & 2 & 3 & 2 & 3 & 1\\
+$T(2,5)$ & 2 & 5 & 2 & 5 & 2\\
+$T(3,4)$ & 3 & 4 & 3 & 8 & 3\\
+$T(3,5)$ & 3 & 5 & 3 & 10 & 4\\
+$T(4,5)$ & 4 & 5 & 4 & 15 & 6\\
+\hline
+\end{tabularx}
+\end{center}
+The table records the genus of the constructed Seifert surface.
+For these torus knots the classical theorem identifies this value
+with the minimum genus.
+
+\section{Three-dimensional visualization}
+The companion script
+\texttt{simulacoes/nos\_toroidais\_3d.py} implements the
+parametrization, checks coprimality, and plots the knot on its
+supporting torus together with a planar projection. It also prints
+the circle, band, Euler-characteristic, and constructed-genus counts.
+It does not draw the Seifert surface and does not certify isotopy
+or genus minimality. Its genus plot uses the classical formula as
+a reference, not as an independently verified computational theorem.
+
+\section{Construction workflow}
+\begin{center}
+\small
+\begin{tabularx}{0.92\textwidth}{@{}r X@{}}
+\hline
+Step & Construction\\
+\hline
+1 & Choose coprime $p,q>1$ and fix the torus orientation.\\
+2 & Form the positive braid $(\sigma_1\cdots\sigma_{p-1})^q$.\\
+3 & Take its closure and orient the diagram.\\
+4 & Apply Seifert smoothing to obtain $p$ circles.\\
+5 & Attach $q(p-1)$ oriented bands.\\
+6 & Compute $\chi=p-q(p-1)$ and $g_S=(1-\chi)/2$.\\
+\hline
+\end{tabularx}
+\end{center}
+
+\section{Epistemic status and limitations}
+The embedding proof and the Euler-characteristic count are proved
+in this chapter under the stated conventions. The minimum-genus
+formula is imported as a classical theorem and cited explicitly.
+The script checks input conditions and arithmetic and creates
+visualizations; it is not a proof of minimality, isotopy, or a
+three-dimensional construction of the Seifert surface. No claim
+of originality, priority, or exhaustive classification is made.

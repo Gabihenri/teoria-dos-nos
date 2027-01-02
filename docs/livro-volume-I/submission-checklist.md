@@ -183,7 +183,7 @@ Esta seção substitui qualquer linha anterior que ainda diga que os capítulos 
 | Item de controle | Estado atual | Evidência / decisão |
 |---|---|---|
 | Referências e citações | **Existe / validado tecnicamente** | Build 289 e build 301 não registram referências/citações indefinidas; build 301 processou 19 entradas BibTeX com `warning$ -- 0`. A validação de compilação não resolve as pendências bibliográficas de edições e metadados. |
-| Overfulls | **Parcial / corrigir** | Build 301: cap. 30 = 0,10214 pt; cap. 33 = nenhum overfull registrado; cap. 34 = 3,70724 pt. O overfull de 34 permanece em linhas 6–12, na referência de origem. Os overfulls enormes do build 298 nos capítulos 30 e 33 foram eliminados. |
+| Overfulls | **Parcial / residual mínimo** | Build 304: cap. 30 = 0,10214 pt; caps. 33 e 34 = nenhum overfull. O overfull de 3,70724 pt do cap. 34 foi eliminado pela quebra forçada. |
 | PDF/UA | **Falta** | `pdfinfo` reporta `Tagged: no`. Alt text em registro e emissão em log não produzem estrutura semântica marcada. |
 | Página pública | **Depende de verificação** | Pages 5225 concluiu com sucesso para o commit 84754e0e; a URL pública não foi confirmada por inspeção HTTP direta nesta sessão. Pages posteriores estão em fila/execução. |
 | Título, escopo e capítulos | **Decisão** | Aprovar título/subtítulo, papel do capítulo 2, extensão final e tratamento editorial do capítulo 30; confirmar quais capítulos compõem a submissão inicial. |

@@ -1,0 +1,179 @@
+#!/usr/bin/env python3
+"""AH.7.894: exact bounded search for rational nonlinear PL perturbations.
+
+Candidate family:
+ P_i(t)=P_i(0)+t(P_i(1)-P_i(0))+t(1-t) Q_i,
+ with rational constant Q_i and Q_i=0 at the six marked endpoints.
+The verifier uses exact rational polynomials and Sturm root counts on (0,1).
+It is deliberately conservative: any zero of an orientation determinant
+rejects a candidate, even if that zero might be geometrically harmless.
+"""
+from fractions import Fraction as Q
+from pathlib import Path
+import importlib.util
+import sympy as sp
+
+ROOT=Path(__file__).resolve().parents[1]
+SOURCE=ROOT/"verificadores"/"tn_v_008_semialgebraic_candidate.py"
+spec=importlib.util.spec_from_file_location("candidate",SOURCE)
+base=importlib.util.module_from_spec(spec);spec.loader.exec_module(base)
+transport=base.transport
+T=sp.Symbol("t")
+PAIRS=(("A","B"),("A","C"),("B","C"))
+
+
+def load_states():
+    import xml.etree.ElementTree as ET
+    root=ET.parse(ROOT/"diagramas"/"reidemeister-III.svg").getroot()
+    model=tuple((Q(x),Q(y)) for x,y in transport.MODEL)
+    states={}
+    for panel in ("before","after"):
+        poly=tuple((Q(x),Q(y)) for x,y in transport.POLYGONS[panel])
+        center=tuple(Q(x) for x in transport.CENTERS[panel])
+        states[panel]={name:transport.transport_path(
+            transport.parse_path(root,f"riii-{panel}-{name}"),poly,center,model)
+            for name in transport.LABELS}
+    for name in transport.LABELS:
+        p0,p1=states["before"][name],states["after"][name]
+        knots=base.common_subdivision(p0,p1)
+        states["before"][name]=tuple(base.evaluate(p0,u) for u in knots)
+        states["after"][name]=tuple(base.evaluate(p1,u) for u in knots)
+        assert states["before"][name][0]==states["after"][name][0]
+        assert states["before"][name][-1]==states["after"][name][-1]
+    return states
+
+
+def poly_point(p0,p1,q):
+    return tuple(sp.Poly(sp.Rational(p0[k].numerator,p0[k].denominator)
+        +T*(sp.Rational(p1[k].numerator,p1[k].denominator)-sp.Rational(p0[k].numerator,p0[k].denominator))
+        +T*(1-T)*sp.Rational(q[k].numerator,q[k].denominator),T).as_expr()
+        for k in range(2))
+
+
+def orient(a,b,c):
+    return sp.expand((b[0]-a[0])*(c[1]-a[1])-(b[1]-a[1])*(c[0]-a[0]))
+
+
+def strict_cross(vals):
+    return vals[0]*vals[1]<0 and vals[2]*vals[3]<0
+
+
+def exact_no_roots(expr):
+    p=sp.Poly(expr,T,domain=sp.QQ)
+    if p.is_zero: return False
+    return p.count_roots(0,1)==0
+
+
+def sign_at(expr,t):
+    v=sp.sign(expr.subs(T,t))
+    return int(v)
+
+
+def candidate_vectors(n,scale,mode):
+    # Deterministic rational controls; endpoints are always fixed.
+    out=[]
+    for strand in range(3):
+        row=[]
+        for i in range(n):
+            if i in (0,n-1):
+                row.append((Q(0),Q(0)));continue
+            if mode=="zero":
+                x=y=Q(0)
+            elif mode=="alternating":
+                x=Q(scale*((-1)**(i+strand))*(strand+1),10)
+                y=Q(scale*((-1)**(i+1))*(3-strand),14)
+            elif mode=="linear":
+                x=Q(scale*(i-1)*(strand+1),20)
+                y=Q(scale*(n-i-2)*(strand+1),24)
+            elif mode=="quadratic":
+                x=Q(scale*(i-1)*(n-i-2)*(strand+1),100)
+                y=Q(scale*((-1)**strand)*(i-1)*(n-i-2),120)
+            else: raise ValueError(mode)
+            row.append((x,y))
+        out.append(tuple(row))
+    return tuple(out)
+
+
+def build_movie(states,controls):
+    movie={}
+    for strand,name in enumerate(("A","B","C")):
+        p0,p1=states["before"][name],states["after"][name]
+        assert len(p0)==len(p1)==len(controls[strand])
+        movie[name]=tuple(poly_point(a,b,q) for a,b,q in zip(p0,p1,controls[strand]))
+    return movie
+
+
+def orient_polys(a,b,c,d):
+    return (orient(a,b,c),orient(a,b,d),orient(c,d,a),orient(c,d,b))
+
+
+def audit_candidate(movie):
+    report={"orientation_polynomials":0,"root_free":0,"first_failure":None}
+    # Inter-strand all segment pairs: every determinant must stay nonzero.
+    for left,right in PAIRS:
+        A,B=movie[left],movie[right]
+        for i in range(len(A)-1):
+            for j in range(len(B)-1):
+                vals=orient_polys(A[i],A[i+1],B[j],B[j+1])
+                for k,p in enumerate(vals):
+                    report["orientation_polynomials"]+=1
+                    if not exact_no_roots(p):
+                        if report["first_failure"] is None:
+                            report["first_failure"]=(f"inter:{left}{right}",i,j,k,
+                                "identically zero" if sp.Poly(p,T).is_zero else
+                                f"{sp.Poly(p,T).count_roots(0,1)} roots in (0,1)")
+                    else: report["root_free"]+=1
+    # Self-intersections: nonadjacent segment pairs only.
+    for name,P in movie.items():
+        for i in range(len(P)-1):
+            for j in range(i+2,len(P)-1):
+                vals=orient_polys(P[i],P[i+1],P[j],P[j+1])
+                for k,p in enumerate(vals):
+                    report["orientation_polynomials"]+=1
+                    if not exact_no_roots(p):
+                        if report["first_failure"] is None:
+                            report["first_failure"]=(f"self:{name}",i,j,k,
+                                "identically zero" if sp.Poly(p,T).is_zero else
+                                f"{sp.Poly(p,T).count_roots(0,1)} roots in (0,1)")
+                    else: report["root_free"]+=1
+    # Consecutive edges may not collapse or become collinear/backtracking.
+    for name,P in movie.items():
+        for i in range(1,len(P)-1):
+            turn=orient(P[i-1],P[i],P[i+1])
+            report["orientation_polynomials"]+=1
+            if not exact_no_roots(turn) and report["first_failure"] is None:
+                report["first_failure"]=(f"degenerate:{name}",i-1,i,0,
+                    "turn determinant has a root in (0,1)")
+            elif exact_no_roots(turn): report["root_free"]+=1
+    report["pass"]=report["first_failure"] is None
+    return report
+
+
+def main():
+    states=load_states()
+    n=len(states["before"]["A"])
+    print("Common subdivision vertices per strand:",n)
+    print("Candidate family: affine interpolation + t(1-t)Q_i, Q_i rational constants")
+    configs=[("zero",0),("alternating",1),("alternating",2),
+             ("linear",1),("quadratic",1),("quadratic",2)]
+    passed=[]
+    for mode,scale in configs:
+        controls=candidate_vectors(n,scale,mode)
+        movie=build_movie(states,controls)
+        report=audit_candidate(movie)
+        print(f"CANDIDATE mode={mode} scale={scale} pass={report['pass']} "
+              f"polynomials={report['orientation_polynomials']} "
+              f"root_free={report['root_free']} first_failure={report['first_failure']}")
+        if report["pass"]: passed.append((mode,scale,report))
+    print("CANDIDATES_TESTED:",len(configs))
+    print("CANDIDATES_PASSED:",len(passed))
+    print("Scope: exact Sturm root counts for orientation determinants on (0,1).")
+    print("A pass would certify no inter-strand segment contacts, no nonadjacent")
+    print("self-intersections, and no collinear consecutive triples in this family.")
+    print("The fixed vertical levels preserve over/under order whenever projected")
+    print("crossings persist; a separate endpoint crossing census remains required.")
+    print("A failed bounded search is not an impossibility or minimality proof.")
+
+
+if __name__=="__main__":
+    main()

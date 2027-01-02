@@ -211,11 +211,21 @@ jobs:
           test -d site/bibliografia
           echo '--- certificate source files ---'
           find docs/certificados -maxdepth 2 -type f -print || true
-          test -s docs/certificados.md
           echo '--- rendered certificate files ---'
           find site -maxdepth 3 -iname '*certificado*' -o -path '*/certificados/*' | sort
-          test -s docs/certificados.md
-          test -s site/indice-certificados/index.html
+          python - <<'PY'
+          from pathlib import Path
+          required = [
+              Path('docs/indice-certificados.md'),
+              Path('docs/certificados/index.md'),
+              Path('site/indice-certificados/index.html'),
+              Path('site/certificados/index.html'),
+          ]
+          for path in required:
+              if not path.is_file() or path.stat().st_size == 0:
+                  raise SystemExit(f'REQUIRED CERTIFICATE RESOURCE MISSING OR EMPTY: {path}')
+              print(f'OK {path} ({path.stat().st_size} bytes)')
+          PY
 
       - name: Configurar Pages
         uses: actions/configure-pages@v5

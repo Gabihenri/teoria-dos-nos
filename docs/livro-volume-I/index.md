@@ -22,6 +22,17 @@
 
 **Atualização de pesquisa associada ao Volume I (02/01/2027):** a busca AH.7.894 testou seis perturbações racionais controladas. O classificador exato (CI `53272149134`) identificou, nos seis casos, uma primeira incidência do tipo vértice–interior de segmento no par AB. Nenhum candidato foi certificado. A busca é limitada e não prova inexistência nem minimalidade; AH.854 continua não homologada e `Wh(C15)` em aberto. Ver [seção 30.337](../pesquisa/30-colagem-integral-fronteira-c15.md#30337-ah7894-busca-limitada-de-perturbações-racionais-do-filme-pl-02012027).
 
+
+## Atualização de execução — 02/01/2027, rodada LuaLaTeX e AH.7.894
+
+**Estado corrente desta rodada (não confundir com snapshots históricos acima):**
+- A amostra inglesa dos capítulos 1–4 e do capítulo avançado 38 foi compilada no artefato da run 355 e recebeu auditoria visual dedicada, registrada em `diario_de_pesquisa/auditoria-visual-amostra-en-build355-2027-01-02.md`. A aprovação é estritamente visual; não equivale a aprovação científica/editorial final nem a validação PDF/UA.
+- A migração do documento mestre para LuaLaTeX foi isolada em commit próprio `8b843f498f0a08ad84f808e4d0c3ef9069c64f6c`, após restauração do workflow conhecido do build 355 em `4184249c285e7a8101864c6c32d82286b7a3e7cd`. A compilação e a inspeção estrutural estão pendentes; não registrar ainda Tagged: yes.
+- O teste mínimo Figure/Aside existe, mas a confirmação de `/StructTreeRoot` e `/Alt` no PDF corrigido permanece pendente.
+- AH.7.894: o controle combinado B4 tangencial+normal foi incluído no script, mas o resultado global exato ainda precisa ser lido da run correspondente. O erro de sintaxe que impedia a execução foi corrigido no commit `a0e5be59b9f0dbc6136e990911b62e393c9ffc2e`. A execução disparada pelo push deve imprimir `DIRECTED B4-combined-C6`; sem essa linha, não considerar que o candidato foi selecionado.
+- AH.854 permanece não homologada; `Wh(C15)` permanece em aberto. Nenhum resultado auxiliar de busca limitada implica inexistência ou minimalidade.
+- **NÃO SUBMETER.** Nenhum pacote foi enviado ou submetido.
+
 ## Plano editorial proposto (não é compromisso nem checklist oficial de editora)
 
 1. Primeira tentativa: Springer Nature.

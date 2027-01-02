@@ -175,8 +175,8 @@ jobs:
       - name: Compile minimal PDF/UA tagging smoke test
         uses: xu-cheng/latex-action@v3
         with:
-          working_directory: latex/volume-I
-          root_file: tests/pdfua-minimal-smoke.tex
+          working_directory: latex/volume-I/tests
+          root_file: pdfua-minimal-smoke.tex
           latexmk_use_xelatex: false
           latexmk_shell_escape: false
           args: -pdf -interaction=nonstopmode -halt-on-error -file-line-error

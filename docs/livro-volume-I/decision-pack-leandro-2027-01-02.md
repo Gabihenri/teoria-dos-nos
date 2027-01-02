@@ -296,3 +296,27 @@ A é a direção preferencial para desenvolvimento, não capa final. B permanece
 
 ---
 **Estado científico e editorial:** AH.854 não homologada. A colagem geométrica original C15 e Wh(C15) permanecem em aberto. Nenhuma conclusão de inexistência ou minimalidade. **NÃO SUBMETER.**
+
+
+## 12. Verificação complementar das fontes e publicação do dossiê
+
+Consulta adicional às páginas oficiais em 02/01/2027:
+- O perfil atual de Wolfgang Lück confirma campo de trabalho em Topology e K-Theory e declara expressamente sua aposentadoria e redução de avaliações. A lista institucional de publicações registra “The L²-torsion function and the Thurston norm of 3-manifolds” (2019), “The L²-Alexander torsion of 3-manifolds” (2016), “L²-torsion and 3-manifolds” (1994), “Reidemeister torsion and the K-theory of von Neumann algebras” (1991) e “The involution on the equivariant Whitehead group” (1990). A lista de orientação inclui trabalhos intitulados “Whitehead torsion” (2025), “Whitehead torsion and its applications” (2020), “Surgery on manifolds” (2025) e “The knot-theoretic classification of 3-dimensional lens spaces” (2019). Isso reforça a adequação temática; não elimina a incerteza de disponibilidade.
+- O perfil de Stefan Schwede lista “Global algebraic K-theory” (Journal of Topology, 2022) e confirma sua posição de professor na Universität Bonn. A pertinência é para K-theory e homotopia; não o reclassificar como especialista comprovado em Whitehead torsion de 3-manifolds.
+- A página AMS | MAA Press consultada continua a confirmar formulário de proposta e submission form para livro concluído e remete permissões de conteúdo ao Copyright Clearance Center. Não publica, na página examinada, a minuta contratual ou condições de OA/autoarquivo suficientes para decisão de direitos.
+
+Fontes oficiais atualizadas:
+- https://www.math.uni-bonn.de/people/lueck/index.html
+- https://www.math.uni-bonn.de/people/lueck/publications.html
+- https://www.math.uni-bonn.de/people/lueck/lehre.html
+- https://www.math.uni-bonn.de/people/schwede/index.html
+- https://maa.org/maa-press/
+
+### Confirmação Pages 5549
+- Run: `53318376780`, Pages 5549.
+- Commit/HEAD: `4f436fabf33fd0db042ea6ff9a702ef8554d9439`.
+- Conclusão: success; artefato `github-pages` ID `18473024356`.
+- O artefato foi extraído e a página `livro-volume-I/index.html` inspecionada. Confirmada a presença do link do dossiê, Wolfgang Lück, AMS | MAA Press, build 337, ressalva `NÃO SUBMETER`, status `Tagged: no` e ligação ao SVG `cover-concepts-preliminary.svg`.
+- O artefato corresponde ao HEAD consultado. Essa verificação do artefato não equivale a teste HTTP externo do domínio público.
+
+Nenhum contato foi acionado, nenhum convite foi enviado, nenhuma proposta foi submetida e nenhuma licença/capa foi aprovada para produção.

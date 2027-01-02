@@ -1,3 +1,7 @@
+## Prioridade editorial — padrão visual do Volume I (02/01/2027)
+
+O Capítulo 4 recebeu redesenho TikZ e sistema de caixas/tabela; inventário bilíngue em latex/volume-I/figures/alt-text.md. Auditoria visual dedicada de oito itens: diario_de_pesquisa/auditoria-visual-volume-I-capitulo-04-2027-01-02.md. Nenhum item é aprovado até inspeção visual do PDF e conferência direta do site. Etapa: diario_de_pesquisa/etapa-editorial-livro-volume-I-023-padrao-visual-auditoria-capitulo-04-2027-01-02.md. PDF/UA pendente.
+
 ## AH.7.885 — isotopia PL explícita dos seis arcos (02/01/2027)
 
 **HOMOLOGADA — CI 53226088409.** A auditoria posterior à CI corretiva confirmou a simplicidade dos seis arcos, interseção fonte/alvo somente nos extremos, 69 triângulos e sinais de orientação uniformes em cada triangulação. Quatro homeomorfismos PL de disco são reversores de orientação e dois preservam orientação; todos são homeomorfismos. Com AH.858/AH.882 e alturas disjuntas z(A)=2, z(B)=1, z(C)=0, a composição dá isotopia ambiente do tangle relativa aos seis extremos. Escopo e ressalvas em diario_de_pesquisa/etapa-583cz3ah7-885-tn-v-008-isotopia-pl-arcos-explicita-2027-01-02.md.

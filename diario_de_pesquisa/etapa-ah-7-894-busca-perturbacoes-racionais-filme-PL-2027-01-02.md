@@ -150,11 +150,11 @@ O gerador foi estendido para perturbações
 [
 P_i(t)=P_i(0)+t(P_i(1)-P_i(0))+t(1-t)Q_i(t),
 ]
-onde cada coordenada de (Q_i(t)) é um polinômio racional. Foram implementados 18 controles: graus 1, 2 e 3; perfis independentes por fio/vértice e esparsos; escalas 1 e 3 em cada combinação. Os coeficientes dos extremos são todos zero, mantendo (P_i(0)) e (P_i(1)) exatamente.
+onde cada coordenada de (Q_i(t)) é um polinômio racional. Foram implementados 12 controles: graus 1, 2 e 3; perfis independentes por fio/vértice e esparsos; escalas 1 e 3 em cada combinação. Os coeficientes dos extremos são todos zero, mantendo (P_i(0)) e (P_i(1)) exatamente.
 
 A rotina de auditoria conserva contagens de raízes de Sturm exatas em ((0,1)) para determinantes de orientação e usa o classificador de raiz algébrica (gcd/refinamento de isoladores, sinais dos quatro determinantes e parâmetros de incidência) na primeira falha inter-fios. Os polinômios agora podem ter grau superior; a certificação continua exata, não amostral.
 
-Commit da implementação: `d5087108c525d876d01aea38d8596ee2069a7349`. CI de busca disparada: `53273901673`. **Resultados dos 18 controles ainda pendentes**; não se atribui aprovação/reprovação antes do log integral. O verificador tem timeout de 30 minutos, e o custo algébrico pode ser maior que na busca constante.
+Commit da implementação: `d5087108c525d876d01aea38d8596ee2069a7349`. CI de busca disparada: `53273901673`. **Resultados dos 12 controles ainda pendentes**; não se atribui aprovação/reprovação antes do log integral. O verificador tem timeout de 30 minutos, e o custo algébrico pode ser maior que na busca constante.
 
 ## 12. Estado das Pages 53273717306 e 53273728241
 

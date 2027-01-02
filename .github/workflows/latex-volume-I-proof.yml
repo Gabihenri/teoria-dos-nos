@@ -177,9 +177,10 @@ jobs:
         with:
           working_directory: latex/volume-I
           root_file: tests/pdfua-minimal-smoke.tex
-          latexmk_use_xelatex: false
+          work_in_root_file_dir: true
+          latexmk_use_lualatex: true
           latexmk_shell_escape: false
-          args: -pdf -interaction=nonstopmode -halt-on-error -file-line-error
+          args: -lualatex -interaction=nonstopmode -halt-on-error -file-line-error
       - name: Inspect minimal tagged PDF
         if: always()
         shell: bash

@@ -32,7 +32,7 @@ jobs:
           test -s latex/volume-I/main.pdf
           pdfinfo latex/volume-I/main.pdf
           pdffonts latex/volume-I/main.pdf | tee /tmp/pdffonts.txt
-          awk 'NR > 2 && $1 !~ /^-+$/ && $5 != "yes" { print "UNEMBEDDED FONT:", $0; bad=1 } END { exit bad }' /tmp/pdffonts.txt
+          awk 'NR > 2 && $1 !~ /^-+$/ && $4 != "yes" { print "UNEMBEDDED FONT:", $0; bad=1 } END { exit bad }' /tmp/pdffonts.txt
           test -s latex/volume-I/main.bbl
           test -s latex/volume-I/main.ind
       - name: Upload proof PDF and build logs

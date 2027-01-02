@@ -106,3 +106,21 @@ A run 6 (`53271558612`, commit `fc28840e`) concluiu com sucesso e agora emitiu i
 Todos correspondem ao determinante 1 do par AB, segmentos 1/0, com uma raiz simples em (0,1). Esses intervalos isolam o zero de uma orientação (um extremo de um segmento sobre a reta suporte do outro), mas **não provam por si sós que os dois segmentos se intersectam no interior simultaneamente**. Para classificar contato, ainda é necessário certificar os sinais dos outros três determinantes na mesma raiz e as condições de parâmetro dos dois segmentos. Assim, a causa geométrica continua em aberto; não classificar como contato real apenas com base nesse determinante.
 
 A run 7 (`53271567784`) repete a execução após a correção de saída; permanece em andamento. A run 6 é a primeira confirmação efetiva de intervalos isoladores no log. O critério conservador continua com zero aprovados em seis candidatos, sem conclusão de inexistência.
+
+
+## 9. Classificação exata da primeira incidência — AH.7.894 (CI 53272149134)
+
+A run 7 original (`53271567784`) foi confirmada: conclusão `success`, mas executou a versão anterior ao classificador de incidência. A run de classificação posterior `53272149134` também concluiu com sucesso, executando a versão que exige simultaneamente colinearidade do extremo e parâmetro de projeção estritamente interior ao segmento oposto.
+
+Para os seis candidatos, a primeira raiz do determinante do par AB, segmentos 1/0, tem:
+- sinais dos quatro determinantes ((-1,0,-1,-1));
+- único extremo certificado sobre o segmento oposto: D;
+- parâmetro de D no interior do segmento AB (projeção positiva e diferença até o extremo B positiva; denominador positivo);
+- classificação: `endpoint-on-opposite-segment`;
+- multiplicidade da raiz: 1.
+
+Portanto, a primeira falha comum dos seis candidatos é **um contato degenerado inter-fios do tipo vértice–interior de segmento**, não apenas alinhamento das retas suporte. O mesmo padrão foi obtido nos seis controles (nulo, alternado 1/2, linear 1, quadrático 1/2). Cada candidato é rejeitado já por essa incidência; não foi necessário examinar outras falhas para rejeitar a condição de ausência total de contatos.
+
+Isso permite uma conclusão limitada e segura: os seis candidatos específicos não satisfazem a ausência de contatos degenerados inter-fios. Não prova inexistência de outros (Q_i), não classifica todos os contatos possíveis em cada filme e não prova minimalidade de 11 contatos. A condição completa de um cruzamento endpoint-inclusive por par, preservação over/under em todo o intervalo, ausência global de auto-interseções e isotopia ambiente para qualquer novo candidato ainda exige certificado próprio.
+
+A run `53272149134` é aprovação de execução do verificador, não homologação de candidato. AH.854 permanece **NÃO HOMOLOGADA**; `Wh(C15)` permanece **EM ABERTO**.

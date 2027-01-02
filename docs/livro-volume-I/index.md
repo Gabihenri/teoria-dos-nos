@@ -16,15 +16,15 @@
 
 | Frente | Estado auditado |
 |---|---|
-| Corpus de capítulos | 40 documentos numerados existentes, de 01 a 40, em docs/pesquisa |
+| Corpus de capítulos | 41 documentos numerados existentes, de 01 a 41, em docs/pesquisa |
 | Capítulos 33–34 | Existem como documentos técnicos em docs/pesquisa; requerem adaptação editorial e revisão antes de integrar o manuscrito. |
 | Capítulo 35 | Fonte Markdown e síntese LaTeX criadas; PDF compilado e inspeção visual aprovada. |
 | Capítulo 36 | Fonte Markdown e síntese LaTeX criadas; PDF compilado e inspeção visual aprovada. |
 | Capítulo 37 | Fonte Markdown e síntese LaTeX criadas; PDF compilado e inspeção visual aprovada. |
 | Capítulo 38 | Fonte Markdown e síntese LaTeX criadas; build e inspeção pendentes. |
 | Capítulo 39 | Fonte Markdown e síntese LaTeX de trabalho criadas; build e inspeção pendentes. |
-| Capítulo 40 | Fonte Markdown e síntese LaTeX de trabalho criadas; build e inspeção pendentes. |
-| Capítulos 41–43 | Planejamento editorial proposto; ainda sem arquivos de capítulo |
+| Capítulo 40 | Fonte Markdown e síntese LaTeX de trabalho criadas; build e inspeção pendentes. |\n| Capítulo 41 | Fonte Markdown e síntese LaTeX de trabalho criadas; build e inspeção pendentes. |
+| Capítulos 42–43 | Planejamento editorial proposto; ainda sem arquivos de capítulo |
 | Proposta em inglês | Rascunho inicial; campos do formulário Springer mapeados, dados do autor pendentes |
 | Matriz de capítulos 1–43 | Criada; estados e lacunas explicitados |
 | Fonte LaTeX do Volume I | Capítulos 1–23 possuem arquivos .tex de trabalho integrados ao mestre. Isso não equivale a aprovação matemática, bibliográfica ou visual: capítulos 1–6 têm auditorias próprias com pendências; capítulos 7–22 permanecem conversões de trabalho, sujeitas a auditoria por capítulo e inspeção no PDF integral. Capítulos 23–34 requerem auditoria e revisão; capítulos 35–40 têm sínteses LaTeX de trabalho integradas, ainda sem aprovação integral; 41–43 permanecem planejados. PDF/UA pendente. |
@@ -47,7 +47,7 @@
 - [Capítulo 37 — Aplicações de cadeia celulares para espaços lens](../pesquisa/37-aplicacoes-cadeia-celulares-espacos-lens.md)
 - [Capítulo 38 — Método reprodutível para torção de Reidemeister e Whitehead](../pesquisa/38-metodo-reprodutivel-torcao-reidemeister-whitehead.md)
 - [Capítulo 39 — Caso C15: resultados algébricos e lacuna topológica](../pesquisa/39-caso-c15-resultados-algebricos-lacuna-topologica.md)
-- [Capítulo 40 — Caso C21 e comparação com C15](../pesquisa/40-caso-c21-torcao-whitehead-comparacao-c15.md)
+- [Capítulo 40 — Caso C21 e comparação com C15](../pesquisa/40-caso-c21-torcao-whitehead-comparacao-c15.md)\n- [Capítulo 41 — Órbitas aritméticas e classificação topológica](../pesquisa/41-orbitas-aritmeticas-classificacao-topologica-limites.md)
 - [Auditoria visual do Capítulo 37](../../diario_de_pesquisa/auditoria-visual-capitulo-37-volume-I-2027-01-02.md)
 - [Auditoria visual do Capítulo 36](../../diario_de_pesquisa/auditoria-visual-capitulo-36-volume-I-2027-01-02.md)
 - [Auditoria visual do Capítulo 35](../../diario_de_pesquisa/auditoria-visual-capitulo-35-volume-I-2027-01-02.md)

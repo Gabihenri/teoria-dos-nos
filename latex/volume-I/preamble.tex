@@ -57,8 +57,9 @@
 \tcolorboxenvironment{lemma}{colback=blue!2!white,colframe=blue!35!black,boxrule=0.45pt,arc=1mm,left=1.5mm,right=1.5mm,top=1mm,bottom=1mm}
 \tcolorboxenvironment{proposition}{colback=blue!2!white,colframe=blue!45!black,boxrule=0.55pt,arc=1mm,left=1.5mm,right=1.5mm,top=1mm,bottom=1mm}
 % Keep short framed statements intact instead of leaving a title or fragment at a page foot.
-\BeforeBeginEnvironment{lemma}{\Needspace{6\baselineskip}}
-\BeforeBeginEnvironment{proposition}{\Needspace{7\baselineskip}}
+% Reserve enough vertical room so a short framed statement is not split at a page break.
+\BeforeBeginEnvironment{lemma}{\Needspace{10\baselineskip}}
+\BeforeBeginEnvironment{proposition}{\Needspace{10\baselineskip}}
 \tikzset{link strand/.style={draw=blue!65!black,line width=1.45pt,line cap=round,line join=round},under strand/.style={draw=teal!65!black,line width=1.45pt,line cap=round,line join=round},crossing halo/.style={draw=white,line width=4.8pt,line cap=round,line join=round},move arrow/.style={-{Stealth[length=2.2mm]},draw=black!65,line width=0.8pt},map node/.style={draw=blue!45!black,fill=blue!3,rounded corners=1.2mm,minimum width=26mm,minimum height=8mm,align=center,font=\small,blur shadow={shadow blur steps=4,shadow xshift=0.5mm,shadow yshift=-0.5mm}}}
 \usepackage{caption}
 \usepackage{fancyhdr}

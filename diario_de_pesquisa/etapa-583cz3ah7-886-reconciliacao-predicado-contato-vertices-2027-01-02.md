@@ -32,3 +32,10 @@ Executar a CI do verificador AH.886, conferir as saídas por par e por evento e 
 A CI `53243685938` executou o verificador no commit `5d69fd2d28f2b49561a1476825e2b5004d46ea24` e terminou **success**. O log confirmou: 108 tempos algébricos globais distintos; 217 células abertas verificadas; contagem constante AB=AC=BC=1; quatro pontos de evento deduplicados, distribuídos AB=0, AC=2, BC=2; e preservação de um cruzamento em cada par afetado nas células abertas adjacentes. O próprio log delimita que isto certifica a preservação da contagem de cruzamentos projetados para este PL movie, mas não certifica ordem over/under nem isotopia ambiente.
 
 A auditoria do log detectou ainda uma frase de saída obsoleta que dizia “five” apesar de o total calculado ser quatro. Corrigida no commit `b4dcc5320cdfaa7f632885fa4d4902b77f1c8f62` para imprimir o valor efetivamente calculado. A CI desse último commit deve passar antes de fechar a homologação do censo. Portanto, **AH.886: verificação matemática principal aprovada na CI anterior; homologação final aguardando a CI de consistência da saída**. Não ampliar o resultado para isotopia ambiente.
+
+
+## Fechamento da CI corrigida — 02/01/2027
+
+A execução `53243850860` terminou **success** no verificador atualizado, incluindo a saída dinâmica corrigida. O log final confirma 108 tempos algébricos globais, 217 células abertas, AB=AC=BC=1 em todas as células, quatro pontos de evento deduplicados (AB=0, AC=2, BC=2) e preservação de um cruzamento nos dois intervalos adjacentes de cada evento. A linha final informa corretamente “Each of the 4 distinct vertex-mediated event points”.
+
+**AH.886 homologada no escopo estrito do censo de cruzamentos projetados deste movimento PL.** Permanecem explicitamente fora da conclusão a ordem over/under nos instantes de evento e a prova de isotopia ambiente. Esta homologação não resolve AH.854.

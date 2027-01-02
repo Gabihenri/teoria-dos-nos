@@ -1,3 +1,7 @@
+## AH.7.886 — censo exato dos cruzamentos inter-fios
+
+CI `53229141457` (success). Em 108 instantes algébricos globais e 217 células abertas, a contagem de cruzamentos projetados permanece igual a um por par A–B, A–C e B–C. Cinco contatos em vértices da subdivisão (três A–C e dois B–C) são passagens da mesma interseção, sem criação/desaparecimento. **AH.854 permanece não homologada**, pois a etapa 886 não é um certificado composto de coerência over/under e isotopia ambiente. Verificador: `verificadores/tn_v_008_interstrand_crossing_census.py`; diário: `diario_de_pesquisa/etapa-583cz3ah7-886-tn-v-008-censo-exato-cruzamentos-interfios-2027-01-02.md`.
+
 ## Livro Volume I — estado editorial vigente após auditoria visual (02/01/2027)
 
 **Auditoria visual do Capítulo 4 concluída: 8/8 objetos aprovados quanto à composição.** CI 53227944809 (paginação) e CI 53228262574 (referência da Figura 4.2) passaram; PDF final de 16 páginas, fontes incorporadas. A fonte da página pública foi atualizada em `docs/livro-volume-I/index.md`; o autor confirmou a versão anterior do portal diretamente. A confirmação direta da nova versão, após este deploy, ainda será feita. Permanecem pendentes revisão matemática independente, tradução integral/revisão linguística, PDF/UA e acessibilidade semântica (Tagged: no). AH.854 continua não homologada; identificação original C15 e classe Wh(C15) permanecem em aberto.

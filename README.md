@@ -1,5 +1,8 @@
 
 
+**AH.7.886 (02/01/2027):** CI `53229141457` passou. A contagem de cruzamentos projetados é um por par A–B, A–C e B–C em todas as 217 células abertas do filme PL, com 108 instantes algébricos e cinco passagens por vértices classificadas sem mudança de cruzamento. Isso resolve a ambiguidade dos indicadores por segmento, mas não homologa a AH.854: coerência over/under e isotopia ambiente permanecem gates separados. Ver [AH.7.886](diario_de_pesquisa/etapa-583cz3ah7-886-tn-v-008-censo-exato-cruzamentos-interfios-2027-01-02.md).
+
+
 ## Nova prioridade visual do Volume I — 02/01/2027
 
 O Capítulo 4 recebeu o padrão visual científico e a auditoria final foi concluída: **8/8 objetos aprovados quanto à composição visual** nas CIs 53227944809 e 53228262574. A referência da Figura 4.2 foi corrigida e conferida no PDF final de 16 páginas; o Lema 4.1 não se divide mais entre páginas. A classificação provisória CORRIGIR foi preservada como histórico na auditoria dedicada, mas não representa o estado atual. Permanecem pendentes revisão matemática independente, tradução integral/revisão linguística, PDF/UA e acessibilidade semântica (Tagged: no). AH.854 não homologada; identificação original da colagem C15 e classe em Wh(C15) permanecem em aberto.

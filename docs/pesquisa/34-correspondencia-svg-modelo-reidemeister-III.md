@@ -671,3 +671,8 @@ A AH.884 constrói uma isotopia explícita entre o arco PL de C em cada painel e
 **Precisão:** os arcos intermediários são gráficos contínuos, em geral não PL, porque combinam uma função linear por partes com uma quadrática. Portanto, a AH.884 não deve ser chamada de isotopia PL. Ela explicita somente a passagem representante PL→curva analítica corrigida. A passagem SVG→PL continua a usar o teorema PL de isotopia de arcos de AH.882.
 
 Verificador: `verificadores/tn_v_008_explicit_graph_arc_isotopy.py`; diário: [AH.7.884](../diario_de_pesquisa/etapa-583cz3ah7-884-isotopia-explicita-grafos-corrigidos-2027-01-01.md).
+
+
+## AH.7.886 — preservação da contagem projetada em todo o filme
+
+A CI `53229141457` (success) verifica 108 instantes algébricos globais e 217 células abertas do parâmetro. Em todas as células, cada par A–B, A–C e B–C tem exatamente um cruzamento geométrico próprio. Os cinco contatos de vértice (três A–C e dois B–C) são passagens da mesma interseção pela subdivisão PL: as células imediatamente anterior e posterior mantêm um cruzamento para o par correspondente. Isso resolve a discrepância dos indicadores segmentares da AH.854 no escopo da contagem geométrica projetada, mas não certifica por si só a coerência over/under ou uma isotopia ambiente. **AH.854 permanece não homologada.** Verificador: `verificadores/tn_v_008_interstrand_crossing_census.py`; [diário AH.7.886](../diario_de_pesquisa/etapa-583cz3ah7-886-tn-v-008-censo-exato-cruzamentos-interfios-2027-01-02.md).

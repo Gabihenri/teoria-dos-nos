@@ -338,3 +338,19 @@ A varredura dos fontes dos capítulos 1–40 encontrou uma macro dentro de matem
 - O acesso direto à página pública foi tentado, mas a ferramenta retornou “URL is not accessible via this tool”; não há confirmação direta do site.
 
 `Wh(C15)` e a identificação da colagem geométrica original permanecem em aberto.
+
+### Auditoria do build 273 e status posterior
+
+- Build 273: run `53263860064`, sucesso, commit `9f1d34ca`, artefato `18451996181`. PDF de 216 páginas; `Tagged: no`.
+- O índice gerado contém as entradas das curadorias dos capítulos 23–34: páginas impressas 120–146 (distribuídas nas páginas físicas 133–159 do PDF; índice completo nas páginas físicas 215–216, impressas 197–198). A extração de texto confirma os termos principais dos capítulos 23–34, incluindo subentradas de unidades ciclotômicas, quadrado de Milnor, grupo de Whitehead, órbitas aritméticas, Reidemeister III, correspondência de discos e censo geométrico projetado.
+- Inspeção visual das páginas físicas 215–216: duas colunas na página 215 e continuação em uma coluna na página 216; hierarquia, recuos e números de página legíveis, sem cortes ou sobreposições. A última página é esparsa, mas íntegra.
+- Overfulls: os mesmos quatro residuais do build 257 — 0,31857 pt (cap. 21, linha 14); 0,10214 pt (cap. 30, linhas 179–182); 3,70724 pt (cap. 33, linhas 6–12); 1,30823 pt (cap. 41, linhas 48–59).
+- BibTeX: `references.bib` processado por `abbrvnat.bst`; zero warnings BibTeX. Não foram encontradas referências ou citações indefinidas no `main.log`.
+- Limitação essencial: build 273 é anterior às 35 macros dos capítulos 35–40 e à correção da macro matemática do capítulo 11. O índice nele não valida os capítulos 35–40.
+- A varredura estática posterior nos capítulos 1–40 identificou e corrigiu a macro de genus no display do capítulo 11. O build 273 não inclui essa correção.
+
+### Compilação atual após capítulos 35–40
+
+- Build 281 (`53264130391`), commit `e9e41bfd`, e build 282 (`53264187541`), commit `228a6841`, estavam em execução na última consulta. O 282 é o build que inclui a documentação final no README; ambos incorporam a curadoria 35–40 e a correção no capítulo 11.
+- Pages 5194 (`53264187565`), commit `228a6841`, estava em execução na última consulta. Pages 5193 foi cancelado por concorrência. Nenhum status de publicação final foi confirmado.
+- A tentativa de acesso direto a `https://gabihenri.github.io/teoria-dos-nos/livro-volume-I/` falhou com “URL is not accessible via this tool”. Não declarar site verificado.

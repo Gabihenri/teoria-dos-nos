@@ -533,7 +533,8 @@ def main():
           f"failures={len(combined['failures'])} failures_by_type={combined['failure_counts']}")
     print("DIRECTED B4-combined-C6 first_rejecting_event_json:",
           json.dumps(combined["first_failure"],sort_keys=True,default=str))
-\n    print("DIRECTED CONTROL: normal D-shift against AB; targeted condition F_D(t*) != 0.")
+
+    print("DIRECTED CONTROL: normal D-shift against AB; targeted condition F_D(t*) != 0.")
     controls=directed_normal_D_to_AB(states,1)
     movie=build_movie(states,controls)
     started=perf_counter()

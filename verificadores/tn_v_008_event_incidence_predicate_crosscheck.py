@@ -10,7 +10,8 @@ def load(name,path):
     return mod
 
 group=load("group","verificadores/tn_v_008_global_event_point_grouping.py")
-inc=load("finite_incidence","verificadores/tn_v_008_finite_segment_incidence.py")
+inc=group.inc
+finite=load("finite_incidence","verificadores/tn_v_008_finite_segment_incidence.py")
 audit=group.audit; prev=group.prev; inv=group.inv
 
 def main():
@@ -45,7 +46,7 @@ def main():
             for orient,P,U,V,label,point0,point1,seg0,seg1 in tests:
                 if orient!=0: continue
                 dot_hit=prev.sign_at_root(audit.dot(P,U,V),source,interval)<=0
-                coord_hit=inc.point_on_segment_at_root(point0,point1,seg0,seg1,source,interval)
+                coord_hit=finite.point_on_segment_at_root(point0,point1,seg0,seg1,source,interval)
                 checked+=1
                 dot_true+=int(dot_hit); coordinate_true+=int(coord_hit)
                 print("PREDICATE_CHECK",left+right,i,j,interval,label,

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" role="img" aria-labelledby="title desc">
 <title id="title">Hopf link projection with alternating overpasses</title>
-<desc id="desc">Two oriented circular components are projected as circles centered at (470,270) and (730,270), both of radius 155. Their two intersection points are (600,270 plus or minus the square root of 615), approximately (600,185.5903) and (600,354.4097). At the upper point K1 is over K2; at the lower point K2 is over K1. The short overpassing arcs follow the exact circle geometry. The displayed orientation arrows are clockwise in SVG screen coordinates.</desc>
+<desc id="desc">Two oriented circular components are projected as circles centered at (470,270) and (730,270), both of radius 155. Their two intersection points are (600,270 plus or minus the square root of 7125), approximately (600,185.5903) and (600,354.4097). At the upper point K1 is over K2; at the lower point K2 is over K1. The short overpassing arcs follow the exact circle geometry. The displayed orientation arrows are clockwise in SVG screen coordinates.</desc>
 <defs>
  <marker id="arrK1" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#9a3412"/></marker>
  <marker id="arrK2" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#155e75"/></marker>

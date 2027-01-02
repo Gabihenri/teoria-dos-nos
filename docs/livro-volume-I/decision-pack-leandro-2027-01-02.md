@@ -56,7 +56,7 @@ Leandro Sabino dos Santos
 
 ### 2.1 Direções visuais
 
-Protótipo vetorial editável: [cover-concepts-preliminary.svg](cover-concepts-preliminary.svg). Alt text e descrição estão incorporados no SVG. A imagem gerada na sessão serviu como referência visual; o SVG é o artefato versionado para revisão.
+Protótipo vetorial editável: [cover-approved-light.svg](cover-approved-light.svg). Alt text e descrição estão incorporados no SVG. A imagem gerada na sessão serviu como referência visual; o SVG é o artefato versionado para revisão.
 
 - **Conceito A — marinho/cobre:** fundo azul-marinho, tipografia serifada em marfim, filetes em cobre e enlace estilizado. Direção sóbria e tradicional.
 - **Conceito B — marfim/azul-petróleo:** fundo claro, tipografia azul-marinho, linhas geométricas em teal e enlace sobre superfície toroidal. Direção contemporânea.
@@ -316,7 +316,7 @@ Fontes oficiais atualizadas:
 - Run: `53318376780`, Pages 5549.
 - Commit/HEAD: `4f436fabf33fd0db042ea6ff9a702ef8554d9439`.
 - Conclusão: success; artefato `github-pages` ID `18473024356`.
-- O artefato foi extraído e a página `livro-volume-I/index.html` inspecionada. Confirmada a presença do link do dossiê, Wolfgang Lück, AMS | MAA Press, build 337, ressalva `NÃO SUBMETER`, status `Tagged: no` e ligação ao SVG `cover-concepts-preliminary.svg`.
+- O artefato foi extraído e a página `livro-volume-I/index.html` inspecionada. Confirmada a presença do link do dossiê, Wolfgang Lück, AMS | MAA Press, build 337, ressalva `NÃO SUBMETER`, status `Tagged: no` e ligação ao SVG `cover-approved-light.svg`.
 - O artefato corresponde ao HEAD consultado. Essa verificação do artefato não equivale a teste HTTP externo do domínio público.
 
 Nenhum contato foi acionado, nenhum convite foi enviado, nenhuma proposta foi submetida e nenhuma licença/capa foi aprovada para produção.

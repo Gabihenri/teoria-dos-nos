@@ -1,0 +1,43 @@
+\chapter{The C15 Case: Algebraic Results and the Topological Gap}
+\label{ch:c15-algebraic-results-topological-gap}
+
+\section{Motivation and scope}
+The cyclic group of order fifteen is the first composite case in this sequence. The rational factorization of $t^{15}-1$ does not give an integral direct-product decomposition of $\\mathbb Z[C_{15}]$: congruences between components are essential. Pullback squares and Mayer--Vietoris sequences organize the study of units and algebraic K-groups.
+
+This chapter distinguishes a residual unit in the group ring, its class in $\\operatorname{Wh}(C_{15})$, and the torsion of the original geometric gluing. No identification is made without a topological chain of arguments.
+
+\section{Integral pullbacks and the external boundary}
+Put $R=\\mathbb Z[C_{15}]\\cong\\mathbb Z[t]/(t^{15}-1)$. The cyclotomic factorization does not yield a direct product over the integers. The technical Chapter 30 constructs external and internal pullback squares. The external residual ring includes $C_0\\cong\\mathbb F_3\\times\\mathbb F_{81}$, and the relevant internal gluing uses $D\\cong\\mathbb F_{25}$.
+
+For a Milnor square $P=A\\times_C B$, the Mayer--Vietoris sequence contains
+\\[K_1(P)\\longrightarrow K_1(A)\\oplus K_1(B)\\xrightarrow{\\Delta}K_1(C)\\xrightarrow{\\partial}K_0(P).\\]
+The corrected external image recorded in Chapter 30 is $\\operatorname{im}\\Delta=\\mathbb F_3^\\times\\times\\langle y\\rangle$, of order 80, where $y=1+x$ has order 40 in $\\mathbb F_{81}^\\times$. The residual quotient has order two. The nontrivial coset defines a Milnor patching module and a nonzero class in the image of the boundary map to $K_0(R)$. This projective K0 class is not the Whitehead torsion of the original geometric gluing.
+
+\section{The residual unit and the algebraic Whitehead group}
+For multiplier $a=4$, the technical archive records a residual unit $F_3^{(4)}$ in $R$. AH.7.432 establishes that its class is nontrivial and of infinite order in $\\operatorname{Wh}(C_{15})$. AH.7.446-C15 constructs four integral units with explicit inverses and identifies an integral basis $\\operatorname{Wh}(C_{15})\\cong\\mathbb Z^4$, under the unit descriptions and classical theorems stated there. In this basis,
+\\[[F_3^{(4)}]=(0,2,0,-3),\\qquad [F_3^{(4)}]^{-1}=(0,-2,0,3).\\]
+The record gives $F_3^{(4)}=t^3U_4$ and $U_4=V_2^2V_4^{-3}$; the factor $t^3$ is trivial in the Whitehead quotient.
+
+AH.7.449-C15 computes the action of multipliers $1,4,11,14$. For 4 and 11, the action matrix $M$ satisfies $M^2=I$ and the torsion vector $v=(0,-2,0,3)$ is anti-invariant: $Mv=-v$. AH.7.450-C15 computes $H^1(G,\\operatorname{Wh}(C_{15}))\\cong\\mathbb Z/2$ for the specific action and shows that the documented cocycle is cohomologically trivial. This does not make the individual vector $v$ zero.
+
+\section{Extensions and auxiliary models}
+AH.7.452-C15 constructs abstract representatives for classes in $H^2(G,L)\\cong(\\mathbb Z/2)^4$, with $L=\\operatorname{Wh}(C_{15})$ and the specified action. It has not been shown that these extensions are fundamental groups of manifolds, deck groups, or groups of geometric self-equivalences.
+
+Chapter 30 also studies auxiliary models $M_1,M_2,M_3$. Splitting and D8/S4 witnesses apply only to the models and levels explicitly covered. Enumerations are restricted to declared search windows such as $|U_{ij}|\\leq2$ and do not classify all sections. Sections 30.329--30.335 correct earlier interpretations; the corrected distribution of 1024 sections in $M_2/M_3$, $k=1$, has four classes of multiplicity 256 each, only within the stated finite window.
+
+\section{The unresolved topological identification}
+Section 30.336 explicitly states that the original integral C15 gluing has not been identified with the auxiliary algebraic models. The residual unit, auxiliary extensions, matrix conjugacies, and finite counts cannot be assigned to the original gluing as though they were its cellular map.
+
+A topological resolution requires identifying the cellular complexes of the original gluing; constructing the cellular map and induced fundamental-group homomorphism; fixing bases, orientations, lifts, and conventions; constructing and auditing the mapping cone; and calculating its torsion with a proof identifying it with the algebraic element in $\\operatorname{Wh}(C_{15})$. Until then, the torsion of the original geometric gluing remains open. Nontriviality of $[F_3^{(4)}]$ is an algebraic result about the documented representative, not an automatic solution of the motivating topological problem.
+
+\section{Epistemic status}
+\\begin{description}
+\\item[Algebraically established in cited records.] The corrected external image and its boundary of order two; the residual unit for multiplier four and its nontrivial infinite-order class; the integral basis and coordinates $(0,2,0,-3)$, subject to the unit descriptions and cited theorems; the multiplier action and cocycle identity; and the $H^1$ calculation for the specified action.
+\\item[Computationally checked.] Polynomial identities, integral inverses, determinants, congruences, and cocycle relations reported by the AH verifiers. These certify encoded identities, not the topological identification.
+\\item[Conditional or restricted.] Splitting and section witnesses in auxiliary models and levels actually verified; finite distributions within the stated search windows.
+\\item[Open.] Identification of the original geometric gluing with the auxiliary models; construction of its cellular map and calculation of its torsion; exhaustive classification outside finite windows.
+\\end{description}
+\\textbf{Editorial status: working synthesis; not approved for submission.}
+
+\section*{Provenance and references}
+The technical source is Chapter 30, Sections 30.1--30.336. Relevant records are AH.7.432, AH.7.443--444-C15, AH.7.446-C15, AH.7.447--450-C15, AH.7.452-C15, and AH.7.824--829-C15. Classical references used in the archive include H. Bass, \\emph{Algebraic K-Theory} (1968), Chapter XII, Section 8.3; J. F. Davis and P. Kirk, \\emph{Lecture Notes in Algebraic Topology}; J. Milnor, ``Whitehead Torsion'' (1966); R. Ku\\v{c}era, \\emph{Circular Units in a Cyclotomic Field}; and R. Sharifi, \\emph{Iwasawa Theory}, Theorem 4.3.4. Final bibliographic review of editions, pagination, and hypotheses remains required.

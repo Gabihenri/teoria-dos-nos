@@ -99,7 +99,7 @@ assert "Capítulo 37" in index
 assert "Capítulo 36" in index
 assert "Capítulo 35" in index
 assert "Wh(C15)" in index and "em aberto" in index.lower()
-assert "Não enviada" in index
+assert "NÃO SUBMETER" in index or "Não enviada" in index
 mkdocs = (ROOT / "mkdocs.yml").read_text(encoding="utf-8")
 assert "Livro — Volume I:" in mkdocs and "livro-volume-I/index.md" in mkdocs
 assert "audit-capitulos-01-06.md" in mkdocs and "ch04-translation-audit.md" in mkdocs

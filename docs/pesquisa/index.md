@@ -376,3 +376,8 @@ A CI `53272914561` executou 12 controles racionais determinísticos, incluindo p
 ### AH.7.894 — nova família polinomial em execução
 
 Implementados 12 controles com (Q_i(t)) racionais de graus 1–3, perfis independentes e esparsos por fio/vértice, escalas 1 e 3. Extremos fixos pela fatoração (t(1-t)). A CI `53273901673` está encarregada da certificação exata e classificação da primeira falha; resultados aguardam logs. Nenhuma aprovação/rejeição foi antecipada. Sem prova de inexistência/minimalidade; AH.854 não homologada; `Wh(C15)` em aberto.
+
+
+### AH.7.894 — polinômios racionais de graus 1–3
+
+A CI `53273901673` concluiu: 12 controles testados, 0 aprovados. Graus 1, 2 e 3; perfis independentes e esparsos; escalas 1 e 3. A primeira falha de cada controle é contato vértice–interior no par AB (D no interior de AB), raiz simples. Resultado limitado aos controles testados; não demonstra inexistência nem minimalidade. AH.854 não homologada; `Wh(C15)` em aberto.

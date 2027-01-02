@@ -89,3 +89,10 @@ No page numbers have been invented.
 5. academic English copy-editing.
 
 CI can check file presence and editorial labels only. It cannot certify these mathematical or linguistic requirements.
+
+
+## 7. Reinspeção visual da amostra LaTeX — build 301 (02/01/2027)
+
+A prova integral do build 301 (217 páginas) foi renderizada e inspecionada nas páginas físicas 32–38, correspondentes ao capítulo 4. O mapa do capítulo, o cruzamento genérico, a tabela de comparação, as caixas conceituais, os lemas e a proposição estão legíveis; legendas PT/EN e texto alternativo bilíngue permanecem consistentes. Não foram observados cortes ou colisões nesses objetos. A referência à antiga Figura 4.1 permanece corrigida para Figura 4.2.
+
+**Estado:** APROVADO VISUALMENTE nesta prova para os objetos inspecionados. A revisão matemática independente dos modelos locais, a conferência bibliográfica e o copy-editing continuam pendentes. A prova permanece sem marcação PDF/UA (`Tagged: no`).

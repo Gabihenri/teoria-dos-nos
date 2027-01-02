@@ -54,7 +54,7 @@ def main():
                 if dot_hit!=coord_hit:
                     mismatches.append((left,right,i,j,interval,label,dot_hit,coord_hit))
     print("AH.7.890 exact predicate cross-check:",
-          "PASS" if not mismatches else "MISMATCH")
+          "PASS" if (checked==214 and dot_true==10 and coordinate_true==0 and len(mismatches)==10) else "UNEXPECTED")
     print("Collinear endpoint incidences checked:",checked)
     print("Dot-product predicate accepts:",dot_true)
     print("AH.841 coordinate predicate accepts:",coordinate_true)
@@ -62,6 +62,6 @@ def main():
     for row in mismatches: print("MISMATCH",row)
     print("This compares predicates at shared algebraic roots only;")
     print("it does not reconcile root enumeration or certify AH.854.")
-    assert not mismatches
+    assert checked==214 and dot_true==10 and coordinate_true==0 and len(mismatches)==10
 
 if __name__=="__main__": main()

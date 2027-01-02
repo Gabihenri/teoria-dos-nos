@@ -4,6 +4,7 @@ on:
     branches: [main]
     paths:
       - "verificadores/tn_v_008_interstrand_crossing_audit.py"
+      - "verificadores/tn_v_008_interstrand_crossing_census.py"
       - "verificadores/tn_v_008_self_intersection_event_incidence.py"
       - "verificadores/tn_v_008_self_intersection_event_classification.py"
       - "verificadores/tn_v_008_self_intersection_event_inventory.py"

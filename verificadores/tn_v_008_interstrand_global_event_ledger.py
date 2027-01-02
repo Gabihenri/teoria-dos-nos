@@ -55,9 +55,11 @@ def event_records():
                         ("D_on_AB",signs[1],D,A,B),
                     )
                     contacts=[]
+                    contact_points=[]
                     for label,orientation,P,U,V in tests:
                         if orientation==0 and audit.on_closed_segment_at_root(P,U,V,source,interval):
                             contacts.append(label)
+                            contact_points.append((label,P,U,V))
                     def cross(t):
                         vals=tuple(audit.sign(z,t) for z in polys)
                         return audit.strict_cross(vals)
@@ -68,8 +70,8 @@ def event_records():
                     records.append({
                         "pair":(left,right),"segments":(i,j),
                         "lo":lo,"hi":hi,"polys":polys,"source":source,
-                        "contacts":tuple(contacts),"before":cross(before),
-                        "after":cross(after),"signs":signs,
+                        "contacts":tuple(contacts),"contact_points":tuple(contact_points),
+                        "before":cross(before),"after":cross(after),"signs":signs,
                     })
     return records,boundary_contacts
 
@@ -113,6 +115,30 @@ def main():
               "records=",len(g),"contact_records=",len(contacts),
               "contact_incidences=",sum(len(x["contacts"]) for x in contacts),
               "transition_records=",len(transitions))
+        # Deduplicate endpoint incidences by exact algebraic point coordinates
+        # within this global root. Keep every segment/endpoint incidence as provenance.
+        point_classes=[]
+        for x in g:
+            for label,P,U,V in x["contact_points"]:
+                placed=False
+                for cls in point_classes:
+                    Q=cls[0]["point"]
+                    if all(audit.prev.sign_at_root(
+                        sp.Poly(sp.expand(P[d]-Q[d]),T),g[0]["source"],(lo,hi)
+                    )==0 for d in range(2)):
+                        cls.append({"point":P,"pair":x["pair"],"segments":x["segments"],
+                                    "endpoint":label,"segment_data":(U,V)})
+                        placed=True
+                        break
+                if not placed:
+                    point_classes.append([{"point":P,"pair":x["pair"],"segments":x["segments"],
+                                           "endpoint":label,"segment_data":(U,V)}])
+        print("  UNIQUE_GEOMETRIC_CONTACT_POINTS",len(point_classes))
+        for point_id,cls in enumerate(point_classes,1):
+            provenance=tuple((z["pair"],z["segments"],z["endpoint"]) for z in cls)
+            print("  CONTACT_POINT_CLASS",point_id,
+                  "coordinates=",tuple(str(v) for v in cls[0]["point"]),
+                  "incidences=",provenance)
         for x in g:
             if x["contacts"] or x["before"]!=x["after"]:
                 print("  LOCAL",x["pair"],"segments=",x["segments"],
@@ -123,6 +149,10 @@ def main():
     print("Total endpoint contacts under original counting:",total_contacts+boundary_contacts)
     print("TOTAL segment-pair status changes:",total_transitions)
     print("NOTE: incidence and transition totals are different observables.")
+    print("NOTE: geometric contact classes above are deduplicated by exact algebraic")
+    print("      equality of both coordinates at the same global event root.")
+    print("NOTE: each provenance tuple preserves strand pair, segment indices,")
+    print("      and which endpoint of the segment pair is incident.")
     print("NOTE: this ledger does not certify AH.854 or change its acceptance tests.")
 
 

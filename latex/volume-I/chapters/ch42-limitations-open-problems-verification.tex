@@ -1,0 +1,97 @@
+\chapter{Limitations, Open Problems, and Verification Protocols}
+\label{ch:limitations-open-problems-verification}
+
+\section{Why a book must record its limits}
+A chain of calculations may be internally correct and still fail to answer the topological question that motivated it. An identity in a cyclotomic ring does not identify, without a comparison map, the torsion class of a geometric gluing. A successful computational run verifies only the properties encoded in the verifier, under its stated hypotheses and inputs.
+
+Each claim must therefore state its object, assumptions, proof method, scope, and dependencies.
+
+\section{Levels of evidence}
+We use five categories, which are not interchangeable:
+\begin{enumerate}
+\item \textbf{Proved:} follows from an explicit mathematical proof or a cited theorem whose hypotheses have been checked.
+\item \textbf{Computationally verified:} a finite implementation checked specified identities, cases, or certificates; the conclusion does not exceed the covered domain.
+\item \textbf{Conditional:} depends on an assumption, identification, lemma, or calculation not yet established.
+\item \textbf{Conjectural:} supported by evidence or motivation, but lacking proof.
+\item \textbf{Open:} formulated and not resolved in the present archive.
+\end{enumerate}
+A green CI confirms that a workflow ran; it does not automatically turn a computational assertion into a theorem or a restricted audit into global certification.
+
+\section{Central open problems of Volume I}
+\subsection{The original C15 gluing}
+The torsion of the original geometric C15 gluing remains open. Residual-unit calculations, auxiliary algebraic models, graphs, and spanning trees do not by themselves identify the cellular map of the original gluing. One must construct and document that identification, specify basis and degree conventions, obtain the relevant chain complex, and calculate the resulting class in $\operatorname{Wh}(C_{15})$.
+
+\subsection{AH.854 and event reconciliation}
+AH.854 is not homologated as a complete audit. Records AH.856, AH.847, and AH.889--890 preserve diagnostic discrepancies. Homologated partial verifiers do not eliminate the disagreement between event ledgers or authorize a topological classification of algebraic instants. Reconciliation requires equivalent predicates, complete enumeration, and proof that boundary cases are covered.
+
+\subsection{The restricted scope of AH.886}
+AH.886 is homologated only in the restricted algebraic scope described in the master index: a census of unique crossings at rational representatives of open cells. By itself it does not classify every event at algebraic instants, certify over/under order at those instants, replace ambient extension, or settle AH.854.
+
+\subsection{Whitehead groups and specific torsion}
+For C7, identifying units with the whole Whitehead group requires control of $SK_1$, the Mayer--Vietoris sequence, and relevant integral indices. For C11, an explicit sublattice of cyclotomic units must not be called an integral basis without proving index one. For a particular equivalence of lens spaces, coordinates of $\tau(f)$ require the cellular map, its bases, and a valid integral identification of the target.
+
+\section{Minimum protocol for algebraic results}
+For each identity or class:
+\begin{itemize}
+\item state the ring, module, and sign convention;
+\item specify the basis and prove integrality whenever it is used;
+\item record reductions, pivots, inverses, and basis changes;
+\item distinguish equality in $K_1(R)$, image in $\operatorname{Wh}(\pi)$, and coordinates in an integral basis;
+\item preserve reproducible certificates and scripts;
+\item state exactly which hypotheses the verifier tests.
+\end{itemize}
+A symbolic or numerical equality does not, without an additional argument, prove that selected elements generate the whole group.
+
+\section{Minimum protocol for topological and geometric results}
+For each map:
+\begin{itemize}
+\item define domain, codomain, orientation, and cellular conventions;
+\item specify the map on cells and prove compatibility with differentials;
+\item verify chain identities and the claimed equivalence conditions;
+\item construct the mapping cone or auxiliary complex when needed;
+\item document bases, orderings, and conventions used in the torsion calculation;
+\item prove that the algebraic model corresponds to the original geometric object;
+\item distinguish isotopy, homotopy equivalence, simple-homotopy equivalence, and homeomorphism.
+\end{itemize}
+A sequence of local verifications does not automatically imply a global ambient isotopy; extension and compatibility must be proved.
+
+\section{Computational and CI protocol}
+Each run should record the exact commit, code version and dependencies; inputs, parameters, precision and tolerances; checked properties and preserved invariants; number and nature of examined cases; produced artifacts, logs and hashes; and known limitations and relevant negative tests.
+
+Homologation must match the verifier's explicit scope. Cancelled builds, artifacts from earlier commits, and pages published from different revisions cannot serve as evidence for the current revision.
+
+\section{Editorial and visual audit}
+Before a chapter is considered ready:
+\begin{itemize}
+\item check provenance and primary references;
+\item verify labels, citations, and cross-references;
+\item compile the complete master and record the PDF commit;
+\item inspect rendered pages, including tables, diagrams, equations, and margins;
+\item record visual approval separately from mathematical approval;
+\item verify structural PDF accessibility rather than inferring it from embedded fonts.
+\end{itemize}
+
+\section{Epistemic status table}
+\begin{center}
+\small
+\begin{tabular}{p{0.28\textwidth}p{0.25\textwidth}p{0.37\textwidth}}
+\hline
+\textbf{Question} & \textbf{Recorded status} & \textbf{Next obligation}\\
+\hline
+Original C15 gluing torsion & Open & Identify original cellular map and compute its class\\
+AH.854 & Not homologated & Reconcile event ledgers and audit boundary cases\\
+AH.886 & Homologated in restricted scope & Do not extrapolate beyond open-cell census\\
+Integral basis of $\operatorname{Wh}(C_7)$ & Not established by Bass units alone & Prove identification and integral index\\
+Integral basis of $\operatorname{Wh}(C_{11})$ & Not established & Control sublattice index\\
+Torsion of a specific lens equivalence & Depends on map and bases & Construct cellular map and compute coordinates\\
+PDF/UA for Volume I & Not certified & Structural accessibility audit\\
+\hline
+\end{tabular}
+\end{center}
+
+\section{Conclusion}
+The methodological contribution of this chapter is discipline of scope: each result must be presented with precisely the logical strength it possesses. The archive contains proofs, exact calculations, computational verifications, and ongoing investigations; this synthesis does not conflate them or erase discrepancies.
+
+\textbf{Central caveat.} The torsion of the original geometric C15 gluing remains open. AH.854 remains unhomologated as a complete audit; AH.886 remains homologated only within its restricted scope.
+
+\textbf{Editorial status: working chapter, subject to bibliographic review, compilation, and visual inspection.}

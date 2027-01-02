@@ -53,7 +53,7 @@ def main():
                     inv.orient_poly(q0[j],q1[j],q0[j+1],q1[j+1],p0[i],p1[i]),
                     inv.orient_poly(q0[j],q1[j],q0[j+1],q1[j+1],p0[i+1],p1[i+1]),
                 )
-                entries.append((left,right,i,j,(A,B,C,D),polys))
+                entries.append((left,right,i,j,(A,B,C,D),polys,(p0[i],p1[i],p0[i+1],p1[i+1],q0[j],q1[j],q0[j+1],q1[j+1])))
                 all_polys.extend(polys)
     roots,_=audit.root_groups(all_polys)
     event_roots=0; incidences=0; unique_points=0; roots_with_contact=0
@@ -62,11 +62,10 @@ def main():
         source=group[0][0]; interval=(lo,hi)
         event_roots+=1
         point_records={p:[] for p in PAIRS}
-        for left,right,i,j,(A,B,C,D),polys in entries:
+        for left,right,i,j,(A,B,C,D),polys,raw in entries:
             if not any(contains_root(p,source,interval) for p in polys):
                 continue
             signs=tuple(prev.sign_at_root(p,source,interval) for p in polys)
-            raw=(p0[i],p1[i],p0[i+1],p1[i+1],q0[j],q1[j],q0[j+1],q1[j+1])
             tests=(
                 (signs[2],A,"A_on_CD",raw[0],raw[1],(raw[4],raw[6]),(raw[5],raw[7])),
                 (signs[3],B,"B_on_CD",raw[2],raw[3],(raw[4],raw[6]),(raw[5],raw[7])),

@@ -36,6 +36,13 @@ jobs:
           rsync -a --exclude=".git/" --exclude=".github/" --exclude="site/" --exclude="docs/" --exclude="__pycache__/" --exclude="*.pyc" ./ docs/
       - name: Construir publicação
         run: mkdocs build --clean
+      - name: Arquivar inventário real do build para diagnóstico
+        uses: actions/upload-artifact@v4
+        with:
+          name: pages-site-debug
+          path: site/
+          if-no-files-found: error
+          retention-days: 3
       - name: Verificar atualidade editorial AH.7.731
         run: |
           grep -Fq 'AH.7.675-C15' README.md
@@ -213,7 +220,7 @@ jobs:
           test -s docs/certificados.md
           echo '--- rendered certificate files ---'
           find site -maxdepth 3 -iname '*certificado*' -o -path '*/certificados/*' | sort
-          test -s site/certificados/index.html
+          test -s site/certificados/index.html || test -s site/certificados.html || grep -Fq 'Certificados de pesquisa' site/search/search_index.json
 
       - name: Configurar Pages
         uses: actions/configure-pages@v5

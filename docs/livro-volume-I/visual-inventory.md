@@ -275,3 +275,18 @@ O registro editorial disponível confirma inspeção de títulos selecionados, �
 | Figuras/caixas dos capítulos 30, 33 e 34 | Não há ficha visual individual completa vinculada a páginas do build 311 | CORRIGIR | Conferir diagramas PL, quadros de ressalvas, referências e ausência de clipping/overlap. |
 
 Nenhum item é classificado como SUBSTITUIR porque não foi observado defeito direto no PDF 311 nesta rodada. Nenhum recebe APROVADO porque não houve acesso ao PDF necessário para essa inspeção. A classificação CORRIGIR significa **auditoria visual pendente**, não defeito visual já comprovado.
+
+
+## 8. Inspeção visual realizada no PDF build 315 — páginas físicas 32, 33, 37 e 43
+
+PDF obtido do artefato da execução LaTeX 315 (53282310837), 217 páginas. Renderização e inspeção visual direta a 110 dpi:
+
+| Item | Página física | Classificação | Observação |
+|---|---:|---|---|
+| Figura 4.1 — mapa do capítulo | 32 | APROVADO | Quatro caixas e setas legíveis; legenda PT/EN completa; sem corte ou colisão observados. |
+| Figura 4.2 — convenção over/under | 33 | APROVADO | Ramos A/B distinguíveis, lacuna do subpassante visível, seta de orientação e legenda PT/EN legíveis. Aprovação visual, não validação independente da convenção matemática. |
+| Tabela 4.1 — movimentos de Reidemeister | 37 | APROVADO | Quatro colunas legíveis; quebra da descrição do movimento III preserva leitura; legenda PT/EN visível; sem clipping observado. |
+| Tabela 5.1 — dados estruturais | 43 | APROVADO | Três linhas e três colunas legíveis; alinhamento e legenda adequados. |
+| Tabela 5.2 — invariantes polinomiais | 43 | APROVADO | Colunas legíveis; expressões matemáticas não se sobrepõem; quebra do texto de Alexander para o unlink permanece dentro da célula. |
+
+**Limite desta aprovação:** é estritamente composicional nas páginas e no PDF indicados. Não valida valores matemáticos, normalizações, convenções de orientação, direitos autorais ou a liberação integral dos capítulos. Não estende aprovação aos diagramas TN-V-006–009 enquanto conjunto, nem aos elementos visuais dos capítulos 30, 33 e 34.

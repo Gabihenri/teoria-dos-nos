@@ -4,17 +4,9 @@
 \label{ch:triangulated-ribbon-thickening}
 
 \section{From a ribbon description to a simplicial complex}
-The ribbon model of Chapter~\ref{ch:trefoil-ribbon-seifert} admits a
-finite triangulation of the same abstract surface. Represent each of
-the two Seifert discs by a hexagon with three alternating attachment
-sides. Represent each of the three bands by a rectangle. The two short
-sides of each rectangle are glued to the corresponding attachment sides
-of the hexagons, with reversal of endpoint order. This makes the
-orientations induced on glued sides compatible.
+The ribbon model of Chapter~\ref{ch:trefoil-ribbon-seifert} admits a finite triangulation of the same abstract surface. Represent each of the two Seifert discs by a hexagon with three alternating attachment sides. Represent each of the three bands by a rectangle. The two short sides of each rectangle are glued to the corresponding attachment sides of the hexagons, with reversal of endpoint order. This makes the orientations induced on glued sides compatible.
 
-Triangulate each hexagon and rectangle by adding one central vertex and
-joining it to all vertices of the polygon. The quotient identifications
-then give a finite triangulation of the abstract ribbon surface.
+Triangulate each hexagon and rectangle by adding one central vertex and joining it to all vertices of the polygon. The quotient identifications then give a finite triangulation of the abstract ribbon surface.
 
 \section{Exact cell counts}
 \begin{center}
@@ -31,46 +23,25 @@ Boundary components ($b$) & 1\\
 \hline
 \end{tabularx}
 \end{center}
-Consequently,
+Consequently, $\chi=V-E+F=17-42+24=-1$. For a compact, connected, orientable surface,
 \[
-\chi=V-E+F=17-42+24=-1.
+-1=2-2g-1\quad\Longrightarrow\quad\boxed{g=1}.
 \]
-For a compact, connected, orientable surface,
-\[
--1=2-2g-1
-\quad\Longrightarrow\quad
-\boxed{g=1}.
-\]
-The boundary is one combinatorial cycle with 12 edges. Every interior
-edge is incident to exactly two triangles with opposite induced
-orientations; every boundary edge is incident to exactly one triangle.
+The boundary is one combinatorial cycle with 12 edges. Every interior edge is incident to exactly two triangles with opposite induced orientations; every boundary edge is incident to exactly one triangle.
 
 \section{Reproducible verifier}
-The program \path{simulacoes/triangulacao_ribbon_trevo.py}
-constructs the quotient of polygon vertices, triangulates the five
-polygons, and checks the cell counts, edge incidences, orientation
-compatibility, connectivity, boundary components, Euler characteristic,
-and genus. Run:
+The program \path{simulacoes/triangulacao_ribbon_trevo.py} constructs the quotient of polygon vertices, triangulates the five polygons, and checks the cell counts, edge incidences, orientation compatibility, connectivity, boundary components, Euler characteristic, and genus. Run:
 \begin{verbatim}
 python simulacoes/triangulacao_ribbon_trevo.py
-python simulacoes/triangulacao_ribbon_trevo.py --json triangulacao-ribbon.json
+python simulacoes/triangulacao_ribbon_trevo.py \
+  --json triangulacao-ribbon.json
 \end{verbatim}
 
 \section{Mathematical scope and spatial caveat}
-This is an explicit triangulation of the abstract ribbon thickening of
-two discs and three bands. It supplies a combinatorial triangulation of
-the abstract surface described in Chapter~\ref{ch:trefoil-ribbon-seifert}.
-It is not a PL embedding in $\mathbb R^3$. In particular, the
-12-edge boundary cycle has not been realized as the spatial trefoil,
-and the crossing data of the trefoil diagram have not been converted
-into coordinates for the bands.
+This is an explicit triangulation of the abstract ribbon thickening of two discs and three bands. It supplies a combinatorial triangulation of the abstract surface described in Chapter~\ref{ch:trefoil-ribbon-seifert}. It is not a PL embedding in $\mathbb R^3$. In particular, the 12-edge boundary cycle has not been realized as the spatial trefoil, and the crossing data of the trefoil diagram have not been converted into coordinates for the bands.
 
-To identify a spatial boundary with the trefoil, one would still need
-to construct an embedding of the bands and verify the regular projection
-and its crossing signs. The conclusion established here is limited to
-the abstract surface:
+To identify a spatial boundary with the trefoil, one would still need to construct an embedding of the bands and verify the regular projection and its crossing signs. The conclusion established here is limited to the abstract surface:
 \[
-\boxed{\text{connected, orientable, } b=1,\quad g=1.}
+\boxed{\text{connected, orientable, }b=1,\quad g=1.}
 \]
-No certified spatial construction of the trefoil Seifert surface is
-claimed.
+No certified spatial construction of the trefoil Seifert surface is claimed.

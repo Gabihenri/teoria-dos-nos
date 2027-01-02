@@ -1,0 +1,75 @@
+\chapter{Arithmetic Orbits and Topological Classification: Scope and Limits}
+\label{ch:arithmetic-orbits-topological-classification}
+
+\section{Three distinct relations}
+For lens spaces $L(p,q)$, congruences on parameters can provide a criterion for homotopy equivalence, while simple-homotopy equivalence and homeomorphism satisfy more restrictive conditions. A third question---the Whitehead torsion of a particular equivalence---depends on the map and its chain complex, not only on the parameters of the spaces.
+
+We keep separate: arithmetic orbits of multipliers; homotopy or simple-homotopy classes of spaces; and Whitehead torsion of a particular cellular map.
+
+\section{Counting sign orbits}
+Let $n>1$ be odd, with
+\[
+n=\prod_{i=1}^{r}p_i^{e_i}.
+\]
+Then
+\[
+\#\{a\bmod n:a^2\equiv1\pmod n\}=2^r.
+\]
+By the Chinese remainder theorem, each solution corresponds to an independent choice $a\equiv\pm1\pmod{p_i^{e_i}}$. Since $n$ is odd, the involution $a\mapsto-a$ has no fixed point among units: a fixed point would imply $n\mid2a$, impossible. Thus the number of sign orbits is
+\[
+2^{r-1}=2^{\omega(n)-1}.
+\]
+This is a purely arithmetic statement.
+
+\section{What lens-space criteria establish}
+Under the conventions used in this volume for three-dimensional lens spaces:
+\begin{itemize}
+\item $L(p,q)$ and $L(p,q')$ are homotopy equivalent precisely when $qq'\equiv\pm m^2\pmod p$ for some unit $m$ modulo $p$;
+\item they are simple-homotopy equivalent precisely when $q'\equiv\pm q^{\pm1}\pmod p$, which in this setting coincides with the unoriented homeomorphism classification.
+\end{itemize}
+These criteria concern the parameters of lens spaces. They do not automatically identify the torsion of a chosen map, nor can they be transferred without proof to other manifolds or to the C15 gluing.
+
+\section{Example: $L(7,1)$ and $L(7,2)$}
+Since $1\cdot2\equiv2^2\pmod7$, the spaces are homotopy equivalent. But
+\[
+\{\pm1,\pm1^{-1}\}\bmod7=\{1,6\},
+\]
+and $2\notin\{1,6\}$. Hence they are not simple-homotopy equivalent and are not homeomorphic.
+
+This example shows that homotopy equivalence does not imply simple-homotopy equivalence. Computing the Whitehead class of a particular equivalence remains an additional question; the congruence alone does not give its coordinates.
+
+\section{Composite examples}
+For $n=15=3\cdot5$, there are four roots of $a^2\equiv1\pmod{15}$, grouped into $\{1,14\}$ and $\{4,11\}$. For $n=21=3\cdot7$, the orbits are $\{1,20\}$ and $\{8,13\}$. In both cases the arithmetic count gives two orbits.
+
+Chapters 39 and 40 study specific algebraic and cellular representatives associated with C15 and C21. Their residual-unit and torsion calculations are additional results with their own hypotheses and conventions. They do not follow from the count $2^{\omega(n)-1}$ alone.
+
+\section{Levels and implications}
+\begin{center}
+\begin{tabular}{p{0.29\textwidth}p{0.31\textwidth}p{0.30\textwidth}}
+\hline
+\textbf{Datum or relation} & \textbf{What it establishes} & \textbf{What it does not establish alone}\\
+\hline
+$a^2\equiv1\pmod n$ & Arithmetic admissibility in the stated model & Existence or classification of a homeomorphism\\
+Sign orbit & Arithmetic grouping of solutions & Equality or distinction of torsions\\
+Lens quadratic criterion & Homotopy equivalence in the cited setting & Simple-homotopy equivalence\\
+$q'\equiv\pm q^{\pm1}$ & Simple equivalence/unoriented homeomorphism for 3D lens spaces & Classification outside this family\\
+Cellular complex of a map & Allows definition and calculation of $\tau(f)$ & Cannot be replaced by parameter congruences\\
+\hline
+\end{tabular}
+\end{center}
+
+\section{Epistemic status}
+\begin{description}
+\item[Arithmetically proved.] The counts $2^{\omega(n)}$ of roots and $2^{\omega(n)-1}$ of sign orbits for odd $n>1$, by prime-power factorization and the Chinese remainder theorem.
+\item[Classical theorems applied.] Homotopy and simple-homotopy criteria for lens spaces, and the Whitehead criterion relating zero torsion to simple equivalence.
+\item[Examples deduced.] $L(7,1)\simeq L(7,2)$ but they are not simple-homotopy equivalent; sign orbits for C15 and C21.
+\item[Computationally checked.] The modular tests in the technical records are finite congruence checks, not substitutes for the general proofs.
+\item[Open.] Coordinates of the torsion of a specific equivalence in $\operatorname{Wh}(C_7)$; complete classifications of maps/self-equivalences outside the cited criteria; identification of the original geometric C15 gluing and computation of its torsion.
+\end{description}
+
+\textbf{C15 caveat.} The torsion of the original geometric C15 gluing remains open. Residual units, auxiliary models, and arithmetic orbits do not resolve it without identifying the original cellular map and calculating its torsion.
+
+\textbf{Editorial status: working synthesis; not approved for submission.}
+
+\section*{Provenance}
+Arithmetic source: Chapter 31, \texttt{docs/pesquisa/31-orbitas-aritmeticas-multiplicadores-ordem-impar.md}, AH.7.449. Topological source: Chapter 21, \texttt{docs/pesquisa/21-equivalencia-homotopica-simples-whitehead.md}. C15/C21 comparisons: Chapters 39 and 40. Final bibliographic and orientation-convention review remains required.

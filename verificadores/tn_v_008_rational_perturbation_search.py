@@ -372,12 +372,29 @@ def verify_cache_equivalence(states,counts):
     cached.cache_clear()
 
 
+def profile_known_candidate(states,counts):
+    """Profile exact phases on one established candidate; no sampling or pruning."""
+    import cProfile, pstats, io
+    movie=build_movie(states,candidate_vectors(counts,0,"zero"))
+    profiler=cProfile.Profile()
+    profiler.enable()
+    report=audit_candidate(movie)
+    profiler.disable()
+    stream=io.StringIO()
+    stats=pstats.Stats(profiler,stream=stream).strip_dirs().sort_stats("cumulative")
+    stats.print_stats(35)
+    print("PROFILE_KNOWN_CANDIDATE pass=",report["pass"],"events=",len(report["all_events"]),"failures=",len(report["failures"]))
+    print("PROFILE_PHASES cProfile cumulative (exact full candidate):")
+    print(stream.getvalue())
+    return report
+
 def main():
     states=load_states()
     counts=tuple(len(states["before"][name]) for name in ("A","B","C"))
     print("Common subdivision vertices per strand:",counts)
     print("Candidate family: affine interpolation + t(1-t)Q_i(t), rational Q_i")
     verify_cache_equivalence(states,counts)
+    profile_known_candidate(states,counts)
     configs=[(degree,mode,scale) for degree in (1,2,3)
              for mode in ("independent","sparse") for scale in (1,3,7,11)]
     passed=[]

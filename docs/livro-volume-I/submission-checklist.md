@@ -18,7 +18,7 @@ Legenda: **Existe** = material localizado; **Parcial** = há base, mas não est�
 | Extensão, páginas e palavras | Falta | Medir após seleção e reescrita dos capítulos; não estimar sem manuscrito consolidado. |
 | Cronograma e data de entrega | Falta / Decisão | Definir depois de avaliar volume de revisão e tradução. |
 | Série editorial preferida | Editora / Decisão | Consultar editor sobre selo/coleção apropriados. |
-| Capítulos-amostra | Parcial | Traduções de trabalho EN dos capítulos 4 e 5 criadas; ainda dependem de revisão matemática, bibliográfica, visual e copy-editing. Nenhum está liberado. |
+| Capítulos-amostra | Parcial | Amostras EN dos capítulos 4 e 5 existem em Markdown e LaTeX. Terminologia inicial auditada; legendas bilíngues/alt text das tabelas do cap. 5 foram acrescentados, mas aguardam nova prova e inspeção. Revisão matemática, bibliográfica, copy-editing e liberação continuam pendentes. |
 | Submissão exclusiva | Decisão | A proposta Springer deve ser considerada primeiro; não submeter simultaneamente à AMS sem liberação/anuência da primeira editora. |
 
 A Springer Nature informa que a proposta deve incluir descrição, público, nomes de autores e prazo esperado; seu formulário inclui título, tipo, extensão, sumário detalhado, descrição, palavras-chave, unique selling points, concorrentes, biografia/CV e material de apoio. O formulário pede que se informe se a proposta foi submetida a outra editora e solicita consideração exclusiva. Fontes: [Getting Started](https://www.springernature.com/gp/authors/publish-a-book/getting-started), [Book Proposal Form](https://media.springer.com/full/springer-instructions-for-authors-assets/pdf/SN_BPF_EN.pdf).
@@ -29,16 +29,16 @@ A página oficial da [AMS | MAA Press](https://maa.org/maa-press/) informa que p
 
 | Item | Estado | Ação |
 |---|---|---|
-| Capítulos 1–34 | Existem como Markdown | Revisar matematicamente, reescrever em inglês e padronizar; os capítulos 33–34 são fontes técnicas em desenvolvimento, não capítulos prontos. |
-| Capítulos 33–34 | Parcial | Fontes técnicas existentes; adaptar à arquitetura editorial, completar correspondência TN-V-008 e obter revisão externa. |
-| Capítulos 35–43 | Falta | Escrever conforme a matriz aprovada; ainda não existem arquivos-fonte. |
-| Ordem e numeração | Parcial | Há documentos 01–34; decidir o papel do capítulo 2 e a condensação do capítulo 30. |
+| Capítulos 1–34 | Existem em fontes de pesquisa/Markdown e LaTeX de trabalho | Os capítulos 1–34 têm fontes LaTeX integradas ao mestre; os níveis de maturidade variam. Capítulos 33–34 são sínteses técnicas em desenvolvimento, não capítulos prontos para submissão. |
+| Capítulos 33–34 | Parcial | Fontes LaTeX existentes e compiladas; ainda requerem revisão editorial e matemática independente. O capítulo 34 preserva explicitamente limites dos certificados e do censo projetado. |
+| Capítulos 35–43 | Existem como fontes LaTeX de trabalho | Os nove capítulos estão no mestre e compilam; existência técnica não equivale a revisão, aprovação ou liberação editorial. Conferir individualmente fontes, referências, matemática e dependências. |
+| Ordem e numeração | Parcial / Decisão | Há 43 capítulos numerados e compilados. A decisão sobre o papel do capítulo 2 e a condensação do capítulo 30 permanece editorial; confirmar a arquitetura final com o autor/editor. |
 | Resumo de cada capítulo | Falta | Preparar abstract de até 200 palavras para a versão Springer, que os recomenda fortemente. |
 | Título, sumário e front matter | Falta | Preparar title page, contents, lista de figuras/tabelas e dados de autor. |
 | Prefácio, agradecimentos e apresentação | Falta / Decisão | Itens opcionais; decidir após revisão editorial. |
 | Lista de símbolos e abreviações | Falta | Recomendada se a densidade de notação justificar. |
 | Referências completas por capítulo ou volume | Parcial | Existe bibliografia em Markdown; referências precisam de normalização, DOI/ISBN e checagem de citação. |
-| Índice remissivo | Falta | Não foi localizado; perguntar ao editor se é desejado/necessário. |
+| Índice remissivo | Existe como fonte; decisão editorial pendente | 250 macros `\\index` nos capítulos 1–43; índice gerado no PDF de 217 páginas. Confirmar com a editora se o índice será mantido e qual entrega/estilo final será exigido. |
 | Glossário | Falta / Decisão | Opcional; avaliar após estabilizar a terminologia. |
 | Exercícios e soluções | Decisão | Não há política editorial definida; depende do público/coleção. |
 
@@ -48,14 +48,14 @@ A Springer informa uma ordem específica de front matter, numeração consecutiv
 
 | Item | Estado | Ação |
 |---|---|---|
-| Projeto LaTeX principal | Falta | Criar somente após decisão sobre estrutura e template editorial. |
-| Um arquivo .tex por capítulo | Falta | Converter Markdown auditado para fontes LaTeX; não usar conversão automática sem revisão. |
-| Arquivos de estilo e fontes | Falta | Usar o template indicado pela editora; guardar versões e dependências. |
-| Bibliografia .bib | Falta | Converter bibliografia anotada para arquivo central com chaves estáveis. |
+| Projeto LaTeX principal | Existe | `latex/volume-I/main.tex`, `preamble.tex` e `edutnbook.sty`; classe padrão `book`, neutra em relação à editora. Não é template oficial Springer nem AMS. |
+| Um arquivo .tex por capítulo | Existe como fonte de trabalho | 43 fontes de capítulos numerados no diretório `chapters/`; há também um arquivo auxiliar de tabelas do capítulo 5. Conversão e revisão editorial não estão uniformemente concluídas. |
+| Arquivos de estilo e fontes | Parcial | `edutnbook.sty` e preâmbulo existem; a prova compila e valida fontes incorporadas. Classe/template definitivo, acessibilidade PDF/UA e eventuais ajustes exigidos pela série ainda dependem de decisão/instrução editorial. |
+| Bibliografia .bib | Existe, revisão parcial | `references.bib` contém 21 chaves; build 301 processou 19 entradas com zero warnings BibTeX. `Rolfsen1976` e `Adams2004` não foram emitidas; decidir citar ou remover após revisão. Pendências de metadados/edições permanecem no relatório bibliográfico. |
 | Equações numeradas | Parcial/Falta | As fontes Markdown usam display math, mas não há numeração uniforme por capítulo. |
 | Labels e referências cruzadas | Falta | Adotar labels e referências cruzadas no padrão do template. |
-| PDF integral de prova | Falta | Gerar após o projeto LaTeX estabilizar; verificar fontes incorporadas. |
-| Pacote de fontes completo | Falta | Entregar .tex, .bib, figuras, classes/estilos, fontes especiais e instruções de compilação. |
+| PDF integral de prova | Existe como artefato de CI | Build 301 gerou PDF de 217 páginas; fontes validadas como incorporadas. É prova de trabalho, não PDF final da editora. |
+| Pacote de fontes completo | Parcial | Fontes LaTeX, BibTeX, estilos, figuras e instruções existem no repositório; inventário de direitos, arquivos de produção de figuras, acessibilidade e pacote final dependem de revisão/decisões. |
 
 A Springer aceita manuscritos Word ou LaTeX e disponibiliza templates para monografias. As diretrizes de submissão pedem fontes originais e um PDF final com fontes incorporadas, além de pasta separada de permissões de terceiros. A formatação final é responsabilidade da editora; não se deve imitar manualmente o layout final. Fontes: [LaTeX author support](https://www.springernature.com/la/authors/campaigns/latex-author-support), [Submitting the manuscript](https://www.springernature.com/us/authors/publish-a-book/submitting-your-manuscript).
 
@@ -71,8 +71,8 @@ A Springer aceita manuscritos Word ou LaTeX e disponibiliza templates para monog
 | Arquivos EPS com fontes incorporadas | Falta | Springer indica EPS para diagramas e fontes incorporadas; gerar a partir do vetor-fonte após revisão. |
 | Raster de alta resolução | Falta | Não foram localizados PNG/TIFF/PDF editoriais. Criar apenas quando necessário. |
 | Legendas e chamadas no texto | Parcial | Padronizar numeração por capítulo e citações sequenciais. |
-| Texto alternativo (alt text) | Parcial | SVGs têm title/desc, mas revisar idioma, clareza e equivalência com o conteúdo. |
-| Tabelas editáveis | Parcial | Há tabelas em Markdown; inventariar, padronizar e não exportar como imagem. |
+| Texto alternativo (alt text) | Parcial | Registro bilíngue `latex/volume-I/figures/alt-text.md` existe; cap. 4 tem descrições EN/PT para seus objetos. Alt text EN/PT foi acrescentado às duas tabelas do cap. 5 e aguarda recompilação/inspeção. PDF atual continua sem estrutura marcada (`Tagged: no`); registro não equivale a PDF/UA. |
+| Tabelas editáveis | Parcial / Existe | As duas tabelas comparativas do cap. 5 estão em LaTeX editável, visualmente inspecionadas na prova anterior. Legendas bilíngues e alt text foram acrescentados em 02/01/2027; nova prova e inspeção visual obrigatórias. |
 | Manifesto de figuras/tabelas | Parcial | Inventário inicial em visual-inventory.md; criar manifesto completo após auditoria. |
 | Permissões de terceiros | Falta | Registrar origem/licença de cada elemento externo; obter autorização quando necessária. |
 | Capa e contracapa | Falta / Editora | Em geral, a arte final depende da editora; preparar título, sinopse, bio e palavras-chave. |
@@ -175,3 +175,25 @@ O capítulo 34 é, portanto, um documento técnico em atualização, não um cap
 | Alt text PT/EN | Registro criado | latex/volume-I/figures/alt-text.md; PDF/UA ainda não implementado. |
 | PDF de prova | Aguardando confirmação de CI | Workflow .github/workflows/latex-volume-I-proof.yml; verificar artefato, log e fontes incorporadas. |
 | Conversão dos demais capítulos | Falta | Converter após revisão, um capítulo por vez; capítulos 35–43 ainda sem fonte. |
+
+## Atualização de reconciliação com o estado real — 02/01/2027
+
+Esta seção substitui qualquer linha anterior que ainda diga que os capítulos 33–43 ou o projeto LaTeX não existem. O repositório contém 43 fontes LaTeX de capítulos numerados, mais o arquivo auxiliar das tabelas do capítulo 5. A prova do build 301 tem 217 páginas. O fonte contém 250 macros de índice nos capítulos 1–43.
+
+| Item de controle | Estado atual | Evidência / decisão |
+|---|---|---|
+| Referências e citações | **Existe / validado tecnicamente** | Build 289 e build 301 não registram referências/citações indefinidas; build 301 processou 19 entradas BibTeX com `warning$ -- 0`. A validação de compilação não resolve as pendências bibliográficas de edições e metadados. |
+| Overfulls | **Parcial / corrigir** | Build 301: cap. 30 = 0,10214 pt; cap. 33 = nenhum overfull registrado; cap. 34 = 3,70724 pt. O overfull de 34 permanece em linhas 6–12, na referência de origem. Os overfulls enormes do build 298 nos capítulos 30 e 33 foram eliminados. |
+| PDF/UA | **Falta** | `pdfinfo` reporta `Tagged: no`. Alt text em registro e emissão em log não produzem estrutura semântica marcada. |
+| Página pública | **Depende de verificação** | Pages 5225 concluiu com sucesso para o commit 84754e0e; a URL pública não foi confirmada por inspeção HTTP direta nesta sessão. Pages posteriores estão em fila/execução. |
+| Título, escopo e capítulos | **Decisão** | Aprovar título/subtítulo, papel do capítulo 2, extensão final e tratamento editorial do capítulo 30; confirmar quais capítulos compõem a submissão inicial. |
+| Dados do autor e cronograma | **Falta / decisão** | Bio, CV, ORCID, afiliação, e-mail autorizado, estimativa final de palavras/páginas e data de entrega ainda precisam ser fornecidos/aprovados. |
+| Política de figuras | **Parcial / editora** | Fontes vetoriais existem; arquivos finais de produção e permissões ainda precisam de inventário. Não presumir exigência AMS ou formato final sem as instruções do editor escolhido. |
+
+## Auditoria das amostras inglesas — capítulos 4 e 5
+
+- **Capítulo 4:** terminologia consistente em *link*, *link type*, *ambient isotopy*, *regular diagram*, *crossing*, *overpassing branch*, *underpassing branch*, *planar isotopy* e *type-I/II/III move*. A amostra mantém a distinção entre preservação local e direção global do teorema. As legendas de Figura 4.1, Figura 4.2 e Tabela 4.1 estão em PT/EN; alt text EN/PT consta do registro. A prova do build 301 foi reinspecionada visualmente nas páginas físicas 32–38: objetos legíveis, sem corte ou colisão observado. A aprovação é visual, não matemática nem PDF/UA.
+- **Capítulo 5:** terminologia consistente em *unknot*, *positive Hopf link*, *linking number*, *writhe*, *link exterior*, *link complement*, *fundamental group*, *multivariable Alexander invariant* e *Jones polynomial*. O texto distingue exterior de complemento e explicita convenções. Permanecem pendentes a auditoria independente da convenção multivariável de Alexander, a conferência dos valores Jones e a bibliografia Rolfsen/Adams. A prova do build 301 foi reinspecionada nas páginas físicas 39–44: tabelas legíveis, sem cortes ou colisões. Contudo, suas legendas estavam apenas em inglês; no commit 9aa92d2 foram acrescentadas legendas bilíngues e alt text às duas tabelas. É obrigatória nova compilação e inspeção antes de aprovar a revisão.
+- **Figuras do capítulo 5:** a amostra LaTeX atual não inclui o SVG Hopf como figura de produção. A menção ao SVG no rascunho Markdown não deve ser confundida com uma figura inserida e aprovada no PDF. TN-V-010/TN-V-011 continuam sob gate visual e matemático separado.
+
+**Decisão de submissão:** manter **NÃO SUBMETER**. A existência de 43 capítulos e de uma prova compilável não substitui a revisão matemática independente, a revisão bibliográfica, o copy-editing, a decisão de escopo, os direitos sobre material já público e a liberação das amostras.

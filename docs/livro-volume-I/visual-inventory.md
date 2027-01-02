@@ -534,3 +534,46 @@ Esta revisão é de consistência terminológica e apresentação, não uma apro
 **Lacunas editoriais:** revisão independente da normalização de Jones e da orientação/sinal do Hopf positivo; conferência da convenção multivariável que atribui zero ao unlink de duas componentes; correspondência entre citações, bibliografia e edições; revisão linguística externa de fluidez, artigos, hifenização e estilo acadêmico; marcação PDF/UA.
 
 **Estado das amostras:** capítulos 4 e 5 continuam como working English conversions. Não são amostras finais nem traduções aprovadas para submissão.
+
+
+## 24. Auditoria visual dedicada — capítulos 31 e 32 (PDF build 333)
+
+Fonte: artefato `18468365116`, `main.pdf` com 219 páginas. Páginas físicas 151–158 renderizadas individualmente e examinadas em folha de contato; os displays e a tabela/array de exemplos foram conferidos nas páginas de maior densidade.
+
+| Capítulo / elemento | Página física | Classificação | Resultado |
+|---|---:|---|---|
+| 31 — abertura, seção 31.1 e equações de congruência | 151 | **APROVADO** | Título, texto e displays separados; fórmulas centradas e legíveis; sem corte ou sobreposição. |
+| 31 — teorema de contagem e fatorização | 152 | **APROVADO** | Produto sobre primos, equivalência modular e fórmula em caixa estão alinhados; prosa não invade os displays. |
+| 31 — prova pelo teorema chinês dos restos | 152 | **APROVADO** | Sequência de equações e parágrafos tem espaçamento regular; não há concatenação nem quebra anômala. |
+| 31 — array de exemplos para n=3,5,9,15,21,35,105 | 153 | **APROVADO** | Quatro colunas alinhadas, cabeçalho identificável e valores legíveis; o array é matemática inline-display, não tabela flutuante. Sem legenda/alt text próprios porque não é figura nem tabela editorial autônoma. |
+| 31 — ressalvas e proveniência técnica | 153 | **APROVADO** | Títulos e parágrafos legíveis; ressalva de que a contagem aritmética não classifica torsões está visualmente separada. |
+| 32 — abertura e condições dos multiplicadores | 155 | **APROVADO** | Título, seções e equações de congruência legíveis; sem colisão ou clipping. |
+| 32 — construção da unidade residual e identidade de cadeia | 155–156 | **APROVADO** | Displays em múltiplas linhas permanecem dentro das margens; índices e expoentes distinguíveis; texto separado. |
+| 32 — certificado de unidade integral e inversa | 156 | **APROVADO** | Polinômios extensos alinhados em linhas; sem sobreposição, corte ou prosa capturada. |
+| 32 — comparação de torsão e órbitas | 156–157 | **APROVADO** | Expressões de torsão e fórmula em caixa legíveis; parágrafos de interpretação e ressalva separados. |
+| 32 — limites e proveniência técnica | 157 | **APROVADO** | Texto final e referências a arquivos cabem na mancha; não há elementos gráficos dedicados. |
+| 32 — página final do capítulo | 158 | **APROVADO** | Fecho curto e espaço em branco editorial regular; não há conteúdo cortado nem objeto gráfico órfão. |
+
+**Inventário de objetos:** os capítulos 31 e 32 não contêm ambientes `figure` ou `table`, caixas gráficas nem esquemas dedicados. O capítulo 31 contém um `array` matemático de exemplos na página 153. Não se exige legenda ou alt text de figura para esse array; a acessibilidade matemática geral permanece no escopo PDF/UA.
+
+**Resultado do bloco:** nenhum defeito visual exigiu CORRIGIR ou SUBSTITUIR. Não foi necessário alterar o fonte desses dois capítulos. As classificações são visuais, não certificam os cálculos aritméticos nem a interpretação topológica.
+
+## 25. Cobertura consolidada — 43/43 capítulos
+
+Com a inspeção documentada dos capítulos 31 e 32, todos os capítulos 1–43 possuem agora pelo menos um bloco de auditoria visual registrado. A cobertura não significa que cada elemento de cada capítulo tenha recebido inspeção individual: onde não há figura, tabela ou caixa autônoma, foram examinados displays, estrutura tipográfica e fluxo textual representativos.
+
+| Faixa | Referência de auditoria | Cobertura |
+|---|---|---|
+| 1–3 | build 333, pp. 20–31 | **Auditado** |
+| 4 | builds 320–331, pp. 32–40 | **Auditado** |
+| 5 | build 333, pp. 42–46 | **Auditado** |
+| 6–10 | build 331, pp. 47–65 | **Auditado** |
+| 11–16 | build 333, pp. 66–88 | **Auditado** |
+| 17–29 | build 333, pp. 89–143 | **Auditado** |
+| 30 | build 330, pp. 149–150 | **Auditado** |
+| 31–32 | build 333, pp. 151–158 | **Auditado neste bloco** |
+| 33–34 | build 330, pp. 161–165 | **Auditado** |
+| 35–43 | build 330, pp. 169–212; cap. 41 reconferido no build 331 p. 201 | **Auditado** |
+
+**Pendências restantes de cobertura visual:** nenhuma faixa de capítulos está sem bloco auditado. Permanecem pendentes, fora da cobertura visual, a marcação semântica PDF/UA, revisão matemática/bibliográfica independente e reinspeção de regressão caso futuras alterações modifiquem as páginas.
+

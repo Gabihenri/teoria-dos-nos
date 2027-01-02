@@ -190,3 +190,14 @@ A conclusão é restrita aos 12 controles determinísticos. Não é uma busca ex
 Ampliei a grade determinística dos polinômios racionais para escalas 1, 3, 7 e 11, mantendo graus 1, 2 e 3 e os dois perfis (independent/sparse): 24 controles nesta rodada. O gerador mantém (Q_i(t)) racional e (t(1-t)) assegura os extremos fixos. A auditoria exata usa Sturm e o classificador de incidência já integrado.
 
 A CI de busca `53276215684` foi disparada e estava na fila na última consulta. **Nenhum resultado desta segunda malha foi inferido antecipadamente.**
+
+
+## 15. Resultado da segunda malha de escalas — CI 53276215684
+
+A CI terminou com sucesso. Foram testados 24 controles: graus 1, 2 e 3; perfis independent e sparse; escalas 1, 3, 7 e 11. Resultado: **24 rejeitados, zero aprovados**.
+
+Em todos os 24, a primeira falha classificada ocorre no par AB, segmentos 1/0, determinante 1. A raiz é simples e os sinais exatos são ((-1,0,-1,-1)); o classificador certifica D no interior de AB. A classificação é `endpoint-on-opposite-segment`, isto é, contato inter-fios vértice–interior de segmento.
+
+A contagem de polinômios de orientação sem raízes em ((0,1)) variou entre 1417 e 1494, de 2284 examinados por candidato. Isso é diagnóstico complementar; não substitui o certificado de incidência e não prova ausência de outros eventos. A primeira falha basta para rejeitar cada candidato quanto à condição de ausência de contatos degenerados.
+
+A busca é uma grade finita e determinística de coeficientes racionais. Não é exaustiva sobre a família de todos os (Q_i(t)), não prova inexistência de filme admissível nem minimalidade. AH.854 permanece não homologada; `Wh(C15)` em aberto.

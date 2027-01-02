@@ -1,0 +1,75 @@
+\chapter{The Reidemeister Theorem: Proof and Audit}
+\label{ch:reidemeister-theorem}
+\index{Reidemeister theorem}
+\section{Statement and conventions}
+Let $L\subset\mathbb{R}^3$ be a tame, smooth or PL, compact link without boundary. A regular diagram is a generic planar projection with over/under data at every double point. Two diagrams are R-equivalent if related by finitely many planar isotopies and Reidemeister moves I, II, and III.
+\begin{theorem}[Reidemeister]
+Two regular diagrams represent ambient-isotopic links if and only if they are R-equivalent.
+\end{theorem}
+No claim is made for wild embeddings.
+
+\section{Necessity: each move preserves link type}
+The direction from R-equivalence to ambient isotopy is local. Choose a ball $B\subset\mathbb{R}^3$ meeting the link only in the arcs involved; outside $B$ the link is fixed.
+\begin{description}
+\item[Type I.] The arc is deformed inside $B$ to create or remove a small curl. Over/under data determine a spatial realization without self-intersection.
+\item[Type II.] Two arcs are repositioned so that their projection creates or removes two double points. In space the arcs remain disjoint.
+\item[Type III.] Three arcs are deformed locally so that one branch passes, in projection, across the crossing of the other two. Their spatial ordering is preserved.
+\end{description}
+Each local realization can be chosen as an isotopy of embedded arcs relative to the relevant part of $\partial B$. Extending it by the identity outside $B$ gives an ambient isotopy. Planar isotopy also preserves the represented link.
+
+\section{Sufficiency: from ambient isotopy to local moves}
+Suppose $L_0,L_1$ are ambient-isotopic through $H_t$, $t\in[0,1]$. Fix a projection $\pi:\mathbb{R}^3\to\mathbb{R}^2$. The family $\pi(H_t(L_0))$ is a movie of diagrams. For generic $t$, the projection is regular. Exceptional values, after generic perturbation relative to the endpoints, are isolated and have controlled local types. A complete proof depends on a general-position theorem for one-parameter families; continuity alone does not ensure generic events.
+
+\subsection{Local events and finiteness}
+A generic movie has three essential codimension-one changes: (I) birth or death of a curl; (II) tangency of two projected branches, creating or removing two transverse crossings; and (III) a transverse triple point, changing the crossing order of three branches. Away from these events the projection varies by planar isotopy. Simultaneous degeneracies can be separated by generic perturbation.
+Under genericity and compactness, the exceptional parameter set is discrete and closed, after regular endpoints and transversality to degeneracy strata are ensured. It is therefore finite. If its values are $0<t_1<\cdots<t_N<1$, the intervening diagrams are related by planar isotopy and the sections across each $t_i$ by one of moves I--III.
+\begin{quote}
+Finiteness does not follow from compactness alone. It uses genericity, transversality, and the stratified structure of the degeneracy set to make exceptional parameters isolated.
+\end{quote}
+
+\section{Singularity theory}
+Consider $\Phi(t,s)=(t,G(t,s))$ from the parameter cylinder to projection space-time $[0,1]\times\mathbb{R}^2$. Generic maps may exhibit fold/cusp singularities and self-intersections, including double-point curves and triple points. The Whitney umbrella $(x,y)\mapsto(x^2,xy,y)$ is a relevant local model for a cross-cap singularity, but it is not correct to identify every Reidemeister-I event automatically with this model without specifying the parameter direction and planar slice. The Whitney model is a tool, not a standalone proof.
+
+\section{The PL route: disk moves and triangulation}
+The repository exposition follows Theorem A.4 of Kawauchi. Its strategy is to replace ambient isotopy by finitely many disk moves, triangulate each disk, decompose the modification into operations on 2-simplices, choose regular projections, and verify that each local modification induces Reidemeister moves. The final verification is not fully reconstructed in the repository: over/under variants and incidences along simplex boundaries still require local justification and figures.
+
+\section{Comparison of the two routes}
+\begin{table}[htbp]
+\centering
+\bicaption{Comparação das rotas suave e PL.}{Comparison of the smooth and PL routes.}
+\alttext{Comparison of smooth and PL proof routes, their finiteness arguments, and remaining local verification gaps.}
+\label{tab:reidemeister-routes}
+\begin{tabularx}{\textwidth}{@{}lXX@{}}
+\toprule
+Aspect & Smooth route & PL route\\
+\midrule
+Object & Smooth isotopy of links & Tame polygonal links\\
+Main tool & General position, transversality, singularities & Disk moves, triangulation, local moves\\
+Finiteness & Isolated exceptional parameters in a generic compact family & Finite disk moves and simplices\\
+Delicate point & Classification of movie events and relative genericity & Verification on each 2-simplex\\
+Current limitation & Precise transversality dependencies require citation & Local cases need explicit figures and enumeration\\
+\bottomrule
+\end{tabularx}
+\end{table}
+The smooth and PL routes must not be conflated.
+
+\section{Corollaries}
+\begin{corollary}
+The link type represented by a regular diagram is invariant under planar isotopy and Reidemeister moves I, II, and III.
+\end{corollary}
+\begin{proof}
+Compose the local ambient isotopies described above.
+\end{proof}
+\begin{corollary}
+If two regular diagrams represent ambient-isotopic tame links under the theorem's hypotheses, a finite sequence of Reidemeister moves and planar isotopies transforms one into the other.
+\end{corollary}
+\begin{proof}
+This is the sufficiency direction, through the generic movie analysis or the PL route.
+\end{proof}
+These corollaries do not provide an efficient algorithm for deciding equivalence.
+
+\section{References and epistemic status}
+A. Kawauchi, \emph{A Survey of Knot Theory}, Birkhäuser, 1996, Appendix A, Theorems A.3 and A.4; edition and pagination require checking against the project's copy. P. S. Ozsváth, A. I. Stipsicz, and Z. Szabó, \emph{Grid Homology for Knots and Links}, Appendix B, Section B.1, pp. 367--370, as recorded in the source. The Cattabriga--Mulazzani / Cattabriga--Francaviglia reference requires exact bibliographic identification. The smooth direction depends on precise transversality and singularity-classification theorems; exhaustive reconstruction of PL local cases remains pending. No efficient decision algorithm is claimed.
+
+\section*{Editorial status}
+This is a working English conversion, not an independent proof or submission-ready translation. The smooth and PL proof gaps remain explicit.

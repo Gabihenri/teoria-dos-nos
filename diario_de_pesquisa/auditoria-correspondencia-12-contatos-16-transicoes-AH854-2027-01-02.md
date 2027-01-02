@@ -197,3 +197,15 @@ A AH.886 run 16 (`53269530183`) está em execução após a correção da amostr
 ### CI AH.886 run 16 e correção de execução
 
 O run 16 (`53269530183`) falhou por erro de implementação no próprio patch de auditoria: foi chamada a função `base.event_cells`, mas o módulo AH.886 não define o alias `base`. A fórmula matemática e as asserções não foram executadas até o fim. O erro foi corrigido no commit `0f021595` implementando localmente a construção dos intervalos entre isoladores, com exclusão completa de cada isolador. O run 17 (`53269676555`) está em execução. Até o resultado do run 17, AH.886 permanece sem revalidação final após a correção de amostragem.
+
+## Resultado final da reauditoria AH.886 — run 17 (02/01/2027)
+
+CI AH.886 run 17 (`53269676555`), commit `0f021595091e337b064faac81813e7890fcd0575`: **success**. Com a construção corrigida que exclui integralmente os intervalos isoladores, foram verificados:
+- 221 instantes algébricos globais distintos;
+- 222 células abertas livres de eventos, amostradas exatamente;
+- contagem de cruzamentos constante em todas as células: AB=1, AC=1, BC=1;
+- 11 pontos de evento mediados por vértices;
+- distribuição dos pontos: AB=0, AC=5, BC=6;
+- asserções de preservação do cruzamento nas células adjacentes aos eventos passaram.
+
+A auditoria AH.886 está, portanto, revalidada para o filme PL corrigido e para o predicado de cruzamento geométrico próprio usado pelo verificador. O resultado não elimina os 24 contatos extremo-segmento nem as 22 mudanças de estado de pares de segmentos no ledger global. A CI AH.854 run 10 (`53269676577`) voltou a falhar na condição original de aceitação, com esses mesmos valores. **AH.854 continua NÃO HOMOLOGADA**; AH.886 é homologada apenas no escopo de preservação da contagem de cruzamentos nas células abertas e adjacentes.

@@ -1,5 +1,5 @@
 name: Build Volume I LaTeX proof
-# Visual audit gate: inspect the generated proof PDF before approving any figure or table. Chapter 5 table layout revised on 2027-01-02.
+# Visual audit gate: inspect the generated proof PDF before approving any figure or table. Chapter 5 integrated proof and reference repair submitted on 2027-01-02.
 on:
   push:
     branches: [main]

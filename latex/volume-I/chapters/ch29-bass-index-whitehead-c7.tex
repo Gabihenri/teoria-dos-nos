@@ -1,0 +1,198 @@
+\chapter{The Bass-Unit Index in $\operatorname{Wh}(C_7)$}
+\label{ch:bass-index-whitehead-c7}
+
+\section{Statement and notation}
+
+Put
+\[
+R=\mathbb Z[C_7],\qquad O=\mathbb Z[\zeta_7],\qquad
+K^+=\mathbb Q(\zeta_7+\zeta_7^{-1}),
+\]
+and
+\[
+\alpha=\zeta_7+\zeta_7^{-1},\qquad
+\beta=\zeta_7^2+\zeta_7^{-2}.
+\]
+By Chapter~\ref{ch:index-cyclotomic-units-c7},
+\[
+E^+=\mathcal O_{K^+}^{\times}
+=\langle-1,\alpha,\beta\rangle.
+\]
+Define
+\[
+E_0=\{\alpha^a\beta^b:a,b\in\mathbb Z,\ a+b\equiv0\pmod3\}.
+\]
+The result established here, subject to the cited structural theorems
+made explicit below, is
+\[
+\boxed{\operatorname{Wh}(C_7)\cong E_0\cong\mathbb Z^2.}
+\]
+For the Bass units
+\[
+u_{2,3}(t)=(1+t)^3-\Phi_7(t),\qquad
+u_{3,6}(t)=(1+t+t^2)^6-104\Phi_7(t),
+\]
+the subgroup they generate has index
+\[
+\boxed{[E_0:\langle[u_{2,3}],[u_{3,6}]\rangle]=6.}
+\]
+The proof uses the Milnor square from Chapter~\ref{ch:milnor-square-c7},
+the vanishing theorem for $SK_1$ of the ring of integers, and the
+residual reduction map. The final index is exact integer arithmetic.
+
+\section{Units in the cyclotomic field}
+
+The roots of unity in $K=\mathbb Q(\zeta_7)$ form
+\[
+\mu(K)=\langle-\zeta_7\rangle\cong C_{14}.
+\]
+The Hasse unit index is
+\[
+Q_K=[O^\times:\mu(K)E^+].
+\]
+For a cyclotomic field of prime conductor $7$, the Hasse unit-index
+theorem gives $Q_K=1$. Hence
+\[
+O^\times=\mu(K)E^+.
+\]
+The prime-conductor hypothesis is essential here; the equality is
+not asserted for arbitrary imaginary abelian fields, where the
+Hasse unit index can be two. The theorem is an external input, not
+a consequence of the computational verifier.
+
+\section{The residual reduction}
+
+Let $\lambda=1-\zeta_7$. Then
+\[
+O/(\lambda)\cong\mathbb F_7,\qquad \zeta_7\longmapsto1.
+\]
+It follows that
+\[
+\alpha\longmapsto2,\qquad \beta\longmapsto2
+\quad\text{in }\mathbb F_7^\times.
+\]
+The element $2$ has order three, since $2^3=8\equiv1\pmod7$
+and $2\not\equiv1\pmod7$. A real unit
+\[
+e=(-1)^\epsilon\alpha^a\beta^b
+\]
+therefore has residue
+\[
+\bar e=(-1)^\epsilon 2^{a+b}.
+\]
+
+The Milnor-square condition requires the reduction of the
+$O^\times$ component to agree with the reduction of the
+$\mathbb Z^\times=\{\pm1\}$ component. The root-of-unity factor
+$\zeta_7^j$ reduces to $1$, while $-1$ reduces to $-1$.
+Thus the compatibility condition on the real-unit factor is
+\[
+2^{a+b}\in\{1,-1\}.
+\]
+But
+\[
+\langle2\rangle=\{1,2,4\},\qquad
+\{1,-1\}\cap\langle2\rangle=\{1\}.
+\]
+Consequently
+\[
+a+b\equiv0\pmod3,
+\]
+which is precisely the definition of $E_0$.
+
+\section{Identification with the Whitehead group}
+
+Chapter~\ref{ch:milnor-square-c7} established the cartesian square
+\[
+\mathbb Z[C_7]\cong\mathbb Z\times_{\mathbb F_7}O.
+\]
+The Mayer--Vietoris sequence, together with
+$K_2(\mathbb F_7)=0$, gives
+\[
+K_1(R)\cong
+\ker\!\left(K_1(\mathbb Z)\oplus K_1(O)
+\longrightarrow K_1(\mathbb F_7)\right).
+\]
+For the ring of integers $O$ of a number field, the
+Bass--Milnor--Serre theorem gives $SK_1(O)=0$, so that
+$K_1(O)\cong O^\times$. Also $K_1(\mathbb Z)=\{\pm1\}$.
+The kernel is therefore the group of pairs $(s,v)\in
+\{\pm1\}\times O^\times$ with equal residual images.
+
+The trivial units $\{\pm t^j\}$ correspond to pairs
+$(\pm1,\pm\zeta_7^j)$. Quotienting by this subgroup removes
+exactly the root-of-unity factor. By the residual calculation,
+the remaining classes are identified with $E_0$. Hence
+\[
+\operatorname{Wh}(C_7)\cong E_0.
+\]
+In particular, $E_0$ has index three in $E^+$ and is free
+abelian of rank two.
+
+\section{Coordinates of the Bass units}
+
+Chapter~\ref{ch:bass-determinant-c7} computed the relative norms
+of the cyclotomic evaluations:
+\[
+N_{K/K^+}(u_{2,3}(\zeta_7))
+=\alpha^{-6}\beta^{-6},
+\]
+\[
+N_{K/K^+}(u_{3,6}(\zeta_7))
+=\beta^{-12}.
+\]
+Since $O^\times=\mu(K)E^+$, each evaluation is a root of unity
+times a real unit. The relative norm removes the root-of-unity
+factor and doubles the real exponents. Thus, modulo roots of
+unity, the coordinates are
+\[
+[u_{2,3}]\longleftrightarrow(-3,-3),\qquad
+[u_{3,6}]\longleftrightarrow(0,-6)
+\]
+in the basis $(\alpha,\beta)$.
+
+Both vectors satisfy $a+b\equiv0\pmod3$, so they lie in $E_0$.
+Their coordinate matrix is
+\[
+B=\begin{pmatrix}-3&0\\-3&-6\end{pmatrix},
+\qquad |\det B|=18.
+\]
+An integral basis of $E_0$ is
+\[
+\eta_1=\alpha\beta^{-1},\qquad \eta_2=\beta^3.
+\]
+Indeed, its coordinate columns in the $(\alpha,\beta)$ lattice
+are $(1,-1)$ and $(0,3)$, which span exactly the congruence
+sublattice $a+b\equiv0\pmod3$. In the $(\eta_1,\eta_2)$ basis,
+the Bass columns become
+\[
+B_0=\begin{pmatrix}-3&0\\-2&-2\end{pmatrix},
+\qquad |\det B_0|=6.
+\]
+Therefore
+\[
+\boxed{[E_0:\langle[u_{2,3}],[u_{3,6}]\rangle]=6.}
+\]
+
+\section{Exact verification and epistemic limits}
+
+The source program
+\path{simulacoes/indice_whitehead_bass_c7.py}
+checks the order of $2$ in $\mathbb F_7^\times$, the intersection
+$\langle2\rangle\cap\{\pm1\}$, the congruence $a+b\equiv0\pmod3$,
+the basis vectors $(1,-1)$ and $(0,3)$ for $E_0$, the coordinate
+transformation, and the determinant six. The program verifies
+integer arithmetic. It does not prove the Hasse unit-index theorem,
+the vanishing of $SK_1(O)$, or the Milnor-square exact sequence;
+these are theoretical inputs.
+
+The index $18$ from Chapter~27 is relative to the full real unit
+group $E^+$. The Whitehead group corresponds to the residual
+subgroup $E_0$, of index three. Accordingly, the index of the
+chosen Bass subgroup in the Whitehead group is $18/3=6$, not $18$.
+
+This result determines the index of the subgroup generated by the
+two specified Bass units. It does not say that they generate the
+whole Whitehead group. In particular, the coordinates of the
+Reidemeister torsion $\tau(f)$ for a specific cellular equivalence
+$L(7,1)\to L(7,2)$ remain uncomputed.

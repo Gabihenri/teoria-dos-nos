@@ -42,7 +42,7 @@ O enlace de Hopf \(H=K_1\cup K_2\) é o enlace de duas componentes representado 
 \[
 \widehat{\sigma_1^2}.
 \]
-Como a permutação associada a \(\sigma_1^2\) é a identidade, o fecho tem duas componentes. O diagrama esquemático correspondente está em diagramas/hopf-link.svg. **Ressalva visual:** o SVG atual não contém setas de orientação, e os traços pretos recobrem as lacunas brancas destinadas a indicar sobre/baixo. Portanto, a figura ainda não certifica o sinal positivo dos cruzamentos; esse sinal decorre aqui da convenção abstrata da trança positiva e da orientação declarada. A figura deve ser corrigida e revisada independentemente antes de uso editorial.
+Como a permutação associada a \(\sigma_1^2\) é a identidade, o fecho tem duas componentes. O diagrama esquemático correspondente está em diagramas/hopf-link.svg. **Ressalva visual e epistemológica:** o SVG foi revisado com orientação explícita e arcos locais alinhados às circunferências, mas permanece sob auditoria visual e matemática independente. A CI Stage 513 verifica o modelo abstrato do fecho da trança positiva, não a correspondência completa entre esse modelo e o SVG. Portanto, o sinal positivo dos cruzamentos é estabelecido aqui pela convenção abstrata da trança orientada; a figura não deve ser tratada como certificação visual desses sinais até a conclusão da auditoria.
 
 ### 3.1. Número de ligação
 

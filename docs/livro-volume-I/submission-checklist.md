@@ -54,7 +54,7 @@ A Springer informa uma ordem específica de front matter, numeração consecutiv
 | Bibliografia .bib | Existe, revisão parcial | `references.bib` contém 21 chaves; build 301 processou 19 entradas com zero warnings BibTeX. `Rolfsen1976` e `Adams2004` não foram emitidas; decidir citar ou remover após revisão. Pendências de metadados/edições permanecem no relatório bibliográfico. |
 | Equações numeradas | Parcial/Falta | As fontes Markdown usam display math, mas não há numeração uniforme por capítulo. |
 | Labels e referências cruzadas | Falta | Adotar labels e referências cruzadas no padrão do template. |
-| PDF integral de prova | Existe como artefato de CI | Build 301 gerou PDF de 217 páginas; fontes validadas como incorporadas. É prova de trabalho, não PDF final da editora. |
+| PDF integral de prova | Existe como artefato de CI | Build 304 gerou PDF de 217 páginas; fontes validadas como incorporadas. É prova de trabalho, não PDF final da editora. |
 | Pacote de fontes completo | Parcial | Fontes LaTeX, BibTeX, estilos, figuras e instruções existem no repositório; inventário de direitos, arquivos de produção de figuras, acessibilidade e pacote final dependem de revisão/decisões. |
 
 A Springer aceita manuscritos Word ou LaTeX e disponibiliza templates para monografias. As diretrizes de submissão pedem fontes originais e um PDF final com fontes incorporadas, além de pasta separada de permissões de terceiros. A formatação final é responsabilidade da editora; não se deve imitar manualmente o layout final. Fontes: [LaTeX author support](https://www.springernature.com/la/authors/campaigns/latex-author-support), [Submitting the manuscript](https://www.springernature.com/us/authors/publish-a-book/submitting-your-manuscript).
@@ -72,7 +72,7 @@ A Springer aceita manuscritos Word ou LaTeX e disponibiliza templates para monog
 | Raster de alta resolução | Falta | Não foram localizados PNG/TIFF/PDF editoriais. Criar apenas quando necessário. |
 | Legendas e chamadas no texto | Parcial | Padronizar numeração por capítulo e citações sequenciais. |
 | Texto alternativo (alt text) | Parcial | Registro bilíngue `latex/volume-I/figures/alt-text.md` existe; cap. 4 tem descrições EN/PT para seus objetos. Alt text EN/PT foi acrescentado às duas tabelas do cap. 5 e aguarda recompilação/inspeção. PDF atual continua sem estrutura marcada (`Tagged: no`); registro não equivale a PDF/UA. |
-| Tabelas editáveis | Parcial / Existe | As duas tabelas comparativas do cap. 5 estão em LaTeX editável, visualmente inspecionadas na prova anterior. Legendas bilíngues e alt text foram acrescentados em 02/01/2027; nova prova e inspeção visual obrigatórias. |
+| Tabelas editáveis | Parcial / Existe | As duas tabelas comparativas do cap. 5 estão em LaTeX editável. Build 304 foi inspecionado: legendas bilíngues e alt text aparecem; tabelas completas e legíveis, sem cortes/sobreposições observados. |
 | Manifesto de figuras/tabelas | Parcial | Inventário inicial em visual-inventory.md; criar manifesto completo após auditoria. |
 | Permissões de terceiros | Falta | Registrar origem/licença de cada elemento externo; obter autorização quando necessária. |
 | Capa e contracapa | Falta / Editora | Em geral, a arte final depende da editora; preparar título, sinopse, bio e palavras-chave. |
@@ -178,7 +178,7 @@ O capítulo 34 é, portanto, um documento técnico em atualização, não um cap
 
 ## Atualização de reconciliação com o estado real — 02/01/2027
 
-Esta seção substitui qualquer linha anterior que ainda diga que os capítulos 33–43 ou o projeto LaTeX não existem. O repositório contém 43 fontes LaTeX de capítulos numerados, mais o arquivo auxiliar das tabelas do capítulo 5. A prova do build 301 tem 217 páginas. O fonte contém 250 macros de índice nos capítulos 1–43.
+Esta seção substitui qualquer linha anterior que ainda diga que os capítulos 33–43 ou o projeto LaTeX não existem. O repositório contém 43 fontes LaTeX de capítulos numerados, mais o arquivo auxiliar das tabelas do capítulo 5. A prova do build 304 tem 217 páginas. O fonte contém 250 macros de índice nos capítulos 1–43.
 
 | Item de controle | Estado atual | Evidência / decisão |
 |---|---|---|
@@ -197,3 +197,7 @@ Esta seção substitui qualquer linha anterior que ainda diga que os capítulos 
 - **Figuras do capítulo 5:** a amostra LaTeX atual não inclui o SVG Hopf como figura de produção. A menção ao SVG no rascunho Markdown não deve ser confundida com uma figura inserida e aprovada no PDF. TN-V-010/TN-V-011 continuam sob gate visual e matemático separado.
 
 **Decisão de submissão:** manter **NÃO SUBMETER**. A existência de 43 capítulos e de uma prova compilável não substitui a revisão matemática independente, a revisão bibliográfica, o copy-editing, a decisão de escopo, os direitos sobre material já público e a liberação das amostras.
+
+### Atualização após build 304 — 02/01/2027
+
+Build 304 (run `53266069306`, artefato `18452063287`) concluiu com sucesso. O PDF de 217 páginas tem 19 entradas BibTeX processadas, zero warnings BibTeX, nenhuma referência/citação indefinida e fontes incorporadas. Restou um único overfull de 0,10214 pt no capítulo 30; capítulos 33 e 34 não têm overfull. Hyperref warnings: 15; font warnings: 5. PDF/UA continua pendente (`Tagged: no`). A inspeção visual dedicada do capítulo 5 foi repetida após as legendas bilíngues/alt text; índice 215–217 e caminho do capítulo 34 também foram reinspecionados. Ver `diario_de_pesquisa/auditoria-submissao-e-amostras-volume-I-2027-01-02.md`.

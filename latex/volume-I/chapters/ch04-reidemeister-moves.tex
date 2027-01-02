@@ -68,26 +68,27 @@ The local description is valid only when the over/under data can be realized by 
 \end{figure}
 
 \section{Move I: Creating or Removing a Curl}
-Move I replaces, inside a disk, a simple arc by an arc containing a small curl with one crossing, or performs the reverse operation. There are two mirror-image variants, depending on the orientation of the curl and the choice of overpassing branch.
+Move I replaces a simple arc by an arc with one curl, or removes that curl. The two mirror variants are distinguished below; the code identifiers follow the project inventory and are not renumbered.
 
 \begin{figure}[htbp]
 \centering
-\begin{tikzpicture}[scale=.9,line cap=round,line join=round]
-\draw[link strand,very thick] (-1.6,-1.1)--(1.6,1.1);
-\draw[under strand,very thick] (-1.6,1.1)--(1.6,-1.1);
-\draw[link strand,very thick] (0,-1.5)--(0,1.5);
-\node[font=\scriptsize] at (0,-1.85) {three pairwise crossings};
+\begin{tikzpicture}[scale=.88,line cap=round,line join=round]
+\draw[link strand,very thick] (-2,0)--(-.45,0);
+\draw[link strand,very thick] (-.45,0) .. controls (0,0) and (.1,1.1) .. (.8,1.0) .. controls (1.55,.9) and (1.5,-.55) .. (.55,-.62) .. controls (-.2,-.7) and (-.5,-.05) .. (.05,.12);
 \end{tikzpicture}
-\bicaption{TN-V-008: movimento de Reidemeister III, passando um ramo pelo cruzamento dos outros dois.}{TN-V-008: Reidemeister move III, moving one branch across the crossing of the other two.}
-\alttext{Three strands form three pairwise crossings; one branch passes across the crossing of the other two while the crossing count is preserved.}
-\label{fig:tn-v-008}
+\bicaption{TN-V-006: movimento de Reidemeister I, com criação ou remoção de um curl.}{TN-V-006: Reidemeister move I, creating or removing a curl.}
+\alttext{A strand forms a single curl with one crossing; the overpassing branch is continuous and the underpassing branch is interrupted by a white gap.}
+\label{fig:tn-v-006}
 \end{figure}
 \begin{figure}[htbp]
 \centering
-Planar arc with a mirrored curl below the main arc and a single crossing marked by a white underpass halo.
-\bicaption{The mirror-image type-I curl, with the reflected orientation and crossing convention.}{TN-V-007: variante espelhada do movimento de Reidemeister I, com orientação refletida do curl.}
-\alttext{TN-V-007: mirror-image variant of Reidemeister move I, with reflected curl orientation.}
-\label{fig:tn-v-007}
+\begin{tikzpicture}[scale=.88,line cap=round,line join=round]
+\draw[link strand,very thick] (-2,0)--(-.45,0);
+\draw[link strand,very thick] (-.45,0) .. controls (0,0) and (.1,-1.1) .. (.8,-1.0) .. controls (1.55,-.9) and (1.5,.55) .. (.55,.62) .. controls (-.2,.7) and (-.5,.05) .. (.05,-.12);
+\end{tikzpicture}
+\bicaption{TN-V-009: variante espelhada do movimento de Reidemeister I.}{TN-V-009: mirror-image variant of Reidemeister move I.}
+\alttext{A strand forms a mirrored curl below the main arc, with one crossing and a white underpass gap.}
+\label{fig:tn-v-009}
 \end{figure}
 \begin{lemma}[Local preservation under Move I]
 \label{lem:type-I}
@@ -122,6 +123,17 @@ The earlier source SVG is not used in this proof; the current TikZ illustration 
 \alttext{Two branches meet in two transverse crossings; over-under data are indicated by the continuous overpassing branch and interrupted underpassing branch.}
 \label{fig:tn-v-007}
 \end{figure}
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[scale=.9,line cap=round,line join=round]
+\draw[link strand,very thick] (-2,.55)--(2,.55);
+\draw[under strand,very thick] (-2,-.55) .. controls (-.8,-.55) and (-.6,1.35) .. (0,.55) .. controls (.6,-.25) and (.8,-.55) .. (2,-.55);
+\draw[crossing halo,white,line width=4pt] (-.34,.55)--(.34,.55);
+\end{tikzpicture}
+\bicaption{TN-V-007: movimento de Reidemeister II, criando ou cancelando dois cruzamentos.}{TN-V-007: Reidemeister move II, creating or cancelling two crossings.}
+\alttext{Two branches form two transverse crossings; the over-under convention is shown by the continuous and interrupted strands.}
+\label{fig:tn-v-007}
+\end{figure}
 \begin{lemma}[Local preservation under Move II]
 \label{lem:type-II}
 An admissible type-II move preserves link type.
@@ -139,7 +151,7 @@ Move III involves three branches, each pair of which participates in a crossing.
 
 Admissibility requires a coherent height ordering of the three branches. In particular, the branch passing through the crossing region must remain above or below the other two in a way compatible with a spatial realization. A drawing with contradictory height data does not represent a type-III move of link diagrams.
 
-The TN-V-008 vector illustration is inserted below as the type-III schematic. Its geometric/topological correspondence and the AH.885 audit remain separate from this visual insertion.
+The TN-V-008 vector illustration above is a schematic for type III. Its geometric/topological correspondence and the AH.885 audit remain separate from this visual insertion.
 
 \begin{figure}[htbp]
 \centering
@@ -147,6 +159,17 @@ Three strands form a local triangular crossing arrangement with three pairwise c
 \bicaption{A type-III move moves one branch across the crossing of two others while preserving three pairwise crossings.}{TN-V-009: movimento de Reidemeister III, com um ramo passando pelo cruzamento dos outros dois.}
 \alttext{TN-V-009: Reidemeister move III, with one branch passing across the crossing of the other two.}
 \label{fig:tn-v-009}
+\end{figure}
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[scale=.9,line cap=round,line join=round]
+\draw[link strand,very thick] (-1.5,-1)--(1.5,1);
+\draw[under strand,very thick] (-1.5,1)--(1.5,-1);
+\draw[link strand,very thick] (0,-1.5)--(0,1.5);
+\end{tikzpicture}
+\bicaption{TN-V-008: movimento de Reidemeister III, passando um ramo pelo cruzamento dos outros dois.}{TN-V-008: Reidemeister move III, moving one branch across the crossing of the other two.}
+\alttext{Three strands form three pairwise crossings; one branch passes across the crossing of the other two while the crossing count is preserved.}
+\label{fig:tn-v-008}
 \end{figure}
 \begin{lemma}[Local preservation under Move III]
 \label{lem:type-III}

@@ -4,6 +4,9 @@ on:
     branches: [main]
     paths:
       - "verificadores/tn_v_008_generic_cell_over_under.py"
+      - "verificadores/tn_v_008_semialgebraic_candidate.py"
+      - "verificadores/tn_v_008_self_intersection_event_inventory.py"
+      - "verificadores/tn_v_008_self_intersection_event_incidence.py"
       - ".github/workflows/tn-v-008-generic-cell-over-under.yml"
   workflow_dispatch:
 permissions:

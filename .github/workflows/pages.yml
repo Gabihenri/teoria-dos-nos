@@ -215,14 +215,20 @@ jobs:
           find site -maxdepth 3 -iname '*certificado*' -o -path '*/certificados/*' | sort
           python - <<'PY'
           from pathlib import Path
-          required = [
-              Path('docs/indice-certificados.md'),
-              Path('site/indice-certificados/index.html'),
-          ]
-          for path in required:
-              if not path.is_file() or path.stat().st_size == 0:
-                  raise SystemExit(f'REQUIRED CERTIFICATE RESOURCE MISSING OR EMPTY: {path}')
-              print(f'OK {path} ({path.stat().st_size} bytes)')
+          page = Path('site/indice-certificados/index.html')
+          if not page.is_file():
+              raise SystemExit(f'REQUIRED PUBLISHED PAGE MISSING: {page}')
+          html = page.read_text(encoding='utf-8')
+          if len(html.strip()) == 0:
+              raise SystemExit(f'REQUIRED PUBLISHED PAGE IS EMPTY: {page}')
+          required_text = (
+              'Certificados de pesquisa',
+              'não equivale, por si só, a uma prova topológica',
+          )
+          for phrase in required_text:
+              if phrase not in html:
+                  raise SystemExit(f'REQUIRED CERTIFICATE PAGE TEXT MISSING: {phrase}')
+          print(f'OK published certificate index: {page} ({page.stat().st_size} bytes)')
           PY
 
       - name: Configurar Pages

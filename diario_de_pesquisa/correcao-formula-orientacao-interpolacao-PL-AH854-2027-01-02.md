@@ -173,3 +173,19 @@ Logo, o cruzamento A–C já existe geometricamente no estado inicial, mas ocorr
 Esta reconciliação não apaga os contatos interiores do filme: as 11 classes algébricas e 22 transições locais continuam registradas, e o ledger também conserva as duas incidências no parâmetro de fronteira. A AH.886 permanece homologada apenas para a preservação da contagem de cruzamentos projetados nas células abertas e adjacentes; não certifica ausência de contatos. A AH.854 continua **NÃO HOMOLOGADA** porque sua condição original de zero contatos e zero transições não foi satisfeita.
 
 Próxima questão técnica: separar, com um predicado independente de subdivisão, os contatos geométricos genuínos entre as três poligonais dos eventos de incidência criados apenas pela troca de pares de segmentos adjacentes. Nenhuma asserção de aceitação deve ser relaxada para obter essa classificação.
+
+
+## 14. Interpretação geométrica dos 11 eventos interiores — AH.7.893 (02/01/2027)
+
+A reconciliação AH.7.892 impede chamar as 22 mudanças locais de criação/destruição de cruzamentos geométricos. Em cada evento interior, o ledger associa duas incidências de segmentos adjacentes ao mesmo ponto geométrico; a contagem endpoint-inclusive do par de poligonais permanece constante nas células abertas adjacentes (AH.886) e a ordem over/under permanece A>B>C nos interiores das células (AH.888).
+
+A interpretação correta, no estado atual, é **transferência da incidência segmentar de um cruzamento persistente**: o ponto de interseção geométrica é representado, antes e depois do evento, por pares distintos de segmentos adjacentes. Assim:
+- 11 classes de ponto geométrico interior (AC=5, BC=6);
+- 22 incidências segmentares locais, duas por evento;
+- 22 mudanças do predicado estrito por par de segmentos;
+- nenhuma mudança na contagem endpoint-inclusive certificada nas células abertas;
+- a ordem vertical genérica é estável nas células abertas, mas os instantes algébricos ainda exigem o certificado local espacial correspondente.
+
+Essa interpretação é suportada pela combinação do ledger exato (AH.854 diagnóstico), reconciliação endpoint-inclusive AH.7.892, censo de células AH.886 e auditoria over/under AH.888. Ela **não** converte os eventos em “não contatos”: em cada instante algébrico há coincidência geométrica entre pontos de fios distintos. Portanto, para a asserção original de AH.854 que proíbe qualquer contato, os 11 eventos interiores continuam sendo contatos geométricos reais, não meros artefatos da subdivisão. O que é artefato da subdivisão é a contagem duplicada das duas incidências como dois pontos ou a interpretação das 22 mudanças locais como 22 nascimentos/mortes independentes.
+
+A conclusão adequada é: 11 contatos geométricos interiores persistentes/mediados por vértices, mais duas incidências de fronteira no ledger; a exigência de zero contatos continua não satisfeita. Não se afirma minimalidade do número 11 para outras homotopias ou filmes PL.

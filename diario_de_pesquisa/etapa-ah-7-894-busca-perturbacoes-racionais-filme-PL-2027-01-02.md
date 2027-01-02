@@ -159,3 +159,27 @@ Commit da implementação: `d5087108c525d876d01aea38d8596ee2069a7349`. CI de bus
 ## 12. Estado das Pages 53273717306 e 53273728241
 
 Ambas concluíram com falha na etapa “Verificar páginas essenciais”. O último comando registrado é `test -s site/certificados/index.html`, sugerindo que o HTML de entrada dos certificados não foi gerado no caminho esperado. A causa ainda precisa ser isolada; as duas execuções não publicaram artefato e, portanto, não há artefato para inspeção. A verificação do site servido permanece a cargo do autor no navegador.
+
+
+## 13. Resultado da CI de polinômios — run 53273901673
+
+A execução terminou com sucesso. Foram testados os 12 controles (Q_i(t)) de graus 1, 2 e 3, com perfis `independent` e `sparse`, escalas 1 e 3.
+
+| Grau | Perfil | Escala | Resultado | Primeira falha |
+|---:|---|---:|---|---|
+| 1 | independent | 1 | Rejeitado | AB, segmentos 1/0, determinante 1 |
+| 1 | independent | 3 | Rejeitado | AB, segmentos 1/0, determinante 1 |
+| 1 | sparse | 1 | Rejeitado | AB, segmentos 1/0, determinante 1 |
+| 1 | sparse | 3 | Rejeitado | AB, segmentos 1/0, determinante 1 |
+| 2 | independent | 1 | Rejeitado | AB, segmentos 1/0, determinante 1 |
+| 2 | independent | 3 | Rejeitado | AB, segmentos 1/0, determinante 1 |
+| 2 | sparse | 1 | Rejeitado | AB, segmentos 1/0, determinante 1 |
+| 2 | sparse | 3 | Rejeitado | AB, segmentos 1/0, determinante 1 |
+| 3 | independent | 1 | Rejeitado | AB, segmentos 1/0, determinante 1 |
+| 3 | independent | 3 | Rejeitado | AB, segmentos 1/0, determinante 1 |
+| 3 | sparse | 1 | Rejeitado | AB, segmentos 1/0, determinante 1 |
+| 3 | sparse | 3 | Rejeitado | AB, segmentos 1/0, determinante 1 |
+
+**Resumo:** 12 testados, 0 aprovados. Para os 12, o primeiro evento tem raiz simples, sinais exatos ((-1,0,-1,-1)) e extremo D certificado no interior do segmento AB. Classificação: `endpoint-on-opposite-segment` (contato inter-fios vértice–interior). Os isoladores racionais específicos e as contagens de polinômios livres de raízes constam no log da run `53273901673`; os números de polinômios sem raízes variam por candidato (1480–1494 de 2284).
+
+A conclusão é restrita aos 12 controles determinísticos. Não é uma busca exaustiva sobre coeficientes racionais, nem uma classificação global de todos os eventos em cada candidato. A CI confirma a execução do verificador exato para essa família, não uma prova geral sobre filmes PL. Não há candidato aprovado; inexistência/minimalidade não demonstradas; AH.854 não homologada; `Wh(C15)` em aberto.

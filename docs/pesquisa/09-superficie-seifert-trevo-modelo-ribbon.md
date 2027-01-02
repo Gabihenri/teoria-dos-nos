@@ -10,11 +10,11 @@ A auditoria abaixo verifica a característica de Euler, o número de componentes
 
 Denotem-se os dois discos de Seifert por (D_0,D_1), e as três bandas por (B_0,B_1,B_2). O grafo de retração tem
 [
-V=2,qquad E=3.
+V=2,\qquad E=3.
 ]
 A superfície obtida ao espessar o grafo com discos nos vértices e bandas nas arestas tem
 [
-chi=V-E=2-3=-1.
+\chi=V-E=2-3=-1.
 ]
 
 Para especificar a estrutura ribbon orientável, consideramos os seis semiarcos (darts)
@@ -41,9 +41,9 @@ Logo, a fronteira do espessamento tem uma componente, (b=1).
 
 A superfície é conexa e orientável por construção ribbon. Para uma superfície compacta, conexa e orientável de gênero (g), com (b) componentes de fronteira,
 [
-chi=2-2g-b.
+\chi=2-2g-b.
 ]
-Substituindo (chi=-1) e (b=1):
+Substituindo (\chi=-1) e (b=1):
 [
 -1=2-2g-1
 quadLongrightarrowquad

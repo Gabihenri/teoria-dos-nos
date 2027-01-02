@@ -127,7 +127,7 @@ def main():
     print("Vertex-mediated event points:",event_contacts)
     print("Unique vertex event points by strand pair:",contact_pairs)
     for row in event_rows: print("VERTEX_EVENT",row)
-    print("Each of the five vertex-mediated events preserves one geometric crossing")
+    print(f"Each of the {event_contacts} distinct vertex-mediated event points preserves one geometric crossing")
     print("for its strand pair on the adjacent open cells.")
     print("This certifies projected crossing-count preservation for this PL movie.")
     print("It does not certify over/under height order or ambient isotopy.")

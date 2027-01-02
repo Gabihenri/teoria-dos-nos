@@ -16,12 +16,13 @@ for name in required:
     assert p.is_file() and p.stat().st_size > 500, f"missing/empty editorial file: {p}"
 
 chapter_docs = sorted((ROOT / "docs" / "pesquisa").glob("[0-9][0-9]-*.md"))
-assert len(chapter_docs) == 35, f"expected 35 existing numbered chapter docs, found {len(chapter_docs)}"
-for n in range(1, 36):
+assert len(chapter_docs) == 36, f"expected 36 existing numbered chapter docs, found {len(chapter_docs)}"
+for n in range(1, 37):
     assert any(p.name.startswith(f"{n:02d}-") for p in chapter_docs), f"missing chapter {n:02d}"
 
 chapter_map = (BOOK / "chapter-map-pt.md").read_text(encoding="utf-8")
 assert "Quadrados de Milnor e Mayer" in chapter_map
+assert "Reticulados integrais de unidades e índices" in chapter_map
 assert "Capítulos 36–43" in chapter_map
 rows = {int(x) for x in re.findall(r"^\|\s*(\d{1,2})\s*\|", chapter_map, flags=re.M)}
 assert rows == set(range(1, 44)), f"chapter map must explicitly cover 1–43; got {sorted(rows)}"
@@ -68,7 +69,8 @@ for path in [
         assert "M920 430 L1020 375 M1040 365 L1130 315 M1150 305 L1400 155" in svg and "M920 190 L1240 365 M1260 375 L1400 470" in svg and "M920 370 L1400 370" in svg, "RIII After panel endpoints must be separated while preserving the horizontal overstrand"
 
 index = (BOOK / "index.md").read_text(encoding="utf-8")
-assert "35 documentos numerados" in index
+assert "36 documentos numerados" in index
+assert "Capítulo 36" in index
 assert "Capítulo 35" in index
 assert "Wh(C15)" in index and "em aberto" in index.lower()
 assert "Não enviada" in index
@@ -76,6 +78,7 @@ mkdocs = (ROOT / "mkdocs.yml").read_text(encoding="utf-8")
 assert "Livro — Volume I:" in mkdocs and "livro-volume-I/index.md" in mkdocs
 assert "audit-capitulos-01-06.md" in mkdocs and "ch04-translation-audit.md" in mkdocs
 assert "35-quadrados-de-milnor-mayer-vietoris-k-teoria.md" in mkdocs
+assert "36-reticulados-integrais-unidades-indices.md" in mkdocs
 pages = (ROOT / ".github" / "workflows" / "pages.yml").read_text(encoding="utf-8")
 assert "site/livro-volume-I/index.html" in pages
 assert "site/livro-volume-I/proposal-en/index.html" in pages
@@ -87,7 +90,7 @@ assert "Frente editorial prioritária — Livro, Volume I" in master
 
 print("PASS: 9 editorial dossier files exist and are non-empty, including the chapter 1–6 and chapter 4 translation audits.")
 print("PASS: chapter 4 English working translation exists and is explicitly marked unreviewed.")
-print("PASS: 35 numbered chapter documents verified; chapter map and proposal cover 1–43.")
+print("PASS: 36 numbered chapter documents verified; chapter map and proposal cover 1–43.")
 geometry_script = ROOT / "verificadores" / "reidemeister_diagram_geometry.py"
 assert geometry_script.is_file(), "missing Reidemeister geometry audit script"
 export_script = ROOT / "scripts" / "export_reidemeister_production.sh"

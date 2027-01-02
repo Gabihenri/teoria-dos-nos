@@ -460,6 +460,7 @@ def main():
         legacy_passed+=int(report["pass"])
     print("LEGACY_CANDIDATES_TESTED:",len(legacy_configs))
     print("LEGACY_CANDIDATES_PASSED:",legacy_passed)
+    print("AH.7.894 RUN 30 TARGET SELECTED: DIRECTED B4-normal-C6")
     print("DIRECTED CONTROL: normal B[4] shift against C[6]; targeted determinant orient(C6,C7,B4).")
     controls=directed_normal_B4_to_C6(states,1)
     movie=build_movie(states,controls)
@@ -471,6 +472,7 @@ def main():
           f"benign={targeted['benign_alignments']} events={len(targeted['all_events'])} "
           f"failures={len(targeted['failures'])} failures_by_type={targeted['failure_counts']}")
     print("DIRECTED B4-normal-C6 first_rejecting_event_json:",json.dumps(targeted["first_failure"],sort_keys=True,default=str))
+    print("DIRECTED B4-normal-C6 category_counts:",json.dumps(targeted["failure_counts"],sort_keys=True))
     print("DIRECTED B4-normal-C6 rejecting_events_json:",json.dumps(targeted["failures"],sort_keys=True,default=str))
 
     print("DIRECTED CONTROL: normal D-shift against AB; targeted condition F_D(t*) != 0.")

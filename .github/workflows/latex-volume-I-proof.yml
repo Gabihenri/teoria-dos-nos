@@ -185,23 +185,28 @@ jobs:
         run: |
           sudo apt-get update
           sudo apt-get install -y qpdf poppler-utils
-      - name: Inspect minimal tagged PDF
+      - name: Inspect minimal, master and English sample tagged PDFs
         if: always()
         shell: bash
         run: |
           set -euo pipefail
-          chmod a+r latex/volume-I/tests/pdfua-minimal-smoke.pdf
-          if [ -s latex/volume-I/tests/pdfua-minimal-smoke.pdf ]; then
-            pdfinfo latex/volume-I/tests/pdfua-minimal-smoke.pdf | tee /tmp/minimal-pdfinfo.txt
-            qpdf --qdf --object-streams=disable latex/volume-I/tests/pdfua-minimal-smoke.pdf /tmp/minimal-qdf.pdf
-            grep -a -n '/StructTreeRoot\|/Alt\|/S /Figure\|/S /Aside' /tmp/minimal-qdf.pdf | head -80
-            grep -E '^Tagged:[[:space:]]+yes$' /tmp/minimal-pdfinfo.txt
-            grep -a -q '/StructTreeRoot' /tmp/minimal-qdf.pdf
-            grep -a -q '/Alt' /tmp/minimal-qdf.pdf
-          else
-            echo "Minimal PDF not generated; inspect uploaded .log."
-            exit 1
-          fi
+          sudo apt-get update
+          sudo apt-get install -y qpdf poppler-utils
+          mkdir -p "$RUNNER_TEMP/pdfua-check"
+          for source in latex/volume-I/tests/pdfua-minimal-smoke.pdf latex/volume-I/main.pdf latex/volume-I/sample-en.pdf; do
+            test -s "$source"
+            dest="$RUNNER_TEMP/pdfua-check/$(basename "$source")"
+            cp "$source" "$dest"
+            test -r "$dest"
+            info="$dest.info"
+            qdf="$dest.qdf"
+            pdfinfo "$dest" | tee "$info"
+            qpdf --qdf --object-streams=disable "$dest" "$qdf"
+            grep -E '^Tagged:[[:space:]]+yes$' "$info"
+            grep -a -q '/StructTreeRoot' "$qdf"
+            grep -a -q '/Alt' "$qdf"
+            echo "PASS tagged structure: $source"
+          done
       - name: Always upload minimal PDF diagnostics
         if: always()
         uses: actions/upload-artifact@v4

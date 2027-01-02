@@ -1,0 +1,133 @@
+% Working English conversion of docs/pesquisa/05-no-trivial-e-enlace-de-hopf.md.
+% The diagrams remain excluded until their own mathematical and visual audit is complete.
+\chapter{The Unknot and the Hopf Link}
+\label{ch:unknot-hopf}
+
+\section{Objectives and conventions}
+
+This chapter develops two basic examples: the unknot and the positive Hopf link. They provide controlled tests for the interaction between diagrams, Reidemeister moves, fundamental groups, and polynomial invariants.
+
+A \emph{knot} is a simple closed curve embedded in \(S^3\); a \emph{link} is a finite disjoint union of such curves. A diagram is a regular projection equipped with overcrossing information. We write \(c(D)\) for the number of crossings of a diagram \(D\), and \(c(L)\) for the minimum crossing number among all diagrams of the link type \(L\).
+
+For the Jones polynomial we use the convention
+\[
+\delta=-A^2-A^{-2},\qquad
+V_L(q)=(-A^3)^{-w(D)}\langle D\rangle,\qquad q=A^{-4},
+\]
+where \(w(D)\) is the writhe and \(\langle D\rangle\) is the Kauffman bracket. For Alexander invariants, we distinguish the knot polynomial, defined up to units \(\pm t^k\), from the multivariable link polynomial, also considered up to Laurent units when nonzero. We do not identify multivariable specializations with univariate normalizations without stating the convention.
+
+\section{The unknot}
+
+The \emph{unknot} \(U\) is the ambient-isotopy class of a circle bounding an embedded disk in \(S^3\). Its crossing-free diagram gives
+\[
+c(U)=0.
+\]
+A curl in a diagram does not create a new knot type when the over/under data are compatible: it is removed by a Reidemeister I move.
+
+\subsection{Polynomial invariants}
+
+A Seifert surface for \(U\) may be chosen to be a disk. Since \(H_1(D^2;\mathbb Z)=0\), its Seifert matrix is empty. With the convention \(\det(\varnothing)=1\), we obtain
+\[
+\Delta_U(t)=1.
+\]
+For the crossing-free diagram, \(w(D)=0\), and the one-circle base case of the Kauffman bracket gives
+\[
+V_U(q)=1.
+\]
+These values agree with the base-case checks recorded in the research diary. Those checks are not a general diagram parser and do not prove invariance for arbitrary inputs.
+
+\section{The positive Hopf link}
+
+The positive Hopf link \(H=K_1\cup K_2\) is represented by the closure of the positive two-strand braid
+\[
+\widehat{\sigma_1^2}.
+\]
+The permutation associated with \(\sigma_1^2\) is the identity, so its closure has two components. Positivity here is fixed by the oriented braid convention; the working SVG illustration is not used as an independent certificate of crossing signs.
+
+\subsection{Linking number}
+
+Orient the two components compatibly with the positive braid. The linking number is
+\[
+\operatorname{lk}(K_1,K_2)
+=\frac12\sum_{c\text{ mixed}}\operatorname{sgn}(c),
+\]
+where the sum runs over crossings between distinct components. The braid diagram has two positive mixed crossings, hence
+\[
+\operatorname{lk}(K_1,K_2)=\frac12(1+1)=1.
+\]
+Reversing the orientation of exactly one component changes the sign; the absolute value remains \(1\). The two-component unlink has linking number zero. Thus the positive Hopf link is not isotopic to the unlink.
+
+\subsection{Minimal crossing number}
+
+The displayed braid diagram has two crossings. In any oriented diagram of a two-component link, the sum of the signs of mixed crossings is \(2\operatorname{lk}(K_1,K_2)\). A diagram with at most one crossing total would have at most one mixed crossing, so that sum would have absolute value at most \(1\). This contradicts
+\[
+\left|2\operatorname{lk}(K_1,K_2)\right|=2.
+\]
+Therefore \(c(H)\geq2\). Since the braid diagram has two crossings, we conclude
+\[
+c(H)=2.
+\]
+This argument uses invariance of linking number and its diagrammatic formula, not visual inspection alone.
+
+\subsection{Exterior and fundamental group}
+
+The exterior of the Hopf link is homeomorphic to \(T^2\times I\). Since \(T^2\times I\) deformation retracts onto \(T^2\),
+\[
+\pi_1(S^3\setminus H)\cong\pi_1(T^2)
+\cong\langle a,b\mid aba^{-1}b^{-1}=1\rangle
+\cong\mathbb Z^2.
+\]
+For the two-component unlink, the fundamental group of the complement is the free group \(F_2\). Both groups have abelianization \(\mathbb Z^2\), but they are not isomorphic: \(\mathbb Z^2\) is abelian whereas \(F_2\) is not. This illustrates the information lost by abelianization.
+
+\subsection{Multivariable Alexander invariant}
+
+Under the multivariable convention adopted in the research record, the universal abelian cover of the Hopf exterior \(T^2\times I\) is \(\mathbb R^2\times I\), which is contractible. The corresponding Alexander module is zero and its order is a unit:
+\[
+\Delta_H(x,y)\doteq1.
+\]
+The cellular description used in the verifier has
+\[
+d_1=\begin{pmatrix}x-1&y-1\end{pmatrix},
+\qquad
+d_2=\begin{pmatrix}1-y\\x-1\end{pmatrix},
+\qquad d_1d_2=0.
+\]
+The recorded argument identifies the kernel of \(d_1\) with the image of \(d_2\). This result is specific to the stated multivariable convention and is not a univariate specialization.
+
+\subsection{Jones polynomial}
+
+For the closure of the positive braid \(\sigma_1^2\), the writhe is \(w=2\), and the state sum gives
+\[
+\langle H\rangle=-A^4-A^{-4}.
+\]
+Using the normalization fixed in Section~\ref{ch:unknot}, we obtain
+\[
+\boxed{V_H(q)=-q^{1/2}-q^{5/2}.}
+\]
+The two-component unlink has
+\[
+V_{U_2}(q)=-(q^{1/2}+q^{-1/2}).
+\]
+Thus, in this convention, the Jones polynomial distinguishes the positive Hopf link from the unlink. The documented computation is implemented for encoded braid closures; it is not an independent implementation for arbitrary planar diagrams.
+
+\section{Comparison table}
+
+The following tables separate structural data from polynomial data. The Alexander entries use the multivariable convention stated above; the Jones entries use the braid and bracket normalization of Section~\ref{ch:unknot}.
+
+\input{chapters/ch05-table-unknot-hopf-unlink}
+
+\section{What these examples teach about invariants}
+
+\begin{enumerate}
+\item \textbf{An invariant may distinguish without classifying.} Linking number separates the Hopf link from the unlink, but it is not a complete link invariant.
+\item \textbf{The fundamental group may retain information lost by abelianization.} Here \(F_2\) and \(\mathbb Z^2\) have the same abelianization but are different groups.
+\item \textbf{Normalization matters.} The Jones expression depends on the variable and crossing convention. In the convention fixed here, mirroring corresponds to \(q\mapsto q^{-1}\).
+\item \textbf{Computational tests have a limited scope.} The recorded verifiers check specified identities and examples; they do not by themselves prove general invariance or process arbitrary diagrams.
+\item \textbf{Equal polynomials do not imply isotopy.} Alexander and Jones invariants are powerful but not complete.
+\end{enumerate}
+
+\section{Epistemic status and traceability}
+
+The classical ingredients used here are the definitions and standard properties of the unknot, the diagrammatic linking-number formula, the Hopf-link exterior, and the invariance of Alexander and Jones polynomials under the stated conventions. The specific computations are recorded in research Stages 512--515 and 554--555. Their CI checks validate the implemented test cases, not the general theorems.
+
+The diagrams remain schematic and are not treated as certificates of crossing signs. The Jones computation is implemented for the encoded braid closures considered here. Further bibliographic and orientation-convention review is required. No new classification theorem, completeness claim, originality claim, or priority claim is made.

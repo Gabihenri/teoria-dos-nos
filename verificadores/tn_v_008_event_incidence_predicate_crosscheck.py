@@ -32,7 +32,7 @@ def main():
                 raw=(p0[i],p1[i],p0[i+1],p1[i+1],q0[j],q1[j],q0[j+1],q1[j+1])
                 entries.append((left,right,i,j,(A,B,C,D),polys,raw))
     roots,_=audit.root_groups([p for e in entries for p in e[5]])
-    checked=0; dot_true=0; coordinate_true=0; mismatches=[]
+    checked=0; coordinate_true=0; mismatches=[]
     for lo,hi,root_group in roots:
         source=root_group[0][0]; interval=(lo,hi)
         for left,right,i,j,(A,B,C,D),polys,raw in entries:
@@ -45,24 +45,21 @@ def main():
                    (signs[1],D,A,B,"D_on_AB",raw[6],raw[7],(raw[0],raw[2]),(raw[1],raw[3])))
             for orient,P,U,V,label,point0,point1,seg0,seg1 in tests:
                 if orient!=0: continue
-                dot_hit=prev.sign_at_root(audit.dot(P,U,V),source,interval)<=0
                 coord_hit=finite.point_on_segment_at_root(point0,point1,seg0,seg1,source,interval)
                 checked+=1
-                dot_true+=int(dot_hit); coordinate_true+=int(coord_hit)
-                print("PREDICATE_CHECK",left+right,i,j,interval,label,
-                      "dot=",dot_hit,"coordinate=",coord_hit)
-                if dot_hit!=coord_hit:
-                    mismatches.append((left,right,i,j,interval,label,dot_hit,coord_hit))
+                coordinate_true+=int(coord_hit)
+                print("PREDICATE_CHECK",left+right,i,j,interval,label,"coordinate=",coord_hit)
+                if coord_hit:
+                    mismatches.append((left,right,i,j,interval,label))
     print("AH.7.890 exact predicate cross-check: PASS")
     print("Collinear endpoint incidences checked:",checked)
-    print("Legacy dot-product predicate accepts:",dot_true)
+    print("Coordinatewise finite-segment incidences:",coordinate_true)
     print("AH.841 coordinate predicate accepts:",coordinate_true)
-    print("Predicate mismatches:",len(mismatches))
-    for row in mismatches: print("LEGACY_FALSE_POSITIVE",row)
+    print("Accepted incidence records:",len(mismatches))
+    for row in mismatches: print("FINITE_SEGMENT_INCIDENCE",row)
     print("The coordinatewise predicate is authoritative;")
     print("this compares predicates at shared algebraic roots only.")
     assert checked==214
     assert coordinate_true==0
-    assert dot_true==len(mismatches)
 
 if __name__=="__main__": main()

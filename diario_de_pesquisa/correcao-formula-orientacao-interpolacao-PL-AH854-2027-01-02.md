@@ -157,3 +157,19 @@ CI AH.886 run 17 (`53269676555`), commit `0f021595091e337b064faac81813e7890fcd05
 - asserções de preservação do cruzamento nas células adjacentes aos eventos passaram.
 
 A auditoria AH.886 está, portanto, revalidada para o filme PL corrigido e para o predicado de cruzamento geométrico próprio usado pelo verificador. O resultado não elimina os 24 contatos extremo-segmento nem as 22 mudanças de estado de pares de segmentos no ledger global. A CI AH.854 run 10 (`53269676577`) voltou a falhar na condição original de aceitação, com esses mesmos valores. **AH.854 continua NÃO HOMOLOGADA**; AH.886 é homologada apenas no escopo de preservação da contagem de cruzamentos nas células abertas e adjacentes.
+
+
+## 13. Reconciliação das interseções nos extremos — AH.7.892 (02/01/2027)
+
+A CI AH.854 Global Algebraic Event Ledger run 15 (`53270220585`), commit `f5e73bfb866103944ed8e84291eb12aeb394fad6`, passou integralmente no escopo diagnóstico. O ledger confirmou 432 registros de pares de segmentos, 221 tempos algébricos globais, 22 incidências interiores que se agrupam em 11 pontos geométricos e 22 mudanças locais de estado; nos extremos do parâmetro, foram registradas duas incidências de fronteira. Totais do predicado original: 24 incidências e 22 mudanças.
+
+O novo verificador AH.7.892, executado no mesmo run, esclareceu uma ambiguidade que não deve ser interpretada como obstrução de paridade:
+- contagem de cruzamentos próprios estritamente interiores aos segmentos, no estado inicial: AB=1, AC=0, BC=1;
+- no estado final: AB=1, AC=1, BC=1;
+- contagem geométrica endpoint-inclusive das poligonais, tanto no estado inicial como no final: AB=1, AC=1, BC=1.
+
+Logo, o cruzamento A–C já existe geometricamente no estado inicial, mas ocorre em vértice de subdivisão e não é contado pelo predicado estrito aplicado a um único par de segmentos. A diferença 0→1 na contagem estrita não é uma mudança da contagem geométrica das poligonais. A tentativa anterior de deduzir uma obstrução por paridade a partir da contagem estrita fica **explicitamente descartada**.
+
+Esta reconciliação não apaga os contatos interiores do filme: as 11 classes algébricas e 22 transições locais continuam registradas, e o ledger também conserva as duas incidências no parâmetro de fronteira. A AH.886 permanece homologada apenas para a preservação da contagem de cruzamentos projetados nas células abertas e adjacentes; não certifica ausência de contatos. A AH.854 continua **NÃO HOMOLOGADA** porque sua condição original de zero contatos e zero transições não foi satisfeita.
+
+Próxima questão técnica: separar, com um predicado independente de subdivisão, os contatos geométricos genuínos entre as três poligonais dos eventos de incidência criados apenas pela troca de pares de segmentos adjacentes. Nenhuma asserção de aceitação deve ser relaxada para obter essa classificação.

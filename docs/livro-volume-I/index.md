@@ -111,7 +111,7 @@ A atualização abaixo substitui o registro anterior AH.844–847, que estava de
 - **AH.877–878 — domínios e grafos:** envoltórias convexas cobrem os traços completos; os dois grafos planares extraídos têm 15 vértices, 15 arestas, sequência de graus (1^6,2^6,4^3) e satisfazem Euler.
 - **AH.879 — isomorfismo marcado estrito:** CI `53212325699` (success) certifica que não há isomorfismo de grafos que preserve simultaneamente os seis extremos nomeados, os fios A/B/C, os cruzamentos AB/AC/BC e a orientação L→R. A ordem dos dois cruzamentos se inverte em cada fio. Essa obstrução é planar e não contradiz Reidemeister III em 3D.
 
-- **AH.889–890 — diagnóstico em atualização:** commit `d819381` atualizou os verificadores para os totais corrigidos e para comparar explicitamente os predicados. As novas CIs ainda precisam ser confirmadas; a diferença entre os quatro eventos AH.856 e os 214 registros AH.847 não está resolvida.\n\n### Limites que permanecem explícitos
+- **AH.889–890 — registro histórico substituído:** a reconciliação posterior AH.886 foi homologada na CI `53243850860`; ver a atualização de 02/01/2027 abaixo. AH.854 permanece separadamente não homologada.\n\n### Limites que permanecem explícitos
 
 1. **AH.854 continua não homologada.** AH.855–856 explicam a duplicidade de incidências por vértices PL, mas não apagam a falha da CI AH.854 nem certificam por si só a constância global dos cruzamentos e dos dados over/under.
 2. **O leque de seis extremos da AH.873/AH.875 está refutado como ponte para os fios completos pela AH.876.** Não se conclui que inexista outro homeomorfismo de discos.
@@ -279,3 +279,29 @@ A execução `53243685938` passou no verificador do censo corrigido: 108 tempos 
 ### Auditoria visual da tabela do Capítulo 5 — resultado (02/01/2027)
 
 A tabela reorganizada foi inspecionada no PDF contextual da execução `53243781345` (página 3, renderização a 120 dpi). As duas tabelas estão completas, legíveis e sem compressão, corte ou sobreposição. **APROVADA visualmente no teste contextual.** A aprovação é limitada à composição da tabela: não equivale à revisão matemática das normalizações, nem à integração do Capítulo 5 no `main.tex`.
+
+
+## Retomada editorial — Avanços 093–095 (02/01/2027)
+
+### Estado científico corrigido
+
+- **AH.886 — HOMOLOGADA, escopo estrito.** A CI `53243850860` concluiu com sucesso no código corrigido. O log confirma 108 tempos algébricos globais, 217 células abertas, contagem AB=AC=BC=1 em todas as células e quatro pontos de evento deduplicados (AB=0, AC=2, BC=2), preservando um cruzamento nas células abertas adjacentes. Esta conclusão certifica a preservação da contagem de cruzamentos projetados para o movimento PL testado; não certifica ordem over/under nos eventos nem isotopia ambiente.
+- **AH.854 — NÃO HOMOLOGADA.** A falha anterior registra 12 incidências de contato extremidade-segmento e 16 mudanças de estado de pares de segmentos. Esses números não são uma correspondência um-a-um. A próxima auditoria deve agrupar por raiz algébrica global, vértice e fio, sem relaxar as asserções existentes.
+- **C15 e Wh(C15) permanecem em aberto.** Não inferir identificação da colagem geométrica original com modelos auxiliares.
+
+### Livro e LaTeX
+
+- **CI LaTeX `53243781345` — concluída com sucesso.** Compilaram o documento mestre, os testes de ambientes matemáticos, a tabela do Capítulo 5 isolada e em contexto, os diagramas RI e a validação de PDF/fontes; o artefato foi carregado.
+- **Tabela do Capítulo 5 — APROVADA visualmente no teste contextual.** A inspeção da página 3 do PDF contextual confirmou colunas legíveis, distribuição adequada e ausência de cortes ou sobreposições. A aprovação é tipográfica, não uma liberação matemática/editorial do capítulo.
+- **Revisão matemática das convenções da tabela:** o texto-fonte do Capítulo 5 declara a normalização de Jones por \(\delta=-A^2-A^{-2}\), \(V_L(q)=(-A^3)^{-w(D)}\langle D\rangle\), \(q=A^{-4}\). Para o fecho positivo de \(\sigma_1^2\), \(w=2\) e \(\langle H\rangle=-A^4-A^{-4}\), o que produz \(V_H(q)=-q^{1/2}-q^{5/2}\). O unlink de duas componentes tem \(V_{U_2}(q)=-(q^{1/2}+q^{-1/2})\). Para Alexander, o capítulo usa o multivariável: \(\Delta_H(x,y)\doteq1\) e \(\Delta_{U_2}(x,y)=0\) na convenção declarada para enlaces separáveis. A tabela separa dados estruturais e polinomiais. Estas expressões estão coerentes com as convenções explicitadas no texto-fonte; a revisão bibliográfica/editorial independente continua necessária.
+- **Integração pendente:** `main.tex` ainda inclui somente capítulos 1–4. A tabela está em fragmento de trabalho e ainda não foi incorporada ao capítulo 5 completo. O capítulo 5 não está liberado integralmente.
+- O livro não foi submetido. PDF/UA e marcação semântica permanecem pendentes.
+
+### Próximas tarefas registradas
+
+1. Preparar o Capítulo 5 em LaTeX a partir do texto-fonte, integrando as duas tabelas somente após conferir notação, convenções e referências cruzadas.
+2. Fazer auditoria visual dedicada do capítulo completo no PDF, não apenas da tabela contextual; classificar cada objeto visual e reinspecionar correções.
+3. Implementar o ledger AH.854 por raiz algébrica global, com identidade de segmentos, incidências de vértices, estados antes/depois e deduplicação geométrica exata.
+4. Verificar a página pública servida após a CI Pages; o sucesso do push/CI não substitui a inspeção direta.
+
+**Limites vigentes:** C15 e \(\mathrm{Wh}(C15)\) em aberto; AH.854 não homologada; Capítulo 5 sem liberação integral; Volume I não submetido.

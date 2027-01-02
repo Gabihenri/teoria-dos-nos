@@ -27,3 +27,10 @@ A próxima investigação deve mapear os quatro pontos-evento aos determinantes,
 ## Estado após a reversão — 02/01/2027
 
 A tentativa de corrigir a chamada de `sign_at_root` no commit `d2766bf` trocou indevidamente a ordem dos argumentos e causou falha de execução; foi revertida no commit `577c14d`. As CIs AH.856 `53232525514`, AH.889 `53232525806` e AH.890 `53232525525` passaram no commit de reversão. A conclusão permanece **DIVERGÊNCIA ABERTA**. AH.856 agrupa raízes globais e contatos por coordenadas; AH.841 percorre raízes por determinante fonte. A aprovação das duas CIs não estabelece equivalência de enumeração nem de predicados. Próxima auditoria: gerar um ledger canônico por par de fios, índices de segmentos, polinômio fonte, intervalo isolador e as quatro orientações; agrupar raízes comuns com certificado exato e avaliar os quatro predicados coordenados nos mesmos objetos. Só então reconciliar eventos. AH.854 permanece não homologada.
+
+
+## Esclarecimento após AH.891 — 02/01/2027
+
+A frase histórica acima que descreve a divergência como aberta deve ser lida com escopo preciso. A AH.891 corrigiu e reconciliou os sinais de orientação e os produtos coordenados nos **mesmos 108 grupos de raízes e 214 combinações segmento-raiz**; ambas as rotinas aceitaram os mesmos oito registros de contato finito. A AH.889, no estado atual do verificador, também confirma os totais 108 / 4 / 8 / 4 e 0 / 8 / 206 / 214.
+
+Portanto, não permanece uma divergência de implementação do predicado para os registros examinados. O que continua em aberto é a **exaustividade e correspondência integral dos inventários**: demonstrar que o conjunto de raízes/eventos cobre todo o domínio temporal relevante, mapear cada registro-fonte com certificado algébrico canônico e justificar que nenhum evento foi omitido. A AH.891 não resolve essa questão de cobertura. AH.854 permanece não homologada; não se conclui constância global do diagrama nem isotopia ambiente.

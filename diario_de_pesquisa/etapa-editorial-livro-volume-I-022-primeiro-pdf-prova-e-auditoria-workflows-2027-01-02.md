@@ -64,3 +64,12 @@ A execução Pages `53226212137` terminou com sucesso, e uma execução posterio
 6. Confirmar diretamente a página pública após a publicação.
 
 A classe `book`, as fontes, a mancha e a entrelinha seguem escolhas provisórias de autor. A submissão Springer/AMS não ocorreu. A identificação da colagem original C15 e a classe em `Wh(C_{15})) continuam em aberto.
+
+
+## Aditamento — resultado da CI com estilos PT/EN corrigidos (02/01/2027)
+
+A CI 53226441201 (run 32, commit cb190a3ec55a996215ca5f74627942806299a5de) terminou com sucesso: documento mestre, smoke test de ambientes matemáticos, validação de fontes, .bbl, .ind e upload do artefato. O artefato 18436442438 foi baixado; o PDF principal tem 16 páginas, formato 6.5 × 9.5 in, todas as fontes incorporadas e Tagged: no. A compilação e o smoke test confirmam o preâmbulo com estilos semânticos PT/EN corrigidos. O ZIP não incluiu o PDF do smoke test porque o caminho de saída do segundo build não era o caminho de upload esperado.
+
+A CI 53226457543 passou no documento mestre, mas falhou no smoke test: ao usar work_in_root_file_dir: true, a ação mudou para a pasta tests/, onde input{preamble} não encontra o arquivo pai. O log confirmou esse caminho. A configuração do smoke test foi revertida para o mecanismo documentado working_directory: latex/volume-I, com root_file: tests/math-environments-smoke.tex, que já havia compilado com sucesso na CI 53226441201. O log dessa execução mostra que o PDF do smoke test é escrito no diretório de trabalho (latex/volume-I/math-environments-smoke.pdf), não em tests/. Corrigi o caminho de validação/upload para esse local e acrescentei test -s do PDF do smoke test no commit df3174f3b41b983e22a4b57ac84ce369e57c9b70. A CI 53226753380 foi enfileirada para testar essa correção.
+
+A auditoria de AH.885 permanece aberta. A CI 53226088409 (run 14) continua em execução no momento deste aditamento; não inferir sucesso ou falha a partir da demora. A correção do falso positivo de colinearidade está no commit 988d1b5e6fd6602ce88700d0e5d1e46176dbbf3.

@@ -21,7 +21,7 @@
 | Capítulos 35–43 | Planejamento editorial proposto; ainda sem arquivos de capítulo |
 | Proposta em inglês | Rascunho inicial; campos do formulário Springer mapeados, dados do autor pendentes |
 | Matriz de capítulos 1–43 | Criada; estados e lacunas explicitados |
-| Fonte LaTeX do Volume I | Estrutura criada em latex/volume-I; capítulo 4 convertido integralmente como amostra de trabalho; CI de prova compilou PDF e gerou BibTeX/índice. O build do commit mais recente está sendo revalidado após correção do diretório de trabalho. |
+| Fonte LaTeX do Volume I | Estrutura em latex/volume-I; capítulo 4 convertido integralmente como amostra de trabalho; prova LaTeX de 16 páginas compilada e revalidada (CI 53226753380, CI 53226831835 e CI 53228262574). O último PDF foi inspecionado; fontes incorporadas, BibTeX e índice gerados. PDF/UA ainda pendente. |
 | Bibliografia BibTeX | references.bib criado com três referências cujos metadados já foram auditados; expansão condicionada à auditoria das fontes. |
 | Diagramas vetoriais | 4 SVG diretamente relacionados aos fundamentos; 1 figura técnica adicional |
 | Numeração editorial de equações | Padronizada por capítulo no preâmbulo LaTeX; revisão de conteúdo permanece necessária. |
@@ -218,3 +218,16 @@ A execução 53226831835 terminou com sucesso e publicou o artefato [volume-I-la
 O Capítulo 4 recebeu a primeira aplicação do padrão visual científico: diagramas TikZ com curvas suaves, halo branco no ramo inferior, seta de orientação, cores sóbrias, mapa conceitual, caixas discretas para conceitos e resultados, e tabela com melhor espaçamento. A auditoria visual dedicada está em diario_de_pesquisa/auditoria-visual-volume-I-capitulo-04-2027-01-02.md. Inventário bilíngue e alt text: latex/volume-I/figures/alt-text.md.
 
 Os oito itens incluídos no documento mestre estão classificados provisoriamente como CORRIGIR até a nova compilação e inspeção visual item a item. Nenhum item será aprovado apenas por passar na CI. A página pública também precisa ser conferida diretamente após o deploy. PDF/UA continua pendente.
+
+### Resultado final da auditoria visual — 02/01/2027
+
+A classificação provisória CORRIGIR dos oito itens foi encerrada após inspeção do PDF de prova, sem apagar o histórico das etapas anteriores. O inventário dedicado registra as correções e os resultados item a item. **Estado atual: 8/8 objetos aprovados quanto à composição visual**, com base nas provas CI 53227944809 e CI 53228262574. A última execução corrigiu a referência residual à Figura 4.2 e a inspeção visual da página 9 confirmou a legenda bilíngue, o halo do subcruzamento, o ramo superior e os rótulos. O Lema 4.1 permanece inteiro na página após correção de paginação.
+
+A aprovação é estritamente visual/composicional; não representa homologação matemática integral dos enunciados, aprovação da tradução ou liberação para submissão. Permanecem pendentes: revisão matemática independente, tradução integral e revisão linguística, PDF/UA e acessibilidade semântica. O PDF informa `Tagged: no`. A AH.854 continua não homologada; a identificação original da colagem C15 e a classe em `Wh(C15)` permanecem em aberto.
+
+- [Auditoria visual dedicada — inventário, histórico das classificações provisórias e resultado final 8/8](../../diario_de_pesquisa/auditoria-visual-volume-I-capitulo-04-2027-01-02.md)
+- [Etapa editorial 025 — fechamento da prova corrigida](../../diario_de_pesquisa/etapa-editorial-livro-volume-I-025-auditoria-visual-prova-corrigida-2027-01-02.md)
+- [CI 53228262574 — prova LaTeX corrigida](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/53228262574)
+
+**Histórico preservado:** a seção “Nova prioridade visual” acima registra a classificação provisória CORRIGIR que vigorava antes da inspeção do PDF. Ela é substituída, para fins de estado atual, por esta seção de resultado final; os registros das etapas 023 e 024 permanecem como histórico das correções e da primeira inspeção.
+

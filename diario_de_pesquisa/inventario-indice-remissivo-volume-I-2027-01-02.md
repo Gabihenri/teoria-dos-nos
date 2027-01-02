@@ -234,3 +234,38 @@ A leitura das fontes LaTeX dos capítulos 17–22 resultou em **37 macros `\\ind
 - A tentativa de abrir diretamente `https://gabihenri.github.io/teoria-dos-nos/livro-volume-I/` falhou: a URL não ficou acessível nesta sessão. Não declaro verificação direta do site público.
 - **Build 257** — run `53263213177`, commit `347e8275`, em execução na última consulta; inclui as 37 macros dos capítulos 17–22. Ainda sem PDF/artefato final.
 - **Pages 5156** — run `53263213094`, commit `347e8275`, pendente na última consulta; é a publicação que inclui a página editorial atualizada até 121 macros nos capítulos 1–22.
+
+## Curadoria efetiva dos capítulos 23–28 (02/01/2027)
+
+A leitura direta dos seis arquivos LaTeX dos capítulos 23–28 resultou em **35 macros `\\index{...}`**. As inserções acompanham definições, teoremas, construções e invariantes que estruturam cada capítulo; não foram repetidas mecanicamente nas ocorrências subsequentes.
+
+| Capítulo | Entradas inseridas | Local no fonte LaTeX |
+|---:|---|---|
+| 23 | `character!cyclotomic evaluation`; `cyclotomic unit`; `unit!logarithmic map`; `character!complex conjugation`; `group ring!augmentation`; `unit lattice!logarithmic embedding` | `ch23-bass-character-evaluations-c7.tex`, linhas 4, 20, 21, 22, 26 e 30; avaliação dos Bass units e mapa logarítmico real. |
+| 24 | `cyclotomic field!maximal real subfield`; `Dirichlet unit theorem`; `minimal polynomial`; `field discriminant`; `unit!logarithmic embedding`; `regulator`; `unit group!fundamental units` | `ch24-real-cyclotomic-subfield-c7.tex`, linhas 4, 9, 26, 32, 47 (duas entradas) e 67; subcampo real, unidade, discriminante e regulador candidato. |
+| 25 | `unit group!finite index`; `real embedding`; `algebraic number!isolating interval`; `unit!logarithmic determinant`; `unit!multiplicative independence`; `interval arithmetic` | `ch25-cyclotomic-unit-independence-c7.tex`, linhas 10, 12 (duas entradas), 33, 46 e 48; isolamento racional e certificado do determinante logarítmico. |
+| 26 | `ring of integers!integral basis`; `Galois group!action on units`; `unit group!fundamental units`; `unit group!index one`; `regulator`; `unit lattice` | `ch26-cyclotomic-unit-index-c7.tex`, linhas 30 (duas entradas), 58, 99, 104 e 138; base integral, ação de Galois e identificação da base fundamental. |
+| 27 | `group algebra!rational decomposition`; `Whitehead group!trivial units`; `field norm!relative norm`; `lattice!determinant`; `Hasse unit index` | `ch27-bass-determinant-c7.tex`, linhas 19, 27, 30, 97 e 111; decomposição racional, norma relativa e comparação de reticulados. |
+| 28 | `ring!fiber product`; `Milnor square`; `algebraic K-theory!Mayer--Vietoris sequence`; `finite field!residue field`; `SK1`; `Bass unit!Milnor-square compatibility` | `ch28-milnor-square-c7.tex`, linhas 20, 60, 62, 80, 84 e 88; quadrado cartesiano, sequência exata e condição de colagem. |
+
+**Contagem acumulada:** 156 macros nos capítulos 1–28: 12 preexistentes nos capítulos 1–4, 36 inseridas nos capítulos 5–10, 36 nos capítulos 11–16, 37 nos capítulos 17–22 e 35 nos capítulos 23–28. Contagem de comandos no fonte, não de termos únicos renderizados: o MakeIndex consolida entradas iguais e páginas.
+
+### Hierarquia e cautelas
+
+- Subentradas separam as especializações conceituais: avaliações por caracteres, unidades, embeddings, grupos de Whitehead e compatibilidade do quadrado de Milnor.
+- Não foram inseridas remissivas `see` adicionais; não há neste bloco sinônimos independentes com vantagem editorial clara.
+- O capítulo 26 atribui o resultado de base fundamental ao teorema/tabela externa citada, não ao verificador computacional.
+- O capítulo 27 mantém a ressalva de que o determinante 18 descreve a sub-rede das unidades Bass sob a identificação indicada; não prova que elas formem uma base integral de `Wh(C_7)`.
+- O capítulo 28 registra a condição de colagem do quadrado de Milnor, sem afirmar geração integral de `K_1(R)` ou `Wh(C_7)`.
+- Nada disso resolve a colagem geométrica C15 nem `Wh(C15)`, que continuam em aberto.
+
+## Build 257 e Pages 5160 (02/01/2027)
+
+- **Build 257** — run `53263213177`, commit `347e8275`, sucesso; artefato `18452275054`; PDF de 215 páginas.
+- O PDF contém e confirma as entradas dos capítulos 17–22 no índice. Foram conferidas no texto extraído, entre outras, `Whitehead criterion`, `Whitehead group`, `Whitehead torsion`, `Bass unit`, `mapping cylinder`, `Seifert geometry` e `rational Euler number`.
+- Inspeção visual dedicada das páginas físicas 214–215 (páginas impressas 196–197): a página 214 mantém duas colunas legíveis, com recuos coerentes; a página 215 contém quatro entradas finais no alto da página e grande área em branco. Não há corte nem sobreposição; a última página é esparsa, mas a composição está íntegra.
+- PDF de 215 páginas; `Tagged: no` (PDF/UA pendente). BibTeX: 19 entradas, zero warnings. Nenhuma referência/citação indefinida.
+- Overfulls residuais: 0,31857 pt (cap. 21, linha 14); 0,10214 pt (cap. 30, linhas 179–182); 3,70724 pt (cap. 33, linhas 6–12); 1,30823 pt (cap. 41, linhas 48–59). Não houve alteração material em relação ao build 250.
+- **Limite:** build 257 antecede a curadoria dos capítulos 23–28. Não valida as 35 macros inseridas nesta rodada.
+- **Pages 5160** — run `53263351826`, commit `c9504118`, sucesso; artefato `18451252664`. O artefato HTML foi gerado para a versão editorial que registrava 121 macros até os capítulos 22; é anterior às novas inserções 23–28.
+- A tentativa de acesso direto ao site público deve ser repetida após a publicação da atualização corrente. A inspeção de artefato Pages não substitui a verificação direta da URL.

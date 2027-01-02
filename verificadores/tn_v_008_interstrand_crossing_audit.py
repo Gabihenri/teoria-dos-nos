@@ -88,8 +88,15 @@ def root_groups(polys):
     return result,len(records)
 
 
-def dot(P,U,V):
-    return sp.Poly(sum((P[k]-U[k])*(P[k]-V[k]) for k in range(2)),T)
+def coordinate_products(P,U,V):
+    # Exact coordinatewise closed-segment criterion.
+    return tuple(sp.Poly(sp.expand((P[k]-U[k])*(P[k]-V[k])),T)
+                 for k in range(2))
+
+
+def on_closed_segment_at_root(P,U,V,source,interval):
+    return all(prev.sign_at_root(poly,source,interval)<=0
+               for poly in coordinate_products(P,U,V))
 
 
 def length2(U,V):
@@ -139,11 +146,11 @@ def main():
                     # Orientation-to-point correspondence:
                     # orient(C,D,A) tests A on CD; orient(C,D,B) tests B on CD;
                     # orient(A,B,C) tests C on AB; orient(A,B,D) tests D on AB.
-                    tests=((signs[2],dot(A,C,D)),(signs[3],dot(B,C,D)),
-                           (signs[0],dot(C,A,B)),(signs[1],dot(D,A,B)))
+                    tests=((signs[2],A,C,D),(signs[3],B,C,D),
+                           (signs[0],C,A,B),(signs[1],D,A,B))
                     hit_labels=[]
-                    for label,(orient,dp) in zip(("A_on_CD","B_on_CD","C_on_AB","D_on_AB"),tests):
-                        if orient==0 and prev.sign_at_root(dp,source,root_interval)<=0:
+                    for label,(orient,P,U,V) in zip(("A_on_CD","B_on_CD","C_on_AB","D_on_AB"),tests):
+                        if orient==0 and on_closed_segment_at_root(P,U,V,source,root_interval):
                             endpoint_contacts+=1
                             hit_labels.append(label)
                     if hit_labels:

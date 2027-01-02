@@ -223,3 +223,14 @@ A leitura das fontes LaTeX dos capítulos 17–22 resultou em **37 macros `\\ind
 - A torção de Whitehead de uma equivalência celular específica entre (L(7,1)) e (L(7,2)) continua sem coordenadas explícitas. O cálculo de `Wh(C_7)` não resolve esse problema.
 - A identificação da colagem C15 e `Wh(C15)` permanecem em aberto.
 - O build 250 ainda não terminou; a paginação e a renderização das novas entradas 11–22 não estão validadas por PDF nesta rodada.
+
+## Verificação do build 250 e Pages 5146 (02/01/2027)
+
+- **Build 250** — run `53263001653`, commit `e7812c41`, sucesso; PDF de 214 páginas, artefato `18450878544`. O MakeIndex gerou índice e as entradas dos capítulos 11–16 foram confirmadas no PDF. As páginas físicas 213–214 foram renderizadas e inspecionadas: duas colunas na primeira, continuação em uma coluna na segunda, recuos e hierarquia legíveis, sem cortes/colisões. As remissivas `Seifert genus, see genus` e `trefoil, see knot` aparecem corretamente.
+- BibTeX: 19 itens, zero warnings; nenhuma referência/citação indefinida.
+- Overfulls residuais: 0,31857 pt (cap. 21); 0,10214 pt (cap. 30); 3,70724 pt (cap. 33); 1,30823 pt (cap. 41), sem mudança em relação ao build 243.
+- **Limite:** build 250 é anterior às 37 macros dos capítulos 17–22; valida apenas as inserções até o capítulo 16. Auditoria dedicada: [build 250 — índice e inspeção visual](auditoria-indice-remissivo-build250-2027-01-02.md).
+- **Pages 5146** — run `53263041211`, commit `3f4c3dda`, sucesso; artefato `18451521422`. O HTML `livro-volume-I/index.html` foi inspecionado e contém o estado de 84 macros nos capítulos 1–16. É anterior à curadoria 17–22.
+- A tentativa de abrir diretamente `https://gabihenri.github.io/teoria-dos-nos/livro-volume-I/` falhou: a URL não ficou acessível nesta sessão. Não declaro verificação direta do site público.
+- **Build 257** — run `53263213177`, commit `347e8275`, em execução na última consulta; inclui as 37 macros dos capítulos 17–22. Ainda sem PDF/artefato final.
+- **Pages 5156** — run `53263213094`, commit `347e8275`, pendente na última consulta; é a publicação que inclui a página editorial atualizada até 121 macros nos capítulos 1–22.

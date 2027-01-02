@@ -158,3 +158,12 @@ A AH.854 permanece **NÃO HOMOLOGADA**: sua asserção original de zero contatos
 
 
 **Nota de versão:** o nome do arquivo preserva a trilha histórica `12-contatos-16-transicoes`; o título e o conteúdo atuais usam a reconciliação corrigida após a correção da interpolação PL: 12 pontos geométricos distintos e 22 transições locais.
+
+## 11. Revalidação espacial e ordem over/under — 02/01/2027
+
+A correção da interpolação foi seguida pela reexecução de dois certificados espaciais independentes:
+
+- **AH.7.881**, run 2 `53268655011`, sucesso no commit `46e3ac44ea2344affa9d7189700a4aa7de1a9765`: AH.853 (cobertura de eventos de auto-interseção), AH.851 (incidência exata em extremos), AH.858 (levantamento espacial PL) e AH.881 (hipóteses de isotopia relativa) passaram. Foram verificados 6 extremos marcados fixos, 38 trajetórias de vértices PL, caixa uniforme ([-100,100]^2), níveis (z_A=2,z_B=1,z_C=0), separações verticais mínimas AB=1, BC=1, AC=2. A conclusão do verificador é uma isotopia ambiente da tangle PL levantada em (mathbb R^3), relativa aos seis extremos marcados.
+- **AH.7.888**, run 4 `53269302894`, sucesso no commit `4162bdbc68c05ca99058f1ad23dcaf689f15f1d5`: 222 células abertas e 666 observações de cruzamento; ordem vertical estável A sobre B, A sobre C e B sobre C em todas as células.
+
+Esses certificados dão suporte à conclusão espacial do filme PL TN-V-008 corrigido, mas têm escopos próprios: AH.881 usa os verificadores de embedding/auto-interseção e extensão relativa; AH.888 cobre os cruzamentos genéricos nos interiores das células. Nenhum deles satisfaz a asserção original de AH.854 que exige zero contatos e zero transições. Assim, **a isotopia ambiente da tangle levantada está demonstrada no escopo dos certificados AH.851/AH.853/AH.858/AH.881**, enquanto a homologação AH.854 como ledger sem eventos continua em aberto. A identificação do filme com uma forma normal independente do capítulo 33 ponto a ponto também não é afirmada.

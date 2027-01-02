@@ -10,7 +10,8 @@ def load(name,path):
     return mod
 
 group=load("group","verificadores/tn_v_008_global_event_point_grouping.py")
-inc=group.inc; audit=group.audit; prev=group.prev; inv=group.inv
+inc=load("finite_incidence","verificadores/tn_v_008_finite_segment_incidence.py")
+audit=group.audit; prev=group.prev; inv=group.inv
 
 def main():
     states=inv.states_on_common_disk()

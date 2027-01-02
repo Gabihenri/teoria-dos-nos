@@ -238,3 +238,13 @@ A lacuna agora está visualmente mais curta e proporcional que na versão de lar
 A lacuna curta e a ponte são mais proporcionais e o curl espelhado está legível. Porém, a legenda inferior também ultrapassa a margem direita e é cortada. A seta do arco simples e a seta do arco espelhado estão visíveis, mas a apresentação bilíngue deixa a legenda longa demais para a largura disponível. **Classificação: CORRIGIR** por corte de legenda; não liberar.
 
 A inspeção não altera o estado de PDF/UA e não prova isotopia ambiente.
+
+## 23. TN-V-006 — reinspeção após correção de legenda (execução 53240090759)
+
+Artefato `volume-i-reidemeister-production-pdf-eps`, ID `18441669708`, arquivo `reidemeister-I.pdf`. A legenda inferior em duas linhas está integralmente dentro da área de página, sem corte. A lacuna é curta e localizada; a ponte contínua é legível. O cruzamento e a orientação estão visualmente distinguíveis. **Classificação: APROVADO (visual do PDF de produção)**. Esta aprovação não certifica por si só a isotopia nem libera o capítulo inteiro.
+
+## 24. TN-V-009 — reinspeção após correção de legenda (execução 53240090759)
+
+Mesmo artefato, arquivo `reidemeister-I-mirror.pdf`. A legenda em duas linhas está dentro da página, sem corte; o curl refletido, a lacuna curta e a orientação são distinguíveis. A seta de orientação acompanha a extremidade do arco refletido. **Classificação: APROVADO (visual do PDF de produção)**. Esta aprovação não certifica por si só a isotopia nem libera o capítulo inteiro.
+
+**Escopo:** aprovação apenas dos dois desenhos RI no PDF exportado. A validação no site público ainda depende de inspeção direta da página após Pages. O gate visual do restante do Capítulo 5 permanece ativo.

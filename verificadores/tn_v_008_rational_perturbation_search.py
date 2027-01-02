@@ -196,3 +196,5 @@ if __name__=="__main__":
 # Re-run after per-strand subdivision cardinality fix.
 
 # Re-run with exact isolating intervals for first failing determinant.
+
+# Re-run: include isolating intervals in diagnostic output.

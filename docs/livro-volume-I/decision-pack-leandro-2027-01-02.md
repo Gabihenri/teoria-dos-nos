@@ -320,3 +320,61 @@ Fontes oficiais atualizadas:
 - O artefato corresponde ao HEAD consultado. Essa verificação do artefato não equivale a teste HTTP externo do domínio público.
 
 Nenhum contato foi acionado, nenhum convite foi enviado, nenhuma proposta foi submetida e nenhuma licença/capa foi aprovada para produção.
+
+
+## Pacote final de decisão e cadastro — estado consolidado (02/01/2027)
+
+### Proposta editorial consolidada (para decisão do autor; não submissão)
+- **Obra:** *Teoria dos Nós — Volume I: Fundamentos, invariantes e estruturas algébricas*.
+- **Autor:** Leandro Sabino dos Santos.
+- **Natureza:** monografia acadêmica em 43 capítulos, de diagramas e movimentos de Reidemeister a invariantes, espaços lens e torções de Reidemeister/Whitehead.
+- **Estado:** mestre em LuaLaTeX; amostra EN dos capítulos 1–4 e capítulo avançado 38 aprovada apenas na auditoria visual do artefato build355. Não é ainda amostra final científica/editorial.
+- **Ressalvas:** identificação geométrica da colagem integral C15 e classe original em Wh(C15) permanecem em aberto; AH.854 não homologada; sem alegações de inexistência ou minimalidade.
+- **Decisão:** não submeter antes da revisão independente, revisão bibliográfica/linguística, validação final da amostra, acessibilidade e decisões contratuais.
+
+### Metadados para eventual cadastro
+| Campo | Proposta | Estado |
+|---|---|---|
+| Título | Teoria dos Nós — Volume I: Fundamentos, invariantes e estruturas algébricas | A aprovar |
+| Autor | Leandro Sabino dos Santos | Confirmar forma editorial |
+| Idioma principal | Português | Proposto |
+| Idioma da amostra | Inglês | Parcial |
+| Tipo | Monografia acadêmica | Proposto |
+| Área | Matemática; topologia geométrica e algébrica | Proposto |
+| Palavras-chave | teoria dos nós; movimentos de Reidemeister; invariantes; espaços lens; torção de Whitehead | Proposta |
+| Ano | 2027 | Proposto |
+| ISBN / DOI | Não atribuídos | Não inventar |
+| Editora / série | Em aberto | Aguardar decisão |
+| Direitos / licença | Em aberto | Aguardar contrato |
+
+**Resumo proposto:** Esta monografia desenvolve uma introdução encadeada à teoria dos nós, começando por diagramas, equivalência ambiente e movimentos de Reidemeister, e avançando por invariantes algébricos e topológicos, superfícies de Seifert, grupos de nós, cirurgias em espaços lens e torções de Reidemeister e Whitehead. O texto combina demonstrações, exemplos computacionais exatos e auditorias explícitas do alcance de cada verificação. Resultados estabelecidos, verificações auxiliares, conjecturas e problemas em aberto são distinguidos, com atenção especial aos limites de modelos algébricos auxiliares na questão da colagem integral C15.
+
+### Checklist de cadastro — não executado
+- [ ] Aprovar título, subtítulo e forma editorial do autor.
+- [ ] Aprovar editora/série e formatos impresso/digital.
+- [ ] Obter requisitos oficiais atuais para proposta de monografia.
+- [ ] Concluir revisão matemática independente e registrar respostas.
+- [ ] Concluir revisão linguística e bibliográfica integral.
+- [ ] Aprovar amostra final e versão integral correspondente.
+- [ ] Validar PDF final, estrutura de acessibilidade, alt text, fontes e metadados.
+- [ ] Definir dimensões, papel, lombada, orçamento e prova de produção.
+- [ ] Aprovar capa, contracapa e prova.
+- [ ] Decidir direitos, licença, autoarquivo e acesso aberto conforme contrato.
+- [ ] Conferir resumo, palavras-chave, sumário, biografia e arquivos exigidos.
+- [ ] Somente após autorização explícita, preencher cadastro; nenhum envio automático.
+
+### AH.7.894 — condição local necessária para evitar o contato B/C [4,6]
+Seja (u(t)=C_7(t)-C_6(t)) e (F(t)=\det(u(t),B_4(t)-C_6(t))). Para a família (B_4(t)=B_4^{\rm lin}(t)+t(1-t)Q(t)), o determinante é
+[
+F_Q(t)=F_0(t)+t(1-t)\det(u(t),Q(t)).
+]
+Se o evento limite ocorre em (t=0), com (F_0(0)=0), então
+[
+F_Q'(0)=F_0'(0)+\det(u(0),Q(0)).
+]
+Assim, para afastar a raiz para o lado de sinal desejado \(\sigma\in\{-1,1\}\), é necessário
+[
+\sigma\big(F_0'(0)+\det(u(0),Q(0))\big)>0.
+]
+Para (Q=\alpha u+\beta Ju), a componente tangencial não altera o determinante: (\det(u,\alpha u)=0); a normal contribui (\beta\|u\|^2). Logo a condição local torna-se (\sigma(F_0'(0)+\beta\|u(0)\|^2)>0). Isso explica a falha do controle tangencial isolado. Os controles normal e combinado testados também falharam globalmente: o determinante exato ainda teve raiz no intervalo aberto e o classificador confirmou incidência interior B/C [4,6]. A desigualdade de primeira ordem é necessária localmente, não suficiente em todo o intervalo; também é preciso controlar o parâmetro projetivo e todos os demais pares/degenerações. Os resultados atuais não provam obstrução para toda a família de controles polinomiais racionais; apenas rejeitam os controles executados. O próximo passo legítimo é resolver as desigualdades de sinal e incidência como restrições semialgébricas em (Q(0)), depois certificar globalmente por isolamento exato de raízes.
+

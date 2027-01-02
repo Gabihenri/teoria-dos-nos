@@ -98,3 +98,32 @@ Durante a leitura do texto extraído, foi detectada uma referência residual à 
 ## 10. Verificação final da referência e aprovação visual — CI 53228262574
 
 A CI 53228262574, baseada no commit 586d867, concluiu com sucesso compilação, smoke test matemático, instalação dos utilitários PDF, validação de fontes e upload do artefato 18435704602. O PDF final mantém 16 páginas, formato 6.5 × 9.5 in e Tagged: no. pdffonts confirma incorporação de todas as fontes. A extração de texto não contém mais “original working Figure 4.1”; o parágrafo agora referencia “Figure 4.2”. A página 9 foi renderizada e aberta: Figura 4.2, legenda PT/EN, halo, ramo superior e rótulos estão legíveis; o Lema 4.1 continua inteiro na mesma página. Resultado: 8/8 objetos visuais inspecionados e aprovados quanto à composição visual nesta prova. Isso não equivale a revisão matemática integral, aprovação da tradução, PDF/UA ou verificação direta da página pública. A URL pública ainda não abriu pelo navegador nesta sessão, apesar de o workflow Pages do commit 586d867 ter concluído com sucesso.
+
+
+## 9. Reinspeção após correção da quebra — CI 53228235180
+
+A CI 53228235180 terminou com sucesso no commit 85b4c53fb088e1bb64218d00295a4b651f37c805. Artefato: [volume-I-latex-proof](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/53228235180/artifacts/18435764441). O PDF principal tem 16 páginas, 468 × 684 pt (6.5 × 9.5 in), todas as fontes incorporadas e Tagged: no; o smoke test PT/EN tem 2 páginas. Os arquivos .bbl e .ind foram gerados.
+
+O PDF foi extraído do artefato e inspecionado em páginas individuais:
+- página 1 do capítulo (PDF p. 7): caixa conceitual, quebra e contraste corretos;
+- PDF p. 8: mapa do capítulo, setas, rótulos e legenda PT/EN legíveis;
+- PDF p. 9: figura de cruzamento, halo branco e dados over/under legíveis; Lema 4.1 agora aparece integralmente na mesma página;
+- PDF p. 10: Lema 4.3, demonstração e observação;
+- PDF p. 11: Lema 4.5, demonstração e observação;
+- PDF p. 12: Proposição 4.7, prova e equações numeradas;
+- PDF p. 13: Tabela 4.1, colunas, sombreamento, valores e legenda PT/EN;
+- PDF p. 14: estado epistemológico e dependências.
+
+A quebra do Lema 4.1 observada no artefato anterior foi corrigida aumentando a reserva vertical antes de lemas e proposições para 10 linhas-base. No PDF novo, o enunciado não fica dividido entre páginas. A inspeção confirma os oito objetos do inventário com boa legibilidade e consistência tipográfica. O registro figures/alt-text.md foi atualizado para APROVADO na prova PDF CI 53228235180. **Os oito objetos são aprovados como elementos visuais desta prova**, não como aprovação matemática/editorial integral do capítulo.
+
+### Estado da publicação pública
+
+A execução GitHub Pages 53227657065 terminou com success. Seu artefato github-pages (ID 18437285537) foi baixado e o HTML gerado em livro-volume-I/latex-source/index.html foi inspecionado: contém o título da página LaTeX, o identificador de CI 53226831835, a ressalva PDF/UA e a nota de política Springer. Isso verifica o conteúdo construído e publicado pela ação. A abertura HTTP direta da URL pública pelo navegador disponível nesta sessão retornou “URL is not accessible via this tool”; portanto, não alego verificação independente do conteúdo servido ao navegador. A URL pública a conferir manualmente é https://gabihenri.github.io/teoria-dos-nos/livro-volume-I/latex-source/.
+
+### Classificação atualizada
+
+- Objetos visuais 1–8: **APROVADOS na prova PDF 53228235180**.
+- Tipografia matemática e ambientes: **compilados e inspecionados**; a CI smoke test confirma os ambientes EN/PT.
+- PDF/UA e marcação semântica: **PENDENTES** (Tagged: no).
+- Conteúdo matemático do capítulo 4, revisão independente, tradução inglesa, auditoria bibliográfica e liberação editorial: **PENDENTES**.
+- Verificação HTTP independente da página pública: **PENDENTE**, embora o workflow Pages tenha concluído com sucesso e o artefato HTML tenha sido inspecionado.

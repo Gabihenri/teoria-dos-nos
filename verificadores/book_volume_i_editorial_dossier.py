@@ -41,7 +41,7 @@ numbered_chapter_tex = [p for p in chapter_tex if not p.name.startswith("ch05-ta
 assert len(numbered_chapter_tex) == 43, f"expected 43 numbered LaTeX chapter sources, found {len(numbered_chapter_tex)}"
 for n in range(1, 44):
     assert any(p.name.startswith(f"ch{n:02d}-") for p in numbered_chapter_tex), f"missing LaTeX chapter source {n:02d}"
-assert "existing LaTeX working source" in proposal.lower(), "proposal must distinguish existing working sources from publisher-ready chapters"
+assert "existing latex working source" in proposal.lower(), "proposal must distinguish existing working sources from publisher-ready chapters"
 
 audit = (BOOK / "audit-capitulos-01-06.md").read_text(encoding="utf-8")
 for n in range(1, 7):

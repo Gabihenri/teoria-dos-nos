@@ -299,7 +299,7 @@ A auditoria do branch `main` encontrou commits posteriores ao Avanço 086, mas n
 
 **Snapshot histórico — build 53237861428 (28 páginas), superado pelo build 304.** Naquela prova, o mestre ainda incluía apenas capítulos 1–4 e a tabela do capítulo 5 estava comprimida. Estado atual: 43 capítulos integrados, duas tabelas do capítulo 5 com legendas bilíngues e alt text, reinspecionadas visualmente nas páginas 39–44 do build 304. A pendência PDF/UA (`Tagged: no`) continua válida.
 
-O workflow Pages `53243261341` concluiu com sucesso e gerou artefato; contudo, a URL pública não pôde ser inspecionada diretamente nesta sessão. O artefato de build revelou que o texto científico da página ainda precisava refletir os diagnósticos recentes. Portanto, deploy bem-sucedido não é apresentado como confirmação visual do site servido. C15 e `Wh(C15)` permanecem em aberto; capítulos 35–43 pendentes; livro não submetido.
+**Snapshot histórico de Pages — superado:** a execução `53243261341` e sua observação de defasagem são registros antigos. O autor confirmou acesso direto humano à página em 02/01/2027 às 05:23 (-03); a inspeção automatizada desta sessão não conseguiu recuperar o HTML. Estado atual: 43 fontes LaTeX; C15 e `Wh(C15)` em aberto; livro não submetido.
 
 
 ## Atualização científica — AH.7.886 (02/01/2027)

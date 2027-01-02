@@ -18,12 +18,6 @@ def proper_count(states,pair,panel):
     count=0
     for i in range(len(p)-1):
         for j in range(len(q)-1):
-            polys=(
-                inv.orient_poly(p[i],p[i+1],p[i+1],p[i+1],q[j],q[j+1]),
-            )
-            # Use the same exact moving-segment construction as AH.854.
-            A=inc.moving(p[i],p[i]);B=inc.moving(p[i+1],p[i+1])
-            C=inc.moving(q[j],q[j]);D=inc.moving(q[j+1],q[j+1])
             signs=tuple(audit.sign(z,sp.Rational(0)) for z in (
                 inv.orient_poly(p[i],p[i],p[i+1],p[i+1],q[j],q[j]),
                 inv.orient_poly(p[i],p[i],p[i+1],p[i+1],q[j+1],q[j+1]),

@@ -1,0 +1,85 @@
+% Chapter 13 — minimal genus of the trefoil.
+% The exact script checks algebra only; the general Alexander bound is a theorem.
+\chapter{The Minimal Genus of the Trefoil: Seifert Surface and Alexander Polynomial}
+\label{ch:trefoil-minimal-genus-alexander}
+
+\section{Question and two-sided bound}
+Chapter~\ref{ch:trefoil-braid-closure} constructs a connected,
+orientable Seifert surface for the trefoil with one boundary component
+and genus one. Hence $g_3(3_1)\leq 1$. To prove equality, a lower
+bound is required. The classical Alexander-span inequality states
+\[
+\operatorname{span}\Delta_K(t)\leq 2g_3(K).
+\]
+For the trefoil, the Alexander polynomial has span two, so
+$g_3(3_1)\geq1$.
+
+\section{Seifert matrix and Alexander polynomial}
+With the positive trefoil convention fixed in the preceding chapter,
+take the Seifert matrix
+\[
+V=\begin{pmatrix}1&0\\-1&1\end{pmatrix},
+\qquad
+V_{ij}=\operatorname{lk}(a_i^+,a_j),
+\]
+where $a_i^+$ is the positive normal push-off. In the convention
+$\Delta_K(t)\doteq\det(V-tV^T)$, with $\doteq$ denoting equality
+up to a unit $\pm t^k$, we obtain
+\[
+V-tV^T=
+\begin{pmatrix}1-t&t\\-1&1-t\end{pmatrix}.
+\]
+Therefore
+\[
+\det(V-tV^T)=(1-t)^2+t=1-t+t^2.
+\]
+The symmetric normalization is
+\[
+\boxed{\Delta_{3_1}(t)\doteq t-1+t^{-1}.}
+\]
+Changing orientation or convention may replace $t$ by $t^{-1}$,
+without changing the span.
+
+\section{Alexander lower bound}
+For a nonzero Laurent polynomial
+$f(t)=\sum_{j=m}^{n}a_jt^j$, with nonzero extreme coefficients,
+define $\operatorname{span}f=n-m$. The extreme exponents of
+$t-1+t^{-1}$ are $1$ and $-1$, hence
+\[
+\operatorname{span}\Delta_{3_1}=2.
+\]
+By the classical Alexander-span inequality,
+\[
+2=\operatorname{span}\Delta_{3_1}
+\leq2g_3(3_1),
+\]
+and thus $g_3(3_1)\geq1$.
+
+\section{Minimality}
+The Seifert construction in Chapter~\ref{ch:trefoil-braid-closure}
+gives $g_3(3_1)\leq1$, while the Alexander bound gives
+$g_3(3_1)\geq1$. Consequently,
+\[
+\boxed{g_3(3_1)=1.}
+\]
+The proof combines a geometric upper bound, supplied by a Seifert
+surface, with an algebraic lower bound. Euler characteristic alone
+would not establish minimality.
+
+\section{Computational scope}
+The program \texttt{simulacoes/certificado\_genero\_trevo.py}
+uses integer arithmetic and sparse Laurent polynomials to compute
+$\det(V-tV^T)=1-t+t^2$, verify the extreme coefficients, calculate
+the span, and check the arithmetic of the two genus bounds. It does
+not prove the general Alexander-span theorem, nor does it derive the
+Seifert matrix from a spatial embedding. Those are mathematical
+inputs supported by the literature and the diagrammatic construction.
+
+\section{Epistemic status}
+The equality $g_3(3_1)=1$ follows from the genus-one Seifert surface
+and the classical Alexander-span inequality. The determinant, Laurent
+form, span, and bound arithmetic are checked exactly by the script.
+No claim is made that the script proves the general theorem or
+constructs a coordinate PL embedding in $\mathbb R^3$. A precise
+bibliographic locator for the matrix convention and span inequality
+remains part of the editorial verification.

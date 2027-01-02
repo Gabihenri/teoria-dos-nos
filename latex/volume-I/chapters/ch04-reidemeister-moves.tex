@@ -123,17 +123,7 @@ The earlier source SVG is not used in this proof; the current TikZ illustration 
 \alttext{Two branches meet in two transverse crossings; over-under data are indicated by the continuous overpassing branch and interrupted underpassing branch.}
 \label{fig:tn-v-007}
 \end{figure}
-\begin{figure}[htbp]
-\centering
-\begin{tikzpicture}[scale=.9,line cap=round,line join=round]
-\draw[link strand,very thick] (-2,.55)--(2,.55);
-\draw[under strand,very thick] (-2,-.55) .. controls (-.8,-.55) and (-.6,1.35) .. (0,.55) .. controls (.6,-.25) and (.8,-.55) .. (2,-.55);
-\draw[crossing halo,white,line width=4pt] (-.34,.55)--(.34,.55);
-\end{tikzpicture}
-\bicaption{TN-V-007: movimento de Reidemeister II, criando ou cancelando dois cruzamentos.}{TN-V-007: Reidemeister move II, creating or cancelling two crossings.}
-\alttext{Two branches form two transverse crossings; the over-under convention is shown by the continuous and interrupted strands.}
-\label{fig:tn-v-007}
-\end{figure}
+
 \begin{lemma}[Local preservation under Move II]
 \label{lem:type-II}
 An admissible type-II move preserves link type.
@@ -151,15 +141,9 @@ Move III involves three branches, each pair of which participates in a crossing.
 
 Admissibility requires a coherent height ordering of the three branches. In particular, the branch passing through the crossing region must remain above or below the other two in a way compatible with a spatial realization. A drawing with contradictory height data does not represent a type-III move of link diagrams.
 
-The TN-V-008 vector illustration above is a schematic for type III. Its geometric/topological correspondence and the AH.885 audit remain separate from this visual insertion.
+The TN-V-008 vector illustration below is a schematic for type III. Its geometric/topological correspondence and the AH.885 audit remain separate from this visual insertion.
 
-\begin{figure}[htbp]
-\centering
-Three strands form a local triangular crossing arrangement with three pairwise crossings; the move preserves their count.
-\bicaption{A type-III move moves one branch across the crossing of two others while preserving three pairwise crossings.}{TN-V-009: movimento de Reidemeister III, com um ramo passando pelo cruzamento dos outros dois.}
-\alttext{TN-V-009: Reidemeister move III, with one branch passing across the crossing of the other two.}
-\label{fig:tn-v-009}
-\end{figure}
+
 \begin{figure}[htbp]
 \centering
 \begin{tikzpicture}[scale=.9,line cap=round,line join=round]

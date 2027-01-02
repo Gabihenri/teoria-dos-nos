@@ -354,11 +354,30 @@ def audit_candidate(movie):
     report["pass"]=not report["failures"]
     return report
 
+def verify_cache_equivalence(states,counts):
+    """Compare cached and uncached exact reports on a known legacy candidate."""
+    global sign_at_isolated_root
+    controls=candidate_vectors(counts,1,"zero")
+    movie=build_movie(states,controls)
+    cached=sign_at_isolated_root
+    cached.cache_clear()
+    cached_report=audit_candidate(movie)
+    sign_at_isolated_root=cached.__wrapped__
+    try:
+        uncached_report=audit_candidate(movie)
+    finally:
+        sign_at_isolated_root=cached
+    assert cached_report==uncached_report, "memoized sign results changed exact candidate report"
+    print("CACHE_EQUIVALENCE: PASS; legacy zero-control report identical; events=",len(cached_report["all_events"]),"failures=",len(cached_report["failures"]))
+    cached.cache_clear()
+
+
 def main():
     states=load_states()
     counts=tuple(len(states["before"][name]) for name in ("A","B","C"))
     print("Common subdivision vertices per strand:",counts)
     print("Candidate family: affine interpolation + t(1-t)Q_i(t), rational Q_i")
+    verify_cache_equivalence(states,counts)
     configs=[(degree,mode,scale) for degree in (1,2,3)
              for mode in ("independent","sparse") for scale in (1,3,7,11)]
     passed=[]

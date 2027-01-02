@@ -1569,3 +1569,6 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 
 
 - **AH.7.886 — HOMOLOGADA no escopo estrito do censo de cruzamentos projetados** (02/01/2027): CI `53243850860` aprovada após correção da saída. Confirma 108 tempos algébricos, 217 células abertas e quatro pontos de evento deduplicados (AB=0, AC=2, BC=2), com um cruzamento preservado nas células adjacentes. Não certifica ordem over/under nos eventos nem isotopia ambiente; AH.854 permanece independente e não homologada.
+
+
+- [Avanço 095 — integração provisória do Capítulo 5 em LaTeX e ledger global AH.854](etapa-095-integracao-capitulo05-ledger-global-ah854-2027-01-02.md) — Capítulo 5 incluído no mestre como conversão de trabalho; aguardando CI e auditoria visual integral. Ledger diagnóstico por raiz algébrica global criado para AH.854; não homologada.

@@ -24,8 +24,8 @@ jobs:
       - name: Compile mathematical environment smoke test
         uses: xu-cheng/latex-action@v3
         with:
-          working_directory: latex/volume-I
-          root_file: tests/math-environments-smoke.tex
+          root_file: latex/volume-I/tests/math-environments-smoke.tex
+          work_in_root_file_dir: true
           latexmk_use_xelatex: false
           latexmk_shell_escape: false
           args: -pdf -interaction=nonstopmode -halt-on-error -file-line-error

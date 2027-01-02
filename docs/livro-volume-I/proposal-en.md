@@ -1,6 +1,6 @@
 # Book Proposal — Volume I
 
-**Working proposal.** Prepared as an editorial draft for discussion with Springer Nature first. It has not been submitted and must not be sent to another publisher while Springer Nature is considering it, unless the first publisher explicitly releases the proposal or confirms otherwise.
+**Working proposal.** Prepared as an editorial draft for discussion with as an internal draft only. It has not been submitted. Any exclusivity or simultaneous-submission obligations must be determined from the actual publisher's current terms and any agreement entered into; none is presumed by this draft.
 
 ## 1. Working title
 
@@ -16,13 +16,13 @@
 
 This book offers a connected study of knots and links, beginning with diagrams, ambient isotopy, and the Reidemeister theorem, and progressing through classical invariants, the trefoil, lens spaces, and Whitehead torsion. Its central question is how geometric knot and link data can be translated into algebraic structures without confusing a diagrammatic model, a finite computation, and a topological proof. The volume combines geometric constructions, group presentations, Seifert surfaces, braid closures, Dehn surgery, cellular chain complexes, cyclic group rings, and explicit calculations with Bass units and Whitehead groups. It emphasizes hypotheses, conventions, reproducible exact computations, and the limits of invariants. The intended readership is advanced undergraduate and beginning graduate students, instructors, and researchers in topology and geometry.
 
-This draft is within the Springer form's 3,000-character limit; recheck after author edits. The internal dossier retains source links for verification, but the Springer proposal form instructs authors not to include hyperlinks in the form other than the email address.
+This is an internal working description, not a publisher-form submission. Character limits, hyperlink rules, required fields, and formatting must be checked against the current official instructions of the selected publisher; no publisher-specific requirement is assumed here.
 
 ## Keywords (proposal-form draft)
 
 Knot theory; Link theory; Reidemeister moves; Seifert surfaces; Trefoil knot; Alexander polynomial; Fox calculus; Dehn surgery; Lens spaces; Reidemeister torsion; Whitehead torsion; Cyclic group rings; Algebraic K-theory.
 
-Each keyword is under 64 characters. The list contains 13 entries, within the current Springer form's requested range of 5–20. The author/editor should confirm the final SEO terms.
+The list contains 13 provisional keywords. Count limits and SEO conventions must be checked against the current official instructions of the selected publisher.
 
 ## 3. Abstract and scope
 
@@ -35,7 +35,7 @@ The intended result is an advanced, research-oriented monograph with an accessib
 ## 4. Book type and format
 
 - Type: single-author scholarly monograph with textbook-style exposition and worked examples.
-- Current working structure: 43 consecutively numbered chapters, organized into Parts I–IV. A 217-page LaTeX proof PDF exists; page count and word count are provisional production measurements, not a final publisher extent.
+- Current working structure: 43 consecutively numbered chapters, organized into Parts I–IV. A 219-page LaTeX proof PDF exists (build 337); page count and word count are provisional production measurements, not a final publisher extent.
 - Languages: English as the principal international edition; Portuguese as a complementary translation/adaptation.
 - Formats: print and digital, subject to the publisher's production plan.
 - Intended review: request independent external mathematical refereeing, in addition to the publisher's editorial assessment.
@@ -81,13 +81,13 @@ The book will distinguish a proof from a finite computation, a model from the or
 
 The following works are comparators, not targets to displace. The final proposal should add a fuller market review after a specialist literature search.
 
-1. **Akio Kawauchi, *A Survey of Knot Theory*, Birkhäuser, 1996.** A broad and substantial survey covering classical and advanced knot theory, including Alexander and Jones-type polynomials, symmetries, cobordisms, and Vassiliev invariants. The proposed volume is narrower in its coverage of modern knot theory but places unusual emphasis on the worked transition from diagrams and the trefoil to lens spaces and Whitehead torsion. Publisher page: https://link.springer.com/book/10.1007/978-3-0348-9227-8.
+1. **Akio Kawauchi, *A Survey of Knot Theory*, Birkhäuser, 1996.** A broad and substantial survey covering classical and advanced knot theory, including Alexander and Jones-type polynomials, symmetries, cobordisms, and Vassiliev invariants. The proposed volume is narrower in its coverage of modern knot theory and places emphasis on the worked transition from diagrams and the trefoil to lens spaces and Whitehead torsion. Publisher page: https://link.springer.com/book/10.1007/978-3-0348-9227-8.
 2. **Peter R. Cromwell, *Knots and Links*, Cambridge University Press, 2004.** A systematic treatment of knot and link theory with substantial geometric and combinatorial content. The proposed volume overlaps in foundational material but extends its chosen case studies into simple homotopy and explicit Whitehead-group calculations. Publisher front matter: https://assets.cambridge.org/97805215/48311/frontmatter/9780521548311_frontmatter.pdf.
 3. **W. B. R. Lickorish, *An Introduction to Knot Theory*, Graduate Texts in Mathematics 175, Springer, 1997.** A standard mathematical introduction. The proposed volume should be positioned as a connected case-study monograph, not as a replacement for this foundational reference. Bibliographic confirmation: https://doi.org/10.1007/978-1-4612-0691-0.
 4. **Charles Livingston, *Knot Theory*, Carus Mathematical Monographs 24, Mathematical Association of America, 1993.** An exposition with an accessible route from elementary tools to symmetry and polynomial invariants. The proposed book is more specialized in its later chapters, particularly in lens spaces and Whitehead torsion. Publisher page: https://www.cambridge.org/core/books/knot-theory/C371803DC688F563B71257B78045753D.
 5. **R. H. Crowell and R. H. Fox, *Introduction to Knot Theory*, Ginn, 1963.** A classic introduction and historical comparator for group-theoretic methods. The proposed book updates the exposition and develops later connections to simple homotopy and lens spaces. An AMS historical review is available at https://www.ams.org/journals/bull/1964-70-02/S0002-9904-1964-11096-X/S0002-9904-1964-11096-X.pdf.
 
-A final competitive analysis must verify editions, current availability, series placement, and the most recent competing titles before submission. No claim is made that the proposed scope is unprecedented.
+A final competitive analysis must verify editions, current availability, series placement, and recent competing titles before submission. No claim is made that the proposed scope is unprecedented.
 
 ## 10. Detailed table of contents and chapter status
 

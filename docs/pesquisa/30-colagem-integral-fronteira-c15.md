@@ -1133,203 +1133,203 @@ Esses representantes são canônicos apenas relativamente à ação de mudanças
 
 A identidade de 2-cociclo do fator de seção decorre da associatividade da extensão de classe dois, desde que a ação \(\varphi\) respeite as relações internas, satisfaça \(\varphi^2=\operatorname{Inn}(t^a)\) e fixe \(t^a\). A etapa registra o argumento estrutural e mantém a conclusão condicional: não há classificação completa de \(H^2\), nem determinação da classe de Whitehead em C15.
 
-Registro detalhado: [AH.7.536-C15](../../diario_de_pesquisa/etapa-583cz3ah7-536-c15-identidade-cociclo-associatividade-extensao-2026-12-31.md).
+Registro detalhado: [AH.7.536-C15](../diario_de_pesquisa/etapa-583cz3ah7-536-c15-identidade-cociclo-associatividade-extensao-2026-12-31.md).
 
 
 ## 30.104 — AH.7.537-C15: automorfismo integral do grupo de classe dois
 
 A matriz \(H\) é unimodular e satisfaz \(H^2=I\); também fixa o vetor \(a\). A preservação dos seis comutadores nos geradores, verificada para os parâmetros do ansatz, estende a atribuição \(t_j\mapsto z^{b_j}t^{He_j}\) a um automorfismo de \(N_c\). Isso fecha a camada de automorfismo, mas não a compatibilidade completa da relação \(s^2=z^qt^a\) nem a classificação de \(H^2\).
 
-Registro detalhado: [AH.7.537-C15](../../diario_de_pesquisa/etapa-583cz3ah7-537-c15-automorfismo-integral-extensao-global-2026-12-31.md).
+Registro detalhado: [AH.7.537-C15](../diario_de_pesquisa/etapa-583cz3ah7-537-c15-automorfismo-integral-extensao-global-2026-12-31.md).
 
 
 ## 30.105 — AH.7.538-C15: ação quadrada e invariância de \(s^2\)
 
 Para cada parâmetro que satisfaz o predicado relacional completo de AH.531, verifica-se \(\varphi^2(t_j)=t^at_jt^{-a}\) nos quatro geradores, além de \(\varphi(z)=z\) e \(\varphi(t^a)=t^a\). Como os dois lados da identidade de ação quadrada são homomorfismos, a igualdade nos geradores estende-se a todo \(N_c\). Em particular, \(\varphi\) fixa \(z^qt^a\), como exige a relação \(s^2=z^qt^a\).
 
-A auditoria AH.537 foi corrigida após o CI mostrar que sua primeira versão testava parâmetros fora do conjunto admissível. Detalhes e limites: [AH.7.538-C15](../../diario_de_pesquisa/etapa-583cz3ah7-538-c15-acao-quadrada-invariancia-elemento-quadrado-2026-12-31.md).
+A auditoria AH.537 foi corrigida após o CI mostrar que sua primeira versão testava parâmetros fora do conjunto admissível. Detalhes e limites: [AH.7.538-C15](../diario_de_pesquisa/etapa-583cz3ah7-538-c15-acao-quadrada-invariancia-elemento-quadrado-2026-12-31.md).
 
 
 ## 30.106 — AH.7.539-C15: construção da extensão por sistema de fatores
 
 Com \(u=z^qt^a\), toma-se \(\alpha(1,1)=u\) e \(\alpha(e,d)=1\) nos outros três pares de \(C_2\). A lei \((n,e)(m,d)=(n\varphi^e(m)\alpha(e,d),e+d)\) é associativa quando \(\varphi^2=\operatorname{Inn}(u)\) e \(\varphi(u)=u\). Essas condições foram verificadas para os parâmetros admissíveis de AH.531; a identidade em todos os elementos segue do argumento de homomorfismos e da redução dos oito casos do quociente. A construção permanece condicionada ao ansatz C15 e não conclui a classificação de \(H^2\) ou a classe de Whitehead.
 
-Detalhes: [AH.7.539-C15](../../diario_de_pesquisa/etapa-583cz3ah7-539-c15-construcao-sistema-fatores-associatividade-2026-12-31.md).
+Detalhes: [AH.7.539-C15](../diario_de_pesquisa/etapa-583cz3ah7-539-c15-construcao-sistema-fatores-associatividade-2026-12-31.md).
 
 
 ## 30.107 — AH.7.540-C15: mudança de seção
 
 Para uma nova seção \(s'=xs\), o fator do quadrado transforma-se em \(u'=x\varphi(x)u\), e a ação passa a \(\varphi'=\operatorname{Inn}(x)\circ\varphi\). As identidades \((\varphi')^2=\operatorname{Inn}(u')\) e \(\varphi'(u')=u'\) seguem algebricamente das condições anteriores. Como o núcleo \(N_c\) é não abeliano, essa transformação não deve ser identificada sem argumento adicional com um cobordo de cohomologia ordinária \(H^2(G;A)\).
 
-Detalhes: [AH.7.540-C15](../../diario_de_pesquisa/etapa-583cz3ah7-540-c15-mudanca-secao-transformacao-sistema-fatores-2026-12-31.md).
+Detalhes: [AH.7.540-C15](../diario_de_pesquisa/etapa-583cz3ah7-540-c15-mudanca-secao-transformacao-sistema-fatores-2026-12-31.md).
 
 
 ## 30.108 — AH.7.541-C15: estabilizador da seção normalizada
 
 A mudança \(s'=xs\) preserva simultaneamente a ação \(\varphi\) e o fator \(u\) se, e somente se, \(x\in Z(N_c)\) e \(x\varphi(x)=1\). Essa condição caracteriza o estabilizador da seção. Ela é distinta da ação de AH.530, que altera levantamentos dos geradores internos \(t_i\mapsto z^{r_i}t_i\); não se identificam suas órbitas sem uma demonstração de correspondência.
 
-Detalhes: [AH.7.541-C15](../../diario_de_pesquisa/etapa-583cz3ah7-541-c15-estabilizador-secao-normalizada-2026-12-31.md).
+Detalhes: [AH.7.541-C15](../diario_de_pesquisa/etapa-583cz3ah7-541-c15-estabilizador-secao-normalizada-2026-12-31.md).
 
 
 ## 30.109 — AH.7.542-C15: núcleo inteiro de I+H
 
 A condição vetorial (I+H)v=0 tem núcleos inteiros de posto dois. Bases: M1 {(-1,0,1,0),(0,-1,0,3)}; M2 {(2,0,-3,0),(0,-1,0,1)}; M3 {(-2,0,3,0),(-1,-3,0,3)}. Isso restringe a parte vetorial de x no estabilizador, mas ainda não impõe a centralidade em N_c nem a equação da coordenada central.
 
-Detalhes: [AH.7.542-C15](../../diario_de_pesquisa/etapa-583cz3ah7-542-c15-nucleo-inteiro-identidade-mais-H-2026-12-31.md).
+Detalhes: [AH.7.542-C15](../diario_de_pesquisa/etapa-583cz3ah7-542-c15-nucleo-inteiro-identidade-mais-H-2026-12-31.md).
 
 
 ## 30.110 — AH.7.543-C15: redução exata do estabilizador
 
 Com v=m b_1+n b_2 na base integral de AH.542, centralidade e a coordenada central de x phi(x)=1 dependem apenas de (m,n) módulo 2. Assim, há quatro resíduos por parâmetro admissível a verificar. O resultado permanece restrito ao ansatz de classe dois; não classifica extensões gerais nem identifica automaticamente classes de H².
 
-Detalhes: [AH.7.543-C15](../../diario_de_pesquisa/etapa-583cz3ah7-543-c15-reducao-exata-estabilizador-secao-2026-12-31.md).
+Detalhes: [AH.7.543-C15](../diario_de_pesquisa/etapa-583cz3ah7-543-c15-reducao-exata-estabilizador-secao-2026-12-31.md).
 
 
 ## 30.111 — AH.7.544-C15: subgrupos do estabilizador
 
 As soluções de x em Z(N_c) com x phi(x)=1 formam um subgrupo do centro. Sua projeção na rede integral de AH.542 depende apenas dos resíduos em F2² e também forma um subgrupo. A ação de mudanças de levantamento AH.530 deve ser interpretada como transporte entre apresentações, não como identificação automática dos estabilizadores ponto a ponto.
 
-Detalhes: [AH.7.544-C15](../../diario_de_pesquisa/etapa-583cz3ah7-544-c15-subgrupos-estabilizador-levantamentos-2026-12-31.md).
+Detalhes: [AH.7.544-C15](../diario_de_pesquisa/etapa-583cz3ah7-544-c15-subgrupos-estabilizador-levantamentos-2026-12-31.md).
 
 
 ## 30.112 — AH.7.545-C15: transporte do estabilizador
 
 A mudança t'_i=z^{r_i}t_i induz F_r(v,k)=(v,k+<r,v>) em coordenadas internas, com F_r^{-1}=F_r. Assim, o estabilizador é transportado por F_r^{-1}; sua projeção vetorial é preservada, embora a coordenada central dependa da apresentação. A mudança externa s'=z^e s é trivial em (phi,u), pois z²=1 e phi(z)=z.
 
-Detalhes: [AH.7.545-C15](../../diario_de_pesquisa/etapa-583cz3ah7-545-c15-transporte-estabilizador-mudanca-levantamento-2026-12-31.md).
+Detalhes: [AH.7.545-C15](../diario_de_pesquisa/etapa-583cz3ah7-545-c15-transporte-estabilizador-mudanca-levantamento-2026-12-31.md).
 
 
 ## 30.113 — AH.7.546-C15: órbitas dos estabilizadores
 
 Sob F_r(v,k)=(v,k+<r,v>), as duas coordenadas centrais de cada resíduo vetorial aceito são permutadas. Como ambas pertencem ao estabilizador, o conjunto é invariável sob todas as 16 mudanças r em F2^4. A invariância é do subconjunto, não de cada representante individual, e permanece restrita ao ansatz de classe dois.
 
-Detalhes: [AH.7.546-C15](../../diario_de_pesquisa/etapa-583cz3ah7-546-c15-orbitas-estabilizadores-mudancas-levantamento-2026-12-31.md).
+Detalhes: [AH.7.546-C15](../diario_de_pesquisa/etapa-583cz3ah7-546-c15-orbitas-estabilizadores-mudancas-levantamento-2026-12-31.md).
 
 
 ## 30.114 — AH.7.547-C15: padrões de subgrupos realizados
 
 O grupo F2² tem cinco subgrupos abstratos: o trivial, três subgrupos de ordem dois e o grupo inteiro. O verificador AH.547 enumera os parâmetros admissíveis do ansatz e identifica quais desses padrões são efetivamente realizados em M1, M2 e M3. Não se extrapola a enumeração para extensões gerais.
 
-Detalhes: [AH.7.547-C15](../../diario_de_pesquisa/etapa-583cz3ah7-547-c15-padroes-subgrupos-realizados-2026-12-31.md).
+Detalhes: [AH.7.547-C15](../diario_de_pesquisa/etapa-583cz3ah7-547-c15-padroes-subgrupos-realizados-2026-12-31.md).
 
 
 ## 30.115 — AH.7.548-C15: auditoria integrada
 
 A enumeração reproduzida de parâmetros admissíveis no ansatz de classe dois encontra os cinco subgrupos de F2² em M1, M2 e M3. As frequências são 88 para o trivial, 12 para cada um dos três subgrupos de ordem dois e 4 para o grupo inteiro em M1; em M2 e M3 são 24, 12 para cada linha e 4 para o grupo inteiro. São contagens de parâmetros do ansatz, não classes de extensões nem classes de cohomologia.
 
-Detalhes e limites: [AH.7.548-C15](../../diario_de_pesquisa/etapa-583cz3ah7-548-c15-auditoria-integrada-nucleos-estabilizadores-2026-12-31.md).
+Detalhes e limites: [AH.7.548-C15](../diario_de_pesquisa/etapa-583cz3ah7-548-c15-auditoria-integrada-nucleos-estabilizadores-2026-12-31.md).
 
 
 ## 30.116 — AH.7.549-C15: invariância por mudança de base
 
 Uma mudança unimodular da base do reticulado ker_Z(I+H) transporta os subgrupos projetados por um automorfismo de F2². Assim, cardinalidade e tipo abstrato são invariantes, enquanto os nomes coordenados das três linhas de ordem dois não são. O teste computacional considera seis representantes de GL(2,F2) em cada tupla admissível.
 
-Detalhes: [AH.7.549-C15](../../diario_de_pesquisa/etapa-583cz3ah7-549-c15-invariancia-base-nucleo-2026-12-31.md).
+Detalhes: [AH.7.549-C15](../diario_de_pesquisa/etapa-583cz3ah7-549-c15-invariancia-base-nucleo-2026-12-31.md).
 
 
 ## 30.117 — AH.7.550-C15: equivalência integral dos modelos
 
 A comparação de M1, M2 e M3 passa a considerar pares (H,a). Uma equivalência exige P em GL(4,Z), P H1=H2 P e P a1=a2. Polinômios característicos, formas de Smith e espaços de intertwiners fornecem diagnósticos; somente uma testemunha unimodular positiva prova equivalência. Busca limitada negativa não prova distinção.
 
-Detalhes: [AH.7.550-C15](../../diario_de_pesquisa/etapa-583cz3ah7-550-c15-equivalencia-integral-modelos-2026-12-31.md).
+Detalhes: [AH.7.550-C15](../diario_de_pesquisa/etapa-583cz3ah7-550-c15-equivalencia-integral-modelos-2026-12-31.md).
 
 
 ## 30.118 — AH.7.551-C15: obstrução módulo 2
 
 Qualquer equivalência integral P em GL(4,Z) entre os pares (H,a) induz uma equivalência invertível módulo 2. A enumeração exata sobre F2 não encontra solução invertível para M1–M2 nem M1–M3, excluindo essas equivalências integrais. Para M2–M3 existe solução invertível módulo 2, o que não prova equivalência integral.
 
-Detalhes: [AH.7.551-C15](../../diario_de_pesquisa/etapa-583cz3ah7-551-c15-obstrucao-equivalencia-integral-mod2-2026-12-31.md).
+Detalhes: [AH.7.551-C15](../diario_de_pesquisa/etapa-583cz3ah7-551-c15-obstrucao-equivalencia-integral-mod2-2026-12-31.md).
 
 
 ## 30.119 — AH.7.552-C15: equivalência integral de M2 e M3
 
 A matriz P=[[1,0,0,1],[-3,1,-2,0],[-3,0,-1,-2],[0,0,0,1]] tem determinante -1 e satisfaz P H_M2=H_M3 P e P a_M2=a_M3. Portanto os pares distinguidos são integralmente equivalentes. Isso não prova equivalência dos dados centrais (c,b,q). AH.550 foi corrigida porque sua busca inicial omitia uma solução particular do sistema afim.
 
-Detalhes: [AH.7.552-C15](../../diario_de_pesquisa/etapa-583cz3ah7-552-c15-conjugacao-unimodular-m2-m3-2026-12-31.md).
+Detalhes: [AH.7.552-C15](../diario_de_pesquisa/etapa-583cz3ah7-552-c15-conjugacao-unimodular-m2-m3-2026-12-31.md).
 
 
 ## 30.120 — AH.7.553-C15: transporte dos parâmetros centrais
 
 A matriz unimodular de AH.552 induz um transporte candidato dos parâmetros \((c,b,q)\): os comutadores são recalculados nas imagens dos geradores, os termos \(b\) são obtidos comparando as imagens de \(\varphi(t_i)\) com a forma normal determinada por \(H_{M3}\), e \(q\) é preservado porque \(Pa_{M2}=a_{M3}\). O verificador testa exaustivamente a correspondência entre os conjuntos de tuplas aceitas por AH.531. A conclusão está pendente da CI e, mesmo aprovada, será limitada ao ansatz implementado.
 
-Detalhes: [AH.7.553-C15](../../diario_de_pesquisa/etapa-583cz3ah7-553-c15-transporte-parametros-centrais-m2-m3-2026-12-31.md).
+Detalhes: [AH.7.553-C15](../diario_de_pesquisa/etapa-583cz3ah7-553-c15-transporte-parametros-centrais-m2-m3-2026-12-31.md).
 
 
 ## 30.121 — AH.7.554-C15: naturalidade das mudanças de seção
 
 Se \(F:N_3\to N_2\) é isomorfismo com \(F\varphi_3=\varphi_2F\) e \(F(u_3)=u_2\), então a mudança \(\varphi_3'=\operatorname{Inn}(x)\varphi_3\), \(u_3'=x\varphi_3(x)u_3\) é transportada por \(F\) para a mesma mudança com elemento \(F(x)\). A identidade decorre da propriedade homomórfica e do intertwining. O verificador inclui testes finitos de regressão; a CI ainda precisa confirmar a implementação.
 
-Detalhes: [AH.7.554-C15](../../diario_de_pesquisa/etapa-583cz3ah7-554-c15-naturalidade-mudancas-secao-m2-m3-2026-12-31.md).
+Detalhes: [AH.7.554-C15](../diario_de_pesquisa/etapa-583cz3ah7-554-c15-naturalidade-mudancas-secao-m2-m3-2026-12-31.md).
 
 
 ## 30.122 — AH.7.555-C15: covariância dos levantamentos centrais
 
 Para \(F:N_3\to N_2\) induzida por \(P^{-1}\), o vetor de expoentes transforma-se por \(v_2=P^{-1}v_3\). Logo, o levantamento central \(L_{r_3}(v_3,k)=(v_3,k+r_3^Tv_3)\) corresponde a \(L_{r_2}\), com \(r_2=P^Tr_3\pmod2\). A igualdade \(r_2^Tv_2=r_3^Tv_3\) prova a comutatividade do transporte. A verificação computacional de todos os 16 vetores está pendente.
 
-Detalhes: [AH.7.555-C15](../../diario_de_pesquisa/etapa-583cz3ah7-555-c15-covariancia-levantamentos-centrais-m2-m3-2026-12-31.md).
+Detalhes: [AH.7.555-C15](../diario_de_pesquisa/etapa-583cz3ah7-555-c15-covariancia-levantamentos-centrais-m2-m3-2026-12-31.md).
 
 
 ## 30.123 — AH.7.556-C15: correção da base integral de M3
 
 A base M3 anteriormente usada, \((-2,0,3,0),(-1,-3,0,3)\), tinha gcd dos menores máximos igual a 3 e, portanto, gerava sub-reticulado de índice 3. A base integral saturada corrigida é \((2,0,-3,0),(1,-1,-2,1)\), que é exatamente a imagem da base de M2 por \(P\). AH.542 e AH.544 foram atualizadas; as auditorias dependentes precisam ser reexecutadas. Também foi corrigida em AH.553 a comparação de expoentes para usar \(P^{-1}H_3e_i\).
 
-Detalhes: [AH.7.556-C15](../../diario_de_pesquisa/etapa-583cz3ah7-556-c15-correcao-base-integral-m3-transporte-estabilizador-2026-12-31.md).
+Detalhes: [AH.7.556-C15](../diario_de_pesquisa/etapa-583cz3ah7-556-c15-correcao-base-integral-m3-transporte-estabilizador-2026-12-31.md).
 
 
 ## 30.124 — AH.7.557-C15: recomputação dos estabilizadores
 
 As frequências anteriores de M3 não devem ser reutilizadas porque a base usada era um sub-reticulado de índice 3. AH.557 enumera novamente as tuplas de relações admissíveis e os subgrupos de resíduos em \(\mathbb F_2^2\), usando a base saturada corrigida. Os novos valores serão incorporados após aprovação da CI.
 
-Detalhes: [AH.7.557-C15](../../diario_de_pesquisa/etapa-583cz3ah7-557-c15-recomputacao-estabilizadores-base-saturada-m3-2026-12-31.md).
+Detalhes: [AH.7.557-C15](../diario_de_pesquisa/etapa-583cz3ah7-557-c15-recomputacao-estabilizadores-base-saturada-m3-2026-12-31.md).
 
 
 ## 30.125 — AH.7.558-C15: covariância dos estabilizadores M2–M3
 
 A base saturada corrigida de M3 é a imagem pela matriz unimodular \(P\) da base de M2. AH.558 testa se o transporte de AH.553 preserva exatamente os subgrupos coordenados de \(\mathbb F_2^2\), e não apenas suas cardinalidades. A conclusão permanece restrita ao ansatz finito de classe dois.
 
-Detalhes: [AH.7.558-C15](../../diario_de_pesquisa/etapa-583cz3ah7-558-c15-covariancia-estabilizadores-transporte-m2-m3-2026-12-31.md).
+Detalhes: [AH.7.558-C15](../diario_de_pesquisa/etapa-583cz3ah7-558-c15-covariancia-estabilizadores-transporte-m2-m3-2026-12-31.md).
 
 
 ## 30.126 — AH.7.559-C15: auditoria integrada do transporte M2–M3
 
 A falha histórica da CI AH.554 ocorreu em uma revisão anterior à correção de AH.553. AH.559 reexecuta a cadeia de transporte, mudança de seção, levantamento central, base integral e estabilizadores usando as versões atuais dos verificadores. A homologação depende da CI integrada.
 
-Detalhes: [AH.7.559-C15](../../diario_de_pesquisa/etapa-583cz3ah7-559-c15-auditoria-integrada-transporte-m2-m3-2026-12-31.md).
+Detalhes: [AH.7.559-C15](../diario_de_pesquisa/etapa-583cz3ah7-559-c15-auditoria-integrada-transporte-m2-m3-2026-12-31.md).
 
 
 ## 30.127 — AH.7.560-C15: transporte integral bidirecional
 
 AH.560 verifica separadamente que a matriz \(P\) é unimodular, que suas identidades de entrelaçamento valem nos dois sentidos e que a base saturada corrigida de M3 é a imagem da base de M2. Isso não substitui a validação do transporte dos parâmetros centrais.
 
-Detalhes: [AH.7.560-C15](../../diario_de_pesquisa/etapa-583cz3ah7-560-c15-transporte-integral-bidirecional-m2-m3-2026-12-31.md).
+Detalhes: [AH.7.560-C15](../diario_de_pesquisa/etapa-583cz3ah7-560-c15-transporte-integral-bidirecional-m2-m3-2026-12-31.md).
 
 
 ## 30.128 — AH.7.561-C15: regressão consolidada da naturalidade
 
 A etapa reúne os verificadores de transporte dos parâmetros centrais, naturalidade da mudança de seção, covariância dos levantamentos centrais e equivalência integral bidirecional. Os testes finitos são regressões computacionais e não ampliam o escopo matemático para uma classificação completa de extensões.
 
-Detalhes: [AH.7.561-C15](../../diario_de_pesquisa/etapa-583cz3ah7-561-c15-regressao-consolidada-naturalidade-m2-m3-2026-12-31.md).
+Detalhes: [AH.7.561-C15](../diario_de_pesquisa/etapa-583cz3ah7-561-c15-regressao-consolidada-naturalidade-m2-m3-2026-12-31.md).
 
 
 ## 30.129 — AH.7.562-C15: correção do termo central de ordenação
 
 A falha da regressão AH.561 foi localizada na omissão dos termos centrais produzidos ao multiplicar, na ordem canônica, as imagens dos geradores. AH.553 foi corrigida para calcular esse produto explicitamente; a nova CI AH.562 reexecuta a cadeia de naturalidade. A etapa permanece pendente até a CI.
 
-Detalhes: [AH.7.562-C15](../../diario_de_pesquisa/etapa-583cz3ah7-562-c15-correcao-termo-central-ordenacao-transporte-m2-m3-2026-12-31.md).
+Detalhes: [AH.7.562-C15](../diario_de_pesquisa/etapa-583cz3ah7-562-c15-correcao-termo-central-ordenacao-transporte-m2-m3-2026-12-31.md).
 
 
 ## 30.130 — AH.7.563-C15: recomputação dos padrões de estabilizadores
 
 AH.563 reexecuta os verificadores AH.547–548 com a base saturada corrigida, remove a exigência prévia de cinco padrões por modelo e registra somente o que for efetivamente encontrado. A CI inclui as regressões AH.557, AH.558 e AH.562.
 
-Detalhes: [AH.7.563-C15](../../diario_de_pesquisa/etapa-583cz3ah7-563-c15-recomputacao-padroes-estabilizadores-kernel-corrigido-2026-12-31.md).
+Detalhes: [AH.7.563-C15](../diario_de_pesquisa/etapa-583cz3ah7-563-c15-recomputacao-padroes-estabilizadores-kernel-corrigido-2026-12-31.md).
 
 
 ## 30.131 — AH.7.564-C15: órbitas de gauge e estabilizadores
 
 A etapa confronta as órbitas de gauge de AH.532 com os estabilizadores recomputados usando kernels saturados, reutilizando as regressões AH.557–558. A CI \`53062857853\` aprovou a regressão integrada das órbitas, dos estabilizadores e do transporte M2–M3. A etapa está homologada computacionalmente apenas no ansatz finito de classe dois; não identifica órbitas com classes de \(H^2\), não classifica todas as extensões centrais e não resolve \(\operatorname{Wh}(C_{15})\).
 
-Detalhes: [AH.7.564-C15](../../diario_de_pesquisa/etapa-583cz3ah7-564-c15-orbitas-gauge-estabilizadores-2026-12-31.md).
+Detalhes: [AH.7.564-C15](../diario_de_pesquisa/etapa-583cz3ah7-564-c15-orbitas-gauge-estabilizadores-2026-12-31.md).
 
 
 ## 30.132 — AH.7.565-C15: núcleo da ação de mudança de levantamento
@@ -1338,7 +1338,7 @@ A ação finita de mudança dos levantamentos é dada por \(b'=b+(I+H^T)u\) e \(
 
 Na AH.565, a classificação da ação de mudança de levantamento foi estabelecida no ansatz finito. A ressalva provisória quanto à identificação com cohomologia e à completude do ansatz foi superada pela demonstração de AH.566. A CI `53063154828` aprovou o verificador exato; AH.565 está homologada computacionalmente no escopo finito.
 
-Detalhes: [AH.7.565-C15](../../diario_de_pesquisa/etapa-583cz3ah7-565-c15-nucleo-acao-gauge-2026-12-31.md).
+Detalhes: [AH.7.565-C15](../diario_de_pesquisa/etapa-583cz3ah7-565-c15-nucleo-acao-gauge-2026-12-31.md).
 
 
 ## 30.133 — AH.7.566-C15: classificação das extensões centrais por C₂
@@ -1347,7 +1347,7 @@ AH.566 fecha a lacuna entre as apresentações de classe dois e a cohomologia: t
 
 O resultado vale para extensões centrais por \(C_2\) com ação trivial no núcleo. Não se estende automaticamente a outros núcleos e não determina \(\operatorname{Wh}(C_{15})\). A prova estrutural está registrada e a CI `53063565681` aprovou a enumeração e a concordância independente.
 
-Detalhes: [AH.7.566-C15](../../diario_de_pesquisa/etapa-583cz3ah7-566-c15-extensoes-centrais-cohomologia-2026-12-31.md).
+Detalhes: [AH.7.566-C15](../diario_de_pesquisa/etapa-583cz3ah7-566-c15-extensoes-centrais-cohomologia-2026-12-31.md).
 
 
 ## 30.134 — AH.7.567-C15: bases explícitas para a cohomologia das extensões
@@ -1356,7 +1356,7 @@ A AH.567 transforma a classificação de AH.566 em coordenadas lineares. Na orde
 
 As bases são escolhas de complemento e não são canônicas. A comparação com UCT/Bockstein foi explicitada na AH.568; a identificação com geradores cohomológicos geométricos permanece em aberto. CI `53063813698` aprovada; AH.567 homologada computacionalmente.
 
-Detalhes: [AH.7.567-C15](../../diario_de_pesquisa/etapa-583cz3ah7-567-c15-bases-explicitas-h2-2026-12-31.md).
+Detalhes: [AH.7.567-C15](../diario_de_pesquisa/etapa-583cz3ah7-567-c15-bases-explicitas-h2-2026-12-31.md).
 
 
 ## 30.135. Pareamento global de \(H^2\), bases de extensão e UCT/Bockstein (AH.7.568-C15)

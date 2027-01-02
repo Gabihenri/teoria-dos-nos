@@ -161,3 +161,12 @@ Foi preparado um [rascunho de síntese das seções 30.135–30.175](capitulo-30
 ## Consolidação LaTeX — nova prioridade editorial (01/01/2027)
 
 A fonte LaTeX foi iniciada em [latex-source.md](latex-source.md). O estado detalhado, decisões tipográficas e limites estão registrados ali. A estrutura inclui documento mestre, preâmbulo matemático, pacote de macros, BibTeX auditado, capítulo 4 convertido integralmente, sumário, cabeçalhos, ambientes numerados por capítulo, equações, índice e registro bilíngue de alt text. A CI de compilação e o PDF de prova precisam ser confirmados antes de marcar a amostra como compilada. O capítulo 4 continua como tradução de trabalho, não liberado para submissão.
+
+
+## Auditoria de execução CI — 01/01/2027
+
+A primeira execução do workflow de prova LaTeX, CI \`53221586747\`, falhou no passo de compilação porque a ação iniciou no diretório raiz do repositório e não aplicou o parâmetro \`working_directory\`; o erro concreto foi \`File 'preamble.tex' not found\`. Não houve PDF nem artefato. A configuração foi corrigida no workflow para executar latexmk com \`-cd\`, de modo que os caminhos relativos sejam resolvidos a partir de \`latex/volume-I/main.tex\`. A correção está nos commits \`443877a39486ff379c846cb7469c497378b53255\` (workflow) e \`3fd0c6f3a740cdce609ea6790a324b19fcb66a88\` (registro no README LaTeX). A consulta de execuções associadas aos commits corrigidos ainda não retornou nova CI; portanto, **compilação e PDF de prova continuam pendentes de confirmação**.
+
+A auditoria de conteúdo confirma que o capítulo 4 usa matemática LaTeX nativa, incluindo \`\\frac\`, \`align\`, \`\\equiv\`, \`\\in\`, \`\\mathbb{Z}\` e \`\\lceil\\cdot\\rceil\`; possui ambientes lemma, proposition, proof e remark, equações por capítulo, legenda bilíngue e registro PT/EN de alt text. A amostra não inclui ainda os ambientes theorem, definition, corollary e example em uso efetivo, embora estejam declarados no preâmbulo; a tabela de capítulos e o documento mestre são apenas um build de prova do capítulo 4, não o livro integral.
+
+**Estado editorial:** fonte criada; capítulo 4 convertido como tradução inglesa de trabalho; BibTeX restrito às três entradas já auditadas; classe \`book\` provisória. Não homologar a prova antes de CI verde, PDF não vazio, fontes incorporadas, bibliografia e índice gerados, inspeção visual e verificação de referências/numeração. PDF/UA ainda não implementado. Capítulos 1–3 e 5–34 aguardam conversão; 35–43 não existem. A submissão não ocorreu.

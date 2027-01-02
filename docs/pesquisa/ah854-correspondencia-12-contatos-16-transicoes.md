@@ -193,3 +193,7 @@ A CI AH.854 run 9 (`53269544748`) foi executada no commit `6a5eab25`. O verifica
 A CI terminou em **failure exclusivamente na asserção de aceitação original** `endpoint_contacts==0 and degeneracies==0 and transitions==0`. A saída diagnóstica registra `AH.7.854 exact inter-strand crossing audit: PASS`, mas a condição final de homologação falha pelos 24 contatos e 22 mudanças. Nenhuma asserção foi removida ou relaxada. AH.854 permanece NÃO HOMOLOGADA.
 
 A AH.886 run 16 (`53269530183`) está em execução após a correção da amostragem. Até seu resultado, a preservação de cruzamentos nas células adjacentes permanece sob revisão; os 11 pontos geométricos e 22 transições do ledger global permanecem identificados, mas não devem ser confundidos com a homologação da AH.886.
+
+### CI AH.886 run 16 e correção de execução
+
+O run 16 (`53269530183`) falhou por erro de implementação no próprio patch de auditoria: foi chamada a função `base.event_cells`, mas o módulo AH.886 não define o alias `base`. A fórmula matemática e as asserções não foram executadas até o fim. O erro foi corrigido no commit `0f021595` implementando localmente a construção dos intervalos entre isoladores, com exclusão completa de cada isolador. O run 17 (`53269676555`) está em execução. Até o resultado do run 17, AH.886 permanece sem revalidação final após a correção de amostragem.

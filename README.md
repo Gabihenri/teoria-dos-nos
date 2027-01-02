@@ -1033,3 +1033,6 @@ A CI 53226088409 passou após auditoria adicional de simplicidade e orientação
 
 
 Atualização final do pipeline LaTeX (CI 53226753380, run 36): documento mestre e smoke test PT/EN passaram; artefato 18436806711 contém os dois PDFs, logs e manifesto alt text. PDF principal de 16 páginas, smoke test de 2 páginas, fontes incorporadas, bibliografia e índice gerados. PDF/UA ainda pendente.
+
+
+Publicação editorial: o workflow GitHub Pages 53227076375 concluiu com sucesso após a inclusão do registro AH.7.885. A URL pública foi novamente solicitada para inspeção direta, mas não ficou acessível pelo navegador desta sessão; portanto, o sucesso do deploy não é apresentado como verificação visual do conteúdo servido.

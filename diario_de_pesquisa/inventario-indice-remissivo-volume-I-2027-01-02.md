@@ -430,3 +430,14 @@ Wh(C15) permanece em aberto; nenhum resultado algébrico auxiliar é tratado com
 - Confirma novamente as entradas dos capítulos 41–43 no índice. O PDF 289 mantém o mesmo número de páginas e os mesmos quatro overfulls do build 288; a inspeção visual detalhada das páginas 215–217 do build 288 permanece representativa da composição, embora os arquivos PDF dos dois builds não sejam byte a byte idênticos.
 - BibTeX sem warnings; log mestre sem referências/citações indefinidas. Permanecem avisos hyperref relativos a tokens em strings PDF e avisos de substituição de tamanho de fonte; acessibilidade estrutural não certificada.
 - Pages 5208 (run 53264994514, commit 8fd23692) ainda estava em execução; Pages 5209 (run 53265006025, commit 06331fa4), que contém a correção da frase histórica na página-fonte, estava pendente. A verificação direta do site público continuou inacessível.
+
+
+### Continuidade editorial: bookmarks PDF, overfulls e Pages 5211 (02/01/2027)
+
+- Pages 5211: run 53265065524, sucesso, commit 1104d194f26e2c001f5e2aa7a818d22f968dae28, artefato 18453050175. O HTML extraído de artifact.tar foi conferido: a página contém o total de 250 macros e o status correto da curadoria 1–43; não contém mais a frase de que os capítulos 41–43 estariam pendentes. A síntese de build ainda estava desatualizada quanto ao estado de Pages e ao build 289, mas foi atualizada na fonte depois.
+- Acesso direto ao endereço público foi tentado novamente e continua indisponível via ferramenta. A inspeção do artefato Pages não é confirmação HTTP do conteúdo servido.
+- O log do build 289 foi reexaminado. Os avisos hyperref são gerados principalmente por matemática em títulos de capítulos/seções. Foram adicionados textos alternativos com texorpdfstring nos títulos dos capítulos 28, 29, 32 e 35; na seção de K-theory do capítulo 28; no exemplo do capítulo 35; na seção do capítulo 40; e no exemplo do capítulo 41.
+- Também foram ajustados pontos de composição: a referência longa do capítulo 30 passou a usar path; a referência longa do capítulo 33 passou a usar path; a equação do critério de homotopia no capítulo 21 foi dividida em alinhamento; a tabela do capítulo 41 teve a largura total reduzida. Essas alterações preservam o conteúdo matemático e as referências.
+- Commits de edição correspondentes: 1c63d746, c3186c08, 0387cbde, f733f5e1, bf260cd3, 916bf18e, bddd6d2b, 3451a9b1 e 8da4c702.
+- Builds 293–298 foram disparados durante a sequência de commits; builds 297 e 298 estavam em execução na última consulta. O build 298 corresponde ao commit 8da4c702 e é o primeiro a incluir o conjunto completo dessas correções; seus avisos devem ser comparados antes de declarar qualquer redução.
+- Os quatro overfulls conhecidos ainda não podem ser declarados resolvidos até a compilação do commit final. A prioridade da próxima auditoria é comparar o log do build 298, não fazer alterações adicionais especulativas.

@@ -60,7 +60,7 @@ not asserted for arbitrary imaginary abelian fields, where the
 Hasse unit index can be two. The theorem is an external input, not
 a consequence of the computational verifier.
 
-\section{The residual reduction}
+\section{The residual reduction\index{group ring!residual reduction}}
 
 Let $\lambda=1-\zeta_7$. Then
 \[
@@ -81,7 +81,7 @@ therefore has residue
 \bar e=(-1)^\epsilon 2^{a+b}.
 \]
 
-The Milnor-square condition requires the reduction of the
+The Milnor-square condition\index{Milnor square!compatibility condition} requires the reduction of the
 $O^\times$ component to agree with the reduction of the
 $\mathbb Z^\times=\{\pm1\}$ component. The root-of-unity factor
 $\zeta_7^j$ reduces to $1$, while $-1$ reduces to $-1$.
@@ -100,7 +100,7 @@ a+b\equiv0\pmod3,
 \]
 which is precisely the definition of $E_0$.
 
-\section{Identification with the Whitehead group}
+\section{Identification with the Whitehead group\index{Whitehead group!identification}}
 
 Chapter~\ref{ch:milnor-square-c7} established the cartesian square
 \[
@@ -119,7 +119,7 @@ $K_1(O)\cong O^\times$. Also $K_1(\mathbb Z)=\{\pm1\}$.
 The kernel is therefore the group of pairs $(s,v)\in
 \{\pm1\}\times O^\times$ with equal residual images.
 
-The trivial units $\{\pm t^j\}$ correspond to pairs
+The trivial units\index{Whitehead group!trivial units} $\{\pm t^j\}$ correspond to pairs
 $(\pm1,\pm\zeta_7^j)$. Quotienting by this subgroup removes
 exactly the root-of-unity factor. By the residual calculation,
 the remaining classes are identified with $E_0$. Hence
@@ -157,7 +157,7 @@ Their coordinate matrix is
 B=\begin{pmatrix}-3&0\\-3&-6\end{pmatrix},
 \qquad |\det B|=18.
 \]
-An integral basis of $E_0$ is
+An integral basis\index{unit lattice!integral basis} of $E_0$ is
 \[
 \eta_1=\alpha\beta^{-1},\qquad \eta_2=\beta^3.
 \]
@@ -181,7 +181,7 @@ The source program
 checks the order of $2$ in $\mathbb F_7^\times$, the intersection
 $\langle2\rangle\cap\{\pm1\}$, the congruence $a+b\equiv0\pmod3$,
 the basis vectors $(1,-1)$ and $(0,3)$ for $E_0$, the coordinate
-transformation, and the determinant six. The program verifies
+transformation, and the determinant six\index{Bass units!subgroup index}. The program verifies
 integer arithmetic. It does not prove the Hasse unit-index theorem,
 the vanishing of $SK_1(O)$, or the Milnor-square exact sequence;
 these are theoretical inputs.

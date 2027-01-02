@@ -135,3 +135,12 @@ A pauta foi confrontada com o texto LaTeX real. Foram inseridos **36 comandos `\
 - As remissivas apontam para entradas que também existem: `trefoil` para `knot!trefoil`, e `Seifert genus` para `genus`.
 - Não foram adicionados termos de títulos que não fossem desenvolvidos no texto, nem números de página antecipados.
 - O MakeIndex ainda precisa ser validado no build posterior a estes commits, inclusive quanto à ordenação e renderização das remissivas.
+
+## Confirmação das execuções CI e publicação (02/01/2027)
+
+- **Build 233** — run `53262258805`, commit `a889cd6`: concluído com sucesso; PDF 213 páginas. O log confirma abertura de `main.idx` e leitura de `main.ind`; BibTeX processou 19 entradas com zero warnings; não há mensagens de referências/citações indefinidas. Overfulls no PDF: 0,31857 pt (cap. 21), 0,10214 pt (cap. 30), 3,70724 pt (cap. 33) e 1,30823 pt (cap. 41). **Este build precede as macros dos capítulos 5–10**, portanto seu índice ainda não valida as 36 inserções.
+- **Pages 5117** — run `53262258850`, commit `a889cd6`: concluído com sucesso e artefato `18451860290` gerado. O HTML do artefato foi inspecionado: a página mostra o inventário antigo de 12 entradas e não contém a curadoria dos capítulos 5–10, pois é anterior a ela.
+- **Build 242** — run `53262448126`, commit `715147b`: em execução na última consulta; a compilação do mestre concluiu e o teste dos ambientes matemáticos estava em andamento. Este commit contém as macros dos capítulos 5–10. Ainda sem PDF final/artefato para confirmar o índice gerado, a ordenação das remissivas, os overfulls e as referências/citações da revisão nova.
+- **Pages 5129** — run `53262519295`, commit `89dee13`: em execução; ainda sem artefato publicado. Pages 5117 não é a publicação da curadoria atual.
+
+A tentativa de abrir diretamente `https://gabihenri.github.io/teoria-dos-nos/livro-volume-I/` nesta sessão retornou erro de acesso. Portanto, a verificação do site público servido **não foi concluída**. A inspeção de artefato HTML de Pages é evidência da saída construída, não substitui o acesso direto ao domínio.

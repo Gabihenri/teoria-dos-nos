@@ -125,3 +125,19 @@ Correção no commit `890f04cb`: AH.886 agora usa `base.event_cells(roots)`, que
 A AH.888 run 4 (`53269302894`) também usa `event_cells` e passou em 222 células, 666 observações e ordem A>B>C. Esse resultado é independente da construção defeituosa de AH.886, mas a verificação final de AH.886 ainda precisa passar para confirmar a preservação do cruzamento nas duas células adjacentes a cada um dos 11 pontos.
 
 A identidade algébrica dos 11 pontos e as 22 transições do ledger global permanecem resultados do ledger corrigido (run 13), mas a afirmação de preservação do cruzamento em células adjacentes aguarda AH.886 run 16. AH.854 continua NÃO HOMOLOGADA.
+
+## 12. Nova CI AH.854 e estado da AH.886 após correção da auditoria de células
+
+A CI AH.854 run 9 (`53269544748`) foi executada no commit `6a5eab25`. O verificador concluiu o diagnóstico e imprimiu:
+- 394 pares móveis de segmentos;
+- 432 raízes algébricas distintas;
+- 1.039 verificações adjacentes do ledger;
+- zero cruzamentos próprios nos instantes de evento;
+- 24 incidências extremo-segmento;
+- zero segmentos degenerados;
+- 22 mudanças locais de estado;
+- contagens nos extremos: AB 1→1, AC 0→1, BC 1→1.
+
+A CI terminou em **failure exclusivamente na asserção de aceitação original** `endpoint_contacts==0 and degeneracies==0 and transitions==0`. A saída diagnóstica registra `AH.7.854 exact inter-strand crossing audit: PASS`, mas a condição final de homologação falha pelos 24 contatos e 22 mudanças. Nenhuma asserção foi removida ou relaxada. AH.854 permanece NÃO HOMOLOGADA.
+
+A AH.886 run 16 (`53269530183`) está em execução após a correção da amostragem. Até seu resultado, a preservação de cruzamentos nas células adjacentes permanece sob revisão; os 11 pontos geométricos e 22 transições do ledger global permanecem identificados, mas não devem ser confundidos com a homologação da AH.886.

@@ -4550,3 +4550,10 @@ AH.854 permanece **NÃO HOMOLOGADA**. A colagem geométrica original C15 e (\mat
 A run 7 original AH.7.894 (`53271567784`) concluiu com sucesso, mas é anterior ao classificador. A execução posterior `53272149134` passou com o classificador exato integrado. Em cada um dos seis candidatos, a primeira raiz simples do determinante do par AB (segmentos 1/0) tem sinais ((-1,0,-1,-1)). O extremo D pertence à reta AB e seu parâmetro de projeção está estritamente no interior de AB; os demais extremos não são certificados como incidências nessa raiz. Classificação: **contato inter-fios vértice–interior de segmento**.
 
 Assim, os seis candidatos específicos são rejeitados pela condição de ausência de contatos degenerados. Isso não é apenas alinhamento de retas suporte. A conclusão é restrita à primeira falha de cada candidato; não é classificação completa de todos os eventos de cada filme, nem prova de inexistência de outros controles racionais ou polinomiais, nem minimalidade. Nenhum candidato AH.7.894 está certificado. AH.854 permanece não homologada; `Wh(C15)` permanece em aberto.
+
+
+### Complemento AH.7.894 — 12 controles racionais (CI 53272914561)
+
+A busca foi ampliada para 12 controles determinísticos: seis perfis iniciais, três perfis independentes por vértice e três perfis esparsos, cada um em escalas 1, 2 e 4. A CI executou 12 candidatos, com **zero aprovados**. Nos seis novos controles, a primeira falha também é classificada como contato inter-fios vértice–interior de segmento: extremo D no interior de AB, com sinais ((-1,0,-1,-1)) na raiz isolada.
+
+A conclusão é restrita a esses 12 controles. A busca não é exaustiva sobre os parâmetros racionais e não inclui ainda (Q_i(t)) não constante. Não demonstra inexistência nem minimalidade; nenhum candidato está certificado. AH.854 continua não homologada e `Wh(C15)` em aberto.

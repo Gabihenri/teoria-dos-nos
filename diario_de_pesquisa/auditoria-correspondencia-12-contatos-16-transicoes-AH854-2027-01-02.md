@@ -56,7 +56,7 @@ O run 9 registrou:
 - A–C, (t=1), par (0,2): `closed_segment_hit` sinalizou contato, mas a rotina de extração de incidências não produziu rótulo.
 - B–C, (t=1), par (0,4): mesma discrepância — contato detectado pela rotina fechada, mas sem rótulo de extremo finito.
 
-Os dois últimos registros **não estão classificados**. O run 10 foi preparado para expor os quatro sinais de orientação, produtos coordenados, comprimentos ao quadrado e incidências em cada registro. Até a inspeção dessa saída, não os contar como contatos de extremo comprovados nem eliminá-los da contagem original.
+O run 11 comparou os sinais das orientações polinomiais com determinantes calculados diretamente das coordenadas racionais nos tempos de fronteira. Para ambos os registros em t=1, os sinais diretos foram (1,-1,-1,1), isto é, cruzamentos próprios; os sinais da rotina polinomial legada foram (1,1,-1,1) para A–C e (-1,-1,-1,1) para B–C. Logo, os dois registros não são contatos de extremo: são cruzamentos próprios no estado final que a rotina legada classificou incorretamente. Isso demonstra uma inconsistência entre a avaliação polinomial e a geometria interpolada no limite t=1. Os dois registros de t=0 continuam sendo duas incidências segmentares do mesmo ponto racional (-7205/346,1538/173). A contagem bruta 12 não pode ser chamada de 12 contatos geométricos confirmados.
 
 ## 5. Estado epistemológico
 
@@ -97,3 +97,12 @@ O run 9 passou. O run 10 acrescenta sinais e produtos coordenados para os quatro
 5. somente então propor eventual correção formal, preservando a versão original e registrando diff, justificativa e CI.
 
 **AH.854 continua NÃO HOMOLOGADA.** A colagem geométrica original C15 e `Wh(C15)` continuam em aberto.
+
+
+## 7. Alerta de consistência das orientações — run 11
+
+A execução AH.854 Global Algebraic Event Ledger run 11 (`53268362878`) passou e comparou, nos quatro registros de fronteira, os sinais do polinômio legado com determinantes diretos calculados das coordenadas interpoladas. Em dois registros em (t=1), os sinais divergem, conforme descrito na seção 4. Esse resultado impede tratar as raízes, transições e contagens do ledger legado como certificado completo até que a fórmula polinomial seja auditada para todo (t).
+
+Foi criado o verificador independente `verificadores/tn_v_008_orientation_polynomial_consistency.py` (commit `49e94022`) e incluído no workflow diagnóstico. Ele compara todos os polinômios legados com a expansão direta de (det(B(t)-A(t),C(t)-A(t))) para (A(t)=A_0+t(A_1-A_0)), etc. A compilação/executação desse teste está em curso no run 12 (`53268553699`). Não houve alteração da função original, nem das asserções AH.854/AH.886.
+
+**Implicação provisória:** os números 12 e 16 são resultados da rotina legada, mas não estão ainda validados contra a interpolação PL real. A identidade de quatro pontos interiores obtida pelo ledger também depende da validade dos isoladores de raiz produzidos por essa rotina. A auditoria correta deve aguardar a comparação polinomial independente e, se necessário, produzir uma correção formal versionada antes de recalcular toda a correspondência.

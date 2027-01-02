@@ -27,13 +27,13 @@ def main():
     grouped = run("verificadores/tn_v_008_global_event_point_grouping.py")
     reconciled = run("verificadores/tn_v_008_global_finite_event_reconciliation.py")
 
-    grouped_times = number(r"Distinct global event times:\\s*(\\d+)", grouped, "event times")
-    grouped_points = number(r"Unique geometric event points across all pair/time records:\\s*(\\d+)", grouped, "unique points")
-    grouped_inc = number(r"Endpoint incidence records:\\s*(\\d+)", grouped, "endpoint incidences")
+    grouped_times = number(r"Distinct global event times:\s*(\d+)", grouped, "event times")
+    grouped_points = number(r"Unique geometric event points across all pair/time records:\s*(\d+)", grouped, "unique points")
+    grouped_inc = number(r"Endpoint incidence records:\s*(\d+)", grouped, "endpoint incidences")
 
     m = re.search(
-        r"Finite-segment audit:\\s*(\\d+) proper crossings, "
-        r"(\\d+) endpoint-contact records, (\\d+) noncontacts",
+        r"Finite-segment audit:\s*(\d+) proper crossings, "
+        r"(\d+) endpoint-contact records, (\d+) noncontacts",
         reconciled,
     )
     if not m:

@@ -22,6 +22,14 @@ jobs:
           latexmk_use_xelatex: false
           latexmk_shell_escape: false
           args: -pdf -bibtex -interaction=nonstopmode -halt-on-error -file-line-error
+      - name: Compile selected English sample (Chapters 1--4 and 38)
+        uses: xu-cheng/latex-action@v3
+        with:
+          working_directory: latex/volume-I
+          root_file: sample-en.tex
+          latexmk_use_xelatex: false
+          latexmk_shell_escape: false
+          args: -pdf -bibtex -interaction=nonstopmode -halt-on-error -file-line-error
       - name: Compile mathematical environment smoke test
         uses: xu-cheng/latex-action@v3
         with:

@@ -164,15 +164,15 @@ jobs:
 
           tex_files=list(Path("latex/volume-I").rglob("*.tex"))
           tex="\n".join(p.read_text(encoding="utf-8",errors="replace") for p in tex_files)
-          labels=set(re.findall(r"\\\\label\s*\{([^}]+)\}",tex))
+          labels=set(re.findall(r"\\label\s*\{([^}]+)\}",tex))
           refs=set()
-          for group in re.findall(r"\\\\(?:ref|eqref|autoref|cref|Cref)\s*\{([^}]+)\}",tex):
+          for group in re.findall(r"\\(?:ref|eqref|autoref|cref|Cref)\s*\{([^}]+)\}",tex):
               refs.update(x.strip() for x in group.split(","))
           missing_refs=sorted(refs-labels)
           if missing_refs: errors.append("undefined LaTeX labels: "+", ".join(missing_refs[:60]))
           bib_text="\n".join(p.read_text(encoding="utf-8",errors="replace") for p in Path("latex/volume-I").rglob("*.bib"))
           bib_keys=set(re.findall(r"@\\w+\s*\{\s*([^,\s]+)",bib_text))
-          cite_groups=re.findall(r"\\\\(?:cite|parencite|textcite|autocite)\s*\{([^}]+)\}",tex)
+          cite_groups=re.findall(r"\\(?:cite|parencite|textcite|autocite)\s*\{([^}]+)\}",tex)
           cite_keys={k.strip() for group in cite_groups for k in group.split(",")}
           missing_cites=sorted(cite_keys-bib_keys)
           if missing_cites: errors.append("undefined BibTeX keys: "+", ".join(missing_cites[:60]))

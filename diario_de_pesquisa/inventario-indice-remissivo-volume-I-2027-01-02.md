@@ -441,3 +441,20 @@ Wh(C15) permanece em aberto; nenhum resultado algébrico auxiliar é tratado com
 - Commits de edição correspondentes: 1c63d746, c3186c08, 0387cbde, f733f5e1, bf260cd3, 916bf18e, bddd6d2b, 3451a9b1 e 8da4c702.
 - Builds 293–298 foram disparados durante a sequência de commits; builds 297 e 298 estavam em execução na última consulta. O build 298 corresponde ao commit 8da4c702 e é o primeiro a incluir o conjunto completo dessas correções; seus avisos devem ser comparados antes de declarar qualquer redução.
 - Os quatro overfulls conhecidos ainda não podem ser declarados resolvidos até a compilação do commit final. A prioridade da próxima auditoria é comparar o log do build 298, não fazer alterações adicionais especulativas.
+
+
+### Build 298 — auditoria de composição e correção de regressões (02/01/2027)
+
+- Build 298: run 53265229441, sucesso, commit 8da4c702475fbf56dc327de1181eb50118240070, artefato 18451708081. PDF 217 páginas, Tagged: no.
+- O texto extraído confirma as entradas dos capítulos 41–43 e não contém as duas strings literais removidas do capítulo 35.
+- BibTeX sem warnings (warning$=0); log mestre sem referências/citações indefinidas.
+- Overfulls encontrados: 298,28241 pt no capítulo 30, linhas 179–182; 187,4894 pt no capítulo 33, linhas 6–12; 3,70724 pt no capítulo 34, linhas 6–12. Os dois primeiros foram introduzidos pela conversão de referências técnicas longas para \\path, que não quebrou os nomes de arquivo; a tentativa foi revertida para segmentos \\texttt com \\allowbreak. O caminho do capítulo 34 recebeu pontos de quebra mais finos. Builds 300 e 301 foram disparados para validar as correções.
+- O build 298 apresenta 15 avisos hyperref e cinco avisos de fonte (incluindo indisponibilidade de tamanhos rsfs e substituições). As alterações de texorpdfstring não eliminaram todos os avisos: há ocorrências em títulos de capítulos/seções que ainda exigem identificação por linha. Não se declara redução global sem comparação com o log 289.
+- Inspeção visual das páginas físicas 215–217 (impressas 197–199): as duas primeiras mantêm duas colunas legíveis e hierarquia consistente; a última contém as entradas finais de Whitehead, sem cortes ou sobreposição. A página 217 tem espaço em branco, mas está editorialmente aceitável.
+
+### Pages 5222 e validação pendente
+
+- Pages 5222: run 53265329150, sucesso, commit b153b80ef27e116bc795533c603fbadba63c4e57, artefato 18452701049. Esse artefato antecede as últimas correções dos caminhos longos e não deve ser tratado como publicação do estado atual.
+- Pages 5225, commit 84754e0e, estava pendente na última consulta; inclui a reversão dos caminhos longos e a quebra adicional do caminho do capítulo 34.
+- Build 301, run 53265551801, estava em execução no commit 84754e0e. A auditoria de overfulls e bookmarks deve aguardar esse resultado.
+- O acesso HTTP direto ao site público continua não verificável pela ferramenta.

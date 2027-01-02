@@ -1,3 +1,8 @@
+
+
+### Primeira inspeção visual — 02/01/2027
+
+A CI 53227502955 concluiu compilação, smoke test, inspeção de metadados/fontes e artefato. O PDF de 16 páginas foi aberto visualmente. Mapa, cruzamento, tabela, caixa conceitual, lemas II/III e proposição tiveram boa leitura; o Lema 4.1 ficou quebrado entre páginas. A fonte recebeu reserva de espaço via needspace/etoolbox e referências cruzadas explícitas para figuras/tabela. Como essas alterações são posteriores ao artefato inspecionado, a versão corrigida aguarda nova compilação. Não homologar ainda. PDF/UA segue pendente.
 # Fonte LaTeX do Volume I — estado e protocolo
 
 A consolidação LaTeX do Volume I foi iniciada em 01/01/2027. O projeto é uma **fonte de autor neutra em relação à editora**, não uma reprodução de layout Springer ou AMS.

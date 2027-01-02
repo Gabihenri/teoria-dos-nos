@@ -361,3 +361,8 @@ A run 6 obteve intervalos racionais isoladores (multiplicidade 1) para o determi
 A run 7 (`53271567784`) foi confirmada como concluída com sucesso, mas executou a versão anterior ao classificador exato de incidência. Os seis candidatos permanecem sem certificação; os intervalos racionais isoladores da primeira falha estão no [diário AH.7.894](../../diario_de_pesquisa/etapa-ah-7-894-busca-perturbacoes-racionais-filme-PL-2027-01-02.md).
 
 O classificador algébrico foi integrado ao verificador e está sob nova CI (`53271957198` e execuções de commits subsequentes). Ele procura avaliar os outros três determinantes e os parâmetros de incidência na mesma raiz isolada. Ainda não se deve inferir contato geométrico apenas do primeiro determinante nulo. Nenhum candidato está aprovado. AH.854 não homologada; inexistência/minimalidade não demonstradas; `Wh(C15)` em aberto.
+
+
+### AH.7.894 — classificação exata das primeiras incidências
+
+A run 7 original (`53271567784`) foi confirmada como concluída, mas precede o classificador. A CI `53272149134` executou o classificador exato e passou. Nos seis candidatos, a primeira falha do par AB (segmentos 1/0) é classificada como contato inter-fios vértice–interior de segmento: sinais ((-1,0,-1,-1)), com o extremo D sobre o interior de AB. Os seis candidatos são rejeitados por esse contato. A conclusão é restrita a esses seis controles e à primeira falha de cada um; não prova inexistência nem minimalidade. AH.854 não homologada; `Wh(C15)` em aberto.

@@ -466,3 +466,12 @@ Wh(C15) permanece em aberto; nenhum resultado algébrico auxiliar é tratado com
 - Builds LaTeX 299, 300 e 301 ainda apareciam em execução, todos no passo de compilação principal, sem artefato disponível. Não há log pós-correção para confirmar a redução dos overfulls.
 - Pages 5225 havia concluído a construção do artefato e estava na etapa de publicação; Pages 5227, disparado pelo commit 6c1636c5, estava pendente. A publicação do commit mais recente não foi confirmada.
 - A consulta confirma progresso da verificação AH, mas não muda o estatuto científico da colagem C15 nem homologa resultados topológicos que continuam explicitamente abertos.
+### Build 304 — validação editorial e tipográfica (02/01/2027)
+
+- Build 304: run `53266069306`, sucesso, commit `b50507567e3ba3f40d3fea8feb2d1919fb3d9dc5`, artefato `18452063287`.
+- PDF: 217 páginas; `Tagged: no`; 19 entradas BibTeX; zero warnings BibTeX; nenhuma referência/citação indefinida.
+- Overfulls: somente 0,10214 pt no capítulo 30 (linhas 179–182). Capítulos 33 e 34 sem overfull. O overfull de 3,70724 pt do capítulo 34, observado no build 301, foi eliminado pela quebra forçada antes do caminho técnico. Inspeção da página física 161 confirma que o caminho se distribui por duas linhas.
+- Hyperref warnings: 15, contra 36 no build 289; font warnings: 5, sem redução.
+- Inspeção visual dedicada: capítulo 5, páginas físicas 39–44, reinspecionado após as duas legendas PT/EN e alt text; ambas as tabelas estão completas e legíveis, sem cortes ou colisões observados. Índice, páginas físicas 215–217, reinspecionado e legível. A prova não é PDF/UA.
+- A proposta e checklist foram reconciliados com 43 fontes LaTeX numeradas e 250 macros de índice. A auditoria dedicada das amostras inglesas está registrada em `diario_de_pesquisa/auditoria-submissao-e-amostras-volume-I-2027-01-02.md` e publicada na documentação do livro.
+- O gate editorial continua **NÃO SUBMETER** até revisão matemática independente, revisão bibliográfica, copy-editing, direitos, decisões do autor e PDF/UA. `Wh(C15)` e a identificação topológica da colagem geométrica original continuam em aberto.

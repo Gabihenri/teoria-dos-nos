@@ -10,7 +10,8 @@ incidence. Supporting-line alignments with all endpoint parameters outside
 the closed segments are recorded as benign, not counted as failures.
 """
 from fractions import Fraction as Q
-from functools import cmp_to_key
+from functools import cmp_to_key, lru_cache
+from time import perf_counter
 from pathlib import Path
 import importlib.util
 import sympy as sp
@@ -204,6 +205,7 @@ def root_diagnostic(expr):
     return {"kind":"isolated_roots","intervals":inside}
 
 
+@lru_cache(maxsize=500000)
 def sign_at_isolated_root(expr, root_poly, lo, hi):
     """Exact sign of expr at the unique root of root_poly in [lo,hi]."""
     q=sp.Poly(expr,T,domain=sp.QQ)
@@ -363,8 +365,10 @@ def main():
     for degree,mode,scale in configs:
         controls=polynomial_candidate_vectors(counts,degree,scale,mode)
         movie=build_movie(states,controls)
+        started=perf_counter()
         report=audit_candidate(movie)
-        print(f"CANDIDATE degree={degree} mode={mode} scale={scale} pass={report['pass']} "
+        elapsed=perf_counter()-started
+        print(f"CANDIDATE degree={degree} mode={mode} scale={scale} seconds={elapsed:.3f} cache={sign_at_isolated_root.cache_info()} pass={report['pass']} "
               f"polynomials={report['orientation_polynomials']} "
               f"root_free={report['root_free']} failures_by_type={report['failure_counts']} "
               f"first_failure={report['first_failure']}")
@@ -384,8 +388,10 @@ def main():
         ("sparse",1),("sparse",2),("sparse",4)]
     legacy_passed=0
     for mode,scale in legacy_configs:
+        started=perf_counter()
         report=audit_candidate(build_movie(states,candidate_vectors(counts,scale,mode)))
-        print(f"LEGACY mode={mode} scale={scale} pass={report['pass']} "
+        elapsed=perf_counter()-started
+        print(f"LEGACY mode={mode} scale={scale} seconds={elapsed:.3f} cache={sign_at_isolated_root.cache_info()} pass={report['pass']} "
               f"events={len(report['all_events'])} benign={report['benign_alignments']} "
               f"failures={len(report['failures'])} failures_by_type={report['failure_counts']} "
               f"first_failure={report['first_failure']}")
@@ -395,8 +401,10 @@ def main():
     print("DIRECTED CONTROL: normal D-shift against AB; targeted condition F_D(t*) != 0.")
     controls=directed_normal_D_to_AB(states,1)
     movie=build_movie(states,controls)
+    started=perf_counter()
     report=audit_candidate(movie)
-    print(f"DIRECTED normal-D scale=1 pass={report['pass']} "
+    elapsed=perf_counter()-started
+    print(f"DIRECTED normal-D scale=1 seconds={elapsed:.3f} cache={sign_at_isolated_root.cache_info()} pass={report['pass']} "
           f"polynomials={report['orientation_polynomials']} "
           f"root_free={report['root_free']} benign={report['benign_alignments']} "
           f"events={len(report['all_events'])} failures={len(report['failures'])} "

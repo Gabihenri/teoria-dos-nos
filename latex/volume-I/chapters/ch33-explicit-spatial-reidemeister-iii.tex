@@ -1,0 +1,163 @@
+\chapter{An Explicit Spatial Model for Reidemeister III}
+\label{ch:explicit-spatial-reidemeister-iii}
+
+\section{Scope and the three-strand normal form}
+
+This chapter synthesizes the technical dossier
+\path{docs/pesquisa/33-modelo-espacial-explicito-reidemeister-III.md}.
+Its central object is a spatial normal form for the third Reidemeister
+move. The analytic model, the polygonal SVG realization TN-V-008,
+and the computational certificates are related, but they must not
+be conflated: equality of parametrizations is not claimed.
+
+For $x\in\mathbb R$ and $t\in[-1,1]$, define
+\[
+ A(x)=(x,0,1),\qquad B(x)=(x,x,0),\qquad
+ C_t(x)=(x,-x+t,-1).
+\]
+The three strands lie at distinct constant heights $1,0,-1$.
+They are therefore pairwise disjoint in $\mathbb R^3$ for every
+parameter value. Each is a proper regular embedding of the line.
+
+\section{Explicit ambient isotopy}
+
+Set
+\[
+ f(z)=\frac{z(z-1)}2,\qquad
+ F_t(x,y,z)=(x,y+t f(z),z).
+\]
+Since $f(1)=f(0)=0$ and $f(-1)=1$, this map fixes $A$ and $B$
+and sends $C_0$ to $C_t$. Its inverse is
+\[
+ F_t^{-1}(x,y,z)=(x,y-t f(z),z).
+\]
+The Jacobian determinant is one, and $F_0$ is the identity.
+Thus $(F_t)$ is an explicit ambient isotopy of $\mathbb R^3$.
+This is stronger than merely checking that a family of spatial
+configurations has no collisions.
+
+In the projection $\pi(x,y,z)=(x,y)$, the three traces are
+\[
+ a(x)=0,\qquad b(x)=x,\qquad c_t(x)=-x+t.
+\]
+Their crossing abscissas are
+\[
+ x_{AB}=0,\qquad x_{AC}=t,\qquad x_{BC}=t/2.
+\]
+The order of the three projected events reverses as $t$ passes
+through zero. At $t=0$ the projected traces have a triple point,
+but the corresponding spatial points have heights $1,0,-1$ and
+are distinct. The triple point is therefore a singularity of the
+projection, not a spatial collision.
+
+\section{A compactly supported, marked-boundary model}
+
+The dossier also constructs a smooth vector field with compact
+support in a block
+\[
+ K=[-3/2,3/2]\times[-2,2]\times[-2,2].
+\]
+Smooth cutoff functions in $x,y,z$ make the field vanish near
+$\partial K$. Its flow is the identity outside $K$ and fixes
+$\partial K$ pointwise. On the central sub-tangle, where the
+cutoffs equal one, the flow agrees with the shear above and
+realizes the Reidemeister III event.
+
+A further corrected family is needed when all six marked endpoints
+must remain fixed. After shifting the height levels to $2,1,0$,
+the dossier uses
+\[
+ \widetilde F_t(x,y,z)=
+ \left(x,\ y+t(1-4x^2)\frac{(z-1)(z-2)}2,\ z\right).
+\]
+The factor $1-4x^2$ vanishes at $x=\pm1/2$, while the height
+factor vanishes on the upper two strands. The six marked endpoints
+are fixed. The Jacobian is one and the inverse is obtained by
+subtracting the same shear term. The corrected family has a
+full-interval crossing census established by monotonicity, rather
+than by finite sampling.
+
+\section{What the certificates for TN-V-008 establish}
+
+The technical record separates several levels of comparison.
+
+\begin{description}
+\item[Exact normal-form calculations.] The crossing abscissas,
+their order, height ordering, oriented crossing signs, and the
+rational identities of the normal-form model are exact.
+
+\item[Individual strand correspondences.] AH.863 and AH.871
+construct increasing piecewise-linear reparametrizations for
+individual strands and panels. These do not, by themselves,
+assemble into one planar homeomorphism carrying all three strands
+simultaneously.
+
+\item[Boundary maps and their limitation.] AH.873--875 construct
+orientation-preserving PL maps of marked disks and transitions
+between coordinate charts. AH.876 gives a certified negative
+result for the particular six-endpoint fan map: it does not carry
+the complete interior traces. This refutes that construction,
+not every possible disk map.
+
+\item[Spatial separation of the polygonal candidate.] AH.881
+certifies the candidate PL family derived from the SVG: six
+endpoints remain fixed, vertex trajectories stay in the stated
+bounded square, and three distinct constant height levels give
+uniform separation. In its declared scope, this supplies an
+ambient isotopy of that candidate tangle relative to the marked
+endpoints.
+
+\item[Ambient bridge through the normal form.] AH.882--883
+combine a marked-boundary PL bridge, isotopies of individual
+arcs in the disk, and disjoint vertical height bands to obtain
+an ambient isotopy between the SVG endpoint tangles through the
+normal-form representative. AH.884 further gives an explicit
+graph interpolation between the PL arc and the corrected
+analytic arc, preserving the marked endpoints and crossings.
+\end{description}
+
+These conclusions are ambient-isotopy statements in the scopes
+and constructions specified by their records. They do not assert
+pointwise equality or a single explicit closed formula for the
+entire composite isotopy. The proof uses the PL isotopy-of-arcs
+theorem for the relevant disk arcs and extends the strand
+isotopies in disjoint height bands.
+
+\section{Computational verification and analytic inputs}
+
+The exact verifiers check rational crossing locations, event
+orders, orientation signs, endpoint correspondences, determinants
+of PL fan triangles, and the stated finite or interval-wide
+inequalities. For the corrected normal form, monotonicity and
+endpoint limits establish one crossing for each pair throughout
+the parameter interval. The smooth existence of the compactly
+supported flow follows analytically from the smooth compactly
+supported vector field; it is not inferred merely from a finite
+program output.
+
+A successful CI certifies only the implemented assertions and
+their declared domain. In particular, the failed six-endpoint
+fan construction must remain recorded as a negative result for
+that construction, not silently generalized to all possible
+planar or spatial bridges.
+
+\section{Limits and relation to other research fronts}
+
+The chapter establishes a spatial normal-form model and records
+an ambient-isotopy bridge for the TN-V-008 endpoint tangles in
+the precise scope of AH.881--884. It does not prove Reidemeister
+moves I and II, and it does not resolve the integral $C_{15}$
+gluing problem or compute its original Whitehead torsion.
+Nor does it claim that the SVG and the analytic normal form are
+pointwise identical under one coordinate change.
+
+The primary technical source remains
+\path{docs/pesquisa/33-modelo-espacial-explicito-reidemeister-III.md}.
+The AH.858--884 records and their verifiers are the audit trail
+for the separate constructions. This chapter is a synthesis,
+not a replacement for those certificates.
+
+\textbf{Editorial status: working chapter.} The normal-form
+ambient isotopy is explicit; the polygonal-candidate bridge is
+assembled from separately certified PL and spatial arguments.
+The scope of every certificate remains local to its stated model.

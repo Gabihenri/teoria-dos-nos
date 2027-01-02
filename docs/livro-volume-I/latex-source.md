@@ -129,3 +129,10 @@ O documento mestre `main.tex` inclui atualmente os capítulos 1–4. Os capítul
 A prova contextual do Capítulo 5 (4 páginas) foi inspecionada separadamente. A tabela permanece **CORRIGIR** por compressão da coluna de invariantes polinomiais e quebras excessivas, conforme auditoria visual dedicada em `diario_de_pesquisa/auditoria-visual-volume-I-capitulo-05-tabela-2027-01-02.md`. Não integrar ao documento mestre antes de corrigir e reinspecionar. Os diagramas RI original e espelhado têm auditoria visual independente; essa aprovação não se estende à tabela nem ao capítulo completo.
 
 Capítulos 6–34 ainda precisam de conversão/revisão LaTeX; capítulos 35–43 não existem. A amostra não está liberada para submissão; revisão matemática independente, tradução/revisão linguística e PDF/UA permanecem pendentes.
+
+
+## Integração de trabalho do Capítulo 5 — 02/01/2027
+
+Foi criado `chapters/ch05-unknot-hopf-link.tex` como conversão inglesa de trabalho do documento técnico `docs/pesquisa/05-no-trivial-e-enlace-de-hopf.md`, e o `main.tex` agora o inclui após o Capítulo 4. A tabela aprovada visualmente foi integrada por `\\input{chapters/ch05-table-unknot-hopf-unlink}`. A revisão das convenções no texto-fonte foi refletida: Jones usa `\\delta=-A^2-A^{-2}`, `q=A^{-4}` e `V=(-A^3)^{-w}\\langle D\\rangle`; o Hopf positivo tem `\\langle H\\rangle=-A^4-A^{-4}` e `V_H=-q^{1/2}-q^{5/2}`; o unlink de duas componentes tem `V_{U_2}=-(q^{1/2}+q^{-1/2})`. Alexander é multivariável: `\\Delta_H(x,y)\\doteq1`, enquanto `\\Delta_{U_2}=0` na convenção declarada para enlaces separáveis. A tabela estrutural e a polinomial são objetos visuais separados.
+
+**Estado:** integrado ao mestre como capítulo de trabalho, ainda não liberado. A CI precisa compilar o mestre atualizado; depois será feita auditoria visual dedicada de todas as páginas/objetos do Capítulo 5 no PDF integrado. A aprovação tipográfica anterior da tabela contextual não se transfere automaticamente ao capítulo completo. Revisão matemática independente, revisão bibliográfica, PDF/UA e submissão permanecem pendentes.

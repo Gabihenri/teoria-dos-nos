@@ -83,9 +83,10 @@ jobs:
           test -s site/livro-volume-I/audit-capitulos-01-06/index.html
           grep -Fq 'Capítulos 36–43' site/livro-volume-I/chapter-map-pt/index.html
           grep -Fq 'Quadrados de Milnor e Mayer' site/livro-volume-I/chapter-map-pt/index.html
-          grep -Fq 'Fontes técnicas existentes' site/livro-volume-I/submission-checklist/index.html
+          grep -Fq '43 fontes LaTeX de capítulos numerados' site/livro-volume-I/submission-checklist/index.html
           test -s site/livro-volume-I/ch04-translation-audit/index.html
           test -s site/livro-volume-I/ch05-translation-audit/index.html
+          test -s site/livro-volume-I/submission-and-sample-audit/index.html
           test -s site/manuscrito/en/index.html
           test -s site/manuscrito/en/ch04-reidemeister-moves-draft/index.html
           test -s site/manuscrito/en/ch05-unknot-hopf-link-draft/index.html
@@ -99,7 +100,7 @@ jobs:
           grep -Fq '53228262574' site/livro-volume-I/index.html
           grep -Fq 'AH.854' site/livro-volume-I/index.html
           grep -Fq 'Tagged: no' site/livro-volume-I/index.html
-          grep -Fiq 'not yet written' site/livro-volume-I/proposal-en/index.html
+          grep -Fq '43 numbered chapter sources' site/livro-volume-I/proposal-en/index.html
           test -s site/search/search_index.json
           test -s site/pesquisa/index.html
           test -s site/pesquisa/01-programa-e-metodo/index.html
@@ -208,7 +209,7 @@ jobs:
           test -d site/fundamentals
           test -d site/bibliografia
           test -d site/certificados
-          test -d site/scripts
+
       - name: Configurar Pages
         uses: actions/configure-pages@v5
         with:

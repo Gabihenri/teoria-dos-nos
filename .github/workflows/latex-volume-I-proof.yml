@@ -190,6 +190,7 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
+          chmod a+r latex/volume-I/tests/pdfua-minimal-smoke.pdf
           if [ -s latex/volume-I/tests/pdfua-minimal-smoke.pdf ]; then
             pdfinfo latex/volume-I/tests/pdfua-minimal-smoke.pdf | tee /tmp/minimal-pdfinfo.txt
             qpdf --qdf --object-streams=disable latex/volume-I/tests/pdfua-minimal-smoke.pdf /tmp/minimal-qdf.pdf

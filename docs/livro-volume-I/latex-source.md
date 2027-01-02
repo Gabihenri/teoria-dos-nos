@@ -1,5 +1,10 @@
 
 
+### Auditoria visual da prova corrigida — 02/01/2027
+
+A CI 53227944809 gerou PDF de 16 páginas. As páginas 7–13 foram abertas e os oito objetos visuais foram inspecionados. Mapa, tabela, caixa conceitual, três lemas e proposição foram aprovados visualmente na prova; o Lema 4.1 não se divide mais entre páginas. A Figura 4.2 permanece em correção porque uma referência textual antiga à Figura 4.1 foi detectada e corrigida na fonte (commit 586d867); a CI 53228262574 deve confirmar a correção no PDF. Todas as fontes estão incorporadas. O PDF continua sem tags (Tagged: no), portanto PDF/UA não está implementado. A página pública ainda não foi verificada diretamente.
+
+
 ### Primeira inspeção visual — 02/01/2027
 
 A CI 53227502955 concluiu compilação, smoke test, inspeção de metadados/fontes e artefato. O PDF de 16 páginas foi aberto visualmente. Mapa, cruzamento, tabela, caixa conceitual, lemas II/III e proposição tiveram boa leitura; o Lema 4.1 ficou quebrado entre páginas. A fonte recebeu reserva de espaço via needspace/etoolbox e referências cruzadas explícitas para figuras/tabela. Como essas alterações são posteriores ao artefato inspecionado, a versão corrigida aguarda nova compilação. Não homologar ainda. PDF/UA segue pendente.

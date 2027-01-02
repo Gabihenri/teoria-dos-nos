@@ -126,6 +126,7 @@ def directed_normal_D_to_AB(states,scale):
     return tuple(tuple(row) for row in controls)
 
 
+@lru_cache(maxsize=500000)
 def orient(a,b,c):
     return sp.expand((b[0]-a[0])*(c[1]-a[1])-(b[1]-a[1])*(c[0]-a[0]))
 
@@ -135,7 +136,7 @@ def strict_cross(vals):
 
 
 def exact_no_roots(expr):
-    p=sp.Poly(expr,T,domain=sp.QQ)
+    p=poly_qq(expr)
     if p.is_zero: return False
     return p.count_roots(0,1)==0
 
@@ -188,15 +189,26 @@ def build_movie(states,controls):
     return movie
 
 
+@lru_cache(maxsize=500000)
 def orient_polys(a,b,c,d):
     return (orient(a,b,c),orient(a,b,d),orient(c,d,a),orient(c,d,b))
 
 
+@lru_cache(maxsize=500000)
+def poly_qq(expr):
+    """Cached exact QQ polynomial conversion; returns immutable-by-convention Poly."""
+    return sp.Poly(expr,T,domain=sp.QQ)
+
+@lru_cache(maxsize=200000)
+def isolated_real_roots(expr, eps):
+    """Memoized exact rational isolators; cache key includes polynomial and precision."""
+    return tuple(poly_qq(expr).intervals(eps=eps))
+
 def root_diagnostic(expr):
-    p=sp.Poly(expr,T,domain=sp.QQ)
+    p=poly_qq(expr)
     if p.is_zero:
         return {"kind":"identically_zero"}
-    intervals=p.intervals(eps=sp.Rational(1,10**8))
+    intervals=isolated_real_roots(expr,sp.Rational(1,10**8))
     inside=[]
     for (lo,hi),mult in intervals:
         if hi<=0 or lo>=1:
@@ -208,8 +220,8 @@ def root_diagnostic(expr):
 @lru_cache(maxsize=500000)
 def sign_at_isolated_root(expr, root_poly, lo, hi):
     """Exact sign of expr at the unique root of root_poly in [lo,hi]."""
-    q=sp.Poly(expr,T,domain=sp.QQ)
-    p=sp.Poly(root_poly,T,domain=sp.QQ)
+    q=poly_qq(expr)
+    p=poly_qq(root_poly)
     if q.is_zero:
         return 0
     g=sp.gcd(p,q)
@@ -234,9 +246,9 @@ def classify_orientation_root(movie,left,right,i,j,k):
     A,B=movie[left][i],movie[left][i+1]
     C,D=movie[right][j],movie[right][j+1]
     vals=orient_polys(A,B,C,D)
-    root_poly=sp.Poly(vals[k],T,domain=sp.QQ)
+    root_poly=poly_qq(vals[k])
     roots=[]
-    for (lo,hi),mult in root_poly.intervals(eps=sp.Rational(1,10**12)):
+    for (lo,hi),mult in isolated_real_roots(vals[k],sp.Rational(1,10**12)):
         if hi<=0 or lo>=1:
             continue
         signs=tuple(sign_at_isolated_root(v,root_poly.as_expr(),lo,hi) for v in vals)

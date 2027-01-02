@@ -136,6 +136,8 @@ jobs:
           test -s site/pesquisa/32-torcao-whitehead-autoequivalencias-lens-c21/index.html
           test -s site/pesquisa/33-modelo-espacial-explicito-reidemeister-III/index.html
           test -s site/pesquisa/34-correspondencia-svg-modelo-reidemeister-III/index.html
+          test -s site/pesquisa/35-quadrados-de-milnor-mayer-vietoris-k-teoria/index.html
+          grep -Fq 'Milnor' site/pesquisa/35-quadrados-de-milnor-mayer-vietoris-k-teoria/index.html
           grep -Fq 'AH.7.830' site/pesquisa/34-correspondencia-svg-modelo-reidemeister-III/index.html
           grep -Fq 'AH.7.831' site/pesquisa/34-correspondencia-svg-modelo-reidemeister-III/index.html
           grep -Fq 'AH.7.879' site/pesquisa/34-correspondencia-svg-modelo-reidemeister-III/index.html

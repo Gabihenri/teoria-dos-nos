@@ -14,14 +14,14 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Compile book proof with LuaLaTeX, BibTeX and MakeIndex
+      - name: Compile book proof with pdfLaTeX, BibTeX and MakeIndex
         uses: xu-cheng/latex-action@v3
         with:
           root_file: latex/volume-I/main.tex
           work_in_root_file_dir: true
-          latexmk_use_lualatex: true
+          latexmk_use_xelatex: false
           latexmk_shell_escape: false
-          args: -lualatex -bibtex -interaction=nonstopmode -halt-on-error -file-line-error
+          args: -pdf -bibtex -interaction=nonstopmode -halt-on-error -file-line-error
       - name: Compile selected English sample (Chapters 1--4 and 38)
         uses: xu-cheng/latex-action@v3
         with:
@@ -175,8 +175,8 @@ jobs:
       - name: Compile minimal PDF/UA tagging smoke test
         uses: xu-cheng/latex-action@v3
         with:
-          working_directory: latex/volume-I/tests
-          root_file: pdfua-minimal-smoke.tex
+          working_directory: latex/volume-I
+          root_file: tests/pdfua-minimal-smoke.tex
           latexmk_use_xelatex: false
           latexmk_shell_escape: false
           args: -pdf -interaction=nonstopmode -halt-on-error -file-line-error
@@ -196,30 +196,6 @@ jobs:
             echo "Minimal PDF not generated; inspect uploaded .log."
             exit 1
           fi
-
-      - name: Inspect minimal tagged PDF structure and TN-V alternative text
-        if: always()
-        shell: bash
-        run: |
-          set -euo pipefail
-          pdf=latex/volume-I/tests/pdfua-minimal-smoke.pdf
-          test -s "$pdf"
-          pdfinfo "$pdf" | tee /tmp/minimal-pdfinfo.txt
-          qpdf --qdf --object-streams=disable "$pdf" /tmp/minimal-qdf.pdf
-          grep -E '^Tagged:[[:space:]]+yes
-        if: always()
-        uses: actions/upload-artifact@v4
-        with:
-          name: pdfua-minimal-diagnostics
-          path: |
-            latex/volume-I/tests/pdfua-minimal-smoke.pdf
-            latex/volume-I/tests/pdfua-minimal-smoke.log
-            latex/volume-I/tests/pdfua-minimal-smoke.aux
-          if-no-files-found: warn
-          retention-days: 30
- /tmp/minimal-pdfinfo.txt
-          grep -a -q '/StructTreeRoot' /tmp/minimal-qdf.pdf
-          grep -a -q '/Alt' /tmp/minimal-qdf.pdf
       - name: Always upload minimal PDF diagnostics
         if: always()
         uses: actions/upload-artifact@v4

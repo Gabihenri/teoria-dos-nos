@@ -23,6 +23,7 @@ def event_records():
     records=[]
     boundary_contacts=0
     for left,right in PAIRS:
+        pair=(left,right)
         p0,p1=states["before"][left],states["after"][left]
         q0,q1=states["before"][right],states["after"][right]
         for i in range(len(p0)-1):

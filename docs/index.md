@@ -4,24 +4,13 @@
 
 ## Volume I — 43 capítulos
 
-O corpus editorial contém **43 capítulos**. O PDF de prova de 213 páginas do commit `a86e434` confirmou a presença dos capítulos 38–43, inclusive o Capítulo 43. A inspeção visual dedicada cobriu esses seis capítulos.
+O corpus editorial contém **43 fontes LaTeX**, correspondentes aos capítulos 1–43. O estado do Volume I e da prova editorial está consolidado na [página do livro](livro-volume-I/index.md): build 311, PDF de 217 páginas, 250 macros de índice e decisão atual **NÃO SUBMETER**. Os registros de composição daquele build apontam zero avisos hyperref, um overfull residual de 0,10214 pt no capítulo 30 e cinco avisos de fonte. PDF/UA continua pendente.
 
-Estado da última prova:
-- Capítulo 38: legibilidade aprovada nas páginas amostradas.
-- Capítulo 39: proveniência com caminho longo; correção textual posterior aguarda novo PDF.
-- Capítulo 40: legibilidade aprovada nas páginas amostradas.
-- Capítulo 41: proveniência simplificada; novo PDF pendente.
-- Capítulo 42: tabela epistemológica corrigida e visualmente mais legível no PDF de 213 páginas.
-- Capítulo 43: confirmado no PDF; tabela simplificada depois da inspeção e aguarda reinspeção.
+## Estado da publicação e da pesquisa
 
-As correções posteriores dos capítulos 39, 41 e 43 estão integradas às fontes, mas ainda não foram validadas em um novo artefato. O build do commit `ebc8271` falhou por erro fatal na tabela do Capítulo 43; o terminador de linha foi corrigido depois, e um novo build precisa confirmar a compilação.
+A página pública do capítulo 30 foi atualizada até AH.7.894, com os limites da busca de 12 controles racionais. A run 7 original foi confirmada, mas antecede o classificador de incidência; a CI posterior classificou a primeira falha dos 12 controles como contato vértice–interior de segmento. Isso rejeita apenas esses controles, sem provar inexistência ou minimalidade.
 
-## Pendências técnicas de composição
-
-O último log completo reportou **39 referências cruzadas** e **42 ocorrências de citações** não resolvidas. O log também identificou um erro fatal de tabela no Capítulo 43, agora corrigido na fonte. A resolução das referências e citações continua em auditoria: nenhuma chave bibliográfica será inventada e nenhuma referência será declarada resolvida sem confirmação em nova compilação BibTeX/LaTeX.
-
-Há ainda avisos de composição, incluindo uma linha excessivamente larga no Capítulo 40 e uma tabela do Capítulo 41 com pequena extrapolação. Esses pontos precisam ser verificados e corrigidos no PDF atualizado.
-
+A publicação Pages mais recente ainda está em correção: o workflow falhou na verificação de páginas essenciais. As verificações de atualidade continham referências antigas AH.7.675/AH.7.880 e foram atualizadas para AH.7.894; a página de certificados agora é verificada pelo HTML renderizado. O novo Pages deve passar antes de considerar a publicação confirmada.
 ## Ressalvas científicas
 
 - A torção da colagem geométrica original C15 permanece **em aberto**.

@@ -7,7 +7,7 @@
 Chapter~\ref{ch:trefoil-braid-closure} constructs a connected,
 orientable Seifert surface for the trefoil with one boundary component
 and genus one. Hence $g_3(3_1)\leq 1$. To prove equality, a lower
-bound is required. The classical Alexander-span inequality states
+bound is required. The classical Alexander-span inequality\index{Alexander polynomial!span inequality} states
 \[
 \operatorname{span}\Delta_K(t)\leq 2g_3(K).
 \]
@@ -16,13 +16,13 @@ $g_3(3_1)\geq1$.
 
 \section{Seifert matrix and Alexander polynomial}
 With the positive trefoil convention fixed in the preceding chapter,
-take the Seifert matrix
+take the Seifert matrix\index{Seifert matrix}
 \[
 V=\begin{pmatrix}1&0\\-1&1\end{pmatrix},
 \qquad
 V_{ij}=\operatorname{lk}(a_i^+,a_j),
 \]
-where $a_i^+$ is the positive normal push-off. In the convention
+where $a_i^+$ is the positive normal push-off\index{Seifert surface!push-off}. In the convention
 $\Delta_K(t)\doteq\det(V-tV^T)$, with $\doteq$ denoting equality
 up to a unit $\pm t^k$, we obtain
 \[
@@ -33,7 +33,7 @@ Therefore
 \[
 \det(V-tV^T)=(1-t)^2+t=1-t+t^2.
 \]
-The symmetric normalization is
+The symmetric normalization of the Alexander polynomial\index{Alexander polynomial} is
 \[
 \boxed{\Delta_{3_1}(t)\doteq t-1+t^{-1}.}
 \]
@@ -43,7 +43,7 @@ without changing the span.
 \section{Alexander lower bound}
 For a nonzero Laurent polynomial
 $f(t)=\sum_{j=m}^{n}a_jt^j$, with nonzero extreme coefficients,
-define $\operatorname{span}f=n-m$. The extreme exponents of
+define the Laurent polynomial span\index{Laurent polynomial!span} $\operatorname{span}f=n-m$. The extreme exponents of
 $t-1+t^{-1}$ are $1$ and $-1$, hence
 \[
 \operatorname{span}\Delta_{3_1}=2.
@@ -56,7 +56,7 @@ By the classical Alexander-span inequality,
 and thus $g_3(3_1)\geq1$.
 
 \section{Minimality}
-The Seifert construction in Chapter~\ref{ch:trefoil-braid-closure}
+The Seifert construction\index{Seifert algorithm} in Chapter~\ref{ch:trefoil-braid-closure}
 gives $g_3(3_1)\leq1$, while the Alexander bound gives
 $g_3(3_1)\geq1$. Consequently,
 \[

@@ -310,3 +310,11 @@ A tabela reorganizada foi inspecionada no PDF contextual da execução `53243781
 ### Capítulo 5 — integração de trabalho no mestre (Avanço 095)
 
 A conversão inglesa de trabalho `latex/volume-I/chapters/ch05-unknot-hopf-link.tex` foi criada e incluída em `main.tex`, após os capítulos 1–4. O capítulo incorpora as duas tabelas em `ch05-table-unknot-hopf-unlink.tex`. As convenções de Jones e Alexander foram cotejadas com o texto-fonte técnico; a normalização está explicitada no início do capítulo e as entradas da tabela seguem essa convenção. **A integração ainda é provisória:** aguarda CI do mestre e auditoria visual dedicada de todas as páginas/objetos do capítulo completo. Não constitui liberação integral do capítulo.
+
+
+### Auditoria do PDF integrado e diagnóstico AH.854 — Avanço 096 (02/01/2027)
+
+- A CI LaTeX `53244259378` concluiu com sucesso e gerou o PDF mestre de 34 páginas. O Capítulo 5 integrado ocupa as páginas físicas 27–32. A inspeção visual dedicada registrou layout, fórmulas e tabelas adequados, sem cortes ou sobreposições observados; porém, duas referências internas apareciam como `Section ??`. As referências foram corrigidas na fonte, e uma nova prova precisa ser compilada e reinspecionada. **Estado do capítulo: CORRIGIR; não liberado.**
+- O primeiro ledger global AH.854 passou a CI diagnóstica `53244478670`: 214 registros locais de pares de segmentos agrupados em 108 tempos algébricos globais; 16 mudanças de estado segmentar e 8 incidências interiores explícitas de contato. A contagem antiga de AH.854 registra 12 contatos, pois também considera contatos nos instantes de fronteira do movimento. O script foi ampliado para separar contatos interiores e de fronteira, mas a CI desta correção ainda precisa ser auditada. Não afirmar reconciliação concluída.
+- AH.854 permanece **NÃO HOMOLOGADA**. A CI do ledger é diagnóstica e não altera as asserções originais.
+- C15 e `Wh(C15)` permanecem em aberto; o Volume I não foi submetido.

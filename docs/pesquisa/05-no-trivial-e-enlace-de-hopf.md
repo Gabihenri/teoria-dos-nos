@@ -119,9 +119,9 @@ Portanto, nessa convenção, Jones distingue o Hopf positivo do unlink. O cálcu
 |---|---:|---:|---|---|
 | Nó trivial \(U\) | 1 | 0 | \(\Delta_U(t)=1\) | \(V_U(q)=1\) |
 | Hopf positivo \(H\) | 2 | 2 | \(\Delta_H(x,y)=1\), multivariável e até unidades | \(-q^{1/2}-q^{5/2}\) |
-| Unlink \(U_2\) | 2 | 0 | depende da normalização multivariável adotada | \(-(q^{1/2}+q^{-1/2})\) |
+| Unlink \(U_2\) | 2 | 0 | \(\Delta_{U_2}(x,y)=0\), na convenção multivariável padrão para enlaces separáveis | \(-(q^{1/2}+q^{-1/2})\) |
 
-O quadro não autoriza comparar expressões de Alexander sob convenções diferentes sem conversão explícita. Em particular, a unidade multivariável atribuída ao Hopf nesta convenção não deve ser interpretada como uma afirmação de que todos os dados do enlace são triviais: o número de ligação e o grupo fundamental distinguem o Hopf do unlink.
+O quadro usa o polinômio multivariável de Alexander na convenção padrão em que enlaces separáveis com mais de uma componente têm polinômio zero. Assim, \(\Delta_H(x,y)\doteq1\) e \(\Delta_{U_2}(x,y)=0\). A unidade do Hopf não significa que seus demais dados sejam triviais: o número de ligação e o grupo fundamental também distinguem o Hopf do unlink. Unidades de Laurent continuam a ser desconsideradas para o Hopf.
 
 ## 5. O que os exemplos ensinam sobre invariantes
 

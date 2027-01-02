@@ -116,7 +116,7 @@ A pesquisa AH permanece em frente científica independente. Em particular, a ide
 ## Editoria e fontes oficiais
 
 - Springer Nature: [Getting started with book publishing](https://www.springernature.com/gp/authors/publish-a-book/getting-started), [Book proposal form](https://media.springer.com/full/springer-instructions-for-authors-assets/pdf/SN_BPF_EN.pdf), [Book manuscript guidelines](https://www.springernature.com/gp/authors/publish-a-book/manuscript-guidelines), [Submitting the manuscript](https://www.springernature.com/us/authors/publish-a-book/submitting-your-manuscript).
-- AMS: [AMS Book Program](https://bookstore.ams.org/), [AMS | MAA Press proposal information](https://maa.org/maa-press/). A página da AMS | MAA Press é uma parceria editorial AMS–MAA; os requisitos finais precisam ser confirmados com o editor responsável pela coleção adequada.
+- AMS: [AMS Book Program](https://bookstore.ams.org/), [AMS \| MAA Press proposal information](https://maa.org/maa-press/). A página da AMS \| MAA Press é uma parceria editorial AMS–MAA; os requisitos finais precisam ser confirmados com o editor responsável pela coleção adequada.
 - ISBN: [International ISBN Agency — assignment](https://www.isbn-international.org/content/isbn-assignment).
 - DOI: [Crossref — content registration](https://www.crossref.org/services/content-registration/).
 
@@ -179,7 +179,7 @@ A atualização abaixo é um snapshot de 01/01/2027 e foi superada por AH.880–
 1. **AH.854 continua não homologada.** AH.855–856 explicam a duplicidade de incidências por vértices PL, mas não apagam a falha da CI AH.854 nem certificam por si só a constância global dos cruzamentos e dos dados over/under.
 2. **O leque de seis extremos da AH.873/AH.875 está refutado como ponte para os fios completos pela AH.876.** Não se conclui que inexista outro homeomorfismo de discos.
 3. **Ainda não há correspondência PL global entre os traços completos do TN-V-008 e a forma normal, nem isotopia relativa à fronteira para o TN-V-008.** AH.858 é uma isotopia de uma candidata PL distinta, não identificada com o SVG; AH.871 são equivalências individuais de arcos; AH.879 é apenas uma obstrução ao isomorfismo planar marcado estrito.
-4. **A identificação topológica da colagem original C15 e a torção de Whitehead \\(\\mathrm{Wh}(C_{15})\\) permanecem em aberto.** Os cálculos em modelos auxiliares e as buscas limitadas documentadas no Capítulo 30 não resolvem essa questão.
+4. **A identificação topológica da colagem original C15 e a torção de Whitehead \(\\mathrm{Wh}(C_{15})\) permanecem em aberto.** Os cálculos em modelos auxiliares e as buscas limitadas documentadas no Capítulo 30 não resolvem essa questão.
 
 **Snapshot histórico superado:** os capítulos 33–34 eram documentos parciais e 35–43 estavam planejados. Estado atual: 43 fontes LaTeX existem; liberação editorial/submissão continua pendente. As traduções inglesas dos capítulos 4 e 5 permanecem rascunhos não liberados como amostras.
 
@@ -200,12 +200,12 @@ A atualização abaixo é um snapshot de 01/01/2027 e foi superada por AH.880–
 
 ## Auditoria editorial do Capítulo 30
 
-A auditoria estrutural do capítulo técnico, com inventário, riscos de leitura, arquitetura proposta e condições de liberação, está em [audit-capitulo-30-pt.md](audit-capitulo-30-pt.md). A auditoria não altera resultados matemáticos: a identificação topológica da colagem original C15 e \\(\\mathrm{Wh}(C15)\\) permanecem em aberto.
+A auditoria estrutural do capítulo técnico, com inventário, riscos de leitura, arquitetura proposta e condições de liberação, está em [audit-capitulo-30-pt.md](audit-capitulo-30-pt.md). A auditoria não altera resultados matemáticos: a identificação topológica da colagem original C15 e \(\\mathrm{Wh}(C15)\) permanecem em aberto.
 
 
 ## Síntese algébrica do Capítulo 30 — rascunho
 
-Foi preparado um [rascunho de síntese algébrica](capitulo-30-sintese-algebrica-rascunho.md) para as seções 30.1–30.26. Ele distingue o cálculo da fronteira externa em \\(K_0(R)\\), o resultado sobre a classe do representante \\(F_3^{(4)}\\) em \\(\\operatorname{Wh}(C_{15})\\), os reticulados de levantamentos estudados e a questão ainda aberta de identificar a colagem geométrica original C15 com o modelo algébrico. O rascunho depende de revisão matemática e não está liberado para submissão.
+Foi preparado um [rascunho de síntese algébrica](capitulo-30-sintese-algebrica-rascunho.md) para as seções 30.1–30.26. Ele distingue o cálculo da fronteira externa em \(K_0(R)\), o resultado sobre a classe do representante \(F_3^{(4)}\) em \(\\operatorname{Wh}(C_{15})\), os reticulados de levantamentos estudados e a questão ainda aberta de identificar a colagem geométrica original C15 com o modelo algébrico. O rascunho depende de revisão matemática e não está liberado para submissão.
 
 
 ## Síntese de Cartan–Leray e cohomologia — rascunho
@@ -431,9 +431,9 @@ O artefato inclui também os testes de tabela e de figuras Reidemeister I. A CI 
 
 - **Capítulo 20 — torção de Reidemeister dos espaços lens:** conversão LaTeX de trabalho integrada ao mestre. Inclui complexo celular com coeficientes locais, aciclicidade para caracteres não triviais e cálculo ciclotômico exato dos exemplos p=7. A normalização da torção e as referências primárias permanecem sob conferência. Auditoria: [Capítulo 20](../../diario_de_pesquisa/auditoria-capitulo-20-torcao-reidemeister-lens-2027-01-02.md).
 
-- **Capítulo 21 — equivalência homotópica, equivalência simples e torção de Whitehead:** conversão LaTeX de trabalho integrada ao mestre. Distingue os critérios homotópico e simples para espaços lens, com o exemplo (L(7,1)\simeq L(7,2)), mas não simples-homotopicamente equivalente. O cálculo explícito da classe em \\(\\operatorname{Wh}(C_7)\\) permanece em aberto. Auditoria: [Capítulo 21](../../diario_de_pesquisa/auditoria-capitulo-21-equivalencia-simples-whitehead-2027-01-02.md).
+- **Capítulo 21 — equivalência homotópica, equivalência simples e torção de Whitehead:** conversão LaTeX de trabalho integrada ao mestre. Distingue os critérios homotópico e simples para espaços lens, com o exemplo (L(7,1)\simeq L(7,2)), mas não simples-homotopicamente equivalente. O cálculo explícito da classe em \(\\operatorname{Wh}(C_7)\) permanece em aberto. Auditoria: [Capítulo 21](../../diario_de_pesquisa/auditoria-capitulo-21-equivalencia-simples-whitehead-2027-01-02.md).
 
-- **Capítulo 22 — grupo de Whitehead de C7:** conversão LaTeX de trabalho integrada ao mestre. O posto de \\(\\operatorname{Wh}(C_7)\\) é 2; as coordenadas da torção de uma equivalência específica não foram calculadas. [Auditoria do Capítulo 22](../../diario_de_pesquisa/auditoria-capitulo-22-grupo-whitehead-c7-2027-01-02.md).
+- **Capítulo 22 — grupo de Whitehead de C7:** conversão LaTeX de trabalho integrada ao mestre. O posto de \(\\operatorname{Wh}(C_7)\) é 2; as coordenadas da torção de uma equivalência específica não foram calculadas. [Auditoria do Capítulo 22](../../diario_de_pesquisa/auditoria-capitulo-22-grupo-whitehead-c7-2027-01-02.md).
 
 - **Capítulo 23 — unidades de Bass sob caracteres de C7:** conversão LaTeX de trabalho integrada ao mestre. A identidade ciclotômica é exata; módulos e logaritmos são diagnósticos numéricos, sem prova de base integral. [Auditoria do Capítulo 23](../../diario_de_pesquisa/auditoria-capitulo-23-avaliacoes-bass-c7-2027-01-02.md).
 

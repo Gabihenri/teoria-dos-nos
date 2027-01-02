@@ -121,7 +121,7 @@ A atualização abaixo substitui o registro anterior AH.844–847, que estava de
 1. **AH.854 continua não homologada.** AH.855–856 explicam a duplicidade de incidências por vértices PL, mas não apagam a falha da CI AH.854 nem certificam por si só a constância global dos cruzamentos e dos dados over/under.
 2. **O leque de seis extremos da AH.873/AH.875 está refutado como ponte para os fios completos pela AH.876.** Não se conclui que inexista outro homeomorfismo de discos.
 3. **Ainda não há correspondência PL global entre os traços completos do TN-V-008 e a forma normal, nem isotopia relativa à fronteira para o TN-V-008.** AH.858 é uma isotopia de uma candidata PL distinta, não identificada com o SVG; AH.871 são equivalências individuais de arcos; AH.879 é apenas uma obstrução ao isomorfismo planar marcado estrito.
-4. **A identificação topológica da colagem original C15 e a torção de Whitehead (mathrm{Wh}(C15)) permanecem em aberto.** Os cálculos em modelos auxiliares e as buscas limitadas documentadas no Capítulo 30 não resolvem essa questão.
+4. **A identificação topológica da colagem original C15 e a torção de Whitehead \\(\\mathrm{Wh}(C_{15})\\) permanecem em aberto.** Os cálculos em modelos auxiliares e as buscas limitadas documentadas no Capítulo 30 não resolvem essa questão.
 
 Os capítulos 33 e 34 existem como documentos técnicos parciais, mas não estão liberados para submissão editorial. Os capítulos 35–43 continuam planejados, sem arquivos-fonte. As traduções inglesas dos capítulos 4 e 5 permanecem rascunhos não liberados como amostras.
 

@@ -1,0 +1,20 @@
+name: Verify AH.7.891 shared-root sign helper cross-check
+on:
+  push:
+    paths:
+      - "verificadores/tn_v_008_event_sign_helper_crosscheck.py"
+      - "verificadores/tn_v_008_*.py"
+      - ".github/workflows/tn-v-008-shared-root-sign-crosscheck.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install sympy
+      - run: python verificadores/tn_v_008_event_sign_helper_crosscheck.py

@@ -1,3 +1,10 @@
+## Livro Volume I — auditoria visual do Capítulo 4 (02/01/2027)
+
+A CI 53227944809 gerou prova LaTeX de 16 páginas. Inspeção visual das páginas 7–13 confirmou a composição dos oito objetos; o Lema 4.1 agora permanece inteiro na página. Sete objetos receberam aprovação visual provisória. A Figura 4.2 aguarda recompilação após correção de referência textual antiga para o label fig:generic-crossing (commit 586d867; CI 53228262574 em andamento no registro). A página pública continua sem verificação direta, apesar de workflow Pages bem-sucedido. PDF/UA pendente (Tagged: no). Não avançar ao Capítulo 5 até fechar a prova atual e a verificação pública.
+
+Auditoria: diario_de_pesquisa/auditoria-visual-volume-I-capitulo-04-2027-01-02.md.  
+Etapa: diario_de_pesquisa/etapa-editorial-livro-volume-I-025-auditoria-visual-prova-corrigida-2027-01-02.md.
+
 ## Livro Volume I — inspeção da primeira prova visual (02/01/2027)
 
 CI 53227502955 gerou PDF de 16 páginas; fontes incorporadas. Inspeção identificou bom resultado geral para mapa, cruzamento, tabela, caixa conceitual, lemas II/III e proposição, mas o Lema 4.1 ficou dividido entre páginas. Correção de paginação com needspace e referências cruzadas foi aplicada na fonte, mas ainda não recompilada. Auditoria: diario_de_pesquisa/auditoria-visual-volume-I-capitulo-04-2027-01-02.md. Etapa: diario_de_pesquisa/etapa-editorial-livro-volume-I-024-inspecao-pdf-e-ajuste-paginacao-2027-01-02.md. Estado: CORRIGIR / nova prova pendente; página pública não verificada; PDF/UA pendente.

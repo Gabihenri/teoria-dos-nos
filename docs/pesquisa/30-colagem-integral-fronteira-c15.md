@@ -4543,3 +4543,10 @@ Um único determinante nulo apenas alinha um extremo com a reta suporte do outro
 - **Não concluído:** inexistência de filme alternativo, minimalidade dos 11 contatos e homologação AH.854.
 
 AH.854 permanece **NÃO HOMOLOGADA**. A colagem geométrica original C15 e (\mathrm{Wh}(C15)) permanecem **EM ABERTO**. Resultados dos modelos auxiliares não identificam a colagem original.
+
+
+### Complemento à seção 30.337 — classificação exata das primeiras falhas dos seis candidatos
+
+A run 7 original AH.7.894 (`53271567784`) concluiu com sucesso, mas é anterior ao classificador. A execução posterior `53272149134` passou com o classificador exato integrado. Em cada um dos seis candidatos, a primeira raiz simples do determinante do par AB (segmentos 1/0) tem sinais ((-1,0,-1,-1)). O extremo D pertence à reta AB e seu parâmetro de projeção está estritamente no interior de AB; os demais extremos não são certificados como incidências nessa raiz. Classificação: **contato inter-fios vértice–interior de segmento**.
+
+Assim, os seis candidatos específicos são rejeitados pela condição de ausência de contatos degenerados. Isso não é apenas alinhamento de retas suporte. A conclusão é restrita à primeira falha de cada candidato; não é classificação completa de todos os eventos de cada filme, nem prova de inexistência de outros controles racionais ou polinomiais, nem minimalidade. Nenhum candidato AH.7.894 está certificado. AH.854 permanece não homologada; `Wh(C15)` permanece em aberto.

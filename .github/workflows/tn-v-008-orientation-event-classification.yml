@@ -1,0 +1,22 @@
+name: Verify AH.7.887 algebraic orientation event classification
+on:
+  push:
+    branches: [main]
+    paths:
+      - "verificadores/tn_v_008_orientation_event_classification.py"
+      - ".github/workflows/tn-v-008-orientation-event-classification.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  exact-classification:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install exact algebra dependency
+        run: python -m pip install sympy
+      - name: Classify exact orientation sign behavior at all event times
+        run: python verificadores/tn_v_008_orientation_event_classification.py

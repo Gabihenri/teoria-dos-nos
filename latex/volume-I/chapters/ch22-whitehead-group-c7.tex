@@ -1,0 +1,31 @@
+\chapter{The Whitehead Group of $C_7$: Rank, Bass Units, and Limits of the Calculation}
+\label{ch:whitehead-group-c7}
+\section{The question}
+Chapter~\ref{ch:simple-homotopy-whitehead} showed that $L(7,1)$ and $L(7,2)$ are homotopy equivalent but not simple-homotopy equivalent. For a specified homotopy equivalence $f:L(7,1)\to L(7,2)$, the obstruction lies in $\tau(f)\in\operatorname{Wh}(C_7)$. This chapter determines the abstract rank of the target group and records explicit Bass units. It does not calculate the coordinates of $\tau(f)$.
+\section{The group ring}
+Write $C_7=\langle t\mid t^7=1\rangle$ and $\mathbb Z[C_7]\cong\mathbb Z[t]/(t^7-1)$. The augmentation is $\varepsilon(\sum_{j=0}^6a_jt^j)=\sum_{j=0}^6a_j$. The Whitehead group is
+\[\operatorname{Wh}(C_7)=K_1(\mathbb Z[C_7])/\langle[\pm t^j]\mid j\in\mathbb Z\rangle.\]
+Thus trivial units $\pm t^j$ represent the zero class.
+\section{The rank}
+For a finite cyclic group of order $n>2$, the classical rank formula is $\operatorname{rank}\operatorname{Wh}(C_n)=\varphi(n)/2-1$. Since $\varphi(7)=6$,
+\[\boxed{\operatorname{Wh}(C_7)\cong\mathbb Z^2.}\]
+This is a statement about the abstract group. It does not identify the coordinates of a particular torsion class.
+\section{Bass units}
+For positive integers $k,m$ with $\gcd(k,7)=1$ and $k^m\equiv1\pmod7$, the Bass unit is
+\[u_{k,m}(t)=(1+t+\cdots+t^{k-1})^m+\frac{1-k^m}{7}(1+t+\cdots+t^6).\]
+The coefficient is integral by the congruence hypothesis; invertibility is supplied by the Bass-unit theorem, not by augmentation alone.
+Two admissible examples are
+\[u_{2,3}(t)=(1+t)^3-(1+t+\cdots+t^6)=2t+2t^2-t^4-t^5-t^6,\]
+and
+\[u_{3,6}(t)=(1+t+t^2)^6-104(1+t+\cdots+t^6).\]
+Their augmentations are $1$. We do not claim that these two units form an integral basis of $\operatorname{Wh}(C_7)$; such a claim would require an independence and index or regulator calculation.
+\section{How a map torsion would be computed}
+For a cellular homotopy equivalence $f:X\to Y$ with $\pi_1(Y)\cong C_7$, one uses the relative cellular chain complex of the mapping cylinder, lifted to the universal cover. After choosing cellular bases, its acyclic chain complex determines a class in $K_1(\mathbb Z[C_7])$, then in $\operatorname{Wh}(C_7)$. Chapter~20's character-wise Reidemeister torsions do not by themselves provide the integral chain matrices of this particular map.
+\section{Nonvanishing for the lens-space pair}
+The congruence $1\cdot2\equiv2^2\pmod7$ gives a homotopy equivalence between $L(7,1)$ and $L(7,2)$, while the simple-homotopy criterion fails. By the Whitehead criterion, every homotopy equivalence between these spaces has nonzero Whitehead torsion:
+\[\boxed{\tau(f)\ne0\in\operatorname{Wh}(C_7).}\]
+This proves nonvanishing but does not determine the two integer coordinates in a chosen basis.
+\section{Computational scope and open problem}
+The program \texttt{simulacoes/whitehead\_c7.py} checks the rank formula's arithmetic input, constructs the displayed coefficient vectors, and verifies congruences and augmentations using integer arithmetic. It does not compute $K_1$, prove that the displayed units generate the Whitehead group, or calculate the torsion of a specified map.
+The next problem is to choose an explicit cellular equivalence, determine its induced map on universal-cover chains, and reduce the resulting invertible matrices to classes in $K_1(\mathbb Z[C_7])$. Until this is done, no coordinate pair for $\tau(f)$ is claimed.
+\paragraph{Scope distinction.} The group $C_7$ belongs to the lens-space example of Chapters~21--22. It must not be conflated with the separate geometric C15 problem. The identification of the original C15 gluing and $\operatorname{Wh}(C_{15})$ remain open.

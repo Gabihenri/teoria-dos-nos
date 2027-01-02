@@ -181,11 +181,15 @@ jobs:
           latexmk_use_lualatex: true
           latexmk_shell_escape: false
           args: -lualatex -interaction=nonstopmode -halt-on-error -file-line-error
+      - name: Install PDF structure inspection tools
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y qpdf poppler-utils
       - name: Inspect minimal tagged PDF
         if: always()
         shell: bash
         run: |
-          set +e
+          set -euo pipefail
           if [ -s latex/volume-I/tests/pdfua-minimal-smoke.pdf ]; then
             pdfinfo latex/volume-I/tests/pdfua-minimal-smoke.pdf | tee /tmp/minimal-pdfinfo.txt
             qpdf --qdf --object-streams=disable latex/volume-I/tests/pdfua-minimal-smoke.pdf /tmp/minimal-qdf.pdf

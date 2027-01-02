@@ -85,3 +85,29 @@ A CI 53226088409 também terminou com sucesso e confirmou os seis arcos simples,
 ## Estado final de publicação e homologação — 02/01/2027
 
 AH.7.885 está homologada pela CI 53226088409; relatório e índice foram atualizados. O workflow GitHub Pages 53227076375 concluiu com sucesso após a inclusão do registro AH.7.885. A URL pública foi novamente aberta para inspeção, mas permaneceu inacessível pelo navegador desta sessão; portanto, registra-se deploy bem-sucedido, sem afirmar verificação visual independente do conteúdo servido. A prioridade editorial LaTeX tem CI final 53226753380 aprovada e artefato 18436806711 inspecionado. A única pendência técnica de acessibilidade é PDF/UA/estrutura semântica; a revisão científica/linguística e a conversão dos capítulos restantes seguem em aberto.
+
+
+## Fechamento da prova tipográfica e visual — CI 53228235180 (02/01/2027)
+
+A execução 53228235180 passou no commit 85b4c53fb088e1bb64218d00295a4b651f37c805. Artefato 18435764441: PDF principal de 16 páginas (468 × 684 pt; 6.5 × 9.5 in), smoke test EN/PT de 2 páginas, logs e registro de alt text. O gate verificou fontes incorporadas, .bbl, .ind e ambos os PDFs. pdfinfo registra Tagged: no; PDF/UA continua pendente.
+
+A inspeção visual do PDF identificou e resolveu a quebra do Lema 4.1: o preâmbulo agora reserva 10 linhas-base antes de lemas e proposições. O novo PDF foi aberto e as oito peças visuais (duas figuras TikZ, uma tabela, uma caixa conceitual, três caixas de lema e uma caixa de proposição) foram inspecionadas em páginas individuais. A figura do cruzamento mantém ramo superior contínuo, halo branco no ramo inferior, orientação e legenda PT/EN; o mapa e a tabela são legíveis; as caixas estão visualmente consistentes; o Lema 4.1 não fica mais fragmentado. O manifesto de alt text foi atualizado. A auditoria visual aprova os objetos apenas como elementos visuais da prova PDF, não como validação matemática ou liberação editorial do capítulo. Ver diario_de_pesquisa/auditoria-visual-volume-I-capitulo-04-2027-01-02.md.
+
+O teste separado de ambientes compilou theorem, lemma, definition, proposition, corollary, example, observation, remark e proof, além de teorema, lema, definição, proposição, corolário, exemplo, observação e demonstração em português. As expressões testadas exibem itálico matemático, frações empilhadas, congruência, pertinência, inteiros, teto e alinhamento em align. A inspeção confirma a tipografia matemática clássica solicitada. A fonte usa newtxtext/newtxmath, amsmath/amsthm e classe padrão book.
+
+A publicação GitHub Pages 53227657065 terminou com success. O artefato github-pages 18437285537 foi baixado; o HTML em livro-volume-I/latex-source/index.html contém o título da página, o CI 53226831835, a ressalva PDF/UA e a política Springer. A tentativa de abrir a URL pública diretamente pelo navegador desta sessão retornou que a URL não é acessível pela ferramenta. Portanto, o build/deploy e o HTML do artefato foram verificados, mas não se declara confirmação HTTP independente do conteúdo servido. URL pública: https://gabihenri.github.io/teoria-dos-nos/livro-volume-I/latex-source/.
+
+## Estado final desta etapa editorial
+
+- Estrutura LaTeX mestre e capítulo 4 convertidos: existe e compila.
+- PDF de prova: gerado, fontes incorporadas, sumário, referências e índice presentes.
+- Ambientes matemáticos EN/PT e smoke test: compilados e inspecionados.
+- Objetos visuais do capítulo 4: inspeção PDF concluída e classificados APROVADOS como visuais.
+- PDF/UA/tagging semântico: pendente.
+- Capítulo 4: tradução inglesa de trabalho, revisão matemática, bibliográfica e linguística independente ainda pendentes.
+- Capítulos 1–3 e 5–34: conversão/revisão pendentes; capítulos 35–43 ainda sem fonte.
+- Referências BibTeX: somente três referências com metadados já auditados; expansão depende de auditoria bibliográfica.
+- Decisões do autor/editora: título definitivo, idioma/edições, classe e layout finais, formato de corte, margens, entrelinha, estilo bibliográfico, fluxo PDF/UA e declaração de assistência de IA segundo política da editora.
+- Nenhuma submissão editorial foi feita.
+
+A frente AH continua independente. AH.885 está homologada após auditoria geométrica e CI 53226088409; isso não resolve AH.854 nem os problemas independentes C15/Wh(C15).

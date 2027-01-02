@@ -169,3 +169,8 @@ Builds LaTeX 306–309 foram disparados automaticamente pelos commits; alguns fi
 ### Diagnóstico complementar do capítulo 24
 
 A inspeção do título do capítulo 24 mostrou que o segundo argumento de `\\texorpdfstring` continha o caractere de sublinhado em `Q(zeta_7)`. Esse caractere era interpretado como token de subscrito na cadeia do marcador. Foi substituído por `Q(zeta 7)` no commit `58168fce`, sem alterar o título impresso nem a matemática. Build 310 foi disparado para testar o conjunto completo. Ainda não há resultado de compilação que permita declarar os 15 avisos resolvidos.
+
+
+### Incidente de compilação — build 309 e correção (02/01/2027)
+
+O build 309 (run `53267268688`, commit `7f9a270e`) falhou na compilação do capítulo 6. O log apontou `Runaway argument` em `ch06-invariant-limits.tex`, linha 12: a proteção `\\texorpdfstring` da seção ficou sem a chave final que fecha o argumento de `\\section` após o `\\index`. O erro foi introduzido na alteração tipográfica do capítulo 6, não na matemática. Corrigido no commit `2531c960`, acrescentando a chave de fechamento; a linha de fonte agora fecha explicitamente seção e entrada de índice. O build 310 foi iniciado antes dessa correção e não deve ser usado para validar o commit 2531c960. O próximo build (311) deve ser a primeira validação dessa correção. Não se contam como resolvidos os avisos hyperref até haver compilação bem-sucedida.

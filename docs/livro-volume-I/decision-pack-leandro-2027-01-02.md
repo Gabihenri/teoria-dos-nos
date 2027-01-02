@@ -169,3 +169,130 @@ Não preencher sem autorização: e-mail, endereço, afiliação, ORCID, preço,
 
 ---
 AH.854 não homologada. A colagem geométrica original C15 e Wh(C15) permanecem em aberto. Nenhuma conclusão de inexistência ou minimalidade. **NÃO SUBMETER.**
+## 7. Complemento — especialista em Whitehead torsion / K-theory
+
+### Wolfgang Lück — candidato prioritário para o eixo algébrico
+- **Afiliação oficial:** Mathematisches Institut, Universität Bonn; professor emérito/aposentado. Perfil institucional: https://www.math.uni-bonn.de/people/lueck/index.html
+- **Justificativa:** sua lista institucional de publicações inclui trabalhos sobre K-theory de anéis de grupo, Whitehead groups, torsion e aplicações a 3-manifolds, incluindo “L²-torsion and 3-manifolds” e “The L²-Alexander torsion of 3-manifolds”. A página de orientação lista teses sobre Whitehead torsion, surgery on manifolds e classificação de lens spaces.
+- **Disponibilidade:** a própria página declara aposentadoria e redução de relatórios/avaliações; disponibilidade incerta, potencialmente baixa.
+- **Conflitos potenciais:** verificar coautorias, orientação, colaboração, vínculos institucionais, avaliação anterior do manuscrito e sobreposição direta de pesquisa. Nenhum conflito específico foi identificado nas fontes consultadas; isso não comprova ausência de conflito.
+
+### Stefan Schwede — candidato complementar em K-theory/homotopia
+- **Afiliação oficial:** Professor, Mathematisches Institut, Universität Bonn. Perfil: https://www.math.uni-bonn.de/people/schwede/index.html
+- **Justificativa:** publicações em K-theory algébrica global e homotopia estável; integra o Bonn Topology Group, cujo escopo inclui K- e L-theory algébricas.
+- **Limite:** as fontes consultadas não demonstram especialização direta em Whitehead torsion de 3-manifolds. Considerar apenas para fundamentos de K-theory/homotopia, não como único revisor do capítulo avançado.
+- **Conflitos potenciais:** verificar coautorias, relações institucionais, orientação e projetos sobrepostos. Nenhum conflito concreto foi identificado publicamente.
+
+### Andrew Ranicki — referência bibliográfica, não candidato
+A página memorial institucional registra seu falecimento em 21/02/2018. Não é elegível para convite. Suas obras são referências relevantes para identificar a literatura e especialistas vivos.
+
+**Composição sugerida, não decisão:** Lück para Whitehead/K-theory (sujeito à disponibilidade), um especialista em nós/3-manifolds da lista anterior e um revisor de exposição. Schwede poderia avaliar escopo limitado de K-theory/homotopia. Nenhum convite foi enviado.
+
+## 8. Complemento — AMS: identificação correta e verificação de política editorial
+
+**Desambiguação:** AMS aqui significa American Mathematical Society, não American Meteorological Society. Páginas ametsoc.org consultadas anteriormente não se aplicam a este livro e foram excluídas.
+
+### O que foi efetivamente consultado
+1. Página oficial AMS | MAA Press, hospedada pela Mathematical Association of America: https://maa.org/maa-press/ (consulta em 02/01/2027). Declara que MAA Press se associou à AMS em 2017 e que a operação conjunta publica textbooks, monographs e outros livros. Descreve uma via de proposta por formulário para conversar com acquisitions editor e informa que autores com manuscrito pronto podem baixar um submission form DOCX com requisitos.
+2. A página identifica Thomas Sharland como acquisitions editor e informa o contato institucional tjs@ams.org. O contato não foi utilizado.
+3. A página diz que pedidos de permissão para conteúdo de livros AMS | MAA Press são normalmente tratados pelo Copyright Clearance Center.
+4. Acesso automatizado a ams.org e ams.org/publications/books foi bloqueado por robots.txt. Portanto, não foi possível examinar o conteúdo integral das páginas AMS de livros.
+5. Foi encontrado um acordo antigo de transferência de copyright da MAA relativo a artigos de periódico. Foi excluído como fundamento para contrato de monografia, pois seu escopo declarado é periódico.
+
+### O que se pode afirmar
+- Existe uma via pública de proposta de livros AMS | MAA Press, com formulário inicial e submission form para manuscrito completo.
+- O programa inclui monografias; a adequação deste título a uma série específica ainda não foi decidida.
+- A página pública encaminha permissões de conteúdo da Press ao Copyright Clearance Center.
+
+### O que permanece sem confirmação
+- Minuta atual de contrato para monografia e cláusulas de cessão/licença.
+- Direitos retidos pelo autor; reutilização em cursos, repositórios, página pessoal e edição portuguesa.
+- Política de autoarquivo para versão submetida, aceita e publicada.
+- Disponibilidade de Gold OA/licenças CC para monografias e custos.
+- Custos de produção, impressão, figuras coloridas, indexação e subsídios.
+- Exclusividade/consideração simultânea e em qual etapa se aplica.
+- Requisitos completos do submission form DOCX e anexos.
+- Prazo, revisão por pares e condições de retirada.
+
+**Conclusão AMS:** a fonte institucional confirma a existência de uma via de proposta AMS | MAA Press, mas não basta para fechar direitos ou OA. Antes de decidir, será necessário obter e ler o formulário atual, solicitar minuta contratual e obter resposta escrita sobre OA, autoarquivo, custos e direitos. Nada foi solicitado ou enviado.
+
+Fontes: https://maa.org/maa-press/ ; https://maa.org/policies-and-procedures/ (políticas gerais da MAA, não substituem contrato de livro). O acordo antigo de copyright de periódico foi excluído como base de decisão para monografia.
+
+## 9. Amostra selecionada — revisão editorial EN/PT preliminar
+
+### Seleção proposta
+- Capítulo 1 — Program and Mathematical Method / Programa e método matemático.
+- Capítulo 2 — Case Study: Projections Between Adjacent Normal Planes / Estudo de caso: projeções entre planos normais adjacentes.
+- Capítulo 3 — The Reidemeister Theorem: Proof and Audit / Teorema de Reidemeister: demonstração, mecanismos locais e auditoria.
+- Capítulo 4 — Reidemeister Moves: Local Models, Conventions, and Consequences / Movimentos de Reidemeister: modelos locais, convenções e consequências.
+- Capítulo avançado 38 — A Reproducible Method for Reidemeister and Whitehead Torsion / Método reprodutível para torção de Reidemeister e Whitehead.
+
+O capítulo 38 foi escolhido por representar o eixo algébrico avançado e distinguir avaliação de torção de Reidemeister por representação da classe integral em Wh(pi).
+
+### Resultado da leitura de fontes
+| Capítulo | Achado | Ação necessária para amostra final |
+|---|---|---|
+| 1 | O inglês preserva as distinções nó/enlace, suave/PL e níveis epistemológicos. A abertura é clara. | Revisão de estilo; uniformizar ambient isotopy, tame e rótulos epistemológicos; confirmar referências. |
+| 2 | É estudo de caso local computacional, não teorema geral; escopo está declarado no cabeçalho. | Conferir frações/matrizes com AH.7.722; revisar normal plane, normal fibre e convenções de orientação; inserir nota de escopo. |
+| 3 | Enunciado delimita enlaces tame, suaves ou PL, compactos e sem bordo; separa necessidade/suficiência e exclui embeddings wild. | Parecer matemático independente sobre general position, transversalidade e passagem de isotopia ambiente a sequência finita de movimentos. |
+| 4 | Texto usa overpassing/underpassing e distingue equivalência diagramática de isotopia ambiente. | Conferir figuras, legendas PT/EN, alt text e referências cruzadas no PDF; padronizar crossing versus crossing number. |
+| 38 | Distingue torção de Reidemeister por coeficientes locais de classe integral em Wh(pi); não infere equivalência homotópica de um chain map isolado. | Revisor de Whitehead torsion/K-theory; conferir mapping cone, bases celulares, unidades, sinais e dependências dos verificadores. |
+
+### Inventário EN/PT
+As fontes EN LaTeX dos capítulos 1–4 e 38 foram localizadas. Capítulos 1, 2 e 4 declaram ser working translations/drafts, não versões independentes aprovadas. O capítulo 3 requer revisão matemática externa. O capítulo 38 é síntese editorial de trabalho.
+
+As fontes PT 01, 02, 03, 04 e 38 foram localizadas. O original PT do capítulo 2 é um estudo de caso AH.7.722, não tradução literal do capítulo de livro; comparar proposição por proposição. O capítulo 38 PT também se declara síntese editorial de trabalho.
+
+Pendências: revisão linha a linha bilíngue; revisar terminologia diagram crossing count versus minimum crossing number; uniformizar overpassing branch/underpassing branch; conferir citações BibTeX e direitos de figuras; confirmar sumário, paginação e qualidade das figuras no PDF da amostra. A seleção é recomendada, mas **NÃO É AMOSTRA FINAL**.
+
+## 10. Capa completa — dimensões e produção (provisórias)
+
+### Formatos de estudo, não especificações de editora
+- Formato A: 7 × 10 in (177,8 × 254 mm), hipótese para monografia de consulta.
+- Formato B: 6,75 × 9,75 in (171,45 × 247,65 mm), hipótese compacta.
+A escolha depende do catálogo e do template da editora; não são exigências atribuídas à Springer ou AMS.
+
+### Fórmulas para capa aberta
+- Largura total = 2 × largura de corte + lombada + 2 × sangria.
+- Altura total = altura de corte + 2 × sangria.
+- Sangria de protótipo: 3 mm por borda, a confirmar com o fornecedor.
+- Área segura de estudo: 8–10 mm das linhas de corte/dobra, sujeita ao template final.
+- **Lombada não calculada em milímetros:** depende de número final de páginas, papel/gramatura, encadernação e fórmula oficial da gráfica. As 219 páginas de prova não determinam a lombada final.
+
+### Texto provisório de lombada
+KNOTS AND LINKS — VOLUME I — LEANDRO SABINO DOS SANTOS. Orientação e tamanho mínimo só serão definidos após a largura real. Não inserir logotipo de editora antes da escolha.
+
+### Especificação de produção
+- PDF/X-4 ou padrão do fornecedor; preservar SVG/PDF vetorial-fonte.
+- CMYK com perfil ICC fornecido pela editora/gráfica; não converter para perfil arbitrário.
+- Fontes incorporadas ou convertidas conforme especificação e licença.
+- Imagens raster a 300 ppi no tamanho final; preferir vetor para nós, malhas e linhas.
+- Sangria, marcas de corte e área segura segundo template oficial.
+- ISBN/código de barras reservado, não inventar.
+- Verificar sobreposição na lombada, legibilidade em miniatura e prova impressa.
+- Quarta capa PT/EN em arquivos separados para cada edição.
+
+### Auditoria visual dedicada A/B
+| Critério | A — marinho/cobre | B — marfim/teal |
+|---|---|---|
+| Hierarquia título/subtítulo/autor | APROVADO | APROVADO |
+| Contraste/miniatura | APROVADO | APROVADO |
+| Coerência acadêmica | APROVADO | APROVADO |
+| Precisão matemática do nó | CORRIGIR: redesenhar cruzamentos sobre/baixo inequivocamente | CORRIGIR: simplificar malha e revisar topologia do enlace |
+| Quarta capa/lombada | NÃO AUDITADAS: arte final inexistente | NÃO AUDITADAS: arte final inexistente |
+| Sangria/CMYK/fontes/impressão | NÃO AUDITADOS | NÃO AUDITADOS |
+| Direitos de fontes/elementos | PENDENTE | PENDENTE |
+
+A é a direção preferencial para desenvolvimento, não capa final. B permanece alternativa sujeita a correção. Nenhum conceito está aprovado para impressão ou submissão.
+
+## 11. Fontes oficiais adicionais
+- Wolfgang Lück, Universidade de Bonn — perfil, campo de trabalho e aposentadoria: https://www.math.uni-bonn.de/people/lueck/index.html
+- Wolfgang Lück — publicações K-theory, Whitehead groups e torsion/3-manifolds: https://www.math.uni-bonn.de/people/lueck/publications.html
+- Wolfgang Lück — orientação de trabalhos sobre Whitehead torsion e surgery: https://www.math.uni-bonn.de/people/lueck/lehre.html
+- Stefan Schwede, Universidade de Bonn: https://www.math.uni-bonn.de/people/schwede/index.html
+- Bonn Topology Group — K- e L-theory algébricas: https://www.math.uni-bonn.de/ag/topo/
+- AMS | MAA Press — proposta de livro: https://maa.org/maa-press/
+- Andrew Ranicki — página memorial: https://webhomes.maths.ed.ac.uk/~v1ranick/
+
+---
+**Estado científico e editorial:** AH.854 não homologada. A colagem geométrica original C15 e Wh(C15) permanecem em aberto. Nenhuma conclusão de inexistência ou minimalidade. **NÃO SUBMETER.**

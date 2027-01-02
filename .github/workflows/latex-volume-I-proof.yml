@@ -43,6 +43,7 @@ jobs:
           awk 'NR > 2 && $1 !~ /^-+$/ && $(NF-4) != "yes" { print "UNEMBEDDED FONT:", $0; bad=1 } END { exit bad }' /tmp/pdffonts.txt
           test -s latex/volume-I/main.bbl
           test -s latex/volume-I/main.ind
+          test -s latex/volume-I/math-environments-smoke.pdf
       - name: Upload proof PDF and build logs
         uses: actions/upload-artifact@v4
         with:
@@ -50,8 +51,8 @@ jobs:
           path: |
             latex/volume-I/main.pdf
             latex/volume-I/main.log
-            latex/volume-I/tests/math-environments-smoke.pdf
-            latex/volume-I/tests/math-environments-smoke.log
+            latex/volume-I/math-environments-smoke.pdf
+            latex/volume-I/math-environments-smoke.log
             latex/volume-I/figures/alt-text.md
           if-no-files-found: error
           retention-days: 30

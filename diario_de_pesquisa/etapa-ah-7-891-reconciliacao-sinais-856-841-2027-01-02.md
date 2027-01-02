@@ -22,7 +22,7 @@ Workflow AH.891, run `53233588804`: **success**.
 - 8 incidências finitas aceitas pelo auxiliar AH.856;
 - 8 incidências finitas aceitas pelo auxiliar AH.841.
 
-Os oito registros são: dois em B–C, seis em A–C? **Não**: a listagem exata apresenta quatro registros A–C e quatro B–C, agrupados em quatro pontos geométricos, dois por par de segmentos adjacentes em cada ponto. Não há registros A–B.
+Os oito registros distribuem-se em quatro registros A–C e quatro B–C, agrupados em quatro pontos geométricos: dois pontos A–C e dois pontos B–C. Cada ponto é representado por dois registros de segmentos adjacentes. Não há registros A–B.
 
 ## Auditoria finita e reconciliação
 

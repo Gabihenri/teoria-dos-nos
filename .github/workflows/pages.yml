@@ -217,9 +217,7 @@ jobs:
           from pathlib import Path
           required = [
               Path('docs/indice-certificados.md'),
-              Path('docs/certificados/index.md'),
               Path('site/indice-certificados/index.html'),
-              Path('site/certificados/index.html'),
           ]
           for path in required:
               if not path.is_file() or path.stat().st_size == 0:

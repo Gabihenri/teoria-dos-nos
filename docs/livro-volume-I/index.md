@@ -1,6 +1,6 @@
 # Livro — Volume I de Teoria dos Nós
 
-**Estado editorial atualizado em 02/01/2027.** PDF de prova de 213 páginas do commit `a86e434` confirma os 43 capítulos, incluindo o Capítulo 43. Inspeção visual dedicada dos capítulos 38–43 concluída nessa versão. Correções posteriores nos capítulos 39, 41 e 43 aguardam novo PDF. A torção da colagem geométrica original C15 permanece em aberto.
+**Estado editorial consolidado em 02/01/2027.** A prova de 213 páginas do commit `186f2df9` confirma os capítulos 1–43; os capítulos 38–43 foram inspecionados visualmente nessa versão. A execução LaTeX `53260887381`, no commit `17949739`, recompilou o mestre e passou nos testes de ambientes matemáticos e nas tabelas isolada/contextual do Capítulo 5, mas ainda não concluiu as etapas de renderização/validação de figuras e não disponibilizou artefato. A correção bibliográfica `Queffelec2025` foi aplicada depois desse build e precisa de nova compilação. A auditoria integral de referências, metadados e adequação das citações permanece parcial. C15 e Wh(C15) da colagem original permanecem em aberto.
 
 **Auditoria visual de continuidade (02/01/2027):** inspeção registrada para as páginas físicas 185–210 do artefato LaTeX `18450845666` (commit `186f2df9`). A composição observada foi considerada legível; a reinspeção no PDF do HEAD atual permanece pendente porque correções posteriores nos capítulos 39, 41 e 43 e nos caminhos de proveniência ainda não foram recompiladas. Ver [auditoria dedicada dos capítulos 38–43](../../diario_de_pesquisa/auditoria-visual-continuidade-capitulos-38-43-2027-01-02.md).
 
@@ -25,12 +25,12 @@
 | Capítulo 37 | Fonte Markdown e síntese LaTeX criadas; PDF compilado e inspeção visual aprovada. |
 | Capítulo 38 | Presente no PDF de 213 páginas; inspeção visual amostral concluída. |
 | Capítulo 39 | Presente no PDF de 213 páginas; proveniência corrigida depois da inspeção, novo PDF pendente. |
-| Capítulo 40 | Presente no PDF de 213 páginas; inspeção visual amostral concluída, aviso de linha larga requer correção. |\n| Capítulo 41 | Presente no PDF de 213 páginas; proveniência simplificada depois da inspeção, novo PDF pendente. |\n| Capítulo 42 | Tabela corrigida e visualmente reinspecionada no PDF de 213 páginas. |\n| Capítulo 43 | Confirmado no PDF de 213 páginas; tabela simplificada posteriormente, reinspeção pendente. |
+| Capítulo 40 | Presente no PDF de 213 páginas; tabela `tabularx` inspecionada e legível no artefato anterior; confirmação no PDF recompilado pendente. |\n| Capítulo 41 | Presente no PDF de 213 páginas; proveniência simplificada depois da inspeção, novo PDF pendente. |\n| Capítulo 42 | Tabela corrigida e visualmente reinspecionada no PDF de 213 páginas. |\n| Capítulo 43 | Confirmado no PDF de 213 páginas; tabela simplificada posteriormente, reinspeção pendente. |
 
 | Proposta em inglês | Rascunho inicial; campos do formulário Springer mapeados, dados do autor pendentes |
 | Matriz de capítulos 1–43 | Criada; estados e lacunas explicitados |
 | Fonte LaTeX do Volume I | Os 43 capítulos estão integrados ao mestre. O PDF de prova de 213 páginas (commit a86e434) contém os capítulos 38–43. Correções posteriores de proveniência nos capítulos 39 e 41 e simplificação da tabela do 43 aguardam novo PDF. A compilação mais recente ebc8271 falhou por terminador ausente na tabela do 43; corrigido na fonte após essa execução. Auditoria matemática, bibliográfica e visual integral ainda pendente. |
-| Bibliografia BibTeX | references.bib contém 21 entradas; o último log reportou 42 ocorrências de citações não resolvidas. A presença de uma chave no arquivo não prova que BibTeX a processou; nova compilação e auditoria das fontes pendentes. |
+| Bibliografia BibTeX | 21 chaves inventariadas; no artefato `18450845666`, 19 itens foram processados e não houve citações indefinidas no `main.log`. `Queffelec2025` teve o prenome corrigido para Hoel Queffelec no commit `5d209217`; essa correção ainda não foi incluída em um PDF novo. Auditoria externa das 21 entradas permanece parcial. |
 | Diagramas vetoriais | 4 SVG diretamente relacionados aos fundamentos; 1 figura técnica adicional |
 | Numeração editorial de equações | Padronizada por capítulo no preâmbulo LaTeX; revisão de conteúdo permanece necessária. |
 | Índice remissivo | makeidx/MakeIndex configurado e gerado na CI do PDF de prova; entradas ainda incompletas. |

@@ -100,3 +100,9 @@ Os dois registros adicionais em (t=0) correspondem a **um único ponto geométri
 Isto substitui as contagens antigas 12 registros/16 transições, que eram produzidas pela fórmula incorreta. A tabela completa de raízes, pares de segmentos, rótulos de incidência e coordenadas está no relatório `auditoria-correspondencia-12-contatos-16-transicoes-AH854-2027-01-02.md` (versão atualizada).
 
 A asserção AH.886 `sum(contact_pairs.values())==4` e a distribuição AC=2, BC=2 são valores de referência derivados do cálculo anterior. **Correção autorizada por este registro:** atualizar os valores esperados para total 11, AC=5, BC=6, mantendo intactas as condições sobre contagem em células abertas, incidência finita e preservação nos intervalos adjacentes. A AH.854 original continua falhando na condição de zero contatos/zero transições; essa condição não será relaxada nesta etapa.
+
+## 10. Revalidação AH.886 — run 15 (02/01/2027)
+
+A CI AH.886 run 15 (`53268918706`) passou no commit `469710622ef5bd318db080af9a23786c0a7283d4`. Resultado: 221 instantes algébricos globais, 443 células abertas verificadas, AB=AC=BC=1 em todas as células, 11 pontos de evento deduplicados (AC=5, BC=6), e preservação de um cruzamento nas células adjacentes de cada ponto. **AH.886 revalidada no escopo estrito de preservação da contagem de cruzamentos projetados.** Não certifica over/under nem isotopia ambiente.
+
+A AH.854 permanece **NÃO HOMOLOGADA**: sua asserção original de zero contatos/zero transições continua falhando. O relatório completo dos 12 pontos e 22 transições foi atualizado com a fórmula corrigida. A conclusão topológica global do filme continua condicional.

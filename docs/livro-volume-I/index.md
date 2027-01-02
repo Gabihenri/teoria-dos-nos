@@ -54,8 +54,6 @@
 - Tradução de trabalho do capítulo 4: manuscrito/en/ch04-reidemeister-moves-draft.md (não final; requer revisão).
 
 
-- [Capítulo 21 — equivalência homotópica, equivalência simples e torção de Whitehead](../pesquisa/21-equivalencia-homotopica-simples-whitehead.md) — conversão LaTeX de trabalho integrada; auditoria individual registrada.
-- [Capítulo 22 — grupo de Whitehead de C7](../pesquisa/22-grupo-whitehead-c7.md) — conversão LaTeX de trabalho integrada; não calcula as coordenadas de uma torção específica. [Auditoria do capítulo 22](../../diario_de_pesquisa/auditoria-capitulo-22-grupo-whitehead-c7-2027-01-02.md).
 
 ## Regra de integridade editorial
 
@@ -351,11 +349,13 @@ O artefato inclui também os testes de tabela e de figuras Reidemeister I. A CI 
 - **Capítulo 17 — geometrias das cirurgias no trevo:** conversão LaTeX de trabalho integrada ao mestre. A classificação distingue base orbifold e geometria tridimensional: esférica para Δ=1–5; euclidiana ou Nil em Δ=6 conforme e; e \(\widetilde{SL_2(\mathbb R)}\) para Δ≥7. Δ=0 permanece separado. Auditoria: [Capítulo 17](../../diario_de_pesquisa/auditoria-capitulo-17-geometrias-cirurgias-trevo-2027-01-02.md). Referências precisas, compilação e inspeção visual pendentes.
 
 - **Capítulo 18 — preenchimentos excepcionais do trevo:** conversão LaTeX de trabalho integrada ao mestre. Critério lens de Moser para Δ=1, caso paralelo à fibra Δ=0, apresentação do grupo preenchido e cálculo de H₁. A fórmula lens permanece qualificada por convenções de orientação; auditoria: [Capítulo 18](../../diario_de_pesquisa/auditoria-capitulo-18-preenchimentos-excepcionais-trevo-2027-01-02.md).
-- **Capítulo 19 — classificação dos espaços lens:** auditoria matemática e modular concluída; conversão LaTeX de trabalho em preparação. Distingue equivalência orientada e não orientada e verifica exemplos de órbitas modulares. Referências primárias e convenções com Moser ainda requerem conferência; auditoria: [Capítulo 19](../../diario_de_pesquisa/auditoria-capitulo-19-classificacao-espacos-lens-2027-01-02.md).
+- **Capítulo 19 — classificação dos espaços lens:** conversão LaTeX de trabalho integrada; auditoria matemática e modular registrada. Distingue equivalência orientada e não orientada e verifica exemplos de órbitas modulares. Referências primárias e convenções com Moser ainda requerem conferência; auditoria: [Capítulo 19](../../diario_de_pesquisa/auditoria-capitulo-19-classificacao-espacos-lens-2027-01-02.md).
 
 
 - **Capítulo 20 — torção de Reidemeister dos espaços lens:** conversão LaTeX de trabalho integrada ao mestre. Inclui complexo celular com coeficientes locais, aciclicidade para caracteres não triviais e cálculo ciclotômico exato dos exemplos p=7. A normalização da torção e as referências primárias permanecem sob conferência. Auditoria: [Capítulo 20](../../diario_de_pesquisa/auditoria-capitulo-20-torcao-reidemeister-lens-2027-01-02.md).
 
-- **Capítulo 21 — equivalência homotópica, equivalência simples e torção de Whitehead:** conversão LaTeX de trabalho integrada ao mestre. Distingue os critérios homotópico e simples para espaços lens, com o exemplo (L(7,1)\simeq L(7,2)), mas não simples-homotopicamente equivalente. O cálculo explícito da classe em (Wh(C_7)) permanece em aberto. Auditoria: [Capítulo 21](../../diario_de_pesquisa/auditoria-capitulo-21-equivalencia-simples-whitehead-2027-01-02.md).
+- **Capítulo 21 — equivalência homotópica, equivalência simples e torção de Whitehead:** conversão LaTeX de trabalho integrada ao mestre. Distingue os critérios homotópico e simples para espaços lens, com o exemplo (L(7,1)\simeq L(7,2)), mas não simples-homotopicamente equivalente. O cálculo explícito da classe em \\(\\operatorname{Wh}(C_7)\\) permanece em aberto. Auditoria: [Capítulo 21](../../diario_de_pesquisa/auditoria-capitulo-21-equivalencia-simples-whitehead-2027-01-02.md).
+
+- **Capítulo 22 — grupo de Whitehead de C7:** conversão LaTeX de trabalho integrada ao mestre. O posto de \\(\\operatorname{Wh}(C_7)\\) é 2; as coordenadas da torção de uma equivalência específica não foram calculadas. [Auditoria do Capítulo 22](../../diario_de_pesquisa/auditoria-capitulo-22-grupo-whitehead-c7-2027-01-02.md).
 
 - **Capítulo 23 — unidades de Bass sob caracteres de C7:** conversão LaTeX de trabalho integrada ao mestre. A identidade ciclotômica é exata; módulos e logaritmos são diagnósticos numéricos, sem prova de base integral. [Auditoria do Capítulo 23](../../diario_de_pesquisa/auditoria-capitulo-23-avaliacoes-bass-c7-2027-01-02.md).

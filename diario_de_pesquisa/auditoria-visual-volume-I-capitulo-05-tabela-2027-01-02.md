@@ -31,3 +31,8 @@ Reorganizar a tabela para dar mais largura à coluna de invariantes, reduzir red
 ## Limites
 
 Esta auditoria é exclusivamente visual. Não valida convenções de normalização de polinômios, nem substitui a revisão matemática/bibliográfica. A aprovação dos diagramas Reidemeister I original e espelhado é independente e não se transfere para esta tabela.
+
+
+## Segunda inspeção — revisão tipográfica submetida à prova (02/01/2027)
+
+A tabela-fonte foi reorganizada em duas tabelas independentes: uma para dados estruturais (componentes e número mínimo de cruzamentos) e outra para invariantes polinomiais, com colunas separadas para Alexander e Jones. A alteração remove a coluna polinomial única que causava compressão e distribui a largura por uma tabela de três colunas. O workflow LaTeX foi atualizado para marcar a revisão e solicitar nova prova. **Estado: AGUARDANDO PDF recompilado e inspeção visual**; não promover ainda de CORRIGIR para APROVADO. A aprovação matemática das convenções de normalização continua fora do escopo desta auditoria.

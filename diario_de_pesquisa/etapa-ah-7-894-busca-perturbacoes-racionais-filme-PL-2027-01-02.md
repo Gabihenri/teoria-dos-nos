@@ -56,3 +56,26 @@ AH.854 continua **NÃO HOMOLOGADA**. Wh(C15) continua **EM ABERTO**.
 A run 1 (`53271054955`, commit `d2b6a6fd`) passou em instalação e compilação Python, mas falhou antes de testar candidatos: o gerador assumia o mesmo número de vértices nas três subdivisões. A saída revelou cardinalidades específicas por fio, portanto essa hipótese foi removida.
 
 A função `candidate_vectors` foi corrigida para receber uma cardinalidade independente por fio. A nova versão passou novamente por `py_compile`. As runs 2 (`53271160997`) e 3 (`53271171196`) estão executando a etapa algébrica de busca; ainda não há resultados por candidato. Nenhum candidato foi classificado como aprovado ou reprovado até a conclusão dessas execuções.
+
+
+## 6. Resultados da busca limitada — runs 2 e 3
+
+As runs 2 (`53271160997`, commit `a2f066f3`) e 3 (`53271171196`, commit `5f63ddf5`) concluíram com sucesso de execução. Ambas reportaram a mesma busca determinística:
+- cardinalidades das subdivisões: A=17, B=10, C=11 vértices;
+- 2.284 polinômios de orientação examinados por candidato;
+- seis candidatos testados;
+- zero candidatos aprovados pelo critério conservador de não anulação.
+
+Resultados individuais:
+| Candidato | Polinômios sem raízes | Primeira falha |
+|---|---:|---|
+| nulo, escala 0 | 1480 | inter AB, segmentos 1/0, determinante 1: 1 raiz |
+| alternado, escala 1 | 1475 | inter AB, segmentos 1/0, determinante 1: 1 raiz |
+| alternado, escala 2 | 1468 | inter AB, segmentos 1/0, determinante 1: 1 raiz |
+| linear, escala 1 | 1482 | inter AB, segmentos 1/0, determinante 1: 1 raiz |
+| quadrático, escala 1 | 1488 | inter AB, segmentos 1/0, determinante 1: 1 raiz |
+| quadrático, escala 2 | 1490 | inter AB, segmentos 1/0, determinante 1: 1 raiz |
+
+**Interpretação limitada:** a busca não encontrou candidato que satisfaça o teste suficiente implementado. Como o primeiro determinante falha no mesmo par de segmentos em todos os candidatos, é necessário inspecionar a raiz e a incidência correspondente antes de concluir que a falha representa contato proibido, em vez de cruzamento projetado persistente ou condição de fronteira. Portanto, zero aprovados não equivale a seis filmes geometricamente inválidos. A CI passou como execução do algoritmo, não como aprovação matemática de candidato.
+
+Nenhuma conclusão de inexistência ou minimalidade é permitida. O critério será refinado para distinguir determinantes que definem um cruzamento projetado persistente dos determinantes cuja anulação produz contato degenerado.

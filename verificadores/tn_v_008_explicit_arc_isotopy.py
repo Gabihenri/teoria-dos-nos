@@ -36,6 +36,17 @@ def resample(path,n):
         out.append(add(path[i],mul(u,sub(path[i+1],path[i]))))
     return tuple(out)
 
+def common_refinement(a,b):
+    """Subdivide both polygonal arcs at the union of their exact vertex parameters."""
+    ma=len(a)-1;mb=len(b)-1
+    knots=sorted({sp.Rational(i,ma) for i in range(ma+1)} |
+                 {sp.Rational(j,mb) for j in range(mb+1)})
+    def at(path,m,t):
+        if t==1:return simp(path[-1])
+        scaled=sp.simplify(t*m);i=int(sp.floor(scaled));u=sp.simplify(scaled-i)
+        return add(path[i],mul(u,sub(path[i+1],path[i])))
+    return tuple(at(a,ma,t) for t in knots),tuple(at(b,mb,t) for t in knots)
+
 def seg_hit(p,q,r,s):
     u=sub(q,p);v=sub(s,r);den=det(u,v);w=sub(r,p)
     if den==0:
@@ -128,8 +139,9 @@ def main():
         for name in ("A","B","C"):
             source=tuple(simp(p) for p in states[panel][name])
             target=tuple(simp(p) for p in bridge.split_map_path(targets[name],src,tgt))
-            n=max(len(source)-1,len(target)-1)
-            S=resample(source,n);T=resample(target,n)
+            S,T=common_refinement(source,target)
+            n=len(S)-1
+            assert len(T)-1==n
             assert S[0]==T[0] and S[-1]==T[-1],(panel,name,"endpoint mismatch")
             # The two arcs must have disjoint interiors and no collinear overlap.
             hits=set();collinear=[]

@@ -16,7 +16,8 @@ jobs:
       - name: Compile book proof with pdfLaTeX, BibTeX and MakeIndex
         uses: xu-cheng/latex-action@v3
         with:
-          root_file: latex/volume-I/main.tex
+          working_directory: latex/volume-I
+          root_file: main.tex
           latexmk_use_xelatex: false
           latexmk_shell_escape: false
           args: -pdf -interaction=nonstopmode -halt-on-error -file-line-error

@@ -177,3 +177,13 @@ A leitura das seis fontes LaTeX reais resultou em **36 macros `\\index{...}`**. 
 - O capítulo 15 distingue consequências algébricas da apresentação e interpretação topológica clássica.
 - O capítulo 16 distingue dados algébricos de entradas topológicas clássicas sobre o subgrupo periférico.
 - Não foram inseridas remissivas `see` adicionais porque não se identificou sinônimo/variante de consulta que melhorasse a navegação sem duplicar termos já indexados.
+
+## Build 243 — confirmação da remissiva trefoil (02/01/2027)
+
+- Run `53262708517`, build 243, commit `cba532b4`, artefato `18451940288`; o job de compilação e validação concluiu com sucesso.
+- PDF: 214 páginas.
+- O índice gerado agora apresenta explicitamente `trefoil, see knot` na página impressa 196; a remissiva `Seifert genus, see genus` também permanece correta.
+- As páginas físicas 213–214 foram renderizadas e inspecionadas. A página 213 tem duas colunas com hierarquia legível; a página 214 contém três entradas finais, sem cortes ou colisões. A segunda página continua visualmente esparsa, compatível com a cobertura parcial do índice.
+- BibTeX: 19 entradas, `warning$ -- 0`. Não foram encontradas referências/citações indefinidas.
+- Overfulls residuais inalterados: 0,31857 pt (cap. 21); 0,10214 pt (cap. 30); 3,70724 pt (cap. 33); 1,30823 pt (cap. 41).
+- **Limite de escopo:** build 243 precede a curadoria dos capítulos 11–16; portanto, não valida as 36 macros novas desta rodada. A próxima compilação deverá confirmar as entradas dos capítulos 11–16 e sua paginação.

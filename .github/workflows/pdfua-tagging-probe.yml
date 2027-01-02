@@ -37,16 +37,18 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          chmod a+r latex/volume-I/tests/pdfua-tagging-en.pdf latex/volume-I/tests/pdfua-tagging-pt.pdf
-          for f in latex/volume-I/tests/pdfua-tagging-en.pdf latex/volume-I/tests/pdfua-tagging-pt.pdf; do
+          mkdir -p /tmp/pdfua-probe
+          cp latex/volume-I/tests/pdfua-tagging-en.pdf /tmp/pdfua-probe/en.pdf
+          cp latex/volume-I/tests/pdfua-tagging-pt.pdf /tmp/pdfua-probe/pt.pdf
+          for f in /tmp/pdfua-probe/en.pdf /tmp/pdfua-probe/pt.pdf; do
             test -s "$f"
             echo "===== $f ====="
             pdfinfo "$f"
             pdftotext -layout "$f" -
             qpdf --check "$f"
           done
-          pdfinfo latex/volume-I/tests/pdfua-tagging-en.pdf | grep -E '^Tagged:[[:space:]]+yes$'
-          pdfinfo latex/volume-I/tests/pdfua-tagging-pt.pdf | grep -E '^Tagged:[[:space:]]+yes$'
+          pdfinfo /tmp/pdfua-probe/en.pdf | grep -E '^Tagged:[[:space:]]+yes$'
+          pdfinfo /tmp/pdfua-probe/pt.pdf | grep -E '^Tagged:[[:space:]]+yes$'
       - name: Upload isolated probe PDFs and logs
         uses: actions/upload-artifact@v4
         with:

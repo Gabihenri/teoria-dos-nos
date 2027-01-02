@@ -1,6 +1,6 @@
 ## Livro Volume I — estado editorial vigente após auditoria visual (02/01/2027)
 
-**Auditoria visual do Capítulo 4 concluída: 8/8 objetos aprovados quanto à composição.** CI 53227944809 (paginação) e CI 53228262574 (referência da Figura 4.2) passaram; PDF final de 16 páginas, fontes incorporadas. A página pública foi atualizada em `docs/livro-volume-I/index.md` e aguarda confirmação direta do conteúdo servido. Permanecem pendentes revisão matemática independente, tradução integral/revisão linguística, PDF/UA e acessibilidade semântica (Tagged: no). AH.854 continua não homologada; identificação original C15 e classe Wh(C15) permanecem em aberto.
+**Auditoria visual do Capítulo 4 concluída: 8/8 objetos aprovados quanto à composição.** CI 53227944809 (paginação) e CI 53228262574 (referência da Figura 4.2) passaram; PDF final de 16 páginas, fontes incorporadas. A fonte da página pública foi atualizada em `docs/livro-volume-I/index.md`; o autor confirmou a versão anterior do portal diretamente. A confirmação direta da nova versão, após este deploy, ainda será feita. Permanecem pendentes revisão matemática independente, tradução integral/revisão linguística, PDF/UA e acessibilidade semântica (Tagged: no). AH.854 continua não homologada; identificação original C15 e classe Wh(C15) permanecem em aberto.
 
 Auditoria: diario_de_pesquisa/auditoria-visual-volume-I-capitulo-04-2027-01-02.md.
 
@@ -11,7 +11,7 @@ A auditoria visual do Capítulo 4 foi concluída com **8/8 objetos aprovados qua
 Auditoria: diario_de_pesquisa/auditoria-visual-volume-I-capitulo-04-2027-01-02.md.  
 Etapa: diario_de_pesquisa/etapa-editorial-livro-volume-I-025-auditoria-visual-prova-corrigida-2027-01-02.md.
 
-## Livro Volume I — auditoria visual do Capítulo 4 (02/01/2027)
+## Registro histórico — auditoria visual do Capítulo 4 antes da CI final (02/01/2027)
 
 A CI 53227944809 gerou prova LaTeX de 16 páginas. Inspeção visual das páginas 7–13 confirmou a composição dos oito objetos; o Lema 4.1 agora permanece inteiro na página. Sete objetos receberam aprovação visual provisória. A Figura 4.2 aguarda recompilação após correção de referência textual antiga para o label fig:generic-crossing (commit 586d867; CI 53228262574 em andamento no registro). A página pública continua sem verificação direta, apesar de workflow Pages bem-sucedido. PDF/UA pendente (Tagged: no). Não avançar ao Capítulo 5 até fechar a prova atual e a verificação pública.
 

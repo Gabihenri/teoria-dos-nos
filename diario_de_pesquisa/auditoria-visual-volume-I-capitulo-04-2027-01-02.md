@@ -56,7 +56,7 @@ Classificações:
 | ch04-box-04-type-III | Enunciado e prova coerentes com os três ramos | Moldura, título e prova legíveis | Texto/vetor | Alt text PT/EN no registro | Lema 4.5 | APROVADO VISUALMENTE |
 | ch04-box-05-sequence | Proposição distingue a implicação local do argumento global | Moldura, enunciado e prova legíveis | Texto/vetor | Alt text PT/EN no registro | Proposição 4.7 | APROVADO VISUALMENTE |
 
-**Nota de escopo:** a aprovação acima é de composição visual e coerência local na prova indicada; não substitui revisão matemática integral do capítulo, tradução para a edição portuguesa, nem implementação de PDF/UA. A figura de cruzamento permanece em correção por referência textual antiga que foi corrigida na fonte após a prova 53227944809.
+**Nota de escopo:** a aprovação acima é de composição visual e coerência local na prova indicada; não substitui revisão matemática integral do capítulo, tradução para a edição portuguesa, nem implementação de PDF/UA. A referência textual antiga da figura de cruzamento foi corrigida na fonte e confirmada na CI 53228262574; a Figura 4.2 está aprovada quanto à composição visual.
 
 ## 5. Correções implementadas nesta revisão
 
@@ -71,7 +71,7 @@ Classificações:
 
 - A composição dos oito itens foi aprovada visualmente nas provas 53227944809 e 53228262574. A aprovação não substitui a revisão matemática integral nem a revisão da tradução.
 - O PDF permanece sem tags semânticas (Tagged: no); alt text no registro e no log não implementa PDF/UA.
-- A página pública deve ser aberta e conferida diretamente após o deploy. Não considerar o sucesso do workflow como prova de atualização visual.
+- A verificação direta da página pública após o deploy permanece como gate separado; o sucesso do workflow não substitui a conferência do conteúdo servido.
 - Nenhuma renderização 3D foi adicionada nesta etapa: o capítulo 4 trata de movimentos locais de diagramas, e uma renderização 3D ornamental poderia induzir leitura espacial indevida. Uma figura espacial só será incluída se o argumento exigir uma realização específica.
 - O padrão deve ser aplicado aos próximos capítulos apenas depois de validar a amostra 4.
 
@@ -88,7 +88,7 @@ A execução terminou com sucesso e produziu `volume-I-latex-proof` (16 páginas
 Correção aplicada no preâmbulo: `needspace` e `etoolbox`, com `\\BeforeBeginEnvironment` para reservar espaço antes de lemas e proposições. Também foram adicionadas referências cruzadas explícitas para as duas figuras e para a tabela. Essas correções ocorreram após o artefato 53227502955; portanto, o PDF inspecionado ainda não contém essas últimas mudanças. Naquele momento, o estado geral permanecia **CORRIGIR**; essa pendência foi encerrada pelas provas posteriores 53227944809 e 53228262574, registradas nas seções 9 e 10.
 
 
-## 9. Segunda inspeção — prova CI 53227944809
+## 9. Registro histórico — segunda inspeção, prova CI 53227944809
 
 A CI 53227944809 (commit ba86dfa) concluiu todas as etapas e gerou o artefato volume-I-latex-proof. O PDF de 16 páginas foi extraído e renderizado; foram abertas e inspecionadas as páginas 7 a 13, cobrindo os oito itens inventariados. O mapa, o cruzamento, a tabela, a caixa conceitual, os três lemas e a proposição foram vistos individualmente. O Lema 4.1 agora permanece integral em uma página, com moldura e prova em composição legível. A Figura 4.1 e a Figura 4.2, bem como a Tabela 4.1, têm referências cruzadas renderizadas corretamente. A tabela cabe na página e mantém legibilidade. pdffonts confirma incorporação de todas as fontes. pdfinfo confirma 16 páginas, 6.5 × 9.5 in e Tagged: no.
 

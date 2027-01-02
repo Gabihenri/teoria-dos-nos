@@ -208,7 +208,12 @@ jobs:
           test -d site/fundamentos
           test -d site/fundamentals
           test -d site/bibliografia
-          test -s site/certificados/index.html -o -s site/certificados.html
+          echo '--- certificate source files ---'
+          find docs/certificados -maxdepth 2 -type f -print || true
+          test -s docs/certificados.md
+          echo '--- rendered certificate files ---'
+          find site -maxdepth 3 -iname '*certificado*' -o -path '*/certificados/*' | sort
+          test -s site/certificados/index.html
 
       - name: Configurar Pages
         uses: actions/configure-pages@v5

@@ -88,6 +88,15 @@ def candidate_vectors(counts,scale,mode):
             elif mode=="quadratic":
                 x=Q(scale*(i-1)*(n-i-2)*(strand+1),100)
                 y=Q(scale*((-1)**strand)*(i-1)*(n-i-2),120)
+            elif mode=="independent":
+                # Distinct modular coefficients per strand and vertex; no shared
+                # alternating/linear profile. Endpoints remain fixed above.
+                x=Q(scale*(((i+2)*(strand+3)*7 + i*i) % 13 - 6),31+2*strand)
+                y=Q(scale*(((i+3)*(strand+5)*11 + 2*i*i) % 17 - 8),37+2*strand)
+            elif mode=="sparse":
+                # Sparse impulses at different interior vertices on each strand.
+                x=Q(scale*((1 if i==(strand+1)%(n-2)+1 else 0) * (strand+1)),19)
+                y=Q(scale*((-1 if i==(strand+2)%(n-2)+1 else 0) * (strand+2)),23)
             else: raise ValueError(mode)
             row.append((x,y))
         out.append(tuple(row))
@@ -236,7 +245,9 @@ def main():
     print("Common subdivision vertices per strand:",counts)
     print("Candidate family: affine interpolation + t(1-t)Q_i, Q_i rational constants")
     configs=[("zero",0),("alternating",1),("alternating",2),
-             ("linear",1),("quadratic",1),("quadratic",2)]
+             ("linear",1),("quadratic",1),("quadratic",2),
+             ("independent",1),("independent",2),("independent",4),
+             ("sparse",1),("sparse",2),("sparse",4)]
     passed=[]
     for mode,scale in configs:
         controls=candidate_vectors(counts,scale,mode)

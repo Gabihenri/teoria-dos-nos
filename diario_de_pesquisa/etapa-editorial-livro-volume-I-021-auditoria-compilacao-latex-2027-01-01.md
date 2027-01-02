@@ -52,3 +52,10 @@ A identificação da colagem original C15 e a classe em `\mathrm{Wh}(C_{15})) co
 ## 6. Publicação
 
 O estado foi sincronizado em `docs/livro-volume-I/latex-source.md`, `docs/livro-volume-I/index.md` e `indice-mestre.md`. A URL pública `https://gabihenri.github.io/teoria-dos-nos/` foi solicitada para inspeção direta, mas não pôde ser aberta nesta sessão. Portanto, a atualização pública ainda não está verificada visualmente; commits e push não são tratados como confirmação de Pages.
+
+
+## Aditamento — correção adicional do caminho raiz (02/01/2027)
+
+A revisão do próprio YAML após a etapa 021 encontrou uma segunda inconsistência na correção inicial: retirar \`working_directory\` exigia também manter o caminho do documento mestre relativo à raiz do checkout. O workflow havia ficado com \`root_file: main.tex\`, que não existe na raiz. Corrigi para \`root_file: latex/volume-I/main.tex\`, mantendo \`-cd\` para que o latexmk passe a resolver preâmbulo, capítulos, bibliografia e índice a partir da pasta do documento. Commit do workflow: \`d4bc198c78df0943192651a254873996dbb19913\`. A documentação dessa relação entre caminho do documento e \`-cd\` está no README LaTeX, commit \`89422b137214b61e2a75a9b051c475b7bd446e1a\`.
+
+A atualização da documentação sob \`latex/volume-I/\` deve disparar o workflow pelo filtro de paths, mas a consulta de execuções associadas ao commit não retornou uma execução. A CI e o PDF continuam **não confirmados**; não se homologa a amostra. A próxima inspeção deve obter a execução real e, se necessário, conferir a lista geral de runs diretamente no GitHub Actions.

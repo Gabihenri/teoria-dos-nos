@@ -88,3 +88,21 @@ As runs 4 e 5 (IDs `53271408427` e `53271419205`) concluíram com sucesso de exe
 Corrigi a mensagem de falha para incluir os intervalos racionais isoladores e a multiplicidade retornados pelo SymPy. A run 6 foi disparada após essa correção (commit `72bd7cd6`); aguarda-se a saída para identificar a raiz e classificar a incidência. Esta correção é de diagnóstico, não altera os candidatos nem o critério matemático. O resultado negativo anterior continua restrito ao teste conservador.
 
 A execução Pages 5363 (`53271408442`, commit `dbf3f26b`) terminou com sucesso; ela contém o registro da busca e da primeira análise, mas antecede a correção de diagnóstico mais recente. Pages 5364, no commit `72bd7cd6`, está pendente.
+
+
+## 8. Intervalos isoladores efetivamente obtidos — run 6
+
+A run 6 (`53271558612`, commit `fc28840e`) concluiu com sucesso e agora emitiu intervalos racionais isoladores, todos com multiplicidade 1, para a primeira falha de cada candidato:
+
+| Candidato | Intervalo racional isolador |
+|---|---|
+| nulo | [22471/26406, 7418/8717] |
+| alternado, escala 1 | [18701/21901, 4085/4784] |
+| alternado, escala 2 | [604/705, 156741/182951] |
+| linear, escala 1 | [82902/97313, 82367/96685] |
+| quadrático, escala 1 | [4137/4825, 19765/23052] |
+| quadrático, escala 2 | [8447/9785, 13870/16067] |
+
+Todos correspondem ao determinante 1 do par AB, segmentos 1/0, com uma raiz simples em (0,1). Esses intervalos isolam o zero de uma orientação (um extremo de um segmento sobre a reta suporte do outro), mas **não provam por si sós que os dois segmentos se intersectam no interior simultaneamente**. Para classificar contato, ainda é necessário certificar os sinais dos outros três determinantes na mesma raiz e as condições de parâmetro dos dois segmentos. Assim, a causa geométrica continua em aberto; não classificar como contato real apenas com base nesse determinante.
+
+A run 7 (`53271567784`) repete a execução após a correção de saída; permanece em andamento. A run 6 é a primeira confirmação efetiva de intervalos isoladores no log. O critério conservador continua com zero aprovados em seis candidatos, sem conclusão de inexistência.

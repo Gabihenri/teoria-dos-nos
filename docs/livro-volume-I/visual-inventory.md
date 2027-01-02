@@ -324,3 +324,17 @@ PDF de 219 páginas, commit `4beb3854`. Renderização e inspeção direta das p
 | TN-V-008 — Reidemeister III | 36 | APROVADO | Três cruzamentos par-a-par aparecem em posições distintas; não há ponto triplo projetado; a ordem A>B>C está indicada. A aprovação é visual/composicional e não certifica a isotopia espacial. |
 
 O build 320 removeu as duplicatas e o placeholder detectados no build 318. A auditoria permanece bloqueante para TN-V-006, TN-V-009 e TN-V-007. Próxima correção: desenhar explicitamente os halos brancos nos ramos inferiores e conferir que cada cruzamento tem exatamente uma sobrepassagem inequívoca, sem depender apenas de cor.
+
+
+## 12. Auditoria visual dedicada — build 324 (artefato 18461723341)
+
+PDF integrado de 219 páginas. Foram renderizadas e inspecionadas as páginas físicas 33, 35 e 36 a 120 dpi, após as alterações TikZ do commit `218b356e`.
+
+| Código | Página física | Classificação | Justificativa |
+|---|---:|---|---|
+| TN-V-006 — Reidemeister I | 33 | CORRIGIR | A lacuna no ramo horizontal inferior não fica visualmente inequívoca na escala de impressão; sobretudo, o desenho ainda parece um curl separado que toca a linha horizontal, não um único arco imerso com auto-cruzamento. A conectividade do traço precisa ser redesenhada. |
+| TN-V-009 — Reidemeister I espelhado | 33 | CORRIGIR | Mesma deficiência estrutural do TN-V-006: a reflexão está aparente, mas a conectividade de um único arco com auto-cruzamento não está demonstrada visualmente. |
+| TN-V-007 — Reidemeister II | 35 | APROVADO visualmente | Dois cruzamentos distintos, ramo horizontal contínuo sobrepassante e ramo curvo inferior interrompido nos dois cruzamentos. Os sinais opostos são compatíveis com as orientações desenhadas e com a descrição textual. A aprovação é visual, não uma certificação independente da isotopia espacial. |
+| TN-V-008 — Reidemeister III | 36 | APROVADO visualmente (mantida do build 320) | Três cruzamentos par-a-par distintos, sem ponto triplo no diagrama final; a auditoria anterior permanece válida, pois o desenho não foi alterado neste build. |
+
+A inspeção confirma que a simples presença de uma pequena lacuna não basta para validar os diagramas de tipo I: é necessário representar um único arco imerso e sua auto-interseção com a informação de sobre/baixo. O build 324 não libera TN-V-006 nem TN-V-009. Próxima correção deve redesenhar o percurso completo, não apenas deslocar os extremos do curl.

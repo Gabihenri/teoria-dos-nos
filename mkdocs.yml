@@ -102,6 +102,7 @@ nav:
   - Problemas abertos: problemas_abertos/README.md
   - Simulações: simulacoes/README.md
   - Verificadores: verificadores/README.md
+  - Certificados: certificados/index.md
 
 markdown_extensions:
   - admonition

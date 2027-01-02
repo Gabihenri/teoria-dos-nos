@@ -201,3 +201,8 @@ Esta seção substitui qualquer linha anterior que ainda diga que os capítulos 
 ### Atualização após build 304 — 02/01/2027
 
 Build 304 (run `53266069306`, artefato `18452063287`) concluiu com sucesso. O PDF de 217 páginas tem 19 entradas BibTeX processadas, zero warnings BibTeX, nenhuma referência/citação indefinida e fontes incorporadas. Restou um único overfull de 0,10214 pt no capítulo 30; capítulos 33 e 34 não têm overfull. Hyperref warnings: 15; font warnings: 5. PDF/UA continua pendente (`Tagged: no`). A inspeção visual dedicada do capítulo 5 foi repetida após as legendas bilíngues/alt text; índice 215–217 e caminho do capítulo 34 também foram reinspecionados. Ver `diario_de_pesquisa/auditoria-submissao-e-amostras-volume-I-2027-01-02.md`.
+
+
+### Atualização build 311 — 02/01/2027
+
+Build 311 (run `53267413962`, artefato `18453815955`) concluiu com sucesso. PDF de 217 páginas. Avisos `hyperref`: zero (15 no build 304); um overfull de 0,10214 pt no capítulo 30; cinco avisos de fonte; nenhuma referência/citação indefinida na verificação final. A inspeção visual dedicada cobriu capítulos 6, 24, 25, 30, 31 e 36 e o índice (páginas físicas 215–217). PDF/UA continua pendente (`Tagged: no`).

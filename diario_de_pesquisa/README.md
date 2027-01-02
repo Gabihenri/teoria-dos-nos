@@ -1566,3 +1566,6 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 ## AH.7.886 — reconciliação do predicado de contato (02/01/2027)
 
 - [AH.7.886 — reconciliação do predicado de contato em vértices](etapa-583cz3ah7-886-reconciliacao-predicado-contato-vertices-2027-01-02.md) — auditoria identificou falsos positivos do predicado legado por produto escalar; censo coordenado exato deduplica quatro classes geométricas (AB=0, AC=2, BC=2). As asserções de referência foram corrigidas sem relaxar os testes; aguarda nova CI e auditoria do resultado. AH.854 permanece não homologada.
+
+
+- **AH.7.886 — HOMOLOGADA no escopo estrito do censo de cruzamentos projetados** (02/01/2027): CI `53243850860` aprovada após correção da saída. Confirma 108 tempos algébricos, 217 células abertas e quatro pontos de evento deduplicados (AB=0, AC=2, BC=2), com um cruzamento preservado nas células adjacentes. Não certifica ordem over/under nos eventos nem isotopia ambiente; AH.854 permanece independente e não homologada.

@@ -32,31 +32,31 @@ Classificações:
 
 | ID | Cap. | Tipo | Código / arquivo-fonte | Exportação | Referência | Resultado |
 |---|---:|---|---|---|---|---|
-| ch04-fig-02-crossing | 4 | Diagrama TikZ | latex/volume-I/chapters/ch04-reidemeister-moves.tex, fig:generic-crossing | Vetor no PDF | fig:generic-crossing | **CORRIGIR** — nova versão implementada; inspeção final pendente |
-| ch04-fig-01-chapter-map | 4 | Esquema conceitual TikZ | latex/volume-I/chapters/ch04-reidemeister-moves.tex, fig:chapter-map | Vetor no PDF | fig:chapter-map | **CORRIGIR** — verificar legibilidade, fluxo e espaçamento |
-| ch04-tab-01-moves | 4 | Tabela comparativa | latex/volume-I/chapters/ch04-reidemeister-moves.tex, tab:move-comparison | Texto/vetor no PDF | tab:move-comparison | **CORRIGIR** — conferir largura, contraste e legenda |
-| ch04-box-01-regular-diagram | 4 | Caixa conceitual | latex/volume-I/chapters/ch04-reidemeister-moves.tex + preamble.tex | Texto/vetor no PDF | Sem número; conceito local | **CORRIGIR** — conferir quebra e contraste |
-| ch04-box-02-type-I | 4 | Caixa de lema | preamble.tex + lem:type-I | Texto/vetor no PDF | lem:type-I | **CORRIGIR** — conferir moldura, título e separação da prova |
-| ch04-box-03-type-II | 4 | Caixa de lema | preamble.tex + lem:type-II | Texto/vetor no PDF | lem:type-II | **CORRIGIR** — conferir moldura, título e separação da prova |
-| ch04-box-04-type-III | 4 | Caixa de lema | preamble.tex + lem:type-III | Texto/vetor no PDF | lem:type-III | **CORRIGIR** — conferir moldura, título e separação da prova |
-| ch04-box-05-sequence | 4 | Caixa de proposição | preamble.tex + prop:sequence-preserves-link | Texto/vetor no PDF | prop:sequence-preserves-link | **CORRIGIR** — conferir moldura, título e separação da prova |
+| ch04-fig-01-chapter-map | 4 | Esquema conceitual TikZ | latex/volume-I/chapters/ch04-reidemeister-moves.tex, fig:chapter-map | Vetor no PDF | Figura 4.1 | APROVADO VISUALMENTE na prova 53227944809 |
+| ch04-fig-02-crossing | 4 | Diagrama TikZ | latex/volume-I/chapters/ch04-reidemeister-moves.tex, fig:generic-crossing | Vetor no PDF | Figura 4.2 | CORRIGIR — referência textual antiga corrigida no commit 586d867; recompilação pendente |
+| ch04-tab-01-moves | 4 | Tabela comparativa | latex/volume-I/chapters/ch04-reidemeister-moves.tex, tab:move-comparison | Texto/vetor no PDF | Tabela 4.1 | APROVADO VISUALMENTE na prova 53227944809 |
+| ch04-box-01-regular-diagram | 4 | Caixa conceitual | latex/volume-I/chapters/ch04-reidemeister-moves.tex + preamble.tex | Texto/vetor no PDF | Conceito local | APROVADO VISUALMENTE na prova 53227944809 |
+| ch04-box-02-type-I | 4 | Caixa de lema | preamble.tex + lem:type-I | Texto/vetor no PDF | Lema 4.1 | APROVADO VISUALMENTE na prova 53227944809; quebra de página corrigida |
+| ch04-box-03-type-II | 4 | Caixa de lema | preamble.tex + lem:type-II | Texto/vetor no PDF | Lema 4.3 | APROVADO VISUALMENTE na prova 53227944809 |
+| ch04-box-04-type-III | 4 | Caixa de lema | preamble.tex + lem:type-III | Texto/vetor no PDF | Lema 4.5 | APROVADO VISUALMENTE na prova 53227944809 |
+| ch04-box-05-sequence | 4 | Caixa de proposição | preamble.tex + prop:sequence-preserves-link | Texto/vetor no PDF | Proposição 4.7 | APROVADO VISUALMENTE na prova 53227944809 |
 
-**Exclusões explícitas:** os SVGs antigos reidemeister-I.svg, reidemeister-II.svg e reidemeister-III.svg mencionados no registro de alt text não estão incluídos pelo documento mestre nesta prova. Permanecem fora do livro e não são considerados aprovados. Não foram encontrados outros objetos visuais no conteúdo efetivamente incluído pelo main.tex além dos oito itens inventariados acima.
+**Exclusões explícitas:** os SVGs antigos reidemeister-I.svg, reidemeister-II.svg e reidemeister-III.svg não são incluídos pelo documento mestre. Permanecem fora do livro. O inventário acima cobre todos os oito objetos visuais incluídos pelo main.tex nesta prova do Capítulo 4.
 
 ## 4. Inspeção item a item
 
-A inspeção abaixo deve ser concluída após abrir o PDF efetivamente gerado. Nenhum item é aprovado apenas por compilar.
+| ID | Matemática / semântica | Legibilidade e contraste | Vetor / resolução | Legenda e alt text | Numeração / referência | Resultado |
+|---|---|---|---|---|---|---|
+| ch04-fig-01-chapter-map | Fluxo diagram data → local moves → spatial balls → global theorem coerente com o texto | Caixas, setas e rótulos legíveis | TikZ vetorial | Legenda PT/EN; alt text PT/EN no registro | Figura 4.1; referência cruzada renderizada corretamente | APROVADO VISUALMENTE |
+| ch04-fig-02-crossing | Convenção sobre/baixo coerente; halo interrompe ramo inferior | Azul/teal e rótulos over/under distinguíveis | TikZ vetorial | Legenda PT/EN; alt text PT/EN no registro | Figura 4.2; fonte corrigida para remover referência antiga à Figura 4.1; revalidar na próxima prova | CORRIGIR / RECOMPILAÇÃO |
+| ch04-tab-01-moves | Eventos genéricos e variações +1/−1, +2/−2 e 0 coerentes | Colunas, linhas e sombreamento alternado legíveis | Texto/vetor | Legenda PT/EN; alt text PT/EN no registro | Tabela 4.1; chamada textual presente | APROVADO VISUALMENTE |
+| ch04-box-01-regular-diagram | Definição consistente com a descrição de diagrama regular | Caixa e corpo legíveis | Texto/vetor | Cabeçalho bilíngue; alt text no registro | Sem numeração, conforme caixa conceitual | APROVADO VISUALMENTE |
+| ch04-box-02-type-I | Enunciado e prova coerentes com a realização local descrita | Moldura, título e prova legíveis; lema permanece inteiro na página | Texto/vetor | Título e texto em inglês na edição de trabalho; alt text PT/EN no registro | Lema 4.1 | APROVADO VISUALMENTE |
+| ch04-box-03-type-II | Enunciado e prova coerentes com o suporte local | Moldura, título e prova legíveis | Texto/vetor | Alt text PT/EN no registro | Lema 4.3 | APROVADO VISUALMENTE |
+| ch04-box-04-type-III | Enunciado e prova coerentes com os três ramos | Moldura, título e prova legíveis | Texto/vetor | Alt text PT/EN no registro | Lema 4.5 | APROVADO VISUALMENTE |
+| ch04-box-05-sequence | Proposição distingue a implicação local do argumento global | Moldura, enunciado e prova legíveis | Texto/vetor | Alt text PT/EN no registro | Proposição 4.7 | APROVADO VISUALMENTE |
 
-| ID | Matemática | Cruzamentos | Vetor | Contraste | PT/EN + alt | Numeração/ref. | Consistência | Classificação |
-|---|---|---|---|---|---|---|---|---|
-| ch04-fig-02-crossing | Coerente com a convenção declarada | Halo legível e ramo superior contínuo | Vetor confirmado no PDF | Contraste bom | PT/EN e alt text presentes | Figura 4.2; referência cruzada adicionada depois do artefato | Consistente | CORRIGIR — revalidar referência na próxima prova |
-| Sequência conceitual coerente | N/A | Vetor confirmado no PDF | Bom; rótulos legíveis | PT/EN e alt text presentes | Figura 4.1; referência cruzada adicionada depois do artefato | Consistente | CORRIGIR — revalidar referência na próxima prova |
-| Dados e variações coerentes com o texto | N/A | Texto/vetor confirmado | Boa leitura; colunas equilibradas | PT/EN e alt text presentes | Tabela 4.1; referência cruzada adicionada depois do artefato | Consistente | CORRIGIR — revalidar referência na próxima prova |
-| Definição compatível com o parágrafo | N/A | Vetor/texto confirmado | Bom contraste e quebra | Título PT/EN e alt text presentes | Sem numeração, conforme caixa conceitual | Consistente | CORRIGIR — aguarda recompilação final |
-| Enunciado coerente | N/A | Vetor/texto confirmado | Bom contraste | Enunciado bilingue? Não; título e corpo inglês. Alt text PT/EN no inventário | Lema 4.1 | Moldura consistente, mas fragmento ficou separado entre páginas | CORRIGIR — inserir quebra preventiva antes do lema |
-| Enunciado coerente | N/A | Vetor/texto confirmado | Bom contraste | Alt text PT/EN no inventário; corpo inglês | Lema 4.3 | Consistente | CORRIGIR — aguarda recompilação final |
-| Enunciado coerente | N/A | Vetor/texto confirmado | Bom contraste | Alt text PT/EN no inventário; corpo inglês | Lema 4.5 | Consistente | CORRIGIR — aguarda recompilação final |
-| Enunciado coerente | N/A | Vetor/texto confirmado | Bom contraste | Alt text PT/EN no inventário; corpo inglês | Proposição 4.7 | Consistente | CORRIGIR — aguarda recompilação final |
+**Nota de escopo:** a aprovação acima é de composição visual e coerência local na prova indicada; não substitui revisão matemática integral do capítulo, tradução para a edição portuguesa, nem implementação de PDF/UA. A figura de cruzamento permanece em correção por referência textual antiga que foi corrigida na fonte após a prova 53227944809.
 
 ## 5. Correções implementadas nesta revisão
 
@@ -77,7 +77,7 @@ A inspeção abaixo deve ser concluída após abrir o PDF efetivamente gerado. N
 
 ## 7. Decisão desta auditoria
 
-**Estado geral: CORRIGIR / EM INSPEÇÃO.** O redesenho está implementado em fonte, mas nenhum dos oito objetos é liberado para publicação até que a compilação, inspeção do PDF e conferência da página pública estejam concluídas. Se um item falhar na correção matemática ou não puder ser legível no formato impresso, deverá ser substituído, não aprovado por conveniência.
+**Estado geral: APROVAÇÃO VISUAL PARCIAL — 7/8 objetos aprovados na prova 53227944809; figura de cruzamento aguarda recompilação da referência corrigida.** O padrão visual pode ser considerado validado para a amostra tipográfica e de composição do Capítulo 4, mas a liberação editorial do capítulo permanece condicionada à nova prova, à revisão textual/matemática e à verificação direta da página pública. Nenhuma aprovação decorre apenas de CI verde.
 
 
 
@@ -86,3 +86,10 @@ A inspeção abaixo deve ser concluída após abrir o PDF efetivamente gerado. N
 A execução terminou com sucesso e produziu `volume-I-latex-proof` (16 páginas). O PDF foi aberto em visão geral e em páginas individuais dos oito itens. `pdfinfo` confirmou 16 páginas, tamanho 6.5 × 9.5 in e `Tagged: no`; `pdffonts` confirmou incorporação de todas as fontes listadas. A inspeção visual confirmou o mapa (Figura 4.1), o cruzamento (Figura 4.2), a tabela 4.1, a caixa conceitual, os lemas II e III e a proposição com boa legibilidade. O lema I ficou dividido entre duas páginas, deixando a continuação do enunciado isolada no topo da página seguinte. Isso foi classificado como defeito de composição.
 
 Correção aplicada no preâmbulo: `needspace` e `etoolbox`, com `\\BeforeBeginEnvironment` para reservar espaço antes de lemas e proposições. Também foram adicionadas referências cruzadas explícitas para as duas figuras e para a tabela. Essas correções ocorreram após o artefato 53227502955; portanto, o PDF inspecionado ainda não contém essas últimas mudanças. O estado geral permanece **CORRIGIR** até nova compilação da fonte atual e inspeção da paginação corrigida. A CI bem-sucedida anterior não homologa esta revisão posterior.
+
+
+## 9. Segunda inspeção — prova CI 53227944809
+
+A CI 53227944809 (commit ba86dfa) concluiu todas as etapas e gerou o artefato volume-I-latex-proof. O PDF de 16 páginas foi extraído e renderizado; foram abertas e inspecionadas as páginas 7 a 13, cobrindo os oito itens inventariados. O mapa, o cruzamento, a tabela, a caixa conceitual, os três lemas e a proposição foram vistos individualmente. O Lema 4.1 agora permanece integral em uma página, com moldura e prova em composição legível. A Figura 4.1 e a Figura 4.2, bem como a Tabela 4.1, têm referências cruzadas renderizadas corretamente. A tabela cabe na página e mantém legibilidade. pdffonts confirma incorporação de todas as fontes. pdfinfo confirma 16 páginas, 6.5 × 9.5 in e Tagged: no.
+
+Durante a leitura do texto extraído, foi detectada uma referência residual à “original working Figure 4.1” no parágrafo sobre o Movimento II, embora a ilustração de cruzamento atual seja a Figura 4.2. A fonte foi corrigida no commit 586d867 para apontar a Figura 4.2 e explicar que o SVG antigo não é usado. A recompilação desse commit é a CI 53228262574, ainda em andamento no momento deste registro; portanto, a Figura 4.2 continua CORRIGIR até inspeção do novo PDF. A página pública foi publicada pelo workflow Pages 53228101611 (sucesso), mas a URL pública não pôde ser aberta diretamente pelo navegador nesta sessão; a verificação pública permanece pendente.

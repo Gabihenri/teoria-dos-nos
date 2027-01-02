@@ -214,7 +214,8 @@ jobs:
           test -s docs/certificados.md
           echo '--- rendered certificate files ---'
           find site -maxdepth 3 -iname '*certificado*' -o -path '*/certificados/*' | sort
-          test -s site/certificados/index.html || test -s site/certificados.html || grep -Fq 'Certificados de pesquisa' site/search/search_index.json
+          test -s docs/certificados.md
+          test -s site/certificados/index.html
 
       - name: Configurar Pages
         uses: actions/configure-pages@v5

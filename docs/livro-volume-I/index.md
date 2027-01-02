@@ -2,6 +2,8 @@
 
 **Estado editorial atualizado em 02/01/2027.** PDF de prova de 213 páginas do commit `a86e434` confirma os 43 capítulos, incluindo o Capítulo 43. Inspeção visual dedicada dos capítulos 38–43 concluída nessa versão. Correções posteriores nos capítulos 39, 41 e 43 aguardam novo PDF. A torção da colagem geométrica original C15 permanece em aberto.
 
+**Auditoria visual de continuidade (02/01/2027):** inspeção registrada para as páginas físicas 185–210 do artefato LaTeX `18450845666` (commit `186f2df9`). A composição observada foi considerada legível; a reinspeção no PDF do HEAD atual permanece pendente porque correções posteriores nos capítulos 39, 41 e 43 e nos caminhos de proveniência ainda não foram recompiladas. Ver [auditoria dedicada dos capítulos 38–43](../../diario_de_pesquisa/auditoria-visual-continuidade-capitulos-38-43-2027-01-02.md).
+
 ## Plano editorial aprovado
 
 1. Primeira tentativa: Springer Nature.

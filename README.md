@@ -1017,3 +1017,8 @@ A fonte LaTeX começou em latex/volume-I/: documento mestre, preâmbulo matemát
 ## Atualização editorial — auditoria LaTeX (01/01/2027)
 
 A estrutura de autor LaTeX existente em `latex/volume-I/` foi auditada. A primeira CI de prova (`53221586747`) falhou por diretório de trabalho incorreto, antes da compilação do capítulo. O workflow foi corrigido para usar `root_file: latex/volume-I/main.tex` com `latexmk -cd`; ainda não há CI nova nem PDF de prova confirmados. Ver [estado da fonte LaTeX](docs/livro-volume-I/latex-source.md) e [Etapa editorial 021](diario_de_pesquisa/etapa-editorial-livro-volume-I-021-auditoria-compilacao-latex-2027-01-01.md). AH.885 permanece não homologada, apesar das CIs original e corretiva bem-sucedidas, até concluir auditoria geométrica e da extensão 3D.
+
+
+## Livro Volume I — primeira prova LaTeX inspecionada (02/01/2027)
+
+A CI 53226147676 gerou e validou um PDF de prova de 16 páginas para o capítulo 4, com fontes incorporadas, bibliografia e índice gerados; o artefato pode ser obtido na [execução LaTeX](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/53226147676/artifacts/18436600873). A inspeção visual não encontrou cortes ou sobreposições evidentes. O PDF ainda não tem marcação semântica (Tagged: no), portanto acessibilidade PDF/UA permanece pendente. A amostra inglesa é tradução de trabalho, não liberada para submissão. As CIs posteriores testam correções de estilos PT/EN e caminho do smoke test. Consulte [estado da fonte LaTeX](docs/livro-volume-I/latex-source.md) e [Etapa editorial 022](diario_de_pesquisa/etapa-editorial-livro-volume-I-022-primeiro-pdf-prova-e-auditoria-workflows-2027-01-02.md).

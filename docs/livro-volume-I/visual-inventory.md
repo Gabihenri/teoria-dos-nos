@@ -159,3 +159,6 @@ A revisão das coordenadas revelou que a versão anterior do SVG Hopf colocava o
 O arquivo foi corrigido para centros (470,270) e (730,270), raio 155, cujas interseções são (600, 270 ± sqrt(155²−130²)) ≈ (600,185.7) e (600,354.3). As lacunas e os arcos sobrepassantes foram reposicionados nesses pontos.
 
 A orientação das duas componentes é anti-horária. Com a convenção de sinal documentada na revisão matemática, a ordem over/under alternada deve ser conferida por cálculo independente antes de afirmar o sinal de cada cruzamento. Até essa conferência e a inspeção renderizada, TN-V-003 permanece **CORRIGIR**. A CI Stage 513 anterior não certifica a geometria da versão corrigida.
+
+
+Nota de orientação: as setas do SVG correspondem ao sentido horário no plano cartesiano usual; a descrição textual foi alinhada com a orientação efetivamente desenhada. A Stage 513 verifica a trança algébrica σ₁², não lê nem valida as setas e lacunas do SVG.

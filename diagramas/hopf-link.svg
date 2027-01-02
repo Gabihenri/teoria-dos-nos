@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560" role="img" aria-labelledby="title desc">
 <title id="title">Oriented Hopf link with two alternating crossings</title>
-<desc id="desc">Two overlapping circles centered at (470,270) and (730,270), each of radius 155. Their projected intersections are at approximately (600,185.7) and (600,354.3). The left component K1 passes over K2 at the upper intersection; K2 passes over K1 at the lower intersection. Both components are counterclockwise. Under the convention in the accompanying text, the two crossing signs agree; the linking number has absolute value one.</desc>
+<desc id="desc">Two overlapping circles centered at (470,270) and (730,270), each of radius 155. Their projected intersections are at approximately (600,185.7) and (600,354.3). The left component K1 passes over K2 at the upper intersection; K2 passes over K1 at the lower intersection. Both components are oriented clockwise in the displayed Cartesian plane. Under the convention in the accompanying text, the two crossing signs agree; the linking number has absolute value one.</desc>
 <defs>
  <marker id="arrK1" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#9a3412"/></marker>
  <marker id="arrK2" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0 0 L10 5 L0 10 Z" fill="#155e75"/></marker>
@@ -33,5 +33,5 @@
 <text x="365" y="280" text-anchor="middle" class="label">K₁</text>
 <text x="835" y="280" text-anchor="middle" class="label">K₂</text>
 <text x="600" y="455" text-anchor="middle" class="small">Upper crossing: K₁ over K₂ · Lower crossing: K₂ over K₁</text>
-<text x="600" y="530" text-anchor="middle" class="label">Both components oriented counterclockwise</text>
+<text x="600" y="530" text-anchor="middle" class="label">Both components oriented clockwise</text>
 </svg>

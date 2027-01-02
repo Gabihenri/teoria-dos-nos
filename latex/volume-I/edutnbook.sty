@@ -1,0 +1,14 @@
+% Project-level editorial helpers; no publisher-specific class imitation.
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{edutnbook}[2027/01/02 v0.1 EDI mathematical book helpers]
+\RequirePackage{caption}
+\newcommand{\bicaption}[2]{%
+  \caption[#1]{\textbf{Português:} #1\par\smallskip\textbf{English:} #2}}
+% Alt text is recorded in the companion figures/alt-text.md manifest.
+% It is also emitted to the build log to make omissions searchable.
+\newcommand{\alttext}[1]{\typeout{ALT-TEXT: #1}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\Q}{\mathbb{Q}}
+\newcommand{\C}{\mathbb{C}}
+\newcommand{\link}{\operatorname{Lk}}

@@ -141,3 +141,8 @@ Próximos passos:
 - Hyperref warnings: 15 (eram 36 no build 289); font warnings: 5 (inalterados).
 - Inspeção visual dedicada: páginas físicas 39–44 do capítulo 5 reinspecionadas após legendas bilíngues e alt text; tabelas completas e legíveis, sem cortes ou colisões observados. Páginas do índice 215–217 reinspecionadas: duas colunas legíveis, hierarquia preservada, sem sobreposição/corte. Página física 161 do capítulo 34 reinspecionada: caminho técnico que antes transbordava agora quebra em duas linhas sem ultrapassar a mancha.
 - PDF/UA continua pendente. A prova visual não equivale a revisão matemática ou bibliográfica independente.
+
+
+## Verificação da publicação Pages 5253 — 02/01/2027
+
+Pages 5253 (run `53266772400`) concluiu com sucesso no commit `a197b3965e289edd070ec84015af934cba0c2168`; artefato `18452507852`. O artefato foi extraído e inspecionado. As páginas `livro-volume-I/index.html`, `proposal-en/index.html`, `submission-checklist/index.html` e `submission-and-sample-audit/index.html` existem. O HTML contém 43 fontes de capítulo, 250 macros, build 304, decisão **NÃO SUBMETER**, e indicação explícita de PDF/UA pendente. As notas antigas sobre a integração do capítulo 5 aparecem identificadas como snapshots históricos superados pelo build 304. A URL pública foi tentada por acesso HTTP direto, mas continua inacessível pela ferramenta; portanto, a verificação é do artefato Pages gerado, não uma confirmação de resposta HTTP do site publicado.

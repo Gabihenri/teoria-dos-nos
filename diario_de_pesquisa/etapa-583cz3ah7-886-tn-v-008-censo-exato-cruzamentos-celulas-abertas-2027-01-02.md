@@ -28,3 +28,10 @@ Reutiliza a construção exata do disco comum e a reconciliação de raízes da 
 
 Verificador: `verificadores/tn_v_008_unique_crossing_open_cell_census.py`.  
 Workflow: `.github/workflows/tn-v-008-unique-crossing-open-cell-census.yml`.
+
+
+## Resultado da CI — 02/01/2027
+
+CI `53229600506`: **success**. A reconciliação exata encontrou 108 instantes algébricos distintos e 109 células abertas não vazias. Um representante racional exato foi avaliado em cada célula. Em todas, o número de pontos geométricos únicos de cruzamento foi AB=1, AC=1 e BC=1. A contagem genérica é, portanto, constante em todas as células abertas e coincide com o censo dos dois extremos em AH.855.
+
+**Conclusão homologada:** preservação do censo de cruzamentos projetados genéricos em cada célula aberta da família PL TN-V-008. **Não concluído:** classificação local de todos os eventos nos instantes algébricos, coerência over/under e extensão ambiente específica derivada deste censo. AH.854 continua não homologada como auditoria completa; C15 e Wh(C15) permanecem em aberto.

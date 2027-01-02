@@ -870,3 +870,12 @@ CI `53217136631` (success). A ponte AH.882 identifica cada painel SVG com o repr
 ## AH.7.884 — isotopia explícita por gráficos
 
 A AH.884 constrói, para cada painel, `f_s(x)=(1-s)g(x)+s f(x)`, onde `g` é a interpolação PL dos quatro nós do arco C (extremos e cruzamentos AC/BC) e `f(x)=-x+t(1-4x²)` é a curva corrigida. Os dois gráficos coincidem nos quatro nós. A monotonicidade estrita de `f`, `f-x` e de suas interpolações nodais mostra que, para todo `s`, C_s tem exatamente os cruzamentos AC/BC marcados; a origem permanece fora de C_s, e AB continua cruzando apenas na origem. Esta é uma isotopia explícita por gráficos, em geral não PL nos instantes intermediários. CI final `53218298563`; verificador `verificadores/tn_v_008_explicit_graph_arc_isotopy.py`; diário `diario_de_pesquisa/etapa-583cz3ah7-884-isotopia-explicita-grafos-corrigidos-2027-01-01.md`. A ponte SVG→PL de AH.882 continua apoiada no teorema PL de isotopia de arcos.
+
+ 
+## AH.7.885 — isotopia PL explícita dos seis arcos (02/01/2027)
+
+- **Homologada:** CI `53226088409` (success). Para os seis arcos (A, B, C nos painéis before/after), a subdivisão comum exata, a simplicidade, a interseção apenas nos extremos, as lentes poligonais e 69 triângulos não degenerados certificam homeomorfismos PL de discos e isotopias PL individuais relativas aos extremos. Com AH.858/AH.882, a composição dá isotopia ambiente do tangle relativa à fronteira do cilindro. Não fornece um homeomorfismo planar único para os três fios nem resolve AH.854, C15 ou Wh(C15). Verificador: `verificadores/tn_v_008_explicit_arc_isotopy.py`.
+
+## AH.7.886 — censo de cruzamentos únicos nas células abertas (02/01/2027)
+
+- **Homologada no escopo restrito:** CI `53229600506` (success). As 108 raízes algébricas globais particionam o parâmetro em 109 células abertas não vazias. Em um representante racional exato de cada célula, o censo por pontos geométricos únicos foi AB=1, AC=1 e BC=1, constante em todas as células. Isso elimina a discrepância de contagem genérica no interior das células e complementa AH.855/AH.856. Não classifica, sozinho, os tipos locais de todos os eventos nos instantes algébricos, não certifica over/under e não substitui a extensão ambiente. AH.854 permanece não homologada como auditoria completa. Verificador: `verificadores/tn_v_008_unique_crossing_open_cell_census.py`.

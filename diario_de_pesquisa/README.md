@@ -1542,3 +1542,7 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [AH.879 — isomorfismo combinatório marcado](etapa-583cz3ah7-879-tn-v-008-isomorfismo-grafo-marcado-2027-01-01.md) — certificado negativo para isomorfismo planar que preserve extremos, fios, identidades dos cruzamentos e orientação L→R.
 
 **Limite vigente:** o leque de seis extremos foi refutado como ponte para os fios completos (AH.876), sem provar inexistência de outro homeomorfismo. Ainda não há correspondência PL global dos traços completos nem isotopia relativa à fronteira para o TN-V-008. A isotopia AH.858 pertence a uma candidata PL não identificada com o SVG.
+
+ 
+- [AH.7.885 — isotopia PL explícita dos seis arcos (02/01/2027)](etapa-583cz3ah7-885-tn-v-008-isotopia-pl-arcos-explicita-2027-01-02.md) — CI 53226088409 aprovada; seis isotopias PL individuais relativas aos extremos, 69 triângulos e extensão ambiente composta com AH.858/AH.882; sem homeomorfismo planar único.
+- [AH.7.886 — censo exato de cruzamentos únicos nas células abertas (02/01/2027)](etapa-583cz3ah7-886-tn-v-008-censo-exato-cruzamentos-celulas-abertas-2027-01-02.md) — CI 53229600506 aprovada; 108 eventos algébricos, 109 células abertas e contagem AB=AC=BC=1 em todas; AH.854 não é automaticamente homologada.

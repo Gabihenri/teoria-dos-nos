@@ -212,3 +212,15 @@ Inspeção da página renderizada: o painel original é legível e o laço tem u
 Inspeção da página renderizada: a reflexão é visualmente distinta e a seta de orientação aparece no ramo superior. O laço inferior e o cruzamento são legíveis; contudo, a lacuna do ramo subpassante e a continuidade inequívoca da ponte sobrepassante não ficam suficientemente destacadas na escala de impressão. A legenda afirma que a ponte e a lacuna foram preservadas, mas a própria figura precisa demonstrar isso sem depender da legenda. **Classificação: CORRIGIR**. Não inserir no livro.
 
 **Nota de artefato:** o PDF de prova reporta `Tagged: no`; PDF/UA permanece pendente. Esta inspeção é do PDF gerado, não valida a renderização live no GitHub Pages.
+
+## 20. Reinspeção TN-V-006 e TN-V-009 — exportação de produção
+
+**Fonte:** execução 53239032415, commit de origem `b9c7d007e15d38019ae57609aabad46f168a8c0a`; artefato `volume-i-reidemeister-production-pdf-eps`, ID `18441082929`.
+
+**TN-V-006 (original): CORRIGIR.** A imagem rasterizada do PDF mostra uma lacuna branca excessivamente longa/espessa no ramo que deveria ser subpassante. A interrupção torna a continuidade do arco difícil de seguir e a ponte sobrepassante não resolve a leitura local com clareza suficiente. A legenda não compensa a ambiguidade gráfica.
+
+**TN-V-009 (espelhado): CORRIGIR.** A reflexão é visível, mas reproduz a mesma lacuna desproporcional. A passagem sobre/baixo continua dependente de interpretação da legenda e não está codificada com precisão visual adequada.
+
+**Diagnóstico conjunto:** a alteração para largura 25 não corrigiu o problema; exagerou a interrupção. O próximo desenho deve separar rigorosamente a construção do subpassante (gap curto, centrado no cruzamento e apenas ligeiramente maior que o traço) da sobreposição do sobrepassante (ponte contínua redesenhada por último), sem deslocar a trajetória nem interromper o arco fora da vizinhança imediata do cruzamento. Exigir também orientação inequívoca e enquadramento sem colisão entre legenda e painel.
+
+Ambos permanecem fora do livro. A classificação não é aprovação da topologia nem da isotopia relativa à fronteira.

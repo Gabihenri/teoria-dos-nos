@@ -17,7 +17,7 @@
 | Frente | Estado auditado |
 |---|---|
 | Corpus de capítulos | 43 documentos numerados existentes, de 01 a 43, em docs/pesquisa |
-| Capítulos 33–34 | Existem como documentos técnicos em docs/pesquisa; requerem adaptação editorial e revisão antes de integrar o manuscrito. |
+| Capítulos 33–34 | Integrados ao percurso editorial; inspeção e revisão final devem ser avaliadas no PDF completo. |
 | Capítulo 35 | Fonte Markdown e síntese LaTeX criadas; PDF compilado e inspeção visual aprovada. |
 | Capítulo 36 | Fonte Markdown e síntese LaTeX criadas; PDF compilado e inspeção visual aprovada. |
 | Capítulo 37 | Fonte Markdown e síntese LaTeX criadas; PDF compilado e inspeção visual aprovada. |

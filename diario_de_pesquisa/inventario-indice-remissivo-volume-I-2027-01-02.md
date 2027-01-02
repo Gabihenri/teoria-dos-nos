@@ -305,3 +305,36 @@ A leitura direta dos fontes dos capítulos 29–34 resultou em **38 macros `\\in
 - **Pages 5169** — run `53263589401`, sucesso no commit `8347c690`; anterior à correção do erro de matemática e à curadoria 29–34.
 - **Pages 5182** — run `53263860049`, pendente na última consulta, commit `9f1d34ca`; é a execução que incorpora a página editorial atualizada com 194 macros até o capítulo 34. Ainda não há artefato de publicação confirmado.
 - Acesso direto à página `https://gabihenri.github.io/teoria-dos-nos/livro-volume-I/` foi tentado novamente nesta rodada e retornou “URL is not accessible via this tool”. Não há declaração de verificação direta do site.
+
+## Curadoria efetiva dos capítulos 35–40 e varredura preventiva (02/01/2027)
+
+Foram inseridas **35 macros** em ocorrências conceitualmente centrais dos capítulos 35–40. As entradas foram associadas aos títulos das seções correspondentes, sempre fora de expressões matemáticas.
+
+| Capítulo | Entradas inseridas | Local no fonte LaTeX |
+|---:|---|---|
+| 35 | `Milnor square!definition and surjectivity`; `algebraic K-theory!Mayer--Vietoris sequence`; `Milnor square!integral group-ring example`; `group ring!residual compatibility`; `ring!pullback`; `Milnor square!limits of patching` | `ch35-milnor-squares-mayer-vietoris.tex`, seções Definitions, Milnor Mayer–Vietoris sequence, example Z[C7], Residual compatibility, formal pullback example e Limits. |
+| 36 | `unit group!logarithmic embedding`; `regulator!lattice covolume`; `unit lattice!integral coordinates`; `lattice!saturation`; `Smith normal form!invariant factors`; `unit lattice!finite-index quotient` | `ch36-integral-unit-lattices.tex`, seções Embeddings, Regulator, Integral coordinates, Saturation, Smith normal form e exemplo C7. |
+| 37 | `cellular chain map!conventions`; `lens space!universal-cover chain complex`; `cellular chain map!components`; `chain map!commuting boundary identities`; `chain map!topological realization limits`; `Whitehead torsion!convention dependence` | `ch37-cellular-chain-maps-lens-spaces.tex`, seções Aim/conventions, Universal-cover complexes, Cellular map, Verification, What verification establishes e convention warning. |
+| 38 | `Reidemeister torsion!local-coefficient evaluation`; `Whitehead torsion!input data`; `mapping cone!chain complex`; `Whitehead torsion!elementary cancellation`; `Whitehead group!torsion identification`; `computational certificate!torsion verification` | `ch38-reproducible-torsion-method.tex`, seções Two invariants, Required input data, Mapping cone, Elementary cancellations, Identification e reproducible protocol. |
+| 39 | `C15 gluing!integral pullback`; `Whitehead group!C15 residual unit`; `C15 gluing!auxiliary algebraic models`; `C15 gluing!topological identification`; `C15 gluing!algebraic and topological status` | `ch39-c15-algebraic-results-topological-gap.tex`, seções Integral pullbacks, Residual unit, Auxiliary models, unresolved topological identification e Epistemic status. |
+| 40 | `lens space!degree-one multiplier`; `group ring!integral residual unit`; `Whitehead torsion!infinite-order class`; `cyclic group!C15--C21 comparison`; `multiplier!inversion symmetry`; `C15 gluing!unresolved geometric identification` | `ch40-c21-whitehead-torsion-comparison-c15.tex`, seções Admissible multipliers, residual unit, Torsion and order, comparison, Epistemic status e ressalva C15. |
+
+**Contagem acumulada:** 229 macros nos capítulos 1–40: 12 nos capítulos 1–4; 36 nos 5–10; 36 nos 11–16; 37 nos 17–22; 35 nos 23–28; 38 nos 29–34; e 35 nos 35–40. A contagem é de comandos no fonte, não de termos únicos impressos.
+
+### Varredura preventiva de matemática
+
+A varredura dos fontes dos capítulos 1–40 encontrou uma macro dentro de matemática:
+- `ch11-triangulated-ribbon-thickening.tex`, linha 28: `\\index{genus}` aparecia imediatamente após `\\boxed{g=1}` dentro de display math.
+- Correção aplicada: macro removida da expressão matemática e movida para a frase em texto corrido “The resulting genus...”.
+- A varredura textual por delimitadores `$` e `\\[...\\]` foi repetida nos capítulos 1–40 após a correção; não restaram ocorrências detectadas por esse critério.
+- Esta é uma verificação estática preventiva, não substitui compilação LaTeX. Ambientes matemáticos menos comuns e delimitadores multilinha devem ser confirmados no próximo build.
+
+### Estado de build e Pages nesta rodada
+
+- Build 273 (`53263860064`), commit `9f1d34ca`: ainda em execução na última consulta; nenhum artefato PDF disponível.
+- Pages 5182 (`53263860049`), commit `9f1d34ca`: artefato HTML gerado, etapa Publicar em execução na última consulta; anterior à curadoria dos capítulos 35–40.
+- Pages 5183 (`53263899171`), commit `18a03092`: pendente na última consulta; também anterior à curadoria 35–40.
+- As novas macros 35–40 e a correção do capítulo 11 são posteriores ao build 273 e exigem novo build. Ainda não é possível auditar as entradas 23–34 no PDF, os overfulls ou as referências/citações para o estado atual.
+- O acesso direto à página pública foi tentado, mas a ferramenta retornou “URL is not accessible via this tool”; não há confirmação direta do site.
+
+`Wh(C15)` e a identificação da colagem geométrica original permanecem em aberto.

@@ -32,3 +32,16 @@ Os cinco eventos são passagens de um cruzamento pelo vértice da subdivisão: n
 **Não demonstrado por esta etapa isoladamente:** coerência completa da ordem over/under durante o filme, ausência de colisões espaciais em cada instante crítico ou uma isotopia ambiente explícita. O levantamento de alturas distintas da AH.858 é uma dependência relevante, mas esta etapa não o reexecuta como parte do mesmo certificado composto.
 
 **AH.854 permanece NÃO HOMOLOGADA.** AH.886 é um certificado positivo e mais preciso para a contagem geométrica projetada; não deve ser apresentado como homologação automática da auditoria inter-fios completa. A identificação original da colagem C15 e a classe em `Wh(C15)` continuam em aberto.
+
+## Revalidação após correção do polinômio de orientação — 02/01/2027
+
+A homologação inicial descrita acima dependia da fórmula de orientação anterior, que não representava a interpolação PL antes/depois. Após o registro de correção `diario_de_pesquisa/correcao-formula-orientacao-interpolacao-PL-AH854-2027-01-02.md`, a função-fonte foi corrigida no commit `46e3ac44` e a referência de contagem foi atualizada com justificativa formal no commit `bd508f47`.
+
+A CI AH.886 run 15 (`53268918706`) terminou **success** no commit `469710622ef5bd318db080af9a23786c0a7283d4`. O log confirma:
+- 221 instantes algébricos globais distintos;
+- 443 células abertas verificadas exatamente;
+- em todas as células, um cruzamento geométrico para cada par AB, AC e BC;
+- 11 pontos de evento mediados por vértices, distribuídos AB=0, AC=5, BC=6;
+- em cada ponto, o cruzamento do par correspondente é preservado nas duas células abertas adjacentes.
+
+**AH.886 revalidada e homologada novamente no escopo estrito do censo de cruzamentos projetados para o filme PL corrigido.** Esta conclusão não certifica ordem over/under em todos os instantes, ausência de colisão espacial tridimensional nem isotopia ambiente explícita. A AH.854 permanece NÃO HOMOLOGADA: a sua asserção original de zero contatos/zero transições continua falhando com 24 incidências e 22 transferências locais, que exigem uma formulação de aceitação própria e uma auditoria topológica.

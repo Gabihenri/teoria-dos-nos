@@ -1,0 +1,254 @@
+\chapter{The Integral $C_{15}$ Gluing Problem: Results, Certificates, and Open Topological Questions}
+\label{ch:integral-c15-gluing}
+
+\section{Purpose and scope}
+
+This chapter is an editorial synthesis of the technical dossier
+\path{docs/pesquisa/30-colagem-integral-fronteira-c15.md};
+it is not a conversion of that dossier. The latter contains sections
+30.1--30.336, including calculations, computational records, corrections,
+bounded searches, and a final reconciliation note. The present chapter
+selects the mathematical structure needed for the book and points back
+to the technical archive for proofs, data, and provenance.
+
+The central distinction is between (i) algebraic statements about
+integral group rings and auxiliary pullback models, (ii) results about
+a candidate residual unit and its class, and (iii) the still-unproved
+identification with the original geometric gluing problem. These are
+not interchangeable.
+
+\section{Why integral gluing matters}
+
+Let
+\[
+R=\mathbb Z[C_{15}]\cong\mathbb Z[t]/(t^{15}-1).
+\]
+The factorization
+\[
+t^{15}-1=\Phi_1(t)\Phi_3(t)\Phi_5(t)\Phi_{15}(t)
+\]
+gives a decomposition after passing to suitable rational
+components, but it does not give an integral product decomposition:
+the cyclotomic factors are not pairwise comaximal in
+$\mathbb Z[t]$. The finite residue rings and compatibility maps
+record the integral gluing data. A computation in the rational
+components alone therefore cannot determine the integral
+$K$-theory or the Whitehead class.
+
+For a Milnor square $P=A\times_C B$, the relevant exact sequence
+contains
+\[
+K_1(A)\oplus K_1(B)\xrightarrow{\Delta}K_1(C)
+\xrightarrow{\partial}K_0(P).
+\]
+The cokernel of the external image and its boundary class are
+meaningful algebraic invariants, but a class in $K_0(R)$ is not,
+without further construction, a Reidemeister or Whitehead torsion
+class of a specified cellular map.
+
+\section{External image and the boundary class}
+
+The technical analysis identifies a residue component
+\[
+C_0\cong\mathbb F_3\times\mathbb F_{81},
+\qquad
+\mathbb F_{81}=\mathbb F_3[x]/(\Phi_5(x)),
+\qquad y=1+x.
+\]
+Exact finite-field calculations recorded in the dossier give
+\[
+\operatorname{ord}(y)=40,\qquad
+\operatorname{ord}(1-x)=80,\qquad y^{32}=x.
+\]
+After correcting the real-unit basis and including the unit
+$\lambda=1-\zeta_{15}$, the external image is recorded as
+\[
+\operatorname{im}\Delta
+=\mathbb F_3^\times\times\langle y\rangle,
+\qquad |\operatorname{im}\Delta|=80.
+\]
+Consequently the residual quotient has order two. The element
+\[
+u=(1,1-x)
+\]
+represents its nonzero coset, and the Milnor construction gives
+\[
+P_u=\{(a,b)\in A\oplus B:\bar a=u\bar b\},
+\qquad [P_u]-[R]\in K_0(R).
+\]
+This is the nonzero boundary class of order two in the stated
+external pullback model. It must not be identified with the
+Whitehead torsion of the original geometric $C_{15}$ gluing.
+
+The derivation and correction history are in technical sections
+30.3--30.5, 30.9, and 30.25. In particular, section 30.9 records
+that the real-unit and root-of-unity contribution alone has order
+40, not 80; the separate contribution of $1+t$ supplies the
+lower bound of order 80. The upper inclusion is closed in the
+later corrected calculation using $\lambda$.
+
+\section{The residual unit and its Whitehead class}
+
+The candidate residual unit $F_3^{(4)}\in R^\times$ is recorded
+with augmentation one and an explicit integral inverse in the
+technical dossier. Its coefficient pattern shows that it is not
+one of the trivial units $\pm t^j$. Since $R$ is commutative,
+the determinant map detects this nontriviality in $K_1(R)$.
+If its class in $\operatorname{Wh}(C_{15})$ had finite order,
+some positive power would be a trivial unit. Higman's theorem
+for units of integral group rings of finite abelian groups then
+forces a finite-order unit to be trivial, a contradiction.
+Thus the class of the candidate residual unit has infinite order
+in $\operatorname{Wh}(C_{15})$.
+
+The dossier further records
+\[
+\operatorname{rank}\operatorname{Wh}(C_{15})=8-4=4,
+\qquad \operatorname{Wh}(C_{15})\cong\mathbb Z^4,
+\]
+using the Bass rank formula and torsion-freeness for finite cyclic
+groups. The residual class is supported in the conductor-15
+cyclotomic component: its evaluations at conductors 3 and 5 are
+trivial or roots of unity, while its conductor-15 evaluations
+carry the nontrivial logarithmic data.
+
+These statements do not yet give the three remaining integral
+coordinates of the residual class in a specified integral basis.
+The dossier records a coordinate vector for an intermediate
+candidate basis at AH.7.446, but the construction of a fully
+audited integral basis, regulator comparison, and the complete
+comparison of admissible geometric maps remain separate tasks.
+See technical sections 30.6 and 30.10--30.18, and the AH.7.432,
+AH.7.433, and AH.7.446 records.
+
+\section{What the computations certify}
+
+The technical archive contains exact symbolic calculations and
+finite searches. Their scope must be stated with each conclusion.
+
+\begin{description}
+\item[Exact algebraic identities.] The finite-field orders,
+residue reductions, matrix identities, and explicitly stated
+unit evaluations are exact identities in their declared rings.
+They are not numerical evidence.
+
+\item[Computationally verified statements.] Scripts and CI runs
+verify the enumerations, matrix relations, finite-field orders,
+and bounded searches specified by their inputs. A successful CI
+certifies only the implemented test and its declared domain.
+
+\item[Conditional structural conclusions.] The description of
+the image and the passage from a pullback boundary to a Whitehead
+interpretation depend on the stated Milnor-square and $K$-theoretic
+inputs. Any use of an auxiliary algebraic model as a model of the
+original geometric gluing requires an additional identification
+theorem and an explicit cellular map.
+
+\item[Bounded classifications.] Sections 30.301.a--30.302.b and
+30.329--30.335 include finite searches with explicitly bounded
+matrix entries and model restrictions. In particular, the corrected
+distribution of 1024 sections applies only to M2/M3, $k=1$, and
+$|U_{ij}|\leq2$. It is not a classification outside that window.
+\end{description}
+
+The corrections in sections 30.329--30.335 are material. The
+reflection product in the dihedral relation is $X=U_sU_r$, not
+$U_sU_r^{-1}$. Conclusions based on the earlier product are
+withdrawn. The corrected search yields four classes with
+multiplicity 256 each in the stated finite window; absence of the
+other classes in that search does not prove their global
+nonexistence.
+
+\section{Separate status of AH.886 and AH.854}
+
+AH.7.886 is homologated in a strict computational scope. Its
+verifier partitions the parameter into 217 nonempty open cells
+using 108 distinct algebraic event times and checks, by exact
+rational representatives and geometric deduplication, one
+projected crossing for each pair A--B, A--C, and B--C in every
+open cell. Five vertex-mediated events preserve the corresponding
+geometric crossing count across adjacent cells.
+
+This result concerns the crossing census of the PL film described
+in its own dossier. It is not evidence for the $C_{15}$ integral
+gluing calculation and does not establish over/under coherence at
+all critical instants or an ambient isotopy by itself. AH.854
+therefore remains \textbf{not homologated}. The AH.886 certificate
+must not be promoted into a composite certificate for AH.854.
+
+The primary record is
+\path{diario_de_pesquisa/etapa-583cz3ah7-886-tn-v-008-censo-exato-cruzamentos-interfios-2027-01-02.md};
+the current status is also summarized in \path{indice-mestre.md}.
+
+\section{The unresolved topological identification}
+
+The final reconciliation note, technical section 30.336, states
+the decisive open issue: the original integral geometric $C_{15}$
+gluing has not been identified with the auxiliary algebraic models.
+No cellular map for that original gluing has yet been constructed
+and audited in a way that transports the candidate algebraic class
+to its actual Whitehead torsion.
+
+Accordingly, the following remain open:
+\begin{enumerate}
+\item identify the original geometric gluing with the relevant
+cellular and algebraic models, with explicit maps and bases;
+\item complete the internal pullback and Mayer--Vietoris analysis
+needed to track the relevant $K_1$ classes;
+\item construct and compare the admissible cellular maps and
+calculate the torsion of the original map;
+\item establish a fully audited integral basis and the exact
+coordinates of the residual class in that basis.
+\end{enumerate}
+Neither finite matrix conjugacy nor agreement of combinatorial
+profiles supplies the missing topological identification.
+
+\section{Reading map and status ledger}
+
+The technical dossier is the primary record and should be consulted
+for hypotheses, corrections, individual certificates, and full
+calculations:
+\begin{itemize}
+\item Sections 30.1--30.8: initial setup, external pullback,
+boundary class, and open problems.
+\item Sections 30.9--30.25: corrected residual reductions,
+unit-lattice analysis, and external-image calculations.
+\item Sections 30.26--30.43 and subsequent cohomological sections:
+Cartan--Leray and cohomological computations, with each differential
+and its stated hypotheses kept local to its record.
+\item Sections 30.301.a--30.302.b: explicitly bounded searches,
+not exhaustive classifications.
+\item Sections 30.329--30.335: corrected reflection calculations
+and bounded D8-section census.
+\item Section 30.336: final reconciliation and the unresolved
+identification with the original geometric gluing.
+\end{itemize}
+
+\begin{center}
+\begin{tabular}{p{0.25\textwidth}p{0.66\textwidth}}
+\hline
+\textbf{Status} & \textbf{Statement} \\
+\hline
+Demonstrated & The candidate residual unit has infinite order in
+$\operatorname{Wh}(C_{15})$, under the stated unit and determinant
+argument. \\
+Demonstrated & The auxiliary external boundary class has order two
+in the specified Milnor pullback model. \\
+Computationally verified & Exact finite-field identities, matrix
+identities, and the enumerations in their declared finite domains. \\
+Conditional & Interpretation of auxiliary algebraic classes as
+torsion of a particular geometric map; this requires the missing
+cellular identification. \\
+Open & The Whitehead torsion of the original geometric $C_{15}$
+gluing, its explicit cellular map, and fully audited integral
+coordinates. \\
+\hline
+\end{tabular}
+\end{center}
+
+\textbf{Editorial status: working synthesis, not a final theorem
+chapter and not released for submission.} The technical dossier
+remains authoritative for the detailed AH history. AH.854 is not
+homologated; AH.886 is homologated only in the strict crossing-census
+scope described above. The original $C_{15}$ identification and
+its Whitehead torsion remain open.

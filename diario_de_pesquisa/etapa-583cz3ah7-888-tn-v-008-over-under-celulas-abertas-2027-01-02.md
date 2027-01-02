@@ -33,3 +33,13 @@ A CI AH.888 run 2 (`53269226452`) está executando a reconstrução racional dos
 A primeira tentativa de reexecução (run 2, `53269226452`) imprimiu células numeradas de 0 a 221 e falhou apenas porque a expectativa havia sido definida incorretamente como 443. A função `event_cells` gera os intervalos entre raízes globais distintas; com 221 raízes interiores, o número correto de intervalos é **222**, não 443. A contagem 443 reportada por AH.886 corresponde a uma contabilidade de verificações de células adjacentes/eventos, não ao número de intervalos globais retornados por `event_cells`.
 
 O verificador AH.888 foi corrigido para 222 células e 222 observações por par (666 no total). A CI run 3 foi disparada. O run 2 não encontrou falha de cruzamento nem de ordem vertical; terminou na asserção de contagem de células. A nova CI precisa confirmar a execução integral com a expectativa corrigida.
+
+## Resultado revalidado — run 4 (02/01/2027)
+
+CI AH.888 run 4 (`53269302894`): **success**. O verificador executou sobre a partição corrigida:
+- 222 células abertas entre os 221 instantes algébricos globais;
+- 666 observações de cruzamento (um por par AB, AC e BC em cada célula);
+- ordem vertical estável em todas: A sobre B, A sobre C e B sobre C;
+- níveis (z_A=2,z_B=1,z_C=0), sem igualdade de alturas.
+
+A saída de cada célula reconstrói o ponto de interseção próprio por aritmética racional exata. Assim, a ordem over/under nos interiores das 222 células está revalidada com a interpolação PL corrigida. O teste não classifica diretamente os instantes algébricos; a conclusão nos instantes de evento depende da análise espacial/PL complementar e não homologa AH.854.

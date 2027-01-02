@@ -21,6 +21,14 @@ jobs:
           latexmk_use_xelatex: false
           latexmk_shell_escape: false
           args: -pdf -interaction=nonstopmode -halt-on-error -file-line-error
+      - name: Compile mathematical environment smoke test
+        uses: xu-cheng/latex-action@v3
+        with:
+          working_directory: latex/volume-I
+          root_file: tests/math-environments-smoke.tex
+          latexmk_use_xelatex: false
+          latexmk_shell_escape: false
+          args: -pdf -interaction=nonstopmode -halt-on-error -file-line-error
       - name: Install PDF inspection utilities
         run: |
           sudo apt-get update
@@ -42,6 +50,8 @@ jobs:
           path: |
             latex/volume-I/main.pdf
             latex/volume-I/main.log
+            latex/volume-I/tests/math-environments-smoke.pdf
+            latex/volume-I/tests/math-environments-smoke.log
             latex/volume-I/figures/alt-text.md
           if-no-files-found: error
           retention-days: 30

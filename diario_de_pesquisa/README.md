@@ -1572,3 +1572,5 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 
 
 - [Avanço 095 — integração provisória do Capítulo 5 em LaTeX e ledger global AH.854](etapa-095-integracao-capitulo05-ledger-global-ah854-2027-01-02.md) — Capítulo 5 incluído no mestre como conversão de trabalho; aguardando CI e auditoria visual integral. Ledger diagnóstico por raiz algébrica global criado para AH.854; não homologada.
+
+- [Auditoria visual dedicada — Capítulo 5 integrado ao mestre](auditoria-visual-volume-I-capitulo-05-integrado-2027-01-02.md) — PDF principal 34 páginas; objetos visuais legíveis, mas duas referências internas não resolvidas no artefato inspecionado; correção submetida e reinspeção pendente.

@@ -39,3 +39,9 @@ A auditoria do log detectou ainda uma frase de saída obsoleta que dizia “five
 A execução `53243850860` terminou **success** no verificador atualizado, incluindo a saída dinâmica corrigida. O log final confirma 108 tempos algébricos globais, 217 células abertas, AB=AC=BC=1 em todas as células, quatro pontos de evento deduplicados (AB=0, AC=2, BC=2) e preservação de um cruzamento nos dois intervalos adjacentes de cada evento. A linha final informa corretamente “Each of the 4 distinct vertex-mediated event points”.
 
 **AH.886 homologada no escopo estrito do censo de cruzamentos projetados deste movimento PL.** Permanecem explicitamente fora da conclusão a ordem over/under nos instantes de evento e a prova de isotopia ambiente. Esta homologação não resolve AH.854.
+
+## Revalidação com a fórmula de orientação corrigida — 02/01/2027
+
+A correção da função `polynomial_orientation` altera a partição algébrica; por isso, os valores anteriores 108/217/4 não são a referência atual. A nova CI AH.886 run 15 (`53268918706`) passou com 221 instantes globais, 443 células abertas, um cruzamento geométrico AB=AC=BC=1 em todas as células, e 11 pontos de evento deduplicados (AC=5, BC=6). Todos os 11 preservam um cruzamento do par correspondente nas células adjacentes.
+
+O verificador mantém as condições de censo em células abertas e de preservação adjacente; somente a expectativa de referência 4 foi corrigida para 11 (AC=5, BC=6), após o registro formal de correção. **AH.886 revalidada no escopo de cruzamentos projetados.** AH.854 continua sem homologação, pois o seu critério original de zero contatos e zero transições não é satisfeito pelo filme corrigido.

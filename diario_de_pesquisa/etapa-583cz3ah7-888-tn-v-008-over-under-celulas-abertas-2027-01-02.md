@@ -21,3 +21,9 @@ Workflow: `.github/workflows/tn-v-008-generic-cell-over-under.yml`.
 CI `53230244035`: **success**. Em cada uma das 109 células abertas, o verificador reconstruiu exatamente um ponto de cruzamento próprio para cada par de fios, totalizando 327 observações de cruzamento. A ordem vertical foi constante em todas as observações: A sobre B, A sobre C e B sobre C, compatível com os níveis fixos z_A=2, z_B=1 e z_C=0. Os cálculos das interseções foram feitos com aritmética racional exata.
 
 **Limite:** a certificação cobre os interiores das células abertas. Não classifica diretamente os instantes algébricos de evento, não prova a auditoria completa AH.854 e não substitui a análise de isotopia ambiente já registrada em AH.881/AH.885.
+
+## Reexecução após correção do polinômio de orientação — 02/01/2027
+
+A partição anterior em 109 células dependia da fórmula de orientação incorreta identificada na auditoria AH.854. O verificador AH.888 foi atualizado para usar a função corrigida e agora espera **443 células abertas**, correspondentes aos 221 instantes algébricos globais da partição corrigida. A expectativa de 443 observações por par foi ajustada; os níveis espaciais permanecem (z_A=2,z_B=1,z_C=0).
+
+A CI AH.888 run 2 (`53269226452`) está executando a reconstrução racional dos cruzamentos e a checagem da ordem over/under nas 443 células. A aprovação anterior de 109 células é histórica e não é usada como evidência da partição corrigida. O resultado atual será registrado somente após a CI concluir.

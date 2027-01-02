@@ -79,3 +79,24 @@ A CI original AH.854 foi reexecutada no run `53268655020` e **falhou nas asserç
 A falha ocorre na asserção original `endpoint_contacts==0 and degeneracies==0 and transitions==0`. Ela foi preservada. Esses números mostram que o filme interpolado, sob a fórmula corrigida, ainda contém eventos que exigem classificação; não autorizam homologação. O censo AH.886 está sendo reexecutado com a mesma função corrigida e sua antiga homologação fica suspensa até a nova CI e auditoria do log.
 
 O verificador independente de consistência foi incluído no workflow diagnóstico, que agora também observa alterações no arquivo-fonte de polinômios. A reexecução após a correção está em curso no run `53268714704`; deve confirmar 1.576/1.576 polinômios iguais à expansão direta antes de usar os novos isoladores.
+
+## 7. Correspondência corrigida e atualização do censo AH.886
+
+A reexecução do ledger global com a fórmula corrigida (AH.854 diagnostic run 13, `53268714704`) produziu:
+- 432 registros locais de evento par-de-segmentos;
+- 221 instantes algébricos globais;
+- 22 incidências interiores de extremo em segmento oposto;
+- 2 incidências adicionais no limite inicial (t=0);
+- 22 mudanças do indicador por par de segmentos.
+
+As 22 incidências interiores agrupam-se em **11 pontos geométricos distintos**, cada qual com duas incidências segmentares adjacentes e duas mudanças de estado opostas. O censo AH.886 corrigido (run `53268655023`) confirmou as mesmas 11 classes, distribuídas AC=5 e BC=6; a asserção antiga que exigia 4 falhou. O censo também passou pela verificação de que cada par de fios tem um cruzamento geométrico em cada célula aberta e de que os eventos preservam esse cruzamento nas células adjacentes; a falha foi somente no valor de referência obsoleto 4.
+
+Os dois registros adicionais em (t=0) correspondem a **um único ponto geométrico de fronteira**, no par A–C, compartilhado pelos segmentos A[2]/A[3] e C[5], com coordenadas ((-7205/346,1538/173)). Assim, a correspondência corrigida atual é:
+- **12 pontos geométricos distintos de contato**: 11 interiores + 1 no limite (t=0);
+- **22 incidências interiores** (duas por ponto interior);
+- **22 transições locais** (duas por ponto interior);
+- **2 incidências de fronteira** que formam o único ponto em (t=0), sem transição entre células interiores.
+
+Isto substitui as contagens antigas 12 registros/16 transições, que eram produzidas pela fórmula incorreta. A tabela completa de raízes, pares de segmentos, rótulos de incidência e coordenadas está no relatório `auditoria-correspondencia-12-contatos-16-transicoes-AH854-2027-01-02.md` (versão atualizada).
+
+A asserção AH.886 `sum(contact_pairs.values())==4` e a distribuição AC=2, BC=2 são valores de referência derivados do cálculo anterior. **Correção autorizada por este registro:** atualizar os valores esperados para total 11, AC=5, BC=6, mantendo intactas as condições sobre contagem em células abertas, incidência finita e preservação nos intervalos adjacentes. A AH.854 original continua falhando na condição de zero contatos/zero transições; essa condição não será relaxada nesta etapa.

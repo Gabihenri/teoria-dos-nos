@@ -400,8 +400,15 @@ def main():
           f"polynomials={report['orientation_polynomials']} "
           f"root_free={report['root_free']} benign={report['benign_alignments']} "
           f"events={len(report['all_events'])} failures={len(report['failures'])} "
-          f"failures_by_type={report['failure_counts']} "
-          f"first_failure={report['first_failure']}")
+          f"failures_by_type={report['failure_counts']}")
+    import json
+    from collections import Counter
+    all_categories=Counter(e.get("classification","unclassified") for e in report["all_events"])
+    benign_categories=Counter(e.get("classification","unclassified") for e in report["all_events"] if e.get("benign"))
+    print("DIRECTED all_event_categories:",dict(sorted(all_categories.items())))
+    print("DIRECTED benign_event_categories:",dict(sorted(benign_categories.items())))
+    print("DIRECTED first_rejecting_event_json:",json.dumps(report["first_failure"],sort_keys=True,default=str))
+    print("DIRECTED rejecting_events_json:",json.dumps(report["failures"],sort_keys=True,default=str))
 
 
 if __name__=="__main__":

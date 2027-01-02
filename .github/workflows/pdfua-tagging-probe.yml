@@ -1,0 +1,55 @@
+name: Probe LaTeX PDF/UA tagging feasibility
+on:
+  push:
+    branches: [main]
+    paths:
+      - "latex/volume-I/tests/pdfua-tagging-*.tex"
+      - ".github/workflows/pdfua-tagging-probe.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Compile English tagged-PDF probe
+        uses: xu-cheng/latex-action@v3
+        with:
+          root_file: latex/volume-I/tests/pdfua-tagging-en.tex
+          work_in_root_file_dir: true
+          latexmk_use_xelatex: false
+          latexmk_shell_escape: false
+          args: -pdf -interaction=nonstopmode -halt-on-error -file-line-error
+      - name: Compile Portuguese tagged-PDF probe
+        uses: xu-cheng/latex-action@v3
+        with:
+          root_file: latex/volume-I/tests/pdfua-tagging-pt.tex
+          work_in_root_file_dir: true
+          latexmk_use_xelatex: false
+          latexmk_shell_escape: false
+          args: -pdf -interaction=nonstopmode -halt-on-error -file-line-error
+      - name: Inspect tagging metadata and structure indicators
+        shell: bash
+        run: |
+          set -euo pipefail
+          for f in latex/volume-I/tests/pdfua-tagging-en.pdf latex/volume-I/tests/pdfua-tagging-pt.pdf; do
+            test -s "$f"
+            echo "===== $f ====="
+            pdfinfo "$f"
+            pdftotext -layout "$f" -
+            qpdf --check "$f"
+          done
+          pdfinfo latex/volume-I/tests/pdfua-tagging-en.pdf | grep -E '^Tagged:[[:space:]]+yes$'
+          pdfinfo latex/volume-I/tests/pdfua-tagging-pt.pdf | grep -E '^Tagged:[[:space:]]+yes$'
+      - name: Upload isolated probe PDFs and logs
+        uses: actions/upload-artifact@v4
+        with:
+          name: pdfua-tagging-feasibility-probe
+          path: |
+            latex/volume-I/tests/pdfua-tagging-en.pdf
+            latex/volume-I/tests/pdfua-tagging-en.log
+            latex/volume-I/tests/pdfua-tagging-pt.pdf
+            latex/volume-I/tests/pdfua-tagging-pt.log
+          if-no-files-found: error
+          retention-days: 30

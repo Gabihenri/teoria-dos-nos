@@ -4,14 +4,14 @@
 \section{Aim and conventions}
 The cyclic group $C_{21}$ provides a second specific comparison between arithmetic multiplier orbits and Whitehead torsion. The chain construction follows the Davis--Kirk conventions fixed in AH.7.405 and AH.7.410. We distinguish the residual group-ring unit, its class in $\operatorname{Wh}(C_{21})$, and the torsion of the constructed cellular representative. Their identification depends on the documented chain construction and conventions.
 
-\section{Admissible multipliers}
+\section{Admissible multipliers}\index{lens space!degree-one multiplier}
 For degree $+1$ self-maps of $L(21,1)$, the multipliers satisfy
 \[
 a^2\equiv1\pmod{21}.
 \]
 The solutions are $1,8,13,20$, with inversion orbits $\{1,20\}$ and $\{8,13\}$. This is an arithmetic classification of admissible multipliers, not a classification of all homeomorphisms or self-equivalences.
 
-\section{The residual unit for $a=8$}
+\section{The residual unit for $a=8$}\index{group ring!integral residual unit}
 In $R=\mathbb Z[t]/(t^{21}-1)$, put
 \[
 N=1+t+\cdots+t^{20},\qquad F_1=F_2=1+t+\cdots+t^7.
@@ -38,7 +38,7 @@ F_3G\equiv1\pmod{t^{21}-1}.
 \]
 Thus $F_3$ is a unit of $\mathbb Z[C_{21}]$, not merely a unit after cyclotomic extension.
 
-\section{Torsion and order}
+\section{Torsion and order}\index{Whitehead torsion!infinite-order class}
 Under the cited chain conventions, AH.7.450-C21 identifies the torsion of the representative $a=8$ as
 \[
 \tau_8=[F_3]^{-1}\in\operatorname{Wh}(C_{21}).
@@ -48,7 +48,7 @@ The augmentation is $1$, and $F_3\ne\pm t^j$ because its expansion has several n
 \tau_1=\tau_{20}=0,\qquad \tau_8=\tau_{13}=[F_3]^{-1}\ne0.
 \]
 
-\section{A restricted comparison with C15}
+\section{A restricted comparison with C15}\index{cyclic group!C15--C21 comparison}
 \begin{center}
 \begin{tabularx}{\textwidth}{>{\raggedright\arraybackslash}p{0.24\textwidth}X X}
 \hline
@@ -65,7 +65,7 @@ Original geometric gluing identified & Open & Not addressed by this calculation\
 \end{center}
 For these two specific cellular representatives and under the documented conventions, the nontrivial residual class distinguishes the nonidentity multiplier orbit from the identity orbit. This is an observation about $C_{15}$ and $C_{21}$, not a theorem for every composite cyclic group.
 
-\section{Epistemic status}
+\section{Epistemic status}\index{multiplier!inversion symmetry}
 \begin{description}
 \item[Established in the records.] The multiplier congruence solutions; chain identities; construction of the integral unit $F_3$; identification of the representative torsion with $[F_3]^{-1}$ under the cited conventions; and infinite order via Higman.
 \item[Computationally checked.] Exact cyclic multiplication $F_3G=1$, determinant of the circulant matrix equal to $1$, and augmentation, using \texttt{ah7450\_c21\_torsion\_unit.py}. The original record states that no remote CI was run at that stage; no nonexistent CI approval is claimed.
@@ -73,7 +73,7 @@ For these two specific cellular representatives and under the documented convent
 \item[Open.] A global integral basis and coordinates of $\tau_8$ in $\operatorname{Wh}(C_{21})$; classification of all homeomorphisms of $L(21,1)$; and generalization to other $n$.
 \end{description}
 
-\textbf{C15 caveat.} This chapter does not identify the original geometric C15 gluing with the auxiliary algebraic models, does not compute the torsion of that original gluing, and does not claim that the C15 topological question is resolved.
+\textbf{C15 caveat.}\index{C15 gluing!unresolved geometric identification} This chapter does not identify the original geometric C15 gluing with the auxiliary algebraic models, does not compute the torsion of that original gluing, and does not claim that the C15 topological question is resolved.
 
 \textbf{Editorial status: working synthesis; not approved for submission.}
 

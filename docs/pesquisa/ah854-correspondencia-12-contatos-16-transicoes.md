@@ -149,3 +149,9 @@ Os 22 pares de transições são exatamente as duas incidências adjacentes list
 Em cada evento interior, um vértice de uma das poligonais incide em um segmento da outra; os dois pares de segmentos adjacentes trocam os estados `true/false` e `false/true`. O censo corrigido verifica que o cruzamento geométrico por par de fios é preservado nas células abertas imediatamente adjacentes. Isso demonstra a transferência do cruzamento na **projeção PL** para esses eventos.
 
 Não demonstra, por si só, que a altura over/under permaneça coerente no evento, nem que não exista colisão espacial tridimensional, nem que o filme se estenda a uma isotopia ambiente. A conclusão topológica permanece condicional a essas verificações.
+
+## 10. Revalidação AH.886 — run 15 (02/01/2027)
+
+A CI AH.886 run 15 (`53268918706`) passou no commit `469710622ef5bd318db080af9a23786c0a7283d4`. Resultado: 221 instantes algébricos globais, 443 células abertas verificadas, AB=AC=BC=1 em todas as células, 11 pontos de evento deduplicados (AC=5, BC=6), e preservação de um cruzamento nas células adjacentes de cada ponto. **AH.886 revalidada no escopo estrito de preservação da contagem de cruzamentos projetados.** Não certifica over/under nem isotopia ambiente.
+
+A AH.854 permanece **NÃO HOMOLOGADA**: sua asserção original de zero contatos/zero transições continua falhando. O relatório completo dos 12 pontos e 22 transições foi atualizado com a fórmula corrigida. A conclusão topológica global do filme continua condicional.

@@ -30,13 +30,17 @@
 \theoremstyle{remark}
 \newtheorem{remark}[theorem]{Remark}
 \newtheorem{observation}[theorem]{Observation}
-% Portuguese environment names share a single chapter-level counter.
+% Portuguese environments: separate chapter-level sequence for the
+% complementary Portuguese edition, with the same semantic styles.
+\theoremstyle{plain}
 \newtheorem{teorema}{Teorema}[chapter]
 \newtheorem{lema}[teorema]{Lema}
 \newtheorem{proposicao}[teorema]{Proposição}
 \newtheorem{corolario}[teorema]{Corolário}
+\theoremstyle{definition}
 \newtheorem{definicao}[teorema]{Definição}
 \newtheorem{exemplo}[teorema]{Exemplo}
+\theoremstyle{remark}
 \newtheorem{observacao}[teorema]{Observação}
 \newenvironment{demonstracao}[1][Demonstração]{\begin{proof}[#1]}{\end{proof}}
 \usepackage{graphicx}

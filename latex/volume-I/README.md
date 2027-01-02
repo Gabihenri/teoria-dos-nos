@@ -61,3 +61,8 @@ The workflow uses `root_file: latex/volume-I/main.tex` together with latexmk's `
 The current GitHub Actions workflow must be tested from the repository root using the exact root path \`latex/volume-I/main.tex\` and latexmk's \`-cd\` option. This README update intentionally triggers the path-filtered proof workflow. Acceptance is not inferred from the push: inspect the resulting Actions run, require a nonempty PDF, a generated \`.bbl\` and \`.ind\`, embedded fonts, and then visually inspect the PDF artifact. If no run appears, record the workflow-dispatch limitation rather than claiming a successful build.
 
 The chapter sample remains an authoring proof only. The proof-build must not be used to imply mathematical approval, linguistic finality, publisher compliance, or submission readiness.
+
+
+## CI path strategy correction — 2027-01-01
+
+The proof workflow now uses the documented \`work_in_root_file_dir: true\` input of \`xu-cheng/latex-action@v3\`, with the root file path specified from the checkout root as \`latex/volume-I/main.tex\`. This avoids relying on a manually injected \`-cd\` flag and asks the action to change to the root file's directory before invoking latexmk. This is the intended action-level directory mechanism; the workflow run and PDF artifact still require independent confirmation.

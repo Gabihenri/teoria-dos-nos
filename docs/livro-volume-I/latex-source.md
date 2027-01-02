@@ -81,3 +81,10 @@ A CI 53226457543 compilou o documento mestre, mas falhou no smoke test porque wo
 A execução 36 terminou com sucesso após a correção do caminho do smoke test. O artefato 18436806711 contém main.pdf (16 páginas) e math-environments-smoke.pdf (2 páginas), além dos logs e do manifesto de alt text. O gate passou para PDF principal não vazio, fontes incorporadas, .bbl, .ind e smoke test não vazio. A inspeção visual da prova principal confirma a tabela, as equações alinhadas, o sumário, a bibliografia e o índice. O smoke test foi extraído em separado e inspecionado: ambientes teoremáticos ingleses e portugueses, estilos plain/definition/remark e frações empilhadas/align renderizam corretamente. Os dois PDFs continuam com Tagged: no; PDF/UA e marcação semântica ainda pendentes.
 
 O artefato é prova técnica do capítulo 4, não uma edição completa nem revisão científica. Capítulos 1–3 e 5–34 aguardam conversão; 35–43 ainda não existem. O capítulo 4 segue tradução inglesa de trabalho. A submissão não ocorreu. Ver também [Etapa editorial 022](../../diario_de_pesquisa/etapa-editorial-livro-volume-I-022-primeiro-pdf-prova-e-auditoria-workflows-2027-01-02.md).
+
+
+### Revalidação do pipeline — CI 53226831835 (02/01/2027)
+
+A execução 53226831835 terminou com sucesso no commit 043d0f9c51b207220ffeedbdd2b5f2f9d3b262ea. O artefato [volume-I-latex-proof](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/53226831835/artifacts/18436452878) contém o PDF principal de 16 páginas, o smoke test PT/EN de 2 páginas, logs e manifesto de alt text. A CI confirmou fontes incorporadas, bibliografia .bbl, índice .ind e ambos os PDFs não vazios. O smoke test compilou os ambientes theorem, lemma, definition, proposition, corollary, example, observation, remark, proof e os equivalentes em português.
+
+O PDF principal tem 468 × 684 pt (6.5 × 9.5 in). Ambos os PDFs ainda são não marcados (Tagged: no); alt text permanece em manifesto/log e não como estrutura semântica PDF/UA. A validação técnica não equivale a revisão matemática, linguística ou liberação editorial. Capítulo 4 segue tradução inglesa de trabalho; o Volume I integral não está completo e não foi submetido.

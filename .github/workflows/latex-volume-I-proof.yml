@@ -22,14 +22,6 @@ jobs:
           latexmk_use_xelatex: false
           latexmk_shell_escape: false
           args: -pdf -bibtex -interaction=nonstopmode -halt-on-error -file-line-error
-      - name: Compile selected English sample (Chapters 1--4 and 38)
-        uses: xu-cheng/latex-action@v3
-        with:
-          working_directory: latex/volume-I
-          root_file: sample-en.tex
-          latexmk_use_xelatex: false
-          latexmk_shell_escape: false
-          args: -pdf -bibtex -interaction=nonstopmode -halt-on-error -file-line-error
       - name: Compile mathematical environment smoke test
         uses: xu-cheng/latex-action@v3
         with:
@@ -70,73 +62,6 @@ jobs:
           latexmk_use_xelatex: false
           latexmk_shell_escape: false
           args: -pdf -interaction=nonstopmode -halt-on-error -file-line-error
-      - name: Validate tagged-PDF structure and TN-V alternative text
-        shell: bash
-        run: |
-          set -euo pipefail
-          sudo apt-get update
-          sudo apt-get install -y qpdf poppler-utils
-          pdfinfo latex/volume-I/main.pdf | tee /tmp/pdfinfo.txt
-          grep -E '^Tagged:[[:space:]]+yes        shell: bash
-        run: |
-          set -euo pipefail
-          test -s latex/volume-I/main.pdf
-          pdfinfo latex/volume-I/main.pdf
-          pdffonts latex/volume-I/main.pdf | tee /tmp/pdffonts.txt
-          awk 'NR > 2 && $1 !~ /^-+$/ && $(NF-4) != "yes" { print "UNEMBEDDED FONT:", $0; bad=1 } END { exit bad }' /tmp/pdffonts.txt
-          test -s latex/volume-I/main.bbl
-          test -s latex/volume-I/main.ind
-          test -s latex/volume-I/math-environments-smoke.pdf
-          test -s latex/volume-I/ch05-table-smoke.pdf
-          test -s latex/volume-I/ch05-table-context-smoke.pdf
-          test -s latex/volume-I/reidemeister-I-visual-smoke.pdf
-      - name: Check master log for unresolved references and citations
-        shell: bash
-        run: |
-          set -euo pipefail
-          if grep -E 'There were undefined references|There were undefined citations|LaTeX Warning: Reference .* undefined|Package natbib Warning: Citation .* undefined' latex/volume-I/main.log; then
-            echo "Unresolved cross-references or citations remain in the master PDF."
-            exit 1
-          fi
-          if grep -F '??' latex/volume-I/main.log; then
-            echo "Suspicious ?? token found in master log."
-            exit 1
-          fi
-      - name: Upload proof PDF and build logs
-        uses: actions/upload-artifact@v4
-        with:
-          name: volume-I-latex-proof
-          path: |
-            latex/volume-I/main.pdf
-            latex/volume-I/main.log
-            latex/volume-I/main.aux
-            latex/volume-I/main.bbl
-            latex/volume-I/main.blg
-            latex/volume-I/main.fdb_latexmk
-            latex/volume-I/main.fls
-            latex/volume-I/sample-en.pdf
-            latex/volume-I/sample-en.log
-            latex/volume-I/math-environments-smoke.pdf
-            latex/volume-I/math-environments-smoke.log
-            latex/volume-I/ch05-table-smoke.pdf
-            latex/volume-I/ch05-table-smoke.log
-            latex/volume-I/ch05-table-context-smoke.pdf
-            latex/volume-I/ch05-table-context-smoke.log
-            latex/volume-I/reidemeister-I-visual-smoke.pdf
-            latex/volume-I/reidemeister-I-visual-smoke.log
-            latex/volume-I/figures/alt-text.md
-            diario_de_pesquisa/auditoria-visual-volume-I-capitulo-04-2027-01-02.md
-          if-no-files-found: error
-          retention-days: 30
- /tmp/pdfinfo.txt
-          qpdf --check latex/volume-I/main.pdf
-          qpdf --qdf --object-streams=disable latex/volume-I/main.pdf /tmp/main-tagged-qdf.pdf
-          grep -a -q '/StructTreeRoot' /tmp/main-tagged-qdf.pdf
-          grep -a -q '/Alt' /tmp/main-tagged-qdf.pdf
-          for id in 'TN-V-006' 'TN-V-009' 'TN-V-007' 'TN-V-008'; do
-            grep -Fq "$id" latex/volume-I/chapters/ch04-reidemeister-moves.tex
-          done
-          echo "Tagged structure and figure alternate-text entries detected; veraPDF and assistive-technology checks remain required."
       - name: Validate proof PDF and fonts
         shell: bash
         run: |

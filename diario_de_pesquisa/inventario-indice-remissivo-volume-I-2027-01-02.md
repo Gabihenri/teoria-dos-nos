@@ -198,3 +198,28 @@ A leitura das seis fontes LaTeX reais resultou em **36 macros `\\index{...}`**. 
 
 - Build 250 (run `53263001653`, commit `e7812c41`) está em execução, ainda na etapa de compilação LaTeX; não há artefato PDF disponível. Esse commit já contém as macros dos capítulos 11–16. Portanto, ainda não é possível certificar a paginação dessas novas entradas nem medir eventuais alterações nos overfulls.
 - Pages 5145 foi cancelado por concorrência. Pages 5146 (run `53263041211`, commit `3f4c3dda`) está pendente e corresponde ao inventário público mais recente.
+
+## Curadoria efetiva dos capítulos 17–22 (02/01/2027)
+
+A leitura das fontes LaTeX dos capítulos 17–22 resultou em **37 macros `\\index{...}`**. Foram indexados conceitos introduzidos ou usados como pivôs de argumentos, classificações e cálculos; não foram indexadas repetições de contexto.
+
+| Capítulo | Entradas inseridas | Local no fonte LaTeX |
+|---:|---|---|
+| 17 | `orbifold Euler characteristic`; `slope`; `orbifold!base`; `Seifert geometry!spherical`; `Seifert geometry!Euclidean`; `Seifert geometry!hyperbolic`; `Seifert manifold!rational Euler number`; `geometrization theorem` | `ch17-trefoil-surgery-geometries.tex`, linhas 10, 13, 32, 32, 32, 33, 35 e 45; classificação do orbifold base e geometria do preenchimento. |
+| 18 | `Dehn filling`; `slope!distance`; `lens space!trefoil surgery`; `Dehn surgery!fundamental group`; `homology!first homology` | `ch18-exceptional-trefoil-fillings.tex`, linhas 5, 7, 9, 19 e 27; critério de inclinação excepcional, grupo e homologia. |
+| 19 | `lens space`; `universal cover`; `lens space!Reidemeister classification`; `Heegaard splitting`; `modular orbit`; `Reidemeister torsion` | `ch19-lens-space-classification.tex`, linhas 5, 7, 11, 15, 17 e 22; classificação orientada/não orientada e separação de exemplos. |
+| 20 | `CW complex!lens-space structure`; `local coefficient system`; `acyclic chain complex`; `Reidemeister torsion!lens space`; `Reidemeister torsion!indeterminacy`; `cyclotomic integer` | `ch20-reidemeister-torsion-lens-spaces.tex`, linhas 5, 9, 11, 13, 15 e 19; complexo celular, representação, aciclicidade e fórmula de torção. |
+| 21 | `homotopy equivalence`; `simple homotopy!elementary expansion`; `simple-homotopy equivalence`; `Whitehead torsion`; `Whitehead criterion`; `lens space!simple-homotopy classification` | `ch21-simple-homotopy-whitehead-torsion.tex`, linhas 5, 7, 7, 9, 11 e 15; distinções de equivalência e critério de Whitehead. |
+| 22 | `group ring!augmentation`; `Whitehead group`; `Whitehead group!rank formula`; `Bass unit`; `mapping cylinder!relative chain complex`; `Whitehead criterion` | `ch22-whitehead-group-c7.tex`, linhas 6, 6, 10, 14, 23 e 25; anel de grupo, posto, unidades de Bass e obstrução de torção. |
+
+**Contagem acumulada:** 121 macros nos capítulos 1–22: 12 preexistentes nos capítulos 1–4, 36 inseridas nos capítulos 5–10, 36 nos capítulos 11–16 e 37 nos capítulos 17–22. A contagem é de comandos na fonte, não de linhas distintas no índice final: entradas repetidas são consolidadas pelo MakeIndex.
+
+### Hierarquia e limites
+
+- Foram usadas subentradas onde há relação taxonômica/temática clara: geometrias de Seifert, preenchimentos, classificação de lens spaces, torção de Reidemeister e grupo de Whitehead.
+- Não foram acrescentadas remissivas `see` novas: os capítulos não introduzem sinônimos independentes que justifiquem remissão adicional sem duplicação.
+- O capítulo 17 distingue geometria do orbifold base e geometria tridimensional do espaço total.
+- Os capítulos 21–22 se referem ao exemplo de lens spaces com grupo cíclico (C_7), não à colagem geométrica C15.
+- A torção de Whitehead de uma equivalência celular específica entre (L(7,1)) e (L(7,2)) continua sem coordenadas explícitas. O cálculo de `Wh(C_7)` não resolve esse problema.
+- A identificação da colagem C15 e `Wh(C15)` permanecem em aberto.
+- O build 250 ainda não terminou; a paginação e a renderização das novas entradas 11–22 não estão validadas por PDF nesta rodada.

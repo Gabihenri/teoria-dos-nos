@@ -146,3 +146,21 @@ Próximos passos:
 ## Verificação da publicação Pages 5253 — 02/01/2027
 
 Pages 5253 (run `53266772400`) concluiu com sucesso no commit `a197b3965e289edd070ec84015af934cba0c2168`; artefato `18452507852`. O artefato foi extraído e inspecionado. As páginas `livro-volume-I/index.html`, `proposal-en/index.html`, `submission-checklist/index.html` e `submission-and-sample-audit/index.html` existem. O HTML contém 43 fontes de capítulo, 250 macros, build 304, decisão **NÃO SUBMETER**, e indicação explícita de PDF/UA pendente. As notas antigas sobre a integração do capítulo 5 aparecem identificadas como snapshots históricos superados pelo build 304. A URL pública foi tentada por acesso HTTP direto, mas continua inacessível pela ferramenta; portanto, a verificação é do artefato Pages gerado, não uma confirmação de resposta HTTP do site publicado.
+
+
+## Nova rodada tipográfica — auditoria dos avisos hyperref (02/01/2027)
+
+O log do build 304 contém 15 avisos `Package hyperref Warning: Token not allowed in a PDF string`. A leitura por capítulo/linha identificou seis pontos de origem:
+
+| Arquivo | Linha no fonte | Padrão do aviso | Ação aplicada |
+|---|---:|---|---|
+| `ch06-invariant-limits.tex` | 12 | dois avisos de math shift no título da seção com (P(-3,5,7)) | título da seção protegido com `\\texorpdfstring`; a macro de índice foi preservada |
+| `ch24-real-cyclotomic-subfield-c7.tex` | 1 | um aviso de subscript no título do capítulo | **não alterado nesta rodada**: já contém `\\texorpdfstring`; requer investigação isolada para não mascarar a causa |
+| `ch25-cyclotomic-unit-independence-c7.tex` | 72 | três avisos: math shift/subscript/math shift | título da seção protegido com string simples “Wh(C7)” |
+| `ch30-integral-c15-gluing-synthesis.tex` | 1 | três avisos: math shift/subscript/math shift | título do capítulo protegido com string simples “C15” |
+| `ch31-arithmetic-multiplier-orbits-odd-orders.tex` | 4 | três avisos: math shift/subscript/math shift | título da seção protegido com string simples “C15” |
+| `ch36-integral-unit-lattices.tex` | 180 | três avisos: math shift/subscript/math shift | título da seção protegido com string simples “C7”; índice preservado |
+
+Commits aplicados: `2829863d` (cap. 6), `015f8a34` (cap. 25), `31b68033` (cap. 30), `f38f3b1a` (cap. 31) e `7f9a270e` (cap. 36). Nenhuma fórmula, hipótese, prova ou valor matemático foi alterado; apenas as strings usadas nos favoritos PDF. O capítulo 24 foi deliberadamente deixado intacto até diagnóstico da origem do aviso.
+
+Builds LaTeX 306–309 foram disparados automaticamente pelos commits; alguns ficaram concorrentes/em fila. Não declarar redução dos avisos até inspecionar um build concluído que contenha o conjunto completo de alterações. A contagem de 15 é a linha de base do build 304. Os avisos de fonte (cinco no resumo de auditoria) permanecem uma frente separada e não devem ser “corrigidos” trocando a fonte sem teste de símbolos e composição.

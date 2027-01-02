@@ -28,3 +28,15 @@ e L(7,2)) no modelo algébrico implementado e (L(7,2)) versus (L(7,4)). Não pro
 ## 6. Decisão
 
 O capítulo tem estrutura matemática promissora, mas não deve ser homologado ainda. Manter como cálculo celular em convenção explícita, registrar saída integral do self-test e demonstrar a comparação das famílias sob as ambiguidades corretas. A referência de Massuyeau e as notas de Porti precisam de dados bibliográficos/localizadores verificáveis. Não afirmar que o script prova classificação ou distinção topológica sem a ponte teórica correspondente.
+
+## 7. Rechecagem algébrica independente
+
+Foi reproduzida a redução exata em \(\mathbb Z[x]/(\Phi_7(x))\), enumerando os caracteres \(n=1,\ldots,6\) e normalizando por \(\pm x^k\). Resultado:
+- espectros de (q=1) e (q=2): diferentes;
+- espectros de (q=2) e (q=4): iguais.
+
+Isso confirma os dois asserts centrais do self-test para (p=7). A checagem é algébrica e finita, não uma validação da classificação topológica geral nem da convenção de torção para toda fonte.
+
+## 8. Estado atualizado
+
+A conversão LaTeX de trabalho foi criada em `latex/volume-I/chapters/ch20-reidemeister-torsion-lens-spaces.tex` e integrada ao mestre. A convenção de torção continua explicitamente qualificada; não há homologação final até confronto bibliográfico e compilação/inspeção visual.

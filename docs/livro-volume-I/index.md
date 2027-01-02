@@ -305,3 +305,8 @@ A tabela reorganizada foi inspecionada no PDF contextual da execução `53243781
 4. Verificar a página pública servida após a CI Pages; o sucesso do push/CI não substitui a inspeção direta.
 
 **Limites vigentes:** C15 e \(\mathrm{Wh}(C15)\) em aberto; AH.854 não homologada; Capítulo 5 sem liberação integral; Volume I não submetido.
+
+
+### Capítulo 5 — integração de trabalho no mestre (Avanço 095)
+
+A conversão inglesa de trabalho `latex/volume-I/chapters/ch05-unknot-hopf-link.tex` foi criada e incluída em `main.tex`, após os capítulos 1–4. O capítulo incorpora as duas tabelas em `ch05-table-unknot-hopf-unlink.tex`. As convenções de Jones e Alexander foram cotejadas com o texto-fonte técnico; a normalização está explicitada no início do capítulo e as entradas da tabela seguem essa convenção. **A integração ainda é provisória:** aguarda CI do mestre e auditoria visual dedicada de todas as páginas/objetos do capítulo completo. Não constitui liberação integral do capítulo.

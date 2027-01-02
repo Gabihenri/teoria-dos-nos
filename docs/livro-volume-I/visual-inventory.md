@@ -474,3 +474,63 @@ PDF `main.pdf`, artefato `18468365116`, 219 páginas. Inspeção por folhas de c
 | 29 — índice das Bass units em Wh(C7) | 139–143 | **APROVADO** | Fórmulas, blocos de coordenadas e ressalvas finais legíveis; sem sobreposição ou corte. |
 
 **Conclusão visual:** nenhum defeito equivalente ao do capítulo 11 foi encontrado nos capítulos 17–29 do build 333. Não foi necessário classificar nenhum elemento como CORRIGIR ou SUBSTITUIR. As classificações são visuais e não constituem validação dos argumentos matemáticos.
+
+
+## 21. Auditoria visual dedicada — capítulos 1–3 e 5 (PDF build 333)
+
+Fonte: artefato `18468365116`, `main.pdf` com 219 páginas. Inspeção de folhas de contato e leitura ampliada das páginas físicas 20–31 e 42–46. Foram verificados títulos, displays, equações numeradas, caixas, tabelas, legendas PT/EN, referências cruzadas e texto alternativo disponível.
+
+| Capítulo / elemento | Página física | Classificação | Resultado |
+|---|---:|---|---|
+| 1 — hierarquia de seções, listas de método e displays | 20–22 | **APROVADO** | Texto e equações separados, listas alinhadas, sem corte, colisão ou prosa capturada por display. Não há tabela, figura ou caixa gráfica independente. |
+| 2 — dados exatos e matrizes da projeção | 23–26 | **APROVADO** | Matrizes e equações centralizadas e legíveis; texto explicativo não invade os displays. Não há figura/tabela/caixa independente. |
+| 3 — enunciado, demonstração e corolários | 27–31 | **APROVADO** | Hierarquia de títulos e blocos de teorema/corolário legíveis; provas e equações separadas. |
+| 3 — tabela “Comparison of the smooth and PL routes” | 29 | **APROVADO** | Três colunas e cinco aspectos; legenda PT/EN; regras horizontais completas; sem cortes ou colisões. |
+| 5 — displays de unknot e Hopf link | 42–44 | **APROVADO** | Equações e expressões polinomiais separadas do texto; sem concatenação ou clipping. |
+| 5 — tabela estrutural | 45 | **APROVADO** | Três linhas e três colunas; legenda PT/EN; largura equilibrada e sem colisão. |
+| 5 — tabela de invariantes polinomiais | 45 | **APROVADO** | A célula do unlink quebra em várias linhas, mas permanece dentro da coluna e legível; sem sobreposição ou invasão de margem. Legenda PT/EN. |
+| 5 — status epistemológico e rastreabilidade | 46 | **APROVADO** | Parágrafos e lista numerada separados, sem corte ou quebra anômala. |
+
+Não foram encontrados defeitos tipográficos que exigissem CORRIGIR ou SUBSTITUIR. A aprovação é visual, não uma validação independente das fórmulas ou convenções matemáticas.
+
+### Texto alternativo e legendas
+
+- Capítulo 3: tabela com legenda PT/EN e descrição alternativa bilíngue registrada nesta auditoria. A macro `\alttext` atualmente emite apenas uma descrição; a inclusão das duas línguas em metadados semânticos depende da futura implementação de acessibilidade.
+- Capítulo 5: ambas as tabelas têm legendas PT/EN e descrições alternativas no fonte; registro atualizado para APROVADO visualmente.
+- Capítulos 1 e 2: não há figuras, tabelas ou caixas gráficas autônomas nas páginas auditadas. As equações são conteúdo matemático, não objetos gráficos separados.
+- PDF/UA e marcação semântica permanecem pendentes; textos alternativos editoriais não equivalem a tags de acessibilidade.
+
+## 22. Estado consolidado da auditoria visual — capítulos 1–43
+
+| Capítulos | PDF / páginas físicas | Estado visual consolidado | Pendência |
+|---|---|---|---|
+| 1–3 | build 333, pp. 20–31 | **APROVADO** | Extensão bilíngue semântica do alt text da tabela do cap. 3; PDF/UA. |
+| 4 | builds 320–331, pp. 32–40 | **APROVADO visualmente nos elementos dedicados auditados** | Reconciliar estados históricos de TN-V-006/009 e caixa de proposição; não confundir inspeção visual com certificação topológica. |
+| 5 | build 333, pp. 42–46 | **APROVADO** | Revisão matemática independente e revisão final da tradução. |
+| 6–10 | build 331, pp. 47–65 | **APROVADO** | Revisão de conteúdo/legendas e PDF/UA. |
+| 11–16 | build 333, pp. 66–88 | **APROVADO**, incluindo correção do cap. 11 p. 68 | Marcação semântica e revisão editorial final. |
+| 17–29 | build 333, pp. 89–143 | **APROVADO** | Revisão matemática e bibliográfica independente. |
+| 30 | build 330, pp. 149–150 | **APROVADO** | Reinspeção no PDF mais recente se houver alteração de paginação/conteúdo. |
+| 31–32 | build 333, bloco pp. 151–158 | **PENDENTE de auditoria visual dedicada** | Inspecionar tabelas, caixas, equações e eventuais esquemas em resolução de página. |
+| 33–34 | build 330, pp. 161–165 | **APROVADO** | Reinspeção após alterações futuras. |
+| 35–43 | build 330, pp. 169–212 | **APROVADO**, com cap. 41 corrigido e reinspecionado no build 331 p. 201 | Reinspeção após mudanças; PDF/UA. |
+
+**Próximo bloco visual ainda não auditado:** capítulos 31–32. “Auditado” significa inspeção visual documentada, não aprovação matemática, bibliográfica ou de acessibilidade.
+
+## 23. Revisão editorial das amostras em inglês — capítulos 4 e 5
+
+Esta revisão é de consistência terminológica e apresentação, não uma aprovação de tradução final.
+
+### Capítulo 4 — Reidemeister moves
+
+**Consistente:** `regular diagram`, `over/under data`, `ambient isotopy`, `tame link`, `crossing sign`; a distinção entre `projected trace` e dados de sobre/baixo está explícita.
+
+**Lacunas editoriais:** uniformizar o uso de `overpassing branch` / `overpass` / `overpassing visit` e os correspondentes `underpassing branch` / `underpass`; distinguir sempre `crossing number` (contagem de um diagrama) de `minimum crossing number` (mínimo do tipo de enlace); reconciliar o estado histórico da caixa `prop:sequence-preserves-link` no registry; preservar as ressalvas sobre a suficiência global e os casos PL ainda não reconstruídos integralmente.
+
+### Capítulo 5 — The Unknot and the Hopf Link
+
+**Consistente:** `unknot`, `positive Hopf link`, `two-component unlink`, `linking number`, `minimum crossing number` e `multivariable Alexander invariant`; a convenção do Jones polynomial é declarada antes de ser usada.
+
+**Lacunas editoriais:** revisão independente da normalização de Jones e da orientação/sinal do Hopf positivo; conferência da convenção multivariável que atribui zero ao unlink de duas componentes; correspondência entre citações, bibliografia e edições; revisão linguística externa de fluidez, artigos, hifenização e estilo acadêmico; marcação PDF/UA.
+
+**Estado das amostras:** capítulos 4 e 5 continuam como working English conversions. Não são amostras finais nem traduções aprovadas para submissão.

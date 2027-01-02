@@ -412,3 +412,8 @@ O artefato inclui também os testes de tabela e de figuras Reidemeister I. A CI 
 - **Capítulo 22 — grupo de Whitehead de C7:** conversão LaTeX de trabalho integrada ao mestre. O posto de \\(\\operatorname{Wh}(C_7)\\) é 2; as coordenadas da torção de uma equivalência específica não foram calculadas. [Auditoria do Capítulo 22](../../diario_de_pesquisa/auditoria-capitulo-22-grupo-whitehead-c7-2027-01-02.md).
 
 - **Capítulo 23 — unidades de Bass sob caracteres de C7:** conversão LaTeX de trabalho integrada ao mestre. A identidade ciclotômica é exata; módulos e logaritmos são diagnósticos numéricos, sem prova de base integral. [Auditoria do Capítulo 23](../../diario_de_pesquisa/auditoria-capitulo-23-avaliacoes-bass-c7-2027-01-02.md).
+
+
+### Atualização científica AH.7.894 (02/01/2027)
+
+A CI `53276215684` executou 24 controles racionais polinomiais de graus 1–3, escalas 1, 3, 7 e 11, com zero aprovados. A primeira falha em cada caso é contato vértice–interior de segmento no par AB. Resultado limitado à grade testada; não prova inexistência nem minimalidade. AH.854 não homologada; `Wh(C15)` em aberto.

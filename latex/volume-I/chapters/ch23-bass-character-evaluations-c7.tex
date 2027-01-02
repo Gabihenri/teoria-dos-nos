@@ -1,0 +1,49 @@
+\chapter{Bass Units under Characters of $C_7$: Cyclotomic Evaluations and the Logarithmic Map}
+\label{ch:bass-character-evaluations-c7}
+\section{Purpose and scope}
+Chapter~\ref{ch:whitehead-group-c7} established $\operatorname{Wh}(C_7)\cong\mathbb Z^2$ and displayed Bass units. Here we evaluate these units under the characters $\rho_j(t)=\zeta^j$, where $\zeta=e^{2\pi i/7}$ and $j=1,\ldots,6$. These calculations connect integral group-ring units with cyclotomic units, but do not calculate the Whitehead torsion of a specific lens-space equivalence.
+\section{Exact character evaluation}
+For $k,m$ satisfying $k^m\equiv1\pmod7$, let
+\[
+u_{k,m}(t)=(1+t+\cdots+t^{k-1})^m+\frac{1-k^m}{7}(1+t+\cdots+t^6).
+\]
+For $j\not\equiv0\pmod7$, $1+\zeta^j+\cdots+\zeta^{6j}=0$, and hence
+\[
+\rho_j(u_{k,m})=\left(1+\zeta^j+\cdots+\zeta^{(k-1)j}\right)^m
+=\left(\frac{1-\zeta^{kj}}{1-\zeta^j}\right)^m.
+\]
+In particular,
+\[
+\rho_j(u_{2,3})=(1+\zeta^j)^3,\qquad
+\rho_j(u_{3,6})=(1+\zeta^j+\zeta^{2j})^6.
+\]
+These identities are exact in $\mathbb Q(\zeta)$.
+\section{The real logarithmic map}
+Conjugate characters pair $j$ with $7-j$, so it suffices to consider $j=1,2,3$. Define
+\[
+\ell(u)=\big(\log|\rho_1(u)|,\log|\rho_2(u)|,\log|\rho_3(u)|\big).
+\]
+For the augmentation-one units considered here, the product of the three conjugate absolute values is one, so
+\[
+\sum_{j=1}^3\log|\rho_j(u)|=0.
+\]
+The logarithmic vectors therefore lie in the plane
+\[
+H=\{(x_1,x_2,x_3)\in\mathbb R^3:x_1+x_2+x_3=0\}.
+\]
+The map is additive under multiplication. Its dimension is consistent with the rank of $\operatorname{Wh}(C_7)$, but does not prove that the selected units form an integral basis.
+\section{Numerical diagnostics}
+The exact identities give the following numerical diagnostics, rounded to six decimal places:
+\[
+\begin{array}{c|rr|rr}
+j&|\rho_j(u_{2,3})|&\log|\rho_j(u_{2,3})|&|\rho_j(u_{3,6})|&\log|\rho_j(u_{3,6})|\\\hline
+1&5.850855&1.766588&128.704811&4.857521\\
+2&1.939001&0.662173&0.029212&-3.533176\\
+3&0.088146&-2.428761&0.265977&-1.324346
+\end{array}
+\]
+The logarithmic sums vanish within the displayed rounding. The decimals do not certify algebraic independence, integral index one, or a regulator.
+\section{Computational scope}
+The program \texttt{simulacoes/avaliacoes\_bass\_c7.py} constructs group-ring coefficient vectors exactly and checks character identities numerically using complex floating-point arithmetic. It does not provide rigorous interval bounds for logarithms, prove integral independence, determine a fundamental-unit basis, or compute the torsion of a cellular map.
+\section{Open problems and editorial status}
+A rigorous comparison with the full lattice of real cyclotomic units, including an index or regulator calculation, remains necessary. Even an integral basis of $\operatorname{Wh}(C_7)$ would not determine $\tau(f)$ without an explicit cellular equivalence and its relative universal-cover chain complex. The distinct geometric question involving the original $C_{15}$ gluing and $\operatorname{Wh}(C_{15})$ remains open.

@@ -26,7 +26,7 @@ Esta matriz audita o estado do material encontrado em docs/pesquisa/ e separa do
 | 20 | Torção de Reidemeister dos espaços lens | Existe: 20-torcao-reidemeister-espacos-lens.md | Auditoria de convenções de cadeia/cocadeia e unidades. |
 | 21 | Equivalência homotópica, simples e torção de Whitehead | Existe: 21-equivalencia-homotopica-simples-whitehead.md | Definições formais e referências canônicas. |
 | 22 | Grupo de Whitehead de C7 | Existe: 22-grupo-whitehead-c7.md | Distinguir estrutura do grupo e torção de uma aplicação específica. |
-| 23 | Unidades de Bass e avaliações por caracteres | Existe: 23-avaliacoes-bass-c7.md | Checar fórmulas e condições de unidade. |
+| 23 | Unidades de Bass e avaliações por caracteres | Existe: 23-avaliacoes-bass-c7.md; conversão LaTeX de trabalho integrada | Identidade ciclotômica exata; auditar a distinção entre cálculos numéricos e afirmações integrais. |
 | 24 | Subcampo ciclotômico real de Q(zeta7) | Existe: 24-unidades-ciclotomicas-reais.md | Referências para corpo, discriminante e unidades. |
 | 25 | Independência multiplicativa de unidades | Existe: 25-independencia-unidades-ciclotomicas.md | Manter a distinção entre independência e índice 1. |
 | 26 | Índice e base fundamental de unidades | Existe: 26-indice-unidades-ciclotomicas.md | Auditar referência clássica e a dependência do argumento. |

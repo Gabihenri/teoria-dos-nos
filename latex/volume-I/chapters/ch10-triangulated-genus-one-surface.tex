@@ -1,0 +1,79 @@
+% Chapter 10 — abstract punctured-torus triangulation.
+% This is not a spatial Seifert surface for the trefoil.
+\chapter{A Triangulated Genus-One Surface: Mesh Audit}
+\label{ch:triangulated-genus-one-surface}
+
+\section{Construction}
+Construct a finite triangulation of a compact, connected, orientable
+surface of genus one with one boundary component. Begin with a periodic
+$4\times4$ quadrangulation of the torus and divide each square into two
+triangles. The periodic mesh has 16 vertices, 48 edges, and 32 triangular
+faces. Remove the interior of one face while retaining its three edges.
+The resulting complex is a triangulation of a punctured torus.
+
+\section{Cell counts}
+\begin{center}
+\small
+\begin{tabularx}{0.72\textwidth}{@{}l r@{}}
+\hline
+Cells & Count\\
+\hline
+Vertices ($V$) & 16\\
+Edges ($E$) & 48\\
+Faces ($F$) & 31\\
+Boundary edges & 3\\
+Boundary components ($b$) & 1\\
+\hline
+\end{tabularx}
+\end{center}
+Its Euler characteristic is
+\[
+\chi=V-E+F=16-48+31=-1.
+\]
+Since the surface is connected and orientable,
+\[
+\chi=2-2g-b.
+\]
+With $b=1$, it follows that
+\[
+-1=2-2g-1
+\quad\Longrightarrow\quad
+\boxed{g=1}.
+\]
+
+\section{Computational checks}
+The script \texttt{simulacoes/malha\_toro\_perfurado.py}
+checks that every edge belongs to one or two faces, that exactly three
+edges form one boundary cycle, that the one-skeleton is connected, and
+that the induced orientations cancel on every interior edge. It then
+checks the Euler characteristic and genus. The optional plot and OBJ
+export visualize the triangulated punctured torus.
+
+\section{Essential limitation}
+This construction establishes the abstract topological type of a
+genus-one surface with one boundary component. Its boundary is a
+three-edge cycle on the parametrized torus; it is not the trefoil knot.
+The mesh must not be presented as an embedding in $\mathbb R^3$ of the
+trefoil's Seifert surface.
+
+To obtain such a spatial realization, one would still need to construct
+the three bands with positions and crossing data inherited from the
+trefoil diagram and prove that the resulting spatial boundary is the
+trefoil. The Euler-characteristic count does not establish that
+identification.
+
+\section{Relation to the ribbon model}
+The preceding chapter described two discs joined by three bands and
+obtained $\chi=-1$, $b=1$, and $g=1$. The present triangulation is a
+second representation of the same abstract topological type. No
+explicit PL equivalence between the two structures, and no map taking
+the triangular boundary to the trefoil diagram, is constructed here.
+
+\section{Reproducibility}
+Run the standard audit with
+\begin{verbatim}
+python simulacoes/malha_toro_perfurado.py
+\end{verbatim}
+Optional visualization and OBJ export are available through the
+\texttt{--plot} and \texttt{--obj} options. The combinatorial audit
+uses only the Python standard library.

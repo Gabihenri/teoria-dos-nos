@@ -37,7 +37,7 @@ Esta matriz audita o estado do material encontrado em docs/pesquisa/ e separa do
 | 31 | Órbitas aritméticas dos multiplicadores em ordens ímpares | Existe: 31-orbitas-aritmeticas-multiplicadores-ordem-impar.md | Separar teorema aritmético de consequências topológicas caso a caso. |
 | 32 | Torção de Whitehead das autoequivalências de L(21,1) | Existe: 32-torcao-whitehead-autoequivalencias-lens-c21.md | Completar derivação celular, referências e revisão externa. |
 | 33 | Modelo espacial explícito para Reidemeister III | Existe: 33-modelo-espacial-explicito-reidemeister-III.md | Adaptar ao arco editorial; revisão matemática externa e correspondência com TN-V-008 ainda pendentes. |
-| 34 | Correspondência geométrica do SVG TN-V-008 com Reidemeister III | Existe: 34-correspondencia-svg-modelo-reidemeister-III.md (atualizado até AH.879) | Documento técnico parcial. AH.854 não homologada; leque de seis extremos refutado como ponte (AH.876); AH.879 obstrui apenas isomorfismo planar marcado estrito. Ainda sem mapa PL global dos fios completos ou isotopia relativa à fronteira para TN-V-008; revisão externa pendente. |
+| 34 | Correspondência geométrica do SVG TN-V-008 com Reidemeister III | Existe: 34-correspondencia-svg-modelo-reidemeister-III.md; documentação técnica atualizada em etapas posteriores a AH.879. | AH.885 tem CI corretiva 53221237481 aprovada para refinamento comum exato e construção de seis isotopias PL de arcos (69 triângulos), mas permanece sem homologação matemática final. A extensão ambiental tridimensional e a correspondência integral com a formulação abstrata ainda exigem auditoria independente. |
 | 35 | Quadrados de Milnor e Mayer–Vietoris em K-teoria | Planejado; sem arquivo | Desenvolver o produto fibrado e as sequências exatas relevantes. |
 | 36 | Reticulados integrais de unidades e índices | Planejado; sem arquivo | Explicar embeddings, reguladores, saturação e forma de Smith. |
 | 37 | Aplicações de cadeia celulares para espaços lens | Planejado; sem arquivo | Fixar complexos, bases, mapas e convenções de torção. |
@@ -107,3 +107,8 @@ Rascunho de leitura das seções 30.105–30.134: [síntese de extensões centra
 ### Capítulo 30 — pareamentos, Bockstein e modelo geométrico finito
 
 Rascunho das seções 30.135–30.175: [síntese de pareamentos, Bockstein e modelo finito](capitulo-30-sintese-pareamentos-bockstein-modelo-finito-rascunho.md). Mantém o estado pendente das CI AH.571–577 e o caráter finito, ainda sem completude CW, das AH.578–608.
+
+
+## Consolidação tipográfica LaTeX — 02/01/2027
+
+A estrutura de autor está em [latex/volume-I](../../latex/volume-I/README.md). O capítulo 4 foi convertido integralmente para LaTeX como amostra compilável, mas continua sendo tradução inglesa de trabalho. A fonte inclui ambientes matemáticos bilíngues e numeração por capítulo; a CI possui teste dedicado desses ambientes. A bibliografia contém apenas três referências com metadados auditados. A compilação técnica não libera o conteúdo para submissão; capítulos 1–3 e 5–34 ainda aguardam conversão/revisão e 35–43 não têm fontes.

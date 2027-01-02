@@ -7,7 +7,7 @@ Esta seção integra os estudos de topologia de nós e enlaces em dimensão trê
 
 ## Percurso de leitura
 
-- [Caso C21: torção de Whitehead e comparação com C15 (Capítulo 40)](40-caso-c21-torcao-whitehead-comparacao-c15.md)\n- [Caso C15: resultados algébricos e lacuna topológica (Capítulo 39)](39-caso-c15-resultados-algebricos-lacuna-topologica.md)
+- [Órbitas aritméticas e classificação topológica (Capítulo 41)](41-orbitas-aritmeticas-classificacao-topologica-limites.md)\n- [Caso C21: torção de Whitehead e comparação com C15 (Capítulo 40)](40-caso-c21-torcao-whitehead-comparacao-c15.md)\n- [Caso C15: resultados algébricos e lacuna topológica (Capítulo 39)](39-caso-c15-resultados-algebricos-lacuna-topologica.md)
 - [Método reprodutível para torção de Reidemeister e Whitehead (Capítulo 38)](38-metodo-reprodutivel-torcao-reidemeister-whitehead.md)
 - [Aplicações de cadeia celulares para espaços lens (Capítulo 37)](37-aplicacoes-cadeia-celulares-espacos-lens.md)
 - [Reticulados integrais de unidades e índices (Capítulo 36)](36-reticulados-integrais-unidades-indices.md)

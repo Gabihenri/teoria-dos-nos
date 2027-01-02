@@ -34,7 +34,7 @@
 | Proposta em inglês | Rascunho inicial; campos do formulário Springer mapeados, dados do autor pendentes |
 | Matriz de capítulos 1–43 | Criada; estados e lacunas explicitados |
 | Fonte LaTeX do Volume I | Os 43 capítulos estão integrados ao mestre. O build 218 (`53261167576`) concluiu com sucesso: PDF de 213 páginas, smoke tests e validações de fontes/referências aprovados pela CI. A inspeção visual de 38–43 foi registrada. Persistiram overfulls de proveniência, inclusive 186,49155 pt no cap. 33; os caminhos foram corrigidos posteriormente. O build 227 (`53261659321`) recompila as correções de proveniência e o estado bibliográfico atualizado; artefato ainda pendente. |
-| Bibliografia BibTeX | 21 chaves inventariadas; build 218 processou 19 itens sem warnings BibTeX e sem citações indefinidas. A auditoria em lote posterior corrigiu somente metadados verificados e documentou pendências. Build 218 antecede essas correções; o build 227 deverá confirmá-las no `.bbl`/`.blg`. |
+| Bibliografia BibTeX | 21 chaves inventariadas; build 218 processou 19 itens, zero warnings BibTeX e sem citações indefinidas. `Rolfsen1976` e `Adams2004` não foram emitidas nesse `.bbl`; revisar se devem ser citadas ou removidas. A auditoria em lote corrigiu somente metadados verificados. Build 227 (`53261659321`) recompila as correções e deverá confirmá-las no `.bbl`/`.blg`. |
 | Diagramas vetoriais | 4 SVG diretamente relacionados aos fundamentos; 1 figura técnica adicional |
 | Numeração editorial de equações | Padronizada por capítulo no preâmbulo LaTeX; revisão de conteúdo permanece necessária. |
 | Índice remissivo | makeidx/MakeIndex configurado e gerado na CI do PDF de prova; entradas ainda incompletas. |

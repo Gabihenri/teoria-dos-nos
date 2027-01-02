@@ -1,0 +1,26 @@
+name: Verify AH.7.890 event incidence predicate cross-check
+on:
+  push:
+    branches: [main]
+    paths:
+      - "verificadores/tn_v_008_event_incidence_predicate_crosscheck.py"
+      - "verificadores/tn_v_008_global_event_point_grouping.py"
+      - "verificadores/tn_v_008_finite_segment_incidence.py"
+      - "verificadores/tn_v_008_self_intersection_event_incidence.py"
+      - "verificadores/tn_v_008_interstrand_crossing_audit.py"
+      - "verificadores/tn_v_008_common_disk_transport.py"
+      - ".github/workflows/tn-v-008-event-incidence-predicate-crosscheck.yml"
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - run: python -m pip install sympy
+      - run: python -m py_compile verificadores/tn_v_008_event_incidence_predicate_crosscheck.py
+      - run: python verificadores/tn_v_008_event_incidence_predicate_crosscheck.py

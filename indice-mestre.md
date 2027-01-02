@@ -894,3 +894,8 @@ A AH.884 constrói, para cada painel, `f_s(x)=(1-s)g(x)+s f(x)`, onde `g` é a i
 ## AH.7.889 — reconciliação diagnóstica dos livros de eventos (02/01/2027)
 
 - Diagnóstico em CI: comparar AH.856 (108 tempos, 10 incidências, 5 pontos) com AH.847 (214/214 raízes sem interseção finita). A divergência é preservada, não resolvida; não autoriza classificar nascimentos/desaparecimentos nem homologar AH.854. Verificador: `verificadores/tn_v_008_event_ledger_discrepancy.py`.
+
+
+## AH.7.890 — comparação exata dos predicados de incidência (02/01/2027)
+
+Verificador `verificadores/tn_v_008_event_incidence_predicate_crosscheck.py`: compara, nos mesmos eventos algébricos e segmentos, o teste por produto escalar de AH.856 com o teste coordenado de AH.841. A etapa é diagnóstica e depende de CI; não reconcilia, sozinha, a enumeração das raízes nem homologa AH.854.

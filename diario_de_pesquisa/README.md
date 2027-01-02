@@ -1552,3 +1552,6 @@ Registro cronológico de decisões, leituras, definições, experimentos, conjec
 - [AH.7.888 — ordem over/under nas células abertas (02/01/2027)](etapa-583cz3ah7-888-tn-v-008-over-under-celulas-abertas-2027-01-02.md) — CI 53230244035 aprovada; 327 observações em 109 células confirmam A sobre B, A sobre C e B sobre C; eventos algébricos permanecem fora do escopo.
 
 - [AH.7.889 — reconciliação diagnóstica dos livros de eventos (02/01/2027)](etapa-583cz3ah7-889-tn-v-008-reconciliacao-livros-eventos-2027-01-02.md) — compara AH.856 e AH.847; registra a divergência sem a declarar resolvida.
+
+
+- **AH.7.890:** comparação exata dos predicados de incidência nos mesmos eventos e segmentos; ver diário `etapa-583cz3ah7-890-tn-v-008-comparacao-predicados-incidencia-2027-01-02.md`.

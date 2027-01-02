@@ -194,3 +194,5 @@ if __name__=="__main__":
 # CI trigger: exact bounded candidate batch 1.
 
 # Re-run after per-strand subdivision cardinality fix.
+
+# Re-run with exact isolating intervals for first failing determinant.

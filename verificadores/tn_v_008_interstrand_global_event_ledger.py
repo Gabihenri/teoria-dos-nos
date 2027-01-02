@@ -37,7 +37,7 @@ def event_records():
                 groups,_=audit.root_groups(polys)
                 for k,(lo,hi,group) in enumerate(groups):
                     source=group[0][0]; interval=(lo,hi)
-                    signs=tuple(inc.prev.sign_at_root(z,source,interval) for z in polys)
+                    signs=tuple(audit.prev.sign_at_root(z,source,interval) for z in polys)
                     tests=(
                         ("A_on_CD",signs[2],A,C,D),
                         ("B_on_CD",signs[3],B,C,D),

@@ -29,7 +29,7 @@ def main():
                   inc.inv.orient_poly(q0[j],q1[j],q0[j+1],q1[j+1],p0[i],p1[i]),
                   inc.inv.orient_poly(q0[j],q1[j],q0[j+1],q1[j+1],p0[i+1],p1[i+1]),
                 )
-                records.append((L,R,i,j,quartet)); polys.extend(quartet)
+                records.append((L,R,i,j,quartet)); polys.extend(p for p in quartet if not p.is_zero)
     roots,_=audit.root_groups(polys)
     assert len(roots)==108, f"event-time partition changed: {len(roots)}"
     counts={"sign_change":0,"touch_no_sign_change":0,"boundary_root":0}

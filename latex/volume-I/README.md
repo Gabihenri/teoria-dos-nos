@@ -46,3 +46,8 @@ No placeholder, guessed DOI, or unverified Adams edition has been inserted.
 3. English is the planned principal edition; Portuguese will be a separate complementary edition. This proof uses the existing English working translation and does not approve it as final prose.
 4. Chapters 1–3 and 5–34 still require conversion and editorial review. Chapters 35–43 have no source chapters yet.
 5. Figures from the research SVG collection remain subject to mathematical review. PDF tagging/UA accessibility and final publisher alt-text workflow are not yet complete.
+
+
+## CI build-path correction (2027-01-01)
+
+The first proof workflow run (53221586747) failed before TeX parsing because the action executed from the repository root while the document uses paths relative to `latex/volume-I`. The action did not apply the unsupported `working_directory` input. The workflow now invokes latexmk with `-cd`, which changes to the root document's directory before resolving `preamble.tex`, chapter inputs, the BibTeX database, and the MakeIndex files. A fresh CI run and its PDF artifact must be checked before calling the proof build successful.

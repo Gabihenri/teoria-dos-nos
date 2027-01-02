@@ -21,7 +21,7 @@
 | Capítulos 35–43 | Planejamento editorial proposto; ainda sem arquivos de capítulo |
 | Proposta em inglês | Rascunho inicial; campos do formulário Springer mapeados, dados do autor pendentes |
 | Matriz de capítulos 1–43 | Criada; estados e lacunas explicitados |
-| Fonte LaTeX do Volume I | Capítulos 1–5 possuem arquivos .tex de trabalho; capítulos 1–3 foram convertidos e precisam de revisão matemática/editorial independente; capítulo 4 permanece amostra de trabalho; capítulo 5 contém tabela em contexto e prova RI isolada, mas não está integrado/liberado no main. Capítulos 6–34 ainda requerem conversão/revisão; 35–43 não existem. PDF/UA pendente. |
+| Fonte LaTeX do Volume I | Capítulos 1–5 possuem arquivos .tex de trabalho; capítulos 1–3 foram convertidos e precisam de revisão matemática/editorial independente; capítulo 4 permanece amostra de trabalho; capítulo 5 está integrado tecnicamente ao main.tex como tradução inglesa de trabalho; permanece sem liberação editorial integral, aguardando revisão matemática/bibliográfica e auditoria dos demais elementos. Capítulos 6–34 ainda requerem conversão/revisão; 35–43 não existem. PDF/UA pendente. |
 | Bibliografia BibTeX | references.bib criado com três referências cujos metadados já foram auditados; expansão condicionada à auditoria das fontes. |
 | Diagramas vetoriais | 4 SVG diretamente relacionados aos fundamentos; 1 figura técnica adicional |
 | Numeração editorial de equações | Padronizada por capítulo no preâmbulo LaTeX; revisão de conteúdo permanece necessária. |
@@ -318,3 +318,10 @@ A conversão inglesa de trabalho `latex/volume-I/chapters/ch05-unknot-hopf-link.
 - O primeiro ledger global AH.854 passou a CI diagnóstica `53244478670`: 214 registros locais de pares de segmentos agrupados em 108 tempos algébricos globais; 16 mudanças de estado segmentar e 8 incidências interiores explícitas de contato. A contagem antiga de AH.854 registra 12 contatos, pois também considera contatos nos instantes de fronteira do movimento. O script foi ampliado para separar contatos interiores e de fronteira, mas a CI desta correção ainda precisa ser auditada. Não afirmar reconciliação concluída.
 - AH.854 permanece **NÃO HOMOLOGADA**. A CI do ledger é diagnóstica e não altera as asserções originais.
 - C15 e `Wh(C15)` permanecem em aberto; o Volume I não foi submetido.
+
+
+### Revalidação do Capítulo 5 — CI 53244671964 (02/01/2027)
+
+A CI concluiu com sucesso e publicou o artefato `volume-I-latex-proof` (ID `18443279249`; 34 páginas no PDF mestre). A prova foi inspecionada nas seis páginas físicas 27–32: hierarquia, fórmulas, duas tabelas, continuidade de texto e paginação estão legíveis, sem cortes, colisões ou sobreposições observados. As duas referências internas anteriormente exibidas como `Section ??` não aparecem no texto extraído desta prova. As fontes do PDF estão incorporadas. **Classificação visual do Capítulo 5: APROVADO quanto à composição destas seis páginas nesta prova.** Isso não constitui aprovação matemática integral, validação bibliográfica, aprovação de diagramas ausentes, acessibilidade PDF/UA ou liberação editorial do capítulo. O PDF informa `Tagged: no`; PDF/UA permanece pendente.
+
+O artefato inclui também os testes de tabela e de figuras Reidemeister I. A CI valida a compilação e os testes automatizados, mas a inspeção aqui descrita limita-se às páginas 27–32 do PDF mestre; não equivale à auditoria de todos os objetos visuais do Volume I.

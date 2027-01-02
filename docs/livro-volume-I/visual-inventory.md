@@ -445,7 +445,7 @@ PDF `main.pdf`, artefato `18467345710`, 219 páginas. Foram examinadas as págin
 | Cap. 9 — tabela de auditoria combinatória | 61 | **APROVADO** | Três colunas e oito linhas legíveis, regras completas. |
 | Cap. 10 — tabela de contagens celulares | 63 | **APROVADO** | Duas colunas, rótulos e valores alinhados; sem corte. |
 | Cap. 11 — tabela de contagens exatas | 67 | **APROVADO** | Duas colunas e cinco linhas legíveis. |
-| Cap. 11 — equação do gênero e prosa subsequente | 68 | **CORRIGIR** | O fechamento do ambiente matemático estava depois da frase em prosa, causando composição colada/ilegível (“boxedg=1.There…”). Fonte corrigida em `15f1764d`: display matemático encerrado antes da frase. A nova composição aguarda build posterior e reconferência. |
+| Cap. 11 — equação do gênero e prosa subsequente | 68 | **APROVADO após correção** | O PDF build 333, página física 68, foi recompilado e inspecionado a 150 dpi. O display termina após `g=1`; “The resulting genus is one.” aparece em parágrafo separado, com espaçamento normal e sem colisão. |
 | Cap. 12 — tabela de dados de Seifert | 70 | **APROVADO** | Três colunas e seis linhas legíveis; equações adjacentes bem separadas. |
 | Caps. 13–15 — equações e caixas de resultados | 74–84 | **APROVADO** | Displays centrados e legíveis; não há tabelas/diagramas dedicados nesses trechos. |
 | Cap. 16 — tabela de distância entre inclinações | 87 | **APROVADO** | Duas colunas, regra vertical contínua e cinco linhas alinhadas. |

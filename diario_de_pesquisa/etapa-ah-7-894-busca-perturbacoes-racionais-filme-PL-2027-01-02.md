@@ -183,3 +183,10 @@ A execução terminou com sucesso. Foram testados os 12 controles (Q_i(t)) de gr
 **Resumo:** 12 testados, 0 aprovados. Para os 12, o primeiro evento tem raiz simples, sinais exatos ((-1,0,-1,-1)) e extremo D certificado no interior do segmento AB. Classificação: `endpoint-on-opposite-segment` (contato inter-fios vértice–interior). Os isoladores racionais específicos e as contagens de polinômios livres de raízes constam no log da run `53273901673`; os números de polinômios sem raízes variam por candidato (1480–1494 de 2284).
 
 A conclusão é restrita aos 12 controles determinísticos. Não é uma busca exaustiva sobre coeficientes racionais, nem uma classificação global de todos os eventos em cada candidato. A CI confirma a execução do verificador exato para essa família, não uma prova geral sobre filmes PL. Não há candidato aprovado; inexistência/minimalidade não demonstradas; AH.854 não homologada; `Wh(C15)` em aberto.
+
+
+## 14. Segunda malha de escalas — 24 controles (commit 3f780d5e)
+
+Ampliei a grade determinística dos polinômios racionais para escalas 1, 3, 7 e 11, mantendo graus 1, 2 e 3 e os dois perfis (independent/sparse): 24 controles nesta rodada. O gerador mantém (Q_i(t)) racional e (t(1-t)) assegura os extremos fixos. A auditoria exata usa Sturm e o classificador de incidência já integrado.
+
+A CI de busca `53276215684` foi disparada e estava na fila na última consulta. **Nenhum resultado desta segunda malha foi inferido antecipadamente.**

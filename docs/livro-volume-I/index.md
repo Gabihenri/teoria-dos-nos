@@ -18,10 +18,16 @@
 |---|---|
 | Corpus de capítulos | 40 documentos numerados existentes, de 01 a 40, em docs/pesquisa |
 | Capítulos 33–34 | Existem como documentos técnicos em docs/pesquisa; requerem adaptação editorial e revisão antes de integrar o manuscrito. |
-| Capítulo 35 | Fonte Markdown e síntese LaTeX criadas; PDF compilado e inspeção visual aprovada. |\n| Capítulo 36 | Fonte Markdown e síntese LaTeX criadas; PDF compilado e inspeção visual aprovada. |\n| Capítulo 37 | Fonte Markdown e síntese LaTeX criadas; PDF compilado e inspeção visual aprovada. |\n| Capítulo 38 | Fonte Markdown e síntese LaTeX criadas; build e inspeção pendentes. |\n| Capítulo 39 | Fonte Markdown e síntese LaTeX de trabalho criadas; build e inspeção pendentes. |\n| Capítulo 40 | Fonte Markdown e síntese LaTeX de trabalho criadas; build e inspeção pendentes. |\n| Capítulos 41–43 | Planejamento editorial proposto; ainda sem arquivos de capítulo |
+| Capítulo 35 | Fonte Markdown e síntese LaTeX criadas; PDF compilado e inspeção visual aprovada. |
+| Capítulo 36 | Fonte Markdown e síntese LaTeX criadas; PDF compilado e inspeção visual aprovada. |
+| Capítulo 37 | Fonte Markdown e síntese LaTeX criadas; PDF compilado e inspeção visual aprovada. |
+| Capítulo 38 | Fonte Markdown e síntese LaTeX criadas; build e inspeção pendentes. |
+| Capítulo 39 | Fonte Markdown e síntese LaTeX de trabalho criadas; build e inspeção pendentes. |
+| Capítulo 40 | Fonte Markdown e síntese LaTeX de trabalho criadas; build e inspeção pendentes. |
+| Capítulos 41–43 | Planejamento editorial proposto; ainda sem arquivos de capítulo |
 | Proposta em inglês | Rascunho inicial; campos do formulário Springer mapeados, dados do autor pendentes |
 | Matriz de capítulos 1–43 | Criada; estados e lacunas explicitados |
-| Fonte LaTeX do Volume I | Capítulos 1–23 possuem arquivos .tex de trabalho integrados ao mestre. Isso não equivale a aprovação matemática, bibliográfica ou visual: capítulos 1–6 têm auditorias próprias com pendências; capítulos 7–22 permanecem conversões de trabalho, sujeitas a auditoria por capítulo e inspeção no PDF integral. Capítulos 23–34 ainda requerem conversão/revisão; 35–43 não existem. PDF/UA pendente. |
+| Fonte LaTeX do Volume I | Capítulos 1–23 possuem arquivos .tex de trabalho integrados ao mestre. Isso não equivale a aprovação matemática, bibliográfica ou visual: capítulos 1–6 têm auditorias próprias com pendências; capítulos 7–22 permanecem conversões de trabalho, sujeitas a auditoria por capítulo e inspeção no PDF integral. Capítulos 23–34 requerem auditoria e revisão; capítulos 35–40 têm sínteses LaTeX de trabalho integradas, ainda sem aprovação integral; 41–43 permanecem planejados. PDF/UA pendente. |
 | Bibliografia BibTeX | references.bib criado com três referências cujos metadados já foram auditados; expansão condicionada à auditoria das fontes. |
 | Diagramas vetoriais | 4 SVG diretamente relacionados aos fundamentos; 1 figura técnica adicional |
 | Numeração editorial de equações | Padronizada por capítulo no preâmbulo LaTeX; revisão de conteúdo permanece necessária. |
@@ -35,7 +41,19 @@
 ## Documentos desta área
 
 - [Proposta editorial em inglês](proposal-en.md)
-- [Matriz detalhada dos capítulos 1–43](chapter-map-pt.md)\n- [Capítulo 35 — Quadrados de Milnor e Mayer–Vietoris](../pesquisa/35-quadrados-de-milnor-mayer-vietoris-k-teoria.md)\n- [Capítulo 36 — Reticulados integrais de unidades e índices](../pesquisa/36-reticulados-integrais-unidades-indices.md)\n- [Capítulo 37 — Aplicações de cadeia celulares para espaços lens](../pesquisa/37-aplicacoes-cadeia-celulares-espacos-lens.md)\n- [Capítulo 38 — Método reprodutível para torção de Reidemeister e Whitehead](../pesquisa/38-metodo-reprodutivel-torcao-reidemeister-whitehead.md)\n- [Capítulo 39 — Caso C15: resultados algébricos e lacuna topológica](../pesquisa/39-caso-c15-resultados-algebricos-lacuna-topologica.md)\n- [Capítulo 40 — Caso C21 e comparação com C15](../pesquisa/40-caso-c21-torcao-whitehead-comparacao-c15.md)\n- [Auditoria visual do Capítulo 37](../../diario_de_pesquisa/auditoria-visual-capitulo-37-volume-I-2027-01-02.md)\n- [Auditoria visual do Capítulo 36](../../diario_de_pesquisa/auditoria-visual-capitulo-36-volume-I-2027-01-02.md)\n- [Auditoria visual do Capítulo 35](../../diario_de_pesquisa/auditoria-visual-capitulo-35-volume-I-2027-01-02.md)\n- [Auditoria visual dos capítulos 33–34](../../diario_de_pesquisa/auditoria-visual-capitulos-33-34-volume-I-2027-01-02.md)\n- [Auditoria do Capítulo 35](../../diario_de_pesquisa/auditoria-capitulo-35-milnor-mayer-vietoris-2027-01-02.md)\n- [Capítulo 35 — Quadrados de Milnor e Mayer–Vietoris em K-teoria](../pesquisa/35-quadrados-de-milnor-mayer-vietoris-k-teoria.md)
+- [Matriz detalhada dos capítulos 1–43](chapter-map-pt.md)
+- [Capítulo 35 — Quadrados de Milnor e Mayer–Vietoris](../pesquisa/35-quadrados-de-milnor-mayer-vietoris-k-teoria.md)
+- [Capítulo 36 — Reticulados integrais de unidades e índices](../pesquisa/36-reticulados-integrais-unidades-indices.md)
+- [Capítulo 37 — Aplicações de cadeia celulares para espaços lens](../pesquisa/37-aplicacoes-cadeia-celulares-espacos-lens.md)
+- [Capítulo 38 — Método reprodutível para torção de Reidemeister e Whitehead](../pesquisa/38-metodo-reprodutivel-torcao-reidemeister-whitehead.md)
+- [Capítulo 39 — Caso C15: resultados algébricos e lacuna topológica](../pesquisa/39-caso-c15-resultados-algebricos-lacuna-topologica.md)
+- [Capítulo 40 — Caso C21 e comparação com C15](../pesquisa/40-caso-c21-torcao-whitehead-comparacao-c15.md)
+- [Auditoria visual do Capítulo 37](../../diario_de_pesquisa/auditoria-visual-capitulo-37-volume-I-2027-01-02.md)
+- [Auditoria visual do Capítulo 36](../../diario_de_pesquisa/auditoria-visual-capitulo-36-volume-I-2027-01-02.md)
+- [Auditoria visual do Capítulo 35](../../diario_de_pesquisa/auditoria-visual-capitulo-35-volume-I-2027-01-02.md)
+- [Auditoria visual dos capítulos 33–34](../../diario_de_pesquisa/auditoria-visual-capitulos-33-34-volume-I-2027-01-02.md)
+- [Auditoria do Capítulo 35](../../diario_de_pesquisa/auditoria-capitulo-35-milnor-mayer-vietoris-2027-01-02.md)
+- [Capítulo 35 — Quadrados de Milnor e Mayer–Vietoris em K-teoria](../pesquisa/35-quadrados-de-milnor-mayer-vietoris-k-teoria.md)
 - [Checklist editorial e de submissão](submission-checklist.md)
 - [Inventário de recursos visuais](visual-inventory.md)
 - [Padrão de formatação do manuscrito](manuscript-standard.md)
@@ -114,7 +132,9 @@ A atualização abaixo substitui o registro anterior AH.844–847, que estava de
 - **AH.877–878 — domínios e grafos:** envoltórias convexas cobrem os traços completos; os dois grafos planares extraídos têm 15 vértices, 15 arestas, sequência de graus (1^6,2^6,4^3) e satisfazem Euler.
 - **AH.879 — isomorfismo marcado estrito:** CI `53212325699` (success) certifica que não há isomorfismo de grafos que preserve simultaneamente os seis extremos nomeados, os fios A/B/C, os cruzamentos AB/AC/BC e a orientação L→R. A ordem dos dois cruzamentos se inverte em cada fio. Essa obstrução é planar e não contradiz Reidemeister III em 3D.
 
-- **AH.889–890 — registro histórico substituído:** a reconciliação posterior AH.886 foi homologada na CI `53243850860`; ver a atualização de 02/01/2027 abaixo. AH.854 permanece separadamente não homologada.\n\n### Limites que permanecem explícitos
+- **AH.889–890 — registro histórico substituído:** a reconciliação posterior AH.886 foi homologada na CI `53243850860`; ver a atualização de 02/01/2027 abaixo. AH.854 permanece separadamente não homologada.
+
+### Limites que permanecem explícitos
 
 1. **AH.854 continua não homologada.** AH.855–856 explicam a duplicidade de incidências por vértices PL, mas não apagam a falha da CI AH.854 nem certificam por si só a constância global dos cruzamentos e dos dados over/under.
 2. **O leque de seis extremos da AH.873/AH.875 está refutado como ponte para os fios completos pela AH.876.** Não se conclui que inexista outro homeomorfismo de discos.
@@ -129,7 +149,9 @@ Os capítulos 33 e 34 existem como documentos técnicos parciais, mas não estã
 - [Capítulo 30 — colagem integral e fronteira externa em C15](../pesquisa/30-colagem-integral-fronteira-c15.md).
 - [AH.854 — auditoria inter-fios não homologada](../../diario_de_pesquisa/etapa-583cz3ah7-854-tn-v-008-auditoria-cruzamentos-entre-fios-2027-01-01.md).
 - [AH.855 — censo geométrico dos extremos](../../diario_de_pesquisa/etapa-583cz3ah7-855-tn-v-008-censo-cruzamentos-extremos-2027-01-01.md).
-- [AH.856 — agrupamento global por ponto geométrico](../../diario_de_pesquisa/etapa-583cz3ah7-856-tn-v-008-agrupamento-eventos-pontos-2027-01-01.md).\n- [AH.889 — reconciliação diagnóstica dos livros de eventos](../../diario_de_pesquisa/etapa-583cz3ah7-889-tn-v-008-reconciliacao-livros-eventos-2027-01-02.md).\n- [AH.890 — comparação dos predicados de incidência](../../diario_de_pesquisa/etapa-583cz3ah7-890-tn-v-008-comparacao-predicados-incidencia-2027-01-02.md).
+- [AH.856 — agrupamento global por ponto geométrico](../../diario_de_pesquisa/etapa-583cz3ah7-856-tn-v-008-agrupamento-eventos-pontos-2027-01-01.md).
+- [AH.889 — reconciliação diagnóstica dos livros de eventos](../../diario_de_pesquisa/etapa-583cz3ah7-889-tn-v-008-reconciliacao-livros-eventos-2027-01-02.md).
+- [AH.890 — comparação dos predicados de incidência](../../diario_de_pesquisa/etapa-583cz3ah7-890-tn-v-008-comparacao-predicados-incidencia-2027-01-02.md).
 - [AH.878 — grafo planar dos traços completos](../../diario_de_pesquisa/etapa-583cz3ah7-878-tn-v-008-grafo-planar-tracos-completos-2027-01-01.md).
 - [AH.879 — isomorfismo combinatório marcado](../../diario_de_pesquisa/etapa-583cz3ah7-879-tn-v-008-isomorfismo-grafo-marcado-2027-01-01.md).
 
@@ -328,7 +350,18 @@ A conversão inglesa de trabalho `latex/volume-I/chapters/ch05-unknot-hopf-link.
 A CI concluiu com sucesso e publicou o artefato `volume-I-latex-proof` (ID `18443279249`; 34 páginas no PDF mestre). A prova foi inspecionada nas seis páginas físicas 27–32: hierarquia, fórmulas, duas tabelas, continuidade de texto e paginação estão legíveis, sem cortes, colisões ou sobreposições observados. As duas referências internas anteriormente exibidas como `Section ??` não aparecem no texto extraído desta prova. As fontes do PDF estão incorporadas. **Classificação visual do Capítulo 5: APROVADO quanto à composição destas seis páginas nesta prova.** Isso não constitui aprovação matemática integral, validação bibliográfica, aprovação de diagramas ausentes, acessibilidade PDF/UA ou liberação editorial do capítulo. O PDF informa `Tagged: no`; PDF/UA permanece pendente.
 
 O artefato inclui também os testes de tabela e de figuras Reidemeister I. A CI valida a compilação e os testes automatizados, mas a inspeção aqui descrita limita-se às páginas 27–32 do PDF mestre; não equivale à auditoria de todos os objetos visuais do Volume I.
-\n\n## Atualização LaTeX — Capítulos 7–8 (02/01/2027)\n\n- Capítulo 7: conversão de trabalho integrada ao mestre; auditoria matemática e bibliográfica registrada, compilação/inspeção visual pendentes.\n- Capítulo 8: documento-fonte auditado; corrigida a afirmação incorreta de que a parametrização de uma única curva não coprima representaria o enlace com d componentes. A versão correta distingue a parametrização coprima do fecho da trança no caso geral. Conversão LaTeX integrada ao mestre, com citação de Lickorish para a fórmula de gênero mínimo.\n- Auditoria: [Capítulo 8 — nós toroidais](../../diario_de_pesquisa/auditoria-capitulo-08-nos-toroidais-2027-01-02.md).\n- Ambos permanecem em estado de trabalho, não aprovados para submissão.\n\n\n- **Capítulo 9 — superfície ribbon do trevo:** fonte matemática reescrita para corrigir caracteres de controle e notação corrompida; auditoria combinatória registrada em [auditoria do Capítulo 9](../../diario_de_pesquisa/auditoria-capitulo-09-superficie-seifert-trevo-2027-01-02.md). Conversão LaTeX integrada ao mestre como trabalho; compilação e auditoria visual pendentes.\n
+
+
+## Atualização LaTeX — Capítulos 7–8 (02/01/2027)
+
+- Capítulo 7: conversão de trabalho integrada ao mestre; auditoria matemática e bibliográfica registrada, compilação/inspeção visual pendentes.
+- Capítulo 8: documento-fonte auditado; corrigida a afirmação incorreta de que a parametrização de uma única curva não coprima representaria o enlace com d componentes. A versão correta distingue a parametrização coprima do fecho da trança no caso geral. Conversão LaTeX integrada ao mestre, com citação de Lickorish para a fórmula de gênero mínimo.
+- Auditoria: [Capítulo 8 — nós toroidais](../../diario_de_pesquisa/auditoria-capitulo-08-nos-toroidais-2027-01-02.md).
+- Ambos permanecem em estado de trabalho, não aprovados para submissão.
+
+
+- **Capítulo 9 — superfície ribbon do trevo:** fonte matemática reescrita para corrigir caracteres de controle e notação corrompida; auditoria combinatória registrada em [auditoria do Capítulo 9](../../diario_de_pesquisa/auditoria-capitulo-09-superficie-seifert-trevo-2027-01-02.md). Conversão LaTeX integrada ao mestre como trabalho; compilação e auditoria visual pendentes.
+
 
 - **Capítulo 10 — triangulação de superfície de gênero um:** conversão LaTeX de trabalho integrada ao mestre. A malha estabelece um toro perfurado abstrato (V=16, E=48, F=31, χ=−1, b=1, g=1); sua fronteira triangular não é o trevo. A ressalva espacial foi mantida. Ver [auditoria do Capítulo 10](../../diario_de_pesquisa/auditoria-capitulo-10-malha-toro-perfurado-2027-01-02.md). Compilação e inspeção visual pendentes.
 

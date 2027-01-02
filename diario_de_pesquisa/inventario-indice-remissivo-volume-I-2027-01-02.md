@@ -51,3 +51,8 @@ Esta lista é uma **pauta de candidatos para curadoria**, não uma lista de entr
 ## Estado
 
 O índice remissivo **não está editorialmente completo**. A geração técnica MakeIndex pode funcionar, mas isso não substitui a curadoria de conteúdo. Nenhuma entrada fictícia ou página presumida foi adicionada. A revisão visual do índice final depende do PDF atualizado.
+
+
+## Confirmação no artefato build 218
+
+O PDF do build 218 (artefato 18451240600) tem 213 páginas. O índice aparece na página física 213 (página impressa 195) e reproduz exatamente as 12 entradas inventariadas acima. A renderização do índice foi legível, sem entradas cortadas. Isso confirma a geração MakeIndex, mas também confirma que o índice atual cobre somente os termos já indexados nos capítulos 1–4; a lacuna editorial dos capítulos 5–43 permanece.

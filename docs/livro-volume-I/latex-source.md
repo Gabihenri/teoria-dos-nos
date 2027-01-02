@@ -1,5 +1,10 @@
 
 
+### Fechamento da auditoria visual do Capítulo 4 — 02/01/2027
+
+A auditoria visual fechou com 8/8 objetos aprovados quanto à composição. A CI 53227944809 gerou a prova corrigida de paginação; a CI 53228262574 recompilou a fonte após corrigir a referência residual à Figura 4.2. O PDF final contém 16 páginas e todas as fontes estão incorporadas. A página 9 foi inspecionada novamente e a referência aparece corretamente. O documento continua sem tags semânticas (Tagged: no), logo PDF/UA está pendente. A verificação direta da página pública, tradução integral e revisão matemática/editorial independente também permanecem pendentes.
+
+
 ### Auditoria visual da prova corrigida — 02/01/2027
 
 A CI 53227944809 gerou PDF de 16 páginas. As páginas 7–13 foram abertas e os oito objetos visuais foram inspecionados. Mapa, tabela, caixa conceitual, três lemas e proposição foram aprovados visualmente na prova; o Lema 4.1 não se divide mais entre páginas. A Figura 4.2 permanece em correção porque uma referência textual antiga à Figura 4.1 foi detectada e corrigida na fonte (commit 586d867); a CI 53228262574 deve confirmar a correção no PDF. Todas as fontes estão incorporadas. O PDF continua sem tags (Tagged: no), portanto PDF/UA não está implementado. A página pública ainda não foi verificada diretamente.

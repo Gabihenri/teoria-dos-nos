@@ -1,15 +1,14 @@
-# Etapa editorial 050 — reinspeção de produção TN-V-006 e TN-V-009
+# Auditoria visual RI — reinspeção da exportação refinada
 
 **Data:** 02/01/2027  
-**Execução:** 53239032415  
-**Commit-fonte:** b9c7d007e15d38019ae57609aabad46f168a8c0a  
-**Artefato:** volume-i-reidemeister-production-pdf-eps (18441082929)
+**Execução:** 53239777037 (success)  
+**Artefato:** volume-i-reidemeister-production-pdf-eps (18440604688)
 
 ## TN-V-006 — original
-A imagem do PDF mostra lacuna branca desproporcional no ramo subpassante. A continuidade do arco fica difícil de seguir e a ponte sobrepassante não resolve a leitura local com clareza. **CORRIGIR.**
+A lacuna branca foi reduzida e está mais proporcional; o ramo sobrepassante permanece contínuo e a interrupção está localizada no cruzamento. Contudo, a legenda inferior ultrapassa a margem direita e é cortada no PDF. **CORRIGIR**.
 
 ## TN-V-009 — espelhado
-A reflexão está visualmente distinta, mas a mesma lacuna exagerada persiste. A distinção sobre/baixo depende em excesso da legenda. **CORRIGIR.**
+A reflexão está legível, a lacuna é curta e a ponte contínua. A legenda bilíngue inferior também ultrapassa a margem direita e é cortada. **CORRIGIR**.
 
-## Diagnóstico e requisito para próxima versão
-A largura 25 exagerou a interrupção. Redesenhar com gap curto e centrado, apenas ligeiramente maior que a largura do traço, e redesenhar por último o sobrepassante contínuo. Preservar a trajetória, a orientação e o enquadramento; evitar colisão da legenda com o painel. Nenhuma figura liberada.
+## Correção necessária
+Encurtar ou quebrar as legendas em duas linhas e mantê-las dentro da área útil do PDF. Recompilar e inspecionar novamente os dois arquivos. As figuras não entram no livro até aprovação visual individual.

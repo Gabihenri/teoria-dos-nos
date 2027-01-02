@@ -224,3 +224,17 @@ Inspeção da página renderizada: a reflexão é visualmente distinta e a seta 
 **Diagnóstico conjunto:** a alteração para largura 25 não corrigiu o problema; exagerou a interrupção. O próximo desenho deve separar rigorosamente a construção do subpassante (gap curto, centrado no cruzamento e apenas ligeiramente maior que o traço) da sobreposição do sobrepassante (ponte contínua redesenhada por último), sem deslocar a trajetória nem interromper o arco fora da vizinhança imediata do cruzamento. Exigir também orientação inequívoca e enquadramento sem colisão entre legenda e painel.
 
 Ambos permanecem fora do livro. A classificação não é aprovação da topologia nem da isotopia relativa à fronteira.
+
+## 21. TN-V-006 — reinspeção do PDF refinado (execução 53239777037)
+
+**Artefato:** `volume-i-reidemeister-production-pdf-eps`, ID `18440604688`; `reidemeister-I.pdf`.
+
+A lacuna agora está visualmente mais curta e proporcional que na versão de largura 25. O ramo sobrepassante é contínuo e a interrupção do subpassante está localizada no cruzamento. Entretanto, o rótulo explicativo inferior ultrapassa a margem direita da página e é cortado. **Classificação: CORRIGIR** por corte de legenda; não liberar.
+
+## 22. TN-V-009 — reinspeção do PDF refinado (execução 53239777037)
+
+**Artefato:** mesmo artefato; `reidemeister-I-mirror.pdf`.
+
+A lacuna curta e a ponte são mais proporcionais e o curl espelhado está legível. Porém, a legenda inferior também ultrapassa a margem direita e é cortada. A seta do arco simples e a seta do arco espelhado estão visíveis, mas a apresentação bilíngue deixa a legenda longa demais para a largura disponível. **Classificação: CORRIGIR** por corte de legenda; não liberar.
+
+A inspeção não altera o estado de PDF/UA e não prova isotopia ambiente.

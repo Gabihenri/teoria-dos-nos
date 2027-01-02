@@ -12,7 +12,8 @@
 }
 \usepackage{setspace}
 \setstretch{1.12}
-% Allow TeX to improve line breaks without changing mathematical content.\n\\emergencystretch=2em
+% Allow TeX to improve line breaks without changing mathematical content.
+\emergencystretch=2em
 \setlength{\parindent}{1.5em}
 \setlength{\parskip}{0.2em}
 \usepackage{amsmath,mathtools,bm,mathrsfs}
@@ -78,7 +79,12 @@
 \usepackage{makeidx}
 \makeindex
 \usepackage[hidelinks,bookmarksnumbered=true]{hyperref}
-% Keep mathematical notation out of PDF bookmark strings.\n\\pdfstringdefDisableCommands{\\def\\mathbb#1{#1}\\def\\operatorname#1{#1}\\def\\zeta{zeta}}
+% Keep mathematical notation out of PDF bookmark strings.
+\pdfstringdefDisableCommands{%
+  \def\mathbb#1{#1}%
+  \def\operatorname#1{#1}%
+  \def\zeta{zeta}%
+}
 \usepackage[nameinlink,noabbrev]{cleveref}
 \usepackage{edutnbook}
 \hypersetup{

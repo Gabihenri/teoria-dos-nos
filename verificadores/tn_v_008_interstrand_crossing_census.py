@@ -54,7 +54,13 @@ def root_contacts(entries,source,interval):
         for label,(orient,P,U,V) in zip(("A_on_CD","B_on_CD","C_on_AB","D_on_AB"),tests):
             if orient==0:
                 inside=audit.on_closed_segment_at_root(P,U,V,source,interval)
+                products=audit.coordinate_products(P,U,V)
+                coordinate_signs=tuple(prev.sign_at_root(q,source,interval) for q in products)
+                legacy=prev.sign_at_root(
+                    sp.Poly(sp.expand(sum((P[k]-U[k])*(P[k]-V[k]) for k in range(2))),T),
+                    source,interval)<=0
                 print("ROOT_CONTACT_TEST",pair,i,j,label,"inside=",inside,
+                      "legacy_dot=",legacy,"coordinate_signs=",coordinate_signs,
                       "orientation=",orient,"isolator=",interval)
                 if inside:
                     found[pair].append((P,i,j,label))

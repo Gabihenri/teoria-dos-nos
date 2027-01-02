@@ -1,0 +1,3 @@
+# AH.7.886 — comparação direta do falso positivo legado
+
+A CI 53243008017 encontrou 4 contatos geométricos pelo predicado coordenado (AC=2, BC=2), contra cinco esperados no ledger antigo (AC=3, BC=2). A instrumentação anterior mostrava apenas o booleano coordenado. Esta revisão registra, para cada candidato colinear, os sinais exatos dos dois produtos coordenados e o resultado do produto escalar legado. Assim, o caso AC divergente poderá ser classificado como falso positivo do produto escalar (se algum sinal coordenado for positivo) ou como erro de avaliação/associação de raiz (se ambos forem não positivos e ainda assim não agrupado). Nenhuma contagem ou asserção foi alterada.

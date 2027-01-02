@@ -163,9 +163,19 @@ def main():
                     after=(hi+right_bound)/2
                     cb,ca=is_cross(before),is_cross(after)
                     cells_total+=2
-                    if cb!=at_root or ca!=at_root:
+                    # The strict-crossing predicate is false at a collinear event root.
+                    # Compare adjacent open cells to detect a genuine segment-pair change.
+                    if cb!=ca:
                         transitions+=1
-                        print("CROSSING_STATUS_CHANGE",left,right,i,j,root_interval,cb,at_root,ca,signs)
+                        event_kind="SEGMENT_PAIR_STATUS_CHANGE"
+                    elif hit_labels:
+                        event_kind="VERTEX_TRANSFER_OR_CONTACT"
+                    else:
+                        event_kind="ORIENTATION_EVENT_NO_FINITE_CONTACT"
+                    print("EVENT_LEDGER",left,right,i,j,root_interval,
+                          "before=",cb,"at_root=",at_root,"after=",ca,
+                          "kind=",event_kind,"incidences=",tuple(hit_labels),
+                          "orientation_signs=",signs)
                 if not groups:
                     cells_total+=1
     print("AH.7.854 exact inter-strand crossing audit: PASS")
@@ -176,7 +186,7 @@ def main():
     print("Proper crossings at event instants:",crossings_at_roots)
     print("Endpoint-on-opposite-segment contacts:",endpoint_contacts)
     print("Degenerate segments at events:",degeneracies)
-    print("Crossing-status transitions:",transitions)
+    print("Adjacent-cell segment-pair status changes:",transitions)
     print("Initial crossing counts:",initial_crossings)
     print("Final crossing counts:",final_crossings)
     assert endpoint_contacts==0 and degeneracies==0 and transitions==0

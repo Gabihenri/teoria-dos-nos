@@ -107,6 +107,18 @@ def directed_shift_D_along_AB(states,scale):
 
 
 
+def directed_normal_B4_to_C6(states,scale):
+    """Move B vertex 4 normally to C segment 6 to target the first B/C [4,6] event."""
+    counts=tuple(len(states["before"][name]) for name in ("A","B","C"))
+    controls=[[(Q(0),Q(0)) for _ in range(n)] for n in counts]
+    c0=states["before"]["C"][6]; c1=states["after"]["C"][6]
+    d0=states["before"]["C"][7]; d1=states["after"]["C"][7]
+    ux0=d0[0]-c0[0]; uy0=d0[1]-c0[1]
+    ux1=(d1[0]-c1[0])-ux0; uy1=(d1[1]-c1[1])-uy0
+    controls[1][4]=((-scale*uy0,-scale*uy1),(scale*ux0,scale*ux1))
+    return tuple(tuple(row) for row in controls)
+
+
 def directed_normal_D_to_AB(states,scale):
     """Move marked vertex D normally to AB, targeted at the recurring B/C contact.
 
@@ -448,6 +460,19 @@ def main():
         legacy_passed+=int(report["pass"])
     print("LEGACY_CANDIDATES_TESTED:",len(legacy_configs))
     print("LEGACY_CANDIDATES_PASSED:",legacy_passed)
+    print("DIRECTED CONTROL: normal B[4] shift against C[6]; targeted determinant orient(C6,C7,B4).")
+    controls=directed_normal_B4_to_C6(states,1)
+    movie=build_movie(states,controls)
+    started=perf_counter()
+    targeted=audit_candidate(movie)
+    elapsed=perf_counter()-started
+    print(f"DIRECTED B4-normal-C6 scale=1 seconds={elapsed:.3f} pass={targeted['pass']} "
+          f"polynomials={targeted['orientation_polynomials']} root_free={targeted['root_free']} "
+          f"benign={targeted['benign_alignments']} events={len(targeted['all_events'])} "
+          f"failures={len(targeted['failures'])} failures_by_type={targeted['failure_counts']}")
+    print("DIRECTED B4-normal-C6 first_rejecting_event_json:",json.dumps(targeted["first_failure"],sort_keys=True,default=str))
+    print("DIRECTED B4-normal-C6 rejecting_events_json:",json.dumps(targeted["failures"],sort_keys=True,default=str))
+
     print("DIRECTED CONTROL: normal D-shift against AB; targeted condition F_D(t*) != 0.")
     controls=directed_normal_D_to_AB(states,1)
     movie=build_movie(states,controls)

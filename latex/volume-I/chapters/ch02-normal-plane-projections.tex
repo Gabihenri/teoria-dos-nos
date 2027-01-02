@@ -1,0 +1,90 @@
+% Working English translation of docs/pesquisa/02-estudo-de-caso-ah-722.md.
+% This is a local computational case study, not a theorem about ambient isotopy.
+\chapter{Case Study: Projections Between Adjacent Normal Planes}
+\label{ch:normal-plane-projections}
+\index{normal planes}
+\index{orthogonal projection!normal planes}
+
+\section{Local Question}
+
+Consider two consecutive segments of a polygonal arc, with oriented tangent vectors \(d_i,d_{i+1}\in\mathbb{R}^3\). Their normal planes are
+\[
+N_i=d_i^\perp,\qquad N_{i+1}=d_{i+1}^\perp.
+\]
+A natural identification between the normal fibres would be the restriction of the orthogonal projection onto \(N_{i+1}\). The question is whether this choice gives, at each joint, an isomorphism compatible with the chosen orientations.
+
+\section{Definition of the Operator}
+
+For \(d_{i+1}\ne 0\), the orthogonal projection \(P_{i+1}:\mathbb{R}^3\to N_{i+1}\) is
+\[
+P_{i+1}(v)=v-
+\frac{v\cdot d_{i+1}}{d_{i+1}\cdot d_{i+1}}\,d_{i+1}.
+\]
+We restrict this operator to \(N_i\). Given oriented bases
+\((n_i,m_i)\) and \((n_{i+1},m_{i+1})\), let \(M_i\) denote the matrix of
+\[
+P_{i+1}|_{N_i}:N_i\longrightarrow N_{i+1}.
+\]
+
+Since both spaces have dimension two, the restriction is an isomorphism if and only if \(\det M_i\ne0\). The sign of the determinant compares the orientations determined by the chosen bases.
+
+\section{Exact Recorded Data}
+
+The AH.7.722 record reports, for the spatial fixture of AH.683,
+\[
+(d_1\cdot d_2,d_2\cdot d_3,d_3\cdot d_4,d_4\cdot d_5)
+=(0,-4,-3,-4),
+\]
+and the matrices
+\[
+M_1=\begin{pmatrix}1/3&0\\1/6&0\end{pmatrix},
+\qquad
+M_2=\begin{pmatrix}1&1\\0&-1\end{pmatrix},
+\]
+\[
+M_3=\begin{pmatrix}7/10&1/2\\-1/10&-1/2\end{pmatrix},
+\qquad
+M_4=\begin{pmatrix}52/45&-36/5\\-4/15&-4/5\end{pmatrix}.
+\]
+The determinants reported in the record are
+\[
+(0,-1,-3/10,-128/45).
+\]
+
+\section{Independent Arithmetic Audit}
+
+For the fourth matrix, direct calculation gives
+\begin{align*}
+\det M_4
+&=\frac{52}{45}\left(-\frac45\right)
+ -\left(-\frac{36}{5}\right)\left(-\frac4{15}\right)\\
+&=-\frac{208}{225}-\frac{144}{75}\\
+&=-\frac{640}{225}=-\frac{128}{45}.
+\end{align*}
+Thus the reported value agrees with the transcribed matrix. The third matrix gives
+\[
+\det M_3
+=\frac{7}{10}\left(-\frac12\right)
+-\frac12\left(-\frac1{10}\right)
+=-\frac{3}{10}.
+\]
+All four reported values are consistent with the transcribed matrices.
+
+\section{Permitted Conclusion}
+
+The first restriction is not an isomorphism, since its determinant is zero. The other three are invertible and have negative determinant; hence they reverse orientation relative to the chosen bases.
+
+This tests only the specific strategy of using successive orthogonal projections to identify the normal fibres. It does not prove that another orientation-preserving identification cannot exist, does not construct a PL tube, and does not prove ambient isotopy of the arc.
+
+\section{Reproducibility and Provenance}
+
+\begin{itemize}
+  \item Primary record: \texttt{fundamentals/ah-7-722-projecoes-ortogonais-entre-planos-normais-adjacentes-2026-12-22.md}.
+  \item Associated scripts: \texttt{scripts/audit\_normal\_plane\_orthogonal\_projections.py} and its corresponding test.
+  \item Status stated in the primary record: continuous integration pending.
+  \item This chapter is an editorial synthesis; it does not modify the chronological primary record.
+\end{itemize}
+
+\section*{Epistemic Classification}
+
+The calculations are exact values transcribed from the primary record, with a local conclusion about the orthogonal-projection strategy. They do not constitute a theorem about isotopy of arcs. The underlying fixture and its provenance should be checked against the primary record and computational scripts before this case study is used as a premise in a broader argument.

@@ -114,3 +114,38 @@ A comparação independente de 1.576 polinômios encontrou zero coincidências e
 Com a fórmula corrigida, a CI original AH.854 (run `53268655020`) falhou sem qualquer alteração das asserções: 394 pares de segmentos, 432 raízes, 1.039 verificações de células adjacentes, 24 incidências, zero segmentos degenerados e 22 mudanças de estado. Contagens nos extremos: AB 1→1, AC 0→1, BC 1→1. A falha na exigência de zero incidências e zero mudanças é preservada. Portanto, a correspondência anterior 12/16 era baseada em polinômios inadequados e fica **substituída como diagnóstico histórico**, não como conclusão geométrica.
 
 O censo AH.886 está em reexecução com a fórmula corrigida. Sua homologação anterior fica sob auditoria de dependência e não pode ser usada como certificado definitivo até a nova execução e auditoria. A AH.854 continua NÃO HOMOLOGADA. Não se afirma que o resultado 24/22 seja a resposta final: é a saída da primeira CI após a correção, ainda sujeita à auditoria de eventos e de asserções.
+
+## 9. Correspondência corrigida completa — 12 pontos geométricos
+
+Com a fórmula corrigida, a saída do ledger run 13 identifica 11 pontos interiores. Cada ponto tem duas incidências segmentares e duas mudanças de estado opostas. A tabela registra o isolador racional da raiz global, o par de fios, os pares de segmentos zero-based e a identidade do vértice comum.
+
+| Evento global | Isolador racional (t) | Fios | Segmentos adjacentes | Identidade geométrica | Coordenadas do ponto |
+|---:|---|---|---|---|---|
+| 26 | (1244137/11534051, 1333863/12365876) | B–C | B[3]×C[1], B[3]×C[2] | C[2] passa pelo segmento B[3] | (x=-42775t/2068-775/44); (y=35723t/1551+1439/33) |
+| 32 | (1305639/10178650, 1721548/13421041) | A–C | A[2]×C[4], A[2]×C[5] | C[5] passa pelo segmento A[2] | (x=-18427t/1384-15093/692); (y=29179t/1384+2386/173) |
+| 44 | (319531/1757674, 10433601/57393083) | A–C | A[1]×C[4], A[2]×C[4] | A[2] passa pelo segmento C[4] | (x=14067801t/512080-409013/13840); (y=81349/3460-2788473t/128020) |
+| 54 | (2676187/11743536, 2492492/10937453) | A–C | A[0]×C[4], A[1]×C[4] | A[1] passa pelo segmento C[4] | (x=4328t/185-154/5); (y=128/5-23969t/1665) |
+| 57 | (6170494/25622871, 6423119/26671892) | A–C | A[0]×C[3], A[0]×C[4] | C[4] passa pelo segmento A[0] | (x=-371869t/28520-14091/620); (y=5408977t/256680+2928/155) |
+| 84 | (5918128/14811961, 5950313/14892514) | B–C | B[2]×C[2], B[3]×C[2] | B[3] passa pelo segmento C[2] | (x=333193t/14766-11200/321); (y=6496/107-185931t/4922) |
+| 90 | (5239601/12373501, 6502660/15356259) | B–C | B[2]×C[2], B[2]×C[3] | C[3] passa pelo segmento B[2] | (x=-117943t/5888-4575/256); (y=3434209t/105984+15921/512) |
+| 99 | (1624793/3547849, 19437054/42442165) | B–C | B[1]×C[3], B[2]×C[3] | B[2] passa pelo segmento C[3] | (x=3391t/132-1717/44); (y=8053/132-24953t/660) |
+| 113 | (6002881/10902333, 6573477/11938640) | B–C | B[0]×C[3], B[1]×C[3] | B[1] passa pelo segmento C[3] | (x=14415t/506-1979/44); (y=8161/132-9217t/253) |
+| 168 | (6677491/7805653, 12217018/14281083) | A–C | A[0]×C[2], A[0]×C[3] | C[3] passa pelo segmento A[0] | (x=-117943t/5888-4575/256); (y=3434209t/105984+15921/512) |
+| 188 | (8621853/9443627, 16639769/18225754) | B–C | B[0]×C[3], B[0]×C[4] | C[4] passa pelo segmento B[0] | (x=-371869t/28520-14091/620); (y=5408977t/256680+2928/155) |
+
+**Ponto de fronteira adicional:** em (t=0), A–C, pares A[2]×C[5] e A[3]×C[5] têm a mesma incidência no vértice A[3], com coordenadas ((-7205/346,1538/173)). São duas incidências de segmentos adjacentes, mas um único ponto geométrico de fronteira e nenhuma transição entre duas células interiores.
+
+### Contabilidade reconciliada
+
+- 11 pontos interiores distintos × 2 incidências = 22 incidências interiores.
+- 11 pontos interiores × 2 mudanças opostas = 22 transições locais.
+- 1 ponto de fronteira (t=0) × 2 incidências segmentares = 2 registros de fronteira.
+- Total: **12 pontos geométricos distintos**, **24 registros de incidência segmentar** e **22 transições**.
+
+Os 22 pares de transições são exatamente as duas incidências adjacentes listadas em cada uma das 11 linhas interiores. Não há uma transição adicional para o ponto de fronteira (t=0), pois ele é uma condição do estado inicial, não um evento interior do parâmetro.
+
+### Leitura geométrica e limite topológico
+
+Em cada evento interior, um vértice de uma das poligonais incide em um segmento da outra; os dois pares de segmentos adjacentes trocam os estados `true/false` e `false/true`. O censo corrigido verifica que o cruzamento geométrico por par de fios é preservado nas células abertas imediatamente adjacentes. Isso demonstra a transferência do cruzamento na **projeção PL** para esses eventos.
+
+Não demonstra, por si só, que a altura over/under permaneça coerente no evento, nem que não exista colisão espacial tridimensional, nem que o filme se estenda a uma isotopia ambiente. A conclusão topológica permanece condicional a essas verificações.

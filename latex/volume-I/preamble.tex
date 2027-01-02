@@ -16,6 +16,8 @@
 \setlength{\parskip}{0.2em}
 \usepackage{amsmath,mathtools,bm,mathrsfs}
 \numberwithin{equation}{chapter}
+% newtxmath defines the QED box; release it for amsthm's standard definition.
+\let\openbox\relax
 \usepackage{amsthm}
 \theoremstyle{plain}
 \newtheorem{theorem}{Theorem}[chapter]

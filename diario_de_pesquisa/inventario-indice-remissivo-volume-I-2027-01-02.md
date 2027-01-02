@@ -421,3 +421,12 @@ Wh(C15) permanece em aberto; nenhum resultado algébrico auxiliar é tratado com
 - O artefato Pages foi extraído e o HTML gerado para livro-volume-I/index.html foi inspecionado. Ele contém a mensagem editorial de 250 macros e o link para o inventário. Contudo, foi encontrada uma frase histórica contraditória no próprio texto publicado dizendo que os capítulos 41–43 ainda estavam pendentes; a fonte foi corrigida depois do artefato 5207 e exige uma nova publicação.
 - A tentativa de acesso direto ao site público continua retornando “URL is not accessible via this tool”. O artefato HTML confirma o conteúdo produzido pelo workflow, não substitui a verificação HTTP direta do endereço público.
 - O próximo Pages deve publicar a correção dessa frase histórica e atualizar os resultados do build 288. O build 289, em execução na última consulta, usa a mesma versão dos capítulos do build 288 e inclui a atualização do README; sua conclusão deve ser registrada separadamente.
+
+
+### Build 289 — reprodução da validação após atualização editorial
+
+- Build 289: run 53264774437, sucesso, commit a9b7361b4f165a04e91d837fdca74642649e7a78, artefato 18452625609.
+- PDF de 217 páginas, Tagged: no. O texto extraído não contém as duas strings literais removidas no capítulo 35.
+- Confirma novamente as entradas dos capítulos 41–43 no índice. O PDF 289 mantém o mesmo número de páginas e os mesmos quatro overfulls do build 288; a inspeção visual detalhada das páginas 215–217 do build 288 permanece representativa da composição, embora os arquivos PDF dos dois builds não sejam byte a byte idênticos.
+- BibTeX sem warnings; log mestre sem referências/citações indefinidas. Permanecem avisos hyperref relativos a tokens em strings PDF e avisos de substituição de tamanho de fonte; acessibilidade estrutural não certificada.
+- Pages 5208 (run 53264994514, commit 8fd23692) ainda estava em execução; Pages 5209 (run 53265006025, commit 06331fa4), que contém a correção da frase histórica na página-fonte, estava pendente. A verificação direta do site público continuou inacessível.

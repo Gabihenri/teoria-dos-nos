@@ -208,7 +208,7 @@ jobs:
           test -d site/fundamentos
           test -d site/fundamentals
           test -d site/bibliografia
-          test -s site/certificados/index.html
+          test -s site/certificados.html
 
       - name: Configurar Pages
         uses: actions/configure-pages@v5

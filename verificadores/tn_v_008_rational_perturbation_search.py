@@ -284,7 +284,7 @@ def main():
     print("Common subdivision vertices per strand:",counts)
     print("Candidate family: affine interpolation + t(1-t)Q_i(t), rational Q_i")
     configs=[(degree,mode,scale) for degree in (1,2,3)
-             for mode in ("independent","sparse") for scale in (1,3)]
+             for mode in ("independent","sparse") for scale in (1,3,7,11)]
     passed=[]
     for degree,mode,scale in configs:
         controls=polynomial_candidate_vectors(counts,degree,scale,mode)

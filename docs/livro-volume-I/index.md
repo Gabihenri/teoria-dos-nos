@@ -4,6 +4,8 @@
 
 **Auditoria visual de continuidade (02/01/2027):** inspeção registrada para as páginas físicas 185–210 do artefato LaTeX `18450845666` (commit `186f2df9`). A composição observada foi considerada legível; a reinspeção no PDF do HEAD atual permanece pendente porque correções posteriores nos capítulos 39, 41 e 43 e nos caminhos de proveniência ainda não foram recompiladas. Ver [auditoria dedicada dos capítulos 38–43](../../diario_de_pesquisa/auditoria-visual-continuidade-capitulos-38-43-2027-01-02.md).
 
+**Auditoria bibliográfica:** inventário de 21 chaves e correção de `Queffelec2025` documentados em [auditoria das referências BibTeX](../../diario_de_pesquisa/auditoria-bibliografica-references-bib-21-chaves-2027-01-02.md). A revalidação da compilação após essa correção está registrada em [REVALIDATION-BIBLIOGRAPHY](../../latex/volume-I/REVALIDATION-BIBLIOGRAPHY-2027-01-02.md).
+
 ## Plano editorial aprovado
 
 1. Primeira tentativa: Springer Nature.

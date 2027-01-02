@@ -21,7 +21,7 @@
 | Capítulos 35–43 | Planejamento editorial proposto; ainda sem arquivos de capítulo |
 | Proposta em inglês | Rascunho inicial; campos do formulário Springer mapeados, dados do autor pendentes |
 | Matriz de capítulos 1–43 | Criada; estados e lacunas explicitados |
-| Fonte LaTeX do Volume I | Capítulos 1–5 possuem arquivos .tex de trabalho; capítulos 1–3 foram convertidos e precisam de revisão matemática/editorial independente; capítulo 4 permanece amostra de trabalho; capítulo 5 está integrado tecnicamente ao main.tex como tradução inglesa de trabalho; permanece sem liberação editorial integral, aguardando revisão matemática/bibliográfica e auditoria dos demais elementos. Capítulos 6–34 ainda requerem conversão/revisão; 35–43 não existem. PDF/UA pendente. |
+| Fonte LaTeX do Volume I | Capítulos 1–6 possuem arquivos .tex de trabalho; capítulo 6 foi convertido e incluído no main.tex após o capítulo 5. Capítulos 1–3 precisam de revisão matemática/editorial independente; capítulo 4 permanece amostra de trabalho; capítulos 5–6 permanecem sem liberação editorial integral. Capítulos 7–34 ainda requerem conversão/revisão; 35–43 não existem. PDF/UA pendente. |
 | Bibliografia BibTeX | references.bib criado com três referências cujos metadados já foram auditados; expansão condicionada à auditoria das fontes. |
 | Diagramas vetoriais | 4 SVG diretamente relacionados aos fundamentos; 1 figura técnica adicional |
 | Numeração editorial de equações | Padronizada por capítulo no preâmbulo LaTeX; revisão de conteúdo permanece necessária. |
@@ -43,6 +43,7 @@
 - [Auditoria editorial dos capítulos 1–6](audit-capitulos-01-06.md)
 - [Auditoria da tradução inglesa do capítulo 4](ch04-translation-audit.md)
 - [Auditoria da tradução inglesa do capítulo 5](ch05-translation-audit.md)
+- [Auditoria da conversão LaTeX do capítulo 6](../../diario_de_pesquisa/auditoria-capitulo-06-fonte-e-conversao-latex-2027-01-02.md) — revisão matemática, bibliográfica e visual pendente.
 - [Manuscritos ingleses de trabalho — capítulos 4 e 5](../../manuscrito/en/README.md)
 - [Auditoria matemática dos movimentos I–III](reidemeister-math-audit.md)
 - [Verificação exata do Reidemeister II](../../diario_de_pesquisa/etapa-editorial-livro-volume-I-009-verificacao-exata-reidemeister-II-2027-01-01.md)

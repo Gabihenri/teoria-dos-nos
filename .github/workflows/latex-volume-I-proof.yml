@@ -76,6 +76,18 @@ jobs:
           test -s latex/volume-I/ch05-table-smoke.pdf
           test -s latex/volume-I/ch05-table-context-smoke.pdf
           test -s latex/volume-I/reidemeister-I-visual-smoke.pdf
+      - name: Check master log for unresolved references and citations
+        shell: bash
+        run: |
+          set -euo pipefail
+          if grep -E 'There were undefined references|There were undefined citations|LaTeX Warning: Reference .* undefined|Package natbib Warning: Citation .* undefined' latex/volume-I/main.log; then
+            echo "Unresolved cross-references or citations remain in the master PDF."
+            exit 1
+          fi
+          if grep -F '??' latex/volume-I/main.log; then
+            echo "Suspicious ?? token found in master log."
+            exit 1
+          fi
       - name: Upload proof PDF and build logs
         uses: actions/upload-artifact@v4
         with:

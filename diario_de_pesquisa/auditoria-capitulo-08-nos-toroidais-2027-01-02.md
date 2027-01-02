@@ -4,7 +4,7 @@
 **Fonte primária auditada:** `docs/pesquisa/08-nos-toroidais-parametrizacao-superficies-seifert.md`  
 **Blob SHA da fonte auditada:** `d828e3f3fc35775ee70c030320ccb322f0d4ca48`  
 **Escopo:** definições, parametrização, embedding, trança, algoritmo de Seifert, Euler/gênero, exemplos, script e referências.  
-**Classificação:** **CORRIGIR ANTES DA LIBERAÇÃO EDITORIAL**. Núcleo matemático consistente; há lacunas de explicitação geométrica e bibliográfica.
+**Classificação:** **CORRIGIR ANTES DA LIBERAÇÃO EDITORIAL**. Núcleo coprimo consistente; foi detectada e corrigida uma afirmação errada sobre o caso não coprimo, além de ajustes de convenção e bibliografia.
 
 ## 1. Definições e convenções
 
@@ -21,7 +21,7 @@ A equação do toro de suporte está correta:
 ]
 A hipótese (R>r) evita o eixo e permite recuperar as duas fases angulares.
 
-**Ajuste editorial necessário:** explicitar que o toro está orientado e que a convenção de trança positiva é escolhida compatível com a orientação usada na parametrização. A identificação de “destro” depende da orientação ambiente e da orientação do toro; não deve ficar implícita apenas pela palavra “positiva”.
+**Ajuste aplicado:** a versão LaTeX explicita que a orientação do toro e do espaço ambiente fixa a convenção de trança positiva; não afirma destreza sem essa escolha.
 
 ## 2. Prova de embedding
 
@@ -97,3 +97,4 @@ A lista original cita Rolfsen, Adams e Birman, mas sem edição/páginas/teorema
 4. Não alterar ou homologar etapas AH por causa desta auditoria editorial.
 
 **Resultado:** auditoria registrada como **CORRIGIR ANTES DA LIBERAÇÃO EDITORIAL**; conversão LaTeX preparada como versão de trabalho.
+\n\n## 10. Execução editorial nesta rodada\n\n- Corrigida a afirmação não coprima sobre a parametrização; a fonte real e o arquivo LaTeX agora separam o nó parametrizado (caso coprimo) do fecho da trança com d componentes.\n- Criado `latex/volume-I/chapters/ch08-torus-knots-seifert-surfaces.tex`.\n- Adicionadas entradas BibTeX para Lickorish, Birman, Rolfsen e Adams; Lickorish Theorem 8.6 é citado para a minimalidade do gênero.\n- Capítulo 8 incluído em `latex/volume-I/main.tex` como capítulo de trabalho.\n- A inclusão não representa homologação: compilação, referências, inspeção visual e revisão matemática/editorial permanecem pendentes.\n

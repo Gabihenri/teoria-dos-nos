@@ -112,3 +112,10 @@ The full item inventory and audit criteria are in diario_de_pesquisa/auditoria-v
 ## Uso de ferramentas de IA — decisão editorial pendente
 
 As diretrizes atuais da Springer Nature informam que modelos de IA não podem figurar como autores e que o uso de LLM para geração de conteúdo deve ser documentado nos agradecimentos de monografias; recomendam discutir o uso com o contato editorial. Como houve assistência de IA na organização e redação de materiais, o autor deve decidir a declaração apropriada e confirmar a redação/escopo com a editora antes de submissão. A política é específica da Springer Nature e deve ser reconsultada no momento da proposta: https://www.springernature.com/gp/authors/publish-a-book/manuscript-guidelines
+
+
+## Chapter 1 conversion checkpoint — 2027-01-02
+
+`chapters/ch01-program-and-method.tex` is a first-pass English LaTeX conversion of `docs/pesquisa/01-programa-e-metodo.md`. The conversion preserves the source's mathematical distinctions: ambient isotopy, proper arcs/tangles, smooth versus PL categories, claim-status hierarchy, and the separation between chronological AH records and book-level synthesis.
+
+The chapter is intentionally marked as a working translation. It has not received independent mathematical or language review, and its bibliography has not been expanded. The main proof now includes Chapter 1 before the existing Chapter 4 sample; Chapters 2–3 and 5–34 remain unconverted. The Chapter 5 visual gate remains in force.

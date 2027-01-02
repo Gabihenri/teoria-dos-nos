@@ -1,0 +1,76 @@
+% Working English translation of docs/pesquisa/01-programa-e-metodo.md.
+% Not yet independently reviewed for mathematical content or language.
+\chapter{Program and Mathematical Method}
+\label{ch:program-and-method}
+\index{mathematical method}
+\index{knot theory!program and method}
+
+\section{Central Object}
+
+A knot will be treated as an ambient-isotopy class of embeddings
+\[
+K:S^1\hookrightarrow S^3.
+\]
+A link with \(m\) components is the image of an embedding of the disjoint union of \(m\) circles. For problems with endpoints, the appropriate object may instead be a proper arc or a tangle. One must not close an arc arbitrarily and then transfer conclusions about the resulting link back to the original relative problem.
+
+The choice between the smooth and PL categories is part of the mathematical data. A proof in the smooth category is not, without an additional argument, a PL proof. Likewise, results for tame embeddings do not automatically cover wild embeddings.
+
+\section{Hierarchy of Mathematical Claims}
+
+The project distinguishes the following epistemic labels. They are not interchangeable.
+
+\begin{description}
+  \item[Definition.] Fixes an object or convention. It does not authorize conclusions beyond that definition.
+  \item[Lemma or proposition.] A statement proved under explicit hypotheses; it cannot be generalized without proof.
+  \item[Theorem.] A result established with verifiable dependencies. The label does not by itself establish novelty.
+  \item[Computationally verified.] Code and tests confirm specified instances or properties. This is not a proof of a universal statement.
+  \item[Numerical evidence.] A pattern observed in data or simulation. It does not establish exactness or proof.
+  \item[Conjecture.] A statement for which a proof is not yet available. It must not be presented as a result.
+  \item[Under investigation.] An incomplete question or construction, with neither a positive nor a negative conclusion.
+\end{description}
+
+A successful continuous-integration run has meaning only relative to the test's content, its encoded hypotheses, the independence of the verifier, and the exact commit on which it ran.
+
+\section{Minimum Structure of a Mathematical Demonstration}
+
+Every mathematical result developed as a book chapter should contain the following elements:
+\begin{enumerate}
+  \item \textbf{Context and motivation:} the problem being addressed and why it arises.
+  \item \textbf{Definitions and conventions:} spaces, categories, orientations, parametrizations, and equivalence relations.
+  \item \textbf{Hypotheses:} every condition used, including genericity, compactness, regularity, and boundary conditions.
+  \item \textbf{Statement:} quantifiers and conclusion without ambiguity.
+  \item \textbf{Proof:} a chain of implications, justification of each step, and identification of external results.
+  \item \textbf{Dependencies:} preceding lemmas and bibliographic references.
+  \item \textbf{Examples and counterexamples:} tests of scope and limitations.
+  \item \textbf{Audit:} code, data, certificates, and tests, where applicable.
+  \item \textbf{Limitations:} what the proof does not establish.
+\end{enumerate}
+
+\section{Mathematical Lines and Their Interfaces}
+
+\subsection{Knot and Link Topology}
+
+The relevant equivalence is ambient isotopy. Regular diagrams are planar representations supplemented by over/under data. The Reidemeister theorem relates equivalence of tame links to finite sequences of local moves of types I, II, and III, together with planar isotopy. The project keeps smooth and PL arguments separate.
+
+\subsection{Proper Arcs and Tangles}
+
+For open strands, the boundary and endpoints are part of the problem. Isotopy relative to the boundary is stronger than an equivalence obtained after closing the arcs. Any auxiliary closure must be accompanied by a proof that the conclusion is independent of the chosen closure.
+
+\subsection{PL Geometry and Regular Neighborhoods}
+
+An abstract triangulation of a PL ball does not, by itself, identify a particular spatial embedding with a standard arc. One must verify the concrete realization, simplex intersections, face compatibility, and extension of the equivalence to the ambient space.
+
+\subsection{Group Actions and Stabilizers}
+
+When a braid group acts on classes of tangles or multicurves, the group, object space, action homomorphism, kernel, and stabilizer must all be specified. A stabilizer computed for an invariant may be larger than the geometric stabilizer of the object. Incomplete invariants do not automatically classify tangles.
+
+\section{Synthesis Policy}
+
+The AH records remain a chronological technical notebook. An integrated publication must select coherent families of results, reconstruct their dependencies, and only then present them as chapters. The stage numbering must not be converted into theorem numbering: stage identifiers are audit references, not a hierarchy of mathematical importance.
+
+\section{Starting References}
+
+Sources and bibliographic caveats are collected in the project's bibliography. The initial list includes works by Rolfsen, Lickorish, Kawauchi, Prasolov and Sossinsky, and Queffelec on the Reidemeister theorem. Their presence in the list does not mean that every project claim has been checked against each source.
+
+\section*{Editorial and Epistemic Status}
+This chapter is a working English translation of the Portuguese programmatic document. Its purpose is to establish the project's vocabulary and standards of evidence. It is not a theorem chapter and makes no claim of original mathematical results. The translation, terminology, and bibliographic references require independent review before submission.

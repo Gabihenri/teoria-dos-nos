@@ -10,10 +10,11 @@
 \thispagestyle{empty}
 \cleardoublepage
 \chapter*{Editorial status}
-This is the first LaTeX proof of the Volume I workflow. Chapter 4 is converted from the existing English working translation. It is not yet mathematically or linguistically approved for submission. Figures are illustrative source artwork and remain subject to independent mathematical review.
+This is the first LaTeX proof of the Volume I workflow. Chapter 1 is a working English conversion of the programmatic source; Chapter 4 remains the converted sample chapter. Neither is yet mathematically or linguistically approved for submission. Figures remain subject to independent mathematical and visual review.
 \tableofcontents
 \mainmatter
-% The proof build includes chapter 4 only; preserve its manuscript numbering.
+\include{chapters/ch01-program-and-method}
+% Preserve manuscript numbering for the existing Chapter 4 sample.
 \setcounter{chapter}{3}
 \include{chapters/ch04-reidemeister-moves}
 \backmatter

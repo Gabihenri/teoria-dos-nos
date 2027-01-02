@@ -131,3 +131,14 @@ A run `53272149134` é aprovação de execução do verificador, não homologaç
 Após a classificação das seis primeiras perturbações, ampliei o gerador para mais seis controles: três perfis `independent` com escalas 1, 2 e 4, usando coeficientes modulares distintos por fio e vértice, e três perfis `sparse` nas mesmas escalas, com impulsos em vértices interiores diferentes por fio. Os extremos continuam fixos por construção. A família ainda tem (Q_i) constante em (t); não abrange polinômios gerais (Q_i(t)).
 
 A ampliação foi commitada em `dddada07c7bb37af0a32529612f493761c868b5a`. **Os resultados dos seis novos controles ainda não foram executados/confirmados nesta nota.** A CI disparada pelo commit deverá reportar os 12 casos e o classificador exato; até essa execução, os novos seis permanecem sem classificação.
+
+
+### Resultado da ampliação — CI 53272914561
+
+A execução concluiu com sucesso e testou 12 candidatos (os seis controles iniciais mais três perfis `independent` e três `sparse`):
+- `independent`: escalas 1, 2 e 4;
+- `sparse`: escalas 1, 2 e 4.
+
+**Resultado:** 12 testados; 0 aprovados. Nos seis novos candidatos, a primeira falha continua sendo a incidência no par AB, segmentos 1/0, com sinais ((-1,0,-1,-1)), extremo D certificado no interior de AB e multiplicidade um da raiz. Assim, o classificador identifica o mesmo tipo de contato vértice–interior nos seis novos casos.
+
+O resultado estende a rejeição a esses 12 controles determinísticos. Não constitui busca exaustiva sobre todos os vetores racionais, não abrange (Q_i(t)) de grau positivo e não demonstra inexistência de filmes admissíveis. A execução bem-sucedida valida o procedimento implementado dentro do escopo, mas não prova que o classificador detecte todos os tipos de incidência possíveis em toda a família.

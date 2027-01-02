@@ -1025,3 +1025,8 @@ A CI 53226147676 gerou e validou um PDF de prova de 16 páginas para o capítulo
 
 
 Atualização 02/01/2027: a CI 53226441201 (run 32) também passou com os estilos PT/EN corrigidos e smoke test compilado. O artefato 18436442438 confirma o PDF de prova de 16 páginas com fontes incorporadas. A CI 53226457543 identificou apenas um erro de caminho do smoke test, corrigido no workflow; nova execução 53226753380 está em andamento. A auditoria AH.885 segue sem conclusão.
+
+
+## AH.7.885 — homologada (02/01/2027)
+
+A CI 53226088409 passou após auditoria adicional de simplicidade e orientação. Os seis arcos físicos/alvos são simples e se encontram apenas nos extremos; as seis lentes foram trianguladas exatamente (69 triângulos). Em cada lente, a orientação dos mapas PL é uniforme: quatro são reversores e duas preservadores, todos homeomorfismos. As isotopias PL relativas aos extremos, combinadas com as alturas disjuntas de AH.858 e a ponte AH.882, dão isotopia ambiente do tangle TN-V-008 relativa à fronteira do cilindro. Ver [relatório AH.7.885](diario_de_pesquisa/etapa-583cz3ah7-885-tn-v-008-isotopia-pl-arcos-explicita-2027-01-02.md).

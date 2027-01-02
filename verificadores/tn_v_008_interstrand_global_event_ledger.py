@@ -1,0 +1,119 @@
+#!/usr/bin/env python3
+"""AH.7.854 diagnostic: exact global algebraic-time ledger for inter-strand events.
+
+This is diagnostic only. It does not relax or replace the AH.854 assertions.
+"""
+from pathlib import Path
+import importlib.util
+import sympy as sp
+
+ROOT=Path(__file__).resolve().parents[1]
+SOURCE=ROOT/"verificadores"/"tn_v_008_interstrand_crossing_audit.py"
+spec=importlib.util.spec_from_file_location("audit",SOURCE)
+audit=importlib.util.module_from_spec(spec); spec.loader.exec_module(audit)
+inc=audit.inc
+inv=audit.inv
+T=audit.T
+
+PAIRS=(("A","B"),("A","C"),("B","C"))
+
+
+def event_records():
+    states=inv.states_on_common_disk()
+    records=[]
+    for left,right in PAIRS:
+        p0,p1=states["before"][left],states["after"][left]
+        q0,q1=states["before"][right],states["after"][right]
+        for i in range(len(p0)-1):
+            for j in range(len(q0)-1):
+                A=inc.moving(p0[i],p1[i]); B=inc.moving(p0[i+1],p1[i+1])
+                C=inc.moving(q0[j],q1[j]); D=inc.moving(q0[j+1],q1[j+1])
+                polys=(
+                    inv.orient_poly(p0[i],p1[i],p0[i+1],p1[i+1],q0[j],q1[j]),
+                    inv.orient_poly(p0[i],p1[i],p0[i+1],p1[i+1],q0[j+1],q1[j+1]),
+                    inv.orient_poly(q0[j],q1[j],q0[j+1],q1[j+1],p0[i],p1[i]),
+                    inv.orient_poly(q0[j],q1[j],q0[j+1],q1[j+1],p0[i+1],p1[i+1]),
+                )
+                groups,_=audit.root_groups(polys)
+                for lo,hi,group in groups:
+                    source=group[0][0]; interval=(lo,hi)
+                    signs=tuple(inc.prev.sign_at_root(z,source,interval) for z in polys)
+                    tests=(
+                        ("A_on_CD",signs[2],A,C,D),
+                        ("B_on_CD",signs[3],B,C,D),
+                        ("C_on_AB",signs[0],C,A,B),
+                        ("D_on_AB",signs[1],D,A,B),
+                    )
+                    contacts=[]
+                    for label,orientation,P,U,V in tests:
+                        if orientation==0 and audit.on_closed_segment_at_root(P,U,V,source,interval):
+                            contacts.append(label)
+                    def cross(t):
+                        vals=tuple(audit.sign(z,t) for z in polys)
+                        return audit.strict_cross(vals)
+                    left_bound=groups[groups.index((lo,hi,group))-1][1] if groups.index((lo,hi,group)) else sp.Rational(0)
+                    k=groups.index((lo,hi,group))
+                    right_bound=groups[k+1][0] if k+1<len(groups) else sp.Rational(1)
+                    before=(left_bound+lo)/2
+                    after=(hi+right_bound)/2
+                    records.append({
+                        "pair":(left,right),"segments":(i,j),
+                        "lo":lo,"hi":hi,"polys":polys,"source":source,
+                        "contacts":tuple(contacts),"before":cross(before),
+                        "after":cross(after),"signs":signs,
+                    })
+    return records
+
+
+def same_root(a,b):
+    lo=max(a["lo"],b["lo"]); hi=min(a["hi"],b["hi"])
+    if lo>hi: return False
+    return any(audit.shared_root(p,q,lo,hi)
+               for p in a["polys"] for q in b["polys"])
+
+
+def global_groups(records):
+    groups=[]
+    for rec in records:
+        matches=[g for g in groups if any(same_root(rec,x) for x in g)]
+        if not matches:
+            groups.append([rec]); continue
+        base=matches[0]; base.append(rec)
+        for other in matches[1:]:
+            base.extend(other); groups.remove(other)
+    groups.sort(key=lambda g:max(x["lo"] for x in g))
+    return groups
+
+
+def main():
+    records=event_records()
+    groups=global_groups(records)
+    print("AH.7.854 GLOBAL ALGEBRAIC EVENT LEDGER — DIAGNOSTIC ONLY")
+    print("Segment-pair event records:",len(records))
+    print("Distinct global algebraic event times:",len(groups))
+    total_contacts=0; total_transitions=0
+    for k,g in enumerate(groups,1):
+        lo=max(x["lo"] for x in g); hi=min(x["hi"] for x in g)
+        if lo>hi:
+            raise AssertionError("global root cluster has empty isolator intersection")
+        contacts=[x for x in g if x["contacts"]]
+        transitions=[x for x in g if x["before"]!=x["after"]]
+        total_contacts+=sum(len(x["contacts"]) for x in contacts)
+        total_transitions+=len(transitions)
+        print("GLOBAL_ROOT",k,"isolator=",(str(lo),str(hi)),
+              "records=",len(g),"contact_records=",len(contacts),
+              "contact_incidences=",sum(len(x["contacts"]) for x in contacts),
+              "transition_records=",len(transitions))
+        for x in g:
+            if x["contacts"] or x["before"]!=x["after"]:
+                print("  LOCAL",x["pair"],"segments=",x["segments"],
+                      "before=",x["before"],"after=",x["after"],
+                      "contacts=",x["contacts"],"signs=",x["signs"])
+    print("TOTAL endpoint incidences:",total_contacts)
+    print("TOTAL segment-pair status changes:",total_transitions)
+    print("NOTE: incidence and transition totals are different observables.")
+    print("NOTE: this ledger does not certify AH.854 or change its acceptance tests.")
+
+
+if __name__=="__main__":
+    main()

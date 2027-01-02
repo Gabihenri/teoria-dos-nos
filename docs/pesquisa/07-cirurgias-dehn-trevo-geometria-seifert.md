@@ -53,7 +53,7 @@ A classificação da geometria total exige considerar conjuntamente χ_orb e e, 
 | 6 | 0 | euclidiana | Caso euclidiano |
 | ≥7 | <0 | hiperbólica | Base hiperbólica |
 
-O caso Δ=0 deve ser separado: a cirurgia é paralela à fibra e não corresponde a uma base S²(2,3,0). Moser (1971, Proposição 4) identifica esse preenchimento como uma soma conexa de espaços lenticulares; a escrita dos parâmetros depende da convenção de orientação e será mantida apenas após cotejo dessa convenção. A Etapa 557 registra a redutibilidade.
+O caso Δ=0 deve ser separado: a cirurgia é paralela à fibra e não corresponde a uma base S²(2,3,0). Moser (1971, Proposição 4) identifica, na notação de cirurgia do artigo, a soma conexa L(3,2) # L(2,3) para o trevo K(3,2). A conversão auditada da inclinação do projeto é p_M=Q e q_M=-P; quando Δ=0 e (P,Q) é primitivo, (P,Q)=±(6,1), que corresponde ao caso σ=0 de Moser. A identificação dos fatores deve ser lida com a convenção de orientação de Moser; não se afirma aqui uma identificação orientada adicional. A Etapa 557 registra a redutibilidade.
 
 ## 4. Exemplos calculados
 
@@ -123,7 +123,7 @@ O gráfico 3D serve para inspecionar a curva e suas projeções. Cruzamentos apa
 
 ## 8. Estado epistemológico e fontes internas
 
-**Auditado contra literatura:** a fibra regular 6μ+λ, confirmada por Hanselman–Rasmussen–Watson (2022, p. 951), e a conversão das convenções de Moser para a multiplicidade |P-6Q|, conforme a Etapa 557.
+**Auditado contra literatura:** a fibra regular 6μ+λ, confirmada por Hanselman–Rasmussen–Watson (2022, p. 951), e a conversão das convenções de Moser para a multiplicidade |P-6Q| e o caso redutível Δ=0, conforme a Etapa 557.
 
 **Identidades algébricas:** as fórmulas de χ_orb e |e| são avaliadas exatamente nos exemplos da tabela.
 

@@ -134,7 +134,7 @@ def audit_candidate(movie):
                         if report["first_failure"] is None:
                             report["first_failure"]=(f"inter:{left}{right}",i,j,k,
                                 "identically zero" if sp.Poly(p,T).is_zero else
-                                f"{sp.Poly(p,T).count_roots(0,1)} roots in (0,1)")
+                                f"{sp.Poly(p,T).count_roots(0,1)} roots in (0,1); {root_diagnostic(p)}")
                     else: report["root_free"]+=1
     # Self-intersections: nonadjacent segment pairs only.
     for name,P in movie.items():
@@ -156,7 +156,7 @@ def audit_candidate(movie):
             report["orientation_polynomials"]+=1
             if not exact_no_roots(turn) and report["first_failure"] is None:
                 report["first_failure"]=(f"degenerate:{name}",i-1,i,0,
-                    "turn determinant has a root in (0,1)")
+                    f"turn determinant has a root in (0,1); {root_diagnostic(turn)}")
             elif exact_no_roots(turn): report["root_free"]+=1
     report["pass"]=report["first_failure"] is None
     return report

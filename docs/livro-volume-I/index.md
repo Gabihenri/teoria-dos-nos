@@ -194,3 +194,8 @@ A validação encontrou um parser incorreto de pdffonts e duplicação de ambien
 ### Aditamento — CI com preâmbulo PT/EN (02/01/2027)
 
 A CI 53226441201 (run 32) passou com o preâmbulo e os estilos de ambientes matemáticos PT/EN corrigidos; smoke test também passou. Artefato 18436442438: PDF de 16 páginas, fontes incorporadas, bibliografia e índice gerados. A CI 53226457543 falhou apenas no caminho de busca de preâmbulo do smoke test ao mudar para a pasta tests; workflow corrigido para usar working_directory=latex/volume-I e saída math-environments-smoke.pdf no diretório de trabalho. CI 53226753380 está em execução para validar o caminho/artefato corrigidos. PDF/UA segue pendente.
+
+
+### CI final do pipeline LaTeX — 02/01/2027
+
+A CI 53226753380 passou. O artefato 18436806711 inclui PDF principal (16 páginas) e smoke test PT/EN (2 páginas), logs e manifesto alt text. O gate confirmou fontes incorporadas, .bbl, .ind e ambos os PDFs. Inspeção visual do capítulo 4 e do smoke test confirmou tipografia matemática, ambientes e paginação. PDF/UA continua pendente (Tagged: no). A amostra segue sendo tradução inglesa de trabalho, não liberada para submissão.

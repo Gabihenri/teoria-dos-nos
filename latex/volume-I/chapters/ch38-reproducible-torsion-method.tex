@@ -17,7 +17,7 @@ After reduction to
 \[0\longrightarrow R\xrightarrow{u}R\longrightarrow0\]
 in degrees (n,n-1), the Davis--Kirk convention used in the AH records gives $(-1)^{n-1}[u]$ in $K_1(R)$. Passing to $\operatorname{Wh}(\pi)$ kills trivial units $\pm g$. The final identification may require controlling $SK_1$, determining the Milnor-square residual subgroup, and proving an integral basis and its index. Otherwise report only a representative in $K_1$ or the explicitly identified subgroup.
 \section{Example A: L(7,1) to L(7,2)}
-The AH.7.403 record starts from $R=\mathbb Z[t]/(t^7-1)$, $F_1=F_2=1+t+t^4+t^5$, and $F_3=t-t^3+t^5$. The correct cone is reduced by three cancellations with pivots 1. The residual differential is F_3 in degrees (4,3), and
+The AH.7.403 record starts from $R=\mathbb Z[t]/(t^7-1)$, $F_1=F_2=1+t+t^4+t^5$, and $F_3=t-t^3+t^5$. The correct cone is reduced by three cancellations with pivots 1. The residual differential is $F_3$ in degrees $(4,3)$, and
 \[F_3^{-1}=t^2-t^3+t^4-t^5+t^6.\]
 Thus $\tau(f)=[F_3]^{-1}$. The cyclotomic identity is $F_3(\zeta_7)=\zeta_7^3\alpha^{-2}\beta^{-1}$, where $\alpha=\zeta_7+\zeta_7^{-1}$ and $\beta=\zeta_7^2+\zeta_7^{-2}$. Removing the root of unity gives $\tau(f)=\alpha^2\beta$. In the integral basis $(\eta_1,\eta_2)$ of Chapter 29, $\eta_1=\alpha\beta^{-1}$ and $\eta_2=\beta^3$, the coordinates are $(2,1)$. The script \texttt{simulacoes/torcao\_whitehead\_lens\_7.py} checks exact identities; the recorded run was local, not remote CI.
 \section{Example B: L(11,1) to L(11,3)}

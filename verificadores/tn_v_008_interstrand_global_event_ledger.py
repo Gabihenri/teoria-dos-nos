@@ -71,7 +71,7 @@ def event_records():
                         "contacts":tuple(contacts),"before":cross(before),
                         "after":cross(after),"signs":signs,
                     })
-    return records
+    return records,boundary_contacts
 
 
 def same_root(a,b):
@@ -95,7 +95,7 @@ def global_groups(records):
 
 
 def main():
-    records=event_records()
+    records,boundary_contacts=event_records()
     groups=global_groups(records)
     print("AH.7.854 GLOBAL ALGEBRAIC EVENT LEDGER — DIAGNOSTIC ONLY")
     print("Segment-pair event records:",len(records))
@@ -118,7 +118,9 @@ def main():
                 print("  LOCAL",x["pair"],"segments=",x["segments"],
                       "before=",x["before"],"after=",x["after"],
                       "contacts=",x["contacts"],"signs=",x["signs"])
-    print("TOTAL endpoint incidences:",total_contacts)
+    print("Interior algebraic-root endpoint incidences:",total_contacts)
+    print("Boundary-time endpoint contacts (t=0,1):",boundary_contacts)
+    print("Total endpoint contacts under original counting:",total_contacts+boundary_contacts)
     print("TOTAL segment-pair status changes:",total_transitions)
     print("NOTE: incidence and transition totals are different observables.")
     print("NOTE: this ledger does not certify AH.854 or change its acceptance tests.")

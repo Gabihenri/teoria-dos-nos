@@ -290,3 +290,23 @@ PDF obtido do artefato da execução LaTeX 315 (53282310837), 217 páginas. Rend
 | Tabela 5.2 — invariantes polinomiais | 43 | APROVADO | Colunas legíveis; expressões matemáticas não se sobrepõem; quebra do texto de Alexander para o unlink permanece dentro da célula. |
 
 **Limite desta aprovação:** é estritamente composicional nas páginas e no PDF indicados. Não valida valores matemáticos, normalizações, convenções de orientação, direitos autorais ou a liberação integral dos capítulos. Não estende aprovação aos diagramas TN-V-006–009 enquanto conjunto, nem aos elementos visuais dos capítulos 30, 33 e 34.
+
+
+## 9. Auditoria visual dedicada — build 318 (artefato 18461675238)
+
+PDF de 219 páginas, commit `b5f1e498`. Páginas físicas 33, 35 e 36 inspecionadas a 110 dpi.
+
+| Figura | Página física | Classificação | Achado |
+|---|---:|---|---|
+| TN-V-006 — Reidemeister I | 33 | CORRIGIR | O curl aparece como laço tangencial; o cruzamento auto-projetado e a lacuna de subpassagem não ficam inequivocamente visíveis. |
+| TN-V-009 — Reidemeister I espelhado | 33 | CORRIGIR | A reflexão é perceptível, mas a figura não explicita de forma suficiente o cruzamento e a relação sobre/baixo. |
+| TN-V-007 — Reidemeister II | 35 | CORRIGIR | Duas figuras foram compostas com o mesmo código; a segunda repete a primeira e não acrescenta a configuração do movimento. |
+| TN-V-008 — Reidemeister III | 36 | CORRIGIR | Os três ramos convergem num único ponto projetado; isso representa um ponto triplo, não três cruzamentos par-a-par em pontos distintos. |
+
+A auditoria é de composição visual e coerência do desenho com o tipo de movimento anunciado. Não valida a prova topológica do capítulo. O código-fonte foi corrigido após o build 318: remoção dos blocos duplicados/provisórios, redesenho TikZ com cruzamentos distintos, legendas PT/EN, alt text e referências cruzadas. O build 320 ou posterior deve ser reaberto para decidir se essas correções são suficientes. Até essa inspeção, as quatro figuras permanecem **CORRIGIR**, não APROVADO.
+
+## 10. Pages — causa da falha 5453 e reforço do gate
+
+A execução 5453 (`53286310623`, commit `b5f1e498`) produziu o artefato de diagnóstico `18460812263`; a página renderizada `indice-certificados/index.html` estava presente. A etapa “Verificar páginas essenciais” falhou no bloco final de certificados, mas o log não expôs qual condição interna falhou. O teste anterior misturava a existência da fonte Markdown com a existência do HTML gerado e não imprimia diagnóstico suficiente.
+
+O gate foi alterado para verificar o produto publicado diretamente: existência, tamanho não nulo e presença de duas frases de conteúdo no HTML `site/indice-certificados/index.html`. A validação da rota pública continua obrigatória; não foi removida nenhuma verificação de páginas do livro, pesquisa, diagramas ou arquivos essenciais. A próxima execução deve confirmar esse diagnóstico.

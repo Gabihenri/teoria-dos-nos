@@ -366,3 +366,8 @@ O classificador algébrico foi integrado ao verificador e está sob nova CI (`53
 ### AH.7.894 — classificação exata das primeiras incidências
 
 A run 7 original (`53271567784`) foi confirmada como concluída, mas precede o classificador. A CI `53272149134` executou o classificador exato e passou. Nos seis candidatos, a primeira falha do par AB (segmentos 1/0) é classificada como contato inter-fios vértice–interior de segmento: sinais ((-1,0,-1,-1)), com o extremo D sobre o interior de AB. Os seis candidatos são rejeitados por esse contato. A conclusão é restrita a esses seis controles e à primeira falha de cada um; não prova inexistência nem minimalidade. AH.854 não homologada; `Wh(C15)` em aberto.
+
+
+### AH.7.894 — ampliação de 6 para 12 controles
+
+A CI `53272914561` executou 12 controles racionais determinísticos, incluindo perfis independentes e esparsos por vértice. Resultado: zero aprovados; nos seis novos, a primeira falha também é contato vértice–interior de segmento (D no interior de AB). A busca permanece limitada e não exaustiva; não prova inexistência nem minimalidade. AH.854 não homologada; `Wh(C15)` em aberto.

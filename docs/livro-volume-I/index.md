@@ -21,11 +21,11 @@
 | Capítulos 35–43 | Planejamento editorial proposto; ainda sem arquivos de capítulo |
 | Proposta em inglês | Rascunho inicial; campos do formulário Springer mapeados, dados do autor pendentes |
 | Matriz de capítulos 1–43 | Criada; estados e lacunas explicitados |
-| Manuscrito LaTeX | Não localizado no repositório |
-| Bibliografia BibTeX | Não localizada; há bibliografia em Markdown |
+| Fonte LaTeX do Volume I | Estrutura criada em latex/volume-I; capítulo 4 convertido integralmente como amostra de trabalho; CI de prova compilou PDF e gerou BibTeX/índice. O build do commit mais recente está sendo revalidado após correção do diretório de trabalho. |
+| Bibliografia BibTeX | references.bib criado com três referências cujos metadados já foram auditados; expansão condicionada à auditoria das fontes. |
 | Diagramas vetoriais | 4 SVG diretamente relacionados aos fundamentos; 1 figura técnica adicional |
-| Numeração editorial de equações | Ainda não padronizada |
-| Índice remissivo | Não localizado |
+| Numeração editorial de equações | Padronizada por capítulo no preâmbulo LaTeX; revisão de conteúdo permanece necessária. |
+| Índice remissivo | makeidx/MakeIndex configurado e gerado na CI do PDF de prova; entradas ainda incompletas. |
 | Metadados de livro | Incompletos; CITATION.cff atual descreve o repositório como software |
 | Direitos | Textos, diagramas e tabelas do repositório são declarados CC BY 4.0, salvo indicação contrária; requer análise contratual antes de oferecer direitos exclusivos |
 | Submissão | Não enviada a nenhuma editora |
@@ -159,6 +159,13 @@ Foi preparado um [rascunho de síntese das seções 30.135–30.175](capitulo-30
 
 
 ## Consolidação LaTeX — nova prioridade editorial (01/01/2027)
+
+
+### Atualização da formatação matemática e CI — 02/01/2027
+
+A estrutura de autor agora inclui ambientes matemáticos em inglês e português, todos com numeração por capítulo, e um teste independente que compila theorem, lemma, definition, proposition, corollary, example, observation, remark e proof, além dos ambientes correspondentes em português. O documento de escolhas tipográficas registra fontes oficiais Springer Nature, AMS/CTAN e CTAN/newtx. A classe padrão book continua sendo a base neutra; não foi criada classe .cls própria nem se atribuiu exigência editorial não documentada.
+
+A execução 53224265661 compilou um PDF de prova de 16 páginas, gerou .bbl e .ind, verificou fontes incorporadas e publicou o artefato 18434599214. Duas execuções seguintes falharam porque o diretório de trabalho não estava configurado corretamente; o workflow foi restaurado para latex/volume-I e a CI mais recente, incluindo o teste de ambientes, precisa ser confirmada antes de marcar o estado atual como aprovado. O PDF não é PDF/UA marcado e o capítulo 4 segue como tradução de trabalho, não liberada para submissão.
 
 A fonte LaTeX foi iniciada em [latex-source.md](latex-source.md). O estado detalhado, decisões tipográficas e limites estão registrados ali. A estrutura inclui documento mestre, preâmbulo matemático, pacote de macros, BibTeX auditado, capítulo 4 convertido integralmente, sumário, cabeçalhos, ambientes numerados por capítulo, equações, índice e registro bilíngue de alt text. A CI de compilação e o PDF de prova precisam ser confirmados antes de marcar a amostra como compilada. O capítulo 4 continua como tradução de trabalho, não liberado para submissão.
 

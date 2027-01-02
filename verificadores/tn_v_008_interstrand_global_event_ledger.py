@@ -35,7 +35,7 @@ def event_records():
                     inv.orient_poly(q0[j],q1[j],q0[j+1],q1[j+1],p0[i+1],p1[i+1]),
                 )
                 groups,_=audit.root_groups(polys)
-                for lo,hi,group in groups:
+                for k,(lo,hi,group) in enumerate(groups):
                     source=group[0][0]; interval=(lo,hi)
                     signs=tuple(inc.prev.sign_at_root(z,source,interval) for z in polys)
                     tests=(
@@ -51,8 +51,7 @@ def event_records():
                     def cross(t):
                         vals=tuple(audit.sign(z,t) for z in polys)
                         return audit.strict_cross(vals)
-                    left_bound=groups[groups.index((lo,hi,group))-1][1] if groups.index((lo,hi,group)) else sp.Rational(0)
-                    k=groups.index((lo,hi,group))
+                    left_bound=groups[k-1][1] if k else sp.Rational(0)
                     right_bound=groups[k+1][0] if k+1<len(groups) else sp.Rational(1)
                     before=(left_bound+lo)/2
                     after=(hi+right_bound)/2

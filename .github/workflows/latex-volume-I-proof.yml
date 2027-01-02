@@ -202,9 +202,28 @@ jobs:
             qdf="$dest.qdf"
             pdfinfo "$dest" | tee "$info"
             qpdf --qdf --object-streams=disable "$dest" "$qdf"
-            grep -E '^Tagged:[[:space:]]+yes$' "$info"
-            grep -a -q '/StructTreeRoot' "$qdf"
-            grep -a -q '/Alt' "$qdf"
+            echo "STRUCTURE AUDIT: $source"
+            tagged=no; struct=no; alt=no
+            grep -E '^Tagged:[[:space:]]+yes
+          done
+      - name: Always upload minimal PDF diagnostics
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: pdfua-minimal-diagnostics
+          path: |
+            latex/volume-I/tests/pdfua-minimal-smoke.pdf
+            latex/volume-I/tests/pdfua-minimal-smoke.log
+            latex/volume-I/tests/pdfua-minimal-smoke.aux
+          if-no-files-found: warn
+          retention-days: 30
+ "$info" && tagged=yes || true
+            grep -a -q '/StructTreeRoot' "$qdf" && struct=yes || true
+            grep -a -q '/Alt' "$qdf" && alt=yes || true
+            echo "RESULT tagged=$tagged StructTreeRoot=$struct Alt=$alt"
+            test "$tagged" = yes
+            test "$struct" = yes
+            test "$alt" = yes
             echo "PASS tagged structure: $source"
           done
       - name: Always upload minimal PDF diagnostics

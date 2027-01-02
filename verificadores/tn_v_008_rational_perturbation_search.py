@@ -253,3 +253,5 @@ if __name__=="__main__":
 # Re-run with exact isolating intervals for first failing determinant.
 
 # Re-run: include isolating intervals in diagnostic output.
+
+# AH.7.894 exact incidence classifier rerun.

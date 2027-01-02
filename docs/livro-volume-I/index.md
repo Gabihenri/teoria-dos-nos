@@ -91,6 +91,22 @@ Este quadro não presume exigências específicas da Springer Nature ou da AMS. 
 
 
 
+## Próximo bloco de auditoria visual dedicada — build 311 ou posterior
+
+**Regra:** não atribuir APROVADO sem abrir as páginas do PDF e conferir escala, cortes, sobreposições, legibilidade, chamadas no texto e coerência com legenda/alt text. Como o artefato PDF do build 311 não está disponível nesta execução, o bloco abaixo é uma triagem documental, não uma inspeção visual concluída.
+
+| Item | Evidência disponível | Classificação | Motivo / ação |
+|---|---|---|---|
+| TN-V-006 — Reidemeister I | SVG e exportações PDF/EPS têm CI/Pages históricos; inspeção visual integral no PDF 311 não localizada | CORRIGIR | Conferir no PDF integrado a lacuna do subpassante, continuidade do sobrepassante, seta e escala de impressão; registrar página/recorte. |
+| TN-V-007 — Reidemeister II | Correção visual relatada em prova contextual e exportações | CORRIGIR | Reinspecionar no PDF 311: dois cruzamentos, sinais opostos, separação das setas e legenda bilíngue. |
+| TN-V-008 — Reidemeister III | Auditoria geométrica preliminar; inspeção pública pós-correção pendente | CORRIGIR | Verificar os três cruzamentos, ordem A>B>C, ponto triplo somente na projeção intermediária e correspondência texto/figura. |
+| TN-V-009 — RI espelhado | Reflexão e exportação verificadas por CI; revisão independente pendente | CORRIGIR | Conferir sinal oposto, orientação e distinção visual em escala reduzida. |
+| Tabelas do Capítulo 5 | Build 304 teve prova contextual aprovada; estado no PDF 311 não confirmado nesta rodada | CORRIGIR | Revalidar as duas tabelas no PDF integrado, inclusive símbolos, alinhamento, legendas PT/EN e alt text. |
+| Esquemas/caixas dos capítulos 30, 33 e 34 | Não há registro de inspeção dedicada de todas as caixas/figuras no build 311 | CORRIGIR | Inventariar por página e conferir fronteira C15, diagramas PL e caixas de ressalvas; não substituir evidência por extração textual. |
+| Elementos visuais matemáticos sem arquivo dedicado | Tabelas e diagramas editáveis no LaTeX | CORRIGIR | Conferir escala, quebra de página, numeração, referência cruzada e ausência de clipping. |
+
+Nenhum item recebe SUBSTITUIR nesta triagem porque não foi observado defeito visual direto no PDF 311. Também nenhum item é promovido a APROVADO sem o PDF. A próxima auditoria exige o artefato do build 311 ou um build posterior e registro de páginas físicas, recortes e decisão individual.
+
 ## Regra de integridade editorial
 
 O conteúdo existente foi publicado no repositório e no portal científico sob licenças declaradas no próprio projeto. Antes de qualquer submissão, a editora deverá ser informada dessa disponibilidade pública e da licença CC BY 4.0. Não se presume que o contrato editorial aceitará exclusividade, cessão ou licenciamento incompatível com direitos já concedidos.
@@ -219,7 +235,9 @@ A execução 53224265661 compilou um PDF de prova de 16 páginas, gerou .bbl e .
 A fonte LaTeX foi iniciada em [latex-source.md](latex-source.md). O estado detalhado, decisões tipográficas e limites estão registrados ali. A estrutura inclui documento mestre, preâmbulo matemático, pacote de macros, BibTeX auditado, capítulo 4 convertido integralmente, sumário, cabeçalhos, ambientes numerados por capítulo, equações, índice e registro bilíngue de alt text. A CI de compilação e o PDF de prova precisam ser confirmados antes de marcar a amostra como compilada. O capítulo 4 continua como tradução de trabalho, não liberado para submissão.
 
 
-## Auditoria de execução CI — 01/01/2027
+## Arquivo histórico — auditoria de execução CI (01/01/2027)
+
+> As ocorrências, estados de conversão e números de páginas desta seção descrevem o início do projeto LaTeX. Foram superados pela consolidação dos 43 capítulos e pelo build 311. Preservados para rastreabilidade; não usar como checklist atual.
 
 A primeira execução do workflow de prova LaTeX, CI \`53221586747\`, falhou no passo de compilação porque a ação iniciou no diretório raiz do repositório e não aplicou o parâmetro \`working_directory\`; o erro concreto foi \`File 'preamble.tex' not found\`. Não houve PDF nem artefato. A configuração foi corrigida no workflow para executar latexmk com \`-cd\`, de modo que os caminhos relativos sejam resolvidos a partir de \`latex/volume-I/main.tex\`. A correção está nos commits \`443877a39486ff379c846cb7469c497378b53255\` (workflow) e \`3fd0c6f3a740cdce609ea6790a324b19fcb66a88\` (registro no README LaTeX). A consulta de execuções associadas aos commits corrigidos ainda não retornou nova CI; portanto, **compilação e PDF de prova continuam pendentes de confirmação**.
 
@@ -233,7 +251,9 @@ A auditoria de conteúdo confirma que o capítulo 4 usa matemática LaTeX nativa
 A revisão do workflow encontrou e corrigiu também o caminho do documento raiz: agora usa `root_file: latex/volume-I/main.tex` com `-cd`. O commit do workflow é `d4bc198c78df0943192651a254873996dbb19913`; a documentação da combinação de caminho e diretório está no commit `89422b137214b61e2a75a9b051c475b7bd446e1a`. Ainda não foi possível confirmar uma execução nova nem artefato PDF. A amostra permanece não homologada.
 
 
-## Estado atualizado — 02/01/2027
+## Arquivo histórico — estado de amostra LaTeX (02/01/2027)
+
+> Este registro refere-se ao PDF inicial de 16 páginas e não ao Volume I integral. O build 311 e o estado de 43 capítulos no quadro superior prevalecem.
 
 A CI 53226147676 compilou o Volume I de prova e o smoke test de ambientes matemáticos. O PDF de 16 páginas foi baixado e inspecionado: formato 6.5 × 9.5 in, fontes incorporadas, sumário, capítulo 4, equações, tabela bilíngue, bibliografia e índice presentes. Artefato: [volume-I-latex-proof](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/53226147676/artifacts/18436600873). O PDF ainda informa Tagged: no; PDF/UA e marcação semântica continuam pendentes. O capítulo 4 é tradução inglesa de trabalho, não aprovado para submissão.
 

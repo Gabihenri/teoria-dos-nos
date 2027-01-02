@@ -123,3 +123,10 @@ Esta auditoria não afirma que os movimentos matemáticos estejam incorretos; af
 - **Conteúdo:** reflexão planar da variante TN-V-006; um único autocruzamento transversal, sobrepassante contínuo e lacuna estreita apenas no subpassante.
 - **Sinal:** oposto ao de TN-V-006 sob a convenção de orientação declarada.
 - **Estado:** fonte SVG criada; revisão geométrica automatizada e exportação de produção pendentes.
+
+
+## 5. Gate obrigatório de auditoria visual — política vigente 02/01/2027
+
+Nenhum recurso visual entra no manuscrito, PDF de prova ou site público sem um registro individual com: ID estável; capítulo e localização; arquivo-fonte editável; finalidade matemática; critérios de correção geométrica/topológica, correspondência com o texto, legibilidade em tamanho final, contraste sem dependência exclusiva de cor, legenda e alt text PT/EN, proveniência/direitos; conferência visual do PDF e do site; classificação explícita `APROVADO`, `CORRIGIR` ou `SUBSTITUIR`; e reconferência dos dois destinos após qualquer alteração. O inventário deve incluir diagramas, tabelas, caixas, esquemas, imagens, gráficos e elementos visuais gerados por LaTeX/TikZ. Uma CI estrutural ou um workflow Pages bem-sucedido não é inspeção visual.
+
+**Estado de entrada:** nenhum item não auditado está automaticamente aprovado. A auditoria dedicada do Capítulo 4 é específica daquele conjunto e não libera os demais recursos. Os itens existentes neste inventário permanecem sujeitos a classificação individual; quando não houver evidência de conferência visual no PDF e no site, o estado é `CORRIGIR / AGUARDAR INSPEÇÃO`. A revisão matemática independente é uma etapa distinta e obrigatória.

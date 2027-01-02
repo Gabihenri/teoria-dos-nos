@@ -231,3 +231,14 @@ A aprovação é estritamente visual/composicional; não representa homologaçã
 
 **Histórico preservado:** a seção “Nova prioridade visual” acima registra a classificação provisória CORRIGIR que vigorava antes da inspeção do PDF. Ela é substituída, para fins de estado atual, por esta seção de resultado final; os registros das etapas 023 e 024 permanecem como histórico das correções e da primeira inspeção.
 
+
+
+### Retomada editorial e reconciliação AH — 02/01/2027
+
+O commit `577c14d` restaurou a chamada original correta de `sign_at_root(poly, root_poly, interval)` após a tentativa intermediária `d2766bf`, que trocou indevidamente a ordem dos argumentos e falhou em CI. No commit de reversão, as CIs AH.856, AH.889 e AH.890 e a publicação Pages terminaram com sucesso. A aprovação dos verificadores apenas confirma que os testes reproduzem suas saídas; **a divergência AH.856/AH.841 permanece aberta** e não autoriza concluir que os quatro eventos da AH.856 sejam eventos geométricos válidos ou que a AH.841 seja exaustiva.
+
+A pesquisa mantém explicitamente: AH.854 não homologada; AH.876 refuta o leque como ponte; AH.879 não obstrui a isotopia ambiente tridimensional; identificação da colagem original C15 e classe em `Wh(C15)` em aberto. Não converter resultados de modelos auxiliares em resolução topológica da colagem original.
+
+A política visual passa a ser bloqueante: nenhum diagrama, tabela, caixa, esquema ou imagem entra no manuscrito sem inventário individual, critérios explícitos, conferência visual no PDF e no site, classificação `APROVADO`/`CORRIGIR`/`SUBSTITUIR` e reconferência após correção. A aprovação composicional não substitui revisão matemática independente, nem implica PDF/UA.
+
+A configuração do MathJax foi explicitada em `docs/javascripts/mathjax-config.js` para processar delimitadores inline e display usados no corpus. A verificação do HTML efetivamente servido e do PDF após nova publicação ainda é obrigatória; o acesso HTTP direto à URL pública não foi possível nesta sessão por falha de resolução DNS. Portanto, nenhum resultado de inspeção visual ao vivo é declarado nesta atualização.

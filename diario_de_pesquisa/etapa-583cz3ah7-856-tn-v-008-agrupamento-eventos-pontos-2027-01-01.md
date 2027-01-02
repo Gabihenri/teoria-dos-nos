@@ -18,3 +18,10 @@ Verificador: `verificadores/tn_v_008_global_event_point_grouping.py`. Workflow: 
 CI `53196252523`: **success**. A reconciliação global produziu 108 instantes algébricos distintos para os eventos de orientação dos 394 pares de segmentos. Em 5 instantes foram encontrados contatos finitos de extremos em segmentos opostos. Os 10 registros de incidência foram agrupados em 5 pontos geométricos únicos por igualdade algébrica exata de coordenadas: 3 eventos para A–C e 2 para B–C; nenhum para A–B. Em todos os cinco casos, duas incidências segmentares representam o mesmo ponto geométrico, isto é, uma passagem pelo vértice da subdivisão PL e não dois pontos distintos.
 
 O resultado explica os 14 contatos brutos reportados na AH.854: a auditoria AH.856 encontra 10 registros de incidência depois de reunir as raízes globais e agrupa-os em cinco eventos geométricos. A AH.854 permanece não homologada como certificado completo, pois a AH.856 ainda não certifica a contagem dos cruzamentos em todas as células abertas nem a coerência over/under.
+
+
+## Retificação de estado — 02/01/2027
+
+A tentativa de alteração da chamada de sinal no commit `d2766bf` foi incorreta: a assinatura efetiva em `tn_v_008_self_intersection_event_classification.py` é `sign_at_root(poly, root_poly, interval)`, portanto a chamada original deste verificador já estava na ordem correta. A tentativa foi revertida no commit `577c14d`. As CIs AH.856 `53232525514`, AH.889 `53232525806` e AH.890 `53232525525` passaram no commit de reversão. Isso não resolve a divergência AH.856/AH.841: os dois pipelines ainda precisam de comparação registro a registro, com as mesmas raízes, intervalos, segmentos e testes de incidência. O resultado 4/8/4 não deve ser interpretado como reconciliação com a AH.841.
+
+AH.854 permanece não homologada. Esta etapa não demonstra nascimento/morte de cruzamentos, não certifica exaustividade e não conclui isotopia ambiente.

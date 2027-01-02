@@ -6,7 +6,7 @@
 
 **Correção de estado HTTP (02/01/2027):** a frase histórica abaixo que dizia que o acesso direto continuava inacessível está superada. O autor informou acesso direto bem-sucedido à página em 05:23 (-03). Nesta rodada, uma tentativa independente de leitura por ferramenta automatizada não conseguiu recuperar o HTML; isso não invalida o acesso humano relatado. Após a próxima publicação, será necessária nova conferência direta no navegador.
 
-**Auditoria visual de continuidade — estado atual:** o build 315 foi inspecionado diretamente nas páginas físicas 32, 33, 37 e 43: figuras 4.1–4.2 e tabelas 4.1, 5.1 e 5.2 receberam APROVADO quanto à composição visual. A classificação e os limites estão no inventário visual. Permanecem para bloco seguinte os elementos TN-V-006–009 como conjunto e figuras/caixas dos capítulos 30, 33 e 34.
+**Auditoria visual de continuidade — estado atual:** o build 315 teve inspeção de figuras 4.1–4.2 e tabelas 4.1, 5.1 e 5.2. O build 320 (219 páginas) teve inspeção dedicada das figuras TN-V-006–009: TN-V-008 APROVADO visualmente na página física 36; TN-V-006 e TN-V-009 CORRIGIR na página 33; TN-V-007 CORRIGIR na página 35. O histórico e os critérios estão no inventário visual. As três correções pendentes exigem novos halos/over-under explícitos.
 
 **Preparação para submissão:** 43 fontes LaTeX e 250 macros de índice existem. PDF mestre de 217 páginas (build 311). BibTeX: 19 entradas processadas no build 315, sem avisos BibTeX nem referências/citações indefinidas. Rolfsen1976 e Adams2004 foram removidas da base ativa por não haver citação ligada a uma afirmação específica nos capítulos examinados; poderão ser reinseridas apenas se uma passagem concreta e edição verificável justificarem seu uso. Metadados e `CITATION.cff` existem no repositório, mas precisam de conferência final de consistência com a edição submetida. Direitos/licenças de código e materiais não equivalem a autorização de publicação comercial do livro: cessões, permissões de figuras e direitos de terceiros dependem de revisão específica. PDF/UA/etiquetagem semântica falta. ISBN, DOI, contrato editorial, capa final, revisão externa e pacote final de submissão dependem de decisão/etapa posterior. Não há requisitos específicos de Springer Nature ou AMS presumidos neste checklist; a proposta é preliminar e deverá ser adaptada às instruções vigentes da editora escolhida.
 
@@ -94,6 +94,10 @@ Este quadro não presume exigências específicas da Springer Nature ou da AMS. 
 
 
 **Atualização de Pages (02/01/2027):** a execução 5442 falhou no gate de página essencial porque a pasta de dados brutos `certificados/` colidia com a rota gerada para `docs/certificados.md`; o artefato de diagnóstico continha os JSONs, mas não `site/certificados/index.html`. A página de índice foi movida para `docs/indice-certificados.md`, e a navegação e o teste foram atualizados para `site/indice-certificados/index.html`. A nova publicação está pendente de confirmação; não afirmar que o site já publicou.
+
+
+
+**Atualização editorial — build 320 e Pages:** o build 320 compilou com sucesso no commit `4beb3854`; o artefato `18461242581` foi aberto e as páginas 33, 35 e 36 renderizadas para auditoria visual. A fonte foi ajustada novamente depois dessa prova. O gate Pages está sendo corrigido após falhas sucessivas na verificação do índice de certificados; a run 5465 inclui as asserções shell simplificadas e está pendente. Não há publicação live confirmada nesta rodada.
 
 ## Próximo bloco de auditoria visual dedicada — build 311 ou posterior
 

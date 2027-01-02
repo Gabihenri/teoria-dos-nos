@@ -306,3 +306,8 @@ A próxima etapa deve explorar uma pergunta matemática distinta e não apenas r
 - AH.7.723-C15 — simetrias internas dos subgrafos maximizadores e refinamento das órbitas (CI aprovada): `30-colagem-integral-fronteira-c15.md`.
 
 - AH.7.724-C15 — composição da simetria local com a involução global (CI aprovada): `30-colagem-integral-fronteira-c15.md`.
+
+
+## Auditoria AH.7.854 — filme PL inter-fios
+
+A correspondência dos contatos e transições permanece em auditoria diagnóstica, sem homologação. Consulte [AH.7.854 — correspondência entre 12 contatos e 16 transições](ah854-correspondencia-12-contatos-16-transicoes.md). O registro separa os eventos demonstrados, os resultados computacionais, as hipóteses condicionais e as questões ainda abertas. `Wh(C15)` continua em aberto.

@@ -13,13 +13,17 @@
 \newcommand{\C}{\mathbb{C}}
 \newcommand{\link}{\operatorname{Lk}}
 
-% Portuguese aliases share the same chapter-level theorem counter.
-\newtheorem{observation}[theorem]{Observation}
+% Portuguese aliases share the same chapter-level theorem counter and
+% preserve the semantic theorem styles of their English counterparts.
+\theoremstyle{plain}
 \newtheorem{teorema}[theorem]{Teorema}
 \newtheorem{lema}[theorem]{Lema}
-\newtheorem{definicao}[theorem]{Definição}
 \newtheorem{proposicao}[theorem]{Proposição}
 \newtheorem{corolario}[theorem]{Corolário}
+\theoremstyle{definition}
+\newtheorem{definicao}[theorem]{Definição}
 \newtheorem{exemplo}[theorem]{Exemplo}
+\theoremstyle{remark}
+\newtheorem{observation}[theorem]{Observation}
 \newtheorem{observacao}[theorem]{Observação}
 \newenvironment{demonstracao}{\begin{proof}[Demonstração]}{\end{proof}}

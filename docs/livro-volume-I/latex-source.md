@@ -67,3 +67,10 @@ A validação posterior encontrou dois defeitos de infraestrutura, já corrigido
 A CI 53226193311 falhou na compilação por duplicação de ambiente, corrigida; a CI 53226212173 falhou pelo mesmo defeito, corrigido. As execuções 53226441201 e 53226457543 testam o estado atualizado; o resultado final e o artefato precisam ser confirmados antes de congelar a infraestrutura editorial. A prova da CI 53226147676 é um primeiro PDF validado, não a prova final do estado atual.
 
 Registro completo: [Etapa editorial 022](../../diario_de_pesquisa/etapa-editorial-livro-volume-I-022-primeiro-pdf-prova-e-auditoria-workflows-2027-01-02.md).
+
+
+### Resultado posterior — 02/01/2027
+
+A CI 53226441201 (run 32, commit cb190a3ec55a996215ca5f74627942806299a5de) passou com o preâmbulo corrigido e o smoke test PT/EN; o artefato 18436442438 foi inspecionado. O PDF principal tem 16 páginas, 6.5 × 9.5 in, fontes incorporadas e sumário, bibliografia e índice gerados. O PDF permanece sem tags semânticas (Tagged: no).
+
+A CI 53226457543 compilou o documento mestre, mas falhou no smoke test porque work_in_root_file_dir moveu a execução para tests/, deixando preamble.tex fora do caminho. O smoke test foi revertido para working_directory=latex/volume-I, configuração que passou na CI 53226441201. O PDF do smoke test é produzido no diretório de trabalho, por isso o workflow agora valida e envia latex/volume-I/math-environments-smoke.pdf e o log correspondente. A CI 53226753380 foi enfileirada para testar esse ajuste. Detalhes: [Etapa editorial 022](../../diario_de_pesquisa/etapa-editorial-livro-volume-I-022-primeiro-pdf-prova-e-auditoria-workflows-2027-01-02.md).

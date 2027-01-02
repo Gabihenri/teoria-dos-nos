@@ -1,0 +1,26 @@
+% Chapter 19 — classification of lens spaces.
+\chapter{Classification of Lens Spaces}
+\label{ch:lens-space-classification}
+\section{Conventions}
+We use $L(p,q)$ with $p\geq1$ and $\gcd(p,q)=1$, with $q$ taken modulo $p$. In particular, $L(1,0)\cong S^3$. For $p\geq2$, the classification is stated separately for oriented and unoriented homeomorphisms.
+\section{Fundamental group and homology}
+The universal cover of $L(p,q)$ is $S^3$, and its deck transformation group is cyclic of order $p$. Consequently
+\[\pi_1(L(p,q))\cong\mathbb Z/p\mathbb Z,\qquad H_1(L(p,q);\mathbb Z)\cong\mathbb Z/p\mathbb Z.\]
+These invariants do not detect $q$ and therefore do not classify lens spaces.
+\section{Reidemeister classification}
+For $p\geq2$ and units $q,q'$ modulo $p$, the classical classification gives
+\[L(p,q)\cong_+L(p,q')\iff q'\equiv q^{\pm1}\pmod p,\]
+for orientation-preserving homeomorphism, and
+\[L(p,q)\cong L(p,q')\iff q'\equiv\pm q^{\pm1}\pmod p,\]
+when orientation is not fixed. The sufficiency follows from symmetries of the genus-one Heegaard splitting; the necessity is the content of the classical Reidemeister torsion classification. We apply the theorem and do not claim a new proof.
+\section{A separating example}
+For $p=7$, the unoriented orbit of $q=1$ is $\{1,6\}$, whereas that of $q=2$ is $\{2,3,4,5\}$. The orbits are disjoint. Thus $L(7,1)$ and $L(7,2)$ are not homeomorphic, even if orientation reversal is allowed, although their fundamental groups and first homology groups are isomorphic.
+\section{Application to trefoil surgeries}
+Under the surgery convention of Chapter~\ref{ch:exceptional-trefoil-fillings}, the lens criterion is $|P-6Q|=1$, with the parameter written $L(P,9Q)$ subject to the orientation convention discussed there. For $|P|\geq2$, reduce $9Q$ modulo $|P|$. Since $P-6Q=\pm1$, $3$ does not divide $P$; together with $\gcd(P,Q)=1$, this implies $\gcd(|P|,9Q)=1$.
+For the examples $5/1$ and $7/1$, the modular parameters are respectively $9\equiv4\pmod5$ and $9\equiv2\pmod7$. The inverse of $4$ modulo $5$ is $4$; the unoriented orbit of $2$ modulo $7$ is $\{2,3,4,5\}$. These are finite modular checks, not a proof of Moser's surgery theorem.
+\section{Role of Reidemeister torsion}
+Fundamental group and homology record only $p$. Reidemeister torsion, formed from a cellular complex with suitable local coefficients, carries finer information and underlies the classical classification. We do not compute the torsion explicitly here.
+\section{Computational scope}
+The program \texttt{simulacoes/classificacao\_lens.py} checks coprimality, modular inverses, oriented and unoriented orbits, and the displayed surgery examples. It does not construct homeomorphisms, calculate Reidemeister torsion, or prove the topological classification.
+\section*{Bibliographic note}
+The conventions and classification statement must be read against the cited formulation of lens spaces; parameters from sources using different orientation or gluing conventions must not be compared without conversion. The classical theorem is attributed to Reidemeister, and the surgery application to Moser.

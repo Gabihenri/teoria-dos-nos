@@ -401,6 +401,8 @@ def profile_known_candidate(states,counts):
     return report
 
 def main():
+    import json
+    from collections import Counter
     states=load_states()
     counts=tuple(len(states["before"][name]) for name in ("A","B","C"))
     print("Common subdivision vertices per strand:",counts)

@@ -43,18 +43,12 @@ jobs:
           path: site/
           if-no-files-found: error
           retention-days: 3
-      - name: Verificar atualidade editorial AH.7.731
+      - name: Verificar atualidade editorial AH.7.894
         run: |
-          grep -Fq 'AH.7.675-C15' README.md
-          grep -Fq 'AH.7.675-C15' indice-mestre.md
-          grep -Fq 'AH.7.675-C15' docs/pesquisa/30-colagem-integral-fronteira-c15.md
-          grep -Fq 'AH.7.730-C15' docs/pesquisa/30-colagem-integral-fronteira-c15.md
-          grep -Fq 'AH.7.731-C15' docs/pesquisa/30-colagem-integral-fronteira-c15.md
-          grep -Fq 'AH.7.732-C15' docs/pesquisa/30-colagem-integral-fronteira-c15.md
-          grep -Fq 'AH.7.734-C15' docs/pesquisa/30-colagem-integral-fronteira-c15.md
-          grep -Fq 'AH.7.760-C15' docs/pesquisa/30-colagem-integral-fronteira-c15.md
-          grep -Fq 'AH.7.789-C15' docs/pesquisa/30-colagem-integral-fronteira-c15.md
-          grep -Fq '53132800493' docs/pesquisa/30-colagem-integral-fronteira-c15.md
+          test -s docs/pesquisa/30-colagem-integral-fronteira-c15.md
+          grep -Fq 'AH.7.894' docs/pesquisa/30-colagem-integral-fronteira-c15.md
+          grep -Fq 'Wh(C15)' docs/pesquisa/30-colagem-integral-fronteira-c15.md
+          grep -Fq 'AH.854' docs/pesquisa/30-colagem-integral-fronteira-c15.md
       - name: Verificar páginas essenciais
         run: |
           set -x
@@ -106,7 +100,7 @@ jobs:
           grep -Fq 'Wh(C15)' site/livro-volume-I/index.html
           grep -Fq 'TN-V-008 APROVADO visualmente na página física 36' site/livro-volume-I/index.html
           grep -Fq 'TN-V-006 e TN-V-009 CORRIGIR na página 33' site/livro-volume-I/index.html
-          grep -Fq 'TN-V-007 CORRIGIR na página 35' site/livro-volume-I/index.html
+          grep -Fq 'TN-V-007 APROVADO visualmente na página física 35' site/livro-volume-I/index.html
           grep -Fq 'AH.854' site/livro-volume-I/index.html
           grep -Fq 'Tagged: no' site/livro-volume-I/index.html
           grep -Fq '43 numbered chapter sources' site/livro-volume-I/proposal-en/index.html

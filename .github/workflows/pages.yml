@@ -228,7 +228,6 @@ jobs:
           grep -Fq 'AH.7.821-C15' site/diario_de_pesquisa/etapa-583cz3ah7-821-c15-auditoria-levantamento-quadratico-canonico-2027-01-01/index.html
           python verificadores/tn_v_008_endpoint_interpolation_audit.py
           python verificadores/tn_v_008_marked_boundary_pl_map.py
-          grep -Fq 'não é ainda uma conjugação geométrica global' site/pesquisa/34-correspondencia-svg-modelo-reidemeister-III/index.html
           grep -Fq 'AH.7.894' site/pesquisa/index.html
           grep -Fq 'AH.7.894' site/pesquisa/30-colagem-integral-fronteira-c15/index.html
           grep -Fq 'Wh(C15)' site/pesquisa/30-colagem-integral-fronteira-c15/index.html

@@ -310,3 +310,17 @@ A auditoria é de composição visual e coerência do desenho com o tipo de movi
 A execução 5453 (`53286310623`, commit `b5f1e498`) produziu o artefato de diagnóstico `18460812263`; a página renderizada `indice-certificados/index.html` estava presente. A etapa “Verificar páginas essenciais” falhou no bloco final de certificados, mas o log não expôs qual condição interna falhou. O teste anterior misturava a existência da fonte Markdown com a existência do HTML gerado e não imprimia diagnóstico suficiente.
 
 O gate foi alterado para verificar o produto publicado diretamente: existência, tamanho não nulo e presença de duas frases de conteúdo no HTML `site/indice-certificados/index.html`. A validação da rota pública continua obrigatória; não foi removida nenhuma verificação de páginas do livro, pesquisa, diagramas ou arquivos essenciais. A próxima execução deve confirmar esse diagnóstico.
+
+
+## 11. Auditoria visual dedicada — build 320 (artefato 18461242581)
+
+PDF de 219 páginas, commit `4beb3854`. Renderização e inspeção direta das páginas físicas 33, 35 e 36 a 110 dpi.
+
+| Código | Página física | Classificação | Justificativa |
+|---|---:|---|---|
+| TN-V-006 — Reidemeister I | 33 | CORRIGIR | O curl está visível, mas o cruzamento auto-projetado não tem halo branco inequívoco; a legenda promete cruzamento que a imagem não distingue com segurança. |
+| TN-V-009 — Reidemeister I espelhado | 33 | CORRIGIR | A orientação refletida está visível, mas a relação sobre/baixo no cruzamento não está suficientemente codificada. |
+| TN-V-007 — Reidemeister II | 35 | CORRIGIR | Dois cruzamentos distintos são visíveis, mas os ramos se cruzam sem interrupção/halo que estabeleça qual passa por cima; sinais opostos não são legíveis apenas pelo desenho. |
+| TN-V-008 — Reidemeister III | 36 | APROVADO | Três cruzamentos par-a-par aparecem em posições distintas; não há ponto triplo projetado; a ordem A>B>C está indicada. A aprovação é visual/composicional e não certifica a isotopia espacial. |
+
+O build 320 removeu as duplicatas e o placeholder detectados no build 318. A auditoria permanece bloqueante para TN-V-006, TN-V-009 e TN-V-007. Próxima correção: desenhar explicitamente os halos brancos nos ramos inferiores e conferir que cada cruzamento tem exatamente uma sobrepassagem inequívoca, sem depender apenas de cor.

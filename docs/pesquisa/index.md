@@ -7,6 +7,8 @@ Esta seção integra os estudos de topologia de nós e enlaces em dimensão trê
 
 ## Percurso de leitura
 
+- [Quadrados de Milnor e Mayer–Vietoris em K-teoria (Capítulo 35)](35-quadrados-de-milnor-mayer-vietoris-k-teoria.md)
+
 - [Programa e método matemático](01-programa-e-metodo.md)
 - [Estudo de caso AH.7.722](02-estudo-de-caso-ah-722.md)
 - [Teorema de Reidemeister](03-teorema-reidemeister-demonstracao-auditada.md)

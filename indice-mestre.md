@@ -1,3 +1,9 @@
+## Livro Volume I — estado editorial vigente após auditoria visual (02/01/2027)
+
+**Auditoria visual do Capítulo 4 concluída: 8/8 objetos aprovados quanto à composição.** CI 53227944809 (paginação) e CI 53228262574 (referência da Figura 4.2) passaram; PDF final de 16 páginas, fontes incorporadas. A página pública foi atualizada em `docs/livro-volume-I/index.md` e aguarda confirmação direta do conteúdo servido. Permanecem pendentes revisão matemática independente, tradução integral/revisão linguística, PDF/UA e acessibilidade semântica (Tagged: no). AH.854 continua não homologada; identificação original C15 e classe Wh(C15) permanecem em aberto.
+
+Auditoria: diario_de_pesquisa/auditoria-visual-volume-I-capitulo-04-2027-01-02.md.
+
 ## Livro Volume I — auditoria visual do Capítulo 4 concluída (02/01/2027)
 
 A auditoria visual do Capítulo 4 foi concluída com **8/8 objetos aprovados quanto à composição**. A CI 53227944809 gerou a prova inicial corrigida de paginação; a CI 53228262574 recompilou a fonte após correção da referência residual à Figura 4.2. PDF final: 16 páginas, fontes incorporadas, Tagged: no. A página 9 foi inspecionada novamente e a referência textual agora está correta. Permanecem pendentes: verificação direta da página pública, PDF/UA, tradução integral e revisão matemática/editorial independente. Não avançar ao Capítulo 5 antes de resolver os gates editoriais remanescentes.

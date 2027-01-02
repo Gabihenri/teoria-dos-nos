@@ -1,0 +1,227 @@
+\chapter{Milnor Squares and Mayer--Vietoris Sequences in Algebraic $K$-Theory}
+\label{ch:milnor-squares-mayer-vietoris}
+
+\section{Motivation}
+
+Chapters~27--29 study Bass units, cyclotomic images, and index
+questions for $\mathbb Z[C_7]$. Chapter~28 constructs the specific
+Milnor square
+\[
+\mathbb Z[C_7]\cong
+\mathbb Z\times_{\mathbb F_7}\mathbb Z[\zeta_7].
+\]
+The present chapter explains the general patching mechanism:
+which hypotheses define a Milnor square, how its low-degree
+Mayer--Vietoris sequence is used, and what conclusions do and
+do not follow.
+
+\section{Historical context and audited references}
+
+Classical algebraic $K$-theory studies the functors $K_0$,
+$K_1$, and $K_2$ of rings. Milnor's monograph develops the
+low-degree theory and the patching constructions relevant to
+pullback squares. Quillen's higher $K$-theory provides the
+framework for higher groups and, in particular, the vanishing
+of $K_2$ for finite fields used below
+\cite{Milnor1971,Quillen1973}.
+
+The bibliographic metadata of these works were checked against
+the Princeton University Press and Springer records and
+independent library/catalogue records. No theorem number or
+page number is assigned here without direct verification of
+the relevant printed passage.
+
+\section{Definitions}
+
+A commutative square of unital rings
+\[
+\begin{array}{ccc}
+R&\xrightarrow{f}&B\\
+\downarrow&&\downarrow g\\
+C&\xrightarrow{h}&D
+\end{array}
+\]
+is \emph{cartesian} if the induced map
+\[
+R\longrightarrow B\times_D C
+=\{(b,c)\in B\times C:g(b)=h(c)\}
+\]
+is an isomorphism.
+
+A \emph{Milnor square} is a cartesian square for which at least
+one of the maps $B\to D$ or $C\to D$ is surjective. This
+surjectivity hypothesis is part of the patching theorem used
+here; it must not be omitted.
+
+For a unital ring $A$, $K_1(A)$ is the stable general linear
+group modulo the stable elementary subgroup, and $K_2(A)$ is
+the second algebraic $K$-group. If $A$ is commutative, the
+determinant gives a map $K_1(A)\to A^\times$. One must not
+identify $K_1(A)$ with $A^\times$ without separately controlling
+$SK_1(A)$.
+
+\section{The Milnor Mayer--Vietoris sequence}
+
+\textbf{Theorem.} Suppose
+\[
+R=B\times_D C
+\]
+is a Milnor square of unital rings. There is an exact sequence
+in low degrees
+\[
+K_2(B)\oplus K_2(C)\longrightarrow K_2(D)
+\xrightarrow{\partial}K_1(R)
+\longrightarrow K_1(B)\oplus K_1(C)
+\xrightarrow{g_*-h_*}K_1(D).
+\]
+The sequence is natural for maps of Milnor squares. The final
+map is the difference of the maps induced by the two quotient
+homomorphisms.
+
+\emph{Reference.} Milnor's patching theorem for algebraic
+$K$-theory \cite{Milnor1971}. The theorem is invoked only for
+cartesian squares satisfying the stated surjectivity condition.
+
+\textbf{Corollary.} If $K_2(D)=0$, then
+\[
+K_1(R)\longrightarrow K_1(B)\oplus K_1(C)
+\]
+is injective and its image is
+\[
+\ker\bigl(K_1(B)\oplus K_1(C)\longrightarrow K_1(D)\bigr).
+\]
+
+\emph{Proof.} Exactness at $K_1(R)$ says that the kernel of the
+displayed map is the image of $\partial:K_2(D)\to K_1(R)$.
+The latter group is zero by hypothesis, so the map is injective.
+Exactness at $K_1(B)\oplus K_1(C)$ identifies its image with
+the kernel of the difference map to $K_1(D)$. \qed
+
+The corollary is proved here from exactness. The existence of
+the Mayer--Vietoris sequence itself is the external structural
+theorem.
+
+\section{The example $\mathbb Z[C_7]$}
+
+Let
+\[
+R=\mathbb Z[C_7]\cong\mathbb Z[t]/(t^7-1),\quad
+O=\mathbb Z[\zeta_7],\quad
+\Phi_7(t)=1+t+\cdots+t^6.
+\]
+Chapter~28 proves the cartesian-square identification
+\[
+R\cong\mathbb Z\times_{\mathbb F_7}O,
+\qquad O/(1-\zeta_7)\cong\mathbb F_7.
+\]
+The map $O\to\mathbb F_7$ is the quotient map and hence is
+surjective. The proof that compatible pairs lift uses
+$g(t)=f(t)+k\Phi_7(t)$; injectivity follows from divisibility
+by $(t-1)\Phi_7(t)=t^7-1$.
+
+The theorem therefore gives
+\[
+K_2(\mathbb Z)\oplus K_2(O)\longrightarrow K_2(\mathbb F_7)
+\longrightarrow K_1(R)
+\longrightarrow K_1(\mathbb Z)\oplus K_1(O)
+\longrightarrow K_1(\mathbb F_7).
+\]
+Quillen's theorem for finite fields gives
+$K_2(\mathbb F_q)=0$; in particular,
+$K_2(\mathbb F_7)=0$ \cite{Quillen1973}. Also
+\[
+K_1(\mathbb F_7)=\mathbb F_7^\times\cong C_6,
+\qquad K_1(\mathbb Z)\cong\{\pm1\}.
+\]
+Consequently,
+\[
+K_1(\mathbb Z[C_7])\hookrightarrow
+K_1(\mathbb Z)\oplus K_1(O),
+\]
+with image the kernel of the difference of the reductions
+to $\mathbb F_7$.
+
+We retain $K_1(O)$ in this formula. Replacing it by $O^\times$
+requires an independent justification concerning $SK_1(O)$
+under the chosen convention.
+
+\section{Residual compatibility for units}
+
+If a unit $u\in R^\times$ maps to components
+$u_{\mathbb Z}\in\mathbb Z^\times$ and $u_O\in O^\times$,
+the pullback condition forces
+\[
+\overline{u_{\mathbb Z}}=\overline{u_O}
+\quad\text{in }\mathbb F_7^\times.
+\]
+This is a necessary compatibility condition for a pair of
+components to come from the integral group ring. It is not,
+by itself, a generation theorem or an index calculation.
+
+For the Bass units $u_{2,3}$ and $u_{3,6}$ of Chapter~28,
+the augmentations are $1$ and their cyclotomic reductions are
+$8\equiv1\pmod7$ and $3^6=729\equiv1\pmod7$. They therefore
+satisfy the residual compatibility condition. This check does
+not prove that they generate $K_1(R)$ or $\operatorname{Wh}(C_7)$.
+
+\section{A formal pullback example}
+
+Given unital rings $B,C,D$ and maps $B\twoheadrightarrow D$
+and $C\to D$, the pullback is the ring
+\[
+R=\{(b,c)\in B\times C:g(b)=h(c)\}.
+\]
+It consists of pairs agreeing in the common quotient. The
+Milnor patching theorem reconstructs compatible projective
+module data under its hypotheses. In $K$-theory, the
+difference map in $K_1(D)$ tests compatibility, while the
+term $K_2(D)$ controls the possible kernel of the map from
+$K_1(R)$ into the product of the two $K_1$ groups.
+
+This is a structural example only; no numerical values of
+$K_i(B)$, $K_i(C)$, or $K_i(D)$ are asserted without specifying
+the rings.
+
+\section{Limits and open problems}
+
+The sequence does not automatically:
+\begin{enumerate}
+\item compute $SK_1(O)$ or identify $K_1(O)$ with $O^\times$;
+\item determine the index of the Bass subgroup in
+$\operatorname{Wh}(C_7)$;
+\item compute coordinates of a specific Reidemeister or
+Whitehead torsion;
+\item identify the original geometric $C_{15}$ gluing with an
+auxiliary algebraic model or determine its original torsion in
+$\operatorname{Wh}(C_{15})$.
+\end{enumerate}
+For another cyclic group, the corresponding pullback square
+must be constructed and its hypotheses checked afresh.
+
+\section{Epistemic status and provenance}
+
+This chapter was created because the approved editorial map
+reserves Chapter~35 for Milnor squares and Mayer--Vietoris
+sequences in $K$-theory, while no numbered Chapter~35 source
+existed in \texttt{docs/pesquisa/}. Chapter~28 is the internal
+source for the specific $C_7$ example, not a substitute for
+the general exposition here.
+
+\begin{description}
+\item[Demonstrated here.] The injectivity and image-kernel
+corollary, conditional on the cited exact sequence and
+$K_2(D)=0$. The pullback property for $C_7$ is proved in
+Chapter~28.
+\item[External theorems used.] Milnor's patching sequence and
+Quillen's vanishing of $K_2$ for finite fields.
+\item[Computational verification.] No new computational
+certificate is claimed.
+\item[Conditional application.] The exact sequence applies
+after cartesianness and surjectivity are verified; these are
+established for the $C_7$ square in Chapter~28.
+\item[Open.] $SK_1(O)$, the global Bass index, specific torsion
+coordinates, and the original geometric $C_{15}$ gluing.
+\end{description}
+
+\textbf{Editorial status: working chapter; not approved for
+submission.}

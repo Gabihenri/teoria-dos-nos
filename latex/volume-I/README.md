@@ -90,3 +90,6 @@ The smoke test source is tests/math-environments-smoke.tex. The workflow invokes
 
 
 The successful run 53226441201 confirms that the smoke-test source compiles when invoked with working_directory=latex/volume-I and root_file=tests/math-environments-smoke.tex. The action writes the output PDF in the working directory as math-environments-smoke.pdf (not inside tests/). The workflow artifact path and nonempty-file gate now use latex/volume-I/math-environments-smoke.pdf. CI 53226753380 is the run queued to verify this final artifact-path correction.
+
+
+Final CI 53226753380 passed. Artifact 18436806711 includes the 16-page main proof PDF and the 2-page English/Portuguese mathematical-environment smoke-test PDF, plus logs and the alt-text registry. The workflow now checks the smoke-test PDF at the working-directory output path, checks embedded fonts using the pdffonts embedding column, and requires generated bibliography and index files. PDF tagging/UA remains unfinished.

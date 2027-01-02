@@ -168,3 +168,7 @@ Nota de orientação: as setas do SVG correspondem ao sentido horário no plano 
 A auditoria constatou que os arcos de sobrepassagem da versão anterior eram curvas quadráticas aproximadas, não trechos das circunferências-base. Foram substituídos por arcos circulares SVG com raio 155, e as lacunas do subpassante foram posicionadas localmente nos pontos de interseção. As coordenadas de interseção continuam sendo (600, 270 ± √7125).
 
 A versão corrigida ainda exige renderização e inspeção no PDF/site. A CI Stage 513 verifica a trança positiva σ₁² e seus invariantes, mas não compara a geometria SVG com a trança. Não afirmar equivalência entre os dois objetos sem uma auditoria de projeção/altura independente. Estado: **CORRIGIR / AGUARDAR INSPEÇÃO**.
+
+## 12. TN-V-003 — arcos locais alinhados aos círculos-base
+
+A terceira revisão substitui os arcos de sobrepassagem e as lacunas por arcos SVG de raio 155, calculados a partir dos ângulos dos pontos de interseção em cada círculo. Os pontos centrais são (600,185.5902849) e (600,354.4097151); as extremidades dos quatro arcos locais foram calculadas no mesmo raio 155. O desenho ainda requer renderização, inspeção visual e auditoria independente da convenção de sinais. Estado: **CORRIGIR / AGUARDAR INSPEÇÃO**.

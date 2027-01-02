@@ -381,4 +381,4 @@ As legendas PT/EN estão completas e legíveis. A auditoria aprova a composiçã
 
 ## 16. Build 330 — métricas tipográficas e bibliográficas
 
-O log `main.log` do artefato 18464306907 registra PDF de 219 páginas, um único overfull residual de `0.10214 pt` no capítulo 30 (linhas 179–182), sem overfulls nos capítulos 33–34. Permanecem dois avisos de substituição da fonte `U/rsfs/m/n` (tamanhos 18.2 e 13.7). A extração do log não mostra avisos hyperref; a contagem de referências/citações deve ser confirmada no `main.log` e `main.blg` antes de generalizar. `Tagged: no` continua sendo bloqueio para PDF/UA.
+O log `main.log` do artefato 18464306907 registra PDF de 219 páginas, um único overfull residual de `0.10214 pt` no capítulo 30 (linhas 179–182), sem overfulls nos capítulos 33–34. Permanecem cinco avisos de fonte: indisponibilidade de `U/rsfs/m/n` nos tamanhos 5.5, 10.5, 18.2 e 13.7, mais aviso de substituição de tamanho. A extração do log não mostra avisos hyperref; a contagem de referências/citações deve ser confirmada no `main.log` e `main.blg` antes de generalizar. `Tagged: no` continua sendo bloqueio para PDF/UA.

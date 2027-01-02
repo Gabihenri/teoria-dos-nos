@@ -1,35 +1,29 @@
 % Working conversion of docs/pesquisa/06-poder-de-distincao-e-limites-dos-invariantes.md. Review pending.
-\\chapter{Distinguishing Power and Limits of Classical Invariants}
-\\label{ch:invariant-limits}
-\\section{Question and scope}
+\chapter{Distinguishing Power and Limits of Classical Invariants}
+\label{ch:invariant-limits}
+\section{Question and scope}
 A topological invariant is unchanged under ambient isotopy. Different values imply non-isotopy; equal values do not in general imply isotopy. This chapter compares linking numbers, complement groups, Alexander and Jones polynomials, and Milnor's triple invariant. The examples are pairwise comparisons, not a classification theorem.
-\\section{The Hopf link and the two-component unlink}
-For the positively oriented Hopf link, \\[\\operatorname{lk}(H_1,H_2)=1.\\] For the two-component unlink the linking number is zero. Their complement groups are \\[\\pi_1(S^3\\setminus H)\\cong\\mathbb Z^2,\\qquad \\pi_1(S^3\\setminus U_2)\\cong F_2.\\] Both abelianize to $\\mathbb Z^2$, but are not isomorphic. In the Chapter 5 Jones convention, \\[V_H(q)=-q^{1/2}-q^{5/2},\\qquad V_{U_2}(q)=-(q^{1/2}+q^{-1/2}).\\] Thus linking number, complement group, and Jones distinguish this pair. The multivariable Alexander invariant of Hopf is a Laurent unit in the project's stated convention.
-\\section{The Borromean rings and the three-component unlink}
-The Borromean rings satisfy \\[\\operatorname{lk}(B_i,B_j)=0\\quad(i\\ne j).\\] The three-component unlink has the same pairwise linking data. With the orientations and basing convention in the project's calculation, \\[|\\mu_{123}(B)|=1,\\] whereas the unlink has $\\mu_{123}=0$. The sign depends on orientation and basing.
-\\subsection{Alexander and Jones polynomials}
-In the recorded multivariable normalization, \\[\\Delta_B(x,y,z)=(x-1)(y-1)(z-1),\\] up to Laurent units. For the closure of $(\\sigma_1\\sigma_2^{-1})^3$, the recorded Jones polynomial is \\[V_B(q)=-q^3+3q^2-2q+4-2q^{-1}+3q^{-2}-q^{-3}.\\] The braid-closure identification was audited separately; the state sum verifies the encoded braid word, not arbitrary diagrams.
-\\section{Alexander is not sufficient: the pretzel $P(-3,5,7)$}
-Landvoy studies $P(c,-2c-1,-2c+1)$. For odd negative $c$, Jones is nontrivial except at $c=-1$, while Alexander is trivial. Taking $c=-3$ gives \\[\\Delta_{P(-3,5,7)}(t)=1,\\qquad V_{P(-3,5,7)}(t)\\ne1.\\] The unknot also has both polynomials equal to $1$. Hence Alexander does not distinguish this pretzel from the unknot, whereas Jones does. This is Landvoy's Proposition 5.1, not an independent discovery. The repository verifies the Laurent-polynomial specialization, not a complete independent state-sum calculation.
-\\section{Comparison}
-\\begin{center}\\small
-\\begin{tabular}{p{0.25\\textwidth}p{0.25\\textwidth}p{0.25\\textwidth}}
-\\hline
-Pair & Distinguishing data & Limitation\\\\
-\\hline
-Hopf / unlink & Linking number, complement group, Jones & Pair-specific distinction.\\\\
-Borromean / unlink & $\\mu_{123}$, Alexander, Jones & Pairwise linking is incomplete.\\\\
-$P(-3,5,7)$ / unknot & Jones; Alexander equals 1 for both & Alexander is not complete.\\\\
-\\hline
-\\end{tabular}
-\\end{center}
-\\section{Logical hierarchy and limitations}
-Different invariant values imply non-isotopy; equal values do not imply isotopy. These examples do not establish completeness of Alexander, Jones, Milnor invariants, or complement groups. Computation verifies specified expressions and presentations; general invariance rests on mathematical theorems. The sign of $\\mu_{123}$ depends on orientation and basing. Computations cover encoded presentations, not arbitrary diagrams. No originality or priority claim is made.
-\\section*{References}
-\\begin{itemize}
-\\item R. A. Landvoy, ``The Jones polynomial of pretzel knots and links,'' \\emph{Topology and its Applications} 83 (1998), 135--147, doi:10.1016/S0166-8641(97)00100-4.
-\\item J. W. Alexander, ``Topological invariants of knots and links,'' \\emph{Transactions of the American Mathematical Society} 30 (1928), 275--306.
-\\item R. H. Fox, ``Free differential calculus. I. Derivation in the free group ring,'' \\emph{Annals of Mathematics} 57 (1953), 547--560.
-\\item V. F. R. Jones, ``A polynomial invariant for knots via von Neumann algebras,'' \\emph{Bulletin of the American Mathematical Society} 12 (1985), 103--111.
-\\item J. Milnor, ``Link groups,'' \\emph{Annals of Mathematics} 59 (1954), 177--195.
-\\end{itemize}
+\section{The Hopf link and the two-component unlink}
+For the positively oriented Hopf link, \[\operatorname{lk}(H_1,H_2)=1.\] For the two-component unlink the linking number is zero. Their complement groups are \[\pi_1(S^3\setminus H)\cong\mathbb Z^2,\qquad \pi_1(S^3\setminus U_2)\cong F_2.\] Both abelianize to $\mathbb Z^2$, but are not isomorphic. In the Chapter 5 Jones convention, \[V_H(q)=-q^{1/2}-q^{5/2},\qquad V_{U_2}(q)=-(q^{1/2}+q^{-1/2}).\] Thus linking number, complement group, and Jones distinguish this pair. The multivariable Alexander invariant of Hopf is a Laurent unit in the project's stated convention.
+\section{The Borromean rings and the three-component unlink}
+The Borromean rings satisfy \[\operatorname{lk}(B_i,B_j)=0\quad(i\ne j).\] The three-component unlink has the same pairwise linking data. With the orientations and basing convention in the project's calculation, \[|\mu_{123}(B)|=1,\] whereas the unlink has $\mu_{123}=0$. The sign depends on orientation and basing.
+\subsection{Alexander and Jones polynomials}
+In the recorded multivariable normalization, \[\Delta_B(x,y,z)=(x-1)(y-1)(z-1),\] up to Laurent units. For the closure of $(\sigma_1\sigma_2^{-1})^3$, the recorded Jones polynomial is \[V_B(q)=-q^3+3q^2-2q+4-2q^{-1}+3q^{-2}-q^{-3}.\] The braid-closure identification was audited separately; the state sum verifies the encoded braid word, not arbitrary diagrams.
+\section{Alexander is not sufficient: the pretzel $P(-3,5,7)$}
+Landvoy~\citep{Landvoy1998} studies $P(c,-2c-1,-2c+1)$. For odd negative $c$, Jones is nontrivial except at $c=-1$, while Alexander is trivial. Taking $c=-3$ gives \[\Delta_{P(-3,5,7)}(t)=1,\qquad V_{P(-3,5,7)}(t)\ne1.\] The unknot also has both polynomials equal to $1$. Hence Alexander does not distinguish this pretzel from the unknot, whereas Jones does. This is Landvoy's Proposition~5.1~\citep{Landvoy1998}, not an independent discovery. The repository verifies the Laurent-polynomial specialization, not a complete independent state-sum calculation.
+\section{Comparison}
+\begin{center}\small
+\begin{tabular}{p{0.25\textwidth}p{0.25\textwidth}p{0.25\textwidth}}
+\hline
+Pair & Distinguishing data & Limitation\\
+\hline
+Hopf / unlink & Linking number, complement group, Jones & Pair-specific distinction.\\
+Borromean / unlink & $\mu_{123}$, Alexander, Jones & Pairwise linking is incomplete.\\
+$P(-3,5,7)$ / unknot & Jones; Alexander equals 1 for both & Alexander is not complete.\\
+\hline
+\end{tabular}
+\end{center}
+\section{Logical hierarchy and limitations}
+Different invariant values imply non-isotopy; equal values do not imply isotopy. These examples do not establish completeness of Alexander, Jones, Milnor invariants, or complement groups. Computation verifies specified expressions and presentations; general invariance rests on mathematical theorems. The sign of $\mu_{123}$ depends on orientation and basing. Computations cover encoded presentations, not arbitrary diagrams. No originality or priority claim is made.
+\section{Bibliographic notes}
+The comparison with pretzel knots follows Landvoy's Proposition~5.1. The foundational invariant constructions are due to Alexander, Fox, Jones, and Milnor; the entries are listed in the master BibTeX database.

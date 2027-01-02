@@ -60,7 +60,7 @@ Logo uma apresentação para o grupo fundamental do preenchimento é
 \[
 \boxed{
 \pi_1(X(P/Q))=
-\langle a,bmid a^2=b^3, (b^{-1}a)^{P-6Q}(a^2)^Q=1\rangle.
+\langle a,b\mid a^2=b^3, (b^{-1}a)^{P-6Q}(a^2)^Q=1\rangle.
 }
 \]
 Esta apresentação é uma consequência algébrica da apresentação do grupo e da classe periférica fixada. Ela não determina sozinha a identificação homeomorfa do espaço lens.

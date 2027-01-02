@@ -206,3 +206,8 @@ A CI 53226753380 passou. O artefato 18436806711 inclui PDF principal (16 página
 A CI 53226753380 (run 36) passou e o artefato 18436806711 foi inspecionado: PDF principal de 16 páginas e smoke test PT/EN de 2 páginas. O gate confirmou fontes incorporadas, bibliografia, índice e arquivos PDF; o smoke test verificou todos os ambientes em inglês e português. O PDF principal está visualmente legível e a tipografia matemática usa frações empilhadas, variáveis em itálico e alinhamento consistente. Ainda falta marcação semântica PDF/UA (Tagged: no), revisão científica externa e revisão linguística final. O Volume I integral não está pronto e não foi submetido.
 
 A pesquisa AH.885 teve sua auditoria de orientação e simplicidade concluída e foi homologada na CI 53226088409. O registro está no [diário AH.7.885](../../diario_de_pesquisa/etapa-583cz3ah7-885-tn-v-008-isotopia-pl-arcos-explicita-2027-01-02.md); isso não altera as pendências independentes de AH.854 nem de C15/Wh(C15).
+
+
+### Revalidação mais recente — CI 53226831835 (02/01/2027)
+
+A execução 53226831835 terminou com sucesso e publicou o artefato [volume-I-latex-proof](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/53226831835/artifacts/18436452878). O pacote contém PDF principal de 16 páginas e smoke test PT/EN de 2 páginas, logs e manifesto de alt text. A CI verificou fontes incorporadas, bibliografia BibTeX, índice MakeIndex e compilação dos ambientes matemáticos nos dois idiomas. O PDF continua sem marcação semântica (Tagged: no); PDF/UA é pendência explícita. A amostra do capítulo 4 é tradução de trabalho, não aprovada para submissão.

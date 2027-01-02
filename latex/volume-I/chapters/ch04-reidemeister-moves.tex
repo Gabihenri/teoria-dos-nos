@@ -73,27 +73,27 @@ Move I replaces a simple arc by an arc with one curl, or removes that curl. The 
 \begin{figure}[htbp]
 \centering
 \begin{tikzpicture}[scale=.9,line cap=round,line join=round]
-% Underpassing horizontal branch is split at the crossing; overpassing curl is continuous.
-\draw[under strand,very thick] (-2,0)--(-.16,0);
-\draw[under strand,very thick] (.16,0)--(2,0);
-\draw[link strand,very thick] (-.16,0) .. controls (-.75,.15) and (-.85,1.35) .. (0,1.35) .. controls (1.0,1.35) and (1.05,-.55) .. (.16,0);
+% One immersed arc: the horizontal visit is under; the curved visit is over.
+\draw[under strand,very thick] (-2,0)--(-.18,0);
+\draw[under strand,very thick] (.18,0)--(2,0);
+\draw[link strand,very thick] (-2,-1.15) .. controls (-.9,-1.15) and (-.65,.65) .. (0,0) .. controls (.55,-.45) and (.9,1.15) .. (2,1.15);
 \draw[move arrow] (2.2,-.55)--(2.75,-.55);
 \end{tikzpicture}
-\bicaption{TN-V-006: Reidemeister I. O ramo horizontal passa por baixo e é interrompido no cruzamento; o ramo curvo passa por cima.}{TN-V-006: Reidemeister I. The horizontal branch passes underneath and is interrupted at the crossing; the curved branch passes over.}
-\alttext{A type-I curl with one crossing. The horizontal underpassing branch has a clear gap; the curved overpassing branch is continuous. An arrow indicates the local move.}
+\bicaption{TN-V-006: Reidemeister I. O ramo horizontal é o subpassante, interrompido por uma lacuna no cruzamento; o ramo oblíquo contínuo é o sobrepassante. Os dois ramos pertencem ao mesmo arco imerso.}{TN-V-006: Reidemeister I. The horizontal branch is the underpass and is interrupted by a gap at the crossing; the continuous oblique branch is the overpass. Both branches belong to the same immersed arc.}
+\alttext{Type-I self-crossing of one immersed arc. The horizontal underpassing branch has a white gap at the crossing; the oblique overpassing branch is continuous. The arrow indicates the local move.}
 \label{fig:tn-v-006}
 \end{figure}
 \begin{figure}[htbp]
 \centering
 \begin{tikzpicture}[scale=.9,line cap=round,line join=round]
-% Mirror curl; the lower horizontal branch is split at the crossing.
-\draw[under strand,very thick] (-2,0)--(-.16,0);
-\draw[under strand,very thick] (.16,0)--(2,0);
-\draw[link strand,very thick] (-.16,0) .. controls (-.75,-.15) and (-.85,-1.35) .. (0,-1.35) .. controls (1.0,-1.35) and (1.05,.55) .. (.16,0);
+% Mirror image of the same one-arc immersed crossing.
+\draw[under strand,very thick] (-2,0)--(-.18,0);
+\draw[under strand,very thick] (.18,0)--(2,0);
+\draw[link strand,very thick] (-2,1.15) .. controls (-.9,1.15) and (-.65,-.65) .. (0,0) .. controls (.55,.45) and (.9,-1.15) .. (2,-1.15);
 \draw[move arrow] (2.2,.55)--(2.75,.55);
 \end{tikzpicture}
-\bicaption{TN-V-009: Reidemeister I espelhado. O ramo horizontal inferior no cruzamento é interrompido; o ramo curvo passa por cima.}{TN-V-009: Mirror-image Reidemeister I. The horizontal underpassing branch is interrupted at the crossing; the curved branch passes over.}
-\alttext{A mirrored type-I curl with one crossing. The underpassing horizontal branch has a clear gap and the curved overpassing branch is continuous.}
+\bicaption{TN-V-009: Reidemeister I espelhado. O ramo horizontal é o subpassante, interrompido por lacuna; o ramo oblíquo contínuo é o sobrepassante. A orientação é a imagem espelhada do TN-V-006.}{TN-V-009: Mirror-image Reidemeister I. The horizontal branch is the underpass, interrupted by a gap; the continuous oblique branch is the overpass. Its orientation is the mirror image of TN-V-006.}
+\alttext{Mirror-image type-I self-crossing of one immersed arc. The horizontal underpassing branch has a white gap; the oblique overpassing branch is continuous. The arrow indicates the local move.}
 \label{fig:tn-v-009}
 \end{figure}
 \begin{lemma}[Local preservation under Move I]

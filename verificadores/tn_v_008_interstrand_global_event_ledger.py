@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""AH.7.854 diagnostic: exact global algebraic-time ledger for inter-strand events.
+"""AH.7.854 diagnostic: exact global algebraic-time ledger for inter-strand events.\n\nRevision 2027-01-02: separate boundary-time contacts from interior algebraic events.
 
 This is diagnostic only. It does not relax or replace the AH.854 assertions.
 """

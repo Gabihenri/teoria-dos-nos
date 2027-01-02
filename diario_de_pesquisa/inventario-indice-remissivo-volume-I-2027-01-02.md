@@ -363,3 +363,42 @@ A varredura dos fontes dos capítulos 1–40 encontrou uma macro dentro de matem
 - Ressalva de qualidade: ao inspecionar o texto do PDF 281, detectei quatro sequências malformadas de barra invertida dupla seguida de "index" impressas no corpo do capítulo 35. Eram duplicações não necessárias às entradas do índice (as seis entradas conceituais já estavam nos títulos de seção). Removi essas sequências do fonte no commit 57ff8615. Portanto, build 281 é evidência de que as macros de índice dos capítulos 35–40 foram processadas, mas não é a prova final de qualidade tipográfica do capítulo 35.
 - Build 283 (53264351101), commit 57ff8615, estava em execução na última consulta e é o primeiro build posterior à correção do capítulo 35. Aguardando PDF para validação final.
 - Pages 5194 (53264187565) concluiu com sucesso no commit 228a6841; Pages 5196 estava em execução no commit 6c4d8037 e Pages 5197 pendente no commit 57ff8615. A publicação mais recente com o fonte corrigido ainda não foi confirmada.
+
+## Curadoria efetiva dos capítulos 41–43 e varredura final 1–43 (02/01/2027)
+
+Foram inseridas **21 macros efetivas** nos capítulos 41–43, sempre junto às seções que tratam os conceitos, fora de matemática.
+
+| Capítulo | Entradas inseridas | Local no fonte LaTeX |
+|---:|---|---|
+| 41 | arithmetic orbit!relation to topological classification; sign orbit!counting; lens space!homotopy and simple-homotopy criteria; lens space!homotopy without simple-homotopy equivalence; Chinese remainder theorem!sign orbits; Whitehead torsion!dependence on a specific map | ch41-arithmetic-orbits-topological-classification.tex, seções Three distinct relations, Counting sign orbits, What lens-space criteria establish, Example L(7,1)/L(7,2), Composite examples e Levels and implications. |
+| 42 | mathematical evidence!proof and computational verification; open problem!Volume I; C15 gluing!original geometric problem; AH.854!event-ledger reconciliation; AH.886!restricted certification scope; Whitehead group!integral identification protocol; cellular map!topological verification protocol; PDF accessibility!structural audit | ch42-limitations-open-problems-verification.tex, seções Levels of evidence, Central open problems, subseções C15/AH.854/AH.886, protocolos algébrico e topológico, e Editorial and visual audit. |
+| 43 | mathematical implication!levels of equivalence; Volume I!results and methods; C15 gluing!research direction; AH.854!global audit; Whitehead torsion!integral identification; research direction!Volume I; epistemic status!Volume I | ch43-volume-I-synthesis-directions.tex, seções A path, Results and methods, subseções C15/AH.854/Whitehead torsion, Research directions e Final epistemic status. |
+
+**Contagem total de fonte: 250 macros de índice nos capítulos 1–43.** Distribuição: 12 (capítulos 1–4), 36 (5–10), 36 (11–16), 37 (17–22), 35 (23–28), 38 (29–34), 35 (35–40) e 21 (41–43). Contagem de comandos no fonte, não de termos únicos impressos; MakeIndex consolida repetições e referências de página.
+
+### Varredura preventiva final dos capítulos 1–43
+
+A inspeção estática foi repetida por lotes em todos os fontes de capítulos 1–43, verificando macros index durante matemática inline ($...$ e delimitadores \(...\)), display ($$...$$ e delimitadores \[...\]) e ambientes comuns (equation, align, gather, multline, displaymath, math, flalign, alignat, incluindo variantes com asterisco).
+
+- A ocorrência histórica no capítulo 11 foi corrigida: a macro genus está em texto corrido e usa uma única barra invertida, de modo a ser efetivamente processada pelo LaTeX.
+- A inspeção do PDF do build 283 revelou duas sequências literais restantes no capítulo 35, com barra invertida duplicada antes de index, que não eram macros MakeIndex válidas. Ambas foram removidas no commit ac25b6ef.
+- Depois da correção, os lotes estáticos 1–15, 16–31 e 32–43 não detectaram nenhuma macro index dentro dos ambientes/delimitadores verificados.
+- A varredura é estática e não cobre necessariamente macros matemáticas customizadas definidas em pacotes; a compilação seguinte deve ser usada como validação complementar.
+
+### Build 283: resultado e limites da auditoria
+
+- Build 283: run 53264351101, sucesso, commit 57ff8615, artefato 18452086970, PDF de 217 páginas, Tagged: no.
+- O PDF contém os capítulos 35–40 e suas entradas no índice. As entradas novas podem ser vistas nas páginas impressas 150–177, incluindo as subentradas de Milnor square, unidades e lattices, mapping cone, torsion, C15 residual unit, degree-one multiplier e comparação C15–C21.
+- O texto extraído ainda mostrava duas strings literais indexgroup ring!residual compatibility e indexMilnor square!limits of patching no corpo do capítulo 35. Essas strings foram removidas no commit posterior ac25b6ef; o PDF 283 não inclui essa correção.
+- Inspeção visual das páginas físicas 215–217 (impressas 197–199): as páginas 215 e 216 têm duas colunas, hierarquia e recuos legíveis, sem cortes ou sobreposição. A página 217 contém cinco entradas finais, esparsa, mas legível e sem defeito de composição.
+- Overfulls no build 283: os mesmos quatro residuais — 0,31857 pt (cap. 21, linha 14); 0,10214 pt (cap. 30, linhas 179–182); 3,70724 pt (cap. 33, linhas 6–12); 1,30823 pt (cap. 41, linhas 48–59).
+- BibTeX: zero warnings; log mestre sem referências ou citações indefinidas.
+- Build 283 não contém a curadoria 41–43, nem a correção final de duas strings do capítulo 35. Portanto não valida o índice até o capítulo 43.
+
+### Pages e estado corrente
+
+- Pages 5199: run 53264450905, sucesso, commit 4243753b, artefato 18452610246. É anterior à curadoria dos capítulos 41–43 e à correção final do capítulo 35.
+- O acesso direto a https://gabihenri.github.io/teoria-dos-nos/livro-volume-I/ foi tentado novamente, mas retornou “URL is not accessible via this tool”. A publicação do artefato Pages não equivale à confirmação direta do conteúdo servido ao público.
+- A atualização do inventário e da página pública nesta rodada deve disparar novos workflows. O próximo build LaTeX é necessário para validar os capítulos 41–43 e a correção final do capítulo 35.
+
+Wh(C15) permanece em aberto; nenhum resultado algébrico auxiliar é tratado como identificação topológica da colagem original.

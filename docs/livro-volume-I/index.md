@@ -170,3 +170,8 @@ A primeira execução do workflow de prova LaTeX, CI \`53221586747\`, falhou no 
 A auditoria de conteúdo confirma que o capítulo 4 usa matemática LaTeX nativa, incluindo \`\\frac\`, \`align\`, \`\\equiv\`, \`\\in\`, \`\\mathbb{Z}\` e \`\\lceil\\cdot\\rceil\`; possui ambientes lemma, proposition, proof e remark, equações por capítulo, legenda bilíngue e registro PT/EN de alt text. A amostra não inclui ainda os ambientes theorem, definition, corollary e example em uso efetivo, embora estejam declarados no preâmbulo; a tabela de capítulos e o documento mestre são apenas um build de prova do capítulo 4, não o livro integral.
 
 **Estado editorial:** fonte criada; capítulo 4 convertido como tradução inglesa de trabalho; BibTeX restrito às três entradas já auditadas; classe \`book\` provisória. Não homologar a prova antes de CI verde, PDF não vazio, fontes incorporadas, bibliografia e índice gerados, inspeção visual e verificação de referências/numeração. PDF/UA ainda não implementado. Capítulos 1–3 e 5–34 aguardam conversão; 35–43 não existem. A submissão não ocorreu.
+
+
+### Aditamento à auditoria LaTeX — 02/01/2027
+
+A revisão do workflow encontrou e corrigiu também o caminho do documento raiz: agora usa `root_file: latex/volume-I/main.tex` com `-cd`. O commit do workflow é `d4bc198c78df0943192651a254873996dbb19913`; a documentação da combinação de caminho e diretório está no commit `89422b137214b61e2a75a9b051c475b7bd446e1a`. Ainda não foi possível confirmar uma execução nova nem artefato PDF. A amostra permanece não homologada.

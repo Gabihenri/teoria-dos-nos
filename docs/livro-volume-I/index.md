@@ -35,7 +35,7 @@
 ## Documentos desta área
 
 - [Proposta editorial em inglês](proposal-en.md)
-- [Matriz detalhada dos capítulos 1–43](chapter-map-pt.md)\n- [Capítulo 35 — Quadrados de Milnor e Mayer–Vietoris em K-teoria](../pesquisa/35-quadrados-de-milnor-mayer-vietoris-k-teoria.md)
+- [Matriz detalhada dos capítulos 1–43](chapter-map-pt.md)\n- [Capítulo 35 — Quadrados de Milnor e Mayer–Vietoris](../pesquisa/35-quadrados-de-milnor-mayer-vietoris-k-teoria.md)\n- [Auditoria visual dos capítulos 33–34](../../diario_de_pesquisa/auditoria-visual-capitulos-33-34-volume-I-2027-01-02.md)\n- [Auditoria do Capítulo 35](../../diario_de_pesquisa/auditoria-capitulo-35-milnor-mayer-vietoris-2027-01-02.md)\n- [Capítulo 35 — Quadrados de Milnor e Mayer–Vietoris em K-teoria](../pesquisa/35-quadrados-de-milnor-mayer-vietoris-k-teoria.md)
 - [Checklist editorial e de submissão](submission-checklist.md)
 - [Inventário de recursos visuais](visual-inventory.md)
 - [Padrão de formatação do manuscrito](manuscript-standard.md)

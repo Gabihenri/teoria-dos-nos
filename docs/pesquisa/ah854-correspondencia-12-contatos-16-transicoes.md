@@ -1,4 +1,4 @@
-# AH.7.854 — correspondência entre 12 contatos e 16 transições
+# AH.7.854 — correspondência corrigida: 12 pontos geométricos e 22 transições
 
 **Data:** 02/01/2027  
 **Estado:** auditoria diagnóstica avançada; **AH.854 NÃO HOMOLOGADA**.  
@@ -115,7 +115,7 @@ Com a fórmula corrigida, a CI original AH.854 (run `53268655020`) falhou sem qu
 
 O censo AH.886 está em reexecução com a fórmula corrigida. Sua homologação anterior fica sob auditoria de dependência e não pode ser usada como certificado definitivo até a nova execução e auditoria. A AH.854 continua NÃO HOMOLOGADA. Não se afirma que o resultado 24/22 seja a resposta final: é a saída da primeira CI após a correção, ainda sujeita à auditoria de eventos e de asserções.
 
-## 9. Correspondência corrigida completa — 12 pontos geométricos
+## 9. Correspondência corrigida completa — 12 pontos geométricos e 22 transições
 
 Com a fórmula corrigida, a saída do ledger run 13 identifica 11 pontos interiores. Cada ponto tem duas incidências segmentares e duas mudanças de estado opostas. A tabela registra o isolador racional da raiz global, o par de fios, os pares de segmentos zero-based e a identidade do vértice comum.
 
@@ -155,3 +155,6 @@ Não demonstra, por si só, que a altura over/under permaneça coerente no event
 A CI AH.886 run 15 (`53268918706`) passou no commit `469710622ef5bd318db080af9a23786c0a7283d4`. Resultado: 221 instantes algébricos globais, 443 células abertas verificadas, AB=AC=BC=1 em todas as células, 11 pontos de evento deduplicados (AC=5, BC=6), e preservação de um cruzamento nas células adjacentes de cada ponto. **AH.886 revalidada no escopo estrito de preservação da contagem de cruzamentos projetados.** Não certifica over/under nem isotopia ambiente.
 
 A AH.854 permanece **NÃO HOMOLOGADA**: sua asserção original de zero contatos/zero transições continua falhando. O relatório completo dos 12 pontos e 22 transições foi atualizado com a fórmula corrigida. A conclusão topológica global do filme continua condicional.
+
+
+**Nota de versão:** o nome do arquivo preserva a trilha histórica `12-contatos-16-transicoes`; o título e o conteúdo atuais usam a reconciliação corrigida após a correção da interpolação PL: 12 pontos geométricos distintos e 22 transições locais.

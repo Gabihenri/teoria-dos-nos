@@ -124,3 +124,10 @@ Portanto, a primeira falha comum dos seis candidatos é **um contato degenerado 
 Isso permite uma conclusão limitada e segura: os seis candidatos específicos não satisfazem a ausência de contatos degenerados inter-fios. Não prova inexistência de outros (Q_i), não classifica todos os contatos possíveis em cada filme e não prova minimalidade de 11 contatos. A condição completa de um cruzamento endpoint-inclusive por par, preservação over/under em todo o intervalo, ausência global de auto-interseções e isotopia ambiente para qualquer novo candidato ainda exige certificado próprio.
 
 A run `53272149134` é aprovação de execução do verificador, não homologação de candidato. AH.854 permanece **NÃO HOMOLOGADA**; `Wh(C15)` permanece **EM ABERTO**.
+
+
+## 10. Ampliação do espaço de controles racionais (12 candidatos)
+
+Após a classificação das seis primeiras perturbações, ampliei o gerador para mais seis controles: três perfis `independent` com escalas 1, 2 e 4, usando coeficientes modulares distintos por fio e vértice, e três perfis `sparse` nas mesmas escalas, com impulsos em vértices interiores diferentes por fio. Os extremos continuam fixos por construção. A família ainda tem (Q_i) constante em (t); não abrange polinômios gerais (Q_i(t)).
+
+A ampliação foi commitada em `dddada07c7bb37af0a32529612f493761c868b5a`. **Os resultados dos seis novos controles ainda não foram executados/confirmados nesta nota.** A CI disparada pelo commit deverá reportar os 12 casos e o classificador exato; até essa execução, os novos seis permanecem sem classificação.

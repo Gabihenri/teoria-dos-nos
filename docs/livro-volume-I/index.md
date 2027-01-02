@@ -156,3 +156,8 @@ Foi preparado um [rascunho de síntese das seções 30.105–30.134](capitulo-30
 ## Síntese de pareamentos, Bockstein e modelo finito — rascunho
 
 Foi preparado um [rascunho de síntese das seções 30.135–30.175](capitulo-30-sintese-pareamentos-bockstein-modelo-finito-rascunho.md). O texto distingue AH.568–570 homologadas, resultados dimensionais de AH.573–575, CI pendentes AH.571–577 e as verificações finitas AH.578–608, sem afirmar completude CW nem identificar os modelos (M_i) com a colagem original C15.
+
+
+## Consolidação LaTeX — nova prioridade editorial (01/01/2027)
+
+A fonte LaTeX foi iniciada em [latex-source.md](latex-source.md). O estado detalhado, decisões tipográficas e limites estão registrados ali. A estrutura inclui documento mestre, preâmbulo matemático, pacote de macros, BibTeX auditado, capítulo 4 convertido integralmente, sumário, cabeçalhos, ambientes numerados por capítulo, equações, índice e registro bilíngue de alt text. A CI de compilação e o PDF de prova precisam ser confirmados antes de marcar a amostra como compilada. O capítulo 4 continua como tradução de trabalho, não liberado para submissão.

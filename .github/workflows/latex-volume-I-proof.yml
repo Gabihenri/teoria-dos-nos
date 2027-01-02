@@ -108,6 +108,29 @@ jobs:
             test "$struct" = yes
             test "$alt" = yes
           done
+      - name: Validate master and English sample with veraPDF PDF/UA-2
+        id: verapdf
+        shell: bash
+        run: |
+          set +e
+          mkdir -p latex/volume-I/verapdf-reports
+          for pdf in main.pdf sample-en.pdf; do
+            report="latex/volume-I/verapdf-reports/${pdf%.pdf}-ua2.xml"
+            echo "::group::veraPDF PDF/UA-2: $pdf"
+            docker run --rm -v "$PWD/latex/volume-I:/data" verapdf/cli:1.30.4 -f ua2 --format xml "/data/$pdf" > "$report" 2> "latex/volume-I/verapdf-reports/${pdf%.pdf}.stderr"
+            status=$?
+            echo "veraPDF_EXIT_$pdf=$status"
+            if [ "$status" -ne 0 ]; then
+              echo "veraPDF found nonconformities or a processing error for $pdf"
+              grep -Eo 'ruleId="[^"]+"|clause="[^"]+"|testNumber="[^"]+"|status="failed"|<description>[^<]+' "$report" | head -n 120 || true
+              echo "See XML report for full rule-level failures."
+              echo "VERAPDF_FAILED_$pdf=1"
+            else
+              echo "VERAPDF_PASSED_$pdf=1"
+            fi
+            echo "::endgroup::"
+            if [ "$status" -ne 0 ]; then exit "$status"; fi
+          done
       - name: Check master log for unresolved references and citations
         shell: bash
         run: |
@@ -164,6 +187,7 @@ jobs:
             latex/volume-I/reidemeister-I-visual-smoke.log
             latex/volume-I/figures/alt-text.md
             diario_de_pesquisa/auditoria-visual-volume-I-capitulo-04-2027-01-02.md
+            latex/volume-I/verapdf-reports/
           if-no-files-found: warn
           retention-days: 30
 

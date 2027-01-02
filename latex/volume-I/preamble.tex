@@ -46,6 +46,9 @@
 \newtheorem{observacao}[teorema]{Observação}
 \newenvironment{demonstracao}[1][Demonstração]{\begin{proof}[#1]}{\end{proof}}
 \usepackage{graphicx}
+% Semantic Figure structure; descriptions are supplied at each tagged visual.
+\newcommand{\\BeginFigureAlt}[1]{\\tagstructbegin{tag=Figure,alttext={#1}}}
+\newcommand{\\EndFigureAlt}{\\tagstructend}
 \usepackage{tikz}
 \usetikzlibrary{arrows.meta,calc,positioning,shadows.blur,decorations.pathreplacing}
 \usepackage{booktabs,tabularx,array}

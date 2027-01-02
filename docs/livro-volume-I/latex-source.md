@@ -95,3 +95,8 @@ O PDF principal tem 468 × 684 pt (6.5 × 9.5 in). Ambos os PDFs ainda são não
 A refined scientific-book visual system was introduced in the Volume I preamble and applied first to Chapter 4: smooth TikZ Bézier curves, explicit white crossing halo, restrained navy/teal palette, orientation arrow, readable labels, a chapter map, subtle concept/theorem/proposition callouts, and improved table spacing/shading. The source remains vector TikZ; no raster figure is used as the master.
 
 A dedicated visual audit records every currently included Chapter 4 visual (two TikZ figures, one table, one concept box, three lemma boxes and one proposition box), source code, export, bilingual captions/alt text, criteria and item-level classification. Current status is CORRIGIR until the new PDF is opened and every object inspected. See diario_de_pesquisa/auditoria-visual-volume-I-capitulo-04-2027-01-02.md and latex/volume-I/figures/alt-text.md. PDF/UA remains pending.
+
+
+### Política editorial sobre assistência de IA
+
+As diretrizes atuais da Springer Nature informam que modelos de IA não podem ser autores e que o uso de LLM na geração de conteúdo deve ser documentado nos agradecimentos de monografias; também recomendam discutir o uso com o contato editorial. Como houve assistência de IA na preparação de materiais, a declaração e sua redação devem ser decididas pelo autor e confirmadas com a editora antes de submissão. Essa política deve ser reconsultada no momento da proposta: [Springer Nature — Book manuscript guidelines](https://www.springernature.com/gp/authors/publish-a-book/manuscript-guidelines).

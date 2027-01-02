@@ -4557,3 +4557,8 @@ Assim, os seis candidatos específicos são rejeitados pela condição de ausên
 A busca foi ampliada para 12 controles determinísticos: seis perfis iniciais, três perfis independentes por vértice e três perfis esparsos, cada um em escalas 1, 2 e 4. A CI executou 12 candidatos, com **zero aprovados**. Nos seis novos controles, a primeira falha também é classificada como contato inter-fios vértice–interior de segmento: extremo D no interior de AB, com sinais ((-1,0,-1,-1)) na raiz isolada.
 
 A conclusão é restrita a esses 12 controles. A busca não é exaustiva sobre os parâmetros racionais e não inclui ainda (Q_i(t)) não constante. Não demonstra inexistência nem minimalidade; nenhum candidato está certificado. AH.854 continua não homologada e `Wh(C15)` em aberto.
+
+
+### AH.7.894 — expansão para (Q_i(t)) de grau 1, 2 e 3
+
+O gerador/verificador foi ampliado para 18 controles de polinômios racionais (Q_i(t)): graus 1, 2 e 3; coeficientes independentes por fio/vértice e perfis esparsos; escalas 1 e 3. A fatoração (t(1-t)) mantém todos os extremos marcados fixos. O verificador aplica contagem exata de raízes de Sturm em todo ((0,1)) e classificador algébrico de incidência na primeira falha inter-fios. A CI da busca é `53273901673`; seus resultados ainda não foram confirmados no diário. Não atribuir aprovação ou rejeição antes da conclusão/log. A busca não é exaustiva; nenhuma conclusão de inexistência/minimalidade. AH.854 não homologada; `Wh(C15)` em aberto.

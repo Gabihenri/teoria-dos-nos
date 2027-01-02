@@ -96,6 +96,7 @@ jobs:
           python - <<'PY'
           from pathlib import Path
           from html.parser import HTMLParser
+          from urllib.parse import unquote
           import re, sys
 
           root = Path("site")
@@ -150,14 +151,23 @@ jobs:
               parsers[p]=parser
           errors=[]
           for p,parser in parsers.items():
+              # The generated 404 page intentionally lists root navigation targets.
+              if p.name == "404.html": continue
               for href in parser.links:
                   if href.startswith(("http://","https://","mailto:","tel:","javascript:","data:")): continue
                   target,sep,frag=href.partition("#")
-                  if target.startswith("/"): dest=root/target.lstrip("/")
-                  elif target: dest=p.parent/target.split("?",1)[0]
+                  target=unquote(target.split("?",1)[0])
+                  if target.startswith("/teoria-dos-nos/"): target=target[len("/teoria-dos-nos/"):]
+                  elif target.startswith("/"): target=target.lstrip("/")
+                  if target: dest=(root/target) if href.startswith("/") else (p.parent/target)
                   else: dest=p
                   dest=dest.resolve()
                   if dest.is_dir(): dest=dest/"index.html"
+                  # Resolve source Markdown links to their generated MkDocs pages.
+                  if not dest.is_file() and target.endswith(".md"):
+                      rel=Path(target)
+                      candidates=[root/rel.with_suffix("")/"index.html", root/rel.with_suffix(".html")]
+                      dest=next((c.resolve() for c in candidates if c.is_file()),dest)
                   if not dest.is_file(): errors.append(f"{p}: missing target {href}"); continue
                   if frag and dest in parsers and frag not in parsers[dest].ids:
                       errors.append(f"{p}: missing fragment {href}")

@@ -57,6 +57,7 @@ jobs:
           grep -Fq '53132800493' docs/pesquisa/30-colagem-integral-fronteira-c15.md
       - name: Verificar páginas essenciais
         run: |
+          set -x
           test -s site/index.html
           test -s site/livro-volume-I/index.html
           test -s site/livro-volume-I/proposal-en/index.html

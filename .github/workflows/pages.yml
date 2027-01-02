@@ -178,6 +178,7 @@ jobs:
           if missing_cites: errors.append("undefined BibTeX keys: "+", ".join(missing_cites[:60]))
           if errors: raise SystemExit("\n".join(errors[:100]))
           print(f"Structural gate passed: {len(html_files)} HTML pages; local links, fragments, LaTeX labels and citation keys verified.")
+          PY
           test -s site/search/search_index.json
           test -s site/pesquisa/index.html
           test -s site/pesquisa/01-programa-e-metodo/index.html

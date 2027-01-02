@@ -16,8 +16,8 @@ for name in required:
     assert p.is_file() and p.stat().st_size > 500, f"missing/empty editorial file: {p}"
 
 chapter_docs = sorted((ROOT / "docs" / "pesquisa").glob("[0-9][0-9]-*.md"))
-assert len(chapter_docs) == 42, f"expected 42 existing numbered chapter docs, found {len(chapter_docs)}"
-for n in range(1, 43):
+assert len(chapter_docs) == 43, f"expected 43 existing numbered chapter docs, found {len(chapter_docs)}"
+for n in range(1, 44):
     assert any(p.name.startswith(f"{n:02d}-") for p in chapter_docs), f"missing chapter {n:02d}"
 
 chapter_map = (BOOK / "chapter-map-pt.md").read_text(encoding="utf-8")
@@ -29,6 +29,7 @@ assert "Caso C15: resultados algébricos e lacuna topológica" in chapter_map
 assert "Caso C21 e comparação com C15" in chapter_map
 assert "Órbitas aritméticas versus classificação topológica" in chapter_map
 assert "Limitações, problemas abertos e protocolos de verificação" in chapter_map
+assert "Síntese e direções de pesquisa" in chapter_map
 assert "Capítulos 36–43" in chapter_map
 rows = {int(x) for x in re.findall(r"^\|\s*(\d{1,2})\s*\|", chapter_map, flags=re.M)}
 assert rows == set(range(1, 44)), f"chapter map must explicitly cover 1–43; got {sorted(rows)}"
@@ -75,8 +76,8 @@ for path in [
         assert "M920 430 L1020 375 M1040 365 L1130 315 M1150 305 L1400 155" in svg and "M920 190 L1240 365 M1260 375 L1400 470" in svg and "M920 370 L1400 370" in svg, "RIII After panel endpoints must be separated while preserving the horizontal overstrand"
 
 index = (BOOK / "index.md").read_text(encoding="utf-8")
-assert "42 documentos numerados" in index
-assert "Capítulo 42" in index
+assert "43 documentos numerados" in index
+assert "Capítulo 43" in index
 assert "Capítulo 40" in index
 assert "Capítulo 39" in index
 assert "Capítulo 38" in index
@@ -96,6 +97,7 @@ assert "39-caso-c15-resultados-algebricos-lacuna-topologica.md" in mkdocs
 assert "40-caso-c21-torcao-whitehead-comparacao-c15.md" in mkdocs
 assert "41-orbitas-aritmeticas-classificacao-topologica-limites.md" in mkdocs
 assert "42-limitacoes-problemas-abertos-protocolos-verificacao.md" in mkdocs
+assert "43-sintese-volume-I-direcoes-pesquisa.md" in mkdocs
 pages = (ROOT / ".github" / "workflows" / "pages.yml").read_text(encoding="utf-8")
 assert "site/livro-volume-I/index.html" in pages
 assert "site/livro-volume-I/proposal-en/index.html" in pages

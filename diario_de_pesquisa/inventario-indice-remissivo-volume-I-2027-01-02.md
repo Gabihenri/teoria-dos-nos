@@ -402,3 +402,22 @@ A inspeção estática foi repetida por lotes em todos os fontes de capítulos 1
 - A atualização do inventário e da página pública nesta rodada deve disparar novos workflows. O próximo build LaTeX é necessário para validar os capítulos 41–43 e a correção final do capítulo 35.
 
 Wh(C15) permanece em aberto; nenhum resultado algébrico auxiliar é tratado como identificação topológica da colagem original.
+
+
+### Build 288 — validação integrada das entradas 41–43 e correção do capítulo 35
+
+- Build 288: run 53264703586, sucesso, commit ac25b6ef8de1ec710ca2e605a442e1d3dfcf62aa, artefato 18451882838.
+- PDF de 217 páginas. Este build inclui as 21 macros dos capítulos 41–43 e a remoção das duas sequências literais duplicadas no capítulo 35.
+- Extração de texto do PDF: não foram encontradas as strings literais indexgroup ring!residual compatibility ou indexMilnor square!limits of patching. O texto do capítulo 35 está corrigido quanto a esses dois resíduos.
+- As entradas 41–43 aparecem no índice: arithmetic orbit/sign orbit (p. 181), critérios de homotopia e equivalência simples para lens spaces (p. 180), protocolo de acessibilidade PDF (p. 186), agenda de pesquisa (p. 191), identificação integral (p. 190) e síntese do Volume I (p. 189). O índice consolidado ocupa as páginas físicas 215–217 (páginas impressas 197–199).
+- Inspeção visual das três páginas finais: duas colunas consistentes nas páginas 215–216; a página 217 termina com as entradas Whitehead torsion e Whitehead group. Recuos e hierarquia legíveis; sem cortes, colisões ou sobreposições. A página 217 tem espaço em branco, mas composição aceitável.
+- Overfulls: persistem os mesmos quatro avisos — 0,31857 pt (cap. 21, linha 14); 0,10214 pt (cap. 30, linhas 179–182); 3,70724 pt (cap. 33, linhas 6–12); 1,30823 pt (cap. 41, linhas 48–59). Nenhum novo overfull foi observado.
+- BibTeX: 19 entradas processadas, zero warnings; log mestre sem referências/citações indefinidas. Permanecem avisos hyperref sobre tokens não permitidos em strings PDF, que não são erros de referência, mas merecem uma frente de limpeza posterior.
+- Tagged: no; PDF/UA e marcação semântica continuam pendentes.
+
+### Publicação Pages 5207
+
+- Pages 5207: run 53264784472, sucesso, commit fd9a124ca2731a45d31dac8f409a87771431d52c, artefato github-pages 18452058296.
+- O artefato Pages foi extraído e o HTML gerado para livro-volume-I/index.html foi inspecionado. Ele contém a mensagem editorial de 250 macros e o link para o inventário. Contudo, foi encontrada uma frase histórica contraditória no próprio texto publicado dizendo que os capítulos 41–43 ainda estavam pendentes; a fonte foi corrigida depois do artefato 5207 e exige uma nova publicação.
+- A tentativa de acesso direto ao site público continua retornando “URL is not accessible via this tool”. O artefato HTML confirma o conteúdo produzido pelo workflow, não substitui a verificação HTTP direta do endereço público.
+- O próximo Pages deve publicar a correção dessa frase histórica e atualizar os resultados do build 288. O build 289, em execução na última consulta, usa a mesma versão dos capítulos do build 288 e inclui a atualização do README; sua conclusão deve ser registrada separadamente.

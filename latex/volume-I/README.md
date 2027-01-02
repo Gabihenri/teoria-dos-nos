@@ -100,3 +100,10 @@ Final CI 53226753380 passed. Artifact 18436806711 includes the 16-page main proo
 The newer run 53226831835 (commit 043d0f9c51b207220ffeedbdd2b5f2f9d3b262ea) completed successfully after the smoke-test output path was aligned with the action working directory. Artifact 18436452878 contains the main proof PDF (16 pages), the English/Portuguese environment smoke-test PDF (2 pages), build logs, and the alt-text registry. The main PDF has page size 468 × 684 pt, all fonts embedded, and generated .bbl and .ind files. The smoke-test PDF compiled all declared English and Portuguese theorem environments, including proof/demonstration, and aligned mathematical expressions.
 
 This validates the technical build for the source revision tested. It does not approve the chapter's mathematical content, translation, bibliography, or figures. Both PDFs remain untagged (Tagged: no); PDF/UA and semantic alt-text tagging are still open.
+
+
+## Visual standard and mandatory gate — 2027-01-02
+
+Chapter 4 is the first visual-style pilot. The TikZ crossing now uses smooth Bézier paths, a clear white underpass halo, restrained navy/teal colors, orientation arrow and labels. A four-stage chapter map was added. The concept definition and the three lemmas plus the main proposition receive subtle framed callouts. The comparison table uses increased row spacing and restrained alternating shading.
+
+The full item inventory and audit criteria are in diario_de_pesquisa/auditoria-visual-volume-I-capitulo-04-2027-01-02.md; bilingual alt-text records are in figures/alt-text.md. The workflow uploads both records with the proof. Every object remains CORRIGIR until the new PDF is opened and visually inspected item by item. No visual item is approved by successful compilation alone. The public page must also be opened directly after deployment; a green Pages workflow is not proof of the served content.

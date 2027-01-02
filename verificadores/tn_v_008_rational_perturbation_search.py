@@ -69,10 +69,10 @@ def sign_at(expr,t):
     return int(v)
 
 
-def candidate_vectors(n,scale,mode):
-    # Deterministic rational controls; endpoints are always fixed.
+def candidate_vectors(counts,scale,mode):
+    # Deterministic rational controls; each strand has its own subdivision size.
     out=[]
-    for strand in range(3):
+    for strand,n in enumerate(counts):
         row=[]
         for i in range(n):
             if i in (0,n-1):
@@ -151,14 +151,14 @@ def audit_candidate(movie):
 
 def main():
     states=load_states()
-    n=len(states["before"]["A"])
-    print("Common subdivision vertices per strand:",n)
+    counts=tuple(len(states["before"][name]) for name in ("A","B","C"))
+    print("Common subdivision vertices per strand:",counts)
     print("Candidate family: affine interpolation + t(1-t)Q_i, Q_i rational constants")
     configs=[("zero",0),("alternating",1),("alternating",2),
              ("linear",1),("quadratic",1),("quadratic",2)]
     passed=[]
     for mode,scale in configs:
-        controls=candidate_vectors(n,scale,mode)
+        controls=candidate_vectors(counts,scale,mode)
         movie=build_movie(states,controls)
         report=audit_candidate(movie)
         print(f"CANDIDATE mode={mode} scale={scale} pass={report['pass']} "

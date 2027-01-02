@@ -88,3 +88,10 @@ O artefato é prova técnica do capítulo 4, não uma edição completa nem revi
 A execução 53226831835 terminou com sucesso no commit 043d0f9c51b207220ffeedbdd2b5f2f9d3b262ea. O artefato [volume-I-latex-proof](https://github.com/Gabihenri/teoria-dos-nos/actions/runs/53226831835/artifacts/18436452878) contém o PDF principal de 16 páginas, o smoke test PT/EN de 2 páginas, logs e manifesto de alt text. A CI confirmou fontes incorporadas, bibliografia .bbl, índice .ind e ambos os PDFs não vazios. O smoke test compilou os ambientes theorem, lemma, definition, proposition, corollary, example, observation, remark, proof e os equivalentes em português.
 
 O PDF principal tem 468 × 684 pt (6.5 × 9.5 in). Ambos os PDFs ainda são não marcados (Tagged: no); alt text permanece em manifesto/log e não como estrutura semântica PDF/UA. A validação técnica não equivale a revisão matemática, linguística ou liberação editorial. Capítulo 4 segue tradução inglesa de trabalho; o Volume I integral não está completo e não foi submetido.
+
+
+### Visual redesign and audit gate — 02/01/2027
+
+A refined scientific-book visual system was introduced in the Volume I preamble and applied first to Chapter 4: smooth TikZ Bézier curves, explicit white crossing halo, restrained navy/teal palette, orientation arrow, readable labels, a chapter map, subtle concept/theorem/proposition callouts, and improved table spacing/shading. The source remains vector TikZ; no raster figure is used as the master.
+
+A dedicated visual audit records every currently included Chapter 4 visual (two TikZ figures, one table, one concept box, three lemma boxes and one proposition box), source code, export, bilingual captions/alt text, criteria and item-level classification. Current status is CORRIGIR until the new PDF is opened and every object inspected. See diario_de_pesquisa/auditoria-visual-volume-I-capitulo-04-2027-01-02.md and latex/volume-I/figures/alt-text.md. PDF/UA remains pending.

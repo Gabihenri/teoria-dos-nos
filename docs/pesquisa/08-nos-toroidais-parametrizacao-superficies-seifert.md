@@ -2,7 +2,7 @@
 
 ## 1. Definição e convenções
 
-Sejam p,q inteiros positivos, coprimos e maiores que 1. O nó toroidal T(p,q) é a curva simples fechada sobre um toro não trivialmente enrolada p vezes na direção longitudinal e q vezes na direção meridional, conforme a convenção de parametrização abaixo. Como gcd(p,q)=1, a curva tem uma única componente. Se d=gcd(p,q)>1, a mesma construção produz um enlace com d componentes, e não um nó.
+Sejam p,q inteiros positivos, coprimos e maiores que 1. O nó toroidal T(p,q) é a curva simples fechada sobre um toro não trivialmente enrolada p vezes na direção longitudinal e q vezes na direção meridional, conforme a convenção de parametrização abaixo. Como gcd(p,q)=1, a curva tem uma única componente. **A parametrização abaixo é usada somente no caso coprimo.** Se d=gcd(p,q)>1, o fecho da trança padrão tem d componentes, mas a fórmula paramétrica de uma única curva, sem deslocamentos adicionais, não representa esse enlace: ela deixa de ser injetiva e sua imagem não é a união dos d componentes.
 
 Fixamos um toro de revolução com raio maior R e raio menor r, com R>r>0. Uma parametrização é
 \[
@@ -27,7 +27,7 @@ A aplicação t ↦ (pt mod 2π, qt mod 2π) percorre a curva de inclinação (p
 p(t_1-t_2)\in2\pi\mathbb Z,
 \qquad q(t_1-t_2)\in2\pi\mathbb Z.
 \]
-Como gcd(p,q)=1, existem inteiros a,b com ap+bq=1. Multiplicando as duas relações e combinando-as, obtemos
+Como gcd(p,q)=1, existem inteiros a,b com ap+bq=1. Tomando a combinação linear das duas relações, obtemos
 \[
 t_1-t_2\in2\pi\mathbb Z.
 \]
@@ -58,7 +58,7 @@ Consequentemente,
 \boxed{g=\frac{(p-1)(q-1)}2.}
 \]
 
-Este argumento constrói uma superfície de Seifert de gênero indicado. Para concluir que esse é o gênero mínimo, usa-se o teorema clássico de que o gênero de T(p,q) é (p−1)(q−1)/2; uma prova independente da minimalidade exigiria, por exemplo, uma cota inferior por invariantes ou uma teoria de superfícies incompressíveis. O cálculo de Euler acima, sozinho, fornece uma superfície explícita e uma cota superior, não prova minimalidade.
+Este argumento constrói uma superfície de Seifert de gênero indicado. Para concluir que esse é o gênero mínimo, usa-se o teorema clássico de que o gênero de T(p,q) é (p−1)(q−1)/2 (por exemplo, Lickorish, *An Introduction to Knot Theory*, GTM 175, Theorem 8.6). A construção por Seifert fornece a cota superior; a cota inferior pode ser obtida pela largura do polinômio de Alexander e a desigualdade de gênero correspondente. O cálculo de Euler acima, sozinho, fornece uma superfície explícita e uma cota superior, não prova minimalidade.
 
 ## 5. Exemplos e tabela de valores
 
@@ -118,4 +118,4 @@ flowchart TD
 - C. C. Adams, *The Knot Book*, American Mathematical Society, 2004.
 - J. S. Birman, *Braids, Links, and Mapping Class Groups*, Princeton University Press, 1974.
 
-As referências devem ser conferidas em edição e paginação específicas antes de submissão bibliográfica formal.
+A fórmula de gênero mínimo é citada em Lickorish, *An Introduction to Knot Theory*, Graduate Texts in Mathematics 175, Springer (1997), Theorem 8.6. A edição e a paginação das demais referências devem ser conferidas antes de submissão bibliográfica formal.

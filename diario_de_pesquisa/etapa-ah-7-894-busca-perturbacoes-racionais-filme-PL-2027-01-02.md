@@ -224,3 +224,19 @@ As igualdades nos limites são contatos com extremidade e continuam degeneraçõ
 Os outros três determinantes (F_C=\operatorname{orient}(A,B,C)), (G_A=\operatorname{orient}(C,D,A)), (G_B=\operatorname{orient}(C,D,B)) dão o estado lateral. Na raiz observada, os sinais são ((-1,0,-1,-1)): C e ambos A/B estão no mesmo lado das retas pertinentes; não há cruzamento próprio naquele instante. Para um cruzamento próprio de interiores, fora dos eventos, exige-se (F_C F_D<0) e (G_A G_B<0). Assim, não basta mudar o sinal de (F_D): é preciso controlar simultaneamente os quatro sinais e manter (N/L\notin[0,1]) em toda raiz de (F_D), além de verificar os demais pares e a auto-interseção.
 
 **Conclusão estrutural demonstrada:** o evento recorrente é exatamente detectado por (F_D=0), (L>0), (N>0), (L-N>0). Esta é uma condição algébrica exata e necessária/suficiente para a incidência específica D no interior de AB. **Ainda não demonstrado:** que todos os controles admissíveis da família tenham uma raiz com essas desigualdades. As 24 execuções anteriores mostram isso apenas para os 24 controles enumerados. Nenhum controle dirigido foi certificado nesta etapa; não se declara obstrução geral.
+
+
+## 17. Controle dirigido tangencial D–AB
+
+Foi implementado um controle dirigido, distinto das grades anteriores. Mantêm-se A e B inalterados e desloca-se apenas D por
+[
+D_\lambda(t)=D_0(t)+\lambda t(1-t)(B_A(t)-A_A(t)),
+]
+onde (A_A,B_A) são os extremos do segmento 1 de A na interpolação afim. Como o deslocamento é paralelo a (B_A(t)-A_A(t)), a identidade
+[
+\operatorname{orient}(A_A(t),B_A(t),D_\lambda(t))
+=\operatorname{orient}(A_A(t),B_A(t),D_0(t))
+]
+é exata: as raízes de (F_D) são preservadas, enquanto o parâmetro longitudinal muda por (lambda t(1-t)). A intenção é escolher (lambda) para forçar (u\notin(0,1)) em cada raiz e então auditar todas as outras condições.
+
+Foram adicionadas escalas dirigidas (lambda=1,10,100,1000) ao verificador. A execução `53278829091` ainda está em andamento; nenhum desses controles foi certificado. Mesmo que a incidência D–AB seja removida, o candidato só passa se todos os demais determinantes inter-fios, auto-interseções e degenerações também forem excluídos exatamente.

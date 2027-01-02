@@ -159,3 +159,19 @@ A existência dos arquivos dos capítulos 33–34 não equivale à liberação e
 A auditoria do TN-V-008 avançou após a última revisão editorial: AH.844 (CI `53193746538`), AH.845 (`53193945115`) e AH.846 (`53194068459`) estão homologadas. AH.846 confirmou que os 108 clusters globais de zeros de determinantes envolvem, cada um, apenas um tipo de par de fios (AB, AC ou BC); esse resultado não substitui a classificação de incidência geométrica. AH.847 cruza o ledger global com a auditoria de segmentos finitos e permanece pendente de CI (`53194250454`, última consulta: em execução).
 
 O capítulo 34 é, portanto, um documento técnico em atualização, não um capítulo pronto para submissão. Os capítulos 33 e 34 continuam **existentes, parciais e não liberados**. As traduções inglesas dos capítulos 4 e 5 também permanecem rascunhos: a revisão do capítulo 4 ainda precisa fechar os modelos locais explícitos/citados e dados de altura das figuras; a do capítulo 5 depende, entre outros itens, da correção do SVG Hopf, da auditoria da convenção multivariável de Alexander e da normalização de Jones. Nenhum dos dois está liberado como amostra editorial.
+
+
+## C.1. Estado atualizado da fonte LaTeX — 01/01/2027
+
+| Item | Estado | Evidência / ação |
+|---|---|---|
+| Documento mestre LaTeX | Existe | latex/volume-I/main.tex; usa classe padrão book, não classe de editora. |
+| Preâmbulo matemático | Existe | latex/volume-I/preamble.tex; newtx, AMS, numeração por capítulo e cabeçalhos. |
+| Pacote .sty do projeto | Existe | latex/volume-I/edutnbook.sty; macros de legenda bilíngue e alt text. |
+| Classe .cls própria | Não criada deliberadamente | A classe padrão book é a base neutra; não antecipar classe proprietária sem orientação editorial. |
+| Capítulo-amostra | Existe como fonte | Capítulo 4 integral convertido de tradução de trabalho; revisão matemática, visual e linguística pendente. |
+| BibTeX | Existe, escopo restrito | Três referências com metadados auditados: Reidemeister 1932, Kawauchi 1996, Queffelec 2025. |
+| Índice remissivo | Estrutura criada | makeidx e entradas index; conferir geração e paginação após CI. |
+| Alt text PT/EN | Registro criado | latex/volume-I/figures/alt-text.md; PDF/UA ainda não implementado. |
+| PDF de prova | Aguardando confirmação de CI | Workflow .github/workflows/latex-volume-I-proof.yml; verificar artefato, log e fontes incorporadas. |
+| Conversão dos demais capítulos | Falta | Converter após revisão, um capítulo por vez; capítulos 35–43 ainda sem fonte. |

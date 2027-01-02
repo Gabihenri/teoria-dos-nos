@@ -14,7 +14,11 @@
 
 **Revisão bibliográfica em lote (02/01/2027):** [auditoria das 21 chaves com fontes primárias/oficiais](../../diario_de_pesquisa/auditoria-bibliografica-21-chaves-lote-2027-01-02.md), incluindo correções de metadados e pendências justificadas. [Inventário do índice remissivo](../../diario_de_pesquisa/inventario-indice-remissivo-volume-I-2027-01-02.md): 250 macros de índice nos capítulos 1–43, incluindo 21 entradas nos capítulos 41–43; o build 288 confirma sua presença no índice consolidado. [Auditoria técnica do build 218](../../diario_de_pesquisa/auditoria-tecnica-build218-latex-bibliografia-overfulls-2027-01-02.md). [Auditoria técnica do build 227](../../diario_de_pesquisa/auditoria-tecnica-build227-bibliografia-overfulls-2027-01-02.md). [Auditoria técnica e visual do build 232](../../diario_de_pesquisa/auditoria-tecnica-visual-build232-volume-I-2027-01-02.md). [Auditoria do índice no build 242](../../diario_de_pesquisa/auditoria-indice-remissivo-build242-2027-01-02.md). [Auditoria do índice no build 250, com inspeção visual das páginas 213–214](../../diario_de_pesquisa/auditoria-indice-remissivo-build250-2027-01-02.md). [Auditoria do índice no build 257, com inspeção visual das páginas 214–215](../../diario_de_pesquisa/auditoria-indice-remissivo-build257-2027-01-02.md). [Inventário do índice atualizado até o capítulo 40](../../diario_de_pesquisa/inventario-indice-remissivo-volume-I-2027-01-02.md).
 
-## Plano editorial aprovado
+
+
+**Atualização de pesquisa associada ao Volume I (02/01/2027):** a busca AH.7.894 testou seis perturbações racionais controladas. O classificador exato (CI `53272149134`) identificou, nos seis casos, uma primeira incidência do tipo vértice–interior de segmento no par AB. Nenhum candidato foi certificado. A busca é limitada e não prova inexistência nem minimalidade; AH.854 continua não homologada e `Wh(C15)` em aberto. Ver [seção 30.337](../pesquisa/30-colagem-integral-fronteira-c15.md#30337-ah7894-busca-limitada-de-perturbações-racionais-do-filme-pl-02012027).
+
+## Plano editorial proposto (não é compromisso nem checklist oficial de editora)
 
 1. Primeira tentativa: Springer Nature.
 2. Segunda tentativa: American Mathematical Society (AMS), após encerramento da primeira consideração editorial.

@@ -51,20 +51,27 @@ A CI usa TeX Live, pdfLaTeX, BibTeX e MakeIndex. Valida os PDFs, a geração de 
 
 ## Bibliografia
 
-O arquivo `references.bib` contém 21 chaves. A auditoria em lote de 02/01/2027 conferiu metadados em páginas de editoras, arquivos de periódicos e catálogos institucionais; corrigiu somente campos confirmados e registrou individualmente as pendências. Consulte `diario_de_pesquisa/auditoria-bibliografica-21-chaves-lote-2027-01-02.md`. A correção mais recente ainda precisa ser processada por nova execução BibTeX/pdfLaTeX e conferida no `.bbl`, `.blg` e `.log`.
+O arquivo `references.bib` contém 21 chaves. A auditoria em lote de 02/01/2027 conferiu metadados em páginas de editoras, arquivos de periódicos e catálogos institucionais; corrigiu somente campos confirmados e registrou individualmente as pendências. O build 232 processou 19 entradas, com zero warnings BibTeX e sem citações/referências indefinidas. `Rolfsen1976` e `Adams2004` não foram emitidas no `.bbl`; a decisão de citá-las ou removê-las permanece pendente. Consulte `diario_de_pesquisa/auditoria-bibliografica-21-chaves-lote-2027-01-02.md` e `diario_de_pesquisa/auditoria-tecnica-visual-build232-volume-I-2027-01-02.md`.
 
 Não foram adicionados placeholders, referências presumidas ou metadados não verificados.
 
 
 ## Índice remissivo
 
-O preâmbulo carrega `makeidx`, chama `\\makeindex` e o mestre chama `\\printindex`. A auditoria de fonte de 02/01/2027 encontrou 12 macros `\\index` em quatro capítulos; os capítulos 5–43 ainda precisam de curadoria de termos. Ver `diario_de_pesquisa/inventario-indice-remissivo-volume-I-2027-01-02.md`. A presença do pipeline MakeIndex não significa que o índice esteja editorialmente completo.
+O preâmbulo carrega `makeidx`, chama `\\makeindex` e o mestre chama `\\printindex`. A auditoria encontrou 12 macros `\\index` em quatro capítulos; os capítulos 5–43 ainda precisam de curadoria de termos. O build 232 confirmou a geração do índice, mas não acrescentou entradas. A pauta de candidatos por capítulo está registrada em `diario_de_pesquisa/inventario-indice-remissivo-volume-I-2027-01-02.md`. A presença do pipeline MakeIndex não significa que o índice esteja editorialmente completo.
+
+
+## Build 232 — prova integral e auditoria visual (2027-01-02)
+
+Run `53261870248`, commit `e60a86ca608c66f13c9917200d77a466f20c3c31`, terminou com sucesso. PDF de 213 páginas, fontes incorporadas, 19 entradas BibTeX e zero warnings; nenhuma referência/citação indefinida. A segunda correção dos caminhos dos capítulos 30–34 eliminou os overfulls severos. Restam apenas 0,10214 pt (cap. 30), 3,70724 pt (cap. 33) e 1,30823 pt (cap. 41). Os capítulos 38–43 foram reinspecionados; as tabelas dos capítulos 40 e 43 cabem na mancha e não apresentam cortes ou sobreposições observados. Relatório: `diario_de_pesquisa/auditoria-tecnica-visual-build232-volume-I-2027-01-02.md`.
+
+O PDF continua `Tagged: no`; PDF/UA não foi atingido. A inspeção visual vale somente para o artefato/commit do build 232. A página Pages foi construída e o artefato HTML do commit `3a2cda73` foi inspecionado, mas a URL pública não pôde ser aberta diretamente nesta sessão. Não confundir sucesso do workflow/artefato com verificação direta do conteúdo servido.
 
 ## Limites e decisões pendentes
 
 - A amostra do capítulo 4 deriva de tradução inglesa de trabalho. A compilação não aprova a matemática, a tradução, a bibliografia nem as figuras para submissão.
-- Os capítulos 1–43 estão integrados ao documento mestre como fontes de trabalho, com diferentes níveis de conversão e revisão. A prova integral, a auditoria matemática, bibliográfica, visual e linguística ainda não estão concluídas.
-- As figuras SVG RI, RII e RIII ainda exigem auditoria matemática/visual independente antes de serem incorporadas.
+- Os capítulos 1–43 estão integrados ao documento mestre como fontes de trabalho, com diferentes níveis de conversão e revisão. O build 232 produziu prova integral de 213 páginas; a inspeção visual dedicada dos capítulos 38–43 foi concluída nessa prova. Auditoria matemática, bibliográfica, linguística e editorial integral ainda não estão concluídas.
+- A CI compila e renderiza as fontes SVG de Reidemeister I e compila a prova visual; isso não substitui a auditoria matemática/visual independente de cada figura. O estado de RII/RIII e a incorporação de cada artefato devem ser verificados no capítulo correspondente.
 - O registro de alt text existe, mas o PDF atual não é PDF/UA completamente marcado.
 - Título definitivo, idioma final, eventual edição portuguesa, classe final, formato de corte, margens, entrelinha, bibliografia e requisitos de acessibilidade dependem de decisões do autor e/ou da editora.
 - Nenhuma submissão editorial foi feita.

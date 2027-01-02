@@ -2,8 +2,8 @@
 // MkDocs arithmatex generic emits \(...\) and \[...\] wrappers.
 window.MathJax = {
   tex: {
-    inlineMath: [['\\\\(', '\\\\)'], ['$', '$']],
-    displayMath: [['\\\\[', '\\\\]'], ['$$', '$$']],
+    inlineMath: [['\\(', '\\)'], ['$','$']],
+    displayMath: [['\\[', '\\]'], ['$$', '$$']],
     processEscapes: true,
     packages: {'[+]': ['ams']}
   },

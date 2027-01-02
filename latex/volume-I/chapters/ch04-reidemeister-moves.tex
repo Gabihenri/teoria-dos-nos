@@ -10,7 +10,28 @@ This chapter isolates the diagrammatic part of the Reidemeister theorem. Its pur
 
 We work with regular diagrams of tame links in \(\R^3\), obtained by generic projection to \(\R^2\). A regular diagram has finitely many transverse double points and no triple points or tangencies. At each crossing, the branch that passes over the other is specified.
 
+\begin{conceptbox}[Regular diagram / Diagrama regular]
+A generic planar projection with only transverse double points, together with explicit over/under data at every crossing. The projected trace alone is not the link diagram.
+\end{conceptbox}
+
 The discussion is not intended to replace the global proof of the theorem. The sufficiency direction---that every ambient isotopy gives rise to a finite sequence of these moves---depends on the general-position argument and the hypotheses stated in the preceding chapter; see \citep{Reidemeister1932,Queffelec2025}.
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[node distance=5mm and 4mm]
+\node[map node] (data) {Diagram data\\[-1pt]\scriptsize pairing + over/under};
+\node[map node,right=of data] (moves) {Local moves\\[-1pt]\scriptsize types I, II, III};
+\node[map node,below=of moves] (balls) {Spatial balls\\[-1pt]\scriptsize relative isotopies};
+\node[map node,left=of balls] (global) {Global theorem\\[-1pt]\scriptsize general position};
+\draw[move arrow] (data) -- (moves);
+\draw[move arrow] (moves) -- (balls);
+\draw[move arrow] (balls) -- (global);
+\end{tikzpicture}
+\bicaption{Mapa do capítulo: dados do diagrama, movimentos locais, realização espacial e dependência global.}{Chapter map: diagram data, local moves, spatial realization, and the global dependency.}
+\alttext{Four connected boxes form a cycle-like reading path: diagram data leads to local moves of types I, II and III; local moves are realized in spatial balls by relative isotopies; the global theorem additionally requires a general-position argument.}
+\label{fig:chapter-map}
+\end{figure}
+
 
 \section{Local Data of a Diagram}
 A diagram may be regarded as a graph immersed in the plane, together with pairing data for the four half-branches at each vertex and a choice of overpassing branch. The vertices are the crossings; points that are not vertices lie on regular arcs.
@@ -26,15 +47,21 @@ The local description is valid only when the over/under data can be realized by 
 
 \begin{figure}[htbp]
 \centering
-\begin{tikzpicture}[scale=1.15,line cap=round,line join=round]
-  \draw[line width=1.35pt] (-1.45,0)--(1.45,0);
-  \draw[line width=1.35pt] (0,-1.25)--(0,-0.16);
-  \draw[line width=1.35pt] (0,0.16)--(0,1.25);
-  \node[above right] at (1.45,0) {\small \(A\) (over)};
-  \node[right] at (0,1.18) {\small \(B\) (under)};
+\begin{tikzpicture}[scale=1.05,line cap=round,line join=round]
+  % A is the overpassing strand; the white halo makes the underpass unambiguous.
+  \draw[under strand,blur shadow={shadow blur steps=4,shadow xshift=0.35mm,shadow yshift=-0.35mm}]
+    (0,-1.12) .. controls (-0.34,-0.58) and (0.34,0.58) .. (0,1.12);
+  \draw[crossing halo] (-1.5,0) .. controls (-0.52,-0.04) and (0.52,0.04) .. (1.5,0);
+  \draw[link strand,blur shadow={shadow blur steps=4,shadow xshift=0.35mm,shadow yshift=-0.35mm}]
+    (-1.5,0) .. controls (-0.52,-0.04) and (0.52,0.04) .. (1.5,0);
+  \draw[move arrow] (0.82,0.02) -- (1.18,0.025);
+  \node[font=\small\bfseries,text=blue!65!black,above] at (1.13,0.16) {$A$};
+  \node[font=\small\bfseries,text=teal!65!black,right] at (0.18,0.88) {$B$};
+  \node[font=\scriptsize,text=black!65] at (-1.12,-0.24) {over};
+  \node[font=\scriptsize,text=black!65] at (0.45,-0.88) {under};
 \end{tikzpicture}
-\bicaption{Cruzamento projetado: o ramo horizontal \(A\) passa sobre o ramo vertical \(B\).}{Projected crossing: the horizontal branch \(A\) passes over the vertical branch \(B\).}
-\alttext{A single transverse crossing. The horizontal branch A is continuous and passes over the vertical branch B, which is interrupted by a small gap at the crossing.}
+\bicaption{Convenção de cruzamento: o ramo azul \(A\) passa sobre o ramo verde-azulado \(B\), cuja projeção é interrompida por uma lacuna branca. A seta indica a orientação de \(A\).}{Crossing convention: the blue branch \(A\) passes over the teal branch \(B\), whose projection is interrupted by a white gap. The arrow indicates the orientation of \(A\).}
+\alttext{Curved transverse crossing. The blue horizontal branch A is continuous, has an arrow pointing right, and passes over the teal curved branch B. A white halo interrupts B at the crossing, making the over-under relation explicit.}
 \label{fig:generic-crossing}
 \end{figure}
 
@@ -130,6 +157,8 @@ The converse is the global part of the Reidemeister theorem. It does not follow 
 \bicaption{Movimentos de Reidemeister: evento local e variação do número de cruzamentos.}{Reidemeister moves: local event and change in crossing count.}
 \alttext{A three-row comparison table. Type I changes the crossing count by plus or minus one; type II by plus or minus two; type III leaves it unchanged. The corresponding generic events are a singular projected branch, a tangency of two branches, and a transverse triple point.}
 \label{tab:move-comparison}
+\renewcommand{\arraystretch}{1.22}
+\rowcolors{2}{blue!3!white}{white}
 \begin{tabularx}{\textwidth}{@{}lXrX@{}}
 \toprule
 Move & Local configuration & Change & Generic event\\
@@ -140,6 +169,7 @@ III & One branch passes across a crossing of two others & \(0\) & Transverse tri
 \bottomrule
 \end{tabularx}
 \end{table}
+\normalfont
 
 Writing \(D_{\mathrm I}\), \(D_{\mathrm{II}}\), and \(D_{\mathrm{III}}\) for diagrams immediately before a move and \(D_{\mathrm I}'\), \(D_{\mathrm{II}}'\), and \(D_{\mathrm{III}}'\) for the corresponding diagrams immediately after it, the crossing-count relations are
 \begin{align}

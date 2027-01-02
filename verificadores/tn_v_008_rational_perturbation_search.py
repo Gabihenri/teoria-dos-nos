@@ -119,6 +119,31 @@ def directed_normal_B4_to_C6(states,scale):
     return tuple(tuple(row) for row in controls)
 
 
+
+def directed_combined_B4_C6(states, normal_scale, tangent_scale):
+    """Combined rational normal+tangential control of B[4] relative to C[6].
+
+    For u(t)=C7(t)-C6(t), the determinant
+    F(t)=orient(C6,C7,B4) changes by
+      t(1-t) * normal_scale * ||u(t)||^2.
+    The tangential term is parallel to u and contributes exactly zero.
+    Thus strict positivity of F(t)+t(1-t)*normal_scale*||u(t)||^2
+    on (0,1), together with nonzero ||u||^2, is a sufficient exact
+    evasion condition for this targeted support-line contact. The complete
+    movie is still certified by audit_candidate.
+    """
+    counts=tuple(len(states["before"][name]) for name in ("A","B","C"))
+    controls=[[(Q(0),Q(0)) for _ in range(n)] for n in counts]
+    c0=states["before"]["C"][6]; c1=states["after"]["C"][6]
+    d0=states["before"]["C"][7]; d1=states["after"]["C"][7]
+    ux0=d0[0]-c0[0]; uy0=d0[1]-c0[1]
+    ux1=(d1[0]-c1[0])-ux0; uy1=(d1[1]-c1[1])-uy0
+    controls[1][4]=((tangent_scale*ux0-normal_scale*uy0,
+                     tangent_scale*ux1-normal_scale*uy1),
+                    (tangent_scale*uy0+normal_scale*ux0,
+                     tangent_scale*uy1+normal_scale*ux1))
+    return tuple(tuple(row) for row in controls)
+
 def directed_normal_D_to_AB(states,scale):
     """Move marked vertex D normally to AB, targeted at the recurring B/C contact.
 
@@ -475,7 +500,40 @@ def main():
     print("DIRECTED B4-normal-C6 category_counts:",json.dumps(targeted["failure_counts"],sort_keys=True))
     print("DIRECTED B4-normal-C6 rejecting_events_json:",json.dumps(targeted["failures"],sort_keys=True,default=str))
 
-    print("DIRECTED CONTROL: normal D-shift against AB; targeted condition F_D(t*) != 0.")
+
+    print("AH.7.894 RUN 31 TARGET SELECTED: DIRECTED B4-combined-C6")
+    # One analytically directed control, not a grid: tangential coefficient 1,
+    # normal coefficient 1000. Exact determinant positivity is checked below.
+    controls=directed_combined_B4_C6(states,Q(1000),Q(1))
+    movie=build_movie(states,controls)
+    # Explicit target polynomial F + 1000*t*(1-t)*||C7-C6||^2.
+    c0=states["before"]["C"][6]; c1=states["after"]["C"][6]
+    d0=states["before"]["C"][7]; d1=states["after"]["C"][7]
+    C=poly_point(c0,c1,((Q(0),),(Q(0),)))
+    D=poly_point(d0,d1,((Q(0),),(Q(0),)))
+    B=movie["B"][4]
+    F=orient(C,D,B)
+    ux=sp.expand(D[0]-C[0]); uy=sp.expand(D[1]-C[1])
+    target=sp.expand(F+T*(1-T)*sp.Rational(1000)*(ux*ux+uy*uy))
+    target_poly=poly_qq(target)
+    target_positive=(target_poly.count_roots(0,1)==0 and
+                     target_poly.eval(sp.Rational(1,2))>0)
+    print("DIRECTED B4-combined-C6 exact_target_condition:",
+          "F+1000*t*(1-t)*||C7-C6||^2 > 0 on (0,1)",
+          "poly=",target_poly.as_expr(),
+          "roots_in_(0,1)=",target_poly.count_roots(0,1),
+          "positive_at_half=",target_poly.eval(sp.Rational(1,2))>0,
+          "condition_pass=",target_positive)
+    started=perf_counter()
+    combined=audit_candidate(movie)
+    elapsed=perf_counter()-started
+    print(f"DIRECTED B4-combined-C6 normal=1000 tangent=1 seconds={elapsed:.3f} "
+          f"target_condition={target_positive} pass={combined['pass']} "
+          f"events={len(combined['all_events'])} benign={combined['benign_alignments']} "
+          f"failures={len(combined['failures'])} failures_by_type={combined['failure_counts']}")
+    print("DIRECTED B4-combined-C6 first_rejecting_event_json:",
+          json.dumps(combined["first_failure"],sort_keys=True,default=str))
+\n    print("DIRECTED CONTROL: normal D-shift against AB; targeted condition F_D(t*) != 0.")
     controls=directed_normal_D_to_AB(states,1)
     movie=build_movie(states,controls)
     started=perf_counter()

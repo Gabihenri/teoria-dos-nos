@@ -320,3 +320,9 @@ A auditoria encontrou e corrigiu a fórmula usada para os determinantes de orien
 ## Revalidação espacial do filme PL corrigido
 
 Após corrigir a fórmula de orientação da interpolação PL, os certificados espaciais também foram reexecutados. AH.881 run 2 passou com 6 extremos fixos, 38 trajetórias de vértices, separação vertical uniforme mínima 1 e extensão a isotopia ambiente relativa aos extremos marcados. AH.888 run 4 passou em 222 células abertas e 666 observações, com ordem A sobre B, A sobre C e B sobre C estável. Esses resultados demonstram a isotopia ambiente da tangle levantada no escopo dos verificadores espaciais; não homologam AH.854, cuja asserção original de zero contatos e zero transições permanece não satisfeita. Consulte o [registro da correção PL](correcao-formula-orientacao-interpolacao-PL.md) e a [auditoria AH.854](ah854-correspondencia-12-contatos-16-transicoes.md).
+
+### Atualização de auditoria — AH.886 revalidada (02/01/2027)
+
+A reexecução AH.886 run 17 passou após corrigir a seleção das células abertas: 221 raízes globais, 222 células livres de eventos, contagens constantes AB=1, AC=1 e BC=1, com 11 eventos mediados por vértices (AC=5, BC=6) e preservação confirmada nas células adjacentes. AH.888 run 4 também passou na ordem over/under em 222 células e 666 observações. AH.881 run 2 passou na separação espacial e extensão a isotopia ambiente relativa aos extremos marcados.
+
+**Limite importante:** AH.854 continua não homologada. A CI run 10 falha na condição original de zero contatos e zero transições; o diagnóstico corrigido registra 24 incidências extremo-segmento e 22 mudanças de estado. Os certificados AH.881, AH.886 e AH.888 têm escopos específicos e não substituem essa condição de aceitação. Consulte a [auditoria AH.854](ah854-correspondencia-12-contatos-16-transicoes.md) e a [correção da interpolação PL](correcao-formula-orientacao-interpolacao-PL.md).

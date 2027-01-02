@@ -1,6 +1,6 @@
 # Book Proposal — Volume I
 
-**Working proposal.** Prepared as an editorial draft for discussion with as an internal draft only. It has not been submitted. Any exclusivity or simultaneous-submission obligations must be determined from the actual publisher's current terms and any agreement entered into; none is presumed by this draft.
+**Working proposal.** Prepared as an internal editorial draft for discussion only. It has not been submitted. Any exclusivity or simultaneous-submission obligations must be determined from the selected publisher's current terms and any agreement entered into; none is presumed by this draft.
 
 ## 1. Working title
 

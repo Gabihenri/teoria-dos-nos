@@ -4,6 +4,7 @@ on:
     branches: [main]
     paths:
       - 'verificadores/tn_v_008_interstrand_global_event_ledger.py'
+      - 'verificadores/tn_v_008_endpoint_parity_obstruction.py'
       - 'verificadores/tn_v_008_orientation_polynomial_consistency.py'
       - 'verificadores/tn_v_008_interstrand_crossing_audit.py'
       - 'verificadores/tn_v_008_self_intersection_event_incidence.py'
@@ -26,3 +27,5 @@ jobs:
       - run: python verificadores/tn_v_008_interstrand_global_event_ledger.py
       - run: python -m py_compile verificadores/tn_v_008_orientation_polynomial_consistency.py
       - run: python verificadores/tn_v_008_orientation_polynomial_consistency.py
+      - run: python -m py_compile verificadores/tn_v_008_endpoint_parity_obstruction.py
+      - run: python verificadores/tn_v_008_endpoint_parity_obstruction.py

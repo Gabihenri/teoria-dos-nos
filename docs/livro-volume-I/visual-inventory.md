@@ -186,3 +186,9 @@ O PDF isolado `ch05-table-smoke.pdf` do artefato da execução LaTeX 53236845116
 O PDF `ch05-table-smoke.pdf` do artefato LaTeX da execução 53237255087 foi inspecionado visualmente. A tabela cabe na largura da página, as quatro colunas permanecem distinguíveis, as fórmulas são legíveis e não há sobreposição nem corte. A classificação do layout isolado permanece **APROVADO (visual)**. Observa-se distribuição vertical desigual entre linhas, sem prejuízo da leitura.
 
 A aprovação não certifica as normalizações matemáticas por si só, não substitui revisão bibliográfica e não libera a incorporação ao manuscrito completo. O PDF de prova informa `Tagged: no`; PDF/UA permanece pendente.
+
+## 16. TN-V-006 — auditoria geométrica do cruzamento RI
+
+A inspeção do SVG-fonte `diagramas/reidemeister-I.svg` confirma que o caminho imerso passa duas vezes pelo ponto (915,270). Os vetores tangentes proporcionais nos dois ramos são (8,-5) e (1,1); o determinante é 13, diferente de zero, logo o cruzamento projetado é transversal. A lacuna `ri-underpass-gap` interrompe o segundo ramo; `ri-overpass-bridge` restaura continuamente o primeiro ramo. O caminho completo tem uma única auto-interseção indicada, com seta de orientação na extremidade direita.
+
+Esta verificação é geométrica sobre os comandos Bézier declarados, não uma prova de isotopia relativa à fronteira nem uma inspeção do PDF/site renderizado. A variante espelhada TN-V-009 deve ser auditada separadamente. Estado TN-V-006: **GEOMETRIA DO CRUZAMENTO CONFIRMADA; AGUARDAR INSPEÇÃO RENDERIZADA E REVISÃO DE ISOTOPIA**.

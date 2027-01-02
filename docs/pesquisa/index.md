@@ -311,3 +311,8 @@ A próxima etapa deve explorar uma pergunta matemática distinta e não apenas r
 ## Auditoria AH.7.854 — filme PL inter-fios
 
 A correspondência dos contatos e transições permanece em auditoria diagnóstica, sem homologação. Consulte [AH.7.854 — correspondência entre 12 contatos e 16 transições](ah854-correspondencia-12-contatos-16-transicoes.md). O registro separa os eventos demonstrados, os resultados computacionais, as hipóteses condicionais e as questões ainda abertas. `Wh(C15)` continua em aberto.
+
+
+## Correção de dependência — polinômios de orientação PL
+
+A auditoria encontrou e corrigiu a fórmula usada para os determinantes de orientação da interpolação antes/depois. A revalidação produziu 12 pontos geométricos distintos (11 interiores e um ponto de fronteira), 22 transições locais; AH.854 ainda não está homologada. A homologação anterior de AH.886 está sob revalidação de dependência. Consulte o [registro da correção matemática](correcao-formula-orientacao-interpolacao-PL.md) e a [tabela completa de contatos e transições](ah854-correspondencia-12-contatos-16-transicoes.md).

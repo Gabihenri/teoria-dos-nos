@@ -144,3 +144,7 @@ A pauta foi confrontada com o texto LaTeX real. Foram inseridos **36 comandos `\
 - **Pages 5129** — run `53262519295`, commit `89dee13`: em execução; ainda sem artefato publicado. Pages 5117 não é a publicação da curadoria atual.
 
 A tentativa de abrir diretamente `https://gabihenri.github.io/teoria-dos-nos/livro-volume-I/` nesta sessão retornou erro de acesso. Portanto, a verificação do site público servido **não foi concluída**. A inspeção de artefato HTML de Pages é evidência da saída construída, não substitui o acesso direto ao domínio.
+
+### Inspeção visual do índice no PDF do build 233
+
+A página física 213 (página impressa 195) foi renderizada e inspecionada. A tipografia, hierarquia das subentradas e espaçamento estão legíveis; não há corte, colisão ou extrapolação da mancha. O conteúdo ainda contém somente as 12 entradas dos capítulos 1–4, como esperado para o commit anterior à curadoria 5–10. A nova renderização com 36 macros adicionais depende do build 242.

@@ -10,6 +10,7 @@ incidence. Supporting-line alignments with all endpoint parameters outside
 the closed segments are recorded as benign, not counted as failures.
 """
 from fractions import Fraction as Q
+from functools import cmp_to_key
 from pathlib import Path
 import importlib.util
 import sympy as sp
@@ -243,10 +244,37 @@ def classify_orientation_root(movie,left,right,i,j,k):
             classification="vertex-endpoint-contact";benign=False
         else:
             classification="supporting-line-alignment-outside-segments";benign=True
-        roots.append({"interval":[str(lo),str(hi)],"multiplicity":mult,
+        roots.append({"interval":[str(lo),str(hi)],"root_polynomial":str(root_poly.as_expr()),"multiplicity":mult,
             "four_orientation_signs":signs,"endpoint_parameters":endpoint_tests,
             "classification":classification,"certified_contacts":hits,"benign":benign})
     return roots
+
+def compare_isolated_events(left, right):
+    """Compare event times by refining rational isolators, never by midpoint."""
+    if "interval" not in left or "interval" not in right:
+        return 0
+    a,b=map(sp.Rational,left["interval"])
+    c,d=map(sp.Rational,right["interval"])
+    p=sp.Poly(sp.sympify(left["root_polynomial"]),T,domain=sp.QQ)
+    q=sp.Poly(sp.sympify(right["root_polynomial"]),T,domain=sp.QQ)
+    lo,hi=max(a,c),min(b,d)
+    common=sp.gcd(p,q)
+    same_root=lo<=hi and common.degree()>0 and common.count_roots(lo,hi)>0
+    if same_root:
+        return 0
+    for _ in range(256):
+        if b<c: return -1
+        if d<a: return 1
+        if b-a >= d-c:
+            mid=(a+b)/2
+            if p.count_roots(a,mid)==1: b=mid
+            else: a=mid
+        else:
+            mid=(c+d)/2
+            if q.count_roots(c,mid)==1: d=mid
+            else: c=mid
+    raise ArithmeticError("distinct event roots could not be ordered by rational isolation")
+
 
 def audit_candidate(movie):
     report={"orientation_polynomials":0,"root_free":0,"all_events":[],
@@ -293,6 +321,7 @@ def audit_candidate(movie):
                 event={"kind":"consecutive-collinearity","strand":name,"vertex":i,
                        "classification":"consecutive-edge-degeneration","benign":False}
                 report["all_events"].append(event);report["failures"].append(event)
+    report["failures"].sort(key=cmp_to_key(compare_isolated_events))
     report["failure_counts"]={}
     for event in report["failures"]:
         category=event.get("classification","unclassified")

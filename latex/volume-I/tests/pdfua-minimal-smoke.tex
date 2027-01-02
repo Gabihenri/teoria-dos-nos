@@ -1,0 +1,25 @@
+\DocumentMetadata{
+  lang = en-US,
+  pdfstandard = ua-2,
+  tagging = on
+}
+\documentclass{article}
+\usepackage{graphicx}
+\usepackage{tikz}
+\begin{document}
+\tagstructbegin{tag=Aside}
+A short explanatory note represented as an Aside structure.
+\tagstructend
+
+\begin{figure}[ht]
+\tagstructbegin{tag=Figure,alt={A blue line crosses a teal line; the teal underpassing line has a white gap.}}
+\centering
+\begin{tikzpicture}
+  \draw[blue,thick,->] (-1,0)--(1,0);
+  \draw[white,line width=5pt] (0,-0.7)--(0,0.7);
+  \draw[teal,thick] (0,-0.7)--(0,0.7);
+\end{tikzpicture}
+\caption{A crossing with an explicit underpass gap.}
+\tagstructend
+\end{figure}
+\end{document}

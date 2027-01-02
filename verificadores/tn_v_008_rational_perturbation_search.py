@@ -107,6 +107,19 @@ def orient_polys(a,b,c,d):
     return (orient(a,b,c),orient(a,b,d),orient(c,d,a),orient(c,d,b))
 
 
+def root_diagnostic(expr):
+    p=sp.Poly(expr,T,domain=sp.QQ)
+    if p.is_zero:
+        return {"kind":"identically_zero"}
+    intervals=p.intervals(eps=sp.Rational(1,10**8))
+    inside=[]
+    for (lo,hi),mult in intervals:
+        if hi<=0 or lo>=1:
+            continue
+        inside.append({"lo":str(lo),"hi":str(hi),"multiplicity":mult})
+    return {"kind":"isolated_roots","intervals":inside}
+
+
 def audit_candidate(movie):
     report={"orientation_polynomials":0,"root_free":0,"first_failure":None}
     # Inter-strand all segment pairs: every determinant must stay nonzero.

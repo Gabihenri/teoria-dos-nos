@@ -352,3 +352,17 @@ PDF de 219 páginas, commit `ba1d5805`. Inspeção direta das páginas físicas 
 | TN-V-008 — Reidemeister III | 36 | APROVADO visualmente (mantida) | Não foi alterada no build 326; mantém a aprovação visual anterior do build 320. |
 
 O PDF confirma legendas PT/EN e alt text no fonte para as quatro figuras. O TN-V-006 e o TN-V-009 permanecem bloqueantes. A correção seguinte deve desenhar o cruzamento único com a continuidade de um só arco explicitada e a lacuna branca efetivamente visível no ramo subpassante; não basta apenas indicar a lacuna em texto.
+
+## 14. Reconciliação de estado — 02/01/2027
+
+Esta seção prevalece sobre as classificações históricas dos blocos 9–13 quando houver conflito. As classificações antigas foram preservadas para rastreabilidade e não devem ser interpretadas como estado vigente.
+
+| Item | Última evidência visual válida | Estado vigente |
+|---|---|---|
+| TN-V-007 — Reidemeister II | Build 326, página física 35, inspeção direta | **APROVADO visualmente** |
+| TN-V-008 — Reidemeister III | Build 320, página física 36; não alterada no build 326 | **APROVADO visualmente** |
+| Tabelas 5.1 e 5.2 — Capítulo 5 | Build 304, páginas físicas 39–44, inspeção direta | **APROVADAS visualmente** |
+| TN-V-006 — Reidemeister I | Build 326, página física 33; versão posterior redesenhada ainda sem PDF aprovado | **PENDENTE de inspeção da nova versão** |
+| TN-V-009 — Reidemeister I espelhado | Build 326, página física 33; versão posterior redesenhada ainda sem PDF aprovado | **PENDENTE de inspeção da nova versão** |
+
+O build 329 falhou antes de gerar PDF devido ao caractere Unicode menos na legenda inglesa de TN-V-009. A fonte foi corrigida em `110101bee7e5b3fcb6e9bca18258dbfe19d3ffaf`; o build 330 está em execução. Não usar a falha do build 329 como evidência visual da nova versão, nem aprovar TN-V-006/009 sem abrir o PDF posterior.

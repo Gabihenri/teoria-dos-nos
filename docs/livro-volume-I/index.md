@@ -1,6 +1,6 @@
 # Livro — Volume I de Teoria dos Nós
 
-**Prioridade editorial imediata.** Esta área organiza a preparação do livro para submissão editorial. Não substitui os documentos científicos, não reescreve automaticamente os resultados AH e não declara resolvida a identificação topológica da colagem C15.
+**Estado editorial atualizado em 02/01/2027.** PDF de prova de 213 páginas do commit `a86e434` confirma os 43 capítulos, incluindo o Capítulo 43. Inspeção visual dedicada dos capítulos 38–43 concluída nessa versão. Correções posteriores nos capítulos 39, 41 e 43 aguardam novo PDF. A torção da colagem geométrica original C15 permanece em aberto.
 
 ## Plano editorial aprovado
 
@@ -21,14 +21,14 @@
 | Capítulo 35 | Fonte Markdown e síntese LaTeX criadas; PDF compilado e inspeção visual aprovada. |
 | Capítulo 36 | Fonte Markdown e síntese LaTeX criadas; PDF compilado e inspeção visual aprovada. |
 | Capítulo 37 | Fonte Markdown e síntese LaTeX criadas; PDF compilado e inspeção visual aprovada. |
-| Capítulo 38 | Fonte Markdown e síntese LaTeX criadas; build e inspeção pendentes. |
-| Capítulo 39 | Fonte Markdown e síntese LaTeX de trabalho criadas; build e inspeção pendentes. |
-| Capítulo 40 | Fonte Markdown e síntese LaTeX de trabalho criadas; build e inspeção pendentes. |\n| Capítulo 41 | Fonte Markdown e síntese LaTeX de trabalho criadas; build e inspeção pendentes. |\n| Capítulo 42 | Fonte Markdown e síntese LaTeX de trabalho criadas; build e inspeção pendentes. |\n| Capítulo 43 | Fonte Markdown e síntese LaTeX de trabalho criadas; build e inspeção pendentes. |
+| Capítulo 38 | Presente no PDF de 213 páginas; inspeção visual amostral concluída. |
+| Capítulo 39 | Presente no PDF de 213 páginas; proveniência corrigida depois da inspeção, novo PDF pendente. |
+| Capítulo 40 | Presente no PDF de 213 páginas; inspeção visual amostral concluída, aviso de linha larga requer correção. |\n| Capítulo 41 | Presente no PDF de 213 páginas; proveniência simplificada depois da inspeção, novo PDF pendente. |\n| Capítulo 42 | Tabela corrigida e visualmente reinspecionada no PDF de 213 páginas. |\n| Capítulo 43 | Confirmado no PDF de 213 páginas; tabela simplificada posteriormente, reinspeção pendente. |
 
 | Proposta em inglês | Rascunho inicial; campos do formulário Springer mapeados, dados do autor pendentes |
 | Matriz de capítulos 1–43 | Criada; estados e lacunas explicitados |
-| Fonte LaTeX do Volume I | Capítulos 1–23 possuem arquivos .tex de trabalho integrados ao mestre. Isso não equivale a aprovação matemática, bibliográfica ou visual: capítulos 1–6 têm auditorias próprias com pendências; capítulos 7–22 permanecem conversões de trabalho, sujeitas a auditoria por capítulo e inspeção no PDF integral. Capítulos 23–34 requerem auditoria e revisão; capítulos 35–40 têm sínteses LaTeX de trabalho integradas, ainda sem aprovação integral; 41–43 permanecem planejados. PDF/UA pendente. |
-| Bibliografia BibTeX | references.bib criado com três referências cujos metadados já foram auditados; expansão condicionada à auditoria das fontes. |
+| Fonte LaTeX do Volume I | Os 43 capítulos estão integrados ao mestre. O PDF de prova de 213 páginas (commit a86e434) contém os capítulos 38–43. Correções posteriores de proveniência nos capítulos 39 e 41 e simplificação da tabela do 43 aguardam novo PDF. A compilação mais recente ebc8271 falhou por terminador ausente na tabela do 43; corrigido na fonte após essa execução. Auditoria matemática, bibliográfica e visual integral ainda pendente. |
+| Bibliografia BibTeX | references.bib contém 21 entradas; o último log reportou 42 ocorrências de citações não resolvidas. A presença de uma chave no arquivo não prova que BibTeX a processou; nova compilação e auditoria das fontes pendentes. |
 | Diagramas vetoriais | 4 SVG diretamente relacionados aos fundamentos; 1 figura técnica adicional |
 | Numeração editorial de equações | Padronizada por capítulo no preâmbulo LaTeX; revisão de conteúdo permanece necessária. |
 | Índice remissivo | makeidx/MakeIndex configurado e gerado na CI do PDF de prova; entradas ainda incompletas. |

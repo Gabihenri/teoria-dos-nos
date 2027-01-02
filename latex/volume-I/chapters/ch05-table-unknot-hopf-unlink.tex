@@ -1,23 +1,43 @@
 % Table extracted from Section 4 of docs/pesquisa/05-no-trivial-e-enlace-de-hopf.md.
 % Working conversion; keep excluded from main.tex until the complete Chapter 5 editorial gate passes.
+% Split structural and polynomial data into two tables to avoid a compressed final column.
 \begin{table}[htbp]
 \centering
-\caption{Comparison of the unknot, positive Hopf link, and two-component unlink.}
-\label{tab:unknot-hopf-unlink}
+\caption{Structural comparison of the unknot, positive Hopf link, and two-component unlink.}
+\label{tab:unknot-hopf-unlink-structure}
 \small
-\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}X c c >{\raggedright\arraybackslash}X@{}}
+\renewcommand{\arraystretch}{1.18}
+\begin{tabularx}{0.82\textwidth}{@{}>{\raggedright\arraybackslash}X c c@{}}
 \toprule
-Object & Components & Minimum crossings & Polynomial invariants \\
+Object & Components & Minimum crossings \\
 \midrule
-Unknot $U$ & 1 & 0 &
-\textbf{Alexander:} $\Delta_U(t)=1$\par
-\textbf{Jones:} $V_U(q)=1$ \\[0.6em]
-Positive Hopf link $H$ & 2 & 2 &
-\textbf{Alexander:} $\Delta_H(x,y)\doteq 1$ (multivariable)\par
-\textbf{Jones:} $-q^{1/2}-q^{5/2}$ \\[0.6em]
-Two-component unlink $U_2$ & 2 & 0 &
-\textbf{Alexander:} $\Delta_{U_2}(x,y)=0$ (standard multivariable convention for split links)\par
-\textbf{Jones:} $-(q^{1/2}+q^{-1/2})$ \\
+Unknot $U$ & 1 & 0 \\
+Positive Hopf link $H$ & 2 & 2 \\
+Two-component unlink $U_2$ & 2 & 0 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\caption{Polynomial invariants under the conventions stated in the text.}
+\label{tab:unknot-hopf-unlink-polynomials}
+\small
+\renewcommand{\arraystretch}{1.25}
+\setlength{\tabcolsep}{5pt}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{1.15in} >{\raggedright\arraybackslash}X >{\raggedright\arraybackslash}X@{}}
+\toprule
+Object & Alexander invariant & Jones polynomial \\
+\midrule
+Unknot $U$ &
+$\Delta_U(t)=1$ &
+$V_U(q)=1$ \\
+Positive Hopf link $H$ &
+$\Delta_H(x,y)\doteq 1$ (multivariable) &
+$-q^{1/2}-q^{5/2}$ \\
+Two-component unlink $U_2$ &
+$\Delta_{U_2}(x,y)=0$ (standard multivariable convention for split links) &
+$-(q^{1/2}+q^{-1/2})$ \\
 \bottomrule
 \end{tabularx}
 \end{table}

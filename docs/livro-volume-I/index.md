@@ -38,17 +38,17 @@
 |---|---|---|
 | Fontes LaTeX | 43 capítulos-fonte; capítulos 1–43 | Existe |
 | PDF integrado | Build 336, 219 páginas | Existe |
-| Índice remissivo | 250 macros de origem nos capítulos 1–43; índice consolidado em build 311 | Existe |
-| Referências/citações | Build 311: zero referências/citações indefinidas; build 289: 19 entradas BibTeX, zero avisos BibTeX | Verificado nos builds registrados |
-| Rolfsen1976 / Adams2004 | Não emitidas no build 289 por ausência de cite/nocite; pertinência editorial deve ser decidida | Depende de decisão |
-| Overfull | Um residual de 0,10214 pt no capítulo 30 (build 311); capítulos 33–34 sem overfull | Existe, residual |
-| Hyperref | Zero avisos no build 311 | Verificado |
-| Fontes | Cinco avisos de substituição/formato no build 311 | Pendente de revisão |
+| Índice remissivo | 250 macros de origem nos capítulos 1–43; índice consolidado no PDF build 336 | Existe |
+| Referências/citações | Build 336: 19 entradas BibTeX processadas, zero avisos BibTeX e nenhuma referência/citação indefinida no log | Verificado |
+| Rolfsen1976 / Adams2004 | Removidas da base BibTeX ativa após revisão; não são pendências | Resolvido |
+| Overfull | Um residual de 0,10214 pt no capítulo 30 (build 336) | Existe, residual |
+| Hyperref | Zero avisos no build 336 | Verificado |
+| Fontes | Cinco avisos de substituição/formato no build 336 | Pendente de revisão |
 | PDF/UA e estrutura semântica | PDF indica `Tagged: no` | Falta |
 | Proposta e checklist editorial | Artefatos de proposta/checklist existem; devem ser adaptados às instruções reais da editora escolhida | Existe; revisão final pendente |
 | Metadados / CITATION.cff | Arquivo existe no repositório; consistência final com a edição ainda requer conferência | Existe; conferência pendente |
 | Direitos e licenças | Licenças de código/texto não substituem cessões, permissões de figuras e verificação de direitos de terceiros | Depende de revisão/autorização |
-| Figuras e legendas | Há auditorias específicas de amostras; auditoria integral de todas as figuras e texto alternativo ainda não está demonstrada | Parcial |
+| Figuras e legendas | Blocos visuais auditados em 43/43 capítulos; inventário registra páginas e estados. PDF/UA e revisão semântica ainda pendentes | Cobertura visual registrada; acessibilidade parcial |
 | Revisão matemática externa | Não há parecer externo concluído registrado | Falta |
 | ISBN / DOI | Dependem do formato, editora e mecanismo de registro | Depende de decisão |
 | Contrato, capa e pacote final | Não concluídos | Falta |
@@ -93,24 +93,24 @@ Este quadro não presume exigências específicas da Springer Nature ou da AMS. 
 
 
 
-**Atualização de Pages (02/01/2027) — histórico reconciliado:** Pages 5442 foi uma falha histórica causada pela colisão de rota entre `certificados/` e `docs/certificados.md`; a rota foi corrigida para `indice-certificados`. Pages 5466 validou a página de certificados e o gate revisado. Pages 5470 é histórico e foi superado. A publicação mais recente confirmada antes das alterações posteriores é Pages 5483, run `53292626738`, sucesso, artefato `18463915582`, exatamente no commit `1e5a7d08faa3ee5bdd3a7f3892418b39e33effed`. Pages 5484 também concluiu com sucesso no commit `97e28a713467205ab0e242f069ae03be7110605c`; após essa execução, a legenda inglesa de TN-V-009 e esta fonte editorial receberam novas correções, portanto Pages 5484 já não representa o HEAD. Pages 5485 concluiu com sucesso no commit `110101bee5e7b3fcb6e9bca18258dbfe19d3ffaf`; após ela, a reconciliação visual foi registrada em `cda67678d942bfd6b7eb92b830be68c2f1e3c827`. Pages 5488 está em execução nesse HEAD, sem conclusão nem artefato confirmado. A publicação do HEAD atual aguarda o resultado da run 5488.
-
+**Atualização de Pages — histórico:** os registros das runs 5442–5488 abaixo documentam falhas e publicações antigas. Foram superados pelas Pages 5528 e 5529, e finalmente pela Pages 5532, concluída com sucesso no commit `73102d7dff0f0280da424cedde3a5bdec042c887`. O artefato 5532 foi extraído e conferido; contém build 336, inventário 43/43 e o estado editorial atualizado. Não tratar os estados antigos de Pages como pendências atuais.
+**Atualização visual — histórico:** os estados de TN-V-006/009 e as classificações CORRIGIR abaixo pertencem à triagem antiga do build 311/326. As auditorias posteriores registraram TN-V-006/007/008/009 e as tabelas do capítulo 5 aprovadas em PDFs posteriores. O inventário visual consolidado é a fonte corrente: 43/43 capítulos possuem blocos auditados. A aprovação visual não substitui revisão matemática nem PDF/UA.
 **Atualização visual — estado consolidado e histórico:** build 304 confirmou visualmente as tabelas 5.1 e 5.2 completas e legíveis. Build 326 confirmou TN-V-007 e TN-V-008 aprovados visualmente; TN-V-006 e TN-V-009 permaneceram pendentes. A auditoria anterior de TN-V-007/008 e tabelas do capítulo 5 que os classificava como CORRIGIR está superada; preserva-se abaixo apenas como histórico de triagem. O redesenho mais recente de TN-V-006/009 ainda não foi validado visualmente, pois o build 329 falhou por Unicode menos na legenda inglesa. O caractere foi corrigido em commit posterior; a inspeção deve aguardar um build LaTeX posterior bem-sucedido.
+## Registro histórico de triagem visual — build 311 (não vigente)
 
-## Próximo bloco de auditoria visual dedicada — build 311 ou posterior
+**Aviso:** a tabela a seguir foi preservada para rastreabilidade e não representa o estado atual. As classificações CORRIGIR/PENDENTE são históricas e foram superadas pelas auditorias documentadas posteriormente no inventário visual.
 
-**Regra:** não atribuir APROVADO sem abrir as páginas do PDF e conferir escala, cortes, sobreposições, legibilidade, chamadas no texto e coerência com legenda/alt text. Como o artefato PDF do build 311 não está disponível nesta execução, o bloco abaixo é uma triagem documental, não uma inspeção visual concluída.
-
-| Item | Evidência disponível | Classificação | Motivo / ação |
+| Item | Evidência histórica | Classificação histórica | Situação posterior |
 |---|---|---|---|
-| TN-V-006 — Reidemeister I | Figura incorporada; auditoria visual aprovada no build 330, p. 33 | APROVADO | Histórico de versões anteriores preservado no inventário visual. |
-| TN-V-007 — Reidemeister II | Correção visual relatada em prova contextual e exportações | CORRIGIR | Reinspecionar no PDF 311: dois cruzamentos, sinais opostos, separação das setas e legenda bilíngue. |
-| TN-V-008 — Reidemeister III | Auditoria geométrica preliminar; inspeção pública pós-correção pendente | CORRIGIR | Verificar os três cruzamentos, ordem A>B>C, ponto triplo somente na projeção intermediária e correspondência texto/figura. |
-| TN-V-009 — RI espelhado | Reflexão e exportação verificadas por CI; revisão independente pendente | CORRIGIR | Conferir sinal oposto, orientação e distinção visual em escala reduzida. |
-| Tabelas do Capítulo 5 | Inspecionadas nos builds 333 e 336; definições e alinhamento legíveis | APROVADO | Revisão terminológica inglesa do build 336; reinspecionar se a paginação mudar. |
-| Esquemas/caixas dos capítulos 30, 33 e 34 | Não há registro de inspeção dedicada de todas as caixas/figuras no build 311 | CORRIGIR | Inventariar por página e conferir fronteira C15, diagramas PL e caixas de ressalvas; não substituir evidência por extração textual. |
-| Elementos visuais matemáticos sem arquivo dedicado | Tabelas e diagramas editáveis no LaTeX | CORRIGIR | Conferir escala, quebra de página, numeração, referência cruzada e ausência de clipping. |
+| TN-V-006 — Reidemeister I | Triagem antiga sem inspeção integrada | CORRIGIR (histórico) | Aprovado visualmente no build 330, p. 33 |
+| TN-V-007 — Reidemeister II | Triagem antiga | CORRIGIR (histórico) | Aprovado em auditoria visual posterior |
+| TN-V-008 — Reidemeister III | Triagem antiga | CORRIGIR (histórico) | Aprovado em auditoria visual posterior |
+| TN-V-009 — RI espelhado | Triagem antiga | CORRIGIR (histórico) | Aprovado visualmente após redesenho e inspeção posterior |
+| Tabelas do Capítulo 5 | Triagem antiga | CORRIGIR (histórico) | Inspecionadas e aprovadas nos builds 333/336 |
+| Esquemas/caixas dos capítulos 30, 33 e 34 | Triagem antiga | CORRIGIR (histórico) | Auditorias posteriores registradas no inventário visual |
+| Elementos visuais matemáticos sem arquivo dedicado | Triagem antiga | CORRIGIR (histórico) | Blocos auditados; ver cobertura 43/43 no inventário |
 
+A triagem antiga foi mantida apenas como histórico. Para o estado corrente, consultar `visual-inventory.md`, que registra a cobertura de 43/43 capítulos e as limitações de acessibilidade ainda abertas.
 Nenhum item recebe SUBSTITUIR nesta triagem porque não foi observado defeito visual direto no PDF 311. Também nenhum item é promovido a APROVADO sem o PDF. A próxima auditoria exige o artefato do build 311 ou um build posterior e registro de páginas físicas, recortes e decisão individual.
 
 ## Regra de integridade editorial

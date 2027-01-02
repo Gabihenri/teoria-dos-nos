@@ -56,6 +56,8 @@ Leandro Sabino dos Santos
 
 ### 2.1 Direções visuais
 
+Protótipo vetorial editável: [cover-concepts-preliminary.svg](cover-concepts-preliminary.svg). Alt text e descrição estão incorporados no SVG. A imagem gerada na sessão serviu como referência visual; o SVG é o artefato versionado para revisão.
+
 - **Conceito A — marinho/cobre:** fundo azul-marinho, tipografia serifada em marfim, filetes em cobre e enlace estilizado. Direção sóbria e tradicional.
 - **Conceito B — marfim/azul-petróleo:** fundo claro, tipografia azul-marinho, linhas geométricas em teal e enlace sobre superfície toroidal. Direção contemporânea.
 

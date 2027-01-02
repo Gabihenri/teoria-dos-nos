@@ -725,7 +725,7 @@ A prioridade imediata é preparar o Livro, Volume I de Teoria dos Nós. Dossiê 
 
 ## Reconciliação editorial — retomada de ciclo (01/01/2027)
 
-- Livro Volume I: 35 documentos técnicos de capítulo existentes (01–35); 36–43 permanecem planejamento, ainda sem arquivos. Capítulo 35: quadrados de Milnor e Mayer–Vietoris em K-teoria, fonte e LaTeX de trabalho criados; ver docs/pesquisa/35-quadrados-de-milnor-mayer-vietoris-k-teoria.md. A antiga afirmação de inexistência de 33–43 está superada.
+- Livro Volume I: 36 documentos técnicos de capítulo existentes (01–36); 37–43 permanecem planejamento, ainda sem arquivos. Capítulo 36: reticulados integrais de unidades e índices, fonte e LaTeX de trabalho criados; revisão e inspeção pendentes. Capítulo 35: quadrados de Milnor e Mayer–Vietoris em K-teoria, fonte e LaTeX de trabalho criados; ver docs/pesquisa/35-quadrados-de-milnor-mayer-vietoris-k-teoria.md. A antiga afirmação de inexistência de 33–43 está superada.
 - Dossiê CI 53157504247 é histórico; última homologação anterior à rodada: CI 53183453388 e Pages 53183453340. Nova publicação depende da CI/Pages desta reconciliação e de inspeção pública efetiva.
 - Capítulo 30: sequência técnica atualmente chega a 30.335/AH.829. AH.745 foi inserida como 30.250-A, preservando os números históricos seguintes. O antigo 30.43.2 foi desambiguado como 30.43-A. As subseções 30.301.a/b e 30.302.a/b foram tituladas para distinguir busca, consolidação e conclusão, sem apagar registros.
 - A cisão integral continua sem decisão; a identificação da colagem C15 com os modelos auxiliares e a classe Wh(C15) continuam em aberto.

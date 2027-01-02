@@ -147,7 +147,7 @@ jobs:
           grep -Fq 'AH.7.831' site/pesquisa/34-correspondencia-svg-modelo-reidemeister-III/index.html
           grep -Fq 'AH.7.879' site/pesquisa/34-correspondencia-svg-modelo-reidemeister-III/index.html
           grep -Fq 'AH.7.880' site/pesquisa/34-correspondencia-svg-modelo-reidemeister-III/index.html
-          grep -Fq 'AH.7.880' site/index.html
+          grep -Fq 'AH.7.894' site/pesquisa/30-colagem-integral-fronteira-c15/index.html
           test -s site/diario_de_pesquisa/etapa-583cz3ah7-821-c15-auditoria-levantamento-quadratico-canonico-2027-01-01/index.html
           test -s site/diario_de_pesquisa/etapa-583cz3ah7-830-tn-v-008-auditoria-extremos-interpolacao-poligonal-2027-01-01/index.html
           test -s site/diario_de_pesquisa/etapa-583cz3ah7-831-tn-v-008-correspondencia-pl-fronteira-marcada-2027-01-01/index.html
@@ -155,7 +155,7 @@ jobs:
           python verificadores/tn_v_008_endpoint_interpolation_audit.py
           python verificadores/tn_v_008_marked_boundary_pl_map.py
           grep -Fq 'não é ainda uma conjugação geométrica global' site/pesquisa/34-correspondencia-svg-modelo-reidemeister-III/index.html
-          grep -Fq 'AH.7.675-C15' site/index.html
+          grep -Fq 'AH.7.894' site/pesquisa/index.html
           grep -Fq 'AH.7.675-C15' site/pesquisa/30-colagem-integral-fronteira-c15/index.html
           grep -Fq 'AH.7.730-C15' site/pesquisa/30-colagem-integral-fronteira-c15/index.html
           grep -Fq 'AH.7.731-C15' site/pesquisa/30-colagem-integral-fronteira-c15/index.html

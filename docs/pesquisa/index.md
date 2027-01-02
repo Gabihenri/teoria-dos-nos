@@ -335,3 +335,12 @@ A reconciliação endpoint-inclusive AH.7.892 confirmou que as contagens geomét
 A classificação combinada do ledger AH.854, AH.886 e AH.888 indica que os 11 eventos interiores são **contatos geométricos reais mediados por vértices**, com transferência da incidência do cruzamento entre pares de segmentos adjacentes. São 11 pontos (AC=5, BC=6), 22 incidências locais e 22 mudanças do predicado estrito; não são 22 nascimentos/desaparecimentos independentes. Como há coincidência geométrica entre fios distintos nos instantes algébricos, a condição original de zero contatos da AH.854 continua não satisfeita. Não se afirma que 11 seja mínimo entre todos os filmes possíveis.
 
 [Registro detalhado da interpretação AH.7.893](../diario_de_pesquisa/correcao-formula-orientacao-interpolacao-PL-AH854-2027-01-02.md).
+
+
+## Busca AH.7.894 — perturbações racionais do filme PL
+
+Foi implementado um gerador de candidatos da forma (P_i(t)=P_i(0)+t(P_i(1)-P_i(0))+t(1-t)Q_i), com (Q_i) racional e nulo nos seis extremos marcados. A primeira busca testa seis padrões controlados (nulo, alternado, linear e quadrático, com escalas racionais 1 e 2). O verificador usa polinômios de orientação exatos e contagem de raízes no intervalo inteiro ((0,1)), não amostragem temporal, examinando pares inter-fios, segmentos não adjacentes do mesmo fio e triplas consecutivas.
+
+A execução AH.7.894 run 1 está em andamento; ainda não há resultados por candidato. A família atual é restrita a (Q_i) constante em (t), portanto uma busca negativa não implicará inexistência de filmes com perturbações polinomiais gerais. Um eventual candidato aprovado ainda precisará da auditoria endpoint-inclusive, da ordem over/under e da certificação espacial completa. AH.854 permanece não homologada; Wh(C15) permanece em aberto.
+
+[Diário AH.7.894 — parâmetros, método e resultados por candidato](../../diario_de_pesquisa/etapa-ah-7-894-busca-perturbacoes-racionais-filme-PL-2027-01-02.md).

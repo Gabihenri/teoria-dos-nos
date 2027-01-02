@@ -120,3 +120,12 @@ As diretrizes atuais da Springer Nature informam que modelos de IA não podem se
 ### Estado final da auditoria visual — 02/01/2027
 
 **Atualização vigente:** 8/8 objetos visuais do Capítulo 4 aprovados quanto à composição após inspeção das provas CI 53227944809 e CI 53228262574. A Figura 4.2 foi recompilada após correção da referência textual e inspecionada na página 9. O Lema 4.1 permanece inteiro na página. A prova final tem 16 páginas e fontes incorporadas. Os parágrafos anteriores que descrevem a Figura 4.2 como pendente são registros históricos da fase anterior à CI 53228262574; não representam o estado atual. Permanecem pendentes a revisão matemática independente, a tradução integral e a revisão linguística, PDF/UA e acessibilidade semântica (Tagged: no). AH.854 não homologada; identificação original C15 e classe em Wh(C15) continuam em aberto.
+
+
+## Estado atualizado após auditoria do HEAD — 02/01/2027
+
+O documento mestre `main.tex` inclui atualmente os capítulos 1–4. Os capítulos 1–3 são conversões inglesas de primeira passagem; o capítulo 4 é a amostra de trabalho. O capítulo 5 possui fragmento de tabela e provas de compilação isoladas/em contexto, mas ainda não está incluído no documento mestre. A CI `53237861428` produziu PDF principal de 28 páginas; fontes incorporadas, sumário, bibliografia e índice presentes. A inspeção geral do PDF não encontrou cortes ou sobreposições evidentes. O arquivo informa `Tagged: no`, mantendo PDF/UA e marcação semântica pendentes.
+
+A prova contextual do Capítulo 5 (4 páginas) foi inspecionada separadamente. A tabela permanece **CORRIGIR** por compressão da coluna de invariantes polinomiais e quebras excessivas, conforme auditoria visual dedicada em `diario_de_pesquisa/auditoria-visual-volume-I-capitulo-05-tabela-2027-01-02.md`. Não integrar ao documento mestre antes de corrigir e reinspecionar. Os diagramas RI original e espelhado têm auditoria visual independente; essa aprovação não se estende à tabela nem ao capítulo completo.
+
+Capítulos 6–34 ainda precisam de conversão/revisão LaTeX; capítulos 35–43 não existem. A amostra não está liberada para submissão; revisão matemática independente, tradução/revisão linguística e PDF/UA permanecem pendentes.
